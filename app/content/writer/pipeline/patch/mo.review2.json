@@ -1,0 +1,15 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A 3 kg trolley at 2 metres per second sticks to a still 3 kg trolley. Why does the pair slow down?"
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Energy is conserved in any room or small region, as exactly as anyone can measure. For the whole expanding universe, physicists disagree about whether a total exists at all."
+  }
+ ]
+}

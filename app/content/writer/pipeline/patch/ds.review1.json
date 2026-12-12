@@ -1,0 +1,101 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The easiest vectors to picture are walks. Start at a house in Madurai. Walk 400 metres east to the temple tower, then 300 metres north to the market. You have walked a distance of 700 metres. Distance is a scalar, and it adds like any number. But the market is not 700 metres from the house. Draw one straight arrow from the house to the market. Measured on a map, that arrow is 500 metres long, and it points north of east, about 37 degrees up from the east line. This arrow is called your displacement. Now walk home the same way. Your total distance is 1,400 metres. Your displacement is zero, because you finished where you began."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Two people each pull a cart with 100 newtons. Draw their arrows tip to tail for several angles between the ropes, and measure the resultant each time. With the ropes side by side, the resultant is 200 newtons. With the ropes 60 degrees apart, it is close to 173 newtons. At 90 degrees it is close to 141, as the square rule says. At 120 degrees it is exactly 100, the same as one person pulling alone. At 150 degrees it is close to 52. At 180 degrees the pulls are opposite, and nothing is left. So ropes held wide apart waste effort. Part of each pull only fights the other pull. That is one reason a crowd pulling a big temple car on long ropes tries to pull along the same line."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "At the Aazhi Ther festival in Thiruvarur in Tamil Nadu, thousands of people take turns pulling a wooden temple car of about 350 tonnes on four very long, thick ropes."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "Thousands of people pull a temple car, each in a slightly different direction, and it still rolls forward. When people who do not fully agree pull together, how much is lost and how much is gained?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Why should pulls add like walks? Picture a puck on smooth ice, pulled east by one string and north by another. In one second the east pull moves the puck east exactly as far as it would alone. The north pull moves the puck north exactly as far as it would alone. Neither pull disturbs the other. Put the two movements together, tip to tail, and the puck has gone along the diagonal. You can test this at home with a ruler and two coins. Let the ruler stick out over a table edge, and put coin 1 on the part that sticks out. Put coin 2 on the table, touching the ruler near the edge. Swing the ruler sharply sideways along the edge. Coin 2 is knocked off sideways, and coin 1 has nothing under it and drops straight down. They should land with one click. Moving sideways did not change the fall."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Is everything with a direction a vector? Test one case. Electric current is electricity flowing along a wire, like the wire to a torch bulb. It is counted in amperes, or amps. A current certainly flows one way along its wire. Now let two wires join into one, as two lanes join into a road. One wire carries 3 amperes and the other carries 2 amperes. The joined wire carries 5 amperes. It carries 5 whether the two wires meet at a narrow angle, at a right angle or head on. With Radha's and Kiran's pulls, the angle changed the answer: 170 newtons, then 130, then 70. With currents, the angle changes nothing. So current fails the arrow test, and scientists count it as a scalar. A direction alone does not make a vector."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "The heat that flows through the metal of a hot tawa, at any one place, has a direction from hot to cool. Two such flows add by the arrow rule, so heat flow is a vector."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "A compass needle points to the Earth's magnetic north. A map's north points to the place the Earth spins around. The two differ by a few degrees in many places."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A bacterium swimming towards food and a seedling bending towards a window both combine signals from many sides into one direction. Living beings are always adding. They turn many pushes and pulls into a single way to go, with no ruler."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.title",
+   "value": "Shadow of a push: forward and downward shares"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.schedule.0.what",
+   "value": "Draw pushes at 0, 30, 45 and 60 degrees and measure the forward and downward shares."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Look at the table. Which angle gives the same forward and downward share? Which angle is best for pushing a cart along the floor?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.b",
+   "value": "About 48.6 degrees. The upstream share of the boat's speed must be exactly 3 out of its 4. Draw a 4 centimetre boat arrow with a 3 centimetre upstream share, and a protractor reads the angle."
+  },
+  {
+   "op": "set",
+   "path": "terms.26.meaning",
+   "value": "A flow of electricity along a wire, which has a direction along the wire but adds as a plain number."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.safety",
+   "text": " A snapping band can hurt an eye badly, so keep every face away from the line of the bands."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.1.safety",
+   "text": " A snap can hurt an eye: stay clear of the line of the bands."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The example band from the Band Balance numbers gives a third-band stretch of about 8 centimetres; real bands differ.",
+    "Thin bands must be at least 15 centimetres long flat; backup of 10 and 5 centimetres is given.",
+    "Tartaglia: the card now says only 'in the 1500s' and 'the path bends all the way' (Nova Scientia 1537 and Quesiti 1546); check which book says it most plainly.",
+    "Mundaka Upanishad verse numbering (2.2.11 in many editions, 2.2.12 in some).",
+    "The ruler and two coins test (rewritten 12 Dec 2026, coin 1 on the ruler's end, coin 2 knocked off the table) should give one landing sound on a hard floor; not tried."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 12 Dec 2026: the Thiruvarur chariot was checked against The Hindu and other reports: thousands of people pull a car of about 350 tonnes on four ropes about 500 metres long, so 'hundreds' and 'nearly parallel ropes' were removed. Voyager 2, the Howrah Bridge (1943), Stevin 1586, Hamilton 1843, Aryabhata's boat line and the LIGO signals were checked against standard references and not re-fetched. Reviewed 12 Dec 2026: electric charge no longer used before it is explained (current is 'electricity flowing along a wire'); the coin test and the sine wording were made plainer; the shadow-of-a-push activity now says 'downward' throughout; eye warning added to the band experiments."
+  }
+ ]
+}

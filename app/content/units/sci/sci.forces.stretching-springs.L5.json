@@ -193,9 +193,9 @@
    "concept": "Pulled far past the limit, a spring, a wire or a band breaks",
    "status": "defined",
    "definition": "The breaking strength of a material is the pull, for each square millimetre of its thickness, at which it breaks. Hooke's law describes only the small stretches long before this.",
-   "description": "Keep adding load past the elastic limit, and the material at last breaks. A steel wire first grows thin at one place, called a neck, and then snaps there. A rubber band becomes very stiff near the end of its stretch and then breaks all at once. The broken ends fly back fast. This is why you never stretch a band to more than twice its unloaded length, and keep your face to one side. So a growing pull has three parts. For small pulls, the stretch is proportional to the pull, and the spring returns. For bigger pulls, the spring stays longer. For the biggest pulls, the spring breaks. Hooke's law is a rule about the first part only.",
+   "description": "Keep adding load past the elastic limit, and the material at last breaks. A steel wire first grows thin at one place, called a neck, and then snaps there. A rubber band becomes very stiff near the end of its stretch and then breaks all at once. The broken ends fly back fast. This is why you never stretch a band to more than twice its unloaded length. A snapping band can hit an eye and hurt it badly, so keep every face away from the line of the band. So a growing pull has three parts. For small pulls, the stretch is proportional to the pull, and the spring returns. For bigger pulls, the spring stays longer. For the biggest pulls, the spring breaks. Hooke's law is a rule about the first part only.",
    "examples": [
-    "A cotton sewing thread snaps under a pull of a few newtons. A nylon fishing line of the same thickness holds many times more.",
+    "A cotton sewing thread snaps under a pull of some newtons. A nylon fishing line of the same thickness usually holds more.",
     "Engineers pull sample rods in a testing machine until they snap, and record the pull at the break.",
     "A lift cable is chosen so that its breaking load is many times the heaviest load the lift will ever carry."
    ],
@@ -284,7 +284,7 @@
     },
     {
      "who": "Makers of wootz steel in South India, from about two thousand years ago",
-     "explanation": "They made steel in small clay pots in what are now Tamil Nadu, Karnataka, Telangana and Andhra Pradesh. Their steel was traded across Asia for blades. Sword makers valued a blade that bends and springs straight again. The makers learned how to get this by trial, long before anyone measured a stiffness."
+     "explanation": "They made steel in small clay pots in what are now Tamil Nadu, Karnataka, Telangana and Andhra Pradesh. Their steel was traded across Asia for blades. Their blades were prized in many lands. The makers learned how to make good steel by trial, long before anyone measured a stiffness."
     }
    ],
    "art": "Three steel wires hanging side by side with the same weight: a 1 metre thin wire stretched half a millimetre, a 2 metre thin wire stretched 1 millimetre and a thick 1 metre wire stretched a quarter of a millimetre.",
@@ -316,7 +316,7 @@
    "definition": "The force between neighbouring atoms changes smoothly as the gap between them changes. For a very small change in the gap, a smooth curve is almost a straight line.",
    "description": "Every solid is made of atoms, which are particles far too small to see. In steel, each atom sits at a certain gap from its neighbours. Closer than that, the atoms push each other apart. Further than that, they pull each other back. These pushes and pulls are electric forces. Stretch a spring, and every gap grows by a tiny fraction. The pull between neighbours grows smoothly as the gap grows. A graph of that pull against the gap is a curve. Now think of the Earth. The Earth is round, yet a cricket field looks flat, because a small piece of a curve looks straight. Each gap in the spring changes so little that it stays on a nearly straight piece of its curve. Stretch further, and the curve begins to show.",
    "examples": [
-    "A spring stretched by 2 centimetres has millions of millions of gaps sharing that stretch. Each gap changes by a tiny fraction of its size.",
+    "A spring stretched by 2 centimetres has a huge number of gaps, one after another along its wire, sharing that stretch. Each gap changes by a tiny fraction of its size.",
     "A large circle drawn on the ground with a rope looks like a straight line if you look at only a hand's width of it.",
     "In rubber the pull comes from long chains being straightened, which is a different cause. That is one reason rubber gives a curve."
    ],
@@ -392,7 +392,7 @@
     },
     {
      "who": "Historians of science who have read both men's papers",
-     "explanation": "Some think the two men reached the idea separately. Notes found among Hooke's papers show that he worked on spring watches early. They do not prove that his first design worked. The question of who was first stays open."
+     "explanation": "Some think the two men reached the idea separately. Some historians read notes among Hooke's papers as showing that he worked on spring watches early. The notes do not prove that his first design worked. The question of who was first stays open."
     }
    ],
    "art": "The inside of a watch with a coiled hairspring on a small wheel, and two men in seventeenth-century coats each pointing at it.",
@@ -402,7 +402,7 @@
    "concept": "Sthitisthapaka: an old Indian name for the power to spring back",
    "status": "idea",
    "definition": "Thinkers of the Vaisheshika school in India listed springiness among the qualities of things. They called it sthitisthapaka, the quality that sets a thing back into its state.",
-   "description": "Long before Hooke, thinkers in India had noticed springiness and given it a name. Vaisheshika is a school of Indian philosophy that began with the teacher Kanada. Its thinkers made careful lists of the qualities that things have, such as colour, weight and fluidity. In later writings of the school, such as the work of Prashastapada, one quality in the list is sthitisthapaka. The word means 'setting back into its state'. It is the quality that brings a bent or stretched thing back to its first shape. A bent branch and a drawn bow were the usual examples. The name fits what a spring does. A name is not yet an explanation, though. Hooke added a number to the quality, and atoms later gave a cause.",
+   "description": "Long before Hooke, thinkers in India had noticed springiness and given it a name. Vaisheshika is a school of Indian philosophy that began with the teacher Kanada. Its thinkers made careful lists of the qualities that things have, such as colour, weight and fluidity. Prashastapada, a thinker of the school who lived about 1,500 years ago, listed a quality called samskara in three kinds. One kind is sthitisthapaka. The word means 'setting back into its state'. It is the quality that brings a bent or stretched thing back to its first shape. A bent branch and a drawn bow were the usual examples. The name fits what a spring does. A name is not yet an explanation, though. Hooke added a number to the quality, and atoms later gave a cause.",
    "examples": [
     "A bamboo bends in a gust of wind and straightens again.",
     "The bough of a mango tree bends under a monkey and swings back as she leaps away.",
@@ -545,7 +545,7 @@
   {
    "q": "Hooke hid his rule in a puzzle so that nobody could use it first. Does knowledge grow faster when people guard ideas or when they share them?",
    "kind": "big",
-   "hint": "Think about what Hooke gained and lost by waiting two years. Think also of the makers of wootz steel, who kept their method to themselves."
+   "hint": "Think about what Hooke gained and lost by waiting two years. Think also of old crafts such as wootz steel, whose methods passed from maker to maker in workshops."
   }
  ],
  "story": {
@@ -590,7 +590,7 @@
  "how_we_found_out": {
   "story": "For a long time people spoke of springiness as a hidden power inside a bow or a bent branch. It was believable, because a branch that springs back does look lively, and nobody had measured it. In India the Vaisheshika thinkers named this power sthitisthapaka and listed it among the qualities of things. In the 1670s Robert Hooke ran the experiments of the Royal Society in London. He was a curate's son. He hung weights on coiled springs and long wires. He measured each stretch and found that doubling the load doubled the stretch. He hid the rule in a letter puzzle in 1676 and gave the answer in 1678: 'ut tensio, sic vis'. Hooke believed the rule held for every springy body. Later testers found that it fails for large stretches and for rubber. In 1807 Thomas Young separated the stiffness of a material from the shape of the piece. In the 1900s physicists traced the rule to the electric forces between atoms.",
   "who": "Vaisheshika thinkers such as Prashastapada, Robert Hooke, Christiaan Huygens, Thomas Young",
-  "when": "The first centuries CE for the Vaisheshika lists, 1676 to 1807 for Hooke and Young, and the 1900s for atoms",
+  "when": "About 1,500 years ago for Prashastapada's list of qualities, 1676 to 1807 for Hooke and Young, and the 1900s for atoms",
   "wrong_idea": "People thought springiness was a hidden power that could not be counted. Later, Hooke thought his rule held for every springy body. Each idea fitted what people saw, until someone measured more carefully and over a wider range.",
   "context": "This card tells how a lively-looking power became a number on a scale, and then a rule with known edges."
  },
@@ -603,14 +603,14 @@
   },
   "three": {
    "who_am_i": "Press the skin of your cheek and let go. The skin springs back. Your tendons, your ribs and the discs in your backbone are all springs, each with a range. You know your ranges from inside, as the feeling of a stretch that is easy and a stretch that is too far.",
-   "what_is_life": "A tendon stores energy at each stride and gives it back at the next. A heart fills and squeezes. A bamboo bends in a storm and stands again. A living being is not one fixed shape. They are stretched and they return, all day, inside limits.",
+   "what_is_life": "A tendon stores energy at each stride and gives it back at the next. A heart fills and squeezes. A bamboo bends in a storm and stands again. Living beings are not one fixed shape. They are stretched and they return, all day, inside limits.",
    "what_is_this_world": "A table, a floor and a bridge look perfectly still and hard. Each one dips a little under a load and pushes back. The firmness of the world is made of countless tiny gaps between atoms, each giving a little and pulling back."
   },
   "thread": "A spring balance teaches a careful way of knowing. A pull cannot be seen, so we watch what the pull does to something we can see. We find a rule, and then we look for the edge of the rule. The edge is not a failure. It tells us what the rule is about. The same giving and returning runs from the gaps between atoms to a table, a tendon and a bamboo. Consciousness is the ground from which the spring, the pull and the one who reads the scale all arise. Many scientists do not accept that last sentence, and their view is given below.",
   "teachings": [
    {
     "source": "Sona Sutta, Anguttara Nikaya 6.55",
-    "teaching": "Sona, a monk, was trying so hard that his feet bled. The Buddha asked him about the veena he once played. A string that is too tight does not sound right. A string that is too slack does not sound right either. The music comes from the middle.",
+    "teaching": "Sona, a monk, was pushing himself extremely hard in his practice. The Buddha asked him about the veena he once played. A string that is too tight does not sound right. A string that is too slack does not sound right either. The music comes from the middle.",
     "link": "The Buddha was speaking about effort, not about springs. Still, a veena string is a spring in the plain sense. It works only inside a range of stretch, as a scale does."
    },
    {
@@ -683,18 +683,13 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: stretch, newton, the rule, graph, both ways, the balance, marking, checking, limits, rubber, creep, weight, wires, solids, atoms, energy, history, the open question). Written on paper and not yet tried by a person. The Band Balance uses a wide rubber band, a small plastic cup, water and a ruler, with no flame, no mains electricity and no hot water. Bands differ a lot, so every number given for a band is a guide only. Earlier fact checks (11 Dec 2026) confirmed the anagram ceiiinosssttuv (14 letters), Hooke 1676 and 1678, Young 1807, the Legal Metrology Act 2009, Sona Sutta AN 6.55 and Tao Te Ching 76. New in this pass and still to check: see verify.",
+  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: stretch, newton, the rule, graph, both ways, the balance, marking, checking, limits, rubber, creep, weight, wires, solids, atoms, energy, history, the open question). Written on paper and not yet tried by a person. The Band Balance uses a wide rubber band, a small plastic cup, water and a ruler, with no flame, no mains electricity and no hot water. Bands differ a lot, so every number given for a band is a guide only. Earlier fact checks (11 Dec 2026) confirmed the anagram ceiiinosssttuv (14 letters), Hooke 1676 and 1678, Young 1807, the Legal Metrology Act 2009, Sona Sutta AN 6.55 and Tao Te Ching 76. New in this pass and still to check: see verify. Fact check 12 Dec 2026: 9 verify items checked. Fine: sthitisthapaka as one of three kinds of samskara in Prashastapada's Padarthadharmasamgraha (Sanskrit text and Sanskrit dictionaries agree; bow and bent branch are his examples; Prashastapada about the 4th to 6th century CE); Hooke's letters to Newton of 1679 to 1680 on an inverse-square pull (Oxford DNB, Trinity College archive); no portrait of Hooke is known (Royal Society); Huygens' 1675 spring watch made in Paris by Thuret and Hooke's earlier claim (Oxford DNB, Antiquarian Horology); equator gravity difference by calculation. Softened: Sona's bleeding feet removed (not in AN 6.55); wootz sword wording; the nylon and cotton thread comparison; Sthitisthapaka now described as a kind of samskara. Still to check: the Tamil word and the Telangana wootz line, and the home trials. Reviewed 12 Dec 2026: 'step' replaced by plain words, eye warning added for stretched bands, two worksheet items made fresh (one repeated a quiz item).",
   "main_investigation": "The Band Balance. Tie a wide rubber band to a shelf edge, a coat hook or a stick laid across two heavy chairs, and tape a strip of paper behind it. Hang a light plastic cup from the band and mark the end of the band as zero. Add water 50 millilitres at a time, up to about 300 millilitres. Wait 30 seconds each time and mark the end of the band. Stand to one side, keep your face away from the band, and keep the cup over a towel or a tub. Then measure the gaps, draw the graph, find the middle part where the gaps are nearly equal, and mark your scale in newtons. Use it to weigh something new, such as a small fruit in the cup, and check it with a known amount of water. Backup if the band is too weak or too strong: use two bands side by side or two in a chain, or use the spring from a ball pen with paper clips as loads. Never stretch a band to more than twice its unloaded length.",
   "verify": [
-   "Sthitisthapaka as the Vaisheshika name for elasticity, with its source in Prashastapada's work, should be checked by a Sanskrit scholar.",
    "The example band numbers (2.0, 4.8, 6.1, 7.1 centimetres) are illustrative; real bands differ.",
    "A thin 30 centimetre plastic ruler across a 20 centimetre gap should dip about 1 centimetre for each newton by calculation (it may be 1 to 3 centimetres); not tried.",
-   "Rubber band safety: a thin band, double length at most, faces away, latex allergy checked.",
-   "A spring balance reads about 0.5 percent less at the equator than at the poles (gravity about 9.78 against 9.83 newtons per kilogram): fine by calculation, check the wording.",
-   "Hooke's letters to Newton of 1679 to 1680 suggesting an inverse-square pull, and the statement that no portrait accepted as certain survives.",
-   "Huygens's spring watch was made in Paris in 1675 (by the clockmaker Thuret, not named in the card), and notes in Hooke's papers show early work on spring watches.",
-   "Wootz steel regions now include Telangana in the card's list; a steel wire necks before it snaps; a kayiru kattil as the Tamil name for a rope cot.",
-   "Sona's bleeding feet come from the Vinaya telling of the story, not from AN 6.55 itself; soften if unsure."
+   "Rubber band safety: a thin band, double length at most, faces away from the line of the band (eye injury), latex allergy checked.",
+   "Kayiru kattil as the Tamil name for a rope cot, and wootz steel made in Telangana as well as Tamil Nadu, Karnataka and Andhra Pradesh: ask a Tamil speaker and a metallurgy source."
   ],
   "flashcard_words": [
    "stretch",
@@ -1034,7 +1029,7 @@
     "The stretch is not in proportion to the pull, which is a real result"
    ],
    "a": 3,
-   "why": "A straight line shows equal steps. A bend shows the steps change, so the band does not follow the rule over that part. This is a result about rubber, not a mistake.",
+   "why": "A straight line shows equal extra stretches for equal extra pulls. A bend shows they change, so the band does not follow the rule over that part. This is a result about rubber, not a mistake.",
    "outcome": 2
   },
   {
@@ -1112,7 +1107,7 @@
     "Stretch the band to double its length first"
    ],
    "a": 2,
-   "why": "A band's steps are not equal, so halfway is only a guess. A real weight of 150 millilitres, about 1.5 newtons, gives the true mark.",
+   "why": "A band's extra stretches are not equal, so halfway is only a guess. A real weight of 150 millilitres, about 1.5 newtons, gives the true mark.",
    "outcome": 5
   },
   {
@@ -1135,14 +1130,14 @@
    "title": "The Band Balance: make a scale from a rubber band and a cup of water",
    "mins": 48,
    "days": 1,
-   "question": "A rubber band holds a cup, and you add water in equal steps. Does the band stretch the same amount for each step, and can you turn it into a scale that weighs a small fruit?",
+   "question": "A rubber band holds a cup, and you add water in equal amounts. Does the band stretch the same amount for each pour, and can you turn it into a scale that weighs a small fruit?",
    "predict": "Before you add any water, guess. Will 100 millilitres stretch the band half as far as 200 millilitres? Say why you think so.",
-   "fair_test": "One thing changes: the water in the cup, in steps of 50 millilitres. The band, the cup, the hook, the paper strip and the way you read the mark all stay the same. Wait 30 seconds after each step, because a band keeps stretching slowly. Mark the end of the band at the same part of the loop each time. Do the whole climb once, then climb a second time to check that the marks come out near the same places.",
+   "fair_test": "One thing changes: the water in the cup, 50 millilitres at a time. The band, the cup, the hook, the paper strip and the way you read the mark all stay the same. Wait 30 seconds after each pour, because a band keeps stretching slowly. Mark the end of the band at the same part of the loop each time. Do the whole climb once, then climb a second time to check that the marks come out near the same places.",
    "results_table": [
     "Water in the cup (millilitres)",
     "Pull (newtons, about 1 for each 100 millilitres)",
     "Mark on the paper strip, measured down from zero (centimetres)",
-    "Extra stretch since the step before (centimetres)"
+    "Extra stretch since the pour before (centimetres)"
    ],
    "materials": [
     {
@@ -1196,7 +1191,7 @@
     }
    ],
    "record": "Fill in the table. Draw the graph with the pull along the bottom and the stretch up the side. Mark the part where the dots are nearly straight. Write what you think, what you saw and why. Then write the reading for the fruit and the water check.",
-   "context": "In this experiment you hang a cup from a rubber band, add water in steps and mark the band each time. You then use your marks as a scale for weighing a small fruit, and check the scale against water you know.",
+   "context": "In this experiment you hang a cup from a rubber band, add water a little at a time and mark the band each time. You then use your marks as a scale for weighing a small fruit, and check the scale against water you know.",
    "setup": [
     {
      "art": "A wide rubber band hanging from a coat hook with a paper strip taped behind it and a small plastic cup hanging at the bottom.",
@@ -1204,7 +1199,7 @@
     },
     {
      "art": "A child pouring water from a small measure into the cup, with a pencil mark beside the band end and a blanket on the floor below.",
-     "caption": "2. Pour 50 millilitres of water, wait 30 seconds and mark the end of the band. Do this for each step."
+     "caption": "2. Pour 50 millilitres of water, wait 30 seconds and mark the end of the band. Do this for each pour."
     },
     {
      "art": "A paper strip with marks labelled 0, 1, 2 and 3 newtons, and a small lime hanging in the cup beside it.",
@@ -1241,7 +1236,7 @@
       {
        "q": "Will 200 millilitres stretch it twice as far as 100? Why do you think so?",
        "good": [
-        "Guesses are fine. A good one gives a reason, such as the band keeping the same steps, or the band getting stiffer."
+        "Guesses are fine. A good one gives a reason, such as the band stretching the same extra amount each time, or the band getting stiffer."
        ]
       }
      ],
@@ -1250,8 +1245,8 @@
     {
      "id": "s4",
      "mins": 10,
-     "do": "Pour 50 millilitres into the cup. Wait 30 seconds, then mark the end of the band on the strip. Write the total water beside the mark. Repeat in steps of 50 up to 250 or 300 millilitres. Stop sooner if the band is twice its first length.",
-     "say": "Each time, we wait 30 seconds and then mark. A band keeps stretching slowly, so we wait the same time for every step.",
+     "do": "Pour 50 millilitres into the cup. Wait 30 seconds, then mark the end of the band on the strip. Write the total water beside the mark. Repeat with 50 more each time, up to 250 or 300 millilitres. Stop sooner if the band is twice its first length.",
+     "say": "Each time, we wait 30 seconds and then mark. A band keeps stretching slowly, so we wait the same time for every pour.",
      "kid": "Pour 50 millilitres. Wait 30 seconds. Mark the band end. Write the total beside it. Repeat.",
      "adult": false,
      "parent": "Your cup gains about 1 newton for each 100 millilitres. Stand to one side and keep your face away. If any pour spills, wipe it at once.",
@@ -1260,24 +1255,24 @@
     {
      "id": "s5",
      "mins": 4,
-     "do": "Take the cup off and set the strip flat. Measure each mark down from the zero mark. Write the lengths in the table. In the last column, write how much each step added to the one before.",
-     "say": "Which steps are the biggest? Which are the smallest?",
-     "kid": "Measure each mark from zero. Fill the table. Work out each extra step.",
+     "do": "Take the cup off and set the strip flat. Measure each mark down from the zero mark. Write the lengths in the table. In the last column, write how much each pour added to the stretch before.",
+     "say": "Which pours added the most stretch? Which added the least?",
+     "kid": "Measure each mark from zero. Fill the table. Work out the extra stretch from each pour.",
      "adult": false,
      "ask": [
       {
-       "q": "Look at the extra stretch for each step. Where are the steps small, and where are they nearly equal?",
+       "q": "Look at the extra stretch from each pour. Where is it small, and where is it nearly equal each time?",
        "good": [
-        "A good answer finds small steps at the start, nearly equal steps in the middle and smaller steps at the end, for many bands."
+        "A good answer finds small extra stretches at the start, nearly equal ones in the middle and small ones again at the end, for many bands."
        ]
       }
      ],
-     "parent": "A band is partly a spring and partly like slow honey, so your steps may not match anyone else's. The unequal steps are the result, not a mistake."
+     "parent": "A band is partly a spring and partly like slow honey, so your numbers may not match anyone else's. The unequal extra stretches are the result, not a mistake."
     },
     {
      "id": "s6",
      "mins": 6,
-     "do": "Draw the graph. Put the pull in newtons along the bottom and the stretch up the side. Mark a dot for each step. Join the dots with a smooth line. The line is usually curved. Colour the part where it is nearly straight.",
+     "do": "Draw the graph. Put the pull in newtons along the bottom and the stretch up the side. Mark a dot for each pour. Join the dots with a smooth line. The line is usually curved. Colour the part where it is nearly straight.",
      "say": "Is your line straight like a steel spring's line? Where is it nearest to straight?",
      "kid": "Plot the dots. Join them. Colour the straight-looking middle.",
      "adult": false,
@@ -1287,7 +1282,7 @@
      "id": "s7",
      "mins": 5,
      "do": "Make your newton scale on the strip. Beside the marks for 100, 200 and 300 millilitres, write 1, 2 and 3 newtons. Add marks for half newtons only inside the straight middle, halfway between two neighbours.",
-     "say": "We write newtons beside the marks. Halfway marks are safe only where the steps are equal.",
+     "say": "We write newtons beside the marks. Halfway marks are safe only where the extra stretches are equal.",
      "kid": "Write 0, 1, 2 and 3 newtons beside your marks. Add half-newton marks only in the straight middle.",
      "adult": false,
      "parent": "In the curved parts, hang a real weight to find a mark. Never draw it halfway."
@@ -1319,7 +1314,7 @@
      "parent": "A good answer says the band is not like a steel spring. It may also say one band is not enough, because two bands may behave differently."
     }
    ],
-   "safety": "A band that snaps flicks back. Use a thin band. Stretch it to no more than double its first length. Keep faces to the side and keep the cup over a soft place. Check for a latex allergy first. Paper clips, thread loops and burst band pieces are choking risks for small children, so an adult picks them up at once. If the band is too weak or too strong, join two bands side by side or in a chain. You can also use a small thin spring from a shop, with paper clips as weights."
+   "safety": "A band that snaps flicks back and can hurt an eye badly. Use a thin band. Stretch it to no more than double its first length. Keep faces to the side and keep the cup over a soft place. Check for a latex allergy first. Paper clips, thread loops and burst band pieces are choking risks for small children, so an adult picks them up at once. If the band is too weak or too strong, join two bands side by side or in a chain. You can also use a small thin spring from a shop, with paper clips as weights."
   },
   {
    "id": "e2",
@@ -1436,7 +1431,7 @@
      "think": "A bridge has thick steel cables. Why not thin ones?"
     }
    ],
-   "safety": "Use thin bands, never stretched to more than double, and stand to one side. Check for a latex allergy first, and pick up every broken piece at once."
+   "safety": "Use thin bands, never stretched to more than double, and stand to one side. A snap can hurt an eye: stand clear of the line of the band. Check for a latex allergy first, and pick up every broken piece at once."
   }
  ],
  "activities": [
@@ -1519,7 +1514,7 @@
        ]
       }
      ],
-     "parent": "Each thing pushes back against the change. A spoon bends too, but far too little for you to see."
+     "parent": "Stretch the band and the hair elastic only a little. Keep every face away from the line of the band, because a snap can hurt an eye. Each thing pushes back against the change. A spoon bends too, but far too little for you to see."
     },
     {
      "id": "a1s3",
@@ -1886,7 +1881,7 @@
      "say": "Can one band weigh both? What goes wrong?",
      "kid": "Test one band with the leaf. Test it with 500 millilitres. Say what goes wrong.",
      "adult": true,
-     "parent": "This is the problem step. One band is either too stiff for the leaf or too weak for the heavy load."
+     "parent": "This is the part that goes wrong. One band is either too stiff for the leaf or too weak for the heavy load."
     },
     {
      "id": "ch1s2",
@@ -1900,9 +1895,9 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Try a creative way. Make a second strip for a much smaller range. Chain two bands, hang the cup and add water in steps of 10 millilitres, which is about 0.1 newtons. Mark each step and label it in newtons.",
+     "do": "Try a creative way. Make a second strip for a much smaller range. Chain two bands, hang the cup and add water 10 millilitres at a time, which is about 0.1 newtons. Mark each pour and label it in newtons.",
      "say": "A bunch of leaves of 0.2 newtons is only about 20 millilitres of water. Can a chain of bands show it?",
-     "kid": "Chain two bands. Add water 10 millilitres at a time. Mark each step in newtons.",
+     "kid": "Chain two bands. Add water 10 millilitres at a time. Mark each pour in newtons.",
      "adult": false,
      "ask": [
       {
@@ -1930,7 +1925,7 @@
     "Chain two bands to double the reading of a light load, so small weights stretch further and are easier to read."
    ],
    "creative": [
-    "Use a chain of bands and 10 millilitre steps for the light things, and a bundle of bands side by side for the heavy things.",
+    "Use a chain of bands for the light things, adding 10 millilitres at a time. Use a bundle of bands side by side for the heavy things.",
     "Use a small thin spring from a shop, with a paper clip as a pointer and paper clips as known weights.",
     "Use a lever, built with an adult, so that the band carries only a fraction of the heavy load, and mark the scale for that lever."
    ],
@@ -2001,7 +1996,7 @@
       },
       {
        "f": "A fish seller's scale is marked to 10 kilograms. A 15 kilogram load is hung on it. What may happen to every later reading?",
-       "b": "The spring may stay longer for good, so the zero moves and the steps may change. Later readings can look sure and be wrong. The seller should check the scale with a known weight, or use a different one for heavy loads."
+       "b": "The spring may stay longer for good, so the zero moves and the gaps between marks may change. Later readings can look sure and be wrong. The seller should check the scale with a known weight, or use a different one for heavy loads."
       },
       {
        "f": "Two springs, each 2 centimetres for each newton, are joined end to end. A 3 newton bag hangs from the lower one. How far do both stretch in all?",
@@ -2013,7 +2008,7 @@
       },
       {
        "f": "A band stretches 2 centimetres for 100 millilitres and 4.8 centimetres for 200 millilitres. Guess its stretch for 300 millilitres.",
-       "b": "Any guess from 6.5 to 8 centimetres earns a point. The steps in the middle are about 2.3 to 2.8 centimetres, and they shrink near the end. A guess of 6.8 or 7.1 is a good one. Defend your guess with the steps."
+       "b": "Any guess from 6.5 to 8 centimetres earns a point. In the middle each extra 100 millilitres adds about 2.3 to 2.8 centimetres, and the extra shrinks near the end. A guess of 6.8 or 7.1 is a good one. Defend your guess with these numbers."
       },
       {
        "f": "A band stretches 0.8 centimetres for 50 millilitres and 2.0 centimetres for 100 millilitres. Is the stretch for 50 half the stretch for 100? Say why.",
@@ -2041,7 +2036,7 @@
       },
       {
        "f": "Your marks show 1 newton at 2 centimetres and 2 newtons at 4 centimetres on a steel spring. Where is 1.5 newtons? Why is it safe here but not on a band?",
-       "b": "At 3 centimetres. The steps of a steel spring are equal, so halfway is right. On a band the steps are not equal, so you must hang a real weight to find the mark."
+       "b": "At 3 centimetres. The gaps between a steel spring's marks are equal, so halfway is right. On a band the gaps are not equal, so you must hang a real weight to find the mark."
       }
      ]
     },
@@ -2180,7 +2175,7 @@
       ]
      ],
      "a": "as given",
-     "why": "The rule needs equal extra stretch for each extra newton. 2, 4, 9 and 1, 3, 6 grow in uneven steps.",
+     "why": "The rule needs equal extra stretch for each extra newton. 2, 4, 9 and 1, 3, 6 grow by uneven amounts.",
      "outcome": 2
     },
     {
@@ -2197,7 +2192,7 @@
       ],
       [
        "Two pulls and two stretches are known",
-       "Check if the steps are equal"
+       "Check if the gaps are equal"
       ],
       [
        "Marks are equal in one part of the scale",
@@ -2205,12 +2200,12 @@
       ]
      ],
      "a": "as given",
-     "why": "The rule works in both directions. It also tells you where halfway marks are safe, which is where the steps are equal.",
+     "why": "The rule works in both directions. It also tells you where halfway marks are safe, which is where the gaps are equal.",
      "outcome": 3
     },
     {
      "t": "order",
-     "p": "Put the steps of making a spring scale in order.",
+     "p": "Put the stages of making a spring scale in order.",
      "a": [
       "Hang the empty cup and mark zero",
       "Hang known weights and mark each place",
@@ -2218,7 +2213,7 @@
       "Draw marks in between where the gaps are equal",
       "Weigh something new and read it from the marks"
      ],
-     "why": "We start from zero. Then we fix points with weights we know. Then we check the steps, and only then fill the gaps, so that a new weight can be read.",
+     "why": "We start from zero. Then we fix points with weights we know. Then we check the gaps, and only then fill the gaps, so that a new weight can be read.",
      "outcome": 4
     },
     {
@@ -2231,10 +2226,10 @@
     },
     {
      "t": "write",
-     "p": "Can you mark 1.5 newtons halfway between 1 newton (2.0 centimetres) and 2 newtons (4.8 centimetres) on a band? Say why.",
+     "p": "A band scale reads 1.4 for water worth 1.5 newtons. What is its error, and what does 2.0 mean?",
      "lines": 3,
-     "a": "Not without checking. The steps of a band are not equal, so halfway is only a guess. Hang 150 millilitres and see where the end lands.",
-     "why": "A band's stretch is not in proportion to the pull everywhere, so a mark between two marks must be found with a real weight.",
+     "a": "The scale has an error of about 0.1 newtons, because it reads 1.4 where it should read 1.5. A reading of 2.0 newtons then means a weight between about 1.9 and 2.1 newtons. Say the error every time you use the scale.",
+     "why": "A home-made scale is trusted only after it is checked with a known weight, and its error is stated with every reading.",
      "outcome": 4
     },
     {
@@ -2431,10 +2426,10 @@
     },
     {
      "t": "write",
-     "p": "After an overload, the zero reads 0.3 newtons low. What does a 5 newton bag read if only the zero moved?",
+     "p": "After an overload, the empty scale already reads 0.3 newtons. What does a 5 newton bag read if only the zero moved?",
      "lines": 3,
-     "a": "5.3 newtons if only the zero moved. If the steps changed too, it could read another number, so check at more than one weight.",
-     "why": "Checking at two weights shows if the steps changed as well as the zero.",
+     "a": "5.3 newtons if only the zero moved. If the gaps between marks changed too, it could read another number, so check at more than one weight.",
+     "why": "Checking at two weights shows if the gaps changed as well as the zero.",
      "outcome": 5
     },
     {
@@ -2447,7 +2442,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a rubber band graph: small steps at the ends, equal steps in the middle. Colour the straight part.",
+     "p": "Draw a rubber band graph: small extra stretches at the ends, equal ones in the middle. Colour the straight part.",
      "a": "An S-shaped curve through the corner, rising slowly, then steadily, then slowly again, with the middle part coloured.",
      "why": "The straight middle is where the rule roughly holds. The ends curve away.",
      "outcome": 2
@@ -2479,7 +2474,7 @@
       "Use any mark"
      ],
      "a": 0,
-     "why": "The straight middle is where equal marks are fair. Beyond it the steps are not equal, so check with water you know.",
+     "why": "The straight middle is where equal marks are fair. Beyond it the gaps are not equal, so check with water you know.",
      "outcome": 4
     },
     {
@@ -2558,8 +2553,8 @@
      "t": "write",
      "p": "How would you check a hanging scale near its top mark, using 1 kilogram bags of sugar?",
      "lines": 3,
-     "a": "Hang 1 bag, then 2, then 3, up to the top mark, and write each reading. A scale that reads right will show equal steps and numbers near the known weights. If the readings are off by the same amount, the zero moved. If the steps differ, the spring changed.",
-     "why": "The answer tests the scale at several known weights, not at one, because the zero and the steps can fail separately.",
+     "a": "Hang 1 bag, then 2, then 3, up to the top mark, and write each reading. A scale that reads right will show equal gaps and numbers near the known weights. If the readings are off by the same amount, the zero moved. If the gaps differ, the spring changed.",
+     "why": "The answer tests the scale at several known weights, not at one, because the zero and the gaps can fail separately.",
      "outcome": 4
     },
     {
@@ -2708,7 +2703,7 @@
    "art": "An old charpai with the rope sagging in the middle."
   },
   {
-   "text": "Stand on a dial weighing machine at a pharmacy or station and watch the dial go round. Notice it overshoots and settles.",
+   "text": "Watch the dial of a weighing machine at a pharmacy or station when someone steps on it. Notice that the dial overshoots and settles.",
    "art": "A dial weighing machine with a child standing on it and the needle swinging."
   },
   {
@@ -2878,7 +2873,7 @@
    "id": "b-measure",
    "item": "A plastic measuring jug of 250 millilitres, or a medicine measuring cup",
    "kind": "tool",
-   "why": "To pour 50 millilitre steps of water exactly.",
+   "why": "To pour 50 millilitres of water at a time exactly.",
    "url": "https://www.amazon.in/s?k=plastic+measuring+jug+250+ml",
    "used_in": [
     "e1",
@@ -2947,7 +2942,7 @@
   },
   {
    "q": "What is a rubber band graph like at the start?",
-   "a": "The steps are small, because the band is slow to start stretching."
+   "a": "The extra stretches are small, because the band is slow to start stretching."
   },
   {
    "q": "What word means a slow stretch under a steady load?",

@@ -70,7 +70,7 @@
    "concept": "Distance counts every metre you walked, and displacement is the straight arrow from start to end",
    "status": "defined",
    "definition": "Distance is how far you travelled along your path, and it is a scalar. Displacement is the straight arrow from your starting place to your finishing place, and it is a vector.",
-   "description": "The easiest vectors to picture are walks. Start at a house in Madurai. Walk 400 metres east to the temple tower, then 300 metres north to the market. You have walked a distance of 700 metres. Distance is a scalar, and it adds like any number. But the market is not 700 metres from the house. Draw one straight arrow from the house to the market. Measured on a map, that arrow is 500 metres long, and it points a little north of east. This arrow is called your displacement. Now walk home the same way. Your total distance is 1,400 metres. Your displacement is zero, because you finished where you began.",
+   "description": "The easiest vectors to picture are walks. Start at a house in Madurai. Walk 400 metres east to the temple tower, then 300 metres north to the market. You have walked a distance of 700 metres. Distance is a scalar, and it adds like any number. But the market is not 700 metres from the house. Draw one straight arrow from the house to the market. Measured on a map, that arrow is 500 metres long, and it points north of east, about 37 degrees up from the east line. This arrow is called your displacement. Now walk home the same way. Your total distance is 1,400 metres. Your displacement is zero, because you finished where you began.",
    "examples": [
     "A runner who goes once round a 400 metre track has run a distance of 400 metres and has a displacement of zero.",
     "A bee who flies 3 kilometres east and then 4 kilometres north has flown 7 kilometres. She is 5 kilometres from her hive.",
@@ -172,9 +172,9 @@
    "concept": "Two equal pulls at an angle: the wider apart the ropes, the less they pull together",
    "status": "defined",
    "definition": "Two equal forces give their full sum when they point the same way and nothing when they point opposite ways. As the angle between them opens, the resultant shrinks.",
-   "description": "Two people each pull a cart with 100 newtons. Draw their arrows tip to tail for several angles between the ropes, and measure the resultant each time. With the ropes side by side, the resultant is 200 newtons. With the ropes 60 degrees apart, it is close to 173 newtons. At 90 degrees it is close to 141, as the square rule says. At 120 degrees it is exactly 100, the same as one person pulling alone. At 150 degrees it is close to 52. At 180 degrees the pulls are opposite, and nothing is left. So ropes held wide apart waste effort. Part of each pull only fights the other pull. People who pull a temple chariot on long ropes keep the ropes nearly side by side.",
+   "description": "Two people each pull a cart with 100 newtons. Draw their arrows tip to tail for several angles between the ropes, and measure the resultant each time. With the ropes side by side, the resultant is 200 newtons. With the ropes 60 degrees apart, it is close to 173 newtons. At 90 degrees it is close to 141, as the square rule says. At 120 degrees it is exactly 100, the same as one person pulling alone. At 150 degrees it is close to 52. At 180 degrees the pulls are opposite, and nothing is left. So ropes held wide apart waste effort. Part of each pull only fights the other pull. That is one reason a crowd pulling a big temple car on long ropes tries to pull along the same line.",
    "examples": [
-    "At the chariot festival in Thiruvarur in Tamil Nadu, hundreds of people pull a huge wooden chariot with long ropes that run almost parallel.",
+    "At the Aazhi Ther festival in Thiruvarur, Tamil Nadu, thousands of people pull a huge wooden temple car. It weighs about three hundred and fifty tonnes. They pull on four very long, thick ropes.",
     "Two people carrying a heavy bucket between them find it easier with their arms close to straight down than with arms spread wide.",
     "Two pullers 120 degrees apart do the work of only one."
    ],
@@ -187,8 +187,9 @@
    "concept": "Why arrows work for forces: each force acts as if the others were not there",
    "status": "defined",
    "definition": "When several forces act on one thing, each changes the motion exactly as it would alone, and the changes add up. This is why forces add as arrows.",
-   "description": "Why should pulls add like walks? Picture a puck on smooth ice, pulled east by one string and north by another. In one second the east pull moves the puck east exactly as far as it would alone. The north pull moves the puck north exactly as far as it would alone. Neither pull disturbs the other. Put the two movements together, tip to tail, and the puck has gone along the diagonal. You can test this at home. Lay a ruler over a table corner with a coin on the end that sticks out. Put a second coin on the table edge, touching the ruler. Swing the ruler sharply sideways. One coin drops straight down, and the other flies off sideways. They land with one click. Moving sideways did not change the fall.",
+   "description": "Why should pulls add like walks? Picture a puck on smooth ice, pulled east by one string and north by another. In one second the east pull moves the puck east exactly as far as it would alone. The north pull moves the puck north exactly as far as it would alone. Neither pull disturbs the other. Put the two movements together, tip to tail, and the puck has gone along the diagonal. A ruler and two coins show the same idea for sideways motion and falling: try the first example.",
    "examples": [
+    "Try it with a ruler and two coins. Let the ruler stick out over a table edge, with coin 1 on the part that sticks out. Put coin 2 on the table, touching the ruler near the edge. Swing the ruler sharply sideways along the edge. Coin 2 is knocked off sideways, and coin 1 drops straight down. They should land with one click, because moving sideways does not change the fall.",
     "A leaf on a river is carried downstream at the river's speed, whether or not a wind also pushes the leaf sideways.",
     "A cricket ball thrown level from the boundary falls as fast as a ball dropped from the same height.",
     "Two torches shining on one wall each light the wall as if the other were off, and the light adds."
@@ -347,10 +348,10 @@
    "concept": "Electric current has a direction along its wire and still adds like a plain number",
    "status": "defined",
    "definition": "A vector must add by the arrow rule. Electric current flows one way along a wire, but two currents that join simply add as numbers, so current is a scalar.",
-   "description": "Is everything with a direction a vector? Test one case. Electric current is the flow of electric charge through a wire, and it is counted in amperes. A current certainly flows one way along its wire. Now let two wires join into one, as two lanes join into a road. One wire carries 3 amperes and the other carries 2 amperes. The joined wire carries 5 amperes. It carries 5 whether the two wires meet at a narrow angle, at a right angle or head on. With Radha's and Kiran's pulls, the angle changed the answer: 170 newtons, then 130, then 70. With currents, the angle changes nothing. So current fails the arrow test, and scientists count it as a scalar. A direction alone does not make a vector.",
+   "description": "Is everything with a direction a vector? Test one case. Electric current is electricity flowing along a wire, like the wire to a torch bulb. It is counted in amperes, or amps. A current certainly flows one way along its wire. Now let two wires join into one, as two lanes join into a road. One wire carries 3 amperes and the other carries 2 amperes. The joined wire carries 5 amperes. It carries 5 whether the two wires meet at a narrow angle, at a right angle or head on. With Radha's and Kiran's pulls, the angle changed the answer: 170 newtons, then 130, then 70. With currents, the angle changes nothing. So current fails the arrow test, and scientists count it as a scalar. A direction alone does not make a vector.",
    "examples": [
     "Two water pipes carrying 3 and 2 litres per second join into one pipe carrying 5 litres per second, whatever the angle of the joint.",
-    "A heat flow from a tawa to your hand has a direction and does add by the arrow rule, so it is a vector.",
+    "The heat that flows through the metal of a hot tawa, at any one place, has a direction from hot to cool. Two such flows add by the arrow rule, so heat flow is a vector.",
     "The test is always the same: bring two together at different angles and see whether the angle matters."
    ],
    "perspectives": [
@@ -392,7 +393,7 @@
    "definition": "Some thinkers hold that directions are built into space itself. Others hold that a direction is only a relation between one thing and another. The question is open.",
    "description": "Every card in this lesson used east, north and up. What are they? You can point east, because the Sun rises there and a temple or a hill stands there. Now imagine a universe with a single ball in it and nothing else. Could the ball be 'east' of anything? Could it be turning? Isaac Newton thought space was like a fixed stage, with directions built in even when the stage is empty. Gottfried Leibniz, a German thinker of the same years, disagreed. He said a direction is only a relation between things, as in 'the market is east of the temple'. In India, thinkers of the Vaisheshika school had asked the question much earlier. They listed direction, called dik, as one of the basic things the world is made of.",
    "examples": [
-    "A compass needle points to the Earth's magnetic north. A map's north points to the place the Earth spins around. The two differ by a few degrees in most places.",
+    "A compass needle points to the Earth's magnetic north. A map's north points to the place the Earth spins around. The two differ by a few degrees in many places.",
     "In a spacecraft far from any planet, nothing marks 'up'. The crew simply agree on one.",
     "Turn a whole experiment to face another way, and its result does not change. In 1918 the German mathematician Emmy Noether proved that this sameness is the reason a spinning thing keeps spinning."
    ],
@@ -503,7 +504,7 @@
    "hint": "Imagine one ball in an empty universe, and try to say which way it is pointing."
   },
   {
-   "q": "Hundreds of people pull a temple chariot, each in a slightly different direction, and it still rolls forward. When people who do not fully agree pull together, how much is lost and how much is gained?",
+   "q": "Thousands of people pull a temple car, each in a slightly different direction, and it still rolls forward. When people who do not fully agree pull together, how much is lost and how much is gained?",
    "kind": "big",
    "hint": "Look at the table for two equal pulls. Compare a small angle with a large one."
   },
@@ -566,7 +567,7 @@
   },
   "three": {
    "who_am_i": "When you reach for a tumbler, dozens of muscles pull at once, most of them not in the direction your hand moves. Your arm moves along their sum. You feel one reach. You are a resultant of many pulls that you never count.",
-   "what_is_life": "A bacterium swimming towards food and a seedling bending towards a window both combine signals from many sides into one direction. A living being is always adding. They turn many pushes and pulls into a single way to go, with no ruler.",
+   "what_is_life": "A bacterium swimming towards food and a seedling bending towards a window both combine signals from many sides into one direction. Living beings are always adding. They turn many pushes and pulls into a single way to go, with no ruler.",
    "what_is_this_world": "A kite, a boat and a bridge are each acted on by many forces at once, and each does one thing. Nature does the whole sum. The separate forces are parts that we pick out so that we can think, and we could have picked them differently."
   },
   "thread": "Adding arrows shows that one whole can be described as many parts, or as a single thing, and both descriptions are correct. The cart moves the same whether we say one rope or two. This is a plain fact about describing, and it reaches a long way. The separate things we count in the world may also be ways of dividing one whole. Consciousness is the ground from which everything arises, and the many pulls and the single pull are one happening described two ways. Many scientists do not accept that last sentence, and their view is given below.",
@@ -655,20 +656,14 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: scalars, vectors, arrows to scale, distance and displacement, speed and velocity, tip to tail, pulls along a line, the right-angle cart, the square rule, equal pulls at an angle, why arrows work, components, adding by columns, the closed triangle, bridges, change of velocity, the river, lists of numbers, current, big turns, what a direction is). Written on paper and not yet tried by a person. The Three Bands test uses three equal thin rubber bands, a small plastic ring or a loop of thread, tape, a ruler and a protractor, with no flame, no mains electricity and no hot water. Rubber bands do not follow Hooke's law exactly, so results should be near the predictions, not exact. All numbers in the cards were recomputed by program in this pass (130 and 22.6 degrees, 500 and 36.9 degrees, 173, 141, 100, 52, components at 15 to 60 degrees, 53.9 and 21.8 degrees, 70.7, 28.3, 3.6, 12 minutes and 400 metres, 41.8 degrees, 28.8 newtons at 160 degrees). The boat's 42 degrees is measured from the straight line across. The old card on current, pressure and turns is now two cards, with pressure moved to the first card as an example of a scalar. The coin test in the card on why arrows work is a new home check: a ruler over a table corner with one coin on its overhanging end and one coin on the table edge beside it, swung sharply sideways, so one coin drops and one flies.",
+  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: scalars, vectors, arrows to scale, distance and displacement, speed and velocity, tip to tail, pulls along a line, the right-angle cart, the square rule, equal pulls at an angle, why arrows work, components, adding by columns, the closed triangle, bridges, change of velocity, the river, lists of numbers, current, big turns, what a direction is). Written on paper and not yet tried by a person. The Three Bands test uses three equal thin rubber bands, a small plastic ring or a loop of thread, tape, a ruler and a protractor, with no flame, no mains electricity and no hot water. Rubber bands do not follow Hooke's law exactly, so results should be near the predictions, not exact. All numbers in the cards were recomputed by program in this pass (130 and 22.6 degrees, 500 and 36.9 degrees, 173, 141, 100, 52, components at 15 to 60 degrees, 53.9 and 21.8 degrees, 70.7, 28.3, 3.6, 12 minutes and 400 metres, 41.8 degrees, 28.8 newtons at 160 degrees). The boat's 42 degrees is measured from the straight line across. The old card on current, pressure and turns is now two cards, with pressure moved to the first card as an example of a scalar. The coin test in the card on why arrows work is a new home check: a ruler over a table corner with one coin on its overhanging end and one coin on the table edge beside it, swung sharply sideways, so one coin drops and one flies. Fact check 12 Dec 2026: the Thiruvarur chariot was checked against The Hindu and other reports: thousands of people pull a car of about 350 tonnes on four ropes about 500 metres long, so 'hundreds' and 'nearly parallel ropes' were removed. Voyager 2, the Howrah Bridge (1943), Stevin 1586, Hamilton 1843, Aryabhata's boat line and the LIGO signals were checked against standard references and not re-fetched. Reviewed 12 Dec 2026: electric charge no longer used before it is explained (current is 'electricity flowing along a wire'); the coin test and the sine wording were made plainer; the shadow-of-a-push activity now says 'downward' throughout; eye warning added to the band experiments.",
   "main_investigation": "Three Bands and a Ring. Tape two lines that cross at a right angle on a floor tile or a big sheet of paper, and mark a dot where they cross. Tie three equal thin rubber bands to a small plastic ring. Fix the far ends of two bands to the legs of two heavy chairs, one on each line. Move the chairs until each band is stretched by the same amount, say 6 centimetres more than its unstretched length. Kneel and pull the third band in the direction opposite to the middle of the other two, until the ring sits exactly on the dot. Measure the stretch of the third band. Adding plain numbers predicts 12 centimetres. The arrow rule predicts about 8.5. Expect between 8 and 10, because bands are not perfect springs. Then replace the two chair bands with one band along the diagonal, stretched as much as the third band was, and see whether the ring stays on the dot. Backup if the ring wobbles: use a bangle as the ring, and take the middle value of three tries. Safety: use thin bands only, never stretch a band to more than twice its unstretched length, kneel to one side with your face away from the bands, and let go slowly.",
   "verify": [
    "The example band from the Band Balance numbers gives a third-band stretch of about 8 centimetres; real bands differ.",
    "Thin bands must be at least 15 centimetres long flat; backup of 10 and 5 centimetres is given.",
    "Tartaglia: the card now says only 'in the 1500s' and 'the path bends all the way' (Nova Scientia 1537 and Quesiti 1546); check which book says it most plainly.",
-   "Simon Stevin's loop of balls over a triangular block, 1586, as an early triangle of forces.",
-   "Aryabhata's boat line in the Aryabhatiya (499 CE): a person in a forward-moving boat sees still things moving backward.",
-   "Hamilton and quaternions, 1843; quaternions used in games and spacecraft.",
-   "Voyager 2, launched 1977, flew past Jupiter, Saturn, Uranus and Neptune using fly-bys worked out by adding velocities.",
-   "Signals from colliding black holes detected since 2015 fit Einstein's theory, where pulls do not simply add.",
-   "The Thiruvarur chariot is pulled by very many people on long, nearly parallel ropes; 'hundreds' should be checked.",
    "Mundaka Upanishad verse numbering (2.2.11 in many editions, 2.2.12 in some).",
-   "The ruler and two coins test (one coin drops straight, one flies sideways) should give one landing sound on a hard floor; not tried."
+   "The ruler and two coins test (rewritten 12 Dec 2026, coin 1 on the ruler's end, coin 2 knocked off the table) should give one landing sound on a hard floor; not tried."
   ],
   "flashcard_words": [
    "scalar",
@@ -865,7 +860,7 @@
   },
   {
    "term": "Electric current",
-   "meaning": "A flow of electric charge along a wire, which has a direction along the wire but adds as a plain number.",
+   "meaning": "A flow of electricity along a wire, which has a direction along the wire but adds as a plain number.",
    "example": "Two wires with 3 and 2 amperes joining make 5 amperes in the wire after the junction.",
    "art": "Two wires joining at a junction."
   },
@@ -1228,7 +1223,7 @@
      "parent": "A good answer says forces behave like arrows, and bands are not perfect springs."
     }
    ],
-   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs."
+   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs. A snapping band can hurt an eye badly, so keep every face away from the line of the bands."
   },
   {
    "id": "e2",
@@ -1331,7 +1326,7 @@
      "parent": "The arrows return to the start, because the three pulls add up to nothing. The angles inside the triangle are 60 degrees."
     }
    ],
-   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs."
+   "safety": "Use thin bands only. Stretch a band to no more than double the length it has when relaxed. Kneel to one side with your face away from the bands, and let go slowly. Check that nobody has a latex allergy. Collect any burst piece of band at once, because small pieces are a choking risk for small children. Use heavy chairs, and keep fingers clear of the chair legs. A snap can hurt an eye: stay clear of the line of the bands."
   }
  ],
  "activities": [
@@ -1505,7 +1500,7 @@
   },
   {
    "id": "a3",
-   "title": "Shadow of a push: forward and sideways shares",
+   "title": "Shadow of a push: forward and downward shares",
    "mins": 20,
    "days": 1,
    "context": "This activity draws slanting pushes at different angles and measures the forward and downward parts of each. You make your own table of components.",
@@ -1531,7 +1526,7 @@
     {
      "day": 1,
      "mins": 20,
-     "what": "Draw pushes at 0, 30, 45 and 60 degrees and measure the forward and sideways shares."
+     "what": "Draw pushes at 0, 30, 45 and 60 degrees and measure the forward and downward shares."
     }
    ],
    "record": "Make a table of forward and downward parts at each angle for a push of 10 centimetres. Say what happens as the angle grows.",
@@ -1579,7 +1574,7 @@
     {
      "id": "a3s3",
      "mins": 5,
-     "do": "Look at the table. Which angle gives the same forward and sideways share? Which angle is best for pushing a cart along the floor?",
+     "do": "Look at the table. Which angle gives the same forward and downward share? Which angle is best for pushing a cart along the floor?",
      "say": "Which handle slant is best for a cart? Why?",
      "kid": "Look at your table. Which angle is best for a cart?",
      "adult": false,
@@ -1959,7 +1954,7 @@
       },
       {
        "f": "The same boat is to land straight across the river. About how many degrees upstream from straight across must it point?",
-       "b": "About 48.6 degrees. The upstream share of the boat's speed must be exactly 3, and 3 over 4 is the sine of the angle."
+       "b": "About 48.6 degrees. The upstream share of the boat's speed must be exactly 3 out of its 4. Draw a 4 centimetre boat arrow with a 3 centimetre upstream share, and a protractor reads the angle."
       },
       {
        "f": "A scooter goes round a circular track at a steady 25 kilometres per hour. Is its velocity steady?",

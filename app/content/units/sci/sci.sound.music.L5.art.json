@@ -1,6 +1,18 @@
 {
+ "expl.10": {
+  "src": "media/img/sci.sound.music.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.sound.music.L5/expl.16.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.sound.music.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.sound.music.L5/expl.9.webp",
   "drawn": true
  },
  "setup.e1.0": {

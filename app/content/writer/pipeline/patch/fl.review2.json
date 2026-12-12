@@ -1,0 +1,15 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.p",
+   "value": "Wings hold a plane up. Why does it still need engines? What if the thrust stopped?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "Two paper planes have the same wings. One weighs 5 grams, the other 8. Which needs more speed, and about how much more?"
+  }
+ ]
+}

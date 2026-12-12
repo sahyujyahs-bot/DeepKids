@@ -28,7 +28,7 @@
    "description": "At closing time a shopkeeper counts the money in her drawer. The count is forty rupees short. She is sure the money still exists somewhere. She asks where it went. Twenty rupees are in the credit book, ten went as bus fare, and a ten rupee coin has rolled under the shelf. Her account book, called a ledger, balances again. Nature keeps a few amounts in the same way. They pass from one thing to another, and the total stays the same. Scientists call such an amount conserved. When a conserved total seems to change, some place has been left out of the count. This lesson calls each such place a pocket. The first job is always to decide what is inside the account.",
    "examples": [
     "Pour water from a full bucket into an empty one. The water has moved, and the total amount of water is unchanged.",
-    "Rub a balloon on dry hair. The balloon gains some electric charge, and the hair loses exactly as much.",
+    "Share 10 biscuits between two plates. When one plate gets two more, the other has two fewer, and the total stays 10.",
     "A marble rolling on a table slows down. Its motion has not vanished. The table and the Earth were left out of the count."
    ],
    "perspectives": [],
@@ -145,7 +145,7 @@
    "concept": "Joule measured how much heat falling weights make, and found that heat is a deep pocket",
    "status": "defined",
    "definition": "Heat is the energy of the jiggling of the tiny particles of a thing. A fixed amount of movement energy always makes the same amount of heat.",
-   "description": "How do we know the missing movement energy became heat? In the 1840s James Joule, the son of a brewer near Manchester in England, measured it. He let weights fall on strings. The strings turned a paddle inside a tub of water. As the weights fell, the churned water grew slightly hotter. The rise was a small fraction of a degree, so Joule had thermometers made that could read a hundredth of a degree. He found a fixed rate. About 4.2 joules heat one gram of water by one degree Celsius. So a 200 gram cup of water needs 840 joules to rise by one degree. A stone of 1 kilogram would have to fall about 85 metres to supply that much.",
+   "description": "How do we know the missing movement energy became heat? In the 1840s James Joule, the son of a brewer near Manchester in England, measured it. He let weights fall on strings. The strings turned a paddle inside a tub of water. As the weights fell, the churned water grew slightly hotter. The rise was a small fraction of a degree, so Joule had thermometers made that could read tiny fractions of a degree. He found a fixed rate. About 4.2 joules heat one gram of water by one degree Celsius. So a 200 gram cup of water needs 840 joules to rise by one degree. A stone of 1 kilogram would have to fall about 85 metres to supply that much.",
    "examples": [
     "Rub your palms together fast for ten seconds. The movement of rubbing becomes heat you can feel.",
     "The brake blocks of a bicycle are hot to the touch after a long downhill slope. The kinetic energy of cycle and rider went into them.",
@@ -228,7 +228,7 @@
    "concept": "The balance point of a tumbling or bursting thing keeps to a smooth path",
    "status": "defined",
    "definition": "The balance point of a group of things is the average of their positions, with heavier parts counting for more. Scientists call it the centre of mass. Forces inside the group cannot change how it moves.",
-   "description": "The two cars met at their balance point, and that point never moved. The same idea works for one tumbling object. Toss a ruler into the air so that it spins end over end. Each end loops wildly. One point near the middle follows the same smooth curve that a thrown ball would. That point is the balance point of the ruler. Forces between the parts of a thing come in equal and opposite pairs, so they add nothing to the total momentum. Only forces from outside, such as gravity, steer the balance point. A firework shell bursting in the sky shows it on a grand scale. The sparks fly out every way, and their balance point carries on along the shell's curve.",
+   "description": "The two cars met at their balance point, and that point never moved. The same idea works for one tumbling object. Toss a ruler gently into the air, with nobody close, so that it spins end over end. Each end loops wildly. One point near the middle follows the same smooth curve that a thrown ball would. That point is the balance point of the ruler. Forces between the parts of a thing come in equal and opposite pairs, so they add nothing to the total momentum. Only forces from outside, such as gravity, steer the balance point. A firework shell bursting in the sky shows it on a grand scale. The sparks fly out every way, and their balance point carries on along the shell's curve.",
    "examples": [
     "A dosa ladle tossed spinning from hand to hand loops in the air. A point near where the handle joins the bowl follows a smooth curve.",
     "Many of India's fireworks are made at Sivakasi in Tamil Nadu. A shell that bursts evenly makes a ball of sparks that keeps drifting along the shell's own path.",
@@ -247,7 +247,7 @@
    "examples": [
     "A Kathak dancer in a run of fast turns, called chakkars, pulls her arms in to speed up and opens them to slow down.",
     "A pambaram is the wooden top spun with a string in Tamil Nadu. It keeps turning for a long time, because very little outside twist acts on it.",
-    "A cat dropped upside down lands on her feet. She twists the front and back halves of her body opposite ways, so her total angular momentum stays zero the whole time."
+    "A cat that slips and falls upside down turns over in the air and lands on her feet. She twists the front and back halves of her body opposite ways, so her total angular momentum stays zero the whole time."
    ],
    "perspectives": [],
    "one_view": "Conservation of angular momentum is measured from spinning stools to spinning stars, and is agreed.",
@@ -317,7 +317,7 @@
     },
     {
      "who": "Wolfgang Pauli in 1930, and Clyde Cowan and Frederick Reines in 1956",
-     "explanation": "Some atoms, when they break down, seemed to lose a little energy. Pauli guessed that an unseen particle was carrying it away. That looked like a patch of the kind Poincaré had described. In 1956 the particle was detected. It is called the neutrino, and it is tiny, has no electric charge and passes through almost everything. The new pocket was real."
+     "explanation": "Some atoms, when they break down, seemed to lose a little energy. Pauli guessed that an unseen particle was carrying it away. That looked like a patch of the kind Poincaré had described. In 1956 the particle was detected. It is called the neutrino, and it is tiny and very light, and it passes through almost everything. The new pocket was real."
     }
    ],
    "art": "A playroom with numbered wooden blocks, one under a rug and one in a locked box, and a row of labelled jars: movement, height, spring, heat, sound, light, food.",
@@ -392,7 +392,7 @@
    "concept": "Long before the ledgers, thinkers in India and Rome taught that something lasts while forms change",
    "status": "idea",
    "definition": "These are teachings of philosophy. They were reached by reasoning and observation, without measurement. They ask the question that conservation laws answer with numbers: what stays when everything changes?",
-   "description": "People asked what lasts long before anyone measured momentum. The Jain thinker Umaswati wrote the Tattvartha Sutra roughly eighteen hundred years ago. Its fifth chapter says that whatever is real has three sides at once: arising, passing away and lasting. Melt a gold ring into a bangle. A bangle arises, a ring passes away, and the gold lasts. In Rome, in the first century BCE, the poet Lucretius taught that nothing comes from nothing and nothing returns to nothing. In India, thinkers of the Vaisheshika school said that a moving thing carries vega, an inner push that keeps it going until something stops it. These teachings point the same way as the ledgers. They differ in one thing. None of them gives a number that can be tested.",
+   "description": "People asked what lasts long before anyone measured momentum. The Jain thinker Umaswati wrote the Tattvartha Sutra somewhere between about 1,600 and 1,800 years ago. Its fifth chapter says that whatever is real has three sides at once: arising, passing away and lasting. Melt a gold ring into a bangle. A bangle arises, a ring passes away, and the gold lasts. In Rome, in the first century BCE, the poet Lucretius taught that nothing comes from nothing and nothing returns to nothing. In India, thinkers of the Vaisheshika school said that a moving thing carries vega, an inner push that keeps it going until something stops it. These teachings point the same way as the ledgers. They differ in one thing. None of them gives a number that can be tested.",
    "examples": [
     "Water becomes steam and then rain. The form changes, and the water lasts.",
     "A clay pot breaks into pieces, and the pieces can be ground and made into a new pot.",
@@ -408,7 +408,7 @@
      "explanation": "He argued that things are made of tiny lasting particles that only change their arrangement. He reasoned that if things could come from nothing, anything could appear anywhere, and we never see that."
     },
     {
-     "who": "Prashastapada, a Vaisheshika thinker of about the 500s CE",
+     "who": "Prashastapada, a Vaisheshika thinker of about 1,500 years ago",
      "explanation": "He described vega as a quality that a push gives to a body, which then keeps the body moving. It is close in spirit to momentum. It has no number attached, and it was thought to fade by itself, which momentum does not."
     }
    ],
@@ -419,7 +419,7 @@
  "agreed": [
   {
    "text": "Crash investigators work out how fast vehicles were going before a collision by running the momentum ledger backwards.",
-   "evidence": "They measure where each vehicle came to rest, the length and direction of the skid marks, and the mass of each vehicle. From the skid they find the speeds just after the crash. Conservation of momentum then gives the speeds just before it. Courts in many countries accept this method."
+   "evidence": "They measure where each vehicle came to rest, the length and direction of the skid marks, and the mass of each vehicle. From the skid they find the speeds just after the crash. Conservation of momentum then gives the speeds just before it. Courts have accepted this kind of evidence."
   },
   {
    "text": "A spacecraft can gain speed by swinging close past a moving planet, and the planet loses a matching amount of momentum.",
@@ -606,7 +606,7 @@
     "status": "settled"
    },
    {
-    "text": "The total energy of the whole universe may be zero. The energy of matter would then be balanced by the negative energy of gravity. Physicists do not agree that such a total can be defined.",
+    "text": "Energy is conserved in any room or small region, as exactly as anyone can measure. For the whole expanding universe, physicists disagree about whether a total exists at all.",
     "status": "debated"
    }
   ],
@@ -670,22 +670,22 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: a conserved amount, what momentum is, plus and minus, the momentum ledger, the two cars, why it balances, kinetic energy, the energy ledger, Joule and heat, the bounciness number, perfect bounces, bounce against stop, glancing hits, the balance point, spin, the Earth and the Moon, the old quarrel, what energy is, symmetry, Noether's theorem, the expanding universe, older teachings). Written on paper and not yet tried by a person. Results are given with 'about' and 'should'. A smooth hard floor or a laminated table works best. Cars, coins and marbles are small parts: keep them from children under five. All collisions are slow and soft, and nobody is hit. Sums recomputed in this pass: 6 and 2 metres per second, 5 divided by 3, 9 and 36 and 6 joules, 72 joules for the cricket ball, 0.77 from a 60 centimetre rebound, the 3-and-1 kilogram bounces both ways, 1.6 and 3.2, meeting points about 20 and 10 centimetres, four times the spin at half the distance, 840 joules and about 85 metres. Plain names now come first and the technical name second: bounciness number (coefficient of restitution), balance point (centre of mass), perfect bounce (elastic collision), sameness (symmetry). The Pauli and neutrino line is now its own view, separate from Poincaré's. New home checks: marble dents in flour from 10 and 40 centimetres, and a spun ruler.",
-  "main_investigation": "The Meeting Point of Two Cars. Join two small toy cars of the same kind with a rubber band or a hair tie looped between their fronts. Mark two start lines 30 centimetres apart on a smooth floor. First guess where the cars will meet, and say why. Hold one car at each line with a hand behind it, and lift both hands away at the same moment. The cars should run together and meet near the middle, about 15 centimetres from each start. Mark the spot. Do it three times and take the middle result. Then tape four coins to one car so that it weighs about twice as much. Check on a kitchen scale if you have one. Guess again, and test. The cars should now meet about 20 centimetres from the light car's start and about 10 from the heavy car's. If the wheels stick or the band is too weak, use a thicker band and a longer gap, or make two cardboard trolleys with bottle-cap wheels. It works in any city flat and in any season. Keep faces away from the stretched band, and release slowly if you need to stop.",
+  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: a conserved amount, what momentum is, plus and minus, the momentum ledger, the two cars, why it balances, kinetic energy, the energy ledger, Joule and heat, the bounciness number, perfect bounces, bounce against stop, glancing hits, the balance point, spin, the Earth and the Moon, the old quarrel, what energy is, symmetry, Noether's theorem, the expanding universe, older teachings). Written on paper and not yet tried by a person. Results are given with 'about' and 'should'. A smooth hard floor or a laminated table works best. Cars, coins and marbles are small parts: keep them from children under five. All collisions are slow and soft, and nobody is hit. Sums recomputed in this pass: 6 and 2 metres per second, 5 divided by 3, 9 and 36 and 6 joules, 72 joules for the cricket ball, 0.77 from a 60 centimetre rebound, the 3-and-1 kilogram bounces both ways, 1.6 and 3.2, meeting points about 20 and 10 centimetres, four times the spin at half the distance, 840 joules and about 85 metres. Plain names now come first and the technical name second: bounciness number (coefficient of restitution), balance point (centre of mass), perfect bounce (elastic collision), sameness (symmetry). The Pauli and neutrino line is now its own view, separate from Poincaré's. New home checks: marble dents in flour from 10 and 40 centimetres, and a spun ruler. Reviewed 12 Dec 2026: Umaswati and Prashastapada dates now given as ranges ('between about 1,600 and 1,800 years ago', 'about 1,500 years ago'); the example that used electric charge before it was explained was replaced by a plain sharing example; the cat example no longer says 'dropped'; roots.science no longer repeats challenging.claim; Joule's thermometer wording softened.",
+  "main_investigation": "The Meeting Point of Two Cars. Join two small toy cars of the same kind with a rubber band or a hair tie looped between their fronts. Mark two start lines 30 centimetres apart on a smooth floor. First guess where the cars will meet, and say why. Hold one car at each line with a hand behind it, and lift both hands away at the same moment. The cars should run together and meet near the middle, about 15 centimetres from each start. Mark the spot. Do it three times and take the middle result. Then tape small coins to one car, as many as it takes for it to weigh about twice as much. Check on a kitchen scale if you have one. Guess again, and test. The cars should now meet about 20 centimetres from the light car's start and about 10 from the heavy car's. If the wheels stick or the band is too weak, use a thicker band and a longer gap, or make two cardboard trolleys with bottle-cap wheels. It works in any city flat and in any season. Keep faces away from the stretched band, and release slowly if you need to stop.",
   "verify": [
    "Verse and chapter numbers: Isha Upanishad, Tao Te Ching 42, Tattvartha Sutra chapter 5, Bhagavad Gita 2.16, Prashastapada on vega (needs a reader of the text).",
    "Descartes 1644, Leibniz 1686, 's Gravesande, Du Chatelet 1740, d'Alembert 1743 details; Joule and Rumford details (dates from memory, not re-checked online).",
-   "Kathak chakkar spin factor (two to three times), Pelton wheels, Sivakasi (not searched).",
+   "Kathak chakkar, Pelton wheels, Sivakasi fireworks (not searched).",
    "Noether: doctorate 1907, Göttingen from 1915, no salary and lectures under Hilbert's name, theorem published 1918, dismissed 1933 as a Jewish academic, Bryn Mawr, died 1935 aged 53 (confirmed in the earlier fact check; wording changed only).",
    "'s Gravesande's clay experiments are dated 'in the 1720s' in the card; du Châtelet's part is worded as gathering and explaining the evidence.",
    "Rumford at Munich in 1798; Thomson hearing Joule in 1847.",
    "Pauli 1930 and Cowan and Reines 1956 for the neutrino; Poincaré 1902 on energy conservation as partly a convention.",
-   "Umaswati 'roughly eighteen hundred years ago' (dates given by scholars range widely); Prashastapada 'about the 500s CE'; vega thought to fade by itself.",
    "Fossil corals some 400 million years old with roughly 400 daily ridges in a year (Wells 1963, confirmed earlier).",
    "Newton's cradle: one in, one out, explained by both ledgers together.",
    "Tea at two rupees a cup in the old book and twelve now is made up for the story.",
    "Marble in flour: from four times the height the dent should be about four times as deep; not tried, and flour dents are rough guides.",
-   "Kathak chakkars; pambaram as the Tamil name for a spinning top; Pelton-type cups in hill power stations."
+   "Pambaram as the Tamil name for a spinning top; Pelton-type cups in hill power stations.",
+   "Weight of one-rupee coins for the taped-on load: weigh the car on a kitchen scale; not tried."
   ],
   "flashcard_words": [
    "conserved",
@@ -909,7 +909,7 @@
   },
   {
    "term": "Neutrino",
-   "meaning": "A tiny particle with no electric charge, which passes through almost everything.",
+   "meaning": "A tiny, very light particle that passes through almost everything.",
    "example": "Pauli guessed in 1930 that an unseen particle carried away missing energy, and it was found in 1956.",
    "art": "A tiny dot passing through a thick wall."
   },
@@ -2353,7 +2353,7 @@
     },
     {
      "t": "truefalse",
-     "p": "A cat dropped upside down can turn herself over in the air without anything pushing her.",
+     "p": "A cat that slips and falls upside down can turn herself over in the air without anything pushing her.",
      "a": true,
      "why": "She moves the front and back of her body in turn, so the whole body's turning amount stays zero while she turns over. Spin has its own ledger.",
      "outcome": 4
@@ -2382,7 +2382,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A moving 3 kg trolley sticks to a still 3 kg trolley. Why can the pair not keep the first speed?",
+     "p": "A 3 kg trolley at 2 metres per second sticks to a still 3 kg trolley. Why does the pair slow down?",
      "why": "The speed halves because the mass doubles and momentum stays the same. If you thought nothing was wrong, you forgot that the pair is heavier.",
      "outcome": 1,
      "opts": [

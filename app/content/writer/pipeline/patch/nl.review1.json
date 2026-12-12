@@ -1,0 +1,80 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Now use the third law on moving about. When you walk, your foot presses the floor and pushes it backward. The floor pushes your foot forward, and that forward push is what moves you. You know this from slippery ground. On a wet, smooth floor the foot slips, the floor cannot be pushed back, and you get no push forward. Do not try this on purpose. A rower dips the oar and drives water towards the back of the boat. The water pushes the oar, and so the boat, towards the front. A squid draws sea water into her body and squirts it out through a narrow funnel. The water goes one way and the squid goes the other. Every swimmer, runner, bird and boat moves forward by sending something backward."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "With a grown-up beside you and nobody in front, sit on an office chair with wheels on a smooth floor and throw a heavy cushion forward. You roll a little way backward."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.14.perspectives",
+   "after": "end",
+   "item": {
+    "who": "Aryabhata, in his book the Aryabhatiya, written in 499 CE",
+    "explanation": "He wrote that a person in a boat moving forward sees the still things on the bank moving backward. He used this to say that the stars only seem to move west because the Earth turns east. It is an early Indian statement that what you see depends on how your own viewpoint is moving."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "sources.science",
+   "after": "end",
+   "item": "Aryabhata, 'Aryabhatiya', 499 CE, Gola section, on the boat and the bank."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Crash laboratories fit force sensors to both vehicles in a test crash. The forces recorded on the two sides match moment by moment. The people in the lighter vehicle are hurt more because its motion changes more, which is the second law."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Try this gently, with a grown-up beside you and a clear floor. Sit on a rolling chair, or stand on a smooth floor in socks, and throw a soft heavy ball forward. You move back a little, because the ball pushes you as you push it."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.answer",
+   "value": "The person's acceleration is 10 metres per second each second. The Earth's is about 1 divided by 1 followed by 22 zeros. So the person's is bigger by about 1 followed by 23 zeros, which is a hundred thousand billion billion times."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.explain",
+   "value": "The person's acceleration is 600 ÷ 60 = 10. The Earth's is 600 divided by 6 followed by 24 zeros, which is 1 divided by 1 followed by 22 zeros. Dividing 10 by that tiny number gives 1 followed by 23 zeros."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A snake boat in Alappuzha has close to 100 rowers; women's crews race in the Nehru Trophy Boat Race (the official 2018 results list women's categories).",
+    "The Mohist Canon and Vaisheshika vega are read by some historians as early signs of the first law; this reading is debated.",
+    "Isha Upanishad verse 1 and Tao Te Ching chapter 40 are paraphrased.",
+    "The sealed balloon test (balloon does not move) and the two-car band test are calculated and not tried by the writer; the balloon track distances in the maths problem are made up.",
+    "Thumba church, bicycle and bullock cart: told in many accounts, but a Wikipedia account says the first rockets were assembled in St Louis school; worded 'by the usual telling'. Bishop Pereira and the church land confirmed in several news accounts.",
+    "Foucault: first seen January 1851 with a 2 metre pendulum in his cellar, then the Paris Observatory, then the Panthéon with a 28 kilogram bob on a 67 metre wire; about 11 degrees an hour and about 32 hours for a full turn at Paris.",
+    "The Foucault pendulum in the new Parliament building, New Delhi (2023): a full turn in about 49 hours 59 minutes.",
+    "Thumba: Bishop Peter Bernard Pereira asking the congregation on a Sunday is the usual telling (also told by A. P. J. Abdul Kalam); Nike-Apache rocket from the United States with a French sodium payload; launch at dusk on 21 November 1963; site chosen for the magnetic equator.",
+    "Mysore rockets: Congreve's rockets used on Copenhagen (1807) and in North America (1812 to 1814); sword blades or bamboo poles as guide sticks.",
+    "Laser mirrors on the Moon were left by Apollo astronauts and Soviet robot rovers.",
+    "LVM3 lift-off mass about 640 tonnes; P. Veeramuthuvel from Villupuram.",
+    "Lepaute: Lalande's remark that she calculated from morning to night, Clairaut leaving her name out, the lunar crater Lepaute; work begun in 1757.",
+    "Tsiolkovsky nearly deaf from childhood and self-taught in Kaluga; Goddard's vacuum tests from about 1915.",
+    "Mohist line on motion and force (Needham's reading), Ibn Sina about 1020 CE on motion in a void, Philoponus about 530 CE, Buridan about 1350 CE; vega thought to wear out by itself.",
+    "Chandrasekhar aged 19 on the ship in 1930; Eddington's public attack in January 1935.",
+    "Navigation satellite clocks about 38 millionths of a second a day fast; uncorrected error of kilometres a day.",
+    "Solar sails pushed by sunlight (IKAROS 2010, LightSail 2 in 2019).",
+    "The Buddha's wording of dependent arising is given without a sutta number on purpose.",
+    "Aryabhata's boat and bank line (Aryabhatiya, Gola section 9): check the wording with a reader of the Sanskrit."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 12 Dec 2026: the 2018 find of more than a thousand iron rocket casings in a well at Nagara, Shivamogga district (and the 102 found in 2017), the range of about a kilometre and the rocket corps of thousands were confirmed (The Hindu, Guardian, Archaeology magazine, Frontline); Women's categories at the Nehru Trophy were confirmed from the official results page. The Moon-Earth balance point (about 4,670 kilometres from the Earth's centre) and the Foucault numbers were recomputed. Reviewed 12 Dec 2026: the wet-floor test and the rolling chair were made safer, a crash-test sentence that described a wall between two vehicles was corrected, Aryabhata's boat line was added to the viewpoint card, and a maths answer that was out by a factor of ten was fixed."
+  }
+ ]
+}

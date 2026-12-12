@@ -124,7 +124,7 @@
    "perspectives": [
     {
      "who": "Sarla Thakral, who earned her pilot's licence at Lahore in 1936, at the age of 21",
-     "explanation": "She flew a Gipsy Moth, a light biplane with two wings one above the other. She is remembered as the first Indian woman to fly an aeroplane alone. Her plane had a great deal of wing for its small weight, so it could leave a grass field after a short run."
+     "explanation": "She flew a Gipsy Moth, a light biplane with two wings one above the other. She is remembered as one of the first Indian women to fly an aeroplane alone. Government records name Urmila K. Parikh, in 1932, as the first Indian woman to receive a pilot's licence. Her plane had a great deal of wing for its small weight, so it could leave a grass field after a short run."
     },
     {
      "who": "Airline pilots and dispatchers today",
@@ -223,7 +223,7 @@
    "examples": [
     "A paper dart is let go at a height of 1.5 metres and lands 6 metres away. Its glide ratio is 6 divided by 1.5, which is 4.",
     "An airliner at a height of 1 kilometre with no thrust could reach a runway about 17 kilometres away in still air.",
-    "The Air Transat jet covered 12 kilometres for each kilometre of height. That is less than its best, because the pilots also had to turn and line up with the runway."
+    "The Air Transat jet covered 12 kilometres for each kilometre of height. That is less than its best, partly because the pilots also had to turn and line up with the runway."
    ],
    "perspectives": [],
    "one_view": "Glide ratios are measured in flight, and the Air Transat landing is recorded in the official accident report.",
@@ -325,7 +325,7 @@
     },
     {
      "who": "Early writers on insect flight, who used the sums for steady aeroplane wings",
-     "explanation": "With those sums, the wings of a bumblebee seemed too small for her weight. People used to joke that science proved bees cannot fly. The bees were right, and the sums were the wrong ones for a flapping wing."
+     "explanation": "With those sums, the wings of a bumblebee seemed too small for her weight. People used to joke that science proved bees cannot fly. The bees flew as they always had. The sums were the wrong ones for a flapping wing."
     }
    ],
    "art": "A flying pigeon seen from the side with the inner wing marked 'lift' and the outer wing marked 'thrust', and a small drawing of an insect wing with a swirl along the front edge.",
@@ -401,7 +401,7 @@
    ],
    "perspectives": [
     {
-     "who": "David Anderson and Scott Eberhardt, two physicists, in their 2001 book 'Understanding Flight'",
+     "who": "David Anderson, a physicist, and Scott Eberhardt, an aeronautical engineer, in their 2001 book 'Understanding Flight'",
      "explanation": "They argue that the clearest cause is the wing pushing air down and the air pushing back, by Newton's laws. In their view, talk of pressure alone leaves out why the plane stays up."
     },
     {
@@ -447,7 +447,7 @@
  "agreed": [
   {
    "text": "Every lifting wing leaves two trailing swirls of air behind it, and they can last for minutes.",
-   "evidence": "The swirls are seen when a jet flies through thin cloud or coloured smoke, and they are measured by instruments at airports. Air traffic controllers keep a set gap, often several kilometres, behind a heavy aircraft so that the next plane does not fly into them."
+   "evidence": "Two long swirls of air trail behind a jet. They show up in thin cloud and in coloured smoke, and instruments at airports measure them. So air traffic controllers keep a gap, often several kilometres, behind a heavy aircraft. That way the next plane does not fly into the swirls."
   },
   {
    "text": "A plane flying within about one wingspan of the ground or the sea gets extra lift and less drag.",
@@ -465,7 +465,7 @@
  "challenging": [
   {
    "claim": "Lift is best explained by a difference in air pressure alone, with no need to speak of air being sent downward.",
-   "who": "Many textbooks and pilot manuals, against physicists such as David Anderson and Scott Eberhardt",
+   "who": "Many textbooks and pilot manuals, against writers such as David Anderson and Scott Eberhardt",
    "for": "Gauges along a wing show lower pressure on top and higher pressure beneath. The difference, added up over the wing, is exactly the lift. The pressure account gives numbers that designers use.",
    "against": "Pressure differences are part of the flow, so they do not say why the flow bends. Newton's laws say that an upward force on the wing must come with a downward push on the air. Both accounts are correct. The argument is about which one a learner should meet first.",
    "status": "debated",
@@ -690,17 +690,14 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: the four forces, what lift is, drag, speed, wing area and air density, wing loading, runways and Leh, the airliner sum, tilt and stall, camber, flaps, glide ratio, engines, the heavier glider, wing outlines, size, flapping, balloons, wings that push other ways, the speed of sound, the three explanations, vimanas). Written on paper and not yet tried by a person. The main test uses A4 paper, paper clips and tape in a clear room or corridor at least 5 metres long, with no flame, no mains electricity and no hot water. Planes are thrown only along the room, away from people and windows, and never towards a face. Paper clips are small parts: count them back in, and keep them away from children under 5. The old line about holding a hand out of a bus window is removed as unsafe, and a postcard held while walking is used. Earlier fact checks (11 Dec 2026) confirmed Sarla Thakral 1936, Mary Jackson 1958, Air Transat 236 on 24 August 2001 (close to 120 km, all 306 survived), the 1974 Vymanika Shastra study, Leh air at about seven-tenths, and air at 11 km at about three-tenths. Numbers recomputed in this pass: 690,000 newtons, about 85 tonnes of air a second at about 8 metres per second, 170 grams and 570 kilograms for each square metre, one-fifth faster at Leh (1.2 x 1.2 x 0.7 = 1.0), 40,000 newtons of thrust, 0.95 kilograms for a cubic metre of air at 100 degrees, 700 kilograms for the balloon.",
+  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: the four forces, what lift is, drag, speed, wing area and air density, wing loading, runways and Leh, the airliner sum, tilt and stall, camber, flaps, glide ratio, engines, the heavier glider, wing outlines, size, flapping, balloons, wings that push other ways, the speed of sound, the three explanations, vimanas). Written on paper and not yet tried by a person. The main test uses A4 paper, paper clips and tape in a clear room or corridor at least 5 metres long, with no flame, no mains electricity and no hot water. Planes are thrown only along the room, away from people and windows, and never towards a face. Paper clips are small parts: count them back in, and keep them away from children under 5. The old line about holding a hand out of a bus window is removed as unsafe, and a postcard held while walking is used. Earlier fact checks (11 Dec 2026) confirmed Sarla Thakral 1936, Mary Jackson 1958, Air Transat 236 on 24 August 2001 (close to 120 km, all 306 survived), the 1974 Vymanika Shastra study, Leh air at about seven-tenths, and air at 11 km at about three-tenths. Numbers recomputed in this pass: 690,000 newtons, about 85 tonnes of air a second at about 8 metres per second, 170 grams and 570 kilograms for each square metre, one-fifth faster at Leh (1.2 x 1.2 x 0.7 = 1.0), 40,000 newtons of thrust, 0.95 kilograms for a cubic metre of air at 100 degrees, 700 kilograms for the balloon. Fact check 12 Dec 2026: Sarla Thakral checked (Wikipedia, Government of India aviation timeline, Google doodle notes): she earned her A licence and flew solo in a Gipsy Moth in 1936 at 21, but Urmila K. Parikh is named by the Government of India as the first Indian woman licensed (1932), so the card now says 'one of the first' and names both. Lachmann's idea after a stall crash and hospital stay in 1917 and the Handley Page slot of 1919 to 1921 were confirmed (Handley Page history, Science Museum, Centennial of Flight). Scott Eberhardt is an aeronautical engineer, so the card no longer calls him a physicist. Reviewed 12 Dec 2026: agreed.evidence made plainer; two worksheet items that repeated the quiz were replaced.",
   "main_investigation": "The Heavy Plane. Fold three dart planes from A4 paper with exactly the same folds, and tape over each nose so that it is blunt. Mark a launch line on the floor with tape, and lay a measuring tape along the room. Plane 1 has no clip. Plane 2 has one paper clip on the nose. Plane 3 has two. First guess what the clips will do, and say why. Throw each plane five times gently and five times firmly, from the same line and from shoulder height, straight along the room. Mark each landing and write down the middle distance for each case. Expect the clipped planes to dive early on a gentle throw, and to fly nearly as far as the plain one on a firm throw. If a clipped plane dives even on a firm throw, slide the clips back a little along the body, because the clips have moved the balance point forward. Then work out the glide ratio of your best throw: the distance flown divided by the height of your hand. Optional extra: walk steadily along a clear corridor holding a postcard bent into a gentle curve. Tilt it a little, then more, and notice the push on your hand and the flutter when it is tilted too far. Never run, never walk backwards and never do this near other people.",
   "verify": [
    "Brihadaranyaka Upanishad 3.7.2 and Zhuangzi chapter 1 are paraphrased.",
    "A paper dart's glide ratio of about 3 to 5 is an expectation, not tried; each family should measure its own.",
    "The card-wing walk (activity 1) gives a small push at walking speed and has not been tried; it may feel weak.",
-   "Sarla Thakral: licence at Lahore in 1936 aged 21, Gipsy Moth, 'first Indian woman to fly an aeroplane alone' (some sources say first to earn a licence; Urmila Parikh is also named for 1932).",
    "Mary Jackson needed special leave from the City of Hampton to attend classes at the then-segregated Hampton High School; the card says 'special permission from the city'.",
-   "Lachmann's idea of the slot after a crash in 1917, and the Handley Page and Lachmann dates (about 1918 to 1921).",
    "Lilienthal 'about two thousand glides'; Katharine Wright's part (teacher, support, later business help).",
-   "Northern bald ibis V-formation study, Portugal and others, Nature 2014.",
    "Great Indian bustard male of about 15 kilograms; house crow about 300 grams.",
    "Talpade 1895: claim only, no record from the time; wording should stay 'unproven'.",
    "Vymanika Shastra: Pandit Subbaraya Shastry, dictated about 1900 to 1922, attributed to Bharadvaja; five authors of the 1974 study; the cone-shaped craft named in the example is the Shakuna or Sundara design, check which.",
@@ -2178,18 +2175,18 @@
     },
     {
      "t": "write",
-     "p": "A friend says the engines of a plane hold it up. What would you say?",
+     "p": "Wings hold a plane up. Why does it still need engines? What if the thrust stopped?",
      "lines": 3,
-     "a": "The wings make the lift that holds the plane up. The engines push the plane forward, and the forward speed makes the wings work.",
-     "why": "A strong answer separates lift from thrust and says where each comes from.",
+     "a": "The engines make thrust, which pushes the plane forward against drag. If the thrust stopped, drag would slow the plane. Air would then flow past the wings more slowly, so the lift would fall and the plane would start to glide down.",
+     "why": "A strong answer says that thrust only has to match drag, and that lift needs air moving past the wings.",
      "outcome": 5
     },
     {
      "t": "write",
-     "p": "Why does a paper plane with two clips on the nose need to be thrown harder than a plain one?",
+     "p": "Two paper planes have the same wings, but weigh 5 and 8 grams. Which needs more speed, and how much more?",
      "lines": 3,
-     "a": "It is heavier, so it needs more lift to stay up. Lift grows with speed, so it needs a firmer throw to fly as far.",
-     "why": "A strong answer links weight, lift and speed.",
+     "a": "The 8 gram plane. It is 1.6 times as heavy, and the speed needed grows with the square root of the weight. The square root of 1.6 is about 1.26, so it needs about a quarter more speed.",
+     "why": "Lift grows with the square of the speed, so more weight needs more speed, but only by the square root.",
      "outcome": 2
     },
     {
@@ -2318,7 +2315,7 @@
       "A wandering albatross",
       "A sailplane"
      ],
-     "why": "A paper dart has about 4, an airliner about 17 and an albatross about 20. A good sailplane can have 40 or more.",
+     "why": "A paper dart has the lowest ratio, only a few. An airliner has about 17 and a wandering albatross about 20. A good sailplane can have 40 or more.",
      "outcome": 4
     },
     {

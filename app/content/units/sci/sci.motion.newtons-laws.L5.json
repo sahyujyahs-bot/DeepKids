@@ -153,7 +153,7 @@
    "concept": "To walk, row or swim, you push something backward, and it pushes you forward",
    "status": "defined",
    "definition": "Anything that moves itself along does so by pushing something else backward. The forward push it receives is the partner of that backward push.",
-   "description": "Now use the third law on moving about. When you walk, your foot presses the floor and pushes it backward. The floor pushes your foot forward, and that forward push is what moves you. You can check this on a wet bathroom floor. The foot slips, the floor cannot be pushed back, and you get no push forward. A rower dips the oar and drives water towards the back of the boat. The water pushes the oar, and so the boat, towards the front. A squid draws sea water into her body and squirts it out through a narrow funnel. The water goes one way and the squid goes the other. Every swimmer, runner, bird and boat moves forward by sending something backward.",
+   "description": "Now use the third law on moving about. When you walk, your foot presses the floor and pushes it backward. The floor pushes your foot forward, and that forward push is what moves you. You know this from slippery ground. On a wet, smooth floor the foot slips, the floor cannot be pushed back, and you get no push forward. Do not try this on purpose. A rower dips the oar and drives water towards the back of the boat. The water pushes the oar, and so the boat, towards the front. A squid draws sea water into her body and squirts it out through a narrow funnel. The water goes one way and the squid goes the other. Every swimmer, runner, bird and boat moves forward by sending something backward.",
    "examples": [
     "On Punnamada Lake in Alappuzha, a snake boat carries close to a hundred rowers. All the paddles push water backward on the same beat, and the boat is driven forward.",
     "A fish sweeps her tail from side to side and sends water backward. A frog kicks water backward with both hind feet.",
@@ -175,7 +175,7 @@
    "definition": "A thing cannot change its own motion by pushing on itself. If nothing else is within reach, it must push away a part of itself or something it carries.",
    "description": "What if there is no floor, no water and no air to push on? Picture an astronaut floating a few metres from the space station, with nothing in reach. She can wave her arms and kick her legs. Her middle stays exactly where it is, because nothing outside her is pushing on her. Now suppose she holds a spanner with a mass of 1 kilogram. She throws it away from the station at 5 metres per second. While her hand pushes the spanner one way, the spanner pushes her hand the other way. She has 80 times the mass of the spanner, so she gains only one-eightieth of its speed. That is about 6 centimetres per second. Slowly, she drifts back to the station.",
    "examples": [
-    "Sit on an office chair with wheels on a smooth floor and throw a heavy cushion forward. You roll a little way backward.",
+    "With a grown-up beside you and nobody in front, sit on an office chair with wheels on a smooth floor and throw a heavy cushion forward. You roll a little way backward.",
     "A garden sprinkler spins because the water it squirts one way pushes each arm the other way.",
     "Spacecraft turn and nudge themselves along with small puffs of gas from nozzles called thrusters."
    ],
@@ -286,6 +286,10 @@
     {
      "who": "Ernst Mach, an Austrian physicist, in 1883, and later Albert Einstein",
      "explanation": "Mach argued that the water curves because it turns compared with all the matter in the universe, such as the distant stars. Empty space, he said, does nothing. The idea helped Einstein. What finally makes one viewpoint steady and another not has never been fully settled."
+    },
+    {
+     "who": "Aryabhata, in his book the Aryabhatiya, written in 499 CE",
+     "explanation": "He wrote that a person in a boat moving forward sees the still things on the bank moving backward. He used this to say that the stars only seem to move west because the Earth turns east. It is an early Indian statement that what you see depends on how your own viewpoint is moving."
     }
    ],
    "art": "A bus braking, drawn twice: from the road, where the ball keeps going straight, and from inside the bus, where the ball seems to be pushed forward.",
@@ -418,7 +422,7 @@
   },
   {
    "text": "In a crash between a heavy vehicle and a light one, the two forces are equal at every instant.",
-   "evidence": "Crash laboratories fit sensors to both vehicles and to a wall between them. The force recorded on each side matches moment by moment. The people in the lighter vehicle are hurt more because its motion changes more, which is the second law."
+   "evidence": "Crash laboratories fit force sensors to both vehicles in a test crash. The forces recorded on the two sides match moment by moment. The people in the lighter vehicle are hurt more because its motion changes more, which is the second law."
   },
   {
    "text": "People standing on a force plate push down with more than their weight for a moment just before they jump.",
@@ -652,15 +656,15 @@
    "Roddam Narasimha, 'Rockets in Mysore and Britain, 1750-1850 A.D.', National Aeronautical Laboratory, Bengaluru (1985).",
    "A. P. J. Abdul Kalam with Arun Tiwari, 'Wings of Fire' (1999) and 'Ignited Minds' (2002), on the church at Thumba and Bishop Peter Bernard Pereira.",
    "Joseph Needham, 'Science and Civilisation in China', volume 4, part 1 (1962), on the Mohist Canon and motion.",
-   "Jérôme Lalande, 'Bibliographie astronomique' (1803), on Nicole-Reine Lepaute's part in the comet calculation."
+   "Jérôme Lalande, 'Bibliographie astronomique' (1803), on Nicole-Reine Lepaute's part in the comet calculation.",
+   "Aryabhata, 'Aryabhatiya', 499 CE, Gola section, on the boat and the bank."
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: force and net force, the first law, the second law, the third law, why pairs do not cancel, the book on the table, equal forces and unequal changes, gravity pairs, walking and rowing, nothing to push on, the balloon, the rocket, Mysore, Thumba, the steady viewpoint, Foucault, predictions, before Newton, where the laws stop, push and push back). Written on paper and not yet tried by a person. The Balloon Track uses balloons, thread, a drinking straw, tape and a clothes peg, with no flame, no mains electricity and no hot water. A burst balloon is a choking risk: a grown-up picks up every piece at once and keeps pieces from children under 8. Check for latex allergy and use a non-latex balloon if needed. The old single card on India's rockets is now two cards. The Mysore card names the rockets as weapons and acknowledges the harm. The Thumba card credits the Bishop of Trivandrum (Peter Bernard Pereira) and the fishing families, 'by the usual telling', and keeps only the bicycle (the bullock cart photograph commonly shown is from a 1981 satellite, so it is left out). A Foucault card is new. Sums recomputed in this pass: 60/40 and 60/60 for the skaters, 1 x 5 / 80 = 0.0625 metres per second for the astronaut, thrust 1,800,000, weight 981,000, net 819,000 newtons and 8.19 metres per second each second for the rocket, Paris pendulum 11.3 degrees an hour and 31.8 hours, Delhi about 50 hours.",
+  "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: force and net force, the first law, the second law, the third law, why pairs do not cancel, the book on the table, equal forces and unequal changes, gravity pairs, walking and rowing, nothing to push on, the balloon, the rocket, Mysore, Thumba, the steady viewpoint, Foucault, predictions, before Newton, where the laws stop, push and push back). Written on paper and not yet tried by a person. The Balloon Track uses balloons, thread, a drinking straw, tape and a clothes peg, with no flame, no mains electricity and no hot water. A burst balloon is a choking risk: a grown-up picks up every piece at once and keeps pieces from children under 8. Check for latex allergy and use a non-latex balloon if needed. The old single card on India's rockets is now two cards. The Mysore card names the rockets as weapons and acknowledges the harm. The Thumba card credits the Bishop of Trivandrum (Peter Bernard Pereira) and the fishing families, 'by the usual telling', and keeps only the bicycle (the bullock cart photograph commonly shown is from a 1981 satellite, so it is left out). A Foucault card is new. Sums recomputed in this pass: 60/40 and 60/60 for the skaters, 1 x 5 / 80 = 0.0625 metres per second for the astronaut, thrust 1,800,000, weight 981,000, net 819,000 newtons and 8.19 metres per second each second for the rocket, Paris pendulum 11.3 degrees an hour and 31.8 hours, Delhi about 50 hours. Fact check 12 Dec 2026: the 2018 find of more than a thousand iron rocket casings in a well at Nagara, Shivamogga district (and the 102 found in 2017), the range of about a kilometre and the rocket corps of thousands were confirmed (The Hindu, Guardian, Archaeology magazine, Frontline); Women's categories at the Nehru Trophy were confirmed from the official results page. The Moon-Earth balance point (about 4,670 kilometres from the Earth's centre) and the Foucault numbers were recomputed. Reviewed 12 Dec 2026: the wet-floor test and the rolling chair were made safer, a crash-test sentence that described a wall between two vehicles was corrected, Aryabhata's boat line was added to the viewpoint card, and a maths answer that was out by a factor of ten was fixed.",
   "main_investigation": "The Balloon Track. Tie about 5 metres of smooth thread tightly between two heavy chairs at waist height, and hang a bright paper flag on the thread so that everyone can see it. Slide a drinking straw onto the thread before you tie the second end. Tape a balloon along the straw with its nozzle pointing back along the thread. Blow up the balloon and hold the nozzle shut with a clothes peg. First guess what each test will do, and say why. Test A: with the peg still on, let go of the balloon. It should not move. Test B: take the peg off. The balloon should shoot along the thread, and a strip of tissue paper held just behind the nozzle should blow backward. Measure how far the balloon goes. Test C: blow the balloon up bigger, measuring round it with a piece of string, and measure again. Test D: tape two coins to the straw and run it again. Do each test three times and write down the middle distance. If the straw sticks, pull the thread tighter, rub the thread with a little candle wax, or use a thinner thread. If the balloon swings sideways, tape it more firmly along the straw. Safety: keep faces away from the nozzle, walk round the thread and never through it, and never aim a balloon at anyone.",
   "verify": [
-   "The sums: skaters 1.5 and 1.0 metres per second, mosquito and bus ratio, Earth's acceleration, Earth-Moon force and the 4,670 kilometre point, astronaut 0.06 metres per second, rocket thrust 1.8 million newtons and about 8 metres per second each second (recomputed by program).",
-   "A snake boat in Alappuzha has close to 100 rowers, and women's teams row in some races.",
+   "A snake boat in Alappuzha has close to 100 rowers; women's crews race in the Nehru Trophy Boat Race (the official 2018 results list women's categories).",
    "The Mohist Canon and Vaisheshika vega are read by some historians as early signs of the first law; this reading is debated.",
    "Isha Upanishad verse 1 and Tao Te Ching chapter 40 are paraphrased.",
    "The sealed balloon test (balloon does not move) and the two-car band test are calculated and not tried by the writer; the balloon track distances in the maths problem are made up.",
@@ -668,8 +672,8 @@
    "Foucault: first seen January 1851 with a 2 metre pendulum in his cellar, then the Paris Observatory, then the Panthéon with a 28 kilogram bob on a 67 metre wire; about 11 degrees an hour and about 32 hours for a full turn at Paris.",
    "The Foucault pendulum in the new Parliament building, New Delhi (2023): a full turn in about 49 hours 59 minutes.",
    "Thumba: Bishop Peter Bernard Pereira asking the congregation on a Sunday is the usual telling (also told by A. P. J. Abdul Kalam); Nike-Apache rocket from the United States with a French sodium payload; launch at dusk on 21 November 1963; site chosen for the magnetic equator.",
-   "Mysore rockets: range 'a kilometre or more', 'thousands of rocket soldiers', sword blades or bamboo poles as guide sticks, the 2018 find of over a thousand casings in a well in Shivamogga district, Roddam Narasimha's study, Congreve's rockets used on Copenhagen (1807) and in North America (1812 to 1814).",
-   "Laser mirrors on the Moon were left by Apollo astronauts and Soviet robot rovers; the card no longer mentions Chandrayaan-3 here.",
+   "Mysore rockets: Congreve's rockets used on Copenhagen (1807) and in North America (1812 to 1814); sword blades or bamboo poles as guide sticks.",
+   "Laser mirrors on the Moon were left by Apollo astronauts and Soviet robot rovers.",
    "LVM3 lift-off mass about 640 tonnes; P. Veeramuthuvel from Villupuram.",
    "Lepaute: Lalande's remark that she calculated from morning to night, Clairaut leaving her name out, the lunar crater Lepaute; work begun in 1757.",
    "Tsiolkovsky nearly deaf from childhood and self-taught in Kaluga; Goddard's vacuum tests from about 1915.",
@@ -678,7 +682,7 @@
    "Navigation satellite clocks about 38 millionths of a second a day fast; uncorrected error of kilometres a day.",
    "Solar sails pushed by sunlight (IKAROS 2010, LightSail 2 in 2019).",
    "The Buddha's wording of dependent arising is given without a sutta number on purpose.",
-   "Halley's comet due again in 2061."
+   "Aryabhata's boat and bank line (Aryabhatiya, Gola section 9): check the wording with a reader of the Sanskrit."
   ],
   "flashcard_words": [
    "force",
@@ -2690,7 +2694,7 @@
   "Swimmers at the pool push the water backward with their hands and feet. Watch a swimmer and see the water pushed back as she moves forward.",
   "A squid squirts water out of her body to zip through the sea. A fish sweeps her tail from side to side and pushes water behind her.",
   "A garden sprinkler turns as water leaves its arms. Watch one and see that the water goes one way and the arm goes the other.",
-  "Try this gently. Stand on a smooth floor in socks and throw a soft heavy ball forward. You slide back a little, because the ball pushes you as you push it."
+  "Try this gently, with a grown-up beside you and a clear floor. Sit on a rolling chair, or stand on a smooth floor in socks, and throw a soft heavy ball forward. You move back a little, because the ball pushes you as you push it."
  ],
  "spotted": [
   {
@@ -2796,8 +2800,8 @@
   },
   {
    "problem": "Gravity pulls a person of 60 kilograms down with close to 600 newtons. The Earth has a mass of about 6 followed by 24 zeros kilograms. Say, without a full calculation, how much smaller the Earth's acceleration is than the person's.",
-   "answer": "The person has 10 metres per second each second. The Earth has close to 100 followed by 24 zeros less than that: roughly one in ten thousand billion billion.",
-   "explain": "The person's acceleration is 600 ÷ 60 = 10. The Earth's is 600 divided by 6 followed by 24 zeros, which is about 1 followed by 22 zeros in the bottom, so it is tiny.",
+   "answer": "The person's acceleration is 10 metres per second each second. The Earth's is about 1 divided by 1 followed by 22 zeros. So the person's is bigger by about 1 followed by 23 zeros, which is a hundred thousand billion billion times.",
+   "explain": "The person's acceleration is 600 ÷ 60 = 10. The Earth's is 600 divided by 6 followed by 24 zeros, which is 1 divided by 1 followed by 22 zeros. Dividing 10 by that tiny number gives 1 followed by 23 zeros.",
    "math_unit": "math.measurement-basics.estimation-and-precision.L5",
    "context": "This problem compares how equal forces move a person and the Earth.",
    "why_maths": "Dividing the same number by a huge mass gives a tiny number, which is why we never see the Earth move."

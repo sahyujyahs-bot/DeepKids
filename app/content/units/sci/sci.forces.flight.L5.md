@@ -108,7 +108,7 @@ A wing that must carry more has one easy way to get more lift. It can go faster.
 - e.g. The same jet uses more runway with full tanks and every seat taken than it does half empty.
 - e.g. Flights from Leh usually leave early in the morning, when the air is cold and therefore denser.
 - e.g. A light two-seat training plane lifts off at well under 100 kilometres per hour after a few hundred metres.
-- **Sarla Thakral, who earned her pilot's licence at Lahore in 1936, at the age of 21:** She flew a Gipsy Moth, a light biplane with two wings one above the other. She is remembered as the first Indian woman to fly an aeroplane alone. Her plane had a great deal of wing for its small weight, so it could leave a grass field after a short run.
+- **Sarla Thakral, who earned her pilot's licence at Lahore in 1936, at the age of 21:** She flew a Gipsy Moth, a light biplane with two wings one above the other. She is remembered as one of the first Indian women to fly an aeroplane alone. Government records name Urmila K. Parikh, in 1932, as the first Indian woman to receive a pilot's licence. Her plane had a great deal of wing for its small weight, so it could leave a grass field after a short run.
 - **Airline pilots and dispatchers today:** Before every flight they are given the weight of the passengers, bags and fuel, and the temperature and height of the airport. From these they work out the take-off speed and the length of runway needed. A hot day or a high airport can mean leaving some load behind.
 ### How 70 tonnes stays up: the wings send about 85 tonnes of air downward every second · *defined*
 **Definition:** The lift on a wing equals the mass of air it sends down each second, multiplied by the downward speed it gives that air.
@@ -149,7 +149,7 @@ A wing shaped for cruising at 840 kilometres per hour is a poor wing for landing
 Switch off thrust, and a plane does not drop like a stone. It glides forward and downward along a long slope. The glide ratio says how gentle the slope is. A plane with a glide ratio of 17 travels 17 metres forward for each metre of height lost. The glide ratio is also the lift divided by the drag, so it measures how good a wing is. An airliner's is about 17. A slender racing glider reaches 40 or more. A wandering albatross manages about 20. In August 2001 an Air Transat jet with 306 people on board ran out of fuel over the Atlantic Ocean. From about 10 kilometres up, the pilots glided close to 120 kilometres and landed safely on an island in the Azores.
 - e.g. A paper dart is let go at a height of 1.5 metres and lands 6 metres away. Its glide ratio is 6 divided by 1.5, which is 4.
 - e.g. An airliner at a height of 1 kilometre with no thrust could reach a runway about 17 kilometres away in still air.
-- e.g. The Air Transat jet covered 12 kilometres for each kilometre of height. That is less than its best, because the pilots also had to turn and line up with the runway.
+- e.g. The Air Transat jet covered 12 kilometres for each kilometre of height. That is less than its best, partly because the pilots also had to turn and line up with the runway.
 ### Engines do not hold a plane up: they push it forward against drag · *defined*
 **Definition:** Thrust is the forward push on a plane that comes from sending air or hot gas backward. In steady level flight, thrust has only to equal drag.
 
@@ -190,7 +190,7 @@ A plane keeps its two jobs apart. The wings lift, and the engines push. A bird d
 - e.g. A hovering sunbird at a hibiscus flower beats her wings many times each second, tilting them on each stroke.
 - e.g. A Brahminy kite circling on rising hot air hardly flaps at all. The rising air supplies what flapping would.
 - **Charles Ellington and his team at the University of Cambridge, in a study of hawkmoths printed in 1996:** They flew moths in a wind tunnel with smoke, and built a large model of a flapping wing. They saw a swirl of air staying on the front edge of the wing through each downstroke. The swirl explained lift that the usual sums for aeroplane wings could not.
-- **Early writers on insect flight, who used the sums for steady aeroplane wings:** With those sums, the wings of a bumblebee seemed too small for her weight. People used to joke that science proved bees cannot fly. The bees were right, and the sums were the wrong ones for a flapping wing.
+- **Early writers on insect flight, who used the sums for steady aeroplane wings:** With those sums, the wings of a bumblebee seemed too small for her weight. People used to joke that science proved bees cannot fly. The bees flew as they always had. The sums were the wrong ones for a flapping wing.
 ### A balloon stays up in a different way: it floats, as a boat does · *defined*
 **Definition:** Upthrust is the upward push on anything that sits in a liquid or a gas. A balloon floats when it weighs less than the air it pushes aside.
 
@@ -222,7 +222,7 @@ This lesson has explained lift by the air a wing sends downward. There are two o
 - e.g. Smoke trails in a wind tunnel bend downward behind a lifting wing. That shows the first description.
 - e.g. Rows of small pressure gauges on a test wing read low on top and high beneath. That shows the second.
 - e.g. Many school books say that the air over the top must catch up with the air underneath, and so goes faster. Wind tunnel films show this is false. The air over the top arrives well before the air underneath.
-- **David Anderson and Scott Eberhardt, two physicists, in their 2001 book 'Understanding Flight':** They argue that the clearest cause is the wing pushing air down and the air pushing back, by Newton's laws. In their view, talk of pressure alone leaves out why the plane stays up.
+- **David Anderson, a physicist, and Scott Eberhardt, an aeronautical engineer, in their 2001 book 'Understanding Flight':** They argue that the clearest cause is the wing pushing air down and the air pushing back, by Newton's laws. In their view, talk of pressure alone leaves out why the plane stays up.
 - **Doug McLean, an aerodynamics engineer who worked at Boeing, in his 2012 book 'Understanding Aerodynamics':** He argues that the downward turning and the pressure difference each cause the other, all at once. The flow is one whole. Picking either as 'the' cause gives learners a wrong picture.
 - **Martin Kutta in Germany in 1902 and Nikolai Zhukovsky in Russia in 1906:** Each worked out a formula that gives the lift from the circulation around a wing. Wings are still designed with it. The formula does not say why the circulation takes the strength it does. That part needs the stickiness of air at the wing's sharp back edge.
 ### Flying chariots in India's old stories, and what a test of one text found · *debated*
@@ -237,7 +237,7 @@ People dreamed of flying long before anyone built a wing. The Ramayana tells of 
 - **H. S. Mukunda and four colleagues at the Indian Institute of Science, in a study printed in 1974:** They respected the text enough to work through its designs. They found that the shapes and engines described go against what is measured about lift, drag and thrust. They concluded that the text was composed between 1900 and 1922. No remains of any ancient aircraft have been found.
 
 ## Mostly agreed
-- Every lifting wing leaves two trailing swirls of air behind it, and they can last for minutes. *How we know:* The swirls are seen when a jet flies through thin cloud or coloured smoke, and they are measured by instruments at airports. Air traffic controllers keep a set gap, often several kilometres, behind a heavy aircraft so that the next plane does not fly into them.
+- Every lifting wing leaves two trailing swirls of air behind it, and they can last for minutes. *How we know:* Two long swirls of air trail behind a jet. They show up in thin cloud and in coloured smoke, and instruments at airports measure them. So air traffic controllers keep a gap, often several kilometres, behind a heavy aircraft. That way the next plane does not fly into the swirls.
 - A plane flying within about one wingspan of the ground or the sea gets extra lift and less drag. *How we know:* Pilots feel a plane 'float' just before touchdown, and flight tests measure the effect. The surface below stops the air from being sent downward so freely, and weakens the swirls at the tips. Pelicans and other sea birds use this by gliding just above the waves.
 - Birds flying in a V formation use less effort than birds flying alone. *How we know:* In a study printed in 2014, researchers fitted small recorders to northern bald ibises who had been trained to follow a light aircraft. Each bird flew where the air rising off the wing tip of the bird ahead gave extra lift. Each also timed the wingbeats to match.
 - Ice or frost on a wing can cut its lift sharply, though it adds very little weight. *How we know:* Wind tunnel tests show that a layer as rough as sandpaper on top of a wing makes the air break away early. The wing then stalls at a smaller angle. For this reason aircraft in cold places are sprayed clean before take-off.
@@ -247,7 +247,7 @@ People dreamed of flying long before anyone built a wing. The Ramayana tells of 
 *What people believed before:* People thought a machine would have to flap its wings to fly, because every flyer they had seen flapped. Cayley saw that lifting and pushing could be two separate jobs. Gliders and wind tunnels then showed that a fixed wing lifts whenever air moves past it.
 
 ## Challenging perspectives
-- **Lift is best explained by a difference in air pressure alone, with no need to speak of air being sent downward.** (Many textbooks and pilot manuals, against physicists such as David Anderson and Scott Eberhardt; *debated*)  
+- **Lift is best explained by a difference in air pressure alone, with no need to speak of air being sent downward.** (Many textbooks and pilot manuals, against writers such as David Anderson and Scott Eberhardt; *debated*)  
   For: Gauges along a wing show lower pressure on top and higher pressure beneath. The difference, added up over the wing, is exactly the lift. The pressure account gives numbers that designers use.  
   Against: Pressure differences are part of the flow, so they do not say why the flow bends. Newton's laws say that an upward force on the wing must come with a downward push on the air. Both accounts are correct. The argument is about which one a learner should meet first.
 - **The steady-flow sums that work for a jumbo jet also explain how an insect or a hummingbird stays up.** (Early writers on animal flight, against researchers such as Charles Ellington, whose hawkmoth study was printed in 1996; *rejected*)  
@@ -582,10 +582,10 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    **Answer:** Stall → A sudden loss of lift at too big a tilt; Glide ratio → Distance forward for each metre fallen; Wing loading → Weight carried on each square metre of wing; Drag → The air's push against the way a plane moves. *Why:* These four words describe how a wing works.
 7. (order) Put these in order of speed needed to stay up, from least to most. All have the same wing area. They weigh:  
    **Answer:** ['A 20 gram paper plane', 'A 2 kilogram model plane', 'A 600 kilogram light aircraft', 'A 70,000 kilogram airliner']. *Why:* A heavier plane needs more lift, so it needs more speed from the same wing. Real big planes have much bigger wings, but still need more speed.
-8. (write) A friend says the engines of a plane hold it up. What would you say?  
-   **Answer:** The wings make the lift that holds the plane up. The engines push the plane forward, and the forward speed makes the wings work.. *Why:* A strong answer separates lift from thrust and says where each comes from.
-9. (write) Why does a paper plane with two clips on the nose need to be thrown harder than a plain one?  
-   **Answer:** It is heavier, so it needs more lift to stay up. Lift grows with speed, so it needs a firmer throw to fly as far.. *Why:* A strong answer links weight, lift and speed.
+8. (write) Wings hold a plane up. Why does it still need engines? What if the thrust stopped?  
+   **Answer:** The engines make thrust, which pushes the plane forward against drag. If the thrust stopped, drag would slow the plane. Air would then flow past the wings more slowly, so the lift would fall and the plane would start to glide down.. *Why:* A strong answer says that thrust only has to match drag, and that lift needs air moving past the wings.
+9. (write) Two paper planes have the same wings, but weigh 5 and 8 grams. Which needs more speed, and how much more?  
+   **Answer:** The 8 gram plane. It is 1.6 times as heavy, and the speed needed grows with the square root of the weight. The square root of 1.6 is about 1.26, so it needs about a quarter more speed.. *Why:* Lift grows with the square of the speed, so more weight needs more speed, but only by the square root.
 10. (draw) Draw a plane in level flight with four arrows: lift, weight, thrust and drag. Label each.  
    **Answer:** A plane with lift up from the wings, weight down, thrust forward and drag backward, with each arrow labelled.. *Why:* Lift is up, weight is down, drag is back and thrust is forward.
 11. (perspective) Is the lift of a wing best explained by pressure or by air turned downward?  
@@ -612,7 +612,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    Options: To look better / To carry more passengers / To handle the fast air near the speed of sound / To keep the engines cool  
    **Answer:** To handle the fast air near the speed of sound. *Why:* Near the speed of sound, air flowing over a straight wing forms a shock wave and the drag rises steeply. A swept wing delays this.
 5. (order) Put these in order of glide ratio, from the smallest to the biggest.  
-   **Answer:** ['A paper dart', 'An airliner', 'A wandering albatross', 'A sailplane']. *Why:* A paper dart has about 4, an airliner about 17 and an albatross about 20. A good sailplane can have 40 or more.
+   **Answer:** ['A paper dart', 'An airliner', 'A wandering albatross', 'A sailplane']. *Why:* A paper dart has the lowest ratio, only a few. An airliner has about 17 and a wandering albatross about 20. A good sailplane can have 40 or more.
 6. (match) Match each thing with its job.  
    **Answer:** Flap → Makes the wing larger and with more curve for slow flight; Winglet → Cuts the swirl of air at a wing tip; Propeller → Pushes air backward; Camber → A gentle curve along a wing. *Why:* Each part changes how air flows over a wing.
 7. (sort) Sort each by whether it is held up mainly by wings or by upthrust.  
