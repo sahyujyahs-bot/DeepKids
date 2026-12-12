@@ -1,15 +1,15 @@
 [
  {
   "id": "dog",
-  "name": "Dog face",
+  "name": "Fold a dog face",
   "level": 1,
   "col": "soil",
   "paper": "diamond",
-  "need": "1 square of paper, a pen",
-  "about": "A dog's face with two floppy ears. Three folds, and then you draw the face.",
+  "need": "1 paper square, about 15 cm wide, and a pen",
+  "about": "You will fold a dog's face with two floppy ears. You fold three times, then draw the eyes and nose with a pen. It takes about five minutes. The dog is a flat face that you can keep or stick on a wall. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "Put the paper down like a diamond, with one corner pointing at you and the white side up. Fold the top corner down to the bottom corner. Press along the fold with your finger.",
+    "t": "Put the square on the table like a diamond, with one corner pointing at you and the white side up. Fold the top corner down to the bottom corner, towards you, along the dashed line. Press the crease firmly with your finger. Now you have a triangle. Its long folded edge is at the top and its point is at the bottom. If the corners do not meet, open it and try again.",
     "f": [
      {
       "a": [
@@ -28,7 +28,7 @@
     ]
    },
    {
-    "t": "Fold the left corner down, and then the right corner down. These are the two ears. They do not have to match exactly.",
+    "t": "Fold the left corner down along the short dashed line, towards you. Then fold the right corner down the same way. Press both creases. These are the two floppy ears. Now the ears point down over the face. The two ears do not have to match exactly.",
     "f": [
      {
       "a": [
@@ -61,7 +61,7 @@
     ]
    },
    {
-    "t": "Fold the bottom tip up a little, to the back of the paper. This gives the dog a flat chin.",
+    "t": "Fold the bottom point up and behind, away from you, along the dash-dot line near the tip. Press the crease. This makes a flat chin. Now the face has a flat top, two ears and a flat chin.",
     "f": [
      {
       "a": [
@@ -81,7 +81,7 @@
     ]
    },
    {
-    "t": "Draw two eyes and a nose. Your dog is ready."
+    "t": "Draw two eyes just below the ears. Draw a round nose near the chin. Your dog is ready."
    }
   ],
   "face": [
@@ -101,7 +101,7 @@
     0.04
    ]
   ],
-  "after": "Try it again with a bigger or smaller square. What changes if you fold the ears at a different slant?",
+  "after": "You can now fold a dog's face from one square. Next, try a bigger or smaller square, or fold the ears at a steeper slant. What changes? Here is a question with many answers. Who first folded paper into animals? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. Do you know a paper fold that someone in your family makes?",
   "up": 0,
   "topics": [
    "sci.patterns-symmetry",
@@ -115,15 +115,15 @@
  },
  {
   "id": "cat",
-  "name": "Cat face",
+  "name": "Fold a cat face",
   "level": 1,
   "col": "sun",
   "paper": "diamond",
-  "need": "1 square of paper, a pen",
-  "about": "A cat's face with two pointed ears. Four folds, one turn, and then you draw the face.",
+  "need": "1 paper square, about 15 cm wide, and a pen",
+  "about": "You will fold a cat's face with two pointed ears. You fold four times and turn the paper over once. Then you draw the eyes, nose and whiskers with a pen. It takes about five minutes. The cat is a flat face that you can keep or stick on a wall. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "Put the paper down like a diamond, white side up. Fold the bottom corner up to the top corner.",
+    "t": "Put the square on the table like a diamond, with the white side up. Fold the bottom corner up to the top corner, towards you. Press the crease firmly. Now you have a triangle with its point at the top and a flat edge at the bottom.",
     "f": [
      {
       "a": [
@@ -142,7 +142,7 @@
     ]
    },
    {
-    "t": "Fold the top corner down, a little less than half way.",
+    "t": "Fold the top point down, towards you, along the dashed line. The line is a little above the middle of the triangle. The tip lands just above the bottom edge. Press the crease. Now the top of the shape is flat and a small point shows inside it.",
     "f": [
      {
       "a": [
@@ -161,7 +161,7 @@
     ]
    },
    {
-    "t": "Fold the left corner up so that its point sticks out above the top edge. Do the same with the right corner. These are the ears.",
+    "t": "Fold the left corner up, towards you, along the short dashed line. Its tip should stick out above the flat top edge. Do the same with the right corner. Press both creases. These are the ears. Now two ears point up. If the ears do not stick up, open them and fold again, a little lower.",
     "f": [
      {
       "a": [
@@ -194,11 +194,11 @@
     ]
    },
    {
-    "t": "Turn the paper over, from left to right.",
+    "t": "Turn the paper over, from left to right, like turning a page. Now the face is smooth. The small point is hidden on the back. The two ears stay on top.",
     "turn": 1
    },
    {
-    "t": "Draw two eyes, a nose and whiskers. Your cat is ready."
+    "t": "Draw two eyes near the top of the face. Draw a small nose below them. Draw three whiskers on each side. Your cat is ready."
    }
   ],
   "face": [
@@ -218,7 +218,7 @@
     0.03
    ]
   ],
-  "after": "Fold a dog and a cat from the same size of paper. Which folds are the same in both? Which one fold makes the ears point up?",
+  "after": "You can now fold a cat's face from one square. Next, fold a dog and a cat from squares of the same size. Which folds are the same? Which fold makes the cat's ears point up? Here is a question with many answers. Who first folded paper into animals? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. Do you know a paper fold that someone in your family makes?",
   "up": 0,
   "topics": [
    "sci.patterns-symmetry",
@@ -232,15 +232,15 @@
  },
  {
   "id": "cup",
-  "name": "Paper cup",
+  "name": "Fold a paper cup",
   "level": 2,
   "col": "sky",
   "paper": "diamond",
-  "need": "1 square of clean paper",
-  "about": "A cup that really holds water for a few minutes. Five folds. People have folded this cup for hundreds of years.",
+  "need": "1 paper square, about 15 cm wide, plain and clean",
+  "about": "You will fold a paper cup. You fold five times, then open it. It takes about ten minutes. The cup holds a little water for a minute or two, until the paper goes soft. Do not drink from it. Paper cups like this one are an old kind of origami. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "Put the paper down like a diamond, white side up. Fold the bottom corner up to the top corner.",
+    "t": "Put the square on the table like a diamond, with the white side up. Fold the bottom corner up to the top corner, towards you. Press the crease firmly. Now you have a triangle with its point at the top and a flat edge at the bottom.",
     "f": [
      {
       "a": [
@@ -259,7 +259,7 @@
     ]
    },
    {
-    "t": "Fold the left corner across to touch the right edge. Before you press, check that the top edge of the flap lies level, like a shelf.",
+    "t": "Fold the left corner across to the right, towards you, along the short dashed line. The corner should land on the right slanting edge. Before you press, check that the top edge of the new flap is level, like a shelf. Then press. Now a flap points to the right.",
     "f": [
      {
       "a": [
@@ -278,7 +278,7 @@
     ]
    },
    {
-    "t": "Fold the right corner across in the same way. Its point touches the corner of the first flap.",
+    "t": "Fold the right corner across to the left in the same way. Its tip should land on the left slanting edge, at the same height as the first flap. Press. Now the two flaps cross in the middle. A small triangle sticks up at the top.",
     "f": [
      {
       "a": [
@@ -297,7 +297,7 @@
     ]
    },
    {
-    "t": "At the top there are two loose triangles. Fold the front one down over the flaps. Then turn the paper over.",
+    "t": "The small triangle at the top has two layers, a front one and a back one. Fold only the front layer down, towards you, along the dashed line. It lies over the two flaps. Press. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -322,7 +322,7 @@
     "turn": 1
    },
    {
-    "t": "Fold the other triangle down in the same way.",
+    "t": "Now you see the other small triangle. Fold it down the same way, towards you, along the dashed line. Press. Now the top edge is flat and both triangles are folded down.",
     "f": [
      {
       "a": [
@@ -346,10 +346,10 @@
     ]
    },
    {
-    "t": "Squeeze the two sides gently towards each other. The cup opens."
+    "t": "Hold the two top corners, one in each hand. Squeeze them gently towards each other. The mouth of the cup opens. Press the bottom flat so the cup can stand. The picture shows the cup still flat. If it will not open, check that both triangles are folded down."
    }
   ],
-  "after": "Pour in a little water and count how long the cup holds it. Does thicker paper last longer? Does newspaper?",
+  "after": "You can now fold a cup that holds a little water. Next, pour in a little water over a tray with a grown-up and count how long the cup holds it. Try thicker paper, then newspaper. Which lasts longest? Here is a question with many answers. Who first folded paper into cups? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. Which paper things do people near you fold, such as hats or boats?",
   "up": 0,
   "topics": [
    "sci.materials",
@@ -363,15 +363,15 @@
  },
  {
   "id": "dart",
-  "name": "Dart plane",
+  "name": "Fold a dart plane",
   "level": 2,
   "col": "peri",
   "paper": "a4",
-  "need": "1 sheet of A4 or notebook paper",
-  "about": "A pointed paper plane that flies fast and straight. Seven folds. Take care with the first fold: if the two halves match, the plane flies well.",
+  "need": "1 sheet of A4 or notebook paper (no cutting)",
+  "about": "You will fold a pointed paper plane called a dart. It uses a whole sheet, so you do not need a square. It takes about ten minutes. A dart flies when you throw it. Its wings push air down, and the air pushes the wings up. That push is called lift. To test it, put a tape line at the end of a table or on the floor. Stand behind it and throw gently. Mark where it lands and count your steps. Try three throws. Take care with the first fold. If the two halves match, the plane flies straighter.",
   "steps": [
    {
-    "t": "Fold the paper in half the long way, and open it again. This crease is the middle line.",
+    "t": "Lay the sheet on the table with the long side going up and down. Fold it in half the long way, left edge to right edge, towards you. Press the crease firmly. Then open the sheet flat again. Now there is a straight line down the middle. Match the edges carefully, or the line will be crooked.",
     "f": [
      {
       "a": [
@@ -391,7 +391,7 @@
     ]
    },
    {
-    "t": "Fold the two top corners in to the middle line.",
+    "t": "Fold the top left corner in, towards you, along the dashed line, so the top edge lies along the middle line. Do the same with the top right corner. Press both creases. Now the top of the paper is a point, like a roof.",
     "f": [
      {
       "a": [
@@ -424,7 +424,7 @@
     ]
    },
    {
-    "t": "Fold the two slanted edges in to the middle line again. The nose becomes long and sharp.",
+    "t": "Fold the two slanting edges in to the middle line again, towards you, along the dashed lines that start at the point. Press both creases. The point becomes long and sharp. This is the nose of the plane.",
     "f": [
      {
       "a": [
@@ -457,7 +457,7 @@
     ]
    },
    {
-    "t": "Fold the plane in half along the middle line, away from you, so that the flaps stay on the outside.",
+    "t": "Fold the whole plane in half along the middle line, away from you, along the dash-dot line. The flaps must stay on the outside. Press firmly. Now the plane is long and narrow, with the folded edge on the left and the nose at the top.",
     "f": [
      {
       "a": [
@@ -477,7 +477,7 @@
     ]
    },
    {
-    "t": "Fold the top wing over, so that its slanted edge lies along the straight edge of the body. Then turn the plane over.",
+    "t": "Fold the top wing down, towards you, along the dashed line from the nose to the tail. The long slanting edge on the right lies along the folded edge on the left. Press firmly. Then turn the plane over, from left to right.",
     "f": [
      {
       "a": [
@@ -498,7 +498,7 @@
     "turn": 1
    },
    {
-    "t": "Fold the other wing over in the same way, to match the first.",
+    "t": "Fold the other wing down in the same way, towards you. Its slanting edge also lies along the folded edge. Press firmly. Now both wings are folded down, and they should match.",
     "f": [
      {
       "a": [
@@ -518,7 +518,7 @@
     ]
    },
    {
-    "t": "Open the two wings out flat, so that from the back the plane looks like the letter T."
+    "t": "Hold the plane by the body under the wings. Lift the two wings out until they are flat and level. Seen from the back, the plane looks like the letter T. The picture shows the plane still folded. If one wing is higher, adjust it until they match."
    }
   ],
   "art": [
@@ -578,7 +578,7 @@
     ]
    }
   ],
-  "after": "Hold the body under the wings and push the plane forward gently. Never throw it at a person or an animal. Bend the back edges of the wings up a tiny bit: how does the flight change?",
+  "after": "You can now fold a dart that flies straight. Throw it only in a clear space, never at a person or an animal. Next, bend the back edges of both wings up a tiny bit. Throw it again and watch. Does the flight change? Here is a question with many answers. Who first folded a paper plane? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. What do you fold from paper at home?",
   "up": 0,
   "topics": [
    "sci.air",
@@ -592,15 +592,15 @@
  },
  {
   "id": "boat",
-  "name": "Paper boat",
+  "name": "Fold a paper boat",
   "level": 3,
   "col": "tang",
   "paper": "a4",
-  "need": "1 sheet of A4 or notebook paper",
-  "about": "The boat children float in puddles after the rain. Half way through, it is a hat. Twice you open the paper and press it flat in a new way: that is the new skill at this level.",
+  "need": "1 sheet of A4 or notebook paper (no cutting), a bucket or tray of water, a grown-up for the water",
+  "about": "You will fold a paper boat with a sail. It uses a whole sheet, so you do not need a square. It takes about ten minutes. Twice you open the paper and press it flat in a new way. The boat floats on still water for a few minutes. It floats because it is a hollow shape that holds air, so the water pushes it up. When the paper soaks up water, it gets heavy and sinks. Try it in a bucket or tray with a grown-up next to you. Never play near deep water alone.",
   "steps": [
    {
-    "t": "Fold the paper in half, top edge down to the bottom edge.",
+    "t": "Lay the sheet on the table with the short side towards you. Fold the top edge down to the bottom edge, towards you. Press the crease firmly. Now you have a wide rectangle with the folded edge at the top.",
     "f": [
      {
       "a": [
@@ -619,7 +619,7 @@
     ]
    },
    {
-    "t": "Fold it in half from side to side and open it again, to mark the middle.",
+    "t": "Fold the rectangle in half from left to right, towards you. Press the crease, then open it again. Now there is a line down the middle. This marks the middle.",
     "f": [
      {
       "a": [
@@ -639,7 +639,7 @@
     ]
    },
    {
-    "t": "Fold the two top corners down to the middle line. A strip is left over at the bottom.",
+    "t": "Fold the two top corners down, towards you, along the dashed lines, so they meet at the middle line. Press both creases. Now the top is a triangle, like a roof. A strip of paper is left at the bottom.",
     "f": [
      {
       "a": [
@@ -672,7 +672,7 @@
     ]
    },
    {
-    "t": "Fold the front strip up, over the triangles. Then turn the paper over.",
+    "t": "Fold the front strip at the bottom up, towards you, over the triangle. Press the crease. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -697,7 +697,7 @@
     "turn": 1
    },
    {
-    "t": "Fold this strip up too. Now you have a paper hat.",
+    "t": "Fold this strip up in the same way, towards you. Now you have a paper hat. It is a triangle with a band across the bottom.",
     "f": [
      {
       "a": [
@@ -721,7 +721,7 @@
     ]
    },
    {
-    "t": "Put your thumbs inside the hat and open it wide. Keep going until the two ends of the hat meet. Press it flat. It is now a diamond. Tuck the ends of the strips one under the other.",
+    "t": "Put your thumbs inside the bottom of the hat and pull the sides apart, as the arrows show. Keep opening until the two points of the hat meet. Press it flat. Now it is a diamond. If it will not flatten, open it wider and press again.",
     "arrows": [
      [
       [
@@ -804,7 +804,7 @@
     ]
    },
    {
-    "t": "Fold the bottom corner up to the top corner, front layer only. Then turn the paper over.",
+    "t": "Fold the bottom corner of the front layer up to the top corner, towards you. Press the crease. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -829,7 +829,7 @@
     "turn": 1
    },
    {
-    "t": "Fold this bottom corner up to the top too. Now you have a triangle.",
+    "t": "Fold the bottom corner of this side up to the top corner too. Press the crease. Now you have a triangle.",
     "f": [
      {
       "a": [
@@ -853,7 +853,7 @@
     ]
    },
    {
-    "t": "Open the triangle from the bottom, as you did with the hat, until the two ends meet. Press it flat into a smaller diamond.",
+    "t": "Open the triangle from the bottom with your thumbs, as you did with the hat. Pull until the two points meet. Press it flat. Now you have a smaller diamond.",
     "arrows": [
      [
       [
@@ -936,7 +936,7 @@
     ]
    },
    {
-    "t": "At the top there are two points. Hold one in each hand and pull them slowly apart. The boat opens. Push the bottom out a little so that it can stand.",
+    "t": "Two points stick up at the top. Hold one in each hand and pull them gently apart, as the arrows show. The paper opens into a boat. Push the bottom out a little so the boat can sit on a table.",
     "arrows": [
      [
       [
@@ -1009,7 +1009,7 @@
     ]
    }
   ],
-  "after": "Float it in a bucket or a puddle. How many small stones can it carry before it sinks? Rub a wax crayon all over the bottom of a second boat: does it float for longer?",
+  "after": "You can now fold a boat that floats. Next, float it in a bucket and add large pebbles one at a time. How many can it carry before it sinks? Keep small things away from little children. Then rub a wax crayon all over a second boat. Does it float for longer? Here is a question with many answers. In India, children float paper boats in rain water, the kagaz ki kashti. Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. Who taught you to fold a boat?",
   "up": 0,
   "topics": [
    "sci.states",
@@ -1022,15 +1022,15 @@
  },
  {
   "id": "fortune",
-  "name": "Fortune teller",
+  "name": "Fold a fortune teller",
   "level": 3,
   "col": "aqua",
   "paper": "diamond",
-  "need": "1 square of paper, a pen",
-  "about": "A paper toy that opens and closes two ways, like a mouth. Children all over the world play with it. Many folds meet at one point here, so fold neatly.",
+  "need": "1 paper square, about 15 cm wide, and a pen",
+  "about": "You will fold a fortune teller. It is a paper toy that opens and closes two ways, like a mouth. It takes about fifteen minutes. Many folds meet at one point, so fold neatly. Then you play a game with a friend. They pick a number. You open and close the toy that many times. They pick again, and you lift a flap to read a message. People in many countries play this game, and it has many names. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "White side up. Fold corner to corner and open again. Do the same with the other two corners. The creases cross in the middle.",
+    "t": "Put the square on the table like a diamond, with the white side up. Fold the left corner across to the right corner, towards you. Press the crease, then open it again. Next fold the top corner down to the bottom corner. Press, then open again. Now two creases cross in the middle.",
     "f": [
      {
       "a": [
@@ -1065,7 +1065,7 @@
     ]
    },
    {
-    "t": "Fold all four corners in to the middle. Then turn the paper over.",
+    "t": "Fold all four corners in to the middle point where the creases cross, towards you, along the dashed lines. Press each crease. Now you have a smaller square. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -1127,7 +1127,7 @@
     "turn": 1
    },
    {
-    "t": "Fold all four corners in to the middle again.",
+    "t": "Fold all four corners in to the middle again, towards you, along the dashed lines. Press each crease. Now you have a smaller square, standing like a diamond.",
     "f": [
      {
       "a": [
@@ -1188,7 +1188,7 @@
     ]
    },
    {
-    "t": "Fold it in half and open again. Do the same the other way. Then turn it over.",
+    "t": "Fold the small square in half, from the middle of one edge to the middle of the opposite edge. Press the crease, then open it again. Do the same the other way. Two creases cross in the middle. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -1224,10 +1224,10 @@
     "turn": 1
    },
    {
-    "t": "This side has four square flaps. Slide the thumb and first finger of each hand under the flaps, one finger under each. Push the four corners together into a point."
+    "t": "This side shows four small squares. Each square is a flap with a pocket under it. Slide the thumb and first finger of each hand under the flaps, one finger under each. Push the four corners together until they meet in a point. The picture shows the paper flat, before you do this."
    },
    {
-    "t": "Open your fingers one way, close, and open the other way. To play, write a number on each of the eight small triangles inside, and a message or a dare under each one."
+    "t": "Open your fingers one way, then close them. Open them the other way, then close them. The toy opens and closes like a mouth. To play, write a number on each of the eight small triangles inside. Lift each triangle and write a short message under it. A kind message, a joke or a question works well."
    }
   ],
   "art": [
@@ -1368,7 +1368,7 @@
     ]
    }
   ],
-  "after": "Play with a friend. They pick a number, you open and close that many times, they pick again, and you lift the flap to read the message. Write kind messages, jokes or questions.",
+  "after": "You can now fold a toy that opens two ways. Next, make one for a friend. Write kind messages, jokes or questions under the flaps. Here is a question with many answers. Who invented this game? Nobody knows for sure. Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. What name does your family use for this toy?",
   "up": 0,
   "topics": [
    "sci.patterns-symmetry",
@@ -1382,15 +1382,15 @@
  },
  {
   "id": "box",
-  "name": "Masu box",
+  "name": "Fold a masu box",
   "level": 4,
   "col": "soil",
   "paper": "diamond",
-  "need": "1 square of stiff paper (a magazine cover is good)",
-  "about": "An open box with strong walls. In Japan a wooden box of this shape, the masu, was used to measure rice. The flat paper stands up into a solid shape here, and the creases you make early do that work later.",
+  "need": "1 paper square, about 15 cm wide, of stiff paper (a magazine cover is good)",
+  "about": "You will fold an open box with four strong walls. It takes about fifteen minutes. The finished box is about a third as wide as the paper. It can hold light things such as paper clips or buttons. Keep small things away from children under five. In Japan, a wooden box of this shape, called a masu, was used to measure rice. The early creases you make do the work later, when the flat paper stands up into a box. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "White side up. Fold corner to corner and open again. Do the same with the other two corners.",
+    "t": "Put the square on the table like a diamond, with the white side up. Fold the left corner across to the right corner, towards you. Press the crease, then open it again. Next fold the top corner down to the bottom corner. Press, then open again. Now two creases cross in the middle.",
     "f": [
      {
       "a": [
@@ -1425,7 +1425,7 @@
     ]
    },
    {
-    "t": "Fold all four corners in to the middle.",
+    "t": "Fold all four corners in to the middle point, towards you, along the dashed lines. Press each crease. Now you have a smaller square.",
     "f": [
      {
       "a": [
@@ -1486,7 +1486,7 @@
     ]
    },
    {
-    "t": "Fold the top edge and the bottom edge in to the middle. Press hard, then open them again.",
+    "t": "Fold the top edge down to the middle and the bottom edge up to the middle, towards you. Press hard, then open both again. Now two new creases cross the square, a quarter of the way in from the top and bottom.",
     "f": [
      {
       "a": [
@@ -1521,7 +1521,7 @@
     ]
    },
    {
-    "t": "Fold the left edge and the right edge in to the middle. Press hard, then open them again.",
+    "t": "Fold the left edge and the right edge in to the middle, towards you. Press hard, then open both again. Now four creases form a pattern of squares.",
     "f": [
      {
       "a": [
@@ -1556,7 +1556,7 @@
     ]
    },
    {
-    "t": "Open out the left triangle and the right triangle. Leave the top and bottom ones folded.",
+    "t": "Open out the left triangle and the right triangle, as the arrows show, so they lie flat. Leave the top and bottom triangles folded. Now the shape has a point on the left and a point on the right.",
     "f": [
      {
       "a": [
@@ -1599,7 +1599,7 @@
     ]
    },
    {
-    "t": "Fold the top and bottom edges in along their creases and stand them straight up. These are two walls of the box.",
+    "t": "Fold the top edge down and the bottom edge up along the dashed creases. Then lift both edges until they stand straight up. These are two walls of the box. The picture shows the lines and arrows only.",
     "lines": [
      {
       "p": [
@@ -1650,7 +1650,7 @@
     ]
    },
    {
-    "t": "Lift the left point. As it comes up, the slanted creases beside it fold inwards and the third wall stands up. Wrap the point over the top of that wall and press it down inside. Its tip lands in the middle of the floor.",
+    "t": "Lift the left point. As it comes up, the slanting creases beside it fold inwards and the third wall stands up. Fold the point over the top of that wall and press it down inside the box. Its tip lies in the middle of the floor. If the wall leans, press the creases again.",
     "arrows": [
      [
       [
@@ -1665,7 +1665,7 @@
     ]
    },
    {
-    "t": "Do the same with the right point. Press the floor and the corners flat with your fingers.",
+    "t": "Do the same with the right point. Press the floor and the four corners flat with your fingers. Now you have an open box. All four walls should stand straight.",
     "arrows": [
      [
       [
@@ -1795,7 +1795,7 @@
     ]
    }
   ],
-  "after": "Fold a second box from a square that is one finger-width bigger. It fits over the first as a lid. What could you keep inside?",
+  "after": "You can now fold a box that stands up on its own. Next, fold a second box from a square one finger-width bigger. It fits over the first as a lid. What could you keep inside? Here is a question with many answers. Who first folded a paper box? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. What boxes or containers do people near you make from paper?",
   "up": 0,
   "topics": [
    "math.shapes-3d",
@@ -1807,16 +1807,16 @@
  },
  {
   "id": "balloon",
-  "name": "Water balloon",
+  "name": "Fold a paper balloon",
   "level": 4,
   "col": "sky",
   "paper": "square",
   "up": 1,
-  "need": "1 square of thin paper",
-  "about": "A flat fold that you blow up into a paper cube. Small flaps tuck into small pockets to lock it shut. The same steps are done on the front and then on the back.",
+  "need": "1 paper square, about 15 cm wide, thin paper",
+  "about": "You will fold a flat paper shape and blow it up into a hollow box shape, like a cube. It takes about fifteen minutes. Small flaps tuck into small pockets to lock it shut. You do the same steps on the front and then on the back. This toy is often called a water balloon, but you only need air to blow it up. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "Coloured side up. Fold corner to corner and open again. Do the same with the other two corners. Then turn the paper over.",
+    "t": "Put the square with the coloured side up. Fold the top left corner across to the bottom right corner, towards you. Press the crease, then open it again. Do the same with the other two corners. Now the creases make an X. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -1852,7 +1852,7 @@
     "turn": 1
    },
    {
-    "t": "Fold in half, edge to edge, and open again. Do the same the other way.",
+    "t": "Now the white side is up. Fold the paper in half, edge to edge, towards you. Press the crease, then open it again. Do the same the other way. Now there are four creases crossing in the middle.",
     "f": [
      {
       "a": [
@@ -1887,7 +1887,7 @@
     ]
    },
    {
-    "t": "Push the middles of the left and right edges in towards each other. The top edge comes down to the bottom edge, and the paper folds flat into a triangle.",
+    "t": "Push the middle of the left edge and the middle of the right edge in towards each other, as the arrows show. The top edge comes down to the bottom edge. The paper folds flat into a triangle with its point at the top. If it will not fold flat, press the creases again.",
     "arrows": [
      [
       [
@@ -1986,7 +1986,7 @@
     ]
    },
    {
-    "t": "Fold the two bottom corners of the front layer up to the top point.",
+    "t": "Fold the two bottom corners of the front layer up to the top point, towards you, along the dashed lines. Press both creases. Now the front shows a small square, standing on one corner.",
     "f": [
      {
       "a": [
@@ -2029,7 +2029,7 @@
     ]
    },
    {
-    "t": "Fold the left and right corners of the small square in to the middle.",
+    "t": "Fold the left corner and the right corner of the small square in to the middle, towards you, along the dashed lines. Press both creases. Now two small points are loose at the top.",
     "f": [
      {
       "a": [
@@ -2072,7 +2072,7 @@
     ]
    },
    {
-    "t": "Two loose points are left at the top. Fold each one down over the flap below it.",
+    "t": "Two loose points are left at the top. Fold each one down, towards you, over the flap below it. Press both creases.",
     "f": [
      {
       "a": [
@@ -2135,7 +2135,7 @@
     ]
    },
    {
-    "t": "Fold each of those small triangles once more, on the slant, and push it into the pocket of the flap below. Then turn the paper over.",
+    "t": "Fold each of those small triangles once more, along the slanting dashed line. Push each one into the pocket of the flap below. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -2199,7 +2199,7 @@
     "turn": 1
    },
    {
-    "t": "Do the same on this side. First, the two bottom corners up to the top point.",
+    "t": "Do the same on this side. First, fold the two bottom corners up to the top point, towards you. Press both creases.",
     "f": [
      {
       "a": [
@@ -2242,7 +2242,7 @@
     ]
    },
    {
-    "t": "Next, the left and right corners in to the middle.",
+    "t": "Next, fold the left corner and the right corner in to the middle, towards you. Press both creases.",
     "f": [
      {
       "a": [
@@ -2285,7 +2285,7 @@
     ]
    },
    {
-    "t": "Last, the two loose points folded down and pushed into the pockets.",
+    "t": "Last, fold the two loose points down. Then push each small triangle into the pocket of the flap below, as you did on the other side.",
     "f": [
      {
       "a": [
@@ -2408,7 +2408,7 @@
     ]
    },
    {
-    "t": "Find the small hole at the bottom point. Hold the paper lightly, pull the flaps apart a little, and blow one strong puff into the hole.",
+    "t": "Find the small hole at the bottom point. Hold the paper lightly and pull the flaps apart a little. Blow one strong puff into the hole. The paper puffs out into a hollow box shape. If it stays flat, check that the hole is open and blow again.",
     "arrows": [
      [
       [
@@ -2488,7 +2488,7 @@
     ]
    }
   ],
-  "after": "Bat it in the air like a balloon. Then fold one from a bigger square and one from a smaller square. If the paper is twice as wide, is the cube twice as wide?",
+  "after": "You can now fold a paper balloon and blow it up. Next, bat it in the air like a balloon. Then fold one from a bigger square and one from a smaller square. If the paper is twice as wide, is the cube twice as wide? Here is a question with many answers. Who first made this toy? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. What paper toys do children near you make?",
   "topics": [
    "sci.air"
   ],
@@ -2498,16 +2498,16 @@
  },
  {
   "id": "frog",
-  "name": "Jumping frog",
+  "name": "Fold a jumping frog",
   "level": 5,
   "col": "forest",
   "paper": "half",
   "up": 1,
-  "need": "half a square of stiff paper (fold a square in half and cut along the fold), a pen",
-  "about": "A frog that jumps when you press its back. The zig-zag fold at the end is a spring: the stiffer the paper, the higher the jump.",
+  "need": "half a square of stiff paper, about 15 cm by 7 cm, and a pen",
+  "about": "You will fold a frog that jumps when you press its back. It takes about fifteen minutes. The zig-zag fold at the end works as a spring. You press it down and it bends. When your finger slides off, it springs back and flicks the frog up and forward. Stiff paper makes a stronger spring than thin paper. To make the paper, make a square as follows. Fold one short corner of an A4 or notebook sheet over until its edge lies along the long side. Ask a grown-up to cut along the bottom edge of the triangle. Open it and you have a square. Fold the square in half and press the crease firmly. Tear along the crease, or ask a grown-up to cut it. Half the square is what you need. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "Hold the paper tall. Fold the top left corner across to the right edge, and open. Fold the top right corner across to the left edge, and open. The creases make an X.",
+    "t": "Hold the paper tall, with the short side at the bottom. Fold the top left corner across to the right edge, towards you. Press the crease, then open it again. Fold the top right corner across to the left edge. Press, then open again. Now the two creases make an X in the top square.",
     "f": [
      {
       "a": [
@@ -2542,7 +2542,7 @@
     ]
    },
    {
-    "t": "Fold the top edge back, away from you, through the middle of the X. Open it again.",
+    "t": "Fold the top edge back, away from you, along the dash-dot line through the middle of the X. Press the crease, then open it again. Now there is a crease straight across the paper.",
     "f": [
      {
       "a": [
@@ -2563,7 +2563,7 @@
     ]
    },
    {
-    "t": "Push the two ends of that last crease in towards each other. The top comes down and folds flat into a triangle.",
+    "t": "Push the two ends of that last crease in towards each other, as the arrows show. The top comes down and folds flat into a triangle, with its point at the top. The rest of the paper stays flat below it. If it will not fold flat, press the creases again.",
     "arrows": [
      [
       [
@@ -2666,7 +2666,7 @@
     ]
    },
    {
-    "t": "Fold the two bottom corners of the triangle, front layer only, up to the top point.",
+    "t": "Fold the two bottom corners of the triangle, front layer only, up to the top point, towards you. Press both creases. Now the front of the triangle shows a small diamond.",
     "f": [
      {
       "a": [
@@ -2709,7 +2709,7 @@
     ]
    },
    {
-    "t": "Fold those two points outwards, so that each sticks out past the side of the triangle. These are the front legs.",
+    "t": "Fold the two side points of the diamond outwards, along the short dashed lines. Each one sticks out past the side of the triangle. These are the front legs.",
     "f": [
      {
       "a": [
@@ -2772,7 +2772,7 @@
     ]
    },
    {
-    "t": "Fold the left side and the right side of the body in to the middle. Lift the legs a little so that the sides slide in under them.",
+    "t": "Fold the left side and the right side of the body in to the middle, towards you, along the long dashed lines. Lift the legs a little so that the sides slide in under them. Press both creases. Now the body is narrow.",
     "f": [
      {
       "a": [
@@ -2829,7 +2829,7 @@
     ]
    },
    {
-    "t": "Fold the bottom edge up to the bottom of the triangle.",
+    "t": "Fold the bottom edge up to the bottom of the triangle, towards you. Press the crease.",
     "f": [
      {
       "a": [
@@ -2848,7 +2848,7 @@
     ]
    },
    {
-    "t": "Fold that same part back down, in half. This zig-zag is the frog's spring. Press it hard.",
+    "t": "Fold that same part back down, in half, along the dashed line. Now the paper makes a zig-zag. This zig-zag is the frog's spring. Press it hard.",
     "f": [
      {
       "a": [
@@ -2878,11 +2878,11 @@
     ]
    },
    {
-    "t": "Turn the frog over and draw two eyes.",
+    "t": "Turn the frog over, from left to right. Draw two eyes near the top of the head.",
     "turn": 1
    },
    {
-    "t": "Put the frog on a table. Press down on the back edge with one finger and let your finger slide off. The frog jumps."
+    "t": "Put the frog on a table. Press down on its back edge with one finger. Then let your finger slide off quickly. The frog jumps. If it does not, press the zig-zag harder to make the creases sharp."
    }
   ],
   "face": [
@@ -2897,7 +2897,7 @@
     0.03
    ]
   ],
-  "after": "Measure the jumps with a ruler. Try glossy paper, newspaper and an old greeting card. Which frog jumps farthest? Why might that be?",
+  "after": "You can now fold a frog that jumps. Next, measure the jumps with a ruler. Try glossy paper, newspaper and an old greeting card. Which frog jumps farthest? Why might that be? Here is a question with many answers. Who first folded a jumping frog? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. Which paper toys that move do you know?",
   "topics": [
    "sci.energy",
    "sci.forces"
@@ -2910,16 +2910,16 @@
  },
  {
   "id": "crane",
-  "name": "Crane",
+  "name": "Fold a crane",
   "level": 5,
   "col": "tang",
   "paper": "square",
   "up": 1,
-  "need": "1 square of thin paper, 15 cm or bigger",
-  "about": "The best known origami of all. In Japan the crane stands for a long life, and people fold a thousand of them as a wish for someone to get well. It uses two folds found in many harder builds: the petal fold and the inside reverse fold. Go slowly and press every crease hard.",
+  "need": "1 paper square, 15 cm wide or bigger, thin paper",
+  "about": "You will fold a paper crane, a bird with a long neck, a tail and wings. It takes about twenty minutes. Go slowly and press every crease hard. It uses two folds found in many other builds: the petal fold and the inside reverse fold. In Japan the crane stands for a long life. People fold a thousand cranes as a wish for someone to get well. If you only have A4 or notebook paper, make a square first. Fold one short corner over until its edge lies along the long side. You get a triangle on top of a strip. Ask a grown-up to cut along the bottom edge of the triangle, or use blunt scissors with a grown-up next to you. Open the triangle and it is a square. Paper that is white on one side and coloured on the other shows the folds best. If both sides are the same, that is fine.",
   "steps": [
    {
-    "t": "Coloured side up. Fold corner to corner and open again. Do the same with the other two corners. Then turn the paper over.",
+    "t": "Put the square with the coloured side up. Fold the top left corner across to the bottom right corner, towards you. Press the crease, then open it again. Do the same with the other two corners. Now the creases make an X. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -2955,7 +2955,7 @@
     "turn": 1
    },
    {
-    "t": "Fold in half, edge to edge, and open again. Do the same the other way. Then turn the paper so that a corner points at you.",
+    "t": "Now the white side is up. Fold the paper in half, edge to edge, towards you. Press the crease, then open it again. Do the same the other way. Then turn the paper so that a corner points at you.",
     "f": [
      {
       "a": [
@@ -2991,7 +2991,7 @@
     "rot": 45
    },
    {
-    "t": "Bring the left and right corners down to the bottom corner, and then the top corner down on top of them. The paper folds flat into a small square, open at the bottom.",
+    "t": "Bring the left and right corners down to the bottom corner. Then bring the top corner down on top of them. The paper folds flat into a small square, standing on one corner. It is open at the bottom. If it will not fold flat, press the creases again.",
     "arrows": [
      [
       [
@@ -3086,7 +3086,7 @@
     ]
    },
    {
-    "t": "Front layer only: fold the lower left edge and the lower right edge in to the middle line. Press, then open them again.",
+    "t": "Front layer only: fold the lower left edge and the lower right edge in to the middle line, towards you, along the dashed lines. Press, then open them again. Now two creases run up from the bottom corner.",
     "f": [
      {
       "a": [
@@ -3131,7 +3131,7 @@
     ]
    },
    {
-    "t": "Fold the top point down over the ends of those two creases. Press, then open it again.",
+    "t": "Fold the top point down over the ends of those two creases, towards you. Press, then open it again. Now one crease runs across the paper.",
     "f": [
      {
       "a": [
@@ -3156,7 +3156,7 @@
     ]
    },
    {
-    "t": "Lift the bottom corner of the front layer and swing it up, along the last crease. As it goes up, the two sides come in to the middle. Press it flat into a long diamond. This is a petal fold.",
+    "t": "Lift the bottom corner of the front layer and swing it up along the last crease. As it goes up, the two sides come in to the middle. Press it flat into a long diamond. This is a petal fold. If it will not lie flat, check all three creases.",
     "arrows": [
      [
       [
@@ -3233,7 +3233,7 @@
     "turn": 1
    },
    {
-    "t": "Do steps 4, 5 and 6 again on this side. Both sides now look the same.",
+    "t": "Do steps 4, 5 and 6 again on this side. That is: fold the lower edges in and open them. Fold the top point down and open it. Lift the bottom corner up and press flat. Now both sides look the same.",
     "arrows": [
      [
       [
@@ -3370,7 +3370,7 @@
     ]
    },
    {
-    "t": "The lower half has a slit down the middle. On the front layer, fold its left edge and its right edge in to the middle line. Then turn the paper over.",
+    "t": "The lower half has a slit down the middle. On the front layer, fold its left edge and its right edge in to the middle line, towards you. Press both creases. Then turn the paper over, from left to right.",
     "f": [
      {
       "a": [
@@ -3426,7 +3426,7 @@
     "turn": 1
    },
    {
-    "t": "Fold the left and right edges in to the middle on this side too. The lower half is now two thin points.",
+    "t": "Fold the left and right edges in to the middle on this side too. Press both creases. Now the lower half is two thin points.",
     "f": [
      {
       "a": [
@@ -3481,7 +3481,7 @@
     ]
    },
    {
-    "t": "The left point becomes the neck. Fold it up and out to the left along the dashed line, press, and unfold. Then open the point a little and push it up between the two halves of the body along those creases. This is an inside reverse fold.",
+    "t": "The left point becomes the neck. Fold it up and out to the left along the dashed line, press, and unfold. Then open the point a little and push it up between the two halves of the body, along those creases. This is an inside reverse fold. The picture is small, so go slowly.",
     "f": [
      {
       "a": [
@@ -3516,7 +3516,7 @@
     ]
    },
    {
-    "t": "Do the same on the right. This point is the tail.",
+    "t": "Do the same on the right. This point is the tail. Press the creases.",
     "f": [
      {
       "a": [
@@ -3551,7 +3551,7 @@
     ]
    },
    {
-    "t": "Fold the tip of the neck down with one more inside reverse fold. This is the head.",
+    "t": "Fold the tip of the neck down with one more inside reverse fold. This is the head. Make it small.",
     "f": [
      {
       "a": [
@@ -3586,7 +3586,7 @@
     ]
    },
    {
-    "t": "Fold one wing down to the front and the other wing down to the back.",
+    "t": "Fold one wing down to the front and the other wing down to the back, so that both wings stick out sideways. The picture shows the top point folding down.",
     "f": [
      {
       "a": [
@@ -3652,7 +3652,7 @@
     ]
    },
    {
-    "t": "Hold the neck and the tail near the body and pull them gently apart, or blow into the small hole underneath. The body puffs out and the wings spread."
+    "t": "Hold the neck and the tail near the body and pull them gently apart. The body puffs out and the wings spread. You can also blow into the small hole underneath. Your crane is ready."
    }
   ],
   "art": [
@@ -3763,7 +3763,7 @@
     ]
    }
   ],
-  "after": "Thread several cranes on a string to hang by a window. Fold one from a square half the size: which steps get harder as the paper gets smaller?",
+  "after": "You can now fold a crane, using a petal fold and an inside reverse fold. Next, fold one from a square half the size. Which steps are tricky when the paper is small? You could also hang several cranes on a string by a window. Ask a grown-up to thread the string with a needle, and hang them out of reach of babies and pets. Here is a question with many answers. Who first folded a crane? Nobody knows for sure who first folded paper. Japan gave us the word origami, which means folding paper. People also folded paper in China, in Europe and in India, and each place has its own stories. What do people near you fold to make a wish?",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d"
