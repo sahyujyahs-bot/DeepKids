@@ -3,7 +3,7 @@
  "title": "Exploring space: natural and man-made satellites, and how we learn about places we cannot visit",
  "level": 5,
  "summary": {
-  "text": "The Moon goes round the Earth, and so does the International Space Station. Nature made one and thousands of people made the other, yet they follow the same rule. This lesson asks what satellites are, what they do for people in India and everywhere, and how we find out about places no one can reach, from the middle of the Earth to the surface of Venus. You will see how sound, weight, radio and light each give one clue, and you will practise on a sealed jar, as a space agency practises on a sealed world.",
+  "text": "The Moon goes round the Earth, and so does the International Space Station. Nature made one and thousands of people made the other, yet they follow the same rule. This lesson asks what satellites do for people in India and everywhere. It also asks how sound, weight, radio and light tell us about places no one can reach, from the middle of the Earth to Venus. You practise on a sealed jar, as a space agency practises on a sealed world.",
   "art": "A sealed jar on a table with a child listening to it, and above it a drawing of the Moon, a satellite and a radio dish joined by dotted lines."
  },
  "intro": {
@@ -30,7 +30,7 @@
    "examples": [
     "The Earth goes round the Sun at about 30 kilometres each second.",
     "Jupiter has more than 90 known moons and Saturn has more than 270. The numbers keep growing as telescopes get better.",
-    "In late 2024 a small rock called 2024 PT5 circled the Earth for about two months, like a visiting moon, and then moved on."
+    "In late 2024 a small rock called 2024 PT5 stayed near the Earth for about two months. It circled like a visiting moon, then moved on."
    ],
    "perspectives": [],
    "one_view": "That satellites follow the pull of the body they circle is measured and agreed. What space itself is, science cannot yet say. Newton treated it as an empty stage, Leibniz as only the relations between things, and Einstein as something that can bend. In this lesson, space means the places beyond the air, where the Moon and the satellites go.",
@@ -88,7 +88,7 @@
    "definition": "Sputnik 1, launched on 4 October 1957, was the first artificial satellite. Aryabhata, launched on 19 April 1975, was India's first.",
    "description": "Sputnik 1 was a metal ball 58 centimetres wide that beeped a radio signal. The Soviet Union launched it. In January 1958, the American satellite Explorer 1 found that a belt of fast particles circles the Earth. It is called the Van Allen belt. India's first satellite, Aryabhata, was named after the astronomer from about 500 CE. It was built by ISRO under U. R. Rao and launched from the Soviet Union in April 1975. It weighed 360 kilograms. India's own rocket first put a satellite in orbit in July 1980, when SLV-3 carried Rohini from Sriharikota.",
    "examples": [
-    "A photograph of the experimental satellite APPLE being carried on a bullock cart in 1981 became famous as a sign of how India built its space programme with simple means.",
+    "A photograph of the satellite APPLE on a bullock cart in 1981 became famous. It shows how India built its space programme with simple means.",
     "Aryabhata appeared on the back of the two-rupee note from 1976.",
     "Today India builds satellites at several centres and launches them from Sriharikota in Andhra Pradesh."
    ],
@@ -131,7 +131,7 @@
    "concept": "Weather from above: the cyclone seen before it arrives",
    "status": "defined",
    "definition": "A weather satellite takes pictures of clouds and measures heat and moisture from above, over a whole sea at once.",
-   "description": "A ship or a coastal town sees only a small part of the sky. A satellite 36,000 kilometres up sees nearly half the Earth at once, and sends new pictures every half hour or so. India's INSAT-3D and INSAT-3DR watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud days before it reaches land. The size of its eye and the cold of its cloud tops show how strong it is. In October 2013, forecasts from satellites and radars helped officials in Odisha move about a million people before Cyclone Phailin struck. Fewer than 50 people died. A cyclone in the same state in 1999 killed about 10,000.",
+   "description": "A ship or a coastal town sees only a small part of the sky. A satellite 36,000 kilometres up sees nearly half the Earth at once, and sends new pictures every half hour or so. India's INSAT-3D and INSAT-3DR watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud days before it reaches land. The size of its eye and the cold of its cloud tops show how strong it is. In October 2013, forecasts from satellites and radars helped officials in Odisha and Andhra Pradesh move close to a million people before Cyclone Phailin struck. Fewer than 100 people died. A cyclone in the same state in 1999 killed about 10,000.",
    "examples": [
     "The India Meteorological Department uses satellite pictures together with ships, buoys and radars to issue warnings.",
     "Warnings to fishing villages go by phone messages, radio and sirens.",
@@ -144,7 +144,7 @@
     },
     {
      "who": "Meteorologists who use satellites",
-     "explanation": "A satellite sees the whole storm, its size, its eye and its path. It cannot feel the swell at one particular beach. The two kinds of knowledge show different parts of the same storm."
+     "explanation": "A satellite sees the whole storm, its size, its eye and its path. It misses the swell at one particular beach. The two kinds of knowledge show different parts of the same storm."
     }
    ],
    "art": "A spiral of cloud over the Bay of Bengal seen from a satellite, and a fishing boat on the shore with long waves coming in.",
@@ -184,7 +184,7 @@
    "concept": "Thousands of new satellites bring the internet to far places, and raise the question of who gets the sky",
    "status": "debated",
    "definition": "A satellite constellation is a large group of satellites that work together. In the 2020s, companies began launching thousands of small satellites in low orbits.",
-   "description": "In the 2020s companies began to launch thousands of small satellites in low orbits, to send the internet to any place. By 2025 most working satellites belonged to one company's group. For a village without a cable or a tower, this can bring a school or a clinic online. But astronomers see streaks of light across their photographs, and radio astronomers worry about noise. More satellites mean more chances of collisions and more broken pieces. Low satellites fall back and burn up within a few years, which adds metal dust to the high air. People disagree about how many is too many, and who should decide.",
+   "description": "In the 2020s companies began to launch thousands of small satellites in low orbits, to send the internet to any place. By 2025 most working satellites belonged to one company's group. For a village without a cable or a tower, this can bring a school or a clinic online. But astronomers see streaks of light across their photographs, and radio astronomers worry about noise. More satellites mean a higher chance of collisions and extra broken pieces. Low satellites fall back and burn up within a few years, which adds metal dust to the high air. People disagree about how many is too many, and who should decide.",
    "examples": [
     "On a clear evening, new satellites can appear as a straight line of lights crossing the sky.",
     "Low satellites fall back in a few years, so they clear themselves. Higher ones stay for decades.",
@@ -201,7 +201,7 @@
     },
     {
      "who": "Governments and lawyers, under the Outer Space Treaty of 1967 and the International Telecommunication Union",
-     "explanation": "Each country is responsible for its satellites. India set up IN-SPACe in 2020 to approve private space work. The rules are still catching up with the numbers."
+     "explanation": "Each country is responsible for its satellites. India set up IN-SPACe in 2020 to approve private space work. The rules have not kept pace with the numbers."
     }
    ],
    "art": "A night sky with a row of small dots crossing a long photograph as straight streaks, beside a village school with a dish on its roof.",
@@ -230,7 +230,7 @@
    "examples": [
     "Mangalyaan, India's Mars Orbiter Mission, entered orbit round Mars on 24 September 2014, on its first try.",
     "Chandrayaan-3's lander Vikram touched down near the Moon's south pole on 23 August 2023, and its rover Pragyan drove about 100 metres.",
-    "Only one spacecraft, Voyager 2, has ever passed Uranus or Neptune, so most of what we know of them comes from a few hours of 1986 and 1989."
+    "Only one spacecraft, Voyager 2, has ever passed Uranus or Neptune. Most of what we know of them comes from a few hours in 1986 and 1989."
    ],
    "perspectives": [],
    "one_view": "Each kind of visit is a recorded method, so there is no disagreement about what it does. The argument is about which kind a particular question deserves, since each costs more than the one before.",
@@ -277,7 +277,7 @@
     },
     {
      "who": "Most researchers since",
-     "explanation": "They found that non-living processes can make the same shapes and minerals. Most now do not think the rock holds fossils, though the question of life on early Mars stays open."
+     "explanation": "They found that non-living processes can make the same shapes and minerals. Most now doubt that the rock holds fossils, though the question of life on early Mars stays open."
     }
    ],
    "art": "A crash on Mars sending rocks upward, a rock falling on a field in Bihar and a shiny cut piece in a laboratory.",
@@ -385,12 +385,12 @@
    "for": "Rocks do move between Mars and the Earth, and some microbes survive for years in space in tests on the space station.",
    "against": "Few microbes would survive the blast of leaving, the long trip and the fall. And it would not explain how life began in the first place, only where.",
    "status": "debated",
-   "context": "No one has found a living thing from another world, and the idea is hard to test, but it is a real question and not a joke."
+   "context": "No one has found a living being from another world, and the idea is hard to test. But it is a real question and not a joke."
   },
   {
    "claim": "Spacecraft should be cleaned so well that no microbe from the Earth reaches Mars.",
    "who": "The international committee COSPAR, which sets planetary protection rules, and critics of the cost",
-   "for": "If life exists on Mars, an Earth microbe might harm it or confuse a search. Once spoiled, a world cannot be made new.",
+   "for": "If life exists on Mars, microbes from the Earth might harm those living beings or confuse a search for them. Once spoiled, a world cannot be made new.",
    "against": "Perfect cleaning is impossible, costs a great deal, and would slow missions. Some scientists think Earth microbes could not survive on Mars anyway.",
    "status": "debated",
    "context": "There is no easy answer, and both sides care about science and about other worlds."
@@ -399,7 +399,7 @@
    "claim": "Only big space agencies and rich companies can build a satellite.",
    "who": "People who think of space as a place for giants",
    "for": "Rockets and launches cost huge sums.",
-   "against": "Students at SRM University in Chennai built a small satellite that was launched in 2011. In 2017 Rifath Shaarook, an 18-year-old from Pallapatti in Tamil Nadu, built KalamSAT, a satellite weighing only 64 grams, which NASA flew on a small rocket. Many university and school teams now build and launch tiny satellites.",
+   "against": "Students at SRM University in Chennai built a small satellite that was launched in 2011. In 2017 Rifath Shaarook, an 18-year-old from Pallapatti in Tamil Nadu, built KalamSAT. It weighed only 64 grams, and NASA flew it on a small rocket. Many university and school teams now build and launch tiny satellites.",
    "status": "rejected",
    "context": "A small machine can still teach a lot, and the costs of small satellites keep falling."
   }
@@ -490,7 +490,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time people thought the Earth was solid rock all through. In 1774 Nevil Maskelyne in Scotland measured how much a mountain pulled a hanging weight sideways, and from this estimated the Earth's weight. In 1798 Henry Cavendish, using an apparatus John Michell had designed, measured the tiny pull between lead balls and gave the Earth's density as about 5.4 times that of water. But rock at the surface is only about 2.7 times as dense as water. So the inside must hold something much heavier, probably metal. In 1906 Richard Oldham saw that waves from quakes behave as if the middle is liquid. In 1914 Beno Gutenberg found how deep that core begins, about 2,900 kilometres down. In 1936 Inge Lehmann found faint waves that showed a solid ball inside the liquid. A weighing and a listening agreed on a hidden core, though no one has ever been there.",
+  "story": "For a long time people thought the Earth was solid rock all through. In 1774 Nevil Maskelyne in Scotland measured how much a mountain pulled a hanging weight sideways, and from this estimated the Earth's weight. In 1798 Henry Cavendish used an apparatus that John Michell had designed. He measured the tiny pull between lead balls and gave the Earth's density as about 5.4 times that of water. But rock at the surface is only about 2.7 times as dense as water. So the inside must hold something much heavier, probably metal. In 1906 Richard Oldham saw that waves from quakes behave as if the middle is liquid. In 1914 Beno Gutenberg found how deep that core begins, about 2,900 kilometres down. In 1936 Inge Lehmann found faint waves that showed a solid ball inside the liquid. A weighing and a listening agreed on a hidden core, though no one has ever been there.",
   "who": "Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann",
   "when": "1774 CE to 1936 CE",
   "wrong_idea": "That the Earth is solid rock all the way through. It was believable because rock is all anyone could see, and nobody could dig more than a few kilometres."
@@ -504,7 +504,7 @@
   },
   "three": {
    "who_am_i": "You are a receiver. Your eyes catch light, your ears catch waves in the air and your skin feels touch. Everything you know has come to you as messages, and you join them into one picture, as a space agency does.",
-   "what_is_life": "Every living being reads messages from the world. A plant bends to light, a bee sees patterns in ultraviolet, a dung beetle uses the Milky Way as a compass and a fisherwoman feels a swell. Each reads a different set of messages, so each builds a different picture of the same sea.",
+   "what_is_life": "Every living being reads messages from the world. A plant bends to light. A bee sees patterns in ultraviolet. A dung beetle uses the Milky Way as a compass. A fisherwoman feels a swell. Each reads a different set of messages, so each builds a different picture of the same sea.",
    "what_is_this_world": "The world is joined by messages that travel at different speeds, such as a storm's swell, a radio signal and light. A place is never known all at once. It is known by the messages that reach us from it, and by comparing them."
   },
   "thread": "Nobody has touched Mars with their own hand, yet we know its core, its air and its rocks. We know it by joining light, sound, weight and radio. A fisherwoman knows a storm by its swell, and a satellite knows it by light. Each message is partial, and what we call knowing is putting them together. Consciousness is the ground from which all knowing arises, and the sender, the message and the receiver are that one ground. Many scientists do not accept this last step, and their view is given below.",
@@ -521,7 +521,7 @@
    },
    {
     "source": "The Udana, 6.4, a text of the Pali Buddhist canon",
-    "teaching": "Blind men touch different parts of an elephant. Each is sure it is a pillar, a rope or a wall, and they argue.",
+    "teaching": "Blind men touch different parts of an elephant. Each is sure the elephant is like the part he touched, and they argue.",
     "link": "Each tool in the Sealed Jar Survey touches only one part. The story shows why a single clue can mislead and why the clues must be joined."
    }
   ],
@@ -542,7 +542,7 @@
   "practice": {
    "title": "Five messages from a room",
    "mins": 3,
-   "say": "Sit still and close your eyes for one minute. In your head, list five messages that reach you from the room: a sound, the touch of the chair, a smell, the heat on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?",
+   "say": "Sit still and close your eyes for one minute. Name five messages that reach you from the room. Try a sound, the touch of the chair, a smell, the heat on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?",
    "kid": "Sit still and close your eyes for one minute. Find five messages from the room: a sound, a touch, a smell, heat and the light through your eyelids. Then open your eyes. Which message told you most?"
   },
   "ask": [
@@ -567,7 +567,7 @@
   },
   {
    "q": "How many satellites can the sky hold safely?",
-   "why_open": "The number depends on how often satellites collide, how bright they are and how quickly they fall back. Studies disagree, and the rules are still being written."
+   "why_open": "The number depends on how often satellites collide, how bright they are and how quickly they fall back. Studies disagree, and countries do not yet share one set of rules."
   },
   {
    "q": "Why do the Moon's near side and far side look so different?",
@@ -593,69 +593,18 @@
   ]
  },
  "playtest": {
-  "note": "Not tried at home. The Sealed Jar Survey is done at a table with sealed tubs, uses no flame, no mains electricity and no looking at the Sun, and a grown-up prepares the jars out of sight. Use plastic or steel containers, never glass, and items too big to swallow for homes with a child under 5. The whirled moon test depends on a steady string and a soft bag, and a parent should say 'usually': by program, 100, 200 and 400 gram pulls on a 50 gram bag at 40 centimetres give about 9, 6.3 and 4.5 seconds for 10 laps. The three-circles map was checked by program: the satellites at (8,18), (0,0) and (20,6) with distances 12, 10 and 12 fix the spot (8,6). The rover map was solved by program: the shortest message has 9 commands. Videos are still to be found.",
+  "note": "Not tried at home. The Sealed Jar Survey is done at a table with sealed tubs, uses no flame, no mains electricity and no looking at the Sun, and a grown-up prepares the jars out of sight. Use plastic or steel containers, never glass, and items too big to swallow for homes with a child under 5. The whirled moon test depends on a steady string and a soft bag, and a parent should say 'usually': by program, 100, 200 and 400 gram pulls on a 50 gram bag at 40 centimetres give about 9, 6.3 and 4.5 seconds for 10 laps. The three-circles map was checked by program: the satellites at (8,18), (0,0) and (20,6) with distances 12, 10 and 12 fix the spot (8,6). The rover map was solved by program: the shortest message has 9 commands. Videos are still to be found. Fact check 12 Dec 2026: Phailin deaths softened to 'fewer than 100', the Earth-Moon and map checks stood, 'microbe might harm it' and 'rules still being written' were reworded, the whirled-moon safety line was lengthened, and quiz 1 no longer rests on the 2024 PT5 fact.",
   "main_investigation": "The Sealed Jar Survey: a grown-up seals three opaque containers, each holding a different mystery (for example, water and a spoon, dry rice and a steel nut, and a ball of foil in air). The child acts as a space agency and may use only four missions. Flyby: look and lift once. Orbiter: roll it on the floor and tilt it. Lander: shake it and listen with an ear against a cup. Weigh: compare weights on a kitchen scale or a hand balance. After each mission the child writes one clue and a guess. Then they open the jar to check. They see that no single mission gave the answer, and that the clues together did. Backup: if the grown-up has few containers, use two, and repeat with different contents on another day.",
   "verify": [
-   "Counts of moons for Jupiter and Saturn change often. Check the latest count and keep the words 'more than'.",
-   "2024 PT5 circled the Earth for about two months in late 2024.",
-   "Moon figures: 3,474 km wide, one eighty-first of the Earth's mass, the centre of the pair about 4,700 km from the Earth's centre, the drift of 3.8 cm a year and the laser return of about 2.5 seconds.",
-   "Mirrors left between 1969 and 1973 (Apollo 11, 14 and 15, and Lunokhod 1 and 2).",
-   "The NASA retroreflector on Vikram and the December 2023 detection by an American orbiter.",
-   "Linda Morabito's discovery of Io's volcano in 1979.",
-   "The Newton sum for the Earth, Io and Jupiter. Pluto's mass compared with the Moon, and James Christy's 1978 discovery of Charon.",
-   "Sputnik 1's width of 58 cm, the 1958 Explorer 1 result, Aryabhata's mass of 360 kg and its launch date of 19 April 1975, the July 1980 SLV-3 launch of Rohini and the photograph of APPLE on a bullock cart.",
-   "Aryabhata on the two-rupee note from 1976.",
-   "The ISS height of about 400 km and its lap of 92 minutes. The GPS height of 20,200 km and its 12-hour lap. The geostationary height of 35,786 km.",
-   "SITE of 1975 and 1976 reaching about 2,400 villages in six states.",
-   "Cyclone Phailin in October 2013, the number moved and the number of deaths. The 1999 Odisha cyclone deaths.",
-   "That swell from a distant cyclone travels faster than the storm itself and arrives first.",
-   "The GPS clock correction of about 38 millionths of a second a day, and about 10 km a day of drift without it.",
-   "The GRACE separation of about 220 km, the result of the 2009 paper (about 18 cubic kilometres a year) and the names of the authors.",
-   "The Magellan radar mapping dates of 1990 to 1994, the Venera 13 survival of 127 minutes at about 460 degrees Celsius and the Apollo mass of about 382 kg.",
-   "The date of NISAR's launch in 2025 and its repeat time of about 12 days.",
-   "Oldham's date of 1906, Gutenberg's of 1914, Lehmann's of 1936 and the InSight core radius of about 1,800 km.",
-   "The ILSA reading of August 2023 on Chandrayaan-3.",
-   "Shergotty's fall in 1865 near Sherghati in Bihar, and the numbers of Mars and Moon meteorites.",
-   "The 1996 claim about ALH 84001 and the later views.",
-   "Voyager 1's distance of over 24 billion km, its 23-watt transmitter and the delay of over 23 hours. The Indian Deep Space Network dish sizes at Byalalu.",
-   "RTG power loss of about 4 watts a year on the Voyagers, and Juno's solar panels at Jupiter.",
-   "The test Moon at Challakere and the origin of the anorthosite near Salem and Namakkal. The 2024 habitat test in Ladakh.",
-   "The claims about the number of working satellites, the share held by one company and IN-SPACe's start in 2020.",
-   "The geoid low south of India of about 100 metres, the ISS loss of about 2 km a month, the Voyager crossings of 2012 and 2018, and the lengthening of the day by about 2 thousandths of a second a century.",
-   "The details of SRM University's 2011 satellite and of KalamSAT in 2017, and that it flew on a small rocket.",
-   "The wording of Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4.",
-   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
-   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
-   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
-   "Swell periods of more than 10 seconds usually come from distant storms.",
-   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
-   "Jupiter's mass of about 318 Earth masses.",
-   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
-   "The whirled moon times and a pen barrel as the tube.",
-   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
-   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
-   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
-   "Swell periods of more than 10 seconds usually come from distant storms.",
-   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
-   "Jupiter's mass of about 318 Earth masses.",
-   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
-   "The whirled moon times and a pen barrel as the tube.",
-   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
-   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
-   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
-   "Swell periods of more than 10 seconds usually come from distant storms.",
-   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
-   "Jupiter's mass of about 318 Earth masses.",
-   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
-   "The whirled moon times and a pen barrel as the tube.",
-   "The orbit heights, laps and weights in Which Orbit? and the orbit ladder: space station about 400 km and about 92 minutes, navigation about 20,200 km and about 12 hours, high ring about 35,786 km and 1 day. NavIC's mix of geostationary and geosynchronous satellites.",
-   "That GRACE flew low and over the poles, and that NISAR flies in a low polar orbit and scans the land about every 12 days.",
-   "Mars radio delay of about 3 to 22 minutes, Moon laser round trip of about 2.6 seconds and Voyager 1 delay of more than 20 hours.",
-   "Swell periods of more than 10 seconds usually come from distant storms.",
-   "QR codes and CDs use error-correcting codes of the kind used in deep space.",
-   "Jupiter's mass of about 318 Earth masses.",
-   "The Mars Climate Orbiter loss in 1999 from a units mix-up.",
-   "The whirled moon times and a pen barrel as the tube."
+   "Checked on 12 Dec 2026 against reference pages: NISAR launched on 30 July 2025 from Sriharikota into a Sun-synchronous orbit (the 12-day repeat is reported by news sources, not an official page); Phailin evacuations close to a million with sources giving 38 to 86 deaths (the unit now says fewer than 100) and about 10,000 in 1999; the Chandrayaan test Moon at Challakere and the anorthosite from Namakkal district, crushed near Salem; NASA's LRO laser pinged Vikram's reflector on 12 December 2023.",
+   "STILL TO CHECK (written from memory, not found in a source this pass): the number of moons of Jupiter and Saturn (keep 'more than'); 2024 PT5 staying near the Earth for about two months; Moon figures (3,474 km, one eighty-first, centre of the pair about 4,700 km out, 3.8 cm a year, 2.5 second laser return); the 1969 to 1973 mirrors.",
+   "STILL TO CHECK: Linda Morabito 1979; the Newton sums for the Earth, Io and Jupiter; Charon found by Christy in 1978; Sputnik 1 at 58 cm; Explorer 1 in 1958; Aryabhata (360 kg, 19 April 1975, the two-rupee note from 1976), SLV-3 in July 1980 and the APPLE photograph.",
+   "STILL TO CHECK: orbit heights and laps (ISS about 400 km and 92 minutes, navigation about 20,200 km and 12 hours, geostationary 35,786 km); SITE reaching about 2,400 villages in six states; the GPS clock correction of about 38 millionths of a second a day; GRACE (220 km gap, about 18 cubic kilometres a year, the three authors).",
+   "STILL TO CHECK: Magellan 1990 to 1994; Venera 13 for 127 minutes; Apollo about 382 kg; Oldham 1906, Gutenberg 1914, Lehmann 1936 and the InSight core radius of about 1,800 km; the ILSA reading of August 2023 and Pragyan's drive of about 100 metres; Shergotty 1865 and the counts of Mars and Moon meteorites; ALH 84001 in 1996.",
+   "STILL TO CHECK: Voyager 1 beyond 24 billion km with a 23-watt radio and a delay over 23 hours; the Indian Deep Space Network dishes at Byalalu; the RTG power fall of about 4 watts a year; the 2024 Ladakh habitat test; one company holding most working satellites and IN-SPACe in 2020; the geoid low south of India of about 100 metres; the ISS losing about 2 km a month; Voyager crossings in 2012 and 2018; the day lengthening by about 2 thousandths of a second a century.",
+   "STILL TO CHECK: SRM University's satellite of 2011 and KalamSAT of 2017 (64 grams, flown by NASA); Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4 wording; NavIC's mix of geostationary and geosynchronous satellites; Jupiter at about 318 Earth masses; the Mars Climate Orbiter units error of 1999; swell periods above 10 seconds from distant storms.",
+   "Computed by program: the three-circles map (8,6), the rover map (shortest message has 9 commands, the given answer reaches the goal), the orbit ladder distances and the whirled-moon times (about 9, 6.3 and 4.5 seconds for 10 laps with a 50 gram bag at 40 centimetres).",
+   "Home trials still needed: the Sealed Jar Survey results with real tubs; the whirled-moon times."
   ],
   "flashcard_words": [
    "satellite",
@@ -1154,12 +1103,12 @@
    "days": 1,
    "question": "If a planet pulls harder, does its moon go round faster? Can a moon's lap tell us how heavy its planet is?",
    "predict": "A small bag, the moon, is whirled on a string that is pulled by a hanging packet, the planet. Guess whether a heavier packet makes the laps take more time, less time or the same time. Say why you think so.",
-   "fair_test": "The same moon bag, the same string length with the marker at 40 centimetres, and the same number of laps, 10, are used each time. Only the pulling packet changes. It is 100 grams, then 200 grams, then 400 grams. You time 10 laps twice for each packet, and use the middle value. A friend times and counts, and you whirl.",
+   "fair_test": "The same moon bag, the same string length with the marker at 40 centimetres, and the same number of laps, 10, are used each time. Only the pulling packet changes. It is 100 grams, then 200 grams, then 400 grams. You time 10 laps twice for each packet, and use the average of the two. A friend times and counts, and you whirl.",
    "results_table": [
     "Pull (hanging packet in grams)",
     "Time for 10 laps, try 1 (seconds)",
     "Time for 10 laps, try 2 (seconds)",
-    "Middle time (seconds)",
+    "Average time (seconds)",
     "Time for 1 lap (seconds)"
    ],
    "materials": [
@@ -1189,7 +1138,7 @@
      "qty": 1
     }
    ],
-   "safety": "Whirl only in an open space, such as a terrace with a grown-up, away from people, windows and lights. Use only a soft bag. Keep your feet clear of the hanging packet. If the string slips, let go and step back.",
+   "safety": "Whirl only in an open space, such as a terrace with a grown-up, at least 3 metres from people, windows and lights. Tell everyone nearby before you start. Keep the moon bag soft and light, about 50 grams, and never use a stone or a metal weight. Use only a soft bag. Keep your feet clear of the hanging packet. If the string slips, let go and step back.",
    "record": "Fill in the table. Work out the time for one lap. Write whether a stronger pull gave a shorter or longer lap. Write what you think, what you saw and why. Last, write what this test cannot tell you. The test shows that a stronger pull means a faster moon. It cannot weigh a planet by itself. For that you need the sum, which uses the distance and the lap time of a real moon.",
    "context": "In this experiment you whirl a small bag on a string, pulled by a hanging packet, and time its laps. You find out how a moon's lap shows how hard its planet pulls, and so how heavy the planet is.",
    "setup": [
@@ -1692,7 +1641,7 @@
      "id": "ch1s3",
      "mins": 10,
      "do": "Give the message to your friend. The friend plays the rover and does exactly what is written, one command at a time, with the counter on the map. If the next square is a rock, the rover stops. Mark where it ended.",
-     "say": "The rover cannot think of anything but what is written. Does it reach the goal?",
+     "say": "The rover does only what is written. Does it reach the goal?",
      "kid": "Your friend moves the counter. Watch what happens.",
      "adult": false,
      "ask": [
@@ -1898,7 +1847,7 @@
     "Yes, but only if it has lights"
    ],
    "a": 2,
-   "why": "A satellite is any body that goes round a bigger body because of its pull. The rock 2024 PT5 was a small natural satellite for about two months.",
+   "why": "A satellite is any body that goes round a bigger body because of its pull.",
    "outcome": 0
   },
   {
@@ -2273,7 +2222,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "At the same distance, a moon of X laps in half the time a moon of Y takes. How many times heavier is X?",
+     "p": "At the same distance, X's moon laps in half the time of Y's moon. How many times heavier is X?",
      "opts": [
       "2 times",
       "4 times",
@@ -2402,7 +2351,7 @@
     },
     {
      "t": "count",
-     "p": "A radio message takes 8 minutes each way to Mars. How many minutes before you hear that a rover obeyed a stop command?",
+     "p": "A radio message takes 8 minutes each way to Mars. How many minutes until you hear that a rover obeyed?",
      "a": 16,
      "why": "Each way takes 8 minutes, so a question and a reply take 8 plus 8, which is 16 minutes.",
      "outcome": 6
@@ -2441,7 +2390,7 @@
      "views": [
       {
        "who": "COSPAR, the committee that sets planetary protection rules",
-       "says": "If life exists on Mars, an Earth microbe might harm it or confuse the search. Once spoiled, a world cannot be made new."
+       "says": "If life exists on Mars, microbes from the Earth might harm those living beings or confuse the search for them. Once spoiled, a world cannot be made new."
       },
       {
        "who": "Critics of the cost",
@@ -2473,7 +2422,7 @@
      "t": "mcq",
      "p": "A student says a moon's lap does not depend on its planet's mass. What is wrong?",
      "opts": [
-      "Moons never feel any pull",
+      "Moons are never pulled at all",
       "The lap depends only on the moon's mass",
       "All planets have the same mass",
       "A heavier planet needs a faster moon at the same distance"
@@ -2837,8 +2786,8 @@
    "a": "It is always catching the news."
   },
   {
-   "j": "Why did the Mars rover take so long to answer the phone?",
-   "a": "The call was still on its 22-minute way."
+   "j": "Why is a call to Mars like sending a letter?",
+   "a": "You may wait up to 22 minutes for the reply."
   },
   {
    "j": "Why do astronauts on the space station never miss a sunrise?",

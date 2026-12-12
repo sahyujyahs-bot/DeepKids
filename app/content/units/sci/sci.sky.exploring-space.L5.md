@@ -1,7 +1,7 @@
 # Exploring space: natural and man-made satellites, and how we learn about places we cannot visit
 `sci.sky.exploring-space.L5`
 
-**Summary.** The Moon goes round the Earth, and so does the International Space Station. Nature made one and thousands of people made the other, yet they follow the same rule. This lesson asks what satellites are, what they do for people in India and everywhere, and how we find out about places no one can reach, from the middle of the Earth to the surface of Venus. You will see how sound, weight, radio and light each give one clue, and you will practise on a sealed jar, as a space agency practises on a sealed world.
+**Summary.** The Moon goes round the Earth, and so does the International Space Station. Nature made one and thousands of people made the other, yet they follow the same rule. This lesson asks what satellites do for people in India and everywhere. It also asks how sound, weight, radio and light tell us about places no one can reach, from the middle of the Earth to Venus. You practise on a sealed jar, as a space agency practises on a sealed world.
 
 **Intro.** *You are holding a sealed jar. You may not open it, look inside or taste what is in it. Can you find out what is in the jar? What would you try first?* Space scientists face a sealed jar every day. Nobody can stand in the middle of the Earth, or on the surface of Venus, where the ground is hot enough to melt lead. Yet we know a great deal about both. In this lesson you learn how satellites, natural and man-made, work and help us. Then you learn how people find out about faraway places from the messages that come back: light, sound, weight and radio.
 
@@ -67,7 +67,7 @@
 The Moon is a satellite of the Earth. The Earth is a satellite of the Sun. Even the Sun is a satellite, because it goes round the middle of the Milky Way. The International Space Station is a satellite of the Earth too. All of them follow one rule. Each is falling towards the bigger body, and because of its sideways speed it keeps missing it. A man-made satellite follows exactly the same rule as the Moon. Only the way it got there differs. A moon was made by nature, and a satellite was lifted by a rocket and then pushed sideways. More than 10,000 working satellites circle the Earth today, and one Moon.
 - e.g. The Earth goes round the Sun at about 30 kilometres each second.
 - e.g. Jupiter has more than 90 known moons and Saturn has more than 270. The numbers keep growing as telescopes get better.
-- e.g. In late 2024 a small rock called 2024 PT5 circled the Earth for about two months, like a visiting moon, and then moved on.
+- e.g. In late 2024 a small rock called 2024 PT5 stayed near the Earth for about two months. It circled like a visiting moon, then moved on.
 ### The Moon is a big satellite for its planet, and mirrors left there let us measure it to a few millimetres · *defined*
 **Definition:** The Moon is the Earth's one natural satellite. It is about a quarter of the Earth's width and about 384,400 kilometres away.
 
@@ -93,7 +93,7 @@ A planet's pull decides how fast a moon must go to stay in orbit. A heavier plan
 **Definition:** Sputnik 1, launched on 4 October 1957, was the first artificial satellite. Aryabhata, launched on 19 April 1975, was India's first.
 
 Sputnik 1 was a metal ball 58 centimetres wide that beeped a radio signal. The Soviet Union launched it. In January 1958, the American satellite Explorer 1 found that a belt of fast particles circles the Earth. It is called the Van Allen belt. India's first satellite, Aryabhata, was named after the astronomer from about 500 CE. It was built by ISRO under U. R. Rao and launched from the Soviet Union in April 1975. It weighed 360 kilograms. India's own rocket first put a satellite in orbit in July 1980, when SLV-3 carried Rohini from Sriharikota.
-- e.g. A photograph of the experimental satellite APPLE being carried on a bullock cart in 1981 became famous as a sign of how India built its space programme with simple means.
+- e.g. A photograph of the satellite APPLE on a bullock cart in 1981 became famous. It shows how India built its space programme with simple means.
 - e.g. Aryabhata appeared on the back of the two-rupee note from 1976.
 - e.g. Today India builds satellites at several centres and launches them from Sriharikota in Andhra Pradesh.
 ### Where a satellite flies decides what it can do · *defined*
@@ -113,12 +113,12 @@ At about 35,786 kilometres above the equator, a satellite goes round in about on
 ### Weather from above: the cyclone seen before it arrives · *defined*
 **Definition:** A weather satellite takes pictures of clouds and measures heat and moisture from above, over a whole sea at once.
 
-A ship or a coastal town sees only a small part of the sky. A satellite 36,000 kilometres up sees nearly half the Earth at once, and sends new pictures every half hour or so. India's INSAT-3D and INSAT-3DR watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud days before it reaches land. The size of its eye and the cold of its cloud tops show how strong it is. In October 2013, forecasts from satellites and radars helped officials in Odisha move about a million people before Cyclone Phailin struck. Fewer than 50 people died. A cyclone in the same state in 1999 killed about 10,000.
+A ship or a coastal town sees only a small part of the sky. A satellite 36,000 kilometres up sees nearly half the Earth at once, and sends new pictures every half hour or so. India's INSAT-3D and INSAT-3DR watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud days before it reaches land. The size of its eye and the cold of its cloud tops show how strong it is. In October 2013, forecasts from satellites and radars helped officials in Odisha and Andhra Pradesh move close to a million people before Cyclone Phailin struck. Fewer than 100 people died. A cyclone in the same state in 1999 killed about 10,000.
 - e.g. The India Meteorological Department uses satellite pictures together with ships, buoys and radars to issue warnings.
 - e.g. Warnings to fishing villages go by phone messages, radio and sirens.
 - e.g. A satellite can also see a smoke haze, a flood in Assam and snow on the Himalaya.
 - **Fishing communities along the Tamil Nadu and Andhra coasts, whose knowledge of the sea is many generations old:** They read long, slow swell and the colour of the sky. Waves from a distant storm run faster than the storm and arrive first, so swell can warn them days ahead.
-- **Meteorologists who use satellites:** A satellite sees the whole storm, its size, its eye and its path. It cannot feel the swell at one particular beach. The two kinds of knowledge show different parts of the same storm.
+- **Meteorologists who use satellites:** A satellite sees the whole storm, its size, its eye and its path. It misses the swell at one particular beach. The two kinds of knowledge show different parts of the same storm.
 ### Position from clocks in the sky: how GPS and NavIC find where you are · *defined*
 **Definition:** A navigation satellite broadcasts the time it sent its signal. A receiver measures how long the signal took to arrive, and so how far away the satellite is.
 
@@ -136,13 +136,13 @@ A heavy place on the Earth pulls a passing satellite a little more. GRACE had tw
 ### Thousands of new satellites bring the internet to far places, and raise the question of who gets the sky · *debated*
 **Definition:** A satellite constellation is a large group of satellites that work together. In the 2020s, companies began launching thousands of small satellites in low orbits.
 
-In the 2020s companies began to launch thousands of small satellites in low orbits, to send the internet to any place. By 2025 most working satellites belonged to one company's group. For a village without a cable or a tower, this can bring a school or a clinic online. But astronomers see streaks of light across their photographs, and radio astronomers worry about noise. More satellites mean more chances of collisions and more broken pieces. Low satellites fall back and burn up within a few years, which adds metal dust to the high air. People disagree about how many is too many, and who should decide.
+In the 2020s companies began to launch thousands of small satellites in low orbits, to send the internet to any place. By 2025 most working satellites belonged to one company's group. For a village without a cable or a tower, this can bring a school or a clinic online. But astronomers see streaks of light across their photographs, and radio astronomers worry about noise. More satellites mean a higher chance of collisions and extra broken pieces. Low satellites fall back and burn up within a few years, which adds metal dust to the high air. People disagree about how many is too many, and who should decide.
 - e.g. On a clear evening, new satellites can appear as a straight line of lights crossing the sky.
 - e.g. Low satellites fall back in a few years, so they clear themselves. Higher ones stay for decades.
 - e.g. After astronomers complained, some companies shaded or darkened their satellites to make them less bright.
 - **Companies that run the constellations, and communities in remote places that use them:** The internet reaches places where cables are too costly. A school in a hill village or a fishing village can reach teachers and doctors far away.
 - **Astronomers who watch the whole sky with big telescopes:** Streaks spoil long photographs and radio noise hides faint signals. They want fewer, darker satellites and a say in the rules.
-- **Governments and lawyers, under the Outer Space Treaty of 1967 and the International Telecommunication Union:** Each country is responsible for its satellites. India set up IN-SPACe in 2020 to approve private space work. The rules are still catching up with the numbers.
+- **Governments and lawyers, under the Outer Space Treaty of 1967 and the International Telecommunication Union:** Each country is responsible for its satellites. India set up IN-SPACe in 2020 to approve private space work. The rules have not kept pace with the numbers.
 ### Radar and radio see through cloud and dark, on the Earth, on Venus and on Titan · *defined*
 **Definition:** Radar sends out radio waves and listens for the echo. Cloud and darkness do not stop radio waves, so radar can map a surface that eyes cannot see.
 
@@ -156,7 +156,7 @@ Venus is wrapped in thick cloud, so no camera in orbit can see its ground. From 
 Each step costs more and tells more. A flyby, such as Voyager 2 passing Uranus in 1986 and Neptune in 1989, gets a few hours of pictures. An orbiter, such as Cassini, which circled Saturn for 13 years, can map and watch change. A lander, such as the Huygens probe on Titan or Venera 13 on Venus, can touch the ground. Venera 13 worked for 127 minutes in heat of about 460 degrees Celsius. A sample return gives rocks to study in a laboratory. The Apollo missions brought back about 382 kilograms of Moon rock. Spacecraft have also returned grains of the asteroids Ryugu in 2020 and Bennu in 2023.
 - e.g. Mangalyaan, India's Mars Orbiter Mission, entered orbit round Mars on 24 September 2014, on its first try.
 - e.g. Chandrayaan-3's lander Vikram touched down near the Moon's south pole on 23 August 2023, and its rover Pragyan drove about 100 metres.
-- e.g. Only one spacecraft, Voyager 2, has ever passed Uranus or Neptune, so most of what we know of them comes from a few hours of 1986 and 1989.
+- e.g. Only one spacecraft, Voyager 2, has ever passed Uranus or Neptune. Most of what we know of them comes from a few hours in 1986 and 1989.
 ### Listening: waves from quakes show what is inside the Earth, the Moon and Mars · *defined*
 **Definition:** Seismology is the study of waves from quakes. The waves change speed and bend as they cross different layers, so they show what is inside a world.
 
@@ -174,7 +174,7 @@ When an asteroid hits Mars hard, a few rocks are blasted out fast enough to leav
 - e.g. A Mars meteorite called ALH 84001 was found in Antarctica in 1984. In 1996 a team said it held shapes like tiny fossils.
 - e.g. Moon meteorites let scientists study the rocks of the Moon's far side without a spacecraft.
 - **David McKay and colleagues, in 1996:** They said that tiny shapes and minerals in ALH 84001 could be traces of ancient life on Mars.
-- **Most researchers since:** They found that non-living processes can make the same shapes and minerals. Most now do not think the rock holds fossils, though the question of life on early Mars stays open.
+- **Most researchers since:** They found that non-living processes can make the same shapes and minerals. Most now doubt that the rock holds fossils, though the question of life on early Mars stays open.
 ### A whisper across space: how a 23-watt radio on Voyager is heard 24 billion kilometres away · *defined*
 **Definition:** The Deep Space Network is a set of huge radio dishes round the world that talk to spacecraft far from the Earth. India has its own deep space dishes near Bengaluru.
 
@@ -215,7 +215,7 @@ No one message tells all. A sound from a jar tells that something rattles. A wei
 - The Moon's pull is slowing the Earth's spin, so each day gets longer by about 2 thousandths of a second every hundred years. *How we know:* Ancient Babylonian and Chinese records of eclipses give the places where an eclipse was seen. They do not match a steady spin, but they match one that has been slowing. Fossil corals that record days in a year agree.
 
 ## How we found out
-**Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann, 1774 CE to 1936 CE.** For a long time people thought the Earth was solid rock all through. In 1774 Nevil Maskelyne in Scotland measured how much a mountain pulled a hanging weight sideways, and from this estimated the Earth's weight. In 1798 Henry Cavendish, using an apparatus John Michell had designed, measured the tiny pull between lead balls and gave the Earth's density as about 5.4 times that of water. But rock at the surface is only about 2.7 times as dense as water. So the inside must hold something much heavier, probably metal. In 1906 Richard Oldham saw that waves from quakes behave as if the middle is liquid. In 1914 Beno Gutenberg found how deep that core begins, about 2,900 kilometres down. In 1936 Inge Lehmann found faint waves that showed a solid ball inside the liquid. A weighing and a listening agreed on a hidden core, though no one has ever been there.  
+**Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann, 1774 CE to 1936 CE.** For a long time people thought the Earth was solid rock all through. In 1774 Nevil Maskelyne in Scotland measured how much a mountain pulled a hanging weight sideways, and from this estimated the Earth's weight. In 1798 Henry Cavendish used an apparatus that John Michell had designed. He measured the tiny pull between lead balls and gave the Earth's density as about 5.4 times that of water. But rock at the surface is only about 2.7 times as dense as water. So the inside must hold something much heavier, probably metal. In 1906 Richard Oldham saw that waves from quakes behave as if the middle is liquid. In 1914 Beno Gutenberg found how deep that core begins, about 2,900 kilometres down. In 1936 Inge Lehmann found faint waves that showed a solid ball inside the liquid. A weighing and a listening agreed on a hidden core, though no one has ever been there.  
 *What people believed before:* That the Earth is solid rock all the way through. It was believable because rock is all anyone could see, and nobody could dig more than a few kilometres.
 
 ## Challenging perspectives
@@ -223,11 +223,11 @@ No one message tells all. A sound from a jar tells that something rattles. A wei
   For: Rocks do move between Mars and the Earth, and some microbes survive for years in space in tests on the space station.  
   Against: Few microbes would survive the blast of leaving, the long trip and the fall. And it would not explain how life began in the first place, only where.
 - **Spacecraft should be cleaned so well that no microbe from the Earth reaches Mars.** (The international committee COSPAR, which sets planetary protection rules, and critics of the cost; *debated*)  
-  For: If life exists on Mars, an Earth microbe might harm it or confuse a search. Once spoiled, a world cannot be made new.  
+  For: If life exists on Mars, microbes from the Earth might harm those living beings or confuse a search for them. Once spoiled, a world cannot be made new.  
   Against: Perfect cleaning is impossible, costs a great deal, and would slow missions. Some scientists think Earth microbes could not survive on Mars anyway.
 - **Only big space agencies and rich companies can build a satellite.** (People who think of space as a place for giants; *rejected*)  
   For: Rockets and launches cost huge sums.  
-  Against: Students at SRM University in Chennai built a small satellite that was launched in 2011. In 2017 Rifath Shaarook, an 18-year-old from Pallapatti in Tamil Nadu, built KalamSAT, a satellite weighing only 64 grams, which NASA flew on a small rocket. Many university and school teams now build and launch tiny satellites.
+  Against: Students at SRM University in Chennai built a small satellite that was launched in 2011. In 2017 Rifath Shaarook, an 18-year-old from Pallapatti in Tamil Nadu, built KalamSAT. It weighed only 64 grams, and NASA flew it on a small rocket. Many university and school teams now build and launch tiny satellites.
 
 ## Roots
 We have learned how satellites fall and fly, and how we know places we cannot visit. Now we ask what this tells us about who we are, what life is and what this world is.
@@ -237,18 +237,18 @@ We have learned how satellites fall and fly, and how we know places we cannot vi
 *Evidence:* In the Sealed Jar Survey, the child never touched the contents, and still made a good guess from the messages that came out. An astronaut on the Moon also knows the Moon only by light, sound and touch.
 
 - *who am i:* You are a receiver. Your eyes catch light, your ears catch waves in the air and your skin feels touch. Everything you know has come to you as messages, and you join them into one picture, as a space agency does.
-- *what is life:* Every living being reads messages from the world. A plant bends to light, a bee sees patterns in ultraviolet, a dung beetle uses the Milky Way as a compass and a fisherwoman feels a swell. Each reads a different set of messages, so each builds a different picture of the same sea.
+- *what is life:* Every living being reads messages from the world. A plant bends to light. A bee sees patterns in ultraviolet. A dung beetle uses the Milky Way as a compass. A fisherwoman feels a swell. Each reads a different set of messages, so each builds a different picture of the same sea.
 - *what is this world:* The world is joined by messages that travel at different speeds, such as a storm's swell, a radio signal and light. A place is never known all at once. It is known by the messages that reach us from it, and by comparing them.
 
 Nobody has touched Mars with their own hand, yet we know its core, its air and its rocks. We know it by joining light, sound, weight and radio. A fisherwoman knows a storm by its swell, and a satellite knows it by light. Each message is partial, and what we call knowing is putting them together. Consciousness is the ground from which all knowing arises, and the sender, the message and the receiver are that one ground. Many scientists do not accept this last step, and their view is given below.
 
 - **Rig Veda 1.164.46:** The truth is one, and the wise speak of it in many ways. (The lesson found one Earth, weighed three ways and heard through quakes, and found the same core each time. Many methods, one world.)
 - **Thirukkural 423, by Thiruvalluvar:** Whatever the thing is, and whoever says it, wisdom is finding the true meaning in it. (The fisherwoman's swell and the satellite's picture are two different speakers. The Kural asks us to look for what is true in each, and not to ask who is speaking.)
-- **The Udana, 6.4, a text of the Pali Buddhist canon:** Blind men touch different parts of an elephant. Each is sure it is a pillar, a rope or a wall, and they argue. (Each tool in the Sealed Jar Survey touches only one part. The story shows why a single clue can mislead and why the clues must be joined.)
+- **The Udana, 6.4, a text of the Pali Buddhist canon:** Blind men touch different parts of an elephant. Each is sure the elephant is like the part he touched, and they argue. (Each tool in the Sealed Jar Survey touches only one part. The story shows why a single clue can mislead and why the clues must be joined.)
 - Science (settled): Weighing the Earth with lead balls, with the Moon's lap and with satellites gives the same answer, about 6 followed by 24 zeros, in kilograms.
 - Science (open): Whether Mars ever held life, and whether rocks can carry life between worlds, is not known.
 - Other view, Direct realists among philosophers, and many scientists: Standing on a planet is different from receiving a signal from it. A person or a robot on the surface touches the thing itself, and the messages are only a way to describe it. They say that calling everything a message risks forgetting that something real sends it.
-- Practice, Five messages from a room (3 min): Sit still and close your eyes for one minute. In your head, list five messages that reach you from the room: a sound, the touch of the chair, a smell, the heat on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?
+- Practice, Five messages from a room (3 min): Sit still and close your eyes for one minute. Name five messages that reach you from the room. Try a sound, the touch of the chair, a smell, the heat on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?
 - Ask: If every place is known by messages, what is different about a place you have never visited and one you live in?
 - Ask: When two messages from the same place disagree, how do you decide what is true?
 - Ask: What would you want to know about your own street that you can only learn from far above?
@@ -388,10 +388,10 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 ### e2 · The whirled moon: does a stronger pull make a moon go round faster? (30 min)
 - **question:** If a planet pulls harder, does its moon go round faster? Can a moon's lap tell us how heavy its planet is?
 - **predict:** A small bag, the moon, is whirled on a string that is pulled by a hanging packet, the planet. Guess whether a heavier packet makes the laps take more time, less time or the same time. Say why you think so.
-- **fair test:** The same moon bag, the same string length with the marker at 40 centimetres, and the same number of laps, 10, are used each time. Only the pulling packet changes. It is 100 grams, then 200 grams, then 400 grams. You time 10 laps twice for each packet, and use the middle value. A friend times and counts, and you whirl.
-- **safety:** Whirl only in an open space, such as a terrace with a grown-up, away from people, windows and lights. Use only a soft bag. Keep your feet clear of the hanging packet. If the string slips, let go and step back.
+- **fair test:** The same moon bag, the same string length with the marker at 40 centimetres, and the same number of laps, 10, are used each time. Only the pulling packet changes. It is 100 grams, then 200 grams, then 400 grams. You time 10 laps twice for each packet, and use the average of the two. A friend times and counts, and you whirl.
+- **safety:** Whirl only in an open space, such as a terrace with a grown-up, at least 3 metres from people, windows and lights. Tell everyone nearby before you start. Keep the moon bag soft and light, about 50 grams, and never use a stone or a metal weight. Use only a soft bag. Keep your feet clear of the hanging packet. If the string slips, let go and step back.
 - **record:** Fill in the table. Work out the time for one lap. Write whether a stronger pull gave a shorter or longer lap. Write what you think, what you saw and why. Last, write what this test cannot tell you. The test shows that a stronger pull means a faster moon. It cannot weigh a planet by itself. For that you need the sum, which uses the distance and the lap time of a real moon.
-- **results table:** Pull (hanging packet in grams) | Time for 10 laps, try 1 (seconds) | Time for 10 laps, try 2 (seconds) | Middle time (seconds) | Time for 1 lap (seconds)
+- **results table:** Pull (hanging packet in grams) | Time for 10 laps, try 1 (seconds) | Time for 10 laps, try 2 (seconds) | Average time (seconds) | Time for 1 lap (seconds)
 - **e2s1 (6 min) · grown-up needed**  
   *Parent does:* Thread the string through the pen barrel. Tie the moon bag to one end. Tie a big knot at the other end, and hang the 100 gram packet from it. Put a tape marker on the string 40 centimetres from the bag.  
   *Parent says:* The bag is the moon and the packet is the planet's pull. The marker tells us the orbit has the same size every time.  
@@ -513,7 +513,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
   - Ask: Why must you check every square before you send? (good: The rover cannot be steered, so one mistake ends the drive.; A rock on the way means the rover stops.)
 - **ch1s3 (10 min)**  
   *Parent does:* Give the message to your friend. The friend plays the rover and does exactly what is written, one command at a time, with the counter on the map. If the next square is a rock, the rover stops. Mark where it ended.  
-  *Parent says:* The rover cannot think of anything but what is written. Does it reach the goal?  
+  *Parent says:* The rover does only what is written. Does it reach the goal?  
   *Child mode:* Your friend moves the counter. Watch what happens.
   - Ask: Did the rover reach the goal? If not, where did it stop and why? (good: Yes, or it stopped at a rock because the message missed it.; If it stopped, the message needs to change, and a safe stop kept it from being damaged.)
 - **ch1s4 (8 min)**  
@@ -558,7 +558,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 15. (odd) Which is the odd one out? Flyby, orbiter, lander, laser.  
    **Answer:** Laser. *Why:* A flyby, an orbiter and a lander are kinds of visit. A laser is a beam of light.
 ### Weighing planets, fixing places and messages across space (stretch) (stretch, 15 questions)
-1. (mcq) At the same distance, a moon of X laps in half the time a moon of Y takes. How many times heavier is X?  
+1. (mcq) At the same distance, X's moon laps in half the time of Y's moon. How many times heavier is X?  
    Options: 2 times / 4 times / Half as heavy / 8 times  
    **Answer:** 4 times. *Why:* The planet's mass goes as 1 divided by the lap time squared. Half the time gives 2 times 2, which is 4 times the mass.
 2. (count) A satellite's signal takes 0.08 seconds to arrive. Light goes 300,000 kilometres a second. How far is it?  
@@ -579,7 +579,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 9. (mcq) Solar panels work worse far from the Sun. Why does Jupiter get only about one twenty-seventh of the Earth's sunlight?  
    Options: The Sun gets dimmer there / Jupiter's clouds block it / Space is cold / Sunlight spreads out as the square of the distance  
    **Answer:** Sunlight spreads out as the square of the distance. *Why:* Jupiter is about 5 times as far from the Sun as the Earth. 5 times 5 is about 25, near the one twenty-seventh. So a spacecraft far out needs another power source.
-10. (count) A radio message takes 8 minutes each way to Mars. How many minutes before you hear that a rover obeyed a stop command?  
+10. (count) A radio message takes 8 minutes each way to Mars. How many minutes until you hear that a rover obeyed?  
    **Answer:** 16. *Why:* Each way takes 8 minutes, so a question and a reply take 8 plus 8, which is 16 minutes.
 11. (write) Why was Inge Lehmann's work on faint waves important?  
    **Answer:** Answers vary. She studied faint waves that others thought were errors and showed that the Earth has a solid inner core inside the liquid one. She showed that what looks like noise can carry a message.. *Why:* Small, odd signals can reveal something new when someone takes them seriously.
@@ -594,7 +594,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
    **Answer:** Mercury. *Why:* Titan, Io and Europa are moons. Mercury is a planet.
 ### Faulty sums, rovers and the arguments about space (challenge) (challenge, 15 questions)
 1. (mcq) A student says a moon's lap does not depend on its planet's mass. What is wrong?  
-   Options: Moons never feel any pull / The lap depends only on the moon's mass / All planets have the same mass / A heavier planet needs a faster moon at the same distance  
+   Options: Moons are never pulled at all / The lap depends only on the moon's mass / All planets have the same mass / A heavier planet needs a faster moon at the same distance  
    **Answer:** A heavier planet needs a faster moon at the same distance. *Why:* The pull sets the speed needed to stay in orbit, so the lap shows the planet's mass. This is how Jupiter was weighed from Io.
 2. (count) At the same distance, P's moon laps in 6 days and Q's in 3. How many times heavier is Q?  
    **Answer:** 4. *Why:* Half the lap time means 4 times the mass, because mass goes as 1 divided by the lap time squared.
@@ -635,7 +635,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 ## Quiz
 1. (mcq) A bus-sized rock goes round the Earth for a while because of the Earth's pull. Is it a satellite?  
    Options: No, only things made by people are satellites / No, only things that stay for years count / Yes, anything that goes round a bigger body by its pull is one / Yes, but only if it has lights  
-   **Answer:** Yes, anything that goes round a bigger body by its pull is one. *Why:* A satellite is any body that goes round a bigger body because of its pull. The rock 2024 PT5 was a small natural satellite for about two months.
+   **Answer:** Yes, anything that goes round a bigger body by its pull is one. *Why:* A satellite is any body that goes round a bigger body because of its pull.
 2. (mcq) How is the Moon's path like the space station's?  
    Options: Each keeps missing the Earth as it falls towards it / Both are held up by rockets / Both are pushed forward by the Sun / Both float because there is no gravity  
    **Answer:** Each keeps missing the Earth as it falls towards it. *Why:* Both are falling towards the Earth, but their sideways speed carries them past it again and again. Gravity is strong at the station's height, so it is not zero.
@@ -697,7 +697,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 - **Did life ever begin on Mars?** Rovers have found old riverbeds and rocks that formed in water. No rover has found a clear sign of life, and the best test would need samples brought to laboratories on the Earth.
 - **What is under the ice of Europa and Enceladus, and could living beings be there?** Both moons seem to have salty oceans. Spacecraft will visit Europa in the 2030s, but nobody has yet tasted the water or seen the sea floor.
 - **What are Uranus and Neptune made of inside?** Only one spacecraft has ever passed them, in 1986 and 1989. Their deep layers of water, ammonia and methane may be strange forms of matter that no laboratory has yet made.
-- **How many satellites can the sky hold safely?** The number depends on how often satellites collide, how bright they are and how quickly they fall back. Studies disagree, and the rules are still being written.
+- **How many satellites can the sky hold safely?** The number depends on how often satellites collide, how bright they are and how quickly they fall back. Studies disagree, and countries do not yet share one set of rules.
 - **Why do the Moon's near side and far side look so different?** The far side has thicker crust and far fewer dark plains. Ideas include a huge early crash and the heat of the young Earth. No idea has been proved.
 
 ## Questions to ask kids
@@ -712,7 +712,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 - What kind of music do geologists on Mars like? *Rock.*
 - Why is a satellite poor at keeping secrets? *It broadcasts everything.*
 - Why does a satellite dish make a good friend? *It is always catching the news.*
-- Why did the Mars rover take so long to answer the phone? *The call was still on its 22-minute way.*
+- Why is a call to Mars like sending a letter? *You may wait up to 22 minutes for the reply.*
 - Why do astronauts on the space station never miss a sunrise? *They see 16 of them every day.*
 - What meal does the Moon like best? *Launch.*
 - Why does the high ring never need an alarm clock? *It goes round on the dot, once a day.*

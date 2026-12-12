@@ -1,9 +1,9 @@
 # Stars and galaxies: how a star lives and dies, and where we sit in the Milky Way
 `sci.sky.stars-and-galaxies.L5`
 
-**Summary.** Every star in the night sky is shining now, yet nobody has ever watched one star live its whole life. A star lasts millions or billions of years, and a person lives about a hundred. So how do astronomers know how stars are born, grow old and die? In this lesson you plot real stars by colour and brightness, and the plot turns out to be a life story. Then you follow stars from the cloud that makes them to the dust they leave behind, and step back to see the whole Milky Way and where the Sun sits in it.
+**Summary.** Every star in the night sky is shining now, yet nobody has ever watched one star live its whole life. A star lasts millions or billions of years, and a person lives about a hundred. So how do astronomers know how stars are born, grow old and die? In this lesson you plot real stars by colour and brightness, and the plot turns out to be a life story. Then you follow stars from their birth cloud to the dust they leave behind, and see where the Sun sits in the whole Milky Way.
 
-**Intro.** *Walk through a forest of banyan trees. Some are tiny seedlings, some are wide and green, and some are old and hollow. Nobody had to wait two hundred years to learn how a banyan grows. How could you read a whole life from one walk through the forest?* Stars are like that. A star's life is far too long to watch, but the sky holds young, middle-aged and old stars all at once. In this lesson you sort real stars into a picture, and the picture tells you how a star is born, how long it lives and how it ends. Then you zoom out to our own galaxy, the Milky Way, and ask where the Sun sits inside it and how we could ever find out, since we cannot step outside.
+**Intro.** *Walk through a forest of banyan trees. Some are tiny seedlings, some are wide and green, and some are old and hollow. Nobody had to wait two hundred years to learn how a banyan grows. How could you read a whole life from one walk through the forest?* Stars are like that. A star's life is far too long to watch, but the sky holds young, middle-aged and old stars all at once. In this lesson you sort real stars into a picture. The picture tells you how a star is born, how long it lives and how it ends. Then you zoom out to our own galaxy, the Milky Way. Where does the Sun sit inside it, and how can we find out when we cannot step outside?
 
 ## Learning outcomes
 0. I can say how far a light-year is and place the Moon, the Sun, the nearest star and the Milky Way on a ladder of light-times.
@@ -54,6 +54,7 @@
 - **Orbit**: The path an object takes as it goes round another, held by gravity. *e.g.* The Sun goes round the middle of the Milky Way in an orbit that takes about 230 million years.
 - **Mass**: How much matter an object holds. A heavier star has more mass. *e.g.* A star with 10 times the Sun's mass has 10 times as much matter as the Sun.
 - **Atom**: The tiny building block of all matter. A star is made of atoms. *e.g.* Gold and iron are made of different kinds of atoms.
+- **Pressure**: How hard something pushes on each bit of a surface. Squeezing a gas raises its pressure. *e.g.* A pumped-up tyre holds air at a high pressure.
 - **Gravity**: The pull that every object with mass has on every other. It holds stars, galaxies and the Earth together. *e.g.* Gravity pulls a gas cloud inward until a star forms.
 
 ## Explanations
@@ -74,8 +75,8 @@ About three out of every four stars in the Milky Way are red dwarfs. A red dwarf
 - e.g. Sirius is about twice as heavy as the Sun and shines about 25 times as bright.
 - e.g. The red star at Orion's shoulder is the nakshatra Ardra. Its Tamil name is Thiruvathirai and its Malayalam name is Thiruvathira.
 - e.g. Most of the stars in a dark village sky are bright, rare stars. The common dim ones are all there too, but too faint to see.
-- **Indian sky tradition, in which the red star at Orion's shoulder is the nakshatra Ardra:** Ardra is a Sanskrit word that means moist or wet. The festival Arudra Darshan in Tamil Nadu and the festival Thiruvathira in Kerala carry the name of this star. People noticed its red colour and watched it for centuries.
-- **Modern astronomers, who call Betelgeuse a red supergiant:** The star's surface is cooler than the Sun's, about 3,300 degrees Celsius compared with about 5,500. But it is so wide that it shines tens of thousands of times as bright as the Sun. It has swelled because it is near the end of its life.
+- **Indian sky tradition, in which the red star at Orion's shoulder is the nakshatra Ardra:** Ardra is a Sanskrit word that means moist or wet. The festival Arudra Darshan in Tamil Nadu and the festival Thiruvathira in Kerala carry the name of this star. People noticed its red colour and watched it for centuries. Most modern lists match Ardra with Betelgeuse, but some scholars read the old texts as pointing to a star in Gemini, so the match is debated.
+- **Modern astronomers, who call Betelgeuse a red supergiant:** The star's surface is cooler than the Sun's, about 3,300 degrees Celsius compared with about 5,500. But it is so wide that it shines about 100,000 times as bright as the Sun, though estimates run from about 65,000 to 125,000. It has swelled because it is near the end of its life.
 ### Sort stars by colour and brightness, and they fall into groups · *defined*
 **Definition:** A Hertzsprung-Russell diagram is a graph of stars, with colour along the bottom, which tells the temperature, and brightness up the side.
 
@@ -121,7 +122,7 @@ A big cloud does not make one star. It breaks into many clumps, and each clump b
 **Definition:** A main sequence star fuses hydrogen into helium in its core and stays steady for billions of years. The Sun is about halfway through this stage.
 
 In its middle age, a star is in balance. Gravity pulls inward, and hot gas pushes outward, and neither wins. Fusion in the core keeps the gas hot, and the balance holds for billions of years. The Sun is 4.6 billion years old and has about 5 billion years of this steady life left. Over that time it slowly gets brighter, by about one percent in every hundred million years. In about a billion years it will be about 10 percent brighter. Many scientists think that will be enough to make the Earth's oceans slowly disappear, long before the Sun itself changes shape.
-- e.g. If the Sun's 10 billion years of steady shining were a school day of 10 hours, we are now about 4 hours and 36 minutes into it.
+- e.g. Think of the Sun's 10 billion years of steady shining as a school day of 10 hours. We are now about 4 hours and 36 minutes into it.
 - e.g. Astronomers call a star like the Sun a yellow dwarf. The word dwarf only means the star is on the main sequence band.
 - e.g. A red dwarf like Proxima Centauri stays in middle age so long that no red dwarf in the universe has yet left it.
 ### A star like the Sun ends gently, as a red giant, a glowing shell and a white dwarf · *defined*
@@ -137,7 +138,7 @@ When the hydrogen in the core runs short, the core shrinks and heats. The outer 
 **Definition:** A supernova is the explosion that ends the life of a very heavy star. For a few weeks, one star can shine as bright as a whole galaxy.
 
 In a heavy star, fusion does not stop at helium. The core gets hot enough to fuse helium into carbon, then into oxygen, neon, silicon and finally iron. Each step lasts for a shorter time. The last stage, silicon, lasts about a day. Then the core is iron, and fusing iron takes in energy instead of giving it out. Nothing holds the core up. In less than a second the core collapses, and the outer layers rebound in a huge explosion. For weeks the star shines as brightly as billions of stars. The blast throws the star's atoms out into space.
-- e.g. In 1987 a supernova exploded in the Large Magellanic Cloud, a small galaxy next to ours, about 168,000 light-years away. About two dozen of its neutrinos, tiny particles from the collapsing core, were caught on Earth a few hours before its light arrived.
+- e.g. In 1987 a supernova exploded in the Large Magellanic Cloud. This small galaxy next to ours is about 168,000 light-years away. About two dozen neutrinos from the collapsing core were caught on Earth a few hours before its light arrived.
 - e.g. In our galaxy, a supernova goes off about once or twice in a century, but dust hides most of them. The last one seen with the naked eye here was in 1604.
 - e.g. Much of the iron in your blood was made in stars and spread by explosions like this.
 ### A supernova leaves a neutron star or a black hole · *defined*
@@ -169,8 +170,8 @@ The Big Bang made almost only hydrogen and helium. Every other kind of atom, suc
 ### Where did the gold come from? Colliding neutron stars are one answer, and the whole story is open · *debated*
 **Definition:** Atoms heavier than iron, such as gold, need a huge, brief burst of neutrons to build. Scientists still argue about which events make most of them.
 
-Atoms heavier than iron cannot be made by ordinary fusion, because fusing iron takes energy. To build gold, nuclei must catch many neutrons very fast. That needs a huge, brief burst. In August 2017, detectors on Earth caught the ripples in space from two neutron stars merging, about 130 million light-years away. Telescopes then saw the afterglow, and its light showed freshly made heavy atoms, including gold and platinum. Estimates say this one crash made gold and platinum equal to many times the mass of the Earth. But do such crashes make all the gold we see? Some scientists say other events also add a share.
-- e.g. A gold bangle in a jeweller's shop in Thrissur or Madurai holds atoms that were made in a star explosion or a star crash long before the Sun.
+Atoms heavier than iron cannot be made by ordinary fusion, because fusing iron takes energy. To build gold, nuclei must catch many neutrons very fast. That needs a huge, brief burst. In August 2017, detectors on Earth caught the ripples in space from two neutron stars merging, about 130 million light-years away. Telescopes then saw the afterglow, and its light showed freshly made heavy atoms, including gold and platinum. Estimates say this one crash made gold and platinum equal to several times the mass of the Earth. But do such crashes make all the gold we see? Some scientists say other events also add a share.
+- e.g. A gold bangle in a jeweller's shop in Thrissur or Madurai holds atoms made in a star explosion or a star crash. That was long before the Sun.
 - e.g. Indian telescopes, including the AstroSat satellite and the Giant Metrewave Radio Telescope, took part in watching the afterglow of the 2017 crash.
 - **Researchers who put the weight on neutron star crashes, after the 2017 event:** They saw heavy atoms made directly, in one crash. They say that a few crashes in the early Milky Way could account for most of the gold.
 - **Researchers who point to special supernovae of very fast-spinning stars, such as Daniel Siegel and colleagues in 2019:** They say crashes happen too late and too rarely to explain gold in very old stars. A rare type of supernova could add much more heavy atoms.
@@ -194,12 +195,12 @@ Imagine standing inside a thin, flat crowd, such as people on a wide railway pla
 ### We mapped the Milky Way from the inside, and dust hid the true shape for many years · *defined*
 **Definition:** Astronomers cannot step outside the galaxy. They build its map by measuring where millions of stars are, using light that dust does not block, such as radio waves and infrared.
 
-In 1785 William Herschel, helped by his sister Caroline, counted stars in many directions. He drew the Milky Way as a flat, ragged shape with the Sun near the middle. He was fooled by dust. Dust grains between the stars dim their light, so he could not see far. In 1918 Harlow Shapley found the centre another way. He measured old, tight clusters that sit above and below the disc, where there is little dust. They were centred on a point far away in Sagittarius, not on the Sun. In the 1950s radio waves, which pass through dust, mapped the gas in the arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has measured the positions of about 1.8 billion stars.
+In 1785 William Herschel, helped by his sister Caroline, counted stars in many directions. He drew the Milky Way as a flat, ragged shape with the Sun near the middle. He was fooled by dust. Dust grains between the stars dim their light, so he could not see far. In 1918 Harlow Shapley found the centre another way. He measured old, tight clusters that sit above and below the disc, where there is little dust. They were centred on a point far away in Sagittarius, not on the Sun. In the 1950s radio waves, which pass through dust, mapped the gas in the arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has been fixing where about 1.8 billion stars are.
 - e.g. Dust blocks visible light as smoke hides a far lamp, but radio waves and infrared light go through.
 - e.g. The Giant Metrewave Radio Telescope near Pune maps the glow of hydrogen gas in galaxies.
 - e.g. Gaia, launched by the European Space Agency, lets astronomers run the motions of stars backwards and forwards.
 - **William and Caroline Herschel, in 1785:** They counted stars in many directions and found about the same number everywhere along the disc. They concluded that the Sun is near the middle.
-- **Jacobus Kapteyn, in the early 1900s:** He mapped the star counts with great care and also found the Sun near the middle of a small system, about 40,000 light-years across. Dust dimmed what he could see.
+- **Jacobus Kapteyn, in the early 1900s:** He mapped the star counts with great care and also found the Sun near the middle of a small system, far smaller than the real galaxy. Dust dimmed what he could see.
 - **Harlow Shapley, in 1918, and Robert Trumpler, in 1930:** Shapley found the centre far from the Sun. Trumpler showed that dust dims starlight, which explained why the earlier maps were wrong.
 ### A spiral arm is more like a traffic jam than a road, and how arms last is still argued · *debated*
 **Definition:** A spiral arm is a long curved band where stars, gas and dust are more crowded, and where many new stars are born. Whether the same stars stay in an arm is the question.
@@ -222,14 +223,14 @@ Shrink the Sun to a one-centimetre marble in Chennai. The nearest star is then a
 - **A study published in 2025 that used new Hubble and Gaia data and included the pull of the smaller galaxies:** It found that the outcome is far less certain. There is about an even chance of a merger in the next 10 billion years.
 
 ## Mostly agreed
-- For every star of 10 times the Sun's mass, there are about 200 stars of the Sun's mass, and many more of lower mass. *How we know:* In 1955 the astronomer Edwin Salpeter counted stars of different masses and found this pattern. Later counts in many clusters give a similar shape. It is why heavy stars are rare, and why the sky we see is not the usual sky.
-- The Great Dimming of Betelgeuse in 2019 and 2020 was caused by a cloud of dust that the star had pushed out, and not by a star about to explode. *How we know:* In 2021 astronomers using the Hubble Space Telescope and other instruments saw the star puff out gas. A cooler patch on its surface let the gas cool into dust. The star dimmed to about a third of its usual brightness and then returned.
+- Heavy stars are rare. Salpeter's count found about 200 Sun-like stars for each star ten times heavier. *How we know:* In 1955 the astronomer Edwin Salpeter counted stars of different masses and found this pattern. Later counts in many clusters give a similar shape. It is why heavy stars are rare, and why the sky we see is not the usual sky.
+- When Betelgeuse faded for months in 2019 and 2020, dust was the cause. The star was not about to explode. *How we know:* In 2021 and 2022, astronomers using large telescopes and the Hubble Space Telescope found that the star had puffed out gas. A cooler patch on its surface let the gas cool into dust. The star dimmed to about a third of its usual brightness and then returned.
 - A supernova exploded a few hundred light-years from the Earth about 2.5 million years ago. *How we know:* A rare radioactive atom, iron-60, is made only in exploding stars. It has been found in layers of deep-sea crust of that age. Iron-60 fades away with a half-life of 2.6 million years, so any that was here at the Earth's birth is gone.
 - The disc of the Milky Way is not flat. It is bent upward on one side and downward on the other, like the brim of a hat. *How we know:* Radio maps of hydrogen gas in the 1950s first showed this bend. The Gaia satellite later measured the motions of stars in the bent parts.
 
 ## How we found out
-**William Herschel, Caroline Herschel, Jacobus Kapteyn, Harlow Shapley, Robert Trumpler and the Gaia team, 1785 CE to 2013 CE.** In 1785 William Herschel in England counted the stars in many small patches of sky. His sister Caroline wrote down the numbers. He drew the Milky Way as a flat, ragged shape with the Sun near the middle. Jacobus Kapteyn drew much the same picture in the early 1900s. In 1918 Harlow Shapley used Henrietta Leavitt's way of finding a star's distance to place the old, tight clusters that lie above and below the disc. They centred on a point far away in Sagittarius, not on the Sun. Then in 1930 Robert Trumpler showed that dust between the stars dims their light, and the earlier maps had stopped short because dust hid the rest. After the Second World War, radio waves, which pass through dust, mapped the gas of the spiral arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has measured the positions of about 1.8 billion stars.  
-*What people believed before:* The Sun sits near the middle of the Milky Way. It was believable because star counts looked about the same in every direction, and dust dimmed the far stars, so the counts stopped at the same distance everywhere.
+**William Herschel, Caroline Herschel, Jacobus Kapteyn, Harlow Shapley, Robert Trumpler and the Gaia team, 1785 CE to 2013 CE.** In 1785 William Herschel in England counted the stars in many small patches of sky. His sister Caroline wrote down the numbers. His drawing was a flat, ragged shape with the Sun near the middle. Jacobus Kapteyn drew much the same picture in the early 1900s. In 1918 Harlow Shapley used Henrietta Leavitt's way of finding a star's distance to place the old, tight clusters that lie above and below the disc. Those clusters circled a point far off in Sagittarius, and the Sun was not that point. Then in 1930 Robert Trumpler showed that dust between the stars dims their light, and the earlier maps had stopped short because dust hid the rest. After the Second World War, radio waves, which pass through dust, mapped the gas of the spiral arms. Infrared light showed the central bar. Since 2013 the Gaia satellite has measured the positions of about 1.8 billion stars.  
+*What people believed before:* The Sun sits near the middle of the Milky Way. It was believable because star counts looked about the same in every direction. Dust dimmed the far stars, so the counts stopped at the same distance everywhere.
 
 ## Challenging perspectives
 - **Betelgeuse is about to explode.** (Many people who followed the news of 2019 and 2020; *rejected*)  
@@ -250,9 +251,9 @@ We have sorted stars into a picture of a life, and followed their atoms from clo
 
 **Deep truth.** In the Star Lineup, sixteen real stars were plotted by colour and brightness. Most fell along one band, with a few giants above and a few white dwarfs below. Nobody watched a star from birth to death, yet the lineup read like a life story. So a star is not a fixed kind of thing. A star is a stage in a long change, and the sky shows many stages at once.  
 *Habit it breaks:* We name stars as kinds, such as the Sun, a red giant or a white dwarf, as if each were a thing with one fixed nature. That makes a stage in a life look like a different kind of thing.  
-*Evidence:* In the Star Lineup, the dots fell in groups, and the groups matched young, middle-aged and old stars once the cluster test showed that the same-age stars differ only in mass. The Sun sits in the middle of the main band and will one day be in the giants' corner.
+*Evidence:* In the Star Lineup, the dots fell in groups. The cluster test then showed that same-age stars differ only in mass, so the groups matched young, middle-aged and old stars. The Sun sits in the middle of the main band and will one day be in the giants' corner.
 
-- *who am i:* You are a stage too. Most of the atoms in your body will be replaced in the next few years, and you will still be you, as a spiral arm keeps its shape while its stars change.
+- *who am i:* You are a stage too. Many of the atoms in your body are swapped for new ones as the years pass, and you are still you. A spiral arm keeps its shape in the same way while its stars change.
 - *what is life:* A living being is a pattern that stays while its parts are replaced, like a flame, a whirlpool or an arm of the galaxy. Every being has a pace of its own: a fruit fly a few weeks, a banyan centuries, a red dwarf trillions of years.
 - *what is this world:* The world is a process, not a still picture. The sky holds many ages at once, and what we call a thing is a stage that we happen to meet.
 
@@ -274,7 +275,7 @@ A star is born, steadies, swells and scatters its atoms, and the atoms become ne
 - *big:* The Sun is middle-aged and will end in about 5 billion years. When a star ends, is that a death, a change, or the start of something else? (hint: Follow where the star's atoms go after the shell is shed, and what is made of them next.)
 - *deep:* Red dwarfs are the most common stars and live longest, yet we cannot see even one without a telescope. How much of the universe do we miss because we notice only what is bright? (hint: Think of a night street where you only notice the people with torches, and ask what that gives you if you count them.)
 - *big:* We live inside the Milky Way and cannot step outside to see its shape. What else do we know only from inside, and how could the view from inside fool us the way dust fooled Herschel? (hint: Think of your own body, your own street and your own mind, and what you would need to compare with.)
-- *big:* In the 1950s, Margaret Burbidge was refused time at a great telescope because she was a woman, and she went on to help show where atoms come from. What does science lose when some people are kept away from the telescope? (hint: Ask what questions nobody asked, and what data nobody took, because those people were not there.)
+- *big:* A great telescope once turned Margaret Burbidge away because she was a woman. She still helped show where atoms come from. What does science lose when some people are kept away from the telescope? (hint: Ask what questions nobody asked, and what data nobody took, because those people were not there.)
 - *deep:* A spiral arm is a pattern that stays while the stars in it change. What else is a pattern that stays while its parts are replaced? (hint: Think of a flame, a whirlpool in a river, a school and your own body.)
 - *deep:* Two galaxies can pass through each other with almost no star hitting another star. What does it mean for something as huge as a galaxy to be almost entirely empty? (hint: Use the marbles in Chennai and Bengaluru, then ask whether a table or your own hand is as empty.)
 - *big:* Dung beetles use the band of the Milky Way as a compass. For a beetle, is the Milky Way a galaxy, a compass, or something else? Is a thing what it is, or what it does for each one that meets it? (hint: Think of what a bee sees in a flower, what a bat hears from an insect, and what the same galaxy means to an astronomer.)
@@ -371,11 +372,11 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
   *Child mode:* Guess the picture. Draw it in a small box.
   - Ask: Will the dots scatter, or fall in groups? (good: Any guess is fine. A reason such as stars come in kinds, or all sorts are mixed, shows thinking.)
 - **e1s3 (10 min)**  
-  *Parent does:* Plot the first 8 stars. Find each column from its temperature and each row from its brightness. Put a dot where they meet. Stack dots that share a square. Sirius B: 24,900 degrees, 0.025 Suns. Rigel: 11,800 degrees, 120,000 Suns. Sirius A: 9,700 degrees, 25 Suns. Vega: 9,300 degrees, 40 Suns. Altair: 7,300 degrees, 11 Suns. Procyon B: 7,600 degrees, 0.0005 Suns. Canopus (the star Agastya): 6,700 degrees, 10,700 Suns. Procyon A: 6,300 degrees, 7 Suns.  
+  *Parent does:* Plot the first 8 stars. Find each column from its temperature and each row from its brightness. Put a dot where they meet. Stack dots that share a square. Sirius B: 24,900 degrees, 0.056 Suns. Rigel: 11,800 degrees, 120,000 Suns. Sirius A: 9,700 degrees, 25 Suns. Vega: 9,300 degrees, 40 Suns. Altair: 7,300 degrees, 11 Suns. Procyon B: 7,500 degrees, 0.0005 Suns. Canopus (the star Agastya): 7,100 degrees, 10,700 Suns. Procyon A: 6,300 degrees, 7 Suns.  
   *Parent says:* Say each star's column and row aloud before you put its dot down. Use the lists on your graph.  
   *Child mode:* Plot the first 8 stars. Say each column and row aloud.
   - Ask: Which star goes highest on your graph, and which goes lowest? (good: Rigel and Betelgeuse at row 10, and Procyon B at row 1.)
-  - Note: Check list for the first 8 stars. Sirius B: column 1, row 3. Rigel: column 2, row 10. Sirius A: column 3, row 6. Vega: column 3, row 6. Altair: column 3, row 6. Procyon B: column 3, row 1. Canopus: column 4, row 9. Procyon A: column 4, row 5. Where two stars land in one square, stack the dots.
+  - Note: Check list for the first 8 stars. Sirius B: column 1, row 3. Rigel: column 2, row 10. Sirius A: column 3, row 6. Vega: column 3, row 6. Altair: column 3, row 6. Procyon B: column 3, row 1. Canopus: column 3, row 9. Procyon A: column 4, row 5. Where two stars land in one square, stack the dots.
 - **e1s4 (8 min)**  
   *Parent does:* Plot the last 8 stars. Colour each dot to match its star. The Sun: 5,500 degrees, 1 Suns. Alpha Centauri A: 5,500 degrees, 1.5 Suns. Epsilon Eridani: 4,800 degrees, 0.34 Suns. Arcturus (the star Swati): 4,000 degrees, 170 Suns. Aldebaran (the star Rohini): 3,600 degrees, 440 Suns. Betelgeuse (the star Ardra): 3,300 degrees, 100,000 Suns. Barnard's Star: 2,900 degrees, 0.0035 Suns. Proxima Centauri: 2,800 degrees, 0.0017 Suns.  
   *Parent says:* The Sun is the 9th star. Look for where it sits among the others.  
@@ -394,13 +395,13 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
   *Child mode:* Count the dots near the ruler on both sheets. Circle the groups.
   - Ask: Which sheet has a band, and what does that tell you? (good: The real sheet. The band comes from the stars and not from the graph.; Stars come in a few kinds, and not every mix of heat and brightness exists.)
   - Ask: Where would the Sun go in about 5 billion years, and later still? (good: Up into the giants' corner as a red giant. Then down to the white dwarfs at the end.)
-  - Note: The real sheet has 9 dots near the ruler line. The shuffled sheet usually has 3 to 6, and 9 or more only about once in 200 tries. The three groups are the diagonal band, called the main sequence. Then come the giants in the top part: Rigel, Canopus, Arcturus, Aldebaran and Betelgeuse. The white dwarfs sit low on the left: Sirius B and Procyon B.
+  - Note: The real sheet has 9 dots near the ruler line. The shuffled sheet usually has 3 to 6, and 9 or more only about once in 70 tries. The three groups are the diagonal band, called the main sequence. Then come the giants in the top part: Rigel, Canopus, Arcturus, Aldebaran and Betelgeuse. The white dwarfs sit low on the left: Sirius B and Procyon B.
   - Think: Nobody watched any of these stars change. What else would you need to be sure the groups are stages of one life?
 ### e2 · The squeezed air: does squeezing alone make a gas hot? (25 min)
 - **question:** Does air get warmer when it is squeezed into a smaller space? A new star starts as gas squeezed by its own gravity.
 - **predict:** Pumping air into a firm tyre squeezes the air. Pumping with the outlet open does not squeeze it much. Which will warm the pump barrel more, and why do you think so?
 - **fair test:** The same pump is used, with 30 strokes at one stroke each second, and the barrel starts at room temperature each time. Only one thing changes: the outlet is joined to a firm tyre (the air is squeezed), or left open (the air flows out freely). The rubbing of the pump rod is the same in both. You do each round twice, in the order open, tyre, tyre, open, because one try can be a fluke.
-- **safety:** The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Keep fingers clear of the moving handle. A grown-up checks the tyre.
+- **safety:** The pump barrel and hose end can get warm. Touch them lightly with one finger, and stop pumping if the barrel feels too warm. Never pump a tyre past the pressure printed on its side. Hold the hose firmly on the valve so it cannot whip loose, and keep your face away from the pump. Keep fingers clear of the moving handle. A grown-up checks the tyre.
 - **record:** Fill in the table. Write how warm the barrel felt when the air was squeezed and when it was not. Then write what you think, what you saw and why. Last, write what this test cannot tell you. The pump shows that squeezing air warms it. It cannot show how hot a star's core gets. That number comes from calculations.
 - **results table:** Round | Outlet: open or joined to the tyre | Strokes | How warm the barrel feels near the outlet (0 no change, 1 slightly warm, 2 clearly warm)
 - **e2s1 (3 min)**  
@@ -457,11 +458,11 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
   - Ask: How wide is the Sun on this ruler? (good: Far too small to see. It is about as wide as one atom.; The stars are tiny and the space between them is huge.)
   - Note: At this scale the Sun itself is about 0.15 billionths of a metre wide, about as wide as one atom. Say so, and ask the child how big they think the Sun is on the ruler.
 - **a1s3 (12 min)**  
-  *Parent does:* Mark the Sun at the start with a slip. Walk 1.3 metres and put a slip for the Orion Nebula. Count your paces as you walk 26 metres to the middle of the Milky Way. Put a slip there. The far edge of the galaxy is 100 metres from the Sun, so only walk on if the place is safe.  
+  *Parent does:* Mark the Sun at the start with a slip. Walk 1.3 metres and put a slip for the Orion Nebula. Count your paces as you walk 26 metres to the middle of the Milky Way. Put a slip there. The far edge of the galaxy is about 76 metres from the Sun, on the far side from the middle. Only walk on if the place is safe.  
   *Parent says:* You are walking across our galaxy. Count your paces aloud. Each pace is some light-years.  
   *Child mode:* Walk out from the Sun. Count paces. Put slips down.
   - Ask: How far is the middle of the galaxy in your paces? (good: About 52 paces at 50 centimetres a pace, from 26 metres divided by your pace.)
-  - Note: 26 metres is about 52 paces at 50 centimetres a pace. If you have no 26 metres, use a corridor and stairs. Or use 1 millimetre for 10 light-years. Then the middle of the Milky Way is 2.6 metres away, the far edge 10 metres and Andromeda 250 metres.
+  - Note: 26 metres is about 52 paces at 50 centimetres a pace. If you have no 26 metres, use a corridor and stairs. Or use 1 millimetre for 10 light-years. Then the middle of the Milky Way is 2.6 metres away, the far edge 7.6 metres and Andromeda 250 metres.
 - **a1s4 (8 min)**  
   *Parent does:* Work out the walk to Andromeda. It is 2.5 million light-years away, so 2.5 million millimetres, which is 2,500 metres. Divide 2,500 metres by your pace. Then work out the time at about 5 kilometres each hour.  
   *Parent says:* Do not walk to Andromeda. Work it out. How many paces, and how long would it take?  
@@ -523,10 +524,10 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
   - Note: The disc is about 1,000 light-years thick, which is only 1 centimetre at this scale. A finger's width is about 1 centimetre, so show it with one finger held against the paper.
   - Wait: Do this on day 1
 - **p1s2 (25 min)**  
-  *Parent does:* Mark the Sun 26 centimetres from the middle, about a quarter of the way out. Mark the Orion Nebula 1.3 centimetres from the Sun. Draw two curved arms that spiral out from the middle. Put the Sun in a small spur between them.  
+  *Parent does:* Mark the Sun 26 centimetres from the middle, about halfway out. Mark the Orion Nebula 1.3 centimetres from the Sun. Draw two curved arms that spiral out from the middle. Put the Sun in a small spur between them.  
   *Parent says:* The Sun is not in the middle. Where does it sit? Draw two arms that curve out.  
   *Child mode:* Mark the Sun 26 centimetres out. Draw the arms.
-  - Ask: Where is the Sun on your sheet? (good: About a quarter of the way out from the middle, in a small spur between two arms.)
+  - Ask: Where is the Sun on your sheet? (good: About halfway out from the middle, in a small spur between two arms.)
   - Note: Spiral arms are patterns of crowding that scientists still argue about. Say that the drawn arms are one picture and not the final word.
   - Wait: Do this on day 2
 - **p1s3 (25 min)**  
@@ -574,8 +575,8 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
    **Answer:** 40 light-years. *Why:* Light takes 40 years to cross 40 light-years. A light-second is only about 300,000 kilometres, so it cannot match a 40-year journey.
 2. (fill) Light travels about 300,000 kilometres each ____.  
    **Answer:** ['second']. *Why:* A light-second is the distance light covers in one second. A light-year is the distance it covers in one year.
-3. (truefalse) A star that looks very bright in the sky must give out a great deal of light.  
-   **Answer:** False. *Why:* False. A star can look bright because it is near, or because it gives out a lot of light. The eye cannot tell which.
+3. (truefalse) A star can look bright in the sky only because it is near, even if it gives out little light.  
+   **Answer:** True. *Why:* True. How bright a star looks depends on both its distance and the light it gives out. A near, modest star can look brighter than a far, powerful one.
 4. (sort) Sort each star into the group it belongs to on the plot.  
    **Answer:** The Sun → Main band; Proxima Centauri → Main band; Betelgeuse → Giants; Arcturus → Giants; Sirius B → White dwarfs. *Why:* The Sun and Proxima are on the main band, where stars spend most of their lives. Betelgeuse and Arcturus have swelled. Sirius B is the small hot core of a star like the Sun.
 5. (match) Match each colour to what it tells you about a star's surface.  
@@ -606,7 +607,7 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 1. (mcq) A cluster's main band stops at stars of 3 times the Sun's mass. About how old is the cluster?  
    Options: About 10 million years / About 600 million years / About 10 billion years / About 100 billion years  
    **Answer:** About 600 million years. *Why:* A star of 3 Suns lives about 640 million years. Stars heavier than that are gone, so the band ends there. The cluster is about as old as that star's life.
-2. (fill) A star of 4 Suns' mass shines 128 times as bright. It has 4 times the fuel. Its life is 1 over ____ of the Sun's.  
+2. (fill) A 4-Sun star has 4 times the fuel and 128 times the brightness. Its life is 1 over ____ of the Sun's.  
    **Answer:** ['32']. *Why:* It has 4 times the fuel and burns it 128 times as fast. So its life is 4 divided by 128, which is 1 over 32. Its life is one thirty-second of the Sun's 10 billion years, about 300 million years.
 3. (truefalse) A star twice as heavy as the Sun has twice the fuel, so it lives twice as long.  
    **Answer:** False. *Why:* False. It has twice the fuel but shines about 11 times as bright, so it uses its fuel up faster. Its life is about one fifth of the Sun's.
@@ -641,10 +642,10 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 1. (mcq) A student says a 20-Sun star has 20 times the fuel, so lives 20 times as long. What is wrong?  
    Options: It has less fuel than the Sun / Stars do not burn fuel / Heavy stars live as long as light ones / It also burns its fuel thousands of times faster  
    **Answer:** It also burns its fuel thousands of times faster. *Why:* The star shines about 36,000 times as bright, so the fuel goes much faster, and its life is only a few million years. Counting only the fuel leaves out the burning speed.
-2. (count) An imagined star has 5 Suns' mass and shines 100 times as bright. If the Sun lives 10,000 million years, how long does it live, in millions?  
+2. (count) A 5-Sun star shines 100 times as bright. The Sun lives 10,000 million years. How many million years does the star live?  
    **Answer:** 500. *Why:* It has 5 times the fuel and burns it 100 times as fast. So its life is 5 divided by 100, which is one twentieth of the Sun's. 10,000 million divided by 20 is 500 million years.
-3. (truefalse) If the Sun became a black hole of the same mass, the Earth would be pulled in.  
-   **Answer:** False. *Why:* False. A black hole of the Sun's mass pulls as hard as the Sun at the same distance, so the Earth would keep its orbit.
+3. (truefalse) A black hole with the Sun's mass would pull the Earth just as hard as the Sun does now.  
+   **Answer:** True. *Why:* True. Gravity depends on mass and distance. The Earth would keep its orbit.
 4. (mcq) Why do scientists still argue over where gold comes from?  
    Options: Gold is not made of atoms / Gold also shows up in stars older than such crashes / Nobody has ever seen a neutron star / Gold was made in the Sun  
    **Answer:** Gold also shows up in stars older than such crashes. *Why:* One neutron star crash in 2017 made gold. But gold is also found in very old stars, so another source, such as a rare supernova, may share the work.
@@ -725,7 +726,7 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 ## Applications
 - Astronomers read the age of a cluster from the point where its main band stops. Forest researchers use the same idea. They study trees of every size to learn how a forest grows.
 - Two Indian radio telescopes, one near Pune and one in Ooty, time pulsars. A pulsar's steady blink works like a very exact clock. Scientists use these clocks to look for tiny ripples in space.
-- Dust hides the middle of the Milky Way from visible light, so astronomers use infrared and radio waves. The same idea of using light that passes through a thing is used in remote controls and in thermal cameras that find heat in the dark.
+- Dust hides the middle of the Milky Way from visible light, so astronomers use infrared and radio waves, which pass through it. Thermal cameras use infrared too, to find heat in the dark.
 - Hanle in Ladakh is India's first dark sky reserve, where lamps are shaded and kept low so telescopes can see faint stars. Shaded street lamps near your home do the same: they light the road and spill little light upward.
 - Helium, the second atom made by stars, cools the magnets in hospital MRI scanners and fills balloons. Every bit of it came out of a star or the Big Bang.
 - The Gaia satellite measures the position of about 1.8 billion stars. With that map, astronomers can run the motions back and find streams of stars from galaxies that the Milky Way swallowed long ago.
@@ -736,11 +737,11 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
 - At a busy junction or a bus stop, watch a queue or a traffic jam. Cars and people come and go, yet the jam stays in the same place. A spiral arm of the Milky Way is a jam of this kind.
 - Look at a school class or a banyan grove with big and small trees together. It holds young and old at once, so you can read how a whole life goes without waiting a lifetime. A star cluster is a crowd of this kind.
 - Pick up a steel spoon, a bangle or a key. The iron in it was made inside a star that exploded before the Sun was born. Ask where else in the room you can find atoms made in stars.
-- On a night when the power is out, go outside and look for the pale band of the Milky Way. Or look on a trip to a village. In a lit city, count how many stars you can see. Street lamps that send light up hide the dim ones.
-- Look at the colour of a red traffic light seen through a misty windscreen, or of the Sun low at sunset. Haze and dust take out the blue light and leave the red, as dust between the stars does.
+- On a night when the power is out, go outside with a grown-up and look for the pale band of the Milky Way. Or look on a trip to a village. In a lit city, count how many stars you can see. Street lamps that send light up hide the dim ones.
+- Look at the colour of a red traffic light seen through a misty windscreen, or of the sky glow after sunset. Never look straight at the Sun, even when it is low. Haze and dust take out the blue light and leave the red, as dust between the stars does.
 
 ## Open questions
-- **How does a collapsing heavy star turn into an explosion?** Computer models show that the collapse often stalls, and the blast needs a push from neutrinos or from magnetic fields. Different models need different pushes, and some stars may collapse straight into a black hole without a visible explosion.
+- **How does a collapsing heavy star turn into an explosion?** Computer models show that the collapse often stalls. The blast needs a push from neutrinos or from magnetic fields. Different models need different pushes, and some stars may collapse straight into a black hole without a visible explosion.
 - **How big were the very first stars, and when did they form?** They made no rocky planets and have never been seen directly. The James Webb Space Telescope is finding very early galaxies, but astronomers disagree about what the light shows.
 - **Where does most of the gold in the world come from?** One neutron star crash in 2017 made gold, but gold also appears in very old stars that formed before such crashes were common. Several events may share the work.
 - **How do spiral arms form, and how long do they last?** Lin and Shu's waves, Toomre's flickering arms and a bar-driven picture all fit some galaxies. The Milky Way's arms are hard to map from inside.

@@ -1,7 +1,7 @@
 # Acids and bases: strong and weak acids, buffers that keep blood steady, and what acids really are
 `sci.chemistry.acids-and-bases.L5`
 
-**Summary.** Vinegar is an acid, and so is the liquid in a car battery, yet you can pour one on a salad and must never touch the other. What makes one acid gentle and another fierce? In this lesson you see that 'strong' and 'weak' tell how willingly an acid hands over its hydrogen, which is a different question from how much acid there is. You find out how a weak acid and its partner can hold a liquid steady, using baking soda, lemon juice and cabbage water. Then you see how your blood does the same trick with breath and kidneys, and why chemists keep three answers to the question 'What is an acid?'
+**Summary.** Vinegar and the liquid in a car battery are both acids, yet you can pour one on a salad and must never touch the other. What makes one acid gentle and another fierce? You see that 'strong' and 'weak' tell how willingly an acid hands over its hydrogen, not how much acid there is. You find out how a weak acid and its partner can hold a liquid steady, using baking soda, lemon juice and cabbage water. Then you see how your blood does the same trick with breath and kidneys, and why chemists keep three answers to 'What is an acid?'
 
 **Intro.** *Lemon juice, vinegar and the liquid in a car battery are all acids. You can squeeze the first on rice and put the second on a salad. You must never touch the third. What makes an acid gentle or fierce? And how does your blood, which gets acid from every muscle all day, stay within a hair's breadth of the same pH?* Acids and bases are about giving and taking tiny charged particles. In this lesson you learn what is really handed over. You see why some acids hand it over eagerly and others hardly at all. You also learn how a pair of partners can hold a liquid steady. With cabbage water, lemon juice and baking soda, you count drops and watch a steady colour break. Then you see how your own body does the same job all day.
 
@@ -60,12 +60,12 @@
 ### People used acids and alkalis for thousands of years before anyone knew what they were · *defined*
 **Definition:** 'Acid' comes from the Latin acidus, sour. 'Alkali' comes from the Arabic al-qali, the ashes of a plant. Both words describe what the materials do, and not what they are.
 
-Cooks across India sour their food with tamarind, kokum, lime and curd. Each holds a different acid, and the old cooks did not know it. Ash from burnt plants, mixed with water, gave a slippery liquid that cleaned cloth and made soap. The Sushruta Samhita, a medical text of ancient India, describes how to prepare kshara, an alkali made from plant ash, and how to use it in treatment. Arabic writers used al-qali for the ash of saltwort plants, and the word reached English as alkali. In the 1660s Robert Boyle listed tests. Acids taste sour, dissolve some metals, turn some plant dyes red, and lose these powers when mixed with an alkali. Nobody yet knew why.
+Cooks across India sour their food with tamarind, kokum, lime and curd. Each holds a different acid, and the old cooks did not know it. Ash from burnt plants, mixed with water, gave a slippery liquid that cleaned cloth and made soap. The Sushruta Samhita, a medical text of ancient India, describes how to prepare kshara, an alkali made from plant ash. It also describes how to use the alkali in treatment. Arabic writers used al-qali for the ash of saltwort plants, and the word reached English as alkali. In the 1660s Robert Boyle listed tests. Acids taste sour, dissolve some metals, turn some plant dyes red, and lose these powers when mixed with an alkali. Nobody yet knew why.
 - e.g. Papad khar, called appalakaram in Tamil, is an alkaline salt from plant ash that some Indian kitchens add to papad dough.
 - e.g. Tamarind holds tartaric acid, kokum another acid, and curd and buttermilk hold lactic acid.
 - e.g. Boyle noticed that a syrup made from violets turned red in acid and green in alkali, which made it one of the first indicators.
-- **The Sushruta Samhita, an Indian medical text composed over many centuries, with its oldest layers dated from about 600 BCE:** It describes how to make kshara from the ash of certain plants, to test it, and to use it for treating wounds and growths. It treats alkali as a useful tool and not as a mystery.
-- **Arabic and Persian writers of the early centuries CE:** They gave the word al-qali, the ashes, to the material that cleaned and made soap. The word went into Latin and then into English as alkali.
+- **The Sushruta Samhita, an Indian medical text composed over many centuries, with some scholars dating its oldest layers to about 600 BCE:** It describes how to make kshara from the ash of certain plants, to test it, and to use it for treating wounds and growths. It treats alkali as a useful tool and not as a mystery.
+- **Arabic and Persian writers of the medieval Islamic world, from about the 8th century CE:** They gave the word al-qali, the ashes, to the material that cleaned and made soap. The word went into Latin and then into English as alkali.
 - **Robert Boyle, in the 1660s:** Instead of asking what acids are made of, he listed what they do and how to test for them. This was a first step towards the idea of an indicator.
 ### A hydrogen ion is a bare proton and cannot swim alone: it hops onto a water molecule to make H3O+ · *defined*
 **Definition:** A hydrogen atom is one proton and one electron. A hydrogen ion is the atom with its electron taken away, which is a lone proton. In water, each lone proton attaches to a water molecule, making H3O+, called a hydronium ion.
@@ -81,12 +81,12 @@ The Class 4 lesson on pH counts hydrogen ions. Here we look at what one is. Take
 
 Put acetic acid, the acid of vinegar, in water. Acetic acid hands a proton to water. So acetic acid is the acid and water is the base. Now put ammonia in water. Water hands a proton to ammonia. So water is the acid and ammonia is the base. Water played both parts, giver in one meeting and taker in the other. Baking soda shows the same thing. Its particle is called bicarbonate. Meeting lemon juice, bicarbonate takes a proton, so it is a base. Meeting a strong base, it gives one away, so it is an acid. Whether something is an acid depends on whom it meets. Brønsted in Denmark and Lowry in England published the idea separately in 1923.
 - e.g. In a fizzing glass of fruit salt, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into carbon dioxide gas, and that is the fizz.
-- e.g. Amino acids, the pieces of proteins, carry both a part that gives a proton and a part that takes one.
+- e.g. Glycine, the simplest amino acid, carries both a part that gives a proton and a part that takes one.
 - e.g. A person can be a teacher in one room and a student in another. Being an acid is a part that a particle plays in a meeting.
 ### Strong acids let go of every hydrogen, and weak acids let go of only a few · *defined*
 **Definition:** A strong acid hands its proton to water in almost every molecule. A weak acid does so in only a small share of its molecules, and the rest hold on.
 
-Hydrochloric acid, the acid in a stomach, is strong. In water, every molecule hands over its proton. Acetic acid, the acid of vinegar, is weak. In a glass of vinegar, only about 1 molecule in 200 hands over its proton, and the other 199 hold on. This share does not change with how hard you stir. It is a fact about the acid. So two glasses with the same number of acid molecules can hold very different numbers of free hydrogen ions. Take 1 litre with the same number of molecules in each. The hydrochloric acid has pH 1, and the acetic acid has pH about 2.9. That is about 75 times fewer free hydrogen ions.
+Hydrochloric acid, the acid in a stomach, is strong. In water, every molecule hands over its proton. Acetic acid, the acid of vinegar, is weak. In a glass of ordinary vinegar, only about 1 molecule in 200 hands over its proton, and the other 199 hold on. This share does not change with how hard you stir. It is a fact about the acid. So two glasses with the same number of acid molecules can hold very different numbers of free hydrogen ions. Now take 1 litre of each, with 0.1 mole of acid in both. The hydrochloric acid has pH 1, and the acetic acid has pH about 2.9. In this more dilute glass, about 1 acetic acid molecule in 75 has let go, which gives about 75 times fewer free hydrogen ions.
 - e.g. Citric acid in lemons, tartaric acid in tamarind and lactic acid in curd are all weak. Hydrochloric, nitric and sulphuric acids are strong.
 - e.g. In the glass of vinegar, 1 in 200 molecules has let go. In the glass of hydrochloric acid, all have let go.
 - e.g. A weak acid's share is like a crowd at a gate, where only a few people leave at a time while the rest stay.
@@ -95,10 +95,10 @@ Hydrochloric acid, the acid in a stomach, is strong. In water, every molecule ha
 ### Strong is not the same as concentrated: how willing an acid is and how much of it there is are two different questions · *defined*
 **Definition:** Strength is the share of acid molecules that hand over a proton. Concentration is how many acid molecules there are in a litre. A weak acid can be concentrated, and a strong acid can be dilute.
 
-Add a few drops of strong hydrochloric acid to a bucket of water, and you have a dilute strong acid. Take vinegar, which is a weak acid but holds a lot of it, and you have a concentrated weak acid. Which is more acidic? It depends on the numbers. One litre with 0.001 mole of hydrochloric acid has pH 3. One litre of ordinary vinegar has pH about 2.4. So the weak, concentrated acid holds about 4 times more free hydrogen ions. Now ask how much baking soda each can use up. The litre of vinegar can use about 70 grams, which is more than a dozen teaspoons. The litre of weak hydrochloric acid uses less than 0.1 gram. Strength tells how readily acid lets go. Concentration tells how much there is to let go.
+Add a few drops of strong hydrochloric acid to a bucket of water, and you have a dilute strong acid. Take vinegar, which is a weak acid but holds a lot of it, and you have a concentrated weak acid. Which is more acidic? It depends on the numbers. One litre with 0.001 mole of hydrochloric acid has pH 3. One litre of ordinary vinegar has pH about 2.4. So the weak, concentrated acid holds about 4 times more free hydrogen ions. Now ask how much baking soda each can use up. The litre of vinegar can use about 70 grams, which is more than a dozen teaspoons. The litre of dilute hydrochloric acid uses less than 0.1 gram. Strength tells how readily acid lets go. Concentration tells how much there is to let go.
 - e.g. A 5 percent vinegar is a weak acid, and it still dissolves the chalky scale in a kettle, because there is a lot of it.
 - e.g. A cup of strong acid poured into a swimming pool becomes a dilute strong acid, with a pH very near neutral.
-- e.g. To stop the fizz in 100 millilitres of vinegar, you need several spoons of baking soda. To stop it in 100 millilitres of pH 3 hydrochloric acid, you need a pinch.
+- e.g. To stop the fizz in 100 millilitres of vinegar, you need about 7 grams of baking soda, which is one and a half teaspoons or more. To stop it in 100 millilitres of pH 3 hydrochloric acid, you need a pinch.
 ### The pH scale does not stop at 0 and 14, and neutral is not always 7 · *defined*
 **Definition:** pH counts tenfold steps of free hydrogen ions. Very strong, concentrated acids have a pH below 0, and very strong bases have a pH above 14. The neutral pH changes with temperature.
 
@@ -106,10 +106,10 @@ A common picture shows the pH scale from 0 to 14. That is the useful middle. Con
 - e.g. Blood at pH 7.4 is slightly basic compared with neutral water at body heat, which is about 6.8.
 - e.g. A battery's liquid is about 30 percent sulphuric acid, and its pH is below 0.
 - e.g. A thermometer's reading is a number on a scale, and so is a pH. Both scales are tools, and the ends of the printed scale are not the ends of nature.
-### Weak does not mean harmless, and strong does not mean dangerous: both the strength and the amount matter · *defined*
+### Weak does not mean harmless, and strong does not mean dangerous: both the strength and the amount count · *defined*
 **Definition:** How much harm an acid can do depends on how strong it is, how concentrated it is, and what else it does besides giving protons.
 
-Hydrochloric acid at pH 3 is a strong acid, and it is gentler on skin than lemon juice at pH 2, because it holds fewer hydrogen ions. A very concentrated weak acid, such as pure acetic acid, burns skin badly. Hydrofluoric acid is a weak acid, yet it is among the most dangerous, because the fluoride it carries goes deep into the body and attacks calcium. So never judge an acid by one word. Never handle a strong or concentrated acid or base without training. Kitchen acids and baking soda, in the amounts used in food, are safe to handle with ordinary care. Keep them away from eyes, rinse with plenty of water if they get on skin, and never mix cleaners.
+Hydrochloric acid at pH 3 is a strong acid. It is gentler on skin than lemon juice at pH 2, because it holds fewer hydrogen ions. A very concentrated weak acid, such as pure acetic acid, burns skin badly. Hydrofluoric acid is a weak acid, yet it is among the most dangerous, because the fluoride it carries goes deep into the body and attacks calcium. So never judge an acid by one word. Never handle a strong or concentrated acid or base without training. Kitchen acids and baking soda, in the amounts used in food, are safe to handle with ordinary care. Keep them away from eyes, rinse with plenty of water if they get on skin, and never mix cleaners.
 - e.g. Ordinary vinegar is about 5 percent acetic acid. Pure, or glacial, acetic acid is about 20 times more concentrated, and it burns.
 - e.g. Your stomach's acid is strong, and it is safe inside the stomach because of a thick wall of mucus.
 - e.g. A dilute strong acid and a concentrated weak acid can have the same pH. Only one of them will soak up a lot of baking soda.
@@ -130,16 +130,16 @@ Take 100 millilitres of pure water, pH 7. Add a squeeze of acid that holds 0.000
 ### Each weak acid has its own balance point, and a buffer works best close to it · *defined*
 **Definition:** For each weak acid there is a pH at which half of its molecules have handed over a proton. Chemists call this the acid's pKa. A buffer built from that acid works best within about one step of it.
 
-At the acid's own pH, half is acid and half is partner. Go lower, and more is acid. Go higher, and more is partner. Acetic acid's number is 4.76. Carbonic acid's, in blood, is about 6.1. Ammonium's is 9.25. So acetic acid buffers best near pH 4 to 6, carbonic acid near 5 to 7, and ammonium near 8 to 10. A cook who wants to hold a pickle near pH 4 reaches for vinegar or lime, which hold weak acids with numbers close by. A body that wants to hold pH 7.4 uses a mix of buffers with numbers around it: carbonic acid (6.1), phosphate (7.2) and the protein parts called histidines (about 6).
+At the acid's own pH, half is acid and half is partner. Go lower, and the acid form takes over. Go higher, and the partner takes over. Acetic acid's number is 4.76. Carbonic acid's, in blood, is about 6.1. Ammonium's is 9.25. So acetic acid buffers best near pH 4 to 6, carbonic acid near 5 to 7, and ammonium near 8 to 10. A cook who wants to hold a pickle near pH 4 reaches for vinegar or lime, which hold weak acids with numbers close by. A body that wants to hold pH 7.4 uses a mix of buffers with numbers around it. These are carbonic acid (6.1), phosphate (7.2) and the protein parts called histidines (about 6).
 - e.g. The numbers for some weak acids: citric acid 3.1, acetic acid 4.8, carbonic acid 6.4 in plain water and 6.1 in blood, phosphate 7.2, ammonium 9.3.
-- e.g. A buffer for a swimming pool, a buffer for eye drops and a buffer for blood use different pairs, since each is chosen to match the pH it must hold.
+- e.g. A swimming pool, eye drops and blood use buffers made from different pairs. Each pair is chosen to match the pH it must hold.
 - e.g. Curd holds lactic acid, whose number is about 3.9, so it buffers well near the sourness that curd has.
 ### A buffer has a limit: when the partner has been used up, the pH drops fast · *defined*
 **Definition:** A buffer can soak up only as much acid as it has partner base. This amount is its capacity. When it is used up, the next small push moves the pH a lot.
 
 Think of a sponge in a sink. It soaks up a lot of spilled water. When it is full, the next spill runs on to the floor. A buffer is a chemical sponge. Add acid drop by drop to a baking soda solution. Each drop is soaked up by bicarbonate. The liquid fizzes, because the carbonic acid formed falls apart into carbon dioxide, and the pH changes slowly. After many drops the bicarbonate is nearly gone, and the pH drops quickly. The number of drops before the drop in pH is a measure of the buffer's capacity. A bigger buffer, with more partner in it, lasts longer. This is what happens in the drop count in the investigation of this lesson.
-- e.g. A pinch of baking soda in a glass of water can soak up dozens of drops of lemon juice, while a glass of plain water changes with just a few.
-- e.g. Tap water in many Indian cities carries some natural bicarbonate, so it buffers a little, and more in cities with hard water.
+- e.g. A pinch of baking soda in a glass of water can soak up dozens of drops of lemon juice. A glass of plain water changes with just a few.
+- e.g. Tap water in many Indian cities carries some natural bicarbonate, so it buffers a little. Hard-water cities have more bicarbonate, so their tap water buffers better.
 - e.g. A bucket with a small leak can hold its level for a long time, and then it runs dry quickly when the supply stops.
 ### Blood is held at pH 7.4 by carbonic acid and bicarbonate in a ratio of about 1 to 20, with help from proteins and phosphate · *defined*
 **Definition:** Blood stays between pH 7.35 and 7.45. The main buffer is carbonic acid and its partner, bicarbonate, in a ratio of about 1 to 20.
@@ -148,19 +148,19 @@ Muscles make acids all day, such as carbon dioxide, which forms carbonic acid, a
 - e.g. During a hard run, muscles make lactic acid. Blood's bicarbonate takes the protons, and the carbonic acid that forms leaves as carbon dioxide in the breath.
 - e.g. People who live at 3,500 metres in Leh breathe more than people on the coast, and carry less bicarbonate in their blood.
 - e.g. A sample of blood taken to a laboratory can be tested for its pH and bicarbonate. Doctors read these numbers in people who are very ill.
-- **Lawrence Henderson, 1913:** In his book The Fitness of the Environment, he said that the properties of water, carbon dioxide and the buffers in blood fit life so well that they are amazing. He saw the fitness as a clue to a purpose in nature.
+- **Lawrence Henderson, 1913:** In his book The Fitness of the Environment, he said that water, carbon dioxide and blood's buffers fit life amazingly well. He saw the fitness as a clue to a purpose in nature.
 - **Darwinian biologists:** Life is fitted to whatever chemistry there is, since living beings that did not fit did not last. The fit goes from the world to life, not the other way.
 ### Breath steers blood pH in seconds and the kidneys steer it over hours, so a body buffer is a store with a supply line · *defined*
 **Definition:** Carbon dioxide in the blood makes carbonic acid. So breathing out more carbon dioxide lowers the acid, and breathing less raises it. The kidneys, over hours and days, adjust bicarbonate.
 
-Breathe fast and deep for a minute, and you blow out carbon dioxide. The blood's carbonic acid falls, and its pH rises a little. Some people who breathe fast from fright feel tingling in the fingers, or dizzy, because of this shift. Breathe slowly, or hold your breath, and carbon dioxide builds up, and the pH falls. Your brain has sensors that notice the change and make you breathe faster or slower at once, with no thought. The kidneys work slower. They send hydrogen ions into urine, and keep or rebuild bicarbonate, over hours and days. So the buffer is not a fixed amount. It is a store being spent and refilled all day.
-- e.g. When you hold your breath in a swimming pool, the urge to breathe comes from rising carbon dioxide long before the oxygen runs low.
-- e.g. A person who flies from the coast to Leh breathes faster to make up for thin air, and the kidneys take two or three days to adjust.
+If a person breathes fast and deep for a minute, they blow out carbon dioxide. Do not try this yourself, because it can make you dizzy or faint. The blood's carbonic acid falls, and its pH rises a little. Some people who breathe fast from fright feel tingling in the fingers, or dizzy, because of this shift. Breathe slowly, or hold your breath, and carbon dioxide builds up, and the pH falls. Your brain has sensors that notice the change and make you breathe faster or slower at once, with no thought. The kidneys work slower. They send hydrogen ions into urine, and keep or rebuild bicarbonate, over hours and days. So the buffer is not a fixed amount. It is a store being spent and refilled all day.
+- e.g. When you hold your breath for a moment, the urge to breathe comes from rising carbon dioxide long before the oxygen runs low. Never hold your breath in water.
+- e.g. A person who flies from the coast to Leh breathes faster to make up for thin air. The kidneys take two or three days to adjust.
 - e.g. A cough or a sigh is also a breath that changes your blood a little, and you do not notice.
 - **Physiologists who study breathing:** Slow breathing raises the carbon dioxide in the blood a little, and fast breathing lowers it. These changes in breath and in pH are measured. Claims about health from breathing exercises vary in strength, and researchers are still testing them.
 - **The tradition of pranayama, described in texts such as the Hatha Yoga Pradipika, about the 15th century CE:** Breath control is taught as a way to steady the mind and the body. The text names breathing practices in detail. Modern researchers are testing what they do to heart rhythm, carbon dioxide and calm.
 ### Each indicator switches colour at its own pH, so the right one depends on the job: cabbage, turmeric and tea · *defined*
-**Definition:** An indicator is a dye that is itself a weak acid, with one colour when it holds a proton and another when it has let it go. So it changes colour around its own balance point.
+**Definition:** An indicator is a dye that is itself a weak acid. It has one colour when it holds a proton and another when it has let the proton go. So it changes colour around its own balance point.
 
 Red cabbage water is red-pink at pH 2, purple near 6 to 7, blue near 8, and green at 10 or more. Its dye has several steps, so it shows many colours. Turmeric is different. Its yellow dye, curcumin, stays yellow in acids and in weak bases, and turns red-brown above about pH 8 to 9. That is how traditional kumkum is made. Turmeric is mixed with lime, the base called chuna, and the yellow turns red. Chuna burns skin and is never handled by children. Tea turns paler when lemon is squeezed into it, and darker with a pinch of baking soda. So three kitchen dyes have three different switch points.
 - e.g. A turmeric stain on a white shirt turns red in soapy wash water, and yellow again in lemon juice.
@@ -174,9 +174,9 @@ In 1791 François-Antoine-Henri Descroizilles in France built the first burette,
 - e.g. Fair comparisons use the same dropper, the same amount of water, and the same indicator each time, since drop size and amounts change the count.
 - e.g. Two lemons from the same tree can differ by a lot in sourness, so a drop count should be repeated.
 ### Amino acids, nucleic acids, fatty acids and vitamin C are all called acids because each has a part that can give up a proton · *defined*
-**Definition:** Amino acids, nucleic acids, fatty acids and ascorbic acid are all named acids because each has a part that can give up a proton.
+**Definition:** In the Brønsted and Lowry sense, an acid is anything with a part that can give up a proton. Many molecules of life have such a part.
 
-Amino acids, the pieces of proteins, hold a part that gives a proton and a part that takes one. So an amino acid can be both. Fatty acids, the parts of fats and oils, have one proton-giving end and a long tail of carbon. DNA stands for deoxyribonucleic acid. Its backbone is a chain of phosphate groups, and each has given up a proton. That leaves a negative charge on each link. So the whole DNA molecule is strongly negative, a fact that scientists use to move DNA pieces through a jelly with electricity, and sort them by size. Vitamin C is ascorbic acid, a weak acid found in amla, guava and lime.
+Amino acids, the pieces of proteins, hold a part that gives a proton and a part that takes one. So an amino acid can be both. Fatty acids, the parts of fats and oils, have one proton-giving end and a long tail of carbon. DNA stands for deoxyribonucleic acid. Its backbone is a chain of phosphate groups, and each has given up a proton. That leaves a negative charge on each link. So the whole DNA molecule is strongly negative. Scientists use this to move DNA pieces through a jelly with electricity, and sort them by size. Vitamin C is ascorbic acid, a weak acid found in amla, guava and lime.
 - e.g. Amla pickle, nellikai in Tamil and usirikaya in Telugu, is sour partly because of ascorbic acid.
 - e.g. Butyric acid is a fatty acid that gives ghee and old butter their smell.
 - e.g. Glutamic acid, an amino acid, gives food a savoury taste. Kikunae Ikeda found it in kombu seaweed in 1908. Ripe tomato holds a lot of it, and it is part of the savour of rasam.
@@ -184,7 +184,7 @@ Amino acids, the pieces of proteins, hold a part that gives a proton and a part 
 **Definition:** Arrhenius (1887): an acid gives hydrogen ions in water. Brønsted and Lowry (1923): an acid gives a proton to anything. Lewis (1923): an acid takes a pair of electrons.
 
 Arrhenius's answer works for water, and for strong and weak acids in water, but it needs water. Brønsted and Lowry's answer works for any liquid and for gases. So it covers ammonia gas meeting hydrogen chloride gas to make a white smoke of ammonium chloride. Gilbert Lewis's answer covers reactions with no proton at all. In it, a base is anything that offers a pair of electrons, and an acid is anything that takes the pair. Boron trifluoride, a gas that has no hydrogen, acts as a strong Lewis acid. A wider definition covers more reactions, but says less about each. No one has a final answer, and chemists use whichever fits the job.
-- e.g. A bottle of ammonia solution and a bottle of hydrochloric acid, left open side by side, make a white smoke in the air between them. That reaction is a proton hand-over, and happens in gas.
+- e.g. In a laboratory, trained teachers sometimes show ammonia gas meeting hydrogen chloride gas as a white smoke in the air. That reaction is a proton hand-over, and it happens in gas. Never try it yourself, because both gases hurt the eyes and lungs.
 - e.g. Boron trifluoride and ammonia join without any proton moving. Ammonia offers a pair of electrons and boron trifluoride takes it.
 - e.g. A word that sounds exact, like acid, can have more than one meaning in the hands of experts.
 - **Svante Arrhenius, Sweden, 1884 to 1887:** His examiners at Uppsala gave his thesis the lowest passing mark. Wilhelm Ostwald in Riga supported him, and he won the 1903 Nobel Prize in Chemistry. In his view, an acid is whatever gives hydrogen ions in water.
@@ -212,10 +212,10 @@ In the 1960s George Olah, a Hungarian-born chemist working in the USA, mixed two
   Against: Brooks showed that lactate, the partner of lactic acid, is also a fuel, moved from muscle to muscle and to the heart. Robergs argued that the hydrogen ions of hard exercise come from the breakdown of the energy molecule ATP and not from lactic acid itself. Others reply that lactate is still a useful sign of the acid load.
 - **Any liquid has one exact pH.** (Chemists who use pH meters, and analytical chemists who study how pH is defined; *debated*)  
   For: A modern pH meter gives a number to 0.01, and the numbers agree in laboratories everywhere.  
-  Against: In theory, pH is defined by the activity of hydrogen ions, which is a kind of effective strength that cannot be measured for one kind of ion on its own. The meter's reading depends on agreed conventions and on how salty the liquid is. For very strong or very salty liquids, the number is only approximate.
+  Against: In theory, pH is defined by the activity of hydrogen ions. Activity is a kind of effective strength that cannot be measured for one kind of ion on its own. The meter's reading depends on agreed conventions and on how salty the liquid is. For very strong or very salty liquids, the number is only approximate.
 - **Calling the fall in the sea's pH 'ocean acidification' is the clearest wording.** (Most ocean chemists, who use the phrase, and a few writers who think another wording would be clearer because the sea is still basic; *accepted*)  
-  For: Measurements show that the average pH of the surface sea has fallen from about 8.2 to about 8.1 since the 1800s. The sea takes in carbon dioxide from the air. The fall is about 26 percent more hydrogen ions. Researchers have also measured effects on how some shell and coral builders grow. The phrase names the direction of the change, towards a lower pH.  
-  Against: The sea's pH is still above 7, so the sea is basic and not acid. A few writers say that 'acidification' may lead a listener to think the sea has become acid, and they ask for plainer wording. Chemists point out that 'alkalinity' already has a precise meaning for sea water, which is not what changes here. Others reply that the word names a direction, as 'warming' does for a room that is still cool.
+  For: Measurements show that the average pH of the surface sea has fallen from about 8.2 to about 8.1 since the 1800s. The sea takes in carbon dioxide from the air. The fall of 0.1 is about 26 percent more hydrogen ions. Some sources say about 30 percent, since the exact fall is a little over 0.1. Researchers have also measured effects on how some shell and coral builders grow, and the effects differ from one kind of living being to another. The phrase names the direction of the change, towards a lower pH.  
+  Against: The sea's pH is still above 7, so the sea is basic and not acid. A few writers say that 'acidification' may lead a listener to think the sea has become acid. They ask for plainer wording, such as 'falling pH'. Some have suggested 'less alkaline'. Chemists point out that 'alkalinity' already has a precise meaning for sea water, which is its power to soak up acid. That power stays nearly the same when the sea takes in carbon dioxide, so 'alkalinity' would be the wrong word for the fall in pH. Others reply that 'acidification' names a direction, as 'warming' does for a room that is still cool.
 
 ## Roots
 You have counted drops, and watched a steady colour break when a store ran out. Now we ask what steadiness tells us about ourselves and the world.
@@ -231,7 +231,7 @@ You have counted drops, and watched a steady colour break when a store ran out. 
 The cup of baking soda showed that steadiness can be a store being spent. The blood showed that a body can refill its store through breath and kidneys, in two different ways at two different speeds. Both point to a world in which things last not by being still, but by being kept going by exchange with what is around them. The steady thing and its surroundings are not separate. This is a small, checkable picture of an old idea, that the one and the many are joined by flow.
 
 - **Heraclitus of Ephesus, about 500 BCE, as reported by Plato in the Cratylus (402a):** Everything moves and nothing stays still. You cannot step twice into the same river. (A buffer looks still, and is a store being spent and refilled. Blood at 7.4 is the same river: the same number, with different water passing through.)
-- **Chandogya Upanishad 5.1:** The faculties of the body quarrel over which is the best. Each leaves in turn, and the body goes on. But when prana, the breath, begins to leave, the others are pulled up with it, as a horse pulls up its pegs. They agree that breath is the chief. (In the lesson, breath is what steers the pH of the blood in seconds. The text is a story about the importance of breath, and does not speak of carbon dioxide, but the two meet in the idea that breath holds the body steady.)
+- **Chandogya Upanishad 5.1:** The faculties of the body quarrel over which is the best. Each leaves in turn, and the body goes on. But when prana, the breath, begins to leave, the others are pulled up with it, as a horse pulls up its pegs. They agree that breath is the chief. (In the lesson, breath is what steers the pH of the blood in seconds. The text is a story about the importance of breath and does not speak of carbon dioxide. The two meet in the idea that breath holds the body steady.)
 - **Dhammapada 277:** All conditioned things are impermanent. (A buffer is steady only while its conditions last, since it depends on its store. The saying is about things in general. The lesson gives one small case where a steady thing depends on conditions that can run out.)
 - Science (settled): Blood pH is held between 7.35 and 7.45 by buffers, breathing and the kidneys, and steadiness depends on constant exchange and has limits.
 - Science (idea): Some biologists describe all living beings as steady states far from balance, kept going by flows of energy and matter. Erwin Schrödinger put the idea forward in 1944, and Ilya Prigogine developed it.
@@ -275,7 +275,7 @@ The doctor smiled at her. 'Good question. Fast breathing blows out more carbon d
 
 'So what do I do?' asked Murali.
 
-'Rest. Drink water. Walk slowly. Give your kidneys time to catch up. In two or three days, you will be breathing a little more than you did at home, and your blood will hold a little less bicarbonate, and you will feel well.'
+'Rest. Drink water. Walk slowly. Give your kidneys time to catch up. But if the headache grows, or you feel confused, or you are breathless even at rest, come to me at once. That needs a doctor. In two or three days, you will be breathing a little more than you did at home, and your blood will hold a little less bicarbonate, and you will feel well.'
 
 'And my blood will be the same as in Chennai?'
 
@@ -350,7 +350,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent does:* Make the baking soda stock. Stir a level quarter of a teaspoon of baking soda into 100 millilitres of plain water, which is 20 teaspoons. Stir until no grains are left. Squeeze half a lemon and strain the juice into a small cup.  
   *Parent says:* The stock is your store of partner base. Stir it until it is clear. Squeeze half a lemon and strain the juice. This juice is the sour liquid for all three cups.  
   *Child mode:* Stir a quarter teaspoon of baking soda into a cup of water. Strain half a lemon's juice.
-  - Note: Use the same juice and the same dropper for every cup. Keep lemon juice out of eyes, and rinse hands if it gets in a cut. Baking soda and lemon juice are food, but test liquids are never tasted.
+  - Note: Use the same juice and the same dropper for every cup. Keep lemon juice out of eyes, and rinse hands if it gets in a cut.
 - **s3 (6 min)**  
   *Parent does:* Make a dropper from a straw. Dip it in the lemon juice and press a finger over the top. Lift it out. Let drops fall by lifting your finger a little. Count how many drops fill a quarter teaspoon. Write the number.  
   *Parent says:* A drop is a measuring tool, so you must know how big it is. Count the drops that fill a quarter teaspoon. Try twice and write the average.  
@@ -368,13 +368,13 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent says:* Drop the lemon juice into cup A, one drop at a time. Count carefully. Stop when it turns pink.  
   *Child mode:* Drop lemon juice into cup A. Count the drops. Stop at pink.
   - Ask: How many drops did cup A need? (good: Only a few. Plain water has almost no store to soak up the sour liquid.)
-  - Note: Expect about 3 to 15 drops. If it needs more than 20, your tap water probably carries natural bicarbonate. The ratio between the cups is what matters.
+  - Note: Expect about 3 to 15 drops. If it needs more than 20, your tap water probably carries natural bicarbonate. The ratio between the cups is what counts.
 - **s6 (10 min)**  
   *Parent does:* Now do cup B. Drop lemon juice in one drop at a time, swirl after every 5 drops, and count in groups of 5 on paper. It will fizz. Write the colour after every 10 drops. Stop when the cup turns pink, or at 150 drops. Write the count.  
   *Parent says:* Cup B has some baking soda. Count drops in fives. The cup fizzes as it soaks up the sour liquid. Stop at pink, or at 150 drops.  
   *Child mode:* Drop lemon juice into cup B, counting in fives. Stop at pink or at 150.
   - Ask: What happened to the colour in the first 20 drops, and what happened near the end? (good: It hardly changed at first. Near the end it jumped to pink as the baking soda ran out.)
-  - Note: Expect dozens of drops, about 30 to 150, depending on the size of the drop and on the lemon. The colour changes slowly from blue-green to purple, and then jumps to pink near the end. If the cup is not pink at 150 drops, write 150 and a plus sign.
+  - Note: Expect dozens of drops. Our rough sums say about 30 to 150, but these sums were worked out on paper and not tested in a kitchen. Your own count may fall outside this range, depending on the size of the drop and on the lemon. Trust only the ratio between the cups. The colour changes slowly from blue-green to purple, and then jumps to pink near the end. If the cup is not pink at 150 drops, write 150 and a plus sign.
 - **s7 (10 min)**  
   *Parent does:* Do cup C the same way. Count in fives. Stop when it turns pink, or at 150 drops. If you reach 150 and it is not pink, write 150 and a plus sign.  
   *Parent says:* Cup C has twice the baking soda. Before you start, guess: will it need about the same drops as cup B, or about double? Then test.  
@@ -430,12 +430,12 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent says:* Write the nine colours in a table. Which dye is the best indicator for these three liquids? Which is the worst?  
   *Child mode:* Write the nine colours in a table. Rank the dyes.
   - Ask: Why does each dye change at its own place? (good: Each dye is its own weak acid with its own balance point, so it changes colour at its own pH.)
-  - Note: Each dye is a weak acid itself, with one colour when it holds a proton and another when it lets it go. It changes colour around its own balance point.
+  - Note: Each dye is a weak acid itself, so each has its own switch point.
   - Think: Why would a dye that changes only in very strong base be useless in the kitchen?
 ### a3 · Rank six kitchen liquids by cabbage colour (20 min)
 - **record:** Draw six coloured squares in order and write what each liquid is.
 - **a3s1 (8 min)**  
-  *Parent does:* Put 4 teaspoons of cabbage water in each of 6 cups. Add 4 teaspoons of one liquid to each cup. The liquids are plain water, diluted lemon juice (1 teaspoon in 10), diluted vinegar (1 teaspoon in 10), tamarind water, buttermilk stirred in water and baking soda stock. Label each cup.  
+  *Parent does:* Put 4 teaspoons of cabbage water in each of 6 cups. Add 4 teaspoons of one liquid to each cup. The liquids are plain water and diluted lemon juice (1 teaspoon in 10). The others are diluted vinegar (1 teaspoon in 10), tamarind water, buttermilk stirred in water, and baking soda stock. Label each cup.  
   *Parent says:* Six cups, six liquids, one indicator. Label each before you pour. Guess the order first, from the most sour to the most basic.  
   *Child mode:* Fill six cups with cabbage water. Add a different liquid to each. Label them.
   - Note: Tamarind water is a walnut-sized ball soaked in half a cup of cold water for 20 minutes and strained. Dilute buttermilk with an equal amount of water. Never taste test liquids. Do not use any cleaner, bleach or other chemical.
@@ -460,7 +460,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent does:* Ask a grown-up to cold-soak chopped red cabbage in water for an hour, and strain it. Make a baking soda stock. Soak a walnut-sized ball of tamarind in half a cup of cold water for 20 minutes. Mash it with a spoon and strain it. Squeeze a lemon and a lime and strain each juice. Keep all liquids in separate, labelled cups.  
   *Parent says:* Prepare everything on day 1. Cabbage water, baking soda stock, lemon juice, lime juice and tamarind water. Label each cup. Tomorrow you will count drops.  
   *Child mode:* Prepare cabbage water, stock, lemon juice, lime juice and tamarind water. Label them.
-  - Note: The cabbage water and tamarind water keep for 2 days in the fridge. A grown-up chops the cabbage. Test liquids are never tasted.
+  - Note: The cabbage water, tamarind water, lemon and lime juice and the stock keep for 2 days in covered cups in the fridge. A grown-up chops the cabbage. Test liquids are never tasted.
 - **p1s2 (35 min)**  
   *Parent does:* Make 3 identical cups, each with 4 teaspoons of cabbage water, 2 teaspoons of stock and 14 teaspoons of plain water. Count the drops of lemon juice needed to turn the first one pink. Do the same with lime juice in the second and tamarind water in the third. Use the same straw dropper, wiped clean between juices.  
   *Parent says:* The same cup each time, and one sour liquid each time. Count the drops. Which needs the fewest?  
@@ -492,6 +492,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent says:* Use the baking soda stock to hold the colour. How much stock gives the best result? What is the most you can use?  
   *Child mode:* Add stock to a cup of cabbage water. Count the drops to pink. Try a different amount.
   - Ask: Does more stock always hold the colour for more drops? (good: Yes, up to the limit. More store soaks up more, until the cup is full.)
+  - Note: With 8 teaspoons of stock a cup may need well over 100 drops. Stop counting at 200 and write 200 and a plus sign. Only compare cups made and counted the same way.
 - **ch1s3 (12 min)**  
   *Parent does:* Try a surprising idea. Count 20 drops, then add 1 teaspoon of stock as a refill, and carry on counting. Compare the total count with a cup that had the same total stock from the start.  
   *Parent says:* A body refills its store as it goes. Try this: refill the cup with a teaspoon of stock halfway through. Does it hold the colour longer?  
@@ -566,7 +567,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 11. (match) Match each part of the body to its job in holding blood pH.  
    **Answer:** kidneys → adjust bicarbonate over hours and days; lungs → blow out carbon dioxide in seconds; bicarbonate → the partner base that soaks up acid; haemoglobin → soaks up protons in red blood cells. *Why:* The body uses a team. Each part works at its own speed.
 12. (truefalse) A strong acid is dangerous in any amount.  
-   **Answer:** False. *Why:* False. A few drops of a strong acid in a bucket of water make a dilute liquid that is gentle. The amount and the strength both matter.
+   **Answer:** False. *Why:* False. A few drops of a strong acid in a bucket of water make a dilute liquid that is gentle. The amount and the strength both count.
 13. (mcq) An eye drop has a buffer in it. What is the buffer's job?  
    Options: To make the eye drop sour / To make the drops bigger / To hold pH steady when the eye adds acid or base / To colour the drops  
    **Answer:** To hold pH steady when the eye adds acid or base. *Why:* A buffer holds the pH close to that of tears, so the drop is comfortable and stays that way.
@@ -583,7 +584,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 3. (write) Why can a buffer not hold a pH for ever? Use a sponge in your answer.  
    **Answer:** A buffer is a store of partner base. Like a sponge, it soaks up acid until it is full. After that, the next drops move the pH quickly. A body must refill its store to keep steady.. *Why:* A strong answer says the store is used up, and that steadiness needs refilling.
 4. (perspective) Should we say 'ocean acidification'?  
-   **Answer:** Both views agree that the sea's pH is falling and that this harms shell and coral builders. They differ only in the words. A good answer picks words and says what those words may make people think.. *Why:* The science is settled. Only the wording is discussed, and both sides accept the measurements.
+   **Answer:** Both views agree that the sea's pH is falling and that this can harm some shell and coral builders. They differ only in the words. A good answer picks words and says what those words may make people think.. *Why:* The science is settled. Only the wording is discussed, and both sides accept the measurements.
 5. (mcq) Boron trifluoride has no hydrogen, yet it acts as a strong acid in one definition. Which one?  
    Options: Arrhenius, in which an acid gives hydrogen ions / Lewis, in which an acid takes a pair of electrons / Brønsted and Lowry, in which an acid gives protons / Lavoisier, in which an acid has oxygen  
    **Answer:** Lewis, in which an acid takes a pair of electrons. *Why:* Boron trifluoride takes an electron pair, so it is an acid in Lewis's sense. It has no proton to give.
@@ -624,13 +625,13 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** Being an acid is a part played in a meeting. *Why:* Water gives a proton to ammonia and takes one from vinegar's acid. So the same particle can be an acid or a base, depending on whom it meets.
 3. (mcq) A litre of strong acid and a litre of weak acid each hold 0.1 mole. Which has more free hydrogen ions?  
    Options: The weak acid / They have the same number / It cannot be told / The strong acid  
-   **Answer:** The strong acid. *Why:* A strong acid lets go of nearly every proton, so X has far more free hydrogen ions. A weak acid keeps most of its protons.
+   **Answer:** The strong acid. *Why:* A strong acid lets go of nearly every proton, so it has far more free hydrogen ions. A weak acid keeps most of its protons.
 4. (mcq) A weak acid can use up more baking soda than a strong acid. When?  
    Options: When it is warmer / When there is much more of the weak acid / When it is stronger / Never, since strong beats weak  
    **Answer:** When there is much more of the weak acid. *Why:* Baking soda use depends on how much acid there is, strong or weak. A big amount of weak acid has a big reserve.
 5. (mcq) Strength tells how readily an acid lets go of protons. What else decides how harmful it is?  
    Options: Its colour / Its smell / How much of it there is / Nothing else  
-   **Answer:** How much of it there is. *Why:* A little strong acid can be gentler than a lot of a weak one. Strength and amount both matter, and so does what else the acid does.
+   **Answer:** How much of it there is. *Why:* A little strong acid can be gentler than a lot of a weak one. Strength and amount both count, and so does what else the acid does.
 6. (mcq) A buffer holds a weak acid and its partner. Why does a squeeze of acid hardly move its pH?  
    Options: The partner base soaks up the added protons / The weak acid gets stronger / The water absorbs the added acid / The partner makes more acid  
    **Answer:** The partner base soaks up the added protons. *Why:* Protons from the new acid meet the partner base, which takes them. They are held loosely by the weak acid that forms.
@@ -660,19 +661,19 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** Old explanations can change when new evidence comes in. *Why:* Later work showed that lactate is also a fuel and that the protons of hard exercise come from other changes. The idea was tested and changed.
 
 ## Applications
-- Dairies in India test milk for sourness by titration. A fixed amount of milk is mixed with an indicator and a base is added drop by drop until a colour appears. A sour milk needs more.
-- Eye drops are buffered to match the pH of tears. Read the label of an eye-drop bottle at home and find the word buffer.
-- Swimming pools use baking soda to keep the pH steady. Ask at a pool what they add and why.
+- Dairies in India use the drop-count idea to decide whether milk is fresh enough to accept. Sour milk takes more drops of base.
+- Look at an eye-drop bottle at home and find the word buffer. It is there so that the drops do not sting.
+- Ask at a swimming pool what they add to keep the water steady, and why.
 - Hospitals in India measure the pH and bicarbonate in blood from very ill people. The numbers show whether breathing or kidneys need help.
 - Fruit salt and antacid tablets use baking soda or similar bases to take protons from stomach acid. They work by the same sums as your drop count.
 - Papad khar, called appalakaram in Tamil, is an alkaline salt made from plant ash. Some Indian kitchens add it to papad dough. Ask a grown-up if your family uses it.
 
 ## Spotted around us
 - Squeeze a lemon over rice or add tamarind to rasam. Notice the sour taste and the smell. Think that each holds a different acid, and that the cook did not know it.
-- Pour a little curd into a cup of warm milk, and watch the milk set into curd the next morning. Notice the sour taste of the curd. The microbes in the curd make lactic acid.
+- A grown-up warms milk until it feels just warm to a finger. Stir a little curd into the cup, and watch the milk set into curd the next morning. Notice the sour taste of the curd. The microbes in the curd make lactic acid.
 - Watch a baking soda and lemon fizz in a cup. Notice the bubbles, which are carbon dioxide. The baking soda is taking protons from the lemon's acid.
 - Look for an eno or fruit salt packet at home, and notice that it fizzes in water. It holds a mix of an acid and baking soda, so the fizz happens when it is wet.
-- Hold your breath in a swimming pool or at home for as long as is comfortable, and notice the urge to breathe. It comes from carbon dioxide piling up, not from running out of oxygen.
+- Sit down and hold your breath for a few seconds, only as long as is comfortable. Notice the urge to breathe. It comes from carbon dioxide piling up, not from running out of oxygen. Never do this in water.
 - Look at the turmeric stain on a white cloth after a curry. Notice that it turns red-brown in soapy wash water and yellow again in lemon juice.
 
 ## Open questions
@@ -690,7 +691,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 ## Jokes
 - Why did the student bring a lemon and baking soda to the party? *She wanted to make some fizz.*
 - How do you keep a cup of cabbage water calm? *Give it a good buffer.*
-- What did the girl say about her three cups of cabbage water? *'One turned pink at once. One took forever. The third is still thinking about it.'*
+- What did the girl say about her three cups of cabbage water? *'One turned pink at once. One took forever. The third I am still counting.'*
 - Why did the student count 125 drops? *She wanted her buffer to be as steady as her patience.*
 - Why was the tamarind so good at the drop count? *It always brought a lot of sour to the table.*
 - Why is a strong acid like a generous cook? *It gives away everything it has.*
