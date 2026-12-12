@@ -212,6 +212,7 @@ const LIBT = [
   ["have", "Books, games & items"],
   ["mine", "Notes"],
   ["lens", "Lens"],
+  ["why", "Why questions"],
   ["liked", "Liked"],
   ["disliked", "Disliked"],
 ];
@@ -219,7 +220,7 @@ const LIBT = [
 const LIBTABS = [
   [
     "Knowledge Base",
-    ["topics", "games", "research", "lens", "liked", "disliked"],
+    ["topics", "games", "research", "lens", "why", "liked", "disliked"],
     "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
   ],
   [
@@ -800,7 +801,7 @@ function topicHits(q, min = 1) {
 function contentMatches(text, n = 3) {
   const q = String(text || "").trim().toLowerCase(),
     words = q ? searchWords(q) : [];
-  if (!words.length) return { streams: [], lens: [], games: [], papers: [], n: 0 };
+  if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], n: 0 };
   const score = (hay, strong = "") => {
     hay = hay.toLowerCase();
     let sc = hay.includes(q) ? 4 : 0;
@@ -831,8 +832,9 @@ function contentMatches(text, n = 3) {
     ),
     games: top(gameRows, (r) => [r.g.t, r.u.title, r.u.topic].join(" "), (r) => r.g.t),
     papers: top(rsAll(), (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "), (p) => p.title + " " + (p.tags || []).join(" ")),
+    why: top(whyAll(), (x) => [x.q, x.c].join(" "), (x) => x.q),
   };
-  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length;
+  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length + out.why.length;
   return out;
 }
 // one result that is not a unit: its kind above, its name, and where it opens
@@ -843,6 +845,7 @@ function contentRows(M) {
     ...M.lens.map((r) => matchRow(`Learn through ${esc(r.L.name.toLowerCase())}`, r.m.t, `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`)),
     ...M.streams.map((B) => matchRow(`Streams › ${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`)),
     ...M.games.map((r) => matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`)),
+    ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
     ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
   ];
   return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
@@ -1282,6 +1285,7 @@ function viewLibrary() {
   if (t === "liked") h += likedTab();
   if (t === "disliked") h += dislikedTab();
   if (t === "lens") h += lensList();
+  if (t === "why") h += whyList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();

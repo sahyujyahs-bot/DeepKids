@@ -219,6 +219,7 @@ function delGrp() {
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
 const PAGE_MODES = new Set([
+  "why",
   "jr",
   "quizz",
   "qzs",
@@ -278,6 +279,7 @@ function renderSheet(top) {
 }
 // every sheet by its mode: the screen it shows
 const sheetViews = () => ({
+  why: whyView,
   more: moreView,
   pl: plView,
   jr: jrView,

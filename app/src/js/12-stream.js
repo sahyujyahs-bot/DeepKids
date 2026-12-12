@@ -965,7 +965,7 @@ function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
     now = B
       ? strmOf(B)
-      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
+      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
     top = { t: "Streams", s: "" };
   if (!now) return [top];
   const key = now.k || ui.strm;
@@ -978,6 +978,7 @@ function viewStream() {
   if (B) return B.paper ? oriPage(B) : codePage(B);
   if (ui.strm === "trivia") return trivView();
   if (ui.strm === "lens") return lensList(true);
+  if (ui.strm === "why") return whyList(true);
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
@@ -987,7 +988,7 @@ function viewStream() {
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
    }).join(
      "",
-   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button></section>`;
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="why">${codePic(WHYCARD.pic, WHYCARD.name)}<b>${WHYCARD.name}</b><span class="sm muted">${WHYCARD.about}</span></button></section>`;
   const lv = strmLevel();
   return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">

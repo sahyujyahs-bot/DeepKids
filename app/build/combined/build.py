@@ -350,6 +350,8 @@ data['trivia'] = [trivia_pack(P) for P in json.load(open(os.path.join(APP, 'cont
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
 # Interest lenses (app/content/lenses.json): things a child notices in badminton, cooking, music…, each with the unit that explains it
 data['lenses'] = json.load(open(os.path.join(APP, 'content', 'lenses.json')))
+# the "How and why" questions of the public pages (app/content/seo/howandwhy.json): each is answered by one explanation of one unit
+data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
 lines = {k.rsplit('.L', 1)[0] for k in data['units']}
 cfg = json.load(open(os.path.join(APP, 'content', 'web_picks.json')))

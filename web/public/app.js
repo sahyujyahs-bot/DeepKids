@@ -10324,6 +10324,7 @@ const LIBT = [
   ["have", "Books, games & items"],
   ["mine", "Notes"],
   ["lens", "Lens"],
+  ["why", "Why questions"],
   ["liked", "Liked"],
   ["disliked", "Disliked"],
 ];
@@ -10331,7 +10332,7 @@ const LIBT = [
 const LIBTABS = [
   [
     "Knowledge Base",
-    ["topics", "games", "research", "lens", "liked", "disliked"],
+    ["topics", "games", "research", "lens", "why", "liked", "disliked"],
     "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
   ],
   [
@@ -10912,7 +10913,7 @@ function topicHits(q, min = 1) {
 function contentMatches(text, n = 3) {
   const q = String(text || "").trim().toLowerCase(),
     words = q ? searchWords(q) : [];
-  if (!words.length) return { streams: [], lens: [], games: [], papers: [], n: 0 };
+  if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], n: 0 };
   const score = (hay, strong = "") => {
     hay = hay.toLowerCase();
     let sc = hay.includes(q) ? 4 : 0;
@@ -10943,8 +10944,9 @@ function contentMatches(text, n = 3) {
     ),
     games: top(gameRows, (r) => [r.g.t, r.u.title, r.u.topic].join(" "), (r) => r.g.t),
     papers: top(rsAll(), (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "), (p) => p.title + " " + (p.tags || []).join(" ")),
+    why: top(whyAll(), (x) => [x.q, x.c].join(" "), (x) => x.q),
   };
-  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length;
+  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length + out.why.length;
   return out;
 }
 // one result that is not a unit: its kind above, its name, and where it opens
@@ -10955,6 +10957,7 @@ function contentRows(M) {
     ...M.lens.map((r) => matchRow(`Learn through ${esc(r.L.name.toLowerCase())}`, r.m.t, `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`)),
     ...M.streams.map((B) => matchRow(`Streams › ${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`)),
     ...M.games.map((r) => matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`)),
+    ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
     ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
   ];
   return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
@@ -11394,6 +11397,7 @@ function viewLibrary() {
   if (t === "liked") h += likedTab();
   if (t === "disliked") h += dislikedTab();
   if (t === "lens") h += lensList();
+  if (t === "why") h += whyList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -13495,7 +13499,7 @@ function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
     now = B
       ? strmOf(B)
-      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
+      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : ui.strm === "why" ? WHYCARD : null),
     top = { t: "Streams", s: "" };
   if (!now) return [top];
   const key = now.k || ui.strm;
@@ -13508,6 +13512,7 @@ function viewStream() {
   if (B) return B.paper ? oriPage(B) : codePage(B);
   if (ui.strm === "trivia") return trivView();
   if (ui.strm === "lens") return lensList(true);
+  if (ui.strm === "why") return whyList(true);
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
@@ -13517,7 +13522,7 @@ function viewStream() {
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
    }).join(
      "",
-   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button></section>`;
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="why">${codePic(WHYCARD.pic, WHYCARD.name)}<b>${WHYCARD.name}</b><span class="sm muted">${WHYCARD.about}</span></button></section>`;
   const lv = strmLevel();
   return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
@@ -13776,6 +13781,54 @@ Object.assign(ACT, {
     sfx("flip");
     toast("Okay, we won't suggest that one again");
     commit();
+  },
+});
+
+/* Big why questions: the questions children ask (the public "How and why" pages), each answered by one explanation of one
+   unit, in the unit's own words, with the different views side by side. They sit in Streams and in Library next to Lens, and
+   come up in every search. DATA.why is [{ n, q, u (the unit), c (the explanation's name) }]. */
+const whyAll = () => DATA.why || [];
+const WHYCARD = {
+  name: "Big why questions",
+  about: "Why do we breathe? How was the Moon made? The questions children ask, answered plainly, with the different views side by side.",
+  pic: { k: "cards", c: ["❓", "🌙", "💨"] },
+};
+const whyBy = (n) => whyAll().find((x) => x.n === +n);
+function whyList(inStreams) {
+  return `${inStreams ? `<section class="sec pagetop"><h1>${WHYCARD.name}</h1><p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
+   <section class="sec strmlist">${whyAll()
+     .map((x) => `<button class="menurow" data-act="why" data-n="${x.n}"><span class="fs6">❓</span><span><b>${esc(x.q)}</b><br><span class="xs muted">${esc(DATA.units?.[x.u]?.title || "")}</span></span>${icon("next")}</button>`)
+     .join("")}</section>`;
+}
+// the explanation behind a question, found in its unit once that has loaded
+const WHYU = {};
+function whyAnswer(x) {
+  const U = WHYU[x.u];
+  if (!U) {
+    fxLoad(x.u).then(
+      (u) => {
+        WHYU[x.u] = u;
+        if (ui.sheet?.mode === "why") renderSheet();
+      },
+      () => {},
+    );
+    return `<p class="note">Getting the answer…</p>`;
+  }
+  const e = (U.explanations || []).find((y) => y.concept === x.c);
+  if (!e) return `<p class="note">Open the unit to read the answer.</p>`;
+  const NOT_YET = { debated: "Scientists have not agreed on this yet, so the views are shown side by side.", idea: "This is an idea that fits the evidence so far. It is not settled." };
+  return `${NOT_YET[e.status] ? `<p class="sm muted">${NOT_YET[e.status]}</p>` : ""}${e.definition ? `<p><b>${esc(e.definition)}</b></p>` : ""}<p>${esc(e.description || "")}</p>${(e.examples || []).length ? `<ul class="sm">${e.examples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${(e.perspectives || []).map((p) => `<div class="card"><span class="eyebrow">${esc(p.who || "")}</span><p class="sm">${esc(p.explanation || p.view || "")}</p></div>`).join("")}`;
+}
+function whyView() {
+  const x = whyBy(ui.sheet.n);
+  setSheetTitle(x ? x.q : "Why?");
+  if (!x) return "";
+  return `<section class="sec">${whyAnswer(x)}</section><section class="sec"><button class="menurow" data-act="fxopen" data-u="${esc(x.u)}"><span><b>${esc(DATA.units?.[x.u]?.title || "Open the unit")}</b><br><span class="xs muted">The unit that goes deeper</span></span>${icon("next")}</button></section>`;
+}
+Object.assign(ACT, {
+  why(b) {
+    sfx("flip");
+    openSheet({ mode: "why", n: +b.dataset.n });
   },
 });
 
@@ -23043,6 +23096,7 @@ function delGrp() {
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
 const PAGE_MODES = new Set([
+  "why",
   "jr",
   "quizz",
   "qzs",
@@ -23102,6 +23156,7 @@ function renderSheet(top) {
 }
 // every sheet by its mode: the screen it shows
 const sheetViews = () => ({
+  why: whyView,
   more: moreView,
   pl: plView,
   jr: jrView,
