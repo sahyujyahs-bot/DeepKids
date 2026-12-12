@@ -431,7 +431,7 @@ function profileView() {
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
     return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
-  return `<button class="link self-start" data-act="profile">${icon("back")}Profile</button>${body}`;
+  return body;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {

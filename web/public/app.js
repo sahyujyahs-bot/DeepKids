@@ -13533,7 +13533,7 @@ function trivRound() {
     P = trivPack(T.k),
     n = T.qs.length,
     q = T.qs[T.i],
-    top = `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All trivia</button><h1>${esc(P.name)}</h1>`;
+    top = `<section class="sec pagetop"><h1>${esc(P.name)}</h1>`;
   if (!q)
     return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
    <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;
@@ -18299,7 +18299,7 @@ function profileView() {
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
     return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
-  return `<button class="link self-start" data-act="profile">${icon("back")}Profile</button>${body}`;
+  return body;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
