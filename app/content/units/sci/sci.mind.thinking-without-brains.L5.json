@@ -685,7 +685,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are still to be written from these cards. The lesson treats plants, fungi, slime moulds and cells as living beings who are never called 'it', states the stance on thinking as plain fact, and gives the opposing scientific view beside it each time. No card tells a child what any being feels. Where inner experience comes up, the text says that nobody knows.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Turned Sprout Test, the box turning and the 3-roots-in-each-box set-up, in a hot and a cold month, and that the roots bend to down within 24 to 48 hours with the bend a few millimetres behind the tip. (2) The Run and Tumble game was simulated by program: a run-and-tumble bacterium reaches the 9 column in about 10 or 11 turns on average, a tumble-only one needs more than ten times as long. (3) The race of the pulses, the roads challenge totals (50, 60 and 70 centimetres) and the Lean Log with mustard seeds still need a home trial. (4) No quiz or worksheet answer rests on a fact in the verify list. Plants, fungi, slime moulds and cells are never called 'it', and no card says what any being feels.",
   "main_investigation": "The Turned Sprout Test. Soak whole green moong overnight and sprout them in a damp cloth until the roots are about 1 centimetre long, usually 1 to 2 days. Press 6 sprouts between wet tissue paper and the inside wall of a clear plastic box, roots pointing down, 3 on one wall and 3 on the opposite wall, and stand the box in a dim cupboard. After the roots have grown a little, turn the box a quarter turn so that 3 roots now lie sideways and mark each tip's place on the outside with a pen. The other 3 are the comparison, kept in a second box that is not turned. Before looking, the child guesses what the sideways roots will do and says why. Check at 24 and 48 hours and draw each root. The sideways roots should have bent to grow down, with the bend a few millimetres behind the tip. Then turn the box again and see whether the roots choose again. Backup: in cold weather roots grow slowly, so allow 3 days or keep the box in the least cold room. If moong fail to sprout, use chana or rajma, which take a day or two longer. Keep the tissue wet and never standing in water.",
   "verify": [
    "E. coli length of about 2 thousandths of a millimetre and swimming speed of about 10 to 20 body lengths a second.",
@@ -1104,7 +1104,8 @@
     },
     {
      "item": "a pen that writes on plastic",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pen"
     },
     {
      "item": "a cloth for sprouting, a steel bowl and a plate for a lid",
@@ -1682,7 +1683,7 @@
   {
    "id": "ch1",
    "title": "Roads for six hamlets: short, but still working if one road breaks",
-   "mins": 35,
+   "mins": 25,
    "context": "This is a design problem that a slime mould solved around Tokyo. You join six dots, called hamlets, with thread roads, and balance the total length of road against what happens when one road is cut.",
    "problem": "Join six hamlets with roads so that every hamlet can reach every other. Keep the total length of road small. Every hamlet must still reach every other if any one road is cut. There is more than one good answer, and none is best for everything.",
    "constraints": [
@@ -1692,7 +1693,15 @@
     "Compare at least three designs."
    ],
    "materials": [
-    "a sheet of A4 paper, 6 small buttons or seeds, thread or string, a ruler, tape and scissors",
+    {
+     "item": "a sheet of A4 paper, thread or string, a ruler, tape and scissors",
+     "qty": 1
+    },
+    {
+     "item": "6 small buttons or seeds, for the hamlets",
+     "qty": 6,
+     "buy": "b-buttons"
+    },
     {
      "item": "a pencil",
      "qty": 1

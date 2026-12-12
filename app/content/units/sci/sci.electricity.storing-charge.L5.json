@@ -602,7 +602,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Safety is strict: the only electricity a child handles is two pencil cells, 3 volts in all. Nothing is connected to the mains, and no device is opened. The card on flash units and the story both state that a flash capacitor can injure with the cells removed. No home-made Leyden jar is built, because even a small one can give a painful shock. The parts for the main investigation must be bought, since no common household object stores charge safely and visibly, and the cost is about 100 rupees from an electronics shop or online.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. The glow times in the Borrowed Glow Test and the challenge are calculated and have not been tried. For a typical red LED, 3 volts and a 1,000 ohm resistor, a calculation gives a glow of about 10 to 20 seconds for one 4,700 microfarad capacitor, depending on how dim a glow you can still see, and about twice that for two. With 330, 1,000 and 2,200 ohms the calculated glows are about 8, 14 and 20 seconds for one capacitor. Real times depend on the LED, the cells and the room, so the times must be checked at home. Check also that the charging time makes no difference. Energy figures were computed from half times capacitance times voltage squared: 0.021 joules at 3 volts, 5.4 joules for 120 microfarads at 300 volts. The story was trimmed to about 715 words. Only two pencil cells are used. Nothing is connected to the mains, no device is opened, no flash or fan capacitor is touched and no Leyden jar is built.",
   "main_investigation": "The Borrowed Glow Test. Parts: two electrolytic capacitors of 4,700 microfarads rated 16 volts or more, one red LED, one resistor of 1,000 ohms, two fresh pencil cells in a holder or taped end to end to give 3 volts, and a few wires with clips. Join the resistor to the LED's longer leg. Part 1, the question of time: touch the capacitor's legs to the cells for 1 second, the striped leg to the minus end, then move the capacitor to the LED and resistor, striped leg to the LED's shorter leg. In a dim room, time the glow until it is too faint to see. Before each new run the child guesses the time and says why. Repeat with charging times of 5 seconds and 20 seconds, three runs each, because one try can be a fluke. The glow should last about the same each time, roughly 10 to 20 seconds, since the capacitor fills in far less than a second. Part 2, the question of size: join the two capacitors side by side, stripe to stripe, charge for 5 seconds and time the glow. It should last about twice as long. Part 3, the One Wire check: empty the capacitor by joining its legs through the resistor for a minute, then touch only one leg to one end of the cells, and test it on the LED. There should be no glow. What changes in each part is one thing only. The LED, resistor, cells and room light stay the same. Backup: if there is no glow at all, check that the LED and the capacitor are the right way round and that the cells are fresh. If the glow is too short to time, use a 2,200 ohm resistor. If only smaller capacitors can be found, join several side by side. Empty the capacitors through the resistor before putting them away.",
   "verify": [
    "Kleist's date of October 1745, Musschenbroek's of early 1746, Cunaeus's part, and Musschenbroek's 'kingdom of France' remark.",
@@ -849,6 +849,30 @@
    "meaning": "Alexandro Volta's old word for a capacitor, because it seemed to condense charge into a small space.",
    "example": "An old radio manual may call a capacitor a condenser.",
    "art": "An old radio with a labelled part."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A kind of invisible light with a longer wave than visible light. Microwave ovens and phones use it.",
+   "example": "A phone talks to a mast using microwaves.",
+   "art": "A wavy line with waves longer than visible light."
+  },
+  {
+   "term": "Electromagnetic",
+   "meaning": "To do with electricity and magnetism together. Light is an electromagnetic wave.",
+   "example": "An electromagnetic wave carries light from the Sun.",
+   "art": "A wave with an electric and a magnetic part."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter made of a nucleus with electrons round it.",
+   "example": "A copper wire is made of copper atoms with electrons that can move.",
+   "art": "A small nucleus with two dots circling it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull of the Earth on everything near it.",
+   "example": "Gravity pulls a raindrop down from the cloud.",
+   "art": "A raindrop with an arrow pointing down."
   }
  ],
  "games": [
@@ -873,7 +897,7 @@
     }
    ],
    "rules": [
-    "Each player has a mat with 8 boxes, one for each unit of charge. Beans are the charge. Every player starts with an empty capacitor and 0 points.",
+    "Each player has a mat with 8 boxes, one for each bean of charge. Beans are the charge. Every player starts with an empty capacitor and 0 points.",
     "Players take turns in the same order. Each player has 12 turns.",
     "At the start of your turn, roll the die. If it shows 1, the capacitor leaks, and you take 1 bean off the mat if there is one. If it shows 6, it is a high jump, and a flash this turn scores double. Any other number does nothing.",
     "Then choose one of two things. Charge: add 1 bean to the next box. Flash: score the number of beans multiplied by itself, then take all the beans off the mat.",
@@ -1486,7 +1510,7 @@
     }
    ],
    "record": "Make a table with the number of capacitors and the middle glow time for each day. Draw a graph with the number of capacitors across and glow time up. Write what I think, what I saw and why.",
-   "safety": "The only electricity used is two pencil cells. Never use a capacitor from a flash unit or a fan. Empty the capacitors across the resistor for a minute at the end of each day.",
+   "safety": "Use only two pencil cells and never a capacitor from a flash unit or a fan. At the end of each day, empty the capacitors across the resistor for a minute.",
    "setup": [
     {
      "art": "One capacitor joined to an LED, then two side by side, then three, then four, in a row of four small pictures.",
@@ -1792,7 +1816,7 @@
  ],
  "links": [
   {
-   "title": "Science Gallery or Visvesvaraya Industrial and Technological Museum, Bengaluru",
+   "title": "Visvesvaraya Industrial and Technological Museum, Bengaluru",
    "url": "https://vismuseum.gov.in/",
    "kind": "museum",
    "why": "A science museum in Bengaluru with exhibits on electricity. Check the opening times before a visit."
@@ -1865,32 +1889,32 @@
    "a": "To reach a higher potential."
   },
   {
-   "j": "What did the photographer say to the flash gun that took too long to charge?",
-   "a": "Nothing. She just waited, since a flash needs time to get in the mood, said nobody."
-  },
-  {
    "j": "Why was the physics teacher so good at saving?",
    "a": "She kept her charges apart."
   },
   {
-   "j": "What did the child say after a single wire did not charge the capacitor?",
+   "j": "What did the child say when one wire failed to charge the capacitor?",
    "a": "'That was a one-sided relationship.'"
   },
   {
    "j": "Why did the student bring a bow to the electricity lesson?",
-   "a": "She wanted to show energy that is pulled slowly and released fast."
+   "a": "To show energy that is pulled in slowly and let go fast."
   },
   {
-   "j": "Why do capacitors never get lost?",
-   "a": "They always know both ends of the story."
+   "j": "Why was the photographer never impatient with her flash?",
+   "a": "She knew good things come to those who wait four seconds."
   },
   {
-   "j": "What is a capacitor's favourite kind of music?",
-   "a": "Anything with a build-up and a big finish."
+   "j": "How did the shop owner say capacitors were selling?",
+   "a": "'Very well. People keep getting charged for them.'"
   },
   {
-   "j": "How do you make a very slow electrician laugh?",
-   "a": "Tell the joke now and wait for the capacitor to charge."
+   "j": "What do you get if you cross a camera flash with a tortoise?",
+   "a": "A very slow charge and a very quick flash."
+  },
+  {
+   "j": "Why do teachers ask for a dim room in the glow test?",
+   "a": "To see the glow, and to hide how long it took to find the stopwatch."
   }
  ],
  "maths": [
@@ -2002,5 +2026,745 @@
    "roots",
    "quiz"
   ]
- }
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which description fits a capacitor?",
+   "opts": [
+    "A single piece of metal in a jar",
+    "Two conductors close together with an insulator between them",
+    "A wire joined in a loop",
+    "Two insulators with a conductor between them"
+   ],
+   "a": 1,
+   "why": "A capacitor needs two conductors for the charge and an insulator between them to keep the charge apart.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "How does a Leyden jar fit the description of a capacitor?",
+   "opts": [
+    "The glass is the conductor and the foil is the insulator",
+    "It is a jar that holds water",
+    "It stores electricity as a liquid",
+    "Foil inside and out are conductors, and the glass is the insulator"
+   ],
+   "a": 3,
+   "why": "The jar has two metal coats with glass between, which is the same plan as a modern capacitor.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A capacitor is charged from cells. What is true about its electrons?",
+   "opts": [
+    "One plate has extra and the other has the same number missing",
+    "Both plates have extra electrons",
+    "Electrons are added to the whole capacitor",
+    "No electrons move"
+   ],
+   "a": 0,
+   "why": "Charging moves electrons from one plate to the other. The total number is unchanged.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A student says charging puts new charge into a capacitor. What is the best correction?",
+   "opts": [
+    "Charge is made from the cells",
+    "The cells pour in all their charge",
+    "Charge moves between plates, so the total stays the same",
+    "The insulator makes new charge"
+   ],
+   "a": 2,
+   "why": "What is kept is a separation of charge. Nothing is added, so the total is the same as before.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which change lets a capacitor hold more charge at the same voltage?",
+   "opts": [
+    "Smaller plates and a thicker gap",
+    "Removing both plates",
+    "Painting the plates",
+    "Larger plates with a thinner gap"
+   ],
+   "a": 3,
+   "why": "More plate area and a thinner gap let the charges pull on each other more strongly, so more can be held.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two capacitors are joined side by side. What happens to the total capacitance?",
+   "opts": [
+    "It halves",
+    "It adds up",
+    "It stays the same",
+    "It becomes zero"
+   ],
+   "a": 1,
+   "why": "Side by side, the plates add up, so the total capacitance is the sum of the two.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a capacitor give out its energy far faster than a cell?",
+   "opts": [
+    "Its energy is already held as separated charge",
+    "It is bigger than a cell",
+    "It is made of stronger metal",
+    "It has no insulator"
+   ],
+   "a": 0,
+   "why": "A cell must run a chemical reaction, which takes time. A capacitor only needs the charges to rejoin.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which holds more energy, a pencil cell or a 4,700 microfarad capacitor charged to 3 volts?",
+   "opts": [
+    "The capacitor, by a very large amount",
+    "They hold exactly the same",
+    "The pencil cell, by a very large amount",
+    "The capacitor, because it is faster"
+   ],
+   "a": 2,
+   "why": "A cell holds its energy in chemicals and lasts for hours. The capacitor holds a tiny fraction of that, but can give it out much faster.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A flash charges for about four seconds and then fires in a thousandth of a second. What does this show?",
+   "opts": [
+    "The flash has no energy",
+    "Energy collected slowly can be released very quickly",
+    "The cells are very strong",
+    "Time does not matter"
+   ],
+   "a": 1,
+   "why": "The energy is the same, spent over a much shorter time. That is why the flash is so bright.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why should nobody open a camera flash, even with the cells out?",
+   "opts": [
+    "The cells may leak",
+    "The glass may break",
+    "The wire may rust",
+    "The capacitor can keep a harmful charge for days"
+   ],
+   "a": 3,
+   "why": "A flash capacitor holds hundreds of volts and can keep its charge for days. It can injure a person.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In the Borrowed Glow Test, 1 second and 20 seconds of charging gave about the same glow. What does this suggest?",
+   "opts": [
+    "The capacitor fills slowly",
+    "Cells run out after a second",
+    "The capacitor fills in far less than one second",
+    "The LED is too bright"
+   ],
+   "a": 2,
+   "why": "If longer charging added nothing, the capacitor was already full. It fills in a tiny fraction of a second.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A student touches only one capacitor leg to the cells and the LED does not glow. What does this show?",
+   "opts": [
+    "Charge moves between plates, so both legs need joining",
+    "The LED is broken",
+    "One leg is a kind of wire",
+    "The cells are weak"
+   ],
+   "a": 0,
+   "why": "With one leg joined, the electrons have nowhere to go. Charge is moved between the plates, not poured in.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a fair way to compare one capacitor with two?",
+   "opts": [
+    "Change the LED as well",
+    "Same cells, LED, resistor and room, one change",
+    "Use fresh cells for one only",
+    "Time them on different days"
+   ],
+   "a": 1,
+   "why": "A fair test changes one thing and keeps the rest the same.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question can the Borrowed Glow Test not answer?",
+   "opts": [
+    "Whether two capacitors last longer than one",
+    "Whether charging time matters",
+    "How long a glow lasts",
+    "What electric charge actually is"
+   ],
+   "a": 3,
+   "why": "The test shows what charge does. Science has no final answer to what charge is.",
+   "outcome": 5
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Plates, charge and the Leyden jar (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet checks that you know what a capacitor is made of, what is kept in it and why a flash needs one.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these could be a capacitor?",
+     "opts": [
+      "Two metal sheets with a thin sheet of plastic between them",
+      "Two plastic sheets with a gap",
+      "One metal sheet alone",
+      "A wire in a loop"
+     ],
+     "a": 0,
+     "why": "A capacitor needs two conductors with an insulator between. Metal sheets and plastic fit.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "In a charged capacitor, one plate has extra ____ and the other has the same number missing.",
+     "a": [
+      "electrons"
+     ],
+     "why": "Charging moves electrons from one plate to the other.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A charged capacitor holds more electrons in total than an uncharged one.",
+     "a": false,
+     "why": "False. The total is the same. What has changed is that one plate has some and the other is missing the same number.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which capacitor would hold the most charge at 3 volts?",
+     "opts": [
+      "10 microfarads",
+      "1,000 microfarads",
+      "4,700 microfarads",
+      "2,200 microfarads"
+     ],
+     "a": 2,
+     "why": "More microfarads means more charge for each volt.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each description by whether it is a cell or a capacitor.",
+     "cats": [
+      "Cell",
+      "Capacitor"
+     ],
+     "items": [
+      [
+       "Lights a torch all night",
+       "Cell"
+      ],
+      [
+       "Gives a flash in a thousandth of a second",
+       "Capacitor"
+      ],
+      [
+       "Needs chemicals to change",
+       "Cell"
+      ],
+      [
+       "Holds energy as separated charge",
+       "Capacitor"
+      ]
+     ],
+     "a": "as given",
+     "why": "A cell is a slow giver that lasts. A capacitor is a quick giver that holds little.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Conductor",
+       "lets charge move through it"
+      ],
+      [
+       "Insulator",
+       "does not let charge move through it"
+      ],
+      [
+       "Electron",
+       "a light particle with a negative charge"
+      ],
+      [
+       "Capacitor",
+       "two conductors with an insulator between"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four words are the building blocks of the lesson.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a camera flash in order.",
+     "a": [
+      "The cells charge the capacitor over a few seconds",
+      "The ready light comes on",
+      "The button is pressed",
+      "The capacitor empties in a thousandth of a second",
+      "The scene lights up"
+     ],
+     "why": "The flash is charged slowly, ready, then released at once.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain, using the plates, why we say a capacitor stores charge when nothing is added.",
+     "lines": 3,
+     "a": "A good answer says charge is moved from one plate to the other, so one plate has extra electrons and the other has the same number missing, so the total is unchanged and what is kept is the separation.",
+     "why": "What is stored is a separation of charge, not extra charge.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Why must the striped leg of an electrolytic capacitor be joined to the minus end?",
+     "lines": 3,
+     "a": "A good answer says the capacitor is made to work one way round, and the wrong way round can ruin it or make it leak or heat.",
+     "why": "A part with a marked side must be used the way it is made to be used.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a Leyden jar and label the two conductors and the insulator.",
+     "a": "A jar with foil inside and outside, labelled foil for the conductors and glass as the insulator, with a rod and a ball at the top.",
+     "why": "The same plan of two conductors with an insulator between is in every capacitor.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Where is the energy of a charged capacitor?",
+     "views": [
+      {
+       "who": "Wilhelm Weber and others in the 1800s",
+       "says": "The energy is in the charges themselves, as the work done pulling them apart."
+      },
+      {
+       "who": "Michael Faraday and James Clerk Maxwell",
+       "says": "The energy is in the space between the plates, in the electric field."
+      }
+     ],
+     "ask": "Which view would you pick, and what would you want to find out?",
+     "a": "Answers vary. A strong answer gives a reason and may say that the two views give the same numbers.",
+     "why": "Both views give the same sums for energy. They differ about where the energy sits.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Two capacitors of 4,700 microfarads are joined side by side. How many microfarads do they make?",
+     "a": "9400",
+     "why": "Side by side, capacitances add. 4,700 + 4,700 = 9,400.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these should never be done?",
+     "opts": [
+      "Charging a capacitor from two pencil cells",
+      "Opening a camera flash unit",
+      "Timing a glow in a dim room",
+      "Joining two capacitors side by side"
+     ],
+     "a": 1,
+     "why": "A flash capacitor can keep a harmful charge for days. Only the three pencil-cell tasks are safe.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A torch lasts all night but is dim. A flash is very bright but brief. What explains this?",
+     "opts": [
+      "The flash has bigger cells",
+      "The torch has no energy",
+      "The torch uses the mains",
+      "A cell gives slowly, a capacitor all at once"
+     ],
+     "a": 3,
+     "why": "A cell releases energy through chemical change, which is slow. A capacitor releases separated charge at once.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Any two conductors with an insulator between them make a capacitor.",
+     "a": true,
+     "why": "True. The shape does not matter. A jar, a flat sheet and a rolled can all follow the same plan.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Energy, size and speed (stretch)",
+   "tier": "stretch",
+   "mins": 35,
+   "context": "This sheet asks you to work with sizes, squares and places where a capacitor appears.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A capacitor's plates are moved closer together. What happens?",
+     "opts": [
+      "It holds less charge",
+      "Nothing changes",
+      "It holds more charge at the same voltage",
+      "It stops working"
+     ],
+     "a": 2,
+     "why": "A thinner gap lets the opposite charges pull on each other more, so more can be held.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "If the voltage doubles, the energy in a capacitor becomes ____ times as big.",
+     "a": [
+      "four",
+      "4"
+     ],
+     "why": "Energy rises with the square of the voltage. 2 × 2 = 4.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a small capacitor at 300 volts more dangerous than the one in the test at 3 volts?",
+     "opts": [
+      "Energy rises with the voltage squared, so it holds far more",
+      "It is made of different metal",
+      "It is always warmer",
+      "It has a larger insulator"
+     ],
+     "a": 0,
+     "why": "The voltage is 100 times as big, so the energy for the same capacitance is 10,000 times as big.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A flash capacitor is safe once the cells are removed.",
+     "a": false,
+     "why": "False. It can keep a harmful charge for days with the cells out.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each place to what it shows about capacitors.",
+     "pairs": [
+      [
+       "A thundercloud and the ground",
+       "the air between is the insulator"
+      ],
+      [
+       "A living cell",
+       "the fatty membrane is the insulator"
+      ],
+      [
+       "A touchscreen",
+       "each crossing of two lines is a tiny capacitor"
+      ],
+      [
+       "A defibrillator",
+       "charges for seconds, then releases in thousandths of a second"
+      ]
+     ],
+     "a": "as given",
+     "why": "Capacitors are found from storm clouds to cells.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how much energy they can hold, from least to most.",
+     "a": [
+      "A 4,700 microfarad capacitor at 3 volts",
+      "A flash capacitor at 300 volts",
+      "A pencil cell",
+      "A lightning stroke"
+     ],
+     "why": "A small capacitor at 3 volts holds the least. A flash capacitor holds more, a cell holds far more and a lightning stroke the most.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why can the capacitor in the test not light the LED for hours as a pencil cell could?",
+     "lines": 3,
+     "a": "A good answer says the capacitor holds only a tiny amount of energy as separated charge, while the cell holds much more in chemicals, so the capacitor empties quickly.",
+     "why": "A capacitor gives fast and holds little. A cell gives slowly and holds much.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend wants to open an old camera to take out the flash capacitor. What would you say?",
+     "lines": 3,
+     "a": "A good answer says it can hold a harmful charge for days even with the cells out, so do not open it, and ask a repair person who can empty it safely.",
+     "why": "Safety comes first. Only trained people empty and handle a flash capacitor.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the circuit of the Borrowed Glow Test with the capacitor, resistor and LED, and mark plus and minus.",
+     "a": "A loop with the capacitor's plain leg to the resistor, to the LED's longer leg, and the LED's shorter leg to the capacitor's striped leg.",
+     "why": "The marked legs show which way the charge flows.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Do we really 'store' charge in a capacitor?",
+     "views": [
+      {
+       "who": "Teachers who use the phrase",
+       "says": "A capacitor stores charge, as a tank stores water, and the phrase is a useful short way of speaking."
+      },
+      {
+       "who": "Teachers who prefer 'separates charge'",
+       "says": "Nothing is added. What is kept is a separation, so 'store' can mislead."
+      }
+     ],
+     "ask": "Which phrase do you prefer, and why?",
+     "a": "Answers vary. A strong answer says what is the same in both and what the words may suggest.",
+     "why": "Both groups agree on the facts. They disagree on which words teach best.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "After charging, what is the total electric charge on a capacitor, compared with before?",
+     "opts": [
+      "Double",
+      "Zero extra, since what one plate gained the other lost",
+      "Half",
+      "All of the cells' charge"
+     ],
+     "a": 1,
+     "why": "Charging moves charge between the plates. The total stays the same.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A capacitor holds 0.02 joules. A lamp uses 0.001 joules each second. For how many seconds could it light the lamp?",
+     "a": "20",
+     "why": "0.02 ÷ 0.001 = 20 seconds.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A thicker insulator between the plates makes a capacitor hold more.",
+     "a": false,
+     "why": "False. A thinner gap lets the charges pull on each other more, so it holds more.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Three glow times are 12, 14 and 13 seconds. Which is the middle value?",
+     "opts": [
+      "12 seconds",
+      "14 seconds",
+      "13.5 seconds",
+      "13 seconds"
+     ],
+     "a": 3,
+     "why": "Put them in order, 12, 13, 14. The middle one is 13.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about charge that the Borrowed Glow Test cannot answer.",
+     "lines": 3,
+     "a": "A good answer is a question such as what charge actually is, or how much energy a capacitor holds without a meter, and says why the test cannot show it.",
+     "why": "The test shows what charge does. It does not show what charge is.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Claims, safety and trade-offs (challenge)",
+   "tier": "challenge",
+   "mins": 40,
+   "context": "This sheet asks you to judge claims about capacitors, to weigh trade-offs and to keep safety first.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A video shows a child taking the capacitor from a broken camera flash with a screwdriver. What should you say?",
+     "opts": [
+      "That is dangerous even with the cells out",
+      "That is a good experiment",
+      "That is safe with the cells out",
+      "That is safe if you wear gloves"
+     ],
+     "a": 0,
+     "why": "A flash capacitor can keep a harmful charge for days. Only a trained repair person should empty it.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A website says 'a capacitor holds extra electricity'. What is a more exact way to say it?",
+     "opts": [
+      "It holds new electrons",
+      "It holds electricity like a bucket",
+      "It holds charge pulled apart, with no extra charge added",
+      "It holds a battery inside"
+     ],
+     "a": 2,
+     "why": "The total charge is unchanged. What is held is a separation, with extra on one plate and missing on the other.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Explain, using plates, why touching only one leg to the cells does not charge the capacitor.",
+     "lines": 3,
+     "a": "A good answer says electrons can go onto one plate only if the same number leave the other plate, so both legs must be joined to a loop for charge to move.",
+     "why": "Charge is moved between the plates, not poured in.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Should buses use capacitors instead of batteries?",
+     "views": [
+      {
+       "who": "Engineers who favour supercapacitors",
+       "says": "Capacitors recharge in seconds at a stop, and they last many years."
+      },
+      {
+       "who": "Engineers who prefer batteries",
+       "says": "Batteries hold much more energy for their weight, so a bus can go further between stops."
+      }
+     ],
+     "ask": "Which would you choose for a city route, and why?",
+     "a": "Answers vary. A strong answer weighs the length of the route and the speed of recharging.",
+     "why": "Both views use real trade-offs. The best choice depends on the route.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which job suits a capacitor better than a cell?",
+     "opts": [
+      "A night light that lasts all night",
+      "A clock that runs for a year",
+      "A radio for a week",
+      "A very short, very strong burst of energy"
+     ],
+     "a": 3,
+     "why": "A capacitor can give out its energy quickly, but holds little. A cell holds much and gives slowly.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A home-made Leyden jar is a safe project because it uses only a jar and foil.",
+     "a": false,
+     "why": "False. Even a small one can give a painful shock, so this lesson does not build one.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each job by which suits it better.",
+     "cats": [
+      "Capacitor",
+      "Cell"
+     ],
+     "items": [
+      [
+       "A long night light",
+       "Cell"
+      ],
+      [
+       "A camera flash",
+       "Capacitor"
+      ],
+      [
+       "A phone clock that runs for days",
+       "Cell"
+      ],
+      [
+       "A defibrillator pulse",
+       "Capacitor"
+      ]
+     ],
+     "a": "as given",
+     "why": "The job decides the choice. A slow, long job suits a cell and a short, strong job suits a capacitor.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why does the test use three runs for each set-up, and why take the middle value?",
+     "lines": 3,
+     "a": "One run can be a fluke or a mis-timed finger. The middle of three is not pulled by one odd value.",
+     "why": "Repeating guards against a fluke.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "How does the LED glow when the cells have gone?",
+     "opts": [
+      "The LED has its own cell",
+      "Charge goes back through the LED to the empty plate",
+      "The cells are still joined",
+      "The resistor makes electricity"
+     ],
+     "a": 1,
+     "why": "The separated charge goes back through the LED and resistor, and that current makes the glow.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A flash charges for 4 seconds and flashes for 0.001 seconds. How many times faster is the flash?",
+     "a": "4000",
+     "why": "4 ÷ 0.001 = 4,000.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Science has no final answer to what electric ____ is.",
+     "a": [
+      "charge"
+     ],
+     "why": "We know exactly what charge does, and nobody knows what it is.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A thinner gap and bigger plates help a capacitor hold more. Why do makers roll the sheets into a can?",
+     "lines": 3,
+     "a": "A good answer says rolling puts a large area of plate into a small space, and the layer between can stay very thin.",
+     "why": "Engineers get the large area and the thin gap together by rolling.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out: opening a camera flash, using a fan's capacitor, timing a pencil-cell glow, building a Leyden jar.",
+     "a": "Timing a glow from pencil cells, because the others are unsafe",
+     "why": "Three of these can give a harmful shock. Pencil cells at 3 volts are the safe way to do the lesson.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Describe a fair test to find out whether the colour of the LED changes the glow time.",
+     "lines": 3,
+     "a": "A good answer changes only the colour of the LED, keeps the same capacitor, resistor, cells and room, and repeats each colour three times.",
+     "why": "One thing changes and the rest stays the same.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "It is safe to open a capacitor from a fan if the fan is switched off.",
+     "a": false,
+     "why": "False. A capacitor from a fan or a mains device can keep a harmful charge. Only an electrician should work on it.",
+     "outcome": 4
+    }
+   ]
+  }
+ ]
 }

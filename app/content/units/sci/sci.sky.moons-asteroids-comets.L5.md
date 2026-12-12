@@ -374,7 +374,7 @@ Imran had found a flat stone and was about to skim it. He looked at the green wa
   *Parent does:* Count the ticks. Pick the border card that was hardest and say why.  
   *Parent says:* Which card had two good answers? What does that say about the names?  
   *Child mode:* Count the ticks. Say which card was hardest.
-  - Think: Ceres has had three different names while she stayed the same. What changed?
+  - Think: Ceres has had three different names while it stayed the same. What changed?
 
 ## Experiments
 ### e1 · The Double Drop Crater Test: how does speed change a crater? (35 min)

@@ -710,7 +710,2222 @@
    "The story's detail that moths visit pavalamalli flowers."
   ],
   "flashcard_words": [
-   "rhythm", "period", "tide", "phase of the Moon", "diurnal", "nocturnal", "crepuscular", "pollinator", "circadian rhythm", "inner clock", "entrainment", "nerve cell", "suprachiasmatic nucleus", "cell", "DNA", "gene", "protein", "feedback loop", "cyanobacteria", "anticipate", "hormone", "melatonin", "chronotype", "jet lag", "time zone", "tidal rhythm", "lunar rhythm", "coral", "photoperiodism", "migration", "hibernation", "aestivation", "circannual rhythm", "mass flowering", "habitat", "calendar", "ritu", "phenology", "nature journal", "observation", "experiment", "clock", "time", "caesium atom"
+   "rhythm",
+   "period",
+   "tide",
+   "phase of the Moon",
+   "diurnal",
+   "nocturnal",
+   "crepuscular",
+   "pollinator",
+   "circadian rhythm",
+   "inner clock",
+   "entrainment",
+   "nerve cell",
+   "suprachiasmatic nucleus",
+   "cell",
+   "DNA",
+   "gene",
+   "protein",
+   "feedback loop",
+   "cyanobacteria",
+   "anticipate",
+   "hormone",
+   "melatonin",
+   "chronotype",
+   "jet lag",
+   "time zone",
+   "tidal rhythm",
+   "lunar rhythm",
+   "coral",
+   "photoperiodism",
+   "migration",
+   "hibernation",
+   "aestivation",
+   "circannual rhythm",
+   "mass flowering",
+   "habitat",
+   "calendar",
+   "ritu",
+   "phenology",
+   "nature journal",
+   "observation",
+   "experiment",
+   "clock",
+   "time",
+   "caesium atom"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Rhythm",
+   "meaning": "A change that repeats in the same order again and again.",
+   "example": "Your heartbeat, the tide, the Moon's phases and the flowering of a mango tree are all rhythms.",
+   "art": "A wavy line that repeats."
+  },
+  {
+   "term": "Period",
+   "meaning": "The time taken for one full round of a rhythm.",
+   "example": "A heart that beats 80 times a minute has a period of 0.75 seconds. The tide has a period of about 12 hours 25 minutes.",
+   "art": "A stopwatch beside one wave of a line."
+  },
+  {
+   "term": "Tide",
+   "meaning": "The slow rise and fall of the sea, about twice a day.",
+   "example": "Fishers at Rameswaram plan their trips round the tides.",
+   "art": "A shore with high and low water marks."
+  },
+  {
+   "term": "Phase of the Moon",
+   "meaning": "The shape of the lit part of the Moon that we see. It repeats every 29 and a half days.",
+   "example": "At full Moon the whole face is lit.",
+   "art": "Four Moons from new to full."
+  },
+  {
+   "term": "Diurnal",
+   "meaning": "Active by day.",
+   "example": "Mynas, squirrels and butterflies are diurnal.",
+   "art": "A myna on a branch in the sun."
+  },
+  {
+   "term": "Nocturnal",
+   "meaning": "Active by night.",
+   "example": "Owls, geckos and many moths are nocturnal.",
+   "art": "An owl in a dark tree."
+  },
+  {
+   "term": "Crepuscular",
+   "meaning": "Active at dawn and dusk, in the half-light.",
+   "example": "Some bats and mosquitoes are busiest at dusk.",
+   "art": "A bat leaving a roost at dusk."
+  },
+  {
+   "term": "Pollinator",
+   "meaning": "A being who carries pollen from one flower to another, such as a bee, a moth or a bird.",
+   "example": "Moths are the pollinators of many pale flowers that open at night.",
+   "art": "A moth at a white flower."
+  },
+  {
+   "term": "Circadian rhythm",
+   "meaning": "A rhythm inside a living being that goes on in steady conditions with a period of about, but not exactly, a day.",
+   "example": "Your sleep and waking follow one, even in a room with no windows.",
+   "art": "A clock face drawn inside a person."
+  },
+  {
+   "term": "Inner clock",
+   "meaning": "The timing system inside a living being that keeps a rhythm of about a day.",
+   "example": "A bean plant in a dark box still lifts the leaves in the morning, through their inner clock.",
+   "art": "A small clock inside a bean leaf."
+  },
+  {
+   "term": "Entrainment",
+   "meaning": "The daily resetting of an inner clock by a signal from outside, mostly light.",
+   "example": "Morning light resets your clock, as setting a watch by the news.",
+   "art": "Sunlight arrows on an eye and a clock."
+  },
+  {
+   "term": "Nerve cell",
+   "meaning": "A cell in the body that carries messages as tiny electric signals.",
+   "example": "Nerve cells carry the news of light from your eyes to your brain.",
+   "art": "A long nerve cell with branches."
+  },
+  {
+   "term": "Suprachiasmatic nucleus",
+   "meaning": "A pair of tiny groups of nerve cells, about 20,000 cells, deep in the brain that keep the body's clocks in step.",
+   "example": "It is smaller than a grain of rice and sits just above where the nerves from the eyes cross.",
+   "art": "A brain with a small dot marked."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit of a body. Your body is made of billions of cells.",
+   "example": "A skin cell and a liver cell both keep a daily rhythm.",
+   "art": "A tiny round cell with a centre."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A long molecule in each cell that carries the instructions for building and running a living being.",
+   "example": "A gene is one short stretch of DNA.",
+   "art": "A twisted ladder."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A length of DNA that carries the instruction for making one kind of protein.",
+   "example": "The period gene holds the instruction for a clock protein.",
+   "art": "A short stretch of a twisted ladder."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A kind of molecule made by cells. Proteins build, move and signal in a body.",
+   "example": "The PER protein builds up through the day and switches off its own gene.",
+   "art": "A coiled chain of beads."
+  },
+  {
+   "term": "Feedback loop",
+   "meaning": "A loop in which a result switches off, or boosts, the thing that made it.",
+   "example": "A water tank's float shuts the tap as the tank fills.",
+   "art": "A circle of arrows with a tank and a float."
+  },
+  {
+   "term": "Cyanobacteria",
+   "meaning": "Tiny single-celled beings who live in water and make food from sunlight.",
+   "example": "Their clock is built from just three proteins.",
+   "art": "A pond with green tiny cells."
+  },
+  {
+   "term": "Anticipate",
+   "meaning": "To get ready for something before it happens.",
+   "example": "A plant switches on the machinery for catching light before dawn.",
+   "art": "A plant leaning towards a dark window before sunrise."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A chemical messenger that one part of the body sends in the blood to tell other parts what to do.",
+   "example": "Melatonin is a hormone that tells the body it is night.",
+   "art": "An arrow from a small gland to the body."
+  },
+  {
+   "term": "Melatonin",
+   "meaning": "The hormone that the brain releases in the dark, which tells the body that night has begun.",
+   "example": "Bright light late at night can delay it.",
+   "art": "A moon-shaped drop in the blood."
+  },
+  {
+   "term": "Chronotype",
+   "meaning": "A person's own natural timing: how early or late the body is ready to sleep and wake.",
+   "example": "Some people are bright at dawn and others come alive in the evening.",
+   "art": "Two people, one at dawn and one at night."
+  },
+  {
+   "term": "Jet lag",
+   "meaning": "The unwell feeling when the body's clock and the local time do not match after a long flight.",
+   "example": "After a flight from Chennai to London, the body feels five and a half hours behind.",
+   "art": "A plane over two clocks that disagree."
+  },
+  {
+   "term": "Time zone",
+   "meaning": "A band of the Earth where all the clocks show the same time.",
+   "example": "India has one time zone, though the Sun rises almost two hours earlier in the east.",
+   "art": "A world map in coloured stripes."
+  },
+  {
+   "term": "Tidal rhythm",
+   "meaning": "A rhythm with a period of about 12 hours 25 minutes, matching the tides.",
+   "example": "Crabs on a muddy shore come out as the tide falls.",
+   "art": "A crab and a falling tide line."
+  },
+  {
+   "term": "Lunar rhythm",
+   "meaning": "A rhythm with a period of about 29 and a half days, matching the Moon's phases.",
+   "example": "Corals on a reef may release eggs together a few nights after a full Moon.",
+   "art": "A Moon and a coral."
+  },
+  {
+   "term": "Coral",
+   "meaning": "A tiny sea being who builds a stony skeleton. Many together make a reef.",
+   "example": "The Great Barrier Reef is a huge reef made by corals.",
+   "art": "A branching reef."
+  },
+  {
+   "term": "Photoperiodism",
+   "meaning": "The way a living being uses the length of day and night to tell the time of year.",
+   "example": "Short-day plants flower when the nights grow long.",
+   "art": "A plant with a long night and a short day."
+  },
+  {
+   "term": "Migration",
+   "meaning": "A regular seasonal journey between two places.",
+   "example": "Amur falcons stop at Doyang in Nagaland in October and November.",
+   "art": "A flock of falcons over a map."
+  },
+  {
+   "term": "Hibernation",
+   "meaning": "A deep sleep through the cold season, with the body cooled and slowed.",
+   "example": "Himalayan marmots sleep underground for more than half the year.",
+   "art": "A marmot curled in a burrow."
+  },
+  {
+   "term": "Aestivation",
+   "meaning": "A deep sleep through the dry or hot season.",
+   "example": "Some frogs bury themselves in the mud and wait for the rains.",
+   "art": "A frog under mud in a dry pond."
+  },
+  {
+   "term": "Circannual rhythm",
+   "meaning": "An inner rhythm with a period of about a year.",
+   "example": "Warblers kept in unchanging light still grew restless at about the right time of year.",
+   "art": "A bird and a year-ring."
+  },
+  {
+   "term": "Mass flowering",
+   "meaning": "The flowering of all the plants of one kind across a wide area in one season, after many years without flowers.",
+   "example": "The neelakurinji turns whole slopes blue once in 12 years.",
+   "art": "A hill covered with blue flowers."
+  },
+  {
+   "term": "Habitat",
+   "meaning": "The place where a community of living beings lives.",
+   "example": "Vedanthangal in Tamil Nadu is a tank where many water birds nest.",
+   "art": "A tank with nesting birds."
+  },
+  {
+   "term": "Calendar",
+   "meaning": "A way of dividing and naming the year.",
+   "example": "Pongal and Onam are marked on calendars that follow the harvest.",
+   "art": "A calendar page with a harvest picture."
+  },
+  {
+   "term": "Ritu",
+   "meaning": "A season in the old Indian calendars, with six in a year.",
+   "example": "The Sanskrit poem Ritusamhara has one part for each ritu.",
+   "art": "Six small pictures of seasons."
+  },
+  {
+   "term": "Phenology",
+   "meaning": "The study of the timing of events in the lives of plants and animals, such as first flower or first arrival.",
+   "example": "SeasonWatch volunteers note when a tree flowers.",
+   "art": "A notebook beside a flowering tree."
+  },
+  {
+   "term": "Nature journal",
+   "meaning": "A notebook where a person records what they observe in nature, with the date, place, drawings and numbers.",
+   "example": "A good entry: '14 June, 6.40 pm, balcony, cloudy. 3 bats flew past.'",
+   "art": "A notebook and a pencil beside a tree."
+  },
+  {
+   "term": "Observation",
+   "meaning": "Something you notice by looking, listening or measuring, without changing anything.",
+   "example": "Noting that sparrows come at seven is an observation.",
+   "art": "An eye beside a notebook."
+  },
+  {
+   "term": "Experiment",
+   "meaning": "A test in which you change one thing on purpose to find out what causes what.",
+   "example": "Putting a plant in a dark box and watching the leaves is an experiment.",
+   "art": "A plant in a dark box."
+  },
+  {
+   "term": "Clock",
+   "meaning": "Anything with a steady rhythm whose rounds can be counted.",
+   "example": "A pendulum, a quartz crystal and the Earth's spin are all clocks.",
+   "art": "A swinging pendulum."
+  },
+  {
+   "term": "Time",
+   "meaning": "What clocks measure. Science has no final definition of time beyond that.",
+   "example": "Nobody has measured time in any way other than by counting rhythms.",
+   "art": "A clock and a question mark."
+  },
+  {
+   "term": "Caesium atom",
+   "meaning": "A kind of atom whose vibrations are counted by the most exact clocks. One second is 9,192,631,770 of them.",
+   "example": "An atomic clock counts the vibrations of caesium atoms.",
+   "art": "A tiny ball with a ring of waves."
+  },
+  {
+   "term": "Reaction time",
+   "meaning": "How long it takes you to respond to something you see or hear.",
+   "example": "Catching a dropped ruler uses your reaction time.",
+   "art": "A hand catching a ruler."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other. It pulls a dropped ruler down.",
+   "example": "Science can describe how gravity works but has no final answer to why.",
+   "art": "A ruler falling towards the ground."
+  },
+  {
+   "term": "Thermometer",
+   "meaning": "A tool for measuring temperature.",
+   "example": "A digital fever thermometer shows your body's temperature in degrees Celsius.",
+   "art": "A digital thermometer under an arm."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Whose Hour Is It? A card game about who is awake when",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. Alone, try to score at least 6 of 8.",
+   "context": "In this card game, you match beings and people to the hour of the day when they are active. It shows how living beings and people share one place by using different hours.",
+   "setup": [
+    {
+     "art": "A table with a pile of being cards, a row of eight time cards and four sector signs: Dawn, Day, Dusk and Night.",
+     "caption": "1. Cut out the cards. Lay the four signs in a row. Shuffle the being cards and the time cards."
+    },
+    {
+     "art": "A player holding five being cards with the active hours hidden on the back.",
+     "caption": "2. Deal five being cards to each player. Look at the front only."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 being cards (front: the being or person, back: the hours they are active)",
+     "items": [
+      {
+       "f": "A myna walks on the ground looking for food.",
+       "b": "Active in: Day"
+      },
+      {
+       "f": "A palm squirrel runs along a wall.",
+       "b": "Active in: Day"
+      },
+      {
+       "f": "A honeybee visits flowers.",
+       "b": "Active in: Day"
+      },
+      {
+       "f": "A butterfly sips nectar in the sun.",
+       "b": "Active in: Day"
+      },
+      {
+       "f": "A tamarind tree has all of its leaves open.",
+       "b": "Active in: Day"
+      },
+      {
+       "f": "A dabbawala delivers lunch boxes.",
+       "b": "Active in: Day"
+      },
+      {
+       "f": "A lotus flower is open.",
+       "b": "Active in: Dawn, Day"
+      },
+      {
+       "f": "A farmer ploughs a field.",
+       "b": "Active in: Dawn, Day"
+      },
+      {
+       "f": "A four o'clock flower is open.",
+       "b": "Active in: Day, Dusk"
+      },
+      {
+       "f": "A rooster crows.",
+       "b": "Active in: Dawn"
+      },
+      {
+       "f": "The first crows begin to call.",
+       "b": "Active in: Dawn"
+      },
+      {
+       "f": "A magpie-robin sings from a roof.",
+       "b": "Active in: Dawn"
+      },
+      {
+       "f": "Fishers push their boats out to sea.",
+       "b": "Active in: Dawn, Night"
+      },
+      {
+       "f": "A baker kneads dough for the morning bread.",
+       "b": "Active in: Night, Dawn"
+      },
+      {
+       "f": "Fruit bats fly out of their roost.",
+       "b": "Active in: Dusk, Night"
+      },
+      {
+       "f": "Mosquitoes become busy.",
+       "b": "Active in: Dusk, Night"
+      },
+      {
+       "f": "A pavalamalli tree opens their flowers.",
+       "b": "Active in: Dusk, Night"
+      },
+      {
+       "f": "Moths visit pale flowers.",
+       "b": "Active in: Dusk, Night"
+      },
+      {
+       "f": "A spotted owlet hunts in the garden.",
+       "b": "Active in: Dusk, Night"
+      },
+      {
+       "f": "A gecko hunts insects by a lamp.",
+       "b": "Active in: Night"
+      },
+      {
+       "f": "A gerbil leaves the burrow in the Thar desert.",
+       "b": "Active in: Night"
+      },
+      {
+       "f": "A firefly flashes on a hillside.",
+       "b": "Active in: Night"
+      },
+      {
+       "f": "A nurse on night duty checks the patients.",
+       "b": "Active in: Night"
+      },
+      {
+       "f": "A night-blooming jasmine fills the air with scent.",
+       "b": "Active in: Night"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 time cards",
+     "items": [
+      "It is 5.30 in the morning. The part of the day is Dawn.",
+      "It is 6.15 in the morning. The part of the day is Dawn.",
+      "It is 10 in the morning. The part of the day is Day.",
+      "It is 3 in the afternoon. The part of the day is Day.",
+      "It is 6 in the evening. The part of the day is Dusk.",
+      "It is 7.15 in the evening. The part of the day is Dusk.",
+      "It is 11 at night. The part of the day is Night.",
+      "It is 2 in the early morning. The part of the day is Night."
+     ]
+    },
+    {
+     "kind": "sheet",
+     "title": "Four parts of the day",
+     "items": [
+      "Dawn: 4 in the morning to 7 in the morning.",
+      "Day: 7 in the morning to 5 in the evening.",
+      "Dusk: 5 in the evening to 8 in the evening.",
+      "Night: 8 in the evening to 4 in the morning."
+     ]
+    }
+   ],
+   "rules": [
+    "Deal 5 being cards to each player. Players look at the front only. Put the rest in a face-down pile.",
+    "Turn over the first time card and read it aloud. Everyone looks at the part of the day it says.",
+    "In turn, each player may play one being card that they think is active in that part of the day. Put it face up on the table.",
+    "When everyone has played, turn the played cards over. The back says when each being is active. A card that matches is kept in front of the player and scores 1 point.",
+    "A card that does not match goes to the 'tricky pile' beside the table and scores nothing. Read it aloud with its hours, and talk about why it was a good guess.",
+    "A player who has no card they think fits can draw one card from the pile and pass.",
+    "After each round, every player who played a card draws one card, if there are cards left.",
+    "Some beings are active in two parts of the day. Both parts count, and the card says so.",
+    "Play 8 rounds, one for each time card. The player with the most points wins. If points are equal, they win together.",
+    "Alone: play your hand over 8 rounds and try to score at least 6 points."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards and the four signs. Shuffle the being cards and the time cards. Deal five being cards to each player. Read the rules together.",
+     "say": "This game is about who is awake when. Who do you think is on the night side of a street?",
+     "kid": "Cut out the cards. Deal five each. Look at the front only.",
+     "adult": false,
+     "parent": "Cutting is for a grown-up if the child is under 8. The backs of the cards show the hours and must stay hidden."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the eight rounds. Turn a time card, let each player play one card, turn the cards over, and score. Talk about each card, right or wrong.",
+     "say": "It is 7.15 in the evening. Who is awake now? Which of your cards would you play, and why?",
+     "kid": "Turn a time card. Play a being you think is active then. Check the back.",
+     "adult": false,
+     "parent": "Some cards are close calls, such as a bat at dusk. Let the players argue a little before turning over. Count points aloud after every round.",
+     "ask": [
+      {
+       "q": "Which being on your cards is active at two different parts of the day?",
+       "good": [
+        "For example, fishers, bakers, moths, bats or the lotus. A good answer names a card and both parts."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Read the tricky pile aloud. Ask who was awake at the part of the day where the table had the fewest beings.",
+     "say": "Which part of the day had the most beings and people? Which had the fewest?",
+     "kid": "Count the points. Say which part of the day had the most beings.",
+     "adult": false,
+     "parent": "Night has the most cards because many beings and many workers are active at night.",
+     "think": "Who works while you sleep, and how could you thank them?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Three-Day Body Clock Journal: do you rise and fall in a daily rhythm?",
+   "mins": 160,
+   "days": 3,
+   "question": "Does your body change in the same way over each of three days: your temperature, your quickness and your sleepiness? And does the pattern repeat?",
+   "predict": "Guess at what time of day you will be hottest and quickest, and at what time you will be slowest. Say why you think so.",
+   "fair_test": "You take the same three readings at the same four times each day for three days: on waking, at midday, at about 5 in the evening and just before bed. Each time you sit quietly for five minutes first. The temperature is always taken in the same place on the body, at least 15 minutes after food or drink. The ruler drop is always done by the same helper and caught five times, and the five distances are averaged. The sleepiness score always uses the same 1 to 5 scale.",
+   "results_table": [
+    "Day and time",
+    "Temperature (degrees Celsius)",
+    "Ruler catch, average of 5 (centimetres)",
+    "Sleepiness (1 to 5)",
+    "Light, place and what I had done"
+   ],
+   "materials": [
+    {
+     "item": "a digital fever thermometer (optional)",
+     "qty": 1,
+     "buy": "b-thermo"
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a helper to drop the ruler: a grown-up, a sibling or a friend",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the journal",
+     "qty": 1,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a pencil and a clock",
+     "qty": 1
+    },
+    {
+     "item": "a ruler or paper for drawing the chart",
+     "qty": 1
+    }
+   ],
+   "safety": "If the child is unwell or has a fever, wait for a healthy week. Clean the thermometer after each use as its maker says.",
+   "record": "Fill in the table four times a day for three days. Then draw a line chart of each of the three measures, with the time across and the number up. Then write what I think, what I saw and why.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 52,
+     "what": "Learn the three tests. Make the prediction. Take the four readings."
+    },
+    {
+     "day": 2,
+     "mins": 40,
+     "what": "Take the four readings at the same times."
+    },
+    {
+     "day": 3,
+     "mins": 40,
+     "what": "Take the four readings at the same times."
+    },
+    {
+     "day": 3,
+     "mins": 28,
+     "what": "After the last reading, draw the charts and read them."
+    }
+   ],
+   "context": "In this experiment you measure your own body four times a day for three days. You look for a daily rise and fall that you did nothing to cause, and you learn what three days of a journal can and cannot show.",
+   "setup": [
+    {
+     "art": "A child sitting quietly with a digital thermometer under an arm and a clock on the table.",
+     "caption": "1. Sit quietly for five minutes. Then take your temperature."
+    },
+    {
+     "art": "A helper holding a ruler above a child's open finger and thumb, ready to drop it.",
+     "caption": "2. The helper holds the ruler at the 30 centimetre end. Your open finger and thumb wait at the 0."
+    },
+    {
+     "art": "A page of the journal with a table for four times a day and three days.",
+     "caption": "3. Make a table with four rows for the day and columns for the three measures."
+    },
+    {
+     "art": "A line chart with time across and temperature up, showing a rise and fall.",
+     "caption": "4. At the end, draw a chart for each measure with time across."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 12,
+     "do": "Show your child the three tests. For the temperature, sit still for five minutes and place the thermometer in the armpit or as its maker says. For the ruler drop, a helper holds the ruler at the 30 centimetre end, above your open finger and thumb. The helper drops it without warning. Catch it, and read the number at the top of your thumb. Do this five times. For sleepiness, give a score from 1 to 5. Then make the prediction.",
+     "say": "We will measure you at four fixed times each day. Which time do you think you will be the quickest, and which the slowest? Why do you think so?",
+     "kid": "Learn the three tests. Guess when you will be quickest and slowest.",
+     "adult": false,
+     "parent": "Fix the four times today: on waking before getting up, about midday, about 5 in the evening and just before bed. Keep within half an hour of the same times for the next two days. A score of 1 means wide awake and 5 means barely able to keep the eyes open. Do not correct the guess.",
+     "ask": [
+      {
+       "q": "When in the day do you think you will be quickest, and why?",
+       "good": [
+        "Any time with a reason. Many children say late afternoon because they feel more awake, or midday because it is the middle."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s2",
+     "mins": 40,
+     "do": "Take the four readings of day 1 at your fixed times. Each time, sit quietly for five minutes. Then take the temperature, do five ruler drops and give a sleepiness score. Write the numbers, the time, the place and the light in the notebook. On the day's first reading, do it before any food or drink.",
+     "say": "Sit still for five minutes. Then take the temperature, do five catches and give a sleepiness score.",
+     "kid": "At each time, sit for five minutes. Then take your three readings and write them down.",
+     "adult": false,
+     "parent": "Each of the four readings takes about 10 minutes. If a catch is a complete miss, drop again. Write the average in centimetres. Wait at least 15 minutes after food or drink before the temperature. A hot bath, hard play or a nap just before can change the reading, so write it down.",
+     "wait": "Do the four readings across the day"
+    },
+    {
+     "id": "e1s3",
+     "mins": 40,
+     "do": "On day 2, take the same four readings at about the same four times. Use the same place on the body, the same helper and the same scale.",
+     "say": "Is today the same as yesterday? Which reading do you think will be the lowest today?",
+     "kid": "Take the four readings again at the same times.",
+     "adult": false,
+     "wait": "Do the four readings across the day"
+    },
+    {
+     "id": "e1s4",
+     "mins": 40,
+     "do": "On day 3, take the four readings once more. Do not look at the earlier numbers before you take them.",
+     "say": "Take the four readings. Try not to guess the number before you read it.",
+     "kid": "Take the four readings a third time.",
+     "adult": false,
+     "wait": "Do the four readings across the day"
+    },
+    {
+     "id": "e1s5",
+     "mins": 20,
+     "do": "After the last reading, draw three charts with time across and the measure up. Draw one chart for temperature, one for the ruler catch and one for sleepiness. Put the three days on each chart in different colours.",
+     "say": "Draw the charts. Put the three days on each. What shape do you see?",
+     "kid": "Draw three charts. Use a different colour for each day.",
+     "adult": false,
+     "parent": "Backup with no thermometer: keep the ruler drop and the sleepiness score, and add a one-minute guess with eyes closed. Raise a hand when you think one minute has passed. Write the real time."
+    },
+    {
+     "id": "e1s6",
+     "mins": 8,
+     "do": "Look at the charts. Say when the lowest and highest points came and whether the shape repeated each day. Then say what the journal cannot show. Three days cannot separate the inner clock from meals, movement and light. Scientists use dim rooms and fixed snacks to do that.",
+     "say": "Did your body go up and down in the same shape each day? Why might meals or light, and not a clock, cause the shape?",
+     "kid": "Say when you were quickest and slowest. Say what the journal cannot show.",
+     "adult": false,
+     "parent": "Expect the temperature to be lowest on waking and highest in the late afternoon or evening, by about half a degree to one degree. The catch is usually slowest on waking and just before bed, and sleepiness is usually highest at those two times. If your child's pattern is different, that is a result too.",
+     "think": "What would you change about the journal to find out if your clock, and not your habits, makes the pattern?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Your own rhythms: count a pulse and a breath and find their periods",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you count your pulse and your breath for one minute and work out the period of each. You then place them on a line of rhythms from a heartbeat to a year.",
+   "materials": [
+    {
+     "item": "a clock or phone with seconds",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a long strip of paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Count the pulse and the breath, work out the periods, and fill a rhythm strip."
+    }
+   ],
+   "record": "A strip of paper with six rhythms, each with a period, in order from the shortest to the longest.",
+   "setup": [
+    {
+     "art": "A child with two fingers on the side of the neck and a clock on the table.",
+     "caption": "1. Find your pulse with two fingers on the side of your neck."
+    },
+    {
+     "art": "A long paper strip with six rhythms written in order, from a heartbeat to a year.",
+     "caption": "2. Write the six rhythms on a strip, from the shortest period to the longest."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Sit still for a minute. Find your pulse at the neck with two fingers. Count the beats for 30 seconds and double the number. Write it down. Then count your breaths for one minute.",
+     "say": "How many beats in a minute? How many breaths? Which do you think is quicker?",
+     "kid": "Count your pulse for 30 seconds. Double it. Then count your breaths for a minute.",
+     "adult": false,
+     "parent": "A resting child's pulse is often 80 to 90 beats a minute. A resting breath rate is about 18 to 25 breaths a minute."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Work out the period of each. Divide 60 seconds by the beats, and then by the breaths. For example, 80 beats a minute gives a period of 0.75 seconds. Write both periods.",
+     "say": "A period is the time for one round. What is the period of your heart? And of your breath?",
+     "kid": "Divide 60 by your beats. Divide 60 by your breaths. Write both.",
+     "adult": false
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "On the strip, write these in order, with their periods: a heartbeat, a breath, a high tide (about 12 hours 25 minutes), a day, a Moon month (about 29 and a half days), a year. Mark which of them come from the sky, and which from inside you.",
+     "say": "Which rhythms come from the Earth and Moon? Which come from your body? How many times does your heart beat in one day?",
+     "kid": "Write the six rhythms on the strip in order. Mark the ones from the sky.",
+     "adult": false,
+     "parent": "At 80 beats a minute, the heart beats 115,200 times in a day. The longest rhythms on your strip need a calendar. Neelakurinji, who flowers once in 12 years, would be further along.",
+     "think": "Which rhythm on the strip would you most like to watch from beginning to end?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The 24-hour ring: who is awake on your street, and when?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this activity you look and listen at four times in one day and place what you find on a 24-hour ring. You see how living beings and people share one place by using different hours.",
+   "materials": [
+    {
+     "item": "a large paper circle or a big plate to trace",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a notebook",
+     "qty": 1,
+     "buy": "b-notebook"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Look and listen for five minutes at dawn, midday, dusk and night. Then fill the ring."
+    }
+   ],
+   "record": "A ring divided into 24 hours, with the beings and the people marked at the hours you saw them.",
+   "setup": [
+    {
+     "art": "A paper circle divided like a clock face into 24 hours, with a notebook beside it.",
+     "caption": "1. Draw a circle and mark 24 equal hours round it. Put midnight at the bottom."
+    },
+    {
+     "art": "A child looking out of a window at dusk, with a notebook.",
+     "caption": "2. Look and listen for five minutes. Write what you see and hear, and the time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Look and listen from a window, a balcony or a doorway for five minutes at four times: at dawn, at midday, at dusk and at night. At night, stay indoors or with a grown-up, and use a window. Write what you see or hear and the time each time. Never look at the Sun.",
+     "say": "Who is awake now? Which birds, insects, animals and people can you see or hear?",
+     "kid": "Look and listen for five minutes. Write what you find and the time.",
+     "adult": false,
+     "parent": "Stay indoors at night or go out with a grown-up. A crow, a myna, a pigeon, a cat, a dog, a moth by a lamp, a bat, a baker, a milk vendor and a night guard may all show up. Do not go near strange animals.",
+     "wait": "Do the four looks across the day and evening"
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Draw each being or person on the ring at the hour you saw them. Use one colour for day, one for dusk and dawn, and one for night. Add a mark for each hour a being was active, as far as you know.",
+     "say": "Which hours are crowded? Which are quiet? Who is on the night side?",
+     "kid": "Draw each being on the ring at its hour. Use three colours.",
+     "adult": false,
+     "parent": "Include people. Many people work through the night, such as nurses, bakers, drivers, milk sellers and guards."
+    },
+    {
+     "id": "a2s3",
+     "mins": 10,
+     "do": "Say how different beings share the same place by using different hours. Then ask your child to name one being whose hours surprised them.",
+     "say": "Two beings can use the same tree if they come at different hours. Which two on your ring did that?",
+     "kid": "Say which two beings share a place at different hours.",
+     "adult": false,
+     "think": "Why might it help a being to use an hour that others do not?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Jet-lag sums: how long does the body take to catch up?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you work out how long the body takes to settle after a long flight, using the rule that the clock shifts by about an hour a day. It shows what happens when the body's clock and the clock on the wall disagree.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a world map or an atlas",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Find the time difference for three journeys, work out the days to settle and talk about night workers."
+    }
+   ],
+   "record": "A table with the journey, the time difference in hours, and the days to settle.",
+   "setup": [
+    {
+     "art": "A world map with Chennai, London and New York marked and clocks beside each showing a different time.",
+     "caption": "1. Mark Chennai, London and New York on a map and write their times when it is noon in Chennai."
+    },
+    {
+     "art": "A table with columns for the journey, the hours difference and the days to settle.",
+     "caption": "2. Draw a table with three rows for the journeys."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Say that when it is noon in Chennai it is 6.30 in the morning in London and 1.30 in the middle of the night in New York, in the northern winter. Ask your child to work out the hour differences: 5.5 hours for London and 10.5 for New York.",
+     "say": "If you flew from Chennai to London, your body would still think it was Chennai time. What time would it think it was when the London clocks say noon?",
+     "kid": "Work out the time difference for London and New York.",
+     "adult": false,
+     "parent": "The difference is 5.5 hours to London and 10.5 hours to New York in the northern winter. In summer it is one hour less in each, because of daylight saving time in those countries."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "The body shifts by about one hour a day. Work out how many days it takes to settle for each journey. London takes about 5.5 days and New York about 10.5 days. In whole days, that is about 6 and about 11 days.",
+     "say": "If the body shifts one hour a day, how many days to catch up for each journey?",
+     "kid": "Divide the hours of difference by 1 each day to get the days.",
+     "adult": false,
+     "parent": "Flying east is usually harder than flying west, because the inner clock runs a little long and finds it easier to stretch a day than to shorten one."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Say that people who work nights live with a mismatch of this kind for years. Ask your child what could help a night worker, such as a dark room for day sleep, bright light during the shift and regular meal times. Say that nobody is lazy for finding night work hard.",
+     "say": "A night nurse is cold and slow at four in the morning. How could others help her?",
+     "kid": "Say how people could help a night worker.",
+     "adult": false,
+     "think": "What time would you choose to start a school day if all children's clocks were set differently?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "One tree, two weeks: a nature journal",
+   "days": 14,
+   "mins": 90,
+   "context": "In this project you keep a nature journal of one tree or plant for two weeks. You learn what makes a note useful later, and you may see a pattern that raises a question.",
+   "materials": [
+    {
+     "item": "a notebook with plain pages",
+     "qty": 1,
+     "buy": "b-notebook"
+    },
+    {
+     "item": "a pencil and coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a ruler for numbers",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a tree, a potted plant on a balcony or a plant you can visit each time",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose the tree. Make the first entry with the date, time, place, weather, a drawing, a number and a question."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Entry 2, at the same hour."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Entry 3, at the same hour."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Entry 4, at the same hour."
+    },
+    {
+     "day": 9,
+     "mins": 10,
+     "what": "Entry 5, at the same hour."
+    },
+    {
+     "day": 11,
+     "mins": 10,
+     "what": "Entry 6, at the same hour."
+    },
+    {
+     "day": 14,
+     "mins": 25,
+     "what": "Entry 7 and a review: look for what changed and write one question to test."
+    }
+   ],
+   "record": "Seven journal entries, each with the date, time, place and weather at the top, then a drawing, a number and a question. At the end, one page that says what changed and what you wonder.",
+   "setup": [
+    {
+     "art": "A child sitting by a tree with a notebook open, a pencil and a ruler.",
+     "caption": "1. Choose one tree or plant. Sit in the same spot each time."
+    },
+    {
+     "art": "A journal page with the date, time, place and weather at the top, a drawing, a number and a question.",
+     "caption": "2. Write the date, time, place and weather at the top of the page."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose one tree or plant that you can visit every two days. Sit in the same spot at the same hour. Write the date, time, place and weather at the top of the page. Draw what you see. Write one number, such as the number of flowers, leaves in a branch or ants on the trunk. Write one thing you notice and one thing you wonder.",
+     "say": "I notice, I wonder, and this reminds me of. Which of these three can you write about your tree today?",
+     "kid": "Choose a tree. Write the date, time, place and weather. Draw it. Write a number and a question.",
+     "adult": false,
+     "parent": "A potted plant on a balcony works. Let your child choose. Remind them to write only what they saw, and to say so when they are not sure."
+    },
+    {
+     "id": "p1s2",
+     "mins": 50,
+     "do": "Go back every two days at the same hour. Make a new entry in the same way. Try to draw the same branch or part of the tree each time, so that the entries can be compared. Write one number each time that you can count.",
+     "say": "What has changed since last time? What is the same? What would you like to know?",
+     "kid": "Visit every two days at the same hour. Draw, count and write a question.",
+     "adult": false,
+     "parent": "Keep the notebook in the same place so that the entries stay together.",
+     "wait": "Visit on days 3, 5, 7, 9 and 11"
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "On day 14, make the last entry. Then lay out all seven pages. Look for a change in the number, the drawing or the weather. Write one page that says what changed and what you wonder. Choose one question that you could test by changing one thing.",
+     "say": "Look at your seven pages. What pattern do you see? Does it show what caused the pattern?",
+     "kid": "Lay out the seven pages. Write what changed and one question you could test.",
+     "adult": false,
+     "parent": "A journal shows what goes with what. It does not show the cause. To find a cause, someone has to change one thing and watch again.",
+     "think": "If another child kept a journal of a tree in a different city, what could you compare?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A clock with no clock inside: build a one-minute water timer",
+   "mins": 45,
+   "context": "This is a design problem. Every clock is a steady rhythm. You build a timer from a steady drip of water and test how close you can get to one minute.",
+   "problem": "Build a water timer that shows one minute, so that three tries in a row finish within 3 seconds of one another.",
+   "constraints": [
+    "Use plastic, never glass. No electricity.",
+    "A grown-up makes any hole with a pin or a thin nail.",
+    "The water level must fall from a top line to a bottom line in one minute.",
+    "You may use a phone clock to set up, but the finished timer must work without it.",
+    "Try three times and write each time."
+   ],
+   "materials": [
+    {
+     "item": "a clear plastic bottle of about 500 millilitres, with the cap off",
+     "qty": 1,
+     "buy": "b-bottle"
+    },
+    {
+     "item": "a pin or a thin nail, for a grown-up to use",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a plate with a rim, to catch the water",
+     "qty": 1
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a permanent marker and tape",
+     "qty": 1
+    },
+    {
+     "item": "a phone or a clock with seconds",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A clear plastic bottle standing upright on a tray, with a tiny hole near its base covered by a piece of tape.",
+     "caption": "1. A grown-up makes a tiny hole near the base. Cover it with tape. Stand the bottle on a tray."
+    },
+    {
+     "art": "The same bottle with a marker line at the top and another line lower down, and water draining into the tray.",
+     "caption": "2. Fill to the top line. Pull off the tape. Mark where the water level is after 60 seconds."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "A grown-up makes one tiny hole in the side of the bottle, about 1 centimetre above the base, with a pin or a thin nail. Cover the hole with a piece of tape. Draw a line near the top of the bottle with a marker. Stand the bottle on a tray.",
+     "say": "A clock needs a steady rhythm. What would a steady stream of water give us?",
+     "kid": "A grown-up makes a tiny hole. Cover it with tape. Draw a top line.",
+     "adult": true,
+     "parent": "Make the hole small, about the width of a thick needle. A big hole empties the bottle in seconds. If the stream is too slow, make the hole a little larger."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Fill the bottle with water to the top line. Pull off the tape and start the clock at the same moment. Look at the water level after 60 seconds, and draw a line there. Repeat three times, and check that the second line is in about the same place.",
+     "say": "Is the level falling at the same speed all the time? How can you tell?",
+     "kid": "Fill to the top line. Pull off the tape. After 60 seconds, mark the level.",
+     "adult": false,
+     "parent": "The level usually falls faster at first, when the water is deeper, and slower later. That is a result worth drawing. If the three marks are not in the same place, make the hole a little cleaner and try again."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Test the timer. Fill to the top line, pull off the tape and call out when the level reaches the second line, without looking at the clock. Check against the clock. Try three times and record each.",
+     "say": "How close did the timer get to one minute each time? What changed from one try to the next?",
+     "kid": "Test the timer three times. Write each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could make the three times differ?",
+       "good": [
+        "A different starting line, a changed hole, a leaning bottle or a bump in the table."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Say how you could make it more exact. Then try one change and test again. Compare with a different kind of clock, such as counting your pulse.",
+     "say": "Which would you trust more, the water timer or your own pulse count? Why?",
+     "kid": "Change one thing and test again.",
+     "adult": false,
+     "parent": "Water clocks have been used for thousands of years in many places, and some were very exact.",
+     "think": "What would you change to make a timer for a whole hour?"
+    }
+   ],
+   "general": [
+    "Keep a small hole and clear marks on the bottle, and always fill to the same top line.",
+    "Test three times and move the lower line until the minute is right.",
+    "Keep the bottle upright and still so the stream stays steady."
+   ],
+   "creative": [
+    "Mark the level every 10 seconds, so that the bottle shows the time as it runs.",
+    "Make a sand or rice timer in two bottles instead of water.",
+    "Let drops from a tiny hole fall on a leaf boat and count the drops for a minute."
+   ],
+   "your_turn": "Invent your own timer that tells one minute without electricity. There is more than one good design, and yours may be quite different from these."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Rhythms, clocks and journals (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a rhythm is and how the inner clock and a journal work.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is a rhythm?",
+     "opts": [
+      "A stone lying on the ground",
+      "One clap of the hands",
+      "A candle burning down",
+      "The tide rising and falling twice a day"
+     ],
+     "a": 3,
+     "why": "A rhythm repeats in the same order again and again. The tide does. A single clap or a burning candle does not.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A heart beats 80 times a minute. One beat takes about ____ seconds.",
+     "a": [
+      "0.75",
+      "0.8",
+      "three quarters"
+     ],
+     "why": "60 ÷ 80 = 0.75 seconds. That is the period of the heartbeat.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A plant in a dark box has no way to know the time.",
+     "a": false,
+     "why": "False. A bean plant in a dark box still lifts the leaves in the morning, through their inner clock.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What puts the body clock right each morning?",
+     "opts": [
+      "Breakfast alone",
+      "Daylight reaching the eyes",
+      "The midday heat",
+      "An alarm clock"
+     ],
+     "a": 1,
+     "why": "The clock runs slightly long, and light, most of all morning light, corrects it. Meals and exercise help a little.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by when it is active.",
+     "cats": [
+      "Active by day",
+      "Active by night"
+     ],
+     "items": [
+      [
+       "a honeybee on a flower",
+       "Active by day"
+      ],
+      [
+       "a spotted owlet hunting",
+       "Active by night"
+      ],
+      [
+       "a butterfly in the sun",
+       "Active by day"
+      ],
+      [
+       "a gecko by a lamp",
+       "Active by night"
+      ],
+      [
+       "a myna on the ground",
+       "Active by day"
+      ]
+     ],
+     "a": "as given",
+     "why": "Beings share a place by using different hours. Bees and mynas use the day. Owlets and geckos use the night.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each part of the cell clock to its job.",
+     "pairs": [
+      [
+       "A gene",
+       "carries the instruction for a protein"
+      ],
+      [
+       "The clock protein",
+       "builds up and switches the gene off"
+      ],
+      [
+       "A feedback loop",
+       "a result that switches off its own maker"
+      ],
+      [
+       "Morning light",
+       "puts the clock right each day"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part has one job. Together they make a rhythm of about a day.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the cell's clock loop in order.",
+     "a": [
+      "The gene is read",
+      "Clock proteins pile up",
+      "The proteins switch the gene off",
+      "The proteins slowly break down",
+      "The gene is free to be read again"
+     ],
+     "why": "The loop repeats once in about a day. Each step takes time, and the steps add up.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A child's three-day journal shows the same shape each day. What does that tell us, and what does it not tell us?",
+     "lines": 3,
+     "a": "It shows that the body changes in a regular daily pattern. It does not show what causes the pattern, because meals, movement and light may also change through the day.",
+     "why": "A strong answer separates what the journal shows from what it cannot show.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw one page of a nature journal for a tree. Show the four things at the top, a drawing, a number and a question.",
+     "a": "A page with the date, time, place and weather at the top, a drawing of the tree, a number such as flowers counted, and a question such as 'Why do the moths come at dusk?'",
+     "why": "A journal page is useful when someone else could compare it with another page.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should older students start school later in the morning?",
+     "views": [
+      {
+       "who": "Many sleep researchers (imagined summary)",
+       "says": "The body clock moves later in the teenage years, so an early start cuts sleep. Later starts help sleep in several studies."
+      },
+      {
+       "who": "Some families and schools (imagined summary)",
+       "says": "Work hours, buses and afternoon heat depend on the timetable. In some places a later start only moves bedtime later."
+      }
+     ],
+     "ask": "What would you want to know before choosing a start time?",
+     "a": "Answers vary. A strong answer asks about sleep, travel, heat, work hours and what the students themselves report.",
+     "why": "Both views are held by careful people. No view is marked right, because the best time may differ from place to place.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A useful journal entry can be very small.",
+     "a": true,
+     "why": "True. A line with the date, time, place, weather and one number is useful, such as '3 bats flew past at 6.40 pm'.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the length of the night a better sign of the season than the temperature?",
+     "opts": [
+      "The night's length on a date is the same every year",
+      "Plants cannot feel heat",
+      "Nights are always warm",
+      "Temperature never changes"
+     ],
+     "a": 0,
+     "why": "A hot week can come in February and a cool week in June. But the night on a given date is the same length every year.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A tide comes about every 12.4 hours. About how many high tides come in 3 days (72 hours)?",
+     "a": "6",
+     "why": "72 ÷ 12.4 = 5.8, which is about 6 high tides.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A girl's five catches average 22 centimetres on waking and 15 at 5 pm. When was she quicker?",
+     "opts": [
+      "On waking",
+      "Both times were the same",
+      "At 5 pm",
+      "It cannot be told"
+     ],
+     "a": 2,
+     "why": "The ruler falls less far when you react sooner. A smaller average catch distance means a quicker reaction.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about rhythms in nature that nobody can answer yet, and say how someone might look for the answer.",
+     "lines": 3,
+     "a": "Examples: how a bamboo counts 48 years, whether the Moon affects human sleep, or why animals need sleep. A good answer says what to measure or compare.",
+     "why": "Asking what is not yet known is how science grows.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Clocks, seasons and places (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can reason about the inner clock, the seasons and the rhythms of a place.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A person lives in a cave with no clocks. Her days slowly stretch to 24 hours 40 minutes. What explains this?",
+     "opts": [
+      "Her inner clock runs a little long with no light to correct it",
+      "The Sun is slowing down",
+      "She has forgotten how to tell time",
+      "The cave is colder than outside"
+     ],
+     "a": 0,
+     "why": "An inner clock that runs long drifts later each day when no light puts it right. This is what the bunker and cave studies found.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "An inner clock runs 11 minutes long each day. By how many minutes is it out after 7 days without light?",
+     "a": "77",
+     "why": "11 × 7 = 77 minutes, which is more than an hour.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The clock loop in a cell takes about a day because each step takes time and the steps add up.",
+     "a": true,
+     "why": "True. Making, piling up, switching off and breaking down take hours each, and the total comes to about a day.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a three-day journal alone not tell a clock from a habit?",
+     "opts": [
+      "Three days is too short to measure",
+      "Temperature does not change",
+      "Meals, movement and light also change through the day",
+      "Thermometers do not work"
+     ],
+     "a": 2,
+     "why": "A journal shows what goes together. To separate the clock from habits, scientists keep people in dim light with the same snack each hour.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each rhythm by its length.",
+     "cats": [
+      "A yearly rhythm",
+      "Longer than a year"
+     ],
+     "items": [
+      [
+       "Amur falcons arrive at Doyang",
+       "A yearly rhythm"
+      ],
+      [
+       "Neelakurinji flowers",
+       "Longer than a year"
+      ],
+      [
+       "A mango tree flowers",
+       "A yearly rhythm"
+      ],
+      [
+       "Mautak bamboo flowers",
+       "Longer than a year"
+      ],
+      [
+       "A koel starts calling in March",
+       "A yearly rhythm"
+      ]
+     ],
+     "a": "as given",
+     "why": "Falcons, mango trees and koels follow the year. Kurinji and mautak bamboo count many years.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each place to its rhythm.",
+     "pairs": [
+      [
+       "Kaas plateau",
+       "flowers in August and September"
+      ],
+      [
+       "Rann of Kutch",
+       "water in the monsoon, dry salt in winter"
+      ],
+      [
+       "Vedanthangal tank",
+       "nesting birds from November to March"
+      ],
+      [
+       "A tidal mudflat",
+       "changes twice a day"
+      ]
+     ],
+     "a": "as given",
+     "why": "A place has a rhythm made by its water and the beings who come and go.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these rhythms in order, shortest period first.",
+     "a": [
+      "A heartbeat",
+      "A breath",
+      "A high tide",
+      "A day",
+      "A Moon month",
+      "A year"
+     ],
+     "why": "A beat is under a second, a breath a few seconds, a tide about 12 and a half hours, a day 24 hours, a Moon month about 29 and a half days, and a year about 365 days.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why is it useful for a plant to have a clock, and not only to react to the sunrise?",
+     "lines": 3,
+     "a": "A being who only reacts to sunrise is always late. A clock lets the plant get ready for dawn, switching on machinery for catching light before the light comes.",
+     "why": "A strong answer says that the clock lets the plant get ready before the change.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Sketch the shape you expect for body temperature over 24 hours, with time across and temperature up.",
+     "a": "A smooth wave that is lowest around waking, rises through the day to a peak in the late afternoon or evening, and falls again towards night.",
+     "why": "The daily curve repeats each day. This is what a three-day journal tests.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Does the Moon change how people sleep?",
+     "views": [
+      {
+       "who": "A sleep laboratory in Basel, in 2013",
+       "says": "Volunteers took a little longer to fall asleep around full Moon, even in a windowless room."
+      },
+      {
+       "who": "Other sleep researchers with larger groups",
+       "says": "Several found no effect, and think small studies often find patterns that vanish in bigger ones."
+      }
+     ],
+     "ask": "What would you do to settle it?",
+     "a": "Answers vary. A strong answer asks for larger groups, a clear measure of sleep and ways to rule out bright evenings.",
+     "why": "The question is still open, so neither view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why does drawing a leaf slowly help in a nature journal?",
+     "opts": [
+      "Drawing is faster than writing",
+      "You notice more when you draw",
+      "A drawing replaces the date",
+      "Drawings never contain mistakes"
+     ],
+     "a": 1,
+     "why": "Drawing makes you look closely at shape and position. It does not replace the date, time and place.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A ruler is caught five times at 15, 12, 18, 14 and 16 centimetres. What is the average catch?",
+     "a": "15",
+     "why": "15 + 12 + 18 + 14 + 16 = 75, and 75 ÷ 5 = 15 centimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A journal that shows sparrows arriving at seven proves that their inner clock causes it.",
+     "a": false,
+     "why": "False. The cause may be the light, a neighbour's tablecloth or a clock. A journal shows what goes together, and a test is needed for cause.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why are long written records of the first flowering of trees useful?",
+     "opts": [
+      "They make the trees flower earlier",
+      "They replace the need to look at trees",
+      "They prove the Moon changes flowering",
+      "They can show if the timings shift over many years"
+     ],
+     "a": 3,
+     "why": "If people note the same event each year, a pattern in the dates can show change. That is phenology.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A water tank has a float valve. Explain how it is like the cell's clock loop.",
+     "lines": 3,
+     "a": "The water fills the tank and lifts the float, which shuts the tap. As water is used, the float drops and opens the tap. In the cell, the protein piles up, switches off the gene and then breaks down, so the gene turns on again.",
+     "why": "A strong answer says that in both, the result switches off the thing that makes it.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Causes, tests and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to separate a pattern from its cause, and to weigh what is still not known.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Plants whose clock matched the day length grew larger. What does this suggest?",
+     "opts": [
+      "Large plants make clocks",
+      "Day length does not matter to plants",
+      "A clock helps a plant get ready for the day",
+      "Clocks make plants taller by magic"
+     ],
+     "a": 2,
+     "why": "A plant with a matching clock prepares for the light before it comes, so it can make better use of the day.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Near the Equator, many plants use the first rains or a dry spell as their signal for the season.",
+     "a": true,
+     "why": "True. Near the Equator the night changes very little through the year, so the length of night is a poor signal.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Frank Brown thought clocks came from a faint outside signal. Which finding went most against this?",
+     "opts": [
+      "Each being's rhythm drifts at its own rate in steady light",
+      "Rhythms stop in the dark",
+      "Clocks exist only in people",
+      "The Sun rises each day"
+     ],
+     "a": 0,
+     "why": "If an outside signal set the rhythm, every being would keep the same time. Different drifts, and rhythms that changed with one gene, point to an inner clock.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Konopka and Benzer found flies with 19-hour, 28-hour and no rhythm. All had a change in one gene, named ____.",
+     "a": [
+      "period"
+     ],
+     "why": "The period gene is needed for the clock loop. A change in it changes the clock.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A night nurse is cold and slow at four in the morning. Explain this kindly using the body's daily curve, and say one thing that could help.",
+     "lines": 3,
+     "a": "At that hour the body temperature and alertness are near their daily lowest, so this is natural and not laziness. Bright light during the shift, a dark room for day sleep and regular meals can help.",
+     "why": "A strong answer is kind and uses the daily curve.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A high tide comes at 6.00 am. The next is 12 hours 25 minutes later. What time is it?",
+     "a": "6.25 pm",
+     "why": "6.00 am plus 12 hours is 6.00 pm. Plus 25 minutes makes 6.25 pm.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A heartbeat, a high tide, the kurinji flowering, a single clap.",
+     "a": "A single clap, because it does not repeat. The other three come round again and again.",
+     "why": "A rhythm repeats. A single clap has no period.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a journal entry to what it gives.",
+     "pairs": [
+      [
+       "Date, time, place and weather",
+       "lets entries be compared"
+      ],
+      [
+       "A drawing",
+       "shows shape and position"
+      ],
+      [
+       "A number",
+       "shows how many, how big or how long"
+      ],
+      [
+       "A question",
+       "points to what to test next"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part adds something that the others cannot give.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for finding the cause of a pattern.",
+     "a": [
+      "Notice a pattern in the journal",
+      "Ask what could cause it",
+      "Change one thing on purpose",
+      "Watch again",
+      "Compare what happened"
+     ],
+     "why": "A pattern is only a question. To find a cause, someone has to change one thing and watch.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a year-ring for one tree or crop in your place. Show four seasons and what happens in each.",
+     "a": "A circle divided into four parts, each with a drawing and a note, such as new leaves, flowers, fruit and bare branches.",
+     "why": "Many calendars were built from a place's own signs, as a nature journal is.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why can scientists not test the Moon's effect by removing the Moon?",
+     "opts": [
+      "The Moon is too far to see",
+      "Nobody has measured the Moon",
+      "The Moon has no effect on anything",
+      "The Moon cannot be removed, so they compare many records"
+     ],
+     "a": 3,
+     "why": "Some questions cannot be tested by changing things. Then long, careful records from many places and years must do the work.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is the right time to wake a fact of the body, or a habit of most people?",
+     "views": [
+      {
+       "who": "Researchers who study chronotypes (imagined summary)",
+       "says": "People's clocks are partly inherited. Forcing a late type to keep early hours costs them sleep."
+      },
+      {
+       "who": "People who run schools and jobs (imagined summary)",
+       "says": "A town works only if people share hours, so everyone adapts to a common time."
+      }
+     ],
+     "ask": "What would you change, and what would you keep?",
+     "a": "Answers vary. A strong answer weighs health against the need to share time.",
+     "why": "Both views have good reasons, and the best answer may differ by place and job.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Some people who cannot see at all still have clocks that follow the Sun.",
+     "a": true,
+     "why": "True. The eye has light-measuring cells that do not make pictures, and some blind people keep them.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A fly with no rhythm had a changed gene. What does this show about the gene?",
+     "opts": [
+      "It makes flies sleep for ever",
+      "It is needed for the clock to work",
+      "It senses the Sun",
+      "It is the whole clock"
+     ],
+     "a": 1,
+     "why": "A change in the gene stopped the rhythm, so the gene is part of the clock. The loop also has other parts, so it is not the whole clock.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Time is measured by rhythms. Why is 'What is time?' still an open question?",
+     "lines": 3,
+     "a": "Every clock counts the rounds of some rhythm, but nobody has measured time in any other way. Physicists still disagree whether time is basic or comes from something deeper.",
+     "why": "A strong answer says that we can measure time but have no final account of what it is.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A tap drips once every 4 seconds. What is the period of the drip?",
+   "opts": [
+    "15 drips a minute",
+    "1 second",
+    "4 seconds",
+    "4 drips"
+   ],
+   "a": 2,
+   "why": "The period is the time for one round. One drip every 4 seconds gives a period of 4 seconds. 15 drips a minute is the number of rounds in a minute, which is a different thing.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which rhythm has the longest period?",
+   "opts": [
+    "A bamboo that flowers once in 48 years",
+    "The rise and fall of the tide",
+    "The phases of the Moon",
+    "The beat of a heart"
+   ],
+   "a": 0,
+   "why": "A tide takes about 12 and a half hours, the Moon about 29 and a half days, and a heartbeat under a second. A bamboo that flowers once in 48 years has the longest period.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Volunteers lived in a bunker with no clocks or windows, and woke a little later each day. What does this show?",
+   "opts": [
+    "Light is not needed by anyone",
+    "Sleep is only a habit",
+    "Their watches were wrong",
+    "The body keeps a clock a little longer than a day"
+   ],
+   "a": 3,
+   "why": "Without the Sun, the daily rhythm carried on but slowly slipped. A copy of the Sun's day would be exact. The small error shows the clock is made inside the body.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why must light reset the inner clock each morning?",
+   "opts": [
+    "It stops at night",
+    "It runs slightly long, so it would drift out of step",
+    "It has no way to measure time",
+    "Light makes the body warm"
+   ],
+   "a": 1,
+   "why": "A clock that gains 11 minutes a day would be an hour and a half wrong after a week. Morning light brings it back.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a cell's clock loop, what switches the gene off for a while?",
+   "opts": [
+    "The Sun going down",
+    "A message from the Moon",
+    "The cell running out of water",
+    "The protein the gene made, once there is enough"
+   ],
+   "a": 3,
+   "why": "The gene makes a protein, the protein piles up, and then it stops the gene from being read. It breaks down and the round begins again.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a feedback loop?",
+   "opts": [
+    "A float valve that shuts the tap as a tank fills",
+    "A tap left running all day",
+    "A fan that spins when switched on",
+    "A battery running slowly flat"
+   ],
+   "a": 0,
+   "why": "In a feedback loop the result switches off the thing that makes it. The rising water lifts the float and shuts the tap, as clock proteins shut off their gene.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "In the ruler-drop test, which catch shows the quicker reaction?",
+   "opts": [
+    "A catch at 20 centimetres",
+    "A catch at 25 centimetres",
+    "A catch at 12 centimetres",
+    "None of them can be compared"
+   ],
+   "a": 2,
+   "why": "The ruler falls further the longer you take to catch it. A shorter catch distance means a quicker reaction.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why take your readings at the same four times on each of three days?",
+   "opts": [
+    "Because the body changes only at those times",
+    "So that the same times can be compared across days",
+    "To tire the body into a rhythm",
+    "To use up the thermometer"
+   ],
+   "a": 1,
+   "why": "To see if a pattern repeats, you must compare like with like. A reading at different hours on different days could not be compared.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Growers near Hosur light chrysanthemum fields at night. What do the lamps do?",
+   "opts": [
+    "Make the plants measure a shorter night",
+    "Feed the plants",
+    "Warm the soil",
+    "Call the bees"
+   ],
+   "a": 0,
+   "why": "Chrysanthemums flower as nights lengthen. A lamp breaks up the dark, so the plants measure a shorter night and hold back their flowers.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A plant flowers every 12 years, on time, even grown in another country. What does this suggest?",
+   "opts": [
+    "The soil keeps the date",
+    "The Sun counts for the plant",
+    "Rain falls every 12 years everywhere",
+    "The plant keeps the count inside"
+   ],
+   "a": 3,
+   "why": "The timing does not change when the weather does. So the count is probably kept inside the plant. How a plant counts years is not known.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which journal entry will help a scientist most in ten years?",
+   "opts": [
+    "'Saw some bats. It was nice.'",
+    "'Bats are amazing animals.'",
+    "'14 June, 6.40 pm, balcony, cloudy: 3 bats flew towards the tank.'",
+    "'Bats again, as usual.'"
+   ],
+   "a": 2,
+   "why": "The useful entry has the date, time, place, weather and a number. The others say how the writer felt, but nobody can compare them.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Your journal shows sparrows come at seven every day. How could you test if the light causes it?",
+   "opts": [
+    "Write the same entry again",
+    "Change the light one day and watch again",
+    "Draw a bigger sparrow",
+    "Count more sparrows"
+   ],
+   "a": 1,
+   "why": "A journal shows what goes together. To find a cause, change one thing and see if the pattern changes.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Doctors time some medicines to the hour when the body uses them best. This is called chronotherapy. Ask a pharmacist if any medicine has a time of day on its label, and notice why.",
+  "Growers near Hosur and Bengaluru light chrysanthemum fields at night to hold back the flowering until the market needs the flowers. Look for chrysanthemum garlands in a festival week, and notice when they are most sold.",
+  "SeasonWatch, in India, asks schoolchildren and volunteers to note the leaves, flowers and fruit of a chosen tree each week. Look at a tree near you and notice its stage.",
+  "Fishers on India's coasts plan their trips by the tide and the phase of the Moon. Look at a tide table or ask a fisher what the Moon tells them.",
+  "Hospitals and factories that run all night plan shifts, bright light and sleeping rooms with the body clock in mind. Notice the nurses, guards and bus drivers who work at night, and think what would help them.",
+  "Farmers use sowing and harvest calendars built from the rains and the signs of the season, such as Pongal and Onam. Notice a festival near you and the crop that it marks.",
+  "Airlines and travellers use the rule that the clock shifts about an hour a day to plan arrival after a long flight. Notice which of your relatives who live far away have jet lag."
+ ],
+ "spotted": [
+  {
+   "text": "Listen for the first crow or koel call at dawn on three mornings, and write the time. Notice if it is the same each day.",
+   "art": "A child at a window at dawn with a notebook and a crow on a wire."
+  },
+  {
+   "text": "Look at the flowers on your street or balcony at different hours. Notice which are open in the morning, at dusk and at night.",
+   "art": "Three pictures of flowers, one in the morning, one at dusk and one at night."
+  },
+  {
+   "text": "At dusk, watch the street light come on. Notice moths and insects circling it, and bats against the sky.",
+   "art": "A street lamp at dusk with moths circling and a bat in the sky."
+  },
+  {
+   "text": "Look at a tamarind, rain tree or gulmohar at midday and again at dusk. Notice if the small leaves are open or folded.",
+   "art": "A tamarind branch with open and folded leaves."
+  },
+  {
+   "text": "At four in the morning, if you are awake, listen for who is working: a baker, a milk seller, a bus driver, a nurse. Notice who keeps the town going while you sleep.",
+   "art": "A dark street with a lit bakery and a milk seller."
+  },
+  {
+   "text": "Near a coast, a river or a pond, look at the water level at two times of the day. Notice if a tide table or a mark on a wall shows the change.",
+   "art": "A tide mark on a harbour wall with two water levels."
+  }
+ ],
+ "ask_kids": [
+  "You were hottest and quickest at certain times in your journal. Did you guess it right? What surprised you?",
+  "Without looking at a clock, what time do you think it is now? How did you guess?",
+  "Which animal on your street is awake when you are asleep? What do you think it does?",
+  "A night nurse is cold and slow at four in the morning. What could your family or your street do to help someone who works at night?",
+  "If you had to make a nature journal of one tree for a year, which tree would you choose, and what number would you count?",
+  "Is it fair to make all children start school at the same hour? Who might find it harder?",
+  "A bamboo counts 48 years and nobody knows how. What would you try to find out?",
+  "Your family has festivals that follow the crop or the season. What does the festival tell you about the weather of that month?"
+ ],
+ "jokes": [
+  {
+   "j": "Why was the rooster so good at his job?",
+   "a": "He never needed an alarm. He was the alarm."
+  },
+  {
+   "j": "What do owls do after school?",
+   "a": "Their hoot-work."
+  },
+  {
+   "j": "Why did the bat get invited to every evening party?",
+   "a": "She always showed up at dusk, and she was good at hanging around."
+  },
+  {
+   "j": "Why did the sleepy student take a ruler to bed?",
+   "a": "To see how long she slept."
+  },
+  {
+   "j": "Why is bamboo a terrible party guest?",
+   "a": "It only turns up every 48 years."
+  },
+  {
+   "j": "Why did the moth go to the lamp instead of the flower?",
+   "a": "She was drawn to the bright idea."
+  },
+  {
+   "j": "Why did the sundial lose its job?",
+   "a": "It only worked in the daytime."
+  },
+  {
+   "j": "What time do ducks wake up?",
+   "a": "At the quack of dawn."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A resting heart beats 80 times a minute. What is the period of one beat? How many beats in one hour, and in one day? If a breath has a period of 3 seconds, how many breaths in one minute?",
+   "answer": "0.75 seconds. 4,800 beats in an hour and 115,200 in a day. 20 breaths in a minute.",
+   "explain": "60 ÷ 80 = 0.75. 80 × 60 = 4,800 in an hour. 4,800 × 24 = 115,200 in a day. 60 ÷ 3 = 20.",
+   "math_unit": "math.division.division-facts.L5",
+   "how": "a1",
+   "context": "This problem uses your own pulse and breath from the rhythm strip.",
+   "why_maths": "A period and a rate are two ways to say the same rhythm. Dividing 60 seconds by the count turns one into the other."
+  },
+  {
+   "problem": "A ruler falls a distance d in metres, and the time to fall is the square root of 2d ÷ 9.8 seconds. Work out the reaction time for catches at 10, 15, 20 and 25 centimetres. How much longer is the time for 25 centimetres than for 10?",
+   "answer": "About 0.143, 0.175, 0.202 and 0.226 seconds. The 25 centimetre catch takes about 0.083 seconds longer.",
+   "explain": "For 10 cm, d = 0.10 m, so t = square root of 0.2 ÷ 9.8 = 0.143. For 15 cm, 0.175. For 20 cm, 0.202. For 25 cm, 0.226. 0.226 - 0.143 = 0.083.",
+   "math_unit": "math.algebra.graphs-of-rules.L5",
+   "how": "e1",
+   "context": "This problem turns the ruler catch in the body clock journal into a reaction time.",
+   "why_maths": "Twice the distance is not twice the time. The time grows more slowly, because the ruler speeds up as it falls."
+  },
+  {
+   "problem": "An inner clock runs 11 minutes long each day. After how many days is it out by 3 hours with no light to reset it? How many minutes out is it after 7 days?",
+   "answer": "About 16.4 days, so after 17 days. After 7 days it is out by 77 minutes.",
+   "explain": "3 hours is 180 minutes. 180 ÷ 11 = 16.4. 11 × 7 = 77.",
+   "math_unit": "math.division.division-facts.L5",
+   "context": "This problem tracks how a clock that gains a little each day drifts.",
+   "why_maths": "A small daily error multiplies into a large one. That is why the clock must be reset each morning."
+  },
+  {
+   "problem": "A high tide comes at 6.00 am on Monday, and the tides are 12 hours 25 minutes apart. Find the next three high tide times. At what time is the first high tide on Tuesday morning?",
+   "answer": "6.25 pm Monday, 6.50 am Tuesday, 7.15 pm Tuesday. The first on Tuesday is at 6.50 am.",
+   "explain": "6.00 am + 12 h 25 min = 6.25 pm. 6.25 pm + 12 h 25 min = 6.50 am the next day. Then 7.15 pm. Each day the tide is about 50 minutes later.",
+   "math_unit": "math.time.L4",
+   "context": "This problem uses the tide period to predict times, as a fisher would.",
+   "why_maths": "Adding the period again and again gives a pattern. It shows why the tide is about 50 minutes later each day."
+  },
+  {
+   "problem": "The neelakurinji flowers every 12 years, and it flowered in 2018. The mautak bamboo flowers every 48 years, and it flowered in 2006. In which years will each flower next? How many kurinji flowerings would a person see between age 9 in 2026 and age 90 in 2107?",
+   "answer": "Kurinji in 2030, mautak in 2054. A person sees 7 kurinji flowerings, in 2030, 2042, 2054, 2066, 2078, 2090 and 2102, if the pattern holds.",
+   "explain": "2018 + 12 = 2030. 2006 + 48 = 2054. Kurinji years: 2030, 2042, 2054, 2066, 2078, 2090, 2102, which is 7. All are before 2107.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "context": "This problem counts long rhythms against a human lifetime.",
+   "why_maths": "Adding the same period again and again shows how many rounds fit into a lifetime."
+  },
+  {
+   "problem": "When it is noon in Chennai, it is 6.30 in the morning in London. The body shifts about 1 hour a day. How many hours apart are the two times? About how many days does the body need to catch up?",
+   "answer": "5.5 hours apart, so about 5.5 days, which is about 6 days.",
+   "explain": "12.00 - 6.30 = 5 hours 30 minutes, which is 5.5 hours. 5.5 ÷ 1 = 5.5 days.",
+   "math_unit": "math.time.L4",
+   "how": "a3",
+   "context": "This problem uses a time difference to work out how long jet lag lasts.",
+   "why_maths": "A gap divided by a rate of closing gives the time to close it."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.day-night-seasons.L5",
+  "title": "Turning Into the Light",
+  "note": "One song for the whole topic of day, night and seasons."
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How your body clock works, simply explained",
+   "channel": "TED-Ed or a science channel for children (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the clock loop and the effect of light drawn out.",
+   "check": "A person must find a short, accurate film and check that the title and description are calm and match the lesson."
+  },
+  {
+   "title": "Neelakurinji blooms in Munnar and the Nilgiris",
+   "channel": "A news or nature channel (to find)",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the blue slopes that flower once in 12 years.",
+   "check": "A person must find a short film from a trusted channel and check the year and the place."
+  },
+  {
+   "title": "Amur falcons at Doyang, Nagaland",
+   "channel": "A nature channel or Doordarshan (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a yearly migration and how a village protects it.",
+   "check": "A person must find a short film and check that it speaks kindly of the village and of the birds."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-thermo",
+   "item": "A digital fever thermometer",
+   "kind": "tool",
+   "why": "Optional. To read body temperature in the body clock journal.",
+   "url": "https://www.amazon.in/s?k=digital+thermometer",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Approximately ₹150 to ₹300. Without it, keep the ruler drop and sleepiness score and add the one-minute guess."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For the ruler drop and for drawing charts.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Approximately ₹10 to ₹30. Instead, mark a strip of stiff card in centimetres."
+  },
+  {
+   "id": "b-notebook",
+   "item": "A plain notebook for the journals",
+   "kind": "material",
+   "why": "For the body clock journal, the 24-hour ring notes and the tree journal.",
+   "url": "https://www.amazon.in/s?k=plain+notebook",
+   "used_in": [
+    "e1",
+    "a2",
+    "p1"
+   ],
+   "plan": "Approximately ₹30 to ₹80. Instead, fold and staple sheets of paper."
+  },
+  {
+   "id": "b-pencils",
+   "item": "Coloured pencils, a small box",
+   "kind": "tool",
+   "why": "For the 24-hour ring and the journal drawings.",
+   "url": "https://www.amazon.in/s?k=colour+pencils",
+   "used_in": [
+    "a2",
+    "p1"
+   ],
+   "plan": "Approximately ₹40 to ₹100. Instead, use a pencil and a pen."
+  },
+  {
+   "id": "b-bottle",
+   "item": "A clear plastic bottle of about 500 millilitres",
+   "kind": "material",
+   "why": "For the one-minute water timer.",
+   "url": "any shop with water bottles",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Free from a used water bottle. Instead, use a clean plastic cup."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets on A4 paper",
+   "kind": "printing",
+   "why": "For the 24 being cards, the time cards and the worksheets.",
+   "url": "any stationery or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Approximately ₹2 to ₹5 a page. Instead, copy the cards by hand on small pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the period of a rhythm?",
+   "a": "The time taken for one full round of the rhythm."
+  },
+  {
+   "q": "How often does a high tide come?",
+   "a": "About every 12 hours and 25 minutes."
+  },
+  {
+   "q": "What is a nocturnal being?",
+   "a": "A being who is active by night."
+  },
+  {
+   "q": "What resets the body clock each morning?",
+   "a": "Daylight, mostly the light of morning."
+  },
+  {
+   "q": "Which gene did Konopka and Benzer find in fruit flies?",
+   "a": "The period gene."
+  },
+  {
+   "q": "What do the four things at the top of a journal entry help with?",
+   "a": "Date, time, place and weather let entries be compared."
+  },
+  {
+   "q": "Why do we need to change one thing to find a cause?",
+   "a": "A journal shows what goes together, and only a test shows what causes what."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CLOCK",
+   "NIGHT",
+   "TIDES",
+   "LIGHT",
+   "BLOOM"
+  ],
+  "quiz": [
+   [
+    "A rhythm repeats in the same order again and again.",
+    true,
+    "The gap between rounds is called its period."
+   ],
+   [
+    "The human inner clock runs exactly 24 hours.",
+    false,
+    "It runs a little over 24 hours, so light resets it each morning."
+   ],
+   [
+    "Only people have inner clocks.",
+    false,
+    "Plants, bees, fungi and even cyanobacteria keep time."
+   ],
+   [
+    "A cell's clock loop uses a gene and a protein.",
+    true,
+    "The protein builds up and switches off its own gene."
+   ],
+   [
+    "Short-day plants flower when nights grow long enough.",
+    true,
+    "Plants measure the length of the dark."
+   ],
+   [
+    "A pattern in a journal shows its cause.",
+    false,
+    "It shows what goes together. A test is needed to find a cause."
+   ],
+   [
+    "Every clock is a rhythm that can be counted.",
+    true,
+    "A pendulum, a crystal and an atom each give a steady rhythm."
+   ],
+   [
+    "The Moon is certain to change human sleep.",
+    false,
+    "Studies disagree, so it is still an open question."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

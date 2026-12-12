@@ -199,7 +199,7 @@
     },
     {
      "who": "Plant scientists who have questioned this idea, such as Ulrich Zimmermann in the 1990s",
-     "explanation": "They measured smaller pulls inside trees than the theory needs, and suggested that other pushes also help. Later measurements supported the first view, but how trees repair a broken water column is still studied."
+     "explanation": "They measured weaker pulls inside trees than the theory needs. They suggested that other pushes also help. Later measurements supported the first view, but how trees repair a broken water column is still studied."
     }
    ],
    "art": "A strip of tissue with its end in a tumbler of coloured water and the colour partway up, beside a tall tree with a thin blue line from root to leaf.",
@@ -213,7 +213,7 @@
    "examples": [
     "Methane, with no charged sides, boils at about 162 degrees below zero Celsius.",
     "Sweat cools you because each bit of water that leaves your skin as vapour carries away the heat needed to break its hydrogen bonds.",
-    "The sea heats up and cools down slowly for the same reason. This keeps coastal cities such as Kochi and Chennai from very hot days and very cold nights."
+    "The sea heats up and cools down slowly for the same reason. This makes day and night temperatures near the sea, in places such as Kochi and Chennai, change less than they do far inland."
    ],
    "perspectives": [],
    "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
@@ -228,7 +228,7 @@
    "examples": [
     "A sealed plastic bottle filled to the brim with water bulges or splits in the freezer.",
     "Snowflakes have six sides because of the six-sided rings.",
-    "A high Himalayan lake such as Pangong Tso freezes from the top. The ice floats and covers the water, and fish go on living in the liquid water underneath."
+    "A high Himalayan lake in winter freezes from the top. The ice floats and covers the water, and the water underneath stays liquid."
    ],
    "perspectives": [],
    "one_view": "The structure of ordinary ice has been measured with X-rays, and its lower density follows from that structure.",
@@ -302,7 +302,7 @@
    "definition": "DNA is the long molecule in cells that carries the instructions for building a living being. DNA has two strands, joined along their length by hydrogen bonds between pairs of units called bases.",
    "description": "DNA carry the instructions that a cell uses to build and run a body. They are made of two long strands wound round each other. Along each strand, the atoms are joined by strong bonds, so the order of the bases is safe. Between the two strands there are only hydrogen bonds. Base A always pairs with base T, through two hydrogen bonds. Base G always pairs with base C, through three. The shapes fit only in these pairs. This is the right strength for the job. Millions of hydrogen bonds in a row hold the strands firmly. Yet a cell can part them a few at a time, like a zip, to read or copy the instructions.",
    "examples": [
-    "The DNA in one human cell have about 3 billion base pairs.",
+    "One full set of human DNA has about 3 billion base pairs, and a body cell holds two sets.",
     "Heating DNA in water to about 90 degrees Celsius parts the two strands without breaking either strand. Laboratories use this to copy DNA.",
     "A zip: each tooth holds weakly, the whole row holds well, and the slider opens it tooth by tooth."
    ],
@@ -451,7 +451,7 @@
   },
   {
    "text": "Cotton takes up water readily and polyester does not, because of the atoms on their chains.",
-   "evidence": "The long molecules of cotton carry many oxygen–hydrogen groups, which form hydrogen bonds with water. Polyester chains carry very few. A cotton cloth can hold many times more water than a polyester cloth of the same weight, . Anyone can check this with two cloths and a kitchen scale."
+   "evidence": "The long molecules of cotton carry many oxygen–hydrogen groups, which form hydrogen bonds with water. Polyester chains carry very few. A cotton cloth can hold many times more water than a polyester cloth of the same weight. Anyone can check this with two cloths and a kitchen scale."
   }
  ],
  "challenging": [
@@ -565,7 +565,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time people who studied liquids thought of a water surface as a thin skin, a layer of its own. It was believable, because a needle can rest on water and a drop keeps a round shape. In about 1880 Agnes Pockels, a young woman in Brunswick, Germany, began to wonder about the greasy film on her washing-up water. She was not allowed to study at a university. So she built a tool in her kitchen. It was a tin trough with a sliding strip, and a small disc on a balance to measure how hard the surface pulled. Over about ten years she measured how soap, oil and dirt change the pull. In 1891 she wrote to the English physicist Lord Rayleigh. He sent her letter to the journal Nature, which printed it. Her trough became the model for a standard laboratory instrument. Her results showed that the surface is the liquid's own molecules, and that other molecules can crowd in among them. In 1920 Wendell Latimer and Worth Rodebush explained why water's molecules attract each other so well, with the idea later called the hydrogen bond.",
+  "story": "For a long time people who studied liquids thought of a water surface as a thin skin, a layer of its own. It was believable, because a needle can rest on water and a drop keeps a round shape. In about 1880 Agnes Pockels, a young woman in Brunswick, Germany, began to wonder about the greasy film on her washing-up water. She was not allowed to study at a university. So she built a tool in her kitchen. It was a tin trough with a sliding strip, and a small disc on a balance to measure how hard the surface pulled. Over about ten years she measured how soap, oil and dirt change the pull. In 1891 she wrote to the English physicist Lord Rayleigh. He sent her letter to the journal Nature, which printed it. Her trough became the model for a standard laboratory instrument. Her results showed how a thin film of soap, oil or dirt changes the pull of the surface. In 1920 Wendell Latimer and Worth Rodebush explained why water's molecules attract each other so well, with the idea later called the hydrogen bond.",
   "who": "Agnes Pockels, Lord Rayleigh, Wendell Latimer, Worth Rodebush, Maurice Huggins",
   "when": "About 1880 to 1920",
   "wrong_idea": "That the surface of water is a separate skin lying on the water. It fitted what people saw, because the surface can carry a needle. Measurements showed that the surface is made of the same molecules as the rest, pulled tight because they have neighbours on one side only."
@@ -574,15 +574,15 @@
   "context": "You have built molecules and counted drops on a coin. Now we ask what weak, brief holds tell us about ourselves and the world.",
   "deep_truth": {
    "truth": "Your dome of water stood on the coin for as long as you watched. Each hydrogen bond in it lasted a millionth of a millionth of a second. So no hold inside the dome was there from start to finish. The dome stayed because new holds formed as fast as old ones let go. A thing can last while nothing inside it lasts.",
-   "habit": "We think a lasting thing must be made of lasting parts held by lasting ties, and that a weak or brief tie does not count for much. That habit makes us look for the hard, fixed part of everything, including ourselves.",
-   "evidence": "The dome on the coin held 20 or more drops above the rim. One touch of soap, which loosens the holds between water molecules at the surface, made it spill at once."
+   "habit": "We think a lasting thing must be made of lasting parts. We also think a weak or brief tie does not count for much. That habit makes us look for the hard, fixed part of everything, including ourselves.",
+   "evidence": "The dome on the coin should heap many drops of water above the rim. One touch of soap, which loosens the holds between water molecules at the surface, made it spill at once."
   },
   "three": {
    "who_am_i": "The DNA in your cells are held as pairs of strands by hydrogen bonds, and your proteins are folded by weak pulls. These holds break and form again all through your life. You stay yourself the way the dome of water stays a dome, by holds that keep being made.",
    "what_is_life": "Life needs holds of two strengths. Strong bonds keep a chain in order. Weak ones let a chain open, fold, fit and let go. A living being is built at the place where things hold well enough to stay and loosely enough to change.",
    "what_is_this_world": "From methane to DNA, molecules attract each other in every strength, with no sharp line between a bond and a pull. Nothing in the world is found fully alone. A water molecule by itself is not wet, does not flow and makes no drop. Those belong to many molecules together."
   },
-  "thread": "One water molecule has a bent shape and slightly charged sides. Wetness, drops, ice and a floor for a pond skater appear only when a great many molecules hold each other. So much of what we call water is found between the molecules and not inside any one of them. The same is true of a protein's work and a strand of DNA. Consciousness is the ground from which every particle and every hold arises, and what we meet as separate things are that one ground in relation with itself. Many scientists would stop before this last step, and their view is given below.",
+  "thread": "One water molecule has a bent shape and slightly charged sides. Wetness, drops, ice and a floor for a pond skater appear only when a great many molecules hold each other. So much of what we call water is found between the molecules and not inside any one of them. The same is true of a protein's work and a strand of DNA. Consciousness is the ground from which every particle and every hold arises. What we meet as separate things are that one ground in relation with itself. Many scientists would stop before this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Tao Te Ching, chapter 78",
@@ -602,7 +602,7 @@
   ],
   "science": [
    {
-    "text": "Liquid water has surface tension and boils at 100 degrees Celsius. These properties belong to many molecules together, and cannot be found in one molecule.",
+    "text": "Liquid water has surface tension and, at sea level, boils at 100 degrees Celsius. These properties belong to many molecules together, and cannot be found in one molecule.",
     "status": "settled"
    },
    {
@@ -1123,7 +1123,7 @@
      "say": "Does oil make a dome? What does it do instead?",
      "kid": "Wash and dry the coin. Try oil 3 times. Count the drops.",
      "adult": false,
-     "parent": "Oil spreads out thin and flat, so it spills after few drops. Oil drops are smaller than water drops, so compare the shape of the heap as well as the count."
+     "parent": "Oil should usually spread out thin and flat and spill after fewer drops. Oil drops are smaller than water drops, so compare the shape of the heap as well as the count. If your coin behaves differently, write down what you saw."
     },
     {
      "id": "s7",
@@ -1226,7 +1226,7 @@
     {
      "id": "a1s2",
      "mins": 4,
-     "do": "Copy the model for ammonia. Take one small marshmallow off the methane model but leave its toothpick. Draw the model.",
+     "do": "Build a second methane model. Take one small marshmallow off it but leave its toothpick. This is ammonia. Draw it.",
      "say": "The bare toothpick is a lone pair. It still takes up room. What shape do the three marshmallows make?",
      "kid": "Build ammonia. Take off one small marshmallow. Leave the bare toothpick.",
      "adult": false,
@@ -1482,7 +1482,7 @@
     {
      "id": "a3s4",
      "mins": 3,
-     "do": "Pour the mixture down the sink with plenty of water. Wash the bottle with dish soap. Ask why a steel plate comes clean with soap and does not with plain water.",
+     "do": "Pour the mixture down the sink with plenty of water. Wipe out any oil left in the bottle with a tissue and put the tissue in the bin. Wash the bottle with dish soap. Ask why a steel plate comes clean with soap and does not with plain water.",
      "say": "Why does plain water leave oil on a plate, but soapy water takes it off?",
      "kid": "Pour it away. Think about why soap cleans a plate.",
      "adult": false,
@@ -1643,7 +1643,7 @@
       },
       {
        "f": "Card 7. Hydrogen sulphide, H₂S. The middle atom, sulphur, has 2 bonds and 2 lone pairs. Sulphur pulls a little harder than hydrogen.",
-       "b": "Bent. Slightly polar. Same shape as water, but its pulls are much smaller."
+       "b": "Bent. Polar, but only slightly. Same shape as water, but its pulls are much smaller."
       },
       {
        "f": "Card 8. Carbon tetrachloride, CCl₄. The middle atom, carbon, has 4 bonds and no lone pair. Chlorine pulls harder than carbon in each bond.",
@@ -1697,7 +1697,7 @@
    "rules": [
     "The game has 12 rounds, one for each card. All the players play every round.",
     "Each player has their own set of 5 shape tokens and 2 choice tokens, and 2 double marks to use in the whole game.",
-    "In each round, one player reads the front of the top card aloud, and keeps the back hidden. Everyone chooses one shape token and one choice token and hides them under a hand.",
+    "In each round, one player lays the top card front side up on the table and reads the front aloud. Nobody looks at the back yet. Everyone chooses one shape token and one choice token and hides them under a hand.",
     "A player who thinks they are sure may play a double mark on this round. It doubles all the points that player earns in that round, right or wrong, so a wrong round scores 0 either way.",
     "All players turn their tokens over together. The reader reads the back. A right shape scores 1 point. A right polar choice scores 1 point. Write the points on the score sheet.",
     "The reader's job passes to the next player each round, and the reader also plays. With 2, 3 or 4 players, everyone reads the same number of times. The 12 rounds divide into 6, 4 or 3 readings each.",
@@ -1892,9 +1892,9 @@
     },
     {
      "t": "truefalse",
-     "p": "A chemical formula tells you where the atoms of a molecule sit.",
+     "p": "Two molecules with the same atoms joined in the same order always smell the same.",
      "a": false,
-     "why": "False. A formula counts atoms. Carbon dioxide and water both have three atoms, and one is straight while the other is bent.",
+     "why": "False. The two forms of carvone have the same atoms joined in the same order, but they are mirror images. One smells of spearmint and the other of caraway, so shape matters, not only a count of atoms.",
      "outcome": 0
     },
     {
@@ -2181,10 +2181,10 @@
     },
     {
      "t": "write",
-     "p": "Explain why carbon dioxide has polar bonds but is not a polar molecule.",
+     "p": "Boron trifluoride has three polar bonds in a flat triangle. Is the molecule polar? Explain.",
      "lines": 3,
-     "a": "Each bond is polar because oxygen pulls harder than carbon. But the molecule is a straight line, so the two pulls point in opposite directions and cancel.",
-     "why": "A strong answer says that polar molecules need pulls that do not cancel, and that shape decides.",
+     "a": "No. Each bond is polar, but the three pulls are equal and point 120 degrees apart, so they cancel and no side is charged.",
+     "why": "A strong answer says that shape can cancel pulls, as three equal teams pulling in a tug of war would.",
      "outcome": 2
     },
     {
@@ -2366,10 +2366,10 @@
     },
     {
      "t": "write",
-     "p": "Explain why DNA needs both strong bonds and weak bonds.",
+     "p": "A piece of DNA rich in G–C pairs needs a higher temperature to part than one rich in A–T pairs. Explain.",
      "lines": 3,
-     "a": "Strong bonds along each strand keep the order of the bases safe. Weak hydrogen bonds between the strands hold them together but let the cell open them a few at a time to read or copy.",
-     "why": "A strong answer gives each kind of bond its own job.",
+     "a": "A G–C pair has three hydrogen bonds and an A–T pair has two. More bonds hold the strands more firmly, so more heat is needed to part them.",
+     "why": "A strong answer counts the hydrogen bonds in each pair and links more bonds to more heat.",
      "outcome": 6
     },
     {
@@ -2738,8 +2738,8 @@
    "a": "Because everyone holds on to everyone else, and nobody lets go for long."
   },
   {
-   "j": "What is a gecko's favourite exercise?",
-   "a": "Wall sits, and ceiling push-ups."
+   "j": "What do a gecko's toes and a big crowd have in common?",
+   "a": "Each hair holds on only a tiny bit, but millions of them hold on together."
   },
   {
    "j": "How do you build a marshmallow molecule?",
@@ -2830,7 +2830,7 @@
    "id": "b-marshmallow",
    "item": "Marshmallows, both large and mini",
    "kind": "material",
-   "why": "For building molecules. A pack costs about ₹100 to ₹200.",
+   "why": "For building molecules. A pack costs about ₹100 to ₹200. Many marshmallows contain gelatine, so choose a vegetarian pack or use the other things listed.",
    "url": "https://www.amazon.in/s?k=marshmallows+mini+and+large",
    "used_in": [
     "a1"
@@ -2940,8 +2940,8 @@
    "a": "It floats, because it is less dense than liquid water."
   },
   {
-   "q": "What does soap do to a dome of water on a coin?",
-   "a": "It loosens the holds between the surface molecules, so the dome spills."
+   "q": "What is a lone pair of electrons?",
+   "a": "A pair that belongs to one atom and is not shared, but still pushes the other pairs away."
   }
  ],
  "warm": {

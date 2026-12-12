@@ -115,7 +115,7 @@
    "concept": "Chimpanzees were the first non-human animals shown to know themselves in a mirror",
    "status": "defined",
    "definition": "A control, in an experiment, is a comparison that shows the result was not caused by something else, such as the feel of the paint.",
-   "description": "In 1970 the American psychologist Gordon Gallup Junior gave four young chimpanzees a mirror for ten days. At first they threatened and called at the reflection. After two or three days they began to use the mirror to pick their teeth and look at parts of their bodies they had never seen. Then Gallup put each chimpanzee to sleep with medicine. He painted a red mark, with no smell and no feel, above one eyebrow and on the opposite ear. With no mirror, the chimpanzees hardly touched the marks. With the mirror back, they touched the marks many times and sniffed their fingers. Chimpanzees who had never seen a mirror did not do this. Gallup tried the same with monkeys called macaques. The macaques went on treating the reflection as another monkey.",
+   "description": "The Class 4 lesson named who has passed. Here is how the first test was done. In 1970 the American psychologist Gordon Gallup Junior gave four young chimpanzees a mirror for ten days. At first they threatened and called at the reflection. After two or three days they began to use the mirror to pick their teeth and look at parts of their bodies they had never seen. Then Gallup put each chimpanzee to sleep with medicine. He painted a red mark, with no smell and no feel, above one eyebrow and on the opposite ear. With no mirror, the chimpanzees hardly touched the marks. With the mirror back, they touched the marks many times and sniffed their fingers. Chimpanzees who had never seen a mirror did not do this. Gallup tried the same with monkeys called macaques. The macaques went on treating the reflection as another monkey.",
    "examples": [
     "Orangutans and bonobos have also passed. With gorillas the results are mixed. One reason offered is that among gorillas a direct stare is a threat, so many avoid looking a reflection in the face.",
     "The no-mirror period was Gallup's control. It showed the chimpanzees could not feel the paint.",
@@ -723,7 +723,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Nothing in the lesson diagnoses a child or asks a child to reveal private feelings. The Me Words Test keeps the child's yes and no answers private. The card on harsh self-descriptions is gentle, names a trusted grown-up, and gives 112 only for emergencies. The person with amnesia is a real, named adult, described with respect. Blindness in the story is shown as an ordinary way of living. Body ownership, the rubber hand and the body map are left to the Class 4 lesson and only pointed to.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Me Words Test with 24 words and the second list. Each list has 6 words with the letter E and 6 without in each half (checked by program), and the 'me' count should usually be higher. The yes and no answers are never opened. (2) The mirror and copy game, the sound-test challenge and the same-day project need a home trial. (3) The sound-test challenge asks only willing people, and nobody is told that their voice sounds odd. (4) The card game has 24 cards with 8 for each layer and was checked by hand. (5) Hard feelings go to a trusted grown-up, and 112 is for emergencies only. No quiz or worksheet answer rests on a fact in the verify list.",
   "main_investigation": "The Me Words Test. A grown-up prepares 24 gentle describing words on slips of paper, such as curious, quiet, sporty, careful, funny, patient, tidy, sleepy, chatty, brave. No word is an insult or names a body or a condition. Half the slips are marked with a small star on the back, chosen so that both halves have a similar mix. The grown-up shows the slips one at a time, in mixed order, for about 5 seconds each. For a starred slip the child answers silently in their head, 'Does this word describe me?', and puts the slip on a yes pile or a no pile face down. For an unstarred slip the child answers 'Does this word have the letter E in it?' in the same way. The child is not told that a memory test is coming. Then comes 5 minutes of something else, such as counting backwards in threes or sorting spoons. Then the child writes every word they can recall in 3 minutes. Count how many recalled words were 'me' words and how many were 'letter E' words. The child guesses beforehand which count will be higher and says why. The 'me' count should usually be higher. Fairness: each kind has 12 words, the order is mixed, and every word is shown for the same time. Repeat with a second person and a fresh list, swapping which half is starred, because one try can be a fluke. Backup: if the two counts come out equal, that is a result to discuss. Try again another day with 30 words and a 10-minute gap. For a child who reads slowly, the grown-up reads each word aloud.",
   "verify": [
    "Amsterdam 1972: 88 children aged 3 to 24 months and the age bands for each behaviour.",
@@ -1196,7 +1196,8 @@
     },
     {
      "item": "a stopwatch or a clock with a second hand",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clock"
     },
     {
      "item": "2 sheets of paper, one for each person's recall",
@@ -1548,7 +1549,8 @@
    "materials": [
     {
      "item": "a notebook and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a grown-up or friend who was there on the day",
@@ -1556,7 +1558,8 @@
     },
     {
      "item": "coloured pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pens"
     }
    ],
    "schedule": [
@@ -1659,7 +1662,7 @@
   {
    "id": "ch1",
    "title": "A fair self-test for a being who lives by sound",
-   "mins": 35,
+   "mins": 27,
    "context": "This is a design problem. The mirror test favours animals who live by sight. You design and try a test of 'is that me?' built on sound, using only people who agree to take part, and see what a fair test needs.",
    "problem": "Design a test in which a person has to pick their own recorded voice from several, and find out what makes the test fair. There is more than one good answer, and no test measures the whole of the self.",
    "constraints": [
