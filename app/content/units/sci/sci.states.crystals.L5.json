@@ -2618,7 +2618,9 @@
   "Glass-makers in Firozabad heat bangles until they soften over a range of heat. They shape them while the glass is soft, since a glass has no one temperature at which it melts.",
   "Look at an old steel blade or a new steel knife in a museum or a shop. Its strength comes from the way its tiny crystals, called grains, are packed."
  ],
- "ask_kids": "Look at a pinch of salt on a plate. What shape are the grains? What do you think the shape might say about what is inside?",
+ "ask_kids": [
+  "Look at a pinch of salt on a plate. What shape are the grains? What do you think the shape might say about what is inside?"
+ ],
  "jokes": [
   {
    "j": "Why was the salt grain so good at maths?",

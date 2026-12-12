@@ -2747,7 +2747,9 @@
   "Food scientists use pH, the scale of sourness, to decide if a food is safe to keep in a jar at home.",
   "Chefs and perfume makers train their noses to tell many smells apart, because most of flavour is smell."
  ],
- "ask_kids": "Pinch your nose the next time you eat a piece of fruit. What happens to the flavour when you let go?",
+ "ask_kids": [
+  "Pinch your nose the next time you eat a piece of fruit. What happens to the flavour when you let go?"
+ ],
  "jokes": [
   {
    "j": "Why was the fish put in salt?",

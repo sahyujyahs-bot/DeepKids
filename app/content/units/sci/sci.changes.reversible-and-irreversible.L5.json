@@ -2662,7 +2662,9 @@
   "Potters in Tamil Nadu grind broken fired pieces into grit and add it to new clay. The fired clay will not go back to mud, but it can be used again.",
   "Packaging makers choose plastics that soften again when heated, so that bottles can be melted and moulded again. They avoid plastics that set for good, because those cannot be remelted."
  ],
- "ask_kids": "Think of one thing at home that you cannot undo, and one that you can. What is different about them?",
+ "ask_kids": [
+  "Think of one thing at home that you cannot undo, and one that you can. What is different about them?"
+ ],
  "jokes": [
   {
    "j": "Why can't you unscramble an egg?",

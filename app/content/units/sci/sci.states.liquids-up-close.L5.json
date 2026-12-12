@@ -2546,7 +2546,9 @@
   "Chemists test liquids with a tool that counts drops, in the same way as the Drop Count in this lesson.",
   "Dish-washing liquid lowers the surface tension of water, so that water spreads over a greasy plate and gets into small gaps."
  ],
- "ask_kids": "Look at one drop of water on a spoon. What shape is it? What do you think is holding it that way?",
+ "ask_kids": [
+  "Look at one drop of water on a spoon. What shape is it? What do you think is holding it that way?"
+ ],
  "jokes": [
   {
    "j": "Which shape needs no ruler or compass to make?",
