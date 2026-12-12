@@ -20325,9 +20325,9 @@ function accountCard() {
       : window.DK_PLATFORM?.user?.()?.email || "";
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card"><div class="sech"><span><span class="eyebrow">Not signed in</span><br><b class="h5">Saved on this device only</b></span><button class="btn sm" data-act="logout">Sign in with Google</button></div>
-   <p class="xs muted">If this device is lost or cleared, the plan goes with it. Signing in keeps it safe and brings your plan along. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p></section>`;
-  return `<section class="card"><div class="sech"><span><span class="eyebrow">Logged in</span><br><b class="h5">${esc(ph)}</b></span><button class="btn soft sm" data-act="logout">Log out</button></div>
+    return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
+   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
+  return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
      d
