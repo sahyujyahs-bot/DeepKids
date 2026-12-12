@@ -55,7 +55,7 @@
    ],
    "perspectives": [],
    "one_view": "That food holds energy and that cells release it in small steps is measured and agreed.",
-   "art": "A burning groundnut on a pin with a big flame, beside a cell with many tiny sparks spread through it.",
+   "art": "A burning groundnut on a pin with a big flame, beside a cell with many tiny sparks spread through the cell.",
    "context": "This card states the problem a cell faces: food energy comes in amounts too large and in the wrong form."
   },
   {
@@ -78,7 +78,7 @@
    "definition": "When ATP reacts with water, the last phosphate group comes off. This leaves ADP, adenosine diphosphate, and a free phosphate. The change releases energy that a cell can use.",
    "description": "A cell spends ATP by letting water split off the last phosphate. What is left is ADP, with two phosphates, and one loose phosphate. Books often say that energy is 'stored in the bond' and comes out when the bond breaks. That is a false simplification. Breaking any bond costs energy. The energy comes because the pieces are better off apart. The crowded negative charges get away from one another, and water molecules settle snugly around each piece. Think of three same-pole magnets pressed together on a table. Let go, and one jumps away. The jump is the released energy. An enzyme passes that energy straight to the job in hand.",
    "examples": [
-    "In a muscle, each tiny pulling protein spends one ATP for each short tug along its track.",
+    "In a muscle, each tiny pulling protein spends one ATP for each short tug along a track.",
     "A pump in a nerve cell spends one ATP to push three sodium ions out of the cell."
    ],
    "perspectives": [
@@ -223,7 +223,7 @@
    ],
    "perspectives": [],
    "one_view": "The turning has been seen directly and is agreed. Details of how the ring grips each proton are still studied.",
-   "art": "A mushroom-shaped enzyme in a membrane with a curved arrow round its ring, dots marked H+ passing through, and ATP leaving its head.",
+   "art": "A mushroom-shaped enzyme in a membrane with a curved arrow round the ring, dots marked H+ passing through, and ATP leaving the head.",
    "context": "This card completes the path: the flow of protons turns an enzyme, and the turning makes ATP."
   },
   {
@@ -277,7 +277,7 @@
    ],
    "perspectives": [],
    "one_view": "That plants respire has been measured since the early 1800s, and the shared machinery is agreed.",
-   "art": "A plant cell with a green chloroplast and an orange mitochondrion, each with a small spinning enzyme in its membrane.",
+   "art": "A plant cell with a green chloroplast and an orange mitochondrion, each with a small spinning enzyme in an inner membrane.",
    "context": "This card corrects the idea that only animals respire, and shows the same ATP machine at work in a leaf."
   },
   {
@@ -292,7 +292,7 @@
    "perspectives": [
     {
      "who": "Most biologists before the 1970s",
-     "explanation": "Mitochondria were parts that the cell built for itself, step by step. The idea of one being living inside another for ever seemed far-fetched."
+     "explanation": "Mitochondria were parts that the cell built, step by step. The idea of one being living inside another for ever seemed far-fetched."
     },
     {
      "who": "Lynn Margulis, from 1967, building on Konstantin Mereschkowski and Ivan Wallin",
@@ -306,7 +306,7 @@
    "concept": "Where the ATP goes: the brain and tiny pumps are the biggest spenders, and people use ATP to test for cleanliness",
    "status": "defined",
    "definition": "A large share of a resting body's ATP is spent by pumps that move charged atoms, called ions, across cell membranes. The brain uses about one fifth of the body's energy at rest.",
-   "description": "Lying still, you spend most of your ATP on work you never notice. Every cell has pumps in its membrane that push sodium ions out and bring potassium ions in. The Danish scientist Jens Christian Skou found this pump in 1957. It uses roughly a quarter of a resting body's ATP. Nerve cells depend on it for every signal. That is why the brain, about 2 parts in 100 of body weight, uses about 20 parts in 100 of the energy at rest. Engineers use ATP too. A firefly's light comes from an enzyme who spends ATP. Mix that enzyme with a swab from a kitchen or hospital surface, and any glow shows ATP, which means cells are present.",
+   "description": "Lying still, you spend most of your ATP on work you never notice. Every cell has pumps in the cell membrane that push sodium ions out and bring potassium ions in. The Danish scientist Jens Christian Skou found this pump in 1957. It uses roughly a quarter of a resting body's ATP. Nerve cells depend on this pump for every signal. That is why the brain, about 2 parts in 100 of body weight, uses about 20 parts in 100 of the energy at rest. Engineers use ATP too. A firefly's light comes from an enzyme who spends ATP. Mix that enzyme with a swab from a kitchen or hospital surface, and any glow shows ATP, which means cells are present.",
    "examples": [
     "Food factories and hospitals swab surfaces and read the glow in a small meter within a minute.",
     "The heart spends several kilograms of ATP each day and stores almost none."
@@ -320,7 +320,7 @@
    "concept": "ATP is also a letter of RNA and a signal between cells, and nobody knows why life settled on ATP",
    "status": "idea",
    "definition": "ATP is one of the four building blocks from which cells make RNA. ATP released outside cells also acts as a signal. Why ATP became life's common energy carrier is not known.",
-   "description": "ATP has other jobs. The A in RNA's four letters is put in place using ATP itself, with two of the phosphates removed. Cells also release ATP as a message. In 1972 Geoffrey Burnstock proposed that nerves use ATP to signal. He was doubted for about twenty years, until the receiving proteins were found. A damaged cell spills ATP, and neighbours sense it. So why did life settle on this one molecule? Three close relatives of ATP exist and are used for a few jobs. Some chemists think ATP was simply common on the young Earth. Others think it was first a letter of RNA and was put to a second use. Nobody knows.",
+   "description": "ATP has other jobs. The A in RNA's four letters is put in place using ATP, with two of the phosphates removed. Cells also release ATP as a message. In 1972 Geoffrey Burnstock proposed that nerves use ATP to signal. He was doubted for about twenty years, until the receiving proteins were found. A damaged cell spills ATP, and neighbours sense the spilt ATP. So why did life settle on this one molecule? Three close relatives of ATP exist and are used for a few jobs. Some chemists think ATP was simply common on the young Earth. Others think ATP was first a letter of RNA and was put to a second use. Nobody knows.",
    "examples": [
     "When you scrape your knee, ATP leaking from broken cells is one of the first signals that calls repair cells.",
     "Each of the four letters of RNA is added from a three-phosphate building block of the same design as ATP."
@@ -332,7 +332,7 @@
     },
     {
      "who": "Researchers who favour an early world of RNA",
-     "explanation": "ATP was first of all a building block for RNA. Being plentiful in every early cell, it was the natural choice when a carrier of energy was needed."
+     "explanation": "ATP was first of all a building block for RNA. Being plentiful in every early cell, ATP was the natural choice when a carrier of energy was needed."
     }
    ],
    "art": "ATP in the centre with three arrows: one to a muscle marked 'energy', one to an RNA strand marked 'letter A', and one to a neighbouring cell marked 'signal'.",
@@ -492,7 +492,7 @@
    "'Because without them I must find a person who has tea and wants exactly bananas,' said Thimmakka. 'With them, anyone's work can reach anyone.'",
    "Zeenath aunty's niece Shabnam was home from nursing college and had been washing glasses behind them. She dried her hands. 'Your body runs a santhe like this one,' she said. 'Every cell has a kind of coin. It is a small molecule called ATP. A muscle spends one, and it is not thrown away. It goes back to be recharged from your food, and is spent again.'",
    "'How many times?' asked Kumudha.",
-   "'Hundreds of times a day, each one. If you put all the ATP in you on a scale right now, it would weigh less than a small guava. But in a day you spend about your own weight of it.'",
+   "'Hundreds of times a day, each one. If you put all the ATP in you on a scale right now, that ATP would weigh less than a small guava. But in a day you spend about your own weight of it.'",
    "Kumudha tried to picture her own weight in guavas. 'Then where is the heavy dabba? Where does my body keep its riches?'",
    "'It keeps almost none as coins,' said Shabnam. 'Stop breathing, and a muscle's coins are gone in seconds. The riches are the rice you ate, and the air.'",
    "Pushpa looked at her own heavy dabba differently now. 'So a dabba full of coins that never move…'",
@@ -581,7 +581,7 @@
    "why_open": "Physics can calculate it and knows why its total stays the same. No theory says what it is made of or whether that question even has an answer."
   },
   {
-   "q": "Why did life settle on ATP as the common carrier, and not one of its close relatives?",
+   "q": "Why did life settle on ATP as the common carrier, and not on a close relative of ATP?",
    "why_open": "Several similar molecules would work, and cells use them for a few jobs. Whether ATP was chosen for a chemical reason or by an accident of early life cannot yet be tested."
   },
   {
@@ -590,7 +590,7 @@
   },
   {
    "q": "What makes a hard-working muscle tire?",
-   "why_open": "ATP itself hardly falls. Phosphate, calcium, acidity and signals from the brain have each been shown to matter in some conditions. How they combine in a whole person is not agreed."
+   "why_open": "The amount of ATP hardly falls. Phosphate, calcium, acidity and signals from the brain have each been shown to matter in some conditions. How they combine in a whole person is not agreed."
   },
   {
    "q": "How much do mitochondria contribute to ageing?",

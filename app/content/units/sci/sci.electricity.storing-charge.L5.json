@@ -1,0 +1,679 @@
+{
+ "id": "sci.electricity.storing-charge.L5",
+ "title": "Storing charge: the Leyden jar, the capacitor, and how a camera flash saves up energy and lets it go in a blink",
+ "level": 5,
+ "summary": {
+  "text": "A camera flash is far brighter than a torch, yet it runs on the same small cells. A torch bulb joined to those cells could never shine like that. So where does the flash get its burst? In this lesson you charge a small part called a capacitor from two pencil cells and watch it light an LED after the cells are taken away. You find out what a capacitor really holds, how the Leyden jar of 1745 did the same job, and why your own body is full of tiny capacitors.",
+  "art": "A table with two pencil cells set aside, and a small can-shaped capacitor joined by wires to a glowing red LED, with a child's hands just lifting away."
+ },
+ "intro": {
+  "hook": "Fill a bucket from a thin, slow tap. It takes a minute. Now tip the whole bucket out at once. Which gave the bigger splash: the tap or the bucket?",
+  "text": "The tap gave all the water, and the bucket gave the splash. The bucket added no water. It only saved up what came slowly and let it go together. Some electrical parts do this with energy. A cell is like the slow tap. It can give a steady trickle for hours. A capacitor is a little like the bucket. Today you will fill one and empty it, and then ask a harder question: what exactly went into it? The answer is not what the bucket picture suggests.",
+  "art": "A thin stream from a tap filling a steel bucket, and beside it the same bucket being tipped out in one big splash."
+ },
+ "outcomes": [
+  "I can describe a capacitor as two conductors with an insulator between them, and say how a Leyden jar fits that description.",
+  "I can explain that a charged capacitor holds separated charge, with extra electrons on one plate and the same number missing from the other.",
+  "I can say what makes a capacitor hold more: larger plates, a thinner gap and a better insulator.",
+  "I can compare a capacitor with a cell: which holds more energy, and which can give it out faster.",
+  "I can explain how a camera flash takes in energy slowly and gives it out in about a thousandth of a second, and why nobody should ever open one.",
+  "I can charge a capacitor safely from pencil cells, run a fair test on it, and say what the result shows."
+ ],
+ "explanations": [
+  {
+   "concept": "Charge can be held in place for a while if it has no path to leave by",
+   "status": "defined",
+   "definition": "Electric charge is a property of the tiny particles in atoms. Electrons carry negative charge and protons carry positive charge. An insulator is a material that charge cannot easily move through.",
+   "description": "Earlier lessons on static electricity showed that rubbing moves electrons from one material to another. A rubbed balloon has extra electrons. They stay on the balloon because rubber is an insulator and the air around is a fairly good one. That is already a kind of storing. But it is a poor kind. The amount is tiny. The charge sits wherever it was rubbed on. It leaks away into damp air within minutes. If you want to save up charge, carry it about and get it back when you choose, you need something better than a balloon. People first found that something in 1745, by accident.",
+   "examples": [
+    "In a dry Delhi winter a plastic chair can give you a small snap after you slide off it. In humid Chennai or Kochi the same chair rarely does, because damp air lets the charge leak away.",
+    "A nylon or polyester shirt pulled off in the dark may crackle with tiny sparks.",
+    "A rubbed plastic ruler picks up paper scraps for a minute or two and then stops."
+   ],
+   "perspectives": [],
+   "one_view": "That static charge stays on insulators and leaks in damp air is measured and agreed.",
+   "art": "A child sliding off a plastic chair with a tiny spark at her fingertip near a metal door handle, and a small cloud of water droplets drawn in the air on a second, spark-free version.",
+   "context": "This card recalls that static charge is already 'stored' on a rubbed thing, and shows why that is not good enough."
+  },
+  {
+   "concept": "The Leyden jar of 1745 was the first device that could hold a large charge",
+   "status": "defined",
+   "definition": "A Leyden jar is a glass jar with a conductor inside and a conductor outside. A conductor is a material, such as a metal or salty water, that charge moves through easily.",
+   "description": "In October 1745 Ewald von Kleist, a church official in Pomerania, held a small glass bottle of liquid with a nail through the cork. He touched the nail to a machine that made static by rubbing. Then he touched the nail with his other hand and got a blow that shook his arm. A few months later Pieter van Musschenbroek, a professor at Leiden in the Netherlands, did much the same with a jar of water. A visitor to his laboratory, the lawyer Andreas Cunaeus, held the jar and took the shock. Musschenbroek wrote that he would not go through it again for the whole kingdom of France. The jar had held far more charge than any rubbed rod. Nobody knew why.",
+   "examples": [
+    "The jar is named after the town of Leiden, which was then spelt Leyden in English.",
+    "Within a year people replaced the water with metal foil stuck to the inside and the outside of the glass. The jar worked as well or better.",
+    "The French experimenter Jean-Antoine Nollet sent the discharge of a jar through about 180 soldiers holding hands, and they all jumped together."
+   ],
+   "perspectives": [
+    {
+     "who": "Experimenters of 1746, such as Musschenbroek",
+     "explanation": "Electricity was thought to be a kind of fluid, and the jar seemed to be a bottle that the fluid could be poured into and kept in. The word 'charge', as in loading a container, comes from this picture."
+    },
+    {
+     "who": "Benjamin Franklin, writing from Philadelphia in 1747 to 1749",
+     "explanation": "Nothing extra ends up in the jar. Whatever is added to the inside is driven off the outside. The jar as a whole holds no more 'electrical fire' than before. It holds an imbalance."
+    }
+   ],
+   "art": "A glass jar lined inside and outside with metal foil, a brass rod with a ball through the lid touching the inner foil, and a hand reaching towards the ball.",
+   "context": "This card tells how the first charge-storing device was found by accident, and gives the two early pictures of what it was doing."
+  },
+  {
+   "concept": "How the jar works: opposite charges on two conductors hold each other in place through the glass",
+   "status": "defined",
+   "definition": "Unlike charges attract each other. Like charges repel each other. These pushes and pulls act through an insulator even though charge cannot cross it.",
+   "description": "Here is what happens in the jar. The static machine pushes extra electrons onto the inner foil. Electrons repel each other, so on a lone piece of metal they would soon push back against any more arriving. But the outer foil is only the thickness of the glass away. The extra electrons inside repel electrons in the outer foil, and those are driven off through the hand or the table into the ground. The outer foil is left short of electrons, which makes it positive. Now the negative inside and the positive outside attract each other through the glass. Each holds the other in place. That attraction lets far more charge crowd on than a single piece of metal could take. The glass stops the two from meeting.",
+   "examples": [
+    "A jar that sits on a dry glass plate, so that its outer foil has no path to the ground, can hardly be charged at all.",
+    "Join the inner and outer foils with a wire, and the electrons rush round to fill the shortage. That rush is the spark and the shock.",
+    "Two magnets on either side of a sheet of paper hold each other in place through it. The picture is similar, though magnets are a different thing from charges."
+   ],
+   "perspectives": [],
+   "one_view": "This account of the jar has been the agreed one since the 1700s and matches every measurement.",
+   "art": "A cut-away of the jar wall: a row of minus signs on the inner foil, a matching row of plus signs on the outer foil, the glass between, and small arrows across the glass showing the two rows pulling on each other.",
+   "context": "This card explains the mechanism of the jar: two conductors, an insulator, and opposite charges that hold each other."
+  },
+  {
+   "concept": "What is stored is a separation, and the device as a whole holds no extra charge",
+   "status": "defined",
+   "definition": "A capacitor is charged when one of its two conductors has extra electrons and the other is short of exactly the same number.",
+   "description": "This is the surprise of the lesson. We say a jar or capacitor 'stores charge'. Count the charge on both conductors together, and the total is the same as before charging: zero extra. For every electron pushed onto one side, one has left the other. What has changed is where they are. They have been pulled apart, and they attract each other across the gap. It is like drawing a bowstring. Nothing has been added to the bow. It has been pulled out of balance, and it pulls back. Your One Wire check shows this. Touch only one leg of a capacitor to a cell, and it does not charge. Electrons cannot be pushed onto one plate unless others can leave the opposite plate.",
+   "examples": [
+    "In the Borrowed Glow Test with a 4,700 microfarad capacitor and two cells, about 90,000 million million electrons move from one plate round to the other. Not one is created.",
+    "A see-saw with one end pushed down holds no extra weight. It has been moved off level.",
+    "Franklin named the two states 'plus' and 'minus' for this reason, and the names have stayed."
+   ],
+   "perspectives": [],
+   "one_view": "That the two plates carry equal and opposite charge follows from the conservation of charge and is confirmed by measurement.",
+   "art": "Two metal plates side by side before and after: before, each with an even sprinkle of dots, after, one crowded and one sparse, with a tally below each picture showing the same total.",
+   "context": "This card corrects the bucket picture: a capacitor holds charge that has been moved from one plate to the other, and the total is unchanged."
+  },
+  {
+   "concept": "A capacitor is a Leyden jar made flat, thin and rolled up",
+   "status": "defined",
+   "definition": "A capacitor is any two conductors separated by an insulator, made in order to hold separated charge. The two conductors are called plates.",
+   "description": "The jar's shape does not matter. What matters is two conductors close together and an insulator between. Engineers flattened the idea into two metal sheets with a very thin layer of insulator, and then rolled the sandwich into a small can or pressed it into a chip. That is a capacitor. In a circuit drawing its symbol is two short lines side by side with a gap. The gap is a true picture. No charge ever passes through a capacitor. Charge flows onto one plate and off the other, through the wires outside. The older name for the part was 'condenser', given by the Italian scientist Alessandro Volta in 1782. Car mechanics and fan repairers in India often still say condenser.",
+   "examples": [
+    "The small can-shaped part you use in the investigation holds two long strips of aluminium foil, rolled up, with a layer of insulator between them only about a thousandth of a millimetre thick.",
+    "A phone's circuit board carries hundreds of capacitors, many smaller than a grain of rice.",
+    "A ceiling fan has a capacitor that helps the motor start turning. It runs on mains electricity, so it is a job for an electrician only."
+   ],
+   "perspectives": [],
+   "one_view": "This is a description of a manufactured part and its symbol.",
+   "art": "Three drawings in a row: a foil-lined jar, two flat plates with a thin sheet between, and a small can cut open to show a rolled-up sandwich of foil strips, with the two-line symbol beneath.",
+   "context": "This card connects the 1745 jar to the modern part the child will hold, and explains the gap in the circuit symbol."
+  },
+  {
+   "concept": "Capacitance: how much charge is separated for each volt, and what makes it bigger",
+   "status": "defined",
+   "definition": "Capacitance is the amount of charge a capacitor separates for each volt across it. It is measured in farads. A volt measures how hard a cell pushes charge.",
+   "description": "Some capacitors hold more than others at the same push. Three things decide it. First, the area of the plates. Larger plates have more room for charge. Second, the gap. With the plates closer together, the opposite charges attract each other more strongly and hold more in place. Third, the material in the gap, which the next card explains. The unit is the farad, named after the English scientist Michael Faraday. One farad is very large. A capacitor of one farad charged to one volt has about 6 billion billion electrons moved from one plate to the other. Most capacitors are measured in microfarads, which are millionths of a farad. Two capacitors joined side by side act as one with the plate areas added, so the capacitance adds too.",
+   "examples": [
+    "The capacitor in the investigation is marked 4700 µF. The sign µF means microfarads.",
+    "A Leyden jar the size of a jam jar has a capacitance of about one thousandth of a microfarad. Its glass is thick, so the gap is wide.",
+    "In 1746 Daniel Gralath in Gdansk joined several jars side by side to get a bigger shock. Franklin later called such a set a 'battery', borrowing the word for a row of cannons."
+   ],
+   "perspectives": [],
+   "one_view": "Capacitance and the farad are definitions, and the effects of area and gap are measured and agreed.",
+   "art": "Three pairs of plates: a small pair, a pair with twice the area holding twice the plus and minus signs, and a pair pushed closer together also holding more signs.",
+   "context": "This card names the measure of a capacitor and gives the three things that set it, which the fair test uses."
+  },
+  {
+   "concept": "The insulator in the gap helps: its molecules turn and stretch",
+   "status": "defined",
+   "definition": "A dielectric is the insulating material between the plates of a capacitor. A molecule is a group of atoms joined together.",
+   "description": "The insulator does more than keep the plates apart. Its molecules contain positive and negative charge that cannot leave but can shift a little. Between charged plates, the negative part of each molecule is drawn slightly towards the positive plate, and the positive part towards the negative plate. Each molecule is stretched or turned. A whole layer of these tilted molecules partly cancels the push that the crowded charges exert on newcomers. So the cell can move still more charge onto the plates. Michael Faraday measured this in 1837. He found that a capacitor filled with sulphur or glass held more than the same one filled with air. Some modern ceramics raise the capacitance thousands of times.",
+   "examples": [
+    "Benjamin Franklin charged a jar, lifted out the inner and outer metal parts, and put them back. The jar still gave a shock. He concluded that the charge lives in the glass.",
+    "Later tests showed that in Franklin's jar some charge had sprayed off the metal onto the glass surface as the parts were lifted. In a modern capacitor the charge is on the plates.",
+    "Water is a strong dielectric because each water molecule is already positive at one end and negative at the other."
+   ],
+   "perspectives": [
+    {
+     "who": "Benjamin Franklin, about 1749",
+     "explanation": "The whole force of the bottle lies in the glass itself, and the metal only gathers it and delivers it."
+    },
+    {
+     "who": "Physicists since the 1800s",
+     "explanation": "The separated charge sits on the metal plates. The glass responds by its molecules shifting, and that response stores part of the energy. Franklin saw something real and gave it the wrong home."
+    }
+   ],
+   "art": "A zoomed-in gap between a plus plate and a minus plate filled with small egg-shaped molecules, each with a minus end leaning to the plus plate and a plus end leaning to the minus plate.",
+   "context": "This card explains what the insulator does at the scale of molecules, and tells how Franklin's take-apart test both helped and misled."
+  },
+  {
+   "concept": "A capacitor charges quickly at first and then more and more slowly, until it matches the cells",
+   "status": "defined",
+   "definition": "A capacitor is fully charged when the voltage across its plates has risen to equal the voltage of the cells charging it.",
+   "description": "Join an empty capacitor to two cells and charge starts to move at once. As electrons crowd onto one plate, they repel the next ones arriving. The capacitor builds up a push of its own, against the cells. The flow slows. When the capacitor's push equals the cells' push, the flow stops. The capacitor is full for that voltage, and waiting longer adds nothing. If there is something in the path that holds the flow back, called a resistor, you can watch the slowing. With a 4,700 microfarad capacitor and a 1,000 ohm resistor, about two-thirds of the charge moves in the first 5 seconds. About two-thirds of what remains moves in the next 5, and so on. Emptying follows the same pattern, which is why the LED fades and does not switch off sharply.",
+   "examples": [
+    "With no resistor in the path, the capacitor in the investigation is full in far less than a second. Holding it on the cells for 20 seconds adds nothing.",
+    "A bicycle tyre is easy to pump at first and hard at the end, because the air already inside pushes back.",
+    "A queue for a lift moves fast when the lift is empty and slows as the lift fills."
+   ],
+   "perspectives": [],
+   "one_view": "The charging curve is measured and agreed, and it follows from the capacitor's own voltage opposing the cells.",
+   "art": "A graph of a line rising steeply from the corner and bending over to run flat under a dotted level marked '3 volts', with a small LED drawing beside a mirror-image falling curve.",
+   "context": "This card explains why charging time stops mattering once the capacitor is full, and why the LED's glow fades gradually."
+  },
+  {
+   "concept": "The energy held goes up with the square of the voltage",
+   "status": "defined",
+   "definition": "Energy is measured in joules. One joule is about the energy needed to lift a small apple one metre. The energy in a capacitor is half its capacitance multiplied by the voltage, and by the voltage again.",
+   "description": "Pulling charges apart takes work, and that work can be had back. How much? The first electrons are easy to move. Each later one has to be pushed against a stronger and stronger opposing voltage. Adding it all up gives a simple rule. Double the voltage, and you have moved twice the charge, each bit against twice the average push. So the energy is four times as much. Three times the voltage gives nine times the energy. This is why high-voltage capacitors are dangerous while your 3-volt one is harmless. Your capacitor at 3 volts holds about 0.02 joules. Physicists can calculate energy and it always balances. What energy is, underneath the numbers, has no final answer in science.",
+   "examples": [
+    "A 4,700 microfarad capacitor at 3 volts: half of 0.0047 times 3 times 3 is about 0.021 joules.",
+    "A camera-flash capacitor of 120 microfarads at 300 volts: half of 0.00012 times 300 times 300 is 5.4 joules. That is over 250 times as much, from a smaller capacitance.",
+    "Richard Feynman told his students that physics has no knowledge of what energy is, only a number that stays the same."
+   ],
+   "perspectives": [],
+   "one_view": "The rule for the energy in a capacitor is measured and agreed. The open question of what energy is belongs to all of physics and is noted in the open questions.",
+   "art": "Three bars of increasing height labelled 1 volt, 2 volts and 3 volts, drawn as stacks of 1, 4 and 9 small blocks.",
+   "context": "This card gives the rule for how much energy a capacitor holds, with two worked numbers, and says honestly that 'energy' itself is not finally defined."
+  },
+  {
+   "concept": "A cell holds far more energy, and a capacitor can give its energy out far faster",
+   "status": "defined",
+   "definition": "Power is how fast energy is delivered. It is measured in watts. One watt is one joule each second.",
+   "description": "So is a capacitor a kind of cell? No. A cell holds its energy in chemicals. Giving it out means running a chemical reaction, and reactions take time. A capacitor holds its energy in separated charge that is already sitting on metal, straining to get back. Nothing has to react. So a capacitor can be emptied in a thousandth of a second, and filled as fast. The price is size. One pencil cell holds about 10,000 joules. A capacitor of the same size holds a few joules at most. A cell is a marathon runner and a capacitor is a sprinter. Engineers often use both together: a cell for the long supply, and a capacitor for sudden bursts.",
+   "examples": [
+    "A pencil cell could run a small torch bulb for several hours. It cannot deliver its energy in a single second however it is connected.",
+    "A special part called a supercapacitor can reach 3,000 farads. At 2.7 volts it holds about 11,000 joules, about the same as a pencil cell, and can take it in or give it out in seconds.",
+    "Some electric buses in Shanghai, China, run on supercapacitors and recharge for about half a minute at each bus stop."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured properties of cells and capacitors.",
+   "art": "A split picture: on one side a pencil cell and a long-distance runner on a road, on the other a small capacitor and a sprinter bursting from the blocks.",
+   "context": "This card compares a capacitor with a cell on two separate measures, total energy and speed of delivery, which sets up the camera flash."
+  },
+  {
+   "concept": "A camera flash fills slowly from the cells and empties in about a thousandth of a second",
+   "status": "defined",
+   "definition": "A flash tube is a glass tube of xenon gas that gives out a burst of white light when a large current is sent through the gas.",
+   "description": "Now the puzzle from the start can be solved. Inside a camera's flash unit, a small circuit takes the cells' 3 volts and steps it up to about 300 volts. With that it charges a capacitor. This takes a few seconds. You can sometimes hear a faint rising whine while it happens. When the shutter is pressed, the capacitor empties through a tube of xenon gas in about one thousandth of a second. About 5 joules in one thousandth of a second is 5,000 watts. That is more power than two room heaters, for an instant. The cells never had to supply it. They supplied 5 joules slowly, and the capacitor let it go quickly. The American engineer Harold Edgerton built the first such flash in 1931.",
+   "examples": [
+    "A wedding photographer waits a second or two between pictures for the flash to recharge. A 'ready' light shows when the capacitor is full.",
+    "The flash is so short that it freezes a dancer in mid-leap or a drop of milk in mid-splash.",
+    "The light on a phone is different. It is an LED run straight from the battery, with no high-voltage capacitor, which is one reason it is dimmer than a camera flash."
+   ],
+   "perspectives": [],
+   "one_view": "This is how electronic flash units are built, and the numbers are typical measured values.",
+   "art": "A cut-away of a camera flash unit: two pencil cells, a small circuit block with an arrow marked '3 volts to 300 volts', a can-shaped capacitor filling slowly, and a glass tube giving out a burst of white light.",
+   "context": "This card answers the summary's question: the flash's brightness comes from releasing a small saved-up energy in a very short time."
+  },
+  {
+   "concept": "Capacitors inside mains and high-voltage devices can hurt long after the device is switched off",
+   "status": "defined",
+   "definition": "Breakdown is what happens when the voltage across an insulator becomes too high and charge forces a path through it.",
+   "description": "Because energy rises with the square of the voltage, a small capacitor at a few hundred volts holds enough to injure. It also keeps its charge with the cells removed and the device unplugged, sometimes for days. So the rule is simple and has no exceptions for children. Never open a camera, a flash unit, a charger, a television, a microwave oven, a fan or anything else that plugs into the wall. Capacitors that you handle are the low-voltage kind, used only with pencil cells. Each capacitor also has a voltage printed on it, such as 16 V. That is the most its thin insulator can stand. Above it the insulator breaks down, charge bursts through, and the capacitor is ruined.",
+   "examples": [
+    "People who repair cameras and televisions first empty each capacitor through a special tool, and they are trained to do it.",
+    "A 16-volt capacitor used with two pencil cells, which give 3 volts, is working far inside its limit.",
+    "A can-shaped capacitor has a stripe marking its negative leg. Joined the wrong way round to a higher voltage, it can swell and burst, which is another reason to stay with pencil cells."
+   ],
+   "perspectives": [],
+   "one_view": "These are safety facts on which engineers and doctors agree.",
+   "art": "A closed camera and a closed phone charger each with a clear 'do not open' cross, beside an open tray holding two pencil cells, a small capacitor and an LED with a tick.",
+   "context": "This card states the safety rule that follows directly from the energy rule, and explains the voltage printed on a capacitor."
+  },
+  {
+   "concept": "A thundercloud and the ground make a capacitor many kilometres wide",
+   "status": "defined",
+   "definition": "Lightning is the breakdown of air between separated charges in a cloud, or between a cloud and the ground.",
+   "description": "The lessons on static electricity describe how charge is pulled apart inside a storm cloud. Look at the result with new eyes. The bottom of the cloud is one plate. The ground is the other. The air between is the insulator. It is a capacitor. Its plates are very far apart, so its capacitance is small for its size. But the voltage is enormous, around a hundred million volts, and energy goes with the square of the voltage. When the air can no longer stand the strain, it breaks down along a narrow path. That is lightning. One stroke lets go of roughly a billion joules. Nature's capacitor fills over many minutes and empties in a fraction of a second, as a camera flash does.",
+   "examples": [
+    "Dry air breaks down when the voltage reaches about 3 million volts for each metre of gap.",
+    "The spark from a finger to a door handle in dry weather is the same breakdown across a gap of a millimetre or two.",
+    "A lightning conductor on a temple tower or a mobile tower gives the charge an easy path to the ground."
+   ],
+   "perspectives": [],
+   "one_view": "That a cloud and the ground form a capacitor with air as the insulator is the agreed description. How charge first separates inside a cloud is still studied.",
+   "art": "A dark cloud with minus signs along its base, the ground below with plus signs, the air between labelled 'insulator', and a single jagged stroke joining them.",
+   "context": "This card applies the capacitor idea to a storm, pointing back to the static lessons for how the charge separates."
+  },
+  {
+   "concept": "Every living cell is a capacitor: the cell's skin keeps charges apart",
+   "status": "defined",
+   "definition": "A cell membrane is the thin, oily skin round every living cell. An ion is an atom that carries an electric charge.",
+   "description": "The oldest capacitors are alive. Every living cell is wrapped in a membrane made of fats. Fat is an insulator. The salty liquids inside and outside the cell are conductors. That makes two conductors with an insulator between. The cell's own pumps, which are large molecules in the membrane, move ions across. They leave the inside slightly negative compared with the outside. The difference is small, about 70 thousandths of a volt in a nerve cell. But the membrane is only about 5 millionths of a millimetre thick. So the strain across it is about 14 million volts for each metre, which is more than the strain that makes lightning. When a nerve cell sends a signal, gates open, ions rush through, and that patch of the capacitor empties and is refilled.",
+   "examples": [
+    "A bacterium, a leaf cell, a yeast cell and each of your muscle cells all keep this separation for as long as they live.",
+    "Your brain uses about a fifth of your body's energy at rest. Much of that goes to the pumps that keep recharging the membranes of its cells.",
+    "When a cell dies, the pumps stop, the ions leak back, and the separation is gone."
+   ],
+   "perspectives": [
+    {
+     "who": "Physiologists, who study how bodies work, since Alan Hodgkin and Andrew Huxley in 1952",
+     "explanation": "They treat a patch of nerve membrane as a capacitor joined to gates and pumps, and their equations predict the shape of a nerve signal very closely."
+    },
+    {
+     "who": "Biologists who warn against the wiring picture",
+     "explanation": "A membrane is alive and busy. The molecules in the membrane move about, repair the membrane and sense the surroundings. A capacitor is a useful model of one thing the membrane does, and the membrane does much else."
+    }
+   ],
+   "art": "A zoomed-in strip of cell membrane drawn as a double row of small tadpole shapes, with plus signs crowded on the outside, minus signs on the inside, and one round pump carrying an ion across.",
+   "context": "This card shows that the separation of charge across a thin insulator is how every living cell works, with the numbers that make the comparison to lightning."
+  },
+  {
+   "concept": "A bee carries charge to a flower, and can sense the flower's own",
+   "status": "defined",
+   "definition": "An electric field is the region round a charged thing in which other charges are pushed or pulled.",
+   "description": "Stored charge also matters between living beings. A flying bee rubs against the air and against dust, and she loses electrons. She becomes positively charged. A flower stands in the ground and tends to carry a small negative charge. When the bee lands, pollen can jump from the flower onto her hairy body before she touches it, drawn by the attraction of unlike charges. In 2013 Dominic Clarke, Daniel Robert and their team in Bristol, England, showed that bumblebees can also sense a flower's electric field. They trained bees to choose between artificial flowers that differed only in their charge. After a bee's visit, the flower's field stays changed for a minute or two. That may tell the next bee that the nectar has just been taken.",
+   "examples": [
+    "The same team later showed that the fine hairs on a bumblebee bend in an electric field, and the bee senses the bending.",
+    "Spiders who travel by floating on silk threads can be lifted by the electric field of the air, according to a study from the same laboratory in 2018.",
+    "A honeybee returning to the hive carries a charge that other bees may sense during her dance."
+   ],
+   "perspectives": [
+    {
+     "who": "Dominic Clarke, Heather Whitney, Gregory Sutton and Daniel Robert, in the journal Science, 2013",
+     "explanation": "Electric fields are one more channel, alongside colour, scent and shape, through which flowers and their pollinators exchange information."
+    },
+    {
+     "who": "Ecologists who ask for field evidence",
+     "explanation": "The laboratory result is clear. How much bees rely on electric sensing outdoors, where wind and humidity change the fields, is not yet measured."
+    }
+   ],
+   "art": "A bumblebee with small plus signs on her hairs hovering just above a flower with minus signs, and grains of pollen jumping the gap towards her.",
+   "context": "This card shows held charge at work between a bee and a flower, with a published experiment and its limit."
+  },
+  {
+   "concept": "Capacitors in your pocket: a touchscreen feels your finger, and a memory chip holds a bit",
+   "status": "defined",
+   "definition": "A bit is the smallest piece of information a computer holds: one of two states, written as 0 or 1.",
+   "description": "A phone is full of capacitors doing quieter jobs than a flash. Under the glass of the screen lies a grid of see-through conducting lines. Each crossing of two lines is a tiny capacitor. Your finger is a conductor, since your body is salty water. When it comes close, it changes the capacitance at the nearest crossings. The phone measures every crossing many times a second and works out where you are touching. Inside, the working memory holds each bit as a capacitor far too small to see. Charged means 1. Empty means 0. Each of these holds only some tens of thousands of electrons, and they leak. So the phone reads and refills every one of them several times each second.",
+   "examples": [
+    "A screen does not respond through a thick woollen glove or to a plastic pen, because neither is a conductor.",
+    "A drop of water on the screen is a conductor and can confuse it.",
+    "A phone with 8 gigabytes of working memory has about 64 billion of these tiny capacitors."
+   ],
+   "perspectives": [],
+   "one_view": "This is how capacitive touchscreens and this kind of memory chip are built.",
+   "art": "A phone screen shown as a fine grid, with a fingertip above it and a few grid crossings under the finger glowing, and a magnified corner of a chip showing rows of tiny cups, some full and some empty.",
+   "context": "This card finds capacitors in the child's daily life, in the touchscreen and in computer memory."
+  },
+  {
+   "concept": "Saving up and releasing quickly: restarting a heart, catching a bus's braking energy",
+   "status": "defined",
+   "definition": "A defibrillator is a medical machine that sends one short, strong pulse of current through a heart that has lost its rhythm.",
+   "description": "Wherever a lot of energy is needed for a very short time, engineers reach for a capacitor. A defibrillator charges a capacitor over a few seconds to about 150 to 360 joules. Trained helpers then release it across a person's chest in a few thousandths of a second. The pulse stops the heart's muddled signals so that its own rhythm can start again. Many airports, metro stations and large offices in India keep one on the wall. The same idea works in reverse on the road. When an electric bus or a metro train brakes, its motors act as generators for a few seconds. A battery cannot take in energy that fast. A bank of supercapacitors can, and it gives the energy back when the vehicle starts moving again.",
+   "examples": [
+    "A defibrillator's energy is tens of thousands of times that of the capacitor in the Borrowed Glow Test. It is used only by trained people or under the machine's own spoken instructions.",
+    "Camera flashes, lasers used in eye operations and machines that weld metal with a spark all work from a charged capacitor.",
+    "Some bicycle lamps keep glowing for a minute after the rider stops, using a small supercapacitor."
+   ],
+   "perspectives": [],
+   "one_view": "These uses are in daily practice.",
+   "art": "A wall box with a heart-and-lightning sign in a metro station, and beside it a city bus at a stop with a short arrow curving from the wheels into a box on the roof and back.",
+   "context": "This card shows two uses of fast release and fast intake of energy, one that saves lives and one that saves fuel."
+  },
+  {
+   "concept": "Where is the energy of a charged capacitor? In the charges, or in the space between the plates?",
+   "status": "debated",
+   "definition": "The field view says the energy of a charged capacitor is located in the electric field in the gap between the plates.",
+   "description": "A charged capacitor holds energy. Where exactly? One answer says it is in the charges themselves, as the work done in pulling them apart. In the 1800s this was the usual view in Germany, for example in the work of Wilhelm Weber. Michael Faraday and then James Clerk Maxwell gave another answer. The energy, they said, is in the electric field, spread through the gap between the plates, even if the gap is empty space. For a capacitor sitting on a table the two views give exactly the same number. They part company when things change fast. A radio wave is electric and magnetic field travelling through empty space with no charges nearby, and it carries energy. So most physicists today say the field is real and holds the energy.",
+   "examples": [
+    "Sunlight crosses 150 million kilometres of nearly empty space and still heats your skin. The energy was in the fields the whole way.",
+    "A capacitor's energy can be worked out from the charges alone or from the field in the gap alone. Both sums give the same answer.",
+    "In quantum physics the fields are the basic things and particles are ripples in them. That picture has passed every test, and physicists still argue about what it means."
+   ],
+   "perspectives": [
+    {
+     "who": "Wilhelm Weber and other 'action at a distance' physicists of the 1800s",
+     "explanation": "Charges act on each other directly across space. The field is a handy way to do the sums and need not be a real thing."
+    },
+    {
+     "who": "Michael Faraday and James Clerk Maxwell",
+     "explanation": "The space between charges is in a state of strain, and that strained space holds the energy. Maxwell predicted from this that waves of field could travel, and they were found in 1887."
+    },
+    {
+     "who": "Richard Feynman, in his lectures of the 1960s",
+     "explanation": "He noted that the rule telling us where field energy sits is not the only one that fits the facts. We use the simplest rule, and no experiment so far has had to choose between them."
+    }
+   ],
+   "art": "Two charged plates drawn twice: once with the plus and minus signs brightly coloured and the gap plain, once with the signs plain and the gap between them filled with glowing lines.",
+   "context": "This card asks where a capacitor's energy is located and gives the historical disagreement and today's usual answer."
+  },
+  {
+   "concept": "What is charge? We know exactly what it does, and nobody knows what it is",
+   "status": "idea",
+   "definition": "Electric charge is known only by its effects: charged things push and pull on each other, and the total amount of charge never changes.",
+   "description": "This whole lesson has moved charge about without saying what charge is. Science has no final answer. We know that charge comes in two kinds. We know it comes in fixed lumps, and that every electron carries exactly the same amount. We know the total never changes. We can measure it to many decimal places. But why matter has this property at all, and why it comes in lumps of that size, is unknown. The word itself is very old. The Greek for amber is elektron, because rubbed amber picks up chaff, as Thales of Miletus is said to have noted about 600 BCE. Sanskrit has a similar name for amber, trinagrahi, 'the grass-catcher'. People named the effect long before anyone could explain it.",
+   "examples": [
+    "A proton is about 1,836 times as heavy as an electron, yet their charges are equal and opposite as exactly as anyone can measure. Nobody knows why.",
+    "The idea that charge comes in lumps was confirmed by Robert Millikan and Harvey Fletcher in about 1909, by balancing tiny charged oil drops between two plates. Fletcher, the student, was left off the paper.",
+    "Ask what you would test: if charge were not exactly conserved, where would you look for the missing or extra bit?"
+   ],
+   "perspectives": [
+    {
+     "who": "Working physicists",
+     "explanation": "Charge is defined by what it does. It is the property that decides how strongly a particle joins in the electromagnetic force. That definition is enough to build every electrical device."
+    },
+    {
+     "who": "Theoretical physicists such as Paul Dirac, in 1931",
+     "explanation": "Dirac showed that if even one particle with a single magnetic pole exists anywhere, charge would have to come in lumps. No such particle has been found, so the reason for the lumps is still open."
+    }
+   ],
+   "art": "A piece of golden amber with bits of dry grass clinging to it, and above it a row of question marks shrinking down to a single tiny electron.",
+   "context": "This card says plainly that charge, the thing the lesson is about, has no final definition, and gives the old Greek and Sanskrit names that record its first effect."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Earth itself is one plate of a giant capacitor, and thunderstorms keep it charged.",
+   "evidence": "The ground carries a negative charge and a layer of the upper air, about 50 to 80 kilometres up, carries a positive one, with about 300,000 volts between them. Measurements from ships, balloons and mountain stations since the 1920s show that this voltage rises and falls each day in step with the world's thunderstorm activity."
+  },
+  {
+   "text": "A capacitor slowly loses its charge even when nothing is connected to it.",
+   "evidence": "No insulator is perfect. A small leakage current passes through the insulator of every capacitor. Makers print the leakage on the data sheet, and a charged capacitor left on a shelf reads a lower voltage on a meter each day."
+  },
+  {
+   "text": "The first 'electric battery' was a row of Leyden jars, and a chemical cell took over the word later.",
+   "evidence": "Franklin used 'battery' in letters of 1749 for a set of charged glass plates or jars. Alessandro Volta's pile of metal discs, the first chemical source of steady current, was announced in 1800."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The charge of a Leyden jar is held in the glass and not on the metal.",
+   "who": "Benjamin Franklin, about 1749",
+   "for": "He charged a jar, removed the metal parts, handled them, put them back, and the jar still gave a shock.",
+   "against": "Later careful tests showed that at high voltage charge sprays from the metal edges onto the glass surface while the jar is taken apart. With low voltage or with air as the insulator, the charge leaves with the plates.",
+   "status": "rejected",
+   "context": "A famous experiment whose result was real and whose explanation was wrong. It stayed in textbooks for about two hundred years."
+  },
+  {
+   "claim": "The energy of a charged capacitor is located in the electric field between the plates.",
+   "who": "Michael Faraday and James Clerk Maxwell, and most physicists today",
+   "for": "Fields carry energy through empty space, as light and radio waves show. The field picture predicted those waves before they were found.",
+   "against": "For a capacitor at rest, sums done on the charges alone give the same energy. Feynman pointed out that where exactly field energy sits cannot be pinned down by any experiment done so far.",
+   "status": "accepted",
+   "context": "The standard view, given here with the honest note that its rival is hard to rule out for a still capacitor."
+  },
+  {
+   "claim": "A clay jar from Parthian-era Iraq, holding a copper tube and an iron rod, was an ancient electric cell.",
+   "who": "Wilhelm König, a museum worker in Baghdad, in 1938",
+   "for": "Copies filled with vinegar or grape juice give about half a volt to one volt.",
+   "against": "No wires or electroplated objects have been found with such jars. Most archaeologists think they held scrolls. A weak cell is also not a device for storing charge.",
+   "status": "minority",
+   "context": "Often repeated on the internet as fact. Most archaeologists do not accept it, and it is included to show how to weigh a striking claim."
+  },
+  {
+   "claim": "Supercapacitors will replace batteries in vehicles.",
+   "who": "Some engineers and companies since the 2000s",
+   "for": "Supercapacitors charge in seconds, last for hundreds of thousands of charges and work well in heat and cold.",
+   "against": "Weight for weight they hold perhaps a twentieth of the energy of a modern battery, so a vehicle could not go far. Most engineers expect them to work beside batteries and not in place of them.",
+   "status": "debated",
+   "context": "A live engineering argument in which the answer depends on what the vehicle has to do."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A charged capacitor has no more charge in it than an uncharged one. So what does 'storing charge' mean?",
+   "kind": "deep",
+   "hint": "Count the electrons on each plate before and after, and ask what has actually changed."
+  },
+  {
+   "q": "If the energy of a capacitor is in the gap between the plates, can empty space hold energy? What would that say about 'empty'?",
+   "kind": "deep",
+   "hint": "Think about sunlight on its way from the Sun, crossing space with almost nothing in it."
+  },
+  {
+   "q": "The same 5 joules can warm your hand a little over a minute or make a blinding flash in a thousandth of a second. Is how fast something happens as important as how much?",
+   "kind": "deep",
+   "hint": "Compare a slow push on a nail with a hammer blow that uses the same energy."
+  },
+  {
+   "q": "Every living cell keeps charges apart across a skin, and when the separation is lost the cell is dead. Is being alive a kind of staying out of balance?",
+   "kind": "deep",
+   "hint": "List other things a living body keeps different from its surroundings, such as temperature and saltiness."
+  },
+  {
+   "q": "We can measure charge to many decimal places and build a phone with it, yet nobody can say what charge is. Can you fully use something you do not understand?",
+   "kind": "big",
+   "hint": "Think about how long people sailed by the stars, cooked with fire and bred crops before the explanations came."
+  },
+  {
+   "q": "Franklin's take-apart experiment was done correctly and explained wrongly, and the wrong explanation was taught for two hundred years. How should you treat an explanation in your own textbook?",
+   "kind": "big",
+   "hint": "Separate what was seen from what was concluded, and ask what other conclusion would fit."
+  },
+  {
+   "q": "Kleist and Musschenbroek found the jar by accident and Cunaeus took the shock. Who should get the credit for a discovery: the one who first did it, the one who explained it, or the one who told everyone?",
+   "kind": "big",
+   "hint": "Look at whose name the jar carries, and at who is left out."
+  },
+  {
+   "q": "A cell gives a little for a long time and a capacitor gives a lot for an instant. Which are you more like, and when is each the better way to be?",
+   "kind": "big",
+   "hint": "Think of a day of steady study and the two minutes of a race."
+  }
+ ],
+ "story": {
+  "title": "One Thousandth of a Second in Thanjavur",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Thanjavur, Tamil Nadu. Revathi, Imran, Nila and the dance debut are imagined. What is real: an electronic flash charges a capacitor to about 300 volts over a few seconds and empties it through a xenon tube in about a thousandth of a second, and the capacitor inside can give a dangerous shock even with the cells taken out.",
+  "text": [
+   "The hall behind the Big Temple was hot, and the nadaswaram player was tuning. In forty minutes a girl named Nila would dance her arangetram, her first full performance, and Revathi akka had been hired to photograph it.",
+   "Imran was twelve and had been Revathi's helper for three weeks. He carried the bags. He was not yet allowed to touch the big camera. Today she handed him the old flash gun, a black box the size of a tiffin carrier's lid, and four pencil cells.",
+   "'Load it. Mind the plus and minus.'",
+   "He loaded it and pushed the switch. The box began to sing, a thin note climbing higher and higher like a mosquito going up a staircase. After about four seconds a small orange light came on and the note held steady.",
+   "'Now it is ready,' said Revathi. 'Fire it at the wall.'",
+   "He pressed the button. The wall jumped out white, every crack and nail in it, and was gone. The orange light went out. The mosquito started up the staircase again.",
+   "Imran blinked the green spots away. 'Akka, these are the same cells as in my torch. My torch does not do that.'",
+   "'No. What does your torch do?'",
+   "'It is... yellow. It lasts all night if there is a power cut.'",
+   "'So the cells have plenty in them. All night's worth. Why is the torch so dim, then?'",
+   "He had no answer. Revathi sat on a folding chair and began cleaning a lens.",
+   "'A cell is a slow giver,' she said. 'Inside it, chemicals have to change before any electricity comes out, and chemicals take their time. You cannot hurry a cell any more than you can hurry rice. So the torch sips, and glows, and lasts. The flash wants the opposite. It wants a small amount, all at once. So for four seconds the box takes a sip, and a sip, and a sip from the cells, and puts each sip aside. Then it lets all of them go together, in one thousandth of a second.'",
+   "'Puts them aside where?'",
+   "'In a part called a capacitor. Two long strips of metal foil rolled up, with a skin between so thin you could not see its edge. The box pulls electrons off one strip and crowds them onto the other. They badly want to go back. The skin will not let them. That is all the saving is.'",
+   "Imran turned the box over. 'So it fills up with electricity.'",
+   "'That is what I thought for years,' said Revathi. 'It is not quite right. Nothing is added. Count the electrons in that part before and after, and the number is the same. They have only been moved from one strip to the other. Have you seen the archers at the school ground?'",
+   "'Yes.'",
+   "'When a girl draws her bow, what has she put into it?'",
+   "'Nothing. She pulled it.'",
+   "'She pulled it out of its resting shape, slowly, with all the strength of her back. And when she lets go?'",
+   "'It goes back. Fast.'",
+   "'Slow in, fast out. The bow has nothing extra in it. It has been pulled apart from where it wants to be. That box in your hand is a bow that draws itself in four seconds and looses in a thousandth of one.'",
+   "On the stage the drummer struck a few test beats on the mridangam. Each beat was there and gone.",
+   "'And never,' said Revathi, without looking up, 'never open that box. Not even with the cells out. The bow stays drawn for days. A repair man in Kumbakonam does it for me, and he empties it first with a special tool.'",
+   "Imran held the box a little further from his chest.",
+   "The music began. Nila came on in green and gold. Half an hour in, there was a place where she sprang straight up with both knees bent and her arms flung wide. Revathi had told Imran exactly when. He raised the flash gun. The orange light was on.",
+   "White.",
+   "Later, on the small screen at the back of the camera, they looked. Nila hung in the air a hand's height above the boards. Her anklet bells were sharp enough to count. A bead of sweat stood beside her ear, perfectly round.",
+   "'She was never still like that,' Imran said. 'Not for a moment.'",
+   "'For one thousandth of a second she was,' said Revathi. 'Everything is, if you look quickly enough. The cells could not have shown you. They had the energy, and no way to hurry.'",
+   "Imran looked at the four small cells in his palm, and at the picture, and back. 'It is the same energy,' he said slowly. 'Only squeezed.'",
+   "'Squeezed in time,' said Revathi. 'What else do you know that is small, and squeezed in time?'",
+   "From the stage came one last beat of the drum."
+  ],
+  "epiphany": "The flash is not bright because it has more energy than a torch. It has less. It is bright because a small, slowly gathered energy is released in a thousandth of a second. A capacitor gathers by pulling charges apart, as a bow is drawn, and nothing is added to it.",
+  "ask": [
+   "Revathi asks what else is small and squeezed in time. What can you think of?",
+   "A drawn bow and a charged capacitor have 'nothing extra' in them. Where, then, is the energy?",
+   "Why does Revathi never open the flash, even with the cells taken out?"
+  ],
+  "art": [
+   "A hall near a great stone temple tower, a woman on a folding chair cleaning a camera lens, and a boy holding a black flash gun with a small orange light glowing on its back.",
+   "A girl archer on a school ground with her bow fully drawn, and beside her, drawn in the same pose, a rolled-up capacitor with plus signs on one strip and minus signs on the other.",
+   "A dancer in green and gold frozen in mid-air above a wooden stage, every anklet bell sharp, with one round bead of sweat beside her ear."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, the only electricity people could make was the brief pull of a rubbed thing: amber, glass, sealing wax. In the early 1700s experimenters built machines that rubbed a glass globe by turning a handle. These gave more, and it still leaked away in moments. People thought of electricity as a fluid, so it seemed natural to try to catch it in a bottle of water. In October 1745 Ewald von Kleist tried, and so, early in 1746, did Pieter van Musschenbroek's laboratory in Leiden, where the visitor Andreas Cunaeus took the first famous shock. The bottle worked far better than anyone expected, which fitted the fluid idea nicely. Then the idea began to fail. Metal foil worked as well as water. Benjamin Franklin showed that as much left the outside as entered the inside, so nothing was being bottled. In 1746 Daniel Gralath joined jars together. In 1837 Michael Faraday showed that the insulator itself takes part. By then the jar was understood as two conductors holding a separation across a gap.",
+  "who": "Ewald von Kleist, Pieter van Musschenbroek, Andreas Cunaeus, Daniel Gralath, Jean-Antoine Nollet, Benjamin Franklin, Alessandro Volta, Michael Faraday",
+  "when": "1745 to 1837",
+  "wrong_idea": "Electricity is a fluid that a jar of water collects and holds, as a bottle holds milk. It was believable because the jar did give back far more than a rubbed rod, and a full bottle was the nearest everyday picture."
+ },
+ "roots": {
+  "context": "You have charged a capacitor and watched it light an LED with no cell in the loop. Now we ask what was really held in it, and what that says about your own living cells and about the world.",
+  "deep_truth": {
+   "truth": "In the Borrowed Glow Test the LED glowed with no cell in the loop. Yet the capacitor would not charge through one wire alone. Electrons could go onto one plate only while others left the opposite plate. So nothing was poured in. Charge was moved from one plate to the other, and the glow was that charge going back.",
+   "habit": "We say a capacitor 'stores charge', as a bucket stores water, and picture something added and kept. That way of speaking hides that the total is unchanged and that what is kept is a separation.",
+   "evidence": "With both legs joined to the cells and then to the LED, the LED glowed and faded. With only one leg touched to the cells and then both legs joined to the LED, there was no glow."
+  },
+  "three": {
+   "who_am_i": "Every one of your cells keeps charges apart across a membrane thinner than anything you can see. Each nerve signal is a patch of that separation emptying and being refilled. Your thinking, your heartbeat and the movement of your hand all run on it. You are made of trillions of tiny held-apart balances.",
+   "what_is_life": "A bacterium, a leaf and a brain all spend energy keeping the inside of each cell different from the outside. When a cell stops, the charges drift back and the difference is gone. To be alive is, in part, to keep a separation going.",
+   "what_is_this_world": "A charged capacitor adds up to zero extra charge and still holds energy. A thundercloud and the ground, a bee and a flower, the Earth and the upper air are each two sides of a balance pulled apart. Much of what happens in the world is opposites that were separated, finding their way back."
+  },
+  "thread": "This lesson began with a part that seemed to be a container and found that it contains nothing extra. Its two plates sum to zero. All its energy comes from the pulling apart of things that attract each other, held by a thin gap. The same pattern runs from a camera flash to a storm to a nerve cell. Sages in several traditions taught that the world's many things arise from a whole that is in balance, by a drawing apart of opposites. A capacitor does not prove that teaching. It gives one small, exact case of something real arising from a total of zero.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Thirty spokes meet at a hub, and the empty hole at the centre makes the wheel useful. Clay is shaped into a pot, and the empty space inside makes it useful. What is there gives the form. What is not there gives the use.",
+    "link": "A capacitor's metal plates are what you can see. Its working part is the gap, and on the field view the energy sits there. Laozi was speaking about how to live, and he was not describing electricity."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 51 in the Diels-Kranz numbering, about 500 BCE",
+    "teaching": "People do not understand how a thing pulled in opposite directions agrees with itself. There is a fitting-together of opposite pulls, as in the bow and the lyre.",
+    "link": "A drawn bow and a charged capacitor both hold energy as a pull between two sides, and both are useful only while that pull is kept. Heraclitus offered this as a picture of the whole world, which is beyond what the lesson's test can show."
+   },
+   {
+    "source": "Chandogya Upanishad 6.12",
+    "teaching": "Uddalaka asks his son to break open a banyan seed and say what is inside. The boy sees nothing. From that fine essence which you cannot see, says the father, this great tree stands.",
+    "link": "Between the plates of a capacitor there is nothing to see, and that is where physicists place its energy. The Upanishad goes on to say that this unseen essence is the self of everything, which science does not claim."
+   }
+  ],
+  "science": [
+   {
+    "text": "The total electric charge of a closed system never changes. A charged capacitor has equal and opposite charges on its plates, summing to zero.",
+    "status": "settled"
+   },
+   {
+    "text": "Some physicists have proposed that the total energy of the whole universe is zero, with the energy of matter balanced by the negative energy of gravity. This cannot be measured at present.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Physicists who take the practical view, and the Charvaka thinkers of ancient India",
+   "view": "A capacitor is a made thing that follows measured rules, and 'zero total charge' is bookkeeping. To read a message about the world into it is to mistake a calculating method for a truth. The Charvakas held that only what the senses show is real, and that talk of an unseen whole behind things has no evidence."
+  },
+  "practice": {
+   "title": "Hold, then let go",
+   "mins": 3,
+   "say": "Sit with your hands in front of you, palms pressed flat together. Now pull them slowly apart, about a hand's width, as if a strong rubber band joined them. Feel the muscles holding them apart. Stay like that for three slow breaths. Nothing has been added to your hands. They are only held away from where they rest. Now let them come together as quickly as they like. Do it once more, and this time breathe in while you pull apart and out as you let go. Tell me where you felt the holding.",
+   "kid": "Press your palms together. Pull them slowly apart about a hand's width, as if a rubber band joined them. Hold for three breaths and feel the pull. Nothing was added to your hands. Let them come back fast. Where did you feel the holding?"
+  },
+  "ask": [
+   "If a charged capacitor holds no extra charge, what would you say it holds?",
+   "Your cells keep charges apart every second you are alive. What else in you is a balance that has to be held?",
+   "Can something real come from two things that add up to nothing? What other examples can you find?"
+  ],
+  "art": "A child with palms held a hand's width apart and faint lines of pull drawn between them, and in the background, small and pale, a bow drawn, a storm cloud over ground, and a round living cell with plus signs outside and minus signs inside."
+ },
+ "open_questions": [
+  {
+   "q": "What is electric charge, and why does it come in lumps of one fixed size?",
+   "why_open": "Physics describes what charge does with great exactness. No accepted theory says why matter has this property or why the size of the lump is what it is."
+  },
+  {
+   "q": "Where exactly is the energy of an electric field located?",
+   "why_open": "The standard rule places it in the field, spread through space. Other rules fit all present experiments equally well, and only gravity, which responds to where energy is, might one day decide."
+  },
+  {
+   "q": "How do the first charges separate inside a thundercloud?",
+   "why_open": "Collisions between soft hail and ice crystals are the leading explanation. Measurements inside storms are hard to make, and the fields found seem too feeble to start a stroke without some extra trigger."
+  },
+  {
+   "q": "Can a material be made that stores as much energy as a battery and releases it as fast as a capacitor?",
+   "why_open": "Supercapacitors and new battery designs are approaching each other from both sides. Whether the limits are set by chemistry or only by today's materials is not known."
+  },
+  {
+   "q": "How much do bees and other insects rely on electric fields in the wild?",
+   "why_open": "Laboratory tests show that bumblebees can sense a flower's field. Outdoors the fields change with wind and humidity, and nobody has yet measured how much the insects use them."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids stance on infinite potential that adds up to zero, offered here as a parallel to charge separation and not as proof"
+  ],
+  "science": [
+   "J. L. Heilbron, 'Electricity in the 17th and 18th Centuries', 1979, for Kleist, Musschenbroek, Cunaeus, Gralath and Nollet",
+   "Benjamin Franklin, 'Experiments and Observations on Electricity', letters of 1747 to 1749",
+   "Michael Faraday, 'Experimental Researches in Electricity', eleventh series, 1837",
+   "Richard Feynman, 'The Feynman Lectures on Physics', volume 1 chapter 4 on energy, and volume 2 chapters 8 and 27 on the energy of fields",
+   "Hodgkin and Huxley, 'A quantitative description of membrane current and its application to conduction and excitation in nerve', Journal of Physiology, 1952",
+   "Clarke, Whitney, Sutton and Robert, 'Detection and learning of floral electric fields by bumblebees', Science, 2013",
+   "Morley and Robert, 'Electric fields elicit ballooning in spiders', Current Biology, 2018",
+   "Harold Edgerton's papers on stroboscopic and flash photography, Massachusetts Institute of Technology, 1931 onwards",
+   "Uman, 'The Lightning Discharge', for typical voltages and energies of lightning",
+   "Standard electronics references for capacitor construction, leakage, charging curves and the energy formula"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Safety is strict: the only electricity a child handles is two pencil cells, 3 volts in all. Nothing is connected to the mains, and no device is opened. The card on flash units and the story both state that a flash capacitor can injure with the cells removed. No home-made Leyden jar is built, because even a small one can give a painful shock. The parts for the main investigation must be bought, since no common household object stores charge safely and visibly, and the cost is about 100 rupees from an electronics shop or online.",
+  "main_investigation": "The Borrowed Glow Test. Parts: two electrolytic capacitors of 4,700 microfarads rated 16 volts or more, one red LED, one resistor of 1,000 ohms, two fresh pencil cells in a holder or taped end to end to give 3 volts, and a few wires with clips. Join the resistor to the LED's longer leg. Part 1, the question of time: touch the capacitor's legs to the cells for 1 second, the striped leg to the minus end, then move the capacitor to the LED and resistor, striped leg to the LED's shorter leg. In a dim room, time the glow until it is too faint to see. Before each new run the child guesses the time and says why. Repeat with charging times of 5 seconds and 20 seconds, three runs each, because one try can be a fluke. The glow should last about the same each time, roughly 10 to 20 seconds, since the capacitor fills in far less than a second. Part 2, the question of size: join the two capacitors side by side, stripe to stripe, charge for 5 seconds and time the glow. It should last about twice as long. Part 3, the One Wire check: empty the capacitor by joining its legs through the resistor for a minute, then touch only one leg to one end of the cells, and test it on the LED. There should be no glow. What changes in each part is one thing only. The LED, resistor, cells and room light stay the same. Backup: if there is no glow at all, check that the LED and the capacitor are the right way round and that the cells are fresh. If the glow is too short to time, use a 2,200 ohm resistor. If only smaller capacitors can be found, join several side by side. Empty the capacitors through the resistor before putting them away.",
+  "verify": [
+   "Kleist's date of October 1745, Musschenbroek's of early 1746, Cunaeus's part, and Musschenbroek's 'kingdom of France' remark.",
+   "Nollet's line of about 180 soldiers.",
+   "Gralath joining jars in 1746. Franklin's use of 'battery' in 1749. Volta's word 'condenser' in 1782 and his pile in 1800.",
+   "Franklin's take-apart jar and the later explanation by charge spraying onto the glass surface.",
+   "Faraday 1837 on insulators raising capacitance.",
+   "One coulomb as about 6 billion billion electrons. Charge on 4,700 microfarads at 3 volts as about 0.014 coulombs, which is about 9 followed by 16 zeros electrons.",
+   "Typical Leyden jar capacitance of about one thousandth of a microfarad.",
+   "Insulator thickness in an aluminium electrolytic capacitor being of the order of a thousandth of a millimetre or less.",
+   "Energy figures: 0.021 joules for 4,700 microfarads at 3 volts, 5.4 joules for 120 microfarads at 300 volts, and typical flash values of 100 to 200 microfarads at about 300 volts with a discharge of about a thousandth of a second.",
+   "A pencil (AA) cell holding about 10,000 joules. A 3,000 farad supercapacitor at 2.7 volts holding about 11,000 joules.",
+   "Shanghai supercapacitor buses recharging at stops, and the recharge time.",
+   "Harold Edgerton's electronic flash, 1931.",
+   "Lightning: about a hundred million volts and about a billion joules for a stroke. Air breakdown at about 3 million volts a metre.",
+   "Cell membrane: about 70 thousandths of a volt, about 5 millionths of a millimetre thick, giving about 14 million volts a metre. The brain using about a fifth of resting energy.",
+   "Clarke and others 2013: bees positive, flowers negative, the field changing for a minute or two after a visit. The later hair-bending study of 2016 and Morley and Robert 2018 on spiders.",
+   "Working memory holding each bit as a capacitor with some tens of thousands of electrons, refreshed about every 64 thousandths of a second. 8 gigabytes as about 64 billion bits.",
+   "Defibrillator energies of 150 to 360 joules and pulse length of a few thousandths of a second.",
+   "Weber's action-at-a-distance view. Hertz finding radio waves in 1887. Feynman's remark on the location of field energy.",
+   "Thales and amber, about 600 BCE. The Sanskrit word trinagrahi or trinamani for amber: confirm with a Sanskrit dictionary.",
+   "Proton to electron mass ratio of about 1,836. Millikan and Fletcher's oil drop work of about 1909 and Fletcher being left off the paper. Dirac 1931.",
+   "The Earth and upper air as a capacitor at about 300,000 volts, and the daily rhythm known as the Carnegie curve.",
+   "Wilhelm König 1938 and the 'Baghdad battery'.",
+   "Supercapacitors holding roughly a twentieth of the energy of a lithium battery by weight.",
+   "Heraclitus fragment 51, Tao Te Ching chapter 11 and Chandogya Upanishad 6.12 as paraphrased.",
+   "That the Borrowed Glow Test gives a glow of about 10 to 20 seconds with a 4,700 microfarad capacitor, a red LED and 1,000 ohms from 3 volts, and that the One Wire check gives no glow."
+  ],
+  "flashcard_words": [
+   "electric charge",
+   "electron",
+   "proton",
+   "atom",
+   "insulator",
+   "conductor",
+   "static electricity",
+   "Leyden jar",
+   "attract",
+   "repel",
+   "capacitor",
+   "plate",
+   "condenser",
+   "capacitance",
+   "volt",
+   "voltage",
+   "farad",
+   "microfarad",
+   "dielectric",
+   "molecule",
+   "resistor",
+   "ohm",
+   "LED",
+   "energy",
+   "joule",
+   "power",
+   "watt",
+   "cell",
+   "supercapacitor",
+   "flash tube",
+   "xenon",
+   "breakdown",
+   "lightning",
+   "cell membrane",
+   "ion",
+   "electric field",
+   "bit",
+   "touchscreen",
+   "defibrillator",
+   "field",
+   "fair test"
+  ]
+ }
+}

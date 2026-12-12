@@ -1,0 +1,677 @@
+{
+ "id": "sci.sky.other-worlds.L5",
+ "title": "Other worlds: how a planet keeps or loses its air and water, what Venus and Mars warn of, and how we read the air of planets round other stars",
+ "level": 5,
+ "summary": {
+  "text": "Venus, the Earth and Mars formed side by side from the same cloud of rock, water and gas. Today one is hot enough to melt lead, one has seas, and one is a frozen desert. What sent them three different ways? In this lesson you melt three lumps of ice of different sizes and find that a small world loses its heat first. Then you follow how a planet keeps or loses its air, and how astronomers read the air of planets round other stars.",
+  "art": "Three planets in a row, a cloudy yellow Venus, a blue Earth and a small red Mars, and below them a tub of water with three ice lumps of different sizes floating in it and a child watching with a timer."
+ },
+ "intro": {
+  "hook": "Hold a single ice cube in one hand and think of a big block of ice from an ice-seller's cart. Both are the same ice, at the same cold. If you leave them side by side on a plate, which one is gone first, and why?",
+  "text": "The small one goes first, though nothing about the ice itself is different. Size alone changes what happens. The same is true of planets. The lesson 'Other worlds: how we find planets round other stars' tells how planets are found and what the 'just right' zone means. This lesson asks a harder question. Two planets can sit in a good zone, start with water and air, and still end as a furnace or a desert. To see why, we look at what holds air and water on a world, and what takes them away.",
+  "art": "A hand holding one small ice cube, beside a large block of ice on a cart, both dripping onto the ground."
+ },
+ "outcomes": [
+  "I can explain how some gases in the air trap heat, and give the Earth's temperature with and without them.",
+  "I can describe Venus and Mars today, and give the evidence that each once had more water.",
+  "I can explain why liquid water needs enough air pressure as well as the right temperature.",
+  "I can explain how the Earth makes its magnetic field, and why a small planet loses its inner heat and its field sooner, using my ice measurements.",
+  "I can describe the slow cycle of rain, rock and volcanoes that steadies the Earth's temperature.",
+  "I can say what Venus and Mars do and do not warn us about the Earth's own air.",
+  "I can explain how astronomers read the air of a planet round another star, and give one claim that is still disputed."
+ ],
+ "explanations": [
+  {
+   "concept": "Three rocky planets formed side by side and ended very differently",
+   "status": "defined",
+   "definition": "Venus, the Earth and Mars are rocky planets that formed from the same cloud at about the same time. Their surfaces today differ in temperature by more than 500 degrees Celsius.",
+   "description": "Venus, the Earth and Mars are neighbours. They formed about 460 crore years ago from the same materials, as the lesson 'How the solar system was born' tells. Venus is almost the Earth's twin in size, at 12,104 kilometres wide against 12,756. Mars is about half as wide. Today the ground on Venus is at about 465 degrees Celsius, hot enough to melt lead. The Earth's average is about 15 degrees. Mars averages about minus 60. Distance from the Sun explains part of this, and only part. Venus is hotter than Mercury, which is much nearer the Sun. So something other than distance is at work. The rest of this lesson finds what it is.",
+   "examples": [
+    "Venus gets about twice the sunlight the Earth gets, and Mars gets less than half.",
+    "Mercury's day side reaches about 430 degrees Celsius. Venus is hotter still, day and night, pole to pole.",
+    "More than 6,000 planets round other stars had been confirmed by 2025, and the same questions are now asked of them."
+   ],
+   "perspectives": [],
+   "one_view": "The sizes, distances and temperatures are measured by spacecraft and are agreed.",
+   "art": "Venus, Earth and Mars drawn to scale in a row with a thermometer beside each reading 465, 15 and minus 60 degrees Celsius.",
+   "context": "This card sets the puzzle of the lesson: three similar planets with three very different surfaces."
+  },
+  {
+   "concept": "Some gases let sunlight in and hold heat back, and this is called the greenhouse effect",
+   "status": "defined",
+   "definition": "The greenhouse effect is the heating of a planet's surface that happens because some gases in its air absorb the infrared light the ground gives out. Such gases are called greenhouse gases.",
+   "description": "Sunlight passes through air and heats the ground. The warm ground gives the energy back as infrared light, which our eyes cannot see. Most of the air, which is nitrogen and oxygen, lets infrared pass. A few gases absorb it. Carbon dioxide, water vapour and methane are the main ones. They take in the infrared and send part of it back down. So the ground stays hotter than it would otherwise be. This is the greenhouse effect. Without it, the Earth's average temperature would be about minus 18 degrees Celsius, and the seas would freeze. With it, the average is about 15. A small share of the right gas makes a difference of 33 degrees.",
+   "examples": [
+    "Carbon dioxide is only about 4 parts in every 10,000 of the Earth's air.",
+    "A clear winter night is colder than a cloudy one, because water in clouds sends infrared back down.",
+    "Physicists use the word energy for a number that stays the same through every change. Science has no final answer to what energy is."
+   ],
+   "perspectives": [
+    {
+     "who": "Eunice Foote, in the United States, in 1856",
+     "explanation": "She put glass cylinders of different gases in sunlight with thermometers inside. The cylinder of carbon dioxide grew hottest and took longest to cool. She wrote that air with more of that gas would give the Earth a higher temperature. Her paper was read out at a science meeting by a man, and it was forgotten for more than 150 years."
+    },
+    {
+     "who": "John Tyndall, in London, from 1859",
+     "explanation": "He built an instrument that measured exactly how much infrared each gas absorbs. He showed that water vapour and carbon dioxide absorb strongly and that nitrogen and oxygen hardly do. For a long time he alone was given the credit."
+    }
+   ],
+   "art": "A cut-away of ground and sky: yellow arrows of sunlight coming down to the ground, red wavy arrows of infrared going up, and some of the red arrows turned back down by small molecules labelled carbon dioxide and water vapour.",
+   "context": "This card explains how a small amount of certain gases keeps a planet's surface hot, with the Earth's own numbers."
+  },
+  {
+   "concept": "Venus has so much carbon dioxide that its ground is hotter than a kitchen oven can reach",
+   "status": "defined",
+   "definition": "Venus's air is about 96 parts carbon dioxide in every 100, and at the ground it presses about 92 times as hard as the Earth's air.",
+   "description": "Venus is wrapped in pale cloud from pole to pole. For a long time people supposed there might be warm seas or swamps underneath. In the late 1950s, radio waves coming from Venus showed that the planet was very hot. In 1960 a young astronomer, Carl Sagan, worked out that a thick blanket of carbon dioxide could trap that much heat. Soviet spacecraft then went to see. In 1970 Venera 7 landed and sent signals for about 20 minutes before failing. It measured about 465 degrees Celsius and a crushing pressure. Venus's air is almost all carbon dioxide. At the ground it presses about 92 times as hard as ours, as much as the sea does a kilometre down.",
+   "examples": [
+    "The clouds of Venus are droplets of sulphuric acid, a strong acid, and not water.",
+    "The longest any lander has worked on Venus is about two hours, by Venera 13 in 1982.",
+    "India's space agency, ISRO, has approved a Venus orbiter mission, with launch planned for 2028."
+   ],
+   "perspectives": [],
+   "one_view": "The temperature, pressure and make-up of Venus's air were measured by landers and are not disputed.",
+   "art": "A squat metal lander on a dim orange rocky plain under a thick yellow sky, with a thermometer reading 465 degrees Celsius.",
+   "context": "This card describes Venus today and how people learned that its thick carbon dioxide air makes it so hot."
+  },
+  {
+   "concept": "Heat that makes more of the gas that traps heat can run away",
+   "status": "defined",
+   "definition": "A runaway greenhouse is a state in which heating puts more water vapour into the air, the vapour traps more heat, and the loop continues until the seas have boiled away.",
+   "description": "How could Venus get so hot? The leading account uses a loop. Water vapour is a greenhouse gas. Heat a sea a little, and more water evaporates. The extra vapour traps more heat, which evaporates more water. On the Earth the loop is weak and is held in check. On a planet that gets enough sunlight, it never stops. The seas turn to steam. High in the air, sunlight splits the water molecules into hydrogen and oxygen. Hydrogen is the lightest gas, and it escapes to space. With no seas left to dissolve it, the carbon dioxide from volcanoes stays in the air and piles up. A loop in which a change feeds itself is called a feedback.",
+   "examples": [
+    "Hydrogen comes in a light kind and a rarer heavy kind called deuterium. The light kind escapes more easily, so a planet that has lost water is left with a higher share of the heavy kind.",
+    "In 1978 the Pioneer Venus probe found the share of heavy hydrogen in Venus's air to be about 100 times the Earth's or more. This is the main evidence that Venus has lost a great deal of water.",
+    "A microphone held near its own loudspeaker makes a rising howl. That is a feedback loop in sound."
+   ],
+   "perspectives": [],
+   "one_view": "The physics of the runaway loop is accepted, and the heavy hydrogen shows that water was lost. How much water Venus had, and when, is argued in the next card.",
+   "art": "A circle of three arrows: 'hotter sea' to 'more water vapour' to 'more heat trapped' and back, with small hydrogen atoms drifting off the top of the picture into space.",
+   "context": "This card explains the feedback loop that is thought to have turned Venus into a furnace."
+  },
+  {
+   "concept": "Did Venus ever have oceans? Scientists disagree",
+   "status": "debated",
+   "definition": "Whether liquid water ever lay on the surface of Venus is not known. Computer models of the young planet give opposite answers.",
+   "description": "The heavy hydrogen shows that Venus lost water. It does not show that the water was ever liquid on the ground. Two groups of models disagree. In one, young Venus turned slowly, as Venus does now. Thick clouds formed on the day side and reflected sunlight like a shade. Under that shade, shallow seas could have lasted for perhaps 200 crore years. In the other, the young planet was covered in molten rock, and its water stayed as steam from the start. Clouds formed on the night side, where they trapped heat and reflected nothing. The steam never cooled enough to rain. Nearly all of Venus's surface is younger lava, so old shorelines, if any, are buried.",
+   "examples": [
+    "Venus turns once in 243 Earth days, more slowly than any other planet.",
+    "Spacecraft planned for the 2030s will measure rare gases in Venus's air, which keep a record of how much water was lost and when.",
+    "In 2020 a team led by the astronomer Jane Greaves reported the gas phosphine in Venus's clouds. Other teams did not find it, and the argument continues."
+   ],
+   "perspectives": [
+    {
+     "who": "Modellers at NASA's Goddard Institute for Space Studies, in studies from 2016",
+     "explanation": "A slowly turning planet builds a thick, bright cloud deck under the Sun. With that shade, early Venus could have held liquid water for a very long time, until huge volcanic eruptions released too much carbon dioxide."
+    },
+    {
+     "who": "Modellers at the University of Geneva and in France, in a study of 2021",
+     "explanation": "A planet that begins hot and steamy cannot cool that way. Its clouds gather on the night side and keep heat in. Venus was too close to the young Sun for its steam ever to condense into seas."
+    }
+   ],
+   "art": "Two versions of young Venus side by side: one with a bright cloud shade on the sunlit side and blue seas below, one wrapped in steam over glowing rock, with a question mark between them.",
+   "context": "This card gives the open argument about Venus's past: lost oceans, or steam that never became oceans."
+  },
+  {
+   "concept": "Mars is a frozen desert that once had rivers and lakes",
+   "status": "defined",
+   "definition": "Mars today has thin, cold air and no liquid water on its surface. Dry river valleys, deltas and lake beds show that water flowed there more than 300 crore years ago.",
+   "description": "Mars is the opposite case. Its air is also mostly carbon dioxide, but there is very little of it. At the ground it presses less than one hundredth as hard as the Earth's air. The average temperature is about minus 60 degrees Celsius. No liquid water lies on the surface. Yet pictures from orbit show branching valleys, like dry river systems. Where some valleys end in old craters, there are fans of layered mud, the deltas that rivers build in lakes. Rovers have driven across two such lake beds, and found rounded pebbles and clays that form only in water. These features are more than 300 crore years old. So young Mars had thicker air and flowing water, and lost both.",
+   "examples": [
+    "The rover Curiosity has explored Gale crater since 2012, and the rover Perseverance has explored the delta in Jezero crater since 2021.",
+    "Mars still has water as ice, in its polar caps and under the ground.",
+    "Olympus Mons on Mars is a dead volcano about 22 kilometres high, the tallest known on any planet."
+   ],
+   "perspectives": [],
+   "one_view": "That water once flowed on Mars is accepted from many kinds of evidence. How warm and wet young Mars was, and for how long, is still studied.",
+   "art": "A rust-coloured crater seen from above with a dry branching valley entering it and a fan-shaped delta of layered mud at the valley's mouth, and a small rover on the fan.",
+   "context": "This card describes Mars today and the evidence that it once had rivers, lakes and thicker air."
+  },
+  {
+   "concept": "Liquid water needs enough air pressing down on it, as well as the right temperature",
+   "status": "defined",
+   "definition": "The temperature at which water boils depends on the pressure of the air above it. Below a certain low pressure, liquid water cannot last at any temperature, and ice turns straight into vapour.",
+   "description": "Why can there be no pond on Mars even on a mild afternoon? Water boils when its molecules can push their way out against the air above. With less air pressing down, they escape at a lower temperature. At sea level in Chennai or Kochi, water boils at 100 degrees Celsius. In Leh in Ladakh, about 3,500 metres up, the air is thinner and water boils at about 88 degrees. On Mars the air is so thin that water would boil just above its freezing point. In most places a patch of ice warmed by the Sun turns straight into vapour without becoming liquid. So a planet needs enough air for its water to stay liquid. Mars today is too cold and, as much, too bare.",
+   "examples": [
+    "A pressure cooker does the opposite. It traps steam, raises the pressure, and makes water boil at about 120 degrees Celsius, so dal cooks faster.",
+    "Cooks in high mountain villages use pressure cookers because rice and dal cook slowly in an open pot at 88 degrees.",
+    "On Venus the pressure is so high that water could stay liquid above 250 degrees Celsius, but the ground is hotter than that."
+   ],
+   "perspectives": [],
+   "one_view": "How boiling depends on pressure is measured in every laboratory and kitchen, and nobody disputes it.",
+   "art": "Three pots side by side: an open pot at the seaside boiling at 100, an open pot on a high mountain boiling at 88, and a closed pressure cooker at 120 degrees Celsius.",
+   "context": "This card adds the second condition for liquid water: enough air pressure, with examples from Indian kitchens."
+  },
+  {
+   "concept": "The Sun blows a wind of charged particles that strips air from Mars",
+   "status": "defined",
+   "definition": "The solar wind is a thin stream of electrically charged particles that flows outward from the Sun all the time, at about 400 kilometres each second.",
+   "description": "Where did Mars's air go? Some of it froze into the ground and the polar caps. Much of it went to space. The Sun gives out more than light. A thin stream of charged particles, mostly the broken pieces of hydrogen atoms, flows from it in every direction. This is the solar wind. Where it strikes the top of a planet's air, it knocks atoms away and carries them off. In September 2014 two spacecraft arrived at Mars within two days of each other to study this. NASA's MAVEN measured the loss directly. Mars is losing about 100 grams of air to space each second, and several times more during storms on the Sun.",
+   "examples": [
+    "The other spacecraft was India's Mars Orbiter Mission, Mangalyaan. India became the first country to reach Mars orbit on its first try, at a cost of about 450 crore rupees.",
+    "Engineers such as Nandini Harinath and Ritu Karidhal were among those who planned and ran Mangalyaan's flight.",
+    "100 grams a second sounds small. Over 100 crore years it adds up to more air than Mars has now."
+   ],
+   "perspectives": [],
+   "one_view": "The solar wind and the present loss of air from Mars are measured. How much was lost this way in the past, compared with other ways, is estimated from models.",
+   "art": "Mars with a faint thin shell of air and streams of small dots flowing from the Sun's direction, bending round the planet and dragging a tail of air away, with two small spacecraft in orbit.",
+   "context": "This card names the solar wind and shows it removing Mars's air, as measured by two spacecraft that arrived in 2014."
+  },
+  {
+   "concept": "The Earth is a giant magnet, powered by liquid iron moving deep inside",
+   "status": "defined",
+   "definition": "A magnetic field is the region round a magnet where it can push or pull on magnetic things and on moving charged particles. The Earth's field is made by the slow churning of liquid iron in its outer core.",
+   "description": "The solar wind blows on the Earth too. Here it meets an obstacle. The Earth has a magnetic field, which is why a compass needle settles pointing north. The field is made about 2,900 kilometres below your feet. There, a layer of liquid iron surrounds the Earth's solid centre. The iron is very hot at the bottom and cooler at the top, so it churns, as dal churns in a pot on a flame. The planet's spin twists the churning into spirals. Moving liquid metal makes electric currents, and electric currents make magnetism. A magnetic field pushes moving charged particles sideways. So most of the solar wind is steered round the Earth, tens of thousands of kilometres up.",
+   "examples": [
+    "Some solar wind particles are guided down near the poles, where they strike the air and make it glow. These are the polar lights, or auroras.",
+    "Pigeons, sea turtles and many other animals sense the Earth's magnetic field and use it to find their way.",
+    "Rocks record the field's direction when they form. They show that the Earth has had a magnetic field for at least 350 crore years."
+   ],
+   "perspectives": [],
+   "one_view": "That the field comes from moving liquid iron is accepted by nearly all Earth scientists. The details of the churning are still being worked out.",
+   "art": "The Earth cut open to show a solid inner core, a churning liquid outer core with spiral arrows, and curved field lines looping out from pole to pole, with dots of solar wind bending round them.",
+   "context": "This card explains what makes the Earth's magnetic field and how it turns the solar wind aside."
+  },
+  {
+   "concept": "A small planet cools sooner, and Mars's magnet switched off",
+   "status": "defined",
+   "definition": "A smaller body has more surface for each kilogram of its matter, so it loses its inner heat faster than a larger body made of the same stuff.",
+   "description": "Mars has no magnetic field round the whole planet today. It had one once. In 1997 a spacecraft found patches of Mars's oldest rock strongly magnetised, like faded stripes. Those rocks formed while a field was on. Rocks younger than about 400 crore years show none. Why did it stop? A field needs churning, and churning needs heat flowing out of the core. Every planet starts hot inside and loses heat through its surface. A small body has a great deal of surface for the amount of matter inside it, so it cools quickly. Mars has only about a tenth of the Earth's mass. Its inside cooled until the churning in its core stopped. Its volcanoes died for the same reason.",
+   "examples": [
+    "A small idli cools faster than a big pot of sambar taken off the stove at the same moment.",
+    "The Moon, smaller still, lost its magnetic field and its volcanoes even earlier.",
+    "Without volcanoes, a planet stops returning carbon dioxide to its air. That matters in a later card."
+   ],
+   "perspectives": [],
+   "one_view": "The old magnetism of Mars's crust is measured, and that small bodies cool faster is basic physics. Exactly when and why Mars's churning stopped is still modelled.",
+   "art": "The Earth and Mars cut open side by side: the Earth with a large glowing churning core, Mars with a smaller dim core, and striped magnetic patches drawn on Mars's southern crust.",
+   "context": "This card links a planet's size to its inner heat, and explains why Mars lost its magnetic field."
+  },
+  {
+   "concept": "Does a planet need a magnetic field to keep its air? This is argued over",
+   "status": "debated",
+   "definition": "Whether a planet-wide magnetic field protects an atmosphere from being lost to space is disputed. Gravity, set by the planet's mass, also decides how easily air escapes.",
+   "description": "For years the story was simple: Mars lost its field, so the solar wind took its air. Then scientists compared the numbers. Venus has no magnetic field made inside it either, and Venus has kept an enormous amount of air. Measurements suggest that the Earth, Venus and Mars are each losing charged atoms to space at broadly similar rates. A magnetic field turns the solar wind aside. But it is also much bigger than the planet, so it catches more of the wind's energy and funnels it down at the poles. Gravity may matter more. To leave the Earth, anything must reach 11.2 kilometres each second. To leave Mars, it needs only 5.",
+   "examples": [
+    "Venus's escape speed is 10.4 kilometres each second, close to the Earth's, and Venus has kept its heavy carbon dioxide.",
+    "Light gases such as hydrogen escape from every planet. Heavy gases escape easily only from small ones.",
+    "Astronomers who judge planets round other stars need this answer, because many of those planets may have no field."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists of the MAVEN mission, led by Bruce Jakosky",
+     "explanation": "Mars's air loss rises sharply during solar storms, and the young Sun was far stormier. Once Mars's field was gone, the solar wind could strip most of its air within a few hundred million years."
+    },
+    {
+     "who": "A team led by Herbert Gunell, in a study of 2018",
+     "explanation": "Measured loss rates for magnetised Earth and unmagnetised Venus and Mars are alike. A field moves the place where air is lost to the poles and does not reduce the total. Mars lost its air mainly because its gravity is weak."
+    },
+    {
+     "who": "Scientists who think the answer depends on the planet and its star",
+     "explanation": "A field may help against the strong wind of a young or flaring star, and make little difference under a calm one. One rule may not fit all cases."
+    }
+   ],
+   "art": "Three planets with arrows of escaping air: Earth with field lines and arrows leaving from its poles, Venus and Mars without field lines and arrows leaving from their tails, each labelled with its escape speed.",
+   "context": "This card questions a common textbook claim, using measurements from Venus, the Earth and Mars."
+  },
+  {
+   "concept": "Rain, rock and volcanoes together steady the Earth's temperature over lakhs of years",
+   "status": "defined",
+   "definition": "The carbonate-silicate cycle is the slow movement of carbon from the air into rock by rain and weathering, and back into the air through volcanoes. It acts as a thermostat for the Earth.",
+   "description": "The Earth has had liquid water for about 400 crore years, though the Sun has grown brighter all that time. Something steadies it. Rain dissolves a little carbon dioxide from the air. This weak acid slowly eats rock, and rivers carry the dissolved material to the sea. There, living beings and chemistry lock the carbon into limestone on the sea floor. The slow movement of the Earth's crust drags the sea floor down, and volcanoes return the carbon dioxide to the air. The steadying comes from one fact. Rock is eaten faster when it is hot and wet. So if the Earth heats up, more carbon dioxide is pulled out, and the Earth cools. If it cools, less is pulled out, and volcanoes build it back up.",
+   "examples": [
+    "James Walker, Paul Hays and James Kasting set out this cycle in 1981.",
+    "The cycle takes lakhs of years to respond, so it cannot undo a change made in a century or two.",
+    "Venus has no seas for carbon dioxide to dissolve in, and Mars has no active volcanoes to return it. Each lacks one half of the cycle."
+   ],
+   "perspectives": [],
+   "one_view": "Most Earth scientists accept this cycle as the main long-term steadier of climate. How strongly it responds is still measured and argued in detail.",
+   "art": "A loop drawn across a landscape: rain falling on mountains, a river carrying material to the sea, shells and limestone on the sea floor, the sea floor sliding down under the land, and a volcano puffing gas back into the air.",
+   "context": "This card explains the slow natural cycle that has kept the Earth's seas liquid for most of its history."
+  },
+  {
+   "concept": "Living beings changed the Earth's air, and whether life steadies its own planet is debated",
+   "status": "debated",
+   "definition": "The Gaia hypothesis is the proposal that living beings, together with air, sea and rock, form a system that keeps the Earth's surface fit for life.",
+   "description": "The Earth's air is about 21 parts oxygen in every 100. No other known planet has air like it. The oxygen was put there by living beings. From about 240 crore years ago, tiny sea-dwellers called cyanobacteria, who make food from sunlight and give off oxygen, slowly filled the air with it. So life does not only depend on its planet. It remakes the planet. In the 1970s the chemist James Lovelock and the biologist Lynn Margulis went further. They proposed that living beings, air, sea and rock act together as one system that holds the temperature and the air steady. They called this Gaia. Many biologists objected, and the argument is still going on.",
+   "examples": [
+    "In 1965 Lovelock pointed out that a planet's air could show from far away whether it has life, because life keeps gases present that would otherwise react and vanish.",
+    "The rise of oxygen was a disaster for most of the microbes then living, to whom oxygen was a poison.",
+    "Land plants speed up the eating of rock by rain, so they are part of the thermostat in the card on rain, rock and volcanoes."
+   ],
+   "perspectives": [
+    {
+     "who": "James Lovelock and Lynn Margulis, in papers from 1974",
+     "explanation": "The Earth's air is far from what chemistry alone would give, and its temperature has stayed within a narrow band while the Sun brightened. Life and its surroundings regulate one another, as the parts of a body do."
+    },
+    {
+     "who": "Evolutionary biologists such as W. Ford Doolittle and Richard Dawkins, in the early 1980s",
+     "explanation": "Natural selection works on individuals who leave offspring. A planet has no offspring and no rivals, so nothing could have shaped the whole Earth to regulate itself. Where life steadies things, it is a side effect."
+    },
+    {
+     "who": "The palaeontologist Peter Ward, in 'The Medea Hypothesis' (2009)",
+     "explanation": "Life has often made conditions worse for itself, as when oxygen poisoned early microbes or when plants drew down so much carbon dioxide that the Earth froze over. Life unsettles its planet as often as it steadies it."
+    },
+    {
+     "who": "The Atharva Veda, book 12, hymn 1, the hymn to the Earth, verse 12",
+     "explanation": "The poet says, 'The Earth is my mother, and I am a child of the Earth.' The hymn speaks of the Earth as one living whole who bears plants, waters, hills and all beings. It is a poet's vision and not a measurement, and it came some three thousand years before Gaia."
+    }
+   ],
+   "art": "A view of the Earth from space with a thin blue line of air at its edge, and small drawings round it of cyanobacteria, a forest, a coral reef and a volcano joined by arrows.",
+   "context": "This card shows that living beings made the Earth's oxygen, and gives the argument over whether life keeps its own world livable."
+  },
+  {
+   "concept": "What Venus and Mars warn the Earth about, and what they do not",
+   "status": "defined",
+   "definition": "Since about 1750, people have raised the carbon dioxide in the Earth's air from about 280 parts in a million to more than 420, mostly by burning coal, oil and gas. The Earth's average temperature has risen by more than 1 degree Celsius.",
+   "description": "Venus shows what a great deal of carbon dioxide does. Mars shows what losing air does. What do they say about the Earth? People burn coal, oil and gas, which are carbon that living beings buried over crores of years. This has raised the carbon dioxide in the air by half in about 270 years. The Earth's average temperature has risen by more than 1 degree Celsius. The thermostat of rain and rock needs lakhs of years to answer, so it cannot keep up. But the Earth is not turning into Venus. Nearly all climate scientists calculate that burning every bit of fuel could not start a runaway. The warning is nearer and smaller in scale: harder heat waves, heavier rain, rising seas and failing harvests.",
+   "examples": [
+    "Venus's air holds about two lakh times as much carbon dioxide as the Earth's air.",
+    "The Sun grows slowly brighter. In roughly 100 crore years it may be bright enough to start the runaway loop on the Earth, whatever people do.",
+    "Carbon dioxide measured on Mauna Loa in Hawaii, and at Indian stations such as Hanle in Ladakh, shows the same steady rise."
+   ],
+   "perspectives": [
+    {
+     "who": "The Intergovernmental Panel on Climate Change, which gathers the work of thousands of climate scientists",
+     "explanation": "The heating is real, caused by people, and already harmful. A Venus-like runaway is not possible from human emissions. The harm depends on how much more is burnt, and that is a choice."
+    },
+    {
+     "who": "The climate scientist James Hansen, in his book 'Storms of My Grandchildren' (2009)",
+     "explanation": "He wrote that burning all the coal, oil and tar could bring on a runaway greenhouse. Most climate scientists disagreed, and later calculations, some by Hansen himself, found the Earth too far from the Sun for that."
+    }
+   ],
+   "art": "A graph rising from 280 at the year 1750 to above 420 today, with small drawings of Venus and Mars in the corners and the Earth in the middle.",
+   "context": "This card says plainly what the two neighbouring planets teach about the Earth's changing air, without overstating it."
+  },
+  {
+   "concept": "A far planet's air leaves its marks on starlight that passes through it",
+   "status": "defined",
+   "definition": "When a planet crosses in front of its star, a little starlight passes through the planet's air. Each gas there absorbs its own wavelengths, and the missing wavelengths show which gases are present.",
+   "description": "Can any of this be checked on planets round other stars? Such planets are called exoplanets. They are too far away to visit, and most cannot even be seen as separate dots. But some pass in front of their star as seen from here. During the crossing, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own wavelengths, as the lesson 'Light fingerprints' explains. Astronomers compare the star's light during the crossing with its light before. In 2001 a team led by David Charbonneau found sodium in the air of a giant planet this way. In 2022 the James Webb Space Telescope found clear signs of carbon dioxide in the air of a planet called WASP-39 b.",
+   "examples": [
+    "The ring of air is so thin that the change in the star's light is often less than 1 part in 10,000.",
+    "WASP-39 b is a hot giant planet about 700 light-years away. One light-year is the distance light travels in a year.",
+    "Water vapour, methane, carbon dioxide and sulphur dioxide have all been found on giant exoplanets."
+   ],
+   "perspectives": [],
+   "one_view": "The method is tested and its detections on giant planets have been repeated with different telescopes.",
+   "art": "A star with a small dark planet crossing its face, a thin glowing ring round the planet, and a strip of spectrum below with a few dips marked with the names of gases.",
+   "context": "This card explains how the gases in an exoplanet's air are read from starlight during a crossing."
+  },
+  {
+   "concept": "Some exoplanets are losing their air as we watch, and this has sorted small planets into two kinds",
+   "status": "defined",
+   "definition": "A planet close to its star can have its light gases heated until they escape. Among small exoplanets there are few with widths between about 1.5 and 2 times the Earth's, which astronomers call the radius gap.",
+   "description": "Mars lost its air long ago. Some exoplanets are losing theirs now. In 2003 astronomers saw that a giant planet very close to its star was trailing a huge cloud of hydrogen, like a comet's tail. The star's heat was boiling its air away. Then a pattern turned up in the sizes of thousands of small planets. In 2017 a team led by Benjamin Fulton measured them carefully. Many planets are a little bigger than the Earth. Many are two to three times the Earth's width. Few are in between. The leading explanation is air loss. Planets that kept a thick coat of hydrogen stayed puffed up. Planets that lost it shrank to bare rock.",
+   "examples": [
+    "Two astronomers, James Owen and Yanqin Wu, predicted such a gap in 2013, before it was seen.",
+    "Planets nearer their stars are more often the small, bare kind, as expected if heat drives the loss.",
+    "Another explanation is that heat from inside the young planet, and not the star, pushed the air off. Both may be at work."
+   ],
+   "perspectives": [],
+   "one_view": "The escaping hydrogen and the gap in planet sizes are both measured. Which process removes most of the air is still argued.",
+   "art": "A chart of planet sizes with two humps and a dip between them, and above it a puffy planet with a hydrogen tail beside a smaller bare rocky one.",
+   "context": "This card shows air loss happening on other worlds, and a pattern in planet sizes that it explains."
+  },
+  {
+   "concept": "The first rocky exoplanets to be checked seem to have little or no air",
+   "status": "defined",
+   "definition": "A red dwarf is a small, cool, dim star. Rocky planets close to red dwarfs are the easiest to study, and the first ones measured show little or no thick atmosphere.",
+   "description": "Giant planets are easy to read. Rocky ones the size of the Earth are far harder, and the best chances are round small, dim stars called red dwarfs. One such star, TRAPPIST-1, about 40 light-years away, has seven rocky planets. In 2023 the James Webb Space Telescope measured the heat of the two nearest to the star. A planet with thick air spreads heat from its day side to its night side. A bare rock has a scorching day side. The innermost planet's day side was at about 230 degrees Celsius, as hot as bare rock would be. The second showed no thick carbon dioxide air either. Young red dwarfs flare violently, and may strip their nearest planets bare.",
+   "examples": [
+    "The first lesson 'Other worlds' describes red dwarf worlds and why they are so common.",
+    "The planets farther out in the same system, where water could be liquid, are still being measured.",
+    "A third rocky planet round a different red dwarf, LHS 3844 b, was also found to be bare rock in 2019."
+   ],
+   "perspectives": [],
+   "one_view": "These measurements are few and at the limit of the telescope. They are agreed as far as they go, and astronomers are careful not to judge all rocky planets from three.",
+   "art": "A small red star with seven planets in a row, the two nearest drawn as bare cracked rock with glowing day sides, and the others left as grey outlines with question marks.",
+   "context": "This card gives the first, sobering results on the air of Earth-sized planets round red dwarf stars."
+  },
+  {
+   "concept": "One far planet may show a gas that on the Earth only living beings make, and the claim is disputed",
+   "status": "debated",
+   "definition": "K2-18 b is a planet about 124 light-years away, about 2.6 times as wide as the Earth. A possible sign of the gas dimethyl sulphide in its air was reported in 2023 and 2025, and other scientists dispute it.",
+   "description": "K2-18 b goes round a red dwarf at a distance where water could be liquid. It is about 2.6 times as wide as the Earth and nearly 9 times as heavy. In 2023 a team led by the astrophysicist Nikku Madhusudhan, who studied engineering in Varanasi before moving to astronomy, found methane and carbon dioxide in its air. They also reported a weak hint of dimethyl sulphide. On the Earth that gas is made only by living beings, mostly tiny algae of the sea. In 2025 the team reported a stronger signal. Other astronomers analysed the same data and found no clear signal at all. They also showed that the gas can form without life.",
+   "examples": [
+    "Dimethyl sulphide gives the seaside part of its smell.",
+    "In 2024 the gas was found on a comet, where nothing lives, which shows it can form by plain chemistry.",
+    "The first lesson 'Other worlds' tells of the first argument over this planet's air."
+   ],
+   "perspectives": [
+    {
+     "who": "Nikku Madhusudhan's team at the University of Cambridge",
+     "explanation": "The planet may be a 'hycean' world, with a deep water ocean under hydrogen-rich air. The measured gases fit that picture, and the sulphur gas, if confirmed, would be hard to explain without life. They say more observing is needed."
+    },
+    {
+     "who": "Other teams who re-analysed the same telescope data in 2025",
+     "explanation": "The signal is weak, and it weakens or vanishes when other gases are allowed in the model. A flat line fits the data nearly as well. The claim is not yet a detection."
+    },
+    {
+     "who": "Planet modellers who doubt the ocean",
+     "explanation": "A planet this heavy with this much hydrogen may have no liquid ocean at all. Under its air there may be molten rock or a thick, hot gas layer, where the same gases form without life."
+    }
+   ],
+   "art": "A large blue-grey planet beside a small red star, with a spectrum strip below in which one small dip is circled and labelled with a question mark.",
+   "context": "This card follows one disputed claim of a possible sign of life, to show how such claims are tested."
+  },
+  {
+   "concept": "Nobody has yet measured the magnetic field of a rocky exoplanet",
+   "status": "idea",
+   "definition": "The magnetic fields of planets round other stars cannot yet be measured directly. A few hints come from radio waves and from the way escaping air is shaped.",
+   "description": "The lesson has shown that a planet's inner heat, its magnetic field and its air are tied together. For exoplanets, the magnetic part is almost blank. A compass must be at the planet, and no spacecraft can go. There is one hope. Jupiter's magnetic field makes it give out bursts of radio waves. A planet with a field, close to its star, might do the same. In 2023 astronomers reported repeating radio bursts from a red dwarf called YZ Ceti, in time with the round of its small rocky planet. The bursts may come from the planet's magnetic field stirring the star's. This is a hint and not yet a measurement.",
+   "examples": [
+    "The Giant Metrewave Radio Telescope near Pune is one of the instruments that has searched for radio signals from exoplanets.",
+    "For one planet the size of Neptune, the shape of its escaping gas has been read as a sign of a magnetic field.",
+    "Without this measurement, nobody can test on other worlds whether a field helps a planet keep its air."
+   ],
+   "perspectives": [],
+   "one_view": "Scientists agree that this is unknown. They differ only on which method will give the first sure measurement.",
+   "art": "A small red star and a close-in rocky planet joined by faint looping lines, with wavy radio signals travelling out to a field of dish telescopes on the Earth.",
+   "context": "This card marks a real gap: the magnetism of rocky planets round other stars has not been measured."
+  },
+  {
+   "concept": "Could a dead world be given air again? The science and the right to do it are both argued",
+   "status": "debated",
+   "definition": "Terraforming is the proposal to change another planet's air and temperature on purpose until Earth-like life could live there.",
+   "description": "If Mars lost its air, could people put it back? The proposal is called terraforming. The usual plan is to release the carbon dioxide frozen in Mars's polar caps and soil, to thicken the air and trap heat. In 2018 Bruce Jakosky and Christopher Edwards added up all the carbon dioxide known on Mars. Even if every bit were released, the air would reach only about 7 parts in 100 of the Earth's pressure. That is far too little to keep water liquid. And the solar wind and weak gravity would go on removing it. There is a second question, which measurement cannot answer. If anyone lives on Mars, even microbes under the ground, the planet is theirs.",
+   "examples": [
+    "Spacecraft sent to Mars are cleaned very carefully, by international agreement, so that Earth's microbes do not settle there.",
+    "Some engineers propose warming Mars with tiny reflecting particles or giant mirrors. These are designs on paper.",
+    "The same skills, applied to the Earth's own air, are a much smaller task than remaking Mars."
+   ],
+   "perspectives": [
+    {
+     "who": "Supporters of settling Mars, such as the engineer Robert Zubrin",
+     "explanation": "A second living world would protect life against a disaster on the Earth. Spreading life to a dead planet adds to the living universe and harms nobody."
+    },
+    {
+     "who": "Planetary scientists following Jakosky and Edwards (2018)",
+     "explanation": "With the materials known on Mars and any technology in sight, it cannot be done. Mars is far harder to make livable than the Earth's worst desert or the sea floor."
+    },
+    {
+     "who": "Scientists and philosophers who put Mars's own possible life first, as Carl Sagan did",
+     "explanation": "If there is life on Mars, Mars belongs to that life, even if they are only microbes. And a species that has not learned to look after one planet has not earned a second."
+    }
+   ],
+   "art": "Mars shown twice: as the red planet it is, and beside it a faint imagined version with thin blue air and small seas, with a large question mark between them.",
+   "context": "This card applies the lesson's ideas to a real proposal, and gives both the numbers and the ethical argument."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Earth has frozen over almost completely at least twice, and recovered.",
+   "evidence": "Rocks left by glaciers are found in places that lay near the equator about 70 crore years ago. Directly above them lie thick layers of limestone, which form in warm, carbon-rich seas. With the land under ice, rain could not remove carbon dioxide, so volcanoes built it up until the ice melted. This is the rock-and-rain thermostat seen at work."
+  },
+  {
+   "text": "The Earth's magnetic field has swapped its north and south many times.",
+   "evidence": "Lava records the direction of the field as it hardens. Stacks of lava flows, including India's Deccan Traps, and stripes of rock on the sea floor show the direction flipping at uneven intervals. The last full swap was about 7.8 lakh years ago."
+  },
+  {
+   "text": "Mars loses air faster when a storm from the Sun arrives.",
+   "evidence": "In March 2015 the MAVEN spacecraft was in orbit when a burst of solar particles struck Mars. The rate at which charged atoms left the planet rose by about ten times for the length of the storm."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A planet needs its own magnetic field to keep an atmosphere.",
+   "who": "A long-held textbook view, and many scientists of the MAVEN mission",
+   "for": "Mars lost its field and most of its air. The Earth has both. The solar wind is seen removing air from Mars today.",
+   "against": "Venus has no field of its own and the thickest air of any rocky planet. Measured loss rates for the Earth, Venus and Mars are broadly alike, as Herbert Gunell's team argued in 2018.",
+   "status": "debated",
+   "context": "Scientists disagree about this. It is here because many books still state it as settled."
+  },
+  {
+   "claim": "Living beings regulate the Earth's air and temperature for their own benefit.",
+   "who": "James Lovelock and Lynn Margulis, from 1974",
+   "for": "The air's oxygen and methane exist together only because life keeps making them. The climate has stayed within livable limits for about 400 crore years.",
+   "against": "Natural selection cannot act on a whole planet. Life has also caused disasters for itself, such as freezing the Earth over. The Earth scientist Toby Tyrrell argued in 2020 that the Earth's long run of livable climate owes much to luck.",
+   "status": "debated",
+   "context": "A weaker form, that life and its surroundings strongly affect each other, is widely accepted. The strong form is not. It is here because it changes what we would look for on other worlds."
+  },
+  {
+   "claim": "Phosphine gas in the clouds of Venus is a sign of life there.",
+   "who": "A team led by Jane Greaves of Cardiff University, in 2020, who offered it as one possibility",
+   "for": "On the Earth, phosphine is made by microbes who live without oxygen, and no known chemistry in Venus's clouds makes it in the amount reported.",
+   "against": "Other teams re-analysed the data and found far less phosphine or none. Some suggest the signal is from sulphur dioxide. Later observations give mixed results.",
+   "status": "minority",
+   "context": "Most planetary scientists are not persuaded that the gas is there. It is here to show the same care being applied to a claim about our nearest neighbour."
+  },
+  {
+   "claim": "Burning fossil fuels could turn the Earth into a second Venus.",
+   "who": "James Hansen, in 2009. The idea is often repeated in popular writing.",
+   "for": "Venus shows that a runaway greenhouse can happen to a planet of the Earth's size.",
+   "against": "Calculations by Colin Goldblatt, Andrew Watson and others show that the Earth receives too little sunlight for a runaway at any level of carbon dioxide people could release. The real harms of heating are serious without it.",
+   "status": "rejected",
+   "context": "Climate scientists have tested and rejected this. It is here because overstating a danger and dismissing it are both mistakes."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Venus, the Earth and Mars began with much the same materials. Was the Earth's outcome a matter of luck, or would any planet of this size at this distance end up like the Earth?",
+   "kind": "deep",
+   "hint": "List what differed among the three at the start, and ask which differences could have gone another way."
+  },
+  {
+   "q": "Your smallest ice lump was the same ice as the biggest and vanished first. Can the size of a thing change what kind of thing it becomes?",
+   "kind": "deep",
+   "hint": "Think of a puddle and a lake after a week without rain."
+  },
+  {
+   "q": "The air you breathe is held in place partly by iron churning 2,900 kilometres under your feet. Where does 'the Earth' stop and 'the sky' begin?",
+   "kind": "deep",
+   "hint": "Trace one oxygen atom from a leaf, into the air, into a sea, into a rock."
+  },
+  {
+   "q": "The Earth's thermostat works over lakhs of years, and people have changed the air in about 270. Whose job is it to steady the climate on a timescale the rocks cannot manage?",
+   "kind": "big",
+   "hint": "Think about who caused the change, who is harmed, and who is able to act."
+  },
+  {
+   "q": "Cyanobacteria filled the air with oxygen and poisoned most other microbes of their time. People are filling it with carbon dioxide. Is there a difference between the two?",
+   "kind": "big",
+   "hint": "Ask what each knew, and what each could choose."
+  },
+  {
+   "q": "If a far planet's air shows a gas that only life makes on the Earth, how sure would you need to be before telling the world that life has been found?",
+   "kind": "big",
+   "hint": "Think about what happens to trust if the claim turns out wrong, and what is lost by waiting."
+  },
+  {
+   "q": "If Mars has microbes under its ground, do they have a right to their planet?",
+   "kind": "big",
+   "hint": "Ask whether a right depends on size, on cleverness, or on something else."
+  },
+  {
+   "q": "We know one planet with life. Can anything about life in general be learned from a single example?",
+   "kind": "deep",
+   "hint": "Imagine describing 'animals' after seeing only one cat."
+  }
+ ],
+ "story": {
+  "title": "The Pot That Whistles",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a guesthouse kitchen in Leh, Ladakh. Kayal, Stanzin and Dolma are imagined. What is real: at Leh's height water boils at about 88 degrees Celsius, so dal and rice cook slowly in an open pot and pressure cookers are widely used, glaciers above many Ladakhi villages are shrinking, and villagers build cones of winter ice, called ice stupas, to store water for spring. The three pots are Kayal's own way of picturing Venus, Mars and the Earth, and like any likeness it fits in some ways and not in others.",
+  "text": [
+   "The dal had been on the stove for an hour, and it was still hard.",
+   "Kayal poked a grain with the spoon and frowned. She was ten, from Nagapattinam on the Tamil coast, and she had come to Leh for a week with her school's science club. At home, dal took twenty-five minutes. She had offered to cook dinner for the guesthouse to show that she could. Now eleven people were waiting, and the dal sat in its open pot, bubbling hard and doing nothing.",
+   "'It is boiling,' she said. 'Look at it. It has been boiling the whole time.'",
+   "Stanzin, who was eight and whose aunt ran the guesthouse, climbed on a stool to look. 'Ane Dolma never uses that pot for dal,' he said. 'She says that pot is for people who have all day.'",
+   "Dolma came in from the yard with a bucket and took in the scene at a glance. She did not laugh. She put her finger near the steam. 'It boils, yes. But here, boiling is not hot enough. You are three and a half kilometres up. There is less air sitting on the water, so the water gives up and turns to steam early. At your sea it boils at a hundred degrees. Here, eighty-eight. Your dal wants more than that.'",
+   "She took a pressure cooker from the shelf, tipped the dal in, locked the lid and set the weight on top. 'This pot keeps its steam. The steam presses on the water, and the water gets hotter before it can boil. A hundred and twenty.'",
+   "Kayal sat down on an upturned crate. In her bag was a notebook, and in the notebook was a table she had copied the night before. She pulled it out. 'Mars. Air pressure less than one hundredth of ours. Venus. Ninety-two times ours.' She looked at the open pot, still steaming on the back burner. 'That one is Mars. No lid. Everything it has goes out of the top. It will boil dry and never cook anything.'",
+   "'What is Venus?' asked Stanzin.",
+   "'A cooker with the weight welded on,' said Kayal. 'And the flame on high. Nothing gets out. It just gets hotter.'",
+   "'That one explodes,' said Dolma. 'I have seen it happen. The ceiling in my mother's kitchen had dal on it for a year.'",
+   "The cooker on the stove began to tremble. Then the weight lifted, and a jet of steam shot out with a shriek. Stanzin put his hands over his ears. The weight dropped back, and the kitchen was quiet.",
+   "Kayal stared at it. 'And that is the Earth.'",
+   "'Why?' said Dolma.",
+   "'Because it does that. It gets too hot inside, so it lets a little out, and then it closes again. Our teacher said the Earth has something like it. When the Earth heats up, there is more rain, and rain washes the heat-trapping gas out of the air into the rocks. Then it cools. When it cools too much, volcanoes put the gas back.' She watched the weight. 'It keeps itself in between.'",
+   "The cooker shrieked again. Dolma turned the flame down a little, without looking, the way a person scratches an ear.",
+   "'Your Earth is a clever pot,' she said. 'How fast is its whistle?'",
+   "Kayal checked her notebook. 'Lakhs of years.'",
+   "'Hm.' Dolma wiped her hands. 'When I was his age, the ice above our village came down to the big rock. Now it stops far above. In spring the stream is late, and the barley waits. So in winter we lead water down pipes and let it freeze into a tall cone, taller than this house, and it melts slowly when we need it. Nobody told us to wait lakhs of years.'",
+   "'The whistle is too slow,' said Kayal.",
+   "'The whistle is the right speed for a mountain,' said Dolma. 'It was never set for people who turn the flame up this fast.'",
+   "Stanzin looked from the cooker to his aunt's hand, which had turned the knob. 'But you turned it down,' he said. 'The pot did not do that. You did.'",
+   "Nobody said anything for a moment.",
+   "'On Mars and Venus,' said Kayal slowly, 'there is nobody in the kitchen.'",
+   "'So far as we know,' said Dolma. She lifted the weight with a spoon to let the last steam out, and opened the lid. The dal was soft. 'Eleven people,' she said. 'Go and call them.'"
+  ],
+  "epiphany": "A livable planet is like a pot that lets off pressure and closes again, steadying itself between too hot and too bare. The Earth's steadying works at the pace of mountains. People have changed the flame far faster than that, and people are also the only ones in the kitchen with a hand on the knob.",
+  "ask": [
+   "Kayal called the open pot Mars and the welded cooker Venus. In what ways does each likeness fit, and where does it stop fitting?",
+   "Dolma said the Earth's whistle 'is the right speed for a mountain'. What did she mean?",
+   "Stanzin noticed that the pot did not turn the flame down. Dolma did. What do you think he was beginning to understand?"
+  ],
+  "art": [
+   "A girl frowning into an open steel pot of bubbling dal on a gas stove in a mountain kitchen, with a small boy on a stool beside her and snowy peaks through the window.",
+   "A pressure cooker on the stove with a jet of steam shooting from its weight, the boy covering his ears and a woman calmly reaching for the knob.",
+   "Through the kitchen window, a tall cone of ice standing in a brown field below a mountain whose glacier ends high up."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1950s, many astronomers pictured Venus as a warm, wet twin of the Earth. In 1918 the chemist Svante Arrhenius described it as covered in swamps. The idea was reasonable: Venus is the Earth's size, a little nearer the Sun, and wrapped in cloud, which people took for water. Mars, through small telescopes, seemed to show seasons, and Percival Lowell drew canals on it around 1900. In 1956 radio astronomers led by Cornell Mayer measured microwaves from Venus and found it far hotter than expected. In 1960 Carl Sagan explained the heat by a carbon dioxide greenhouse. Mariner 2 flew past in 1962 and confirmed a hot surface, and Venera 7 landed in 1970 and measured it. For Mars, Mariner 4 in 1965 showed craters and air a hundred times thinner than hoped. Then Mariner 9 in 1971 photographed dry river valleys. In 1978 Pioneer Venus found the heavy hydrogen that showed Venus had lost water. In 2014 MAVEN and India's Mangalyaan began to study how Mars loses air.",
+  "who": "Svante Arrhenius, Percival Lowell, Cornell Mayer, Carl Sagan, the Venera and Mariner teams, the Pioneer Venus team, the MAVEN and Mangalyaan teams",
+  "when": "1918 to 2014",
+  "wrong_idea": "Venus is a warm, wet world like a hotter Earth, and Mars is a cooler one with water and perhaps plants. It fitted what telescopes showed: clouds on one and changing markings on the other. Radio measurements and spacecraft showed a furnace and a frozen desert."
+ },
+ "roots": {
+  "context": "We have been learning how a planet keeps or loses its air and water. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Small World Test, heat crossed the surface of each ice lump, and the smallest lump changed all the way through first. A planet's inner heat leaks out through its surface in the same way. Mars is small, and its inside went quiet long ago. The Earth is big enough to be still hot inside, and that heat drives the volcanoes and the moving iron that help keep our air. So the air you breathe is kept partly by the deep inside of the Earth.",
+   "habit": "We speak of the sky above and the ground below as two separate places, and of air as something that simply sits on top of the Earth. The planets show that a world's air depends on its core, its rock, its seas and its living beings, all working at once.",
+   "evidence": "The smallest ice lump vanished several times sooner than the largest, in the same water. Mars, with a tenth of the Earth's mass, has no planet-wide magnetic field, no active volcanoes and less than a hundredth of the Earth's air pressure."
+  },
+  "three": {
+   "who_am_i": "Each breath you take holds oxygen made by living beings, in air held by the Earth's gravity and stirred by its inner heat. You breathe out carbon dioxide that rain will one day carry into rock. You are not a visitor standing on a planet. You are one of the ways the planet's air moves.",
+   "what_is_life": "Life on the Earth did not find a ready home. Cyanobacteria made the oxygen, and plants speed the eating of rock that steadies the climate. Living beings and their world have shaped each other for about 400 crore years, and are still doing so.",
+   "what_is_this_world": "Venus and Mars show that a planet is a balance kept going, and that the balance can be lost. On the Earth, core, rock, sea, air and life hold one another up. Take one away, and the others change."
+  },
+  "thread": "Follow a single atom of carbon. It is in the air, then in a raindrop, then in a river, a shell, a sea-floor rock, a volcano, and the air again. On the way it may pass through a leaf and through you. No part of this loop belongs only to the sky, the sea, the rock or the living. This is what the measurements show, and it points somewhere. A world is one activity, and a self is a place where that activity happens for a while. Consciousness is the ground of the whole activity, and each being is that ground meeting itself. Many scientists stop before this last step, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad 2.1",
+    "teaching": "From the Self arose space. From space arose air, from air fire, from fire water, and from water earth. From earth came plants, from plants food, and from food the person.",
+    "link": "The sage gives a chain in which each thing rests on the one before, down to a single source. The lesson's science gives a loop instead of a chain: air, water, rock and life each resting on the others. Both refuse to treat a person as standing apart from the elements."
+   },
+   {
+    "source": "Thirukkural 20, by Thiruvalluvar",
+    "teaching": "Without water, the life of the world cannot go on for anyone, whoever they may be. And without rain from the sky, that flow of water does not come.",
+    "link": "Thiruvalluvar ties every life to water, and water to the sky. Mars has shown how exactly true this is: when the air went, the liquid water went with it."
+   },
+   {
+    "source": "Marcus Aurelius, Meditations, book 4, section 40",
+    "teaching": "Think of the universe always as one living being, with one substance and one soul. See how all things work together to cause all that happens, and how closely they are woven.",
+    "link": "The Roman emperor wrote this as advice to himself. Lovelock and Margulis proposed something like it for one planet, as a claim that could be tested. Scientists still argue about how far it is true."
+   }
+  ],
+  "science": [
+   {
+    "text": "The oxygen in the Earth's air was made by living beings, and the long-term level of carbon dioxide is set by a cycle that joins air, rain, rock, sea and volcanoes.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether living beings actively keep their planet livable, or have only been lucky so far.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The Earth scientist Toby Tyrrell, in a study of 2020, and others who think as he does",
+   "view": "The Earth's long livable history may be mostly good luck. If the same planet were run a thousand times with small random changes, it would stay livable in only a few runs. We find ourselves on a lucky planet because nobody is alive on the unlucky ones to ask. Seeing wholeness or purpose in it is a mistake of looking backwards."
+  },
+  "practice": {
+   "title": "One breath, traced",
+   "mins": 3,
+   "say": "Sit near a potted plant or a window where you can see a tree. Breathe in slowly and think: this oxygen was given out by a leaf or by a tiny being in the sea. Breathe out slowly and think: this carbon dioxide may be taken in by a leaf, or washed by rain into a stone. Do this for five breaths. Then put a palm flat on the floor for a few breaths and remember that there is moving iron far below, and that it has something to do with the air you just breathed.",
+   "kid": "Sit near a plant. Breathe in slowly. This oxygen came from a leaf, or from a tiny being in the sea. Breathe out slowly. A leaf may take this in, or rain may wash it into a stone. Do five breaths. Then put your palm on the floor. Far below, hot iron is moving. That helps keep your air."
+  },
+  "ask": [
+   "If your breath, the rain and the rocks are one loop, where in the loop are you?",
+   "Venus and Mars have nobody to tend them, so far as we know. What does it mean that the Earth has beings who can notice its air changing?",
+   "Is the Earth lucky, or is the Earth good at staying livable? What would you need to find out to tell?"
+  ],
+  "art": "A child sitting cross-legged with one palm on the floor beside a potted plant, with a faint loop of arrows passing through the child's breath, the plant, a rain cloud, a rock and a small volcano."
+ },
+ "open_questions": [
+  {
+   "q": "Did Venus ever have oceans?",
+   "why_open": "The heavy hydrogen in its air shows that water was lost, and not whether it was ever liquid. Models give both answers. Spacecraft planned for the 2030s will measure rare gases that record the planet's early history."
+  },
+  {
+   "q": "How was young Mars warm enough for rivers, when the young Sun was about a quarter dimmer than today?",
+   "why_open": "Carbon dioxide alone does not seem to trap enough heat in the models. Extra gases such as hydrogen or methane, clouds, or short warm spells after impacts and eruptions have each been proposed, and none is agreed."
+  },
+  {
+   "q": "Does a magnetic field help a planet keep its air?",
+   "why_open": "Loss rates measured at the Earth, Venus and Mars are alike, which suggests not. But the young Sun was stormier, and nobody can measure what happened then. No rocky exoplanet's field has been measured, so the idea cannot yet be tested on other worlds."
+  },
+  {
+   "q": "Can a rocky planet close to a red dwarf star keep any air at all?",
+   "why_open": "The first three measured appear bare. Planets farther from their stars, where water could be liquid, are fainter and are still being observed. Red dwarfs are the most common stars, so the answer decides how many livable worlds there may be."
+  },
+  {
+   "q": "Is any gas a sure sign of life?",
+   "why_open": "Each gas proposed so far, including oxygen, methane, phosphine and dimethyl sulphide, has turned out to have some way of forming without life. Scientists now look for groups of gases together, and they do not agree on what would count as proof."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, say where science runs out, India first, women and underdogs credited, state real difficulties without fear"
+  ],
+  "science": [
+   "NASA, ESA and ISRO mission pages for Venera, Mariner, Pioneer Venus, Mars Global Surveyor, Curiosity, Perseverance, MAVEN, the Mars Orbiter Mission and the James Webb Space Telescope",
+   "Eunice Foote, 'Circumstances Affecting the Heat of the Sun's Rays', American Journal of Science and Arts, 1856, and John Tyndall's papers of 1859 to 1861",
+   "Carl Sagan's 1960 work on the Venus greenhouse, and Donahue and others on heavy hydrogen at Venus (Science, 1982)",
+   "Way and others (2016) and Turbet and others (Nature, 2021) on whether early Venus had oceans",
+   "Jakosky and others on Mars's atmospheric loss measured by MAVEN (Science, 2015 and 2018), and Gunell and others, 'Why an intrinsic magnetic field does not protect a planet against atmospheric escape', Astronomy and Astrophysics, 2018",
+   "Walker, Hays and Kasting, 'A negative feedback mechanism for the long-term stabilization of Earth's surface temperature', Journal of Geophysical Research, 1981",
+   "Lovelock and Margulis, 'Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis', Tellus, 1974, and criticisms by Doolittle (1981), Dawkins (1982), Ward (2009) and Tyrrell (2020)",
+   "Intergovernmental Panel on Climate Change, Sixth Assessment Report, and Goldblatt and Watson, 'The runaway greenhouse: implications for future climate change', 2012",
+   "Charbonneau and others on sodium in HD 209458 b (2002), the JWST early-release team on carbon dioxide in WASP-39 b (Nature, 2023), and Vidal-Madjar and others on escaping hydrogen (Nature, 2003)",
+   "Fulton and others on the gap in planet sizes (2017), and Owen and Wu (2013)",
+   "Greene and others and Zieba and others on TRAPPIST-1 b and c (Nature, 2023)",
+   "Madhusudhan and others on K2-18 b (2023 and 2025), and the independent re-analyses published in 2025",
+   "Pineda and Villadsen on radio bursts from YZ Ceti (Nature Astronomy, 2023)",
+   "Jakosky and Edwards, 'Inventory of CO2 available for terraforming Mars', Nature Astronomy, 2018",
+   "Greaves and others on phosphine at Venus (Nature Astronomy, 2020), and the replies to it"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation needs ice frozen the night before, so the plan must show that lead time. It uses only tap water at room temperature and a freezer: no hot water, no flame, no mains electricity handled by the child. A grown-up cuts the balloons off the ice with scissors. Wipe up spilt water so nobody slips, and keep balloon pieces away from children under 5. Use the melt water for plants afterwards. Never look at the Sun. The parts on the Earth's changing climate are stated factually, without fear and without false comfort. Living beings, including cyanobacteria and other microbes, are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined.",
+  "main_investigation": "The Small World Test. The evening before, the child and a grown-up fill three round balloons with water measured by spoon and cup: about 15 millilitres (one tablespoon), about 60 millilitres (four tablespoons) and about 240 millilitres (one cup). The balloons are knotted and frozen overnight on a plate. If the freezer has room, a second set of three is made, so that the test can be run twice, because one run can be a fluke. Next day a grown-up cuts the balloons away. The child fills a bucket or tub with at least 8 litres of tap water at room temperature, so that the ice hardly cools it. Before starting, the child is told that the big lump holds 16 times as much ice as the small one, and guesses: will the big one last 16 times as long? The child says why. All three lumps are put into the tub at the same moment. The child checks every 2 minutes, without stirring, and writes down the time at which each lump has completely gone. Expected: the small lump should vanish first, usually within 5 to 12 minutes. The middle lump should take roughly twice as long as the small one, and the big lump roughly 3 to 6 times as long. That is far less than 16 times. The child works out the minutes each lump lasted for each tablespoon of water in it, and should find that the small lump changed fastest for its size. The child then explains that heat passes through a surface, that a small lump has more surface for its amount of ice, and that a small planet such as Mars loses its inner heat sooner for the same reason. In the tub the heat flows into the ice. In a planet it flows out. The rule about size and surface is the same both ways. About 45 to 60 minutes of watching, with gaps for other things, plus the night of freezing. The child does not know the ratio beforehand. Backup: if there are no balloons, freeze the three amounts in a steel spoon rest or small lid, a small katori and a steel tumbler, and loosen each with a little tap water. The shapes then differ, so say so, and the pattern should still hold. If there is no freezer, buy ice from a shop and break it into one small, one middle and one large lump, weighing them on a kitchen scale if there is one. In cold weather the times will be longer: use a larger tub and check every 5 minutes.",
+  "verify": [
+   "Venus 12,104 km, Earth 12,756 km, Mars about half the Earth's width; surface temperatures about 465, 15 and minus 60 degrees Celsius; Mercury's day side about 430; sunlight at Venus about twice and at Mars under half the Earth's.",
+   "More than 6,000 confirmed exoplanets by 2025.",
+   "Earth without greenhouse gases about minus 18 degrees Celsius, with them about 15; carbon dioxide about 4 parts in 10,000.",
+   "Eunice Foote's 1856 experiment, that her paper was read by a man (Joseph Henry) and was overlooked for about 150 years; Tyndall from 1859.",
+   "Venus's air about 96% carbon dioxide and 92 times the Earth's pressure ('as much as the sea a kilometre down'); sulphuric acid clouds; 243-day spin; 1950s radio measurements; Sagan 1960; Venera 7 in 1970 (about 20 minutes on the surface); Venera 13 in 1982, about two hours; ISRO's Venus mission approval and 2028 plan.",
+   "Pioneer Venus 1978: heavy hydrogen about 100 times the Earth's or more.",
+   "The two families of early-Venus models (NASA Goddard Institute for Space Studies from 2016, Geneva-led study 2021) and 'perhaps 200 crore years' of possible seas; Greaves's 2020 phosphine report.",
+   "Mars: pressure under one hundredth of the Earth's, about minus 60 degrees Celsius, river and lake features older than 300 crore years; Curiosity at Gale since 2012; Perseverance at Jezero since 2021; Olympus Mons about 22 km.",
+   "Water boils at about 88 degrees Celsius at Leh (about 3,500 m) and about 120 in a pressure cooker; water's behaviour at Mars's pressure; liquid water above 250 degrees at Venus's pressure.",
+   "Solar wind about 400 km per second; MAVEN and Mangalyaan arriving within two days in September 2014; Mars losing about 100 grams per second; Mangalyaan's cost of about 450 crore rupees and 'first country to reach Mars orbit on its first try'; the roles of Nandini Harinath and Ritu Karidhal; the sum that 100 grams a second over 100 crore years exceeds Mars's present air.",
+   "Earth's outer core begins about 2,900 km down; magnetic field for at least 350 crore years; animals that sense the field.",
+   "Mars Global Surveyor's 1997 finding of magnetised crust; field lost about 400 crore years ago; Mars about a tenth of the Earth's mass.",
+   "Escape speeds: Earth 11.2, Venus 10.4, Mars 5.0 km per second; Gunell and others 2018; Bruce Jakosky as MAVEN's leader.",
+   "Liquid water on the Earth for about 400 crore years; Walker, Hays and Kasting 1981.",
+   "Oxygen 21%; the rise of oxygen from about 240 crore years ago; Lovelock 1965; Lovelock and Margulis 1974; Doolittle and Dawkins; Ward 2009; Tyrrell 2020; Atharva Veda 12.1.12 (check verse number and wording).",
+   "Carbon dioxide about 280 parts per million before 1750 and above 420 now; heating of more than 1 degree Celsius; Venus's air holding about two lakh times the Earth's carbon dioxide; Sun's brightening and the 100 crore year figure; the monitoring station at Hanle; Hansen 2009 and the later calculations (Goldblatt and Watson 2012).",
+   "Sodium on HD 209458 b (observed 2001, David Charbonneau); carbon dioxide on WASP-39 b (2022), about 700 light-years; 'less than 1 part in 10,000'.",
+   "Hydrogen tail seen in 2003; the radius gap at about 1.5 to 2 Earth widths (Benjamin Fulton, 2017); Owen and Wu 2013.",
+   "TRAPPIST-1 at about 40 light-years with seven planets; 2023 results for planets b (day side about 230 degrees Celsius) and c; LHS 3844 b in 2019.",
+   "K2-18 b: about 124 light-years, 2.6 Earth widths, nearly 9 Earth masses; the 2023 and 2025 reports; Nikku Madhusudhan's engineering degree from Varanasi; the 2025 re-analyses; dimethyl sulphide on a comet (2024).",
+   "YZ Ceti radio bursts (2023); the Giant Metrewave Radio Telescope's exoplanet searches; the Neptune-sized planet with a possible field (HAT-P-11 b).",
+   "Jakosky and Edwards 2018 and 'about 7 parts in 100 of the Earth's pressure'; Robert Zubrin's and Carl Sagan's positions.",
+   "Agreed items: 'Snowball Earth' glacial rocks about 70 crore years old with cap limestones; last magnetic reversal about 7.8 lakh years ago; MAVEN's March 2015 storm result (about ten times).",
+   "How we found out: Arrhenius 1918, Lowell about 1900, Cornell Mayer 1956, Mariner 2 in 1962, Mariner 4 in 1965, Mariner 9 in 1971.",
+   "Taittiriya Upanishad 2.1, Thirukkural 20 and Marcus Aurelius, Meditations 4.40: check each paraphrase against a trusted translation.",
+   "Faint young Sun 'about a quarter dimmer'.",
+   "Expected results of the Small World Test with real balloons and tap water in warm and cool rooms, including the melt times and the ratio between the largest and smallest lumps."
+  ],
+  "flashcard_words": [
+   "planet", "exoplanet", "atmosphere", "air pressure", "infrared", "energy", "greenhouse effect", "greenhouse gas", "carbon dioxide", "water vapour", "methane", "sulphuric acid", "feedback", "runaway greenhouse", "evaporate", "hydrogen", "deuterium", "molecule", "delta", "rover", "boiling point", "pressure cooker", "solar wind", "charged particle", "magnetic field", "core", "outer core", "aurora", "compass", "escape speed", "gravity", "mass", "weathering", "limestone", "volcano", "carbonate-silicate cycle", "thermostat", "oxygen", "cyanobacteria", "microbe", "Gaia hypothesis", "natural selection", "fossil fuel", "climate", "light-year", "wavelength", "spectrum", "red dwarf", "flare", "radius gap", "dimethyl sulphide", "radio wave", "terraforming", "glacier"
+  ]
+ }
+}
