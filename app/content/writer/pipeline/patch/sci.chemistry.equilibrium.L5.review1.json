@@ -1,0 +1,129 @@
+{
+ "unit": "sci.chemistry.equilibrium.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Does a balance always land halfway? Look at the tumblers. The opening of the wide straw is about 4 times as big as the opening of the thin straw (it is about twice as wide across). For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. The starting point does not. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Each reaction has its own settling point at a given temperature. Chemists measure it and write it as one number."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions, and one of the products is acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts. The sea becomes slightly more acid. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 26 to 30 parts in every 100 more acid. The sea is still on the basic side of neutral."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Two Straw Transfer you did the same thing in every round. In the first round, tumbler A lost about 8 millilitres. In each later round A lost less. After about sixty rounds the level of A no longer fell, though you were moving water as busily as before. The same steady action gave a big change, then a small change, then none, because B was sending back a larger amount each round."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.why",
+   "value": "That drop is about 26 to 30 parts in every 100 more acidity."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "If you pass salt pans on a coast road, look for the squares of different colours. Each one is a different stage of the same drying."
+  },
+  {
+   "op": "set",
+   "path": "warmup.1.a",
+   "value": "A water queue at school. Children join the back and leave the front, and nobody stands still."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "1. Ask a cook about a sauce being boiled down. Keep away from the stove. 2. Ask why pickles are kept under oil and why rice is kept dry."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "The child only asks questions and keeps away from the stove. Nothing here is cooked, heated or boiled by the child."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.say",
+   "value": "Write the date and time on a slip of paper and stick it on the lid."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "1. A grown-up pours about half a litre of plain tap water into the jug. 2. Stir in table salt a spoon at a time, waiting until each spoon has gone. 3. Stop when a spoonful stays on the bottom after two minutes of stirring. 4. Let it stand for ten minutes, then pour the clear part through the filter into the jar."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.parent",
+   "value": "Plain tap water is used, with no heating, no boiling water and no stove. Salt dissolves about as well in cool water as in warm, so nothing is lost. About 180 grams of table salt are needed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials",
+   "value": [
+    {
+     "item": "a clean glass jar with a lid, about 600 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a lump of rock salt (sendha namak), about the size of a thumb tip, 5 to 10 grams",
+     "qty": 1,
+     "buy": "b-rocksalt"
+    },
+    {
+     "item": "table salt, about 250 grams",
+     "qty": 1
+    },
+    {
+     "item": "plain tap water, about half a litre",
+     "qty": 1
+    },
+    {
+     "item": "a jug or a large tumbler",
+     "qty": 1
+    },
+    {
+     "item": "a kitchen scale that reads to 1 gram, or a pocket scale",
+     "qty": 1,
+     "buy": "b-scale"
+    },
+    {
+     "item": "tweezers or a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a ruler marked in millimetres",
+     "qty": 1
+    },
+    {
+     "item": "squared paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a coffee filter or a clean thin cloth",
+     "qty": 1,
+     "buy": "b-filter"
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0",
+   "value": {
+    "item": "tall straight-sided glasses about 5 centimetres across (the narrower the better), the same size",
+    "qty": 2,
+    "buy": "b-tumblers"
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If the wide straw will not hold its water when lifted, keep it upright, press the finger on firmly and lift slowly. If it still lets the water slide out, hold two juice straws together with a rubber band as the wide straw, and use one juice straw as the thin one. Then k is about 2, and B will settle about twice as high as A, which is just as good a test."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Whether a 12 millimetre bubble-tea straw holds its water when lifted with a finger on top (a backup with two juice straws is given), and whether a thumb-tip lump of rock salt changes shape visibly in three days in plain tap water."
+  }
+ ]
+}

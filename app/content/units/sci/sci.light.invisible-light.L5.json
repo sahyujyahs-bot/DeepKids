@@ -15,7 +15,7 @@
   "You will be able to explain what a wavelength is, and name the seven parts of the electromagnetic spectrum in order.",
   "You will be able to say why a hotter thing gives out light of shorter wavelength, and what each kind of light shows in the sky.",
   "You will be able to explain why some telescopes work from the ground, some from high dry mountains and some only from space.",
-  "You will be able to show with a pinhole that a narrower opening gives a more blurred view, and use this to explain why radio dishes are huge.",
+  "You will be able to show with a pinhole that a narrower opening gives a more blurred view. You will use this to explain why radio dishes are huge.",
   "You will be able to explain how separate dishes far apart can work as one very wide telescope.",
   "You will be able to name India's telescopes and the kind of light each one reads.",
   "You will find out who made the first discoveries in invisible light, including people who were left out of the credit.",
@@ -63,7 +63,7 @@
   {
    "concept": "Visible light is one small part of a huge family, the electromagnetic spectrum, that runs from radio waves to gamma rays",
    "status": "defined",
-   "definition": "The electromagnetic spectrum is the whole family of light, set in order of wavelength. From longest to shortest the parts are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.",
+   "definition": "The electromagnetic spectrum is the whole family of light, set in order of wavelength. Radio waves are the longest. Then come microwaves, infrared, visible light, ultraviolet and X-rays. Gamma rays are the shortest.",
    "description": "Infrared and ultraviolet were only the nearest neighbours. In the 1860s James Clerk Maxwell in Britain worked out what light is. A light wave is a ripple of electric and magnetic forces travelling together. His sums showed that such ripples could have any wavelength at all. So far longer and far shorter ones should exist. He was right. Radio waves can be as long as a cricket ground or as short as your hand. Microwaves run from about a millimetre up to the length of a school ruler. Infrared comes next, then the thin band we can see, then ultraviolet. X-rays have wavelengths about the size of an atom. Gamma rays are shorter still. All seven are the same thing, differing only in wavelength.",
    "examples": [
     "FM radio waves are about 3 metres long. The waves in a microwave oven are about 12 centimetres long.",
@@ -129,7 +129,7 @@
    "examples": [
     "A layer of ozone gas, about 15 to 35 kilometres up, absorbs most of the Sun's harmful ultraviolet.",
     "The Kodaikanal Solar Observatory in Tamil Nadu, about 2,300 metres up, has photographed the Sun since 1899. Its staff use special instruments, and nobody looks at the Sun directly.",
-    "We use the word 'space' for the region beyond the air. Science has no final definition of what space itself is."
+    "We use the word 'space' for the region beyond the air. Science has no final definition of space, and physicists still argue about whether space is a thing or only the distances between things."
    ],
    "perspectives": [],
    "one_view": "How much of each wavelength the air absorbs has been measured from the ground, from balloons and from satellites, and is agreed.",
@@ -178,7 +178,7 @@
    "concept": "Radio astronomy began with a hiss on a telephone line, a dish in a back garden, and a physicist who was made to leave her job",
    "status": "defined",
    "definition": "Radio astronomy is the study of the sky by the radio waves that reach us from it. It began in the 1930s.",
-   "description": "For thousands of years astronomy used only the visible window. The radio window was opened by accident. In 1932 Karl Jansky, an engineer in the United States, was hunting for the cause of a hiss on telephone calls sent by radio across the ocean. One part of the hiss rose and fell once a day, in step with the stars and not with the Sun. It came from the centre of the Milky Way. Few astronomers took notice. In 1937 Grote Reber, a radio engineer, built a dish 9 metres wide beside his house and mapped the radio sky himself. In Australia, in the 1940s, the physicist Ruby Payne-Scott worked out how to study radio bursts from the Sun. She helped make the first observations using the method of joined aerials that radio astronomy now depends on.",
+   "description": "For thousands of years astronomy used only the visible window. The radio window was opened by accident. In 1932 Karl Jansky, an engineer in the United States, was hunting for the cause of a hiss. It spoiled telephone calls sent by radio across the ocean. One part of the hiss rose and fell once a day, in step with the stars and not with the Sun. It came from the centre of the Milky Way. Few astronomers took notice. In 1937 Grote Reber, a radio engineer, built a dish 9 metres wide beside his house and mapped the radio sky himself. In Australia, in the 1940s, the physicist Ruby Payne-Scott worked out how to study radio bursts from the Sun. She helped make the first observations using the method of joined aerials that radio astronomy now depends on.",
    "examples": [
     "Radio waves pass through cloud and are not drowned out by daylight, so a radio telescope works by day, by night and in the rain.",
     "Many early radio telescopes were built from radar sets left over from the Second World War.",
@@ -191,7 +191,7 @@
     },
     {
      "who": "Historians of Australian science",
-     "explanation": "They now count Ruby Payne-Scott among the founders of radio astronomy. The rule that married women had to leave public service ended her research career, and her work was little known for decades."
+     "explanation": "They now count Ruby Payne-Scott among the first radio astronomers. The rule that married women had to leave public service ended her research career, and her work was little known for decades."
     }
    ],
    "art": "A man in a back garden beside a nine-metre dish, a woman at a radio receiver with a chart of bursts from the Sun, and a telephone with jagged lines for a hiss.",
@@ -201,7 +201,7 @@
    "concept": "A radio dish gathers faint waves and bounces them to an aerial, where they make a tiny electric current",
    "status": "defined",
    "definition": "An aerial, or antenna, is a piece of metal in which a passing radio wave drives a tiny electric current. A dish is a curved reflector that gathers radio waves from a wide area onto the aerial.",
-   "description": "A radio telescope does not make a picture the way an eye does. Remember that a light wave is a ripple of electric and magnetic forces. Metal contains electrons, tiny charged particles that are free to move. When a radio wave passes over a metal rod, the electrons are pushed to and fro in step with the wave. That movement is a very small electric current. Electronic circuits strengthen it and record it. Radio waves from space are extremely weak. So the telescope needs a wide curved dish to collect them and bounce them all to one point. Because the waves are long, the dish does not have to be solid. Wire mesh reflects them as well as a mirror, so long as the holes are much smaller than the wavelength.",
+   "description": "A radio telescope does not make a picture the way an eye does. Remember that a light wave is a ripple of electric and magnetic forces. Metal contains electrons, tiny charged particles that are free to move. When a radio wave passes over a metal rod, the electrons are pushed to and fro in step with the wave. That movement is a very small electric current. Electronic parts strengthen it and record it. Radio waves from space are extremely weak. So the telescope needs a wide curved dish to collect them and bounce them all to one point. Because the waves are long, the dish does not have to be solid. Wire mesh reflects them as well as a mirror, so long as the holes are much smaller than the wavelength.",
    "examples": [
     "A dish for 21 centimetre waves can have holes a couple of centimetres wide. The mesh is light, and wind blows through it.",
     "A TV dish on a roof is a small radio telescope, pointed at a satellite about 36,000 kilometres up.",
@@ -230,7 +230,7 @@
   {
    "concept": "India built two of the world's great radio telescopes: a long trough on a hill at Ooty and thirty mesh dishes near Pune",
    "status": "defined",
-   "definition": "The Ooty Radio Telescope in Tamil Nadu and the Giant Metrewave Radio Telescope, called GMRT, near Pune are large radio telescopes designed and built in India by teams led by Govind Swarup.",
+   "definition": "India has two very large radio telescopes. One is at Ooty in Tamil Nadu. The other, called the GMRT, is near Pune. Teams led by Govind Swarup designed and built both in India.",
    "description": "Large dishes cost a great deal. In the 1960s Govind Swarup and his young team found a way that suited India. At Ooty, in the Nilgiri hills, they laid a curved trough of steel wires along a hillside. It is 530 metres long and 30 metres wide, and began work in 1970. The hill was chosen with care. Its slope is 11 degrees, the same as Ooty's distance north of the equator. So the trough lies parallel to the Earth's axis. Simply rotating the trough follows a star across the sky for hours. The GMRT, north of Pune, came next. It has thirty dishes, each 45 metres wide, made of wire mesh stretched on steel ropes. It began observing in the late 1990s and is used by astronomers from many countries.",
    "examples": [
     "The Ooty telescope has been used to study how distant radio sources twinkle as gas streaming from the Sun passes in front of them.",
@@ -255,9 +255,10 @@
    "perspectives": [
     {
      "who": "Ruby Payne-Scott, Lindsay McCready and Joseph Pawsey in Australia, 1946, and Martin Ryle in England",
-     "explanation": "The Australian team made the first interferometer observation in radio astronomy, of the Sun at dawn from a sea cliff. Ryle's group developed the method of combining many aerials, for which he shared the 1974 Nobel Prize."
+     "explanation": "The Australian team first used the method in radio astronomy. They watched the Sun rise from a sea cliff. Ryle's group learnt to combine many aerials, and he shared the 1974 Nobel Prize for it."
     }
    ],
+   "one_view": "Interferometry has been used since the 1940s and its results are checked against single large dishes, so no rival account exists.",
    "art": "Thirty dishes in a Y shape with dotted lines to one central computer, and a globe with small dishes on several continents linked by arcs.",
    "context": "This card shows how many separate telescopes can see as one, which gives radio astronomy sharp pictures."
   },
@@ -306,8 +307,8 @@
   {
    "concept": "Ultraviolet shows the hottest young stars, and India's AstroSat watches in ultraviolet, visible light and X-rays at the same moment",
    "status": "defined",
-   "definition": "AstroSat is India's first space observatory, launched by the Indian Space Research Organisation on 28 September 2015. Its five instruments observe one object in several kinds of light at once.",
-   "description": "On the other side of visible light lies ultraviolet. The hottest and youngest stars give out most of their light there. Where a galaxy glows in ultraviolet, stars have formed recently. The air stops ultraviolet, so the telescope must be in space. India's AstroSat carries an ultraviolet telescope, together with instruments for visible light and X-rays. They all look at the same object at the same time. That matters, because many things in the sky flicker. If a flare is seen in X-rays, astronomers can check what the ultraviolet did in the same second. In 2020 a team led by Kanak Saha in Pune reported that AstroSat had caught far-ultraviolet light from a galaxy called AUDFs01. That light had travelled for about 930 crore years.",
+   "definition": "AstroSat is India's first telescope satellite. ISRO launched it on 28 September 2015. Its five instruments watch one object in several kinds of light at once.",
+   "description": "On the other side of visible light lies ultraviolet. The hottest and youngest stars give out most of their light there. Where a galaxy glows in ultraviolet, stars have formed recently. The air stops ultraviolet, so the telescope must be in space. India's AstroSat carries an ultraviolet telescope, together with instruments for visible light and X-rays. They all look at the same object at the same time. That matters, because many things in the sky flicker. If a flare is seen in X-rays, astronomers can check what the ultraviolet did in the same second. In 2020 a team led by Kanak Saha in Pune reported that AstroSat had caught far-ultraviolet light from a galaxy called AUDFs01. That light had travelled for some 930 crore years.",
    "examples": [
     "A very hot star can look faint to the eye because most of its light is ultraviolet.",
     "AstroSat was planned to work for five years and was still observing after nine.",
@@ -334,13 +335,13 @@
    "context": "This card explains how an X-ray telescope can form a picture, and what X-rays show."
   },
   {
-   "concept": "Gamma rays, the shortest waves of all, come from the most violent events, and a telescope in Ladakh catches them by the blue flash they make in the air",
+   "concept": "Gamma rays come from the most violent events, and a telescope in Ladakh catches them by the blue flash they make in the air",
    "status": "defined",
-   "definition": "A gamma-ray burst is a flash of gamma rays lasting from less than a second to a few minutes, from an exploding or colliding star in a distant galaxy.",
+   "definition": "A gamma-ray burst is a flash of gamma rays from an exploding or colliding star in a distant galaxy. It lasts from less than a second to a few minutes.",
    "description": "Gamma rays have the shortest wavelengths and each packet of them carries the most energy. They were found in the sky by accident. In the 1960s the United States put up satellites named Vela to watch for secret tests of nuclear bombs, which give out gamma rays. In 1967 the satellites recorded a flash that came from deep space. The finding was published in 1973. Such bursts come from galaxies hundreds of crores of light-years away. Some mark the collapse of a very heavy star, and others the collision of two neutron stars. The air stops gamma rays. But a very energetic gamma ray striking the upper air sets off a shower of fast particles, and the shower gives a faint blue flash. India's MACE telescope at Hanle in Ladakh photographs those flashes.",
    "examples": [
     "The blue flash is called Cherenkov light, after Pavel Cherenkov, who studied it in 1934. It lasts a few thousand-millionths of a second.",
-    "In October 2022 a burst from about 240 crore light-years away was so bright that it overloaded detectors on several spacecraft.",
+    "In October 2022 a burst from some 240 crore light-years away was so bright that it overloaded detectors on several spacecraft.",
     "A single burst can release in seconds about as much energy as the Sun gives out in its whole life."
    ],
    "perspectives": [],
@@ -375,7 +376,7 @@
    "concept": "Not every messenger from space is light: ripples in space itself, and tiny particles, also bring news",
    "status": "defined",
    "definition": "A gravitational wave is a ripple in space, set off when very heavy objects speed up or collide. It travels at the speed of light and is not part of the electromagnetic spectrum.",
-   "description": "The spectrum is the whole family of light. But light is not the only thing that reaches us. Albert Einstein predicted in 1916 that when very heavy objects whirl round each other, space itself should ripple. On 14 September 2015 two detectors in the United States, together called LIGO, felt such a ripple. It came from two black holes that had merged about 130 crore years ago. Each detector has two tunnels 4 kilometres long, at right angles, with a laser beam in each. The ripple stretched one tunnel and squeezed the other by far less than the width of an atom. In 2017 two neutron stars collided. LIGO felt the ripple, and about two seconds later a satellite caught gamma rays from the same place.",
+   "description": "The spectrum is the whole family of light. But light is not the only thing that reaches us. Albert Einstein predicted in 1916 that when very heavy objects whirl round each other, space itself should ripple. On 14 September 2015 two detectors in the United States, together called LIGO, felt such a ripple. It came from two black holes that had merged some 130 crore years ago. Each detector has two tunnels 4 kilometres long, at right angles, with a laser beam in each. The ripple stretched one tunnel and squeezed the other by far less than the width of an atom. In 2017 two neutron stars collided. LIGO felt the ripple, and about two seconds later a satellite caught gamma rays from the same place.",
    "examples": [
     "After the 2017 event about 70 observatories turned to the same spot, and saw it in X-rays, ultraviolet, visible light, infrared and radio.",
     "India plans to build a LIGO detector at Aundha in the Hingoli district of Maharashtra. A detector far from the others helps to pin down where a ripple came from.",
@@ -442,7 +443,7 @@
    "concept": "Who decides where a telescope stands? A giant telescope planned for a sacred mountain has divided people",
    "status": "debated",
    "definition": "The best sites for telescopes are high, dry and dark. Some of them are on land that is sacred to the people who live there, and whether to build is argued.",
-   "description": "A telescope has to stand somewhere, and the best places are few. Mauna Kea is a volcano in Hawaii, about 4,200 metres high. The air above it is dry and steady, and the sky is very dark. It is also sacred to many Native Hawaiians, whose families have honoured the mountain for generations. About a dozen telescopes already stand on the summit. A far larger one, the Thirty Meter Telescope, was to be built there. India is one of its partners. When building was due to begin in 2015, and again in 2019, Native Hawaiian elders and many others sat on the road and would not move. They call themselves protectors. The telescope has not been built. Science alone cannot settle this argument.",
+   "description": "A telescope has to stand somewhere, and the best places are few. Mauna Kea is a volcano in Hawaii, about 4,200 metres high. The air above it is dry and steady, and the sky is very dark. It is also sacred to many Native Hawaiians, whose families have honoured the mountain for generations. About a dozen telescopes already stand on the summit. A far larger one, the Thirty Meter Telescope, was to be built there. India is one of its partners. Building was due to begin in 2015, and again in 2019. Each time, Native Hawaiian elders and many others sat on the road and would not move. They call themselves protectors. The telescope has not been built. Science alone cannot settle this argument.",
    "examples": [
     "Hanle in Ladakh was made a dark sky reserve in 2022. People in the villages there take part in running it and host visitors who come for the stars.",
     "Good radio sites have few people, and those who do live there are asked to limit phones and transmitters."
@@ -454,7 +455,7 @@
     },
     {
      "who": "Astronomers who support building there, some Native Hawaiians among them",
-     "explanation": "The telescope would see further and more sharply than any before it. They say Hawaiians have always studied the sky, and that the project can be built with care, with jobs and schooling shared."
+     "explanation": "The telescope would see further, and in finer detail, than any before it. They say Hawaiians have always studied the sky, and that the project can be built with care, with jobs and schooling shared."
     },
     {
      "who": "People who propose another site, such as La Palma in the Canary Islands",
@@ -472,7 +473,7 @@
   },
   {
    "text": "Dark clouds in visible-light photographs are full of young stars in infrared photographs of the same patch of sky.",
-   "evidence": "Teams in several countries have laid the two kinds of picture over each other for clouds such as those in the constellation Orion. The stars appear only in the infrared picture, and the same ones are found by different telescopes."
+   "evidence": "Teams in several countries have laid the two kinds of picture over each other. One such cloud is in the star pattern called Orion. The stars appear only in the infrared picture, and the same ones are found by different telescopes."
   },
   {
    "text": "The whole sky glows faintly in microwaves, almost equally in every direction.",
@@ -597,7 +598,7 @@
    "'Which one is the Crab?'",
    "'I have asked myself that for fifty years. Some of my friends say that if you add all the pictures, you have the Crab. Others say you only have a bigger picture, and the Crab is something else again.'",
    "'What do you say?'",
-   "'I say that every time we built a new kind of telescope, the sky showed us something nobody had guessed. So I do not think we have finished adding.'",
+   "'I say that every time we built a new kind of telescope, the sky showed us something nobody had guessed. So I doubt that we have finished adding.'",
    "The cloud was lifting off the hill. Thenmozhi made a small tube of her hand and looked through it at one tea bush, bright and exact. Then she opened her hand, and the whole wet valley came back.",
    "She turned towards the room where the dead star was still purring. It had been spinning like that before anyone built a telescope. It had been spinning when her grandmother's grandmother walked these hills. All that time the waves had fallen on Ooty like the rain, and nobody had known they were there.",
    "'What else is falling on us?' she said."
@@ -650,7 +651,7 @@
   ],
   "science": [
    {
-    "text": "The finest detail any instrument can show is set by the wavelength and the width of its opening, and separate telescopes can be combined to act as one opening.",
+    "text": "The finest detail any instrument can show is set by the wavelength and the width of its opening. Separate telescopes can be combined to act as one opening.",
     "status": "settled"
    },
    {
@@ -690,7 +691,7 @@
   },
   {
    "q": "Is there a messenger from space that we have no instrument for?",
-   "why_open": "Radio waves, X-rays, neutrinos and gravitational waves each arrived unnoticed until a detector existed. Nobody can rule out another kind, because we find only what we can build a detector for."
+   "why_open": "Radio waves fell on the Earth unnoticed until someone built a detector. So did X-rays and gravitational waves. Nobody can rule out another kind, because we find only what we can build a detector for."
   },
   {
    "q": "What is the unseen matter that holds galaxies together?",
@@ -745,6 +746,7 @@
    "Mohist pinhole passage and Kanada's tejas: paraphrase, needs a reader of the texts. Anekantavada and the elephant story are given without a text reference. Isha Upanishad 15 and Zhuangzi 17: paraphrase."
   ],
   "flashcard_words": [
+   "photon",
    "wave",
    "wavelength",
    "infrared",

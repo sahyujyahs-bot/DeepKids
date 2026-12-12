@@ -3,13 +3,8 @@
  "ops": [
   {
    "op": "set",
-   "path": "experiments.1.flow.2.do",
-   "value": "Hold a ruler across one end of the tray, with its edge just touching the water. Tap the edge up and down gently, 6 to 8 times each second. A line of ripples runs towards the gap. Watch the water behind the gap, and sketch what the ripples do. Try for about one minute, and repeat three times."
-  },
-  {
-   "op": "set",
-   "path": "explanations.10.examples.1",
-   "value": "No ripple on water goes slower than about 23 centimetres each second. So even the smallest ripples cross a puddle quickly."
+   "path": "explanations.4.examples.1",
+   "value": "Raindrops make ripples on a puddle that are only a few centimetres apart. A fingertip tapping a full tumbler makes ripples only a few millimetres apart."
   }
  ]
 }

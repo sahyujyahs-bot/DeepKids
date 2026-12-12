@@ -75,7 +75,7 @@ In the tumblers you can see your own hands moving the water. In a real reaction 
 ### Where a reaction settles is its own fact, and it is rarely halfway · *defined*
 **Definition:** Each reversible reaction, at a given temperature, settles at its own point. Chemists write that point as a number, called the equilibrium constant. It does not depend on which side you start from.
 
-Does a balance always land halfway? Look at the tumblers. The wide straw is about 4 times as wide inside as the thin straw. For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. The starting point does not. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Each reaction has its own settling point at a given temperature. Chemists measure it and write it as one number.
+Does a balance always land halfway? Look at the tumblers. The opening of the wide straw is about 4 times as big as the opening of the thin straw (it is about twice as wide across). For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. The starting point does not. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Each reaction has its own settling point at a given temperature. Chemists measure it and write it as one number.
 - e.g. Making ammonia from nitrogen and hydrogen settles well short of finished, which is why factories struggle with it.
 - e.g. Chalk in water settles almost at the start, because very little chalk dissolves.
 - e.g. A reaction that makes a fruity-smelling substance called an ester, from an acid and an alcohol, settles with roughly two-thirds turned into product.
@@ -156,7 +156,7 @@ Your body uses a tipped balance with every breath. Haemoglobin is the substance 
 ### The sea holds a balance that people have pushed · *defined*
 **Definition:** Carbon dioxide from the air dissolves in sea water and takes part in a chain of reversible reactions. Adding more carbon dioxide to the air shifts the chain, and the sea turns slightly more acid.
 
-The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions, and one of the products is acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts. The sea becomes slightly more acid. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 30 parts in every 100 more acid. The sea is still on the basic side of neutral.
+The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions, and one of the products is acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts. The sea becomes slightly more acid. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 26 to 30 parts in every 100 more acid. The sea is still on the basic side of neutral.
 - e.g. Ships and buoys have measured this fall for decades.
 - e.g. Shells and corals are built of the chalky substance found in limestone, which dissolves more easily in more acid water. The coral reefs of the Gulf of Mannar, off the Thoothukudi coast, are built of it.
 - e.g. Researchers such as Joan Kleypas warned in 1999 that this shift would make reef building harder for corals.
@@ -209,7 +209,7 @@ A rule in words is quick to use, and words can mislead. Le Chatelier's rule give
 ## Roots
 You have seen that a still-looking thing can be busy both ways at once, and that a push moves it only part of the way. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Two Straw Transfer you did the same thing in every round. In the first round, tumbler A lost about 8 millilitres. In each later round A lost less. After about sixty rounds A lost nothing, though you were moving water as busily as before. The same steady action gave a big change, then a small change, then none, because B was sending back a larger amount each round.  
+**Deep truth.** In the Two Straw Transfer you did the same thing in every round. In the first round, tumbler A lost about 8 millilitres. In each later round A lost less. After about sixty rounds the level of A no longer fell, though you were moving water as busily as before. The same steady action gave a big change, then a small change, then none, because B was sending back a larger amount each round.  
 *Habit it breaks:* We expect a steady push to keep giving a steady change for as long as we keep pushing. That habit leaves out what the push itself builds up on the other side.  
 *Evidence:* In the Two Straw Transfer the wide straw lifts about 8 millilitres out of A in the first round. The amount falls every round as A gets lower and B gets higher. After about sixty rounds, the level of A stops dropping, with B about four times as high.
 
@@ -360,6 +360,7 @@ The question was: if the sun stopped, and the rain stopped, and nothing came in 
   *Parent does:* 1. Dip the wide straw to the bottom of A, finger on top, lift, and tip it into B. Do this three times. Mark the level in B. 2. Tip all of it back into A. 3. Now do the same with the thin straw, counting how many dips it takes to reach your mark. 4. Divide that count by three. Call the answer k. Write down the starting level of A and write 0 for B.  
   *Parent says:* If k is about 4, the wide straw lifts four times as much as the thin one from the same depth. The wide straw is the fast direction and the thin one the slow direction.  
   *Child mode:* Find k and write down both starting levels.
+  - Note: If the wide straw will not hold its water when lifted, keep it upright, press the finger on firmly and lift slowly. If it still lets the water slide out, hold two juice straws together with a rubber band as the wide straw, and use one juice straw as the thin one. Then k is about 2, and B will settle about twice as high as A, which is just as good a test.
 - **s2 (12 min)**  
   *Parent does:* 1. Dip the wide straw to the bottom of A and tip it into B. 2. Dip the thin straw to the bottom of B and tip it into A. 3. That is one round. Read both levels after each of the first five rounds, then keep going to round ten.  
   *Parent says:* A drops fast at the start, because B has almost nothing to send back.  
@@ -387,13 +388,13 @@ The question was: if the sun stopped, and the rain stopped, and nothing came in 
 - **results table:** Day | Weight of solid in grams | Longest edge in millimetres | What the faces and corners look like
 - **schedule:** day 1: make the saturated solution, weigh and draw the crystal, put it in and cover the jar. (23 min); day 2: look at the jar without opening it and write one line about what you can see. (2 min); day 3: lift the crystal out, dry it, weigh it, measure it and draw it again beside your first drawing. (20 min)
 - **s1 (15 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up pours about a litre of warm tap water into the jug (comfortable to the hand, never hot). 2. Stir in table salt a spoon at a time, waiting until each spoon has gone. 3. Stop when a spoonful stays on the bottom after two minutes of stirring. 4. Let it stand until it is at room temperature, then pour the clear part through the filter into the jar.  
+  *Parent does:* 1. A grown-up pours about half a litre of plain tap water into the jug. 2. Stir in table salt a spoon at a time, waiting until each spoon has gone. 3. Stop when a spoonful stays on the bottom after two minutes of stirring. 4. Let it stand for ten minutes, then pour the clear part through the filter into the jar.  
   *Parent says:* The filter keeps out the loose grains, so the only solid in the jar is your one crystal.  
   *Child mode:* Make the solution and get it into the jar clear.
-  - Note: Pour the warm tap water yourself. There is no heating step, no boiling water and no need for the stove.
+  - Note: Plain tap water is used, with no heating, no boiling water and no stove. Salt dissolves nearly as well in cool water as in warm, so nothing is lost. A little under 200 grams of table salt is needed.
 - **s2 (8 min)**  
   *Parent does:* 1. Weigh the dry rock salt crystal and write the weight down. 2. Measure its longest edge in millimetres and draw round it on squared paper. 3. Lower it into the jar with the tweezers and screw the lid on.  
-  *Parent says:* Write the date and time on the lid with the marker.  
+  *Parent says:* Write the date and time on a slip of paper and stick it on the lid.  
   *Child mode:* Weigh, measure, draw, then put it in and cover it.
 - **s3 (2 min)**  
   *Parent does:* Look at the jar without opening it and write one line about the crystal and about anything on the glass.  
@@ -433,11 +434,11 @@ The question was: if the sun stopped, and the rain stopped, and nothing came in 
   *Parent says:* Each one of these has two directions running under something that looks finished.  
   *Child mode:* Write down the three you found with what you noticed.
 - **a2s2 (10 min) · grown-up needed**  
-  *Parent does:* 1. Watch or ask about a sauce being boiled down. 2. Ask why pickles are kept under oil and why rice is kept dry.  
+  *Parent does:* 1. Ask a cook about a sauce being boiled down. Keep away from the stove. 2. Ask why pickles are kept under oil and why rice is kept dry.  
   *Parent says:* Boiling takes water out, which is the push that keeps a reaction going.  
   *Child mode:* Write down two pushes and who is doing them.
   - Ask: What is the sun doing to a salt pan? (good: Taking water away, which keeps salt coming out of the water.)
-  - Note: Watching a pan on the stove needs an adult beside the child. Nothing here is cooked by the child.
+  - Note: The child only asks questions and keeps away from the stove. Nothing here is cooked, heated or boiled by the child.
 - **a2s3 (15 min)**  
   *Parent does:* Choose the clearest example and write three sentences on it, saying what goes each way and what is pushing.  
   *Parent says:* Read it to the cook and see whether they agree with you.  
@@ -599,7 +600,7 @@ The question was: if the sun stopped, and the rain stopped, and nothing came in 
 4. (perspective) Is a living body at balance?  
    **Answer:** Both can be true at once. Schrodinger means the whole body, and the chemists mean single reactions inside it.. *Why:* Schrodinger is talking about the whole body, and the chemists about single reactions inside it.
 5. (count) By about how much has the surface of the sea dropped on the acidity scale?  
-   **Answer:** 0.1. *Why:* That drop is about 30 parts in every 100 more acidity.
+   **Answer:** 0.1. *Why:* That drop is about 26 to 30 parts in every 100 more acidity.
 6. (mcq) A reaction has the same number of gas pieces on both sides. What does squeezing it do?  
    Options: Nothing to where it settles / Halves the product / Doubles the product / Stops the reaction  
    **Answer:** Nothing to where it settles. *Why:* Neither side gains an advantage, because neither takes less room.
@@ -676,7 +677,7 @@ The question was: if the sun stopped, and the rain stopped, and nothing came in 
 ## Spotted around us
 - Look at a jar of salt in a damp kitchen in the monsoon. The clumps are salt that dissolved in water from the air and came back out.
 - Watch the bubbles in a bottle of fizzy drink the moment the cap comes off. The balance has just been let go.
-- If you pass salt pans on a coast road, look for the squares of different colours. Each one is a different step of the same drying.
+- If you pass salt pans on a coast road, look for the squares of different colours. Each one is a different stage of the same drying.
 
 ## Open questions
 - **What will more acid sea water do to the animals who build shells?** The chemistry is clear. How each kind of shell-building animal copes is still being measured, and the answers differ from one kind to another.
@@ -728,7 +729,7 @@ Both Ways At Once (sci.chemistry.L5): Topic-level song
 
 ## Warm-up
 - Stir sugar into water until no more will go in. Has the dissolving stopped? → No. It is going both ways at the same speed, which is what you will prove in this lesson.
-- Can you think of a queue that stays the same length all morning? → A water queue at school. Girls join the back and leave the front, and nobody stands still.
+- Can you think of a queue that stays the same length all morning? → A water queue at school. Children join the back and leave the front, and nobody stands still.
 - Name a change you cannot undo, and one you can. → Burning a chapati cannot be undone. Dissolving salt can, by letting the water go.
 - Why does a cook boil a sauce for a long time? → To take the water out as vapour, which is a push on a balance even if the cook never says so.
 - Guess what happens if you leave a fizzy drink open overnight. → The gas leaves and never comes back, because it escapes instead of settling.

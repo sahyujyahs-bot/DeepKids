@@ -250,7 +250,7 @@
    "concept": "Where a reaction settles is its own fact, and it is rarely halfway",
    "status": "defined",
    "definition": "Each reversible reaction, at a given temperature, settles at its own point. Chemists write that point as a number, called the equilibrium constant. It does not depend on which side you start from.",
-   "description": "Does a balance always land halfway? Look at the tumblers. The wide straw is about 4 times as wide inside as the thin straw. For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. The starting point does not. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Each reaction has its own settling point at a given temperature. Chemists measure it and write it as one number.",
+   "description": "Does a balance always land halfway? Look at the tumblers. The opening of the wide straw is about 4 times as big as the opening of the thin straw (it is about twice as wide across). For the two straws to carry equal amounts, the thin straw needs a column 4 times as tall. So B settles about 4 times as high as A. Start with all the water in B instead, and the levels end in the same place. The straws set the settling point. The starting point does not. Real reactions are like this. Some settle with nearly everything turned into product, so they look finished. Others settle after hardly moving, so they look as if nothing happened. Each reaction has its own settling point at a given temperature. Chemists measure it and write it as one number.",
    "examples": [
     "Making ammonia from nitrogen and hydrogen settles well short of finished, which is why factories struggle with it.",
     "Chalk in water settles almost at the start, because very little chalk dissolves.",
@@ -431,7 +431,7 @@
    "concept": "The sea holds a balance that people have pushed",
    "status": "defined",
    "definition": "Carbon dioxide from the air dissolves in sea water and takes part in a chain of reversible reactions. Adding more carbon dioxide to the air shifts the chain, and the sea turns slightly more acid.",
-   "description": "The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions, and one of the products is acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts. The sea becomes slightly more acid. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 30 parts in every 100 more acid. The sea is still on the basic side of neutral.",
+   "description": "The largest balance pushed by people is in the sea. Carbon dioxide from the air dissolves in sea water. Once dissolved, it takes part in a chain of reversible reactions, and one of the products is acid. For a very long time the sea stayed close to one settling point. Burning coal, oil and gas has added a great deal of carbon dioxide to the air. That is push one, on a huge scale. The sea takes in part of the extra, and the chain shifts. The sea becomes slightly more acid. Since factories began, the surface of the sea has fallen by about 0.1 on the pH scale, the scale of acidity. That means roughly 26 to 30 parts in every 100 more acid. The sea is still on the basic side of neutral.",
    "examples": [
     "Ships and buoys have measured this fall for decades.",
     "Shells and corals are built of the chalky substance found in limestone, which dissolves more easily in more acid water. The coral reefs of the Gulf of Mannar, off the Thoothukudi coast, are built of it.",
@@ -676,7 +676,8 @@
    "materials": [
     {
      "item": "tall straight-sided glasses about 5 centimetres across (the narrower the better), the same size",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-tumblers"
     },
     {
      "item": "a wide bubble-tea straw",
@@ -723,7 +724,8 @@
      "context": "This is the first step of the Two Straw Transfer. You find out how much more the wide straw lifts than the thin one.",
      "do": "1. Dip the wide straw to the bottom of A, finger on top, lift, and tip it into B. Do this three times. Mark the level in B. 2. Tip all of it back into A. 3. Now do the same with the thin straw, counting how many dips it takes to reach your mark. 4. Divide that count by three. Call the answer k. Write down the starting level of A and write 0 for B.",
      "say": "If k is about 4, the wide straw lifts four times as much as the thin one from the same depth. The wide straw is the fast direction and the thin one the slow direction.",
-     "kid": "Find k and write down both starting levels."
+     "kid": "Find k and write down both starting levels.",
+     "parent": "If the wide straw will not hold its water when lifted, keep it upright, press the finger on firmly and lift slowly. If it still lets the water slide out, hold two juice straws together with a rubber band as the wide straw, and use one juice straw as the thin one. Then k is about 2, and B will settle about twice as high as A, which is just as good a test."
     },
     {
      "id": "s2",
@@ -820,24 +822,30 @@
    ],
    "materials": [
     {
-     "item": "a clean glass jar with a lid",
+     "item": "a clean glass jar with a lid, about 600 millilitres",
      "qty": 1
     },
     {
-     "item": "rock salt (sendha namak or kal uppu) in large pieces, from a grocery shop",
+     "item": "a lump of rock salt (sendha namak), about the size of a thumb tip, 5 to 10 grams",
+     "qty": 1,
+     "buy": "b-rocksalt"
+    },
+    {
+     "item": "table salt, one small packet",
      "qty": 1
     },
     {
-     "item": "table salt",
+     "item": "plain tap water, about half a litre",
      "qty": 1
     },
     {
-     "item": "warm water",
+     "item": "a jug or a large tumbler",
      "qty": 1
     },
     {
-     "item": "warm tap water, comfortable to the hand and never hot",
-     "qty": 1
+     "item": "a kitchen scale that reads to 1 gram, or a pocket scale",
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "tweezers or a teaspoon",
@@ -853,7 +861,8 @@
     },
     {
      "item": "a coffee filter or a clean thin cloth",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-filter"
     }
    ],
    "record": "Draw the crystal full size on squared paper on day one and again on day three, side by side on the same sheet. Write both weights under the drawings.",
@@ -872,18 +881,18 @@
      "id": "s1",
      "mins": 15,
      "context": "This is the first step. You make a solution that will take no more salt.",
-     "do": "1. A grown-up pours about a litre of warm tap water into the jug (comfortable to the hand, never hot). 2. Stir in table salt a spoon at a time, waiting until each spoon has gone. 3. Stop when a spoonful stays on the bottom after two minutes of stirring. 4. Let it stand until it is at room temperature, then pour the clear part through the filter into the jar.",
+     "do": "1. A grown-up pours about half a litre of plain tap water into the jug. 2. Stir in table salt a spoon at a time, waiting until each spoon has gone. 3. Stop when a spoonful stays on the bottom after two minutes of stirring. 4. Let it stand for ten minutes, then pour the clear part through the filter into the jar.",
      "say": "The filter keeps out the loose grains, so the only solid in the jar is your one crystal.",
      "kid": "Make the solution and get it into the jar clear.",
      "adult": true,
-     "parent": "Pour the warm tap water yourself. There is no heating step, no boiling water and no need for the stove."
+     "parent": "Plain tap water is used, with no heating, no boiling water and no stove. Salt dissolves nearly as well in cool water as in warm, so nothing is lost. A little under 200 grams of table salt is needed."
     },
     {
      "id": "s2",
      "mins": 8,
      "context": "Now measure your crystal and put it in.",
      "do": "1. Weigh the dry rock salt crystal and write the weight down. 2. Measure its longest edge in millimetres and draw round it on squared paper. 3. Lower it into the jar with the tweezers and screw the lid on.",
-     "say": "Write the date and time on the lid with the marker.",
+     "say": "Write the date and time on a slip of paper and stick it on the lid.",
      "kid": "Weigh, measure, draw, then put it in and cover it."
     },
     {
@@ -1053,7 +1062,7 @@
      "id": "a2s2",
      "mins": 10,
      "context": "Now find two things where somebody is pushing a balance on purpose.",
-     "do": "1. Watch or ask about a sauce being boiled down. 2. Ask why pickles are kept under oil and why rice is kept dry.",
+     "do": "1. Ask a cook about a sauce being boiled down. Keep away from the stove. 2. Ask why pickles are kept under oil and why rice is kept dry.",
      "say": "Boiling takes water out, which is the push that keeps a reaction going.",
      "kid": "Write down two pushes and who is doing them.",
      "ask": [
@@ -1065,7 +1074,7 @@
       }
      ],
      "adult": true,
-     "parent": "Watching a pan on the stove needs an adult beside the child. Nothing here is cooked by the child."
+     "parent": "The child only asks questions and keeps away from the stove. Nothing here is cooked, heated or boiled by the child."
     },
     {
      "id": "a2s3",
@@ -2025,7 +2034,7 @@
      "t": "count",
      "p": "By about how much has the surface of the sea dropped on the acidity scale?",
      "a": "0.1",
-     "why": "That drop is about 30 parts in every 100 more acidity.",
+     "why": "That drop is about 26 to 30 parts in every 100 more acidity.",
      "outcome": 5
     },
     {
@@ -2337,7 +2346,7 @@
    "art": "A bottle cap being lifted with a rush of small bubbles rising inside."
   },
   {
-   "text": "If you pass salt pans on a coast road, look for the squares of different colours. Each one is a different step of the same drying.",
+   "text": "If you pass salt pans on a coast road, look for the squares of different colours. Each one is a different stage of the same drying.",
    "art": "A row of shallow squares of water seen from a road, in grey, brown and pink."
   }
  ],
@@ -2588,7 +2597,7 @@
   },
   {
    "q": "Can you think of a queue that stays the same length all morning?",
-   "a": "A water queue at school. Girls join the back and leave the front, and nobody stands still."
+   "a": "A water queue at school. Children join the back and leave the front, and nobody stands still."
   },
   {
    "q": "Name a change you cannot undo, and one you can.",
@@ -2659,7 +2668,7 @@
  "roots": {
   "context": "You have seen that a still-looking thing can be busy both ways at once, and that a push moves it only part of the way. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Two Straw Transfer you did the same thing in every round. In the first round, tumbler A lost about 8 millilitres. In each later round A lost less. After about sixty rounds A lost nothing, though you were moving water as busily as before. The same steady action gave a big change, then a small change, then none, because B was sending back a larger amount each round.",
+   "truth": "In the Two Straw Transfer you did the same thing in every round. In the first round, tumbler A lost about 8 millilitres. In each later round A lost less. After about sixty rounds the level of A no longer fell, though you were moving water as busily as before. The same steady action gave a big change, then a small change, then none, because B was sending back a larger amount each round.",
    "habit": "We expect a steady push to keep giving a steady change for as long as we keep pushing. That habit leaves out what the push itself builds up on the other side.",
    "evidence": "In the Two Straw Transfer the wide straw lifts about 8 millilitres out of A in the first round. The amount falls every round as A gets lower and B gets higher. After about sixty rounds, the level of A stops dropping, with B about four times as high."
   },
@@ -2758,7 +2767,8 @@
    "Whether a rock salt crystal visibly changes shape in three days in a cool room.",
    "Added in the rewrite and written from memory, to check: George de Hevesy's marked atoms from 1913 and his 1943 Nobel Prize; Max Bodenstein's hydrogen and iodine measurements in the 1890s; Braun 1887; Guldberg and Waage 1864; Haber and Le Rossignol's demonstration (the text says 1908 and 1909); FACT near Kochi making ammonia; the Borra Caves being limestone with stalactites; stalactites often growing less than a millimetre a year; Prigogine's 1977 Nobel Prize; Kleypas and others 1999; Le Chatelier rewording his rule after 1884; and the case where adding a gas to a mixture free to swell shifts the balance against the plain wording.",
    "Model claims to try at home: starting with all the water in B gives the same settled levels; pouring extra water into settled A leaves both levels higher with B still about four times as high; ink added to settled A spreads to B while the levels hold.",
-   "Texts: the Charaka Samhita on dhatusamya, the Tirukkural couplet on the weighing beam and Tao Te Ching 77 are paraphrased without verse numbers and need a reader of each text."
+   "Texts: the Charaka Samhita on dhatusamya, the Tirukkural couplet on the weighing beam and Tao Te Ching 77 are paraphrased without verse numbers and need a reader of each text.",
+   "Whether a 12 millimetre bubble-tea straw holds its water when lifted with a finger on top (a backup with two juice straws is given), and whether a thumb-tip lump of rock salt changes shape visibly in three days in plain tap water."
   ],
   "main_investigation": "The Two Straw Transfer: build a balance you can watch",
   "flashcard_words": [

@@ -80,7 +80,7 @@ Pluck a short, tight rubber band, and then a long, loose one. Both blur, but the
 
 Tap the water in a bucket with a finger, steadily. Rings spread out, one behind another. The top of each ring is called a crest. The distance from one crest to the next is called the wavelength. On a pond it might be the width of your hand. Sound has a wavelength too, though you cannot see it. Each forward swing of a rubber band squeezes the air in front of it. Each backward swing leaves the air thinner. So a sound wave is a row of squeezed places with thinner places between. These squeezed places do the job of crests. From one squeezed place to the next is one wavelength of the sound.
 - e.g. Waves rolling on to the beach at Kovalam may have crests 20 metres apart. Their wavelength is 20 metres.
-- e.g. Ripples in a steel tumbler of water set on a running mixer-grinder are only a few millimetres apart.
+- e.g. Raindrops make ripples on a puddle that are only a few centimetres apart. A fingertip tapping a full tumbler makes ripples only a few millimetres apart.
 - e.g. A harmonium note called A has squeezed places in the air about 78 centimetres apart.
 ### Speed is how far a crest travels each second, and one sum joins speed, frequency and wavelength · *defined*
 **Definition:** The speed of a wave is the distance a crest travels in one second. Speed equals frequency times wavelength.
@@ -92,17 +92,17 @@ A wave also has a speed. It is the distance one crest travels in one second. Sou
 ### Know any two of the three numbers, and you can find the third · *defined*
 **Definition:** Speed equals frequency times wavelength. So wavelength equals speed divided by frequency, and frequency equals speed divided by wavelength.
 
-The sum can be turned round. If speed is frequency times wavelength, then wavelength is speed divided by frequency. A low note on a mridangam may have a frequency of 100 hertz. Sound goes 343 metres each second. So each wave is 343 ÷ 100, which is 3.43 metres long. That is longer than a door is tall. The sum works on the sea too. Out at sea, long smooth waves called swell roll past a boat. Say the crests are 60 metres apart, and one passes every 6 seconds. Then each crest travels 60 metres in 6 seconds. That is 10 metres each second, or 36 kilometres an hour.
+The sum can be turned round. If speed is frequency times wavelength, then wavelength is speed divided by frequency. Take a low drum note of 100 hertz, a rough figure for a big drum. Sound goes 343 metres each second. So each wave is 343 ÷ 100, which is 3.43 metres long. That is longer than a door is tall. The sum works on the sea too. Out at sea, long smooth waves called swell roll past a boat. Say the crests are 60 metres apart, and one passes every 6 seconds. Then each crest travels 60 metres in 6 seconds. That is 10 metres each second, or 36 kilometres an hour.
 - e.g. A whistle of 1,000 hertz has waves 343 divided by 1,000 metres long. That is 34 centimetres, a little longer than a school ruler.
 - e.g. Ripples 2 centimetres apart that travel 30 centimetres each second have a frequency of 30 divided by 2, which is 15 hertz.
 - e.g. A deep voice at 100 hertz sends waves 3.4 metres long. A child's voice at 400 hertz sends waves 86 centimetres long.
 ### A tube open at both ends rings with a wave about twice as long as the tube · *defined*
 **Definition:** A tube open at both ends makes the air inside ring at one note. The wavelength of that note is about twice the tube's length, plus a little extra for the open ends.
 
-To use the sum on sound you need a wavelength, and sound waves cannot be seen. A cardboard tube can catch one for you. Slap one end of a kitchen-roll tube gently against your palm. The air inside rings with a short note. Scientists have measured that the tube picks out a wave twice as long as itself. The wave also reaches a little way past each open end. The extra length is about 0.6 times the tube's width. Take a tube 30 centimetres long and 4.5 centimetres wide. Its wave is about 2 times 32.7 centimetres, which is 65 centimetres. Divide 343 by 0.65. The note should be near 520 hertz. A free tuner app on a phone can show the hertz.
+To use the sum on sound you need a wavelength, and sound waves cannot be seen. A cardboard tube can catch one for you. Slap one end of a kitchen-roll tube gently against your palm. The air inside rings with a short note. Scientists have measured that the tube picks out a wave twice as long as itself. The wave also reaches a little way past each open end. In all, the extra length is about 0.6 times the tube's width. Take a tube 30 centimetres long and 4.5 centimetres wide. Its wave is about 2 times 32.7 centimetres, which is 65 centimetres. Divide 343 by 0.65. The note should be near 520 hertz. A free tuner app on a phone can show the hertz.
 - e.g. A tube 20 centimetres long should ring near 750 hertz. A tube 40 centimetres long should ring a little above 400 hertz.
 - e.g. A long bansuri plays lower notes than a short one, because a longer tube of air holds a longer wave.
-- e.g. A long steel pipe dropped on a road rings with a low note. A short piece of the same pipe gives a high ring.
+- e.g. Blow across the mouth of a tall empty bottle, and then a short one. The tall bottle hums lower, because a longer column of air holds a longer wave.
 ### In air every pitch travels at the same speed, so a higher note must have a shorter wave · *defined*
 **Definition:** In air at one temperature, sound travels at the same speed whatever its pitch. So when the frequency doubles, the wavelength halves.
 
@@ -118,14 +118,14 @@ Sound needs a medium. Sunlight reaches us across space, where there is almost no
 - e.g. Orange light has waves roughly 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is roughly 500 million million hertz.
 - e.g. Sunlight takes about 8 minutes and 20 seconds to cross the 15 crore kilometres from the Sun to the Earth.
 - **James Clerk Maxwell in Britain, in the 1860s CE:** He joined the known rules of electricity and magnets and found that they allow a wave. The speed of that wave came out equal to the measured speed of light. He proposed that light is this wave.
-- **Most physicists of the 1800s CE:** They held that every wave needs a medium, so space must be filled with an unseen material they called the ether. In 1887 CE Albert Michelson and Edward Morley looked for signs of it and found none.
+- **Many physicists of the 1800s CE:** They held that every wave needs a medium, so space must be filled with an unseen material they called the ether. In 1887 CE Albert Michelson and Edward Morley looked for signs of it and found none.
 ### Ears and eyes each catch only a small window of the waves around us · *defined*
 **Definition:** People hear sound from about 20 hertz to about 20,000 hertz. People see light with wavelengths between 400 and 700 nanometres. Other living beings sense other ranges.
 
 Waves come in a huge range of lengths, and a body senses only some of them. People hear from about 20 hertz up to about 20,000 hertz. The top is 1,000 times the bottom. Musicians call each doubling of frequency an octave. Ten doublings make about 1,000, so people hear about ten octaves. Now the eye. People see light from red, near 700 nanometres, to violet, near 400 nanometres. 700 ÷ 400 is only 1.75. So the eye sees less than one octave of light. Other animals have other windows. A honey bee sees ultraviolet, which is light with waves shorter than violet. An elephant calls with sounds below 20 hertz, too low for people to hear.
 - e.g. Many flowers carry ultraviolet patterns that guide a bee to the nectar. To a person the same petals look plain.
 - e.g. Elephants in the forests of Nagarhole and Periyar call to each other with rumbles below 20 hertz, over distances of kilometres.
-- e.g. A pit viper has small pits on the face that sense infrared, which is light with waves longer than red. Warm objects give it off.
+- e.g. A pit viper has small pits on the face that sense infrared, which is light with waves longer than red. Living bodies give it off as heat.
 ### When a wave enters a new material, its frequency stays and its wavelength changes · *defined*
 **Definition:** The frequency of a wave is set by its source and does not change when the wave enters a new material. The new material sets the speed, and so the wavelength.
 
@@ -159,7 +159,7 @@ A gap as wide as a wave spreads it. A hole far smaller than a wave stops it. A m
 ### A wave cannot show a thing much smaller than its own wavelength · *defined*
 **Definition:** To find or picture an object with a wave, the wavelength must be about as small as the object or smaller. Details much smaller than the wavelength are blurred away.
 
-Try to feel the letters on a coin while wearing thick woollen gloves. The gloves are too fat to feel such small bumps. A wave has the same trouble. A wave is spread over its own length, so anything much smaller than that length is blurred. A bat hunting at dusk calls at about 50,000 hertz. Her waves are 343 divided by 50,000 metres long, which is about 7 millimetres. That is short enough to bounce clearly off a moth. A hospital scan uses sound of about 3 million hertz. In the body its waves are about half a millimetre long. So the scan shows a baby's fingers and cannot show one cell. Light cannot show an atom, which is thousands of times smaller than a light wave.
+Try to feel the letters on a coin while wearing thick woollen gloves. The gloves are too fat to feel such small bumps. A wave has the same trouble. A wave is spread over its own length, so anything much smaller than that length is blurred. A bat hunting at dusk calls at about 50,000 hertz. Her waves are 343 divided by 50,000 metres long, which is about 7 millimetres. That is short enough to bounce clearly off a moth. A hospital scan uses sound of about 3 million hertz. In the body its waves are about half a millimetre long. So the scan shows a baby's fingers and cannot show one cell. Light cannot show an atom. An atom is a tiny piece of matter, thousands of times smaller than a light wave.
 - e.g. A bat's call at 50,000 hertz has a wave about 7 millimetres long, close to the size of the insects she hunts.
 - e.g. An ultrasound scan at 3 million hertz has a wave of about half a millimetre in the body.
 - e.g. The best ordinary light microscope shows details down to roughly 200 nanometres. An atom is about 0.1 nanometres wide.
@@ -167,7 +167,7 @@ Try to feel the letters on a coin while wearing thick woollen gloves. The gloves
 **Definition:** A water wave that is much longer than the water is deep travels faster where the water is deeper. Making the water 100 times deeper makes the wave 10 times faster.
 
 Sound in air has one speed for every note. Waves on water are not like that. Start with a wave that is very long compared with the depth of the water. Its speed depends on the depth. In water 1 metre deep, such a wave travels about 3 metres each second. In 10 metres it travels about 10. In 100 metres, about 31. See the pattern: 100 times deeper gives 10 times faster. A tsunami is a wave made when the sea floor suddenly shifts, often in an earthquake. A tsunami is hundreds of kilometres long, so even the open ocean is shallow for it. In water 4,000 metres deep it travels about 200 metres each second. That is 700 kilometres an hour, nearly as fast as a jet.
-- e.g. On 26 December 2004 an earthquake near Sumatra made a tsunami. The waves crossed the Bay of Bengal and reached the Tamil Nadu coast about two hours later.
+- e.g. On 26 December 2004 an earthquake near Sumatra made a tsunami. The waves crossed the Bay of Bengal and reached the Tamil Nadu coast between two and three hours later.
 - e.g. As a tsunami reaches shallow water near land, it slows down, bunches up and grows taller.
 - e.g. In 1904 CE the engineer Hertha Ayrton became the first woman to read her own paper to the Royal Society in London. It was about the ripple marks that waves leave in sand.
 - **Joseph-Louis Lagrange in the 1780s CE:** He worked out that a long wave in shallow water has a speed set only by the depth and by the Earth's pull. The rule is still used to forecast when a tsunami will arrive.
@@ -258,7 +258,7 @@ A wave has three numbers. The source gives the frequency, the place gives the sp
 - **Tao Te Ching, chapter 78:** Nothing in the world is softer or more yielding than water, yet nothing is better at wearing down what is hard. (A swell carries a storm's energy across an ocean, and no drop of water makes the journey. The yielding medium is what lets the energy pass.)
 - Science (settled): A wave keeps its beat at the border of a new material, and takes a new speed and length from it. Sound, light and water waves all do this.
 - Science (debated): Light and electrons show both wave and packet behaviour. Physicists agree on the sums and not on a single picture of what they are between tests.
-- Other view, Physicalism, held by most neuroscientists: The beat of a wave and the sum it obeys are about matter and fields. Awareness is what brains do, and the idea of a ground of consciousness adds nothing that can be tested.
+- Other view, Physicalism, a view held by many neuroscientists and philosophers: The beat of a wave and the sum it obeys are about matter and fields. Awareness is what brains do, and the idea of a ground of consciousness adds nothing that can be tested.
 - Practice, One hum, many places (3 min): Sit comfortably and hum one steady note. Rest a hand on your chest and feel the buzz. That is where the frequency is set. Now listen to the hum fill the room. Next, hum the same note into a steel pot or a bucket. Then cup your hands behind your ears and hum again. Ask your child: what stayed the same each time, and what did the place change?
 - Ask: If the frequency comes from the source and the speed from the place, which one is 'the wave'?
 - Ask: A bee, a bat and you each catch different waves from the same garden. Whose garden is the real one?
@@ -375,7 +375,7 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
   *Parent says:* Five slaps, five readings. We take the middle one, because one reading can be a fluke.  
   *Child mode:* Slap each tube five times. Write each pitch. Circle the middle one.
   - Ask: Which tube gave the highest note? (good: The shortest one.)
-  - Note: Backup if the tuner cannot read a pop: hum a note that slowly slides up and down at one open end of the tube. The tube booms loudest at its own note, and the tuner reads a steady hum easily. Or play notes on a keyboard app and match the pop by ear, where A is 440 hertz and the C above is 523. If the app shows a note one octave low or high, check it against the table above.
+  - Note: Backup if the tuner cannot read a pop: hum a note that slowly slides up and down at one open end of the tube. The tube booms loudest at its own note, Hold that hum steady, and the tuner can read it easily. Or play notes on a keyboard app and match the pop by ear, where A is 440 hertz and the C above is 523. If the app shows a note one octave low or high, check it against the table above.
 - **s5 (8 min)**  
   *Parent does:* Work out each tube's wavelength. It is twice the length plus 0.6 times the width. Put length and width in metres. For a 30-centimetre tube, 4.5 centimetres wide, it is 2 times (0.30 plus 0.027), which is 0.654 metres. Then speed equals frequency times wavelength. At 524 hertz this gives about 343 metres each second.  
   *Parent says:* The wave inside the tube is about twice as long as the tube. Why do we add a little extra?  
@@ -432,21 +432,21 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
 ### a1 · Walk the wave: beat times length gives speed (20 min)
 - **record:** Write the four tries with beat, gap and speed. Then write the rule in your own words.
 - **a1s1 (5 min)**  
-  *Parent does:* Stick strips of tape across a corridor or room floor every 50 centimetres, for ten marks. Mark each with a number. Practise clapping a steady beat of one clap each second.  
+  *Parent does:* Stick strips of tape across a corridor or room floor every 30 centimetres, for ten marks. Mark each with a number. Practise clapping a steady beat of one clap each second.  
   *Parent says:* Each mark is a crest of a wave. Each clap is a beat. Let us walk it.  
   *Child mode:* Stick tape marks 50 centimetres apart. Practise a steady clap.
   - Note: Use a tape measure for the first gap, and copy it with the length of a ruler or a string. A steady one clap each second is slow, like a walking pace.
 - **a1s2 (10 min)**  
-  *Parent does:* Step from one mark to the next on every clap. Do four tries. Try 1: one clap each second, marks 50 centimetres apart. Try 2: two claps each second, same marks. Try 3: one clap each second, marks 100 centimetres apart. Try 4: two claps each second, marks 100 centimetres apart. Time each walk with a phone stopwatch over five marks and write the speed.  
-  *Parent says:* Beat and length together decide how fast you cross the floor. Take big, calm steps, slow down if you wobble, and keep the floor clear and dry. Which try is the fastest, and why?  
+  *Parent does:* Do four tries. Try 1: one clap each second, marks 30 centimetres apart. Try 2: two claps each second, same marks. Then move the tape so the marks are 60 centimetres apart. Try 3: one clap each second. Try 4: two claps each second. Time each walk with a phone stopwatch over five marks and write the speed.  
+  *Parent says:* Beat and length together decide how fast you cross the floor. Take calm steps, slow down if you wobble, and keep the floor clear and dry. Which try is the fastest, and why?  
   *Child mode:* Step on every clap. Do all four tries. Write how fast you went.
   - Ask: Which try was fastest? (good: Try 4, with fast claps and long gaps.)
   - Ask: What happens to your speed if the beat doubles? (good: It doubles, if the gap stays the same.)
 - **a1s3 (5 min)**  
-  *Parent does:* Look at the results. Write the rule that joins the beat, the gap and the speed. Write the speeds for the four tries as numbers: 0.5, 1, 1 and 2 metres each second.  
+  *Parent does:* Look at the results. Write the rule that joins the beat, the gap and the speed. Write the speeds for the four tries as numbers: 0.3, 0.6, 0.6 and 1.2 metres each second.  
   *Parent says:* Speed equals the beat times the gap. Does that match your four tries?  
   *Child mode:* Write the rule that fits all four tries.
-  - Think: If you wanted to go at 3 metres each second, what beat and what gap could you use?
+  - Think: If you wanted to go at 0.9 metres each second, what beat and what gap could you use?
 ### a2 · A phone in a tin: what keeps a call out? (25 min)
 - **record:** Make a table of the four containers with a tick for 'rang' and a cross for 'did not ring'. Then write one sentence about why.
 - **a2s1 (5 min)**  
@@ -469,11 +469,11 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
 ### a3 · The domino wave: a pattern that travels (20 min)
 - **record:** Write the length of the line, the frames and the time, and the speed for each try. Write whether you think a domino line is a wave.
 - **a3s1 (7 min)**  
-  *Parent does:* Stand 20 dominoes on a table in a straight line, each about 2 centimetres from the next. Measure the length of the line from the first to the last. If you have no dominoes, use 20 playing cards or 20 thin books.  
+  *Parent does:* Stand 20 dominoes on a table in a straight line, each about 2 centimetres from the next. Measure the length of the line from the first to the last. If you have no dominoes, use 20 small thin books or empty matchboxes standing on edge.  
   *Parent says:* A line of dominoes will carry a click. What do you think moves along the line?  
   *Child mode:* Stand 20 dominoes in a line. Measure its length.
   - Ask: What moves along the line when the first one falls? (good: The fall, which is a pattern, and no domino moves far.)
-  - Note: Dominoes can be replaced by playing cards standing on edge, or thin books. Keep the line straight, and the space the same.
+  - Note: Dominoes can be replaced by small thin books or empty matchboxes standing on edge. Keep the line straight, and the space the same.
 - **a3s2 (8 min)**  
   *Parent does:* Film the line from the side with a phone as you tip the first domino with a finger. Do three tries. Play back the video and count the frames from the first fall to the last fall. A phone records 30 frames each second, so divide the frames by 30 for seconds.  
   *Parent says:* Film the fall. We will count frames to get the time.  
@@ -736,8 +736,6 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
 - A tube is 40 centimetres long and 4.5 centimetres wide. Work out its wavelength using 2 times (length plus 0.6 times width). Then work out the note it should give if sound goes 343 metres each second. **About 0.85 metres, and roughly 400 hertz.**. The wave is 2 × (0.40 + 0.027) = 0.854 metres. The note is 343 ÷ 0.854 = 401.6, roughly 400 hertz. (queues `math.multiplication.multiplication-facts.L5`)
 - Ripples in a tray have crests 3 centimetres apart, and 8 crests reach the edge each second. What is their frequency and their speed? **8 hertz, and 24 centimetres each second.**. 8 crests each second is a frequency of 8 hertz. Speed is 8 × 3 = 24 centimetres each second. (queues `math.multiplication.multiplication-facts.L5`)
 - An orange wave of light is 600 nanometres long and travels 300 million metres each second. What is its frequency? Write the answer as a number of waves each second. **About 500 million million hertz.**. 600 nanometres is 0.0000006 metres. 300,000,000 ÷ 0.0000006 = 500,000,000,000,000, which is 500 million million. (queues `math.multiplication.multiplication-facts.L5`)
-- A speaker beside a pool plays 440 hertz. Sound goes 343 metres each second in air and 1,480 metres each second in water. What is the wavelength in each? **About 0.78 metres in air and 3.4 metres in water.**. In air, 343 ÷ 440 = 0.78 metres. In water, 1,480 ÷ 440 = 3.36, which is about 3.4 metres. The frequency stays 440 hertz. (queues `math.multiplication.multiplication-facts.L5`)
-- A speaker beside a pool plays 440 hertz. Sound goes 343 metres each second in air and 1,480 metres each second in water. What is the wavelength in each? **About 0.78 metres in air and 3.4 metres in water.**. In air, 343 ÷ 440 = 0.78 metres. In water, 1,480 ÷ 440 = 3.36, which is about 3.4 metres. The frequency stays 440 hertz. (queues `math.multiplication.multiplication-facts.L5`)
 
 ## Song
 Back and Forth, Again and Again (sci.sound.L5): Topic-level song
@@ -754,7 +752,7 @@ Back and Forth, Again and Again (sci.sound.L5): Topic-level song
 - [A roll of masking tape or paper tape](https://www.amazon.in/s?k=masking+tape) (material): For the floor marks and tube seams. About ₹20 to ₹60. Used in a1, p1. Use strips of newspaper and a little flour paste.
 - [A steel tin with a tight lid](https://www.amazon.in/s?k=steel+tin+with+lid) (material): For the phone-in-a-tin test. A biscuit tin or a steel lunch box often works. About ₹100 to ₹300. Used in a2. Use a steel pot or a steel dabba with a tight lid.
 - [A roll of aluminium foil](https://www.amazon.in/s?k=aluminium+foil+roll) (material): For wrapping the phone. About ₹50 to ₹150. Used in a2. Use a metal biscuit-tin lid or a steel plate pressed over a steel bowl.
-- [A set of dominoes](https://www.amazon.in/s?k=dominoes+set) (toy): For the domino wave. About ₹80 to ₹250. Used in a3. Use 20 playing cards on edge, or thin books.
+- [A set of dominoes](https://www.amazon.in/s?k=dominoes+set) (toy): For the domino wave. About ₹80 to ₹250. Used in a3. Use 20 small thin books or empty matchboxes on edge.
 - [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay) (material): For breakwaters in the tray. About ₹30 to ₹80. Used in ch1. Use small pencil boxes, bars of soap or folded kitchen cloth.
 - [Printing for the game cards and worksheets](https://www.amazon.in/s?k=printing+paper+A4) (print): For the 24 Wave Triples cards and the three worksheets. About ₹10 to ₹30 at a print shop. Used in g1. Copy the cards by hand onto paper squares.
 

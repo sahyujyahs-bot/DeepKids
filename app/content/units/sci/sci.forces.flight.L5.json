@@ -3,7 +3,7 @@
  "title": "How things fly: lift and drag in numbers, what a wing's shape does, and how a heavy plane stays up",
  "level": 5,
  "summary": {
-  "text": "A paper plane weighs about 5 grams and an airliner weighs about 70 tonnes, and both stay up in the air. What do the two have in common, and why does the big one need a long run before it can leave the ground? In this lesson you clip paper clips to a paper plane and find out what extra weight really does to a flyer. You learn how lift and drag grow with speed, what the shape and tilt of a wing do, and why a jet's engines carry only a small part of its weight. You also meet the people who measured lift, and an argument about lift that is still going on.",
+  "text": "A paper plane weighs about 5 grams and an airliner weighs about 70 tonnes, and both stay up in the air. What do the two have in common, and why does the big one need a long run before it can leave the ground? In this lesson you clip paper clips to a paper plane and find out what extra weight really does to a flyer. You learn how lift grows with speed, what the shape and tilt of a wing do, and why engines carry little of a jet's weight. You also meet the people who measured lift, and an argument about lift that is still going on.",
   "art": "A paper plane with two paper clips on its nose beside a big airliner taking off, with the same curved line of air drawn over both wings."
  },
  "intro": {
@@ -12,7 +12,7 @@
   "art": "A child launching a paper plane along a corridor with a paper clip on its nose, and a tape line on the floor measuring how far it goes."
  },
  "outcomes": [
-  "You will be able to say what lift depends on: speed, wing area, how dense the air is, and the tilt and curve of the wing.",
+  "You will be able to say what lift depends on: speed, wing area, air density, and the tilt and curve of the wing.",
   "You will be able to use the rule that doubling the speed gives about four times the lift.",
   "You will be able to explain why level flight needs lift equal to weight, and why a heavier plane must fly faster.",
   "You will be able to explain what a stall is, and why a wing stalls when it is tilted too far.",
@@ -44,7 +44,7 @@
    "examples": [
     "Under a hovering helicopter the grass is flattened by the air that the spinning blades send down.",
     "A ceiling fan blade is a small tilted wing. It sends air down into the room, and the air pushes the blade up by the same amount.",
-    "A plane parked at the gate has the same wings as a plane in the sky and gets no lift, because no air is flowing past."
+    "A plane parked at the gate has the same wings as a plane in the sky. It gets no lift, because no air is flowing past."
    ],
    "perspectives": [],
    "one_view": "That a lifting wing sends air downward is measured behind every wing. A later card gives two other correct ways of describing lift, and the argument about them.",
@@ -69,7 +69,7 @@
   {
    "concept": "Twice the speed gives about four times the lift",
    "status": "defined",
-   "definition": "Lift grows with the square of the speed of the wing through the air. To square a number is to multiply it by itself. Twice the speed gives 2 times 2, or four times, the lift.",
+   "definition": "Lift grows with the square of the speed of the wing through the air. To square a number is to multiply it by itself.",
    "description": "How much lift does a wing make? Speed matters most. Think of the wing as sending air downward, one scoop after another. Now let the wing move twice as fast. Two things double. In each second the wing meets twice as much air. And it sends each scoop of air down twice as fast. Twice as much air, pushed twice as hard, gives four times the lift. Three times the speed gives 3 times 3, which is nine times the lift. Engineers say that lift grows with the square of the speed. Drag grows in the same way. This rule is why a paper plane thrown firmly flies so differently from one thrown gently.",
    "examples": [
     "A paper plane thrown at 6 metres per second has four times the lift of the same plane thrown at 3 metres per second.",
@@ -104,12 +104,12 @@
    "examples": [
     "A single-seat glider of 350 kilograms on 10 square metres of wing carries 35 kilograms on each square metre.",
     "A house crow of roughly 300 grams carries a few kilograms on each square metre of her wings.",
-    "Clip two paper clips to a paper dart, and its wing loading rises from close to 170 to close to 230 grams for each square metre."
+    "Clip two paper clips to a paper dart. Its wing loading rises from close to 170 grams to close to 230 grams for each square metre."
    ],
    "perspectives": [],
    "one_view": "That lift equals weight in level flight follows from the laws of motion. Wing loading is plain division of measured numbers.",
    "art": "A paper plane and an airliner side by side, each with its wing area marked and the weight on each square metre written below.",
-   "context": "This card gives the number that decides how fast a flyer must go."
+   "context": "This card gives wing loading, which decides how fast a flyer must go. A paper dart carries 170 grams on each square metre, and an airliner 570 kilograms."
   },
   {
    "concept": "A heavily loaded wing must fly fast, which is why a jet needs a long runway",
@@ -142,7 +142,7 @@
    "examples": [
     "8 metres per second is about the speed of a fast cyclist. The air is not thrown down violently. There is simply a great deal of it.",
     "Behind and below a big jet the sinking air curls into two long swirls. Smaller planes are kept several kilometres behind for this reason.",
-    "The downward-moving air spreads out and at last presses on the ground. Added up over a wide area, that extra press equals the weight of the plane."
+    "The downward-moving air spreads out as it sinks, and at last presses very faintly on the ground far below."
    ],
    "perspectives": [],
    "one_view": "That lift goes with downward-moving air follows from the laws of motion. Exact sums for a real plane are done by computer and checked in wind tunnels.",
@@ -156,7 +156,7 @@
    "description": "A pilot has one more way to change lift: the tilt of the wing. The angle between the wing and the oncoming air is called the angle of attack. Tilt the wing up a little more, and the air is turned down more, so lift grows. But there is a limit. At small angles the air flowing over the top follows the curve of the wing. At about 15 degrees for many wings, the air can no longer make the turn. It breaks away from the top surface and tumbles. Lift falls suddenly and drag jumps. This is called a stall. A stall has nothing to do with the engine stopping. A pilot ends a stall by lowering the nose, so that the air follows the wing again.",
    "examples": [
     "A paper plane thrown with its nose too high rears up, seems to hang, and then drops nose first. It has stalled.",
-    "Walk with a postcard and tilt it more and more. The upward push grows, then fades, and the card begins to flutter.",
+    "Walk with a postcard and tilt it further each few paces. The upward push grows, then fades, and the card begins to flutter.",
     "A landing bird tilts her wings steeply and raises a small tuft of feathers at the front of each wing, called the alula."
    ],
    "perspectives": [
@@ -195,8 +195,8 @@
   {
    "concept": "Flaps and slats let a fast wing fly slowly for take-off and landing",
    "status": "defined",
-   "definition": "Flaps are panels that slide out and down from the back edge of a wing. Slats are panels that slide forward from the front edge. Together they make the wing larger and more curved.",
-   "description": "A wing shaped for cruising at 840 kilometres per hour is a poor wing for landing. At a safe landing speed it would not make enough lift. So the wing changes shape. Near the airport, panels called flaps slide back and down from the rear edge of the wing. Panels called slats slide forward from the front edge. The wing becomes larger and much more curved. A wing that makes twice the lift at the same speed can hold the same weight at about seven-tenths of that speed. This lets an airliner land at close to 250 kilometres per hour. Flaps and slats add a lot of drag, so the pilots draw them back in once the plane has climbed away.",
+   "definition": "Flaps are panels that slide out and down from the back edge of a wing. Slats are panels that slide forward from the front edge. Together they give the wing a bigger area and a deeper curve.",
+   "description": "A wing shaped for cruising at 840 kilometres per hour is a poor wing for landing. At a safe landing speed it would not make enough lift. So the wing changes shape. Near the airport, panels called flaps slide back and down from the rear edge of the wing. Panels called slats slide forward from the front edge. The wing becomes larger and far more curved. A wing that makes twice the lift at the same speed can hold the same weight at about seven-tenths of that speed. This lets an airliner land at close to 250 kilometres per hour. Flaps and slats add a lot of drag, so the pilots draw them back in once the plane has climbed away.",
    "examples": [
     "From a window seat over the wing you can watch the flaps creep out before landing, and see gaps open in the wing.",
     "Bend the back edges of a paper plane's wings down by a few millimetres. You have made flaps, and the plane will fly more slowly.",
@@ -205,7 +205,7 @@
    "perspectives": [
     {
      "who": "Frederick Handley Page in Britain and Gustav Lachmann in Germany, about 1918 to 1921",
-     "explanation": "Working separately, each found that a narrow slot behind the front edge lets a wing tilt much further before it stalls. Lachmann is said to have had the idea in hospital after a stall and a crash. Planes could then fly more slowly and land more safely."
+     "explanation": "Working separately, each found that a narrow slot behind the front edge lets a wing tilt much further before it stalls. Lachmann is said to have had the idea in hospital after a stall and a crash. Planes could then fly slowly without stalling, which made landing safer."
     },
     {
      "who": "Harlan Fowler, an American engineer, in 1924",
@@ -221,9 +221,9 @@
    "definition": "The glide ratio is the distance a flyer travels forward for each metre of height lost with no thrust. It equals the lift divided by the drag.",
    "description": "Switch off thrust, and a plane does not drop like a stone. It glides forward and downward along a long slope. The glide ratio says how gentle the slope is. A plane with a glide ratio of 17 travels 17 metres forward for each metre of height lost. The glide ratio is also the lift divided by the drag, so it measures how good a wing is. An airliner's is about 17. A slender racing glider reaches 40 or more. A wandering albatross manages about 20. In August 2001 an Air Transat jet with 306 people on board ran out of fuel over the Atlantic Ocean. From about 10 kilometres up, the pilots glided close to 120 kilometres and landed safely on an island in the Azores.",
    "examples": [
-    "A paper dart let go at a height of 1.5 metres that lands 6 metres away has a glide ratio of 6 divided by 1.5, which is 4.",
+    "A paper dart is let go at a height of 1.5 metres and lands 6 metres away. Its glide ratio is 6 divided by 1.5, which is 4.",
     "An airliner at a height of 1 kilometre with no thrust could reach a runway about 17 kilometres away in still air.",
-    "The Air Transat jet covered 12 kilometres for each kilometre of height, less than its best, because the pilots also had to turn and line up with the runway."
+    "The Air Transat jet covered 12 kilometres for each kilometre of height. That is less than its best, because the pilots also had to turn and line up with the runway."
    ],
    "perspectives": [],
    "one_view": "Glide ratios are measured in flight, and the Air Transat landing is recorded in the official accident report.",
@@ -262,7 +262,7 @@
    ],
    "perspectives": [
     {
-     "who": "Glider pilots in cross-country races",
+     "who": "Pilots who fly in the World Gliding Championships and in national gliding races",
      "explanation": "They carry water when the rising columns of hot air, called thermals, are strong. A heavy glider crosses the gaps between thermals faster. On a weak day a light glider does better, because it sinks more slowly while circling in a thermal. So even 'heavier or lighter?' has no single right answer."
     }
    ],
@@ -311,7 +311,7 @@
   {
    "concept": "A flapping wing is a wing and a propeller in one",
    "status": "defined",
-   "definition": "A bird's wing makes lift along its whole length. On the downstroke the outer part also pushes air backward, which gives the bird thrust.",
+   "definition": "The whole length of a bird's wing makes lift. On the downstroke the outer part also pushes air backward, which gives the bird thrust.",
    "description": "A plane keeps its two jobs apart. The wings lift, and the engines push. A bird does both with the same pair of wings. The inner half of the wing, near the body, moves little during a flap. It works like a plane's wing and makes most of the lift. The outer half, the bird's 'hand', sweeps down and forward quickly on each downstroke. It is twisted so that it sends air backward as well as down. That gives the bird her thrust, as a propeller blade does. On the upstroke many birds fold the wing partly, so that it meets less air. Very small flyers do something more. The wings of a bee or a hummingbird stir a tight swirl of air along the front edge, and the swirl adds lift.",
    "examples": [
     "Watch a pigeon take off from a ledge. The tips of the wings move much further than the parts near the body.",
@@ -328,7 +328,7 @@
      "explanation": "With those sums, the wings of a bumblebee seemed too small for her weight. People used to joke that science proved bees cannot fly. The bees were right, and the sums were the wrong ones for a flapping wing."
     }
    ],
-   "art": "A flying pigeon seen from the side with the inner wing marked 'lift' and the outer wing marked 'thrust', and a small drawing of an insect wing with a swirl along its front edge.",
+   "art": "A flying pigeon seen from the side with the inner wing marked 'lift' and the outer wing marked 'thrust', and a small drawing of an insect wing with a swirl along the front edge.",
    "context": "This card shows how animals fly without separate engines, and where aeroplane sums stop working."
   },
   {
@@ -338,7 +338,7 @@
    "description": "Not everything in the sky uses wings. A hot-air balloon does not have to move at all. It floats in the air as a boat floats in water. Any object in air is pushed up by a force called upthrust. The upthrust equals the weight of the air that the object pushes aside. Each cubic metre of ordinary air has a mass of about 1.2 kilograms. Heat the air to nearly 100 degrees Celsius, and a cubic metre has a mass of only about 0.95 kilograms. So each cubic metre of hot air inside a balloon can carry about a quarter of a kilogram. A balloon holding 2,800 cubic metres can lift close to 700 kilograms, and that includes its own cloth, basket and burner.",
    "examples": [
     "A helium balloon at a fair rises because helium is far less dense than air.",
-    "The balloon facility of the Tata Institute of Fundamental Research in Hyderabad sends up huge thin plastic balloons that carry science instruments above most of the air.",
+    "The Tata Institute of Fundamental Research has a balloon facility in Hyderabad. It sends up huge thin plastic balloons that carry science instruments above most of the air.",
     "In 1783 a hot-air balloon built by the Montgolfier brothers carried the first people into the sky over Paris."
    ],
    "perspectives": [],
@@ -350,10 +350,10 @@
    "concept": "A wing can push in any direction: down on a racing car, up under a boat, sideways on a sail",
    "status": "defined",
    "definition": "A wing makes a force across the flow of air or water. Which way that force points depends on how the wing is set.",
-   "description": "Lift does not have to point up. A wing pushes across the flow, in whichever direction it is set. Turn a wing upside down, and it pushes down. Racing cars carry upside-down wings. At high speed these wings press the car onto the track with a force that can be bigger than the car's weight, and the tyres grip better in corners. Put a wing under water, and it lifts just as it does in air. Some fast ferries ride on underwater wings called hydrofoils, which raise the hull clear of the waves. Stand a wing on its end, and you have a sail. Wind flowing round a sail pushes the boat across the wind and forward. A sailing boat can travel at about 45 degrees towards the wind.",
+   "description": "Lift does not have to point up. A wing pushes across the flow, in whichever direction it is set. Turn a wing upside down, and it pushes down. Racing cars carry upside-down wings. At high speed these wings press the car onto the track with a force that can be bigger than the car's weight. The tyres then grip better in corners. Put a wing under water, and it lifts just as it does in air. Some fast ferries ride on underwater wings called hydrofoils, which raise the hull clear of the waves. Stand a wing on its end, and you have a sail. Wind flowing round a sail pushes the boat across the wind and forward. A sailing boat can travel at about 45 degrees towards the wind.",
    "examples": [
     "The fins of a fish and the flippers of a sea turtle are wings working in water.",
-    "The winged seed of a mahogany or a maple tree spins as it falls. The spinning wing gives lift, so the seed falls slowly and travels further from the parent tree.",
+    "The winged seed of a mahogany or a maple tree spins while falling. The spinning wing gives lift, so the seed falls slowly and travels further from the parent tree.",
     "A fielder's curving throw and a spinner's drifting ball are pushed sideways by the air in a related way."
    ],
    "perspectives": [
@@ -383,7 +383,7 @@
     },
     {
      "who": "Mary Jackson, an engineer at NASA's Langley laboratory in the United States",
-     "explanation": "She began there as a 'human computer', doing sums by hand, and then worked at a wind tunnel that blew air at twice the speed of sound. To become an engineer she needed special permission from the city to attend classes in a school for white students only. In 1958 she became NASA's first Black woman engineer. She studied how air behaves along the skin of fast aircraft."
+     "explanation": "She began there as a 'human computer', doing sums by hand. Then she worked at a wind tunnel that blew air at twice the speed of sound. To become an engineer she needed special permission from the city to attend classes in a school for white students only. In 1958 she became NASA's first Black woman engineer. She studied how air behaves along the skin of fast aircraft."
     }
    ],
    "art": "Two wings seen from above, a straight one and a swept one, with lines of air meeting each at different angles and a small shock wave sketched on the straight one.",
@@ -392,8 +392,8 @@
   {
    "concept": "Why is there lift? Three correct descriptions, and an argument about which explains best",
    "status": "debated",
-   "definition": "Lift can be described by the air sent downward, by the lower air pressure above the wing, or by the circling of air around the wing. All three give the same numbers. People disagree about which is the real explanation.",
-   "description": "This lesson has explained lift by the air a wing sends downward. There are two other correct ways to describe the same flow. The second uses pressure, which is how hard air presses on each square centimetre of a surface. Gauges set into a wing show that the air presses less on the top and more on the bottom. Add up the difference over the whole wing, and you get the lift. The third way uses circulation. The flow past a wing can be treated as a straight stream plus a gentle circling of air around the wing. The strength of the circling gives the lift. These are three views of one flow, and their numbers agree. The disagreement is about which one counts as the cause.",
+   "definition": "Lift can be described in three ways: by the air sent downward, by lower air pressure above the wing, or by air circling the wing. All three give the same numbers. People disagree about which is the real explanation.",
+   "description": "This lesson has explained lift by the air a wing sends downward. There are two other correct ways to describe the same flow. The second uses pressure, which is how hard air presses on each square centimetre of a surface. Gauges set into a wing show that the air presses less on the top than on the bottom. Add up the difference over the whole wing, and you get the lift. The third way uses circulation. The flow past a wing can be treated as a straight stream plus a gentle circling of air around the wing. The strength of the circling gives the lift. These are three views of one flow, and their numbers agree. The disagreement is about which one counts as the cause.",
    "examples": [
     "Smoke trails in a wind tunnel bend downward behind a lifting wing. That shows the first description.",
     "Rows of small pressure gauges on a test wing read low on top and high beneath. That shows the second.",
@@ -455,11 +455,11 @@
   },
   {
    "text": "Birds flying in a V formation use less effort than birds flying alone.",
-   "evidence": "In a study printed in 2014, researchers fitted small recorders to northern bald ibises who had been trained to follow a light aircraft. Each bird placed herself or himself where the air rising off the wing tip of the bird ahead gave extra lift, and timed the wingbeats to match."
+   "evidence": "In a study printed in 2014, researchers fitted small recorders to northern bald ibises who had been trained to follow a light aircraft. Each bird flew where the air rising off the wing tip of the bird ahead gave extra lift. Each also timed the wingbeats to match."
   },
   {
    "text": "Ice or frost on a wing can cut its lift sharply, though it adds very little weight.",
-   "evidence": "Wind tunnel tests show that a layer as rough as sandpaper on the top of a wing makes the air break away early, so the wing stalls at a smaller angle. For this reason aircraft in cold places are sprayed clean before take-off."
+   "evidence": "Wind tunnel tests show that a layer as rough as sandpaper on top of a wing makes the air break away early. The wing then stalls at a smaller angle. For this reason aircraft in cold places are sprayed clean before take-off."
   }
  ],
  "challenging": [
@@ -491,7 +491,7 @@
    "claim": "A plane is held up by the ground, through the air.",
    "who": "Physicists who follow the push of the air all the way down, against the everyday view that the air alone holds a plane",
    "for": "The air sent down by the wings at last presses on the Earth's surface. Sums show that the extra press on the ground, added over a wide area, equals the plane's weight.",
-   "against": "At cruising height the press on the ground is spread so thinly that no instrument could pick it out, and it arrives well after the plane has gone. Engineers find it more useful to say that the air around the wing carries the load.",
+   "against": "At cruising height the press on the ground is spread so thinly that no instrument could pick it out. It also arrives well after the plane has gone. Engineers find it more useful to say that the air around the wing carries the load.",
    "status": "accepted",
    "context": "Both statements are true. They differ in how far along the chain of pushes one chooses to look."
   }
@@ -635,7 +635,7 @@
   ],
   "other_view": {
    "who": "Many aeronautical engineers",
-   "view": "Flight is a matter of forces and flows, and the sums work whether or not anyone finds meaning in them. They would say that a plane is simply held up by lift, and that drawing a lesson about life from a runway is poetry and not engineering."
+   "view": "Flight is a matter of forces and flows, and the sums work whether or not anyone finds meaning in them. They would say that a plane is simply held up by lift. Drawing a lesson about life from a runway is, for them, poetry and not engineering."
   },
   "practice": {
    "title": "Notice what holds you up",
