@@ -153,12 +153,12 @@ function uwFinish() {
         .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
     : "";
 }
-// a game from one of today's units: opens the unit
+// a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
     g = u?.games[uwSeed(day) % u.games.length];
   return g
-    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
     : "";
 }
 // one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests

@@ -17822,7 +17822,13 @@ function fxProgress(id) {
   };
 }
 // open a unit; with `straightIn` it goes into the part the family is up to, skipping the unit's front page
-async function fxOpen(id, straightIn, from) {
+// a unit open is one step in the browser's history, so Back leaves the unit, not the app
+let FXPUSHED = false;
+function fxExit(back) {
+  if (FXPUSHED && navHist.length) goBack();
+  else fxClose(back);
+}
+async function fxOpen(id, straightIn, from, part) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   if (id === lessonLinkId()) lessonLinkDone();
@@ -17838,13 +17844,26 @@ async function fxOpen(id, straightIn, from) {
   FXFROM = from || "";
   FXALL = fxCards(u);
   const d = fxDialog();
+  if (!d.open) {
+    navPush();
+    FXPUSHED = true;
+  }
   FXSI = -1;
   fxMap();
-  if (straightIn) {
+  const at = part ? FXALL.findIndex((c) => c.key === part) : -1;
+  if (at >= 0) {
+    // straight to one part (a game from Today), not the front of the unit
+    const sec = FXALL[at].sec;
+    fxGo(
+      FXALL.sections.findIndex((x) => x.id === sec),
+      FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
+    );
+  } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
+  updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
     if (!d.open || FXSI < 0 || document.visibilityState !== "visible") return;
@@ -18142,6 +18161,7 @@ function fxGo(si, ci) {
 }
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
 function fxClose(back) {
+  FXPUSHED = false;
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -18158,6 +18178,7 @@ function fxClose(back) {
     }
   }
   FXSHEET = null;
+  updBack();
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -18500,7 +18521,7 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose(true);
+  if (a === "close") return fxExit(true);
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
@@ -23140,12 +23161,12 @@ function uwFinish() {
         .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
     : "";
 }
-// a game from one of today's units: opens the unit
+// a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
     g = u?.games[uwSeed(day) % u.games.length];
   return g
-    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
     : "";
 }
 // one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
@@ -31863,6 +31884,7 @@ function navPush() {
 }
 function navBack() {
   if (!navHist.length) return;
+  if (document.getElementById("fxDlg")?.open) fxClose(); // Back from a unit closes the unit first
   const s = navHist.pop();
   navRestoring = true;
   tab = s.tab;
@@ -31916,7 +31938,7 @@ function goBack() {
 }
 function updBack() {
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !navHist.length || !ACC;
+  if (b) b.hidden = !(navHist.length || document.getElementById("fxDlg")?.open) || !ACC;
   const c = document.getElementById("sheetClose"),
     top = navHist[navHist.length - 1];
   if (c && sheet.open) {
@@ -31955,7 +31977,7 @@ function delGrp() {
 }
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
-const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile"]);
+const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile", "uwprep", "lens", "more", "uwint"]);
 const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 // a page: the screen of its sheet, under a heading with the sheet's title
 function pageView() {
@@ -32226,7 +32248,7 @@ function fxWay() {
   }
   c.innerHTML = fxCrumbs();
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz);
+  if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz && !document.getElementById("fxDlg")?.open);
 }
 const fxHome = () => {
   if (ob && (!obLeave() || !S.setup)) return;
@@ -33050,7 +33072,7 @@ document.addEventListener(
     const b = e.target.closest?.("[data-act=fxopen]");
     if (b) {
       e.stopPropagation();
-      fxOpen(b.dataset.u);
+      fxOpen(b.dataset.u, false, "", b.dataset.part);
     }
   },
   true,
@@ -33406,7 +33428,7 @@ document.addEventListener(
       // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
       e.preventDefault();
       e.stopPropagation();
-      FXSI >= 0 ? fxMap() : fxClose(true);
+      FXSI >= 0 ? fxMap() : fxExit(true);
       return;
     }
     if (ob?.quiz) {

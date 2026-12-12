@@ -103,6 +103,7 @@ function navPush() {
 }
 function navBack() {
   if (!navHist.length) return;
+  if (document.getElementById("fxDlg")?.open) fxClose(); // Back from a unit closes the unit first
   const s = navHist.pop();
   navRestoring = true;
   tab = s.tab;
@@ -156,7 +157,7 @@ function goBack() {
 }
 function updBack() {
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !navHist.length || !ACC;
+  if (b) b.hidden = !(navHist.length || document.getElementById("fxDlg")?.open) || !ACC;
   const c = document.getElementById("sheetClose"),
     top = navHist[navHist.length - 1];
   if (c && sheet.open) {
@@ -195,7 +196,7 @@ function delGrp() {
 }
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
-const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile"]);
+const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile", "uwprep", "lens", "more", "uwint"]);
 const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 // a page: the screen of its sheet, under a heading with the sheet's title
 function pageView() {
@@ -466,7 +467,7 @@ function fxWay() {
   }
   c.innerHTML = fxCrumbs();
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz);
+  if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz && !document.getElementById("fxDlg")?.open);
 }
 const fxHome = () => {
   if (ob && (!obLeave() || !S.setup)) return;

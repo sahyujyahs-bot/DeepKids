@@ -1078,7 +1078,13 @@ function fxProgress(id) {
   };
 }
 // open a unit; with `straightIn` it goes into the part the family is up to, skipping the unit's front page
-async function fxOpen(id, straightIn, from) {
+// a unit open is one step in the browser's history, so Back leaves the unit, not the app
+let FXPUSHED = false;
+function fxExit(back) {
+  if (FXPUSHED && navHist.length) goBack();
+  else fxClose(back);
+}
+async function fxOpen(id, straightIn, from, part) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
   if (id === lessonLinkId()) lessonLinkDone();
@@ -1094,13 +1100,26 @@ async function fxOpen(id, straightIn, from) {
   FXFROM = from || "";
   FXALL = fxCards(u);
   const d = fxDialog();
+  if (!d.open) {
+    navPush();
+    FXPUSHED = true;
+  }
   FXSI = -1;
   fxMap();
-  if (straightIn) {
+  const at = part ? FXALL.findIndex((c) => c.key === part) : -1;
+  if (at >= 0) {
+    // straight to one part (a game from Today), not the front of the unit
+    const sec = FXALL[at].sec;
+    fxGo(
+      FXALL.sections.findIndex((x) => x.id === sec),
+      FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
+    );
+  } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
     if (n) fxGo(n.i, pos?.s === n.i ? pos.c || 0 : 0);
   }
+  updBack(); // the Back button at the top shows while a unit is open
   clearInterval(FXTICK);
   FXTICK = setInterval(() => {
     if (!d.open || FXSI < 0 || document.visibilityState !== "visible") return;
@@ -1398,6 +1417,7 @@ function fxGo(si, ci) {
 }
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
 function fxClose(back) {
+  FXPUSHED = false;
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -1414,6 +1434,7 @@ function fxClose(back) {
     }
   }
   FXSHEET = null;
+  updBack();
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
@@ -1756,7 +1777,7 @@ function fxClick(e) {
     u = FXPU[sec?.dataset.uid] || FXU,
     F = fxSt(),
     d = document.getElementById("fxDlg");
-  if (a === "close") return fxClose(true);
+  if (a === "close") return fxExit(true);
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
