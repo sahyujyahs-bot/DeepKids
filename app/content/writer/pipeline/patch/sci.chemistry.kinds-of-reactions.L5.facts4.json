@@ -1,0 +1,27 @@
+{
+ "unit": "sci.chemistry.kinds-of-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Zinc was one of the hardest metals to win from rock. In a furnace hot enough to reduce the ore, the zinc comes off as a vapour. If the vapour meets air, it is oxidised straight back. At Zawar in Rajasthan, workers solved this by about the 12th century CE, and perhaps earlier (sources differ, and some give the 9th century). They packed ore and charcoal into clay pots, sealed them, and placed them upside down over a cool chamber. The zinc vapour passed down a clay tube, away from the air, and dripped out as liquid metal. Archaeologists found rows of these pots still in place. Europe learnt to make zinc in the 1700s, and the method came there from Asia."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Zinc was one of the hardest metals to win from rock. In a furnace hot enough to reduce the ore, the zinc comes off as a vapour. If the vapour meets air, it is oxidised straight back. At Zawar in Rajasthan, workers solved this by about the 12th century CE, and perhaps earlier. They packed ore and charcoal into clay pots, sealed them, and placed them upside down over a cool chamber. The zinc vapour passed down a clay tube, away from the air, and dripped out as liquid metal. Archaeologists found rows of these pots still in place. Europe learnt to make zinc in the 1700s, by a method much like this one. Some historians think the idea came from Asia, since zinc from India was sold in Europe from about 1600. No record shows how it travelled."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Main investigation: the browning race of four slices from one apple (bare, wrapped, dipped in plain water, dipped in lemon juice), checked every 10 minutes for 40 to 60 minutes, with a second round of kitchen liquids and a five-day steel wool project. Written on paper only: a person must try it. A grown-up cuts the fruit. Allow up to 90 minutes if the apple browns slowly, or use banana or brinjal. The rusting project needs plain steel wool, and rusting is slower in cold weather, so allow up to 7 days. The copper sulphate displacement, quicklime, kilns and furnaces are for reading only. No flame, boiling, strong acid or base or mixing of cleaning products is used. Coins are not used in this lesson, but the beads in the hand-over activity are small parts for children under 5. Fact check 8 Dec 2026: 25 items were read against what is known. Softened: Keeladi gold (now 'gold jewellery in museums'), hard water in Indian cities, banded iron and ore timing, boat-yard zinc block timing, kitchens that soak banana and brinjal. The game's second pass is practice only, so the top score of 32 is true. The browning race and the rust project are designs: a person must run them once. Second fact check (12 Dec 2026): 15 confirmed, 4 corrected, 2 softened, 6 left. Corrected: India's banded iron rocks are older than the rise of oxygen in the air (the card had the order the other way), the Delhi pillar is over seven metres long with about one metre under the ground, the Rasaratna Samuccaya date is a range, and the ice calorimeter work was in 1782 and 1783. Softened: wootz export date, and who oxidised the iron. Facts confirmed 13 Dec 2026: 7 confirmed, 1 corrected, 1 open. Corrected: the card on Europe and zinc now says some historians think the idea came from Asia, with no record of how, and the Zawar start date notes that sources differ."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rasaratna Samuccaya: the date (13th to 16th century CE) and zinc extraction by downward distillation are attested in secondary sources (Wikipedia; P. C. Ray and P. T. Craddock as cited). The card's detail that zinc ore is heated with plant matter in a closed vessel was not read in the text itself: needs a reader of the Sanskrit."
+   ]
+  }
+ ]
+}

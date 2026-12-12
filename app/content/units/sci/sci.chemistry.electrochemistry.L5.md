@@ -199,7 +199,7 @@ Volta's two metals are one way to separate charge. Living cells found another, l
 ### A fuel cell is a cell that is fed from outside and does not run down · *defined*
 **Definition:** A fuel cell is an electrochemical cell that is supplied continuously with a fuel, such as hydrogen, and with oxygen. It turns their reaction directly into electric current.
 
-A battery carries all its reacting substances inside, so it runs down. A fuel cell is supplied from outside as it works. Hydrogen gas is fed to the anode, where each hydrogen atom gives up an electron. The electrons go round the outside circuit and do work. At the cathode, oxygen from the air takes up the electrons and joins the hydrogen ions. The only product is water. It is the burning of hydrogen, with the two halves kept apart and no flame. William Grove in Britain built the first one in 1839. Fuel cells gave electricity and drinking water to the Apollo spacecraft. Buses and trains running on hydrogen fuel cells are on trial in India and elsewhere.
+A battery carries all its reacting substances inside, so it runs down. A fuel cell is supplied from outside as it works. Hydrogen gas is fed to the anode, where each hydrogen atom gives up an electron. The electrons go round the outside circuit and do work. At the cathode, oxygen from the air takes up the electrons and joins the hydrogen ions. The only product is water. It is the burning of hydrogen, with the two halves kept apart and no flame. William Grove in Britain built the first one in 1839. Fuel cells gave electricity and drinking water to the Apollo spacecraft. Hydrogen fuel cell buses run in Leh in Ladakh, and India's first hydrogen train, between Jind and Sonipat in Haryana, was flagged off in July 2026.
 - e.g. A fuel cell is quiet, and gives out only water and some heat.
 - e.g. The hard part is the hydrogen. Most hydrogen today is made from natural gas, which releases carbon dioxide.
 - e.g. 'Green hydrogen' is hydrogen made by splitting water with electricity from the Sun or wind. It is electrolysis followed, later, by the reverse reaction in the fuel cell.
@@ -212,7 +212,7 @@ In the 1930s a clay jar about 13 to 15 centimetres tall was reported from a site
 - e.g. A thing that could work as a cell is not proof that anyone used it as one.
 - **Wilhelm König in 1938, and later popular writers:** The copper, the iron and the sealed jar look designed. People may have used it to plate small objects with gold or to give a tingle for healing.
 - **Most archaeologists who have written on it:** Similar jars elsewhere held rolled documents. The asphalt seal covers the top completely, which would make refilling or wiring awkward. With no wires and no writings, 'battery' is a guess.
-- **Those who quote the Agastya Samhita verse, and scholars who have looked for the source:** The verse does read like a working cell. But it became known in the early 1900s, through a manuscript said to have been found in Ujjain. No independent dating of that manuscript has been shown, so historians cannot say when the verse was written. Until one is found, it cannot be counted as ancient knowledge.
+- **Those who quote the Agastya Samhita verse, and scholars who have looked for the source:** The verse does read like a working cell. But it became known in the 1920s, through copies of copies of a manuscript said to have been found in Ujjain. No one who wrote about it is known to have held the original pages. Accounts differ on the manuscript's date, and no independent dating has been shown, so historians cannot say when the verse was written. Until one is found, it cannot be counted as ancient knowledge.
 ### What electric charge is, nobody can say · *idea*
 **Definition:** Electric charge is a property of some particles that makes them attract or repel each other. It comes in two kinds, called positive and negative.
 
@@ -699,7 +699,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 - Ships and boats have zinc blocks on their hulls. Pipelines have magnesium blocks buried beside them. Each block is eaten in place of the steel.
 - Aluminium is made by electrolysis, which uses a great deal of electricity. Recycling an aluminium can takes about one-twentieth as much.
 - Hospitals use an ECG machine to read the voltage changes of a beating heart from the skin.
-- Hydrogen fuel cells give electricity and only water as waste. Trials of hydrogen buses and trains are under way in India and other countries.
+- Hydrogen fuel cells give electricity and only water as waste. Hydrogen buses run in Leh, and a hydrogen train was flagged off between Jind and Sonipat in Haryana in 2026. Other countries are trying them too.
 
 ## Spotted around us
 - Open the cover of a torch, a remote or a clock with a grown-up and look at one cell. Notice the plus bump and the flat minus end, and read the voltage printed on the side. Do not open the cell itself.

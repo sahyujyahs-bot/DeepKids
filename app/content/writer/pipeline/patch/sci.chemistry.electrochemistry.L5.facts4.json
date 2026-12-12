@@ -1,0 +1,32 @@
+{
+ "unit": "sci.chemistry.electrochemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "The verse does read like a working cell. But it became known in the 1920s, through copies of copies of a manuscript said to have been found in Ujjain. No one who wrote about it is known to have held the original pages. Accounts differ on the manuscript's date, and no independent dating has been shown, so historians cannot say when the verse was written. Until one is found, it cannot be counted as ancient knowledge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A battery carries all its reacting substances inside, so it runs down. A fuel cell is supplied from outside as it works. Hydrogen gas is fed to the anode, where each hydrogen atom gives up an electron. The electrons go round the outside circuit and do work. At the cathode, oxygen from the air takes up the electrons and joins the hydrogen ions. The only product is water. It is the burning of hydrogen, with the two halves kept apart and no flame. William Grove in Britain built the first one in 1839. Fuel cells gave electricity and drinking water to the Apollo spacecraft. Hydrogen fuel cell buses run in Leh in Ladakh, and India's first hydrogen train, between Jind and Sonipat in Haryana, was flagged off in July 2026."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Hydrogen fuel cells give electricity and only water as waste. Hydrogen buses run in Leh, and a hydrogen train was flagged off between Jind and Sonipat in Haryana in 2026. Other countries are trying them too."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Main investigation: five plain iron nails for seven days (dry, tap water, salt water, oiled in salt water, foil-wrapped in salt water), with a lemon cell as a secondary activity, a galvanised-against-plain project and a rust shield challenge. Written on paper only: a person must try it. The foil-protects result has not been tested for this lesson and depends on good contact between the foil and the nail, so a person must run it once before it is published and say what was seen. Nails are plain iron, not galvanised, and are pointed, so a grown-up sands them. Salt water is poured away and never drunk. One lemon cell will not light a bulb. Three to five in a row may make a small red LED glow faintly, and many families will not have an LED, so it is not the main investigation. Batteries only, no mains electricity anywhere. Never cut open, heat, crush or short-circuit any cell. Leaked or swollen cells are handled by a grown-up only. Copper sulphate, plating baths and smelting are for reading only. No strong acids or bases, no flame and no boiling are used. This lesson's deep truth (the same iron rusts or stays clean, depending on what it touches) is different from the Class 4 lesson's (a battery is a rust-like reaction with a wire in the way). Some of its cards, such as why iron rusts and the ways to stop rust, extend the Class 4 cards of the same names. Fact check 8 Dec 2026: 33 items on the verify list were read against what is known. Softened: Reasi lithium (early estimate), jar height and the British Museum attribution, Agastya Samhita source, ceiling fan comparison, inverter cycles, Marcet and Faraday wording. The foil-protects-nail result is still a design and not a measured result; summary, roots and big questions now say 'should' and 'may'. A person must run the five-nail test once. Second fact check (12 Dec 2026): 27 confirmed, 2 corrected, 0 softened, 5 left. Corrected: Franklin's choice of positive and negative is dated 1747, and Faraday was apprenticed to a bookbinder at fourteen, so the story now says he left school at about thirteen and became a bookbinder's apprentice. Reasi lithium checked again: an inferred estimate of February 2023, two auctions drew no bidders and more exploration was ordered, so 'early estimate, no mine proved' stays true. The foil-protects-nail result is still untested. Facts confirmed 13 Dec 2026: 8 confirmed, 2 corrected, 1 open. Corrected: the Agastya Samhita verse is dated to the 1920s (Vedic Magazine, December 1923) and came through copies, and hydrogen buses and the Jind to Sonipat train are now stated as running."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The foil-protects-nail result is a design, not a measured result: a person must run the five-nail test once before it is published."
+   ]
+  }
+ ]
+}

@@ -13380,6 +13380,14 @@ function strmPage(B, o) {
 // the five levels to choose from, in a stream and in Trivia
 const strmLevelBar = (lv) =>
   `<div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>`;
+// a step back up the trail in Streams: to the list of streams, a stream, or a stream's level
+function strmCrumb(key, level) {
+  ui.strmOpen = null;
+  ui.strm = key || null;
+  if (level) ui.strmLvl = +level;
+  render();
+  scrollTo(0, 0);
+}
 // where the child is in Streams, as a trail: Streams > a stream > its level > the activity (each but the last is a button)
 function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
@@ -13427,13 +13435,6 @@ Object.assign(ACT, {
     navPush();
     ui.strm = b.dataset.k;
     sfx("tap");
-    render();
-    scrollTo(0, 0);
-  },
-  strmcrumb(b) {
-    ui.strmOpen = null;
-    ui.strm = b.dataset.s || null;
-    if (b.dataset.l) ui.strmLvl = +b.dataset.l;
     render();
     scrollTo(0, 0);
   },
@@ -15150,6 +15151,8 @@ function viewToday() {
             : "nothing planned",
         ]),
   ]);
+  if (ui.planNew?.length)
+    h += `<section class="card plannew"><b class="h5">Your plan is updated</b><ul class="sm">${ui.planNew.map((c) => `<li>${esc(c)}</li>`).join("")}</ul><p class="xs muted">What you see below already follows these changes.</p><button class="link xs" data-act="plannewx">Got it</button></section>`;
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
   if (paceNudgeDue() && !S.unschool)
@@ -15217,6 +15220,10 @@ function fxTodayTop(animate) {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  plannewx() {
+    ui.planNew = null;
+    render();
+  },
   lessonlinkx() {
     lessonLinkDone();
     render();
@@ -15807,8 +15814,12 @@ function trackCard() {
   const isB = ["ncert", "cambridge", "nios"].includes(S.board),
     cur = S.unschool ? "unschool" : isB ? "board" : S.board === "waldorf" ? "waldorf" : "combined",
     names = { board: "Board", combined: "DeepKids", unschool: "Unschooling" };
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><div class="seg">${Object.entries(names)
-    .map(([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`)
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><div class="seg">${Object.entries(
+    names,
+  )
+    .map(
+      ([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`,
+    )
     .join("")}</div><p class="xs muted">${TRACK_SAY[cur]}</p>${
     isB
       ? `<div class="row chips">${[
@@ -15816,10 +15827,60 @@ function trackCard() {
           ["cambridge", "Cambridge Primary"],
           ["nios", "NIOS"],
         ]
-          .map(([k, n]) => `<button type="button" class="chip" aria-pressed="${S.board === k}" data-act="trackboard" data-b="${k}">${S.board === k ? "✓ " : ""}${n}</button>`)
+          .map(
+            ([k, n]) =>
+              `<button type="button" class="chip" aria-pressed="${S.board === k}" data-act="trackboard" data-b="${k}">${S.board === k ? "✓ " : ""}${n}</button>`,
+          )
           .join("")}</div>`
       : ""
-  }${S.unschool ? intBox() : bandNote(boardsOn())}</div></section>`;
+  }${S.unschool ? intBox() + planFold("All interests", "The full list, to pick from", profInterests()) : bandNote(boardsOn())}</div></section>`;
+}
+// the class (or level) each chosen subject starts at: tap one to change it; the plan follows at once
+function levelCard() {
+  const word = obLvlWord({ board: S.board }),
+    S1 = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
+  return `<section class="sec"><div class="sech"><h3>${word} for each subject</h3><span class="xs muted">Tap to change</span></div><div class="card">${S1.map(
+    (s) => {
+      const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), s)).length
+        ? boardClasses(boardsOn(), s)
+        : [1, 2, 3, 4, 5];
+      return `<div class="lvset ${subjClass(s)}"><b>${SUBJ[s]}</b><div class="row chips lvlrow">${L.map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${S.levels[s] === l}" data-act="lvlset" data-s="${s}" data-l="${l}" aria-label="${word} ${l}"><b>${word} ${l}</b></button>`).join("")}</div></div>`;
+    },
+  ).join("")}</div></section>`;
+}
+// what changed in the plan settings since the family last pressed Update plan: the snapshot is taken when they first look
+const planSnap = () => ({
+  track: trackName(),
+  subjects: [...S.subjects],
+  levels: { ...S.levels },
+  interests: intSt().map((x) => x.t),
+});
+function planChanges() {
+  const a = (ui.psnap = ui.psnap || planSnap()),
+    b = planSnap(),
+    out = [],
+    list = (x) => x.join(", ");
+  if (a.track !== b.track) out.push(`Track: ${b.track}`);
+  b.subjects.filter((x) => !a.subjects.includes(x)).forEach((x) => out.push(`${SUBJ[x]} added`));
+  a.subjects.filter((x) => !b.subjects.includes(x)).forEach((x) => out.push(`${SUBJ[x]} left out`));
+  b.subjects.forEach((x) => {
+    if (a.levels[x] && a.levels[x] !== b.levels[x])
+      out.push(`${SUBJ[x]}: ${obLvlWord({ board: S.board })} ${a.levels[x]} → ${b.levels[x]}`);
+  });
+  const add = b.interests.filter((x) => !a.interests.includes(x)),
+    drop = a.interests.filter((x) => !b.interests.includes(x));
+  if (add.length) out.push(`Interests added: ${list(add)}`);
+  if (drop.length) out.push(`Interests removed: ${list(drop)}`);
+  return out;
+}
+// the end of Plan settings: what has changed, and the button that confirms it and shows it on Today
+function planUpdateCard() {
+  const C = planChanges();
+  return `<section class="sec"><div class="card planupdate"><b class="h5">Update plan</b>${
+    C.length
+      ? `<p class="sm">Your changes are saved. Today and Plan already follow them:</p><ul class="sm">${C.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
+      : `<p class="sm muted">No changes yet. Change the track, a ${obLvlWord({ board: S.board }).toLowerCase()}, a subject or an interest above, and they show here.</p>`
+  }<button class="btn sm self-start" data-act="planupdate" ${C.length ? "" : "disabled"}>Update plan</button></div></section>`;
 }
 // builds the plan again from the same choices with the track (or board) changed, and stays on this page
 function trackApply(d) {
@@ -17011,7 +17072,7 @@ function planPart(k) {
   }
   // how the plan is made: times, subjects, levels, pace and the refresher (Plan settings)
   if (k === "tell")
-    return `<div id="paceSec">${trackCard()}${dayFitNote()}${subjCard()}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}<section class="sec">${rfTiming()}</section></div><section class="sec">${acctLine()}</section>`;
+    return `<div id="paceSec">${trackCard()}${dayFitNote()}${subjCard()}${levelCard()}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}<section class="sec">${rfTiming()}</section></div>${planUpdateCard()}<section class="sec">${acctLine()}</section>`;
   if (k === "cal")
     return `<section class="sec"><div class="seg">${Object.entries(PLAN_VIEWS)
       .map(([kk, nm]) => `<button aria-pressed="${v === kk}" data-act="pv" data-v="${kk}">${nm}</button>`)
@@ -17627,6 +17688,22 @@ Object.assign(ACT, {
       commit();
     }
   },
+  lvlset(b) {
+    const s = b.dataset.s;
+    S.levels = { ...S.levels, [s]: +b.dataset.l };
+    sfx("tick");
+    commit();
+  },
+  planupdate() {
+    ui.planNew = planChanges();
+    ui.psnap = null;
+    sfx("win");
+    ui.sheet = null;
+    if (sheet.open) sheet.close();
+    tab = "today";
+    render();
+    scrollTo(0, 0);
+  },
   subtog(b, e, a, k) {
     const s = b.dataset.s,
       on = S.subjects.includes(s);
@@ -18163,7 +18240,9 @@ function profPlan() {
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
    <section class="sec">${subjCard()}</section>
+   ${levelCard()}
    <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
+   ${planUpdateCard()}
    ${acctLine()}</div>`;
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
@@ -20693,7 +20772,7 @@ function accountCard() {
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
     return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
-   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
+   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free trial period.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -20717,21 +20796,21 @@ function accountCard() {
 // the family's set-up as it stands now, to change a part of it (here, or in Plan settings) and build the plan again
 const obFromPlan = () =>
   JSON.parse(
-      JSON.stringify({
-        child: S.child,
-        age: S.age,
-        board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
-        unschool: !!S.unschool,
-        interests: (S.interests || []).map((x) => x.t),
-        plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
-        levels: S.levels,
-        // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
-        picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
-        hpd: S.hpd || DEF_HPD,
-        mode: S.mode || (S.plus ? "booksplus" : "books"),
-      }),
-    );
+    JSON.stringify({
+      child: S.child,
+      age: S.age,
+      board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
+      unschool: !!S.unschool,
+      interests: (S.interests || []).map((x) => x.t),
+      plus: S.plus,
+      subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
+      levels: S.levels,
+      // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
+      picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
+      hpd: S.hpd || DEF_HPD,
+      mode: S.mode || (S.plus ? "booksplus" : "books"),
+    }),
+  );
 function startOnboarding() {
   ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
@@ -20962,7 +21041,9 @@ function obSide(d) {
   return `<span class="eyebrow">Your plan so far</span>
    <h2 class="obsn">${esc(d.child || "Your child")}${d.age ? ", age " + d.age : ""}</h2>
    <dl class="obsl"><dt>Track</dt><dd>${track || "Not chosen yet"}</dd>${
-     !d.unschool && d.board && d.board !== "none" ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>` : ""
+     !d.unschool && d.board && d.board !== "none"
+       ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>`
+       : ""
    }${d.unschool && (d.interests || []).length ? `<dt>Curious about</dt><dd>${(d.interests || []).length} picked</dd>` : ""}</dl>
    ${day ? `<p class="sm"><b>What a day looks like.</b> ${day}</p>` : ""}
    <p class="sm muted"><b>Why we ask.</b> Age sets the starting level. You can change anything later, any time.</p>`;
@@ -21210,6 +21291,9 @@ Object.assign(ACT, {
   logout(b, e, a, k) {
     logOutNow();
   },
+  signin() {
+    signInHere();
+  },
   checksaved(b, e, a, k) {
     if (!store) {
       ui.saved = { err: "This view isn't connected to your account, so data is only on this device." };
@@ -21253,6 +21337,42 @@ const dayOf = (t) => fmt(iso(new Date(t)));
 const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
 // what a subscription costs, in a few words: "₹299 a month"
 const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
+// one plan and its price, as a line: "Yearly · ₹2,999 (₹250 a month)"
+const planLine = (p) =>
+  `<span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round(p.inr / p.months) * 100)} a month)</span>` : ""}</span>`;
+// what the button says to keep a plan going: "Renew next month", "Renew for a year"
+const renewLabel = (p) =>
+  p.months === 1 ? "Renew next month" : p.months === 12 ? "Renew for a year" : `Renew for ${p.months} months`;
+// auto-pay in plain words, from the subscription row: on, waiting, not finished, ending or off
+function autoPaySay(sub) {
+  if (!sub) return "off. Nothing is set up.";
+  const end = sub.current_end ? dayOf(sub.current_end) : "";
+  if (sub.status === "created")
+    return "not finished. You started setting it up and it was not completed. Nothing is charged except the ₹5 set-up, which is refunded. You can cancel it here.";
+  if (sub.status === "pending") return "waiting for your bank to confirm.";
+  if (["active", "authenticated"].includes(sub.status))
+    return sub.cancel_at_period_end
+      ? `off. Your plan ends on ${end}.`
+      : `on${sub.inr ? ` · ${priceSay(sub)}` : ""}. ${end ? `Next charge on ${end}.` : "The first charge comes when your free trial period ends."}`;
+  return "off. Your last plan has ended.";
+}
+// someone trying the app has no account: the plans and prices come from the server's public list, once, and the page is drawn again
+function guestPlans() {
+  if (ui.plans === undefined && window.DK_PLATFORM?.plans) {
+    ui.plans = null;
+    window.DK_PLATFORM.plans().then(
+      (j) => {
+        ui.plans = j && Array.isArray(j.prices) ? j : false;
+        if (ui.sheet?.mode === "profile") renderSheet();
+      },
+      () => (ui.plans = false),
+    );
+  }
+  const J = ui.plans;
+  return J?.prices?.length
+    ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free trial period ends.</p>`
+    : "";
+}
 // the family's plan in plain words: which day of the free week, when it ends, what is paid and when it renews
 function planSay(P) {
   const sub = P.subscription,
@@ -21263,15 +21383,20 @@ function planSay(P) {
     price = sub?.inr ? ` · ${priceSay(sub)}` : "";
   if (live && sub.cancel_at_period_end)
     return `Ends on ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active") return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
+  if (live && sub.status === "active")
+    return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
   // a plan switched to: it waits for the day the old one ends
   if (live && sub.status === "authenticated" && sub.current_end)
     return `${planName(sub.months)} plan${price} starts on ${dayOf(sub.current_end)}`;
   if (live && left > 0)
-    return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
-  if (left > 0) return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
-  if (P.until && new Date(P.until) > now) return `Free membership ends on ${dayOf(P.until)}. Subscribe to continue after that`;
-  return "Your free week has ended. Subscribe to continue";
+    return `Free trial period: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (left > 0) return `Free trial period: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
+  // a date on the account with no payment behind it is free time (the trial, or time given to the account)
+  if (P.until && new Date(P.until) > now)
+    return (P.history || []).some((h) => h.kind !== "ai")
+      ? `Member until ${dayOf(P.until)}. Subscribe to continue after that`
+      : `Free trial period ends on ${dayOf(P.until)}. Subscribe to continue after that`;
+  return "Your free trial period has ended. Subscribe to continue";
 }
 function billingView() {
   setSheetTitle("Plan and subscription");
@@ -21282,17 +21407,21 @@ function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time. The plans and prices show here once you are signed in.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
+    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
     ending = live && sub.cancel_at_period_end,
+    // an auto-pay that was started but not finished ("created") can be cancelled too
+    cancellable =
+      sub && ["active", "authenticated", "pending", "created"].includes(sub.status) && !sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
-      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round(p.inr / p.months) * 100)} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
-    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
+      `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
+    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? renewLabel(p) : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
-    switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),
+    switches = longer.map((p) => planRow(p, "switchplan", renewLabel(p))).join(""),
+    now = live && !ending ? P.prices.find((p) => p.months === sub.months) : null,
     // a subscription started now is charged only when the free time ends; today Razorpay takes ₹5 to set up auto-pay and gives it back
     free = Math.max(Date.parse(P.trial) || 0, Date.parse(P.until) || 0),
     chargeNote =
@@ -21307,11 +21436,15 @@ function billingBody() {
         `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
-  return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
-    ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
-    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free week"} ends. Until then you keep your current plan.</p>` : ""}
+  const email = window.DK_PLATFORM?.user?.()?.email;
+  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="h4">${esc(planSay(P))}</b>
+    ${live ? "" : `<p class="sm">You are not on a monthly or yearly plan yet. Nothing is charged until you subscribe.</p>`}
+    <p class="sm"><b>Auto-pay:</b> ${esc(autoPaySay(sub))}</p>
+    ${now ? `<div class="row" style="justify-content:space-between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
+    ${cancellable ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>${live ? "Cancel subscription" : "Cancel the auto-pay set-up"}</button>` : ""}
+    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
-    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+    <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
   <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
@@ -21913,7 +22046,15 @@ Object.assign(ACT, {
     billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m));
   },
   cancelsub(b, e, a, k) {
-    if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
+    const st = window.DK_PLATFORM.plus?.()?.subscription?.status;
+    if (
+      !confirm(
+        st === "created"
+          ? "Cancel the auto-pay set-up? Nothing more will be charged."
+          : "Cancel your subscription? You keep everything you paid for until the period ends, and nothing more is charged.",
+      )
+    )
+      return;
     billingDo(() => window.DK_PLATFORM.cancelSubscription());
   },
 });
@@ -23320,39 +23461,59 @@ function renderMain() {
 }
 /* onboarding progress reads as steps, not as something to swipe */
 /* topic chips: no "?" when a topic has no chapter number */
+// where the family is, as one trail on every screen: the tab, its section, then whatever is open on top.
+// Each part but the last is a button that goes back to that level; CRUMBGO holds what each one does.
+let CRUMBGO = [];
+function navTrail() {
+  const names = { today: "Today", week: "Plan", journey: "Progress", library: "Library", stream: "Streams", newunits: "New units" },
+    T = [],
+    leave = () => {
+      if (isPage()) ui.sheet = null;
+      ui.strmOpen = null;
+    },
+    root = (f) => ({
+      t: names[tab] || "Today",
+      go: () => {
+        leave();
+        ui.strm = null;
+        ui.tday = null;
+        f?.();
+        render();
+        scrollTo(0, 0);
+      },
+    }),
+    grouped = (G, L, cur, pick) => {
+      const g = G.find((x) => x[1].includes(cur));
+      if (!g) return;
+      T.push({ t: g[0], go: () => { leave(); pick(g[1][0]); render(); scrollTo(0, 0); } });
+      if (g[1].length > 1) T.push({ t: (L.find((x) => x[0] === cur) || [])[1] || "" });
+    };
+  if (isPage() && ui.sheet.mode === "profile") {
+    const k = PROF[ui.prof] ? ui.prof : WIDEMQ.matches ? "child" : "";
+    T.push({ t: "Profile", go: () => { ui.prof = ""; render(); scrollTo(0, 0); } });
+    if (k) T.push({ t: PROF[k][0] });
+    return T;
+  }
+  T.push(root());
+  if (tab === "today" && ui.tday && ui.tday !== today) T.push({ t: fmt(ui.tday) });
+  if (tab === "week") grouped(PLANTABS, SEGS.week, seg("week"), (v) => ((ui.seg = ui.seg || {}).week = v));
+  if (tab === "journey") T.push({ t: (SEGS.journey.find((x) => x[0] === seg("journey")) || [])[1] || "" });
+  if (tab === "library" && !isPage()) grouped(LIBTABS, LIBT, ui.lt || "topics", (v) => (ui.lt = v));
+  if (tab === "stream" && !isPage()) {
+    const tr = strmTrail();
+    T.length = 0;
+    tr.forEach((c, i) => T.push(i < tr.length - 1 ? { t: c.t, go: () => strmCrumb(c.s || "", c.l) } : { t: c.t }));
+  }
+  if (isPage()) T.push({ t: document.getElementById("sheetTitle")?.textContent || "" });
+  return T;
+}
 function fxCrumbs() {
   if (!ACC) return "";
-  if (ob) {
-    return "<b>Set up</b>";
-  }
-  const T = {
-      today: "Today",
-      week: "Plan",
-      journey: "Progress",
-      library: "Library",
-      stream: "Streams",
-      newunits: "New units",
-    },
-    parts = [T[tab] || "Today"];
-  if (tab === "today" && ui.tday && ui.tday !== today) parts.push(fmt(ui.tday));
-  if (tab === "stream") {
-    const tr = strmTrail();
-    if (tr.length < 2) return "";
-    return tr
-      .map((c, i) =>
-        i < tr.length - 1
-          ? `<button class="fxcr" data-act="strmcrumb" data-s="${esc(c.s || "")}" data-l="${c.l || ""}">${esc(c.t)}</button><i>›</i>`
-          : `<b>${esc(c.t)}</b>`,
-      )
-      .join("");
-  }
-  if (parts.filter(Boolean).length < 2) return ""; // a main tab on its own is already marked in the tab bar
-  return parts
-    .filter(Boolean)
-    .map((p, i, a) =>
-      i < a.length - 1 ? `<button class="fxcr" data-fxcr="${i}">${esc(p)}</button><i>›</i>` : `<b>${esc(p)}</b>`,
-    )
-    .join("");
+  if (ob) return "<b>Set up</b>";
+  const T = navTrail().filter((c) => c.t);
+  if (T.length < 2) return "";
+  CRUMBGO = T.map((c) => c.go);
+  return T.map((c, i) => (i < T.length - 1 ? `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button><i>›</i>` : `<b>${esc(c.t)}</b>`)).join("");
 }
 function fxWay() {
   const w = document.querySelector("header.top .wrap");
@@ -23445,7 +23606,10 @@ Object.assign(ACT, {
     sfx("tap");
     trackApply(d);
     if (way === "unschool" && (S.interests || []).length < 3)
-      toast("Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.", 6000);
+      toast(
+        "Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.",
+        6000,
+      );
   },
   trackboard(b) {
     const d = obFromPlan();
@@ -23484,6 +23648,31 @@ function playItem(it, toExperiment) {
 }
 // logging out: on the website it signs out of Google; in the app it forgets the log-in on this device. The family's
 // plan stays with its account
+// a family trying the app signs in right where they are: Google opens at once, and they come back to the same screen
+function signInHere() {
+  try {
+    localStorage.setItem(
+      "dk-return",
+      JSON.stringify({ tab, prof: ui.prof, sheet: ui.sheet ? { mode: ui.sheet.mode, p: ui.sheet.p } : null }),
+    );
+  } catch (e) {}
+  sfx("tap");
+  if (window.DK_PLATFORM?.signIn) window.DK_PLATFORM.signIn();
+  else window.DK_PLATFORM?.signOut?.(); // no direct sign-in here: the welcome screen has it
+}
+// back from Google, signed in: the screen they were on is shown again
+function signInReturn() {
+  let r = null;
+  try {
+    r = JSON.parse(localStorage.getItem("dk-return") || "null");
+    localStorage.removeItem("dk-return");
+  } catch (e) {}
+  if (!r || window.DK_PLATFORM?.guest || !S.setup) return;
+  if (r.tab) tab = r.tab;
+  if (r.prof) ui.prof = r.prof;
+  if (r.sheet?.mode) openSheet(r.sheet);
+  else render();
+}
 function logOutNow() {
   sheet.close();
   if (window.DK_PLATFORM?.signOut) {
@@ -24320,6 +24509,8 @@ document.addEventListener(
     const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {});
     D["man:" + b.dataset.id] = 1;
     D["sec:" + b.dataset.id] = 1;
+    // a game played counts on Today too: that game is not offered again
+    if (DATA.units?.[FXU.id]?.games?.some((g) => g.id === b.dataset.id)) triedSt().done["game:" + FXU.id + "|" + b.dataset.id] = today;
     fxStamp(FXU.id);
     save();
     b.textContent = "✔ Marked done";
@@ -24554,23 +24745,11 @@ document.addEventListener(
       fxHome();
       return;
     }
-    const sc = e.target.closest('[data-act="strmcrumb"]');
-    if (sc) {
+    const cr = e.target.closest("[data-crumb]");
+    if (cr) {
       e.preventDefault();
       e.stopPropagation();
-      ACT.strmcrumb(sc);
-      return;
-    }
-    const c = e.target.closest("[data-fxcr]");
-    if (c) {
-      e.preventDefault();
-      e.stopPropagation();
-      if (+c.dataset.fxcr === 0) {
-        if (tab === "today") ui.tday = null;
-        else ui.seg && (ui.seg.week = undefined);
-        render();
-        scrollTo(0, 0);
-      }
+      CRUMBGO[+cr.dataset.crumb]?.();
       return;
     }
     const b = e.target.closest("#backTop");
@@ -24637,6 +24816,7 @@ document.addEventListener("visibilitychange", trackVisibleTime);
 /* History: every finished part, named clearly (lesson parts of board chapters too, not only whole chapters) */
 // To finish: units show all parts and the core path separately
 boot().then(() => {
+  signInReturn();
   newUnitsFromLink();
   loadReady();
   playEnter();
