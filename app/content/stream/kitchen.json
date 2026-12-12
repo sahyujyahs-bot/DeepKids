@@ -1,11 +1,11 @@
 [
  {
   "id": "sinkfloat",
-  "name": "Sink or float?",
+  "name": "Test what sinks and what floats",
   "level": 1,
-  "idea": "Whether a thing floats does not depend only on how heavy it is. Its shape matters too.",
-  "need": "a big bowl or bucket of water, ten small things from around the house, a lump of clay or atta dough",
-  "about": "Everyone knows that heavy things sink and light things float. Do they? Test your ideas, and then make something that sinks float.",
+  "idea": "Whether a thing floats depends on its weight and on its shape, not on weight alone.",
+  "need": "a big bowl or bucket of water, ten small things from around the house (a coin, spoon, cork, leaf, pencil, lemon, steel plate, candle, and two more), a lump of plasticine, clay or aluminium foil, a pencil and paper, a towel",
+  "about": "You will test ten things to see which sink and which float. Then you will make a lump that sinks into a boat that floats. Heavy things do not always sink. You will see why.",
   "cover": {
    "k": "draw",
    "w": 150,
@@ -21,7 +21,7 @@
     ],
     [
      "fill",
-     "M44 24a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+     "M44 32a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
     ],
     [
      "dark",
@@ -43,21 +43,23 @@
   },
   "steps": [
    {
-    "t": "Collect ten small things that may get wet: a coin, a spoon, a cork, a leaf, a pencil, a lemon, a steel plate, a candle.",
+    "t": "Put the bowl on a towel. Fill it with water, three quarters full. Choose ten small things that can get wet. Keep the lemon with its peel on."
+   },
+   {
+    "t": "On paper, copy this table for all ten things. Write each name. Guess sink or float for each, and write it in the guess column. Do not test yet.",
     "pic": {
      "k": "cards",
      "c": [
-      "my guess: floats / sinks",
-      "what happened"
+      "coin: I guess ___ / result ___",
+      "cork: I guess ___ / result ___",
+      "lemon: I guess ___ / result ___",
+      "...: I guess ___ / result ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Before you test each one, guess: sink or float? Put your guesses in two piles."
-   },
-   {
-    "t": "Test them one at a time. Lay each thing gently on the water. Sort them again by what really happened.",
+    "t": "Now test one thing at a time. Hold it just above the water and let go gently. Wait five seconds. Write what happened in the result column.",
     "pic": {
      "k": "draw",
      "w": 150,
@@ -73,7 +75,7 @@
       ],
       [
        "fill",
-       "M44 24a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+       "M44 32a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
       ],
       [
        "dark",
@@ -84,24 +86,65 @@
       [
        50,
        12,
-       "floats"
+       "cork floats"
       ],
       [
        100,
        60,
-       "sinks"
+       "coin sinks"
       ]
      ]
     }
    },
    {
-    "t": "Which guesses were wrong? Did any heavy thing float? Did any small light thing sink?"
+    "t": "Count your wrong guesses. Did a heavy thing float? Did a small thing sink? Pick up the lemon and the coin. Which is heavier in your hand?"
    },
    {
-    "t": "Roll a lump of clay or dough into a ball and drop it in. It sinks. Now press the same lump into the shape of a bowl or a boat, and lay it on the water."
+    "t": "Peel the lemon and test it again. Write what happened. A lemon usually floats with its peel and sinks without it. The peel holds tiny pockets of air."
+   },
+   {
+    "t": "Roll a lump of clay into a ball the size of a big marble. Drop it in the water. It sinks. Now press the same lump flat, then pinch up the edges into a boat. Lay it on the water. If your clay is soft atta dough, use a piece of aluminium foil instead.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 84,
+     "items": [
+      [
+       "soft",
+       "M21 29.5h108v46.5h-108Z"
+      ],
+      [
+       "cut",
+       "M20 14V76H130V14"
+      ],
+      [
+       "paper",
+       "M44 24h36l-6 10h-24Z"
+      ],
+      [
+       "dark",
+       "M106 68a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       62,
+       14,
+       "flat boat floats"
+      ],
+      [
+       112,
+       60,
+       "ball sinks"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Load your boat with coins, one at a time. Count how many it carries before it sinks. Write the number. Make the sides higher and try again."
    }
   ],
-  "after": "The lump did not get lighter. What changed? How many coins can your clay boat carry before it goes under? Try a lemon with its peel and without. A steel ship weighs more than a thousand elephants. How does a ship float?",
+  "after": "The lump did not get lighter. Its shape pushed away more water, so the water pushed it up. What changed when you made the sides higher? A big steel ship weighs more than a thousand elephants, and it floats. Why do you think it does? Try a lemon with peel and without, and a boat of foil.",
   "topics": [
    "sci.states",
    "sci.forces"
@@ -113,11 +156,11 @@
  },
  {
   "id": "colourclimb",
-  "name": "Climbing colours",
+  "name": "Split black ink into colours",
   "level": 1,
-  "idea": "One colour of ink can be several colours mixed together. Water can pull them apart.",
-  "need": "white tissue paper, blotting paper or a coffee filter, sketch pens (not permanent markers), a glass, a little water",
-  "about": "Is black ink really black? Let water carry the ink up a strip of paper, and see what the ink was hiding.",
+  "idea": "One colour of ink can be several colours mixed together. Water climbing paper carries each colour a different distance, so they come apart.",
+  "need": "a coffee filter or blotting paper (tissue paper is weaker), water-based sketch pens in black, brown, green and purple (not permanent markers), a tall glass, a pencil, tape, scissors, a little water",
+  "about": "You will pull a black dot apart into its colours using only water and paper. Is black ink really black? You will find out what a pen hides inside it.",
   "cover": {
    "k": "draw",
    "w": 170,
@@ -163,13 +206,44 @@
   },
   "steps": [
    {
-    "t": "Cut a strip of white paper as wide as two fingers and a little taller than your glass. Thick tissue or blotting paper works best."
+    "t": "Cut a strip from the coffee filter, two fingers wide. It must be taller than the glass. Fold the filter flat before you cut so the strip is straight."
    },
    {
-    "t": "Make one fat dot with a black sketch pen, two fingers up from the bottom of the strip."
+    "t": "Use a pencil to write the pen colour at the top of the strip. With a black sketch pen, make one fat dot two fingers up from the bottom edge.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 110,
+     "items": [
+      [
+       "paper",
+       "M50 6h30v96h-30Z"
+      ],
+      [
+       "dark",
+       "M61 78a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "thin",
+       "M90 78V102"
+      ]
+     ],
+     "text": [
+      [
+       130,
+       70,
+       "fat ink dot"
+      ],
+      [
+       130,
+       92,
+       "two fingers up"
+      ]
+     ]
+    }
    },
    {
-    "t": "Pour a little water into the glass, one finger deep. Hang the strip in the glass so that the end is in the water, but the dot stays above the water.",
+    "t": "Pour water into the glass, one finger deep. Tape the top of the strip to a pencil. Rest the pencil across the glass so the bottom edge dips in the water. The dot must stay above the water.",
     "pic": {
      "k": "draw",
      "w": 170,
@@ -184,52 +258,92 @@
        "M31 88h58v15h-58Z"
       ],
       [
+       "thin",
+       "M20 30H100"
+      ],
+      [
        "paper",
-       "M50 6h20v86h-20Z"
+       "M50 24h20v72h-20Z"
       ],
       [
        "dark",
-       "M57 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
-      ],
-      [
-       "fill",
-       "M52 40h16v8h-16Z"
-      ],
-      [
-       "red",
-       "M52 28H68"
+       "M57 78a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
       ]
      ],
      "text": [
       [
-       112,
-       80,
-       "ink"
+       130,
+       72,
+       "dot stays dry"
       ],
       [
-       126,
-       44,
-       "colours"
+       130,
+       98,
+       "edge in water"
       ]
      ]
     }
    },
    {
-    "t": "Watch for ten minutes without touching. The water climbs the paper and carries the ink along."
+    "t": "Do not touch for ten to fifteen minutes. The water climbs the paper and carries the ink up. Watch the colours separate."
    },
    {
-    "t": "Take the strip out and let it dry. How many colours came out of the black dot? Try again with brown, green and purple pens.",
+    "t": "Lift the strip out when the water is near the top. Lay it flat to dry. Count the colours that came out of the black dot, and write them down.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 110,
+     "items": [
+      [
+       "paper",
+       "M50 6h30v96h-30Z"
+      ],
+      [
+       "fill",
+       "M50 30h30v10h-30Z"
+      ],
+      [
+       "dark",
+       "M50 48h30v10h-30Z"
+      ],
+      [
+       "fill",
+       "M50 66h30v8h-30Z"
+      ],
+      [
+       "dark",
+       "M61 92a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       130,
+       38,
+       "colours climbed"
+      ],
+      [
+       130,
+       96,
+       "start dot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Repeat with brown, green and purple pens, a new strip each time. Do all pens give the same colours? Some pens do not split. That is fine, write 'one colour'.",
     "pic": {
      "k": "cards",
      "c": [
-      "pen colour: black",
-      "colours I found: ___"
+      "black: colours I found ___",
+      "brown: colours I found ___",
+      "green: colours I found ___",
+      "purple: colours I found ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Why do some colours climb higher than others? Does a pen from a different company give the same colours? Scientists use this same method, with better paper, to find out what a mixture is made of.",
+  "after": "Some colours climbed higher than others. The ones that stick less to the paper travel farther. Does a pen from another company give the same colours? Scientists use this same method, called chromatography, to find out what a mixture is made of. Try ink from a green leaf crushed on paper too.",
   "topics": [
    "sci.chemistry",
    "sci.chemistry-detectives",
@@ -242,11 +356,11 @@
  },
  {
   "id": "sprouts",
-  "name": "Waking up seeds",
+  "name": "Sprout moong beans three ways",
   "level": 2,
-  "idea": "A dry seed is alive and waiting. Water wakes the seed, and then the seed needs air and warmth to grow.",
-  "need": "a handful of whole moong (green gram), three small bowls, a cloth, water",
-  "about": "A moong bean can wait in a jar for a year, looking like a small green stone. Give the right things and, within two days, a living plant comes out. Find out what the right things are.",
+  "idea": "Water wakes a dry seed. Then the seed needs air to grow, so a seed drowned under water cannot grow well.",
+  "need": "a handful of whole green moong (not split), three small bowls, a strainer, a clean cloth, water, a pencil and paper, a magnifying glass if you have one",
+  "about": "You will sprout moong beans in three different ways and count which ones grow. A moong bean can wait a year like a small stone. You will find out what wakes it up.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -289,40 +403,149 @@
   },
   "steps": [
    {
-    "t": "Count out three piles of twenty moong beans. Look at one closely and draw it."
+    "t": "Count out three piles of twenty moong beans, one pile in each bowl. Write 1, 2 and 3 on paper and put one under each bowl. Look closely at one dry bean and draw it."
    },
    {
-    "t": "Bowl one: leave the beans dry. Bowl two: cover the beans with water and leave them under water the whole time. Bowl three: soak the beans overnight, then pour the water away and cover them with a damp cloth.",
+    "t": "Bowl 1: leave the beans dry. Bowl 2: pour in water until it is one finger above the beans. Bowl 3: do the same as bowl 2. Leave all three overnight, about eight hours.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "cut",
+       "M10 30V66H60V30"
+      ],
+      [
+       "cut",
+       "M75 30V66H125V30"
+      ],
+      [
+       "soft",
+       "M76 34h48v31h-48Z"
+      ],
+      [
+       "cut",
+       "M140 30V66H190V30"
+      ],
+      [
+       "soft",
+       "M141 34h48v31h-48Z"
+      ],
+      [
+       "fill",
+       "M20 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M30 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M20 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M30 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M87 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M97 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M87 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M97 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M152 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M162 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M152 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M162 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       78,
+       "1: dry"
+      ],
+      [
+       100,
+       78,
+       "2: water"
+      ],
+      [
+       165,
+       78,
+       "3: water"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Next morning, pour bowl 3 through the strainer. Put the beans back in the bowl and cover them with a damp cloth, squeezed so it does not drip. Leave bowl 2 under its water, and bowl 1 dry.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "cut",
+       "M10 30V66H60V30"
+      ],
+      [
+       "cut",
+       "M75 30V66H125V30"
+      ],
+      [
+       "soft",
+       "M76 34h48v31h-48Z"
+      ],
+      [
+       "cut",
+       "M140 30V66H190V30"
+      ],
+      [
+       "paper",
+       "M138 28h54v6h-54Z"
+      ],
+      [
+       "fill",
+       "M20 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M30 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M20 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M30 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M87 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M97 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M87 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M97 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M152 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M162 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M152 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M162 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       78,
+       "1: dry"
+      ],
+      [
+       100,
+       78,
+       "2: under water"
+      ],
+      [
+       165,
+       78,
+       "3: damp cloth"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Keep all three bowls in the same warm place, out of direct sun. Each morning and evening, rinse bowl 3 with fresh water, drain it and cover it again with the damp cloth."
+   },
+   {
+    "t": "Each day, count the beans with a small white tail in each bowl. The tail is the first root. Write the numbers. Also smell bowl 2. Draw one bean from each bowl on day 3.",
     "pic": {
      "k": "cards",
      "c": [
-      "1: dry",
-      "2: under water all the time",
-      "3: soaked, then damp and airy"
+      "day 1: bowl1 ___ / bowl2 ___ / bowl3 ___",
+      "day 2: bowl1 ___ / bowl2 ___ / bowl3 ___",
+      "day 3: bowl1 ___ / bowl2 ___ / bowl3 ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Rinse bowl three with fresh water each morning and evening, drain, and cover again. Keep all three bowls in the same place."
+    "t": "After three days, compare. Expect bowl 3 to have many tails, and bowl 1 none. Bowl 2 may have a few short ones and smell sour. If bowl 3 grew none, your beans are old. Try again with fresher whole moong."
    },
    {
-    "t": "Each day, count how many beans in each bowl have a small white tail. That tail is the first root. Draw one bean from each bowl.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "day 1: ___ / ___ / ___",
-      "day 2: ___ / ___ / ___",
-      "day 3: ___ / ___ / ___"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "After three days, compare the bowls. Which seeds woke up? What did they have that the others did not?"
+    "t": "Write the answer. Which beans woke up? What did they get that the others did not? Why did the beans in bowl 2 not do well? Hint: they had water but little air."
    }
   ],
-  "after": "Eat the sprouts from bowl three: they are good with lemon and salt. Then try a new test of your own. Do seeds sprout faster in a warm place or in the fridge? In light or in the dark? Change only one thing at a time.",
+  "after": "Water woke the beans, and air let them grow. Do not eat the beans from bowls 1 and 2. Raw sprouts can carry germs, so a grown-up should steam the sprouts from bowl 3 for a few minutes before you eat them with lemon and salt. Then test one thing: do seeds sprout faster in a warm place or on a cool shelf? In light or in the dark? Change only one thing at a time.",
   "topics": [
    "sci.seeds-and-life-cycles",
    "sci.plants"
@@ -335,107 +558,129 @@
  },
  {
   "id": "curd",
-  "name": "Setting curd",
+  "name": "Set curd in a warm bowl and a cold bowl",
   "level": 2,
-  "idea": "Curd is made by living beings too small to see. They turn milk sour and thick as they feed and multiply.",
-  "need": "a cup of milk, a spoonful of curd, two small bowls with lids, a grown-up to warm the milk",
-  "about": "Families across India set curd every night, and each spoonful of old curd that starts the new batch carries a living crowd. Some families have kept the same line of curd going for years. Run a test to see what these beings need.",
+  "idea": "Curd is made by bacteria, living beings too small to see. They feed on the sugar in milk and make it sour, and the sourness makes the milk thick.",
+  "need": "a cup of milk, a spoonful of fresh curd, two small clean bowls with lids or plates, a cloth, a grown-up to boil and cool the milk, paper and pencil",
+  "about": "You will make curd twice from the same milk, one bowl warm and one in the fridge. Families across India set curd every night, and each spoonful of old curd carries a living crowd. You will see what these tiny beings need.",
   "cover": {
    "k": "draw",
    "w": 150,
-   "h": 80,
+   "h": 86,
    "items": [
     [
-     "soft",
-     "M15 31.0h48v35.0h-48Z"
-    ],
-    [
      "cut",
-     "M14 16V66H64V16"
+     "M14 31V66H64V31"
     ],
     [
      "soft",
-     "M87 31.0h48v35.0h-48Z"
+     "M15 40h48v25h-48Z"
+    ],
+    [
+     "thin",
+     "M11 28H67"
     ],
     [
      "cut",
-     "M86 16V66H136V16"
+     "M86 31V66H136V31"
+    ],
+    [
+     "soft",
+     "M87 40h48v25h-48Z"
+    ],
+    [
+     "thin",
+     "M83 28H139"
     ]
    ],
    "text": [
     [
      39,
      78,
-     "warm place"
+     "A: warm"
     ],
     [
      111,
      78,
-     "fridge"
+     "B: fridge"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask a grown-up to warm the milk until it feels just warm on your wrist, like bath water. It must not be hot."
+    "t": "A grown-up boils the milk and lets it cool. Test a drop on your wrist: it must feel just warm, like bath water. Hot milk would kill the bacteria."
    },
    {
-    "t": "Pour the milk into two bowls. Stir half a spoonful of curd into each. The curd holds the tiny living beings, called bacteria, who will do the work."
+    "t": "Pour half a cup of milk into each bowl. Write A on one lid and B on the other."
    },
    {
-    "t": "Cover both bowls. Put one in a warm place, wrapped in a cloth. Put the other in the fridge.",
+    "t": "Stir half a spoonful of fresh curd into each bowl. Use a clean spoon. Curd that is a day old and a little sour is best. The curd carries the bacteria."
+   },
+   {
+    "t": "Put the lids on. Put bowl A in a warm, closed cupboard, wrapped in a cloth. Put bowl B in the fridge. Do not move or shake them.",
     "pic": {
      "k": "draw",
      "w": 150,
-     "h": 80,
+     "h": 86,
      "items": [
       [
-       "soft",
-       "M15 31.0h48v35.0h-48Z"
-      ],
-      [
        "cut",
-       "M14 16V66H64V16"
+       "M14 31V66H64V31"
       ],
       [
        "soft",
-       "M87 31.0h48v35.0h-48Z"
+       "M15 40h48v25h-48Z"
+      ],
+      [
+       "thin",
+       "M11 28H67"
       ],
       [
        "cut",
-       "M86 16V66H136V16"
+       "M86 31V66H136V31"
+      ],
+      [
+       "soft",
+       "M87 40h48v25h-48Z"
+      ],
+      [
+       "thin",
+       "M83 28H139"
       ]
      ],
      "text": [
       [
        39,
        78,
-       "warm place"
+       "A: warm cupboard"
       ],
       [
        111,
        78,
-       "fridge"
+       "B: fridge"
       ]
      ]
     }
    },
    {
-    "t": "Leave them overnight without shaking. In the morning, tilt each bowl gently. Look, smell and taste.",
+    "t": "Wait about eight hours, or overnight. In winter, A may need longer. Then tilt each bowl gently. Is it thick or runny? Smell it. Write what you see.",
     "pic": {
      "k": "cards",
      "c": [
-      "warm bowl: thick? sour?",
-      "fridge bowl: thick? sour?"
+      "A warm: thick? sour smell?",
+      "B fridge: thick? sour smell?"
      ],
      "wide": 1
     }
    },
    {
-    "t": "What was the only difference between the two bowls? What does that tell you about what the bacteria need?"
+    "t": "With a clean spoon, taste a tiny bit of A only if it smells pleasantly sour. If it smells bad or has colour spots, throw it away. If A did not set, wrap it again and wait four more hours."
+   },
+   {
+    "t": "Now take bowl B out of the fridge and leave it in the warm cupboard until tomorrow. Does it set now? Then answer: what was the only difference between A and B?"
    }
   ],
-  "after": "The bacteria eat the sugar in milk and make it sour, and the sourness thickens the milk. Why does curd set faster in summer than in winter? Why do we keep set curd in the fridge? What would happen with no spoonful of old curd at all? Test it.",
+  "after": "The bacteria in bowl B were asleep in the cold, not dead. Warmth woke them. Why does curd set faster in summer? Why do we keep set curd in the fridge? What would happen with no spoonful of old curd? Test it with a third bowl.",
   "topics": [
    "sci.microorganisms",
    "sci.food"
@@ -448,11 +693,11 @@
  },
  {
   "id": "turmeric",
-  "name": "Turmeric colour test",
+  "name": "Make turmeric test paper",
   "level": 3,
-  "idea": "Some substances change colour when they meet an acid or a base. They can be used to test what other things are.",
-  "need": "turmeric powder, water, white paper or cloth, a brush, soap, baking soda, lemon juice, vinegar",
-  "about": "There is a chemistry test kit in your masala box. Turmeric stays yellow with some things and turns deep red with others, and changes back again.",
+  "idea": "Turmeric turns red with soap, a base, and turns yellow again with lemon, an acid. So it can test what other things are.",
+  "need": "turmeric powder, water, white paper, a brush or cotton bud, a plain bar of soap, baking soda, lemon juice, vinegar, tamarind, salt, sugar, old clothes, pencil",
+  "about": "There is a chemistry test kit in your masala box. You will make test paper from turmeric. Then you will test kitchen things to find out which are acids and which are bases.",
   "cover": {
    "k": "draw",
    "w": 210,
@@ -491,10 +736,10 @@
   },
   "steps": [
    {
-    "t": "Stir a spoonful of turmeric into a little water to make a paint. Brush it over a sheet of white paper and let it dry. This is your test paper."
+    "t": "Wear old clothes, because turmeric stains. Stir one spoonful of turmeric into two spoonfuls of water to make a thick yellow paint. Paint a sheet of white paper and let it dry in the sun for half an hour. This is your test paper."
    },
    {
-    "t": "Rub a wet piece of soap on one corner of the yellow paper. Watch the colour.",
+    "t": "Wet the soap and rub it on one corner of the yellow paper. Watch for a minute. A plain bar of soap turns it red-orange. If nothing changes, try a different soap.",
     "pic": {
      "k": "draw",
      "w": 210,
@@ -509,7 +754,7 @@
        "M85 8h40v30h-40Z"
       ],
       [
-       "paper",
+       "soft",
        "M158 8h40v30h-40Z"
       ]
      ],
@@ -517,26 +762,26 @@
       [
        32,
        48,
-       "yellow"
+       "plain: yellow"
       ],
       [
        105,
        48,
-       "with soap"
+       "soap: red"
       ],
       [
        178,
        48,
-       "with lemon"
+       "lemon: yellow"
       ]
      ]
     }
    },
    {
-    "t": "The soap turned the turmeric red. Things that do this are called bases. Now put a drop of lemon juice on the red patch. The yellow returns. Lemon juice is an acid."
+    "t": "Soap turned the turmeric red. Things that do this are called bases. Now put a drop of lemon juice on the red patch. The yellow returns. Lemon juice is an acid."
    },
    {
-    "t": "Test other things on fresh patches: baking soda in water, vinegar, salt water, sugar water, tamarind water, washing powder in water. Never taste them, and wash your hands afterwards.",
+    "t": "Cut the paper into small squares. Test each on a fresh square. Mix a spoon of baking soda in two spoons of water. Test it, then vinegar, salt water, sugar water, tamarind water and plain water. Dab each with a cotton bud. Baking soda may give only a pale orange. Never taste these. Wash your hands.",
     "pic": {
      "k": "cards",
      "c": [
@@ -544,16 +789,17 @@
       "lemon: stays yellow",
       "baking soda: ___",
       "vinegar: ___",
+      "tamarind: ___",
       "salt water: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Sort what you tested into two lists: turned the paper red, and left the paper yellow."
+    "t": "Sort what you tested into two lists: turned the paper red or orange, and left it yellow. Write which list the bases are in."
    }
   ],
-  "after": "Turmeric can find a base, but it cannot tell an acid from plain water: both leave it yellow. Can you think of a way to test for acids using a patch that is already red? Why does a turmeric stain on a white shirt turn red when you wash it with soap?",
+  "after": "Turmeric finds a base, but it cannot tell an acid from plain water. Both leave it yellow. How can you test for an acid using a patch that is already red? Why does a turmeric stain on a white shirt turn red when you wash it with soap? Try the juice of a red cabbage next.",
   "topics": [
    "sci.chemistry",
    "sci.chemistry-detectives"
@@ -566,11 +812,11 @@
  },
  {
   "id": "fizz",
-  "name": "Balloon blown by fizz",
+  "name": "Blow up a balloon with fizz",
   "level": 3,
-  "idea": "When some substances meet, they make a new substance that was not there before. Here the new substance is a gas.",
-  "need": "a small empty bottle, a balloon, baking soda, vinegar or lemon juice, a spoon, a funnel made of paper",
-  "about": "Blow up a balloon without blowing. Two ordinary things from the kitchen meet, and a gas appears that was in neither of them.",
+  "idea": "When some things meet, they can make a new substance that was not there before. Here the new substance is a gas, carbon dioxide.",
+  "need": "a small clean bottle with a narrow neck, a balloon, baking soda, vinegar, two spoons, a paper funnel, a string, a tray",
+  "about": "You will blow up a balloon without blowing. Vinegar and baking soda from the kitchen meet, and a gas appears that was in neither of them. It shows that stuff can change into something new.",
   "cover": {
    "k": "draw",
    "w": 110,
@@ -604,22 +850,10 @@
   },
   "steps": [
    {
-    "t": "Pour vinegar into the bottle, about three fingers deep.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "vinegar: an acid",
-      "baking soda: a base",
-      "together: ___"
-     ],
-     "wide": 1
-    }
+    "t": "Stand the bottle on a tray. Pour in vinegar, about three fingers deep. Blow up the balloon by mouth a few times, then let the air out. This makes it stretchy."
    },
    {
-    "t": "With a paper funnel, put two spoonfuls of baking soda inside the balloon. Keep the balloon hanging down so that nothing falls out."
-   },
-   {
-    "t": "Stretch the mouth of the balloon over the neck of the bottle, with the balloon still hanging to one side.",
+    "t": "Roll a paper into a cone to make a funnel. Put two spoonfuls of baking soda through the funnel into the balloon. Keep the balloon hanging down so nothing falls out.",
     "pic": {
      "k": "draw",
      "w": 110,
@@ -635,14 +869,18 @@
       ],
       [
        "paper",
-       "M48 38C30 20 34 4 55 4C76 4 80 20 62 38Z"
+       "M20 20C10 8 14 0 30 0C46 0 50 8 40 20Z"
+      ],
+      [
+       "fill",
+       "M24 14h12v6h-12Z"
       ]
      ],
      "text": [
       [
-       55,
-       22,
-       "balloon"
+       78,
+       14,
+       "soda in balloon"
       ],
       [
        90,
@@ -653,13 +891,58 @@
     }
    },
    {
-    "t": "Lift the balloon so that the baking soda falls into the vinegar. Watch, listen, and feel the bottle with your hand."
+    "t": "Stretch the mouth of the balloon over the neck of the bottle. Let the balloon flop to one side. The baking soda must stay in the balloon."
    },
    {
-    "t": "The fizzing makes a gas called carbon dioxide, and the gas fills the balloon. It is the same gas that you breathe out, and that makes the bubbles in soda water."
+    "t": "Lift the balloon up so the baking soda falls into the vinegar. Watch, listen, and feel the bottle with your hand.",
+    "pic": {
+     "k": "draw",
+     "w": 110,
+     "h": 120,
+     "items": [
+      [
+       "cut",
+       "M40 50V112H70V50L62 38H48Z"
+      ],
+      [
+       "soft",
+       "M41 92h28v19h-28Z"
+      ],
+      [
+       "fill",
+       "M37 20a18 18 0 1 0 36 0a18 18 0 1 0 -36 0"
+      ],
+      [
+       "fill",
+       "M46 98a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M56 102a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       8,
+       "gas fills it"
+      ],
+      [
+       92,
+       104,
+       "fizz"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure around the balloon at its fattest part with a string. Write down the length. Is the bottle warmer or cooler? If the balloon grew very little, try again with more baking soda."
+   },
+   {
+    "t": "The fizz made carbon dioxide, a gas. It fills the balloon. It is the same gas you breathe out, and the one in soda water bubbles. Do not taste anything in the bottle."
    }
   ],
-  "after": "Can you get the vinegar and the baking soda back again? Some changes can be undone and some cannot. Does more baking soda make a bigger balloon, or is there a limit? Did the bottle feel warmer or cooler?",
+  "after": "Can you get the vinegar and baking soda back again? You made new things, so you cannot. Does more baking soda make a bigger balloon, or is there a limit? The vinegar runs out too. Did the bottle feel cooler? It should. Making a gas can take heat from the bottle. Try lemon juice instead and compare.",
   "topics": [
    "sci.chemistry",
    "sci.changes"
@@ -672,11 +955,11 @@
  },
  {
   "id": "crystals",
-  "name": "Growing sugar crystals",
+  "name": "Grow sugar crystals on a thread",
   "level": 4,
-  "idea": "Hot water can hold far more sugar than cold water. As the water cools and dries, the sugar has to come out, and it comes out as crystals.",
-  "need": "a cup of water, about three cups of sugar, a clean glass jar, a cotton thread, a pencil, a grown-up at the stove, one week",
-  "about": "Mishri, the rock sugar offered at temples and served after meals, is made this way. Grow your own, slowly, and watch a shape build itself.",
+  "idea": "Hot water can hold far more sugar than cold water. As the syrup cools and the water slowly dries, the sugar must come out as crystals.",
+  "need": "a cup of water, about three cups of sugar, a clean thick glass jar, a cotton thread, a pencil, a paper napkin, a spoon, a pan, a grown-up at the stove, one week",
+  "about": "You will grow your own sugar crystals on a thread. Mishri, the rock sugar from temples and the end of a meal, is made this way. You will watch a shape build itself, slowly.",
   "cover": {
    "k": "draw",
    "w": 150,
@@ -718,13 +1001,16 @@
   },
   "steps": [
    {
-    "t": "Wet a cotton thread, roll it in dry sugar and let it dry. These grains are the seeds that crystals will grow on. Tie the thread to a pencil."
+    "t": "Cut a thread a little shorter than the jar is tall. Wet it, roll it in dry sugar and let it dry for an hour. These grains are seeds for the crystals. Tie the thread to the middle of a pencil."
    },
    {
-    "t": "A grown-up heats one cup of water and stirs in sugar, a spoonful at a time, until no more will dissolve. This takes two to three cups. The syrup is very hot: the grown-up handles it."
+    "t": "A grown-up heats one cup of water in a pan. Then the grown-up stirs in sugar, one spoon at a time, until some sugar will not dissolve. This takes two to three cups. The syrup is very hot, so the grown-up handles it."
    },
    {
-    "t": "When the syrup has cooled a little, the grown-up pours it into the jar. Rest the pencil across the top so that the thread hangs in the syrup without touching the sides or the bottom.",
+    "t": "Wait about fifteen minutes for the syrup to cool a little. The grown-up pours it slowly into the clean jar. Leave a gap of two fingers at the top. Do not use a thin glass, which can crack."
+   },
+   {
+    "t": "Rest the pencil across the jar so the thread hangs in the syrup. It must not touch the sides or the bottom. Cover the top loosely with a paper napkin to keep dust out.",
     "pic": {
      "k": "draw",
      "w": 150,
@@ -732,7 +1018,7 @@
      "items": [
       [
        "soft",
-       "M31 42.0h48v64.0h-48Z"
+       "M31 42h48v64h-48Z"
       ],
       [
        "cut",
@@ -755,21 +1041,31 @@
       [
        55,
        16,
-       "stick"
+       "pencil"
+      ],
+      [
+       112,
+       50,
+       "thread"
       ],
       [
        112,
        72,
        "crystals"
+      ],
+      [
+       112,
+       100,
+       "syrup"
       ]
      ]
     }
    },
    {
-    "t": "Cover the jar loosely with paper to keep dust out. Put it where nobody will move it. Do not stir, shake or lift."
+    "t": "Put the jar where no one will move it, away from the sun. Do not stir, shake or lift. Write the date on paper."
    },
    {
-    "t": "Look each day and draw what you see. After a week, lift out the thread.",
+    "t": "Look each day and draw what you see. Crystals may appear on day two or three. If a sugar crust forms on top, a grown-up breaks it with a spoon. After a week, lift out the thread.",
     "pic": {
      "k": "cards",
      "c": [
@@ -780,9 +1076,12 @@
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "If nothing grew in a week, the syrup was too weak. Make it again with more sugar. It is only for looking, not for eating."
    }
   ],
-  "after": "Look at the crystals through a magnifying glass. What shape are they? Are they all the same shape? Grow salt crystals the same way and compare. Why did the sugar come out of the water? Where did the water go?",
+  "after": "Look at the crystals through a magnifying glass. What shape are they? Are they all the same? Grow salt crystals the same way and compare. Why did the sugar come out of the water? Where did the water go?",
   "topics": [
    "sci.states",
    "sci.chemistry",
@@ -796,11 +1095,11 @@
  },
  {
   "id": "paneer",
-  "name": "Making paneer",
+  "name": "Make paneer from milk",
   "level": 4,
-  "idea": "Some changes cannot be undone. An acid changes the proteins in milk so that they clump together for good.",
-  "need": "half a litre of milk, a lemon, a clean thin cloth, a strainer, a bowl, a grown-up at the stove",
-  "about": "Milk looks like one smooth liquid. A squeeze of lemon shows that it is two things: a solid that can be gathered up, and a thin greenish water. People in India have made paneer and chhena this way for hundreds of years.",
+  "idea": "Some changes cannot be undone. A sour acid makes the proteins in milk clump together, and they stay clumped.",
+  "need": "half a litre of full-cream milk (not long-life packet milk), two lemons, a clean thin cloth, a strainer, a bowl, a heavy pan or pot, a grown-up at the stove",
+  "about": "You will make fresh paneer from milk and a lemon. Milk looks like one smooth liquid. The lemon shows it is two things: a solid you can gather up, and a thin greenish water. People in India have made paneer and chhena like this for hundreds of years. If anyone is allergic to milk, do not taste it.",
   "cover": {
    "k": "draw",
    "w": 150,
@@ -842,13 +1141,13 @@
   },
   "steps": [
    {
-    "t": "A grown-up heats the milk until it just begins to rise, then turns off the flame. Everything hot in this activity is the grown-up's job."
+    "t": "A grown-up heats the milk in a pan until it rises, then turns off the flame. Wait two minutes. Everything hot in this activity is the grown-up's job."
    },
    {
-    "t": "Squeeze the lemon. Add the juice a spoonful at a time while the grown-up stirs gently. Watch closely."
+    "t": "Squeeze the lemons. Add the juice one spoonful at a time while the grown-up stirs gently. You need about three spoonfuls for half a litre. Watch closely."
    },
    {
-    "t": "The milk breaks into white lumps, called curds, floating in a pale liquid, called whey.",
+    "t": "The milk breaks into white lumps, called curds, floating in a pale liquid, called whey. If it stays milky, add one more spoon of lemon juice.",
     "pic": {
      "k": "draw",
      "w": 150,
@@ -856,7 +1155,7 @@
      "items": [
       [
        "soft",
-       "M15 31.0h48v35.0h-48Z"
+       "M15 31h48v35h-48Z"
       ],
       [
        "cut",
@@ -890,10 +1189,10 @@
     }
    },
    {
-    "t": "Line the strainer with the cloth over a bowl. The grown-up pours the mixture through. When it is cool enough to touch, gather the cloth and squeeze out the whey."
+    "t": "Put the cloth over the strainer on top of the bowl. The grown-up pours the mixture through. Rinse the curds under cool tap water for a few seconds to wash off the lemon. Keep the whey."
    },
    {
-    "t": "Press the bundle under something heavy for half an hour. Open it: you have made paneer.",
+    "t": "When cool enough to touch, gather the corners of the cloth and squeeze out the water. Put the bundle on a plate and flatten it. Put a heavy pot on top for half an hour.",
     "pic": {
      "k": "cards",
      "c": [
@@ -903,9 +1202,12 @@
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Open the cloth. You made paneer. Half a litre gives a lump about the size of a lemon. Cut a bit and, if no one is allergic to milk, taste it with a pinch of salt. If it is crumbly, press it longer."
    }
   ],
-  "after": "Can you turn the paneer and whey back into milk? Compare with sugar in water, which you can get back by drying. Does vinegar work in place of lemon? Does cold milk curdle the same way? Do not throw away the whey: it is good in dal, roti dough or for watering plants.",
+  "after": "Can you turn the paneer and whey back into milk? No. Compare with sugar in water, which you can get back by drying. Does vinegar work in place of lemon? Does cold milk curdle the same way? Do not throw the whey away: it is good in dal, roti dough or for watering plants.",
   "topics": [
    "sci.changes",
    "sci.food",
@@ -919,11 +1221,11 @@
  },
  {
   "id": "liquidtower",
-  "name": "The liquid tower",
+  "name": "Stack three liquids in a glass",
   "level": 5,
-  "idea": "The same amount of space can hold more stuff or less stuff. This is called density, and it decides what floats on what.",
-  "need": "a tall clear glass, honey or sugar syrup, water with a drop of colour, cooking oil, a kitchen scale if you have one, small things to drop in",
-  "about": "Three liquids poured into one glass refuse to mix, and stack themselves in layers. Find out why each one takes its place, by measuring.",
+  "idea": "Equal amounts of different liquids can weigh different amounts. This is called density, and the denser liquid sinks below the lighter one.",
+  "need": "a tall narrow clear glass, honey, water with a drop of food colour, cooking oil, a spoon, a kitchen scale, a small cup, a grape, a cork and a paperclip",
+  "about": "You will pour three liquids into one glass. They will not mix, and they will stack in layers. Then you will weigh each one to see why.",
   "cover": {
    "k": "draw",
    "w": 140,
@@ -966,10 +1268,22 @@
   },
   "steps": [
    {
-    "t": "Before you pour, guess the order. Which liquid will sit at the bottom, which in the middle, which on top?"
+    "t": "Guess first. Which liquid will sit at the bottom, which in the middle, which on top? Write your guess.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "top: I guess ___",
+      "middle: I guess ___",
+      "bottom: I guess ___"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Pour honey into the glass, two fingers deep. Then pour the coloured water slowly down the inside of the tilted glass. Then the oil, in the same way.",
+    "t": "Pour honey into the middle of the glass, two fingers deep. Try not to touch the sides. This is the bottom layer."
+   },
+   {
+    "t": "Hold a spoon, back side up, just above the honey. Pour the coloured water slowly onto the spoon, two fingers deep. Then pour the oil the same way, two fingers deep.",
     "pic": {
      "k": "draw",
      "w": 140,
@@ -1012,7 +1326,7 @@
     }
    },
    {
-    "t": "Let the glass stand for a minute. Draw the layers and label them.",
+    "t": "Let the glass stand for a minute. Draw the layers and write each name.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1024,7 +1338,7 @@
     }
    },
    {
-    "t": "Now find the reason. Measure the same amount of each liquid, one small cup each, and weigh each cup. Which is heaviest for the same space? If you have no scale, hold one in each hand.",
+    "t": "Now find the reason. Put a small cup on the scale and press zero. Fill it with honey and write the weight. Do the same with water, then with oil. Use a full cup each time. If you have no scale, you can only feel honey is heavier.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1036,10 +1350,10 @@
     }
    },
    {
-    "t": "Drop small things in gently: a grape, a piece of candle, a paperclip, a peppercorn. Where does each one come to rest? Each thing sinks through liquids less dense than itself and floats on the first one that is denser."
+    "t": "Drop in a grape, a cork and a paperclip, one at a time. The grape sinks through oil and water and rests on the honey. The cork stays on the oil. The paperclip sinks to the bottom, slowly. Each thing sinks through lighter liquids and stops on a denser one."
    },
    {
-    "t": "Stir the tower hard and wait five minutes. Which layers come back, and which have mixed for good?"
+    "t": "Stir the tower hard and wait five minutes. The oil comes back to the top. The honey and water have mixed for good. Do not drink any of it."
    }
   ],
   "after": "Oil is less dense than water. What does that mean for an oil spill at sea, and for the birds, fish and turtles who live there? Is hot water more or less dense than cold water? Design a test with two colours to find out.",
@@ -1055,11 +1369,11 @@
  },
  {
   "id": "yeast",
-  "name": "What makes dough rise?",
+  "name": "Test what makes yeast bubble",
   "level": 5,
-  "idea": "A fair test changes one thing only, and keeps everything else the same. Then you know what caused the difference.",
-  "need": "dry yeast, sugar, three small bottles the same size, three balloons the same size, warm water, cold water, a spoon, a string to measure with",
-  "about": "Yeast are tiny living beings, each a single cell. They wake in water, eat sugar and breathe out a gas, and that gas is what puffs up bread, bhatura and naan. Find out what they need, with a test that would satisfy a scientist.",
+  "idea": "A fair test changes one thing only and keeps everything else the same. Then you know what caused the difference.",
+  "need": "dry yeast, sugar, three bottles of the same size, three balloons of the same size, warm water (like bath water), cold water, a spoon, a string, a pencil and paper, a grown-up to mix the warm water",
+  "about": "Yeast are living beings, each a single tiny cell. They wake in water, eat sugar and make a gas, and that gas puffs up bread, bhatura and naan. You will run a fair test to find out what they need. The test is built so it can be trusted.",
   "cover": {
    "k": "draw",
    "w": 170,
@@ -1106,23 +1420,23 @@
     [
      27,
      100,
-     "no sugar"
+     "warm, no sugar"
     ],
     [
      85,
      100,
-     "sugar, warm"
+     "warm, sugar"
     ],
     [
      143,
      100,
-     "sugar, cold"
+     "cold, sugar"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Label three bottles. Put one spoonful of yeast in each.",
+    "t": "Write 1, 2 and 3 on the bottles. Put one spoonful of yeast in each. Blow up each balloon once and let the air out, to loosen it.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1134,10 +1448,13 @@
     }
    },
    {
-    "t": "Add the same amount of water to each, half a cup: warm for bottles one and two, cold for bottle three. Add one spoonful of sugar to bottles two and three only."
+    "t": "Pour half a cup of water into each bottle: warm in bottles 1 and 2, cold in bottle 3. A grown-up checks the warm water: it must feel pleasant on the wrist, not hot. Hot water kills yeast."
    },
    {
-    "t": "Stretch a balloon over each bottle. Stand all three in the same place.",
+    "t": "Add one spoonful of sugar to bottles 2 and 3 only. Swirl each bottle for ten seconds. Bottle 1 gets no sugar."
+   },
+   {
+    "t": "Stretch a balloon over the neck of each bottle. Stand all three in the same place. In an hour, you should see a gas fill the balloons.",
     "pic": {
      "k": "draw",
      "w": 170,
@@ -1152,12 +1469,20 @@
        "M15 76h24v15h-24Z"
       ],
       [
+       "paper",
+       "M20 26a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
        "cut",
        "M72 46V92H98V46L92 38H78Z"
       ],
       [
        "soft",
        "M73 76h24v15h-24Z"
+      ],
+      [
+       "paper",
+       "M78 26a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
       ],
       [
        "cut",
@@ -1169,32 +1494,24 @@
       ],
       [
        "paper",
-       "M21 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
-      ],
-      [
-       "paper",
-       "M71 16a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
-      ],
-      [
-       "paper",
-       "M139 24a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+       "M136 26a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
       ]
      ],
      "text": [
       [
        27,
        100,
-       "no sugar"
+       "1: no sugar"
       ],
       [
        85,
        100,
-       "sugar, warm"
+       "2: sugar, warm"
       ],
       [
        143,
        100,
-       "sugar, cold"
+       "3: sugar, cold"
       ]
      ]
     }
@@ -1203,22 +1520,25 @@
     "t": "Before the results come, write your guess: which balloon will grow biggest? Why?"
    },
    {
-    "t": "Every fifteen minutes for an hour, measure around each balloon with a string, and write the numbers down.",
+    "t": "Every fifteen minutes for an hour, wrap the string around the fattest part of each balloon. Mark it, then measure it on a ruler. Write the numbers down. Expect bottle 2 to grow most.",
     "pic": {
      "k": "cards",
      "c": [
-      "after 15 min: ___ / ___ / ___",
-      "after 30 min: ___ / ___ / ___",
-      "after 60 min: ___ / ___ / ___"
+      "after 15 min: bottle 1 ___ / 2 ___ / 3 ___",
+      "after 30 min: bottle 1 ___ / 2 ___ / 3 ___",
+      "after 60 min: bottle 1 ___ / 2 ___ / 3 ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Compare bottle one with bottle two: only the sugar differs. Compare bottle two with bottle three: only the warmth differs. What does each pair tell you?"
+    "t": "If bottle 2 shows no bubbles in half an hour, your yeast is old. Start again with fresh yeast."
+   },
+   {
+    "t": "Compare 1 with 2: only the sugar differs. Compare 2 with 3: only the warmth differs. What does each pair tell you?"
    }
   ],
-  "after": "Why would comparing bottle one with bottle three tell you nothing clear? Design a fourth bottle to test a new idea: salt, more sugar, or very hot water. What do you expect, and why? Then knead a little atta with yeast and watch the dough itself.",
+  "after": "Why would comparing bottle 1 with bottle 3 tell you nothing clear? Both things differ. Design a fourth bottle to test a new idea: salt, more sugar, or hotter water. What do you expect, and why? Then knead a little atta with yeast and watch the dough rise.",
   "topics": [
    "sci.microorganisms",
    "sci.how-we-know"
