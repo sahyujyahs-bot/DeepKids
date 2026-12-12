@@ -6310,6 +6310,26 @@ header.top #backTop {
 }
 .lifelink > div {
   min-width: 0;
+  flex: 1;
+}
+.lifetick {
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  min-height: 28px;
+}
+.lifetick input {
+  width: 22px;
+  height: 22px;
+}
+.lifesay {
+  flex: none;
+  max-width: 9em;
+  text-align: right;
+  color: var(--muted);
+}
+.lifesay.have {
+  color: var(--ink);
 }
 .lifelink p {
   margin: 4px 0 0;
