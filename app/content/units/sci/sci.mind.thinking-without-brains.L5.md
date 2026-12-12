@@ -69,8 +69,8 @@ Start with the smallest thinkers on the working list. A bacterium is a living be
 **Definition:** Chemotaxis is the way a cell moves towards a helpful chemical or away from a harmful one.
 
 Sensing is only the first item on the list. A bacterium is too short to tell which end of their body has more sugar. So they compare across time instead. They swim straight for about a second. This is called a run. Then they tumble and face a new, random direction. If the sugar is getting stronger than it was a few seconds ago, they put off the next tumble and keep running. If it is getting weaker, they tumble sooner. The result is a wobbly path that climbs towards food. To do this the cell must hold a record of the last few seconds. That record is kept as small chemical tags added to the sensors. It is a short memory, and it is used to make a choice.
-- e.g. In 1972 Robert Macnab and Daniel Koshland mixed bacteria suddenly into stronger food. The bacteria swam smoothly for a while, as if things were getting better, though the food was now the same everywhere. They were answering a change in time.
-- e.g. A swimming E. coli covers about 10 to 20 body lengths each second. A fast human swimmer covers about one.
+- e.g. In 1972 Robert Macnab and Daniel Koshland mixed Salmonella bacteria, close cousins of E. coli, suddenly into stronger food. The bacteria swam smoothly for a while, as if things were getting better, though the food was now the same everywhere. They were answering a change in time.
+- e.g. A swimming E. coli covers about 10 body lengths each second, and some strains cover more. A fast human swimmer covers about one.
 - e.g. You do something like it in the dark, sniffing your way to the kitchen: is the smell of sambar stronger now than three steps ago?
 - **Howard Berg, the physicist who built a microscope in the 1970s that could follow one swimming bacterium:** The run and tumble can be written as a short set of rules and numbers. It is a beautifully tuned control system, and it can be fully explained by the chemistry of a handful of proteins.
 - **Researchers in basal cognition:** A system that senses, keeps a record, compares and chooses is doing the things on the working list. Being explainable by chemistry does not remove it from the list, since a neuron is explainable by chemistry too.
@@ -101,7 +101,7 @@ Pond cells may seem far from you. Yet you are built of about 30 trillion cells, 
 **Definition:** The slime mould Physarum polycephalum is a yellow living being who is neither a plant, an animal nor a fungus. In their crawling stage they are a single cell with many thousands of nuclei.
 
 So far the thinkers were tiny. Now meet one you can see. Physarum polycephalum lives on damp, rotting wood and leaves, where they eat bacteria and bits of fungus. They look like a flat yellow web. The whole web is one cell, and it can grow wider than your hand. Inside, the cell is a net of tubes. Liquid in the tubes flows one way for about a minute, then back the other way. This to-and-fro pumping moves food and signals round the body. It also moves the slime mould, at about 1 centimetre an hour. A nucleus is the part of a cell that holds the DNA. This one cell has thousands of nuclei and no walls between them.
-- e.g. In the monsoon you may find yellow or white slime moulds on wet logs and leaf litter in gardens and forests in Kerala, Karnataka and the Northeast.
+- e.g. Slime moulds have been recorded in Kerala, Karnataka and the Northeast. In wet weather you may find yellow or white ones on damp logs and leaf litter in gardens and forests.
 - e.g. Cut a slime mould in two, and each half carries on as a whole being. Put two of the same kind together, and they join into one.
 - e.g. When their home dries out, a slime mould turns into a hard dry crust and can wait for months. Water wakes them.
 ### A slime mould finds the shortest way through a maze · *defined*
@@ -277,7 +277,7 @@ This lesson began with a root that turned, and it found the same pattern at ever
 - *big:* You are 30 trillion cells, each sensing and deciding. Are you one thinker or a crowd of them? (hint: Ask the same about a slime mould cut in two, and about two slime moulds who have joined.)
 
 ## Story: Three Twigs on a Wet Log
-*A made-up story set near Meppadi in Wayanad, Kerala. The people and the log are imagined. What is real: yellow slime moulds do appear on rotting wood in the monsoon, they crawl about a centimetre an hour, they move away from bright light and dry air, and they gather on oat flakes. What it is like to be a slime mould is not known to anyone.*
+*A made-up story set near Meppadi in Wayanad, Kerala. The people and the log are imagined. What is real: slime moulds, some of them yellow, do appear on rotting wood in wet weather, they crawl about a centimetre an hour, they move away from bright light and dry air, and they gather on oat flakes. What it is like to be a slime mould is not known to anyone.*
 
 It had rained on Wayanad for nine days. On the tenth morning Nimmi, who was ten, found a patch of bright yellow on the fallen jackfruit log behind the house. It was as wide as her hand, flat and wet, with a frilled front edge and thin veins behind.
 

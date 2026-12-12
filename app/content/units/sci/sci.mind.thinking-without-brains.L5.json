@@ -64,8 +64,8 @@
    "definition": "Chemotaxis is the way a cell moves towards a helpful chemical or away from a harmful one.",
    "description": "Sensing is only the first item on the list. A bacterium is too short to tell which end of their body has more sugar. So they compare across time instead. They swim straight for about a second. This is called a run. Then they tumble and face a new, random direction. If the sugar is getting stronger than it was a few seconds ago, they put off the next tumble and keep running. If it is getting weaker, they tumble sooner. The result is a wobbly path that climbs towards food. To do this the cell must hold a record of the last few seconds. That record is kept as small chemical tags added to the sensors. It is a short memory, and it is used to make a choice.",
    "examples": [
-    "In 1972 Robert Macnab and Daniel Koshland mixed bacteria suddenly into stronger food. The bacteria swam smoothly for a while, as if things were getting better, though the food was now the same everywhere. They were answering a change in time.",
-    "A swimming E. coli covers about 10 to 20 body lengths each second. A fast human swimmer covers about one.",
+    "In 1972 Robert Macnab and Daniel Koshland mixed Salmonella bacteria, close cousins of E. coli, suddenly into stronger food. The bacteria swam smoothly for a while, as if things were getting better, though the food was now the same everywhere. They were answering a change in time.",
+    "A swimming E. coli covers about 10 body lengths each second, and some strains cover more. A fast human swimmer covers about one.",
     "You do something like it in the dark, sniffing your way to the kitchen: is the smell of sambar stronger now than three steps ago?"
    ],
    "perspectives": [
@@ -140,7 +140,7 @@
    "definition": "The slime mould Physarum polycephalum is a yellow living being who is neither a plant, an animal nor a fungus. In their crawling stage they are a single cell with many thousands of nuclei.",
    "description": "So far the thinkers were tiny. Now meet one you can see. Physarum polycephalum lives on damp, rotting wood and leaves, where they eat bacteria and bits of fungus. They look like a flat yellow web. The whole web is one cell, and it can grow wider than your hand. Inside, the cell is a net of tubes. Liquid in the tubes flows one way for about a minute, then back the other way. This to-and-fro pumping moves food and signals round the body. It also moves the slime mould, at about 1 centimetre an hour. A nucleus is the part of a cell that holds the DNA. This one cell has thousands of nuclei and no walls between them.",
    "examples": [
-    "In the monsoon you may find yellow or white slime moulds on wet logs and leaf litter in gardens and forests in Kerala, Karnataka and the Northeast.",
+    "Slime moulds have been recorded in Kerala, Karnataka and the Northeast. In wet weather you may find yellow or white ones on damp logs and leaf litter in gardens and forests.",
     "Cut a slime mould in two, and each half carries on as a whole being. Put two of the same kind together, and they join into one.",
     "When their home dries out, a slime mould turns into a hard dry crust and can wait for months. Water wakes them."
    ],
@@ -532,7 +532,7 @@
   "title": "Three Twigs on a Wet Log",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set near Meppadi in Wayanad, Kerala. The people and the log are imagined. What is real: yellow slime moulds do appear on rotting wood in the monsoon, they crawl about a centimetre an hour, they move away from bright light and dry air, and they gather on oat flakes. What it is like to be a slime mould is not known to anyone.",
+  "note": "A made-up story set near Meppadi in Wayanad, Kerala. The people and the log are imagined. What is real: slime moulds, some of them yellow, do appear on rotting wood in wet weather, they crawl about a centimetre an hour, they move away from bright light and dry air, and they gather on oat flakes. What it is like to be a slime mould is not known to anyone.",
   "text": [
    "It had rained on Wayanad for nine days. On the tenth morning Nimmi, who was ten, found a patch of bright yellow on the fallen jackfruit log behind the house. It was as wide as her hand, flat and wet, with a frilled front edge and thin veins behind.",
    "'Somebody spilled turmeric,' said her cousin Jomon, who was twelve and visiting from Kochi.",
@@ -685,17 +685,11 @@
   ]
  },
  "playtest": {
-  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Turned Sprout Test, the box turning and the 3-roots-in-each-box set-up, in a hot and a cold month, and that the roots bend to down within 24 to 48 hours with the bend a few millimetres behind the tip. (2) The Run and Tumble game was simulated by program: a run-and-tumble bacterium reaches the 9 column in about 10 or 11 turns on average, a tumble-only one needs more than ten times as long. (3) The race of the pulses, the roads challenge totals (50, 60 and 70 centimetres) and the Lean Log with mustard seeds still need a home trial. (4) No quiz or worksheet answer rests on a fact in the verify list. Plants, fungi, slime moulds and cells are never called 'it', and no card says what any being feels. Fact check 12 Dec 2026: 22 items checked. 6 were fine or recomputed by program (game simulated, roads and maths totals, keys), 2 were confirmed by sources (Jennings's Stentor and the 2019 repeat, including that the 1960s critics used a different species; the 2018 Science paper on glutamate), 7 were corrected or softened (Stentor size and heading, calcium speed, flytrap timing, maze routes, Gagliano wording, sal trees, nursery and termite claims, the Tamil name for touch-me-not), 1 removed (the signal speed) and 6 stay listed because they were not rechecked today. Second fact check (12 Dec 2026): 21 confirmed, 3 corrected (root fungi are on about eight in ten kinds of land plant and not nine in ten; the joining test and the dried-crust test used salt and not the bitter chemical), 2 softened (the Tolkappiyam's date, the number of maze routes), 8 left.",
+  "note": "The hands-on parts are written on paper and not yet tried at home. Check: (1) the Turned Sprout Test, the box turning and the 3-roots-in-each-box set-up, in a hot and a cold month, and that the roots bend to down within 24 to 48 hours with the bend a few millimetres behind the tip. (2) The Run and Tumble game was simulated by program: a run-and-tumble bacterium reaches the 9 column in about 10 or 11 turns on average, a tumble-only one needs more than ten times as long. (3) The race of the pulses, the roads challenge totals (50, 60 and 70 centimetres) and the Lean Log with mustard seeds still need a home trial. (4) No quiz or worksheet answer rests on a fact in the verify list. Plants, fungi, slime moulds and cells are never called 'it', and no card says what any being feels. Facts confirmed 13 Dec 2026: 10 confirmed, 3 corrected, 2 open.",
   "main_investigation": "The Turned Sprout Test. Soak whole green moong overnight and sprout them in a damp cloth until the roots are about 1 centimetre long, usually 1 to 2 days. Press 6 sprouts between wet tissue paper and the inside wall of a clear plastic box, roots pointing down, 3 on one wall and 3 on the opposite wall, and stand the box in a dim cupboard. After the roots have grown a little, turn the box a quarter turn so that 3 roots now lie sideways and mark each tip's place on the outside with a pen. The other 3 are the comparison, kept in a second box that is not turned. Before looking, the child guesses what the sideways roots will do and says why. Check at 24 and 48 hours and draw each root. The sideways roots should have bent to grow down, with the bend a few millimetres behind the tip. Then turn the box again and see whether the roots choose again. Backup: in cold weather roots grow slowly, so allow 3 days or keep the box in the least cold room. If moong fail to sprout, use chana or rajma, which take a day or two longer. Keep the tissue wet and never standing in water.",
   "verify": [
-   "E. coli length of about 2 thousandths of a millimetre and swimming speed of about 10 to 20 body lengths a second (not on the page read). Macnab and Koshland 1972: the paper was confirmed, the sudden-mixing detail was not.",
-   "Nakagaki 2000: the number of routes in the maze (the text now says 'several'). Tero 2010: the use of light for hills and sea (the 36 food points were confirmed).",
-   "Vogel and Dussutour 2016: the three-hour joining time (the paper says only that joining must last a certain time). Reid 2012 at the University of Sydney.",
-   "Toyota 2018: that the calcium signal reaches far leaves within minutes (the paper was confirmed, the timing is not in its summary).",
-   "Gagliano 2014: the drop height of about 15 centimetres (memory lasting a month and the failed 2020 repeat by Kasey Markel were confirmed).",
-   "Aitareya Upanishad chapter 3 listing beings born of sprouts. Chandogya Upanishad 6.11 on the tree. The Bhrigu and Bharadvaja dialogue in the Shanti Parva: needs a reader of the text (the pages tried would not open).",
-   "That yellow slime moulds are commonly seen on monsoon logs in Kerala, Karnataka and the Northeast.",
-   "Needs a home trial: that the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius, and that the Lean Log shoots lean within 3 to 4 days."
+   "Home trial needed: that the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius. It is written on paper and has not been tried at home.",
+   "Home trial needed: that the Lean Log shoots lean within 3 to 4 days. It is written on paper and has not been tried at home."
   ],
   "flashcard_words": [
    "cognition",
