@@ -981,7 +981,7 @@ const evRow = (e) =>
         )
         .join(
           "",
-        )}</div><div class="row">${doneBtn(false, 'data-act="ted" data-id=""')}<button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
+        )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Close</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
     : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
 // Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
 function plansAdded() {

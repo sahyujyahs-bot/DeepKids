@@ -2206,6 +2206,8 @@ function fxTake(queue, date) {
   return queue.shift();
 }
 /* ongoing multi-day experiments and projects from units: today's check-in and its minutes */
+// everything with a check-in today: a unit's multi-day part, and a thing to make that takes days
+const ongoingNow = (date) => [...fxOngoing(date), ...strmOngoing(date)];
 function fxOngoing(date) {
   const out = [];
   Object.keys(DATA.units || {}).forEach((id) => {
@@ -2222,12 +2224,11 @@ function fxOngoing(date) {
         name: p[1],
         day,
         of: p[5],
-        part: p[0],
         look: t ? t[2] : "",
         key: id + "|" + p[0] + "|" + date,
+        open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
         mins: t ? +t[1] || 5 : 5,
-        fx: id,
       });
     });
   });
@@ -2237,7 +2238,7 @@ function fxOngoing(date) {
 const fxTick = (key) => {
   S.fxck = { ...(S.fxck || {}), [key]: [today] };
 };
-const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.fx).reduce((a, e) => a + e.mins, 0));
+const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.of).reduce((a, e) => a + e.mins, 0));
 /* linked units: when a part is finished, the units it links to (a maths problem's maths unit, a project's units) join tomorrow's plan */
 /* the DeepKids-track year plan (DATA.combined) lists topics in teaching order; each topic with written units is taught through
    them (board-required units in place, DeepKids-only units after the board topics) */

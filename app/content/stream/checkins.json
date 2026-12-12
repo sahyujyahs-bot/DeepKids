@@ -1,0 +1,36 @@
+{
+  "sprouts": { "days": 4, "checks": [
+    [2, 5, "Strain bowl 3 and cover it with a damp cloth. Count the beans with a small white tail in each bowl and write the numbers."],
+    [3, 5, "Rinse bowl 3 in the morning and again in the evening. Count the tails, smell bowl 2, and draw one bean from each bowl."],
+    [4, 10, "Count the tails one last time and compare the three bowls. Write which beans woke up, and why the others did not."] ] },
+  "curd": { "days": 3, "checks": [
+    [2, 10, "Tilt each bowl gently. Is it thick or runny? Smell it and write what you see. Then take bowl B out of the fridge and leave it in the warm cupboard."],
+    [3, 10, "Tilt bowl B. Does it set now? Write the only difference between A and B, and what that tells you."] ] },
+  "crystals": { "days": 7, "checks": [
+    [2, 5, "Look at the jar without moving it. Draw the thread. Crystals may start to show today or tomorrow."],
+    [3, 5, "Look and draw what you see. If a sugar crust has formed on top, ask a grown-up to break it with a spoon."],
+    [7, 10, "Lift out the thread. Draw the crystals and count them. If nothing grew, the syrup was too weak: make it again with more sugar."] ] },
+  "sitspot": { "days": 5, "checks": [
+    [2, 10, "Go to the same spot at the same time. Sit still for five minutes, then draw one thing and write: I notice, I wonder, it reminds me of."],
+    [5, 15, "Sit once more. Then put your five pages side by side and write two lines: what was the same every day, and what changed?"] ] },
+  "birdcount": { "days": 7, "checks": [
+    [2, 10, "Same place, same time, ten minutes. Write each kind of bird and the most you see at one moment. Write 0 if none came. Write the weather."],
+    [7, 20, "Do the last count. Then, for each bird, count the days you saw it, draw a bar as tall as that number, and write two sentences about what you found."] ] },
+  "moondiary": { "days": 30, "checks": [
+    [2, 5, "Find the moon at the same time as yesterday. Shade the part you cannot see in today's circle. Write the date, time and where the moon was."],
+    [8, 5, "First draw your guess for today's moon in pencil. Then look, and shade the real shape in pen over it if you were wrong."],
+    [30, 10, "Count the days from your first full moon to the next. Then write: next week the moon will look like..."] ] },
+  "weather": { "days": 14, "checks": [
+    [2, 5, "At the same time as yesterday, read the rain gauge and fill in today's row: rain in mm, wind direction and sky. Write 0 if no rain fell."],
+    [14, 15, "Draw a bar for each day's rain. Then count the days the wind came from each direction and write the counts down."] ] },
+  "seasonwheel": { "days": 7, "checks": [
+    [2, 15, "Ask an older person: when does the first rain come, which tree flowers first, and when do the cool mornings begin? Write what they say in pencil on the wheel."],
+    [4, 10, "Add what you know yourself to the wheel: when the koel started calling, when the mango or neem flowered, when the first frogs came."],
+    [7, 15, "Add what people do in each season: festivals, foods, crops and clothes. Ask a farmer or gardener what tells them it is time to sow."] ] },
+  "fieldquestion": { "days": 6, "checks": [
+    [2, 10, "Do your count today in exactly the same way as yesterday. Write every number in your table, even one that spoils your guess. Write the weather."],
+    [6, 20, "Do the last count. Then draw your numbers as bars, add up each column, and write what you found and what you would do differently."] ] },
+  "lookagain": { "days": 5, "checks": [
+    [2, 10, "Watch the bowl for ten minutes at the same time. Make a tally for each kind of visitor, and write what you saw on the left. Write 0 if nothing came."],
+    [5, 20, "Do the last watch. Add up each row and the totals. Then read the right side, mark each idea still possible or wrong, and write three sentences."] ] }
+}

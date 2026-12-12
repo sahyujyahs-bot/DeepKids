@@ -338,6 +338,13 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
 data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books')}
+
+# multi-day things to make: how many days they take, and what to check on each day (stream/checkins.json), so the app can send a check-in each day
+CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))
+for L in data['stream'].values():
+    for B in L:
+        if B['id'] in CHK: B['days'], B['checks'] = CHK[B['id']]['days'], CHK[B['id']]['checks']
+assert all(any(B['id'] == k for L in data['stream'].values() for B in L) for k in CHK), 'checkins.json names a thing that does not exist'
 # Trivia packs (app/content/trivia.json): each pack's topics, and for each level up to 40 questions, taken in turn from
 # the pack's units so that no one unit fills a round
 def trivia_pack(P):

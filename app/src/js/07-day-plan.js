@@ -387,24 +387,25 @@ function buildDayPlan(date) {
         pj,
         done: !!S.tl[date + "|project"] || projectDoneOn(pj, date),
       });
-    const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...fxOngoing(date)];
-    if (open.length)
-      items.push({
-        id: "exps",
-        at: place(fxOM(open)),
-        dur: fxOM(open),
-        who: "both",
-        kind: "exps",
-        title: "Daily check-ins",
-        sub:
-          open
-            .map((e) => (e.fx ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
-            .slice(0, 2)
-            .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
-        done: isT && open.every((e) => e.checks.includes(today)),
-      });
     cur += 5;
   }
+  // daily check-ins (a seed sprouting, a multi-day part, a thing to make that takes days) come on any day, with or without lessons
+  const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...ongoingNow(date)];
+  if (open.length)
+    items.push({
+      id: "exps",
+      at: place(fxOM(open)),
+      dur: fxOM(open),
+      who: "both",
+      kind: "exps",
+      title: "Daily check-ins",
+      sub:
+        open
+          .map((e) => (e.of ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
+          .slice(0, 2)
+          .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
+      done: isT && open.every((e) => e.checks.includes(today)),
+    });
   lessons.forEach((l, i) => {
     if (l.done && l.at != null) {
       items.push({

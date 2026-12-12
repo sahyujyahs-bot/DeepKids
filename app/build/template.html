@@ -11311,24 +11311,25 @@ function buildDayPlan(date) {
         pj,
         done: !!S.tl[date + "|project"] || projectDoneOn(pj, date),
       });
-    const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...fxOngoing(date)];
-    if (open.length)
-      items.push({
-        id: "exps",
-        at: place(fxOM(open)),
-        dur: fxOM(open),
-        who: "both",
-        kind: "exps",
-        title: "Daily check-ins",
-        sub:
-          open
-            .map((e) => (e.fx ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
-            .slice(0, 2)
-            .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
-        done: isT && open.every((e) => e.checks.includes(today)),
-      });
     cur += 5;
   }
+  // daily check-ins (a seed sprouting, a multi-day part, a thing to make that takes days) come on any day, with or without lessons
+  const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...ongoingNow(date)];
+  if (open.length)
+    items.push({
+      id: "exps",
+      at: place(fxOM(open)),
+      dur: fxOM(open),
+      who: "both",
+      kind: "exps",
+      title: "Daily check-ins",
+      sub:
+        open
+          .map((e) => (e.of ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
+          .slice(0, 2)
+          .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
+      done: isT && open.every((e) => e.checks.includes(today)),
+    });
   lessons.forEach((l, i) => {
     if (l.done && l.at != null) {
       items.push({
@@ -16314,7 +16315,7 @@ function quizRunView() {
     const wrong = R.res.filter((x) => !x.r);
     return `<section class="card center"><h2 style="font-size:var(--fs-7)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
      ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These chapters move to “Not grasped yet” and come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
-     <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Done</button></div>`;
+     <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   const st = R.cur?.id === q.id ? R.cur : null,
     u = unitByK(q.k);
@@ -18996,6 +18997,8 @@ function fxTake(queue, date) {
   return queue.shift();
 }
 /* ongoing multi-day experiments and projects from units: today's check-in and its minutes */
+// everything with a check-in today: a unit's multi-day part, and a thing to make that takes days
+const ongoingNow = (date) => [...fxOngoing(date), ...strmOngoing(date)];
 function fxOngoing(date) {
   const out = [];
   Object.keys(DATA.units || {}).forEach((id) => {
@@ -19012,12 +19015,11 @@ function fxOngoing(date) {
         name: p[1],
         day,
         of: p[5],
-        part: p[0],
         look: t ? t[2] : "",
         key: id + "|" + p[0] + "|" + date,
+        open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
         mins: t ? +t[1] || 5 : 5,
-        fx: id,
       });
     });
   });
@@ -19027,7 +19029,7 @@ function fxOngoing(date) {
 const fxTick = (key) => {
   S.fxck = { ...(S.fxck || {}), [key]: [today] };
 };
-const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.fx).reduce((a, e) => a + e.mins, 0));
+const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.of).reduce((a, e) => a + e.mins, 0));
 /* linked units: when a part is finished, the units it links to (a maths problem's maths unit, a project's units) join tomorrow's plan */
 /* the DeepKids-track year plan (DATA.combined) lists topics in teaching order; each topic with written units is taught through
    them (board-required units in place, DeepKids-only units after the board topics) */
@@ -22808,6 +22810,35 @@ function strmFor(id) {
 }
 // open one thing to make, from the Stream or from anywhere else
 // started things (a stream activity, a lens moment) come back each day until they are done or turned down
+/* A thing to make that takes days (stream/checkins.json) can be given a check-in each day: the family taps "Get a check-in each day"
+   on it, and Today and the plan then say what to check that day, as for a seed sprouting. It stops when it is marked done or its days are over. */
+const trackSt = () => (triedSt().track = triedSt().track || {});
+function strmOngoing(date) {
+  return strmItems()
+    .filter((B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id))
+    .map((B) => {
+      const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
+        t = B.checks.filter((c) => c[0] <= day).pop(),
+        key = "make:" + B.id + "|" + date;
+      return { B, day, t, key };
+    })
+    .filter((x) => x.day <= x.B.days)
+    .map(({ B, day, t, key }) => ({
+      title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
+      name: B.name,
+      day,
+      of: B.days,
+      look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
+      key,
+      checks: (S.fxck || {})[key] || [],
+      mins: t ? +t[1] || 5 : 5,
+      open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+    }));
+}
+const strmTrackCard = (B) =>
+  B.days
+    ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
+    : "";
 const beganSt = () => (triedSt().began = triedSt().began || {});
 function strmGo(id) {
   beganSt()["make:" + id] ||= today;
@@ -22831,7 +22862,7 @@ function strmPage(B, o) {
   const n = B.steps.length,
     name = strmOf(B).name;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
-   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>
+   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
@@ -22922,6 +22953,19 @@ Object.assign(ACT, {
     delete likeSt()[b.dataset.k.replace(/^(game|paper):/, "$1|")]; // turning a thing down takes its heart back
     sfx("flip");
     toast("Okay, we won't suggest that one again");
+    commit();
+  },
+  strmtrack(b) {
+    const k = "make:" + b.dataset.id;
+    if (trackSt()[k]) {
+      delete trackSt()[k];
+      toast("The daily check-ins have stopped");
+    } else {
+      trackSt()[k] = today;
+      beganSt()[k] ||= today;
+      toast("You will get a check-in each day on Today");
+    }
+    sfx("ok");
     commit();
   },
   strmback() {
@@ -23944,13 +23988,13 @@ function itemDetail(it, date, upNext) {
   if (it.kind === "exps")
     return `<div class="col" style="gap:16px">${[
       ...S.exps.filter((e) => !e.closed && e.start <= date),
-      ...fxOngoing(date),
+      ...ongoingNow(date),
     ]
       .map((e) => {
         const day = e.day || Math.round((parse(date) - parse(e.start)) / 864e5) + 1,
           did = e.checks.includes(today),
           look = e.look || "Look at it, then draw or write down what has changed since yesterday.";
-        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.fx ? `<button class="btn line sm" data-act="fxpart" data-u="${esc(e.fx)}" data-p="${esc(e.part)}">Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
+        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.open ? `<button class="btn line sm" ${e.open}>Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
       })
       .join("")}</div>`;
   if (it.kind === "event") {
@@ -24655,7 +24699,7 @@ Object.assign(ACT, {
         .forEach((x) => {
           if (!x.checks.includes(today)) x.checks.push(today);
         });
-      fxOngoing(date).forEach((x) => fxTick(x.key));
+      ongoingNow(date).forEach((x) => fxTick(x.key));
       sfx("ok");
     } else if (it.kind === "lesson") {
       if (it.done) {
@@ -25801,7 +25845,7 @@ const evRow = (e) =>
         )
         .join(
           "",
-        )}</div><div class="row">${doneBtn(false, 'data-act="ted" data-id=""')}<button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
+        )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Close</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
     : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
 // Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
 function plansAdded() {
@@ -29845,7 +29889,7 @@ const remShop = () => REMSHOP.map((r) => [r, shopItems(r).filter((g) => !g.got).
 // daily check-ins not yet done today (a plant growing, a multi-day part of a unit), and streams or lens moments that were
 // started and not finished: a nudge to come back to them
 const remCheckins = () =>
-  [...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)), ...fxOngoing(today).filter((e) => !(e.checks || []).includes(today))].slice(0, 6);
+  [...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)), ...ongoingNow(today).filter((e) => !(e.checks || []).includes(today))].slice(0, 6);
 const remStarted = () => startedItems().filter((x) => x.stream);
 const remCount = () => remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
 // the bell: how many things wait, and a ring when one is due

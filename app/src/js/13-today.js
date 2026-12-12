@@ -219,13 +219,13 @@ function itemDetail(it, date, upNext) {
   if (it.kind === "exps")
     return `<div class="col" style="gap:16px">${[
       ...S.exps.filter((e) => !e.closed && e.start <= date),
-      ...fxOngoing(date),
+      ...ongoingNow(date),
     ]
       .map((e) => {
         const day = e.day || Math.round((parse(date) - parse(e.start)) / 864e5) + 1,
           did = e.checks.includes(today),
           look = e.look || "Look at it, then draw or write down what has changed since yesterday.";
-        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.fx ? `<button class="btn line sm" data-act="fxpart" data-u="${esc(e.fx)}" data-p="${esc(e.part)}">Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
+        return `<div class="col" style="gap:6px"><span><b class="sm">${esc(e.name || e.title)}</b><span class="xs muted"> · day ${day}${e.of ? " of " + e.of : ""}</span></span><span class="sm">What to do today: ${esc(look)}</span><div class="row">${e.open ? `<button class="btn line sm" ${e.open}>Open the project</button>` : ""}<button class="btn sm ${did ? "soft" : ""}" data-act="check" ${e.key ? `data-key="${esc(e.key)}"` : `data-e="${e.id}"`}>${did ? "Checked ✓" : "I checked it"}</button></div></div>`;
       })
       .join("")}</div>`;
   if (it.kind === "event") {
@@ -930,7 +930,7 @@ Object.assign(ACT, {
         .forEach((x) => {
           if (!x.checks.includes(today)) x.checks.push(today);
         });
-      fxOngoing(date).forEach((x) => fxTick(x.key));
+      ongoingNow(date).forEach((x) => fxTick(x.key));
       sfx("ok");
     } else if (it.kind === "lesson") {
       if (it.done) {

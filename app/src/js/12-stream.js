@@ -919,6 +919,35 @@ function strmFor(id) {
 }
 // open one thing to make, from the Stream or from anywhere else
 // started things (a stream activity, a lens moment) come back each day until they are done or turned down
+/* A thing to make that takes days (stream/checkins.json) can be given a check-in each day: the family taps "Get a check-in each day"
+   on it, and Today and the plan then say what to check that day, as for a seed sprouting. It stops when it is marked done or its days are over. */
+const trackSt = () => (triedSt().track = triedSt().track || {});
+function strmOngoing(date) {
+  return strmItems()
+    .filter((B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id))
+    .map((B) => {
+      const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
+        t = B.checks.filter((c) => c[0] <= day).pop(),
+        key = "make:" + B.id + "|" + date;
+      return { B, day, t, key };
+    })
+    .filter((x) => x.day <= x.B.days)
+    .map(({ B, day, t, key }) => ({
+      title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
+      name: B.name,
+      day,
+      of: B.days,
+      look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
+      key,
+      checks: (S.fxck || {})[key] || [],
+      mins: t ? +t[1] || 5 : 5,
+      open: `data-act="strmopen" data-id="${esc(B.id)}"`,
+    }));
+}
+const strmTrackCard = (B) =>
+  B.days
+    ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
+    : "";
 const beganSt = () => (triedSt().began = triedSt().began || {});
 function strmGo(id) {
   beganSt()["make:" + id] ||= today;
@@ -942,7 +971,7 @@ function strmPage(B, o) {
   const n = B.steps.length,
     name = strmOf(B).name;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
-   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>
+   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
@@ -1033,6 +1062,19 @@ Object.assign(ACT, {
     delete likeSt()[b.dataset.k.replace(/^(game|paper):/, "$1|")]; // turning a thing down takes its heart back
     sfx("flip");
     toast("Okay, we won't suggest that one again");
+    commit();
+  },
+  strmtrack(b) {
+    const k = "make:" + b.dataset.id;
+    if (trackSt()[k]) {
+      delete trackSt()[k];
+      toast("The daily check-ins have stopped");
+    } else {
+      trackSt()[k] = today;
+      beganSt()[k] ||= today;
+      toast("You will get a check-in each day on Today");
+    }
+    sfx("ok");
     commit();
   },
   strmback() {
