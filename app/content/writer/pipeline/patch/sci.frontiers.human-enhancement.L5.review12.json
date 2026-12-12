@@ -1,0 +1,140 @@
+{
+ "unit": "sci.frontiers.human-enhancement.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Inside each eye is a clear lens that bends light to make a sharp picture at the back of the eye. In many eyes the picture forms a little too far forward or too far back, so things look blurred. A glass lens in front of the eye bends the light first, and the picture lands in the right place. About 700 years ago, craftsmen in northern Italy began to make such lenses for reading. In 1306 CE a preacher, Giordano da Pisa, said the craft was not yet twenty years old. Scribes and tailors could then keep working for many more years. Long before that, about 1,000 years ago, Ibn al-Haytham in Cairo wrote a great book on light and on how the eye sees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Some helpers go inside the body. Your heart beats because a small patch of cells at its top gives a tiny electric signal about 60 to 100 times a minute. The signal spreads, and the heart muscle squeezes. In some people the signal is blocked on the way. The heart then beats too slowly, and the person may faint. A pacemaker is a sealed case about as big as a matchbox, placed under the skin near the shoulder. A thin wire runs from the case into the heart. The machine senses each beat. When a beat is late, the machine sends its own tiny pulse and the heart squeezes. If anyone faints and does not wake quickly, call 112."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "The dancer Sudha Chandran lost a leg after a bus accident in 1981, and returned to the Bharatanatyam stage on a Jaipur Foot."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "Hugh Herr made climbing feet small and stiff enough to stand on very narrow rock edges."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A tool has no fixed worth by itself. A spoon is quick for moving rice and useless for one mustard seed. Chopsticks are slow for a child who has never used them, and quick for a person who eats with them daily. The archer Sheetal Devi was born without arms in Kishtwar, in Jammu and Kashmir. Her coaches first tried artificial arms, and these did not work for her. Then she and her coaches built a new way. She holds the bow with her foot and draws the string with her shoulder and jaw. They looked to Matt Stutzman, an American archer who also shoots with his feet. She won a Paralympic bronze medal in the mixed team event in 2024 and a world title in 2025."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Brain cells signal to one another with tiny electric pulses. When you decide to move your hand, cells in one strip of the brain become busy. In a paralysed person those cells are still busy, but their signals no longer reach the hand. In 2004 an American team placed a chip smaller than a fingernail on that strip in Matthew Nagle, who was paralysed from the neck down. The chip carried nearly a hundred hair-thin wires. A computer was set up to match each pattern of signals to the movement he intended. He moved a cursor on a screen. In 2012 a woman paralysed for nearly 15 years used such a chip to guide a robot arm. She lifted a bottle and drank her coffee. So far every such implant has been for illness or paralysis."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Helpers so far were things added from outside. Gene changes alter the body's own instructions. In sickle cell disease, a single change in one gene makes red blood cells stiff and curved. They block small blood vessels and cause great pain. The disease is common in many Adivasi communities of central India. In 2023, Britain approved the first treatment that edits this gene in a patient's own blood-making cells. The change stays in that one person. It also costs many crores of rupees, so very few can get it. A change made in an embryo is a different matter, because every later generation would carry it. Most countries do not allow that, and India's medical research rules say no. The Class 4 lesson on gene editing tells that story."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Many adults remember fewer phone numbers by heart than they did before mobile phones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Some studies found that students who write notes by hand recall more than students who only photograph the board, though later studies did not always agree."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Many people whose families have lived high in the Himalaya for generations have bodies suited to thin air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A running blade is a curved strip of carbon fibre worn in place of a lower leg. It bends on landing and springs back, like a plastic ruler bent over a table edge. It has no ankle or foot muscles. Markus Rehm of Germany lost his right leg below the knee as a teenager. In 2014 he won the German long jump title against jumpers with two legs, with 8.24 metres. The federation then left him out of the European team and said the blade might be an advantage. Rehm himself took part in a study with scientists from Germany, the United States and Japan. In 2017 they reported that jumpers with a blade run up more slowly and take off more efficiently. The two effects pull in opposite directions. The researchers estimated that the best jumper with a blade gained at least 13 centimetres from the take-off, and they suggested separate classes for jumpers with and without blades."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "He says other jumpers use the same kind of blade and jump shorter, so there is an athlete behind the blade. He adds that people talk about his blade and never about his training."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.explanation",
+   "value": "An athlete with a device must show that the device gives no overall advantage. In 2021 the Court of Arbitration for Sport turned down Rehm's request to enter the Tokyo Olympics, finding that he would probably have an overall advantage there."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "The 2017 study found a more efficient take-off, worth at least 13 centimetres to the best jumper with a blade, and suggested separate classes. In 2021 the Court of Arbitration for Sport turned down Rehm's request to enter the Tokyo Olympics."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The same study found a slower run-up. Rehm points out that other jumpers use the same blade and jump shorter, so the athlete matters too."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1950s many doctors doubted that a machine could stay inside a living body. The body would attack it, or its battery would fail, or germs would follow the wires in. That was believable, because early pacemakers were boxes on trolleys with wires through the skin, and infections were common. In 1958 Arne Larsson of Sweden was 43 and very ill. A virus had scarred his heart, and his heartbeat kept stopping. He was revived many times a day. His wife, Else-Marie Larsson, read that the surgeon Ake Senning and the engineer Rune Elmqvist were testing a small pacemaker in dogs. She went to them and pressed them to try it on Arne, again and again, until they agreed. Elmqvist built two devices and sealed them in resin, using a shoe polish tin as the mould. On 8 October 1958 Senning placed one in Arne's body. It failed within hours. The second worked for some weeks. Arne Larsson went on to have 26 pacemakers and died in 2001, aged 86."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1950s many doctors doubted that a machine could stay inside a living body. The body would attack it, or its battery would fail, or germs would follow the wires in. That was believable, because early pacemakers were boxes on trolleys with wires through the skin, and infections were common. In 1958 Arne Larsson of Sweden was 43 and very ill. A virus had scarred his heart, and his heartbeat kept stopping. He was revived many times a day. His wife, Else-Marie Larsson, read that the surgeon Ake Senning and the engineer Rune Elmqvist were testing a small pacemaker in dogs. She went to them and pressed them to try it on Arne, again and again, until they agreed. Elmqvist built two devices and sealed them in resin, using a shoe polish tin as the mould. On 8 October 1958 Senning placed one in Arne's body. It failed within hours. A second device was put in the next morning and worked for a week or more. Arne Larsson went on to have 26 pacemakers and died in 2001, aged 86."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.context",
+   "value": "This is the first step of Restore or Add. You make the cards."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.0",
+   "value": "Shuffle the cards and place them face down. With 3 or 5 players, set the last card (the road shoes) aside so 15 cards go round evenly."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.p",
+   "value": "In the Pea Race, the spoon moved one pea at a time in the first job and many peas at a time in the second job. Why was it so much quicker in the second job?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.a",
+   "value": "Because it could scoop many peas at once, so the job suited the tool."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.why",
+   "value": "A tool helps most for the job it fits."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Pea Race: check that 20 peas take between 20 and 90 seconds with each tool, so the times are easy to compare, and that the spoon scoops faster than the tweezers in the second job.",
+    "Notebook Mind: check that a child does not guess the surprise test, and that parents explain it afterwards.",
+    "Fair Throw: check that families can agree on new rules in about ten minutes.",
+    "Kural 619 wording and Ibn al-Haytham's Book of Optics being translated into Latin: written from memory.",
+    "Vets fitting pacemakers in dogs: written from memory.",
+    "Videos: the AFP blade-jumper film, the Indian Express Sheetal Devi film and the Mint Jaipur Foot film were not watched through; check them before use. The Oxford Cabinet link was not opened.",
+    "Brain chips tested by several companies in paralysed volunteers since 2024; deep brain stimulation for Parkinson's fitted in Indian hospitals.",
+    "Yuste, Goering and others (2017), Nature, on rules for brain data.",
+    "First gene-editing treatment for sickle cell disease approved in Britain in November 2023; price 'many crores of rupees'; Indian laboratories working on a cheaper version; sickle cell disease common in many Adivasi communities of central India.",
+    "Javed Abidi as leader of the campaign for the 2016 Act; Tom Shakespeare (2006) Disability Rights and Wrongs; Harriet McBryde Johnson's argument (New York Times Magazine, 2003); Erik Parens and Thomas Murray's positions; Nick Bostrom as a transhumanist writer.",
+    "Mahabharata, Vana Parva: Ashtavakra's debate at Janaka's court (the opponent is Bandin); check the telling.",
+    "Sherpa gene variants for thin air; New Caledonian crows shaping hooked twigs; Ladakh and Himalaya highlanders; Ooty at about 2,200 metres and Kenyan training places at about 2,400 metres.",
+    "That many people in India who need glasses lack them is stated without a number; add a sourced figure if one is found.",
+    "Neil Harbisson's account of the hospital committee, the headaches and the notes he hears (his own telling)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep parts rewritten 12 Dec 2026 for clear reading and for the rules on writing about disability. Disability is not framed as something to fix: the cards say 'restoring' and 'adding', and explain why. Disabled and Deaf people lead as experts (Jaipur Foot wearers, Sudha Chandran, Van Phillips, Hugh Herr, Markus Rehm, Sheetal Devi, Javed Abidi, Mike Oliver, Tom Shakespeare, Harriet McBryde Johnson, the World Federation of the Deaf). New cards: everyone uses helpers, the two words, the slope, lived expertise, brain implants, gene changes, and the born-with gene variant, so that the subtopic's 'brain chips and gene changes' are now taught. The transhumanist view is given once, as a minority view with its critics. Written on paper and not yet tried at home. CORRECTION for the next helper: Eero Mantyranta won two gold medals at the 1964 Winter Olympics (three Olympic golds across his career), so any quiz or worksheet item saying 'three golds in 1964' must change. Earlier fact checks of 11 Dec 2026 stand for the items they covered. Full review and fact check 12 Dec 2026: checked against sources and fine: Larsson 1958 and 26 pacemakers (first device lasted hours, the second a week or more, sources differ), Sheetal Devi (2024 bronze was the mixed team event, 2025 world title), Rehm 8.72 m in 2023, the 2017 Willwacher study and its 13 cm estimate, the 2021 CAS decision, BMVSS limb count, ISLRTC 2015, Mantyranta. Corrected: Sudha Chandran (bus accident, no 'of Kerala'), the blade debate now includes the study's own estimate and the CAS ruling, the Pea Race worksheet item, game card count for 3 or 5 players."
+  }
+ ]
+}

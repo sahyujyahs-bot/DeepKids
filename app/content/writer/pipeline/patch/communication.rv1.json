@@ -1,0 +1,105 @@
+{
+ "unit": "sci.animal-behaviour.animal-communication.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Calls are also heard by animals of other kinds. In a South Indian forest, a langur's bark or a sambar deer's sharp 'dhank' often means a leopard or a tiger is walking. Do other animals understand? Uma Ramakrishnan and Richard Coss tested bonnet macaques, the common monkeys of South India. They played recordings of langur and sambar alarm calls. Adult macaques in forests, who live beside langurs and sambar, recognised the calls best. Macaques living in a city, who had never met those neighbours, did not recognise them. So the meaning of a neighbour's call is not inborn. Each macaque learns whose alarm to trust."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A forest macaque reacts to a sambar's alarm call played from a hidden speaker."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "A city macaque of the same kind hears the same recording and does not react."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "Klaus Zuberbühler and other researchers who commented on the study in 2025 CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "The meanings were never tested by playing calls to bonobos. They were worked out from what was going on around each caller. Some researchers also doubt that the method can tell a changed meaning from an added one. So the result is not settled."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "In the study, a pair of bonobo calls was given a meaning that was more than the two single meanings added together."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "The 2025 report rests on statistics drawn from what was happening around each call. Other scientists question the method, and playback tests have not been done."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.b",
+   "value": "Mix. Berthet and colleagues reported three such combinations in 2025, and other scientists question the method."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "A run lasting about one second stands for flowers roughly a kilometre away, in the European honeybee. A longer run stands for a longer flight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the deep sea, sound is the best signal. Sperm whales, the largest toothed whales, live in families of females and their young. When they meet at the surface they exchange codas. A coda is a short burst of a few clicks, like a pattern knocked on a door. Scientists had sorted codas by rhythm, which is the pattern of gaps. In 2024 CE a team led by Pratyusha Sharma studied nearly 9,000 codas of whales near Dominica, an island in the Caribbean Sea. They found that codas also differ in tempo, which is overall speed. Whales also stretch or squeeze a coda slightly, to match a partner. And sometimes a whale adds one extra click. Combining these four features gives hundreds of possible codas."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the deep sea, sound is the best signal. Sperm whales, the largest toothed whales, live in families of females and their young. When they meet at the surface they exchange codas. A coda is a short burst of a few clicks, like a pattern knocked on a door. Scientists had sorted codas by rhythm, which is the pattern of gaps. In 2024 CE a team led by Pratyusha Sharma studied nearly 9,000 codas of whales near Dominica, an island in the Caribbean Sea. They found that codas also differ in tempo, which is overall speed. Whales also stretch or squeeze a coda slightly, to match a partner. And sometimes a whale adds one extra click. Combining these four features gives well over a hundred possible codas."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.meaning",
+   "value": "A short burst of a few clicks that sperm whales exchange when they meet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Are codas inborn or learned? Sperm whale families belong to larger groups called clans. Two clans can swim through one stretch of sea and never mix. In 2022 CE Taylor Hersh and a large team compared more than 23,000 codas recorded at 23 places across the Pacific Ocean. They found seven clans. Each clan had 'identity codas' used mostly by its own members. There was a striking detail. Where two clans shared the same waters, their identity codas differed most. That is what one expects of a badge whose purpose is to tell groups apart. Calves learn their clan's codas by copying the whales around them. So codas are learned, as a dialect is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "Learning: sperm whale calves learn their clan's codas from the whales around them."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "A tit hears ABC-D every day. Why can this not show that she uses an order rule?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": "She may know the whole of ABC-D as one sound, so a familiar pair cannot separate the parts from the whole."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "A new combination, never heard before, is needed to rule out learning the whole sound."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "A researcher plays a call to a flock and counts the birds that look up, but she knows which call it is and hopes for a strong answer. What can go wrong, and how could a helper fix it?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "She may count small movements as 'looking up' because she expects them. A helper who scores the film without knowing which call was played keeps the count fair."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Bird scientists use playback of recorded calls to find shy birds in forests, because birds often answer recordings of their own kind."
+  }
+ ]
+}

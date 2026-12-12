@@ -19,14 +19,14 @@
   "You will be able to explain how rivers built the northern plains, and why that soil grows so much.",
   "You will find out how lava made the Deccan and its black soil, and why most rivers of the plateau flow east.",
   "You will be able to explain why the Thar is dry, why the Luni river vanishes, and how India's coasts and islands were made.",
-  "You will be able to link a landform with its rain, its plants, its minerals and its crops, and give two views on how land should be used."
+  "You will be able to link a landform with its rain, its plants, its minerals and its crops. You will also give two views on how land should be used."
  ],
  "explanations": [
   {
    "concept": "A landform is a shape of the land, and every landform is being built up and worn down",
    "status": "defined",
    "definition": "A landform is a natural shape of the Earth's surface, such as a mountain, a plateau, a plain, a desert, a coast or an island.",
-   "description": "Look out of a bus window on a long journey. The ground rises into hills, flattens into fields and drops to a river. Each of these shapes is a landform. A mountain is land that rises high and steep. A plateau is high land with a fairly flat top. A plain is low, flat land. India has every main kind, from snow peaks to coral islands. No landform is finished. Two sets of forces work on each one all the time. Forces from inside the Earth push land up and pour out lava. Sun, rain, ice, wind and rivers break the land down and carry the pieces away. The shape you see today is the balance between the two so far.",
+   "description": "Look out of a bus window on a long journey. The ground rises into hills, flattens into fields and drops to a river. Each of these shapes is a landform. A mountain is land that rises high and steep. A plateau is high too, with a wide level top. A plain is low, flat land. India has every main kind, from snow peaks to coral islands. No landform is finished. Two sets of forces work on each one all the time. Forces from inside the Earth push land up and pour out lava. Sun, rain, ice, wind and rivers break the land down and carry the pieces away. The shape you see today is the balance between the two so far.",
    "examples": [
     "The Himalaya are being pushed up by a few millimetres a year and worn down by rain and ice at almost the same pace.",
     "A sandcastle on Marina Beach is built up by hands and worn down by wind and waves in a single afternoon.",
@@ -109,7 +109,7 @@
    "concept": "One clock serves a country where the Sun rises two hours apart",
    "status": "debated",
    "definition": "Standard time is one agreed clock time for a whole region. Indian Standard Time follows the Sun at longitude 82.5 degrees east, a line that passes near Prayagraj.",
-   "description": "India's width has an everyday effect. The Earth turns through 15 degrees of longitude each hour. India is about 29 degrees wide. So the Sun rises in Arunachal Pradesh almost two hours before it rises in Gujarat. Yet all of India keeps one clock. In the north-east in winter, the Sun is up before 5 in the morning and has set by half past 4 in the afternoon. Offices and schools open late in the daylight and close in the dark. In the tea gardens of Assam, many estates keep an older custom called 'bagan time', with clocks one hour ahead. Some people ask for a second time zone for the north-east. Others want to keep one clock.",
+   "description": "India's width has an everyday effect. The Earth turns through 15 degrees of longitude each hour. India is about 29 degrees wide. So the Sun rises in Arunachal Pradesh almost two hours before it rises in Gujarat. Yet all of India keeps one clock. In the north-east in winter, the Sun is up before 5 in the morning and has set by half past 4 in the afternoon. Offices and schools open late in the daylight and close in the dark. In the tea gardens of Assam, many estates keep an older custom called 'bagan time', with clocks one hour ahead. Should the north-east have a clock of its own? People disagree.",
    "examples": [
     "Each degree of longitude makes 4 minutes of difference. So 29 degrees make 116 minutes, almost two hours.",
     "The United States has several time zones. China, which is wider than India, has one.",
@@ -232,10 +232,10 @@
     },
     {
      "who": "Scholars who identify the Ghaggar-Hakra with the Saraswati",
-     "explanation": "Satellite pictures show a wide buried river bed, and many Harappan sites lie along it."
+     "explanation": "The dry bed is very wide in places, far wider than today's small stream could have cut. Old settlements crowd its banks."
     },
     {
-     "who": "Scholars who doubt the link",
+     "who": "Geologists who dated the buried sand, such as Peter Clift's team in 2012 CE",
      "explanation": "The Ghaggar-Hakra may have been a small rain-fed river by Harappan times. The Saraswati of the hymns may be another river, or more than one."
     }
    ],
@@ -380,7 +380,7 @@
     }
    ],
    "art": "A khejri tree on a sandy plain with a woman in a bright dress hugging its trunk, and a chinkara gazelle nearby.",
-   "context": "This card shows how plants, other animals and people live in the Thar."
+   "context": "This card shows how living beings of the Thar, people among them, live with little water."
   },
   {
    "concept": "The Luni river sinks into the sand, and reaches the sea side only in a very wet year",
@@ -401,7 +401,7 @@
    "concept": "India's two coasts differ, and its two island groups were made in different ways",
    "status": "defined",
    "definition": "A coastal plain is the strip of low land between hills and the sea. An atoll is a ring of coral with a shallow lagoon inside.",
-   "description": "The plateau is edged by sea on two sides. The west coast is a narrow strip between the Western Ghats and the Arabian Sea. Its rivers are short and fast and build no deltas. In Kerala, sand banks thrown up by waves have shut in long lagoons called backwaters. The east coast is wider. There the great rivers deposit their mud in broad deltas. India also has two groups of islands. The Andaman and Nicobar Islands, in the Bay of Bengal, are the tops of a chain of undersea mountains pushed up at the edge of two plates. Lakshadweep, in the Arabian Sea, was built by living beings. Tiny coral animals built rings of reef, called atolls, on top of old sunken volcanoes.",
+   "description": "The plateau is edged by sea on two sides. The west coast is a narrow strip between the Western Ghats and the Arabian Sea. Its rivers are short and fast and build no deltas. In Kerala, sand banks thrown up by waves have shut in long lagoons called backwaters. The east coast is wider. There the great rivers deposit their mud in broad deltas. India also has two groups of islands. The Andaman and Nicobar Islands are in the Bay of Bengal. They are the tops of a chain of undersea mountains, pushed up at the edge of two plates. Lakshadweep, in the Arabian Sea, was built by living beings. Tiny coral animals built rings of reef, called atolls, on top of old sunken volcanoes.",
    "examples": [
     "The Andaman and Nicobar group has more than 500 islands. Barren Island there is India's only active volcano.",
     "Lakshadweep has 36 small islands. None rises more than a few metres above the sea.",
@@ -462,7 +462,7 @@
      "explanation": "Earth, water and plants hold living beings. People should take only what they need and cause as little harm as they can."
     },
     {
-     "who": "Adivasi and forest communities",
+     "who": "Adivasi communities of Jharkhand, Odisha and Chhattisgarh",
      "explanation": "They live on the land that holds the coal and the ore. They ask that their homes, forests and rights be counted before a mine or a dam is approved."
     }
    ],
@@ -627,7 +627,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Two hundred years ago nobody knew the true shape or size of India, or the height of its mountains. Many people believed that Kangchenjunga was the highest mountain in the world. That was reasonable, because Kangchenjunga towers over Darjeeling, and the higher peaks stand far back and look small. In 1802 CE William Lambton began to measure the land from Madras with a chain of huge triangles. The work became the Great Trigonometrical Survey. George Everest led it later. Its teams, most of them Indian, carried instruments weighing half a tonne through forest, flood and fever for decades. In 1852 CE Radhanath Sikdar, a mathematician from Bengal who worked for the survey, is credited with calculating that a distant summit listed as Peak XV was higher than any other. In 1865 CE the survey named it after Everest, though Tibetans and Nepalis already had names for the mountain. In the same years Nain Singh Rawat, from Kumaon, walked across Tibet and measured his route by counting his own paces.",
+  "story": "Two hundred years ago nobody knew the true shape or size of India, or the height of its mountains. Many people believed that Kangchenjunga was the highest mountain in the world. That was reasonable, because Kangchenjunga towers over Darjeeling, and the higher peaks stand far back and look small. In 1802 CE William Lambton began to measure the land from Madras with a chain of huge triangles. The work became the Great Trigonometrical Survey. George Everest led it later. Its teams, most of them Indian, carried instruments weighing half a tonne through forest, flood and fever for decades. Radhanath Sikdar, a mathematician from Bengal, worked for the survey. In 1852 CE he is credited with calculating that a distant summit, listed as Peak XV, was higher than any other. In 1865 CE the survey named it after Everest, though Tibetans and Nepalis already had names for the mountain. In the same years Nain Singh Rawat, from Kumaon, walked across Tibet and measured his route by counting his own paces.",
   "who": "William Lambton, George Everest, Radhanath Sikdar, Nain Singh Rawat and the many Indian surveyors of the Great Trigonometrical Survey",
   "when": "1802 CE to about 1866 CE",
   "wrong_idea": "That Kangchenjunga was the highest mountain in the world. It was believable because from the Indian side Kangchenjunga looks the highest."
@@ -637,7 +637,7 @@
   "deep_truth": {
    "truth": "In the Vanishing River Test, half a cup of water should run to the end of a tray of packed soil. On dry sand the same water should vanish within a hand's width. On sand already soaked, the water should run far again. The water was the same each time. So whether there is a river depends on the ground, and on how full the ground is, as much as on the water.",
    "habit": "We name a river as if a river were a fixed object, like a stone, that is simply there. The test shows a river starting and stopping as the ground under the water changes.",
-   "evidence": "The same amount of water, poured the same way, should travel far over packed soil, a short way over dry sand, and far again over soaked sand."
+   "evidence": "The same amount of water is poured the same way each time. It should travel far over packed soil, a short way over dry sand, and far again over soaked sand."
   },
   "three": {
    "who_am_i": "Most of the water in your body is replaced within a few weeks, and the food you eat becomes your skin and bone. You stay, though what you are made of keeps passing through. In that way you are more like the Kaveri than like a stone.",
@@ -648,7 +648,7 @@
   "teachings": [
    {
     "source": "Rig Veda 10.75, the Nadistuti Sukta",
-    "teaching": "The hymn calls on the rivers one by one, among them the Ganga, the Yamuna, the Saraswati and the Sindhu, and asks them to listen to the singer's praise.",
+    "teaching": "The hymn calls on the rivers one by one. Among them are the Ganga, the Yamuna, the Saraswati and the Sindhu. It asks them to listen to the singer's praise.",
     "link": "The poets of the hymn knew their land by its rivers, as this lesson does. They also spoke to the rivers as beings who can hear, which goes beyond what measurement can say."
    },
    {
@@ -659,7 +659,7 @@
    {
     "source": "Acharanga Sutra, book 1, chapter 1, a Jain text",
     "teaching": "The text says that there are living beings in earth, in water and in plants. A wise person, knowing this, does not harm them carelessly.",
-    "link": "If the ground holds lives and is more than a store of materials, then the question of who may mine or build on a mountain has more sides. The lesson's last card shows people arguing over exactly that."
+    "link": "Suppose the ground holds lives and is more than a store of materials. Then the question of who may mine or build on a mountain has more sides. The lesson's last card shows people arguing over exactly that."
    }
   ],
   "science": [
@@ -674,13 +674,13 @@
   ],
   "other_view": {
    "who": "Planners and economists who treat land as a set of resources",
-   "view": "They hold that soil, water and minerals are what a country has to work with, and that using them well has lifted crores of people out of poverty. For them the real question is how to share the use fairly. Whether the land is alive or one with us is, in their view, outside what planning can decide."
+   "view": "They hold that soil, water and minerals are what a country has to work with. Using them well has lifted crores of people out of poverty. For them the real question is how to share the use fairly. Whether the land is alive or one with us is, in their view, outside what planning can decide."
   },
   "practice": {
    "title": "Follow the water",
    "mins": 3,
    "say": "Sit with your child. Put a spoonful of water on a plate and tilt the plate slowly. Watch where the water goes. Now ask your child to close their eyes and follow rain falling outside your own door. Where does it run first? What ground does it meet next? Which river might it join, and which sea? Then sit quietly for five breaths.",
-   "kid": "Tilt a plate with a spoonful of water on it and watch where the water goes. Close your eyes. Follow rain that falls outside your door. Where does it run? What ground does it meet? Which river and which sea might it reach?"
+   "kid": "Put a spoonful of water on a plate. Tilt the plate and watch the water. Close your eyes. Follow rain that falls outside your door. Where does it run? What ground does it meet? Which river and which sea might it reach?"
   },
   "ask": [
    "If a river can stop and start again, what is it that carries the river's name?",

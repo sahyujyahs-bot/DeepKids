@@ -1,0 +1,78 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "He timed the gap between the flash of a gun and its bang over a known distance, and published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "Physicalism, a view held by many neuroscientists and philosophers"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Many science museums show a bell in a jar. As the pump runs, the ringing fades while the hammer still moves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "In the pillared halls of the Meenakshi temple in Madurai, a nadaswaram note can linger after the player stops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "At Thrissur Pooram, more than a hundred players of the melam stand close together and watch the lead player."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Film the far helper in slow motion, if the phone has it. At 120 or 240 frames each second, the gap between the hit and the sound is counted far more finely than at 30."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "She only had to listen for the echoes of her own clicks."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "What is the best way to meet your own voice?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Shout at a far hill and wait a few seconds."
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.1",
+   "value": [
+    [
+     "Radio",
+     "Light",
+     "Microwaves",
+     "Thunder"
+    ],
+    "Thunder",
+    "The others cross empty space. Thunder is sound and needs matter."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.odd.3",
+   "value": [
+    [
+     "Echo",
+     "Reverberation",
+     "Echolocation",
+     "Rainbow"
+    ],
+    "Rainbow",
+    "The others are about sound turned back. A rainbow is light."
+   ]
+  }
+ ]
+}

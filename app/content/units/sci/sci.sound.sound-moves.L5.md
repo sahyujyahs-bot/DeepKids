@@ -65,7 +65,7 @@ If you know a speed and a time, you can find a distance. Multiply them. Lightnin
 
 The delay matters to musicians. Picture a group of chenda drummers spread across a ground 100 metres wide. A beat from the far end arrives 0.3 seconds late. In a fast pattern the beats may be only 0.2 seconds apart. So each drummer hears the far drummers more than a whole beat behind. If each one waited for the others, the group would slow and fall apart. So big groups keep time with something everyone can see, such as a leader's hand or a raised stick. Light reaches every player at the same moment. Sound reaches each player at a different moment.
 - e.g. A choir spread across a big hall keeps its eyes on the leader's hands, and does not rely on hearing the far singers.
-- e.g. At Thrissur Pooram, more than a hundred players of the melam stand close together and watch the leading chenda player.
+- e.g. At Thrissur Pooram, more than a hundred players of the melam stand close together and watch the lead player.
 - e.g. A recording engineer with two microphones 10 metres apart slides one track by about 29 thousandths of a second, so the claps line up.
 ### An echo is your own sound coming back from a far wall · *defined*
 **Definition:** An echo is a sound that bounces off a large, hard surface and returns to the listener. Its delay is 2 times the distance to the surface, divided by the speed of sound.
@@ -81,7 +81,7 @@ An echo lets you measure the speed of sound yourself. There is one problem. A pe
 - e.g. Suppose 20 claps took 7.0 seconds at 60 metres. Each took 0.35 seconds. The sound went 120 metres in that time, which gives about 343 metres each second.
 - e.g. Three tries might give 330, 351 and 340 metres each second. Their average is 340. Tries that differ a little are normal.
 - e.g. A steady wind helps the clap on the way out and slows it on the way back, so it hardly changes the total.
-- **Marin Mersenne, a French monk and mathematician, in the 1630s CE:** He timed echoes against a swinging weight and published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough.
+- **Marin Mersenne, a French monk and mathematician, in the 1630s CE:** He timed the gap between a gun's flash and its bang over a known distance. He published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough.
 - **Members of the Paris Academy of Sciences, in 1738 CE:** They fired cannons at night on hills about 28 kilometres apart and timed the gap between flash and bang. Over so long a distance their timing errors mattered little. They found about 332 metres each second at freezing point.
 ### In air, only the temperature changes the speed of sound · *defined*
 **Definition:** Sound travels about 331 metres each second in air at 0 degrees Celsius. It travels about 0.6 metres each second faster for every degree the air is hotter.
@@ -103,7 +103,7 @@ Why should heat matter? The particles of air never sit still. At room temperatur
 An echo needs a far wall. What if the wall is near? In a bathroom the walls are about 2 metres away. An echo returns in about 12 thousandths of a second. The ear cannot separate two sounds that close, so the clap and its echo blend. Echoes come from every wall, the floor and the ceiling, again and again. Together they make a lingering after-sound called reverberation. In a furnished room a clap dies in about half a second. In a big stone hall it can last 5 seconds or more. Textbooks say a wall must be 17 metres away for a separate echo, since 17 metres gives a delay of 0.1 seconds. That is a rough guide. The real limit changes with the sound and the listener.
 - e.g. An empty new flat rings when you clap. Once sofas, curtains and mattresses are in, the clap dies quickly, because soft things soak up sound.
 - e.g. Singing in a bathroom sounds rich, because the close echoes join each note to the next.
-- e.g. In the pillared halls of the Meenakshi temple in Madurai, a nadaswaram note lingers after the player stops.
+- e.g. In the pillared halls of the Meenakshi temple in Madurai, a nadaswaram note can linger after the player stops.
 - **Wallace Sabine at Harvard University, in the 1890s CE:** He timed how long an organ note lingered in lecture rooms, with a stopwatch and his ears. He found that it depends on the size of the room and on how much its surfaces soak up. Boston Symphony Hall, opened in 1900, was designed with his sums.
 - **Researchers of hearing such as Helmut Haas, in 1949 CE:** They found that an echo arriving within a few hundredths of a second is not heard as a second sound. The ear joins it to the first sound, which then seems louder and fuller.
 ### A row of equal steps turns a clap into a chirp · *defined*
@@ -135,7 +135,7 @@ Living beings used echoes long before cars did. Finding things by echo is called
 **Definition:** A vacuum is a space with almost no matter in it. Sound cannot cross a vacuum, because there are no particles to hand the push on.
 
 Sound is handed on by particles. So what happens where there are none? In 1660 CE Robert Boyle in England tried it, with his assistant Robert Hooke, who built the air pump. They hung a ticking watch by a thread inside a glass jar. Then they pumped the air out. The ticking grew fainter and fainter until it could not be heard. The watch could still be seen going. When they let the air back in, the ticking returned. A space with almost no matter in it is called a vacuum. The test showed that sound cannot cross a vacuum. Light can, which is why the watch stayed in view.
-- e.g. Science museums such as the Visvesvaraya museum in Bengaluru show a bell in a jar. As the pump runs, the ringing fades while the hammer still moves.
+- e.g. Many science museums show a bell in a jar. As the pump runs, the ringing fades while the hammer still moves.
 - e.g. A vacuum flask keeps tea hot partly because the gap between its two walls has almost no air.
 - e.g. Some sound still leaks out of the jar through the thread and the stand, so the silence in the test is never perfect.
 - **Athanasius Kircher, a scholar in Rome, in about 1650 CE:** He tried a bell in a tube emptied with mercury and still heard it. He decided that air is not needed for sound. His tube still held some air, and the bell's support carried sound to the glass.
@@ -239,7 +239,7 @@ The flash came before the thunder. The clap came before its echo. The Sun's ligh
 - **Tao Te Ching, chapter 41:** A line there is often translated as 'the greatest sound is hard to hear'. (The ringing of the Sun and the note of the Perseus cluster are far too low for any ear. They are real, and they were found by looking and not by listening.)
 - Science (settled): Sound waves exist inside the Sun, in the hot gas between galaxies, and crossed the early universe. Sound needs matter, and matter is found in many places in space.
 - Science (open): What listening to echoes is like for a swiftlet, a bat or a person who clicks is not known to anyone else. Science can follow the sound into the brain and cannot yet say why there is an experience of it.
-- Other view, Physicalism, held by most neuroscientists: Awareness is something that brains do. The delay between a clap and its echo is a delay in matter. The idea of a ground of consciousness adds nothing that can be tested.
+- Other view, Physicalism, a view held by many neuroscientists and philosophers: Awareness is something that brains do. The delay between a clap and its echo is a delay in matter. The idea of a ground of consciousness adds nothing that can be tested.
 - Practice, Hear the past (3 min): Sit still and close your eyes for one minute. Listen for the nearest sound and the farthest sound you can find. Guess how far away each one is. A sound 34 metres away is about a tenth of a second old. A sound 340 metres away is about a second old. Open your eyes and say which sounds are oldest.
 - Ask: If every sound you hear is already past, what is the sound of 'right now'?
 - Ask: A bat waits a few thousandths of a second for her echo, and you wait six seconds for a hill. Is one of you closer to the world than the other?
@@ -513,7 +513,7 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
 - **your turn:** Design your own way to measure the distance, using only sound and a clock. What would you change to make your answer closer to the map? Is there any method that can never be wrong?
 - **constraints:** You may not walk or pace the distance until you have written your answer.; Use sound as the main tool, with no tape across the ground.; Do each method at least three times and write all the results.; Check your answers on a phone map only at the end.
 - **general:** Clap at a wall and time 10 claps. Distance is about 17 times the time in seconds.; Time the gap between a far helper's visible hit and its sound over a long distance, using a count or a stopwatch.; Repeat each test three times and use the middle value.
-- **creative:** Film a far helper hitting a plate and count the frames between the hit and the sound. At 30 frames each second, 9 frames is 0.3 seconds, which is about 100 metres.; Use two phones, one at each end, and a recording of a single clap. Slide the two recordings until the claps line up, and measure the shift.; Turn it around. Mark the distance on a phone map first, then find a place where the echo test gives that distance.
+- **creative:** Film a far helper hitting a plate and count the frames between the hit and the sound. At 30 frames each second, 9 frames is 0.3 seconds, which is about 100 metres.; Film the far helper in slow motion, if the phone has it. At 120 or 240 frames each second, the gap between the hit and the sound is counted far more finely than at 30.; Turn it around. Mark the distance on a phone map first, then find a place where the echo test gives that distance.
 - **ch1s1 (8 min)**  
   *Parent does:* Choose a distance you can check later on a phone map, between 60 and 150 metres. Write it down in a sealed note, without looking at the map. First, guess the distance by eye.  
   *Parent says:* Your guess by eye is the first estimate. Write it down and fold it.  
@@ -730,8 +730,8 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
 - What is the quietest way to travel from star to star? *By light, and by radio. Sound would not even get out of the house.*
 - Why did the drummer at the back of the hall play a little early? *The sound takes time to cross the hall, and she wanted her beat to arrive on time.*
 - Why did the teacher ask the class to clap in the playground? *She said they would get a better response from the far wall.*
-- Why was the swiftlet never lost in the dark cave? *She only had to listen for the walls to answer her clicks.*
-- What does a hill do best? *Sending your shout back to you, a little late.*
+- Why was the swiftlet never lost in the dark cave? *She only had to listen for the echoes of her own clicks.*
+- What is the best way to meet your own voice? *Shout at a far hill and wait a few seconds.*
 
 ## Connected maths
 - In a clap-echo test, 20 claps take 8.8 seconds at a wall 75 metres away. Find the speed of sound. **About 341 metres each second.**. One clap and echo takes 8.8 ÷ 20 = 0.44 seconds. The sound goes 2 × 75 = 150 metres in that time. 150 ÷ 0.44 = 340.9, about 341 metres each second. (queues `math.time.duration.L5`)

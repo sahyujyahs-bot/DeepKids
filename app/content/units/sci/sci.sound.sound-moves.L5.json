@@ -74,7 +74,7 @@
    "description": "The delay matters to musicians. Picture a group of chenda drummers spread across a ground 100 metres wide. A beat from the far end arrives 0.3 seconds late. In a fast pattern the beats may be only 0.2 seconds apart. So each drummer hears the far drummers more than a whole beat behind. If each one waited for the others, the group would slow and fall apart. So big groups keep time with something everyone can see, such as a leader's hand or a raised stick. Light reaches every player at the same moment. Sound reaches each player at a different moment.",
    "examples": [
     "A choir spread across a big hall keeps its eyes on the leader's hands, and does not rely on hearing the far singers.",
-    "At Thrissur Pooram, more than a hundred players of the melam stand close together and watch the leading chenda player.",
+    "At Thrissur Pooram, more than a hundred players of the melam stand close together and watch the lead player.",
     "A recording engineer with two microphones 10 metres apart slides one track by about 29 thousandths of a second, so the claps line up."
    ],
    "perspectives": [],
@@ -110,7 +110,7 @@
    "perspectives": [
     {
      "who": "Marin Mersenne, a French monk and mathematician, in the 1630s CE",
-     "explanation": "He timed echoes against a swinging weight and published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough."
+     "explanation": "He timed the gap between a gun's flash and its bang over a known distance. He published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough."
     },
     {
      "who": "Members of the Paris Academy of Sciences, in 1738 CE",
@@ -158,7 +158,7 @@
    "examples": [
     "An empty new flat rings when you clap. Once sofas, curtains and mattresses are in, the clap dies quickly, because soft things soak up sound.",
     "Singing in a bathroom sounds rich, because the close echoes join each note to the next.",
-    "In the pillared halls of the Meenakshi temple in Madurai, a nadaswaram note lingers after the player stops."
+    "In the pillared halls of the Meenakshi temple in Madurai, a nadaswaram note can linger after the player stops."
    ],
    "perspectives": [
     {
@@ -240,7 +240,7 @@
    "definition": "A vacuum is a space with almost no matter in it. Sound cannot cross a vacuum, because there are no particles to hand the push on.",
    "description": "Sound is handed on by particles. So what happens where there are none? In 1660 CE Robert Boyle in England tried it, with his assistant Robert Hooke, who built the air pump. They hung a ticking watch by a thread inside a glass jar. Then they pumped the air out. The ticking grew fainter and fainter until it could not be heard. The watch could still be seen going. When they let the air back in, the ticking returned. A space with almost no matter in it is called a vacuum. The test showed that sound cannot cross a vacuum. Light can, which is why the watch stayed in view.",
    "examples": [
-    "Science museums such as the Visvesvaraya museum in Bengaluru show a bell in a jar. As the pump runs, the ringing fades while the hammer still moves.",
+    "Many science museums show a bell in a jar. As the pump runs, the ringing fades while the hammer still moves.",
     "A vacuum flask keeps tea hot partly because the gap between its two walls has almost no air.",
     "Some sound still leaks out of the jar through the thread and the stand, so the silence in the test is never perfect."
    ],
@@ -571,7 +571,7 @@
    }
   ],
   "other_view": {
-   "who": "Physicalism, held by most neuroscientists",
+   "who": "Physicalism, a view held by many neuroscientists and philosophers",
    "view": "Awareness is something that brains do. The delay between a clap and its echo is a delay in matter. The idea of a ground of consciousness adds nothing that can be tested."
   },
   "practice": {
@@ -1682,7 +1682,7 @@
    ],
    "creative": [
     "Film a far helper hitting a plate and count the frames between the hit and the sound. At 30 frames each second, 9 frames is 0.3 seconds, which is about 100 metres.",
-    "Use two phones, one at each end, and a recording of a single clap. Slide the two recordings until the claps line up, and measure the shift.",
+    "Film the far helper in slow motion, if the phone has it. At 120 or 240 frames each second, the gap between the hit and the sound is counted far more finely than at 30.",
     "Turn it around. Mark the distance on a phone map first, then find a place where the echo test gives that distance."
    ],
    "your_turn": "Design your own way to measure the distance, using only sound and a clock. What would you change to make your answer closer to the map? Is there any method that can never be wrong?"
@@ -2598,11 +2598,11 @@
   },
   {
    "j": "Why was the swiftlet never lost in the dark cave?",
-   "a": "She only had to listen for the walls to answer her clicks."
+   "a": "She only had to listen for the echoes of her own clicks."
   },
   {
-   "j": "What does a hill do best?",
-   "a": "Sending your shout back to you, a little late."
+   "j": "What is the best way to meet your own voice?",
+   "a": "Shout at a far hill and wait a few seconds."
   }
  ],
  "maths": [
@@ -2903,9 +2903,9 @@
    ],
    [
     [
-     "Radio",
+     "Radio waves",
      "Light",
-     "X-rays",
+     "Starlight",
      "Thunder"
     ],
     "Thunder",
@@ -2925,7 +2925,7 @@
     [
      "Echo",
      "Reverberation",
-     "Sonar",
+     "Echolocation",
      "Rainbow"
     ],
     "Rainbow",

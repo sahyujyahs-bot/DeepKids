@@ -133,7 +133,7 @@
   },
   {
    "term": "Coda",
-   "meaning": "A short burst of clicks, 3 to 20 of them, that sperm whales exchange when they meet.",
+   "meaning": "A short burst of a few clicks that sperm whales exchange when they meet.",
    "example": "A coda might be two slow clicks followed by three quick ones.",
    "art": "A sperm whale's square head with a row of dots showing clicks, some spaced out and some close together."
   },
@@ -259,10 +259,10 @@
    "concept": "Listening is learned: forest macaques know the alarm calls of their neighbours",
    "status": "defined",
    "definition": "Many animals act on the alarm calls of other kinds of animal. Tests in South India show that this understanding is learned from experience.",
-   "description": "Calls are also heard by animals of other kinds. In a South Indian forest, a langur's bark or a sambar deer's sharp 'dhank' often means a leopard or a tiger is walking. Do other animals understand? Uma Ramakrishnan and Richard Coss tested bonnet macaques, the common monkeys of South India. They played recordings of langur and sambar alarm calls. Adult macaques in forests, who live beside langurs and sambar, fled or climbed at once. Macaques living in a city, who had never met those neighbours, hardly reacted. Young forest macaques reacted to almost any loud new sound. So the meaning of a neighbour's call is not inborn. Each macaque learns whose alarm to trust.",
+   "description": "Calls are also heard by animals of other kinds. In a South Indian forest, a langur's bark or a sambar deer's sharp 'dhank' often means a leopard or a tiger is walking. Do other animals understand? Uma Ramakrishnan and Richard Coss tested bonnet macaques, the common monkeys of South India. They played recordings of langur and sambar alarm calls. Adult macaques in forests, who live beside langurs and sambar, recognised the calls best. Macaques living in a city, who had never met those neighbours, did not recognise them. So the meaning of a neighbour's call is not inborn. Each macaque learns whose alarm to trust.",
    "examples": [
-    "A forest macaque runs up a tree at a sambar's alarm call played from a hidden speaker.",
-    "A city macaque of the same kind hears the same recording and goes on feeding.",
+    "A forest macaque reacts to a sambar's alarm call played from a hidden speaker.",
+    "A city macaque of the same kind hears the same recording and does not react.",
     "Trackers and forest guards in India's tiger reserves find tigers by listening for the alarm calls of chital, sambar and langurs."
    ],
    "perspectives": [],
@@ -345,7 +345,7 @@
    "definition": "In most animal combinations, the meaning of the pair is the sum of the two parts. In human phrases, one word often changes the meaning of another. A study of wild bonobos claims to have found this, and the claim is disputed.",
    "description": "In 'look out, come here', the two meanings are simply added. Human language does something more. In 'bad dancer', the word 'bad' changes what 'dancer' means. Bonobos are apes of the Congo forest, and are among our closest living relatives. In 2025 CE Mélissa Berthet and colleagues reported on months of following wild bonobos at Kokolopori. For each of seven hundred recordings they noted some three hundred things happening around the caller. From these notes they worked out a meaning for each call type. They found four combinations whose meaning was built from the parts. In three of the four, one call seemed to change the meaning of the other. Other scientists have questioned the method.",
    "examples": [
-    "A bonobo 'peep', roughly 'I would like to', joined with a 'whistle', roughly 'let us stay together', was used in tense social moments.",
+    "In the study, a pair of bonobo calls was given a meaning that was more than the two single meanings added together.",
     "'Look out' plus 'come here' is an added meaning. 'Bad dancer' is a changed meaning.",
     "Meanings in this study were worked out from what was going on around the caller, and not from playback tests."
    ],
@@ -355,8 +355,8 @@
      "explanation": "Bonobos have combinations in which one part changes the other. This kind of combining was thought to be found in people only, and may be millions of years old."
     },
     {
-     "who": "Andreas Wartel and colleagues, who re-checked the statistics in 2026 CE",
-     "explanation": "The meanings were never tested by playing calls to bonobos. They argue that the mathematical method can find patterns that are not really there. So the result is not settled."
+     "who": "Klaus Zuberbühler and other researchers who commented on the study in 2025 CE",
+     "explanation": "The meanings were never tested by playing calls to bonobos. They were worked out from what was going on around each caller. Some researchers also doubt that the method can tell a changed meaning from an added one. So the result is not settled."
     }
    ],
    "art": "Two bonobos in forest undergrowth, one calling, with two call shapes above joined by an arrow that bends from one to the other.",
@@ -392,7 +392,7 @@
    "description": "So far every signal was about something close at hand. A honeybee's signal is about a place far away. A worker bee who has found good flowers flies home and dances on the comb, in the dark, among her sisters. She runs a short straight line, waggling her body from side to side. She circles back and runs the line again. Inside a hive the comb hangs straight down. A run straight up the comb means 'fly towards the Sun'. A run 40 degrees to the right of straight up means 'fly 40 degrees to the right of the Sun'. The longer each waggle run lasts, the further the flowers. The sisters follow her closely with their antennae, then fly out. The Austrian scientist Karl von Frisch worked this out over about twenty years.",
    "examples": [
     "A waggle run straight up the comb: the flowers lie in the direction of the Sun.",
-    "A run lasting one second stands for flowers several hundred metres away. A longer run stands for a longer flight.",
+    "A run lasting about one second stands for flowers roughly a kilometre away, in the European honeybee. A longer run stands for a longer flight.",
     "The little dwarf honeybee of India dances on the flat top of an open comb, and her run points straight at the flowers."
    ],
    "perspectives": [
@@ -435,7 +435,7 @@
    "concept": "Sperm whales build click patterns from a small set of parts",
    "status": "idea",
    "definition": "Sperm whales exchange short patterns of clicks called codas. A coda can differ in four ways: rhythm, tempo, a slight stretching or squeezing, and an extra click at the end.",
-   "description": "In the deep sea, sound is the best signal. Sperm whales, the largest toothed whales, live in families of females and their young. When they meet at the surface they exchange codas. A coda is a short burst of 3 to 20 clicks, like a pattern knocked on a door. Scientists had sorted codas by rhythm, which is the pattern of gaps. In 2024 CE a team led by Pratyusha Sharma studied nearly 9,000 codas of whales near Dominica, an island in the Caribbean Sea. They found that codas also differ in tempo, which is overall speed. Whales also stretch or squeeze a coda slightly, to match a partner. And sometimes a whale adds one extra click. Combining these four features gives hundreds of possible codas.",
+   "description": "In the deep sea, sound is the best signal. Sperm whales, the largest toothed whales, live in families of females and their young. When they meet at the surface they exchange codas. A coda is a short burst of a few clicks, like a pattern knocked on a door. Scientists had sorted codas by rhythm, which is the pattern of gaps. In 2024 CE a team led by Pratyusha Sharma studied nearly 9,000 codas of whales near Dominica, an island in the Caribbean Sea. They found that codas also differ in tempo, which is overall speed. Whales also stretch or squeeze a coda slightly, to match a partner. And sometimes a whale adds one extra click. Combining these four features gives well over a hundred possible codas.",
    "examples": [
     "Rhythm: knock-knock, pause, knock is a different coda from knock, pause, knock-knock.",
     "Tempo: the same rhythm can be given quickly or slowly, as the Coda Test at home tries out.",
@@ -458,7 +458,7 @@
    "concept": "Whale families learn their clan's codas, as people learn a dialect",
    "status": "idea",
    "definition": "Sperm whales belong to large groups called clans. Each clan has some codas that mostly its own members use. Young whales learn them from their families.",
-   "description": "Are codas inborn or learned? Sperm whale families belong to larger groups called clans. Two clans can swim through one stretch of sea and never mix. In 2022 CE Taylor Hersh and a large team compared more than 23,000 codas recorded at 23 places across the Pacific Ocean. They found seven clans. Each clan had 'identity codas' used mostly by its own members. There was a striking detail. Where two clans shared the same waters, their identity codas differed most. That is what one expects of a badge whose purpose is to tell groups apart. Calves babble for about two years before they give their clan's codas correctly. So codas are learned, as a dialect is.",
+   "description": "Are codas inborn or learned? Sperm whale families belong to larger groups called clans. Two clans can swim through one stretch of sea and never mix. In 2022 CE Taylor Hersh and a large team compared more than 23,000 codas recorded at 23 places across the Pacific Ocean. They found seven clans. Each clan had 'identity codas' used mostly by its own members. There was a striking detail. Where two clans shared the same waters, their identity codas differed most. That is what one expects of a badge whose purpose is to tell groups apart. Calves learn their clan's codas by copying the whales around them. So codas are learned, as a dialect is.",
    "examples": [
     "Seven clans in the Pacific, each with identity codas of their own.",
     "Clans who share waters have the most different identity codas.",
@@ -531,7 +531,7 @@
    "examples": [
     "Displacement: a bee dances about flowers a kilometre away.",
     "Productivity: tits understood ABC-tää the first time they heard it.",
-    "Learning: sperm whale calves take about two years to learn their clan's codas."
+    "Learning: sperm whale calves learn their clan's codas from the whales around them."
    ],
    "perspectives": [],
    "one_view": "Hockett's list is a tool and scientists agree it is useful. They disagree on which features are essential, and that disagreement is the subject of the next card.",
@@ -1121,7 +1121,7 @@
       },
       {
        "f": "In the Congo, a wild bonobo joins two calls, and the joined call means more than the two meanings added.",
-       "b": "Mix. Berthet and colleagues found three such combinations in 2025, and other scientists are re-checking the method."
+       "b": "Mix. Berthet and colleagues reported three such combinations in 2025, and other scientists question the method."
       },
       {
        "f": "A willow tit's 'come here' call, tää, is understood by Japanese tits who feed beside them.",
@@ -1516,10 +1516,10 @@
     },
     {
      "t": "write",
-     "p": "Why did Suzuki play the tits a combination they had never heard before?",
+     "p": "A tit hears ABC-D every day. Why can this not show that she uses an order rule?",
      "lines": 2,
-     "a": "To check whether they read each part, because they could not have learned that whole sound.",
-     "why": "A strong answer says the new combination rules out learning the whole thing as one sound.",
+     "a": "She may know the whole of ABC-D as one sound, so a familiar pair cannot separate the parts from the whole.",
+     "why": "A new combination, never heard before, is needed to rule out learning the whole sound.",
      "outcome": 2
     },
     {
@@ -1601,9 +1601,9 @@
     },
     {
      "t": "write",
-     "p": "In a playback test, why does the person who scores the film not know which call was played?",
+     "p": "A researcher plays a call to a flock and counts the birds that look up, but she knows which call it is and hopes for a strong answer. What can go wrong, and how could a helper fix it?",
      "lines": 2,
-     "a": "So her hopes cannot bend the scoring. She cannot favour what she expects to see.",
+     "a": "She may count small movements as 'looking up' because she expects them. A helper who scores the film without knowing which call was played keeps the count fair.",
      "why": "A blind test keeps the record fair.",
      "outcome": 7
     },
@@ -2168,7 +2168,7 @@
   }
  ],
  "applications": [
-  "Bird scientists use playback of alarm calls to count shy birds in forests, because birds answer recordings of their own kind.",
+  "Bird scientists use playback of recorded calls to find shy birds in forests, because birds often answer recordings of their own kind.",
   "Farmers and airports play recorded alarm calls to scare birds away from crops and runways, but birds get used to them if they never change.",
   "Project CETI hopes its work will help protect sperm whales. It may show where they talk, so ships can keep away.",
   "Teachers of deaf children and sign language scientists study how a small set of signs combine, the same question asked about animal calls.",
@@ -2211,7 +2211,7 @@
   },
   {
    "q": "Do wild bonobos really have combinations in which one call changes another?",
-   "why_open": "The 2025 report rests on statistics drawn from what was happening around each call. A re-analysis disputes the method, and playback tests have not been done."
+   "why_open": "The 2025 report rests on statistics drawn from what was happening around each call. Other scientists question the method, and playback tests have not been done."
   },
   {
    "q": "What, if anything, is hearing a call like for a tit?",

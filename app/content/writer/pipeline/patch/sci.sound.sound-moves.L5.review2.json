@@ -3,28 +3,22 @@
  "ops": [
   {
    "op": "set",
-   "path": "explanations.1.description",
-   "value": "Lightning is a good timer. Its flash reaches you almost at once, because light covers 1 kilometre in about 3 millionths of a second. The thunder takes its time. Count the seconds from the flash to the bang, then multiply by 343 metres each second. A count of 3 seconds is about 1 kilometre. A count of 9 seconds means a storm about 3 kilometres away. If the count gets shorter flash after flash, the storm is coming closer. Use this only for one clear flash, so that you know which bang belongs to which flash. Count from indoors or a doorway, never from under a tree or open ground."
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "He timed the gap between a gun's flash and its bang over a known distance. He published one of the first measured speeds of sound. His figure was too high by about a third, because his timing was rough."
   },
   {
    "op": "set",
-   "path": "roots.three.what_is_life",
-   "value": "Every living being acts on news that has already travelled. A swiftlet waits a few thousandths of a second for an echo. A fisherwoman waits seconds for thunder. A seed can lie in dry soil for months, and the rain decides when the seed sprouts. To be alive is to act on old news and guess what has happened since."
-  },
-  {
-   "op": "set",
-   "path": "experiments.0.flow.0.parent",
-   "value": "Stay near if the ground is by a road. If no wall is 40 metres away, the clap beat is too quick to keep. Look for a longer wall, such as a stadium stand or a school boundary. Or do the pretend-storm activity and the Late News game instead. Hot-weather midday traffic can hide the echo, so early morning or evening is best."
-  },
-  {
-   "op": "set",
-   "path": "applications.0",
-   "value": "Many families and farmers count the gap between a flash and the thunder to judge how near a storm is. Storm-safety advice rests on the same idea. Every 3 seconds is about 1 kilometre, and a shrinking count means the storm is coming."
-  },
-  {
-   "op": "set",
-   "path": "explanations.1.examples.2",
-   "value": "A storm 10 kilometres away takes about 29 seconds. Thunder is usually heard only from storms within roughly that distance. If the bang comes within 30 seconds, go indoors and stay in until 30 minutes after the last thunder."
+   "path": "warm.odd.1",
+   "value": [
+    [
+     "Radio waves",
+     "Light",
+     "Starlight",
+     "Thunder"
+    ],
+    "Thunder",
+    "The others cross empty space. Thunder is sound and needs matter."
+   ]
   }
  ]
 }
