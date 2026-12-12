@@ -94,13 +94,7 @@ const GUIDE = {
       "How far each subject has come this year, and how that compares with school. Tap a subject to see every topic.",
     ],
   ],
-  "journey:time": [
-    [
-      ".tiles",
-      "Time spent learning",
-      "Minutes and study days, by day, week or month.",
-    ],
-  ],
+  "journey:time": [[".tiles", "Time spent learning", "Minutes and study days, by day, week or month."]],
   "journey:life": [
     [
       ".pagetop + .sec",

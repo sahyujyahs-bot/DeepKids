@@ -965,7 +965,7 @@ document.addEventListener(
       // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
       e.preventDefault();
       e.stopPropagation();
-      FXSI >= 0 ? fxMap() : fxExit(true);
+      FXSI >= 0 && !FXDIRECT ? fxMap() : fxExit(true);
       return;
     }
     if (ob?.quiz) {

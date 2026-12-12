@@ -121,8 +121,34 @@ function uwReorder(list) {
     ...list.filter((u) => !at.has(u.k)),
   ];
 }
+// Today keeps what it picked until that is done, turned down or Shuffled, so a heart (or any tap) never reshuffles the cards.
+// A pick is remembered per slot for the day and the Shuffle count; ok(pick) says it still stands
+function uwStay(slot, day, pick, ok) {
+  if (day !== dayNo) return pick();
+  const k = day + "|" + (ui.shuf || 0),
+    St = uxSt(),
+    D = St.stay?.k === k ? St.stay : (St.stay = { k, v: {} }),
+    old = D.v[slot];
+  if (old != null && ok(old)) return old;
+  return (D.v[slot] = pick() ?? null);
+}
 // two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
 function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
+  const fresh = uwPicksFresh(day, first),
+    out = [];
+  for (let i = 0; i < 2; i++) {
+    const p = uwStay(
+      "u" + i,
+      day,
+      () => fresh.find((x) => !out.some((o) => o.id === x.id)),
+      (x) =>
+        DATA.units?.[x.id] && uwState(x.id) === "none" && !uxNo().includes(x.id) && !out.some((o) => o.id === x.id),
+    );
+    if (p) out.push(p);
+  }
+  return out;
+}
+function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
     L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
     out = [];
@@ -160,7 +186,7 @@ function uwFinish() {
 }
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
-  `<span class="uwtools">${o.like ? likeBtn(o.like, label) : ""}<button class="plain uwic" data-act="${o.no || "triedno"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button><button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button></span>`;
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label) : ""}<button class="plain uwic" data-act="${o.no || "triedno"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button>${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
 // a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const gm = (uxSt().game = uxSt().game || {}),
@@ -174,8 +200,10 @@ function uwGame(picks, day = dayNo) {
   if (!it) {
     const pool = picks
       .flatMap((p) => (DATA.units?.[p.id]?.games || []).map((g) => ({ u: DATA.units[p.id], g })))
-      .filter((x) => !triedOut("game:" + x.u.id + "|" + x.g.id));
-    it = pool[uwSeed(day) % Math.max(1, pool.length)];
+      .filter((x) => !triedOut("game:" + x.u.id + "|" + x.g.id) && !uxNo().includes(x.u.id));
+    const liked = pool.filter((x) => likeOn("game|" + x.u.id + "|" + x.g.id)),
+      from = liked.length ? liked : pool;
+    it = from[uwSeed(day) % Math.max(1, from.length)];
     if (it) {
       gm[day] = it.u.id + "|" + it.g.id;
       save();
@@ -190,11 +218,16 @@ function uwGame(picks, day = dayNo) {
 function uwNew(day = dayNo) {
   const pool = uwLists().out.filter((id) => !uxSt().skip.includes(uwTopicOf(id)) && uwState(id) === "none");
   if (!pool.length) return "";
-  const id = pool[uwSeed(day) % Math.min(pool.length, 12)],
+  const id = uwStay(
+      "new",
+      day,
+      () => pool[uwSeed(day) % Math.min(pool.length, 12)],
+      (x) => DATA.units?.[x] && uwState(x) === "none" && !uxSt().skip.includes(uwTopicOf(x)) && !uxNo().includes(x),
+    ),
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></span></div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button></span>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: false, u: id })}</div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -228,8 +261,18 @@ function uwMakePool() {
 }
 // one thing to make from Streams, a different one each day; one that was shown and not made can come back
 function uwMake(day = dayNo) {
-  const pool = uwMakePool(),
-    B = pool[uwSeed(day) % Math.max(1, pool.length)];
+  const id = uwStay(
+      "make",
+      day,
+      () => {
+        const pool = uwMakePool(),
+          liked = pool.filter((x) => likeOn("make:" + x.id)),
+          from = liked.length ? liked : pool;
+        return from[uwSeed(day) % Math.max(1, from.length)]?.id;
+      },
+      (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+    ),
+    B = strmItems().find((x) => x.id === id);
   return B
     ? uwTried(
         "k-project",
@@ -275,8 +318,16 @@ function intToday() {
 // one research paper, the closest to their interests; Shuffle moves on to the next
 function uwPaper() {
   const L = rsForYou(),
-    p = L[(ui.shuf || 0) % Math.max(1, L.length)];
-  return p ? `<div class="uw uw-paper k-paper">${rsCard(p)}</div>` : "";
+    id = uwStay(
+      "paper",
+      dayNo,
+      () => L[(ui.shuf || 0) % Math.max(1, L.length)]?.id,
+      (x) => L.some((q) => q.id === x),
+    ),
+    p = L.find((q) => q.id === id);
+  return p
+    ? `<div class="uw uw-paper k-paper">${rsCard(p)}${uwTools("paper:" + p.id, p.title, { like: "paper|" + p.id, done: false })}</div>`
+    : "";
 }
 const DAYLABEL = { refresh: "Refresher", project: "Project", exps: "Check-ins", mynote: "Your notes" };
 // what the plan holds that is not a unit: the refresher, one project, the experiments they check on each day
@@ -445,6 +496,7 @@ Object.assign(ACT, {
   },
   uwno(b) {
     uxNo().push(b.dataset.u);
+    delete likeSt()["unit|" + b.dataset.u];
     sfx("flip");
     toast("Okay, we won't suggest that one again");
     commit();

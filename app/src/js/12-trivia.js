@@ -92,7 +92,17 @@ function uwTrivia(day = dayNo) {
         trivLevelFor(P, lv) &&
         (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
     ),
-    P = pool[uwSeed(day) % Math.max(1, pool.length)],
+    k = uwStay(
+      "trivia",
+      day,
+      () => {
+        const liked = pool.filter((x) => likeOn("triv:" + x.k)),
+          from = liked.length ? liked : pool;
+        return from[uwSeed(day) % Math.max(1, from.length)]?.k;
+      },
+      (x) => pool.some((q) => q.k === x),
+    ),
+    P = pool.find((q) => q.k === k),
     l = P && trivLevelFor(P, lv);
   return P
     ? uwTried(

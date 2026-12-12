@@ -147,14 +147,14 @@ function onPopState() {
 const navAtRoot = () =>
   (!!ob && !ob.quiz) || // set-up has its own steps
   (!navHist.length &&
-  tab === "today" &&
-  !ui.tday &&
-  !ui.strm &&
-  !ui.strmOpen &&
-  !isPage() &&
-  !sheet.open &&
-  !ob?.quiz &&
-  !document.getElementById("fxDlg")?.open);
+    tab === "today" &&
+    !ui.tday &&
+    !ui.strm &&
+    !ui.strmOpen &&
+    !isPage() &&
+    !sheet.open &&
+    !ob?.quiz &&
+    !document.getElementById("fxDlg")?.open);
 // no earlier step is kept: close what is open, one layer at a time, and the last step is Today
 function navHome() {
   if (sheet.open) return sheet.close();
@@ -218,7 +218,34 @@ function delGrp() {
 }
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
-const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile", "uwprep", "lens", "more", "uwint", "paper", "chapter", "ws", "wsv", "qgame", "puzzle", "moment", "games", "prep", "night", "showcase", "exam", "track", "school", "wfguide", "player"]);
+const PAGE_MODES = new Set([
+  "jr",
+  "quizz",
+  "qzs",
+  "refresh",
+  "rfset",
+  "profile",
+  "uwprep",
+  "lens",
+  "more",
+  "uwint",
+  "paper",
+  "chapter",
+  "ws",
+  "wsv",
+  "qgame",
+  "puzzle",
+  "moment",
+  "games",
+  "prep",
+  "night",
+  "showcase",
+  "exam",
+  "track",
+  "school",
+  "wfguide",
+  "player",
+]);
 const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 // a page: the screen of its sheet, under a heading with the sheet's title
 function pageView() {

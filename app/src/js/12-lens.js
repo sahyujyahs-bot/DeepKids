@@ -42,8 +42,19 @@ function lensList(inStreams) {
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
 function uwLens(day = dayNo) {
-  const P = lensLeft(),
-    [L, m] = P[uwSeed(day) % Math.max(1, P.length)] || [];
+  const at = ([L, m]) => lensKey(L, m),
+    key = uwStay(
+      "lens",
+      day,
+      () => {
+        const P = lensLeft(),
+          liked = P.filter((x) => likeOn(at(x))),
+          from = liked.length ? liked : P;
+        return at(from[uwSeed(day) % Math.max(1, from.length)] || []) || null;
+      },
+      (k) => lensLeft().some((x) => at(x) === k),
+    ),
+    [L, m] = lensLeft().find((x) => at(x) === key) || [];
   return L
     ? uwTried(
         "k-warm",

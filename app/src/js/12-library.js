@@ -212,13 +212,14 @@ const LIBT = [
   ["mine", "Notes"],
   ["lens", "Lens"],
   ["liked", "Liked"],
+  ["disliked", "Disliked"],
 ];
 // The Library shows four tabs; the small switch under a tab moves between its sections.
 const LIBTABS = [
   [
     "Knowledge Base",
-    ["topics", "games", "research", "lens", "liked"],
-    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted",
+    ["topics", "games", "research", "lens", "liked", "disliked"],
+    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
   ],
   [
     "HomeShelf",
@@ -1135,6 +1136,7 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
+  if (t === "disliked") h += dislikedTab();
   if (t === "lens") h += lensList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();

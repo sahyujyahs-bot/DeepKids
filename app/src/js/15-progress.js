@@ -268,10 +268,7 @@ function startedSec() {
 function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
-  let h =
-    pageHead(`${kid}'s progress`) +
-    segBar("journey") +
-    `</section>`;
+  let h = pageHead(`${kid}'s progress`) + segBar("journey") + `</section>`;
   if (k === "overview") {
     const o = viewJourney0().replace(
       /<button class="menurow" data-act="(rem|told|track|uploads|school|folder|todo|hist)"[\s\S]*?<\/button>/g,

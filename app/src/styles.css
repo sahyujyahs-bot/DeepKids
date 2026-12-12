@@ -7347,6 +7347,19 @@ header.top #backTop {
   background: var(--surface);
   box-shadow: var(--shadow);
 }
+.fxpbar .likebtn {
+  top: 2px;
+  right: 44px;
+  color: var(--ink);
+}
+.fxpbar .likebtn svg {
+  fill: none;
+  filter: none;
+}
+.fxpbar .likebtn[aria-pressed="true"] svg {
+  fill: var(--tang);
+  stroke: var(--tang);
+}
 .fxpbar .fxbar {
   height: 4px;
   border-radius: 0;

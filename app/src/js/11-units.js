@@ -44,6 +44,7 @@ const fxSt = () => {
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXDIRECT = false, // opened straight into one part (a game from Today): Back leaves the unit, not to its front page
   FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
@@ -343,7 +344,7 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose(true);
+  FXSI >= 0 && !FXDIRECT ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
@@ -1114,6 +1115,7 @@ async function fxOpen(id, straightIn, from, part) {
       FXALL.sections.findIndex((x) => x.id === sec),
       FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
     );
+    FXDIRECT = true;
   } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
@@ -1270,7 +1272,7 @@ function fxDraw(open, cards) {
       [, , kc, ki] = fxKC(s.kind),
       head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
     return i === open
-      ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button><div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
+      ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
   };
   const d =
@@ -1312,6 +1314,7 @@ function fxHoldRow(row, place) {
 }
 // the unit's page with every part folded; after folding a part away, its row stays where it was
 function fxMap() {
+  FXDIRECT = false;
   const was = FXSI,
     place = fxRowTop(was);
   FXSI = -1;
@@ -1418,6 +1421,7 @@ function fxGo(si, ci) {
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
 function fxClose(back) {
   FXPUSHED = false;
+  FXDIRECT = false;
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -1781,7 +1785,12 @@ function fxClick(e) {
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
-    return fxDraw(-1, "");
+    // both hearts (the unit's top and the open part's bar) change in place: the family stays where they are
+    document.querySelectorAll('#fxDlg [data-fx="like"]').forEach((h) => {
+      h.setAttribute("aria-pressed", likeOn("unit|" + u.id));
+      h.setAttribute("aria-label", (likeOn("unit|" + u.id) ? "Liked: " : "Like: ") + u.title);
+    });
+    return;
   }
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   // a thing to make that goes with the unit: the unit closes and the Stream opens on it

@@ -951,7 +951,9 @@ const strmLevelBar = (lv) =>
 // where the child is in Streams, as a trail: Streams > a stream > its level > the activity (each but the last is a button)
 function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
-    now = B ? strmOf(B) : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
+    now = B
+      ? strmOf(B)
+      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
     top = { t: "Streams", s: "" };
   if (!now) return [top];
   const key = now.k || ui.strm;
@@ -1021,6 +1023,7 @@ Object.assign(ACT, {
   },
   triedno(b) {
     triedSt().no[b.dataset.k] = today;
+    delete likeSt()[b.dataset.k.replace(/^(game|paper):/, "$1|")]; // turning a thing down takes its heart back
     sfx("flip");
     toast("Okay, we won't suggest that one again");
     commit();

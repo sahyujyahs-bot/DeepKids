@@ -26,20 +26,93 @@ const likedUnits = () =>
     .filter(([k]) => k.startsWith("unit|") && DATA.units?.[k.slice(5)])
     .sort((a, b) => (a[1] < b[1] ? 1 : -1))
     .map(([k]) => k.slice(5));
-// Library > Liked: everything hearted, kept together
+// What a heart or a "not for me" points at, whichever track it was given on: its title, what kind of thing it is and
+// the button that opens it. Keys: unit|id, paper|id or paper:id, game|unit|game or game:unit|game, make:id, lens:..., triv:pack
+const LIKEKINDS = { game: "Games", make: "Things to make", lens: "Lens moments", triv: "Trivia" };
+function keyInfo(k) {
+  const kind = (k.match(/^(unit|paper|game|make|lens|triv)[:|]/) || [])[1],
+    rest = k.slice((kind || "").length + 1);
+  if (kind === "unit") {
+    const u = DATA.units?.[rest];
+    return u && { kind, title: u.title, act: `data-act="fxopen" data-u="${esc(rest)}"` };
+  }
+  if (kind === "game") {
+    const [id, gid] = rest.split("|"),
+      u = DATA.units?.[id],
+      g = u?.games?.find((x) => x.id === gid);
+    return (
+      g && {
+        kind,
+        title: g.t,
+        sub: "from " + u.title,
+        act: `data-act="fxopen" data-u="${esc(id)}" data-part="flow.${esc(gid)}"`,
+      }
+    );
+  }
+  if (kind === "make") {
+    const B = strmItems().find((x) => x.id === rest);
+    return (
+      B && {
+        kind,
+        title: B.name,
+        sub: "Streams › " + strmOf(B).name,
+        act: `data-act="strmopen" data-id="${esc(B.id)}"`,
+      }
+    );
+  }
+  if (kind === "lens") {
+    for (const L of lensAll()) {
+      const i = L.moments.findIndex((m) => lensKey(L, m) === k);
+      if (i >= 0)
+        return {
+          kind,
+          title: L.moments[i].t,
+          sub: "Learn through " + L.name.toLowerCase(),
+          act: `data-act="lens" data-k="${esc(L.k)}" data-m="${i}"`,
+        };
+    }
+    return null;
+  }
+  if (kind === "triv") {
+    const P = (DATA.trivia || []).find((x) => x.k === rest),
+      l = P && trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1)));
+    return (
+      P && l && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` }
+    );
+  }
+  return null;
+}
+// a row for one of these: the thing, and a button at its end (the heart to take the like back, or "Bring back")
+const likeRow = (k, end) => {
+  const I = keyInfo(k);
+  return I
+    ? `<div class="row likerow"><button class="plain irow" ${I.act}><b>${esc(I.title)}</b>${I.sub ? `<span class="xs muted">${esc(I.sub)}</span>` : ""}</button>${end}</div>`
+    : "";
+};
+const likeSec = (title, body) => `<section class="sec"><div class="sech"><h3>${title}</h3></div>${body}</section>`;
+// Library > Liked: everything hearted, on any track, kept together
 function likedTab() {
   const L = likeSt(),
     units = likedUnits().map((id) => ({ id })),
     chapters = Object.keys(L)
-      .filter((k) => !k.startsWith("unit|") && !k.startsWith("paper|"))
+      .filter((k) => !/^(unit|paper|game|make|lens|triv)[:|]/.test(k))
       .map((k) => unitBy(k))
       .filter(Boolean),
     papers = rsAll().filter((p) => L["paper|" + p.id]),
-    sec = (title, body) => `<section class="sec"><div class="sech"><h3>${title}</h3></div>${body}</section>`;
-  return units.length || chapters.length || papers.length
-    ? (units.length ? sec("Units", fxUnitBtns(units)) : "") +
+    others = Object.entries(LIKEKINDS)
+      .map(([kind, title]) => [
+        title,
+        Object.keys(L)
+          .filter((k) => k.startsWith(kind + "|") || k.startsWith(kind + ":"))
+          .sort((a, b) => (L[a] < L[b] ? 1 : -1))
+          .map((k) => likeRow(k, likeBtn(k, "this", "inkheart")))
+          .join(""),
+      ])
+      .filter(([, rows]) => rows);
+  return units.length || chapters.length || papers.length || others.length
+    ? (units.length ? likeSec("Units", fxUnitBtns(units)) : "") +
         (chapters.length
-          ? sec(
+          ? likeSec(
               "Chapters",
               chapters
                 .map(
@@ -49,8 +122,44 @@ function likedTab() {
                 .join(""),
             )
           : "") +
-        (papers.length ? sec("Research papers", `<div class="rsgrid">${papers.map(rsCard).join("")}</div>`) : "")
-    : `<section class="sec"><div class="card"><p class="sm">Nothing hearted yet. Tap the heart on a unit, a chapter or a research paper and it is kept here.</p></div></section>`;
+        (papers.length ? likeSec("Research papers", `<div class="rsgrid">${papers.map(rsCard).join("")}</div>`) : "") +
+        others.map(([title, rows]) => likeSec(title, rows)).join("")
+    : `<section class="sec"><div class="card"><p class="sm">Nothing hearted yet. Tap the heart on a unit, a game, a thing to make, a paper or anything on Today and it is kept here.</p></div></section>`;
+}
+// Library > Disliked: everything marked "not for me", on any track. It is not offered again until it is brought back
+const dislikedKeys = () => [...uxNo().map((id) => "unit|" + id), ...Object.keys(triedSt().no || {})];
+function dislikedTab() {
+  const keys = dislikedKeys(),
+    back = (k) => `<button class="btn soft sm" data-act="undislike" data-k="${esc(k)}">Bring back</button>`,
+    units = keys.filter((k) => k.startsWith("unit|")),
+    papers = keys
+      .filter((k) => k.startsWith("paper:"))
+      .map((k) => rsAll().find((p) => p.id === k.slice(6)))
+      .filter(Boolean),
+    others = Object.entries(LIKEKINDS)
+      .map(([kind, title]) => [
+        title,
+        keys
+          .filter((k) => k.startsWith(kind + ":"))
+          .map((k) => likeRow(k, back(k)))
+          .join(""),
+      ])
+      .filter(([, rows]) => rows),
+    unitRows = units.map((k) => likeRow(k, back(k))).join("");
+  return unitRows || papers.length || others.length
+    ? (unitRows ? likeSec("Units", unitRows) : "") +
+        (papers.length
+          ? likeSec(
+              "Research papers",
+              papers
+                .map(
+                  (p) => `<div class="row likerow"><b class="grow">${esc(p.title)}</b>${back("paper:" + p.id)}</div>`,
+                )
+                .join(""),
+            )
+          : "") +
+        others.map(([title, rows]) => likeSec(title, rows)).join("")
+    : `<section class="sec"><div class="card"><p class="sm">Nothing here yet. Tap the thumbs-down on a card on Today and it is kept here, and not offered again.</p></div></section>`;
 }
 // a chapter or paper open in the sheet shows its heart beside the read-aloud button
 function sheetLike() {
@@ -64,5 +173,12 @@ Object.assign(ACT, {
   like(b) {
     likeToggle(b.dataset.k);
     if (ui.sheet) renderSheet();
+  },
+  undislike(b) {
+    const k = b.dataset.k;
+    if (k.startsWith("unit|")) S.ux.no = uxNo().filter((id) => id !== k.slice(5));
+    else delete triedSt().no[k];
+    sfx("ok");
+    commit();
   },
 });

@@ -116,19 +116,21 @@ const lifeHappened = (text) =>
 function lifeUnitsFor(words, chosen, n, topics) {
   const W = [...words].filter((w) => !SHELF_SKIP.has(w));
   if (!W.length) return [];
-  return lifePool()
-    .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
-    .map((p) => {
-      const x = DATA.units?.[p.k.slice(5)],
-        head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
-        about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
-      return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
-    })
-    // one shared word in a long summary is chance, not a match: it takes a word in the title or topic, or two in the summary
-    .filter((p) => p.n >= 2 && !chosen.some((l) => l.k === p.k))
-    .sort((a, b) => b.n - a.n)
-    .slice(0, n)
-    .map((p) => p.k);
+  return (
+    lifePool()
+      .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
+      .map((p) => {
+        const x = DATA.units?.[p.k.slice(5)],
+          head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
+          about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
+        return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
+      })
+      // one shared word in a long summary is chance, not a match: it takes a word in the title or topic, or two in the summary
+      .filter((p) => p.n >= 2 && !chosen.some((l) => l.k === p.k))
+      .sort((a, b) => b.n - a.n)
+      .slice(0, n)
+      .map((p) => p.k)
+  );
 }
 // one slip of the keyboard still matches ("atheletics" is "athletics"): the same but for one letter more, fewer, different or swapped
 const lifeNear = (a, b) => {
