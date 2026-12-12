@@ -1,0 +1,690 @@
+{
+ "id": "sci.sky.moons-asteroids-comets.L5",
+ "title": "Moons, asteroids and comets: hidden oceans, a moon with rain, and the rock that ended the age of the dinosaurs",
+ "level": 5,
+ "summary": {
+  "text": "A rock about 10 kilometres wide is tiny beside the Earth, which is 12,756 kilometres wide. So how did one such rock end the age of the dinosaurs? In this lesson you drop a marble into a tray of flour from different heights and measure the craters, to find out what speed does. You visit three moons, Ganymede, Europa and Titan, that have magnetism, a hidden ocean and rain. Then you follow asteroids and comets from where they wait to where they fall, and meet the evidence and the arguments about what happened 6.6 crore years ago.",
+  "art": "A child kneeling beside a steel tray of white flour dusted yellow, holding a marble at the top of a measuring tape, with one crater already in the flour, and a small Jupiter with three moons in a corner."
+ },
+ "intro": {
+  "hook": "Drop a marble into your palm from the height of one finger. Now think of the same marble dropped from the roof of a building. It is the same marble with the same weight. Why would you not hold your palm under it the second time?",
+  "text": "A thing that falls farther arrives faster, and a faster thing does more when it stops. Rocks in space do not fall from a roof. They arrive at 20 kilometres each second or more. The lesson 'Moons, asteroids and comets: the smaller worlds' tells what moons, asteroids, comets and meteors are. This lesson goes to particular places: a moon bigger than a planet, a moon with a sea under its ice, a moon where it rains. Then it follows the small bodies that sometimes strike, and asks how anyone can know what one of them did long before there were people.",
+  "art": "A marble held one finger above an open palm, and beside it a tall building with a dotted line from the roof to the ground."
+ },
+ "outcomes": [
+  "I can describe Ganymede, Europa and Titan, and say one thing about each that surprised scientists.",
+  "I can explain how a moon far from the Sun can be warm inside, and how a hidden ocean was found without drilling.",
+  "I can say where asteroids and comets come from, how they differ, and what samples brought back from asteroids contain.",
+  "I can explain why the speed of a space rock matters more than its size, using my own crater measurements.",
+  "I can give three pieces of evidence that an asteroid struck the Earth 6.6 crore years ago, and say how the strike led to the loss of most dinosaurs.",
+  "I can give the case that volcanoes in India also played a part, and say why scientists still argue about it.",
+  "I can describe how people look for dangerous asteroids, and how one asteroid's path was changed on purpose in 2022."
+ ],
+ "explanations": [
+  {
+   "concept": "A moon is a natural body that goes round a planet, and more than 400 are known",
+   "status": "defined",
+   "definition": "A moon, or natural satellite, is a body that formed without human help and goes round a planet or another body smaller than a star.",
+   "description": "The Earth has one moon. Mars has two small ones. Jupiter has close to 100 known moons, and Saturn has 274 by the count of 2025. Mercury and Venus have none. The number keeps rising, because better telescopes find smaller and smaller moons. Moons are very different from one another. Some are lumps of rock a few kilometres across. A few are worlds, with their own layers, weather or seas. Three of those worlds are the subject of the next cards. Two of them, Ganymede and Europa, go round Jupiter. Galileo Galilei first saw them in January 1610. The third, Titan, goes round Saturn.",
+   "examples": [
+    "Seven moons in the solar system are wider than 2,500 kilometres: our Moon, Io, Europa, Ganymede, Callisto, Titan and Triton.",
+    "Most of Saturn's newly counted moons are only a few kilometres across.",
+    "The German astronomer Simon Marius saw Jupiter's four large moons at about the same time as Galileo, and gave them the names used today."
+   ],
+   "perspectives": [],
+   "one_view": "The counts are from the lists kept by astronomers. They change as new moons are confirmed, so 'about' is the honest word.",
+   "art": "A row of the eight planets with small dots beside each for its moons: none by Mercury and Venus, one by Earth, two by Mars, and thick clouds of dots by Jupiter and Saturn.",
+   "context": "This card says what a moon is and how many are known, before the lesson visits three of them."
+  },
+  {
+   "concept": "Ganymede is wider than the planet Mercury, and makes its own magnetic field",
+   "status": "defined",
+   "definition": "Ganymede is the largest moon in the solar system, 5,268 kilometres wide. It is the only moon known to make its own magnetic field.",
+   "description": "Ganymede goes round Jupiter once in about 7 days. It is 5,268 kilometres wide. The planet Mercury is 4,879 kilometres wide, so this moon is wider than a planet. Yet Ganymede has less than half of Mercury's mass, because it is about half ice and half rock, and ice is light. In 1996 the spacecraft Galileo flew close by. Its magnetometer, an instrument that measures magnetism, found that Ganymede has a magnetic field of its own. A team led by the physicist Margaret Kivelson made the finding. A magnetic field of this kind needs liquid metal moving deep inside. So this icy moon has a hot iron core.",
+   "examples": [
+    "If Ganymede went round the Sun and not round Jupiter, it would be counted as a planet.",
+    "Ganymede has auroras, glows in its thin gas steered by its magnetic field, like the polar lights of the Earth.",
+    "Europe's JUICE spacecraft, launched in April 2023, is due to go into orbit round Ganymede in the 2030s."
+   ],
+   "perspectives": [],
+   "one_view": "Ganymede's size and its magnetic field are measured. How so small a body keeps its core liquid is taken up in the next card.",
+   "art": "Ganymede and Mercury side by side at the same scale, Ganymede slightly larger and cut open to show a small iron core, a rock layer and thick ice, with curved magnetic field lines round it.",
+   "context": "This card introduces the largest moon, and the surprise that an icy moon is hot enough inside to make magnetism."
+  },
+  {
+   "concept": "A moon far from the Sun can be heated from inside, by being squeezed",
+   "status": "defined",
+   "definition": "Tidal heating is the heating of a moon's inside when its planet's gravity stretches and squeezes it again and again as it goes round.",
+   "description": "Jupiter is five times as far from the Sun as the Earth is, and its moons are bitterly cold on the outside. A small body also loses its inner heat quickly. So where does the heat come from? Jupiter's gravity pulls harder on the near side of a moon than on the far side, and stretches it. Three of the moons keep step with one another. In the time Ganymede goes round once, Europa goes round twice and Io four times. Their regular tugs on one another keep their paths slightly oval. So each moon moves nearer to Jupiter and farther away on every round. The stretch grows and shrinks, and the moon is kneaded. Kneading makes heat, as bending a wire back and forth makes it hot.",
+   "examples": [
+    "In March 1979 Stanton Peale, Patrick Cassen and Ray Reynolds predicted that this squeezing would melt the inside of Io, the innermost large moon.",
+    "A few days later, the engineer Linda Morabito was checking a navigation picture from Voyager 1. She found a plume rising 300 kilometres above Io's edge, the first active volcano seen beyond the Earth.",
+    "Io is now known to have hundreds of active volcanoes, more than any other body in the solar system."
+   ],
+   "perspectives": [],
+   "one_view": "Tidal heating was predicted and then seen within the same month, and the measured heat of Io matches it.",
+   "art": "Jupiter with a moon at two points of an oval path, drawn slightly stretched when near and rounder when far, with small heat marks inside the moon.",
+   "context": "This card explains where a cold, small moon gets inner heat: from being stretched and squeezed by its planet."
+  },
+  {
+   "concept": "Europa has a salty ocean under its ice, with about twice the water of all the Earth's seas",
+   "status": "defined",
+   "definition": "Europa is a moon of Jupiter, 3,122 kilometres wide, with a shell of ice over a deep ocean of liquid water.",
+   "description": "Europa is a little smaller than our Moon. Its surface is bright ice at about minus 160 degrees Celsius. It is one of the smoothest bodies known, with very few craters. Something keeps wiping the old surface away. Long dark cracks cross it, and in places the ice has broken into rafts that have drifted and frozen again. Tidal heating can explain this. Under a shell of ice perhaps 15 to 25 kilometres thick, there is thought to be an ocean 60 to 150 kilometres deep. That would be about twice the water in all the Earth's oceans. Where there is liquid water, rock and a source of energy, could there be life? Nobody knows.",
+   "examples": [
+    "The deepest part of the Earth's ocean is about 11 kilometres. Europa's ocean may be more than five times as deep.",
+    "NASA's Europa Clipper, launched in October 2024, is due to reach Jupiter in 2030 and fly past Europa about 50 times.",
+    "The lesson 'Life beyond Earth' tells how living beings on the Earth's sea floor live without sunlight."
+   ],
+   "perspectives": [],
+   "one_view": "Nearly all planetary scientists accept the ocean. Its depth, the thickness of the ice and whether anything lives there are not known.",
+   "art": "A cutaway of Europa: a thin cracked white shell, a deep blue ocean layer, a rocky inside and a small metal core, with the Earth's ocean drawn as a much thinner blue line beside it for scale.",
+   "context": "This card describes Europa's hidden ocean and the signs on the surface that point to it."
+  },
+  {
+   "concept": "The ocean was found by magnetism: salt water answers a changing magnetic field",
+   "status": "defined",
+   "definition": "A changing magnetic field makes electric currents flow in anything that conducts electricity, and those currents make a magnetic field of their own. This is called induction.",
+   "description": "How can anyone know there is water under kilometres of ice without drilling? Cracks are only a hint. The strong evidence is magnetic. Jupiter has a huge magnetic field, tilted to one side. As Jupiter spins, the field that sweeps past Europa keeps changing direction, about every 5 and a half hours. A changing magnetic field makes electric currents flow in anything that conducts electricity. Those currents make their own small magnetic field in answer. Pure ice does not conduct. Rock hardly does. Salt water does. The Galileo spacecraft measured exactly such an answering field at Europa, flipping in time with Jupiter's. In 2000 Margaret Kivelson's team showed that a shell of salty water near the surface fits the measurements.",
+   "examples": [
+    "A metal detector at a station entrance works the same way: its changing field makes currents in a hidden metal object, and it senses the answering field.",
+    "The same test found signs of deep salty water inside Ganymede and Callisto.",
+    "Tap water with a spoon of salt stirred in conducts electricity far better than plain water."
+   ],
+   "perspectives": [],
+   "one_view": "Induction is ordinary, tested physics. That Europa's signal means a salty ocean is accepted by nearly all who have studied the data.",
+   "art": "Europa with Jupiter's field lines sweeping past, a ring of electric current drawn in a blue layer under the ice, and a small spacecraft with a boom measuring the moon's answering field.",
+   "context": "This card explains the method that found Europa's ocean from a passing spacecraft."
+  },
+  {
+   "concept": "Titan is the only moon with thick air, and its air is mostly nitrogen like ours",
+   "status": "defined",
+   "definition": "Titan is Saturn's largest moon, 5,150 kilometres wide. It has an atmosphere thicker than the Earth's, made mostly of nitrogen with some methane.",
+   "description": "Titan was found by the Dutch astronomer Christiaan Huygens in 1655. It is the second largest moon, a little smaller than Ganymede. In 1944 Gerard Kuiper spread Titan's light into its colours and found the dark lines of methane, the main gas in cooking gas pipes. So this moon had air. The air is so hazy that no ordinary camera can see the ground. It is mostly nitrogen, as the Earth's air is. At the surface it presses about one and a half times as hard as the air in your room. The temperature there is about minus 179 degrees Celsius. On 14 January 2005 a probe named Huygens parachuted down and landed. It is the most distant landing ever made.",
+   "examples": [
+    "Titan's gravity is weak and its air is thick, so a person with wings strapped to their arms could fly there by flapping.",
+    "The Huygens probe took about two and a half hours to float down, and sent pictures of rounded pebbles of ice on a damp plain.",
+    "NASA plans to send Dragonfly, a flying machine with eight rotors, to Titan. Its launch is planned for 2028."
+   ],
+   "perspectives": [],
+   "one_view": "Titan's size, air and temperature have been measured from orbit and on the ground.",
+   "art": "An orange hazy globe beside Saturn's rings, and an inset of a small probe under a parachute coming down to a dim orange plain scattered with rounded pebbles.",
+   "context": "This card introduces Titan, the one moon with a thick atmosphere, and how people learned what lies under its haze."
+  },
+  {
+   "concept": "On Titan it rains, and rivers run to seas, but the liquid is methane",
+   "status": "defined",
+   "definition": "Titan has a cycle like the Earth's water cycle, in which liquid methane evaporates, forms clouds, falls as rain and collects in lakes and seas.",
+   "description": "On the Earth, water rises as vapour, makes clouds, rains and runs back to the sea. Titan is the only other place known where a liquid does this today. It is far too cold for liquid water. Water there is ice as hard as rock, and makes the hills and pebbles. But at minus 179 degrees Celsius, methane can be a gas, a liquid or a solid, as water can on the Earth. The spacecraft Cassini mapped Titan by radar through the haze. It found river valleys with branches, and hundreds of lakes near the north pole. The largest sea, Kraken Mare, is about as large as the Caspian Sea, the largest lake on the Earth.",
+   "examples": [
+    "Titan's raindrops are thought to be larger than the Earth's and to fall about as slowly as snow, because the gravity is weak and the air is thick.",
+    "Radar showed sunlight-like glints from the seas, smooth as a mirror, with waves only a few millimetres high.",
+    "Titan also has a salty water ocean deep under its ice, by the evidence of how its shape flexes."
+   ],
+   "perspectives": [
+    {
+     "who": "Most planetary scientists",
+     "explanation": "Titan shows that rain, rivers and seas do not need water. They need a substance near the temperature where it changes between gas and liquid. The pattern is general, and the Earth is one case of it."
+    },
+    {
+     "who": "Astrobiologists who study chemistry for life, following a 2005 proposal by Chris McKay and Heather Smith",
+     "explanation": "Life as we know it uses liquid water. A quite different chemistry might use liquid methane. If so, it should use up certain gases near the surface. Some measurements hint at this, and they have other, non-living explanations too."
+    }
+   ],
+   "art": "A Titan landscape under an orange sky: a branching river running between hills of ice to a dark smooth sea, with large slow raindrops falling.",
+   "context": "This card shows that Titan has weather and seas like the Earth's, made with a different liquid."
+  },
+  {
+   "concept": "Moons come from at least three beginnings, and for some the beginning is argued over",
+   "status": "debated",
+   "definition": "A moon may have formed in a disc of gas and dust round its young planet, been captured from elsewhere, or been built from the wreckage of a collision.",
+   "description": "Not all moons began the same way. The large moons of Jupiter and Saturn go round in neat circles above their planet's middle, all in the same direction. They most likely formed from a disc of gas, ice and dust round the young planet, as the planets formed round the Sun. Neptune's big moon Triton goes round backwards. A moon cannot form going against its planet's spin, so Triton was most likely captured as it passed. Our own Moon was most likely built from the wreckage of a giant collision, as the first lesson on moons tells. For some moons the evidence points two ways. The two small moons of Mars are the best-known case.",
+   "examples": [
+    "Phobos, the larger moon of Mars, is only about 22 kilometres across and looks like a dark asteroid.",
+    "Yet Phobos and Deimos go round Mars in neat circles above its middle, which is hard to get by capture.",
+    "Japan's MMX spacecraft is planned to bring back a sample of Phobos, which should settle the question."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who think Phobos and Deimos are captured asteroids",
+     "explanation": "Their dark colour and light weight for their size match a common kind of asteroid, and Mars lies next to the asteroid belt."
+    },
+    {
+     "who": "Scientists who think they formed from a giant impact on Mars",
+     "explanation": "Captured bodies should have tilted, oval paths. These two have neat circular ones, as moons do when they gather from a ring of wreckage round a planet."
+    }
+   ],
+   "art": "Three small panels: moons forming in a flat disc round a young planet, a passing body being caught into a backward path, and wreckage from a collision gathering into a moon.",
+   "context": "This card gives the three known ways a planet gets a moon, and one case that is still open."
+  },
+  {
+   "concept": "Asteroids are leftover rock and metal, mostly between Mars and Jupiter, with a great deal of empty space between them",
+   "status": "defined",
+   "definition": "An asteroid is a body of rock or metal, smaller than a planet, that goes round the Sun. Most asteroids are in the main belt between the paths of Mars and Jupiter.",
+   "description": "Moons go round planets. Asteroids go round the Sun by themselves. They are pieces left over from the time the planets formed, as the lesson 'How the solar system was born' tells. Most stay in a wide belt between Mars and Jupiter. The first, Ceres, was found on 1 January 1801 by Giuseppe Piazzi in Sicily. Ceres is about 940 kilometres wide and holds about a third of the belt's whole mass. More than ten lakh asteroids are now known. Put together, they would make a ball with only about 3 parts in 100 of our Moon's mass. The belt is nearly empty. Spacecraft cross it without steering round anything.",
+   "examples": [
+    "Jupiter's strong gravity kept stirring the young belt, so its pieces struck one another too fast to gather into a planet.",
+    "From the Madras Observatory, Norman Pogson found several asteroids in the 1860s. He named one of them Asia, because it was the first found from that continent.",
+    "In 1988 R. Rajamohan found an asteroid from Kavalur in Tamil Nadu. It was named Ramanujan, after the mathematician."
+   ],
+   "perspectives": [],
+   "one_view": "The positions, sizes and total mass of the asteroids are measured. Why no planet formed there is explained by Jupiter's pull in almost all models.",
+   "art": "The Sun with the paths of Mars and Jupiter and a wide, sparse ring of dots between them, with an inset showing two tiny asteroids very far apart and a spacecraft passing between.",
+   "context": "This card says what asteroids are, where most of them are, and how little matter the belt really holds."
+  },
+  {
+   "concept": "Pieces of two asteroids have been brought to the Earth, and they hold the building blocks of living chemistry",
+   "status": "defined",
+   "definition": "A sample-return mission is a spacecraft that collects material from another body and brings it to the Earth for study in laboratories.",
+   "description": "Asteroids are of several kinds. Some are stony. Some are mostly iron and nickel. The commonest kind is dark and rich in carbon. Two spacecraft have brought pieces of carbon-rich asteroids home. Japan's Hayabusa2 returned about 5 grams from the asteroid Ryugu in December 2020. NASA's OSIRIS-REx returned about 120 grams from the asteroid Bennu in September 2023. Both samples held water locked inside minerals. Both held amino acids, the small molecules that living cells link together to build proteins. The Bennu sample also held all five of the molecules that carry the code in DNA and RNA. These are building blocks, and they are not life. They formed in space, without any living being.",
+   "examples": [
+    "A meteorite that fell near Murchison in Australia in 1969 held amino acids too. Samples collected in space remove the doubt that such molecules came from the Earth's own soil.",
+    "The Bennu sample was opened in a sealed box filled with pure nitrogen, so that the Earth's air and microbes could not touch it.",
+    "NASA's Psyche spacecraft, launched in October 2023, is on its way to an asteroid that seems to be rich in metal."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who think asteroids and comets delivered life's ingredients to the young Earth",
+     "explanation": "The young Earth was struck very often. If carbon-rich bodies carried amino acids and water, the Earth's first seas were stocked from the sky."
+    },
+    {
+     "who": "Scientists who think the Earth made its own ingredients",
+     "explanation": "The same molecules form easily in experiments that copy the young Earth's air, seas and hot springs. Delivery from space may have added to the stock without being needed."
+    }
+   ],
+   "art": "A small capsule lying on desert ground under a parachute, and an inset of a gloved hand in a sealed glass box holding a dish of black gravel.",
+   "context": "This card tells what asteroids are made of, using the pieces that two spacecraft brought back."
+  },
+  {
+   "concept": "Comets are ice and dust from the cold edge of the solar system",
+   "status": "defined",
+   "definition": "A comet is a body of ice, dust and rock that grows a cloud and tails when it comes near the Sun. Comets come from the Kuiper belt beyond Neptune and from the far more distant Oort cloud.",
+   "description": "Asteroids formed near the Sun, where it was too hot for ice to last. Comets formed far out and are about half ice. Most stay far away in two regions. The Kuiper belt is a wide ring beyond Neptune, 30 to 50 times as far from the Sun as the Earth is. The Oort cloud is a huge shell of icy bodies thousands of times farther still. Nobody has seen the Oort cloud. Astronomers infer it from the paths of comets that arrive from every direction. Now and then a comet is nudged onto a path that dips close to the Sun. Then its ice turns to gas, and the tails grow, as the first lesson on comets explains.",
+   "examples": [
+    "Comets from the Kuiper belt return every few years or decades. Halley's comet returns about every 76 years, and is next due in 2061.",
+    "Comets from the Oort cloud may take lakhs of years for one round, so each visit is a first sighting for people.",
+    "The solid part of a comet is small and very dark. Halley's is about 15 kilometres long and blacker than coal."
+   ],
+   "perspectives": [],
+   "one_view": "The Kuiper belt has been observed directly since 1992. The Oort cloud is inferred, and nearly all astronomers accept it as the best explanation of long-period comets.",
+   "art": "The Sun and planets drawn very small at the centre, a ring beyond Neptune labelled Kuiper belt, and a huge faint shell far outside labelled Oort cloud, with one long comet path dipping in to the Sun.",
+   "context": "This card says where comets wait, and why some return often and others once in lakhs of years."
+  },
+  {
+   "concept": "People long took comets for warnings or for weather, until measurement showed they are far beyond the Moon",
+   "status": "defined",
+   "definition": "A comet is a body in space, far beyond the Moon. This was shown in 1577 by measuring that a comet did not shift against the stars when viewed from different places.",
+   "description": "A comet appears without warning, grows a tail and fades. For most of history, people in many lands read comets as signs. Others asked what comets were. The Greek thinker Aristotle held that the sky beyond the Moon never changes, so comets had to be something burning in the upper air. In 1577 the Danish astronomer Tycho Brahe tested this on a bright comet. A thing in the air, seen from two towns far apart, should appear at different places against the stars, as your finger jumps when you swap eyes. The Moon shifts in this way. The comet did not shift enough to measure. So it was at least several times farther away than the Moon.",
+   "examples": [
+    "In 1705 Edmond Halley worked out that the comets of 1531, 1607 and 1682 were one comet returning, and predicted its return for 1758. It came, sixteen years after his death.",
+    "Chinese court astronomers recorded a comet in 240 BCE that is now recognised as Halley's.",
+    "A comet's return can be predicted to the day. No study has found that events on the Earth follow comets."
+   ],
+   "perspectives": [
+    {
+     "who": "Varahamihira of Ujjain, in the Brihat Samhita, 6th century CE",
+     "explanation": "His chapter on comets, called ketus, lists many of them by shape, colour and the direction of the tail, and what each was held to foretell. He says he is setting down what older sages such as Garga and Parashara taught. The careful sorting by appearance is real observation, joined to the belief of the time that comets are signs."
+    },
+    {
+     "who": "Aristotle, in his 'Meteorology', Book 1, about 340 BCE",
+     "explanation": "Comets are dry vapours from the Earth that rise to the top of the air and catch fire there. This placed comets with the weather, and it was the leading view in Europe and West Asia for about 1,900 years."
+    },
+    {
+     "who": "Tycho Brahe, from his measurements of the comet of 1577",
+     "explanation": "The comet showed no measurable shift from place to place, so it was far beyond the Moon. The sky beyond the Moon does change."
+    }
+   ],
+   "art": "Two observers in two distant towns looking at the same comet, with sight lines that are almost parallel, and beside them the Moon with sight lines that clearly cross.",
+   "context": "This card tells how comets were understood in India, Greece and China, and the measurement that showed where they really are."
+  },
+  {
+   "concept": "A spacecraft landed on a comet, and its water did not match the Earth's seas",
+   "status": "debated",
+   "definition": "Water can be told apart by how much of its hydrogen is the heavier kind, called deuterium. Different bodies in the solar system have different shares.",
+   "description": "Where did the Earth's water come from? The young Earth formed hot and close to the Sun, so many scientists thought comets brought the water later. There is a way to test this. A small share of hydrogen atoms are a heavier kind called deuterium. The share is like a label. In the Earth's seas, about 1 hydrogen atom in 6,400 is the heavy kind. In August 2014 Europe's Rosetta spacecraft reached comet 67P, and in November its small lander, Philae, touched down. Rosetta measured the comet's water. Its share of heavy hydrogen was about three times that of the Earth's seas. So comets like this one cannot be the main source.",
+   "examples": [
+    "Philae bounced twice in the comet's weak gravity and came to rest in the shadow of a cliff, where its solar panels got little light.",
+    "Water locked in carbon-rich asteroids and meteorites matches the Earth's seas much more closely.",
+    "A few comets measured from far off have water closer to the Earth's, so comets are not all alike."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who favour asteroids as the main source",
+     "explanation": "The heavy-hydrogen label of carbon-rich asteroids fits the seas. Bodies of this kind struck the young Earth in great numbers."
+    },
+    {
+     "who": "Scientists who think the Earth kept water from its own birth",
+     "explanation": "Some meteorites of the kind the Earth was built from hold more hydrogen than expected. The rock that made the Earth may have carried most of the water inside it from the start."
+    },
+    {
+     "who": "Scientists who still give comets a share",
+     "explanation": "Certain rare gases in the Earth's air match comets better than asteroids. Comets may have brought a small part of the water and a larger part of those gases."
+    }
+   ],
+   "art": "A dark, two-lobed comet with jets of gas, a small boxy lander resting against a cliff on it, and two droplets side by side labelled 'comet 67P' and 'Earth's sea' with different numbers.",
+   "context": "This card uses one measurement at a comet to test an old idea about where the Earth's water came from."
+  },
+  {
+   "concept": "Small pieces strike the Earth all the time, and large ones very rarely",
+   "status": "defined",
+   "definition": "A meteoroid is a small piece of rock or metal in space. The bigger the piece, the more rarely one of that size meets the Earth.",
+   "description": "Space near the Earth holds countless small pieces broken off asteroids or shed by comets. The Earth sweeps up tens of tonnes of this material each day, almost all as dust. The rule is that small is common and large is rare. A piece the size of a sand grain makes a shooting star, and there are lakhs each night. A piece about 20 metres wide arrives once in several decades. One such piece came over the Russian city of Chelyabinsk on 15 February 2013. It broke apart about 30 kilometres up. The blast wave shattered windows across the city, and about 1,500 people were hurt, mostly by flying glass. A piece 1 kilometre wide arrives perhaps once in several lakh years.",
+   "examples": [
+    "Lonar Lake in Buldhana district, Maharashtra, fills a crater 1.8 kilometres wide, made by a body perhaps 60 metres across. Estimates of its age run from about 35,000 to about 5,70,000 years.",
+    "In 1908 a body exploded over the Tunguska forest in Siberia and flattened trees over about 2,000 square kilometres.",
+    "The first lesson on meteors explains why a falling piece glows."
+   ],
+   "perspectives": [],
+   "one_view": "The rates come from counting craters, meteors and near misses. They are estimates, and all of them agree that bigger means rarer.",
+   "art": "A chart like a staircase: a sand grain with 'every second', a football-sized rock with 'every few days', a house-sized rock with 'every few decades', and a mountain-sized rock with 'crores of years'.",
+   "context": "This card gives the sizes of things that fall to the Earth and how often each size arrives."
+  },
+  {
+   "concept": "A space rock does its damage by its speed, and its crater is far wider than the rock",
+   "status": "defined",
+   "definition": "Energy of motion depends on mass and on speed multiplied by itself. Doubling the speed of a moving body gives it four times the energy of motion.",
+   "description": "Why does a rock make a hole so much bigger than itself? A moving thing carries energy of motion, and must give it up when it stops. That energy grows with the mass. It grows much faster with speed. Twice the speed gives four times the energy. Ten times the speed gives a hundred times. A bullet travels at about 1 kilometre each second. Asteroids strike the Earth at about 20. At such speed the rock does not dig. It stops within about its own length, and its energy of motion turns to heat in an instant. Rock and ground flash into vapour and burst outwards like an explosion. The crater is usually 10 to 20 times as wide as the body that made it.",
+   "examples": [
+    "The explosion pushes out evenly in all directions. So craters are nearly always round, even when the rock came in at a slant.",
+    "A crater has a raised rim and a blanket of thrown-out material round it. Both are made of what used to be in the hole.",
+    "Physicists use the word energy for a number that stays the same through every change. Science has no final answer to what energy is."
+   ],
+   "perspectives": [],
+   "one_view": "How energy of motion depends on speed is measured, tested physics, and crater sizes have been checked with experiments and explosions.",
+   "art": "A small rock arriving at a slant with a speed label of 20 kilometres each second, and a round crater many times wider than the rock, with a raised rim and rays of thrown-out material.",
+   "context": "This card explains why speed matters more than size in an impact, and why craters are round and wide."
+  },
+  {
+   "concept": "A thin layer of clay, found all over the world, holds a metal that comes from space",
+   "status": "defined",
+   "definition": "Iridium is a metal that is very rare in the Earth's surface rocks and much more common in asteroids. A thin layer rich in iridium, 6.6 crore years old, is found in rocks around the world.",
+   "description": "Dinosaurs lived on the Earth for more than 16 crore years. Their fossils stop in rocks 6.6 crore years old. For a long time nobody knew why. In the late 1970s the geologist Walter Alvarez was studying layered rock near Gubbio in Italy. Between the last layer with many tiny sea fossils and the first layer with few, there was a band of clay about a centimetre thick. He asked his parent, the physicist Luis Alvarez, how to tell how long the clay took to settle. They chose to measure iridium, which drifts down in space dust at a slow, steady rate. The chemists Helen Michel and Frank Asaro did the measuring. The clay held about 30 times as much iridium as the rock above and below it.",
+   "examples": [
+    "No slow rain of dust could explain so much. In 1980 the four proposed that an asteroid about 10 kilometres wide had struck, and that its dust had settled over the whole Earth.",
+    "The same iridium layer was then found at more than 100 places, on land and under the sea, from Denmark to New Zealand.",
+    "The layer also holds grains of quartz with fine cracks that only a sudden, enormous shock can make, and tiny beads of once-molten rock."
+   ],
+   "perspectives": [],
+   "one_view": "The iridium layer and its age are measured at sites across the world, and no scientist disputes that it exists.",
+   "art": "A cliff of pale layered rock with one thin dark band running across it, a geologist's hammer for scale, and an inset bar chart with one tall spike at the band.",
+   "context": "This card gives the first evidence for the impact: a worldwide layer holding a metal that is common in asteroids."
+  },
+  {
+   "concept": "The crater was found buried in Mexico, about 180 kilometres wide",
+   "status": "defined",
+   "definition": "The Chicxulub crater is a buried impact crater, about 180 kilometres wide and 6.6 crore years old, centred on the coast of the Yucatán in Mexico.",
+   "description": "A proposal of this size needed a crater. The team predicted one well over 100 kilometres wide, and none was known. It had in fact been seen already. In 1978 two geophysicists, Antonio Camargo of Mexico and Glen Penfield of the United States, were searching for oil. Their maps of gravity and magnetism showed a huge buried ring under the coast of the Yucatán. Their report drew little notice. In 1991 Alan Hildebrand and others joined the ring to the iridium layer. The crater is named Chicxulub, after a village near its centre. Its rocks are 6.6 crore years old, and it is about 180 kilometres wide. It lies under hundreds of metres of later limestone.",
+   "examples": [
+    "In 2016 a drilling ship, on a project co-led by the geophysicist Joanna Morgan, brought up rock from the crater's inner ring. The rock had been lifted from 10 kilometres down within minutes of the impact.",
+    "Around the Gulf of Mexico there are jumbled beds of sand and rock left by giant waves of the same age.",
+    "Chicxulub is said roughly as 'cheek-shoo-loob', and comes from the Maya language of the region."
+   ],
+   "perspectives": [],
+   "one_view": "The crater's size, age and impact origin are confirmed by drilling and are not disputed. What is argued is how much of the extinction it caused.",
+   "art": "A map of the Yucatán coast with a large faint ring half on land and half under the sea, a drilling ship above the ring, and a small village dot at the centre.",
+   "context": "This card tells how the predicted crater was found, by people who were looking for something else."
+  },
+  {
+   "concept": "The blast was not what ended the dinosaurs. The long dark that followed did",
+   "status": "defined",
+   "definition": "A mass extinction is a time when a large share of all species die out within a short stretch of the Earth's history. About three-quarters of species were lost 6.6 crore years ago.",
+   "description": "The impact killed everything near it at once. But dinosaurs lived on every continent, and most were far away. What reached them was the sky. The impact threw up rock dust. It also struck rock rich in sulphur, and it set forests alight, which added soot. Fine dust, sulphur droplets and soot spread round the whole Earth and blocked sunlight for many months, perhaps for years. Plants and the tiny floating algae of the sea live by sunlight, and they stopped growing. The plant-eaters then starved, and the meat-eaters after them. About three in four species were lost. Large animals fared worst, because each one needs much food every day.",
+   "examples": [
+    "Small animals who could shelter in burrows or water and eat seeds, insects or dead matter came through more often. Among them were small mammals, our own distant relatives.",
+    "One group of dinosaurs survived: the birds. A crow on a wire is a living dinosaur.",
+    "Ferns grow quickly from spores on bare ground. Just above the iridium layer, rocks in many places hold a burst of fern spores."
+   ],
+   "perspectives": [],
+   "one_view": "That darkness and cold followed the impact is supported by soot, sulphur and fossil evidence. Models differ on how long the dark lasted.",
+   "art": "A dim grey landscape under a dark sky with bare tree trunks, a large dinosaur skeleton in the distance, and in the foreground a small furry mammal at a burrow mouth and a small bird on a branch.",
+   "context": "This card explains how one impact in one place harmed living beings across the whole Earth."
+  },
+  {
+   "concept": "Huge volcanoes in India were erupting at the same time, and their share of the blame is argued over",
+   "status": "debated",
+   "definition": "The Deccan Traps are thick layers of hardened lava covering about 5 lakh square kilometres of western and central India. They erupted around 6.6 crore years ago.",
+   "description": "The hills of the Western Ghats near Mahabaleshwar are built like steps. Each step is one flow of lava. These are the Deccan Traps. They cover about 5 lakh square kilometres of Maharashtra and the states around it, and they are more than 2 kilometres thick in places. India was then an island drifting north. The eruptions came in bursts over several lakh years, and they span the time of the impact. Volcanoes pour out carbon dioxide, which heats the climate, and sulphur gases, which cool it and make rain acid. So India's volcanoes may have stressed living beings before the asteroid, or after it, or both. Rocks can be dated only to within some tens of thousands of years, which makes the order hard to settle.",
+   "examples": [
+    "Fossils of dinosaur eggs and bones are found in layers between Deccan lava flows, in Gujarat and Madhya Pradesh.",
+    "Lonar crater, described in an earlier card, was blasted into this same Deccan lava long afterwards.",
+    "Some scientists propose that the shaking from the impact made the Deccan eruptions stronger. This is still being tested."
+   ],
+   "perspectives": [
+    {
+     "who": "Most Earth scientists, including a large team that reviewed the evidence in the journal 'Science' in 2020",
+     "explanation": "The extinction in the sea is sudden and sits exactly at the iridium layer. Climate records show the main Deccan heating ended before that. The asteroid was the cause, and the volcanoes played at most a small part."
+    },
+    {
+     "who": "The geologist Gerta Keller of Princeton University and colleagues",
+     "explanation": "Many species were already declining before the iridium layer, and the largest Deccan flows came very close to the extinction. The volcanoes were the main cause, and the asteroid was a late blow."
+    },
+    {
+     "who": "Scientists who think it took both",
+     "explanation": "Living communities already under stress from a changing climate were less able to survive a sudden dark. Neither event alone might have removed so many species."
+    }
+   ],
+   "art": "Stepped, flat-topped hills of dark rock in the Western Ghats with thin waterfalls, and an inset map of India with a large shaded patch over Maharashtra and its neighbours.",
+   "context": "This card brings in India's part of the story, and the open argument about what share volcanoes had in the extinction."
+  },
+  {
+   "concept": "People now watch for dangerous asteroids, and have changed the path of one on purpose",
+   "status": "defined",
+   "definition": "Planetary defence is the work of finding asteroids and comets that could strike the Earth, and of learning how to change the path of one if needed.",
+   "description": "The dinosaurs had no telescopes. People do. Survey telescopes photograph the sky each night and compare the pictures to find points that move. More than 38,000 asteroids that come near the Earth's path are now known. Of those wider than 1 kilometre, more than 9 in 10 have been found, and none is on a path to hit the Earth in the next hundred years. Smaller ones are far from fully counted. Could a path be changed? On 26 September 2022 NASA's DART spacecraft flew straight into Dimorphos, a small asteroid about 160 metres wide that circles a larger one. Before the hit, Dimorphos took 11 hours and 55 minutes for one round. Afterwards it took about 32 minutes less.",
+   "examples": [
+    "A small push given many years ahead is enough, because a tiny change in speed adds up to a large change in position over time.",
+    "The asteroid Apophis, about 340 metres wide, will pass about 32,000 kilometres above the Earth's surface on 13 April 2029. That is closer than many satellites. It will not hit.",
+    "Europe's Hera spacecraft, launched in October 2024, is on its way to measure the crater DART left."
+   ],
+   "perspectives": [],
+   "one_view": "The survey counts and the DART result are measured. How best to deal with an asteroid found late, or with a loose pile of rubble, is still being studied.",
+   "art": "A small boxy spacecraft about to strike a little grey moonlet that circles a larger asteroid, with the moonlet's old path and its new, smaller path drawn as two rings.",
+   "context": "This card shows what people can do about impacts that earlier living beings could not: find the rocks early and nudge one aside."
+  },
+  {
+   "concept": "The words moon, asteroid and comet have no sharp edges",
+   "status": "idea",
+   "definition": "Moon, asteroid, comet and dwarf planet are working names. Astronomers have no final rule for the smallest moon, or for where an asteroid ends and a comet begins.",
+   "description": "The lesson has used four names: moon, asteroid, comet and meteoroid. They are useful, and bodies keep turning up between them. Saturn's rings are countless pieces of ice, each one going round the planet. Is each piece a moon? No rule gives a smallest size. Some asteroids have moons of their own. Some asteroids have been caught growing tails like comets. Some comets have lost their ice and now look like asteroids. Pluto and its largest moon, Charon, circle a point in the space between them, so some astronomers call them a double world. The names are drawn by people, for convenience. The bodies themselves vary smoothly in size, in ice and in what they go round.",
+   "examples": [
+    "In 1993 the Galileo spacecraft photographed the asteroid Ida and found a moon about 1.5 kilometres wide circling it. The moon was named Dactyl.",
+    "Ceres was called a planet in 1801, an asteroid from the 1850s and a dwarf planet since 2006. Ceres did not change.",
+    "The first lesson 'Other worlds' tells how astronomers argue about the word planet too."
+   ],
+   "perspectives": [
+    {
+     "who": "The International Astronomical Union, which keeps the official lists",
+     "explanation": "Working names with agreed rules let astronomers everywhere mean the same thing. A rule can be changed when it stops serving, as it was for Pluto in 2006."
+    },
+    {
+     "who": "Planetary scientists such as Alan Stern, who led the mission to Pluto",
+     "explanation": "Bodies should be named for what they are like, and not for what they go round. By that view a large round moon such as Titan or Ganymede is a world of the same rank as a planet."
+    }
+   ],
+   "art": "A line of bodies from a ring particle to a small moonlet, an asteroid with its own tiny moon, an asteroid with a faint tail, and Pluto with Charon, with dotted dividers between them that do not quite line up.",
+   "context": "This card says honestly that the lesson's main words are working labels with blurred edges."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Saturn's small moon Enceladus sprays water from its ocean into space.",
+   "evidence": "In 2005 the Cassini spacecraft photographed jets of ice grains and vapour rising from cracks near the moon's south pole. It later flew through the jets and found salt and carbon-bearing molecules in them. The salt shows that the water has been in contact with rock."
+  },
+  {
+   "text": "Our Moon is slowly moving away from the Earth.",
+   "evidence": "Laser pulses bounced off mirrors left on the Moon show its distance growing by about 3.8 centimetres each year. The tides the Moon raises on the Earth slow the Earth's spin very slightly and push the Moon outward."
+  },
+  {
+   "text": "Some meteorites found on the Earth are pieces of Mars and of the Moon.",
+   "evidence": "Gas trapped in tiny glass pockets in certain meteorites matches the air of Mars measured by the Viking landers in 1976. Large impacts on Mars threw these rocks into space, and some later fell here."
+  },
+  {
+   "text": "Visitors from other stars pass through the solar system.",
+   "evidence": "In 2017 a telescope in Hawaii found a body, named 'Oumuamua, moving too fast for the Sun to hold. A comet named Borisov followed in 2019, and a third such visitor was found in 2025. Their paths show that they came from outside and will leave again."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The Deccan volcanoes of India, and not the asteroid, were the main cause of the extinction 6.6 crore years ago.",
+   "who": "Gerta Keller of Princeton University and colleagues, since the 1980s",
+   "for": "The largest lava flows erupted close to the time of the extinction, and some fossil records show species declining before the iridium layer.",
+   "against": "Most studies find the extinction in the sea sudden and exactly at the impact layer. Climate records suggest the strongest volcanic heating was over before it.",
+   "status": "minority",
+   "context": "Most scientists do not accept this, and it has not been ruled out. It is here because the rocks that could settle it are in India."
+  },
+  {
+   "claim": "A second, even larger impact crater, called Shiva, lies under the sea west of Mumbai, and helped end the dinosaurs.",
+   "who": "The palaeontologist Sankar Chatterjee, since the 1990s",
+   "for": "The sea floor there has a large basin of about the right age, and an impact could explain why the Deccan eruptions were so great.",
+   "against": "Other geologists who have studied the oil-drilling records find no shocked rock or other sure sign of an impact. They explain the basin by the ordinary stretching of the crust as India broke from the Seychelles.",
+   "status": "rejected",
+   "context": "Most Earth scientists do not accept this crater. It is here to show that a bold proposal needs the same hard evidence that Chicxulub had."
+  },
+  {
+   "claim": "There is simple life in Europa's ocean.",
+   "who": "A hope held by many astrobiologists, stated as a hypothesis and not as a finding",
+   "for": "Europa seems to have the three things that life on the Earth needs: liquid water, a supply of chemical elements from rock, and energy from tidal heating.",
+   "against": "No sign of life has been detected. Nobody knows if life always begins where those three things meet, because only one example of life is known.",
+   "status": "debated",
+   "context": "This is an open question with no evidence yet on either side. It is here because spacecraft now on their way were built to test it."
+  },
+  {
+   "claim": "Mass extinctions come round regularly, about every 2.6 crore years, because something sends showers of comets inward.",
+   "who": "David Raup and Jack Sepkoski, in 1984. Others proposed an unseen companion star of the Sun, nicknamed Nemesis.",
+   "for": "A count of extinctions in the fossil record seemed to show an even beat.",
+   "against": "Later, better dating blurred the beat. Sky surveys in infrared light have found no companion star.",
+   "status": "rejected",
+   "context": "This idea was tested and did not hold up. It is here to show a pattern in data being checked against a direct search."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If the asteroid had arrived half an hour earlier or later, it would have hit a different part of the turning Earth, perhaps deep ocean. Would there be people today?",
+   "kind": "big",
+   "hint": "Think about what kind of rock it struck, and who survived because of what happened next."
+  },
+  {
+   "q": "Your crater's rim was made of flour that used to be in the hole. Is making a crater destroying something or building something?",
+   "kind": "deep",
+   "hint": "Look at where every grain went. Then ask if any grain was lost."
+  },
+  {
+   "q": "Nobody has seen Europa's ocean or the Oort cloud. Scientists say they are there. What makes an unseen thing believable?",
+   "kind": "deep",
+   "hint": "Compare how each one was inferred, and what would count against it."
+  },
+  {
+   "q": "Titan has rain, rivers and seas with no water at all. What does that tell you about which features of the Earth are special and which are common?",
+   "kind": "deep",
+   "hint": "Separate the pattern from the substance that carries it."
+  },
+  {
+   "q": "Ceres has been called a planet, an asteroid and a dwarf planet. Did people learn something each time, or only change a label?",
+   "kind": "deep",
+   "hint": "Ask what new fact, if any, came just before each change of name."
+  },
+  {
+   "q": "If there are living beings in Europa's ocean, should people send a probe that might carry Earth's microbes there?",
+   "kind": "big",
+   "hint": "Think about who could be harmed, and who could speak for them."
+  },
+  {
+   "q": "Mammals spread across the Earth because most dinosaurs died. Can something be a disaster and good fortune at once, and for whom?",
+   "kind": "big",
+   "hint": "Try telling the event from the side of a Triceratops, a fern and a small burrowing mammal."
+  },
+  {
+   "q": "People are the first beings on the Earth who could turn an asteroid aside. Does being able to do it mean we must, for every other species too?",
+   "kind": "big",
+   "hint": "Think about what it means to be the only ones in a house who can see a danger coming."
+  },
+  {
+   "q": "The asteroid that ended most dinosaurs and the asteroids that may have brought life's building blocks are the same kind of body. How should we think of asteroids?",
+   "kind": "big",
+   "hint": "Notice which word you reach for first, and why."
+  }
+ ],
+ "story": {
+  "title": "The Lake That Fell from the Sky",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at Lonar Lake in Buldhana district, Maharashtra, which is real. Sharvari, Imran, Sunita tai and Dr. Anjali are imagined. What is real: the crater is about 1.8 kilometres wide and lies in Deccan lava, its water is salty and alkaline, communities of microbes live in it, the lake turned pink for a time in June 2020, and scientists found glass and shocked minerals there that only an impact makes. The story of the demon Lonasura is a local tradition, and the old Daitya Sudan temple stands in Lonar town. What it is like to be a microbe in the lake is not known to anyone.",
+  "text": [
+   "The path went down through teak and custard-apple trees, and the lake came up between the trunks a piece at a time. It was round. Sharvari had seen ponds and tanks and one reservoir, and none of them had been round like a plate.",
+   "She was ten, and she had come with her class from Aurangabad. Imran, who sat next to her in school, was counting steps aloud and had reached four hundred. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.",
+   "'Why is it so round?' asked Sharvari.",
+   "'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water. The water is salty because of the demon's blood. The temple in town is named for that day.'",
+   "'Is that true?' asked Imran.",
+   "'It is what was told,' said Sunita tai. 'Somebody long ago looked at this hole and understood one thing correctly. It was not dug and it did not grow. Something struck it from above.'",
+   "Dr. Anjali crouched and picked up a grey stone with holes like a sponge. 'This is lava. Every hill you crossed today is lava, older than the Himalayas. It poured out six and a half crore years ago, around the time the great dinosaurs ended. For a long time geologists said this lake must be a volcano's mouth. It was a reasonable guess. It is a hole in a land made by volcanoes.'",
+   "'But it was wrong,' said Sharvari.",
+   "'People drilled under the lake floor. They found rock that was shattered, and under that, rock that was not. A volcano has a pipe going down. This had no pipe. And they found these.' She took a small tube from her pocket and shook it. Tiny dark glass beads rolled inside. 'Rock that melted in an instant, flew through the air as drops and froze. And grains with cracks that only a shock far stronger than any volcano can make. A stone about as wide as this hillside is tall came down here, faster than any bullet. It did not dig the hole. It turned into heat, and the ground burst outwards.'",
+   "'So the rim we walked down,' said Sharvari slowly, 'is the inside of the hole. Thrown out.'",
+   "'Folded back like the lip of a pot. Yes.'",
+   "Imran looked at Sunita tai. 'So your grandmother was wrong.'",
+   "'Was she?' said Sunita tai. 'She said something came from the sky and struck the Earth here, and that the lake is what was left. Madam says the same. They differ about who did the throwing.'",
+   "Dr. Anjali laughed. 'They differ about more than that. But I will give her grandmother this. She was nearer than the geologists who said volcano.'",
+   "They reached the shore. The water was green and smelt a little of eggs, and the mud at the edge was crusted white.",
+   "'Do not drink it,' said Sunita tai. 'It is saltier than you would like, and soapy. Fish from the river cannot live in it.'",
+   "'So it is dead?' asked Imran.",
+   "'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in very few other places. One summer, when the water was low and saltier than usual, a different kind grew, and the whole lake turned pink for some weeks. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'",
+   "Sharvari looked across the round water at the far rim. On the worst day this place had ever had, every living being here had been burnt away. And the same day had made a home that nothing else could have made.",
+   "'Was it a bad day or a good day?' she asked.",
+   "'For whom?' said Sunita tai.",
+   "Imran had found a flat stone and was about to skim it. He looked at the green water for a moment and put the stone down."
+  ],
+  "epiphany": "The hole and the home are one event. The impact that burnt everything at Lonar also made the bowl, and the bowl made a lake where beings live who are found in few other places. Whether to call the day a disaster depends on whose side the story is told from.",
+  "ask": [
+   "Sunita tai's grandmother and Dr. Anjali both said something struck the ground from above. In what ways do their accounts differ, and how would you test each?",
+   "The geologists' first guess, a volcano, was reasonable and wrong. What evidence changed their minds?",
+   "Sunita tai asked, 'For whom?' Who would call the day of the impact a bad day, and who might not?",
+   "Why do you think Imran put the stone down?"
+  ],
+  "art": [
+   "A round green lake seen through tree trunks from a path on a steep wooded slope, with a line of schoolchildren walking down.",
+   "A woman crouching on the path holding up a small glass tube of dark beads, with two children leaning in and a second woman standing beside them.",
+   "The lake shore with white-crusted mud, a clear bottle of faintly green water held up to the light, and the far rim of the crater curving round behind."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until 1980, most geologists explained the end of the dinosaurs by slow causes: a cooling climate, falling seas, or long volcanic eruptions. This fitted the main lesson of their science, that the Earth changes little by little, and it fitted the patchy fossil record. Sudden catastrophes sounded like old legends. In the late 1970s Walter Alvarez was studying a centimetre of clay near Gubbio in Italy. With Luis Alvarez, Helen Michel and Frank Asaro, he found it rich in iridium, and in 1980 the four proposed that an asteroid about 10 kilometres wide had struck. Many scientists objected that no crater was known. One had already been mapped in 1978 by Antonio Camargo and Glen Penfield, who were looking for oil under the Yucatán. In 1991 Alan Hildebrand and others joined the two findings. Shocked quartz, glass beads and giant-wave deposits were found around it. In 2016 a team co-led by Joanna Morgan drilled into the crater. Gerta Keller and others still argue that India's Deccan volcanoes did much of the harm.",
+  "who": "Walter Alvarez, Luis Alvarez, Helen Michel, Frank Asaro, Antonio Camargo, Glen Penfield, Alan Hildebrand, Joanna Morgan, Gerta Keller",
+  "when": "1978 to 2016",
+  "wrong_idea": "The dinosaurs died out slowly from gradual changes on the Earth alone. It was believable because most changes in rocks are gradual, and no crater was known. A worldwide iridium layer, shocked quartz and a buried crater of the right age showed that a sudden blow from space had a large part."
+ },
+ "roots": {
+  "context": "We have been learning about moons with hidden seas and about the rocks that sometimes strike worlds. Now we ask what an impact tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Double Drop Crater Test, the marble made a hole and a raised rim in the same instant. The rim was made of the flour that had been in the hole. The asteroid of 6.6 crore years ago ended most dinosaurs, and the same event left room for the small mammals who became our relatives. One event did both. So 'destroying' and 'making' are two names we give to one happening, depending on where we stand.",
+   "habit": "We sort events into disasters and blessings, as if each event came with one label fixed to it. The crater shows the hole and the rim as one act. The label depends on which side of the rim you are looking from.",
+   "evidence": "Every crater in the tray had a rim and a ring of thrown-out yellow powder, and smoothing the rim back filled the hole. Above the iridium layer, the fossils of large dinosaurs stop, and the fossils of mammals grow more varied and larger."
+  },
+  "three": {
+   "who_am_i": "You are a mammal, and mammals spread and grew after the impact. Your body is here partly because of a rock that fell long before any person lived. Your story includes events that looked like endings to someone else.",
+   "what_is_life": "Life did not avoid the catastrophe. Three in four species were lost, and living beings went on from those who remained, into every space left open. A crow, a fern and you are what that going-on looks like today.",
+   "what_is_this_world": "The Earth is not sealed off from the sky. Moons raise its tides, dust from comets falls on it daily, and now and then a rock changes its history. The ground under you and the bodies overhead are parts of one system, still exchanging material."
+  },
+  "thread": "An asteroid is a leftover piece of the cloud that made the Earth. When one falls, it is the solar system's own matter meeting itself. The carbon-rich kind carries amino acids, and one of the stony kind ended an age. From the asteroid's side there is no difference between giving and taking. This is what the evidence shows. It points to a world that is one process, in which nothing is finally lost and nothing stands apart. Consciousness is the ground of that process, and each being is a place where the process looks at itself. Many scientists do not accept this last step, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 58",
+    "teaching": "Misfortune is what good fortune leans on. Good fortune is where misfortune hides. Who knows where the turning point is?",
+    "link": "Laozi was speaking of human affairs. The rocks give an example on the scale of the whole Earth: the worst day for the great dinosaurs was the opening for the mammals, and nobody standing there could have told which it was."
+   },
+   {
+    "source": "The image of Nataraja, the dancing Shiva of the Tamil Shaiva tradition, as explained in Ananda Coomaraswamy's essay 'The Dance of Shiva' (1918)",
+    "teaching": "In one hand the dancer holds a drum, which stands for making. In another he holds fire, which stands for unmaking. Both are in the same dance, at the same moment, and the dance does not stop.",
+    "link": "The image belongs to a tradition of worship, and we offer it only as a way of seeing. The crater shows the same shape in flour: one blow, and in it a hole and a rim together."
+   },
+   {
+    "source": "The Buddha, in the Udana 1.1 to 1.3",
+    "teaching": "When this is, that is. From the arising of this, that arises. When this is not, that is not. From the ending of this, that ends.",
+    "link": "Nothing in the lesson stands by itself. No impact, no bowl at Lonar and no salt-loving microbes there. No tug from Jupiter and its other moons, no ocean in Europa. Each thing in the lesson exists because of others."
+   }
+  ],
+  "science": [
+   {
+    "text": "The extinction 6.6 crore years ago was followed by a rapid spread of mammals and birds into the ways of living that large dinosaurs and other lost groups had held.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether asteroids and comets supplied a needed share of the water and carbon molecules for life on the Earth, or only added to what was already here.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The palaeontologist Stephen Jay Gould, in his book 'Wonderful Life' (1989), and many scientists who think as he did",
+   "view": "The impact was blind chance. If the history of life were run again, a different rock or none would fall, and nothing like people need appear. To find a pattern or a oneness in it is to tell a comforting story afterwards. The honest lesson is how accidental we are."
+  },
+  "practice": {
+   "title": "The hole and the rim",
+   "mins": 3,
+   "say": "Press one finger slowly into a ball of atta dough or soft clay, and stop. Look at the dent. Now look at the dough round the dent, which has risen. Nothing was added and nothing was taken away. Take five slow breaths, and on each breath in, feel your chest rise, and notice your belly or back make room. Then think of one thing that ended for you this year. Without deciding if it was good or bad, see if you can name one thing that had room to begin because of it.",
+   "kid": "Press one finger slowly into a ball of dough. Look at the dent. Look at the dough that rose round it. Nothing was added or lost. Take five slow breaths. Think of one thing that ended for you this year. Did anything have room to begin because of it?"
+  },
+  "ask": [
+   "If you had been a small mammal on the day of the impact, would you have called it the beginning of anything?",
+   "Is there any event that is only a loss, from every side? How would you check?",
+   "The Earth trades material with the sky every day. Where would you draw the edge of the Earth?"
+  ],
+  "art": "A round crater lake seen from above with green water and a wooded rim, and faintly over it the outline of a pressed thumbprint in dough with its raised edge."
+ },
+ "open_questions": [
+  {
+   "q": "How much of the extinction 6.6 crore years ago was caused by the asteroid, and how much by the Deccan volcanoes?",
+   "why_open": "Both happened within the same few lakh years. Rocks that old can be dated only to within some tens of thousands of years, so the exact order of the largest eruptions, the impact and the dying is hard to fix. Better dating of the lava in India is under way."
+  },
+  {
+   "q": "Is anything alive in the oceans of Europa, Enceladus or Titan?",
+   "why_open": "The oceans appear to have water, chemicals and energy. Only one example of life is known, so nobody can say how often life begins where these meet. Spacecraft now travelling will measure the conditions, and none of them can yet sample the water directly."
+  },
+  {
+   "q": "Where did the Earth's water come from?",
+   "why_open": "Comets like 67P do not match the seas, carbon-rich asteroids match better, and the Earth's own building rock may have held water from the start. The shares are not agreed."
+  },
+  {
+   "q": "How did the two moons of Mars form?",
+   "why_open": "Their look says captured asteroids and their neat circular paths say impact wreckage. A returned sample of Phobos should tell which, and none has been collected yet."
+  },
+  {
+   "q": "How many asteroids between 50 and 300 metres wide cross the Earth's path, and where are they?",
+   "why_open": "Bodies of this size could destroy a city or a region, and they are faint. Most have not yet been found. New survey telescopes on the ground and in space are being built to count them."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, say where science runs out, India first, women and underdogs credited"
+  ],
+  "science": [
+   "NASA and ESA mission pages for Galileo, Cassini-Huygens, Voyager, Rosetta, JUICE, Europa Clipper, Dragonfly, OSIRIS-REx, DART and Hera, and JAXA pages for Hayabusa2 and MMX",
+   "Kivelson and others on Ganymede's magnetic field (1996) and on the induced field of Europa (Science, 2000)",
+   "Peale, Cassen and Reynolds, 'Melting of Io by Tidal Dissipation', Science, 1979, and Linda Morabito's account of finding Io's plume",
+   "Altwegg and others on the heavy hydrogen of comet 67P's water (Science, 2015)",
+   "Reports on the Ryugu and Bennu samples (2022 to 2025)",
+   "Alvarez, Alvarez, Asaro and Michel, 'Extraterrestrial Cause for the Cretaceous-Tertiary Extinction', Science, 1980",
+   "Hildebrand and others on the Chicxulub crater (Geology, 1991), and the reports of the 2016 drilling expedition",
+   "Hull and others, 'On impact and volcanism across the Cretaceous-Paleogene boundary', Science, 2020, and Gerta Keller's papers on the Deccan Traps",
+   "Geological Survey of India and published studies on Lonar crater, including its dating, and reports on the lake turning pink in 2020",
+   "Indian Institute of Astrophysics records of Norman Pogson's asteroid discoveries at Madras and of asteroid Ramanujan found at Kavalur",
+   "Varahamihira, Brihat Samhita, the chapter on comets (Ketuchara), and Aristotle, Meteorology, Book 1",
+   "Tycho Brahe's measurements of the comet of 1577, and Edmond Halley, 'A Synopsis of the Astronomy of Comets', 1705",
+   "NASA Center for Near Earth Object Studies counts and close-approach tables"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation uses a marble: keep marbles away from children under 5, and make sure nobody's face is over the tray when the marble is dropped. Drops are made standing on the floor from no higher than the child can reach, with no climbing on chairs. Use old flour that is past eating, fine sand or kolam powder, and do not eat it afterwards: it can go to the compost or be kept for kolam. Flour dust can make some people cough, so pour gently. Never look at the Sun. No flame, no hot water, no mains electricity. The extinction is told factually and without fear. Living beings are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined, and the Lonasura tradition is told as a tradition.",
+  "main_investigation": "The Double Drop Crater Test. The child fills a steel tray or deep plate with old flour, rice flour or fine dry sand to a depth of about 3 centimetres, smooths it level with a ruler without pressing down, and dusts a thin layer of turmeric or other coloured powder on top. A measuring tape is taped upright to a wall or table leg beside the tray. First the child drops a marble from 25 centimetres above the surface, lifts it out gently, and measures the crater's width from rim top to rim top. Then the child guesses: from 50 centimetres, twice as high, will the crater be twice as wide? And from 100 centimetres? The child says why. The marble is dropped three times from each of 25, 50 and 100 centimetres, because one drop can be a fluke. The surface is smoothed and dusted again between drops, and each width is written in a table. Expected: the crater should get wider with height, but by much less than double. Each doubling of the height should add roughly a fifth to a third to the width. Every crater should be round, with a raised rim and a ring or rays of white flour thrown over the yellow. Part 2: the child drops the marble at a slant by rolling it off a tilted book held at 50 centimetres, and guesses the crater's shape first. It should still be nearly round. Part 3: the child drops a second ball of about the same size and different weight, such as a ball of clay or dough, from 50 centimetres and compares. The lighter ball should make a smaller crater. Last, the child presses the rim back into one crater and sees that it fills the hole. About 30 minutes. The child does not know beforehand how the width grows. Backup: if the craters collapse or the marble buries itself, the flour is too loose or too deep, so use 2 centimetres, or switch to fine sand or rava. If the differences are too small to measure with a ruler, use a larger, heavier ball such as a steel ball bearing or a round lemon in a deeper tray, or measure across with a strip of paper and mark it.",
+  "verify": [
+   "Moon counts in 2025: Saturn 274, Jupiter about 95 to 97, total above 400.",
+   "Ganymede 5,268 km, Mercury 4,879 km, Ganymede under half Mercury's mass; magnetic field found by Galileo in 1996 by Margaret Kivelson's team; JUICE launch April 2023.",
+   "Io, Europa and Ganymede's 4 to 2 to 1 step; Peale, Cassen and Reynolds's paper in March 1979; Linda Morabito's discovery days later; plume about 300 km high; 'hundreds' of active volcanoes on Io.",
+   "Europa 3,122 km, surface about minus 160 degrees Celsius, ice 15 to 25 km, ocean 60 to 150 km, about twice the Earth's ocean water; Europa Clipper launch October 2024, arrival 2030, about 50 flybys.",
+   "Jupiter's field at Europa changing about every 5.5 hours (the synodic period is about 11 hours, so check the wording); Kivelson and others, 2000.",
+   "Titan 5,150 km, found by Huygens in 1655; Kuiper 1944; pressure about 1.5 times the Earth's; minus 179 degrees Celsius; Huygens landing on 14 January 2005, descent about 2.5 hours; Dragonfly launch planned 2028; the flying-by-flapping claim.",
+   "Kraken Mare's size compared with the Caspian Sea; wave heights of a few millimetres; large, slow raindrops; McKay and Smith 2005.",
+   "Triton's backward path; Phobos about 22 km; MMX plans.",
+   "Ceres found on 1 January 1801 by Piazzi, about 940 km, about a third of the belt's mass; belt about 3% of the Moon's mass; more than ten lakh (1 million) asteroids known.",
+   "Norman Pogson's asteroid discoveries at Madras and the naming of Asia (1861); R. Rajamohan's 1988 discovery at Kavalur of the asteroid named Ramanujan.",
+   "Hayabusa2: about 5 grams from Ryugu, December 2020; OSIRIS-REx: about 120 grams from Bennu, September 2023; amino acids in both; all five nucleobases in the Bennu sample (reported 2025); Murchison 1969; Psyche launch October 2023.",
+   "Kuiper belt 30 to 50 times the Earth-Sun distance, first object beyond Pluto found 1992; Halley's 76 years and 2061; Halley's nucleus about 15 km.",
+   "Varahamihira's comet chapter (name Ketuchara, his naming of Garga and Parashara as sources) and his date; Aristotle's Meteorology Book 1 on comets; Tycho's 1577 parallax result; Halley 1705 and the 1758 return; the Chinese record of 240 BCE.",
+   "Rosetta's arrival August 2014, Philae's landing 12 November 2014 and its bounces; comet 67P's heavy hydrogen about three times the Earth's; Earth's seas about 1 in 6,400.",
+   "Tens of tonnes of space dust each day; Chelyabinsk 15 February 2013: about 20 metres, about 30 km up, about 1,500 hurt; Tunguska 1908, about 2,000 square km; rates for 20 metre and 1 km bodies.",
+   "Lonar: 1.8 km wide, body perhaps 60 metres, age estimates from about 35,000 to about 5,70,000 years, in Buldhana district; drilling results; pink colour in June 2020 and its cause; the Lonasura tradition and the Daitya Sudan temple.",
+   "Typical impact speed about 20 km per second; crater 10 to 20 times the body's width.",
+   "Dinosaurs for more than 16 crore years; extinction 6.6 crore (66 million) years ago; Gubbio clay about 1 cm, iridium about 30 times; the 1980 paper and the 10 km estimate; more than 100 sites.",
+   "Chicxulub: Camargo and Penfield 1978, Hildebrand 1991, about 180 km wide; the 2016 drilling co-led by Joanna Morgan and the 10 km uplift; the Maya origin of the name.",
+   "About three-quarters of species lost; the fern spore spike; birds as surviving dinosaurs.",
+   "Deccan Traps: about 5 lakh square km, more than 2 km thick; dinosaur eggs between flows in Gujarat and Madhya Pradesh; the 2020 Science review; Gerta Keller's position; the triggered-eruption proposal.",
+   "More than 38,000 near-Earth asteroids known; more than 9 in 10 of those over 1 km found; DART on 26 September 2022, Dimorphos about 160 metres, 11 hours 55 minutes shortened by about 32 minutes; Apophis about 340 metres, 13 April 2029, about 32,000 km; Hera launch October 2024.",
+   "Ida's moon Dactyl (1993, about 1.5 km); Ceres's changing labels; Alan Stern's view of the word planet.",
+   "Agreed items: Enceladus's jets (2005); the Moon receding 3.8 cm a year; Martian meteorites matched to Viking's 1976 air measurements; 'Oumuamua 2017, Borisov 2019 and a third interstellar visitor in 2025.",
+   "Challenging items: the Shiva crater proposal by Sankar Chatterjee and the objections to it; Raup and Sepkoski 1984 and the Nemesis idea.",
+   "Tao Te Ching 58, Coomaraswamy's 1918 essay on Nataraja and Udana 1.1 to 1.3: check each paraphrase against a trusted source. Stephen Jay Gould, 'Wonderful Life', 1989.",
+   "Expected results of the Double Drop Crater Test in real flour and sand, including how much the width grows for each doubling of height and whether a slanted drop at this speed stays nearly round."
+  ],
+  "flashcard_words": [
+   "moon", "natural satellite", "planet", "orbit", "magnetic field", "magnetometer", "core", "aurora", "gravity", "tidal heating", "volcano", "ice shell", "ocean", "induction", "conduct", "atmosphere", "nitrogen", "methane", "radar", "asteroid", "asteroid belt", "dwarf planet", "sample-return mission", "amino acid", "protein", "molecule", "DNA", "comet", "Kuiper belt", "Oort cloud", "deuterium", "meteoroid", "meteor", "meteorite", "crater", "rim", "energy", "energy of motion", "impact", "iridium", "fossil", "dinosaur", "mammal", "species", "mass extinction", "shocked quartz", "lava", "Deccan Traps", "carbon dioxide", "planetary defence", "microbe"
+  ]
+ }
+}

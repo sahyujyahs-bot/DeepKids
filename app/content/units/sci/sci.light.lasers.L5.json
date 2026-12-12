@@ -1,0 +1,624 @@
+{
+ "id": "sci.light.lasers.L5",
+ "title": "Lasers and masers: how atoms are made to store energy and release it in step, and how that light heals, builds and is used in war",
+ "level": 5,
+ "summary": {
+  "text": "A laser can mend the back of a living eye without cutting the front, and a laser can also guide a bomb. How does one kind of light do both? In this lesson you shake a rope and find that only certain waves fit between its two ends, which is how a laser's mirrors choose its light. You learn how atoms are lifted to a waiting step and made to let go together, and how the maser did this with microwaves before the laser did it with light. Then you follow lasers into hospitals, factories and armies, and meet the arguments about how they should be used.",
+  "art": "A child shaking one end of a rope tied to a door handle so that it stands in two steady loops, and above the rope a small drawing of a laser tube with a mirror at each end and a wave standing between them."
+ },
+ "intro": {
+  "hook": "Push a child on a swing. If you push at any moment you like, the swing jerks about and goes nowhere. If you push each time the swing comes back to you, small pushes build a big swing. Why does the timing matter more than the strength?",
+  "text": "The swing has its own beat, and only pushes that fit the beat add up. A laser is built on the same fact. The lesson 'Lasers: light of one colour with its waves in step' tells what laser light is. This lesson asks how it is made. Atoms must be loaded with energy, held on a waiting step, and made to release it in time with a wave that is already passing. And the wave must fit the space between two mirrors, as a push must fit a swing. Today you find the fitting waves of a rope with your own arm.",
+  "art": "A girl pushing a younger boy on a playground swing, with small arrows marking each push at the same point of the swing's path."
+ },
+ "outcomes": [
+  "I can explain why a laser needs more atoms on an upper energy level than on a lower one, and why two levels alone cannot do this.",
+  "I can describe how a third, waiting level lets a pump load the atoms.",
+  "I can say what a maser is, how the first one worked, and what masers are used for today.",
+  "I can explain how the gap between two mirrors chooses which waves build up, using the fitting waves of a rope.",
+  "I can tell power from energy, and explain why a short pulse or a small spot makes the same light do more.",
+  "I can explain why a doctor or an engineer chooses a laser of a particular wavelength for a particular job.",
+  "I can describe two uses of lasers in war, one kind of laser weapon that is banned, and one argument on each side about laser weapons."
+ ],
+ "explanations": [
+  {
+   "concept": "An excited atom can give out its light on its own, or be set off by a passing wave",
+   "status": "defined",
+   "definition": "Spontaneous emission is an excited atom giving out light by itself, at a moment and in a direction nobody can predict. Stimulated emission is an excited atom being set off by a passing light wave, and giving out a wave that matches it exactly.",
+   "description": "An electron in an atom can hold only certain amounts of energy, called energy levels, like the steps of a ladder. An atom whose electron sits on a higher step is called excited. Left alone, the electron drops, usually within about ten billionths of a second, and the atom gives out a small portion of light. This is spontaneous emission. It is how lamps and stars shine. In 1917 Albert Einstein showed by reasoning that there must be a second way. If a wave of exactly the right wavelength passes an excited atom, it sets the atom off. The new light matches the passing wave in wavelength, direction and step. This is stimulated emission. One wave goes in, and two identical waves come out.",
+   "examples": [
+    "A tube light glows by spontaneous emission: each atom lets go at its own moment, in its own direction.",
+    "Stimulated emission is like the push that fits a swing: it adds to a motion that is already there.",
+    "Physicists use the word energy for a number that stays the same through every change. Science has no final answer to what energy is."
+   ],
+   "perspectives": [],
+   "one_view": "Both kinds of emission have been measured many times, and every laser depends on them.",
+   "art": "Two small panels: an excited atom sending a wavy arrow off in a random direction, and an excited atom with one wave arriving and two matching waves leaving side by side.",
+   "context": "This card recalls the two ways an excited atom gives out light. The whole lesson builds on the second way."
+  },
+  {
+   "concept": "The same wave that sets off an excited atom is swallowed by an unexcited one",
+   "status": "defined",
+   "definition": "Absorption is an atom on a lower energy level taking in a portion of light and rising to a higher level. Light is amplified, or made stronger, only if stimulated emission happens more often than absorption.",
+   "description": "A passing wave meets two kinds of atom. An excited atom adds a copy to the wave. An atom on the lower step does the opposite. It takes in the wave's energy and climbs. This is absorption. Einstein's sums gave a surprising rule: for one atom, the two events are equally likely. So what happens to the wave depends only on a head count. If more atoms are on the lower step, the wave is eaten faster than it is fed, and it fades. If more atoms are on the upper step, the wave grows. In any ordinary material, nearly all atoms sit on the lowest step. That is why light fades as it passes through things and never grows.",
+   "examples": [
+    "Light passing through tinted glass comes out weaker. No ordinary material makes it come out stronger.",
+    "At room temperature, for a step that gives visible light, far fewer than one atom in a crore crore is excited.",
+    "Having more atoms on the upper step than the lower is called a population inversion, because the usual head count is turned upside down."
+   ],
+   "perspectives": [],
+   "one_view": "The balance between absorption and stimulated emission is measured physics with no competing account.",
+   "art": "A wave crossing two boxes of atoms: in the first box most atoms are low and the wave shrinks, and in the second most atoms are high and the wave grows.",
+   "context": "This card shows why light normally fades in matter, and what head count of atoms is needed to make it grow."
+  },
+  {
+   "concept": "With only two levels, pumping harder can never win",
+   "status": "defined",
+   "definition": "Pumping is feeding energy into atoms to lift them to a higher level. In a system with only two levels, pumping with light can lift at most half of the atoms.",
+   "description": "To get more atoms on the upper step, energy must be fed in. This is called pumping. The simple plan is to shine strong light of the right wavelength. Atoms on the lower step absorb it and climb. But the same pump light also sets off the atoms that have already climbed, and sends them back down. As the upper step fills, the two events come closer to balance. When half the atoms are up and half are down, the pump lifts and drops them equally fast. However bright the pump, the count never passes half. A wave passing through then neither grows nor fades. For about thirty years after Einstein, this made stimulated emission look like a curiosity with no use.",
+   "examples": [
+    "It is like filling a bucket with a mug that also scoops water out each time: the level settles at half.",
+    "In 1928 Rudolf Ladenburg in Berlin found the first laboratory sign of stimulated emission in glowing neon gas, and did not try to make light grow.",
+    "In 1939 the Soviet physicist Valentin Fabrikant proposed that a medium with more atoms up than down would amplify light. Few people noticed."
+   ],
+   "perspectives": [],
+   "one_view": "That two levels cannot be inverted by steady light follows directly from the equal chances of absorption and stimulated emission.",
+   "art": "A two-step ladder with ten atoms, five on each step, and a bright lamp shining on them with equal arrows going up and down.",
+   "context": "This card shows the obstacle that held lasers back: with two levels, the pump undoes its own work."
+  },
+  {
+   "concept": "A third, waiting level solves it: pump to one step, and collect on another",
+   "status": "defined",
+   "definition": "In a three-level system the pump lifts atoms to a high level, they fall quickly to a middle level where they stay unusually long, and the laser light comes from the drop out of that middle level.",
+   "description": "The way out is to use three steps. The pump lifts atoms from the bottom step to the top one. From the top, the atoms fall almost at once to a middle step, giving their spare energy to the material as heat. The middle step is special. An electron stays there thousands or lakhs of times longer than on an ordinary step. Such a step is called metastable. The pump light does not match the drop from the middle step, so it cannot knock those atoms down. Atoms pile up there. Soon the middle step holds more atoms than the bottom. Now a wave that matches the middle-to-bottom drop grows. Nikolai Basov and Alexander Prokhorov in Moscow proposed this in 1955, and Nicolaas Bloembergen at Harvard developed it in 1956.",
+   "examples": [
+    "In a ruby crystal, chromium atoms wait on the metastable step for about 3 thousandths of a second, which is very long for an atom.",
+    "The mug that fills the bucket now pours into a second bucket that has no mug of its own.",
+    "Many lasers add a fourth step, so that the lower laser step empties quickly. They need far less pumping."
+   ],
+   "perspectives": [],
+   "one_view": "Three-level and four-level pumping are standard, tested designs used in almost every laser.",
+   "art": "A three-step ladder: a thick arrow labelled 'pump' from bottom to top, a short quick arrow from top to a middle step crowded with atoms, and a red wavy arrow from the middle step to the bottom.",
+   "context": "This card gives the trick that makes lasers possible: a separate waiting level that the pump cannot empty."
+  },
+  {
+   "concept": "The maser came first, and used microwaves from ammonia molecules",
+   "status": "defined",
+   "definition": "A maser is a device that amplifies microwaves by stimulated emission. The word comes from 'microwave amplification by stimulated emission of radiation'.",
+   "description": "The first working device did not use light at all. Microwaves are electromagnetic waves a few millimetres to a few centimetres long, the kind used in radar. In 1951 the American physicist Charles Townes, who had worked on wartime radar, thought of a way to get an inverted head count without any pump. Ammonia molecules can sit on an upper or a lower energy level. An electric field bends the paths of the two kinds differently. Townes sent a thin stream of ammonia through such a field and steered only the upper-level molecules into a metal box. In 1954, with James Gordon and Herbert Zeiger, he made it work. The box gave out steady microwaves 1.25 centimetres long. They called it a maser.",
+   "examples": [
+    "The first maser gave about ten billionths of a watt, far too little to heat anything, and it was the steadiest wave anyone had made.",
+    "Basov and Prokhorov in Moscow worked out the same idea independently. The three shared the Nobel Prize in 1964.",
+    "Two senior colleagues had asked Townes to stop the project as a waste of money, as the first lasers lesson tells."
+   ],
+   "perspectives": [],
+   "one_view": "The dates and the working of the ammonia maser are well recorded.",
+   "art": "A stream of small molecules passing between four charged rods, with the upper-level molecules steered into a metal box and the others fanning away, and a smooth wave leaving the box.",
+   "context": "This card tells how the first stimulated-emission device worked: by sorting molecules, with microwaves and not light."
+  },
+  {
+   "concept": "Masers became the world's steadiest clocks and most sensitive radio ears",
+   "status": "defined",
+   "definition": "A maser's wave keeps time so steadily that it can serve as a clock, and a maser amplifier adds very little noise of its own to a faint radio signal.",
+   "description": "A maser's wave swings at a rate set by the molecule or atom itself, and atoms of one kind are all alike. So a maser makes a very steady beat, and a steady beat is a clock. The hydrogen maser, built in 1960 by Norman Ramsey, Daniel Kleppner and Mark Goldenberg, would gain or lose about one second in several million years. Masers also amplify. A ruby maser cooled close to the coldest possible temperature can make a faint radio whisper stronger while adding almost no hiss. Such masers received the first television pictures relayed by satellite, and signals from spacecraft far past Mars.",
+   "examples": [
+    "Europe's Galileo navigation satellites each carry hydrogen maser clocks. A satellite clock that is wrong by a millionth of a second puts your position wrong by about 300 metres.",
+    "Radio telescopes on different continents each record the sky beside a hydrogen maser clock, so that their recordings can be lined up later. That is how the first picture of a black hole's shadow was made in 2019.",
+    "Clouds of water and other molecules in space act as natural masers, as the first lasers lesson tells."
+   ],
+   "perspectives": [],
+   "one_view": "These uses are engineering in daily service.",
+   "art": "A navigation satellite above the Earth with a small clock face on it, and on the ground three radio dishes on different continents, each with a small clock box beside it.",
+   "context": "This card shows what masers are for: keeping time and hearing very faint radio signals."
+  },
+  {
+   "concept": "The first laser used a ruby, a flash lamp and the three-level trick",
+   "status": "defined",
+   "definition": "A laser is a device that amplifies light by stimulated emission. The first, built in 1960, used a rod of ruby pumped by a flash lamp, and gave red light of 694 nanometres.",
+   "description": "Light waves are about twenty thousand times shorter than the first maser's microwaves, and that made the step much harder. Excited atoms give out their light by themselves far more quickly at short wavelengths, so the pump must work much harder. In 1958 Townes and Arthur Schawlow published a design. A student, Gordon Gould, had written a similar one in his notebook in 1957 and coined the word laser. Many laboratories raced. On 16 May 1960 Theodore Maiman, at a company laboratory in California, won with the simplest device. It was a rod of pink ruby the size of a fingertip, with silvered ends, inside a coiled photographer's flash lamp. The flash pumped the chromium atoms in the ruby, and they collected on their metastable step.",
+   "examples": [
+    "A nanometre is a millionth of a millimetre. Ruby's laser light, at 694 nanometres, is deep red.",
+    "Experts had calculated that ruby would not work as a three-level laser. Maiman measured the ruby himself and found their figures wrong.",
+    "A leading journal turned down Maiman's first report. He published a short note elsewhere."
+   ],
+   "perspectives": [],
+   "one_view": "The ruby laser's working is agreed. Who deserves credit for inventing the laser is disputed, and the first lasers lesson gives the three answers.",
+   "art": "A small pink rod with shiny ends inside a spiral glass flash lamp, with green arrows going from the lamp into the rod and a thin red beam leaving one end.",
+   "context": "This card shows the three-level idea at work in the first laser, and why light was harder than microwaves."
+  },
+  {
+   "concept": "The space between the two mirrors chooses which waves build up",
+   "status": "defined",
+   "definition": "A resonant cavity is the space between a laser's two mirrors. Only a wave for which a whole number of half-wavelengths fits exactly between the mirrors builds up there.",
+   "description": "A laser has a mirror at each end, and the light runs back and forth between them, growing on each pass. The mirrors do a second job. A wave that returns from a round trip must fall exactly in step with itself. If it does, each trip adds to the last, like a push that fits a swing. If it returns even a little out of step, the trips cancel one another. A wave fits only when a whole number of half-waves spans the gap between the mirrors. The same thing happens on a rope held at both ends. It will stand steady in one loop, two loops or three, and in nothing in between. The space between a laser's mirrors is called a resonant cavity.",
+   "examples": [
+    "In a cavity 30 centimetres long, a red wave of 600 nanometres fits with about ten lakh half-waves. A wave with ten lakh and a half does not survive.",
+    "A veena or guitar string gives one note for the same reason: only waves that fit the string's length last.",
+    "One of the two mirrors lets a small share of the light through, a few parts in a hundred, and that share is the beam."
+   ],
+   "perspectives": [],
+   "one_view": "Standing waves between two ends are measured on strings, in air columns and in laser cavities, and the rule of whole half-waves holds for all.",
+   "art": "A tube with a mirror at each end and a wave standing between them in neat loops, and below it a rope tied to a door handle standing in three loops.",
+   "context": "This card explains the second job of a laser's mirrors: they keep only the waves that fit the gap."
+  },
+  {
+   "concept": "What a laser is made of sets its wavelength, so there are many kinds",
+   "status": "defined",
+   "definition": "The gain medium is the material inside a laser whose atoms or molecules are pumped and give the stimulated emission. Its energy levels set the laser's wavelength.",
+   "description": "The material that is pumped is called the gain medium. Each material has its own energy steps, so each gives its own wavelength. Engineers choose the medium for the job. A gas of helium and neon gives a gentle red beam. Ali Javan, born in Tehran, built the first one in 1960 with William Bennett and Donald Herriott. Carbon dioxide gas gives strong infrared light at 10,600 nanometres, which our eyes cannot see. C. Kumar N. Patel, born in Baramati in Maharashtra, invented this laser in 1964, and it became the main laser for cutting. A crystal holding the element neodymium gives infrared at 1,064 nanometres. A gas mixture called an excimer gives ultraviolet, at 193 nanometres.",
+   "examples": [
+    "The carbon dioxide laser uses the bending and stretching of whole molecules, and not the steps of single electrons.",
+    "A fibre laser has its gain medium inside a thin glass fibre many metres long, coiled up, which lets it shed heat easily.",
+    "At the Raja Ramanna Centre for Advanced Technology in Indore, scientists and engineers design and build lasers of many of these kinds."
+   ],
+   "perspectives": [],
+   "one_view": "The wavelengths of these lasers are measured and listed, and follow from the energy levels of each medium.",
+   "art": "A ruler of wavelengths from ultraviolet to infrared with four small lasers placed along it: excimer at 193, helium-neon at 633, neodymium at 1,064 and carbon dioxide at 10,600 nanometres.",
+   "context": "This card shows why lasers come in many kinds: the material inside decides the wavelength."
+  },
+  {
+   "concept": "The most common laser is a chip smaller than a grain of salt",
+   "status": "defined",
+   "definition": "A diode laser is a laser whose gain medium is a tiny piece of semiconductor, pumped directly by an electric current.",
+   "description": "Most lasers in the world are neither tubes nor rods. They are diode lasers. A semiconductor is a material, such as the one in LED lamps, that gives out light when an electric current drives electrons across a junction inside it. In a diode laser the junction is the gain medium, the current is the pump, and the polished ends of the chip are the mirrors. The whole laser can be smaller than a grain of salt. Diode lasers were first made in 1962, by teams led by Robert Hall and others, and worked only when very cold. By 1970 they ran at room temperature. They turn about half of their electricity into light, which is far better than most other lasers.",
+   "examples": [
+    "A diode laser at one end of a glass fibre sends the pulses that carry the internet, as the lesson 'Light carries messages' tells.",
+    "Diode lasers read discs, print pages in laser printers and measure distance in some phone cameras.",
+    "Rows of diode lasers are now used as the pump for bigger lasers, in place of flash lamps."
+   ],
+   "perspectives": [],
+   "one_view": "Diode lasers are made in the crores each year, and how they work is settled.",
+   "art": "A fingertip with a grain of salt and a tiny dark chip beside it, and a magnified view of the chip with a current arrow going in and a small beam leaving its edge.",
+   "context": "This card introduces the diode laser, the small, efficient kind found in fibre links, printers and disc players."
+  },
+  {
+   "concept": "Power is energy per second, so a short pulse and a small spot make the same light do more",
+   "status": "defined",
+   "definition": "Energy is measured in joules. Power is how fast energy is delivered, measured in watts. One watt is one joule each second.",
+   "description": "Two numbers describe how strong a laser is. Energy, counted in joules, says how much. Power, counted in watts, says how fast. One joule delivered over one second is one watt. The same joule delivered in a billionth of a second is a hundred crore watts, for that instant. So a laser can store energy slowly on its waiting step and release it in a very short pulse. Area matters too. A lens can focus a laser beam to a spot thinner than a hair, because the waves are in step and travel together. The same power on a smaller spot heats that spot far more. This is why even a small laser is never pointed at an eye, a person or any other animal.",
+   "examples": [
+    "A toy laser pointer gives under 5 thousandths of a watt. A factory cutting laser gives from 1,000 to more than 10,000 watts. An LED bulb uses about 9 watts.",
+    "The eye's own lens focuses a laser beam to a tiny spot on the retina, which is why a weak laser can harm an eye when a bright torch does not.",
+    "The first lasers lesson tells how Donna Strickland and Gérard Mourou made very short pulses far more powerful."
+   ],
+   "perspectives": [],
+   "one_view": "Energy, power and their units are defined by agreement and used the same way everywhere.",
+   "art": "Two bars of equal area: one long and low labelled '1 joule in 1 second', one very thin and very tall labelled '1 joule in a billionth of a second'.",
+   "context": "This card separates energy from power, and shows why short pulses and small spots make laser light so effective."
+  },
+  {
+   "concept": "Even a laser beam spreads, and a wider beam spreads less",
+   "status": "defined",
+   "definition": "Diffraction is the spreading of any wave after it passes through an opening. The narrower the opening compared with the wavelength, the more the wave spreads.",
+   "description": "A laser beam looks perfectly straight, and still it widens as it travels. Every wave that leaves an opening spreads out, and this is called diffraction. The rule runs against what you might guess. A beam that starts narrow spreads quickly. A beam that starts wide spreads slowly. So to keep a beam small far away, engineers first make it wide with a telescope used backwards. Astronomers fire laser pulses at mirrors that astronauts and landers left on the Moon, to time the echo. The beam leaves the Earth through a large telescope. By the time it reaches the Moon, about 3,84,000 kilometres away, it is still several kilometres wide.",
+   "examples": [
+    "A pointer's beam about 1 millimetre wide grows to about a metre wide after 1 kilometre.",
+    "India's Vikram lander on the Moon carries a small set of mirrors from NASA. In December 2023 a spacecraft orbiting the Moon bounced laser light off it.",
+    "Of the many light portions in each pulse sent to the Moon, often only one or a few come back into the telescope."
+   ],
+   "perspectives": [],
+   "one_view": "Diffraction is measured for water waves, sound and light, and sets a limit that no lens or mirror can remove.",
+   "art": "Two beams leaving the Earth towards the Moon: a thin one that fans out widely, and a wide one that stays nearly the same width.",
+   "context": "This card shows that a laser beam is not perfectly straight, and why a wide beam is used to reach far."
+  },
+  {
+   "concept": "In medicine, light can pass through clear parts of the eye and do its work at the back",
+   "status": "defined",
+   "definition": "The retina is the layer of light-sensing cells at the back of the eye. A laser can treat the retina through the clear front of the eye, without a cut.",
+   "description": "The front of the eye is clear, and visible light passes through it. The retina at the back absorbs light. So a laser beam of visible light can enter a living eye and deliver its energy only where it is absorbed. In 1961, a year after the first laser, doctors in New York used a ruby laser on a growth on a patient's retina. Today the commonest use is for people with diabetes. High blood sugar can damage the tiny blood vessels of the retina, and they leak or grow wildly. A doctor places hundreds of tiny green laser spots on the outer retina. Each spot makes a small burn that seals leaks and calms the growth, and saves the sharp sight at the centre.",
+   "examples": [
+    "About 10 crore people in India live with diabetes, by a national survey published in 2023, so this treatment is needed in every district.",
+    "Aravind Eye Hospital began in Madurai in 1976, founded by Dr. G. Venkataswamy with Dr. G. Natchiar and others of his family. Hospitals of this kind treat many patients at low cost or free.",
+    "A torn retina can be 'spot-welded' back to the wall of the eye with a ring of laser spots."
+   ],
+   "perspectives": [],
+   "one_view": "Laser treatment of the retina has been tested in large trials since the 1970s and is standard care.",
+   "art": "A side view of an eye with a green beam passing through the clear front and lens and ending as a row of small dots on the retina at the back.",
+   "context": "This card shows the first medical idea: send the light through what is clear and let it act where it is absorbed."
+  },
+  {
+   "concept": "Doctors pick the wavelength that the target soaks up and its neighbours do not",
+   "status": "defined",
+   "definition": "Different tissues of the body absorb different wavelengths. A laser's wavelength is chosen so that its energy is taken up in the part to be treated and passes through, or stops short of, the rest.",
+   "description": "Each part of the body absorbs some wavelengths strongly and others hardly at all. Choosing the wavelength is choosing where the energy goes. Ultraviolet light at 193 nanometres is absorbed by the cornea, the clear window of the eye, within a layer far thinner than a hair. In 1981 Rangaswamy Srinivasan, who had studied in Chennai, found with Samuel Blum and James Wynne that such pulses remove tissue cleanly without burning what lies beside it. This led to operations that reshape the cornea so that a person can see without spectacles. Each pulse removes about a quarter of a thousandth of a millimetre. The American eye doctor Patricia Bath invented a laser tool for removing cataracts, a clouding of the eye's lens, and patented it in 1988.",
+   "examples": [
+    "Srinivasan's team first tried the ultraviolet laser on leftover turkey from a festival dinner, and saw a clean cut with no charring.",
+    "Mani Lal Bhaumik, born in a village in West Bengal, helped develop the excimer laser in the 1970s.",
+    "Infrared laser light sent down a thin glass fibre breaks kidney stones into sand, with no cut in the skin."
+   ],
+   "perspectives": [],
+   "one_view": "Which tissue absorbs which wavelength is measured, and these treatments are in everyday use.",
+   "art": "Three beams of different colours arriving at a cross-section of an eye: an ultraviolet beam stopping at the very front surface, a green beam reaching the retina, and an infrared beam stopping in the middle.",
+   "context": "This card gives the rule behind laser medicine: match the wavelength to the tissue you want to treat."
+  },
+  {
+   "concept": "In industry, lasers cut, join, mark and print things too fine for any blade",
+   "status": "defined",
+   "definition": "A focused laser beam can melt or turn to vapour a very small, exactly placed spot of material, with nothing touching the workpiece.",
+   "description": "A blade wears out, pushes on what it cuts and cannot be thinner than itself. A focused laser beam has none of these limits. Moved by a computer, it cuts steel plate for car bodies, and cloth and leather for clothes and shoes. It welds the cases of phone batteries. In Surat in Gujarat, where most of the world's diamonds are cut and polished, lasers saw diamond, the hardest natural material. A laser also marks things without ink, such as the date on a medicine strip. And the finest work of all is printing computer chips. Ultraviolet laser light projects the pattern of the chip's wiring onto silicon, drawing lines far thinner than a wavelength of visible light.",
+   "examples": [
+    "Some machines build metal parts by melting metal powder with a laser, one thin layer on another. ISRO has test-fired a rocket engine made this way.",
+    "The newest chip printers use light of 13.5 nanometres, made by firing a laser at tiny droplets of molten tin.",
+    "A laser cutter's beam is usually invisible infrared, so the machine is closed in and has locked doors."
+   ],
+   "perspectives": [],
+   "one_view": "These are working industrial methods with no dispute about how they work.",
+   "art": "A workshop scene with a laser head above a steel sheet cutting a curved shape with a bright spot, and an inset of a medicine strip with a date marked on it.",
+   "context": "This card shows what the focused, exactly placed energy of a laser does in factories."
+  },
+  {
+   "concept": "Lasers are the finest rulers people have made",
+   "status": "defined",
+   "definition": "Because a laser's wavelength is exactly known and its waves are in step, distances can be measured by timing pulses or by counting waves.",
+   "description": "A laser measures in two ways. The first is timing. Send a short pulse, time its echo, and the speed of light gives the distance. An aircraft that fires lakhs of pulses a second at the ground can map every bump of the land below, even through gaps between leaves. The method is called lidar. The second way counts waves. Split a beam in two, send the halves along two paths, and bring them together. If one path changes by even a small part of a wavelength, the brightness of the joined beam changes. The LIGO detectors in the United States use this over arms 4 kilometres long. In 2015 they sensed a change far smaller than the centre of an atom, made by a ripple in space from two colliding black holes.",
+   "examples": [
+    "In 2018 a lidar survey of forest in Guatemala showed tens of thousands of Maya buildings hidden under the trees.",
+    "A third detector, LIGO-India, is being built at Aundha in Hingoli district, Maharashtra.",
+    "Since 1983 the metre itself has been defined by how far light travels in a fixed fraction of a second."
+   ],
+   "perspectives": [],
+   "one_view": "Both methods are in daily use, and the 2015 detection has been repeated many times since.",
+   "art": "An aircraft firing a fan of thin lines down through a forest canopy to the ground, with the shape of hidden walls showing on a screen, and an inset of an L-shaped detector with two long arms.",
+   "context": "This card shows the laser as a measuring tool, from mapping land to sensing ripples in space."
+  },
+  {
+   "concept": "In war, lasers first served to find and to guide",
+   "status": "defined",
+   "definition": "A laser rangefinder measures the distance to a target by timing a pulse. A laser designator marks a target with an invisible spot that a bomb or missile steers towards.",
+   "description": "Armies took up the laser within a few years of 1960. The first uses were the measuring uses. A rangefinder times a pulse to give a gunner the distance to a target. A designator holds an invisible infrared spot on a target. A bomb with a sensor in its nose steers towards the reflected spot. Such bombs were first used in large numbers in 1972, in the war in Vietnam. One could destroy a bridge that hundreds of ordinary bombs had missed. Those who favour them say they hit what is aimed at, so fewer bombs fall on people nearby. Others answer that the aim is only as good as the choice of target, and that easier bombing can mean more bombing.",
+   "examples": [
+    "The idea of light as a weapon is very old. Later writers told that Archimedes set fire to Roman ships at Syracuse with mirrors, about 212 BCE. Historians doubt that it happened.",
+    "A verse in Act 2 of Kalidasa's play 'Abhijnanashakuntalam' speaks of the suryakanta, the sun-stone, which is cool to touch and gives out fire when another light strikes it.",
+    "The Greek mathematician Diocles, about 200 BCE, worked out the curve a mirror needs to bring sunlight to one point."
+   ],
+   "perspectives": [
+    {
+     "who": "Air forces and armies that use laser-guided weapons",
+     "explanation": "A guided bomb lands within a few metres of the marked spot. Fewer bombs are dropped, and fewer fall on homes beside the target."
+    },
+    {
+     "who": "Groups that count civilian deaths in wars, such as the International Committee of the Red Cross",
+     "explanation": "A weapon that hits exactly what is aimed at still kills the wrong people when the target was wrongly chosen. Accuracy of the weapon is not accuracy of the decision."
+    }
+   ],
+   "art": "A hillside with a soldier holding a tripod instrument pointed at a distant bridge, a dotted invisible line reaching the bridge, and a small scroll beside it showing a curved mirror focusing sunlight.",
+   "context": "This card tells how lasers first entered war, as tools for measuring and aiming, and gives two views of what accuracy achieves."
+  },
+  {
+   "concept": "Lasers that damage by their own heat now exist, and lasers made to blind people are banned",
+   "status": "debated",
+   "definition": "A directed-energy weapon is one that damages its target with a beam, such as a high-power laser, and not with a bullet or an explosion. Lasers designed to cause permanent blindness are banned by an international agreement of 1995.",
+   "description": "A laser strong enough to burn through metal at a distance took sixty years to make practical. Such lasers now exist, with powers of tens of thousands of watts. They are aimed mostly at small pilotless aircraft, called drones. The beam must stay on one spot for some seconds. Fog, rain, dust and smoke weaken it. Each shot uses only electricity, so it costs very little. One kind of laser weapon was stopped early. A laser can blind a person far more easily than it can burn metal. In 1995 countries agreed to ban lasers designed to blind people permanently. It is one of the few weapons banned before it was widely used. Whether laser weapons make the world safer is argued over.",
+   "examples": [
+    "In April 2025 India's defence research organisation, DRDO, reported that a 30,000 watt laser at Kurnool in Andhra Pradesh had brought down drones in a test.",
+    "The agreement is called Protocol IV of the Convention on Certain Conventional Weapons. More than 100 countries, India among them, have joined it.",
+    "In the 1980s, thousands of scientists in the United States signed a pledge not to take money for a planned shield of space lasers against missiles."
+   ],
+   "perspectives": [
+    {
+     "who": "Defence planners in countries that build laser weapons",
+     "explanation": "Cheap armed drones can be sent in swarms, and shooting each one down with a missile costs far more than the drone. A laser can stop them for the price of the electricity, and it carries no explosive that could fall on a town."
+    },
+    {
+     "who": "Arms-control groups, and scientists who refused weapons funding",
+     "explanation": "Every new weapon is soon copied and answered with another. A weapon that is cheap to fire may be fired more readily. Money and talent spent on it are taken from hospitals and schools."
+    },
+    {
+     "who": "The teaching of ahimsa, non-harm, in the Jain, Buddhist and Gandhian traditions",
+     "explanation": "The question is not which weapon harms least. Harm done to any living being is harm, and the work of a thinking person is to find ways that need no weapon."
+    }
+   ],
+   "art": "A truck with a boxy laser turret under a hazy sky and a small drone far above, and beside the scene a document with a crossed-out eye symbol on it.",
+   "context": "This card describes laser weapons as they are today, the one kind that is banned, and the open argument about building them."
+  },
+  {
+   "concept": "A laser can be made without atoms' steps, and even with a living cell",
+   "status": "defined",
+   "definition": "A free-electron laser gets its light from a beam of fast electrons shaken from side to side by magnets, and not from electrons dropping between energy levels in atoms.",
+   "description": "Must the gain medium be a set of atoms with steps? No. In a free-electron laser, electrons fly through a long row of magnets that shake them from side to side. A shaken electron gives out light. With enough distance the electrons bunch up and give out their light in step. Changing the electrons' speed changes the wavelength, down to X-rays. Such machines are kilometres long. They take pictures of molecules in less than a millionth of a millionth of a second. At the other end of the scale, in 2011 two researchers in Boston, Malte Gather and Seok-Hyun Yun, placed one living cell between two tiny mirrors. The cell had been given the gene for a green glowing protein, and they made the laser light.",
+   "examples": [
+    "The idea of the free-electron laser came from John Madey at Stanford University in 1971.",
+    "The cell in the 2011 experiment stayed alive after giving out laser pulses.",
+    "A laser of gamma rays, light with far more energy than X-rays, has been discussed for decades and has not been built."
+   ],
+   "perspectives": [],
+   "one_view": "Both devices have been built and measured. What matters for a laser is feeding energy in and getting light out in step, by whatever means.",
+   "art": "A long row of alternating magnets with a wiggling electron path between them and a bright beam at the end, and an inset of a single round cell glowing green between two tiny mirrors.",
+   "context": "This card widens the idea of a laser: the three needs can be met by free electrons, or by a living cell."
+  },
+  {
+   "concept": "Why does stimulated emission make an exact copy? The sums say it must, and the picture behind them is argued over",
+   "status": "idea",
+   "definition": "Portions of light are of a kind that tends to gather in the same state. The mathematics is settled, and what it means for what light 'is' has no final answer.",
+   "description": "Every card so far used one fact: the new light is an exact copy of the wave that set it off. Why exact? The sums of quantum physics, the physics of very small things, give a clear answer. Light comes in portions called photons. Photons are of a kind that gathers. The more photons there already are in one state, the more likely the next one is to join that state. The Bengali physicist Satyendra Nath Bose found the counting rule for such particles in 1924, in Dhaka, and sent it to Einstein. Particles of this kind are named bosons after him. But a photon also spreads like a wave. Science has no final picture that holds both the portion and the wave.",
+   "examples": [
+    "Electrons are the opposite kind. No two electrons in an atom can share one state, which is why atoms have their ladders of steps.",
+    "Bose's paper was first turned down by a journal. Einstein translated it into German himself and had it published.",
+    "In physics an 'observer' is anything that measures, such as a detector, and not a mind."
+   ],
+   "perspectives": [
+    {
+     "who": "Most working physicists",
+     "explanation": "The sums predict every laser exactly. Asking what a photon 'really is' between the pump and the detector adds nothing that can be tested, so they use the sums and leave the picture."
+    },
+    {
+     "who": "Physicists and philosophers who study the foundations of quantum physics",
+     "explanation": "A theory should say what exists, not only what detectors will read. Several different pictures fit the same sums, and finding a test that chooses among them is real work worth doing."
+    }
+   ],
+   "art": "A row of identical wavy arrows marching together, with one more arrow curving in to join them, and a small portrait frame labelled 'S. N. Bose, Dhaka, 1924'.",
+   "context": "This card says where the explanation of the laser stops: the rule for copying is exact, and the picture of light behind it is open."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The second is kept by counting the microwaves of the caesium atom, and laser light is used to prepare the atoms.",
+   "evidence": "In the best caesium clocks, called fountain clocks, lasers slow a small cloud of atoms almost to a stop and toss it gently upwards. The slow atoms can be measured for about a second, which makes the clock far more exact. India's time is kept by such atomic clocks at the National Physical Laboratory in New Delhi."
+  },
+  {
+   "text": "Laser light can carry far more information than a radio beam of the same power.",
+   "evidence": "The rate at which a wave can carry information rises with how fast the wave swings, and light swings about a lakh times faster than the radio waves used by spacecraft. In 2023 a NASA spacecraft on its way to the asteroid Psyche sent test data to the Earth by laser from farther away than the Moon, at rates far above its radio link."
+  },
+  {
+   "text": "A laser can separate atoms of one element that differ only slightly in weight.",
+   "evidence": "Atoms of the same element with different weights, called isotopes, have very slightly different energy steps. A laser tuned finely enough excites one kind and not the other, so that it can be pulled aside. The method has been demonstrated in several countries."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Laser weapons will make war less harmful, because they are exact and carry no explosive.",
+   "who": "Defence planners in several countries that are building such weapons",
+   "for": "A beam damages only what it is held on. A drone stopped by a laser does not scatter warhead pieces over a town, and each shot is cheap.",
+   "against": "Exact weapons have not ended the deaths of bystanders in recent wars, because targets are chosen by people with poor information. A cheap shot may lower the bar to starting a fight.",
+   "status": "debated",
+   "context": "Governments and arms-control groups disagree on this. It is here because both sides argue from the same physical facts in this lesson."
+  },
+  {
+   "claim": "Scientists should refuse to work on weapons.",
+   "who": "The physicists who signed the pledge against the space-laser missile shield in 1985 and 1986, and earlier the signers of the Russell-Einstein Manifesto of 1955",
+   "for": "A weapon needs skilled people to exist. Each person who refuses slows it, and frees their skill for medicine or energy.",
+   "against": "Others answer that defence against attack protects lives, that refusing leaves the work to those with fewer doubts, and that the maser itself grew out of wartime radar.",
+   "status": "debated",
+   "context": "This is a question of right action and not of measurement, so science alone cannot settle it. It is here because every laser scientist meets it."
+  },
+  {
+   "claim": "A big enough laser on the ground or in orbit could shield a whole country from missiles.",
+   "who": "Supporters of the United States' Strategic Defense Initiative, announced in 1983",
+   "for": "Light arrives almost at once, so in principle a laser can catch a missile that no rocket could reach in time.",
+   "against": "A panel of the American Physical Society reported in 1987 that the lasers then possible were far too weak, by factors of a hundred or more. Air, mirrors on the missile and cheap decoys all defeat the beam. The full shield was never built.",
+   "status": "rejected",
+   "context": "This plan was studied carefully and found beyond reach. It is here to show physicists testing a government's claim against the numbers."
+  },
+  {
+   "claim": "A laser of gamma rays, pumped by the centres of atoms, can be built.",
+   "who": "Several research groups since the 1960s",
+   "for": "The centres of some atoms have long-lived upper levels, much like a metastable step, that store great energy.",
+   "against": "Nobody has found a way to pump them fast enough or to make mirrors for gamma rays. One reported result in 1999 could not be repeated by other laboratories.",
+   "status": "minority",
+   "context": "Most physicists doubt this can be done soon. It is here to show that the three-level idea is still being pushed into new territory."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The same green laser can save a person's sight or, pointed carelessly, destroy it. Is the laser good, bad or neither? Where does the good or bad come in?",
+   "kind": "big",
+   "hint": "Follow the beam backwards from the eye to the hand, and then further back."
+  },
+  {
+   "q": "On your rope, the far end never moved, and yet it decided which waves could stand. How can something that stays still shape something that moves?",
+   "kind": "deep",
+   "hint": "Imagine the same shake on a rope whose far end is free."
+  },
+  {
+   "q": "A laser pulse can hold a hundred crore watts for an instant with only one joule of energy. Which tells you more about what it can do, the energy or the power?",
+   "kind": "deep",
+   "hint": "Compare a slow push on a door with a sharp knock of the same total effort."
+  },
+  {
+   "q": "Townes was told the maser was a waste of money, and Maiman was told ruby could not work. How should a person decide when to keep going against expert advice?",
+   "kind": "big",
+   "hint": "Notice what each of them had measured for himself before deciding."
+  },
+  {
+   "q": "Blinding lasers were banned before they were widely used. Why is it so rare for people to agree not to build something they can build?",
+   "kind": "big",
+   "hint": "Think about what each country fears the others will do."
+  },
+  {
+   "q": "A photon is more likely to go where other photons already are. Is this anything like how people or birds in a flock behave, or is that only a likeness in words?",
+   "kind": "deep",
+   "hint": "Ask what would count as evidence that two things are alike underneath, and not only on the surface."
+  },
+  {
+   "q": "A two-level system can never be pumped past half. The answer was to add a third level. Can you think of another problem that cannot be solved head-on and is solved by adding a side step?",
+   "kind": "big",
+   "hint": "Think of a ball thrown to a friend over a wall, or a lock on a canal."
+  },
+  {
+   "q": "A living cell was made the heart of a laser and stayed alive. Does that change what you think a machine is?",
+   "kind": "big",
+   "hint": "List what the cell did in that experiment that a ruby does, and what the cell does that a ruby does not."
+  }
+ ],
+ "story": {
+  "title": "The Same Green Light",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in an eye hospital in Madurai, Tamil Nadu. Nila, Pechi paati, Dr. Yasmin and Havildar Murugan are imagined. What is real: doctors treat diabetic damage to the retina with many small spots of green laser light placed on the outer retina, which gives up some side vision to protect the sharp central sight, and armies use invisible laser spots to measure distance and to guide weapons. The numbers the people in the story give are rough.",
+  "text": [
+   "The waiting hall had forty-two chairs, and Nila had counted them twice. She was ten, and she had come with Pechi paati, who lived next door and had nobody free to bring her that day. Paati's eyes had drops in them and she could not read the board, so Nila read it for her.",
+   "'Retina clinic. Laser room two,' said Nila. 'Paati, are they going to put a laser in your eye?'",
+   "'So they tell me,' said Paati. 'I told them I have had sugar for twenty years and nothing has gone into my eye yet.'",
+   "A man in the next chair laughed. He sat very straight, and one of his own eyes was covered with a patch. 'Do not worry, amma. I have had it done. You see green flashes, tak, tak, tak. It is over before your tea would go cold.'",
+   "'You know about lasers?' asked Nila.",
+   "'I carried one for eleven years,' he said. 'Havildar Murugan, artillery. Not a green one. Ours you could not see at all. I would sit on one hill and point it at a place on another hill, six kilometres off. It told me the distance to the metre.' He stopped. 'And then the guns knew where to send the shell.'",
+   "Nila did not know what to say to that.",
+   "A doctor in a green coat came out, reading a file as she walked. 'Pechiammal? I am Dr. Yasmin. Is this your helper?'",
+   "'She is my eyes for today,' said Paati.",
+   "'Then she should know what I will do to them,' said Dr. Yasmin, and she sat down on chair number forty-three, which was a stool. 'At the back of your eye there is a layer that catches light. Sugar has hurt its tiny blood pipes. They are leaking, and new weak ones are growing where they should not. If I leave them, the middle of your sight will go, the part you use for faces and for threading a needle.'",
+   "'And the laser mends the pipes?' asked Nila.",
+   "'No,' said Dr. Yasmin. 'I am going to burn several hundred tiny spots round the outer part, far from the middle. Each one is smaller than a full stop. That part will see a little less after today. It will also ask for less blood, and then the bad pipes shrink back. I give up a little of the edge to keep the middle.'",
+   "'You burn her eye to save her eye,' said Nila slowly.",
+   "'With light that goes exactly where I send it, and nowhere else. A lamp could never do it. Lamplight spills. This light stays together. It passes through the clear front of her eye as if nothing were there, and it stops at the one spot I chose.'",
+   "Havildar Murugan was looking at his hands. 'That is what we used to say. It goes exactly where you send it.' He was quiet for a moment. 'Doctor, my light and your light. Are they the same thing?'",
+   "'Nearly,' said Dr. Yasmin. 'Yours was a longer wave. The making is the same. Atoms loaded up, let go in step, between two mirrors.'",
+   "'Then how is one for healing and one for shelling?' asked Nila. She had not meant to say it aloud.",
+   "Neither grown-up answered at once.",
+   "'The light does not know which hill it is on,' said the Havildar at last. 'It only keeps its line. Ordinary things fail a little, you understand. A thrown stone drifts. A shout fades. This does not drift. Whatever you have decided, it carries all of it, the whole way.'",
+   "'So it matters more what you decide,' said Nila.",
+   "'It matters exactly as much as it always did,' said Dr. Yasmin, standing up. 'But there is less room to hide. If my hand is wrong by the width of a hair, that is where the burn will be. I cannot say that the light spilled.' She held out her arm to Paati. 'Shall we?'",
+   "Nila sat and waited. Through the door she could not see the green flashes, but she counted anyway, tak, tak, tak, guessing. Beside her the Havildar had closed his good eye.",
+   "'Six kilometres,' she said. 'Did you ever see what was on the other hill?'",
+   "'Through the glass. Sometimes,' he said. 'That is why I am telling you. Look before you point.'",
+   "Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only green,' she told Nila. 'Like looking at a parrot very fast.' Nila took her other arm and read the board for her, all the way to the door."
+  ],
+  "epiphany": "Laser light keeps together and arrives exactly where it is sent. That is the whole of what makes it useful for mending a retina and for aiming a gun. The exactness does not choose the target. It carries a decision to its end without blurring it, so the decision is seen plainly.",
+  "ask": [
+   "Dr. Yasmin gave up a little of the edge of Paati's sight to keep the middle. Can you think of another case where a small loss, exactly placed, prevents a bigger one?",
+   "The Havildar said the light 'does not know which hill it is on'. What do you think he meant?",
+   "Dr. Yasmin said that with a laser there is 'less room to hide'. Is an exact tool harder or easier to use well than a rough one?"
+  ],
+  "art": [
+   "A hospital waiting hall with rows of chairs, a girl reading a signboard aloud to an old woman, and a man with an eye patch sitting very straight beside them.",
+   "A doctor in a green coat on a stool, drawing an eye on the back of a file with small dots round its outer part, while the girl and the old woman look on.",
+   "A closed door marked 'Laser room 2' with a faint green glow at its edge, and the girl waiting outside beside the man, counting on her fingers."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In 1917 Albert Einstein showed on paper that a light wave must be able to set off an excited atom. For more than thirty years, most physicists treated this as a detail of no use. Their reason was sound. In every material they knew, nearly all atoms sit on the lowest level, so absorption always beats stimulated emission, and pumping two levels can never lift more than half. In 1928 Rudolf Ladenburg saw the first sign of stimulated emission in glowing gas. In 1939 Valentin Fabrikant in Moscow proposed making light grow, and was ignored. In 1951 Charles Townes thought of sorting excited ammonia molecules from unexcited ones. In 1954, with James Gordon and Herbert Zeiger, he ran the first maser. Nikolai Basov and Alexander Prokhorov reached the same idea in Moscow, and in 1955 proposed pumping with three levels. Nicolaas Bloembergen developed this in 1956. In 1958 Townes and Arthur Schawlow, and separately Gordon Gould, designed a version for light. Theodore Maiman built it from ruby on 16 May 1960. Ali Javan's gas laser followed that year, and Kumar Patel's carbon dioxide laser in 1964.",
+  "who": "Albert Einstein, Rudolf Ladenburg, Valentin Fabrikant, Charles Townes, James Gordon, Herbert Zeiger, Nikolai Basov, Alexander Prokhorov, Nicolaas Bloembergen, Arthur Schawlow, Gordon Gould, Theodore Maiman, Ali Javan, C. Kumar N. Patel",
+  "when": "1917 to 1964",
+  "wrong_idea": "Stimulated emission is real and useless, because in any material absorption wins. This fitted every lamp, flame and star then known. Sorting molecules, and then pumping through a third level, showed that the head count of atoms could be turned upside down."
+ },
+ "roots": {
+  "context": "We have been learning how atoms are made to release light in step between two mirrors. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Rope That Fits Test, shaking harder did not make a steady wave. Only a few speeds of shaking worked, and each one fitted the rope's length exactly. The far end never moved, and it decided which waves could stand. A laser's two mirrors choose its light in the same way. So the still parts of a thing shape what it does as much as the moving parts.",
+   "habit": "We give the credit for an action to whatever is moving: the hand, the pump, the player. We call the rest 'the background'. The rope shows that the fixed end and the length are makers of the wave too.",
+   "evidence": "With the far end tied, the rope stood in one, two or three loops only at shaking rates near 1, 2 and 3 times the slowest. When the rope was shortened, every one of those rates went up, though the hand and the rope were the same."
+  },
+  "three": {
+   "who_am_i": "Your voice has its own sound because of the shape of your throat and mouth, which hold still while your breath moves. What you do each day is shaped by the still things around you too: a room, a rule, a habit. You are the mover and also the space that the movement fits.",
+   "what_is_life": "A living cell keeps going only by taking in energy and holding it on waiting steps, as a laser's atoms do. A plant's chlorophyll lifts electrons with sunlight and passes that energy on before it can leak away. Life is energy held for a while and released on time.",
+   "what_is_this_world": "The same light can mend a retina or mark a target. The laser shows a world where matter will do exact work for whoever arranges it. What the work is for is not in the atoms and mirrors. It is in the ones who aim."
+  },
+  "thread": "A laser needs three things: atoms that hold energy, a wave for them to join, and a space that the wave fits. Take one away and there is only a glow. None of the three makes the beam alone. This is plain engineering, and it points somewhere. Things that act together in step can do what none of them does apart. Consciousness is the ground from which the atoms, the wave and the space all arise, so their fitting together is that one ground in agreement with itself. Many scientists stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Thirty spokes share one hub, and the empty centre makes the wheel useful. Clay is shaped into a pot, and the empty space inside makes the pot useful. What is there gives the form, and what is not there gives the use.",
+    "link": "Laozi was speaking of how to live and lead. The laser gives a small, exact case. The gap between the mirrors is empty, and its length decides which light can exist there."
+   },
+   {
+    "source": "Bhagavad Gita 6.19",
+    "teaching": "A lamp in a place without wind does not flicker. This is the likeness given for a mind that has become steady.",
+    "link": "The verse is about attention. Laser light is light that does not flicker from wave to wave, and the lesson shows what that steadiness makes possible. The likeness runs from lamp to mind in the verse, and it is a likeness, not a proof."
+   },
+   {
+    "source": "Dhammapada, verse 1",
+    "teaching": "Mind comes before all actions. They are led by mind and made by mind. If one speaks or acts with a harmful mind, suffering follows, as the cart's wheel follows the foot of the ox.",
+    "link": "The same beam heals in a hospital and guides a bomb. Nothing in the physics tells the two apart. The difference lies where this verse puts it, before the act."
+   }
+  ],
+  "science": [
+   {
+    "text": "Photons are bosons: the more of them there are in one state, the more likely another is to join it. This is the root of stimulated emission.",
+    "status": "settled"
+   },
+   {
+    "text": "What a photon is, as both a portion and a wave, has no agreed final picture.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Charvaka, the old Indian school that accepted only what the senses show, and physicalists today",
+   "view": "A laser is atoms, mirrors and a power supply, fully explained by physics. Purposes belong to human brains, which are also matter. There is no need to speak of a ground beneath matter, and nothing in a laser suggests one."
+  },
+  "practice": {
+   "title": "Humming to fit the room",
+   "mins": 3,
+   "say": "Stand in a small bathroom or a stairwell with the door closed. Hum a low note and slide it slowly upwards, like a siren, on one long breath. Listen for a note where the room suddenly hums back and your voice feels bigger. Stop on it and hold it for three slow breaths. You did not sing louder. You found the note that fits the room. Then stand quietly for a few breaths and listen to the room when nobody is humming.",
+   "kid": "Go into a small bathroom or a stairwell. Hum low, then slide your hum slowly higher. At one note the room hums back. Stay on that note for three slow breaths. You did not get louder. You found the note that fits. Now be quiet and listen to the room."
+  },
+  "ask": [
+   "What are the 'still ends' in your day that shape what you do, without moving themselves?",
+   "If light carries out exactly what is decided, where does a decision come from?",
+   "When many things move in step, is something new there, or only the same things added up?"
+  ],
+  "art": "A child humming in a tiled bathroom with soft rings of sound filling the room, and above, faintly, a wave standing between two mirrors."
+ },
+ "open_questions": [
+  {
+   "q": "Can laser weapons be kept within agreed limits, as blinding lasers were?",
+   "why_open": "The 1995 ban covers only lasers designed to blind. No agreement yet covers high-power lasers aimed at machines or at satellites, and countries disagree on whether one is needed or could be checked."
+  },
+  {
+   "q": "Can a gamma-ray laser be built?",
+   "why_open": "The centres of some atoms store great energy on long-lived levels, but nobody has found a way to pump them fast enough or to make them release it in step. Most physicists doubt it, and no law is known that forbids it."
+  },
+  {
+   "q": "How short can a pulse of light be made, and what could be seen with it?",
+   "why_open": "Pulses lasting less than a hundred millionths of a millionth of a millionth of a second have been made, short enough to catch electrons moving inside atoms. Whether still shorter pulses can be made, and how, is active research."
+  },
+  {
+   "q": "What is a photon?",
+   "why_open": "The mathematics of light predicts every laser exactly. It describes light as portions that also spread as waves, and physicists hold several different views of what that means. No experiment has yet chosen among them."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, say where science runs out, women and underdogs credited, no laser in any child's hand"
+  ],
+  "science": [
+   "Standard first-year college physics: energy levels, absorption, spontaneous and stimulated emission, population inversion, three-level and four-level pumping, standing waves and resonant cavities, diffraction, power and energy",
+   "Albert Einstein, 'On the Quantum Theory of Radiation', 1917",
+   "Charles Townes, 'How the Laser Happened: Adventures of a Scientist', 1999, and Gordon, Zeiger and Townes, Physical Review, 1954 and 1955",
+   "Basov and Prokhorov (1955) and Bloembergen (1956) on three-level pumping, and the Nobel Prize in Physics 1964 and 1981 pages",
+   "Theodore Maiman, 'Stimulated Optical Radiation in Ruby', Nature, 1960, and histories of the laser by Jeff Hecht",
+   "C. K. N. Patel's 1964 papers on the carbon dioxide laser, and the Raja Ramanna Centre for Advanced Technology, Indore",
+   "R. Srinivasan and others on excimer laser removal of tissue (1981 to 1983), and Patricia Bath's Laserphaco patent, 1988",
+   "Diabetic Retinopathy Study reports on laser treatment of the retina (1976 onwards), the ICMR-INDIAB survey of diabetes in India (2023), and Aravind Eye Care System's history pages",
+   "Protocol IV (Blinding Laser Weapons) to the Convention on Certain Conventional Weapons, 1995",
+   "American Physical Society study, 'Science and Technology of Directed Energy Weapons', 1987",
+   "DRDO and Press Information Bureau notes on the 2025 laser test at Kurnool, ISRO notes on Chandrayaan-3's laser retroreflector and on engines made by metal printing, and LIGO-India project pages",
+   "Gather and Yun, 'Single-cell biological lasers', Nature Photonics, 2011",
+   "S. N. Bose, 'Planck's Law and the Hypothesis of Light Quanta', Zeitschrift für Physik, 1924"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No laser of any kind is used in this lesson, by a child or by a grown-up, and that includes laser pointers, toys and levels. A laser is never pointed at an eye, a person, any other animal, a mirror, a window or an aircraft. Nobody opens a disc player, a printer or a scanner. The only light sources in any hands-on part are a torch or a phone torch, kept off everyone's eyes. Never look at the Sun. No mains electricity, no flame. The main investigation uses only a rope: check that the door handle or grille is firm, that the door is latched so that it cannot swing, and that nobody stands where the free rope could flick them. The parts on war are stated factually, without fear and without glory, and give more than one view. Never assume a family shape. The story is made up and its people are imagined.",
+  "main_investigation": "The Rope That Fits Test. The child ties one end of a rope about 3 metres long (a skipping rope with the handles removed, a length of clothesline or a thick cotton rope) to a firm door handle or window grille at about waist height, and stands holding the other end so that the rope sags only slightly. First the child guesses: if I shake my hand from side to side at any speed, will the rope always make a steady shape? Then the child shakes the hand a few centimetres from side to side, starting very slowly and speeding up little by little, and looks for speeds at which the rope stands in a steady shape. The child should find one wide loop, then at a faster speed two loops with a still point in the middle, then three loops with two still points. Between these speeds the rope should only wriggle. For each steady shape, a partner counts the hand's full side-to-side shakes in 10 seconds using a phone timer, three times each, because one count can be off. Before counting, the child predicts how the rates for two loops and three loops will compare with the rate for one. Expected: the three rates should come out close to 1, 2 and 3 times the slowest, for example about 10, 20 and 30 shakes in 10 seconds, depending on the rope and how tightly it is held. The child also notes that the tied end never moves, and that shaking harder at a wrong speed does not help. Last, the child shortens the rope to about 2 metres by holding it farther along, keeps about the same pull, predicts what will happen to the three rates, and counts again: each should rise by about half. The child then explains how a laser's mirrors, like the two ends of the rope, keep only the waves that fit. About 30 minutes. The child does not know the 1, 2, 3 pattern beforehand. Backup: if the rope is too light to hold a shape, use a heavier one, two cotton dupattas twisted and knotted end to end, or a chain of about 40 rubber bands looped together. If three loops are too fast to count, record the hand on a phone in slow motion and count from the recording, or use a longer rope of 4 to 5 metres along a corridor. If there is no firm handle, a second person holds the far end still against a wall.",
+  "verify": [
+   "Typical lifetime of an excited atomic level about ten billionths of a second; ruby's metastable lifetime about 3 milliseconds.",
+   "The fraction of atoms excited at room temperature for a visible-light step ('far fewer than one in a crore crore').",
+   "Ladenburg 1928; Fabrikant 1939; Basov and Prokhorov's three-level proposal 1955; Bloembergen 1956.",
+   "Townes's 1951 idea, the 1954 ammonia maser with Gordon and Zeiger, wavelength 1.25 cm, output about ten billionths of a watt; Nobel Prize 1964 shared with Basov and Prokhorov.",
+   "Hydrogen maser 1960 (Ramsey, Kleppner, Goldenberg) and its stability; Galileo satellites carry hydrogen masers; a microsecond error is about 300 metres; masers at each Event Horizon Telescope site (2019 image).",
+   "Schawlow and Townes 1958; Gould's 1957 notebook; Maiman 16 May 1960, ruby 694 nm; the journal's rejection; that published figures suggested ruby would not work.",
+   "Light waves 'about twenty thousand times shorter' than 1.25 cm (694 nm against 12.5 mm is about 18,000).",
+   "Cavity sum: 30 cm divided by half of 600 nm equals ten lakh (one million) half-waves.",
+   "Ali Javan born in Tehran, helium-neon laser 1960 with Bennett and Herriott; C. Kumar N. Patel born in Baramati, carbon dioxide laser 1964, 10,600 nm; neodymium 1,064 nm; excimer 193 nm.",
+   "Diode lasers 1962 (Robert Hall and others), room temperature by 1970, efficiency about half.",
+   "Pointer under 5 milliwatts; cutting lasers 1 to more than 10 kilowatts; pointer beam about a metre wide after 1 km; Moon distance about 3,84,000 km and beam several kilometres wide there.",
+   "Chandrayaan-3's Vikram lander carries a NASA retroreflector, and the Lunar Reconnaissance Orbiter's laser found it in December 2023.",
+   "First retinal laser treatment in 1961 with a ruby laser in New York; laser treatment for diabetic retinopathy uses hundreds of spots per sitting and gives up some side vision.",
+   "About 10 crore people with diabetes in India (ICMR-INDIAB, 2023); Aravind Eye Hospital founded 1976 in Madurai by Dr. G. Venkataswamy, with Dr. G. Natchiar among the founding family members.",
+   "Rangaswamy Srinivasan studied at the University of Madras; 1981 finding with Blum and Wynne; the turkey story; each pulse removes about 0.25 micrometre.",
+   "Patricia Bath's Laserphaco patent 1988; Mani Lal Bhaumik's part in excimer laser development and birthplace.",
+   "Surat's share of world diamond cutting; laser sawing of diamonds; ISRO's hot test of an engine made by metal printing; 13.5 nm light from tin droplets.",
+   "Lidar survey in Guatemala 2018; LIGO arms 4 km, first detection 2015; LIGO-India at Aundha, Hingoli; metre defined in 1983.",
+   "Laser-guided bombs first used in numbers in 1972 in Vietnam; the Archimedes mirror story and its doubt; Diocles about 200 BCE; the suryakanta verse in Act 2 of Abhijnanashakuntalam (check the Act and the paraphrase).",
+   "Protocol IV adopted 1995, number of parties and India's membership; DRDO's April 2025 test of a 30 kW laser at Kurnool.",
+   "The 1980s scientists' pledge against SDI funding ('thousands'); the American Physical Society report of 1987; the Russell-Einstein Manifesto 1955.",
+   "Free-electron laser: John Madey 1971; Gather and Yun 2011, a human cell line making green fluorescent protein, and that the cell survived.",
+   "S. N. Bose in Dhaka in 1924, the journal's rejection and Einstein's translation.",
+   "Agreed items: caesium fountain clocks and India's time at the National Physical Laboratory; NASA's 2023 deep-space laser link on the Psyche spacecraft; laser isotope separation.",
+   "The gamma-ray laser claim of 1999 that was not repeated.",
+   "Tao Te Ching 11, Bhagavad Gita 6.19 and Dhammapada 1: check each paraphrase against a trusted translation.",
+   "Expected results of the Rope That Fits Test with real household ropes, including the 1, 2, 3 ratio and the rise by about half when a 3 metre rope is shortened to 2 metres at the same pull."
+  ],
+  "flashcard_words": [
+   "laser", "maser", "energy", "energy level", "excited atom", "spontaneous emission", "stimulated emission", "absorption", "amplify", "population inversion", "pumping", "metastable", "three-level system", "microwave", "molecule", "ammonia", "wavelength", "nanometre", "resonant cavity", "standing wave", "gain medium", "infrared", "ultraviolet", "semiconductor", "diode laser", "joule", "watt", "power", "pulse", "diffraction", "retina", "cornea", "cataract", "diabetes", "lidar", "rangefinder", "designator", "drone", "directed-energy weapon", "free-electron laser", "X-ray", "gamma ray", "photon", "boson", "isotope", "electron"
+  ]
+ }
+}

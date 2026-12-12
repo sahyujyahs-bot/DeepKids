@@ -1,0 +1,664 @@
+{
+ "id": "sci.chemistry.electrochemistry.L5",
+ "title": "Cells and batteries, electroplating and stopping rust: Volta, Faraday and the lithium-ion cell",
+ "level": 5,
+ "summary": {
+  "text": "Two iron nails sit in salt water. One is bare, and one is wrapped with a strip of aluminium foil. After a week one nail is rusty and the other is clean. How can a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else.",
+  "art": "Five clear plastic tumblers in a row, each with one iron nail, labelled dry, tap water, salt water, oiled, and foil-wrapped, with rust clouds in two of them."
+ },
+ "intro": {
+  "hook": "Find a torch, a remote or a clock that takes cells. Open the cover and look at one cell. One end has a small bump and a plus sign. The other end is flat with a minus sign. The cell has sat there for months, doing nothing you can see. What is waiting inside?",
+  "text": "Inside the cell, two substances are ready to react. One is ready to give electrons and the other is ready to take them. The cell is built so that the electrons cannot cross inside. Their only way is out through the minus end, round the wire and back in at the plus end. The Class 4 lesson on batteries and rust showed that a metal which reacts gives away electrons. Today you find out how people control where those electrons go.",
+  "art": "A hand holding an AA cell beside an open torch, with the plus and minus ends circled."
+ },
+ "outcomes": [
+  "I can explain how a cell pushes electrons round a circuit, and what the anode, cathode and electrolyte each do.",
+  "I can say why different pairs of metals give different voltages.",
+  "I can tell a cell that runs down once from a rechargeable one, and say what recharging does.",
+  "I can describe how a lithium-ion cell works, and why such cells must be handled with care.",
+  "I can explain electrolysis and electroplating as a cell run backwards.",
+  "I can explain rusting as a tiny cell on the surface of iron, and why salt water speeds it.",
+  "I can describe three ways to stop corrosion: a barrier, a sacrificial metal and a supply of electrons.",
+  "I can tell the story of Galvani, Volta and Faraday, and say what is still not known about electric charge."
+ ],
+ "explanations": [
+  {
+   "concept": "A cell keeps two halves of one reaction apart, so the electrons must travel through a wire",
+   "status": "defined",
+   "definition": "An electrochemical cell is a device in which a chemical reaction pushes electrons through an outside wire. It has two different electrodes and an electrolyte between them.",
+   "description": "Drop a piece of zinc into a liquid that holds dissolved copper. The zinc atoms give electrons straight to the copper, and all you get is a little heat. Now keep the two apart. Put the zinc in one place and the copper in another, with a liquid between them that lets charged atoms drift but not electrons. Join the two metals outside with a wire. The zinc still gives up electrons. But now the only path to the copper side is through the wire. Electrons moving through a wire are an electric current. The same reaction that gave heat now lights a bulb on the way. That arrangement is a cell.",
+   "examples": [
+    "A zinc-coated nail and a copper wire pushed into a lemon, a few centimetres apart, make a cell of about 0.9 volts.",
+    "A potato, a tomato or a tumbler of salt water works too. The lemon is only the liquid in between.",
+    "A water tank on a roof gives a useful flow only if the water must go down through the pipe. If the tank simply bursts, the water falls and does no work."
+   ],
+   "perspectives": [],
+   "one_view": "This is how every cell works, and chemists agree on it.",
+   "art": "On the left, zinc dropped straight into blue liquid giving off heat. On the right, zinc and copper in separate parts of a cell joined by a wire with a small glowing bulb.",
+   "context": "This card says what a cell is: a reaction split in two, with the electrons sent the long way round."
+  },
+  {
+   "concept": "The three parts have names: anode, cathode and electrolyte",
+   "status": "defined",
+   "definition": "The anode is the electrode where a substance loses electrons. The cathode is the electrode where a substance gains electrons. The electrolyte is the liquid or paste between them that carries ions. An ion is an atom or group of atoms with an electric charge.",
+   "description": "Each part of a cell has a name and a job. At the anode, atoms lose electrons, which chemists call oxidation. In the lemon cell the anode is the zinc. Each zinc atom leaves two electrons behind in the metal and goes into the juice as a zinc ion. The electrons go out along the wire. At the cathode, something gains those electrons, which is called reduction. In the lemon cell this happens on the copper. The electrolyte closes the loop. Ions drift through it so that charge does not pile up at either end. A break in the wire, or a dry electrolyte, stops the whole reaction. That is why a cell can sit unused for years.",
+   "examples": [
+    "In a torch cell, the minus end is joined to the anode and the plus end to the cathode.",
+    "A lemon that has dried out gives almost no current, because ions can no longer move.",
+    "A game of passing the parcel stops if one person leaves the circle."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Faraday, with the scholar William Whewell, in 1834",
+     "explanation": "Faraday needed new words that carried no old theory with them. He wrote to Whewell, who built them from Greek: anode, 'the way up', cathode, 'the way down', ion, 'a goer', and electrolyte, 'what can be loosened by electricity'."
+    }
+   ],
+   "art": "A labelled diagram of a lemon cell: zinc nail marked 'anode, loses electrons', copper wire marked 'cathode, gains electrons', juice marked 'electrolyte, ions move', and arrows for electrons in the outside wire.",
+   "context": "This card names the three parts of every cell and says what each one does."
+  },
+  {
+   "concept": "Voltage measures how hard a pair of materials pushes the electrons",
+   "status": "defined",
+   "definition": "Voltage is a measure of how strongly a cell pushes electrons round a circuit. It is measured in volts.",
+   "description": "Some metals give up electrons more readily than others. Zinc gives them up more readily than copper does. The bigger the difference between the two electrodes, the harder the cell pushes. The push is called voltage. A zinc and copper cell gives about 1.1 volts in the best case. Swap the copper for another piece of zinc, and the voltage is zero. Two identical metals push equally in both directions, and nothing flows. So the voltage of a cell is set by the pair of materials. Size does not change it. A fat D cell and a thin AAA cell use the same materials, and both give 1.5 volts. The bigger cell only lasts longer.",
+   "examples": [
+    "Zinc with copper: about 1.1 volts. A common torch cell: 1.5 volts. A lithium-ion phone cell: about 3.7 volts.",
+    "Three lemon cells joined in a row give about three times the voltage of one.",
+    "A steep slope and a gentle slope: voltage is like the steepness. How much water the tank holds is a different question."
+   ],
+   "perspectives": [],
+   "one_view": "Voltages of metal pairs are measured values, and the explanation is agreed.",
+   "art": "A see-saw-like bar chart with pairs of metals on the bottom and volts up the side: zinc with zinc at 0, zinc with copper at 1.1, a lithium-ion pair at 3.7.",
+   "context": "This card explains voltage as the push of a pair of materials, and why cell size does not change it."
+  },
+  {
+   "concept": "Galvani saw electricity in a frog's leg, and Volta built the first battery to answer him",
+   "status": "defined",
+   "definition": "A battery is two or more cells joined together. The first battery, built by Alessandro Volta in 1800, was a stack of pairs of metal discs separated by card soaked in salt water.",
+   "description": "In the 1780s in Bologna, Italy, Luigi Galvani found that a dead frog's leg kicked when touched with two different metals joined together. He concluded that animals hold a special 'animal electricity' in their muscles. Alessandro Volta, at the University of Pavia, repeated the tests. He came to think the frog was only a wet conductor and a sensitive detector. The electricity, he said, came from the two metals. To prove it he left the frog out. He stacked discs of zinc and silver in pairs, with brine-soaked card between each pair. The stack gave a steady current. He announced it in 1800. It was the first battery, and the first source of a current that kept flowing.",
+   "examples": [
+    "A stack of 20 pairs gives roughly 20 times the voltage of one pair.",
+    "The word 'battery' first meant a row of things used together, such as a row of cannon. Benjamin Franklin used it for a row of electrical jars.",
+    "The unit of voltage, the volt, is named after Volta."
+   ],
+   "perspectives": [
+    {
+     "who": "Luigi Galvani, working with Lucia Galeazzi Galvani, who assisted in the experiments, and their nephew Giovanni Aldini",
+     "explanation": "Electricity is made inside the animal's own body and stored in the muscles. Galvani showed a leg could be made to twitch using a nerve and a muscle alone, with no metal at all."
+    },
+    {
+     "who": "Alessandro Volta",
+     "explanation": "Two different metals touching through a wet conductor make electricity. The animal is not needed."
+    },
+    {
+     "who": "Physiologists from the 1840s onwards, starting with Carlo Matteucci and Emil du Bois-Reymond",
+     "explanation": "Both were right. Metals and brine make a current, as Volta said. And nerves and muscles do carry their own electrical signals, as Galvani said."
+    }
+   ],
+   "art": "A tall stack of alternating zinc discs, silver discs and wet card held between three rods, with a wire from the top and a wire from the bottom, and a small frog drawn to one side.",
+   "context": "This card tells how an argument about a frog's leg led to the first battery."
+  },
+  {
+   "concept": "An ordinary dry cell runs down because the reaction uses up the anode",
+   "status": "defined",
+   "definition": "A primary cell is a cell that can be used once. When the substances that react are used up, the cell is finished.",
+   "description": "A common torch cell is called a dry cell, because its electrolyte is a damp paste and not a liquid. In the cheapest kind, the outer can under the label is made of zinc. The can is the anode. As the cell is used, zinc atoms give up electrons and become zinc ions, and the can is slowly eaten from the inside. In the middle is a carbon rod, surrounded by a black paste that takes up the electrons. When most of the zinc near the paste has reacted, the voltage drops and the cell is 'dead'. The reaction has run to its end. In a very old cell the zinc can may be eaten right through, and the paste leaks out.",
+   "examples": [
+    "A white or brown crust on old cells in a toy is leaked paste. A grown-up should remove such cells with a tissue and wash their hands, because the paste irritates skin.",
+    "Zinc and carbon cells were invented by Georges Leclanché in France in 1866, with a liquid electrolyte at first.",
+    "Alkaline cells use zinc powder in place of a zinc can, and last several times longer."
+   ],
+   "perspectives": [],
+   "one_view": "The reactions in these cells are well known and agreed.",
+   "art": "A cut-away drawing of a dry cell: zinc outer can, damp paste, black powder and a carbon rod in the centre, with the zinc wall drawn thinner in a second 'used' picture. Labelled as a drawing only, never to be cut open.",
+   "context": "This card explains why a single-use cell runs down: its zinc is used up."
+  },
+  {
+   "concept": "A rechargeable cell can be driven backwards",
+   "status": "defined",
+   "definition": "A secondary cell, or rechargeable cell, is a cell whose reaction can be reversed by pushing electrons through it in the opposite direction from an outside supply.",
+   "description": "In some cells, the products of the reaction stay in place on the electrodes. Then the reaction can be undone. A charger pushes electrons into the cell backwards, with more voltage than the cell gives. The reaction runs in reverse, and the starting substances form again. Energy is stored once more. The first cell of this kind was the lead and acid cell, made by Gaston Planté in France in 1859. It is still under the bonnet of most cars and inside the inverter that keeps the fan running in many Indian homes during a power cut. Each of its cells gives about 2 volts, and six in a row give 12. It is heavy, because lead is a very dense metal.",
+   "examples": [
+    "An inverter battery is charged from the mains when power is on, and discharged when power is off, thousands of times over.",
+    "Charging is like pumping water back up to the roof tank.",
+    "Lead and acid batteries must be returned to the shop when worn out. Lead is poisonous, and almost all of it can be recovered and used again."
+   ],
+   "perspectives": [],
+   "one_view": "The working of rechargeable cells is measured and agreed.",
+   "art": "Two pictures of the same cell: in the first, electrons flow out to a fan, marked 'discharging'. In the second, a charger pushes electrons the other way, marked 'charging'.",
+   "context": "This card explains recharging as running a cell's reaction in reverse."
+  },
+  {
+   "concept": "In a lithium-ion cell, lithium ions move back and forth between two layered materials",
+   "status": "defined",
+   "definition": "A lithium-ion cell is a rechargeable cell in which lithium ions move through the electrolyte from one electrode to the other, while electrons travel through the outside circuit.",
+   "description": "Lithium is the lightest of all metals. Lithium atoms also give up an electron more readily than almost any other. So a cell built on lithium can be light and can push hard, at about 3.7 volts. In a lithium-ion cell, both electrodes are made of layers, like the pages of a book. One is graphite, the carbon of pencil leads. The other is a compound of a metal and oxygen. When the phone is in use, lithium ions slip out from between the graphite layers, cross the electrolyte and slip in between the layers of the other electrode. The electrons go round through the phone. Charging sends both back. Neither electrode is eaten away.",
+   "examples": [
+    "A phone battery of 4,000 milliampere-hours at 3.7 volts stores about 15 watt-hours, enough to run a small LED bulb for a few hours.",
+    "An electric scooter's battery pack holds a few hundred such cells, or fewer large ones.",
+    "Books sliding from one shelf to another and back: the shelves stay, and only the books move."
+   ],
+   "perspectives": [
+    {
+     "who": "Stanley Whittingham in the 1970s, John Goodenough in 1980 and Akira Yoshino in 1985, who shared the Nobel Prize in Chemistry in 2019",
+     "explanation": "Whittingham built the first rechargeable lithium cell. Goodenough found a metal oxide that doubled its voltage. Yoshino replaced pure lithium metal, which could catch fire, with a carbon material, and made the first safe, practical cell."
+    },
+    {
+     "who": "Rachid Yazami, a Moroccan scientist working in France, in about 1980",
+     "explanation": "He showed that lithium ions can be moved in and out of graphite again and again by electricity. Nearly every lithium-ion cell today has a graphite anode. He was not among the Nobel laureates."
+    }
+   ],
+   "art": "A cut-away cell with two layered electrodes like stacks of pages, small lithium ions moving between them through the electrolyte, and electrons going round an outside wire through a phone.",
+   "context": "This card explains the lithium-ion cell found in phones, laptops and electric vehicles."
+  },
+  {
+   "concept": "Lithium-ion cells wear out, can catch fire if damaged, and have a cost far from the user",
+   "status": "defined",
+   "definition": "The capacity of a battery is how much charge it can store. Capacity falls slowly as a rechargeable battery is used.",
+   "description": "A lithium-ion cell does not last for ever. On each charge, a few lithium ions get stuck in a thin layer that grows on the graphite, and are lost to the cell. After about 500 to 1,000 full charges, a phone battery holds clearly less than when new. The electrolyte is a liquid that burns. If a cell is crushed, pierced or badly overcharged, the two electrodes can touch inside. The cell heats, and it can catch fire. So a swollen battery is never charged or pressed, and old batteries go to an e-waste collection point and never into a dustbin. There is a cost elsewhere too. Many cells use cobalt, and more than half the world's cobalt is mined in the Democratic Republic of the Congo, some of it by hand, by children.",
+   "examples": [
+    "A phone that lasted two days when new and one day after three years has lost about half its capacity.",
+    "Airlines do not allow power banks in checked luggage, because a fire in the hold cannot be reached.",
+    "In 2023 the Geological Survey of India reported a large lithium deposit in Reasi, in Jammu and Kashmir. Mining it would bring its own costs to the land and the people there."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers and governments planning electric transport",
+     "explanation": "Batteries let vehicles run without burning petrol or diesel in the street, which cleans city air and can cut carbon dioxide if the electricity is clean."
+    },
+    {
+     "who": "Mining communities, and groups such as Amnesty International in a report of 2016",
+     "explanation": "The people who dig cobalt and lithium often gain least and bear the harm: unsafe work, child labour, used-up water and damaged land. A clean street in one country can mean a damaged valley in another."
+    }
+   ],
+   "art": "A swollen phone battery with a red cross over a charger, an arrow to an e-waste collection bin, and a small world map with a line from a mine in central Africa to a phone.",
+   "context": "This card covers how lithium-ion cells age, why they need care, and who pays for their materials."
+  },
+  {
+   "concept": "Electrolysis uses electricity to force a reaction that would not go by itself",
+   "status": "defined",
+   "definition": "Electrolysis is the breaking down of a compound by passing an electric current through it when it is melted or dissolved.",
+   "description": "A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through. Making one kilogram of aluminium takes about 14 units of electricity, as much as a ceiling fan uses in a week.",
+   "examples": [
+    "Splitting water with a pencil and a battery, in the Class 3 lesson on bonds, is electrolysis.",
+    "India's large aluminium smelters, such as the one at Angul in Odisha, are built beside their own power stations.",
+    "Recycling an aluminium can takes about one-twentieth of the electricity needed to make new metal, because the hard step is already done."
+   ],
+   "perspectives": [],
+   "one_view": "Electrolysis is measured and agreed chemistry.",
+   "art": "Two electrodes in a liquid joined to a battery, with metal collecting on one and bubbles rising from the other, and an arrow marked 'energy pushed in'.",
+   "context": "This card explains electrolysis as a cell run in reverse, with energy pushed in from outside."
+  },
+  {
+   "concept": "Faraday found that the amount of substance set free depends exactly on the charge passed",
+   "status": "defined",
+   "definition": "Faraday's laws of electrolysis say that the mass of a substance set free at an electrode is in proportion to the amount of electric charge that has passed through.",
+   "description": "In 1833 and 1834 Michael Faraday in London measured electrolysis with great care. He found two rules. First, twice the charge sets free twice the mass. Second, when the same charge passes through different liquids, the masses set free are in fixed ratios. The charge that frees 1 gram of hydrogen frees 108 grams of silver, but only about 32 grams of copper. Why the odd numbers? Counted as atoms, they are simple. That charge frees the same number of silver atoms as hydrogen atoms, and exactly half that number of copper atoms. Each silver ion needs one unit of charge to become an atom. Each copper ion needs two. So electricity itself comes in equal small units.",
+   "examples": [
+    "Double the current, or double the time, and double the metal is deposited.",
+    "Silver: one unit of charge per atom. Copper: two units per atom. Aluminium: three.",
+    "A platform ticket machine that gives one ticket for each coin. Count the tickets and you know the coins."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Faraday himself",
+     "explanation": "He saw that his results pointed to atoms carrying fixed amounts of electricity. He was cautious, and wrote that he was wary of the word atom, because it was easy to talk about atoms and hard to know what they are."
+    },
+    {
+     "who": "Hermann von Helmholtz in 1881, and George Johnstone Stoney, who proposed the name 'electron' in 1891",
+     "explanation": "They argued that Faraday's laws mean electricity is made of separate particles. J. J. Thomson found the particle in 1897."
+    }
+   ],
+   "art": "Three beakers in a row joined to one battery so the same current passes through all, with different-sized heaps on three balances marked hydrogen 1 gram, copper 32 grams and silver 108 grams.",
+   "context": "This card gives Faraday's laws and shows how they hinted that electric charge comes in units."
+  },
+  {
+   "concept": "Electroplating coats an object with a thin layer of metal by electrolysis",
+   "status": "defined",
+   "definition": "Electroplating is the use of electrolysis to put a thin, even layer of one metal on the surface of another object.",
+   "description": "Faraday's laws made a new craft possible. Suppose a steel spoon is to be coated with silver. The spoon is made the cathode, the electrode where ions gain electrons. A bar of silver is made the anode. Both hang in a liquid that holds silver ions. When the current flows, silver ions at the spoon gain electrons and become silver atoms, which stick to the spoon. At the silver bar, atoms lose electrons and go into the liquid as new ions. So silver travels from the bar to the spoon, a layer of atoms at a time. The layer is often only a few thousandths of a millimetre thick. By Faraday's laws, the plater controls the thickness by setting the current and the time.",
+   "examples": [
+    "'One-gram gold' jewellery is brass or copper with a very thin plated layer of gold.",
+    "Shiny bathroom taps are brass plated with nickel and then chromium.",
+    "A 'tin' for food is steel plated with a thin layer of tin, which does not react with the food."
+   ],
+   "perspectives": [
+    {
+     "who": "Kalaiwalas, the travelling tinners of Indian towns",
+     "explanation": "For centuries they have coated the inside of brass and copper cooking vessels with tin, so that sour food does not react with the copper. They do it with heat, by wiping molten tin over the hot vessel. This is coating without electricity. It solves the same problem, and is much older."
+    }
+   ],
+   "art": "A tank with a steel spoon on one wire and a silver bar on the other, small silver ions drifting towards the spoon, and a battery joined across them.",
+   "context": "This card explains electroplating, a use of electrolysis to coat one metal with another."
+  },
+  {
+   "concept": "Rust is made by tiny cells on the surface of wet iron",
+   "status": "defined",
+   "definition": "Corrosion is the slow eating away of a metal by reaction with its surroundings. On wet iron, one spot acts as an anode and a nearby spot acts as a cathode, with the iron itself as the wire.",
+   "description": "A drop of water on iron makes a cell. Under the middle of the drop, iron atoms give up electrons and go into the water as iron ions. That spot is an anode. The electrons travel through the iron to the edge of the drop, where there is more oxygen from the air. There, oxygen and water take up the electrons. That spot is a cathode. The iron is both electrode and wire. The water is the electrolyte. The iron ions then react further and settle as rust. This is why rust needs water as well as air. It is also why salt makes it worse. Salt water is full of ions and is a much better electrolyte than rain water.",
+   "examples": [
+    "Window grilles in Chennai, Mumbai and Kochi rust faster than those in Mysuru or Bhopal, because sea air leaves salt on them.",
+    "A rust pit is often deepest under the middle of where a drop sat, and not at its edge.",
+    "Dry iron in dry air hardly rusts, because there is no electrolyte."
+   ],
+   "perspectives": [
+    {
+     "who": "Ulick Evans at Cambridge, in the 1920s",
+     "explanation": "He put drops of salt water with colour-changing dyes on clean iron. One colour appeared at the centre of each drop, where iron was dissolving, and another round the rim, where oxygen was taking electrons. This showed the two halves of the reaction happening in two places."
+    }
+   ],
+   "art": "A cut-away of a water drop on iron, with 'iron atoms leave here' under the centre, electrons flowing through the metal to the rim, 'oxygen takes electrons here' at the edge, and brown rust forming between.",
+   "context": "This card explains rusting as a cell whose anode and cathode are two spots on the same piece of iron."
+  },
+  {
+   "concept": "The first way to stop corrosion is a barrier",
+   "status": "defined",
+   "definition": "A barrier coating is a layer that keeps water and oxygen away from a metal surface.",
+   "description": "The rust cell needs iron, water and oxygen to meet. Take one away and the cell cannot run. The simplest way is a barrier. Paint covers gates and railings. Oil and grease cover cycle chains and tools. Plastic coats the wires of a clothes rack. Enamel, a layer of glass, covers some steel plates and mugs. A plated layer of tin or chromium is also a barrier. All barriers share one weakness. A scratch lets water in, and rust begins there and spreads sideways under the coating. With a tin layer it is worse. Iron gives up electrons more readily than tin. So at a scratch, the exposed iron becomes the anode and rusts faster than bare iron would.",
+   "examples": [
+    "Paint that has bubbled on a gate has rust growing underneath.",
+    "The old Pamban rail bridge at Rameswaram, opened in 1914, stood in salt spray and needed repainting again and again.",
+    "A dented food tin with a scratch inside should not be used."
+   ],
+   "perspectives": [],
+   "one_view": "How barriers work and fail is well understood.",
+   "art": "A painted iron bar in cross-section with one scratch, water entering at the scratch and rust spreading under the paint on both sides.",
+   "context": "This card gives the first way to stop rust, a coating that keeps water and air out, and its weakness."
+  },
+  {
+   "concept": "The second way is a sacrificial metal that corrodes in place of the iron",
+   "status": "defined",
+   "definition": "Sacrificial protection is the joining of iron to a metal that gives up electrons more readily. That metal becomes the anode and corrodes, and the iron is protected.",
+   "description": "Zinc gives up electrons more readily than iron. Join a piece of zinc to iron and wet them both. Now the cell has a new anode. The zinc atoms give up electrons and dissolve. The electrons flow into the iron, and the iron becomes the cathode everywhere. Iron atoms stay where they are. The iron is safe for as long as any zinc is left. This works even if the zinc is only touching the iron and does not cover it. Iron or steel coated with zinc is called galvanised. A scratch through the zinc does not matter much, because the zinc around the scratch still protects the bare steel. This is the reverse of the tin case.",
+   "examples": [
+    "GI buckets, roofing sheets and water pipes are galvanised iron, grey with a pattern like frost.",
+    "Blocks of zinc are bolted to the steel hulls of ships and to boat propellers, and replaced when eaten away.",
+    "Underground steel pipelines have blocks of magnesium buried beside them and joined by a wire."
+   ],
+   "perspectives": [
+    {
+     "who": "Humphry Davy in 1824, for the British Navy",
+     "explanation": "Wooden ships had copper sheets on their hulls, and the sea was eating the copper. Davy fixed small blocks of zinc or iron to the copper, and the corrosion stopped. Then came a surprise. The dissolving copper had been poisoning barnacles and weeds. With the copper protected, these beings grew thickly on the hulls and slowed the ships. The Navy took his protectors off."
+    }
+   ],
+   "art": "A steel ship's hull under water with a grey zinc block bolted on, arrows showing electrons flowing from the block into the hull, and the block drawn pitted and half eaten.",
+   "context": "This card gives the second way to stop rust: a more reactive metal that is eaten in place of the iron."
+  },
+  {
+   "concept": "The third way is to feed the iron electrons, or to change the metal itself",
+   "status": "defined",
+   "definition": "Impressed current protection uses an outside power supply to push electrons into a steel structure so that it cannot act as an anode. An alloy is a mixture of a metal with other elements.",
+   "description": "A sacrificial block works by supplying electrons to the iron. A power supply can do the same job with no block to replace. One terminal is joined to the steel pipeline or bridge. The other is joined to a long-lasting electrode buried nearby. A small, steady current keeps the steel supplied with electrons, and it does not corrode. Long gas and oil pipelines across India are protected this way. A different answer is to change the metal. Steel mixed with at least about one-tenth chromium forms a very thin, tight layer of chromium oxide on its surface. If scratched, the layer forms again in moments. This is stainless steel, the metal of most Indian kitchen vessels.",
+   "examples": [
+    "Stainless steel was developed for use in 1913 by Harry Brearley in Sheffield, England.",
+    "The Central Electrochemical Research Institute at Karaikudi, Tamil Nadu, studies corrosion, batteries and plating.",
+    "A steel tumbler used daily for forty years shows no rust."
+   ],
+   "perspectives": [],
+   "one_view": "These methods are standard engineering and agreed.",
+   "art": "A buried pipeline joined by a wire to a small power box and a buried electrode, with electrons flowing into the pipe, beside a shining stainless steel tumbler with a zoom showing a thin surface layer.",
+   "context": "This card gives two more ways to stop rust: an electric supply of electrons, and stainless steel."
+  },
+  {
+   "concept": "Living cells are batteries too, and an electric eel stacks thousands of them",
+   "status": "defined",
+   "definition": "Every living cell keeps different amounts of ions inside and outside its thin outer wall, called a membrane. This gives a small voltage across the membrane.",
+   "description": "Volta's two metals are one way to separate charge. Living cells found another, long before. Proteins in the cell's membrane pump certain ions out and others in. The two sides end up with different charges, and a voltage of about 0.07 volts stands across the membrane. A nerve signal is a brief flip of this voltage, travelling along the cell. An electric eel, a fish of South American rivers, has thousands of flat cells stacked in rows along their body. When the eel fires them all together, the small voltages add up, just as in Volta's pile. A large eel can give more than 600 volts for an instant. Volta knew of such fish, and he called his own pile an 'artificial electric organ'.",
+   "examples": [
+    "0.07 volts for one cell. Several thousand cells in a row give hundreds of volts.",
+    "Your heartbeat is set off by a wave of voltage change. An ECG machine reads this wave from the skin.",
+    "Sharks and rays can sense the very faint voltages made by the muscles of other fish hidden in sand."
+   ],
+   "perspectives": [
+    {
+     "who": "J. C. Bose in Kolkata, in the early 1900s",
+     "explanation": "He measured electrical signals in plants such as the touch-me-not, and argued that plants respond through electricity much as animals do. His measurements were sound and ahead of their time. His wider view, that one kind of response runs through metals, plants and animals alike, is not accepted by most scientists."
+    }
+   ],
+   "art": "A long eel with a zoom showing rows of flat cells stacked like coins, each marked with a small plus and minus, beside Volta's pile drawn to look alike.",
+   "context": "This card shows that living cells separate charge as batteries do, and that Volta copied an electric fish."
+  },
+  {
+   "concept": "A fuel cell is a cell that is fed from outside and does not run down",
+   "status": "defined",
+   "definition": "A fuel cell is an electrochemical cell that is supplied continuously with a fuel, such as hydrogen, and with oxygen, and turns their reaction directly into electric current.",
+   "description": "A battery carries all its reacting substances inside, so it runs down. A fuel cell is supplied from outside as it works. Hydrogen gas is fed to the anode, where each hydrogen atom gives up an electron. The electrons go round the outside circuit and do work. At the cathode, oxygen from the air takes up the electrons and joins the hydrogen ions. The only product is water. It is the burning of hydrogen, with the two halves kept apart and no flame. William Grove in Britain built the first one in 1839. Fuel cells gave electricity and drinking water to the Apollo spacecraft. Buses and trains running on hydrogen fuel cells are on trial in India and elsewhere.",
+   "examples": [
+    "A fuel cell is quiet, and gives out only water and some heat.",
+    "The hard part is the hydrogen. Most hydrogen today is made from natural gas, which releases carbon dioxide.",
+    "'Green hydrogen' is hydrogen made by splitting water with electricity from the Sun or wind. It is electrolysis followed, later, by the reverse reaction in the fuel cell."
+   ],
+   "perspectives": [],
+   "one_view": "How a fuel cell works is agreed. Whether fuel cells or batteries are the better choice for vehicles is debated, and is described under the challenging views.",
+   "art": "A flat cell with hydrogen entering on one side, air on the other, a wire with a small motor between them, and drops of water leaving.",
+   "context": "This card describes the fuel cell, a cell supplied with fuel from outside."
+  },
+  {
+   "concept": "A clay jar from Iraq, and a Sanskrit verse, have each been claimed as an ancient battery",
+   "status": "debated",
+   "definition": "A claim about the past needs evidence from the object itself, from where it was found, and from writings of the time.",
+   "description": "In the 1930s a clay jar about 13 centimetres tall was reported from a site near Baghdad, in Iraq. Inside was a copper tube, and inside that an iron rod, eaten away. It is roughly two thousand years old, though the exact date is disputed. Wilhelm König, who worked at the museum in Baghdad, suggested in 1938 that it was a cell. Fill it with vinegar or grape juice, and it does give about half a volt. But no wires were found, and no plated objects. Nothing written at the time speaks of it. Most archaeologists think such jars held scrolls. In India, a verse said to be from a text called the Agastya Samhita is often quoted as describing a cell.",
+   "examples": [
+    "Modern copies of the jar, filled with vinegar, give about 0.5 volts and a very small current.",
+    "The verse speaks of a clean copper plate in an earthen pot, covered with copper sulphate, wet sawdust and zinc.",
+    "A thing that could work as a cell is not proof that anyone used it as one."
+   ],
+   "perspectives": [
+    {
+     "who": "Wilhelm König in 1938, and later popular writers",
+     "explanation": "The copper, the iron and the sealed jar look designed. People may have used it to plate small objects with gold or to give a tingle for healing."
+    },
+    {
+     "who": "Most archaeologists, such as those at the British Museum who have written on it",
+     "explanation": "Similar jars elsewhere held rolled documents. The asphalt seal covers the top completely, which would make refilling or wiring awkward. With no wires and no writings, 'battery' is a guess."
+    },
+    {
+     "who": "Those who quote the Agastya Samhita verse, and scholars who have looked for the source",
+     "explanation": "The verse does read like a working cell. But it became known through a book printed in the 1920s. No old dated manuscript containing it has been shown, so historians cannot say when it was written. Until one is found, it cannot be counted as ancient knowledge."
+    }
+   ],
+   "art": "A cut-away clay jar with a copper tube and an iron rod inside, a question mark beside it, and a palm-leaf manuscript page drawn next to it with another question mark.",
+   "context": "This card looks at two claims of ancient batteries and what evidence each has."
+  },
+  {
+   "concept": "What electric charge is, nobody can say",
+   "status": "idea",
+   "definition": "Electric charge is a property of some particles that makes them attract or repel each other. It comes in two kinds, called positive and negative.",
+   "description": "This whole lesson has been about charge moving. So what is charge? Physicists can say a great deal about what charge does. Like charges repel and unlike charges attract. Charge is never made or destroyed. Every electron carries exactly the same amount, and it has been measured to many decimal places. But ask what charge is, and the honest answer is that it is a property some particles have. That is a name, and it explains nothing. Nobody knows why charge comes in two kinds. Nobody knows why it comes in equal units, or why the unit has the size it has. So science has no final definition of electric charge. It has rules for how charge behaves, and they work extremely well.",
+   "examples": [
+    "The words 'positive' and 'negative' were chosen by Benjamin Franklin in about 1750. He could have picked them the other way round, and electrons would now be called positive.",
+    "A proton's charge matches an electron's exactly, though the two particles are quite different. Nobody knows why.",
+    "You can ask the same of mass, or of energy. Physics describes how they behave and does not say what they finally are."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who work on the basic laws, since the 1960s",
+     "explanation": "In the present theory of particles, charge is tied to a kind of symmetry in the laws of nature. This explains why charge is conserved. It does not explain why there are charged particles at all."
+    },
+    {
+     "who": "Paul Dirac, in 1931",
+     "explanation": "He showed that if even one magnetic particle with a single pole exists anywhere, charge would have to come in equal units. Nobody has found such a particle."
+    },
+    {
+     "who": "The Vaisheshika school of India, more than 2,000 years ago",
+     "explanation": "It listed qualities, such as colour, taste and touch, that belong to the smallest particles and cannot be explained by anything simpler. Electric charge was unknown to them. But the idea that explanation must stop at some basic qualities is the position physics is in with charge today."
+    }
+   ],
+   "art": "A single electron drawn as a small dot with a minus sign and a large question mark, with arrows showing it repelling another electron and attracting a proton.",
+   "context": "This card says plainly that science can describe how charge behaves but cannot say what charge is."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A cell does not make electric charge. It only moves charge round a loop.",
+   "evidence": "When the current in a simple circuit is measured on both sides of a bulb, the two readings are the same. As many electrons return to the cell each second as leave it. What the bulb takes is energy, and the electrons arrive back with less of it."
+  },
+  {
+   "text": "In a lemon cell the energy comes from the zinc, and the lemon supplies none.",
+   "evidence": "The same two metals give a similar voltage in salt water, vinegar or a potato. Two nails of the same metal in a lemon give no voltage. After long use, the zinc has lost mass and the lemon is little changed."
+  },
+  {
+   "text": "The charge of a single electron has been measured.",
+   "evidence": "In 1909 Robert Millikan and his student Harvey Fletcher in Chicago watched tiny charged oil drops held between two metal plates. The charge on a drop was always a whole-number multiple of one small amount. Fletcher did much of the work and devised the use of oil, and was not named on the main paper."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Electricity in a frog's leg comes from the animal's own body.",
+   "who": "Luigi Galvani, in a book of 1791",
+   "for": "A frog's leg twitches when a nerve is laid against a cut muscle, with no metal anywhere. Later measurements found a voltage across every living cell's membrane.",
+   "against": "In Galvani's best-known tests, the current came from two different metals in contact through wet tissue, as Volta showed. Galvani's idea of a special electric fluid stored in muscle was wrong in its details.",
+   "status": "accepted",
+   "context": "For decades Galvani was thought to have lost the argument. Today his main claim, that living tissue makes its own electrical signals, is accepted in a changed form."
+  },
+  {
+   "claim": "Hydrogen fuel cells are a better way than batteries to run cars without petrol.",
+   "who": "Some car makers, such as Toyota and Hyundai, and some energy planners",
+   "for": "A hydrogen tank refills in minutes and gives a long range. Fuel cells need little or no lithium or cobalt. For heavy trucks, trains and ships, batteries may be too heavy.",
+   "against": "Making hydrogen from water, compressing it and turning it back to electricity loses well over half the energy. A battery car uses the same electricity about two to three times as efficiently. Hydrogen is also hard to store and to carry.",
+   "status": "debated",
+   "context": "Most new electric cars today use batteries. For heavy, long-distance vehicles the question is open, and engineers disagree."
+  },
+  {
+   "claim": "Electrolysis of heavy water with a palladium electrode makes atomic nuclei join and gives out extra heat, a process called cold fusion.",
+   "who": "Martin Fleischmann and Stanley Pons, at a press conference in Utah in 1989",
+   "for": "They reported that their cells gave out more heat than the electricity put in could explain. Palladium does soak up very large amounts of hydrogen.",
+   "against": "Many laboratories tried to repeat it within weeks, and most found no extra heat. Fusion should give off particles called neutrons, and almost none were found. The heat measurements had errors.",
+   "status": "rejected",
+   "context": "This claim was announced to reporters before other scientists had checked it. It is here to show why results are repeated by others before they are trusted. A few researchers still study it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A cell on a shelf is ready to react and does nothing for years. Where is its energy while it waits?",
+   "kind": "deep",
+   "hint": "Think of a stretched rubber band, or water in a roof tank. Ask what 'stored' means in each."
+  },
+  {
+   "q": "Burning hydrogen and running a hydrogen fuel cell are the same reaction with the same products. What exactly is different?",
+   "kind": "deep",
+   "hint": "Follow the electrons in each case and ask what they pass through on their way."
+  },
+  {
+   "q": "The foil-wrapped nail stayed clean because the foil corroded. Is 'rusting' something iron does, or something that happens between iron and what is around it?",
+   "kind": "deep",
+   "hint": "Ask what you would need to know, besides the fact that it is iron, to predict if a nail will rust."
+  },
+  {
+   "q": "Physicists can measure charge to many decimal places and cannot say what it is. Can you understand something fully by knowing only how it behaves?",
+   "kind": "deep",
+   "hint": "Think about how well you know a friend, and what you know them by."
+  },
+  {
+   "q": "Franklin could have named the charges the other way round. How much of what we call a fact in science is a choice of words?",
+   "kind": "deep",
+   "hint": "Sort the statements 'electrons are negative' and 'electrons repel each other' into choice and finding."
+  },
+  {
+   "q": "Galvani and Volta each thought the other was wrong, and both turned out to be partly right. How can you tell, during an argument, if that might be happening?",
+   "kind": "big",
+   "hint": "Ask if the two sides are really answering the same question."
+  },
+  {
+   "q": "A phone battery is clean in your hand, and some of its cobalt was dug by children. Who is responsible for how a thing was made: the maker, the buyer, or someone else?",
+   "kind": "big",
+   "hint": "Trace who knew what, and who had the power to choose differently."
+  },
+  {
+   "q": "Davy stopped the copper corroding, and barnacles then covered the ships. Can any problem be solved without changing something else?",
+   "kind": "big",
+   "hint": "Think of a change at home or in your street that fixed one thing and affected another."
+  },
+  {
+   "q": "A jar that could work as a battery is not proof that it was one. What would be fair evidence that people long ago knew something?",
+   "kind": "big",
+   "hint": "List what you would hope to find beside the jar, and in the writings of the time."
+  }
+ ],
+ "story": {
+  "title": "The Long Way Round",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Karaikudi, Tamil Nadu, and on the coast nearby. The people and the shop are imagined. What is real: a cell keeps the two halves of a reaction apart so that electrons flow through the circuit, a lead and acid inverter battery and a lithium-ion pack both work this way, a zinc block on a boat is eaten in place of the steel, a torch left on with its ends joined by a wire runs down fast and gets hot, and nerves carry electrical signals. The Central Electrochemical Research Institute is in Karaikudi. Nobody in the story opens a cell, and nobody should.",
+  "text": [
+   "Meenal akka's shop stood on the main road in Karaikudi, between a sweet stall and a cycle-repair man. The board said 'Batteries, Inverters, All Repairs'. Valli, who was ten, came there after school because her house was next door and the shop was more interesting.",
+   "Today her cousin Arul, who was seven, had come along with a problem. He held up a toy auto. 'I put new cells in yesterday. I wanted more power, so I joined the two ends with a wire as well. It got hot. Now it is dead.'",
+   "Meenal akka took the cells out with a cloth and set them on the counter. 'You gave the electrons a short cut,' she said. 'They took it.'",
+   "'What short cut?'",
+   "Meenal akka wiped her hands. 'Inside this cell are two things that want to react. I should not say want. Two things that react whenever they can. One gives up electrons and the other takes them. If I mixed them in a bowl, the electrons would jump straight across. You would get a little heat and nothing else.'",
+   "'Like burning,' said Valli.",
+   "'Just like burning. So the person who makes the cell plays a trick. She keeps the two apart. Between them she puts a paste that electrons cannot cross. Now the only road from one to the other is out of this end, through whatever you connect, and back in at that end. The long way round.'",
+   "'And on the long way round is my auto,' said Arul.",
+   "'On the long way round is everything. The motor, the light, the horn. The electrons have to push through all of it to get home. That push is what you paid for. But you joined the ends with a bare wire. That road is easy, so nearly all of them took it. The cell emptied in an hour, into heat.'",
+   "Arul looked at his cells sadly. Valli looked at the shelves. There were torch cells, inverter batteries as heavy as a sack of rice, and a grey pack from an electric scooter.",
+   "'All of these are the same trick?' she asked.",
+   "'All of them. Lead in that one. Lithium in that one. In every one, two things kept apart and one long road between.'",
+   "A man in a lungi came in from the coast road with a pitted grey lump in a bag. It was Selvam, who ran a fishing boat at Thondi. 'My zinc is finished again, akka. The sea eats one every season.'",
+   "'The sea does not eat it,' said Meenal akka, and brought out a new block. 'Your boat does. Steel hull, zinc block, salt water between. Valli, what is that?'",
+   "Valli thought. Two different metals. A liquid between them. 'It is a cell,' she said slowly. 'The whole boat is a battery.'",
+   "'And nobody put a motor on the long way round,' said Meenal akka. 'The zinc gives up its electrons into the hull, and the push is spent on nothing we can use. Except one thing. While electrons pour into the steel, the steel cannot lose its own. So the hull does not rust.'",
+   "Selvam laughed. 'Thirty years I have bolted these on. I thought the zinc was a kind of medicine.'",
+   "'It is a kind of payment,' said Meenal akka. 'Something corrodes. You are choosing what.'",
+   "When he had gone, Valli sat quiet for a while. 'So rust is a battery with the ends joined by a bare wire,' she said. 'Like Arul's auto. The iron is the cell and also the short cut.'",
+   "Meenal akka looked at her with interest. 'I have sold batteries for twenty years and never said it so neatly. Go on.'",
+   "'And at the institute down the road, they study how to stop rust and how to make batteries. That is one subject, then. It is all about which way the electrons go round.'",
+   "'What about me?' said Arul. 'My teacher said nerves are electric. Am I a battery too?'",
+   "'Every cell in your body keeps charges apart across its skin,' said Meenal akka. 'When a nerve fires, they rush through for an instant. So yes, in a way. But I can tell you how a torch cell stores its push. How a thought rides on those small rushes, I cannot tell you, and I do not think the institute can either.'",
+   "Arul pressed his thumb against his wrist, feeling for the beat."
+  ],
+  "epiphany": "A battery is a reaction whose two halves are held apart, so that the electrons must take the long way round and do work on the way. Rust is the same reaction with no gap and no work done. Protecting a boat, charging a phone and firing a nerve are all ways of deciding which road the electrons take.",
+  "ask": [
+   "Valli said rust is a battery with its ends joined by a bare wire. Can you explain what she meant in your own words?",
+   "Selvam thought of the zinc as medicine and Meenal akka called it a payment. Which picture helps more, and why?",
+   "Meenal akka could explain a torch cell but not how a thought rides on electrical signals. What makes the second question so much harder?"
+  ],
+  "art": [
+   "A small battery shop on a busy street in Karaikudi, with shelves of cells and inverter batteries, a woman at the counter and two children looking at a toy auto.",
+   "A fisherman holding up a pitted, half-eaten grey zinc block beside a new smooth one.",
+   "A drawing in a child's notebook of a loop: a cell, a long wire passing through a motor and a bulb, and a short bare wire across the ends crossed out in red."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched it. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London describing a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at thirteen to bind books. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he said all his life that it gave him his start. In 1833 and 1834 Faraday measured electrolysis and found his two laws.",
+  "who": "Luigi Galvani, Lucia Galeazzi Galvani, Alessandro Volta, William Nicholson, Anthony Carlisle, Humphry Davy, Jane Marcet, Michael Faraday",
+  "when": "The 1780s to 1834",
+  "wrong_idea": "That the electricity in Galvani's frog tests was a special fluid stored in the animal's muscles. It fitted what people saw, because the leg moved by itself. Volta's pile, with no animal in it, showed that two metals and salt water are enough. Later work showed that nerves and muscles do make their own, different, electrical signals."
+ },
+ "roots": {
+  "context": "You have tested five nails and learnt how a cell sends electrons the long way round. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "Your bare nail in salt water rusted. Your nail wrapped in foil stayed clean, and the foil was eaten away. Both nails were the same iron in the same water. So the iron alone did not decide whether it rusted. What it was touching decided.",
+   "habit": "We say 'iron rusts' as if rusting were a fact about iron, carried inside it like its weight. We describe most things this way, as having their behaviour built in, and we forget to ask what they are joined to.",
+   "evidence": "Five nails of the same kind gave different results after a week. The dry nail and the foil-wrapped nail stayed clean, and the bare nail in salt water rusted most. Only the surroundings differed."
+  },
+  "three": {
+   "who_am_i": "Every cell in your body keeps positive and negative charges apart across its membrane, and lets them through in bursts. Your heartbeat, your movements and your seeing all ride on this. You are, among other things, a vast set of charges held apart and allowed to meet at the right moment.",
+   "what_is_life": "A flame lets electrons jump straight from fuel to oxygen. A living being makes them take a long road, and does the work of living along the way. Life can be seen as a way of holding apart what would otherwise meet at once.",
+   "what_is_this_world": "A cell never makes charge. Every bit of matter around you holds equal amounts of positive and negative, adding up to zero. All of electricity, from lightning to a phone, is that zero pulled a little apart and coming back together."
+  },
+  "thread": "Ordinary matter is electrically balanced, with as much positive as negative. A cell holds the two a little apart, and everything a battery does happens on the way back to balance. The nail and the foil showed that what a metal does depends on what it is joined to. Both findings point the same way: things are what they are through their connections, and the many arise from a balance that adds up to nothing. Consciousness is that ground of balance from which the pairs of the world arise. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, the opening invocation",
+    "teaching": "That is whole, and this is whole. From the whole, the whole comes forth. When the whole is taken from the whole, the whole remains.",
+    "link": "The verse speaks of the source of everything, and not of electricity. The lesson gives a small, exact picture of something like it. A neutral piece of matter can be drawn apart into positive and negative, do all the work of a battery, and return to neutral, and the total charge was zero the whole time."
+   },
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Thirty spokes share one hub, and the empty space at the centre makes the wheel useful. Clay is shaped into a pot, and the empty space inside makes the pot useful.",
+    "link": "Laozi was teaching that what is absent matters as much as what is present. In a cell, the useful thing is the gap. Without the separation between the two electrodes, the same substances give only a little heat."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988",
+    "teaching": "A sheet of paper cannot exist without the cloud, the rain, the tree and the logger. To be is to 'inter-be' with everything else.",
+    "link": "This is a Buddhist teacher's way of seeing, and chemistry does not prove it. But the nail in the tumbler is a plain case. The same iron rusted or did not rust, according to what it touched."
+   }
+  ],
+  "science": [
+   {
+    "text": "Electric charge is conserved. In every process ever measured, the total charge afterwards equals the total before.",
+    "status": "settled"
+   },
+   {
+    "text": "Some physicists, following Edward Tryon in 1973, have suggested that the total energy of the whole universe may also add up to zero.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most physicists and chemists, and the old Indian Charvaka school",
+   "view": "Charge is a property of particles, and it balances because that is how matter happened to form. A battery is a clever arrangement of metals. Seeing a lesson about wholeness or the self in a zinc block is a human habit of finding meaning, and nothing in the measurements calls for it."
+  },
+  "practice": {
+   "title": "Feeling your own current",
+   "mins": 3,
+   "say": "Sit quietly. Place two fingers on the inside of your wrist, below the thumb, until you feel the beat. Each beat begins with a small wave of electric change crossing your heart, as charges kept apart are let through. Count ten beats slowly. Now look at one object in the room, a steel tumbler or a book. It also holds positive and negative charge, in perfect balance, completely still. Sit for a few breaths knowing that you and the object are made of the same two charges.",
+   "kid": "Put two fingers on your wrist and find your pulse. Each beat starts with a tiny wave of electricity in your heart. Count ten beats. Then look at one thing in the room. That thing holds the same two kinds of charge as you, in perfect balance."
+  },
+  "ask": [
+   "If the nail's rusting depends on what it touches, what about you depends on what you are joined to?",
+   "A battery works only because two things are kept apart. Is being apart the opposite of being connected, or a kind of connection?",
+   "All the charge in the world adds up to zero. What does it mean for something to add up to nothing and still be full of activity?"
+  ],
+  "art": "A child sitting with two fingers on one wrist, eyes on a steel tumbler on the floor, with faint plus and minus signs drawn in both the child's outline and the tumbler."
+ },
+ "open_questions": [
+  {
+   "q": "What is electric charge, and why does it come in equal units?",
+   "why_open": "Physics has exact rules for how charge behaves, and no accepted account of what it is or why the electron's charge has its size. Dirac's idea would explain the units, but the particle it needs has never been found."
+  },
+  {
+   "q": "What will follow the lithium-ion cell?",
+   "why_open": "Sodium-ion cells use common salt-like materials and no lithium or cobalt, but are heavier. Solid-state cells replace the burnable liquid with a solid and could be safer, but are hard to make and to keep working over many charges. Nobody yet knows which will win, or if several will share the work."
+  },
+  {
+   "q": "What exactly happens in the thin layer that forms on the graphite of a lithium-ion cell?",
+   "why_open": "This layer, a few millionths of a millimetre thick, both protects the cell and slowly wears it out. It forms inside a sealed cell and changes when exposed to air, so it is very hard to study. Its make-up and growth are still being worked out."
+  },
+  {
+   "q": "Was the jar found near Baghdad ever used as a cell?",
+   "why_open": "It can produce a voltage, but no wires, plated objects or writings have been found to show that anyone used it that way. Without new finds, the question cannot be settled."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Batch packet 20C: the coverage line for this lesson (cells and batteries including lithium-ion, electroplating, stopping corrosion, Volta and Faraday)."
+  ],
+  "science": [
+   "Volta, A. (1800). On the electricity excited by the mere contact of conducting substances of different kinds. Philosophical Transactions of the Royal Society.",
+   "Faraday, M. (1834). Experimental researches in electricity, seventh series. Philosophical Transactions of the Royal Society.",
+   "Marcet, J. (1806). Conversations on Chemistry. London.",
+   "Piccolino, M. (1998). Animal electricity and the birth of electrophysiology: the legacy of Luigi Galvani. Brain Research Bulletin.",
+   "The Nobel Prize in Chemistry 2019: scientific background on lithium-ion batteries, the Royal Swedish Academy of Sciences.",
+   "Yazami, R. and Touzain, P. (1983). A reversible graphite-lithium negative electrode for electrochemical generators. Journal of Power Sources.",
+   "Amnesty International (2016). 'This is what we die for': human rights abuses in the Democratic Republic of the Congo power the global trade in cobalt.",
+   "Evans, U. R. (1926). The ferroxyl indicator in corrosion research. Metal Industry (London).",
+   "Davy, H. (1824). On the corrosion of copper sheeting by sea water, and on methods of preventing this effect. Philosophical Transactions of the Royal Society.",
+   "de Santana, C. D. and others (2019). Unexpected species diversity in electric eels with a description of the strongest living bioelectricity generator. Nature Communications.",
+   "Millikan, R. A. (1913). On the elementary electrical charge and the Avogadro constant. Physical Review. Fletcher, H. (1982). My work with Millikan on the oil-drop experiment. Physics Today.",
+   "Keyser, P. T. (1993). The purpose of the Parthian galvanic cells. Journal of Near Eastern Studies.",
+   "Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. Proceedings of the Royal Society A.",
+   "Tryon, E. P. (1973). Is the universe a vacuum fluctuation? Nature."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Main investigation suggested: five nails, seven days. Five plain iron nails of the same size (from a hardware shop, about 10 rupees, NOT galvanised or stainless), cleaned by a grown-up with sandpaper. Five clear plastic tumblers. (1) dry nail in an empty dry tumbler, (2) nail in tap water, (3) nail in salt water, one teaspoon of salt to a tumbler, (4) nail rubbed all over with cooking oil, in salt water, (5) nail wrapped tightly round the middle with a strip of aluminium kitchen foil, in salt water. Look and draw each day for 7 days. Expected: (1) no rust, (2) some rust in 2 to 4 days, (3) rust sooner and more, (4) little or no rust unless the oil has rubbed off, (5) nail clean or nearly so, with the foil turning dull, pitted and white-flecked. A person must run this once before it is published: the foil result depends on good contact between foil and nail and should be checked. A galvanised nail can be used in place of the foil nail as a backup. Nails are sharp, and salt water must be poured away afterwards and not drunk. The lemon cell (a galvanised nail and a piece of copper wire in a lemon) can be a second activity. One lemon cell will not light a bulb. Three or four in a row can make a small LED glow faintly in a dark room, and many families will not have an LED or a meter, so it is not the main investigation. Batteries only: no mains electricity anywhere. Never cut open, heat, crush or short-circuit any cell. Leaked or swollen cells are handled by a grown-up only. No strong acids or bases, no flame and no boiling are used.",
+  "main_investigation": "Five nails, seven days: which iron nail rusts, and what stops it? Dry, tap water, salt water, oiled in salt water, and wrapped in aluminium foil in salt water.",
+  "verify": [
+   "A lemon cell with zinc and copper gives about 0.9 volts. The zinc and copper pair gives about 1.1 volts in a Daniell cell.",
+   "Faraday's words of 1834 and William Whewell's part, and the meanings given.",
+   "Galvani's tests in the 1780s, his book of 1791, and Lucia Galeazzi Galvani's assistance in the laboratory. Volta's letter of March 1800. Matteucci and du Bois-Reymond in the 1840s.",
+   "Franklin's use of 'battery'.",
+   "Leclanché 1866. Planté 1859. Lead and acid cell about 2 volts.",
+   "Whittingham, Goodenough 1980, Yoshino 1985, Nobel Prize 2019. Rachid Yazami's graphite work of about 1980.",
+   "Phone battery sums: 4,000 milliampere-hours at 3.7 volts is 14.8 watt-hours. A typical life of about 500 to 1,000 full charges.",
+   "More than half the world's cobalt is mined in the Democratic Republic of the Congo. The Amnesty International report of 2016.",
+   "The Geological Survey of India's 2023 announcement of lithium at Reasi.",
+   "Nicholson and Carlisle 1800. Davy 1807. Aluminium needs about 13 to 15 kilowatt-hours per kilogram. The fan comparison (about 75 watts for 24 hours a day gives about 12.6 units a week). Recycling needs about one-twentieth of the energy. The smelter at Angul.",
+   "Faraday's ratios: 1 gram of hydrogen, 107.9 grams of silver, 31.8 grams of copper for the same charge. Faraday's remark about atoms is paraphrased.",
+   "Helmholtz 1881, Stoney 1891, Thomson 1897.",
+   "Kalai tinning of brass and copper vessels.",
+   "Evans's drop experiment in the 1920s and what the dyes showed.",
+   "The old Pamban bridge opened in 1914.",
+   "At a scratch, tin-plated steel rusts faster and zinc-coated steel is protected.",
+   "Davy 1824 and the fouling of the protected hulls.",
+   "Brearley 1913. Stainless steel needs about 10.5 per cent chromium.",
+   "The Central Electrochemical Research Institute at Karaikudi and its fields of work.",
+   "Membrane voltage about 0.07 volts. Electric eels give more than 600 volts (up to about 860 volts reported in 2019). Volta's phrase 'artificial electric organ'.",
+   "J. C. Bose's plant measurements.",
+   "Grove 1839. Fuel cells on Apollo. Hydrogen bus and train trials in India.",
+   "The Baghdad jar: height about 13 centimetres, date, König 1938, about 0.5 volts from copies, and the view that such jars held scrolls. The attribution to British Museum writers should be confirmed or changed to 'most archaeologists'.",
+   "The Agastya Samhita verse: its wording, and that it became known through a book printed in the 1920s with no dated old manuscript shown. If this cannot be confirmed, soften or remove.",
+   "Franklin's choice of positive and negative in about 1750. Dirac 1931.",
+   "The Vaisheshika list of basic qualities.",
+   "Millikan and Fletcher 1909, and Fletcher's later account.",
+   "Battery cars use electricity about two to three times as efficiently as hydrogen fuel cell cars.",
+   "Fleischmann and Pons 1989.",
+   "Faraday's background (blacksmith's son, left school at about 13, bookbinder's apprentice) and his debt to Jane Marcet's book.",
+   "Isha Upanishad invocation, Tao Te Ching 11 and the Thich Nhat Hanh paraphrase: check against a translation and the book.",
+   "Tryon 1973."
+  ],
+  "flashcard_words": [
+   "electron", "electric current", "circuit", "cell", "battery", "electrode", "anode", "cathode", "electrolyte", "ion", "oxidation", "reduction", "voltage", "volt", "Volta's pile", "primary cell", "dry cell", "zinc", "rechargeable cell", "charger", "inverter", "lithium", "lithium-ion cell", "graphite", "capacity", "e-waste", "cobalt", "electrolysis", "aluminium", "Faraday's laws", "electric charge", "electroplating", "plating", "corrosion", "rust", "barrier coating", "galvanised", "sacrificial protection", "alloy", "stainless steel", "membrane", "nerve signal", "electric eel", "fuel cell", "hydrogen", "positive and negative", "conserved"
+  ]
+ }
+}

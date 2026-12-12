@@ -1,0 +1,638 @@
+{
+ "id": "sci.chemistry.kinds-of-reactions.L5",
+ "title": "Combination, decomposition, displacement, and the electrons underneath: oxidation and reduction",
+ "level": 5,
+ "summary": {
+  "text": "A cut apple turns brown in the air, and a slice dipped in lemon juice stays pale. What is the air doing to the apple, and what is the lemon doing to stop it? In this lesson you race four slices and find the answer. You sort reactions into combination, decomposition and displacement by what happens to the partners. Then you look underneath and find electrons passing from one substance to another, in rusting, in burning, in a browning apple and in your own breathing.",
+  "art": "Four apple slices on a steel plate, one bare and brown, one wrapped, one wet and one shining with lemon juice and still pale, with a clock beside them."
+ },
+ "intro": {
+  "hook": "Look at an iron gate, a window grille or an old cycle chain. Find a patch of rust. Rub it with a finger and look at the red-brown powder. A magnet picks up iron filings easily. Would it pick up this powder as well as it picks up iron?",
+  "text": "Rust comes from iron, and it is no longer iron. It is a new substance with a new colour, and it crumbles where iron bends. Something from the air has joined the iron. In the Class 4 lesson on kinds of reactions, you sorted changes into joining, splitting, swapping and burning. Today you ask a deeper question. When substances change partners, what passes between them?",
+  "art": "A child's finger with red-brown rust powder on it beside a rusty window grille."
+ },
+ "outcomes": [
+  "I can tell a combination reaction from a decomposition reaction, and say why one can undo the other.",
+  "I can say what a displacement reaction is, and use the reactivity series to predict which metal displaces which.",
+  "I can tell a double displacement reaction, where two compounds swap partners, from a single displacement.",
+  "I can explain oxidation and reduction in two ways: by oxygen gained or lost, and by electrons lost or gained.",
+  "I can explain why oxidation never happens without reduction.",
+  "I can name the same kind of reaction in rusting, burning, a browning apple and breathing.",
+  "I can say how people get metals out of rock, and name early Indian work on iron and zinc.",
+  "I can say where sorting reactions into kinds stops working."
+ ],
+ "explanations": [
+  {
+   "concept": "Combination: two or more substances join into one new substance",
+   "status": "defined",
+   "definition": "In a combination reaction, two or more substances react and form a single new substance. A substance made of two or more kinds of atom bonded together is called a compound.",
+   "description": "Chemists sort reactions by what happens to the partners. The first kind is combination. Two substances go in, and one comes out. Hydrogen gas and oxygen gas combine to make water. Carbon in charcoal combines with oxygen to make carbon dioxide. Iron combines slowly with oxygen and water from the air to make rust. In each case the atoms that were in two substances are now bonded in one. No atom is made and none is destroyed. Chemists write this as an equation with an arrow. Iron plus oxygen gives iron oxide. The arrow means 'changes into'.",
+   "examples": [
+    "2H₂ + O₂ → 2H₂O. Four hydrogen atoms and two oxygen atoms go in, and the same atoms come out as two water molecules.",
+    "C + O₂ → CO₂, when charcoal burns.",
+    "Quicklime and water combine to make slaked lime, the chuna of whitewash, and give out a lot of heat. This one is for reading only, because quicklime burns skin."
+   ],
+   "perspectives": [],
+   "one_view": "This is a way of sorting that chemists agree on. Its limits come in a later card.",
+   "art": "Two separate groups of balls, one of hydrogen pairs and one of oxygen pairs, with an arrow to a single group of water molecules.",
+   "context": "This card names the first kind of reaction, in which substances join into one."
+  },
+  {
+   "concept": "Decomposition: one substance splits into two or more, and it needs energy",
+   "status": "defined",
+   "definition": "In a decomposition reaction, a single compound breaks down into two or more simpler substances. Energy must be supplied as heat, light or electricity.",
+   "description": "Decomposition is the opposite pattern. One substance goes in, and two or more come out. Bonds must be broken, so energy has to be put in. Heat does it for baking soda. In a hot oven, the baking soda in a cake batter splits into washing soda, water and carbon dioxide gas. The gas makes the bubbles that lift the cake. Electricity does it for water, which splits into hydrogen and oxygen, as the Class 3 lesson on bonds shows with a pencil and a battery. Light does it for silver bromide, the pale compound on old camera film. Where light falls, tiny grains of dark silver form, and that makes the picture.",
+   "examples": [
+    "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂, when baking soda is heated above about 80 degrees Celsius.",
+    "2H₂O → 2H₂ + O₂, with electricity.",
+    "Dead leaves on a forest floor are broken down by fungi and bacteria into simpler substances that plants take up again. This is decomposition done by living beings, in many small steps."
+   ],
+   "perspectives": [],
+   "one_view": "Chemists agree on this pattern and on the need for an energy supply.",
+   "art": "One group of baking soda units with a flame-free heat symbol and an arrow to three groups: washing soda, water and carbon dioxide bubbles in a cake.",
+   "context": "This card names the second kind of reaction, in which one substance splits, and says it needs energy."
+  },
+  {
+   "concept": "Combination can undo decomposition: the lime that turns back into stone",
+   "status": "defined",
+   "definition": "A cycle of reactions is a chain of changes that ends with the substance it began with.",
+   "description": "Limestone is a rock made of calcium carbonate. For thousands of years people have heated it in kilns to about 900 degrees Celsius. It decomposes into quicklime and carbon dioxide. Builders add water, and the quicklime combines with it to make slaked lime, a soft white paste. They spread the paste on a wall. Over months and years, the slaked lime combines with carbon dioxide from the air. It turns back into calcium carbonate, the same compound as the rock. One decomposition and two combinations make a full circle. The wall is, in the end, a sheet of limestone that people shaped while it was soft.",
+   "examples": [
+    "Heat: CaCO₃ → CaO + CO₂. Water: CaO + H₂O → Ca(OH)₂. Air: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.",
+    "The smooth white lime plaster on old houses in Chettinad, Tamil Nadu, hardened in this way.",
+    "A whitewashed wall is soft enough to rub off for the first few days and harder some weeks later."
+   ],
+   "perspectives": [
+    {
+     "who": "Lime workers and masons across India",
+     "explanation": "Recipes for lime plaster were handed down by craftspeople. Many added jaggery, kadukkai, a dried fruit, or plant juices to the lime. Studies of old plasters find that such additions change how the crystals grow and can make the plaster tougher."
+    },
+    {
+     "who": "Joseph Black in Scotland, in 1756",
+     "explanation": "He weighed limestone before and after heating and showed that the loss in weight was a gas, which he called 'fixed air'. It was carbon dioxide. This was one of the first times anyone followed a reaction by weighing."
+    }
+   ],
+   "art": "A circle of three pictures joined by arrows: a lump of limestone in a kiln, a bucket of white paste, and a plastered wall with small arrows of carbon dioxide going in.",
+   "context": "This card joins the first two kinds of reaction in one real cycle, from limestone to wall plaster and back."
+  },
+  {
+   "concept": "Displacement: one element takes another's place in a compound",
+   "status": "defined",
+   "definition": "In a displacement reaction, an element reacts with a compound and takes the place of another element in it. The element that was displaced is set free.",
+   "description": "In the third kind of reaction, an element meets a compound and pushes one partner out. Copper sulphate is a blue compound of copper, sulphur and oxygen. Dissolve it in water and put in a clean iron nail. Within minutes a red-brown coat of copper metal covers the nail. Over an hour the blue of the liquid fades to pale green. Iron has gone into the liquid and taken copper's place in the compound. The copper has come out as metal. Iron plus copper sulphate gives iron sulphate plus copper. The same number of each atom is there before and after. Only the partners have changed.",
+   "examples": [
+    "Fe + CuSO₄ → FeSO₄ + Cu.",
+    "Zinc dropped into the same blue liquid also gets a copper coat.",
+    "A piece of copper put into iron sulphate solution does nothing. The reaction goes one way only."
+   ],
+   "perspectives": [],
+   "one_view": "The reaction and its direction are observed facts. The reason for the direction is in the next card.",
+   "art": "A plastic tumbler of blue liquid with a grey nail, and beside it the same tumbler later with pale green liquid and a copper-coloured nail.",
+   "context": "This card names the third kind of reaction, in which one element pushes another out of a compound."
+  },
+  {
+   "concept": "The reactivity series says which metal displaces which",
+   "status": "defined",
+   "definition": "The reactivity series is a list of metals in order of how readily they react. A metal displaces any metal below it in the list from that metal's compounds.",
+   "description": "Iron displaces copper, and copper cannot displace iron. Chemists tested many pairs like this and put the metals in order. The list runs from the most reactive to the least: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold. Any metal can displace the ones below it. The list also explains where metals are found. Gold is at the bottom. It hardly reacts with anything, so people find it in rock and river sand as shining metal. Iron is higher up. In nature it is always found combined with oxygen, as red and black rock called ore. Aluminium is higher still, and holds its oxygen so firmly that nobody could free the metal until the 1800s.",
+   "examples": [
+    "Zinc is above iron, so zinc displaces iron. Silver is below copper, so copper displaces silver.",
+    "Gold jewellery from Keeladi in Tamil Nadu, more than 2,000 years old, still shines. Iron tools of the same age are mostly rust.",
+    "Sodium is so reactive that it is never found as a metal in nature, only in compounds such as common salt."
+   ],
+   "perspectives": [],
+   "one_view": "The order comes from many repeated tests and chemists agree on it. A few neighbours in the list change places under special conditions.",
+   "art": "A ladder with a metal's name on each rung from potassium at the top to gold at the bottom, with a nugget of gold drawn beside the lowest rung and red rock beside iron.",
+   "context": "This card gives the order of metals that predicts every displacement."
+  },
+  {
+   "concept": "Double displacement: two compounds swap partners",
+   "status": "defined",
+   "definition": "In a double displacement reaction, two compounds exchange parts and form two new compounds. Often one of the new compounds does not dissolve, and it appears as a solid called a precipitate.",
+   "description": "Sometimes no free element is involved. Two compounds meet in water, and each gives its partner to the other. Tap water in many Indian cities is 'hard'. It holds dissolved calcium compounds. Soap is a compound of sodium. When soap meets hard water, the calcium and the sodium swap places. The new calcium compound does not dissolve. It shows up as grey-white scum on the bucket. One fizz in the kitchen holds two kinds of reaction. Baking soda and vinegar first swap partners and make carbonic acid. The carbonic acid then decomposes at once into water and carbon dioxide gas. So sorting a reaction sometimes means finding the steps inside it.",
+   "examples": [
+    "Soap in rainwater or filtered soft water lathers easily. In hard borewell water the same soap makes scum first.",
+    "Step 1: baking soda + vinegar → sodium acetate + carbonic acid. Step 2: carbonic acid → water + carbon dioxide.",
+    "The white crust inside a kettle forms when dissolved calcium compounds change into calcium carbonate, which does not dissolve."
+   ],
+   "perspectives": [],
+   "one_view": "Chemists agree on this pattern. Whether a reaction counts as one step or two depends on how closely it is examined.",
+   "art": "Two pairs of dancers, each pair in matching colours, and then the same four dancers with partners exchanged.",
+   "context": "This card adds the pattern in which two compounds exchange partners, and shows that one fizz can hold two kinds of reaction."
+  },
+  {
+   "concept": "Oxidation first meant gaining oxygen, and rusting and burning are both oxidation",
+   "status": "defined",
+   "definition": "In its first meaning, oxidation is a reaction in which a substance combines with oxygen.",
+   "description": "About one-fifth of the air is oxygen gas. Many combination reactions are reactions with this oxygen, and they have their own name, oxidation. When a candle or firewood burns, the fuel combines with oxygen quickly, with heat and light. When iron rusts, the iron combines with oxygen slowly, over weeks, with water helping. The speeds are very different. The kind of reaction is the same. One test shows that rusting really adds something from the air. Weigh clean iron, let all of it rust, and weigh again. It has become heavier. Ten grams of iron make about fourteen grams of dry iron oxide. The extra four grams are oxygen.",
+   "examples": [
+    "A cycle left out through one monsoon in Mumbai or Kochi shows rust on every scratch.",
+    "Burning: fast oxidation, finished in minutes. Rusting: slow oxidation, taking weeks to years.",
+    "Wet steel wool pushed into the bottom of an upturned tumbler standing in water uses up oxygen as it rusts, and the water inside rises by about one-fifth of the tumbler's height in a few days."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier in Paris, in the 1770s, working with Marie-Anne Paulze Lavoisier",
+     "explanation": "He showed by careful weighing that burning and the rusting of metals both take something from the air, and he named it oxygen. Marie-Anne Paulze Lavoisier kept the records, drew the apparatus and translated the English chemists' papers for the laboratory."
+    }
+   ],
+   "art": "A balance with a clean iron nail on one pan and, in a second picture, the same nail fully rusted and the pan lower, with the extra weight marked 'oxygen'.",
+   "context": "This card gives the first meaning of oxidation and shows that rusting and burning are the same kind of reaction at different speeds."
+  },
+  {
+   "concept": "Reduction first meant taking oxygen away, and it is how metal is won from rock",
+   "status": "defined",
+   "definition": "In its first meaning, reduction is a reaction in which a compound loses oxygen. An ore is a rock from which a metal can be obtained.",
+   "description": "Iron ore is iron already combined with oxygen. To get iron metal, the oxygen must be taken away. This is called reduction. For about three thousand years people have done it with charcoal, which is nearly pure carbon. In a very hot furnace, carbon takes the oxygen from the ore. The ore is 'led back' to metal, which is what the old word reduce meant. Indian smelters were among the best in the world. The iron pillar in Delhi was made about 400 CE. It stands over seven metres tall and weighs more than six tonnes. After sixteen centuries in the open it has hardly rusted.",
+   "examples": [
+    "Fe₂O₃ + 3CO → 2Fe + 3CO₂. The carbon monoxide comes from the charcoal.",
+    "The Agaria, an Adivasi community of central India, smelted iron in small clay furnaces for many generations.",
+    "Steel from South India, later called wootz, was sold as far as West Asia more than 2,000 years ago and was famous for sword blades."
+   ],
+   "perspectives": [
+    {
+     "who": "R. Balasubramaniam of the Indian Institute of Technology Kanpur, in about 2000",
+     "explanation": "He studied the Delhi pillar's surface. The iron holds much more phosphorus than modern iron, because of how the old smelters worked. The phosphorus helped a thin, tight film to form on the surface, and the film keeps air and water from the iron underneath."
+    },
+    {
+     "who": "Agaria tradition, as recorded by Verrier Elwin in 1942",
+     "explanation": "The Agaria tell of iron as a gift of their own ancestors and gods, and the furnace is treated with great respect. The skill was passed on by practice and story, with no written chemistry."
+    }
+   ],
+   "art": "A small clay furnace with layers of red ore and black charcoal, a worker at the bellows, and a glowing lump of iron at the base, drawn as a diagram and not a scene to copy.",
+   "context": "This card gives the first meaning of reduction, and shows it in the old Indian craft of making iron."
+  },
+  {
+   "concept": "Oxidation and reduction always happen together",
+   "status": "defined",
+   "definition": "A redox reaction is a reaction in which one substance is oxidised while another is reduced. The word joins 'reduction' and 'oxidation'.",
+   "description": "Look again at the furnace. The ore loses oxygen, so the ore is reduced. Where does the oxygen go? The carbon takes it and becomes carbon dioxide. The carbon has gained oxygen, so the carbon is oxidised. The two changes are one event seen from two sides. Oxygen atoms cannot vanish, so anything that loses them must hand them to something else. This is true every time. When a candle burns, the wax is oxidised and the oxygen gas is reduced. Chemists call the pair a redox reaction. If you find an oxidation, you can always ask what was reduced. There is always an answer.",
+   "examples": [
+    "Furnace: iron oxide is reduced, carbon is oxidised.",
+    "Rusting: iron is oxidised, oxygen from the air is reduced.",
+    "A see-saw: one end cannot go up unless the other end goes down."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from the fact that atoms are kept in every reaction, and chemists agree on it.",
+   "art": "A see-saw with 'iron oxide loses oxygen' on the end going down and 'carbon gains oxygen' on the end going up, with an oxygen atom passing between them.",
+   "context": "This card shows that oxidation and reduction are two halves of one event."
+  },
+  {
+   "concept": "The deeper meaning: oxidation is losing electrons, and reduction is gaining them",
+   "status": "defined",
+   "definition": "Oxidation is the loss of electrons. Reduction is the gain of electrons. Electrons are the tiny negatively charged particles on the outside of every atom.",
+   "description": "Chemists then met reactions that looked just like oxidation but had no oxygen in them. Sodium metal reacts with chlorine gas to make common salt. They asked what is the same in all these cases. The answer is electrons. An oxygen atom attracts electrons strongly. When iron combines with oxygen, each iron atom gives up electrons and the oxygen takes them. So the deeper meaning is this. To be oxidised is to lose electrons. To be reduced is to gain them. Now look at the nail in copper sulphate. Each iron atom gives two electrons to a copper particle in the liquid. Iron is oxidised, copper is reduced, and no oxygen moves at all. Batteries use this passing of electrons, as the lessons on electrochemistry show.",
+   "examples": [
+    "Sodium and chlorine: each sodium atom loses one electron and each chlorine atom gains one.",
+    "A displacement of one metal by another is always a redox reaction.",
+    "A memory aid in English: 'OIL RIG', for Oxidation Is Loss, Reduction Is Gain."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists before about 1900",
+     "explanation": "Oxidation meant combining with oxygen, and that was a full and useful definition for the reactions they knew."
+    },
+    {
+     "who": "Chemists after the electron was discovered by J. J. Thomson in 1897",
+     "explanation": "The meaning was widened to the loss of electrons. The old meaning is still correct. It is one case of the wider one."
+    }
+   ],
+   "art": "An iron atom handing two small dots marked 'electrons' to a copper particle in blue liquid, with labels 'oxidised' and 'reduced'.",
+   "context": "This card gives the modern meaning of oxidation and reduction, by electrons lost and gained."
+  },
+  {
+   "concept": "Some reactions are not redox, so there are two ways of sorting",
+   "status": "defined",
+   "definition": "A reaction is redox if electrons pass from one substance to another. If no substance gains or loses electrons, the reaction is not redox.",
+   "description": "Not every reaction passes electrons. When soap meets hard water, calcium and sodium swap partners. Each keeps the same number of electrons that it had before. Nothing is oxidised and nothing is reduced. The same is true of baking soda and vinegar. So there are now two ways to sort a reaction. One asks about the pattern of partners: combination, decomposition, displacement or double displacement. The other asks about electrons: redox or not. The two ways cut across each other. Rusting is a combination and a redox reaction. Slaked lime taking carbon dioxide from the air is a combination and not redox. Each way of sorting shows something the other hides.",
+   "examples": [
+    "Iron + oxygen → rust: combination, redox.",
+    "Slaked lime + carbon dioxide → limestone: combination, not redox.",
+    "Iron + copper sulphate: displacement, redox. Soap + hard water: double displacement, not redox."
+   ],
+   "perspectives": [],
+   "one_view": "Both ways of sorting are standard. Which one a chemist uses depends on the question being asked.",
+   "art": "A grid with rows marked combination, decomposition, displacement and double displacement, and two columns marked 'redox' and 'not redox', with one example in each filled box.",
+   "context": "This card shows that the four patterns and the redox test are two separate ways of sorting the same reactions."
+  },
+  {
+   "concept": "A cut apple browns by oxidation, and lemon juice is oxidised in its place",
+   "status": "defined",
+   "definition": "An enzyme is a protein made by living cells that speeds up one particular reaction. An antioxidant is a substance that is oxidised easily, and so protects other substances from oxidation.",
+   "description": "Inside an apple's cells are colourless substances and, kept apart from them, an enzyme. A knife breaks the cells open. Now the enzyme, the colourless substances and oxygen from the air all meet. The enzyme helps the oxygen take electrons from the colourless substances. They are oxidised, and they join into brown compounds. Lemon juice stops this in two ways. Lemon juice holds vitamin C, which gives up electrons very easily. The oxygen takes electrons from the vitamin C first, and the apple's own substances are left alone. Lemon juice is also acidic, and the enzyme works slowly in acid. A wrapped slice stays pale for a simpler reason. Little oxygen can reach it.",
+   "examples": [
+    "Brinjal, potato, banana and raw plantain brown in the same way.",
+    "Cooks in Tamil Nadu and Kerala drop cut raw banana and brinjal into water with a little buttermilk or tamarind. The water keeps oxygen out and the acid slows the enzyme.",
+    "The browning of tea leaves, as green leaves are rolled and left in air to make black tea in Assam and the Nilgiris, is the same enzyme at work."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant scientists",
+     "explanation": "For the apple, browning is useful. The brown compounds can slow the growth of fungi and bacteria at a wound. What a cook calls spoiling is part of how the fruit protects the seeds inside."
+    }
+   ],
+   "art": "A zoom into a cut apple surface: broken cells, an enzyme drawn as a small helper shape, oxygen molecules arriving, and colourless dots turning brown.",
+   "context": "This card explains the browning of cut fruit as a redox reaction, and how lemon juice stops it."
+  },
+  {
+   "concept": "Breathing feeds a slow, stepwise oxidation in every cell",
+   "status": "defined",
+   "definition": "Respiration is the set of reactions in living cells that oxidises food, such as the sugar glucose, and releases energy the cell can use.",
+   "description": "You breathe in oxygen and breathe out carbon dioxide. A burning candle does the same. Inside your cells, glucose from your food is oxidised. Overall, glucose and oxygen become carbon dioxide and water, and energy is released. That is the same overall reaction as burning sugar. The difference is in the steps. A flame releases the energy all at once as heat and light. A cell passes the electrons from glucose down a chain of many small steps. At each step the cell catches a little of the energy and stores it. Most of these steps happen in mitochondria, small parts inside the cell. So your body is carrying out oxidation every second, at body temperature, with no flame.",
+   "examples": [
+    "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, the overall reaction of both burning glucose and respiration.",
+    "Breathe onto a cold steel plate. The mist is water, and some of that water was made in your cells in this reaction.",
+    "A sprouting moong seed, a yeast cell in rising dough and a banyan tree all respire."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier and Pierre-Simon Laplace, in 1783",
+     "explanation": "They kept a guinea pig in a chamber packed round with ice and measured how much ice the animal's body heat melted. They compared it with burning charcoal that gave out the same carbon dioxide. The amounts of heat were close. Lavoisier concluded that breathing is a slow combustion."
+    },
+    {
+     "who": "Biochemists since the 1930s, including Hans Krebs and Peter Mitchell",
+     "explanation": "The likeness to burning is only in the overall reaction. Inside a cell, glucose never meets oxygen directly. Electrons are passed along step by step, and oxygen receives them only at the very end."
+    }
+   ],
+   "art": "On the left a flame over a spoon of sugar with one big burst of heat. On the right a staircase inside a cell, with an electron stepping down and a small packet of energy collected at each step.",
+   "context": "This card shows that respiration in living cells is oxidation carried out in many small steps."
+  },
+  {
+   "concept": "Plants run the reaction the other way, and living beings filled the air with oxygen",
+   "status": "defined",
+   "definition": "Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen gas.",
+   "description": "Respiration oxidises sugar to carbon dioxide. Photosynthesis goes the opposite way. A leaf uses the energy of sunlight to reduce carbon dioxide to sugar. The electrons for this are taken from water. The water is oxidised, and oxygen gas is released. The young Earth had almost no oxygen gas in its air. Then tiny living beings called cyanobacteria began to photosynthesise. About 2.4 billion years ago, oxygen began to build up in the air and sea. The iron dissolved in the old seas was oxidised and sank as rust. It lies today in red-banded rocks, including the iron ore hills of Karnataka, Odisha and Jharkhand. So the ore in the furnace was oxidised by living beings long ago.",
+   "examples": [
+    "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, with light. It is the respiration equation read backwards.",
+    "The oxygen you breathe in now was released by a plant, an alga or a cyanobacterium.",
+    "Banded iron rocks show thin red and grey layers, laid down on the sea floor over a very long time."
+   ],
+   "perspectives": [],
+   "one_view": "The overall reaction and the rise of oxygen are well supported by evidence. Why the rise came when it did is debated, and is described under the challenging views.",
+   "art": "A circle with a leaf on one side and a breathing child and a crow on the other, joined by arrows marked 'sugar and oxygen' one way and 'carbon dioxide and water' the other.",
+   "context": "This card shows photosynthesis as the reverse redox reaction to respiration, and tells how living beings put oxygen in the air."
+  },
+  {
+   "concept": "Some metals are protected by their own oxide, and iron is not",
+   "status": "defined",
+   "definition": "Corrosion is the slow damage of a metal by reaction with its surroundings. Some metals form an oxide layer that seals the surface and stops further reaction.",
+   "description": "Aluminium is above iron in the reactivity series. So it should corrode faster than iron. Yet an aluminium vessel lasts for decades and an iron one rusts in a season. The reason is the oxide itself. Fresh aluminium reacts with air within seconds. The aluminium oxide that forms is a hard, clear layer, a few millionths of a millimetre thick. It clings to the metal and seals it, so no more oxygen gets through. Iron oxide behaves differently. Rust is loose and flaky. It lets water and air through, and it falls away and bares fresh iron. So iron goes on rusting until nothing is left. What matters is how the product of the reaction sits on the metal.",
+   "examples": [
+    "Stainless steel is iron with at least about one-tenth chromium. The chromium forms a thin sealing oxide, which is why a steel tumbler does not rust.",
+    "Old copper roofs and statues turn green. The green layer is a copper compound that also protects the metal below.",
+    "Silver anklets turn black. That layer is silver sulphide, made with sulphur compounds in the air, and no oxygen is in it. It is still an oxidation, because the silver has lost electrons."
+   ],
+   "perspectives": [],
+   "one_view": "These layers have been measured and chemists agree on how they protect.",
+   "art": "Two cut-away views: aluminium with a thin unbroken clear layer and oxygen bouncing off, and iron with a cracked flaky layer and oxygen and water getting through.",
+   "context": "This card explains why a more reactive metal such as aluminium can outlast iron."
+  },
+  {
+   "concept": "A flame is a redox reaction, and oxygen is not the only substance that can take the electrons",
+   "status": "defined",
+   "definition": "An oxidising agent is a substance that takes electrons from another substance, and is reduced. A reducing agent is a substance that gives electrons, and is oxidised.",
+   "description": "In a flame, the fuel gives electrons and oxygen takes them. Chemists call the taker the oxidising agent and the giver the reducing agent. Oxygen from the air is the usual taker on Earth. Other substances can do the same work. A rocket flies above the air, so it carries its own oxidising agent in a tank. The top stage of the LVM3 rocket of the Indian Space Research Organisation, which launched Chandrayaan-3 in 2023, burns liquid hydrogen with liquid oxygen. The only product is water. Because a fire needs a giver, a taker and enough heat to start, removing any one of the three puts it out.",
+   "examples": [
+    "A fire blanket and a carbon dioxide extinguisher keep the oxidising agent, oxygen, away from the fuel.",
+    "Water on a wood fire takes away heat.",
+    "Packets of chips are filled with nitrogen gas and not air, so the oil in the chips is not oxidised and does not go rancid."
+   ],
+   "perspectives": [],
+   "one_view": "These are standard terms and chemists agree on them.",
+   "art": "A triangle with corners marked 'fuel gives electrons', 'oxygen takes electrons' and 'heat to start', and a rocket beside it with two tanks marked hydrogen and oxygen.",
+   "context": "This card names the giver and the taker of electrons in a redox reaction, using fire and a rocket."
+  },
+  {
+   "concept": "Indian metal workers reduced zinc ore centuries before the chemistry was written",
+   "status": "defined",
+   "definition": "Zinc is a metal that boils at 907 degrees Celsius, which is below the temperature needed to reduce its ore. So zinc leaves the furnace as a vapour, a gas, and must be cooled and caught.",
+   "description": "Zinc was one of the hardest metals to win from rock. In a furnace hot enough to reduce the ore, the zinc comes off as a vapour. If the vapour meets air, it is oxidised straight back. At Zawar in Rajasthan, workers solved this by about the 12th century CE, and perhaps earlier. They packed ore and charcoal into clay pots, sealed them, and placed them upside down over a cool chamber. The zinc vapour passed down a clay tube, away from the air, and dripped out as liquid metal. Archaeologists found rows of these pots still in place. Europe learnt to make zinc in the 1700s, and the method came there from Asia.",
+   "examples": [
+    "Zinc and copper together make brass, the metal of many lamps and vessels.",
+    "The heaps of used clay pots at Zawar show that zinc was made there on a large scale.",
+    "The same idea, heating a substance to vapour and cooling it elsewhere, is used to make attar perfume in Kannauj."
+   ],
+   "perspectives": [
+    {
+     "who": "Indian texts on rasashastra, the study of minerals and metals, such as the Rasaratna Samuccaya of about the 13th century CE",
+     "explanation": "They describe heating zinc ore with plant matter in a closed vessel and collecting the metal. They explain changes in metals through ideas of their own, such as 'killing' a metal by roasting it to a powder called bhasma. A bhasma is in most cases an oxide."
+    },
+    {
+     "who": "The archaeologists Paul Craddock, K. T. M. Hegde and their colleagues, who dug at Zawar in the 1980s",
+     "explanation": "Their finds show working furnaces and give dates for large-scale production. They treat the texts and the furnaces together as evidence of a long tradition of skilled experiment."
+    }
+   ],
+   "art": "A cut-away drawing of an upside-down clay pot in a furnace, with zinc vapour passing down a tube into a cool chamber and dripping into a bowl.",
+   "context": "This card shows an Indian solution to a hard reduction problem, getting zinc from its ore."
+  },
+  {
+   "concept": "In many redox reactions no electron fully leaves, and chemists count as if it did",
+   "status": "idea",
+   "definition": "An oxidation state is a number chemists give to an atom in a compound. It is the charge the atom would have if every shared electron were handed wholly to the atom that attracts it more.",
+   "description": "When sodium meets chlorine, an electron really does move from one atom to the other. Burning methane is less clear. Carbon dioxide and water are made, and in them every electron is still shared between atoms. Nothing has been handed over completely. The shared electrons have only shifted nearer to oxygen. To keep track, chemists use a rule. They pretend that each shared pair belongs wholly to the atom that attracts it more, and work out a number for each atom called its oxidation state. If the number goes up, they say the atom was oxidised. The rule works very well. But it is bookkeeping, and the world body of chemists revised its definition as recently as 2016.",
+   "examples": [
+    "Carbon in methane is counted as minus 4. Carbon in carbon dioxide is counted as plus 4. So carbon is said to be oxidised.",
+    "No instrument can read an oxidation state straight off an atom.",
+    "Two children share a plate of murukku. A scorekeeper who must write down one owner writes the name of the child sitting nearer the plate."
+   ],
+   "perspectives": [
+    {
+     "who": "Most working chemists",
+     "explanation": "Oxidation states are a counting tool. They let people balance equations and predict reactions, and that is all they need to do."
+    },
+    {
+     "who": "Chemists who study bonding closely, such as those on the IUPAC group led by Pavel Karen that wrote the 2016 definition",
+     "explanation": "The real spread of electrons in a molecule is smooth, and for some compounds two fair ways of counting give different oxidation states. The definition had to say which way to choose."
+    }
+   ],
+   "art": "A methane molecule and a carbon dioxide molecule, each with its electron cloud shaded, and a ledger book beside them with the entries 'minus 4' and 'plus 4'.",
+   "context": "This card says honestly that 'losing electrons' is often a way of counting shared electrons, and not a full hand-over."
+  },
+  {
+   "concept": "The kinds of reaction are our way of sorting, and nature does not always fit them",
+   "status": "debated",
+   "definition": "A classification is a set of groups that people make to organise what they observe. A good one helps prediction, and none is final.",
+   "description": "This lesson has used two ways of sorting reactions. Both are useful, and both leak. A candle flame involves hundreds of separate steps, and no single box holds them. Many reactions in living cells are no clear combination, decomposition or displacement. Some chemists think the four patterns should be dropped from school books. They would sort every reaction by what moves: an electron, a proton or a pair of electrons. Others reply that the four patterns are the easiest way to begin, because a learner can see the partners change. There is no experiment that can settle this. It is a disagreement about which way of looking helps most.",
+   "examples": [
+    "Baking soda and vinegar: double displacement, then decomposition.",
+    "A burning candle: a combination with oxygen overall, a decomposition of wax on the way, and redox throughout.",
+    "A library can shelve one book under history, under science or under Tamil Nadu. The book does not change."
+   ],
+   "perspectives": [
+    {
+     "who": "Authors of school chemistry books in India and many other countries",
+     "explanation": "The four patterns give beginners a way to predict the products of simple reactions."
+    },
+    {
+     "who": "Chemistry teachers and researchers who study how reactions happen step by step",
+     "explanation": "Sorting by what is transferred, an electron or a proton, covers far more reactions and matches what the molecules do."
+    },
+    {
+     "who": "The Jain teaching of anekantavada, 'many-sidedness'",
+     "explanation": "Any real thing has many aspects, and each description catches some of them. Two descriptions can both be right from where each stands."
+    }
+   ],
+   "art": "The same pile of reaction cards sorted in two different ways on two tables, one by partner pattern and one by 'electron moves' and 'proton moves'.",
+   "context": "This card shows that sorting reactions into kinds is a human choice, and that chemists argue about the best choice."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Iron needs both oxygen and water to rust. Either one alone is not enough.",
+   "evidence": "In a standard school test, one nail is kept in dry air with a drying agent, one in boiled water under a layer of oil to keep air out, and one in tap water open to the air. After a week only the third nail has rusted clearly."
+  },
+  {
+   "text": "In a sealed container, the total mass is the same before and after a reaction.",
+   "evidence": "Lavoisier heated tin in a sealed flask and weighed the whole flask before and after. The weight did not change. When he opened it, air rushed in, and only then did the weight rise. Mikhail Lomonosov in Russia had reported a similar sealed-flask result in 1756."
+  },
+  {
+   "text": "Rusting uses up the oxygen in air and leaves the rest.",
+   "evidence": "Wet iron sealed in a jar of air over water rusts until the water has risen by about one-fifth of the air's volume, and then stops. The four-fifths of gas left over, mostly nitrogen, puts out a flame and does not rust iron."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Taking antioxidant pills protects the body from damage by oxidation and so prevents disease.",
+   "who": "Denham Harman, who proposed in 1956 that ageing is caused by oxidation damage, and many makers of supplements since",
+   "for": "Cells do suffer damage from reactive forms of oxygen. People who eat many fruits and vegetables, which are rich in antioxidants, tend to be healthier.",
+   "against": "Large trials that gave people antioxidant pills, such as beta-carotene and vitamin E, mostly found no benefit. Two trials in the 1990s found more lung cancer among smokers who took beta-carotene. Cells also use reactive oxygen as a signal, so removing it is not simply good.",
+   "status": "debated",
+   "context": "An idea that sounds like plain chemistry turns out to be much less simple inside a living body. Eating fruit and taking a pill are not the same test."
+  },
+  {
+   "claim": "Burning things give out a substance called phlogiston.",
+   "who": "Georg Stahl in Germany, in about 1700, and most chemists for the next seventy years, including Joseph Priestley",
+   "for": "Wood loses weight when it burns to ash, and a flame looks as if something is leaving. The idea explained why charcoal, thought to be rich in phlogiston, turns ore into metal.",
+   "against": "Metals gain weight when they are heated in air. Lavoisier showed by weighing in sealed vessels that burning takes a gas from the air, and that the gas alone accounts for the gain.",
+   "status": "rejected",
+   "context": "Phlogiston was a reasonable idea that fitted what people saw. It was given up because of weighing. In a way it was the electron story told backwards: something does leave the fuel, but it is electrons, and oxygen takes them."
+  },
+  {
+   "claim": "Oxygen filled the air as soon as living beings began to make it.",
+   "who": "An early reading of the rock record. Researchers today, such as Timothy Lyons and Woodward Fischer, hold different views on the timing.",
+   "for": "Rocks older than about 2.4 billion years show almost no sign of oxygen in the air, and younger ones do. A single cause, the arrival of cyanobacteria, is the simplest explanation.",
+   "against": "Some chemical signs suggest that oxygen-making beings lived hundreds of millions of years before the rise. If so, something used up the oxygen for a long time. Volcanic gases and dissolved iron are two candidates.",
+   "status": "debated",
+   "context": "Scientists agree that living beings made the oxygen. They do not agree on when those beings first appeared or why the air took so long to change."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Nothing can be oxidised unless something else is reduced. Is there any change in the world that happens to one thing alone?",
+   "kind": "deep",
+   "hint": "Pick a change, such as a cup cooling or a ball stopping, and look for what changed in the opposite way."
+  },
+  {
+   "q": "Rusting, burning, a browning apple and breathing look nothing alike. What makes it fair to call them the same kind of reaction?",
+   "kind": "deep",
+   "hint": "Ask what you would have to measure to show they are the same, and what you would ignore."
+  },
+  {
+   "q": "A reaction can be sorted by its partners or by its electrons. Is one way truer than the other, or are both made by us?",
+   "kind": "deep",
+   "hint": "Think of sorting your books by size and then by subject."
+  },
+  {
+   "q": "Chemists say carbon 'loses' electrons when methane burns, though the electrons are still shared. When is it honest to use a rule that pretends?",
+   "kind": "deep",
+   "hint": "Think about how a map shows a round Earth on flat paper, and what the map-maker must tell you."
+  },
+  {
+   "q": "The phlogiston idea was wrong, and it helped chemists for seventy years. Can a wrong idea be good science?",
+   "kind": "deep",
+   "hint": "Ask what the idea let people predict, and what finally made them give it up."
+  },
+  {
+   "q": "Iron comes from rust-red ore, and with time turns back into rust. If people spend great effort to make iron, in what sense do they 'own' it?",
+   "kind": "big",
+   "hint": "Follow one iron atom from a hill in Odisha to a gate and onwards, and ask where the story ends."
+  },
+  {
+   "q": "The oxygen that cyanobacteria released changed the whole Earth and harmed many beings that lived without oxygen. People are changing the air today. What is the same in the two cases, and what is different?",
+   "kind": "big",
+   "hint": "Think about speed, and about who is able to notice what they are doing."
+  },
+  {
+   "q": "The Agaria smelters and the Zawar workers made fine metal without written equations. What counts as knowing chemistry?",
+   "kind": "big",
+   "hint": "Compare a cook who makes perfect dosas with a person who can only explain fermentation."
+  },
+  {
+   "q": "The same oxidation that powers your cells also slowly damages them. Is oxygen good for you or bad for you?",
+   "kind": "big",
+   "hint": "Ask if 'good' and 'bad' are the right words, and what a better question might be."
+  }
+ ],
+ "story": {
+  "title": "The Boat That Was Going Back",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a small boatyard on Vembanad lake near Kochi, Kerala. The people and the boatyard are imagined. What is real: iron ore is iron oxide, charcoal or coke removes the oxygen in a furnace, salt water speeds rusting, a zinc block bolted to a steel hull is eaten in place of the steel, and the oxygen in the air was released by living beings. Iron does not 'want' anything that anyone has measured. The story says so.",
+  "text": [
+   "The monsoon had stopped for an hour, and the boatyard steamed. Ammini, who was nine, held the paint tin. Rahel chechi, who had mended boats on Vembanad lake for twenty years, scraped the hull of an old steel ferry. Joju, Ammini's cousin, who was seven, collected the red flakes that fell.",
+   "'Every year we scrape and paint,' said Ammini. 'Every year the rust comes back. The lake is winning.'",
+   "The ferry's owner, Mr Varkey, stood nearby with his arms folded. 'Rust is a disease,' he said. 'It eats my boat. I pay good money to fight it.'",
+   "Rahel chechi put down her scraper. She took a small red-brown stone from the shelf where she kept odd things. 'A friend brought me this from an iron mine in Karnataka. Joju, hold it beside your flakes.'",
+   "Joju did. The stone and the flakes were nearly the same colour.",
+   "'That stone is iron ore,' said Rahel chechi. 'It is iron joined with oxygen. Your flakes are iron joined with oxygen. In the ground, iron is found like this. To make this boat, people heated ore with a great deal of coal. The carbon in the coal took the oxygen away. They got grey metal. Now the air is giving oxygen back.'",
+   "'So the boat is turning back into the stone,' said Ammini.",
+   "'The boat is going home,' said Joju happily.",
+   "Rahel chechi smiled. 'That is a nice way to say it. I would be careful, though. Nobody has found that iron wants anything. What people have measured is this. Iron joined with oxygen holds less energy than iron alone. Things slide that way by themselves, as water runs downhill. To go the other way you must pay. The furnace paid, with coal.'",
+   "Mr Varkey unfolded his arms. 'Then my paint is only a wall across a slope.'",
+   "'A thin wall,' said Rahel chechi. 'It keeps oxygen and water off the iron. One scratch, and the slide begins.'",
+   "Ammini looked at the grey block bolted near the propeller. It was pitted like a sponge. 'And this? It is half gone.'",
+   "'Zinc,' said Rahel chechi. 'Zinc gives up its electrons more easily than iron does. While that block touches the hull, the oxygen takes electrons from the zinc first. The zinc is eaten and the steel is spared. I change the block every year.'",
+   "'That is like lemon on a cut apple,' said Ammini. 'The lemon gets used up and the apple stays pale.'",
+   "'The same thing,' said Rahel chechi. 'Something always gives electrons when oxygen is near. You can only choose what.'",
+   "Joju had been breathing on a flake to see if it would rust faster. He stopped. 'Chechi, where does the oxygen come from? Does it run out?'",
+   "'Look at the lake,' said Rahel chechi. Along the bank the water was green with tiny floating beings and water hyacinth. 'They take in carbon dioxide and water, and with sunlight they make sugar. Oxygen is what they let go. Long before any trees, beings like the smallest of those put oxygen into the air for the first time. The rust-red ore in your hand was made then, when that new oxygen met the iron in the sea.'",
+   "Ammini turned the stone over. 'So living beings made the oxygen. The oxygen made the ore. People took the oxygen off with coal, which was once plants. And now oxygen from these plants is taking the boat back.'",
+   "'And you are breathing the same oxygen while you say it,' said Rahel chechi, 'and it is taking electrons from your breakfast.'",
+   "Mr Varkey laughed, a little uneasily. 'Then nothing here is simply mine. Not the boat, not the air.'",
+   "'I paint it all the same,' said Rahel chechi, and picked up her scraper. 'A wall across a slope is worth building. It gives the ferry thirty more years of carrying people.'",
+   "Joju looked at the flake in his palm, and then at the green edge of the lake. 'Which way is forwards?' he asked. 'Ore to boat, or boat to ore?'",
+   "Nobody in the boatyard had an answer ready. The rain began again."
+  ],
+  "epiphany": "Metal iron is ore with its oxygen taken away at a cost. Rusting is the same reaction running back by itself. The oxygen that does it was released by living beings, and the same oxygen is at work in the lungs of the people watching.",
+  "ask": [
+   "Joju asked which way is forwards, from ore to boat or from boat to ore. What do you think, and why?",
+   "Mr Varkey called rust a disease and Rahel chechi called it a slide back. What does each way of speaking help a person to do?",
+   "Rahel chechi said you can only choose what gives the electrons. Where else in your day is something used up so that something else is spared?"
+  ],
+  "art": [
+   "A boatyard on a Kerala lake after rain, with a woman scraping rust from a steel ferry hull while two children watch.",
+   "A child's two hands, one holding red rust flakes and the other a red-brown lump of iron ore of the same colour.",
+   "A pitted grey zinc block bolted beside a propeller, and the green edge of the lake behind."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of the 1700s, chemists explained burning with phlogiston. A thing that burns, they said, gives off phlogiston and leaves ash behind. It was believable. Wood ash weighs far less than the wood, and a flame looks like something escaping. One fact did not fit. When a metal is heated in air it turns to a powder, and the powder weighs more than the metal. In about 1772 Carl Scheele in Sweden, and in 1774 Joseph Priestley in England, each made a new gas in which a candle burned very brightly. Priestley told Antoine Lavoisier about it in Paris. Lavoisier heated metals in sealed vessels and weighed everything. The metal gained exactly what the air lost. He concluded that burning is combining with this gas, and named it oxygen. Marie-Anne Paulze Lavoisier translated an English book that defended phlogiston and added notes pointing out its errors. She also drew the plates for Lavoisier's book of 1789. Priestley never accepted the new idea.",
+  "who": "Georg Stahl, Carl Scheele, Joseph Priestley, Antoine Lavoisier, Marie-Anne Paulze Lavoisier",
+  "when": "About 1700 to 1789",
+  "wrong_idea": "That burning things lose a substance called phlogiston. It fitted what people saw, because ash is lighter than wood. Weighing in sealed vessels showed that burning adds a gas from the air."
+ },
+ "roots": {
+  "context": "You have watched an apple brown and learnt how rust, fire and breathing are one kind of reaction. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "The bare apple slice turned brown, and the slice under lemon juice stayed pale. A nail rusts over weeks, a candle burns in an hour, and your cells use oxygen every second. In each of these, oxygen takes electrons from something. We gave them four names because they look different to us. They are one kind of event at four speeds.",
+   "habit": "We name things by how they look: browning in the kitchen, rusting on the gate, burning in the lamp, breathing in the body. The names put the body in one box and the gate in another, as if different laws ran in each.",
+   "evidence": "In the browning race, keeping oxygen away with a wrap, or giving the oxygen vitamin C to take electrons from, both kept the slice pale. The same two methods, a barrier and something oxidised in its place, are what protect a steel hull."
+  },
+  "three": {
+   "who_am_i": "The oxidation in your cells is the same kind of reaction as the rusting of a gate, run in small careful steps. The oxygen for it was released by plants and tiny water beings. You are not separate from the chemistry of the air and the rocks. You are one of the places where it happens.",
+   "what_is_life": "A living being takes electrons from food and passes them to oxygen, step by step, and uses the energy on the way. Plants send the electrons back the other way with sunlight. Life is this passing of electrons round a great circle, with each being holding a place in it.",
+   "what_is_this_world": "No substance in this lesson changed alone. Whatever lost electrons gave them to a neighbour. The iron hills, the air and every breathing body have been trading the same electrons and the same oxygen atoms for billions of years."
+  },
+  "thread": "Oxidation and reduction are two names for one hand-over. The ore in a furnace, the hull of a boat and the sugar in your cells are joined by it. Seen this way, the line between the body and the world outside it is hard to find, because the same reaction crosses it with every breath. Consciousness is the ground from which matter and life both arise, and this endless giving and receiving is one of its plainest faces. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad, third part (Bhrigu Valli), section 10",
+    "teaching": "The sage who has understood sings: 'I am food. I am the eater of food.'",
+    "link": "The sage is speaking of knowing oneself as the whole. The lesson's science shows a small, exact case. In every redox reaction one substance gives and one takes, and in the next reaction the taker becomes the giver. Oxygen takes electrons from your food, and a leaf takes them back from water."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 90 in the Diels and Kranz numbering, about 500 BCE",
+    "teaching": "All things are an exchange for fire, and fire for all things, as goods are for gold and gold for goods.",
+    "link": "Heraclitus saw fire as the sign that everything is trade and change. He did not know of oxygen or electrons. Chemistry now describes burning as exactly a trade, of electrons between fuel and oxygen."
+   },
+   {
+    "source": "Bhagavad Gita, chapter 3, verses 14 to 16",
+    "teaching": "Beings come from food, food comes from rain, and so a wheel is set turning. One who does not help the wheel turn lives in vain.",
+    "link": "The verses speak of a duty to give back what one takes. The lesson shows a wheel that turns whether anyone intends it or not: plants release oxygen and make sugar, and all who breathe return carbon dioxide and water."
+   }
+  ],
+  "science": [
+   {
+    "text": "The oxygen gas in the air was released by living beings through photosynthesis, and the carbon dioxide breathed out by animals and plants is taken up again in photosynthesis.",
+    "status": "settled"
+   },
+   {
+    "text": "The Gaia hypothesis of James Lovelock and Lynn Margulis, from the 1970s, holds that living beings and their surroundings together keep the Earth fit for life, as one system.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most chemists, and the old Indian Charvaka school",
+   "view": "Electrons move from where they are held loosely to where they are held tightly. That is all a redox reaction is. The circle of oxygen and carbon is the result of blind chemistry and natural selection. It is a striking fact, and it carries no message about a self or a ground of consciousness."
+  },
+  "practice": {
+   "title": "One breath, followed all the way",
+   "mins": 3,
+   "say": "Sit near a plant, or look at a tree through the window. Breathe in slowly. As you breathe in, think: this oxygen was let go by a green being. Hold for a moment, and think: now it is taking electrons from my food, and I am being warmed. Breathe out slowly, and think: this carbon dioxide is going back to the leaf. Do this for five breaths. Then sit quietly for a few seconds.",
+   "kid": "Sit where you can see a plant. Breathe in: this oxygen came from a green being. Pause: it is working in my cells now. Breathe out: this goes back to the leaf. Do five slow breaths like this."
+  },
+  "ask": [
+   "If the oxygen in your blood a minute ago was in the air, and before that in a leaf, when did it become part of you?",
+   "Rust and breathing are the same kind of reaction. Does that make a rusting gate more like a living being, or you more like a gate, or neither?",
+   "In a redox reaction, which one is 'doing' the reaction, the giver or the taker?"
+  ],
+  "art": "A child sitting cross-legged beside a potted tulsi plant, with faint arrows of oxygen from the leaves to the child and of carbon dioxide from the child to the leaves."
+ },
+ "open_questions": [
+  {
+   "q": "Why did oxygen take so long to build up in the Earth's air?",
+   "why_open": "Signs in old rocks suggest oxygen-making beings may have lived long before the air changed. Researchers disagree about the dates and about what used up the oxygen in between."
+  },
+  {
+   "q": "Does oxidation damage in cells cause ageing?",
+   "why_open": "Cells are harmed by reactive forms of oxygen, and they also use them as signals. Animals bred to have more or less of this damage do not always live shorter or longer lives, so the link is not clear."
+  },
+  {
+   "q": "Can iron and steel be made without releasing carbon dioxide?",
+   "why_open": "Reducing ore with carbon makes carbon dioxide, and steel-making produces a large share of the world's emissions. Reducing ore with hydrogen gas makes water instead. Trial plants exist, but making enough hydrogen cleanly and cheaply is unsolved."
+  },
+  {
+   "q": "What is the best way to describe where the electrons are in a molecule?",
+   "why_open": "Electrons are spread out, and every method of sharing them out between atoms involves a choice. Chemists use several methods that do not always agree."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Batch packet 20C: the coverage line for this lesson (combination, decomposition, displacement, oxidation and reduction in rusting and burning)."
+  ],
+  "science": [
+   "Lavoisier, A. (1789). Traité élémentaire de chimie, with plates by Marie-Anne Paulze Lavoisier.",
+   "Balasubramaniam, R. (2000). On the corrosion resistance of the Delhi iron pillar. Corrosion Science, 42.",
+   "Elwin, V. (1942). The Agaria. Oxford University Press.",
+   "Craddock, P. T., Freestone, I. C., Gurjar, L. K., Hegde, K. T. M. and Sonawane, V. H. (1985). Early zinc production in India. Mining Magazine.",
+   "Srinivasan, S. and Ranganathan, S. (2004). India's Legendary Wootz Steel. National Institute of Advanced Studies, Bengaluru.",
+   "Karen, P. and others (2016). Comprehensive definition of oxidation state (IUPAC Recommendations 2016). Pure and Applied Chemistry.",
+   "Lyons, T. W., Reinhard, C. T. and Planavsky, N. J. (2014). The rise of oxygen in Earth's early ocean and atmosphere. Nature.",
+   "The Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group (1994). New England Journal of Medicine. Omenn, G. S. and others (1996), the CARET trial, New England Journal of Medicine.",
+   "Black, J. (1756). Experiments upon magnesia alba, quicklime, and some other alcaline substances."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Main investigation suggested: the browning race. Four slices from one apple: one bare, one wrapped tightly in cling film or pressed under a steel katori, one dipped in plain water, one dipped in lemon juice. Look every 10 minutes for 40 to 60 minutes. A grown-up does the cutting. Backup if no apple: brinjal, potato or banana, which brown faster. Some apple kinds brown slowly, so allow up to 90 minutes or use brinjal. A longer optional test: wet plain steel wool pushed into the bottom of an upturned plastic tumbler standing in a plate of water, checked daily for 3 to 5 days. Many kitchen scrubbers are stainless steel and will not rust, so this needs plain steel wool from a hardware shop. The copper sulphate displacement is described for reading only, because copper sulphate is not a kitchen substance and should not be handled by a child. Quicklime, kilns and furnaces are for reading only. No flame, no boiling, no strong acid or base and no mixing of cleaning products is needed anywhere.",
+  "main_investigation": "The browning race: four slices of one apple (bare, wrapped, dipped in water, dipped in lemon juice) watched for 40 to 60 minutes.",
+  "verify": [
+   "Baking soda decomposes above about 80 degrees Celsius into washing soda, water and carbon dioxide.",
+   "Limestone decomposes at about 900 degrees Celsius. The lime cycle equations.",
+   "Additions such as jaggery and kadukkai in Indian lime plaster, and studies of their effect.",
+   "Joseph Black 1756 and 'fixed air'.",
+   "Gold ornaments from Keeladi and their age. If unsure, replace with 'old gold ornaments in museums'.",
+   "10 grams of iron give about 14 grams of dry iron oxide (112 to 160 by formula masses).",
+   "Delhi iron pillar: about 400 CE, over 7 metres, more than 6 tonnes, high phosphorus, Balasubramaniam's protective film explanation.",
+   "The Agaria as traditional iron smelters, and Elwin 1942.",
+   "Wootz steel exported from South India more than 2,000 years ago.",
+   "Enzymatic browning by polyphenol oxidase, vitamin C acting first, acid slowing the enzyme, and the defence role of browning for the plant.",
+   "Lavoisier and Laplace's ice calorimeter test with a guinea pig, 1783.",
+   "Great Oxidation at about 2.4 billion years ago. Banded iron formations in Karnataka, Odisha and Jharkhand.",
+   "Aluminium oxide layer a few nanometres thick. Stainless steel needs about 10.5 per cent chromium or more.",
+   "LVM3 upper stage burns liquid hydrogen and liquid oxygen. Chandrayaan-3 launched in July 2023.",
+   "Zawar zinc smelting: dates (large scale by about the 12th century CE, possibly earlier), the downward distillation method, and the 1980s excavation team.",
+   "Rasaratna Samuccaya: date and its description of zinc extraction.",
+   "IUPAC 2016 definition of oxidation state and Pavel Karen's role.",
+   "Scheele about 1772, Priestley 1774, Lavoisier's book of 1789, Marie-Anne Paulze Lavoisier's translation of Kirwan's essay on phlogiston with critical notes.",
+   "Lomonosov's sealed-flask result of 1756.",
+   "Beta-carotene trials of 1994 and 1996. Harman 1956.",
+   "The views given for present-day researchers on the timing of oxygen-making life are written as 'researchers such as'. Confirm or remove the names.",
+   "Taittiriya Upanishad 3.10, Heraclitus fragment B90 and Bhagavad Gita 3.14 to 3.16: check the paraphrases against a translation.",
+   "Lovelock and Margulis, Gaia hypothesis, 1970s.",
+   "Attar made by distillation in Kannauj."
+  ],
+  "flashcard_words": [
+   "reaction", "substance", "compound", "element", "equation", "combination reaction", "decomposition reaction", "limestone", "quicklime", "slaked lime", "kiln", "displacement reaction", "copper sulphate", "reactivity series", "ore", "double displacement", "precipitate", "hard water", "oxygen", "oxidation", "rust", "reduction", "smelting", "charcoal", "redox", "electron", "enzyme", "antioxidant", "vitamin C", "respiration", "glucose", "mitochondria", "photosynthesis", "cyanobacteria", "corrosion", "oxide layer", "stainless steel", "oxidising agent", "reducing agent", "zinc", "vapour", "oxidation state", "classification", "phlogiston"
+  ]
+ }
+}

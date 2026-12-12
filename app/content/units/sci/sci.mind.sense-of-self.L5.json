@@ -1,0 +1,796 @@
+{
+ "id": "sci.mind.sense-of-self.L5",
+ "title": "A sense of self: how a brain builds the story of 'me', and who else knows themselves in a mirror",
+ "level": 5,
+ "summary": {
+  "text": "You look in a mirror and know at once that the face is yours. A baby of ten months does not, and a magpie does. So what does a mirror really test? In this lesson you run a memory test that shows your sense of 'me' at work, and you follow the mirror test from chimpanzees to elephants, dolphins, crows and a small reef fish. You also find out how a brain stitches memories into a story of who you are, and why that story keeps being rewritten.",
+  "art": "A child facing a wall mirror with a dot of kumkum on her forehead, one finger rising towards her own forehead, and a magpie on the window sill looking into a small mirror too."
+ },
+ "intro": {
+  "hook": "Say your name aloud. Now answer this: were you the same 'you' when you were two years old? You remember nothing from then. So how do you know that child was you?",
+  "text": "Most of what you know about your first years was told to you by others, or comes from photographs. Yet you have no doubt that the baby in the photo was you. Your brain has joined that baby, the child of last year and the child of this morning into one line called 'me'. Today you will test what this 'me' does to your memory. Then you will ask how it is built, when it begins, and which other animals show signs of having one.",
+  "art": "A row of four photographs pinned to a string: a baby, a toddler, a child of six and a child of nine, with a dotted line joining them and a question mark over the baby."
+ },
+ "outcomes": [
+  "I can name three layers of the sense of self: the body I feel as mine, the doer of my actions, and the story of my life.",
+  "I can explain how the mirror mark test works, step by step, and what a fair version needs.",
+  "I can name animals who have passed the mirror test and give reasons why failing it does not show a missing self.",
+  "I can explain how memory and the talk of people around me build my life story, and why the story changes.",
+  "I can run a fair memory test with two kinds of question and say what the result shows about 'me'.",
+  "I can give at least three different views on what a self is, and say what science cannot yet answer."
+ ],
+ "explanations": [
+  {
+   "concept": "The sense of self has layers: the body that is mine, the doer of my actions, and the story of my life",
+   "status": "idea",
+   "definition": "The sense of self is the feeling of being one particular someone: having this body, doing these actions and having lived this life.",
+   "description": "The word 'self' sounds like one thing. Researchers find it easier to study as layers. The first layer is the body: this hand is mine, and I am here, inside this skin. An earlier lesson on the sense of self looked closely at that layer. The second layer is the doer: I moved that cup, and nobody else did. The third layer is the story: I am a girl from Madurai who loves cricket and fears lizards, and who was once a baby. The layers usually work together so smoothly that you never notice the joins. Science has no final definition of the self. The layers are a working map, and people who draw the map disagree about how many layers there are.",
+   "examples": [
+    "Stub your toe in the dark. You know at once the pain is yours. That is the body layer.",
+    "You flick a switch and the fan starts. You feel 'I did that'. That is the doer layer.",
+    "Someone asks what you want to be, and you answer by thinking about what you have liked so far. That is the story layer."
+   ],
+   "perspectives": [
+    {
+     "who": "Shaun Gallagher, a philosopher who works with brain scientists, writing in 2000",
+     "explanation": "There are two main kinds of self. The minimal self is the bare feeling of being the one who is having this experience now. The narrative self is the story stretched across time. A being could have the first without the second."
+    },
+    {
+     "who": "Ulric Neisser, a psychologist, writing in 1988",
+     "explanation": "He counted five kinds of self-knowledge, including the self among other people and the self as an idea we hold about ourselves. On his view the social self is as basic as the body."
+    }
+   ],
+   "art": "Three see-through outlines of the same child, one inside the other: the innermost marked with a hand, the middle with a pointing finger pressing a switch, the outer with a small open book.",
+   "context": "This card gives a working map of three layers of self, which the remaining cards take one at a time."
+  },
+  {
+   "concept": "The feeling 'I did that' is a match between what you planned and what you then sensed",
+   "status": "defined",
+   "definition": "The sense of agency is the feeling of being the one who caused an action and its result.",
+   "description": "Take the doer layer first. When you decide to move, your brain sends the order to the muscles. At the same time it makes a quick forecast of what you will see and feel. If what comes back matches the forecast, and comes at the right moment, you get the feeling 'I did that'. If it does not match, the feeling weakens. This matching can be fooled both ways. In 1999 Daniel Wegner and Thalia Wheatley had people share a computer mouse with a hidden helper. Sometimes the helper moved the pointer. If people had been thinking of the target just before, they often felt they had moved it themselves. So the feeling of doing is worked out from clues. Most of the time the working out is right.",
+   "examples": [
+    "A small child holding a game controller during the demo screen often believes she is steering the car.",
+    "When a video call lags by half a second, your own voice coming back sounds strange and hard to speak over.",
+    "At a pedestrian crossing you press the button and the signal changes. You feel you caused it, though the signal may run on a timer."
+   ],
+   "perspectives": [],
+   "one_view": "That the sense of agency depends on a match between forecast and result is supported by many experiments. What it says about free choice is a separate and open question.",
+   "art": "A child pressing a lift button, with a thought-arrow from her head to the button marked 'forecast' and a return arrow from the lit button marked 'result', the two arrows meeting.",
+   "context": "This card explains the doer layer: the feeling of causing an action comes from a forecast that matches what happens."
+  },
+  {
+   "concept": "Knowing your own face: the mirror mark test, and the age when most children begin to pass it",
+   "status": "defined",
+   "definition": "The mirror mark test checks whether someone uses a mirror to find a mark on their own body that they cannot see or feel without the mirror.",
+   "description": "Now a question that joins body and idea: do you know what you look like from outside? In 1972 the American psychologist Beulah Amsterdam tested 88 children aged 3 months to 2 years. A dot of rouge, a red face colour, was put on each child's nose without the child noticing. Then the child was shown a mirror. The youngest smiled at the mirror child as at a playmate. From about 14 months many became shy or wary of the mirror. From about 18 to 24 months most reached up and touched their own nose. To do that, a child must grasp something large: that moving picture out there is me, seen from outside. About the same age, many children begin to say 'me' and 'mine' and to show shyness when watched.",
+   "examples": [
+    "A child of one year pats the mirror and may look behind it for the other baby.",
+    "A child of two with rice stuck on her cheek sees the mirror and wipes her own cheek.",
+    "Charles Darwin wrote in 1877 that his baby son looked at a mirror and turned round when his father's reflection made a face. The baby was using the mirror as a tool for looking behind himself."
+   ],
+   "perspectives": [],
+   "one_view": "The pattern Amsterdam found has been repeated many times in children raised with mirrors. Whether it holds for children everywhere, and what it means, are taken up in the following cards.",
+   "art": "Three small scenes: a baby smiling and patting a mirror, a toddler hiding her face from the mirror, and an older toddler touching a red dot on her own nose while looking at the mirror.",
+   "context": "This card describes the test that the next seven cards depend on, and the usual ages at which children's behaviour at a mirror changes."
+  },
+  {
+   "concept": "What a mirror asks of you: four steps from 'who is that?' to 'that is me'",
+   "status": "defined",
+   "definition": "Self-directed behaviour is using a mirror to look at parts of your own body that you cannot otherwise see, such as the inside of your mouth.",
+   "description": "Passing the mark test is the end of a ladder. Researchers who test non-human animals watch for four steps. First, the animal treats the reflection as a stranger: threatening, greeting or looking behind the glass. Second, the animal examines the mirror itself. Third, the animal tries odd, repeated movements while watching, such as bobbing the head. This tests whether the picture copies every move at the same instant. Fourth comes self-directed behaviour. The animal uses the mirror to inspect their own teeth, ears or underside. Only then is the mark test given. The key discovery at step three is timing. Nothing else in the world moves exactly when you move. A picture that does must be you.",
+   "examples": [
+    "A puppy barks at the mirror for a few days and then loses interest. The puppy has stopped at step one or two.",
+    "The Asian elephants tested in New York swayed, put their trunks into their mouths in front of the mirror and looked inside.",
+    "You did step three yourself once, long ago, waving at a mirror and watching the wave come back."
+   ],
+   "perspectives": [],
+   "one_view": "These four steps are a description of what is seen in animal after animal. They are a method, and there is no rival method to set against them on this card.",
+   "art": "A four-panel strip of an elephant at a large mirror: reaching over the top of it, touching the glass, swaying with head bobs, and looking into their own open mouth.",
+   "context": "This card breaks mirror self-recognition into four steps, and shows that matching timing is how a being works out 'that is me'."
+  },
+  {
+   "concept": "Is the mirror test the same for children everywhere? A study in five countries says no",
+   "status": "debated",
+   "definition": "A test is culture-fair when children from different ways of life understand it in the same way.",
+   "description": "The ages on the mirror ladder came from children in the United States and Europe. In 2011 Tanya Broesch and her team gave the mark test to children in Kenya, Fiji, Peru and two Caribbean islands, as well as in the United States and Canada. In the North American groups most children over two touched the mark. In rural Kenya, only 2 of 82 children did, though some were six years old. Those children did not play or look puzzled. They stood still and stared. The team did not conclude that the children lacked a sense of self. Six-year-olds everywhere know who they are. In homes where children are raised to be quiet and respectful before adults, a strange mark put there by a grown-up may be something you leave alone. So the test also measures what a child thinks is expected.",
+   "examples": [
+    "A child may spot a mark and wait politely for the grown-up who put it there to say something.",
+    "Children in homes with few mirrors may know their own face mainly from still water, steel plates and phone screens.",
+    "A school test written in English measures English as well as the subject. Every test measures more than one thing."
+   ],
+   "perspectives": [
+    {
+     "who": "Tanya Broesch, Philippe Rochat and co-workers, in the Journal of Cross-Cultural Psychology, 2011",
+     "explanation": "The mark test is not a pure measure of self-knowledge. A child's answer to it depends on how the child has been taught to behave with adults and with odd situations."
+    },
+    {
+     "who": "Researchers who defend the test for toddlers",
+     "explanation": "For children under three in any one culture, passing still lines up well with other signs, such as saying one's own name and feeling embarrassed. The test is useful when the people compared share a way of life."
+    }
+   ],
+   "art": "Two children the same age before two mirrors, each with a red dot on the forehead: one rubbing the dot, one standing very still with hands by her sides, looking.",
+   "context": "This card shows that even in people the mirror test measures upbringing as well as self-knowledge, which matters before we use it on other animals."
+  },
+  {
+   "concept": "Chimpanzees were the first non-human animals shown to know themselves in a mirror",
+   "status": "defined",
+   "definition": "A control, in an experiment, is a comparison that shows the result was not caused by something else, such as the feel of the paint.",
+   "description": "In 1970 the American psychologist Gordon Gallup Junior gave four young chimpanzees a mirror for ten days. At first they threatened and called at the reflection. After two or three days they began to use the mirror to pick their teeth and look at parts of their bodies they had never seen. Then Gallup put each chimpanzee to sleep with medicine. He painted a red mark, with no smell and no feel, above one eyebrow and on the opposite ear. With no mirror, the chimpanzees hardly touched the marks. With the mirror back, they touched the marks many times and sniffed their fingers. Chimpanzees who had never seen a mirror did not do this. Gallup tried the same with monkeys called macaques. The macaques went on treating the reflection as another monkey.",
+   "examples": [
+    "Orangutans and bonobos have also passed. With gorillas the results are mixed. One reason offered is that among gorillas a direct stare is a threat, so many avoid looking a reflection in the face.",
+    "The no-mirror period was Gallup's control. It showed the chimpanzees could not feel the paint.",
+    "Charles Darwin held a mirror up to an orangutan named Jenny at the London Zoo in 1838 and wrote down her puzzled play. He had no way to test what she understood."
+   ],
+   "perspectives": [],
+   "one_view": "Gallup's result with chimpanzees has been repeated many times and is agreed. What passing means is argued in a later card.",
+   "art": "A young chimpanzee sitting before a mirror, one finger touching a red mark above the eyebrow while the eyes stay on the reflection.",
+   "context": "This card tells how the mark test was first done with a non-human animal, and why the sleeping medicine and the no-mirror period made it a fair test."
+  },
+  {
+   "concept": "Dolphins, elephants and magpies: each passed with a different body",
+   "status": "defined",
+   "definition": "Convergence, in biology, is when distant branches of life arrive separately at a similar ability.",
+   "description": "For thirty years only great apes passed. Then the list grew, and each new animal needed a test built for their body. A dolphin has no hands. In 2001 Diana Reiss and Lori Marino marked two bottlenose dolphins with ink. The dolphins swam straight to a mirror and twisted to bring the marked spot into view. In 2006 Joshua Plotnik, Frans de Waal and Diana Reiss gave three Asian elephants a mirror 2.5 metres tall. One, named Happy, touched a white cross on her forehead with her trunk again and again. The other two did not. In 2008 Helmut Prior's team put a coloured sticker on the throats of magpies, below the beak. Two of five birds scratched at the sticker with a foot when they could see a mirror. Birds and mammals last shared an ancestor about 300 million years ago.",
+   "examples": [
+    "The magpies ignored a black sticker that did not show against their black throat feathers. That was the control for the feel of the sticker.",
+    "Only one elephant of three passed. Among chimpanzees too, a good share of those tested never pass.",
+    "A later attempt to repeat the magpie result with more birds did not succeed, so the magpie finding needs more work."
+   ],
+   "perspectives": [
+    {
+     "who": "Diana Reiss, who has studied dolphins at mirrors for decades",
+     "explanation": "Dolphins, elephants and great apes all have large brains and rich social lives, and all show care for others. Self-recognition may arise wherever those come together, whatever the shape of the body."
+    },
+    {
+     "who": "Researchers who count the failures as well",
+     "explanation": "When one animal in three passes, the result tells us about those individuals. It cannot yet tell us that a whole species has the ability, or that the others lack it."
+    }
+   ],
+   "art": "Three panels: a dolphin twisting sideways before an underwater mirror, an elephant's trunk touching a white cross on her forehead, and a magpie scratching at a yellow sticker under the beak.",
+   "context": "This card shows how the test was rebuilt for a body with flippers, a trunk and a beak, and how small the numbers of passing animals are."
+  },
+  {
+   "concept": "A small reef fish passed the mark test, and scientists argued about what that means",
+   "status": "debated",
+   "definition": "The cleaner wrasse is a finger-length fish of coral reefs who picks parasites off the skin of larger fish.",
+   "description": "In 2019 Masanori Kohda and his team in Osaka, Japan, reported on cleaner wrasse given a mirror. The fish first attacked the reflection. Then they swam upside down and did other odd moves before it. Then the team injected a small brown mark under the skin of the throat, where a fish cannot see. With a mirror, the marked fish looked at their throat and then scraped it on the sand. With a clear mark, or with no mirror, they did not scrape. So the fish passed by the usual rules. Some scientists said the test had been passed and a fish knows themselves. Gordon Gallup said the brown mark looks like a parasite. Scraping at parasites is this fish's daily work, so they may have been trying to clean what looked like another fish. In later tests most of the fish passed, and marks of other colours got little response.",
+   "examples": [
+    "Cleaner wrasse run 'cleaning stations' on reefs, including those of Lakshadweep and the Andaman Islands. Large fish queue up and hold still to be cleaned.",
+    "In 2023 the same team reported that fish who had used a mirror attacked photographs of strangers and did not attack photographs of their own face.",
+    "The journal that published the 2019 paper printed a note beside it from Frans de Waal, urging readers to think of self-awareness as coming in degrees."
+   ],
+   "perspectives": [
+    {
+     "who": "Masanori Kohda and co-workers, Osaka",
+     "explanation": "The fish passed every stage that is asked of an ape. If we accept the test for chimpanzees, we should accept it for fish, or else admit we are judging by the size of the brain and not by the evidence."
+    },
+    {
+     "who": "Gordon Gallup Junior, who invented the test",
+     "explanation": "A mark that looks like food or a parasite to this animal is not a neutral mark. The fish may be responding to a parasite seen on what they take to be another fish."
+    },
+    {
+     "who": "Frans de Waal, the Dutch-American primate scientist",
+     "explanation": "The trouble lies in treating the test as pass or fail. Self-awareness is likely to come in many grades, and a fish may have some kinds of it without the kind an ape has."
+    }
+   ],
+   "art": "A small blue-striped fish before a mirror set in sand, turned to show a brown spot on the throat, with a faint scrape-mark in the sand below.",
+   "context": "This card presents a current dispute in which the same result is read three ways, by the three scientists most involved."
+  },
+  {
+   "concept": "A nose instead of an eye: dogs fail at the mirror and pass a test built for smell",
+   "status": "debated",
+   "definition": "A test is fair to a species when it asks the question through the sense that species relies on most.",
+   "description": "Dogs ignore the mark in a mirror. For years that was taken to mean dogs have no idea of self. But a dog's world is built mainly from smells. Eyes come second. In 2017 the American dog researcher Alexandra Horowitz tried a test for the nose. Thirty-six dogs were offered small pots holding their own urine, other dogs' urine, and their own urine with a new smell added. The dogs spent longest sniffing their own urine when it had been changed. It was as if they noticed 'this is mine, and something is different'. That is the smell version of spotting a mark on your own face. So the mirror test has a built-in bias. It suits animals who see well, care about marks on their skin and have a hand, trunk or foot to reach with.",
+   "examples": [
+    "In 2001 the biologist Marc Bekoff moved patches of yellow snow about and found that his dog Jethro sniffed his own for a shorter time than other dogs' patches.",
+    "A team at the University of Delhi reported in 2020 that Indian house crows showed mark-directed behaviour at a mirror. Results with crows and their relatives differ from study to study.",
+    "Bats know the world largely by echoes, and many snakes by chemicals picked up on the tongue. Nobody has yet built a self test for either."
+   ],
+   "perspectives": [
+    {
+     "who": "Alexandra Horowitz, Barnard College, New York",
+     "explanation": "Dogs tell their own smell from others' and notice when it is altered. That is a form of self-recognition in the sense that matters to a dog."
+    },
+    {
+     "who": "Gordon Gallup Junior and like-minded researchers",
+     "explanation": "Telling 'mine' from 'not mine' by smell is something many animals do, and it may need no idea of oneself at all. The mirror test asks for more: understanding that an outside picture stands for you."
+    }
+   ],
+   "art": "A street dog walking straight past a mirror leaned on a wall, nose down at a lamp post, with wavy scent lines rising from the post.",
+   "context": "This card shows why failing the mirror test proves little: the test is written in the language of eyes, and many animals live by other senses."
+  },
+  {
+   "concept": "What does passing the mirror test actually show? Three readings",
+   "status": "debated",
+   "definition": "Self-awareness is being able to make yourself the thing you are attending to: to think about your own body, feelings or thoughts.",
+   "description": "Suppose an animal passes cleanly. What have we learned? Gordon Gallup argued that the animal has a concept of self. He added that such an animal can probably think about their own mind, and so about other minds. In 1994 the British psychologist Cecilia Heyes gave a leaner reading. To pass, she wrote, an animal needs only to tell their own body's movements from everything else, and to learn that the mirror shows that body. That is a body skill, and it need not involve thinking about oneself as a someone. Frans de Waal offered a middle path. Every animal must tell their own body from the surroundings in order to move at all. On top of that come many more grades of self-knowledge. The mirror test picks out one high grade and misses the rest.",
+   "examples": [
+    "Monkeys who fail the mark test can still use a mirror as a tool to find food hidden round a corner. They understand mirrors and do not apply them to themselves.",
+    "After weeks of training, some macaques did begin to touch marks seen in a mirror. Scientists disagree on whether a trained pass counts.",
+    "A bat flying through a cave never mistakes the echo of their own wing for a moth. That is knowing self from other, with no mirror."
+   ],
+   "perspectives": [
+    {
+     "who": "Gordon Gallup Junior",
+     "explanation": "Passing shows a real idea of 'me'. Species that pass also tend to show signs of understanding what others know and feel, which fits."
+    },
+    {
+     "who": "Cecilia Heyes, University of Oxford",
+     "explanation": "The simplest explanation should be tried first. Matching felt movement to seen movement explains the result without adding a self-concept."
+    },
+    {
+     "who": "Frans de Waal",
+     "explanation": "He compared the self to an onion with many layers. Drawing one sharp line between animals 'with' and 'without' a self does not fit the evidence."
+    }
+   ],
+   "art": "One chimpanzee at a mirror with three thought-bubbles held up by three people behind: one bubble says 'me', one shows a matching pair of moving arms, one shows an onion cut to show its rings.",
+   "context": "This card gives three ways scientists interpret a pass on the mirror test, from richest to leanest."
+  },
+  {
+   "concept": "Knowing what you do not know: dolphins, rats and bees can decline a question",
+   "status": "defined",
+   "definition": "Metacognition is knowing something about your own knowledge, such as how sure you are.",
+   "description": "A mirror tests knowledge of your outside. Another kind of self-knowledge points inwards. Before a spelling test you know which words you are unsure of. Can other animals tell when they do not know? In 1995 David Smith and his team asked a dolphin named Natua to press one paddle for a high tone and another for a lower tone. A third paddle meant 'skip this one'. Natua pressed the skip paddle mostly when the two tones were very close and hard to tell apart. He swam towards it slowly, wavering. Rats and monkeys have done the same in similar tests. In 2013 Clint Perry and Andrew Barron found that honeybees, given a way to leave a hard choice, left more often when the choice was hardest.",
+   "examples": [
+    "You raise your hand in class only when you feel fairly sure. That feeling is a reading of your own knowledge.",
+    "A monkey given the chance to bet high or low on an answer just given tends to bet high after correct answers.",
+    "The feeling of a word 'on the tip of your tongue' is knowing that you know, without yet having the word."
+   ],
+   "perspectives": [
+    {
+     "who": "David Smith, a comparative psychologist",
+     "explanation": "The animals behave as people do when unsure, and in the same hard cases. The plainest reading is that they sense their own uncertainty."
+    },
+    {
+     "who": "Critics such as the philosopher Peter Carruthers",
+     "explanation": "An animal may skip simply because hard cases have paid badly before. That needs learning about the task, and it may not need any look at one's own mind."
+    }
+   ],
+   "art": "A dolphin underwater facing three paddles, hovering between two of them and drifting towards a third paddle marked with a question mark.",
+   "context": "This card adds a second kind of self-knowledge that needs no mirror: sensing how sure you are."
+  },
+  {
+   "concept": "A self stretched over time: remembering your own past and planning for your own future",
+   "status": "defined",
+   "definition": "Episodic memory is memory of a particular event in your own life: what happened, where and when.",
+   "description": "The story layer needs a self that runs through time. You can call up last Pongal and you can picture next year. The psychologist Endel Tulving called this mental time travel, and he thought only people could do it. In 1998 Nicola Clayton and Anthony Dickinson tested birds called scrub jays, who hide food. The jays hid worms, which they love and which rot, and peanuts, which keep. After four hours they dug for the worms. After five days they dug for the peanuts and left the worm sites alone. So they remembered what they hid, where, and how long ago. In 2007 the same group showed jays storing food in the evening in the room where they had learned breakfast would not be served. Children show this kind of planning for a future self from about age four.",
+   "examples": [
+    "Ask a three-year-old what she will do tomorrow, and the answer is often what she did today. By five most children can give a real plan.",
+    "A jay who has themselves stolen food from others will re-hide their own food if another bird watched the first hiding.",
+    "Packing your bag tonight for tomorrow's school is work done for a person who does not exist yet: tomorrow's you."
+   ],
+   "perspectives": [
+    {
+     "who": "Nicola Clayton, University of Cambridge",
+     "explanation": "The jays keep what-where-when memories and act for a future need they do not feel at present. She calls it episodic-like memory, since nobody can ask a jay whether it feels like reliving."
+    },
+    {
+     "who": "Thomas Suddendorf, a psychologist in Australia",
+     "explanation": "Clever food-storing may be a special skill and no proof of open-ended imagining. People can picture any future and tell each other about it, and that may be a real difference."
+    }
+   ],
+   "art": "A blue-and-grey jay burying a peanut in a sand tray, with a small thought-picture of a sunrise and an empty breakfast dish.",
+   "context": "This card shows that a self reaching into the past and the future can be tested, in birds as well as in children."
+  },
+  {
+   "concept": "The story of 'me' begins about age three or four, and other people help to write it",
+   "status": "defined",
+   "definition": "Autobiographical memory is the store of memories and facts about your own life that you can put into a story.",
+   "description": "Ask grown-ups for their very first memory. Most go back to about three or three and a half years, and almost nobody to before two. The years before are lost to the story, though they shaped you. One reason is that parts of the brain needed for lasting event memories are still growing. Another is language. A memory you can tell is a memory you can keep rehearsing. Researchers such as Robyn Fivush recorded grown-ups talking with small children about the day. Some ask rich questions: 'Who came? What did you feel when the dog barked?' Their children later tell fuller stories about themselves. So a child's story of 'me' is first written together with others.",
+   "examples": [
+    "A New Zealand study in 2000 found that Maori adults' first memories reached back earliest, to about two and a half years. Maori families have a strong custom of telling stories about the past.",
+    "Many 'memories' of being a baby are built from photographs and from stories told at family gatherings.",
+    "A child who moves from Kochi to Delhi at five often dates memories by it: 'that was before we moved'."
+   ],
+   "perspectives": [
+    {
+     "who": "Qi Wang, a psychologist at Cornell University who compares cultures",
+     "explanation": "Children raised to stand out as individuals tend to tell long memories centred on their own feelings. Children raised to value the group tend to tell shorter ones centred on shared events. Neither is the better memory. Each fits a different idea of what a person is."
+    }
+   ],
+   "art": "A grown-up and a small child on a step in the evening, the grown-up asking a question, and between them a loose string of small pictures of the day being threaded together.",
+   "context": "This card says when the life story starts and shows that it is built in conversation, which is why it differs between families and cultures."
+  },
+  {
+   "concept": "Anything tied to 'me' is remembered better: the self-reference effect",
+   "status": "defined",
+   "definition": "The self-reference effect is the finding that people remember information better when they have connected it to themselves.",
+   "description": "The story self is more than a record. It also works on new information, and your Me Words Test measures this. In 1977 Timothy Rogers, Nicholas Kuiper and William Kirker showed people a list of describing words. For some words people judged the look of the letters. For some they judged the sound or the meaning. For some they answered 'Does this describe you?' Later, with no warning, they were asked to recall the words. They recalled about twice as many of the 'describes you' words as of any other kind. The usual explanation is that 'me' is the richest web of knowledge you own. A word checked against it gets tied to memories, feelings and plans. A thing with many ties is easy to find again.",
+   "examples": [
+    "You remember the birthday of someone who shares yours with no effort at all.",
+    "A history lesson about a place you have visited stays longer than one about a place you have only read of.",
+    "Children as young as five show the effect in tests, so it does not wait for a grown-up idea of self."
+   ],
+   "perspectives": [
+    {
+     "who": "Rogers, Kuiper and Kirker, 1977",
+     "explanation": "The self is a special structure in memory, larger and better organised than any other."
+    },
+    {
+     "who": "Later researchers such as Stanley Klein",
+     "explanation": "Any rich, well-organised body of knowledge gives a similar boost. Thinking of a close friend or of your mother helps almost as much. The self may be special only in being the thing you know most about."
+    }
+   ],
+   "art": "A word card being held up against a web of small pictures (a cricket bat, a school, a lizard, a birthday cake), with new threads tying the card into the web.",
+   "context": "This card explains the result of the main investigation and gives two readings of why 'me' helps memory."
+  },
+  {
+   "concept": "The story is edited to fit who you are today, and you expect to change less than you will",
+   "status": "defined",
+   "definition": "The end-of-history illusion is the common belief that you have changed a lot up to now and will change little from now on.",
+   "description": "A web that ties things together also reshapes them. Other lessons on memory show that each remembering is a rebuilding. Here is what that does to the story of 'me'. People tend to recall their past opinions and tastes as closer to today's than they really were. The story is tidied so that it leads to the present. The same happens looking forward. In 2013 Jordi Quoidbach, Daniel Gilbert and Timothy Wilson asked more than 19,000 people, aged 18 to 68, about their values and likes. People of every age reported large changes over the past ten years. People of every age expected only small changes over the next ten. Each felt they had just now become their finished self. They were wrong at every age.",
+   "examples": [
+    "A child of nine may find her favourite cartoon of age five 'babyish' and feel sure that today's favourite is for ever.",
+    "Grown-ups often say 'I always liked maths', when their old school reports say otherwise.",
+    "Look at your handwriting from two years ago. Did it feel unfinished at the time you wrote it?"
+   ],
+   "perspectives": [],
+   "one_view": "The 2013 result is a large measured finding. The debates about what the self is come in the later cards.",
+   "art": "A road with a child standing on it: behind her the road has many sharp bends, ahead she has drawn it perfectly straight, while a faint dotted line shows more bends to come.",
+   "context": "This card shows that the life story is rewritten backwards and forwards, with a large survey as evidence."
+  },
+  {
+   "concept": "A hard sentence in your story, such as 'I am bad at this', is a summary and can be rewritten",
+   "status": "idea",
+   "definition": "A self-description is a short sentence about what you are like, drawn from many separate events.",
+   "description": "If the story is edited, then no line in it is final. That matters most for the unkind lines. 'I am bad at maths.' 'Nobody likes me.' 'I always spoil things.' Each of these is a summary. A summary is made from a few strong memories, and it leaves out the many that do not fit. Because it is tied to 'me', it is remembered well, and then it guides what you notice next. Knowing how the story is built lets you check a harsh line against the events. Was it always so? Who would tell it differently? Heavy feelings about yourself are part of being a person. If they stay for many days, tell a grown-up you trust. Telling someone is what people with strong minds do. The number 112 is only for an emergency, when someone is in danger right now.",
+   "examples": [
+    "One bad maths test in Class 3 can become 'I am bad at maths', while forty ordinary days of getting sums right leave no line in the story.",
+    "A friend asked to describe you will often pick quite different events from the ones you pick.",
+    "Adding the word 'yet' changes a summary into a point on a road: 'I cannot swim yet.'"
+   ],
+   "perspectives": [
+    {
+     "who": "Psychologists who study self-stories, such as Dan McAdams",
+     "explanation": "People who can retell a bad event as one that led somewhere tend to do better afterwards. The events stay the same. The meaning given to them changes."
+    },
+    {
+     "who": "Buddhist teachers of mindfulness, in many countries",
+     "explanation": "A thought about yourself can be watched as a passing event, like a sound. You need not argue with it or believe it."
+    }
+   ],
+   "art": "A child's notebook open to a page where the sentence 'I am bad at maths' has a pencil line through 'am bad at' and small tally marks of ordinary good days in the margin.",
+   "context": "This card applies the science of the edited life story to unkind thoughts about oneself, gently, and says where a child can turn."
+  },
+  {
+   "concept": "A person can lose the story and still be someone: the self without memory",
+   "status": "idea",
+   "definition": "Amnesia is a loss of memory after an illness or injury to the brain. A person with amnesia is as much a person as anyone.",
+   "description": "If 'me' were only the story, a person who lost the story would lose the self. That is not what happens. In 1985 the British musician Clive Wearing had a brain infection that left him unable to keep any new memory for more than about half a minute. He also lost most of his past. He still greeted his wife Deborah with joy each time she entered the room. He could still conduct a choir and play the piano. He still felt, in every moment, that he was awake and here. So the bare feeling of being someone now does not need the story. Gallagher's minimal self stays when the narrative self is damaged. Babies too young for any story, and perhaps many non-human animals, may live mostly in this layer.",
+   "examples": [
+    "Waking from deep sleep, there is a second when you know you are here before you know where, what day or even who.",
+    "People in the late stages of memory illness often still enjoy music, respond to kindness and show their old manners.",
+    "A newborn turns towards a touch on the cheek from someone else more than towards the touch of their own hand. Some sorting of self from other is there from the first days."
+   ],
+   "perspectives": [
+    {
+     "who": "The neurologist Oliver Sacks, who wrote about Clive Wearing",
+     "explanation": "Music and love reached him when facts could not. A self may be carried in skills, feelings and bonds as much as in remembered events."
+    },
+    {
+     "who": "Philosophers who follow John Locke, writing in 1689",
+     "explanation": "Locke argued that being the same person over time rests on memory linking then to now. On that view a person with no links to the past is, in an important sense, starting afresh each moment."
+    }
+   ],
+   "art": "A man at a piano with his hands on the keys and a woman entering the room, his face lit with recognition, and behind him a bookshelf drawn with blank pages.",
+   "context": "This card uses the case of a real person with severe memory loss, told with respect, to separate the story self from the feeling of being here now."
+  },
+  {
+   "concept": "No single spot in the brain holds the self",
+   "status": "defined",
+   "definition": "A brain network is a set of separate brain areas that become active together and exchange signals.",
+   "description": "People once hoped to find the seat of the self, one small place where 'I' lives. Brain scans have found nothing of the kind. Different self tasks use different sets of areas. Feeling that your body is yours leans on areas that join touch, sight and position. One of them is near where the side and the top of the brain meet. In 2002 the Swiss doctor Olaf Blanke found that a weak current there made a patient feel she was floating above her own body. Thinking about your own character uses areas along the middle of the brain. Those areas are also busy when the mind wanders, as another lesson on the resting brain explains. Sensing your heartbeat and hunger uses yet another area, folded deep at the side. The self is something many areas do together.",
+   "examples": [
+    "An orchestra plays a raga, and no single instrument holds the music.",
+    "Damage in one area can disturb one layer of self, such as body ownership, and leave the life story untouched.",
+    "The same middle areas are active when you think about a close friend, though a little less than when you think about yourself."
+   ],
+   "perspectives": [],
+   "one_view": "That self-related tasks draw on several separate networks is a consistent finding of brain imaging. What this means for whether a self exists is debated in the following card.",
+   "art": "A side view and a middle-slice view of a brain with three differently coloured groups of patches, joined by thin lines, labelled body, story and inside-feelings.",
+   "context": "This card answers 'where is the self in the brain?' with the finding that it is spread across several networks."
+  },
+  {
+   "concept": "Is the story the self, or is there someone the story is told to? Thinkers disagree",
+   "status": "debated",
+   "definition": "A narrative is a story with a teller, a main character and events in order.",
+   "description": "You have seen that the body self is worked out, the doer is inferred, the story is edited, and no brain spot holds any of them. So what is the self? The American philosopher Daniel Dennett said in 1992 that the self is a centre of narrative gravity. It is a useful point the story is about, like the balance point of a spinning top. A balance point is real enough to work with and is not a thing you could pick out. Thomas Metzinger goes further: there are no selves, only a self-model that a brain runs. The Scottish philosopher David Hume looked inwards in 1739 and found only passing sensations and never a self. The Upanishads look in the same direction and report something else: a witness that sees the passing thoughts and is not itself one of them. Galen Strawson adds that some people do not live their lives as a story at all.",
+   "examples": [
+    "In the Chandogya Upanishad, chapter 8, the teacher Prajapati tells two students to look at themselves in a pan of water. One goes home satisfied that the reflected body is the self. The other, Indra, keeps returning with doubts.",
+    "In the Milindapanha, the Buddhist monk Nagasena asks King Milinda where the chariot is. It is not the wheels, the axle or the pole. 'Chariot' is a name for the parts working together, and so, he says, is 'Nagasena'.",
+    "Ramana Maharshi of Tiruvannamalai, Tamil Nadu, taught one question to be asked again and again: 'Who am I?' His answers were written down about 1902 as 'Nan Yar?'"
+   ],
+   "perspectives": [
+    {
+     "who": "Daniel Dennett and Thomas Metzinger",
+     "explanation": "The self is something a brain constructs because it is useful. Looking for a thing behind the construction is like looking for the place where a rainbow touches the ground."
+    },
+    {
+     "who": "Advaita Vedanta, following the Upanishads and teachers such as Shankara and Ramana Maharshi",
+     "explanation": "The body and the story change and can be watched. That which watches cannot itself be one of the changing things. That awareness is the self, and it is one in all beings."
+    },
+    {
+     "who": "The Buddha's teaching of anatta, as in the Milindapanha",
+     "explanation": "Look as closely as you like and you find body, feelings and thoughts arising and passing, each depending on others. No fixed owner is found. Seeing this clearly is said to bring freedom, and no loss."
+    },
+    {
+     "who": "Galen Strawson, a British philosopher, in 'Against Narrativity', 2004",
+     "explanation": "Some people feel like one continuing character in a story. Others feel that the self of ten years ago was, in a sense, someone else. Neither kind of person is mistaken or unwell."
+    }
+   ],
+   "art": "A steel pan of still water on the ground reflecting a child's face, with a second, fainter outline of the child standing behind and looking at the looker.",
+   "context": "This card sets out the main views on what the self finally is, from modern philosophers, the Upanishads and Buddhist teaching, and leaves the choice open."
+  },
+  {
+   "concept": "Who else has an inner 'me'? What scientists have agreed to say, and what nobody knows",
+   "status": "idea",
+   "definition": "Consciousness, as scientists use the word here, is having inner experience: there is something it is like to be that being.",
+   "description": "Mirror passes, skipped questions and planned breakfasts are behaviour. They do not show us an inner life directly. Science has no final definition of consciousness and no instrument that detects it. Still, scientists have tried to say where the evidence points. In 2012 a group meeting in Cambridge, England, declared that people are not alone in having the brain equipment for consciousness. They named all mammals and birds, and octopuses. In 2024 the New York Declaration on Animal Consciousness went further. It said there is strong support for conscious experience in mammals and birds. It also said there is a realistic possibility of it in all animals with backbones and in many without, including insects, crabs and octopuses. Consciousness is not a possession of people alone, and it is the ground all beings share. What any other being's inner life is like remains unknown.",
+   "examples": [
+    "An octopus's nearest shared ancestor with us was a small worm-like animal more than 500 million years ago. If octopuses have experience, it arose on a separate branch.",
+    "Bumblebees in a 2022 study rolled small wooden balls about with no reward, which the researchers described as play.",
+    "You cannot enter a friend's experience either. You judge from what your friend does and says, and from being built alike."
+   ],
+   "perspectives": [
+    {
+     "who": "Signers of the New York Declaration, 2024, including Kristin Andrews and Jonathan Birch",
+     "explanation": "When there is a realistic chance that an animal can feel, it is irresponsible to ignore that chance in decisions that affect the animal."
+    },
+    {
+     "who": "Researchers who urge caution, such as Joseph LeDoux",
+     "explanation": "Behaviour that looks like feeling can be produced by circuits that work without any awareness, even in people. We should not read our own experience into other animals faster than the evidence allows."
+    }
+   ],
+   "art": "A circle of beings seen from above (a child, an elephant, a crow, an octopus, a bee, a small fish), each with a soft glow inside, and a question mark in each glow of a different size.",
+   "context": "This card states carefully what scientists have and have not agreed about inner experience in non-human animals."
+  },
+  {
+   "concept": "Where the science of self is used: animal care, courts and robots that model their own bodies",
+   "status": "defined",
+   "definition": "A self-model is a being's or a machine's own working picture of their body and what it can do.",
+   "description": "Findings about self-knowledge now shape real decisions. Zoos and rescue centres use them to plan better homes for elephants, apes and dolphins, with company, choice and things to explore. Courts have been asked to consider them. In 2022 the highest court of New York State heard a case about Happy, the elephant who had passed the mark test. By five judges to two, the court ruled that she is not a legal person. Two judges wrote that she should have the right to be freed. Engineers use the ideas as well. In 2006 Josh Bongard, Victor Zykov and Hod Lipson built a four-legged robot that began with no picture of its own body. It wriggled, watched its sensors and built a self-model. When a leg was shortened, the robot updated the model and found a new way to walk.",
+   "examples": [
+    "India's Central Zoo Authority banned keeping elephants in zoos in 2009 and asked that they be moved to camps and reserves with more room.",
+    "A robot with a self-model keeps working after damage, which matters for machines sent to places no person can reach, such as the deep sea or Mars.",
+    "India banned keeping dolphins for public shows in 2013."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers such as Hod Lipson",
+     "explanation": "A machine that models its own body has a first small step towards self-awareness, and studying it may teach us how the ability arises."
+    },
+    {
+     "who": "Philosophers who answer them",
+     "explanation": "A robot's self-model is a set of numbers about limb lengths. Nothing shows that there is anything it is like to be the robot. A model of a self and an experienced self may be quite different things."
+    }
+   ],
+   "art": "A four-legged robot with one shortened leg tilting as it tries a new way of walking, and beside it an elephant in a wide forest camp with other elephants.",
+   "context": "This card shows three places where research on self-knowledge is put to use: animal care, law and robot design."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Human babies tell their own body from others' long before they can pass a mirror test.",
+   "evidence": "In 1997 Philippe Rochat and Susan Hespos found that newborns, within a day of birth, turned to root and suck far more when another person's finger touched their cheek than when their own hand did."
+  },
+  {
+   "text": "Seeing your own face in a mirror is a recent experience for most of humankind.",
+   "evidence": "Clear glass mirrors became common in ordinary homes only in the last few hundred years. Before that people knew their faces from still water and from polished metal, such as the bronze mirrors still made by hand at Aranmula in Kerala."
+  },
+  {
+   "text": "Not every individual of a 'passing' species passes the mirror test.",
+   "evidence": "In studies of chimpanzees, a good share of the adults tested do not touch the mark, and very young and very old chimpanzees pass least often. One of the three elephants tested in 2006 passed."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "There is no self. A brain runs a model of one, and nobody is behind the model.",
+   "who": "Thomas Metzinger, in 'Being No One', 2003, and before him the Buddha's teaching of anatta",
+   "for": "No brain area holds a self. Body ownership, agency and the life story can each be changed or fooled separately. Careful inward looking finds changing sensations and no fixed owner.",
+   "against": "Something is aware of the sensations. Advaita teachers say that awareness is the self. Many scientists simply say that a constructed self is still a real self, as a constructed house is a real house.",
+   "status": "debated",
+   "context": "This is a serious position in philosophy and in Buddhist thought. It is here because the lesson's own evidence can be read as support for it."
+  },
+  {
+   "claim": "The mirror test shows which animals have a concept of self and can think about minds.",
+   "who": "Gordon Gallup Junior, since 1970",
+   "for": "Species that pass tend also to show empathy and some grasp of what others know. Children begin to pass at about the age they start to show embarrassment.",
+   "against": "The test favours animals who rely on sight and groom their skin. Dogs pass a smell version. Cecilia Heyes argues that a pass needs only body knowledge. Children in some cultures do not touch the mark at ages when they clearly know who they are.",
+   "status": "debated",
+   "context": "This was the standard view for decades and is now strongly questioned."
+  },
+  {
+   "claim": "A cleaner wrasse recognises their own body, and perhaps their own face, in a mirror.",
+   "who": "Masanori Kohda and co-workers, 2019 to 2023",
+   "for": "The fish passed each stage of the test with proper controls, and later told photographs of their own face from those of strangers.",
+   "against": "The mark resembles a parasite, which this fish is built to notice and remove. Critics say a simpler explanation has not been ruled out.",
+   "status": "debated",
+   "context": "A recent finding that has forced scientists to ask what the mirror test measures."
+  },
+  {
+   "claim": "Only people travel in mind through their own past and future.",
+   "who": "Endel Tulving, and later Thomas Suddendorf and Michael Corballis",
+   "for": "Only people are known to describe remembered scenes, compare possible futures and plan for needs many years away.",
+   "against": "Scrub jays remember what they hid, where and when, and store food for a future breakfast. Great apes have saved tools for later use.",
+   "status": "debated",
+   "context": "The evidence from birds and apes has narrowed this claim, and the argument now is about how much of the ability they share."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The baby in your first photograph shared almost none of your memories, your size or your opinions. What makes that baby you?",
+   "kind": "deep",
+   "hint": "List what has stayed the same and what has changed. Then ask which item on the first list you could lose and still be you."
+  },
+  {
+   "q": "When you look for your self, who is doing the looking?",
+   "kind": "deep",
+   "hint": "Try it for ten seconds with your eyes closed, and notice what you find and what finds it."
+  },
+  {
+   "q": "A dog passes a smell test and fails a mirror test. Does the dog have a self, half a self, or a different kind of self?",
+   "kind": "deep",
+   "hint": "Ask what you would say about a person who had never seen their own face."
+  },
+  {
+   "q": "If your life story is edited every time you tell it, is it true?",
+   "kind": "deep",
+   "hint": "Think about the difference between a story that changes its facts and one that changes what the facts mean."
+  },
+  {
+   "q": "Could a being know themselves and never show it in any test we can think of?",
+   "kind": "deep",
+   "hint": "Consider a tree, a newborn, and a person who cannot move or speak. What would each test need?"
+  },
+  {
+   "q": "If elephants and crows know themselves, what do we owe them?",
+   "kind": "big",
+   "hint": "Think about the court's decision on Happy and the two judges who disagreed. What did each side care about?"
+  },
+  {
+   "q": "Much of your story was first told to you by others. How much of 'who you are' did you choose?",
+   "kind": "big",
+   "hint": "Pick one sentence you often say about yourself and trace where you first heard it."
+  },
+  {
+   "q": "You will probably change more in the next ten years than you expect. Should that change any promise or choice you make today?",
+   "kind": "big",
+   "hint": "Think of a choice that is easy to undo and one that is hard to undo."
+  },
+  {
+   "q": "A robot builds a model of its own body and repairs its walking. What would it take for you to say the robot has a self?",
+   "kind": "big",
+   "hint": "Go back to the three layers. Decide which the robot has, and whether the layers are enough."
+  }
+ ],
+ "story": {
+  "title": "The Bird Who Fought the Scooter",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mylapore, Chennai. All the people and the dog are imagined. What is real: male oriental magpie-robins and many other birds do attack their own reflections in vehicle mirrors and windows, dogs rely far more on smell than on sight, children under about a year and a half do not know the mirror child is themselves, and most people's first memories begin at about three years of age.",
+  "text": [
+   "Every morning at half past six, a magpie-robin fought Shanthi teacher's scooter.",
+   "He was black and white and no bigger than a fist. He landed on the handlebar, saw the bird in the round mirror, and flew at that bird with beak and claws. Tak, tak, tak on the glass. Then he hopped back, sang three furious notes, and went in again.",
+   "Kayal, who was nine, watched from the gate with her baby brother Inba on her hip. 'Silly bird,' she said. 'He does not even know himself.'",
+   "'Who does not know himself?' Shanthi teacher came down her steps with one hand on the rail. She had taught music in the lane for thirty years, and she had been blind since she was a child.",
+   "'The robin, teacher. He thinks the mirror is another bird. He has been fighting himself for a week.'",
+   "'Ah.' Shanthi teacher found the scooter seat and sat down sideways on it. The robin flew up to the neem tree and scolded. 'And you, Kayal? You know yourself in a mirror?'",
+   "'Of course.'",
+   "'I have never seen my face,' said Shanthi teacher. 'Not once. So tell me. Do I not know myself?'",
+   "Kayal opened her mouth and found nothing in it. Shanthi teacher knew every child in the lane by their footsteps. She knew when her own voice was a little flat, before anyone else heard it. She knew what she thought about everything, and said so.",
+   "'You know yourself,' Kayal said. 'Just not by looking.'",
+   "'By what, then?'",
+   "'By... your voice. Your hands. What you remember.'",
+   "Karuppi, the lane's black dog, came trotting past. She did not give the scooter mirror a glance. She went to the lamp post, sniffed it from top to bottom, sniffed one patch for a long time, and added a little of her own.",
+   "'Karuppi does not care about the mirror either,' said Kayal.",
+   "'Karuppi reads that post the way you read a notice board,' said Shanthi teacher. 'Who came, when, and in what mood. She knows which line on it is hers. If I painted a spot on her forehead she would never find it. If I changed her smell, I think she would know in a second.'",
+   "Inba had been leaning out of Kayal's arm towards the scooter. Now he got a fist on the mirror stalk and pulled the mirror round to himself. He beamed at the baby in the glass. He patted the baby's face. Then he tried to look behind the mirror for the rest of that baby.",
+   "Kayal laughed, and stopped. 'He does not know either,' she said slowly. 'He is the same as the robin.'",
+   "'Were you ever the same as Inba?'",
+   "'I must have been.' She thought about it. 'I do not remember.'",
+   "'What is the first thing you do remember?'",
+   "'Falling in the temple tank at Kapaleeshwarar. I was three. I remember the green water and a man's hand.' She frowned. 'But Amma has told that story a hundred times. Maybe I only remember the telling.'",
+   "'Maybe,' said Shanthi teacher. 'So before the tank there is a Kayal you know only from other people's stories, and from photographs. You have never met her. Yet you say she is you.'",
+   "'She is me.'",
+   "'How do you know?'",
+   "Up in the neem the robin had stopped scolding. He dropped to the handlebar again, looked at the mirror, now turned the wrong way, and saw only sky. He sang, not three furious notes this time but the long morning song, the one that goes up and curls over at the end.",
+   "'When I am not sure a note is mine,' said Shanthi teacher, 'I do not need a mirror. I sing it again and listen for what answers at the same moment. If it moves when I move, it is me.' She stood and felt for her bag. 'The robin has not learned that trick with glass. Karuppi does it with her nose. Inba will have it by Deepavali next year. You have it already, and something more besides: a story that goes back further than you can see.'",
+   "'A story I did not write,' said Kayal.",
+   "'Not the first chapters,' said Shanthi teacher. 'Nobody writes those. Come, I am late.' And she went off down the lane, counting her steps under her breath, as sure of herself as anyone Kayal had ever seen."
+  ],
+  "epiphany": "A mirror asks one narrow question in the language of eyes. A blind music teacher, a dog at a lamp post, a baby and a robin each know themselves, or are learning to, by a different route. The oldest part of anyone's story of 'me' was told to them by others.",
+  "ask": [
+   "Shanthi teacher asks Kayal how she knows the child before the temple tank was her. How would you answer about your own first years?",
+   "The robin, the dog, the baby and the teacher each have a different way of knowing themselves. Is one of them more of a 'self' than the others?",
+   "What test could you build for a being who cannot see?"
+  ],
+  "art": [
+   "A black-and-white magpie-robin on a scooter handlebar, wings half open, pecking at their own reflection in the round mirror, in early morning light in a narrow lane.",
+   "A woman sitting sideways on the scooter seat with her face turned to listen, a girl with a baby on her hip beside her, and a black dog sniffing a lamp post behind them.",
+   "The baby patting the mirror with one hand and peering round the back of it, while the robin sings from the handlebar."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries most European thinkers held that only people know themselves. René Descartes wrote in the 1600s that non-human animals are machines without thought. It was believable, because no animal could say 'I', and nobody had a way to ask without words. In 1838 Charles Darwin held a mirror up to Jenny, an orangutan at the London Zoo, and noted her puzzled play. He could not tell what she understood. The way to ask came in 1970, when Gordon Gallup Junior marked sleeping chimpanzees with red paint and showed that they used a mirror to find the marks. In 1972 Beulah Amsterdam gave the same kind of test to babies and found that people are not born passing it either. Then the list of animals grew: dolphins in 2001, tested by Diana Reiss and Lori Marino. An Asian elephant in 2006. Magpies in 2008. A small fish in 2019. Each new pass, and Alexandra Horowitz's smell test for dogs in 2017, raised a sharper question. Had we been measuring the self, or only eyesight and hands?",
+  "who": "Charles Darwin, Gordon Gallup Junior, Beulah Amsterdam, Diana Reiss, Lori Marino, Joshua Plotnik, Frans de Waal, Helmut Prior, Alexandra Horowitz, Masanori Kohda",
+  "when": "1838 to 2023",
+  "wrong_idea": "Only people know themselves, and other animals are machines without an inner 'me'. It seemed true because only people could say so in words, and no wordless test existed until 1970."
+ },
+ "roots": {
+  "context": "You have tested what 'me' does to memory, and you have seen how a brain and a family build the story of a self. Now we ask what that tells us about who you are.",
+  "deep_truth": {
+   "truth": "In the Me Words Test, people usually remember more of the words they checked against themselves. You did not try harder on those words. Asking 'is this me?' tied each word to things you already know about your life. All through the test you never once saw your 'me'. You found it only by what it did to the words.",
+   "habit": "We speak of 'my self' as if it were a thing we have and could look at, like a face in a mirror. That habit hides the fact that we only ever meet the self through its effects.",
+   "evidence": "The count of 'describes me' words recalled, set beside the count of 'has the letter E' words recalled, from the same list, after the same wait. In the 1977 study and many since, the first count is usually clearly higher."
+  },
+  "three": {
+   "who_am_i": "You are a body you feel as yours, a doer of actions, and a story that began before you could tell it. Each of these can be tested, and each turns out to be built and rebuilt. So the question 'who am I?' has a part science can study, and a part that begins where you ask who is aware of all three.",
+   "what_is_life": "A chimpanzee, an elephant, a magpie, a small fish and a dog each show some way of knowing 'this is me'. Each way fits the body and senses of that being. Knowing oneself seems to be something life does in many forms, and people do it in one of them.",
+   "what_is_this_world": "Your story of 'me' was begun by others, and your memories are tied to places and people. Take those away and little of the story is left. A self is not sealed off from the world. A self is made of ties to the world."
+  },
+  "thread": "This lesson took the self apart into layers and found each one made of connections: sight matched with touch, plan matched with result, a word tied to a life, a child's day retold by a grown-up. Nothing in it stands alone. That is a finding of science. The Upanishads say that when all the layers are seen as passing, what remains is the awareness that sees them, and that this awareness is the same in every being. Consciousness is that ground. Many scientists and philosophers hold that nothing remains beyond the layers, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad, chapter 8, sections 7 to 12",
+    "teaching": "Indra and Virochana come to Prajapati to learn what the self is. He tells them to look into a pan of water and say what they see. Virochana sees his well-dressed body and leaves content. Indra sees that this body will grow old and be hurt, and he returns to ask again, and again, for many years.",
+    "link": "This is a mirror test about three thousand years before Gallup's. The lesson's science agrees with Indra's first doubt: recognising the body in a reflection is one layer of self and not the whole of it. What Prajapati finally teaches goes beyond what science can test."
+   },
+   {
+    "source": "Milindapanha, the dialogue of the chariot",
+    "teaching": "The monk Nagasena asks King Milinda to point to his chariot. The king cannot find it in any one part. 'Chariot', they agree, is a word used when parts work together. Nagasena says his own name is the same kind of word.",
+    "link": "Brain scans find no one place that holds the self, only networks working together. Nagasena reached a similar picture by reasoning. He drew from it a teaching about letting go, which is not a scientific claim."
+   },
+   {
+    "source": "Taittiriya Upanishad, part 2, the teaching of the five sheaths",
+    "teaching": "A person is described as layers, one inside another: a body made of food, then breath, then mind, then understanding, then joy. The student is led inwards, layer by layer, to ask what the self is.",
+    "link": "The lesson also found layers: body, doer and story. The Upanishad's list is different and far older, and it aims at what lies within all layers. Both refuse to treat 'me' as one simple thing."
+   }
+  ],
+  "science": [
+   {
+    "text": "Body ownership, the sense of doing and the life story are separate processes that a brain keeps putting together, and each can be altered on its own.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether there is an experiencer beyond these processes, and what awareness itself is, science cannot at present say.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Thomas Metzinger and many neuroscientists, and in another form the Buddha's teaching of anatta",
+   "view": "When the layers have all been explained, nothing is left over. There is a self-model and no self. The feeling of an inner witness is one more thing the model produces. Dvaita teachers such as Madhva of Udupi disagree from the other side: each soul is real, separate and lasting, and is never one with any other."
+  },
+  "practice": {
+   "title": "Three looks inward",
+   "mins": 3,
+   "say": "Sit comfortably and close your eyes. First, for a few breaths, notice your body: its weight on the floor, your hands. Say silently, 'There is a body.' Next, notice any thought that comes, perhaps about school or lunch. Say silently, 'There is a thought.' Now ask very gently: what is it that noticed the body and noticed the thought? Do not hunt for an answer. Just look in that direction for three breaths. Open your eyes. Tell me what that was like, in your own words. There is no right answer.",
+   "kid": "Sit and close your eyes. Notice your body on the floor. Then notice a thought going by. Now ask softly: what noticed both? Look that way for three breaths. Open your eyes and say what it was like."
+  },
+  "ask": [
+   "In the practice, could you find the one who was noticing? What did you find?",
+   "Which sentence in your story about yourself would you most like to check against the facts?",
+   "If a magpie, an elephant and you each know 'me' in a different way, is it one kind of knowing or three?"
+  ],
+  "art": "A child sitting cross-legged with eyes closed beside a steel pan of still water, and in the water the reflections of the child, an elephant's trunk, a magpie and a dog's nose all leaning in."
+ },
+ "open_questions": [
+  {
+   "q": "Why is there an inner experience of being 'me' at all?",
+   "why_open": "Science can trace the brain processes that build body ownership, agency and the life story. It has no accepted explanation of why these processes are experienced from the inside."
+  },
+  {
+   "q": "Does a cleaner wrasse know that the fish in the mirror is themselves?",
+   "why_open": "The fish pass the test as written. Whether the mark is seen as a parasite on another fish has not been ruled out to every scientist's satisfaction."
+  },
+  {
+   "q": "How can we test self-knowledge in an animal who lives by smell, echoes or electric fields?",
+   "why_open": "Nearly all tests so far rely on sight. A smell test exists for dogs. No agreed tests exist for bats, snakes, electric fish or most other animals."
+  },
+  {
+   "q": "Do other animals have a life story, or only memories of events?",
+   "why_open": "Jays and apes remember particular events and plan ahead. Nobody has found a way to test whether these are joined into a continuing story of 'my life'."
+  },
+  {
+   "q": "Why can nobody remember their first two or three years?",
+   "why_open": "Growth of new brain cells in the memory areas, the arrival of language and the arrival of a sense of self have each been offered as the cause. The share of each is not known."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids stance that consciousness is the ground and is not only human, and that the private feeling of being aware is kept apart from it"
+  ],
+  "science": [
+   "Gallup, 'Chimpanzees: self-recognition', Science, 1970",
+   "Amsterdam, 'Mirror self-image reactions before age two', Developmental Psychobiology, 1972",
+   "Reiss and Marino, 'Mirror self-recognition in the bottlenose dolphin', PNAS, 2001",
+   "Plotnik, de Waal and Reiss, 'Self-recognition in an Asian elephant', PNAS, 2006",
+   "Prior, Schwarz and Güntürkün, 'Mirror-induced behavior in the magpie', PLoS Biology, 2008",
+   "Kohda and others, 'If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?', PLoS Biology, 2019",
+   "Horowitz, 'Smelling themselves: dogs investigate their own odours longer when modified in an olfactory mirror test', Behavioural Processes, 2017",
+   "Broesch, Callaghan, Henrich, Murphy and Rochat, 'Cultural variations in children's mirror self-recognition', Journal of Cross-Cultural Psychology, 2011",
+   "Heyes, 'Reflections on self-recognition in primates', Animal Behaviour, 1994",
+   "Smith and others, 'The uncertain response in the bottlenosed dolphin', Journal of Experimental Psychology: General, 1995",
+   "Perry and Barron, 'Honey bees selectively avoid difficult choices', PNAS, 2013",
+   "Clayton and Dickinson, 'Episodic-like memory during cache recovery by scrub jays', Nature, 1998",
+   "Raby, Alexis, Dickinson and Clayton, 'Planning for the future by western scrub-jays', Nature, 2007",
+   "Rogers, Kuiper and Kirker, 'Self-reference and the encoding of personal information', Journal of Personality and Social Psychology, 1977",
+   "Quoidbach, Gilbert and Wilson, 'The end of history illusion', Science, 2013",
+   "Wegner and Wheatley, 'Apparent mental causation', American Psychologist, 1999",
+   "Gallagher, 'Philosophical conceptions of the self', Trends in Cognitive Sciences, 2000",
+   "Blanke and others, 'Stimulating illusory own-body perceptions', Nature, 2002",
+   "Bongard, Zykov and Lipson, 'Resilient machines through continuous self-modeling', Science, 2006",
+   "The New York Declaration on Animal Consciousness, 2024, and the Cambridge Declaration on Consciousness, 2012"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Nothing in the lesson diagnoses a child or asks a child to reveal private feelings. The Me Words Test keeps the child's yes and no answers private. The card on harsh self-descriptions is gentle, names a trusted grown-up, and gives 112 only for emergencies. The person with amnesia is a real, named adult, described with respect. Blindness in the story is shown as an ordinary way of living. Body ownership, the rubber hand and the body map are left to the Class 4 lesson and only pointed to.",
+  "main_investigation": "The Me Words Test. A grown-up prepares 24 gentle describing words on slips of paper, such as curious, quiet, sporty, careful, funny, patient, tidy, sleepy, chatty, brave. No word is an insult or names a body or a condition. Half the slips are marked with a small star on the back, chosen so that both halves have a similar mix. The grown-up shows the slips one at a time, in mixed order, for about 5 seconds each. For a starred slip the child answers silently in their head, 'Does this word describe me?', and puts the slip on a yes pile or a no pile face down. For an unstarred slip the child answers 'Does this word have the letter E in it?' in the same way. The child is not told that a memory test is coming. Then comes 5 minutes of something else, such as counting backwards in threes or sorting spoons. Then the child writes every word they can recall in 3 minutes. Count how many recalled words were 'me' words and how many were 'letter E' words. The child guesses beforehand which count will be higher and says why. The 'me' count should usually be higher. Fairness: each kind has 12 words, the order is mixed, and every word is shown for the same time. Repeat with a second person and a fresh list, swapping which half is starred, because one try can be a fluke. Backup: if the two counts come out equal, that is a result to discuss. Try again another day with 30 words and a 10-minute gap. For a child who reads slowly, the grown-up reads each word aloud.",
+  "verify": [
+   "Amsterdam 1972: 88 children aged 3 to 24 months and the age bands for each behaviour.",
+   "Darwin's 1877 'Biographical Sketch of an Infant' note on his son and the mirror, and his 1838 visit to Jenny the orangutan.",
+   "Gallup 1970: four chimpanzees, ten days of mirror exposure, marks above an eyebrow and on the opposite ear, and the macaque comparison.",
+   "The four-step ladder of mirror behaviour as used by Plotnik, de Waal and Reiss.",
+   "Broesch and others 2011: 2 of 82 Kenyan children touching the mark, the age range tested and the list of countries.",
+   "Reiss and Marino 2001: two dolphins. Plotnik and others 2006: three elephants, mirror size of about 2.5 metres, Happy the only one to pass.",
+   "Prior and others 2008: two of five magpies, sticker colours, and the later unsuccessful repeat by Soler and others in 2020.",
+   "Kohda 2019, the 2022 follow-up in which most fish passed, and the 2023 photograph study. Gallup's parasite objection and de Waal's commentary in PLoS Biology.",
+   "That cleaner wrasse live on the reefs of Lakshadweep and the Andaman Islands.",
+   "Horowitz 2017: 36 dogs and the exact design. Bekoff 2001 on his dog Jethro.",
+   "The 2020 University of Delhi report on Indian house crows and the mirror mark test (Buniyaadi, Taufique and Kumar, Animal Cognition): confirm authors, year and what was found.",
+   "Gorillas' mixed results and the gaze explanation. Trained macaques touching marks.",
+   "Smith 1995: the dolphin's name Natua and the three-paddle design. Perry and Barron 2013 on honeybees.",
+   "Clayton and Dickinson 1998 timings of 4 hours and about 5 days. Raby 2007 breakfast design.",
+   "Average age of first memories of about 3 to 3.5 years. MacDonald, Uesiliana and Hayne 2000 on Maori adults' earlier first memories.",
+   "Robyn Fivush's and Qi Wang's findings as summarised.",
+   "Rogers, Kuiper and Kirker 1977: recall of self-reference words about double that of other kinds. Self-reference effect found in children from about age five. Stanley Klein's critique.",
+   "Quoidbach, Gilbert and Wilson 2013: more than 19,000 people aged 18 to 68.",
+   "Wegner and Wheatley 1999 'I Spy' design as described.",
+   "Clive Wearing: illness in 1985, memory span, wife's name Deborah, and Oliver Sacks's account.",
+   "Blanke 2002: stimulation near the junction of the temporal and parietal lobes giving an out-of-body feeling.",
+   "Rochat and Hespos 1997 on newborn rooting.",
+   "Dennett 1992, Metzinger 2003, Hume 1739, Locke 1689, Strawson 2004, Neisser 1988, Gallagher 2000: dates and views.",
+   "Chandogya Upanishad 8.7 to 8.12 for Indra and Virochana. Taittiriya Upanishad part 2 for the five sheaths. The chariot dialogue in the Milindapanha. 'Nan Yar?' dated about 1902.",
+   "New York Court of Appeals ruling on Happy in June 2022, by five judges to two. Central Zoo Authority elephant order of 2009 and India's 2013 ban on dolphin shows.",
+   "The 2022 bumblebee ball-rolling study. The octopus and human last shared ancestor at more than 500 million years ago. Birds and mammals at about 300 million years ago.",
+   "Aranmula metal mirrors of Kerala.",
+   "That male oriental magpie-robins attack reflections in vehicle mirrors.",
+   "That the Me Words Test gives a visible difference with 24 words for children of nine to ten."
+  ],
+  "flashcard_words": [
+   "self",
+   "sense of self",
+   "minimal self",
+   "narrative self",
+   "sense of agency",
+   "forecast (prediction)",
+   "mirror mark test",
+   "rouge",
+   "self-directed behaviour",
+   "control",
+   "culture-fair",
+   "convergence",
+   "cleaner wrasse",
+   "parasite",
+   "self-awareness",
+   "metacognition",
+   "episodic memory",
+   "mental time travel",
+   "autobiographical memory",
+   "self-reference effect",
+   "end-of-history illusion",
+   "self-description",
+   "summary",
+   "amnesia",
+   "brain network",
+   "narrative",
+   "witness",
+   "anatta",
+   "consciousness",
+   "inner experience",
+   "self-model",
+   "legal person",
+   "ancestor",
+   "fair test"
+  ]
+ }
+}

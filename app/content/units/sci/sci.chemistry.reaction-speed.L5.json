@@ -1,0 +1,675 @@
+{
+ "id": "sci.chemistry.reaction-speed.L5",
+ "title": "Why reactions are fast or slow: collisions, activation energy, enzymes, light, and filming a reaction",
+ "level": 5,
+ "summary": {
+  "text": "A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire. Yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You learn that molecules must collide hard enough to get over a hill of energy, that living cells make enzymes to lower the hill, that light can lift a molecule over it, and that scientists have filmed a bond breaking in a millionth of a billionth of a second.",
+  "art": "Four small steel katoris of milk in four places: a fridge shelf, a kitchen counter, a cloth-wrapped casserole and one more on the counter with a label 'no starter'."
+ },
+ "intro": {
+  "hook": "Put a small piece of plain idli, roti or boiled rice in your mouth. Do not swallow. Chew slowly for two whole minutes. What happens to the taste?",
+  "text": "Most people find that the plain food begins to taste a little sweet. Starch is turning into sugar in your mouth. In a tumbler of plain water, that change would take far longer than anyone could wait. Something in your saliva makes it happen in two minutes. The Class 4 lesson on reaction speed showed that heat, stirring, powdering and crowding change how fast a reaction goes. Today you find out why they work, and meet the fastest helpers known.",
+  "art": "A child chewing with a thoughtful face, and a two-minute sand timer beside a plate with one idli."
+ },
+ "outcomes": [
+  "I can explain that a reaction happens only when particles collide, hard enough and the right way round.",
+  "I can say what activation energy is, using the picture of a hill between the start and the end.",
+  "I can explain how a catalyst speeds a reaction without being used up.",
+  "I can say what an enzyme is, and why each enzyme has a temperature at which they work fastest.",
+  "I can give examples of reactions started by light, including photosynthesis and seeing.",
+  "I can say how long a femtosecond is, and describe how flashes of laser light film a reaction.",
+  "I can name one question about enzymes that scientists still argue about.",
+  "I can plan a fair test of where curd sets fastest, and explain the result."
+ ],
+ "explanations": [
+  {
+   "concept": "A reaction can happen only when particles collide",
+   "status": "defined",
+   "definition": "Collision theory says that particles, which here means atoms or molecules, must meet before they can react. The more often they collide, the more chances there are for a reaction.",
+   "description": "For two substances to react, their particles must touch. Bonds cannot be swapped across a gap. In a gas or a liquid the particles are always moving, so they collide all the time. In the air of your room, one molecule bumps into others several billion times each second. This explains what the Class 4 lesson found. Stirring, powdering a solid and crowding more particles into the same space all make collisions happen more often. More collisions mean more chances to react. But this cannot be the whole story. If every collision led to a reaction, every reaction would be over in an instant. Most are not.",
+   "examples": [
+    "Powdered jaggery dissolves and reacts faster than a lump, because more of its surface can be hit.",
+    "A crowded bus stop in Bengaluru at 6 in the evening has more bumps between people than the same stop at 6 in the morning.",
+    "A mixture of hydrogen gas and oxygen gas can sit in a jar at room temperature for years without forming water, though the molecules collide billions of times a second."
+   ],
+   "perspectives": [],
+   "one_view": "Chemists agree that particles must meet to react. The cards that follow say what else is needed.",
+   "art": "A box of fast-moving dots of two colours with short motion lines, and star marks where two dots of different colour meet.",
+   "context": "This card gives the first condition for any reaction: the particles must collide."
+  },
+  {
+   "concept": "Most collisions do nothing: the particles must hit hard enough and the right way round",
+   "status": "defined",
+   "definition": "A successful collision is one that leads to a reaction. The particles must collide with enough energy, and with the right parts facing each other.",
+   "description": "Think of two cars on a dodgem track at a fair. Most bumps are gentle and the cars bounce apart unchanged. Molecules are the same. To react, old bonds must first be stretched and loosened, and that takes energy. A slow, gentle collision does not have enough. The molecules bounce off. Direction matters too. A molecule has a shape, and often only one part of it can react. If two molecules meet with the wrong ends together, nothing happens, however hard they hit. So a collision must pass two tests at once. In many reactions at room temperature, fewer than one collision in a billion passes both.",
+   "examples": [
+    "A key pushed at a lock sideways does not open it, however hard you push.",
+    "A cricket ball must hit the stumps, and hard enough to knock off a bail. A soft roll against the stumps does nothing.",
+    "This is why the hydrogen and oxygen in the jar stay as they are: almost no collision is hard enough."
+   ],
+   "perspectives": [
+    {
+     "who": "Max Trautz in Germany in 1916 and William Lewis in England in 1918",
+     "explanation": "Each worked out collision theory separately. The First World War was on, and neither knew of the other's work until later."
+    }
+   ],
+   "art": "Three pairs of molecules: one pair meeting gently and bouncing apart, one pair meeting hard but wrong way round, and one pair meeting hard with the right ends together and changing.",
+   "context": "This card explains why only a tiny share of collisions lead to a reaction."
+  },
+  {
+   "concept": "Activation energy is the hill a reaction must climb before it can go",
+   "status": "defined",
+   "definition": "Activation energy is the smallest amount of energy that colliding particles need for a reaction to happen.",
+   "description": "Picture a ball resting in a hollow high on a hillside. Lower down the slope is a deeper hollow. The ball would end up lower if it rolled there. But a small ridge stands in the way. The ball stays where it is until something pushes it over the ridge. Many reactions are like this. The products hold less energy than the starting substances, so the reaction can give out energy overall. But first the old bonds must be loosened, and that costs energy. This cost is called the activation energy. It is the ridge. A newspaper in air is the ball in the upper hollow. It could burn, and it does not, for want of a first push.",
+   "examples": [
+    "Striking a match gives the first push by rubbing. After that the reaction's own heat keeps it going.",
+    "A low ridge means many collisions get over it, and the reaction is fast. A high ridge means few do, and the reaction is slow.",
+    "Diamond is slowly able to turn into graphite, the form of carbon in pencils. The ridge is so high that at room temperature it does not happen in billions of years."
+   ],
+   "perspectives": [
+    {
+     "who": "Svante Arrhenius in Sweden, in 1889",
+     "explanation": "He proposed that molecules must first gain a certain energy before they can react, and gave a formula that links this energy to how the speed of a reaction changes with temperature. The formula is still used every day."
+    }
+   ],
+   "art": "A side view of a hillside with a ball in an upper hollow, a ridge marked 'activation energy' and a deeper hollow below marked 'products'.",
+   "context": "This card introduces activation energy with the picture of a ridge between two hollows."
+  },
+  {
+   "concept": "A little more heat gets many more molecules over the hill",
+   "status": "defined",
+   "definition": "Temperature measures how fast, on average, the particles of a substance are moving. At any temperature some particles move much faster than the average.",
+   "description": "In a tumbler of water, the molecules do not all move at one speed. Most are near the average. A few are much slower and a few are much faster. Only the fastest few have enough energy to get over the hill. Now heat the water a little. The average speed rises only slightly. But the number of very fast molecules rises a great deal. That is why a small change in temperature makes a large change in speed. For many reactions near room temperature, a rise of 10 degrees Celsius roughly doubles the speed. A fridge at 5 degrees is about 25 degrees cooler than an Indian kitchen. So the reactions that spoil food run several times slower inside.",
+   "examples": [
+    "From 30 to 40 degrees Celsius the average energy of the molecules rises by only about 3 parts in 100, yet many reactions double in speed.",
+    "Idli batter rises overnight in a Chennai summer and may need a whole day in a Shimla winter.",
+    "A cricket, an insect, chirps faster on a hot night, because the reactions in their muscles and nerves run faster."
+   ],
+   "perspectives": [],
+   "one_view": "The spread of molecular speeds has been measured directly, and chemists agree on this explanation.",
+   "art": "Two hump-shaped curves of 'number of molecules' against 'energy', one for cool and one for hot, with a line marked 'activation energy' and the shaded area beyond it much larger for the hot curve.",
+   "context": "This card explains why heat speeds reactions so strongly: the share of molecules with enough energy grows fast."
+  },
+  {
+   "concept": "At the top of the hill is an in-between state that lasts almost no time",
+   "status": "defined",
+   "definition": "The transition state is the arrangement of atoms at the top of the energy hill, when old bonds are partly broken and new bonds are partly made.",
+   "description": "What is happening at the top of the ridge? For an instant the atoms are in neither the old molecules nor the new ones. The old bonds are half broken. The new bonds are half formed. Chemists call this the transition state. It is not a substance. Nobody can collect it in a jar, because it holds more energy than what comes before or after, and it falls one way or the other at once. Chemists worked out in 1935 that it must exist. From the speeds at which atoms move, they reckoned it lasts about a tenth of a millionth of a millionth of a second. For fifty years it seemed that nobody would ever watch it.",
+   "examples": [
+    "A high jumper at the top of the jump is neither on the run-up nor on the mat, and cannot stay there.",
+    "A coin spinning on its edge will fall to heads or tails. The edge is not a third side you can keep it on.",
+    "In the reaction of hydrogen with iodine, for an instant the atoms are loosely joined in one cluster before two new molecules separate."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Eyring in the United States, and Michael Polanyi with Meredith Evans in England, in 1935",
+     "explanation": "They built the theory of the transition state and used it to calculate reaction speeds from the properties of molecules."
+    }
+   ],
+   "art": "The energy hill again, with three small pictures along it: two separate molecules at the start, a loose cluster with dotted bonds at the top, and two new molecules at the end.",
+   "context": "This card describes the in-between arrangement of atoms at the top of the energy hill."
+  },
+  {
+   "concept": "A catalyst opens a lower path over the hill, and is not used up",
+   "status": "defined",
+   "definition": "A catalyst is a substance that makes a reaction go faster by giving it a path with a lower activation energy. The catalyst is unchanged at the end and can be used again.",
+   "description": "There are two ways to get more molecules over a ridge. One is heat, which gives them more energy. The other is to find a lower pass through the hills. A catalyst does the second. The reacting molecules attach to the catalyst for a moment. Held there, their bonds are loosened, and they react by a different route that needs less energy. The products leave, and the catalyst is free to help the next molecules. One bit of catalyst can do this millions of times. A catalyst does not change where the reaction ends. The same products form, and the same energy is given out overall. Only the time taken changes.",
+   "examples": [
+    "A road through a tunnel reaches the same town as the road over the pass, with less climbing.",
+    "In the exhaust pipe of every new car and autorickshaw, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones.",
+    "Vanaspati and many margarines are made by reacting oil with hydrogen over a nickel catalyst."
+   ],
+   "perspectives": [
+    {
+     "who": "Elizabeth Fulhame in Britain, in her book 'An Essay on Combustion' of 1794",
+     "explanation": "She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is the first clear description of what was later named catalysis. She worked at home and published the book herself."
+    },
+    {
+     "who": "Jöns Jacob Berzelius in Sweden, in 1835",
+     "explanation": "He gathered several such findings and gave the effect its name, catalysis."
+    }
+   ],
+   "art": "The energy hill with two paths drawn: a high one over the top, and a lower dotted one marked 'with catalyst', both starting and ending at the same levels.",
+   "context": "This card explains what a catalyst does: a lower path, the same end, and nothing used up."
+  },
+  {
+   "concept": "Enzymes are the catalysts that living cells make",
+   "status": "defined",
+   "definition": "An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape.",
+   "description": "A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are far better than any catalyst people have built. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second.",
+   "examples": [
+    "Raw papaya holds an enzyme, papain, that cuts proteins. Cooks rub raw papaya paste on meat to make it tender.",
+    "Fresh pineapple holds a similar enzyme, which is why a lot of it makes the tongue feel sore.",
+    "Fireflies make light with an enzyme called luciferase, with almost no heat."
+   ],
+   "perspectives": [
+    {
+     "who": "Biochemists who measure reactions without their enzymes, such as Richard Wolfenden's group in the United States",
+     "explanation": "They heated reactions in sealed tubes to speed them up, then worked back to body temperature. For one reaction needed to build DNA, they estimated a wait of tens of millions of years without the enzyme."
+    },
+    {
+     "who": "Cooks and brewers across India, long before the word enzyme",
+     "explanation": "People who made curd, toddy, idli batter, fermented bamboo shoot in the Northeast and ragi malt knew exactly how much time and heat each change needed. They used living catalysts with great skill and explained them in other ways."
+    }
+   ],
+   "art": "A zoom into a drop of saliva: a long starch chain, a folded enzyme sitting on it, and small sugar units coming off.",
+   "context": "This card introduces enzymes, the protein catalysts made by living cells."
+  },
+  {
+   "concept": "An enzyme works by shape: the molecule fits into a pocket",
+   "status": "defined",
+   "definition": "The active site is the pocket on an enzyme where the reaction happens. The substrate is the molecule that the enzyme works on.",
+   "description": "Each enzyme has a pocket on their surface called the active site. The molecule to be changed, called the substrate, fits into the pocket. Other molecules do not fit, which is why one enzyme speeds only one reaction. Inside the pocket, weak attractions hold the substrate in just the position that strains its bonds. The enzyme holds the substrate in the shape of the transition state, the top of the hill. So less extra energy is needed to get there. The bonds change, the new molecules no longer fit, and they drift away. The pocket is empty and ready again. Amylase fits starch and nothing else, and cannot cut the proteins or fats in your food.",
+   "examples": [
+    "Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many in South and East India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.",
+    "Curd and buttermilk are easier for them, because bacteria have already cut much of the milk sugar.",
+    "A shoe mould in a cobbler's shop holds leather in the shape it is to take."
+   ],
+   "perspectives": [
+    {
+     "who": "Emil Fischer in Germany, in 1894",
+     "explanation": "He said an enzyme and the substrate fit like a lock and a key: two rigid shapes that match exactly."
+    },
+    {
+     "who": "Daniel Koshland in the United States, in 1958",
+     "explanation": "He proposed that the enzyme is flexible and changes shape as the substrate arrives, closing round it as a glove closes round a hand. Measurements of many enzymes support this."
+    },
+    {
+     "who": "Linus Pauling, in the 1940s",
+     "explanation": "He argued that the pocket fits the transition state better than it fits the substrate, and that this is where the speed comes from."
+    }
+   ],
+   "art": "A folded enzyme with a pocket, a substrate molecule entering, the enzyme closing slightly round it, and two product pieces leaving.",
+   "context": "This card explains how an enzyme works, through a pocket whose shape fits one molecule."
+  },
+  {
+   "concept": "Every enzyme has a temperature at which they work fastest",
+   "status": "defined",
+   "definition": "The optimum temperature of an enzyme is the temperature at which they work fastest. Above it, the enzyme's folded shape comes apart, which is called denaturing.",
+   "description": "Heat speeds up every reaction, including one helped by an enzyme. So an enzyme works faster as the temperature rises. But an enzyme is a folded chain, held in shape by weak attractions. Too much heat shakes these apart. The chain unfolds, the pocket is lost, and the enzyme stops working. So there is a best temperature, with slower work on both sides of it. For the enzymes in your body it is close to 37 degrees Celsius. The bacteria who turn milk to curd work fastest at about 40 degrees. In a fridge they are slowed almost to a stop, though they are still alive. Poured into milk that is too hot, they are killed.",
+   "examples": [
+    "Curd sets in about 5 to 8 hours in a warm kitchen, and hardly at all in a fridge.",
+    "A bacterium called Thermus aquaticus lives in hot springs. Their enzymes work best at about 70 degrees Celsius.",
+    "One of those enzymes is used in laboratories around the world to copy DNA, including in tests for infections such as Covid-19."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Brock and Hudson Freeze, who found Thermus aquaticus in a hot spring in Yellowstone in the United States, reported in 1969",
+     "explanation": "Before this, most biologists thought nothing could live above about 55 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew."
+    }
+   ],
+   "art": "A hill-shaped graph of 'speed of enzyme' against 'temperature', rising to a peak near 40 degrees and dropping steeply after, with a folded enzyme drawn at the peak and an unfolded chain at the hot end.",
+   "context": "This card explains why enzymes are slow when cold, fastest at one temperature and stopped by too much heat."
+  },
+  {
+   "concept": "People slow reactions on purpose, often by blocking an enzyme",
+   "status": "defined",
+   "definition": "An inhibitor is a substance that slows a reaction. Many inhibitors work by sitting in an enzyme's pocket so that the substrate cannot enter.",
+   "description": "Sometimes a slow reaction is what is wanted. Food spoils because bacteria and fungi grow on it, and their enzymes break the food down. Every way of keeping food slows those enzymes or the beings who make them. A fridge lowers the temperature. Salt and sugar draw water out, and enzymes need water to work. The acid in tamarind, lemon and vinegar pushes enzymes away from the acidity at which they work well. Oil on top of a pickle keeps oxygen out. Many medicines also work by blocking one enzyme. Aspirin blocks an enzyme that makes the body's pain signals. Penicillin blocks an enzyme that bacteria need to build their cell walls.",
+   "examples": [
+    "A mango pickle with enough salt and oil keeps for a year at room temperature. Cut mango alone spoils in a day or two.",
+    "A wet spoon dipped in the pickle jar adds water and a few microbes, and that patch may spoil.",
+    "Fish is dried in the sun and salted along the coasts of Kerala, Tamil Nadu and Odisha for the same reason."
+   ],
+   "perspectives": [],
+   "one_view": "How these methods and medicines slow enzymes has been measured, and scientists agree on it.",
+   "art": "An enzyme pocket with a small blocker molecule sitting in it and the real substrate unable to enter, beside a jar of pickle with a layer of oil on top.",
+   "context": "This card shows the other side of speed: slowing a reaction by blocking the enzymes behind it."
+  },
+  {
+   "concept": "Light can start a reaction by giving one molecule the energy in a single packet",
+   "status": "defined",
+   "definition": "A photochemical reaction is a reaction started by light. Light arrives in packets of energy called photons, and one photon gives all its energy to the one molecule that absorbs it.",
+   "description": "Heat shares energy out among all the molecules, and only a few get enough. Light works differently. Light arrives in separate packets called photons. When a molecule absorbs one photon, that single molecule gains the whole packet at once. For visible light, one packet is often more than the activation energy. So that molecule goes straight over the hill, even in a cold room. Only light that is absorbed can do this. Light that passes through or bounces off changes nothing. Blue and ultraviolet photons carry more energy than red ones. That is why sunlight fades a curtain, and why the fading is worst where the Sun falls directly.",
+   "examples": [
+    "A turmeric stain on a white cloth fades in a day or two on a sunny window sill, and stays for weeks in a cupboard.",
+    "Newspaper turns yellow faster in light than in a closed drawer.",
+    "Many medicines are sold in brown bottles, which block the high-energy light that would break the medicine down."
+   ],
+   "perspectives": [
+    {
+     "who": "Theodor von Grotthuss in 1817 and John William Draper in 1842",
+     "explanation": "Each found, separately, that only light which a substance absorbs can cause a chemical change in it."
+    },
+    {
+     "who": "Elizabeth Fulhame, in 1794",
+     "explanation": "She used sunlight to turn gold and silver salts on cloth into metal, hoping to make cloth of gold. These were among the first recorded light-driven reactions, decades before photography."
+    }
+   ],
+   "art": "A white cloth with a yellow turmeric stain, half covered by a book, on a sunny sill, with the uncovered half faded.",
+   "context": "This card explains how light starts a reaction: one photon gives one molecule the whole activation energy."
+  },
+  {
+   "concept": "Photosynthesis is the largest light-driven reaction on Earth",
+   "status": "defined",
+   "definition": "Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water. Chlorophyll is the green substance that absorbs the light.",
+   "description": "Carbon dioxide and water do not turn into sugar by themselves. That reaction goes uphill. It needs energy put in. A leaf gets the energy from light. Chlorophyll molecules in the leaf absorb photons, mostly red and blue ones. Green light is absorbed least and is reflected, which is why leaves look green. Within a few millionths of a millionth of a second, the energy of a photon is used to pull an electron away from its place. That first step is among the fastest events in biology. After it come dozens of slower steps, each with an enzyme. In the end the plant has made sugar and released oxygen.",
+   "examples": [
+    "A potted plant kept in a dark cupboard for a week turns pale and thin, because no photons arrive.",
+    "The enzyme that fixes carbon dioxide into sugar, called rubisco, is slow as enzymes go, handling only a few molecules each second. Plants make a huge amount of rubisco to make up for it.",
+    "Seaweed growing deeper in the sea is often red or brown, with other light-absorbing substances that catch the blue-green light that reaches there."
+   ],
+   "perspectives": [],
+   "one_view": "The overall reaction and its first fast step are well measured. Whether a quantum effect helps the energy move is debated, and is described under the challenging views.",
+   "art": "A leaf in sunlight with red and blue arrows going in, a green arrow bouncing off, and a zoom to a chlorophyll molecule passing on an electron.",
+   "context": "This card shows photosynthesis as a reaction driven uphill by light, starting with one very fast step."
+  },
+  {
+   "concept": "Seeing begins with a light-driven reaction in your eye",
+   "status": "defined",
+   "definition": "Retinal is a small molecule in the light-sensing cells of the eye. When retinal absorbs a photon, the molecule changes shape, and this starts the signal to the brain.",
+   "description": "You are using a light-driven reaction to read this. At the back of your eye are millions of light-sensing cells. Each holds a protein with a small bent molecule, called retinal, sitting in its pocket. When a photon is absorbed, the retinal straightens. This change of shape takes about 200 millionths of a billionth of a second. It is one of the fastest reactions known in any living being. The straightened retinal no longer fits the pocket. The protein is pushed into a new shape, and that starts a chain of signals to the brain. Then enzymes bend the retinal back, which takes much longer. Retinal is made from vitamin A, found in carrots, papaya, drumstick leaves and milk.",
+   "examples": [
+    "Walk from bright sunlight into a dark room and you see little for some minutes. Much of your retinal has been straightened and has to be bent back.",
+    "A person who gets too little vitamin A sees poorly in dim light.",
+    "Ultraviolet light on skin drives another reaction, which makes vitamin D."
+   ],
+   "perspectives": [
+    {
+     "who": "George Wald, with Ruth Hubbard, in the United States in the 1950s",
+     "explanation": "They showed that the only thing light does in seeing is to change the shape of retinal. Everything after that happens in the dark. Wald shared a Nobel Prize in 1967. Hubbard's part in the work was large."
+    },
+    {
+     "who": "Other beings",
+     "explanation": "Almost every animal with eyes, from a honeybee to an octopus to a crow, uses a retinal molecule in the same way. What differs is which colours of light their proteins are tuned to. A bee's retinal responds to ultraviolet light that human eyes do not sense."
+    }
+   ],
+   "art": "An eye with a zoom to one light-sensing cell, then to a protein with a bent molecule in its pocket, and beside it the same molecule straightened after a photon arrives.",
+   "context": "This card shows that vision starts with a shape change in one molecule, triggered by light."
+  },
+  {
+   "concept": "A femtosecond is a millionth of a billionth of a second, and atoms move on that scale",
+   "status": "defined",
+   "definition": "A femtosecond is one millionth of one billionth of a second. Written as a decimal, it has 14 zeros after the point before the 1.",
+   "description": "Reactions run over a huge range of times. An iron gate rusts over years. Curd sets in hours. A soda tablet fizzes away in a minute. An explosion is over in thousandths of a second. Underneath all of these, the single event of one bond breaking takes about 10 to 100 femtoseconds. A femtosecond is a millionth of a billionth of a second. It is hard to picture, so compare. One femtosecond is to one second as one second is to about 32 million years. In one femtosecond, light itself travels only about three ten-thousandths of a millimetre, less than the width of most bacteria. A slow reaction is slow because successful collisions are rare. Each one, when it comes, is this quick.",
+   "examples": [
+    "Rusting: years. Curd: hours. Fizz: a minute. One bond breaking: femtoseconds.",
+    "Light takes about 1.3 seconds to reach the Earth from the Moon, and in a femtosecond it does not cross a bacterium.",
+    "A year of waiting at a bus stop, and then the bus passes in one second. The slow part is the waiting."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured times and a defined unit.",
+   "art": "A long time-line with marks from 'years' on the left through hours, seconds and thousandths of a second to 'femtoseconds' on the right, with a picture above each: a gate, a katori of curd, a fizzing tumbler, a firecracker shape and two atoms parting.",
+   "context": "This card sets out the range of reaction times and says what a femtosecond is."
+  },
+  {
+   "concept": "Flashes of laser light film a reaction as it happens",
+   "status": "defined",
+   "definition": "Femtochemistry is the study of reactions on the scale of femtoseconds, using very short flashes of laser light as a camera.",
+   "description": "To photograph a galloping horse without a blur, the camera's shutter must open for less time than the horse takes to move. To photograph atoms in a reaction, the flash must last only femtoseconds. In the 1980s lasers were built that could do it. Ahmed Zewail, who was born in Egypt and worked in California, used two flashes. The first flash starts the reaction in all the molecules at the same instant. The second flash, a few femtoseconds later, takes a reading of where the atoms are. He repeated this with a slightly longer gap each time, and put the readings together like the frames of a film. In 1987 his group watched a bond stretch and break. The transition state had been seen.",
+   "examples": [
+    "A dancer under a flashing strobe light at a mela seems frozen in each flash.",
+    "To change the gap between the two flashes by one femtosecond, the second flash's path is made longer by about three ten-thousandths of a millimetre.",
+    "The same method showed how retinal changes shape in the eye in about 200 femtoseconds."
+   ],
+   "perspectives": [
+    {
+     "who": "Ahmed Zewail, who received the Nobel Prize in Chemistry in 1999",
+     "explanation": "He said that before this work, chemists knew the start and the end of a reaction and had to imagine the middle. Now the middle could be measured."
+    },
+    {
+     "who": "Eadweard Muybridge, who photographed a galloping horse in 1878 with a row of fast cameras",
+     "explanation": "His pictures settled an old argument by showing that all four hooves leave the ground at once. The method of freezing motion with short exposures is the same. Zewail's shutter was about a million million times faster."
+    }
+   ],
+   "art": "A molecule of two parts drawn four times in a row like film frames, the bond a little longer in each, with two laser flashes marked 'start' and 'look' above the strip.",
+   "context": "This card tells how two very short laser flashes are used to film atoms during a reaction."
+  },
+  {
+   "concept": "Still shorter flashes now follow the electrons themselves",
+   "status": "defined",
+   "definition": "An attosecond is one thousandth of a femtosecond. Electrons inside atoms and molecules move on this time scale.",
+   "description": "Atoms are heavy compared with electrons. A bond breaks when electrons shift, and electrons move about a thousand times faster than atoms do. To follow them, the flash must be a thousand times shorter again. That unit is the attosecond. There are about as many attoseconds in one second as there have been seconds since the universe began. From 2001 onwards, physicists learnt to make flashes of light a few hundred attoseconds long. In 2023 the Nobel Prize in Physics went to Anne L'Huillier, Pierre Agostini and Ferenc Krausz for this work. With such flashes, scientists have begun to time how long an electron takes to leave an atom. Chemistry may one day be steered at the level of electrons.",
+   "examples": [
+    "Bond breaking: tens of femtoseconds. Electrons shifting: tens to hundreds of attoseconds.",
+    "Anne L'Huillier found in 1987 that laser light passing through a gas comes out with many higher tones of light added, as a plucked string gives higher notes above the main one. Those tones are what make attosecond flashes possible.",
+    "An attosecond flash is so short that it is only a few hundred atoms long as it travels."
+   ],
+   "perspectives": [],
+   "one_view": "The flashes and the first measurements made with them are established. What they will let chemists do is still being worked out.",
+   "art": "A staircase of time units stepping down from second to femtosecond to attosecond, with an atom at the bottom and one electron shown as a blur leaving it.",
+   "context": "This card goes one step shorter than femtoseconds, to the time scale on which electrons move."
+  },
+  {
+   "concept": "How do enzymes get so fast? Scientists disagree about tunnelling and motion",
+   "status": "debated",
+   "definition": "Tunnelling is a measured effect in which a very light particle, such as an electron or a hydrogen nucleus, passes through an energy hill without going over the top.",
+   "description": "Lowering the hill explains most of what an enzyme does. Some researchers think it is not all. Very light particles follow the rules of quantum mechanics, the physics of very small things. By those rules, a light particle sometimes appears on the far side of a thin energy hill without having had the energy to climb it. This is called tunnelling. It is measured, and it is not in doubt. The debate is about enzymes. In many enzymes a hydrogen is moved from one place to another, and tests suggest that the hydrogen often tunnels. Some scientists say enzymes have been shaped by evolution to help this. Others say tunnelling happens just as much without the enzyme, and adds nothing to the speed-up.",
+   "examples": [
+    "Replace the hydrogen with a heavier form of hydrogen, and some enzyme reactions slow much more than the hill picture predicts. Heavier particles tunnel far less.",
+    "Tunnelling is also how the Sun shines. Hydrogen nuclei in the Sun join though they lack the energy to climb the hill between them.",
+    "A ball does not pass through a wall. Tunnelling matters only for the lightest particles and the thinnest hills."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers such as Judith Klinman in the United States and Nigel Scrutton in Britain",
+     "explanation": "Measurements on many enzymes fit tunnelling best. Small, fast movements of the enzyme may squeeze the two sites together and make tunnelling more likely."
+    },
+    {
+     "who": "Researchers such as Arieh Warshel, who shared the Nobel Prize in Chemistry in 2013",
+     "explanation": "Computer models show the same amount of tunnelling in water without the enzyme. The enzyme's power comes from the electric charges already arranged in the pocket, which steady the transition state."
+    },
+    {
+     "who": "A caution that applies to both sides",
+     "explanation": "Tunnelling is a fact about very light particles. It says nothing about minds or awareness, and claims that quantum physics proves something about consciousness go beyond the evidence."
+    }
+   ],
+   "art": "An energy hill with one arrow going over the top and a second, dotted arrow passing straight through the hill near its base, with a small hydrogen nucleus on the dotted arrow.",
+   "context": "This card presents an open debate on how much a quantum effect adds to the speed of enzymes."
+  },
+  {
+   "concept": "The first catalysts of life may have been RNA, and nobody knows",
+   "status": "idea",
+   "definition": "RNA is a chain molecule, related to DNA, that cells use to carry instructions and to build proteins. A ribozyme is an RNA molecule that acts as a catalyst.",
+   "description": "There is a puzzle about how life began. Cells need enzymes to copy their DNA. But enzymes are built from instructions held in DNA. Which came first? In the early 1980s two groups found a possible way out. They found RNA molecules that act as catalysts, with no protein needed. RNA can also carry instructions. So one kind of molecule can do both jobs. This led to the idea of an 'RNA world', a time when RNA both stored information and speeded reactions, before DNA and proteins took over those tasks. One piece of evidence is inside every cell today. The part of the cell that joins amino acids into proteins has RNA, and not protein, at its working centre.",
+   "examples": [
+    "Ribozymes are much slower than most protein enzymes, which may be why proteins took over.",
+    "In laboratories, researchers have bred RNA molecules that can copy short pieces of other RNA. None can yet copy the whole of themselves.",
+    "Clay surfaces and hot vents on the sea floor have also been proposed as early catalysts."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Cech and Sidney Altman, who found ribozymes and shared the Nobel Prize in Chemistry in 1989, and Walter Gilbert, who named the 'RNA world' in 1986",
+     "explanation": "RNA came first, acting as both the instructions and the catalyst."
+    },
+    {
+     "who": "Supporters of 'metabolism first', such as Günter Wächtershäuser from 1988",
+     "explanation": "RNA is too fragile and too hard to make to have come first. Simple cycles of reactions on mineral surfaces, such as iron and sulphur compounds at hot vents, came first, and RNA arose later inside them."
+    }
+   ],
+   "art": "A single strand of RNA folded into a shape with a pocket, cutting another RNA strand, against a background of an early sea.",
+   "context": "This card links catalysts to the unanswered question of how life began."
+  },
+  {
+   "concept": "Ayurveda describes digestion as many fires, each transforming one thing",
+   "status": "idea",
+   "definition": "Agni, a Sanskrit word for fire, is the name Ayurveda gives to whatever transforms food and tissues in the body.",
+   "description": "Long before the word enzyme, Indian physicians asked how a body turns food into flesh with no flame. The Charaka Samhita, an early text of Ayurveda, answers with agni. It describes a main digestive fire in the gut and many smaller ones, thirteen in all in the usual count. Each of the smaller fires transforms one element of food or one kind of body tissue. The text says that when agni is weak, food stays undigested, and when it is balanced, the body is healthy. This is a careful description of what is seen. It shares two points with the modern account. The transformers are many and specific, and they work well only under the right conditions. The text does not describe molecules, and agni was never isolated or measured.",
+   "examples": [
+    "Ayurveda: a main digestive fire, five fires for the elements of food, and seven for the tissues.",
+    "Biochemistry: amylase for starch, lactase for milk sugar, pepsin for proteins, and thousands more.",
+    "Both accounts would agree that a fever, or very cold food, changes how well digestion works."
+   ],
+   "perspectives": [
+    {
+     "who": "The Charaka Samhita, in its section on treatment, in the chapter on disorders of digestion",
+     "explanation": "Life, strength, health and energy all depend on agni. Food nourishes the body only after agni has transformed it."
+    },
+    {
+     "who": "Some present-day Ayurvedic writers",
+     "explanation": "They hold that agni means the same as enzymes and digestive juices taken together."
+    },
+    {
+     "who": "Historians of medicine",
+     "explanation": "The match is partial. Agni is one idea within a whole system of doshas and elements, and reading modern enzymes back into it can hide what the old physicians were really saying. It is better to value the observation and keep the two accounts distinct."
+    }
+   ],
+   "art": "An outline of a seated body with one larger flame symbol at the belly and several smaller flame symbols at other places, drawn as a diagram of an idea.",
+   "context": "This card gives the Ayurvedic account of how the body transforms food, and how far it meets the idea of enzymes."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A catalyst speeds a reaction in both directions equally, so it cannot change the final mixture, only how soon it is reached.",
+   "evidence": "When the same reaction is run with and without a catalyst and left long enough, the amounts of each substance at the end are measured to be the same. If a catalyst could shift the end point, it could be used to build a machine that runs for ever with no fuel, and no such machine has ever worked."
+  },
+  {
+   "text": "A firefly's light comes from an enzyme reaction that gives almost no heat.",
+   "evidence": "The substance luciferin, the enzyme luciferase, oxygen and the cell's energy-carrying molecule, mixed in a test tube, give the same yellow-green light. Nearly all the energy comes out as light. A filament bulb turns most of its energy into heat."
+  },
+  {
+   "text": "People differ in which enzymes they make, and this is inherited.",
+   "evidence": "Studies across the world find that most adults stop making much lactase, while in some populations with a long history of dairying, most adults keep making it. The difference has been traced to small changes in the DNA beside the lactase gene."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Plants use a quantum effect called coherence to move light energy without loss.",
+   "who": "Graham Fleming's and Gregory Engel's groups in the United States, in 2007",
+   "for": "Laser tests on light-harvesting proteins from bacteria showed regular beats lasting hundreds of femtoseconds. The teams read these as energy trying several paths at once, as a wave does, and choosing the best.",
+   "against": "Later tests at ordinary temperatures, such as those of Dwayne Miller's group in 2017, found the beats die out far too fast to help, and that most came from the vibrations of the molecules. Many researchers now think ordinary hopping of energy explains the efficiency. Whatever the outcome, this is physics of molecules and tells us nothing about minds.",
+   "status": "debated",
+   "context": "A striking result about photosynthesis was widely reported. Further testing has made most scientists doubt it, though the work goes on."
+  },
+  {
+   "claim": "Microwaves speed chemical reactions in a special way that is more than heating.",
+   "who": "A number of chemists from the late 1980s, after reactions in microwave ovens were found to finish much faster",
+   "for": "Many reactions run in minutes in a microwave oven and take hours on a hot plate set to the same temperature.",
+   "against": "Careful work, such as that of C. Oliver Kappe's group in Austria, measured the temperature inside the mixture with probes and found it much hotter than believed. When the true temperatures were matched, the speeds matched too.",
+   "status": "minority",
+   "context": "A few researchers still look for special microwave effects. Most accept that the speed-up is heat, measured badly at first."
+  },
+  {
+   "claim": "Fermentation can be carried out only by whole living cells.",
+   "who": "Louis Pasteur in France, from the 1850s",
+   "for": "Every time fermentation was seen, living yeast or bacteria were present. Killing them by heat stopped it.",
+   "against": "In 1897 Eduard Buchner ground yeast with sand, pressed out the juice and filtered away every cell. The juice still turned sugar into alcohol and gas. The work is done by enzymes, which living cells make but which also work outside them.",
+   "status": "rejected",
+   "context": "Pasteur was right that living beings cause fermentation in nature, and wrong that a living whole is needed for the chemistry. The test that showed this began the science of biochemistry."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A newspaper in air is able to burn and does not. In what sense is a reaction 'ready' when it is not happening?",
+   "kind": "deep",
+   "hint": "Think of the ball in the upper hollow. Ask what is true of it now that would not be true of a ball already at the bottom."
+  },
+  {
+   "q": "The transition state exists for about a tenth of a millionth of a millionth of a second and cannot be kept. Is it a real thing, or a moment in a movement?",
+   "kind": "deep",
+   "hint": "Ask the same about the top of a high jump."
+  },
+  {
+   "q": "A catalyst takes part in a reaction and comes out unchanged. Did the catalyst 'do' anything?",
+   "kind": "deep",
+   "hint": "Think of a teacher, a bridge or a matchmaker, and ask what 'unchanged' leaves out."
+  },
+  {
+   "q": "Is there an exact instant when a bond breaks, or does 'the moment of breaking' depend on how finely we look?",
+   "kind": "deep",
+   "hint": "Imagine the film of the reaction, frame by frame. Try to point to the one frame."
+  },
+  {
+   "q": "A bond breaks in femtoseconds and a mountain wears down over millions of years. Is our own sense of 'fast' and 'slow' a fact about the world or about us?",
+   "kind": "deep",
+   "hint": "Ask how a second would seem to a being who lived for one minute, and to one who lived for a million years."
+  },
+  {
+   "q": "Enzymes need DNA to be made, and DNA needs enzymes to be copied. How can something begin when each part needs the other first?",
+   "kind": "big",
+   "hint": "Look for a thing that could do both jobs badly before two things did them well."
+  },
+  {
+   "q": "Thomas Brock found bacteria thriving in water that scientists had called too hot for life. How should we treat the word 'impossible' in science?",
+   "kind": "big",
+   "hint": "Ask what the earlier scientists had actually tested, and what they had only assumed."
+  },
+  {
+   "q": "Cooks controlled fermentation for thousands of years without knowing of enzymes. Did they understand what they were doing?",
+   "kind": "big",
+   "hint": "List what a curd-maker can predict and what a biochemist can predict. See where the lists differ."
+  },
+  {
+   "q": "Elizabeth Fulhame described catalysis in 1794 and is missing from most textbooks. What decides who is remembered for a discovery?",
+   "kind": "big",
+   "hint": "Think about who had laboratories, who was allowed into scientific societies, and who gave the idea its name."
+  }
+ ],
+ "story": {
+  "title": "The Jar That Was Not Doing Nothing",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Guntur, Andhra Pradesh. The people are imagined. What is real: salt, oil and acid slow the enzymes of microbes in a pickle, a wet spoon can start spoilage, curd bacteria work fastest at about 40 degrees Celsius, a single bond breaks in tens of femtoseconds, and laser flashes are used to film reactions. Nobody knows what, if anything, a moment is like for a molecule.",
+  "text": [
+   "In May the roof of Khadija aunty's house in Guntur was covered with cut mangoes drying on old sarees. Sravanthi, who was nine, lived next door and came every year to help. This year her cousin Farhan was visiting from Hyderabad. He was twenty-two and studied lasers at a university there.",
+   "By evening the big ceramic jar was packed: mango, chilli powder, mustard powder, salt, and oil poured over the top until the pieces were covered.",
+   "'When can we eat it?' asked Sravanthi.",
+   "'Three weeks,' said Khadija aunty.",
+   "'Three weeks! The curd you set this afternoon will be ready tonight.'",
+   "'Each change has a pace,' said Khadija aunty. 'A cook's whole work is to know which to hurry and which to hold. Come. Put your hand near the curd pot. Now near the pickle jar.'",
+   "The curd pot, wrapped in a towel, was just a little hotter than her hand. The jar was cool.",
+   "'In the curd pot I want the bacteria busy,' said Khadija aunty. 'So I give them heat, but only as much as a baby's bath. Hotter, and they die. In the jar I want almost nothing to grow. So I give salt, which takes the water they need. I give sour mango, and the sourness slows their enzymes. I give oil on top, to keep air out. And you will never, ever put a wet spoon in my jar.'",
+   "'So the jar is doing nothing,' said Sravanthi.",
+   "Farhan laughed. 'The jar is doing a great deal. Every molecule in there is moving and colliding, billions of times a second. The salt is going into the mango. The mustard is giving up its sharpness to the oil. Those are the slow changes aunty wants. The spoiling changes are also trying to happen. She has built a hill in front of each of them.'",
+   "'A hill?'",
+   "'To react, molecules must hit hard enough to get over a hill of energy. Most hits fail. The spoiling microbes carry enzymes that make the hill low. Aunty has made their enzymes useless. So in her jar the hill stays high, and the mango waits. A year, if she likes.'",
+   "Khadija aunty looked pleased, and then curious. 'And what do you do all day with your lasers, child?'",
+   "'I take pictures of the hilltop,' said Farhan. 'When one molecule does get over, the bond breaks in less than a millionth of a millionth of a second. We flash a light that short, and catch the atoms halfway.'",
+   "'So you study the fastest thing in the world,' said Sravanthi, 'and aunty makes the slowest.'",
+   "'I am not sure they are different things,' said Khadija aunty slowly. 'Tell me, Farhan. When my pickle changes over three weeks, is that one slow change? Or is it your fast one, again and again?'",
+   "Farhan opened his mouth and shut it. 'The second,' he said at last. 'Each molecule changes in a flash. They do not all go at once. Three weeks is the time spent waiting for each one's turn. The change itself has only one speed. A slow reaction is a long queue of very fast events.'",
+   "Sravanthi looked at the jar. It sat in the corner as still as a stone. She tried to picture the inside: a great crowd, everybody rushing and bumping, and here and there, like a firefly in a dark field, one quick flash where something actually changed.",
+   "'So nothing is ever just sitting,' she said. 'The newspaper in the cupboard, the rice in the tin, the jar. They are all full of bumps that did not make it over.'",
+   "'And your own body,' said Farhan. 'Thousands of hills, raised and lowered every second by your enzymes. If they all dropped at once you would burn up. If they all rose you would stop.'",
+   "Khadija aunty tied a cloth over the jar's mouth. 'My mother said a pickle must not be disturbed, because it is resting. I think she was right about the not disturbing. I am less sure now about the resting.'",
+   "'Aunty,' said Sravanthi, 'if I were as small as a molecule, would three weeks feel long? Or is there no feeling of time at all down there?'",
+   "'That,' said Farhan, 'no laser has told anyone.'",
+   "Khadija aunty turned the jar a quarter turn towards the wall, as she always did, and switched off the light."
+  ],
+  "epiphany": "A slow reaction is not a slow version of a fast one. Each molecule changes in a flash of femtoseconds. The weeks are the waiting between flashes. A cook, and a living body, control change by raising and lowering the hills that decide how long the wait is.",
+  "ask": [
+   "Khadija aunty's mother said the pickle was resting. Farhan said the jar was doing a great deal. Could both be right?",
+   "Sravanthi asked if three weeks would feel long to a molecule. How would you begin to think about that question?",
+   "What in your home looks as if nothing is happening to it? What might be happening?"
+  ],
+  "art": [
+   "A flat roof in Guntur with cut mangoes drying on bright cloth, a girl and an older woman turning the pieces.",
+   "A large ceramic pickle jar in a cool corner and a towel-wrapped curd pot on a shelf, with a girl holding a hand near each.",
+   "A cut-away of the jar imagined from inside: a crowd of moving dots, with a few tiny bright flashes among them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "People have used fermentation for thousands of years, to make curd, bread, toddy and beer. In the 1850s Louis Pasteur in France showed that living yeast cells are always there when sugar ferments. He concluded that fermentation is an act of life, and needs a whole living cell. It was believable, because nobody had ever seen fermentation without living cells. Some chemists disagreed. They thought substances inside the cell did the work. In 1833 Anselme Payen had already drawn a substance out of sprouted barley that turned starch into sugar. In 1897 Eduard Buchner in Germany settled it. He ground yeast with sand, pressed out the juice and filtered it until no cell was left. He added sugar to keep the juice from spoiling. The juice began to froth. It was fermenting with no living cell in it. The substances were named enzymes. In 1913 Maud Menten, a Canadian doctor, working with Leonor Michaelis in Berlin, measured how the speed of an enzyme reaction depends on how much substrate is present. Their equation is still the first thing every student of enzymes learns. In 1926 James Sumner showed that an enzyme is a protein.",
+  "who": "Anselme Payen, Louis Pasteur, Eduard Buchner, Maud Menten, Leonor Michaelis, James Sumner",
+  "when": "1833 to 1926",
+  "wrong_idea": "That fermentation needs a whole living cell and a special force of life. It fitted everything people had seen, because living yeast was always present. Buchner's cell-free juice showed that molecules made by the cell do the work, and go on doing it outside."
+ },
+ "roots": {
+  "context": "You have seen curd set in one place and hardly change in another, and learnt about the hill between a reaction's start and end. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "Your katori in the fridge and your katori in the warm wrap held the same milk and the same starter. One set in hours, and one hardly changed. The change was ready in both. In the cold one, an energy hill held it back. So a thing that looks still may be full of changes that are waiting.",
+   "habit": "We say a thing is 'stable' or 'doing nothing' when we see no change, and we treat stillness as the lack of any activity. That label hides the collisions that are happening and the hills that hold the change back.",
+   "evidence": "Four katoris of the same milk gave four results in the same hours. The one with no starter and the one in the fridge stayed liquid, while the warm one set, though billions of collisions a second were happening in all four."
+  },
+  "three": {
+   "who_am_i": "Your body holds thousands of reactions that are ready to go, each held back by a hill. Your enzymes lower the right hill at the right moment. You are alive because of this constant choosing of which changes happen now and which wait. Your stillness, when you sit quietly, is full of it.",
+   "what_is_life": "A flame lets a reaction run as fast as it can. A living being sets the pace of each reaction, with a different enzyme for each. A bacterium in curd and a banyan tree both do this. Life can be seen as the keeping of time among thousands of changes.",
+   "what_is_this_world": "Most of the world around you is able to change and is waiting: paper in air, diamond, the rocks of a hill. What we call the solid, lasting world is held in place by energy hills. From femtoseconds to millions of years, the same collisions are going on, and only the height of the hill differs."
+  },
+  "thread": "This lesson found that 'nothing is happening' is almost never true. In a still jar, molecules collide billions of times a second, and what we see depends on how many get over the hill. The same holds for a rock and for a child sitting quietly. Stillness and activity turn out to be two ways of describing one thing, depending on how closely and for how long we look. Consciousness is the ground from which all this movement arises, present in the waiting as much as in the change. Many scientists would not go that far, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita, chapter 4, verse 18",
+    "teaching": "The one who sees inaction in action, and action in inaction, is wise among people.",
+    "link": "The verse is about how a person should act without being bound by acting. The lesson's science offers a plain picture of its second half. A sheet of paper lying in air looks inactive, and is the scene of billions of collisions a second."
+   },
+   {
+    "source": "Tao Te Ching, chapter 37",
+    "teaching": "The Way never acts, yet nothing is left undone.",
+    "link": "Laozi was describing how a wise ruler lets things take their course. A catalyst is a small, exact case of something that makes a change possible, is not used up, and leaves no mark of itself in the product."
+   }
+  ],
+  "science": [
+   {
+    "text": "At any temperature above the lowest possible, the particles of every substance are in constant motion, including in solids that look completely still.",
+    "status": "settled"
+   },
+   {
+    "text": "How the first self-sustaining set of catalysed reactions arose, and so how chemistry became life, is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most chemists and biologists",
+   "view": "Molecules collide because they have heat energy, and react when the energy is enough. Enzymes were shaped by natural selection over billions of years. Nothing is 'choosing' or 'waiting' in any real sense. Those are human words laid over blind events, and the events need no ground of consciousness to explain them."
+  },
+  "practice": {
+   "title": "Sitting still, full of movement",
+   "mins": 3,
+   "say": "Sit comfortably and keep your body as still as you can for one minute. Do not move a finger. Now, without moving, notice what is still going on. Feel your heartbeat. Feel the air at your nostrils. Feel the heat of your hands. Inside every cell, enzymes are working millions of times a second. Stay with that for another minute. Then ask yourself quietly: was I still, or was I busy?",
+   "kid": "Sit very still for one minute. Do not move anything. Now notice your heartbeat, your breath and the heat in your hands. Inside you, enzymes are working millions of times a second. Were you still, or busy?"
+  },
+  "ask": [
+   "If a thing is full of collisions that almost react, is it at rest?",
+   "Your enzymes decide which reactions in you happen now. Are your enzymes you?",
+   "A slow change is many fast events with waiting in between. What else in your life might be like that?"
+  ],
+  "art": "A child sitting very still with eyes closed, and inside the outline of the body many tiny moving dots and a few small bright flashes."
+ },
+ "open_questions": [
+  {
+   "q": "Where does the full speed of an enzyme come from?",
+   "why_open": "Lowering the activation energy explains most of it. Researchers disagree about how much tunnelling and the enzyme's own movements add. Enzymes designed by people from scratch have improved greatly, but most are still slower than natural ones, which suggests something is not yet understood."
+  },
+  {
+   "q": "What were the first catalysts of life?",
+   "why_open": "RNA can act as a catalyst and carry information, but nobody has shown how RNA could form and copy itself on the young Earth. Mineral surfaces and simple cycles of reactions are other candidates. No evidence from that time has survived to decide it."
+  },
+  {
+   "q": "Can people build a catalyst that splits water with sunlight as well as a leaf does?",
+   "why_open": "Leaves use a small cluster of manganese and calcium atoms to do this, and repair it many times an hour. Artificial versions exist, but they are less efficient, wear out or need rare metals."
+  },
+  {
+   "q": "Is there an exact moment at which a bond breaks?",
+   "why_open": "Films of reactions show the electrons and atoms shifting smoothly. Where to say 'now the bond is broken' depends on a definition of a bond, and chemists have no single agreed one."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Batch packet 20C: the coverage line for this lesson (collisions and activation energy, enzymes as living catalysts, light-driven reactions, filming reactions in a millionth of a billionth of a second)."
+  ],
+  "science": [
+   "Arrhenius, S. (1889). Zeitschrift für physikalische Chemie, 4, 226.",
+   "Eyring, H. (1935). The activated complex in chemical reactions. Journal of Chemical Physics. Evans, M. G. and Polanyi, M. (1935). Transactions of the Faraday Society.",
+   "Fulhame, E. (1794). An Essay on Combustion. London.",
+   "Buchner, E. (1897). Alkoholische Gährung ohne Hefezellen. Berichte der Deutschen Chemischen Gesellschaft.",
+   "Michaelis, L. and Menten, M. L. (1913). Die Kinetik der Invertinwirkung. Biochemische Zeitschrift.",
+   "Koshland, D. E. (1958). Application of a theory of enzyme specificity to protein synthesis. PNAS.",
+   "Radzicka, A. and Wolfenden, R. (1995). A proficient enzyme. Science.",
+   "Brock, T. D. and Freeze, H. (1969). Thermus aquaticus gen. n. and sp. n. Journal of Bacteriology.",
+   "Schoenlein, R. W., Peteanu, L. A., Mathies, R. A. and Shank, C. V. (1991). The first step in vision: femtosecond isomerization of rhodopsin. Science.",
+   "Zewail, A. H. (2000). Femtochemistry: atomic-scale dynamics of the chemical bond (Nobel lecture). Journal of Physical Chemistry A.",
+   "The Nobel Prize in Physics 2023: press release, the Royal Swedish Academy of Sciences.",
+   "Klinman, J. P. and Kohen, A. (2013). Hydrogen tunneling links protein dynamics to enzyme catalysis. Annual Review of Biochemistry. Kamerlin, S. C. L. and Warshel, A. (2010). At the dawn of the 21st century: is dynamics the missing link for understanding enzyme catalysis? Proteins.",
+   "Engel, G. S. and others (2007). Evidence for wavelike energy transfer through quantum coherence in photosynthetic systems. Nature. Duan, H.-G. and others (2017). Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer. PNAS.",
+   "Kappe, C. O., Pieber, B. and Dallinger, D. (2013). Microwave effects in organic synthesis: myth or reality? Angewandte Chemie.",
+   "Gilbert, W. (1986). The RNA world. Nature."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Main investigation suggested: where does curd set fastest? A grown-up heats one tumbler of milk until it is just lukewarm, about as hot as a baby's bath, and the child never handles hot milk. Pour into four small steel katoris. Stir half a teaspoon of curd starter into three of them and none into the fourth. Place one starter katori in the fridge, one on the counter, and one wrapped in a towel inside a closed casserole or steel dabba. The no-starter katori stays on the counter. Check by tilting gently at 3, 6 and 9 hours. Expected: the wrapped one sets first, the counter one sets later (in a hot summer the two may be close), the fridge one stays liquid, the no-starter one stays liquid or thickens only slightly. The comparison between fridge and warm works in every season. Do not taste or drink the no-starter katori, which is plain milk left out for hours: pour it away. The other three can be eaten once set. Optional light test: a turmeric stain on white cloth, half covered, on a sunny sill for one to three days. This one depends on sunshine, so it is not the main investigation. The chewing test in the intro needs plain, unsweetened food. No flame, no boiling by a child and no chemicals are needed. Laser pointers are never used.",
+  "main_investigation": "Where does curd set fastest? One lot of lukewarm milk in four katoris: fridge, counter, wrapped warm, and counter with no starter, checked at 3, 6 and 9 hours.",
+  "verify": [
+   "An air molecule collides several billion times each second at room conditions.",
+   "Trautz 1916 and Lewis 1918. Arrhenius 1889. Eyring, and Evans and Polanyi, 1935.",
+   "A rise of 10 degrees Celsius roughly doubles the speed of many reactions. Average energy rises about 3 per cent from 30 to 40 degrees Celsius (303 to 313 kelvin).",
+   "A transition state lasts roughly 10 to 100 femtoseconds. The card says 'about a tenth of a millionth of a millionth of a second' (100 femtoseconds).",
+   "Elizabeth Fulhame's 1794 book: water as a needed and re-formed agent, her light-driven reduction of metal salts, and that she published the book herself.",
+   "Berzelius named catalysis in 1835.",
+   "Catalytic converter metals: platinum, palladium, rhodium. Nickel catalyst for hydrogenating oils.",
+   "Catalase handles millions of molecules per second. Wolfenden's estimate of tens of millions of years for an uncatalysed reaction (78 million years for OMP decarboxylation).",
+   "Papain in raw papaya and bromelain in pineapple.",
+   "About two-thirds of the world's adults make little lactase. The statement about South and East India.",
+   "Fischer 1894, Koshland 1958, Pauling's transition-state idea in the 1940s.",
+   "Curd bacteria fastest at about 40 degrees Celsius. Thermus aquaticus enzymes best at about 70 degrees. Brock and Freeze 1969. The earlier belief in an upper limit of about 55 degrees.",
+   "Aspirin blocks the enzyme cyclooxygenase. Penicillin blocks a cell-wall building enzyme.",
+   "Grotthuss 1817 and Draper 1842.",
+   "The first charge separation in photosynthesis takes a few picoseconds. Rubisco handles a few molecules per second.",
+   "Retinal changes shape in about 200 femtoseconds. Wald's Nobel Prize of 1967 and Ruth Hubbard's part.",
+   "One femtosecond to one second is as one second to about 31.7 million years. Light travels about 0.3 micrometres in a femtosecond.",
+   "Zewail born in Egypt in 1946, the 1987 experiment, Nobel Prize 1999. His remark is paraphrased.",
+   "Muybridge 1878.",
+   "Attosecond Nobel Prize 2023: L'Huillier, Agostini, Krausz. L'Huillier's 1987 finding. The comparison of attoseconds in a second with seconds since the universe began (both about 10 to the power 17 to 18).",
+   "The views given for Klinman, Scrutton and Warshel, written as 'researchers such as'. Warshel's Nobel Prize 2013.",
+   "Cech and Altman, Nobel Prize 1989. Gilbert 1986. Wächtershäuser 1988.",
+   "Charaka Samhita, treatment section, the chapter on digestive disorders (usually numbered 15), and the count of thirteen agnis. No verse number is given in the card.",
+   "Fleming and Engel 2007, and Miller's group 2017. Kappe 2013.",
+   "Payen 1833, Pasteur 1850s, Buchner 1897, Michaelis and Menten 1913 (Menten was Canadian and a medical doctor), Sumner 1926.",
+   "Bhagavad Gita 4.18 and Tao Te Ching 37: check the paraphrases against a translation.",
+   "Diamond to graphite is favoured at room conditions but immeasurably slow."
+  ],
+  "flashcard_words": [
+   "reaction", "particle", "molecule", "collision", "collision theory", "successful collision", "bond", "energy", "activation energy", "temperature", "transition state", "catalyst", "catalysis", "catalytic converter", "enzyme", "protein", "starch", "amylase", "saliva", "active site", "substrate", "lactase", "optimum temperature", "denature", "bacteria", "inhibitor", "preserve", "photon", "photochemical reaction", "ultraviolet", "photosynthesis", "chlorophyll", "retinal", "vitamin A", "femtosecond", "laser", "femtochemistry", "attosecond", "electron", "tunnelling", "quantum mechanics", "RNA", "ribozyme", "agni", "fermentation"
+  ]
+ }
+}

@@ -1,0 +1,662 @@
+{
+ "id": "sci.light.light-fingerprints.L5",
+ "title": "Light fingerprints: how the colours in a glow tell what the Sun and the stars are made of",
+ "level": 5,
+ "summary": {
+  "text": "Nobody has ever scooped up a piece of a star. So how can anyone say what the Sun is made of? In this lesson you spread light into its colours with an old disc, and find that lamps which look the same give different patterns. Each element gives its own pattern of colours, and takes away the same pattern from light that passes through it. Reading those patterns, Cecilia Payne found in 1925 that the stars are mostly hydrogen and helium, and at first she was not believed.",
+  "art": "A child in a dim room tilting an old disc under a lamp, with a band of colours on the disc and a small Sun with dark lines across its own band of colours."
+ },
+ "intro": {
+  "hook": "Put a pinch of salt and a pinch of sugar side by side. You can tell them apart by tasting them. Now think of something you cannot taste, touch or even visit, such as the Sun. How could you tell what it is made of?",
+  "text": "The only thing that reaches us from the Sun and the stars is their light. For a long time people thought that light could show where a star is and how bright it is, and nothing else. Then people learned to spread light out into its colours and look closely at the pattern. The pattern turned out to be as exact as a fingerprint. Today you will spread the light of the lamps in your home with an old disc, and learn to read what the pattern says.",
+  "art": "A pinch of salt and a pinch of sugar on a steel plate, and through the window behind them a sky with a few stars."
+ },
+ "outcomes": [
+  "I can say what a spectrum is: light spread out so that each colour falls in its own place.",
+  "I can tell a smooth spectrum from a spectrum of separate bright lines, and say what kind of source gives each.",
+  "I can explain why each element gives out its own set of colours, using the steps of energy inside an atom.",
+  "I can explain how dark lines in sunlight show which elements are in the Sun's outer gas.",
+  "I can tell how Meghnad Saha and Cecilia Payne found that stars are mostly hydrogen and helium, and why Payne was doubted.",
+  "I can name three things other than the elements that a spectrum tells, such as temperature and speed.",
+  "I can give two uses of spectra on Earth, and one question about the Sun or the universe that spectra have not answered."
+ ],
+ "explanations": [
+  {
+   "concept": "A spectrum is light spread out so that each colour falls in its own place",
+   "status": "defined",
+   "definition": "A spectrum is the band you get when light is spread out by colour, so that each colour lands at a different place.",
+   "description": "White light is many colours travelling together. A prism or a raindrop bends each colour by a different amount, so the colours fan out. The lesson 'Colour and rainbows' shows how. The band of colours is called a spectrum. Two spectra or more are called spectra. In a spectrum, colour becomes position. Red lands at one end and violet at the other. This matters because your eye cannot tell what a light is made of. A yellow light may be pure yellow, or it may be red and green together. Spread the light out, and the two cases land in different places. A spectrum shows what the eye mixes together.",
+   "examples": [
+    "A rainbow is the spectrum of sunlight, spread out by millions of raindrops.",
+    "The coloured flash on the edge of a glass tumbler in a sunny window is a small spectrum.",
+    "Light is a wave, and each colour has its own wavelength, the length of one wave. Red light is about 700 nanometres and violet about 400. A nanometre is a millionth of a millimetre."
+   ],
+   "perspectives": [],
+   "one_view": "That light can be spread into a spectrum, and that each place in it matches one wavelength, has been measured and agreed since the early 1800s.",
+   "art": "A beam of white light entering a prism and fanning out to a band from red to violet on a wall, with a small ruler under the band marked 700 at red and 400 at violet.",
+   "context": "This card says what a spectrum is and why spreading light out shows more than the eye can."
+  },
+  {
+   "concept": "An old music disc spreads light too, and the tool that does this job is called a spectroscope",
+   "status": "defined",
+   "definition": "A spectroscope is a tool that spreads light into its spectrum so that the spectrum can be looked at closely.",
+   "description": "Tilt an old CD under a lamp and bands of colour slide across it. The disc carries a spiral track, wound so tightly that there are about 600 turns in each millimetre. Light bouncing off these fine ridges is sent in slightly different directions, one for each colour. Any surface with fine, evenly spaced lines does this, and it is called a grating. Scientists use a grating or a prism behind a narrow slit. The slit matters. With a wide lamp, the colours from its different parts overlap and smear. A narrow slit gives a narrow image for each colour, so the colours stay apart. The whole tool is a spectroscope.",
+   "examples": [
+    "A DVD has its track turns closer together than a CD, about 1,350 in each millimetre, so it spreads the colours wider.",
+    "The shifting colours on some beetles' wing cases and on a peacock's tail feathers come from fine, evenly spaced structures, not from coloured paint.",
+    "The spectrographs on India's AstroSat space telescope use gratings to spread starlight."
+   ],
+   "perspectives": [],
+   "one_view": "How a grating spreads light is ordinary, measured optics, and no other account of it is in use.",
+   "art": "A close-up of a disc's surface showing fine parallel ridges, with white light arriving and red, green and blue rays leaving at three different angles.",
+   "context": "This card explains how a disc spreads light, and why a narrow slit keeps the colours from smearing."
+  },
+  {
+   "concept": "A glowing solid gives a smooth band, and a glowing thin gas gives separate bright lines",
+   "status": "defined",
+   "definition": "A hot solid or a hot dense gas gives a continuous spectrum, with every colour present. A hot thin gas gives an emission spectrum, with only a few bright lines.",
+   "description": "Not every light gives a full rainbow. A glowing solid, such as the hot wire in an old filament bulb, gives every colour from red to violet with no gaps. This is a continuous spectrum. A thin glowing gas is different. Seen through a spectroscope, the orange light of a sodium street lamp is almost all in one narrow yellow line. The rest of the band is dark. The glowing gas in a tube light gives a few separate lines of violet, green and orange. A spectrum of separate bright lines is called an emission spectrum, because the gas emits, or gives out, only those colours.",
+   "examples": [
+    "Red-hot charcoal and the white-hot wire of a filament bulb both give continuous spectra.",
+    "A neon sign gives many lines crowded in the red and orange, which is why it looks red-orange.",
+    "A white LED gives a nearly smooth band with a brighter patch in the blue, because a blue chip lights up a yellow coating."
+   ],
+   "perspectives": [],
+   "one_view": "These two kinds of spectrum can be seen by anyone with a spectroscope, and nobody disputes them.",
+   "art": "Two bands one above the other: a smooth rainbow labelled 'hot wire', and a black band with a few thin bright lines labelled 'thin glowing gas'.",
+   "context": "This card shows that the kind of spectrum depends on what is glowing: a solid or a thin gas."
+  },
+  {
+   "concept": "Every element gives its own set of lines, and no two elements share a set",
+   "status": "defined",
+   "definition": "An element is a substance made of only one kind of atom. Each element, when it glows as a thin gas, gives a set of lines at wavelengths that belong to that element alone.",
+   "description": "Everything is made of atoms, and there are about 90 kinds of atom found in nature. A substance made of only one kind is called an element. Hydrogen, iron, gold and sodium are elements. Sodium is one of the two elements in table salt. Heat a thin gas of any element until it glows, and its lines always fall at the same places. Sodium gives a strong yellow pair near 589 nanometres. Hydrogen gives a red line at 656 nanometres, a blue-green line at 486 and violet lines at 434 and 410. No other element gives those lines. So a set of lines works like a fingerprint. Find the lines, and you have found the element.",
+   "examples": [
+    "Iron gives thousands of lines, and hydrogen gives only four in the light we can see.",
+    "Mercury vapour in a tube light gives a violet line, a green line and a yellow-orange pair.",
+    "A mixture of gases shows the lines of all its elements at once, each still at its own place."
+   ],
+   "perspectives": [],
+   "one_view": "The line positions of every element have been measured in laboratories many times, and the tables are used all over the world.",
+   "art": "Three black strips labelled hydrogen, sodium and mercury, each with its own bright lines at different places along the same ruler of wavelengths.",
+   "context": "This card gives the central fact of the lesson: each element has a set of lines that no other element has."
+  },
+  {
+   "concept": "Flame colours were the first clue: salt turns a flame yellow, and fireworks use the same fact",
+   "status": "defined",
+   "definition": "A flame test is a laboratory test in which a little of a substance is put into a clean, hot flame, and the colour of the flame points to the element in it.",
+   "description": "Cooks have long seen that when salty water boils over, the stove flame flares yellow. The heat makes sodium atoms from the salt glow. Chemists turned this into a test. In a laboratory, a clean wire carries a little of a substance into a very hot, nearly colourless flame. Copper turns the flame blue-green. Strontium turns it red. Barium turns it pale green. This is called a flame test. It is done in laboratories with eye protection, and it is not something to try at home. Flame colours can fool the eye, though. A little sodium hides other colours under its yellow. A spectroscope solves this, because each element's lines land in their own places.",
+   "examples": [
+    "Firework makers in Sivakasi, Tamil Nadu, choose strontium salts for red stars, barium salts for green and copper salts for blue.",
+    "The old orange street lamps glow with sodium, the same element that colours a flame yellow.",
+    "Potassium gives a lilac flame that is easily hidden by sodium's yellow, unless the light is spread into a spectrum."
+   ],
+   "perspectives": [],
+   "one_view": "Which element gives which flame colour is settled chemistry, checked in school and college laboratories every year.",
+   "art": "A Deepavali night sky over a town with red, green, blue and yellow firework bursts, each labelled with its element: strontium, barium, copper, sodium.",
+   "context": "This card tells how flame colours first linked colour to elements, and why a spectroscope does the job better than the eye."
+  },
+  {
+   "concept": "Two people in Germany matched lines to elements, and found two new elements by their light alone",
+   "status": "defined",
+   "definition": "Spectral analysis is finding out which elements are in a substance by reading the lines in its light.",
+   "description": "In 1859 and 1860, in Heidelberg in Germany, the chemist Robert Bunsen and the physicist Gustav Kirchhoff worked together. Bunsen had a burner with a very clean flame. Kirchhoff put a spectroscope in front of it. They tested one pure substance after another and wrote down each element's lines. Then they met lines that fitted no known element. In 1860 two blue lines in mineral water led them to a new element, which they named caesium. In 1861 red lines led them to another, rubidium. Nobody had ever seen or held these elements. Their light alone announced them. The method is called spectral analysis. If it works on a flame across a room, could it work on a light far away?",
+   "examples": [
+    "Caesium is named from a Latin word for sky-blue and rubidium from a word for deep red, after the colours of their lines.",
+    "Bunsen and Kirchhoff are said to have pointed their spectroscope at a fire in a distant city and found barium and strontium in its light.",
+    "Today a steel factory checks a batch of steel in seconds by making a spark on it and reading the spark's spectrum."
+   ],
+   "perspectives": [],
+   "one_view": "The discoveries of caesium and rubidium by their spectra are well recorded, and the elements were later prepared and weighed.",
+   "art": "A laboratory bench with a small clean burner flame, a brass spectroscope pointed at it, and a notebook page with strips of lines.",
+   "context": "This card tells how line patterns became a trusted way to find elements, even ones nobody had met."
+  },
+  {
+   "concept": "The lines come from fixed steps of energy inside each atom",
+   "status": "defined",
+   "definition": "An electron in an atom can have only certain amounts of energy, called energy levels. When it drops from a higher level to a lower one, the atom gives out light of one exact wavelength.",
+   "description": "Why should an element give lines and not a smear? An atom has a tiny centre with electrons around it. In 1913 the Danish physicist Niels Bohr proposed that an electron in an atom can hold only certain amounts of energy, like the steps of a ladder. There is no standing between steps. When an electron drops from a higher step to a lower one, the atom gives out one small portion of light. The size of the drop sets the wavelength of that light. Each element's atoms have their own ladder, with their own spacing. So each element has its own lines. Heat or electricity lifts the electrons up, and the lines are the light of their drops down.",
+   "examples": [
+    "Hydrogen's red line at 656 nanometres comes from the drop from the third step to the second.",
+    "A big drop gives violet or ultraviolet light, and a small drop gives red or infrared.",
+    "Physicists use the word energy for a number that stays the same through every change. Science has no final answer to what energy is."
+   ],
+   "perspectives": [
+    {
+     "who": "Niels Bohr, in 1913",
+     "explanation": "Electrons circle the centre of the atom on fixed paths, like tiny planets, and jump between paths. This picture gave hydrogen's lines correctly. It failed for atoms with many electrons."
+    },
+    {
+     "who": "Erwin Schrödinger and Werner Heisenberg, in 1925 and 1926",
+     "explanation": "An electron in an atom is not on a path at all. It is spread out like a standing wave, and only certain wave shapes fit. Each shape has its own energy. This picture gives the lines of every atom and is the one used today."
+    },
+    {
+     "who": "Physicists who ask what the sums mean, from the 1920s until now",
+     "explanation": "The sums predict the lines to many decimal places. What an electron is doing between one step and the next is still argued about. In physics an 'observer' is anything that measures, such as a detector, and not a mind."
+    }
+   ],
+   "art": "A ladder with unevenly spaced steps beside an atom, an electron dropping from the third step to the second, and a red wavy arrow leaving.",
+   "context": "This card explains where the lines come from: electrons dropping between fixed energy levels."
+  },
+  {
+   "concept": "Sunlight has thin dark lines in it, where colours are missing",
+   "status": "defined",
+   "definition": "The dark lines in the Sun's spectrum are narrow gaps where particular wavelengths are much weaker than their neighbours. They are called Fraunhofer lines.",
+   "description": "The Sun's spectrum looks like a smooth rainbow. Spread it very wide, and thin dark lines appear across it. The English chemist William Wollaston saw a few in 1802 and took them for the borders between colours. In 1814 Joseph von Fraunhofer, a glass-maker in Bavaria who had been an orphaned apprentice, looked with far better glass. He mapped more than 570 dark lines and gave letters to the strongest. He did not know what they were. He did notice one thing. A strong dark pair in the yellow, which he called D, sat exactly where a lamp flame showed a bright yellow pair. The same place in the spectrum was bright in one light and dark in the other.",
+   "examples": [
+    "With modern instruments, many thousands of dark lines are counted in sunlight.",
+    "Fraunhofer found that the star Sirius has dark lines too, in a different pattern from the Sun's.",
+    "Never look at the Sun, with or without a disc or a lens. Astronomers spread sunlight inside closed instruments and look at the spectrum, never at the Sun."
+   ],
+   "perspectives": [],
+   "one_view": "The dark lines are seen by every instrument that spreads sunlight finely, and their positions are agreed.",
+   "art": "A wide band of the Sun's colours crossed by many thin dark lines, with the letters C, D, F and H marked under four of the strongest.",
+   "context": "This card introduces the dark lines in sunlight, the puzzle that the next card solves."
+  },
+  {
+   "concept": "A cooler gas takes away exactly the colours it would give out, so the dark lines name the gas",
+   "status": "defined",
+   "definition": "When light with every colour passes through a cooler thin gas, the gas absorbs the same wavelengths it would emit when glowing. The dark lines left behind are called an absorption spectrum.",
+   "description": "In 1859 Kirchhoff tried something. He passed bright light with every colour through a flame coloured yellow with salt. He expected the yellow place to get brighter. It got darker. The sodium atoms in the flame were taking in yellow light of exactly their own wavelength. An electron can climb a step of its ladder only by taking in light whose energy fits that step. The atom soon gives the light out again, but in all directions, so little of it goes on towards the viewer. This is absorption. The Sun's hot, dense body gives a continuous spectrum. Its thinner, cooler outer gas takes out its own lines. So the dark D lines mean there is sodium in the Sun.",
+   "examples": [
+    "Sunlight shows the dark lines of hydrogen, sodium, calcium, magnesium and iron, among many others.",
+    "Some dark lines in sunlight are made by oxygen and water vapour in the Earth's own air. They grow stronger when the Sun is low and its light crosses more air.",
+    "Red glass absorbs wide stretches of the spectrum. A thin gas absorbs only narrow lines."
+   ],
+   "perspectives": [],
+   "one_view": "That a gas absorbs the same lines it emits has been tested in laboratories since 1859 and follows from the energy levels of atoms.",
+   "art": "Three panels: a glowing gas giving bright lines, a hot lamp giving a smooth band, and the lamp seen through the cool gas giving the same band with dark lines at the same places.",
+   "context": "This card explains what makes dark lines, and how they show which elements are in the Sun's outer gas."
+  },
+  {
+   "concept": "The sky and the ground are made of the same elements",
+   "status": "defined",
+   "definition": "The elements found in the spectra of the Sun and the stars are the same elements found on Earth.",
+   "description": "For most of history, many thinkers held that the sky was made of something that the Earth does not have. Spectral analysis tested this. Line after line in sunlight matched an element in the laboratory: iron, calcium, sodium, hydrogen. The same held for the stars. The matter of the sky turned out to be ordinary matter, hot. Only 24 years before Kirchhoff's test, in 1835, the French philosopher Auguste Comte had picked the make-up of the stars as an example of something people could never know. His reasoning was sensible. Nobody could go there, and chemistry needed a sample in the hand. The mistake was to think that a sample must be touched.",
+   "examples": [
+    "The iron lines in sunlight sit at the same wavelengths as the lines from an iron spark in a workshop.",
+    "Meteorites, which are pieces of rock and metal that fall from space, contain the same elements as Earth rocks.",
+    "Starlight that has travelled for thousands of years still carries its lines."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, in 'On the Heavens', Book 1, about 350 BCE",
+     "explanation": "Things on the Earth are made of earth, water, air and fire, and they change and decay. The stars move in endless circles and never seem to change. So they must be made of a fifth, different substance, later called aether."
+    },
+    {
+     "who": "Anaxagoras of Clazomenae, in Athens, about 450 BCE",
+     "explanation": "The Sun is a mass of red-hot stone or metal, and the Moon is earthy. Old accounts say he was put on trial in Athens for this and had to leave the city."
+    },
+    {
+     "who": "The Vaisheshika school of India, whose founding text is Kanada's Vaisheshika Sutra",
+     "explanation": "All bodies are built from tiny lasting particles of a few kinds: earth, water, fire and air. Light and heat belong to the fire kind, called tejas, wherever they are found. Vaisheshika thinkers counted the Sun's light as this same tejas."
+    },
+    {
+     "who": "Spectroscopists since Kirchhoff and Bunsen, 1859",
+     "explanation": "The lines settle it by measurement. The Sun and the stars show the lines of the elements known on Earth, and nothing that needs a separate sky substance."
+    }
+   ],
+   "art": "A split picture: a blacksmith's spark with a strip of iron lines under it, and the Sun with a strip of dark lines at the same places.",
+   "context": "This card tells what the matched lines showed: the Sun and stars are made of the same elements as the Earth."
+  },
+  {
+   "concept": "Helium was found on the Sun, seen from Guntur, 27 years before it was found on Earth",
+   "status": "defined",
+   "definition": "Helium is an element first known only as an unexplained yellow line in the Sun's spectrum, seen in 1868.",
+   "description": "On 18 August 1868 the Moon covered the Sun completely along a strip of India. The French astronomer Pierre Janssen had travelled to Guntur, in what is now Andhra Pradesh, with a spectroscope. He pointed it at the glowing gas at the Sun's edge and saw bright lines. One yellow line sat near sodium's pair, but not on it. In England, Norman Lockyer saw the same line that October. No known element gave it. Lockyer, with the chemist Edward Frankland, proposed a new element and named it helium, from helios, the Greek word for the Sun. Many chemists doubted an element that existed only as a line. In 1895 William Ramsay found the same line in gas from a mineral on Earth.",
+   "examples": [
+    "Helium's yellow line is at 587.6 nanometres, and sodium's pair is at 589.0 and 589.6.",
+    "Norman Pogson, who ran the Madras Observatory, watched the same eclipse from Machilipatnam and also noted an odd line near the sodium place.",
+    "The helium in balloons and in hospital scanners comes from gas wells in the ground."
+   ],
+   "perspectives": [],
+   "one_view": "The dates and the line are well recorded. Historians differ a little on how to share the credit among Janssen, Pogson, Lockyer and Frankland.",
+   "art": "A camp of tents and brass telescopes at Guntur under a darkened sky with a black disc and a glowing rim, and a strip of spectrum with one yellow line circled.",
+   "context": "This card tells how an element was discovered in the Sun's light, from India, before anyone had found it on Earth."
+  },
+  {
+   "concept": "Women at Harvard sorted the spectra of hundreds of thousands of stars into classes",
+   "status": "defined",
+   "definition": "Spectral class is the group a star is put in according to the pattern of lines in its spectrum. The main classes are named O, B, A, F, G, K and M.",
+   "description": "From the 1880s, Harvard College Observatory in the United States photographed the spectra of stars, hundreds on one glass plate. The work of reading them was given to a group of women, who were paid less than the men at the observatory. Williamina Fleming, who had first been hired as a housekeeper, built the first scheme. Antonia Maury added finer detail about the widths of the lines. Annie Jump Cannon, who was deaf for most of her adult life, settled the order still used today: O, B, A, F, G, K, M. She classified about 350,000 stars. The Sun is a G star. But the classes raised a puzzle. Some stars showed strong hydrogen lines, and others showed almost none.",
+   "examples": [
+    "A stars, such as Sirius, show the strongest hydrogen lines.",
+    "M stars, such as Betelgeuse in Orion, show wide bands made by molecules, which can hold together only in cooler gas.",
+    "Cannon could classify about three stars a minute, looking at each spectrum through a magnifying lens."
+   ],
+   "perspectives": [],
+   "one_view": "The classes and the women who made them are well recorded. What the classes meant was unknown at the time, and the next two cards tell how it was worked out.",
+   "art": "A woman at a sloping desk by a window, studying a glass photograph plate covered in tiny streaks with a magnifying lens, with boxes of plates stacked beside her.",
+   "context": "This card tells who sorted the stars by their spectra, and the puzzle their sorting raised."
+  },
+  {
+   "concept": "Meghnad Saha showed that a star's lines depend on its temperature, and not only on what the star is made of",
+   "status": "defined",
+   "definition": "Ionisation is the loss of one or more electrons from an atom. Saha's equation tells what share of the atoms in a hot gas are ionised at a given temperature and pressure.",
+   "description": "Do stars with weak hydrogen lines have little hydrogen? Most astronomers assumed so. In 1920 Meghnad Saha, a 26-year-old physicist in Kolkata, showed another cause. Saha was born in a village near Dhaka to a family with very little money. He reasoned that heat knocks electrons off atoms. An atom that has lost an electron is called an ion, and an ion has a different ladder and different lines. In a very hot star, most hydrogen atoms have lost their one electron, and can make no lines at all. In a cool star, the electrons sit on the lowest step, and the lines we can see need the second step. Only in between are the lines strong. Saha wrote this as an equation.",
+   "examples": [
+    "Hydrogen's visible lines are strongest in stars with a surface near 10,000 degrees Celsius.",
+    "The Sun's surface is about 5,500 degrees Celsius, so its hydrogen lines are weaker than Sirius's, though both stars are mostly hydrogen.",
+    "With Saha's equation, the order O, B, A, F, G, K, M became an order of temperature, from the hottest stars to the coolest."
+   ],
+   "perspectives": [],
+   "one_view": "Saha's equation is tested physics, used daily in astronomy. Astronomers of the time, such as Henry Norris Russell, took it up within a few years.",
+   "art": "Three stars in a row, blue-white, white and orange, each with a strip of spectrum below, the hydrogen lines faint, strong and faint, and a thermometer scale running under all three.",
+   "context": "This card explains why stars made of the same elements show different lines: their temperatures differ."
+  },
+  {
+   "concept": "Cecilia Payne found that the stars are mostly hydrogen and helium, and was told this was impossible",
+   "status": "defined",
+   "definition": "The Sun and most stars are made mostly of hydrogen and helium. By mass the Sun is about 73 parts hydrogen and 25 parts helium in every 100, and all the other elements together make up less than 2 parts.",
+   "description": "Cecilia Payne grew up in England, where the University of Cambridge did not then give degrees to women. In 1923 she moved to Harvard. She took Saha's equation and the Harvard spectra, and worked out how many atoms of each element were needed to make each line. For most elements the amounts came out much like the Earth's. Hydrogen and helium did not. Hydrogen came out about a million times more plentiful than the metals. This went against the view of nearly every astronomer, who held that the Sun was made much like the Earth. Henry Norris Russell, the most respected of them, wrote to her that the result was clearly impossible. In her thesis of 1925 she called her own numbers 'almost certainly not real'.",
+   "examples": [
+    "In 1929 Russell reached the same answer by a different method, and said in print that Payne had found it first.",
+    "The astronomer Otto Struve later called her thesis the most brilliant ever written in astronomy.",
+    "Payne, later Cecilia Payne-Gaposchkin, was made a full professor at Harvard only in 1956."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Norris Russell and most astronomers, up to about 1925",
+     "explanation": "The Sun's spectrum is crowded with lines of iron, calcium and other elements common in the Earth's crust. The simplest reading is that the Sun is made much like the Earth, only hotter."
+    },
+    {
+     "who": "Cecilia Payne, in her thesis 'Stellar Atmospheres', 1925",
+     "explanation": "The number of lines does not give the amount of an element. At the Sun's temperature, very few hydrogen atoms are on the step that makes visible lines. To give the lines we see, hydrogen must be vastly more plentiful than everything else."
+    }
+   ],
+   "art": "A young woman at a desk with strips of star spectra and pages of sums, and beside her a round chart of the Sun: a huge slice marked hydrogen, a large slice marked helium and a thin sliver marked everything else.",
+   "context": "This card tells the main discovery of the lesson, who made it, and how she came to doubt it in her own thesis."
+  },
+  {
+   "concept": "A line's exact place shifts if the source is moving towards us or away, which gives its speed",
+   "status": "defined",
+   "definition": "The Doppler shift is the small change in wavelength when a source of waves moves towards the receiver or away from it. Towards makes the waves shorter, and away makes them longer.",
+   "description": "A line carries more than the name of its element. When a train passes you, its horn sounds higher as it comes and lower as it goes. The waves are squeezed in front of a moving source and stretched behind it. Light does the same. If a star moves towards us, all its lines sit a little towards the blue end. If it moves away, they sit a little towards the red. The lines keep their pattern, so they can still be recognised. The size of the shift gives the speed. In 1868 William Huggins in London, who later worked with the astronomer Margaret Huggins, first measured a star's speed this way.",
+   "examples": [
+    "In 1912 Vesto Slipher found the lines of the Andromeda galaxy shifted to the blue. It is coming towards us at about 300 kilometres each second.",
+    "The light of most distant galaxies is shifted to the red, which is how the stretching of space was found.",
+    "A star's tiny back-and-forth shift can show that a planet is going round it, as the lesson 'Other worlds' explains."
+   ],
+   "perspectives": [],
+   "one_view": "The Doppler shift is measured for sound and light every day, including in traffic speed guns and weather radar.",
+   "art": "A star with waves bunched on the side facing a telescope and stretched on the other side, and two strips of the same line pattern, one slid slightly towards blue and one towards red.",
+   "context": "This card shows that the same lines also tell how fast a star or galaxy is moving towards us or away."
+  },
+  {
+   "concept": "Lines also tell temperature, spin and magnetism, and Indian observatories read the Sun this way",
+   "status": "defined",
+   "definition": "The strength, width and splitting of spectral lines depend on the temperature, pressure, spin and magnetic field of the gas that makes them.",
+   "description": "Saha showed that which lines are strong tells the temperature. The width of a line tells more. In dense gas, atoms keep bumping one another, and the lines spread wider. In a spinning star, one edge comes towards us and the other goes away, so each line is smeared by two Doppler shifts. A magnetic field splits one line into two or three close ones. In 1908 the American astronomer George Ellery Hale found split lines in sunspots, which showed that sunspots are strongly magnetic. At Kodaikanal in Tamil Nadu, the solar observatory has recorded the Sun since 1899. There, in 1909, John Evershed found from line shifts that gas flows outward across sunspots.",
+   "examples": [
+    "India's Aditya-L1 spacecraft, launched on 2 September 2023, watches the Sun from about 15 lakh kilometres away and carries instruments that read its spectrum.",
+    "Astronomers at the Vainu Bappu Observatory at Kavalur, Tamil Nadu, take spectra of stars with a 2.3 metre telescope.",
+    "A giant star and a dwarf star of the same temperature can be told apart by the widths of their lines, as Antonia Maury first noticed."
+   ],
+   "perspectives": [],
+   "one_view": "Each of these effects has been produced in the laboratory and matched to the sky.",
+   "art": "The white observatory domes on a hill at Kodaikanal, with a strip of spectrum beside them in which one dark line is split into three.",
+   "context": "This card shows what else a spectrum tells besides the elements, and where in India the Sun's spectrum is read."
+  },
+  {
+   "concept": "Molecules have fingerprints too, which C. V. Raman found in Kolkata",
+   "status": "defined",
+   "definition": "The Raman effect is a small change in the wavelength of light when it is scattered by a molecule. The pattern of changes is different for each kind of molecule.",
+   "description": "Atoms join into molecules. A water molecule is two hydrogen atoms and one oxygen atom. Do molecules have fingerprints? On 28 February 1928, in Kolkata, C. V. Raman and K. S. Krishnan found one kind. They shone light of one colour through clear liquids. Nearly all the light that scattered sideways kept its colour. A very small part came out with a slightly changed wavelength. A molecule can bend and stretch only in certain ways, and each way takes or gives a fixed amount of energy. So the pattern of changes names the molecule. Raman received the Nobel Prize in 1930. India marks 28 February as National Science Day.",
+   "examples": [
+    "India's Pragyan rover on the Moon, in August 2023, fired laser pulses at the soil near the south pole and read the spectrum of the glowing vapour. It found sulphur.",
+    "Factories use Raman instruments to check that a medicine tablet holds the right substance, without opening the strip.",
+    "Gem testers use the same method to tell a diamond from glass without scratching either."
+   ],
+   "perspectives": [],
+   "one_view": "The Raman effect is measured in laboratories worldwide. Historians note that two Soviet physicists, Grigory Landsberg and Leonid Mandelstam, saw the same effect in crystals in the same month.",
+   "art": "A beam of green light passing through a glass flask of clear liquid, with faint light leaving sideways and a strip showing one strong green line and two faint lines beside it.",
+   "context": "This card extends fingerprints from atoms to molecules, and tells of the discovery made in Kolkata in 1928."
+  },
+  {
+   "concept": "Living bodies have spectra, and they are read on a fingertip and from space",
+   "status": "defined",
+   "definition": "Every pigment in a living body absorbs some wavelengths and passes or reflects others, and the pattern can be measured.",
+   "description": "The substances in living bodies absorb light in their own patterns too. Chlorophyll, the green pigment that plants use to catch sunlight, absorbs red and blue light strongly and reflects green. Healthy leaves also reflect a lot of infrared light, which our eyes cannot see. Satellites measure the red and infrared light coming up from fields and forests, and so read how the plants there are faring. In a hospital, a clip on a fingertip shines red and infrared light through the finger. Blood that carries much oxygen absorbs these two colours differently from blood that carries little. The clip, called a pulse oximeter, works out the oxygen from the difference.",
+   "examples": [
+    "India's Resourcesat satellites map crops across the country by the light their leaves reflect.",
+    "Studies have found that pulse oximeters can read a little too high on darker skin. Engineers are working to correct this.",
+    "A leaf turning yellow is a change of spectrum: the chlorophyll breaks down, and other pigments that were always there show through."
+   ],
+   "perspectives": [],
+   "one_view": "These absorption patterns are measured and used every day in farming and medicine.",
+   "art": "A fingertip in a clip with red light passing through it, and beside it a satellite above green and brown fields with arrows of red and infrared light rising to it.",
+   "context": "This card shows the same idea at work on living beings: plants read from orbit and blood read through a finger."
+  },
+  {
+   "concept": "Some strange lines turned out to be new elements, and some did not",
+   "status": "defined",
+   "definition": "An unexplained line may come from an unknown element, or from a known element in conditions not yet met in a laboratory.",
+   "description": "Helium taught astronomers that a line with no owner might be a new element. So when William Huggins found bright green lines in glowing gas clouds in 1864, a new element called nebulium was proposed. Later, lines in the Sun's faint outer glow were given to another, coronium. Neither exists. In 1927 the American physicist Ira Bowen showed that the nebulium lines come from oxygen that has lost two electrons, in gas far thinner than any laboratory could then make. Around 1940, Walter Grotrian in Germany and Bengt Edlén in Sweden showed that coronium is iron that has lost about half of its 26 electrons. That needs a temperature near ten lakh degrees Celsius.",
+   "examples": [
+    "The green glow of the Orion gas cloud in photographs is the old 'nebulium' light, from oxygen.",
+    "The coronium result raised a new puzzle that is still open: why the Sun's thin outer gas is far hotter than its surface.",
+    "By the 1920s the table of elements had no empty places left for nebulium, which made physicists look for another answer."
+   ],
+   "perspectives": [],
+   "one_view": "Both lines have since been produced from oxygen and iron, so their owners are known.",
+   "art": "Three name cards pinned on a board: 'helium' with a tick, and 'nebulium' and 'coronium' each crossed out and relabelled 'oxygen' and 'iron'.",
+   "context": "This card shows the method correcting itself: one guessed element was real, and two were known elements in strange conditions."
+  },
+  {
+   "concept": "How much oxygen and carbon the Sun holds is still argued over",
+   "status": "debated",
+   "definition": "Two careful ways of measuring the amounts of the heavier elements in the Sun give different answers. Astronomers call this the solar abundance problem.",
+   "description": "Reading the amount of an element from a line needs a model of the Sun's surface gas: how hot it is, and how it moves. For decades astronomers used a simple model with smooth layers. In the 2000s, teams built computer models in which the gas boils and churns, as the real surface does. With these, the lines gave less oxygen, carbon and nitrogen than before, lower by about a quarter to a third. But the Sun's surface also shakes with sound waves, and the way it shakes depends on what is inside. That second method fits the older, higher amounts. Both methods are careful, and they disagree.",
+   "examples": [
+    "Under the newer reading, the elements heavier than helium make up about 1.4 parts in every 100 of the Sun's mass. Under the older one they make up nearly 2.",
+    "Tiny particles called neutrinos, made in the Sun's centre, give a third way to check. Detectors deep underground are counting them.",
+    "The Sun's amounts are the measuring stick for every other star, so the answer matters across astronomy."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who model the Sun's churning surface gas in three dimensions",
+     "explanation": "The newer models match the shapes of the lines far better than the smooth ones. So the lower amounts they give should be trusted."
+    },
+    {
+     "who": "Astronomers who study the Sun's inside by the way its surface shakes",
+     "explanation": "With the lower amounts, models of the Sun's inside no longer fit the measured shaking. Either the amounts are higher, or something is missing in how the models treat the passage of light through the Sun's gas."
+    }
+   ],
+   "art": "The Sun cut open like a fruit, its surface drawn as boiling cells on one half and as ripples of sound waves on the other, with two labels showing two different numbers for oxygen.",
+   "context": "This card shows that reading amounts from lines still depends on models, and that the Sun's own recipe is not fully settled."
+  },
+  {
+   "concept": "Most of the universe gives no lines at all",
+   "status": "idea",
+   "definition": "Dark matter is the name for unseen matter that astronomers infer from its pull of gravity. It gives out no light and absorbs none, so it has no spectrum.",
+   "description": "Spectra tell what glowing and absorbing matter is made of. They cannot name something that never takes in or gives out light. From the 1960s the American astronomer Vera Rubin, working with Kent Ford, measured the Doppler shifts of gas in the outer parts of galaxies. The gas was going round too fast for the pull of the stars and gas that could be seen. Most astronomers think that an unseen kind of matter adds the extra pull. They call it dark matter. By their estimates there is about five times as much of it as of ordinary matter. Nobody has caught a particle of it. Some physicists think the law of gravity needs changing instead.",
+   "examples": [
+    "It was spectral lines, through their Doppler shifts, that showed something is missing.",
+    "Matter and gravity are both words that science uses well and has not finally defined.",
+    "Laboratories deep underground, shielded from other particles, wait for a dark matter particle to strike a detector."
+   ],
+   "perspectives": [
+    {
+     "who": "Most astronomers, following Vera Rubin's measurements",
+     "explanation": "An unseen kind of matter surrounds each galaxy. It explains the fast outer gas, the way galaxies cluster, and the bending of light around clusters."
+    },
+    {
+     "who": "Mordehai Milgrom, since 1983, and others who study changed laws of gravity",
+     "explanation": "There may be no unseen matter. Gravity may act differently where its pull is extremely weak, as at the edge of a galaxy. This fits single galaxies well and fits clusters of galaxies less well."
+    }
+   ],
+   "art": "A spiral galaxy with its bright stars in the middle and a faint grey cloud drawn far beyond them, with a question mark and a blank spectrum strip beside the cloud.",
+   "context": "This card marks the limit of the method: spectra read only matter that deals with light, and most matter may not."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The air of a planet going round another star can be read by the starlight that passes through it.",
+   "evidence": "In 2001 a team using the Hubble Space Telescope watched the planet HD 209458 b cross its star. During the crossing, the star's sodium lines grew very slightly deeper, because sodium in the planet's air absorbed a little more. Many other planets' air has since been read in the same way."
+  },
+  {
+   "text": "Rubbing a small sample is not needed to know what a painting or an old coin is made of.",
+   "evidence": "Museums shine X-rays on an object and read the spectrum of the X-rays that come back, in which each element has its own lines. The object is not harmed. The method has been used on old bronzes and paintings in many countries."
+  },
+  {
+   "text": "The second, the unit of time, is defined by a spectral line.",
+   "evidence": "Since 1967, one second has been defined as 9,192,631,770 swings of the radio waves from one particular step between energy levels in the caesium atom. This is the element Bunsen and Kirchhoff found by its blue lines."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The Sun is made much like the Earth, mostly of iron and other heavy elements.",
+   "who": "Henry Norris Russell and most astronomers before 1925",
+   "for": "The Sun's spectrum is crowded with the lines of iron and other elements common in the Earth's crust. Meteorites are made of similar elements too.",
+   "against": "Cecilia Payne showed in 1925 that the number of lines depends on temperature. Counted properly, hydrogen and helium far outweigh everything else. Russell confirmed this in 1929.",
+   "status": "rejected",
+   "context": "This was the leading view when Payne wrote her thesis. It is here to show that a view held by nearly every expert can still be wrong."
+  },
+  {
+   "claim": "The Sun holds less oxygen and carbon than the textbooks of the 1990s said.",
+   "who": "Teams that model the Sun's churning surface gas by computer, since the early 2000s",
+   "for": "Their models match the shapes and strengths of the lines better than the older, smooth models.",
+   "against": "Models of the Sun's inside then stop fitting the way the Sun's surface shakes. Some newer work brings the two a little closer, without closing the gap.",
+   "status": "debated",
+   "context": "Astronomers still disagree about the Sun's exact recipe. It is here because it is an open argument about the very method this lesson teaches."
+  },
+  {
+   "claim": "Galaxies turn as they do because gravity changes where it is very weak, and not because of unseen dark matter.",
+   "who": "Mordehai Milgrom, since 1983",
+   "for": "One simple change to the law predicts how fast the outer parts of many galaxies turn, using only the matter that is seen.",
+   "against": "It does not fit clusters of galaxies or the oldest light in the universe as well as dark matter does.",
+   "status": "minority",
+   "context": "Most astronomers favour dark matter. This view is here because the evidence on both sides comes from Doppler shifts of spectral lines."
+  },
+  {
+   "claim": "The red shift of distant galaxies is not caused by space stretching. Light simply loses energy on a long journey.",
+   "who": "Fritz Zwicky, in 1929, and a few later writers. The idea is called 'tired light'.",
+   "for": "It would explain why farther galaxies are redder, without an expanding universe.",
+   "against": "Exploding stars in far galaxies are seen to fade more slowly, by just the amount that stretching predicts. Tired light predicts no slowing. Distant galaxies would also look blurred, and they do not.",
+   "status": "rejected",
+   "context": "This idea was tested and failed. It is here to show how a second explanation of the same lines can be ruled out by a different measurement."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You have never touched the Sun, and you have touched salt. In what way do you know the sodium in salt better than the sodium in the Sun, if at all?",
+   "kind": "deep",
+   "hint": "Ask what touching salt actually tells you about what it is made of."
+  },
+  {
+   "q": "A dark line is a place where light is missing. How can something missing tell you something?",
+   "kind": "deep",
+   "hint": "Think of a queue with one gap in it, or a shelf with one book taken."
+  },
+  {
+   "q": "Cecilia Payne's sums were right, and she wrote that her result was 'almost certainly not real'. When should a person trust their own evidence over the word of an expert?",
+   "kind": "big",
+   "hint": "Think about what Payne had checked herself, and what Russell had checked."
+  },
+  {
+   "q": "Every sodium atom, in your kitchen or in a star 1,000 light-years away, gives the same yellow line. Why should atoms that have never met be exactly alike?",
+   "kind": "deep",
+   "hint": "No two leaves or pebbles are exactly alike. Ask what is different about an atom."
+  },
+  {
+   "q": "Auguste Comte said people could never know what stars are made of. What is something people say today that we can never know, and how would you decide if they are right?",
+   "kind": "big",
+   "hint": "Notice what Comte assumed about how knowing has to be done."
+  },
+  {
+   "q": "An electron can stand on one energy step or another, and never in between. What could be between the steps?",
+   "kind": "deep",
+   "hint": "Think of the notes of a flute with all its holes closed or open, and ask where the in-between notes are."
+  },
+  {
+   "q": "Most of the matter in the universe seems to give no light and take none. Can something be real if no light ever tells of it?",
+   "kind": "deep",
+   "hint": "List the ways, other than seeing, by which you know that the wind is there."
+  },
+  {
+   "q": "The women who classified the stars were paid less and often left out of the credit. How would you check who really did the work behind a discovery?",
+   "kind": "big",
+   "hint": "Think about notebooks, letters, and whose name is on the cover."
+  },
+  {
+   "q": "A dog knows who walked down a lane hours ago by smell. A spectroscope knows what a star is made of by light. Is the dog doing spectral analysis?",
+   "kind": "big",
+   "hint": "Compare what reaches the nose with what reaches the spectroscope, and what each does with it."
+  }
+ ],
+ "story": {
+  "title": "The Missing Colours of Kodaikanal",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at the Kodaikanal Solar Observatory in Tamil Nadu, which is real and has recorded the Sun since 1899. Malar, Anbu, Dr. Shanthi and Mani the dog are imagined, and so is the visit. What is real: sunlight spread out finely shows dark lines, the dark pair in the yellow belongs to sodium, a dog's sense of smell is far keener than a person's, and Cecilia Payne wrote in 1925 that her own correct result was 'almost certainly not real'. What it is like for a dog to smell a lane is not known to anyone.",
+  "text": [
+   "Mist was still lying in the valley when Malar and her cousin Anbu reached the white buildings on the hill. Malar was ten. Anbu was seven and had come mostly for the bus ride. Dr. Shanthi, who studied the Sun for her living, was waiting at the door with a brown dog called Mani.",
+   "'She is not mine,' said Dr. Shanthi. 'She belongs to the hill. But she inspects every visitor.' Mani pushed her nose against Anbu's bag, then his sleeve, then his left shoe, and sneezed.",
+   "'She knows you had lemon rice,' said Dr. Shanthi. 'She knows you sat on a bus, and that you stepped in something near the tea stall.'",
+   "Anbu looked at his shoe. 'How?'",
+   "'Every one of those things let go of a little of itself into the air. Each has a pattern that her nose can read. She has not seen your lunch. She does not need to.'",
+   "They went down a long, dark passage. At the far end, a mirror on the roof sent sunlight along the tunnel and through a narrow slit. 'Nobody here looks at the Sun,' said Dr. Shanthi. 'We look only at what its light does.' She moved a white card, and a band of colour fell across it, wider than Malar's arm. It ran from deep red through yellow and green to violet.",
+   "'A rainbow,' said Anbu.",
+   "'Look closer,' said Dr. Shanthi.",
+   "Malar bent over the card. The colours were not whole. Thin dark lines crossed the band, like scratches. There were two close together in the yellow. There was a thick one in the red, and so many in the green that she lost count. 'It is damaged,' she said.",
+   "'That is what the first people to see it thought,' said Dr. Shanthi. 'Dirt in the glass. A fault. Something to ignore. It took about fifty years for anyone to see that the damage was the message.' She tapped the two dark lines in the yellow. 'The Sun sends out every colour. On the way out, the light passes through the Sun's own outer gas. Each kind of atom there takes the exact colours that fit that atom, and no others. These two were taken by sodium, the same sodium that is in the salt in your lemon rice.'",
+   "'So the Sun has salt?' said Anbu.",
+   "'It has sodium. And iron, there, and there, and calcium here. And this one in the red is hydrogen.' She looked at Malar. 'Which do you think there is most of?'",
+   "Malar counted with her eyes. 'Iron. It has the most lines.'",
+   "'A very good guess. Every astronomer in the world made it. A hundred years ago a student called Cecilia Payne did the sums properly. She found that lines do not count atoms. Iron makes lines easily. Hydrogen, at the Sun's heat, hardly makes any that we can see. To leave even that one red line, there must be a huge amount of it. She found the Sun was nearly all hydrogen and helium. The most famous astronomer of her time told her it was impossible. So she wrote in her own book that her numbers were probably not real.'",
+   "'But she was right,' said Malar.",
+   "'She was right. He said so himself, four years later.'",
+   "Malar looked at the card for a long time. The bright colours were what the Sun gave. The dark lines were what the Sun's own gas had kept. And the dark lines were the part that told her anything.",
+   "'Mani reads what things let go of,' she said slowly. 'We are reading what the Sun did not let go of.'",
+   "'Both work,' said Dr. Shanthi. 'A thing can tell you what it is by what it gives, and by what it holds back.'",
+   "Outside, the mist had lifted. Mani was asleep in a patch of sunlight with her nose on her paws. Anbu crouched beside her. 'She can smell things we cannot see,' he said. 'The card showed things she cannot smell. Is there anything that nobody can read at all?'",
+   "'Most of the universe, it seems,' said Dr. Shanthi. 'It gives no light and takes none. We know it is there only because things move as if it is.'",
+   "Anbu thought about this all the way down the hill. Malar thought about the student who had been right and had written that she was wrong. She wondered how many true things were sitting in books with 'probably not real' written beside them."
+  ],
+  "epiphany": "The dark lines in sunlight looked like damage, and they were the message. The colours a gas holds back name the gas as surely as the colours it gives. Cecilia Payne read them correctly and was told she could not be right.",
+  "ask": [
+   "Malar counted lines and guessed iron. What did the number of lines really depend on?",
+   "Mani reads what things give off, and the card showed what the Sun's gas kept back. Can you think of another case where what is missing tells you something?",
+   "Why do you think Cecilia Payne wrote that her own result was probably not real? What would you have done?"
+  ],
+  "art": [
+   "A brown dog sniffing a small boy's shoe at the door of a white observatory building on a misty hill.",
+   "A dark tunnel with a white card at the end, a wide band of colours across the card and thin dark lines crossing it, with a girl bending close.",
+   "The dog asleep in sunlight outside, and two children and a woman looking out over a valley where the mist has cleared."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than two thousand years, most thinkers held that the stars were made of something not found on Earth. It fitted what they saw: things on the ground rot and burn out, and the stars never seem to change. In 1814 the glass-maker Joseph von Fraunhofer mapped hundreds of dark lines in sunlight and could not explain them. In 1859, in Heidelberg, Gustav Kirchhoff and Robert Bunsen showed that each element has its own lines and that a cooler gas absorbs those same lines. The Sun's dark lines matched elements on Earth. In 1868, from Guntur, Pierre Janssen saw a yellow line that led to helium. At Harvard, Williamina Fleming, Antonia Maury and Annie Jump Cannon classified the spectra of hundreds of thousands of stars. In 1920 Meghnad Saha in Kolkata showed how temperature decides which lines appear. In 1925 Cecilia Payne used his equation and found that stars are mostly hydrogen and helium. Henry Norris Russell told her this was impossible, and confirmed it himself in 1929.",
+  "who": "Joseph von Fraunhofer, Gustav Kirchhoff, Robert Bunsen, Pierre Janssen, Norman Lockyer, Williamina Fleming, Antonia Maury, Annie Jump Cannon, Meghnad Saha, Cecilia Payne, Henry Norris Russell",
+  "when": "1814 to 1929",
+  "wrong_idea": "The stars are made of a special substance not found on Earth, and later, the Sun is made much like the Earth. The first fitted the unchanging look of the sky. The second fitted the many iron lines in sunlight. Matching lines to laboratory elements overturned the first, and Saha's equation with Payne's sums overturned the second."
+ },
+ "roots": {
+  "context": "We have been learning how the colours in a light tell what its source is made of. Now we ask what that tells us about knowing, about ourselves and about the world.",
+  "deep_truth": {
+   "truth": "In the Disc Spectrum Survey, a coloured wrapper hidden over the torch left a dark gap in the band of colours. You could name the hidden wrapper from the gap alone. The Sun's outer gas leaves dark lines in sunlight in the same way, and they name its elements. In both cases the part that was missing carried the news. So a gap can tell as much as a glow.",
+   "habit": "We treat 'something there' as information and 'nothing there' as a blank. We look at the bright part of a picture and skip the dark part. The dark lines show that an absence has a shape, and the shape belongs to whatever made it.",
+   "evidence": "With the wrapper hidden, the band on the disc lost one stretch of colours, and a different wrapper took a different stretch. Fraunhofer's dark D pair in sunlight sits exactly where glowing sodium gives its bright yellow pair."
+  },
+  "three": {
+   "who_am_i": "The calcium in your bones and the iron in your blood give the same lines as the calcium and iron in the Sun. You are made of the elements that the stars show in their light. When you read a star's spectrum, matter of one kind is reading matter of the same kind.",
+   "what_is_life": "A leaf lives by taking in red and blue light and letting green go. The green you see is what the leaf did not keep. Every living being can be known partly by what they take from the world and what they let pass.",
+   "what_is_this_world": "The same few kinds of atom, with the same energy steps, are found in a kitchen flame, in the Sun and in a galaxy whose light is millions of years old. The world is built to one set of rules everywhere we have looked. It also holds much that gives no light, which nobody can yet read."
+  },
+  "thread": "Sodium in a pinch of salt and sodium in a far star answer light in exactly the same way. Nothing passes between them to keep them alike. They are alike because they are the same kind of thing, following the same steps of energy. This is a measured fact, and it points somewhere. Consciousness is the ground from which every atom and every star arises, and the sameness of matter everywhere is one sign of that single ground. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Katha Upanishad 2.2.15 (also numbered 5.15)",
+    "teaching": "There the Sun does not shine, nor the Moon and stars, nor lightning, and much less this fire. When that shines, everything shines after it. By its light all this is lit.",
+    "link": "The sage speaks of the ground of all things, and not of a spectroscope. The lesson gives a smaller fact of the same shape: the lights of a lamp, the Sun and a far star all carry lines made by one set of rules, as if each light were a version of one."
+   },
+   {
+    "source": "Tao Te Ching, chapter 47",
+    "teaching": "Without going out of the door, one can know the world. Without looking out of the window, one can see the way of heaven. The farther one goes, the less one knows.",
+    "link": "Laozi was speaking of inner understanding. Astronomy found a plain parallel. Nobody travelled to the Sun. The pattern of sodium was learned at a bench, and then recognised in the sky."
+   },
+   {
+    "source": "Thirukkural 355, by Thiruvalluvar",
+    "teaching": "Whatever a thing is, and whatever kind it seems to be, wisdom is to see the real nature of that thing.",
+    "link": "A lamp's colour is how it seems. Its spectrum is closer to what it is. Two lights that look the same white to the eye can be quite different when spread out."
+   }
+  ],
+  "science": [
+   {
+    "text": "The elements seen in the spectra of the Sun and the stars are the same elements found on Earth and in living bodies.",
+    "status": "settled"
+   },
+   {
+    "text": "The atoms heavier than helium in our bodies were made inside stars. Margaret Burbidge, with Geoffrey Burbidge, William Fowler and Fred Hoyle, set out how in 1957.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of many scientists",
+   "view": "Atoms are alike everywhere because the laws of physics are the same everywhere, and nothing more needs saying. Matter comes first, and awareness is something that brains do. The sameness of sodium here and in a star tells us about matter, and nothing about consciousness."
+  },
+  "practice": {
+   "title": "Looking at what is not there",
+   "mins": 3,
+   "say": "Sit near a window in daylight, facing away from the Sun. Look at a potted plant or a tree. First look only at the leaves for five slow breaths. Now look only at the gaps between the leaves, the shapes of sky or wall, for five slow breaths. Notice that the gaps have shapes of their own. Then tell me one thing you noticed about the plant from the gaps alone.",
+   "kid": "Sit near a window, with the Sun behind you. Look at the leaves of a plant for five slow breaths. Now look only at the gaps between the leaves for five slow breaths. The gaps have shapes too. What do the gaps tell you about the plant?"
+  },
+  "ask": [
+   "If the same sodium is in salt, in you and in the Sun, where does 'here' end and 'out there' begin?",
+   "What do you take in from the world, and what do you let pass? Could someone know you from that?",
+   "Is there anything you know well without ever having touched it?"
+  ],
+  "art": "A child's hand holding a pinch of salt in front of a window, with the Sun low in the sky behind and the same pair of yellow lines drawn beside both the salt and the Sun."
+ },
+ "open_questions": [
+  {
+   "q": "Exactly how much oxygen, carbon and nitrogen does the Sun hold?",
+   "why_open": "Reading the lines with the newest models of the Sun's surface gives lower amounts. Studying how the Sun's surface shakes gives higher ones. Both methods are careful, and nobody has yet found the error in either."
+  },
+  {
+   "q": "Why is the Sun's thin outer gas, at about ten lakh degrees Celsius, so much hotter than its surface at about 5,500?",
+   "why_open": "The lines once called coronium showed this heat about 1940. Waves and small magnetic bursts are the leading ideas. Spacecraft such as Aditya-L1 and Parker Solar Probe are measuring them, and no single answer is agreed."
+  },
+  {
+   "q": "What is dark matter, if it exists?",
+   "why_open": "It gives no spectrum, so the method of this lesson cannot name it. Decades of detectors have not caught a particle of it, and some physicists think the law of gravity should be changed instead."
+  },
+  {
+   "q": "Are the line positions of atoms exactly the same in the most distant galaxies, whose light left billions of years ago?",
+   "why_open": "Most measurements find no change. A few studies have reported very small differences, and other teams have not confirmed them. A real change would mean that a basic number of nature is not constant."
+  },
+  {
+   "q": "What is an electron doing between one energy step and the next?",
+   "why_open": "The sums give every line correctly and do not describe the step itself. Physicists hold several different views of what the sums mean, and no experiment has yet chosen among them."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, say where science runs out, underdogs and women credited, no flame tests at home, never look at the Sun"
+  ],
+  "science": [
+   "Standard school and first-year college physics and chemistry: spectra, gratings, emission and absorption lines, energy levels, ionisation, the Doppler shift",
+   "Joseph von Fraunhofer's map of the solar spectrum (1814 to 1815), and Kirchhoff and Bunsen, 'Chemical Analysis by Observation of Spectra' (1860)",
+   "Accounts of the total solar eclipse of 18 August 1868 at Guntur and Machilipatnam, and the discovery of helium (Janssen, Pogson, Lockyer, Frankland, and Ramsay in 1895)",
+   "Meghnad Saha, 'Ionisation in the Solar Chromosphere', Philosophical Magazine, 1920",
+   "Cecilia Payne, 'Stellar Atmospheres', Harvard Observatory Monograph 1, 1925, and Henry Norris Russell, 'On the Composition of the Sun's Atmosphere', 1929",
+   "Histories of the Harvard classification work and the Henry Draper Catalogue (Fleming, Maury, Cannon)",
+   "C. V. Raman and K. S. Krishnan, 'A New Type of Secondary Radiation', Nature, 1928",
+   "ISRO pages on Aditya-L1, AstroSat, Resourcesat and the Chandrayaan-3 rover's laser spectroscope",
+   "Indian Institute of Astrophysics pages on the Kodaikanal Solar Observatory and the Vainu Bappu Observatory",
+   "Reviews of the solar abundance problem and of the evidence for dark matter (Vera Rubin and Kent Ford, 1970 onwards)"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No flame test and no burning of any chemical is done at home, by a child or by a grown-up. The lesson only describes flame tests as laboratory work. Never look at the Sun, and never point the disc or any lens at the Sun: use a torch, a phone screen and the lamps already fitted in the home, switched on by a grown-up. Do not look at the reflection of a very bright lamp from close by for long, and keep the phone torch off everyone's eyes. No laser pointer. No mains electricity is handled by the child. A disc can crack into sharp pieces if bent, so it is not bent or cut. Never assume a family shape. The story is made up and its people are imagined.",
+  "main_investigation": "The Disc Spectrum Survey. In a dim room, the child makes a slit viewer: a piece of dark card about 10 centimetres square with a slit about 1 millimetre wide and 3 centimetres long, cut by a grown-up, held between the light and an old CD or DVD. The child tilts the disc until the slit's light spreads into a band of colours, and draws the band with colour pencils. Part 1, about 15 minutes: the child surveys four to six lights. These are a phone torch (a white LED), a phone or tablet screen showing plain white, then plain red, green, blue and yellow, and whichever fitted lamps the home has, such as an LED bulb, a tube light or CFL, and an orange street lamp seen from a window at night. Before each one, the child guesses whether the band will be smooth or in separate pieces, and says why. Before the yellow screen, the child guesses where in the band the light will fall. Each light is looked at three times with the disc at slightly different tilts, because one view can mislead. Expected: the torch should give a nearly smooth band. The white screen should give three separate patches of red, green and blue. The yellow screen should give red and green patches with little or no yellow between them. A tube light or CFL should give several narrow, separate coloured images of the slit. A sodium street lamp should give almost one yellow-orange image. Part 2, about 10 minutes, the Mystery Wrapper: a grown-up or partner hides one of three transparent coloured sweet wrappers (for example red, green and blue) over the torch behind the card, so the child sees only the band on the disc. The child draws which stretch of colours is missing and names the wrapper from the gap. This is done three times with the wrappers in a different order. The child then explains how a dark gap can name what the light passed through. The child does not know these results beforehand. Backup: if no disc is at hand, the shiny side of a DVD from an old computer magazine works, or a cheap 'rainbow' diffraction sheet from a stationery shop. If the bands smear, make the slit narrower, darken the room more, and move the light at least 1 metre away. If the home has only LED lamps, the phone screen colours and the wrapper test still give the full result.",
+  "verify": [
+   "A CD has about 600 track turns per millimetre (track spacing 1.6 micrometres) and a DVD about 1,350 (0.74 micrometres).",
+   "Wavelengths: sodium D pair 589.0 and 589.6 nm; hydrogen 656, 486, 434 and 410 nm; helium yellow line 587.6 nm.",
+   "Fraunhofer mapped more than 570 dark lines in 1814; Wollaston saw a few in 1802; Fraunhofer was orphaned and apprenticed to a glass-maker.",
+   "Bunsen and Kirchhoff: caesium 1860 (from mineral water, two blue lines), rubidium 1861 (red lines); the story of the distant city fire (said to be Mannheim) is an anecdote, written as 'are said to have'.",
+   "Auguste Comte, 1835, on the chemical make-up of stars being unknowable.",
+   "Aristotle's fifth element in 'On the Heavens', Book 1; Anaxagoras's Sun as a hot stone and his trial (accounts differ); the Vaisheshika treatment of tejas and of sunlight (no verse number is given, check the wording).",
+   "Janssen at Guntur on 18 August 1868; Pogson's observation from Machilipatnam; Lockyer in October 1868; Frankland's part in the naming; Ramsay 1895.",
+   "Harvard: Fleming first hired as a housekeeper; Maury's line widths; Cannon's deafness, 'about 350,000 stars' and 'about three a minute'; the women were paid less than men at the observatory.",
+   "Saha: born 1893 at Seoratali near Dhaka, aged 26 in 1920, working in Kolkata; hydrogen lines strongest near 10,000 degrees Celsius; Sun's surface about 5,500 degrees Celsius.",
+   "Payne: Cambridge gave no degrees to women then; arrived at Harvard 1923; thesis 1925; 'about a million times'; Russell's 'clearly impossible'; her words 'almost certainly not real'; Russell 1929; Struve's remark; full professor 1956.",
+   "Sun by mass: about 73% hydrogen, 25% helium, under 2% everything else; the newer value near 1.4% and older near 2%; 'a quarter to a third' lower for oxygen, carbon and nitrogen.",
+   "William Huggins's first stellar Doppler measurement (1868, Sirius) and Margaret Huggins's later joint work; Slipher 1912, Andromeda about 300 km per second.",
+   "Hale 1908 sunspot magnetism; Kodaikanal recording since 1899; Evershed 1909; Aditya-L1 launch date and distance; Vainu Bappu Telescope 2.3 metres.",
+   "Raman and Krishnan, 28 February 1928, Kolkata; Nobel Prize 1930; Landsberg and Mandelstam in the same month.",
+   "Pragyan's laser spectroscope finding sulphur near the lunar south pole, August 2023.",
+   "Pulse oximeters use red and infrared light and can over-read on darker skin; Resourcesat crop mapping.",
+   "Nebulium: Huggins 1864, Bowen 1927 (doubly ionised oxygen); coronium: Grotrian and Edlén about 1939 to 1941, iron missing about half its 26 electrons; corona near ten lakh (one million) degrees Celsius.",
+   "Vera Rubin and Kent Ford's rotation measurements; 'about five times as much dark matter as ordinary matter'; Milgrom 1983.",
+   "Agreed items: sodium in HD 209458 b's air (2001, Hubble); X-ray fluorescence in museums; the 1967 caesium definition of the second and its number.",
+   "Zwicky's tired light, 1929, and the supernova time-stretching test.",
+   "Katha Upanishad 2.2.15, Tao Te Ching 47 and Thirukkural 355: check each paraphrase against a trusted translation.",
+   "Burbidge, Burbidge, Fowler and Hoyle, 1957.",
+   "Expected results of the Disc Spectrum Survey on real phone screens, LED torches, tube lights and wrappers, including whether sweet wrappers leave a clear enough gap."
+  ],
+  "flashcard_words": [
+   "spectrum", "spectra", "wavelength", "nanometre", "prism", "grating", "slit", "spectroscope", "continuous spectrum", "emission spectrum", "absorption spectrum", "spectral line", "element", "atom", "electron", "energy", "energy level", "emit", "absorb", "sodium", "hydrogen", "helium", "flame test", "spectral analysis", "Fraunhofer lines", "ion", "ionisation", "spectral class", "Doppler shift", "red shift", "molecule", "Raman effect", "pigment", "chlorophyll", "infrared", "pulse oximeter", "magnetic field", "sunspot", "eclipse", "meteorite", "galaxy", "dark matter", "gravity", "matter", "observatory"
+  ]
+ }
+}

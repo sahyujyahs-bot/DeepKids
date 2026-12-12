@@ -1,0 +1,696 @@
+{
+ "id": "sci.chemistry.bonds.L5",
+ "title": "Shapes of molecules and weak pulls: why water sticks to itself",
+ "level": 5,
+ "summary": {
+  "text": "A coin can hold a heaped dome of water that stands higher than the coin's rim. What holds the dome up? In this lesson you count the drops, then spoil the dome with one touch of soap. You find that a water molecule has a bent shape with a slightly positive side and a slightly negative side, so water molecules attract each other with weak pulls called hydrogen bonds. Then you follow weak pulls outwards, to floating ice, a gecko on the ceiling, tall trees and the DNA in your cells.",
+  "art": "A five-rupee coin with a tall dome of water on it, a dropper above, and a zoom circle showing bent water molecules joined by dotted lines."
+ },
+ "intro": {
+  "hook": "Wet two fingers and press them together. Now pull them apart slowly. You feel a small tug. Dry fingers do not tug. So what is the water doing?",
+  "text": "The water is holding on to your skin, and holding on to itself. These holds are far weaker than the bonds inside a water molecule. But there are a great many of them. Today you find out where these weak pulls come from. The answer starts with a surprise: a molecule has a shape, and the shape decides how the molecule behaves.",
+  "art": "Two wet fingertips being pulled apart with a thin bridge of water stretched between them."
+ },
+ "outcomes": [
+  "I can say that a molecule has a shape, and build the shapes of methane, ammonia, water and carbon dioxide.",
+  "I can explain that pairs of electrons keep as far apart as they can, and that this sets the shape.",
+  "I can explain why a water molecule has a slightly positive side and a slightly negative side.",
+  "I can say what a hydrogen bond is and how much weaker it is than the bonds inside a water molecule.",
+  "I can use hydrogen bonds to explain a dome of water on a coin, water climbing a tissue, and ice floating.",
+  "I can describe the very weak pulls that act between all molecules, and how a gecko uses them.",
+  "I can say how weak pulls hold the two strands of DNA and fold proteins into shape.",
+  "I can say where chemists still disagree about what counts as a bond."
+ ],
+ "explanations": [
+  {
+   "concept": "A molecule has a shape, and a formula does not show it",
+   "status": "defined",
+   "definition": "A molecule is a group of atoms held together by bonds. The atoms sit at fixed angles to each other, so every molecule has a shape in three directions.",
+   "description": "The formula H₂O says a water molecule has two hydrogen atoms and one oxygen atom. The formula CO₂ says carbon dioxide has one carbon atom and two oxygen atoms. Both have three atoms. So you might guess they look alike. They do not. In carbon dioxide the three atoms sit in a straight line. In water they make a bend, like a boomerang, with an angle of about 104.5 degrees. A formula counts atoms. It says nothing about where they sit. This lesson is about where they sit, and why that matters. How atoms bond in the first place is taught in the lessons on chemical bonds for Class 3 and Class 4.",
+   "examples": [
+    "Carbon dioxide, CO₂: three atoms in a straight line, an angle of 180 degrees.",
+    "Water, H₂O: three atoms in a bend of about 104.5 degrees.",
+    "Two keys can be cut from the same amount of the same metal. Only the one with the right shape opens the lock."
+   ],
+   "perspectives": [],
+   "one_view": "The shapes of small molecules have been measured many times with X-rays and other methods, and chemists agree on them.",
+   "art": "A straight carbon dioxide molecule beside a bent water molecule, each drawn as balls joined by sticks, with the angle marked.",
+   "context": "This card shows that two molecules with three atoms each can have different shapes."
+  },
+  {
+   "concept": "Pairs of electrons keep as far apart as they can, and that sets the shape",
+   "status": "defined",
+   "definition": "Electrons are tiny particles with a negative charge. Like charges repel, so the pairs of electrons around an atom spread out as far from each other as possible.",
+   "description": "A bond between two atoms is a pair of electrons that the atoms share. Every electron has a negative charge, and two negative charges repel each other. So the pairs of electrons around one atom push each other away. They settle where they are as far apart as they can get. You can feel this with balloons. Tie two long balloons together at their knots and they point opposite ways. Tie three and they spread into a flat triangle. Nobody arranges them. They simply have no room to do anything else. The same rule gives each molecule its shape.",
+   "examples": [
+    "Two pairs around an atom point opposite ways: a straight line, as in carbon dioxide.",
+    "Three pairs spread into a flat triangle, with angles of 120 degrees.",
+    "Four pairs do not lie flat. The next card shows where they go."
+   ],
+   "perspectives": [
+    {
+     "who": "Nevil Sidgwick and Herbert Powell in 1940, and Ronald Gillespie and Ronald Nyholm in 1957",
+     "explanation": "These chemists worked out the rule that pairs of electrons repel and so set the shape. It needs only counting, and it gives the right shape for most small molecules."
+    },
+    {
+     "who": "Chemists who use quantum mechanics, the physics of very small things",
+     "explanation": "Electrons are not little balls sitting in pairs. They are spread out like clouds. The counting rule is a quick picture that usually gives the right answer. For some molecules it fails, and then only the full sums give the true shape."
+    }
+   ],
+   "art": "Three sets of long balloons tied at the knots: two in a line, three in a flat triangle, four pointing to the corners of a pyramid.",
+   "context": "This card gives the one rule behind every molecule's shape: electron pairs push each other apart."
+  },
+  {
+   "concept": "Four pairs point to the corners of a tetrahedron, as in methane",
+   "status": "defined",
+   "definition": "A tetrahedron is a solid shape with four corners and four triangle faces. Four electron pairs around one atom point to its four corners, 109.5 degrees apart.",
+   "description": "Methane, CH₄, is the main gas in cooking gas pipes. It has one carbon atom bonded to four hydrogen atoms. On paper people draw it as a flat cross with angles of 90 degrees. But the four pairs can get farther apart than that if they leave the flat page. They point to the four corners of a tetrahedron, and the angle between any two bonds becomes 109.5 degrees. You can build this. Push four toothpicks into one marshmallow so that every toothpick is as far as possible from the other three. Put a small marshmallow on each end. Set it down and it stands on three legs with one pointing up.",
+   "examples": [
+    "A flat cross gives 90 degrees between bonds. A tetrahedron gives 109.5 degrees, so the pairs are farther apart.",
+    "In diamond, every carbon atom is bonded to four others in this same tetrahedron pattern.",
+    "If you have no marshmallows, use balls of atta dough, soaked chana or pieces of banana."
+   ],
+   "perspectives": [
+    {
+     "who": "Jacobus van 't Hoff in the Netherlands and Joseph Le Bel in France, both in 1874",
+     "explanation": "Each of them proposed, separately, that carbon's four bonds point to the corners of a tetrahedron. Nobody could see a molecule then. A well-known older chemist, Hermann Kolbe, called the idea a fantasy. Later measurements showed the two young chemists were right."
+    }
+   ],
+   "art": "A marshmallow-and-toothpick methane model standing on three legs, with the angle 109.5 degrees marked between two toothpicks.",
+   "context": "This card shows that molecules are not flat: methane's four bonds point to the corners of a tetrahedron."
+  },
+  {
+   "concept": "Pairs that are not shared still take up room: ammonia and water",
+   "status": "defined",
+   "definition": "A lone pair is a pair of electrons that belongs to one atom and is not shared in a bond. A lone pair repels other pairs just as a bonding pair does.",
+   "description": "Nitrogen in ammonia, NH₃, has four pairs of electrons around it. Three are bonds to hydrogen atoms. The fourth is a lone pair, a pair that is not shared with any atom. The four pairs still point to the corners of a tetrahedron. But only three corners hold atoms. So the atoms make a low pyramid. Oxygen in water also has four pairs. Two are bonds and two are lone pairs. Only two corners hold atoms, so the atoms make a bend. That is the reason water is bent. Lone pairs push a little harder than bonding pairs. They squeeze the angle from 109.5 degrees down to about 107 in ammonia and about 104.5 in water.",
+   "examples": [
+    "Methane: four bonds, no lone pair, 109.5 degrees.",
+    "Ammonia: three bonds, one lone pair, about 107 degrees, a pyramid.",
+    "Water: two bonds, two lone pairs, about 104.5 degrees, a bend.",
+    "Build each one from the methane model by pulling off one small marshmallow at a time and leaving the bare toothpick as the lone pair."
+   ],
+   "perspectives": [],
+   "one_view": "These angles are measured values, and the lone-pair explanation is the one chemists agree on for these three molecules.",
+   "art": "Three models in a row, methane, ammonia and water, with bare toothpicks drawn as pale clouds where the lone pairs are.",
+   "context": "This card explains why water is bent: two of oxygen's four electron pairs are not bonds."
+  },
+  {
+   "concept": "Some atoms attract shared electrons more strongly than others",
+   "status": "defined",
+   "definition": "Electronegativity is a number that says how strongly an atom attracts the electrons in a bond. A higher number means a stronger attraction.",
+   "description": "Two atoms share a pair of electrons in a bond. They do not always share equally. An oxygen atom attracts the shared pair more strongly than a hydrogen atom does. So in each bond of a water molecule, the pair sits closer to the oxygen. Chemists give each kind of atom a number for this attraction, called electronegativity. Oxygen's number is about 3.4 and hydrogen's is about 2.2. Electrons carry negative charge. So the oxygen end of each bond becomes slightly negative, and the hydrogen end becomes slightly positive. The charges are small, much less than the charge of one whole electron. A bond with two such ends is called a polar bond.",
+   "examples": [
+    "Carbon is about 2.6 and hydrogen about 2.2. They share almost equally, so the bonds in methane are hardly polar.",
+    "Fluorine has the highest number, about 4.0.",
+    "Two children share a blanket. The one who tugs harder has more of it, but both are still under it."
+   ],
+   "perspectives": [
+    {
+     "who": "Linus Pauling, who published the first scale of these numbers in 1932",
+     "explanation": "He worked the numbers out from how much energy it takes to break different bonds."
+    },
+    {
+     "who": "Robert Mulliken in 1934, and later chemists such as Leland Allen",
+     "explanation": "They built other scales from different measurements. The scales agree on the order of the atoms but not on every number. So electronegativity is a useful number that people work out, and no instrument reads it straight off an atom."
+    }
+   ],
+   "art": "An oxygen atom and a hydrogen atom sharing two dots, with the dots drawn nearer the oxygen and small signs 'slightly minus' and 'slightly plus'.",
+   "context": "This card explains unequal sharing, the reason one end of a bond can be slightly negative."
+  },
+  {
+   "concept": "Shape decides if the whole molecule has a positive side and a negative side",
+   "status": "defined",
+   "definition": "A polar molecule has one side that is slightly positive and another side that is slightly negative. Polar bonds make a polar molecule only when the shape does not cancel them out.",
+   "description": "Carbon dioxide has two polar bonds. Each oxygen attracts electrons away from the carbon in the middle. But the molecule is straight, so the two pulls point in exactly opposite directions. They cancel, like two equal teams in a tug of war. The molecule as a whole has no positive side and no negative side. Water also has two polar bonds. But water is bent, so the two pulls do not cancel. The oxygen corner is slightly negative. The side with the two hydrogen atoms is slightly positive. Water is a polar molecule, and it is polar because of the bend. If water were straight, almost nothing else in this lesson would happen.",
+   "examples": [
+    "Straight carbon dioxide: polar bonds, but a molecule with no charged sides.",
+    "Bent water: polar bonds and a polar molecule.",
+    "Methane: a balanced tetrahedron with no charged sides."
+   ],
+   "perspectives": [
+    {
+     "who": "Many school books, on a thin stream of tap water bending towards a rubbed comb",
+     "explanation": "The books say the stream bends because water molecules are polar and turn their opposite side to the charged comb."
+    },
+    {
+     "who": "A study in the Journal of Chemical Education in 2000",
+     "explanation": "The writers argued that turning molecules cannot move a whole stream sideways. They gave evidence that the comb makes the stream itself carry a small charge, because water always holds a few charged particles. So a famous classroom test may not show what the books say it shows."
+    }
+   ],
+   "art": "A straight carbon dioxide molecule with two equal arrows pointing outwards and cancelling, beside a bent water molecule with two arrows adding up to one arrow towards the oxygen.",
+   "context": "This card joins shape and unequal sharing to show why water is polar and carbon dioxide is not."
+  },
+  {
+   "concept": "A hydrogen bond is the attraction between one water molecule's hydrogen and another's oxygen",
+   "status": "defined",
+   "definition": "A hydrogen bond is a weak attraction between a slightly positive hydrogen atom in one molecule and a slightly negative atom, such as oxygen or nitrogen, in another molecule or another part of the same molecule.",
+   "description": "Opposite charges attract. So the slightly positive hydrogen of one water molecule is attracted to the slightly negative oxygen of the water molecule next to it. This attraction is called a hydrogen bond. It acts between molecules, and it is much weaker than the bonds inside a molecule. Breaking a hydrogen bond in water takes about one-twentieth of the energy needed to break one of the bonds that hold a water molecule together. Each water molecule can hold up to four neighbours this way. In liquid water each hydrogen bond lasts only about a millionth of a millionth of a second. Then it breaks, and a new one forms with another neighbour.",
+   "examples": [
+    "Inside one water molecule: strong bonds that heat from a stove cannot break.",
+    "Between two water molecules: hydrogen bonds that break and form again all the time.",
+    "A crowded dance where everyone keeps changing partners, yet everybody always has a partner."
+   ],
+   "perspectives": [
+    {
+     "who": "Wendell Latimer and Worth Rodebush at Berkeley in 1920, and Maurice Huggins, who said he had the idea a year earlier",
+     "explanation": "They proposed that a hydrogen atom could be held between two other atoms. The name 'hydrogen bond' came later, and Linus Pauling made the idea widely known in the 1930s."
+    }
+   ],
+   "art": "Five bent water molecules, with dotted lines from each hydrogen to a neighbour's oxygen, and solid lines for the bonds inside each molecule.",
+   "context": "This card says what a hydrogen bond is and how weak and brief each one is."
+  },
+  {
+   "concept": "Water sticks to itself: drops, domes and a surface that pulls tight",
+   "status": "defined",
+   "definition": "Cohesion is the attraction between molecules of the same kind. Surface tension is the tightness of a liquid's surface, caused by cohesion.",
+   "description": "A water molecule deep inside a drop is attracted by neighbours on every side. A molecule at the surface has no water above it. Its neighbours attract it sideways and inwards only. So the surface pulls tight and takes the smallest area it can. That is why a small drop is round, and why water can heap up on a coin in a dome. Each hydrogen bond is weak and brief. But a drop holds more molecules than you could count in a lifetime, and at every instant most of them are bonded. Soap molecules push in between the water molecules at the surface. The tightness falls, and the dome spills.",
+   "examples": [
+    "A pond skater, an insect of ponds and tanks, stands on water. Their feet dent the surface but do not break it.",
+    "Dew sits as round beads on a colocasia leaf or a lotus leaf.",
+    "A steel needle laid flat and gently on still water can rest on the surface, though steel is denser than water."
+   ],
+   "perspectives": [
+    {
+     "who": "A common saying that water has a 'skin'",
+     "explanation": "The surface does behave like a stretched skin. But there is no separate layer. Scoop the top away and the water underneath forms a tight surface at once, because it is the same molecules doing the same thing."
+    }
+   ],
+   "art": "A cut-away water drop showing one molecule in the middle with arrows on all sides, and one at the top with arrows only sideways and down.",
+   "context": "This card uses hydrogen bonds to explain surface tension, the cause of the dome of water on a coin."
+  },
+  {
+   "concept": "Water also sticks to other things, and climbs",
+   "status": "defined",
+   "definition": "Adhesion is the attraction between molecules of different kinds. Capillary action is the rise of a liquid in a narrow space, caused by adhesion and cohesion together.",
+   "description": "Water molecules also form hydrogen bonds with other materials that have slightly charged atoms, such as glass, paper and cotton. Dip the corner of a tissue in water. The water climbs, against gravity. Water molecules are attracted to the fibres and creep upwards along them. They bring their neighbours along, because water also holds on to water. The narrower the gaps, the higher the water climbs. A tree uses both holds. As water evaporates from the leaves, the water molecules behind are drawn up through very thin tubes in the wood. The column of water holds together like a chain, all the way from the roots.",
+   "examples": [
+    "A cotton towel dries you because cotton fibres form hydrogen bonds with water. A polyester cloth has few places for them and feels less thirsty.",
+    "A cotton wick draws oil up in a lamp in the same way, though oil's pulls are of a weaker kind.",
+    "The tallest trees known, coast redwoods, lift water about 115 metres."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Dixon and John Joly in Ireland, in 1894",
+     "explanation": "They proposed that water is pulled up a tree from above, held as one unbroken column by its own cohesion. Most plant scientists accept this."
+    },
+    {
+     "who": "Plant scientists who have questioned it, such as Ulrich Zimmermann in the 1990s",
+     "explanation": "They measured smaller pulls inside trees than the theory needs, and suggested that other pushes also help. Later measurements supported the first view, but how trees repair a broken water column is still studied."
+    }
+   ],
+   "art": "A strip of tissue with its end in a tumbler of coloured water and the colour partway up, beside a tall tree with a thin blue line from root to leaf.",
+   "context": "This card shows water holding on to other materials, which lets it climb a tissue and a tree."
+  },
+  {
+   "concept": "Without hydrogen bonds, water would be a gas in your kitchen",
+   "status": "defined",
+   "definition": "The boiling point is the temperature at which a liquid turns to gas throughout. The stronger the pulls between molecules, the higher the boiling point.",
+   "description": "To boil a liquid, you must give its molecules enough energy to break away from each other. Compare water with hydrogen sulphide, H₂S. Sulphur sits just below oxygen in the periodic table, and the molecule is bent like water. It is also almost twice as heavy. Heavier molecules usually boil at higher temperatures. Yet hydrogen sulphide boils at about 60 degrees below zero Celsius, and water boils at 100 degrees. The difference is 160 degrees. Sulphur attracts electrons less strongly than oxygen, so hydrogen sulphide forms almost no hydrogen bonds. Water's molecules hold each other, and a great deal of heat is needed to pull them apart.",
+   "examples": [
+    "Methane, with no charged sides, boils at about 162 degrees below zero Celsius.",
+    "Sweat cools you because each bit of water that leaves your skin as vapour carries away the heat needed to break its hydrogen bonds.",
+    "The sea heats up and cools down slowly for the same reason, which keeps coastal cities such as Kochi and Chennai from very hot days and very cold nights."
+   ],
+   "perspectives": [],
+   "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
+   "art": "A thermometer with three marks: methane at minus 162, hydrogen sulphide at minus 60 and water at 100 degrees Celsius.",
+   "context": "This card compares water with a similar molecule to show how much hydrogen bonds change its boiling point."
+  },
+  {
+   "concept": "Ice floats because hydrogen bonds hold its molecules in an open pattern",
+   "status": "defined",
+   "definition": "In ice, every water molecule is held by four hydrogen bonds in a fixed six-sided pattern with empty space inside it. This makes ice about 9 per cent less dense than liquid water.",
+   "description": "Most solids sink in their own liquid, because the molecules pack closer when they freeze. Water does the opposite. In liquid water the hydrogen bonds keep breaking, so molecules can crowd in close. As water freezes, each molecule settles into four steady hydrogen bonds. These point to the corners of a tetrahedron, the shape that four pairs always take. The pattern that results is open, with six-sided rings and gaps in the middle. The same number of molecules now takes up more room. So ice is lighter than the same volume of water, and it floats. How crystals stack is taught in the Class 5 lesson on crystals.",
+   "examples": [
+    "A sealed plastic bottle filled to the brim with water bulges or splits in the freezer.",
+    "Snowflakes have six sides because of the six-sided rings.",
+    "A high Himalayan lake such as Pangong Tso freezes from the top. The ice floats and covers the water, and fish go on living in the liquid water underneath."
+   ],
+   "perspectives": [],
+   "one_view": "The structure of ordinary ice has been measured with X-rays, and its lower density follows from that structure.",
+   "art": "On the left, liquid water molecules crowded close. On the right, the same number of molecules in an open pattern of six-sided rings, taking more space.",
+   "context": "This card explains why ice floats, using the four hydrogen bonds each molecule holds in ice."
+  },
+  {
+   "concept": "Even molecules with no charged sides attract each other a little",
+   "status": "defined",
+   "definition": "Dispersion forces are very weak attractions between all atoms and molecules. They come from electrons shifting about, which makes brief, tiny charges.",
+   "description": "Methane has no positive side and no negative side. Yet when methane is made cold enough, it turns to liquid. So something must hold its molecules together. The electrons in a molecule are always moving. At one instant, slightly more of them are on one side. For that instant, the molecule has a tiny negative side and a tiny positive side. This pushes the electrons in the next molecule out of balance too, and the two attract. An instant later the pattern has changed, but a new attraction has formed. These are the weakest pulls of all. They add up with size. Bigger molecules have more electrons and more surface, so they hold each other better.",
+   "examples": [
+    "Methane, one carbon atom: a gas at room temperature.",
+    "The molecules in cooking oil have chains of about 16 to 18 carbon atoms: a liquid.",
+    "Candle wax has still longer chains: a solid. All three are held by the same weak pulls."
+   ],
+   "perspectives": [
+    {
+     "who": "Johannes van der Waals in the Netherlands, in 1873",
+     "explanation": "He showed that real gases behave as if their molecules attract each other weakly. He could not say why. Weak pulls between molecules are still called van der Waals forces after him."
+    },
+    {
+     "who": "Fritz London, in 1930",
+     "explanation": "He used the new quantum mechanics to explain the attraction through shifting electrons. In physics the word 'observer' in quantum mechanics means anything that measures, such as a detector. The theory says nothing about minds."
+    }
+   ],
+   "art": "Two round molecules side by side, each with its electron cloud bunched a little to the left, and a dotted line of attraction between them.",
+   "context": "This card introduces the weakest pulls, which act between all molecules, even those with no charged sides."
+  },
+  {
+   "concept": "A gecko walks on the ceiling using the weakest pulls",
+   "status": "defined",
+   "definition": "A gecko's toes are covered in millions of tiny hairs. Each hair comes so close to the surface that dispersion forces hold it, and millions of these holds add up.",
+   "description": "A house gecko can run up a painted wall and across the ceiling. Their feet are dry. They have no glue and no suction cups. Under a microscope, each toe pad shows rows of very fine hairs, and each hair splits into hundreds of flat tips. The tips are so small and so soft that they come extremely close to the wall. At that closeness, the weak pulls between molecules act between tip and wall. One tip holds almost nothing. A gecko has many millions of tips. To let go, the gecko peels each toe from the end, as you peel tape, so that only a few tips release at a time.",
+   "examples": [
+    "A gecko can hang from polished glass by a single toe.",
+    "On a dusty or wet surface the tips cannot come close enough, and a gecko slips more easily.",
+    "Two very flat, clean pieces of glass pressed together are hard to pull apart for the same reason."
+   ],
+   "perspectives": [
+    {
+     "who": "Kellar Autumn's team in the United States, in 2000 and 2002",
+     "explanation": "They measured the force of a single gecko hair. They also showed that geckos stick to surfaces that attract water and to surfaces that repel water. That fits dispersion forces and rules out glue and water films as the main cause."
+    },
+    {
+     "who": "Later researchers, including Hadi Izadi's group in Canada in 2014",
+     "explanation": "They found that static electric charge, which builds up when the toe touches a surface, also adds to the hold on some surfaces. So the gecko may use more than one kind of pull."
+    }
+   ],
+   "art": "A gecko on a ceiling, with three zoom circles: a toe pad with ridges, a row of hairs, and the split tips touching the surface.",
+   "context": "This card shows a living being using millions of the weakest pulls to hold their whole weight."
+  },
+  {
+   "concept": "Oil and water stay apart because water holds on to water",
+   "status": "defined",
+   "definition": "Polar liquids mix with polar liquids, and non-polar liquids with non-polar ones. A non-polar molecule has no positive side and no negative side.",
+   "description": "Pour a spoon of cooking oil into a tumbler of water and stir hard. In a minute the oil is back on top. People say oil and water repel each other. They do not. Oil molecules and water molecules attract each other weakly. But water molecules attract each other much more strongly, through hydrogen bonds. An oil molecule has no charged sides and cannot join in. So the water molecules draw together and leave the oil outside. A soap molecule is different. One of its ends is charged and joins the water. The other end is a long oily chain that joins the oil. Soap holds on to both. What water dissolves is taught in the Class 3 lesson on dissolving.",
+   "examples": [
+    "Sugar dissolves in water because a sugar molecule has many oxygen–hydrogen groups that form hydrogen bonds with water.",
+    "An oily steel plate does not come clean under plain water, and does with soap.",
+    "The thin wall of each cell in your body is built of molecules with one water-loving end and one oily end, lined up in two layers."
+   ],
+   "perspectives": [],
+   "one_view": "Chemists agree on this explanation. The details of how water molecules arrange themselves around an oil molecule are still studied.",
+   "art": "A tumbler with a yellow oil layer on water, and a zoom showing soap molecules with their tails in an oil droplet and their heads in the water.",
+   "context": "This card explains why oil and water separate, and how soap, with two different ends, joins them."
+  },
+  {
+   "concept": "Hydrogen bonds hold the two strands of DNA together, and let them part",
+   "status": "defined",
+   "definition": "DNA is the long molecule in cells that carries the instructions for building a living being. DNA has two strands, joined along their length by hydrogen bonds between pairs of units called bases.",
+   "description": "DNA carry the instructions that a cell uses to build and run a body. They are made of two long strands wound round each other. Along each strand, the atoms are joined by strong bonds, so the order of the bases is safe. Between the two strands there are only hydrogen bonds. Base A always pairs with base T, through two hydrogen bonds. Base G always pairs with base C, through three. The shapes fit only in these pairs. This is the right strength for the job. Millions of hydrogen bonds in a row hold the strands firmly. Yet a cell can part them a few at a time, like a zip, to read or copy the instructions.",
+   "examples": [
+    "The DNA in one human cell have about 3 billion base pairs.",
+    "Heating DNA in water to about 90 degrees Celsius parts the two strands without breaking either strand. Laboratories use this to copy DNA.",
+    "A zip: each tooth holds weakly, the whole row holds well, and the slider opens it tooth by tooth."
+   ],
+   "perspectives": [
+    {
+     "who": "Rosalind Franklin and her student Raymond Gosling in London, in 1952",
+     "explanation": "Their X-ray photographs showed that DNA is a helix, a shape like a spiral staircase, with a regular spacing. James Watson and Francis Crick used these measurements, at first without Franklin's knowledge, to build their model in 1953. Franklin died in 1958 and was not named in the Nobel Prize of 1962."
+    }
+   ],
+   "art": "A short piece of DNA drawn as a twisted ladder, with solid lines along the sides and dotted lines for the rungs: two dots between A and T, three between G and C.",
+   "context": "This card shows hydrogen bonds at work in every living cell, joining the two strands of DNA."
+  },
+  {
+   "concept": "Weak pulls fold proteins into the shapes that do life's work",
+   "status": "defined",
+   "definition": "A protein is a long chain of small units called amino acids. Weak pulls between parts of the chain fold the chain into one particular shape, and the shape decides what the protein does.",
+   "description": "Your body makes tens of thousands of kinds of protein. Each is a chain held by strong bonds. A chain alone does nothing. Hydrogen bonds and other weak pulls between different parts of the chain fold the chain into coils and sheets, and then into one exact shape. That shape lets a protein carry oxygen, digest food or build hair. Break an egg into a hot pan. The clear part turns white and firm. The heat has broken the weak pulls, and the proteins have unfolded and tangled. The strong bonds of each chain are still whole. So the egg is still good food, but the proteins cannot go back to the shapes they had.",
+   "examples": [
+    "Milk curdles when lemon juice is added to make paneer. The acid changes the weak pulls, and the milk proteins clump.",
+    "Hair changes shape when wet and sets again as it dries, because water breaks and re-forms hydrogen bonds between hair proteins.",
+    "Collagen, the protein of skin and tendons, is three chains wound together and held by hydrogen bonds."
+   ],
+   "perspectives": [
+    {
+     "who": "Linus Pauling and Robert Corey in the United States, in 1951",
+     "explanation": "They worked out that a protein chain can coil into a spiral held by hydrogen bonds between its own turns."
+    },
+    {
+     "who": "G. N. Ramachandran and Gopinath Kartha at the University of Madras, in 1954",
+     "explanation": "They worked out the three-chain structure of collagen. In 1963 Ramachandran, with C. Ramakrishnan and V. Sasisekharan, drew a chart of the shapes a protein chain can and cannot take. Scientists across the world still use this chart, called the Ramachandran plot, to check every new protein structure."
+    }
+   ],
+   "art": "A straight bead chain on the left folding into a compact knot-like shape on the right, with dotted lines where parts of the chain attract each other.",
+   "context": "This card shows that the shapes of proteins, which run every living body, are held by weak pulls."
+  },
+  {
+   "concept": "How does the nose tell molecules apart? Scientists disagree",
+   "status": "debated",
+   "definition": "Smell begins when a molecule from the air meets a receptor protein in the nose. Scientists agree on that, and disagree about what feature of the molecule the receptor detects.",
+   "description": "A molecule called carvone comes in two forms. They have the same atoms joined in the same order. One form is the mirror image of the other, as your left hand is of your right. One smells of spearmint. The other smells of caraway seed, a spice like jeera. So shape must matter to the nose. Most scientists think a smell molecule sits in a pocket of a receptor protein, held by weak pulls, and the fit decides the smell. But some molecules with very different shapes smell alike, and nobody can yet predict a smell from a shape. A second idea says the nose also detects how a molecule's bonds vibrate.",
+   "examples": [
+    "Spearmint and caraway: mirror-image molecules with different smells.",
+    "People have about 400 kinds of smell receptor. A dog has about twice as many kinds, and far more receptor cells.",
+    "A female silk moth's scent is detected by a male from a great distance, through receptors on his feathery antennae."
+   ],
+   "perspectives": [
+    {
+     "who": "Most smell scientists, following John Amoore in the 1950s and the receptor discoveries of Linda Buck and Richard Axel in 1991",
+     "explanation": "The shape of the molecule, and where its slightly charged atoms sit, decides which receptors it fits. Each smell is a pattern across many receptors."
+    },
+    {
+     "who": "Malcolm Dyson in 1938 and Luca Turin in 1996",
+     "explanation": "The receptor detects the vibrations of the molecule's bonds. In one test, fruit flies could tell apart two molecules of the same shape that differed only in the weight of their hydrogen atoms. A test on human receptors in 2015 did not find this, and most scientists are not convinced."
+    }
+   ],
+   "art": "Two mirror-image molecules, one above a spearmint leaf and one above caraway seeds, each approaching a pocket in a receptor.",
+   "context": "This card shows an open debate about how weak pulls and shape let a nose recognise a molecule."
+  },
+  {
+   "concept": "Engineers copy weak pulls: gecko tape and leaves that stay dry",
+   "status": "defined",
+   "definition": "Engineers design surfaces so that the weak pulls between the surface and another material are as large or as small as the job needs.",
+   "description": "Once people understood weak pulls, they began to design with them. Some teams have made 'gecko tape', a plastic sheet covered in millions of tiny stalks. It holds strongly, leaves no mark and can be used again and again. Others went the opposite way. A lotus leaf is covered in tiny waxy bumps. A water drop touches only the tips of the bumps, so its hold on the leaf is very small. The drop keeps its round shape, rolls off and carries dust away. Paints, cloth and glass are now made with this kind of surface. A non-stick pan uses a coating whose molecules have very weak pulls for almost everything.",
+   "examples": [
+    "A raincoat sheds water in beads. A cotton shirt soaks it up.",
+    "Sticky notes use a weak glue that holds by many small pulls and peels off cleanly.",
+    "A water-repelling spray on a car windscreen makes rain bead up and blow away."
+   ],
+   "perspectives": [
+    {
+     "who": "Wilhelm Barthlott and Christoph Neinhuis in Germany, in 1997",
+     "explanation": "They described how the lotus leaf's tiny bumps keep the leaf clean, and the effect is often named after the lotus."
+    },
+    {
+     "who": "People across India and East Asia, long before",
+     "explanation": "The lotus has been pointed to for more than two thousand years as the plant that grows in mud and stays unstained. The Bhagavad Gita compares a person untouched by wrong to a lotus leaf untouched by water. The observation was exact. The explanation needed a microscope."
+    }
+   ],
+   "art": "A round water drop sitting on the tips of tiny bumps on a lotus leaf, beside a patch of gecko tape holding a steel tumbler to a wall.",
+   "context": "This card shows two uses of weak pulls in engineering, one that makes them large and one that makes them small."
+  },
+  {
+   "concept": "Old Indian and Greek thinkers also asked why the smallest particles hold together",
+   "status": "idea",
+   "definition": "Several old schools of thought held that matter is made of very small particles, and each gave a reason why the particles join.",
+   "description": "The question in this lesson is old. If matter is made of tiny particles, why do they hold together at all? The Vaisheshika school of India taught that the smallest particles, called paramanu, join first in twos and then in larger groups. Jain thinkers gave a rule for the joining. They said particles combine because of two opposite qualities, called snigdha and ruksha, often translated as smooth and rough. Two particles with unlike amounts of these qualities bind. In Greece, later writers report that Democritus pictured atoms with hooks and hollows that catch on each other. None of these thinkers could test the idea. The Jain rule of opposites that attract is close in spirit to positive and negative charge.",
+   "examples": [
+    "Vaisheshika: two paramanu make a pair, and three pairs make the smallest thing that can be seen.",
+    "Jain rule: unlike degrees of smooth and rough bind.",
+    "Modern chemistry: unlike charges attract."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika Sutra, said to be by Kanada, composed more than 2,000 years ago",
+     "explanation": "Matter is built from four kinds of paramanu, for earth, water, fire and air. They cannot be cut, and they join into pairs and then into larger groups."
+    },
+    {
+     "who": "The Tattvartha Sutra of Umasvati, chapter 5, a Jain text of about the 2nd to 5th century CE",
+     "explanation": "Particles of matter bind because of their smooth and rough qualities, and only when the amounts differ."
+    },
+    {
+     "who": "Historians of science today",
+     "explanation": "These ideas came from careful reasoning, and they asked the right question. They were not built on measurement, and a likeness to modern charge does not mean the old thinkers knew of electrons."
+    }
+   ],
+   "art": "Three small panels: paired dots joining into a triad, a smooth and a rough particle drawn together, and two atoms with hooks.",
+   "context": "This card gives old Indian and Greek answers to the question of why particles hold together."
+  },
+  {
+   "concept": "Where a weak pull ends and a bond begins is not sharply fixed",
+   "status": "debated",
+   "definition": "Chemists use the word 'bond' for a hold between atoms. There is no single measurement that separates a bond from a weaker pull.",
+   "description": "This lesson has used two words, bond and pull, as if a clear line ran between them. Nature has no such line. Holds between atoms come in every strength. The strongest hydrogen bonds known are as strong as some ordinary bonds. The weakest are hardly stronger than the pulls between methane molecules. In 2011 the world body of chemists, called IUPAC, wrote a new definition of the hydrogen bond. The group that wrote it was led by Elangannan Arunan of the Indian Institute of Science in Bengaluru. It took years of argument. The new definition lists the evidence to look for, and it does not give one cut-off number. So science has no final definition of a chemical bond.",
+   "examples": [
+    "The bond inside a water molecule: strong.",
+    "A hydrogen bond between water molecules: about one-twentieth as strong.",
+    "The pull between two methane molecules: weaker again. Between these lie holds of every strength."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists who want sharp classes",
+     "explanation": "Naming kinds of hold, such as covalent bond, hydrogen bond and dispersion force, lets people predict how a substance will behave. The names work well for most cases."
+    },
+    {
+     "who": "Charles Coulson, a British chemist, in the 1950s",
+     "explanation": "He said that a chemical bond is an idea chemists made up to organise what they see. What exists is nuclei and electrons attracting and repelling. 'Bond' is our word for some of the patterns in that."
+    },
+    {
+     "who": "The IUPAC group of 2011",
+     "explanation": "A hydrogen bond should be recognised by evidence that a bond has formed, such as a change in how the molecules vibrate. No single distance or energy marks the edge."
+    }
+   ],
+   "art": "A long bar shaded from dark at one end, marked 'strong bonds', to pale at the other, marked 'weakest pulls', with no dividing line.",
+   "context": "This card says honestly that 'bond' has no final definition, and that holds between atoms come in every strength."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Water is densest at about 4 degrees Celsius, and gets lighter again as it cools from 4 degrees to freezing.",
+   "evidence": "Careful weighing of a fixed volume of water at different temperatures shows the greatest mass at about 4 degrees. Below that, more molecules settle into the open pattern of ice, and the water takes up more room. This is why the deepest water of a cold lake stays at about 4 degrees."
+  },
+  {
+   "text": "A sheet of paper is held together largely by hydrogen bonds between its fibres.",
+   "evidence": "Paper is made by letting wet plant fibres dry in a mat, with no glue needed. Soak a strip of newspaper and it pulls apart easily, because water molecules get between the fibres and take over their hydrogen bonds. Let it dry, and much of the strength comes back."
+  },
+  {
+   "text": "Cotton takes up water readily and polyester does not, because of the atoms on their chains.",
+   "evidence": "The long molecules of cotton carry many oxygen–hydrogen groups, which form hydrogen bonds with water. Polyester chains carry very few. A cotton cloth can hold many times more water than a polyester cloth of the same weight, which anyone can check with two cloths and a kitchen scale."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Liquid water is a mixture of two kinds of arrangement that keep changing into each other.",
+   "who": "Researchers such as Anders Nilsson and Lars Pettersson in Stockholm, since about 2009. Wilhelm Röntgen suggested something similar in 1892.",
+   "for": "X-ray measurements of water can be read as showing two kinds of local pattern, one open like ice and one more crowded. Very cold water behaves in odd ways that a two-pattern model explains.",
+   "against": "Many other researchers read the same measurements as one continuous network of hydrogen bonds that bends and flickers. Computer models of a single network also match most of the data.",
+   "status": "debated",
+   "context": "Even for a tumbler of water, scientists do not agree on how the molecules are arranged from moment to moment."
+  },
+  {
+   "claim": "Water keeps a 'memory' of a substance after the substance has been diluted away.",
+   "who": "Jacques Benveniste in France, in a paper in the journal Nature in 1988",
+   "for": "His laboratory reported that water still acted on cells after an antibody had been diluted until none was left.",
+   "against": "A team sent by the journal watched the test repeated with the samples hidden from the people doing it, and the effect vanished. Hydrogen bonds in liquid water last about a millionth of a millionth of a second, so no pattern can be stored in them.",
+   "status": "rejected",
+   "context": "This claim was tested fairly and failed. It is here to show how scientists check a surprising result."
+  },
+  {
+   "claim": "Water can be turned into a thick new form called polywater.",
+   "who": "Nikolai Fedyakin and Boris Deryagin in the Soviet Union, in the 1960s",
+   "for": "Water condensed inside very thin quartz tubes was thicker than normal water, froze at a much lower temperature and boiled at a much higher one. Laboratories in several countries reported the same.",
+   "against": "Careful analysis found that the samples held dissolved material from the tubes and from people's sweat. Pure samples behaved as ordinary water. Deryagin himself reported in 1973 that polywater did not exist.",
+   "status": "rejected",
+   "context": "For some years many scientists took polywater seriously. The story shows that a result repeated in many laboratories can still be wrong if they all share the same mistake."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Each hydrogen bond in a drop of water lasts a millionth of a millionth of a second, yet the drop lasts for minutes. What, then, is the drop made of?",
+   "kind": "deep",
+   "hint": "Think of a queue at a ration shop that stays all morning while the people in it keep changing."
+  },
+  {
+   "q": "A formula such as H₂O is true, and it leaves out the shape. What else might a true description of a thing leave out?",
+   "kind": "deep",
+   "hint": "Try describing a friend only by height and weight. Ask what is missing, and if a list could ever be complete."
+  },
+  {
+   "q": "Chemists could not agree for years on where a hydrogen bond ends and a weaker pull begins. Are the kinds of bond in nature, or in our words?",
+   "kind": "deep",
+   "hint": "Look at a rainbow. Count the colours, then look for the lines between them."
+  },
+  {
+   "q": "Strong bonds keep the order of DNA safe, and weak ones let the strands open. Would life be possible with only strong bonds, or only weak ones?",
+   "kind": "deep",
+   "hint": "Imagine a book whose pages are glued shut, and then a book whose letters slide off the page."
+  },
+  {
+   "q": "If water were a straight molecule and not a bent one, what would the Earth be like?",
+   "kind": "deep",
+   "hint": "Go back through the lesson and ask of each thing, the dome, the ice, the boiling point, if it would still happen."
+  },
+  {
+   "q": "A pond skater stands on water and you fall through it. Is the surface of a pond one thing, or a different thing for each being who meets it?",
+   "kind": "big",
+   "hint": "Ask what stays the same for both of you, and what differs."
+  },
+  {
+   "q": "When is it better for a hold between people, or between ideas, to be weak enough to let go?",
+   "kind": "big",
+   "hint": "Think of a time you changed your mind, or a friend who moved away and stayed a friend."
+  },
+  {
+   "q": "Kolbe, a famous chemist, called the idea of molecules with shapes a fantasy, because nobody could see one. How should we treat an idea about something nobody can see yet?",
+   "kind": "big",
+   "hint": "Ask what the idea predicts that could be checked, even without seeing."
+  }
+ ],
+ "story": {
+  "title": "The Floor That Nobody Laid",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a temple tank in Kumbakonam, Tamil Nadu. The people are imagined. What is real: pond skaters stand on water and dent the surface, their legs are covered in fine hairs that stay dry, soap lowers the surface tension of water, mosquito larvae hang from the surface, and the dents under a pond skater's feet cast round shadows. What a pond skater senses is not known to anyone.",
+  "text": [
+   "Early in the morning the big tank in Kumbakonam lay flat and grey. Meenakshi, who was nine, sat on the lowest dry step. Imran, her neighbour, who was seven, sat beside her with a paper cone of sundal. On the water stood a small insect with long thin legs. They were not floating low in the water as a leaf does. They stood on top of it. Under each foot the water was pressed down into a tiny dent.",
+   "'They will sink,' said Imran. 'Any second now.' The insect rowed once with their middle legs and slid a hand's length. There was no splash.",
+   "Parvathi akka was sweeping the steps, as she did every morning. She stopped beside them. 'That is a pond skater,' she said. 'For them the tank is a floor. Sit and work out what the floor is made of.'",
+   "'Water,' said Meenakshi.",
+   "'Then put your finger through it.'",
+   "Meenakshi did. Her finger went straight in. 'So it is a floor for the skater and not for me.'",
+   "'Is that the water's doing, or yours?' asked Parvathi akka.",
+   "Meenakshi thought. The skater weighed less than a grain of rice. Her finger pushed far harder than that. 'The water did the same thing both times,' she said slowly. 'It held a little. I pushed more than a little.'",
+   "'My nani says water has a skin,' said Imran. 'Like the skin on milk when it cools.'",
+   "'Many people say so, and it looks so,' said Parvathi akka. 'You can lift the skin off milk with a spoon. Lift the skin off this water for me.'",
+   "Imran dipped his empty cone and scooped the top of the water away. What he held was only water. And the tank, where he had scooped, was flat and tight again at once.",
+   "'There is nothing to lift,' said Meenakshi. 'We learnt this. Water molecules hold each other with hydrogen bonds. Deep down, each one is held from every side. On top there is no water above, so each one is held only from the sides and from below. That pulls the top tight.'",
+   "'So the floor is not a thing,' said Parvathi akka. 'It is a holding.'",
+   "'And each hold lasts less than a blink,' said Meenakshi. 'Much less. A millionth of a millionth of a second. Then it lets go and takes hold of another.'",
+   "Imran stared at the skater. 'Then the floor is breaking all the time!'",
+   "'And mending all the time,' said Parvathi akka. 'The skater does not fall, because there is never a moment when every hold lets go together.'",
+   "A small fish rose, touched the surface from underneath and sank again. 'For the fish it is a ceiling,' said Imran. Parvathi akka pointed to some thin wrigglers hanging head down near the step. 'Mosquito young. For them it is a hook to hang from while they breathe.'",
+   "A woman came down the steps with a bucket of clothes and a bar of soap. 'Selvi, wash at the tap side today,' Parvathi akka called. 'The skaters are here.' She turned to the children. 'Soap gets in between the water molecules on top. The holding loosens. I have seen a skater go down in soapy water. They cannot row out of it.' Selvi lifted her bucket and went round to the tap.",
+   "Meenakshi was quiet for a while. 'So is there one tank, or many? It is a floor for the skater, a ceiling for the fish and a hook for the wrigglers. For me it is something I fall into.'",
+   "'I have swept these steps for thirty years,' said Parvathi akka, 'and I cannot tell you. The molecules do one thing. They hold and let go. Each of us meets that holding with a different body.'",
+   "'What is it like for the skater?' asked Imran. 'Do they know the floor keeps letting go?'",
+   "'Nobody knows what it is like to be a pond skater,' said Parvathi akka. 'People have looked at their legs and found tiny hairs that keep them dry. What the skater senses of the floor, nobody has found out.'",
+   "The sun came over the gopuram. On the stone bottom of the tank, under the skater, lay round dark shadows with bright rims, far bigger than the feet that made them. Meenakshi lifted her wet finger. A drop hung from its tip and did not fall. 'It is holding on to me too,' she said."
+  ],
+  "epiphany": "The surface of water is no separate layer. It is ordinary water molecules holding each other, each hold lasting a millionth of a millionth of a second. The same holding is a floor to a pond skater, a ceiling to a fish and nothing much to a child's finger.",
+  "ask": [
+   "Meenakshi asked if there is one tank or many. What would you answer, and what would make you change your answer?",
+   "The floor under the pond skater breaks and mends all the time. Can you think of something else that stays while every part of it keeps changing?",
+   "Nobody knows what the pond skater senses. How could someone try to find out?"
+  ],
+  "art": [
+   "Two children on the stone steps of a large temple tank at dawn, watching a pond skater whose feet make small dents in the water.",
+   "A woman with a broom pointing at mosquito larvae hanging below the surface, while a small fish touches the surface from beneath.",
+   "Round shadows with bright rims on the stone bottom of the tank, and a girl looking at a drop hanging from her fingertip."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people who studied liquids thought of a water surface as a thin skin, a layer of its own. It was believable, because a needle can rest on water and a drop keeps a round shape. In about 1880 Agnes Pockels, a young woman in Brunswick, Germany, began to wonder about the greasy film on her washing-up water. She was not allowed to study at a university. So she built a tool in her kitchen, a tin trough with a sliding strip, and a small disc on a balance to measure how hard the surface pulled. Over about ten years she measured how soap, oil and dirt change the pull. In 1891 she wrote to the English physicist Lord Rayleigh. He sent her letter to the journal Nature, which printed it. Her trough became the model for a standard laboratory instrument. Her results showed that the surface is the liquid's own molecules, and that other molecules can crowd in among them. In 1920 Wendell Latimer and Worth Rodebush explained why water's molecules attract each other so well, with the idea later called the hydrogen bond.",
+  "who": "Agnes Pockels, Lord Rayleigh, Wendell Latimer, Worth Rodebush, Maurice Huggins",
+  "when": "About 1880 to 1920",
+  "wrong_idea": "That the surface of water is a separate skin lying on the water. It fitted what people saw, because the surface can carry a needle. Measurements showed that the surface is made of the same molecules as the rest, pulled tight because they have neighbours on one side only."
+ },
+ "roots": {
+  "context": "You have built molecules and counted drops on a coin. Now we ask what weak, brief holds tell us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "Your dome of water stood on the coin for as long as you watched. Each hydrogen bond in it lasted a millionth of a millionth of a second. So no hold inside the dome was there from start to finish. The dome stayed because new holds formed as fast as old ones let go. A thing can last while nothing inside it lasts.",
+   "habit": "We think a lasting thing must be made of lasting parts held by lasting ties, and that a weak or brief tie does not count for much. That habit makes us look for the hard, fixed part of everything, including ourselves.",
+   "evidence": "The dome on the coin held 20 or more drops above the rim. One touch of soap, which loosens the holds between water molecules at the surface, made it spill at once."
+  },
+  "three": {
+   "who_am_i": "The DNA in your cells are held as pairs of strands by hydrogen bonds, and your proteins are folded by weak pulls. These holds break and form again all through your life. You stay yourself the way the dome of water stays a dome, by holds that keep being made.",
+   "what_is_life": "Life needs holds of two strengths. Strong bonds keep a chain in order. Weak ones let a chain open, fold, fit and let go. A living being is built at the place where things hold well enough to stay and loosely enough to change.",
+   "what_is_this_world": "From methane to DNA, molecules attract each other in every strength, with no sharp line between a bond and a pull. Nothing in the world is found fully alone. A water molecule by itself is not wet, does not flow and makes no drop. Those belong to many molecules together."
+  },
+  "thread": "One water molecule has a bent shape and slightly charged sides. Wetness, drops, ice and a floor for a pond skater appear only when a great many molecules hold each other. So much of what we call water is found between the molecules and not inside any one of them. The same is true of a protein's work and a strand of DNA. Consciousness is the ground from which every particle and every hold arises, and what we meet as separate things are that one ground in relation with itself. Many scientists would stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 78",
+    "teaching": "Nothing in the world is softer or weaker than water. Yet nothing is better at wearing away what is hard and strong.",
+    "link": "Laozi was speaking of how to live, and he knew nothing of molecules. The lesson's science gives the saying a plain meaning. Water's power to climb trees, split rock as ice and shape the land comes from holds that are each very weak."
+   },
+   {
+    "source": "Tirukkural, kural 20, by Tiruvalluvar",
+    "teaching": "Without water the world cannot carry on, for anyone at all.",
+    "link": "Tiruvalluvar wrote from what every farmer saw. The lesson shows one reason underneath it. The folding of proteins and the pairing of DNA strands both depend on hydrogen bonds, and they happen in water."
+   },
+   {
+    "source": "The image of Indra's net, from the Avatamsaka Sutra as taught by the Huayan Buddhist teachers of China",
+    "teaching": "A net stretches without end, with a jewel at every knot. Each jewel reflects all the others, so that no jewel can be described without the rest.",
+    "link": "In water each molecule is held by its neighbours, and its behaviour at any instant depends on them. The image is a way of looking, and it is not a result of chemistry. But the chemistry gives a small, real case of things that are what they are through each other."
+   }
+  ],
+  "science": [
+   {
+    "text": "The properties of liquid water, such as surface tension and a boiling point of 100 degrees Celsius, belong to many molecules together and cannot be found in one molecule.",
+    "status": "settled"
+   },
+   {
+    "text": "Some philosophers and scientists hold that relations between things are more basic than the things. Others hold that things come first and relations second.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most working chemists, and the old Indian Charvaka school",
+   "view": "A hydrogen bond is an electric attraction and nothing more. Water's behaviour follows from charges and shapes. It is remarkable, and it needs no ground of consciousness to explain it. To see a lesson about the self in a drop of water is to read our own wishes into matter."
+  },
+  "practice": {
+   "title": "One drop on a fingertip",
+   "mins": 3,
+   "say": "Dip one finger in water and hold it up so a drop hangs from the tip. Sit still and watch the drop for one minute. Notice that it keeps its shape. Now remember that not one of the holds inside it lasts as long as a blink. Then put your other hand on your chest and feel your breath. Ask quietly: what in me is staying, and what is changing?",
+   "kid": "Let one drop of water hang from your fingertip. Watch it for one minute without talking. It stays, though every hold inside it keeps changing. Then feel your breath go in and out. What in you stays? What changes?"
+  },
+  "ask": [
+   "If nothing inside the drop lasts, what do we mean when we say the drop is still there?",
+   "A single water molecule is not wet. Where, then, is the wetness?",
+   "What holds you together with the people and beings around you, and how strong do those holds need to be?"
+  ],
+  "art": "A child looking closely at a drop of water hanging from one fingertip, with a faint net of dotted lines drawn inside the drop."
+ },
+ "open_questions": [
+  {
+   "q": "How exactly are the molecules arranged in liquid water from one instant to the next?",
+   "why_open": "Hydrogen bonds change partners in about a millionth of a millionth of a second, which is hard to measure. Some researchers read the data as one flickering network, and others as two kinds of pattern mixed together."
+  },
+  {
+   "q": "How does a protein chain find its one right shape so quickly?",
+   "why_open": "A chain could fold in more ways than could ever be tried one by one, yet most proteins fold in less than a second. Since 2020 computer programs can predict many final shapes well. They do not yet explain the path the chain takes to get there."
+  },
+  {
+   "q": "What feature of a molecule does a smell receptor detect?",
+   "why_open": "Shape and charge explain a great deal, but nobody can yet predict the smell of a new molecule from its structure with confidence."
+  },
+  {
+   "q": "What is a chemical bond, finally?",
+   "why_open": "Chemists can calculate how strongly atoms hold each other. They do not agree on one definition that separates a bond from a weaker attraction, because holds come in every strength."
+  },
+  {
+   "q": "Could life be built in a liquid other than water?",
+   "why_open": "Every living being found so far uses water. Some scientists think liquids such as the methane lakes on Saturn's moon Titan might also support a kind of life. There is no evidence yet either way."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Batch packet 20C: the coverage line for this lesson (shapes of molecules built with marshmallows, why water sticks to itself, weak pulls between molecules)."
+  ],
+  "science": [
+   "Gillespie, R. J. and Nyholm, R. S. (1957). Inorganic stereochemistry. Quarterly Reviews, Chemical Society.",
+   "Latimer, W. M. and Rodebush, W. H. (1920). Polarity and ionization from the standpoint of the Lewis theory of valence. Journal of the American Chemical Society.",
+   "Pockels, A. (1891). Surface tension. Nature, 43, 437.",
+   "Ziaei-Moayyed, M., Goodman, E. and Williams, P. (2000). Electrical deflection of polar liquid streams: a misunderstood demonstration. Journal of Chemical Education.",
+   "Autumn, K. and others (2000). Adhesive force of a single gecko foot-hair. Nature. Autumn, K. and others (2002). Evidence for van der Waals adhesion in gecko setae. PNAS.",
+   "Ramachandran, G. N. and Kartha, G. (1954). Structure of collagen. Nature. Ramachandran, G. N., Ramakrishnan, C. and Sasisekharan, V. (1963). Journal of Molecular Biology.",
+   "Arunan, E. and others (2011). Definition of the hydrogen bond (IUPAC Recommendations 2011). Pure and Applied Chemistry.",
+   "Barthlott, W. and Neinhuis, C. (1997). Purity of the sacred lotus, or escape from contamination in biological surfaces. Planta.",
+   "Franks, F. (1981). Polywater. MIT Press.",
+   "Maddox, J., Randi, J. and Stewart, W. (1988). 'High-dilution' experiments a delusion. Nature."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Main investigation suggested: drops on a coin with plain water, soapy water and cooking oil, three tries each, the same dropper and the same coin washed and dried between tries. Expect roughly 20 to 40 drops of plain water on a five-rupee coin, clearly fewer with soapy water, and oil spreading flat. The numbers depend on the dropper, so the lesson should compare, not promise a count. Backup if a family has no dropper: a drinking straw used as a pipette, or drops from a fingertip. Coins are small parts: keep away from children under 5. The marshmallow models need toothpicks, which are sharp. Atta dough balls or soaked chana work if marshmallows are not at hand. No heat, flame or chemicals are needed anywhere in this lesson.",
+  "main_investigation": "How many drops fit on a coin? Plain water against soapy water against cooking oil, three tries each (about 25 minutes).",
+  "verify": [
+   "Angles: water about 104.5 degrees, ammonia about 107, methane 109.5.",
+   "Boiling points: hydrogen sulphide about minus 60 degrees Celsius, methane about minus 162.",
+   "A hydrogen bond in water takes about one-twentieth of the energy of an O–H bond (about 20 against about 460 kilojoules per mole), and lasts about a picosecond in the liquid.",
+   "Sidgwick and Powell 1940, Gillespie and Nyholm 1957. Van 't Hoff and Le Bel 1874, and Kolbe's attack on van 't Hoff.",
+   "Pauling's scale 1932 and Mulliken's 1934. Values O 3.4, H 2.2, C 2.6, F 4.0.",
+   "The Journal of Chemical Education paper of 2000 on the bending water stream.",
+   "Latimer and Rodebush 1920, and Huggins's claim of priority.",
+   "Dixon and Joly 1894. Zimmermann's challenge in the 1990s. Redwood height about 115 metres.",
+   "Autumn 2000 and 2002. Izadi and others 2014 on static charge in gecko adhesion.",
+   "Franklin and Gosling's X-ray work of 1952, and the Nobel Prize of 1962.",
+   "Ramachandran and Kartha 1954. The Ramachandran plot of 1963 with Ramakrishnan and Sasisekharan.",
+   "Carvone mirror forms: spearmint and caraway. Dyson 1938, Turin 1996, the fruit fly test (2011) and the 2015 test on human receptors. Humans about 400 kinds of smell receptor, dogs about twice as many.",
+   "Barthlott and Neinhuis 1997. The Bhagavad Gita's lotus leaf comparison (commonly cited as 5.10): no verse number is given in the card.",
+   "Vaisheshika pairs and triads. The Tattvartha Sutra, chapter 5, on smooth and rough qualities as the cause of binding (sutra number differs between versions), and its date range.",
+   "The report that Democritus pictured atoms with hooks.",
+   "IUPAC 2011 definition of the hydrogen bond, with E. Arunan of IISc Bengaluru as chair. Coulson's remark on the bond as an invented idea (paraphrased).",
+   "Water densest at about 4 degrees Celsius. Ice about 9 per cent less dense.",
+   "Nilsson and Pettersson's two-structure view and Röntgen 1892. Benveniste 1988 and the Nature team. Polywater and Deryagin's 1973 retraction.",
+   "Agnes Pockels: start of her work about 1880, letter to Rayleigh and publication in Nature in 1891, and that she was barred from university study.",
+   "Tao Te Ching 78, Tirukkural 20 and the Indra's net image: check the paraphrases against a translation.",
+   "Pangong Tso freezes over in winter and holds fish. If unsure, replace with 'a high Himalayan lake'.",
+   "DNA strands part at about 90 degrees Celsius. Human DNA about 3 billion base pairs."
+  ],
+  "flashcard_words": [
+   "molecule", "atom", "formula", "bond", "electron", "charge", "repel", "attract", "electron pair", "lone pair", "tetrahedron", "methane", "ammonia", "carbon dioxide", "electronegativity", "polar bond", "polar molecule", "non-polar", "hydrogen bond", "cohesion", "surface tension", "adhesion", "capillary action", "boiling point", "density", "dispersion force", "van der Waals forces", "pond skater", "gecko", "soap molecule", "DNA", "base pair", "helix", "protein", "amino acid", "unfold", "collagen", "receptor", "mirror image", "paramanu", "quantum mechanics", "IUPAC"
+  ]
+ }
+}

@@ -1,0 +1,677 @@
+{
+ "id": "sci.life-chemistry.enzymes.L5",
+ "title": "Enzymes: how life's helpers lower the hill, why heat unfolds them, and how they make tea, cheese and clean clothes",
+ "level": 5,
+ "summary": {
+  "text": "A cut apple turns brown on the plate in twenty minutes, and a whole apple stays pale for weeks. What started working when the knife went in? In this lesson you test apple slices in air, in lemon juice, in the fridge and after a dip in just-boiled water, and you find the difference between an enzyme who is resting and an enzyme who is ruined. Then you follow enzymes from the energy hill they lower inside every cell to hot springs, tea factories, cheese vats and washing powder.",
+  "art": "Four apple slices on a steel plate, one brown, one pale with a lemon beside it, one on a fridge shelf and one beside a steel tumbler of hot water, with a girl noting the time."
+ },
+ "intro": {
+  "hook": "Sugar can sit in a steel dabba for years and nothing happens to the sugar. Eat a spoonful, and within minutes your cells have taken that sugar apart. Your body is not hotter than a summer kitchen shelf. So what is different inside you?",
+  "text": "Inside every living cell there are helpers called enzymes. An enzyme is a molecule made by a cell who speeds up one chemical change and is not used up by the work. An earlier lesson met one enzyme, the amylase in saliva. This lesson asks the next questions. Why are the changes so slow without help? How does a helper speed a change without pushing? Why does heat ruin an enzyme when cold does not? And how did people learn to borrow enzymes for tea, cheese and washing?",
+  "art": "A dabba of sugar on a shelf with a calendar showing years passing, beside a child eating a spoonful of sugar with a clock showing minutes."
+ },
+ "outcomes": [
+  "I can explain why many chemical changes are slow, using the picture of an energy hill.",
+  "I can say what a catalyst is, and that an enzyme is a catalyst made by a living cell.",
+  "I can explain that an enzyme speeds a change that could already happen, and works in both directions.",
+  "I can tell the difference between an enzyme slowed by cold and an enzyme unfolded by heat, and test it with apple slices.",
+  "I can say why many enzymes need a mineral or a vitamin, and how a cell switches an enzyme on and off.",
+  "I can explain how enzymes are used to make tea, cheese and washing powder, and why heat matters in each.",
+  "I can give two questions about enzymes that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "A living cell is busy with thousands of chemical reactions",
+   "status": "defined",
+   "definition": "A chemical reaction is a change in which molecules are taken apart or joined, so that new substances form. A living cell runs thousands of different reactions at the same time.",
+   "description": "Milk turning to curd is a chemical reaction. So is iron rusting. In each, the atoms are rearranged and a new substance appears. A living cell does this all day. A cell in your liver takes sugar apart, builds fats, joins amino acids into proteins and breaks down old parts for reuse. Each of these is a chain of small reactions, one step after another. A single bacterium, far too small to see, runs more than a thousand kinds of reaction. Almost every one of those steps has an enzyme of its own.",
+   "examples": [
+    "A moong seed on wet cotton turns stored starch into sugar, and sugar into a root and a shoot.",
+    "A curd bacterium changes milk sugar into the sour acid that sets the curd.",
+    "A leaf of a tulsi plant builds sugar from air and water in more than ten steps."
+   ],
+   "perspectives": [],
+   "one_view": "That cells run thousands of reactions is measured and agreed. The different views come with the questions of how and why, in the cards that follow.",
+   "art": "A round cell drawn like a busy kitchen map, with many small arrows turning one shape into another along several paths.",
+   "context": "This card says what a chemical reaction is and shows how many of them one cell runs."
+  },
+  {
+   "concept": "Left alone, most of these reactions would be far too slow for life",
+   "status": "defined",
+   "definition": "Many reactions that give out energy still happen very slowly, or not at all in a lifetime, unless something starts them.",
+   "description": "Paper can burn, and yet a notebook does not burst into flame on the shelf. Sugar can be taken apart to give energy, and yet sugar in a dabba stays sugar for years. The change is possible, but nothing starts it. Inside a cell the same reactions must finish in a fraction of a second. The chemist Richard Wolfenden measured how slow some of life's reactions are without help. One step that cells use to build DNA would take about 7.8 crore years to get half done. Inside a cell, that step takes less than a second.",
+   "examples": [
+    "A sealed packet of rice flour stays starch for months. In your mouth, starch begins to change in seconds.",
+    "A wooden door could burn, but stands for a hundred years unless a flame starts it."
+   ],
+   "perspectives": [],
+   "one_view": "These speeds have been measured in laboratories. There is one honest view of the measurements.",
+   "art": "A notebook on a shelf with cobwebs and a matchbox beside it, unlit, next to a clock face showing years.",
+   "context": "This card shows that a change can be possible and still not happen, which is the problem every cell must solve."
+  },
+  {
+   "concept": "Why so slow: molecules must first get over an energy hill",
+   "status": "defined",
+   "definition": "The activation energy of a reaction is the energy that molecules need before they can begin to change. Chemists picture it as a hill between the starting molecules and the new ones.",
+   "description": "Think of a ball resting in a hollow at the top of a slope. The ball would roll down if only someone lifted the ball over the rim first. Molecules are like this. Before old bonds between atoms can break and new ones form, the molecules must be bumped hard enough or bent far enough. That first push is called the activation energy. The Swedish chemist Svante Arrhenius gave it this name in 1889. Heating is one way over the hill, because hot molecules move faster and bump harder. That is why we cook. But a living body cannot heat itself to the heat of a stove.",
+   "examples": [
+    "A match needs one hard strike. After that, the burning keeps itself going.",
+    "Raw dal in water stays hard for hours. On the stove, the heat carries the molecules over the hill and the dal softens in minutes."
+   ],
+   "perspectives": [
+    {
+     "who": "Svante Arrhenius and chemists since 1889",
+     "explanation": "The hill is a picture of a measured number. For each reaction, chemists can measure how much faster it goes when heated, and from that work out the height of the hill."
+    },
+    {
+     "who": "Physicists who study single molecules",
+     "explanation": "Nobody has seen a hill. What exists is a crowd of jiggling molecules, and at any moment only a few of them move fast enough to react. The hill is a way of counting those few."
+    }
+   ],
+   "art": "A ball in a small hollow at the top of a hill with a dotted arrow showing the lift over the rim and the long roll down.",
+   "context": "This card gives the reason reactions are slow: a first push of energy is needed, pictured as a hill."
+  },
+  {
+   "concept": "A catalyst lowers the hill and is not used up, and enzymes are the catalysts of life",
+   "status": "defined",
+   "definition": "A catalyst is a substance that makes a reaction go faster and is unchanged at the end. An enzyme is a catalyst made by a living cell. Nearly all enzymes are proteins.",
+   "description": "There is a second way to get over a hill: make the hill lower. A catalyst does this. A catalyst offers the molecules an easier path, and comes out unchanged, ready to work again. The word was coined by the Swedish chemist Jöns Jacob Berzelius in 1835. Not all catalysts are alive or made by life. The exhaust pipe of a car holds a little platinum, which helps poisonous gases change into safer ones. Enzymes are the catalysts that cells build for themselves. They work at body heat, in water, and each one handles one kind of reaction.",
+   "examples": [
+    "The enzyme carbonic anhydrase in your red blood cells handles up to about 10 lakh molecules of carbon dioxide each second.",
+    "The platinum in a car's exhaust lasts for years, because the reactions do not consume the platinum."
+   ],
+   "perspectives": [],
+   "one_view": "What a catalyst does is defined and measured. How enzymes manage to be so good at it is argued over, and that argument has its own card later.",
+   "art": "Two hills side by side, a tall one and a low one, with the same ball rolling easily over the low hill beside a small folded enzyme.",
+   "context": "This card names the helper: a catalyst lowers the energy hill, and an enzyme is a catalyst that a cell makes."
+  },
+  {
+   "concept": "How an enzyme lowers the hill: by holding the molecule in a pocket in just the right way",
+   "status": "defined",
+   "definition": "The substrate is the molecule an enzyme works on. The active site is the pocket in the enzyme where the substrate is held. The product is what comes out.",
+   "description": "An enzyme has a small pocket called the active site. The molecule to be changed is called the substrate, and the substrate settles into the pocket. There the enzyme does three things that loose molecules in water rarely manage. They hold two molecules close together, facing the right way. They bend the substrate a little, so that a bond is already strained. And they place a few of their own atoms exactly where they can help a bond break. Then the new molecule, the product, leaves, and the pocket is free. The enzyme adds no energy. They only make the path easier.",
+   "examples": [
+    "To snap a dry twig you bend it first. The bending does part of the work before the snap.",
+    "Two people trying to shake hands in a crowded Chennai local train manage it sooner if a friend stands them face to face."
+   ],
+   "perspectives": [
+    {
+     "who": "Emil Fischer, in 1894",
+     "explanation": "The substrate fits the enzyme as a key fits a lock. This explained why each enzyme handles one kind of molecule."
+    },
+    {
+     "who": "Linus Pauling, in 1946",
+     "explanation": "The pocket fits best a half-changed substrate, caught midway over the hill. By holding that strained shape, the enzyme makes it easier to reach. Most biochemists accept this today."
+    }
+   ],
+   "art": "A folded enzyme with a pocket, a substrate molecule bent slightly inside it, and two product pieces drifting away.",
+   "context": "This card explains the trick itself: an enzyme holds and bends the molecule so that less of a push is needed."
+  },
+  {
+   "concept": "An enzyme cannot make an impossible change happen, and the same enzyme works in both directions",
+   "status": "defined",
+   "definition": "An enzyme speeds up a reaction that could happen anyway. The enzyme speeds the forward change and the backward change alike, and does not decide which way the reaction ends up going.",
+   "description": "Lowering a hill helps travellers from both sides. So an enzyme speeds a reaction forwards and backwards. Which way most molecules go depends on what is plentiful. Carbonic anhydrase shows this. In your muscles there is a lot of carbon dioxide, and the enzyme joins carbon dioxide to water so that blood can carry it. In your lungs the carbon dioxide can escape into the air, and the same enzyme runs the reaction backwards to release it. An enzyme also cannot force a change that would need energy from nowhere. Enzymes are helpers, and the reaction must be possible first.",
+   "examples": [
+    "A ferry at Alappuzha carries people both ways across the backwater. Which bank fills up depends on where people want to go, and the boat does not choose.",
+    "No enzyme can turn water into petrol, because that change needs a large supply of energy from outside."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from what a catalyst is, and every measurement agrees. A lesson on reactions that go both ways takes the idea of balance further.",
+   "art": "One low hill with small figures walking over it in both directions, and the same enzyme drawn at the top.",
+   "context": "This card sets the limit on what an enzyme can do: speed up a possible change, in either direction."
+  },
+  {
+   "concept": "An enzyme's pocket exists only because a long chain is folded and held by weak bonds",
+   "status": "defined",
+   "definition": "An enzyme is a chain of hundreds of amino acids, folded into one exact shape. The fold is held mostly by many weak bonds, each easy to break.",
+   "description": "An enzyme begins as a long chain of small units called amino acids, like beads on a thread. The chain then folds into a tight, exact ball. The pocket is made of beads that sit far apart on the chain and are brought together by the folding. What holds the fold? Mostly weak bonds, each much weaker than the bonds along the chain. There are hundreds of them, and together they hold. This matters for two reasons. Weak bonds let the enzyme flex as they work. And weak bonds can be shaken loose, which is what happens when an enzyme is heated.",
+   "examples": [
+    "A kolam is one line of rice flour. The pattern is in how the line is laid, and a breeze can undo it without removing any flour.",
+    "A folded paper boat holds water in its hollow. Unfold the same sheet, and there is no hollow left."
+   ],
+   "perspectives": [],
+   "one_view": "The folded shapes of thousands of enzymes have been mapped atom by atom with X-rays. There is one honest view of what holds them.",
+   "art": "A string of coloured beads on the left and the same string folded into a ball with a pocket on the right, three far-apart beads meeting at the pocket.",
+   "context": "This card shows where the pocket comes from: a folded chain, held in shape by many weak bonds."
+  },
+  {
+   "concept": "Heat first speeds an enzyme up, then unfolds the chain, and an unfolded enzyme cannot work",
+   "status": "defined",
+   "definition": "To denature a protein is to unfold the chain so that the shape is lost. A denatured enzyme has every atom still in place along the chain and no working pocket.",
+   "description": "Heat makes every molecule jiggle faster. At first that helps: substrates find the pocket sooner, and the enzyme works faster. But the jiggling also tugs at the weak bonds holding the fold. Past a certain heat, they let go. The chain opens out and tangles with others. This is called denaturing. Most enzymes in a human body work best near 37 degrees Celsius and begin to unfold a little above 40. You can see denaturing in a kitchen. Clear egg white turns solid white at about 60 degrees Celsius, because the proteins have unfolded and tangled. Cooling does not make egg white clear again.",
+   "examples": [
+    "Milk for curd must cool until it feels only slightly hot before the spoon of old curd goes in. Hotter milk would unfold the enzymes of the curd bacteria.",
+    "Doctors take a fever above about 40 degrees Celsius seriously, partly because some of the body's proteins start to lose their shape."
+   ],
+   "perspectives": [
+    {
+     "who": "Hsien Wu, a biochemist in Peking, in 1931",
+     "explanation": "Wu proposed that denaturing is an unfolding of the chain, with nothing added or removed. His paper was printed in a Chinese journal and was little read abroad for years. Later work showed he was right."
+    },
+    {
+     "who": "Christian Anfinsen, in experiments from the 1950s",
+     "explanation": "Unfolding is not always the end. Anfinsen unfolded one small enzyme gently in a test tube, and the chain folded back by itself and worked again. In a cooked egg the chains are too tangled for that."
+    }
+   ],
+   "art": "A thermometer rising beside three drawings of the same enzyme: folded and slow, folded and fast, then an open tangled chain.",
+   "context": "This card explains why heat ruins enzymes: the weak bonds let go and the pocket is lost."
+  },
+  {
+   "concept": "Cold and dryness only slow enzymes down: a resting enzyme is not a ruined one",
+   "status": "defined",
+   "definition": "In the cold, molecules move slowly, so enzymes work slowly, and their fold stays whole. Without water, enzymes cannot work at all, and many keep their fold.",
+   "description": "Cooling does the opposite of heating. The molecules jiggle less, substrates reach the pocket less often, and the work slows. But the weak bonds are not shaken, so the fold stays whole. Bring back the heat of the room and the enzyme works as before. That is why a fridge keeps food longer and does not keep it for ever. Dryness also stops enzymes, because substrates need water to move in. A dry ragi grain can wait in a sack for a year with enzymes folded and still. Add water, and within hours they are at work, turning stored starch into food for the sprout.",
+   "examples": [
+    "Idli batter rises overnight on a Madurai kitchen counter in May, and barely rises in the fridge. Taken out, the batter starts rising again.",
+    "Frozen peas are dipped in very hot water at the factory before freezing. The heat unfolds the peas' enzymes, which would otherwise slowly spoil the colour and taste even in the freezer."
+   ],
+   "perspectives": [],
+   "one_view": "The difference between slowing and unfolding is measured and agreed. You can test it yourself with apple slices.",
+   "art": "Two panels: an enzyme folded and still inside a snowflake outline, then the same enzyme at work in a sun outline, with an arrow marked 'back to room heat'.",
+   "context": "This card separates two things that look alike from outside: an enzyme stopped by cold or dryness, and an enzyme unfolded by heat."
+  },
+  {
+   "concept": "The heat that ruins one enzyme suits another: beings in hot springs have enzymes that stay folded",
+   "status": "defined",
+   "definition": "Each enzyme has a range of heat in which the fold holds. The range depends on where the being who makes that enzyme lives.",
+   "description": "There is no single temperature at which all enzymes unfold. In 1966 Thomas Brock and his student Hudson Freeze took samples from a hot spring in Yellowstone, in the United States. Most scientists then thought nothing could live in such heat. They found a bacterium, later named Thermus aquaticus, thriving at about 70 degrees Celsius. Their enzymes have extra bonds that hold the fold. One of these enzymes, who copies DNA, keeps working after being heated close to boiling. Laboratories all over the world now use that enzyme to copy DNA, for example in tests for infections. Microbes with heat-holding enzymes also live in India's hot springs, such as Manikaran in Himachal Pradesh.",
+   "examples": [
+    "Fish in the icy sea around Antarctica have enzymes that work near 0 degrees Celsius and unfold at a heat we would call mild.",
+    "The enzymes in your own cells suit 37 degrees Celsius, the heat your body keeps."
+   ],
+   "perspectives": [],
+   "one_view": "These temperature ranges are measured facts. They show that 'too hot' always means too hot for one particular fold.",
+   "art": "A steaming hot spring with tiny rod-shaped bacteria in a zoom circle, and beside it a thermometer marked 37, 70 and 100.",
+   "context": "This card pushes against the idea that heat ruins all enzymes at one temperature, using the bacteria of hot springs."
+  },
+  {
+   "concept": "Many enzymes need a small partner: a mineral atom or a piece made from a vitamin",
+   "status": "defined",
+   "definition": "A cofactor is a small helper that an enzyme needs in or near the pocket in order to work. Some cofactors are metal atoms. Others are small molecules that the body makes from vitamins.",
+   "description": "The twenty kinds of amino acid cannot do every job. So many enzymes hold a small partner in the pocket. Carbonic anhydrase holds one atom of zinc, and the zinc does the key step. The enzyme who browns a cut apple holds copper. Hundreds of human enzymes need zinc, and many others need iron or magnesium. Other enzymes need a small molecule made from a vitamin. This explains an old puzzle. The body needs only a few thousandths of a gram of most vitamins and minerals each day. A tiny amount is enough because each partner, like the enzyme, is used again and again.",
+   "examples": [
+    "Vitamin B1, found in the outer layers of rice, becomes a partner for enzymes that take sugar apart. People who ate only polished white rice used to fall ill with beriberi for lack of it.",
+    "A handful of groundnuts or a bowl of ragi supplies zinc and magnesium for hundreds of kinds of enzyme."
+   ],
+   "perspectives": [],
+   "one_view": "Which enzymes need which partners has been worked out one by one. A lesson on a balanced diet says which foods carry them.",
+   "art": "An enzyme pocket with a small shining metal atom sitting inside it, and a tiny pile of grains and nuts beside a scale showing a very small weight.",
+   "context": "This card explains why enzymes need minerals and vitamins, and why such small amounts are enough."
+  },
+  {
+   "concept": "A cell switches enzymes on and off, so that nothing is made when enough is there",
+   "status": "defined",
+   "definition": "In feedback control, the final product of a chain of reactions slows the first enzyme of that chain. When the product runs low, the enzyme speeds up again.",
+   "description": "An enzyme who never stopped would waste the cell's supplies. So cells control them. One common way was found in bacteria in the 1950s, by researchers including Edwin Umbarger. A chain of five enzymes makes an amino acid, step by step. When enough of that amino acid has built up, some of it settles into a second spot on the first enzyme of the chain. That changes the enzyme's shape slightly, and the pocket stops working. When the amino acid is used up, the spot empties and the chain runs again. The cell senses how much there is and adjusts, moment by moment.",
+   "examples": [
+    "The float valve in a rooftop water tank closes the pipe when the tank is full and opens it when the level drops.",
+    "Some enzymes that digest protein are made in a locked form and unlocked only inside the gut, so that they do not digest the cells that made them."
+   ],
+   "perspectives": [
+    {
+     "who": "Most biochemists",
+     "explanation": "This is an automatic chemical loop. The product fits a spot on the enzyme, and no choice is involved."
+    },
+    {
+     "who": "Biologists such as James Shapiro, who study how cells respond",
+     "explanation": "A cell that measures its own supplies and changes what it does is sensing and deciding, in the plain meaning of those words. The chemistry is how the deciding is done."
+    }
+   ],
+   "art": "A chain of five enzymes passing a molecule along, with the last product looping back to sit on the first enzyme like a hand on a tap.",
+   "context": "This card shows that enzymes are not always on: the cell controls them, often by letting the product slow its own making."
+  },
+  {
+   "concept": "People make different enzymes in different amounts, as with lactase and milk",
+   "status": "defined",
+   "definition": "Lactase is the enzyme who cuts lactose, the sugar in milk. All human babies make lactase. Most adults in the world make much less.",
+   "description": "Milk contains a sugar called lactose. The enzyme lactase, made in the small intestine, cuts lactose into two smaller sugars the body can take in. Baby mammals make plenty of lactase, because they live on milk. After weaning, most mammals make far less. About two in three adult humans follow this usual pattern, and a glass of milk may give them gas or a stomach ache. Some groups of people keep making lactase all their lives. Studies in India find this more often in the north-west and less often in the south and east. Neither pattern is a fault. They are two ways a body can be.",
+   "examples": [
+    "Curd and buttermilk are often easier on the stomach than milk, because the bacteria who made them have already cut much of the lactose.",
+    "A grown cat or a grown dog usually makes little lactase too, which is why milk can upset their stomachs."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors' older textbooks, which spoke of 'lactase deficiency'",
+     "explanation": "Making little lactase as an adult was written about as a disorder, because the first studies were done among northern Europeans, most of whom keep making it."
+    },
+    {
+     "who": "Researchers who study human variation, since the 1970s",
+     "explanation": "Making less lactase after childhood is the usual pattern for mammals and for most people. Keeping it is a newer change that spread among peoples who herded milk animals."
+    }
+   ],
+   "art": "Two tumblers, one of milk and one of buttermilk, with a zoom circle showing a lactase enzyme cutting a double sugar into two.",
+   "context": "This card shows that bodies differ in which enzymes they make, using lactase, and that a difference is not a fault."
+  },
+  {
+   "concept": "A cut apple browns because the knife lets an enzyme, their substrate and the air meet",
+   "status": "defined",
+   "definition": "Polyphenol oxidase is an enzyme in many plants who joins oxygen to certain plant molecules, and the products are brown.",
+   "description": "In a whole apple, an enzyme called polyphenol oxidase sits in one compartment of each cell. The molecules they work on sit in another. Oxygen is outside the skin. A knife or a bite breaks the cells open, and all three meet. Within minutes brown products form. Each condition matters. Under water there is little oxygen, and browning slows. Lemon juice is acid, and the acid changes the enzyme's shape enough to slow the pocket. Cold slows the work. Very hot water unfolds the enzyme for good. Many botanists think the brown layer helps a wounded plant by making the damaged spot harder for insects and fungi to eat.",
+   "examples": [
+    "Brinjal, raw banana and potato brown in the same way. Cooks in Kerala drop cut raw banana into water with a little buttermilk to keep the pieces pale.",
+    "A banana skin browns where it was bumped, because the bump broke cells without any knife."
+   ],
+   "perspectives": [],
+   "one_view": "The chemistry of browning is agreed. What the browning does for the plant is still studied, and the defence idea is the leading one.",
+   "art": "A zoom into an apple cell before and after cutting: enzyme and substrate in separate compartments, then mixed together with oxygen arriving.",
+   "context": "This card explains the apple test: browning needs an enzyme, a substrate and oxygen together, and each can be held back."
+  },
+  {
+   "concept": "People used enzymes for thousands of years before anyone had a word for them",
+   "status": "defined",
+   "definition": "The word enzyme was coined by Wilhelm Kühne in 1877 from Greek words meaning 'in yeast'. Long before that, people in many places kept and passed on starters whose enzymes did work for them.",
+   "description": "Nobody saw an enzyme until the twentieth century. Yet people have used them for a very long time. They saved a spoon of old curd, a piece of old dough or a dried cake of starter, and added it to the next batch. The Arthashastra, a book on running a kingdom written in India about two thousand years ago, describes a ferment starter called kinva, made from pulses and rice. In Sikkim and Darjeeling, families still make dry starter cakes called marcha to turn cooked millet into a drink. In 1833 the French chemists Anselme Payen and Jean-François Persoz took a powder from sprouted barley that turned starch into sugar. Boiling the powder ended its power.",
+   "examples": [
+    "A dosa batter starter passed between neighbours in Mysuru carries living microbes and their enzymes from kitchen to kitchen.",
+    "Ragi is sprouted, dried and ground into malt for children, because the sprouting grain's enzymes have already cut much of the starch."
+   ],
+   "perspectives": [
+    {
+     "who": "Brewers, bakers and cooks across Asia and Africa",
+     "explanation": "The knowledge was practical and exact: how much starter, how hot, how long. It worked without any theory of what the starter held."
+    },
+    {
+     "who": "Nineteenth-century chemists in Europe",
+     "explanation": "They wanted to know what in the starter did the work, and whether it could be separated from the living cells. That search gave the word enzyme."
+    }
+   ],
+   "art": "A row of starters from different places: a bowl of curd, a round dry marcha cake, a lump of dough and a pile of sprouted ragi.",
+   "context": "This card shows that using enzymes is very old knowledge, and tells where the word comes from."
+  },
+  {
+   "concept": "Black tea and green tea come from the same leaf: the difference is when heat stops the enzymes",
+   "status": "defined",
+   "definition": "In making black tea, the leaf's own browning enzymes are allowed to work for a time and are then stopped by heat. In making green tea, heat stops them at the very start.",
+   "description": "Tea makers use the denaturing of enzymes with great skill. For black tea, the plucked leaves are left to wilt and are then rolled or cut. This breaks the cells, and the browning enzymes meet their substrates and the air, as in a cut apple. Over an hour or two the leaf turns coppery and the taste deepens. Then the leaf is dried with hot air, which unfolds the enzymes and fixes the tea. For green tea, the fresh leaves are steamed or heated in a pan first. The enzymes are unfolded before they can brown anything, so the leaf stays green.",
+   "examples": [
+    "A tea factory in Coonoor in the Nilgiris or in Jorhat in Assam times the browning stage by the smell and colour of the leaf.",
+    "Tea traders call the browning stage 'fermentation', but no microbes are needed for it. The leaf's own enzymes do the work."
+   ],
+   "perspectives": [],
+   "one_view": "The steps of tea making and the enzymes involved are well studied. There is one honest account of them.",
+   "art": "Two paths from one tea bush: one through rolling, browning and hot drying to dark tea, the other through steaming straight away to green tea.",
+   "context": "This card shows people using heat on purpose, to let an enzyme work for a chosen time and then stop."
+  },
+  {
+   "concept": "Cheese-making uses an enzyme who makes one exact cut in milk protein",
+   "status": "defined",
+   "definition": "Rennet is a mixture used to set milk for cheese. The main enzyme in rennet is chymosin, who cuts one protein on the surface of the tiny protein balls in milk, so that the balls stick together.",
+   "description": "Milk protein floats as tiny balls. Each ball has a coat that keeps the balls apart. The enzyme chymosin snips that coat at one exact spot. The balls then cling together and the milk sets into a soft solid. Chymosin was first taken from the stomachs of calves, who use the enzyme to hold milk in the stomach longer. Many families in India do not eat that. People long ago found plant sources too. In parts of north-west India, the berries of a shrub called paneer doda are soaked to set milk. Since 1990, chymosin has also been made by microbes who were given the gene for it. Paneer itself is different. Paneer is set with lemon juice or vinegar, and no enzyme is used.",
+   "examples": [
+    "Cheese sold in India with a green dot is made with chymosin from microbes or plants.",
+    "A cheese maker warms the milk only to about body heat before adding rennet, because hotter milk would unfold the chymosin."
+   ],
+   "perspectives": [
+    {
+     "who": "Cheese makers who keep to calf rennet",
+     "explanation": "Calf rennet holds a second enzyme as well, and some makers say old cheeses ripen with a fuller taste because of it."
+    },
+    {
+     "who": "Makers who use chymosin from microbes",
+     "explanation": "The enzyme is the same molecule, no calf is killed for it, and the supply is steady. More than half the world's cheese is now made this way."
+    }
+   ],
+   "art": "A zoom into milk showing small protein balls with fuzzy coats, a scissor-like enzyme trimming a coat, and the balls clumping together.",
+   "context": "This card explains how an enzyme sets milk into cheese, and how that differs from making paneer with acid."
+  },
+  {
+   "concept": "Raw papaya and fresh pineapple hold enzymes who cut proteins, until cooking unfolds them",
+   "status": "defined",
+   "definition": "A protease is an enzyme who cuts proteins into shorter pieces. Papain in raw papaya and bromelain in pineapple are proteases.",
+   "description": "Some plants make strong protein-cutting enzymes, called proteases. The milky sap of raw papaya holds papain. Pineapple holds bromelain. Cooks have long used both. A paste of raw papaya rubbed on tough meat cuts some of the long protein fibres, and the meat cooks soft. In Rajasthan a small wild melon called kachri is used in the same way. Heat changes everything. Fresh pineapple stirred into a setting jelly made from gelatin, which is a protein, keeps the jelly runny, because bromelain cuts the gelatin. Tinned pineapple lets the jelly set. The tin was heated at the factory, and the bromelain is unfolded.",
+   "examples": [
+    "Papain is dried into a powder and sold as meat tenderiser.",
+    "Many botanists think these enzymes protect the plant, because the sap damages the gut of insects who bite the fruit or leaf."
+   ],
+   "perspectives": [],
+   "one_view": "What papain and bromelain do, and that heat stops them, is measured and agreed.",
+   "art": "A raw green papaya with drops of white sap, a pineapple, and two bowls of jelly, one set firm and one runny.",
+   "context": "This card gives a kitchen case of enzymes cutting protein, and of heat ending their work."
+  },
+  {
+   "concept": "Washing powder holds enzymes from bacteria, which is why cooler water can clean better",
+   "status": "defined",
+   "definition": "Many washing powders contain enzymes made by bacteria: proteases who cut protein stains, lipases who cut fats and amylases who cut starch.",
+   "description": "Stains from food, sweat and blood are mostly proteins, fats and starch. Soap lifts them slowly. Enzymes cut them into small pieces that rinse away. In 1913 the German chemist Otto Röhm patented a washing soak that used enzymes from the pancreas of animals. It worked poorly in soapy water. In the 1960s a Danish company began growing bacteria whose proteases stay folded in soapy water. Today most washing powders hold several enzymes. They work well at 30 to 40 degrees Celsius. Very hot water can unfold them. So enzyme powders let people wash in cool water, which saves the electricity or fuel used for heating it.",
+   "examples": [
+    "Packets of enzyme powder often say not to use them on silk or wool. Silk and wool are proteins, and a protease slowly cuts their fibres.",
+    "Factories now coat the enzymes in tiny grains. In the 1960s, workers who breathed enzyme dust developed allergies, and the coating stopped that."
+   ],
+   "perspectives": [],
+   "one_view": "How washing enzymes work is agreed. Read the packet with a grown-up, and keep all washing powder away from eyes and mouths.",
+   "art": "A shirt with a food stain in a bucket of cool water, and a zoom circle showing scissor-like enzymes cutting a long stain molecule into short pieces.",
+   "context": "This card explains what enzymes do in washing powder, and why hot water is not always the better choice."
+  },
+  {
+   "concept": "People cannot yet design an enzyme as good as a natural one, so they breed them",
+   "status": "idea",
+   "definition": "Directed evolution is a way of improving an enzyme by making many slightly changed copies, testing them, keeping the best and repeating.",
+   "description": "Engineers would like to design new enzymes on paper, for jobs no natural enzyme does. The fold of a chain is so hard to predict that this mostly fails. In 1993 the American engineer Frances Arnold tried another way. She made thousands of copies of one enzyme's gene, each with small random changes. She tested the enzymes, kept the best one and repeated the rounds. After a few rounds the enzyme worked far better in a harsh liquid. She shared the Nobel Prize in Chemistry in 2018. Since about 2020, computer programs have designed some new enzymes from nothing. So far these are much slower than nature's.",
+   "examples": [
+    "In 2016 a team in Japan led by Kohei Yoshida reported a bacterium, found near a bottle recycling site, whose enzymes slowly cut the plastic of drink bottles. Laboratories are now breeding faster versions.",
+    "Enzymes bred in this way are used to make some medicines with fewer waste chemicals."
+   ],
+   "perspectives": [
+    {
+     "who": "Frances Arnold and engineers who breed enzymes",
+     "explanation": "We do not understand enzymes well enough to design them, and we do not need to. Change, test and select works without full understanding."
+    },
+    {
+     "who": "Researchers who design proteins by computer, such as the group of David Baker",
+     "explanation": "Breeding can only improve what already exists. To make enzymes for wholly new reactions, we must learn to design them, and the first results show it can be done."
+    }
+   ],
+   "art": "A flow of many slightly different enzymes passing through a sieve, with one kept and copied again into the next round.",
+   "context": "This card shows where our understanding stops: we can use and breed enzymes far better than we can design them."
+  },
+  {
+   "concept": "Do enzymes use quantum tunnelling? Scientists disagree about how much it matters",
+   "status": "debated",
+   "definition": "Quantum tunnelling is a measured effect in which a very light particle, such as a hydrogen nucleus, passes through an energy hill without going over the top.",
+   "description": "The hill picture has a twist. Very small particles do not behave like balls. A hydrogen nucleus can sometimes pass through a low hill without climbing over, an effect called tunnelling. It is well measured in physics. Since 1989, experiments by researchers such as Judith Klinman have shown that hydrogen does tunnel inside some enzymes. The argument is about what this means. One side says enzymes are shaped to help tunnelling, and gain speed from it. The other side says tunnelling happens in the same reaction without the enzyme too, so it explains little of the enzyme's speed. This says nothing about minds. Tunnelling is physics, and it does not prove anything about consciousness.",
+   "examples": [
+    "When ordinary hydrogen in a substrate is swapped for a heavier kind of hydrogen, some enzyme reactions slow far more than the hill picture predicts. That is the main sign of tunnelling."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers such as Judith Klinman and Nigel Scrutton",
+     "explanation": "The enzyme's own small movements squeeze the two sides together at the right moment, and this makes tunnelling far more likely. The motion of the protein is part of the catalyst."
+    },
+    {
+     "who": "Researchers such as Arieh Warshel",
+     "explanation": "Computer models find about the same amount of tunnelling with and without the enzyme. The enzyme's speed comes mainly from the electric charges in the pocket, placed to steady the half-changed substrate."
+    }
+   ],
+   "art": "A hill with a faint dotted path going straight through its middle and a tiny particle halfway along the path.",
+   "context": "This card gives an open argument among scientists about one source of an enzyme's speed."
+  },
+  {
+   "concept": "An enzyme does life's work, yet nobody can say whether one enzyme is alive, because 'life' has no final definition",
+   "status": "idea",
+   "definition": "Science has working definitions of life and no final one. An enzyme works the same way inside a cell and in a bowl, which is one reason the edge of 'alive' is hard to draw.",
+   "description": "The enzymes in a cut apple keep working after the apple has left the tree. Washing powder enzymes work years after the bacteria who made them are gone. Is an enzyme alive? Most biologists say no. One enzyme cannot feed, grow or make another enzyme. But then where does life begin? A cell is thousands of kinds of molecule, none of them called alive alone, working together. Scientists use the word life every day and have no agreed definition of it. One working definition, used by NASA, is a chemical system that keeps itself going and can evolve. What do you think should count as alive? What test would you use?",
+   "examples": [
+    "A dry seed shows no activity for years and then sprouts. Was the seed alive during the wait?",
+    "A virus has enzymes and no way to use them without entering a cell."
+   ],
+   "perspectives": [
+    {
+     "who": "Most biologists today",
+     "explanation": "Life belongs to whole cells. An enzyme is a part, as a wheel is part of a cycle and is not a small cycle."
+    },
+    {
+     "who": "Vitalists of the nineteenth century, including Louis Pasteur for a time",
+     "explanation": "The work of fermenting could be done only by whole living cells, through a force special to life. Yeast juice without cells was later shown to ferment sugar, and this view was given up."
+    },
+    {
+     "who": "Thinkers in many Indian traditions",
+     "explanation": "Consciousness is the ground of everything, and the line between living and non-living is one that people draw for convenience. On this view the question is not where life starts but why we expect a sharp start."
+    }
+   ],
+   "art": "A line of drawings from a single enzyme to a virus, a dry seed, a bacterium and a tree, with a question mark moving along the line.",
+   "context": "This card says honestly where the science runs out: the word life has no final definition, and enzymes sit near its edge."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The speed of an enzyme's work rises as more substrate is supplied, and then levels off at a top speed.",
+   "evidence": "In 1913 Leonor Michaelis and the Canadian doctor Maud Menten, working in Berlin, measured an enzyme who cuts table sugar. With more sugar the reaction went faster, up to a limit at which every enzyme was busy all the time. Their equation is still used in every laboratory that studies enzymes."
+  },
+  {
+   "text": "The order of amino acids in the chain is enough to decide how a small protein folds.",
+   "evidence": "Christian Anfinsen unfolded the enzyme ribonuclease in a test tube and removed the unfolding chemical. The chain refolded with nobody guiding it and worked again. He received the Nobel Prize in Chemistry in 1972 for this."
+  },
+  {
+   "text": "Enzymes can be locked onto a solid surface and used again and again in factories.",
+   "evidence": "Since the 1970s, factories have fixed enzymes to beads packed in tall columns. Sugar syrup or milk flows through and comes out changed, and the enzymes stay behind. Lactose-free milk is made in this way, with lactase."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The first catalysts of life were made of RNA, and protein enzymes came later.",
+   "who": "Carl Woese, Francis Crick and Leslie Orgel in the 1960s, and Walter Gilbert, who named the 'RNA world' in 1986",
+   "for": "Some RNA molecules act as catalysts, as Thomas Cech and Sidney Altman found in the early 1980s. The part of every cell that joins amino acids into proteins has RNA at its working centre.",
+   "against": "RNA is fragile and hard to make without enzymes. Some researchers think small proteins and RNA arose together, or that simple chemical cycles on mineral surfaces came first.",
+   "status": "debated",
+   "context": "This is about how enzymes began. Nobody was there, so scientists test what is chemically possible and argue from that."
+  },
+  {
+   "claim": "An enzyme's own tiny movements are a main cause of the speed of catalysis.",
+   "who": "Researchers such as Judith Klinman and Dorothee Kern",
+   "for": "Enzymes can be watched flexing at about the same rate at which they turn over substrate. Changing an amino acid far from the pocket can slow the enzyme by changing how they move.",
+   "against": "Researchers such as Arieh Warshel reply that the flexing only gets the enzyme into position. In their computer models, the speed comes from the fixed arrangement of electric charges in the pocket.",
+   "status": "debated",
+   "context": "Everyone agrees enzymes lower the energy hill. The argument is over which feature of the enzyme does most of the lowering."
+  },
+  {
+   "claim": "Eating raw food supplies 'live enzymes' that the body needs and cooking destroys.",
+   "who": "Edward Howell, in his book 'Enzyme Nutrition', 1985, and many raw-food writers since",
+   "for": "It is true that cooking unfolds the enzymes in food. Raw fruits and vegetables are good to eat for many other reasons.",
+   "against": "Food enzymes are proteins. Stomach acid unfolds most of them and the body's own proteases cut them up like any other protein. The body makes the enzymes for digestion itself. No careful study has shown a need for enzymes from food.",
+   "status": "rejected",
+   "context": "This claim is common in advertisements. It is here so that a family can see why scientists do not accept it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "An enzyme adds no energy and only speeds what could happen anyway. So is an enzyme doing something, or allowing something?",
+   "kind": "deep",
+   "hint": "Think about a person who opens a gate for a crowd. Then ask who moved."
+  },
+  {
+   "q": "A boiled enzyme has every atom of a fresh one and can do nothing. What was lost, if no stuff was lost?",
+   "kind": "deep",
+   "hint": "Compare a kolam before and after the wind. Ask what you would have to list to describe the kolam fully."
+  },
+  {
+   "q": "The browning enzyme and their substrate sit in the same apple cell for weeks without meeting. Is the cut apple doing something new, or something that was ready all along?",
+   "kind": "deep",
+   "hint": "Think about what the knife added, and what the knife only removed."
+  },
+  {
+   "q": "Most adults in the world make little lactase, yet books once called this a deficiency. Who decides which kind of body is the usual one?",
+   "kind": "big",
+   "hint": "Ask where the first studies were done, and who was counted."
+  },
+  {
+   "q": "Cooks made curd, tea and cheese for thousands of years without knowing about enzymes. Did they understand what they were doing?",
+   "kind": "big",
+   "hint": "Think about two kinds of knowing: knowing how to do a thing, and knowing why it works."
+  },
+  {
+   "q": "A cell slows an enzyme when enough product has been made. Is that a decision?",
+   "kind": "deep",
+   "hint": "Write down what you think a decision needs. Then check each item against the cell, and against yourself choosing a second idli."
+  },
+  {
+   "q": "We can breed a better enzyme without understanding why the new one is better. Is that science?",
+   "kind": "big",
+   "hint": "Compare it with how farmers bred better rice long before anyone knew about genes."
+  },
+  {
+   "q": "If a microbe's enzyme is made in a factory and sold in washing powder, whose work cleans the shirt?",
+   "kind": "big",
+   "hint": "List everyone and everything the cleaning depends on, living and not living."
+  },
+  {
+   "q": "Enzymes from a hot spring unfold at 95 degrees Celsius and yours unfold near 45. Is there any such thing as 'too hot', without saying for whom?",
+   "kind": "deep",
+   "hint": "Try to finish the sentence 'too hot for…' in three different ways."
+  }
+ ],
+ "story": {
+  "title": "Two Teas from One Bush",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a small tea factory near Coonoor in the Nilgiris, Tamil Nadu. The people and the factory are imagined. What is real: black and green tea come from the same plant, the browning is done by the leaf's own enzymes after the cells are broken, and heating the leaf stops it. That the browning helps a wounded leaf against insects is a leading idea among botanists and is not settled.",
+  "text": [
+   "The jeep climbed through cloud to the factory above Coonoor. Thenmozhi, who was ten, held a flask of sweet milk tea between her knees. Beside her sat Arul, who was eight and came from her class. Their teacher had sent them with one question each. Arul's was easy to say. 'Which bush is the green tea bush?'",
+   "Selvi akka met them at the gate. She had run the factory floor for eleven years. She laughed at the question, but kindly. 'Come and look.'",
+   "On the slope, the pluckers moved along rows that all looked the same. Selvi akka broke off a shoot, two leaves and a bud. 'This one bush gives black tea and green tea. The bush does not choose. We do, inside, with heat.'",
+   "'Heat makes it green?' asked Arul.",
+   "'Heat keeps it green,' she said. 'Rub the leaf hard between your palms. Both of you.'",
+   "They rubbed. The leaves went limp and wet. Selvi akka laid Thenmozhi's crushed leaf on a steel table. She dipped Arul's for a moment in a kettle that was steaming on the bench, then laid it beside the other. 'Now we go and see the rest. The leaves will answer while we are gone.'",
+   "Inside, long troughs of leaves were wilting in moving air. Machines with ribbed plates rolled them. Farther on, the rolled leaf lay in a thin layer, and the room smelled of fruit and cut grass. A woman lifted a handful and sniffed it, then held up three fingers to Selvi akka.",
+   "'Thirty more minutes,' said Selvi akka. 'Mary chechi's nose is our clock. The leaf is browning. We wait until the smell is right, and then the dryer stops it.'",
+   "'Who is browning the leaf?' asked Thenmozhi. That was her question from the teacher, though she had not understood it until now.",
+   "'Ask three people here and you will get three answers,' said Selvi akka. 'The owner says the factory makes the tea. Mary chechi says the air makes it, and she is not wrong, because without air nothing browns. I say the leaf does.'",
+   "'The leaf is plucked,' said Arul. 'The leaf is finished.'",
+   "'Is it?' She led them back to the steel table. Thenmozhi's leaf had turned the colour of a copper pot. Arul's dipped leaf was as green as before.",
+   "'Inside each cell of a leaf there are enzymes who can do this browning,' said Selvi akka. 'In a whole leaf they are kept in one little room, and what they work on is kept in another. Your palms broke the walls. So did our rolling machine. So does a caterpillar's jaw.'",
+   "'A caterpillar?' said Thenmozhi.",
+   "'The tea bush did not grow these enzymes for our cups. People who study plants think the browning makes a bitten leaf harder to eat. It is the leaf's answer to a wound. Nobody is fully sure. But the answer was ready in every cell before we came.'",
+   "Thenmozhi looked at the green leaf. 'And this one did not answer.'",
+   "'The kettle unfolded the enzymes. Everything they are made of is still in the leaf. Only their shape is gone, and with the shape, the work. That is green tea. For black tea we let the leaf answer for about ninety minutes, and then we do to the whole batch what I did to that one leaf.'",
+   "Arul frowned. 'So black tea is a wound.'",
+   "'Black tea is a wound answered, and stopped at the moment we like best,' said Selvi akka. 'Too soon and the tea is thin. Too late and it is flat. The enzymes do not know about that moment. Mary chechi does.'",
+   "On the way down, the cloud had lifted, and the rows of bushes shone. Thenmozhi unscrewed the flask and looked at the brown tea inside. A bush on a hill had made helpers against caterpillars. A woman with a good nose had timed them. A kettle had stopped them. Then someone had boiled the leaf again with milk and sugar in a kitchen in Coonoor, and none of that last boiling had mattered to the enzymes at all. They had been unfolded weeks ago.",
+   "'Arul,' she said, 'when the teacher asks who makes the tea, what will you say?'",
+   "Arul thought for the length of two bends in the road. 'I will ask her how many answers I am allowed.'"
+  ],
+  "epiphany": "The same leaf becomes two different teas, and the only difference is the moment at which heat unfolds the leaf's own enzymes. The browning was the leaf's response to being broken, ready in every cell. People did not invent the change. They learned when to stop it.",
+  "ask": [
+   "Selvi akka, Mary chechi and the owner each gave a different answer to 'who makes the tea?'. Which answer would you defend, and what would you say to the other two?",
+   "The leaf was plucked and rolled, and the enzymes kept working. When would you say the leaf stopped being alive?",
+   "The bush's enzymes brown a wounded leaf, and people use the same enzymes to make a drink. Can one thing have two purposes, or does a purpose belong only to whoever is using it?"
+  ],
+  "art": [
+   "A hillside of tea bushes in cloud above Coonoor with pluckers in the rows and a small factory with a tin roof.",
+   "Two crushed tea leaves on a steel table, one copper-brown and one still green, with a steaming kettle beside them.",
+   "A woman lifting a handful of browning rolled leaf to her nose in a long room, holding up three fingers."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of the nineteenth century, many scientists held that the chemistry of living things was driven by a special life force, and that proteins were shapeless jelly. It fitted what they saw. Living matter did things no test tube could, and under a microscope the inside of a cell looked like plain slime. In 1833 Anselme Payen and Jean-François Persoz, in France, took a white powder from sprouted barley that turned starch to sugar outside any plant. Boiling ended its power. In 1835 Jöns Jacob Berzelius named such helpers catalysts. In 1894 Emil Fischer argued that an enzyme must have an exact shape, like a lock. In 1913 Leonor Michaelis and Maud Menten measured an enzyme's speed and showed that the enzyme and the substrate join for a moment. In 1931 Hsien Wu in Peking proposed that heat ruins a protein by unfolding its chain. His idea was little noticed at first. From the 1950s, Christian Anfinsen showed that an unfolded enzyme can refold alone. In 1965 David Phillips and his team in London, using X-rays, mapped the first enzyme atom by atom and saw the pocket.",
+  "who": "Anselme Payen, Jean-François Persoz, Jöns Jacob Berzelius, Emil Fischer, Leonor Michaelis, Maud Menten, Hsien Wu, Christian Anfinsen, David Phillips",
+  "when": "1833 to 1965",
+  "wrong_idea": "People held that living chemistry needed a special life force and that proteins had no fixed shape. It was believable, because cells looked like jelly and did what no chemist could. Powders that worked outside cells, measurements of their speed, and finally X-ray maps of their folded shapes showed that enzymes are molecules with exact shapes, and that the shape does the work."
+ },
+ "roots": {
+  "context": "You have watched apple slices brown, wait or stay pale, and learned how enzymes lower the hill for life's reactions. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "The apple slice from the just-boiled water held every atom the fresh slice held. Nothing was taken out of that slice. Yet that slice stayed pale, even after cooling, while the cold slice browned once the room's heat returned. Heat had changed only how the enzyme chains were folded. So what an enzyme can do belongs to the folded shape, and the same atoms in another shape do nothing.",
+   "habit": "We think we know a thing when we know what it is made of. We read a list of ingredients and feel we have the whole. The test shows that a list of atoms leaves out the arrangement, and the arrangement is where the work comes from.",
+   "evidence": "In the apple test, the fridge slice browned later, after coming back to room heat. The slice dipped in just-boiled water did not brown, though nothing had been removed from that slice."
+  },
+  "three": {
+   "who_am_i": "Your body is made of the same few kinds of atom as rice, air and water. What makes them you is how they are arranged and folded, moment by moment. The atoms come and go with every meal and every breath. So when you ask who you are, the answer cannot be a list of what you are made of.",
+   "what_is_life": "Enzymes add no new force to chemistry. They only make possible changes happen at the right speed, in the right place, at the right time. Life, seen this way, is ordinary matter arranged so exactly that it keeps itself going. A fever of a few degrees is enough to disturb the arrangement.",
+   "what_is_this_world": "The browning of an apple needs the apple's enzyme, the air's oxygen and the heat of the room together. No one of them does the work alone. The world is full of changes that wait until the right things meet. Tea makers, cheese makers and cells have all learned to arrange such meetings."
+  },
+  "thread": "An enzyme pushes nothing. They hold a molecule in the right way, and a change that was always possible happens. Much of what we call doing turns out, on a close look, to be arranging: a tea maker timing a leaf, a cell folding a chain. The atoms are the same in a working enzyme and a ruined one, in a seed and a stone. What differs is the pattern they are held in. Consciousness is the ground from which every pattern arises, and matter arranged as an enzyme, an apple or a child is that one ground in different folds. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 76",
+    "teaching": "A person is born soft and supple, and at death is stiff and hard. Green plants are tender and full of sap, and at death they are withered and dry. So the stiff and unbending belong with death, and the soft and yielding belong with life.",
+    "link": "Lao Tzu was writing about how to live, and knew nothing of proteins. The lesson gives a small parallel that can be checked. An enzyme works because the fold is held by weak, flexible bonds. The boiled egg white, stiff and set, can no longer do anything."
+   },
+   {
+    "source": "Tattvartha Sutra 5.21, by the Jain teacher Umasvati",
+    "teaching": "Living beings exist by helping one another.",
+    "link": "The sutra speaks of souls. The lesson shows a bodily version. The enzymes of curd bacteria cut milk sugar for people who cannot. The enzymes of a tea leaf, grown against caterpillars, make a drink. A hot-spring bacterium's enzyme helps test for infections. Each being's helpers end up helping others."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988",
+    "teaching": "The Vietnamese Buddhist teacher wrote that if you look deeply into a sheet of paper you can see the cloud, the rain, the tree and the logger, because without each of them the paper could not be. He called this interbeing.",
+    "link": "The brown on an apple slice holds the enzyme, the copper atom in the pocket, the oxygen of the room and the knife. Take any one away and there is no browning. The lesson lets a child test this, one condition at a time."
+   }
+  ],
+  "science": [
+   {
+    "text": "A protein's ability to work depends on the folded shape of the chain, and unfolding removes the ability without removing any atoms.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the arrangement of matter is all there is to life and mind, or whether something more basic underlies it, is not answered by any experiment so far.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Jacques Loeb, a physiologist, in 'The Mechanistic Conception of Life', 1912, and most biochemists since",
+   "view": "Life is chemistry and nothing besides. Enzymes show exactly this: what looked like a life force turned out to be folded molecules lowering energy hills. On this view there is no need to speak of a ground beneath matter, and awareness is one more thing that arranged matter does."
+  },
+  "practice": {
+   "title": "One warm breath, one cool hand",
+   "mins": 3,
+   "say": "Sit comfortably. Hold one palm a little in front of your mouth and breathe out slowly onto it. Feel the heat. That heat is about 37 degrees Celsius, the heat at which your enzymes are folded and working. Now rest the same palm on the cool floor for a few breaths. Your skin cools and your insides do not. Sit quietly for one minute and notice that the heat of your breath stays the same, breath after breath, without your doing anything.",
+   "kid": "Breathe out slowly onto your palm and feel the heat. Then rest your palm on the cool floor. Sit for one minute. Notice that your breath stays just as warm each time, and you are not the one keeping it so."
+  },
+  "ask": [
+   "If nothing is removed when an enzyme is ruined, where did the ability go?",
+   "Your atoms were in food and air a short while ago. What stayed the same about you while they changed?",
+   "The apple browned only when enzyme, air and heat met. Can you find another change in your day that needs three things to meet?"
+  ],
+  "art": "A child holding a palm before her mouth, with a faint drawing of a folded chain in the breath and an unfolded chain beside a steaming tumbler."
+ },
+ "open_questions": [
+  {
+   "q": "How does a chain of amino acids find the one right fold so quickly?",
+   "why_open": "A chain could fold in more ways than could be tried in the age of the universe, yet it folds in under a second. Computer programs can now predict many final shapes. The path the chain takes to get there is still not well understood."
+  },
+  {
+   "q": "Where does most of an enzyme's speed come from?",
+   "why_open": "Strain, placing of electric charges, the enzyme's own motion and tunnelling have all been measured. Scientists disagree about the share of each, and the answer may differ from enzyme to enzyme."
+  },
+  {
+   "q": "What does the browning enzyme do for the plant?",
+   "why_open": "Defence against insects and fungi is the leading idea, and some plants with less of the enzyme are eaten more. But the enzyme is also found where no wound occurs, and other jobs have been proposed."
+  },
+  {
+   "q": "What were the first catalysts of life?",
+   "why_open": "RNA, small proteins and mineral surfaces have each been proposed. No experiment has yet started from simple chemicals and reached a system that copies itself with its own catalysts."
+  },
+  {
+   "q": "Can people learn to design an enzyme as fast as a natural one, for any reaction they choose?",
+   "why_open": "Designed enzymes exist and are improving. So far they are far slower than natural ones, and nobody is sure what the designs are missing."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: living beings, cells and the molecules that do life's work are never 'it', no false simplifying, many views, India first, no assumed family shape, say where science runs out"
+  ],
+  "science": [
+   "A. Radzicka and R. Wolfenden, 'A proficient enzyme', Science, 1995",
+   "L. Michaelis and M. L. Menten, 'Die Kinetik der Invertinwirkung', Biochemische Zeitschrift, 1913",
+   "Hsien Wu, 'Studies on denaturation of proteins XIII: a theory of denaturation', Chinese Journal of Physiology, 1931",
+   "C. B. Anfinsen, 'Principles that govern the folding of protein chains', Science, 1973",
+   "T. D. Brock and H. Freeze, 'Thermus aquaticus, a nonsporulating extreme thermophile', Journal of Bacteriology, 1969",
+   "Nobel Prize pages: Chemistry 1972, 1989, 2018 and 2024",
+   "S. Yoshida and others, 'A bacterium that degrades and assimilates poly(ethylene terephthalate)', Science, 2016",
+   "J. P. Klinman and A. Kohen, 'Hydrogen tunneling links protein dynamics to enzyme catalysis', Annual Review of Biochemistry, 2013, and A. Warshel and others, 'Electrostatic basis for enzyme catalysis', Chemical Reviews, 2006",
+   "I. Gallego Romero and others, 'Herders of Indian and European cattle share their predominant allele for lactase persistence', Molecular Biology and Evolution, 2012",
+   "Tea Research Association (Tocklai, Assam) and UPASI Tea Research Foundation (Valparai) pages on tea manufacture",
+   "Jyoti Prakash Tamang, 'Himalayan Fermented Foods', 2010",
+   "Kautilya, Arthashastra, book 2, on the superintendent of liquor (translation by R. Shamasastry)"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It needs one adult step: dipping one slice in just-boiled water. The child never handles the hot water. Apple varieties brown at different speeds, so the steps must give a backup fruit and say 'usually'. The lesson points in one line to the earlier lesson on amylase and does not repeat the saliva test, the lock and glove pictures in detail, or the Pasteur and Buchner story. Lactase and disability-related wording was checked: no body is called faulty.",
+  "main_investigation": "The Resting or Ruined Test. Question: does cold stop the browning enzyme in the same way that heat does? Cut one apple into 5 slices of the same thickness, about 1 cm (backup: brinjal or raw banana, who brown faster). A: left in air on a steel plate. B: both faces rubbed with lemon juice, then left in air. C: kept under water in a bowl. D: put on a plate in the fridge. E: a grown-up holds this slice with a spoon in a tumbler of just-boiled water for 2 minutes, then lays the slice on the plate. To keep the test fair, slice A is dipped in room-temperature water for the same 2 minutes. The child guesses which slices will brown and says why. Look every 10 minutes for 40 minutes and score each slice 0 (pale), 1 (light brown) or 2 (brown). Then take D out of the fridge and C out of the water, leave both in air, and score again after 30 and 60 minutes. Expected: A browns within 20 to 40 minutes. B stays mostly pale. C and D stay pale at first and usually brown after they return to air and room heat. E stays pale, and still stays pale an hour after cooling. That shows cold and lack of air only held the enzyme back, and heat unfolded the enzyme for good. Do the test on two days, because one try can be a fluke. What the test cannot tell us: the test shows browning stopped, and does not show the unfolded chain directly. Backup if A does not brown in 40 minutes: the variety is low in the enzyme, so repeat with brinjal, or scrape the surface of the slice with a fork to break more cells.",
+  "verify": [
+   "Wolfenden's figure of about 78 million years for the half-time of one uncatalysed step in making DNA building blocks",
+   "Carbonic anhydrase: up to about 10 lakh reactions per second, and one zinc atom in the pocket",
+   "Egg white sets at about 60 degrees Celsius, and most human enzymes begin to unfold a little above 40",
+   "Thomas Brock and Hudson Freeze, Yellowstone, 1966, and growth of Thermus aquaticus at about 70 degrees Celsius",
+   "Heat-loving microbes reported from Manikaran hot springs",
+   "Edwin Umbarger and feedback control in bacteria in the 1950s",
+   "About two in three adults worldwide make little lactase, and the north-west to south-east pattern within India",
+   "Polyphenol oxidase holds copper, and enzyme and substrate sit in separate compartments of the whole cell",
+   "Arthashastra book 2 describes a ferment starter called kinva made from pulses and rice",
+   "Marcha starter cakes of Sikkim and Darjeeling",
+   "Otto Röhm's 1913 patent and the 1960s bacterial proteases for washing powder",
+   "Chymosin from microbes approved in 1990 and now used for more than half the world's cheese, and the green dot on Indian cheese",
+   "Paneer doda (Withania coagulans) berries used to set milk in north-west India",
+   "Frances Arnold's 1993 experiment and 2018 Nobel Prize, and the 2016 report by Yoshida's team",
+   "Hsien Wu 1931, Anfinsen's refolding experiment, David Phillips and the first enzyme structure in 1965, Payen and Persoz 1833, Berzelius 1835, Kühne 1877",
+   "The views given for Judith Klinman, Nigel Scrutton, Arieh Warshel, Dorothee Kern, James Shapiro and David Baker's group are stated as 'researchers such as': confirm each fairly reflects published work",
+   "Tao Te Ching 76 and Tattvartha Sutra 5.21 paraphrases, and the Thich Nhat Hanh passage",
+   "Frozen peas are blanched before freezing to stop enzymes",
+   "The apple test results as stated, on at least two apple varieties and on brinjal"
+  ],
+  "flashcard_words": [
+   "chemical reaction", "bond", "activation energy", "catalyst", "enzyme", "substrate", "active site", "product", "amino acid", "protein", "fold", "denature", "cofactor", "mineral", "vitamin", "zinc", "feedback control", "lactose", "lactase", "polyphenol oxidase", "oxygen", "acid", "starter", "kinva", "black tea", "green tea", "rennet", "chymosin", "paneer", "protease", "papain", "bromelain", "gelatin", "lipase", "directed evolution", "quantum tunnelling", "hydrogen", "life", "molecule", "atom", "bacterium", "hot spring"
+  ]
+ }
+}

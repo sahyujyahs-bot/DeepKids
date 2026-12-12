@@ -1,0 +1,756 @@
+{
+ "id": "sci.mind.thinking-without-brains.L5",
+ "title": "Does thinking need a brain? Single cells, slime moulds, plants and fungi that sense, decide and remember",
+ "level": 5,
+ "summary": {
+  "text": "A moong sprout has no eyes, no nerves and no brain. Turn the sprout on one side, and within a day the root has bent to grow downwards again. Who sensed the change, and who decided to turn? In this lesson you test that for yourself, and then you meet a bacterium who compares now with a few seconds ago, a slime mould who finds the shortest way through a maze, and plants and fungi who work as networks. Scientists agree on what these beings do, and they argue hard about whether to call it thinking.",
+  "art": "A clear plastic box with moong sprouts held against the wall by wet tissue, one root bent in a neat corner towards the floor, and a child's finger pointing at the bend."
+ },
+ "intro": {
+  "hook": "Close your eyes and stand on one leg. Something in you knows which way is down, and corrects you before you fall. Did you think about it? Now ask the same of a root.",
+  "text": "Your body sensed a tilt, weighed it, and moved a muscle, all without a word in your head. That was a small piece of thinking, and most of it happened below your notice. Today you will ask how small a thinker can be. You will turn a sprout and see what the root does. Then you will look at beings made of one single cell, and at beings spread out as threads through soil, and ask what they sense, what they decide and what they remember.",
+  "art": "A child balancing on one leg with eyes closed, and beside her a sprout lying on one side with a small arrow marked 'down'."
+ },
+ "outcomes": [
+  "I can say what scientists mean by the working word 'cognition': sensing, weighing, deciding, acting and remembering.",
+  "I can explain how a bacterium finds food by comparing what they sense now with what they sensed a few seconds ago.",
+  "I can describe how a slime mould, who is one giant cell, finds a short path through a maze with nobody in charge.",
+  "I can give evidence that plants and fungi pass signals through their bodies and change what they do afterwards.",
+  "I can set up a fair test with sprouts and say what the result shows and what it cannot show.",
+  "I can give both sides of the debate over basal cognition, and say which questions nobody can answer yet."
+ ],
+ "explanations": [
+  {
+   "concept": "Thinking has no final definition, so scientists use a working list: sense, weigh, decide, act, remember",
+   "status": "idea",
+   "definition": "Cognition is the working word for everything a living being does to take in news about the world, weigh it, choose an action and keep a record for later.",
+   "description": "Ask ten scientists what thinking is, and you will get several answers. Science has no final definition of the word. So researchers use a working list instead. Does the being sense something? Do they weigh one signal against another? Do they choose between two actions? Do they act? Do they behave differently next time, which shows a memory? The word for this whole list is cognition. The list is useful because each item can be tested. It leaves one question out on purpose: what it is like, from the inside, to be that being. Thinking is this basic process of sensing, weighing, deciding and remembering, and a brain is one kind of body part that does it. Many scientists keep the word 'thinking' for beings with brains, and their reasons come later in this lesson.",
+   "examples": [
+    "You pull your hand from a hot steel tumbler before you have a single word in your head. You sensed, decided and acted.",
+    "You choose between a dosa and an idli by weighing hunger, smell and what you ate yesterday.",
+    "A crow in Chennai drops a hard nut on the road and waits for a car. Nobody doubts the crow is thinking, though no one has asked the crow."
+   ],
+   "perspectives": [
+    {
+     "who": "Pamela Lyon, a researcher in Australia who helped shape the field called basal cognition",
+     "explanation": "Cognition should be defined by what it does for a living being: it helps them stay alive in a changing world. By that test every living being needs some of it, and we should study the full range."
+    },
+    {
+     "who": "Many neuroscientists, who study brains and nerves",
+     "explanation": "Thinking in the full sense needs inner pictures of the world that can be combined in new ways. So far we have good evidence for that only in animals with nervous systems. A wider use of the word may blur a real difference."
+    }
+   ],
+   "art": "Five small picture-boxes in a row joined by arrows: an ear for sense, a balance scale for weigh, a fork in a path for decide, a foot for act and a knot in a string for remember.",
+   "context": "This card gives the working list that the whole lesson uses to test who thinks, and says plainly that 'thinking' has no final definition."
+  },
+  {
+   "concept": "A bacterium senses: thousands of sensor molecules sit in the skin of one cell",
+   "status": "defined",
+   "definition": "A sensor, also called a receptor, is a molecule that changes shape when one particular chemical touches them. That change starts a signal inside the cell.",
+   "description": "Start with the smallest thinkers on the working list. A bacterium is a living being made of one cell. Escherichia coli, who live in your gut, are about 2 thousandths of a millimetre long. A row of 500 would fit across this full stop. Each one carries thousands of sensor molecules at one end of their body. Some sensors fit sugars. Some fit the building blocks of proteins. Some fit harmful chemicals. When the right chemical lands on a sensor, the sensor changes shape and passes a signal inwards. So a bacterium does not swim blind. They taste the water all the time, with several kinds of sensor at once.",
+   "examples": [
+    "In the 1880s the German botanist Wilhelm Pfeffer put a thin glass tube of food into water full of bacteria. The bacteria gathered at the mouth of the tube.",
+    "In the 1960s Julius Adler in the United States showed that the bacteria were not just eating their way there. They swam towards chemicals they could sense and could not eat.",
+    "The bacteria in a pot of curd sense the milk sugar around them and switch on the genes for using it."
+   ],
+   "perspectives": [],
+   "one_view": "That bacteria carry sensor molecules and swim towards some chemicals is measured and agreed. The disagreement is about what to call it, and that has its own card.",
+   "art": "A zoomed-in rod-shaped bacterium with a cluster of small cup-shaped sensors at one end and sugar molecules landing in the cups.",
+   "context": "This card shows that one single cell senses the world, with real sensor molecules, before we ask how the cell decides."
+  },
+  {
+   "concept": "A bacterium decides by comparing now with a few seconds ago",
+   "status": "defined",
+   "definition": "Chemotaxis is the way a cell moves towards a helpful chemical or away from a harmful one.",
+   "description": "Sensing is only the first item on the list. A bacterium is too short to tell which end of their body has more sugar. So they compare across time instead. They swim straight for about a second. This is called a run. Then they tumble and face a new, random direction. If the sugar is getting stronger than it was a few seconds ago, they put off the next tumble and keep running. If it is getting weaker, they tumble sooner. The result is a wobbly path that climbs towards food. To do this the cell must hold a record of the last few seconds. That record is kept as small chemical tags added to the sensors. It is a short memory, and it is used to make a choice.",
+   "examples": [
+    "In 1972 Robert Macnab and Daniel Koshland mixed bacteria suddenly into stronger food. The bacteria swam smoothly for a while, as if things were getting better, though the food was now the same everywhere. They were answering a change in time.",
+    "A swimming E. coli covers about 10 to 20 body lengths each second. A fast human swimmer covers about one.",
+    "You do something like it in the dark, sniffing your way to the kitchen: is the smell of sambar stronger now than three steps ago?"
+   ],
+   "perspectives": [
+    {
+     "who": "Howard Berg, the physicist who built a microscope in the 1970s that could follow one swimming bacterium",
+     "explanation": "The run and tumble can be written as a short set of rules and numbers. It is a beautifully tuned control system, and it can be fully explained by the chemistry of a handful of proteins."
+    },
+    {
+     "who": "Researchers in basal cognition",
+     "explanation": "A system that senses, keeps a record, compares and chooses is doing the things on the working list. Being explainable by chemistry does not remove it from the list, since a neuron is explainable by chemistry too."
+    }
+   ],
+   "art": "A wobbly path of straight runs and sudden turns leading up a gradient of sugar dots, with a small clock above the bacterium showing 'now' and 'three seconds ago'.",
+   "context": "This card shows the smallest known case of comparing, remembering and choosing: a bacterium's run and tumble."
+  },
+  {
+   "concept": "Bacteria count each other with chemical signals and then act together",
+   "status": "defined",
+   "definition": "Quorum sensing is the way bacteria release a signal chemical, sense how much of it is around, and change their behaviour when there is enough.",
+   "description": "A bacterium compares sugar across time. Bacteria also read each other. Each cell lets out a little of a signal chemical. When only a few cells are near, the signal stays thin. When many are near, it builds up. Above a certain level, every cell switches on a new set of genes at about the same time. In this way a crowd of bacteria does something no single cell would do alone. The sea bacterium Aliivibrio fischeri glows only in a crowd. They live in a pouch in the Hawaiian bobtail squid, who feeds them. At night their glow hides the squid's shadow from hunters below.",
+   "examples": [
+    "Kenneth Nealson and Woodland Hastings found this counting in glowing sea bacteria in 1970. For years few scientists believed bacteria could signal to each other.",
+    "The thin slippery film on teeth in the morning is built by bacteria who sense that they are many and then make a shared coat.",
+    "Some bacteria who cause illness wait until they sense a crowd before they release their harmful chemicals. New medicines try to block the signal instead of killing the cells."
+   ],
+   "perspectives": [],
+   "one_view": "Quorum sensing has been measured in many kinds of bacteria and is agreed. It is here as evidence that single cells also decide as a group.",
+   "art": "On the left a few bacteria with thin wisps of signal and no glow, on the right a crowd in a squid's pouch with thick signal and every cell glowing.",
+   "context": "This card moves from one cell choosing alone to many cells choosing together, which prepares the idea of a network."
+  },
+  {
+   "concept": "A single cell can try one thing, then another, then another: Stentor changes their mind",
+   "status": "defined",
+   "definition": "Stentor roeselii is a trumpet-shaped being made of one cell, about half a millimetre long, who lives fixed to plants in ponds.",
+   "description": "Run and tumble is one rule used again and again. Can a single cell do more than one rule? In 1906 the American zoologist Herbert Spencer Jennings puffed a cloud of harmless powder at Stentor. First the cell bent away. When the powder kept coming, they reversed the beating of their tiny hairs to blow it off. Then they shrank down into their stalk. At last they let go and swam away. Jennings said the cell was working through a list of choices. Later workers could not repeat it, and for about a hundred years the report was set aside. In 2019 a team at Harvard led by Jeremy Gunawardena repeated the test with care. The cells did step up from mild answers to strong ones.",
+   "examples": [
+    "In the 2019 test, two cells given the same puffs did not always choose the same order. The choice between shrinking and leaving looked close to the toss of a fair coin.",
+    "A Paramecium, another one-celled pond dweller, backs up, turns a little and tries again when they bump into something.",
+    "You do the same with a mosquito: first you wave a hand, then you cover your arm, then you leave the room."
+   ],
+   "perspectives": [
+    {
+     "who": "Herbert Spencer Jennings, in his 1906 book 'Behavior of the Lower Organisms'",
+     "explanation": "The same push gets a different answer depending on what the cell has just been through. So the cell's own inner state, and not only the push, decides what happens next."
+    },
+    {
+     "who": "Critics of Jennings in the 1960s",
+     "explanation": "A team who tried again saw no such ladder of answers and concluded Jennings had been mistaken. It later turned out that they had used a different species of Stentor, who swims instead of staying fixed."
+    }
+   ],
+   "art": "Four small drawings of a trumpet-shaped cell on a stalk: bending aside, blowing with hairs reversed, shrunk into a ball, and swimming free.",
+   "context": "This card shows that one cell can hold several possible actions and move between them, and that a true finding was doubted for a century."
+  },
+  {
+   "concept": "The cells of your own body sense, chase and remember",
+   "status": "defined",
+   "definition": "A white blood cell is a cell of the body's defence system, who moves through blood and tissue and deals with germs.",
+   "description": "Pond cells may seem far from you. Yet you are built of about 30 trillion cells, and many of them do the same things on the working list. A white blood cell called a neutrophil follows the chemical trail of a bacterium. They turn when the bacterium turns. Other defence cells, called memory cells, keep a record of a germ they have met. They can hold that record for decades. That is how a vaccine works: the body is shown a harmless piece of a germ, and memory cells keep the lesson. None of these cells is a neuron. So remembering and choosing already go on all through your body, outside your brain.",
+   "examples": [
+    "In the 1950s David Rogers filmed a neutrophil chasing a bacterium between red blood cells. The film is still shown to students.",
+    "A person who had measles as a child is usually protected for life, because memory cells kept the record.",
+    "When you cut a finger, skin cells at the edge sense the gap, crawl into it and stop when they meet cells from the other side."
+   ],
+   "perspectives": [],
+   "one_view": "That defence cells follow chemical trails and keep long records of germs is measured and agreed.",
+   "art": "A large soft-edged white blood cell stretching after a small rod-shaped bacterium, weaving between round red blood cells.",
+   "context": "This card brings single-cell sensing and memory home: the child's own body is full of cells doing it."
+  },
+  {
+   "concept": "A slime mould is one giant cell who crawls, with no brain and no nerves",
+   "status": "defined",
+   "definition": "The slime mould Physarum polycephalum is a yellow living being who is neither a plant, an animal nor a fungus. In their crawling stage they are a single cell with many thousands of nuclei.",
+   "description": "So far the thinkers were tiny. Now meet one you can see. Physarum polycephalum lives on damp, rotting wood and leaves, where they eat bacteria and bits of fungus. They look like a flat yellow web. The whole web is one cell, and it can grow wider than your hand. Inside, the cell is a net of tubes. Liquid in the tubes flows one way for about a minute, then back the other way. This to-and-fro pumping moves food and signals round the body. It also moves the slime mould, at about 1 centimetre an hour. A nucleus is the part of a cell that holds the DNA. This one cell has thousands of nuclei and no walls between them.",
+   "examples": [
+    "In the monsoon you may find yellow or white slime moulds on wet logs and leaf litter in gardens and forests in Kerala, Karnataka and the Northeast.",
+    "Cut a slime mould in two, and each half carries on as a whole being. Put two of the same kind together, and they join into one.",
+    "When their home dries out, a slime mould turns into a hard dry crust and can wait for months. Water wakes them."
+   ],
+   "perspectives": [],
+   "one_view": "The body plan of this slime mould is well studied and agreed. What they can do with it comes in the next three cards.",
+   "art": "A flat yellow web of branching tubes spreading over a piece of damp bark, with a ruler beside it showing 10 centimetres and small arrows for the to-and-fro flow.",
+   "context": "This card introduces the slime mould's body, because the maze and network results only make sense once you know they are one cell made of tubes."
+  },
+  {
+   "concept": "A slime mould finds the shortest way through a maze",
+   "status": "defined",
+   "definition": "A maze test gives a being several routes between two places and checks which route they end up using.",
+   "description": "A body made of tubes can do something surprising. In the year 2000 Toshiyuki Nakagaki and his team in Japan cut a small maze from plastic film on a plate of jelly. They spread pieces of one slime mould all through it, and the pieces joined up. Then they put oat flakes, a food the slime mould likes, at the two ends. Within some hours the slime mould had pulled their body out of every dead end. Then they dropped the longer routes. What remained was one thick tube along the shortest path between the two foods. How? A tube that carries more flow grows wider. A tube that carries little flow thins and is taken back. The short route carries the most flow, so it wins.",
+   "examples": [
+    "The maze had four possible routes between the oat flakes. In most trials the slime mould kept the shortest or the second shortest.",
+    "The same rule shapes a footpath across a field in your town: the more feet use a track, the clearer it becomes, and unused tracks grow over.",
+    "Your own blood vessels follow a similar rule. Vessels that carry more flow tend to widen over weeks."
+   ],
+   "perspectives": [
+    {
+     "who": "Toshiyuki Nakagaki, who titled his team's report 'Maze-solving by an amoeboid organism'",
+     "explanation": "The result looks like a kind of basic intelligence in a single cell. The cell took in the layout of their whole surroundings and ended with a good answer to a hard problem."
+    },
+    {
+     "who": "Physicists who model flow in networks",
+     "explanation": "The answer falls out of a simple feedback rule in the tubes, and no step needs a plan or a picture of the maze. On this view the maze is solved the way water finds the lowest path downhill."
+    }
+   ],
+   "art": "A top view of a small maze with a yellow slime mould as one thick line along the shortest path, faint ghost-lines in the dead ends, and an oat flake at each end.",
+   "context": "This card tells the famous maze result and gives the plain mechanism behind it: tubes that carry more flow grow."
+  },
+  {
+   "concept": "With nobody in charge, a slime mould designs a network as good as a railway map",
+   "status": "defined",
+   "definition": "A network is a set of places joined by links. A good one is short, quick to cross and still works if one link breaks.",
+   "description": "A maze has one right answer. Real problems have trade-offs. In 2010 Atsushi Tero, Nakagaki and others laid oat flakes on a wet plate in the pattern of the 36 towns around Tokyo. They put the slime mould where Tokyo is. In about a day the slime mould had linked all the flakes with a net of tubes. The net looked much like the real Tokyo railway map, which engineers had taken many years to plan. Measured with numbers, the two were about as good as each other. Both were short. Both gave quick routes. Both had spare links in case one broke. No part of the slime mould saw the whole plate. Each bit of tube answered only its own flow. The design belonged to the whole body.",
+   "examples": [
+    "Engineers turned the tube rule into a computer method. It is used to explore designs for transport, water pipes and communication networks.",
+    "The team used bright light, which this slime mould avoids, to stand for mountains and sea. The network then bent round those places as the real railway does.",
+    "Ants laying scent trails reach short routes by a similar rule, with many bodies in place of one."
+   ],
+   "perspectives": [],
+   "one_view": "The measurements comparing the two networks were published in the journal Science in 2010 and are not disputed. What to call the slime mould's part in it is taken up in the debate card.",
+   "art": "Two maps side by side with the same dots for towns: on the left yellow tubes joining oat flakes, on the right railway lines, with nearly the same pattern.",
+   "context": "This card shows a decision made by a whole body with no control centre, and how engineers now borrow the method."
+  },
+  {
+   "concept": "A slime mould remembers: where they have been, when trouble comes, and what turned out harmless",
+   "status": "defined",
+   "definition": "Habituation is the simplest kind of learning: a being stops answering something that turns out, again and again, to be harmless.",
+   "description": "Choosing a route once is not yet memory. Three sets of tests looked for a record kept over time. First, a crawling slime mould leaves a trail of slime. In 2012 Chris Reid and his team in Sydney showed that the slime mould avoids places marked by their own trail. The trail works as a memory kept outside the body. Second, in 2008 Tetsu Saigusa's team in Japan sent cold dry air over slime moulds once an hour, three times. The slime moulds slowed each time. At the fourth hour no cold air came, and many slowed anyway. Third, in 2016 Audrey Dussutour's team in France made slime moulds cross a bridge coated with a bitter, harmless chemical to reach food. At first they held back. After a few days they crossed freely.",
+   "examples": [
+    "In Dussutour's team's test, a slime mould who had learned to ignore the bitter chemical was joined to one who had not. After about three hours joined, the new one ignored it too.",
+    "Slime moulds who had learned, and were then dried into a crust for a month, still ignored the chemical when woken.",
+    "You habituate all day. You stop noticing the ceiling fan's hum and the feel of your own clothes."
+   ],
+   "perspectives": [
+    {
+     "who": "Audrey Dussutour, at the French national research centre in Toulouse",
+     "explanation": "Learning was long thought to need neurons. These tests meet the standard checks for habituation, so learning in the simplest sense does not need a nervous system."
+    },
+    {
+     "who": "Cautious cell biologists",
+     "explanation": "The slime mould may simply have taken up some of the bitter chemical, and a body carrying it no longer senses it as new. That is a change kept in the body, yet it may be too simple to share a name with what a child does at school."
+    }
+   ],
+   "art": "Three panels: a slime mould turning away from their own shiny trail, a clock with three cold puffs and a fourth slowing with no puff, and a slime mould crossing a striped bitter bridge to an oat flake.",
+   "context": "This card gives the three main lines of evidence that a single cell keeps records over hours and days."
+  },
+  {
+   "concept": "Plants sense many things and send fast signals through their whole body",
+   "status": "defined",
+   "definition": "An electrical signal in a living being is a wave of charged atoms, called ions, moving in and out of cells one after another.",
+   "description": "A slime mould is one cell. A plant is billions of cells fixed in one place, so sensing well matters even more. Plants sense light and its colour, the pull of the Earth, touch, heat, water, salts and the chemicals given off by neighbours. They also pass news from one part to another. The Indian scientist Jagadish Chandra Bose showed this in Kolkata from about 1900. He built instruments that could record tiny electrical changes and movements in plants. He found electrical signals running through a touch-me-not and other plants after a touch or a cut. In 2018 Masatsugu Toyota and Simon Gilroy's team made the signal visible. When a caterpillar bit one leaf, a glow of calcium ions swept to far leaves at about 1 millimetre a second. The far leaves then made defence chemicals.",
+   "examples": [
+    "Touch a touch-me-not, called thottavadi in Tamil and Malayalam, and the leaflets fold within a second or two. The signal passes from leaflet to leaflet as you watch.",
+    "A Venus flytrap closes only if two of the hairs in the trap are touched within about half a minute. One touch alone, such as a raindrop, does not close the trap.",
+    "A tomato plant being eaten releases chemicals into the air. Nearby plants who sense them begin to build their own defences."
+   ],
+   "perspectives": [
+    {
+     "who": "Jagadish Chandra Bose, in books such as 'The Nervous Mechanism of Plants', 1926",
+     "explanation": "Plants answer the world through electrical signals much as non-human animals and people do. Many scientists in Europe doubted his instruments at the time. Later work confirmed electrical signalling in plants."
+    },
+    {
+     "who": "Lincoln Taiz and other plant scientists who wrote against the term 'plant neurobiology'",
+     "explanation": "Plants do have electrical signals, and they are slower and work differently from nerve signals. Using brain words for them invites people to imagine neurons and brains where there are none."
+    }
+   ],
+   "art": "A plant with a caterpillar on one leaf and a bright glow spreading along the veins towards the other leaves, with a small label '1 millimetre each second'.",
+   "context": "This card shows that a plant body carries news from one part to another, with Bose's early instruments and a modern glowing-signal test."
+  },
+  {
+   "concept": "Do plants learn? The dropped touch-me-nots, and why scientists argue about them",
+   "status": "debated",
+   "definition": "To test for learning, a scientist checks whether a being's answer to the same event changes with experience, and whether the change lasts.",
+   "description": "Signals show that a plant passes news. Learning asks for more: a lasting change after experience. In 2014 Monica Gagliano and her team in Australia dropped potted touch-me-nots about 15 centimetres onto foam, again and again. A drop is a shock and does no harm. At first the leaves folded each time. After many drops in one day, the plants stopped folding. Were they just worn out? The team then shook the same plants sideways, and the leaves folded at once. So the plants could still fold. They had stopped answering the drop only. Some plants still ignored the drop four weeks later. Plants feel, remember and decide. Many plant scientists accept the measurements and call the result a slow change in the plant's chemistry, and they do not call it learning.",
+   "examples": [
+    "A touch-me-not on a windy roadside often keeps their leaves open in a breeze that would fold the leaves of a plant raised indoors.",
+    "Many trees need a count of cold days before they flower in spring. The count is kept as chemical tags on a gene.",
+    "A later test by the same team, said to show pea plants linking a fan's breeze with light, could not be repeated by another team in 2020."
+   ],
+   "perspectives": [
+    {
+     "who": "Monica Gagliano and her co-workers, in the journal Oecologia, 2014",
+     "explanation": "The plants passed the standard checks for habituation that are used for snails and rats. If the same checks count as learning in a snail, it is fair to count them in a plant."
+    },
+    {
+     "who": "Sceptical plant physiologists, who study how plants work",
+     "explanation": "The folding cells may have changed in some long-lasting way that depends on the kind of shaking. More teams need to repeat the test before it carries so large a claim."
+    }
+   ],
+   "art": "A potted touch-me-not sliding down a short rail onto a foam pad, shown twice: leaves folded after the first drop and leaves open after the sixtieth.",
+   "context": "This card gives the best-known test of learning in a plant, and shows fairly why it is still argued over."
+  },
+  {
+   "concept": "A root tip senses in one place and the root bends in another, so a signal must travel",
+   "status": "defined",
+   "definition": "The root cap is the small cap of cells at the very tip of a root. Cells in the cap hold heavy starch grains that settle to the lowest side and show which way is down.",
+   "description": "Your Turned Sprout Test shows a plant choosing a direction. Here is what is known about how. In the root cap, heavy grains of starch sink to the low side of certain cells, as sand settles in a shaken bottle. That tells the cap which way is down. The bending does not happen in the cap. It happens a few millimetres behind, where cells are getting longer. A plant hormone called auxin carries the news from the tip to that zone. More auxin gathers on the lower side and slows the growth there. The upper side grows faster, so the root curves down. Roots also weigh other signals against gravity, such as water, stones and salts.",
+   "examples": [
+    "In 1880 Charles Darwin and his son Francis cut or covered the tips of bean roots. Without the tip the root no longer turned down, though it still grew.",
+    "A root that meets a stone grows sideways along the stone, then turns down again at the edge.",
+    "In dry soil, roots often grow towards a damp patch even when the damp patch is to one side and not below."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in 'The Power of Movement in Plants', 1880",
+     "explanation": "He wrote that the tip of the young root acts like the brain of one of the lower animals. The tip takes in news from several senses and directs the movements of the parts behind."
+    },
+    {
+     "who": "Most plant physiologists today",
+     "explanation": "The tip is where sensing happens, and auxin carries the result. They treat Darwin's line as a comparison and not as a claim that roots have brains. Auxin flow can be explained step by step with known proteins."
+    }
+   ],
+   "art": "A cut-away root tip turned on one side: small grains settled on the lower side of the cap cells, a dotted arrow for auxin running back along the lower side, and the bend a few millimetres behind.",
+   "context": "This card explains what happened in the sprout test: sensing at the tip, a travelling signal, and bending somewhere else."
+  },
+  {
+   "concept": "A fungus is a network of threads who explores, chooses and keeps a record of where food was",
+   "status": "defined",
+   "definition": "A fungus's main body is the mycelium, a web of fine threads called hyphae that grows through soil or wood. A mushroom is only the part that makes spores.",
+   "description": "A plant has parts with different jobs. A fungus is almost all network. The threads, called hyphae, are thinner than a hair. A handful of forest soil can hold kilometres of them. The threads grow at their tips, branch, and join up again. Where a thread finds food, the fungus thickens the links to that place and lets other links thin out. In 2020 Yu Fukasawa in Japan and Lynne Boddy in Wales tested a wood-eating fungus. The fungus grew out from a block of wood and found a second block. The team then moved the first block to a fresh tray. New threads grew out mostly from the side that had faced the second block. The fungus had kept a record of the direction of food.",
+   "examples": [
+    "The white fluffy threads on old bread or on a forgotten lemon are hyphae. The coloured powder that comes later is spores.",
+    "Termite-hill mushrooms, eaten in parts of Tamil Nadu, Kerala and Jharkhand, grow from a fungus that termites farm inside the mound.",
+    "One honey fungus in Oregon in the United States spreads through about 9 square kilometres of forest soil and may be thousands of years old."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynne Boddy, a fungus ecologist at Cardiff University",
+     "explanation": "A mycelium behaves as one being who makes decisions about where to send food and where to grow. The network's own shape holds a record of what the fungus has met."
+    },
+    {
+     "who": "Researchers who doubt reports of a fungal 'language'",
+     "explanation": "In 2022 Andrew Adamatzky reported electrical spikes in fungi and compared their patterns to words. Many fungus scientists answer that the spikes may only follow the pulsing flow of food and water, and that calling them a language runs far ahead of the evidence."
+    }
+   ],
+   "art": "A top view of white threads spreading from one wood block to another, with thick cords along the link between the blocks and thin fading threads elsewhere.",
+   "context": "This card introduces the fungus as a living network and gives one careful test of a fungus keeping a record."
+  },
+  {
+   "concept": "Fungi and trees are joined underground, and scientists disagree about how much passes between trees",
+   "status": "debated",
+   "definition": "A mycorrhiza is a partnership between a fungus and a plant root. The fungus passes water and minerals to the plant, and the plant passes sugar to the fungus.",
+   "description": "Fungal threads do not stop at their own edge. About nine in ten kinds of land plant have fungi living on or in their roots. One fungus can be joined to several trees at once, so the trees are linked through the fungus. In 1997 the Canadian forester Suzanne Simard fed marked carbon to paper birch trees. Some of the marked carbon later turned up in Douglas fir trees nearby. This became known as the 'wood wide web'. It grew into popular claims that mother trees feed their young and warn their neighbours. In 2023 Justine Karst and two other ecologists went through the published studies. They found that the links are real. They also found that the evidence for trees sharing food in useful amounts, or sending warnings, in real forests is thin so far.",
+   "examples": [
+    "Sal trees in the forests of central and eastern India depend on fungal partners on their roots. Sal seedlings grow poorly in soil that lacks those fungi.",
+    "Orchid seeds are as fine as dust and carry almost no food. They sprout only when the right fungus feeds them.",
+    "A fungus partner can also take more than they give. Some plants with no green leaves live entirely on sugar taken through fungi."
+   ],
+   "perspectives": [
+    {
+     "who": "Suzanne Simard, forest ecologist at the University of British Columbia",
+     "explanation": "A forest works as a joined community. Old trees are hubs in the fungal network, and cutting them harms the young trees around them."
+    },
+    {
+     "who": "Justine Karst, Melanie Jones and Jason Hoeksema, in the journal Nature Ecology and Evolution, 2023",
+     "explanation": "Shared fungal networks exist. Yet few field studies show that they help seedlings, and some show harm or no effect. Positive results have been quoted much more often than the others."
+    },
+    {
+     "who": "Ecologists who study the fungus's side",
+     "explanation": "The fungus is not a pipe laid for the trees. The fungus is a being with their own needs, who may move sugar to wherever it serves the fungus best."
+    }
+   ],
+   "art": "A cross-section of forest soil with two trees of different kinds, their roots wrapped in fine white threads that join in the middle, and a question mark over the arrows drawn between the trees.",
+   "context": "This card shows the plant and fungus partnership and gives the current disagreement about the 'wood wide web' with evidence on each side."
+  },
+  {
+   "concept": "How a record can be kept without neurons: four known ways",
+   "status": "defined",
+   "definition": "A memory, in the working sense, is any lasting change in a living being that was caused by a past event and alters what the being does later.",
+   "description": "Bacteria, slime moulds, plants and fungi all keep records. Where? Four ways are known. One is a chemical tag. The bacterium's sensors carry more or fewer small tags, and the count stands for the last few seconds. Two is a gene switch. A gene is a stretch of DNA, and a cell can mark a gene to stay on or off for weeks. Three is the body's own shape. A slime mould's wide tubes and a fungus's thick cords are a record of where food was. Four is a mark left outside, such as a slime trail. Your neurons use the first three as well. A lasting memory in your brain is a change in the shape and strength of the joins between neurons, kept up by gene switches.",
+   "examples": [
+    "A tree's count of cold days is kept by gene switches, and it is wiped clean when the seeds are made.",
+    "A note on the fridge is a memory kept outside your body, like the slime trail.",
+    "Hard skin on a guitar player's fingertips is a record written in the body's shape."
+   ],
+   "perspectives": [],
+   "one_view": "These four mechanisms are each measured in the laboratory. Whether all of them deserve the one word 'memory' is part of the debate in the following card.",
+   "art": "Four small panels: a sensor with little tags on it, a strand of DNA with a switch marked on and off, a thick tube beside a thin one, and a shiny trail on the ground.",
+   "context": "This card answers the question the earlier cards raise: where can a being with no neurons keep a record?"
+  },
+  {
+   "concept": "The debate over basal cognition: is this thinking, or only something that looks like it?",
+   "status": "debated",
+   "definition": "Basal cognition is a field of research that studies sensing, deciding, learning and remembering in living beings with no brain, and in single cells and tissues.",
+   "description": "You now have the evidence. Here is the argument about what it means. Researchers in basal cognition say thinking began with the first cells, long before neurons. Neurons, they say, are cells who became very fast at something all cells do. The American biologist Michael Levin's group works on one line of evidence. Ordinary body cells pass electrical signals to each other, and those signals help a growing body decide where a head or a limb goes. On the other side, Lincoln Taiz and seven co-authors wrote in 2019 that plants neither have nor need consciousness. Many neuroscientists add a different worry. If 'thinking' covers a bacterium's run and tumble, the word may stop telling us anything. Both sides accept the same measurements. They disagree about where to draw a line, and about whether there is a line at all.",
+   "examples": [
+    "In 2007 thirty-six plant scientists signed a letter saying the new term 'plant neurobiology' was misleading. The researchers who had proposed the term renamed their society and carried on the work.",
+    "In 2021 the Royal Society in London gave two full issues of one of its journals to basal cognition.",
+    "A thermostat senses heat and switches a cooler on. Almost nobody says a thermostat thinks. One test of any definition is what it says about the thermostat and the bacterium."
+   ],
+   "perspectives": [
+    {
+     "who": "Pamela Lyon, Michael Levin and others who work on basal cognition",
+     "explanation": "The same kinds of molecules that carry signals between neurons are found in bacteria and plants. Evolution builds on what is already there. So the sensible guess is a long, unbroken range of thinking, from small to large."
+    },
+    {
+     "who": "Lincoln Taiz and co-authors, in the journal Trends in Plant Science, 2019",
+     "explanation": "Feeling and awareness, as far as the evidence goes, depend on a complex brain of a kind found in some animals. Plants do very well with fixed, inherited ways of responding, and nothing they do requires more."
+    },
+    {
+     "who": "Philosophers who ask for a clear test",
+     "explanation": "Before arguing, both sides should say what finding would change their mind. If no possible test could do that, the quarrel is about the use of a word and not about nature."
+    }
+   ],
+   "art": "A long ladder lying on its side from a bacterium to a slime mould, a plant, an octopus and a child, with two people each holding a marker pen at a different place along it.",
+   "context": "This card sets out the central scientific disagreement of the lesson, with the strongest case for each side."
+  },
+  {
+   "concept": "Does a cell feel anything? What it is like inside is a question science cannot yet test",
+   "status": "idea",
+   "definition": "Inner experience is what it is like, from the inside, to be a being: the hurt of a pinch, the taste of a mango.",
+   "description": "The debate so far was about doing: sensing, choosing, remembering. A second question hides behind it. Is there anything it is like to be a bacterium, a root or a slime mould? The word for this is consciousness, and science has no final definition of it. In 1995 the philosopher David Chalmers called it the hard problem. Science can follow what a brain or a cell does. It cannot yet say why any doing comes with an inner experience. There is no instrument that reads inner experience, even in another person. We trust each other's reports. A slime mould gives no report in words. Consciousness is the ground of everything, and every living being shares in it. Most scientists hold that this goes beyond what the evidence can show. Nobody knows what a root's bending is like for the plant.",
+   "examples": [
+    "You cannot prove that red looks the same to your friend as to you. You both only agree on the word.",
+    "A person under deep anaesthetic for an operation still has working cells and reflexes. Something is switched off that science cannot yet point to exactly.",
+    "In 2024 a group of scientists signed the New York Declaration on Animal Consciousness. It says there is a realistic chance of inner experience in insects, crabs and octopuses. It does not speak about plants or single cells."
+   ],
+   "perspectives": [
+    {
+     "who": "Arthur Reber, a psychologist who proposed the 'cellular basis of consciousness' in 2016",
+     "explanation": "Every living cell has some small inner experience, and richer minds are built from it. This avoids having to say at what magic moment experience first switched on."
+    },
+    {
+     "who": "Most neuroscientists",
+     "explanation": "Inner experience is something that certain kinds of brain activity produce. Without that activity there is behaviour and no experience. The difficulty of the question is not evidence for the wider view."
+    }
+   ],
+   "art": "A child and a slime mould on a log, each with an empty thought-bubble: the child's has a small mango in it, the slime mould's has only a question mark.",
+   "context": "This card separates what a being does, which can be tested, from what a being experiences, which science cannot yet reach."
+  },
+  {
+   "concept": "Old Indian and Greek thinkers also sorted living beings by what they sense",
+   "status": "idea",
+   "definition": "A classification is a way of sorting things into groups by a chosen feature.",
+   "description": "The question in this lesson is not new. Long before microscopes, thinkers sorted living beings by their senses. The Tolkappiyam, a Tamil grammar more than 1,500 years old, has a section that counts senses. Grass and trees know by touch. Snails add taste. Ants add smell. Crabs and bees add sight. Larger animals add hearing, and people add mind. Jain teachers went further. The Tattvartha Sutra says every living being has a soul with awareness, and that plants are beings with one sense, touch. Jains therefore take care not to harm plants more than they must. In Greece, Aristotle, about 350 BCE, gave plants only the powers to feed and grow, and kept sensing for animals and reasoning for people. His ladder shaped European science for about two thousand years.",
+   "examples": [
+    "The Tolkappiyam's list puts trees inside the family of knowing beings, with one sense. Modern plant science counts many more senses in a plant than one.",
+    "The Mahabharata, in the Shanti Parva, has a dialogue in which the sage Bhrigu argues that trees feel heat, sense sound and seek water with their roots.",
+    "Aristotle's order of plants, animals and people is still the picture many school books use without saying where it came from."
+   ],
+   "perspectives": [
+    {
+     "who": "The Tolkappiyam, section on usage called Marabiyal, and the Jain Tattvartha Sutra, chapter 2",
+     "explanation": "All living beings know the world in some measure, and they differ in how many senses they have. These texts reasoned from careful watching and from their teachings, and not from experiments."
+    },
+    {
+     "who": "Aristotle, in his book 'On the Soul'",
+     "explanation": "Plants live and grow and do not sense. His reason was that plants have no organ that takes in the form of a thing without its matter. Today's measurements of plant sensing show that this reason does not hold."
+    }
+   ],
+   "art": "A palm-leaf manuscript beside a row of six beings: a blade of grass, a snail, an ant, a bee, a cow and a child, with one to six small dots above them.",
+   "context": "This card shows that Tamil, Jain and Greek thinkers argued over the same question, and that the Greek answer became the usual one in school books."
+  },
+  {
+   "concept": "What engineers and doctors now do with brainless thinking",
+   "status": "defined",
+   "definition": "Bio-inspired design means copying a method that living beings use in order to solve a human problem.",
+   "description": "Whatever name we give it, people already use what these beings do. Computer scientists use the slime mould's tube rule and the ants' trail rule to plan delivery routes and data networks. Robot makers build swarms of small, plain robots who follow local rules and still get a shared job done, as bacteria do. Doctors study the signal chemicals of quorum sensing to stop harmful bacteria from acting together. Levin's group and others study the electrical signals between body cells. They hope to learn how to guide the healing of wounds. Farmers and foresters use knowledge of root fungi to help young trees and crops settle in poor soil.",
+   "examples": [
+    "Nurseries in India add root-fungus powder to the soil of saplings of teak, eucalyptus and fruit trees before planting out.",
+    "In 2020 a team including Michael Levin and the computer scientist Josh Bongard made tiny moving clumps from the skin and heart cells of frog embryos. The cells, with no nerves, moved about and pushed loose bits into piles.",
+    "A delivery company's route software and a slime mould on a plate are solving the same kind of problem."
+   ],
+   "perspectives": [],
+   "one_view": "These uses are in practice or in published trials. They are here to show the science at work, and they do not depend on which side of the debate is right.",
+   "art": "A sapling being planted with a pinch of pale powder at the roots, beside a phone screen showing a delivery route drawn as branching yellow tubes.",
+   "context": "This card shows where the science of bacteria, slime moulds, fungi and cell signals is put to practical use."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The chemicals that carry signals between your neurons are far older than neurons.",
+   "evidence": "Glutamate, one of the main signal chemicals in the human brain, also carries the wound signal in the plant leaves of the 2018 glowing-calcium test. Sponges, who are animals with no neurons at all, have many of the genes that other animals use to build the joins between neurons."
+  },
+  {
+   "text": "A wild slime mould or fungus is not rare or exotic: they do most of the recycling of dead wood and leaves.",
+   "evidence": "Fungi are the main living beings able to break down lignin, the tough material of wood. Without them fallen trees would pile up. Slime moulds graze on the bacteria and fungi in the same litter and return minerals to the soil."
+  },
+  {
+   "text": "The same species can be studied for a century and still surprise the people who study them.",
+   "evidence": "Physarum polycephalum was used for decades only to study how cells move and divide. The maze test of 2000 needed nothing more than a plate, plastic film and oat flakes. What changed was the question that was asked."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Plants are conscious and should be studied with the methods used for animal minds.",
+   "who": "Researchers such as Monica Gagliano, Paco Calvo and Stefano Mancuso",
+   "for": "Plants have electrical signals, many senses and behaviour that changes with experience. Tests borrowed from animal studies have given results that fit learning.",
+   "against": "Lincoln Taiz and co-authors answer that plant signals are slow and local, that no plant structure joins information together as a brain does, and that several key tests have not been repeated by other teams.",
+   "status": "debated",
+   "context": "This is the sharpest present dispute in plant science. It is here because both sides are working scientists using evidence."
+  },
+  {
+   "claim": "Every living cell has a small inner experience.",
+   "who": "Arthur Reber, with František Baluška, since 2016",
+   "for": "It removes the need to explain how experience suddenly appeared somewhere in evolution. Single cells already sense, value some things over others and act.",
+   "against": "Nobody has proposed a test that could show it false. Most scientists who study consciousness tie it to particular kinds of brain activity.",
+   "status": "minority",
+   "context": "A small group of scientists hold this view. It is close to what many old traditions taught, and it is not accepted by most researchers."
+  },
+  {
+   "claim": "Forest trees feed and warn each other through fungal networks.",
+   "who": "Suzanne Simard and many popular books and films",
+   "for": "Marked carbon has been followed from one tree to another, and seedlings near old trees sometimes do better.",
+   "against": "The 2023 review by Karst, Jones and Hoeksema found that the amounts moved are small, that the route through the fungus is rarely proved, and that many field tests found no benefit.",
+   "status": "debated",
+   "context": "The fungal links are real. How much they matter to the trees is not settled."
+  },
+  {
+   "claim": "Only beings with brains think. What cells and plants do is automatic response.",
+   "who": "A widely held view in neuroscience and psychology, going back to Aristotle and to René Descartes in the 1600s",
+   "for": "Brains support flexible behaviour, planning and combining ideas on a scale nothing else matches. A clear boundary keeps words exact.",
+   "against": "The boundary has moved again and again, from people only, to mammals, to birds, to octopuses and bees. Single cells meet the working list of sensing, comparing, choosing and remembering.",
+   "status": "debated",
+   "context": "This is the view most school books still give. It is stated here in its strongest form, with the evidence that presses against it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A bacterium's run and tumble can be written down as a few chemical steps. Your choice between idli and dosa can, in principle, be written as chemical steps in neurons. Does explaining the steps mean no one was choosing?",
+   "kind": "deep",
+   "hint": "Ask yourself if an explanation of how something happens removes the thing that happens."
+  },
+  {
+   "q": "In the slime mould's network, no part saw the whole plate. Where, then, was the decision made?",
+   "kind": "deep",
+   "hint": "Try the same question on a cricket team, an ant nest and your own brain, where no single neuron sees the whole picture."
+  },
+  {
+   "q": "Is a slime trail a memory, or only a mark? And is your school diary part of your memory?",
+   "kind": "deep",
+   "hint": "Decide first what a memory has to do. Then check whether it matters where the record is kept."
+  },
+  {
+   "q": "A thermostat senses and acts. A bacterium senses and acts. What, if anything, is the difference between them?",
+   "kind": "deep",
+   "hint": "Think about who built each one, what each one is keeping going, and what happens to each if they fail."
+  },
+  {
+   "q": "If you cannot ask a being what they experience, what evidence would persuade you that they experience something? What would persuade you that they do not?",
+   "kind": "deep",
+   "hint": "Remember that you cannot look inside another person's experience either. List what you rely on with people."
+  },
+  {
+   "q": "If plants sense, remember and decide, does that change how a family should eat, farm or cut a tree? Everyone must eat someone.",
+   "kind": "big",
+   "hint": "Jain families, forest communities and farmers have each worked out answers. Compare what each answer protects."
+  },
+  {
+   "q": "Aristotle's ladder put people on top. Who gains when a ladder is drawn, and who drew it?",
+   "kind": "big",
+   "hint": "Notice who always ends up on the top rung of a ladder drawn by people. Imagine one drawn by a fungus."
+  },
+  {
+   "q": "A true result about Stentor was set aside for a hundred years. How should you treat a finding that most experts doubt?",
+   "kind": "big",
+   "hint": "Think about what the doubters checked and did not check. Also think about the many odd claims that really were wrong."
+  },
+  {
+   "q": "You are 30 trillion cells, each sensing and deciding. Are you one thinker or a crowd of them?",
+   "kind": "big",
+   "hint": "Ask the same about a slime mould cut in two, and about two slime moulds who have joined."
+  }
+ ],
+ "story": {
+  "title": "Three Twigs on a Wet Log",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Meppadi in Wayanad, Kerala. The people and the log are imagined. What is real: yellow slime moulds do appear on rotting wood in the monsoon, they crawl about a centimetre an hour, they move away from bright light and dry air, and they gather on oat flakes. What it is like to be a slime mould is not known to anyone.",
+  "text": [
+   "It had rained on Wayanad for nine days. On the tenth morning Nimmi, who was ten, found a patch of bright yellow on the fallen jackfruit log behind the house. It was as wide as her hand, flat and wet, with a frilled front edge and thin veins behind.",
+   "'Somebody spilled turmeric,' said her cousin Jomon, who was twelve and visiting from Kochi.",
+   "'Turmeric does not have veins,' said Nimmi.",
+   "Ammini chechi was passing with her rain hat and her notebook. She was a forest watcher, and she counted frogs for the department. She bent over the log for a long moment. 'Slime mould,' she said. 'One single cell, big enough to see. They are eating the bacteria on your log.' She pushed a twig into the bark just at the frilled edge. 'Look again after lunch.'",
+   "After lunch the yellow edge was past the twig by the width of two fingers. The veins behind had shifted too. One had grown thick. Three had gone.",
+   "'It moved!' said Jomon. Then he frowned. 'I mean, they moved. But that is only chemistry. Wet stuff flows to where it is wetter. No brain, no thinking. Our teacher said.'",
+   "'Maybe,' said Ammini chechi. 'How would we find out?'",
+   "Nimmi thought. 'Give them a choice. If they only flow where it is wet, they will go the wet way every time.'",
+   "So they did. Jomon fetched a spoon of raw oats from the kitchen. Nimmi put a small heap on the log a hand's length to the left of the yellow edge, on a dry patch under the roof's overhang. To the right the bark was dark and dripping, and there was no food. She pushed in a second twig at the edge.",
+   "'Wet side,' said Jomon. 'Ten rupees.'",
+   "'I do not bet,' said Ammini chechi, 'but I will write down your guess.' She did.",
+   "By evening the frilled edge had split into two arms. One arm reached right, into the dripping bark. One reached left, towards the dry patch and the oats. Jomon looked pleased, then puzzled.",
+   "In the morning the right arm was gone. Not dried up, but taken back. Only a faint shiny track showed where the arm had been. The left arm had reached the oats and spread over them like a yellow glove. Behind, one thick vein ran straight back to the main body.",
+   "Nobody spoke for a little while. A whistling thrush sang somewhere down the slope.",
+   "'They tried both ways,' Nimmi said slowly. 'Then they kept the one that paid.'",
+   "'That is still chemistry,' said Jomon, but with less force. 'More food comes down that tube, so the tube grows. The other tube gets nothing, so it shrinks. Nobody decided.'",
+   "'That is a good explanation,' said Ammini chechi. 'I think it is even the right one. Now tell me how you decided to bet on the wet side.'",
+   "Jomon opened his mouth. He shut it again. 'I... thought of wet things. It felt right.'",
+   "'Some paths in your brain carried more signal than others,' said Ammini chechi, 'and the ones that carried more won. I am not teasing you. That is roughly what the brain scientists say. So I ask both of you. When the explanation is tubes and flow, is there still a choosing? Or does a choosing need something more?'",
+   "'It needs someone to know they are choosing,' said Jomon.",
+   "'Did you know, yesterday? Or did you find the answer already there?'",
+   "Jomon did not answer that.",
+   "Nimmi was looking at the shiny track on the right, where the arm had been taken back. 'They left a mark where there was nothing to eat,' she said. 'Will they go that way again?'",
+   "'People who study them say they keep off their own old trails,' said Ammini chechi. 'It saves them searching a place twice.'",
+   "'Then the log is their notebook,' said Nimmi.",
+   "Ammini chechi looked at her own notebook, damp at the corners, full of frog counts she would never keep in her head. She laughed. 'Then we are two of a kind, they and I.'",
+   "Nimmi pushed in a third twig at the new yellow edge. Three twigs now stood on the log in a crooked line, like a sentence the slime mould had written and she had only underlined.",
+   "'I still say there is nobody in there,' said Jomon. 'I just cannot say how I would know.'",
+   "'Keep both halves of that sentence,' said Ammini chechi, and she went down the path to count her frogs."
+  ],
+  "epiphany": "The slime mould's choice has a full explanation in tubes and flow, and so, in outline, does a child's choice in neurons and signals. Explaining how a choice is made does not settle whether someone is there making it.",
+  "ask": [
+   "Jomon says a choosing needs someone who knows they are choosing. Do you agree? Can you think of a choice you made without knowing?",
+   "Nimmi calls the log the slime mould's notebook. Is a record kept outside the body a real memory?",
+   "What other test could the three of them set up on the log to learn more?"
+  ],
+  "art": [
+   "A wet jackfruit log behind a tiled house in the rain, with a hand-sized yellow web on the bark and a girl crouching to look.",
+   "The same log with a small heap of oats on a dry patch to the left, dripping bark to the right, and the yellow edge splitting into two arms.",
+   "Three twigs in a crooked line on the log, the yellow web spread over the oats, and a woman in a rain hat walking away down a forest path."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, European science followed Aristotle. Plants only grow, animals sense, and people alone reason. It fitted what anyone could see: a tree stands still, and a bacterium was too small to see at all. In the 1600s René Descartes went further and described non-human animals as machines. The first cracks came from patient watching. In 1880 Charles and Francis Darwin showed that a root tip senses and directs the bending behind. In the 1880s Wilhelm Pfeffer saw bacteria swim to food. From about 1900 Jagadish Chandra Bose in Kolkata recorded electrical signals in plants, with instruments he built himself. In 1906 Herbert Spencer Jennings reported a single cell, Stentor, choosing between actions. Most of this was doubted or forgotten for decades, partly because no one could explain how it worked. From the 1960s Julius Adler and others found the bacterium's sensor molecules and chemical record. In 2000 Toshiyuki Nakagaki's slime mould solved a maze. In 2016 Audrey Dussutour's team showed habituation in a slime mould, and in 2019 Jennings's Stentor result was confirmed.",
+  "who": "Charles and Francis Darwin, Wilhelm Pfeffer, Jagadish Chandra Bose, Herbert Spencer Jennings, Julius Adler, Toshiyuki Nakagaki, Monica Gagliano, Audrey Dussutour, Jeremy Gunawardena",
+  "when": "1880 to 2019",
+  "wrong_idea": "Only animals with brains sense, choose and remember, and plants and microbes merely grow. It was believable because plants move too slowly for our eyes and single cells are too small to see."
+ },
+ "roots": {
+  "context": "You have watched a root choose a direction, and you have met single cells who sense, compare and remember. Now we ask what that tells us about who does the thinking in you, and in the world.",
+  "deep_truth": {
+   "truth": "In the Turned Sprout Test, the root tip sensed which way was down. The bend came a few millimetres behind the tip, where other cells do the growing. No single cell both sensed and bent. So the turn was made by many cells passing a signal along. A decision can belong to a whole group, with nobody in charge of it.",
+   "habit": "We look for 'the decider': the one place, such as a brain or a boss, where a choice is made. That habit makes us think a being with no such place cannot be choosing.",
+   "evidence": "The roots of the turned sprouts bent in a corner behind the tip within a day or two, and the roots of the sprouts left alone did not. The Darwins' cut-tip test shows the sensing is at the tip, and the bending zone is somewhere else."
+  },
+  "three": {
+   "who_am_i": "Your choices feel as if one 'you' makes them. Yet no single neuron in your brain decides anything. A choice of yours is made by billions of cells passing signals, like the root's choice with more cells. So 'I decided' is a true report about a whole community of cells.",
+   "what_is_life": "Every living being in this lesson senses, weighs and acts to keep going. The bacterium, the slime mould, the root and the fungus all do it. Thinking, in this working sense, looks like part of what being alive is.",
+   "what_is_this_world": "The world is full of deciding that we walk past: in the soil under a footpath, in a pot of curd, in a wet log. A forest floor is a meeting of many kinds of knowing. We are one kind among them, made of the same sort of cells."
+  },
+  "thread": "This lesson began with a root that turned, and it found the same pattern at every size: sense, pass a signal, act, keep a record. The pattern does not depend on neurons, and it does not need a centre. Your own thinking is built from cells who each do a small version of it. Consciousness is the ground from which all of this sensing and choosing arises, in a bacterium as in a child. Most scientists stop before that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Aitareya Upanishad, chapter 3",
+    "teaching": "The sage lists all beings: those born from eggs, from wombs, from moisture and from sprouts, those who walk, those who fly and those who stand still. All of them, he says, are led by awareness and rest in awareness.",
+    "link": "The list includes beings born from sprouts and beings who do not move, which means plants. The sage speaks of the ground of all beings. The lesson's science shows something smaller and testable: plants and single cells sense, signal and remember."
+   },
+   {
+    "source": "Tolkappiyam, Porulatikaram, the section called Marabiyal",
+    "teaching": "This old Tamil grammar sorts living beings by the number of their senses, starting with grass and trees, who know by touch.",
+    "link": "The text places trees and people in one family of knowing beings, differing by degree. Basal cognition makes a similar claim from experiments, and finds far more than one sense in a plant."
+   },
+   {
+    "source": "Chandogya Upanishad 6.11",
+    "teaching": "Uddalaka shows his son Shvetaketu a great tree. Strike the root, the middle or the top, and the tree still lives and drinks. The living self fills the whole tree, he says, and is not in one place.",
+    "link": "In the sprout test, the choice to turn was not in one cell. The teaching is about the self and the test is about a signal, so they are not the same claim. Both ask us to stop looking for one small spot."
+   }
+  ],
+  "science": [
+   {
+    "text": "Single cells sense, compare the present with the recent past, choose between actions and keep records that change what they do later.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether sensing and choosing in cells, plants and fungi come with any inner experience is unknown, and no test for it has been agreed.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Lincoln Taiz and co-authors, and most neuroscientists",
+   "view": "What cells and plants do is impressive and fully explained by chemistry shaped by evolution. Awareness, on the evidence we have, is made by certain kinds of brains. Calling a root's bending 'thinking' adds a word and explains nothing more."
+  },
+  "practice": {
+   "title": "Thirty seconds as a root",
+   "mins": 3,
+   "say": "Sit on the floor with your eyes closed. For half a minute, do not use any words in your head. Only notice what your body senses: which way is down, where the floor presses, where the air is cooler. Now lean very slowly to one side until your body corrects you. Notice that the correcting came before any thought in words. Open your eyes. Tell me one thing your body knew that 'you' did not have to think about.",
+   "kid": "Sit on the floor and close your eyes. For half a minute, use no words in your head. Notice which way is down and where the floor presses on you. Lean slowly to one side until your body pulls you back. Did your body decide before you did?"
+  },
+  "ask": [
+   "When your body corrected your lean, who decided: you, your muscles, your cells, or all of them together?",
+   "If a choice can belong to a group with nobody in charge, what else in your life is decided that way?",
+   "Where would you look for the line between a being who thinks and one who does not? What would you test?"
+  ],
+  "art": "A child sitting with eyes closed on a floor, and under the floor a cut-away of soil with roots, fungal threads and tiny bacteria, all drawn with the same small signal-arrows."
+ },
+ "open_questions": [
+  {
+   "q": "Is there anything it is like to be a bacterium, a slime mould or a plant?",
+   "why_open": "Science has no instrument for inner experience and no agreed definition of consciousness. Researchers do not even agree on what evidence would count."
+  },
+  {
+   "q": "Where exactly does a slime mould keep what they have learned?",
+   "why_open": "Taking up the bitter chemical into the body explains part of it. How a timing pattern, such as cold air every hour, is stored in a single cell is not known."
+  },
+  {
+   "q": "Do plants learn by linking two events, as a dog links a bell with food?",
+   "why_open": "One team reported it in pea plants in 2016. A careful repeat by another team in 2020 did not find it. More tests are needed."
+  },
+  {
+   "q": "How much food and information really passes between forest trees through fungi?",
+   "why_open": "Following marked carbon through soil is hard, and it is harder still to prove the fungus was the route. Field results disagree."
+  },
+  {
+   "q": "How does a single cell such as Stentor choose between two actions when everything outside is the same?",
+   "why_open": "The 2019 tests showed the choice behaves like a coin toss with fixed odds. The molecules that set those odds have not been found."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids stance on thinking as a basic process of sensors, ion flow, signals and genetic switches, and on consciousness as the ground"
+  ],
+  "science": [
+   "Nakagaki, Yamada and Tóth, 'Maze-solving by an amoeboid organism', Nature, 2000",
+   "Tero and others, 'Rules for biologically inspired adaptive network design', Science, 2010",
+   "Saigusa, Tero, Nakagaki and Kuramoto, 'Amoebae anticipate periodic events', Physical Review Letters, 2008",
+   "Reid, Latty, Dussutour and Beekman, 'Slime mold uses an externalized spatial memory', PNAS, 2012",
+   "Boisseau, Vogel and Dussutour, 'Habituation in non-neural organisms: evidence from slime moulds', Proceedings of the Royal Society B, 2016",
+   "Dexter, Prabakaran and Gunawardena, 'A complex hierarchy of avoidance behaviors in a single-cell eukaryote', Current Biology, 2019",
+   "Macnab and Koshland, 'The gradient-sensing mechanism in bacterial chemotaxis', PNAS, 1972",
+   "Gagliano, Renton, Depczynski and Mancuso, 'Experience teaches plants to learn faster and forget slower', Oecologia, 2014",
+   "Toyota and others, 'Glutamate triggers long-distance, calcium-based plant defense signaling', Science, 2018",
+   "Fukasawa, Savoury and Boddy, 'Ecological memory and relocation decisions in fungal mycelial networks', ISME Journal, 2020",
+   "Simard and others, 'Net transfer of carbon between ectomycorrhizal tree species in the field', Nature, 1997",
+   "Karst, Jones and Hoeksema, 'Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests', Nature Ecology and Evolution, 2023",
+   "Taiz and others, 'Plants neither possess nor require consciousness', Trends in Plant Science, 2019",
+   "Lyon, Keijzer, Arendt and Levin, 'Reframing cognition: getting down to biological basics', Philosophical Transactions of the Royal Society B, 2021",
+   "Charles Darwin and Francis Darwin, 'The Power of Movement in Plants', 1880",
+   "Jagadish Chandra Bose, 'The Nervous Mechanism of Plants', 1926"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. The lesson treats plants, fungi, slime moulds and cells as living beings who are never called 'it', states the stance on thinking as plain fact, and gives the opposing scientific view beside it each time. No card tells a child what any being feels. Where inner experience comes up, the text says that nobody knows.",
+  "main_investigation": "The Turned Sprout Test. Soak whole green moong overnight and sprout them in a damp cloth until the roots are about 1 centimetre long, usually 1 to 2 days. Press 6 sprouts between wet tissue paper and the inside wall of a clear plastic box, roots pointing down, 3 on one wall and 3 on the opposite wall, and stand the box in a dim cupboard. After the roots have grown a little, turn the box a quarter turn so that 3 roots now lie sideways and mark each tip's place on the outside with a pen. The other 3 are the comparison, kept in a second box that is not turned. Before looking, the child guesses what the sideways roots will do and says why. Check at 24 and 48 hours and draw each root. The sideways roots should have bent to grow down, with the bend a few millimetres behind the tip. Then turn the box again and see whether the roots choose again. Backup: in cold weather roots grow slowly, so allow 3 days or keep the box in the least cold room. If moong fail to sprout, use chana or rajma, which take a day or two longer. Keep the tissue wet and never standing in water.",
+  "verify": [
+   "E. coli length of about 2 thousandths of a millimetre and swimming speed of about 10 to 20 body lengths a second.",
+   "Macnab and Koshland 1972 as the source of the sudden-mixing test of comparing across time.",
+   "Nealson and Hastings 1970 for quorum sensing in glowing bacteria, and the current species name Aliivibrio fischeri.",
+   "Jennings 1906 on Stentor roeselii, the failed repeat of the 1960s using a different species, and the 2019 Current Biology confirmation by Dexter, Prabakaran and Gunawardena.",
+   "David Rogers's 1950s film of a neutrophil chasing a bacterium.",
+   "Nakagaki 2000: four routes in the maze and oat flakes as food. Tero 2010: 36 food points for the towns around Tokyo and the use of light for hills and sea.",
+   "Saigusa 2008: three pulses about an hour apart and slowing at the time of the missing fourth.",
+   "Boisseau, Vogel and Dussutour 2016: quinine or caffeine on the bridge, days needed to habituate, and Vogel and Dussutour 2016 on passing the habituation by joining for about three hours. The one-month dried-crust result is from a later paper by the same group.",
+   "Reid 2012 slime-trail avoidance, done at the University of Sydney.",
+   "Toyota 2018: signal speed of about 1 millimetre a second, and glutamate as the wound signal.",
+   "Venus flytrap: two touches within about 20 to 30 seconds.",
+   "Gagliano 2014: drop height of about 15 centimetres and memory lasting 28 days. The 2016 pea-plant result and the 2020 failed repeat by Kasey Markel.",
+   "Fukasawa, Savoury and Boddy 2020 details of the moved wood block.",
+   "Simard 1997 species: paper birch and Douglas fir. Karst, Jones and Hoeksema 2023 conclusions.",
+   "About nine in ten land plant species having root fungi. Sal trees depending on root fungi.",
+   "The Oregon honey fungus area of about 9 square kilometres.",
+   "The 2007 letter against 'plant neurobiology' signed by 36 scientists. Taiz 2019 having eight authors in all.",
+   "Tolkappiyam, Marabiyal: the list of beings with one to six senses, and the date range scholars give the text.",
+   "Tattvartha Sutra chapter 2 on one-sensed beings. Aitareya Upanishad chapter 3 listing beings born of sprouts. Chandogya Upanishad 6.11 on the tree. The Bhrigu and Bharadvaja dialogue in the Shanti Parva.",
+   "Arthur Reber's 'cellular basis of consciousness' date of 2016. The New York Declaration on Animal Consciousness, 2024.",
+   "The 2020 frog-cell clumps by Kriegman, Blackiston, Levin and Bongard, and that the pile-making behaviour was reported in their work.",
+   "That yellow slime moulds are commonly seen on monsoon logs in Kerala, Karnataka and the Northeast.",
+   "That the Turned Sprout Test gives a visible bend within 24 to 48 hours at room temperatures from about 18 to 35 degrees Celsius."
+  ],
+  "flashcard_words": [
+   "cognition",
+   "cell",
+   "bacterium",
+   "sensor (receptor)",
+   "molecule",
+   "chemotaxis",
+   "run and tumble",
+   "quorum sensing",
+   "gene",
+   "DNA",
+   "white blood cell",
+   "memory cell",
+   "vaccine",
+   "slime mould",
+   "nucleus",
+   "maze",
+   "network",
+   "habituation",
+   "ion",
+   "electrical signal",
+   "calcium",
+   "root cap",
+   "starch",
+   "hormone",
+   "auxin",
+   "fungus",
+   "mycelium",
+   "hyphae",
+   "spore",
+   "mycorrhiza",
+   "memory",
+   "gene switch",
+   "basal cognition",
+   "neuron",
+   "consciousness",
+   "inner experience",
+   "classification",
+   "fair test"
+  ]
+ }
+}

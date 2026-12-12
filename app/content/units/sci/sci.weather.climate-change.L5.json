@@ -1,0 +1,748 @@
+{
+ "id": "sci.weather.climate-change.L5",
+ "title": "Climate and climate change: how a few gases in the air keep the Earth from freezing, why the Earth is heating, and what people can do",
+ "level": 5,
+ "summary": {
+  "text": "A blanket has no fire and no battery inside. So why are you hot under it, and what would the same blanket do to a cube of ice? In this lesson you test that with ice and cloth, and find that a blanket makes no heat at all. Then you meet the gases that do a similar job for the whole Earth, and Eunice Foote, who tested one of them in 1856. You see why adding to those gases is heating the Earth, what that changes for India's monsoon, glaciers and coasts, and what people are doing about it.",
+  "art": "Two ice cubes on a steel plate, one bare and one wrapped in three layers of cotton cloth, with a child's hand inside a sock beside them."
+ },
+ "intro": {
+  "hook": "Put one hand inside a thick sock and leave the other hand bare. Wait for one minute. Which hand is hotter? Now here is the puzzle: where did that heat come from?",
+  "text": "The sock has no heater in it. Yet the hand inside gets hotter. Today you will test what a covering really does, using ice cubes and cloth. Then you will look at the Earth, which has a covering of its own. The air holds a few gases that slow down the heat leaving our planet. Without them the Earth would be frozen. With too much of them, the Earth heats up. People have been adding to these gases for about 250 years. This lesson shows how we know that, what it is changing in India, and what people are doing about it.",
+  "art": "A child with one hand in a thick sock and one hand bare, looking from one to the other, with a small picture of the Earth wrapped in a thin layer of air in a thought bubble."
+ },
+ "outcomes": [
+  "I can explain that the Earth's temperature is set by a balance between sunlight coming in and heat going out.",
+  "I can say what a greenhouse gas is, name four of them, and explain how they slow the heat leaving the Earth.",
+  "I can tell what Eunice Foote tested in 1856, what she found, and what her test could not show.",
+  "I can explain where the extra carbon dioxide in the air comes from, and how scientists measured its rise.",
+  "I can describe what a hotter Earth changes for India's monsoon, glaciers and coasts, using numbers.",
+  "I can tell apart the two jobs people are doing: putting less greenhouse gas into the air, and getting ready for the changes.",
+  "I can give more than one view on who should do how much, and say what scientists still do not know."
+ ],
+ "explanations": [
+  {
+   "concept": "The whole Earth has an average temperature, and it is about 15 degrees Celsius",
+   "status": "defined",
+   "definition": "The Earth's average surface temperature is the average of the air temperature just above the land and the sea, over the whole planet and the whole year. It is about 15 degrees Celsius.",
+   "description": "Ladakh in January can be at minus 20 degrees Celsius. Chennai in May can be at 40. Scientists take readings like these from thousands of weather stations, ships, floating buoys and satellites. They average them over the whole Earth and the whole year. The answer is about 15 degrees Celsius. This one number hides every hot afternoon and every cold night. But it is very steady. From one year to the next it changes by only a fraction of a degree. So when this number moves by one whole degree and stays there, something large has changed. The rest of this lesson is about what sets this number.",
+   "examples": [
+    "Your own body has one number like this too. A healthy person's inside temperature stays near 37 degrees Celsius, though the hands may be cold and the forehead hot.",
+    "Climate means the usual pattern of weather in a place, taken over about 30 years. The lesson on why Kerala is wet and Ladakh is dry explains this."
+   ],
+   "perspectives": [
+    {
+     "who": "Kautilya's Arthashastra, book 2, in the chapter on the officer in charge of farming, written in India about 2,000 years ago",
+     "explanation": "The text tells the officer to keep a bowl for measuring rain, and lists how much rain different regions usually get. So people in India were keeping numbers on the usual weather of a place long before the thermometer was invented."
+    },
+    {
+     "who": "Scientists who build the temperature record, such as the teams at the India Meteorological Department in Pune",
+     "explanation": "One station can be wrong. A town grows round it, or the thermometer is moved. So they trust the average only because thousands of separate readings, taken in different ways, show the same change."
+    }
+   ],
+   "art": "A globe with small thermometers dotted on land, on ships and on buoys, all feeding into one large thermometer that reads 15 degrees Celsius.",
+   "context": "This card gives the one number that climate change is measured by: the Earth's average temperature."
+  },
+  {
+   "concept": "Sunlight comes in as light we can see, and the Earth sends heat out as light we cannot see",
+   "status": "defined",
+   "definition": "Infrared is a kind of light that our eyes cannot see and our skin feels as heat. Every object gives off infrared, and a hotter object gives off more.",
+   "description": "Sunlight reaches the ground and heats it. But the ground does not keep that heat for ever. Hold your palm near a wall that has been in the sun all day, after sunset. You feel heat coming off it, though the wall is not glowing. The wall is giving off infrared. Infrared is light with waves a little longer than red light. Our eyes cannot see it. The land, the sea and the clouds all give off infrared, day and night. This is the only way the Earth can lose heat to space, because space has no air to carry heat away. So energy arrives as sunlight and leaves as infrared.",
+   "examples": [
+    "A night camera that shows people as bright shapes in the dark is catching the infrared their bodies give off.",
+    "A tawa taken off the stove looks the same as a cold tawa. Your hand held above it, at a safe distance, can tell the difference.",
+    "A clear winter night in Delhi or Bengaluru is colder than a cloudy one. With no cloud above, the ground's infrared escapes more easily."
+   ],
+   "perspectives": [
+    {
+     "who": "William Herschel, an astronomer in England, in 1800",
+     "explanation": "He spread sunlight into its colours with a glass prism and put a thermometer in each colour. Then he put one just past the red end, where he saw no light. That thermometer rose the most. He had found light that the eye cannot see."
+    },
+    {
+     "who": "Physicists, on the word 'energy'",
+     "explanation": "Scientists can count energy and follow it from sunlight to heat to infrared. The count always adds up. But science has no final answer to what energy is. It is a number that stays the same while everything else changes."
+    }
+   ],
+   "art": "The Sun sending yellow arrows down to a patch of ground with a house and a field, and the ground sending wavy red arrows upward, labelled 'infrared, which we cannot see'.",
+   "context": "This card explains how the Earth gets rid of the heat that sunlight brings, which is the first step to understanding the greenhouse effect."
+  },
+  {
+   "concept": "The Earth's temperature settles where the energy going out equals the energy coming in",
+   "status": "defined",
+   "definition": "A planet is in energy balance when it sends out as much energy each second as it takes in. Its temperature stays steady only at that point.",
+   "description": "Think of a bucket under a running tap, with a hole near the bottom. Water comes in at a steady rate. The deeper the water gets, the faster it pushes out through the hole. So the level rises until the water leaving equals the water arriving. Then it stays there. The Earth works the same way. Sunlight is the tap. Infrared leaving to space is the hole. The level of the water is the temperature. A hotter Earth gives off more infrared, so the temperature rises only until the outflow matches the inflow. Now make the hole a little smaller. The tap has not changed, but the level climbs to a new, higher mark.",
+   "examples": [
+    "Of every 100 parts of sunlight that reach the Earth, about 30 bounce straight back to space off clouds, ice and bright sand. About 70 are taken in and must leave again as infrared.",
+    "A pot on a low stove does not get hotter for ever. It reaches a temperature where it loses heat to the kitchen as fast as the stove supplies it.",
+    "Put a lid on that pot and it gets hotter on the same low stove. The stove gave no extra heat. The lid slowed the heat that was leaving."
+   ],
+   "perspectives": [],
+   "one_view": "That a planet's temperature settles where energy out equals energy in follows from the counting of energy, which has passed every test. The different views come in when we ask what changes the outflow.",
+   "art": "A bucket with a tap above and a hole near the bottom, the water level marked '15 degrees', beside the Earth with sunlight arrows in and infrared arrows out.",
+   "context": "This card shows why a planet's temperature is a balance, using a bucket with a hole, so that later cards can show what moves the balance."
+  },
+  {
+   "concept": "With no heat-catching gases the Earth would be at about minus 18 degrees Celsius",
+   "status": "defined",
+   "definition": "The natural greenhouse effect is the heating of the Earth's surface by gases in the air that slow the escape of infrared. It makes the surface about 33 degrees Celsius hotter than it would otherwise be.",
+   "description": "Scientists can work out the balance point for a bare Earth. Take the sunlight the Earth absorbs, and ask how hot a ball must be to send that much infrared out. The answer is about minus 18 degrees Celsius. At that temperature the seas would freeze. But the real average is about plus 15. The difference is 33 degrees. Something is slowing the infrared on its way out, like a smaller hole in the bucket. That something is in the air. A few gases catch the infrared rising from the ground and send part of it back down. This is called the natural greenhouse effect. It is far older than people, and life as we know it depends on it.",
+   "examples": [
+    "The Moon is the same distance from the Sun as we are, and has almost no air. Its ground reaches about 120 degrees Celsius in the day and falls colder than minus 150 at night.",
+    "Venus has very thick air that is mostly carbon dioxide. Its surface is at about 465 degrees Celsius, hot enough to melt lead, though clouds bounce most of its sunlight away.",
+    "Mars has carbon dioxide air too, but so thin that it holds very little heat. Its average is about minus 60 degrees Celsius."
+   ],
+   "perspectives": [
+    {
+     "who": "Joseph Fourier, a mathematician in France, in 1824",
+     "explanation": "He calculated that a planet of the Earth's size, at our distance from the Sun, should be much colder than it is. He reasoned that the air must be holding heat in, and he was the first to say so in print."
+    },
+    {
+     "who": "James Lovelock and Lynn Margulis, in their Gaia hypothesis of the 1970s",
+     "explanation": "They argued that living beings keep the Earth's air and temperature within the range that suits life, somewhat as a body keeps its own temperature. Most scientists accept that life shapes the air very strongly. Many do not accept that it works like one self-regulating body. The idea is still argued over."
+    }
+   ],
+   "art": "Three planets side by side with thermometers: the Moon with no air, the Earth with a thin blue layer of air at plus 15, and Venus with a thick yellow layer at 465.",
+   "context": "This card shows that the greenhouse effect is natural and needed, by comparing the Earth with a bare Earth, the Moon, Venus and Mars."
+  },
+  {
+   "concept": "The gases that catch infrared are a very small part of the air",
+   "status": "defined",
+   "definition": "A greenhouse gas is a gas that lets sunlight pass through and takes in infrared. The main ones are water vapour, carbon dioxide, methane, nitrous oxide and ozone.",
+   "description": "Air is a mixture of gases. Out of every 100 parts of dry air, about 78 are nitrogen and about 21 are oxygen. These two let infrared pass straight through. The gases that catch infrared are found in the last 1 part. Water vapour, which is water as an invisible gas, does about half of the natural greenhouse effect. Carbon dioxide comes next. Carbon dioxide is the gas you breathe out and that plants take in. It makes up only about 4 parts in every 10,000 parts of air. Methane, the gas in cooking-gas pipes and marshes, is rarer still. So a tiny amount of gas does a very large job. That is why a small change in the amount matters.",
+   "examples": [
+    "Put four drops of ink into a bucket holding 10,000 drops of water, which is about half a litre. The water turns clearly blue. A small part can change how the whole thing treats light.",
+    "Humid nights in Kochi stay hot, and dry desert nights in Jaisalmer turn cold quickly. Water vapour in the air is holding the ground's heat in Kochi.",
+    "Methane rises from flooded paddy fields, from the stomachs of cattle and buffaloes, from rubbish heaps and from leaking gas wells. Methane stays in the air for about 12 years."
+   ],
+   "perspectives": [
+    {
+     "who": "John Tyndall, a physicist in London, from 1859",
+     "explanation": "He built a long tube with a source of infrared at one end and a heat detector at the other. He filled the tube with one gas after another. Oxygen and nitrogen let the infrared through. Water vapour and carbon dioxide blocked a good part of it. His was the first direct measurement of which gases catch infrared."
+    }
+   ],
+   "art": "A square of 10,000 tiny dots standing for air, nearly all grey for nitrogen and oxygen, with just 4 dots coloured red and labelled 'carbon dioxide'.",
+   "context": "This card names the greenhouse gases and shows how little of the air they are, so the child sees why small additions count."
+  },
+  {
+   "concept": "A greenhouse gas molecule takes in infrared, shakes, and sends it out again in every direction",
+   "status": "defined",
+   "definition": "A molecule is a group of atoms joined together. A greenhouse gas molecule can bend and stretch in ways that match infrared, so the molecule takes the infrared in and gives it out again.",
+   "description": "Everything is made of tiny particles called atoms. Atoms join into groups called molecules. A carbon dioxide molecule is one carbon atom with an oxygen atom on each side. The three atoms can bend and stretch like balls on springs. Infrared from the ground has just the right rhythm to set this shaking going. The molecule takes the infrared in, shakes, and then gives infrared out again. But it sends it out in a random direction. About half goes upward and about half goes back down. So some of the heat that was leaving is returned to the ground. Nitrogen and oxygen molecules are pairs of two matching atoms. They cannot shake in the way that catches infrared.",
+   "examples": [
+    "Push a child on a swing in time with the swing, and the swing takes up your push. Push at the wrong rhythm, and very little happens. A molecule takes in only the light whose rhythm matches its own shaking.",
+    "A water molecule has three atoms in a bent shape, and methane has five atoms. Both can shake in many ways, so both catch infrared.",
+    "Heat leaving the ground may be caught and sent on many times, by one molecule after another, before it finally escapes from the top of the air."
+   ],
+   "perspectives": [],
+   "one_view": "How these molecules take in and give out infrared has been measured in laboratories for more than 150 years, and the same physics is used to build gas sensors. No other account of it is held by scientists today.",
+   "art": "A carbon dioxide molecule drawn as three balls joined by springs, with a wavy red arrow coming up from the ground into it and several wavy red arrows leaving it in all directions.",
+   "context": "This card zooms in to one molecule to show what 'catching heat' really means."
+  },
+  {
+   "concept": "The name 'greenhouse effect' fits only partly, because a glasshouse works mostly in another way",
+   "status": "defined",
+   "definition": "A greenhouse, or glasshouse, is a building with clear walls and roof for growing plants. It stays hot mainly because the walls stop the heated air from blowing away.",
+   "description": "The name comes from glasshouses that gardeners in cold countries use. Sunlight passes in through the glass and heats the soil. People once thought the glass kept the heat in by blocking infrared, as the gases in the air do. But a glasshouse stays hot mostly for a simpler reason. Its walls stop the hot air from rising away and mixing with cold air outside. A closed car in the sun gets hot for the same reason. The air around the Earth has no walls or roof. Heat leaves the planet only as infrared, and the gases slow that. So the name is a rough picture. The blanket in your investigation is a rough picture too, and it helps to know where each picture stops fitting.",
+   "examples": [
+    "Open the windows of a hot parked car, and the inside cools in a minute. The glass is still there. The trapped air has been let out.",
+    "Farmers in Himachal Pradesh and near Ooty grow vegetables and flowers under plastic tunnels called polyhouses, which hold heated air round the plants."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert W. Wood, a physicist in the United States, in 1909",
+     "explanation": "He built two small boxes, one covered with glass and one with rock salt, which lets infrared pass. Both got almost equally hot in the sun. He concluded that a glasshouse works by trapping air. His test was small and rough, and later people have repeated it with mixed results, but his main point about glasshouses is accepted."
+    },
+    {
+     "who": "Climate scientists today",
+     "explanation": "Many of them say the name is misleading and keep it only because everyone knows it. Some prefer to speak of the air as a blanket. Others point out that a blanket also works mostly by holding still air. No everyday object catches infrared the way the gases do."
+    }
+   ],
+   "art": "A small glasshouse with hot air trapped inside by its roof, beside the Earth with no roof and infrared arrows being caught by gas molecules.",
+   "context": "This card says honestly where the word 'greenhouse' fits the science and where it does not."
+  },
+  {
+   "concept": "In 1856 Eunice Foote tested gases in sunlight and saw that carbon dioxide got hottest",
+   "status": "defined",
+   "definition": "Eunice Newton Foote (1819 to 1888) was a scientist and campaigner for women's rights in the United States. She was the first person known to show by experiment that carbon dioxide and moist air heat up more than ordinary air in sunlight.",
+   "description": "Eunice Foote worked at home, in New York State. She took glass cylinders about 75 centimetres long and put a thermometer in each. She filled them with different gases: dry air, damp air, and carbon dioxide, which was then called carbonic acid gas. She stood them in the sun and read the thermometers. The cylinder of carbon dioxide got the hottest and took the longest to cool. Damp air got hotter than dry air. She wrote that an atmosphere of this gas would give our Earth a high temperature. Her paper was read out at a large science meeting in August 1856 by a man, Joseph Henry. She did not present it herself. Then her work was forgotten for more than 150 years.",
+   "examples": [
+    "Her paper is titled 'Circumstances Affecting the Heat of the Sun's Rays'. It was printed in the American Journal of Science and Arts in 1856, and is under two pages long.",
+    "In 2011 Raymond Sorenson, a retired oil geologist who collects old science books, came across her paper and wrote about it. Only then did historians begin to credit her.",
+    "Eunice Foote also signed the 1848 Seneca Falls declaration, one of the first public demands for equal rights for women in the United States."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians of science who have studied her paper, such as Roland Jackson in 2019",
+     "explanation": "Her test showed something real, but it could not tell sunlight apart from infrared. Her gases were being heated by the Sun's rays coming in. The greenhouse effect is about the Earth's infrared going out. John Tyndall's tube, three years later, measured that directly. It is not known if Tyndall had read her paper."
+    },
+    {
+     "who": "Scientists and writers who campaigned for her recognition after 2011",
+     "explanation": "She had no laboratory, no post at a university and no place on the stage. She still asked the right question first, and drew the right conclusion about the Earth. They argue that she should be named beside Tyndall wherever the story is told."
+    }
+   ],
+   "art": "A woman in 1850s dress at a sunny window with two tall glass cylinders, each with a thermometer inside, writing numbers in a notebook.",
+   "context": "This card tells who first tested a greenhouse gas, what her experiment was, and why her name was missing for so long."
+  },
+  {
+   "concept": "Carbon moves round between the air, living beings, the sea and the rocks",
+   "status": "defined",
+   "definition": "The carbon cycle is the path carbon atoms take as they move between the air, living beings, the sea, the soil and rocks. Parts per million, written ppm, counts how many molecules out of every million are of one kind.",
+   "description": "The carbon in carbon dioxide does not stay in the air. Plants take carbon dioxide in and build their bodies from the carbon. Animals, including people, eat plants and breathe carbon dioxide out. Fungi and bacteria break down dead bodies and return carbon to the air. The sea takes in carbon dioxide and gives it out. For about 10,000 years before 1750, these flows nearly balanced. Carbon dioxide stayed close to 280 parts per million. That means 280 of every million molecules of air were carbon dioxide. Your own breathing does not add to the total. The carbon you breathe out came from food, and the food plants took it from the air a short while ago.",
+   "examples": [
+    "A coconut tree's trunk, leaves and nuts are built mostly from carbon the tree took out of the air, joined with water from the soil.",
+    "When a fallen leaf rots on a forest floor in the Western Ghats, fungi and bacteria feed on the leaf and breathe the carbon back out as carbon dioxide.",
+    "Sea animals such as corals and clams build shells from carbon dissolved in sea water. Over millions of years, heaps of such shells become limestone rock."
+   ],
+   "perspectives": [],
+   "one_view": "The paths carbon takes have been traced by measuring carbon in air, sea, soil and living bodies for many decades. Scientists differ on the sizes of some flows, but the cycle is not in doubt.",
+   "art": "A loop of arrows joining the air, a coconut tree, a cow, a mushroom on a log and the sea, each arrow labelled 'carbon'.",
+   "context": "This card shows that carbon dioxide is part of a natural cycle that stayed in balance for thousands of years."
+  },
+  {
+   "concept": "Coal, oil and gas hold carbon that was buried for millions of years, and burning them returns it in a few hundred",
+   "status": "defined",
+   "definition": "A fossil fuel is coal, oil or natural gas. It formed from the bodies of plants and tiny sea beings that were buried and pressed under rock for millions of years.",
+   "description": "Not all dead plants rot. Long ago, in swamps, fallen trees sank into mud with no air, and they were buried before fungi and bacteria could break them down. Under heat and pressure, over millions of years, they became coal. Tiny beings that lived in ancient seas became oil and gas in the same slow way. Their carbon was locked out of the cycle. From about 1750, people began to dig up coal and burn it to drive engines. Later came oil and gas. Burning joins the carbon to oxygen and makes carbon dioxide. So carbon that took millions of years to store is going back into the air within a few hundred years. The cycle cannot take it up as fast as it arrives.",
+   "examples": [
+    "Much of India's coal lies in Jharkhand, Odisha and Chhattisgarh. Most of it formed about 300 to 250 million years ago, from forests that grew when India lay far to the south.",
+    "Burning one litre of petrol puts about 2.3 kilograms of carbon dioxide into the air. The gas weighs more than the petrol because each carbon atom joins two oxygen atoms from the air.",
+    "Making cement also releases carbon dioxide, because limestone gives up its carbon when it is heated in a kiln.",
+    "Cutting and burning forests adds carbon dioxide too, and removes trees who would have taken it in."
+   ],
+   "perspectives": [],
+   "one_view": "Where fossil fuels come from and what burning them releases are settled chemistry and geology. The differing views are about what to do, and they come in later cards.",
+   "art": "A cut-away of the ground showing an ancient swamp forest at the bottom turning into a black coal layer, a mine shaft reaching it, and smoke from a chimney above carrying 'carbon' into the air.",
+   "context": "This card explains why burning coal, oil and gas adds carbon dioxide that the natural cycle had put away."
+  },
+  {
+   "concept": "The carbon dioxide in the air has been measured every day since 1958, and it has risen by half since 1750",
+   "status": "defined",
+   "definition": "The Keeling Curve is the graph of carbon dioxide in the air measured at Mauna Loa in Hawaii since 1958. It shows a steady rise with a small up-and-down wave each year.",
+   "description": "In 1958 a young scientist, Charles David Keeling, set up an instrument high on Mauna Loa, a mountain in Hawaii, far from cities. It measured carbon dioxide in clean air. The first year's average was about 315 parts per million. The measurements have never stopped. By 2024 the reading had passed 420. Air trapped in old ice shows that the level was about 280 before 1750. So carbon dioxide has gone up by about half. How do we know the extra comes from fossil fuels? Carbon atoms come in slightly different weights. Carbon from ancient plants has its own mix of these weights. The air's carbon is shifting towards that mix, year by year.",
+   "examples": [
+    "The graph has a small wave each year. Carbon dioxide dips in the northern summer, when the great forests of the north are in leaf and taking it in, and rises again in winter.",
+    "The oxygen in the air is falling by a tiny, measured amount each year, as burning uses it up. The fall is far too small to affect breathing.",
+    "India measures greenhouse gases at stations of its own, for example at Hanle in Ladakh and at Cape Rama in Goa."
+   ],
+   "perspectives": [
+    {
+     "who": "Roger Revelle and Hans Suess, ocean scientists in California, in 1957",
+     "explanation": "Before them, most scientists expected the sea to swallow nearly all the carbon dioxide people made. They showed that sea water takes it up only slowly. They wrote that people were carrying out a large experiment on the planet without having planned it. Keeling's measurements began the next year."
+    }
+   ],
+   "art": "A rising zig-zag line graph from 315 in 1958 to above 420 in 2024, with a small drawing of a hut on a mountain top and a forest that breathes the yearly wave.",
+   "context": "This card gives the measurement that shows carbon dioxide rising, and how scientists know where the extra comes from."
+  },
+  {
+   "concept": "Global warming: the Earth's average temperature has risen by a little over 1 degree Celsius",
+   "status": "defined",
+   "definition": "Global warming is the rise in the Earth's average surface temperature since the late 1800s. Climate change is the wider set of changes that come with it, in rain, ice, seas and seasons.",
+   "description": "More greenhouse gas makes the hole in the bucket smaller. So the temperature climbs towards a new balance. Measurements show this. Compared with the years 1850 to 1900, the Earth's average is now hotter by about 1.1 to 1.3 degrees Celsius. One degree sounds like nothing. You would not notice it in a room. But this is an average over the whole planet and the whole year. At the coldest point of the last ice age, when ice two kilometres thick lay over Canada, the average was only about 5 degrees lower than before 1900. So one degree of the Earth's average is a large amount of heat. The land heats faster than the sea, and the far north heats fastest of all.",
+   "examples": [
+    "Your body at 37 degrees Celsius is well. At 38 you have a fever and feel it everywhere. A small change in an average can mean a big change in how a whole system works.",
+    "India's average temperature rose by about 0.7 degrees Celsius between 1901 and 2018, according to a report by India's Ministry of Earth Sciences in 2020.",
+    "More than nine-tenths of the extra heat has gone into the sea, which is why the air has not heated even more."
+   ],
+   "perspectives": [
+    {
+     "who": "Guy Callendar, a steam engineer in England who studied weather records as a hobby, in 1938",
+     "explanation": "He collected readings from about 150 weather stations and showed that the world had already heated over the past 50 years. He linked it to carbon dioxide from burning coal. Most weather scientists of his time did not accept his claim, partly because he was an outsider. Later records showed he was close to right."
+    },
+    {
+     "who": "Geologists who study the Earth's long past",
+     "explanation": "The Earth has been much hotter than today, and much colder, many times. What stands out now is the speed. Natural changes of this size usually took thousands of years. This one has taken about 150."
+    }
+   ],
+   "art": "A line graph of the Earth's average temperature from 1850 to today, flat with wiggles and then rising by a little over one degree, with a fever thermometer drawn beside it.",
+   "context": "This card says what global warming is, how big it is so far, and why one degree of a whole-planet average is a lot."
+  },
+  {
+   "concept": "How much hotter for each doubling of carbon dioxide? Scientists agree on the direction and still argue about the exact number",
+   "status": "debated",
+   "definition": "Climate sensitivity is the rise in the Earth's average temperature that would follow, in the end, if the carbon dioxide in the air were doubled.",
+   "description": "Everyone who studies this agrees that more carbon dioxide means a hotter Earth. The open question is how much. Scientists ask it in a fixed way: if carbon dioxide doubles, from 280 to 560 parts per million, how many degrees does the Earth gain in the end? The gas alone would give about 1 degree. But heating sets off other changes. Hotter air holds more water vapour, which is a greenhouse gas too. Ice melts, and dark ground takes in more sunlight. Clouds change, and nobody is yet sure which way. These add to the first degree. Today's best estimate is about 3 degrees, with a likely range from 2.5 to 4. The lesson on how scientists study climate explains these knock-on effects.",
+   "examples": [
+    "At the present rate, carbon dioxide would reach double its old level some time in the second half of this century.",
+    "The range matters. At 2.5 degrees per doubling, people have more time to act than at 4."
+   ],
+   "perspectives": [
+    {
+     "who": "Svante Arrhenius, a chemist in Sweden, in 1896",
+     "explanation": "He spent about a year doing the sums by hand. He found that doubling carbon dioxide would heat the Earth by 5 to 6 degrees. He thought this would take thousands of years, and that a milder climate would be welcome in cold Sweden."
+    },
+    {
+     "who": "Syukuro Manabe, working in the United States, in 1967",
+     "explanation": "With Richard Wetherald he built one of the first computer models of the air as a column, with heat moving up through it. Their answer was about 2.3 degrees per doubling. Manabe shared the Nobel Prize in Physics in 2021 for this work."
+    },
+    {
+     "who": "The Intergovernmental Panel on Climate Change, a worldwide group of scientists, in 2021",
+     "explanation": "They compared models, the temperature record, and evidence from ice ages. They gave a best estimate of 3 degrees and said that values below 2 or above 5 are very unlikely. A few scientists still argue for the edges of that range, mostly because of how uncertain clouds are."
+    }
+   ],
+   "art": "A dial like a kitchen scale marked from 1 to 6 degrees, with a wide green band from 2.5 to 4 and a needle at 3, and three small figures labelled 1896, 1967 and 2021 pointing at different marks.",
+   "context": "This card shows a real debate among scientists: the direction of the change is agreed, and the exact size is still being worked out."
+  },
+  {
+   "concept": "Hotter air holds more water, so India's monsoon rain is coming in heavier bursts with longer gaps",
+   "status": "defined",
+   "definition": "For each degree Celsius that air gets hotter, the air can hold about 7 per cent more water vapour before the vapour turns to drops.",
+   "description": "Hot air can hold more water vapour than cold air. That is why wet clothes dry faster on a hot day. For every extra degree, air can hold about 7 per cent more. So over a hotter sea, the monsoon winds can carry more water. When that air finally lets go, more rain can fall in one burst. Hotter air also pulls water out of soil and leaves faster between spells of rain. Records fit this. The total monsoon rain over India has not changed much. But in central India, days of very heavy rain over a wide area became about three times as common between 1950 and 2015. Gentle, steady rain days became fewer. Farmers need steady rain more than they need total rain.",
+   "examples": [
+    "A field of ragi or paddy does well with 10 millimetres of rain on each of ten days. The same 100 millimetres in one afternoon runs off, carries soil away and can flood a town.",
+    "Kerala in August 2018 and Chennai in late 2015 had floods after very heavy rain over a few days. One event cannot prove a change in climate. A count over many years can.",
+    "The lessons on the monsoon and the oceans explain how the winds bring the rain, and how the Pacific Ocean makes some monsoons fail."
+   ],
+   "perspectives": [
+    {
+     "who": "A 2017 study led from the Indian Institute of Tropical Meteorology in Pune",
+     "explanation": "The team counted days when very heavy rain fell over a wide part of central India at once. They found a threefold rise from 1950 to 2015, and linked it to moisture surging in from a hotter Arabian Sea."
+    },
+    {
+     "who": "Scientists who study the dust and smoke in India's air",
+     "explanation": "Smoke and dust shade the land and cool it a little, which weakens the pull that draws monsoon winds inland. So cleaner air could strengthen the monsoon while more greenhouse gas changes it in other ways. How these add up over the coming decades is not settled."
+    }
+   ],
+   "art": "Two rain calendars for the same month side by side: one with ten small rain drops spread over the days, one with a single huge drop and many dry days, above a paddy field.",
+   "context": "This card explains what a hotter Earth changes in the monsoon, the rain that most of India's farming depends on."
+  },
+  {
+   "concept": "Most Himalayan glaciers are shrinking, and people in Ladakh have invented ways to store winter water as ice",
+   "status": "defined",
+   "definition": "A glacier is a large body of ice on land, formed from many years of packed snow, that flows slowly downhill under its own weight.",
+   "description": "High in the Himalaya, snow that falls in winter does not all melt in summer. It packs into ice and forms glaciers. In the dry months, their meltwater feeds streams that villages and rivers depend on. As the air heats, most Himalayan glaciers are losing more ice in summer than they gain in winter. For some years this gives more meltwater. Later, as the ice runs low, it gives less. The effect differs from river to river. The Indus gets a large part of its water from melting snow and ice. The Ganga in the plains gets most of its water from monsoon rain. In Ladakh, where rain is rare, farmers need water in April and May, before the high ice starts to melt.",
+   "examples": [
+    "The Gangotri glacier in Uttarakhand, where the Ganga begins, has melted back by well over a kilometre since surveyors first mapped its end in the 1800s.",
+    "From 1987 the engineer Chewang Norphel built 'artificial glaciers' in Ladakh. He led winter stream water into shaded stone-walled steps, where it froze. It melted in spring, just when the fields needed it.",
+    "In 2013 the engineer Sonam Wangchuk and his students built the first ice stupa: a cone of ice made by spraying piped stream water into the freezing night air. A tall cone has little surface for its size, so it melts slowly."
+   ],
+   "perspectives": [
+    {
+     "who": "Glacier scientists who work in the Karakoram range, north-west of Ladakh",
+     "explanation": "Some glaciers there held steady or even grew for some decades, while most others in the Himalaya shrank. Scientists call this the Karakoram anomaly. They link it to winter snow from western winds, and they are still studying how long it will last."
+    },
+    {
+     "who": "Farmers in Ladakhi villages who use ice stupas",
+     "explanation": "An ice stupa stores only water that would have flowed past in winter. It helps a village through the spring. It does not replace a glacier, and it needs a stream that still runs in winter."
+    }
+   ],
+   "art": "A tall cone of ice beside bare willow trees and brown fields in a Ladakhi valley, with a pipe spraying water at the top and snow peaks behind.",
+   "context": "This card shows what heating does to India's mountain ice, and an invention from Ladakh that helps farmers cope."
+  },
+  {
+   "concept": "The sea is rising for two reasons: hotter water takes more room, and ice on land is melting into the sea",
+   "status": "defined",
+   "definition": "Sea level rise is the rise in the average height of the sea's surface. The average has gone up by more than 20 centimetres since 1900.",
+   "description": "Water swells a little when it gets hotter. The sea has taken in most of the extra heat, so the sea takes up more room. That is one reason the sea is rising. The other is ice on land. When glaciers and the ice sheets of Greenland and Antarctica melt, new water runs into the sea. Ice that is already floating adds nothing when it melts. The world's sea level has risen by more than 20 centimetres since 1900. It is now rising by about 4 millimetres a year. That is slow enough for people to plan for. India has thousands of kilometres of coast, and big cities such as Mumbai, Chennai, Kochi and Kolkata sit close to sea level.",
+   "examples": [
+    "Float an ice cube in a tumbler of water and mark the level. When the cube has melted, the level has not moved. A floating piece of ice already pushes aside as much water as it will become.",
+    "In the Sundarbans, at the mouth of the Ganga and Brahmaputra, some low islands have lost land to the sea, and families have moved to higher islands. The ground there is also sinking, which adds to the rise.",
+    "Mangroves are trees who grow with their roots in salt water. Their tangled roots slow waves and hold mud in place, so the shore builds up."
+   ],
+   "perspectives": [
+    {
+     "who": "The economists Saudamini Das and Jeffrey Vincent, in a study published in 2009",
+     "explanation": "They compared villages in Odisha that were hit by the great cyclone of 1999. Villages with wider belts of mangrove between them and the sea lost fewer lives. Their study is one reason Odisha, Tamil Nadu and Kerala now replant mangroves."
+    },
+    {
+     "who": "Scientists who study the Antarctic ice sheets",
+     "explanation": "The rise by the year 2100 is likely to be between about 30 centimetres and 1 metre. The wide range comes from two things nobody can yet state: how much greenhouse gas people will add, and how quickly the great ice sheets respond to heat."
+    }
+   ],
+   "art": "A cut-away of a coast showing mangrove trees with stilt roots in shallow water, small waves breaking among the roots, and a fishing village on calm ground behind them.",
+   "context": "This card explains why the sea is rising, how fast, and how mangroves help India's coasts."
+  },
+  {
+   "concept": "Farmers and fishers keep climate records of their own, in calendars, sayings and seeds",
+   "status": "defined",
+   "definition": "Traditional knowledge of climate is what farming and fishing communities have learnt over many generations about the timing of rain, wind and seasons in their own place.",
+   "description": "A thermometer record in India goes back about 150 years. A farming calendar can hold the experience of many more generations. In Kerala, farmers divide the year into 27 periods called njattuvela, each about two weeks long, named by the Sun's place among the stars. Each has its own expected rain and its own job. The Thiruvathira njattuvela, in late June, is known for steady rain and is the time to plant pepper vines. Calendars like this are a kind of climate record. When farmers say that the rain of a named period now comes late, or all at once, they are reporting a change. Scientists now compare such reports with instrument records. Often the two agree, and each catches things the other misses.",
+   "examples": [
+    "Millets such as ragi, jowar and bajra need much less water than paddy, and ripen even when the rain is patchy. Many farmers are sowing them again as the rain becomes less steady.",
+    "Near Zaheerabad in Telangana, groups of women farmers in the Deccan Development Society keep their own banks of millet and pulse seeds. They pick the varieties that did well in poor rain and share them between villages.",
+    "Fishers on the Kerala coast watch for the chakara, a calm muddy patch of sea that forms near the shore in the monsoon and draws fish. They pass on where and when to look for it."
+   ],
+   "perspectives": [
+    {
+     "who": "The Tirukkural, chapter 2, 'The greatness of rain', by Tiruvalluvar, written in Tamil about 1,500 to 2,000 years ago",
+     "explanation": "Its ten couplets say that the world goes on only because rain falls, and that without water no order of life can last. The poet treats rain as the thing every other good depends on. That is very close to how a farmer, and a climate scientist, sees the monsoon."
+    },
+    {
+     "who": "Varahamihira's Brihat Samhita, written in Ujjain in the 6th century CE",
+     "explanation": "Several chapters teach how to judge the coming rain from clouds, winds and the months before the monsoon, and how to measure rain in a vessel. Modern tests find that some of these signs work no better than chance. Others record real patterns."
+    },
+    {
+     "who": "Scientists at agricultural universities who work with farmers",
+     "explanation": "A saying cannot give a number, and memories fade or shift. An instrument cannot say what a change did to a crop or a catch. Used together, the two kinds of record give a fuller picture than either alone."
+    }
+   ],
+   "art": "A group of women farmers in Telangana sitting round clay pots of different millet seeds, with one woman holding up a head of jowar, and a simple rain calendar drawn on the wall behind.",
+   "context": "This card shows that knowledge of climate also lives in farming calendars, seeds and fishing lore, and how it meets instrument science."
+  },
+  {
+   "concept": "Who put the extra gas in the air, and who should do how much? People disagree, and the question is about fairness",
+   "status": "debated",
+   "definition": "Emissions are the greenhouse gases that people's activities put into the air. They are usually counted in tonnes of carbon dioxide per person per year.",
+   "description": "The extra carbon dioxide did not come equally from everyone. On average, each person in India adds about 2 tonnes a year. The world average is under 5 tonnes. In the United States it is about 14. Countries that built factories early have added the most over time, and the gas they added long ago is still in the air. Within every country, too, some people add far more than others. Most emissions come from how electricity, steel, cement and transport are made. No child and no single family chose that system. It was built over 250 years, before people understood what the gas does. So nobody needs to feel guilty for switching on a fan. The real question is how to share the work of changing the system.",
+   "examples": [
+    "A family that cooks on gas, rides a bus and uses a few lights adds very little. Long flights, large cars and air-conditioned buildings add much more.",
+    "India has promised to bring its emissions down to 'net zero' by 2070. Net zero means adding no more greenhouse gas than is taken out again."
+   ],
+   "perspectives": [
+    {
+     "who": "India and many other countries of Asia, Africa and South America, at the United Nations climate talks since 1992",
+     "explanation": "The countries that grew rich by burning coal and oil have used up most of the room in the air. They should cut first and fastest, and help pay for clean power elsewhere. The 1992 climate treaty calls this 'common but differentiated responsibilities'."
+    },
+    {
+     "who": "The United States, the European Union and some small island countries",
+     "explanation": "The air responds to the total, whoever adds it. China and India are now among the largest emitters because so many people live there. So every large country must cut now, whatever happened in the past."
+    },
+    {
+     "who": "Researchers on inequality, such as the team at the World Inequality Lab in Paris",
+     "explanation": "Counting by country hides the real gap. The richest tenth of people in the world, who live in every country, cause close to half of all emissions. They argue that fairness should be counted person by person."
+    }
+   ],
+   "art": "Three stacks of grey blocks of very different heights, labelled 'one person in India: about 2 tonnes', 'world average: under 5' and 'one person in the United States: about 14'.",
+   "context": "This card looks at who has added the greenhouse gases and gives three honest views on how the work of cutting them should be shared."
+  },
+  {
+   "concept": "People are doing two jobs at once: putting less greenhouse gas into the air, and getting ready for the changes",
+   "status": "defined",
+   "definition": "Mitigation means cutting the greenhouse gases we add, or taking them back out of the air. Adaptation means changing how we live, build and farm so that the changes do less harm.",
+   "description": "The first job is to make the things we need without adding greenhouse gas. Electricity can come from sunlight, wind and falling water. Buses, trains and scooters can run on that electricity. Buildings can be shaped to stay cool. Forests and mangroves that take in carbon can be protected. The second job is to get ready. Some change has already happened and more is on the way, because carbon dioxide stays in the air for centuries. So cities plan for heat and heavy rain. Farmers choose seeds and sowing dates to suit the new pattern. Both jobs are under way in India. A family can help with either, in ways that fit its own life. But the largest changes are ones people make together.",
+   "examples": [
+    "Kochi's airport has run fully on its own solar panels since 2015. It was the first airport in the world to do so.",
+    "Electricity from solar panels now costs about one-tenth of what it cost in 2010. India has set a goal of 500 gigawatts of power from sources other than fossil fuels by 2030.",
+    "After a very hot summer in 2010, Ahmedabad made South Asia's first Heat Action Plan in 2013. It gives early warnings, opens drinking-water points, and paints tin and concrete roofs white to bounce sunlight away.",
+    "Old houses in Kerala, Tamil Nadu and Rajasthan stay cool with thick walls, courtyards, verandahs and sloping tiled roofs. Architects are using these ideas again."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers and energy planners who favour nuclear power, and those who oppose it",
+     "explanation": "A nuclear power station makes steady electricity day and night without adding carbon dioxide. Supporters say sun and wind alone cannot run a country's factories. Opponents point to the cost, the long building time and the waste that must be guarded for thousands of years. Countries have chosen differently."
+    },
+    {
+     "who": "Forest scientists, on planting trees",
+     "explanation": "Growing trees take carbon out of the air, and old forests hold a great deal. But the world does not have enough spare land for trees to take up all that is being added. Planting one kind of tree in the wrong place, such as on a natural grassland, can harm the beings who live there. So they see trees as one help among many."
+    }
+   ],
+   "art": "A split picture: on one side solar panels beside an airport runway and an electric bus, on the other a woman painting a flat roof white and a notice board with a heat warning.",
+   "context": "This card names the two kinds of action on climate change and gives real examples of each from India."
+  },
+  {
+   "concept": "Countries have repaired damage to the air before: the ozone layer is healing",
+   "status": "defined",
+   "definition": "The ozone layer is a layer of ozone gas high in the air that takes in most of the Sun's harmful ultraviolet light. The Montreal Protocol of 1987 is the agreement by which countries stopped making the gases that were destroying it.",
+   "description": "High above us is a layer of a gas called ozone. It soaks up ultraviolet light from the Sun that would burn skin and harm leaves. In 1974, the chemists Mario Molina and Sherwood Rowland warned that gases used in fridges and spray cans would drift up and break the ozone down. In 1985, scientists in Antarctica found a large thin patch in the layer, which came to be called the ozone hole. Two years later, countries signed the Montreal Protocol. In time every country in the world joined it. Factories switched to other gases. The ozone layer is now slowly recovering, and is expected to be back to its old state around the 2060s. This was a different problem from global warming. But it shows that the world can act together on the air, and that the air responds.",
+   "examples": [
+    "The ozone hole and global warming are often mixed up. The ozone hole lets in more ultraviolet light. Global warming is about infrared being slowed on its way out.",
+    "Many of the gases that harmed ozone were strong greenhouse gases as well. So banning them also avoided some heating."
+   ],
+   "perspectives": [
+    {
+     "who": "People who study how the climate talks work",
+     "explanation": "The ozone problem was easier. A few factories made the harmful gases, and other gases could replace them at small cost. Fossil fuels run almost everything. So the same kind of agreement is much harder to reach and to keep, though the ozone treaty shows it is possible."
+    }
+   ],
+   "art": "A side view of the Earth with a thin blue band high in the air labelled 'ozone', a patch over Antarctica drawn thin in 1985 and nearly filled in a second, later picture.",
+   "context": "This card tells a true story of countries agreeing to protect the air and succeeding, and says how that problem differs from global warming."
+  },
+  {
+   "concept": "How hot the Earth gets is not fixed: each bit of gas kept out of the air means less heating",
+   "status": "defined",
+   "definition": "The Paris Agreement of 2015 is a promise by almost every country to hold the rise in the Earth's average temperature well below 2 degrees Celsius, and to try for 1.5.",
+   "description": "The bucket picture gives one more piece of news. The water level depends on the size of the hole, and people decide that. So the future temperature is not one number waiting for us. It depends on choices that have not been made yet. Around 2010, studies of the path the world was on pointed to about 4 degrees of heating by the year 2100. With the laws and plans now in place, the same kind of study points to between 2.5 and 3 degrees. That is still more than the Paris goal. But the number has moved, because people acted. No single line divides safe from unsafe. Each tenth of a degree avoided means less heat, gentler floods and more ice kept.",
+   "examples": [
+    "If the world stopped adding carbon dioxide, the temperature would stop rising within a few decades. It would not go on climbing for centuries, as people once feared.",
+    "The carbon dioxide already added would stay for a very long time. So the temperature would level off, and it would come down only slowly."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who work out future paths, such as the group called Climate Action Tracker",
+     "explanation": "They add up every country's laws and promises and run them through climate models. Their estimates come with a wide range, because nobody can know which promises will be kept or exactly how sensitive the climate is."
+    },
+    {
+     "who": "Young campaigners and many scientists from island countries",
+     "explanation": "They say that 2.5 degrees is far too much for low islands and for coral reefs, and that progress so far is too slow to celebrate. For them the 1.5 degree goal is a matter of keeping their homes."
+    }
+   ],
+   "art": "A fan of three dotted lines rising from today's temperature towards the year 2100: a steep one fading out labelled 'the old path', a middle one labelled 'today's plans', and a gentle one labelled 'the Paris goal'.",
+   "context": "This card shows that the amount of future heating depends on what people choose, and that choices already made have lowered it."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The sea is taking up about a quarter of the carbon dioxide people add, and this is making sea water slightly more acidic.",
+   "evidence": "Carbon dioxide dissolved in water makes a weak acid, the same one that gives soda its bite. Measurements at sea since the late 1980s, for example near Hawaii and Bermuda, show the surface water becoming more acidic year by year. Sea animals who build shells, such as corals, clams and tiny floating snails, have to work harder to build them in such water."
+  },
+  {
+   "text": "Nights are heating up faster than days in many parts of the world, including much of India.",
+   "evidence": "Weather stations record the highest and the lowest temperature each day. Over the past several decades the lowest readings, which come just before dawn, have risen more than the highest. This fits the greenhouse explanation: the gases slow the loss of heat, and the ground loses most of its heat at night."
+  },
+  {
+   "text": "The air high above the weather is getting colder while the air near the ground gets hotter.",
+   "evidence": "Balloons and satellites have measured temperatures at many heights since the 1960s and 1970s. The layer above about 15 kilometres has cooled. If a brighter Sun were heating the Earth, every layer would heat up. Heat held back near the ground by greenhouse gases gives exactly this pattern of hot below and cold above."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The Sun, and not greenhouse gas, is causing the heating.",
+   "who": "A small number of scientists in the 1990s and 2000s, such as Henrik Svensmark in Denmark, who linked the Sun's activity to clouds",
+   "for": "The Sun does change a little over an 11-year cycle, and cold spells in past centuries came when the Sun was quiet. So it was reasonable to check.",
+   "against": "Satellites have measured the Sun's output directly since 1978. It has stayed level or dipped slightly while the Earth heated. The upper air is cooling, which a brighter Sun cannot explain.",
+   "status": "rejected",
+   "context": "This was a fair question to ask. It was tested against measurements and did not hold, which is how science is meant to work."
+  },
+  {
+   "claim": "Planting a very large number of trees could take back most of the carbon dioxide people have added.",
+   "who": "A team at ETH Zurich in Switzerland, in a study published in 2019",
+   "for": "They mapped land round the world where trees could grow and worked out that new forests there could hold a very large amount of carbon.",
+   "against": "Other scientists replied that the sum was several times too high. It counted grasslands and savannas, which are rich living places of their own, and it left out carbon already held in those soils. The authors later corrected parts of the paper.",
+   "status": "debated",
+   "context": "Everyone agrees that forests help. The argument is over how much, and it is still going on."
+  },
+  {
+   "claim": "Each person changing their own habits is the main way to solve climate change.",
+   "who": "Many public campaigns since the 2000s, some of them paid for by oil companies",
+   "for": "Choices do add up, and people who care about a problem often want to start with what is in their own hands.",
+   "against": "Most emissions come from how power, steel, cement and transport are produced, which no household controls. Many researchers argue that putting the weight on households draws attention away from laws and industries. Others answer that the two go together.",
+   "status": "debated",
+   "context": "This is a disagreement about where effort does the most good. It is not about the science of the greenhouse effect."
+  },
+  {
+   "claim": "A little more carbon dioxide is good, because plants grow faster with it.",
+   "who": "Some plant scientists and writers, pointing to satellite studies of a 'greening' Earth",
+   "for": "Plants build themselves from carbon dioxide. Satellites show that many regions, including parts of India, have become leafier since the 1980s, partly for this reason and partly because of farming and tree planting.",
+   "against": "The gain slows when plants run short of water or of nutrients in the soil. Experiments also find that rice and wheat grown in air with more carbon dioxide hold a little less protein, iron and zinc. And the heat and uneven rain that come with the gas can cancel the gain.",
+   "status": "minority",
+   "context": "Part of this claim is true and measured. The disagreement is over whether the good outweighs the harm, and most scientists think it does not."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A blanket makes no heat, and greenhouse gases make no heat. So is it right to say that carbon dioxide 'heats' the Earth, or should we say something else?",
+   "kind": "deep",
+   "hint": "Think about the bucket. What does a smaller hole do, and what does it not do?"
+  },
+  {
+   "q": "The carbon in coal was once in living forests, and the carbon you breathe out was once in a plant. Is any carbon atom 'yours'?",
+   "kind": "deep",
+   "hint": "Follow one atom from the air, through a leaf, through a meal, and out again."
+  },
+  {
+   "q": "People changed the air of a whole planet without meaning to. Can you be responsible for something you did not know you were doing?",
+   "kind": "big",
+   "hint": "Think about what changes once you do know."
+  },
+  {
+   "q": "Eunice Foote's finding was right, and it was forgotten for 150 years. What decides if a true idea is heard?",
+   "kind": "big",
+   "hint": "Ask who was allowed to speak at the meeting, and who was listened to afterwards."
+  },
+  {
+   "q": "A farmer says the rains have changed, and a rain gauge shows the yearly total is the same. Can both be right?",
+   "kind": "deep",
+   "hint": "Ask what each of them is measuring, and what matters to a crop."
+  },
+  {
+   "q": "A person in one country burns coal, and the sea rises on another country's coast. How should people who will never meet share one air fairly?",
+   "kind": "big",
+   "hint": "Try three rules: equal shares per person, shares by what each has added so far, or shares by who can best afford to change. See who each rule helps."
+  },
+  {
+   "q": "The Earth has been far hotter and far colder in the past, and life went on. So what exactly are people trying to protect?",
+   "kind": "big",
+   "hint": "Think about what is fitted to today's climate: coastlines, farms, cities, and the homes of other beings."
+  },
+  {
+   "q": "Scientists are sure the Earth is heating and unsure by how much. How can someone be certain and uncertain about the same thing?",
+   "kind": "deep",
+   "hint": "Think of a ball rolling downhill. You know which way it will go before you know where it will stop."
+  },
+  {
+   "q": "If living beings made the air what it is, is the air part of life, or only the place where life happens?",
+   "kind": "deep",
+   "hint": "Where did the oxygen come from? Where does a tree's body come from?"
+  }
+ ],
+ "story": {
+  "title": "The Gate at the Ferry Jetty",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set at a ferry jetty in Kochi, Kerala. The people, the stuck gate and the conversation are imagined. What is real: the Earth's temperature is a balance between energy coming in and energy going out, carbon dioxide stays in the air for centuries, the sea on Kerala's coast is rising, and mangroves are being planted along that coast. A crowd at a gate is only a picture of the balance, and like every picture the story's own people notice where it stops fitting.",
+  "text": [
+   "The evening boat was late, and the jetty at Vypin was filling up. Ameena, who was ten, stood by the ticket window with her school bag between her feet. Behind the glass sat Mary chechi, who had sold ferry tickets here for twenty-two years.",
+   "People came in from the road in ones and twos. At the far end of the shed, a wide gate let them out onto the ramp, where a small boat shuttled across all day. Today one half of the gate was jammed shut. The shed was packed, and the air was hot with bodies.",
+   "'Chechi, why are there so many people today?' asked Ameena. 'Is there a festival?'",
+   "'Count them coming in,' said Mary chechi. 'One minute.'",
+   "Ameena counted. 'About thirty.'",
+   "'Same as every evening,' said Mary chechi. 'Nobody extra came. Now look at the gate.'",
+   "Ameena looked. With half the gate shut, fewer people got through each minute than came in from the road. So the shed filled. But something else was happening. As the crowd got thicker, it pressed harder. People went through the half gate faster, shoulder to shoulder. After a while, about thirty a minute were squeezing out again. The crowd had stopped growing. It was just much bigger than usual, and it stayed that way.",
+   "On the bench by the window, old Varghese was mending a net. 'The sea is doing that,' he said, not looking up. 'When I was a boy, high tide stopped at the third step of the landing. Now it reaches the fifth. My cousin's front yard down the coast is under the water.'",
+   "A college student called Joel, squashed beside the bench, shook his head. 'The sea has always gone up and down, uncle. Twenty thousand years ago this coast was many kilometres further out. It is natural.'",
+   "'It took thousands of years then,' said Varghese. 'I am talking about one man's life.'",
+   "Ameena was only half listening. She was staring at the gate. In class that week they had learnt about the gases in the air that hold heat in. She had not really seen how a gas could heat anything. Now she thought she did.",
+   "'Chechi,' she said slowly. 'The people from the road are the sunlight. The same number, every day. The gate is the way heat gets out to space. The gas is the jammed half. Nobody sent extra sunlight. The way out got narrower. So the heat piles up, until it pushes out as fast as it comes in.'",
+   "'Then it settles by itself,' said Joel. 'You said so. The crowd stopped growing.'",
+   "'It settled fuller,' said Ameena. 'And only because the gate stopped where it was. We are still pushing the real one shut, a little more each year.'",
+   "Joel thought about it. 'People are not heat,' he said. 'A person can decide to go home.'",
+   "'True,' said Mary chechi. 'It is a picture. It shows one thing well and other things badly.'",
+   "Just then a woman in a blue overall came through the crowd with an oil can and a long spanner. It was Shylaja, the jetty's mechanic. She worked at the hinge for some minutes. The stuck half of the gate groaned and opened by the width of a hand. Then a little more.",
+   "Ameena watched the crowd. It did not vanish. It thinned slowly, a few people at a time.",
+   "'One morning's rust jammed it,' said Shylaja, wiping her hands. 'It will take all week to free it properly.'",
+   "'And my cousin's yard?' said Varghese.",
+   "Nobody answered at once. 'The gate will not bring it back,' said Mary chechi at last. 'She has moved to her daughter's place inland. The panchayat is planting kandal trees where the sea wall broke. There are two jobs, Varghese. Someone mends the gate. And someone looks after the people who are already squeezed.'",
+   "The boat's horn sounded. The crowd began to move. Ameena picked up her bag and looked round at the faces. An auntie with a basket of fish. Two boys in football jerseys. A man asleep on his feet. Not one of them had done anything wrong by coming to catch a boat. The jam was in the gate. A gate was a thing that people had built, so people could mend it.",
+   "But as she walked down the ramp, she kept turning over one more question. Shylaja was paid to hold that spanner. Who should hold the spanner for the real gate: the ones who had used it longest, or everybody at once?"
+  ],
+  "epiphany": "The Earth is not getting more sunlight. The way out for heat has been made narrower, so heat builds up until as much leaves as arrives, at a higher temperature. What people narrowed, people can widen again, though slowly, and meanwhile those already affected need care.",
+  "ask": [
+   "Joel said that people are not heat, because a person can decide to go home. Where else does the picture of the crowd and the gate stop fitting the Earth?",
+   "Mary chechi said there are two jobs. If your town could do only one of them this year, which would you choose, and who would you want to ask first?",
+   "Varghese and Joel both said true things about the sea. What was each of them leaving out?"
+  ],
+  "art": [
+   "A crowded ferry shed in Kochi at evening, with a wide gate at the far end, one half jammed shut, and people pressing through the open half onto a boat ramp.",
+   "A girl with a school bag at a ticket window, staring at the gate, with an older woman behind the glass and an old fisherman mending a net on a bench.",
+   "A woman mechanic in a blue overall working on a gate hinge with a long spanner while the crowd behind her begins to thin."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, people thought the air was far too large for human beings to change. That was reasonable. The sky looks endless, and one chimney's smoke soon disappears. In 1824 Joseph Fourier in France calculated that the Earth ought to be colder than it is, and guessed that the air holds heat in. In 1856 Eunice Foote in the United States stood glass cylinders of different gases in the sun and found that carbon dioxide got hottest. From 1859 John Tyndall in London measured which gases block infrared. In 1896 Svante Arrhenius in Sweden worked out how much hotter the Earth would be with twice the carbon dioxide. Few people were troubled. Most scientists expected the sea to absorb whatever was added. In 1938 Guy Callendar, an engineer, showed from weather records that the world was already heating, and was not believed. In 1957 Roger Revelle and Hans Suess found that the sea takes up carbon dioxide only slowly. In 1958 Charles David Keeling began measuring the gas in clean air on a mountain in Hawaii. Within a few years his graph showed carbon dioxide rising every year. The old idea, that people are too small to change the air, was shown to be wrong.",
+  "who": "Joseph Fourier, Eunice Foote, John Tyndall, Svante Arrhenius, Guy Callendar, Roger Revelle, Hans Suess, Charles David Keeling",
+  "when": "1824 to about 1960",
+  "wrong_idea": "People believed the air and the sea were so vast that nothing humans did could change them. It fitted what everyone saw, because smoke thins out and vanishes. Measuring the gas itself, year after year, showed that it was building up."
+ },
+ "roots": {
+  "context": "You have tested what a blanket does and learnt how a few gases set the temperature of the Earth. Now we ask what this tells us about ourselves, about life and about the world.",
+  "deep_truth": {
+   "truth": "In the Ice Under a Blanket test, the wrapped ice cube stayed frozen longest. Your hand in the same cloth got hotter. The cloth made no heat and no cold. It only slowed the heat that was passing through. The greenhouse gases make no heat either, yet a few parts of them in ten thousand set the temperature of a whole planet.",
+   "habit": "We call a blanket 'warm' and say that carbon dioxide 'heats' the Earth, as if the heat were inside the cloth or the gas. That way of speaking hides the real cause, which is a change in how fast heat passes from one thing to another. It also makes us think a thing must be large or powerful to matter.",
+   "evidence": "The bare ice cube should melt first, and the cube under three layers of cloth last. A hand under the same three layers feels hotter within a minute. One cloth gave two opposite results, so the cloth cannot be a source of heat."
+  },
+  "three": {
+   "who_am_i": "The carbon in your muscles and bones was in the air not long ago. A plant took it in, and you ate the plant, or an animal who ate the plant. With each breath out, you hand some back. So you are one of the places the carbon cycle passes through.",
+   "what_is_life": "Living beings made the air. The oxygen in it was put there by tiny beings in the sea and by plants. Coal is forest that was never returned. Life is not only something that the climate happens to. Life is one of the makers of the climate.",
+   "what_is_this_world": "The Earth's temperature is not a fixed fact about the Earth. It is a balance, kept from moment to moment by the Sun, the air, the sea, the ice and every living being together. Change one of them a little, and the balance point moves for all."
+  },
+  "thread": "This lesson began with a sock and ended with a planet, and the same thing was true of both. The heat was never in the covering. It was in the flow, and the covering changed the flow. Once you see that, the line between you and the air gets harder to draw. The air is partly made of what living beings breathed out, and your body is partly made of what the air gave. Consciousness is the ground from which the Sun, the air and the breather all arise, and the carbon cycle is one visible way in which they are joined. Many scientists would stop at the chemistry and not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tirukkural, chapter 2 ('The greatness of rain'), kurals 11 and 20, by Tiruvalluvar",
+    "teaching": "The world goes on because the rain does not fail, so rain deserves to be called the food of life. Without water, nothing in the world can carry on, whoever one may be.",
+    "link": "The poet saw that every life in his land rested on one moving balance in the sky. The lesson's science says the same of the whole planet: its temperature, its rain and its living beings hold each other up."
+   },
+   {
+    "source": "Atharva Veda, book 12, hymn 1 (the Bhumi Sukta, or Hymn to the Earth)",
+    "teaching": "The hymn calls the Earth a mother and the speaker her child. In one verse the speaker says: whatever I dig from you, may it grow back quickly, and may I not strike your heart.",
+    "link": "The hymn knows that people take from the ground and asks that the taking stay within what can be restored. Coal took millions of years to form and is being burnt in a few hundred. The hymn gives no science of carbon. It gives the question the science now raises."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding' (1988), the passage on the cloud in a sheet of paper",
+    "teaching": "The Vietnamese Buddhist teacher wrote that if you look deeply at a sheet of paper you can see a cloud in it. Without the cloud there is no rain, without rain no tree, and without the tree no paper. He called this 'interbeing'.",
+    "link": "The carbon cycle is interbeing that can be measured. An atom of carbon in your hand has been in the air, in a leaf and in the sea. The lesson traced that path with numbers."
+   }
+  ],
+  "science": [
+   {
+    "text": "The oxygen in the air was made by living beings, first by cyanobacteria in the sea more than two billion years ago, and the carbon in living bodies is drawn from the air.",
+    "status": "settled"
+   },
+   {
+    "text": "James Lovelock and Lynn Margulis proposed that life as a whole keeps the Earth's climate within a range fit for life. That life strongly shapes the air is accepted. That it does so as one self-regulating system is still argued.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many physicists and chemists who hold a physicalist view",
+   "view": "The climate is physics and chemistry: light, molecules and the counting of energy. It needs no talk of oneness to be understood or to be acted on. On this view, 'interbeing' is a lovely way of describing the carbon cycle and adds nothing to it. A person can care for the air simply because other beings will suffer if they do not."
+  },
+  "practice": {
+   "title": "One breath, followed all the way",
+   "mins": 3,
+   "say": "Sit comfortably and hold one palm a little in front of your mouth. Breathe out slowly onto your palm. Feel that the breath is hot and damp. That breath carries carbon dioxide. The carbon in it came from your last meal. Before that it was in a plant, and before that it was in the air. Now breathe in. This air has oxygen that a leaf or a tiny sea being gave out. Take three more slow breaths. With each one, quietly follow where the breath came from and where it goes next.",
+   "kid": "Hold your palm near your mouth. Breathe out slowly and feel the hot, damp air. That carbon came from your food, and before that from a plant, and before that from the air. Breathe in, and think of the leaf that gave out this oxygen. Do it three more times."
+  },
+  "ask": [
+   "The cloth made no heat, and yet your hand got hotter under it. Where else in your day does something small change a result without supplying anything?",
+   "If the carbon in your body was in the air last year and will be in the air again, where does 'you' begin and end?",
+   "Living beings made the air, and the air keeps living beings alive. Which one came first, or is that the wrong question?"
+  ],
+  "art": "A child breathing out onto an open palm, with a faint dotted loop running from the breath to a leafy tree, to a plate of food, and back to the child."
+ },
+ "open_questions": [
+  {
+   "q": "As the Earth heats, will clouds change in a way that adds to the heating or holds it back?",
+   "why_open": "Low clouds shade the Earth, and high thin clouds hold heat in. Models differ on how each kind will change. This is the largest single reason the estimate of climate sensitivity is a range and not one number."
+  },
+  {
+   "q": "How will the Indian monsoon behave over the next hundred years?",
+   "why_open": "Hotter air carries more water, which should strengthen the rain. Smoke and dust shade the land, which weakens the winds. A hotter Indian Ocean changes the pattern again. Models agree on heavier bursts but not on the total or on which regions gain and lose."
+  },
+  {
+   "q": "How fast will the ice sheets of Greenland and Antarctica respond to the heat?",
+   "why_open": "Ice sheets can lose ice slowly by melting, or faster when their edges break up in the sea. The second process is hard to observe and hard to model, so estimates of sea level in 2100 span a wide range."
+  },
+  {
+   "q": "What is the fairest way to share the work of cutting emissions?",
+   "why_open": "This is a question of values, and measurement alone cannot settle it. Countries have argued about it at every climate meeting since 1992."
+  },
+  {
+   "q": "What is energy?",
+   "why_open": "Every sum in this lesson counts energy coming in and going out, and the counting works. But physics has no final answer to what energy is, beyond a quantity that stays the same through every change."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Eunice Foote, 'Circumstances Affecting the Heat of the Sun's Rays', American Journal of Science and Arts, 1856",
+   "Raymond P. Sorenson, 'Eunice Foote's Pioneering Research on CO2 and Climate Warming', Search and Discovery, 2011",
+   "Roland Jackson, 'Eunice Foote, John Tyndall and a question of priority', Notes and Records of the Royal Society, 2019",
+   "John Tyndall, 'On the Absorption and Radiation of Heat by Gases and Vapours', Philosophical Transactions of the Royal Society, 1861",
+   "Svante Arrhenius, 'On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground', Philosophical Magazine, 1896",
+   "G. S. Callendar, 'The artificial production of carbon dioxide and its influence on temperature', Quarterly Journal of the Royal Meteorological Society, 1938",
+   "Roger Revelle and Hans Suess, Tellus, 1957",
+   "S. Manabe and R. Wetherald, Journal of the Atmospheric Sciences, 1967",
+   "Intergovernmental Panel on Climate Change, Sixth Assessment Report, Working Group I, 2021",
+   "R. Krishnan and others (editors), 'Assessment of Climate Change over the Indian Region', Ministry of Earth Sciences, Government of India, 2020",
+   "M. K. Roxy and others, 'A threefold rise in widespread extreme rain events over central India', Nature Communications, 2017",
+   "Saudamini Das and Jeffrey Vincent, 'Mangroves protected villages and reduced death toll during Indian super cyclone', Proceedings of the National Academy of Sciences, 2009",
+   "Scripps Institution of Oceanography and NOAA, the Mauna Loa carbon dioxide record (the Keeling Curve)",
+   "World Meteorological Organization and UN Environment Programme, Scientific Assessment of Ozone Depletion, 2022",
+   "R. W. Wood, 'Note on the Theory of the Greenhouse', Philosophical Magazine, 1909"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. Climate is presented calmly, with what people are doing beside every change, and no card blames a family or a child. The blanket and the glasshouse are both named as rough pictures, and card 7 says where they stop fitting. Card 1 and card 12 point in one line each to the Class 4 lesson and to the lesson on how scientists study climate, and do not repeat their cards.",
+  "main_investigation": "Ice Under a Blanket test. Part 1 (about 25 minutes): put three ice cubes of the same size on three steel plates in the same shady spot indoors. Leave one bare, wrap one in one layer of cotton cloth, and wrap one in three layers. The child first guesses which will melt first and says why. After 20 minutes, unwrap and compare the size of each cube and the spoonfuls of melt water. The bare cube should have melted most and the three-layer cube least. Part 2 (5 minutes): wrap one hand in the same three layers for two minutes and compare it with the bare hand. The same cloth keeps ice cold and makes a hand hot, so the cloth makes no heat and only slows heat passing through. Backup: in a very hot room check at 10 minutes, and in a cold room at 30. If there is no freezer, use two steel tumblers of chilled drinking water, one wrapped and one bare, and compare by touch after 20 minutes. What the test cannot show: cloth slows heat mostly by holding still air, while greenhouse gases catch infrared, so the test models the slowing and not the way it is done.",
+  "verify": [
+   "Eunice Foote: cylinder length (about 30 inches), paper read by Joseph Henry at the AAAS meeting in Albany in August 1856, and her signing of the Seneca Falls declaration.",
+   "Raymond Sorenson's 2011 rediscovery and his description as a retired petroleum geologist.",
+   "Arthashastra book 2: that the chapter on the superintendent of agriculture mentions a rain-measuring bowl and regional rainfall.",
+   "Brihat Samhita: chapters on judging and measuring rain, and its date and place.",
+   "Tirukkural kural numbers 11 and 20 and the paraphrases given.",
+   "Atharva Veda 12.1: the paraphrased verses (commonly numbered 12 and 35). No verse numbers are printed in the lesson.",
+   "Thich Nhat Hanh: title and year of the book carrying the cloud-and-paper passage.",
+   "India's average temperature rise of about 0.7 degrees Celsius for 1901 to 2018 (Ministry of Earth Sciences, 2020).",
+   "The threefold rise in widespread extreme rain events over central India, 1950 to 2015 (2017 study).",
+   "Gangotri glacier retreat 'well over a kilometre' since the 1800s.",
+   "Chewang Norphel's artificial glaciers from 1987 and Sonam Wangchuk's first ice stupa in 2013.",
+   "Njattuvela: 27 periods of about two weeks, and Thiruvathira njattuvela in late June for pepper planting.",
+   "Deccan Development Society: women farmers' seed banks near Zaheerabad, Telangana.",
+   "Per-person emissions: India about 2 tonnes, world under 5, United States about 14 tonnes of carbon dioxide a year.",
+   "The richest tenth causing close to half of emissions (World Inequality Lab).",
+   "Kochi airport fully solar since 2015, and the fall in solar electricity cost since 2010.",
+   "Ahmedabad Heat Action Plan, 2013, first in South Asia.",
+   "Ozone layer recovery expected around the 2060s over Antarctica.",
+   "Projected heating: about 4 degrees on the path seen around 2010, and 2.5 to 3 degrees under present policies.",
+   "Sea level: more than 20 centimetres since 1900 and about 4 millimetres a year now.",
+   "Indian greenhouse gas stations at Hanle and Cape Rama.",
+   "Henrik Svensmark and the 2019 ETH Zurich tree study as described in 'challenging'.",
+   "Rice and wheat holding less protein, iron and zinc when grown in air with more carbon dioxide.",
+   "R. W. Wood's 1909 box test and later repeats.",
+   "Burning one litre of petrol gives about 2.3 kilograms of carbon dioxide."
+  ],
+  "flashcard_words": [
+   "climate", "average", "infrared", "energy", "energy balance", "greenhouse effect", "greenhouse gas", "atmosphere", "nitrogen", "oxygen", "water vapour", "carbon dioxide", "methane", "atom", "molecule", "glasshouse", "carbon", "carbon cycle", "parts per million", "fossil fuel", "coal", "Keeling Curve", "global warming", "climate change", "climate sensitivity", "monsoon", "glacier", "ice stupa", "meltwater", "sea level", "ice sheet", "mangrove", "millet", "emissions", "net zero", "mitigation", "adaptation", "solar power", "ozone layer", "ultraviolet", "Paris Agreement"
+  ]
+ }
+}
