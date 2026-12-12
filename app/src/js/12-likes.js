@@ -82,6 +82,9 @@ function keyInfo(k) {
   }
   return null;
 }
+// the one "not for me" control, wherever it is offered: a thumbs-down
+const noBtn = (act, attrs, label) =>
+  `<button class="plain uwic" data-act="${act}" ${attrs} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button>`;
 // a row for one of these: the thing, and a button at its end (the heart to take the like back, or "Bring back")
 const likeRow = (k, end) => {
   const I = keyInfo(k);

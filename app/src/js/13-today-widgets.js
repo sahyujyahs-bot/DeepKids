@@ -168,7 +168,7 @@ function uwUnit({ id, why }, i) {
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
   const u = DATA.units[id];
-  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span><div class="row" style="gap:10px;margin-top:4px"><button class="link xs" data-act="uwno" data-u="${esc(id)}">Not for me</button></div></div><button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
 };
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -186,7 +186,7 @@ function uwFinish() {
 }
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
-  `<span class="uwtools">${o.like ? likeBtn(o.like, label) : ""}<button class="plain uwic" data-act="${o.no || "triedno"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button>${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label) : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
 // a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const gm = (uxSt().game = uxSt().game || {}),

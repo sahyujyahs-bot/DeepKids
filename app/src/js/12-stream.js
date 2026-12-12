@@ -893,7 +893,7 @@ const triedDone = (k) => !!triedSt().done[k];
 const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
 const triedRow = (k, did) =>
-  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${triedDone(k) ? "" : `<button class="link sm" data-act="triedno" data-k="${esc(k)}">Not for me</button>`}</div>`;
+  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${likeBtn(k, did, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, did)}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")

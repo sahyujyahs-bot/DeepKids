@@ -76,6 +76,18 @@ const { chromium } = require("playwright");
     }
   }
 
+  // the one "not for me" control is the thumbs-down: no button says it in words
+  {
+    const p = await open({ ...base, unschool: true });
+    const words = await p.evaluate(
+      "[...document.querySelectorAll('button')].filter((x) => x.innerText.trim() === 'Not for me').length",
+    );
+    if (words) bad.push("a text 'Not for me' button is still on Today: " + words);
+    if (await p.evaluate("triedRow('make:x', 'We made this').includes('>Not for me<')"))
+      bad.push("a thing to make still has a 'Not for me' in words");
+    await p.close();
+  }
+
   // 2. the game card: its heart stays on; a game opened from Today comes back to Today with one Back
   {
     const p = await open({ ...base, unschool: true });

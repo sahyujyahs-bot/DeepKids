@@ -149,12 +149,9 @@ const liveItems = () =>
     .map(liveItem);
 // lessons already written on request that fit what was searched
 function liveHits(q) {
-  const w = q
-    .toLowerCase()
-    .split(/\s+/)
-    .filter((x) => x.length > 2);
+  const w = searchWords(q);
   return Object.values(S.live || {}).filter(
-    (L) => !L.full && w.some((x) => (L.q + " " + L.title).toLowerCase().includes(x)),
+    (L) => !L.full && w.some((x) => startsWord((L.q + " " + L.title).toLowerCase(), x)),
   );
 }
 function liveRow(L) {

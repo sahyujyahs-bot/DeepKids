@@ -699,10 +699,24 @@ function plansTab(u) {
    <h3>Full plans</h3>${O.full.map(card).join("")}
    <h3>Short plans · about 30 minutes</h3>${O.busy.map((o, i) => card(o, i + 3)).join("")}`;
 }
+// what a search is looking for: its words, without the little words of a question ("what do we use … for?"), which
+// would otherwise match half of every lesson
+const SEARCHSKIP = new Set(
+  "what whats how why when where who which the and for are was were can could does did you your use used using with from this that these those into about have has not but its our out all any".split(
+    " ",
+  ),
+);
+const searchWords = (q) =>
+  String(q)
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w.length > 2 && !SEARCHSKIP.has(w));
+// the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
+const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
 function topicHits(q) {
   q = q.trim().toLowerCase();
   if (!q) return [];
-  const words = q.split(/\s+/).filter((w) => w.length > 2);
+  const words = searchWords(q);
   const chapterBoards = ["ncert", "cambridge", "nios", "combined"];
   return allUnits()
     .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
@@ -719,7 +733,7 @@ function topicHits(q) {
         ).toLowerCase();
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
-        if (hay.includes(w)) sc++;
+        if (startsWord(hay, w)) sc++;
       });
       if (u.title.toLowerCase().includes(q)) sc += 5;
       return { u, sc };

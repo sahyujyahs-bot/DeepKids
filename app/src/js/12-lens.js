@@ -50,7 +50,8 @@ function uwLens(day = dayNo) {
         const P = lensLeft(),
           liked = P.filter((x) => likeOn(at(x))),
           from = liked.length ? liked : P;
-        return at(from[uwSeed(day) % Math.max(1, from.length)] || []) || null;
+        const one = from[uwSeed(day) % Math.max(1, from.length)];
+        return one ? at(one) : null;
       },
       (k) => lensLeft().some((x) => at(x) === k),
     ),
