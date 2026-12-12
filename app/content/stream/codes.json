@@ -1,31 +1,53 @@
 [
  {
   "id": "mirror",
-  "name": "Mirror writing",
+  "name": "Write a secret note in mirror writing",
   "level": 1,
   "idea": "A code is a rule for changing a message. Anyone who knows the rule can change it back.",
-  "need": "paper, a pencil, a small mirror",
-  "about": "Write a message that looks like scribbles until someone holds a mirror beside it. Leonardo da Vinci, the painter and inventor, filled whole notebooks this way.",
+  "need": "thin paper (a page from an old notebook), a dark pen, a small mirror, a window or a lamp",
+  "about": "You will write a note that looks like scribbles. It only makes sense when someone holds a mirror beside it. You will write one, check it in a mirror, and give it to a friend or someone at home to read. Codes are a game for friends and family. Show a grown-up what you make.",
   "cover": {
    "k": "mirror",
    "s": "KIRAN"
   },
   "steps": [
    {
-    "t": "Write your name in capital letters. Now try to write it the other way round, starting from the right, with every letter facing backwards.",
+    "t": "Write the word KIRAN in big capital letters on thin paper. Use your own name if you like. Press hard with a dark pen, so the lines show through the back of the page.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "KIRAN"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Turn the paper over. Hold it against a window or a lamp. The word shows through, but every letter now faces backwards. Trace over it with your dark pen. Your tracing should look like this.",
     "pic": {
      "k": "mirror",
      "s": "KIRAN"
     }
    },
    {
-    "t": "Stand a mirror on its edge beside the word and look into the mirror. Can you read your name the right way round?"
+    "t": "Now check it. Stand a mirror on its edge beside your tracing. Look into the mirror. You should read KIRAN the right way round. If one letter looks wrong, trace it again.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "In the mirror you read:",
+      "KIRAN"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "An easy way to get it right: write the word with a dark pen on thin paper, turn the paper over, and trace what shows through."
+    "t": "Now try without tracing. Write the word GATE straight onto the paper. Start at the right end and move left. Make every letter face backwards. Then check it in the mirror.",
+    "pic": {
+     "k": "mirror",
+     "s": "GATE"
+    }
    },
    {
-    "t": "Here is a second rule. Keep the letters the right way round, but write each word from its last letter to its first.",
+    "t": "Here is a second rule that needs no mirror. Keep every letter the right way round. Write each word from its last letter to its first. MEET ME AT THE GATE becomes TEEM EM TA EHT ETAG.",
     "pic": {
      "k": "cards",
      "c": [
@@ -36,10 +58,10 @@
     }
    },
    {
-    "t": "Send someone a note written by one of the two rules. Tell them only this: the rule has something to do with going backwards."
+    "t": "Now make your note. Choose about five words, such as COME TO THE GATE. Write it with one of the two rules. Give it to someone and tell them only this: the rule has something to do with going backwards. Can they read it? If not, hand them the mirror."
    }
   ],
-  "after": "Which capital letters look the same in a mirror? Test all 26 of them. Then look at the front of an ambulance. Why is the word written backwards there?",
+  "after": "You can now write a note that only a mirror can read. Next, try a whole sentence in mirror writing, with no tracing. It needs practice. Leonardo da Vinci, a painter and inventor in Italy about 500 years ago, filled notebooks this way. Nobody knows for sure why. He was left-handed, and it may have kept the ink from smudging. Which capital letters look the same in a mirror? Test all 26. And why is the word AMBULANCE written backwards on the front of an ambulance? Mirror writing hides a note from a quick look, not from someone who thinks of a mirror. Is a hidden message the same as a safe one?",
   "topics": [
    "sci.light",
    "sci.patterns-symmetry"
@@ -51,11 +73,11 @@
  },
  {
   "id": "firstletter",
-  "name": "First-letter secret",
+  "name": "Hide a secret word in a note",
   "level": 1,
   "idea": "A secret message can hide inside an ordinary one. The reader has to know where to look.",
   "need": "paper and a pencil",
-  "about": "A note that looks like any other note. But read only the first letter of each word, and a secret word appears.",
+  "about": "You will write a short note that looks ordinary. A secret word hides in it. Your friend finds the word by reading only the first letter of each word. You will hide one and then find one. This is a game for friends and family. Show a grown-up your note.",
   "cover": {
    "k": "letters",
    "rows": [
@@ -67,7 +89,7 @@
   },
   "steps": [
    {
-    "t": "Choose a short secret word, such as PARK. Write its letters one under another, down the side of the page.",
+    "t": "Choose a secret word of four or five letters, such as PARK. Write its letters one under another, down the side of a page.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -79,7 +101,7 @@
     }
    },
    {
-    "t": "Beside each letter, write a word that begins with that letter. Choose words that make a sentence together.",
+    "t": "Next to each letter, write a word that starts with that letter. Choose words that make a sentence together. P gives PLEASE, A gives ASK, R gives RAVI, K gives KINDLY.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -91,7 +113,7 @@
     }
    },
    {
-    "t": "Now write the sentence in one ordinary line, inside a longer note. Nobody would guess that it carries a secret.",
+    "t": "Now write the words in one line, as a sentence. It looks like an ordinary note. Nobody would guess that it holds a secret.",
     "pic": {
      "k": "cards",
      "c": [
@@ -101,13 +123,29 @@
     }
    },
    {
-    "t": "Give the note to someone who knows the rule: read only the first letters. Do they find PARK?"
+    "t": "Give the note to a friend. Tell them only the rule: read just the first letter of every word. Do they find PARK?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Please Ask Ravi Kindly",
+      "P  A  R  K"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Swap. Ask them to hide a word for you, and find it."
+    "t": "Now you find one. Read only the first letters of this sentence: Take every awesome mango. The word is TEAM. Then swap with your friend. Ask them to hide a word for you, and find it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Take Every Awesome Mango",
+      "T  E  A  M"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Try hiding the word in the last letters instead. That is much harder to write. For another kind of hiding, write with a white wax crayon or a candle on white paper, then brush watery paint over the page.",
+  "after": "You can now hide a word inside an ordinary sentence. Next, try hiding it in the last letters of each word. That is much harder to write. Poets have hidden words in verses for a very long time. Sanskrit poets wrote chitra kavya, verses with hidden patterns. Another way to hide writing: write with a white wax crayon on white paper. Your friend brushes watery paint over the page, and the words appear. This hides a message from someone who is not looking. Does it stop a person who knows the trick?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -121,42 +159,62 @@
  },
  {
   "id": "morsename",
-  "name": "Your name in Morse",
+  "name": "Write your name in Morse with beads",
   "level": 2,
   "idea": "Two signals, one short and one long, are enough to write every letter.",
-  "need": "the printed Morse cards, and beads, buttons or blocks in two sizes (or just a pencil)",
-  "about": "Morse code writes each letter as dots and dashes. Samuel Morse and Alfred Vail made it nearly 200 years ago, to send messages along wires. Vail did much of the work on the code, and his name is often left out.",
+  "need": "the printed Morse card, and beads, buttons or small stones in two sizes (or just a pencil)",
+  "about": "You will write your name in Morse code, using short and long beads or marks, and give it to a friend to read. Morse code writes every letter as dots and dashes. Samuel Morse and Alfred Vail made it nearly 200 years ago, to send messages along telegraph wires. Vail did much of the work on the code, and his name is often left out. Morse is not secret. Anyone can look it up. It is a way to send words as signals.",
   "cover": {
    "k": "morse",
    "s": "CAT"
   },
   "steps": [
    {
-    "t": "Here is the whole Morse alphabet. A dot is short. A dash is as long as three dots.",
+    "t": "This is the Morse card. Each box shows a letter, and under it, its dots and dashes. A dot is short. A dash is long, as long as three dots. You will look up each letter of your name on this card.",
     "pic": {
      "k": "morse",
      "s": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     }
    },
    {
-    "t": "This says CAT. Read each letter's dots and dashes from left to right.",
+    "t": "Let us read one word. This says CAT. C is dash, dot, dash, dot. A is dot, dash. T is one dash. Check each box against the card.",
     "pic": {
      "k": "morse",
      "s": "CAT"
     }
    },
    {
-    "t": "Build your own name. Use a small bead or block for a dot and a long one for a dash. Leave a clear gap between letters, so nobody reads two letters as one."
+    "t": "Now write the name RAVI as dots and dashes on paper. Look up R, then A, then V, then I. Write the letter, then its signs next to it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "R   dot dash dot",
+      "A   dot dash",
+      "V   dot dot dot dash",
+      "I   dot dot"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Look at E and T. They have the shortest codes of all. E and T are the letters used most often in English. Why would the makers give the shortest codes to the busiest letters?",
+    "t": "Make RAVI in beads. Use a small bead or button for a dot and a long one for a dash. Make one short row for each letter. Leave a clear gap between letters, so nobody reads two letters as one. If you have no beads, draw short and long marks with a pencil.",
+    "pic": {
+     "k": "morse",
+     "s": "RAVI"
+    }
+   },
+   {
+    "t": "Now do your own name the same way. First write the letters of your name down a page. Beside each, write its dots and dashes from the card. Then lay out beads for each letter. If your name is long, use the first four letters."
+   },
+   {
+    "t": "Look at E and T in the card. They have the shortest codes of all, one dot and one dash. E and T are the letters used most in English. Why would the makers give the shortest codes to the busiest letters?",
     "pic": {
      "k": "morse",
      "s": "ET"
     }
    },
    {
-    "t": "Give your name to someone with the Morse cards. Can they read it without your help?"
+    "t": "Give your beads to a friend or someone at home. Give them the Morse card too. Can they read your name without your help? Then swap, and read theirs."
    }
   ],
   "print": [
@@ -168,7 +226,7 @@
     }
    }
   ],
-  "after": "Which letters are the mirror image of another letter in Morse, like A and N? Find all the pairs. Thread your name as a bangle, the way Binary bangles does in the Coding stream, and compare: which code needs fewer beads?",
+  "after": "You can now write any name in Morse and read it back. Next, find the pairs of letters that are mirror images of each other, like A and N. Then thread your name as a bangle, the way Binary bangles does in the Coding stream. Which code needs fewer beads for the same name? Telegraph lines reached India in the 1850s, and Morse messages crossed the country on them. India's telegram service closed in 2013. Morse code is public. It is for sending words, not for hiding them. Can a code be useful if everybody knows it?",
   "topics": [
    "sci.sound",
    "sci.electricity"
@@ -180,25 +238,35 @@
  },
  {
   "id": "shift3",
-  "name": "Shift by three",
+  "name": "Lock a message with a shift of three",
   "level": 2,
   "idea": "Swap every letter for another by one fixed rule. The rule is the key that locks and unlocks the message.",
   "need": "paper and a pencil",
-  "about": "Julius Caesar, a Roman general, sent orders in this code about 2,000 years ago. In India too, an old list of the sixty-four arts worth learning includes secret writing.",
+  "about": "You will lock a message by changing every letter to the letter three places along. Your friend unlocks it by moving each letter three places back. Julius Caesar, a Roman general, sent orders this way about 2,000 years ago. An old Sanskrit list of sixty-four arts to learn includes secret writing, called mlecchita vikalpa. Codes are a game for friends and family. Show a grown-up what you make.",
   "cover": {
    "k": "shift",
    "n": 3
   },
   "steps": [
    {
-    "t": "Write the alphabet in a row. Under it, write the alphabet again, but start from D. When you reach Z, carry on with A, B, C.",
+    "t": "Write the alphabet in a row, A to Z. Under it, write the alphabet again, but start from D. When you reach Z, carry on with A, B, C. The top row is the real message. The bottom row is the locked message. Keep these two rows. You will use them for every step.",
     "pic": {
      "k": "shift",
      "n": 3
     }
    },
    {
-    "t": "To lock a message, find each letter in the top row and write the letter below it. COME AT SIX becomes FRPH DW VLA.",
+    "t": "To lock a letter, find it in the top row. Write the letter under it. Lock HELLO. H becomes K. E becomes H. L becomes O. The second L becomes O. O becomes R. The locked word is KHOOR.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "HELLO",
+      "KHOOR"
+     ]
+    }
+   },
+   {
+    "t": "Now lock a whole message. Do one letter at a time, and leave a gap between words. COME AT SIX becomes FRPH DW VLA.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -208,16 +276,23 @@
     }
    },
    {
-    "t": "To unlock a message, go the other way: find each letter in the bottom row and write the letter above it."
+    "t": "To unlock, go the other way. Find the letter in the bottom row and write the letter above it. K gives H. H gives E. O gives L. O gives L. R gives O. KHOOR unlocks to HELLO."
    },
    {
-    "t": "Lock a short message of your own and pass it to someone who has the two rows."
+    "t": "Now unlock this one yourself, with your two rows: ZHOO GRQH. When you have finished, check it. The answer is WELL DONE.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "ZHOO.GRQH",
+      "WELL.DONE"
+     ]
+    }
    },
    {
-    "t": "Now unlock this one: ZHOO GRQH."
+    "t": "Lock a short message of your own. Tell your friend only the key, which is the number 3. Give them the note. Can they unlock it? Show a grown-up what you made too."
    }
   ],
-  "after": "The key here is the number 3. What else could the key be? How many different keys are there in all? Which key would lock nothing at all?",
+  "after": "You can now lock and unlock a message with a key. Next, try a different key. A shift of five starts the bottom row at F. How many different keys are there in all? Which key would lock nothing at all? This code only hides a message from a quick look. Anyone willing to try a few keys can open it. The next codes in this stream are harder to break. Why does a code need a key, and not only a rule?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -231,30 +306,30 @@
  },
  {
   "id": "morsetorch",
-  "name": "Morse by torch",
+  "name": "Send a word in Morse with a torch",
   "level": 3,
   "idea": "A code can travel as light or as sound. Then the timing carries the message.",
-  "need": "a torch, the Morse cards, paper and a pencil, two people",
-  "about": "Ships at sea once talked to each other at night with lamps, and some still can. Send a word across a dark room without making a sound.",
+  "need": "a torch, the Morse card, paper and a pencil, a friend or family member, a dark room",
+  "about": "You will send a three-letter word across a dark room in flashes of light, with no sound. Your friend will write down what they see and read the word. Ships at sea still talk to each other with signal lamps in this way. Never shine a torch into anyone's eyes. Never flash it out of a window at people, vehicles or aircraft. Tell a grown-up about your game.",
   "cover": {
    "k": "morse",
    "s": "SOS"
   },
   "steps": [
    {
-    "t": "Start with the most famous signal, SOS: three short, three long, three short. Say it aloud first: dit dit dit, dah dah dah, dit dit dit.",
+    "t": "First, say SOS aloud: dit dit dit, dah dah dah, dit dit dit. In Morse it is three dots, three dashes, three dots. SOS is the world's call for help. Use it only in this game. In a real emergency in India, tell a grown-up or call 112.",
     "pic": {
      "k": "morse",
      "s": "SOS"
     }
    },
    {
-    "t": "Timing is everything. A dot is one count with the light on. A dash is three counts. Between the signals of one letter, keep the light off for one count. Between letters, three counts. Between words, seven.",
+    "t": "Timing carries the message. A dot is the light on for 1 count. A dash is the light on for 3 counts. Gaps are dark. Inside a letter, keep the light off for 1 count. Between letters, 3 counts. Between words, 7 counts. Count slowly, one-two-three, in your head.",
     "pic": {
      "k": "cards",
      "c": [
-      "dot: on for 1 count",
-      "dash: on for 3 counts",
+      "dot: light on for 1 count",
+      "dash: light on for 3 counts",
       "inside a letter: off for 1",
       "between letters: off for 3",
       "between words: off for 7"
@@ -263,13 +338,23 @@
     }
    },
    {
-    "t": "Sit across the room from each other. One person flashes a word of three letters. The other writes down dots and dashes, and only afterwards looks at the cards to turn them into letters."
+    "t": "Here is the word HI, flash by flash. H is four dots. I is two dots. Light on 1, off 1, on 1, off 1, on 1, off 1, on 1. Now off 3, for the gap between letters. Then on 1, off 1, on 1. Then stop.",
+    "pic": {
+     "k": "morse",
+     "s": "HI"
+    }
    },
    {
-    "t": "Swap. Go slowly. Slow and even is much easier to read than fast and wobbly."
+    "t": "Now choose your own word of three letters, such as CAT. Write its dots and dashes on paper from the card. Practise the flashes alone, with the torch pointing at a wall."
    },
    {
-    "t": "Try it with sound. A whistle or a hum works well, because it can be short or long. Why is tapping on a table harder?"
+    "t": "Sit across a dark room from your friend. Point the torch at the floor in front of them, not at their face. Flash your word. Your friend writes down only dots and dashes, with a slash between letters. After the word ends, they use the Morse card to turn the signs into letters."
+   },
+   {
+    "t": "Swap places. Go slowly. Slow and even is much easier to read than fast and wobbly. If your friend cannot read it, send it again, a little slower."
+   },
+   {
+    "t": "Now try sound. A hum or a whistle can be short or long. A tap on a table is only short. How could you make a long sound on a table?"
    }
   ],
   "print": [
@@ -281,7 +366,7 @@
     }
    }
   ],
-  "after": "SOS does not stand for any words. It was chosen because it is easy to send and hard to mistake. Agree on your own signal for \"I am here\" and one for \"come home\". Make them short, and very different from each other.",
+  "after": "You can now send a word with light, and read one. Next, agree your own signals, such as one for I am here and one for come home. Keep them short, and very different from each other. SOS does not stand for any words. It was chosen because it is easy to send and hard to mistake. Anyone who sees your flashes and has a Morse card can read them. A code can carry a message across a room, but it cannot keep the message private. When would you want a signal that everybody knows?",
   "topics": [
    "sci.light",
    "sci.electricity"
@@ -293,46 +378,56 @@
  },
  {
   "id": "pigpen",
-  "name": "Pigpen",
+  "name": "Write a secret note in pigpen shapes",
   "level": 3,
   "idea": "A code does not have to use letters. Each letter can become a shape, as long as both sides hold the same key.",
   "need": "paper and a pencil",
-  "about": "In this code every letter turns into a small shape made of lines and dots. It looks like a secret alphabet, but the whole key fits in four small drawings.",
+  "about": "You will write a note in shapes instead of letters. Every letter turns into a small shape made of lines and dots. Your friend reads it with the same key. The whole key fits in four small drawings. People have used this code for more than 300 years, and it is called pigpen because the grids look like pens for pigs. It is a game for friends and family. Show a grown-up your note.",
   "cover": {
    "k": "pigpen",
    "s": "MANGO"
   },
   "steps": [
    {
-    "t": "Draw the key: two noughts-and-crosses grids and two big crosses. Write the alphabet into them in order. The second grid and the second cross get a dot in every space.",
+    "t": "Draw the key. First draw a hash sign: two lines down and two lines across, like a noughts-and-crosses grid. Write A, B, C in the top row, D, E, F in the middle row and G, H, I in the bottom row. Draw the same grid again and write J to R in it, with a dot in every space. Then draw a big X. Write S at the top, T at the left, U at the right and V at the bottom. Draw a second X with W, X, Y, Z in the same places, with dots.",
     "pic": {
      "k": "pigpen",
      "key": 1
     }
    },
    {
-    "t": "Each letter becomes the shape of the space it sits in. A sits in a corner with a line on the right and a line below. E sits in the middle, so E is a whole box.",
+    "t": "A letter becomes the lines around its space. A sits in the top-left corner. Only a line on its right and a line below it touch A. So A is a corner shape. E sits in the middle. Lines are on all four sides, so E is a whole box.",
     "pic": {
      "k": "pigpen",
      "s": "AE"
     }
    },
    {
-    "t": "A letter from a dotted drawing keeps its dot. J has the same shape as A, with a dot.",
+    "t": "A letter from a dotted drawing keeps its dot. J sits in the top-left corner of the second grid. So J has the same shape as A, with a dot inside. S and W are the top space of the two crosses. S is a V shape. W is a V shape with a dot.",
     "pic": {
      "k": "pigpen",
      "s": "AJSW"
     }
    },
    {
-    "t": "This says MANGO. Check each shape against the key.",
+    "t": "Now read a word. This says MANGO. For each shape, find its space in the key. Write the letter under it. Check each one.",
     "pic": {
      "k": "pigpen",
      "s": "MANGO"
     }
    },
    {
-    "t": "Write your name in pigpen. Then write a short message and give it to someone who has the key."
+    "t": "Write your name in pigpen. For each letter, find it in the key and draw the shape of the space around it. Add a dot if the letter has one."
+   },
+   {
+    "t": "Now read this one yourself. Find each shape in your key. When you have finished, check it. The word is DOSA.",
+    "pic": {
+     "k": "pigpen",
+     "s": "DOSA"
+    }
+   },
+   {
+    "t": "Write a short message in pigpen and give it to a friend, with the key. Show a grown-up what you made too."
    }
   ],
   "print": [
@@ -344,7 +439,7 @@
     }
    }
   ],
-  "after": "Make the code your own: write the alphabet into the key in a different order, which only you and a friend know. Is your new code harder to break than the old one? Why?",
+  "after": "You can now write and read pigpen. Next, make the code your own. Write the alphabet into the key in a different order that only you and a friend know. Is your new code harder to break than the old one? Why? The old pigpen is easy to break once a person has seen the key. Many people have seen it. A code hides a message from people who do not know the key. It does not make a message safe. What would make a code safe?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -358,32 +453,39 @@
  },
  {
   "id": "wheel",
-  "name": "Cipher wheel",
+  "name": "Make a cipher wheel and use it",
   "level": 4,
   "idea": "A code with few possible keys can be broken by simply trying every key.",
-  "need": "the printed wheels (or two paper circles), scissors, a split pin or a needle and thread",
-  "about": "Make a tool that locks and unlocks messages with any shift you like. Then use it the other way: to break a message whose key nobody told you.",
+  "need": "the printed wheels (or cardboard from a biscuit box, a plate and a small katori to draw round), scissors, a split pin or a needle and thread, a pencil, a grown-up to help with the pin",
+  "about": "You will make a paper wheel that locks and unlocks messages with any shift you like. You will lock a message and send it to a friend. Then you will use the wheel the other way, to break a message when nobody told you the key. Codes are a game for friends and family. Show a grown-up what you make.",
   "cover": {
    "k": "wheel",
    "n": 7
   },
   "steps": [
    {
-    "t": "Print and cut out the two wheels, or draw two circles, one smaller than the other, and write the alphabet evenly around each. Pin the small wheel on top of the big one through the middle, so that it turns.",
+    "t": "Cut out the two printed wheels. Or trace a plate and a small katori on cardboard. Write the alphabet evenly round each, with A at the top. Put 13 letters down each side. Cut out both circles. The big wheel is the real message. The small wheel is the locked message.",
     "pic": {
      "k": "wheel",
      "n": 0
     }
    },
    {
-    "t": "Turn the small wheel until H sits under the big wheel's A. This is a shift of 7. The big wheel is the real message. The small wheel is the locked message.",
+    "t": "Put the small wheel on top of the big wheel. Ask a grown-up to push a split pin through both middles. If you have no pin, tie them with a needle and thread through the centre. Check that the small wheel turns. Now A on the small wheel sits beside A on the big wheel.",
+    "pic": {
+     "k": "wheel",
+     "n": 0
+    }
+   },
+   {
+    "t": "Set a shift of 7. Turn the small wheel until its H sits beside the big wheel's A. Now every big-wheel letter has a small-wheel letter beside it. W has D. E has L.",
     "pic": {
      "k": "wheel",
      "n": 7
     }
    },
    {
-    "t": "Lock WELL DONE: find each letter on the big wheel and write the small-wheel letter beside it. You get DLSS KVUL.",
+    "t": "Lock WELL DONE. For each letter, find it on the big wheel. Write the small-wheel letter beside it. W gives D. E gives L. L gives S. L gives S. D gives K. O gives V. N gives U. E gives L. You get DLSS KVUL.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -393,10 +495,13 @@
     }
    },
    {
-    "t": "Agree a secret number with a friend, set your wheels to it, and send each other messages."
+    "t": "To unlock, go the other way. Find the locked letter on the small wheel. Read the big-wheel letter beside it. Try it on DLSS KVUL. You should get WELL DONE again."
    },
    {
-    "t": "Now break a code. Someone locks a short message with a number they keep secret. Try each setting of the wheel in turn until real words appear. There are only 25 settings to try."
+    "t": "Agree a secret number with a friend, from 1 to 25. Set your wheels to it. Send each other short locked messages, and unlock them."
+   },
+   {
+    "t": "Now break a code. This message was locked with a number nobody told you: OLSSV. Turn the small wheel one setting at a time. At each setting, unlock the first letter or two and see if real words appear. At setting 7 you get HELLO. There are only 25 settings to try, so you can always find the key. Then ask a friend to lock a word with a secret number, and break theirs."
    }
   ],
   "print": [
@@ -417,7 +522,7 @@
     }
    }
   ],
-  "after": "A code that can be broken in 25 tries is not safe. What if the small wheel's alphabet were in a jumbled order? How many tries might that take? Is the number bigger than you can count in a day?",
+  "after": "You can now lock, unlock and break a shift code. Next, think about why a code with only 25 keys is not safe. A person can try all 25 in a few minutes. What if the small wheel's alphabet were in a jumbled order? That would give a number of keys too big to count in a day. Leon Battista Alberti, in Italy about 550 years ago, made a cipher disc like this wheel. A code hides a message, it does not make it safe. How could you make a wheel that is harder to break?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -431,11 +536,11 @@
  },
  {
   "id": "zigzag",
-  "name": "Zigzag code",
+  "name": "Lock a message by shuffling its letters",
   "level": 4,
   "idea": "There are two ways to hide a message: change the letters, or keep the letters and change their order.",
-  "need": "squared paper and a pencil",
-  "about": "Every code so far swapped letters for something else. This one keeps every letter exactly as it is, and only shuffles them by a rule.",
+  "need": "paper and a pencil",
+  "about": "You will lock a message without changing any letter. You only shuffle the letters into a new order, by a zigzag rule. Your friend puts them back. Every code so far swapped letters for something else. This one keeps every letter and moves them. Codes are a game for friends and family. Show a grown-up what you make.",
   "cover": {
    "k": "letters",
    "rows": [
@@ -445,7 +550,7 @@
   },
   "steps": [
    {
-    "t": "Take the message MEET ME AT NOON and leave out the spaces. Write it in a zigzag over two rows: first letter up, second letter down, third up, and so on.",
+    "t": "Take the message MEET ME AT NOON. Leave out the spaces: MEETMEATNOON. Write the letters in a zigzag over two rows. The first letter goes on the top row. The second goes on the bottom row, a little to the right. The third goes on the top row again. Carry on, top, bottom, top, bottom.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -455,7 +560,7 @@
     }
    },
    {
-    "t": "Read off the top row, then the bottom row, and write them one after the other. This is the locked message.",
+    "t": "Now read off the top row from left to right. Then read off the bottom row from left to right. Write them one after the other, with no gap. The top row is MEMANO and the bottom row is ETETON. So the locked message is MEMANOETETON.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -464,10 +569,27 @@
     }
    },
    {
-    "t": "To unlock, count the letters. Half go in the top row and half in the bottom. Write the first half with gaps between the letters, then drop the second half into the gaps underneath, and read the zigzag."
+    "t": "To unlock, first count the letters. MEMANOETETON has 12. Half go on the top row, which is 6. Write the first 6 letters with a gap after each. Write the last 6 letters in the gaps, on a row below. Then read across, top letter, bottom letter, top letter, bottom letter. If the count is odd, the top row gets the extra letter.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "M.E.M.A.N.O.",
+      ".E.T.E.T.O.N"
+     ]
+    }
    },
    {
-    "t": "Now use three rows. The zigzag goes down, down, up, up. Read off the rows from the top.",
+    "t": "Practise. Unlock HLOEL. It has 5 letters, so the top row gets 3 and the bottom row gets 2. Top row: H L O. Bottom row: E L. Read zigzag, and you get HELLO.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "H.L.O",
+      ".E.L."
+     ]
+    }
+   },
+   {
+    "t": "Now try three rows. The zigzag goes down, down, up, up, down, down, and so on. Write MEETMEATNOON in three rows like this. Read the top row, then the middle row, then the bottom row. You get MMN, then ETETON, then EAO. The locked message is MMNETETONEAO.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -478,10 +600,10 @@
     }
    },
    {
-    "t": "Lock a message with two rows or with three, and tell your friend only the number of rows."
+    "t": "Lock a message of your own with two rows or three. Tell your friend only the number of rows. Can they unlock it? Show a grown-up what you made too."
    }
   ],
-  "after": "Do the same letters come out as in the real message? Count the Es before and after. How is this different from Shift by three? Could you use both, one after the other? Would that be harder to break?",
+  "after": "You can now lock a message by shuffling its letters. Next, count the Es before and after. Do the same letters come out? How is this different from Shift by three, where the letters change? Could you use both, one after the other? Would that be harder to break? The Spartans of ancient Greece, more than 2,000 years ago, shuffled letters by winding a strip of leather round a stick. You can try it with a strip of paper round a pencil. A shuffle hides a message from a quick look. It does not make a message safe. Why does keeping every letter make the code easier to break?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",
@@ -495,18 +617,18 @@
  },
  {
   "id": "counting",
-  "name": "Crack it by counting",
+  "name": "Crack a code by counting letters",
   "level": 5,
   "idea": "Some letters are used far more than others. That habit shows through a code and gives the key away.",
   "need": "paper and a pencil, and patience for counting",
-  "about": "About 1,200 years ago in Baghdad, the scholar Al-Kindi wrote down a way to break letter-swapping codes without trying every key. You only need to count.",
+  "about": "You will break a locked message without being told the key. You will not try every key. You will count letters, and the counts will give the key away. About 1,200 years ago in Baghdad, the scholar Al-Kindi wrote down this way of breaking letter-swapping codes. Then you will lock a message for a friend to break the same way. Codes are a game for friends and family.",
   "cover": {
    "k": "count",
    "s": "XLI WIZIR KIIWI AIVI WIIR RIEV XLI KVIIR XVII FIWMHI XLI VMZIV EX XLI IHKI SJ XLI ZMPPEKI ALIVI XLI XLVII WXVIIXW QIIX"
   },
   "steps": [
    {
-    "t": "Here is a locked message. Nobody has told you the key, and trying every key would take a long time.",
+    "t": "Here is a locked message. Nobody has told you the key. Copy it onto paper. Leave the gaps between words as they are.",
     "pic": {
      "k": "cards",
      "c": [
@@ -520,37 +642,41 @@
     }
    },
    {
-    "t": "Count how many times each letter appears. Make a tally for every letter of the alphabet. It helps to cross out letters as you count them.",
+    "t": "Count how many times each letter appears. Write the alphabet down the page. Go through the message once. For every letter you meet, make a tick beside it in your list. Cross the letter out in the message as you go. The picture shows the finished count, as bars. The tallest bar is I. The next tallest is X.",
     "pic": {
      "k": "count",
      "s": "XLI WIZIR KIIWI AIVI WIIR RIEV XLI KVIIR XVII FIWMHI XLI VMZIV EX XLI IHKI SJ XLI ZMPPEKI ALIVI XLI XLVII WXVIIXW QIIX"
     }
    },
    {
-    "t": "In English, E is the letter used most, and T comes next. In this message the letter used most is I, and next comes X. So perhaps I stands for E."
+    "t": "In English, E is the letter used most. T comes next. In this message, I is the most common and X is next. So guess that I stands for E, and X stands for T."
    },
    {
-    "t": "Count along the alphabet from E to I. It is four steps. So the key may be a shift of 4. Test your guess on the first word only: XLI becomes THE. A real word, so the guess is right.",
+    "t": "Count along the alphabet from E to I: E, F, G, H, I. That is four steps. So guess that the key is a shift of 4. Test on the first word. XLI, moved back four, is THE. That is a real word, so the guess is right. Use the picture to look up other letters: each top letter is the real one, and the bottom letter is its locked form.",
     "pic": {
      "k": "shift",
      "n": 4
     }
    },
    {
-    "t": "Unlock the whole message by shifting every letter back by four.",
+    "t": "Now unlock the whole message. Move every letter back by four. It says that seven geese were seen near a tree beside the river. Check that every line makes sense.",
     "pic": {
-     "k": "letters",
-     "rows": [
-      "XLI.WIZIR.KIIWI",
-      "THE.SEVEN.GEESE"
-     ]
+     "k": "cards",
+     "c": [
+      "THE SEVEN GEESE WERE SEEN NEAR",
+      "THE GREEN TREE BESIDE THE",
+      "RIVER AT THE EDGE OF THE",
+      "VILLAGE WHERE THE THREE",
+      "STREETS MEET"
+     ],
+     "wide": 1
     }
    },
    {
-    "t": "Lock a message of your own for someone to crack this way. Make it at least three lines long. Why does a short message not work?"
+    "t": "Lock a message of your own, for a friend to crack. Use a shift you choose. Make it at least three lines long, about 90 letters. Give your friend only the locked message. Why would a very short message not work? Show a grown-up what you made too."
    }
   ],
-  "after": "Would counting work on a message in Hindi, Tamil or Bangla? Which letters are used most in your own language? Take one page of any book and count. Nobody may ever have counted that page before you.",
+  "after": "You can now break a shift code by counting. Next, count the letters on one page of any book, and see which letter comes first. Would counting work on a message in Hindi, Tamil or Bangla? Which letters are used most in your own language? You may be the first to count them. Al-Kindi showed that a code that changes every letter the same way leaks its secret through habits of the language. A code hides a message, but it does not make it safe. What kind of code would not leak this way?",
   "topics": [
    "math.data",
    "sci.how-we-know"
@@ -563,11 +689,11 @@
  },
  {
   "id": "keyword",
-  "name": "The key word lock",
+  "name": "Lock a message with a key word",
   "level": 5,
   "idea": "If the rule keeps changing from letter to letter, counting letters no longer breaks the code.",
   "need": "your cipher wheel, paper and a pencil",
-  "about": "Counting broke the shift code because every E turned into the same letter. For about 300 years people believed that this code, which uses a secret word as its key, could not be broken at all.",
+  "about": "You will lock a message with a secret word instead of a single number. Every letter gets locked a different way. Counting letters cannot break it easily. Your friend unlocks it with the same word. About 450 years ago this code was described in Europe, and for about 300 years people believed it could not be broken. Codes are a game for friends and family. Show a grown-up what you make.",
   "cover": {
    "k": "letters",
    "rows": [
@@ -578,7 +704,7 @@
   },
   "steps": [
    {
-    "t": "Choose a secret key word with a friend. Here the key word is CAT. Write your message without spaces, and write the key word under it again and again, one letter under each letter.",
+    "t": "Choose a key word with a friend. Here the key word is CAT. Write your message without spaces: MEETATNOON. Write the key word under it, again and again, one letter under each letter. Stop when you reach the end of the message.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -588,17 +714,24 @@
     }
    },
    {
-    "t": "Each key letter tells you how to set the wheel for that one letter. For C, turn the small wheel until C sits under the big wheel's A.",
+    "t": "Each key letter tells you how to set the wheel for one message letter. Set the small wheel so that the key letter sits beside the big wheel's A. For key C, turn the small wheel until C sits beside A. That is a shift of 2.",
     "pic": {
      "k": "wheel",
      "n": 2
     }
    },
    {
-    "t": "Lock the first letter, M, with the wheel set to C: M becomes O. For the next letter the key letter is A, so nothing moves: E stays E. For the third, set the wheel to T."
+    "t": "Do the first letter. The message letter is M and the key letter is C. Set the wheel to C. Find M on the big wheel. The small-wheel letter beside it is O. So M becomes O."
    },
    {
-    "t": "Carry on to the end. The message becomes OEXVAMPOHP.",
+    "t": "Do the second letter. The message letter is E and the key letter is A. Set the wheel to A, which means no move. E stays E. For the third letter, E with key T, set the wheel to T. Then E becomes X.",
+    "pic": {
+     "k": "wheel",
+     "n": 19
+    }
+   },
+   {
+    "t": "Carry on to the end. Change the setting each time, to match the key letter under the message letter. The locked message is OEXVAMPOHP. Check each pair against your wheel.",
     "pic": {
      "k": "letters",
      "rows": [
@@ -609,13 +742,16 @@
     }
    },
    {
-    "t": "Look at the two Es in MEET. One stayed E and the other became X. And the two Os in NOON became different letters too. This is why counting fails."
+    "t": "Look at the two Es in MEET. One stayed E and the other became X. The two Os in NOON also became different letters. This is why counting letters does not break it so easily."
    },
    {
-    "t": "Your friend unlocks it with the same key word, reading from the small wheel back to the big one. Send each other a message."
+    "t": "To unlock, use the same key word. Write the key word under the locked message. For each letter, set the wheel to the key letter. Find the locked letter on the small wheel. Read the big-wheel letter beside it. O with key C gives M."
+   },
+   {
+    "t": "Choose a new key word with a friend and lock a message for them. Then unlock one from them. Show a grown-up what you made too."
    }
   ],
-  "after": "This code was broken in the end. The key word repeats, and that repeating leaves a pattern. What if the key were as long as the message and never used twice? People have shown that such a code cannot be broken, and it is still used.",
+  "after": "You can now lock a message with a key word. Next, try a longer key word. Does it make the code harder to break? This code was broken in the end, in the 1850s. The key word repeats, and the repeating leaves a pattern. What if the key were as long as the message and never used twice? That kind of code can be shown to be unbreakable. But then you and your friend must share a long secret key safely first. A code hides a message, it does not make it safe. What makes it hard to share a key?",
   "topics": [
    "math.patterns",
    "sci.order-chaos",

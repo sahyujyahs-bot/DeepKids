@@ -1,152 +1,367 @@
 [
  {
   "id": "spinner",
-  "name": "Paper spinner",
+  "name": "Make a paper spinner that twirls as it falls",
   "level": 1,
-  "idea": "The shape of a thing decides how the air moves it.",
-  "need": "a strip of paper about as long as your hand and three fingers wide, scissors, a paperclip",
-  "about": "A strip of paper falls any old way. Cut and fold it like this, and it spins all the way down, the way the winged seeds of the sal tree spin as they fall.",
+  "idea": "Air pushes back on anything that falls through it. Two bent wings catch the air, so the spinner falls slowly and turns.",
+  "need": "one sheet of plain paper (A4 or a notebook page), a ruler, a pencil, child scissors, one paperclip, a phone or clock that shows seconds, a grown-up to time you",
+  "about": "You will make a paper spinner from a strip of paper 4 cm wide and 14 cm long. When you drop it, it twirls down slowly, like the winged seeds of the sal tree and the maple tree. Those seeds spin as they fall, and the wind carries them far from their parent tree. Then you will time its fall and change one thing at a time to find what makes it fall slowest. It takes about 20 minutes.",
   "cover": {
    "k": "draw",
-   "w": 120,
+   "w": 130,
    "h": 110,
    "items": [
     [
      "soft",
-     "M60 40L6 26L6 12L60 26Z"
+     "M60 44L8 30L8 14L60 28Z"
     ],
     [
      "paper",
-     "M60 40L114 54L114 40L60 26Z"
+     "M60 44L112 58L112 42L60 28Z"
     ],
     [
      "soft",
-     "M53 40h14v62h-14Z"
+     "M52 44h16v56h-16Z"
     ],
     [
-     "cut",
-     "M56 92h8v8h-8z"
+     "fill",
+     "M48 86h24v8h-24Z"
+    ]
+   ],
+   "text": [
+    [
+     30,
+     10,
+     "wing A"
+    ],
+    [
+     92,
+     10,
+     "wing B"
+    ],
+    [
+     90,
+     96,
+     "paperclip"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Here is the plan. A solid line means cut. A dashed line means fold.",
+    "t": "Lay the paper flat with the long side towards you. Use the ruler and pencil. Draw a rectangle 4 cm wide and 14 cm long. Cut it out with the scissors. This is your strip. Hold it with the short side at the top.",
     "pic": {
      "k": "draw",
-     "w": 60,
-     "h": 160,
+     "w": 150,
+     "h": 112,
      "items": [
       [
        "paper",
-       "M0 0h60v160h-60Z"
+       "M30 20h24v84h-24Z"
       ],
       [
-       "cut",
-       "M30 0V70M0 85H20M60 85H40"
+       "thin",
+       "M62 20V104"
       ],
       [
-       "fold",
-       "M0 70H60M20 85V160M40 85V160M20 142H40"
+       "thin",
+       "M30 12H54"
       ]
      ],
      "text": [
       [
-       15,
-       38,
+       42,
+       8,
+       "4 cm"
+      ],
+      [
+       104,
+       64,
+       "14 cm long"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw a pencil line down the middle of the strip, starting at the top edge. Make it 6 cm long. Cut along it. The two halves above the cut are the wings. Call the left wing A and the right wing B.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 106,
+     "items": [
+      [
+       "paper",
+       "M30 14h24v84h-24Z"
+      ],
+      [
+       "cut",
+       "M42 14V50"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       34,
        "A"
       ],
       [
-       45,
-       38,
+       48,
+       34,
        "B"
       ],
       [
-       30,
-       120,
+       104,
+       32,
+       "cut 6 cm"
+      ],
+      [
+       104,
+       80,
        "stem"
       ]
      ]
     }
    },
    {
-    "t": "Cut down the middle from the top, a little less than halfway. This makes the two wings, A and B."
-   },
-   {
-    "t": "Make two small cuts in from the sides, just below the wings. Fold the two sides of the stem in over each other, then fold the bottom end up and slide a paperclip over it."
-   },
-   {
-    "t": "Fold wing A towards you and wing B away from you, so that they stick out flat on opposite sides.",
+    "t": "Now fold the stem. The stem is the uncut part below the wings. Fold its left edge 1 cm in towards you and press. Fold its right edge 1 cm in towards you and press. The stem is now 2 cm wide.",
     "pic": {
      "k": "draw",
-     "w": 120,
-     "h": 110,
+     "w": 150,
+     "h": 106,
      "items": [
       [
-       "soft",
-       "M60 40L6 26L6 12L60 26Z"
-      ],
-      [
        "paper",
-       "M60 40L114 54L114 40L60 26Z"
-      ],
-      [
-       "soft",
-       "M53 40h14v62h-14Z"
+       "M30 14h24v84h-24Z"
       ],
       [
        "cut",
-       "M56 92h8v8h-8z"
+       "M42 14V50"
+      ],
+      [
+       "fold",
+       "M36 50V98M48 50V98"
+      ]
+     ],
+     "text": [
+      [
+       14,
+       76,
+       "fold"
+      ],
+      [
+       72,
+       76,
+       "fold"
+      ],
+      [
+       104,
+       32,
+       "1 cm each side"
       ]
      ]
     }
    },
    {
-    "t": "Hold the spinner high by its stem and let go. Stand on a chair, with a grown-up beside you, for a longer fall."
+    "t": "Fold the bottom 2 cm of the stem up, towards you, and press hard. Slide a paperclip over the folded end. The paperclip makes the bottom heavy, so the spinner falls stem down.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 106,
+     "items": [
+      [
+       "paper",
+       "M30 14h24v36h-6v48h-12v-48h-6Z"
+      ],
+      [
+       "cut",
+       "M42 14V50"
+      ],
+      [
+       "fold",
+       "M36 86H48"
+      ],
+      [
+       "fill",
+       "M33 79h18v8h-18Z"
+      ]
+     ],
+     "text": [
+      [
+       104,
+       86,
+       "paperclip"
+      ],
+      [
+       104,
+       66,
+       "fold up 2 cm"
+      ],
+      [
+       104,
+       32,
+       "two wings"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now bend the wings. Wing A is on the left. Bend wing A towards you along the dashed line where it meets the stem. Bend wing B away from you along its dashed line. Make each wing stick out almost flat, like the arms of a plane. Crease them well.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 106,
+     "items": [
+      [
+       "paper",
+       "M30 14h24v36h-6v48h-12v-48h-6Z"
+      ],
+      [
+       "cut",
+       "M42 14V50"
+      ],
+      [
+       "fold",
+       "M30 50H42M42 50H54"
+      ],
+      [
+       "fill",
+       "M36 78h12v8h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       16,
+       40,
+       "A"
+      ],
+      [
+       68,
+       40,
+       "B"
+      ],
+      [
+       104,
+       68,
+       "A: towards you"
+      ],
+      [
+       104,
+       82,
+       "B: away"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it. Stand on the floor. Hold the spinner by the stem as high as you can reach, with your arm straight. Let go. Does it twirl? Drop it from the same height every time. A stone dropped from that height lands in about 0.6 seconds. Your spinner should take longer.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 112,
+     "items": [
+      [
+       "thin",
+       "M10 108H120"
+      ],
+      [
+       "paper",
+       "M45 24h6v40h-6Z"
+      ],
+      [
+       "fill",
+       "M44 60h8v6h-8Z"
+      ],
+      [
+       "cut",
+       "M48 70V96"
+      ]
+     ],
+     "text": [
+      [
+       48,
+       14,
+       "hold here"
+      ],
+      [
+       92,
+       106,
+       "floor"
+      ],
+      [
+       100,
+       50,
+       "arm up"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Time the fall. A grown-up starts the phone stopwatch when you let go and stops it when the spinner touches the floor. Drop the spinner 3 times. Write each time in seconds. Copy the table below into your notebook and fill in row A.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "spinner: 3 drops, seconds",
+      "A bent, 1 clip    __  __  __",
+      "B wings flat      __  __  __",
+      "C bent, 2 clips   __  __  __",
+      "D wings 2 cm less __  __  __"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Change one thing at a time. For row B, unbend both wings so they are flat, and drop it 3 times. For row C, add a second paperclip. For row D, cut 2 cm off the top of both wings. Write every time in the table. Which spinner fell slowest?"
+   },
+   {
+    "t": "Look at your table. A spinner with bent wings pushes more air than a flat strip does. The air pushes back up on each wing. Each wing is bent the opposite way, on its own side of the stem. So the two pushes twist the spinner round. Is that what your times show?"
    }
   ],
   "print": [
    {
-    "t": "Spinner plan. Cut around the outside first. Solid lines: cut. Dashed lines: fold.",
+    "t": "Spinner plan, one strip 4 cm wide and 14 cm long. Solid lines: cut. Dashed lines: fold.",
     "pic": {
      "k": "draw",
-     "w": 60,
+     "w": 70,
      "h": 160,
      "items": [
       [
        "paper",
-       "M0 0h60v160h-60Z"
+       "M0 0h40v140h-40Z"
       ],
       [
        "cut",
-       "M30 0V70M0 85H20M60 85H40"
+       "M20 0V60"
       ],
       [
        "fold",
-       "M0 70H60M20 85V160M40 85V160M20 142H40"
+       "M10 60V140M30 60V140M0 60H40M10 120H30"
       ]
      ],
      "text": [
       [
-       15,
-       38,
+       10,
+       34,
        "A"
       ],
       [
-       45,
-       38,
+       30,
+       34,
        "B"
       ],
       [
-       30,
-       120,
+       20,
+       100,
        "stem"
+      ],
+      [
+       56,
+       60,
+       "fold"
       ]
      ]
     }
    }
   ],
-  "after": "Change one thing at a time and watch. Fold the wings the other way round: what changes? Make the wings shorter. Add a second paperclip. Which spinner stays in the air longest?",
+  "after": "You can now make a spinner and time it fairly. Next, make two more with wings 3 cm and 4 cm long and time them. Here is a question to think about: the spinner has two wings. Would three wings fall slower or faster? How could you find out?",
   "topics": [
    "sci.air",
    "sci.gravity",
@@ -160,14 +375,14 @@
  },
  {
   "id": "mouth",
-  "name": "Talking mouth card",
+  "name": "Make a card with a talking mouth",
   "level": 1,
-  "idea": "One cut and two folds can make paper move by itself when a card opens.",
-  "need": "two sheets of paper, scissors, glue, colours",
-  "about": "A card with a mouth that opens and shuts as you open and close it. It can be a frog, a bird, a fish, a monster or your uncle.",
+  "idea": "A cut and two slanting folds make paper move. When the card opens, the folds turn and the mouth opens.",
+  "need": "four sheets of paper (A4), child scissors, a ruler, a pencil, glue, colours",
+  "about": "You will make a card with a mouth that opens and shuts as you open and close the card. It can be a crocodile, a bird, a fish or a monster. You make it with one cut and four folds. Then you will measure how the length of the cut changes the size of the mouth. It takes about 25 minutes.",
   "cover": {
    "k": "draw",
-   "w": 160,
+   "w": 170,
    "h": 110,
    "items": [
     [
@@ -179,82 +394,253 @@
      "M80 0V110"
     ],
     [
-     "dark",
-     "M80 25L120 55L80 85L40 55Z"
+     "soft",
+     "M44 55L80 25L116 55L80 85Z"
     ],
     [
      "cut",
-     "M40 55L80 25L120 55L80 85Z"
+     "M44 55H116"
+    ]
+   ],
+   "text": [
+    [
+     80,
+     104,
+     "open card, flat"
+    ],
+    [
+     138,
+     54,
+     "mouth"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Fold a sheet of paper in half. From the middle of the folded edge, cut one straight line, about as long as your finger.",
+    "t": "Lay a sheet of paper with the long side towards you. Fold the left edge over to the right edge. Press the crease flat with your thumbnail. The folded edge is on your left. This is your card.",
     "pic": {
      "k": "draw",
-     "w": 80,
-     "h": 110,
+     "w": 160,
+     "h": 123,
      "items": [
       [
        "paper",
-       "M0 0h80v110h-80Z"
-      ],
-      [
-       "cut",
-       "M0 55H40"
+       "M5 3h148v105h-148Z"
       ],
       [
        "fold",
-       "M40 55L0 25M40 55L0 85"
+       "M79 3V108"
       ]
      ],
      "text": [
       [
-       12,
-       104,
-       "fold"
+       42,
+       56,
+       "left half"
+      ],
+      [
+       116,
+       56,
+       "right half"
+      ],
+      [
+       79,
+       119,
+       "fold along the dashes"
       ]
      ]
     }
    },
    {
-    "t": "Fold the paper above the cut back into a triangle, and the paper below the cut into another. Press the folds hard with a fingernail. Then unfold the two triangles again."
-   },
-   {
-    "t": "Open the card a little, like a tent. With one finger, push the two triangles through to the inside, so that they point towards you. Close the card and press."
-   },
-   {
-    "t": "Open the card. The mouth opens. Close the card, and the mouth shuts.",
+    "t": "Keep the card folded, with the fold on the left. Measure 10 cm down from the top corner along the fold. Make a dot. From the dot, draw a straight line 6 cm to the right, across the card, like a shelf. Cut along this line. You are cutting both layers.",
     "pic": {
      "k": "draw",
-     "w": 160,
-     "h": 110,
+     "w": 172,
+     "h": 112,
      "items": [
       [
        "paper",
-       "M0 0h160v110h-160Z"
+       "M10 3h74v105h-74Z"
       ],
       [
-       "thin",
-       "M80 0V110"
-      ],
-      [
-       "dark",
-       "M80 25L120 55L80 85L40 55Z"
+       "soft",
+       "M10 3h3v105h-3Z"
       ],
       [
        "cut",
-       "M40 55L80 25L120 55L80 85Z"
+       "M13 53H40"
+      ],
+      [
+       "thin",
+       "M92 3V53"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       28,
+       "10 cm"
+      ],
+      [
+       132,
+       58,
+       "cut 6 cm"
+      ],
+      [
+       48,
+       100,
+       "fold edge here"
       ]
      ]
     }
    },
    {
-    "t": "Glue the card inside a second folded sheet to make a cover. Put no glue near the mouth. Then draw the face around the mouth."
+    "t": "Draw two slanting lines. The first goes from the end of the cut up to the fold, ending 4 cm from the top. The second goes from the end of the cut down to the fold, ending 16 cm from the top. You now see two small triangles, one above the cut and one below. These are the lips.",
+    "pic": {
+     "k": "draw",
+     "w": 188,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "cut",
+       "M13 53H40"
+      ],
+      [
+       "fold",
+       "M40 53L13 26M40 53L13 80"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       28,
+       "line up: ends 4 cm"
+      ],
+      [
+       132,
+       40,
+       "from the top"
+      ],
+      [
+       132,
+       68,
+       "line down: ends"
+      ],
+      [
+       132,
+       80,
+       "16 cm from top"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold the top triangle towards you along its slanting line. Press hard and unfold. Do the same with the bottom triangle. Then open the card flat. You should see a diamond of four creases around the cut. Check it against the plan.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M5 3h148v105h-148Z"
+      ],
+      [
+       "thin",
+       "M79 3V108"
+      ],
+      [
+       "fold",
+       "M49 53L79 23L109 53L79 83Z"
+      ],
+      [
+       "cut",
+       "M49 53H109"
+      ]
+     ],
+     "text": [
+      [
+       79,
+       119,
+       "solid = cut, dashed = fold"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Close the card. Open it a little, like a tent. With one finger, push the two triangles through from the front to the inside of the card. Close the card and press it flat. The two lips end up inside the card and meet along the cut.",
+    "pic": {
+     "k": "draw",
+     "w": 172,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "soft",
+       "M13 26L40 53L13 53Z"
+      ],
+      [
+       "soft",
+       "M13 80L40 53L13 53Z"
+      ],
+      [
+       "cut",
+       "M13 53H40"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       38,
+       "top lip"
+      ],
+      [
+       132,
+       72,
+       "bottom lip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Open the card slowly. The mouth opens. Close it, and the mouth shuts. If the lips stick, press the creases again. With the card open, colour the inside of the mouth red and draw teeth along the cut edges. Be gentle near the creases."
+   },
+   {
+    "t": "Test the cut. Make two more cards, with new sheets, the same way. Use a cut of 4 cm on one and 8 cm on the other, both starting 10 cm from the top. The slanting lines must end 4 cm and 8 cm above and below the cut. Open each card until its halves make a right angle, like the corner of a book. Measure the widest gap between the two lips. Copy the table and write your numbers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "gap between the lips",
+      "4 cm cut: gap ____ cm",
+      "6 cm cut: gap ____ cm",
+      "8 cm cut: gap ____ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look at your numbers. Every length in the card grows together, so a longer cut gives bigger lips and a wider mouth. A cut twice as long should give a gap about twice as wide. Was that true for yours?"
+   },
+   {
+    "t": "Make your favourite card into a finished one. Fold a second sheet in half to make a cover. Put glue on the back of each half of your card, but keep the glue 2 cm away from the mouth. Press the card into the cover. Draw the face around the mouth."
    }
   ],
-  "after": "Make the cut longer or shorter. What happens to the mouth? Cut a wavy or zigzag line in place of a straight one. Can you make a card with two mouths?",
+  "after": "You can now make a mouth that opens by itself. Next, change the card: cut a wavy line and see what the mouth does. Here is a question to think about: why must the two lines be slanting? Try straight lines on a scrap sheet and say what happens.",
   "topics": [
    "sci.making-things"
   ],
@@ -264,99 +650,269 @@
  },
  {
   "id": "boxpop",
-  "name": "Pop-up step",
+  "name": "Make a pop-up step that stands up",
   "level": 2,
-  "idea": "A fold that runs the same way as the card's own fold will open and close with the card.",
-  "need": "two sheets of stiff paper, scissors, glue",
-  "about": "Almost every pop-up book starts with this one move: a little step that stands up when the card opens. Put anything on the step and it stands up too.",
+  "idea": "Folds that run the same way as the card's own fold let a piece of paper stand up when the card opens and lie flat when it shuts.",
+  "need": "three sheets of paper (A4), child scissors, a ruler, a pencil, glue, a small piece of coloured paper",
+  "about": "You will make a card with a small step that stands up when you open it. A step is a small box of paper. Almost every pop-up book starts with this one move. You will measure the step and find how its height depends on the cut. It takes about 25 minutes.",
   "cover": {
    "k": "draw",
-   "w": 100,
+   "w": 137,
    "h": 94,
    "items": [
     [
-     "cut",
-     "M10 6V90H96"
+     "thin",
+     "M10 6V90H120"
     ],
     [
-     "red",
-     "M10 60H40V90"
+     "soft",
+     "M10 60H30V90H10Z"
+    ],
+    [
+     "cut",
+     "M10 40V60H30V90H50"
     ]
    ],
    "text": [
     [
-     62,
-     64,
-     "step"
+     84,
+     56,
+     "the step"
+    ],
+    [
+     78,
+     30,
+     "card open like an L"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Fold a sheet in half. From the folded edge, make two cuts of the same length, a little apart.",
+    "t": "Lay a sheet of paper with the long side towards you. Fold the left edge over to the right edge and press the crease. The folded edge is on your left. This is your card. It is 14.8 cm wide and 21 cm tall.",
     "pic": {
      "k": "draw",
-     "w": 80,
-     "h": 110,
+     "w": 160,
+     "h": 123,
      "items": [
       [
        "paper",
-       "M0 0h80v110h-80Z"
-      ],
-      [
-       "cut",
-       "M0 40H30M0 70H30"
+       "M5 3h148v105h-148Z"
       ],
       [
        "fold",
-       "M30 40V70"
+       "M79 3V108"
       ]
      ],
      "text": [
       [
-       12,
-       104,
-       "fold"
-      ]
-     ]
-    }
-   },
-   {
-    "t": "Fold the strip between the cuts over, press the fold hard, and fold it back again."
-   },
-   {
-    "t": "Open the card halfway, like the corner of a room. Push the strip through to the inside, so that it folds the opposite way from the card."
-   },
-   {
-    "t": "Open and close the card. The strip becomes a step that stands up, and lies flat when the card shuts.",
-    "pic": {
-     "k": "draw",
-     "w": 100,
-     "h": 94,
-     "items": [
-      [
-       "cut",
-       "M10 6V90H96"
+       42,
+       56,
+       "left half"
       ],
       [
-       "red",
-       "M10 60H40V90"
-      ]
-     ],
-     "text": [
+       116,
+       56,
+       "right half"
+      ],
       [
-       62,
-       64,
-       "step"
+       79,
+       119,
+       "fold along the dashes"
       ]
      ]
     }
    },
    {
-    "t": "Glue the card into a cover sheet, with no glue on the step. Draw something small, cut it out, and glue it to the front of the step."
+    "t": "Keep the card folded. Use the ruler. Draw two lines straight across from the fold, each 4 cm long. Put the first line 8 cm from the top and the second 12 cm from the top. They are parallel. Cut along both lines. Both cuts must be exactly 4 cm long.",
+    "pic": {
+     "k": "draw",
+     "w": 188,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "cut",
+       "M13 43H33M13 63H33"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       43,
+       "cut 1: 8 cm down"
+      ],
+      [
+       132,
+       63,
+       "cut 2: 12 cm down"
+      ],
+      [
+       132,
+       86,
+       "each cut 4 cm long"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw a dashed line between the two cuts, 2 cm from the fold. This is half the length of the cut. Fold the strip along this line, so the end of the strip comes towards you. Press hard with your thumbnail. Unfold it.",
+    "pic": {
+     "k": "draw",
+     "w": 173,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "cut",
+       "M13 43H33M13 63H33"
+      ],
+      [
+       "fold",
+       "M23 43V63"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       53,
+       "fold at 2 cm"
+      ],
+      [
+       132,
+       22,
+       "dashed = fold"
+      ],
+      [
+       132,
+       34,
+       "solid = cut"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Open the card halfway, like a tent. Put a finger behind the strip and push it through to the inside of the card. The dashed line becomes a sharp corner. Close the card and press it flat. Open it again.",
+    "pic": {
+     "k": "draw",
+     "w": 179,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "soft",
+       "M13 43h20v20h-20Z"
+      ],
+      [
+       "cut",
+       "M13 43H33M13 63H33"
+      ],
+      [
+       "fold",
+       "M23 43V63"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       50,
+       "strip pushed in"
+      ],
+      [
+       132,
+       62,
+       "at the dashes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Open the card to a right angle, like the corner of a book. Stand it on the table. A box-shaped step stands up. It is a step because it has a flat top and a flat front. Look at the side view of the step and the numbers. The step is 2 cm high and 2 cm deep.",
+    "pic": {
+     "k": "draw",
+     "w": 132,
+     "h": 104,
+     "items": [
+      [
+       "thin",
+       "M10 3V85H120"
+      ],
+      [
+       "soft",
+       "M10 65H30V85H10Z"
+      ],
+      [
+       "cut",
+       "M10 45V65H30V85H50"
+      ]
+     ],
+     "text": [
+      [
+       76,
+       22,
+       "cut 4 cm long,"
+      ],
+      [
+       76,
+       34,
+       "folded into a step"
+      ],
+      [
+       22,
+       100,
+       "2 cm"
+      ],
+      [
+       84,
+       100,
+       "floor half"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the step. Make a second card with two cuts that are 6 cm long, and a dashed line 3 cm from the fold. Measure the height of both steps with a ruler, with each card open at a right angle. Copy the table and fill it in.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "step height at a right angle",
+      "4 cm cut, fold at 2: ___ cm",
+      "6 cm cut, fold at 3: ___ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look at the table. The height of the step is half the length of the cut. A cut of 4 cm gives 2 cm. A cut of 6 cm gives 3 cm. The strip is 8 cm long in all. It goes 2 cm along the wall, 2 cm across the top, 2 cm down the front and 2 cm along the floor of the card."
+   },
+   {
+    "t": "Try one more test on scrap paper. Make a card with two cuts of different lengths, one 4 cm and one 6 cm. Open it to a right angle. Does the strip stand straight? Write one sentence about what you see and why you think so."
+   },
+   {
+    "t": "Decorate your step. Cut a small shape from coloured paper, about 2 cm wide, such as a bird or a house. Glue it to the front face of the step, with a thin line of glue. Fold a second sheet in half to make a cover. Glue the back of your card to the cover, keeping the glue 1 cm away from the step."
    }
   ],
-  "after": "Measure the cut and the step. How does the length of the cut decide the size of the step? What happens if the two cuts are not the same length? Try it, and say why.",
+  "after": "You can now make a pop-up step and say how tall it will be. Next, make a step with an 8 cm cut and say its height before you measure it. Here is a question to think about: the card is only 14.8 cm wide. What is the tallest step you could ever make on it?",
   "topics": [
    "sci.making-things",
    "math.shapes-3d"
@@ -367,171 +923,355 @@
  },
  {
   "id": "columns",
-  "name": "Strong shapes",
+  "name": "Fold paper pillars and find the strongest shape",
   "level": 2,
-  "idea": "The same paper can be weak or strong. The shape decides.",
-  "need": "three sheets of paper of the same kind, sticky tape, a pile of books of about the same size",
-  "about": "One sheet of paper cannot hold up a book. Or can it? Fold the same sheet into three different pillars and find out which shape is strongest.",
+  "idea": "The same paper can be weak or strong. The shape you fold it into decides how much weight it can hold.",
+  "need": "three sheets of A4 paper, a ruler, a pencil, child scissors, sticky tape, a flat hard book as a lid, and about 20 notebooks or books of the same size",
+  "about": "You will fold three sheets of the same paper into three pillars: one with 3 sides, one with 4 sides, and one round. Each pillar is 21 cm tall and 24 cm around. Then you will load each pillar with notebooks and count how many it holds before it crumples. You will find which shape is strongest and learn why. It takes about 30 minutes.",
   "cover": {
    "k": "draw",
-   "w": 180,
-   "h": 70,
+   "w": 190,
+   "h": 72,
    "items": [
     [
      "paper",
-     "M10 55L35 12L60 55Z"
+     "M15.0 52L55.0 52L35 17.4Z"
     ],
     [
      "paper",
-     "M75 14h42v42h-42Z"
+     "M80 20h32v32h-32Z"
     ],
     [
      "paper",
-     "M130 35a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+     "M136 36a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z"
     ]
    ],
    "text": [
     [
      35,
-     68,
-     "triangle"
+     66,
+     "3 sides"
     ],
     [
      96,
-     68,
-     "square"
+     66,
+     "4 sides"
     ],
     [
-     152,
-     68,
+     155,
+     66,
      "round"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Make three pillars, each from one sheet, all the same height. Fold the first into three sides for a triangle. Fold the second into four sides for a square. Roll the third into a round tube. Tape each one closed.",
+    "t": "Take one sheet of A4 paper. Lay it with the short side towards you. Measure 24 cm up from the bottom edge and draw a line straight across. Cut along it. You now have a strip 21 cm wide and 24 cm long. Do the same with the other two sheets.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 70,
+     "w": 170,
+     "h": 146,
      "items": [
       [
        "paper",
-       "M10 55L35 12L60 55Z"
+       "M10 3h84v119h-84Z"
       ],
       [
-       "paper",
-       "M75 14h42v42h-42Z"
+       "cut",
+       "M10 23H94"
       ],
       [
-       "paper",
-       "M130 35a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+       "thin",
+       "M10 128H94"
+      ],
+      [
+       "thin",
+       "M102 23V122"
       ]
      ],
      "text": [
       [
-       35,
-       68,
-       "triangle"
+       52,
+       17,
+       "not used"
       ],
       [
-       96,
-       68,
-       "square"
+       52,
+       78,
+       "strip"
       ],
       [
-       152,
-       68,
-       "round"
+       134,
+       76,
+       "24 cm"
+      ],
+      [
+       52,
+       141,
+       "21 cm"
+      ],
+      [
+       134,
+       23,
+       "cut here"
       ]
      ]
     }
    },
    {
-    "t": "Before you test, guess: which pillar will hold the most books? Write your guess down."
-   },
-   {
-    "t": "Stand the triangle pillar on the floor. Lay books on top one at a time, gently and flat, and count until the pillar gives way.",
+    "t": "Make the 3-sided pillar. Lay a strip with the 24 cm side towards you. Draw two lines from top to bottom, at 8 cm and at 16 cm from the left edge. Fold along both lines, sharp and hard. The strip has three sides of 8 cm each.",
     "pic": {
      "k": "draw",
-     "w": 120,
-     "h": 100,
+     "w": 130,
+     "h": 114,
+     "items": [
+      [
+       "paper",
+       "M5 3h120v105h-120Z"
+      ],
+      [
+       "fold",
+       "M45 3V108"
+      ],
+      [
+       "fold",
+       "M85 3V108"
+      ]
+     ],
+     "text": [
+      [
+       25,
+       60,
+       "8 cm"
+      ],
+      [
+       65,
+       60,
+       "8 cm"
+      ],
+      [
+       105,
+       60,
+       "8 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold the strip into a triangle. Bring the left edge to the right edge so they meet edge to edge and do not overlap. Tape the seam on the outside, all the way down its 21 cm. Then tape it on the inside too. Stand it up. It is pillar 1.",
+    "pic": {
+     "k": "draw",
+     "w": 152,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M51.0 50L99.0 50L75 8.4Z"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       68,
+       "top view: 3 sides of 8 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the 4-sided pillar. On the second strip draw lines at 6 cm, 12 cm and 18 cm from the left edge. Fold along them. Bring the edges together so they meet edge to edge, and tape the seam inside and outside. It has four sides of 6 cm. It is pillar 2.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 114,
+     "items": [
+      [
+       "paper",
+       "M5 3h120v105h-120Z"
+      ],
+      [
+       "fold",
+       "M35 3V108"
+      ],
+      [
+       "fold",
+       "M65 3V108"
+      ],
+      [
+       "fold",
+       "M95 3V108"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       60,
+       "6"
+      ],
+      [
+       50,
+       60,
+       "6"
+      ],
+      [
+       80,
+       60,
+       "6"
+      ],
+      [
+       110,
+       60,
+       "6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the round pillar. Roll the third strip into a tube. Bring the two long edges so they meet edge to edge. Do not overlap them. Tape the seam inside and outside. The tube is about 7.6 cm across. It is pillar 3.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M49 30a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       68,
+       "top view: round, 24 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check that the test is fair. Stand the three pillars side by side. Measure each one. Each is 21 cm tall. Each uses 24 cm of paper all the way round. Only the shape is different. If one pillar is a bit taller or its seam is open, fix it first.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 70,
      "items": [
       [
        "thin",
-       "M0 96H120"
+       "M5 58H185"
       ],
       [
        "paper",
-       "M46 40h28v56h-28Z"
+       "M20 12h40v46h-40Z"
       ],
       [
-       "soft",
-       "M20 30h80v10h-80Z"
+       "paper",
+       "M75 12h40v46h-40Z"
       ],
       [
-       "soft",
-       "M24 20h72v10h-72Z"
-      ],
-      [
-       "soft",
-       "M18 10h84v10h-84Z"
+       "paper",
+       "M130 12h40v46h-40Z"
       ]
      ],
      "text": [
       [
-       60,
-       72,
-       "pillar"
+       40,
+       36,
+       "3 sides"
+      ],
+      [
+       95,
+       36,
+       "4 sides"
+      ],
+      [
+       150,
+       36,
+       "round"
+      ],
+      [
+       95,
+       8,
+       "all 21 cm tall"
       ]
      ]
     }
    },
    {
-    "t": "Do exactly the same with the square and with the round tube. Use the same books in the same order, to keep the test fair.",
+    "t": "Guess before you test. Which pillar will hold the most? Which will hold the least? Write your guesses in your notebook. A guess that turns out wrong is still useful: it tells you something you did not know."
+   },
+   {
+    "t": "Set up the test. Stand pillar 1 on a flat table, away from the edge. Lay the flat book on top of it as a lid. Stand back a little. Put the notebooks on the lid one at a time, gently, in the middle. Keep your face away, because the pillar can give way suddenly. A grown-up can watch.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 70,
+     "w": 190,
+     "h": 112,
      "items": [
       [
-       "paper",
-       "M10 55L35 12L60 55Z"
+       "thin",
+       "M5 106H185"
       ],
       [
        "paper",
-       "M75 14h42v42h-42Z"
+       "M45 46h40v60h-40Z"
+      ],
+      [
+       "cut",
+       "M25 46H105"
       ],
       [
        "paper",
-       "M130 35a22 22 0 1 0 44 0a22 22 0 1 0 -44 0"
+       "M50 28h30v16h-30Z"
+      ],
+      [
+       "paper",
+       "M50 12h30v14h-30Z"
       ]
      ],
      "text": [
       [
-       35,
-       68,
-       "triangle"
+       65,
+       82,
+       "pillar"
       ],
       [
-       96,
-       68,
-       "square"
+       146,
+       50,
+       "lid: flat book"
       ],
       [
-       152,
-       68,
-       "round"
+       146,
+       24,
+       "notebooks, one"
+      ],
+      [
+       146,
+       36,
+       "at a time"
       ]
      ]
     }
    },
    {
-    "t": "Look at how each pillar gave way. Where did the paper bend first?"
+    "t": "Count the notebooks until the pillar crumples or the lid slips off. Write the number down. Now test pillar 2 and pillar 3 in just the same way. Use the same lid and the same notebooks, put them on in the same order, and add them at the same speed."
+   },
+   {
+    "t": "Write your results in this table. Then look at each pillar that failed. Where did the paper bend first: at a corner, or in the middle of a flat side? Draw what you saw.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "shape | notebooks held",
+      "3 sides: ____",
+      "4 sides: ____",
+      "round: ____",
+      "first bend at: ____"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Here is why the shape matters. The weight pushes straight down the wall. A thin paper wall fails when it wrinkles and bows out. A flat side bows out easily. A curved wall bows out much less. A corner keeps its two sides at an angle, so it holds them straight, but the flat part between corners can still bow. In many trials the round pillar holds the most. The paper and the tape matter too, so yours may differ. Which held most for you?"
    }
   ],
-  "after": "In most trials the round tube wins. A corner is a weak place where paper starts to bend, and a circle has no corners. Was that true for yours? Now look around: what shape are bamboo stems, bones, and the legs of a steel cot?",
+  "after": "You can now fold paper into a pillar and test how strong it is, fairly. Next, make a round pillar from a half sheet, about 10 cm tall, and test it again. Here is a question to think about: look at a bamboo stem, a bone, and the leg of a steel cot. They are all hollow tubes. Why not solid rods?",
   "topics": [
    "sci.forces",
    "sci.materials",
@@ -546,113 +1286,319 @@
  },
  {
   "id": "bridge",
-  "name": "Paper bridge",
+  "name": "Fold a paper bridge that holds coins",
   "level": 3,
-  "idea": "Folding turns a floppy sheet into a row of small beams, and beams can carry weight.",
-  "need": "sheets of paper, two piles of books of the same height, a handful of coins",
-  "about": "Build a bridge between two piles of books from a single sheet of paper, with no glue and no tape, and see how many coins it can carry before it falls.",
+  "idea": "A flat sheet bends easily. A fold makes the paper stand up tall, and tall paper is much harder to bend. That is why a folded sheet can carry weight.",
+  "need": "five sheets of A4 paper, a ruler, a pencil, sticky tape, two piles of books about 5 cm high, an empty matchbox, about 30 coins of the same kind, such as one-rupee coins",
+  "about": "You will make a bridge between two piles of books from one sheet of paper, with no glue. First you will see how a flat sheet fails. Then you will fold it in zigzag pleats and count how many coins it holds. You will try three shapes and three gaps. At the end you will know why a fold makes paper strong. It takes about 40 minutes.",
   "cover": {
    "k": "draw",
-   "w": 180,
-   "h": 82,
+   "w": 190,
+   "h": 90,
    "items": [
     [
      "soft",
-     "M0 30h40v50h-40Z"
+     "M5 44h36v40h-36Z"
     ],
     [
      "soft",
-     "M140 30h40v50h-40Z"
-    ],
-    [
-     "paper",
-     "M10 16h160v14h-160Z"
+     "M149 44h36v40h-36Z"
     ],
     [
      "thin",
-     "M10 21H170M10 26H170"
+     "M41 40L50 48L59 40L68 48L77 40L86 48L95 40L104 48L113 40L122 48L131 40L140 48L149 40"
     ],
     [
      "fill",
-     "M70 8h40v8h-40z"
+     "M84 28h22v10h-22Z"
+    ]
+   ],
+   "text": [
+    [
+     95,
+     20,
+     "matchbox of coins"
+    ],
+    [
+     95,
+     76,
+     "18 cm gap"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Set two piles of books a hand's length apart. Lay a flat sheet across the gap. Put one coin in the middle. What happens?",
+    "t": "Make the gap. Put two piles of books on a table, each about 5 cm high. Make the tops flat. Set them so the space between them is 18 cm. Measure it with the ruler. Keep this gap for the first tests.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 82,
+     "w": 190,
+     "h": 96,
      "items": [
       [
        "soft",
-       "M0 30h40v50h-40Z"
+       "M5 56h40v32h-40Z"
       ],
       [
        "soft",
-       "M140 30h40v50h-40Z"
+       "M145 56h40v32h-40Z"
       ],
       [
-       "cut",
-       "M10 30Q90 62 170 30"
+       "thin",
+       "M5 88H185"
+      ],
+      [
+       "thin",
+       "M45 44H145"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       40,
+       "gap 18 cm"
+      ],
+      [
+       25,
+       50,
+       "books"
+      ],
+      [
+       165,
+       50,
+       "books"
       ]
      ]
     }
    },
    {
-    "t": "Take a new sheet and fold it like a fan: a narrow fold one way, then the same width the other way, all along the sheet.",
+    "t": "First test: a flat sheet. Lay one A4 sheet across the gap with the long side across it. Put the empty matchbox in the middle. What happens? Add coins to the box one at a time. Stop when the middle of the sheet touches the table or the sheet slips off. Count the coins. It may be zero.",
     "pic": {
      "k": "draw",
-     "w": 120,
+     "w": 190,
+     "h": 100,
+     "items": [
+      [
+       "soft",
+       "M5 56h40v32h-40Z"
+      ],
+      [
+       "soft",
+       "M145 56h40v32h-40Z"
+      ],
+      [
+       "thin",
+       "M5 88H185"
+      ],
+      [
+       "cut",
+       "M5 56Q95 100 185 56"
+      ],
+      [
+       "fill",
+       "M80 76h30v10h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       50,
+       "sheet sags"
+      ],
+      [
+       95,
+       96,
+       "matchbox"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now make the pleated bridge. Pleated means folded back and forth, like a fan. Take a new sheet. Lay it with the long side towards you. Mark dots on the left short edge at 3, 6, 9, 12, 15 and 18 cm from the bottom. Do the same on the right short edge. Join each pair of dots with a ruler line. These are the 6 fold lines.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M5 3h148v105h-148Z"
+      ],
+      [
+       "fold",
+       "M5 18H153M5 33H153M5 48H153M5 63H153M5 78H153M5 93H153"
+      ],
+      [
+       "thin",
+       "M160 3V18"
+      ]
+     ],
+     "text": [
+      [
+       178,
+       15,
+       "3 cm"
+      ],
+      [
+       178,
+       55,
+       "6 dashed"
+      ],
+      [
+       178,
+       67,
+       "fold lines"
+      ],
+      [
+       79,
+       120,
+       "29.7 cm long"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold along the first line so the paper comes towards you. Fold along the next line so it goes away from you. Go on, one towards you and one away, like a paper fan. Press each crease flat. Then open the fan a little, so each slope stands up like a roof. Check the end view.",
+    "pic": {
+     "k": "draw",
+     "w": 172,
      "h": 40,
      "items": [
       [
        "cut",
-       "M4 30l8 -20l8 20l8 -20l8 20l8 -20l8 20l8 -20l8 20l8 -20l8 20l8 -20l8 20l8 -20l8 20"
+       "M5 34L17 8L29 34L41 8L53 34L65 8L77 34L89 8"
+      ]
+     ],
+     "text": [
+      [
+       140,
+       18,
+       "end view"
+      ],
+      [
+       140,
+       32,
+       "slope 3 cm"
       ]
      ]
     }
    },
    {
-    "t": "Lay the fan across the gap with the folds running from pile to pile. Add coins in the middle one by one, and count.",
+    "t": "Lay the pleated sheet across the gap. The fold lines must run from one pile to the other. Put the matchbox in the middle. Add coins one at a time and count. Stop when the middle touches the table or the bridge slips off or folds in. Write down the count.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 82,
+     "w": 190,
+     "h": 96,
      "items": [
       [
        "soft",
-       "M0 30h40v50h-40Z"
+       "M5 56h40v32h-40Z"
       ],
       [
        "soft",
-       "M140 30h40v50h-40Z"
-      ],
-      [
-       "paper",
-       "M10 16h160v14h-160Z"
+       "M145 56h40v32h-40Z"
       ],
       [
        "thin",
-       "M10 21H170M10 26H170"
+       "M5 88H185"
+      ],
+      [
+       "cut",
+       "M5 54L15 60L25 54L35 60L45 54L55 60L65 54L75 60L85 54L95 60L105 54L115 60L125 54L135 60L145 54L155 60L165 54L175 60L185 54"
       ],
       [
        "fill",
-       "M70 8h40v8h-40z"
+       "M80 44h30v10h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       34,
+       "folds run pile to pile"
       ]
      ]
     }
    },
    {
-    "t": "Try other ideas with one sheet each: roll a tube, or fold up the two long edges into walls. Count the coins each bridge holds."
+    "t": "Try two more shapes with new sheets. For the tube, roll a sheet so its edges meet, making a tube 29.7 cm long. Tape the seam. For the U-channel, draw lines 3 cm from both long edges. Fold both edges up, to make two walls 3 cm high. Look at the end views of all four shapes.",
+    "pic": {
+     "k": "draw",
+     "w": 205,
+     "h": 60,
+     "items": [
+      [
+       "cut",
+       "M5 26H45"
+      ],
+      [
+       "cut",
+       "M55 36L63 20L71 36L79 20L87 36L95 20L103 36"
+      ],
+      [
+       "cut",
+       "M118 26a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z"
+      ],
+      [
+       "cut",
+       "M163 10V36H187V10"
+      ]
+     ],
+     "text": [
+      [
+       25,
+       52,
+       "flat"
+      ],
+      [
+       79,
+       52,
+       "pleated"
+      ],
+      [
+       130,
+       52,
+       "tube"
+      ],
+      [
+       175,
+       52,
+       "U-channel"
+      ]
+     ]
+    }
    },
    {
-    "t": "Move the piles further apart and test your best bridge again. How does the gap change what the bridge can hold?"
+    "t": "Test the tube and the U-channel. Lay each one across the 18 cm gap, with the matchbox in the middle, and count the coins. Write all four counts in a table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "shape | coins held, gap 18 cm",
+      "flat sheet: ___",
+      "pleated: ___",
+      "tube: ___",
+      "U-channel: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now change the gap. Take your best shape. Move the piles to 14 cm apart and test it. Then move them to 22 cm apart and test again. Use a new sheet each time if the old one is bent. Write each count in a second table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "best shape, coins held",
+      "gap 14 cm: ___",
+      "gap 18 cm: ___",
+      "gap 22 cm: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Here is why a fold helps. When a bridge bends, its top is squeezed and its bottom is stretched. The further apart the top and bottom are, the harder it is to bend. A flat sheet is only one sheet thick. A pleat stands the paper up about 2 cm tall. A longer gap makes the same bridge sag more. Does your second table show this?"
    }
   ],
-  "after": "Look for folded sheets doing this job around you: the wavy layer inside a cardboard box, a tin roof, a steel shutter. Why are they folded and not flat? Howrah Bridge in Kolkata is built from thousands of steel beams. Find a picture and look for the triangles.",
+  "after": "You can now fold a flat sheet into a bridge that holds weight, and test it fairly. Next, find folded sheets around you: the wavy layer inside a cardboard box, a tin roof, a steel shutter. Why are they folded and not flat? Here is a question to think about: Howrah Bridge in Kolkata is made of steel beams and triangles. Find a picture and see where the triangles are.",
   "topics": [
    "sci.forces",
    "sci.materials",
@@ -667,87 +1613,279 @@
  },
  {
   "id": "mobius",
-  "name": "The one-sided loop",
+  "name": "Make a loop with only one side, and cut it",
   "level": 3,
-  "idea": "A single twist can change what a shape is, in ways that surprise even grown-ups.",
-  "need": "strips of paper about two fingers wide and as long as you can make them, tape, scissors, a pencil",
-  "about": "A sheet of paper has two sides. This loop has only one. It was found in 1858 by two mathematicians working apart, Johann Listing and August Möbius. Listing found it first, but the loop carries Möbius's name.",
+  "idea": "One half twist can change a loop into a shape with one side and one edge. Cutting it then gives results that surprise even grown-ups.",
+  "need": "one sheet of A4 paper, a ruler, a pencil, child scissors, sticky tape, a coloured pen",
+  "about": "You will make a paper loop with a half twist. It has only one side and only one edge. Then you will cut it three different ways, guess what happens each time, and write down what you see. Two German mathematicians, Johann Listing and August Möbius, found this loop in 1858, working apart. It carries Möbius's name. It takes about 25 minutes.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 34,
+   "w": 110,
+   "h": 60,
    "items": [
     [
-     "paper",
-     "M0 4h200v20h-200Z"
+     "cut",
+     "M50 28C65 6 92 6 92 28C92 50 65 50 50 28C35 6 8 6 8 28C8 50 35 50 50 28Z"
     ]
    ],
    "text": [
     [
-     176,
-     34,
-     "turn over"
+     50,
+     56,
+     "one half twist"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Take a long strip. Bring the two ends together to make a loop, but before you join them, turn one end over once. Tape the ends together neatly, all the way across.",
+    "t": "Lay a sheet of A4 with the long side towards you. Draw four lines along the long side, the first 3 cm from the top edge and each next one 3 cm lower. Cut along them. You get four strips, each 3 cm wide and 29.7 cm long. Call them A, B, C and one spare.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 34,
+     "w": 160,
+     "h": 122,
      "items": [
       [
        "paper",
-       "M0 4h200v20h-200Z"
-      ]
-     ],
-     "text": [
-      [
-       176,
-       34,
-       "turn over"
-      ]
-     ]
-    }
-   },
-   {
-    "t": "Put your pencil on the middle of the strip and draw a line along it without lifting the pencil. Keep going until you meet your own line again."
-   },
-   {
-    "t": "Look at the loop. Your line is on what looked like both sides. The loop has only one side, and only one edge. Run a finger along the edge to check."
-   },
-   {
-    "t": "Guess what will happen if you cut the loop in two along your pencil line. Then cut, all the way round.",
-    "pic": {
-     "k": "draw",
-     "w": 200,
-     "h": 34,
-     "items": [
-      [
-       "paper",
-       "M0 4h200v20h-200Z"
+       "M5 3h148v105h-148Z"
       ],
       [
-       "red",
-       "M0 14H200"
+       "cut",
+       "M5 18H153M5 33H153M5 48H153M5 63H153"
       ]
      ],
      "text": [
       [
-       100,
-       34,
-       "cut"
+       79,
+       14,
+       "A"
+      ],
+      [
+       79,
+       29,
+       "B"
+      ],
+      [
+       79,
+       44,
+       "C"
+      ],
+      [
+       79,
+       59,
+       "spare"
+      ],
+      [
+       79,
+       85,
+       "3 cm wide each"
+      ],
+      [
+       79,
+       118,
+       "29.7 cm long"
       ]
      ]
     }
    },
    {
-    "t": "You do not get two loops. You get one loop, twice as long. Does this new loop have one side or two? Draw a line to find out."
+    "t": "Make a plain loop first. Take strip A. Bring its ends together, with no twist, and tape them with an overlap of 1 cm. Draw a pencil line along the middle of the outside, all the way round. Look at the inside of the loop: is it blank?",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 76,
+     "items": [
+      [
+       "paper",
+       "M59 32a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z"
+      ],
+      [
+       "thin",
+       "M63 32a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       72,
+       "pencil line: outside only"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Guess how many loops you will get if you cut along the pencil line. Then do it. Pinch the loop flat in the middle. Snip a small nick across the pencil line. Put the scissors in the nick and cut all the way round the line. Ask a grown-up to help if the paper is hard to hold.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 76,
+     "items": [
+      [
+       "paper",
+       "M13 32a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"
+      ],
+      [
+       "paper",
+       "M73 32a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       72,
+       "two separate loops"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the one-sided loop. Take strip B. Hold it flat with one end in each hand. Turn the right end over once, like turning a page. The strip now has a half twist. Bring the ends together and tape them with a 1 cm overlap. Tape both sides of the join.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 60,
+     "items": [
+      [
+       "paper",
+       "M10 22h150v16h-150Z"
+      ],
+      [
+       "soft",
+       "M10 22h8v16h-8Z"
+      ],
+      [
+       "soft",
+       "M152 22h8v16h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       16,
+       "turn this end over once"
+      ],
+      [
+       85,
+       54,
+       "tape: overlap 1 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test one side. Put your pencil on the middle of the strip. Draw a line along the middle without lifting the pencil. Keep going until you meet your own line. You go round twice. You never turned the loop over, yet you drew on what looked like both faces. The loop has only one side.",
+    "pic": {
+     "k": "draw",
+     "w": 160,
+     "h": 66,
+     "items": [
+      [
+       "cut",
+       "M50 28C65 6 92 6 92 28C92 50 65 50 50 28C35 6 8 6 8 28C8 50 35 50 50 28Z"
+      ],
+      [
+       "thin",
+       "M50.0 28.0C58.2 15.9 73.1 15.9 73.1 28.0C73.1 40.1 58.2 40.1 50.0 28.0C41.8 15.9 26.9 15.9 26.9 28.0C26.9 40.1 41.8 40.1 50.0 28.0Z"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       62,
+       "one line covers every part"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test one edge. Put a coloured pen on one edge and draw along it. Keep going until you meet your start. You go round twice, and you colour what looked like two edges. The loop has only one edge. A plain loop has two edges and two sides.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 66,
+     "items": [
+      [
+       "cut",
+       "M50 28C65 6 92 6 92 28C92 50 65 50 50 28C35 6 8 6 8 28C8 50 35 50 50 28Z"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       62,
+       "one edge, all the way round"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Guess. If you cut along the middle line, how many loops will you get, and how long? Then cut as in step 3, along your pencil line. You do not get two loops. You get one loop, twice as long and half as wide. Measure it. It is about 57 cm long and 1.5 cm wide. Draw a line along it: it has two sides again.",
+    "pic": {
+     "k": "draw",
+     "w": 220,
+     "h": 54,
+     "items": [
+      [
+       "cut",
+       "M10 22a85 14 0 1 0 170 0a85 14 0 1 0 -170 0Z"
+      ]
+     ],
+     "text": [
+      [
+       110,
+       50,
+       "one loop, 57 cm round, 1.5 cm wide"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now strip C. Make another half-twist loop with a 1 cm overlap. Guess what will happen if you cut along a line 1 cm in from the edge, and keep that distance. Snip a nick 1 cm from an edge. Cut all the way round, keeping 1 cm from the edge. You will go round twice before you meet your start.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 66,
+     "items": [
+      [
+       "cut",
+       "M10 30a58 22 0 1 0 116 0a58 22 0 1 0 -116 0Z"
+      ],
+      [
+       "cut",
+       "M110 30a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"
+      ]
+     ],
+     "text": [
+      [
+       68,
+       62,
+       "long loop"
+      ],
+      [
+       140,
+       62,
+       "short loop"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "What did you get? Two loops, linked like links in a chain. One is long. The other is short and has a half twist: it is a one-sided loop. Write your results for all three loops in the table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "loop | I guessed | I saw",
+      "A no twist, cut middle",
+      "B one twist, cut middle",
+      "C one twist, cut 1 cm in"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Here is what changed. Cutting a plain loop splits it in two, because it has two sides. The twisted loop has only one side, so cutting its middle does not split it. It only makes the loop longer and thinner. The numbers fit: the same paper, twice as long, half as wide."
    }
   ],
-  "after": "Make a new one-sided loop and cut along it one third of the way from the edge, going round until you meet your cut. Then make a loop with two turns before taping, and cut that along the middle. Guess first every time.",
+  "after": "You can now make a one-sided loop and cut it three ways. Next, make a loop with two half twists and cut it along the middle: guess first. Here is a question to think about: some machine belts are made as one-sided loops. Why might that help the belt wear out evenly?",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d"
@@ -759,170 +1897,235 @@
  },
  {
   "id": "walkthrough",
-  "name": "Walk through a postcard",
+  "name": "Cut one sheet into a ring you can step through",
   "level": 4,
-  "idea": "Cutting does not make paper bigger, but it can turn an area into a very long edge.",
-  "need": "a postcard or a sheet of paper the size of your hand, scissors",
-  "about": "Tell someone you can cut a hole in a postcard large enough to step through. They will not believe you. The paper stays in one piece the whole time.",
+  "idea": "Cutting does not add paper. It can turn one sheet into one very long thin strip, and a long strip can make a ring bigger than you.",
+  "need": "one sheet of A4 paper (a used sheet is fine), a ruler, a pencil, child scissors, a tape measure or a long string, patience",
+  "about": "Tell someone you can cut a sheet of paper so that you can step through it. They will not believe you. You will fold one sheet, draw 29 lines on it and cut them in a special order. The paper stays in one piece. At the end you open it into a big ring, and then you work out how long the ring is. It takes about 30 minutes.",
   "cover": {
    "k": "draw",
-   "w": 140,
-   "h": 62,
+   "w": 190,
+   "h": 100,
    "items": [
     [
-     "paper",
-     "M0 0h140v50h-140Z"
+     "cut",
+     "M12 40C12 8 138 8 138 40C138 72 12 72 12 40Z"
     ],
     [
-     "cut",
-     "M10 0V42M30 0V42M50 0V42M70 0V42M90 0V42M110 0V42M130 0V42M20 50V8M40 50V8M60 50V8M80 50V8M100 50V8M120 50V8"
+     "thin",
+     "M20 40C20 16 130 16 130 40C130 64 20 64 20 40Z"
     ]
    ],
    "text": [
     [
-     70,
-     60,
-     "fold at the top"
+     95,
+     92,
+     "a ring you can step through"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Fold the card in half along its length.",
+    "t": "Lay the sheet with the long side towards you. Fold the top long edge down to the bottom long edge. Press the crease flat. The sheet is now 29.7 cm long and 10.5 cm tall. The folded edge is at the bottom. The two open edges are at the top.",
     "pic": {
      "k": "draw",
-     "w": 140,
-     "h": 62,
+     "w": 184,
+     "h": 84,
      "items": [
       [
        "paper",
-       "M0 0h140v50h-140Z"
+       "M3 3h178v63h-178Z"
+      ],
+      [
+       "fold",
+       "M3 66H181"
       ]
      ],
      "text": [
       [
-       70,
-       60,
-       "fold at the top"
+       92,
+       40,
+       "29.7 cm long, 10.5 cm tall"
+      ],
+      [
+       92,
+       80,
+       "folded edge at the bottom"
+      ],
+      [
+       92,
+       14,
+       "open edges at the top"
       ]
      ]
     }
    },
    {
-    "t": "Cut from the fold towards the open edge, stopping a little before you reach it. Make the first cut near one end and the last cut near the other end.",
+    "t": "Draw guide lines. Draw one pencil line 1 cm above the folded edge, along the whole length. Draw another 1 cm below the open edge. Then draw lines across the card from top to bottom, each 1 cm from the one before. Start 1 cm from the left end. You get 29 lines. They are 1 cm apart.",
     "pic": {
      "k": "draw",
-     "w": 140,
-     "h": 62,
+     "w": 184,
+     "h": 84,
      "items": [
       [
        "paper",
-       "M0 0h140v50h-140Z"
+       "M3 3h178v63h-178Z"
       ],
       [
-       "cut",
-       "M10 0V42M30 0V42M50 0V42M70 0V42M90 0V42M110 0V42M130 0V42"
+       "thin",
+       "M9 3V66M15 3V66M21 3V66M27 3V66M33 3V66M39 3V66M45 3V66M51 3V66M57 3V66M63 3V66M69 3V66M75 3V66M81 3V66M87 3V66M93 3V66M99 3V66M105 3V66M111 3V66M117 3V66M123 3V66M129 3V66M135 3V66M141 3V66M147 3V66M153 3V66M159 3V66M165 3V66M171 3V66M177 3V66"
+      ],
+      [
+       "thin",
+       "M3 9H181M3 60H181"
       ]
      ],
      "text": [
       [
-       70,
-       60,
-       "fold at the top"
+       92,
+       78,
+       "29 lines, 1 cm apart"
       ]
      ]
     }
    },
    {
-    "t": "Between each pair of cuts, cut the other way: from the open edge towards the fold, again stopping a little before you reach it.",
+    "t": "Number the lines 1 to 29 from the left. The odd lines (1, 3, 5 ...) are cut from the folded edge upwards. Stop at the guide line near the top. Do not cut through it. The even lines (2, 4, 6 ...) are cut from the open edge downwards. Stop at the guide line near the bottom.",
     "pic": {
      "k": "draw",
-     "w": 140,
-     "h": 62,
+     "w": 184,
+     "h": 84,
      "items": [
       [
        "paper",
-       "M0 0h140v50h-140Z"
+       "M3 3h178v63h-178Z"
+      ],
+      [
+       "thin",
+       "M3 9H181M3 60H181"
       ],
       [
        "cut",
-       "M10 0V42M30 0V42M50 0V42M70 0V42M90 0V42M110 0V42M130 0V42M20 50V8M40 50V8M60 50V8M80 50V8M100 50V8M120 50V8"
+       "M9 66V9M15 3V60M21 66V9M27 3V60M33 66V9M39 3V60M45 66V9M51 3V60M57 66V9M63 3V60M69 66V9M75 3V60M81 66V9M87 3V60M93 66V9M99 3V60M105 66V9M111 3V60M117 66V9M123 3V60M129 66V9M135 3V60M141 66V9M147 3V60M153 66V9M159 3V60M165 66V9M171 3V60M177 66V9"
       ]
      ],
      "text": [
       [
-       70,
-       60,
-       "fold at the top"
+       92,
+       80,
+       "solid lines are the cuts"
       ]
      ]
     }
    },
    {
-    "t": "Now cut along the fold itself, but leave the first strip and the last strip uncut.",
+    "t": "Check every cut. Each line must stop at its guide line. If you cut through the guide, tape the nick up. Then comes the last cut. Open the fold a little. Cut along the folded edge, from line 1 to line 29. Do not cut the two end strips at the left and right.",
     "pic": {
      "k": "draw",
-     "w": 140,
-     "h": 62,
+     "w": 187,
+     "h": 84,
      "items": [
       [
        "paper",
-       "M0 0h140v50h-140Z"
+       "M3 3h178v63h-178Z"
       ],
       [
        "cut",
-       "M10 0V42M30 0V42M50 0V42M70 0V42M90 0V42M110 0V42M130 0V42M20 50V8M40 50V8M60 50V8M80 50V8M100 50V8M120 50V8"
+       "M9 66V9M15 3V60M21 66V9M27 3V60M33 66V9M39 3V60M45 66V9M51 3V60M57 66V9M63 3V60M69 66V9M75 3V60M81 66V9M87 3V60M93 66V9M99 3V60M105 66V9M111 3V60M117 66V9M123 3V60M129 66V9M135 3V60M141 66V9M147 3V60M153 66V9M159 3V60M165 66V9M171 3V60M177 66V9"
       ],
       [
        "red",
-       "M10 0H130"
+       "M9 66H177"
       ]
      ],
      "text": [
       [
-       70,
-       60,
-       "fold at the top"
+       92,
+       80,
+       "red: cut the fold, line 1 to 29"
       ]
      ]
     }
    },
    {
-    "t": "Open the card out carefully, and pull gently. It becomes a large zigzag ring. Step through it."
+    "t": "Open the sheet out. It looks like a zigzag of thin strips. Hold the two end strips. Lift them slowly and pull gently apart. The zigzag opens into a big ring. Do not tug. A grown-up can help. Step through the ring and hold it round your body.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 80,
+     "items": [
+      [
+       "cut",
+       "M12 40C12 8 138 8 138 40C138 72 12 72 12 40Z"
+      ],
+      [
+       "thin",
+       "M20 40C20 16 130 16 130 40C130 64 20 64 20 40Z"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       43,
+       "the ring"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Work out the length of your ring. There are 28 strips between the 29 lines. Each is 1 cm wide and about 20 cm long. 28 times 20 is 560 cm, which is more than 5 metres. Now measure your ring with a tape measure or string. Fill in the table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "strips: 28",
+      "width of a strip: 1 cm",
+      "length of one strip: about 20",
+      "28 x 20 = 560 cm",
+      "I measured: ____ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check the area. The sheet is 21 cm by 29.7 cm. Its area is about 620 square cm. A strip 1 cm wide and about 560 cm long also has an area of about 560 square cm. The paper did not grow. It only changed from a flat sheet into one long thin strip."
    }
   ],
   "print": [
    {
-    "t": "Cutting plan for a folded card. Fold along the top edge first.",
+    "t": "Cutting plan for the folded sheet. Fold along the bottom edge first. Solid lines: cut. Red line: cut along the fold.",
     "pic": {
      "k": "draw",
-     "w": 140,
-     "h": 62,
+     "w": 184,
+     "h": 84,
      "items": [
       [
        "paper",
-       "M0 0h140v50h-140Z"
+       "M3 3h178v63h-178Z"
+      ],
+      [
+       "thin",
+       "M3 9H181M3 60H181"
       ],
       [
        "cut",
-       "M10 0V42M30 0V42M50 0V42M70 0V42M90 0V42M110 0V42M130 0V42M20 50V8M40 50V8M60 50V8M80 50V8M100 50V8M120 50V8"
+       "M9 66V9M15 3V60M21 66V9M27 3V60M33 66V9M39 3V60M45 66V9M51 3V60M57 66V9M63 3V60M69 66V9M75 3V60M81 66V9M87 3V60M93 66V9M99 3V60M105 66V9M111 3V60M117 66V9M123 3V60M129 66V9M135 3V60M141 66V9M147 3V60M153 66V9M159 3V60M165 66V9M171 3V60M177 66V9"
       ],
       [
        "red",
-       "M10 0H130"
+       "M9 66H177"
       ]
      ],
      "text": [
       [
-       70,
-       60,
-       "fold at the top"
+       92,
+       80,
+       "fold at the bottom"
       ]
      ]
     }
    }
   ],
-  "after": "How could you make the ring even larger from the same card? What is the largest ring you can cut from a bus ticket? The card's area did not change. What did?",
+  "after": "You can now turn one sheet into a ring you can step through, and say how long it is. Next, cut at 0.5 cm instead of 1 cm: guess the ring's length first. Here is a question to think about: the ring is longer than you, but the paper's area did not grow. What did get bigger?",
   "topics": [
    "math.shapes-2d",
    "math.length"
@@ -934,11 +2137,11 @@
  },
  {
   "id": "city",
-  "name": "Pop-up city",
+  "name": "Make a pop-up street of three buildings",
   "level": 4,
-  "idea": "A complicated thing can be one simple move, repeated at different sizes.",
-  "need": "stiff paper, scissors, a ruler, glue, colours",
-  "about": "You know the pop-up step. Make several, each a different size, and a whole street of buildings rises when the card opens. Architects make paper models in just this way.",
+  "idea": "One simple move, repeated at different sizes, can build a whole street. Each building is a pop-up step, and its height is half its cut.",
+  "need": "two sheets of A4 paper, a ruler, a pencil, child scissors, glue, colours",
+  "about": "You know the pop-up step. Now you will make three of them side by side, with cuts of 4 cm, 6 cm and 8 cm. They become three buildings of different heights on one card. Architects make paper models like this before they build. You will measure the heights and check them against the rule. It takes about 40 minutes.",
   "cover": {
    "k": "draw",
    "w": 150,
@@ -964,79 +2167,217 @@
      "dark",
      "M20 58h5v5h-5zM30 58h5v5h-5zM62 44h5v5h-5zM72 44h5v5h-5zM62 56h5v5h-5zM72 56h5v5h-5zM104 30h5v5h-5zM114 30h5v5h-5zM104 42h5v5h-5zM114 42h5v5h-5zM104 54h5v5h-5zM114 54h5v5h-5z"
     ]
+   ],
+   "text": [
+    [
+     27,
+     82,
+     "2 cm"
+    ],
+    [
+     69,
+     82,
+     "3 cm"
+    ],
+    [
+     111,
+     82,
+     "4 cm"
+    ]
    ]
   },
   "steps": [
    {
-    "t": "Fold a sheet in half. Mark three pairs of cuts from the folded edge. Each pair is longer than the one before. The two cuts of a pair must be the same length.",
+    "t": "Lay a sheet of A4 with the long side towards you. Fold the left edge over to the right edge and press the crease. The folded edge is on your left. The card is 14.8 cm wide and 21 cm tall.",
     "pic": {
      "k": "draw",
-     "w": 90,
-     "h": 122,
+     "w": 160,
+     "h": 123,
      "items": [
       [
        "paper",
-       "M0 0h90v110h-90Z"
-      ],
-      [
-       "cut",
-       "M0 12H16M0 34H16M0 44H32M0 66H32M0 76H46M0 98H46"
+       "M5 3h148v105h-148Z"
       ],
       [
        "fold",
-       "M16 12V34M32 44V66M46 76V98"
+       "M79 3V108"
       ]
      ],
      "text": [
       [
-       12,
-       120,
-       "fold"
+       42,
+       56,
+       "left half"
+      ],
+      [
+       116,
+       56,
+       "right half"
+      ],
+      [
+       79,
+       119,
+       "fold along the dashes"
       ]
      ]
     }
    },
    {
-    "t": "Cut along the solid lines. Fold each strip over along its dashed line, press hard, and fold back."
-   },
-   {
-    "t": "Open the card halfway and push each strip through to the inside. Three steps of different sizes stand up.",
+    "t": "Mark six lines on the folded card. Each runs straight across from the folded edge. Pair 1: lines 3 cm and 7 cm from the top, each 4 cm long. Pair 2: lines 9 cm and 13 cm from the top, each 6 cm long. Pair 3: lines 15 cm and 19 cm from the top, each 8 cm long. The two lines of a pair are 4 cm apart.",
     "pic": {
      "k": "draw",
-     "w": 150,
-     "h": 90,
+     "w": 175,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "cut",
+       "M13 18H33M13 38H33M13 48H43M13 68H43M13 78H53M13 98H53"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       28,
+       "two cuts 4 cm"
+      ],
+      [
+       132,
+       58,
+       "two cuts 6 cm"
+      ],
+      [
+       132,
+       88,
+       "two cuts 8 cm"
+      ],
+      [
+       86,
+       120,
+       "cuts at 3,7 | 9,13 | 15,19 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut along the six solid lines with your scissors. Check that each pair is the same length. Now draw a dashed line between each pair, half the length of the cut from the fold: at 2 cm, 3 cm and 4 cm from the fold. Fold each strip along its dashed line and press hard. Unfold.",
+    "pic": {
+     "k": "draw",
+     "w": 172,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "cut",
+       "M13 18H33M13 38H33M13 48H43M13 68H43M13 78H53M13 98H53"
+      ],
+      [
+       "fold",
+       "M23 18V38M28 48V68M33 78V98"
+      ]
+     ],
+     "text": [
+      [
+       132,
+       28,
+       "fold at 2 cm"
+      ],
+      [
+       132,
+       58,
+       "fold at 3 cm"
+      ],
+      [
+       132,
+       88,
+       "fold at 4 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Open the card halfway, like a tent. Push each strip through to the inside, one at a time, from the shortest to the longest. Close the card and press. Open it to a right angle. Three buildings stand up. The longest cut is the tallest building.",
+    "pic": {
+     "k": "draw",
+     "w": 160,
+     "h": 78,
      "items": [
       [
        "thin",
-       "M0 70H150"
+       "M5 62H155"
       ],
       [
        "soft",
-       "M14 54h26v16h-26Z"
+       "M10 42h40v20h-40Z"
       ],
       [
        "soft",
-       "M56 38h26v32h-26Z"
+       "M60 32h40v30h-40Z"
       ],
       [
        "soft",
-       "M98 24h26v46h-26Z"
+       "M110 22h40v40h-40Z"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       74,
+       "2 cm"
       ],
       [
-       "dark",
-       "M20 58h5v5h-5zM30 58h5v5h-5zM62 44h5v5h-5zM72 44h5v5h-5zM62 56h5v5h-5zM72 56h5v5h-5zM104 30h5v5h-5zM114 30h5v5h-5zM104 42h5v5h-5zM114 42h5v5h-5zM104 54h5v5h-5zM114 54h5v5h-5z"
+       80,
+       74,
+       "3 cm"
+      ],
+      [
+       130,
+       74,
+       "4 cm"
+      ],
+      [
+       80,
+       12,
+       "front view, card open"
       ]
      ]
     }
    },
    {
-    "t": "A long cut gives a tall, deep building. A short cut gives a low one. Draw doors and windows before you glue the card into its cover."
+    "t": "Test the rule. The height of each building should be half its cut. Measure each building with the ruler. Open the card to a right angle first. Write the heights in the table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "cut | expected | measured",
+      "4 cm | 2 cm | ____",
+      "6 cm | 3 cm | ____",
+      "8 cm | 4 cm | ____"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Add a second row: cut a small step out of the front of a big one, in the same way. A building now has a porch."
+    "t": "Draw doors and windows on the front of each building, the face that looks at you when the card stands open. Press lightly with a pencil. Add a flag or a roof if you like. Then colour them."
+   },
+   {
+    "t": "Make the cover. Fold a second sheet in half. Put glue on the back of each half of your card, but keep the glue 1 cm away from every cut. Press the card into the cover. Close it and check that the buildings fold flat."
    }
   ],
-  "after": "Design a real place as a pop-up: your street, a fort, a temple, a mosque, a railway station. Which buildings are tallest? Which must be cut first?",
+  "after": "You can now build a whole street from one repeated move, and say each building's height before you measure it. Next, design a real place as a pop-up: your street, a fort, a temple, a mosque, the Hawa Mahal in Jaipur, a railway station. Which buildings are the tallest? Here is a question to think about: the card is 14.8 cm wide. What is the tallest building you could ever make on it, and why?",
   "topics": [
    "sci.making-things",
    "math.shapes-3d"
@@ -1047,93 +2388,188 @@
  },
  {
   "id": "tower",
-  "name": "Newspaper tower",
+  "name": "Build a newspaper tower that holds a lemon",
   "level": 5,
-  "idea": "Engineers work in a loop: ask, imagine, plan, build, test, improve. The first try is never the last.",
-  "need": "old newspapers, sticky tape, a small ball or a lemon, a measuring tape",
-  "about": "Build the tallest tower you can from nothing but newspaper and tape. The tower has to stand by itself and hold a lemon at the top for ten seconds.",
+  "idea": "A triangle of straight pieces cannot change shape unless a piece bends. Engineers test, find the weak place, and improve it.",
+  "need": "old newspapers (about 8 double sheets), a pencil, sticky tape, a small paper cup, a lemon or a small ball, a ruler or tape measure, child scissors",
+  "about": "You will build a tower of rolled newspaper, about 50 cm tall, with a paper cup at the top. The tower must stand by itself and hold a lemon in the cup for ten seconds. First you test triangles against squares to see why towers use triangles. Then you build, test, find the weak place and improve it. It takes about an hour.",
   "cover": {
    "k": "draw",
-   "w": 100,
-   "h": 150,
+   "w": 140,
+   "h": 166,
    "items": [
     [
      "cut",
-     "M20 140H80L50 100ZM20 140L50 100M30 100H70L50 60ZM38 60H62L50 24Z"
+     "M10 140H90M10 140L50 20M90 140L50 20"
     ],
     [
      "thin",
-     "M30 100L20 140M70 100L80 140M38 60L30 100M62 60L70 100"
+     "M50 140L50 20"
     ],
     [
      "fill",
-     "M50 14a6 6 0 1 0 0.1 0z"
+     "M42 10h16v10h-16Z"
+    ]
+   ],
+   "text": [
+    [
+     70,
+     160,
+     "3 legs, triangle floor"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask: what makes a tower fall? Push gently on a tall glass and on a wide bowl. Which one tips first, and why?",
+    "t": "Make newspaper sheets of the right size. Open the newspaper flat. Measure a sheet 55 cm by 40 cm and cut it out with the scissors. Cut 7 of them. You need 3 sheets for legs and 4 sheets for base tubes.",
+    "pic": {
+     "k": "draw",
+     "w": 220,
+     "h": 146,
+     "items": [
+      [
+       "paper",
+       "M10 6h165v120h-165Z"
+      ],
+      [
+       "thin",
+       "M10 131H175"
+      ]
+     ],
+     "text": [
+      [
+       92,
+       70,
+       "newspaper sheet"
+      ],
+      [
+       92,
+       141,
+       "55 cm"
+      ],
+      [
+       196,
+       70,
+       "40 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Roll the legs. Lay a pencil along one 40 cm edge. Roll the sheet tightly round the pencil towards the far edge. Tape the loose end down with 3 pieces of tape. Slide the pencil out. You have a tube 55 cm long. Make 3 of these. They are the legs."
+   },
+   {
+    "t": "Roll the base tubes. Do the same, but start from a 55 cm edge. The tube is now 40 cm long. Make 4 of these. A tube is much stiffer than a flat sheet, as the pillar activity showed."
+   },
+   {
+    "t": "Test squares and triangles. Tape the ends of 4 base tubes into a square, like a picture frame. Use one strip of tape at each corner, so the corner can swing. Stand it on the table and push the top edge sideways. Then tape 3 base tubes into a triangle and push it the same way. Which one keeps its shape?",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 86,
+     "items": [
+      [
+       "paper",
+       "M10 20h40v40h-40Z"
+      ],
+      [
+       "fold",
+       "M18 20L58 20L50 60L10 60Z"
+      ],
+      [
+       "paper",
+       "M120 60L160 60L140 25Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       76,
+       "square: leans"
+      ],
+      [
+       140,
+       76,
+       "triangle: stays"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Here is why. A square has four joints, and they can swing into a diamond. A triangle has three joints, and each side holds the other two. To change a triangle's shape, a side must bend or break. So use triangles in your tower."
+   },
+   {
+    "t": "Plan the tower. The triangle of 3 base tubes is the floor. Each leg stands on a corner of the floor and leans in. The three leg tops meet around a paper cup. The tower is about 50 cm tall. Look at the picture.",
+    "pic": {
+     "k": "draw",
+     "w": 152,
+     "h": 150,
+     "items": [
+      [
+       "cut",
+       "M10 125H90"
+      ],
+      [
+       "cut",
+       "M10 125L50 20M90 125L50 20"
+      ],
+      [
+       "thin",
+       "M50 125L50 20"
+      ],
+      [
+       "fill",
+       "M42 10h16v10h-16Z"
+      ]
+     ],
+     "text": [
+      [
+       102,
+       60,
+       "legs 55 cm"
+      ],
+      [
+       75,
+       142,
+       "floor: 3 tubes of 40 cm"
+      ],
+      [
+       102,
+       16,
+       "cup and lemon"
+      ],
+      [
+       102,
+       100,
+       "about 50 cm tall"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build it. Tape the foot of each leg to a corner of the triangle floor, 3 turns of tape round both tubes. Lean the legs together. Ask a friend to hold the tops. Tape the three leg tops to the outside of the cup, near its rim, spaced evenly. Stand the tower on the table."
+   },
+   {
+    "t": "Test it. Does it stand by itself? Put the lemon in the cup. Count slowly to ten. Measure the height from the table to the cup's rim. Write the result in the table. Does it lean or wobble?",
     "pic": {
      "k": "cards",
      "c": [
-      "Ask",
-      "Imagine",
-      "Plan",
-      "Build",
-      "Test",
-      "Improve"
+      "version | height | lemon 10 s?",
+      "1: ___ cm | yes / no",
+      "2: ___ cm | yes / no",
+      "3: ___ cm | yes / no"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Make your building material. Roll a sheet of newspaper from one corner into a tight tube and tape it. A tube is far stronger than a flat sheet, as the Strong shapes activity showed."
+    "t": "Watch where it bends or leans. That place is the weak place. Improve only that place and test again. Add a tape ring across two legs, or a short extra tube from one leg to another, for example. Then test again and fill in a new row."
    },
    {
-    "t": "Imagine and plan. Three tubes taped into a triangle cannot be pushed out of shape. Four tubes in a square can. Sketch a tower made mostly of triangles, with a wide base.",
-    "pic": {
-     "k": "draw",
-     "w": 100,
-     "h": 76,
-     "items": [
-      [
-       "cut",
-       "M10 70L50 8L90 70Z"
-      ]
-     ]
-    }
-   },
-   {
-    "t": "Build it. Then test: does it stand alone? Put the lemon on top and count to ten. Measure the height.",
-    "pic": {
-     "k": "draw",
-     "w": 100,
-     "h": 150,
-     "items": [
-      [
-       "cut",
-       "M20 140H80L50 100ZM20 140L50 100M30 100H70L50 60ZM38 60H62L50 24Z"
-      ],
-      [
-       "thin",
-       "M30 100L20 140M70 100L80 140M38 60L30 100M62 60L70 100"
-      ],
-      [
-       "fill",
-       "M50 14a6 6 0 1 0 0.1 0z"
-      ]
-     ]
-    }
-   },
-   {
-    "t": "Watch where it bends or leans. That is the weak place. Improve only that place, and test again."
-   },
-   {
-    "t": "Write down each version's height and what you changed. Three versions is a good day's work."
+    "t": "Write down each version's height and what you changed. Three versions is a good day's work. The best engineers keep every try, because the failed ones teach the most."
    }
   ],
-  "after": "Set a new limit and start again: only ten sheets, or no tape at the base, or a tower that survives a fan. Engineers always work inside limits. Which limit was the hardest for you, and what did it make you invent?",
+  "after": "You can now build a tower, test it, and improve it one step at a time. Next, set a limit and begin again: only 5 sheets, or a tower taller than 60 cm. Here is a question to think about: which limit was hardest for you, and what did it make you invent?",
   "topics": [
    "sci.forces",
    "sci.materials",
@@ -1148,119 +2584,145 @@
  },
  {
   "id": "scene",
-  "name": "Your own pop-up scene",
+  "name": "Design a pop-up crocodile scene",
   "level": 5,
-  "idea": "Knowing a few simple mechanisms, you can design something nobody has made before.",
-  "need": "stiff paper, scrap paper for trials, scissors, glue, colours",
-  "about": "You know two mechanisms: the mouth that opens, and the step that stands up. Combine them into a scene of your own, and work as paper engineers do, with a rough trial first.",
+  "idea": "Knowing a few simple mechanisms, you can combine them into something nobody has made before. The step and the mouth work on the same fold.",
+  "need": "four sheets of A4 paper (two for a rough trial, two for the real card), a ruler, a pencil, child scissors, glue, colours",
+  "about": "You know two moves: the mouth that opens, and the step that stands up. You will put both on one card, a crocodile in a river, and a bank of grass. You will work as paper engineers do: plan, build a rough trial, test it, fix it, then build the real card. The trial teaches you what the real card needs. It takes about an hour.",
   "cover": {
    "k": "draw",
-   "w": 160,
-   "h": 110,
+   "w": 130,
+   "h": 112,
    "items": [
     [
      "paper",
-     "M0 0h160v110h-160Z"
+     "M10 3h74v105h-74Z"
     ],
     [
-     "thin",
-     "M80 0V110"
-    ],
-    [
-     "dark",
-     "M80 25L120 55L80 85L40 55Z"
+     "soft",
+     "M10 3h3v105h-3Z"
     ],
     [
      "cut",
-     "M40 55L80 25L120 55L80 85Z"
+     "M13 53H33"
+    ],
+    [
+     "fold",
+     "M33 53L13 33M33 53L13 73"
+    ],
+    [
+     "cut",
+     "M13 83H33M13 103H33"
+    ],
+    [
+     "fold",
+     "M23 83V103"
+    ]
+   ],
+   "text": [
+    [
+     110,
+     50,
+     "mouth"
+    ],
+    [
+     110,
+     96,
+     "step"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask: what scene do you want to show, and what should move in it when the card opens? A crocodile in a river, a bird on a building, a stage with people.",
+    "t": "Choose the scene. A crocodile lies in a river. His mouth opens when the card opens. A step on the bank stands up, with a bird on it. Draw a quick sketch on scrap paper: where is the mouth, and where is the bank?"
+   },
+   {
+    "t": "Plan on the folded card. Fold a sheet in half, fold on the left. Draw this plan. The mouth: a cut 4 cm long at 10 cm from the top. Slanting lines to 6 cm and 14 cm from the top. The step: two cuts 4 cm long at 16 cm and 20 cm from the top, with a dashed line 2 cm from the fold. The mouth ends at 14 cm, and the step starts at 16 cm, so nothing touches.",
+    "pic": {
+     "k": "draw",
+     "w": 202,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M10 3h74v105h-74Z"
+      ],
+      [
+       "soft",
+       "M10 3h3v105h-3Z"
+      ],
+      [
+       "cut",
+       "M13 53H33"
+      ],
+      [
+       "fold",
+       "M33 53L13 33M33 53L13 73"
+      ],
+      [
+       "cut",
+       "M13 83H33M13 103H33"
+      ],
+      [
+       "fold",
+       "M23 83V103"
+      ]
+     ],
+     "text": [
+      [
+       140,
+       40,
+       "mouth: cut 4 cm"
+      ],
+      [
+       140,
+       52,
+       "lines to 6 and 14 cm"
+      ],
+      [
+       140,
+       92,
+       "step: two cuts"
+      ],
+      [
+       140,
+       104,
+       "at 16 and 20 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build a rough trial from the scrap sheet, exactly as the plan shows. Cut the mouth cut. Crease the slanting lines. Cut the step cuts and crease at 2 cm. Open the card a little. Push the two lips and the step strip through to the inside. Paper engineers call a trial like this a white dummy, because it has no colour yet."
+   },
+   {
+    "t": "Test the trial. Open and close the card 10 times. Check four things: the mouth opens and shuts, the step stands up, nothing catches on anything else, nothing sticks out past the edge when the card is shut. Measure the step: it should be 2 cm high.",
     "pic": {
      "k": "cards",
      "c": [
-      "Ask",
-      "Imagine",
-      "Plan",
-      "Build",
-      "Test",
-      "Improve"
+      "trial test, tick when OK",
+      "mouth opens, shuts   __",
+      "step stands, 2 cm     __",
+      "nothing catches       __",
+      "nothing sticks out    __"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Plan on scrap paper. Mark where each cut and fold goes. A mouth needs one cut and two slanting folds.",
-    "pic": {
-     "k": "draw",
-     "w": 80,
-     "h": 110,
-     "items": [
-      [
-       "paper",
-       "M0 0h80v110h-80Z"
-      ],
-      [
-       "cut",
-       "M0 55H40"
-      ],
-      [
-       "fold",
-       "M40 55L0 25M40 55L0 85"
-      ]
-     ],
-     "text": [
-      [
-       12,
-       104,
-       "fold"
-      ]
-     ]
-    }
+    "t": "If something fails, change the plan, not just the trial. Is the step too close to the mouth? Move it down 1 cm. Does the step stick out when shut? Make the cut shorter. Draw the change on your plan. Make a second trial with the change and test it again."
    },
    {
-    "t": "A step needs two cuts of the same length and one fold. Nothing may stick out past the edge of the card when it is shut.",
-    "pic": {
-     "k": "draw",
-     "w": 80,
-     "h": 110,
-     "items": [
-      [
-       "paper",
-       "M0 0h80v110h-80Z"
-      ],
-      [
-       "cut",
-       "M0 40H30M0 70H30"
-      ],
-      [
-       "fold",
-       "M30 40V70"
-      ]
-     ],
-     "text": [
-      [
-       12,
-       104,
-       "fold"
-      ]
-     ]
-    }
+    "t": "Now make the real card on the second A4 sheet. Use your corrected plan. Press the creases hard and push the lips and the step through carefully. Open and close it 10 times before you decorate it."
    },
    {
-    "t": "Build a rough trial from scrap paper first. Paper engineers call it a white dummy, because it has no colour yet."
+    "t": "Decorate. With the card open, colour the inside of the mouth red and draw teeth. Draw the crocodile's eyes on the fold just above the mouth. Draw the river around him. Colour the front of the step green. Glue a bird to it. Keep the glue away from the creases."
    },
    {
-    "t": "Test it. Open and close the card ten times. Does anything catch, tear or stick out? Change the plan and make a second trial."
-   },
-   {
-    "t": "Only now make the real card on stiff paper. Colour the pieces before you glue the card into its cover."
+    "t": "Make the cover. Fold a sheet in half. Glue the back of each half of the card to the inside of the cover, keeping glue 2 cm away from the mouth and 1 cm away from the step. Close it and check it opens and shuts well."
    }
   ],
-  "after": "Give the card to someone and watch their face as they open it. Then ask what they would change. What will you do differently in your next one?",
+  "after": "You can now plan, test and fix a pop-up card with two moves. Give it to someone and watch them open it. Then ask what they would change. Here is a question to think about: what third move could you add to the card, and what would it need to make it work?",
   "topics": [
    "sci.making-things"
   ],

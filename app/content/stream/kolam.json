@@ -1,244 +1,333 @@
 [
  {
   "id": "dotsquare",
-  "name": "Nine dots",
+  "name": "Draw a pattern from nine dots",
   "level": 1,
-  "idea": "A kolam starts with dots. The dots are a map: they tell your hand where the lines go.",
-  "need": "chalk and a bit of floor, or paper and a pencil. Rice flour if you have some.",
-  "about": "Every morning before sunrise, in front of homes across Tamil Nadu and much of South India, someone draws a kolam on the ground. Mostly women do this, and they teach their daughters, sons and neighbours. Start where they all started: with nine dots.",
+  "idea": "A kolam starts with dots. The dots show your hand where each line goes. Straight lines between the dots make shapes inside shapes.",
+  "need": "paper and a pencil, or chalk on a dry floor. If you like, rice flour with a grown-up. About 15 minutes.",
+  "about": "You will draw a square, a diamond and a cross, all from nine dots. Together they make a pattern of 12 small shapes. It looks the same from all four sides. In Tamil, a dot is a pulli, and a kolam begins with pulli. Muggu in Telugu and rangoli in Marathi and Kannada homes often begin with dots too. Many families draw one at the door each dawn. Women and girls often do it, and boys and men draw too.",
   "cover": {
    "k": "spin",
    "dots": [
     [
-     26,
-     26
+     26.0,
+     26.0
     ],
     [
-     50,
-     26
+     50.0,
+     26.0
     ],
     [
-     74,
-     26
+     74.0,
+     26.0
     ],
     [
-     26,
-     50
+     26.0,
+     50.0
     ],
     [
-     50,
-     50
+     50.0,
+     50.0
     ],
     [
-     74,
-     50
+     74.0,
+     50.0
     ],
     [
-     26,
-     74
+     26.0,
+     74.0
     ],
     [
-     50,
-     74
+     50.0,
+     74.0
     ],
     [
-     74,
-     74
+     74.0,
+     74.0
     ]
    ],
-   "d": "M26 26H74V74H26ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
+   "d": "M26 26L74 26L74 74L26 74ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
    "n": 1
   },
   "steps": [
    {
-    "t": "Make nine dots: three rows of three. Keep the gaps the same in every direction. Take your time over this. Even dots make a good kolam.",
+    "t": "Make nine dots in three rows of three. First make one row of three dots, a thumb apart on paper, or a hand apart on the floor. Make two more rows right under it, so the dots line up in columns. Use a dry floor, because a wet floor is slippery.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       26,
-       26
+       26.0,
+       26.0
       ],
       [
-       50,
-       26
+       50.0,
+       26.0
       ],
       [
-       74,
-       26
+       74.0,
+       26.0
       ],
       [
-       26,
-       50
+       26.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       74,
-       50
+       74.0,
+       50.0
       ],
       [
-       26,
-       74
+       26.0,
+       74.0
       ],
       [
-       50,
-       74
+       50.0,
+       74.0
       ],
       [
-       74,
-       74
+       74.0,
+       74.0
       ]
      ]
     }
    },
    {
-    "t": "Join the eight outside dots with straight lines to make a square.",
+    "t": "Draw the square. Put your pencil on the top-left dot. Draw a straight line right to the top-right dot. Go down to the bottom-right dot, then left to the bottom-left dot, then up to where you began. Your line passes through 8 dots. The middle dot is inside the square, and no line touches it.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       26,
-       26
+       26.0,
+       26.0
       ],
       [
-       50,
-       26
+       50.0,
+       26.0
       ],
       [
-       74,
-       26
+       74.0,
+       26.0
       ],
       [
-       26,
-       50
+       26.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       74,
-       50
+       74.0,
+       50.0
       ],
       [
-       26,
-       74
+       26.0,
+       74.0
       ],
       [
-       50,
-       74
+       50.0,
+       74.0
       ],
       [
-       74,
-       74
+       74.0,
+       74.0
       ]
      ],
-     "d": "M26 26H74V74H26Z",
+     "d": "M26 26L74 26L74 74L26 74Z",
      "n": 1
     }
    },
    {
-    "t": "Join the four dots in the middle of each side. You get a diamond standing inside the square.",
+    "t": "Draw the diamond. Put your pencil on the top-middle dot. Draw a slanting line down and right to the middle dot on the right side. Slant down and left to the bottom-middle dot, then up and left to the left-middle dot, then up and right back to the top. The four corners of the diamond sit on the four middle-of-the-side dots.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       26,
-       26
+       26.0,
+       26.0
       ],
       [
-       50,
-       26
+       50.0,
+       26.0
       ],
       [
-       74,
-       26
+       74.0,
+       26.0
       ],
       [
-       26,
-       50
+       26.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       74,
-       50
+       74.0,
+       50.0
       ],
       [
-       26,
-       74
+       26.0,
+       74.0
       ],
       [
-       50,
-       74
+       50.0,
+       74.0
       ],
       [
-       74,
-       74
+       74.0,
+       74.0
       ]
      ],
-     "d": "M26 26H74V74H26ZM50 26L74 50L50 74L26 50Z",
+     "d": "M26 26L74 26L74 74L26 74ZM50 26L74 50L50 74L26 50Z",
      "n": 1
     }
    },
    {
-    "t": "Draw two lines from corner to corner, through the middle dot.",
+    "t": "Draw the cross. Put your pencil on the top-left corner dot. Draw a straight line down and right, through the middle dot, to the bottom-right corner dot. Now put your pencil on the top-right corner dot. Draw a straight line down and left, through the middle dot, to the bottom-left corner dot. The two lines cross on the middle dot.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       26,
-       26
+       26.0,
+       26.0
       ],
       [
-       50,
-       26
+       50.0,
+       26.0
       ],
       [
-       74,
-       26
+       74.0,
+       26.0
       ],
       [
-       26,
-       50
+       26.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       74,
-       50
+       74.0,
+       50.0
       ],
       [
-       26,
-       74
+       26.0,
+       74.0
       ],
       [
-       50,
-       74
+       50.0,
+       74.0
       ],
       [
-       74,
-       74
+       74.0,
+       74.0
       ]
      ],
-     "d": "M26 26H74V74H26ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
+     "d": "M26 26L74 26L74 74L26 74ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
      "n": 1
     }
    },
    {
-    "t": "Now make it yours. Fill some of the small triangles with colour, petals or flowers. Keep it the same on all four sides."
+    "t": "Count the shapes you made. Round the edge there are 8 small triangles. In the middle there are 4 small diamonds. That makes 12 shapes. Now turn your paper a quarter turn. The pattern looks exactly the same. When a pattern matches itself after a turn, we call that symmetry.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26.0,
+       26.0
+      ],
+      [
+       50.0,
+       26.0
+      ],
+      [
+       74.0,
+       26.0
+      ],
+      [
+       26.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       74.0,
+       50.0
+      ],
+      [
+       26.0,
+       74.0
+      ],
+      [
+       50.0,
+       74.0
+      ],
+      [
+       74.0,
+       74.0
+      ]
+     ],
+     "d": "M26 26L74 26L74 74L26 74ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
+     "n": 1
+    }
+   },
+   {
+    "t": "Make it yours. Put a small circle, petal or flower in each of the 8 triangles, and colour them. Do the same in all four corners, so that the pattern still matches itself when you turn it. On the floor, let rice flour fall from between your finger and thumb along each line. Sweep up loose flour afterwards, so nobody slips.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26.0,
+       26.0
+      ],
+      [
+       50.0,
+       26.0
+      ],
+      [
+       74.0,
+       26.0
+      ],
+      [
+       26.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       74.0,
+       50.0
+      ],
+      [
+       26.0,
+       74.0
+      ],
+      [
+       50.0,
+       74.0
+      ],
+      [
+       74.0,
+       74.0
+      ]
+     ],
+     "d": "M26 26L74 26L74 74L26 74ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74M41.4 30.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M33.4 38.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M73.4 38.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M65.4 30.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M65.4 70.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M73.4 62.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M33.4 62.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0M41.4 70.0a3.4 3.4 0 1 0 -6.8 0a3.4 3.4 0 1 0 6.8 0",
+     "n": 1
+    }
    }
   ],
   "print": [
    {
-    "t": "Dot paper for kolams.",
+    "t": "Dot paper: 10 rows of 8 dots. Use it for this pattern and for the next ones.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -257,7 +346,7 @@
     }
    }
   ],
-  "after": "Kolams are traditionally drawn with rice flour. Ants, sparrows and squirrels eat the flour during the day, so the drawing is also a small meal for the beings who live near the door. What other patterns can you find in nine dots?",
+  "after": "You can now make a pattern by joining dots with straight lines, and you can check it by turning it. Next, try the same with 16 dots in four rows of four. Which shapes appear? Here is a question to ask at home. Why do you think people draw a kolam on the ground at the door, where it will be walked on? Some say it welcomes guests. Some say it feeds ants and birds. Some say it is just beautiful. Ask three people and see what they say.",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -270,11 +359,11 @@
  },
  {
   "id": "mirrorhalf",
-  "name": "Two matching halves",
+  "name": "Draw a pattern and its mirror twin",
   "level": 1,
-  "idea": "Many kolams are symmetric: one half is the mirror picture of the other half.",
-  "need": "paper, a pencil, a small mirror if you have one, two people",
-  "about": "A butterfly's two wings match. So do the two halves of a leaf, and of most kolams. One of you draws half, and the other has to draw the matching half.",
+  "idea": "A mirror line splits a pattern into two halves that match. Each point has a partner on the other side of the line, the same distance away.",
+  "need": "paper and a pencil, a small mirror if you have one, and a friend or grown-up. You can also do it alone. About 15 minutes.",
+  "about": "You will draw half of a pattern on one side of a line. Then you, or a friend, will draw its mirror twin on the other side. Many kolams, rangolis and alpanas are made this way, with two matching halves. The wings of a butterfly and the two halves of a leaf match in the same way.",
   "cover": {
    "k": "spin",
    "dots": [
@@ -327,13 +416,13 @@
      70
     ]
    ],
-   "d": "M50 50C42 30 28 24 26 38C25 48 40 50 50 50C40 52 28 56 30 68C38 76 46 62 50 50",
+   "d": "M50 12C32 12 12 14 12 30L12 70C12 86 32 88 50 88M50 22C40 22 34 26 34 30C34 34 40 38 50 38M50 42C40 42 34 46 34 50C34 54 40 58 50 58M50 62C40 62 34 66 34 70C34 74 40 78 50 78",
    "n": 1,
    "flip": 1
   },
   "steps": [
    {
-    "t": "Make three rows of four dots. Draw a faint line down the middle, with two columns of dots on each side. This is the mirror line.",
+    "t": "Make 12 dots in three rows of four. Draw a faint straight line down the middle, between the second and third dots of each row. This is the mirror line. Each side has 6 dots, two in every row. On a floor, lay a string or draw a chalk line.",
     "pic": {
      "k": "spin",
      "dots": [
@@ -390,7 +479,7 @@
     }
    },
    {
-    "t": "The first person draws any shape on the left of the line, using the dots as a guide. Start and end on the mirror line.",
+    "t": "Person 1 draws the big curve on the left. Start on the mirror line, above the top row. Curve left over the top two dots. Go down the left side, outside the left column. Curve under the bottom two dots and end on the mirror line, below the bottom row. Do not touch any dot.",
     "pic": {
      "k": "spin",
      "dots": [
@@ -443,13 +532,13 @@
        70
       ]
      ],
-     "d": "M50 50C42 30 28 24 26 38C25 48 40 50 50 50C40 52 28 56 30 68C38 76 46 62 50 50",
+     "d": "M50 12C32 12 12 14 12 30L12 70C12 86 32 88 50 88",
      "n": 1,
      "fold": 1
     }
    },
    {
-    "t": "The second person draws the mirror picture on the right. Every point must be just as far from the line as its partner on the other side.",
+    "t": "Now add three small curves on the left. Each starts on the mirror line a little above one row and ends on the line a little below the same row. In between it bulges left, round the dot next to the line. Do the top row, the middle row and the bottom row. The left half is done.",
     "pic": {
      "k": "spin",
      "dots": [
@@ -502,20 +591,136 @@
        70
       ]
      ],
-     "d": "M50 50C42 30 28 24 26 38C25 48 40 50 50 50C40 52 28 56 30 68C38 76 46 62 50 50",
+     "d": "M50 12C32 12 12 14 12 30L12 70C12 86 32 88 50 88M50 22C40 22 34 26 34 30C34 34 40 38 50 38M50 42C40 42 34 46 34 50C34 54 40 58 50 58M50 62C40 62 34 66 34 70C34 74 40 78 50 78",
+     "n": 1,
+     "fold": 1
+    }
+   },
+   {
+    "t": "Person 2 draws the mirror twin on the right. Begin each curve on the line at the same height as its partner. Then go the same distance to the right. Match dot for dot. Where the left curve goes round the dot next to the line, yours goes round the dot next to the line on the right. The outer dot on the left has the outer dot on the right as its partner. If you are alone, do both halves yourself and count the dots as you go.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       30
+      ],
+      [
+       42,
+       30
+      ],
+      [
+       58,
+       30
+      ],
+      [
+       74,
+       30
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       42,
+       50
+      ],
+      [
+       58,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       42,
+       70
+      ],
+      [
+       58,
+       70
+      ],
+      [
+       74,
+       70
+      ]
+     ],
+     "d": "M50 12C32 12 12 14 12 30L12 70C12 86 32 88 50 88M50 22C40 22 34 26 34 30C34 34 40 38 50 38M50 42C40 42 34 46 34 50C34 54 40 58 50 58M50 62C40 62 34 66 34 70C34 74 40 78 50 78",
      "n": 1,
      "flip": 1,
      "fold": 1
     }
    },
    {
-    "t": "Check with a mirror: stand it on the line and look in. Does the mirror show the same picture as the half that was drawn?"
+    "t": "Check with a mirror. Stand it upright on the mirror line, facing the left half. Look into it. You should see the right half, just as you drew it. With no mirror, fold the paper along the line and hold it up to a window. The two halves should lie exactly on top of each other.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       30
+      ],
+      [
+       42,
+       30
+      ],
+      [
+       58,
+       30
+      ],
+      [
+       74,
+       30
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       42,
+       50
+      ],
+      [
+       58,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       42,
+       70
+      ],
+      [
+       58,
+       70
+      ],
+      [
+       74,
+       70
+      ]
+     ],
+     "d": "M50 12C32 12 12 14 12 30L12 70C12 86 32 88 50 88M50 22C40 22 34 26 34 30C34 34 40 38 50 38M50 42C40 42 34 46 34 50C34 54 40 58 50 58M50 62C40 62 34 66 34 70C34 74 40 78 50 78",
+     "n": 1,
+     "flip": 1,
+     "fold": 1
+    }
    },
    {
-    "t": "Swap. Make the first half harder each time."
+    "t": "Swap jobs and draw a new pattern. Next time, make the half with more curves, or add curves that go round the outer dots. The twin has to match every curve. On the floor, each person works on one side of the string."
    }
   ],
-  "after": "Look for mirror lines around you: a leaf, a face, a door, a moth, a letter of the alphabet. Some things have more than one mirror line. How many does a square have? A circle?",
+  "after": "You can now draw a mirror twin and check that it matches. Next, hunt for mirror lines around you. Try a leaf, a door, a letter such as A or M, or a rangoli picture. A square has 4 mirror lines. How many does a rectangle that is not a square have? Here is a question for you. Are your own two sides exactly the same? Look in a mirror and find the places where they are not.",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -528,11 +733,11 @@
  },
  {
   "id": "star",
-  "name": "Star kolam",
+  "name": "Draw a six-pointed star kolam",
   "level": 2,
-  "idea": "Two simple shapes laid over each other can make a new, richer shape.",
-  "need": "chalk or paper and a pencil",
-  "about": "The six-pointed star is one of the most loved kolams. It looks hard, but it is only two triangles, one of them upside down.",
+  "idea": "Two triangles laid over each other make a star. The star has six points, six small triangles and a six-sided shape in the middle.",
+  "need": "paper and a pencil, or chalk on a dry floor. About 15 minutes.",
+  "about": "You will draw a six-pointed star from seven dots. You draw it with just two triangles, one pointing up and one pointing down. A star like this is drawn in kolams, in rangoli and in the art of many other lands. It is only two triangles.",
   "cover": {
    "k": "spin",
    "dots": [
@@ -565,12 +770,60 @@
      36.0
     ]
    ],
-   "d": "M50.0 22.0L74.2 64.0L25.8 64.0Z",
-   "n": 2
+   "d": "M50.0 22.0L74.2 64.0L25.8 64.0ZM74.2 36.0L50.0 78.0L25.8 36.0Z",
+   "n": 1
   },
   "steps": [
    {
-    "t": "Make one dot in the middle and six dots around it in a ring, evenly spaced, like the numbers 12, 2, 4, 6, 8 and 10 on a clock.",
+    "t": "Make a column of three dots, one above the other. Keep the gaps the same, about a palm on the floor, or two thumbs on paper. Call them top, middle and bottom.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       50.0,
+       78.0
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make two dots to the right of the column. Put one level with the gap between top and middle. Put the other level with the gap between middle and bottom. Place them a little less than one gap away to the right. Now all four outer dots should be the same distance from the middle dot.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       50.0,
+       78.0
+      ],
+      [
+       74.2,
+       36.0
+      ],
+      [
+       74.2,
+       64.0
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make two dots to the left in the same way, level with those on the right. Count: you have 7 dots, one in the middle and six in a ring. Check the ring. Each ring dot should be about the same distance from the middle dot, and from its two neighbours.",
     "pic": {
      "k": "spin",
      "dots": [
@@ -606,7 +859,7 @@
     }
    },
    {
-    "t": "Join the top dot to the two lower dots, skipping one dot each time. You have a triangle pointing up.",
+    "t": "Draw the first triangle. Put your pencil on the top dot. Draw a straight line to the lower-right dot, skipping the upper-right dot. Draw a straight line left to the lower-left dot. Draw a line back up to the top dot. The middle dot is inside the triangle.",
     "pic": {
      "k": "spin",
      "dots": [
@@ -644,7 +897,7 @@
     }
    },
    {
-    "t": "Join the other three dots in the same way. This triangle points down, and the star appears.",
+    "t": "Draw the second triangle. Put your pencil on the upper-right dot. Draw a straight line down to the bottom dot, skipping the lower-right dot. Draw a straight line up to the upper-left dot. Draw a line right, back to the upper-right dot. The two triangles cross each other, and the star appears.",
     "pic": {
      "k": "spin",
      "dots": [
@@ -677,18 +930,88 @@
        36.0
       ]
      ],
-     "d": "M50.0 22.0L74.2 64.0L25.8 64.0Z",
-     "n": 2
+     "d": "M50.0 22.0L74.2 64.0L25.8 64.0ZM74.2 36.0L50.0 78.0L25.8 36.0Z",
+     "n": 1
     }
    },
    {
-    "t": "Count: how many points does the star have? How many small triangles? What shape is left in the middle?"
+    "t": "Count what you made. The star has 6 points. Around the middle there are 6 small triangles. In the very middle there is one shape with 6 sides, a hexagon. The middle dot sits inside it. The star looks the same after every sixth of a turn.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       74.2,
+       36.0
+      ],
+      [
+       74.2,
+       64.0
+      ],
+      [
+       50.0,
+       78.0
+      ],
+      [
+       25.8,
+       64.0
+      ],
+      [
+       25.8,
+       36.0
+      ]
+     ],
+     "d": "M50.0 22.0L74.2 64.0L25.8 64.0ZM74.2 36.0L50.0 78.0L25.8 36.0Z",
+     "n": 1
+    }
    },
    {
-    "t": "Decorate each point with the same small curl or petal, so that the star looks the same from every side."
+    "t": "Decorate it. Draw the same small curl or circle at each of the six points. Colour the six small triangles in one colour, and the hexagon in another. Keep every point the same, so the star still looks the same from every side. On the floor, drop rice flour along the lines, and sweep up the loose flour afterwards.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       74.2,
+       36.0
+      ],
+      [
+       74.2,
+       64.0
+      ],
+      [
+       50.0,
+       78.0
+      ],
+      [
+       25.8,
+       64.0
+      ],
+      [
+       25.8,
+       36.0
+      ]
+     ],
+     "d": "M50.0 22.0L74.2 64.0L25.8 64.0ZM74.2 36.0L50.0 78.0L25.8 36.0ZM52.4 16.5a2.4 2.4 0 1 0 -4.8 0a2.4 2.4 0 1 0 4.8 0M81.4 33.2a2.4 2.4 0 1 0 -4.8 0a2.4 2.4 0 1 0 4.8 0M81.4 66.7a2.4 2.4 0 1 0 -4.8 0a2.4 2.4 0 1 0 4.8 0M52.4 83.5a2.4 2.4 0 1 0 -4.8 0a2.4 2.4 0 1 0 4.8 0M23.4 66.8a2.4 2.4 0 1 0 -4.8 0a2.4 2.4 0 1 0 4.8 0M23.4 33.2a2.4 2.4 0 1 0 -4.8 0a2.4 2.4 0 1 0 4.8 0",
+     "n": 1
+    }
    }
   ],
-  "after": "Turn the paper slowly. How many times does the star look exactly the same before you are back at the start? Try a star from eight dots in a ring, joining every third dot. What happens?",
+  "after": "You can now draw a six-pointed star, and you know that it is two triangles. Next, make a ring of 8 dots and join every third dot, one after another. You will visit all 8 dots and come back to the start in one line. What happens if you join every second dot of the 8 instead? Guess first, then try. How many triangles or squares do you get?",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -701,565 +1024,785 @@
  },
  {
   "id": "fourway",
-  "name": "Four-way pattern",
+  "name": "Draw a pinwheel: one part, turned four times",
   "level": 2,
-  "idea": "Draw one small part, turn, and draw the same part again. Turning makes the pattern.",
-  "need": "chalk or squared paper and a pencil",
-  "about": "People who draw kolams every day do not plan the whole picture. They know one small part by heart, and they repeat it as they walk around the dots.",
+  "idea": "Draw one small part, turn the paper, and draw the same part again. Turning and repeating makes the whole pattern.",
+  "need": "paper and a pencil, or chalk on a dry floor. Squared paper helps, but dots are enough. About 15 minutes.",
+  "about": "You will draw a pinwheel with four blades. You learn one small part and repeat it four times round the middle. People who draw kolams every day work this way. They do not plan the whole picture. They know one part by heart and walk around the dots, repeating it.",
   "cover": {
    "k": "spin",
    "dots": [
     [
-     18,
-     18
+     18.0,
+     18.0
     ],
     [
-     34,
-     18
+     34.0,
+     18.0
     ],
     [
-     50,
-     18
+     50.0,
+     18.0
     ],
     [
-     66,
-     18
+     66.0,
+     18.0
     ],
     [
-     82,
-     18
+     82.0,
+     18.0
     ],
     [
-     18,
-     34
+     18.0,
+     34.0
     ],
     [
-     34,
-     34
+     34.0,
+     34.0
     ],
     [
-     50,
-     34
+     50.0,
+     34.0
     ],
     [
-     66,
-     34
+     66.0,
+     34.0
     ],
     [
-     82,
-     34
+     82.0,
+     34.0
     ],
     [
-     18,
-     50
+     18.0,
+     50.0
     ],
     [
-     34,
-     50
+     34.0,
+     50.0
     ],
     [
-     50,
-     50
+     50.0,
+     50.0
     ],
     [
-     66,
-     50
+     66.0,
+     50.0
     ],
     [
-     82,
-     50
+     82.0,
+     50.0
     ],
     [
-     18,
-     66
+     18.0,
+     66.0
     ],
     [
-     34,
-     66
+     34.0,
+     66.0
     ],
     [
-     50,
-     66
+     50.0,
+     66.0
     ],
     [
-     66,
-     66
+     66.0,
+     66.0
     ],
     [
-     82,
-     66
+     82.0,
+     66.0
     ],
     [
-     18,
-     82
+     18.0,
+     82.0
     ],
     [
-     34,
-     82
+     34.0,
+     82.0
     ],
     [
-     50,
-     82
+     50.0,
+     82.0
     ],
     [
-     66,
-     82
+     66.0,
+     82.0
     ],
     [
-     82,
-     82
+     82.0,
+     82.0
     ]
    ],
-   "d": "M50 50V18L66 34H50M50 50L66 50",
+   "d": "M50 50V18L66 34Z",
    "n": 4
   },
   "steps": [
    {
-    "t": "Make 25 dots: five rows of five. Find the middle dot.",
+    "t": "Make 25 dots: five rows of five, in straight columns. Find the middle dot. It is in the 3rd row and the 3rd column, with two dots on every side of it.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       18,
-       18
+       18.0,
+       18.0
       ],
       [
-       34,
-       18
+       34.0,
+       18.0
       ],
       [
-       50,
-       18
+       50.0,
+       18.0
       ],
       [
-       66,
-       18
+       66.0,
+       18.0
       ],
       [
-       82,
-       18
+       82.0,
+       18.0
       ],
       [
-       18,
-       34
+       18.0,
+       34.0
       ],
       [
-       34,
-       34
+       34.0,
+       34.0
       ],
       [
-       50,
-       34
+       50.0,
+       34.0
       ],
       [
-       66,
-       34
+       66.0,
+       34.0
       ],
       [
-       82,
-       34
+       82.0,
+       34.0
       ],
       [
-       18,
-       50
+       18.0,
+       50.0
       ],
       [
-       34,
-       50
+       34.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       66,
-       50
+       66.0,
+       50.0
       ],
       [
-       82,
-       50
+       82.0,
+       50.0
       ],
       [
-       18,
-       66
+       18.0,
+       66.0
       ],
       [
-       34,
-       66
+       34.0,
+       66.0
       ],
       [
-       50,
-       66
+       50.0,
+       66.0
       ],
       [
-       66,
-       66
+       66.0,
+       66.0
       ],
       [
-       82,
-       66
+       82.0,
+       66.0
       ],
       [
-       18,
-       82
+       18.0,
+       82.0
       ],
       [
-       34,
-       82
+       34.0,
+       82.0
       ],
       [
-       50,
-       82
+       50.0,
+       82.0
       ],
       [
-       66,
-       82
+       66.0,
+       82.0
       ],
       [
-       82,
-       82
+       82.0,
+       82.0
       ]
      ]
     }
    },
    {
-    "t": "Draw this small shape from the middle dot towards the top. This is your one part.",
+    "t": "Start the part. Put your pencil on the middle dot. Draw a straight line up, through the dot above it, to the top dot of the middle column. That is 2 dots up.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       18,
-       18
+       18.0,
+       18.0
       ],
       [
-       34,
-       18
+       34.0,
+       18.0
       ],
       [
-       50,
-       18
+       50.0,
+       18.0
       ],
       [
-       66,
-       18
+       66.0,
+       18.0
       ],
       [
-       82,
-       18
+       82.0,
+       18.0
       ],
       [
-       18,
-       34
+       18.0,
+       34.0
       ],
       [
-       34,
-       34
+       34.0,
+       34.0
       ],
       [
-       50,
-       34
+       50.0,
+       34.0
       ],
       [
-       66,
-       34
+       66.0,
+       34.0
       ],
       [
-       82,
-       34
+       82.0,
+       34.0
       ],
       [
-       18,
-       50
+       18.0,
+       50.0
       ],
       [
-       34,
-       50
+       34.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       66,
-       50
+       66.0,
+       50.0
       ],
       [
-       82,
-       50
+       82.0,
+       50.0
       ],
       [
-       18,
-       66
+       18.0,
+       66.0
       ],
       [
-       34,
-       66
+       34.0,
+       66.0
       ],
       [
-       50,
-       66
+       50.0,
+       66.0
       ],
       [
-       66,
-       66
+       66.0,
+       66.0
       ],
       [
-       82,
-       66
+       82.0,
+       66.0
       ],
       [
-       18,
-       82
+       18.0,
+       82.0
       ],
       [
-       34,
-       82
+       34.0,
+       82.0
       ],
       [
-       50,
-       82
+       50.0,
+       82.0
       ],
       [
-       66,
-       82
+       66.0,
+       82.0
       ],
       [
-       82,
-       82
+       82.0,
+       82.0
       ]
      ],
-     "d": "M50 50V18L66 34H50M50 50L66 50",
+     "d": "M50 50V18",
      "n": 1
     }
    },
    {
-    "t": "Turn the paper a quarter turn, so that a new side is at the top. Draw exactly the same part again.",
+    "t": "From the top dot, draw a slanting line down and to the right. Stop at the dot that is one column to the right and one row down. Do not stop at the middle column.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       18,
-       18
+       18.0,
+       18.0
       ],
       [
-       34,
-       18
+       34.0,
+       18.0
       ],
       [
-       50,
-       18
+       50.0,
+       18.0
       ],
       [
-       66,
-       18
+       66.0,
+       18.0
       ],
       [
-       82,
-       18
+       82.0,
+       18.0
       ],
       [
-       18,
-       34
+       18.0,
+       34.0
       ],
       [
-       34,
-       34
+       34.0,
+       34.0
       ],
       [
-       50,
-       34
+       50.0,
+       34.0
       ],
       [
-       66,
-       34
+       66.0,
+       34.0
       ],
       [
-       82,
-       34
+       82.0,
+       34.0
       ],
       [
-       18,
-       50
+       18.0,
+       50.0
       ],
       [
-       34,
-       50
+       34.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       66,
-       50
+       66.0,
+       50.0
       ],
       [
-       82,
-       50
+       82.0,
+       50.0
       ],
       [
-       18,
-       66
+       18.0,
+       66.0
       ],
       [
-       34,
-       66
+       34.0,
+       66.0
       ],
       [
-       50,
-       66
+       50.0,
+       66.0
       ],
       [
-       66,
-       66
+       66.0,
+       66.0
       ],
       [
-       82,
-       66
+       82.0,
+       66.0
       ],
       [
-       18,
-       82
+       18.0,
+       82.0
       ],
       [
-       34,
-       82
+       34.0,
+       82.0
       ],
       [
-       50,
-       82
+       50.0,
+       82.0
       ],
       [
-       66,
-       82
+       66.0,
+       82.0
       ],
       [
-       82,
-       82
+       82.0,
+       82.0
       ]
      ],
-     "d": "M50 50V18L66 34H50M50 50L66 50",
+     "d": "M50 50V18L66 34",
+     "n": 1
+    }
+   },
+   {
+    "t": "From there, draw a slanting line down and left, back to the middle dot. You have closed a small triangle. This triangle with its tall side is your one part.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       18.0,
+       18.0
+      ],
+      [
+       34.0,
+       18.0
+      ],
+      [
+       50.0,
+       18.0
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       82.0,
+       18.0
+      ],
+      [
+       18.0,
+       34.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       82.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       18.0,
+       66.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       82.0,
+       66.0
+      ],
+      [
+       18.0,
+       82.0
+      ],
+      [
+       34.0,
+       82.0
+      ],
+      [
+       50.0,
+       82.0
+      ],
+      [
+       66.0,
+       82.0
+      ],
+      [
+       82.0,
+       82.0
+      ]
+     ],
+     "d": "M50 50V18L66 34Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Turn the paper a quarter turn to the left. Your part now points left, and the top is empty. Draw the same part again: up two dots, down and right one dot, and back to the middle dot. On the floor, walk a quarter of the way round the dots instead of turning.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       18.0,
+       18.0
+      ],
+      [
+       34.0,
+       18.0
+      ],
+      [
+       50.0,
+       18.0
+      ],
+      [
+       66.0,
+       18.0
+      ],
+      [
+       82.0,
+       18.0
+      ],
+      [
+       18.0,
+       34.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       82.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       18.0,
+       66.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       82.0,
+       66.0
+      ],
+      [
+       18.0,
+       82.0
+      ],
+      [
+       34.0,
+       82.0
+      ],
+      [
+       50.0,
+       82.0
+      ],
+      [
+       66.0,
+       82.0
+      ],
+      [
+       82.0,
+       82.0
+      ]
+     ],
+     "d": "M50 50V18L66 34Z",
      "n": 4,
      "show": 2
     }
    },
    {
-    "t": "Turn and draw twice more. The four parts make a pinwheel.",
+    "t": "Turn the paper a quarter turn to the left, and draw the part. Turn once more and draw it again. You now have four parts. Each is a triangle on a straight arm, and the four meet at the middle dot. It looks like a pinwheel.",
     "pic": {
      "k": "spin",
      "dots": [
       [
-       18,
-       18
+       18.0,
+       18.0
       ],
       [
-       34,
-       18
+       34.0,
+       18.0
       ],
       [
-       50,
-       18
+       50.0,
+       18.0
       ],
       [
-       66,
-       18
+       66.0,
+       18.0
       ],
       [
-       82,
-       18
+       82.0,
+       18.0
       ],
       [
-       18,
-       34
+       18.0,
+       34.0
       ],
       [
-       34,
-       34
+       34.0,
+       34.0
       ],
       [
-       50,
-       34
+       50.0,
+       34.0
       ],
       [
-       66,
-       34
+       66.0,
+       34.0
       ],
       [
-       82,
-       34
+       82.0,
+       34.0
       ],
       [
-       18,
-       50
+       18.0,
+       50.0
       ],
       [
-       34,
-       50
+       34.0,
+       50.0
       ],
       [
-       50,
-       50
+       50.0,
+       50.0
       ],
       [
-       66,
-       50
+       66.0,
+       50.0
       ],
       [
-       82,
-       50
+       82.0,
+       50.0
       ],
       [
-       18,
-       66
+       18.0,
+       66.0
       ],
       [
-       34,
-       66
+       34.0,
+       66.0
       ],
       [
-       50,
-       66
+       50.0,
+       66.0
       ],
       [
-       66,
-       66
+       66.0,
+       66.0
       ],
       [
-       82,
-       66
+       82.0,
+       66.0
       ],
       [
-       18,
-       82
+       18.0,
+       82.0
       ],
       [
-       34,
-       82
+       34.0,
+       82.0
       ],
       [
-       50,
-       82
+       50.0,
+       82.0
       ],
       [
-       66,
-       82
+       66.0,
+       82.0
       ],
       [
-       82,
-       82
+       82.0,
+       82.0
       ]
      ],
-     "d": "M50 50V18L66 34H50M50 50L66 50",
+     "d": "M50 50V18L66 34Z",
      "n": 4
     }
    },
    {
-    "t": "Invent your own part and repeat it four times around the middle. On the floor, you walk around the kolam instead of turning it."
+    "t": "Look at your pinwheel. It looks the same after every quarter turn, so it is 4 times symmetric. It has no mirror line. In a mirror it would spin the other way. Now invent your own part. Start and end on the middle dot, use only straight lines between dots, and keep it inside the 25 dots. Repeat it four times, turning a quarter each time. Draw on a dry floor, and sweep up loose flour afterwards."
    }
   ],
   "print": [
    {
-    "t": "Dot paper for kolams.",
+    "t": "Dot paper: 10 rows of 8 dots. Use a block of 5 rows and 5 columns.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1278,7 +1821,7 @@
     }
    }
   ],
-  "after": "What if you turn only half as far each time, and draw the part eight times? The Coding stream has an activity called Repeat rangoli about the same idea. Coders call it a loop.",
+  "after": "You can now draw one part and repeat it by turning. Coders call this a loop. The Coding stream has an activity called Repeat rangoli about the same idea. Next, invent a part of your own and repeat it four times. Here is a question. Could you turn by an eighth of a turn each time and draw the part 8 times? On these 25 dots, the turned part would not land on the dots. What dots would you need?",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -1291,11 +1834,11 @@
  },
  {
   "id": "around",
-  "name": "The line that goes around",
+  "name": "Draw one line around a row of dots",
   "level": 3,
-  "idea": "In a looped kolam the line never touches a dot. It curves around every dot and comes back to where it began.",
-  "need": "chalk or paper and a pencil",
-  "about": "These kolams are called sikku or kambi kolam in Tamil, and melika muggu in Telugu. The line wanders between the dots like a thread and ends where it started. There are three rules.",
+  "idea": "In a looped kolam the line never touches a dot. It goes round every dot and comes back to where it began.",
+  "need": "paper and a pencil, or chalk on a dry floor. About 20 minutes.",
+  "about": "You will draw a looped kolam round a row of dots. It is one smooth line that weaves round the dots and crosses itself between them. In Tamil this kind is called sikku kolam or kambi kolam. In Telugu it is melika muggu. Sikku means a knot or a tangle. You learn three rules that make every looped kolam work.",
   "cover": {
    "k": "sikku",
    "rows": [
@@ -1304,7 +1847,7 @@
   },
   "steps": [
    {
-    "t": "The three rules. One: the line never touches a dot. Two: every dot ends up with line all around it. Three: the line closes, joining its own beginning.",
+    "t": "Read the three rules. We use them in every step. One: the line never touches a dot. Two: the line goes round every dot. Three: the line ends exactly where it began.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1316,7 +1859,7 @@
     }
    },
    {
-    "t": "One dot: the line simply goes around it.",
+    "t": "Start with one dot. Draw a circle round it, a finger-width away. Join the end of the circle to its start. The dot sits in the middle, and your line has not touched it. All three rules are kept.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1325,28 +1868,180 @@
     }
    },
    {
-    "t": "Two dots: go around the first, cross over in the middle between the two, go around the second and come back through the same crossing. It looks like the figure 8.",
+    "t": "Now make two dots side by side, about two thumbs apart. Mark a small x halfway between them. This is the place where your line will cross itself.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      "oo"
-     ]
+     "k": "spin",
+     "dots": [
+      [
+       40.0,
+       50.0
+      ],
+      [
+       60.0,
+       50.0
+      ]
+     ],
+     "d": "M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5",
+     "n": 1
     }
    },
    {
-    "t": "Three dots in a row: the line crosses itself between each pair of dots. Draw it in one go without lifting the chalk.",
+    "t": "Put your pencil just above and to the right of dot 1, close to it. Slant down and right through the x, to a spot just below and left of dot 2. Now curve under dot 2, up its right side and over its top. Stop just above and left of dot 2.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      "ooo"
-     ]
+     "k": "spin",
+     "dots": [
+      [
+       40.0,
+       50.0
+      ],
+      [
+       60.0,
+       50.0
+      ]
+     ],
+     "d": "M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5M45.0 45.0L55.0 55.0Q60.0 62.4 65.0 55.0Q72.4 50.0 65.0 45.0Q60.0 37.6 55.0 45.0",
+     "n": 1
     }
    },
    {
-    "t": "Try four and five dots in a row. Then trace each one with a finger, slowly, to check that it is one line."
+    "t": "Slant down and left through the x again. You cross your first line there. You arrive just below and right of dot 1. Curve under dot 1, up its left side and over its top. You are back at the start. Close the line. It looks like an 8 lying on its side.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       40.0,
+       50.0
+      ],
+      [
+       60.0,
+       50.0
+      ]
+     ],
+     "d": "M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5M45.0 45.0L55.0 55.0Q60.0 62.4 65.0 55.0Q72.4 50.0 65.0 45.0Q60.0 37.6 55.0 45.0L45.0 55.0Q40.0 62.4 35.0 55.0Q27.6 50.0 35.0 45.0Q40.0 37.6 45.0 45.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Now make three dots in a row, two thumbs apart. Mark an x between dot 1 and dot 2, and another x between dot 2 and dot 3. The line will cross itself at each x.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5",
+     "n": 1
+    }
+   },
+   {
+    "t": "Put your pencil just above and to the right of dot 1. Slant down and right through the first x. Curve under dot 2. Then slant up and right through the second x, and stop just above and left of dot 3.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M35.0 45.0L45.0 55.0Q50.0 62.4 55.0 55.0L65.0 45.0",
+     "n": 1
+    }
+   },
+   {
+    "t": "Curve over the top of dot 3, down its right side and under it. Stop just below and left of dot 3. You have gone right round dot 3.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M35.0 45.0L45.0 55.0Q50.0 62.4 55.0 55.0L65.0 45.0Q70.0 37.6 75.0 45.0Q82.4 50.0 75.0 55.0Q70.0 62.4 65.0 55.0",
+     "n": 1
+    }
+   },
+   {
+    "t": "Slant up and left through the second x. You cross your own line there. Curve over the top of dot 2. Then slant down and left through the first x, to just below and right of dot 1.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M35.0 45.0L45.0 55.0Q50.0 62.4 55.0 55.0L65.0 45.0Q70.0 37.6 75.0 45.0Q82.4 50.0 75.0 55.0Q70.0 62.4 65.0 55.0L55.0 45.0Q50.0 37.6 45.0 45.0L35.0 55.0",
+     "n": 1
+    }
+   },
+   {
+    "t": "Curve under dot 1, up its left side and over its top. You are back at the start. Close the line without lifting your pencil. Trace it with a finger. It is one line, with 2 crossings.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M35.0 45.0L45.0 55.0Q50.0 62.4 55.0 55.0L65.0 45.0Q70.0 37.6 75.0 45.0Q82.4 50.0 75.0 55.0Q70.0 62.4 65.0 55.0L55.0 45.0Q50.0 37.6 45.0 45.0L35.0 55.0Q30.0 62.4 25.0 55.0Q17.6 50.0 25.0 45.0Q30.0 37.6 35.0 45.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Try 4 dots and then 5 dots in a row. Put an x between each pair of dots. Go through every x in a straight slant. At the last dot, curve round it and come back the other way. When you come home, trace it to check it is one line. The picture shows five dots. Count the crossings.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "ooooo"
+     ]
+    }
    }
   ],
-  "after": "A long row of dots makes a border. Draw one along the edge of a page or along a doorstep. Does it matter where on the line you start?",
+  "after": "You can now draw one closed line round a row of dots. It crosses between every pair of dots. Next, draw a row of 6 dots along the edge of a page as a border. Here is a question. A row of 3 dots has 2 crossings, and a row of 5 has 4. How many crossings would a row of 20 dots have? Guess, then work out how you know.",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -1359,11 +2054,11 @@
  },
  {
   "id": "diamond5",
-  "name": "Five-dot diamond",
+  "name": "Draw a four-petal flower from five dots",
   "level": 3,
-  "idea": "The same three rules work on any shape of dots, and the dots decide the shape of the line.",
-  "need": "chalk or paper and a pencil",
-  "about": "Dots do not have to sit in a row. Put five dots in a plus shape and the same wandering line makes a flower with four petals.",
+  "idea": "The same three rules work for any shape of dots. The dots decide the shape of the line.",
+  "need": "paper and a pencil, or chalk on a dry floor. About 15 minutes.",
+  "about": "You will draw a four-petal flower from five dots set in a plus shape. It is one closed line with four crossings. Every outer dot gets its own petal. Dots do not have to sit in a row. The same rules, never touch a dot, go round every dot, end where you began, still work.",
   "cover": {
    "k": "sikku",
    "rows": [
@@ -1374,45 +2069,188 @@
   },
   "steps": [
    {
-    "t": "Make five dots: one in the middle and one above, below, left and right of it.",
+    "t": "Make five dots in a plus shape. Make one dot in the middle. Make one dot above it, one below it, one to its left and one to its right. Keep all four gaps the same, two thumbs wide.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      ".o.",
-      "ooo",
-      ".o."
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ],
+      [
+       50.0,
+       70.0
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark the crossings. Put a small x halfway between the middle dot and each of the four outer dots. You make 4 x's. The line will cross itself at every x.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ],
+      [
+       50.0,
+       70.0
+      ]
      ],
-     "bare": 1
+     "d": "M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5",
+     "n": 1
     }
    },
    {
-    "t": "Remember the rules: never touch a dot, go around every dot, end where you began. Wherever two dots are neighbours, the line crosses itself halfway between them.",
+    "t": "Put your pencil just above and to the right of the top dot. Curve down the right side of the top dot. Then slant down and left in one straight line. Go through the x above the middle dot, then through the x on its left. Stop just below and right of the left dot.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      "oo"
-     ]
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ],
+      [
+       50.0,
+       70.0
+      ]
+     ],
+     "d": "M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M55.0 25.0Q62.4 30.0 55.0 35.0L45.0 45.0L35.0 55.0",
+     "n": 1
     }
    },
    {
-    "t": "Start beside the middle dot. Go out around the top dot and come back, crossing your own line. Carry on around the right dot, the bottom dot and the left dot in the same way.",
+    "t": "Curve under the left dot, up its left side and over its top. Now slant down and right in one straight line. Go through the x on the left of the middle dot, then through the x below it. Stop just above and right of the bottom dot.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      ".o.",
-      "ooo",
-      ".o."
-     ]
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ],
+      [
+       50.0,
+       70.0
+      ]
+     ],
+     "d": "M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M55.0 25.0Q62.4 30.0 55.0 35.0L45.0 45.0L35.0 55.0Q30.0 62.4 25.0 55.0Q17.6 50.0 25.0 45.0Q30.0 37.6 35.0 45.0L45.0 55.0L55.0 65.0",
+     "n": 1
     }
    },
    {
-    "t": "Trace it with a finger. It is one line, with four crossings."
+    "t": "Curve down the right side of the bottom dot, under it and up its left side. Now slant up and right in one straight line. Go through the x below the middle dot, then through the x on its right. Stop just above and left of the right dot.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ],
+      [
+       50.0,
+       70.0
+      ]
+     ],
+     "d": "M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M55.0 25.0Q62.4 30.0 55.0 35.0L45.0 45.0L35.0 55.0Q30.0 62.4 25.0 55.0Q17.6 50.0 25.0 45.0Q30.0 37.6 35.0 45.0L45.0 55.0L55.0 65.0Q62.4 70.0 55.0 75.0Q50.0 82.4 45.0 75.0Q37.6 70.0 45.0 65.0L55.0 55.0L65.0 45.0",
+     "n": 1
+    }
    },
    {
-    "t": "Draw it three times. By the third time your hand will know the way without your eyes."
+    "t": "Curve over the top of the right dot, down its right side and under it. Now slant up and left through the x on the right, then through the x above. Stop just below and left of the top dot. Curve up its left side and over its top. You are back at the start. Close the line.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       30.0
+      ],
+      [
+       30.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       70.0,
+       50.0
+      ],
+      [
+       50.0,
+       70.0
+      ]
+     ],
+     "d": "M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M55.0 25.0Q62.4 30.0 55.0 35.0L45.0 45.0L35.0 55.0Q30.0 62.4 25.0 55.0Q17.6 50.0 25.0 45.0Q30.0 37.6 35.0 45.0L45.0 55.0L55.0 65.0Q62.4 70.0 55.0 75.0Q50.0 82.4 45.0 75.0Q37.6 70.0 45.0 65.0L55.0 55.0L65.0 45.0Q70.0 37.6 75.0 45.0Q82.4 50.0 75.0 55.0Q70.0 62.4 65.0 55.0L55.0 45.0L45.0 35.0Q37.6 30.0 45.0 25.0Q50.0 17.6 55.0 25.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Trace the flower with a finger. It is one line. Each outer dot has a petal round it. The middle dot has a small diamond of line round it. Draw it three times. By the third time your hand knows the way."
    }
   ],
-  "after": "Add one more dot at the end of each arm, making nine dots in a bigger plus. Draw the line. Is it still one line?",
+  "after": "You can now draw a looped kolam on dots that are not in a row. Next, add one more dot at the end of each arm. That makes 9 dots in a bigger plus. Draw the line. It should still be one line, but check it yourself. Here is a question. Why do you think the line goes round the middle dot in a small diamond, and not in a circle?",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -1425,11 +2263,11 @@
  },
  {
   "id": "onetwo",
-  "name": "One line or two?",
+  "name": "Draw two kolams: one line or two loops",
   "level": 4,
-  "idea": "Sometimes a kolam that looks like one line is really two or more separate loops woven together.",
-  "need": "paper, a pencil and two or three colours",
-  "about": "Draw two kolams by exactly the same rules. One comes out as a single line. The other, to most people's surprise, falls apart into two.",
+  "idea": "Two kolams drawn by exactly the same rules can be different. One is a single line. The other falls apart into two separate loops.",
+  "need": "paper, a pencil, and two or three colours. About 25 minutes.",
+  "about": "You will draw two looped kolams with the same rules. One has six dots, and it is a single line. One has four dots, and it is two loops that cross each other. You will see how to tell the two apart by colouring each loop. Many families prize a kolam made of one unbroken line.",
   "cover": {
    "k": "sikku",
    "rows": [
@@ -1439,49 +2277,221 @@
   },
   "steps": [
    {
-    "t": "Draw six dots, in two rows of three. Draw the kolam: around every dot, crossing halfway between every pair of neighbours.",
+    "t": "Make six dots in two rows of three. Put them two thumbs apart. Mark a small x halfway between every two dots that are next to each other, side to side or up and down. You will make 7 x's. There are 4 along the rows and 3 between the rows. The line will cross itself at every x.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      "ooo",
-      "ooo"
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       50.0,
+       40.0
+      ],
+      [
+       70.0,
+       40.0
+      ],
+      [
+       30.0,
+       60.0
+      ],
+      [
+       50.0,
+       60.0
+      ],
+      [
+       70.0,
+       60.0
+      ]
      ],
-     "bare": 1
+     "d": "M38.5 58.5L41.5 61.5M38.5 61.5L41.5 58.5M38.5 38.5L41.5 41.5M38.5 41.5L41.5 38.5M28.5 48.5L31.5 51.5M28.5 51.5L31.5 48.5M58.5 58.5L61.5 61.5M58.5 61.5L61.5 58.5M68.5 48.5L71.5 51.5M68.5 51.5L71.5 48.5M58.5 38.5L61.5 41.5M58.5 41.5L61.5 38.5M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5",
+     "n": 1
     }
    },
    {
-    "t": "Trace it with a finger, starting anywhere. You pass every part of the line before you return. It is one line.",
+    "t": "Put your pencil just above and to the right of the top-left dot. Draw one long straight line down and right, through 3 x's. Curve under the bottom-right dot and up its right side. Then slant up and left through 2 x's. Curve over the top of the top-middle dot.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      "ooo",
-      "ooo"
-     ]
-    }
-   },
-   {
-    "t": "Now draw four dots, in two rows of two, and draw the kolam by the same rules.",
-    "pic": {
-     "k": "sikku",
-     "rows": [
-      "oo",
-      "oo"
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       50.0,
+       40.0
+      ],
+      [
+       70.0,
+       40.0
+      ],
+      [
+       30.0,
+       60.0
+      ],
+      [
+       50.0,
+       60.0
+      ],
+      [
+       70.0,
+       60.0
+      ]
      ],
-     "bare": 1
+     "d": "M38.5 58.5L41.5 61.5M38.5 61.5L41.5 58.5M38.5 38.5L41.5 41.5M38.5 41.5L41.5 38.5M28.5 48.5L31.5 51.5M28.5 51.5L31.5 48.5M58.5 58.5L61.5 61.5M58.5 61.5L61.5 58.5M68.5 48.5L71.5 51.5M68.5 51.5L71.5 48.5M58.5 38.5L61.5 41.5M58.5 41.5L61.5 38.5M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5M35.0 35.0L45.0 45.0L55.0 55.0L65.0 65.0Q70.0 72.4 75.0 65.0Q82.4 60.0 75.0 55.0L65.0 45.0L55.0 35.0Q50.0 27.6 45.0 35.0",
+     "n": 1
     }
    },
    {
-    "t": "Trace this one. You return to the start too soon, and part of the kolam is still untouched. Go over each loop in its own colour. There are two.",
+    "t": "Slant down and left through 2 x's. Curve down the left side of the bottom-left dot and under it. Slant up and right through 3 x's. Curve over the top of the top-right dot and down its right side.",
     "pic": {
-     "k": "sikku",
-     "rows": [
-      "oo",
-      "oo"
-     ]
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       50.0,
+       40.0
+      ],
+      [
+       70.0,
+       40.0
+      ],
+      [
+       30.0,
+       60.0
+      ],
+      [
+       50.0,
+       60.0
+      ],
+      [
+       70.0,
+       60.0
+      ]
+     ],
+     "d": "M38.5 58.5L41.5 61.5M38.5 61.5L41.5 58.5M38.5 38.5L41.5 41.5M38.5 41.5L41.5 38.5M28.5 48.5L31.5 51.5M28.5 51.5L31.5 48.5M58.5 58.5L61.5 61.5M58.5 61.5L61.5 58.5M68.5 48.5L71.5 51.5M68.5 51.5L71.5 48.5M58.5 38.5L61.5 41.5M58.5 41.5L61.5 38.5M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5M35.0 35.0L45.0 45.0L55.0 55.0L65.0 65.0Q70.0 72.4 75.0 65.0Q82.4 60.0 75.0 55.0L65.0 45.0L55.0 35.0Q50.0 27.6 45.0 35.0L35.0 45.0L25.0 55.0Q17.6 60.0 25.0 65.0Q30.0 72.4 35.0 65.0L45.0 55.0L55.0 45.0L65.0 35.0Q70.0 27.6 75.0 35.0Q82.4 40.0 75.0 45.0",
+     "n": 1
     }
    },
    {
-    "t": "Try three rows of three. Colour each loop. How many are there?",
+    "t": "Slant down and left through 2 x's. Curve under the bottom-middle dot. Slant up and left through 2 x's. Curve up the left side of the top-left dot and over its top. You are back at the start. Close the line.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       50.0,
+       40.0
+      ],
+      [
+       70.0,
+       40.0
+      ],
+      [
+       30.0,
+       60.0
+      ],
+      [
+       50.0,
+       60.0
+      ],
+      [
+       70.0,
+       60.0
+      ]
+     ],
+     "d": "M38.5 58.5L41.5 61.5M38.5 61.5L41.5 58.5M38.5 38.5L41.5 41.5M38.5 41.5L41.5 38.5M28.5 48.5L31.5 51.5M28.5 51.5L31.5 48.5M58.5 58.5L61.5 61.5M58.5 61.5L61.5 58.5M68.5 48.5L71.5 51.5M68.5 51.5L71.5 48.5M58.5 38.5L61.5 41.5M58.5 41.5L61.5 38.5M48.5 48.5L51.5 51.5M48.5 51.5L51.5 48.5M35.0 35.0L45.0 45.0L55.0 55.0L65.0 65.0Q70.0 72.4 75.0 65.0Q82.4 60.0 75.0 55.0L65.0 45.0L55.0 35.0Q50.0 27.6 45.0 35.0L35.0 45.0L25.0 55.0Q17.6 60.0 25.0 65.0Q30.0 72.4 35.0 65.0L45.0 55.0L55.0 45.0L65.0 35.0Q70.0 27.6 75.0 35.0Q82.4 40.0 75.0 45.0L65.0 55.0L55.0 65.0Q50.0 72.4 45.0 65.0L35.0 55.0L25.0 45.0Q17.6 40.0 25.0 35.0Q30.0 27.6 35.0 35.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Trace it with a finger, starting anywhere. You pass through every x twice and touch every part of the line before you are back. It is one line. Now draw the second kolam. Make four dots in a square, two rows of two. Mark an x between each pair. You make 4 x's.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       40.0,
+       40.0
+      ],
+      [
+       60.0,
+       40.0
+      ],
+      [
+       40.0,
+       60.0
+      ],
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5",
+     "n": 1
+    }
+   },
+   {
+    "t": "Put your pencil just above and to the right of the top-left dot. Slant down and right through 2 x's. Curve down the right side of the bottom-right dot and under it. Slant up and left through 2 x's. Curve up the left side of the top-left dot and over its top. You are back at the start, but the picture is not finished.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       40.0,
+       40.0
+      ],
+      [
+       60.0,
+       40.0
+      ],
+      [
+       40.0,
+       60.0
+      ],
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M45.0 35.0L55.0 45.0L65.0 55.0Q72.4 60.0 65.0 65.0Q60.0 72.4 55.0 65.0L45.0 55.0L35.0 45.0Q27.6 40.0 35.0 35.0Q40.0 27.6 45.0 35.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Colour the first loop. Then look for a place with no line yet. Put your pencil just below and to the right of the top-left dot. Slant down and left through 1 x. Curve down the left side of the bottom-left dot and under it. Slant up and right through 2 x's. Curve up the right side of the top-right dot and over its top. Slant down and left through 1 x. Colour this second loop in another colour. There are two loops.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       40.0,
+       40.0
+      ],
+      [
+       60.0,
+       40.0
+      ],
+      [
+       40.0,
+       60.0
+      ],
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "d": "M58.5 48.5L61.5 51.5M58.5 51.5L61.5 48.5M48.5 58.5L51.5 61.5M48.5 61.5L51.5 58.5M48.5 38.5L51.5 41.5M48.5 41.5L51.5 38.5M38.5 48.5L41.5 51.5M38.5 51.5L41.5 48.5M45.0 35.0L55.0 45.0L65.0 55.0Q72.4 60.0 65.0 65.0Q60.0 72.4 55.0 65.0L45.0 55.0L35.0 45.0Q27.6 40.0 35.0 35.0Q40.0 27.6 45.0 35.0ZM45.0 45.0L35.0 55.0Q27.6 60.0 35.0 65.0Q40.0 72.4 45.0 65.0L55.0 55.0L65.0 45.0Q72.4 40.0 65.0 35.0Q60.0 27.6 55.0 35.0L45.0 45.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Try three rows of three dots. Draw the kolam by the same rules. Use a new colour for every loop. Count the loops before you read on. They cross at the x's, so look carefully.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1495,7 +2505,7 @@
   ],
   "print": [
    {
-    "t": "Dot paper for kolams.",
+    "t": "Dot paper: 10 rows of 8 dots. Use it for the kolams in this activity.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1514,7 +2524,7 @@
     }
    }
   ],
-  "after": "Many families prize a kolam made of one unbroken line. Why might that be? Can you think of a way to change the two-loop kolam a little so that the loops join into one?",
+  "after": "You can now tell a one-line kolam from a kolam with several loops, by colouring each loop. Three rows of three dots make 3 loops. Next, take the two-loop kolam on four dots. Add dots to make it one line, and draw it to prove it. Two rows of three dots make one line. Can you find another way? Here is a question. Why might a family prefer one unbroken line? Some people say it keeps the line from having a gap. What do you think?",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -1527,11 +2537,11 @@
  },
  {
   "id": "bigdiamond",
-  "name": "The big diamond",
+  "name": "Draw a big diamond kolam from 13 dots",
   "level": 4,
-  "idea": "A big pattern is made of small moves you already know. Work one part at a time.",
-  "need": "chalk and a floor, or a large sheet of paper, and three colours",
-  "about": "Thirteen dots in a diamond: rows of 1, 3, 5, 3 and 1. This is a kolam you could draw at your own door on a festival morning.",
+  "idea": "A big pattern is made of small moves you already know. Work on one loop at a time, and colour each loop.",
+  "need": "paper and a pencil, or a large sheet of paper, or chalk on a dry floor. Three colours. About 30 minutes.",
+  "about": "You will draw a kolam from 13 dots set in a diamond. It is made of three loops that cross each other. You draw one loop at a time. Each loop uses only the slants and curves from the earlier activities. A kolam like this could be drawn at a door on a festival morning, in a Tamil home, or as a muggu in a Telugu home.",
   "cover": {
    "k": "sikku",
    "rows": [
@@ -1544,7 +2554,7 @@
   },
   "steps": [
    {
-    "t": "Make the dots: one, then three, then five, then three, then one, each row centred under the one above.",
+    "t": "Make 13 dots in five rows. Row 1 has 1 dot. Row 2 has 3. Row 3 has 5. Row 4 has 3. Row 5 has 1. Centre every row under the one above, and keep the dots in straight columns. Number the rows 1 to 5 from the top, and the columns 1 to 5 from the left.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1558,10 +2568,379 @@
     }
    },
    {
-    "t": "Start at the top dot. Go around it and come down, crossing between every pair of neighbouring dots. Keep your line sloping, always at the same slant, and only curve when you go around an outside dot."
+    "t": "Mark the crossings. Put a small x halfway between every two dots that are next to each other, side to side or up and down. You should make 16 x's. The line will cross itself or another loop at every x.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       18.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       50.0,
+       82.0
+      ]
+     ],
+     "d": "M40.5 48.5L43.5 51.5M40.5 51.5L43.5 48.5M32.5 56.5L35.5 59.5M32.5 59.5L35.5 56.5M56.5 32.5L59.5 35.5M56.5 35.5L59.5 32.5M48.5 40.5L51.5 43.5M48.5 43.5L51.5 40.5M64.5 40.5L67.5 43.5M64.5 43.5L67.5 40.5M40.5 32.5L43.5 35.5M40.5 35.5L43.5 32.5M32.5 40.5L35.5 43.5M32.5 43.5L35.5 40.5M48.5 24.5L51.5 27.5M48.5 27.5L51.5 24.5M56.5 64.5L59.5 67.5M56.5 67.5L59.5 64.5M48.5 72.5L51.5 75.5M48.5 75.5L51.5 72.5M24.5 48.5L27.5 51.5M24.5 51.5L27.5 48.5M56.5 48.5L59.5 51.5M56.5 51.5L59.5 48.5M48.5 56.5L51.5 59.5M48.5 59.5L51.5 56.5M72.5 48.5L75.5 51.5M72.5 51.5L75.5 48.5M64.5 56.5L67.5 59.5M64.5 59.5L67.5 56.5M40.5 64.5L43.5 67.5M40.5 67.5L43.5 64.5",
+     "n": 1
+    }
    },
    {
-    "t": "When your line comes back to its start, stop. Look for a part of the kolam that has no line yet, and begin a new loop there.",
+    "t": "Draw loop 1, the big diamond. Put your pencil just above and to the right of the top dot. Curve down the right side of the top dot. Slant down and left in one straight line, through 4 x's. Curve under the dot in row 3, column 1, up its left side and over its top.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       18.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       50.0,
+       82.0
+      ]
+     ],
+     "d": "M40.5 48.5L43.5 51.5M40.5 51.5L43.5 48.5M32.5 56.5L35.5 59.5M32.5 59.5L35.5 56.5M56.5 32.5L59.5 35.5M56.5 35.5L59.5 32.5M48.5 40.5L51.5 43.5M48.5 43.5L51.5 40.5M64.5 40.5L67.5 43.5M64.5 43.5L67.5 40.5M40.5 32.5L43.5 35.5M40.5 35.5L43.5 32.5M32.5 40.5L35.5 43.5M32.5 43.5L35.5 40.5M48.5 24.5L51.5 27.5M48.5 27.5L51.5 24.5M56.5 64.5L59.5 67.5M56.5 67.5L59.5 64.5M48.5 72.5L51.5 75.5M48.5 75.5L51.5 72.5M24.5 48.5L27.5 51.5M24.5 51.5L27.5 48.5M56.5 48.5L59.5 51.5M56.5 51.5L59.5 48.5M48.5 56.5L51.5 59.5M48.5 59.5L51.5 56.5M72.5 48.5L75.5 51.5M72.5 51.5L75.5 48.5M64.5 56.5L67.5 59.5M64.5 59.5L67.5 56.5M40.5 64.5L43.5 67.5M40.5 67.5L43.5 64.5M54.0 14.0Q59.9 18.0 54.0 22.0L46.0 30.0L38.0 38.0L30.0 46.0L22.0 54.0Q18.0 59.9 14.0 54.0Q8.1 50.0 14.0 46.0Q18.0 40.1 22.0 46.0",
+     "n": 1
+    }
+   },
+   {
+    "t": "Slant down and right in one straight line, through 4 x's. Curve down the right side of the bottom dot, under it and up its left side. Slant up and right in one straight line, through 4 x's.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       18.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       50.0,
+       82.0
+      ]
+     ],
+     "d": "M40.5 48.5L43.5 51.5M40.5 51.5L43.5 48.5M32.5 56.5L35.5 59.5M32.5 59.5L35.5 56.5M56.5 32.5L59.5 35.5M56.5 35.5L59.5 32.5M48.5 40.5L51.5 43.5M48.5 43.5L51.5 40.5M64.5 40.5L67.5 43.5M64.5 43.5L67.5 40.5M40.5 32.5L43.5 35.5M40.5 35.5L43.5 32.5M32.5 40.5L35.5 43.5M32.5 43.5L35.5 40.5M48.5 24.5L51.5 27.5M48.5 27.5L51.5 24.5M56.5 64.5L59.5 67.5M56.5 67.5L59.5 64.5M48.5 72.5L51.5 75.5M48.5 75.5L51.5 72.5M24.5 48.5L27.5 51.5M24.5 51.5L27.5 48.5M56.5 48.5L59.5 51.5M56.5 51.5L59.5 48.5M48.5 56.5L51.5 59.5M48.5 59.5L51.5 56.5M72.5 48.5L75.5 51.5M72.5 51.5L75.5 48.5M64.5 56.5L67.5 59.5M64.5 59.5L67.5 56.5M40.5 64.5L43.5 67.5M40.5 67.5L43.5 64.5M54.0 14.0Q59.9 18.0 54.0 22.0L46.0 30.0L38.0 38.0L30.0 46.0L22.0 54.0Q18.0 59.9 14.0 54.0Q8.1 50.0 14.0 46.0Q18.0 40.1 22.0 46.0L30.0 54.0L38.0 62.0L46.0 70.0L54.0 78.0Q59.9 82.0 54.0 86.0Q50.0 91.9 46.0 86.0Q40.1 82.0 46.0 78.0L54.0 70.0L62.0 62.0L70.0 54.0L78.0 46.0",
+     "n": 1
+    }
+   },
+   {
+    "t": "Curve over the top of the dot in row 3, column 5, down its right side and under it. Slant up and left in one straight line, through 4 x's. Curve up the left side of the top dot and over its top. You are back at the start. Loop 1 is done.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       18.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       50.0,
+       82.0
+      ]
+     ],
+     "d": "M40.5 48.5L43.5 51.5M40.5 51.5L43.5 48.5M32.5 56.5L35.5 59.5M32.5 59.5L35.5 56.5M56.5 32.5L59.5 35.5M56.5 35.5L59.5 32.5M48.5 40.5L51.5 43.5M48.5 43.5L51.5 40.5M64.5 40.5L67.5 43.5M64.5 43.5L67.5 40.5M40.5 32.5L43.5 35.5M40.5 35.5L43.5 32.5M32.5 40.5L35.5 43.5M32.5 43.5L35.5 40.5M48.5 24.5L51.5 27.5M48.5 27.5L51.5 24.5M56.5 64.5L59.5 67.5M56.5 67.5L59.5 64.5M48.5 72.5L51.5 75.5M48.5 75.5L51.5 72.5M24.5 48.5L27.5 51.5M24.5 51.5L27.5 48.5M56.5 48.5L59.5 51.5M56.5 51.5L59.5 48.5M48.5 56.5L51.5 59.5M48.5 59.5L51.5 56.5M72.5 48.5L75.5 51.5M72.5 51.5L75.5 48.5M64.5 56.5L67.5 59.5M64.5 59.5L67.5 56.5M40.5 64.5L43.5 67.5M40.5 67.5L43.5 64.5M54.0 14.0Q59.9 18.0 54.0 22.0L46.0 30.0L38.0 38.0L30.0 46.0L22.0 54.0Q18.0 59.9 14.0 54.0Q8.1 50.0 14.0 46.0Q18.0 40.1 22.0 46.0L30.0 54.0L38.0 62.0L46.0 70.0L54.0 78.0Q59.9 82.0 54.0 86.0Q50.0 91.9 46.0 86.0Q40.1 82.0 46.0 78.0L54.0 70.0L62.0 62.0L70.0 54.0L78.0 46.0Q82.0 40.1 86.0 46.0Q91.9 50.0 86.0 54.0Q82.0 59.9 78.0 54.0L70.0 46.0L62.0 38.0L54.0 30.0L46.0 22.0Q40.1 18.0 46.0 14.0Q50.0 8.1 54.0 14.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Draw loop 2. Look for dot sides that have no line. Put your pencil just above and to the right of the dot in row 2, column 2. Slant down and right through 4 x's. Curve down the right side of the dot in row 4, column 4, and under it. Slant up and left through 4 x's. Curve up the left side of the dot in row 2, column 2, and over its top. Close the line.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       18.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       50.0,
+       82.0
+      ]
+     ],
+     "d": "M40.5 48.5L43.5 51.5M40.5 51.5L43.5 48.5M32.5 56.5L35.5 59.5M32.5 59.5L35.5 56.5M56.5 32.5L59.5 35.5M56.5 35.5L59.5 32.5M48.5 40.5L51.5 43.5M48.5 43.5L51.5 40.5M64.5 40.5L67.5 43.5M64.5 43.5L67.5 40.5M40.5 32.5L43.5 35.5M40.5 35.5L43.5 32.5M32.5 40.5L35.5 43.5M32.5 43.5L35.5 40.5M48.5 24.5L51.5 27.5M48.5 27.5L51.5 24.5M56.5 64.5L59.5 67.5M56.5 67.5L59.5 64.5M48.5 72.5L51.5 75.5M48.5 75.5L51.5 72.5M24.5 48.5L27.5 51.5M24.5 51.5L27.5 48.5M56.5 48.5L59.5 51.5M56.5 51.5L59.5 48.5M48.5 56.5L51.5 59.5M48.5 59.5L51.5 56.5M72.5 48.5L75.5 51.5M72.5 51.5L75.5 48.5M64.5 56.5L67.5 59.5M64.5 59.5L67.5 56.5M40.5 64.5L43.5 67.5M40.5 67.5L43.5 64.5M54.0 14.0Q59.9 18.0 54.0 22.0L46.0 30.0L38.0 38.0L30.0 46.0L22.0 54.0Q18.0 59.9 14.0 54.0Q8.1 50.0 14.0 46.0Q18.0 40.1 22.0 46.0L30.0 54.0L38.0 62.0L46.0 70.0L54.0 78.0Q59.9 82.0 54.0 86.0Q50.0 91.9 46.0 86.0Q40.1 82.0 46.0 78.0L54.0 70.0L62.0 62.0L70.0 54.0L78.0 46.0Q82.0 40.1 86.0 46.0Q91.9 50.0 86.0 54.0Q82.0 59.9 78.0 54.0L70.0 46.0L62.0 38.0L54.0 30.0L46.0 22.0Q40.1 18.0 46.0 14.0Q50.0 8.1 54.0 14.0ZM38.0 30.0L46.0 38.0L54.0 46.0L62.0 54.0L70.0 62.0Q75.9 66.0 70.0 70.0Q66.0 75.9 62.0 70.0L54.0 62.0L46.0 54.0L38.0 46.0L30.0 38.0Q24.1 34.0 30.0 30.0Q34.0 24.1 38.0 30.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Draw loop 3. Put your pencil just below and to the right of the dot in row 2, column 3, which is under the top dot. Slant down and left through 3 x's. Curve down the left side of the dot in row 4, column 2, and under it. Slant up and right through 4 x's. Curve up the right side of the dot in row 2, column 4, and over its top. Slant down and left through 1 x. You are back at the start. Close the line.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50.0,
+       18.0
+      ],
+      [
+       34.0,
+       34.0
+      ],
+      [
+       50.0,
+       34.0
+      ],
+      [
+       66.0,
+       34.0
+      ],
+      [
+       18.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.0
+      ],
+      [
+       50.0,
+       50.0
+      ],
+      [
+       66.0,
+       50.0
+      ],
+      [
+       82.0,
+       50.0
+      ],
+      [
+       34.0,
+       66.0
+      ],
+      [
+       50.0,
+       66.0
+      ],
+      [
+       66.0,
+       66.0
+      ],
+      [
+       50.0,
+       82.0
+      ]
+     ],
+     "d": "M40.5 48.5L43.5 51.5M40.5 51.5L43.5 48.5M32.5 56.5L35.5 59.5M32.5 59.5L35.5 56.5M56.5 32.5L59.5 35.5M56.5 35.5L59.5 32.5M48.5 40.5L51.5 43.5M48.5 43.5L51.5 40.5M64.5 40.5L67.5 43.5M64.5 43.5L67.5 40.5M40.5 32.5L43.5 35.5M40.5 35.5L43.5 32.5M32.5 40.5L35.5 43.5M32.5 43.5L35.5 40.5M48.5 24.5L51.5 27.5M48.5 27.5L51.5 24.5M56.5 64.5L59.5 67.5M56.5 67.5L59.5 64.5M48.5 72.5L51.5 75.5M48.5 75.5L51.5 72.5M24.5 48.5L27.5 51.5M24.5 51.5L27.5 48.5M56.5 48.5L59.5 51.5M56.5 51.5L59.5 48.5M48.5 56.5L51.5 59.5M48.5 59.5L51.5 56.5M72.5 48.5L75.5 51.5M72.5 51.5L75.5 48.5M64.5 56.5L67.5 59.5M64.5 59.5L67.5 56.5M40.5 64.5L43.5 67.5M40.5 67.5L43.5 64.5M54.0 14.0Q59.9 18.0 54.0 22.0L46.0 30.0L38.0 38.0L30.0 46.0L22.0 54.0Q18.0 59.9 14.0 54.0Q8.1 50.0 14.0 46.0Q18.0 40.1 22.0 46.0L30.0 54.0L38.0 62.0L46.0 70.0L54.0 78.0Q59.9 82.0 54.0 86.0Q50.0 91.9 46.0 86.0Q40.1 82.0 46.0 78.0L54.0 70.0L62.0 62.0L70.0 54.0L78.0 46.0Q82.0 40.1 86.0 46.0Q91.9 50.0 86.0 54.0Q82.0 59.9 78.0 54.0L70.0 46.0L62.0 38.0L54.0 30.0L46.0 22.0Q40.1 18.0 46.0 14.0Q50.0 8.1 54.0 14.0ZM38.0 30.0L46.0 38.0L54.0 46.0L62.0 54.0L70.0 62.0Q75.9 66.0 70.0 70.0Q66.0 75.9 62.0 70.0L54.0 62.0L46.0 54.0L38.0 46.0L30.0 38.0Q24.1 34.0 30.0 30.0Q34.0 24.1 38.0 30.0ZM54.0 38.0L46.0 46.0L38.0 54.0L30.0 62.0Q24.1 66.0 30.0 70.0Q34.0 75.9 38.0 70.0L46.0 62.0L54.0 54.0L62.0 46.0L70.0 38.0Q75.9 34.0 70.0 30.0Q66.0 24.1 62.0 30.0L54.0 38.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Go over each loop in its own colour. Loop 1 is the big diamond. Loops 2 and 3 are two long ovals that lean opposite ways, like mirror twins. At every x two lines cross. No line touches a dot, and every dot has line all round it.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1574,13 +2953,10 @@
     }
    },
    {
-    "t": "This kolam is woven from three loops. Go over each one in its own colour to see how they weave through each other."
-   },
-   {
-    "t": "Draw it again, larger. On the floor, drop the flour or chalk line in long smooth strokes and move your feet, not only your hand."
+    "t": "Draw it again, larger. On the floor, make the dots a hand apart. Let rice flour or chalk run in long smooth strokes, and move your feet, not only your hand. Use a dry floor, and sweep up the flour afterwards so nobody slips."
    }
   ],
-  "after": "Leave out the top and bottom dots, so the rows are 3, 5, 3. How many loops now? Guess first, then draw and count.",
+  "after": "You can now draw a big kolam by taking one loop at a time. Next, leave out the top and bottom dots, so the rows are 3, 5 and 3. Guess how many loops you will get. Then draw it and count. Here is a question. Loops 2 and 3 are mirror twins of each other. Is loop 1 a mirror twin of itself? Check by folding.",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",
@@ -1593,11 +2969,11 @@
  },
  {
   "id": "predict",
-  "name": "Predict the loops",
+  "name": "Find the rule for counting loops",
   "level": 5,
-  "idea": "There is a hidden rule that tells you how many loops a kolam will have before you draw one line.",
-  "need": "squared paper, a pencil, colours",
-  "about": "Mathematicians study kolams, and a kolam drawn on a rectangle of dots hides a neat piece of arithmetic. Be the one who finds the rule.",
+  "idea": "There is a hidden rule that tells you how many loops a kolam will have, before you draw a single line.",
+  "need": "dot paper or squared paper, a pencil, colours. About 40 minutes.",
+  "about": "You will draw several looped kolams on rectangles of dots and count their loops. Then you will find the rule that predicts the count. Mathematicians in India and elsewhere have studied kolams. Gift Siromoney and Rani Siromoney in Chennai were two of them. Now you can find a rule too.",
   "cover": {
    "k": "sikku",
    "rows": [
@@ -1607,7 +2983,7 @@
   },
   "steps": [
    {
-    "t": "Draw a kolam on a rectangle of dots, two rows of four. Colour each loop. Write down: 2 by 4 gives how many loops?",
+    "t": "Draw a kolam on a rectangle of dots, 2 rows of 4. Use the slant rules from before. Put an x between each pair of neighbouring dots. Start just above and right of the top-left dot and slant down and right. At every x go straight through. At the edge, curve round the end dot and come back on the other slant. When you are home, look for a part with no line, and start a new loop there. Colour each loop. Count them. 2 by 4 gives 2 loops.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1617,7 +2993,7 @@
     }
    },
    {
-    "t": "Do the same for three rows of four.",
+    "t": "Do the same for 3 rows of 4 dots. Colour each loop. Count them. You should find one loop only. Check with your finger that it is a single line.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1628,7 +3004,7 @@
     }
    },
    {
-    "t": "Make a table. Try 2 by 2, 2 by 3, 3 by 3, 2 by 6, 3 by 6 and 4 by 6. Guess before you draw each one.",
+    "t": "Make a table with the size in one column and the loops in the other. Guess, then draw and count, 2 by 2, 2 by 3 and 3 by 3. Write your guess before you draw each one. The picture shows a finished table, with 4 by 6 left empty. Check your counts against it.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1643,10 +3019,10 @@
     }
    },
    {
-    "t": "Look for the rule. A hint: think about which numbers divide both the number of rows and the number of columns."
+    "t": "Look for the rule. Here is a hint. Think about numbers that go into both the rows and the columns with nothing left over. For 4 and 6 these are 1 and 2. For 3 and 4 only 1 does. For 3 and 3 they are 1 and 3."
    },
    {
-    "t": "The rule: the number of loops is the biggest number that divides both. For 4 by 6 that is 2. For 3 by 4 it is 1, so the kolam is a single line. Check 4 by 6 by drawing it.",
+    "t": "The rule: the number of loops is the biggest number that goes into both the rows and the columns. For 3 by 3 that is 3. For 2 by 4 it is 2. For 3 by 4 it is 1, so the kolam is a single line. For 4 by 6 it is 2. Draw 4 by 6 to check.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1658,12 +3034,21 @@
     }
    },
    {
-    "t": "Use the rule to design a one-line kolam with more than 20 dots. Then draw it to prove it."
+    "t": "Use the rule to design a one-line kolam with more than 20 dots. Pick rows and columns that share only the number 1, for example 4 by 7, which makes 28 dots. Write down your prediction, then draw it to prove it.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "ooooooo",
+      "ooooooo",
+      "ooooooo",
+      "ooooooo"
+     ]
+    }
    }
   ],
   "print": [
    {
-    "t": "Dot paper for kolams.",
+    "t": "Dot paper: 10 rows of 8 dots. Use it for rectangles of dots.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1682,7 +3067,7 @@
     }
    }
   ],
-  "after": "Does the rule still work when the dots are not in a rectangle? Test it on the diamonds from the earlier levels. Nobody has a rule as simple as this one for every shape of dots, so here you are exploring with the mathematicians.",
+  "after": "You can now predict how many loops a rectangle kolam has, without drawing it. Next, find your own one-line rectangle with more than 30 dots, and draw it. Here is a question. Does the rule still work when the dots are not in a rectangle? Test it on the diamond from the last activity. It has 3 loops, but it has no rows and columns to compare. We do not know a rule as simple as this one for every shape of dots. You are exploring with the mathematicians.",
   "topics": [
    "math.patterns",
    "sci.patterns-symmetry"
@@ -1693,11 +3078,11 @@
  },
  {
   "id": "ownkolam",
-  "name": "Your own kolam",
+  "name": "Design and draw your own kolam",
   "level": 5,
   "idea": "Rules do not shut creativity out. They give it a shape to work in.",
-  "need": "dot paper, a pencil, colours; then chalk or rice flour and a doorstep",
-  "about": "Lines drawn around dots are found far from India too. The Chokwe people of Angola draw sona in the sand while telling stories, and the same loops appear in old Celtic stone carvings. Now add one of your own to the world.",
+  "need": "dot paper, a pencil, colours. Then chalk or rice flour, a doorstep or yard, and a grown-up. About 40 minutes.",
+  "about": "You will choose your own shape of dots and draw a looped kolam on it. Then you will draw your best one large, at a doorstep or in a yard. Lines drawn round dots are found far from India too. The Chokwe people of Angola draw similar lines in sand while they tell stories. Now add one of your own to the world.",
   "cover": {
    "k": "sikku",
    "rows": [
@@ -1709,7 +3094,7 @@
   },
   "steps": [
    {
-    "t": "Choose your own shape of dots: a triangle, a cross, a staircase, a letter. Keep the dots on a square grid so that the crossings work.",
+    "t": "Choose a shape of dots: a triangle, a cross, a staircase or a letter. Keep the dots on a square grid, one thumb apart, so that crossings work. The picture shows a triangle of 16 dots, with rows of 1, 3, 5 and 7. Draw your shape.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1722,10 +3107,10 @@
     }
    },
    {
-    "t": "Before drawing, guess: one line, or several?"
+    "t": "Before you draw the line, guess. Will your kolam be one line, or several loops? Write your guess down. Mark an x halfway between every two dots that are next to each other, side to side or up and down."
    },
    {
-    "t": "Draw the kolam by the three rules. Colour each loop to count them.",
+    "t": "Draw the kolam by the three rules. Go straight through every x. At the edge, curve round the end dot and come back on the other slant. When you are home, look for a part with no line and start a new loop there. Colour each loop to count them. The triangle makes one loop.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1737,27 +3122,27 @@
     }
    },
    {
-    "t": "Change your dots to change the result. Add or remove one dot at the edge and draw again. Did the number of loops change?",
+    "t": "Change one dot and draw again. Rub out the dot in the middle of row 3 of the triangle. That leaves 15 dots, with a hole. Draw the line again. The picture shows what you should get. Did the number of loops change? Now try rubbing out a different dot of your own.",
     "pic": {
      "k": "sikku",
      "rows": [
       "...o...",
       "..ooo..",
-      ".ooooo.",
-      "oooooo."
+      ".oo.oo.",
+      "ooooooo"
      ]
     }
    },
    {
-    "t": "Choose your best one and practise it on paper until you can draw it without stopping."
+    "t": "Choose your best kolam. Practise it on paper until you can draw it without stopping and without looking for the way."
    },
    {
-    "t": "Draw it large at your own doorstep, with chalk or with rice flour dropped between finger and thumb. Ask someone older how they learned their first kolam."
+    "t": "Draw it large at your own doorstep or in your yard, with chalk or with rice flour dropped from between finger and thumb. Use a dry floor, and ask a grown-up to help. Sweep up the loose flour afterwards, so nobody slips. Ask an older person how they learned their first kolam."
    }
   ],
   "print": [
    {
-    "t": "Dot paper for kolams.",
+    "t": "Dot paper: 10 rows of 8 dots. Use it to try your own shapes of dots.",
     "pic": {
      "k": "sikku",
      "rows": [
@@ -1776,7 +3161,7 @@
     }
    }
   ],
-  "after": "A kolam is swept away and drawn again every day. Nobody keeps one. What does it feel like to make something beautiful that is not meant to last?",
+  "after": "You can now design a looped kolam, guess its loops, and check by drawing. Next, make one for a festival, and teach someone at home to draw it. Here is a question. A kolam is swept away and drawn again every day, and nobody keeps one. What does it feel like to make something beautiful that is not meant to last? Some people say that is the best part.",
   "topics": [
    "sci.patterns-symmetry",
    "math.shapes-2d",

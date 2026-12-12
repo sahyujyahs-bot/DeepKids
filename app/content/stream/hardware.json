@@ -1,130 +1,384 @@
 [
  {
   "id": "ledlight",
-  "name": "Light an LED",
+  "name": "Make an LED glow with a coin cell",
   "level": 1,
-  "idea": "Electricity flows only when there is a complete path from one side of a battery, through the light, to the other side.",
-  "need": "one LED (about 2 rupees at an electronics shop), one 3-volt coin cell marked CR2032 (about 25 rupees), sticky tape",
-  "about": "The smallest working circuit there is: one tiny light and one battery. Find out what makes the light come on, and what stops it.",
+  "idea": "An LED glows only when electricity has a complete path. The path goes from one side of the cell, through the LED, and back to the other side. An LED lets electricity through in one direction only, so its legs must go the right way round.",
+  "need": "One 5 mm red LED (about 2 rupees). One 3 volt CR2032 coin cell (about 25 rupees). Sticky tape. Buy them at an electronics or hobby shop. Substitutes: a yellow or green LED also works. A white or blue LED may look dim on a coin cell.",
+  "about": "You will make a tiny light that glows by itself. It is one LED and one coin cell held together with tape. You will find out why an LED works only one way round, and why electricity needs a complete path. It takes about ten minutes. Keep a grown-up with you, because a coin cell is dangerous if swallowed.",
   "cover": {
    "k": "draw",
-   "w": 180,
-   "h": 92,
+   "w": 190,
+   "h": 104,
    "items": [
     [
      "soft",
-     "M14 40a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+     "M60 60h70v14h-70Z"
     ],
     [
      "fill",
-     "M112 22C126 22 126 46 126 46H98C98 46 98 22 112 22Z"
+     "M85 32V24C85 6 105 6 105 24V32Z"
     ],
     [
      "cut",
-     "M104 46V84M120 46V68"
+     "M90 32L90 60"
+    ],
+    [
+     "cut",
+     "M100 32L100 44L142 44L142 75L98 75"
+    ],
+    [
+     "paper",
+     "M110 36h12v46h-12Z"
     ]
    ],
    "text": [
     [
-     40,
-     44,
-     "+"
+     34,
+     67,
+     "+ face"
     ],
     [
-     40,
-     84,
-     "coin cell"
+     34,
+     83,
+     "− face"
     ],
     [
-     112,
-     14,
+     60,
+     40,
+     "long leg"
+    ],
+    [
+     152,
+     32,
+     "short leg"
+    ],
+    [
+     95,
+     10,
      "LED"
     ],
     [
-     84,
-     70,
-     "long"
-    ],
-    [
-     142,
-     62,
-     "short"
+     116,
+     96,
+     "tape"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Look at the LED. It has two legs, one longer than the other. Look at the coin cell. One face is marked with a plus sign.",
+    "t": "Safety first. A coin cell must never go in your mouth, nose or ears. If anyone swallows one, tell a grown-up straight away. It is an emergency. The grown-up calls 112 or takes the child to a hospital at once. Never open a cell or heat it. Never use a wall socket or a phone charger for any of this."
+   },
+   {
+    "t": "Look at the LED. It has a round dome on top and two thin metal legs. One leg is longer than the other. The long leg is the plus leg. The short leg is the minus leg.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 92,
+     "w": 190,
+     "h": 118,
      "items": [
       [
-       "soft",
-       "M14 40a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
-      ],
-      [
        "fill",
-       "M112 22C126 22 126 46 126 46H98C98 46 98 22 112 22Z"
+       "M40 56V40C40 8 80 8 80 40V56Z"
       ],
       [
        "cut",
-       "M104 46V84M120 46V68"
+       "M50 56L50 100"
+      ],
+      [
+       "cut",
+       "M70 56L70 80"
       ]
      ],
      "text": [
       [
-       40,
-       44,
-       "+"
+       113,
+       28,
+       "round dome"
       ],
       [
-       40,
-       84,
-       "coin cell"
-      ],
-      [
-       112,
-       14,
-       "LED"
-      ],
-      [
-       84,
-       70,
+       24,
+       80,
        "long"
       ],
       [
-       142,
-       62,
+       24,
+       92,
+       "leg"
+      ],
+      [
+       98,
+       72,
        "short"
+      ],
+      [
+       98,
+       84,
+       "leg"
+      ],
+      [
+       50,
+       114,
+       "+"
+      ],
+      [
+       70,
+       96,
+       "−"
       ]
      ]
     }
    },
    {
-    "t": "Slide the coin cell between the legs of the LED so that the long leg touches the plus face and the short leg touches the other face. Pinch them together."
+    "t": "Look at the coin cell. The big flat face has writing and a plus sign. This is the plus face. The other face is plain. This is the minus face.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 98,
+     "items": [
+      [
+       "paper",
+       "M18 44a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+      ],
+      [
+       "soft",
+       "M108 44a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       40,
+       "+"
+      ],
+      [
+       50,
+       56,
+       "writing"
+      ],
+      [
+       50,
+       92,
+       "plus face"
+      ],
+      [
+       140,
+       48,
+       "−"
+      ],
+      [
+       140,
+       92,
+       "minus face"
+      ]
+     ]
+    }
    },
    {
-    "t": "Does the light come on? Now turn the cell over, so that the long leg touches the other face. What happens?",
+    "t": "Hold the cell between your finger and thumb, with the plus face up. Touch the long leg of the LED to the plus face. Bend the short leg around the edge of the cell and touch it to the minus face underneath. Pinch the legs onto the cell. Do not let the two legs touch each other.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 94,
+     "items": [
+      [
+       "soft",
+       "M60 60h70v14h-70Z"
+      ],
+      [
+       "fill",
+       "M85 32V24C85 6 105 6 105 24V32Z"
+      ],
+      [
+       "cut",
+       "M90 32L90 60"
+      ],
+      [
+       "cut",
+       "M100 32L100 44L142 44L142 75L98 75"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       67,
+       "+ face"
+      ],
+      [
+       34,
+       83,
+       "− face"
+      ],
+      [
+       60,
+       40,
+       "long leg"
+      ],
+      [
+       152,
+       32,
+       "short leg"
+      ],
+      [
+       95,
+       10,
+       "LED"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The LED should glow. If it does not, check that each leg touches bare metal. Now try three things and write lit or dark for each. First, the long leg on the plus face. Second, turn the cell over, so that the long leg touches the minus face. Third, lift one leg off the cell.",
     "pic": {
      "k": "cards",
      "c": [
-      "long leg on plus: ___",
-      "long leg on the other face: ___",
-      "one leg not touching: ___"
+      "long leg on plus face: ___",
+      "long leg on minus face: ___",
+      "one leg lifted off: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "An LED lets electricity through in one direction only. Put it back the way that works, and tape the legs to the cell. You have a light that will glow for days."
+    "t": "Now you know two things. The LED lights only when the long leg is on the plus side. It also lights only when both legs touch, so that the path is complete. Put the LED back the right way and trace the path with your finger. Start at the plus face. Go along the long leg, through the LED and along the short leg. Come back to the minus face. A path that goes all the way round and returns is called a closed circuit.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 138,
+     "items": [
+      [
+       "fill",
+       "M86.0 42V34C86.0 17 104.0 17 104.0 34V42Z"
+      ],
+      [
+       "cut",
+       "M90.0 42L90.0 50"
+      ],
+      [
+       "cut",
+       "M100.0 42L100.0 58"
+      ],
+      [
+       "paper",
+       "M65 96h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 101h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 58L90.0 58L90.0 50"
+      ],
+      [
+       "cut",
+       "M100.0 58L170 58L170 106L129 106"
+      ],
+      [
+       "cut",
+       "M65 106L20 106L20 58"
+      ]
+     ],
+     "text": [
+      [
+       95.0,
+       12,
+       "LED"
+      ],
+      [
+       126.0,
+       54,
+       "long +"
+      ],
+      [
+       62.0,
+       46,
+       "short −"
+      ],
+      [
+       116,
+       110,
+       "+"
+      ],
+      [
+       74,
+       110,
+       "−"
+      ],
+      [
+       95,
+       131,
+       "coin cell"
+      ]
+     ]
+    }
    },
    {
-    "t": "A coin cell is dangerous if swallowed. Keep it away from babies and small children, and from pets, and put it away when you finish."
+    "t": "Fold the legs flat against the cell, each on its own face. Wrap a piece of tape around the cell and the legs, so that the legs press firmly. The LED will glow for many hours. A coin cell can push only a small amount of electricity, so a red LED needs no extra part for a short test like this. Do not try this with two AA cells. They push much more, and the LED would then need a resistor of about 100 ohms. A resistor is a small part that limits the electricity.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 104,
+     "items": [
+      [
+       "soft",
+       "M60 60h70v14h-70Z"
+      ],
+      [
+       "fill",
+       "M85 32V24C85 6 105 6 105 24V32Z"
+      ],
+      [
+       "cut",
+       "M90 32L90 60"
+      ],
+      [
+       "cut",
+       "M100 32L100 44L142 44L142 75L98 75"
+      ],
+      [
+       "paper",
+       "M110 36h12v46h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       34,
+       67,
+       "+ face"
+      ],
+      [
+       34,
+       83,
+       "− face"
+      ],
+      [
+       60,
+       40,
+       "long leg"
+      ],
+      [
+       152,
+       32,
+       "short leg"
+      ],
+      [
+       95,
+       10,
+       "LED"
+      ],
+      [
+       116,
+       96,
+       "tape"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "When you finish, peel off the tape. Put the LED and the cell in a small box. Keep the box where small children and pets cannot reach it."
    }
   ],
-  "after": "What is the smallest change that turns the light off? How long does your light keep glowing? Check every morning. Where in your home are there LEDs? Look at chargers, switches, the TV, the fridge.",
+  "after": "Now you can make a light glow and say why it glows. Electricity needs a closed loop, and an LED works only one way round. Try next: light a green LED and a red LED on two cells of the same kind. Which one looks brighter? Here is a question we cannot answer for you. How long will your LED keep glowing before it fades? Guess in hours, then check it and write down the time. Where in your home can you find LEDs?",
   "topics": [
    "sci.electricity"
   ],
@@ -136,118 +390,349 @@
  },
  {
   "id": "papercircuit",
-  "name": "A card that lights up",
+  "name": "Make a card with a glowing LED",
   "level": 1,
-  "idea": "Anything metal can be a wire. A circuit can be flat, made of foil on paper.",
-  "need": "a piece of card, kitchen foil, glue or tape, one LED, one 3-volt coin cell (CR2032), a paper clip or binder clip",
-  "about": "Turn the LED and coin cell into a glowing star, a firefly or a diya on a card you made yourself. The wires are strips of kitchen foil.",
+  "idea": "Any metal can be a wire. A strip of foil stuck to card carries electricity round a closed circuit, just as a copper wire does.",
+  "need": "A piece of thin card. Kitchen foil. Clear sticky tape. One 5 mm red LED (about 2 rupees). One 3 volt CR2032 coin cell (about 25 rupees). One binder clip (about 5 rupees) or a clothes peg. A pencil and scissors. Substitute: copper tape (about 150 rupees a roll) can replace the foil.",
+  "about": "You will make a card with a star or a diya that glows. The LED pokes through the card. Foil strips on the back carry electricity from a coin cell to the LED. Lift the foil flap and the light goes off. It takes about twenty minutes. A grown-up should make the pin holes.",
   "cover": {
    "k": "draw",
-   "w": 180,
-   "h": 112,
+   "w": 190,
+   "h": 108,
    "items": [
     [
      "paper",
-     "M10 10h160v90h-160Z"
-    ],
-    [
-     "cut",
-     "M50 80H30V30H120M136 30H150V80H74"
+     "M20 4h150v88h-150Z"
     ],
     [
      "soft",
-     "M50 80a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+     "M95 12L104 36L130 36L109 52L117 78L95 62L73 78L81 52L60 36L86 36Z"
     ],
     [
      "fill",
-     "M121 30a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+     "M89 50V44C89 34 101 34 101 44V50Z"
     ]
    ],
    "text": [
     [
-     62,
-     109,
-     "coin cell"
-    ],
-    [
-     128,
-     20,
-     "LED"
-    ],
-    [
-     90,
-     58,
-     "foil strips"
+     95,
+     106,
+     "the LED shows on the front"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Draw your picture on a piece of card. Choose the spot that will glow, and push the two legs of the LED through the card there. Bend the legs flat on the back, pointing away from each other."
+    "t": "Safety first. A coin cell must never go in your mouth, nose or ears. If anyone swallows one, tell a grown-up straight away. It is an emergency. The grown-up calls 112 or takes the child to a hospital at once. Never open a cell or heat it. A grown-up makes the pin holes, because a pin is sharp."
    },
    {
-    "t": "Cut two strips of foil as wide as your little finger. Glue them on the back of the card, as two paths: one from the long leg, one from the short leg, both leading to a corner. The strips must not touch each other.",
+    "t": "Draw a star or a diya on the front of the card. Choose the spot that will glow, near the middle. Ask a grown-up to make two small holes there with a pin, just wide enough apart for the LED's two legs. Push the legs through from the front, so that the dome shows on the front.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 112,
+     "w": 190,
+     "h": 108,
      "items": [
       [
        "paper",
-       "M10 10h160v90h-160Z"
-      ],
-      [
-       "cut",
-       "M50 80H30V30H120M136 30H150V80H74"
+       "M20 4h150v88h-150Z"
       ],
       [
        "soft",
-       "M50 80a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+       "M95 12L104 36L130 36L109 52L117 78L95 62L73 78L81 52L60 36L86 36Z"
       ],
       [
        "fill",
-       "M121 30a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+       "M89 50V44C89 34 101 34 101 44V50Z"
       ]
      ],
      "text": [
       [
-       62,
-       109,
-       "coin cell"
-      ],
-      [
-       128,
-       20,
-       "LED"
-      ],
-      [
-       90,
-       58,
-       "foil strips"
+       95,
+       106,
+       "the LED shows on the front"
       ]
      ]
     }
    },
    {
-    "t": "Tape each LED leg firmly onto its foil strip. The foil must touch the bare metal of the leg."
+    "t": "Turn the card over. With a pencil, write a plus sign beside the long leg and a minus sign beside the short leg. Bend the long leg to the left and the short leg to the right, flat against the card. The two legs must not touch each other."
    },
    {
-    "t": "End the long leg's strip in a patch where the coin cell will sit, plus face down on the foil. End the other strip beside it, long enough to fold over the top of the cell."
+    "t": "Draw the paths for the foil in pencil. The first path goes from the long leg, down the card and along the bottom to a circle the size of the cell. Draw that circle near the bottom edge. The second path goes from the short leg, along the top and down the right side. It stops a finger-width before the circle.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M10 6h170v92h-170Z"
+      ],
+      [
+       "cut",
+       "M58 30L36 30"
+      ],
+      [
+       "cut",
+       "M66 30L84 30"
+      ],
+      [
+       "dark",
+       "M56.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M64.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "thin",
+       "M38 30L38 76L86 76"
+      ],
+      [
+       "thin",
+       "M80 30L140 30L140 76L116 76"
+      ],
+      [
+       "fold",
+       "M86 76a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       20,
+       "+"
+      ],
+      [
+       78,
+       20,
+       "−"
+      ],
+      [
+       95,
+       114,
+       "pencil lines for the strips"
+      ]
+     ]
+    }
    },
    {
-    "t": "Lay the cell on the patch, fold the other strip over the top, and hold it with a clip. The star lights up. Take the cell out to turn it off.",
+    "t": "Cut two strips of foil, each as wide as your little finger. Make them long enough to cover your pencil paths. Smooth each strip flat with your thumb. Do not tear or crumple the foil, because a tear is a gap in the path."
+   },
+   {
+    "t": "Stick the first strip along its path, from the long leg to the circle. Use clear tape along both edges. Stick a small square of foil over the circle, touching the end of the strip. This is the patch where the cell will sit. Stick the second strip along its path, but leave its last 3 centimetres loose. The two strips must not touch each other anywhere.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M10 6h170v92h-170Z"
+      ],
+      [
+       "soft",
+       "M34 26h8v46h50v8h-58Z"
+      ],
+      [
+       "soft",
+       "M86 76a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "soft",
+       "M76 26h68v54h-28v-8h20v-38h-60Z"
+      ],
+      [
+       "cut",
+       "M58 30L36 30"
+      ],
+      [
+       "cut",
+       "M66 30L84 30"
+      ],
+      [
+       "dark",
+       "M56.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M64.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       20,
+       "+"
+      ],
+      [
+       78,
+       20,
+       "−"
+      ],
+      [
+       95,
+       114,
+       "strips, with a gap between"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Press each bent leg flat onto the foil. The long leg goes on the first strip. The short leg goes on the second strip. Cover each leg with a piece of clear tape, so that the bare metal presses on the foil.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M10 6h170v92h-170Z"
+      ],
+      [
+       "soft",
+       "M34 26h8v46h50v8h-58Z"
+      ],
+      [
+       "soft",
+       "M86 76a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "soft",
+       "M76 26h68v54h-28v-8h20v-38h-60Z"
+      ],
+      [
+       "cut",
+       "M58 30L36 30"
+      ],
+      [
+       "cut",
+       "M66 30L84 30"
+      ],
+      [
+       "dark",
+       "M56.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M64.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "paper",
+       "M34 24h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M74 24h12v12h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       18,
+       "tape"
+      ],
+      [
+       80,
+       18,
+       "tape"
+      ],
+      [
+       95,
+       114,
+       "tape holds each leg down"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now add the cell. Lay it on the patch with the plus face down. The face with the writing goes down. Fold the loose end of the second strip over the top of the cell and press it down. The LED glows. If it does not, press harder and check that no foil is torn. The loose end must touch only the top of the cell, and never the patch. Hold the flap down with a binder clip or a clothes peg on the edge of the card.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M10 6h170v92h-170Z"
+      ],
+      [
+       "soft",
+       "M34 26h8v46h50v8h-58Z"
+      ],
+      [
+       "soft",
+       "M86 76a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "paper",
+       "M89 76a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "soft",
+       "M76 26h68v54h-44v-8h36v-38h-60Z"
+      ],
+      [
+       "cut",
+       "M58 30L36 30"
+      ],
+      [
+       "cut",
+       "M66 30L84 30"
+      ],
+      [
+       "dark",
+       "M56.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "dark",
+       "M64.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "paper",
+       "M34 24h12v12h-12Z"
+      ],
+      [
+       "paper",
+       "M74 24h12v12h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       18,
+       "tape"
+      ],
+      [
+       80,
+       18,
+       "tape"
+      ],
+      [
+       95,
+       114,
+       "cell, + face down, flap on top"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test your card. Lift the flap and watch the LED. Press the flap down again. Then turn the cell over, with the plus face up, and press the flap on top. Write lit or dark for each try.",
     "pic": {
      "k": "cards",
      "c": [
-      "light on? ___",
-      "if not: are the legs the right way?",
-      "if not: is the foil torn or touching?"
+      "flap pressed down: ___",
+      "flap lifted: ___",
+      "cell turned over, flap down: ___"
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "When you finish, take the cell out. Keep it where small children and pets cannot reach it."
    }
   ],
-  "after": "Trace the path with your finger: where does the electricity go? If the light does not come on, there is a break somewhere. Finding the break is what engineers call debugging. Can you add a second LED? Keep the coin cell away from small children.",
+  "after": "You made a circuit from foil, an LED and a cell, with no wire at all. Follow the foil with your finger from the plus face of the cell back to the minus face. The path is one closed loop. If a light fails, there is a break somewhere. Finding the break is called debugging. Try next: change the flap so that the light comes on only while you press it, like a doorbell. Here is a question we cannot answer for you. Foil is thin. Does a very long foil strip make the light dimmer than a short one? Try it and see.",
   "topics": [
    "sci.electricity"
   ],
@@ -259,152 +744,458 @@
  },
  {
   "id": "switch",
-  "name": "Make a switch",
+  "name": "Make a switch from a paper clip",
   "level": 2,
-  "idea": "A switch is a gap in the circuit that you can close and open. Closed, the path is complete. Open, it is broken.",
-  "need": "one AA battery (1.5 volts), a small torch bulb (1.5 volts, about 10 rupees), three pieces of wire with bare ends, tape, a piece of card, two metal paper fasteners or drawing pins, one metal paper clip",
-  "about": "Every light, fan and bell has a switch. Inside each one is the same simple thing: two pieces of metal that touch or do not touch. Build one from a paper clip. Use only small batteries. Never use a wall socket.",
+  "idea": "A switch is a gap in a circuit that you can close and open. When it is closed, the path is complete and the bulb is on. When it is open, the path is broken and the bulb is off.",
+  "need": "A holder for two AA cells with a red and a black wire (about 20 rupees). Two AA cells (about 20 rupees). One 2.5 volt torch bulb (about 10 rupees). One spare wire (about 3 rupees). One metal paper clip. Two metal paper fasteners (about 2 rupees). A piece of thick card. Sticky tape. A grown-up strips about 1 centimetre of plastic off each wire end. Substitute: a small bulb holder (about 15 rupees) makes joining the bulb easier.",
+  "about": "You will make a switch, the same kind of part that is inside every torch, fan and bell. It is a paper clip that swings on a fastener and touches a second fastener. You will use it to turn a bulb on and off. It takes about fifteen minutes.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 100,
+   "h": 124,
    "items": [
     [
-     "cut",
-     "M30 76H16V24H76M94 24H174V76H130M100 76H74M100 76L126 62"
+     "paper",
+     "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
     ],
     [
-     "paper",
-     "M30 66h44v20h-44Z"
+     "thin",
+     "M51.5 39L54.5 31L60.5 31L63.5 39"
     ],
     [
      "dark",
-     "M74 72h4v8h-4Z"
+     "M108.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
     ],
     [
-     "fill",
-     "M76 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+     "dark",
+     "M152.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "paper",
+     "M110.5 31h44v6h-44Z"
+    ],
+    [
+     "paper",
+     "M65 82h60v20h-60Z"
+    ],
+    [
+     "dark",
+     "M125 87h4v10h-4Z"
+    ],
+    [
+     "cut",
+     "M20 34L46.5 34"
+    ],
+    [
+     "cut",
+     "M68.5 34L110.5 34"
+    ],
+    [
+     "cut",
+     "M154.5 34L170 34L170 92L129 92"
+    ],
+    [
+     "cut",
+     "M65 92L20 92L20 34"
     ]
    ],
    "text": [
     [
-     52,
-     96,
-     "battery"
-    ],
-    [
-     85,
-     10,
+     57.5,
+     18,
      "bulb"
     ],
     [
+     132.5,
+     54,
+     "closed"
+    ],
+    [
      116,
-     94,
-     "switch: open"
+     96,
+     "+"
+    ],
+    [
+     74,
+     96,
+     "−"
+    ],
+    [
+     95,
+     117,
+     "2 AA cells"
     ]
    ]
   },
   "steps": [
    {
-    "t": "First make the light work. Tape one wire to the flat end of the battery and one to the bump end. Touch one wire to the metal side of the bulb and the other to the tip at the bulb's base.",
-    "pic": {
-     "k": "draw",
-     "w": 170,
-     "h": 100,
-     "items": [
-      [
-       "cut",
-       "M30 76H16V24H76M94 24H154V76H74"
-      ],
-      [
-       "paper",
-       "M30 66h44v20h-44Z"
-      ],
-      [
-       "dark",
-       "M74 72h4v8h-4Z"
-      ],
-      [
-       "fill",
-       "M76 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
-      ]
-     ],
-     "text": [
-      [
-       52,
-       96,
-       "battery"
-      ],
-      [
-       85,
-       10,
-       "bulb"
-      ]
-     ]
-    }
+    "t": "Safety first. Use only the two AA cells for this. Never use a wall socket, a plug or a phone charger. Never join the red wire and the black wire straight to each other. The wires and the cells would get hot. Always keep the bulb in the path."
    },
    {
-    "t": "Push two paper fasteners through a piece of card, a paper clip's length apart. Hook the paper clip around one of them, so that the clip can swing to touch the other."
+    "t": "Put the two AA cells into the holder. Match the plus and minus marks on the cells to the marks in the holder. The red wire is the plus wire. The black wire is the minus wire."
    },
    {
-    "t": "Cut one of your wires in the middle. Wrap one cut end around each fastener, under the card."
-   },
-   {
-    "t": "Swing the paper clip so that it touches both fasteners. The path is complete and the bulb lights. Swing it away: the path is broken.",
+    "t": "Join the bulb. Tape the bare end of the black wire to the tip of the bulb, the small metal dot at the bottom. Tape the bare end of the spare wire to the metal side of the bulb, the part with ridges. The bare copper must touch the metal. The two wires must not touch each other.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 100,
+     "h": 112,
      "items": [
       [
-       "cut",
-       "M30 76H16V24H76M94 24H174V76H130M100 76H74M100 76L126 62"
+       "paper",
+       "M90 30a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+      ],
+      [
+       "thin",
+       "M101 40L105 27L115 27L119 40"
       ],
       [
        "paper",
-       "M30 66h44v20h-44Z"
+       "M96 50h28v18h-28Z"
+      ],
+      [
+       "thin",
+       "M96 56L124 56"
+      ],
+      [
+       "thin",
+       "M96 62L124 62"
       ],
       [
        "dark",
-       "M74 72h4v8h-4Z"
+       "M107 68h6v5h-6Z"
       ],
       [
-       "fill",
-       "M76 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "cut",
+       "M110 73L110 90L30 90"
+      ],
+      [
+       "cut",
+       "M96 59L30 59"
       ]
      ],
      "text": [
       [
+       160,
+       56,
+       "metal side"
+      ],
+      [
+       150,
+       80,
+       "tip"
+      ],
+      [
+       58,
        52,
-       96,
-       "battery"
+       "spare wire"
       ],
       [
-       85,
-       10,
-       "bulb"
-      ],
-      [
-       116,
-       94,
-       "switch: open"
+       70,
+       106,
+       "black wire to the tip"
       ]
      ]
     }
    },
    {
-    "t": "Draw your circuit and mark the path of the electricity with a finger, with the switch closed and then open.",
+    "t": "Test the loop. Touch the bare end of the red wire to the bare end of the spare wire. The bulb lights. Pull them apart and it goes out. These two free ends are a gap. Your switch will go in this gap.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "thin",
+       "M51.5 39L54.5 31L60.5 31L63.5 39"
+      ],
+      [
+       "dark",
+       "M118.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M142.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L46.5 34"
+      ],
+      [
+       "cut",
+       "M68.5 34L120.5 34"
+      ],
+      [
+       "cut",
+       "M144.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       18,
+       "bulb"
+      ],
+      [
+       132.5,
+       24,
+       "gap"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the switch base. Slide the loop end of a paper clip over the shaft of the first paper fastener. Push that fastener through the card. Push the second fastener through the card, about one paper clip away, so that the free end of the clip can rest on its head. Open the legs of both fasteners flat on the back of the card.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 94,
+     "items": [
+      [
+       "paper",
+       "M10 20h170v66h-170Z"
+      ],
+      [
+       "dark",
+       "M46 56a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "dark",
+       "M118 56a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "paper",
+       "M50 52h66a4 4 0 0 1 0 8h-66a4 4 0 0 1 0 -8Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       14,
+       "fastener 1"
+      ],
+      [
+       122,
+       14,
+       "fastener 2"
+      ],
+      [
+       86,
+       80,
+       "paper clip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Join the wires to the switch. On the back of the card, wrap the bare end of the red wire around the legs of the first fastener. Wrap the bare end of the spare wire around the legs of the second fastener. Tape each join down, but keep the bare copper touching the metal. Now the loop is complete except for the swing of the clip.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "thin",
+       "M51.5 39L54.5 31L60.5 31L63.5 39"
+      ],
+      [
+       "dark",
+       "M108.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M152.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M110.5 31L136.5 8L140.5 13L112.5 37Z"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L46.5 34"
+      ],
+      [
+       "cut",
+       "M68.5 34L110.5 34"
+      ],
+      [
+       "cut",
+       "M154.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       18,
+       "bulb"
+      ],
+      [
+       132.5,
+       54,
+       "open"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Switch on. Swing the paper clip so that its free end rests on the second fastener. The path is now complete, and the bulb lights.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "thin",
+       "M51.5 39L54.5 31L60.5 31L63.5 39"
+      ],
+      [
+       "dark",
+       "M108.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M152.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M110.5 31h44v6h-44Z"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L46.5 34"
+      ],
+      [
+       "cut",
+       "M68.5 34L110.5 34"
+      ],
+      [
+       "cut",
+       "M154.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       18,
+       "bulb"
+      ],
+      [
+       132.5,
+       54,
+       "closed"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Switch off. Swing the clip away. The path is broken, and the bulb goes out. Try it five times. Then write what you see.",
     "pic": {
      "k": "cards",
      "c": [
-      "switch closed: light ___",
-      "switch open: light ___"
+      "clip touching both fasteners: ___",
+      "clip swung away: ___"
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Draw your circuit on paper as a loop, with the holder, the bulb and the switch. Put a finger on the red wire. Follow the path all the way round with the switch closed. Then follow it with the switch open. Where does your finger have to stop?"
    }
   ],
-  "after": "Does it matter where in the loop the switch sits: before the bulb or after? Guess, then test. Can you make a switch that stays on only while you press, like a doorbell? Open an old broken torch with a grown-up and find the switch inside.",
+  "after": "Now you can build a switch and say what it does. It closes or opens the loop, so the electricity can or cannot go round. Try next: move the switch to the other side of the bulb. Guess first. Will it still work? Then test it. Here is a question to think about. A doorbell is on only while you press it. How would you change this switch to do the same?",
   "topics": [
    "sci.electricity"
   ],
@@ -416,136 +1207,365 @@
  },
  {
   "id": "conductors",
-  "name": "What lets electricity through?",
+  "name": "Test which things let electricity through",
   "level": 2,
-  "idea": "Some materials let electricity pass and some do not. The ones that do are called conductors, and the ones that do not are insulators.",
-  "need": "the battery, bulb and wires from the switch activity, and things to test: a steel spoon, a coin, a key, foil, a pencil sharpened at both ends, a rubber, a plastic scale, a leaf, cloth, paper, a glass of water, salt",
-  "about": "Your circuit can be a testing machine. Leave a gap, bridge the gap with a thing, and the bulb tells you whether electricity gets through. Use only small batteries. Never use a wall socket.",
+  "idea": "Some materials let electricity pass through them easily. They are called conductors. Others let almost none through. They are called insulators. In your tester, a lit bulb tells you that electricity went through the thing.",
+  "need": "A holder for two AA cells with wires (about 20 rupees). Two AA cells (about 20 rupees). One 2.5 volt torch bulb (about 10 rupees). One spare wire (about 3 rupees). Sticky tape. A grown-up strips about 1 centimetre off each wire end. Things to test: a steel spoon, a coin, a key, a piece of kitchen foil, a pencil sharpened at both ends, a rubber, a plastic scale, a dry leaf, a piece of cloth, a piece of paper and a glass of water. Substitute: build the tester from Make a switch and leave out the paper clip.",
+  "about": "You will build a tester. It is a bulb circuit with a gap in it. Put a thing across the gap. If the bulb lights, electricity went through the thing. You will test eleven things and write what happened. Then you will find out what the lit things have in common. It takes about twenty minutes.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 100,
+   "h": 124,
    "items": [
     [
+     "paper",
+     "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+    ],
+    [
+     "thin",
+     "M51.5 39L54.5 31L60.5 31L63.5 39"
+    ],
+    [
+     "paper",
+     "M106.5 28h52v12h-52Z"
+    ],
+    [
+     "dark",
+     "M110.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M150.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "paper",
+     "M65 82h60v20h-60Z"
+    ],
+    [
+     "dark",
+     "M125 87h4v10h-4Z"
+    ],
+    [
      "cut",
-     "M30 76H16V24H76M94 24H174V76H140M110 76H74"
+     "M20 34L46.5 34"
     ],
     [
-     "paper",
-     "M30 66h44v20h-44Z"
+     "cut",
+     "M68.5 34L112.5 34"
     ],
     [
-     "dark",
-     "M74 72h4v8h-4Z"
+     "cut",
+     "M152.5 34L170 34L170 92L129 92"
     ],
     [
-     "paper",
-     "M76 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
-    ],
-    [
-     "dark",
-     "M107 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
-    ],
-    [
-     "dark",
-     "M137 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+     "cut",
+     "M65 92L20 92L20 34"
     ]
    ],
    "text": [
     [
-     52,
-     96,
-     "battery"
-    ],
-    [
-     85,
-     10,
+     57.5,
+     18,
      "bulb"
     ],
     [
-     126,
-     94,
-     "test here"
+     132.5,
+     57,
+     "spoon"
+    ],
+    [
+     116,
+     96,
+     "+"
+    ],
+    [
+     74,
+     96,
+     "−"
+    ],
+    [
+     95,
+     117,
+     "2 AA cells"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Build the bulb circuit, but leave one gap with two free wire ends. Touch the two ends together to check that the bulb lights.",
+    "t": "Safety first. Use only the two AA cells for this. Never use a wall socket, a plug or a phone charger. Never join the red wire and the black wire straight to each other. The wires and the cells would get hot. Always keep the bulb in the path. Test only the things on your list. Never test anything that is plugged in, and never test your own body."
+   },
+   {
+    "t": "Put the two AA cells into the holder, matching the plus and minus marks. Tape the bare end of the black wire to the tip of the bulb, the small metal dot. Tape the bare end of the spare wire to the metal side of the bulb. Leave the bare ends of the red wire and the spare wire free. They make the gap.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 100,
+     "h": 124,
      "items": [
       [
+       "paper",
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "thin",
+       "M51.5 39L54.5 31L60.5 31L63.5 39"
+      ],
+      [
+       "dark",
+       "M118.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M142.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
        "cut",
-       "M30 76H16V24H76M94 24H174V76H140M110 76H74"
+       "M20 34L46.5 34"
       ],
       [
-       "paper",
-       "M30 66h44v20h-44Z"
+       "cut",
+       "M68.5 34L120.5 34"
       ],
       [
-       "dark",
-       "M74 72h4v8h-4Z"
+       "cut",
+       "M144.5 34L170 34L170 92L129 92"
       ],
       [
-       "paper",
-       "M76 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
-      ],
-      [
-       "dark",
-       "M107 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
-      ],
-      [
-       "dark",
-       "M137 76a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+       "cut",
+       "M65 92L20 92L20 34"
       ]
      ],
      "text": [
       [
-       52,
-       96,
-       "battery"
-      ],
-      [
-       85,
-       10,
+       57.5,
+       18,
        "bulb"
       ],
       [
-       126,
-       94,
-       "test here"
+       132.5,
+       24,
+       "gap"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
       ]
      ]
     }
    },
    {
-    "t": "Before testing each thing, guess: will the bulb light? Put your guesses in two piles."
+    "t": "Check the tester first. Touch the two free ends together. The bulb must light. If it does not, look for a loose join or a cell put in the wrong way. Then pull the ends apart."
    },
    {
-    "t": "Touch both wire ends to each thing, a little apart. Write what happens.",
+    "t": "Guess before you test. For each thing, write yes if you think the bulb will light. Write no if you think it will stay dark.",
     "pic": {
      "k": "cards",
      "c": [
-      "steel spoon: ___",
-      "coin: ___",
-      "plastic scale: ___",
-      "leaf: ___",
-      "pencil lead, both ends: ___"
+      "spoon: guess ___",
+      "coin: guess ___",
+      "key: guess ___",
+      "foil: guess ___",
+      "pencil: guess ___",
+      "rubber: guess ___",
+      "plastic: guess ___",
+      "leaf: guess ___",
+      "cloth: guess ___",
+      "paper: guess ___",
+      "water: guess ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Sort the things by what happened. What do all the things that lit the bulb have in common?"
+    "t": "Test the first thing. Put one free end on one part of the thing and the other free end on another part, a finger-width apart. Press the bare copper onto a bare surface. If the bulb lights, electricity went through. For the pencil, touch one end to each sharpened tip. For the water, dip the two bare ends in a thumb apart, and do not let them touch. If the bulb glows only a little, write dim.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "thin",
+       "M51.5 39L54.5 31L60.5 31L63.5 39"
+      ],
+      [
+       "paper",
+       "M106.5 28h52v12h-52Z"
+      ],
+      [
+       "dark",
+       "M110.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M150.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L46.5 34"
+      ],
+      [
+       "cut",
+       "M68.5 34L112.5 34"
+      ],
+      [
+       "cut",
+       "M152.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       18,
+       "bulb"
+      ],
+      [
+       132.5,
+       57,
+       "spoon"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
    },
    {
-    "t": "Look at your wires. Why is the metal inside covered in plastic? Why are the handles of an electrician's tools covered in rubber?"
+    "t": "Test all eleven things the same way. After each one, write lit, dim or dark.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "spoon: result ___",
+      "coin: result ___",
+      "key: result ___",
+      "foil: result ___",
+      "pencil: result ___",
+      "rubber: result ___",
+      "plastic: result ___",
+      "leaf: result ___",
+      "cloth: result ___",
+      "paper: result ___",
+      "water: result ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sort your results into two piles. One pile lit the bulb. The other stayed dark. What do the things in the lit pile have in common? Look at what they are made of. You will probably find that the metal things lit the bulb. Things that let electricity through are called conductors. Things that do not are called insulators.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "conductors: ___",
+      "insulators: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look at a wire. The inside is metal. The outside is plastic. The metal carries the electricity. The plastic keeps it inside, so it cannot touch your hand or another wire. An electrician's tools have rubber handles for the same reason.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 102,
+     "items": [
+      [
+       "paper",
+       "M26 46a34 34 0 1 0 68 0a34 34 0 1 0 -68 0"
+      ],
+      [
+       "soft",
+       "M44 46a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "thin",
+       "M76 46L110 30"
+      ],
+      [
+       "thin",
+       "M90 70L110 64"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       50,
+       "metal"
+      ],
+      [
+       60,
+       96,
+       "wire, end on"
+      ],
+      [
+       150,
+       28,
+       "metal inside:"
+      ],
+      [
+       150,
+       40,
+       "conductor"
+      ],
+      [
+       150,
+       62,
+       "plastic outside:"
+      ],
+      [
+       150,
+       74,
+       "insulator"
+      ]
+     ]
+    }
    }
   ],
-  "after": "The grey part of a pencil is graphite, which is not a metal, and yet it lets some electricity through. The bulb may glow only faintly or not at all: try a short pencil. Dip the two wire ends in salty water. The bulb stays dark, yet salt water does carry a little electricity, too little to light a bulb. So a dark bulb means not enough, not always none. Your own body carries electricity too: a small battery cannot push enough through you to feel, but a wall socket can push enough to kill.",
+  "after": "Now you can sort things into conductors and insulators, and say why a wire has plastic on it. Try next: test a short piece of pencil lead and then a long one. The grey lead is graphite. It is not a metal, yet it lets some electricity through. Does the bulb glow dimly? Here is a question we cannot answer for you. Salt water carries a tiny bit of electricity, but too little to light this bulb. So what does a dark bulb really tell you? It tells you not enough, and it may not mean none. How could you build a tester that can tell the difference? Never test anything that is plugged in.",
   "topics": [
    "sci.electricity",
    "sci.materials"
@@ -557,156 +1577,364 @@
  },
  {
   "id": "twolights",
-  "name": "Two lights, two ways",
+  "name": "Join two bulbs in a row and side by side",
   "level": 3,
-  "idea": "Two bulbs can share one path, or each can have a path of its own. The two ways behave very differently.",
-  "need": "two AA batteries in a holder (3 volts; a holder costs about 20 rupees), two torch bulbs of the same kind, marked 2.5 or 3 volts (a 1.5-volt bulb would burn out on two batteries), about six pieces of wire, tape",
-  "about": "There are two ways to join two bulbs to one battery. One way is how old strings of festival lights were wired. The other is how your home is wired. Build both and find out why. Use only small batteries. Never use a wall socket.",
+  "idea": "Two bulbs can share one path, one after the other. This is called a series circuit. Or each bulb can have its own path to the cells. This is called a parallel circuit. The two ways behave very differently.",
+  "need": "A holder for two AA cells with wires (about 20 rupees). Two AA cells (about 20 rupees). Two torch bulbs of the same kind, marked 2.5 volts (about 10 rupees each). Four short wires (about 10 rupees for a metre). Sticky tape. A grown-up strips about 1 centimetre off each wire end. Use two bulbs that match, so that the test is fair. A 1.5 volt bulb could burn out on two cells.",
+  "about": "You will light two bulbs from one set of cells in two ways, in a row and side by side. You will see which way makes the bulbs brighter and what happens when one bulb goes out. It takes about twenty-five minutes. The lights in your home are joined side by side.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 100,
+   "w": 190,
+   "h": 128,
    "items": [
     [
-     "cut",
-     "M30 76H16V24H56M74 24H116M134 24H184V76H74"
-    ],
-    [
      "paper",
-     "M30 66h44v20h-44Z"
+     "M10 44h20v38h-20Z"
     ],
     [
      "dark",
-     "M74 72h4v8h-4Z"
+     "M16 40h8v4h-8Z"
     ],
     [
-     "fill",
-     "M56 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+     "cut",
+     "M20 40L20 20L165 20"
     ],
     [
-     "fill",
-     "M116 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+     "cut",
+     "M20 82L20 104L165 104"
+    ],
+    [
+     "cut",
+     "M95 20L95 49"
+    ],
+    [
+     "cut",
+     "M95 71L95 104"
+    ],
+    [
+     "cut",
+     "M165 20L165 49"
+    ],
+    [
+     "cut",
+     "M165 71L165 104"
+    ],
+    [
+     "paper",
+     "M84 60a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+    ],
+    [
+     "paper",
+     "M154 60a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+    ],
+    [
+     "dark",
+     "M92.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M92.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M162.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M162.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
     ]
    ],
    "text": [
     [
-     52,
-     96,
-     "battery"
+     95,
+     64,
+     "A"
     ],
     [
-     95,
-     10,
-     "in a row"
+     165,
+     64,
+     "B"
+    ],
+    [
+     40,
+     56,
+     "+"
+    ],
+    [
+     40,
+     76,
+     "−"
+    ],
+    [
+     100,
+     14,
+     "red wire joins here: + rail"
+    ],
+    [
+     100,
+     120,
+     "black wire joins here: − rail"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Light one bulb with the battery holder and two wires. Notice how bright it is. This is your comparison."
+    "t": "Safety first. Use only the two AA cells for this. Never use a wall socket, a plug or a phone charger. Never join the red wire and the black wire straight to each other. The wires and the cells would get hot. Always keep the bulb in the path. Every wire from the cells must go to a bulb."
    },
    {
-    "t": "Join two bulbs in a row, so that the electricity must pass through one and then the other. This is called a series circuit. How bright are they?",
+    "t": "Light one bulb first. Tape the black wire to the tip of the bulb. Tape the red wire to the metal side of the bulb. The bulb lights. Look at how bright it is. This is your comparison.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 100,
+     "w": 190,
+     "h": 124,
      "items": [
       [
-       "cut",
-       "M30 76H16V24H56M74 24H116M134 24H184V76H74"
+       "paper",
+       "M84.0 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "thin",
+       "M89.0 39L92.0 31L98.0 31L101.0 39"
       ],
       [
        "paper",
-       "M30 66h44v20h-44Z"
+       "M65 82h60v20h-60Z"
       ],
       [
        "dark",
-       "M74 72h4v8h-4Z"
+       "M125 87h4v10h-4Z"
       ],
       [
-       "fill",
-       "M56 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "cut",
+       "M20 34L84.0 34"
       ],
       [
-       "fill",
-       "M116 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "cut",
+       "M106.0 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
       ]
      ],
      "text": [
       [
-       52,
+       95.0,
+       18,
+       "bulb"
+      ],
+      [
+       116,
        96,
-       "battery"
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
       ],
       [
        95,
-       10,
-       "in a row"
+       117,
+       "2 AA cells"
       ]
      ]
     }
    },
    {
-    "t": "Unscrew or disconnect one bulb. What happens to the other one? Why?"
-   },
-   {
-    "t": "Now give each bulb its own path from the battery and back. This is called a parallel circuit. How bright are they?",
+    "t": "Now join two bulbs in a row. This is called a series circuit. Tape the red wire to the metal side of bulb A. Tape a short wire from the tip of bulb A to the metal side of bulb B. Tape the black wire to the tip of bulb B. The electricity must pass through A and then through B.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 110,
+     "w": 190,
+     "h": 124,
      "items": [
       [
-       "cut",
-       "M30 86H16V24H86M104 24H184V86H74M40 24V54H86M104 54H160V24"
+       "paper",
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
       ],
       [
        "paper",
-       "M30 76h44v20h-44Z"
+       "M121.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
       ],
       [
        "dark",
-       "M74 82h4v8h-4Z"
+       "M125 87h4v10h-4Z"
       ],
       [
-       "fill",
-       "M86 24a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "cut",
+       "M20 34L46.5 34"
       ],
       [
-       "fill",
-       "M86 54a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "cut",
+       "M68.5 34L121.5 34"
+      ],
+      [
+       "cut",
+       "M143.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
       ]
      ],
      "text": [
       [
-       52,
-       106,
-       "battery"
+       57.5,
+       38,
+       "B"
+      ],
+      [
+       132.5,
+       38,
+       "A"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
       ],
       [
        95,
-       8,
-       "side by side"
+       117,
+       "2 AA cells"
       ]
      ]
     }
    },
    {
-    "t": "Disconnect one bulb again. What happens to the other one this time?",
+    "t": "How bright are the two bulbs, compared with the single bulb? Write bright or dim. Then lift the wire off bulb B. What does bulb A do? Put the wire back. Write what happened.",
     "pic": {
      "k": "cards",
      "c": [
-      "in a row: brightness ___",
-      "in a row, one removed: ___",
-      "side by side: brightness ___",
-      "side by side, one removed: ___"
+      "series, both bulbs: ___",
+      "series, bulb B lifted off: A is ___"
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Take it apart. Now give each bulb its own path. Twist the bare end of the red wire together with the bare ends of two short wires. Tape the other end of each short wire to the metal side of a bulb. Twist the bare end of the black wire together with two more short wires. Tape the other end of each of these to the tip of a bulb. Tape the twisted joins tight. This is called a parallel circuit.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 128,
+     "items": [
+      [
+       "paper",
+       "M10 44h20v38h-20Z"
+      ],
+      [
+       "dark",
+       "M16 40h8v4h-8Z"
+      ],
+      [
+       "cut",
+       "M20 40L20 20L165 20"
+      ],
+      [
+       "cut",
+       "M20 82L20 104L165 104"
+      ],
+      [
+       "cut",
+       "M95 20L95 49"
+      ],
+      [
+       "cut",
+       "M95 71L95 104"
+      ],
+      [
+       "cut",
+       "M165 20L165 49"
+      ],
+      [
+       "cut",
+       "M165 71L165 104"
+      ],
+      [
+       "paper",
+       "M84 60a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "paper",
+       "M154 60a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+      ],
+      [
+       "dark",
+       "M92.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M92.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M162.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M162.5 104a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       64,
+       "A"
+      ],
+      [
+       165,
+       64,
+       "B"
+      ],
+      [
+       40,
+       56,
+       "+"
+      ],
+      [
+       40,
+       76,
+       "−"
+      ],
+      [
+       100,
+       14,
+       "red wire joins here: + rail"
+      ],
+      [
+       100,
+       120,
+       "black wire joins here: − rail"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "How bright are the two bulbs now, compared with the single bulb? Write bright or dim. Then lift one bulb's wire off. What does the other bulb do? Put the wire back. Write what happened.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "parallel, both bulbs: ___",
+      "parallel, bulb B lifted off: A is ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look at all your answers. Which way keeps one bulb alight when the other goes out? Which way gives brighter bulbs? In a series circuit the two bulbs share the push of the cells. In a parallel circuit each bulb gets the full push."
    }
   ],
-  "after": "Which way is your home wired? Think about what happens when one tube light fuses. In old strings of festival lights, one dead bulb made the whole string go dark. Why? Which way do you think empties the battery faster? How could you test that fairly?",
+  "after": "Now you can wire a series circuit and a parallel circuit, and say how they differ. The lights in your home are joined side by side, so one dead tube light does not put out the others. In old festival light strings the bulbs were joined in a row, so one dead bulb made the whole string go dark. Never touch house wiring. Try next: add a third bulb each way and see what changes. Here is a question to test. Which way empties the cells faster? How could you test it fairly?",
   "topics": [
    "sci.electricity"
   ],
@@ -718,115 +1946,272 @@
  },
  {
   "id": "electromagnet",
-  "name": "A magnet you can switch off",
+  "name": "Make a nail into a magnet you can switch off",
   "level": 3,
-  "idea": "Electricity flowing through a wire makes magnetism. Wind the wire into a coil around iron and you have a magnet that works only while the electricity flows.",
-  "need": "a long iron nail, about one metre of thin insulated copper wire (ask for enamelled copper wire or bell wire), one AA battery, tape, paper clips or pins, sandpaper",
-  "about": "A scrapyard crane lifts a car with a magnet and then drops it by switching the magnet off. Make a small magnet that does the same with paper clips. Use only small batteries. Never use a wall socket.",
+  "idea": "Electricity flowing through a wire makes magnetism. A coil of wire around an iron nail makes it much stronger. When the electricity stops, the nail loses almost all of its magnetism.",
+  "need": "One iron nail about 10 cm long (about 5 rupees, and a fridge magnet should stick to it). About 3 metres of thin enamelled copper wire (about 30 rupees, from a shop that repairs fans and motors). One new AA cell (about 10 rupees). About twenty small steel paper clips. Sticky tape. A piece of sandpaper. Substitute: plastic-coated wire works too, but a grown-up must strip its ends.",
+  "about": "A scrapyard crane lifts a car with a big magnet and drops it by switching the magnet off. You will make a small magnet that does the same with paper clips. You will wind a coil of wire around a nail, join it to one AA cell, and count the clips it lifts. It takes about twenty-five minutes.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 100,
+   "h": 120,
    "items": [
     [
-     "dark",
-     "M40 22h120v8h-120Z"
-    ],
-    [
-     "cut",
-     "M56 18V34M66 18V34M76 18V34M86 18V34M96 18V34M106 18V34M116 18V34M126 18V34M136 18V34M146 18V34"
-    ],
-    [
-     "cut",
-     "M56 34V70H74M146 34V70H122"
+     "paper",
+     "M26 52h6v16h-6Z"
     ],
     [
      "paper",
-     "M74 60h44v20h-44Z"
+     "M32 56h118v8h-118Z"
+    ],
+    [
+     "paper",
+     "M150 56L164 60L150 64Z"
+    ],
+    [
+     "cut",
+     "M52.0 44L57.4 76L62.9 44L68.3 76L73.7 44L79.1 76L84.6 44L90.0 76L95.4 44L100.9 76L106.3 44L111.7 76L117.1 44L122.6 76L128.0 44"
+    ],
+    [
+     "paper",
+     "M66 2h56v16h-56Z"
     ],
     [
      "dark",
-     "M118 66h4v8h-4Z"
+     "M122 6h4v8h-4Z"
+    ],
+    [
+     "cut",
+     "M66 10L52.0 10L52.0 44"
+    ],
+    [
+     "cut",
+     "M126 10L128.0 10L128.0 44"
+    ],
+    [
+     "paper",
+     "M154 66h8v10h-8Z"
+    ],
+    [
+     "paper",
+     "M154 78h8v10h-8Z"
+    ],
+    [
+     "paper",
+     "M154 90h8v10h-8Z"
     ]
    ],
    "text": [
     [
-     100,
-     12,
-     "wire wound on an iron nail"
+     116,
+     15,
+     "+"
     ],
     [
-     98,
+     74,
+     15,
+     "−"
+    ],
+    [
+     146,
+     14,
+     "AA cell"
+    ],
+    [
+     30,
      96,
-     "battery"
+     "nail"
+    ],
+    [
+     90,
+     96,
+     "coil, 50 turns"
+    ],
+    [
+     128,
+     114,
+     "clips on the point"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Leave a hand's length of wire free, then wind the wire tightly around the nail, turn beside turn, all in the same direction. Count the turns: aim for fifty. Leave another hand's length free at the end.",
+    "t": "Safety first. This circuit is different from the others. The coil is just a wire, so a lot of electricity flows and the cell and wire warm up fast. Use one new AA cell only. Join it for five seconds at a time and then rest for a minute. If anything feels hot, let go. Never use a coin cell, a phone battery, a wall socket or a charger. A grown-up should stay with you."
+   },
+   {
+    "t": "Wind the coil. Leave 15 centimetres of wire free at the start. Wind the wire around the nail in tight turns, each beside the last, all in one direction. Count every turn aloud, and make fifty. Leave 15 centimetres free at the end. Tape the coil so that it does not unwind.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 100,
+     "h": 120,
      "items": [
       [
-       "dark",
-       "M40 22h120v8h-120Z"
-      ],
-      [
-       "cut",
-       "M56 18V34M66 18V34M76 18V34M86 18V34M96 18V34M106 18V34M116 18V34M126 18V34M136 18V34M146 18V34"
-      ],
-      [
-       "cut",
-       "M56 34V70H74M146 34V70H122"
+       "paper",
+       "M26 52h6v16h-6Z"
       ],
       [
        "paper",
-       "M74 60h44v20h-44Z"
+       "M32 56h118v8h-118Z"
+      ],
+      [
+       "paper",
+       "M150 56L164 60L150 64Z"
+      ],
+      [
+       "cut",
+       "M52.0 44L57.4 76L62.9 44L68.3 76L73.7 44L79.1 76L84.6 44L90.0 76L95.4 44L100.9 76L106.3 44L111.7 76L117.1 44L122.6 76L128.0 44"
+      ],
+      [
+       "paper",
+       "M66 2h56v16h-56Z"
       ],
       [
        "dark",
-       "M118 66h4v8h-4Z"
+       "M122 6h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M66 10L52.0 10L52.0 44"
+      ],
+      [
+       "cut",
+       "M126 10L128.0 10L128.0 44"
       ]
      ],
      "text": [
       [
-       100,
-       12,
-       "wire wound on an iron nail"
+       116,
+       15,
+       "+"
       ],
       [
-       98,
+       74,
+       15,
+       "−"
+      ],
+      [
+       146,
+       14,
+       "AA cell"
+      ],
+      [
+       30,
        96,
-       "battery"
+       "nail"
+      ],
+      [
+       90,
+       96,
+       "coil, 50 turns"
       ]
      ]
     }
    },
    {
-    "t": "Rub the last centimetre of each wire end with sandpaper until the bare copper shines."
+    "t": "Enamel is a thin paint on the wire, and it does not let electricity through. Rub the last 2 centimetres of each wire end with sandpaper until the copper shines."
    },
    {
-    "t": "Touch the nail to a pile of paper clips. Nothing happens. Now hold one wire end on each end of the battery, and touch the nail to the clips again."
+    "t": "First test the nail alone. Touch it to a pile of paper clips and lift it. Nothing sticks. The nail is not a magnet yet."
    },
    {
-    "t": "Count how many clips the nail lifts. Then take one wire off the battery. What happens to the clips?",
+    "t": "Now join the cell. Tape one wire end to the flat end of the cell, the minus end. Touch the nail to the clips. Then press the other wire end on the bump end of the cell, the plus end, and keep it there for five seconds. Lift the nail while the wire is on.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M26 52h6v16h-6Z"
+      ],
+      [
+       "paper",
+       "M32 56h118v8h-118Z"
+      ],
+      [
+       "paper",
+       "M150 56L164 60L150 64Z"
+      ],
+      [
+       "cut",
+       "M52.0 44L57.4 76L62.9 44L68.3 76L73.7 44L79.1 76L84.6 44L90.0 76L95.4 44L100.9 76L106.3 44L111.7 76L117.1 44L122.6 76L128.0 44"
+      ],
+      [
+       "paper",
+       "M66 2h56v16h-56Z"
+      ],
+      [
+       "dark",
+       "M122 6h4v8h-4Z"
+      ],
+      [
+       "cut",
+       "M66 10L52.0 10L52.0 44"
+      ],
+      [
+       "cut",
+       "M126 10L128.0 10L128.0 44"
+      ],
+      [
+       "paper",
+       "M154 66h8v10h-8Z"
+      ],
+      [
+       "paper",
+       "M154 78h8v10h-8Z"
+      ],
+      [
+       "paper",
+       "M154 90h8v10h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       116,
+       15,
+       "+"
+      ],
+      [
+       74,
+       15,
+       "−"
+      ],
+      [
+       146,
+       14,
+       "AA cell"
+      ],
+      [
+       30,
+       96,
+       "nail"
+      ],
+      [
+       90,
+       96,
+       "coil, 50 turns"
+      ],
+      [
+       128,
+       114,
+       "clips on the point"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count the clips the nail lifts, and write the number. Now lift the second wire off the cell. What happens to the clips? Write that too.",
     "pic": {
      "k": "cards",
      "c": [
-      "connected: lifts ___ clips",
-      "disconnected: ___"
+      "50 turns, wire on the cell: ___ clips",
+      "wire lifted off the cell: ___ clips"
      ],
      "wide": 1
     }
    },
    {
-    "t": "The wire and battery get warm quickly. Connect for no more than ten seconds at a time, then rest. If anything feels hot, let go."
-   },
-   {
-    "t": "Run a fair test. Wind only twenty-five turns and count the clips. Then fifty. Then a hundred if your wire allows.",
+    "t": "Run a fair test. Change only the number of turns. Unwind half of the coil to leave 25 turns, and count the clips. Then use 50 turns again. Then wind on more wire to make 100 turns, if your wire is long enough. Use the same nail, the same cell and the same clips each time. Rest for a minute between tests.",
     "pic": {
      "k": "cards",
      "c": [
@@ -838,7 +2223,7 @@
     }
    }
   ],
-  "after": "What do your numbers say about turns and strength? Does the magnet work with a pencil in place of the nail? Bring a compass near the coil and switch on. Hans Christian Oersted noticed that same twitch of a compass needle in 1820, and it led to every motor and generator on Earth. Where are the electromagnets in your home? Hint: a doorbell, a fan, a speaker.",
+  "after": "Now you can make a magnet that switches on and off, and say why. Electricity flowing through a coil makes magnetism, and the iron nail makes it stronger. Try next: bring a small compass near the coil and switch on. Hans Christian Oersted saw a compass needle twitch near a wire in 1820, and it led to motors and generators. Here is a question for your numbers. Does doubling the turns double the clips? The cell gets weaker as it works. What would you change to make the test fairer? Where are the electromagnets in your home? Think of a doorbell, a fan and a speaker.",
   "topics": [
    "sci.magnets",
    "sci.electricity"
@@ -850,146 +2235,405 @@
  },
  {
   "id": "motorfan",
-  "name": "A fan from a motor",
+  "name": "Make a hand fan driven by a motor",
   "level": 4,
-  "idea": "A motor turns electricity into spinning. Inside are magnets and a coil, the same parts as your electromagnet.",
-  "need": "a small toy motor (1.5 to 3 volts, about 40 rupees, or from a broken toy), two AA batteries in a holder, wires, your paper clip switch, a plastic bottle cap, stiff card or a cut plastic bottle, glue, a small box",
-  "about": "Build a working hand fan, with a switch, blades you designed and a body to hold everything. Then improve the blades by testing. Use only small batteries. Never use a wall socket.",
+  "idea": "A motor turns electricity into spinning. Inside it, a coil of wire becomes an electromagnet and is pushed round by fixed magnets. These are the same two ideas as in your nail magnet.",
+  "need": "A small toy motor for 1.5 to 3 volts (about 40 rupees, or take one from a broken toy). A holder for two AA cells with wires (about 20 rupees) and two AA cells. Your paper clip switch from Make a switch. Two spare wires. One plastic bottle cap. Stiff card from an old cereal box. Glue. Sticky tape. A small box. A strip of tissue paper. A grown-up makes the hole in the cap.",
+  "about": "You will build a working hand fan. It has a motor, a switch, a battery holder and blades that you make yourself. Then you will test your blades and improve them. It takes about forty minutes.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 100,
+   "h": 130,
    "items": [
     [
-     "cut",
-     "M30 76H16V24H78M112 24H174V76H130M100 76H74M100 76L126 62"
+     "paper",
+     "M40 40h130v56h-130Z"
     ],
     [
      "paper",
-     "M30 66h44v20h-44Z"
+     "M22 52h24v22h-24Z"
     ],
     [
      "dark",
-     "M74 72h4v8h-4Z"
+     "M14 60h8v6h-8Z"
     ],
     [
      "paper",
-     "M78 14h34v20h-34Z"
+     "M8 44h6v38h-6Z"
     ],
     [
-     "thin",
-     "M95 14V4"
+     "paper",
+     "M60 50h50v24h-50Z"
     ],
     [
-     "soft",
-     "M95 4C80 -6 70 6 95 4C110 14 120 2 95 4Z"
+     "dark",
+     "M110 58h4v8h-4Z"
+    ],
+    [
+     "dark",
+     "M131 84a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "dark",
+     "M149 84a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "paper",
+     "M134 84L148 72L151 75L137 87Z"
+    ],
+    [
+     "cut",
+     "M114 62L124 62L124 84L131 84"
+    ],
+    [
+     "cut",
+     "M155 84L160 84L160 46L34 46L34 52"
+    ],
+    [
+     "cut",
+     "M34 74L34 88L56 88L56 62L60 62"
     ]
    ],
    "text": [
     [
-     52,
-     96,
-     "battery"
+     30,
+     108,
+     "motor + fan"
     ],
     [
-     95,
-     46,
-     "motor"
+     85,
+     36,
+     "2 AA holder"
     ],
     [
-     124,
-     94,
+     148,
+     108,
      "switch"
+    ],
+    [
+     100,
+     124,
+     "parts taped on a small box"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Join the motor to the battery holder with two wires. The shaft spins. Swap the two wires on the battery. Which way does the shaft spin now?",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "wires one way: spins ___",
-      "wires swapped: spins ___"
-     ],
-     "wide": 1
-    }
+    "t": "Safety first. Use only the two AA cells. Never connect anything to a wall socket or a charger. Never hold the shaft still while the motor is joined to the cells, because it gets hot. Keep fingers, hair and dupattas away from the blades. A grown-up makes the hole in the bottle cap."
    },
    {
-    "t": "Add your switch into the loop, so that you can turn the motor on and off.",
+    "t": "Join the motor to the holder. Twist the bare end of the red wire around one motor wire. Twist the black wire around the other. Tape the joins. Stick a small flag of tape on the motor shaft, so that you can see it turn. The shaft spins. Look at it from the front. Is it turning clockwise or anticlockwise?",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 100,
+     "h": 124,
      "items": [
       [
-       "cut",
-       "M30 76H16V24H78M112 24H174V76H130M100 76H74M100 76L126 62"
-      ],
-      [
        "paper",
-       "M30 66h44v20h-44Z"
+       "M83.0 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
       ],
       [
        "dark",
-       "M74 72h4v8h-4Z"
+       "M93.5 17h3v5h-3Z"
       ],
       [
        "paper",
-       "M78 14h34v20h-34Z"
+       "M65 82h60v20h-60Z"
       ],
       [
-       "thin",
-       "M95 14V4"
+       "dark",
+       "M125 87h4v10h-4Z"
       ],
       [
-       "soft",
-       "M95 4C80 -6 70 6 95 4C110 14 120 2 95 4Z"
+       "cut",
+       "M20 34L83.0 34"
+      ],
+      [
+       "cut",
+       "M107.0 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
       ]
      ],
      "text": [
       [
-       52,
-       96,
-       "battery"
+       95.0,
+       38,
+       "M"
       ],
       [
-       95,
-       46,
+       95.0,
+       12,
        "motor"
       ],
       [
-       124,
-       94,
-       "switch"
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
       ]
      ]
     }
    },
    {
-    "t": "Make the blades. Ask a grown-up to make a small hole in the centre of a bottle cap, tight enough to grip the motor's shaft. Cut three or four blades from card and glue them to the cap, each tilted the same way."
-   },
-   {
-    "t": "Push the cap onto the shaft and switch on. Do you feel wind in front or behind? If it blows the wrong way, swap the wires."
-   },
-   {
-    "t": "Fix the motor, batteries and switch onto a small box so that you can hold the fan in one hand. Keep fingers and hair away from the blades."
-   },
-   {
-    "t": "Test the design. Hold a strip of tissue paper one hand-span away and see how far it lifts. Change one thing about the blades and test again.",
+    "t": "Swap the two wires on the motor. Swapping them sends the electricity round the other way. Which way does the shaft turn now? Write both answers.",
     "pic": {
      "k": "cards",
      "c": [
-      "3 flat blades: ___",
-      "3 tilted blades: ___",
-      "4 tilted blades: ___",
-      "longer blades: ___"
+      "wires as first joined: ___",
+      "wires swapped: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Add your switch. Take the red wire off the motor. Join it to the first fastener of your switch, and join a spare wire from the second fastener to the motor. Close the switch and the motor spins. Open it and the motor stops.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M45.5 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "dark",
+       "M56.0 17h3v5h-3Z"
+      ],
+      [
+       "dark",
+       "M108.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M152.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M110.5 31L136.5 8L140.5 13L112.5 37Z"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L45.5 34"
+      ],
+      [
+       "cut",
+       "M69.5 34L110.5 34"
+      ],
+      [
+       "cut",
+       "M154.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       38,
+       "M"
+      ],
+      [
+       57.5,
+       12,
+       "motor"
+      ],
+      [
+       132.5,
+       54,
+       "open"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the blades. Ask a grown-up to make a hole in the middle of the bottle cap, just small enough to grip the motor shaft. Cut four blades from card, each 3 centimetres wide and 5 centimetres long. Fold 1 centimetre at one end of each blade to make a tab. Glue the four tabs to the side of the cap, evenly spaced. Tilt every blade the same way, like the blades of a ceiling fan. Let the glue dry.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 118,
+     "items": [
+      [
+       "paper",
+       "M83 50a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "soft",
+       "M107.0 45.5L139.0 51.5L139.0 60.5L107.0 54.5Z"
+      ],
+      [
+       "soft",
+       "M99.5 62.0L93.5 94.0L84.5 94.0L90.5 62.0Z"
+      ],
+      [
+       "soft",
+       "M83.0 54.5L51.0 48.5L51.0 39.5L83.0 45.5Z"
+      ],
+      [
+       "soft",
+       "M90.5 38.0L96.5 6.0L105.5 6.0L99.5 38.0Z"
+      ],
+      [
+       "dark",
+       "M92.5 50a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "thin",
+       "M140 18L104 44"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       112,
+       "4 blades, all tilted the same way"
+      ],
+      [
+       150,
+       14,
+       "cap"
+      ],
+      [
+       95,
+       96,
+       ""
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Push the cap onto the shaft and switch on. Hold your hand in front of the fan, then behind it. Where do you feel the wind? If it blows the wrong way, swap the motor's two wires."
+   },
+   {
+    "t": "Tape the motor, the holder and the switch onto the small box, so that you can hold the fan in one hand. Check that the loop is still complete, from the red wire through the switch and the motor and back to the black wire.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 130,
+     "items": [
+      [
+       "paper",
+       "M40 40h130v56h-130Z"
+      ],
+      [
+       "paper",
+       "M22 52h24v22h-24Z"
+      ],
+      [
+       "dark",
+       "M14 60h8v6h-8Z"
+      ],
+      [
+       "paper",
+       "M8 44h6v38h-6Z"
+      ],
+      [
+       "paper",
+       "M60 50h50v24h-50Z"
+      ],
+      [
+       "dark",
+       "M110 58h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M131 84a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M149 84a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M134 84L148 72L151 75L137 87Z"
+      ],
+      [
+       "cut",
+       "M114 62L124 62L124 84L131 84"
+      ],
+      [
+       "cut",
+       "M155 84L160 84L160 46L34 46L34 52"
+      ],
+      [
+       "cut",
+       "M34 74L34 88L56 88L56 62L60 62"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       108,
+       "motor + fan"
+      ],
+      [
+       85,
+       36,
+       "2 AA holder"
+      ],
+      [
+       148,
+       108,
+       "switch"
+      ],
+      [
+       100,
+       124,
+       "parts taped on a small box"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test your design. Hold a strip of tissue paper one hand-span in front of the fan. Switch on, and measure how far the tissue lifts. Change one thing about the blades, for example the tilt or the number of blades. Test again and write both results.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "first blades: tissue lifts ___ cm",
+      "changed: ___, tissue lifts ___ cm"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Why do flat blades move almost no air? Look at a ceiling fan's blades from the side. Wind a thread around the motor's shaft and pull it fast while the motor's wires touch an LED's legs. You may see a flicker (if not, swap the legs): a motor run backwards makes electricity. That is how a wind turbine and a dam work.",
+  "after": "Now you can wire a motor, a switch and cells into a working fan, and test blades fairly. Try next: make six blades instead of four, and test again. Here is a question to think about. Why does a tilted blade push air along when a flat blade hardly moves it? Look at a ceiling fan from the side. For one more try, wind a thread round the motor shaft and pull it fast, while the motor wires touch the two legs of an LED. The LED may flicker, and if not, swap the legs. A motor that is turned by hand makes a little electricity. That is how a wind turbine works.",
   "topics": [
    "sci.electricity",
    "sci.magnets",
@@ -1002,163 +2646,325 @@
  },
  {
   "id": "steadyhand",
-  "name": "The steady hand game",
+  "name": "Make a steady hand buzzer game",
   "level": 4,
-  "idea": "A circuit can be closed by an accident as well as by a switch. A game can be built from a gap that the player must not close.",
-  "need": "two AA batteries in a holder, a small buzzer (3 volts, about 20 rupees) or a torch bulb, about half a metre of thick bare wire (a wire coat hanger with the paint sanded off, or thick copper wire), ordinary wire, tape, a block of thermocol or a cardboard box",
-  "about": "Move a wire loop along a twisting track without touching. One touch and the buzzer sounds. Build the game, then make it hard enough to challenge the grown-ups. Use only small batteries. Never use a wall socket.",
+  "idea": "A circuit can be closed by accident as well as by a switch. In this game the player must keep a gap open. One touch closes the gap and the buzzer sounds.",
+  "need": "A holder for two AA cells with wires (about 20 rupees) and two AA cells. A small 3 volt buzzer with a red and a black wire (about 20 rupees). About 60 centimetres of thick bare copper wire, or a wire coat hanger with the paint sanded off (about 20 rupees). Two spare wires. Sticky tape. A block of thermocol or a cardboard box. A grown-up cuts the thick wire. Substitute: a 2.5 volt torch bulb instead of the buzzer, joined in the same place.",
+  "about": "You will build a game. Bend a wavy wire track. Slide a wire ring along it without touching. If the ring touches the track, the buzzer sounds. Then make the game hard enough to challenge the grown-ups. It takes about thirty minutes.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 110,
+   "w": 190,
+   "h": 112,
    "items": [
     [
-     "cut",
-     "M30 86H16V40H40"
-    ],
-    [
-     "red",
-     "M40 40C60 0 80 80 100 40C120 0 140 80 160 40"
+     "soft",
+     "M10 76h170v16h-170Z"
     ],
     [
      "cut",
-     "M74 86H120M150 86H184V60"
-    ],
-    [
-     "paper",
-     "M120 76h30v20h-30Z"
+     "M24 76V54C24 54 34 28 50 28S68 54 84 54S100 28 116 28S132 54 148 54S166 54 166 54V76"
     ],
     [
      "cut",
-     "M184 60C176 60 176 48 184 48C192 48 192 60 184 60"
+     "M108 28a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
     ],
     [
-     "paper",
-     "M30 76h44v20h-44Z"
-    ],
-    [
-     "dark",
-     "M74 82h4v8h-4Z"
+     "cut",
+     "M123 23L150 8L182 8"
     ]
    ],
    "text": [
     [
-     52,
+     95,
      106,
-     "battery"
+     "track and wand"
     ],
     [
-     135,
-     106,
-     "buzzer"
-    ],
-    [
-     100,
-     10,
-     "bent bare wire"
-    ],
-    [
-     184,
-     40,
-     "loop"
+     160,
+     26,
+     "wand"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Bend the thick bare wire into a wavy track with a few hills. Push both ends into a thermocol block or through a box so that the track stands up."
+    "t": "Safety first. Use only the two AA cells. Never connect anything to a wall socket or a charger. The buzzer must always sit in the path between the cells and the wand. If the wand and track were joined straight to the cells with nothing between, the wires and cells would get hot. A grown-up cuts the thick wire, because its ends are sharp. Tape over every sharp end."
    },
    {
-    "t": "Make the wand. Bend the end of a short piece of thick bare wire into a loop the size of a coin, around the track, and close it. Tape the straight part as a handle."
-   },
-   {
-    "t": "Wire it up: one battery wire to one end of the track. The other battery wire to the buzzer. The buzzer's second wire to the wand.",
+    "t": "Make the track. Ask a grown-up to cut a piece of thick bare wire about 40 centimetres long. Bend it into a wavy shape with two or three hills. Leave a straight leg of 4 centimetres at each end. Push both legs into a block of thermocol, about 20 centimetres apart, so that the track stands up.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 110,
+     "w": 190,
+     "h": 112,
      "items": [
       [
-       "cut",
-       "M30 86H16V40H40"
-      ],
-      [
-       "red",
-       "M40 40C60 0 80 80 100 40C120 0 140 80 160 40"
+       "soft",
+       "M10 76h170v16h-170Z"
       ],
       [
        "cut",
-       "M74 86H120M150 86H184V60"
-      ],
-      [
-       "paper",
-       "M120 76h30v20h-30Z"
+       "M24 76V54C24 54 34 28 50 28S68 54 84 54S100 28 116 28S132 54 148 54S166 54 166 54V76"
       ],
       [
        "cut",
-       "M184 60C176 60 176 48 184 48C192 48 192 60 184 60"
+       "M108 28a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ],
       [
-       "paper",
-       "M30 76h44v20h-44Z"
-      ],
-      [
-       "dark",
-       "M74 82h4v8h-4Z"
+       "cut",
+       "M123 23L150 8L182 8"
       ]
      ],
      "text": [
       [
-       52,
+       95,
        106,
-       "battery"
+       "track and wand"
       ],
       [
-       135,
-       106,
-       "buzzer"
-      ],
-      [
-       100,
-       10,
-       "bent bare wire"
-      ],
-      [
-       184,
-       40,
-       "loop"
+       160,
+       26,
+       "wand"
       ]
      ]
     }
    },
    {
-    "t": "Test: touch the loop to the track. The buzzer sounds, because the touch completes the circuit. If it does not, try swapping the buzzer's two wires: many buzzers work one way round only."
+    "t": "Make the wand. Bend the end of a second piece of thick bare wire into a ring about the size of a coin. Hook the ring around the track, then twist the tip closed. The ring must slide freely along the track, with a small gap all round. Tape the straight part as a handle, and leave 3 centimetres of bare wire at the end."
    },
    {
-    "t": "Wrap tape around the first and last finger-width of the track, so that the wand can rest there in silence. Now play: from one end to the other without a sound.",
+    "t": "Wire it up. First, twist the bare end of the black wire from the holder around the foot of the track, and tape it tight. Second, twist the bare end of the red wire from the holder around the bare end of the buzzer's red wire. Third, twist the buzzer's black wire around the bare end of the wand's handle. When the ring is away from the track, there is a gap in the path.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M43.5 24h28v20h-28Z"
+      ],
+      [
+       "thin",
+       "M51.5 30L63.5 30"
+      ],
+      [
+       "thin",
+       "M51.5 37L63.5 37"
+      ],
+      [
+       "dark",
+       "M118.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M142.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L43.5 34"
+      ],
+      [
+       "cut",
+       "M71.5 34L120.5 34"
+      ],
+      [
+       "cut",
+       "M144.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       58,
+       "buzzer"
+      ],
+      [
+       132.5,
+       24,
+       "ring off track"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it. Touch the ring to the track. The buzzer sounds, because the touch closes the gap and the path is complete. If it stays silent, check every twisted join. Many buzzers work only one way round, so try swapping the buzzer's two wires.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 124,
+     "items": [
+      [
+       "paper",
+       "M43.5 24h28v20h-28Z"
+      ],
+      [
+       "thin",
+       "M51.5 30L63.5 30"
+      ],
+      [
+       "thin",
+       "M51.5 37L63.5 37"
+      ],
+      [
+       "paper",
+       "M106.5 28h52v12h-52Z"
+      ],
+      [
+       "dark",
+       "M110.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M150.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L43.5 34"
+      ],
+      [
+       "cut",
+       "M71.5 34L112.5 34"
+      ],
+      [
+       "cut",
+       "M152.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
+      ]
+     ],
+     "text": [
+      [
+       57.5,
+       58,
+       "buzzer"
+      ],
+      [
+       132.5,
+       57,
+       "ring touches track"
+      ],
+      [
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a quiet place to rest. Wrap tape around the first and last finger-width of the track, so that the ring can sit there without touching bare metal.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 128,
+     "items": [
+      [
+       "soft",
+       "M10 76h170v16h-170Z"
+      ],
+      [
+       "cut",
+       "M24 76V54C24 54 34 28 50 28S68 54 84 54S100 28 116 28S132 54 148 54S166 54 166 54V76"
+      ],
+      [
+       "paper",
+       "M18 52h14v22h-14Z"
+      ],
+      [
+       "paper",
+       "M158 52h14v22h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       25,
+       108,
+       "start"
+      ],
+      [
+       165,
+       108,
+       "end"
+      ],
+      [
+       95,
+       122,
+       "tape on both end posts"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play. Slide the ring along the track from one end to the other without a sound. Count how many times the buzzer sounds. Play three times and write the counts.",
     "pic": {
      "k": "cards",
      "c": [
-      "player: ___",
-      "touches: ___",
-      "time: ___"
+      "round 1 buzzes: ___",
+      "round 2 buzzes: ___",
+      "round 3 buzzes: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Improve the game. Make the loop smaller, or the track longer and more twisted. Add an LED that lights along with the buzzer.",
+    "t": "Make it harder. Bend more hills into the track, or use a smaller ring. Play again and write the new counts. Did the game get harder?",
     "pic": {
      "k": "cards",
      "c": [
-      "version 1: ___ touches",
-      "version 2, smaller loop: ___ touches"
+      "smaller ring, buzzes: ___",
+      "more hills, buzzes: ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Draw the circuit. Where is the switch in this game? What is it made of? How is this game like the conductor tester you built? Design a different game or alarm that uses a touch to close a circuit: a door that buzzes when opened, a quiz board that lights up at the right answer.",
+  "after": "Where is the switch in this game? It is the ring and the track. When they touch, the gap closes and the buzzer sounds. Now you can use a touch to close a circuit. Try next: design an alarm that buzzes when a door opens, or a quiz board that buzzes at the wrong answer. Here is a question to think about. How is this game like the conductor tester you built? What closes the gap in each one?",
   "topics": [
    "sci.electricity"
   ],
@@ -1170,139 +2976,298 @@
  },
  {
   "id": "torch",
-  "name": "A torch you can really use",
+  "name": "Design and build a torch for someone at home",
   "level": 5,
-  "idea": "Engineering is a loop: decide what is needed, plan, build, test, and improve. The first version is never the last.",
-  "need": "two AA batteries, a torch bulb marked 2.5 or 3 volts or a bright white LED, wires, foil, tape, card or a cardboard tube, your paper clip switch or a new design, scissors",
-  "about": "You know every part of a torch now: a battery, a light, a switch, a complete path. Design and build one that someone in your home would truly use in a power cut. Use only small batteries. Never use a wall socket.",
+  "idea": "Engineering is a loop of deciding what is needed, planning, building, testing and improving. The first version is never the last.",
+  "need": "A holder for two AA cells with wires (about 20 rupees) and two AA cells. One 2.5 volt torch bulb (about 10 rupees). Your paper clip switch from Make a switch, or a small slide switch (about 10 rupees). Wires. Kitchen foil. Sticky tape. Thin card or a card tube. Scissors. Substitute: a red LED (about 2 rupees) can replace the bulb, but it needs a resistor of about 100 ohms (about 1 rupee) in the loop. Without the resistor, an LED on two AA cells can burn out.",
+  "about": "You know every part of a torch now. There is a cell, a light, a switch and a complete path. You will design and build a torch that someone in your home would really use in a power cut. Then you will test it with that person and improve it. It takes about an hour. A torch is also safer than a candle.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 90,
+   "w": 190,
+   "h": 134,
    "items": [
     [
      "paper",
-     "M30 30h110v30h-110Z"
+     "M20 40h120v56h-120Z"
     ],
     [
-     "cut",
-     "M140 30L164 16V74L140 60"
-    ],
-    [
-     "fill",
-     "M143 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-    ],
-    [
-     "thin",
-     "M48 30V60M96 30V60"
+     "paper",
+     "M28 46h56v26h-56Z"
     ],
     [
      "dark",
-     "M70 24h20v6h-20Z"
+     "M84 55h4v8h-4Z"
+    ],
+    [
+     "paper",
+     "M119 56a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "soft",
+     "M138 46L170 26V86L138 66Z"
+    ],
+    [
+     "dark",
+     "M53.5 84a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "dark",
+     "M67.5 84a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+    ],
+    [
+     "paper",
+     "M56 84L68 72L71 75L59 87Z"
+    ],
+    [
+     "cut",
+     "M88 59L104 59L104 56L119 56"
+    ],
+    [
+     "cut",
+     "M128 65L128 84L70 84"
+    ],
+    [
+     "cut",
+     "M56 84L24 84L24 64L28 64"
     ]
    ],
    "text": [
     [
-     72,
-     50,
-     "batteries"
+     54,
+     34,
+     "2 AA holder"
     ],
     [
-     80,
-     16,
+     128,
+     34,
+     "bulb"
+    ],
+    [
+     165,
+     20,
+     "foil cone"
+    ],
+    [
+     63,
+     112,
      "switch"
     ],
     [
-     150,
-     86,
-     "bulb and shiny cone"
+     100,
+     128,
+     "card tube, wires inside"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask. Who is the torch for, and what will they do with it: read in bed, find the way to the bathroom, look under the cot? Write down three things the torch must do.",
+    "t": "Safety first. Use only AA cells. Never use a wall socket, a plug or a phone charger. Never use a candle or a flame to test your torch. A bulb gets warm, so keep it away from paper when it is on."
+   },
+   {
+    "t": "Ask. Who is the torch for, and what will they do with it? They may read in bed, walk to the bathroom, or look under the cot. Write down who it is for and three things the torch must do.",
     "pic": {
      "k": "cards",
      "c": [
-      "who is it for: ___",
-      "it must: ___",
-      "it must: ___",
-      "it must: ___"
+      "who is it for? ___",
+      "must do 1: ___",
+      "must do 2: ___",
+      "must do 3: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Plan. Draw the torch with every part labelled: where the batteries sit, how they touch each other, where the switch goes, how the wires run."
+    "t": "Plan. Draw the torch with every part labelled. Show where the cells sit, where the switch goes and how the wires run. Check your drawing. Is there a complete loop from the plus of the cells, through the switch and the bulb, and back to the minus?"
    },
    {
-    "t": "Build the circuit first, loose on the table, and make sure it lights. Then build the body around it: a tube of card for the batteries, tape to hold the contacts tight.",
+    "t": "Build the circuit loose on the table first. Join the holder, the bulb and the switch in one loop, as you did in Make a switch. Close the switch. The bulb must light before you build anything round it. If you use an LED, put the resistor in the loop, and join the long leg towards the red wire.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 90,
+     "w": 190,
+     "h": 124,
      "items": [
       [
        "paper",
-       "M30 30h110v30h-110Z"
-      ],
-      [
-       "cut",
-       "M140 30L164 16V74L140 60"
-      ],
-      [
-       "fill",
-       "M143 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+       "M46.5 34a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
       ],
       [
        "thin",
-       "M48 30V60M96 30V60"
+       "M51.5 39L54.5 31L60.5 31L63.5 39"
       ],
       [
        "dark",
-       "M70 24h20v6h-20Z"
+       "M108.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M152.0 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M110.5 31h44v6h-44Z"
+      ],
+      [
+       "paper",
+       "M65 82h60v20h-60Z"
+      ],
+      [
+       "dark",
+       "M125 87h4v10h-4Z"
+      ],
+      [
+       "cut",
+       "M20 34L46.5 34"
+      ],
+      [
+       "cut",
+       "M68.5 34L110.5 34"
+      ],
+      [
+       "cut",
+       "M154.5 34L170 34L170 92L129 92"
+      ],
+      [
+       "cut",
+       "M65 92L20 92L20 34"
       ]
      ],
      "text": [
       [
-       72,
-       50,
-       "batteries"
+       57.5,
+       18,
+       "bulb"
       ],
       [
-       80,
-       16,
-       "switch"
+       132.5,
+       54,
+       "closed"
       ],
       [
-       150,
-       86,
-       "bulb and shiny cone"
+       116,
+       96,
+       "+"
+      ],
+      [
+       74,
+       96,
+       "−"
+      ],
+      [
+       95,
+       117,
+       "2 AA cells"
       ]
      ]
     }
    },
    {
-    "t": "Add a cone of foil around the bulb. Test in a dark room with and without the cone: how far does the light reach?"
+    "t": "Build the body. Roll a tube of card that fits the holder, and tape it. Tape the holder inside. Put the bulb at the front end, pointing out. Tape the switch on the side of the tube, where a thumb can reach it. Tape every join tight. A loose join is the most common fault in anything electrical.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 134,
+     "items": [
+      [
+       "paper",
+       "M20 40h120v56h-120Z"
+      ],
+      [
+       "paper",
+       "M28 46h56v26h-56Z"
+      ],
+      [
+       "dark",
+       "M84 55h4v8h-4Z"
+      ],
+      [
+       "paper",
+       "M119 56a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "soft",
+       "M138 46L170 26V86L138 66Z"
+      ],
+      [
+       "dark",
+       "M53.5 84a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "dark",
+       "M67.5 84a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "paper",
+       "M56 84L68 72L71 75L59 87Z"
+      ],
+      [
+       "cut",
+       "M88 59L104 59L104 56L119 56"
+      ],
+      [
+       "cut",
+       "M128 65L128 84L70 84"
+      ],
+      [
+       "cut",
+       "M56 84L24 84L24 64L28 64"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       34,
+       "2 AA holder"
+      ],
+      [
+       128,
+       34,
+       "bulb"
+      ],
+      [
+       165,
+       20,
+       "foil cone"
+      ],
+      [
+       63,
+       112,
+       "switch"
+      ],
+      [
+       100,
+       128,
+       "card tube, wires inside"
+      ]
+     ]
+    }
    },
    {
-    "t": "Test the torch against your three needs. Then give it to the person you made it for. Watch them use it without helping. Where do they struggle?",
+    "t": "Add a cone. Line a cone of card with foil, shiny side in, and put it round the bulb. Test in a dark room, with and without the cone. Hold up a page of print. Move the torch away from the page until you can no longer read it. Measure that distance.",
     "pic": {
      "k": "cards",
      "c": [
-      "works well: ___",
-      "problem: ___",
-      "what I will change: ___"
+      "without cone, I can read to ___ cm",
+      "with cone, I can read to ___ cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Improve one thing, and test again. Engineers call each round a version. Write the number on your torch."
+    "t": "Test the torch against your three needs. Then give it to the person you made it for. Watch them use it, and do not help. Write what happens.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "they struggled with: ___",
+      "it did well at: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Improve one thing and test again. Engineers call each round a version. Write the version number on your torch."
    }
   ],
-  "after": "What was the hardest part: the circuit, or making everything hold together? Most real engineering is like that. Loose contacts are the most common fault in every electrical thing: how did you keep yours tight? What would you need to change to make the torch waterproof, or hands-free, or rechargeable?",
+  "after": "You made a torch for a real person and improved it. What was the hardest part, the circuit or making everything hold together? Most real engineering is like that. A loose contact is the most common fault in anything electrical. How did you keep yours tight? Try next: change the torch so that it hangs round the neck and leaves both hands free. Here is a question to think about. What would you need to change to make the torch waterproof, or rechargeable?",
   "topics": [
    "sci.electricity",
    "sci.making-things"
@@ -1314,133 +3279,251 @@
  },
  {
   "id": "solar",
-  "name": "Run it on sunlight",
+  "name": "Run a motor on sunlight",
   "level": 5,
-  "idea": "A solar panel turns light straight into electricity, with no moving parts and no fuel. How much it gives depends on how much light falls on it.",
-  "need": "a small solar panel (3 to 6 volts, about 100 to 150 rupees), your toy motor with a fan or a card disc on its shaft, or an LED, wires, a protractor, card, a sunny day",
-  "about": "India is building some of the largest solar parks on Earth, and lakhs of homes and farm pumps here already run on sunlight. Replace your batteries with a panel, and measure what the sun can do. Never join a panel to a wall socket or to house wiring.",
+  "idea": "A solar panel turns light straight into electricity, with no moving parts and no fuel. How much electricity it gives depends on how much light falls on it.",
+  "need": "A small solar panel for 3 to 6 volts with two wires (about 100 to 150 rupees). A small toy motor for 1.5 to 3 volts (about 40 rupees). A piece of card for a small disc. A marker pen. Sticky tape. A sunny day. Substitute: a motor taken from a broken toy.",
+  "about": "India is building some of the largest solar parks on Earth, and lakhs of homes and farm pumps here already run on sunlight. You will join a small solar panel straight to a motor, with no battery. Then you will test what the sun can do. It takes about thirty minutes on a sunny day.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 100,
+   "w": 190,
+   "h": 124,
    "items": [
     [
-     "dark",
-     "M20 22H90L80 52H10Z"
+     "paper",
+     "M35.5 30h44v28h-44Z"
     ],
     [
      "thin",
-     "M38 22L28 52M56 22L46 52M74 22L64 52"
+     "M50.5 30L50.5 58"
     ],
     [
-     "cut",
-     "M50 52V80H120M85 37H170V70"
+     "thin",
+     "M64.5 30L64.5 58"
+    ],
+    [
+     "thin",
+     "M35.5 44L79.5 44"
     ],
     [
      "paper",
-     "M120 70h36v20h-36Z"
+     "M120.5 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
     ],
     [
-     "thin",
-     "M170 70H156"
+     "dark",
+     "M131.0 27h3v5h-3Z"
     ],
     [
-     "thin",
-     "M126 8L100 20M134 16L104 30"
+     "cut",
+     "M20 44L35.5 44"
+    ],
+    [
+     "cut",
+     "M79.5 44L120.5 44"
+    ],
+    [
+     "cut",
+     "M144.5 44L170 44L170 100L20 100L20 44"
     ]
    ],
    "text": [
     [
-     50,
-     12,
+     57.5,
+     72,
      "solar panel"
     ],
     [
-     138,
-     98,
+     132.5,
+     48,
+     "M"
+    ],
+    [
+     132.5,
+     22,
      "motor"
     ],
     [
-     150,
-     10,
-     "sunlight"
+     30,
+     38,
+     "−"
+    ],
+    [
+     88,
+     38,
+     "+"
+    ],
+    [
+     95,
+     118,
+     "no battery: sunlight is the source"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Join the panel's two wires to the motor's two wires. Carry it into full sun. The motor spins with no battery at all.",
+    "t": "Safety first. Never look straight at the sun. Never join the panel to a wall socket, a charger or house wiring. Use only this small panel and motor. A grown-up should be near when you work in the open."
+   },
+   {
+    "t": "Join the panel to the motor. Twist the bare end of the panel's red wire around one motor wire. Twist the black wire around the other. Tape the joins. Carry it into full sun. The motor spins with no cell at all. If it does not, turn the panel to face the sun more squarely.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 100,
+     "w": 190,
+     "h": 124,
      "items": [
       [
-       "dark",
-       "M20 22H90L80 52H10Z"
+       "paper",
+       "M35.5 30h44v28h-44Z"
       ],
       [
        "thin",
-       "M38 22L28 52M56 22L46 52M74 22L64 52"
+       "M50.5 30L50.5 58"
       ],
       [
-       "cut",
-       "M50 52V80H120M85 37H170V70"
+       "thin",
+       "M64.5 30L64.5 58"
+      ],
+      [
+       "thin",
+       "M35.5 44L79.5 44"
       ],
       [
        "paper",
-       "M120 70h36v20h-36Z"
+       "M120.5 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
       ],
       [
-       "thin",
-       "M170 70H156"
+       "dark",
+       "M131.0 27h3v5h-3Z"
       ],
       [
-       "thin",
-       "M126 8L100 20M134 16L104 30"
+       "cut",
+       "M20 44L35.5 44"
+      ],
+      [
+       "cut",
+       "M79.5 44L120.5 44"
+      ],
+      [
+       "cut",
+       "M144.5 44L170 44L170 100L20 100L20 44"
       ]
      ],
      "text": [
       [
-       50,
-       12,
+       57.5,
+       72,
        "solar panel"
       ],
       [
-       138,
-       98,
+       132.5,
+       48,
+       "M"
+      ],
+      [
+       132.5,
+       22,
        "motor"
       ],
       [
-       150,
-       10,
-       "sunlight"
+       30,
+       38,
+       "−"
+      ],
+      [
+       88,
+       38,
+       "+"
+      ],
+      [
+       95,
+       118,
+       "no battery: sunlight is the source"
       ]
      ]
     }
    },
    {
-    "t": "Cover half the panel with your hand. Then all of it. Then let the shadow of one finger fall across it. What happens each time?"
+    "t": "Cut a small card disc and push it onto the motor shaft, or tape it on. Draw one thick dark mark on its edge. Now you can see how fast the motor turns. Use the words fast, slow or stopped."
    },
    {
-    "t": "Test the angle. Prop the panel flat, then tilted halfway, then facing the sun directly. Glue a card disc with one mark onto the motor shaft, so that you can judge the speed.",
+    "t": "Test the shade. Cover half of the panel with your hand. Then cover all of it. Then let the shadow of one finger fall across it. Write what the disc does each time.",
     "pic": {
      "k": "cards",
      "c": [
-      "flat: speed ___",
-      "tilted halfway: ___",
-      "facing the sun: ___",
-      "in shade: ___"
+      "half covered: ___",
+      "all covered: ___",
+      "shadow of one finger: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Test the time of day: morning, noon and late afternoon, each time with the panel facing the sun.",
+    "t": "Test the angle. Prop the panel flat on the ground, and write the speed of the disc. Tilt it halfway, and write the speed. Turn it to face the sun directly, and write the speed. Keep the panel in the same sunlight each time. Write each speed in the table on the next card.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 122,
+     "items": [
+      [
+       "thin",
+       "M8 100L182 100"
+      ],
+      [
+       "paper",
+       "M11 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "cut",
+       "M16.0 86.0L56.0 86.0"
+      ],
+      [
+       "thin",
+       "M30 22L36 86"
+      ],
+      [
+       "cut",
+       "M80.7 96.0L115.3 76.0"
+      ],
+      [
+       "thin",
+       "M30 22L98 86"
+      ],
+      [
+       "cut",
+       "M150.6 103.7L169.4 68.3"
+      ],
+      [
+       "thin",
+       "M30 22L160 86"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       116,
+       "flat"
+      ],
+      [
+       98,
+       116,
+       "tilted"
+      ],
+      [
+       160,
+       116,
+       "to the sun"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the time of day. Face the panel at the sun each time. Try in the morning, at noon and in the late afternoon. Write the speed of the disc.",
     "pic": {
      "k": "cards",
      "c": [
-      "morning: speed ___",
+      "flat: ___",
+      "tilted halfway: ___",
+      "faces the sun: ___",
+      "morning: ___",
       "noon: ___",
       "late afternoon: ___"
      ],
@@ -1448,13 +3531,13 @@
     }
    },
    {
-    "t": "Use what you found. Where on your home, and at what tilt, would a panel work best? Which way should it face? Draw it."
+    "t": "Use what you found. On your home, where would a panel work best, and at what tilt? Which way should it face? Draw it."
    },
    {
     "t": "Think about the night. A solar lamp needs something more than a panel and a light. What is missing, and what job does it do?"
    }
   ],
-  "after": "Why do solar panels on roofs in India usually face south? Dust on a panel is like the shadow of your hand: what does that mean for solar parks in the Thar desert, where water for washing is scarce? Solar panels need mined metals and must be dealt with when they wear out. What questions would you ask before calling any source of energy clean?",
+  "after": "Now you can run a motor on sunlight and test how light and angle change what a panel gives. A solar lamp needs a battery to store the electricity for the night. Why do solar panels on roofs in India usually face south? Dust on a panel is like the shadow of your hand. What does that mean for solar parks in the Thar desert, where water for washing is scarce? Panels need mined metals, and they must be dealt with when they wear out. What questions would you ask before calling any source of energy clean?",
   "topics": [
    "sci.energy",
    "sci.electricity",

@@ -1,11 +1,11 @@
 [
  {
   "id": "seedballs",
-  "name": "Seed balls",
+  "name": "Make seed balls from clay and compost",
   "level": 1,
-  "idea": "A seed wrapped in clay and compost is safe from birds, ants and sun until the rain comes. Then the seed has all that is needed to start.",
-  "need": "two handfuls of clay soil, one handful of compost or old cow dung manure, water, seeds of plants that grow wild near you (ask a gardener, a nursery or a grandparent), newspaper",
-  "about": "Throw a ball, grow a plant. People have wrapped seeds in clay for a very long time, and the Japanese farmer Masanobu Fukuoka made the method known across the world. In India, families and schools make seed balls before the monsoon.",
+  "idea": "A seed ball is a seed wrapped in clay and compost. The wrapping keeps the seed safe until rain comes. It does not always work. Many balls do not sprout, so make many.",
+  "need": "clay soil or red soil, compost, water, a bowl, seeds you can name (marigold, tulsi, methi, moong), old newspaper, a small pot with soil, a notebook",
+  "about": "You will make 20 small balls of clay and compost with seeds inside. You will test five of them in a pot, and sow the rest on your own land or waste land, with a grown-up's permission. A sown seed ball can sprout when rain wets the clay. It takes about 40 minutes, and the balls dry for two days. Masanobu Fukuoka, a farmer in Japan, made the method famous. Indian farmers have long kept and sown their own seeds, too.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -68,90 +68,270 @@
   },
   "steps": [
    {
-    "t": "Choose seeds of plants that belong where you live: neem, jamun, babool, bael, amaltas, local grasses, tulsi. Plants from far away can crowd out the ones who already live there.",
+    "t": "Pick seeds you can name. Use seeds from your own garden or from a seed shop. Never use seeds you do not know. Never put seeds or berries in your mouth. Choose seeds for the season you are in. The picture shows which seed suits which season.",
     "pic": {
      "k": "cards",
      "c": [
-      "my seeds: ___",
-      "do they grow wild here? ___"
+      "moong: start of the rains, all India",
+      "marigold: rains or cool months",
+      "tulsi: warm months with some rain",
+      "methi: October to February",
+      "south: rains also Oct to Dec"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Mix two handfuls of clay soil with one handful of compost. Add water a few drops at a time, until the mix feels like roti dough."
+    "t": "Mix two handfuls of clay soil and one handful of compost in a bowl. Take out stones. Add water one spoon at a time. Mix until it feels like soft roti dough. Test it: squeeze a pinch. It must hold its shape. If it cracks, add a little water. If it sticks to your hand, add dry soil.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 20H50Q50 44 30.0 44Q10 44 10 20Z"
+      ],
+      [
+       "soft",
+       "M16 20Q30 8 44 20"
+      ],
+      [
+       "paper",
+       "M68 20H108Q108 44 88.0 44Q68 44 68 20Z"
+      ],
+      [
+       "dark",
+       "M76 20Q88 10 100 20"
+      ],
+      [
+       "thin",
+       "M54 30H62M112 30H122"
+      ],
+      [
+       "soft",
+       "M133 30a17 17 0 1 0 34 0a17 17 0 1 0 -34 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       62,
+       "2 handfuls clay"
+      ],
+      [
+       88,
+       62,
+       "1 handful compost"
+      ],
+      [
+       150,
+       62,
+       "soft dough"
+      ]
+     ]
+    }
    },
    {
-    "t": "Pinch off a piece and roll it into a ball the size of a marble or a small lemon. Push two or three seeds into the middle and roll it closed.",
+    "t": "Pinch off a piece of dough and roll it into a ball as big as a marble, about 2 cm across. Press two or three small seeds into the middle, such as marigold or methi. For moong, use two seeds. Close the dough over the seeds. Make 20 balls. Wash your hands with soap after touching soil.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M31 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M39.4 28a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M46.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M45.4 25a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "thin",
+       "M75 30H95"
+      ],
+      [
+       "soft",
+       "M121 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "dark",
+       "M129.4 27a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M137.4 33a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "dark",
+       "M134.4 24a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "thin",
+       "M121 30H149"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       62,
+       "a marble-sized ball"
+      ],
+      [
+       135,
+       62,
+       "seeds in the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Spread newspaper in the shade and lay the balls on it, not touching. Turn them once a day for two days. Press one: it is ready when it is hard and leaves no dent. Keep them in a paper bag, dry, until you use them. Use them within a month or two.",
     "pic": {
      "k": "draw",
      "w": 200,
      "h": 70,
      "items": [
       [
-       "soft",
-       "M20 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
-      ],
-      [
-       "dark",
-       "M28 27a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
-      ],
-      [
-       "dark",
-       "M36 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
-      ],
-      [
-       "dark",
-       "M33 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       "paper",
+       "M10 15h180v36h-180Z"
       ],
       [
        "soft",
-       "M88 34a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+       "M22 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ],
       [
-       "cut",
-       "M100 22V8M100 14C94 12 92 8 92 4M100 12C106 10 108 6 108 3"
+       "soft",
+       "M50 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ],
       [
-       "thin",
-       "M70 30H80M130 30H140"
+       "soft",
+       "M78 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ],
       [
-       "cut",
-       "M166 46V10M166 30C156 28 152 20 152 14M166 22C176 20 180 12 180 6M166 16C160 12 160 6 162 2"
+       "soft",
+       "M106 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ],
       [
-       "thin",
-       "M148 46H186"
+       "soft",
+       "M134 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M162 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
       ]
      ],
      "text": [
       [
-       34,
-       62,
-       "seed ball"
-      ],
-      [
        100,
-       62,
-       "after rain"
-      ],
-      [
-       166,
-       62,
-       "a plant"
+       64,
+       "newspaper, in shade, 2 days"
       ]
      ]
     }
    },
    {
-    "t": "Lay the balls on newspaper in the shade for two days, until they are dry and hard."
+    "t": "Test first. Put five balls on soil in a small pot and cover them with a thin layer of soil. Sprinkle a little water each morning. Count the sprouts after 10 days. Write the number as, for example, 3 out of 5. This is how well your balls work. If none sprout, the seeds may be old, or the ball too hard and dry. Make new ones with fresher seeds and slightly softer dough.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 40H140L130 70H70Z"
+      ],
+      [
+       "thin",
+       "M62 46H138"
+      ],
+      [
+       "cut",
+       "M85 46V34M85 38.8C79 37.6 77 34.6 77 31M85 36.4C91 35.2 93 32.8 93 30"
+      ],
+      [
+       "cut",
+       "M105 46V30M105 36.4C99 34.8 97 30.8 97 27M105 33.2C111 31.6 113 28.4 113 26"
+      ],
+      [
+       "cut",
+       "M125 46V36M125 40.0C119 39.0 117 36.5 117 33M125 38.0C131 37.0 133 35.0 133 32"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       79,
+       "5 balls in a pot"
+      ],
+      [
+       160,
+       24,
+       "count at day 10"
+      ]
+     ]
+    }
    },
    {
-    "t": "Just before the rains, or just after the first rain, place or toss the balls onto bare ground where plants are welcome and where nobody will dig. Ask first if the land is not yours."
+    "t": "Choose where to put the rest. Use your own garden or pots. Or use waste land, with a grown-up's permission and the owner's. Do not throw them into a forest, grassland or any wild place. Seeds from a shop or garden may not belong there. Place the balls just before the rain is due, or in the first week of the monsoon. Never put them where people walk or where someone will dig.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 66H190"
+      ],
+      [
+       "cut",
+       "M30 10L26 20M60 6L56 16M90 10L86 20M120 6L116 16M150 10L146 20M176 6L172 16"
+      ],
+      [
+       "soft",
+       "M44 60a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M95 61a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M144 60a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "rain wets the clay"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count after two weeks of rain. Write how many balls you sowed and how many sprouted. Look for who else came: ants, beetles, birds. Count again after a month. Many will not sprout. That is normal. Wash your hands.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "balls sowed: ___",
+      "balls that sprouted: ___",
+      "sprouted out of sowed: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Go back after two weeks of rain. How many balls sprouted? Who else was there: ants, beetles, birds? Why might some balls not have sprouted? Which season would be the wrong time to throw seed balls, and why?",
+  "after": "You can now make a seed ball and test whether it works. Try this next: make a second set with a different seed, and compare how many sprout out of five. Here is a question to think about: a seed ball is only a good idea in the right place and season. Why?",
   "topics": [
    "sci.seeds-and-life-cycles",
    "sci.plants"
@@ -162,73 +342,66 @@
  },
  {
   "id": "paperpot",
-  "name": "Newspaper seedling pot",
+  "name": "Make a plantable pot from newspaper",
   "level": 1,
-  "idea": "A pot made of paper can be planted along with the seedling. The paper rots into the soil, and nothing is thrown away.",
-  "need": "old newspaper, a small glass or bottle, soil mixed with compost, seeds (methi, coriander, tomato, marigold), a tray",
-  "about": "Plastic nursery bags are used once and then stay in the ground for hundreds of years. This pot costs nothing, and when the seedling is ready, the pot goes into the ground with the plant.",
+  "idea": "A newspaper pot costs nothing. Soil bacteria and fungi slowly turn the paper into soil. You plant the seedling in the pot, so the roots are not disturbed.",
+  "need": "old newspaper, a steel tumbler or glass about 7 cm wide, soil mixed with a little compost, seeds (methi, coriander, marigold or moong), flour and water for paste, a tray or plate, a ruler, a notebook",
+  "about": "You will make six pots from old newspaper, grow a seedling in each, and plant the whole pot in the ground. Nursery plastic bags stay in the ground for hundreds of years. Your paper pot does not. It takes 30 minutes, then two to three weeks of growing.",
   "cover": {
    "k": "draw",
    "w": 200,
-   "h": 80,
+   "h": 70,
    "items": [
     [
      "paper",
-     "M10 20h70v36h-70Z"
-    ],
-    [
-     "fold",
-     "M10 44H80"
-    ],
-    [
-     "cut",
-     "M110 16V60H138V16"
+     "M20 18h26v30h-26Z"
     ],
     [
      "thin",
-     "M104 16H144"
+     "M20 26H46"
     ],
     [
      "soft",
-     "M164 30L168 66H190L194 30Z"
+     "M91 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "paper",
+     "M85 28H115L110 52H90Z"
     ],
     [
      "cut",
-     "M179 30V10M179 20C172 18 170 12 170 8M179 16C186 14 188 8 188 4"
+     "M100 28V12M100 20C94 18 92 14 92 10M100 18C106 16 108 12 108 9"
+    ],
+    [
+     "paper",
+     "M155 28H185L180 52H160Z"
+    ],
+    [
+     "cut",
+     "M170 28V10M170 20C164 18 162 14 162 10M170 18C176 16 178 12 178 9"
     ]
    ],
    "text": [
     [
-     45,
-     72,
-     "strip of paper"
+     33,
+     62,
+     "newspaper"
     ],
     [
-     124,
-     76,
-     "roll on a glass"
+     100,
+     64,
+     "pot with seedling"
     ],
     [
-     179,
-     78,
-     "pot"
+     170,
+     64,
+     "planted in soil"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Fold one sheet of newspaper in half lengthwise, and in half again, to make a long strip about as tall as your hand.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "fold in half, the long way",
-      "fold in half again"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Roll the strip around a glass, leaving about three fingers of paper hanging past the bottom of the glass.",
+    "t": "Open one sheet of newspaper. Fold it in half along the crease, then again, until you have a long strip about 12 cm wide and 40 cm long. Fold along the long edges and tear along the fold, or ask a grown-up to cut it. Make six strips this way.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -236,71 +409,254 @@
      "items": [
       [
        "paper",
-       "M10 20h70v36h-70Z"
+       "M10 10h100v60h-100Z"
       ],
       [
        "fold",
-       "M10 44H80"
-      ],
-      [
-       "cut",
-       "M110 16V60H138V16"
+       "M10 40H110"
       ],
       [
        "thin",
-       "M104 16H144"
+       "M120 40H138"
       ],
       [
-       "soft",
-       "M164 30L168 66H190L194 30Z"
-      ],
-      [
-       "cut",
-       "M179 30V10M179 20C172 18 170 12 170 8M179 16C186 14 188 8 188 4"
+       "paper",
+       "M145 32h50v16h-50Z"
       ]
      ],
      "text": [
       [
-       45,
-       72,
-       "strip of paper"
-      ],
-      [
-       124,
-       76,
-       "roll on a glass"
-      ],
-      [
-       179,
+       60,
        78,
-       "pot"
+       "open sheet"
+      ],
+      [
+       170,
+       62,
+       "strip 12 by 40 cm"
       ]
      ]
     }
    },
    {
-    "t": "Fold the hanging paper in over the bottom of the glass, pressing each fold flat. Stand the glass up and press down hard to flatten the base."
+    "t": "Stand the glass on its side at one end of a strip. Roll the strip tightly around it two times. Leave about 4 cm of paper hanging beyond the bottom of the glass. Put a dab of flour paste on the end of the strip and press it down. Make the paste from one spoon of flour mixed into three spoons of water.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M60 20h40v50h-40Z"
+      ],
+      [
+       "paper",
+       "M50 18H110"
+      ],
+      [
+       "fold",
+       "M60 70H100"
+      ],
+      [
+       "red",
+       "M60 70V86M100 70V86"
+      ],
+      [
+       "thin",
+       "M120 78H138"
+      ]
+     ],
+     "text": [
+      [
+       80,
+       15,
+       "glass"
+      ],
+      [
+       155,
+       80,
+       "4 cm of paper below"
+      ]
+     ]
+    }
    },
    {
-    "t": "Slide the glass out gently. Fold the top edge of the paper inward by one finger, to make a firm rim."
+    "t": "Fold the hanging paper in over the bottom of the glass, one side at a time. Fold it like the bottom of a gift bag. Press each fold flat with your thumb. Stand the glass upside down on the table and press hard so the bottom is flat. Slide the glass out gently.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h40v50h-40Z"
+      ],
+      [
+       "fold",
+       "M30 60H70M30 60L50 45M70 60L50 45"
+      ],
+      [
+       "thin",
+       "M95 35H115"
+      ],
+      [
+       "paper",
+       "M130 40H170L166 70H134Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       76,
+       "fold in"
+      ],
+      [
+       150,
+       78,
+       "flat bottom"
+      ]
+     ]
+    }
    },
    {
-    "t": "Fill the pot with soil and compost. Plant two seeds as deep as the first joint of your finger. Stand the pot on a tray and water gently every day.",
+    "t": "Fold the top edge in by one finger-width to make a firm rim. Hold the pot up to the light. If you see holes at the bottom, patch them with a little paste. Fill each pot with soil and compost, nearly to the rim. Stand the pots close together on a tray so they hold each other up.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 22H70L66 62H34Z"
+      ],
+      [
+       "fold",
+       "M32 28H68"
+      ],
+      [
+       "soft",
+       "M34 34H66"
+      ],
+      [
+       "paper",
+       "M80 22H120L116 62H84Z"
+      ],
+      [
+       "soft",
+       "M84 34H116"
+      ],
+      [
+       "paper",
+       "M130 22H170L166 62H134Z"
+      ],
+      [
+       "soft",
+       "M134 34H166"
+      ],
+      [
+       "thin",
+       "M20 64H180"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "pots on a tray"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a hole in the soil as deep as your fingertip. In each pot, plant two seeds and cover them. Seeds you can plant by season: methi and coriander from October to February, moong from June to July, marigold in the rains or the cool months. Water with half a mug of water. Use water left over from washing vegetables.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 30H140L134 66H66Z"
+      ],
+      [
+       "soft",
+       "M64 38H136"
+      ],
+      [
+       "dark",
+       "M86 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M108 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M150 44H165"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       22,
+       "2 seeds, a fingertip deep"
+      ],
+      [
+       100,
+       78,
+       "cover with soil"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put the tray in sunlight. Water a little each morning. The soil should feel like a squeezed sponge, not a puddle. Each day count the seedlings, and every second day measure the tallest with a ruler. Write the numbers in a table. When both seeds come up, snip the weaker one at the soil with scissors. If the paper goes mouldy, move the pots to more sun and water less.",
     "pic": {
      "k": "cards",
      "c": [
-      "planted on: ___",
-      "first leaf on: ___",
-      "moved to the ground on: ___"
+      "day 3: ___ sprouts, ___ cm",
+      "day 5: ___ sprouts, ___ cm",
+      "day 7: ___ sprouts, ___ cm",
+      "day 14: ___ sprouts, ___ cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "When the seedling has four leaves, plant the whole pot in the ground or in a bigger pot. Tear the base open a little so that the roots can get out."
+    "t": "After two to three weeks, when the seedling has four leaves, it is ready. Make a hole in the ground a little bigger than the pot. Tear a few small slits in the bottom of the pot, and plant the whole pot. The top of the pot should be level with the soil, so the paper does not dry out. Water it. Wash your hands after touching soil.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40H190"
+      ],
+      [
+       "paper",
+       "M80 40L84 64H116L120 40"
+      ],
+      [
+       "cut",
+       "M100 40V18M100 28C94 26 92 22 92 18M100 26C106 24 108 20 108 16"
+      ],
+      [
+       "red",
+       "M88 64V68M100 64V68M112 64V68"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "slits in the base"
+      ]
+     ]
+    }
    }
   ],
-  "after": "Dig up a little soil beside the pot after a month. What has happened to the paper? Who ate it? What other things in your home are used once and thrown away? Could any of them be made of something that rots?",
+  "after": "You can now make a plant pot from waste and grow a seedling in it. Try this next: bury a plain piece of newspaper and dig it up after four weeks. How much has changed? Here is a question to think about: what did the tiny living beings in the soil need to break down the paper?",
   "topics": [
    "sci.waste",
    "sci.plants",
@@ -314,109 +670,220 @@
  },
  {
   "id": "waterbowl",
-  "name": "A water bowl for everyone",
+  "name": "Put out a safe water bowl for birds and animals",
   "level": 2,
-  "idea": "In the hot months, water is hard to find for birds, squirrels, bees and street animals. A shallow bowl in the right place helps many beings at once.",
-  "need": "a shallow clay bowl or the saucer of a flower pot, a few stones, clean water, a notebook",
-  "about": "Clay bowls of water on walls and terraces are an old habit in Indian summers. Make one that is safe for the smallest visitors as well as the biggest, and then keep a record of who comes.",
+  "idea": "In the hot months birds, squirrels, bees and street animals can find it hard to get water. A shallow, clean bowl in the right place helps them. It must be cleaned every day, or mosquitoes will breed in it.",
+  "need": "a wide shallow clay or steel bowl (a flower-pot saucer works), flat stones, water, a brush or your hand, a notebook and pencil, a grown-up to help with the second bowl",
+  "about": "You will set up a water bowl for birds and a second one on the ground for dogs, cats and cows. You will clean it every day for two weeks. You will count who comes, and when. It takes ten minutes to set up and five minutes a day. Many towns keep water for travellers and animals in summer, for example the thanneer pandals in Tamil Nadu.",
   "cover": {
    "k": "draw",
-   "w": 180,
+   "w": 200,
    "h": 70,
    "items": [
     [
-     "cut",
-     "M20 30C30 56 150 56 160 30"
+     "paper",
+     "M20 24H70Q70 42 45.0 42Q20 42 20 24Z"
     ],
     [
      "soft",
-     "M30 36C50 52 130 52 150 36Z"
+     "M30 24H60"
     ],
     [
      "dark",
-     "M63 38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+     "M32 22H40M46 22H54"
     ],
     [
-     "dark",
-     "M99 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+     "paper",
+     "M120 30H176Q176 48 148.0 48Q120 48 120 30Z"
+    ],
+    [
+     "cut",
+     "M140 12L146 22M152 10L158 20"
     ]
    ],
    "text": [
     [
-     90,
-     14,
-     "shallow, with stones"
+     45,
+     62,
+     "bowl for birds"
     ],
     [
-     90,
-     68,
-     "in the shade"
+     148,
+     62,
+     "bowl for the ground"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Choose a bowl that is shallow: no deeper than two fingers. Small birds and insects can drown in deep water."
-   },
-   {
-    "t": "Put a few stones in the bowl so that their tops stay above the water. Bees and butterflies will stand on them to drink.",
+    "t": "Choose a wide, shallow bowl about 20 cm across. The water must be no deeper than 3 cm in the middle. Small birds and bees can drown in deeper water. Use clay if you have it, because it keeps water cool. Wash the bowl well with plain water before the first use.",
     "pic": {
      "k": "draw",
-     "w": 180,
-     "h": 70,
+     "w": 200,
+     "h": 80,
      "items": [
       [
-       "cut",
-       "M20 30C30 56 150 56 160 30"
+       "paper",
+       "M30 20H170Q170 52 100 52Q30 52 30 20Z"
       ],
       [
-       "soft",
-       "M30 36C50 52 130 52 150 36Z"
+       "thin",
+       "M42 30H158"
       ],
       [
-       "dark",
-       "M63 38a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-      ],
-      [
-       "dark",
-       "M99 40a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "red",
+       "M175 22V52"
       ]
      ],
      "text": [
       [
-       90,
-       14,
-       "shallow, with stones"
+       100,
+       70,
+       "20 cm wide"
       ],
       [
-       90,
-       68,
-       "in the shade"
+       100,
+       16,
+       "water: 3 cm or less"
       ]
      ]
     }
    },
    {
-    "t": "Find the place: in the shade, off the ground if cats hunt nearby, where you can see it from a window. A second bowl on the ground helps dogs, cows and cats."
+    "t": "Put three or four flat stones in the bowl. Make a slope with them. The tops of the stones must stay above the water. Bees, butterflies and small birds will stand on the stones to drink. Wash the stones first.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20H170Q170 56 100 56Q30 56 30 20Z"
+      ],
+      [
+       "thin",
+       "M42 34H158"
+      ],
+      [
+       "dark",
+       "M60 56Q70 40 80 56"
+      ],
+      [
+       "dark",
+       "M90 56Q100 34 110 56"
+      ],
+      [
+       "dark",
+       "M120 56Q130 44 140 56"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       72,
+       "stones stick out of the water"
+      ]
+     ]
+    }
    },
    {
-    "t": "Empty the bowl, scrub it with your hand and refill it every day. Fresh water keeps the visitors healthy and stops mosquitoes from laying eggs."
+    "t": "Find the place for the bird bowl. It should be in shade, on a wall, a terrace or a window ledge at least one metre above the ground. This keeps it away from cats. Pick a place you can see from a window. Never put it in the full sun, because the water gets hot. Keep it away from the edge of a busy road.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 68H190"
+      ],
+      [
+       "paper",
+       "M70 44h60v6h-60Z"
+      ],
+      [
+       "paper",
+       "M70 50h6v18h-6Z"
+      ],
+      [
+       "paper",
+       "M124 50h6v18h-6Z"
+      ],
+      [
+       "paper",
+       "M82 34H118Q118 44 100.0 44Q82 44 82 34Z"
+      ],
+      [
+       "thin",
+       "M20 20L40 40M40 20L20 40"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       80,
+       "bowl on a stand, in shade"
+      ]
+     ]
+    }
    },
    {
-    "t": "Watch for ten minutes each day, from far enough away that nobody is afraid. Write down who comes and when.",
+    "t": "Put a second, larger bowl on the ground, near a gate or wall, for dogs, cats and cows. Ask a grown-up first, and use a heavy steel or clay bowl that will not tip. Fill it with clean water. Do not add milk, salt or food. Never put your hand near an animal you do not know.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 70,
+     "items": [
+      [
+       "thin",
+       "M10 56H190"
+      ],
+      [
+       "paper",
+       "M60 28H140Q140 52 100 52Q60 52 60 28Z"
+      ],
+      [
+       "thin",
+       "M70 36H130"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       66,
+       "heavy bowl on the ground"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Clean the bowls every morning. Pour out the old water onto a plant. Scrub the inside with your hand or a brush and plain water. Use no soap, because soap can harm animals. Refill it with fresh water, about half a mug. Mosquito eggs hatch in standing water in about a week. Cleaning every day stops them. Check the water again at noon on hot days. Wash your hands afterwards.",
     "pic": {
      "k": "cards",
      "c": [
-      "day: ___",
-      "who came: ___",
-      "time: ___",
-      "drank or bathed? ___"
+      "morning: pour out, scrub, refill",
+      "noon: check, top up if low",
+      "evening: check if it is clean",
+      "use water from rinsing vegetables"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Watch for ten minutes at three times: early morning, noon and late afternoon. Stay at least five steps away and keep still. Write in a table: who came, the time, how many, and how long they stayed. If nobody comes in three days, do not move the bowl. Animals take time to notice a new place. Add a second bowl a few steps away.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "time | who | how many | stayed",
+      "7 am | ___ | ___ | ___",
+      "12 noon | ___ | ___ | ___",
+      "5 pm | ___ | ___ | ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "After two weeks, read your record. Who came most often? At what time of day? Did anyone come that you had never noticed before? Clay keeps water cooler than steel or plastic. Why? The cooler activity at level five will show you.",
+  "after": "You can now keep a safe water bowl and a record of who uses it. Try this next: after two weeks, count the visits for each kind of visitor and show them as a bar chart. Here is a question to think about: why did some visitors come at some times of day and not at others?",
   "topics": [
    "sci.animals",
    "sci.basic-needs",
@@ -429,124 +896,202 @@
  },
  {
   "id": "dripbottle",
-  "name": "Bottle drip waterer",
+  "name": "Make a bottle that waters a plant by drops",
   "level": 2,
-  "idea": "A plant does better with a little water all the time than with a lot at once. A slow drip also wastes far less water.",
-  "need": "a used plastic bottle with its cap, a pin or thin nail (a grown-up makes the holes), a potted plant or a plant in the ground, water",
-  "about": "Drip watering sends water straight to the roots, drop by drop. Farmers in dry parts of India use it to grow food with a fraction of the water. Make a small one from a bottle that would have been thrown away.",
+  "idea": "A bottle with a tiny hole in the cap can water a plant for days. The water drips slowly into the soil near the roots. Less water is lost than when you pour a lot at once.",
+  "need": "a clean 1 litre plastic bottle with a cap, a thick sewing needle and a cork or eraser (a grown-up makes the holes), a pot with a plant, a bowl, a clock with a second hand or a phone timer, a mug, a marker, water, a notebook",
+  "about": "You will make a bottle that drips water into a potted plant, and you will measure how many days one bottle lasts. You will compare it with a plant watered from a mug. It takes 20 minutes to make, then one week of checking. Farmers in dry parts of India use drip pipes in the same way. In Israel in the 1960s, Simcha Blass and his son Yeshayahu built the first modern drip system.",
   "cover": {
    "k": "draw",
-   "w": 150,
-   "h": 110,
+   "w": 200,
+   "h": 70,
    "items": [
     [
-     "cut",
-     "M60 8H80V20L92 34V84H48V34L60 20Z"
+     "paper",
+     "M30 18Q30 10 38 10H42Q50 10 50 18V48H30Z"
+    ],
+    [
+     "thin",
+     "M40 50V56"
+    ],
+    [
+     "paper",
+     "M100 34H160Q160 50 130.0 50Q100 50 100 34Z"
     ],
     [
      "soft",
-     "M49 40h42v43h-42Z"
+     "M100 34H160"
     ],
     [
-     "thin",
-     "M20 84H130"
-    ],
-    [
-     "dark",
-     "M40 84H100V104H40Z"
-    ],
-    [
-     "thin",
-     "M70 84V96"
+     "cut",
+     "M130 4V24M130 14C124 12 122 8 122 4"
     ]
    ],
    "text": [
     [
-     118,
-     50,
-     "water"
+     40,
+     66,
+     "bottle upside down"
     ],
     [
-     118,
-     100,
-     "soil"
+     130,
+     66,
+     "soil and plant"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask a grown-up to make two small holes in the bottle cap with a hot pin or a thin nail."
-   },
-   {
-    "t": "Fill the bottle with water and screw on the cap. Turn the bottle upside down over a bucket and count the drops in one minute.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "holes: 2",
-      "drops in one minute: ___"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Too fast? Use a new cap with one hole. Too slow? Loosen the cap slightly, or add a hole. Aim for about one drop every few seconds."
-   },
-   {
-    "t": "Push the bottle, cap down, a few fingers deep into the soil beside the plant, close to the roots. Make a small hole in the bottle's base, now on top, so that air can get in.",
+    "t": "Ask a grown-up to make the holes. Push a thick needle through the middle of the bottle cap, with the cap resting on a cork. Make one hole about the size of the needle. The grown-up must not use fire or a hot pin. Take care of the needle. Wash the bottle and cap.",
     "pic": {
      "k": "draw",
-     "w": 150,
-     "h": 110,
+     "w": 200,
+     "h": 80,
      "items": [
       [
-       "cut",
-       "M60 8H80V20L92 34V84H48V34L60 20Z"
-      ],
-      [
-       "soft",
-       "M49 40h42v43h-42Z"
-      ],
-      [
-       "thin",
-       "M20 84H130"
+       "paper",
+       "M70 40h60v22h-60Z"
       ],
       [
        "dark",
-       "M40 84H100V104H40Z"
+       "M88 22h24v18h-24Z"
       ],
       [
-       "thin",
-       "M70 84V96"
+       "red",
+       "M100 8V40"
       ]
      ],
      "text": [
       [
-       118,
-       50,
-       "water"
+       100,
+       76,
+       "needle, cap on cork"
       ],
       [
-       118,
        100,
-       "soil"
+       6,
+       "grown-up pushes"
       ]
      ]
     }
    },
    {
-    "t": "Mark the water level with a pen each morning. How many days does one bottle last?",
+    "t": "Fill the bottle with water. Screw the cap on tightly. Ask a grown-up to make one small hole in the bottom of the bottle with the needle. This is the air hole. Without it, no water can come out. Hold the bottle upside down over a bowl, cap down.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M80 22Q80 14 88 14H108Q116 14 116 22V66H80Z"
+      ],
+      [
+       "red",
+       "M92 22H104"
+      ],
+      [
+       "thin",
+       "M98 68V76"
+      ],
+      [
+       "paper",
+       "M70 78H126Q126 88 98.0 88Q70 88 70 78Z"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       24,
+       "air hole at the top"
+      ],
+      [
+       160,
+       60,
+       "cap with one tiny hole"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count how many drops fall in one minute. Use a timer. You want about 6 to 10 drops a minute, which is one drop every 6 to 10 seconds. Too fast? Make a new cap with a smaller hole. Too slow? Ask a grown-up to widen the hole a little. A bottle at 8 drops a minute lasts about two days. Write down your number.",
     "pic": {
      "k": "cards",
      "c": [
-      "day 1 level: ___",
-      "day 2 level: ___",
-      "empty on day: ___"
+      "drops in 1 minute: ___",
+      "over 10 drops: smaller hole",
+      "too few (under 6): bigger hole",
+      "just right: 6 to 10 drops"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now put it to work. Choose a potted plant such as tulsi, chilli, marigold or tomato. Dig a hole 5 cm deep beside the plant, a hand's width from the stem. Push the bottle in, neck down, until the cap is 5 cm under the soil. Press the soil around it. Check again after ten minutes that it still drips. If it stopped, soil has blocked the hole, so wiggle the bottle.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M40 40H160L150 82H50Z"
+      ],
+      [
+       "thin",
+       "M40 40H160"
+      ],
+      [
+       "paper",
+       "M110 18Q110 10 118 10H122Q130 10 130 18V58H110Z"
+      ],
+      [
+       "cut",
+       "M80 40V16M80 28C74 26 72 22 72 18M80 26C86 24 88 20 88 16"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       88,
+       "pot"
+      ],
+      [
+       120,
+       8,
+       "bottle, neck 5 cm in soil"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a fair test. Take a second pot with the same kind of plant, and give it a mug of water each morning. Use the mug marked with a line, so you know exactly how much. Put both pots in the same place. Each morning mark the water level on the bottle with the marker. Write the date next to the line. Poke a finger 2 cm into the soil of each pot and write down if it feels wet or dry.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day | bottle left | mug used | soil",
+      "1 | ___ | ___ | wet or dry",
+      "2 | ___ | ___ | wet or dry",
+      "3 | ___ | ___ | wet or dry"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "After a week, answer with numbers. How many days did one bottle last? How much water did the bottle pot use each day? How much did the mug pot use? Which plant looks healthier? Which pot felt drier on top? Refill the bottle with water left from rinsing vegetables, settled for an hour, and poured through a cloth.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "bottle pot water per day: ___",
+      "mug pot water per day: ___",
+      "bottle lasted ___ days",
+      "which plant looks better: ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Measure how much water you used to give the plant with a mug each day. How much does the bottle give in a day? Which loses more water to the sun and air: water poured on top, or water dripped under the soil? How could you test that?",
+  "after": "You can now build a drip waterer and measure it. Try this next: change one thing, such as the hole size or the place, and measure again. Here is a question to think about: why might pouring water on top of the soil waste more water than dripping it underground?",
   "topics": [
    "sci.water",
    "sci.plants"
@@ -558,156 +1103,194 @@
  },
  {
   "id": "compost",
-  "name": "Compost in a pot",
+  "name": "Make compost in a clay pot",
   "level": 3,
-  "idea": "Nothing in nature is waste. Tiny living beings turn peels and leaves back into soil, if they have air, water and the right mix of food.",
-  "need": "a clay pot (matka) or a bucket with holes near the bottom, a lid or plate, dry leaves or torn newspaper, vegetable and fruit peels, a little garden soil, a stick, a tray",
-  "about": "About half of what Indian homes throw away is peels, leftovers and leaves, which could become soil instead of sitting in a dump. In a compost pot, bacteria, fungi and small animals do the work. Your job is to keep them fed and comfortable.",
+  "idea": "Kitchen peels and dry leaves become soil. Bacteria, fungi and small animals eat them if they get air, water and the right mix of food. It takes weeks, and you can see and measure the change.",
+  "need": "a clay pot or a bucket with a lid (about 15 litres), a hammer and a thick nail (a grown-up makes the holes), a tray, dry leaves or torn newspaper, vegetable and fruit peels, a handful of garden soil, a stick, a ruler, a notebook",
+  "about": "You will make a compost pot and fill it for four weeks. Then you will wait for it to turn into dark, crumbly soil. It takes 6 to 8 weeks in warm weather, and longer in cold weather. Indian farmers have long made compost from cow dung and crop waste. In the 1920s Albert Howard learned from farmers near Indore and wrote about their methods.",
   "cover": {
    "k": "draw",
-   "w": 150,
-   "h": 110,
+   "w": 200,
+   "h": 70,
    "items": [
     [
-     "cut",
-     "M40 14V100H110V14"
+     "paper",
+     "M60 10H140L132 56H68Z"
     ],
     [
      "soft",
-     "M41 80h68v19h-68Z"
+     "M64 18H136"
     ],
     [
      "dark",
-     "M41 62h68v18h-68Z"
+     "M66 28H134"
     ],
     [
      "soft",
-     "M41 44h68v18h-68Z"
+     "M68 38H132"
     ],
     [
      "dark",
-     "M41 26h68v18h-68Z"
-    ],
-    [
-     "thin",
-     "M34 14H116"
+     "M70 48H130"
     ]
    ],
    "text": [
     [
-     130,
-     38,
-     "green"
-    ],
-    [
-     130,
-     56,
-     "brown"
-    ],
-    [
-     130,
-     74,
-     "green"
-    ],
-    [
-     130,
-     92,
-     "brown"
+     100,
+     66,
+     "layers of leaves and peels"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask a grown-up to make a few holes near the bottom of the pot for air and for water to drain. Stand the pot on a tray."
-   },
-   {
-    "t": "Lay a layer of dry leaves or torn newspaper at the bottom. These are the browns. Add a handful of garden soil: the soil brings the living beings who will do the work."
-   },
-   {
-    "t": "Each day, add the kitchen's vegetable and fruit peels, tea leaves and eggshells. These are the greens. Cover every layer of greens with an equal layer of browns.",
+    "t": "Ask a grown-up to make six holes near the bottom of the pot with a nail and hammer. They let air in and extra water out. Stand the pot on a tray in a shady place. Keep it away from your kitchen door. Put the lid or a plate on top.",
     "pic": {
      "k": "draw",
-     "w": 150,
-     "h": 110,
+     "w": 200,
+     "h": 80,
      "items": [
       [
-       "cut",
-       "M40 14V100H110V14"
+       "paper",
+       "M60 10H140L132 56H68Z"
       ],
       [
-       "soft",
-       "M41 80h68v19h-68Z"
+       "red",
+       "M70 48H74M82 48H86M94 48H98M106 48H110M118 48H122M128 48H132"
       ],
       [
-       "dark",
-       "M41 62h68v18h-68Z"
-      ],
-      [
-       "soft",
-       "M41 44h68v18h-68Z"
-      ],
-      [
-       "dark",
-       "M41 26h68v18h-68Z"
-      ],
-      [
-       "thin",
-       "M34 14H116"
+       "paper",
+       "M55 58h90v6h-90Z"
       ]
      ],
      "text": [
       [
-       130,
-       38,
-       "green"
-      ],
-      [
-       130,
-       56,
-       "brown"
-      ],
-      [
-       130,
-       74,
-       "green"
-      ],
-      [
-       130,
-       92,
-       "brown"
+       100,
+       78,
+       "holes near the bottom, pot on a tray"
       ]
      ]
     }
    },
    {
-    "t": "Leave out cooked food, oil, milk, meat and bones: they smell and bring rats. Keep the lid on."
+    "t": "Put dry leaves or torn newspaper in the pot, 5 cm deep. Add a handful of garden soil on top. The soil brings the tiny living beings who do the work. The dry layer is called the browns. Browns hold air in the pile.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 70,
+     "items": [
+      [
+       "paper",
+       "M60 10H140L132 56H68Z"
+      ],
+      [
+       "soft",
+       "M68 40H132"
+      ],
+      [
+       "dark",
+       "M70 48H130"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       66,
+       "5 cm browns, a handful of soil"
+      ]
+     ]
+    }
    },
    {
-    "t": "Twice a week, stir with a stick to let air in. Squeeze a handful: it should feel like a wrung-out cloth. Too wet, add browns. Too dry, sprinkle water.",
+    "t": "Each day, put in the kitchen peels: vegetable and fruit skins, tea leaves, crushed eggshells and old roti. Cut the peels small, about as big as your thumb nail. Cover them with a layer of browns, twice as deep as the peels. Never put in cooked food, oil, milk, meat or bones. They smell, and rats and flies come. Never put in dog or cat waste. Keep the lid on.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6H140L132 52H68Z"
+      ],
+      [
+       "soft",
+       "M68 14H132"
+      ],
+      [
+       "dark",
+       "M70 22H130"
+      ],
+      [
+       "soft",
+       "M70 30H130"
+      ],
+      [
+       "dark",
+       "M70 38H130"
+      ],
+      [
+       "thin",
+       "M150 14H165M150 30H165"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "peels, then twice as much browns"
+      ],
+      [
+       178,
+       20,
+       "browns"
+      ],
+      [
+       178,
+       36,
+       "peels"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Twice a week, stir the pile with the stick to let air in. Then do the squeeze test. Take a handful and squeeze hard. A few drops should come out. If water runs out, it is too wet, so add dry leaves. If it is dusty and dry, sprinkle a little water. If it smells bad or flies come, add browns and stir. Wash your hands afterwards.",
     "pic": {
      "k": "cards",
      "c": [
-      "smells bad: too wet, add browns",
-      "nothing happens: too dry, add water",
-      "smells like earth: just right"
+      "many drops: add dry leaves",
+      "a few drops: just right",
+      "no drops, dusty: add water"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Once a week, look closely and write what you see, smell and feel. Put your hand above the middle of the pile: is it warm?",
+    "t": "Once a week, make a record. Measure the height of the pile with the stick and a ruler. Smell it. Does it smell like earth, or sour? Put your hand over the middle. Is it warm, as warm as the air, or cooler? A small pot may not get warm, and that is normal. Look closely: what is still whole, what has broken down, who lives in it? Do not touch worms or insects with bare hands.",
     "pic": {
      "k": "cards",
      "c": [
-      "week 1: ___",
-      "week 3: ___",
-      "week 6: ___"
+      "week | height | smell | warm | life",
+      "1 | ___ cm | ___ | ___ | ___",
+      "2 | ___ cm | ___ | ___ | ___",
+      "4 | ___ cm | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "After four weeks, stop adding peels. Keep stirring and checking for four more weeks. Compost is ready when it is dark, crumbly and smells like soil after rain. Use it in a pot of soil. If you can still see whole peels, they need more time. Put those back in and carry on.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "still in pieces: wait longer",
+      "dark and crumbly: ready",
+      "smells of earth, no whole peels"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "After six to eight weeks the bottom of the pot holds dark, crumbly compost that smells like earth after rain. What can you still recognise in it? What vanished first? Why does the pile get warm? Who lives in it? Weigh your kitchen's peels for one week: how much could your street keep out of the dump in a year?",
+  "after": "You can now make compost and track the change. Try this next: grow two seedlings, one in plain soil and one with compost mixed in. Which grows taller in two weeks? Here is a question to think about: where did the peels go? What happened to the matter, and who ate it?",
   "topics": [
    "sci.waste",
    "sci.microorganisms",
@@ -721,141 +1304,222 @@
  },
  {
   "id": "shirtbag",
-  "name": "A bag from an old T-shirt",
+  "name": "Make a carry bag from an old T-shirt, with no sewing",
   "level": 3,
-  "idea": "The greenest thing is the one that already exists. Turning an old thing into a useful new thing saves everything it would take to make a new one.",
-  "need": "an old T-shirt that nobody wears, scissors, a marker, a ruler",
-  "about": "One new cotton T-shirt takes about as much water to make as a person drinks in two and a half years. Give an old one a second life as a carry bag, with no sewing at all.",
+  "idea": "An old T-shirt can become a strong bag with scissors and knots. Re-using it saves the water, energy and cotton that a new bag needs.",
+  "need": "an old cotton T-shirt that nobody wants (ask first), scissors, a ruler, a marker, a few kilos of books or vegetables to test",
+  "about": "You will turn an old T-shirt into a carry bag with handles. You use only cutting and knots. A new cotton T-shirt takes about 2,700 litres of water to grow and make, according to the World Wildlife Fund. That is a lot. It takes 30 minutes. Indian homes have long re-used cloth. Kantha from Bengal and godhadi from Maharashtra are quilts made from old saris and cloth.",
   "cover": {
    "k": "draw",
-   "w": 210,
-   "h": 90,
+   "w": 200,
+   "h": 70,
    "items": [
     [
      "paper",
-     "M10 20L26 10H54L70 20L60 32L54 28V78H26V28L20 32Z"
-    ],
-    [
-     "red",
-     "M26 28L20 32L10 20L26 10M54 28L60 32L70 20L54 10M30 10C34 20 46 20 50 10"
+     "M60 18L80 12H120L140 18L130 30V54H70V30Z"
     ],
     [
      "thin",
-     "M84 44H96"
+     "M80 12Q100 26 120 12"
     ],
     [
-     "paper",
-     "M112 16C116 6 124 6 126 20C132 30 148 30 154 20C156 6 164 6 168 16V78H112Z"
-    ],
-    [
-     "cut",
-     "M112 70H168"
+     "fold",
+     "M70 44H130"
     ]
    ],
    "text": [
     [
-     40,
-     88,
-     "cut on red"
-    ],
-    [
-     140,
-     88,
-     "knot the bottom"
+     100,
+     66,
+     "T-shirt, then bag"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Lay the T-shirt flat. Cut off both sleeves, just inside the seam. Cut out the neck in a wide curve. The shoulder straps left behind are the handles.",
+    "t": "Lay the T-shirt flat on the floor, front side up. Cut off both sleeves just inside the seam. Cut out the neck in a wide curve. Leave about 5 cm of cloth on each shoulder. These two strips become the handles. Keep the sleeves for cleaning cloths.",
     "pic": {
      "k": "draw",
-     "w": 210,
+     "w": 200,
      "h": 90,
      "items": [
       [
        "paper",
-       "M10 20L26 10H54L70 20L60 32L54 28V78H26V28L20 32Z"
+       "M60 24L80 16H120L140 24L134 40H126V76H74V40H66Z"
       ],
       [
        "red",
-       "M26 28L20 32L10 20L26 10M54 28L60 32L70 20L54 10M30 10C34 20 46 20 50 10"
+       "M82 16Q100 38 118 16"
       ],
       [
-       "thin",
-       "M84 44H96"
-      ],
-      [
-       "paper",
-       "M112 16C116 6 124 6 126 20C132 30 148 30 154 20C156 6 164 6 168 16V78H112Z"
-      ],
-      [
-       "cut",
-       "M112 70H168"
+       "red",
+       "M66 40L74 40M126 40L134 40"
       ]
      ],
      "text": [
       [
-       40,
+       100,
        88,
-       "cut on red"
-      ],
-      [
-       140,
-       88,
-       "knot the bottom"
+       "cut red lines: sleeves and neck"
       ]
      ]
     }
    },
    {
-    "t": "Turn the shirt inside out. Draw a line across, four fingers above the bottom hem."
-   },
-   {
-    "t": "Cut slits from the bottom hem up to your line, one finger apart, through both layers. You now have a fringe of pairs of strips, front and back.",
+    "t": "Turn the T-shirt inside out. Draw a line straight across, 12 cm above the bottom hem. Use the ruler. Keep the front and back together, as one thick layer.",
     "pic": {
      "k": "draw",
-     "w": 150,
-     "h": 60,
+     "w": 200,
+     "h": 80,
      "items": [
       [
        "paper",
-       "M10 6h130v24h-130Z"
+       "M60 6h80v56h-80Z"
       ],
       [
-       "cut",
-       "M10 30V54M23 30V54M36 30V54M49 30V54M62 30V54M75 30V54M88 30V54M101 30V54M114 30V54M127 30V54M140 30V54"
+       "thin",
+       "M60 36H140"
       ],
       [
-       "red",
-       "M10 30H140"
+       "fold",
+       "M60 62H140"
       ]
      ],
      "text": [
       [
-       75,
-       20,
-       "inside out"
+       100,
+       76,
+       "line 12 cm above the hem"
       ]
      ]
     }
    },
    {
-    "t": "Tie each front strip to the back strip behind it with a double knot. Then tie each knotted pair to the pair beside it, so that no gaps are left."
+    "t": "Cut slits from the bottom hem up to your line, through both layers. Make each slit 2 cm apart, about two finger-widths. You now have a fringe of strips about 2 cm wide and 12 cm long. Cut straight. Do not cut above the line.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h80v34h-80Z"
+      ],
+      [
+       "red",
+       "M60 36H140"
+      ],
+      [
+       "cut",
+       "M68 36V62M80 36V62M92 36V62M104 36V62M116 36V62M128 36V62M140 36V62"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "slits from hem up to the line"
+      ]
+     ]
+    }
    },
    {
-    "t": "Turn the bag right side out, so that the knots are hidden inside. Test it: how many books or vegetables can it carry?",
+    "t": "Tie the bottom shut. Take the front strip and the back strip at the far left. Tie them in a double knot. Do the next pair, then the next, all the way across. Pull each knot tight. Now small holes remain between the pairs.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h120v30h-120Z"
+      ],
+      [
+       "cut",
+       "M52 36V56M68 36V56M84 36V56M100 36V56M116 36V56M132 36V56M148 36V56"
+      ],
+      [
+       "dark",
+       "M57 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M89 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M121 60a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "knot front strip to back strip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Close the holes. Tie the back strip of one pair to the front strip of the next pair, in a second row. Start at the left and finish on the right. Pull each knot tight. If the bag still has small gaps, add a third row. Turn the bag right side out.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h120v22h-120Z"
+      ],
+      [
+       "dark",
+       "M57 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M89 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M121 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M73 56a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M105 56a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M60 40L76 56L92 40L108 56L124 40"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "second row of knots closes the holes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the bag. Put in 1 kilo of books or vegetables and lift it by the handles. Then 2 kilos, then 3 kilos. At each weight, write if the bag held, stretched, or leaked. If a knot slips, tie it again with a double knot. If potatoes fall through, add a third row of knots. Wash your hands after.",
     "pic": {
      "k": "cards",
      "c": [
-      "my bag carried: ___ kg",
-      "used ___ times so far"
+      "1 kilo: held, stretched or leaked",
+      "2 kilos: held, stretched or leaked",
+      "3 kilos: held, stretched or leaked",
+      "the most my bag held: ___ kilos"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Count how many times you use the bag in a month. How many plastic bags did that save? What else at home is worn out for one use but good for another? In many Indian homes old saris become quilts (kantha, godhadi) and old clothes become mops and bags. Ask the oldest person you know what was reused when they were a child.",
+  "after": "You can now turn old cloth into something useful. Try this next: keep a tally of how many times you use the bag in one month, and how many plastic bags that saved. Here is a question to think about: what else at home is thrown away after one use but could be useful for something new?",
   "topics": [
    "sci.waste",
    "sci.materials"
@@ -868,137 +1532,231 @@
  },
  {
   "id": "solarcooker",
-  "name": "A solar cooker from a box",
+  "name": "Build a box solar cooker and measure its heat",
   "level": 4,
-  "idea": "Sunlight carries energy. Catch the light with something shiny, turn it to heat with something black, and trap the heat under something clear.",
-  "need": "a cardboard box with a lid (a pizza or shoe box), kitchen foil, black paper, clear plastic sheet or a glass sheet from a photo frame, tape, a stick, newspaper, a thermometer if you have one, a piece of chocolate or cheese on bread",
-  "about": "Most of India has strong sun on about 300 days of the year, and box solar cookers have been made and used here since the 1950s. Build a small one that can melt, warm and dry.",
+  "idea": "Sunlight is energy. A shiny flap bounces more sunlight into a box. Black paper turns the light into heat. A clear cover keeps the heat in. A simple box like this can melt chocolate and warm food. It cannot boil water or cook rice.",
+  "need": "a cardboard box with a lid (a pizza or shoe box), kitchen foil, black paper, a clear plastic sheet or an oven bag, tape, glue or flour paste, crumpled newspaper, a stick, a small steel katori, a thermometer (if you have one), a piece of chocolate, a clock, a notebook",
+  "about": "You will build a box that traps the Sun's heat, and test it on a sunny day. You will measure how hot it gets, or how long the chocolate takes to melt. A box like this makes about 60 to 80 degrees Celsius on a clear day, which is not hot enough to cook rice. It takes 40 minutes to build and one hour to test. Scientists at the National Physical Laboratory in Delhi worked on box solar cookers in the 1950s.",
   "cover": {
    "k": "draw",
-   "w": 170,
-   "h": 110,
+   "w": 200,
+   "h": 70,
    "items": [
     [
-     "dark",
-     "M40 56h80v44h-80Z"
-    ],
-    [
      "paper",
-     "M48 64h64v30h-64Z"
-    ],
-    [
-     "cut",
-     "M40 56L24 18H104L120 56"
-    ],
-    [
-     "thin",
-     "M150 6L96 60M160 30L104 70"
+     "M60 34H140V60H60Z"
     ],
     [
      "fill",
-     "M72 80a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+     "M62 56H138"
+    ],
+    [
+     "cut",
+     "M60 34L40 10"
+    ],
+    [
+     "cut",
+     "M30 8L50 18M24 16L44 26"
+    ],
+    [
+     "thin",
+     "M76 34H124"
     ]
    ],
    "text": [
     [
-     66,
-     12,
-     "shiny lid"
+     100,
+     68,
+     "box with foil flap"
     ],
     [
-     148,
-     50,
+     30,
+     4,
      "sun"
-    ],
-    [
-     80,
-     108,
-     "black inside, clear cover"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Line the inside bottom of the box with black paper. Black takes in light and turns it into heat."
-   },
-   {
-    "t": "Pack rolled newspaper around the inside walls. The paper slows the heat from leaking out."
-   },
-   {
-    "t": "Cover the open top of the box tightly with clear plastic, taped all round. Light gets in, and the warm air cannot get out."
-   },
-   {
-    "t": "Cover the inside of the lid smoothly with foil, shiny side out. Prop the lid open with a stick so that the foil throws sunlight down into the box.",
+    "t": "Line the bottom of the box with black paper. Glue it down flat. Black paper takes in light and turns it into heat. Pack crumpled newspaper along the walls, about 3 cm thick. The paper traps air, and air is a poor carrier of heat, so less heat escapes.",
     "pic": {
      "k": "draw",
-     "w": 170,
-     "h": 110,
+     "w": 200,
+     "h": 80,
      "items": [
       [
-       "dark",
-       "M40 56h80v44h-80Z"
-      ],
-      [
        "paper",
-       "M48 64h64v30h-64Z"
+       "M40 20H160V70H40Z"
       ],
       [
-       "cut",
-       "M40 56L24 18H104L120 56"
+       "dark",
+       "M50 62H150"
+      ],
+      [
+       "soft",
+       "M44 24V62M156 24V62"
       ],
       [
        "thin",
-       "M150 6L96 60M160 30L104 70"
-      ],
-      [
-       "fill",
-       "M72 80a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+       "M170 62H190"
       ]
      ],
      "text": [
       [
-       66,
-       12,
-       "shiny lid"
+       100,
+       16,
+       "newspaper on the walls"
       ],
       [
-       148,
-       50,
-       "sun"
-      ],
-      [
-       80,
-       108,
-       "black inside, clear cover"
+       100,
+       78,
+       "black paper on the floor"
       ]
      ]
     }
    },
    {
-    "t": "Put the cooker in full sun at midday, with a piece of chocolate on bread inside, and another piece beside the cooker in the open. Check both every ten minutes.",
+    "t": "Cover the inside of the lid with foil, shiny side out. Smooth it flat with a cloth and glue it down. Foil bounces sunlight. Never look at the sunlight that bounces off the foil, because it can hurt your eyes. Do not point it at anyone's face.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 28H140V66H60Z"
+      ],
+      [
+       "soft",
+       "M64 32H136"
+      ],
+      [
+       "cut",
+       "M100 8L100 28M80 8L84 28M120 8L116 28"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "foil lid, shiny side out"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cover the open top of the box with the clear plastic. Pull it tight and tape it all round with no gaps. Light goes in, but the warm air stays inside. If you use glass from a photo frame, ask a grown-up to handle it and tape the edges.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 70,
+     "items": [
+      [
+       "paper",
+       "M50 34H150V60H50Z"
+      ],
+      [
+       "thin",
+       "M50 32H150"
+      ],
+      [
+       "cut",
+       "M70 8V30M100 8V30M130 8V30"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       68,
+       "clear plastic, taped tight"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Prop the lid open with a stick so that the foil points at the Sun. The foil should throw light down into the box. Check by looking at the shadow of the lid on the ground. The shadow should be as small as it can be. Move the flap every 15 minutes, as the Sun moves. In winter, when the Sun is low, tip the lid more steeply.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M60 50H140V80H60Z"
+      ],
+      [
+       "thin",
+       "M60 50H140"
+      ],
+      [
+       "fold",
+       "M60 50L40 14"
+      ],
+      [
+       "thin",
+       "M42 20L48 36M36 24L42 40"
+      ],
+      [
+       "cut",
+       "M10 8L40 36M18 8L48 36"
+      ]
+     ],
+     "text": [
+      [
+       110,
+       88,
+       "box"
+      ],
+      [
+       12,
+       86,
+       "stick holds the lid"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it. Put a small piece of chocolate on a steel katori inside the box, on the black paper. Put a second piece on a katori beside the box in the open. Start a clock. Every 10 minutes lift the plastic quickly with a cloth, and look. Write the time when each piece starts to melt. Use a thermometer if you have one, and write the number. Do not touch the hot katori with bare hands.",
     "pic": {
      "k": "cards",
      "c": [
-      "after 10 min: inside ___ / outside ___",
-      "after 20 min: inside ___ / outside ___",
-      "after 30 min: inside ___ / outside ___"
+      "time | box | in the open",
+      "0 min | ___ | ___",
+      "10 min | ___ | ___",
+      "20 min | ___ | ___",
+      "30 min | ___ | ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Change one thing and test again: the angle of the lid, a white bottom in place of black, no plastic cover. Which part matters most?",
+    "t": "Do the test at midday, between 11 and 2, on a day with a clear sky. In the cool months or in the monsoon, the Sun is weaker, so it takes longer. If the chocolate does not melt after an hour, check for gaps in the plastic, and turn the flap. Keep the cooker away from small children. Wash your hands afterwards.",
     "pic": {
      "k": "cards",
      "c": [
-      "what I changed: ___",
-      "what happened: ___"
+      "clear sky at noon: best",
+      "hazy or cloudy: slow",
+      "monsoon day: may not work",
+      "winter in the north: tip the lid"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Change one thing and test again on another sunny day. Take out the foil, or use white paper in place of black, or remove the plastic. Measure the same thing. Which change made the biggest difference? Write what each part does: foil catches light, black makes heat, plastic traps heat, newspaper keeps heat in.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "no foil: melt time ___",
+      "white floor: melt time ___",
+      "no plastic: melt time ___",
+      "full cooker: melt time ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Each part of the cooker has one job. Which part catches light, which makes heat, which traps heat? Where do you see the same three ideas: a car parked in the sun, a greenhouse, a black road at noon? Cooking on wood smoke harms the lungs of the people at the stove, most often women and children. What would change for a family who could cook with the sun?",
+  "after": "You can now build a solar cooker and test each part. Try this next: put a small closed steel box of cooked rice inside and see if it gets warm in one hour. Here is a question to think about: cooking on wood smoke harms the lungs of the people who cook, most often women and children. What would change for a family who could cook with the Sun?",
   "topics": [
    "sci.energy",
    "sci.light"
@@ -1011,136 +1769,197 @@
  },
  {
   "id": "raincatch",
-  "name": "How much rain falls on your roof?",
+  "name": "Measure the rain and work out what your roof could catch",
   "level": 4,
-  "idea": "Rain that falls on a roof can be caught and stored. A simple sum shows how much, and the answer is usually far more than people expect.",
-  "need": "a straight-sided jar or cut bottle, a ruler, a measuring tape or your own steps, a notebook, a rainy day (or rainfall numbers for your town)",
-  "about": "For more than a thousand years, people across India caught and stored water: stepwells in Gujarat and Rajasthan, tankas under desert homes, temple tanks in the south, bamboo pipes in Meghalaya. Measure the rain yourself, and work out what your own roof could give.",
+  "idea": "Rain on a roof is water that can be saved. One millimetre of rain on one square metre of roof is one litre of water. You can measure the rain with a jar and do the sum for your own roof.",
+  "need": "a straight-sided jar, tin or steel tumbler (the same width from top to bottom), a ruler marked in millimetres, a brick, a measuring tape or your own steps, a bucket, a notebook, a calculator, a grown-up",
+  "about": "You will make a rain gauge and measure the rain for two weeks of the rainy season. Then you will work out how many litres your roof could catch, and check the sum with a bucket. In India people have caught and stored rain for thousands of years in stepwells, tankas and temple tanks. Rajendra Singh and village women and men in Rajasthan brought back old johads, small earth dams, so that dry wells filled again. In 2003 Tamil Nadu made rooftop rain harvesting a rule for buildings.",
   "cover": {
    "k": "draw",
-   "w": 190,
-   "h": 100,
+   "w": 200,
+   "h": 70,
    "items": [
     [
-     "cut",
-     "M30 40L80 12L130 40M40 40V90H120V40"
-    ],
-    [
-     "thin",
-     "M130 40V78H150"
+     "paper",
+     "M40 24H160L150 38H50Z"
     ],
     [
      "cut",
-     "M150 66V94H180V66"
+     "M60 6L56 16M90 4L86 14M120 6L116 16M150 4L146 14"
     ],
     [
-     "soft",
-     "M151 80h28v13h-28Z"
+     "paper",
+     "M80 44H120V68H80Z"
     ],
     [
      "thin",
-     "M60 4V10M80 0V6M100 4V10"
+     "M80 56H120"
     ]
    ],
    "text": [
     [
-     80,
+     100,
      66,
-     "roof"
-    ],
-    [
-     165,
-     60,
-     "tank"
+     "roof, rain gauge"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Make a rain gauge. Stand a straight-sided jar in the open, away from walls and trees. After a day of rain, measure the depth of water with a ruler, in millimetres.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "date: ___",
-      "rain: ___ mm"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Measure your roof or terrace: length and width in metres. Count in big steps if you have no tape, and measure one step. Multiply to get the area in square metres."
-   },
-   {
-    "t": "Here is the useful fact: 1 millimetre of rain on 1 square metre is 1 litre of water. So litres = area in square metres x rain in millimetres.",
+    "t": "Make a rain gauge. Pick a jar or tin with straight sides and a flat bottom. A grown-up must cut a plastic bottle straight with a blade, if you use one. Stand it outside in the open, away from walls and trees. Tie it to a brick so that the wind does not blow it over. The rain must fall straight in.",
     "pic": {
      "k": "draw",
-     "w": 190,
-     "h": 100,
+     "w": 200,
+     "h": 90,
      "items": [
       [
-       "cut",
-       "M30 40L80 12L130 40M40 40V90H120V40"
+       "paper",
+       "M80 20H120V70H80Z"
       ],
       [
        "thin",
-       "M130 40V78H150"
+       "M80 56H120"
+      ],
+      [
+       "paper",
+       "M70 70h60v12h-60Z"
       ],
       [
        "cut",
-       "M150 66V94H180V66"
-      ],
-      [
-       "soft",
-       "M151 80h28v13h-28Z"
-      ],
-      [
-       "thin",
-       "M60 4V10M80 0V6M100 4V10"
+       "M60 4L56 14M90 2L86 12M120 4L116 14M150 2L146 12"
       ]
      ],
      "text": [
       [
-       80,
-       66,
-       "roof"
-      ],
-      [
-       165,
-       60,
-       "tank"
+       100,
+       88,
+       "jar on a brick, in the open"
       ]
      ]
     }
    },
    {
-    "t": "Work it out for the day you measured. A roof of 50 square metres in a 20 mm shower catches 50 x 20 = 1000 litres.",
+    "t": "Each morning at the same time, put your ruler straight down into the jar. Read the depth of water in millimetres. That number is the rain in millimetres. Write it in a table. Then empty the jar. If it rained for two days without emptying, write the total. On a dry day, write 0. Use the water for plants. Do this for at least two weeks.",
     "pic": {
      "k": "cards",
      "c": [
-      "my roof: ___ sq m",
-      "rain today: ___ mm",
-      "water: ___ litres"
+      "day | rain in mm",
+      "1 | ___",
+      "2 | ___",
+      "3 | ___",
+      "total after 14 days: ___ mm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now the whole year. Find your town's yearly rainfall (Jaipur about 600 mm, Bengaluru about 950 mm, Mumbai about 2400 mm) and multiply by your roof's area."
+    "t": "Measure your roof. Ask a grown-up to go up with you. Never go up in rain, wind or lightning. Measure the length and width of the flat part in metres. If you have no tape, take big steps and measure one step. Multiply length by width to get the area in square metres. A sloping roof counts only as its flat footprint.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h120v50h-120Z"
+      ],
+      [
+       "thin",
+       "M30 68H150"
+      ],
+      [
+       "thin",
+       "M160 10V60"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       78,
+       "length ___ m"
+      ],
+      [
+       180,
+       38,
+       "width ___ m"
+      ]
+     ]
+    }
    },
    {
-    "t": "A person needs roughly 100 litres a day for everything. For how many days could your roof's rain supply your family?",
+    "t": "Now do the sum. Litres of rain = area in square metres times rain in millimetres. A roof of 50 square metres in a 20 millimetre shower gets 50 times 20, which is 1,000 litres. Do the sum for your roof and for your 14 days of rain.",
     "pic": {
      "k": "cards",
      "c": [
+      "roof area: ___ square metres",
+      "rain: ___ mm",
+      "litres = area times mm",
+      "litres = ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check the sum with a bucket. Put a bucket under a rain pipe, or hold a large sheet of plastic on a small part of the roof. During a shower, measure how much water you collect. Measure the area it drained from. Does the real number match the sum? Not all rain can be caught. Some splashes and some dries. Engineers count on about eight parts out of ten. The first rain washes dust off the roof, so do not drink it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 14H140L130 30H50Z"
+      ],
+      [
+       "paper",
+       "M70 30V50"
+      ],
+      [
+       "paper",
+       "M60 50H90V74H60Z"
+      ],
+      [
+       "thin",
+       "M60 62H90"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       80,
+       "sum vs the bucket: ___ litres"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now do the whole year. Find your town's yearly rainfall from the India Meteorological Department or from a weather website. Some examples: Jaipur about 600 mm, Chennai about 1,400 mm, Bengaluru about 950 mm, Mumbai about 2,400 mm. Multiply your roof area by yearly rainfall, then multiply by 0.8. This is the water your roof could really give in a year.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "roof area: ___ square m",
       "yearly rain: ___ mm",
-      "roof catches: ___ litres a year",
-      "enough for ___ days"
+      "times 0.8 = ___ litres a year",
+      "per day: divide by 365"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "A family needs about 100 litres a day per person for drinking, washing and cooking. Divide your roof's litres by 100. How many person-days of water does your roof give? Store the water in a pot with a lid, so mosquitoes cannot breed. Use it within a week. Never drink it unless a grown-up has treated it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "litres a year: ___",
+      "divide by 100 per person per day",
+      "= ___ person-days",
+      "for a family of ___: ___ days"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Not all of it can be caught: some splashes, dries up or is too dirty at first. Engineers count on about eight parts in ten. Where does the rain on your roof go now? Follow the pipe. Where could a tank or a soak pit go? Why did so many old systems fall out of use, and why are towns bringing them back?",
+  "after": "You can now measure rain and work out what a roof could save. Try this next: find where your roof's rain goes now, and where a tank or soak pit could go. Here is a question to think about: why did many old water systems fall out of use, and why are towns bringing them back?",
   "topics": [
    "sci.water",
    "sci.weather"
@@ -1152,135 +1971,188 @@
  },
  {
   "id": "potcooler",
-  "name": "The pot-in-pot cooler",
+  "name": "Make a pot-in-pot cooler and test it",
   "level": 5,
-  "idea": "When water dries, it carries heat away. A cooler that works by drying needs no electricity at all.",
-  "need": "two unglazed clay pots, one small enough to sit inside the other with a gap of two fingers, sand, water, a cloth, two tomatoes or two bunches of coriander, a thermometer if you have one",
-  "about": "A matka keeps water cool because water seeps through the clay and dries on the outside, taking heat along. Mohammed Bah Abba, a teacher from a family of potters in northern Nigeria, used the same idea in the 1990s to build a fridge from two pots, and gave thousands of them to farming families. Build one and test whether it really works.",
+  "idea": "When water dries, it takes heat with it. A pot inside a pot with wet sand between them can keep things cooler. It needs no electricity. It works best in hot, dry air, and much less when the air is damp.",
+  "need": "two unglazed clay pots, one that fits inside the other with a gap of 3 cm all round (a potter, or kumhar, sells them cheaply), sand, a wet cloth, two steel tumblers of tap water, two thermometers if you have them, a clock, a notebook, a grown-up to lift the pots",
+  "about": "You will build a cooler from two pots and wet sand and test whether it keeps water cooler than the same water left in the air. It takes 30 minutes to build and three hours to test. Mohammed Bah Abba, a teacher from a family of potters in northern Nigeria, built this kind of cooler in the 1990s and gave thousands to farming families. Reports say vegetables lasted for weeks, not days.",
   "cover": {
    "k": "draw",
-   "w": 210,
-   "h": 110,
+   "w": 200,
+   "h": 70,
    "items": [
     [
-     "cut",
-     "M30 20C24 70 50 100 85 100C120 100 146 70 140 20"
+     "paper",
+     "M60 10H140L130 62H70Z"
+    ],
+    [
+     "paper",
+     "M76 20H124L118 58H82Z"
     ],
     [
      "soft",
-     "M34 22C30 66 54 94 85 94C116 94 140 66 136 22L120 22C122 58 106 80 85 80C64 80 48 58 50 22Z"
+     "M64 20H74M126 20H136M68 40H80M120 40H132"
     ],
     [
      "cut",
-     "M50 20C48 58 64 80 85 80C106 80 122 58 120 20"
-    ],
-    [
-     "fill",
-     "M69 56a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-    ],
-    [
-     "fill",
-     "M87 60a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-    ],
-    [
-     "thin",
-     "M24 14H146"
+     "M30 44C24 36 28 30 36 28"
     ]
    ],
    "text": [
     [
-     85,
-     8,
-     "wet cloth on top"
-    ],
-    [
-     176,
-     60,
-     "wet sand"
+     100,
+     68,
+     "inner pot, wet sand, outer pot"
     ]
    ]
   },
   "steps": [
    {
-    "t": "If the big pot has a hole in the bottom, block it with clay or a stone. Pour in sand, two fingers deep. Stand the small pot on the sand, so that the two rims are level."
-   },
-   {
-    "t": "Fill the gap between the pots with sand, all the way round, to the top.",
+    "t": "Ask a grown-up to carry the pots. If the big pot has a hole at the bottom, block it with a flat stone and clay. Pour sand into the big pot, 3 cm deep. Stand the small pot in the middle of the sand. The rims of the two pots should be level. Add or remove sand underneath if they are not.",
     "pic": {
      "k": "draw",
-     "w": 210,
-     "h": 110,
+     "w": 200,
+     "h": 80,
      "items": [
       [
-       "cut",
-       "M30 20C24 70 50 100 85 100C120 100 146 70 140 20"
+       "paper",
+       "M40 8H160L148 62H52Z"
+      ],
+      [
+       "paper",
+       "M70 14H130L124 54H76Z"
       ],
       [
        "soft",
-       "M34 22C30 66 54 94 85 94C116 94 140 66 136 22L120 22C122 58 106 80 85 80C64 80 48 58 50 22Z"
-      ],
-      [
-       "cut",
-       "M50 20C48 58 64 80 85 80C106 80 122 58 120 20"
-      ],
-      [
-       "fill",
-       "M69 56a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-      ],
-      [
-       "fill",
-       "M87 60a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+       "M54 54H146"
       ],
       [
        "thin",
-       "M24 14H146"
+       "M170 54H190"
       ]
      ],
      "text": [
       [
-       85,
-       8,
-       "wet cloth on top"
-      ],
-      [
-       176,
-       60,
-       "wet sand"
+       100,
+       78,
+       "3 cm of sand underneath"
       ]
      ]
     }
    },
    {
-    "t": "Pour water slowly onto the sand until the sand is soaked. Put one tomato inside the small pot and cover the top with a wet cloth."
+    "t": "Fill the gap between the two pots with sand, all the way up to the rim. Press the sand down. Pour water slowly onto the sand until it is soaked, and the sand stops drinking. About two to three mugs. Use water that you rinsed vegetables with, if you can.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 8H160L148 62H52Z"
+      ],
+      [
+       "paper",
+       "M70 14H130L124 54H76Z"
+      ],
+      [
+       "soft",
+       "M46 20H70M130 20H154M50 34H72M128 34H150M54 48H74M126 48H146"
+      ],
+      [
+       "cut",
+       "M30 4L46 18"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "sand in the gap, soaked"
+      ]
+     ]
+    }
    },
    {
-    "t": "Stand the cooler in the shade where a breeze passes. Put the second tomato beside it in the open: this is your comparison. Wet the sand again twice a day.",
+    "t": "Put one steel tumbler of tap water inside the small pot. Cover the top with a wet cloth, hanging over the edge. Put a second tumbler of the same water beside the pot, in the same shade. This is your comparison. Put a thermometer in each tumbler, or ask a grown-up to read it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 14H110L102 62H48Z"
+      ],
+      [
+       "paper",
+       "M60 20H90V44H60Z"
+      ],
+      [
+       "soft",
+       "M36 14H114"
+      ],
+      [
+       "paper",
+       "M130 30H156V62H130Z"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       80,
+       "tumbler in cooler, wet cloth on top"
+      ],
+      [
+       145,
+       78,
+       "tumbler in the open"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Stand the cooler in shade where a breeze blows. Never put it in full sun. Wet the sand again twice a day, in the morning and evening. Write the temperature of both tumblers every hour for three hours, starting at the start. If you have no thermometer, dip a finger and say which is cooler.",
     "pic": {
      "k": "cards",
      "c": [
-      "tomato 1: inside the cooler",
-      "tomato 2: outside, same shade"
+      "time | in pot | in the open",
+      "start | ___ | ___",
+      "1 hour | ___ | ___",
+      "2 hours | ___ | ___",
+      "3 hours | ___ | ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Each day, feel both tomatoes and the air inside the pot, and measure with a thermometer if you can.",
+    "t": "Repeat the test on three days: a dry day, a damp day, and a rainy day if you have one. Write the temperature difference each day. Which day did the cooler work best? Think about why. Water can dry only if the air can take it. Air that is already damp takes less.",
     "pic": {
      "k": "cards",
      "c": [
-      "day 1: inside ___ / outside ___",
-      "day 3: inside ___ / outside ___",
-      "day 6: inside ___ / outside ___"
+      "day | air | cooler difference",
+      "1 | dry | ___",
+      "2 | damp | ___",
+      "3 | rainy | ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now ask why. Wet the back of one hand and blow on both hands. Which feels cooler? The water drying on your skin takes heat from your hand, and the water drying from the sand takes heat from the inner pot."
+    "t": "Now find out why. Wet the back of one hand and dry the other. Blow on both. Which feels cooler? The water drying takes heat from your skin. In the same way, water drying from the sand takes heat from the inner pot. This is called evaporation. Wash your hands. Never eat food that smells or looks spoiled. Wash fruit and vegetables well.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "wet hand cooler: yes or no",
+      "in the pot: water dries, heat goes",
+      "damp air: little cooling",
+      "dry air: much cooling"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "How many more days did the cooled tomato last? Will this cooler work as well in Chennai's damp air as in Jodhpur's dry air? Think about where the water has to go. In northern Nigeria, vegetables that used to spoil in three days kept for three weeks: what did that change for the families who grew and sold them? Where else does drying cool things: sweat, a wet khus curtain, a desert cooler?",
+  "after": "You can now build a cooler and test when it works. Try this next: put one tomato in the cooler and one in the open, and count the days until each goes soft. Here is a question to think about: in Chennai's damp air and Jodhpur's dry air, where would this cooler work better, and why?",
   "topics": [
    "sci.states",
    "sci.energy",
@@ -1293,158 +2165,234 @@
  },
  {
   "id": "corner",
-  "name": "Design a corner for all beings",
+  "name": "Design a small corner that helps plants, animals and people",
   "level": 5,
-  "idea": "A good design gives every part more than one job and lets the waste of one part feed another. It starts from who lives there, not only from what people want.",
-  "need": "a corner you may change: a balcony, a terrace, a window ledge, a patch of ground. Paper, pencil, a measuring tape, and whatever you made in the earlier activities",
-  "about": "Solarpunk is a way of imagining the future: cities full of plants, sun and wind for power, old skills beside new tools, and room for every kind of life. A future like that is built one corner at a time. Design one, build a first version, and improve it.",
+  "idea": "A good design gives every part more than one job. The waste of one part feeds another. It starts by watching who already lives there, not by what people want.",
+  "need": "a corner you may change (a balcony, terrace, window ledge or patch of ground), graph paper or a notebook, a pencil, a measuring tape, whatever you made in the other activities, a few pots, local plants such as tulsi, marigold or hibiscus",
+  "about": "You will watch one corner, draw it on paper, and plan four parts that help each other. Then you will build the first version and check what changed after two weeks. Solarpunk is a way of imagining a future with plants, sun and room for every kind of life. You can make one corner now. It takes a week of watching and two weeks to test. Pick your own parts from the other activities, such as a water bowl, a drip bottle, a compost pot and local plants.",
   "cover": {
    "k": "draw",
    "w": 200,
-   "h": 100,
+   "h": 70,
    "items": [
     [
-     "cut",
-     "M10 90H190"
-    ],
-    [
-     "cut",
-     "M40 90V50M40 66C28 62 24 52 24 44M40 58C52 54 56 44 56 36M40 50C36 42 38 34 42 28"
+     "paper",
+     "M40 10h120v50h-120Z"
     ],
     [
      "soft",
-     "M84 78C90 90 122 90 128 78Z"
+     "M62 35a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
     ],
     [
-     "dark",
-     "M150 60h30v30h-30Z"
+     "soft",
+     "M94 30a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
     ],
     [
-     "thin",
-     "M100 30C104 26 110 26 114 30M96 20C100 16 104 16 108 20"
+     "soft",
+     "M121 38a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "cut",
+     "M80 35L90 32M110 32L120 36"
     ]
    ],
    "text": [
     [
-     40,
      100,
-     "plants"
-    ],
-    [
-     106,
-     100,
-     "water"
-    ],
-    [
-     165,
-     54,
-     "compost"
-    ],
-    [
-     106,
-     12,
-     "visitors"
+     68,
+     "a corner seen from above"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Watch first. Sit in your corner at three times of day. Where does the sun fall? Where does rain run? Who already lives there or passes through: ants, spiders, sparrows, lizards, moss?",
+    "t": "Watch first. Sit in your corner at three times of day: morning, noon and evening. Stay five minutes each time. Write where the Sun falls, where it is shady, and where rain runs. Count who comes: ants, sparrows, bees, lizards, squirrels. Do this for three days.",
     "pic": {
      "k": "cards",
      "c": [
-      "morning: sun ___ / visitors ___",
-      "noon: sun ___ / visitors ___",
-      "evening: sun ___ / visitors ___"
+      "time | sun or shade | who I saw",
+      "morning | ___ | ___",
+      "noon | ___ | ___",
+      "evening | ___ | ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Measure the corner and draw it from above on paper, to scale: one square on the paper for each hand-span."
-   },
-   {
-    "t": "List what each being needs: water, food, shade, a place to hide, a place to nest. List what the people of the house need from the corner too.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "birds: water, seeds, a perch",
-      "bees: flowers, shallow water",
-      "soil beings: peels, leaves, damp",
-      "people: ___"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Plan the parts, using what you have made: seed balls or paper pots for local plants, a water bowl, a drip bottle, a compost pot. Draw arrows to show what each part gives to another.",
+    "t": "Measure the corner with the tape, in centimetres. Draw it from above on graph paper. Use one square for 10 cm. Mark walls, doors, drains, taps and where the Sun and shade are. Draw it on a clean paper so you can try plans.",
     "pic": {
      "k": "draw",
      "w": 200,
-     "h": 100,
+     "h": 80,
      "items": [
       [
-       "cut",
-       "M10 90H190"
-      ],
-      [
-       "cut",
-       "M40 90V50M40 66C28 62 24 52 24 44M40 58C52 54 56 44 56 36M40 50C36 42 38 34 42 28"
+       "paper",
+       "M30 8h140v60h-140Z"
       ],
       [
        "soft",
-       "M84 78C90 90 122 90 128 78Z"
-      ],
-      [
-       "dark",
-       "M150 60h30v30h-30Z"
+       "M30 8H100V68H30Z"
       ],
       [
        "thin",
-       "M100 30C104 26 110 26 114 30M96 20C100 16 104 16 108 20"
+       "M160 8L172 14M158 22L170 28"
+      ],
+      [
+       "thin",
+       "M30 76H170"
       ]
      ],
      "text": [
       [
+       65,
        40,
+       "shade"
+      ],
+      [
+       135,
+       40,
+       "sun"
+      ],
+      [
        100,
-       "plants"
-      ],
-      [
-       106,
-       100,
-       "water"
-      ],
-      [
-       165,
-       54,
-       "compost"
-      ],
-      [
-       106,
-       12,
-       "visitors"
+       86,
+       "14 squares across = 140 cm"
       ]
      ]
     }
    },
    {
-    "t": "Check the plan: does every part do at least two jobs? Does any part's waste go unused? The compost feeds the plants, the plants feed and shade the visitors, the peels feed the compost."
-   },
-   {
-    "t": "Build the first version with what you have. After two weeks, look again: what works, what does not, who came? Change one thing and keep watching.",
+    "t": "Write what each being needs: water, food, shade, a place to hide. Write what the people at home need from the corner. Notice who needs the corner most. Use the table. Do not plant lantana. It is a garden plant from the Americas that takes over wild land. Choose tulsi, marigold, hibiscus or curry leaf. Bees and butterflies like them.",
     "pic": {
      "k": "cards",
      "c": [
-      "works: ___",
-      "does not work: ___",
-      "next change: ___"
+      "who | needs",
+      "bees | flowers, water",
+      "birds | water, shade, seeds",
+      "ants | leave them alone",
+      "us | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose four parts and plan where each goes on your drawing. A water bowl goes in shade, off the ground. Plants go where the Sun falls 4 to 6 hours. A compost pot goes in shade, with a lid. A drip bottle goes by the plant. Draw arrows between parts to show what each gives to another.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M10 8h180v64h-180Z"
+      ],
+      [
+       "soft",
+       "M35 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M140 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M37 56a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M142 56a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M57 30H137M45 42V50M150 42V50"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       32,
+       "plants"
+      ],
+      [
+       150,
+       32,
+       "bowl"
+      ],
+      [
+       45,
+       58,
+       "compost"
+      ],
+      [
+       150,
+       58,
+       "bottle"
+      ],
+      [
+       100,
+       86,
+       "arrows show what each part gives"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check the plan. Does every part do two jobs? A plant gives food and shade. A bowl gives water and a place to watch. Is any waste unused? Peels feed the compost. Compost feeds the plant. Is anything harmful, such as a bowl where a cat can reach birds? Change your drawing until each part passes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "part | job 1 | job 2",
+      "plant | food | shade",
+      "bowl | water | watching",
+      "compost | soil | uses peels"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Build the first version, one part at a time. Start with the water bowl and plants. Wait a week, then add the next. Wash your hands after soil. Do not move or hurt any animals already living there.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 70,
+     "items": [
+      [
+       "paper",
+       "M40 8h120v50h-120Z"
+      ],
+      [
+       "soft",
+       "M62 32a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M122 32a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       68,
+       "build one part at a time"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "After two weeks, check with numbers. Count visitors from your table. Count sprouts and leaves. Measure the compost pile. Compare with your first watching week. What works, what does not, and who came that you never saw before? Change one thing, and keep watching for another two weeks.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "before | after",
+      "visitors: ___ | ___",
+      "plants alive: ___ | ___",
+      "compost height: ___ | ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "What did you want that the other beings did not need? What did they need that you had not thought of? If every home on your street had one such corner, what would change for the birds, for the air, for the people? Draw your street as you would like it to be in thirty years.",
+  "after": "You can now watch a place, plan a corner and check how it works. Try this next: invite a neighbour to make a corner, and compare your results. Here is a question to think about: what did you want from the corner that the other beings did not need, and what did they need that you had not thought of?",
   "topics": [
    "sci.habitats",
    "sci.ecology",
