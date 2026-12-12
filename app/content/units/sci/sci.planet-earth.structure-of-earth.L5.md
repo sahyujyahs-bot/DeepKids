@@ -331,7 +331,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   - Ask: What do you think happens when it is pulled? (good: It gets longer and thinner.; It may split.)
   - Note: Do not correct the guess. The dough will answer.
 - **s3 (8 min) · grown-up needed**  
-  *Parent does:* Roll each lot into a thin sheet, about 3 millimetres thick and 18 centimetres wide. Stack the three sheets with dry flour between them. Cut 6 strips, each 30 centimetres long and 3 centimetres wide. Lay them side by side.  
+  *Parent does:* Roll each lot into a thin sheet, about 3 millimetres thick and 18 centimetres wide. Stack the three sheets with dry flour between them. Cut 6 strips, each 30 centimetres long and 3 centimetres wide. Three sheets with flour between make a strip about 1 centimetre (10 millimetres) thick. Lay them side by side.  
   *Parent says:* Each strip has three layers, like the layers of mud on an old sea floor. Which colour is on top?  
   *Child mode:* Roll and stack the sheets. Cut 6 strips, each 30 centimetres long.
   - Note: A grown-up cuts the strips with a blunt knife or a pizza wheel. The stack should be about 1 centimetre thick. If the strips are thinner, stack a fourth sheet. If you are short of dough, make 4 strips and use each twice, with a fresh layering each time.
@@ -346,9 +346,9 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   *Parent says:* Pull slowly. What do the layers do? Where is the strip thinnest? Does it split?  
   *Child mode:* Pull a strip 5 centimetres. Measure the thinnest place. Do it 3 times.
   - Ask: What happened to the strip? (good: It got thinner in one place, like a neck.; The layers were stretched thin, and the strip may have split.)
-  - Note: The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the 9 millimetres of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water.
+  - Note: The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the roughly 9 millimetres (8.6 worked out) of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water.
 - **s6 (4 min)**  
-  *Parent does:* Fill in the table. Compare your thickness with what an even spread would give: 12 millimetres for the pushed strip and 9 for the pulled strip. Ask your child to write what they thought, what they saw and why.  
+  *Parent does:* Fill in the table. Compare your thickness with what an even spread would give: 12 millimetres for the pushed strip and about 9 for the pulled strip. Ask your child to write what they thought, what they saw and why.  
   *Parent says:* Nothing was added or taken away. Why did the same dough make a ridge when pushed and a thin neck when pulled?  
   *Child mode:* Write what you thought, what you saw and why.
   - Note: The finding is that the direction of the force decided the shape. Dough is only a model: real rock folds because it is hot and under great pressure, over millions of years. It cannot show the heat or the time. A strip that did not fold is still worth a talk about why. If the dough keeps sticking, or a child should not handle wheat, use soft modelling clay in three colours.

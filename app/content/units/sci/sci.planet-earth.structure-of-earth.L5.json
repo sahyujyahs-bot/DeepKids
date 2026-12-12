@@ -577,18 +577,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range, a backup (a stack of folded cloths if the dough sticks) and a note that dough is a model: the real rock folds because it is hot and under great pressure. Group rules were followed: no outdoor activity in storms or lightning, no going near water edges, no digging near roads or walls, safe household materials only. The dough is made of atta and water and goes in the bin. Fact check 11 Dec 2026: 14 items checked against reference knowledge (no web page re-fetched). Corrected: the sea floor is almost nowhere older than 200 million years (a small patch under the eastern Mediterranean is older, so it was removed from the example); India's speed is 4 to 5 cm a year; Chennai to the Himalaya is about 1,900 km, so 2,500 km is more than that, not about that; the shaligram line no longer says 'old people of the Himalaya'; the purple frog was 'described to science' in 2003 CE. The dough ridge and neck sizes are estimates and now say so. Added: Trans-Alaska pipeline example, beetroot juice quantity, a clay backup for dough.",
+  "note": "Deep fields only, written on paper and not tried at home, so the deep truth says 'should'. The helper who writes the experiment must give amounts as a range, a backup (a stack of folded cloths if the dough sticks) and a note that dough is a model: the real rock folds because it is hot and under great pressure. Group rules were followed: no outdoor activity in storms or lightning, no going near water edges, no digging near roads or walls, safe household materials only. The dough is made of atta and water and goes in the bin. Fact check 11 Dec 2026: 14 items checked against reference knowledge (no web page re-fetched). Corrected: the sea floor is almost nowhere older than 200 million years (a small patch under the eastern Mediterranean is older, so it was removed from the example); India's speed is 4 to 5 cm a year; Chennai to the Himalaya is about 1,900 km, so 2,500 km is more than that, not about that; the shaligram line no longer says 'old people of the Himalaya'; the purple frog was 'described to science' in 2003 CE. The dough ridge and neck sizes are estimates and now say so. Added: Trans-Alaska pipeline example, beetroot juice quantity, a clay backup for dough. Second fact check (12 Dec 2026): 7 confirmed, 1 corrected, 0 softened, 2 left. Confirmed by standard references: Atlantic ridge about 16,000 km, last reversal about 780,000 years ago, Barren Island, Talchir ice scratches, Reunion hotspot and Chagos-Laccadive ridge, Bird 2003, Kattenhorn and Prockter 2014, purple frog (Biju and Bossuyt 2003) and Seychelles, Kohinoor 'said to be', India's tsunami centre. Corrected: the Squeeze and Stretch numbers 12 and 9 mm were right for a 10 mm strip but the text now says three 3 mm sheets with flour make about 1 cm and that 9 is 8.6 rounded; no drawing number changed.",
   "main_investigation": "The Squeeze and Stretch Test: a strip of atta dough about 30 centimetres long and 1 centimetre thick, layered with flour and coloured thin layers (turmeric, beetroot), is pushed 5 centimetres from one end against a book, then a fresh identical strip is pulled 5 centimetres apart. The child measures how thick the strip becomes in the middle, and draws the layers. Each test is done three times. Fair test: same dough, same size, same distance, only the direction changes.",
   "verify": [
-   "The 5 cm a year of India, the age of the sea floor, the 16,000 km Atlantic ridge, and the last reversal 780,000 years ago.",
-   "Barren Island as India's only confirmed active volcano and the 2004 CE earthquake effects on Tamil Nadu.",
-   "Talchir ice scratches in Odisha and most of India's coal being in Gondwana rocks.",
-   "The Chagos-Laccadive link to the Reunion hotspot, and Lakshadweep on that ridge.",
-   "Peter Bird's count, views of Stern, Foulger and Anderson, Kattenhorn and Prockter 2014 on Europa, the purple frog and the Seychelles.",
-   "Kohinoor from Kollur (said to be).",
-   "Purananuru 192, Chandogya Upanishad 6.1.4 and Dhammapada 277 as sources.",
-   "India's tsunami warning system and earthquake zone map.",
-   "The dough ridge and neck depths: a parent must try the Squeeze and Stretch Test once."
+   "Chandogya Upanishad 6.1.4, Purananuru 192 and Dhammapada 277: numbers match standard references but the paraphrases need a reader of the text.",
+   "The dough ridge and neck depths: a parent must try the Squeeze and Stretch Test once (even-spread figures recomputed by program: 10 mm strip pushed to 25 cm gives 12 mm, pulled to 35 cm gives 8.6 mm, shown as about 9)."
   ],
   "flashcard_words": [
    "plate",
@@ -994,7 +987,7 @@
     },
     {
      "art": "Three thin dough sheets stacked with flour dusted between them and cut into strips.",
-     "caption": "2. Roll each lot into a thin sheet about 3 millimetres thick. Stack the three with dry flour between them. Cut the stack into 6 strips, each 30 centimetres long and 3 centimetres wide."
+     "caption": "2. Roll each lot into a thin sheet about 3 millimetres thick. Stack the three with dry flour between them. Cut the stack into 6 strips, each 30 centimetres long and 3 centimetres wide. Three sheets with flour between make a strip about 1 centimetre thick."
     },
     {
      "art": "One layered strip lying on a board with a book at one end and a hand pushing the other end.",
@@ -1043,7 +1036,7 @@
     {
      "id": "s3",
      "mins": 8,
-     "do": "Roll each lot into a thin sheet, about 3 millimetres thick and 18 centimetres wide. Stack the three sheets with dry flour between them. Cut 6 strips, each 30 centimetres long and 3 centimetres wide. Lay them side by side.",
+     "do": "Roll each lot into a thin sheet, about 3 millimetres thick and 18 centimetres wide. Stack the three sheets with dry flour between them. Cut 6 strips, each 30 centimetres long and 3 centimetres wide. Three sheets with flour between make a strip about 1 centimetre (10 millimetres) thick. Lay them side by side.",
      "say": "Each strip has three layers, like the layers of mud on an old sea floor. Which colour is on top?",
      "kid": "Roll and stack the sheets. Cut 6 strips, each 30 centimetres long.",
      "adult": true,
@@ -1083,12 +1076,12 @@
        ]
       }
      ],
-     "parent": "The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the 9 millimetres of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water."
+     "parent": "The strip should thin into a neck. Our estimate, not a measured result, is a thinnest place of perhaps 3 to 7 millimetres, thinner than the roughly 9 millimetres (8.6 worked out) of an even spread. Your dough may differ. It may split. A strip that is too dry splits too early, and one too wet sags. If the ends slip off the cards, press harder or use a little water."
     },
     {
      "id": "s6",
      "mins": 4,
-     "do": "Fill in the table. Compare your thickness with what an even spread would give: 12 millimetres for the pushed strip and 9 for the pulled strip. Ask your child to write what they thought, what they saw and why.",
+     "do": "Fill in the table. Compare your thickness with what an even spread would give: 12 millimetres for the pushed strip and about 9 for the pulled strip. Ask your child to write what they thought, what they saw and why.",
      "say": "Nothing was added or taken away. Why did the same dough make a ridge when pushed and a thin neck when pulled?",
      "kid": "Write what you thought, what you saw and why.",
      "adult": false,
