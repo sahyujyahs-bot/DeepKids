@@ -15,40 +15,48 @@
 6. You will be able to describe at least two explanations of lift, and say why people still argue about them.
 
 ## Terms
-- **Lift**: The part of the air's push on a wing that points across the flow. For a plane it points up. *e.g.* A paper plane that glides is held up by lift.
-- **Drag**: The push of the air against the way something moves. It slows a plane down. *e.g.* Your hand held out of a bus window feels drag.
+- **Force**: A push or a pull, counted in newtons. *e.g.* The air pushing up on a wing is a force.
+- **Newton**: The unit of force, where one newton is about the weight of a 100 gram tomato. *e.g.* A paper clip weighs about 0.01 newtons.
 - **Weight**: The pull of gravity on something. *e.g.* A paper plane with a clip is pulled down by its weight.
-- **Mass**: How much matter is in something. It stays the same when the thing goes to the Moon. *e.g.* A 5 gram paper plane has a mass of 5 grams.
+- **Mass**: How much matter is in something, which stays the same when the thing goes to the Moon. *e.g.* A 5 gram paper plane has a mass of 5 grams.
+- **Gravity**: The pull between the Earth and everything on it, which science can describe although it has no final answer on what gravity is. *e.g.* A dropped paper clip falls because the Earth pulls it down.
+- **Lift**: The push of moving air on a wing across the flow, which for a plane points up. *e.g.* A paper plane that glides is held up by lift.
 - **Thrust**: The push that moves a plane forward, from a propeller or a jet engine, or from your arm for a paper plane. *e.g.* Your throw gives a paper plane its thrust.
-- **Gravity**: The pull between the Earth and everything on it. Science can say what gravity does, but has no final answer on what it is. *e.g.* A dropped paper clip falls because the Earth pulls it down.
+- **Drag**: The push of the air against the way something moves, which slows a plane down. *e.g.* A postcard held upright as you walk feels drag.
+- **Particle**: A tiny piece of matter, far too small to see. *e.g.* Air is made of enormous numbers of particles that move about.
 - **Wing area**: The size of the flat top of a wing, measured in square centimetres or square metres. *e.g.* An A4 dart plane has wings of close to 300 square centimetres.
-- **Density**: How much matter fills a space. Thin air has a low density and thick air has a high density. *e.g.* Air near Leh is thinner than air in Chennai.
+- **Density**: How much matter is packed into each cubic metre, so thin air has a low density and thick air a high one. *e.g.* Air near Leh is thinner than air in Chennai.
+- **Cubic metre**: The size of a box one metre long, one metre wide and one metre high. *e.g.* Near the sea, one cubic metre of air has a mass of about 1.2 kilograms.
+- **Square**: A number multiplied by itself, so doubling the speed makes the lift 2 × 2, which is 4 times as big. *e.g.* The square of 3 is 9.
+- **Square root**: The number that, multiplied by itself, gives the number you started with. *e.g.* The square root of 4 is 2, so a plane four times heavier needs twice the speed.
 - **Wing loading**: The weight carried by each square metre of wing. *e.g.* An airliner carries close to 570 kilograms on each square metre of wing, and a paper dart carries much less.
+- **Runway**: A long strip of hard ground that a plane runs along to take off and to land. *e.g.* A loaded airliner needs two or three kilometres of runway.
+- **Tonne**: A thousand kilograms. *e.g.* An airliner weighs about 70 tonnes.
 - **Angle of attack**: The angle between a wing and the air meeting it. *e.g.* Tilting a card up in the wind raises its angle of attack.
 - **Stall**: A sudden loss of lift when a wing is tilted too far, because the smooth flow breaks away. *e.g.* A card tilted too far in the wind feels bumpy and loses its push.
+- **Alula**: A small group of feathers at the front of a bird's wing that helps at slow speed. *e.g.* A bird extends her alula when she lands.
 - **Camber**: A gentle curve along a wing. *e.g.* A bird's wing has camber, and a flat card has none.
+- **Wind tunnel**: A tube in which air is blown past a model so that people can measure lift and drag. *e.g.* The Wright brothers made a small wind tunnel to test wing shapes.
 - **Flap**: A movable panel on the back of a wing that makes the wing larger and with more curve. *e.g.* Flaps slide out at take-off and landing.
 - **Slat**: A movable panel on the front of a wing that helps the air follow the wing at a high tilt. *e.g.* Slats open on the front of the wing when a plane flies slowly.
-- **Glide ratio**: How far a glider goes forward for each metre it falls. It equals lift divided by drag. *e.g.* A glider that falls 100 metres and flies 1,700 metres forward has a glide ratio of 17.
+- **Glide ratio**: How far a glider goes forward for each metre it falls, which equals lift divided by drag. *e.g.* A glider that falls 100 metres and flies 1,700 metres forward has a glide ratio of 17.
 - **Propeller**: A spinning wing that pushes air backward, so the plane is pushed forward. *e.g.* A small plane has a propeller on its nose.
 - **Jet engine**: An engine that takes in air and throws it out backward fast, so the plane is pushed forward. *e.g.* Airliners use jet engines.
-- **Upthrust**: The push upward from a fluid on a thing that sits in it, such as air on a balloon or water on a boat. *e.g.* A hot-air balloon is held up by upthrust.
-- **Wind tunnel**: A tube in which air is blown past a model so that people can measure lift and drag. *e.g.* The Wright brothers made a small wind tunnel to test wing shapes.
+- **Thermal**: A rising column of warm air. *e.g.* A kite circling above a city is often riding a thermal.
+- **Soaring**: Flying for a long time without flapping or an engine, by riding rising air. *e.g.* A black kite soars above a city in the afternoon.
 - **Winglet**: A small upright fin at the tip of a wing that cuts the swirl of air at the tip. *e.g.* Many airliners have winglets.
 - **Sailplane**: A plane with long thin wings and no engine, made for gliding for a long time. *e.g.* A sailplane can glide a long way on rising warm air.
-- **Thermal**: A rising column of warm air. *e.g.* A kite circling above a city is often riding a thermal.
-- **Square**: A number multiplied by itself. Doubling the speed makes the lift 2 × 2, which is 4 times as big. *e.g.* The square of 3 is 9.
-- **Square root**: The number that, multiplied by itself, gives the number you started with. *e.g.* The square root of 4 is 2, so a plane four times heavier needs twice the speed.
-- **Speed of sound**: How fast sound travels, about 343 metres per second in air at 20 degrees Celsius. *e.g.* A plane near this speed meets new problems.
-- **Shock wave**: A thin sheet of sudden pressure change that forms where air moves faster than sound. *e.g.* A shock wave forms on the wing of an airliner flying very fast.
+- **Upthrust**: The push upward from a fluid on a thing that sits in it, such as air on a balloon or water on a boat. *e.g.* A hot-air balloon is held up by upthrust.
+- **Helium**: A very light gas that is far less dense than air. *e.g.* A helium balloon at a fair rises because helium is far lighter than air.
+- **Hydrofoil**: A wing that works under water and lifts the body of a fast boat clear of the waves. *e.g.* Some fast ferries ride on hydrofoils.
+- **Biplane**: A plane with two wings, one above the other. *e.g.* Sarla Thakral flew a Gipsy Moth, which was a biplane.
+- **Speed of sound**: How fast sound travels, which is about 1,060 kilometres per hour at the height where airliners cruise. *e.g.* A plane near this speed meets new problems.
+- **Shock wave**: A thin sheet of sudden pressure change that forms where air flow reaches the speed of sound. *e.g.* A shock wave forms on the wing of an airliner flying very fast.
 - **Swept wing**: A wing slanted backward, which helps a plane fly near the speed of sound. *e.g.* Airliners have swept wings.
-- **Trim**: Where the weight sits along a plane, which sets whether the nose goes up or down. *e.g.* A clip too far forward makes a paper plane dive.
-- **Fuselage**: The body of a plane, which holds people, cargo and the controls. *e.g.* A paper dart's middle fold is its fuselage.
-- **Vimana**: A flying chariot in old Indian stories, such as the Pushpaka vimana of the Ramayana. *e.g.* Children read about the vimana in epics.
-- **Alula**: A small group of feathers at the front of a bird's wing that helps at slow speed. *e.g.* A bird extends her alula when she lands.
-- **Newton**: The unit of force. One newton is about the weight of a 100 gram tomato. *e.g.* A paper clip weighs about 0.01 newtons.
-- **Tonne**: A thousand kilograms. *e.g.* An airliner weighs about 70 tonnes.
-- **Soaring**: Flying for a long time without flapping or an engine, by riding rising air. *e.g.* A black kite soars above a city in the afternoon.
+- **Pressure**: How hard air presses on each square centimetre of a surface. *e.g.* Gauges set into a test wing read less pressure on top than underneath.
+- **Circulation**: A gentle circling of air around a wing that can be added to a straight stream to describe the flow. *e.g.* Kutta and Zhukovsky found a formula for lift from the circulation around a wing.
+- **Vimana**: A flying chariot in old Indian stories. *e.g.* A reader of the Ramayana meets the Pushpaka vimana, a chariot that carries Rama home.
+- **Vymanika Shastra**: A Sanskrit text about aircraft, written down between about 1900 and 1922, that says its knowledge is ancient. *e.g.* Five engineers at the Indian Institute of Science tested its designs in 1974.
 
 ## Explanations
 ### Four forces act on anything that flies: weight, lift, thrust and drag · *defined*
@@ -339,7 +347,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 ## Games
 ### g1 · Flight Test: a card game about lift, weight and glides (25 min)
 - **rules:** Shuffle the 20 cards and put them in one pile with the problem side up. Nobody looks at the back.; Turn up the top card. Everyone writes an answer on a slip. Use paper for sums.; Turn the card over and read the back aloud. Each player who is right earns 1 point.; A card that asks you to defend an answer gives a point for any answer with a good reason. Say your reason aloud.; If two players disagree and each can give a reason, the group decides together.; After 20 cards the game ends. The most points wins. A tie is a shared win.; To play alone, or as a team, count how many cards you get right out of 20 and try to beat your last score.
-- **Printable cards: 20 two-sided cards. The problem is on the front and the answer is on the back:** A plane flies twice as fast with the same wing at the same tilt. How many times bigger is the lift? (back: 4 times. Lift grows with the square of the speed, and 2 × 2 = 4.); A plane flies three times as fast with the same wing. How many times bigger is the lift? (back: 9 times. 3 × 3 = 9.); A plane flies at half its speed with the same wing. What happens to the lift? (back: It becomes a quarter. Half of a half is a quarter.); A plane's wing area doubles and the speed stays the same. How many times bigger is the lift? (back: 2 times. Lift grows in step with the wing area.); One glider is 9 times heavier than another, with the same wing. How many times faster must it fly to stay up? (back: 3 times as fast. The speed needed grows with the square root of the weight, and the square root of 9 is 3.); A plane flies level at a steady speed with 4,000 newtons of lift. How heavy is it? (back: 4,000 newtons. In steady level flight, lift equals weight.); Lift is bigger than weight. What does the plane do? (back: It climbs. If lift were smaller than weight, it would sink.); A glider falls 200 metres while it flies 6 kilometres forward. What is its glide ratio? (back: 30. 6,000 metres ÷ 200 metres = 30.); A glider has a glide ratio of 25 and starts 800 metres up. How far can it go in still air? (back: 20 kilometres. 800 × 25 = 20,000 metres.); A glider has a glide ratio of 10 and starts 2 kilometres up. How far can it go in still air? (back: 20 kilometres. 2 kilometres × 10 = 20 kilometres.); A card is tilted so far that the push on your hand drops and the card shakes. What is this called? (back: A stall. The smooth air has broken away from the top of the card.); A plane has stalled. What is the pilot's first move? (back: Lower the nose, so that the tilt is smaller and the air flows smoothly again.); The air at a high airport is thin. How does that change a plane's take-off? (back: It needs a faster take-off and a longer run, because thin air makes less lift at the same speed.); True or false: the engines of an airliner hold it up. (back: False. The wings make the lift. The engines push air backward to move the plane forward.); Which way does a propeller push the air, and which way is the plane pushed? (back: The air goes backward and the plane is pushed forward.); A flyer is made twice as long in every direction. How many times heavier is it, how many times bigger are its wings, and what happens to its wing loading? (back: 8 times heavier, 4 times the wing area, so the wing loading doubles and it must fly faster.); Which glides farther, a long thin wing or a short broad wing of the same area? What is the short broad wing good for? (back: The long thin wing wastes less lift at its tips, so it glides farther. The short broad wing helps in turning tightly and taking off in a small space.); What holds up a hot-air balloon? (back: Upthrust. The balloon pushes aside air that is heavier than the hot air inside it.); One friend says a wing lifts because it turns air downward. Another says it is because of lower pressure above. Who is right? Defend your answer. (back: Both can be defended. The two describe the same push in different words. Score a point for any answer with a reason.); A racing car has a wing upside down. Which way does it push, and why? (back: It pushes down, so the tyres grip the road harder in corners.)
+- **Printable cards: 20 two-sided cards. The problem is on the front and the answer is on the back:** A plane flies twice as fast with the same wing at the same tilt. How many times bigger is the lift? (back: 4 times. Lift grows with the square of the speed, and 2 × 2 = 4.); A plane flies three times as fast with the same wing. How many times bigger is the lift? (back: 9 times. 3 × 3 = 9.); A plane flies at half its speed with the same wing. What happens to the lift? (back: It becomes a quarter. Half of a half is a quarter.); A plane's wing area doubles and the speed stays the same. How many times bigger is the lift? (back: 2 times. Lift grows in step with the wing area.); One glider is 9 times heavier than another, with the same wing. How many times faster must it fly to stay up? (back: 3 times as fast. The square root of 9 is 3, so nine times the weight needs three times the speed.); A plane flies level at a steady speed with 4,000 newtons of lift. How heavy is it? (back: 4,000 newtons. In steady level flight, lift equals weight.); At Leh the air is about seven-tenths as dense as at Chennai. About how much faster must a plane fly there to make the same lift? (back: About one-fifth faster. 1.2 × 1.2 × 0.7 comes to about 1.); A glider falls 200 metres while it flies 6 kilometres forward. What is its glide ratio? (back: 30. 6,000 metres ÷ 200 metres = 30.); A glider has a glide ratio of 25 and starts 800 metres up. How far can it go in still air? (back: 20 kilometres. 800 × 25 = 20,000 metres.); Two gliders have the same wings, but one carries 10 kilograms of water. Which flies faster along the glide, and which goes farther? (back: The heavy one flies faster, and both go about as far. The glide ratio comes from the shape of the wing, and more weight only raises the speed.); A card is tilted so far that the push on your hand drops and the card shakes. What is this called? (back: A stall. The smooth air has broken away from the top of the card.); A plane has stalled. What is the pilot's first move? (back: Lower the nose, so that the tilt is smaller and the air flows smoothly again.); The air at a high airport is thin. How does that change a plane's take-off? (back: It needs a faster take-off and a longer run, because thin air makes less lift at the same speed.); True or false: the engines of an airliner hold it up. (back: False. The wings make the lift. The engines push air backward to move the plane forward.); Which way does a propeller push the air, and which way is the plane pushed? (back: The air goes backward and the plane is pushed forward.); A flyer is made twice as long in every direction. How many times heavier is it, how many times bigger are its wings, and what happens to its wing loading? (back: 8 times heavier, 4 times the wing area, so the wing loading doubles and it must fly faster.); Which glides farther, a long thin wing or a short broad wing of the same area? What is the short broad wing good for? (back: The long thin wing wastes less lift at its tips, so it glides farther. The short broad wing helps in turning tightly and taking off in a small space.); What holds up a hot-air balloon? (back: Upthrust. The balloon pushes aside air that is heavier than the hot air inside it.); One friend says a wing lifts because it turns air downward. Another says it is because of lower pressure above. Who is right? Defend your answer. (back: Both can be defended. The two describe the same push in different words. Score a point for any answer with a reason.); A racing car has a wing upside down. Which way does it push, and why? (back: It pushes down, so the tyres grip the road harder in corners.)
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and 20 boxes in a row for the cards:** Name of each player, then 20 boxes. Tick the box for every card you answered right.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 20 cards. Shuffle them with the problem side up. Rule up a score sheet with a row for each player.  
@@ -355,7 +363,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
   *Parent does:* Play the next 7 cards. Say your reason aloud before you turn each card over.  
   *Parent says:* Say why you chose your answer, then we check.  
   *Child mode:* Play 7 more cards. Say your reasons aloud.
-  - Note: One card has two answers worth defending. Accept either with a reason.
+  - Note: Accept either answer on the card that asks you to defend one, if it comes with a reason.
 - **g1s4 (4 min)**  
   *Parent does:* Play the last 6 cards. Add up the points. Talk about which card was hardest.  
   *Parent says:* Which card made you think hardest?  
@@ -435,7 +443,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
   *Parent says:* Which explanation makes most sense to you? Why?  
   *Child mode:* Pick the explanation you like best. Say why.
   - Ask: Do you think one explanation must be right and the others wrong? (good: A good answer says all three describe the same push in different ways, and scientists still argue about which to teach first.)
-  - Note: The aim is not to pick a winner. Scientists use all three and argue about which is the best to teach first.
+  - Note: The aim is not to pick a winner. Scientists use all three and argue about which to teach first. Some books say the air over the top must catch up with the air below. Wind tunnel films show that this is false.
   - Think: What would you test to tell the explanations apart?
 
 ## Activities
@@ -497,7 +505,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 
 ## Projects
 ### p1 · Kite watch: five days of birds that soar (68 min, 5 days)
-- **record:** Make a table with a row for each day and columns for the time, the weather, the birds you saw and how many flaps and glides you counted.
+- **record:** Make a table with a row for each day. Add columns for the time, the weather, the birds you saw, and your count of flaps and glides.
 - **schedule:** day 1: Choose a spot, set up the log and watch for 15 minutes. (20 min); day 2: Watch for 10 minutes at the same time. (12 min); day 3: Watch for 10 minutes at the same time. (12 min); day 4: Watch for 10 minutes at the same time. (12 min); day 5: Watch for 10 minutes and compare the five days. (12 min)
 - **p1s1 (20 min)**  
   *Parent does:* Choose a window or a balcony with a view of the sky. Watch for 15 minutes at the same time each day. Write what birds you see, whether they flap or glide, and what the weather is. Look for a kite, a crow or a pigeon.  
@@ -568,7 +576,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 4. (mcq) A paper plane dives early when it carries two clips and is thrown gently. What would help most?  
    Options: A firmer throw, for more speed / A gentler throw / A shorter room  
    **Answer:** A firmer throw, for more speed. *Why:* A heavier plane needs more speed to make the same lift. A firm throw gives that speed.
-5. (sort) Sort each one by whether it makes lift, thrust or both.  
+5. (sort) Sort each one by whether it makes lift or makes thrust.  
    **Answer:** the wing of a plane → Makes lift; a propeller blade pushing air backward → Makes thrust; a jet engine → Makes thrust; a sailplane's long wing → Makes lift; your arm throwing a paper dart → Makes thrust. *Why:* Wings turn air downward to make lift. Propellers, jets and a thrown arm push the plane forward.
 6. (match) Match each word with its meaning.  
    **Answer:** Stall → A sudden loss of lift at too big a tilt; Glide ratio → Distance forward for each metre fallen; Wing loading → Weight carried on each square metre of wing; Drag → The air's push against the way a plane moves. *Why:* These four words describe how a wing works.
@@ -578,8 +586,8 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    **Answer:** The wings make the lift that holds the plane up. The engines push the plane forward, and the forward speed makes the wings work.. *Why:* A strong answer separates lift from thrust and says where each comes from.
 9. (write) Why does a paper plane with two clips on the nose need to be thrown harder than a plain one?  
    **Answer:** It is heavier, so it needs more lift to stay up. Lift grows with speed, so it needs a firmer throw to fly as far.. *Why:* A strong answer links weight, lift and speed.
-10. (draw) Draw a plane gliding with four arrows: lift, weight, drag and thrust or gravity pull. Label each.  
-   **Answer:** A plane with lift up from the wing, weight down, drag backward and thrust forward, with the arrows in the right directions.. *Why:* Lift is up, weight is down, drag is back and thrust is forward.
+10. (draw) Draw a plane in level flight with four arrows: lift, weight, thrust and drag. Label each.  
+   **Answer:** A plane with lift up from the wings, weight down, thrust forward and drag backward, with each arrow labelled.. *Why:* Lift is up, weight is down, drag is back and thrust is forward.
 11. (perspective) Is the lift of a wing best explained by pressure or by air turned downward?  
    **Answer:** Answers vary. A strong answer says both describe the same push and neither is marked right.. *Why:* Scientists use both. They argue over which is the better explanation to teach first.
 12. (mcq) A glider falls 100 metres and flies 3 kilometres. What is its glide ratio?  
@@ -587,21 +595,22 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    **Answer:** 30. *Why:* 3 kilometres is 3,000 metres, and 3,000 ÷ 100 = 30.
 13. (fill) A glider with a glide ratio of 15 starts 200 metres up. It flies about ____ metres forward.  
    **Answer:** ['3000']. *Why:* 200 × 15 = 3,000 metres.
-14. (count) A sailplane has a glide ratio of 40. It starts 1,000 metres up. How many kilometres can it fly forward?  
-   **Answer:** 40. *Why:* 1,000 × 40 = 40,000 metres, which is 40 kilometres.
-15. (truefalse) A wing makes more lift if it is tilted more, with no limit.  
-   **Answer:** False. *Why:* False. Lift grows with tilt up to a point, and then the wing stalls and lift drops.
+14. (write) Why does an airliner slide out flaps before landing, and draw them in again after take-off?  
+   **Answer:** Flaps make the wing bigger and more curved, so it makes enough lift at the slow landing speed. They add a lot of drag, so the pilots draw them in once the plane has climbed away.. *Why:* A strong answer says what flaps do for lift at slow speed and what they cost in drag.
+15. (mcq) A paper dart carries about 170 grams on each square metre of wing. An airliner carries about 570 kilograms. Which must fly faster, and why?  
+   Options: The paper dart, because it is smaller / Both fly at the same speed / Neither, because the engines hold them up / The airliner, because each square metre of wing carries far more  
+   **Answer:** The airliner, because each square metre of wing carries far more. *Why:* Each square metre of the airliner's wing must make over three thousand times as much lift, so the plane must fly much faster.
 ### Wing loading, glides and old stories (stretch) (stretch, 15 questions)
 1. (mcq) A plane is 21 percent heavier. About how much faster must it fly to stay up, with the same wing?  
    Options: About 21 percent faster / About 10 percent faster / About 42 percent faster  
    **Answer:** About 10 percent faster. *Why:* The speed needed grows with the square root of the weight. 1.1 × 1.1 is about 1.21, so 10 percent more speed covers 21 percent more weight.
-2. (fill) A 5 gram dart has 0.03 square metres of wing. Its wing loading is ____ grams on each square metre.  
-   **Answer:** ['167']. *Why:* 5 ÷ 0.03 is close to 167.
+2. (fill) A paper plane of 6 grams has 0.04 square metres of wing. Its wing loading is ____ grams on each square metre.  
+   **Answer:** ['150']. *Why:* 6 ÷ 0.04 = 150 grams on each square metre.
 3. (truefalse) A bigger bird, twice as long in every direction as a smaller bird of the same shape, has the same wing loading.  
    **Answer:** False. *Why:* False. Its weight grows 8 times and its wing area 4 times, so its wing loading doubles.
 4. (mcq) An airliner flies at 840 kilometres per hour. Why are its wings swept back?  
-   Options: To handle the fast air near the speed of sound / To look better / To carry more passengers  
-   **Answer:** To handle the fast air near the speed of sound. *Why:* Near the speed of sound, air flowing over a straight wing can form a shock wave. A swept wing delays this.
+   Options: To look better / To carry more passengers / To handle the fast air near the speed of sound / To keep the engines cool  
+   **Answer:** To handle the fast air near the speed of sound. *Why:* Near the speed of sound, air flowing over a straight wing forms a shock wave and the drag rises steeply. A swept wing delays this.
 5. (order) Put these in order of glide ratio, from the smallest to the biggest.  
    **Answer:** ['A paper dart', 'An airliner', 'A wandering albatross', 'A sailplane']. *Why:* A paper dart has about 4, an airliner about 17 and an albatross about 20. A good sailplane can have 40 or more.
 6. (match) Match each thing with its job.  
@@ -615,16 +624,17 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 10. (draw) Draw a graph of lift against tilt for a wing. Show it rising and then dropping suddenly at the stall.  
    **Answer:** A rising line that peaks at about 15 degrees and then drops sharply, with the peak labelled stall.. *Why:* Lift grows with tilt until the air breaks away, then drops.
 11. (perspective) Old Indian stories tell of vimanas, flying chariots. Should we treat them as records of real machines or as poetry?  
-   **Answer:** Answers vary. A strong answer says a claim should be tested, as a study in 1974 CE tested the Vymanika Shastra and found its designs could not fly, and the stories can still be valued as stories.. *Why:* Scientists test claims. The tested designs could not fly, and the epics stay valued as stories.
-12. (mcq) Why can a plane at a hot, high airport need a longer run?  
-   Options: Thin air gives less lift at a given speed / The runway is harder / The runway is always shorter there  
-   **Answer:** Thin air gives less lift at a given speed. *Why:* Lift depends on air density. Hot and high air is thin, so the plane must reach a higher speed.
-13. (count) A 70 tonne airliner has 122 square metres of wing. How many kilograms does each square metre carry?  
-   **Answer:** 574. *Why:* 70,000 ÷ 122 is close to 574.
-14. (fill) Thrust is one-seventeenth of weight. For a weight of 680,000 newtons, the thrust is ____ newtons.  
-   **Answer:** ['40000']. *Why:* 680,000 ÷ 17 = 40,000.
-15. (truefalse) A wing in water can lift a boat.  
-   **Answer:** True. *Why:* True. A hydrofoil is a wing in water, and the same lift rules apply.
+   **Answer:** Answers vary. A strong answer says a claim should be tested. A study in 1974 tested the Vymanika Shastra and found its designs could not fly. The stories can still be valued as stories.. *Why:* Scientists test claims. The tested designs could not fly, and the epics stay valued as stories.
+12. (mcq) A plane takes off at Leh, where the air is about seven-tenths as dense as at Chennai. To get the same lift, it must fly:  
+   Options: About 30 percent slower / At exactly the same speed / About twice as fast / About one-fifth faster  
+   **Answer:** About one-fifth faster. *Why:* Thin air gives less lift at a given speed, so the speed must rise. 1.2 × 1.2 × 0.7 comes to about 1, so a speed of 1.2 times makes up for the thinner air.
+13. (count) A two-seat glider of 600 kilograms has 15 square metres of wing. How many kilograms does each square metre carry?  
+   **Answer:** 40. *Why:* 600 ÷ 15 = 40 kilograms on each square metre.
+14. (fill) A glider has a glide ratio of 25. Its lift is 5,000 newtons. Its drag is ____ newtons.  
+   **Answer:** ['200']. *Why:* The glide ratio is lift divided by drag, so drag is 5,000 ÷ 25 = 200 newtons.
+15. (mcq) A racing car carries a wing set upside down. What does the wing do?  
+   Options: Pushes the car down onto the track / Pushes the car up off the track / Pushes the car forward / Makes no force at all  
+   **Answer:** Pushes the car down onto the track. *Why:* A wing pushes across the flow in whichever direction it is set. Upside down it pushes down, so the tyres grip better in corners.
 ### Squares, trade-offs and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A plane flies at 100 metres per second. At 300 metres per second, with the same wing, the lift would be:  
    Options: 9 times as big / 3 times as big / 6 times as big  
@@ -645,8 +655,8 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 8. (mcq) Why do hot-air balloons not need to move to stay up?  
    Options: They use engines under the basket / Upthrust holds them up, not wings / Their wings are folded  
    **Answer:** Upthrust holds them up, not wings. *Why:* A balloon is lighter than the air it pushes aside, so upthrust holds it up. It does not need moving air.
-9. (write) Mysore rockets were weapons. Thumba rockets began on land a bishop and fishing families gave up. What do the two say about flight?  
-   **Answer:** Flight can be used to harm and to explore. People should remember both the harm that rockets caused and the generosity of the bishop and the fishing families who gave up their land and church.. *Why:* A strong answer is calm and names harm and credit.
+9. (write) Sarla Thakral, Mary Jackson and Charles Taylor did real work in flight and were left out of many books. Why might that happen?  
+   **Answer:** Answers vary. A good answer says books often tell the story of a few famous people, and that women, Black people and workers such as mechanics were often not given credit. We can look for the others and name them.. *Why:* A strong answer is calm, names a reason, and says what we can do now.
 10. (perspective) Would you give an airliner bigger wings or stronger engines? Name a cost of each.  
    **Answer:** Answers vary. A strong answer names a cost for each.. *Why:* Neither choice is marked right. Each has costs.
 11. (draw) Draw lift, weight, thrust and drag arrows for a plane in steady level flight. Show which pairs are equal.  
@@ -655,9 +665,9 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    **Answer:** 20. *Why:* 12,000 ÷ 600 = 20.
 13. (truefalse) A paper plane's glide ratio from a thrown plane is always exact.  
    **Answer:** False. *Why:* False. A throw adds speed, so the ratio from a throw is only a rough guess.
-14. (mcq) A stalled wing starts to shake. Which change is most likely to bring back lift?  
-   Options: Tilting the nose higher / Lowering the nose / Flying slower  
-   **Answer:** Lowering the nose. *Why:* A smaller tilt lets the air flow smoothly again.
+14. (mcq) Which wings suit a crow that must dodge between buildings?  
+   Options: Long narrow wings, like an albatross / Wings with no curve at all / Swept-back wings, like an airliner / Short broad wings, which turn quickly  
+   **Answer:** Short broad wings, which turn quickly. *Why:* A short broad wing wastes more lift at its tips but is strong and quick to turn. A long narrow wing glides far and turns slowly.
 15. (write) Write one question about flight that nobody can answer yet. Say how you might begin to find out.  
    **Answer:** Answers vary. For example: how exactly do birds sense rising warm air? One could watch birds in different weather.. *Why:* A good question names something not yet known and a first step.
 
@@ -668,52 +678,46 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 
 ## Quiz
 1. (mcq) Which gives a wing more extra lift: flying twice as fast, or having wings twice as big?  
-   Options: Wings twice as big, which gives four times the lift / Flying twice as fast, which gives about four times the lift / Both give exactly the same lift  
+   Options: Wings twice as big, which gives four times the lift / Both give exactly the same lift / Flying twice as fast, which gives about four times the lift / Neither changes the lift  
    **Answer:** Flying twice as fast, which gives about four times the lift. *Why:* Lift grows with the square of the speed, so twice the speed gives about 4 times the lift. Twice the wing area gives only 2 times.
 2. (mcq) Why do planes at a high, thin-air airport such as Leh need longer take-off runs?  
-   Options: Thin air means they must go faster / The runway is steeper / Planes are heavier at high places  
-   **Answer:** Thin air means they must go faster. *Why:* Lift depends on how thick the air is. In thin air the same wing makes less lift, so the plane must reach a higher speed.
-3. (mcq) A glider at 40 kilometres per hour has some lift. At 80, with the same tilt, the lift is about:  
-   Options: 2 times as big / 8 times as big / 4 times as big  
-   **Answer:** 4 times as big. *Why:* Doubling the speed gives 2 × 2 = 4 times the lift. 2 times forgets the square, and 8 is the cube.
-4. (mcq) A plane has to make the same lift at half the speed. By how much must the wing area grow?  
-   Options: 2 times / 4 times / Half  
-   **Answer:** 4 times. *Why:* Half the speed gives a quarter of the lift per square metre, so 4 times the area makes up the same lift.
-5. (mcq) A glider flies level at a steady speed. If its lift is 300 newtons, how heavy is the glider?  
-   Options: More than 300 newtons / Less than 300 newtons / 300 newtons  
-   **Answer:** 300 newtons. *Why:* In steady level flight, lift equals weight. Bigger lift would make the glider climb, and smaller would make it sink.
-6. (mcq) Two planes have the same wings, but one is four times heavier. How much faster must the heavy one fly?  
-   Options: Twice as fast / Four times as fast / The same speed  
+   Options: Thin air gives less lift, so they must go faster / The runway there is steeper / Planes weigh more at high places / Mountain winds always blow from behind  
+   **Answer:** Thin air gives less lift, so they must go faster. *Why:* Lift depends on how dense the air is. In thin air the same wing makes less lift, so the plane must reach a higher speed before it can leave the ground.
+3. (mcq) A glider flies at 40 kilometres per hour. At 80, with the same tilt, the lift is about:  
+   Options: 2 times as big / 8 times as big / 16 times as big / 4 times as big  
+   **Answer:** 4 times as big. *Why:* Doubling the speed gives 2 × 2 = 4 times the lift. 2 forgets the square, and 8 is the cube.
+4. (mcq) A glider flies level at a steady speed. Its lift is 300 newtons. How heavy is the glider?  
+   Options: More than 300 newtons / 300 newtons / Less than 300 newtons / It cannot be told  
+   **Answer:** 300 newtons. *Why:* In steady level flight, lift equals weight. Bigger lift would make the glider climb, and smaller lift would make it sink.
+5. (mcq) Two planes have the same wings, but one is four times heavier. How much faster must the heavy one fly?  
+   Options: Four times as fast / The same speed / Sixteen times as fast / Twice as fast  
    **Answer:** Twice as fast. *Why:* Lift grows with the square of the speed, so the speed needed grows with the square root of the weight. The square root of 4 is 2.
-7. (mcq) A pilot keeps tilting the nose up. At a big tilt the lift suddenly drops. What is this called?  
-   Options: A glide / A stall / A thermal  
+6. (mcq) A pilot keeps tilting the nose up. At a big tilt the air tumbles over the top and the lift suddenly drops. What is this called?  
+   Options: A stall / A glide / A thermal / A shock wave  
    **Answer:** A stall. *Why:* At a large angle of attack the smooth flow breaks away from the top of the wing, and lift falls. That is a stall.
-8. (mcq) A plane has stalled. What should the pilot do first?  
-   Options: Lower the nose, to reduce the tilt / Tilt the nose up more / Turn the engines off  
-   **Answer:** Lower the nose, to reduce the tilt. *Why:* A stall comes from too much tilt, so lowering the nose lets the air flow smoothly again and lift returns.
-9. (mcq) A glider falls 500 metres while flying 15 kilometres forward. What is its glide ratio?  
-   Options: 15 / 0.03 / 30  
-   **Answer:** 30. *Why:* 15 kilometres is 15,000 metres, and 15,000 ÷ 500 = 30. 15 uses kilometres against metres, and 0.03 turns the sum upside down.
-10. (mcq) A glider with glide ratio 20 starts 1,500 metres up. How far can it go in still air?  
-   Options: 30 kilometres / 75 metres / 3 kilometres  
-   **Answer:** 30 kilometres. *Why:* Each metre of height gives 20 metres forward, so 1,500 × 20 = 30,000 metres, which is 30 kilometres.
-11. (mcq) Why do jet engines carry only a small part of an airliner's weight?  
-   Options: Engines are too weak to be heavy / Wings make the lift, and engines push forward / Planes are held up by the engines when they take off  
-   **Answer:** Wings make the lift, and engines push forward. *Why:* The engines push air backward, so the plane moves forward. The moving wings turn the air downward and make the lift that holds the plane up.
-12. (mcq) What does a propeller do?  
-   Options: It pulls the plane up / It makes the wings lighter / It pushes air backward, so the plane is pushed forward  
-   **Answer:** It pushes air backward, so the plane is pushed forward. *Why:* A propeller is a spinning wing. Its blades push air backward and are pushed forward in return.
-13. (mcq) A friend says only turned air explains lift, and "lower pressure above" is wrong. What is the best reply?  
-   Options: Both describe the same push in different ways / Your friend is right, and pressure is a myth / Pressure is right, and turned air is a myth  
-   **Answer:** Both describe the same push in different ways. *Why:* The wing changes the pressure and turns the air, and both are true descriptions of one push. People argue about which is the better way to teach it.
-14. (mcq) Which statement about lift is most honest?  
-   Options: Nobody knows anything about lift / Three descriptions exist, and people argue which is best / There is one simple answer that everyone accepts  
-   **Answer:** Three descriptions exist, and people argue which is best. *Why:* We can measure and calculate lift very well. The argument is about which explanation to give first, not about whether wings lift.
+7. (mcq) A plane has stalled. What should the pilot do first?  
+   Options: Tilt the nose up more / Turn the engines off / Lower the nose, to reduce the tilt / Draw the flaps in  
+   **Answer:** Lower the nose, to reduce the tilt. *Why:* A stall comes from too much tilt, so lowering the nose lets the air flow smoothly again and the lift returns.
+8. (mcq) A glider falls 500 metres while flying 15 kilometres forward. What is its glide ratio?  
+   Options: 15 / 30 / 0.03 / 3  
+   **Answer:** 30. *Why:* 15 kilometres is 15,000 metres, and 15,000 ÷ 500 = 30. 15 mixes kilometres with metres, and 0.03 turns the sum upside down.
+9. (mcq) Two gliders have the same wings. One carries 20 kilograms of water. Along the same slope, the heavy one will:  
+   Options: Fly slower and go much farther / Fly slower and drop at once / Fly at the same speed and go less far / Fly faster and go about as far  
+   **Answer:** Fly faster and go about as far. *Why:* The glide ratio comes from the shape of the wing. More weight needs more lift, which the wing gets by flying faster along the same slope.
+10. (mcq) A friend says the engines hold an airliner up. What is the best reply?  
+   Options: The wings hold it up, and the engines push it forward against drag / The engines hold it up, and the wings only steer / The engines and wings share the weight equally / Nothing holds it up, because air is too thin  
+   **Answer:** The wings hold it up, and the engines push it forward against drag. *Why:* The wings make the lift. The engines send air backward so the plane is pushed forward, and in steady flight they only have to equal the drag.
+11. (mcq) An airliner weighs 690,000 newtons and its glide ratio is 17. About how hard do its engines push in steady level flight?  
+   Options: 690,000 newtons / 17 newtons / About 40,000 newtons / About 11,700,000 newtons  
+   **Answer:** About 40,000 newtons. *Why:* Thrust equals drag, and drag is the weight divided by the glide ratio. 690,000 ÷ 17 is close to 40,000 newtons, about one-seventeenth of the weight.
+12. (mcq) A friend says only turned air explains lift, and 'lower pressure above' is wrong. What is the best reply?  
+   Options: Both are wrong / Both describe the same push in different ways / Pressure is right, and turned air is a myth / Your friend is right, and pressure is a myth  
+   **Answer:** Both describe the same push in different ways. *Why:* The wing turns the air down and the pressure differs above and below, and both are true descriptions of one push. People argue about which to teach first.
 
 ## Applications
 - Kites circling over Indian cities are soaring on rising warm air. Look up on a sunny afternoon and watch a black kite circle without flapping, then compare with a crow, who flaps more.
 - Planes need longer take-off runs from hot, high airports such as the one at Leh. Ask a grown-up who has flown from a hill or mountain airport whether the take-off felt long.
-- In the 1700s CE, the rockets of Mysore were used as weapons, and the harm they caused is part of the history. Rockets are also how India reaches space today. The first rocket launches of the Indian space programme took place at Thumba near Thiruvananthapuram in the 1960s CE, on land and a church given up by the Bishop of Trivandrum and the local fishing families, who should be remembered with thanks.
+- Birds that fly in a V formation use less effort than birds flying alone. Watch a flock of birds or geese in a picture or in the sky, and notice the shape they make.
 - Kite flying at festivals such as Makar Sankranti and Uttarayan uses the same ideas of lift, tilt and drag. Tilt a kite more and it climbs, until it stalls and dives.
 - Racing cars and bicycles with wings or shaped bodies use lift and drag, pushing down for grip. Look at the wings on a toy racing car and say which way they push.
 - Ceiling fans and pedestal fans work like propellers. Look at a fan blade from the side and see its tilt, then notice which way the air goes.
@@ -724,7 +728,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 - Look at a ceiling fan blade from the side. Notice that each blade is tilted, like a wing.
 - Watch a flat leaf or a paper sheet drop. Notice how it tumbles and glides, and where it lands.
 - Look at a plane's wings from the ground or a picture. Notice the flaps near the airport, and the swept back wings of an airliner.
-- Hold your hand flat out of a bus window with a grown-up beside you. Notice how the push changes as you tilt your hand.
+- Walk along a clear corridor holding a postcard upright, with its face to the wind you make. Notice how it pushes back on your hand.
 
 ## Open questions
 - **What is the best single explanation of lift?** Several descriptions give the same numbers. Physicists and engineers disagree about which of them is the cause and which should be taught first. The flow around a wing is one whole, and no single sentence captures all of it.
@@ -751,10 +755,10 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 - How do you start a race for paper planes? *On your marks, get set, glide!*
 
 ## Connected maths
-- A paper dart has a mass of 5 grams and 0.03 square metres of wing. An airliner of 70,000 kilograms has 122 square metres of wing. Find the wing loading of each, and how many times bigger the airliner's is. **The dart carries close to 167 grams on each square metre, or 0.17 kilograms. The airliner carries close to 574 kilograms. That is about 3,400 times as much.**. 5 ÷ 0.03 is close to 167 grams. 70,000 ÷ 122 is close to 574 kilograms. 574 ÷ 0.167 is about 3,440. (queues `math.fractions.ratio-and-proportion.L5`)
+- A paper dart has a mass of 5 grams and 0.03 square metres of wing. An airliner of 70,000 kilograms has 122 square metres of wing. Find the wing loading of each, and how many times bigger the airliner's is. **The dart carries close to 167 grams on each square metre, or 0.17 kilograms. The airliner carries close to 570 kilograms. That is about 3,400 times as much.**. 5 ÷ 0.03 is close to 167 grams. 70,000 ÷ 122 is close to 574, so about 570 kilograms. 570 ÷ 0.167 is about 3,400. (queues `math.fractions.ratio-and-proportion.L5`)
 - Lift grows with the square of the speed. Make a table of the lift, as a multiple, for speeds of 1, 2, 3, 4 and 5 times the first speed. Draw a graph. **1, 4, 9, 16 and 25 times. The graph is a curve that climbs more steeply.**. Each number is the speed multiple times itself: 1 × 1, 2 × 2, 3 × 3, 4 × 4, 5 × 5. (queues `math.algebra.graphs-of-rules.L5`)
 - A glider with a glide ratio of 24 starts at 750 metres. Find how far it can go in still air. Then find how high it must start to go 36 kilometres. **18 kilometres. It must start 1,500 metres up.**. 750 × 24 = 18,000 metres. For 36,000 metres, divide by 24 to get 1,500 metres. (queues `math.fractions.ratio-and-proportion.L5`)
-- A plane that weighs 4 times as much as another has the same wing. How many times faster must it fly? How many times faster for 9 times the weight, and for 2 times the weight? **2 times, 3 times and about 1.4 times.**. The speed needed grows with the square root of the weight. The square roots of 4, 9 and 2 are 2, 3 and 1.41. (queues `math.algebra.formulas.L5`)
+- A plane that weighs 4 times as much as another has the same wing. How many times faster must it fly? How many times faster for 9 times the weight, and for 2 times the weight? **2 times, 3 times and about 1.4 times.**. The speed needed goes up as the square root of the weight does. The square roots of 4, 9 and 2 are 2, 3 and 1.41. (queues `math.algebra.formulas.L5`)
 - Make a flyer twice as long in every direction. How many times bigger is its weight, its wing area and its wing loading? **8 times, 4 times and 2 times.**. Weight grows with the volume, 2 × 2 × 2 = 8. Area grows 2 × 2 = 4. Loading is weight over area, 8 ÷ 4 = 2. (queues `math.measurement-basics.scale-models.L5`)
 
 ## Song
@@ -774,12 +778,12 @@ Grip and Glide (sci.forces.L5): Topic-level song
 
 ## Warm-up
 - What are the four forces on a plane? → Lift, weight, thrust and drag.
-- If a plane's speed triples, how many times bigger is the lift? → 9 times.
-- What does a pilot do first after a stall? → Lower the nose.
+- Which gives a wing more lift at the same speed, thick air or thin air? → Thick air.
+- What is the angle between a wing and the air meeting it called? → The angle of attack.
 - What gives a paper plane its thrust? → Your throw.
 - A glider has a glide ratio of 12. How far does it go from 100 metres up? → 1,200 metres.
 - What holds up a hot-air balloon? → Upthrust.
-- Which part of a plane makes lift, the wings or the engines? → The wings.
+- What does a wing do to the air, to make lift? → It sends the air downward.
 - Which wing shape glides farther, long and thin or short and broad? → Long and thin.
 
 ## Plan
