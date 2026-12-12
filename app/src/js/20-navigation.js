@@ -429,6 +429,17 @@ function fxCrumbs() {
     },
     parts = [T[tab] || "Today"];
   if (tab === "today" && ui.tday && ui.tday !== today) parts.push(fmt(ui.tday));
+  if (tab === "stream") {
+    const tr = strmTrail();
+    if (tr.length < 2) return "";
+    return tr
+      .map((c, i) =>
+        i < tr.length - 1
+          ? `<button class="fxcr" data-act="strmcrumb" data-s="${esc(c.s || "")}" data-l="${c.l || ""}">${esc(c.t)}</button><i>›</i>`
+          : `<b>${esc(c.t)}</b>`,
+      )
+      .join("");
+  }
   if (parts.filter(Boolean).length < 2) return ""; // a main tab on its own is already marked in the tab bar
   return parts
     .filter(Boolean)

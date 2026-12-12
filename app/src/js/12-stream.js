@@ -937,8 +937,9 @@ function strmIdea(B) {
 function strmPage(B, o) {
   const n = B.steps.length,
     name = strmOf(B).name;
-  return `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All ${name.toLowerCase()}</button><h1>${esc(B.name)}</h1><p class="sm muted">${name} · Level ${B.level} · ${n} steps · You need: ${esc(B.need)}</p></section>
-   <section class="sec"><div class="card">${o.first}</div>${o.key}
+  return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
+   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>
+   <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, "We made this")}</div>
    ${strmIdea(B)}
@@ -947,6 +948,17 @@ function strmPage(B, o) {
 // the five levels to choose from, in a stream and in Trivia
 const strmLevelBar = (lv) =>
   `<div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>`;
+// where the child is in Streams, as a trail: Streams > a stream > its level > the activity (each but the last is a button)
+function strmTrail() {
+  const B = strmItems().find((b) => b.id === ui.strmOpen),
+    now = B ? strmOf(B) : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
+    top = { t: "Streams", s: "" };
+  if (!now) return [top];
+  const key = now.k || ui.strm;
+  return B
+    ? [top, { t: now.name, s: key }, { t: "Level " + B.level, s: key, l: B.level }, { t: B.name }]
+    : [top, { t: now.name }];
+}
 function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
@@ -963,7 +975,7 @@ function viewStream() {
      "",
    )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button></section>`;
   const lv = strmLevel();
-  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+  return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
    ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
@@ -984,8 +996,10 @@ Object.assign(ACT, {
     render();
     scrollTo(0, 0);
   },
-  strmall() {
-    ui.strm = null;
+  strmcrumb(b) {
+    ui.strmOpen = null;
+    ui.strm = b.dataset.s || null;
+    if (b.dataset.l) ui.strmLvl = +b.dataset.l;
     render();
     scrollTo(0, 0);
   },

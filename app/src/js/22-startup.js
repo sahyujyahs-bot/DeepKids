@@ -450,6 +450,7 @@ document.getElementById("nav").addEventListener("click", (e) => {
   if (!b) return;
   fxClose(); // on a big screen a unit sits beside this bar: choosing a section leaves the unit
   playEnter();
+  if (isPage()) ui.sheet = null; // a page (Quick quiz, Progress detail…) is left by choosing a section, never kept on top
   if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
   ui.strmOpen = null; // the Stream tab opens on its list, not on the thing last looked at
@@ -937,6 +938,13 @@ document.addEventListener(
       e.preventDefault();
       e.stopPropagation();
       fxHome();
+      return;
+    }
+    const sc = e.target.closest('[data-act="strmcrumb"]');
+    if (sc) {
+      e.preventDefault();
+      e.stopPropagation();
+      ACT.strmcrumb(sc);
       return;
     }
     const c = e.target.closest("[data-fxcr]");

@@ -30,7 +30,7 @@ const LENSCARD = {
   pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
 };
 function lensList(inStreams) {
-  return `${inStreams ? `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
+  return `${inStreams ? `<section class="sec pagetop"><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>

@@ -50,7 +50,7 @@ function trivStart(k, lv) {
 // the packs that have questions at the level chosen
 function trivList() {
   const lv = strmLevel();
-  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
+  return `<section class="sec pagetop"><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
    <section class="sec">${strmLevelBar(lv)}
    <div class="grid2">${(DATA.trivia || [])
      .filter((P) => P.levels[lv])

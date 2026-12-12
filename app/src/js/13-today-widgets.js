@@ -209,7 +209,7 @@ function uwMake(day = dayNo) {
     ? uwTried(
         "k-project",
         `data-act="strmopen" data-id="${esc(B.id)}"`,
-        `<span class="eyebrow">Streams · ${strmOf(B).name}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
         "make:" + B.id,
       )
     : "";
