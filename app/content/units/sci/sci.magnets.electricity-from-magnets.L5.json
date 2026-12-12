@@ -311,7 +311,7 @@
    "definition": "A grid is the network of wires that joins power stations to homes. In a synchronous grid every generator turns in step, so the whole grid has one frequency.",
    "description": "Since the last day of 2013, the main grids of India have been joined into one. Every large generator on it, from Tamil Nadu to Himachal Pradesh, turns in step at the same 50 hertz. Now think of the toy motor. A load on a generator makes a push-back on its shaft. When you switch on a lamp, a little more current flows, and the push-back rises a little. It is shared by every generator in the country. If people switch on lamps faster than the stations can add steam or water, all the shafts slow slightly together. The frequency slips below 50. Operators in control rooms watch that one number and ask stations for more or less. They keep it between about 49.9 and 50.05.",
    "examples": [
-    "On Deepavali evening, crores of lamps come on within the same hour. The frequency dips until the stations catch up.",
+    "On a festival evening, many lamps come on within the same hour. The load rises quickly, and operators ask stations to add power so that the frequency stays steady.",
     "If a large station stops suddenly, the frequency drops within seconds, and other stations must respond at once.",
     "When supply is greater than demand, the shafts speed up and the frequency rises a little above 50."
    ],
@@ -454,7 +454,7 @@
   },
   {
    "text": "Trains that brake with their motors send measurable power back into the line.",
-   "evidence": "Rail and metro operators meter the returned energy. The Delhi Metro has reported that braking returns a large share of the energy its trains draw. It is the toy motor lighting an LED, at the size of a train."
+   "evidence": "Rail and metro operators meter the returned energy. The Delhi Metro and its train makers report that braking with the motors saves about 30 of every 100 units. Reports on Kolkata's metro give about 17 to 20. It is the toy motor lighting an LED, at the size of a train."
   },
   {
    "text": "A guitar pickup and a dynamic microphone work by induction.",
@@ -550,7 +550,7 @@
   "title": "The Number on the Wall",
   "mins": 8,
   "read_aloud": true,
-  "note": "A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched all the time and held close to 50 hertz, a festival evening raises demand sharply, and the Shivanasamudra station opened in 1902 and sent power to the Kolar Gold Fields.",
+  "note": "A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched all the time and held close to 50 hertz, an evening when many lamps come on raises demand in homes, and the Shivanasamudra station opened in 1902 and sent power to the Kolar Gold Fields.",
   "text": [
    "On the evening of Deepavali, Kaveri, who was ten, stood in a room with no windows. Her aunt Padma was the shift engineer in charge that night. Kaveri could stay for half an hour if she kept behind the yellow line.",
    "One long wall was covered in screens. In the middle, in red, was a single number: 50.01.",
@@ -715,7 +715,7 @@
    "New in the 12 Dec rewrite, from memory of standard references and needing a check: Colladon's 1825 near miss (told as 'it is said'); Helmholtz 1847 on induction and energy; Arago's disc 1824 and Foucault 1855; Carnot 1824; Ferraris and Tesla in the 1880s; Dolivo-Dobrovolsky and the 175 km Lauffen to Frankfurt line of 1891; Edison against Westinghouse and Tesla.",
    "India figures: coal share now written as 'about 70 of every 100 units' (CEA figures to be read); grid frequency band 49.90 to 50.05 hertz; pole transformer 11,000 volts to 230 volts; southern grid joined on 31 December 2013; steam generators at 3,000 turns a minute.",
    "July 2012 blackout: about 60 crore people, cause as given by the inquiry committee; 'largest in history by people affected'.",
-   "Delhi Metro regenerative braking 'a large share' (reported figures of about 30 per cent need a source); newer Indian locomotives regenerating.",
+   "Delhi Metro regenerative braking 'about 30 of every 100 units' (vendor and project sources, baseline unclear; Kolkata 17 to 20 per cent from its own studies); newer Indian locomotives regenerating.",
    "Tethered satellite 1996: wire about 20 km, about 3,500 volts.",
    "Bhaskara's mercury wheel (12th century CE) and the French Academy's 1775 decision on perpetual motion.",
    "Feynman's remark on energy (Lectures, volume 1, chapter 4): paraphrase. Samkhya satkaryavada with the milk and curd example: paraphrase, needs a reader of the texts. Tattvartha Sutra line now cited by chapter only.",

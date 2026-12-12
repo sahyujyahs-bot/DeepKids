@@ -41,7 +41,7 @@
    "concept": "The air pushes on everything, and it pushes less the higher you climb",
    "status": "defined",
    "definition": "Pressure is how hard something pushes on each small patch of a surface. The air at sea level pushes with about 101 kilopascals. Higher up, less air lies above, so the pressure is lower.",
-   "description": "Water never sits alone. The air around it pushes on it all the time. Air is made of particles, and they keep hitting every surface they meet. The push on each small patch is called pressure. We measure it in kilopascals. At the seashore in Chennai the air pushes with about 101 kilopascals. That is like a one-kilogram packet resting on every fingernail-sized patch. You do not feel it, because your body pushes back just as hard. The push comes from all the air piled above you. Climb a mountain and less air is above, so the push is smaller. In Ooty the air pushes with about 77 kilopascals. In Leh the figure is about 66. On top of Mount Everest the air pushes with only about 34.",
+   "description": "Water never sits alone. The air around it pushes on it all the time. Air is made of particles, and they keep hitting every surface they meet. The push on each small patch is called pressure. We measure it in kilopascals. At the seashore in Chennai the air pushes with about 101 kilopascals. That is like a one-kilogram packet resting on every fingernail-sized patch. You do not feel it, because your body pushes back just as hard. The push comes from all the air piled above you. Climb a mountain and less air is above, so the push is smaller. In Ooty the air pushes with about 77 kilopascals. In Leh the figure is about 66. On top of Mount Everest the air pushes with only about 32.",
    "examples": [
     "Your ears pop on the bus up to Kodaikanal, because the air outside your eardrum pushes less as you climb.",
     "A sealed packet of chips swells on a hill road. The air inside still pushes as hard as before, and the air outside pushes less.",
@@ -50,14 +50,14 @@
    "perspectives": [
     {
      "who": "Evangelista Torricelli, in Italy, in 1643",
-     "explanation": "Torricelli said that we live at the bottom of a sea of air, and that the air has weight and pushes on everything. Before him, most scholars taught that air weighs nothing."
+     "explanation": "Torricelli said that we live at the bottom of a sea of air, and that the air has weight and pushes on everything. Many scholars before him taught that air weighs nothing."
     },
     {
      "who": "Blaise Pascal and Florin Perier, in France, in 1648",
-     "explanation": "Perier carried an instrument for measuring the air's push up a mountain for Pascal. The reading fell as he climbed. This was the first proof that the push grows smaller with height."
+     "explanation": "Perier carried an instrument for measuring the air's push up a mountain for Pascal. The reading fell as he climbed. This was an early proof that the push grows smaller with height."
     }
    ],
-   "art": "A tall column of air over a seashore and a shorter column over a mountain top, with 101 written at the shore, 66 at a town marked Leh and 34 at a peak.",
+   "art": "A tall column of air over a seashore and a shorter column over a mountain top, with 101 written at the shore, 66 at a town marked Leh and 32 at a peak.",
    "context": "This card explains pressure and gives the air's push at four places. Pressure is one of the two directions of the map in this lesson."
   },
   {
@@ -98,7 +98,7 @@
    "examples": [
     "A puddle dries at 30 degrees, where water's own push is only about 4.2 kilopascals. Drying needs only that particles keep leaving. The lesson on evaporation and condensation shows how.",
     "From 80 to 100 degrees the water's own push more than doubles. The hotter the water, the faster its push climbs.",
-    "A closed bottle of water left in the sun has a little more push inside. Part of the extra comes from more vapour, and part from the heated air."
+    "In a closed container, warm water adds vapour to the air above it, so the push inside grows. This is one reason a closed container must never be heated."
    ],
    "perspectives": [
     {
@@ -141,11 +141,11 @@
    "perspectives": [
     {
      "who": "Nain Singh Rawat, from the Johar valley of Uttarakhand, who mapped Tibet for the Survey of India in the 1860s",
-     "explanation": "Nain Singh walked across Tibet in disguise, counting his steps on a string of beads. He boiled water and read a thermometer to work out the height of places such as Lhasa. He turned the boiling line into a measuring tool. For a long time he and his fellow surveyors received little credit."
+     "explanation": "Nain Singh walked across Tibet in disguise, counting his steps on a string of beads. He boiled water and read a thermometer to work out the height of places such as Lhasa. He turned the boiling line into a measuring tool. Many of the trained surveyors like him were left unnamed in the reports for a long time."
     },
     {
      "who": "Cooks in hill towns across India",
-     "explanation": "Cooks in the hills knew long ago that beans stay hard in an open pot. Their answers were long soaking, a heavy lid weighed down with a stone, and later the pressure cooker. They solved the problem in practice before most of them had heard the science."
+     "explanation": "Cooks in the hills knew long ago that beans stay hard in an open pot. Their answers were long soaking, slow simmering, a tight lid, and later the pressure cooker. They solved the problem in practice before most of them had heard the science."
     }
    ],
    "art": "A line of five mountains with a pot on each: Chennai, Bengaluru, Ooty, Leh and Everest, each labelled with its height and its boiling point.",
@@ -168,7 +168,7 @@
     },
     {
      "who": "William Cullen, in Scotland, in 1756",
-     "explanation": "Cullen pumped the air from above a liquid and found that the liquid cooled enough to freeze water around it. He showed that boiling under low pressure takes heat away. Fridges use the same idea today."
+     "explanation": "Cullen used a pump to lower the pressure over a liquid called ether. It boiled, took in heat and made a little ice. He showed that boiling under low pressure takes heat away. Fridges use the same idea today."
     }
    ],
    "art": "The map with two arrows from one dot to the boiling line: one pointing right and labelled heat it, and one pointing down and labelled lower the pressure.",
@@ -350,7 +350,7 @@
    "concept": "The map says which form is steady. It does not say how fast a change will happen, and that is why diamonds last",
    "status": "defined",
    "definition": "A phase map shows the form a substance settles into in the end. A form that the map does not favour, and that changes far too slowly to notice, is called metastable.",
-   "description": "Carbon has a phase map with two solid regions. One is graphite, the soft grey solid in a pencil. The other is diamond. Diamond's region lies at huge pressures, above about 45,000 times the air's pressure. Such pressure is found in rock about 150 kilometres underground, where diamonds form. At the surface, the map says graphite is the steady form. So every diamond in a ring is on the wrong side of a line. A diamond should turn into graphite. The change is so slow at room temperature that nobody will ever see it. A form that lasts like this is called metastable. Think of a ball resting in a small dip high on a slope. The map tells you where things are heading. How long the journey takes is a separate question.",
+   "description": "Carbon has a phase map with two solid regions. One is graphite, the soft grey solid in a pencil. The other is diamond. Diamond's region lies at huge pressures, at tens of thousands of times the air's pressure. Such pressure is found in rock about 150 kilometres underground, where diamonds form. At the surface, the map says graphite is the steady form. So every diamond in a ring is on the wrong side of a line. A diamond should turn into graphite. The change is so slow at room temperature that nobody will ever see it. A form that lasts like this is called metastable. Think of a ball resting in a small dip high on a slope. The map tells you where things are heading. How long the journey takes is a separate question.",
    "examples": [
     "For centuries the mines of the Golconda region, in today's Telangana and Andhra Pradesh, were the world's only known source of diamonds. Tradition says the Kohinoor came from there.",
     "Surat in Gujarat cuts and polishes most of the world's diamonds, and India's diamonds are mined today at Panna in Madhya Pradesh.",
@@ -407,7 +407,7 @@
    "examples": [
     "In 2003 Kazem Kashefi and Derek Lovley reported a microbe from a sea vent who grew at 121 degrees. In 2008 Ken Takai's team in Japan reported another who grew at 122 degrees under high pressure.",
     "Tall trees pull water up their thin tubes so strongly that the water is stretched. Stretched water ought to boil, according to the map, and mostly it does not. Plant scientists still study why.",
-    "Pangong Lake in Ladakh freezes over in winter. Beneath the ice the water stays liquid, and small animals go on living in it."
+    "Pangong Lake in Ladakh freezes over in winter. Beneath the ice the water stays liquid."
    ],
    "perspectives": [
     {
@@ -428,7 +428,7 @@
    "definition": "Each part of the map has a use. High pressure gives liquid water hotter than 100 degrees. Low pressure gives boiling without much heat. Very low pressure lets ice leave as vapour.",
    "description": "An engineer who knows the map can choose where on it to work. To kill germs on a surgeon's tools, liquid water at 100 degrees Celsius is not hot enough. So a hospital steriliser goes up the map to twice the air's pressure and 121 degrees. To thicken cane juice without burning the sugar, a sugar mill goes down the map and boils the juice at low pressure. To dry a vaccine without spoiling it, a factory freezes it and goes to the lowest strip, where ice turns to vapour. A dried vaccine travels to a village health centre more safely. A power station wants the hottest steam it can get, since hotter steam wastes less fuel. The newest ones go right past the critical point.",
    "examples": [
-    "Milk powder, instant coffee and saffron are dried at low pressure, so their taste survives.",
+    "Milk powder and instant coffee are dried at low pressure, so their taste survives.",
     "A pressure cooker on a stove in Kochi and a steriliser in a hospital in Vellore work at nearly the same spot on the map.",
     "The lesson on engines and fridges shows why hotter steam lets a power station waste less."
    ],
@@ -731,7 +731,7 @@
   ]
  },
  "playtest": {
-  "note": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 14 confirmed, 1 corrected, 1 softened, 5 left. Deep parts rewritten for reading flow on 12 Dec 2026: the three states, pressure and vapour pressure are explained before the map uses them, one idea a card, 23 cards. The separate history card was moved into the discovery story and into the perspectives of the cards on vapour pressure, the melting line, the critical point and the counting rule.",
+  "note": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 14 confirmed, 1 corrected, 1 softened, 5 left. Deep parts rewritten for reading flow on 12 Dec 2026: the three states, pressure and vapour pressure are explained before the map uses them, one idea a card, 23 cards. The separate history card was moved into the discovery story and into the perspectives of the cards on vapour pressure, the melting line, the critical point and the counting rule. Review 12 Dec 2026 (Sonnet): Everest set to about 32 kPa and 70 degrees everywhere; map axes now start at minus 20; two game cards fixed; unsupported lines (stone lid, saffron, Pangong animals, Nain Singh credit) softened or removed.",
   "main_investigation": "The Cold Boil Test: a 20-millilitre needle-free syringe holds about 5 millilitres of cold tap water, with the air pushed out and the tip sealed by a fingertip or soft clay. Pull the plunger out to the end as fast as you can, over a sink. Bubbles should appear along the wall and rise, and the water may look as if it fizzes. Repeat with fridge-cold water, and with water that has stood open in a glass for a day. Count or compare the bubbles in each. At room temperature, some bubbles will be air that was dissolved in the water, and with a good seal and a little air, some may be vapour. The test cannot tell these two apart by eye, and the lesson asks the child what more could be tested. If no bubbles form, the seal is probably leaking or the plunger is moving too slowly. Backup: use soft clay on the tip and pull again.",
   "verify": [
    "Home trial of the Cold Boil Test and the Drying Cloth: bubbles seen, and gram losses, depend on the syringe seal and the freezer.",
@@ -739,8 +739,7 @@
    "Kohinoor origin is only 'traditionally said' (Kollur mine, possibly): disputed in sources, kept hedged. Surat's share of diamond cutting ('most') and Panna's mine were not re-sourced: needs a person with an industry source.",
    "Wording of Chandogya Upanishad 6.1.4, Tao Te Ching 78 and Dhammapada 277, and the accounts of Aristotle's elements and the five phases: needs a reader of the text.",
    "National Physical Laboratory triple-point cells: the text says only 'many national laboratories', not confirmed for India's NPL.",
-   "Air pressures used: Ooty about 77, Leh about 66, top of Everest about 34 kilopascals (standard atmosphere figures).",
-   "William Cullen's 1756 demonstration of cooling by boiling a liquid under a pump, and Denis Papin adding a safety valve after a pot burst.",
+   "Air pressures used: Ooty about 77, Leh about 66, top of Everest about 32 kilopascals (standard atmosphere figures; the measured summit value is about 34, which would give about 72 degrees).",
    "Alvin crew's first temperature probe melting at the 1979 vents (usual account).",
    "Willem Keesom making solid helium in 1926 at Leiden.",
    "Percy Bridgman's high-pressure ices from 1912, and 'more than fifteen' kinds of ice known today.",
@@ -748,7 +747,8 @@
    "Tardigrades carried dry into open space in 2007 for some days, with many reviving afterwards (those shielded from sunlight revived best).",
    "Pangong Lake freezing over in winter with small animals living beneath the ice, snow in Ladakh sublimating, and clothes freeze-drying in Kashmir winters.",
    "Manamadurai as a pottery town in Tamil Nadu, and dairies thickening milk at about 50 degrees under low pressure.",
-   "Dark streaks on Mars beginning only on slopes steep enough for dry sand to slide (2017 study led by Colin Dundas)."
+   "Dark streaks on Mars beginning only on slopes steep enough for dry sand to slide (2017 study led by Colin Dundas).",
+   "William Cullen's 1756 Edinburgh demonstration of cooling by boiling ether under a pump (Wikipedia confirms the public demonstration; the details come from his 1748 account) and Denis Papin adding a safety valve after a pot burst."
   ],
   "flashcard_words": [
    "state",
@@ -928,7 +928,7 @@
   },
   {
    "term": "Kelvin",
-   "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius.",
+   "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin is the same size as one degree Celsius.",
    "example": "0 degrees Celsius is about 273 kelvin.",
    "art": "A labelled drawing that shows this scene: 0 degrees Celsius is about 273 kelvin."
   },
@@ -1077,7 +1077,7 @@
      "qty": 1
     }
    ],
-   "safety": "Use only a syringe with no needle, and keep every needle away from the child. Do the test over a sink, because a pulled plunger can snap back. Use no hot water at any step. Keep the clay and syringe away from children under 5.",
+   "safety": "Use only a syringe with no needle, and keep every needle away from the child. Do the test over a sink, with the tip pointing away from every face, because a pulled plunger can snap back. Use no hot water at any step. Keep the clay and syringe away from children under 5.",
    "record": "Fill in the table. Draw the syringe with the bubbles in it for each water. Mark which bubbles vanished and which stayed.",
    "context": "In this experiment you lower the pressure on a little cold water and watch what appears. It shows how water can boil with no extra heat, and why one test cannot tell dissolved air from vapour.",
    "setup": [
@@ -1348,7 +1348,7 @@
    "setup": [
     {
      "art": "A sheet of squared paper with a long line along the bottom marked in degrees Celsius and a line up the side marked in kilopascals.",
-     "caption": "1. Draw the two edges. Mark 0 to 120 across and 0 to 200 up."
+     "caption": "1. Draw the two edges. Mark minus 20 to 120 across and 0 to 200 up."
     },
     {
      "art": "Six dots for boiling points joined by a smooth curve rising to the right on the map.",
@@ -1359,7 +1359,7 @@
     {
      "id": "a1s1",
      "mins": 8,
-     "do": "Draw a line across the bottom of the page, marked from 0 to 120 degrees Celsius in steps of 20. Draw a line up the side, marked from 0 to 200 kilopascals in steps of 50. Plot these boiling points as dots: 20 degrees at 2.3, 40 at 7.4, 60 at 19.9, 80 at 47.4, 100 at 101.3 and 120 at 198.5. Join the dots with a smooth curve.",
+     "do": "Draw a line across the bottom of the page, marked from minus 20 to 120 degrees Celsius in steps of 20. Draw a line up the side, marked from 0 to 200 kilopascals in steps of 50. Plot these boiling points as dots: 20 degrees at 2.3, 40 at 7.4, 60 at 19.9, 80 at 47.4, 100 at 101.3 and 120 at 198.5. Join the dots with a smooth curve.",
      "say": "Each dot says: at this pressure, water boils at this temperature. What shape does the curve have? Does it rise steadily, or faster and faster?",
      "kid": "Draw the map's edges. Plot the six dots. Join them with a smooth curve.",
      "adult": true,
@@ -1393,7 +1393,7 @@
     {
      "id": "a1s3",
      "mins": 10,
-     "do": "Mark five places with a dot and a label. First, a freezer at minus 18 degrees and 101 kilopascals. It is off the left edge, so put an arrow. Next, a glass of tap water at 25 and 101. Then a pot boiling in Leh at 88 and about 65. Then a pressure cooker at 120 and about 200. Last, the cold boil in the syringe at 20 and 2.3. Say which region or line each is in.",
+     "do": "Mark five places with a dot and a label. First, a freezer at minus 18 degrees and 101 kilopascals. It lies in the ice region, to the left of the vertical line. Next, a glass of tap water at 25 and 101. Then a pot boiling in Leh at 88 and about 65. Then a pressure cooker at 120 and about 200. Last, the cold boil in the syringe at 20 and 2.3. Say which region or line each is in.",
      "say": "Where does each place fall: in a region, on a line, or at the point?",
      "kid": "Mark the five places on your map. Say what state each is in.",
      "adult": true,
@@ -1679,7 +1679,7 @@
    ],
    "materials": [
     {
-     "item": "whole green moong, 2 tablespoons",
+     "item": "whole green moong, 6 tablespoons (2 for each of three samples)",
      "qty": 1
     },
     {
@@ -1849,7 +1849,7 @@
       },
       {
        "f": "An ice cube that shrinks in a dry freezer at minus 18 degrees Celsius, where ice's own push is about 0.12 kilopascals.",
-       "b": "A line. This is the line between ice and vapour, where ice slowly turns to vapour."
+       "b": "Ice. It sits in the ice region, but the water vapour around it pushes less than the ice's own push, so it slowly turns to vapour. Also fair: A line, for the ice-to-vapour change."
       },
       {
        "f": "A freeze-dryer holds frozen food at minus 20 degrees Celsius and 0.05 kilopascals.",
@@ -1888,8 +1888,8 @@
        "b": "Liquid. The puddle is liquid on the map and dries by evaporation, not boiling. Also fair: Vapour, for the water that is already in the air."
       },
       {
-       "f": "Water at the top of Mount Everest, boiling at about 71 degrees Celsius with air pushing at about 33 kilopascals.",
-       "b": "A line. At 33 kilopascals, water's own push matches at about 71 degrees, so it boils."
+       "f": "Water at the top of Mount Everest, boiling at about 70 degrees Celsius with air pushing at about 32 kilopascals.",
+       "b": "A line. At 32 kilopascals, water's own push matches at about 70 degrees, so it boils."
       },
       {
        "f": "Ice at the bottom of a glacier at minus 5 degrees Celsius, under about 9,000 kilopascals of ice above.",
@@ -2220,7 +2220,7 @@
       "Sea level",
       "The inside of a pressure cooker"
      ],
-     "why": "Mars has about 0.6 kilopascals, Everest about 34, Leh about 66, sea level about 101 and a pressure cooker about 200.",
+     "why": "Mars has about 0.6 kilopascals, Everest about 32, Leh about 66, sea level about 101 and a pressure cooker about 200.",
      "outcome": 2
     },
     {

@@ -1,0 +1,117 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A scooter engine goes round its cycle about 30 to 50 times each second when the scooter is cruising."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Of the heat an engine takes in, how much can become work? Call that part the engine's share. In 1824 a young French engineer, Sadi Carnot, found something surprising. The best possible share depends only on how hot the hot place is and how cold the cold place is. The fuel and the design do not come into it. The sum needs kelvin. The kelvin scale counts up from the coldest temperature there can be. To get kelvin, add 273 to the Celsius number. Take a power station with steam at 540 degrees Celsius, which is 813 kelvin. Its cooling water is at 40 degrees, which is 313 kelvin. Work out 313 over 813. That is about 0.39, the part that must be thrown away. So at most about 61 joules of every 100 can become work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "For an engine we asked how much work comes from the heat. For a fridge we ask how much heat is moved by the work. Call that the fridge's score. Carnot's reasoning gives the best score. Take the cold temperature in kelvin and put it over the gap between hot and cold. A fridge box at 4 degrees Celsius is at 277 kelvin. The kitchen at 30 degrees is at 303 kelvin. The gap is 26. Work out 277 over 26. The best score is about 11. Each joule of work could move 10 joules of heat. A freezer at minus 18 degrees is at 255 kelvin, and the gap is 48. The best score is about 5. A wider gap means a lower score. Real home fridges score between 2 and 4."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "In a kitchen at 38 degrees the gap for the fridge box is 34, and the best score falls from about 11 to about 8."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "He had tested the car only on short trips near the workshop. A builder who has tested only a little has good reason to hesitate before a public journey. Careful testing in private is a sound way to find faults."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "For more than two centuries inventors have offered designs in which a fridge cools an engine's cold side and the engine drives the fridge. Every one that was built and tested stopped. The French Academy of Sciences announced in 1775 that it would no longer examine such machines. Some patent offices, such as the American one, ask for a working model of any such machine."
+  },
+  {
+   "op": "set",
+   "path": "terms.10.meaning",
+   "value": "A temperature scale that starts at the lowest temperature there can be. One kelvin is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin."
+  },
+  {
+   "op": "insert",
+   "list": "worksheets.0.items",
+   "after": 14,
+   "item": {
+    "t": "mcq",
+    "p": "What did Bertha Benz's long drive of 1888 show?",
+    "opts": [
+     "That a motor car could not climb any hill",
+     "That the car worked on a real long journey, and that real use finds faults short trials miss",
+     "That the car needed no brakes",
+     "That her husband had already driven it that far"
+    ],
+    "a": 1,
+    "why": "She drove about 100 kilometres, fixed a blocked fuel pipe and worn brakes on the way, and showed everyone the car worked. A drawing or a short trial could not show those faults.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "insert",
+   "list": "worksheets.1.items",
+   "after": 14,
+   "item": {
+    "t": "truefalse",
+    "p": "A Stirling engine can run on any source of heat, even sunlight gathered by a mirror, because its sealed air is heated from outside.",
+    "a": true,
+    "why": "True. Its air is heated at one end and cooled at the other, so any hot place and cold place will do. It still must give heat to a cold place.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "insert",
+   "list": "worksheets.2.items",
+   "after": 14,
+   "item": {
+    "t": "mcq",
+    "p": "An absorption fridge has no compressor. What drives it instead?",
+    "opts": [
+     "A small source of heat",
+     "A bigger electric motor",
+     "Cold air brought in from the street",
+     "Nothing, because it makes cold from nothing"
+    ],
+    "a": 0,
+    "why": "In the fridge made by two Swedish students in 1922, a small source of heat moves a mixture of fluids round a loop. The heat does the work that a compressor does.",
+    "outcome": 5
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Share figures for Newcomen, Watt, locomotives and ships (about values): not re-sourced.",
+    "Home trial of the Ice-Water Engine: the lift of 5 to 15 millimetres, and the 63, 95 and 99 per cent cooling model, which is a design and not a measurement.",
+    "Sipat supercritical units and NIOT plants on Kavaratti and other Lakshadweep islands: Kavaratti not re-fetched; kept as 'such as'.",
+    "Einstein and Szilard patent year (1930), Harrison's dates (1851 machine, 1855 patent), von Platen and Munters 1922, Peltier 1834: standard history, not re-fetched.",
+    "Wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching 77: needs a reader of the text.",
+    "The second author of the 1975 paper is B. Ahlborn; the first name is given here as Boye (the earlier text had Biray): check.",
+    "A scooter engine turning about 50 cycles a second at cruising speed (about 6,000 turns a minute for a four-stroke gives 50 power cycles a second: check the figure used).",
+    "Bertha Benz's drive: August 1888, two teenage sons, about 100 kilometres, fuel from a chemist's shop, hatpin, shoemaker and brake leather, and the lower gear added afterwards (usual account).",
+    "Stirling's heat-saving part (the regenerator) in the 1816 patent, and the 'could not burst' motive, which is only 'often said'.",
+    "Clapeyron (1834) as the first to print a pressure-volume loop for Carnot's cycle.",
+    "Ice shipped from North America and sold in Calcutta from 1833, and later in Madras and Bombay.",
+    "The French Academy of Sciences' 1775 decision to stop examining perpetual motion machines.",
+    "The Fairy Queen being kept at the National Rail Museum in Delhi (it has also been stabled at Rewari) and still run for visitors.",
+    "The India Model for Adaptive Comfort (first presented 2014, published 2016) and its finding about higher comfortable temperatures.",
+    "Panels that make a little electricity from the gap between the ground and the night sky (reported from 2019).",
+    "Power stations named as using sea water for cooling: Kudankulam and Ennore.",
+    "Einstein and Szilard's reason (a newspaper report of a family killed by leaking fridge gas): usual account.",
+    "Garden lizard in Mysuru and the wedding-hall example: everyday observations, not sourced. Cullen's 1756 ether demonstration is not used here."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "All sums were checked by calculation. No home test has been run by a family yet. The Ice-Water Engine uses only ice water, room-temperature water and the heat of hands. A balloon pre-stretched by being blown up once is needed, and a bottle that floats must be held down with a plate or a heavy weight. Never seal the bottle and warm it. The balloon is the safety valve. Hot water, flames and mains electricity are never used. Hot springs, power stations and fridge coils are described and never to be touched. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 12 confirmed, 0 corrected, 3 softened, 5 left. Deep parts rewritten for reading flow on 12 Dec 2026: the engine, the piston, the cycle and work are explained before the loop graph, and kelvin before the first sum, one idea a card, 23 cards. New cards: the steam engine's boiler and condenser, and how a fridge lets heat flow downhill twice. Bertha Benz has her own card. The force sum (3,000 and 1,000 newtons over 5 centimetres) is the same cycle as the old 300 and 100 kilopascals over half a litre, for a piston face of 100 square centimetres. Review 12 Dec 2026 (Sonnet): fridge best score at 4 and 30 degrees corrected to about 11 (277 divided by 26 is 10.7); scooter cycle rate softened; Karl Benz line made factual; three worksheet items added (Bertha Benz, Stirling engine, absorption fridge); all 24 duel cards re-simulated and correct."
+  }
+ ]
+}

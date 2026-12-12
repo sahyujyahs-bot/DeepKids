@@ -1,0 +1,136 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Water never sits alone. The air around it pushes on it all the time. Air is made of particles, and they keep hitting every surface they meet. The push on each small patch is called pressure. We measure it in kilopascals. At the seashore in Chennai the air pushes with about 101 kilopascals. That is like a one-kilogram packet resting on every fingernail-sized patch. You do not feel it, because your body pushes back just as hard. The push comes from all the air piled above you. Climb a mountain and less air is above, so the push is smaller. In Ooty the air pushes with about 77 kilopascals. In Leh the figure is about 66. On top of Mount Everest the air pushes with only about 32."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.art",
+   "value": "A tall column of air over a seashore and a shorter column over a mountain top, with 101 written at the shore, 66 at a town marked Leh and 32 at a peak."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "Torricelli said that we live at the bottom of a sea of air, and that the air has weight and pushes on everything. Many scholars before him taught that air weighs nothing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Perier carried an instrument for measuring the air's push up a mountain for Pascal. The reading fell as he climbed. This was an early proof that the push grows smaller with height."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "In a closed container, warm water adds vapour to the air above it, so the push inside grows. This is one reason a closed container must never be heated."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Nain Singh walked across Tibet in disguise, counting his steps on a string of beads. He boiled water and read a thermometer to work out the height of places such as Lhasa. He turned the boiling line into a measuring tool. Many of the trained surveyors like him were left unnamed in the reports for a long time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "Cooks in the hills knew long ago that beans stay hard in an open pot. Their answers were long soaking, slow simmering, a tight lid, and later the pressure cooker. They solved the problem in practice before most of them had heard the science."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "Cullen used a pump to lower the pressure over a liquid called ether. It boiled, took in heat and made a little ice. He showed that boiling under low pressure takes heat away. Fridges use the same idea today."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Carbon has a phase map with two solid regions. One is graphite, the soft grey solid in a pencil. The other is diamond. Diamond's region lies at huge pressures, at tens of thousands of times the air's pressure. Such pressure is found in rock about 150 kilometres underground, where diamonds form. At the surface, the map says graphite is the steady form. So every diamond in a ring is on the wrong side of a line. A diamond should turn into graphite. The change is so slow at room temperature that nobody will ever see it. A form that lasts like this is called metastable. Think of a ball resting in a small dip high on a slope. The map tells you where things are heading. How long the journey takes is a separate question."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "Pangong Lake in Ladakh freezes over in winter. Beneath the ice the water stays liquid."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "Milk powder and instant coffee are dried at low pressure, so their taste survives."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.0.caption",
+   "value": "1. Draw the two edges. Mark minus 20 to 120 across and 0 to 200 up."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Draw a line across the bottom of the page, marked from minus 20 to 120 degrees Celsius in steps of 20. Draw a line up the side, marked from 0 to 200 kilopascals in steps of 50. Plot these boiling points as dots: 20 degrees at 2.3, 40 at 7.4, 60 at 19.9, 80 at 47.4, 100 at 101.3 and 120 at 198.5. Join the dots with a smooth curve."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Mark five places with a dot and a label. First, a freezer at minus 18 degrees and 101 kilopascals. It lies in the ice region, to the left of the vertical line. Next, a glass of tap water at 25 and 101. Then a pot boiling in Leh at 88 and about 65. Then a pressure cooker at 120 and about 200. Last, the cold boil in the syringe at 20 and 2.3. Say which region or line each is in."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.item",
+   "value": "whole green moong, 6 tablespoons (2 for each of three samples)"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.11.b",
+   "value": "Ice. It sits in the ice region, but the water vapour around it pushes less than the ice's own push, so it slowly turns to vapour. Also fair: A line, for the ice-to-vapour change."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.21.f",
+   "value": "Water at the top of Mount Everest, boiling at about 70 degrees Celsius with air pushing at about 32 kilopascals."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.21.b",
+   "value": "A line. At 32 kilopascals, water's own push matches at about 70 degrees, so it boils."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "Mars has about 0.6 kilopascals, Everest about 32, Leh about 66, sea level about 101 and a pressure cooker about 200."
+  },
+  {
+   "op": "set",
+   "path": "terms.23.meaning",
+   "value": "A temperature scale that starts at the lowest temperature there can be. One kelvin is the same size as one degree Celsius."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Use only a syringe with no needle, and keep every needle away from the child. Do the test over a sink, with the tip pointing away from every face, because a pulled plunger can snap back. Use no hot water at any step. Keep the clay and syringe away from children under 5."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Cold Boil Test and the Drying Cloth: bubbles seen, and gram losses, depend on the syringe seal and the freezer.",
+    "Mendeleev's paper is dated 1860 by one source and 1861 by another, so the text says 'around 1860'.",
+    "Kohinoor origin is only 'traditionally said' (Kollur mine, possibly): disputed in sources, kept hedged. Surat's share of diamond cutting ('most') and Panna's mine were not re-sourced: needs a person with an industry source.",
+    "Wording of Chandogya Upanishad 6.1.4, Tao Te Ching 78 and Dhammapada 277, and the accounts of Aristotle's elements and the five phases: needs a reader of the text.",
+    "National Physical Laboratory triple-point cells: the text says only 'many national laboratories', not confirmed for India's NPL.",
+    "Air pressures used: Ooty about 77, Leh about 66, top of Everest about 32 kilopascals (standard atmosphere figures; the measured summit value is about 34, which would give about 72 degrees).",
+    "Alvin crew's first temperature probe melting at the 1979 vents (usual account).",
+    "Willem Keesom making solid helium in 1926 at Leiden.",
+    "Percy Bridgman's high-pressure ices from 1912, and 'more than fifteen' kinds of ice known today.",
+    "Harry Armstrong as the doctor after whom the Armstrong limit is named, and the height of about 19 kilometres.",
+    "Tardigrades carried dry into open space in 2007 for some days, with many reviving afterwards (those shielded from sunlight revived best).",
+    "Pangong Lake freezing over in winter with small animals living beneath the ice, snow in Ladakh sublimating, and clothes freeze-drying in Kashmir winters.",
+    "Manamadurai as a pottery town in Tamil Nadu, and dairies thickening milk at about 50 degrees under low pressure.",
+    "Dark streaks on Mars beginning only on slopes steep enough for dry sand to slide (2017 study led by Colin Dundas).",
+    "William Cullen's 1756 Edinburgh demonstration of cooling by boiling ether under a pump (Wikipedia confirms the public demonstration; the details come from his 1748 account) and Denis Papin adding a safety valve after a pot burst."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The map numbers were checked against standard steam tables and a standard model of the atmosphere. No home test has been run by a family yet. The Cold Boil Test uses a needle-free syringe with the plunger pulled, which can snap back, so it is to be done over a sink or tray. Do not use hot water at any step, and do not seal a syringe and push on the plunger hard enough for the seal to fly out. Dry ice, hot springs and pressure cookers are described and never to be tried by a child. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 14 confirmed, 1 corrected, 1 softened, 5 left. Deep parts rewritten for reading flow on 12 Dec 2026: the three states, pressure and vapour pressure are explained before the map uses them, one idea a card, 23 cards. The separate history card was moved into the discovery story and into the perspectives of the cards on vapour pressure, the melting line, the critical point and the counting rule. Review 12 Dec 2026 (Sonnet): Everest set to about 32 kPa and 70 degrees everywhere; map axes now start at minus 20; two game cards fixed; unsupported lines (stone lid, saffron, Pangong animals, Nain Singh credit) softened or removed."
+  }
+ ]
+}

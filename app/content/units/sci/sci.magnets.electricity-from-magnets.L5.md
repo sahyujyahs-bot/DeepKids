@@ -186,7 +186,7 @@ Every wire warms a little when current flows, and that heat is wasted. Double th
 **Definition:** A grid is the network of wires that joins power stations to homes. In a synchronous grid every generator turns in step, so the whole grid has one frequency.
 
 Since the last day of 2013, the main grids of India have been joined into one. Every large generator on it, from Tamil Nadu to Himachal Pradesh, turns in step at the same 50 hertz. Now think of the toy motor. A load on a generator makes a push-back on its shaft. When you switch on a lamp, a little more current flows, and the push-back rises a little. It is shared by every generator in the country. If people switch on lamps faster than the stations can add steam or water, all the shafts slow slightly together. The frequency slips below 50. Operators in control rooms watch that one number and ask stations for more or less. They keep it between about 49.9 and 50.05.
-- e.g. On Deepavali evening, crores of lamps come on within the same hour. The frequency dips until the stations catch up.
+- e.g. On a festival evening, many lamps come on within the same hour. The load rises quickly, and operators ask stations to add power so that the frequency stays steady.
 - e.g. If a large station stops suddenly, the frequency drops within seconds, and other stations must respond at once.
 - e.g. When supply is greater than demand, the shafts speed up and the frequency rises a little above 50.
 ### A spinning motor is also a generator, so it pushes back against its own supply · *defined*
@@ -240,7 +240,7 @@ This whole lesson has leaned on one rule: energy is never made from nothing. Why
 
 ## Mostly agreed
 - On 30 and 31 July 2012, large parts of the grid in northern and eastern India shut down, and about 60 crore people lost power. *How we know:* The official inquiry found that some lines were carrying more than they safely could. When one switched itself off, others overloaded in turn, and generators fell out of step. It was the largest power cut in history by the number of people affected. The grid's rules were tightened afterwards.
-- Trains that brake with their motors send measurable power back into the line. *How we know:* Rail and metro operators meter the returned energy. The Delhi Metro has reported that braking returns a large share of the energy its trains draw. It is the toy motor lighting an LED, at the size of a train.
+- Trains that brake with their motors send measurable power back into the line. *How we know:* Rail and metro operators meter the returned energy. The Delhi Metro and its train makers report that braking with the motors saves about 30 of every 100 units. Reports on Kolkata's metro give about 17 to 20. It is the toy motor lighting an LED, at the size of a train.
 - A guitar pickup and a dynamic microphone work by induction. *How we know:* In an electric guitar, a steel string shakes above a small magnet wrapped in a coil. The moving string changes the field through the coil and induces a tiny alternating voltage. An amplifier makes it loud. Remove the magnet and the pickup gives nothing.
 - An induced voltage also appears in a wire moving through the Earth's own magnetic field. *How we know:* In 1996 a satellite on a wire about 20 kilometres long was let out from a space shuttle. As the wire swept through the Earth's field, about 3,500 volts was measured between its ends.
 
@@ -298,7 +298,7 @@ A generator cannot give a current without the hand that turns it feeling the cos
 - *big:* Physicists can count energy to many decimal places and cannot say what it is. Can you truly understand something you can only count? (hint: Think of something you can count and something you can count on. Are they the same?)
 
 ## Story: The Number on the Wall
-*A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched all the time and held close to 50 hertz, a festival evening raises demand sharply, and the Shivanasamudra station opened in 1902 and sent power to the Kolar Gold Fields.*
+*A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched all the time and held close to 50 hertz, an evening when many lamps come on raises demand in homes, and the Shivanasamudra station opened in 1902 and sent power to the Kolar Gold Fields.*
 
 On the evening of Deepavali, Kaveri, who was ten, stood in a room with no windows. Her aunt Padma was the shift engineer in charge that night. Kaveri could stay for half an hour if she kept behind the yellow line.
 

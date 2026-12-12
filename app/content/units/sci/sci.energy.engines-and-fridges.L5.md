@@ -26,7 +26,7 @@
 - **Volume**: The room a thing takes up. *e.g.* A balloon takes more volume when it is blown up.
 - **Kilopascal**: A unit of pressure. One kilopascal is 1,000 pascals. Air at sea level pushes with about 101 kilopascals. *e.g.* A bicycle tyre may hold about 300 kilopascals.
 - **Joule**: The scientific unit of energy and work. Lifting a 1-kilogram bag 10 centimetres takes about 1 joule. *e.g.* Lifting a 5-gram coin 1.5 centimetres takes less than one thousandth of a joule.
-- **Kelvin**: A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin. *e.g.* A room at 27 degrees Celsius is 300 kelvin.
+- **Kelvin**: A temperature scale that starts at the lowest temperature there can be. One kelvin is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin. *e.g.* A room at 27 degrees Celsius is 300 kelvin.
 - **Efficiency**: The share of the heat taken in that an engine turns into work. We call it the share of heat used. *e.g.* A petrol car turns about 27 out of every 100 units of fuel heat into work.
 - **Exhaust**: The used gas that an engine pushes out, still carrying heat. *e.g.* The exhaust from a diesel pump set is hot.
 - **Steam engine**: An engine that uses the push of steam to move a piston or turn a wheel. *e.g.* The Nilgiri Mountain Railway has steam locomotives.
@@ -66,7 +66,7 @@
 **Definition:** A heat engine is a machine that takes in heat and gives out movement, over and over. Most engines hold a gas in a cylinder closed by a sliding plug called a piston. One full round of pushing out and coming back is called a cycle.
 
 A gas that is heated pushes harder on whatever holds it. Put a balloon on the neck of a bottle and hold the bottle in your hands. The air inside heats up and the balloon swells. An engine uses that push. Its gas sits in a tube called a cylinder. One end of the tube is closed by a plug that can slide, called a piston. Heat the gas and it pushes the piston outward. A rod joins the piston to a wheel, so the push turns the wheel. But one push is not enough. The piston has to come back so that the gas can push again. One push out and one return make a cycle. An engine is a machine that keeps going round its cycle.
-- e.g. A scooter engine goes round its cycle about 50 times each second when the scooter is cruising.
+- e.g. A scooter engine goes round its cycle about 30 to 50 times each second when the scooter is cruising.
 - e.g. A bicycle pump is a cylinder and a piston. An engine is like a pump worked backwards, with the gas pushing the handle.
 - e.g. The Class 4 lesson on engines and fridges shows the parts of engines. The lessons on heat, on how heat moves and on expanding with heat explain how heat travels and how temperature is measured.
 - e.g. The pistons of a steam locomotive on the Nilgiri Mountain Railway can be seen sliding in and out beside the wheels.
@@ -105,7 +105,7 @@ A steam engine shows the two places clearly. Coal burns under a closed tank of w
 ### The best share of its heat that any engine can turn into work depends only on two temperatures · *defined*
 **Definition:** The share of an engine is the part of its heat that becomes work. The best possible share is one minus the cold temperature over the hot temperature, with both measured in kelvin.
 
-Of the heat an engine takes in, how much can become work? Call that part the engine's share. In 1824 a young French engineer, Sadi Carnot, found something surprising. The best possible share depends only on how hot the hot place is and how cold the cold place is. The fuel and the design do not come into it. The sum needs kelvin. The kelvin scale counts up from the coldest temperature there can be. To get kelvin, add 273 to the Celsius number. Take a power station with steam at 540 degrees Celsius, which is 813 kelvin. Its cooling water is at 40 degrees, which is 313 kelvin. Work out 313 over 813. That is about 0.39, the part that must be thrown away. So at most 61 joules of every 100 can become work.
+Of the heat an engine takes in, how much can become work? Call that part the engine's share. In 1824 a young French engineer, Sadi Carnot, found something surprising. The best possible share depends only on how hot the hot place is and how cold the cold place is. The fuel and the design do not come into it. The sum needs kelvin. The kelvin scale counts up from the coldest temperature there can be. To get kelvin, add 273 to the Celsius number. Take a power station with steam at 540 degrees Celsius, which is 813 kelvin. Its cooling water is at 40 degrees, which is 313 kelvin. Work out 313 over 813. That is about 0.39, the part that must be thrown away. So at most about 61 joules of every 100 can become work.
 - e.g. Hotter steam helps. With steam at 640 degrees Celsius, which is 913 kelvin, the best share rises to about 66 of every 100.
 - e.g. A colder cold place helps too. That is one reason power stations are built beside rivers and the sea.
 - e.g. The share could reach 100 of every 100 only with a cold place at 0 kelvin. Nothing can be made that cold, as the lesson on the laws of energy tells.
@@ -166,7 +166,7 @@ A drawing of a cycle is not yet a machine that people can trust. In the 1880s Ka
 - e.g. After the drive, Karl Benz added a lower gear for climbing hills, as Bertha Benz had advised.
 - e.g. The leather on the brake blocks is often called the first brake lining.
 - e.g. Test pilots, test drivers and the first crews of a new ferry do the same job today. They find the faults that drawings cannot show.
-- **Karl Benz, the builder of the car:** He was cautious and wanted more trials near the workshop before showing the car to the public. Careful testing in private is a sound way to find faults.
+- **Karl Benz, the builder of the car:** He had tested the car only on short trips near the workshop. A builder who has tested only a little has good reason to hesitate before a public journey. Careful testing in private is a sound way to find faults.
 - **Bertha Benz, his partner in the business:** She judged that the car was ready and that people needed to see it do a real journey. Her drive found faults that short trials had missed, and it brought the first buyers.
 ### The heat an engine throws away can be used again: by a second engine, or by a job that needs heat · *defined*
 **Definition:** A combined-cycle power station runs a second engine on the hot exhaust of the first. In cogeneration, the heat an engine throws away is used directly, for boiling, drying or washing.
@@ -205,8 +205,8 @@ Heat flows by itself from hot to cold. A fridge has to move heat the other way, 
 ### The best score of a fridge is the cold temperature divided by the gap. The wider the gap, the more each joule of heat costs · *defined*
 **Definition:** The score of a fridge is the heat it moves out of the box for each joule of work put in. The best possible score is the cold temperature in kelvin over the difference between the hot and cold temperatures.
 
-For an engine we asked how much work comes from the heat. For a fridge we ask how much heat is moved by the work. Call that the fridge's score. Carnot's reasoning gives the best score. Take the cold temperature in kelvin and put it over the gap between hot and cold. A fridge box at 4 degrees Celsius is at 277 kelvin. The kitchen at 30 degrees is at 303 kelvin. The gap is 26. Work out 277 over 26. The best score is about 10. Each joule of work could move 10 joules of heat. A freezer at minus 18 degrees is at 255 kelvin, and the gap is 48. The best score is about 5. A wider gap means a lower score. Real home fridges score between 2 and 4.
-- e.g. In a kitchen at 38 degrees the gap for the fridge box is 34, and the best score falls from about 10 to about 8.
+For an engine we asked how much work comes from the heat. For a fridge we ask how much heat is moved by the work. Call that the fridge's score. Carnot's reasoning gives the best score. Take the cold temperature in kelvin and put it over the gap between hot and cold. A fridge box at 4 degrees Celsius is at 277 kelvin. The kitchen at 30 degrees is at 303 kelvin. The gap is 26. Work out 277 over 26. The best score is about 11. Each joule of work could move 10 joules of heat. A freezer at minus 18 degrees is at 255 kelvin, and the gap is 48. The best score is about 5. A wider gap means a lower score. Real home fridges score between 2 and 4.
+- e.g. In a kitchen at 38 degrees the gap for the fridge box is 34, and the best score falls from about 11 to about 8.
 - e.g. A fridge pushed tight against a wall, or standing beside the stove, has a hotter hot side. It uses more electricity for the same cooling.
 - e.g. A score above 1 breaks no rule. The fridge does not make the heat. It only moves it.
 ### A heat pump heats by moving heat in, and delivers three or four times as much heat as the electricity it uses · *defined*
@@ -260,7 +260,7 @@ The limit on engines is about crowds of particles. What happens with very few? I
 ## Mostly agreed
 - A single atom can be run as a heat engine, and the work it gives can be measured. *How we know:* In 2016 a team at the University of Mainz in Germany held one charged calcium atom in a trap of electric forces. They heated it with electrical noise and cooled it with laser light, in turn. The atom's swinging grew, and the team measured the power it delivered.
 - Cold can be made by machine, well enough to make ice in a hot climate. *How we know:* By the middle of the 1850s James Harrison's machines at Geelong in Australia were turning out blocks of ice through the summer. Before that, ice in hot countries was cut from frozen lakes far away and brought by ship. Ice from North America was sold in Calcutta from 1833, and later in Madras and Bombay.
-- No machine that claims to run for ever on its own heat has ever worked. *How we know:* For more than two centuries inventors have offered designs in which a fridge cools an engine's cold side and the engine drives the fridge. Every one that was built and tested stopped. The French Academy of Sciences announced in 1775 that it would no longer examine such machines. Patent offices today ask for a working model.
+- No machine that claims to run for ever on its own heat has ever worked. *How we know:* For more than two centuries inventors have offered designs in which a fridge cools an engine's cold side and the engine drives the fridge. Every one that was built and tested stopped. The French Academy of Sciences announced in 1775 that it would no longer examine such machines. Some patent offices, such as the American one, ask for a working model of any such machine.
 - The exhaust and the cooling water of an engine together carry away more energy than the engine delivers as work. *How we know:* Engine makers measure this on a test bed. They weigh the fuel burned and measure the turning force and speed at the shaft. They also measure the temperature and flow of the exhaust and the cooling water. For a petrol car engine the three parts come to about a quarter as work and about a third each for exhaust and cooling.
 
 ## How we found out
@@ -556,7 +556,7 @@ On the ferry back, Anagha tipped the tin out on to the harbour pile. The boat ha
   *Child mode:* Compare the designs. Say which wins and why.
 
 ## Worksheets
-### Loops, cold places and shares (core) (core, 15 questions)
+### Loops, cold places and shares (core) (core, 16 questions)
 1. (mcq) On a graph with volume across and pressure up, the work of one turn of an engine is  
    Options: the height of the loop / the width of the loop / the area inside the loop / the length of the high line  
    **Answer:** the area inside the loop. *Why:* The push times the change in volume is an area. The area inside the loop is what is left after the return push.
@@ -590,7 +590,10 @@ On the ferry back, Anagha tipped the tin out on to the harbour pile. The boat ha
 15. (mcq) A cold place is at 300 kelvin. Which gives more work: 100 joules of heat held at 600 kelvin, or 100 joules held at 330?  
    Options: The 100 joules at 330 kelvin / They give the same work / Neither can give work / The 100 joules at 600 kelvin  
    **Answer:** The 100 joules at 600 kelvin. *Why:* At 600 kelvin up to 50 joules can become work. At 330 kelvin only about 9. Hotter heat is worth more.
-### Best shares, scores and the quality of heat (stretch) (stretch, 15 questions)
+16. (mcq) What did Bertha Benz's long drive of 1888 show?  
+   Options: That a motor car could not climb any hill / That the car worked on a real long journey, and that real use finds faults short trials miss / That the car needed no brakes / That her husband had already driven it that far  
+   **Answer:** That the car worked on a real long journey, and that real use finds faults short trials miss. *Why:* She drove about 100 kilometres, fixed a blocked fuel pipe and worn brakes on the way, and showed everyone the car worked. A drawing or a short trial could not show those faults.
+### Best shares, scores and the quality of heat (stretch) (stretch, 16 questions)
 1. (mcq) A power station has steam at 565 degrees Celsius and cooling water at 20. Its best share is about  
    Options: 96 per cent / 65 per cent / 35 per cent / 20 per cent  
    **Answer:** 65 per cent. *Why:* In kelvin they are 838 and 293. 1 − 293 ÷ 838 = 0.65.
@@ -625,7 +628,9 @@ On the ferry back, Anagha tipped the tin out on to the harbour pile. The boat ha
 15. (mcq) Why must the cold place of an engine be colder than the hot place?  
    Options: Cold air is heavier / A cold place is needed to keep the engine safe / Heat flows only from hot to cold, and the engine runs on that fall / The engine would be too loud  
    **Answer:** Heat flows only from hot to cold, and the engine runs on that fall. *Why:* An engine uses heat as it passes from hot to cold. With no fall, nothing can be turned into work.
-### Faulty sums and open questions (challenge) (challenge, 15 questions)
+16. (truefalse) A Stirling engine can run on any source of heat, even sunlight gathered by a mirror, because its sealed air is heated from outside.  
+   **Answer:** True. *Why:* True. Its air is heated at one end and cooled at the other, so any hot place and cold place will do. It still must give heat to a cold place.
+### Faulty sums and open questions (challenge) (challenge, 16 questions)
 1. (mcq) Rani works out a best share of 1 − 27 ÷ 127, or 79 per cent, for a hot place at 127 and a cold place at 27 degrees Celsius. What is wrong?  
    Options: Nothing is wrong / She must use kelvin, which gives 1 − 300 ÷ 400, or 25 per cent / She should use 27 + 127 / She should add 100  
    **Answer:** She must use kelvin, which gives 1 − 300 ÷ 400, or 25 per cent. *Why:* Gas and heat sums use kelvin, which starts at the lowest possible temperature. The Celsius numbers give a share far too big.
@@ -659,6 +664,9 @@ On the ferry back, Anagha tipped the tin out on to the harbour pile. The boat ha
    **Answer:** True. *Why:* The best share is 1 − 300 ÷ 300 = 0, so none of it can become work.
 15. (write) Write one question about engines or fridges that nobody can answer yet. Say how someone might begin to find out.  
    **Answer:** For example, do very small engines obey the same limits as big ones, or can a fridge be made far more efficient? A good answer says what to measure or to try.. *Why:* Science grows from open questions. A strong answer names a test.
+16. (mcq) An absorption fridge has no compressor. What drives it instead?  
+   Options: A small source of heat / A bigger electric motor / Cold air brought in from the street / Nothing, because it makes cold from nothing  
+   **Answer:** A small source of heat. *Why:* In the fridge made by two Swedish students in 1922, a small source of heat moves a mixture of fluids round a loop. The heat does the work that a compressor does.
 
 ## Videos
 - **How a Steam Engine works (Fully Animated)** (abong.com, 3 min) id `Imw8L5p7mOk`: To see how heat turns water into steam, and how the steam pushes a piston. *Check:* 

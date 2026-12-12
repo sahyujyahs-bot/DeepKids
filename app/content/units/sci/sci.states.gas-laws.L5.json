@@ -92,7 +92,7 @@
     },
     {
      "who": "Franciscus Linus, an English Jesuit teacher at Liège, who disagreed with Boyle",
-     "explanation": "Linus held that air does not push at all. He said an invisible thread inside the tube pulls the mercury up. Boyle's bent-tube test was his answer, because no thread could explain it. Most readers sided with Boyle, since his numbers fitted one simple rule."
+     "explanation": "Linus held that air alone could not hold the mercury up. He said an invisible thread inside the tube pulls it up. Boyle's bent-tube test was his answer, because no thread could explain it. Most readers sided with Boyle, since his numbers fitted one simple rule."
     }
    ],
    "art": "A syringe drawn three times with the plunger at 10, 5 and 2.5 millilitres, each with the same dots in a shrinking box and a longer arrow on the plunger.",
@@ -160,7 +160,7 @@
    "context": "This card explains kelvin before any sum uses it, because the two heat rules work only on a scale that starts at absolute zero."
   },
   {
-   "concept": "Heat a gas that cannot grow and its push rises in step with its kelvin temperature",
+   "concept": "Heat a gas that cannot grow and its push rises as its kelvin temperature rises",
    "status": "defined",
    "definition": "For a fixed amount of gas in a fixed room, the pressure divided by the kelvin temperature stays the same. A hotter gas pushes harder.",
    "description": "Now hold the room steady and change only the heat. A bicycle tyre is a good case, because its rubber and cloth hardly stretch. Say the tyre is at 300 kilopascals in the morning at 300 kelvin. A hot road heats it to 330 kelvin, which is 57 degrees Celsius. The kelvin number went up by one tenth, so the pressure goes up by one tenth. It is now 330 kilopascals. The particles explain it. Hotter particles fly faster, so they hit the walls harder and hit them more often. Cooling works the other way. Put a closed plastic bottle from a 30-degree room into a fridge. Its air pushes about one eleventh less, and the bottle dents.",
@@ -227,7 +227,7 @@
    "description": "So far the amount of gas stayed fixed. A bicycle pump changes it. Each stroke pushes more particles into the tyre. The tyre's room hardly changes, and the temperature stays about the same. More particles in the same room means more hits on the walls each second. Twice the particles give twice the hits, and twice the pressure. Here is a sum. A tyre has a room of 2 litres. One stroke brings in 0.2 litre of outside air, which is one tenth of the room. So each stroke adds about one tenth of an atmosphere, about 10 kilopascals. Twenty strokes add 200 kilopascals or so. Now all four numbers are tied together. The pressure times the volume follows the number of particles times the kelvin temperature.",
    "examples": [
     "A football pumped firm holds more particles than a soft one, in almost the same room.",
-    "Let a little air out of a tyre and the pressure falls in step with the air lost.",
+    "Let a little air out of a tyre and the pressure falls by the same share as the air lost.",
     "Your lungs hold about 6 litres at most. A deep breath changes the number of particles inside, while the pressure stays close to that of the air outside."
    ],
    "perspectives": [
@@ -278,7 +278,7 @@
    ],
    "perspectives": [
     {
-     "who": "John Dalton, a schoolteacher in Manchester, England, in 1801",
+     "who": "John Dalton, a teacher and chemist in Manchester, England, in 1801",
      "explanation": "Dalton found the rule by measuring mixtures of gases and water vapour. He explained it by saying that particles of one gas push away only their own kind and ignore the others. The rule has stood for two centuries."
     },
     {
@@ -362,7 +362,7 @@
    "examples": [
     "A fizzy drink goes flat faster when it is left out in the heat than when it is kept in the fridge.",
     "Fish farmers in Andhra Pradesh run paddle wheels in their ponds in summer. The splashing mixes more air into the water.",
-    "Cold mountain streams hold more oxygen, and fish such as the snow trout of the Himalayas live only in such water."
+    "Cold mountain streams hold more oxygen, and fish such as the snow trout live in cold, fast Himalayan streams."
    ],
    "perspectives": [],
    "one_view": "This is measured and agreed, and tables of how much oxygen water holds at each temperature are used by every fish farmer and river scientist.",
@@ -404,7 +404,7 @@
    "examples": [
     "Pulling the alarm chain in a coach opens a valve in the same pipe. The pressure falls and the brakes come on.",
     "A hospital suction machine clears a patient's airway with a pressure lower than the air outside.",
-    "A tin of coffee powder sealed at a factory in Chikkamagaluru has most of its air taken out. The outside air then presses the lid down hard."
+    "A vacuum-packed tin of coffee powder has most of its air taken out. The outside air then presses the lid down hard."
    ],
    "perspectives": [
     {
@@ -477,7 +477,7 @@
    "examples": [
     "Sand on a kitchen scale: with a thin trickle of grains, the reading jumps about. With a heavy stream, the reading is steady.",
     "A tiny grain of pollen dust in water is hit by few enough particles at a time that the hits do not balance. So the grain jiggles, and a cricket ball in water does not.",
-    "The tiny working parts inside a living cell meet only a few thousand particles at a time. So the pushes on them are always jumping about."
+    "The tiny working parts inside a living cell are hit by only a small crowd of particles at a time. So the pushes on them keep jumping about."
    ],
    "perspectives": [
     {
@@ -500,7 +500,7 @@
   },
   {
    "text": "The speed of gas particles and the distance they travel between bumps can be worked out from how air slows a moving object.",
-   "evidence": "In 1866 James Clerk Maxwell and Katherine Maxwell hung discs in a sealed case and timed how air slowed their swinging. The numbers gave a distance between bumps of about 70 billionths of a metre for air in a room. Later measurements by other methods agreed."
+   "evidence": "In 1866 James Clerk Maxwell and Katherine Maxwell hung discs in a sealed case and timed how air slowed their swinging. The numbers gave a distance between bumps of about 60 billionths of a metre for air in a room. Later measurements by other methods give about 70."
   },
   {
    "text": "Damp air is lighter than dry air at the same temperature and pressure.",
@@ -700,7 +700,7 @@
    "why_open": "Close to absolute zero the particles stop behaving like tiny balls. Gases such as helium then follow other rules, from quantum physics. Physicists are still studying how one set of rules gives way to the other."
   },
   {
-   "q": "Do the gas rules work for a huge cloud of gas held together by its own gravity, such as a star?",
+   "q": "Do the gas rules work for a huge cloud of gas held together by the pull of its own weight, such as a star?",
    "why_open": "Such a cloud gets hotter when it loses energy, which is the opposite of a gas in a jar. Physicists use special rules for it. They still debate how to describe its heat and temperature in full."
   },
   {
@@ -727,7 +727,7 @@
   ]
  },
  "playtest": {
-  "note": "Every explanation and every number was reasoned through on paper. Pressure and volume sums were checked by calculation. No home test has been run by a family yet. A syringe must be a plain needle-free one from a chemist, and the clay seal can leak, so the steps need to say what to do when the plunger drifts back. A parent must keep needles away from the child. Do not squeeze a sealed syringe hard enough for the clay to pop out. Do not seal a bottle and warm it above the heat of a hand. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 8 confirmed, 1 corrected, 2 softened, 6 left. Deep parts rewritten for reading flow on 12 Dec 2026: foundations first (particles, pressure and its units, kelvin), one idea a card, 22 cards. No fact was added without support, and the new items to check are listed in verify.",
+  "note": "Every explanation and every number was reasoned through on paper. Pressure and volume sums were checked by calculation. No home test has been run by a family yet. A syringe must be a plain needle-free one from a chemist, and the clay seal can leak, so the steps need to say what to do when the plunger drifts back. A parent must keep needles away from the child. Do not squeeze a sealed syringe hard enough for the clay to pop out. Do not seal a bottle and warm it above the heat of a hand. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 8 confirmed, 1 corrected, 2 softened, 6 left. Deep parts rewritten for reading flow on 12 Dec 2026: foundations first (particles, pressure and its units, kelvin), one idea a card, 22 cards. No fact was added without support, and the new items to check are listed in verify. Review 12 Dec 2026 (Sonnet): Everest set to about 32 kPa; Linus line softened; 'in step with' replaced; two game cards reworded; bowls count and straw-bottle position fixed.",
   "main_investigation": "Squeeze and Scale: a 10-millilitre needle-free syringe is sealed at the tip with soft clay and pressed, plunger down, on a kitchen or bathroom scale. At the 10, 8, 6, 5 and 4 millilitre marks the push is read from the scale. Pressure times volume should stay near the same number. At 5 millilitres the push should read about 1.8 kilograms, because it is the extra push over the outside air. A plunger with a lot of rubbing, a clay leak or a syringe tip with dead space may give readings 10 to 20 per cent off. If no scale is at home, press the sealed syringe on a small plank over a hand and compare the push at 10, 5 and 2.5 millilitres by feel.",
   "verify": [
    "Home trial of Squeeze and Scale: the 1.8 kilogram reading at 5 millilitres and the 0.45, 1.2 and 2.7 readings at 8, 6 and 4 millilitres, which depend on the real plunger area.",
@@ -735,17 +735,14 @@
    "Waterston's exact year of finding: sources say Rayleigh found the paper some years after Waterston's death (1883) and it was printed in 1892; the year 1891 was not confirmed, so the text no longer gives it.",
    "Wording of Brihadaranyaka Upanishad 3.7, Majjhima Nikaya 28 and Tao Te Ching 5, against good translations: needs a reader of the text.",
    "That India's weather department sends instrument balloons every day (usual account: twice a day from many stations) and the exact brake-pipe pressures on Indian Railways coaches (about 5 kg per square cm in the pipe is the usual figure).",
-   "Linus's phrase 'English Jesuit at Liege' is from Wikipedia (born about 1595, taught at Liege, died 1675); the 'thread' (funiculus) detail was not confirmed in the source read.",
+   "Linus's 'invisible thread' (funiculus) answer to Boyle: Wikipedia confirms only his birth (1595), death at Liege (1675) and that he challenged Boyle, so the line about the thread is from standard histories.",
    "Water at 30 degrees Celsius holds about three quarters of the oxygen that water at 15 degrees holds (about 7.6 against 10.1 milligrams a litre): check against a standard table.",
    "Hot-air balloon air at about 100 degrees Celsius taking about a quarter more room than air at 27 degrees (373 divided by 300).",
    "Aeroplane cabins held at about the pressure of 2,000 metres (usual range 1,800 to 2,400 metres).",
    "Bar-headed geese: blood that holds oxygen more strongly than lowland geese (usual account from studies of their haemoglobin).",
    "Andean highlanders making more red blood cells than Tibetan highlanders, and Ethiopian highlanders differing again (usual account in studies comparing the three).",
    "Fish farmers in Andhra Pradesh using paddle-wheel aerators in summer, and snow trout living only in cold, oxygen-rich Himalayan streams.",
-   "Perier's mercury readings on the Puy de Dome in 1648: about 71 centimetres at the foot and about 8 centimetres lower at the top.",
-   "The Maxwells' 1866 disc experiment being done in the attic of their London home.",
-   "Lord Kelvin's 1848 proposal of an absolute temperature scale, and Ostwald accepting atoms after Perrin's work.",
-   "The space station cabin being kept at about one atmosphere."
+   "Maxwell's own 1866 figure for the distance between bumps (the text says about 60 billionths of a metre; modern value about 70): check against his paper."
   ],
   "flashcard_words": [
    "gas",
@@ -862,7 +859,7 @@
   },
   {
    "term": "Kelvin",
-   "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin step is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin.",
+   "meaning": "A temperature scale that starts at the lowest temperature there can be. One kelvin is the same size as one degree Celsius, and 0 degrees Celsius is about 273 kelvin.",
    "example": "A warm room at 27 degrees Celsius is 300 kelvin.",
    "art": "A labelled drawing that shows this scene: A warm room at 27 degrees Celsius is 300 kelvin."
   },
@@ -1216,7 +1213,7 @@
     {
      "id": "s1",
      "mins": 8,
-     "do": "Push the straw through a ball of clay so it sticks out about 2 centimetres on one side. Press the clay onto the bottle's mouth. The straw's short end goes inside the bottle. The long end sticks out about 20 centimetres. Press the clay all round the neck so no air can get past. Tape or lay the straw along a ruler.",
+     "do": "Push the straw through a ball of clay so it sticks out about 2 centimetres on one side. Press the clay onto the bottle's mouth. The straw's short end goes inside the bottle. The long end sticks out about 20 centimetres. Press the clay all round the neck so no air can get past. Lay the bottle on its side on the table, with the straw level, and tape the straw along a ruler.",
      "say": "The straw is the only way for air to move in or out of the bottle. Why do we want the clay to seal all the way round?",
      "kid": "Seal the straw into the bottle with clay. Press all round so no air leaks.",
      "adult": false,
@@ -1252,7 +1249,7 @@
     {
      "id": "s3",
      "mins": 12,
-     "do": "Wrap both hands around the bottle's body. Do not touch the straw. Hold for 15 seconds, read where the drop is, and record how far it moved from its mark. Put the bottle down for 2 minutes to settle. Then hold for 30 seconds, 60 seconds, and 120 seconds, resting 2 minutes in between. Do each time twice. A slide of about 3 to 15 centimetres in 60 seconds is common. If the drop moves less than 2 centimetres, wrap your hands round more of the bottle, or use a narrower straw.",
+     "do": "Wrap both hands around the bottle's body and hold it lightly, without squeezing, because a squeeze also moves the drop. Do not touch the straw. Hold for 15 seconds, read where the drop is, and record how far it moved from its mark. Put the bottle down for 2 minutes to settle. Then hold for 30 seconds, 60 seconds, and 120 seconds, resting 2 minutes in between. Do each time twice. A slide of about 3 to 15 centimetres in 60 seconds is common. If the drop moves less than 2 centimetres, wrap your hands round more of the bottle, or use a narrower straw.",
      "say": "We are holding the bottle for a longer time each round. Will the drop go twice as far when we hold for twice as long? Why do you think so? Let's see.",
      "kid": "Hold the bottle for 15, 30, 60 and 120 seconds with a rest between. Write how far the drop slides.",
      "adult": false,
@@ -1403,8 +1400,8 @@
      "qty": 1
     },
     {
-     "item": "3 small steel bowls",
-     "qty": 3
+     "item": "4 small steel bowls or katoris",
+     "qty": 4
     },
     {
      "item": "a paper and pencil",
@@ -1450,7 +1447,7 @@
     {
      "id": "a2s2",
      "mins": 8,
-     "do": "Now go up. Ooty is about 2,240 metres up, where the push is about 77 kilopascals. Make a new bowl of 77 grains in the same mix: 60 rice, 16 moong, 1 chana. Do the same for Leh, with 66 grains (51 rice, 14 moong, 1 chana) and the top of Mount Everest, with about 34 grains (27 rice, 7 moong). Write the oxygen count each time.",
+     "do": "Now go up. Ooty is about 2,240 metres up, where the push is about 77 kilopascals. Make a new bowl of 77 grains in the same mix: 60 rice, 16 moong, 1 chana. Do the same for Leh, with 66 grains (51 rice, 14 moong, 1 chana) and the top of Mount Everest, with about 32 grains (25 rice, 7 moong). Write the oxygen count each time.",
      "say": "The air is still one fifth oxygen at Ooty. How many moong grains are there in the Ooty bowl, and how does that compare with the sea-level bowl?",
      "kid": "Make smaller bowls for Ooty, Leh and Everest. Count the moong in each.",
      "adult": false,
@@ -1793,7 +1790,7 @@
    "constraints": [
     "Use a strong zip bag or a thick plastic bag and a straw or a short tube. Use no pump.",
     "The stack must weigh between 1 and 3 kilograms, and must stay level on a board.",
-    "Rest after every few puffs. Stop if you feel dizzy.",
+    "Never put a bag over your face. Rest after every few puffs. Stop if you feel dizzy.",
     "No part of the stack may hang over the edge of the table."
    ],
    "materials": [
@@ -1872,7 +1869,7 @@
     {
      "id": "ch1s3",
      "mins": 8,
-     "do": "Now try a creative idea of your own. For example, stack two bags one above the other, or blow with a syringe full of air, or see if a smaller stack on a bigger board lifts more easily. Record what you try.",
+     "do": "Now try a creative idea of your own. For example, stack two bags one above the other, or blow with a needle-free syringe full of air, or see if a smaller stack on a bigger board lifts more easily. Record what you try.",
      "say": "What is your new idea? What do you think will happen? Let us see.",
      "kid": "Try your own idea. Count the breaths again.",
      "adult": false,
@@ -1894,7 +1891,7 @@
    ],
    "creative": [
     "Stack two bags one on top of the other, so that each puff lifts by the sum of the two rises.",
-    "Blow into the bag through a syringe's barrel so each push is measured in millilitres.",
+    "Blow into the bag through the barrel of a needle-free syringe so each push is measured in millilitres.",
     "Fill the bag with a bicycle pump through a long tube, and watch the lift for each stroke."
    ],
    "your_turn": "Choose one thing to lift with air, such as a bag of rice or a tray with a cup on it. Design your way of lifting it. What did you change, and which change helped most?"
@@ -1975,7 +1972,7 @@
        "b": "Down. About 16 kilopascals, because 21 in every 100 of 77 is about 16, against about 21 at sea level."
       },
       {
-       "f": "Two gases are mixed in one jar, each pushing with 30 kilopascals when alone. What is the total push?",
+       "f": "Two gases, each pushing with 30 kilopascals when alone in a jar, are mixed in that same jar. Compared with one gas alone, what happens to the total push?",
        "b": "Up. It is 60 kilopascals. In a mixture, the shares add up."
       },
       {
@@ -1999,8 +1996,8 @@
        "b": "Up. To twice as big."
       },
       {
-       "f": "Which holds more air particles: 10 millilitres at twice the push, or 20 millilitres at the usual push, at the same temperature?",
-       "b": "Same. 2 times 10 equals 1 times 20. The first is squeezed twice as hard, but it has just as many particles. Also fair: the first pushes harder."
+       "f": "At the same temperature, 20 millilitres of air at the usual push is compared with 10 millilitres at twice the push. Does the 10 millilitres hold more particles, fewer, or the same number?",
+       "b": "Same. 2 times 10 equals 1 times 20. The first is squeezed twice as hard, but it has just as many particles."
       },
       {
        "f": "A fizzy drink is opened and the push on it falls. Does the amount of gas the drink can hold go up, down or stay the same?",
@@ -2192,7 +2189,7 @@
       "The tin at 350 kelvin",
       "The tin at 400 kelvin"
      ],
-     "why": "For a gas in a closed tin, the push goes up in step with the kelvin temperature.",
+     "why": "For a gas in a closed tin, the push goes up and down with the kelvin temperature.",
      "outcome": 2
     },
     {
@@ -2903,9 +2900,9 @@
    "why_maths": "A formula can join two rules into one. Each rule gives one factor, and the answer comes from multiplying them."
   },
   {
-   "problem": "Oxygen is about 21 per cent of the particles in air. Find oxygen's push in kilopascals at sea level (101), Ooty (77) and Everest (about 34). What per cent fall is Everest's from sea level?",
+   "problem": "Oxygen is about 21 per cent of the particles in air. Find oxygen's push in kilopascals at sea level (101), Ooty (77) and Everest (about 32). What per cent fall is Everest's from sea level?",
    "answer": "About 21, 16 and 7 kilopascals. Everest is about a third of sea level, a fall of about two thirds.",
-   "explain": "0.21 × 101 = 21.2. 0.21 × 77 = 16.2. 0.21 × 34 = 7.1. 7.1 ÷ 21.2 = 0.33, so a fall of about 67 per cent.",
+   "explain": "0.21 × 101 = 21.2. 0.21 × 77 = 16.2. 0.21 × 32 = 6.7. 6.7 ÷ 21.2 = 0.32, so a fall of about 68 per cent.",
    "math_unit": "math.fractions.decimals-and-percentages.L5",
    "how": "a2",
    "context": "This problem uses the oxygen counts from Dalton's Hundred to find oxygen's share of the push at three heights.",
