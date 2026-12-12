@@ -674,7 +674,7 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 12. (mcq) Cattle are said to face north and south, but some studies did not find it. What should we conclude?  
    Options: It is false / It is still argued and needs more tests / It is true  
    **Answer:** It is still argued and needs more tests. *Why:* Studies disagree. A good scientist keeps the claim open and asks for more tests.
-13. (write) Many things we notice are sums, like the needle's reading. Give one example, such as the taste of a mango, and say what goes into it.  
+13. (write) Many things we notice are sums. Give one example, such as the taste of a mango, and say what goes into it.  
    **Answer:** For example, the taste of a mango is a sum of smell, taste and texture. Or the noise of a street is the sum of many sounds from many sources.. *Why:* This is the link between the needle's reading and our own.
 14. (truefalse) A magnetised needle on a leaf in a bowl of water is a simple compass.  
    **Answer:** True. *Why:* True. It turns until it lies along the field. Keep it away from steel, which also pulls it.

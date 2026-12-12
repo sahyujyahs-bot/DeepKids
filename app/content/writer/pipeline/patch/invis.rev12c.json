@@ -1,0 +1,10 @@
+{
+ "unit": "sci.light.invisible-light.L5",
+ "ops": [
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Review 12 Dec 2026 (Sonnet): answer keys and every figure rechecked by program (4.0, 1.3 and 0.7 mm; 900 m; 3, 7 and 10 m; 2 arcseconds); tanning and sunbeds named as unsafe; Mauna Kea audits of 1998 and 2005 confirmed on the Hawaii Auditor's pages; EHT and AstroSat wording corrected."
+  }
+ ]
+}

@@ -1,10 +1,22 @@
 {
+ "expl.12": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.12.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.16.webp",
+  "drawn": true
+ },
  "expl.5": {
-  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.1.webp",
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/expl.5.webp",
   "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L5/setup.e1.1.webp",
+  "drawn": true
+ },
+ "setup.e1.2": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/setup.e1.2.webp",
   "drawn": true
  }
 }

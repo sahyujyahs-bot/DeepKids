@@ -1,0 +1,15 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Many things we notice are sums. Give one example, such as the taste of a mango, and say what goes into it."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Review 12 Dec 2026 (Sonnet): answer keys checked by hand and by program; the game grid enlarged so no card can fall off the sheet; Pouillet 1837 confirmed on museum pages; ports, Deccan lava, air-loss, blindfold and radio-noise claims softened; two drawing keys renamed to the cards they show (expl.9, expl.13)."
+  }
+ ]
+}

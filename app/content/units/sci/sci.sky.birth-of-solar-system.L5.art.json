@@ -1,6 +1,18 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/expl.0.webp",
+  "drawn": true
+ },
+ "expl.10": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/expl.10.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/expl.8.webp",
+  "drawn": true
+ },
  "expl.9": {
-  "src": "media/img/sci.sky.birth-of-solar-system.L5/expl.5.webp",
+  "src": "media/img/sci.sky.birth-of-solar-system.L5/expl.9.webp",
   "drawn": true
  },
  "setup.e1.0": {

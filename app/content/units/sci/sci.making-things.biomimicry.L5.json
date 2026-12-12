@@ -129,7 +129,7 @@
    "definition": "When a body is made twice as long, wide and tall, its weight becomes 8 times as great. The strength of its legs, which depends on how thick they are across, becomes only 4 times as great.",
    "description": "If six springy legs work so well, why not build a six-legged robot as big as a bus? Take a cube of wood 1 centimetre along each edge. Now take a cube 2 centimetres along each edge. The big cube holds 8 of the small ones, so it weighs 8 times as much. Stand each cube on a wooden leg. How much a leg can carry depends on the area of its cut end. The bigger leg's end is 2 by 2, which is 4 times the area. So the weight grew 8 times and the strength only 4 times. The bigger body is half as strong for its weight. This is why an ant has thread-thin legs and an elephant has pillars.",
    "examples": [
-    "A weaver ant carries a load many times her own weight. A person can carry about their own weight, and an elephant much less than hers.",
+    "A weaver ant carries a load many times her own weight. A person can carry about their own weight, and an elephant far less than her own weight.",
     "A matchstick model of a bridge can be strong, and the same design built in full size from wood would break.",
     "The insect-sized RoboBee and the dog-sized walking robots share almost nothing in their design."
    ],
@@ -330,7 +330,7 @@
     }
    ],
    "art": "A steel tank of bacteria labelled 'spider silk gene', a tube of protein liquid pushed through a fine nozzle into water, and a pale thread winding onto a spool.",
-   "context": "This card describes the main modern attempt to make spider silk, and says plainly that it has not yet matched the spider."
+   "context": "This card describes the main modern attempt to make spider silk, and says plainly that made silk has not yet matched the spider."
   },
   {
    "concept": "India has raised silk moths for many centuries and makes four kinds of silk, and people hold different views on how silk should be made",
@@ -508,7 +508,7 @@
    "evidence": "In 2014 Hamidreza Marvi, Daniel Goldman, Howie Choset and colleagues filmed sidewinder rattlesnakes on a tilting bed of sand at a zoo in the United States. The snakes laid more of the body on the sand as the slope grew steeper. A snake robot that had kept slipping was given the same change, and then climbed."
   },
   {
-   "text": "The bumps on the front edge of a humpback whale's flipper help the flipper to keep its grip on the water in tight turns.",
+   "text": "The bumps on the front edge of a humpback whale's flipper help the flipper keep a grip on the water in tight turns.",
    "evidence": "In 2004 Frank Fish and his colleagues tested model flippers with and without bumps in a wind tunnel. The bumpy model went on lifting at steeper angles than the smooth one. Fan and turbine blades with bumpy front edges have since been built and sold."
   }
  ],
@@ -563,7 +563,7 @@
    "hint": "Compare, one stage at a time, how silk and nylon are made, and what is left over afterwards."
   },
   {
-   "q": "No one planned the spider's web, and it works. Can there be a design with no designer?",
+   "q": "No one planned the spider's web, and the web works. Can there be a design with no designer?",
    "kind": "deep",
    "hint": "Think about what the word 'design' means when you use it for a kolam, and for a river's path to the sea."
   },
@@ -607,7 +607,7 @@
    "It had rained on Kodagu for three days, and the path from the cottage to the drying shed had turned to red mud.",
    "Chitra, who was ten, stood on the verandah with her friend Karthik. Down on the path, Chitra's aunt Anitha was kneeling beside a small wheeled robot that sat tilted in a rut, its wheels spinning. Anitha built robots in Bengaluru. She had come to the estate for a week to test one where the ground was as bad as she could find.",
    "'Stuck again,' Anitha called. 'That makes nine times.' She wiped her hands, went to her car and came back with a second machine. This one was flat, with six curved legs like slices of a bangle.",
-   "She set it down in the worst of the mud and switched it on. The legs began to turn, three together and then the other three. The robot rocked a little, as if it were laughing, and walked. It walked out of the rut, up the slope and over the loose stones by the shed.",
+   "She set it down in the worst of the mud and switched it on. The legs began to turn, three together and then the other three. The robot rocked a little, and walked. It walked out of the rut, up the slope and over the loose stones by the shed.",
    "'It walks like a cockroach,' said Chitra.",
    "'That is where we got it,' said Anitha. 'Three feet down, always. A triangle cannot rock. And the legs are springs, so they give on the stones.'",
    "Karthik folded his arms. 'So you copied. Copying is cheating.'",
@@ -616,7 +616,7 @@
    "'You copied her dots and loops until you saw what the loops were doing. Then you made your own. I copied one thing from the cockroach. Then I built it wrong four times.' She pointed at the wheeled robot. 'That one I designed all by myself. Look where it is.'",
    "Chitra was not listening any more. Between the verandah post and a coffee bush hung a web as wide as an open umbrella, pale gold in the grey light. Raindrops sat along every thread. In the middle, head down, was a spider as long as Chitra's finger.",
    "'A giant wood spider,' said Anitha, coming up the steps. 'For its weight, her thread is the strongest thing on this estate. Stronger than the steel in my robot.'",
-   "She picked a dry leaf and pressed it gently against one thread at the edge. The thread gave, further than seemed possible, and then drew back. The spider turned to face the leaf and waited.",
+   "A gust of wind pushed at the web. A thread at the edge stretched further than seemed possible, and then drew back. The spider turned to face the gust and waited.",
    "'Can you make that?' asked Chitra.",
    "'Nobody can. Not properly. She makes it in water, at the heat of her own body. For our strong fibres we need furnaces and acid. A scientist in Sweden, Anna Rising, has spun a thread in water from silk protein made by bacteria. It is a real thread. It is about a quarter as strong as hers.'",
    "'Then the spider is a better engineer than you,' said Karthik.",
@@ -635,7 +635,7 @@
   "ask": [
    "Karthik said copying is cheating. Anitha said it is like learning a kolam. What do you think, and does the testing change anything?",
    "Chitra said the rule was in the floor before the cockroach. Anitha said it is just what three points do anywhere. Where is a rule like that?",
-   "Nobody planned the spider's web, and it works. How can that be?"
+   "Nobody planned the spider's web, and the web works. How can that be?"
   ],
   "art": [
    "A six-legged robot walking across red mud with three feet down in a triangle, and a small wheeled robot stuck in a rut behind it.",
@@ -763,7 +763,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity. The lesson now opens with what biomimicry is, gives the three-point rule its own card before the insect's walk, explains protein, gene and natural selection before they are used, and separates how fish swim from the robot fish. Cards were added on natural selection and on convergence, because the question 'is nature a great engineer?' and the deep truth both depend on them. A tuna is described as swinging her tail on a stiff body, not as bending in a wave. The Wobble Test is described on paper and has not been tried, so results are written with 'should'. A grown-up cuts the straws and card. Straws and small parts are kept from children under five. Nobody puts two spiders together, and no living being is collected. In an emergency call 112. The Jaipur foot is included as a confirmed Indian design that copies what a living foot does. Mitticool was not included, because a clay cooler copies no living being. New facts added in this rewrite are listed in verify.",
+  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity. The lesson now opens with what biomimicry is, gives the three-point rule its own card before the insect's walk, explains protein, gene and natural selection before they are used, and separates how fish swim from the robot fish. Cards were added on natural selection and on convergence, because the question 'is nature a great engineer?' and the deep truth both depend on them. A tuna is described as swinging her tail on a stiff body, not as bending in a wave. The Wobble Test is described on paper and has not been tried, so results are written with 'should'. A grown-up cuts the straws and card. Straws and small parts are kept from children under five. Nobody puts two spiders together, and no living being is collected. In an emergency call 112. The Jaipur foot is included as a confirmed Indian design that copies what a living foot does. Mitticool was not included, because a clay cooler copies no living being. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): the three flagged 'it' sentences reworded; the story no longer touches the spider's web; the clay-cube steps and kid lines now say 2, 3 and 4 centimetres; the fold of the paper pad corrected to 3 folds (8 layers); the match game and a worksheet pair now use the eel and the tuna as the cards describe.",
   "main_investigation": "The Wobble Test: three feet or four. Cut two squares of stiff card, each about 10 centimetres across. A grown-up cuts seven pieces of drinking straw to exactly the same length, about 5 centimetres, by laying them side by side and cutting them together. Tape four straws as legs under the corners of one card. Tape three straws under the other card, spread evenly round the edge. Stand both on a flat table. The child first guesses, with a reason, which stand will cope better with a bump. Then slide a folded paper about 1 millimetre thick under one leg of each stand and press gently on different parts of the top. The four-legged stand should rock between two positions. The three-legged stand should tilt slightly and stay put. Repeat at three places on the table and once with a coin, and write down what happens each time. If the four-legged stand rocks even on the bare table, trim its longest leg until it does not. Works in any flat in any season.",
   "verify": [
    "Nacre figure: 3,000 times is from older tests (Currey, Jackson); newer methods give a smaller gain, so text says up to about.",
@@ -1083,7 +1083,7 @@
    "days": 1,
    "question": "A stand with four legs and a stand with three legs are made from the same card and straws. A folded paper is put under one leg of each. Which stand rocks, and which stays put?",
    "predict": "Before the test, guess what each stand will do when one leg is lifted a little. Will the four-legged stand rock? Will the three-legged stand rock? Say why you think so.",
-   "fair_test": "Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently on the top, above each leg in turn. Then a press can never tip the three-legged stand over.",
+   "fair_test": "Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently on the top, above each leg in turn. A gentle press above a leg of the three-legged stand cannot tip it over.",
    "results_table": [
     "Spot",
     "Stand",
@@ -1107,7 +1107,7 @@
      "buy": "b-masking-tape"
     },
     {
-     "item": "a sheet of paper folded 8 times into a thick pad about 1 millimetre thick",
+     "item": "a sheet of paper folded 3 times into a pad of 8 layers, about 1 millimetre thick",
      "qty": 1
     },
     {
@@ -1292,7 +1292,7 @@
      "mins": 8,
      "do": "A grown-up shapes the clay into three cubes with sides of 2, 3 and 4 centimetres. Check each side with the ruler. Trim and pat the clay until the edges are straight.",
      "say": "Three cubes from the same clay. Each has sides longer than the last. Guess: how much heavier is each?",
-     "kid": "A grown-up makes three clay cubes. Their sides are 1, 2 and 3 centimetres.",
+     "kid": "A grown-up makes three clay cubes. Their sides are 2, 3 and 4 centimetres.",
      "adult": true,
      "parent": "Cubes made by hand are not exact. They only need to be within 1 millimetre on each side. If the clay is soft, rest each cube on a plate for a minute. The three cubes hold 99 cubic centimetres of clay in all, which is 150 to 200 grams."
     },
@@ -1301,11 +1301,11 @@
      "mins": 4,
      "do": "Ask your child to guess how many times heavier the 4 centimetre cube will be than the 2 centimetre cube. Ask why. Do not correct the guess.",
      "say": "The sides are twice as long. How many times as heavy will the big cube be? Why?",
-     "kid": "Guess how many times heavier the 2 centimetre cube is. Say why.",
+     "kid": "Guess how heavy the 4 centimetre cube is, compared with the 2 centimetre one. Say why.",
      "adult": false,
      "ask": [
       {
-       "q": "How many times heavier will the 2 centimetre cube be?",
+       "q": "How many times heavier will the 4 centimetre cube be than the 2 centimetre cube?",
        "good": [
         "Any guess with a reason. Many children say 2, because the sides are twice as long.",
         "Some say 8, because the cube is longer, wider and taller."
@@ -1334,7 +1334,7 @@
     {
      "id": "e2s4",
      "mins": 5,
-     "do": "Draw the footprint of each cube on squared paper and count the squares. Divide each footprint by the footprint of the 1 centimetre cube. Compare the two ratios, for weight and for footprint.",
+     "do": "Draw the footprint of each cube on squared paper and count the squares. Divide each footprint by the footprint of the 2 centimetre cube. Compare the two ratios, for weight and for footprint.",
      "say": "The weight went up 8 times when the sides doubled. How many times did the footprint go up?",
      "kid": "Draw each footprint. Count the squares. Compare with the weight ratios.",
      "adult": false,
@@ -1792,7 +1792,7 @@
      "title": "12 cards: 6 living beings and 6 ideas",
      "items": [
       "A cockroach running over rubble",
-      "A sardine swimming in the sea",
+      "An eel swimming in the sea",
       "A golden orb spider's dragline",
       "An octopus's arm",
       "A pearl oyster's shell lining",
@@ -1810,7 +1810,7 @@
      "title": "Answer sheet for the grown-up: the 6 pairs, to check a match",
      "items": [
       "A cockroach running over rubble goes with: Two groups of three legs take turns, so three feet always touch the ground. A copy: a six-legged robot such as RHex.",
-      "A sardine swimming in the sea goes with: A wave of bending runs along the body and pushes water back. A copy: a soft robot fish.",
+      "An eel swimming in the sea goes with: A wave of bending runs along the body and pushes water back. A copy: a soft robot fish.",
       "A golden orb spider's dragline goes with: A strong, stretchy thread made in water at body temperature. A copy: silk proteins made in tanks.",
       "An octopus's arm goes with: An arm with no bones that can bend anywhere. A copy: a soft robot arm.",
       "A pearl oyster's shell lining goes with: Thin tablets laid like bricks, with soft protein between them. A copy: layered, tough materials.",
@@ -2125,7 +2125,7 @@
        "a six-legged robot with springy legs"
       ],
       [
-       "sardine",
+       "tuna",
        "a soft robot fish with a swinging tail"
       ],
       [
@@ -2536,7 +2536,7 @@
      "opts": [
       "Name only the silk moth",
       "Name only the museum",
-      "Name the weaver and the place"
+      "Name the weaver, the place and the silk moths"
      ],
      "a": 2
     },

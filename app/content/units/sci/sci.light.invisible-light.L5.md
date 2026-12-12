@@ -78,7 +78,7 @@ Drop a pebble into a still temple tank. Rings spread out, each ring a low ridge 
 
 Does the rainbow really stop at red and at violet? In 1800 William Herschel, an astronomer in England, spread sunlight into its colours with a prism. He wanted to know which colour carried the most heat. He put a thermometer in each colour. Then he put one just past the red, where he saw no light at all. That thermometer rose the most. Something invisible was arriving there. It is now called infrared, which means 'below red'. A year later Johann Ritter in Germany tried the other end. He used paper coated with a silver salt that darkens in light. The paper darkened fastest just past the violet. That invisible light is called ultraviolet, 'beyond violet'. So the colours we see are only the middle of something wider.
 - e.g. A TV remote sends its signal as infrared flashes. Many phone cameras show the flashes as a pale dot, though your eye sees nothing.
-- e.g. Ultraviolet from the Sun tans and burns skin. Nobody should ever look at the Sun, and this lesson uses no ultraviolet lamp.
+- e.g. Ultraviolet from the Sun tans and burns skin, and a tan is a sign that skin has been hurt. Shade, a hat and cloth help. Nobody should ever look at the Sun, and this lesson uses no ultraviolet lamp, no sunbed and no tanning.
 - e.g. Honey bees see ultraviolet, and some snakes sense infrared with pits on their faces.
 ### Visible light is one small part of a huge family, the electromagnetic spectrum, that runs from radio waves to gamma rays · *defined*
 **Definition:** The electromagnetic spectrum is the whole family of light, set in order of wavelength. Radio waves are the longest. Then come microwaves, infrared, visible light, ultraviolet and X-rays. Gamma rays are the shortest.
@@ -156,13 +156,13 @@ What can radio show that eyes cannot? Start with hydrogen. Hydrogen is the simpl
 
 Large dishes cost a great deal. In the 1960s Govind Swarup and his young team found a way that suited India. At Ooty, in the Nilgiri hills, they laid a curved trough of steel wires along a hillside. It is 530 metres long and 30 metres wide, and began work in 1970. The hill was chosen with care. Its slope is 11 degrees, the same as Ooty's distance north of the equator. So the trough lies parallel to the Earth's axis. Simply rotating the trough follows a star across the sky for hours. The GMRT, north of Pune, came next. It has thirty dishes, each 45 metres wide, made of wire mesh stretched on steel ropes. It began observing in the late 1990s and is used by astronomers from many countries.
 - e.g. The Ooty telescope has been used to study how distant radio sources twinkle as gas streaming from the Sun passes in front of them.
-- e.g. Mobile phones are switched off near the GMRT, because one phone can drown out a galaxy.
+- e.g. Mobile phones are kept away from the GMRT site, because one phone can drown out a galaxy.
 - e.g. In 2023 teams around the world, one of them using the GMRT, reported a faint slow rhythm in signals from spinning stars. Ripples in space itself may be the cause.
 ### Dishes placed far apart can work together as one telescope as wide as the distance between them · *defined*
 **Definition:** An interferometer is a set of separate telescopes whose signals are combined. It shows detail as fine as a single telescope as wide as the greatest distance between them.
 
 Nobody can build a dish 25 kilometres wide. There is another way. A wave from a far-off star reaches one dish a tiny moment before it reaches the next. If each dish records the wave with a very exact clock, a computer can line the recordings up and add them. The combined signal carries the fine detail that a dish as wide as the whole spread would give. This method is called interferometry. The GMRT's thirty dishes are spread over 25 kilometres. Together they show detail about 30 times finer than your eye, though they use waves lakhs of times longer. The method has a cost. A set of small dishes collects far less light than one giant dish would, so faint objects take many hours.
-- e.g. In 2019 the Event Horizon Telescope joined dishes on four continents into one telescope nearly as wide as the Earth.
+- e.g. The Event Horizon Telescope joined dishes on four continents into one telescope nearly as wide as the Earth. It observed in 2017, and its first picture came out in 2019.
 - e.g. It made the first picture of the surroundings of a black hole, in a galaxy called M87. A black hole is a place where so much matter is packed together that not even light can leave.
 - e.g. The Square Kilometre Array, now being built in South Africa and Australia, will join thousands of dishes and aerials. India is a member.
 - **Ruby Payne-Scott, Lindsay McCready and Joseph Pawsey in Australia, 1946, and Martin Ryle in England:** The Australian team first used the method in radio astronomy. They watched the Sun rise from a sea cliff. Ryle's group learnt to combine many aerials, and he shared the 1974 Nobel Prize for it.
@@ -188,7 +188,7 @@ Now move one part along the spectrum, to infrared. Stars form inside huge clouds
 
 On the other side of visible light lies ultraviolet. The hottest and youngest stars give out most of their light there. Where a galaxy glows in ultraviolet, stars have formed recently. The air stops ultraviolet, so the telescope must be in space. India's AstroSat carries an ultraviolet telescope, together with instruments for visible light and X-rays. They all look at the same object at the same time. That matters, because many things in the sky flicker. If a flare is seen in X-rays, astronomers can check what the ultraviolet did in the same second. In 2020 a team led by Kanak Saha in Pune reported that AstroSat had caught far-ultraviolet light from a galaxy called AUDFs01. That light had travelled for some 930 crore years.
 - e.g. A very hot star can look faint to the eye because most of its light is ultraviolet.
-- e.g. AstroSat was planned to work for five years and was still observing after nine.
+- e.g. AstroSat was planned to work for five years and has kept observing for years longer.
 - e.g. Aryabhata, India's first satellite, launched in 1975, carried an instrument for X-rays from the sky.
 ### X-rays pass straight into an ordinary mirror, so an X-ray telescope lets them skim along polished tubes · *defined*
 **Definition:** X-rays reflect from a surface only when they strike it at a very shallow angle. An X-ray telescope is made of polished tubes set one inside another, which guide the rays to a detector.
@@ -242,9 +242,9 @@ People asked what light is long before prisms and thermometers. In India the Vai
 **Definition:** The best sites for telescopes are high, dry and dark. Some of them are on land that is sacred to the people who live there, and whether to build is argued.
 
 A telescope has to stand somewhere, and the best places are few. Mauna Kea is a volcano in Hawaii, about 4,200 metres high. The air above it is dry and steady, and the sky is very dark. It is also sacred to many Native Hawaiians, whose families have honoured the mountain for generations. About a dozen telescopes already stand on the summit. A far larger one, the Thirty Meter Telescope, was to be built there. India is one of its partners. Building was due to begin in 2015, and again in 2019. Each time, Native Hawaiian elders and many others sat on the road and would not move. They call themselves protectors. The telescope has not been built. Science alone cannot settle this argument.
-- e.g. Hanle in Ladakh was made a dark sky reserve in 2022. People in the villages there take part in running it and host visitors who come for the stars.
+- e.g. Hanle in Ladakh was made a dark sky reserve in 2022. Villagers there welcome visitors who come for the stars.
 - e.g. Good radio sites have few people, and those who do live there are asked to limit phones and transmitters.
-- **Native Hawaiian protectors of Mauna Kea:** The mountain is sacred and its summit already carries many buildings. Earlier promises about care of the mountain were not kept. They say the people of the land have the right to refuse.
+- **Native Hawaiian protectors of Mauna Kea:** The mountain is sacred and its summit already carries many buildings. State audits in 1998 and 2005 found that the care of the mountain had fallen short. They say the people of the land have the right to refuse.
 - **Astronomers who support building there, some Native Hawaiians among them:** The telescope would see further, and in finer detail, than any before it. They say Hawaiians have always studied the sky, and that the project can be built with care, with jobs and schooling shared.
 - **People who propose another site, such as La Palma in the Canary Islands:** The sky there is nearly as good. They say most of the science could be done with far less harm.
 

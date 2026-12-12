@@ -1,10 +1,22 @@
 {
  "expl.14": {
-  "src": "media/img/sci.animal-behaviour.animal-societies.L5/expl.8.webp",
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/expl.14.webp",
+  "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/expl.15.webp",
+  "drawn": true
+ },
+ "expl.17": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/expl.17.webp",
   "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/setup.e2.2.webp",
   "drawn": true
  }
 }

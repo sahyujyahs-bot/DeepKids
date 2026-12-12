@@ -106,7 +106,7 @@ How does a running cockroach stay upright on ground she cannot see clearly? Robe
 **Definition:** When a body is made twice as long, wide and tall, its weight becomes 8 times as great. The strength of its legs, which depends on how thick they are across, becomes only 4 times as great.
 
 If six springy legs work so well, why not build a six-legged robot as big as a bus? Take a cube of wood 1 centimetre along each edge. Now take a cube 2 centimetres along each edge. The big cube holds 8 of the small ones, so it weighs 8 times as much. Stand each cube on a wooden leg. How much a leg can carry depends on the area of its cut end. The bigger leg's end is 2 by 2, which is 4 times the area. So the weight grew 8 times and the strength only 4 times. The bigger body is half as strong for its weight. This is why an ant has thread-thin legs and an elephant has pillars.
-- e.g. A weaver ant carries a load many times her own weight. A person can carry about their own weight, and an elephant much less than hers.
+- e.g. A weaver ant carries a load many times her own weight. A person can carry about their own weight, and an elephant far less than her own weight.
 - e.g. A matchstick model of a bridge can be strong, and the same design built in full size from wood would break.
 - e.g. The insect-sized RoboBee and the dog-sized walking robots share almost nothing in their design.
 - **Galileo Galilei, in his book Two New Sciences, 1638:** He showed that a giant's bones would have to be far thicker for their length than a person's. Otherwise they would break under the giant's own weight.
@@ -258,7 +258,7 @@ It is easy to say 'the robot copies the cockroach' and leave out everyone in bet
 - A cockroach can run through a gap only about a quarter of her standing height. *How we know:* In 2016 Kaushik Jayaram and Robert Full at Berkeley filmed American cockroaches entering slits as low as about 3 millimetres. The insects flatten their bodies, splay their legs sideways and keep running. The pair built a palm-sized robot with a folding shell, called CRAM, that does the same.
 - A robot the size of an insect can fly. *How we know:* In 2013 a team led by Robert Wood at Harvard reported the first controlled flight of the RoboBee. It weighs about 80 milligrams, less than two drops of water, and flaps wings about 3 centimetres across. A hair-thin wire supplied its power.
 - A robot that moves as a sidewinder rattlesnake does can climb a slope of loose sand. *How we know:* In 2014 Hamidreza Marvi, Daniel Goldman, Howie Choset and colleagues filmed sidewinder rattlesnakes on a tilting bed of sand at a zoo in the United States. The snakes laid more of the body on the sand as the slope grew steeper. A snake robot that had kept slipping was given the same change, and then climbed.
-- The bumps on the front edge of a humpback whale's flipper help the flipper to keep its grip on the water in tight turns. *How we know:* In 2004 Frank Fish and his colleagues tested model flippers with and without bumps in a wind tunnel. The bumpy model went on lifting at steeper angles than the smooth one. Fan and turbine blades with bumpy front edges have since been built and sold.
+- The bumps on the front edge of a humpback whale's flipper help the flipper keep a grip on the water in tight turns. *How we know:* In 2004 Frank Fish and his colleagues tested model flippers with and without bumps in a wind tunnel. The bumpy model went on lifting at steeper angles than the smooth one. Fan and turbine blades with bumpy front edges have since been built and sold.
 
 ## How we found out
 **François-Xavier Bon, René-Antoine de Réaumur, Fritz Vollrath, David Knight, Anna Rising, 1709 CE to 2017 CE.** People long believed that spiders could be farmed for silk as silkworms are. It was a fair hope. Silkworms had been farmed for thousands of years, and a spider's thread is far stronger. In 1709 CE François-Xavier Bon, a magistrate in Montpellier in France, gathered spider egg sacs and had stockings and gloves knitted from their silk. He sent them to the Academy of Sciences in Paris. The Academy asked the naturalist René-Antoine de Réaumur to test the idea. About 1710 he reported that spiders kept together killed one another. Each gave very little silk, and feeding thousands of them on flies was hopeless. For nearly three hundred years nobody found a way round his report. The way round came from a different science. In the 1990s researchers learnt to put a spider's silk gene into other living cells. In 2001 Fritz Vollrath and David Knight explained how the spider spins, and in 2017 Anna Rising's team spun a made silk protein in water.  
@@ -306,7 +306,7 @@ When three builders who never met arrive at one answer, the answer does not belo
 - *deep:* Three legs always stand firm, and four sometimes rock. Is that a fact about legs, about floors, or about something else? (hint: Ask how many points are needed to hold a flat sheet still, and where that rule would stop being true.)
 - *deep:* A cockroach, a stool-maker and a robot engineer all use three points, and none copied another. Was the tripod invented or discovered? (hint: Ask whether the rule existed before any of them used it.)
 - *deep:* A spider makes a thread stronger than steel in water at body temperature. Our factories need great heat or strong acid. What is the difference between growing a thing and manufacturing a thing? (hint: Compare, one stage at a time, how silk and nylon are made, and what is left over afterwards.)
-- *deep:* No one planned the spider's web, and it works. Can there be a design with no designer? (hint: Think about what the word 'design' means when you use it for a kolam, and for a river's path to the sea.)
+- *deep:* No one planned the spider's web, and the web works. Can there be a design with no designer? (hint: Think about what the word 'design' means when you use it for a kolam, and for a river's path to the sea.)
 - *big:* More than a million spiders were collected, silked by hand and released to make one cloth. Is it right to take thread from a living being, and who should decide? (hint: Compare it with wool, honey, milk and cocoon silk. What would you want to know about how each being is treated?)
 - *deep:* Large animals have no wheels. Is the wheel something nature failed to find, or something no living being needs? (hint: Think about where wheels work well, and who built those places.)
 - *big:* Researchers kept cockroaches and trout in tanks to learn how they move, and the robots that resulted may one day find people under rubble. Does the good use make the keeping right? (hint: Ask what the animals were put through, and whether the same could have been learnt another way.)
@@ -323,7 +323,7 @@ Chitra, who was ten, stood on the verandah with her friend Karthik. Down on the 
 
 'Stuck again,' Anitha called. 'That makes nine times.' She wiped her hands, went to her car and came back with a second machine. This one was flat, with six curved legs like slices of a bangle.
 
-She set it down in the worst of the mud and switched it on. The legs began to turn, three together and then the other three. The robot rocked a little, as if it were laughing, and walked. It walked out of the rut, up the slope and over the loose stones by the shed.
+She set it down in the worst of the mud and switched it on. The legs began to turn, three together and then the other three. The robot rocked a little, and walked. It walked out of the rut, up the slope and over the loose stones by the shed.
 
 'It walks like a cockroach,' said Chitra.
 
@@ -341,7 +341,7 @@ Chitra was not listening any more. Between the verandah post and a coffee bush h
 
 'A giant wood spider,' said Anitha, coming up the steps. 'For its weight, her thread is the strongest thing on this estate. Stronger than the steel in my robot.'
 
-She picked a dry leaf and pressed it gently against one thread at the edge. The thread gave, further than seemed possible, and then drew back. The spider turned to face the leaf and waited.
+A gust of wind pushed at the web. A thread at the edge stretched further than seemed possible, and then drew back. The spider turned to face the gust and waited.
 
 'Can you make that?' asked Chitra.
 
@@ -373,13 +373,13 @@ Nobody answered. The rain began again, and every thread of the web filled with d
 
 - Ask: Karthik said copying is cheating. Anitha said it is like learning a kolam. What do you think, and does the testing change anything?
 - Ask: Chitra said the rule was in the floor before the cockroach. Anitha said it is just what three points do anywhere. Where is a rule like that?
-- Ask: Nobody planned the spider's web, and it works. How can that be?
+- Ask: Nobody planned the spider's web, and the web works. How can that be?
 
 ## Games
 ### g1 · Nature's Idea: a matching game of beings and ideas (20 min)
 - **rules:** There are 12 cards in 6 pairs. Each pair has a being card and an idea card that belong together. The answer sheet lists the pairs.; Lay all the cards face down in three rows of four. The youngest player goes first, and players take turns going round.; On your turn, turn over two cards. If they are a being and its own idea, keep the pair, say aloud what a copy of that idea could do and take another turn.; If the two cards do not match, turn them face down again in the same places. Then it is the next player's turn.; If players cannot agree that a pair belongs together, the grown-up checks the answer sheet.; The game ends when all six pairs have been taken. The player with the most pairs wins. If players tie, they share the win.; When playing alone, count how many turns it takes you to find all six pairs, and try to beat that number next time.
-- **Printable cards: 12 cards: 6 living beings and 6 ideas:** A cockroach running over rubble; A sardine swimming in the sea; A golden orb spider's dragline; An octopus's arm; A pearl oyster's shell lining; A termite mound; Two groups of three legs take turns, so three feet always touch the ground.; A wave of bending runs along the body and pushes water back.; A strong, stretchy thread made in water at body temperature.; An arm with no bones that can bend anywhere.; Thin tablets laid like bricks, with soft protein between them.; Many small workers each follow simple rules, and no one holds a plan of the whole.
-- **Printable answer sheet: Answer sheet for the grown-up: the 6 pairs, to check a match:** A cockroach running over rubble goes with: Two groups of three legs take turns, so three feet always touch the ground. A copy: a six-legged robot such as RHex.; A sardine swimming in the sea goes with: A wave of bending runs along the body and pushes water back. A copy: a soft robot fish.; A golden orb spider's dragline goes with: A strong, stretchy thread made in water at body temperature. A copy: silk proteins made in tanks.; An octopus's arm goes with: An arm with no bones that can bend anywhere. A copy: a soft robot arm.; A pearl oyster's shell lining goes with: Thin tablets laid like bricks, with soft protein between them. A copy: layered, tough materials.; A termite mound goes with: Many small workers each follow simple rules, and no one holds a plan of the whole. A copy: swarm robots that build.
+- **Printable cards: 12 cards: 6 living beings and 6 ideas:** A cockroach running over rubble; An eel swimming in the sea; A golden orb spider's dragline; An octopus's arm; A pearl oyster's shell lining; A termite mound; Two groups of three legs take turns, so three feet always touch the ground.; A wave of bending runs along the body and pushes water back.; A strong, stretchy thread made in water at body temperature.; An arm with no bones that can bend anywhere.; Thin tablets laid like bricks, with soft protein between them.; Many small workers each follow simple rules, and no one holds a plan of the whole.
+- **Printable answer sheet: Answer sheet for the grown-up: the 6 pairs, to check a match:** A cockroach running over rubble goes with: Two groups of three legs take turns, so three feet always touch the ground. A copy: a six-legged robot such as RHex.; An eel swimming in the sea goes with: A wave of bending runs along the body and pushes water back. A copy: a soft robot fish.; A golden orb spider's dragline goes with: A strong, stretchy thread made in water at body temperature. A copy: silk proteins made in tanks.; An octopus's arm goes with: An arm with no bones that can bend anywhere. A copy: a soft robot arm.; A pearl oyster's shell lining goes with: Thin tablets laid like bricks, with soft protein between them. A copy: layered, tough materials.; A termite mound goes with: Many small workers each follow simple rules, and no one holds a plan of the whole. A copy: swarm robots that build.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player, with a column for pairs and a column for copy sentences said aloud:** Player name. Pairs kept. Copy sentences said. Total.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards and shuffle them. Lay them face down in three rows of four. Read the rules together.  
@@ -401,7 +401,7 @@ Nobody answered. The rain began again, and every thread of the web filled with d
 ### e1 · The Wobble Test: three feet or four? (35 min)
 - **question:** A stand with four legs and a stand with three legs are made from the same card and straws. A folded paper is put under one leg of each. Which stand rocks, and which stays put?
 - **predict:** Before the test, guess what each stand will do when one leg is lifted a little. Will the four-legged stand rock? Will the three-legged stand rock? Say why you think so.
-- **fair test:** Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently on the top, above each leg in turn. Then a press can never tip the three-legged stand over.
+- **fair test:** Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently on the top, above each leg in turn. A gentle press above a leg of the three-legged stand cannot tip it over.
 - **safety:** A grown-up does all the cutting of straws and card. Keep straws, tape and small parts away from children under 5.
 - **record:** Fill in the table for both stands at three spots. Then write three sentences: what you think, what you saw, and why.
 - **results table:** Spot | Stand | Did it rock between two positions? (yes or no) | Number of rocks in 5 gentle presses, one above each leg in turn
@@ -447,13 +447,13 @@ Nobody answered. The rain began again, and every thread of the web filled with d
 - **e2s1 (8 min) · grown-up needed**  
   *Parent does:* A grown-up shapes the clay into three cubes with sides of 2, 3 and 4 centimetres. Check each side with the ruler. Trim and pat the clay until the edges are straight.  
   *Parent says:* Three cubes from the same clay. Each has sides longer than the last. Guess: how much heavier is each?  
-  *Child mode:* A grown-up makes three clay cubes. Their sides are 1, 2 and 3 centimetres.
+  *Child mode:* A grown-up makes three clay cubes. Their sides are 2, 3 and 4 centimetres.
   - Note: Cubes made by hand are not exact. They only need to be within 1 millimetre on each side. If the clay is soft, rest each cube on a plate for a minute. The three cubes hold 99 cubic centimetres of clay in all, which is 150 to 200 grams.
 - **e2s2 (4 min)**  
   *Parent does:* Ask your child to guess how many times heavier the 4 centimetre cube will be than the 2 centimetre cube. Ask why. Do not correct the guess.  
   *Parent says:* The sides are twice as long. How many times as heavy will the big cube be? Why?  
-  *Child mode:* Guess how many times heavier the 2 centimetre cube is. Say why.
-  - Ask: How many times heavier will the 2 centimetre cube be? (good: Any guess with a reason. Many children say 2, because the sides are twice as long.; Some say 8, because the cube is longer, wider and taller.)
+  *Child mode:* Guess how heavy the 4 centimetre cube is, compared with the 2 centimetre one. Say why.
+  - Ask: How many times heavier will the 4 centimetre cube be than the 2 centimetre cube? (good: Any guess with a reason. Many children say 2, because the sides are twice as long.; Some say 8, because the cube is longer, wider and taller.)
 - **e2s3 (8 min)**  
   *Parent does:* Weigh each cube three times on the kitchen scale and write the middle weight. Then divide the weight of each cube by the weight of the 2 centimetre cube.  
   *Parent says:* What did the scale say? How many times heavier is the big cube?  
@@ -461,7 +461,7 @@ Nobody answered. The rain began again, and every thread of the web filled with d
   - Ask: How many times heavier is the 4 centimetre cube? (good: About 8 times. The weight grows with length times width times height.; Any honest number from the scale.)
   - Note: Expect the 4 centimetre cube to be about 8 times the weight of the 2 centimetre cube, and the 3 centimetre cube about 3.4 times. A 2 centimetre cube of clay weighs about 12 grams, so the scale can read it well. Real cubes give somewhere between 7 and 9, and between 3 and 3.8. If you have no scale, balance a ruler on a pencil and use coins on the other side as weights.
 - **e2s4 (5 min)**  
-  *Parent does:* Draw the footprint of each cube on squared paper and count the squares. Divide each footprint by the footprint of the 1 centimetre cube. Compare the two ratios, for weight and for footprint.  
+  *Parent does:* Draw the footprint of each cube on squared paper and count the squares. Divide each footprint by the footprint of the 2 centimetre cube. Compare the two ratios, for weight and for footprint.  
   *Parent says:* The weight went up 8 times when the sides doubled. How many times did the footprint go up?  
   *Child mode:* Draw each footprint. Count the squares. Compare with the weight ratios.
   - Note: The footprints are 4, 9 and 16 squares. So the footprint grows 4 times when the sides double, and the weight grows 8 times. A leg carries a load through its footprint, so the footprint stands for strength.
@@ -574,7 +574,7 @@ Nobody answered. The rain began again, and every thread of the web filled with d
 7. (match) Match each fish to how she swims.  
    **Answer:** eel → bends along her whole length in a wave; mackerel → keeps her front half straight and bends her rear half; tuna → swings only a narrow stalk and a stiff tail. *Why:* All three throw water backward. They differ in how much of the body takes part, from the whole body of an eel to the tail of a tuna.
 8. (match) Match each living being to the robot idea taken from her.  
-   **Answer:** cockroach → a six-legged robot with springy legs; sardine → a soft robot fish with a swinging tail; octopus → a soft arm with no bones; termites → swarm robots that build together. *Why:* Each being gives an idea, not a look. The robot copies the idea and is tested in its own material.
+   **Answer:** cockroach → a six-legged robot with springy legs; tuna → a soft robot fish with a swinging tail; octopus → a soft arm with no bones; termites → swarm robots that build together. *Why:* Each being gives an idea, not a look. The robot copies the idea and is tested in its own material.
 9. (order) Put these in order from the strongest for its weight to the weakest.  
    **Answer:** ['An ant', 'A mouse', 'A goat', 'An elephant']. *Why:* Bigger bodies are weaker for their weight, so small ones are stronger for it. Large animals need thick, pillar-like legs.
 10. (mcq) Why do engineers study cockroaches for robots that cross rubble?  
@@ -644,8 +644,8 @@ Nobody answered. The rain began again, and every thread of the web filled with d
 7. (order) Put the four moves of biomimicry in order.  
    **Answer:** ['Watch what the living being does', 'Ask why it works', 'Find the plain idea behind it', 'Test the idea in your own material']. *Why:* The idea comes from the being, and only a test shows if it works in a new material.
 8. (mcq) A museum shows a muga silk cloth from Assam. What should its label do?  
-   Options: Name only the silk moth / Name only the museum / Name the weaver and the place  
-   **Answer:** Name the weaver and the place. *Why:* A cloth is made by people from the work of a living being. Credit goes to both.
+   Options: Name only the silk moth / Name only the museum / Name the weaver, the place and the silk moths  
+   **Answer:** Name the weaver, the place and the silk moths. *Why:* A cloth is made by people from the work of a living being. Credit goes to both.
 9. (write) The tripod rule is already in the floor. Is it fair to say a robot 'copies' a cockroach?  
    **Answer:** The cockroach was where people noticed the idea, and the robot's builders tested it. The rule that three points make a plane belongs to the floor and could be found anywhere. So 'copy' is partly fair and partly not.. *Why:* A strong answer names where the idea was found and where the rule lives.
 10. (draw) Draw a stool that never rocks and say how it does it.  

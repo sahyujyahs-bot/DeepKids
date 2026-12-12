@@ -1,0 +1,10 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Review 12 Dec 2026 (Sonnet): the three flagged 'it' sentences reworded; the story no longer touches the spider's web; the clay-cube steps and kid lines now say 2, 3 and 4 centimetres; the fold of the paper pad corrected to 3 folds (8 layers); the match game and a worksheet pair now use the eel and the tuna as the cards describe."
+  }
+ ]
+}

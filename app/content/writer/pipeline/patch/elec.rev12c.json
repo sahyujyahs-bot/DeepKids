@@ -1,0 +1,20 @@
+{
+ "unit": "sci.magnets.electricity-from-magnets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "In 1825 Jean-Daniel Colladon, a Swiss scientist visiting Paris, pushed a magnet into a coil. His meter was in another room, away from the magnet. It is said that by the time he walked there, the needle was back at zero."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.7",
+   "value": "New in the 12 Dec rewrite, from memory of standard references and needing a check: Helmholtz 1847 on induction and energy; Arago's disc 1824 and Foucault 1855; Carnot 1824; Ferraris and Tesla in the 1880s; Dolivo-Dobrovolsky and the 175 km Lauffen to Frankfurt line of 1891; Edison against Westinghouse and Tesla. Colladon's 1825 near miss (Paris, told as 'it is said') and Bhaskara's mercury wheel (1150 CE, a design that does not work) were checked on museum and reference pages on 12 Dec."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Review 12 Dec 2026 (Sonnet): all answer keys checked by hand and by program; the grid game simulated (win rates match the parent note); Delhi Metro braking softened to about 30 of 100 units, Colladon moved to Paris, festival-evening claims softened."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.context",
+   "value": "This card describes the main modern attempt to make spider silk, and says plainly that made silk has not yet matched the spider."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "The bumps on the front edge of a humpback whale's flipper help the flipper keep a grip on the water in tight turns."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "No one planned the spider's web, and the web works. Can there be a design with no designer?"
+  },
+  {
+   "op": "set",
+   "path": "story.ask.2",
+   "value": "Nobody planned the spider's web, and the web works. How can that be?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A weaver ant carries a load many times her own weight. A person can carry about their own weight, and an elephant far less than her own weight."
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "She set it down in the worst of the mud and switched it on. The legs began to turn, three together and then the other three. The robot rocked a little, and walked. It walked out of the rut, up the slope and over the loose stones by the shed."
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "A gust of wind pushed at the web. A thread at the edge stretched further than seemed possible, and then drew back. The spider turned to face the gust and waited."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1",
+   "value": "An eel swimming in the sea"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.1",
+   "value": "An eel swimming in the sea goes with: A wave of bending runs along the body and pushes water back. A copy: a soft robot fish."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Both stands are made from card squares of the same size and straws cut to the same length. The same folded paper is put under one leg each time. Each stand is pressed gently on the top, above each leg in turn. A gentle press above a leg of the three-legged stand cannot tip it over."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.item",
+   "value": "a sheet of paper folded 3 times into a pad of 8 layers, about 1 millimetre thick"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.kid",
+   "value": "A grown-up makes three clay cubes. Their sides are 2, 3 and 4 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.kid",
+   "value": "Guess how many times heavier the 4 centimetre cube is than the 2 centimetre cube. Say why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.ask.0.q",
+   "value": "How many times heavier will the 4 centimetre cube be than the 2 centimetre cube?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Draw the footprint of each cube on squared paper and count the squares. Divide each footprint by the footprint of the 2 centimetre cube. Compare the two ratios, for weight and for footprint."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.pairs.1.0",
+   "value": "tuna"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.opts.2",
+   "value": "Name the weaver, the place and the silk moths"
+  }
+ ]
+}
