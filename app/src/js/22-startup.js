@@ -695,7 +695,7 @@ document.addEventListener(
     e.stopPropagation();
     const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {}),
       id = b.dataset.id,
-      undo = b.dataset.fx === "did" && D["man:" + id];
+      undo = D["man:" + id];
     if (undo) {
       delete D["man:" + id];
       delete D["sec:" + id];
@@ -707,14 +707,13 @@ document.addEventListener(
       fxStamp(FXU.id);
     }
     save();
-    b.textContent = undo ? "✔ Mark this part done" : "✔ Marked done";
+    b.textContent = undo ? "Mark as done" : "✓ Done";
     b.classList.toggle("fxgo", !!undo);
     b.setAttribute("aria-pressed", String(!undo));
     b.closest(".fxpart")?.classList.toggle("done", !undo);
     const clk = document.querySelector("#fxDlg .fxclock");
     if (clk) clk.textContent = fxClock(FXU);
-    if (b.dataset.fx === "paper") b.disabled = true;
-    toast(undo ? "Taken back. It is not done yet." : b.dataset.fx === "did" ? "Marked done. Well done!" : "Marked done. It moves to History.");
+    toast(undo ? "Marked as not done" : "Marked as done");
   },
   true,
 );

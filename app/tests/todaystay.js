@@ -83,7 +83,7 @@ const { chromium } = require("playwright");
       "[...document.querySelectorAll('button')].filter((x) => x.innerText.trim() === 'Not for me').length",
     );
     if (words) bad.push("a text 'Not for me' button is still on Today: " + words);
-    if (await p.evaluate("triedRow('make:x', 'We made this').includes('>Not for me<')"))
+    if (await p.evaluate("triedRow('make:x', 'x').includes('>Not for me<')"))
       bad.push("a thing to make still has a 'Not for me' in words");
     await p.close();
   }

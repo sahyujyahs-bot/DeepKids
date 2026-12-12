@@ -511,7 +511,7 @@ Object.assign(ACT, {
     const D = (fxSt().done[b.dataset.u] = fxSt().done[b.dataset.u] || {});
     D["unit:man"] = today;
     sfx("ok");
-    toast("Marked done. It comes back in the refresher.");
+    toast("Marked as done");
     commit();
   },
   uwno(b) {

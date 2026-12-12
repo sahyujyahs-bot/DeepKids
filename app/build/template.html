@@ -17384,7 +17384,7 @@ function fxCards(u) {
       if (k === "worksheets")
         add(
           "ws." + x.id,
-          `${fxImg(u, "ws." + x.id, "")}<div class="fxtxt"><span class="fxeb">📝 Worksheet · ${esc(x.tier)} · ${x.items.length} questions · ${x.mins} min</span>${fxCarousel(u, "ws." + x.id, x.items)}<div class="fxrow"><button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print with answer key</button><button class="fxb" data-fx="photo">📷 Check my paper</button><button class="fxb" data-fx="paper" data-id="${x.id}">✔ We did it on paper</button></div></div>`,
+          `${fxImg(u, "ws." + x.id, "")}<div class="fxtxt"><span class="fxeb">📝 Worksheet · ${esc(x.tier)} · ${x.items.length} questions · ${x.mins} min</span>${fxCarousel(u, "ws." + x.id, x.items)}<div class="fxrow"><button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print with answer key</button><button class="fxb" data-fx="photo">📷 Check my paper</button><button class="fxb" data-fx="paper" data-id="${x.id}">Mark as done</button></div></div>`,
           x.title,
           { wide: 1 },
         );
@@ -18048,7 +18048,7 @@ function fxDraw(open, cards) {
     main = SL.filter((s) => TR[s.id] !== "opt"),
     mainMin = main.reduce((a, s) => a + s.mins, 0),
     F0 = ui.fxF || "all",
-    shown = (s) => F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
+    shown = (s) => SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
     ref = onDkTrack() ? "" : unitRef(u.id),
     groups = [
       ...new Set(
@@ -18126,7 +18126,7 @@ const FXANS = ["quiz", "worksheets"];
 // the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
 function fxDoneRow(u, s) {
   const on = !!fxSt().done[u.id]?.["man:" + s.id];
-  return `<div class="fxrow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✔ Marked done" : "✔ Mark this part done"}</button></div>`;
+  return `<div class="fxrow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✓ Done" : "Mark as done"}</button></div>`;
 }
 function fxShowSection(si, ci) {
   const u = FXU,
@@ -18581,7 +18581,7 @@ function fxClick(e) {
     else {
       D["unit:man"] = today;
       sfx("ok");
-      toast("Marked done. It comes back in the refresher.");
+      toast("Marked as done");
     }
     commit();
     return fxDraw(-1, "");
@@ -19440,7 +19440,7 @@ function lensView() {
       const id = lensUnit(m),
         k = lensKey(L, m);
       return `<details class="card lensmo" ${L.moments.indexOf(m) === +ui.sheet.m ? "open" : ""}><summary><b>${triedDone(k) ? "✓ " : ""}${esc(m.t)}</b><span class="sm">${esc(m.see)}</span></summary>
-       <p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p><p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>${triedRow(k, "We tried it")}
+       <p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p><p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>${triedRow(k, m.t)}
        ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</details>`;
     },
   ).join("")}`;
@@ -22783,8 +22783,8 @@ const triedSt = () => (S.tried = S.tried || { done: {}, no: {}, seen: {} });
 const triedDone = (k) => !!triedSt().done[k];
 const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
-const triedRow = (k, did) =>
-  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${likeBtn(k, did, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, did)}</div>`;
+const triedRow = (k, name) =>
+  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ Done" : "Mark as done"}</button>${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
@@ -22836,7 +22836,7 @@ function strmPage(B, o) {
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
-   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, "We made this")}</div>
+   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
    ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
@@ -22916,6 +22916,7 @@ Object.assign(ACT, {
     if (D[k]) delete D[k];
     else D[k] = today;
     sfx(D[k] ? "win" : "flip");
+    toast(D[k] ? "Marked as done" : "Marked as not done");
     commit();
   },
   triedno(b) {
@@ -23702,7 +23703,7 @@ Object.assign(ACT, {
     const D = (fxSt().done[b.dataset.u] = fxSt().done[b.dataset.u] || {});
     D["unit:man"] = today;
     sfx("ok");
-    toast("Marked done. It comes back in the refresher.");
+    toast("Marked as done");
     commit();
   },
   uwno(b) {
@@ -33027,7 +33028,7 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`Marked done`);
+      toast("Marked as done");
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");
@@ -33770,7 +33771,7 @@ document.addEventListener(
     e.stopPropagation();
     const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {}),
       id = b.dataset.id,
-      undo = b.dataset.fx === "did" && D["man:" + id];
+      undo = D["man:" + id];
     if (undo) {
       delete D["man:" + id];
       delete D["sec:" + id];
@@ -33782,14 +33783,13 @@ document.addEventListener(
       fxStamp(FXU.id);
     }
     save();
-    b.textContent = undo ? "✔ Mark this part done" : "✔ Marked done";
+    b.textContent = undo ? "Mark as done" : "✓ Done";
     b.classList.toggle("fxgo", !!undo);
     b.setAttribute("aria-pressed", String(!undo));
     b.closest(".fxpart")?.classList.toggle("done", !undo);
     const clk = document.querySelector("#fxDlg .fxclock");
     if (clk) clk.textContent = fxClock(FXU);
-    if (b.dataset.fx === "paper") b.disabled = true;
-    toast(undo ? "Taken back. It is not done yet." : b.dataset.fx === "did" ? "Marked done. Well done!" : "Marked done. It moves to History.");
+    toast(undo ? "Marked as not done" : "Marked as done");
   },
   true,
 );

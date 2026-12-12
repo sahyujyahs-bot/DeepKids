@@ -128,7 +128,7 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`Marked done`);
+      toast("Marked as done");
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");

@@ -589,7 +589,7 @@ function fxCards(u) {
       if (k === "worksheets")
         add(
           "ws." + x.id,
-          `${fxImg(u, "ws." + x.id, "")}<div class="fxtxt"><span class="fxeb">📝 Worksheet · ${esc(x.tier)} · ${x.items.length} questions · ${x.mins} min</span>${fxCarousel(u, "ws." + x.id, x.items)}<div class="fxrow"><button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print with answer key</button><button class="fxb" data-fx="photo">📷 Check my paper</button><button class="fxb" data-fx="paper" data-id="${x.id}">✔ We did it on paper</button></div></div>`,
+          `${fxImg(u, "ws." + x.id, "")}<div class="fxtxt"><span class="fxeb">📝 Worksheet · ${esc(x.tier)} · ${x.items.length} questions · ${x.mins} min</span>${fxCarousel(u, "ws." + x.id, x.items)}<div class="fxrow"><button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print with answer key</button><button class="fxb" data-fx="photo">📷 Check my paper</button><button class="fxb" data-fx="paper" data-id="${x.id}">Mark as done</button></div></div>`,
           x.title,
           { wide: 1 },
         );
@@ -1253,7 +1253,7 @@ function fxDraw(open, cards) {
     main = SL.filter((s) => TR[s.id] !== "opt"),
     mainMin = main.reduce((a, s) => a + s.mins, 0),
     F0 = ui.fxF || "all",
-    shown = (s) => F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
+    shown = (s) => SL.indexOf(s) === open || F0 === "all" || (F0 === "main" ? TR[s.id] !== "opt" : TR[s.id] === "opt"),
     ref = onDkTrack() ? "" : unitRef(u.id),
     groups = [
       ...new Set(
@@ -1331,7 +1331,7 @@ const FXANS = ["quiz", "worksheets"];
 // the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
 function fxDoneRow(u, s) {
   const on = !!fxSt().done[u.id]?.["man:" + s.id];
-  return `<div class="fxrow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✔ Marked done" : "✔ Mark this part done"}</button></div>`;
+  return `<div class="fxrow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✓ Done" : "Mark as done"}</button></div>`;
 }
 function fxShowSection(si, ci) {
   const u = FXU,
@@ -1786,7 +1786,7 @@ function fxClick(e) {
     else {
       D["unit:man"] = today;
       sfx("ok");
-      toast("Marked done. It comes back in the refresher.");
+      toast("Marked as done");
     }
     commit();
     return fxDraw(-1, "");
