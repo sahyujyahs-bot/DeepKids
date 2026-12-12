@@ -1,18 +1,18 @@
 # Forces have size and direction: adding pulls at an angle, and how to work out what two people pulling a cart really do
 `sci.forces.direction-and-size.L5`
 
-**Summary.** Two people pull a cart, one from the front and one from the side. The cart does not go with the sum of their pulls, and it does not go the way either of them pulls. In this lesson you draw the pulls as arrows to scale, add them with a ruler and then with a short calculation, and test the answer with three rubber bands and a ring. You find out which amounts are numbers only and which carry a direction, and why the same pull can be described as one force or as two.
+**Summary.** Two people pull a cart, one towards the east with 120 newtons and one towards the north with 50 newtons. The cart is not pulled with 170 newtons, and it does not go the way either person pulls. Why can two pulls not be added like two numbers? In this lesson you draw pulls as arrows and add the arrows with a ruler and a short sum. You test the answer with three rubber bands and a ring, and find out why one pull can always be described as two.
 
-**Intro.** *Two friends pull a cart. One pulls with 120 newtons to the east and the other with 50 newtons to the north. Is the cart pulled with 170 newtons? Which way does it go?* Guess first. Most people say 170 newtons, and that is a trap. A force has a size and a direction, so you cannot add two forces the way you add two numbers. Today you draw each pull as an arrow, add the arrows with a ruler, then check your answer with a short sum and with rubber bands. You also find out why the same arrow can be one pull or two, and why a bridge, a boat and a game on a phone all use the same rule.
+**Intro.** *Two friends pull a cart with ropes. One pulls with 120 newtons towards the east. The other pulls with 50 newtons towards the north. Is the cart pulled with 170 newtons? Which way does it go?* Guess first, and say why. Most people answer 170 newtons, and that answer is wrong. A pull has a size, and a pull also has a direction. So two pulls cannot be added the way two prices are added. Today you will draw each pull as an arrow and add the arrows with a ruler. You will check the answer with a short sum and with rubber bands. Boat people, bridge engineers and the makers of phone games all use this one rule.
 
 ## Learning outcomes
-0. I can tell an amount with a direction (a vector) from an amount with only a size (a scalar), and say which is distance and which is displacement.
-1. I can add two forces at a right angle by drawing them to scale, and check the answer with a square rule.
-2. I can find how much two equal pulls at an angle really pull, and say why wide ropes waste effort.
-3. I can share one slanting push into a forward part and a sideways part, using a table.
-4. I can add three or more forces by adding all the east parts and all the north parts.
-5. I can say why a still thing held by three forces has arrows that make a closed triangle.
-6. I can explain why one pull can stand in for two, and what that means for the question 'how many forces are there?'
+0. You will be able to tell a scalar, which has only a size, from a vector, which also has a direction.
+1. You will be able to add two forces at a right angle by drawing them to scale, and check the answer with the square rule.
+2. You will find out how much two equal pulls at an angle really pull, and why ropes held wide apart waste effort.
+3. You will be able to split one slanting push into a forward part and a downward part, using a table.
+4. You will be able to add three or more forces by adding all their east parts and all their north parts.
+5. You will be able to explain why three forces that hold a thing still make a closed triangle of arrows.
+6. You will find out why one pull can stand in for two, and what that does to the question 'how many forces are there?'
 
 ## Terms
 - **Direction**: Which way something points or moves, such as east, north or up. *e.g.* The market is 500 metres from your home towards the north-east, so it has a size and a direction.
@@ -50,218 +50,277 @@
 - **Upstream**: The way against a river's flow. *e.g.* To land straight across, the boat points a little upstream.
 
 ## Explanations
-### Distance counts every step, and displacement counts only the straight arrow from start to end · *defined*
-**Definition:** Distance is how far you walked, and it is only a number. Displacement is the straight line from where you started to where you ended up, with a size and a direction. Distance is a scalar. Displacement is a vector.
+### Some amounts are only a size, and they add like plain numbers · *defined*
+**Definition:** A scalar is an amount that is fully told by one number and its measure, such as 2 kilograms or 30 minutes. Scalars add like ordinary numbers.
 
-Start at your home in Madurai. Walk 400 metres east to the temple tower, then 300 metres north to the market. You walked a distance of 700 metres, and that is a plain number that adds like any other. But the market is not 700 metres from your home in a straight line. Draw an arrow from your home to the market. It is 500 metres long and points north of east, at about 37 degrees to the east line. That arrow is your displacement. Now walk back the way you came. The whole trip was 1,400 metres of walking, and your displacement is zero because you ended where you began.
-- e.g. A runner who goes round a 400 metre track once has run 400 metres and has a displacement of zero.
-- e.g. A bird that flies 3 kilometres east and 4 kilometres north has flown 7 kilometres, and is 5 kilometres from the start.
-- e.g. A mass of 5 kilograms and a time of 2 hours are scalars. They need no direction.
-### A steady speed can hide a changing velocity, because velocity has a direction · *defined*
-**Definition:** Speed is how fast, and it is a scalar. Velocity is how fast and in which direction, and it is a vector. A thing can keep a steady speed while its velocity changes.
+Buy 2 kilograms of rice and 3 kilograms of dal, and your bag holds 5 kilograms. Wait 10 minutes for a bus and ride for 20 minutes, and 30 minutes have passed. Nobody asks 'which way?' about a kilogram or a minute. An amount like this is told completely by one number and its measure. Scientists call such an amount a scalar. Mass, time, temperature, the price of a dosa and the amount of water in a bottle are all scalars. Scalars are easy to add. You add the numbers, and you are done. This lesson is about amounts that are not so easy, because a number alone does not tell the whole of them.
+- e.g. A temperature of 31 degrees Celsius in Chennai has no direction. Nobody says '31 degrees towards the north'.
+- e.g. Three buckets of 10 litres each fill a 30 litre drum, whichever way each bucket was carried.
+- e.g. The pressure of water on a swimmer pushes on every side of the body equally. It is one number with no single direction, so pressure is a scalar.
+### A force needs a direction as well as a size, so a force is a vector · *defined*
+**Definition:** A vector is an amount that has a size and a direction, and that adds by the arrow rule. A force is a vector.
 
-A bus goes round a roundabout at a steady 20 kilometres per hour. The speedometer needle never moves, so the speed is constant. But the bus keeps changing direction. At one moment its velocity is 20 kilometres per hour towards the east, a quarter of the way round it is 20 towards the north, then 20 towards the west, then 20 towards the south. The velocity arrows keep the same length and keep turning. A changing velocity is a changing motion, and the lessons on changing motion showed that a change needs a push. So a bus on a curve is being pushed all the time, even at a steady speed. Now think of a ball rolling at 5 metres per second towards a wall and bouncing back at 5 metres per second. Its speed did not change. Its velocity did.
-- e.g. A car in a bend at 40 kilometres per hour feels you pushed sideways, though the speedometer reads the same.
-- e.g. A ball thrown straight up has a velocity pointing up as it rises, zero at the top and pointing down as it falls.
-- e.g. Two cars at 60 kilometres per hour, one going east and one going west, have the same speed and opposite velocities.
-### Displacements add tip to tail, and the order of the steps does not change the result · *defined*
-**Definition:** To add two displacements, draw the second arrow starting where the first one ends. The sum is the arrow from the very start to the very end. Doing the steps in either order gives the same sum.
+A force is a push or a pull, and its size is counted in newtons. One newton is about the weight of a 100 gram tomato. Now stand at a door and push it with 20 newtons. What happens? Nobody can say until you add which way you pushed. Push one way, and the door opens. Push the other way with the same 20 newtons, and it shuts. Push straight down on the handle, and the door hardly moves. The number 20 was the same each time. So the size of a force is only half the information. The direction is the other half. An amount that needs both a size and a direction is called a vector.
+- e.g. A carrom striker flicked with the same strength goes to a different pocket when the finger points a different way.
+- e.g. A wind of 30 kilometres per hour from the sea cools Chennai. The same wind speed from the land heats it.
+- e.g. The weight of your school bag is a force of perhaps 40 newtons, and its direction is always straight down.
+### A force is drawn as an arrow: the length shows the size and the head shows the direction · *defined*
+**Definition:** To draw a force to scale, choose how many newtons each centimetre stands for. Then draw an arrow of the matching length, pointing the way the force acts.
 
-Go back to the walk of 400 metres east and 300 metres north. Now try the other order: first 300 metres north, then 400 metres east. You end up at the same market. Draw both routes on one page. The two routes and the straight arrow form a rectangle with the long arrow across it. When the two steps are not at a right angle, the same drawing gives a slanted box, which is called a parallelogram, and the sum is the arrow across the box from the common start. The rule has a tip-to-tail form and a box form, and they give the same arrow. The rule is used for displacements, for velocities and for forces.
-- e.g. A walk of 3 blocks east and 2 blocks north along a grid of lanes ends in the same place whichever way you go first.
-- e.g. Three steps can be added in turn: add the first two, then add the third to that sum.
-- e.g. In 1687 Isaac Newton wrote the box rule for forces in the first part of the Principia, as a corollary to his laws.
+Since a force has a size and a direction, a plain number cannot show it. An arrow can. The arrow points the way the force pushes or pulls. The length of the arrow shows how big the force is. For that you choose a scale, as a map does. Say 1 centimetre on paper stands for 10 newtons. Then a pull of 50 newtons is an arrow 5 centimetres long. A pull of 120 newtons is an arrow 12 centimetres long. On your page, mark which way is east and which way is north, as a map does. Now anyone who has your scale can read your arrow with a ruler and get the force back.
+- e.g. With a scale of 1 centimetre for 10 newtons, an arrow 3.5 centimetres long pointing west means a force of 35 newtons towards the west.
+- e.g. For large forces choose a larger scale. With 1 centimetre for 100 newtons, a 12 centimetre arrow stands for 1,200 newtons.
+- e.g. Weather maps on television draw the wind as arrows in the same way.
+### Distance counts every metre you walked, and displacement is the straight arrow from start to end · *defined*
+**Definition:** Distance is how far you travelled along your path, and it is a scalar. Displacement is the straight arrow from your starting place to your finishing place, and it is a vector.
+
+The easiest vectors to picture are walks. Start at a house in Madurai. Walk 400 metres east to the temple tower, then 300 metres north to the market. You have walked a distance of 700 metres. Distance is a scalar, and it adds like any number. But the market is not 700 metres from the house. Draw one straight arrow from the house to the market. Measured on a map, that arrow is 500 metres long, and it points a little north of east. This arrow is called your displacement. Now walk home the same way. Your total distance is 1,400 metres. Your displacement is zero, because you finished where you began.
+- e.g. A runner who goes once round a 400 metre track has run a distance of 400 metres and has a displacement of zero.
+- e.g. A bee who flies 3 kilometres east and then 4 kilometres north has flown 7 kilometres. She is 5 kilometres from her hive.
+- e.g. An auto meter charges for distance. A bird flying home cares about displacement.
+### Speed is how fast, and velocity is how fast and which way · *defined*
+**Definition:** Speed is a scalar: how much distance is covered in each hour or each second. Velocity is a vector: the speed together with the direction of travel.
+
+A bus goes round a big roundabout at a steady 20 kilometres per hour. The needle on the speedometer does not move, so the speed is steady. Speed is a scalar. Yet the bus keeps turning. At one moment the bus is heading east. A quarter of the way round, the bus is heading north, then west, then south. Speed together with direction is called velocity, and velocity is a vector. Draw the velocity of the bus as an arrow at four places on the roundabout. All four arrows have the same length, and each points a different way. So the speed of the bus stayed the same while its velocity kept changing. A later card works out what that change is.
+- e.g. Two trains at 60 kilometres per hour, one towards Chennai and one towards Bengaluru, have the same speed and opposite velocities.
+- e.g. A ball thrown straight up has a velocity pointing up while rising and pointing down while falling.
+- e.g. A weather report gives the wind as a velocity: 15 kilometres per hour from the south-west.
+### Arrows add tip to tail, and the order does not change the answer · *defined*
+**Definition:** To add two vectors, draw the second arrow starting from the tip of the first. The sum is the single arrow from the very start to the very end.
+
+Go back to the walk in Madurai. The two parts of the walk are two arrows: 400 metres east, then 300 metres north. The second arrow starts where the first one ends. This is called adding tip to tail. The sum is the single arrow from the start to the finish, 500 metres long. Now do the walk in the other order, 300 metres north first and then 400 metres east. You reach the same market. Draw both routes on one page, and they make a rectangle with the sum as its diagonal. A diagonal is the line from one corner to the opposite corner. If the two walks are not at a right angle, the box leans over. A leaning box is called a parallelogram, and the sum is still its diagonal.
+- e.g. A walk of 3 lanes east and 2 lanes north ends at the same corner whichever part you do first.
+- e.g. Three arrows are added in turn: add the first two, then add the third to that sum.
+- e.g. The sum of two arrows is never longer than the two lengths added together, and is usually shorter.
+### Pulls along one line add or subtract, so pulls at an angle must give something in between · *defined*
+**Definition:** Two forces in the same direction add to their full sum. Two forces in opposite directions leave their difference. At any angle between, the result lies between the sum and the difference.
+
+Before the cart with two ropes, take two simpler cases. Radha pulls a cart east with 120 newtons. Kiran, a boy from next door, also pulls east, with 50 newtons. The arrows lie tip to tail along one line, so the cart is pulled east with 170 newtons. Now Kiran walks round and pulls west. His arrow points back along Radha's arrow. What is left is 120 take away 50, which is 70 newtons towards the east. So the same two pulls can give 170 newtons or 70 newtons. The only thing that changed was a direction. When Kiran pulls north, at a right angle to Radha, the answer must lie somewhere between 70 and 170. The next card finds it.
+- e.g. In tug of war, two teams of equal strength pull in opposite directions, and the rope does not move.
+- e.g. Two children pushing a stalled scooter from behind, in the same direction, add their pushes fully.
+- e.g. A boat rowed at 5 kilometres per hour against a stream of 2 kilometres per hour moves up the river at 3.
 ### Two ropes at a right angle: 120 newtons east and 50 newtons north make 130 newtons · *defined*
-**Definition:** Two forces at a right angle add to a single force along the diagonal. Its size is smaller than the two sizes added, and its direction lies between them, nearer the bigger one.
+**Definition:** The single force that does the same job as two or more forces together is called their resultant. For two forces at a right angle, the resultant lies along the diagonal.
 
-A cart rests on a smooth floor. Radha pulls a rope with 120 newtons towards the east. Her brother Kiran pulls another rope with 50 newtons towards the north. Let 1 centimetre on paper stand for 10 newtons. Draw an arrow 12 centimetres long going east. From its tip draw an arrow 5 centimetres long going north. Join the start to the end. The long arrow measures 13 centimetres, so the two pulls together are worth a single pull of 130 newtons. It points a little north of east, about 23 degrees from the big pull. The numbers added would give 170, and that answer is wrong. The cart moves as if one person pulled it with 130 newtons along that slanting line.
-- e.g. Measure the angle with the protractor from your geometry box. It should come to about 23 degrees from the east arrow.
-- e.g. Swap the pulls: 50 east and 120 north gives the same 130 newtons, but tilted towards the north.
-- e.g. Pull 100 east and 0 north gives a plain 100 newtons east. The two-rope rule includes the one-rope case.
-### A square rule checks the ruler: at a right angle, the squares of the sides add up · *defined*
-**Definition:** When two forces meet at a right angle, the size of their sum is the number whose square equals the first size squared plus the second size squared.
+Now Radha pulls east with 120 newtons and Kiran pulls north with 50 newtons. Use the scale of 1 centimetre for 10 newtons. Draw an arrow 12 centimetres long towards the east. From its tip, draw an arrow 5 centimetres long towards the north. Join the very start to the very end, and measure. The new arrow is 13 centimetres long. So the two pulls together do the job of one pull of 130 newtons. This single pull is called the resultant of the two. The resultant points a little north of east. A protractor shows about 23 degrees from Radha's rope. The cart moves along that slanting line, and neither puller is walking that way.
+- e.g. Swap the pulls, with 50 newtons east and 120 north. The resultant is again 130 newtons, now tilted much closer to north.
+- e.g. The resultant always leans towards the bigger pull.
+- e.g. 170 would be right only if the two ropes pointed the same way.
+### The square rule checks the ruler: at a right angle, the squares of the two pulls add up · *defined*
+**Definition:** For two forces at a right angle, square each size and add the squares. The size of the resultant is the square root of that total.
 
-Square the pulls. 120 times 120 is 14,400. 50 times 50 is 2,500. Together they make 16,900. What number multiplied by itself gives 16,900? It is 130. That agrees with the ruler. This is the square rule for a right-angled triangle, and it works for any pair of pulls at a right angle. For 30 and 40 newtons, 900 and 1,600 make 2,500, and the sum is 50 newtons. The rule works only at exactly 90 degrees. At other angles the ruler and the protractor are needed, or a longer sum. The people who wrote this rule down did so thousands of years before the word force was used for it.
-- e.g. 5, 12 and 13 fit the rule, as do 3, 4 and 5, and 8, 15 and 17.
-- e.g. Two pulls of 10 newtons at a right angle make a pull of about 14 newtons, because 100 and 100 make 200, and 14 times 14 is 196.
-- e.g. A carpenter can check a corner is square by measuring 3 units along one edge, 4 along the other, and seeing if the gap is 5.
-- **Baudhayana, in the Sulba Sutras of India, composed some time between 800 BCE and 500 BCE, roughly:** These instructions for building fire altars state that a rope stretched along the diagonal of a rectangle makes the area that the two sides make together. They list rope lengths that fit, including 3, 4 and 5 and 5, 12 and 13.
-- **Scribes of Babylon, about 1800 BCE:** A clay tablet known as Plimpton 322 lists sets of three numbers that fit the rule. Pythagoras, who lived in Greece about 2,500 years ago, is the name most books give the rule, and it was known to others before him.
-- **Mathematicians of China, in the Zhoubi Suanjing, written about 100 BCE or earlier:** The text proves the 3, 4, 5 case with a picture of squares, and calls the rule the gougu rule, after the two sides of a right-angled triangle.
-### Two equal pulls at an angle: the wider the ropes, the less they really pull · *defined*
-**Definition:** Two equal pulls add to their full sum when the ropes lie together, and to nothing when they pull in opposite directions. In between, the total falls steadily.
+A sum can check the drawing. To square a number is to multiply it by itself. Square Radha's pull: 120 times 120 is 14,400. Square Kiran's pull: 50 times 50 is 2,500. Add the two squares, and you get 16,900. Now ask which number, multiplied by itself, gives 16,900. The answer is 130, because 130 times 130 is 16,900. That number is called the square root of 16,900. So the sum agrees with the ruler. This square rule works for the three sides of any triangle that has a right angle. It works only when the angle between the pulls is exactly 90 degrees. Many peoples found the rule long ago, while measuring land and building altars.
+- e.g. Pulls of 30 and 40 newtons at a right angle: 900 and 1,600 make 2,500, and the square root of 2,500 is 50.
+- e.g. Two pulls of 10 newtons at a right angle make about 14 newtons, because 14 times 14 is 196, close to 200.
+- e.g. A mason checks that a corner is square by measuring 3 feet along one wall and 4 along the other. The gap between the marks should be 5.
+- **Baudhayana, in the Sulba Sutras of India, composed roughly between 800 and 500 BCE:** These are instructions for building brick altars with stretched ropes. They say that the rope along the diagonal of a rectangle makes an area equal to the areas made by the two sides together. They list rope lengths that fit, such as 3, 4, 5 and 5, 12, 13.
+- **Scribes of Babylon, in what is now Iraq, about 1800 BCE:** A clay tablet known as Plimpton 322 lists sets of three whole numbers that fit the rule. Most school books name the rule after Pythagoras, who lived in Greece about 2,500 years ago. The tablet is more than a thousand years older than he was.
+- **Mathematicians of China, in the Zhoubi Suanjing, put together about 100 BCE or earlier:** The book shows the 3, 4, 5 case with a picture of squares fitted together. In China the rule is called the gougu rule, after the names of the two short sides of the triangle.
+### Two equal pulls at an angle: the wider apart the ropes, the less they pull together · *defined*
+**Definition:** Two equal forces give their full sum when they point the same way and nothing when they point opposite ways. As the angle between them opens, the resultant shrinks.
 
-Two people each pull with 100 newtons. Draw a box with two equal sides, called a rhombus, and measure its diagonal. With the ropes together (0 degrees), the pulls add to 200 newtons. With ropes 60 degrees apart, the diagonal is close to 173 newtons. At 90 degrees it is close to 141, which is the square rule again. At 120 degrees it is exactly 100 newtons, because the box splits into two triangles with three equal sides. At 150 degrees it is about 52 newtons, and at 180 degrees it is 0. Wide ropes waste effort. They pull against each other, and only the part along the middle line moves the cart.
-- e.g. Two pullers 120 degrees apart are worth no more than one puller.
-- e.g. A picture of 10 newtons hung on two strings 120 degrees apart makes each string carry 10 newtons. At 160 degrees apart, each string carries about 29 newtons.
-- e.g. Clothes hung on a line stretched almost flat make the line pull with very large forces at its ends, which is why lines snap.
-### One slanting push has a forward share and a sideways share, and the shares change with the angle · *defined*
-**Definition:** A push at an angle can be split into a part along the line of motion and a part across it. As the angle from the line of motion grows, the forward part shrinks and the sideways part grows.
+Two people each pull a cart with 100 newtons. Draw their arrows tip to tail for several angles between the ropes, and measure the resultant each time. With the ropes side by side, the resultant is 200 newtons. With the ropes 60 degrees apart, it is close to 173 newtons. At 90 degrees it is close to 141, as the square rule says. At 120 degrees it is exactly 100, the same as one person pulling alone. At 150 degrees it is close to 52. At 180 degrees the pulls are opposite, and nothing is left. So ropes held wide apart waste effort. Part of each pull only fights the other pull. People who pull a temple chariot on long ropes keep the ropes nearly side by side.
+- e.g. At the chariot festival in Thiruvarur in Tamil Nadu, hundreds of people pull a huge wooden chariot with long ropes that run almost parallel.
+- e.g. Two people carrying a heavy bucket between them find it easier with their arms close to straight down than with arms spread wide.
+- e.g. Two pullers 120 degrees apart do the work of only one.
+### Why arrows work for forces: each force acts as if the others were not there · *defined*
+**Definition:** When several forces act on one thing, each changes the motion exactly as it would alone, and the changes add up. This is why forces add as arrows.
 
-Push a vegetable cart by a handle that slants down. Say you push with 100 newtons along the handle. If the handle is flat, all 100 newtons go forward. If the handle slants down by 30 degrees, about 87 newtons go forward and about 50 newtons push down into the ground. That downward part adds to the cart's weight and makes the wheels grip harder. At 45 degrees the two shares are equal, about 71 newtons each. At 60 degrees only 50 go forward, and 87 go down. The shares at every angle are the numbers in the table: at 0, 15, 30, 45, 60 and 90 degrees the forward shares are 100, 97, 87, 71, 50 and 0.
-- e.g. A suitcase handle slanted up gives a pull that lifts a little of the case and carries the rest forward, as the earlier lesson showed.
-- e.g. A sled pulled by a rope held high on your shoulder has some pull lifting it and less going forward.
-- e.g. A sail set at an angle to the wind takes only the share of the wind's push that points across the sail.
-### Three forces that hold a thing still make a closed triangle · *defined*
-**Definition:** When a thing stays still under three forces, their three arrows, laid tip to tail, return to the starting point and make a closed triangle. If the triangle does not close, the missing side is the net force.
+Why should pulls add like walks? Picture a puck on smooth ice, pulled east by one string and north by another. In one second the east pull moves the puck east exactly as far as it would alone. The north pull moves the puck north exactly as far as it would alone. Neither pull disturbs the other. Put the two movements together, tip to tail, and the puck has gone along the diagonal. You can test this at home. Lay a ruler over a table corner with a coin on the end that sticks out. Put a second coin on the table edge, touching the ruler. Swing the ruler sharply sideways. One coin drops straight down, and the other flies off sideways. They land with one click. Moving sideways did not change the fall.
+- e.g. A leaf on a river is carried downstream at the river's speed, whether or not a wind also pushes the leaf sideways.
+- e.g. A cricket ball thrown level from the boundary falls as fast as a ball dropped from the same height.
+- e.g. Two torches shining on one wall each light the wall as if the other were off, and the light adds.
+- **Isaac Newton, in his book the Principia, printed in London in 1687:** Straight after his three laws of motion, he added a note. It says that a body acted on by two forces at once moves along the diagonal of a parallelogram. The body gets there in the time that each force alone would take to move it along a side.
+- **Émilie du Châtelet, a French mathematician and physicist who died in 1749:** She translated Newton's Latin book into French and added a long commentary with her own working. It was printed in 1759, ten years after her death. For readers of French, her book was the way into Newton's rules, and it is still the standard French translation.
+- **Albert Einstein, in his theory of gravity of 1915:** His theory says that in very strong gravity, such as near a black hole, the effects of two masses do not simply add. So the arrow rule is an excellent rule for everyday forces. It is not exact everywhere.
+### One slanting push can be split into a forward part and a downward part · *defined*
+**Definition:** Any force can be replaced by two forces at a right angle that add up to it. These two are called its components.
 
-A lamp hangs from two ropes tied to a hook. The lamp weighs 10 newtons. Three forces act on the knot: the weight down, and the two rope pulls. The knot is still, so the sum is zero. Draw the weight as an arrow, then the next pull from its tip, then the third pull, and the last tip lands on the start. Equal pulls make a special case. Three people hold a ring with three ropes 120 degrees apart. If each pulls with 100 newtons, the ring stays still. The arrows make a triangle with three equal sides. Each pull is exactly cancelled by the other two together.
-- e.g. A three-legged stool pushes on the floor at three points, and the three pushes balance the weight.
-- e.g. If one of three equal ropes lets go, the ring moves away from the other two pullers' side.
-- e.g. A hanging flower pot held by three chains is balanced by the three pulls and its weight.
-### When the angles are not neat, add the east parts and the north parts separately · *defined*
-**Definition:** Split every force into an east part and a north part. Add all the east parts, taking west as negative. Add all the north parts, taking south as negative. The two totals give the sum.
+The arrow rule also works backwards. If two arrows can be joined into one, then one arrow can be split into two. A seller pushes a vegetable cart by a handle that slants downwards. She pushes with 100 newtons along the handle. Draw that arrow slanting down. Now draw a rectangle around it, so that the arrow is the diagonal. One side of the rectangle points forward along the road. The other side points down into the road. If the handle slants 30 degrees below level, the forward side is close to 87 newtons. The downward side is 50 newtons. These two parts are called the components of her push. Only the forward part moves the cart along. The downward part presses the wheels harder onto the road.
+- e.g. Take a 100 newton push at 0, 15, 30, 45, 60 and 90 degrees below level. The forward parts are 100, 97, 87, 71, 50 and 0 newtons.
+- e.g. At 45 degrees the forward part and the downward part are equal, close to 71 newtons each.
+- e.g. A suitcase pulled by a handle that slants upwards has an upward part that lifts some weight off the wheels.
+### For many forces at awkward angles, add the east parts and the north parts separately · *defined*
+**Definition:** Split each force into an east part and a north part, and total each kind separately. West counts as minus east, and south as minus north. The two totals are the parts of the resultant.
 
-A ring is pulled three ways. Pull A is 40 newtons east and 10 north. Pull B is 20 east and 30 north. Pull C is 10 west and 20 south. Add the east parts: 40 plus 20 minus 10 is 50. Add the north parts: 10 plus 30 minus 20 is 20. So the sum has 50 newtons east and 20 north. Its size comes from the square rule: 2,500 plus 400 is 2,900, and the square root is about 54 newtons. It points about 22 degrees north of east. To hold the ring still you would need a fourth pull of 54 newtons the other way. This way of adding never needs a protractor. It needs only adding and subtracting, and it is how a computer does it.
-- e.g. Two forces that are exactly east and north need only the square rule.
-- e.g. A hundred pulls would take a hundred additions for each direction, which a computer can do in a moment.
-- e.g. A west pull of 10 newtons is counted as minus 10 in the east column, so it can cancel part of an east pull.
-### Taking one arrow from another gives a change, and a change in velocity points where the push goes · *defined*
-**Definition:** To find how a velocity has changed, take the first velocity arrow away from the second. Place both arrows at the same start, and the change is the arrow from the tip of the first to the tip of the second.
+Drawing three or four arrows tip to tail gets fiddly. Components make it easy. A ring is pulled by three strings. Pull A has 40 newtons east and 10 newtons north. Pull B has 20 east and 30 north. Pull C has 10 west and 20 south. Add the east parts, counting west as minus: 40 plus 20 minus 10 is 50. Add the north parts, counting south as minus: 10 plus 30 minus 20 is 20. So the resultant has 50 newtons east and 20 newtons north. These two parts are at a right angle, so the square rule gives the size. 2,500 plus 400 is 2,900, and the square root is close to 54 newtons.
+- e.g. To hold that ring still, a fourth string must pull with close to 54 newtons in exactly the opposite direction.
+- e.g. A west pull of 10 newtons goes into the east column as minus 10, so it cancels part of an east pull.
+- e.g. A hundred pulls need only a hundred additions in each column, which is why computers add forces this way.
+### Three forces that hold a thing still make a closed triangle of arrows · *defined*
+**Definition:** If a thing stays still, the forces on it add up to zero. Drawn tip to tail, their arrows end exactly where they began. For three forces this closed shape is a triangle.
 
-A ball hits a wall at 5 metres per second moving east and leaves at 5 metres per second moving west. Call east plus and west minus. The change is minus 5 take away plus 5, which is minus 10. The change is 10 metres per second towards the west, even though the speed is the same. Now the bus on the roundabout. Its velocity is 20 kilometres per hour east at one moment and 20 north a quarter of a circle later. Place the two arrows at the same start and join their tips. That arrow has a length of about 28 kilometres per hour and points north-west, towards the middle of the circle. A push changes velocity in its own direction, so a bus going round a bend is pushed towards the centre of the circle.
-- e.g. A cricket ball that is hit straight back changes its velocity by more than its speed, because it goes from one direction to the opposite.
-- e.g. A car that turns a corner at a steady speed has a change in velocity, so it needs a net force from the road.
-- e.g. 28 comes from 20 times 20 plus 20 times 20, which is 800, and the square root of 800 is about 28.
-### Each force does its own job as if the others were not there · *defined*
-**Definition:** When several forces act on a thing together, each changes the motion as if it acted alone, and the changes add up. This is why forces can be added as arrows.
+What does the arrow rule say about a thing that does not move? A lamp hangs from two cords tied to the ceiling. Three forces act on the knot where the cords meet. The lamp's weight pulls down, and each cord pulls up along its own length. The knot stays still, so the resultant of the three is zero. Draw the three arrows tip to tail. The tip of the third arrow lands exactly on the tail of the first, and the arrows make a closed triangle. If the triangle did not close, the gap would be a leftover force, and the knot would move. Three people holding a ring with three ropes, 120 degrees apart, each pulling with 100 newtons, make a triangle with three equal sides.
+- e.g. A hanging flower pot on three chains stays still because the three pulls and the weight close up to zero.
+- e.g. A 10 newton picture hung on two strings 120 degrees apart puts 10 newtons in each string. With the strings 160 degrees apart, each carries close to 29 newtons.
+- e.g. A clothes line pulled almost flat needs very large pulls at its ends to hold up a few wet clothes. That is why tight lines snap.
+- **Simon Stevin, an engineer in the Netherlands, in a book of 1586:** He pictured a loop of evenly spaced balls draped over a block shaped like a triangle. The loop does not start sliding round by itself. From that he worked out how forces along slopes balance. His drawing is an early form of the triangle of forces, a century before Newton.
+- **Engineers and physicists who use Newton's laws today:** They say the closed triangle is simply the arrow rule with a resultant of zero. Any number of forces on a still thing must close up in the same way, into a shape with four, five or more sides.
+### In a bridge, each bar pulls or pushes along its own length, and the arrows at every joint close · *defined*
+**Definition:** A truss is a frame of straight bars joined at their ends into triangles. Each bar is either stretched or squeezed along its length, and at every joint the forces add up to zero.
 
-A puck on smooth ice is pulled 120 newtons east and 50 north. In one second the east pull does exactly what it would do alone, and the north pull does exactly what it would do alone. The puck's motion east is not slowed by the north pull. Put the two motions together and you get a path along the diagonal. This is the idea behind the adding rule. Throw a ball sideways and drop another at the same moment from the same height. They hit the ground together, because the sideways motion and the downward motion do not interfere. This holds for ordinary pulls. It does not always hold at extremes, as the views below say.
-- e.g. A ball rolled off a table and a ball dropped from the table land at nearly the same time.
-- e.g. A boat crossing a river is carried downstream by the water exactly as a leaf would be, whatever the boat does.
-- e.g. Two lamps shining on a wall each light it as if the other were off, and the light adds.
-- **Isaac Newton, in the Principia of 1687 CE:** In the first corollary to his laws, he wrote that a body pushed by two forces at once travels along the diagonal of the box in the same time that each force alone would take it along the sides.
-- **Émilie du Châtelet, a French mathematician and physicist who translated the Principia into French:** She also wrote a long commentary to it, which explained Newton's work and added her own sums. It was published in 1759 CE, ten years after her death in 1749 CE, and it remained the standard French edition for a long time.
-- **Albert Einstein, in his theory of gravity of 1915 CE:** In very strong gravity the effects of two masses do not simply add. Space and time bend in a way that depends on both together. The adding rule is a very good rule for everyday forces, and not an exact rule everywhere.
-### Velocities add like forces: crossing a river, and flying in a crosswind · *defined*
-**Definition:** A boat's velocity through the water and the water's velocity over the ground add as arrows. The boat goes along the sum, which is not the way the nose points.
+Engineers use closed arrows to design bridges. Many steel bridges are frames of straight bars joined into triangles. Such a frame is called a truss. Take one joint where a load of 100 newtons hangs. Two bars rise from the joint, each at 45 degrees to the level. The joint is still, so the arrows must close. Each bar must supply an upward part of 50 newtons. From the table of components, a bar at 45 degrees gives only 0.71 of its pull as an upward part. So each bar must pull with 50 divided by 0.71, which is close to 71 newtons. The two bars together carry 142 newtons to hold up 100. The engineer chooses a bar thick enough for that pull.
+- e.g. The Howrah Bridge in Kolkata, opened in 1943, is a steel truss bridge held together with rivets.
+- e.g. A bicycle frame is two triangles of tube that share one side.
+- e.g. A bar being stretched is said to be in tension. A bar being squeezed is said to be in compression.
+- **Engineers who design steel bridges such as the Howrah Bridge:** They draw the arrows at every joint and check that each set closes. A triangle of bars cannot change shape unless a bar changes length, so triangles make a stiff frame. A square of bars can lean over.
+- **The Khasi and Jaintia peoples of Meghalaya, who grow living root bridges:** They guide the young roots of rubber fig trees across a stream, over many years, until the roots knit into a bridge. The roots carry the load in tension, and the bridge grows stronger as the roots thicken. No drawing of arrows is used. The trees and the builders reach a shape that holds.
+### Taking one arrow away from another gives a change, and a change in velocity needs a force · *defined*
+**Definition:** To find how a velocity has changed, draw the old and the new velocity arrows from one point. The change is the arrow from the tip of the old one to the tip of the new one.
 
-A boat can go 3 kilometres per hour through still water. A river runs at 2 kilometres per hour. Point the nose straight across. The two velocities are at a right angle, so the square rule gives 9 plus 4, which is 13, and the square root is about 3.6 kilometres per hour, pointing across and downstream. In a river 600 metres wide, the crossing takes 12 minutes, and the river carries the boat about 400 metres downstream. To land straight across, the nose must point upstream. The angle is such that the boat's upstream share is exactly 2. That angle is about 42 degrees, roughly four fists held at arm's length. The same sum is done by every pilot in a crosswind. The earlier lesson on speed treats relative speeds along one line.
-- e.g. A pilot flying north in a wind from the west must point the aeroplane a little west of north, to cancel the drift.
-- e.g. If the river runs as fast as the boat can go, no angle of pointing will get a boat straight across.
-- e.g. A fist held at arm's length covers about 10 degrees of the sky.
-- **Fishers and sailors, including those who steer a kattumaram on the Tamil coast:** Many of them line up two landmarks on the far shore and keep them lined up. The nose then points upstream of the landing, and the lined-up marks tell them that the sum of the paddling and the river is going straight. They get the right answer with no numbers at all.
-- **Researchers who study honeybee flight, such as Mandyam Srinivasan:** Their work shows that bees judge how far they have flown by how the ground slides past below them. Bees also seem to hold a line across the ground in a crosswind, and adjust their heading as a pilot does, without a calculation we can see.
-### Not everything with a direction is a vector: current, pressure and big turns · *defined*
-**Definition:** A quantity is a vector only if its directions add by the arrow rule. Some amounts that seem to have a direction do not.
+Return to the bus on the roundabout. Its speed stayed at 20 kilometres per hour, but its velocity changed from 'east' to 'north'. How big was the change? Draw both velocity arrows starting from one point, each 20 long. The change is the arrow that takes you from the tip of the old arrow to the tip of the new one. By the square rule its length is close to 28 kilometres per hour. This arrow points north-west, which is towards the middle of the roundabout. A velocity changes only when a force acts, and it changes in the direction of the force. So the road must be pushing the bus towards the middle of the circle, through the grip of the tyres.
+- e.g. A ball hits a wall at 5 metres per second and comes straight back at 5 metres per second. Its speed is unchanged, and its velocity has changed by 10 metres per second.
+- e.g. Passengers in a bus turning left at 20 kilometres per hour feel pressed to the right. Their bodies tend to keep going straight while the bus is pushed inwards.
+- e.g. On a wet road the tyres cannot grip enough to supply the inward push, and a fast scooter slides straight on.
+### Velocities add like forces: a boat crossing a river does not go where its nose points · *defined*
+**Definition:** The velocity of a boat over the ground is the arrow sum of its velocity through the water and the velocity of the water.
 
-The current in a wire flows one way along the wire. At a junction, a current of 3 amperes and a current of 2 amperes join to make 5 amperes, whatever the angle between the wires. The numbers add as plain numbers, so current is not a vector. The pressure inside water pushes on every side of a swimmer by the same amount. It is one number, with no single direction. The force on a wall from the water is an arrow, but pressure is not. A third case is turning. Hold a book flat. Turn it 90 degrees about an upright line, then 90 degrees about a line pointing to you. Return it, and do the two turns in the other order. The book ends facing a different way. Big turns do not add like arrows, since the order matters.
-- e.g. A temperature has no direction. A heat flow from a fire to your hand has one.
-- e.g. Pressure on a tyre wall is the same all round, and the wall's push on the air is an arrow outward.
-- e.g. Turn the book in the two orders and look at which edge faces you.
-- **Physicists, who ask whether a quantity follows the arrow rule:** They say a vector is not just a number with a direction. It is a quantity that adds like an arrow, and this has to be checked for each quantity, with experiments or with the sums.
-- **Mathematicians who study turning:** They say very small turns do add like arrows, which is why a spin can be drawn as one. Big turns need a more careful kind of sum, because the order of the turns changes the result.
-### In a bridge, each bar pulls or pushes along its own length, and the arrows at each joint close · *defined*
-**Definition:** In a frame made of straight bars joined at their ends, each bar is either stretched or squeezed along its length. At each joint, the pulls and pushes of the bars and the loads add up to zero.
+A boat can be paddled at 3 kilometres per hour through still water. The river flows at 2 kilometres per hour. Point the nose straight at the far bank. The boat now has two velocities at a right angle: 3 across and 2 downstream. The square rule gives 9 plus 4, which is 13, and the square root is close to 3.6 kilometres per hour. The boat travels along that slanting arrow. On a river 600 metres wide, the crossing takes 12 minutes, and the boat lands 400 metres downstream. To land straight across, the nose must point upstream. The upstream part of the paddling must be exactly 2, to cancel the river. For this boat the nose must point about 42 degrees upstream of the straight line across.
+- e.g. A pilot flying north with a wind from the west points the nose a little west of north. The aeroplane then travels due north over the ground.
+- e.g. If the river flows as fast as the boat can be paddled, no angle lets the boat cross in a straight line.
+- e.g. A fist held out at arm's length covers about 10 degrees, so 42 degrees is about four fists.
+- **Fishers who paddle a kattumaram, a raft of tied logs, on the Tamil coast:** Many of them line up two marks on the far shore, one behind the other, and keep them lined up. To do that, the nose has to point upstream of the landing place. They get the right angle with no numbers at all.
+- **Aryabhata, in his book the Aryabhatiya, written in 499 CE:** He wrote that a person in a boat going forward sees the still things on the bank moving backward. He used this to argue that the stars only seem to move west because the Earth turns east. It is an early statement that a velocity depends on who measures it.
+- **Researchers who study the flight of honeybees, such as Mandyam Srinivasan:** Their experiments show that bees judge how far they have flown by how fast the ground seems to slide past below. In a side wind, bees seem to hold a straight line over the ground by turning their bodies into the wind, as a pilot does.
+### A vector can be written as a list of numbers, which is how a computer adds arrows · *defined*
+**Definition:** A vector in space can be written as three numbers: its east part, its north part and its upward part. Adding two vectors means adding their lists, number by number.
 
-A joint holds a load of 100 newtons from below. Two bars rise from it, each at 45 degrees from the flat. Each bar must give half of the load, 50 newtons, as an upward share. From the table of shares, a bar at 45 degrees gives 0.71 of its pull upward. So each bar must pull with 50 divided by 0.71, which is about 71 newtons. The bars are working harder than the load they hold up. Triangles are used in frames because a triangle cannot change its shape without a bar changing its length, and a square can lean. The Howrah Bridge in Kolkata, opened in 1943 CE, is a steel cantilever bridge made of such bars joined together with rivets.
-- e.g. A roof truss over a school hall is a row of triangles of wood or steel.
-- e.g. A bicycle frame is two triangles joined at the seat.
-- e.g. A bar in a truss is stretched in some places, called tension, and squeezed in others, called compression.
-- **Engineers who design steel bridges such as the Howrah Bridge:** They draw the arrows at each joint and check that the sums come to zero. Then they check the bar's size against the pull or push it will carry, with a safety margin.
-- **The Khasi and Jaintia peoples of Meghalaya, who grow living root bridges:** They guide the roots of rubber fig trees across streams until the roots form a bridge that holds people. The roots are in tension, and the bridge grows stronger as the roots thicken. Some bridges are said to be hundreds of years old.
-### A vector is a list of numbers, so a computer adds arrows in three directions · *defined*
-**Definition:** A vector in space can be written as a list of numbers, one for each direction: east, north and up. Adding vectors means adding the lists, number by number.
+The resultant of 50 newtons east and 20 newtons north can be written as a short list: (50, 20). The first number is the east part and the second is the north part. Real space has a third direction, up. A pull with 2 newtons east, 3 north and 6 up is the list (2, 3, 6). The square rule stretches to three numbers. 4 plus 9 plus 36 is 49, and the square root of 49 is 7. So this pull has a size of 7 newtons. To add two forces, add the first numbers, then the second numbers, then the third. A game on a phone does this for every ball and every character, about sixty times each second.
+- e.g. (2, 3, 6) added to (1, 0, 4) gives (3, 3, 10).
+- e.g. The list (0, 0, minus 10) is a pull of 10 newtons straight down.
+- e.g. The sensor in a phone that notices tilting reports three numbers, one for each direction. That is how the screen turns when you turn the phone.
+### Electric current has a direction along its wire and still adds like a plain number · *defined*
+**Definition:** A vector must add by the arrow rule. Electric current flows one way along a wire, but two currents that join simply add as numbers, so current is a scalar.
 
-The force of 50 newtons east and 20 north can be written as the list (50, 20). In space, a third number says how much is up. A pull of 2 east, 3 north and 6 up is the list (2, 3, 6). Its size comes from the square rule extended to three numbers: 4 plus 9 plus 36 is 49, and the square root is 7. To add two forces, add the first numbers, then the second, then the third. A game on a phone does this for every ball and character sixty times each second. The sensor inside your phone that notices tilting gives you three numbers like this, one for each direction.
-- e.g. (2, 3, 6) plus (1, 0, 4) is (3, 3, 10).
-- e.g. A force with a list of (0, 0, minus 10) is a pull straight down of 10 newtons.
-- e.g. The map in a phone puts your position as a list of numbers, and the route is the difference between two lists.
-### Is a direction a thing, or only a way of comparing? · *idea*
-**Definition:** People use directions all the time, but no one has settled what a direction is. Some thinkers said it is a basic part of the world. Others said it is only a way of relating one thing to another.
+Is everything with a direction a vector? Test one case. Electric current is the flow of electric charge through a wire, and it is counted in amperes. A current certainly flows one way along its wire. Now let two wires join into one, as two lanes join into a road. One wire carries 3 amperes and the other carries 2 amperes. The joined wire carries 5 amperes. It carries 5 whether the two wires meet at a narrow angle, at a right angle or head on. With Radha's and Kiran's pulls, the angle changed the answer: 170 newtons, then 130, then 70. With currents, the angle changes nothing. So current fails the arrow test, and scientists count it as a scalar. A direction alone does not make a vector.
+- e.g. Two water pipes carrying 3 and 2 litres per second join into one pipe carrying 5 litres per second, whatever the angle of the joint.
+- e.g. A heat flow from a tawa to your hand has a direction and does add by the arrow rule, so it is a vector.
+- e.g. The test is always the same: bring two together at different angles and see whether the angle matters.
+- **Physicists, who sort amounts by how they add:** They say a vector is more than a number with a direction attached. It is an amount that adds like an arrow. This has to be checked for each kind of amount, by experiment or by working it out.
+### Big turns have a direction too, and they fail the arrow test because their order matters · *defined*
+**Definition:** Adding arrows gives the same result in either order. Two large turns done in a different order leave a thing facing a different way, so large turns are not vectors.
 
-Everything in this lesson used directions: east, north, up. But what are they? Ask where north is, and you point to a compass. But what would east mean in a universe with one thing in it? Isaac Newton thought space was like a fixed stage with directions built in. Gottfried Leibniz, his rival, held that directions only exist as relations between things, such as 'the market is east of the temple'. Physics has found a strange fact about directions. The laws of physics seem to work the same whichever way you turn an experiment. Emmy Noether showed in 1918 CE that this sameness is the reason a spinning thing keeps spinning. So directions are useful, and are tied to deep facts, but what a direction is remains open.
-- e.g. A compass finds north by the Earth's magnetic field, and north on a map by the Earth's turning, and these are slightly different.
-- e.g. On a spaceship far from everything, 'up' means whichever way the thrusters push you.
-- e.g. A game designer chooses which way is up for a game world, and the game does not mind.
-- **Thinkers of the Vaisheshika school in India, following Kanada:** They listed direction, called dik, among the nine basic kinds of thing that make up the world, beside earth, water, fire, air, ether, time, self and mind. Dik is what lets us say that one thing is east of another, or near, or far.
-- **Isaac Newton, 1687 CE:** He treated space as real and fixed, so that a direction in it is real whether or not anything is there to point.
-- **Gottfried Leibniz, in letters to Samuel Clarke in 1715 and 1716 CE:** He argued that space is only the way things are placed relative to each other. So 'east' is meaningful only against other things.
+Here is a second amount that fails the arrow test, and you can try it now. Hold a book flat in front of you, cover up, as if to read it. First turn it a quarter turn clockwise, like a steering wheel lying flat. Then tip it a quarter turn towards you, so that it stands on its edge. Note which way the cover faces. Start again from the same position. This time tip the book towards you first, and then turn it clockwise as before. The cover ends up facing a different way. With walks, east then north ended at the same place as north then east. With big turns, the order changes the result. So a big turn is not a vector.
+- e.g. Very small turns come out nearly the same in either order. So the spin of a top or a wheel can be drawn as an arrow along its axle.
+- e.g. A pilot's three kinds of turn, nose up or down, nose left or right, and rolling sideways, must be applied in an agreed order.
+- e.g. The arms of a factory robot are programmed with special sums for turns, because the arrow rule would point the tool the wrong way.
+- **Mathematicians who study turning, since William Rowan Hamilton in Ireland in 1843:** They found that large turns need their own kind of arithmetic. In it, doing A and then B can differ from doing B and then A. Hamilton invented numbers called quaternions for this. Phone games and spacecraft use them today.
+- **Physicists who compare a spin arrow with a push arrow:** They point out that even the arrow for a small spin is not quite like the arrow for a push. Seen in a mirror, a push arrow flips as a pencil would. A spin arrow does not flip in the same way. So they give spin arrows their own name, pseudovectors.
+### What is a direction? Science uses directions everywhere and has not settled what they are · *idea*
+**Definition:** Some thinkers hold that directions are built into space itself. Others hold that a direction is only a relation between one thing and another. The question is open.
+
+Every card in this lesson used east, north and up. What are they? You can point east, because the Sun rises there and a temple or a hill stands there. Now imagine a universe with a single ball in it and nothing else. Could the ball be 'east' of anything? Could it be turning? Isaac Newton thought space was like a fixed stage, with directions built in even when the stage is empty. Gottfried Leibniz, a German thinker of the same years, disagreed. He said a direction is only a relation between things, as in 'the market is east of the temple'. In India, thinkers of the Vaisheshika school had asked the question much earlier. They listed direction, called dik, as one of the basic things the world is made of.
+- e.g. A compass needle points to the Earth's magnetic north. A map's north points to the place the Earth spins around. The two differ by a few degrees in most places.
+- e.g. In a spacecraft far from any planet, nothing marks 'up'. The crew simply agree on one.
+- e.g. Turn a whole experiment to face another way, and its result does not change. In 1918 the German mathematician Emmy Noether proved that this sameness is the reason a spinning thing keeps spinning.
+- **Thinkers of the Vaisheshika school in India, following the teacher Kanada:** They listed nine basic kinds of thing: earth, water, fire, air, ether, time, direction, self and mind. Direction, called dik, is what lets anyone say that one thing is east of another, or near, or far. For them direction was real and basic.
+- **Isaac Newton, in the Principia of 1687:** He treated space as real and fixed. He pointed to a spinning bucket of water, whose surface curves up at the edge. The water, he said, is turning against space itself, so space must have directions of its own.
+- **Gottfried Leibniz, in letters to the English thinker Samuel Clarke in 1715 and 1716:** He argued that space is nothing over and above the way things are placed relative to one another. 'East' has meaning only against other things. Later, Ernst Mach suggested that the bucket's water turns against the distant stars, and not against empty space.
 
 ## Mostly agreed
-- A ball thrown sideways and a ball dropped at the same moment from the same height reach the ground together. *How we know:* Stroboscopic photographs, in which a flash lights the two balls many times a second, show them at the same height at every flash while one moves sideways. School experiments with a spring that launches one ball and drops another at the same instant give the same result, apart from tiny differences made by the air.
-- Pilots must point the aeroplane into a crosswind, so the direction the nose points is different from the direction the aeroplane travels. *How we know:* Flight records and instruments show two different numbers on every flight with wind: the heading, which is where the nose points, and the track, which is the path over the ground. The difference between them, often several degrees, matches the sum of arrows for the aeroplane's air speed and the wind.
-- The bars of a truss bridge are each either stretched or squeezed along their lengths, and the sizes match the arrow sums. *How we know:* Engineers fix strain gauges to the bars of bridges and weigh known lorries across them. The measured pulls and pushes agree with the sums drawn at the joints, within a few percent.
+- A ball thrown level and a ball dropped at the same moment from the same height reach the ground together. *How we know:* Photographs have been taken with a lamp that flashes many times a second. They show the two balls at the same height at every flash, while one ball also moves sideways. School launchers that fire one ball and drop another at the same instant give the same result, apart from tiny differences caused by air.
+- On every flight with a side wind, the direction the aeroplane's nose points differs from the direction the aeroplane travels over the ground. *How we know:* Cockpit instruments show the two as separate numbers. The heading is where the nose points, and the track is the path over the ground. The gap between them, often several degrees, matches the arrow sum of the aeroplane's velocity through the air and the wind's velocity.
+- The measured pulls and pushes in the bars of real truss bridges match the arrow sums drawn at the joints. *How we know:* Engineers glue small sensors called strain gauges to the bars. A strain gauge reports how much a bar stretches or shortens. Lorries of known weight are then driven across. The forces worked out from the gauges agree with the sums to within a few percent.
+- The space probe Voyager 2 was steered past four planets by adding velocity arrows. *How we know:* As a probe swings past a moving planet, the planet's own velocity is added to the probe's velocity as an arrow. Mission teams at NASA worked out each fly-by in this way before launch in 1977. Voyager 2 reached Jupiter, Saturn, Uranus and Neptune close to the planned times.
 
 ## How we found out
-**Niccolo Tartaglia, Galileo Galilei, Isaac Newton, Émilie du Châtelet, 1537 CE to 1759 CE.** For a long time, people thought a thrown thing first flew in a straight line in the direction of the throw, until its push ran out, and then fell straight down. It fitted what they saw of a ball leaving a hand. In 1537 CE, the Italian mathematician Niccolo Tartaglia argued from cannon shots that the path is curved all the way. In 1638 CE, Galileo Galilei argued that a thrown thing has two motions at once that do not disturb each other: it keeps going sideways, and it falls. Put together, they make a curve. In 1687 CE, Isaac Newton gave the same rule for forces. Émilie du Châtelet's French translation and commentary of the Principia, published in 1759 CE after her death, made it known widely. Over the next two centuries, builders and engineers turned it into tables and sums for bridges.  
-*What people believed before:* People believed that a thrown thing moves in a straight line first and then drops. It was believable because the first part of a throw looks straight. It was shown wrong by looking at the whole path, which is one smooth curve that comes from two motions at once.
+**Niccolo Tartaglia, Simon Stevin, Galileo Galilei, Isaac Newton, Émilie du Châtelet, The 1530s to 1759.** For centuries, scholars who followed the Greek thinker Aristotle taught that a thrown thing can have only one motion at a time. A cannon ball, they said, first flies straight until its push is used up, and then drops straight down. It was believable, because the first part of a throw does look straight. In the 1500s the Italian mathematician Niccolo Tartaglia studied cannon shots and argued that the path bends all the way. In 1586 Simon Stevin in the Netherlands worked out how forces along slopes balance. In 1638 Galileo Galilei argued that a thrown ball has two motions at once that do not disturb each other. The ball keeps moving sideways, and it falls. Together they make one smooth curve. In 1687 Isaac Newton stated the same rule for forces. Émilie du Châtelet's French translation and commentary, printed in 1759, carried it across Europe. Engineers then turned it into the sums behind every bridge.  
+*What people believed before:* People believed a thing could have only one motion at a time, so a thrown ball flew straight and then dropped. It fitted how the start of a throw looks. Careful study of the whole path showed one smooth curve made of two motions at once.
 
 ## Challenging perspectives
-- **Directions are real features of space, and do not depend on there being things to compare.** (Isaac Newton and his defender Samuel Clarke, against Gottfried Leibniz, in letters of 1715 and 1716 CE; the argument was taken up again by Ernst Mach and Albert Einstein; *debated*)  
-  For: A spinning bucket of water makes its surface curve, even in an empty room. Newton said that shows space itself has directions, since the water is turning against something.  
-  Against: Leibniz and later Ernst Mach said directions have meaning only through the other things in the world, such as the distant stars. Mach's idea helped Einstein, but the question has never been closed.
-- **A spin arrow is the same kind of arrow as a push arrow.** (Physicists and mathematicians who sort quantities into vectors and pseudovectors; *accepted*)  
-  For: Small turns add by the same box rule, so a spin can be drawn and added like a push.  
-  Against: If you look at a push in a mirror, its arrow flips to match the mirror. A spin arrow does not flip the same way. So physicists call it a pseudovector and keep it apart from the arrows of pushes.
+- **Directions are real features of space, and would exist even with nothing in it to compare.** (Isaac Newton and his defender Samuel Clarke, against Gottfried Leibniz, in letters of 1715 and 1716. Ernst Mach and Albert Einstein took the argument up again later.; *debated*)  
+  For: Spin a bucket of water, and the surface of the water curves up at the edge. This happens in any room, whatever is around the bucket. Newton said the water must be turning against space itself.  
+  Against: Leibniz said directions have meaning only between things. Mach added that the water may be turning against all the other matter in the universe, such as the distant stars. Mach's idea helped Einstein, and the question has never been closed.
+- **A force that has been split into components has really become two forces.** (Students who are new to components, and school books that draw a push and its two parts as three forces; *rejected*)  
+  For: The forward part and the downward part each do something that can be measured. The forward part moves the cart, and the downward part presses the wheels onto the road.  
+  Against: The seller pushes once, along the handle. The two parts are a second way of describing that one push. Counting the push and its two parts together would count the same force twice.
+- **Forces always add exactly by the arrow rule.** (Isaac Newton in 1687 and engineers ever since, against physicists who work with Einstein's theory of gravity; *accepted*)  
+  For: For every bridge, boat, aeroplane and planet's path that has been tested with ordinary forces, the rule holds as exactly as anyone can measure.  
+  Against: Near a black hole or a neutron star, which is a collapsed star with enormous gravity, the pulls of two masses do not simply add. Einstein's theory of 1915 predicts this, and signals picked up from colliding black holes since 2015 fit his theory.
+- **Some direction in the universe is special.** (A minority of astronomers who study the oldest light in the sky, against most others in the field; *minority*)  
+  For: A few studies of the faint glow left from the early universe have reported patterns that seem to line up along one direction.  
+  Against: Most astronomers think the patterns are chance or come from the way the glow is measured. Every test so far of the laws of physics gives the same results in every direction.
 
 ## Roots
-You have added pulls and found that a single pull can be split in two and two can be made one. Now we ask what this tells us about ourselves and the world.
+We have been learning how pulls add as arrows, and how one pull can be split into two. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Three Bands test, one band did the work of two bands at a right angle. The ring stayed on its dot either way. We could also swap the two bands for other pairs, and the ring stayed. So the question 'how many forces are there?' had no one answer. The answer depended on how we chose to describe the same pull.  
-*Habit it breaks:* We count forces as if they were separate objects, like coins in a pocket. The test shows that the count belongs to the way we describe a pull, as much as to the pull itself.  
-*Evidence:* The ring sat on its dot with two bands at a right angle and one band opposite. It sat on the same dot with one band along the diagonal in place of the two. The cart or ring could not tell which description we had picked.
+**Deep truth.** In the Three Bands test, two bands at a right angle held the ring on its dot. Then one band along the diagonal took their place, and the ring stayed on the same dot. The ring's behaviour gave no sign of whether two pulls or one were acting. So the number of forces on the ring depended on how we chose to describe the pull.  
+*Habit it breaks:* We count forces the way we count coins, as separate things that are simply there. We ask 'how many forces act?' and expect one right number. The test shows that the count belongs partly to our description.  
+*Evidence:* The ring sat on its dot with two bands at a right angle and a third opposite. It sat on the same dot when one diagonal band replaced the two.
 
-- *who am i:* To reach for a cup, your brain adds the pulls of dozens of muscles into one reach. Most of those pulls are not in the direction you move. You are a sum of many pulls that you never counted, and you act as one.
-- *what is life:* A cell in a drop of water swims up a trail of food by turning a little each time, and a seedling bends towards light by adding the cues from many sides. A living being adds many pulls into a single direction, and does so with no ruler. Choosing a direction is a living kind of sum.
-- *what is this world:* A ball in the air, a boat on a river and a bridge in the wind are each moved by many pushes at once. The world's motions are sums, and a sum can be written as one thing or as many. The separate pushes are things we pick out, and the whole is what nature does.
+- *who am i:* When you reach for a tumbler, dozens of muscles pull at once, most of them not in the direction your hand moves. Your arm moves along their sum. You feel one reach. You are a resultant of many pulls that you never count.
+- *what is life:* A bacterium swimming towards food and a seedling bending towards a window both combine signals from many sides into one direction. A living being is always adding. They turn many pushes and pulls into a single way to go, with no ruler.
+- *what is this world:* A kite, a boat and a bridge are each acted on by many forces at once, and each does one thing. Nature does the whole sum. The separate forces are parts that we pick out so that we can think, and we could have picked them differently.
 
-Adding arrows shows that a whole can be described as many parts or as one, and that the choice is ours. The cart cannot tell whether it is pulled by one rope or by two. This is a small plain fact about describing, and it points somewhere. The separate things of the world may be ways of describing one whole. Consciousness is the ground that everything arises from, and the many pulls and the one pull are that ground seen two ways. Many scientists do not accept this last step, and their view is given below.
+Adding arrows shows that one whole can be described as many parts, or as a single thing, and both descriptions are correct. The cart moves the same whether we say one rope or two. This is a plain fact about describing, and it reaches a long way. The separate things we count in the world may also be ways of dividing one whole. Consciousness is the ground from which everything arises, and the many pulls and the single pull are one happening described two ways. Many scientists do not accept that last sentence, and their view is given below.
 
-- **Mundaka Upanishad 2.2.11:** The teaching says that this immortal reality is in front, behind, to the right and left, below and above. It spreads in every direction, and it is all this world. (The sage is speaking of the ground of things, not of ropes. The lesson gives a plain picture of something like it: a still thing is held from every direction at once, and the pulls from every side add up to a calm that is the sum of them all.)
-- **Heraclitus, fragment 60:** The road up and the road down are one and the same, Heraclitus wrote, in Greece about 2,500 years ago. (In the lesson, an arrow that points east and the arrow that points west lie along one line, and the line is the same line. Opposite directions are one line seen from its two ends.)
-- Science (settled): Forces and velocities add as arrows because each push acts as if the others were not there, and this holds well for ordinary pushes and breaks down only in extreme conditions such as very strong gravity.
-- Science (open): What a direction is, in itself, has no agreed answer. Newton and Leibniz argued about it, and the argument has never been closed.
-- Other view, A physicist who prefers equations to pictures: Splitting a force into parts is only a choice of how to write the numbers. It tells us about the choice, and nothing about the world. Reading a deeper wholeness into a ruler and a table of shares is adding something the sums do not contain.
-- Practice, Find your own arrows (3 min): Stand on both feet and then lift one foot a little off the floor. Notice how many small pulls in your leg, your foot and your middle you can feel, each reaching in a different direction to keep you steady. Breathe slowly. Hold for five breaths and then change feet. You are doing a sum of arrows without counting any.
-- Ask: If one pull can do the job of two, and two the job of one, what do you think is really there?
-- Ask: Which things in your day can you describe as one, and also as many?
-- Ask: If a cart cannot tell how many ropes pull it, who decides how many forces there are?
+- **Mundaka Upanishad, second chapter (2.2.11 in many editions):** The sage says that Brahman, the ground of all, is in front and behind, to the right and to the left, below and above. It spreads in every direction, and it is all this world. (The sage is speaking of the ground of things, not of ropes. The lesson offers a small picture beside it. A thing at rest is held from several directions at once, and its stillness is the sum of all those pulls.)
+- **Heraclitus, fragment 60:** Heraclitus, in Greece about 2,500 years ago, wrote that the road up and the road down are one and the same. (In this lesson an arrow east and an arrow west lie on one line. 'Opposite' directions are the same line described from its two ends.)
+- **Jain teaching of anekantavada, the many-sidedness of truth:** Jain teachers say that a thing has many sides, and that each honest description catches some of them. A description goes wrong when it claims to be the only one. (One push along a handle, or a forward part and a downward part: each description is complete and correct. The mistake is only to use both at once and count the push twice.)
+- Science (settled): Forces and velocities add as arrows because each acts as if the others were absent. This holds for all ordinary cases and gives way only in extremes such as very strong gravity.
+- Science (open): What a direction is has no agreed answer. Newton and Leibniz argued about it, and the argument has never been closed.
+- Other view, Physicists who prefer equations to pictures: Splitting a force into parts is only a choice of how to write numbers down. It tells us about our book-keeping and nothing about the world. They would say that reading wholeness into a ruler and a table of components adds something the sums do not contain.
+- Practice, Find your own arrows (3 min): Stand on both feet near a wall or a chair you can touch. Now lift one foot a little way off the floor. Notice the small pulls in your ankle, your leg and your middle. Each one tugs in a different direction to keep you up. Breathe slowly for five breaths. Then change feet. Your body is adding arrows all the time, and you never counted one of them.
+- Ask: If one pull can do the job of two, and two can do the job of one, what do you think is really there?
+- Ask: Which things in your day can you describe as one thing, and also as many?
+- Ask: A cart moves the same under one rope or two. So who decides how many forces there are?
 
 ## Deep and big questions
-- *deep:* A walk that ends where it began has a displacement of zero, though every step was real. What does the arrow keep, and what does it lose? (hint: Think about what each of two people knows: the one who has the whole walk, and the one who has only the arrow.)
-- *deep:* Why should two pulls add as the diagonal of a box, and not as the plain sum of their sizes? (hint: Think about what each pull does to the cart in its own direction, and what happens when the directions are not the same.)
-- *deep:* One pull can do the job of two, and two can do the job of one. So how many forces are there on the cart? (hint: Try describing the same cart with one rope, two ropes and three ropes, and ask whether the cart itself can tell.)
-- *deep:* A boat, a bridge and a game on a phone use the same rule for adding arrows. Is the rule about boats, forces, or a property of space itself? (hint: Look at what the three have in common: each has a quantity with a size, and a direction to be added in space.)
-- *big:* Which amounts in your own day have a direction, and do any of them fail the arrow test? (hint: Try the wind, the heat from a fire, the weight of your bag, the turn of a key, and ask whether two of each add like arrows.)
-- *big:* A bee and a fisher steer across a current with no numbers. Is steering well a way of understanding the arrow rule, or something less? (hint: Think about what each of them gets right and what each could not do that a person with a slate could.)
-- *deep:* If there was only one thing in the universe, would it have a direction? (hint: Imagine one ball in an empty universe, and try to say which way it is pointing.)
-- *big:* A crowd pulling a heavy cart in slightly different directions still moves it forward. Is a group that disagrees a little still adding, or is it wasting effort? (hint: Look at your table for two ropes at a small angle and a large angle, and ask how much is lost at each.)
-- *deep:* A quantity is a vector only if it passes the arrow test. Could nature have made amounts that have a direction and add in some other way? (hint: Think about the book that you turned in two different orders.)
+- *deep:* A walk that ends where it began has a displacement of zero, though every metre of it was really walked. What does an arrow keep, and what does it throw away? (hint: Compare what two people know: one who has the whole route, and one who has only the arrow.)
+- *deep:* Why should two pulls add as the diagonal of a box, and not as the plain sum of their sizes? (hint: Think about what each pull does to the cart in its own direction during one second.)
+- *deep:* One pull can do the job of two, and two can do the job of one. So how many forces are really acting on the cart? (hint: Describe the same cart with one rope, with two ropes and with three. Ask whether the cart's motion would differ.)
+- *deep:* A boat, a bridge and a phone game all obey the arrow rule. Is the rule about boats and bridges, or about space itself? (hint: Look for what the three share. Then think about why big turns do not obey it.)
+- *big:* Which amounts in your own day have a direction, and do any of them fail the arrow test? (hint: Try the wind, the heat from a tawa, the weight of your bag and the turning of a key. Ask whether two of each would add like arrows.)
+- *big:* A fisher and a bee both steer straight across a current without any numbers. Do they understand the arrow rule, or do they only use it? Is there a difference? (hint: Think about what each gets right, and what a person with a slate could do that they could not, and the other way round.)
+- *deep:* If there were only one thing in the whole universe, could it face a direction, or turn? (hint: Imagine one ball in an empty universe, and try to say which way it is pointing.)
+- *big:* Hundreds of people pull a temple chariot, each in a slightly different direction, and it still rolls forward. When people who do not fully agree pull together, how much is lost and how much is gained? (hint: Look at the table for two equal pulls. Compare a small angle with a large one.)
+- *deep:* Current has a direction and is not a vector. Could nature hold amounts that have a direction and add in some way nobody has yet thought of? (hint: Think about the book you turned in two different orders, and how you found out that turns are different.)
 
 ## Story: Four Fists Upstream
-*A made-up story set at a river mouth on the Tamil coast. Kalai, Mathi and the surveyor Hameeda are imagined. What is real: a kattumaram is a raft-like boat of tied logs used by fishers on the Tamil coast, a fist held out at arm's length covers about 10 degrees of the sky, and a boat that must hold a straight line across a current has to point upstream by an angle that depends on the two speeds.*
+*A made-up story set at a river mouth on the Tamil coast. Kalai, Mathi and the surveyor Hameeda are imagined. What is real: a kattumaram is a raft of tied logs used by fishers on the Tamil coast, a fist held out at arm's length covers about 10 degrees, and a boat that must go straight across a current has to point upstream by an angle that depends on the two speeds.*
 
-The river mouth was quiet at dawn, and the water ran brown and quick towards the sea. Kalai had fished here for forty years. Today she had room in her kattumaram, which was five thick logs tied side by side, so she took a neighbour's child. Mathi, who was nine, sat on the front log with her school slate across her knees and her feet in the water.
+The river mouth was quiet at dawn, and the water ran brown and quick towards the sea. Kalai had fished here for forty years. Today there was room on her kattumaram, five thick logs tied side by side, so she had brought a neighbour's child. Mathi, who was ten, sat on the front log with her school slate on her knees and her feet in the water.
 
-On the far bank stood a row of tall poles where the nets were hung to dry. They were about six hundred metres away across the river. Kalai put her paddle in and pointed the front of the boat. Mathi looked at the poles. Then she looked at where the boat was pointing, and frowned. The front was aimed at a coconut palm far up the river, well to the left of the poles.
+On the far bank stood a row of tall poles where nets were hung to dry. The poles were about six hundred metres away, straight across. Kalai dipped her paddle and swung the front of the boat round. Mathi looked at the poles. Then she looked along the logs, and frowned. The boat was aimed at a coconut palm far up the river, well to the left of the poles.
 
-'Paati,' said Mathi, 'you are pointing at the wrong place.' Kalai said nothing. She paddled in long steady strokes. Mathi watched the palm slide slowly past on her left. The poles ahead did not move left, and they did not move right. They only grew bigger. When the logs bumped the mud, the boat was at the foot of the poles.
+'Kalai paati,' said Mathi, 'you are pointing at the wrong place.'
 
-Mathi sat still. All her life she had thought a boat goes where its nose points. Now she took her slate and drew with her chalk. She drew a short arrow for the river, pointing down the page. She drew a longer arrow for the paddling, pointing up the page and a little to one side. 'Look,' she said. 'The boat does two things at once. The river carries it down and the paddle takes it across. The boat's real path is the arrow that is the sum.'
+Kalai said nothing. She paddled in long, steady strokes. Mathi watched the palm. The boat never got any nearer to it. She watched the poles. They did not slide left, and they did not slide right. They only grew taller. When the logs bumped the mud, the boat was at the foot of the poles.
 
-'I have never counted the river,' said Kalai. She was not unkind. She was curious.
+Mathi sat very still. All her life she had thought a boat goes where its nose points. She took her chalk and drew on the slate. She drew a short arrow for the river, pointing down the slate. From its tip she drew a longer arrow for the paddling, pointing up the slate and off to one side. Then she joined the start to the end.
 
-'How did you know how far up the palm to aim?'
+'Look,' she said. 'The boat does two things at once. The river carries it down. The paddle takes it up and across. Where the boat really goes is the two arrows added.' The line she had drawn went straight across the slate.
 
-Kalai held out her fist at arm's length and set it against the sky. 'Four fists up from the poles on a morning like this. On a fast morning, five. On a slow morning, three. My mother taught me, and she learned it from the river itself.'
+'I have never counted the river,' said Kalai. She was not cross. She was curious.
 
-Mathi held out her own fist. It covered a small piece of sky between her finger and a bird. She did a sum on her slate. The river ran two kilometres in an hour and the boat could go three. She made a triangle with the river's arrow along one side, and found the angle that made the sum point straight across. It came to about forty-two degrees. She counted four fists, each about ten degrees. Her chalk stopped. 'Four fists,' she said. 'Forty-two degrees. Paati, they are the same.'
+'Then how did you know how far upstream to aim?'
 
-'Then your slate and my arm agree,' said Kalai, and laughed so that the boat rocked. 'My mother would have enjoyed that.'
+Kalai held out her fist at the end of her straight arm and laid it against the far bank. 'Four fists up from the poles, on a morning like this. On a fast morning, five. On a slow morning, three. My mother taught me. She said she learned it by missing the poles.'
 
-A woman in a bright orange vest was walking the bank with a small screen in her hand. Her name was Hameeda, and she was making a map of the river for the district. She looked at the kattumaram. 'May I show you something?' she said, and held up the screen. On it were two arrows. One showed where the front of the boat was pointing. The other showed where the boat was really going. They were not the same arrow. 'On a river they never are,' she said.
+Mathi bent over her slate. The river ran two kilometres in an hour, the teacher had said, and a kattumaram could do three. She drew the triangle to scale and turned the paddling arrow until the sum pointed straight across. She laid the corner of her geometry-box protractor on it. 'About forty-two degrees,' she said. She held out her own fist. Her teacher had said a fist at arm's length covers about ten degrees. One, two, three, four. Her chalk stopped.
 
-Mathi looked from the slate to the screen to Kalai's fist. Three ways of knowing, and they had found one answer. 'But what if the river were faster?' she asked.
+'Four fists,' she said. 'Forty-two degrees. Paati, they are the same.'
 
-Kalai's face changed. 'In the floods, I do not cross,' she said. 'When the river runs as fast as I can paddle, I could point the boat straight upstream and only stand still. No number of fists is enough.' She did not say how she knew it. She had learned that day too, from her mother, the day not to go.
+'Then your slate and my arm agree,' said Kalai, and laughed so that the logs rocked. 'My mother would have enjoyed that.'
 
-Mathi drew again. When the river's arrow was as long as the paddling arrow, the triangle would not close. There was no angle at all. She looked at her slate for a while. Then she wiped it with her sleeve and watched the herons wade along the edge of the water.
+A woman in an orange vest was walking along the bank with a small screen in her hand. Her name was Hameeda, and she was mapping the river for the district. She had been watching the crossing. 'May I show you something?' she asked. On her screen were two thin arrows. 'This one is where your boat pointed. This one is where your boat went. The instrument draws both. On a river they are never the same arrow.'
 
-**For the parent:** The boat was never going where it pointed. The path across was the sum of two things that did not agree, and three different ways of knowing found the same answer, including the one that has no numbers.
+Mathi looked from the screen to the slate to Kalai's fist. A machine, a drawing and an arm had found one answer. 'But what if the river were faster?' she asked.
 
-- Ask: Kalai's fist and Mathi's slate gave the same angle. Did Kalai understand the river's arrow, or only use it?
-- Ask: On the flood day, no angle works. What does that tell you about the rule, and about when to trust a skill that has worked for forty years?
+Kalai's face changed. 'In the floods I do not cross,' she said. 'When the river runs as fast as I can paddle, I can point straight upstream and paddle with all my strength, and only stay where I am. No number of fists is enough.' She looked at the water for a moment. 'My mother taught me that day too. The day you do not go.'
+
+Mathi drew once more. She made the river's arrow as long as the paddling arrow. However she turned the paddling arrow, the sum would not point straight across. The best it could do was shrink to nothing. Her slate and the old rule agreed again, and this time the answer was no.
+
+'Which of us knew it first?' asked Mathi. 'Your mother, or the arrows?'
+
+Kalai pushed the boat up onto the mud. 'The river was doing it long before either,' she said. 'Ask your slate what it thinks of that.'
+
+Mathi wiped the slate with her sleeve, and watched the herons wading along the edge of the brown water.
+
+**For the parent:** The boat never went where it pointed. Its path was the sum of two motions that did not agree. An arm, a slate and an instrument each found that sum, and one of them used no numbers at all.
+
+- Ask: Kalai's fist and Mathi's slate gave the same angle. Did Kalai understand the river's arrow, or only use it? What is the difference?
+- Ask: On a flood day no angle works. What does that tell you about a skill that has worked for forty years, and about when to trust it?
 
 ## Games
 ### g1 · Arrow Sum: a card game about adding pulls (25 min)
@@ -662,10 +721,10 @@ Mathi drew again. When the river's arrow was as long as the paddling arrow, the 
 - Look at a washing line with wet clothes. Notice how the line sags in the middle and the angle it makes at each end.
 
 ## Open questions
-- **What is a direction?** Directions are used in every law of motion, but physicists and philosophers disagree on whether they are part of space or only a way of comparing things. Newton and Leibniz argued about it, and later thinkers kept the argument going.
-- **Why does space have three directions?** Nobody has shown why space has three directions to move in, and not two or four. Some theories of the very small suggest extra directions too tiny to notice. None of these ideas has been tested.
-- **Why do forces add by the arrow rule?** The rule works very well for ordinary forces, and the reason is that each force acts as though the others were absent. Why nature behaves this way, and why it does not in very strong gravity, is still being worked on.
-- **Is any direction in the universe special?** The laws of physics seem to work in every direction. Some astronomers have reported faint hints of a preferred direction in the oldest light in the sky. Others find no such thing, and the question has not been settled.
+- **What is a direction?** Every law of motion uses directions. Physicists and philosophers still disagree about whether directions are part of space or only a way of comparing things. The argument between Newton and Leibniz has never been settled.
+- **Why does space have three directions to move in?** Nobody has shown why there are three, and not two or four. Some theories of the very small suggest extra directions curled up too small to notice. None of those ideas has been tested.
+- **Why do forces add by the arrow rule at all?** The rule holds because each force acts as though the others were absent. Why nature behaves this way for ordinary forces, and stops doing so in very strong gravity, is still being worked on.
+- **Is any direction in the universe special?** The laws of physics seem to work the same in every direction. A few astronomers have reported faint hints of a special direction in the oldest light in the sky. Most find none, and better measurements are still being made.
 
 ## Questions to ask kids
 - You walk to the school gate and back home. Where did you end up compared with where you began? What is the distance, and what is the displacement?
@@ -736,3 +795,7 @@ Grip and Glide (sci.forces.L5): Topic-level song
 - Emmy Noether, 'Invariante Variationsprobleme', 1918 CE.
 - Mundaka Upanishad 2.2.11.
 - Heraclitus, fragment 60, as numbered in Diels and Kranz.
+- Simon Stevin, 'De Beghinselen der Weeghconst' (The Principles of the Art of Weighing), 1586.
+- Aryabhata, 'Aryabhatiya', 499 CE, Gola section, on the boat and the bank.
+- William Rowan Hamilton, 'On Quaternions', Proceedings of the Royal Irish Academy, 1844 (discovery of 1843).
+- M. V. Srinivasan and others, 'Honeybee navigation: nature and calibration of the odometer', Science (2000).

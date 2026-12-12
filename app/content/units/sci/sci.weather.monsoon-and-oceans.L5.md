@@ -17,6 +17,10 @@
 
 ## Terms
 - **Monsoon**: A wind that changes direction with the season and brings a rainy season. *e.g.* The wet south-west wind of June to September brings most of India's rain.
+- **South-west monsoon**: The wind and rain of June to September, which brings about three-quarters of India's yearly rain. *e.g.* Kerala gets its first south-west monsoon rain at about the start of June.
+- **North-east monsoon**: The wind and rain of October to December, which brings about half of Tamil Nadu's yearly rain. *e.g.* Chennai and Thanjavur get their heaviest rain in these months.
+- **Water vapour**: Water as a gas, which you cannot see. *e.g.* Rising monsoon air carries water vapour that turns into cloud as it cools.
+- **Deficient**: A monsoon season with less than 90 per cent of the usual rain. *e.g.* The monsoons of 2002 and 2009 were deficient.
 - **Failed monsoon**: A rainy season with much less rain than farms and reservoirs count on. *e.g.* A farmer who sowed after the first rain loses seedlings when the rain stops for weeks.
 - **Drought**: A long time with much less rain than usual. *e.g.* Wells and tanks run low and crops dry in the field.
 - **Famine**: A time when many people cannot get enough food. *e.g.* A failed monsoon plus high grain prices can cause one.
@@ -24,27 +28,28 @@
 - **Trade winds**: Steady winds that blow from east to west near the Equator. *e.g.* Sailors once used them to cross the oceans.
 - **Thermocline**: The layer of sea where the water changes quickly from warm above to cold below. *e.g.* In the Pacific it lies deeper in the west than in the east.
 - **Upwelling**: Cold deep water rising to the surface. *e.g.* Off the coast of Peru, upwelling brings food for the fish.
-- **Anchoveta**: A small silvery fish that lives in huge shoals off Peru. *e.g.* Peru's great fishery catches mostly anchoveta.
-- **Walker circulation**: A great loop of air along the Equator over the Pacific. Air rises over the warm west, flows east high up, and sinks over the cool east. *e.g.* A tray of water warmed at one end and a hand fan can show a very small loop of air.
+- **Anchoveta**: A small silvery fish who lives in huge shoals off Peru. *e.g.* Peru's anchoveta catch is one of the largest fish catches in the world.
+- **Walker circulation**: A great loop of air along the Equator over the Pacific. Air rises over the warm west, flows east high up, and sinks over the cool east. *e.g.* Sambar heated in a pot rises in the middle and sinks at the edges, which is a loop of the same kind.
 - **Air pressure**: How hard the air above pushes on each patch of ground or sea. *e.g.* Pressure is usually high when the air is sinking.
 - **Southern Oscillation**: A see-saw in air pressure between the two ends of the Pacific. When it is high at one end, it is low at the other. *e.g.* Pressure at Tahiti and at Darwin in Australia moves in opposite ways.
 - **Oscillation**: A repeated swing from one state to another and back. *e.g.* A child on a swing is an oscillation.
 - **El Niño**: A time, once every few years, when the trade winds weaken and warm water spreads east across the Pacific. *e.g.* Peru gets floods while Indonesia gets dry.
 - **La Niña**: A time when the trade winds are stronger than usual and the eastern Pacific is cooler. *e.g.* Indonesia gets even more rain, and Peru gets drier.
-- **Neutral year**: A year that is neither El Niño nor La Niña. *e.g.* The warm water sits in the west and the winds blow as usual.
-- **Feedback**: A push that comes back and changes the thing that made it. *e.g.* A weaker wind warms the east, and that weakens the wind more.
-- **Kelvin wave**: A slow, long wave that carries a bulge of warm water along the Equator under the sea surface. *e.g.* It takes months to cross the Pacific and cannot be seen from a ship.
+- **Neutral**: A spell that is neither El Niño nor La Niña. *e.g.* The warm water sits in the west and the winds blow as usual.
+- **Feedback**: A change that comes back round and makes more of itself. *e.g.* A weaker wind warms the east, and that weakens the wind more.
+- **Kelvin wave**: A slow, long wave that carries a bulge of warm water along the Equator under the sea surface. *e.g.* It takes two to three months to cross the Pacific and cannot be seen from a ship.
+- **Recharge**: The idea that the Pacific slowly fills with warm water near the Equator, and an El Niño spills it away. *e.g.* In the recharge idea the ocean's swing is like a tank that fills and empties.
 - **Teleconnection**: A link between the weather in two places far apart, carried by the air or sea in between. *e.g.* A warm patch in the Pacific can change the rain of India.
-- **Northeast monsoon**: The wind and rain of October to December that brings about half of the year's rain to Tamil Nadu. *e.g.* Chennai and Thanjavur get their heaviest rain in these months.
+- **Indian Ocean Dipole**: A see-saw of sea temperature between the western and eastern Indian Ocean. *e.g.* It can cancel or add to the effect of an El Niño on India's rain.
+- **El Niño Modoki**: An El Niño whose warmest water lies in the middle of the Pacific, and not near Peru. *e.g.* The El Niño of 2002 had its warmest water in the middle of the Pacific, and India's monsoon failed.
+- **Active spell**: A run of rainy days in the monsoon. *e.g.* An active spell of a week or two brings the heaviest rain.
+- **Break**: A run of dry days in the middle of the monsoon season. *e.g.* One long break in July can ruin a crop.
+- **Madden-Julian Oscillation**: A slow pulse of cloud and rain that travels east round the tropics every 30 to 60 days. *e.g.* It helps to switch the monsoon's wet and dry spells on and off.
+- **Pleiades**: A small, tight cluster of stars, called Karthigai in Tamil. *e.g.* Farmers in the Andes watch how bright the Pleiades look in late June.
 - **Buoy**: A floating instrument that measures the sea and the air above it. *e.g.* A line of buoys along the Pacific Equator watches the temperature of the water.
 - **Satellite**: A spacecraft that goes round the Earth. *e.g.* Satellites measure how high the sea stands.
 - **Climate model**: A computer program that works out how the air and sea change over months or years. *e.g.* Forecasters ran one to forecast El Niño months before it came.
-- **Pleiades**: A small, tight group of stars that can be seen from India in the winter sky. *e.g.* Farmers in the Andes watch how hazy the Pleiades look in June.
-- **Madden-Julian Oscillation**: A slow pulse of cloud and rain that travels east round the tropics every 30 to 60 days. *e.g.* It helps to switch the monsoon's wet and dry spells on and off.
-- **Indian Ocean Dipole**: A see-saw of sea temperature between the western and eastern Indian Ocean. *e.g.* It can cancel or add to the effect of an El Niño on India's rain.
-- **Fishery**: A place and a way of catching fish for people to eat or sell. *e.g.* The anchoveta fishery of Peru is among the biggest in the world.
-- **Surface layer**: The warm top layer of the sea, warmed by the Sun and mixed by the wind. *e.g.* Trade winds push the surface layer of the Pacific towards Indonesia.
-- **Reflection**: The picture you see when light bounces off a smooth surface, such as a mirror or still water. *e.g.* A jewel in a net shows a small picture of the jewels beside it.
+- **Coral**: A small sea animal who builds a hard skeleton, adding a thin layer each year. *e.g.* The layers of a coral record the sea's temperature year by year.
 - **Tropics**: The warm belt of the Earth on both sides of the Equator. *e.g.* India's south and the Pacific's centre are both in the tropics.
 
 ## Explanations
@@ -306,7 +311,7 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 ## Games
 ### g1 · Two Ends of One Sea: a card game with 12 cards (25 min)
 - **rules:** Shuffle the 12 cards. Put them in one pile with the question side up.; Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.; The reader turns the top card, reads it aloud and keeps the back hidden.; The guesser gives an answer and a reason. They may talk it over for 10 seconds.; The reader reads the back. A good answer earns 1 point. A good reason that matches the idea on the back earns 1 point.; If the answer is wrong, the guesser can still earn the point for a reason that matches. Then the card goes to the discard pile.; The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.; The player with the most points wins. A tie is a shared win. Then talk about which card was hardest.
-- **Printable cards: 12 sea and rain cards (front is the question, back is the answer and the reason):** The thermocline lies deeper in the west than in the east. What does that say about the warm layer? (back: The warm layer is thick in the west and thin in the east, so a small change in the wind acts fast in the east.); It is an El Niño year. Peru's coast has floods. What happens to Indonesia's rain? (back: Indonesia is drier. The rain moved east with the warm water.); What carries a change from the Pacific across the world to India? (back: The air. Great loops of rising and sinking air link the places.); What is a neutral year? (back: A year that is neither El Niño nor La Niña. The warm water sits in the west and the winds blow as usual.); Name two tools that watch the Pacific for an El Niño. (back: Buoys anchored along the Equator, and satellites.); In a La Niña year, what happens off Peru to the cold, food-rich water? (back: More of it rises. The sea there is cooler, and the coast is usually drier.); A fishery in Peru has a poor catch, and the sea is warm at Christmas. Which kind of year is it? (back: An El Niño. Warm water spread east and cold water stopped rising.); A burst of wind far in the west pushes warm water east beneath the surface. What carries it? (back: A Kelvin wave, a slow wave under the sea.); Name one cause of a weak monsoon that is not El Niño. (back: A late start, long breaks in the rain, or the Indian Ocean's own swing.); The Indian Ocean has its own see-saw of sea temperature. What is it called? (back: The Indian Ocean Dipole. It can add to or cancel the effect of an El Niño.); A friend says dry fields at home and floods far away are only chance. What would you check? (back: Many years of records. If dry years here often match floods there, it is a pattern.); A seasonal forecast says 'weaker monsoon likely', but the rain is normal. Was the forecast wrong? (back: One season cannot tell. It gave a chance. Judge it over many seasons.)
+- **Printable cards: 12 sea and rain cards (front is the question, back is the answer and the reason):** The thermocline lies deeper in the west than in the east. What does that say about the warm layer? (back: The warm layer is thick in the west and thin in the east, so a small change in the wind acts fast in the east.); It is an El Niño year. Peru's coast has floods. What happens to Indonesia's rain? (back: Indonesia is drier. The rain moved east with the warm water.); What carries a change from the Pacific across the world to India? (back: The air. Great loops of rising and sinking air link the places.); It is October in an El Niño year. What may happen to the north-east monsoon in Tamil Nadu? (back: It tends to bring extra rain. In 2015 Chennai had some of its heaviest rain in a hundred years, and built-over lakes made the flood worse.); Name two tools that watch the Pacific for an El Niño. (back: Buoys anchored along the Equator, and satellites.); In a La Niña year, what happens off Peru to the cold, food-rich water? (back: More of it rises. The sea there is cooler, and the coast is usually drier.); Farmers in the Andes see the Pleiades look dim in June and plant late. Is that only a belief? (back: No. The sign is real: El Niño years bring a veil of thin cloud and a late, poor rain, so planting late is safe.); A burst of wind far in the west pushes warm water east beneath the surface. What carries it? (back: A Kelvin wave, a slow wave under the sea.); Name one cause of a weak monsoon that is not El Niño. (back: A late start, long breaks in the rain, or the Indian Ocean's own swing.); The Indian Ocean has its own see-saw of sea temperature. What is it called? (back: The Indian Ocean Dipole. It can add to or cancel the effect of an El Niño.); A friend says dry fields at home and floods far away are only chance. What would you check? (back: Many years of records. If dry years here often match floods there, it is a pattern.); A seasonal forecast says 'weaker monsoon likely', but the rain is normal. Was the forecast wrong? (back: One season cannot tell. It gave a chance. Judge it over many seasons.)
 - **Printable score sheet: Score sheet, to copy by hand: one column for each player and 12 rows, one for each card:** For each card, write a tick for a good answer and a tick for a good reason.; At the end, add up each column. The player with the most points wins. A tie is a shared win.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the question on the front and the answer on the back.  
@@ -390,7 +395,7 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 ### a2 · El Niño on the map: where does the rain go? (25 min)
 - **record:** Draw two maps, one for an El Niño year and one for a La Niña year. Use blue marks for wetter places and brown marks for drier places. Draw an arrow for where the warm water goes.
 - **a2s1 (7 min)**  
-  *Parent does:* Draw a simple outline map on two sheets. Mark Peru on the east side of the Pacific, and Indonesia and eastern Australia on the west. Mark India beyond them. Write eight place cards. Use Peru's coast, Indonesia and eastern Australia. Add India in June to September, Tamil Nadu in October to December, and one place of your choice.  
+  *Parent does:* Draw a simple outline map on two sheets. Mark Peru on the east side of the Pacific, and Indonesia and eastern Australia on the west. Mark India beyond them. Write six place cards. Use Peru's coast, Indonesia and eastern Australia. Add India in June to September, Tamil Nadu in October to December, and one place of your choice.  
   *Parent says:* In an El Niño the warm water moves. Which places do you think will get more rain, and which less? Why?  
   *Child mode:* Draw the map twice. Write eight place cards.
   - Note: The map can be rough. The important things are the order of the places across the ocean and the arrow for the warm water.
@@ -400,7 +405,7 @@ Janani put the letter into the notebook, between the page of dry June and the pa
   *Child mode:* Mark each place wetter or drier. Draw the arrow for the warm water.
   - Ask: Which places get more rain in an El Niño year? (good: Peru and Ecuador, where the warm water arrives.; Often Tamil Nadu in October to December.)
   - Ask: Which places get less? (good: Indonesia and eastern Australia.; India's June to September monsoon is often weaker.)
-  - Note: The usual pattern in an El Niño year: wetter for Peru and Ecuador, and often for Tamil Nadu in the northeast monsoon. Drier for Indonesia, eastern Australia and often the summer monsoon of India. These are typical patterns, and every event differs.
+  - Note: The usual pattern in an El Niño year: wetter for Peru and Ecuador, and often for Tamil Nadu in the north-east monsoon. Drier for Indonesia, eastern Australia and often the summer monsoon of India. These are typical patterns, and every event differs.
 - **a2s3 (8 min)**  
   *Parent does:* Now do the second map for a La Niña year. The trade winds are stronger. More warm water is heaped in the west. Mark where you think it is wetter and drier. Compare the two maps and write one sentence about what changed.  
   *Parent says:* In a La Niña the warm water is heaped even more in the west. How should the marks change from the El Niño map?  
@@ -476,8 +481,8 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 6. (mcq) In a La Niña, what happens to the rain in Indonesia?  
    Options: It gets less rain / The rain stays the same / It gets even more rain / It gets no rain at all  
    **Answer:** It gets even more rain. *Why:* In a La Niña, more warm water is heaped in the west, and the rain stays with it.
-7. (count) Imagine the water at the far end of a tray rose from 20 to 23 millimetres. How many millimetres is that?  
-   **Answer:** 3. *Why:* 23 minus 20 is 3 millimetres.
+7. (count) India's usual monsoon rain is about 87 centimetres. Deficient means below 90 per cent of that. Below how many centimetres?  
+   **Answer:** 78. *Why:* 90 per cent of 87 is 0.9 times 87, which is about 78 centimetres.
 8. (write) In your own words, explain how a warm patch of the Pacific can dry a field in India.  
    **Answer:** A good answer says that warm water makes air rise over the middle of the Pacific. The air must sink somewhere else, and some sinks over India's side of the world. Sinking air stops clouds forming, so the monsoon is weaker.. *Why:* Teleconnections work through the air in between.
 9. (mcq) What does the word teleconnection mean?  
@@ -488,11 +493,11 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 11. (mcq) A scientist says El Niño causes every failed monsoon. Which fact shows this is too simple?  
    Options: Every El Niño brings floods to India / El Niño is a Spanish word / Peru has fish / Some failed monsoons came with no El Niño  
    **Answer:** Some failed monsoons came with no El Niño. *Why:* If a monsoon can fail without an El Niño, then El Niño cannot be the only cause.
-12. (mcq) Which monsoon brings the biggest share of Tamil Nadu's yearly rain?  
-   Options: The northeast monsoon, October to December / The summer monsoon, June to September / The winter snow / The spring storms  
-   **Answer:** The northeast monsoon, October to December. *Why:* Tamil Nadu is on the side that gets its heaviest rain from the winds of the northeast monsoon.
-13. (odd) Which is the odd one out, and why? El Niño, La Niña, neutral year, thermocline.  
-   **Answer:** The thermocline. The first three are states of the Pacific, and the thermocline is a layer of the sea.. *Why:* Three describe the state of the ocean and air. The thermocline is a part of the ocean.
+12. (mcq) About how much of Tamil Nadu's yearly rain comes from the north-east monsoon?  
+   Options: About half / Almost none / All of it / About one-tenth  
+   **Answer:** About half. *Why:* Tamil Nadu gets about half of its yearly rain from the north-east monsoon, between October and December.
+13. (truefalse) In an El Niño year, Tamil Nadu's north-east monsoon often brings extra rain.  
+   **Answer:** True. *Why:* True. In El Niño years the north-east monsoon tends to bring extra rain, while the summer monsoon is often weaker.
 14. (perspective) Is a usual year the natural resting state of the Pacific?  
    **Answer:** Answers vary. A strong answer prefers the second view. The heap in the tray stayed only while the breath kept blowing, so the usual year is a balance that something keeps up.. *Why:* Both views describe the same sea. The tray shows that a balance is held by a push.
 15. (write) Name one thing about El Niño that nobody knows yet, and say how people might find out.  
@@ -503,8 +508,8 @@ Janani put the letter into the notebook, between the page of dry June and the pa
    **Answer:** Far below what farms and reservoirs count on. *Why:* A failed monsoon still has some rain. It is far less than usual, so crops and water run short.
 2. (sort) Sort each cause of a weak monsoon as Pacific or other.  
    **Answer:** A late start over Kerala → Other cause; A long break in August → Other cause; Weak trade winds in the Pacific → Pacific cause; A warm patch in the central Pacific → Pacific cause; A slow pulse of cloud every 30 to 60 days → Other cause. *Why:* El Niño is one cause. The timing of the start, breaks and pulses of cloud also matter.
-3. (truefalse) Once an El Niño starts, a failed monsoon in India is certain.  
-   **Answer:** False. *Why:* False. El Niño makes a weak monsoon more likely, and some El Niño years still had good rain.
+3. (truefalse) An El Niño makes a weak monsoon in India more likely, though not certain.  
+   **Answer:** True. *Why:* True. Some El Niño years still had good rain, because other causes also matter.
 4. (mcq) Sinking air over India makes the sky...  
    Options: Clearer and drier / Cloudier and wetter / Stormier / Colder at the ground  
    **Answer:** Clearer and drier. *Why:* Sinking air is squeezed and warms a little, so clouds melt away and rain is less likely.
@@ -524,14 +529,14 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 11. (perspective) What causes India's failed monsoons?  
    **Answer:** Answers vary. No view is marked right. A strong answer suggests comparing many years, with and without each cause, and counting how often a failure follows.. *Why:* Both views have evidence, and scientists still argue about how to share the blame.
 12. (mcq) Why can an El Niño be forecast six months ahead, but not the rain on one day?  
-   Options: The ocean changes slowly, so its patterns last for months / The ocean is bigger than the sky / A day has too little rain / Computers are slower at day forecasts  
+   Options: The ocean is bigger than the sky / A day has too little rain / The ocean changes slowly, so its patterns last for months / Computers are slower at day forecasts  
    **Answer:** The ocean changes slowly, so its patterns last for months. *Why:* Slow patterns can be followed. The detail of one day is lost within about two weeks.
 13. (order) Put these steps of forecasting an El Niño in order.  
    **Answer:** ['Buoys and satellites measure the sea', 'A computer model of sea and air is run', 'Forecasters give a chance of an El Niño months ahead', 'Farmers and governments prepare']. *Why:* Readings come first, then the model, then the forecast, and then people act on it.
 14. (truefalse) The tilt of the Pacific, high in the west and low in the east, would stay even if the trade winds stopped.  
    **Answer:** False. *Why:* False. The tilt is held up by the wind. Like the water in the tray, it slides back when the wind stops.
-15. (odd) Which is the odd one out, and why? Madden-Julian Oscillation, Indian Ocean Dipole, Southern Oscillation, anchoveta.  
-   **Answer:** The anchoveta. It is a fish. The other three are swings or pulses of the air and the sea.. *Why:* The others are patterns of the air and sea that affect rain. The anchoveta is a living being who lives in the cold water.
+15. (truefalse) Scientists agree on what makes the Pacific swing back from El Niño to La Niña.  
+   **Answer:** False. *Why:* False. Some say the ocean swings by its own rhythm, and some say chance bursts of wind set it off. Many think both are partly right.
 ### Testing the link, and open questions (challenge) (challenge, 15 questions)
 1. (mcq) In 10 El Niño years, 7 had a weak monsoon and 3 did not. What can you say?  
    Options: El Niño always causes a weak monsoon / El Niño often goes with a weak monsoon, but not always / El Niño has no link to the monsoon / Ten years is enough to be sure  
@@ -550,8 +555,8 @@ Janani put the letter into the notebook, between the page of dry June and the pa
    **Answer:** A small push can become large because each step strengthens the next. *Why:* In a feedback, the result pushes back on the cause. It can build up, as in El Niño, or hold things steady.
 7. (match) Match each tool with what it does for El Niño.  
    **Answer:** a line of buoys on the Equator → measures the sea's temperature and depth; a satellite → measures how high the sea stands; a computer model of sea and air → uses the readings to forecast months ahead. *Why:* Each tool adds a part of the picture. The forecast needs all three.
-8. (fill) Sinking air stops clouds from ____.  
-   **Answer:** ['forming']. *Why:* Sinking air warms a little, so clouds melt away and rain is less likely.
+8. (write) Explain how a monsoon can be called weak and still bring a flood.  
+   **Answer:** A good answer says that a season's rain is a total over four months and a whole country. Very heavy rain in one place for a few days can come in any kind of year, as in Kerala in 2018.. *Why:* A total hides where and when the rain fell.
 9. (sort) Sort each statement as known or still open.  
    **Answer:** Trade winds heap warm water in the west → Known; How global warming will change El Niño → Still open; A burst of wind can start an El Niño → Known; Whether the swing is an ocean cycle or random wind kicks → Still open; Peru's fish catch can drop in an El Niño → Known. *Why:* The first kinds come from measurements. The open ones are being argued by researchers.
 10. (mcq) A farmer hears that an El Niño has started. Which advice is most honest?  
@@ -565,9 +570,9 @@ Janani put the letter into the notebook, between the page of dry June and the pa
    **Answer:** A good answer says that steady winds hold up the usual tilt of warm water, as breath held the heap in the tray. If the wind stops, the water slides back. So a usual year is a balance that something keeps up.. *Why:* The tray showed that steady wind makes the heap, so the usual state needs a push to stay.
 14. (truefalse) All computer models agree that El Niño will get stronger as the world warms.  
    **Answer:** False. *Why:* False. Some models show stronger events, some show none, and the records are short. Nobody knows yet.
-15. (mcq) The trade winds stop completely for a few weeks. What would you expect?  
-   Options: The warm water would pile up higher in the west / The warm water would slide back east, as in the tray / The sea would turn cold everywhere / The rain would stop all over the world  
-   **Answer:** The warm water would slide back east, as in the tray. *Why:* Without the steady push, the heap is no longer held. The warm water and the rain move east.
+15. (mcq) Which pair names India's two monsoons and when they blow?  
+   Options: North-east, June to September; south-west, October to December / South-west, June to September; north-east, October to December / South-west, January to March; north-east, April to May / Only one, from March to May  
+   **Answer:** South-west, June to September; north-east, October to December. *Why:* The south-west monsoon runs from June to September and the north-east monsoon from October to December.
 
 ## Videos
 - **El Niño and La Niña Explained: How the Pacific Shapes Weather** (Woods Hole Oceanographic Institution, 4 min) id `OHJyJ5OaHio`: To see how the warm and cool phases of the Pacific Ocean change rain around the world. *Check:* Found by search: "El Niño and La Niña Explained: How the Pacific Shapes Weather" by Woods Hole Oceanographic Institution, 3 minutes, 53 seconds. Judged by title, channel and length; the description was not read.
@@ -575,46 +580,41 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 - **Ocean buoys and satellites: how El Niño is watched** (NOAA or a science channel, 4 min) id `to find`: To see the line of buoys along the Pacific Equator and how their readings are used. *Check:* Open the video and check its title and description before using it.
 
 ## Quiz
-1. (mcq) In a usual year, where is the sea warmest along the Pacific Equator?  
-   Options: In the east, near Peru / In the west, near Indonesia / The same all along / Only near India  
-   **Answer:** In the west, near Indonesia. *Why:* Steady trade winds push the warm top layer west, so the west is warm and the east is cooler.
-2. (mcq) What keeps the warm water heaped in the west in a usual year?  
+1. (mcq) What starts India's south-west monsoon each year?  
+   Options: Cold land pulls air away from the sea / The Pacific trade winds blow straight to India / Hot land makes air rise, and wet sea air flows in / The Moon pulls the rain north  
+   **Answer:** Hot land makes air rise, and wet sea air flows in. *Why:* In May the land is far hotter than the seas. Hot air over land rises, and air full of water vapour flows in from the sea to take its place.
+2. (mcq) India's weather office calls a monsoon deficient. What does that mean?  
+   Options: Less than 90 per cent of the usual rain fell / No rain fell all season / The rain came in October / More than 90 per cent fell, but in floods  
+   **Answer:** Less than 90 per cent of the usual rain fell. *Why:* A season is deficient when it brings less than 90 per cent of the usual June to September rain, about 87 centimetres for the whole country. It still brings some rain.
+3. (mcq) What keeps the warm water heaped in the west in a usual year?  
    Options: The Moon's pull at the Equator / Cold rivers flowing into the sea / The monsoon over India / Steady trade winds blowing from east to west  
    **Answer:** Steady trade winds blowing from east to west. *Why:* The winds push the warm surface water along. Like the tray, the heap is held up while the wind keeps blowing.
-3. (mcq) Why is the sea off Peru full of fish in a usual year?  
-   Options: Cold, food-rich water rises from the deep / Warm water brings the fish / Rivers wash fish into the sea / The winds blow fish ashore  
+4. (mcq) Why is the sea off Peru full of fish in a usual year?  
+   Options: Warm water brings the fish / Cold, food-rich water rises from the deep / Rivers wash fish into the sea / The winds blow fish ashore  
    **Answer:** Cold, food-rich water rises from the deep. *Why:* The trade winds push the top layer west, so deeper water rises to fill the place. That water carries the food that tiny sea plants need.
-4. (mcq) In an El Niño the trade winds ease. What happens next to the warm water?  
-   Options: It piles up even higher in the west / It sinks to the sea floor / It spreads east, and the rain moves with it / It flows north to India  
+5. (mcq) In an El Niño the trade winds ease. What happens next to the warm water?  
+   Options: It piles up even higher in the west / It sinks to the sea floor / It flows north to India / It spreads east, and the rain moves with it  
    **Answer:** It spreads east, and the rain moves with it. *Why:* With no steady push, the heap slides back east, like the tray after you stop blowing. The rain follows the warm water.
-5. (mcq) Which pair describes a La Niña?  
-   Options: Weaker trade winds and a warmer east / Stronger winds and a warmer east / No winds at all and a calm sea / Stronger trade winds and a cooler eastern Pacific  
-   **Answer:** Stronger trade winds and a cooler eastern Pacific. *Why:* La Niña is the other way round from El Niño. The winds are stronger, more warm water is heaped in the west, and the east is cooler.
 6. (mcq) A weaker wind warms the east, and the warmer east weakens the wind more. What is this called?  
-   Options: A coincidence of two events / A feedback, where each change strengthens the next / A trade wind / An oscillation with no cause  
+   Options: A coincidence of two events / A trade wind / A feedback, where each change strengthens the next / An oscillation with no cause  
    **Answer:** A feedback, where each change strengthens the next. *Why:* In a feedback, the result pushes back on its cause. Here it turns a small change in the winds into a big event.
 7. (mcq) In an El Niño the rising air moves east over the Pacific. What may happen over India?  
    Options: Some air sinks, which stops clouds forming / More air rises, so rain is certain / The wind blows backwards for a year / Nothing, because the Pacific is too far  
    **Answer:** Some air sinks, which stops clouds forming. *Why:* The loop of air must close. Air that rises in the middle of the Pacific comes down elsewhere, and some of it sinks over India's side of the world.
-8. (truefalse) A warm patch of the Pacific must be near India to change India's rain.  
-   **Answer:** False. *Why:* False. The patch is about 10,000 kilometres away. The link goes through the air in between, which carries the change to India.
-9. (mcq) An El Niño comes, but India's monsoon is good. What is the best explanation?  
-   Options: The Pacific has no link to India / The scientists measured wrongly / Other things, such as the Indian Ocean's own swing, also matter / The trade winds blew backwards  
-   **Answer:** Other things, such as the Indian Ocean's own swing, also matter. *Why:* El Niño is one big cause of a weak monsoon, not the only one. Another cause can cancel it.
-10. (mcq) A monsoon fails in a year with no El Niño. What does it show?  
-   Options: The Pacific caused it anyway / El Niño is one cause of failures, not the only one / Monsoons do not depend on the sea / The year was counted wrongly  
-   **Answer:** El Niño is one cause of failures, not the only one. *Why:* Late starts, long breaks and the Indian Ocean can also cause a weak season. So El Niño alone cannot explain every failure.
-11. (mcq) Why do forecasters give different advice for Tamil Nadu in winter than for the June to September monsoon?  
-   Options: A big share of Tamil Nadu's rain comes in a different season / The sea is cold in winter / Winter is only a rumour / Tamil Nadu has no summer rain  
-   **Answer:** A big share of Tamil Nadu's rain comes in a different season. *Why:* Different seasons have different winds and sources of rain. A forecast must fit the season that brings the rain for that place.
-12. (mcq) Why can one El Niño bring floods to one place and drought to another?  
-   Options: Floods and droughts are the same / Rain is spread out evenly / The ocean has no effect on rain / Each place depends on a different part of the loop  
-   **Answer:** Each place depends on a different part of the loop. *Why:* The warm water moves rain from one part of the loop to another. Some places gain rain, and some lose it.
-13. (mcq) Why can forecasters see an El Niño coming months ahead?  
-   Options: Nobody can, it is always a surprise / The air carries a message from Peru / The warm water moves slowly, and buoys and satellites track it / Computers can count every raindrop  
+8. (mcq) An El Niño comes, but India's monsoon is good. What is the best explanation?  
+   Options: The Pacific has no link to India / Other things, such as the Indian Ocean's own swing, also matter / The scientists measured wrongly / The trade winds blew backwards  
+   **Answer:** Other things, such as the Indian Ocean's own swing, also matter. *Why:* El Niño is one big cause of a weak monsoon, not the only one. In 1997 the warmest water sat near Peru, and a positive Indian Ocean Dipole added rain, so India's monsoon was normal.
+9. (mcq) In El Niño years, what tends to happen to Tamil Nadu's north-east monsoon?  
+   Options: It tends to bring extra rain / It always fails / It stops completely / It starts in June  
+   **Answer:** It tends to bring extra rain. *Why:* In El Niño years the north-east monsoon tends to bring extra rain. The same ocean can dry one place and wet another.
+10. (mcq) In 2018 Kerala had terrible floods, though India's season ended a little below usual. What does this show?  
+   Options: The total was counted wrongly / Floods only come in El Niño years / A below-usual season cannot bring a flood / A season's total can hide very heavy rain in one place  
+   **Answer:** A season's total can hide very heavy rain in one place. *Why:* A season's rain is a total over four months and a whole country. Very heavy rain in one place for a few days can come in any kind of year.
+11. (mcq) Why can forecasters see an El Niño coming months ahead?  
+   Options: Nobody can, it is always a surprise / The warm water moves slowly, and buoys and satellites track it / The air carries a message from Peru / Computers can count every raindrop  
    **Answer:** The warm water moves slowly, and buoys and satellites track it. *Why:* A slow wave under the sea carries warm water east over months. Buoys and satellites watch it, and a computer model uses the readings.
-14. (mcq) Which question about El Niño has no agreed answer yet?  
-   Options: Will global warming change how El Niño behaves? / Does the sea get warmer in an El Niño? / Do trade winds blow from east to west? / Is Peru wetter in an El Niño?  
+12. (mcq) Which question about El Niño has no agreed answer yet?  
+   Options: Does the sea get warmer in an El Niño? / Do trade winds blow from east to west? / Will global warming change how El Niño behaves? / Is Peru wetter in an El Niño?  
    **Answer:** Will global warming change how El Niño behaves?. *Why:* The first three are measured and agreed. How El Niño will change in a warmer world is still open, since models disagree and good records are short.
 
 ## Applications
@@ -653,7 +653,7 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 - What did the farmer in Thanjavur say about the late monsoon? *It is a bit of a drip.*
 - Why do anchoveta swim in big groups? *It is a school of thought.*
 - Why did the Trade Wind Tray need a towel? *Because every good experiment has a bit of a spill-over.*
-- What would you call a cricket spinner who bowls at 2 metres each second? *Kelvin. The ball takes two months to reach the batter.*
+- Why does the Kelvin wave never win a race? *It only jogs, but it still crosses a whole ocean.*
 - What does a farmer say when the monsoon is late? *Let us rain-check the plan.*
 - Why did the weather scientist visit both Tahiti and Darwin? *To see both ends of the see-saw.*
 
@@ -662,6 +662,7 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 - A district normally gets 80 centimetres of rain in the monsoon. This season it got 56 centimetres. What per cent of its normal rain did it get? **70 per cent.**. 56 divided by 80 is 0.7, which is 70 per cent. It got 30 per cent less than usual. (queues `math.fractions.decimals-and-percentages.L5`)
 - Imagine the far end of the tray holds 20 millimetres of water at rest and 23 after blowing. By what per cent did the depth rise? **15 per cent.**. The rise is 23 minus 20, which is 3 millimetres. 3 divided by 20 is 0.15, which is 15 per cent. (queues `math.fractions.decimals-and-percentages.L5`)
 - A tray is 40 centimetres long. A bump takes 5.4 seconds to make three round trips. What is its speed in metres each second? **About 0.44 metres each second.**. One round trip is 80 centimetres. Three round trips are 240 centimetres, which is 2.4 metres. 2.4 divided by 5.4 is about 0.44. (queues `math.fractions.ratio-and-proportion.L5`)
+- India's usual June to September rain is about 87 centimetres. Deficient means under 90 per cent of that. Below how many centimetres is that? **About 78 centimetres.**. 90 per cent is 0.9. 0.9 times 87 is 78.3, so about 78 centimetres. A season one-fifth short gets 0.8 times 87, which is about 70 centimetres. (queues `math.fractions.decimals-and-percentages.L5`)
 
 ## Song
 Which Way Does the Wind Go? (sci.weather.L5): Topic-level song
@@ -679,7 +680,7 @@ Which Way Does the Wind Go? (sci.weather.L5): Topic-level song
 - Which ocean's warm water spreads east in an El Niño? → The Pacific Ocean's.
 - What is upwelling? → Cold deep water rising to the surface.
 - What does El Niño mean in Spanish? → The boy. It was named by fishers who saw warm water at Christmas.
-- Who named El Niño, and why? → Fishers of Peru, who saw warm water arrive around Christmas.
+- What do we call a run of dry days in the middle of the monsoon season? → A break. One long break in July can ruin a crop.
 - What is the Walker circulation? → A great loop of air over the Pacific, rising over the warm west and sinking over the cool east.
 - How many states does the Pacific have in the usual scoring? → Three: El Niño, La Niña and neutral.
 - Why is the tray test only a model? → The real Pacific is held by the Earth's turning and warmed by the Sun, and the water in the tray carries no heat.

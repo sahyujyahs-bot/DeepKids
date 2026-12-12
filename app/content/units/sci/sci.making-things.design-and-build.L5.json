@@ -3,12 +3,12 @@
  "title": "Design and build: why a tube needs a base, and what trees and engineers know about standing up",
  "level": 5,
  "summary": {
-  "text": "A tube rolled from one sheet of paper is strong enough to hold up a steel katori, and yet a light tap knocks it over. Tape the same tube to a wide base and it stands. Why does a base do so much, and what do the roots of a tree have to do with it? In this lesson you follow the engineers' design cycle, from the person who needs a thing to the failed test that makes the next version better. You also see how designers borrow ideas from trees and bamboo, and why every borrowed idea still has to be tested.",
+  "text": "A tube rolled from one sheet of paper is strong enough to hold up a steel katori, and yet a light tap knocks it over. Tape the same tube to a wide base and it stands. Why does a base do so much, and how are the roots of a tree like a base? In this lesson you follow the engineers' design cycle. It runs from the person who needs a thing to the failed test that makes the next version better. You also see how designers borrow ideas from trees and bamboo, and why every borrowed idea still has to be tested.",
   "art": "A paper tube standing on a card base with a small steel katori on top, beside a banyan tree with wide roots."
  },
  "intro": {
   "hook": "Roll a sheet of paper into a tube and stand it on the table. Put a steel katori on top. Now tap the tube lightly. It falls at once. A banyan tree is far taller and carries a huge, heavy crown. Why does the tree stay up in a storm when your tube falls at a tap?",
-  "text": "A tube is a strong shape, and still it will not stay standing. A tree is tall and top-heavy, and it stays up for a hundred years. The difference lies at the bottom, where each one meets the ground. Today you will design a paper stand that must hold a katori without falling. You will test it, find out why it fails, and improve it, as engineers do. You will work out the tilt at which a stand tips over. Then you will meet people who design with living trees.",
+  "text": "A tube is a strong shape, and still it will not stay standing. A tree is tall and top-heavy, and stays up for a hundred years. The difference lies at the bottom, where each one meets the ground. Today you will design a paper stand that must hold a katori without falling. You will test it, find out why it fails, and improve it, as engineers do. You will work out the tilt at which a stand tips over. Then you will meet people who design with living trees.",
   "art": "A child at a table with rolled paper tubes of different heights, a card base, a protractor and a katori."
  },
  "outcomes": [
@@ -16,7 +16,7 @@
   "You will be able to write down what a design must do and what limits it, using numbers.",
   "You will be able to score several ideas against a list of needs, and say how the winner changes when the needs count differently.",
   "You will be able to explain why a rolled tube is stiffer than a flat sheet of the same paper.",
-  "You will be able to use the balance point and the base to work out when a stand tips over, and name two ways to make it steadier.",
+  "You will be able to work out when a stand tips over, and name two ways to make a stand steadier.",
   "You will find out how designers borrow an idea from a living being, and why every copy still has to be tested.",
   "You will be able to give an example of a failed test that led to a better design."
  ],
@@ -47,7 +47,7 @@
   {
    "concept": "Engineers work in a loop called the design cycle: ask, imagine, plan, build, test, improve, and round again",
    "status": "defined",
-   "definition": "The design cycle is the set of steps engineers repeat: find the need, think of ideas, choose and plan one, build a trial version, test it, and improve it. Each test sends the designer back to an earlier step.",
+   "definition": "The design cycle is the set of steps that engineers repeat. They find the need, think of ideas, plan one, build a trial version, test it and improve it. Each test sends the designer back to an earlier step.",
    "description": "An engineer is a person who designs and builds things to solve problems. Engineers rarely get a design right the first time, and they do not expect to. They work round a loop. First they ask what is needed. Then they imagine many ways to meet the need. They choose one and plan it. They build a quick trial version. They test it, and the test shows what is wrong. Then they improve the design and test again. It is called a cycle because the end leads back to the start. A test may show a weak joint, so they go back to the plan. A test may even show that the need was misunderstood, so they go back to the very first question. A good design has usually been round the loop many times.",
    "examples": [
     "A cook perfecting a new sambar tastes, adjusts the tamarind and tastes again. That is a small design cycle.",
@@ -56,7 +56,7 @@
    ],
    "perspectives": [
     {
-     "who": "Schools of engineering and design",
+     "who": "Teachers in engineering colleges such as the Indian Institutes of Technology",
      "explanation": "They teach the cycle as named steps in order, because steps can be taught and checked. Different schools name five, six or seven steps."
     },
     {
@@ -88,7 +88,7 @@
    "definition": "A scoring table lists the ideas down the side and the needs along the top. Each idea gets a mark for each need. The totals show which idea fits the needs best.",
    "description": "The first idea that comes to mind is rarely the best one. So designers sketch many ideas before they build anything. For the paper stand, sketch six. Suppose three of them are a tall thin tube, a tube with a wide base and a cone. Now compare them fairly. Draw a table. Give each idea a mark out of 5 for height, for staying upright and for being easy to make. The thin tube gets 5 for height, 1 for staying upright and 5 for ease. That adds up to 11. The tube with a base gets 5, 4 and 5, which is 14. The cone gets 3, 5 and 5, which is 13. The tube with a base has the highest total. A table stops you from choosing an idea only because it was yours.",
    "examples": [
-    "A family choosing a pressure cooker can mark each one for price, size and how easy the lid is to close.",
+    "A family choosing a steel water filter can mark each one for price, size and how easy it is to clean.",
     "Children choosing a game for the lunch break can mark each game for how many can join and how much space it needs.",
     "A farmer choosing a pump marks each one for price, running cost and how easily it can be repaired nearby."
    ],
@@ -168,7 +168,7 @@
   {
    "concept": "Every object has a balance point, and a heavy load on top lifts that point higher",
    "status": "defined",
-   "definition": "The balance point of an object is the one point where all its weight seems to act. Scientists call it the centre of gravity. Adding a heavy load moves the balance point towards the load.",
+   "definition": "The balance point of an object is the one point where all its weight seems to act. Scientists call it the centre of gravity, because gravity is the pull of the Earth on the object. Adding a heavy load moves the balance point towards the load.",
    "description": "The tube is stiff, yet a tap knocks it over. To see why, find its balance point. Lay a ruler across one finger and slide it until it stays level. The spot above your finger is the ruler's balance point. The whole weight of the ruler acts as if it were gathered there. Every object has such a point. For a plain tube it is in the middle, halfway up. For your tube, that is 15 centimetres above the table. Now set the katori on top. The katori weighs 100 grams and the paper tube only about 5 grams. The balance point of the two together moves almost all the way up to the katori. It is now about 30 centimetres above the table.",
    "examples": [
     "A cricket bat balances on a finger nearer the thick end, because more of the wood is there.",
@@ -192,7 +192,7 @@
    "concept": "A stand falls when its balance point passes beyond the edge of its base. The tilt at which that happens is the tipping angle",
    "status": "defined",
    "definition": "A tilted stand rights itself while a line straight down from its balance point lands inside its base. When the line passes the edge, the stand falls. The tilt at that moment is the tipping angle, measured in degrees.",
-   "description": "Tilt the tube slowly. Imagine a string with a small weight hanging from the balance point. While the string hangs inside the base, the tube rocks back upright when you let go. Tilt further. At one moment the string hangs exactly over the edge of the base. A hair more and the tube goes over. That tilt is the tipping angle. Tilt is measured in degrees. Upright is 0 degrees, and lying flat is 90. The sum uses two lengths. Take half the width of the base and divide by the height of the balance point. For the plain tube that is 3.35 divided by 15, about 0.22. A list of angles turns 0.22 into about 13 degrees. With the katori on top, the balance point is at 30 centimetres. The sum gives 0.11, and the tube falls at only about 6 degrees.",
+   "description": "Tilt the tube slowly. Imagine a string with a small weight hanging from the balance point. While the string hangs inside the base, the tube rocks back upright. At one moment the string hangs exactly over the edge of the base. A hair more and the tube goes over. That tilt is the tipping angle. Tilt is measured in degrees. Upright is 0 degrees, and lying flat is 90. The sum uses two lengths. Take half the width of the base and divide by the height of the balance point. For the plain tube that is 3.35 divided by 15, about 0.22. A list of angles turns 0.22 into about 13 degrees. With the katori on top, the balance point is at 30 centimetres. The sum gives 0.11, and the tube falls at only about 6 degrees.",
    "examples": [
     "A tall steel tumbler tips at a small push. A wide, low vessel of the same weight can be tilted a long way and still rocks back.",
     "A person standing with feet together is easier to push off balance than a person with feet apart.",
@@ -207,7 +207,7 @@
    "concept": "A wider base lets the stand lean much further before it falls: from about 13 degrees to about 27",
    "status": "defined",
    "definition": "Widening the base moves its edge further out. The line down from the balance point then stays inside the base for a bigger tilt, so the tipping angle is larger.",
-   "description": "The sum for the tipping angle shows two ways to make a stand safer. The first is to make the base wider. Tape the same tube to a square of card 15 centimetres across. Half the width is now 7.5 centimetres. The balance point is still 15 centimetres up. Divide 7.5 by 15 and you get 0.5. The list turns that into about 27 degrees. The plain tube fell at 13. The tube is the same tube, and it now leans twice as far before falling. With the katori on top the stand tips at about 14 degrees, where the plain tube tipped at 6. A base can also be made from the tube itself. A grown-up cuts four slits 4 centimetres long at the bottom, and the strips are folded outward as feet. That stand, with no load, tips at about 30 degrees.",
+   "description": "The sum for the tipping angle shows how to make a stand safer. Make the base wider. Tape the same tube to a square of card 15 centimetres across. Half the width is now 7.5 centimetres. The balance point is still 15 centimetres up. Divide 7.5 by 15 and you get 0.5. The list turns that into about 27 degrees. The same tube now leans twice as far before falling. With the katori on top the stand tips at about 14 degrees, where the plain tube tipped at 6. A base can also be made from the tube itself. A grown-up cuts four slits 4 centimetres long at the bottom, and the strips are folded outward as feet. That stand, with no load, tips at about 30 degrees.",
    "examples": [
     "A camera tripod spreads three legs wide for the same reason.",
     "A table fan has a broad, heavy foot so that a tug on its wire does not bring it down.",
@@ -222,7 +222,7 @@
    "concept": "A lower balance point also makes a stand hard to topple: weight at the bottom works even without a wide base",
    "status": "defined",
    "definition": "Lowering the balance point makes the sum for the tipping angle larger, even when the base stays narrow. Weight placed low in a stand does this.",
-   "description": "The second way to make a stand safer is to bring the balance point down. Suppose the stand must fit in a narrow space, so the base cannot be wide. Close the bottom of the plain tube with a card circle and pour in 100 grams of rice. The rice is twenty times as heavy as the paper, and it sits at the very bottom. The balance point drops to about 2.5 centimetres above the table. Now do the sum. Half the width is still 3.35 centimetres. Divide by 2.5 and you get about 1.3. The list gives about 53 degrees. The tube can lean more than halfway to the floor and still swing back. So a designer has two tools for standing up. Widen the base, or lower the weight.",
+   "description": "The second way to make a stand safer is to bring the balance point down. Suppose the stand must fit in a narrow space, so the base cannot be wide. Close the bottom of the plain tube with a card circle and add 100 grams of rice. The rice is twenty times as heavy as the paper, and it sits at the very bottom. The balance point drops to about 2.5 centimetres above the table. Now do the sum. Half the width is still 3.35 centimetres. Divide by 2.5 and you get about 1.3. The list gives about 53 degrees. The tube can lean more than halfway to the floor and still swing back. So a designer has two tools for standing up. Widen the base, or lower the weight.",
    "examples": [
     "A roly-poly toy, the Thanjavur thalaiyatti bommai, has a heavy rounded bottom and comes back upright from almost any tilt.",
     "A boat carries its heaviest cargo low in the hull so that waves do not roll it over.",
@@ -239,7 +239,7 @@
    "definition": "Roots do two jobs that keep a tree standing. They spread the area the tree stands on, and they hold on to the soil so that the tree cannot be lifted or dragged.",
    "description": "A tree is a tall stand with a heavy top, like the tube with the katori. Wind pushes on the crown. What keeps the tree up? Roots, and they do two things. First, they spread. A coconut palm grows thousands of thin roots from the foot of the trunk, reaching out in a wide circle. A banyan lowers roots from the branches, and these thicken into pillars far from the trunk. Mangrove trees at Pichavaram in Tamil Nadu stand in soft mud on arching stilt roots. Each of these makes a wide base. Second, roots grip. They hold the soil as the ropes and pegs of a tent hold the ground. So when the wind lifts one side, the roots on that side pull back.",
    "examples": [
-    "The Great Banyan in the botanic garden at Howrah, near Kolkata, stands on a great many pillar roots that hold up a crown wider than a football field.",
+    "The Great Banyan in the botanic garden at Howrah, near Kolkata, stands on a great many pillar roots. They hold up a crown wider than a football field.",
     "A coconut palm bends a long way in a cyclone and often stays standing.",
     "After a storm, fallen trees often lie with a flat plate of shallow roots torn up on one side."
    ],
@@ -254,7 +254,7 @@
     }
    ],
    "art": "Three trees side by side with their roots shown: a coconut palm with a mat of thin roots, a banyan with pillar roots and a mangrove on stilt roots, each with the width of the base marked.",
-   "context": "This card shows how living trees solve the same problem as the paper stand, and that roots do one job more than a card base does."
+   "context": "This card shows how living trees solve the same problem as the paper stand. Roots do one job more than a card base does."
   },
   {
    "concept": "A thin tube fails by folding at one spot. Rings across the tube prevent this, as the nodes of bamboo do",
@@ -304,8 +304,8 @@
   {
    "concept": "In Meghalaya, people grow bridges from the living roots of fig trees, and each bridge is finished by a later generation",
    "status": "defined",
-   "definition": "A living root bridge is made by guiding the roots of a living rubber fig tree across a stream, over many years, until they are thick enough to walk on.",
-   "description": "Some designers do not copy roots. They work with the tree. In the very rainy hills of Meghalaya, bridges of wood rot within a few years. The Khasi and Jaintia peoples make bridges that do not rot, because they are alive. A rubber fig tree growing on a stream bank puts out roots from its trunk and branches. People lead these young roots across the stream, along a frame of bamboo or a hollowed trunk of areca palm. Year by year the roots lengthen, thicken and join. After 15 years or more the bridge can carry people. It goes on getting stronger for as long as the tree lives. Some bridges are said to be hundreds of years old. The person who starts a bridge knows that others will finish it.",
+   "definition": "A living root bridge is made from the roots of a living rubber fig tree. People guide the roots across a stream for many years, until the roots can be walked on.",
+   "description": "Some designers do not copy roots. They work with the tree. In the very rainy hills of Meghalaya, bridges of wood rot within a few years. The Khasi and Jaintia peoples make bridges that do not rot, because they are alive. A rubber fig tree growing on a stream bank puts out roots from the trunk and branches. People lead these young roots across the stream, along a frame of bamboo or a hollowed trunk of areca palm. Year by year the roots lengthen, thicken and join. After 15 years or more the bridge can carry people. It goes on getting stronger for as long as the tree lives. Some bridges are said to be hundreds of years old. The person who starts a bridge knows that others will finish it.",
    "examples": [
     "At Nongriat village there is a bridge with two decks, one above the other, grown from one tree.",
     "When a root is damaged in a flood, the tree grows new roots, and the bridge mends.",
@@ -328,7 +328,7 @@
    "concept": "To borrow an idea from a living being, designers watch, ask why it works, name the plain idea, and test it in their own material",
    "status": "defined",
    "definition": "Biomimicry is the practice of studying how living beings solve a problem and using the idea in a design. What is copied is the idea, and not the look.",
-   "description": "Taking design ideas from living beings is called biomimicry. The word means copying life. It can be done in four moves. First, watch closely what the living being does. A banyan stands through a storm. Second, ask why it works. The roots reach far out from the trunk. Third, say the idea in plain words that do not mention the tree: spread the base wide. Fourth, try that idea in your own material and test it. A card square under a paper tube looks nothing like a banyan, and it uses the banyan's idea. The same four moves took you from bamboo to tape rings. The third move matters most. A stand shaped and painted like a tree, with a narrow foot, would have copied everything except the idea.",
+   "description": "Taking design ideas from living beings is called biomimicry. The word means copying life. It can be done in four moves. First, watch closely what the living being does. A banyan stands through a storm. Second, ask why it works. The roots reach far out from the trunk. Third, say the idea in plain words that do not mention the tree: spread the base wide. Fourth, try that idea in your own material and test it. A card square under a paper tube looks nothing like a banyan. Yet the card uses the banyan's idea. The same four moves took you from bamboo to tape rings. The third move matters most. A stand shaped and painted like a tree, with a narrow foot, would have copied everything except the idea.",
    "examples": [
     "Watch a mangrove, ask why they stand in soft mud, name the idea of many spread legs, and build stilts under a model house.",
     "The American writer Janine Benyus made the practice widely known, and gave it this name, in a book of 1997.",
@@ -444,7 +444,7 @@
    "perspectives": [
     {
      "who": "Laurie Baker, an architect in Kerala, from the 1960s to the 2000s",
-     "explanation": "Build with what is near, for the climate and the people, at the lowest cost. A building that suits its place needs little energy to keep it comfortable."
+     "explanation": "Build with what is near, for the climate and the people, at the lowest cost. A building that suits its place needs little electricity to keep it comfortable."
     },
     {
      "who": "Supporters of jugaad, such as the writers Navi Radjou, Jaideep Prabhu and Simone Ahuja, in a book of 2012",
@@ -486,13 +486,13 @@
    "claim": "Bridges and buildings can be grown from living trees, and need not always be built from steel and concrete.",
    "who": "The Khasi and Jaintia communities of Meghalaya, and designers such as Ferdinand Ludwig in Germany, who shapes living trees into structures",
    "for": "A grown structure mends itself, grows stronger with age and takes carbon out of the air. The root bridges of Meghalaya have carried people for generations in a climate that destroys timber.",
-   "against": "A living structure takes decades to grow. Its strength is hard to measure and cannot be certified. A storm, a flood or a tree disease can destroy it. Building rules ask for a known safe load.",
+   "against": "A living structure takes decades to grow. Its strength is hard to measure and cannot be certified. A storm, a flood or a disease of the tree can destroy the whole structure. Building rules ask for a known safe load.",
    "status": "minority",
    "context": "This view asks whether designing must always mean building. It is included because communities in India have practised it for centuries."
   },
   {
    "claim": "Quick, inventive fixes with whatever is at hand, called jugaad, are as good a way to invent as formal engineering.",
-   "who": "Writers such as Navi Radjou, Jaideep Prabhu and Simone Ahuja, in a book of 2012",
+   "who": "The authors of the 2012 book Jugaad Innovation, and many who admire quick fixes",
    "for": "Jugaad is fast and cheap, and it meets needs that large companies ignore. A good fix spreads quickly because anyone can copy it.",
    "against": "A fix that is never tested can be unsafe. Some critics add that the word can hide a hard fact. People are often forced to improvise because proper roads, power and services never reached them.",
    "status": "debated",
@@ -562,8 +562,8 @@
   "text": [
    "It had rained all morning in the Khasi Hills, and the stone steps down to the stream at Nongriat were slippery. Arun held tight to his school bag. He was nine. He had come from Coimbatore on a school trip, and he had never seen a forest so green.",
    "At the bottom, a girl was sitting on a root as thick as a bullock's leg. 'I am Daiaphi,' she said. 'I am nine. That is our bridge.'",
-   "Arun looked. A bridge of living roots arched over the stream. It was grey-brown and knotted, thick as a tree trunk in some places and thin as a rope in others. A tree stood at one end, and its roots ran out, over, and down into the soil on the other side. Water ran under it with a steady hush.",
-   "'Who built it?' asked Arun. Daiaphi laughed. 'Nobody built it. It grew.' 'But somebody must have planned it.' 'Somebody planted the tree and guided its roots,' she said. 'My aunt, Kong Rimai, is still guiding them. Come and see.'",
+   "Arun looked. A bridge of living roots arched over the stream. It was grey-brown and knotted, thick as a tree trunk in some places and thin as a rope in others. A tree stood at one end, and her roots ran out, over, and down into the soil on the other side. Water ran under it with a steady hush.",
+   "'Who built it?' asked Arun. Daiaphi laughed. 'Nobody built it. It grew.' 'But somebody must have planned it.' 'Somebody planted the tree and guided her roots,' she said. 'My aunt, Kong Rimai, is still guiding them. Come and see.'",
    "Kong Rimai was kneeling at the far end with a young root in her hands. A frame of split bamboo was tied across the stream, and she was easing the root along it. 'This one will take another ten years to reach the other side,' she said. 'I will not finish it. Someone else will.'",
    "She let him hold the end of the young root. It was cool and damp, and thicker than his wrist. 'Do not pull,' she said. 'Only guide.' He eased it half a finger-width along the bamboo, and felt how slowly a root grows.",
    "Arun thought that was odd. 'Why start something you cannot finish?' 'The people who made this bridge,' she said, 'did not finish it either. We walk on what they began. Somebody will walk on what we begin.'",
@@ -605,9 +605,9 @@
   "three": {
    "who_am_i": "You stay upright because of your feet, the floor, and the pull of the Earth on your balance point. Lift one foot and your whole body shifts to bring that point back over the other. So the standing you call yours is shared with the ground under you.",
    "what_is_life": "A tree stands with the soil, and the soil is held together by the tree's roots. Each keeps the other in place. Living beings do not stand in the world as a katori stands on a shelf. They and their surroundings hold each other up.",
-   "what_is_this_world": "A tube and its base, a tree and the soil, a root bridge and the hill: in each case what looked like one thing standing alone turned out to be two things standing together. The more closely you look at any standing thing, the more you find holding it up."
+   "what_is_this_world": "Think of a tube and its base, a tree and the soil, a root bridge and the hill. Each time, what looked like one thing standing alone turned out to be two things standing together. The more closely you look at any standing thing, the more you find holding it up."
   },
-  "thread": "The test showed that a tube stands or falls according to what is under it. Roots showed the same for a tree, and the bridge at Nongriat showed it for a tree, a hill and many people together. So 'standing alone' is something we say, and never quite what we find. Many sages taught that no thing exists by itself. The Upanishads say that everything rests on one ground, which they call consciousness. Engineers need only geometry for their sums, and their view is given here as well.",
+  "thread": "In the test, the base decided whether the tube stood. Roots showed the same for a tree. The bridge at Nongriat showed the same for a tree, a hill and many people together. So 'standing alone' is something we say, and never quite what we find. Many sages taught that no thing exists by itself. The Upanishads say that everything rests on one ground, which they call consciousness. Engineers need only geometry for their sums, and their view is given here as well.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.12",
@@ -616,7 +616,7 @@
    },
    {
     "source": "Bhagavad Gita 15.1",
-    "teaching": "The Gita speaks of an ashvattha tree, a fig, that has its roots above and its branches below.",
+    "teaching": "The Gita speaks of an ashvattha tree, a fig, with roots above and branches below.",
     "link": "Many readers take this as a picture of a world rooted in a source that cannot be seen. The lesson's trees are held from below. The verse turns the picture over and asks what holds the whole."
    },
    {

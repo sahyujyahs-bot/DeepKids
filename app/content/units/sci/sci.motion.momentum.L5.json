@@ -25,7 +25,7 @@
    "concept": "A conserved amount can move from place to place, and the total stays the same",
    "status": "defined",
    "definition": "An amount is conserved when it can pass from one thing to another, or change its form, while the total never changes. A ledger is an account book in which such a total is kept.",
-   "description": "At closing time a shopkeeper counts the money in her drawer. The count is forty rupees short. She does not think the money has stopped existing. She asks where it went. Twenty rupees are in the credit book, ten went as bus fare, and a ten rupee coin has rolled under the shelf. Her account book, called a ledger, balances again. Nature keeps a few amounts in the same way. They pass from one thing to another, and the total stays the same. Scientists call such an amount conserved. When a conserved total seems to change, some place has been left out of the count. This lesson calls each such place a pocket. The first job is always to decide what is inside the account.",
+   "description": "At closing time a shopkeeper counts the money in her drawer. The count is forty rupees short. She is sure the money still exists somewhere. She asks where it went. Twenty rupees are in the credit book, ten went as bus fare, and a ten rupee coin has rolled under the shelf. Her account book, called a ledger, balances again. Nature keeps a few amounts in the same way. They pass from one thing to another, and the total stays the same. Scientists call such an amount conserved. When a conserved total seems to change, some place has been left out of the count. This lesson calls each such place a pocket. The first job is always to decide what is inside the account.",
    "examples": [
     "Pour water from a full bucket into an empty one. The water has moved, and the total amount of water is unchanged.",
     "Rub a balloon on dry hair. The balloon gains some electric charge, and the hair loses exactly as much.",
@@ -326,7 +326,7 @@
   {
    "concept": "Symmetry: some changes leave a thing exactly as it was",
    "status": "defined",
-   "definition": "A thing has a sameness, called a symmetry, when you can do something to it and it looks or works exactly as before. The laws of nature seem to be the same at every place, at every time and facing every direction.",
+   "definition": "Turn a square a quarter turn and it looks as it did before. A thing that can be changed in some way and still look or work the same has a symmetry, or sameness. The laws of nature seem to be the same at every place, at every time and facing every direction.",
    "description": "The next two cards explain why the ledgers balance. Begin with a kolam. Many kolams drawn at a doorstep look exactly the same after a quarter turn. Close your eyes while a friend turns the page a quarter turn or leaves it alone, and you cannot tell which she did. A change that leaves a thing as it was is called a symmetry, or a sameness. The laws of nature have samenesses too. Do an experiment in Madurai, then move the whole of it to Mysuru, and it gives the same result. Do it on Monday and again on Friday, and it gives the same result. Turn the table to face north or east, and the result is the same again.",
    "examples": [
     "A square has four turns that leave it unchanged, and a circle has endlessly many.",
@@ -341,7 +341,7 @@
   {
    "concept": "Noether's discovery: each sameness in nature's laws gives one conserved amount",
    "status": "defined",
-   "definition": "Noether's theorem says that every smooth symmetry of the laws of nature gives a conservation law. Sameness of place gives momentum. Sameness in time gives energy. Sameness of direction gives angular momentum.",
+   "definition": "Noether's theorem links each symmetry of nature's laws to a conservation law. Sameness of place gives momentum. Sameness in time gives energy. Sameness of direction gives angular momentum.",
    "description": "In 1918 the German mathematician Emmy Noether proved that the samenesses and the ledgers are tied together. A thrown ball shows the idea. The ball's sideways speed stays steady. Its up-and-down speed keeps changing. Why the difference? Moving sideways, the ball finds every place the same as the last. Nothing marks one spot out, so nothing changes its sideways momentum. Up and down are different. The Earth is below, so a higher place is not the same as a lower one. Vertical momentum is not conserved for the ball alone. Noether proved this for every case. Where the laws are the same from place to place, momentum is conserved. Where they are the same from moment to moment, energy is conserved. Where no direction is special, angular momentum is conserved.",
    "examples": [
     "A puck sliding across smooth ice keeps its momentum, because the ice is the same at every point.",
@@ -606,7 +606,7 @@
     "status": "settled"
    },
    {
-    "text": "The total energy of the whole universe may be zero, with the energy of matter balanced by the negative energy of gravity. It is not agreed that the total can be defined.",
+    "text": "The total energy of the whole universe may be zero. The energy of matter would then be balanced by the negative energy of gravity. Physicists do not agree that such a total can be defined.",
     "status": "debated"
    }
   ],

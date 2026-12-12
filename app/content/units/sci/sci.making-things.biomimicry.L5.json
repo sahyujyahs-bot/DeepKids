@@ -3,553 +3,728 @@
  "title": "Inventions copied from nature: six-legged robots, swimming robots and spider silk",
  "level": 5,
  "summary": {
-  "text": "A robot with wheels gets stuck on rubble, while a cockroach runs straight over it. A spider spins a thread as strong as steel from a drop of liquid, with no heat and no factory. How do engineers learn from living beings like these, and what do they have to work out for themselves? In this lesson you test why three feet keep a stand firm on any floor. You follow robots that walk like insects and swim like fish. You read the story of spider silk, from a thread in a web to a thread made in a laboratory. Along the way you ask whether nature is really a great engineer, and who deserves the credit.",
-  "art": "A six-legged robot walking over rubble beside a cockroach, with a golden orb spider's web in the background."
+  "text": "A robot on wheels gets stuck in rubble, and a cockroach runs straight over it. A spider spins a thread as strong as steel wire from a drop of liquid, with no heat and no factory. What can engineers learn from living beings like these, and what must they still work out for themselves? In this lesson you test why three feet stand firm on any floor, then follow robots that walk like insects and swim like fish, and the long effort to copy spider silk. On the way you ask whether nature is really a great engineer, and who deserves the credit.",
+  "art": "A six-legged robot walking over rubble beside a cockroach, with a golden orb-weaving spider's web in the background."
  },
  "intro": {
-  "hook": "A toy car with wheels cannot climb over a pencil. A cockroach does it without slowing. What does a cockroach have that a wheel does not?",
-  "text": "A wheel is a very good invention on a smooth road. On broken ground, a wheel gets stuck, and legs do not. Engineers who build robots for rubble and for rough hills looked at insects. Biologists had already found a pattern in how six legs walk. Today you will test that pattern with a stand made of card and straws, and see why three feet are special. Then you will follow robots that swim like fish, and meet spider silk, a thread that is strong, light and made without heat. You will also ask who really did the designing.",
-  "art": "A child with a card stand on a table, a coin under one leg, and drawings of a cockroach, a fish and a spider on the page."
+  "hook": "Roll a toy car at a pencil lying on the floor. The car stops dead. A cockroach crossing the same pencil does not even slow down. What does a cockroach have that a wheel does not?",
+  "text": "A wheel is a fine invention for a smooth road. On broken ground a wheel sticks, and legs keep going. So engineers who build robots for rubble and hillsides began to watch insects closely. Today you will test one thing the insects led them to, using card and drinking straws. Then you will meet robots that swim like fish, and a spider's thread that no factory has yet matched. All through, keep one question in mind. When a person copies a living being, what exactly is being copied?",
+  "art": "A child with two small card stands on a table, a folded paper under one leg, and sketches of a cockroach, a fish and a spider on a page."
  },
  "outcomes": [
-  "I can explain why three feet on the ground keep a stand firm, and why four feet can rock.",
-  "I can describe how an insect walks on six legs and how a robot copies it.",
-  "I can use the idea that a bigger body is weaker for its weight to say why tiny robots and big robots need different designs.",
-  "I can describe how fish swim, and how a robot fish copies the way a fish bends.",
-  "I can give three facts about spider silk and say why it is hard to make in a factory.",
-  "I can say why nature's solutions are not always the best ones for people.",
-  "I can name some of the people who did the designing, and say what the living beings gave them."
+  "You will be able to explain what it means to copy an idea from a living being, and why engineers copy what a body does and not how it looks.",
+  "You will be able to show why a stand on three feet never rocks, and why a stand on four feet can.",
+  "You will be able to describe how an insect walks on six legs, and how a simple robot uses the same pattern.",
+  "You will be able to explain why a body that is made bigger becomes weaker for its weight, and what that means for robots.",
+  "You will be able to describe three ways fish swim, and how a soft robot fish copies one of them.",
+  "You will be able to give three facts about spider silk and explain why factories find it so hard to make.",
+  "You will find out how living designs come about with no designer, and why they are not always the best possible.",
+  "You will be able to name people who did the designing and testing, and say what they owe to the living beings they studied."
  ],
  "explanations": [
   {
-   "concept": "Wheels fail on rough ground, so engineers look at legs",
+   "concept": "Biomimicry means borrowing an idea from a living being, and the useful thing to copy is what the body does",
    "status": "defined",
-   "definition": "A wheel can roll over a step only if the step is lower than about the wheel's own radius. A leg can lift a body over something much higher.",
-   "description": "Roll a toy car at a pencil lying on the floor. The wheel stops, because the pencil is higher than the wheel's radius. Wheels are fast and cheap on smooth floors and roads. After an earthquake, such as the one in Bhuj in 2001 CE, or after a landslide, the ground is a heap of stone and broken concrete. Wheels are no use there. A leg can reach over a gap, step onto one stone and then another. Legs also work on soft sand, steep slopes and narrow ledges. The price is that legs are harder to build and to control than wheels. So for rough ground, engineers look for living beings that walk well, and the insects were among the first they studied.",
+   "definition": "Biomimicry is the practice of studying how a living being solves a problem and using that idea in something people make.",
+   "description": "Living beings face the problems engineers face. They must hold on, stay dry, move over rough ground and build shelters. Each kind of living being has ways of doing these things that have been tried over a very long time. Biomimicry means studying one of those ways and using the idea in a made thing. The word joins the Greek for 'life' and 'to imitate'. One warning comes first. A robot that merely looks like a beetle is a toy. Engineers want to copy what the beetle's body does: how the legs share the weight, and how they spring back. To find that out, someone has to watch, measure and test for years. So every borrowed idea has two sources, the living being and the people who studied that being.",
    "examples": [
-    "A toy car stops at a pencil, and a beetle walks over it.",
-    "Rescue workers after an earthquake must cross broken ground that no car can drive over.",
-    "A goat climbs a steep Himalayan slope where a wheeled cart cannot go.",
-    "A rover on Mars, with wheels, can get stuck in soft sand, and engineers have to plan its route with care."
-   ],
-   "perspectives": [],
-   "one_view": "That wheels do best on smooth ground and legs on rough ground is measured and agreed. Why no large animal has wheels is taken up in a later card.",
-   "art": "A wheeled toy car stopped by a pencil on the floor, and a beetle walking over the same pencil, with a rubble heap behind them.",
-   "context": "This card sets the problem that six-legged robots try to solve: moving over ground that wheels cannot cross."
-  },
-  {
-   "concept": "An insect walks on two sets of three legs, so three feet are always on the ground",
-   "status": "defined",
-   "definition": "In the alternating tripod gait, an insect lifts three legs together: two on one side and one on the other. The other three stay on the ground. The three on the ground form a triangle that holds the body.",
-   "description": "Think of a three-legged stool. It does not rock, even on an uneven floor, because three points always lie in one flat plane. A cockroach has six legs, and she moves them in two groups. The front and back legs on one side and the middle leg on the other side swing forward while the other three push. Then the groups swap. At every moment, three feet are on the ground, in a triangle, and the body is held steady. This lets a cockroach run very fast. An American cockroach can run at about 50 times her own body length every second. A sprinter running 10 metres each second manages about 6 body lengths each second.",
-   "examples": [
-    "A camera tripod stands firm on uneven ground, because three legs never rock.",
-    "A three-legged stool in a village kitchen sits well on a rough floor.",
-    "Many ants and beetles also walk with an alternating tripod.",
-    "A four-legged table on an uneven floor rocks, unless its legs are exactly even."
-   ],
-   "perspectives": [],
-   "one_view": "The alternating tripod is a measured pattern of many insects. Not every insect uses it at every speed.",
-   "art": "A cockroach seen from above with three feet shaded on the ground forming a triangle, and the other three in the air, in two pictures.",
-   "context": "This card gives the pattern in an insect's legs, and links it to the stable triangle of three feet."
-  },
-  {
-   "concept": "A robot with springy legs and a simple clock can copy the insect without copying her brain",
-   "status": "defined",
-   "definition": "Springy legs store and return energy. Part of the steadying in a fast run is done by the legs themselves, within about a hundredth of a second, before the nerves can answer.",
-   "description": "In the early 2000s, teams of engineers built a robot called RHex, with six curved, springy legs and one motor for each leg. A clock turns the legs in two groups of three, as in the insect's tripod. The robot has no plan for each step. It simply turns its springy legs, and the legs flex over the ground and bounce. It crosses sand, mud and rubble where wheeled robots stop. Biologists led by Robert Full at the University of California studied cockroach running. They found that a running cockroach is steadied in part by the springiness of her legs. The legs respond to a bump faster than the nerves can. A robot can use a spring where an animal uses her body.",
-   "examples": [
-    "A child's pogo stick bounces over bumps without any decision.",
-    "A bicycle tyre soaks up a small bump on a road before the rider notices.",
-    "Your own leg tendons spring back as you run, as the lesson on running in sport showed.",
-    "The curved legs of a hiking pole absorb shock on a rocky trail."
+    "A sewing needle with an eye, a boat shaped like a fish and a thatched roof laid like feathers are very old borrowings.",
+    "A drone painted like a dragonfly flies no better for the paint. A drone whose wings flex as a dragonfly's do may.",
+    "An aeroplane wing is curved like a bird's wing, and it does not flap. The makers kept the idea that worked for them."
    ],
    "perspectives": [
     {
-     "who": "Robert Full and colleagues, University of California, Berkeley",
-     "explanation": "Part of the control of running is done by the body itself. Spring-like leg joints give a quick response to bumps, before the nerves can act. This lets a running animal stay steady with less to think about."
+     "who": "Otto Schmitt, an American engineer, in the 1950s",
+     "explanation": "He copied how a nerve in a squid carries signals to build an electronic circuit. He named the approach 'biomimetics' and treated it as a branch of engineering."
     },
     {
-     "who": "Robotics engineers who built RHex, from about 2001",
-     "explanation": "A simple, clock-timed pattern, with springy legs, can cross rough ground without a complex plan for each step. The simple design is cheaper and more robust than one that senses every stone."
+     "who": "Janine Benyus, an American science writer, in her 1997 book Biomimicry",
+     "explanation": "She made the word 'biomimicry' widely known. She asks designers to copy not only shapes but the way living beings make things without poison or waste."
     }
    ],
-   "art": "A robot with six C-shaped springy legs crossing sand, beside a drawing of the same two tripod groups in different colours.",
-   "context": "This card shows how engineers copied the idea of the insect's walk, and not the insect's body."
+   "art": "Two robots beside a real beetle: one painted to look like a beetle and standing still, the other plain but walking with the beetle's leg pattern.",
+   "context": "This card says what biomimicry is, and which part of a living being is worth copying."
   },
   {
-   "concept": "A bigger body is weaker for its weight, so tiny robots and big robots cannot share one design",
+   "concept": "Wheels fail on rough ground, so engineers who need to cross rubble study legs",
    "status": "defined",
-   "definition": "When a body gets longer in every direction, its weight grows with the cube of its length. The strength of its legs grows only with the square. So bigger bodies are weaker for their weight.",
-   "description": "Take a cube 1 centimetre on each side. Make a second cube 2 centimetres on each side. The second cube holds 8 times as much material, so it weighs 8 times as much. But its cross-section, which decides how much load a leg can hold, is only 4 times as large. So the bigger cube is half as strong for its weight. A body 10 times longer is 10 times weaker for its weight. This is why an ant can lift things many times her own weight and an elephant needs thick, pillar-like legs. It is also why a robot as small as an insect and a robot as large as a dog need different designs. You cannot simply scale one up or down.",
+   "definition": "A wheel can roll over a bump only if the bump is lower than about half the height of the wheel. A leg can lift a body over something much taller.",
+   "description": "Roll a toy car at a pencil. The pencil stands higher than the middle of the small wheel. So the wheel cannot climb. The wheel can only push against the pencil, and the car stops. A wheel rolls over a bump only when the bump is lower than the wheel's middle. Roads were invented so that wheels would never meet such steps. Many places have no roads. After the Bhuj earthquake of 2001, rescuers faced heaps of broken concrete with people trapped beneath. No wheeled machine could enter the gaps. A leg works differently. A leg lifts, reaches across a gap and sets a foot down on the next firm spot. Legs manage sand, mud, stairs and scree. The cost is that legs are much harder to build and to control than wheels.",
    "examples": [
-    "A weaver ant carries a leaf bigger than her own head, while a person cannot carry a hundred times their own weight.",
-    "An elephant's legs are thick pillars, while a mosquito's legs are thin threads.",
-    "A small model bridge made of matchsticks can look strong, though the real bridge would break if it were built the same way and scaled up.",
-    "A flea jumps many times her own height, while a person cannot."
+    "A goat crosses a Himalayan slope of loose stones where no cart can go.",
+    "Wheeled rovers on Mars have become stuck in soft sand, and their drivers plan each route with great care.",
+    "A person in a wheelchair is stopped by one step that a walker hardly notices, which is why ramps matter."
    ],
    "perspectives": [],
-   "one_view": "This scaling rule is a result of geometry, and nobody disputes it. Real animals also change their shapes as they get bigger.",
-   "art": "Two cubes, 1 and 2 centimetres, with labels weight 1 and 8 and leg cross-section 1 and 4, and an ant beside an elephant.",
-   "context": "This card says why copying an insect at another size needs new work, and prepares for robots of many sizes."
+   "one_view": "That wheels suit smooth ground and legs suit rough ground is measured and agreed. Why no large animal has wheels is a separate question taken up in its own card.",
+   "art": "A toy car stopped by a pencil, a beetle walking over the same pencil, and a heap of rubble behind them.",
+   "context": "This card sets the problem that walking robots try to solve."
   },
   {
-   "concept": "Many simple robots can build and work together, as termites and ants do, and no robot holds the whole plan",
+   "concept": "Three feet always stand firm, and four feet can rock",
+   "status": "defined",
+   "definition": "Any three points lie together on one flat surface. Four points usually do not. So a stand on three feet touches the ground with all its feet, on any ground.",
+   "description": "The first thing a walker must do is not fall over. Put a three-legged stool on a rough floor. All three feet touch, and the stool does not rock. Put a four-legged chair on the same floor. Often one foot hangs in the air, and the chair tips from one pair of feet to the other. The reason is a rule about points. Take any three points you like. One flat sheet can always be laid to touch all three. A fourth point touches the sheet only by luck. A rough floor gives no such luck. Notice whose rule this is. It is not a fact about stools or about floors. It is a fact about points and flat surfaces, true everywhere.",
+   "examples": [
+    "In the Wobble Test, a folded paper under one leg should make the four-legged stand rock, and should only tilt the three-legged stand.",
+    "A camera tripod stands steady on a hillside.",
+    "A potter's small three-legged stool, and the three stones of a village hearth that hold a pot, use the same rule.",
+    "A restaurant table with four legs often needs folded paper under one of them."
+   ],
+   "perspectives": [],
+   "one_view": "This is a result of geometry, known since at least the time of Euclid about 2,300 years ago. Nobody disputes it.",
+   "art": "A three-legged stool with all feet touching a bumpy floor, beside a four-legged chair with one foot in the air, and a flat sheet resting on three dots.",
+   "context": "This card gives the result of the Wobble Test: three points of support never rock."
+  },
+  {
+   "concept": "An insect walks on two sets of three legs, so a steady triangle of feet is always on the ground",
+   "status": "defined",
+   "definition": "A gait is a pattern of leg movements used for walking or running. In the alternating tripod gait, an insect moves three legs together while standing on the other three.",
+   "description": "A cockroach has six legs, three on each side. When she runs, she does not move them one at a time. The front and back legs of the left side move together with the middle leg of the right side. Those three swing forward while the other three stand and push. Then the two sets swap. Each set of three feet makes a triangle on the ground, with the body's weight above it. So at every instant she is standing on a tripod, even at full speed. An American cockroach can cover about 50 times her own body length every second. A champion sprinter covers about 6 body lengths a second. Ants and many beetles walk the same way.",
+   "examples": [
+    "Slow-motion film shows the three feet of each set touching down almost together.",
+    "When walking very slowly, or carrying a load, many insects keep four or five feet down. The tripod is their running pattern.",
+    "A spider has eight legs and uses two sets of four in a similar way."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who filmed walking insects, such as George Hughes in 1952 and Donald Wilson in 1966",
+     "explanation": "They described the alternating tripod as the standard pattern of a fast insect and worked out how nerves could produce it."
+    },
+    {
+     "who": "Robert Full and Michael Tu, University of California, Berkeley, 1991",
+     "explanation": "They measured running cockroaches on a plate that records forces. At top speed the American cockroach rears up and runs on her two back legs alone. So the tripod is common, and not the only pattern."
+    }
+   ],
+   "art": "A cockroach seen from above in two pictures, with three feet shaded on the ground forming a triangle in each and the other three lifted.",
+   "context": "This card shows how an insect's six legs keep a three-point stand on the ground while running."
+  },
+  {
+   "concept": "A robot with six springy legs and a simple timer can cross rubble without planning any step",
+   "status": "defined",
+   "definition": "A springy leg bends when it meets a bump and then pushes back. That steadies the body in about a hundredth of a second, with no signal sent or received.",
+   "description": "How does a running cockroach stay upright on ground she cannot see clearly? Robert Full's group made cockroaches run over rough blocks. They found that her legs behave like springs. A bump bends a leg, and the leg pushes back by itself. This happens faster than any nerve signal could travel. Part of her balance is in the build of her legs. Engineers took the idea. In 2001 Uluç Saranlı, Martin Buehler and Daniel Koditschek built RHex, a robot the size of a shoebox. RHex has six curved, springy legs and one motor for each. A timer turns the legs in two sets of three. The robot does not look at the ground or choose where to step. RHex has crossed sand, mud, railway tracks and stairs.",
+   "examples": [
+    "A bicycle tyre soaks up a small stone before the rider has noticed it.",
+    "The long tendon above your heel stretches and springs back at each running step, and returns some of the energy.",
+    "Later versions of RHex could swim and climb, by changing only the timing of the legs."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Full and colleagues, Berkeley",
+     "explanation": "A fast runner cannot wait for its brain. The springiness of the legs does the first, fastest part of the steadying. They call this the body's own 'preflex'."
+    },
+    {
+     "who": "Engineers who build walking robots with many sensors and computers",
+     "explanation": "A robot that sees and plans each step can place a foot exactly, climb a ladder or open a door. They argue that the best robots will need both springy bodies and careful planning."
+    }
+   ],
+   "art": "A robot with six C-shaped springy legs crossing sand, with the two sets of three legs drawn in two colours.",
+   "context": "This card shows engineers copying the idea in an insect's legs, and not the insect's shape or brain."
+  },
+  {
+   "concept": "Make a body bigger and it becomes weaker for its weight, so a small design cannot simply be enlarged",
+   "status": "defined",
+   "definition": "When a body is made twice as long, wide and tall, its weight becomes 8 times as great. The strength of its legs, which depends on how thick they are across, becomes only 4 times as great.",
+   "description": "If six springy legs work so well, why not build a six-legged robot as big as a bus? Take a cube of wood 1 centimetre along each edge. Now take a cube 2 centimetres along each edge. The big cube holds 8 of the small ones, so it weighs 8 times as much. Stand each cube on a wooden leg. How much a leg can carry depends on the area of its cut end. The bigger leg's end is 2 by 2, which is 4 times the area. So the weight grew 8 times and the strength only 4 times. The bigger body is half as strong for its weight. This is why an ant has thread-thin legs and an elephant has pillars.",
+   "examples": [
+    "A weaver ant carries a load many times her own weight. A person can carry about their own weight, and an elephant much less than hers.",
+    "A matchstick model of a bridge can be strong, and the same design built in full size from wood would break.",
+    "The insect-sized RoboBee and the dog-sized walking robots share almost nothing in their design."
+   ],
+   "perspectives": [
+    {
+     "who": "Galileo Galilei, in his book Two New Sciences, 1638",
+     "explanation": "He showed that the bones of a giant would have to be far thicker in proportion than a person's, or they would break under the giant's own weight."
+    },
+    {
+     "who": "J. B. S. Haldane, in his 1926 essay 'On Being the Right Size'",
+     "explanation": "He explained why every animal has a size that suits its design. Haldane later moved to India, became an Indian citizen and worked in Kolkata and Bhubaneswar."
+    }
+   ],
+   "art": "Two cubes, 1 and 2 centimetres, labelled 'weight 1' and 'weight 8', each on a leg whose cut end is labelled 'area 1' and 'area 4', with an ant beside an elephant.",
+   "context": "This card explains why copying a living design at a different size needs fresh work."
+  },
+  {
+   "concept": "Termites build a mound with no one in charge, and small robots have been taught to build the same way",
    "status": "idea",
-   "definition": "A swarm is a group of many simple robots, each of which senses only what is near and follows simple rules. The group does something that no single robot plans.",
-   "description": "A termite mound can be higher than a person and is built by workers who are each no bigger than a grain of rice. Researchers think that no termite holds a plan of the whole mound. Each termite responds to what she senses nearby, such as a pellet of earth or a smell left by another. The French biologist Pierre-Paul Grasse gave this kind of indirect teamwork a name, stigmergy, in 1959. Radhika Nagpal, an Indian-American computer scientist at Harvard, led teams that copied the idea. In 2014 CE her team reported TERMES, small robots that build a staircase or a tower out of bricks by following local rules. They also reported Kilobots, a group of 1,024 tiny robots, each about 3 centimetres wide, that arrange themselves into a shape.",
+   "definition": "A swarm is a large group of simple robots or animals. Each one senses only what is close by and follows a few rules. Stigmergy is working together by leaving marks that others respond to.",
+   "description": "Engineers also copy how groups of insects work. A termite mound can stand taller than a person. The workers who build it are each about the size of a grain of rice, and they work in darkness. Nobody has found a termite who directs the others. In 1959 the French biologist Pierre-Paul Grassé proposed how it works. A termite sets down a pellet of mud that carries a scent. The scent leads the next termite to add a pellet at the same spot. A pillar grows. The work itself tells the next worker what to do. He named this stigmergy. In 2014 a team led by Radhika Nagpal at Harvard reported small robots called TERMES. Each one follows simple rules about the bricks beside it, and together they build towers and staircases.",
    "examples": [
-    "A line of ants carrying food finds a short path without any ant seeing the whole trail.",
-    "A flock of crows turns together over a field, with each bird watching only the nearest few.",
-    "A group of children each following the rule 'stand next to the tallest person you can see' form a line.",
-    "A rangoli made by a group where each person adds one small shape beside the last."
+    "The same year, Nagpal's group showed 1,024 coin-sized robots called Kilobots arranging themselves into a star and a letter K.",
+    "A trail of ants shortens over time, because each ant follows and strengthens the scent that is strongest.",
+    "A kolam drawn by several people, each adding one loop beside the last, grows without anyone holding the whole plan."
    ],
    "perspectives": [
     {
-     "who": "Pierre-Paul Grasse, 1959, and many later biologists",
-     "explanation": "Social insects coordinate through marks left in the surroundings. The mound is both the result of their work and the signal for the next piece of work."
+     "who": "Pierre-Paul Grassé, 1959, and Radhika Nagpal, Justin Werfel and Kirstin Petersen, 2014",
+     "explanation": "Simple local rules, plus marks left in the building itself, are enough to raise a large structure. The robots prove that it can work in principle."
     },
     {
-     "who": "Researchers who study termite colonies closely",
-     "explanation": "Some argue the simple-rule picture leaves out more complex behaviours. How much is simple and how much is more complex is still studied."
+     "who": "Biologists who study living termite colonies, such as Scott Turner",
+     "explanation": "They report that termites also respond to moving air, dampness and the touch of nestmates, and that a mound is repaired and reshaped all the time. A robot that builds by simple rules does not prove that termites build only that way."
     }
    ],
-   "art": "A row of small robots stacking bricks into a staircase, with a termite carrying a pellet in a corner of the picture.",
-   "context": "This card shows how engineers copy the way groups of insects work together, rather than the shape of one insect."
+   "art": "A row of small wheeled robots stacking bricks into a staircase, with a termite carrying a mud pellet up a half-built pillar in one corner.",
+   "context": "This card shows engineers copying how a group of insects works together, and what remains uncertain."
   },
   {
-   "concept": "A fish swims by bending her body in a wave, and a soft robot fish copies the bend",
+   "concept": "A fish moves forward by pushing water backward, and different fish do this with different parts of the body",
    "status": "defined",
-   "definition": "Most fish swim by sending a wave of bending along the body to the tail, which pushes water backwards and moves the fish forwards.",
-   "description": "Watch a sardine or a mackerel, fish of the Indian coasts, in a fish market or on a video. Her body bends from side to side in a wave that runs from head to tail. Each bend pushes water backwards and sideways. The water pushes back on her, and she moves forward. A propeller does the same job by spinning. In 2018 CE, a team led by Daniela Rus at the Massachusetts Institute of Technology made a soft robot fish called SoFi. A pump sends fluid between two chambers in the tail, and the tail swings from side to side. SoFi swam near coral reefs in the Pacific, at depths of around 18 metres, with a camera that filmed the fish around her. The fish nearby did not seem to be frightened.",
+   "definition": "A fish swims by sweeping the body or the tail from side to side. This pushes water backward, and the water pushes the fish forward.",
+   "description": "Now from land to water. Nothing in water can be gripped. To go forward, a swimmer must throw water backward. Fish do this by sweeping from side to side, and they differ in how much of the body takes part. An eel bends along her whole length. A wave of bending travels from her head to her tail, and every part of her pushes on the water. A sardine or a mackerel keeps the front half fairly straight and bends mostly the rear half. A tuna is at the far end. A tuna's body is stiff and shaped like a rugby ball. Only the narrow stalk before the tail and the stiff, sickle-shaped tail swing from side to side. The eel's way suits weaving through weeds and holes. The tuna's way suits crossing oceans at speed.",
    "examples": [
-    "A tuna swings mostly her tail, and an eel bends her whole body in a long wave. Most fish lie between the two.",
-    "A child doing the dolphin kick in a swimming pool bends the body in a wave.",
-    "A boat's oar sweeps back and forth, much as a tail does.",
-    "A snake moving across sand bends her body in a similar wave."
+    "Watch a fish in a tank or on a video, and note whether the head moves from side to side. An eel's does. A tuna's hardly does.",
+    "A ship's propeller also throws water backward, by spinning. No fish has a spinning part.",
+    "A ray swims in another way, by sending waves along her wide fins."
    ],
    "perspectives": [],
-   "one_view": "That fish swim by bending in a wave is measured. Different fish use different parts of the wave, as the examples show.",
-   "art": "A sardine with a wave drawn along her body in three stages, and a soft robot fish with a tail made of two chambers and a pump.",
-   "context": "This card shows how fish move, and how a robot can copy the movement instead of a propeller."
+   "one_view": "These swimming patterns have been filmed and measured for many kinds of fish and are agreed. Real fish fall along a range between the eel and the tuna.",
+   "art": "Three fish seen from above, an eel, a mackerel and a tuna, each with the part of the body that swings shaded, and arrows showing water pushed backward.",
+   "context": "This card explains how fish swim, so that the robot fish built by engineers make sense."
   },
   {
-   "concept": "Fish read the whirls in the water, and robots are starting to sense them too",
+   "concept": "A robot fish swims with a soft swinging tail where a ship would use a propeller",
    "status": "defined",
-   "definition": "A moving fish leaves a trail of small whirls in the water. Fish sense water movement with a row of sensors along each side, called the lateral line, and some can use whirls to save effort.",
-   "description": "Water behind a rock in a stream spins off in a row of whirls. In 2003 CE, James Liao and colleagues at Harvard and the Massachusetts Institute of Technology put trout in a tank with a post in the flow. The trout swam behind the post, swaying in step with the whirls, which helped push them forward. Their muscles worked less than when they swam in still flow. A fish senses the water with a line of tiny hair-like sensors along her sides. This is a sense that people do not have. Engineers have built robots with rows of pressure sensors along the body, which feel the flow around them. This is one more way that a robot fish can copy what a fish does.",
+   "definition": "A soft robot is a robot whose moving parts are made of bendable materials such as rubber, and not of rigid metal joints.",
+   "description": "A propeller is noisy, stirs up the water and can cut whatever it strikes. A swinging tail is quiet and gentle. In 1994 a team at the Massachusetts Institute of Technology, with David Barrett and Michael Triantafyllou, built RoboTuna. It was a metal skeleton in a stretchy skin that swung its tail as a tuna does, built to measure how well such swimming works. In 2018 a team led by Robert Katzschmann and Daniela Rus, also at that institute, went further with SoFi, a soft robot fish. SoFi's tail is rubber with two hollow chambers. A pump pushes water into one chamber and then the other, and the tail bends left and right. SoFi swam among coral reefs in Fiji, as deep as 18 metres. Reef fish swam close by and did not flee.",
    "examples": [
-    "A fish in a river holds her place behind a stone, with little effort.",
-    "A cyclist riding behind another cyclist uses less effort because of the air shielded by the first.",
-    "Birds flying in a V formation may gain some lift from the air stirred by the bird ahead.",
-    "A fish in the dark can sense a swimmer's path without seeing it."
+    "SoFi was steered by a diver using sound signals, because radio waves do not travel far in sea water.",
+    "Researchers hope such robots can film reef life without disturbing those who live there.",
+    "A robot fish still swims for a much shorter time on its battery than a real fish does on a meal."
    ],
    "perspectives": [],
-   "one_view": "The trout experiment and the lateral line are measured. How much fish use whirls in the wild is still being studied.",
-   "art": "A trout holding her place behind a post in a stream with curling whirls drawn behind it, and a row of small sensors along her side.",
-   "context": "This card adds the fish's sense of the water, which a robot would also need to swim well."
+   "one_view": "Both robots are described in published reports. How far soft robot fish will prove useful for studying the sea is still being found out.",
+   "art": "A soft robot fish with a tail of two chambers and a small pump, swimming beside a coral reef with reef fish close by.",
+   "context": "This card shows how engineers turned the way a fish swims into a machine."
   },
   {
-   "concept": "An octopus arm bends anywhere, and soft robot arms copy that",
+   "concept": "A fish senses the movement of the water along her sides, and can ride the swirls behind a rock",
    "status": "defined",
-   "definition": "An octopus has arms with no bones, so each arm can bend at any point and in any direction, and can stretch and shorten.",
-   "description": "A human arm bends at the elbow and the wrist. An octopus arm has no bones at all. It is made of muscle that squeezes and stretches against itself, so it can bend anywhere. About two thirds of the nerve cells of an octopus are in her arms, and the arms are covered in sensors that feel and taste. A robot arm made of rigid parts needs a plan for every joint. A soft robot arm, made of rubber and moved by air or fluid, can bend and squeeze round things. A European project called STIFF-FLOP built a soft arm for use in surgery, which can reach round organs and then stiffen. Soft grippers made of rubber can pick up a fragile fruit without crushing it.",
+   "definition": "The lateral line is a row of tiny sensors along each side of a fish that detect movement of the water. A swirl of water is called a vortex.",
+   "description": "A fish does more than push water. She reads it. Along each side of most fish runs a faint line. Under it lies a row of tiny sensors, each a small bundle of hairs in a blob of jelly. When water moves past, the hairs bend, and nerves report it. This is called the lateral line. People have no such sense. With it, a fish in the dark can detect a rock, a current or another fish. In 2003 James Liao and his colleagues set trout in flowing water behind a post. Water flowing past a post breaks into swirls, first on the left and then on the right. The trout slipped between the swirls, leaning one way and then the other. Their muscles nearly stopped working. The swirls were carrying them.",
    "examples": [
-    "A person reaching around a corner into a narrow cupboard wishes for a bendable arm.",
-    "A soft gripper lifts a ripe tomato in a packing house without bruising it.",
-    "A trunk of an elephant bends and stretches without any bones, in a similar way.",
-    "A glove made of soft rubber can hold a wet bar of soap."
+    "A fish holding still behind a river stone in a hill stream is often riding the stone's swirls.",
+    "A cyclist close behind another works less, shielded from the wind by the rider in front.",
+    "Engineers have built robot fish with rows of pressure sensors along the sides, as a first step towards this sense."
    ],
    "perspectives": [],
-   "one_view": "That an octopus arm has no bones, and how the arm bends, is measured. Soft robot arms are still being developed, and the surgical version has been tested in laboratories.",
-   "art": "An octopus arm curling round a pot and a soft robot arm of the same shape gripping a tomato, side by side.",
-   "context": "This card gives another living design, a body with no bones, and its copy in soft robots."
+   "one_view": "The lateral line and the trout experiment are measured and published. How much wild fish save by riding swirls is still being studied.",
+   "art": "A trout behind a post in a stream with swirls curling off left and right, the fish weaving between them, and a row of small dots along her side.",
+   "context": "This card adds the fish's sense of the water, which a good robot swimmer would also need."
   },
   {
-   "concept": "A spider makes different kinds of silk for different jobs",
+   "concept": "An octopus arm has no bones and can bend at any point, and soft robot arms copy that",
    "status": "defined",
-   "definition": "Silk is a thread made of protein. An orb-weaving spider has several glands, and each gland makes a different silk, which is used for a different job.",
-   "description": "Look at a spider's web in a garden. The spokes and the frame are one silk, which is strong and stiff. The spiral is another silk, which is sticky and stretchy, and catches insects. A third silk wraps prey. A fourth is for the egg sac, and another is for the safety line that the spider drops behind her as she walks. An orb-weaving spider can have up to seven kinds of silk glands. The biologist Cheryl Hayashi, of the American Museum of Natural History, studies the genes behind each kind of silk. She has shown that the different silks come from different genes. The line the spider uses as a lifeline and as the frame of the web is called dragline silk. Engineers most want to copy this one.",
+   "definition": "An octopus arm is made of muscle packed in several directions, with no bones. Squeezing one set of muscles makes the arm longer, shorter, stiffer or bent, at any place along it.",
+   "description": "Your arm bends in three places: shoulder, elbow and wrist. An octopus arm bends anywhere. It has no bones. It is solid muscle, with some fibres running along the arm, some across it and some slanting. Muscle cannot be squashed smaller, any more than water can. So when the cross fibres squeeze, the arm must grow longer. When the fibres along one side shorten, the arm curls to that side. An elephant's trunk and your own tongue work the same way. Engineers build soft arms of rubber, moved by air or by cords. Such an arm can reach round a corner and hold an egg without breaking it. Cecilia Laschi and her team in Italy built an octopus-like arm of this kind from about 2009.",
    "examples": [
-    "A garden spider wraps a caught insect in a band of silk before she bites.",
-    "A spider drops from a branch on a thread and climbs back up it.",
-    "Golden orb-weaving spiders, common in the Western Ghats, spin large webs that glint yellow in sunlight.",
-    "A baby spider floats away on a long strand of silk, to find a new home."
+    "About two-thirds of an octopus's nerve cells are in her eight arms, and the suckers both feel and taste.",
+    "Soft rubber grippers in packing houses lift ripe tomatoes without bruising them.",
+    "A European project called STIFF-FLOP built a soft arm for surgery that can bend round organs and then stiffen to hold steady."
+   ],
+   "perspectives": [
+    {
+     "who": "William Kier and Kathleen Smith, American biologists, 1985",
+     "explanation": "They explained how tongues, trunks and octopus arms move with no bones, and gave such a body part the name 'muscular hydrostat'."
+    },
+    {
+     "who": "Cecilia Laschi and other builders of soft robots",
+     "explanation": "A soft arm is safe beside people and fragile things, and adapts to shapes without measuring them. Its weakness is that it is hard to control exactly and cannot lift heavy loads."
+    }
+   ],
+   "art": "An octopus arm curling round a pot, and beside it a rubber robot arm of the same shape gently holding a tomato.",
+   "context": "This card gives another living design, a limb with no bones, and the soft robots that copy the idea."
+  },
+  {
+   "concept": "Silk is a thread made of protein, and one spider makes several different silks for different jobs",
+   "status": "defined",
+   "definition": "A protein is a long chain made of small units joined end to end, built by living cells. Silk is a thread made of protein. A gland is a part of the body that makes and gives out a substance.",
+   "description": "The third thing engineers long to copy is a material. First, one word. Living bodies are built largely of proteins. A protein is a long chain of small units, like beads on a string, folded into a shape. Hair, nails, muscle and egg white are mostly protein. Silk is a protein thread. Look at an orb web, the wheel-shaped web of a garden spider. The frame and the spokes are one kind of silk, strong and fairly stiff. The spiral is a different kind, very stretchy and dotted with glue. A third kind wraps prey, and a fourth covers her eggs. An orb-weaving spider has up to seven kinds of silk gland, each making its own silk. The frame silk is called dragline, because she also trails it behind her as a safety line.",
+   "examples": [
+    "Giant wood spiders, common in gardens and forests of South India, spin golden-yellow webs more than a metre across.",
+    "A spider who is startled drops on her dragline and later climbs back up.",
+    "Tiny young spiders let out a long thread and are carried away on the wind."
    ],
    "perspectives": [],
-   "one_view": "That an orb weaver makes several kinds of silk, each with its own job and gland, is measured and agreed.",
-   "art": "A web with the frame, spokes, spiral and wrapped prey labelled by silk type, and a spider in the middle with her glands drawn faintly.",
-   "context": "This card says spider silk is several materials, and names the one engineers most want to copy."
+   "one_view": "That one spider makes several silks from separate glands is observed and agreed. Cheryl Hayashi and her colleagues in the United States have shown that each silk has its own genes.",
+   "art": "A web with the frame, spokes, sticky spiral and a wrapped insect each labelled with its silk, and a spider at the centre with her silk glands drawn faintly.",
+   "context": "This card explains what silk is and names dragline, the silk engineers most want to copy."
   },
   {
-   "concept": "Dragline silk is as strong as steel wire of the same thickness, stretches much more and weighs about six times less",
+   "concept": "Dragline silk is as strong as steel wire of the same thickness, far stretchier, and about six times lighter",
    "status": "defined",
-   "definition": "Dragline silk is a protein thread about as strong as a steel wire of the same thickness, but several times lighter and much stretchier. It absorbs a large amount of energy before it breaks.",
-   "description": "A thread of dragline silk is about 3 to 5 thousandths of a millimetre thick, which is more than ten times thinner than a human hair. Measured across the same thickness, it is about as strong as a steel wire. Steel weighs about six times more than the same volume of silk. So, weight for weight, silk can hold much more. Silk can also stretch by a fifth to a third of its length before it breaks, while steel stretches by about one percent. This stretch matters. When a fly hits a web, the silk stretches and soaks up the energy, and the web does not snap. By the amount of energy absorbed before breaking, strong silk beats the plastic fibre in bulletproof vests, Kevlar, by a few times.",
+   "definition": "Strength is how hard a thread can be pulled before it breaks. Toughness is how much energy a thread soaks up before it breaks. Dragline silk is both strong and tough.",
+   "description": "A thread of dragline silk is 3 to 5 thousandths of a millimetre thick. A hair from your head is more than ten times thicker. Pull on the silk, and it holds about as much as a steel wire of that same thickness would. Steel is about six times heavier than silk. So for the same weight, silk carries far more. Then comes the surprise. Steel wire snaps after stretching by about one part in a hundred. Dragline silk stretches by a fifth to a third of its length before it breaks. A thread that is both strong and stretchy soaks up a great deal of energy. That is exactly what a web needs. A flying beetle is slowed gently and held, and the web does not tear.",
    "examples": [
-    "A web catches a flying beetle without tearing, because the threads stretch and slow it gradually.",
-    "A cricket net is built to stretch and slow a ball in the same way.",
-    "A steel wire does not stretch, and the same shock breaks it.",
-    "A rubber band stretches a lot and is weak, a steel wire is strong and stretches little, and silk is strong and stretchy."
+    "A rubber band stretches far and is weak. A steel wire is strong and hardly stretches. Dragline silk does both.",
+    "Weight for weight, dragline silk soaks up a few times more energy before breaking than Kevlar, the fibre in bulletproof vests.",
+    "These figures differ between kinds of spider, and even change with how fast the spider spins."
    ],
    "perspectives": [],
-   "one_view": "These numbers vary with the kind of spider and the way the silk is measured, and the figures given are typical values. Researchers agree on the main picture.",
-   "art": "Three lines pulled on a chart, steel strong and short, rubber long and weak, silk strong and long, with their widths drawn smaller than a hair.",
-   "context": "This card gives the numbers behind silk's fame: strong, light and stretchy at once."
+   "one_view": "The figures given are typical measured values, and researchers agree on the overall picture. Exact numbers vary with the spider and the method of testing.",
+   "art": "Three threads being pulled on a simple chart: steel reaching high and breaking early, rubber staying low and going far, silk reaching high and going far.",
+   "context": "This card gives the measurements behind spider silk's fame."
   },
   {
-   "concept": "A spider spins silk at room temperature from a watery liquid, while factories use heat and strong acid",
+   "concept": "A spider spins her silk in water at body temperature, and factories need great heat or strong acid",
    "status": "defined",
-   "definition": "Inside a spider's gland, the silk protein is a thick liquid in water. As it passes through a narrowing duct, changes in acidity and the pull on it make the proteins line up and turn into a solid thread.",
-   "description": "The liquid in the gland is runny. The spider pulls it with a leg or with her own weight as she drops. In the duct, the proteins are squeezed and lined up like pencils in a box. The liquid becomes a solid thread without any heat. All of this happens in water, at the spider's body temperature. Compare this with how people make strong fibres. Nylon is made from oil, at high heat. Kevlar is spun from a solution in concentrated sulphuric acid, which is dangerous. The biologists Fritz Vollrath and David Knight, at Oxford, described how the spider spins in 2001 CE. Engineers want to copy it because it uses no harsh chemicals and little energy.",
+   "definition": "Inside the silk gland the protein is a thick liquid in water. As the liquid is drawn through a narrowing tube, its chains line up and lock together into a solid thread.",
+   "description": "How a spider makes silk astonishes engineers as much as the silk does. In the gland, the silk protein is dissolved in water, as thick as honey. From the gland a long tube leads to the spinneret, the small nozzle at her rear. The tube narrows along its length. As the liquid is pulled through, the long protein chains are drawn straight and line up side by side, like uncooked noodles pushed into a jar. The spider also makes the liquid slightly sour and takes water out of it. The lined-up chains grip one another, and a solid thread comes out. No heat is used. Nylon is made from oil at several hundred degrees Celsius. Kevlar has to be dissolved in strong sulphuric acid before it can be spun.",
    "examples": [
-    "A silkworm also makes its thread in water at room temperature, and so does a mussel when she sticks to a rock.",
-    "Squeezing toothpaste from a tube gives a thin, lined-up stream, as a duct does.",
-    "A hair gel squeezed out of a narrow nozzle forms a thread.",
-    "Pulling melted cheese gives threads that line up as they stretch."
+    "The thread is pulled out and not pushed. The spider draws it with a back leg, or by dropping on it.",
+    "Silkworms and mussels also make strong threads in water without heat.",
+    "Kevlar was invented in 1965 by the American chemist Stephanie Kwolek."
+   ],
+   "perspectives": [
+    {
+     "who": "Fritz Vollrath and David Knight, Oxford, 2001",
+     "explanation": "They described the gland and tube in detail and showed that the liquid silk flows as an ordered 'liquid crystal', which lets a thick liquid be drawn through a fine tube."
+    },
+    {
+     "who": "Chemical engineers",
+     "explanation": "They point out that a spider makes a few metres of thread at a time, and a factory must make tonnes a day. A gentle method that works at one size may not work at the other."
+    }
+   ],
+   "art": "A cut-open silk gland with thick liquid at one end, a narrowing tube in which tangled chains become lined up, and a solid thread leaving the spinneret.",
+   "context": "This card explains why spider silk is a model for clean manufacturing, and why it is hard to copy."
+  },
+  {
+   "concept": "Spiders cannot be farmed as silkworms are, and one golden cloth shows what collecting their silk takes",
+   "status": "defined",
+   "definition": "Silkworms feed on leaves and can live crowded together. Most spiders hunt alone and will attack one another, so they cannot be kept in large numbers.",
+   "description": "If the silk is so good, why not farm spiders? People have farmed silkworms for about 5,000 years. Silkworms eat mulberry leaves, live thousands to a tray and each spin a cocoon of one long thread. Spiders are hunters. Most kinds live alone, and spiders penned together fight and eat one another. Each also gives far less silk than a silkworm. In 2009 two designers, Simon Peers and Nicholas Godley, showed a golden cloth woven entirely of spider silk. It was made in Madagascar. About eighty people worked for four years. Each morning they collected golden orb-weaving spiders, drew silk from each by hand, and released the spiders in the evening. The cloth needed more than a million spiders. It is beautiful, and it shows why another way was needed.",
+   "examples": [
+    "A single silkworm cocoon unwinds into a thread several hundred metres long.",
+    "Two garden spiders placed in one jar will not share it. Nobody should try this.",
+    "A few kinds of 'social' spider do live in shared webs, some of them in India. They are small and give little silk."
    ],
    "perspectives": [],
-   "one_view": "The main outline of how spiders make silk is agreed. The exact steps inside the duct are still being worked out.",
-   "art": "A cut-open spider gland with liquid on one side, a narrowing duct in the middle and a solid thread coming out, beside a factory chimney with a red cross.",
-   "context": "This card says why spider silk is both a model and a challenge: it is made in a way that factories cannot easily copy."
+   "one_view": "That most spiders cannot be kept together is observed and agreed, and the making of the Madagascar cloth is well recorded.",
+   "art": "A tray crowded with silkworms on mulberry leaves beside a single spider alone on her web, and a golden cloth on a stand.",
+   "context": "This card explains why engineers had to look for a way of making spider silk without spiders."
   },
   {
-   "concept": "Spiders cannot be farmed like silkworms, and a famous gold cloth shows how hard it is",
-   "status": "defined",
-   "definition": "Many spiders are solitary and hunt other spiders, so a crowd kept together will harm each other. This makes spider farming for silk impractical.",
-   "description": "Silkworms live together in trays, eat mulberry leaves and spin cocoons, and people have farmed them for thousands of years. Spiders do not do this. Most spiders kept close together fight and eat each other. In 2009 CE, the designers Simon Peers and Nicholas Godley showed a golden cloth of spider silk in New York, and a cape followed. It took over a million golden orb-weaving spiders in Madagascar and about four years of work by some eighty people. People collected the spiders each morning, drew the silk from them by hand and released them afterwards. The cape was a work of art and could not be made at scale. So engineers looked for ways to make the silk without keeping spiders at all.",
-   "examples": [
-    "A silkworm tray holds thousands of caterpillars in a small room.",
-    "Two garden spiders put in one jar will fight.",
-    "A web in a garden corner has just one spider at the centre.",
-    "A beekeeper can keep thousands of bees, but a spider-keeper cannot keep thousands of spiders together."
-   ],
-   "perspectives": [],
-   "one_view": "That spiders cannot be farmed together is observed and agreed. The cape shows what hand collection involves.",
-   "art": "A silkworm tray full of caterpillars beside a single spider alone on a web, and a golden cape on a stand.",
-   "context": "This card explains why scientists tried to make silk without spiders."
-  },
-  {
-   "concept": "Scientists can put the silk gene into bacteria, and bacteria then make silk proteins in a tank",
+   "concept": "Scientists have put a spider's silk gene into bacteria, and the bacteria make silk protein in a tank",
    "status": "idea",
-   "definition": "A gene is the instruction for making a protein. If a spider's silk gene is put into another living cell, such as a bacterium, the cell makes the silk protein. The protein can be collected and spun into a thread.",
-   "description": "In the 1990s CE, scientists began to put spider silk genes into other living things. A company put them into goats, so that the silk protein came out in their milk. It was hard to make a good thread from it. Later, researchers put the genes into bacteria and yeast, and the cells made silk protein in a tank, much as yeast works in a bakery vat. In 2017 CE, a team that included Anna Rising, a scientist working in Sweden, spun a thread from a small, simplified silk protein made in bacteria. They did it in water at gentle conditions, as spiders do. Companies such as Spiber in Japan and Bolt Threads in the United States have made fabrics from such proteins. So far, none matches the best natural silk in every way, and cost is a problem.",
+   "definition": "A gene is a stretch of DNA, the long molecule in every cell that carries instructions. One gene holds the instruction for building one protein. A cell given a spider's silk gene can build silk protein.",
+   "description": "Every living cell builds proteins by reading instructions. The instructions are written along a very long molecule called DNA. The stretch that describes one protein is called a gene. All living beings read genes in the same way. So a gene taken from a spider can be read by a bacterium. From the 1990s, scientists put spider silk genes into other living beings. One company put them into goats, whose milk then held silk protein. Others used bacteria and yeast grown in steel tanks. Two problems remained. The real gene is enormously long and repeats itself, and cells tend to cut it short. And the protein must still be spun. In 2017 Anna Rising and her colleagues in Sweden spun a shortened silk protein in water, much as a spider does.",
    "examples": [
-    "Yeast cells in dough make gas from sugar. Yeast cells given a silk gene can instead make silk protein in a tank.",
-    "A hat or a tie made from lab-made silk protein has been sold in small numbers.",
-    "A silk thread made in a lab is spun by pushing the protein liquid through a narrow nozzle.",
-    "A tank of bacteria is cleaned, and the silk protein is taken out and dried into a powder."
+    "Their thread reached about a fifth to a quarter of the strength of real dragline.",
+    "The companies Spiber in Japan and Bolt Threads in the United States have sold jackets and ties made from such proteins, in small numbers and at high prices.",
+    "The medicine insulin has been made in this way, by bacteria given a human gene, since the 1980s."
    ],
    "perspectives": [
     {
-     "who": "Researchers such as Anna Rising and colleagues",
-     "explanation": "A small silk protein made in bacteria and spun in water can give a strong thread, which is a step towards a clean way to make silk."
+     "who": "Anna Rising, Jan Johansson and colleagues, 2017",
+     "explanation": "Spinning in water under gentle conditions, as the spider does, is possible in a laboratory. They see this as the route to strong fibres made without harsh chemicals."
     },
     {
-     "who": "Cautious engineers and companies that have scaled back",
-     "explanation": "Making a few grams in a laboratory is not the same as making tonnes at a low price. Many projects have found it hard to match the best natural silk at a cost people will pay."
+     "who": "Companies and engineers who have scaled back",
+     "explanation": "A few grams in a laboratory is very far from tonnes at a price buyers will pay. So far no made silk equals the best natural dragline in both strength and stretch."
+    },
+    {
+     "who": "People concerned for the animals used",
+     "explanation": "They ask whether goats should be changed and kept to give silk in their milk. The move to bacteria and yeast has largely set that question aside."
     }
    ],
-   "art": "A tank of bacteria labelled with a spider gene, a stream of protein liquid pushed through a nozzle and a pale thread winding onto a spool.",
-   "context": "This card shows one way scientists make silk without spiders, and says honestly that the problem is not solved."
+   "art": "A steel tank of bacteria labelled 'spider silk gene', a tube of protein liquid pushed through a fine nozzle into water, and a pale thread winding onto a spool.",
+   "context": "This card describes the main modern attempt to make spider silk, and says plainly that it has not yet matched the spider."
   },
   {
-   "concept": "People in India have farmed and collected silk for centuries, from mulberry silkworms and from wild silk moths",
+   "concept": "India has raised silk moths for many centuries and makes four kinds of silk, and people hold different views on how silk should be made",
    "status": "defined",
-   "definition": "Silk from silkworm cocoons is a protein thread like spider silk. India grows several kinds: mulberry silk, and the wild silks called tasar, eri and muga.",
-   "description": "A silkworm, the caterpillar of a moth, spins a cocoon from one long thread, which can be several hundred metres long. Karnataka is India's largest producer of mulberry silk, and Kanchipuram in Tamil Nadu is famous for the weaving. Assam has two silks that few other places make. Eri is spun and woven after the moth has left the cocoon. Golden muga is native to Assam. Weaving in Assam has long been the work of women, and women weavers in places such as Sualkuchi have kept the craft alive. People hold different views about silk. For some, killing the pupa in the cocoon is wrong, and eri silk, made after the moth has left, is their choice. Others hold that traditional silk-making is part of a livelihood they value.",
+   "definition": "A silkworm is the caterpillar of a silk moth. The caterpillar spins a cocoon of silk and changes inside it into a pupa, the stage between caterpillar and moth. India makes mulberry, tasar, eri and muga silk.",
+   "description": "While spider silk waits to be copied, another silk has clothed people for thousands of years. India is the second largest maker of silk in the world. Mulberry silk comes from silkworms fed on mulberry leaves. Karnataka grows the most, and Kanchipuram in Tamil Nadu is famous for weaving it. Tasar silk comes from moths living on forest trees in Jharkhand and Chhattisgarh. Assam has two more. Muga is golden and made almost nowhere else. Eri is soft and woolly. Weaving in Assam has long been done mainly by women, in towns such as Sualkuchi. To unwind one unbroken thread, most cocoons are heated with the pupa still inside, and the pupa dies. Eri cocoons are open at one end. The moth can leave first, and the silk is then spun like cotton.",
    "examples": [
-    "A Kanchipuram saree woven from mulberry silk thread with a gold border.",
-    "A muga silk mekhela chador, woven in Assam, with a golden sheen that grows brighter with washing.",
-    "A tasar silk cloth from the forests of Jharkhand and Chhattisgarh.",
-    "Eri silk shawls, soft and warm, spun from the cocoons after the moth has flown."
+    "A muga silk mekhela chador from Assam is said to grow more golden with each wash.",
+    "A Kanchipuram saree is woven from mulberry silk, often with a border of metal thread.",
+    "Eri silk is often sold as 'ahimsa silk' or 'peace silk'."
    ],
    "perspectives": [
     {
-     "who": "Weavers and silk farmers in Karnataka, Tamil Nadu and Assam",
-     "explanation": "Silk gives work to many families, and the craft is generations old. Traditional silk-making cares for mulberry trees, silkworms and weavers together."
+     "who": "Silk farmers and weavers of Karnataka, Tamil Nadu, Assam and Jharkhand",
+     "explanation": "Silk supports lakhs of families, many of them rural women and Adivasi communities. The craft cares for trees, moths and weavers together, and has done so for generations."
     },
     {
-     "who": "Those who choose eri or 'peace' silk, such as many Jain and Buddhist families and animal-rights groups",
-     "explanation": "A pupa is a living being, and boiling cocoons ends their life. Eri silk is made after the moth leaves, so no one needs to be killed."
+     "who": "Many Jain and Buddhist families, and people who work for animal rights",
+     "explanation": "A pupa is a living being, and heating the cocoon kills them. These families choose eri silk, or silk taken after the moth has left, or no silk."
     }
    ],
-   "art": "A silkworm on a mulberry leaf, a cocoon being unwound, and a weaver at a loom in Assam with a muga cloth.",
-   "context": "This card says silk as a material has a long history in India, and that people hold different views about how it is made."
+   "art": "A silkworm on a mulberry leaf, a cocoon being unwound into a thread, and a woman at a handloom in Assam weaving golden muga cloth.",
+   "context": "This card places silk in India's own long history, and gives the differing views about how silk is made."
   },
   {
-   "concept": "Living things build strong materials at room temperature from common ingredients, and mother-of-pearl shows how",
+   "concept": "A shell is 95 parts chalk in 100 and far tougher than chalk, because the chalk is laid as tiny bricks with soft protein between",
    "status": "defined",
-   "definition": "Nacre, or mother-of-pearl, is the shiny lining of some shells. It is about 95 percent chalk. It is much tougher than chalk alone, because the chalk is laid in thin layers separated by a thin film of protein.",
-   "description": "A pearl oyster, such as those of the Gulf of Mannar near Thoothukudi in Tamil Nadu, lines her shell with nacre. The nacre is made of tiny flat tablets of chalk, laid like bricks, with a stretchy protein between them like mortar. A crack that starts in one brick is stopped when it meets the soft layer. In some tests the work needed to break nacre has been reported to be up to about 3,000 times that of plain chalk, and other tests give a smaller gain. The oyster builds it from the sea water, at the temperature of the sea. No kiln is used. Bone and wood also have layered designs. People make bricks and ceramics at very high temperature. The materials that grow in living things are made from common ingredients, using the chemistry of water.",
+   "definition": "Nacre, also called mother-of-pearl, is the shining inner layer of some sea shells. It is made of flat tablets of a chalk mineral stacked in layers, with thin sheets of protein between them.",
+   "description": "Silk is not the only living material that engineers envy. A stick of blackboard chalk snaps in your fingers. The shining lining of an oyster shell is made of nearly the same substance and is very hard to break. That lining is called nacre. A pearl oyster builds it from sea water at the temperature of the sea. The oyster lays down flat tablets of chalk mineral, each far thinner than a hair, like bricks in a wall. Between the bricks she spreads a very thin layer of stretchy protein, like mortar. A crack that starts in one brick runs into the soft layer and stops, or must wander around brick after brick. Much more work is needed to break nacre than to break plain chalk. Engineers now make layered ceramics on this pattern.",
    "examples": [
-    "A pearl, made of layer on layer of nacre around a grain.",
-    "A snail shell with layers of different crystals.",
-    "A bone that can bend a little and does not shatter like a plate.",
-    "A plank of wood that is strong along the grain and flexible."
+    "A pearl is made of ring upon ring of nacre laid around a grain. Pearl oysters live in the Gulf of Mannar, off Thoothukudi in Tamil Nadu.",
+    "Bone is a similar mix of hard mineral and stretchy protein, and bends a little where a china plate would shatter.",
+    "Human-made bricks and tiles are fired at about 1,000 degrees Celsius. The oyster uses no heat at all."
    ],
    "perspectives": [],
-   "one_view": "The structure of nacre has been studied closely and agreed. The exact figure for its toughness varies with how it is measured.",
-   "art": "A cut-open shell showing bricks of chalk in layers with thin dark lines of protein between them, and a pearl oyster on a Tamil Nadu seabed.",
-   "context": "This card widens the lesson from silk to the general way living beings make strong things."
+   "one_view": "The brick-and-mortar structure of nacre has been photographed with powerful microscopes and is agreed. How many times tougher nacre is than plain chalk depends on the test, with reports from tens to about 3,000 times.",
+   "art": "A cut-open shell enlarged to show flat chalk bricks in staggered layers with thin dark lines of protein between, and a crack stopped at a soft layer.",
+   "context": "This card widens the lesson from silk to the general way living beings build strong materials from common ingredients."
   },
   {
-   "concept": "Is nature a great engineer? Biologists, designers and old traditions answer differently",
+   "concept": "No one designed the spider's web: living designs come about through natural selection, over a very long time",
+   "status": "defined",
+   "definition": "Natural selection is the process by which living beings whose bodies and ways suit their surroundings leave more young, so that those bodies and ways become common. Change by this process over many generations is called evolution.",
+   "description": "A tripod walk, a silk gland and a shell of bricks all look designed. Who designed them? The answer science gives is surprising. Young spiders are never exact copies of their parents. Small differences arise by chance in their genes. One spider's silk may be slightly stretchier. If that web holds more insects, she eats better and leaves more young, and they carry the same gene. Over thousands of generations the small gains add up. Spiders have been spinning silk for about 38 crore years. This process is called natural selection. It has no plan and cannot look ahead. It can only keep what works a little better right now, starting from the body that is already there. Science can say how such designs arise. Science has no agreed definition of life itself.",
+   "examples": [
+    "Farmers have long done something similar on purpose, by keeping seed from the best plants. Natural selection has no farmer.",
+    "The oldest known fossil of a silk-spinning organ is about 38 crore years old. A fossil is a trace of a long-dead living being, kept in rock.",
+    "A feature that works well enough is kept, even when a better one can be imagined."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin and Alfred Russel Wallace, who announced the idea together in London in 1858",
+     "explanation": "Each had worked it out separately, Darwin in England and Wallace while collecting in the islands of Indonesia. Living forms change because some individuals leave more young than others."
+    },
+    {
+     "who": "Many religious and philosophical traditions",
+     "explanation": "They hold that the order in living beings shows a purpose or a mind behind nature. Several Indian traditions hold that consciousness is the ground of everything. Selection would then describe how forms arise within that ground. Science tests only the process."
+    }
+   ],
+   "art": "A row of spider webs across a long time line, each slightly different, with the webs that caught more insects leading on to the next generation.",
+   "context": "This card explains how living designs arise without a designer, which the question about 'nature the engineer' depends on."
+  },
+  {
+   "concept": "Unrelated living beings, and engineers too, often arrive separately at the same answer",
+   "status": "defined",
+   "definition": "Convergence is the appearance of the same solution in living beings that are not closely related, because they face the same problem under the same laws of physics.",
+   "description": "Here is a clue about what is really being copied. Birds, bats and insects all fly with wings. Yet their last shared ancestor had no wings. Wings arose separately in each group. A dolphin is a mammal and a shark is a fish, and both have the same smooth, pointed body, because that shape slips through water with least effort. The eye of an octopus and the eye of a person both have a lens that focuses light on a sheet of sensors. They arose separately too. When the same answer turns up again and again, the answer belongs to the problem. Physics allows only a few good ways to fly or to swim. The tripod is one more case. Insects, stool-makers and robot-builders each reached it without copying.",
+   "examples": [
+    "Silk has arisen separately many times, in spiders, in silk moths, in weaver ants and in others.",
+    "Cactus plants of the Americas and some spurge plants of Africa and India look alike, thick and spiny, and are not related.",
+    "An engineer who finds that a design already exists in a living being has good reason to trust the design."
+   ],
+   "perspectives": [
+    {
+     "who": "Simon Conway Morris, a British scientist who studies fossils",
+     "explanation": "He argues that convergence is so common that life's main forms are close to inevitable. Run the history of life again, and something like eyes, wings and brains would return."
+    },
+    {
+     "who": "Stephen Jay Gould, an American scientist who studied fossils",
+     "explanation": "He argued the opposite. Chance events, such as which animals happened to survive a disaster, shaped life so deeply that a second run would look quite different."
+    }
+   ],
+   "art": "A bird wing, a bat wing and an insect wing in a row; a dolphin and a shark side by side; and a stool, a cockroach and a robot each standing on a triangle.",
+   "context": "This card shows that many good designs are found again and again, which changes what 'copying nature' means."
+  },
+  {
+   "concept": "Is nature a great engineer? Designers, biologists and old traditions answer differently",
    "status": "debated",
-   "definition": "Some people say living things are brilliant engineers. Others point out that evolution has no plan, and that many living designs are compromises that happen to work.",
-   "description": "Janine Benyus, who founded the modern biomimicry movement, calls nature a model, a measure and a mentor, with 3.8 billion years of trying behind it. Evolutionary biologists remind us that living beings did not plan anything. The beings whose bodies worked well left more young, and over very long times their shapes changed. The result need not be the best possible. In the human eye, the light-sensing cells face backwards, with nerve fibres in front of them, which makes a blind spot. An octopus eye has no such blind spot. The biologist Steven Vogel argued in 1998 CE that living designs and human designs differ because their materials and ways of making differ. He did not say one is better. Jain teaching holds that all living beings support one another.",
+   "definition": "Some people describe living beings as master engineers whose designs we should follow. Others point out that natural selection has no aim, and that many living designs are make-do answers carried over from the past.",
+   "description": "With all this in hand, take the big question. Janine Benyus calls nature a model, a measure and a mentor. Life, she says, has had about 380 crore years to test what works, and what failed is gone. Many biologists urge care. Selection keeps what works well enough, starting from the body already there. So living designs carry odd leftovers. In the human eye the light sensors face backward, with their wiring in front. The wiring has to pass out through a hole, and that makes a blind spot. An octopus eye is wired the sensible way round. The biologist Steven Vogel added a third view. Living beings build with wet, soft, growing materials. People build with dry, stiff, shaped ones. Each way of making has its own good answers.",
    "examples": [
-    "A swan's neck, a giraffe's long nerve and the human back each show compromises left from earlier body plans.",
-    "A termite mound keeps the air fresh and cool, and is a solution that works well for the termites.",
-    "A wheel is a human design with no counterpart in large animals.",
-    "A tree's trunk is a good solution to standing tall, and it grows slowly."
+    "A giraffe has a nerve that runs from the brain down the whole neck, loops round a blood vessel near the heart and climbs back up to the throat. The route is a leftover from fish-like ancestors.",
+    "A termite mound stays aired and evenly warm with no fuel, an answer many architects admire.",
+    "Nothing in nature rolls on wheels and axles as a bullock cart does."
    ],
    "perspectives": [
     {
      "who": "Janine Benyus, in Biomimicry, 1997",
-     "explanation": "After billions of years of trial, living things have found solutions that work with little waste, and designers can learn from them as from a mentor."
+     "explanation": "Living beings have been tested for billions of years and make what they need without poison, great heat or waste. Designers should treat them as teachers."
     },
     {
-     "who": "Evolutionary biologists, following Charles Darwin, 1859",
-     "explanation": "Natural selection has no goal and no foresight. It keeps what works well enough in the conditions of the time, so living designs are compromises with a history, and some are poor."
+     "who": "Evolutionary biologists, such as Richard Dawkins and the late François Jacob",
+     "explanation": "Jacob wrote in 1977 that evolution works like a tinkerer who patches together whatever is at hand, and not like an engineer with a plan. Living designs are good enough, and seldom the best possible."
     },
     {
-     "who": "Steven Vogel, author of Cats' Paws and Catapults, 1998",
-     "explanation": "Living things and machines use different materials and different ways of growing and building, so neither is better in general. Each fits its own needs."
+     "who": "Steven Vogel, in Cats' Paws and Catapults, 1998",
+     "explanation": "Nature's technology and human technology differ because their materials and methods differ. Neither is better overall, and blind copying often fails."
     },
     {
-     "who": "Jain teaching, Tattvartha Sutra, chapter 5 (a line read as: living beings support one another; verse numbers differ between Jain traditions)",
-     "explanation": "Living beings support one another. On this view, the interest of the lesson is how beings depend on each other, not who is the best builder."
+     "who": "The Jain teaching that living beings support one another, from the Tattvartha Sutra of Umasvati",
+     "explanation": "On this view the question of who builds best matters less than how beings depend on one another. A learner owes care to the one learned from."
     }
    ],
-   "art": "A balance with a termite mound, a retina and a wheel on one side and a person sketching on the other, and a notebook with the words model, measure, mentor.",
-   "context": "This card asks whether the phrase 'nature the engineer' is fair, and gives several views."
+   "art": "A balance with a termite mound and a spider web in one pan and a wheel and a steel bridge in the other, and a notebook open at the words 'model, measure, mentor'.",
+   "context": "This card asks whether the phrase 'nature the engineer' is fair, and gives four answers."
   },
   {
-   "concept": "Large animals have no wheels, and nobody is sure why",
+   "concept": "No large animal has wheels, and nobody is sure why",
    "status": "idea",
-   "definition": "Wheels on an axle are common in human machines. In living things, a rotating part is found at the scale of cells, but no large animal has a wheel.",
-   "description": "Some of the smallest living things do have rotating parts. A bacterium swims using a long thread, the flagellum, turned by a tiny motor in the cell wall at hundreds of turns every second. Inside every cell, a rotating molecule called ATP synthase makes the fuel that cells use, and its discovery shared a Nobel Prize in 1997. But no large animal has a wheel. One idea is that a wheel that turns freely cannot have blood vessels and nerves connecting it to the body. Another idea is that wheels need smooth paths, and the ground is rough. A few animals roll. A Moroccan desert spider, named after the engineer Ingo Rechenberg, flips and rolls down a slope like a wheel to escape.",
+   "definition": "A wheel turns freely on an axle. Freely turning parts exist inside living cells. No animal large enough to see has a wheel.",
+   "description": "The wheel is the clearest case of something engineers did not learn from large animals. Yet at the smallest size, life does use rotation. Many bacteria swim by spinning a long whip-like thread. A tiny motor set in the cell wall turns the thread some hundreds of times each second. Inside almost every living cell is another spinning machine, which makes the cell's fuel. So rotation is possible for life. Why, then, does no deer run on wheels? One answer is supply. A wheel must turn freely, so no blood vessel or nerve can cross from axle to wheel without twisting off. A living wheel could not be fed or repaired. A second answer is the ground. Wheels need roads. A third is that selection cannot easily pass through useless half-wheels.",
    "examples": [
-    "A bacterium's flagellar motor turns the tail like a propeller.",
-    "A dung beetle rolls a ball of dung, though she has no wheel of her own.",
-    "The flic-flac spider of Morocco rolls like a wheel down a sand dune.",
-    "A hamster in a wheel runs inside a wheel, which people made."
+    "A dung beetle rolls a ball, and a pangolin rolls into one. Neither has an axle.",
+    "A spider of the Moroccan desert escapes danger by cartwheeling over the sand. The spider is named after the engineer Ingo Rechenberg, who studied them.",
+    "The scientists who worked out the cell's spinning fuel-maker shared a Nobel Prize in 1997."
    ],
    "perspectives": [
     {
-     "who": "Steven Vogel and other biologists",
-     "explanation": "A turning joint has no way to connect nerves and blood vessels across the axle. A living wheel would have to be cut off from the body that feeds it."
+     "who": "Biologists who stress supply, such as Steven Vogel",
+     "explanation": "A freely turning part cannot stay joined to the body's blood and nerves. At the size of a cell the problem vanishes, because parts are fed by molecules drifting in."
     },
     {
-     "who": "Biologists who point to the ground",
-     "explanation": "Wheels do well on smooth, firm roads that hardly exist in nature. On rough ground, a leg gives the animal many ways to step."
+     "who": "Biologists who stress the ground, such as Michael LaBarbera, who wrote on the question in 1983",
+     "explanation": "Even a perfect living wheel would be worse than legs on most natural ground. Wheels are good only where someone has made a road."
     }
    ],
-   "art": "A bacterium with a tail driven by a small round motor, a rolling spider on a sand dune and a bullock cart wheel at the bottom.",
-   "context": "This card shows that copying nature is not always the right answer, because nature has not tried everything."
+   "art": "A bacterium with a spinning thread driven by a small round motor, a spider cartwheeling down a sand dune, and a bullock cart wheel on a road.",
+   "context": "This card shows that living beings have not tried everything, so copying nature cannot be the whole of engineering."
   },
   {
-   "concept": "Behind every copy are people, and the beings they learned from",
+   "concept": "Behind every borrowed idea are the people who studied and built, and the living beings who were studied",
    "status": "defined",
-   "definition": "Biomimicry is done by people. The ideas come from the living things, and the designs, the tests and the machines come from the people who build them.",
-   "description": "The robot RHex came from engineers who studied cockroach running with biologists. SoFi was built by a team in Daniela Rus's laboratory at MIT. The swarm robots were designed by Radhika Nagpal and her students at Harvard. The way spider silk is made came from biologists such as Cheryl Hayashi and from teams such as Anna Rising's in Sweden. Silk weavers in Assam and Karnataka kept the craft of silk alive for centuries. Spiders and cockroaches, termites and fish did not design anything for people. But they were studied, and some were collected. In the cape of 2009 CE, the spiders were released afterwards. Good biomimicry names both the people who designed and the beings who were watched, and asks how they were treated.",
+   "definition": "A living being does not hand over a design. People watch, measure, guess, build, fail and try again. Good biomimicry names those people, and asks how the beings they studied were treated.",
+   "description": "It is easy to say 'the robot copies the cockroach' and leave out everyone in between. Robert Full's students filmed cockroaches for years. Kaushik Jayaram, who grew up in India, built a robot that squeezes through cracks as a cockroach does. Radhika Nagpal's team wrote the rules for the building robots. Cecilia Laschi built the octopus arm. Cheryl Hayashi traced the silk genes, and Anna Rising spun the thread. Some borrowers work far from laboratories. In 1968 in Jaipur, the craftsman Ram Chandra Sharma and the surgeon P. K. Sethi made a rubber foot that bends as a living foot does. Its wearer can squat, sit cross-legged and walk barefoot on rough ground. And the beings themselves? Cockroaches, trout and spiders were kept, tested and sometimes harmed. They are owed care.",
    "examples": [
-    "A paper reporting a robot names the researchers, and the living beings who inspired the design.",
-    "A museum label for a silk cloth names the weaver.",
-    "A scientist who studies cockroach legs keeps the insects in a clean tank and returns them to a colony.",
-    "A group that studies fish asks how the fish are looked after in the tank."
+    "The Jaipur foot has been fitted free of charge to lakhs of people in India and many other countries.",
+    "The Madagascar spiders were released each evening after their silk was drawn.",
+    "Many countries have rules for the care of animals with backbones used in research. Few have such rules for insects and spiders."
    ],
-   "perspectives": [],
-   "one_view": "Crediting the designers and the studied beings is a matter of honesty, and no one disputes it. How living beings used in research should be treated is the subject of ethics rules that differ from place to place.",
-   "art": "A row of portraits of a robotics engineer, a spider biologist and a weaver in Assam, with a cockroach, a spider and a fish beside them.",
-   "context": "This card ends the ladder by naming who did the work and asking how those who were studied were treated."
+   "perspectives": [
+    {
+     "who": "Scientists who work with living animals",
+     "explanation": "They say careful study, with as little harm as possible, has taught people things that now help both people and other animals. Most follow rules about housing, handling and numbers."
+    },
+    {
+     "who": "People who work for animal rights, and many Jain thinkers",
+     "explanation": "They say that curiosity and usefulness do not give people the right to harm another being. They ask researchers to watch living beings in the wild, or use film and models, wherever that can answer the question."
+    }
+   ],
+   "art": "A row of portraits, a robot engineer, a spider biologist, a craftsman holding a rubber foot and a weaver, with a cockroach, a spider and a fish drawn beside them.",
+   "context": "This card names the people behind the designs and asks how the living beings who were studied were treated."
   }
  ],
  "agreed": [
   {
-   "text": "A cockroach can squeeze through a gap only about a quarter of her own height, by flattening her body and bending her legs sideways.",
-   "evidence": "In 2016 CE, a team including the engineer Kaushik Jayaram, working with Robert Full at the University of California, Berkeley, filmed cockroaches running into narrow slits. They found that the insects compress and keep running. The team built a soft, legged robot called CRAM that copies the squeeze."
+   "text": "A cockroach can run through a gap only about a quarter of her standing height.",
+   "evidence": "In 2016 Kaushik Jayaram and Robert Full at Berkeley filmed American cockroaches entering slits as low as about 3 millimetres. The insects flatten their bodies, splay their legs sideways and keep running. The pair built a palm-sized robot with a folding shell, called CRAM, that does the same."
   },
   {
    "text": "A robot the size of an insect can fly.",
-   "evidence": "In 2013 CE, a team led by Robert Wood at Harvard reported the first controlled flight of an insect-sized robot, the RoboBee. It weighed about 80 milligrams, less than two drops of water, and flapped wings about 3 centimetres across. It was held by a thin wire for power."
+   "evidence": "In 2013 a team led by Robert Wood at Harvard reported the first controlled flight of the RoboBee. It weighs about 80 milligrams, less than two drops of water, and flaps wings about 3 centimetres across. A hair-thin wire supplied its power."
+  },
+  {
+   "text": "Robots have searched real disaster rubble.",
+   "evidence": "After the collapse of the World Trade Center towers in New York in 2001, a team led by Robin Murphy sent small robots into gaps too narrow and too dangerous for people or dogs. It was the first recorded use of robots in such a search. Those robots ran on tracks, and their trouble on rubble is one reason legged designs are studied."
+  },
+  {
+   "text": "A spider can tune her silk as she spins.",
+   "evidence": "Measurements by several groups show that the same spider makes stiffer or stretchier dragline depending on how fast she draws the thread, on the temperature, and on what she has eaten. A factory fibre has one fixed recipe."
   }
  ],
  "challenging": [
   {
-   "claim": "Spider silk will soon be made cheaply and in large amounts by bacteria and yeast.",
-   "who": "Companies such as Spiber in Japan and Bolt Threads in the United States, from about 2010 CE",
-   "for": "Genes can be put into cells, and cells make proteins in large tanks. Small amounts of lab-made silk have been spun into thread and sold as cloth.",
-   "against": "The best natural silk has a long, very repetitive protein that is hard to make in a cell. Spinning it as a spider does has also been difficult. Some firms have scaled back.",
+   "claim": "Spider silk will soon be made cheaply and in bulk by bacteria and yeast.",
+   "who": "Companies such as Spiber in Japan and Bolt Threads in the United States, from about 2010",
+   "for": "Cells given silk genes do make silk protein in tanks, and small amounts have been spun and sold as cloth.",
+   "against": "The full silk protein is very long and repetitive, and cells cut it short. Spinning the protein as a spider does is still difficult. Some firms have scaled back or turned to other products.",
    "status": "debated",
-   "context": "This claim says a laboratory can match a spider, and so far the answer is not yet. It is here to show that a natural design can be easier to admire than to copy."
+   "context": "A natural design can be far easier to admire than to copy, and this claim shows it."
   },
   {
-   "claim": "Termites build their mounds by simple local rules, and no termite holds a plan of the whole mound.",
-   "who": "Researchers who follow Pierre-Paul Grasse's work of 1959",
-   "for": "Each worker responds to what she senses nearby and leaves a mark for others. Simple robots following such rules have built structures.",
-   "against": "Some researchers find more complex coordination in real colonies than simple rules give, and a robot copy is not proof of what the termites do.",
+   "claim": "Termites build their mounds by simple local rules, and no termite holds a plan of the whole.",
+   "who": "Researchers following Pierre-Paul Grassé's work of 1959",
+   "for": "Each worker responds to what is close by and leaves a mark for others. Robots given such rules have built towers.",
+   "against": "Biologists who watch living colonies find that termites also respond to air flow, dampness and one another in ways the simple rules leave out. A robot that works does not prove how termites work.",
    "status": "debated",
-   "context": "This is an open question about how much a group can do without a plan, and the way robots copy it has helped to ask it."
+   "context": "This is an open question about how much a group can do without a plan."
+  },
+  {
+   "claim": "Nature's way is always the best way, so engineers should copy living beings as closely as they can.",
+   "who": "Some popular books, advertisements and websites about 'nature-inspired' products",
+   "for": "Living designs have been tested over an immense time and waste little.",
+   "against": "Selection keeps what is good enough, and leaves odd leftovers such as the blind spot in the human eye. Living beings have no wheels, no metals and no fire. The aeroplane succeeded once inventors stopped copying flapping.",
+   "status": "rejected",
+   "context": "This overclaim is common, and the lesson's cards on selection, convergence and wheels show its limits."
+  },
+  {
+   "claim": "If the history of life were run again, much the same designs would appear.",
+   "who": "Simon Conway Morris. Stephen Jay Gould argued the opposite",
+   "for": "Wings, eyes, silk and streamlined bodies have each arisen many separate times.",
+   "against": "Some features have arisen only once, and chance disasters decided which groups survived to try anything at all.",
+   "status": "debated",
+   "context": "This debate decides how much of a living design belongs to physics and how much to accident."
   }
  ],
  "big_questions": [
   {
-   "q": "Three legs always stand firm and four legs sometimes rock. Is that a fact about legs, or a fact about the floor?",
+   "q": "Three legs always stand firm, and four sometimes rock. Is that a fact about legs, about floors, or about something else?",
    "kind": "deep",
-   "hint": "Think about how many points it takes to fix a flat surface in space, and about what a floor is like."
+   "hint": "Ask how many points are needed to hold a flat sheet still, and where that rule would stop being true."
   },
   {
-   "q": "Robots copy insects, but insects were not copying anyone. Who learned from whom, and what exactly was learned?",
+   "q": "A cockroach, a stool-maker and a robot engineer all use three points, and none copied another. Was the tripod invented or discovered?",
+   "kind": "deep",
+   "hint": "Ask whether the rule existed before any of them used it."
+  },
+  {
+   "q": "A spider makes a thread stronger than steel in water at body temperature. Our factories need great heat or strong acid. What is the difference between growing a thing and manufacturing a thing?",
+   "kind": "deep",
+   "hint": "Compare, one stage at a time, how silk and nylon are made, and what is left over afterwards."
+  },
+  {
+   "q": "No one planned the spider's web, and it works. Can there be a design with no designer?",
+   "kind": "deep",
+   "hint": "Think about what the word 'design' means when you use it for a kolam, and for a river's path to the sea."
+  },
+  {
+   "q": "More than a million spiders were collected, silked by hand and released to make one cloth. Is it right to take thread from a living being, and who should decide?",
    "kind": "big",
-   "hint": "Separate the idea from the one who first used it, and ask who can own an idea like a tripod."
+   "hint": "Compare it with wool, honey, milk and cocoon silk. What would you want to know about how each being is treated?"
   },
   {
-   "q": "A spider makes a strong thread in water at body temperature, and our factories need heat and strong acid. What is different about growing a thing and making a thing?",
+   "q": "Large animals have no wheels. Is the wheel something nature failed to find, or something no living being needs?",
    "kind": "deep",
-   "hint": "Compare how a spider's thread is made with how nylon is made, step by step."
+   "hint": "Think about where wheels work well, and who built those places."
   },
   {
-   "q": "A beetle's three-point stand, a camera tripod and a robot's gait are alike, though none copied the others. Is the shape a discovery or an invention?",
-   "kind": "deep",
-   "hint": "Ask whether the rule was made by any of the builders, or was already there to be found."
-  },
-  {
-   "q": "Golden orb spiders were collected, silked by hand and let go to make a cape. Is it right to take thread from a being for cloth, and who should decide?",
+   "q": "Researchers kept cockroaches and trout in tanks to learn how they move, and the robots that resulted may one day find people under rubble. Does the good use make the keeping right?",
    "kind": "big",
-   "hint": "Compare it with taking milk, honey or wool, and with silk from cocoons, and say what you would want to know about how each being is treated."
+   "hint": "Ask what the animals were put through, and whether the same could have been learnt another way."
   },
   {
-   "q": "Nature has no big wheels, apart from tiny motors in cells. Is a wheel something nature failed to make, or something no living being needs?",
-   "kind": "deep",
-   "hint": "Think about where a wheel works, and about the places where living beings live."
-  },
-  {
-   "q": "A trout saves effort by swimming in the whirls of a stone. What other forces of the world might living beings be using that we have not noticed?",
+   "q": "A trout rides swirls of water with a sense people do not have. What might living beings be using around you that you have no way to notice?",
    "kind": "big",
-   "hint": "Think of a bird in a thermal, a seed on the wind and a fish near a reef."
+   "hint": "Think of a vulture circling upward without flapping, and a seed drifting on the wind."
   },
   {
-   "q": "If you could keep only one thing from a fish to copy in a robot, which would you keep, the shape, the bend, the sense of water or something else? Why?",
+   "q": "An insect-sized robot and a bus-sized robot cannot share one design. Is there a 'right size' for each kind of body, and for each kind of machine?",
    "kind": "deep",
-   "hint": "Try imagining a robot that has only one of them and ask what it could do."
+   "hint": "Use the two cubes. What grows faster as a body is enlarged, its weight or the strength of its legs?"
   },
   {
-   "q": "A robot the size of an ant works with simple legs, and a robot the size of a house cannot be made the same way. What would a house-sized walker need to look like?",
-   "kind": "deep",
-   "hint": "Use the cube idea: what happens to weight and to the strength of a leg as the body gets longer?"
+   "q": "When an engineer copies an insect, and the insect's design came from no one, whose idea is it?",
+   "kind": "big",
+   "hint": "Separate the rule, the being who uses it and the person who noticed it. Which of these can be thanked?"
   }
  ],
  "story": {
   "title": "The Web and the Six-Legged Robot",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set on a coffee estate near Madikeri in Kodagu, Karnataka. Chitra, Chikkamma Anitha and Karthik are imagined. What is real: golden orb-weaving spiders spin large yellow webs in the Western Ghats, a six-legged robot can cross rough ground where wheels stick, and spider silk is strong, light and stretchy. Whether nature is a great engineer is a question people disagree on.",
+  "note": "A made-up story set on a coffee estate near Madikeri in Kodagu, Karnataka. Chitra, Karthik and Anitha are imagined. What is real: giant wood spiders spin large golden webs in the Western Ghats, a six-legged robot with springy legs can cross mud and stones where small wheels stick, and spider silk is strong and stretchy. Anna Rising's laboratory thread is real. Whether nature is a great engineer is a question people disagree about.",
   "text": [
-   "It had rained for three days in Kodagu, and the path to the estate shed was a river of red mud. Chitra, who was nine, stood on the verandah of her aunt's cottage with her friend Karthik, who was also nine. Chikkamma Anitha, her aunt, was kneeling in the mud beside a toy-sized wheeled robot that sat tilted in a rut.",
-   "'Stuck again,' said Chikkamma. She was a robot engineer from Bengaluru, and she had come to test a machine for her company. 'Wheels are no good here. Come and see what is working.' She went to the boot of her car and lifted out a box. In it sat a flat robot with six curved legs, each as long as a banana.",
-   "She put it in the mud and switched it on. The legs turned, three together and then the other three. The robot did not slow down. It climbed out of the rut and walked across the red mud, up the slope and onto the stones by the shed.",
-   "'It walks like a cockroach,' said Chitra. 'A bit,' said Chikkamma. 'Three legs on the ground at all times. A triangle, so it cannot rock. The legs are springy, so they bend over stones. We did not make it clever. We made it simple, and we copied how the cockroach does it.'",
-   "Karthik frowned. 'That is cheating. You copied.' 'I did,' said Chikkamma. 'You copy a kolam to learn how to draw one. You learn what the lines are doing. Then you draw your own. I copied an idea, and I tested it, and it failed twice in my workshop before it worked.'",
-   "Chitra was looking at something else. On the coffee bush by the verandah hung a web as wide as an umbrella. It was yellow in the grey light. A big spider sat in the middle, with her long legs spread out. Raindrops hung along the threads like beads, and the web did not break.",
-   "'A golden orb spider,' said Chikkamma. 'Her thread is the strongest thing in this garden, for its weight.' 'Stronger than your robot?' asked Karthik. 'Stronger than steel of the same thickness, they say. And it stretches. Watch.' She touched a leaf to the web. The thread stretched like a hand catching a ball, and came back.",
-   "'Can you make it?' asked Chitra. 'Not yet,' said Chikkamma. 'The spider makes it at the heat of her body, from a liquid in water. We use heat and acid for our strong fibres. Scientists have put the spider's gene into bacteria, and some have made threads. A woman called Anna Rising, in Sweden, spun one in water. It is not as good as the spider's, and it costs a lot.'",
-   "Karthik looked at the spider. 'So the spider is a better engineer than you.' Chikkamma laughed. 'The spider did not plan her web. Spiders whose webs worked well left more young, for a very long time, and the webs we see now are what is left. She is not trying to be strong. She just makes what her body makes.' 'Then who designed it?' asked Chitra. 'No one,' said Chikkamma. 'And that is a thing I still think about. Someone designed my robot. Many people did. Anna Rising did her part. The engineers at the university who studied cockroaches did theirs. The spider and the cockroach did not design anything for us. But we owe them a thank you, and we owe them care.'",
-   "Chitra thought about the three legs. She stood up on the verandah and tried to stand on two feet, and then on one. She wobbled. Then she stood on both feet and the stool behind her, and felt steady. 'A stool,' she said. 'A cockroach, a camera and a robot all found the same thing.' 'Nobody told any of them,' said Chikkamma. 'The floor was already like that.'",
-   "The robot had reached the shed and stood quietly, as three of its legs rested on the stones. The web swayed in the wind. Neither looked like it needed anything more. Chitra, watching them both, was glad she had not had to choose which was better."
+   "It had rained on Kodagu for three days, and the path from the cottage to the drying shed had turned to red mud.",
+   "Chitra, who was ten, stood on the verandah with her friend Karthik. Down on the path, Chitra's aunt Anitha was kneeling beside a small wheeled robot that sat tilted in a rut, its wheels spinning. Anitha built robots in Bengaluru. She had come to the estate for a week to test one where the ground was as bad as she could find.",
+   "'Stuck again,' Anitha called. 'That makes nine times.' She wiped her hands, went to her car and came back with a second machine. This one was flat, with six curved legs like slices of a bangle.",
+   "She set it down in the worst of the mud and switched it on. The legs began to turn, three together and then the other three. The robot rocked a little, as if it were laughing, and walked. It walked out of the rut, up the slope and over the loose stones by the shed.",
+   "'It walks like a cockroach,' said Chitra.",
+   "'That is where we got it,' said Anitha. 'Three feet down, always. A triangle cannot rock. And the legs are springs, so they give on the stones.'",
+   "Karthik folded his arms. 'So you copied. Copying is cheating.'",
+   "Anitha thought about that. 'How did you learn to draw a kolam?'",
+   "'From my grandmother's.'",
+   "'You copied her dots and loops until you saw what the loops were doing. Then you made your own. I copied one thing from the cockroach. Then I built it wrong four times.' She pointed at the wheeled robot. 'That one I designed all by myself. Look where it is.'",
+   "Chitra was not listening any more. Between the verandah post and a coffee bush hung a web as wide as an open umbrella, pale gold in the grey light. Raindrops sat along every thread. In the middle, head down, was a spider as long as Chitra's finger.",
+   "'A giant wood spider,' said Anitha, coming up the steps. 'For its weight, her thread is the strongest thing on this estate. Stronger than the steel in my robot.'",
+   "She picked a dry leaf and pressed it gently against one thread at the edge. The thread gave, further than seemed possible, and then drew back. The spider turned to face the leaf and waited.",
+   "'Can you make that?' asked Chitra.",
+   "'Nobody can. Not properly. She makes it in water, at the heat of her own body. For our strong fibres we need furnaces and acid. A scientist in Sweden, Anna Rising, has spun a thread in water from silk protein made by bacteria. It is a real thread. It is about a quarter as strong as hers.'",
+   "'Then the spider is a better engineer than you,' said Karthik.",
+   "'She has had longer,' said Anitha. 'Spiders have been at it for more years than I can picture. But she did not plan this web, Karthik. Nobody planned it. Spiders whose silk held a little better had more young. Then again, and again. That is all.'",
+   "'Then who invented the triangle?' asked Chitra. 'The cockroach did not plan either. You said so.'",
+   "Anitha opened her mouth and shut it again. 'I do not know what to call it. The cockroach uses it. The carpenter who made that stool uses it.' She nodded at the three-legged stool by the door. 'I use it. None of us made it up.'",
+   "Chitra sat down on the stool and rocked from side to side. It would not rock. She tried the cane chair beside it. That one tipped, very slightly, tock, tock, on the uneven stone.",
+   "'It was in the floor,' she said slowly. 'It was there before the cockroach.'",
+   "'Maybe,' said Anitha. 'Some people would say it is not in the floor either. It is just what three points do, anywhere.'",
+   "Down on the path the six-legged robot had reached the shed and stopped, three feet resting on the stones. The web swung once in the wind and was still. Karthik looked from one to the other.",
+   "'So you did not copy the cockroach,' he said. 'You both copied the same thing.'",
+   "'From where?' said Chitra.",
+   "Nobody answered. The rain began again, and every thread of the web filled with drops and held."
   ],
-  "epiphany": "A tripod works because of how a flat floor meets three points, and anyone who looks for a steady stand finds the same rule. A spider and a robot are held by the same rules of force and balance, even though one grew and one was built, and people who copy nature owe their thanks to both the beings and the people.",
+  "epiphany": "The tripod does not belong to the cockroach or to the engineer. Each of them found a rule about three points that was already true. Copying a living being often means finding, second, something that the being's kind found first.",
   "ask": [
-   "Karthik said copying is cheating. Chikkamma said it is like copying a kolam. Who do you agree with, and what difference does the testing make?",
-   "Chikkamma said the spider did not plan her web, and yet the web works. How can something that is not planned work so well?",
-   "A cockroach, a camera and a robot all stand on three points. Did any of them invent the idea?"
+   "Karthik said copying is cheating. Anitha said it is like learning a kolam. What do you think, and does the testing change anything?",
+   "Chitra said the rule was in the floor before the cockroach. Anitha said it is just what three points do anywhere. Where is a rule like that?",
+   "Nobody planned the spider's web, and it works. How can that be?"
   ],
   "art": [
-   "A six-legged robot walking across red mud with three feet down in a triangle, and a toy wheeled robot stuck in a rut behind it.",
-   "A golden orb spider's web covered with raindrops on a coffee bush, with a leaf pressing a thread so that it stretches.",
-   "A girl standing on a verandah with one foot raised and a stool behind her, looking at a robot on a stone path."
+   "A six-legged robot walking across red mud with three feet down in a triangle, and a small wheeled robot stuck in a rut behind it.",
+   "A wide golden web hung with raindrops between a verandah post and a coffee bush, with a dry leaf pressing one thread so that it stretches.",
+   "A girl on a three-legged stool on a stone verandah beside a cane chair, looking down a muddy path towards a shed."
   ]
  },
  "how_we_found_out": {
-  "story": "In 1709 CE, a magistrate in Montpellier, France, named Francois-Xavier Bon, made stockings and gloves from spider silk. He sent them to the Academy of Sciences in Paris. He had the same hope that many people have had since: that spiders could be farmed for silk, as silkworms are. The Academy asked a naturalist, Rene-Antoine Ferchault de Reaumur, to report on it. In about 1710 CE he found that the silk was fine and strong. But spiders kept together fought and ate each other, and each spider gave very little silk. He judged that farming spiders would never pay. For about three hundred years, nobody found a way round this. The idea that spiders could be farmed was believable, because silkworms had been farmed for thousands of years and a spider's thread is so much stronger. The first real way round came when scientists in the 1990s CE began to put silk genes into other living cells.",
-  "who": "Francois-Xavier Bon and Rene-Antoine de Reaumur, with many later scientists",
-  "when": "1709 and about 1710 CE, and the 1990s CE onward",
-  "wrong_idea": "Spiders can be farmed for silk in the way silkworms are. It was believable because both make thread, and it was shown wrong when the spiders kept together fought and gave too little."
+  "story": "People long believed that spiders could be farmed for silk as silkworms are. It was a fair hope. Silkworms had been farmed for thousands of years, and a spider's thread is far stronger. In 1709 CE François-Xavier Bon, a magistrate in Montpellier in France, gathered spider egg sacs and had stockings and gloves knitted from their silk. He sent them to the Academy of Sciences in Paris. The Academy asked the naturalist René-Antoine de Réaumur to test the idea. About 1710 he reported that spiders kept together killed one another, that each gave very little silk, and that feeding thousands of them on flies was hopeless. For nearly three hundred years nobody found a way round his report. The way round came from a different science. In the 1990s researchers learnt to put a spider's silk gene into other living cells. In 2001 Fritz Vollrath and David Knight explained how the spider spins, and in 2017 Anna Rising's team spun a made silk protein in water.",
+  "who": "François-Xavier Bon, René-Antoine de Réaumur, Fritz Vollrath, David Knight, Anna Rising",
+  "when": "1709 CE to 2017 CE",
+  "wrong_idea": "That spiders can be farmed for silk as silkworms are. It was believable because both spin thread. It was shown wrong when spiders kept together killed one another and gave too little silk."
  },
  "roots": {
-  "context": "You have seen how robots and fibres copy living beings. Now we ask what it means that a beetle, a camera and a robot all stand on three points, and what that tells us about ourselves and the world.",
+  "context": "We have been learning how engineers borrow ideas from insects, fish and spiders. Now we ask what it means that a cockroach, a stool and a robot all stand on three points, and what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Wobble Test, the three-legged stand sat firm on a bent floor, and the four-legged stand rocked. A cockroach, a camera tripod and a robot all use three feet. None of them copied the rest. The rule that three points make a flat plane was already in the floor, there to be found.",
-   "habit": "We say a robot 'copies' an insect, as if the idea belonged to the insect and the engineer took the idea away. The test shows that the rule belongs to the floor, and each builder found it.",
-   "evidence": "The three-legged stand did not rock when a folded paper was put under one leg. The four-legged stand rocked each time. The stands were made from the same card and straws."
+   "truth": "In the Wobble Test, the three-legged stand stays firm on an uneven floor, and the four-legged stand rocks. A cockroach, a camera tripod and a walking robot all stand on three points. None of them copied the others. The rule that three points always share one flat surface was already true, and each of them met it.",
+   "habit": "We say an engineer 'copies nature', as if the idea belonged to the insect and was taken from her. The words hide that the insect did not own the idea either. Both found a rule that belongs to neither.",
+   "evidence": "With a folded paper under one leg, the three-legged stand should tilt and stay put, and the four-legged stand should rock each time. Both stands are made from the same card and straws."
   },
   "three": {
-   "who_am_i": "You stand on two feet and a floor, and your balance is a continual finding of the same rule, in your ears, eyes and feet. You are one of the beings who find what the world already holds.",
-   "what_is_life": "Life finds the rules that are in the world, such as three points, waves in water and layers of chalk. Living beings and engineers look in the same world, and each finds what works.",
-   "what_is_this_world": "The world has rules that do not belong to any builder. A beetle, a robot and a stool each meet them. So the world looks like one thing that many makers can read."
+   "who_am_i": "When you stand, your body is finding balance every moment, with two feet, a floor and the sensors in your ears and ankles. You did not invent balance, and your body meets the same rules as a cockroach's does. You are one of the many beings who find what is already so.",
+   "what_is_life": "Wings arose separately in birds, bats and insects. Silk arose separately in spiders, moths and ants. Life in this lesson is a long finding-out of what the world allows, done by countless beings, none of whom planned it.",
+   "what_is_this_world": "The world holds rules that no builder owns: three points and a surface, water pushed back, bricks with soft layers between. A spider, an oyster and an engineer read the same rules. So the world is one thing that can be read by many."
   },
-  "thread": "A rule that three different builders find alone is a rule of the world. The cockroach, the engineer and the camera maker all met the same floor. Seen this way, copying nature is a way of reading the same book from two sides. Consciousness is the ground from which every builder and every rule arises, and the finder and the found are that ground meeting itself. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "When three builders who never met arrive at one answer, the answer does not belong to any of them. The cockroach, the stool-maker and the engineer each met the same fact about points and surfaces. So 'copying nature' turns out to be two finders meeting the same world. One view holds that the finder and the found arise from one ground, consciousness, and that every discovery is that ground meeting itself. Many scientists do not take that step, and their view is given below.",
   "teachings": [
    {
     "source": "Mundaka Upanishad 1.1.7",
-    "teaching": "As a spider sends out her thread and draws it in, as plants grow from the earth, as hair grows from a living body, so everything comes from the imperishable.",
-    "link": "The spider's thread is a picture of something that comes out of a source and returns to it. In the lesson, a thread comes out of a spider and gets copied into a laboratory, and the rule it follows was there all along."
+    "teaching": "As a spider sends out her thread and draws it in, as plants grow from the earth, as hair grows from a living person, so everything here arises from the imperishable.",
+    "link": "The verse uses the spider's thread as a picture of the many coming out of one source. This lesson followed a real thread from a spider's gland to a laboratory, and found that the rules it obeys were never the spider's alone."
    },
    {
-    "source": "Indra's net, in the Avatamsaka Sutra and the teaching of Fazang of the Huayan school, China, about the 7th century CE",
-    "teaching": "Imagine a net with a jewel at every knot, and each jewel reflecting all the others. Each thing contains the whole.",
-    "link": "A spider's web is a net where a pull on one thread moves all the others. The lesson's stand, spider and robot meet the same rules, and each reflects the whole."
+    "source": "Indra's net, from the Avatamsaka Sutra, as taught by Fazang of the Huayan school in China, about the 7th century CE",
+    "teaching": "Picture a net with a jewel at every knot, each jewel reflecting every other. Nothing in the net exists apart from the rest.",
+    "link": "A web is a real net in which a pull on one thread moves all the others. The robot exists because of the cockroach, the biologist and the rule of three points, each reflected in the others."
    },
    {
-    "source": "Tattvartha Sutra of Umaswati, chapter 5, a Jain text (verse numbers differ between Jain traditions)",
-    "teaching": "Living beings support one another.",
-    "link": "Engineers who learn from fish, spiders and insects depend on them. The lesson's robots would not exist without the beings that were watched."
+    "source": "Tattvartha Sutra of Umasvati, chapter 5, in a line read as 'living beings support one another'",
+    "teaching": "Living beings exist by helping one another. None stands alone.",
+    "link": "Engineers who learn from spiders, fish and insects depend on them. The lesson's last card asks what is owed in return."
    }
   ],
   "science": [
    {
-    "text": "Three points always fix a flat surface in space, and that is why a three-legged stand never rocks. This is geometry.",
+    "text": "Any three points lie on one flat surface, which is why a three-legged stand cannot rock. This is geometry.",
     "status": "settled"
    },
    {
-    "text": "The same shapes and patterns often appear in unrelated living things because physics allows only some solutions. This is called convergence.",
-    "status": "settled"
+    "text": "The same solutions arise separately in unrelated living beings because the laws of physics allow only a few good ones. Whether life's main forms were therefore bound to appear is argued.",
+    "status": "debated"
    }
   ],
   "other_view": {
    "who": "Evolutionary biologists and many engineers",
-   "view": "The tripod appears again and again because of geometry and selection, and no deeper unity is needed to explain it. Reading oneness into it goes beyond the evidence."
+   "view": "The tripod recurs because of geometry and natural selection, and that is a complete explanation. To read a deeper oneness into it adds nothing that can be tested."
   },
   "practice": {
    "title": "Three Points",
    "mins": 3,
-   "say": "Sit on a stool or a chair. Feel your two feet on the floor and your seat on the chair. Those are three places where the world holds you. Notice how you do not rock. Take three slow breaths, and with each out-breath feel the floor hold you.",
-   "kid": "Sit on a chair. Feel both feet and your seat. That is three places where the world holds you. Breathe three times."
+   "say": "Sit on a stool or a chair with both feet flat on the floor. Feel three places where you are held: your left foot, your right foot and your seat. Take three slow breaths. With each breath out, let your weight settle onto those three places. Notice that you are doing nothing to stay steady. Then lift one foot and feel what changes.",
+   "kid": "Sit with both feet flat on the floor. Feel three places that hold you: left foot, right foot, seat. Breathe out slowly three times and let your weight settle. Now lift one foot. What changed?"
   },
   "ask": [
    "If three builders find the same rule without copying, whose rule is it?",
-   "What else do you think the world already holds, that we have not noticed yet?",
-   "Who would you thank, if you had to thank someone for the tripod?"
+   "What else might the world already hold that nobody has noticed yet?",
+   "If you had to thank someone for the tripod, whom would you thank?"
   ],
-  "art": "A camera tripod, a cockroach and a robot standing on three points each, with a thin glowing triangle beneath all three."
+  "art": "A camera tripod, a cockroach and a six-legged robot, each standing on three points, with the same faint triangle drawn beneath all three."
  },
  "open_questions": [
   {
-   "q": "How exactly does a spider turn a liquid into a thread inside her body?",
-   "why_open": "Researchers know the outline: a protein liquid is squeezed and acidified and pulled into a solid. The exact steps, and how the spider controls the strength of the thread, are still being worked out."
+   "q": "Exactly how does a spider turn a watery liquid into a solid thread, and how does she adjust its strength?",
+   "why_open": "The outline is known: the protein is drawn through a narrowing tube, made slightly sour and dried. The fine steps inside the tube are still being worked out, which is one reason made silk falls short."
   },
   {
-   "q": "Will a robot ever walk, swim or fly as efficiently as the animals it copies?",
-   "why_open": "Non-human animals use far less energy for the same movement than most robots do. Engineers do not yet know if the gap comes from muscles, from materials, from control or from all three."
+   "q": "Will a robot ever walk, swim or fly as cheaply in energy as the animal that inspired it?",
+   "why_open": "Animals use far less energy for the same movement than today's robots. Engineers do not yet know how much of the gap comes from muscle, from materials or from control."
   },
   {
-   "q": "How much of a termite colony's building is simple rules, and how much is something more?",
-   "why_open": "Simple robots following local rules can build structures, but that does not prove that termites do the same. Researchers who watch real colonies disagree about how much each worker senses and responds to."
+   "q": "How much of a termite colony's building comes from simple local rules?",
+   "why_open": "Robots following local rules can build, and that shows the idea is possible. Researchers who watch living colonies disagree about how much more the termites sense and do."
   },
   {
-   "q": "Why have large animals never evolved wheels?",
-   "why_open": "Biologists offer reasons, such as the lack of a way to connect blood and nerves across an axle. None has been tested well enough to settle the matter."
+   "q": "Why has no large animal evolved wheels?",
+   "why_open": "Several reasons have been offered: no way to feed a freely turning part, no roads, and no useful half-way stages. None has been tested well enough to settle the question."
+  },
+  {
+   "q": "If life began again, would the same designs return?",
+   "why_open": "Convergence suggests that many would. The part played by chance, such as which groups survived great disasters, suggests that many would not. There is only one history of life to study."
   }
  ],
  "sources": {
@@ -571,34 +746,79 @@
    "Janine Benyus, Biomimicry: Innovation Inspired by Nature, 1997",
    "Steven Vogel, Cats' Paws and Catapults, 1998",
    "Pierre-Paul Grasse, work on termite building and stigmergy, 1959",
-   "Reaumur's report to the Academy of Sciences on spider silk, 1710"
+   "Reaumur's report to the Academy of Sciences on spider silk, 1710",
+   "R. J. Full and M. S. Tu, 'Mechanics of a rapid running insect: two-, four- and six-legged locomotion', Journal of Experimental Biology (1991).",
+   "Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638).",
+   "J. B. S. Haldane, 'On Being the Right Size', Harper's Magazine (1926).",
+   "D. S. Barrett, M. S. Triantafyllou and others, 'Drag reduction in fish-like locomotion', Journal of Fluid Mechanics (1999), on the MIT RoboTuna.",
+   "W. M. Kier and K. K. Smith, 'Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats', Zoological Journal of the Linnean Society (1985).",
+   "C. Laschi and others, 'Soft robot arm inspired by the octopus', Advanced Robotics (2012).",
+   "F. Jacob, 'Evolution and tinkering', Science (1977).",
+   "M. LaBarbera, 'Why the wheels won't go', The American Naturalist (1983).",
+   "R. R. Murphy, 'Trial by fire: activities of the rescue robots at the World Trade Center from 11 to 21 September 2001', IEEE Robotics and Automation Magazine (2004).",
+   "S. Conway Morris, Life's Solution (2003), and S. J. Gould, Wonderful Life (1989)."
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Wobble Test is described on paper and has not been tried, so results are hedged. A grown-up cuts the straws and card with scissors. Straws and small parts must be kept from children under five. In an emergency call 112. Many names of researchers and details of papers are written from memory and are listed for checking. Fact check 11 Dec 2026: about 25 items checked; Madagascar cloth corrected (2009 textile, over a million spiders, about four years; cape followed), dragline thickness narrowed to 3 to 5 thousandths of a millimetre, reflex timing softened, tuna removed from the 'wave' items (a tuna mostly swings its tail). Bio-inspired Indian names added only where already confirmed (Nagpal, Srianand not applicable here). Others rest on the sources listed. Second fact check (11 Dec 2026): 5 confirmed (Nagpal, Kilobots and TERMES 2014; Jayaram 2016; SoFi 2018; Rising 2017; Hayashi at AMNH; silk, octopus two thirds, Madagascar 2009, Bon 1709), 0 corrected, 2 softened (nacre, Reaumur date), 3 left.",
-  "main_investigation": "The Wobble Test: three feet or four. Cut a card square about 10 centimetres across, and a second square of the same size. Have a grown-up cut eight pieces of drinking straw to exactly the same length, about 5 centimetres, by laying them side by side and cutting together. Tape four straws as legs under the corners of one square. Tape three straws under a second card, one at each of three points around the edge. Stand both on a flat table, where both should stand. Slide a folded piece of paper, about one millimetre thick, under one leg of each stand and press gently on the top. The four-legged stand should rock between two positions, and the three-legged stand should tilt a little and then stay put without rocking. Repeat on three spots and write down what happens. Try a coin under one leg for a thicker test. If the four-legged stand rocks even on a flat table, trim the longest leg until it does not. Works in any flat in any season.",
+  "note": "Deep part rewritten 12 Dec 2026 for reading order and clarity. The lesson now opens with what biomimicry is, gives the three-point rule its own card before the insect's walk, explains protein, gene and natural selection before they are used, and separates how fish swim from the robot fish. Cards were added on natural selection and on convergence, because the question 'is nature a great engineer?' and the deep truth both depend on them. A tuna is described as swinging her tail on a stiff body, not as bending in a wave. The Wobble Test is described on paper and has not been tried, so results are written with 'should'. A grown-up cuts the straws and card. Straws and small parts are kept from children under five. Nobody puts two spiders together, and no living being is collected. In an emergency call 112. The Jaipur foot is included as a confirmed Indian design that copies what a living foot does. Mitticool was not included, because a clay cooler copies no living being. New facts added in this rewrite are listed in verify.",
+  "main_investigation": "The Wobble Test: three feet or four. Cut two squares of stiff card, each about 10 centimetres across. A grown-up cuts seven pieces of drinking straw to exactly the same length, about 5 centimetres, by laying them side by side and cutting them together. Tape four straws as legs under the corners of one card. Tape three straws under the other card, spread evenly round the edge. Stand both on a flat table. The child first guesses, with a reason, which stand will cope better with a bump. Then slide a folded paper about 1 millimetre thick under one leg of each stand and press gently on different parts of the top. The four-legged stand should rock between two positions. The three-legged stand should tilt slightly and stay put. Repeat at three places on the table and once with a coin, and write down what happens each time. If the four-legged stand rocks even on the bare table, trim its longest leg until it does not. Works in any flat in any season.",
   "verify": [
    "Nacre figure: 3,000 times is from older tests (Currey, Jackson); newer methods give a smaller gain, so text says up to about.",
    "Reaumur's report of about 1710 was not found in the pages read; Bon 1709 confirmed.",
-   "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5 (needs a reader of the text)."
+   "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5 (needs a reader of the text).",
+   "New in the 12 Dec rewrite, from memory of standard references and needing a check: Otto Schmitt and 'biomimetics' (1950s); wheel climbing a bump lower than about half its height; robots first used in disaster search at the World Trade Center in 2001 under Robin Murphy, on tracks.",
+   "Full and Tu 1991 (cockroach about 50 body lengths a second, two-legged at top speed); Hughes 1952 and Wilson 1966 on the tripod gait; RHex 2001 builders named as Saranlı, Buehler and Koditschek, and RHex crossing railway tracks and stairs; 'preflex'.",
+   "Galileo 1638; Haldane 1926 and his later Indian citizenship and work in Kolkata and Bhubaneswar; weaver ant loads.",
+   "Scott Turner on termite mounds; Kilobots forming a star and a letter K.",
+   "Fish: eel, mackerel and tuna swimming modes; RoboTuna 1994 (Barrett, Triantafyllou); SoFi in Fiji to 18 metres steered by sound (Katzschmann, Rus 2018).",
+   "Kier and Smith 1985; Cecilia Laschi's octopus arm from about 2009.",
+   "Silk: giant wood spider webs 'more than a metre across'; Kevlar invented 1965 by Stephanie Kwolek and spun from sulphuric acid; nylon made at several hundred degrees; Rising's thread at 'a fifth to a quarter' of dragline strength; Jan Johansson as co-leader; Spiber and Bolt Threads products; insulin from bacteria since the 1980s; social spiders in India.",
+   "Madagascar cloth: about eighty people, four years, more than a million spiders, released each evening.",
+   "India: second largest silk maker; Karnataka first in mulberry silk; eri cocoons open-ended; 'ahimsa silk'; pearl oysters of the Gulf of Mannar.",
+   "Nacre: range 'tens to about 3,000 times'; bricks fired at about 1,000 degrees.",
+   "Natural selection card: silk-spinning fossil about 38 crore years old (Attercopus, Devonian); Darwin and Wallace 1858. Life about 380 crore years old.",
+   "Convergence card: silk arising separately in weaver ants and others; cactus and spurge lookalikes; Conway Morris against Gould.",
+   "Jacob 1977 'tinkerer'; giraffe nerve route; LaBarbera 1983; Rechenberg's cartwheeling spider; Nobel Prize 1997 for the cell's rotating fuel-maker.",
+   "Jaipur foot: 1968, Ram Chandra Sharma and P. K. Sethi, rubber, fitted free to lakhs of people. Kaushik Jayaram 'grew up in India' needs confirming.",
+   "Agreed list: cockroach slit of about 3 millimetres (Jayaram and Full 2016); spiders tuning dragline with drawing speed, temperature and food.",
+   "Euclid 'about 2,300 years ago' for three points and a plane; Fazang and Indra's net; Tattvartha Sutra line now cited by chapter only."
   ],
   "flashcard_words": [
    "biomimicry",
-   "tripod gait",
+   "rubble",
+   "tripod",
    "gait",
+   "alternating tripod gait",
+   "springy",
+   "robot",
+   "scaling",
    "swarm",
+   "stigmergy",
+   "propeller",
    "soft robot",
    "lateral line",
-   "silk",
+   "vortex",
    "protein",
-   "gene",
+   "silk",
+   "gland",
+   "orb web",
    "dragline",
+   "strength",
+   "toughness",
+   "spinneret",
+   "silkworm",
+   "cocoon",
+   "pupa",
+   "DNA",
+   "gene",
+   "bacteria",
    "nacre",
-   "evolution",
    "natural selection",
+   "evolution",
+   "fossil",
    "convergence",
-   "stigmergy",
-   "scaling"
+   "axle",
+   "prosthetic foot"
   ]
  },
  "terms": [

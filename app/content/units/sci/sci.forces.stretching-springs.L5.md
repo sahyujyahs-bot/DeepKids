@@ -1,18 +1,18 @@
 # Stretching and springs: twice the pull, twice the stretch, and how to make a spring balance
 `sci.forces.stretching-springs.L5`
 
-**Summary.** Hang one bag from a rubber band and the band grows longer. Hang a bag twice as heavy, and the stretch is about twice as long, for a while. In this lesson you use that rule to make your own scale, mark it with known weights and use it to weigh something new. Then you find out where the rule stops, why it works at all, and who first wrote it down.
+**Summary.** Hang one small bag of water from a spring and the spring grows longer, and with two bags the extra length doubles. Why should a spring be so regular, and is a rubber band just as regular? In this lesson you find the rule, called Hooke's law. You use it to make a weighing scale from a rubber band and a cup of water. Then you look for the places where the rule stops, and ask what a scale is really showing you.
 
-**Intro.** *Hang one steel spoon from a rubber band and mark where the bottom of the band ends. Now hang two spoons together. Where do you think the end will be?* Guess first, then try it. Most people expect twice the stretch, and they are partly right. A rule hides in this guess, and the shop scale, the kitchen scale and the bridge outside your window all depend on it. Today you build a scale of your own from a rubber band and a cup of water. You mark it with weights you know, and you use it to weigh something new. Then you test the rule hard, to see where it holds and where it quietly stops.
+**Intro.** *Hang one steel spoon from a rubber band and mark where the bottom of the band ends. Now think of hanging two spoons together. Where will the end of the band be then?* Guess first, and say why. Then try it. Most people guess that two spoons will pull the band twice as far, and they are nearly right. A rule sits inside that guess. Shop scales, luggage scales and the springs under a scooter seat all depend on the rule. Today you will measure it, draw it and build a scale with it. Then you will test the rule hard, to find where it holds and where it stops.
 
 ## Learning outcomes
-0. I can say Hooke's law in my own words: for a spring, twice the pull gives twice the stretch.
-1. I can measure stretch from the unloaded length and write pull and stretch in a table.
-2. I can draw a graph of pull against stretch and tell a straight line from a curve.
-3. I can use the rule both ways: from a pull to a stretch, and from a stretch to a pull.
-4. I can make a spring balance, mark it with known weights and use it to weigh something new.
-5. I can explain why a scale has a maximum, and why a rubber band makes an uneven scale.
-6. I can explain why a spring balance measures weight and a beam balance compares masses.
+0. You will be able to say Hooke's law in your own words: for a spring, twice the pull gives twice the stretch.
+1. You will be able to measure a stretch from the unloaded length, and write pulls and stretches in a table.
+2. You will be able to draw a graph of pull against stretch, and tell a straight line from a curve.
+3. You will be able to use the rule both ways: from a pull to a stretch, and from a stretch to a pull.
+4. You will be able to make a spring balance, mark it with known weights and use it to weigh something new.
+5. You will find out why every scale has a maximum, and why a rubber band makes a scale with uneven marks.
+6. You will find out why a spring balance measures weight, while a balance with two pans compares masses.
 
 ## Terms
 - **Newton**: The unit for measuring a force, a push or a pull. One newton is about the weight of a 100 gram tomato. *e.g.* A small bag with 100 millilitres of water pulls down with about 1 newton.
@@ -50,243 +50,290 @@
 - **Millilitre**: A small amount of liquid. A thousand millilitres make one litre. *e.g.* A small medicine cup holds about 20 millilitres.
 
 ## Explanations
-### A spring balance turns a pull you cannot see into a length you can read · *defined*
-**Definition:** A spring balance is a spring with a pointer and a row of marks. A weight hung on it pulls the spring longer, and the pointer shows how much.
+### A pull makes a springy thing longer, and the extra length is called the stretch · *defined*
+**Definition:** The stretch is how much longer a spring or a band is than its unloaded length. The unloaded length is its length with nothing hanging on it.
 
-At a fish stall or a vegetable shop you may have seen a hook that hangs from a tube with numbers on it. The seller hangs a bag on the hook, the hook sinks, and a pointer slides along the numbers. Inside the tube is a spring, and the pointer is fixed to the spring's end. The bag pulls the spring longer. So a pull, which you cannot see, has been turned into a length, which you can. The numbers on the tube can be trusted only if one thing is true. A pull twice as big must move the pointer twice as far. Is that true for a spring? The next cards find out.
-- e.g. The hanging scale at a fish market: hook, spring in a tube, and a pointer along a row of kilogram marks.
-- e.g. The newton meter in a school laboratory, which is the same tube and spring with the marks in newtons.
-- e.g. A luggage scale that a family hooks onto a bag before a train or a flight.
-- e.g. A paper strip taped behind a rubber band, with marks you draw yourself, which is the scale you will make.
+Hang a rubber band from a hook and measure it. Say the band is 10 centimetres long. This is its unloaded length, which means its length with nothing pulling on it. Now hang a small bag of water from the band. The bag is the load, the thing that pulls. The band grows to 13 centimetres. The stretch is the extra length only. That is 13 take away 10, which is 3 centimetres. People often write down the whole length by mistake. The whole length includes the band itself, so it says little about the pull. Take the bag off, and the band goes back to 10 centimetres. A thing that returns to its length like this is called elastic.
+- e.g. A spring is 8 centimetres long with nothing on it and 14 centimetres long with a bag on it. The stretch is 6 centimetres, not 14.
+- e.g. A hair band around a plait is stretched all day and returns to its small size when taken off.
+- e.g. The spring under a scooter seat is squashed, not stretched, when a rider sits. A squash is measured the same way, from the unloaded length.
+### A pull is a force, and forces are counted in newtons · *defined*
+**Definition:** A force is a push or a pull. Its size is measured in newtons. On Earth, 100 millilitres of water pulls down with a force of about 1 newton.
+
+To find a rule, you need a number for the pull as well as for the stretch. A push or a pull is called a force. The size of a force is counted in units called newtons, named after the scientist Isaac Newton. One newton is a small force. A tomato of 100 grams resting on your palm presses down with about 1 newton. So does 100 millilitres of water, because that much water has a mass of 100 grams. This gives a kitchen way to make pulls of a known size. A bag holding 100 millilitres of water pulls with about 1 newton. A bag holding 200 millilitres pulls with about 2 newtons. A full one-litre bottle pulls with about 10 newtons.
+- e.g. A medicine measuring cup filled to the 50 millilitre line holds a pull of about half a newton.
+- e.g. A one-kilogram packet of sugar pulls down on your hand with about 10 newtons.
+- e.g. A thin plastic bag weighs so little that its own pull can be left out. A cup is heavier, so you mark zero with the empty cup already hanging.
 ### Hooke's law: twice the pull makes twice the stretch · *defined*
-**Definition:** For many springs, the stretch is proportional to the pull. Double the pull and the stretch doubles. Halve the pull and the stretch halves.
+**Definition:** For many springs the stretch is proportional to the pull. Double the pull and the stretch doubles. Halve the pull and the stretch halves.
 
-Hang a bag of water from a thin steel spring. A bag holding 100 millilitres of water pulls down with a force of about 1 newton. A newton is the unit scientists use for a force, and a force of 1 newton is about the weight of a 100 gram tomato. Say that bag stretches the spring by 2 centimetres. Now hang 200 millilitres, which pulls with about 2 newtons. The stretch is 4 centimetres. With 300 millilitres it is 6 centimetres. Each extra newton adds the same 2 centimetres. Here 'stretch' means how much longer the spring is than when nothing hung on it. That steady rule is called Hooke's law.
+Hang water bags from a thin steel spring, one after another. With a pull of 1 newton the spring stretches 2 centimetres. With 2 newtons the stretch is 4 centimetres. With 3 newtons the stretch is 6 centimetres. Each extra newton adds the same 2 centimetres. Double the pull, and the stretch doubles. Halve the pull, and the stretch halves. When two amounts grow together in this even way, we say one is proportional to the other. So the stretch of this spring is proportional to the pull. The rule is called Hooke's law, after Robert Hooke, who published it in London in 1678. Another spring may give 1 centimetre or 5 centimetres for each newton. The rule is about the equal additions, whatever their size.
 - e.g. A pull of 1 newton gives 2 centimetres, 2 newtons give 4, and 3 newtons give 6.
 - e.g. Half a newton, which is a bag of 50 millilitres, gives 1 centimetre.
-- e.g. Measure from the unloaded length. A spring that is 10 centimetres long with nothing on it and 16 centimetres long with 3 newtons has stretched by 6 centimetres, not 16.
-- **Robert Hooke, in a Latin phrase he published in 1678 CE:** He wrote 'ut tensio, sic vis', which means 'as the stretch, so the force'. He tested coiled springs and long wires by adding weights and measuring each stretch, and he said the rule holds for every springy body.
-- **Later experimenters and engineers, from the 1700s CE onward:** They found the rule holds only for small stretches in most materials, and for some materials not at all. So Hooke's sentence is true of many things, over part of their range, and not of every springy body.
-### Plotted as a graph, the rule is a straight line through zero · *defined*
-**Definition:** On a graph of stretch against pull, a spring that obeys Hooke's law gives a straight line that starts at zero. Any bend in the line shows the rule failing.
+- e.g. A softer spring that stretches 5 centimetres for 1 newton stretches 10 centimetres for 2 newtons and 15 for 3.
+- **Robert Hooke, in a short Latin sentence he published in 1678:** He wrote 'ut tensio, sic vis', which means 'as the stretch, so the force'. He hung weights on coiled springs and on long wires and measured each stretch. He said the rule holds for every springy body.
+- **Experimenters and engineers who tested materials from the 1700s onward:** They found that the rule holds only for small stretches in most materials, and hardly at all in some, such as rubber. So Hooke's sentence is true of many things over part of their range. It is not true of every springy body.
+### Drawn as a graph, Hooke's law is a straight line that starts at zero · *defined*
+**Definition:** A graph is a picture of pairs of numbers. On a graph of stretch against pull, a spring that obeys Hooke's law gives a straight line starting from zero.
 
-Here are the numbers again, as a table. Pull in newtons: 0, 1, 2, 3, 4. Stretch in centimetres: 0, 2, 4, 6, 8. Put the pull along the bottom of a page and the stretch up the side. Mark a dot for each pair, and the dots fall on a straight line. The line starts at the corner, because with no pull there is no stretch. A line like this lets you read values you never measured. Go up from 2.5 newtons to the line, then across, and you read 5 centimetres. A graph also shows trouble quickly. If the dots curve away from the line, the rule has stopped working there.
-- e.g. A stiff spring gives a flat line, because even a big pull makes a small stretch.
-- e.g. A soft spring gives a steep line, because even a small pull makes a big stretch.
-- e.g. Dots at 0, 2, 4, 6 and then 11 centimetres show that something changed after 3 newtons.
+A graph turns a table of numbers into a picture. Draw a line along the bottom of a page for the pull, and mark it 0, 1, 2, 3 and 4 newtons. Draw a line up the left side for the stretch, marked in centimetres. Now put one dot for each measurement. The first dot goes above 1 newton, at the height of 2 centimetres. The next goes above 2 newtons, at 4 centimetres. For a spring that obeys Hooke's law, all the dots fall on one straight line. The line starts at the corner, because no pull gives no stretch. A straight line also lets you read what you never measured. Go up from 2.5 newtons to the line, then across. You read 5 centimetres.
+- e.g. A stiff spring gives a line that climbs slowly, because even a big pull makes a small stretch.
+- e.g. A soft spring gives a line that climbs steeply, because even a small pull makes a big stretch.
+- e.g. Dots at 0, 2, 4, 6 and then 11 centimetres show that something changed after 3 newtons. A bend in the line is where the rule has stopped working.
 ### The rule works both ways: from a pull to a stretch, and from a stretch to a pull · *defined*
-**Definition:** If every extra newton adds the same stretch, then a known pull tells you the stretch, and a measured stretch tells you the pull. Pull divided by stretch stays the same number.
+**Definition:** If each newton adds the same stretch, a known pull tells you the stretch, and a measured stretch tells you the pull. The pull needed for each centimetre is called the stiffness of the spring.
 
-Take the spring that stretches 2 centimetres for each newton. A pull of 5 newtons will stretch it 10 centimetres. That goes from a pull to a stretch. Now go the other way. You hang an unknown bag and the spring stretches 7 centimetres. Each newton gives 2 centimetres, and 7 divided by 2 is 3.5. So the bag pulls with 3.5 newtons. That is exactly how a spring balance weighs. Here is a test for the rule. Divide each pull by its stretch: 1 over 2, 2 over 4 and 3 over 6 are all one half. If these answers are the same every time, the stretch is proportional to the pull. The steady answer, one half newton per centimetre, tells you how stiff this spring is.
-- e.g. A stretch of 7 centimetres means a pull of 3.5 newtons for this spring.
-- e.g. A pull of 5 newtons means a stretch of 10 centimetres.
-- e.g. If the answers to pull divided by stretch were 0.5, 0.5, 0.45 and 0.38, the rule would be failing in the last two.
-### Making a scale: known weights give the marks, and equal steps fill the gaps · *defined*
-**Definition:** To mark a spring balance, hang known weights, mark where the pointer lands for each, and then divide the space between marks into equal steps. This works only where equal pulls give equal stretches.
+Take the spring that stretches 2 centimetres for each newton. If you know the pull, you can work out the stretch. A pull of 5 newtons gives 5 times 2, which is 10 centimetres. Now go the other way. You hang a bag you have never weighed, and the spring stretches 7 centimetres. Each newton gives 2 centimetres, and 7 divided by 2 is 3.5. So the bag pulls with 3.5 newtons. You have weighed a bag with a ruler. Scientists sum up a spring in one number, called its stiffness. The stiffness is the pull needed for each centimetre of stretch. This spring needs half a newton for each centimetre. A stiffer spring needs more newtons for each centimetre.
+- e.g. A stretch of 3 centimetres on this spring means a pull of 1.5 newtons.
+- e.g. Divide each pull by its stretch: 1 by 2, 2 by 4 and 3 by 6. Every answer is one half. The same answer every time is the sign of Hooke's law.
+- e.g. If the answers came out as 0.5, 0.5, 0.45 and 0.38, the rule would be failing for the last two loads.
+### A spring balance turns a pull you cannot see into a length you can read · *defined*
+**Definition:** A spring balance is a weighing tool made of a spring, a pointer and a row of marks.
 
-A scale is made in three moves. First, hang the empty hook and mark the pointer's place as zero. If you use a cup, hang the cup first and call that zero, so its own weight does not count. Second, hang weights you already know, such as 100, 200 and 300 millilitres of water, and mark the pointer's place each time. Third, check that the gaps between the marks are equal. If they are, you may draw marks in between. The halfway point between the 1 and 2 newton marks is 1.5 newtons. Without the rule you could not do that. You would have to hang a weight for every single mark you wanted.
-- e.g. Known weights can be water: 100 millilitres weighs about 1 newton.
-- e.g. The zero mark is where the cup hangs with nothing in it.
-- e.g. In India, the weighing instruments that shops use must be checked and stamped by the state's Legal Metrology department. The checkers use standard weights, and the stamp shows that the scale was marked against known weights.
-- **Weights and measures inspectors in India's states, under the Legal Metrology Act of 2009 CE:** They visit shops and markets with standard weights and check that scales read correctly. The check is repeated because springs and levers can change with use. A scale is trusted because it was checked against weights people agreed on, not because it has numbers on it.
-### A spring balance measures a pull, so on the Moon it would read less · *defined*
-**Definition:** A spring balance shows how hard something pulls on the spring. A beam balance compares one thing with another. So a spring balance reads weight and a beam balance finds equal masses.
+At a fish stall or a vegetable shop you may have seen a steel tube that hangs from a hook, with numbers along its side. The seller hangs a bag on the lower hook. The hook sinks, and a pointer slides down the numbers. Inside the tube is a spring, and the pointer is fixed to the spring's lower end. The bag pulls the spring longer, and the pointer shows how much longer. This tool is a spring balance. It does what you did with the ruler: it reads a stretch and reports a pull. Nobody can see a pull. A spring balance turns the pull into a length, and a length can be seen and read by buyer and seller together.
+- e.g. The hanging scale at a fish market in Kochi or Visakhapatnam has a hook, a spring in a tube and a pointer along kilogram marks.
+- e.g. A luggage scale is hooked onto a bag before a train or a flight, and lifted until the bag hangs free.
+- e.g. The newton meter in a school laboratory is the same tube and spring, with the marks in newtons.
+### Making a scale: known weights give the marks, and equal gaps let you fill in the rest · *defined*
+**Definition:** To calibrate a scale is to hang known weights on it and mark where the pointer rests for each one.
 
-A bag of rice hangs on a spring balance and pulls down with about 10 newtons, and the scale shows 1 kilogram. The marks say kilograms, but the spring only responds to a pull. The pull comes from the Earth's gravity. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons, and a spring balance would show about one-sixth of a kilogram. A beam balance holds the bag in one pan and standard weights in the other. On the Moon it would still say 1 kilogram, because gravity pulls both pans alike. The amount of rice has not changed, and that amount is its mass. The weight lessons explain more.
-- e.g. A spring balance reads a little less at the top of a tall mountain than at the sea, because gravity is slightly weaker.
-- e.g. A traditional shop balance with two pans and a set of standard weights compares masses.
-- e.g. A kilogram mark on a spring balance is the pull that one kilogram of matter makes on Earth, which is about 10 newtons.
-- **Traders of the Indus Valley cities such as Mohenjo-daro and Lothal, about 2600 to 1900 BCE:** They used balances and small stone weights that were cut in matching sizes. Many of the weights go in steps of 1, 2, 4, 8, 16, 32 and 64 units, so traders in different cities could agree on an amount. They were comparing, as a beam balance does, and not measuring a pull.
-- **Makers of kitchen and bathroom scales today:** Many modern scales measure a push or a bend, not a stretch, and then show the answer in kilograms. They are set for the pull of gravity where they were made, so a very exact scale is adjusted for the place where it is used.
-### A scale has a maximum, because past the elastic limit a spring stays long · *defined*
-**Definition:** Every spring has a range in which it follows Hooke's law. Beyond it, the spring may stay longer for good, and then every reading from that scale is wrong.
+The numbers on a spring balance are put there by a person. You can do the same in three parts. First, hang the empty cup and mark the pointer's place as zero. The cup's own weight is then left out of every reading. Second, hang weights you already know, and mark each place. Water works well: 100, 200 and 300 millilitres give the marks for 1, 2 and 3 newtons. Third, measure the gaps between your marks. If the gaps are equal, Hooke's law holds there, and you may draw marks in between. Halfway between 1 and 2 is 1.5 newtons. Marking a scale against known weights is called calibrating it. Where the gaps are not equal, every mark needs its own known weight.
+- e.g. With equal gaps of 2 centimetres, a mark 1 centimetre below the 2 newton mark is 2.5 newtons.
+- e.g. A kitchen scale has a small knob or a button that sets the pointer to zero with the empty bowl on it. That is the same as marking zero with the empty cup.
+- e.g. In India, shop scales are checked and stamped by the Legal Metrology department of each state, using standard weights.
+- **Weights and measures inspectors in India's states, working under the Legal Metrology Act of 2009:** They visit shops and markets with standard weights and check that each scale reads correctly. The check is repeated because springs and levers change with use. A scale is trusted because it was checked against weights that people agreed on. The printed numbers alone prove nothing.
+### A home-made scale is trusted only after you check it with a weight you know · *defined*
+**Definition:** To check a scale, weigh something whose weight you already know. The gap between the reading and the true weight is the error of the scale.
 
-A spring balance with a top mark of 5 newtons is only built to be trusted up to 5 newtons. Hang 10 newtons on it, and the spring may not come back. The empty pointer now sits lower than the zero mark, and every later reading is too big by the same amount. The earlier lesson explained the elastic limit, which is the stretch beyond which a spring does not return. There is a second place worth knowing. Some springs bend away from the straight line before they stop springing back, and some after, so the two limits are not always in the same place. A scale maker stays well inside both.
-- e.g. A fish seller's 10 kilogram scale is ruined by a 15 kilogram load: its empty pointer now rests at 400 grams.
-- e.g. A paper clip bent once springs back a little, and bent far stays bent.
-- e.g. Engineers keep a loaded spring or beam well inside its limit, often with a safety margin of two or more times.
-- **Engineers who design springs, lifts and bridges:** They give each part a safe working load far below the load that damages it. They do this because real parts differ a little from each other and loads are sometimes bigger than expected. A printed maximum on a scale is the same idea.
-### A rubber band is not a Hooke's law material, so its scale has uneven marks · *defined*
-**Definition:** A rubber band's stretch does not grow in step with the pull. Its graph is a curve, not a straight line, so a rubber band scale needs a mark for every weight.
+A scale is not wrong because it is home-made, and not right because it is printed. Check yours. Pour 150 millilitres of water into the cup. The scale should read about 1.5 newtons. If it reads 1.3, your scale has an error of about 0.2 newtons. Say so whenever you use it. A reading of 2.0 then means a weight between about 1.8 and 2.2 newtons. Three habits make readings steadier. Read with your eye level with the pointer, because looking from above or below shifts the number. This shift is called parallax. Wait the same short time before each reading. Hang each load three times and take the middle reading, because one reading can be a fluke.
+- e.g. A passenger looking at a car's speed needle from the side seat reads a different speed from the driver. That is parallax.
+- e.g. Readings of 2.1, 1.9 and 2.0 newtons for the same guava give a middle reading of 2.0.
+- e.g. Many shopkeepers place a stamped weight on the scale in front of a customer who asks, to show that it reads true.
+### A stretched spring pulls back, and the pointer rests where the two pulls are equal · *defined*
+**Definition:** A stretched spring pulls back towards its unloaded length, and a squashed spring pushes back towards it. A load hangs still when the spring's pull up equals the load's pull down.
 
-A steel spring gives a straight line. A rubber band does not. Weigh a rubber band up with water bags of 100 millilitres each, and the steps in the stretch are not all the same. In many bands they are small at the start, nearly equal in the middle, and small again near the end, where the band is stiffening. The middle of the range is the part that behaves most like a spring. So you can use a band for a scale if you stay in the middle and mark every weight you hang. The earlier lesson explained why rubber is different: its pull comes from tangled chains that resist being straightened.
-- e.g. A wide band might stretch 1 centimetre for the first 100 millilitres, 2 centimetres for the second and 1.5 for the third. Your own band will differ.
-- e.g. A hair elastic, a wide office band and a thin cycle-tube strip all give different curves.
+Hold one end of a spring and pull the other end out. You feel the spring pull your hand back towards the coil. Squash the spring, and it pushes your hand out again. Both times the spring's force points back towards its unloaded length. The size of this force follows Hooke's law too: twice the stretch, twice the pull back. Now hang a bag on a spring balance. At first the bag drops and the spring stretches. The more the spring stretches, the harder it pulls up. The bag settles where the spring's pull up is equal to the bag's pull down. Two equal forces in opposite directions are called balanced forces. So read a spring balance only when the pointer is still.
+- e.g. The spring in a click pen pushes back on your thumb for as long as you press.
+- e.g. A luggage scale shows a number that jumps while you lift. The true reading comes when the bag hangs still.
+- e.g. The springs of a trampoline pull the mat back up after a jumper has pushed it down.
+### Every scale has a maximum, because a spring pulled too far stays longer · *defined*
+**Definition:** Every spring has an elastic limit. Stretched less than this, the spring returns to its unloaded length. Stretched more, it stays longer for good.
+
+Look at the top number on a spring balance. A balance marked up to 5 newtons is built to be trusted only up to 5 newtons. Hang 10 newtons on it, and the spring may be pulled past its elastic limit. The elastic limit is the largest stretch from which the spring still returns. Past that limit the metal changes inside, and the spring stays longer. The empty pointer now rests below the zero mark, and every later reading is too big. The straight line on the graph also ends somewhere. Some springs leave the straight line a little before they stop returning, and some a little after. So a maker of scales prints a maximum that stays well inside both places.
+- e.g. A paper clip bent a little springs back. Bent far, the clip stays bent.
+- e.g. A fish seller's 10 kilogram scale, once loaded with 15 kilograms, may rest at 400 grams with nothing on the hook.
+- e.g. The spring from a ball pen, pulled out straight by curious fingers, never becomes a neat coil again.
+- **Engineers who design springs, lifts and bridges:** They give each part a safe working load far below the load that damages it. Real parts differ a little from one another, and loads are sometimes bigger than expected. The printed maximum on a scale is the same idea.
+### Pulled far past the limit, a spring, a wire or a band breaks · *defined*
+**Definition:** The breaking strength of a material is the pull, for each square millimetre of its thickness, at which it breaks. Hooke's law describes only the small stretches long before this.
+
+Keep adding load past the elastic limit, and the material at last breaks. A steel wire first grows thin at one place, called a neck, and then snaps there. A rubber band becomes very stiff near the end of its stretch and then breaks all at once. The broken ends fly back fast. This is why you never stretch a band to more than twice its unloaded length, and keep your face to one side. So a growing pull has three parts. For small pulls, the stretch is proportional to the pull, and the spring returns. For bigger pulls, the spring stays longer. For the biggest pulls, the spring breaks. Hooke's law is a rule about the first part only.
+- e.g. A cotton sewing thread snaps under a pull of a few newtons. A nylon fishing line of the same thickness holds many times more.
+- e.g. Engineers pull sample rods in a testing machine until they snap, and record the pull at the break.
+- e.g. A lift cable is chosen so that its breaking load is many times the heaviest load the lift will ever carry.
+### A rubber band does not obey Hooke's law, so a band scale has uneven marks · *defined*
+**Definition:** The stretch of a rubber band is not proportional to the pull. Its graph is a curve, so a scale made from a band needs its own mark for every weight.
+
+A steel spring gives a straight line on a graph. A rubber band gives a curve, even for stretches from which the band returns. Add water to a cup on a band, 50 millilitres at a time. In many bands the stretch grows by small amounts at first. In the middle the amounts are larger and nearly equal. Near the end they are small again. The middle of the range is the part most like a spring. So a band can still be a scale, if you stay in the middle and mark every weight you hang. Rubber differs from steel inside. Rubber is made of long tangled chains of atoms, and a pull straightens the chains. Steel is made of atoms in neat rows.
+- e.g. One wide band stretched 1 centimetre for the first 100 millilitres, 2 centimetres for the second and 1.5 for the third. Your own band will differ.
+- e.g. A hair elastic, a wide office band and a strip cut from a cycle tube all give different curves.
 - e.g. A catapult band feels easy to pull at first and then suddenly hard.
-- **Scientists who study rubber and other long-chain materials, since the 1940s CE:** They use different formulas for rubber from the one Hooke wrote, because the pull of rubber comes from how the chains are arranged. Hooke's rule is a good fit for steel and a poor fit for rubber.
-### Many springs give a straight line because any smooth curve looks straight up close · *defined*
-**Definition:** The pull between neighbouring atoms changes smoothly with the gap between them. For a very small change in the gap, that smooth change is almost a straight line.
+- **Scientists who have studied rubber and other long-chain materials since the 1940s:** They use formulas for rubber that are different from Hooke's. In rubber the pull comes from tangled chains being straightened, which is not how a steel spring pulls. Hooke's rule fits steel well and rubber poorly.
+### A load left hanging on rubber or plastic keeps stretching slowly · *defined*
+**Definition:** Creep is the slow extra stretch of a material while the same load stays on it. Rubber and plastics creep. Steel springs inside their limit hardly creep at all.
 
-Metal is made of atoms that sit at gaps where their pulls and pushes balance. Pull the metal, and every gap gets a tiny bit bigger. The pull between the atoms grows smoothly with the gap. Draw any smooth curve, and then look at a very short piece of it. That piece is almost a straight line. A spring's stretch spreads over so many atoms that each gap changes by a tiny fraction. So each atom pair is in its nearly straight stretch of the curve, and the whole spring follows a straight rule. Stretch it far enough and the curve shows, which is why the rule stops.
-- e.g. The Earth looks flat from a field, because a small piece of a curve looks straight.
-- e.g. In a molecule, two joined atoms can vibrate to and fro like two balls on a spring. Heavier atoms vibrate more slowly. Swapping an ordinary hydrogen atom for heavy hydrogen lowers the pitch of that vibration to about 0.7 of its old value, as spring sums predict.
-- **Physicists using the picture of atoms joined by springs:** They find it works well for small movements and use it to work out how crystals and molecules behave. It is a model, and a very useful one.
-- **Physicists using quantum theory:** They say atoms are not balls and the 'springs' are the electric pulls of the electrons between the atoms. The spring picture describes the result, and it does not say what the pull is made of.
-### Thick wires stretch less and long wires stretch more · *defined*
-**Definition:** For the same material and the same pull, a wire twice as long stretches twice as much, and a wire twice as thick stretches half as much.
+A steel spring reaches its stretched length at once and stays there. A rubber band does not. Hang a load on a band and mark the end of the band. Look again after a minute, and the band is a little longer. After an hour the band is longer still. This slow extra stretch under a steady load is called creep. Rubber and plastics behave partly like a spring, which returns, and partly like very thick honey, which slowly flows. Take the load off, and the band comes back quickly but not quite all the way for a while. So on a band scale the reading depends on how long you wait. Wait the same short time, about 30 seconds, before every reading.
+- e.g. The plastic handles of a heavy shopping bag are longer at the end of a long walk than at the start.
+- e.g. The rope of a rope cot sags over the months and is tightened again. Such a cot is called a charpai in the North and a kayiru kattil in Tamil.
+- e.g. A wooden shelf that has carried heavy books for years stays bent after the books are taken away.
+- **Materials scientists, who call such materials viscoelastic:** They describe rubber and plastics as a mix of a spring and a slowly flowing liquid. Hooke's law describes the spring part. The flowing part grows with time, and Hooke's law leaves it out.
+### A spring balance measures weight, so on the Moon it would read less · *defined*
+**Definition:** Mass is the amount of matter in a thing. Weight is the pull of gravity on that thing. A spring balance reads weight. A balance with two pans compares masses.
 
-A long wire is like many short springs in a row, so each short piece adds its own stretch and the total grows with the length. A thick wire is like many thin wires side by side sharing the pull, so each takes less. Take a steel wire 1 metre long with a cross-section of 1 square millimetre. Hang 10 kilograms, a pull of close to 100 newtons, and it lengthens by about half a millimetre. A wire 2 metres long gives about 1 millimetre. A wire with 2 square millimetres of cross-section, 1 metre long, gives about a quarter of a millimetre. A number for the material itself, called Young's modulus, sorts steel from aluminium from rubber, and it does not depend on the shape.
-- e.g. Steel is about three times stiffer than aluminium, so the same wire stretches about three times as far in aluminium.
-- e.g. Rubber is thousands of times less stiff than steel, so a rubber strip stretches a very large amount for the same pull.
-- e.g. A long thin guitar string changes pitch easily when tightened, and a short thick one hardly stretches.
-- **Thomas Young, a physician and scientist, who described the material number in 1807 CE:** He saw that the number for steel does not depend on whether you test a thin wire or a thick rod. The number belongs to the material, and the shape comes in separately.
-- **Wootz steel makers of South India, from about two thousand years ago:** Their crucible steel was made in Tamil Nadu, Karnataka and Andhra Pradesh and was carried across the world for blades. Blade makers valued steel that flexes and then springs straight again, and they worked out how to make it by trying, long before anyone measured a modulus.
-### Everything is a very stiff spring: a table dips under a book · *defined*
-**Definition:** Solid things squash, bend or stretch a little under a load and push back in proportion. Their stretches are tiny because they are very stiff, not because they have no spring.
+A one-kilogram bag of rice hangs on a spring balance in Madurai. The Earth's gravity pulls the bag down with about 10 newtons, and the pointer rests at the mark for 1 kilogram. The mark says kilograms, but the spring only stretches to a pull. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons there. The spring balance would show about one-sixth of a kilogram, though no rice has been lost. The amount of rice is its mass. The pull of gravity on the rice is its weight. A balance with two pans compares the bag with iron weights. On the Moon both pans are pulled less, so that balance would still say 1 kilogram.
+- e.g. A very exact spring balance reads slightly less on a high mountain pass than at the seashore, because gravity is slightly weaker higher up.
+- e.g. A goldsmith's small balance with two pans compares the gold with tiny standard weights.
+- e.g. An astronaut in the space station cannot use either balance in the usual way. Nothing there hangs down or presses on a pan.
+- **Traders of the Indus Valley cities such as Mohenjo-daro and Lothal, about 2600 to 1900 BCE:** They used balances with two pans and small cubes of stone cut as standard weights. Many of the weights double in size: 1, 2, 4, 8, 16, 32 and 64 units. Traders in cities far apart could agree on an amount. They were comparing masses, as every two-pan balance does.
+- **Makers of electronic kitchen and bathroom scales today:** Their scales measure how much a small metal piece bends under the load, and show the result in kilograms. Like a spring balance, such a scale reads a pull. A very exact one is adjusted for the strength of gravity in the place where it is used.
+### A longer wire stretches more, and a thicker wire stretches less · *defined*
+**Definition:** For one material and one pull, a wire twice as long stretches twice as much. A wire with twice the cross-section stretches half as much. The cross-section is the area of the cut end.
 
-Put a book on a table. The table top dips down by a very small amount, too small to see. The dip makes the table push up on the book, and when the push equals the book's weight, the book rests. The same rule applies. A heavier book makes a bigger dip and a bigger push, so the table behaves like a spring that is almost impossibly stiff. This is the reason the ground pushes back, which the normal force lessons explain. It is also why a bridge sags a little when a lorry crosses it and rises again after.
-- e.g. Engineers load-test a new bridge with heavy lorries and measure how far it dips, then compare with their sums.
-- e.g. A diving board is a spring, and its dip is easy to see.
-- e.g. A very long thin ruler laid across two books and loaded in the middle dips enough to see, and a table does the same, only far less.
-- **Civil engineers who test bridges and buildings:** They treat every beam as a spring and check the dip. If a bridge dips more than the sums say, something is wrong, even when it looks safe.
-### A spring pulls back towards rest, and its pull has a direction · *defined*
-**Definition:** A stretched spring pulls back towards its rest length, and a squashed spring pushes back towards its rest length. The spring's force always points the opposite way to the change you made.
+A straight wire is a spring too, a very stiff one. How far a wire stretches depends on its shape. A long wire is like many short wires joined end to end. Each short piece stretches a little, so twice the length gives twice the stretch. A thick wire is like many thin wires side by side, sharing the pull. The area of the cut end of a wire is called its cross-section. Take a steel wire 1 metre long with a cross-section of 1 square millimetre. Hang 10 kilograms on it, a pull of nearly 100 newtons. The wire grows by about half a millimetre. A wire 2 metres long grows by about 1 millimetre. A wire with twice the cross-section grows by about a quarter of a millimetre.
+- e.g. Two rubber bands tied end to end stretch about twice as far as one band under the same cup of water.
+- e.g. Two rubber bands side by side stretch about half as far as one band under the same cup.
+- e.g. The thick steel cables of the Bandra-Worli Sea Link in Mumbai are bundles of many thin wires, each sharing the pull.
+- **Thomas Young, an English doctor and scientist, in lectures printed in 1807:** He described a number for each material that says how stiff the material itself is, whatever the shape of the piece. It is now called Young's modulus. Steel has a high number and rubber a very low one. The shape of the piece is counted separately.
+- **Makers of wootz steel in South India, from about two thousand years ago:** They made steel in small clay pots in what are now Tamil Nadu, Karnataka, Telangana and Andhra Pradesh. Their steel was traded across Asia for blades. Sword makers valued a blade that bends and springs straight again. The makers learned how to get this by trial, long before anyone measured a stiffness.
+### Every solid thing is a very stiff spring: a table dips under a book · *defined*
+**Definition:** Solid things squash, bend or stretch a little under a load and push back. The change is tiny because solids are very stiff.
 
-Hold the end of a spring and pull it out. The spring pulls your hand back towards the coil. Squash it, and the spring pushes your hand out. In both cases the spring's force points back towards the rest length, which is the opposite way to the movement you made. The size of the force follows the same rule, twice the change and twice the force. So for squashing the number is again 2 centimetres per newton, but the force has the opposite direction. When the pointer holds still on a balance, the spring's pull up equals the pull of the bag down. That is why the scale shows the weight only when the bag is still, as the balanced forces lessons showed.
-- e.g. The spring in a click pen pushes back when you press it, and keeps pushing until you let go.
-- e.g. A trampoline's springs pull the mat back up after you have pushed it down.
-- e.g. A mattress with springs inside pushes up against you in proportion to how much you sink.
-### Stretch twice as far and the spring stores four times the energy · *defined*
-**Definition:** The energy stored in a stretched spring is half the pull multiplied by the stretch. Since the pull grows with the stretch, doubling the stretch makes the stored energy four times bigger.
+Put a book on a table. The table top dips by an amount far too small to see. The dip makes the table push up on the book, just as a squashed spring pushes back. A heavier book makes a deeper dip and a bigger push. The book rests where the table's push up equals the book's weight. So a table is a spring that is thousands of times stiffer than the one in a pen. The same is true of a floor under your feet and a road under a bus. A bridge sags a little when a loaded lorry crosses and rises again afterwards. Before a new bridge opens, engineers park heavy lorries on it and measure the sag. They compare the sag with what their sums said.
+- e.g. A diving board at a swimming pool is a spring whose dip is easy to see.
+- e.g. A long plastic ruler laid across two books and pressed in the middle dips enough to see. A table does the same, only far less.
+- e.g. A coir mattress and a steel cot both push up on a sleeper. The mattress dips by centimetres and the steel by a hair's width.
+- **Civil engineers who test bridges and buildings:** They treat every beam as a spring and measure its dip under a known load. If a bridge dips more than the sums say, something is wrong inside, even when the bridge looks sound.
+### Why a straight line? A small piece of any smooth curve looks straight · *defined*
+**Definition:** The force between neighbouring atoms changes smoothly as the gap between them changes. For a very small change in the gap, a smooth curve is almost a straight line.
 
-To stretch a spring you push a hand through a distance against a pull that grows as you go, and the work you do is stored. Take the spring with 2 centimetres per newton. To stretch it 4 centimetres you need a pull that grows from 0 to 2 newtons, so the average pull is 1 newton. One newton through 0.04 metres is 0.04 joules. A joule is the energy to lift an apple of close to 100 grams through 1 metre. Now stretch it 8 centimetres. The pull grows to 4 newtons and the average is 2 newtons, through 0.08 metres, so the energy is 0.16 joules. Twice the stretch gave four times the energy. On a graph, this energy is the area of the triangle under the line.
-- e.g. Stretched 4 centimetres, the spring stores 0.04 joules. Stretched 8 centimetres, it stores 0.16 joules, which is four times as much.
-- e.g. A catapult pulled twice as far throws a stone not twice but about four times the energy, and so the stone goes much faster.
-- e.g. A wound-up clockwork toy stores energy in a flat spring and spends it as the toy moves.
-- **Makers of composite bows across India and Asia:** They glued thin strips of horn on the belly of a wooden bow, where it is squeezed, and strips of sinew on the back, where it is stretched. Each material is strong where the bow needs it, and so the bow stores more energy than a plain wooden bow of the same size.
-- **Richard Feynman, in his Lectures on Physics, volume 1, chapter 4:** He wrote that in physics today we have no knowledge of what energy is. Physicists work out a number called energy that stays the same when things change, and it works, even though the word has no final definition.
-### Time changes it: a load left on a plastic or rubber strip keeps stretching · *defined*
-**Definition:** Some materials keep stretching slowly while a load stays on. This is called creep. It means a reading depends on how long you wait.
+Every solid is made of atoms, which are particles far too small to see. In steel, each atom sits at a certain gap from its neighbours. Closer than that, the atoms push each other apart. Further than that, they pull each other back. These pushes and pulls are electric forces. Stretch a spring, and every gap grows by a tiny fraction. The pull between neighbours grows smoothly as the gap grows. A graph of that pull against the gap is a curve. Now think of the Earth. The Earth is round, yet a cricket field looks flat, because a small piece of a curve looks straight. Each gap in the spring changes so little that it stays on a nearly straight piece of its curve. Stretch further, and the curve begins to show.
+- e.g. A spring stretched by 2 centimetres has millions of millions of gaps sharing that stretch. Each gap changes by a tiny fraction of its size.
+- e.g. A large circle drawn on the ground with a rope looks like a straight line if you look at only a hand's width of it.
+- e.g. In rubber the pull comes from long chains being straightened, which is a different cause. That is one reason rubber gives a curve.
+- **Physicists who picture a solid as balls joined by small springs:** They find this picture works well for small movements, and they use it to work out how crystals and molecules shake and carry sound. They call it a model, which means a simplified picture that gives correct answers within a range.
+- **Physicists who use quantum theory, the modern theory of atoms:** They say atoms are not hard balls. The 'springs' are the electric pulls of the electrons that neighbouring atoms share. The spring picture describes the result well. It does not say what the pull is made of.
+### A stretched spring stores energy, and twice the stretch stores four times as much · *defined*
+**Definition:** Stretching a spring stores energy in it. Because the pull grows as the stretch grows, doubling the stretch stores four times the energy.
 
-A steel spring stretches to its length at once and stays there. A rubber band or a plastic strip does not. Hang a load on a band and mark its end. Look again after a minute, and the band is a little longer. After an hour it is longer still. The material is partly a spring, which returns, and partly like very slow honey, which flows. Take the load off and the band springs back quickly, but not all the way for a while. This is why you wait the same short time, say 30 seconds, before reading each stretch. A scale that hangs on one load for a day reads differently. Here time means what a clock counts, and science has no final definition of time.
-- e.g. A heavy shopping bag with plastic handles gets longer handles after being carried for a long walk.
-- e.g. A rope bed, a charpai, sags after months of use, and its owners tighten the rope.
-- e.g. A bookshelf that has carried heavy books for years bends more than a new one.
-- **Materials scientists, who call such materials viscoelastic:** They describe plastics and rubber as a mix of a spring and a slow-flowing liquid. Hooke's law describes the spring part and leaves out the flowing part, and that part grows with time.
-### Hooke's spring, a watch and a quarrel about who thought of it first · *debated*
-**Definition:** Robert Hooke wrote the stretch rule in 1678 CE, and he said he had thought of a spring to regulate watches before Christiaan Huygens did. Historians still weigh the evidence.
+Pull a catapult band back and let go, and the band throws a paper ball. The stretched band was storing something that could make the ball move. Scientists call it energy, and count it in units called joules. One joule is about the energy needed to lift a 100 gram tomato by 1 metre. Take the spring that stretches 2 centimetres for each newton. To stretch it 4 centimetres, your pull grows from 0 to 2 newtons, so the average pull is 1 newton. To stretch it 8 centimetres, your pull grows to 4 newtons, with an average of 2. You pulled twice as hard on average, through twice the distance. Two times two is four. So the stored energy is four times as much.
+- e.g. Stretched 4 centimetres, this spring stores 0.04 joules. Stretched 8 centimetres, it stores 0.16 joules.
+- e.g. On the graph of pull against stretch, the stored energy is the area of the triangle under the line. A triangle twice as wide and twice as tall has four times the area.
+- e.g. A wind-up toy stores energy in a coiled flat spring and spends it as the toy runs across the floor.
+- **Makers of composite bows across India and Central Asia:** They glued horn to the inner face of a wooden bow, where the bow is squeezed. They glued sinew to the outer face, where the bow is stretched. Sinew is the tough cord that joins muscle to bone. Each material sits where it works best, so the bow stores more energy than a plain wooden bow of the same size.
+- **Richard Feynman, in his Lectures on Physics, volume 1, chapter 4:** He wrote that in physics today we have no knowledge of what energy is. Physicists calculate a number called energy that stays the same when things change. The number works every time, though the word has no final definition.
+### Robert Hooke first printed his rule as a puzzle of scrambled letters · *defined*
+**Definition:** In 1676 Robert Hooke printed the letters 'ceiiinosssttuv'. In 1678 he gave the answer: 'ut tensio, sic vis', Latin for 'as the stretch, so the force'.
 
-Robert Hooke was the son of a country curate, and he began in London as a paid assistant to the chemist Robert Boyle. He built Boyle's air pump and later ran the experiments of the Royal Society. In 1676 he printed a puzzle of scrambled letters, 'ceiiinosssttuv', which hid his rule so that nobody could copy it before he was ready. In 1678 he gave the answer: 'ut tensio, sic vis'. Hooke also claimed he had made a spring-regulated watch earlier than Christiaan Huygens, who showed his own spring watch in 1675. The fight with Huygens was bitter. In a watch, a small coiled spring swings the balance wheel back and forth at a steady beat, and that works because of the rule.
-- e.g. A watch hairspring is a coil as thin as a hair, and it winds and unwinds in proportion to its twist.
-- e.g. The scrambled puzzle was a common way to claim an idea without telling it. Galileo and Huygens also used anagrams.
-- e.g. Hooke is also known for the word 'cell' in biology, after the box-like spaces he saw in cork under a microscope in 1665 CE.
-- **Robert Hooke's side:** He said he had shown the idea of a spring balance wheel to people in London in the 1660s and that it was taken from him. Some of his friends supported his claim.
-- **Christiaan Huygens's side:** He had built a spring watch by 1675 and showed it, and he argued he had thought of it independently. Some historians think each man probably had the idea separately, and that Hooke's earlier claim cannot be proved either way.
-### Sthitisthapaka: an old Indian name for springiness · *idea*
-**Definition:** Thinkers of the Vaisheshika school in India listed elasticity as a quality of things that brings a bent or stretched thing back to its shape. They called it sthitisthapaka. It is an old idea, not an explanation.
+The rule has a person behind it, and he did not start with advantages. Robert Hooke was born in 1635, the son of a church curate on the Isle of Wight in England. He came to science as a paid assistant to the chemist Robert Boyle, and built Boyle's air pump. Later he ran the weekly experiments of the Royal Society, a club of scientists in London. In 1676 Hooke printed a row of fourteen letters: ceiiinosssttuv. It was a puzzle that hid his rule. A scientist could print such a puzzle to prove later that the idea was already his, without telling anyone the idea. Two years later Hooke gave the answer. The letters spell 'ut tensio, sic vis', which means 'as the stretch, so the force'.
+- e.g. Count the letters in 'ut tensio sic vis' and you find the same fourteen. There are three of i, three of s and two of t, and one each of c, e, n, o, u and v.
+- e.g. The Italian scientist Galileo sent a letter puzzle in 1610 to claim what he had seen through his telescope.
+- e.g. Hooke also gave biology the word 'cell', after the small box-like spaces he saw in a slice of cork in 1665.
+### Hooke and Huygens quarrelled over who first put a spring inside a watch · *debated*
+**Definition:** A watch keeps time with a tiny coiled spring called a hairspring. Robert Hooke and the Dutch scientist Christiaan Huygens both claimed the invention, and historians have not settled it.
 
-Vaisheshika is a school of Indian philosophy that traces back to the teacher Kanada, and its thinkers sorted the qualities of things with great care. In the later writings of this school, such as those of Prashastapada, one quality is the power that brings a bent or stretched thing back to its first shape. A bent bow and a bent bough are the examples. They gave it a name, sthitisthapaka, which means setting back into the state. This matches what we see in a spring. But naming a quality does not say why a thing has it. The modern answer is that atoms pull and push on each other with electric forces. Hooke's rule adds a number to the name.
-- e.g. A bamboo bent by a gust of wind and then straightening again.
-- e.g. The bough of a mango tree that bends under a monkey's weight and swings back as she leaves.
-- e.g. A bow drawn back by an archer and returning to its shape when the string is let go.
-- **Thinkers of the Vaisheshika school, such as Prashastapada:** They said a bent thing returns because of a quality that belongs to it. They were sorting and naming what they saw, and doing it with care.
-- **Physicists today:** They say the return comes from the electric pulls between atoms, which the four forces lesson describes. A name answers 'what do we call it'. The question 'why does it return' needs the atoms.
-### How much to trust a home-made scale: check it, wait, and stay in the range · *defined*
-**Definition:** A scale you make is trusted only after you test it on a weight you already know. Read it the same way each time, and stay in the part of its range where you marked it.
+Inside a wind-up watch a small wheel swings to and fro. A coiled spring as thin as a hair, called a hairspring, pulls the wheel back each time. The pull back grows in proportion to the twist, which is Hooke's law for a coil. Because of this, each swing takes the same time, whether the swing is wide or narrow. So the watch ticks evenly. In 1675 the Dutch scientist Christiaan Huygens announced a watch with such a spring. Hooke was furious. He said he had shown the same idea to people in London years earlier, in the 1660s. Each man had friends who supported him. The quarrel lasted for years, and it was never settled while they lived.
+- e.g. With a grown-up's leave, open the back of an old wind-up watch. You can see the hairspring winding tighter and looser many times a second.
+- e.g. A plastic ruler held flat over a table edge and twanged swings at the same beat whether the twang is big or small.
+- e.g. Before the hairspring, pocket watches could be wrong by many minutes in a day.
+- **Robert Hooke and his supporters in London:** Hooke said he had designed a watch with a spring on its swinging wheel in the 1660s. He said he had shown the plan to members of the Royal Society. He believed the idea had been passed on to Huygens.
+- **Christiaan Huygens and his supporters:** Huygens had a working spring watch made in Paris in 1675, and said the idea was his own. He pointed out that Hooke had published no working design.
+- **Historians of science who have read both men's papers:** Some think the two men reached the idea separately. Notes found among Hooke's papers show that he worked on spring watches early. They do not prove that his first design worked. The question of who was first stays open.
+### Sthitisthapaka: an old Indian name for the power to spring back · *idea*
+**Definition:** Thinkers of the Vaisheshika school in India listed springiness among the qualities of things. They called it sthitisthapaka, the quality that sets a thing back into its state.
 
-Your own scale is not wrong because it is home-made, and a printed one is not right because it is printed. Check yours. Weigh something whose weight you know, such as 150 millilitres of water, and see if it reads near 1.5 newtons. If it reads 1.3 or 1.7, your scale has an error of about 0.2 newtons, and you must say so when you use it. Read at eye level, always at the same spot on the pointer, and always after the same wait. Hang each load three times and use the middle value, because one reading can be a fluke. Never weigh anything that makes the band stretch more than your top mark.
-- e.g. A scale reads 1.3 newtons for 150 millilitres of water. The error is about 0.2 newtons, so a reading of 2.0 means a weight between about 1.8 and 2.2.
-- e.g. Reading from above or below the pointer changes the number, a trick of the eye known as parallax.
-- e.g. A shop checks its scale every morning with a standard weight.
-### Do we measure force, or only a stretch? · *idea*
-**Definition:** A spring balance shows a length. We call the length a force because the same number comes out in other tests too. What a force finally is has no agreed answer.
+Long before Hooke, thinkers in India had noticed springiness and given it a name. Vaisheshika is a school of Indian philosophy that began with the teacher Kanada. Its thinkers made careful lists of the qualities that things have, such as colour, weight and fluidity. In later writings of the school, such as the work of Prashastapada, one quality in the list is sthitisthapaka. The word means 'setting back into its state'. It is the quality that brings a bent or stretched thing back to its first shape. A bent branch and a drawn bow were the usual examples. The name fits what a spring does. A name is not yet an explanation, though. Hooke added a number to the quality, and atoms later gave a cause.
+- e.g. A bamboo bends in a gust of wind and straightens again.
+- e.g. The bough of a mango tree bends under a monkey and swings back as she leaps away.
+- e.g. A bow returns to its shape when the archer lets the string go.
+- **Thinkers of the Vaisheshika school, such as Prashastapada:** They said a bent thing returns because of a quality that belongs to it. They were sorting and naming with care what anyone can observe.
+- **Physicists today:** They say the return comes from electric pulls and pushes between atoms. Naming a quality answers the question 'what shall we call this?'. The question 'why does the thing return?' needed atoms.
+### A scale shows a stretch: do we ever measure a force directly? · *idea*
+**Definition:** A spring balance shows a length. We call that length a force because other ways of measuring give the same number. What a force finally is has no agreed answer.
 
-You never saw the pull of the water bag. You saw the band grow longer. From that, and from the rule, you said the pull was 2 newtons. Scientists treat force as a quantity that is defined by what it does. A spring balance gives one way to measure it. Another way is to let the same force speed up a cart and measure how fast the speed changes. The two ways give the same number, and that agreement is why we trust that 'force' is one real thing. But a spring balance never shows a force by itself. It shows a stretch, and the stretch is trusted because a standard says what a newton is.
-- e.g. A pull of 2 newtons on a spring stretches it 4 centimetres. The same pull on a cart of 1 kilogram speeds it up by 2 metres per second each second.
-- e.g. A thermometer is similar. It shows the length of a liquid and we call that length a temperature.
-- **Most physicists, who define force by what it does:** A force is whatever changes the motion of a thing or its shape, measured by the change. Spring stretch and speeding up both count. Agreement between the two ways of measuring supports this.
-- **Ernst Mach, a physicist and philosopher, in his book 'The Science of Mechanics' of 1883 CE:** He argued that 'force' is largely a name we give to a relationship between motions and not a thing hiding behind them. Few physicists take his view whole, though many accept the care behind it.
+Think back over what you did with the band. You never saw the pull of the water. You saw a band grow longer, and you worked out the pull from the rule. Is there another way to catch a force? There is one. Let a steady pull drag a toy cart along, and measure how quickly the cart gains speed. A bigger pull makes the cart gain speed faster. The size of the force worked out this way matches the size read from a spring. That match is the reason scientists treat force as one real quantity. Yet both ways measure something else: a length, or a change of speed. No instrument shows a force by itself. Science uses the word 'force' with great success, and still has no final definition of it.
+- e.g. A pull of 2 newtons stretches the lesson's spring by 4 centimetres. The same pull makes a 1 kilogram cart gain 2 metres per second of speed in every second.
+- e.g. A thermometer is similar. It shows the length of a thread of liquid, and we read that length as a temperature.
+- **Most physicists, who define a force by what it does:** They say a force is whatever changes the motion of a thing or changes its shape, and its size is measured by that change. The stretch of a spring and the speeding up of a cart agree with each other, and this supports their view.
+- **Ernst Mach, a physicist and philosopher in Prague, in his book 'The Science of Mechanics' of 1883:** He argued that 'force' is mainly a name for a pattern in how things move, and not a hidden thing behind the motion. Few physicists accept his view whole. Many respect the care behind it.
 
 ## Mostly agreed
-- Every solid thing squashes, bends or stretches a little under a load, and returns when the load is taken off, as long as the load is small enough. *How we know:* Engineers fit strain gauges and measuring rods to bridges, aircraft wings and building frames, and record small dips and lengthenings under known loads. The dips return to zero when the load leaves, provided the load stayed inside the limit.
-- Steel is about three times as stiff as aluminium, and rubber is thousands of times less stiff than steel. *How we know:* Test machines pull standard samples of each material and measure the stretch for each pull. The measured stiffness numbers, in gigapascals, are close to 200 for steel, close to 70 for aluminium and well under 0.1 for rubber. They come out the same in laboratories in different countries.
-- Two joined atoms vibrate like two weights on a spring, and the pitch of the vibration follows the spring sums. *How we know:* Chemists shine infrared light through gases and see which pitches the molecules absorb. When ordinary hydrogen in a molecule is swapped for the heavier hydrogen called deuterium, the pitch drops to about 0.7 of its old value. The sum for a heavier weight on the same spring predicts this.
+- The same bag reads about half a percent less on a spring balance at the equator than at the poles. *How we know:* Gravity has been measured all over the Earth with very exact instruments. It is weakest at the equator and strongest at the poles. Two causes add up: the Earth spins, and the Earth bulges a little at the equator. A two-pan balance shows no such difference, because both pans are affected alike.
+- Steel is about three times as stiff as aluminium, and rubber is thousands of times less stiff than steel. *How we know:* Testing machines pull standard pieces of each material and record the stretch for each pull. The stiffness of steel comes out close to 200 gigapascals, and that of aluminium close to 70. The gigapascal is the measure engineers use for the stiffness of a material. Rubber comes out far below 1. Laboratories in different countries get the same numbers.
+- Two atoms joined in a molecule shake to and fro like two weights on a spring, and the spring sums give the right pitch. *How we know:* Chemists shine infrared light, a kind of light our eyes cannot see, through a gas. The molecules take in only the light that matches their own shaking. Swap the ordinary hydrogen in a molecule for heavy hydrogen, called deuterium. The pitch of the shaking drops to about 0.7 of its old value. The sum for a heavier weight on the same spring predicts this drop.
+- A steel spring can crack after very many small stretches, even though each stretch stayed inside the elastic limit. *How we know:* Engineers call this metal fatigue. Testing machines stretch and release sample springs millions of times and count how many stretches each one survives. Tiny cracks start at scratches and grow a little with each stretch. This is why the springs of buses and railway coaches are inspected and replaced on a schedule.
 
 ## How we found out
-**Robert Hooke, Christiaan Huygens, Robert Boyle, Thomas Young, 1675 CE to 1807 CE.** For a long time people spoke of springiness as a hidden power inside a bow or a bent branch, a lively quality that came with the material. In the 1670s Robert Hooke hung weights on long wires and on coiled springs and measured each stretch. He was a poor curate's son who had become the Royal Society's curator of experiments in London. He saw that doubling the load doubled the stretch. In 1676 he printed the rule as a jumble of letters so no one could take it. In 1678 he gave the answer, 'ut tensio, sic vis'. At about the same time the Dutch scientist Christiaan Huygens was making watches that kept time with a coiled spring. The two men argued bitterly about who had the idea first. More than a century later Thomas Young, in 1807, saw that the stiffness belongs to the material and not to the shape. Hooke's rule was then found to fail for rubber and for large stretches.  
-*What people believed before:* People thought a springy thing had a hidden power that came back in an unknown way. It seemed believable because a bow or a branch really does seem alive when it springs back. Measuring the stretch for each weight showed the power was steady and could be counted.
+**Vaisheshika thinkers such as Prashastapada, Robert Hooke, Christiaan Huygens, Thomas Young, The first centuries CE for the Vaisheshika lists, 1676 to 1807 for Hooke and Young, and the 1900s for atoms.** For a long time people spoke of springiness as a hidden power inside a bow or a bent branch. It was believable, because a branch that springs back does look lively, and nobody had measured it. In India the Vaisheshika thinkers named this power sthitisthapaka and listed it among the qualities of things. In the 1670s Robert Hooke ran the experiments of the Royal Society in London. He was a curate's son. He hung weights on coiled springs and long wires. He measured each stretch and found that doubling the load doubled the stretch. He hid the rule in a letter puzzle in 1676 and gave the answer in 1678: 'ut tensio, sic vis'. Hooke believed the rule held for every springy body. Later testers found that it fails for large stretches and for rubber. In 1807 Thomas Young separated the stiffness of a material from the shape of the piece. In the 1900s physicists traced the rule to the electric forces between atoms.  
+*What people believed before:* People thought springiness was a hidden power that could not be counted. Later, Hooke thought his rule held for every springy body. Each idea fitted what people saw, until someone measured more carefully and over a wider range.
 
 ## Challenging perspectives
-- **Hooke's law is a law of nature.** (Engineers and teachers who use it every day, and philosophers of science such as Nancy Cartwright, whose book 'How the Laws of Physics Lie' came out in 1983 CE; *debated*)  
-  For: The rule fits many springs to within a small fraction, over a wide range, and instruments from watches to weighing machines are built on it.  
-  Against: The rule fails for large stretches, for rubber and for many soft materials. Cartwright argued that many of our laws hold exactly only in tidy, simple cases, and that real situations are made to fit them with care.
+- **Hooke's law is a law of nature.** (Engineers and teachers who use the rule daily, and the philosopher Nancy Cartwright in her 1983 book 'How the Laws of Physics Lie'; *debated*)  
+  For: The rule fits many springs very closely over a wide range. Watches, weighing machines and bridges are designed with it, and they work.  
+  Against: The rule fails for large stretches, for rubber and for many soft materials. Cartwright argued that many laws of physics hold exactly only in tidy, simple cases. Real things are made to fit them with care.
 - **Everything about how solids stretch can be worked out from atoms and electric forces alone.** (Materials physicists who calculate with quantum theory, and engineers who test real samples; *debated*)  
-  For: For tidy crystals such as diamond or pure iron, computer calculations from the atoms predict the measured stiffness to within a few percent.  
-  Against: Real wood, bone, rubber and cloth have layers, flaws and chains. Calculating their behaviour from atoms alone is far harder, and engineers still rely on tests of real samples.
+  For: For tidy crystals such as diamond or pure iron, computer calculations that start from the atoms come within a few percent of the measured stiffness.  
+  Against: Real wood, bone, rubber and cloth have layers, flaws and tangled chains. Working out their behaviour from atoms alone is far harder. Engineers still rely on tests of real pieces.
+- **Robert Hooke deserves part of the credit for the law of gravity.** (Hooke himself, and some historians of science since; *debated*)  
+  For: In letters to Isaac Newton in 1679 and 1680, Hooke suggested that the Sun's pull on a planet weakens with the square of the distance. Newton's great book on gravity came out in 1687.  
+  Against: Newton said he had the idea earlier, and others in London had guessed the same rule. Only Newton worked out the mathematics that shows the rule gives the paths of the planets. Most historians give Hooke credit for a good suggestion and Newton credit for the proof.
+- **A weighing scale tells you how much matter there is in a thing.** (Most shoppers and many school books, which treat weight and mass as the same; *rejected*)  
+  For: On the Earth's surface the pull on a kilogram is nearly the same everywhere. So a spring scale marked in kilograms gives the right amount for buying rice.  
+  Against: A spring scale reads a pull. The same bag reads a little less at the equator than at the poles, and far less on the Moon. Only a balance that compares the bag with standard weights finds the amount of matter.
 
 ## Roots
-You have made a scale and found where its rule holds and where it stops. Now we ask what a rule with a range tells us about ourselves and the world.
+We have been learning how a pull stretches a spring, and where the rule for it holds and stops. Now we ask what a rule with edges tells us about ourselves and the world.
 
-**Deep truth.** In the Band Balance test, equal weights made equal steps in the middle of the stretch. Near the start and near the end the steps were not equal. A rule that held in one part of the range failed in another. So 'twice the pull, twice the stretch' is a fact about where we looked, and not a fact about every stretch.  
-*Habit it breaks:* We take a rule that works where we tried it and treat it as true everywhere, because nothing in the rule says 'only here'. The test shows that the range belongs to the rule, as much as the numbers do.  
-*Evidence:* The marks on your paper strip were equally spaced for the middle weights, and not at the first or last weights. A check with a weight you knew showed an error outside that range.
+**Deep truth.** On your band scale, equal amounts of water made equal gaps only in the middle of the stretch. Near the start and near the end, the gaps were unequal. A steel spring keeps equal gaps for longer, and then stays stretched or breaks. So 'twice the pull, twice the stretch' is true inside a range. The range is part of the rule.  
+*Habit it breaks:* We learn a rule where it works and then carry it everywhere, because the words of the rule do not say 'only here'. We call it a law and forget to ask for its edges. The band shows that a rule without its range is only half stated.  
+*Evidence:* The marks on your paper strip were evenly spaced for the middle loads and crowded for the first and last loads. A spring loaded past its limit no longer returned to zero.
 
-- *who am i:* Press the skin of your cheek with a finger and let go. It springs back at once. Your body is made of parts that stretch and return, and each has its own range. You are many springs, working inside limits that you feel when you stretch too far.
-- *what is life:* A tendon stores energy as it stretches on each step and gives it back on the next. A heart squeezes and refills. A living being does not stay as one fixed shape. They are stretched and returned all the time, and the range they can bear is part of what they are.
-- *what is this world:* A table, a floor and a bridge look as if nothing moves in them. Each dips a tiny amount under a load and pushes back. The firm world is made of things that give a little, and that firmness has a range too, beyond which it breaks.
+- *who am i:* Press the skin of your cheek and let go. The skin springs back. Your tendons, your ribs and the discs in your backbone are all springs, each with a range. You know your ranges from inside, as the feeling of a stretch that is easy and a stretch that is too far.
+- *what is life:* A tendon stores energy at each stride and gives it back at the next. A heart fills and squeezes. A bamboo bends in a storm and stands again. A living being is not one fixed shape. They are stretched and they return, all day, inside limits.
+- *what is this world:* A table, a floor and a bridge look perfectly still and hard. Each one dips a little under a load and pushes back. The firmness of the world is made of countless tiny gaps between atoms, each giving a little and pulling back.
 
-A spring balance teaches a careful way of knowing. We find what an unseen pull does to something we can see, we find a rule, and then we search for the edge of the rule. The edge is not a failure of the rule. It tells us what the rule is really about. Many sages taught balance and a middle way, between too tight and too slack. In this lesson the middle of the stretch is where a spring follows the rule. We hold, as plain fact, that the ground of everything is consciousness, which meets itself as the spring, the pull and the watcher. Many scientists do not accept this last step, and their view is given below.
+A spring balance teaches a careful way of knowing. A pull cannot be seen, so we watch what the pull does to something we can see. We find a rule, and then we look for the edge of the rule. The edge is not a failure. It tells us what the rule is about. The same giving and returning runs from the gaps between atoms to a table, a tendon and a bamboo. Consciousness is the ground from which the spring, the pull and the one who reads the scale all arise. Many scientists do not accept that last sentence, and their view is given below.
 
-- **Sona Sutta, Anguttara Nikaya 6.55:** The Buddha is said to have told Sona, who was trying too hard, that a lute's string sounds right only when it is neither too tight nor too slack. Too tight, and it will not sound well. Too loose, and it will not sound either. (He was talking about effort, not springs. But the lute string is a spring in the plain sense. It plays well only in a middle range of its stretch, and a scale reads well only in the same kind of range.)
-- **Tao Te Ching, chapter 76:** Lao Tzu says a person is soft and supple when born, and stiff and hard at death. The stiff tree breaks in the wind, and the soft one bends. (A spring that bends and returns lasts, and one that is pulled past its limit stays changed. The lesson's science shows this in a small way: bending that returns is a kind of strength, and a stretch past the limit is a damage.)
-- Science (settled): Solids hold their shape because atoms sit at gaps where pulls and pushes balance, and a small change in the gap makes a restoring force in proportion.
-- Science (open): What a force finally is has no agreed answer. We define it by what it does, and the spring is one way of measuring it.
-- Other view, Physicalists, including many physicists: A spring is a spring. The idea of a range of a rule teaches care in measuring, and it says nothing about who we are or what life is. Reading a philosophy into a rubber band, they say, adds nothing to the physics.
-- Practice, Stretch, and come back (3 min): Stand with your arms at your sides. Breathe in slowly and raise your arms up and over your head, as if you were stretching a band. Stop before it hurts. Hold the top for three breaths and notice how far is a comfortable stretch for you today. Breathe out and let your arms come slowly back down. Feel how your body returns. Do this twice more.
-- Ask: Where is the middle of the stretch of your own body today, the place where you feel neither tight nor slack?
-- Ask: If a rule has a range, how can we find out where the range ends before something breaks?
-- Ask: What other rules that you know could have a range you have never tested?
+- **Sona Sutta, Anguttara Nikaya 6.55:** Sona, a monk, was trying so hard that his feet bled. The Buddha asked him about the veena he once played. A string that is too tight does not sound right. A string that is too slack does not sound right either. The music comes from the middle. (The Buddha was speaking about effort, not about springs. Still, a veena string is a spring in the plain sense. It works only inside a range of stretch, as a scale does.)
+- **Tao Te Ching, chapter 76:** Lao Tzu says that living beings are soft and supple, and dead ones are stiff and dry. The stiff tree is the one that breaks. (This is a teaching about how to live. The lesson's science gives a small picture of it. A thing that bends and returns lasts, and a thing pulled past its limit stays changed.)
+- Science (settled): Solids hold their shape because atoms sit at gaps where pushes and pulls balance. A small change in a gap brings a force back towards that balance, in proportion to the change.
+- Science (open): What a force finally is has no agreed answer. Scientists define it by what it does, and a spring is one way of measuring it.
+- Other view, Physicalists, including many physicists: A spring is a spring. The idea that a rule has a range teaches care in measuring, and it says nothing about who we are or what life is. They would say that reading a philosophy into a rubber band adds nothing to the physics.
+- Practice, Stretch, and come back (3 min): Stand with your arms by your sides. Breathe in slowly and raise your arms up over your head, as if you were a band being stretched. Stop well before anything hurts. Hold the top for three breaths, and notice how far an easy stretch goes for you today. Breathe out and let your arms come slowly down. Notice your body coming back to its resting shape. Do this twice more.
+- Ask: Where is the easy middle of your own stretch today, and how do you know where it ends?
+- Ask: If a rule has a range, how could you find the edge of the range before something breaks?
+- Ask: Which other rules that you trust might have edges you have never tested?
 
 ## Deep and big questions
-- *deep:* Why should a spring stretch twice as far for twice the pull? Why not three times as far, or a different amount each time? (hint: Think about what happens to each pair of neighbouring atoms when the whole spring is stretched a small amount.)
-- *deep:* A scale with equal steps between its marks looks like it is telling the truth. What is it really doing when it shows 3? (hint: Ask what was done to the scale before you ever used it, and who decided what 'one' means.)
-- *deep:* A rubber band does not follow Hooke's law. Is the law broken, or is it simply not about rubber? What is a law, then? (hint: Think about the words 'always', 'usually' and 'for small changes', and which of them a rule can claim.)
-- *deep:* If every solid dipped a little under a load and nothing was springy at all, could anything be firm? (hint: Imagine a table that gave no push back however small the dip, and ask what the book would do.)
-- *big:* A spring balance reads less on the Moon, and a beam balance does not. Which of them is measuring how much stuff there is? (hint: Ask what each balance is comparing, and what changes between the Earth and the Moon.)
-- *deep:* A stretched spring holds energy. Where is the energy: in the spring, in the atoms, or in the pull between them? (hint: Think about what has changed in the spring, and remember that physicists say they have no final answer for what energy is.)
-- *big:* Your skin, your tendons and your heart all stretch and return. Are living beings held together, or are they put back together all the time? (hint: Think about what happens to a tendon in each step of a run, and what would happen to a body that only held.)
-- *big:* Hooke and Huygens both claimed the watch spring. Who owns an idea that two people may have had? (hint: Think of what would count as proof that someone had an idea first, and whether being first matters for the idea.)
-- *big:* You trust a scale because it was checked, and the checkers trust their weights, and those weights were checked against others. Where does the trust start? (hint: Think about who first agreed what a kilogram or a newton is, and whether they could be wrong.)
+- *deep:* Why should a spring stretch twice as far for twice the pull? Why not three times as far, or a different amount each time? (hint: Think about what happens to each gap between neighbouring atoms when the whole spring is stretched a little.)
+- *deep:* A scale with neat, equal marks looks as if it is telling the truth. What is a scale really doing when its pointer rests at 3? (hint: Ask what was done to the scale before you ever used it, and who decided what 'one' means.)
+- *deep:* A rubber band does not follow Hooke's law. Is the law broken, or was it never about rubber? What is a law, then? (hint: Think about the words 'always', 'usually' and 'for small changes'. Which of them can a rule honestly claim?)
+- *deep:* If a table did not dip at all under a book, could the table push the book up? (hint: Think about what sets the size of a spring's push, and what would be left if nothing could change.)
+- *big:* A spring balance reads less on the Moon and a two-pan balance does not. Which of the two tells you what a thing is, and which tells you where the thing is? (hint: Ask what each balance compares, and what changes between the Earth and the Moon.)
+- *deep:* A stretched spring holds energy. Where is that energy: in the steel, in the atoms, or in the gaps between them? (hint: Ask what has changed inside the spring. Remember that physicists have no final answer to what energy is.)
+- *big:* Your skin, your tendons and your heart stretch and return thousands of times a day. Is a living body a thing that holds its shape, or a thing that keeps coming back to it? (hint: Think about what a tendon does in each stride of a run, and what a body that could not give would do.)
+- *big:* Hooke and Huygens both claimed the watch spring. Who owns an idea that two people may each have had? (hint: Think about what would count as proof of being first, and whether being first changes the idea.)
+- *big:* You trust a scale because it was checked with a weight. That weight was checked against another weight. Where does the trust begin? (hint: Think about who first agreed what a kilogram is, and whether an agreement can be wrong.)
+- *big:* Hooke hid his rule in a puzzle so that nobody could use it first. Does knowledge grow faster when people guard ideas or when they share them? (hint: Think about what Hooke gained and lost by waiting two years. Think also of the makers of wootz steel, who kept their method to themselves.)
 
 ## Story: The Scale That Had Been Stretched
-*A made-up story set in Fort Kochi, Kerala. Valli, Anjana, the fish seller Mohan and the inspector Rekha are imagined. What is real: shop scales in India are checked and stamped by weights and measures inspectors, a spring that has been overloaded can stay stretched, and a stretched spring can still give equal steps between marks while its zero has moved.*
+*A made-up story set in Fort Kochi, Kerala. Anjana, Valli, the customer Mohan and the inspector Rekha are imagined. What is real: shop scales in India are checked and stamped by Legal Metrology inspectors, a spring that has been overloaded can stay stretched, and such a spring can still give equal gaps between marks while its zero has moved.*
 
-The fish market at Fort Kochi smelt of salt and wet ice. Behind it the big Chinese fishing nets stood against the morning sky. Anjana, who was nine, sat on an upturned crate beside Valli aunty's stall. Her school notebook was open on her knee, and in her pocket was a rubber band and a small plastic cup.
+The fish market at Fort Kochi smelt of salt and wet ice. Behind the stalls, the tall Chinese fishing nets stood against the morning sky. Anjana, who was ten, sat on an upturned crate beside Valli aunty's stall. In her pocket were a rubber band, a small plastic cup and a card covered in pen marks.
 
-Valli had sold fish in this market for forty years. Above her tray hung a spring scale on a hook: a steel tube, a hook at the bottom, a pointer and a row of kilogram marks. She had just weighed two kilograms of sardines on it. 'This scale has never cheated anybody,' she said, and slapped the tube so that the pointer shivered.
+Valli had sold fish in this market for forty years. Above her tray hung a spring scale: a steel tube, a hook at the bottom, a pointer and a row of kilogram marks up to ten. She had just weighed two kilograms of sardines on it. 'This scale has never cheated anybody,' she said, and tapped the tube so that the pointer shivered.
 
-'My teacher says a spring follows the rule only in the middle of its stretch,' said Anjana. 'At the start it is slow to stretch and at the end it is stiff.' She hung the cup from her band, poured in water one small measure at a time, and pointed to the marks she had drawn on a card. The gaps were nearly equal in the middle and squeezed together at the end. 'This is a rubber band, though. Rubber is bad at it.'
+Anjana held up her card. 'I made a scale too. I hung the cup on the band and poured in water, fifty millilitres at a time.' The marks on her card were crowded at the top, evenly spaced in the middle and crowded again at the bottom. 'A rubber band is bad at it. The gaps are only equal in the middle.'
 
-'Steel is better,' said Valli, pleased. 'Steel gives you equal steps, like stairs.'
+'Steel is better,' said Valli, pleased. 'Steel gives you equal gaps all the way, like the rungs of a ladder.'
 
-The nets creaked. A customer, Mohan, came with a tuna so long that its tail hung over the edge of the basket. 'Fourteen kilos at least,' he said. 'Weigh it.'
+A customer called Mohan came up with a tuna so long that the tail hung over the edge of his basket. 'Fourteen kilos at least,' he said. 'Weigh it for me.'
 
-Valli looked at the number printed at the top of her scale. It said ten. 'Not on this one,' she said. 'This scale only works up to ten. I will use the old balance with the iron weights.' She took a two-pan beam balance from a nail, put the tuna on one pan and added iron weights to the other.
+Valli looked at the ten at the top of her scale. 'Not on this one,' she said. She took an old balance with two pans down from a nail. She laid the tuna on one pan and began to set iron weights on the other.
 
-Anjana looked at the spring scale. 'Why did you say not on this one?'
+'Why not on the spring scale?' asked Anjana.
 
-Valli rubbed her thumb on the hook. 'Because of my nephew. Long ago he hung a sack of ice on it, twenty kilos. After that the pointer never came back to zero. It stayed a little low.' She laughed. 'So every morning I weigh my one-kilo brass weight on it, the one with the government stamp. It shows one kilo and three hundred grams. So I take three hundred off every weight. It has been fine for years.'
+Valli rubbed her thumb along the hook. 'Because of my nephew. Years ago he hung a sack of ice on it. Twenty kilos. After that the pointer never came back to zero. With nothing on the hook, it sits a little low.' She laughed. 'So every morning I hang my brass one-kilo weight on it, the one with the government stamp. The scale says one kilo and three hundred grams. So I take three hundred grams off every reading. It has been fine for years.'
 
-Anjana was quiet. 'But Valli aunty,' she said at last, 'what if the spring did not only move its zero? What if it also changed its steps?' She took a pen and drew on her card. 'You checked one kilo. Hang the two-kilo weight. And the five.'
+Anjana was quiet for a while. 'Valli aunty,' she said, 'you only check one kilo. What if the ice did more than move the zero? What if it changed the gaps too? Then two kilos might be wrong by a different amount.'
 
-Valli frowned. She hung the stamped two-kilo weight. The pointer said two kilos and three hundred. The five-kilo weight read five kilos and three hundred. 'See?' said Valli. 'Always three hundred over.'
+Valli frowned. Nobody had asked her that before. She hung the stamped two-kilo weight. The pointer said two kilos and three hundred grams. She hung the five-kilo weight. Five kilos and three hundred grams.
 
-'So the steps are still equal,' said Anjana slowly. 'Only the zero moved. That is lucky. It could have been different.'
+'Always three hundred over,' said Valli. 'You see?'
 
-Rekha, the weights and measures inspector, had come to the stall with a case of stamped weights, and stood listening. 'It is lucky,' she said. 'I see this every year. A spring that was once pulled past its limit has changed inside. Sometimes only the zero moves. Sometimes the steps change too, and nobody notices. The rule says the scale must be replaced.'
+'So the gaps are still equal,' said Anjana slowly. 'Only the zero moved. But you did not know that until now. You knew it for one kilo.'
 
-Valli stood straight. 'This scale has never cheated anyone. I have checked it every morning.'
+A woman with a flat wooden case had stopped at the stall and was listening. She was Rekha, the Legal Metrology inspector, and the case held her own stamped weights. 'The child is right,' she said. 'I see this every year. A spring that was pulled past its limit has changed inside. Sometimes only the zero moves. Sometimes the gaps change as well, and nobody notices for months. That is why the rule says such a scale must be replaced.'
 
-'I believe you,' said Rekha. 'The scale did not keep its own honesty. You kept it, every morning, with a weight that I and a hundred other inspectors have checked against the next weight up. If you stopped checking, the scale would carry on showing numbers, and the numbers would look just as sure.'
+Valli stood very straight. 'I have checked it every single morning.'
 
-Anjana looked at her rubber band, with its slow start and its stiff end. All morning she had thought the question was whether a spring was honest. Now she saw that honesty was something people did with a spring, again each day.
+'I believe you,' said Rekha. 'That is the reason your customers were never cheated. The spring did not keep the scale true. You did, with a brass weight. And my office keeps your brass weight true, by checking it against a better weight. If you stopped checking, the pointer would go on showing numbers. The numbers would look just as sure as before.'
 
-The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's slip. Then she took down the old spring scale, looked at it for a long time, and hung it back on its hook for the sardines, where it would never meet a weight above ten.
+Anjana looked down at her card, with its crowded marks at both ends. All morning she had been asking whether a spring could be trusted. Now the question looked different. A spring only stretched. The trust came from people who went back, again and again, and checked.
 
-**For the parent:** A scale shows a number that looks certain, but the certainty is not in the spring. It is kept up by checking against weights that other people have checked, one after another.
+'And who checks your better weight?' she asked Rekha.
 
-- Ask: Valli's scale gave the same error of 300 grams for 1, 2 and 5 kilograms. Would you trust it for 8 kilograms without testing? What would you test?
-- Ask: Where do you think the trust begins, in a chain of weights that were each checked against another?
+Rekha smiled. 'A laboratory in Delhi. And theirs is checked against the world's agreed kilogram.'
+
+'And that one?'
+
+'That one,' said Rekha, 'is a very good question.'
+
+The iron weights settled, and the two pans hung level. Fourteen and a half kilos. Valli wrote the number on Mohan's slip. Then she looked for a long moment at the old spring scale, and hung it back on its hook for the sardines, where it would never again meet a load above ten.
+
+**For the parent:** A scale shows a number that looks certain, yet a spring only stretches. The certainty is kept up by people who check each scale against a weight, and each weight against a better one.
+
+- Ask: Valli's scale read 300 grams too much at 1, 2 and 5 kilograms. Would you trust it at 8 kilograms without testing? What would you test?
+- Ask: In a chain of weights, each checked against another, where do you think the trust begins?
 
 ## Games
 ### g1 · Pull or Stretch: a card game about springs (25 min)
@@ -697,10 +744,10 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
 - Watch a diving board, a plank or a wooden shelf under a heavy book. Notice how it dips and rises when the book is taken away.
 
 ## Open questions
-- **What is a force, finally?** Physicists define a force by what it does and measure it with a spring or by the speeding up it causes, and the two agree. Whether a force is a real thing, or only a useful name for an effect, is argued by physicists and philosophers, and no answer has won.
-- **Can the stiffness and stretching of complicated materials such as wood, bone and rubber be predicted from their atoms?** For simple crystals the answer is yes. For materials with layers, chains and flaws, the sums are too big and the materials too varied, so engineers still test real samples.
-- **Why are the limits of a material where they are?** Scientists can measure when steel yields and when rubber snaps, and they have good models of how flaws and slipping layers cause it. A full, simple prediction of a limit for any new material is not yet possible.
-- **Is energy a thing, or only a number we work out?** A stretched spring stores energy that can be counted exactly, and the count never fails. What energy is has no final answer, and the physicist Richard Feynman wrote that we do not know what it is.
+- **What is a force, finally?** Physicists define a force by what it does. They measure it with a spring or by how quickly it changes a speed, and the two ways agree. Is a force a real thing, or a useful name for a pattern? Physicists and philosophers still argue about this.
+- **Can the stretching of wood, bone and rubber be predicted from their atoms alone?** For simple crystals the answer is yes. Materials with layers, chains and flaws are too varied, and the sums are too large. Engineers still test real pieces.
+- **Can the breaking point of a new material be predicted before anyone tests it?** Scientists can measure when steel gives way and when rubber snaps. They have good pictures of how tiny cracks and slipping layers cause it. A full prediction for any new material is not yet possible.
+- **Is energy a thing, or only a number we work out?** The energy stored in a stretched spring can be counted exactly, and the count never fails. What energy is has no final answer. The physicist Richard Feynman wrote that we do not know.
 
 ## Questions to ask kids
 - You squeezed a sponge and a steel spoon. Which pushed back harder? What does that tell you about each?
@@ -768,3 +815,5 @@ Grip and Glide (sci.forces.L5): Topic-level song
 - Prashastapada, Padarthadharmasamgraha, on the quality sthitisthapaka in the Vaisheshika school.
 - Anguttara Nikaya 6.55, the Sona Sutta, on the lute string.
 - Tao Te Ching, chapter 76.
+- Robert Hooke, 'A Description of Helioscopes and Some Other Instruments' (1676), for the anagram ceiiinosssttuv.
+- Isaac Newton and Robert Hooke, correspondence of 1679 to 1680, in 'The Correspondence of Isaac Newton', volume 2 (Cambridge University Press).

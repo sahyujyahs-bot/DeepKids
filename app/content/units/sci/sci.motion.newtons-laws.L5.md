@@ -1,18 +1,18 @@
 # Newton's three laws: every push has a partner push, and how rockets and balloons use it
 `sci.motion.newtons-laws.L5`
 
-**Summary.** A balloon is blown up and let go, and it shoots across the room. A closed balloon with the same air inside does not move at all. In this lesson you test both on a thread track, and use the result to work out Newton's third law: when one thing pushes another, the other pushes back just as hard. Then you put all three laws together and use them on walkers, rowers, squids and rockets. You also meet the people who built the laws, tested them and found where they stop.
+**Summary.** Blow up a balloon and let it go, and it shoots across the room, but tie the end shut and it does not move at all. What is the difference, when the air inside is the same? In this lesson you test both balloons on a thread track and work out Newton's third law. When one thing pushes another, the other pushes back just as hard. Then you put Newton's three laws together to explain walking, rowing, squids and rockets, and find out where the laws stop working.
 
-**Intro.** *Blow up a balloon and let it go. It zips across the room. Now blow it up again and tie the end shut. It does not zip anywhere. The air inside is the same. What is different?* Guess first, then try it on a thread track across your room. The answer depends on a law that Isaac Newton wrote down in 1687. It says that a push is never alone, because every push has a partner push. The same law explains how you walk, how a snake boat is rowed, how a squid swims and how a rocket climbs in the emptiness of space. Today you test it with a balloon, work out why the two pushes never cancel, and meet the people who built a rocket on a beach in Kerala.
+**Intro.** *Blow up a balloon and let it go. It zips across the room. Blow it up again and tie the end shut. Now it goes nowhere. The air inside is the same. What is different?* Guess first, and say why. Then try both balloons on a thread stretched across your room. The answer rests on a law that Isaac Newton printed in 1687. A push never comes alone. Every push has a partner push. That one law explains how you walk, how a snake boat is rowed and how a squid swims. It also explains how a rocket climbs where there is no air. Today you will test it, and then find out why the two partner pushes never cancel each other.
 
 ## Learning outcomes
-0. I can say Newton's three laws in my own words.
-1. I can name the pair of forces in a push, using the words 'A pushes B' and 'B pushes A'.
-2. I can explain why the two forces in a pair do not cancel each other.
-3. I can tell weight and the table's push apart from a third-law pair, and say how I know.
-4. I can explain why equal forces can make very different changes of motion.
-5. I can explain how a balloon and a rocket move, and why a rocket works in empty space.
-6. I can name at least one place where Newton's laws stop working well.
+0. You will be able to say Newton's three laws in your own words.
+1. You will be able to name the pair of forces in any push, using the words 'A pushes B' and 'B pushes A'.
+2. You will be able to explain why the two forces of a pair never cancel each other.
+3. You will be able to tell a book's weight and the table's push apart from a real pair, and say how you know.
+4. You will be able to explain why equal forces can make very different changes of motion.
+5. You will find out how a balloon and a rocket move, and why a rocket works where there is no air.
+6. You will be able to name at least one place where Newton's laws stop working well.
 
 ## Terms
 - **Force**: A push or a pull. *e.g.* A hand pushing a wall.
@@ -54,237 +54,277 @@
 - **Quantum**: A word for the rules of very small things, such as atoms, where Newton's laws are not enough. *e.g.* The quantum world is where Newton's laws stop working well.
 
 ## Explanations
-### Three laws in one place: what keeps going, what changes it, and who pushes whom · *defined*
-**Definition:** Newton's first law says a thing keeps its motion unless a net force acts. His second law says the net force and the mass decide how fast the motion changes. His third law says that when one thing pushes another, the other pushes back equally in the opposite direction.
+### A force is a push or a pull, and the net force is what is left when all of them are added · *defined*
+**Definition:** A force is a push or a pull on a thing, counted in newtons. The net force on a thing is the single force left over when all the forces on it are added, with their directions.
 
-The first two laws were met in the earlier lessons. A thing at rest stays at rest, and a moving thing keeps its motion, until a net force acts. A bigger net force or a smaller mass gives a bigger change of motion. This lesson is about the third law. Push on a wall with your hands. Your hands feel the wall push back. Push harder and it pushes back harder. Isaac Newton wrote the three laws in his book, the Principia, in 1687 CE, in Latin. His third law, in plain words, is that to every action there is always an equal and opposite reaction. We will say it more simply: forces come in pairs.
-- e.g. First law: a ball on a smooth floor rolls on until friction stops it.
-- e.g. Second law: the same push gives a light cart a big speed-up and a heavy cart a small one.
-- e.g. Third law: when you push a trolley, the trolley pushes your hands back.
-### Third law: if A pushes B, then B pushes A, with the same size and the opposite direction · *defined*
-**Definition:** Every force is one half of a pair. If thing A pushes or pulls thing B with a force, then B pushes or pulls A with a force of the same size, in the opposite direction, at the same moment.
+Newton's laws are about forces, so begin there. A force is a push or a pull. Its size is counted in newtons. One newton is about the weight of a 100 gram tomato in your hand. Usually several forces act on a thing at once. Two children push a box to the right, one with 30 newtons and one with 20. Together they push with 50. The floor rubs back to the left with 40 newtons. What is left over is 10 newtons to the right. This leftover is called the net force. The net force is the one that decides what the box does next. If all the forces cancel, the net force is zero.
+- e.g. In a tug of war with 500 newtons pulling each way, the net force on the rope is zero.
+- e.g. A book lying on a table is pulled down by the Earth and pushed up by the table equally. The net force on the book is zero.
+- e.g. A scooter's engine pushes it forward with 300 newtons while air and road push back with 250. The net force is 50 newtons forward.
+### First law: a thing keeps doing what it is doing until a net force acts on it · *defined*
+**Definition:** Newton's first law says that a thing at rest stays at rest unless a net force acts on it. A moving thing keeps moving in a straight line at a steady speed unless a net force acts.
 
-A good habit is to name the pair in two short sentences. 'My hand pushes the wall.' 'The wall pushes my hand.' Say both. If your hand pushes with 50 newtons, the wall pushes back with 50 newtons. If the wall were a wet sponge, it would dent, but the push back is still 50 newtons. The same goes for pulling. Hook two spring balances together and pull. The two numbers are the same, whoever is pulling harder, and even if one person is only holding on. The pair always has two forces, on two different things, and they always have the same size.
-- e.g. A foot kicks a football with 200 newtons, and the football pushes back on the foot with 200 newtons.
-- e.g. A magnet pulls a steel nail, and the nail pulls the magnet with the same force.
-- e.g. A child pulls a rope, and the rope pulls the child. The rope pulls the child back as hard as the child pulls it.
-### The two forces of a pair act on different things, so they never cancel each other · *defined*
-**Definition:** The forces of a pair are always on two different bodies. Only forces that act on the same body can cancel on it.
+Flick a carrom striker across a board dusted with powder. The striker glides a long way. On a rough floor the same flick carries it a hand's width. The rougher the surface, the sooner the striker stops. So what stops it is friction, the rubbing force of the surface. With less and less friction, the striker goes further and further. With none, the striker would never stop. This is Newton's first law. A thing does not need a force to keep moving. A thing needs a net force only to change its motion: to start, stop, speed up, slow down or turn. The tendency of every thing to keep its motion is called inertia.
+- e.g. When a bus brakes hard, the standing passengers lurch forward. Their bodies simply keep moving while the bus slows under their feet.
+- e.g. The Voyager space probes, launched in 1977, are still moving away from the Sun with their engines off, because almost nothing out there slows them.
+- e.g. A steel tumbler stays on the table all day. With zero net force on it, 'at rest' is the motion it keeps.
+### Second law: the net force and the mass decide how quickly the motion changes · *defined*
+**Definition:** Acceleration is how much the speed changes each second. Newton's second law says the acceleration of a thing is the net force on it divided by its mass.
 
-A puzzle goes like this. If the cart pulls back on the horse as hard as the horse pulls on the cart, how can anything move? The answer is to ask which forces act on the cart. The horse pulls the cart forward. The ground drags on the wheels backward. If the horse's pull is bigger, the cart speeds up. The cart's pull back on the horse is a force on the horse, not on the cart, so it does not enter the sum for the cart. For the horse, the cart pulls back and the ground pushes the horse's hooves forward. If that push is bigger, the horse speeds up too. To find what moves a thing, add up only the forces that act on that thing.
-- e.g. You push a trolley forward. The trolley pushes you back, but that push is on you, and it is your feet gripping the floor that decide if you move.
-- e.g. A boy pulls a heavy box across the floor. Box and boy pull each other equally, yet the box moves only when the floor's friction on it is beaten.
-- e.g. In a tug of war, the rope pulls both teams equally. The team that wins is the team that grips the ground better, as the earlier lesson showed.
-### A book's weight and the table's push are not a pair, even though they are equal · *defined*
-**Definition:** A third-law pair acts on two different bodies and is of the same kind of force. The Earth's pull on a book and the table's push on the book act on the same body, and are different kinds of force, so they are not a pair.
+The first law says a net force changes motion. The second law says by how much. Mass is the amount of matter in a thing, counted in kilograms. Push an empty shopping trolley and a full one equally hard. The empty one picks up speed quickly, and the full one slowly. Scientists measure 'picking up speed' as acceleration: the speed gained in each second. The second law is a division. Acceleration equals net force divided by mass. A net force of 60 newtons on a trolley of 20 kilograms gives 60 divided by 20, which is 3. The trolley gains 3 metres per second of speed in every second. The same force on 60 kilograms gives only 1 metre per second in every second.
+- e.g. Double the net force on the same trolley and the acceleration doubles, from 3 to 6 metres per second in every second.
+- e.g. Throw a cricket ball and a tennis ball with the same force. The tennis ball leaves the hand faster, because the cricket ball has more than twice the mass.
+- e.g. A loaded lorry takes far longer to reach speed than a car given the same push. It also takes far longer to stop with the same braking force.
+### Third law: if A pushes B, then B pushes A just as hard, the opposite way · *defined*
+**Definition:** Newton's third law says that forces always come in pairs. If thing A pushes or pulls thing B, then B pushes or pulls A at the same moment. The two forces have the same size and opposite directions.
 
-A book of 10 newtons rests on a table. The Earth pulls the book down with 10 newtons. The table pushes the book up with 10 newtons. These two are equal and opposite, which tempts people to call them a pair. They are not. Both act on the book. The partner of the Earth's pull on the book is the book's pull on the Earth, 10 newtons upward, on the Earth. The partner of the table's push up on the book is the book's push down on the table, 10 newtons downward, on the table. Here is a test. Take the table away. The Earth's pull on the book stays. The table's push vanishes. Partners always appear and vanish together, so these two are not partners.
-- e.g. In a lift that speeds up upwards, the floor pushes you with more than your weight. Your weight is the same, so the two cannot be a pair.
-- e.g. On a slope, the surface pushes less than your weight, while your weight is unchanged.
-- e.g. The pairs here are four forces: Earth on book, book on Earth, table on book and book on table.
-### Equal forces make unequal changes, because the second law works on each body separately · *defined*
-**Definition:** The two forces of a pair are equal. The change of motion that each body gets depends on its own mass, so the lighter body changes its motion more.
+Now the law this lesson is about. Press your palm hard against a wall. Your palm is squashed flat. Something is pressing on your hand, and it can only be the wall. Whenever you push the wall, the wall pushes you. Push with 50 newtons, and the wall pushes back with 50 newtons. The two forces together are called a pair. A good habit is to say the pair as two short sentences. 'My hand pushes the wall.' 'The wall pushes my hand.' You can measure a pair. Hook two spring balances together and pull one, while a friend just holds the other. A spring balance shows a pull in newtons. Both balances always show the same number.
+- e.g. A foot kicks a football with 200 newtons. During the kick the football pushes back on the foot with 200 newtons.
+- e.g. A fridge magnet pulls a steel pin, and the pin pulls the magnet just as hard. Hold the pin still, and the magnet jumps to it.
+- e.g. Newton's own words, turned from Latin, are 'to every action there is always an equal and opposite reaction'. 'Action' and 'reaction' are his old words for the two forces of a pair.
+### The two forces of a pair act on two different things, so they never cancel each other · *defined*
+**Definition:** Forces can cancel only when they act on the same thing. The two forces of a pair always act on two different things.
 
-Two skaters stand on a smooth floor, a 40 kilogram girl and a 60 kilogram man. They push each other apart. For one second, each pushes the other with 60 newtons. The second law says acceleration is force divided by mass. The girl accelerates at 60 divided by 40, which is 1.5 metres per second each second. The man accelerates at 60 divided by 60, which is 1 metre per second each second. After that second the girl moves at 1.5 metres per second and the man at 1 metre per second, in opposite directions. The forces were equal. The effects on the motion were not. A mosquito that hits a bus gets the same force as the bus. The mosquito's mass is about five thousand million times smaller than the bus's, so its change of motion is about that much bigger.
-- e.g. A bat hits a ball and the ball hits the bat equally hard, but the ball flies off and the bat barely changes.
-- e.g. A heavy lorry and a small car collide. The forces are equal, but the car's passengers are thrown about more.
-- e.g. When you jump off a small boat onto a jetty, the boat moves backward more than you move forward, if it is light.
-### A pair is one kind of force, and even gravity comes in pairs · *defined*
-**Definition:** The two forces of a pair are always of the same kind: a pull with a pull, a push of touching with a push of touching. Gravity is no different, so when the Earth pulls you, you pull the Earth equally.
+Here is an old puzzle. A horse pulls a cart. By the third law, the cart pulls the horse back just as hard. So how can the cart ever move? The answer lies in the second law. To find what one thing does, add only the forces that act on that thing. Take the cart. The horse pulls the cart forward. The road and the axles rub it backward. If the horse's pull is bigger, there is a net force forward, and the cart speeds up. The cart's backward pull is not in this sum, because it acts on the horse and not on the cart. Now take the horse. The cart pulls her back, and the ground pushes her hooves forward. If the ground's push is bigger, she speeds up.
+- e.g. You push a trolley and the trolley pushes you back. Whether you move depends on the forces on you, and mainly on how well your shoes grip the floor.
+- e.g. In a tug of war the rope pulls both teams equally. The team whose feet push harder on the ground wins.
+- e.g. A hammer hits a nail, and the nail hits the hammer equally hard. The nail goes into the wood because of the forces on the nail.
+### Equal and opposite is not enough: a book's weight and the table's push are not a pair · *defined*
+**Definition:** A third-law pair acts on two different things and is one kind of force. The Earth's pull on a book and the table's push on the book both act on the book, so they are not a pair.
 
-The Earth pulls a 60 kilogram person with a force of close to 600 newtons. By the third law, the person pulls the Earth upward with 600 newtons. The Earth's acceleration from that is 600 divided by its mass, which is about 6 followed by 24 zeros kilograms. The answer is about one ten-thousand-billion-billionth of a metre per second each second, far too small to measure. The Earth and the Moon pull each other with about 2 followed by 20 zeros newtons. Because the Earth is about 81 times heavier than the Moon, both circle a point about 4,670 kilometres from the Earth's centre. The Earth's radius is 6,371 kilometres, so that point is inside the Earth, and the Earth wobbles around it each month.
-- e.g. A falling apple pulls the Earth up by the same force that the Earth pulls the apple down.
-- e.g. The Moon's pull on the Earth is part of what makes the tides.
-- e.g. Two people sitting next to each other attract each other by gravity, too, with a force too small to feel.
-- **Isaac Newton, in the Principia of 1687 CE:** He argued that if the Earth pulls the Moon, the Moon must pull the Earth, and that the same law holds for the Sun and the planets. This was a great step, because he made gravity a pair between any two things, and not a pull from the Earth alone.
-- **Astronomers who measure the Moon with laser light:** They bounce laser light off mirrors left on the Moon and time the return. The distance is known to about a few centimetres, and it shows the pair of motions Newton predicted.
+A book weighing 10 newtons lies on a table. The Earth pulls the book down with 10 newtons. The table pushes the book up with 10 newtons. These two forces are equal and opposite, so many people call them a pair. They are not, because both act on one thing, the book. Find the real partners with the two-sentence habit. 'The Earth pulls the book.' The partner is 'The book pulls the Earth', a pull of 10 newtons upward on the Earth. 'The table pushes the book.' The partner is 'The book pushes the table'. So there are four forces and two pairs. Here is a test. Whisk the table away. The table's push is gone at once. The Earth's pull is still there. Real partners appear and vanish together.
+- e.g. In a lift that is speeding up as it rises, the floor pushes on you with more than your weight. Your weight has not changed. The two were never a pair.
+- e.g. On a playground slide, the slide pushes on you with less than your weight.
+- e.g. The book's weight and the table's push are equal only because the book is at rest. That is the first law at work, not the third.
+### Equal forces can make very unequal changes, because each thing has its own mass · *defined*
+**Definition:** The two forces of a pair are equal. The acceleration each force causes is that force divided by the mass of the thing it acts on. So the lighter thing changes its motion more.
+
+If the forces of a pair are equal, why do the two things often behave so differently? Two skaters stand face to face on smooth ice. Meena has a mass of 40 kilograms. Her uncle has a mass of 60 kilograms. They push each other apart with 60 newtons for one second. Use the second law on each skater separately. Meena's acceleration is 60 divided by 40, which is 1.5. Her uncle's is 60 divided by 60, which is 1. After that second, Meena glides away at 1.5 metres per second, and her uncle glides the other way at 1 metre per second. The forces were exactly equal. The changes of motion were not, because the masses were not.
+- e.g. A bat and a ball push each other equally hard. The light ball flies off, and the heavy bat barely slows.
+- e.g. A mosquito hits the front of a bus. Each pushes the other with the same force. The mass of the bus is thousands of millions of times greater, so only the mosquito's motion changes noticeably.
+- e.g. Step from a small rowing boat onto a jetty, and the light boat shoots backward further than you move forward.
+### Gravity comes in pairs too: when the Earth pulls you, you pull the Earth · *defined*
+**Definition:** The pull of gravity between two things is a third-law pair. Each pulls the other with the same force, however different their masses.
+
+The third law holds for pulls across empty space as well as for touching. The Earth pulls a person of 60 kilograms down with close to 600 newtons. So the person pulls the whole Earth up with close to 600 newtons. Jump off a step, and as you fall towards the Earth, the Earth falls towards you. Nobody notices, because the Earth's mass is enormous, so its acceleration is far too small for any instrument to pick up. The Moon is big enough to show the effect. The Earth and the Moon pull each other equally. So the Moon does not simply circle a fixed Earth. Both circle a point between their centres. That point is about 4,670 kilometres from the Earth's centre, which is still inside the Earth.
+- e.g. A mango falling from a tree in Salem pulls the Earth upward with the same force that the Earth pulls the mango down.
+- e.g. The Earth's centre swings round the shared point once in each month, like a heavy dancer circling with a light partner.
+- e.g. Two children sitting side by side pull each other by gravity as well, with a force far smaller than the weight of an eyelash.
+- **Isaac Newton, in the Principia of 1687:** He reasoned that if the Earth pulls the Moon, the Moon must pull the Earth equally. He then said the same of the Sun and each planet, and of any two bits of matter. Gravity became a pull between every pair of things. Before him it was thought of as a downward pull that only the Earth has.
+- **Astronomers who measure the Moon's distance with laser light:** They fire laser pulses at mirrors left on the Moon by astronauts and by robot landers, and time the return. The distance is known to a few centimetres. The measurements show the Earth and the Moon circling their shared point, as the pair of pulls requires.
 ### To walk, row or swim, you push something backward, and it pushes you forward · *defined*
-**Definition:** A walker pushes the ground backward, and the ground pushes the walker forward. A rower pushes water backward, and the water pushes the boat forward. All movement by pushing works this way.
+**Definition:** Anything that moves itself along does so by pushing something else backward. The forward push it receives is the partner of that backward push.
 
-When you walk, your foot grips the floor and pushes it backward. The floor pushes your foot forward, and that push moves you. On ice, the foot slips, so there is little to push on and little push back. A rower dips an oar and pulls the water towards the stern. The water pushes the oar, and so the boat, the other way. On the Punnamada Lake in Alappuzha, close to 100 rowers in a snake boat each pull their paddles through the water at the same moment, and their combined push can drive a boat as long as a house along the lake at a fast walking pace or more. A squid draws water into her body and squirts it out of a funnel, and is pushed the other way. Jellyfish, scallops and dragonfly young do much the same.
-- e.g. A fish bends her tail from side to side and pushes water backward and sideways.
-- e.g. A swimmer pushing the wall at the end of a length is pushed away by the wall.
-- e.g. A person in a rowing boat who pushes the dock with an oar moves away from it.
-- **The rowers of the Nehru Trophy Boat Race in Alappuzha, Kerala:** Snake-boat teams practise for weeks to make their paddles enter the water together and pull at the same beat. They know that a push that is not together is a push that is wasted. Women's teams also row in some races.
-### With nothing to push on, you cannot start moving, unless you throw something away · *defined*
-**Definition:** A body can only be pushed by something else. With nothing to push against, a floating astronaut cannot walk, but can move by throwing something in the opposite direction.
+Now use the third law on moving about. When you walk, your foot presses the floor and pushes it backward. The floor pushes your foot forward, and that forward push is what moves you. You can check this on a wet bathroom floor. The foot slips, the floor cannot be pushed back, and you get no push forward. A rower dips the oar and drives water towards the back of the boat. The water pushes the oar, and so the boat, towards the front. A squid draws sea water into her body and squirts it out through a narrow funnel. The water goes one way and the squid goes the other. Every swimmer, runner, bird and boat moves forward by sending something backward.
+- e.g. On Punnamada Lake in Alappuzha, a snake boat carries close to a hundred rowers. All the paddles push water backward on the same beat, and the boat is driven forward.
+- e.g. A fish sweeps her tail from side to side and sends water backward. A frog kicks water backward with both hind feet.
+- e.g. A swimmer who pushes off the wall of the pool is pushed away by the wall.
+- **The crews of the Nehru Trophy Boat Race at Alappuzha in Kerala, including the women's crews who race there:** The crews train for weeks so that every paddle enters the water at the same instant, kept in time by singers and drummers on board. They know from practice that pushes made together add up, and pushes out of time are partly wasted.
+### With nothing to push on, the only way to start moving is to throw something away · *defined*
+**Definition:** A thing cannot change its own motion by pushing on itself. If nothing else is within reach, it must push away a part of itself or something it carries.
 
-An astronaut outside the space station is floating. Her feet touch nothing, so she cannot walk or swim. If she holds a wrench and throws it hard away from the station, the wrench pushes her the other way, and she drifts back towards the station. With an astronaut of 80 kilograms and a wrench of 1 kilogram thrown at 5 metres per second, she moves at about 0.06 metres per second, a slow drift. The same idea sits in a rocket. A rocket in space has nothing to push against, so it throws gas out of its tail, and the gas pushes it forward. It is the same as the astronaut and the wrench, with a much bigger throw.
-- e.g. A person on a skateboard who throws a heavy ball forward rolls backward a little.
-- e.g. A person stuck in the middle of a frozen pond can slide towards the shore by throwing a boot behind her.
-- e.g. Spacecraft use small bursts of gas, called thrusters, to turn and drift in space.
-### A balloon moves because the air goes out the back, and a closed balloon does not move · *defined*
-**Definition:** Air inside a balloon pushes outward on every part of the wall. When the nozzle is open, air leaves the back, and the push on the front wall is no longer cancelled. The balloon is pushed forward.
+What if there is no floor, no water and no air to push on? Picture an astronaut floating a few metres from the space station, with nothing in reach. She can wave her arms and kick her legs. Her middle stays exactly where it is, because nothing outside her is pushing on her. Now suppose she holds a spanner with a mass of 1 kilogram. She throws it away from the station at 5 metres per second. While her hand pushes the spanner one way, the spanner pushes her hand the other way. She has 80 times the mass of the spanner, so she gains only one-eightieth of its speed. That is about 6 centimetres per second. Slowly, she drifts back to the station.
+- e.g. Sit on an office chair with wheels on a smooth floor and throw a heavy cushion forward. You roll a little way backward.
+- e.g. A garden sprinkler spins because the water it squirts one way pushes each arm the other way.
+- e.g. Spacecraft turn and nudge themselves along with small puffs of gas from nozzles called thrusters.
+### An open balloon flies because air leaves from the back, and a closed balloon stays still · *defined*
+**Definition:** A balloon pushes air out through its nozzle, and that air pushes the balloon the other way. In a closed balloon the air pushes equally on every part of the skin, so the pushes cancel.
 
-A blown-up balloon has air squeezed inside at a pressure a little higher than the room's. The air pushes outward on every part of the rubber, so that each push is cancelled by a push on the opposite side. A closed balloon, then, sits still, however tight it is. Open the nozzle, and the air rushes out of the back. The balloon pushes this air backward, and the air pushes the balloon forward. Another way to see it is that the push on the wall opposite the opening is no longer balanced, because there is no wall at the opening to balance it. The two views are the same event. The balloon does not push on the air outside the room. It pushes on the air it throws away.
-- e.g. A closed balloon on a thread track stays where it is, however much you blow it up.
-- e.g. A balloon with its nozzle pointing sideways spins round in a circle, because the push is on the side opposite.
-- e.g. Small gas thrusters on satellites push gas out of a nozzle in the same way, in empty space.
-### A rocket is pushed by the gas it throws out, and it works best in empty space · *defined*
-**Definition:** A rocket burns fuel and throws hot gas out of its tail very fast. The push of the rocket on the gas is matched by the push of the gas on the rocket. The thrust is the mass of gas thrown each second multiplied by its speed.
+Now the balloons from the start of the lesson. Inside a blown-up balloon the air is squeezed. It presses outward on every part of the rubber skin. In a closed balloon each press is matched by a press on the opposite side. The net force is zero, and by the first law the balloon stays where it is. Open the nozzle, and the stretched rubber squeezes air out of the back. The balloon pushes that air backward. The air pushes the balloon forward. You can also see it from inside. The air still presses on the front of the balloon, and at the open nozzle there is no skin for the air to press on. The forward press is left unmatched. Both ways of looking describe the same event.
+- e.g. On the thread track, a tissue streamer hung just behind the open nozzle is blown backward. It shows you the air that the balloon is pushing.
+- e.g. A balloon let go with its nozzle bent to one side spins round in loops.
+- e.g. The balloon would fly just as well in a room with no air at all. It pushes on the air it carries inside, and not on the air of the room.
+### A rocket is pushed by the gas it throws out, so it needs no air to push against · *defined*
+**Definition:** A rocket burns fuel and sends hot gas out of its tail at great speed. The gas pushes the rocket forward. The size of this push, called thrust, is the mass of gas sent out each second multiplied by its speed.
 
-Suppose a rocket of 100 tonnes burns 600 kilograms of fuel each second and throws the gas out at 3,000 metres per second. The thrust is 600 times 3,000, which is 1,800,000 newtons. The rocket's weight is close to 981,000 newtons. The net force is the difference, 819,000 newtons. The second law then gives an acceleration of 819,000 divided by 100,000, about 8 metres per second each second. The giant Saturn V rockets of the Moon missions burned about 13 tonnes each second in the first stage and made about 34 million newtons. A rocket does not push on the air behind it. In fact, a rocket's thrust is a little bigger in empty space, because there is no air pushing back at the nozzle.
-- e.g. A rocket can change its speed in space by firing its engine, with no air at all.
-- e.g. A fire extinguisher sprayed backward on a smooth floor can push a person on a chair slowly forward.
-- e.g. A rocket gets lighter as its fuel burns, so the same thrust gives a bigger acceleration.
-- **Konstantin Tsiolkovsky, a mostly deaf, self-taught schoolteacher in Russia, in 1903 CE:** He worked out how a rocket's final speed depends on the speed of its exhaust and the share of its mass that is fuel. He argued that rockets could reach space, at a time when almost nobody took the idea seriously.
-- **Robert Goddard, an American physicist, from 1915 CE:** He fired small rockets in an airless chamber and showed that they worked better there. In 1920 CE a newspaper wrote that he did not understand that a rocket needs something to push against. On 17 July 1969 CE, as the Apollo 11 astronauts flew to the Moon, the same newspaper printed a correction.
-### Rockets from Mysore to Thumba: how India's rocket story went · *defined*
-**Definition:** India's own rocket history has two famous parts: iron-cased rockets made in Mysore in the 1780s CE, and the first space rocket from Thumba in Kerala in 1963 CE.
+A rocket is the astronaut's spanner and the balloon's air on a huge scale. It carries fuel, burns it, and sends the hot gas out of its tail. The rocket pushes the gas down. The gas pushes the rocket up. Take a rocket with a mass of 100 tonnes. Each second it sends out 600 kilograms of gas at 3,000 metres per second. The thrust is 600 times 3,000, which is 1,800,000 newtons. The rocket's weight is close to 981,000 newtons. The net force is the difference, 819,000 newtons, upward. The second law gives the acceleration. Divide 819,000 newtons by the mass in kilograms, which is 100,000. The answer is about 8 metres per second in every second. As fuel burns away, the mass falls, and the acceleration grows.
+- e.g. The Saturn V rocket carried people to the Moon. At lift-off it burned about 13 tonnes of fuel each second, for a thrust of about 34 million newtons.
+- e.g. A rocket engine gives a little more thrust in empty space than on the ground, because no outside air presses back on its nozzle.
+- e.g. India's LVM3 rocket, which launched Chandrayaan-3 from Sriharikota in 2023, weighed close to 640 tonnes at lift-off, and most of that was fuel.
+- **Konstantin Tsiolkovsky, a schoolteacher in the Russian town of Kaluga, in 1903:** He had been nearly deaf since childhood and had taught himself from library books. He worked out what sets the final speed of a rocket. It depends on the speed of the gas and on how much of the rocket's mass is fuel. He argued that rockets could reach space, when almost nobody took the idea seriously.
+- **Robert Goddard, an American physicist, from about 1915:** He fired small rockets inside a chamber with the air pumped out, and measured that they pushed harder there. In January 1920 a New York newspaper wrote that he did not seem to know a rocket needs something to push against. On 17 July 1969, with Apollo 11 on its way to the Moon, the same newspaper printed a correction.
+### The iron rockets of Mysore were a real advance, and they were weapons · *defined*
+**Definition:** In the 1780s and 1790s the army of Mysore, under Hyder Ali and then his son Tipu Sultan, used rockets with iron casings. They flew further than any rockets before them.
 
-Hyder Ali and his son Tipu Sultan, rulers of Mysore, had rocket troops in the 1780s and 1790s CE. Their rockets had iron tubes, strong enough to hold more powder than the paper or bamboo tubes used before, and they flew farther. They were used in battles. After the British captured some, William Congreve developed British rockets in the early 1800s CE, partly from these. On 21 November 1963 CE, a small rocket was launched from Thumba, a fishing village near Thiruvananthapuram. By the usual telling, the church of St Mary Magdalene served as a workshop, and parts were carried on bicycles and a bullock cart, though accounts differ on the details. The rocket left a glowing orange trail of sodium vapour across the evening sky. Vikram Sarabhai led the programme. Later rockets took India's Chandrayaan-3 to the Moon, and it landed near the Moon's south pole on 23 August 2023 CE.
-- e.g. Veeramuthuvel P., from Tamil Nadu, was the project director of Chandrayaan-3.
-- e.g. M. Vanitha, an engineer from Chennai, was the project director of Chandrayaan-2, and Ritu Karidhal was its mission director in 2019 CE.
-- e.g. The engines that slowed Chandrayaan-3 for landing threw gas downward, so the lander was pushed upward.
-- **The makers of Mysore rockets and the officers who used them:** They showed that rocket tubes of iron held more pressure and so gave more thrust. The rockets were used as weapons, and the people who were hurt by them are also part of the story.
-- **The Bishop of Trivandrum and the fishing families of Thumba, who gave up their church and their land for the rocket station:** They moved so that the rocket range could be built. Their part in India's space story is often left out, and it is part of how a small village became a place that sent rockets into the sky.
-### The first law holds only from a steady viewpoint · *defined*
-**Definition:** Newton's first law is true when you watch from a place that is not speeding up or turning. A viewpoint that is speeding up or turning seems to have forces with no pusher.
+The third law was put to use in South India long before space flight. Rockets with paper or bamboo tubes were old by then, in China and in India. In the kingdom of Mysore, smiths began to make the tube from hammered iron. An iron tube can hold a much stronger burn without bursting, so the gas leaves faster and the push is greater. These rockets could fly a kilometre or more. Hyder Ali and his son Tipu Sultan kept thousands of rocket soldiers and used them against the armies of the British East India Company. The rockets were weapons. They killed and wounded men and animals on the battlefield. After Tipu's defeat in 1799, rockets were taken to England, where William Congreve copied and developed them.
+- e.g. A long sword blade or a bamboo pole was tied to each Mysore rocket to keep its flight straight.
+- e.g. In 2018 more than a thousand corroded iron rocket casings were dug out of an old well in Shivamogga district in Karnataka.
+- e.g. Congreve's rockets were fired at the city of Copenhagen in 1807, where they started fires that burned many homes. They were later used in wars in North America.
+- **The smiths and rocket soldiers of Mysore, and Indian historians of technology such as Roddam Narasimha:** The names of the smiths are not recorded. They solved a hard problem with the good iron of the region. Narasimha was an aerospace scientist in Bengaluru. He studied the rockets that survive, and argued that they were a real advance in rocket design, made in India.
+- **The people the rockets were used against, in Mysore's wars and afterwards in Europe and America:** For a soldier under fire, or a family whose street was burning, the rocket was a terror and not an achievement. An honest history holds both facts. The same push that lifts a satellite was first perfected for war.
+### Thumba, 1963: India's space rockets began in a fishing village in Kerala · *defined*
+**Definition:** On 21 November 1963 a small research rocket was launched from Thumba, near Thiruvananthapuram. It was the first launch of India's space programme.
 
-A bus brakes suddenly, and a ball on the floor rolls forward. To the passengers it seems that something pushed the ball. From the road, the explanation is simple. The ball kept moving, and the bus slowed under it. No push was needed. The first law is true from the road, and the road is almost a steady viewpoint. It fails from the braking bus, where it seems that a force acts on the ball. Physicists call a steady viewpoint an inertial one. The first law is also a test for it. If a free ball keeps still or moves in a straight line at steady speed, the viewpoint is steady. On a turning merry-go-round it is not. That is why cyclones over the Bay of Bengal curl anticlockwise: the turning Earth is not a perfectly steady viewpoint.
-- e.g. A passenger who is thrown forward when the bus brakes is just carrying on.
-- e.g. On a merry-go-round, a ball rolled in a straight line seems to curve.
-- e.g. Gaspard-Gustave Coriolis worked out the effect of a turning viewpoint in 1835 CE.
-- **Isaac Newton, with his spinning bucket in the Principia of 1687 CE:** He argued that the surface of water in a turning bucket curves because the bucket is really turning, and not just turning compared with things nearby. For him, this showed that there is a true space.
-- **Ernst Mach, in 1883 CE, and later Albert Einstein:** Mach argued that the curve comes from turning compared with the distant stars. Einstein was inspired by this idea, but the question of what makes a viewpoint steady has never been fully closed.
-### The laws made predictions that came true: Halley's comet and Neptune · *defined*
-**Definition:** A law is trusted when it predicts something nobody has yet seen. Newton's laws predicted the return of a comet, and the existence of a planet, before anyone saw either.
+India's space rockets began peacefully, on a beach. Thumba is a fishing village near Thiruvananthapuram. Scientists led by Vikram Sarabhai wanted the site because it lies close to the Earth's magnetic equator, a good place to study the upper air. The land held homes and the church of St Mary Magdalene. By the usual telling, the Bishop of Trivandrum, Peter Bernard Pereira, spoke to his congregation one Sunday. He asked whether they would give up the church and the land for science. The fishing families agreed. They moved to a new village nearby. The church became the first workshop and office. On the evening of 21 November 1963, a small rocket rose from the beach. High up, it let out a cloud of sodium vapour that glowed orange in the dusk.
+- e.g. The first rocket, a Nike-Apache, was supplied by the United States, and its sodium instrument came from France. The team at Thumba put it together and launched it.
+- e.g. By the usual telling, rocket parts were carried to the launch pad on a bicycle. Accounts differ on some details of those first days.
+- e.g. Sixty years later, on 23 August 2023, India's Chandrayaan-3 landed near the south pole of the Moon. Its engines sent gas downward to slow its fall.
+- **The Bishop of Trivandrum and the fishing families of Thumba:** They gave up their church, their homes and their beach so that the rocket station could be built. Most histories of the space programme name the scientists and leave these families out. Without their consent there would have been no launch pad.
+- **Engineers of the Indian Space Research Organisation who built on that start:** M. Vanitha was project director of Chandrayaan-2 and Ritu Karidhal was its mission director, in 2019. P. Veeramuthuvel, from Villupuram in Tamil Nadu, was project director of Chandrayaan-3. Each mission rested on the same law that moved the first small rocket at Thumba.
+### The first law holds only for a watcher who is not speeding up, slowing down or turning · *defined*
+**Definition:** A steady viewpoint is one that is not speeding up, slowing down or turning. Newton's laws hold as stated only from a steady viewpoint. Physicists call it an inertial frame.
 
-Edmond Halley used the laws in 1705 CE to say that the comets seen in 1531, 1607 and 1682 were one comet that would come back in 1758. It was late. In 1758 CE, Alexis Clairaut, Jerome Lalande and Nicole-Reine Lepaute worked for months by hand on the pulls of Jupiter and Saturn on the comet. Lepaute did much of the sums. They predicted that it would pass nearest the Sun about 13 April 1759 CE, give or take a month. It came on 13 March. In 1846 CE, Urbain Le Verrier and John Couch Adams each used Newton's laws, separately, to work out where an unseen planet must be, to explain Uranus's wobble. Johann Galle found Neptune the same night he got Le Verrier's letter. The same method failed for Mercury, which Einstein later explained.
-- e.g. Halley's comet returned in 1758 and 1759 CE, after Halley had died, and in 1986 CE it was seen again.
-- e.g. Le Verrier's search for a planet near the Sun, called Vulcan, found nothing.
-- e.g. Mercury's orbit turns slowly by 43 arcseconds each century more than Newton's laws give, and general relativity explains it.
-- **Nicole-Reine Lepaute, a French astronomer who worked on the comet's return:** She and her colleagues divided the work and checked each other's sums for months. Her share of the work was not fully credited in the published accounts. She later helped to prepare the French almanac for many years.
-- **Urbain Le Verrier, whose method found Neptune and failed for Mercury:** He used the same tool twice. It found a real planet the first time, and the second time suggested an unseen planet that did not exist. The failure was a sign that Newton's laws have a limit.
-### Before Newton: many people had parts of these ideas · *debated*
-**Definition:** People in many places thought about why moving things keep moving and why a push is felt back. Historians disagree about how close their ideas came to the first law.
+Newton's laws come with a condition that is easy to miss. A ball lies on the floor of a moving bus. The bus brakes hard, and the ball rolls forward. To a passenger it looks as if the ball started moving with no force on it. That would break the first law. Now watch the same thing from the roadside. The ball was moving along with the bus. When the bus slowed, nothing slowed the ball, so it kept going. The first law is obeyed perfectly. The trouble was the passenger's viewpoint, which was itself slowing down. The laws work from a viewpoint that is steady. From a viewpoint that speeds up, slows or turns, things seem to be pushed by forces that have no pusher.
+- e.g. On a playground merry-go-round, a ball rolled straight across the floor seems to curve away. A child standing on the ground beside it sees the ball go straight.
+- e.g. A cup of water on a train tray stays level at a steady 100 kilometres per hour. It slops only when the train speeds up, slows or turns.
+- e.g. The first law can be used as a test. Let a ball go free. If it stays put or moves straight and steadily, your viewpoint is a steady one.
+- **Isaac Newton, in the Principia of 1687:** He hung a bucket of water on a twisted rope and let it spin. The water's surface curved up at the edge. He argued that the water was turning against space itself, and that space gives a true, fixed viewpoint.
+- **Ernst Mach, an Austrian physicist, in 1883, and later Albert Einstein:** Mach argued that the water curves because it turns compared with all the matter in the universe, such as the distant stars. Empty space, he said, does nothing. The idea helped Einstein. What finally makes one viewpoint steady and another not has never been fully settled.
+### The Earth itself is a turning viewpoint, and Foucault's pendulum shows it · *defined*
+**Definition:** A Foucault pendulum is a heavy weight on a long wire, free to swing in any direction. The line of its swing slowly turns over the floor, because the Earth is turning underneath.
 
-Aristotle in Greece, about 350 BCE, taught that a thing keeps moving only while something pushes it. In China, texts of the Mohist school, from about the 4th century BCE, are read by some historians as saying that a thing stops only because something stops it. In India, thinkers of the Vaisheshika school described vega, a quality that a thrown thing is given and which keeps it going until something stops it. John Philoponus in the 6th century CE, Ibn Sina in the 11th and Jean Buridan in the 14th used ideas called impetus. Galileo, about 1632 and 1638 CE, and Descartes, in 1644 CE, said that a moving thing will go on in a straight line at a steady speed. Newton joined these ideas with the law of force and the law of pairs into one set of rules.
-- e.g. A thrown ball keeps going after it leaves the hand, which Aristotle explained with air pushing it along.
-- e.g. Galileo's smooth ramps showed a ball rolling on a smooth floor would never stop if nothing slowed it.
-- e.g. The idea of impetus was a step towards the idea of momentum.
-- **Historians who read the Mohist Canon in China and the Vaisheshika writers in India as early signs of the first law:** They point out that the lines say something like what the first law says, in the writers' own words. They note that these thinkers did not turn it into a law with numbers.
-- **Other historians of science:** They say we should be careful reading later ideas into old words, and that each of these thinkers asked a different question from Newton's. They agree the older thinkers deserve credit for their own ideas.
-### Newton's laws are a very good rule that stops working for the very fast, the very small and the very heavy · *defined*
-**Definition:** Newton's laws work extremely well for everyday speeds and sizes. Near the speed of light they are replaced by relativity. For atoms they are replaced by quantum physics. Near huge masses, gravity needs Einstein's theory.
+The ground under you is not a perfectly steady viewpoint, because the Earth turns once a day. In 1851 the French scientist Léon Foucault found a way to show this indoors. The Panthéon is a tall domed building in Paris. Under its dome he hung a 28 kilogram ball on a steel wire 67 metres long, and set it swinging. A swinging pendulum keeps to its own line unless a sideways force acts, as the first law says. Yet hour by hour the line of the swing crept round over the floor, about 11 degrees each hour. No force was turning the pendulum. The floor, with Paris and the whole Earth, was turning under it. At Paris a full turn takes about 32 hours. Nearer the equator the creeping is slower.
+- e.g. A Foucault pendulum hangs in the new Parliament building in New Delhi. There a full turn takes about 50 hours.
+- e.g. At the North Pole the line of swing would go round once in 24 hours. On the equator it would not turn at all.
+- e.g. Cyclones over the Bay of Bengal spiral anticlockwise for a related reason. Air moving in towards the storm's centre is turned aside as seen from the turning Earth.
+- **Léon Foucault, who had left medical school and taught himself physics:** He first saw the effect in January 1851 with a 2 metre pendulum in the cellar of his home. He repeated it at the Paris Observatory, and then in public at the Panthéon. For the first time, people could watch the Earth's turning without looking at the sky.
+- **Gaspard-Gustave Coriolis, a French engineer, in 1835:** He worked out the sums for how moving things seem to be pushed sideways when watched from a turning machine. Weather scientists now use his sums for winds and ocean currents on the turning Earth.
+### The laws earned trust by predicting a comet's return and an unseen planet · *defined*
+**Definition:** A scientific law is trusted most when it predicts something nobody has yet seen, and the thing is then found. Newton's laws did this for Halley's comet and for the planet Neptune.
 
-The laws that landed people on the Moon in 1969 CE are Newton's. They are wrong, a little, at very high speeds. A GPS satellite's clock runs a tiny bit differently from clocks on the ground, by about 38 millionths of a second each day, and the system corrects for it, using relativity. In atoms, electrons do not follow paths. Quantum physics takes over. In 1930 CE, the young Indian physicist Subrahmanyan Chandrasekhar, on a ship to England, used quantum physics, relativity and gravity together to work out that a dead star heavier than about 1.4 Suns cannot hold itself up. The famous astronomer Arthur Eddington opposed the idea in 1935 CE. Chandrasekhar was proved right, and won a Nobel Prize in 1983 CE.
-- e.g. Mercury's orbit is a small mismatch with Newton's laws, and relativity explains it.
-- e.g. A cricket ball and a car follow Newton's laws so closely that a correction is far too small to measure.
-- e.g. Some scientists, since Mordehai Milgrom in 1983 CE, have asked if the second law changes at very small accelerations.
-- **Subrahmanyan Chandrasekhar, from Lahore and later Chennai, in 1930 and after:** He used laws from several parts of physics together, at a place where each, alone, gave a wrong answer. His star limit is now a basic number in astronomy.
-- **Mordehai Milgrom and a minority of physicists:** They suggest that the way stars move in galaxies might be explained by a small change to the second law at very small accelerations, and not by unseen dark matter. Most astronomers prefer dark matter, and the question is not settled.
-### Which comes first, the push or the push back? Neither, and that has limits too · *idea*
-**Definition:** The two forces of a pair seem to happen at the same instant, with neither first. For things very far apart, or for fast-changing electric pushes, the simple rule fails. A deeper rule, that momentum is conserved, still works.
+Why did the world come to trust these laws? They said what would happen before it happened. In 1705 Edmond Halley used them on the comets seen in 1531, 1607 and 1682. He argued that they were one comet on a long loop, due back about 1758. Halley died before then. Before then, three people in Paris set out to fix the date: Alexis Clairaut, Jérôme Lalande and Nicole-Reine Lepaute. For months they worked out by hand how the pulls of Jupiter and Saturn would delay the comet. They predicted that it would pass the Sun in mid-April 1759, give or take a month. It passed on 13 March. In 1846 the laws pointed to an unseen planet tugging at Uranus. Astronomers looked there and found Neptune.
+- e.g. Urbain Le Verrier in France and John Couch Adams in England each worked out where the unseen planet should be. Johann Galle in Berlin found Neptune on the night Le Verrier's letter reached him.
+- e.g. Halley's comet last passed the Sun in 1986, and is due again in 2061.
+- e.g. Le Verrier tried the same method on a small oddity in Mercury's path, and predicted a planet he called Vulcan. No such planet exists.
+- **Nicole-Reine Lepaute, a French astronomer who did much of the comet calculation:** She worked from morning to night for months, as Lalande later wrote. Clairaut left her name out of his printed account. She went on to calculate tables for the French astronomical almanac for many years. A crater on the Moon now carries her name.
+- **Urbain Le Verrier, whose method found Neptune and failed for Mercury:** The same tool gave a real planet once and an imaginary one the second time. The failure was a first sign that Newton's laws have an edge. In 1915 Einstein's theory of gravity explained Mercury's path without any extra planet.
+### Before Newton, thinkers in Greece, China, India, Persia and Europe held parts of these ideas · *debated*
+**Definition:** The idea that a moving thing keeps moving unless stopped was reached in pieces by many thinkers over two thousand years. Historians disagree about how close each came to Newton's first law.
 
-People say 'action' and 'reaction' as if one came before the other. It is not so. When your hand pushes a wall, there is one meeting of two things with two forces, and nothing comes first. But what 'at the same instant' means is not simple. Albert Einstein showed that two events far apart may be at the same moment for one watcher and at different moments for another. A push cannot cross space faster than light. So for things far apart, the simple pair rule needs care. When two electric charges move fast, the pushes they give each other may not be equal at the same instant, and some of the push is held in the electric and magnetic field between them. The deeper rule, that total momentum stays the same when you count the field, survives. The momentum lessons say more.
-- e.g. Light has momentum, and a beam of light carries a push through space from the lamp to what it hits.
-- e.g. When you clap, your hands feel each other's push at the same moment, since the hands are close.
-- e.g. Newton's pair rule works for everything that touches, and for the pull of gravity at ordinary distances.
-- **Richard Feynman, in his Lectures on Physics, volume 1, chapter 10:** He explained that Newton's third law is not exactly true for moving electric charges, and that the law of conserved momentum is saved by counting the momentum of the field.
-- **Physicists who prefer the conservation of momentum as the basic rule:** They say the pair rule is a useful special case, and that the deeper rule is what to trust. Emmy Noether showed in 1918 CE that the conservation of momentum comes from a sameness of space from place to place.
+Newton did not start from nothing. In Greece, about 350 BCE, Aristotle taught that a thing moves only while something keeps pushing it. That matched carts and ploughs, and it was believed for many centuries. Others doubted it. In China, a text of the Mohist school from about the 300s BCE says that motion stops because of an opposing force. In India, thinkers of the Vaisheshika school described vega. Vega is a quality given to an arrow by the bow, which keeps the arrow going until something stops it. Ibn Sina in Persia, about 1020 CE, wrote that a thrown thing would never stop in empty space. Galileo in Italy and Descartes in France came closer still in the 1600s. Newton joined these threads and added the second and third laws.
+- e.g. Aristotle said a thrown stone keeps going because the air rushes round behind and pushes it. John Philoponus of Alexandria, about 530 CE, pointed out that air mostly gets in the way.
+- e.g. Jean Buridan in Paris, about 1350 CE, called the thing given to a thrown stone 'impetus'. He said it grows with the stone's weight and speed.
+- e.g. Galileo rolled balls down one smooth slope and up another. He argued that on a level, perfectly smooth floor a ball would roll on without end.
+- **Historians such as Joseph Needham, who studied the science of ancient China, and Indian scholars of the Vaisheshika texts:** They hold that the Mohist line and the idea of vega say, in their own words, something close to the first law. They add that these thinkers did not join it to numbers or to a law of force.
+- **Historians who warn against reading modern ideas into old texts:** They say each of these thinkers was answering a different question from Newton's, with different ideas of what motion is. For example, vega was thought to wear out by itself, which the first law denies. They agree the older thinkers deserve credit for what they did say.
+### Newton's laws stop working well for the very fast, the very small and the very heavy · *defined*
+**Definition:** Newton's laws are extremely accurate for everyday sizes and speeds. Near the speed of light, inside atoms and near huge masses, other theories are needed.
+
+Newton's laws took people to the Moon and brought them back. They are still not the last word. For things moving near the speed of light, Albert Einstein's theory of relativity is needed. Light travels at 300,000 kilometres in a second. For things as small as atoms, a different theory called quantum physics takes over. Near very heavy things such as stars, gravity itself needs Einstein's later theory. In daily life the differences are far too small to notice. One place where they matter is a phone's map. The clocks on navigation satellites run about 38 millionths of a second a day fast compared with clocks on the ground. Engineers correct for this using relativity. Without the correction, the map's blue dot would drift by kilometres each day.
+- e.g. For a cricket ball or a car, the answers from Newton and from Einstein differ by far less than any instrument can measure.
+- e.g. An electron in an atom does not travel along a path, so 'its motion' in Newton's sense cannot even be stated.
+- e.g. Mercury's path turns a tiny bit more each century than Newton's laws allow, and Einstein's theory accounts for it exactly.
+- **Subrahmanyan Chandrasekhar, who grew up in Chennai, in work begun in 1930 at the age of 19:** On a ship to England he combined relativity and quantum physics with gravity. He found that a dead star heavier than about 1.4 Suns cannot hold itself up and must collapse. The famous astronomer Arthur Eddington ridiculed the result in public in 1935. Chandrasekhar was right, and received the Nobel Prize in 1983.
+- **Mordehai Milgrom, a physicist in Israel, since 1983, and a minority of astronomers:** Stars at the edges of galaxies move faster than Newton's laws predict from the matter we can see. Most astronomers think unseen 'dark matter' supplies extra pull. Milgrom suggests that the second law itself changes when accelerations are extremely small. The question is not settled.
+### Which comes first, the push or the push back? Neither, and the deeper rule is about momentum · *idea*
+**Definition:** The two forces of a pair arise together, and neither causes the other. For fast-moving electric charges the two forces need not be equal at each instant. A deeper rule, that total momentum stays the same, still holds.
+
+The old words 'action' and 'reaction' suggest that one force comes first and the other answers it. That is not what happens. When your hand meets the wall, there is one meeting with two sides. Swap the names, and nothing changes. There is also a limit to the pair rule. No push can cross space faster than light. So for things far apart, or for electric charges moving very fast, the two forces need not match at each instant. Physicists then use a deeper rule. Every moving thing has momentum, which is its mass multiplied by its velocity. Velocity is speed together with direction. In any meeting, the total momentum stays the same. For the fast charges, some momentum is carried for a while by the electric and magnetic field between them.
+- e.g. Clap your hands. Neither hand hits 'first'. Each feels the other at the same moment.
+- e.g. Light carries momentum. Sunlight pushes very gently on everything it strikes, and spacecraft with large thin 'solar sails' have been pushed along by it.
+- e.g. For the skaters, the spring balances, the balloon and the rocket, the simple pair rule and the momentum rule give exactly the same answers.
+- **Richard Feynman, in his Lectures on Physics, volume 1, chapter 10:** He explains that the third law is not exactly true for moving electric charges. The rule that total momentum stays the same is rescued by counting the momentum carried in the field.
+- **Emmy Noether, a German mathematician, in a paper of 1918:** She proved that momentum stays the same because the laws of physics are the same at every place in space. Many physicists therefore treat the momentum rule as the basic one, and the pair rule as its everyday form. The Class 5 lesson on momentum tells her result more fully.
 
 ## Mostly agreed
-- A rocket engine gives more thrust in empty space than at the ground. *How we know:* Engines are tested in chambers from which the air has been pumped out, and the thrust measured is higher than in air, because no outside air presses on the nozzle. Spacecraft such as the Apollo craft that flew to the Moon fired their engines far from any air to change their speed.
-- The Earth and the Moon both circle a point about 4,670 kilometres from the Earth's centre, which is inside the Earth. *How we know:* Astronomers bounce laser light off mirrors left on the Moon by astronauts and by unmanned spacecraft, and time the return to a few centimetres. The measured distances match the sums for two bodies circling their shared point, in which the heavier body circles the smaller circle.
-- Two spring balances hooked together always show the same reading, whoever is pulling harder and even if one end is fixed. *How we know:* School and laboratory tests with spring balances and with electronic force sensors hooked together give equal readings, whether the two ends are pulled by two people, pulled by a moving cart, or held by a fixed clamp.
+- A rocket engine gives more thrust in empty space than at the ground. *How we know:* Engines are fired inside large chambers from which the air has been pumped out. The thrust is measured on a frame fitted with force gauges. The reading is higher than in open air, because no outside air presses back on the gas leaving the nozzle. Every spacecraft that changes course far from the Earth confirms it.
+- When a cannon, a fire hose or a fielder's arm sends something forward, the sender is pushed backward at the same moment. *How we know:* Firefighters train to hold a hose with two or three people. The water leaving the nozzle pushes the hose back, with a force that can be measured on a gauge. Force plates under the feet of bowlers and throwers record the backward push on the body at the instant of release.
+- In a crash between a heavy vehicle and a light one, the two forces are equal at every instant. *How we know:* Crash laboratories fit sensors to both vehicles and to a wall between them. The force recorded on each side matches moment by moment. The people in the lighter vehicle are hurt more because its motion changes more, which is the second law.
+- People standing on a force plate push down with more than their weight for a moment just before they jump. *How we know:* A force plate is a floor tile that records how hard it is pressed. Sports laboratories find that the reading rises well above body weight as a jumper pushes off, then falls to zero in the air. The plate's upward push on the jumper is the partner of that press, and it is what lifts the jumper.
 
 ## How we found out
-**Isaac Newton, Konstantin Tsiolkovsky, Robert Goddard, 1687 CE to 1969 CE.** For a long time people thought that a thing moves only while something pushes it, and that a push needs something to push against. So a rocket in empty space seemed impossible. In 1687 CE, Isaac Newton wrote that forces come in pairs, so a rocket could push on its own exhaust. In 1903 CE, Konstantin Tsiolkovsky, a schoolteacher in Russia, worked out how fast a rocket could go. From 1915 CE, Robert Goddard in America fired small rockets in airless chambers and showed they worked better without air. In 1920 CE a New York newspaper wrote that Goddard did not know what every high-school student knew, that a rocket needs air to push against. On 17 July 1969 CE, as Apollo 11 flew to the Moon, the newspaper printed a correction. In 1963 CE, a small rocket rose from Thumba in Kerala, the first of India's space programme.  
-*What people believed before:* People believed that a rocket needs air to push against. It was believable because a boat needs water and a walker needs ground. Goddard's tests in airless chambers, and later flights beyond the air, showed that the rocket pushes on its own exhaust.
+**Aristotle, the Mohists, Vaisheshika thinkers, Ibn Sina, Jean Buridan, Galileo Galilei, Isaac Newton, Nicole-Reine Lepaute, Léon Foucault, Konstantin Tsiolkovsky, Robert Goddard, About 350 BCE to 1963 CE.** For about two thousand years most scholars followed Aristotle. They held that a thing moves only while something pushes it, and that a pusher needs something solid to push against. It was believable, because carts stop when the bullocks stop, and a boat needs water. Doubts came from many places: the Mohists in China, the Vaisheshika thinkers in India, Ibn Sina in Persia, Buridan in Paris and Galileo in Italy. In 1687 Isaac Newton joined their ideas into three laws. His third law says that forces come in pairs, so a rocket can push on its own gas. In 1759 the return of Halley's comet, calculated by Clairaut, Lalande and Nicole-Reine Lepaute, showed the laws at work in the sky. In 1851 Foucault's pendulum showed the turning Earth. In 1903 Konstantin Tsiolkovsky worked out how rockets could reach space. Robert Goddard tested rockets in airless chambers from 1915. In 1963 a rocket rose from Thumba.  
+*What people believed before:* People believed that a thing moves only while it is pushed, and that a rocket would need air to push against. Both fitted everyday sights: carts stop, and boats need water. Smooth ramps, comets and rockets fired in airless chambers showed otherwise.
 
 ## Challenging perspectives
-- **Newton's third law is exactly true for every pair of forces.** (Textbooks that give the law in a single sentence, and physicists such as Richard Feynman, who explained its limit in his Lectures on Physics; *rejected*)  
-  For: For touching things, for the pull of gravity at ordinary distances and for spring balances, the pairs are equal to the limit of every measurement.  
-  Against: For fast-moving electric charges and for things very far apart, the two pushes need not be equal at the same instant. The momentum of the electric and magnetic field has to be counted, and conservation of momentum, which is the deeper rule, then holds.
-- **A rocket pushes against the air behind it.** (A newspaper editorial of 1920 CE about Robert Goddard, and many people since; *rejected*)  
-  For: It seems natural that, like a boat on water, a rocket needs something outside to push against.  
-  Against: A rocket pushes on the gas it throws out. Its thrust is higher in empty space, and spacecraft change speed far from any air.
-- **Newton's second law is changed at very small accelerations, and this explains how stars move in galaxies.** (Mordehai Milgrom, from 1983 CE, and a minority of physicists; *minority*)  
-  For: A simple change to the second law at very small accelerations fits the speeds of stars at the edges of many galaxies without any unseen matter.  
-  Against: Most astronomers favour dark matter, which also explains how galaxies cluster and bends light. The changed law does not fit all of that as well. No test has settled the question.
+- **Newton's third law is exactly true for every pair of forces, at every instant.** (Most school textbooks, against physicists such as Richard Feynman in his Lectures on Physics; *rejected*)  
+  For: For things that touch, for spring balances and for gravity at ordinary distances, the two forces are equal as closely as anyone can measure.  
+  Against: When electric charges move very fast, or two things are very far apart, the two pushes can differ for a short time. The field between them carries the difference as momentum, and none of it is lost.
+- **A rocket moves by pushing against the air behind it.** (A New York newspaper editorial of January 1920 about Robert Goddard, and many people since; *rejected*)  
+  For: A boat pushes on water and a walker pushes on the ground, so it seems natural that a rocket must push on something outside it.  
+  Against: A rocket pushes on its own gas. Its thrust is a little higher where there is no air, and spacecraft change speed far from any air. The newspaper printed a correction in July 1969.
+- **Newton's second law changes at extremely small accelerations, and this explains how the outer stars of galaxies move.** (Mordehai Milgrom, since 1983, and a minority of physicists; *minority*)  
+  For: A small change to the second law at tiny accelerations fits the speeds of stars at the edges of many galaxies. No unseen matter is needed.  
+  Against: Most astronomers prefer dark matter, because it also accounts for how galaxies cluster and how they bend light. The changed law fits those less well. No test has yet decided between them.
+- **Empty space gives a true, fixed viewpoint against which all motion can be judged.** (Isaac Newton in 1687, against Gottfried Leibniz in his own time and Ernst Mach in 1883; *debated*)  
+  For: Water in a spinning bucket curves, and a Foucault pendulum turns, whatever objects are nearby. Something seems to mark out which viewpoints are steady.  
+  Against: Leibniz and Mach argued that motion only has meaning compared with other things. Einstein's theory removed any single fixed space. Why some viewpoints are steady is still being argued over.
 
 ## Roots
-You have found that every push is half of a pair. Now we ask what this tells us about ourselves and the world.
+We have been learning that every push is one half of a pair. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Balloon Track test, a full balloon held shut stayed still, though the air inside pushed on every side. Let the air out of the back, and the balloon shot forward. The push inside was the same each time. So nothing can move itself by pushing on itself. To go forward, something has to go the other way.  
-*Habit it breaks:* We say a balloon, a rocket or a walker 'moves itself', as if the push came from inside. The test shows that a push needs something to be pushed the other way, so no mover is alone.  
-*Evidence:* The closed balloon, with the same air inside, did not move on its thread. The open one moved a long way, and a small paper streamer behind its nozzle was blown backward.
+**Deep truth.** On the Balloon Track, the closed balloon stayed still, though the air inside pressed hard on every part of the skin. The open balloon shot along the thread, and the streamer behind it blew backward. The air inside was the same both times. So the balloon could not move itself by pushing on itself. It moved only when something else was sent the other way.  
+*Habit it breaks:* We say that a balloon, a rocket or a person 'moves by itself', as if the push began and ended inside the mover. The test shows that every mover needs a partner that is pushed the other way.  
+*Evidence:* The closed balloon did not move on its thread. The open one travelled a long way, and the tissue streamer showed air being pushed backward at the same moment.
 
-- *who am i:* Each step you take is a deal with the ground. You push it back a little, and it pushes you forward. You never move alone, because there is always something on the other side of your push. What you call your own movement is shared with the world.
-- *what is life:* A squid squirts water, a seed pod snaps and flings the seeds, and a person walks. Each moves by giving something back to what is around them. A living being does not move alone. She moves in exchange with the water, the ground or the air.
-- *what is this world:* Every push in the world is one half of a pair. There is no one-sided push anywhere. Whatever looks like one thing acting on another is really a single meeting, with two ends. The world moves by meetings.
+- *who am i:* Each step you take is made with the ground. You push the floor back, and the floor pushes you forward. Each word you speak is made by pushing air. What you call 'my own movement' is always done with something that is not you.
+- *what is life:* A squid squirts water. A balsam pod snaps and flings the seeds. A sparrow presses air down with each wingbeat. No living being moves alone. They move by an exchange with the water, the ground or the air around them.
+- *what is this world:* There is no one-sided push anywhere in the world. What looks like one thing acting on another is a single meeting with two sides. Even the Earth and the Moon swing around a point they share.
 
-The third law shows that nothing moves alone. Every motion is paid for by an opposite motion somewhere else, and a push is one event with two sides. This is a plain fact of the lesson, and it points somewhere. The mover and the thing moved are one happening, seen from two ends. Consciousness is the ground that everything arises from, and the pusher and the pushed are that one ground meeting itself. Many scientists do not accept this last step, and their view is given below.
+The third law says that a force is never a thing one body has. A force is a meeting between two bodies, and each feels it equally. 'Who pushed whom' turns out to be a choice of words. Seen this way, a walker and the ground, or a rocket and its gas, are two sides of one event. Consciousness is the ground from which every such meeting arises, and the pusher and the pushed are that one ground met from two sides. Many scientists do not accept that last sentence, and their view is given below.
 
-- **Isha Upanishad, verse 1:** The verse says that all this is covered by the One, and advises that we enjoy by giving up, and do not covet what belongs to others. (The teaching is about how to live, not about forces. The lesson's science gives a small plain picture of the same shape: to go forward a rocket gives something up to the back, and no push is ever kept by one side alone.)
-- **Tao Te Ching, chapter 40:** Lao Tzu says that returning is the movement of the Way. (He was speaking about the whole of nature, not about physics. The third law gives a plain picture: every push returns as a push the other way.)
-- Science (settled): Forces come in pairs, of equal size and opposite direction, on two different bodies, and the two pushes never cancel each other.
-- Science (idea): The simple pair rule is a special case of the deeper rule that momentum is conserved, and why momentum is conserved is tied to the sameness of space.
-- Other view, A working engineer: The third law is a rule for keeping track of forces in sums. It tells us how to draw a diagram correctly, and a rocket flies the same whether or not we find the pair meaningful. Reading a deeper wholeness into a force diagram adds nothing to the sums.
-- Practice, Press the wall (3 min): Stand an arm's length from a wall, and put both palms flat on it. Lean in gently, as if to push the wall over. Feel your hands pressed by the wall as much as they press it. Breathe slowly three times while you lean. Then step back, and feel how your hands remember the push.
-- Ask: When you push a wall, who is pushing whom?
-- Ask: What do you give back to the world each time you move?
-- Ask: If nothing moves alone, what does it mean to say that you did something by yourself?
+- **Isha Upanishad, verse 1:** The verse says that everything that moves in this moving world is filled by the One. It advises us to enjoy by letting go, and not to grasp at what belongs to another. (The verse is about how to live, not about forces. The lesson's science gives a small picture with the same shape. A rocket rises only by letting something go, and no push is ever kept by one side alone.)
+- **Tao Te Ching, chapter 40:** Lao Tzu says that returning is the movement of the Tao, the Way of nature. (He was speaking of the whole of nature. The third law gives one plain case: every push given comes back, at once, as an equal push.)
+- **The Buddha's teaching of dependent arising, as given in the Pali suttas:** The Buddha taught that nothing arises alone. 'When this is, that is,' runs the usual wording. 'When this arises, that arises.' (He was speaking of suffering and its causes. The two forces of a pair are a simple physical case. Neither can exist without the other, and neither comes first.)
+- Science (settled): Forces come in pairs of equal size and opposite direction, acting on two different bodies, so the two never cancel each other.
+- Science (settled): The pair rule is the everyday form of a deeper rule, that total momentum stays the same. Emmy Noether tied that rule to the sameness of space from place to place.
+- Other view, Many working engineers and physicists: The third law is a rule for keeping track of forces correctly in a diagram. A rocket flies the same whether or not anyone finds the pair meaningful. They would say that reading oneness into a force diagram adds nothing to the sums.
+- Practice, Press the wall (3 min): Stand an arm's length from a wall and lay both palms flat on it. Lean in gently, as if to push the wall away. Notice the pressing on your palms. That is the wall pushing you. Now try to push the wall without the wall pushing you. You cannot. Breathe slowly three times while you lean. Then step back and look at your palms.
+- Ask: When your hand presses a wall, who is pushing whom?
+- Ask: What do you push backward each time you move forward?
+- Ask: If nothing moves alone, what does it mean to say 'I did it by myself'?
 
 ## Deep and big questions
-- *deep:* Every push has a partner push of the same size. Which one comes first, or do they come together? (hint: Think about a hand on a wall, and ask if you could have the push without the push back.)
-- *deep:* If every push is matched by an equal push the other way, why does anything ever move? (hint: Ask which body each of the two pushes acts on, and then which pushes decide how that body moves.)
-- *deep:* When you jump, the Earth is pushed down by you. It moves by an amount no instrument can measure. Does that push still count? (hint: Think about what it means for a motion to 'exist' if nobody can ever detect it.)
-- *deep:* A rocket in space seems to push against nothing. So what does it push on, and where does the push come from? (hint: Think about the astronaut with the wrench, and ask what a rocket throws.)
-- *deep:* A closed balloon does not move, and an open one does, though the air inside is the same. What exactly does an opening do? (hint: Think about a push on the wall opposite the opening, and what is no longer there to cancel it.)
-- *deep:* We call one force the 'action' and the other the 'reaction'. Who decides which is which? (hint: Try swapping the names in the story of the hand and the wall, and see if anything changes.)
-- *big:* Newton's laws are not quite right for the very fast and the very small, and yet we use them to land on the Moon. Can a rule be wrong and useful, and what does 'true' mean then? (hint: Think of a map of your town and a map of the whole world, and ask which one is true.)
-- *big:* Every step you take is half of a pair with the ground. What else that you do alone is really a pair with something else? (hint: Think about speaking, listening, learning and eating, and ask what is on the other side of each.)
-- *big:* Many people helped build the three laws, yet one name is on them. Who should have the credit for a law that many people shaped? (hint: Think of those who gave ideas before Newton, those who tested the laws, and those who did the sums.)
+- *deep:* Every push has a partner push of the same size. Does one of them come first, or do they arrive together? (hint: Press a hand on a wall. Try to imagine the push without the push back.)
+- *deep:* If every push is matched by an equal push the other way, why does anything ever move? (hint: Ask which thing each of the two forces acts on. Then ask which forces decide the motion of one thing.)
+- *deep:* When you jump, you push the Earth down. The Earth moves by less than any instrument could ever measure. Is that motion real? (hint: Think about whether something has to be measurable to exist, and how we know about it at all.)
+- *deep:* A closed balloon and an open balloon hold the same air. What exactly does the opening change? (hint: Think about the press on the skin opposite the nozzle, and what used to cancel it.)
+- *deep:* We call one force of a pair the 'action' and the other the 'reaction'. Who decides which is which? (hint: Swap the two names in the case of the hand and the wall. See whether anything in the world changes.)
+- *big:* Newton's laws are slightly wrong for the very fast and the very small, and they still took people to the Moon. Can a rule be wrong and useful? What does 'true' mean then? (hint: Think of a flat map of your town and a globe of the Earth. Ask which of them is 'true'.)
+- *big:* Every step you take is one half of a pair with the ground. What else that you seem to do alone is really done with something else? (hint: Think about speaking, breathing, learning and eating. Ask what is on the other side of each.)
+- *big:* Many people shaped the three laws, across two thousand years and several countries. Only one name is on them. Who should get the credit for an idea that many people built? (hint: Think of those who came before Newton, those who tested the laws, and those who did the long sums.)
+- *big:* The iron rocket was made for war and its descendants now carry weather satellites. Does the first use of an invention stay with it? (hint: Think of the smiths who made the tubes, the soldiers who fired them, and the families of Thumba who made room for a peaceful rocket.)
+- *deep:* From the braking bus, the ball seemed to be pushed. From the road, nothing pushed it. If a force can appear or vanish when you change your viewpoint, was it ever a force? (hint: Use the two-sentence habit. Try to name what is pushing the ball, and what the ball pushes back.)
 
 ## Story: The Orange Trail Over Thumba
-*A made-up story set on Thumba beach, near Thiruvananthapuram, Kerala, on 21 November 1963. Mercy, Selvi and the engineer Ravi are imagined. What is real: the first rocket in India's space programme was launched from Thumba on that date, the church of St Mary Magdalene was used as the laboratory, parts were carried on a bicycle and a bullock cart, and the rocket left a glowing trail of sodium vapour in the evening sky.*
+*A made-up story set on the beach at Thumba, near Thiruvananthapuram, Kerala, on 21 November 1963. Mercy, Selvi, Joseph and the engineer Ravi are imagined. What is real: the first rocket of India's space programme was launched from Thumba at dusk on that date, the church of St Mary Magdalene had been given up by the Bishop and the fishing families and served as the workshop, and the rocket let out a trail of sodium vapour that glowed orange. That rocket parts came by bicycle is the usual telling, and accounts differ. The rockets of Mysore were used in war in the 1700s.*
 
-At Thumba, the sand was warm and the sea was loud. Mercy, who was nine, sat on the beach beside her friend Selvi's boat, a long kattumaram pulled up above the waterline. All day the whole village had been watching the men in white shirts. They had carried long grey tubes into the church and out again. They had set up a thin rail on the sand and laid a slender white rocket along it.
+At Thumba the sand was still hot at four o'clock, and the sea was loud. Mercy, who was ten, sat in the shade of Selvi akka's kattumaram, which lay pulled up above the tide line. Selvi was mending a net across her knees. She had pushed that raft of logs into the sea every morning for twenty years.
 
-'They say it will go up and touch the sky,' said Mercy. 'But there is nothing up there for it to push on. A boat pushes on the sea. A bus pushes on the road. What does it push on?'
+All day the village had watched the people from the rocket station. A man had wheeled a bicycle past with a long grey cone tied to the carrier. Now a thin white rocket lay on a slanting rail near the old church.
 
-Selvi, who had pushed her boat down to the water every morning for twenty years, did not know. 'The air?' she said. 'Maybe the air.'
+'They say it will go higher than any bird,' said Mercy. 'But akka, a boat pushes on the sea. A bus pushes on the road. Up there, there is nothing. What will it push on?'
 
-A young engineer called Ravi had been listening as he checked a cable. He was thin and tired, and there was sand on his shoes. 'Wait,' he said. He took a balloon from his pocket, blew it up and held it between his fingers. 'Watch.'
+Selvi bit off a thread. 'The air, maybe.'
 
-He let go. The balloon whirled over the sand with a rude squeak and landed at Selvi's feet. Mercy shrieked with laughter.
+'They say it will go above the air.'
 
-'Did it push on the sand?' asked Ravi.
+Selvi had no answer, and she did not pretend to have one. 'Ask him,' she said, and nodded at a young engineer who was checking a cable nearby. His name was Ravi. He looked as if he had not slept.
 
-'No,' said Mercy. 'It was in the air.'
+Mercy asked him. Ravi felt in his shirt pocket and brought out a red balloon, left over from testing something. He blew it up and pinched the neck. 'You tell me,' he said, and let go.
 
-'Did it push on the air?'
+The balloon shot off over the sand with a rude noise, looped twice and dropped at Selvi's feet. Mercy shrieked with laughter.
 
-Mercy frowned. 'It pushed the air out. Out of its back.'
+'What did it push on?' asked Ravi.
 
-'And the air pushed the balloon forward,' said Ravi. 'Nothing outside. The balloon pushed on what it threw away. A rocket is the same, only bigger. It carries a lot of fuel and burns it, and the burning gas goes out of the bottom very fast. The gas is pushed down, and the rocket is pushed up. It does not push on anything it did not bring with it.'
+'Not the sand. It never touched the sand.' Mercy thought. 'It pushed its own air out. Out of the back.'
 
-'Like a squid,' said Selvi, who had cut up many. 'Water in, water out, and off she goes.'
+Selvi put down her net. 'Then it is a squid,' she said. 'I have watched a thousand squid. She takes the water in and squirts it out, and off she goes the other way. She does not push on the sea floor. She pushes on the water she throws.'
 
-'Like a squid,' said Ravi, and smiled for the first time all day.
+Ravi laughed out loud. 'I studied for six years to say that, and not so well. Yes. The rocket carries its own squirt. It burns fuel, the gas goes out of the tail very fast, and the gas pushes the rocket the other way. It needs nothing outside. It does even better where there is no air.'
 
-An old man at the back of the crowd spoke up. His name was Joseph, and he had mended nets all his life. 'My father said the old rockets were for wars. The Sultan's rockets with iron tubes. Why does the sky need one?' Nobody answered at once. Ravi looked at the grey tubes, and the church, and the sea.
+'Then my boat is the odd one,' said Selvi slowly. 'I throw nothing. I push the sand back with my feet, and the sand pushes me and the boat down to the water. In wet, loose sand my feet only dig in. So I need a firm partner. The squid and the rocket bring their partner with them.'
 
-'The same push can do two things,' he said at last. 'I did not choose which. This one is going to look at the upper air. We want to know what is in it.'
+An old man at the edge of the group spoke up. He was Joseph, who had mended nets beside that church all his life. 'My grandfather told of the Sultan's rockets. Iron tubes, for killing soldiers. Is this one a cousin of those?'
 
-Selvi spoke slowly, working it out as she went. 'When I push my boat into the sea, I push the sand back, and the sand pushes me and the boat forward. If the sand were wet and loose, my feet would dig in and I would go nowhere. So the sand is a partner too, and a good partner is a firm one.' Ravi nodded. 'That is why the rocket sits on a strong rail until it has left. The rail is its partner for the first moment. After that, its only partner is the gas.'
+Nobody answered at once.
 
-Mercy thought about the church. For a year the village had seen long tubes carried in at its door, and some people were sad that the place where they had prayed was now a workshop. She wondered what the church was pushing on, standing there. Then she decided that this was a question for another day, and listened to the sea.
+'It is the same push,' Ravi said at last. 'What a rocket carries is for people to choose. This one carries a pot of sodium, to show us how the winds blow a hundred miles up. That is all it carries.'
 
-Then it was dusk and the sand went quiet. A voice counted. The rocket leapt from its rail and climbed on a white tail of fire, and the noise rolled across the beach. High up it flung out something that glowed orange. A long trail of orange light hung over Thumba and the sea, and slowly spread, and faded to gold.
+Joseph looked at the church, where he had been married, and where long grey tubes now lay on trestles. 'We were asked,' he said. 'The Bishop asked us on a Sunday. We said yes. I still do not know if I was right. But we were asked.'
 
-Nobody spoke. Then Mercy whispered, 'It was pushing on what it threw away the whole time.'
+Then the Sun went down, and the beach fell quiet. A voice counted backwards. The rocket leapt off its rail on a tail of white fire, and the noise came rolling over the sand a moment later. It climbed until it was a spark. High in the dusk it let something go, and a trail of orange light spread across the sky above the sea. The trail bent slowly, pushed by winds nobody had ever seen.
 
-'Yes,' said Ravi quietly. 'And what it threw away went down and pushed on the sand.'
+Mercy found she was holding Selvi's arm. 'It was throwing itself away,' she whispered. 'A little at a time. That is how it went up.'
 
-Mercy looked at the sand, and at her own bare feet, which were pressing on it, and at Selvi's boat, which was waiting for the morning.
+'And the squid knew first,' said Selvi.
 
-**For the parent:** A rocket does not push against the world. It pushes against a part of itself that it throws away, and what it throws away pushes back. To go forward, something must be given to the back.
+Mercy looked down at her own bare feet, pressed into the hot sand, and at the dents they made. She pressed harder, and felt the sand press back.
 
-- Ask: What does a walker throw backward, and what does a swimmer throw backward?
-- Ask: The same push can send up a rocket to study the sky, or be used as a weapon. Who decides what a push is for?
+**For the parent:** A rocket does not push on the world around it. It pushes on a part of itself that it sends away, and that part pushes back. A boat, a squid and a rocket each go forward only by sending something the other way.
+
+- Ask: What does a walker send backward? What does a swimmer send backward? What does a squid send backward?
+- Ask: The same push drove a weapon in the 1700s and a research rocket in 1963. Who decides what a push is for?
 
 ## Games
 ### g1 · Pair or Not? A card game about pushes and push backs (25 min)
@@ -693,10 +733,10 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
 - Look at a rocket launch on video. Notice the gas thrown down and the rocket going up.
 
 ## Open questions
-- **Why does mass resist being pushed?** Physicists can measure inertia and use it exactly. A particle called the Higgs boson gives mass to some particles, but most of the mass of ordinary matter comes from the energy that holds quarks together, and a full explanation of why mass resists a push is not complete.
-- **Is the third law a law of nature in itself, or a special case of a deeper rule?** Momentum conservation seems deeper, and it comes from the sameness of space, as Emmy Noether showed in 1918 CE. Some think the pair rule is only useful bookkeeping. The answer depends on what we choose to call basic.
-- **Do Newton's laws change at very small accelerations?** A small group of physicists, following Mordehai Milgrom in 1983 CE, suggest that the second law changes in galaxies, instead of unseen dark matter. Most astronomers prefer dark matter. Neither side has settled it.
-- **Could a spaceship move without throwing anything out?** Many claims of such drives have been made. Careful tests so far have found no push, and the laws say it should not work. A drive like that would break the conservation of momentum, which has never been seen to fail.
+- **Why does mass resist being pushed?** Physicists measure inertia exactly and use it every day. A field named after Peter Higgs gives some particles their mass. Most of the mass of ordinary matter comes from the energy that binds together the tiny parts deep inside every atom. Why any of this should resist a push has no complete answer.
+- **What makes a viewpoint steady?** Newton's laws hold from viewpoints that are not speeding up or turning. Newton said they are steady compared with space itself. Mach said compared with all the matter in the universe. Einstein's theory changed the question and did not fully close it.
+- **Do Newton's laws change at extremely small accelerations?** Stars at the edges of galaxies move faster than expected. Most astronomers think unseen dark matter is the cause. A minority, following Mordehai Milgrom, think the second law itself changes. Neither side has found the deciding test.
+- **Could a spacecraft ever move without sending anything out?** Several inventors have claimed such engines. Careful tests so far have found no push, and such an engine would break the rule that total momentum stays the same. That rule has never been seen to fail, but people keep testing it.
 
 ## Questions to ask kids
 - When you kick a football, does the ball kick you back? How do you know?
@@ -767,3 +807,8 @@ Back and Forth (sci.motion.L5): Topic-level song
 - Isha Upanishad, verse 1.
 - Tao Te Ching, chapter 40.
 - Indian Space Research Organisation, on the first rocket launch from Thumba, 21 November 1963 CE.
+- Léon Foucault, 'Démonstration physique du mouvement de rotation de la Terre au moyen du pendule', Comptes rendus de l'Académie des Sciences (1851).
+- Roddam Narasimha, 'Rockets in Mysore and Britain, 1750-1850 A.D.', National Aeronautical Laboratory, Bengaluru (1985).
+- A. P. J. Abdul Kalam with Arun Tiwari, 'Wings of Fire' (1999) and 'Ignited Minds' (2002), on the church at Thumba and Bishop Peter Bernard Pereira.
+- Joseph Needham, 'Science and Civilisation in China', volume 4, part 1 (1962), on the Mohist Canon and motion.
+- Jérôme Lalande, 'Bibliographie astronomique' (1803), on Nicole-Reine Lepaute's part in the comet calculation.

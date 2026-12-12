@@ -819,33 +819,75 @@
  "terms": [
   {
    "term": "Sense",
-   "meaning": "The ability of a living being to pick up one kind of change in the world and respond to it.",
+   "meaning": "A living sensor that turns one kind of change in the world into a nerve signal.",
    "example": "Your eyes pick up light and your ears pick up moving air.",
    "art": "A child with arrows pointing from eyes, ears, nose and skin to a brain."
   },
   {
    "term": "Sensor",
-   "meaning": "A cell or part of a body that responds to one kind of change, such as light, a push, a chemical or heat.",
+   "meaning": "A cell or body part that responds to one kind of change, such as light, a push, a chemical or heat.",
    "example": "The hair-like cells in your inner ear bend when you tilt your head.",
    "art": "A single cell with a small gate opening when a light ray touches it."
   },
   {
+   "term": "Nerve",
+   "meaning": "A long thread of nerve cells that carries signals between sensors and the brain.",
+   "example": "The nerve from your eye is a thread of nerve cells that runs to the back of your brain.",
+   "art": "A line of nerve cells joined end to end from an eye to a brain."
+  },
+  {
    "term": "Nerve signal",
-   "meaning": "A tiny pulse of electricity that travels along a nerve from a sensor to the brain.",
+   "meaning": "A tiny pulse of electricity that runs along a nerve from a sensor to the brain.",
    "example": "A touch on your hand sends a nerve signal up your arm in a fraction of a second.",
    "art": "A hand with a glowing pulse travelling along a nerve line to a brain."
   },
   {
+   "term": "Umwelt",
+   "meaning": "The world that one kind of animal senses around her, from a German word for 'surroundings'.",
+   "example": "A tick, a bee and a person share one place and live in three different worlds.",
+   "art": "A garden drawn three times, as a tick, a bee and a person each sense the garden."
+  },
+  {
+   "term": "Lateral line",
+   "meaning": "A row of sensors along the side of a fish that respond to moving water.",
+   "example": "A fish in a dark pond feels another fish swim past through her lateral line.",
+   "art": "A fish with a dotted line along her side and small ripples nearby."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "A kind of light that human eyes cannot see, but a bee can.",
+   "example": "Many flowers have ultraviolet marks that guide a bee to the nectar.",
+   "art": "A flower as a person sees her, beside the flower with the bright pattern a bee sees."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A basic property of the tiny particles in every substance, of two kinds, positive and negative.",
+   "example": "A rubbed comb pulls at bits of paper because rubbing moves charge onto the comb.",
+   "art": "A comb with plus and minus signs, and paper bits leaping up towards it."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle that carries electric charge and is far too small for any microscope to show.",
+   "example": "Rubbing a comb on hair moves electrons from the hair onto the comb.",
+   "art": "A comb and a hair strand with tiny dots moving from one to the other."
+  },
+  {
    "term": "Electric field",
-   "meaning": "The region around an electric charge where it can push on other charges, even through empty space.",
+   "meaning": "The space around a charge in which the charge can push or pull on other charges.",
    "example": "A plastic comb rubbed on dry hair can lift tiny bits of paper because of its electric field.",
    "art": "A charged comb with faint lines reaching out to bits of paper."
   },
   {
-   "term": "Magnetic field",
-   "meaning": "The region around a magnet, or around the Earth, where a magnet or a compass needle feels a push.",
-   "example": "A compass needle turns to north because the Earth has a magnetic field.",
-   "art": "The Earth with curved lines running from one pole to the other and a compass needle beside it."
+   "term": "Volt",
+   "meaning": "The unit used to measure electric push.",
+   "example": "A torch cell gives 1.5 volts, and the field around a resting fish is millions of times weaker.",
+   "art": "A torch cell labelled 1.5 volts beside a tiny arrow for a fish's field."
+  },
+  {
+   "term": "Static electricity",
+   "meaning": "Electric charge that builds up on a surface and stays there for a while.",
+   "example": "A balloon rubbed on your hair sticks to a wall, and a woollen sweater crackles in a dry winter.",
+   "art": "A balloon sticking to a wall with small plus and minus marks."
   },
   {
    "term": "Electroreception",
@@ -860,6 +902,24 @@
    "art": "A fish in murky water with curved field lines bending round a rock."
   },
   {
+   "term": "Magnetic field",
+   "meaning": "The space around a magnet, or around the Earth, in which a magnet or a compass needle feels a push.",
+   "example": "A compass needle turns to north because the Earth has a magnetic field.",
+   "art": "The Earth with curved lines running from one pole to the other and a compass needle beside it."
+  },
+  {
+   "term": "Compass",
+   "meaning": "A small magnet that is free to turn, so that it lines up with the Earth's magnetic field.",
+   "example": "A ship's captain uses a compass to hold a course far from land.",
+   "art": "A round compass with a red needle pointing to north."
+  },
+  {
+   "term": "Migrate",
+   "meaning": "To travel a long way with the seasons, usually between a breeding place and a feeding place.",
+   "example": "Many birds migrate from cold north lands to warm places in the winter.",
+   "art": "A flock of birds flying south over hills with a dotted route line."
+  },
+  {
    "term": "Magnetoreception",
    "meaning": "The sense of the Earth's magnetic field.",
    "example": "Many migrating birds seem to use a magnetic sense to choose their direction.",
@@ -867,69 +927,15 @@
   },
   {
    "term": "Compass sense",
-   "meaning": "A sense that tells an animal which way to head.",
+   "meaning": "A sense that tells an animal which way she is heading.",
    "example": "A migrating robin can hold her direction at night with no stars visible.",
    "art": "A robin in a funnel cage with an arrow pointing towards her migration direction."
   },
   {
    "term": "Map sense",
-   "meaning": "A sense that tells an animal where she is, as well as which way to go.",
+   "meaning": "A sense that tells an animal where she is.",
    "example": "A turtle may use the field strength in the sea as a rough map of where she is.",
    "art": "A turtle in the sea with a faint grid of field lines behind her."
-  },
-  {
-   "term": "Migrate",
-   "meaning": "To travel a long way and come back, usually each year.",
-   "example": "Many birds migrate from cold north lands to warm places in the winter.",
-   "art": "A flock of birds flying south over hills with a dotted route line."
-  },
-  {
-   "term": "Magnetite",
-   "meaning": "A magnetic mineral made of iron.",
-   "example": "Tiny crystals of magnetite line up with the Earth's field inside some bacteria.",
-   "art": "A small black crystal with a needle through it pointing north."
-  },
-  {
-   "term": "Cryptochrome",
-   "meaning": "A light-sensitive molecule found in the eyes of birds and in other living cells, which some scientists think may help sense magnetism.",
-   "example": "A bird's eye holds many cryptochrome molecules and scientists are testing whether they sense direction.",
-   "art": "A greatly enlarged bird eye with small glowing molecules inside."
-  },
-  {
-   "term": "Static electricity",
-   "meaning": "An electric charge that builds up on a surface, such as the crackle when you take off a woollen sweater.",
-   "example": "A balloon rubbed on your hair can stick to a wall for a short while.",
-   "art": "A balloon sticking to a wall with small plus and minus marks."
-  },
-  {
-   "term": "Infrared light",
-   "meaning": "A kind of light that our eyes cannot see, which warm things give off.",
-   "example": "A thermal camera shows a warm mouse glowing in the dark by sensing infrared light.",
-   "art": "A warm mouse glowing yellow in a dark scene as seen through a thermal camera."
-  },
-  {
-   "term": "Pit viper",
-   "meaning": "A kind of snake with heat-sensing pits near the mouth.",
-   "example": "A rattlesnake aims at a warm mouse in the dark using her heat pits and her eyes.",
-   "art": "A snake's head with two small pits drawn between nostril and eye."
-  },
-  {
-   "term": "Echolocation",
-   "meaning": "Finding things by making a sound and listening to the echo that comes back.",
-   "example": "A bat sends out high clicks and listens for echoes to find a flying insect.",
-   "art": "A bat in flight with curved sound lines going out and coming back from an insect."
-  },
-  {
-   "term": "Echo",
-   "meaning": "A sound that bounces back from something solid.",
-   "example": "Clap in a big empty hall and you hear your clap again a moment later.",
-   "art": "A person clapping in a hall with sound arcs bouncing off a wall."
-  },
-  {
-   "term": "Lateral line",
-   "meaning": "A row of hair-like sensors along the side of a fish that feel moving water.",
-   "example": "A fish can sense another fish swimming close by through her lateral line.",
-   "art": "A fish with a dotted line along her side and small ripples nearby."
   },
   {
    "term": "Hatchling",
@@ -938,10 +944,76 @@
    "art": "A tiny turtle crawling from a nest hole towards the sea."
   },
   {
-   "term": "Umwelt",
-   "meaning": "A German word for the world as one kind of animal experiences it through her senses.",
-   "example": "A tick, a bee and a person share one place but each lives in a different umwelt.",
-   "art": "A garden drawn three ways, as a tick, a bee and a person each senses it."
+   "term": "Magnetite",
+   "meaning": "A magnetic mineral made of iron and oxygen.",
+   "example": "Tiny crystals of magnetite line up with the Earth's field inside some bacteria.",
+   "art": "A small black crystal with a needle through it pointing north."
+  },
+  {
+   "term": "Cryptochrome",
+   "meaning": "A light-sensitive protein in the eyes of birds and many other living cells, which some scientists think may help sense magnetism.",
+   "example": "A bird's eye holds many cryptochrome molecules and scientists are testing whether they sense direction.",
+   "art": "A greatly enlarged bird eye with small glowing molecules inside."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The science of the very smallest things.",
+   "example": "Some scientists think a bird's eye may use quantum physics to sense the direction of the Earth's field.",
+   "art": "A bird eye enlarged to a molecule with a faint wave pattern."
+  },
+  {
+   "term": "Replication",
+   "meaning": "A second test of a surprising result, done by other researchers, to see whether the result holds.",
+   "example": "A claim that cattle face north was tested again by another team, who found no such pattern.",
+   "art": "Two labs with the same question and two different result charts."
+  },
+  {
+   "term": "Brain waves",
+   "meaning": "Small, regular changes in the electric activity of a brain, which sensors on the scalp can record.",
+   "example": "A doctor can record brain waves with a cap of small sensors.",
+   "art": "A head with a cap of small sensors and a wavy line beside it."
+  },
+  {
+   "term": "Infrared light",
+   "meaning": "A kind of light that our eyes cannot see, which every object gives off, and hotter objects give off more.",
+   "example": "A thermal camera shows a warm mouse glowing in the dark by sensing infrared light.",
+   "art": "A warm mouse glowing yellow in a dark scene as seen through a thermal camera."
+  },
+  {
+   "term": "Thermal camera",
+   "meaning": "A camera with infrared sensors that shows hot things as bright shapes on a screen.",
+   "example": "A thermal camera at night shows a tiger's warm body in a forest.",
+   "art": "A tiger in the dark shown glowing in red and yellow on a camera screen."
+  },
+  {
+   "term": "Heat pit",
+   "meaning": "A small hollow in an animal's body, lined with sensors that respond to infrared light.",
+   "example": "A bamboo pit viper has a heat pit between each eye and nostril.",
+   "art": "A snake's head with a small round pit between the eye and the nostril."
+  },
+  {
+   "term": "Pit viper",
+   "meaning": "A kind of snake with a heat pit between each eye and nostril.",
+   "example": "A rattlesnake aims at a warm mouse in the dark using her heat pits and her eyes.",
+   "art": "A snake's head with two small pits drawn between nostril and eye."
+  },
+  {
+   "term": "Experience",
+   "meaning": "What it is like, for the one who has it, to sense or feel something.",
+   "example": "The taste of a mango is an experience that you cannot fully describe to someone who has never tasted one.",
+   "art": "A child tasting a mango with a thought bubble that is blank."
+  },
+  {
+   "term": "Echo",
+   "meaning": "A sound that bounces back from something solid.",
+   "example": "Clap in a big empty hall and you hear your clap again a moment later.",
+   "art": "A person clapping in a hall with sound arcs bouncing off a wall."
+  },
+  {
+   "term": "Sensory substitution",
+   "meaning": "Giving the brain the news of one sense by way of another, such as turning a camera's picture into gentle pokes on the skin.",
+   "example": "A person who clicks with the tongue uses echoes to tell a wall from a doorway.",
+   "art": "A person clicking beside a wall with echo lines coming back."
   },
   {
    "term": "Reliable",
@@ -950,14 +1022,8 @@
    "art": "A sharp thin ruler beside a bent one with a measured line."
   },
   {
-   "term": "Sensory substitution",
-   "meaning": "Giving the brain a signal from one sense by way of another, such as turning a picture into pokes on the skin.",
-   "example": "A person who clicks with the tongue uses echoes to tell a wall from a doorway.",
-   "art": "A person clicking beside a wall with echo lines coming back."
-  },
-  {
    "term": "McGurk effect",
-   "meaning": "Hearing a sound different from the one played, because the lips you see move in another way.",
+   "meaning": "Hearing a different speech sound from the one that was played, because the lips you are watching make another sound.",
    "example": "With a video of lips saying 'ga' and a sound 'ba', most people hear 'da'.",
    "art": "A face on a screen mouthing a sound with two speech bubbles joining into a third."
   },
@@ -968,52 +1034,22 @@
    "art": "A spiky star and a round cloud with two made-up words beside them."
   },
   {
-   "term": "Synaesthesia",
-   "meaning": "A condition in which one sense also brings another, such as always seeing a colour with a letter.",
-   "example": "A person with synaesthesia may see the letter A as red every time.",
-   "art": "A letter A with a red glow around it and a smiling person looking at it."
+   "term": "Bimodal cell",
+   "meaning": "A nerve cell that responds to signals from two different senses.",
+   "example": "In a rattlesnake, some nerve cells respond to both heat and light from the same direction.",
+   "art": "A nerve cell with one arrow from an eye and one from a heat pit joining into it."
   },
   {
    "term": "Binding problem",
-   "meaning": "The puzzle of how colour, shape, sound and place, handled in different parts of the brain, are felt as one thing.",
+   "meaning": "The puzzle of how colour, shape, sound and place, handled in different parts of the brain, are experienced as one thing.",
    "example": "You see and hear a friend wave as one event, though many brain parts took part.",
    "art": "A brain with four coloured patches and lines running to a single glowing dot."
   },
   {
-   "term": "Hypothesis",
-   "meaning": "An idea about how something works that can be tested.",
-   "example": "One hypothesis is that spiky shapes and sharp sounds are linked in most brains.",
-   "art": "A child with a notebook writing a guess and a question mark."
-  },
-  {
-   "term": "Replication",
-   "meaning": "A second test of a surprising result, done by other researchers, to see whether it holds up.",
-   "example": "A claim that cattle face north was tested again by another team, who found no such pattern.",
-   "art": "Two labs with the same question and two different result charts."
-  },
-  {
-   "term": "Brain waves",
-   "meaning": "Small, rhythmic changes in electric activity in the brain, recorded by sensors on the scalp.",
-   "example": "A doctor can record brain waves with a cap of small sensors.",
-   "art": "A head with a cap of small sensors and a wavy line beside it."
-  },
-  {
-   "term": "Thermal camera",
-   "meaning": "A camera that senses infrared light and shows warm things as colours.",
-   "example": "A thermal camera at night shows a tiger's warm body in a forest.",
-   "art": "A tiger in the dark shown glowing in red and yellow on a camera screen."
-  },
-  {
-   "term": "Compass",
-   "meaning": "A tool with a magnetic needle that swings to point north.",
-   "example": "A ship's captain uses a compass to hold a course far from land.",
-   "art": "A round compass with a red needle pointing to north."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "The push of air or water on a surface.",
-   "example": "Deep in a swimming pool you feel the pressure of the water on your ears.",
-   "art": "A diver with arrows of water pushing on her ears."
+   "term": "Instrument",
+   "meaning": "A tool that responds to one kind of change and turns it into something a person can see, hear or read.",
+   "example": "A compass turns the Earth's magnetic field into a needle that points.",
+   "art": "A compass, a thermal camera and a metal detector in a row."
   },
   {
    "term": "Particle",
@@ -1022,16 +1058,10 @@
    "art": "A sunbeam with a dust grain enlarged to show tiny dots."
   },
   {
-   "term": "Quantum physics",
-   "meaning": "The part of physics that describes how the very small things in the world behave.",
-   "example": "Some scientists think a bird's eye may use quantum physics to sense the direction of the Earth's field.",
-   "art": "A bird eye enlarged to a molecule with a faint wave pattern."
-  },
-  {
-   "term": "Experience",
-   "meaning": "What it is like, for the one who has it, to sense or feel something.",
-   "example": "The taste of a mango is an experience that you cannot fully describe to someone who has never tasted one.",
-   "art": "A child tasting a mango with a thought bubble that is blank."
+   "term": "Pressure",
+   "meaning": "The push of air or water on a surface.",
+   "example": "Deep in a swimming pool you feel the pressure of the water on your ears.",
+   "art": "A diver with arrows of water pushing on her ears."
   }
  ],
  "games": [
@@ -1040,7 +1070,7 @@
    "title": "Whose Gate? A matching game of animals and the signals they sense",
    "mins": 20,
    "players": "2 to 4 players. A parent and a child are enough.",
-   "context": "This is a matching game with 12 pairs of cards. One card in each pair names an animal and her sensor, and the other names the signal that sensor picks up. You find the pairs by memory and reasoning.",
+   "context": "This is a matching game with 12 pairs of cards. One card in each pair names an animal and her sensor, and the other names the signal that sensor picks up. You find the pairs by memory and reasoning, and you meet the senses from the cards on electric, magnetic and heat senses.",
    "setup": [
     {
      "art": "Twenty-four cut cards in a pile on a table, with names and signals on the faces.",
@@ -1074,7 +1104,7 @@
       "A magnetic field matching a place in the ocean",
       "A jewel beetle: pits behind the middle legs",
       "Infrared light from a forest fire",
-      "A pit viper: pits near the mouth",
+      "A pit viper: a heat pit between eye and nostril",
       "Heat from a warm mouse in the dark",
       "A bat in flight",
       "Echoes of her own clicks",
@@ -1188,7 +1218,7 @@
     }
    ],
    "record": "Fill in the table for every person. Count how many gave 'kiki' to the spiky shape. Work out the percentage by dividing that count by the number of people and multiplying by one hundred. Write one sentence that starts 'I think … because I found …'. If the answers split evenly, write that down as your result.",
-   "context": "In this experiment you draw a spiky shape and a round shape and ask at least 10 people which one is called 'kiki'. You find out whether a sound can seem to match a shape, even when the words mean nothing.",
+   "context": "In this experiment you draw a spiky shape and a round shape and ask at least 10 people which one is called 'kiki'. You find out whether a sound can seem to match a shape, even when the words mean nothing, as the card on made-up words describes.",
    "setup": [
     {
      "art": "Two cards on a table, one with a spiky star and one with a round cloud, with a marker beside them.",
@@ -1606,7 +1636,7 @@
    "title": "See the invisible: infrared from a TV remote on a phone camera",
    "mins": 15,
    "days": 1,
-   "context": "This activity uses a phone camera to see the infrared light from a TV or air-conditioner remote. You find out that a light our eyes cannot see can be turned into something we can. A thermal camera does the same.",
+   "context": "This activity uses a phone camera to see the infrared light from a TV or air-conditioner remote. You find out that a light our eyes cannot see can be turned into something we can. A thermal camera does the same for heat, as in the card on infrared.",
    "materials": [
     {
      "item": "a TV, fan or air-conditioner remote with working batteries",
@@ -1691,7 +1721,7 @@
      "kid": "Say what the camera did with the infrared.",
      "adult": false,
      "parent": "Do not tell the child what the snake's experience is like. Say that science can measure the signal, not the experience.",
-     "think": "If a snake senses infrared, does she see it, feel it, or something else? Nobody can say."
+     "think": "If a snake senses infrared, does she see the heat, feel the heat, or something else? Nobody can say."
     }
    ]
   }
@@ -1702,7 +1732,7 @@
    "title": "A sound map of one spot: what your ears tell you on three days",
    "days": 3,
    "mins": 45,
-   "context": "In this project you draw a sound map of one spot on three different days. You draw once with your eyes shut, once with them open and once with a friend. You find out how the sounds you notice change, and how your brain joins what you hear and see into one place.",
+   "context": "In this project you draw a sound map of one spot on three different days. You listen once with your eyes shut and once with them open, and then you compare the two maps. You find out how the sounds you notice change, and how your brain joins what you hear and see into one place.",
    "materials": [
     {
      "item": "a notebook and a pencil",
@@ -1819,7 +1849,7 @@
    "id": "ch1",
    "title": "A beach lamp that lights the path but spares the hatchlings",
    "mins": 35,
-   "context": "This is a design problem. Baby turtles head for the brightest horizon, and a bright lamp near a beach can lead them the wrong way. You build and test a shielded torch from things at home that lights a path but does not shine out over the sea.",
+   "context": "This is a design problem. Baby turtles head for the brightest horizon, and a bright lamp near a beach can lead them the wrong way. You build and test a shielded torch from things at home that lights a path but does not shine out over the sea. The cards on turtles show that they use more than light, and the lamp is one way people can help.",
    "problem": "Make a torch lamp that lights a small path on the ground in front of you. It should send as little light as possible out across the 'sea'. The 'sea' is a wall about 3 metres away.",
    "constraints": [
     "Use a torch with batteries, never a mains lamp.",
@@ -2038,6 +2068,10 @@
   {
    "j": "Why does a migrating robin not need a phone compass?",
    "a": "She may carry a magnetic one in her body, though nobody has found it yet."
+  },
+  {
+   "j": "Why does a knifefish not mind muddy water?",
+   "a": "She carries her own electric field and feels what bends it, so she needs no torch."
   }
  ],
  "maths": [
@@ -2061,7 +2095,7 @@
  ],
  "spotted": [
   {
-   "text": "Watch a ceiling fan or a speaker in a cinema or a hall. Notice that the voices seem to come from the person on screen, though the sound comes from the sides.",
+   "text": "In a cinema, notice that voices seem to come from the actors on the screen. The sound really comes from speakers at the sides.",
    "art": "A cinema screen with a speaker at each side and a voice arrow pointing at an actor's mouth."
   },
   {
@@ -2077,8 +2111,8 @@
    "art": "A Rajasthani Kathputli puppet on a stage with a hidden puppeteer."
   },
   {
-   "text": "On a rainy day, look at a street lamp and a puddle. Notice how a light seems to shine from the puddle too, and how your eyes use light from different places.",
-   "art": "A street lamp and its glow reflected in a puddle on a wet road."
+   "text": "Rub a balloon or a plastic comb on dry hair and bring it near your hair without touching. Notice the hairs rise towards it. That is the push of an electric field.",
+   "art": "A child with hair standing up towards a rubbed balloon held above the head."
   },
   {
    "text": "On a walk near a beach or a lake, notice which lights are brightest in the evening. Notice how animals such as moths head for them.",
@@ -2090,7 +2124,7 @@
   "Airports and ports use radar, which reads the echo of a radio wave to find an aircraft. A bat reads the echo of a click in a similar way.",
   "Fishers and boat crews use a compass and, today, the compass in a phone, which senses the Earth's field as the robin may.",
   "Wildlife teams in forests use thermal cameras to find animals at night without disturbing them.",
-  "Some blind people click with their tongues and use the echoes to move through streets. This is a way of using echolocation.",
+  "Some blind people click with the tongue and use the echoes to find doorways and walls. Brain scans show that the echoes switch on the part of the brain used for seeing.",
   "Cinemas place speakers at the sides yet voices seem to come from the actors, because the brain joins sound with sight."
  ],
  "ask_kids": [
@@ -2117,6 +2151,10 @@
   {
    "q": "What kind of light do warm things give off that our eyes cannot see?",
    "a": "Infrared light."
+  },
+  {
+   "q": "What is a sensor?",
+   "a": "A cell or body part that responds to one kind of change."
   },
   {
    "q": "What is a nerve signal?",
@@ -2206,123 +2244,125 @@
  "worksheets": [
   {
    "id": "ws-core",
-   "title": "Senses, signals and how the brain joins them (core)",
+   "title": "What a sense is, and signals other animals sense (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you know what a sensor is, which signals other animals can sense, and how the brain builds one picture from many signals.",
+   "context": "This sheet checks what a sense and a sensor are, what electric charge is, and which signals other animals sense.",
    "items": [
     {
      "t": "mcq",
-     "p": "Which describes a sensor best?",
+     "p": "Which is the best description of a sensor?",
      "opts": [
-      "A part of the brain that thinks",
-      "A part that senses one kind of change",
-      "Any part of the body that moves",
-      "A kind of nerve signal"
+      "A nerve that carries pulses to the brain",
+      "A cell or body part that responds to one kind of change",
+      "The part of the brain that sees",
+      "A tool made by people"
      ],
      "a": 1,
-     "why": "A sensor is the gate that opens for one kind of change, such as light or heat. It is not the brain and not the signal.",
+     "why": "A sensor responds to one kind of change, such as light, a push, a chemical or heat. The nerve then carries the signal.",
      "outcome": 0
     },
     {
      "t": "fill",
-     "p": "Sharks, rays and the platypus sense the weak ____ fields made by living bodies.",
+     "p": "Sharks and rays sense the faint ____ fields made by living bodies.",
      "a": [
-      "electric"
+      "electric",
+      "electrical"
      ],
-     "why": "Living muscles and nerves make weak electric fields, and these animals have sensors for them.",
-     "outcome": 1
+     "why": "Every living body makes a faint electric field, and sharks have sensors for it in pores on the snout.",
+     "outcome": 2
     },
     {
      "t": "truefalse",
-     "p": "Every living body gives off a tiny electric field.",
+     "p": "A living body makes a faint electric field even when it lies still.",
      "a": true,
-     "why": "True. Muscles and nerves work by moving charged particles, which makes a faint field around the body.",
-     "outcome": 1
+     "why": "True. Nerves, muscles and gills move charged particles all the time, so even a resting fish leaks a faint field.",
+     "outcome": 2
     },
     {
      "t": "sort",
-     "p": "Sort each signal by whether people have a known sensor for it.",
+     "p": "Sort each animal by the signal her special sensor picks up.",
      "cats": [
-      "People have a known sensor",
-      "People have no known sensor"
+      "Electric field",
+      "Heat (infrared)",
+      "Magnetic field"
      ],
      "items": [
       [
-       "light",
-       "People have a known sensor"
+       "a dogfish shark",
+       "Electric field"
       ],
       [
-       "moving air that we hear as sound",
-       "People have a known sensor"
+       "a pit viper",
+       "Heat (infrared)"
       ],
       [
-       "the electric field of a hidden fish",
-       "People have no known sensor"
+       "a migrating robin",
+       "Magnetic field"
       ],
       [
-       "infrared light from far away",
-       "People have no known sensor"
+       "a fire beetle",
+       "Heat (infrared)"
       ],
       [
-       "chemicals in the air that we smell",
-       "People have a known sensor"
+       "a knifefish in muddy water",
+       "Electric field"
       ]
      ],
      "a": "as given",
-     "why": "We sense light, sound and chemicals. We have no known sensor for the electric field of a fish or for infrared from far away, so instruments help.",
+     "why": "Each kind has the sensors her way of life needs. The magnetic sensor itself has not yet been found.",
      "outcome": 1
     },
     {
      "t": "match",
-     "p": "Match each tool to what it senses.",
+     "p": "Match each word to its meaning.",
      "pairs": [
       [
-       "a compass",
-       "the Earth's magnetic field"
+       "electric charge",
+       "a basic property of tiny particles, of two kinds"
       ],
       [
-       "a thermal camera",
-       "infrared light from warm things"
+       "electron",
+       "a tiny particle that carries charge"
       ],
       [
-       "a metal detector",
-       "metal under the ground"
+       "electric field",
+       "the space around a charge where it can push or pull"
       ],
       [
-       "a phone camera looking at a remote",
-       "infrared pulses from the remote"
+       "volt",
+       "the unit that measures electric push"
       ]
      ],
      "a": "as given",
-     "why": "Each tool turns a signal we cannot sense into something we can see or hear.",
-     "outcome": 6
+     "why": "Charge is carried by electrons, charge makes a field, and volts measure the push.",
+     "outcome": 2
     },
     {
      "t": "order",
-     "p": "Put these in the order they happen when a snake aims at a mouse in the dark.",
+     "p": "Put these in the order in which a sense works.",
      "a": [
-      "The warm mouse gives off infrared light",
-      "The snake's pits respond to it",
-      "Nerve signals travel to the brain",
-      "Brain cells join the heat and sight signals"
+      "A change happens in the world, such as light",
+      "A sensor responds to the change",
+      "A nerve signal runs along a nerve",
+      "The brain receives the news"
      ],
-     "why": "The signal starts outside, a sensor responds, a nerve carries it and the brain joins it with other signals.",
-     "outcome": 3
-    },
-    {
-     "t": "write",
-     "p": "Why might an animal in muddy water have sensors that a bird of open sky does not?",
-     "lines": 3,
-     "a": "Different lives ask different questions of the world. In muddy water, sight is poor, so a sense such as an electric field helps. A bird in open sky has clear light but may need a compass.",
-     "why": "Each kind of animal has the senses that her way of life needs.",
+     "why": "A sense has three parts: a change, a sensor and a signal to the brain.",
      "outcome": 0
     },
     {
+     "t": "write",
+     "p": "Why might an animal in a muddy river have sensors that a bird of the open sky does not?",
+     "lines": 3,
+     "a": "Eyes are of little use in mud, so an electric sensor can give news that eyes cannot. Each kind has the sensors her way of life needs.",
+     "why": "Each kind of animal has come to have the senses her way of life needs.",
+     "outcome": 1
+    },
+    {
      "t": "draw",
-     "p": "Draw a sensor as a gate. Show a change, the gate opening, the nerve signal and the brain.",
-     "a": "A gate in a cell with an arrow for light, heat or a push. Then an opening, a pulse along a nerve and a brain at the end.",
-     "why": "A sensor responds to one kind of change, makes a nerve signal and the brain receives it.",
+     "p": "Draw a sensor as a gate. Show a change in the world, the gate opening, the nerve signal and the brain.",
+     "a": "A cell with a gate. An arrow of light or sound reaches the gate, the gate opens, a pulse runs along a nerve to a brain. Each step is labelled.",
+     "why": "A sense has three parts: a change, a sensor and a signal to the brain.",
      "outcome": 0
     },
     {
@@ -2330,270 +2370,275 @@
      "p": "Can we ever know what a shark's electric sense is like?",
      "views": [
       {
-       "who": "A philosopher such as Thomas Nagel",
-       "says": "Even if we know every fact about the sensor, we may still not know what it is like for the shark."
+       "who": "Thomas Nagel, a philosopher, in 1974",
+       "says": "A full list of physical facts leaves out what it is like to be a bat. Some facts exist only from the animal's own point of view."
       },
       {
-       "who": "A brain scientist who hopes for new methods (an imagined view)",
-       "says": "Experience may one day be tested, with new tools that we do not have yet."
+       "who": "Researchers who signed the New York Declaration on Animal Consciousness, in 2024",
+       "says": "There is strong support for conscious experience in mammals and birds, and it is a realistic possibility in all animals with backbones."
       }
      ],
-     "ask": "Which do you agree with, and why? What would you need to find out first?",
-     "a": "Answers vary. A strong answer says that science can measure signals and behaviour but not experience directly, and gives a reason.",
-     "why": "Scientists and philosophers disagree. No view is marked right here.",
-     "outcome": 5
+     "ask": "What can science measure about a shark's sense, and what can it not measure yet?",
+     "a": "Answers vary. A strong answer says that signals and behaviour can be measured, and what the sensing is like from the inside cannot yet be.",
+     "why": "Science can measure signals and behaviour. It cannot yet measure experience directly.",
+     "outcome": 6
     },
     {
      "t": "mcq",
      "p": "A compass sense tells an animal which way to head. What does a map sense add?",
      "opts": [
-      "Where she is",
-      "How fast she is moving",
-      "What time it is",
-      "How far the Sun is"
+      "How fast she flies",
+      "How far the Sun is",
+      "What she sees",
+      "Where she is, as well as which way to go"
      ],
-     "a": 0,
-     "why": "A compass gives a direction. A map sense says where she is. Turtles may use the field in the sea as a rough map.",
-     "outcome": 2
+     "a": 3,
+     "why": "A compass sense gives direction. A map sense tells her where she is.",
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A puppet seems to talk because the sound really comes from the puppet's mouth.",
      "a": false,
-     "why": "False. The sound comes from a hidden helper. The brain trusts the eyes more than the ears about where a sound comes from, so it seems to come from the moving mouth.",
-     "outcome": 4
-    },
-    {
-     "t": "fill",
-     "p": "Warm things give off a kind of light that our eyes cannot see, called ____ light.",
-     "a": [
-      "infrared"
-     ],
-     "why": "Infrared is light that our eyes cannot see. A thermal camera or a snake's pit can sense it.",
-     "outcome": 3
-    },
-    {
-     "t": "count",
-     "p": "In a made-up test, 20 people were asked and 17 gave 'kiki' to the spiky shape. What percent is that?",
-     "a": "85",
-     "why": "17 ÷ 20 = 0.85, which is 85 percent.",
-     "outcome": 4
-    },
-    {
-     "t": "odd",
-     "p": "Which is the odd one out? A compass, a thermal camera, the snout pores of a shark, a metal detector.",
-     "a": "The snout pores of a shark, because the others are made by people.",
-     "why": "A compass, a thermal camera and a metal detector are tools that people built. The pores are part of the shark's body.",
-     "outcome": 6
+     "why": "False. The puppeteer speaks from behind. The brain trusts the eyes about where a sound comes from, so the voice seems to come from the puppet.",
+     "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "What can science measure about a turtle's magnetic sense?",
+     "p": "What kind of light do all warm things give off that our eyes cannot see?",
      "opts": [
-      "What it feels like to her",
-      "What she thinks about north",
-      "How she behaves when the field changes",
-      "Whether she enjoys it"
+      "Ultraviolet light",
+      "Green light",
+      "Infrared light",
+      "Radio light"
      ],
      "a": 2,
-     "why": "Science can measure signals, nerve responses and behaviour. It cannot yet measure what the sense is like for her.",
+     "why": "Everything gives off infrared light, and hotter things give off more. Pit vipers and fire beetles have sensors for it.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "In a test, 20 people were asked and 17 gave 'kiki' to the spiky shape. What percent is that?",
+     "a": "85",
+     "why": "17 ÷ 20 = 0.85, which is 85 out of every 100.",
      "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A mosquito's feelers respond to the carbon dioxide in your breath. What does this show?",
+     "opts": [
+      "Animals can have sensors that people lack",
+      "All animals sense breath",
+      "Mosquitoes see better than people",
+      "Only mosquitoes have feelers"
+     ],
+     "a": 0,
+     "why": "Animals who live in muddy rivers, dark caves or the open sky have sensors that suit their way of life. People do not have a sensor for carbon dioxide.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? A compass, a thermal camera, a shark's snout pores, a metal detector.",
+     "a": "A shark's snout pores, because they are a living sensor and the other three are tools that people made.",
+     "why": "Instruments turn a signal into something we can see, hear or read. The pores are part of the shark's body.",
+     "outcome": 7
     }
    ]
   },
   {
    "id": "ws-stretch",
-   "title": "Electric, magnetic and heat senses, and what we still do not know (stretch)",
+   "title": "Electric, magnetic and heat senses, and what is still unknown (stretch)",
    "tier": "stretch",
    "mins": 30,
-   "context": "This sheet asks you to explain how animals sense fields and heat. You weigh claims that are still debated and think about how a brain joins signals.",
+   "context": "This sheet asks you to explain how animals sense fields and heat. You weigh claims that are still debated, and you think about how a brain joins signals.",
    "items": [
     {
      "t": "mcq",
-     "p": "An electric eel makes a strong shock to stun prey and weak pulses to sense. Why are the two different?",
+     "p": "A weakly electric fish makes pulses, and a rock bends the field. How does she learn about the rock?",
      "opts": [
-      "Strong shocks are easier to read",
-      "Weak pulses stun prey better",
-      "Stunning needs a big shock, and sensing needs only a weak signal",
-      "Both use the same strength"
+      "Sensors in her skin respond to the change in the field",
+      "She hears the rock",
+      "She smells the rock",
+      "She feels the rock with her fins"
      ],
-     "a": 2,
-     "why": "Stunning needs a large pulse. Sensing needs only a small pulse, whose change is read when something bends the field.",
-     "outcome": 1
+     "a": 0,
+     "why": "The fish makes a field all round her body. A rock bends it one way, and sensors in her skin respond. This is electrolocation.",
+     "outcome": 2
     },
     {
      "t": "mcq",
-     "p": "Migrating birds in a cage turn when the magnetic field is turned. What is the best reading?",
+     "p": "An electric eel makes a strong shock and also weak pulses. What is the strong shock for?",
      "opts": [
-      "They can see the field",
-      "They use the field, but we do not know how",
-      "The cage is magnetic",
-      "They are guessing"
+      "Sensing rocks",
+      "Finding north",
+      "Charging a phone",
+      "Stunning prey"
      ],
-     "a": 1,
-     "why": "The turning shows a response to the field. How the sensor works is still being tested.",
+     "a": 3,
+     "why": "The weak pulses are for sensing. The strong shock is for stunning prey.",
      "outcome": 2
     },
     {
      "t": "truefalse",
-     "p": "A magnetic sensor in an animal has been found for certain.",
+     "p": "The sensor for magnetism has been found for certain in birds.",
      "a": false,
-     "why": "False. Two main guesses, iron crystals and a light-sensitive molecule, are still being tested.",
-     "outcome": 2
+     "why": "False. There are two main guesses, magnetite crystals and a protein called cryptochrome, and neither is proven.",
+     "outcome": 3
     },
     {
      "t": "fill",
-     "p": "A pit viper has heat pits near her ____.",
+     "p": "A pit viper has a heat pit between each eye and her ____.",
      "a": [
-      "mouth"
+      "nostril",
+      "nose"
      ],
-     "why": "The pits sit between the nostril and the eye, near the mouth. They sense heat from a warm animal.",
-     "outcome": 3
+     "why": "The pit holds a thin skin that heats by a tiny amount when infrared from a warm body reaches it.",
+     "outcome": 4
     },
     {
      "t": "sort",
      "p": "Sort each claim by whether it is settled or still debated.",
      "cats": [
-      "Settled",
+      "Settled by many tests",
       "Still debated"
      ],
      "items": [
       [
-       "Migrating birds have a magnetic compass",
-       "Settled"
+       "caged robins turn when the magnetic field is turned",
+       "Settled by many tests"
       ],
       [
-       "How the magnetic compass works",
+       "sharks sense the electric field of a buried fish",
+       "Settled by many tests"
+      ],
+      [
+       "tiny crystals of magnetite are the sensor",
        "Still debated"
       ],
       [
-       "People can feel magnetism",
+       "cattle line up north to south",
        "Still debated"
       ],
       [
-       "Sharks sense electric fields",
-       "Settled"
-      ],
-      [
-       "Cattle line up north to south",
+       "olive ridley turtles find their beaches by a magnetic map",
        "Still debated"
       ]
      ],
      "a": "as given",
-     "why": "Many labs agree on the birds' compass and the sharks' electric sense. How the compass works, whether people sense magnetism and whether cattle line up are still argued.",
-     "outcome": 2
+     "why": "Robin and shark tests have been repeated. Claims about cattle, turtles' maps and the sensor itself are not settled.",
+     "outcome": 3
     },
     {
      "t": "match",
      "p": "Match each effect to what it shows.",
      "pairs": [
       [
-       "the puppet's voice",
-       "the brain gives eyes more weight about where a sound is"
-      ],
-      [
        "the McGurk effect",
-       "seeing lips changes the sound you hear"
+       "sight can change what you hear"
       ],
       [
        "one flash with two beeps",
-       "sound can change the number of flashes you see"
+       "sound can change what you see"
+      ],
+      [
+       "a voice from behind a puppet",
+       "the brain trusts the more exact signal"
       ],
       [
        "kiki and bouba",
-       "a sound can seem to fit a shape"
+       "a sound seems to fit a shape, in most languages"
       ]
      ],
      "a": "as given",
-     "why": "Each shows that the senses are joined and that the brain builds one picture from several signals.",
-     "outcome": 4
+     "why": "The senses are joined, and each can change what another seems to report.",
+     "outcome": 5
     },
     {
      "t": "order",
-     "p": "Put these in the order a surprising claim usually travels.",
+     "p": "Put the steps of Kalmijn's shark test in order.",
      "a": [
-      "A team reports a surprising result",
-      "Other teams try to repeat it",
-      "Some repeats fail",
-      "Scientists call it unsettled until more tests"
+      "Sharks find a flatfish buried in sand",
+      "A sheet that blocks electric fields covers her, and sharks swim past",
+      "Wires that give off a field like hers are buried",
+      "Sharks attack the wires"
      ],
-     "why": "A claim is tested again by others. If repeats fail, the claim stays unsettled.",
+     "why": "The sharks found the fish, lost her when the field was blocked, and then attacked wires that gave off a field.",
      "outcome": 2
     },
     {
      "t": "write",
-     "p": "Why do you hear 'da' when the lips say 'ga' and the sound says 'ba'?",
+     "p": "A face says 'ga' while 'ba' plays, and most people hear 'da'. Why is this not a mistake?",
      "lines": 3,
-     "a": "The brain mixes the signals from the eyes and the ears into one best story. The result is a sound that is neither of the two.",
-     "why": "The senses check each other and the brain joins them into one picture.",
-     "outcome": 4
-    },
-    {
-     "t": "write",
-     "p": "A friend says a turtle 'feels north'. Say what is known and what is not.",
-     "lines": 3,
-     "a": "Known: turtles in tests respond to changes in the magnetic field. Not known: how the sensor works, or what, if anything, it is like for the turtle.",
-     "why": "Behaviour can be measured. What a sense is like for the animal cannot yet be measured.",
+     "a": "The brain builds the one account that fits all the signals best. This is how a healthy brain works.",
+     "why": "The senses are joined, so each can change what another seems to report.",
      "outcome": 5
     },
     {
+     "t": "write",
+     "p": "A friend says a turtle 'feels north'. Say what is known and what is not known.",
+     "lines": 3,
+     "a": "Known: young turtles in a tank swam different ways when the field was changed. Not known: where the sensor is, or what the sensing is like for the turtle.",
+     "why": "Signals and behaviour can be measured. What the sense is like for the turtle is not known.",
+     "outcome": 6
+    },
+    {
      "t": "draw",
-     "p": "Draw a snake's head with her heat pits and eyes, and show where heat and light signals meet in the brain.",
-     "a": "A snake head with two pits and two eyes, arrows to a brain area labelled midbrain, with a join sign where the arrows meet.",
-     "why": "Pit viper brain cells respond strongly when heat and light come from the same direction.",
-     "outcome": 3
+     "p": "Draw a snake's head with heat pits and eyes. Show where heat news and light news meet in her brain.",
+     "a": "A snake's head with a pit between eye and nostril. Arrows from the pit and the eye join at nerve cells in the brain, labelled bimodal cells.",
+     "why": "Some cells in a rattlesnake's brain respond to heat and light from the same place.",
+     "outcome": 4
     },
     {
      "t": "perspective",
      "p": "Which guess for the magnetic sensor do you find more likely?",
      "views": [
       {
-       "who": "Joseph Kirschvink and others who favour iron crystals",
-       "says": "Tiny crystals of magnetite could turn like a compass needle in a cell."
+       "who": "Joseph Kirschvink and others",
+       "says": "Magnetite has been found in many animals, and crystals in bacteria already act like compass needles."
       },
       {
-       "who": "Klaus Schulten, Thorsten Ritz, Henrik Mouritsen and others who favour a light-sensitive molecule",
-       "says": "A molecule in the eye could change with the direction of the field."
+       "who": "Klaus Schulten, Thorsten Ritz and Henrik Mouritsen",
+       "says": "Birds seem to need light to use the compass, and radio noise upsets it. Both fit a light-based sensor in the eye."
       }
      ],
-     "ask": "Which would you test first, and what would you look for?",
-     "a": "Answers vary. A strong answer picks one and says what evidence would help, such as finding the sensor cells or seeing if radio noise upsets the compass.",
-     "why": "Both guesses have supporters and neither is proven.",
-     "outcome": 2
+     "ask": "Which would you test first, and how?",
+     "a": "Answers vary. A strong answer says what would be measured, such as a bird's compass in darkness or near radio noise.",
+     "why": "Both guesses are alive. Scientists have not settled it.",
+     "outcome": 3
     },
     {
      "t": "mcq",
-     "p": "A blurred picture and your touch both tell you the size of a bar. Which does your brain give more weight to?",
+     "p": "A blurred picture and touch both tell you the size of a bar. Which does the brain trust more?",
      "opts": [
-      "Touch, because the blurred picture is less reliable",
-      "Neither, it ignores both",
-      "The picture, because sight always wins",
-      "The louder signal"
+      "The picture, always",
+      "Touch, because the picture is blurred and less reliable",
+      "Neither, because it adds them equally",
+      "The louder one"
      ],
-     "a": 0,
-     "why": "The brain gives more weight to the more exact signal. When a picture is blurred, touch gets more weight.",
-     "outcome": 4
+     "a": 1,
+     "why": "The brain weighs each sense by how exact it is. When the picture was blurred, answers leaned towards touch.",
+     "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "A thermal camera lets people feel infrared on their skin.",
      "a": false,
-     "why": "False. The camera turns infrared into a picture that we see. We do not sense the signal itself.",
-     "outcome": 6
+     "why": "False. A thermal camera turns infrared into a picture. People still see the news through the senses they have.",
+     "outcome": 7
     },
     {
      "t": "count",
-     "p": "In a test of 30 people, 24 gave 'kiki' to the spiky shape. What percent is that?",
-     "a": "80",
-     "why": "24 ÷ 30 = 0.8, which is 80 percent.",
-     "outcome": 4
+     "p": "A snake's nerve cell gave 2 spikes to heat, 3 to light and 12 to both. How many more than 5?",
+     "a": "7",
+     "why": "2 + 3 = 5, and 12 − 5 = 7. Two faint signals from one place can add up to more than their sum.",
+     "outcome": 5
     },
     {
      "t": "odd",
-     "p": "Odd one out: a shark's swim to an electrode, a turtle's turn, a bee's learning, or what sensing feels like.",
-     "a": "What a field feels like to a shark, because the other three can be measured.",
-     "why": "Science can measure behaviour and nerve responses. It cannot yet measure what the sensing is like.",
-     "outcome": 5
+     "p": "Which is the odd one out? A lateral line, a heat pit, the pores on a shark's snout, a thermal camera.",
+     "a": "The thermal camera, because it is a tool that people made. The others are sensors in an animal's body.",
+     "why": "A tool turns a signal into something a person can read. The others are living sensors.",
+     "outcome": 7
     }
    ]
   },
@@ -2602,163 +2647,164 @@
    "title": "Evidence, doubt and the hard questions (challenge)",
    "tier": "challenge",
    "mins": 35,
-   "context": "This sheet asks you to judge claims, to see where science runs out and to design a way of making a hidden signal visible.",
+   "context": "This sheet asks you to judge claims, to see where science runs out, and to design a way of making a hidden signal visible.",
    "items": [
     {
      "t": "mcq",
-     "p": "Iron-rich cells in a pigeon's beak looked like sensors. Later work showed they were immune cells. What does this show?",
+     "p": "Iron-rich cells in pigeons' beaks looked like magnetic sensors. Later work showed they were immune cells. What does this show?",
      "opts": [
-      "A guess is always wrong",
-      "Pigeons have no senses",
-      "Scientists should stop testing",
-      "Early evidence can mislead, so tests must be checked and repeated"
+      "Science is useless",
+      "A promising claim can fail when tested further",
+      "Pigeons have no sensor",
+      "Immune cells are magnetic"
      ],
-     "a": 3,
-     "why": "A promising result can turn out to have another explanation. Checking and repeating is how science corrects itself.",
-     "outcome": 2
-    },
-    {
-     "t": "mcq",
-     "p": "Robins lose their compass near radio noise like that in cities. What is a careful reading?",
-     "opts": [
-      "The noise may disturb the sense, but how it works is unknown",
-      "Radio noise is a magnet",
-      "Robins hear the noise",
-      "The sense is proven"
-     ],
-     "a": 0,
-     "why": "The result fits one guess about the sensor, but it does not prove it. More tests are needed.",
-     "outcome": 5
-    },
-    {
-     "t": "truefalse",
-     "p": "If two labs find cattle line up north to south and a third finds nothing, the question is settled.",
-     "a": false,
-     "why": "False. Mixed results mean the claim is still unsettled and needs more careful tests.",
-     "outcome": 2
-    },
-    {
-     "t": "fill",
-     "p": "A jewel beetle has small pits behind the middle legs that sense ____ light from fire.",
-     "a": [
-      "infrared"
-     ],
-     "why": "The pits respond to infrared, so the beetle can find a fire from a long way off.",
+     "a": 1,
+     "why": "A first result is not the last word. Further tests showed the cells were not nerve cells.",
      "outcome": 3
     },
     {
-     "t": "write",
-     "p": "A friend says, 'I never trust a sense that a puppet can fool.' What does the puppet trick really show?",
-     "lines": 3,
-     "a": "The brain joins eyes and ears into one best guess and gives more weight to the more reliable sense. The trick shows how the brain works, not that senses are useless.",
-     "why": "A fooled sense shows how the brain builds a picture.",
+     "t": "mcq",
+     "p": "Robins lost their compass near the weak radio noise of a city. Which guess does this fit?",
+     "opts": [
+      "A light-sensitive protein in the eye",
+      "Magnetite crystals in the beak",
+      "A sensor in the toes",
+      "No sensor at all"
+     ],
+     "a": 0,
+     "why": "Robins seem to need light, and radio noise upsets them. Both facts fit a light-based sensor. The evidence is still thin.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If two labs find that cattle line up north to south and a third finds nothing, the question is settled.",
+     "a": false,
+     "why": "False. Results that cannot be repeated leave the question open, and a better test is needed.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A jewel beetle has pits behind her middle legs that sense ____ light from fire.",
+     "a": [
+      "infrared",
+      "heat"
+     ],
+     "why": "Hot things give off infrared light, and the beetle's pits respond to a big fire from far away.",
      "outcome": 4
     },
     {
      "t": "write",
-     "p": "In your own words, explain why knowing every fact about a bat's sonar might still leave something out.",
+     "p": "A friend says, 'I never trust a sense that a puppet can fool.' What does the puppet trick show?",
      "lines": 3,
-     "a": "Facts about the signals and the nerve cells do not tell what the sensing is like for the bat. Experience is not measured by facts about signals.",
-     "why": "This is the point made by Thomas Nagel in 1974, and science has no way yet to measure experience.",
+     "a": "The brain gives more weight to the more exact signal. This is not a fault. It is how the brain builds one account of the world.",
+     "why": "The brain weighs each sense by how exact it is, and does this before you think.",
      "outcome": 5
     },
     {
-     "t": "draw",
-     "p": "Design a tool that turns a signal we cannot sense into one we can. Draw it. Say which sense reads it.",
-     "a": "A drawing of a sensor, a link and a readout, such as a light, a sound or a screen. A label names the sense used to read it.",
-     "why": "Every tool for a signal we cannot sense has to turn it into something we can see, hear or touch.",
+     "t": "write",
+     "p": "Explain why knowing every fact about a bat's echoes and nerves might still leave something unknown.",
+     "lines": 3,
+     "a": "The facts describe signals and nerves. They may not tell what the echoes are like for the bat from the inside.",
+     "why": "Science can measure signals and behaviour. What a sense is like from the inside cannot yet be measured.",
      "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Design a tool that turns a hidden signal into one we can sense. Draw it and name that sense.",
+     "a": "A drawing of a device with a sensor, a screen or a beep, and a person. Labels name the signal, such as infrared, and the sense that receives the news, such as sight.",
+     "why": "Every such tool turns a signal into a needle, a beep or a picture.",
+     "outcome": 7
     },
     {
      "t": "perspective",
      "p": "Is there one place in the brain where everything joins into one picture?",
      "views": [
       {
-       "who": "Daniel Dennett, a philosopher",
-       "says": "There is no inner theatre. The brain has many processes and no single place where everything is shown to a viewer."
+       "who": "Wolf Singer and Charles Gray",
+       "says": "Cells that respond to the same object fire in step at a fast rhythm, and firing together may be how features are bound."
       },
       {
-       "who": "Wolf Singer, Charles Gray and others who study brain rhythms",
-       "says": "Signals about the same thing may join by firing in step, so there is something that binds them."
+       "who": "Daniel Dennett, a philosopher",
+       "says": "No place in the brain shows the finished picture to a viewer. Many drafts are made in many places."
       }
      ],
-     "ask": "Which seems more sensible to you, and what would you want to find out?",
-     "a": "Answers vary. A strong answer says that nobody has settled this and names a test.",
-     "why": "This is the binding problem, and scientists still argue about it.",
-     "outcome": 4
+     "ask": "Which view do you find easier to imagine, and what would you want to test?",
+     "a": "Answers vary. A strong answer notes that the binding problem is not solved.",
+     "why": "The binding problem is open. Neither view is proven.",
+     "outcome": 5
     },
     {
      "t": "order",
-     "p": "Put these in the order in which a brain builds one picture of a friend waving.",
+     "p": "Put the steps of the bar-size test in order.",
      "a": [
-      "Different brain parts handle colour, movement and sound",
-      "Signals about the same event are linked",
-      "Attention sticks the features into one object",
-      "You see one friend waving"
+      "People judge a bar by looking and touching together",
+      "Their answers lean towards sight",
+      "Scientists blur the picture",
+      "Their answers lean towards touch"
      ],
-     "why": "The parts work separately, then the signals are linked and you feel one scene.",
-     "outcome": 4
+     "why": "The brain gives more weight to the more exact signal. Blurring the picture made sight less reliable.",
+     "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "Why might a beetle that lays eggs in burnt wood gain from sensing fires?",
+     "p": "Bumblebees chose flowers with a field and sugar over flowers with no field and a bitter drink. What does this show?",
      "opts": [
-      "Fire cooks the eggs",
-      "Burnt wood tastes sweet",
-      "Burnt trees have lost their defences and few others compete there",
-      "Fires help beetles see"
+      "Bees prefer bitter drinks",
+      "Flowers make sugar from electricity",
+      "Bees can learn to pick flowers by their electric field",
+      "Bees can see electricity"
      ],
      "a": 2,
-     "why": "The beetle's young find food and few competitors in burnt wood. A sensor for fires leads her there.",
-     "outcome": 3
-    },
-    {
-     "t": "mcq",
-     "p": "Each kind of weakly electric fish has a pitch of pulses of their own. What could this help neighbours do?",
-     "opts": [
-      "Sense who is near",
-      "Make the water warmer",
-      "Stun each other",
-      "Hear music"
-     ],
-     "a": 0,
-     "why": "The pitch lets neighbours sense others of their kind. It is a signal in the water, not a voice in the human sense.",
-     "outcome": 1
+     "why": "The bees learned the link between the field and the sugar. What the sense is like for a bee is not known.",
+     "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "If science cannot measure what a magnetic sense is like for a turtle, she has no such sense.",
      "a": false,
-     "why": "False. Science can measure her response to the field, so she has a sense, even though its inner side is not known.",
-     "outcome": 5
+     "why": "False. A turtle's behaviour shows that she responds to the field. What the sensing is like is a separate question.",
+     "outcome": 6
     },
     {
      "t": "count",
-     "p": "A rattlesnake cell fires 2 spikes to heat, 3 to light and 12 to both. How many more than 2 + 3?",
-     "a": "7",
-     "why": "2 + 3 = 5. 12 − 5 = 7. The cell fires more than the sum of the parts when both signals match.",
-     "outcome": 4
+     "p": "A bird gave 3 right headings in 10 with the field off, and 9 with it on. How many more?",
+     "a": "6",
+     "why": "9 − 3 = 6. A big change like this would suggest that the field matters.",
+     "outcome": 3
     },
     {
      "t": "write",
      "p": "Plan a fair test of whether a person can sense a magnetic field. Say what you would control.",
      "lines": 3,
-     "a": "Hide where the field is turned, use a blind test, remove metal and phones, repeat many times, use many people and ask other labs to repeat.",
-     "why": "A fair test hides the answer from everyone involved and repeats the result.",
-     "outcome": 2
+     "a": "Use many people. Shield them from other clues such as sight, sound and clocks. Turn the field on and off in a hidden order and see whether answers change. Repeat on another day.",
+     "why": "A fair test controls other clues, and others must be able to repeat it.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A phone shows north as a number on its screen. What does this tell us about tools?",
+     "opts": [
+      "Phones can feel magnets",
+      "The tool gives us a new sense in our own bodies",
+      "Tools are always right",
+      "The tool turns a hidden signal into one we can read"
+     ],
+     "a": 3,
+     "why": "A phone has a magnetic sensor inside and turns the field into a number. The news still has to enter through a sense we have.",
+     "outcome": 7
     },
     {
      "t": "mcq",
      "p": "Which statement is a finding and not a guess?",
      "opts": [
-      "Turtles feel the field like a pull",
-      "Turtles in a tank swam in different directions when the field changed",
-      "Turtles know where they are",
-      "Turtles think about north"
+      "A shark sees electricity like colour",
+      "Sharks' nerve cells respond to a faint electric field",
+      "A shark feels fields like touch",
+      "A shark's sense is like nothing we know"
      ],
      "a": 1,
-     "why": "A finding is something measured or observed. What it feels like or what turtles know is a guess.",
-     "outcome": 5
+     "why": "Findings can be checked by anyone. What the sensing is like for the shark is not known.",
+     "outcome": 6
     }
    ]
   }
@@ -2766,172 +2812,160 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "Signals from the eye and the ear are both quick pulses. Why does one seem like light and one like sound?",
+   "p": "Chemicals from a cut onion open gates in a nose cell. Which part of a sense is that cell?",
    "opts": [
-    "Eye signals are stronger",
-    "The brain tells them apart by the nerve that brings them",
-    "Ear signals are slower",
-    "The pulses look different"
+    "The change in the world",
+    "The nerve signal",
+    "The sensor",
+    "The brain"
    ],
-   "a": 1,
-   "why": "All nerve signals look alike. The brain separates them by which nerve brings the signal and where it ends.",
+   "a": 2,
+   "why": "A sense has three parts: a change in the world, a sensor that responds to it, and a signal to the brain. The cell is the sensor.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "A dog's nose has many more smell sensors than yours. What does this suggest about her world?",
+   "p": "A mosquito, a fish and a person share one pond. Why do they sense three different ponds?",
    "opts": [
-    "She cannot see",
-    "Smell is all she senses",
-    "Smell gives her more detail than it gives you",
-    "Her world is smaller"
-   ],
-   "a": 2,
-   "why": "More sensors for smell mean more detail from smell. Her world is shaped by the senses her kind has.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "A fish makes a weak electric field and senses how objects bend it. Why is this useful in muddy water?",
-   "opts": [
-    "Mud makes the field stronger",
-    "Sight is poor there, but the field still bends round things",
-    "She can see further in mud",
-    "Fish like mud"
-   ],
-   "a": 1,
-   "why": "In murky water light does not travel far, but an electric field still bends around a rock or a plant.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A balloon rubbed on hair lifts a paper strip without touching it. What does this show?",
-   "opts": [
-    "Paper is alive",
-    "Hair is magnetic",
-    "A field can push on things across a gap",
-    "Air carries the push"
-   ],
-   "a": 2,
-   "why": "An electric field reaches out from a charged thing and pushes on others without touching them.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A lab reports that cows face north. A second lab repeats the study and finds nothing. What should we conclude?",
-   "opts": [
-    "Cows face south",
-    "The first lab was lying",
-    "Cows face north",
-    "The claim is unsettled until more labs test it"
-   ],
-   "a": 3,
-   "why": "Two studies that disagree leave the question open. Scientists test again and check what differed.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "What is the difference between a compass sense and a map sense?",
-   "opts": [
-    "A compass gives a direction, and a map gives her place",
-    "They mean the same",
-    "A compass tells where she is",
-    "A map tells which way is north"
+    "Each kind has the sensors her way of life needs",
+    "Only the person has senses",
+    "Mosquitoes and fish have one sense each",
+    "They look at different ponds"
    ],
    "a": 0,
-   "why": "A compass gives a direction. A map sense gives a position.",
+   "why": "Each kind of animal has come to have the sensors her way of life needs, so each lives in a world of her own. Biologists call it an umwelt.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A balloon rubbed on hair sticks to a wall. What does this show about electric charge?",
+   "opts": [
+    "The wall is alive",
+    "Hair is magnetic",
+    "Charge pulls only when things touch",
+    "Charge can pull on things across a small gap"
+   ],
+   "a": 3,
+   "why": "Rubbing moves charge onto the balloon. Its electric field then pulls on the wall without a touch.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "A thermal camera shows a hidden mouse in the dark. What does the camera sense?",
+   "p": "Sharks found a buried fish, but missed her under a sheet that blocks electric fields. What does this show?",
    "opts": [
-    "Sound from the mouse",
-    "Infrared light given off by the mouse's warm body",
-    "The smell of the mouse",
-    "Visible light only"
+    "Sharks sense only smell",
+    "Sharks can sense the faint electric field of a buried fish",
+    "Flatfish make loud sounds",
+    "Sand hides every signal"
    ],
    "a": 1,
-   "why": "Warm things give off infrared. The camera turns it into a picture that we can see.",
+   "why": "With the field blocked, the sharks missed her. Buried wires that gave off a field were attacked. So the sharks respond to the field.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Caged robins turned when scientists turned the magnetic field around them. What does this suggest?",
+   "opts": [
+    "Robins read the sky through the roof",
+    "Robins hear the wire coils",
+    "Robins can respond to the Earth's magnetic field",
+    "Robins cannot migrate"
+   ],
+   "a": 2,
+   "why": "The robins could not see the sky, yet they kept turning with the field. So they respond to a magnetic field. Where the sensor lies is still not known.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A puppeteer speaks while the puppet's mouth moves, and the voice seems to come from the puppet. Why?",
+   "p": "Nobody has yet found the magnetic sensor for certain. Which is one of the two main guesses?",
    "opts": [
-    "The brain trusts eyes more than ears about where things are",
-    "The ears are fooled by magic",
-    "The puppet has a speaker",
-    "The sound really moves"
+    "Tiny coils of copper in the wing",
+    "Magnetite crystals, or a light-sensitive protein in the eye",
+    "Muscles that act like a compass",
+    "Echoes from the ground"
+   ],
+   "a": 1,
+   "why": "One guess is crystals of the magnetic mineral magnetite. The other is a protein called cryptochrome in the eye. Neither is proven.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A pit viper strikes a mouse in total darkness. Which signal did her heat pit pick up?",
+   "opts": [
+    "Infrared light from the mouse's warm body",
+    "The sound of the mouse's heartbeat",
+    "The smell of the mouse",
+    "Visible light from the mouse"
    ],
    "a": 0,
-   "why": "The eyes tell where something is more exactly. So the brain puts the voice where the moving mouth is.",
+   "why": "A warm body gives off infrared light. The skin in the pit heats by a tiny amount and sensors respond.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Most people match 'kiki' to a spiky shape, though the word means nothing. What does this suggest?",
+   "p": "A fire beetle and a pit viper both sense infrared. What does each use it for?",
    "opts": [
-    "People just guess the same way",
-    "Everyone is taught it at school",
-    "The word means spiky in every language",
-    "A link between sound and shape may begin before words are learned"
+    "Both hunt mice",
+    "Both find water",
+    "Both find north",
+    "The beetle finds burnt wood, and the snake finds warm prey"
    ],
    "a": 3,
-   "why": "The words are made up, so the match cannot come from meaning. The senses seem to be joined early.",
+   "why": "A fire beetle flies to a forest fire and lays her eggs in burnt wood. A pit viper uses her pits to find warm prey.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "In thick fog you turn towards a horn more than towards a blurred light. Why?",
+   "p": "A face says 'ga' and the sound 'ba' is played. Most viewers hear 'da'. What does this show?",
    "opts": [
-    "The brain gives more weight to the clearer signal",
-    "Horns are always louder",
-    "Light cannot travel in fog",
-    "Ears are better than eyes"
+    "The ears are broken",
+    "Sight can change what we hear, because the brain builds one account",
+    "The film is faulty",
+    "Sounds never change"
+   ],
+   "a": 1,
+   "why": "The brain builds the one account that fits all the signals best. Nothing has gone wrong. With eyes shut, people hear 'ba'.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In a cinema the speakers are at the sides, yet voices seem to come from the actors' mouths. Why?",
+   "opts": [
+    "The brain trusts the eyes more about where things are",
+    "The actors speak loudly",
+    "Sound bends round the screen",
+    "The speakers are inside the actors"
    ],
    "a": 0,
-   "why": "The brain weighs each signal by how reliable it is. In fog the sound is clearer than the light.",
-   "outcome": 4
+   "why": "Eyes place a thing more exactly than ears do, so the brain goes with the eyes when the two disagree a little.",
+   "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Researchers show that a shark's nerve cells respond to a faint field. Which question is still open?",
+   "p": "Researchers show that a shark's nerve cells respond to a faint electric field. Which question is still open?",
    "opts": [
     "Whether the field exists",
-    "Whether the shark has nerve cells",
+    "Whether sharks have nerve cells",
     "What the sensing is like for the shark",
-    "Whether the shark can move"
+    "Whether sharks swim to buried wires"
    ],
    "a": 2,
-   "why": "Nerve responses and behaviour can be measured. What it is like, if anything, to the shark cannot yet be.",
-   "outcome": 5
+   "why": "Signals and behaviour can be measured. What it is like to sense a field, from the inside, cannot yet be measured.",
+   "outcome": 6
   },
   {
    "t": "mcq",
-   "p": "A friend says, 'The turtle turned with the field, so she feels it like a compass needle.' What is the faulty step?",
+   "p": "A thermal camera shows a deer in a dark forest. What does the camera do?",
    "opts": [
-    "Turtles do not turn",
-    "Fields cannot be turned",
-    "A compass needle is not magnetic",
-    "Behaviour shows a response but not what it feels like"
+    "It gives forest staff a new sense in their bodies",
+    "It makes the deer warmer",
+    "It lets the deer see the staff",
+    "It turns infrared into a picture people can see"
    ],
    "a": 3,
-   "why": "The turn shows the turtle responds to the field. What it is like for her is a guess.",
-   "outcome": 5
-  },
-  {
-   "t": "mcq",
-   "p": "A phone shows north as a number on its screen. What does this tell us about tools for signals we cannot sense?",
-   "opts": [
-    "The tool turns a signal we cannot sense into one we can",
-    "The tool gives us a new sense in the body",
-    "North is in the screen",
-    "The tool senses for us in our sleep"
-   ],
-   "a": 0,
-   "why": "A tool turns a signal into a number, a sound or a picture that one of our own senses can read.",
-   "outcome": 6
+   "why": "No person senses infrared directly. The tool turns the signal into a picture, and the news enters through the eyes.",
+   "outcome": 7
   }
- ]
+ ],
+ "cards_mins": 25
 }

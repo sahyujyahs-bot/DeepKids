@@ -696,6 +696,30 @@
    "art": "A simple labelled drawing of this scene: the wet south-west wind of June to September brings most of India's rain."
   },
   {
+   "term": "South-west monsoon",
+   "meaning": "The wind and rain of June to September, which brings about three-quarters of India's yearly rain.",
+   "example": "Kerala gets its first south-west monsoon rain at about the start of June.",
+   "art": "A simple labelled drawing of this scene: Kerala gets its first south-west monsoon rain at about the start of June."
+  },
+  {
+   "term": "North-east monsoon",
+   "meaning": "The wind and rain of October to December, which brings about half of Tamil Nadu's yearly rain.",
+   "example": "Chennai and Thanjavur get their heaviest rain in these months.",
+   "art": "A simple labelled drawing of this scene: Chennai and Thanjavur get their heaviest rain in these months."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as a gas, which you cannot see.",
+   "example": "Rising monsoon air carries water vapour that turns into cloud as it cools.",
+   "art": "A simple labelled drawing of this scene: Rising monsoon air carries water vapour that turns into cloud as it cools."
+  },
+  {
+   "term": "Deficient",
+   "meaning": "A monsoon season with less than 90 per cent of the usual rain.",
+   "example": "The monsoons of 2002 and 2009 were deficient.",
+   "art": "A simple labelled drawing of this scene: the monsoons of 2002 and 2009 were deficient."
+  },
+  {
    "term": "Failed monsoon",
    "meaning": "A rainy season with much less rain than farms and reservoirs count on.",
    "example": "A farmer who sowed after the first rain loses seedlings when the rain stops for weeks.",
@@ -739,15 +763,15 @@
   },
   {
    "term": "Anchoveta",
-   "meaning": "A small silvery fish that lives in huge shoals off Peru.",
-   "example": "Peru's great fishery catches mostly anchoveta.",
-   "art": "A simple labelled drawing of this scene: peru's great fishery catches mostly anchoveta."
+   "meaning": "A small silvery fish who lives in huge shoals off Peru.",
+   "example": "Peru's anchoveta catch is one of the largest fish catches in the world.",
+   "art": "A simple labelled drawing of this scene: Peru's anchoveta catch is one of the largest fish catches in the world."
   },
   {
    "term": "Walker circulation",
    "meaning": "A great loop of air along the Equator over the Pacific. Air rises over the warm west, flows east high up, and sinks over the cool east.",
-   "example": "A tray of water warmed at one end and a hand fan can show a very small loop of air.",
-   "art": "A simple labelled drawing of this scene: a tray of water warmed at one end and a hand fan can show a very small loop of air."
+   "example": "Sambar heated in a pot rises in the middle and sinks at the edges, which is a loop of the same kind.",
+   "art": "A simple labelled drawing of this scene: Sambar heated in a pot rises in the middle and sinks at the edges, which is a loop of the same kind."
   },
   {
    "term": "Air pressure",
@@ -780,22 +804,28 @@
    "art": "A simple labelled drawing of this scene: indonesia gets even more rain, and Peru gets drier."
   },
   {
-   "term": "Neutral year",
-   "meaning": "A year that is neither El Niño nor La Niña.",
+   "term": "Neutral",
+   "meaning": "A spell that is neither El Niño nor La Niña.",
    "example": "The warm water sits in the west and the winds blow as usual.",
    "art": "A simple labelled drawing of this scene: the warm water sits in the west and the winds blow as usual."
   },
   {
    "term": "Feedback",
-   "meaning": "A push that comes back and changes the thing that made it.",
+   "meaning": "A change that comes back round and makes more of itself.",
    "example": "A weaker wind warms the east, and that weakens the wind more.",
    "art": "A simple labelled drawing of this scene: a weaker wind warms the east, and that weakens the wind more."
   },
   {
    "term": "Kelvin wave",
    "meaning": "A slow, long wave that carries a bulge of warm water along the Equator under the sea surface.",
-   "example": "It takes months to cross the Pacific and cannot be seen from a ship.",
-   "art": "A simple labelled drawing of this scene: it takes months to cross the Pacific and cannot be seen from a ship."
+   "example": "It takes two to three months to cross the Pacific and cannot be seen from a ship.",
+   "art": "A simple labelled drawing of this scene: it takes two to three months to cross the Pacific and cannot be seen from a ship."
+  },
+  {
+   "term": "Recharge",
+   "meaning": "The idea that the Pacific slowly fills with warm water near the Equator, and an El Niño spills it away.",
+   "example": "In the recharge idea the ocean's swing is like a tank that fills and empties.",
+   "art": "A simple labelled drawing of this scene: In the recharge idea the ocean's swing is like a tank that fills and empties."
   },
   {
    "term": "Teleconnection",
@@ -804,10 +834,40 @@
    "art": "A simple labelled drawing of this scene: a warm patch in the Pacific can change the rain of India."
   },
   {
-   "term": "Northeast monsoon",
-   "meaning": "The wind and rain of October to December that brings about half of the year's rain to Tamil Nadu.",
-   "example": "Chennai and Thanjavur get their heaviest rain in these months.",
-   "art": "A simple labelled drawing of this scene: chennai and Thanjavur get their heaviest rain in these months."
+   "term": "Indian Ocean Dipole",
+   "meaning": "A see-saw of sea temperature between the western and eastern Indian Ocean.",
+   "example": "It can cancel or add to the effect of an El Niño on India's rain.",
+   "art": "A simple labelled drawing of this scene: it can cancel or add to the effect of an El Niño on India's rain."
+  },
+  {
+   "term": "El Niño Modoki",
+   "meaning": "An El Niño whose warmest water lies in the middle of the Pacific, and not near Peru.",
+   "example": "The El Niño of 2002 had its warmest water in the middle of the Pacific, and India's monsoon failed.",
+   "art": "A simple labelled drawing of this scene: the El Niño of 2002 had its warmest water in the middle of the Pacific, and India's monsoon failed."
+  },
+  {
+   "term": "Active spell",
+   "meaning": "A run of rainy days in the monsoon.",
+   "example": "An active spell of a week or two brings the heaviest rain.",
+   "art": "A simple labelled drawing of this scene: an active spell of a week or two brings the heaviest rain."
+  },
+  {
+   "term": "Break",
+   "meaning": "A run of dry days in the middle of the monsoon season.",
+   "example": "One long break in July can ruin a crop.",
+   "art": "A simple labelled drawing of this scene: One long break in July can ruin a crop."
+  },
+  {
+   "term": "Madden-Julian Oscillation",
+   "meaning": "A slow pulse of cloud and rain that travels east round the tropics every 30 to 60 days.",
+   "example": "It helps to switch the monsoon's wet and dry spells on and off.",
+   "art": "A simple labelled drawing of this scene: it helps to switch the monsoon's wet and dry spells on and off."
+  },
+  {
+   "term": "Pleiades",
+   "meaning": "A small, tight cluster of stars, called Karthigai in Tamil.",
+   "example": "Farmers in the Andes watch how bright the Pleiades look in late June.",
+   "art": "A simple labelled drawing of this scene: Farmers in the Andes watch how bright the Pleiades look in late June."
   },
   {
    "term": "Buoy",
@@ -828,40 +888,10 @@
    "art": "A simple labelled drawing of this scene: forecasters ran one to forecast El Niño months before it came."
   },
   {
-   "term": "Pleiades",
-   "meaning": "A small, tight group of stars that can be seen from India in the winter sky.",
-   "example": "Farmers in the Andes watch how hazy the Pleiades look in June.",
-   "art": "A simple labelled drawing of this scene: farmers in the Andes watch how hazy the Pleiades look in June."
-  },
-  {
-   "term": "Madden-Julian Oscillation",
-   "meaning": "A slow pulse of cloud and rain that travels east round the tropics every 30 to 60 days.",
-   "example": "It helps to switch the monsoon's wet and dry spells on and off.",
-   "art": "A simple labelled drawing of this scene: it helps to switch the monsoon's wet and dry spells on and off."
-  },
-  {
-   "term": "Indian Ocean Dipole",
-   "meaning": "A see-saw of sea temperature between the western and eastern Indian Ocean.",
-   "example": "It can cancel or add to the effect of an El Niño on India's rain.",
-   "art": "A simple labelled drawing of this scene: it can cancel or add to the effect of an El Niño on India's rain."
-  },
-  {
-   "term": "Fishery",
-   "meaning": "A place and a way of catching fish for people to eat or sell.",
-   "example": "The anchoveta fishery of Peru is among the biggest in the world.",
-   "art": "A simple labelled drawing of this scene: the anchoveta fishery of Peru is among the biggest in the world."
-  },
-  {
-   "term": "Surface layer",
-   "meaning": "The warm top layer of the sea, warmed by the Sun and mixed by the wind.",
-   "example": "Trade winds push the surface layer of the Pacific towards Indonesia.",
-   "art": "A simple labelled drawing of this scene: trade winds push the surface layer of the Pacific towards Indonesia."
-  },
-  {
-   "term": "Reflection",
-   "meaning": "The picture you see when light bounces off a smooth surface, such as a mirror or still water.",
-   "example": "A jewel in a net shows a small picture of the jewels beside it.",
-   "art": "A simple labelled drawing of this scene: a jewel in a net shows a small picture of the jewels beside it."
+   "term": "Coral",
+   "meaning": "A small sea animal who builds a hard skeleton, adding a thin layer each year.",
+   "example": "The layers of a coral record the sea's temperature year by year.",
+   "art": "A simple labelled drawing of this scene: the layers of a coral record the sea's temperature year by year."
   },
   {
    "term": "Tropics",
@@ -909,8 +939,8 @@
        "b": "The air. Great loops of rising and sinking air link the places."
       },
       {
-       "f": "What is a neutral year?",
-       "b": "A year that is neither El Niño nor La Niña. The warm water sits in the west and the winds blow as usual."
+       "f": "It is October in an El Niño year. What may happen to the north-east monsoon in Tamil Nadu?",
+       "b": "It tends to bring extra rain. In 2015 Chennai had some of its heaviest rain in a hundred years, and built-over lakes made the flood worse."
       },
       {
        "f": "Name two tools that watch the Pacific for an El Niño.",
@@ -921,8 +951,8 @@
        "b": "More of it rises. The sea there is cooler, and the coast is usually drier."
       },
       {
-       "f": "A fishery in Peru has a poor catch, and the sea is warm at Christmas. Which kind of year is it?",
-       "b": "An El Niño. Warm water spread east and cold water stopped rising."
+       "f": "Farmers in the Andes see the Pleiades look dim in June and plant late. Is that only a belief?",
+       "b": "No. The sign is real: El Niño years bring a veil of thin cloud and a late, poor rain, so planting late is safe."
       },
       {
        "f": "A burst of wind far in the west pushes warm water east beneath the surface. What carries it?",
@@ -1252,7 +1282,7 @@
     {
      "day": 1,
      "mins": 25,
-     "what": "Place eight rain cards on a map for an El Niño year and for a La Niña year, then check them."
+     "what": "Place six rain cards on a map for an El Niño year and for a La Niña year, then check them."
     }
    ],
    "record": "Draw two maps, one for an El Niño year and one for a La Niña year. Use blue marks for wetter places and brown marks for drier places. Draw an arrow for where the warm water goes.",
@@ -1274,7 +1304,7 @@
     {
      "id": "a2s1",
      "mins": 7,
-     "do": "Draw a simple outline map on two sheets. Mark Peru on the east side of the Pacific, and Indonesia and eastern Australia on the west. Mark India beyond them. Write eight place cards. Use Peru's coast, Indonesia and eastern Australia. Add India in June to September, Tamil Nadu in October to December, and one place of your choice.",
+     "do": "Draw a simple outline map on two sheets. Mark Peru on the east side of the Pacific, and Indonesia and eastern Australia on the west. Mark India beyond them. Write six place cards. Use Peru's coast, Indonesia and eastern Australia. Add India in June to September, Tamil Nadu in October to December, and one place of your choice.",
      "say": "In an El Niño the warm water moves. Which places do you think will get more rain, and which less? Why?",
      "kid": "Draw the map twice. Write eight place cards.",
      "adult": false,
@@ -1303,7 +1333,7 @@
        ]
       }
      ],
-     "parent": "The usual pattern in an El Niño year: wetter for Peru and Ecuador, and often for Tamil Nadu in the northeast monsoon. Drier for Indonesia, eastern Australia and often the summer monsoon of India. These are typical patterns, and every event differs."
+     "parent": "The usual pattern in an El Niño year: wetter for Peru and Ecuador, and often for Tamil Nadu in the north-east monsoon. Drier for Indonesia, eastern Australia and often the summer monsoon of India. These are typical patterns, and every event differs."
     },
     {
      "id": "a2s3",
@@ -1554,7 +1584,7 @@
      ],
      "a": 0,
      "why": "The trade winds push the warm surface water towards Indonesia. They blow towards the west.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1563,7 +1593,7 @@
       "thermocline"
      ],
      "why": "The thermocline lies deeper in the west and shallower in the east.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "match",
@@ -1588,14 +1618,14 @@
      ],
      "a": "as given",
      "why": "Each word names one part of the ocean and air loop of a usual year.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "During an El Niño, cold water rises strongly off Peru.",
      "a": false,
      "why": "False. The thermocline flattens, so cold water no longer rises easily off Peru, and the fish catch can drop.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "order",
@@ -1607,7 +1637,7 @@
       "Indonesia turns drier and Peru wetter"
      ],
      "why": "The weaker wind comes first. The water follows, and then the rain follows the water.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -1620,13 +1650,13 @@
      ],
      "a": 2,
      "why": "In a La Niña, more warm water is heaped in the west, and the rain stays with it.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "count",
-     "p": "Imagine the water at the far end of a tray rose from 20 to 23 millimetres. How many millimetres is that?",
-     "a": 3,
-     "why": "23 minus 20 is 3 millimetres.",
+     "p": "India's usual monsoon rain is about 87 centimetres. Deficient means below 90 per cent of that. Below how many centimetres?",
+     "a": "78",
+     "why": "90 per cent of 87 is 0.9 times 87, which is about 78 centimetres.",
      "outcome": 0
     },
     {
@@ -1635,7 +1665,7 @@
      "lines": 3,
      "a": "A good answer says that warm water makes air rise over the middle of the Pacific. The air must sink somewhere else, and some sinks over India's side of the world. Sinking air stops clouds forming, so the monsoon is weaker.",
      "why": "Teleconnections work through the air in between.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -1648,14 +1678,14 @@
      ],
      "a": 1,
      "why": "A teleconnection is carried by the air or sea in between.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "draw",
      "p": "Draw a side view of the usual Pacific: the wind, the warm pool, the tilted warm layer and cold water off Peru.",
      "a": "A long sea drawn from the side. Arrows for the trade wind along the top from east to west. A thick warm layer in the west and a thin one in the east. An arrow of cold water rising near the east coast.",
      "why": "The drawing links the wind, the heaped warm water and the cold water rising in one picture.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -1668,27 +1698,27 @@
      ],
      "a": 3,
      "why": "If a monsoon can fail without an El Niño, then El Niño cannot be the only cause.",
-     "outcome": 3
-    },
-    {
-     "t": "mcq",
-     "p": "Which monsoon brings the biggest share of Tamil Nadu's yearly rain?",
-     "opts": [
-      "The northeast monsoon, October to December",
-      "The summer monsoon, June to September",
-      "The winter snow",
-      "The spring storms"
-     ],
-     "a": 0,
-     "why": "Tamil Nadu is on the side that gets its heaviest rain from the winds of the northeast monsoon.",
      "outcome": 4
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out, and why? El Niño, La Niña, neutral year, thermocline.",
-     "a": "The thermocline. The first three are states of the Pacific, and the thermocline is a layer of the sea.",
-     "why": "Three describe the state of the ocean and air. The thermocline is a part of the ocean.",
-     "outcome": 1
+     "t": "mcq",
+     "p": "About how much of Tamil Nadu's yearly rain comes from the north-east monsoon?",
+     "opts": [
+      "About half",
+      "Almost none",
+      "All of it",
+      "About one-tenth"
+     ],
+     "a": 0,
+     "why": "Tamil Nadu gets about half of its yearly rain from the north-east monsoon, between October and December.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "In an El Niño year, Tamil Nadu's north-east monsoon often brings extra rain.",
+     "a": true,
+     "why": "True. In El Niño years the north-east monsoon tends to bring extra rain, while the summer monsoon is often weaker.",
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -1706,7 +1736,7 @@
      "ask": "Which view fits the tray better, and why?",
      "a": "Answers vary. A strong answer prefers the second view. The heap in the tray stayed only while the breath kept blowing, so the usual year is a balance that something keeps up.",
      "why": "Both views describe the same sea. The tray shows that a balance is held by a push.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "write",
@@ -1714,7 +1744,7 @@
      "lines": 3,
      "a": "For example whether global warming will change El Niño. People might compare computer models with longer records from corals or tree rings.",
      "why": "Open questions need more records or better tests.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   },
@@ -1736,7 +1766,7 @@
      ],
      "a": 3,
      "why": "A failed monsoon still has some rain. It is far less than usual, so crops and water run short.",
-     "outcome": 2
+     "outcome": 0
     },
     {
      "t": "sort",
@@ -1769,14 +1799,14 @@
      ],
      "a": "as given",
      "why": "El Niño is one cause. The timing of the start, breaks and pulses of cloud also matter.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "truefalse",
-     "p": "Once an El Niño starts, a failed monsoon in India is certain.",
-     "a": false,
-     "why": "False. El Niño makes a weak monsoon more likely, and some El Niño years still had good rain.",
-     "outcome": 3
+     "p": "An El Niño makes a weak monsoon in India more likely, though not certain.",
+     "a": true,
+     "why": "True. Some El Niño years still had good rain, because other causes also matter.",
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -1789,7 +1819,7 @@
      ],
      "a": 0,
      "why": "Sinking air is squeezed and warms a little, so clouds melt away and rain is less likely.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -1798,14 +1828,14 @@
       "feedback"
      ],
      "why": "Here a weaker wind warms the east, and that weakens the wind more.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "count",
      "p": "A bulge of warm water moves at 2 metres each second across 15,000 kilometres. About how many days does it take?",
      "a": "87",
      "why": "15,000 kilometres is 15,000,000 metres. Divided by 2 gives 7,500,000 seconds. Divided by 86,400 seconds in a day gives about 87 days.",
-     "outcome": 5
+     "outcome": 2
     },
     {
      "t": "match",
@@ -1830,7 +1860,7 @@
      ],
      "a": "as given",
      "why": "The same warm water moves rain away from some places and towards others.",
-     "outcome": 4
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -1843,14 +1873,14 @@
      ],
      "a": 1,
      "why": "A farmer in Marathwada and one in Madurai may be helped or hurt in opposite ways by the same event.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "draw",
      "p": "Draw two side-by-side maps of the Pacific, for a usual year and an El Niño. Show the warm water and the rain.",
      "a": "Two side-by-side sketches of the Pacific. In the first, the warm water is in the west with rain over Indonesia. In the second, the warm water has spread east and the rain is over the middle of the ocean.",
      "why": "The pair shows what moves in an El Niño: the warm water and the rain, together.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -1858,7 +1888,7 @@
      "lines": 3,
      "a": "A good answer names two reasons. Examples are the Indian Ocean's own swing, the place of the warm water, the timing of breaks, or a link that changes from year to year.",
      "why": "The monsoon depends on many things at once.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -1876,20 +1906,20 @@
      "ask": "What evidence would help to choose between these views?",
      "a": "Answers vary. No view is marked right. A strong answer suggests comparing many years, with and without each cause, and counting how often a failure follows.",
      "why": "Both views have evidence, and scientists still argue about how to share the blame.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Why can an El Niño be forecast six months ahead, but not the rain on one day?",
      "opts": [
-      "The ocean changes slowly, so its patterns last for months",
       "The ocean is bigger than the sky",
       "A day has too little rain",
+      "The ocean changes slowly, so its patterns last for months",
       "Computers are slower at day forecasts"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Slow patterns can be followed. The detail of one day is lost within about two weeks.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "order",
@@ -1901,21 +1931,21 @@
       "Farmers and governments prepare"
      ],
      "why": "Readings come first, then the model, then the forecast, and then people act on it.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "The tilt of the Pacific, high in the west and low in the east, would stay even if the trade winds stopped.",
      "a": false,
      "why": "False. The tilt is held up by the wind. Like the water in the tray, it slides back when the wind stops.",
-     "outcome": 0
+     "outcome": 1
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out, and why? Madden-Julian Oscillation, Indian Ocean Dipole, Southern Oscillation, anchoveta.",
-     "a": "The anchoveta. It is a fish. The other three are swings or pulses of the air and the sea.",
-     "why": "The others are patterns of the air and sea that affect rain. The anchoveta is a living being who lives in the cold water.",
-     "outcome": 1
+     "t": "truefalse",
+     "p": "Scientists agree on what makes the Pacific swing back from El Niño to La Niña.",
+     "a": false,
+     "why": "False. Some say the ocean swings by its own rhythm, and some say chance bursts of wind set it off. Many think both are partly right.",
+     "outcome": 7
     }
    ]
   },
@@ -1937,21 +1967,21 @@
      ],
      "a": 1,
      "why": "Seven out of ten is a strong tendency. The 3 other years show that it is not a rule.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "Of 10 El Niño years, 7 had weak monsoons. Of 20 other years, 4 did. What per cent of the 20 did?",
      "a": "20",
      "why": "4 divided by 20 is 0.2, which is 20 per cent. In the El Niño years the share was 7 out of 10, or 70 per cent. So weak monsoons are much more common in El Niño years.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "A warm patch 10,000 kilometres away can change India's rain only if wind blows straight from it to India.",
      "a": false,
      "why": "False. The link goes through loops of rising and sinking air, which can carry a change across the world.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -1964,7 +1994,7 @@
      ],
      "a": 0,
      "why": "A changing link is a clue. Researchers test several causes, and none has yet been shown to be the main one.",
-     "outcome": 3
+     "outcome": 7
     },
     {
      "t": "write",
@@ -1972,7 +2002,7 @@
      "lines": 3,
      "a": "Two actions such as saving grain and water, or advising farmers on short-season crops. A risk is that prices may rise at once, or that the forecast is wrong, since it gives only a chance.",
      "why": "A forecast gives a chance, so actions must be balanced against the risk of being wrong.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -1985,7 +2015,7 @@
      ],
      "a": 2,
      "why": "In a feedback, the result pushes back on the cause. It can build up, as in El Niño, or hold things steady.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2006,16 +2036,15 @@
      ],
      "a": "as given",
      "why": "Each tool adds a part of the picture. The forecast needs all three.",
-     "outcome": 5
+     "outcome": 6
     },
     {
-     "t": "fill",
-     "p": "Sinking air stops clouds from ____.",
-     "a": [
-      "forming"
-     ],
-     "why": "Sinking air warms a little, so clouds melt away and rain is less likely.",
-     "outcome": 2
+     "t": "write",
+     "p": "Explain how a monsoon can be called weak and still bring a flood.",
+     "lines": 3,
+     "a": "A good answer says that a season's rain is a total over four months and a whole country. Very heavy rain in one place for a few days can come in any kind of year, as in Kerala in 2018.",
+     "why": "A total hides where and when the rain fell.",
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -2048,7 +2077,7 @@
      ],
      "a": "as given",
      "why": "The first kinds come from measurements. The open ones are being argued by researchers.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2068,7 +2097,7 @@
      "p": "Draw the Trade Wind Tray: the wind arrow, the heaped water, and the slide back after stopping.",
      "a": "A tray from the side with an arrow for the wind along the top. The water is deeper at the far end during blowing. A second picture shows the heap sliding back with small waves.",
      "why": "The drawing shows that the heap exists only while the breath blows, as the warm pool needs the trade winds.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "perspective",
@@ -2086,7 +2115,7 @@
      "ask": "What would you count to decide?",
      "a": "Answers vary. No view is marked right. A strong answer says to keep score of both over many years and count how often each is right.",
      "why": "A sign that works can be real knowledge, and a model needs a record too. Counting over many years is a fair way to compare.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "write",
@@ -2094,27 +2123,27 @@
      "lines": 3,
      "a": "A good answer says that steady winds hold up the usual tilt of warm water, as breath held the heap in the tray. If the wind stops, the water slides back. So a usual year is a balance that something keeps up.",
      "why": "The tray showed that steady wind makes the heap, so the usual state needs a push to stay.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "All computer models agree that El Niño will get stronger as the world warms.",
      "a": false,
      "why": "False. Some models show stronger events, some show none, and the records are short. Nobody knows yet.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "The trade winds stop completely for a few weeks. What would you expect?",
+     "p": "Which pair names India's two monsoons and when they blow?",
      "opts": [
-      "The warm water would pile up higher in the west",
-      "The warm water would slide back east, as in the tray",
-      "The sea would turn cold everywhere",
-      "The rain would stop all over the world"
+      "North-east, June to September; south-west, October to December",
+      "South-west, June to September; north-east, October to December",
+      "South-west, January to March; north-east, April to May",
+      "Only one, from March to May"
      ],
      "a": 1,
-     "why": "Without the steady push, the heap is no longer held. The warm water and the rain move east.",
-     "outcome": 1
+     "why": "The south-west monsoon runs from June to September and the north-east monsoon from October to December.",
+     "outcome": 0
     }
    ]
   }
@@ -2122,15 +2151,28 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "In a usual year, where is the sea warmest along the Pacific Equator?",
+   "p": "What starts India's south-west monsoon each year?",
    "opts": [
-    "In the east, near Peru",
-    "In the west, near Indonesia",
-    "The same all along",
-    "Only near India"
+    "Cold land pulls air away from the sea",
+    "The Pacific trade winds blow straight to India",
+    "Hot land makes air rise, and wet sea air flows in",
+    "The Moon pulls the rain north"
    ],
-   "a": 1,
-   "why": "Steady trade winds push the warm top layer west, so the west is warm and the east is cooler.",
+   "a": 2,
+   "why": "In May the land is far hotter than the seas. Hot air over land rises, and air full of water vapour flows in from the sea to take its place.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "India's weather office calls a monsoon deficient. What does that mean?",
+   "opts": [
+    "Less than 90 per cent of the usual rain fell",
+    "No rain fell all season",
+    "The rain came in October",
+    "More than 90 per cent fell, but in floods"
+   ],
+   "a": 0,
+   "why": "A season is deficient when it brings less than 90 per cent of the usual June to September rain, about 87 centimetres for the whole country. It still brings some rain.",
    "outcome": 0
   },
   {
@@ -2144,20 +2186,20 @@
    ],
    "a": 3,
    "why": "The winds push the warm surface water along. Like the tray, the heap is held up while the wind keeps blowing.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
    "p": "Why is the sea off Peru full of fish in a usual year?",
    "opts": [
-    "Cold, food-rich water rises from the deep",
     "Warm water brings the fish",
+    "Cold, food-rich water rises from the deep",
     "Rivers wash fish into the sea",
     "The winds blow fish ashore"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The trade winds push the top layer west, so deeper water rises to fill the place. That water carries the food that tiny sea plants need.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2165,38 +2207,25 @@
    "opts": [
     "It piles up even higher in the west",
     "It sinks to the sea floor",
-    "It spreads east, and the rain moves with it",
-    "It flows north to India"
-   ],
-   "a": 2,
-   "why": "With no steady push, the heap slides back east, like the tray after you stop blowing. The rain follows the warm water.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "Which pair describes a La Niña?",
-   "opts": [
-    "Weaker trade winds and a warmer east",
-    "Stronger winds and a warmer east",
-    "No winds at all and a calm sea",
-    "Stronger trade winds and a cooler eastern Pacific"
+    "It flows north to India",
+    "It spreads east, and the rain moves with it"
    ],
    "a": 3,
-   "why": "La Niña is the other way round from El Niño. The winds are stronger, more warm water is heaped in the west, and the east is cooler.",
-   "outcome": 1
+   "why": "With no steady push, the heap slides back east, like the tray after you stop blowing. The rain follows the warm water.",
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "A weaker wind warms the east, and the warmer east weakens the wind more. What is this called?",
    "opts": [
     "A coincidence of two events",
-    "A feedback, where each change strengthens the next",
     "A trade wind",
+    "A feedback, where each change strengthens the next",
     "An oscillation with no cause"
    ],
-   "a": 1,
+   "a": 2,
    "why": "In a feedback, the result pushes back on its cause. Here it turns a small change in the winds into a big event.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2209,92 +2238,72 @@
    ],
    "a": 0,
    "why": "The loop of air must close. Air that rises in the middle of the Pacific comes down elsewhere, and some of it sinks over India's side of the world.",
-   "outcome": 2
-  },
-  {
-   "t": "truefalse",
-   "p": "A warm patch of the Pacific must be near India to change India's rain.",
-   "a": false,
-   "why": "False. The patch is about 10,000 kilometres away. The link goes through the air in between, which carries the change to India.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "An El Niño comes, but India's monsoon is good. What is the best explanation?",
    "opts": [
     "The Pacific has no link to India",
-    "The scientists measured wrongly",
     "Other things, such as the Indian Ocean's own swing, also matter",
+    "The scientists measured wrongly",
     "The trade winds blew backwards"
    ],
-   "a": 2,
-   "why": "El Niño is one big cause of a weak monsoon, not the only one. Another cause can cancel it.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "A monsoon fails in a year with no El Niño. What does it show?",
-   "opts": [
-    "The Pacific caused it anyway",
-    "El Niño is one cause of failures, not the only one",
-    "Monsoons do not depend on the sea",
-    "The year was counted wrongly"
-   ],
    "a": 1,
-   "why": "Late starts, long breaks and the Indian Ocean can also cause a weak season. So El Niño alone cannot explain every failure.",
-   "outcome": 3
+   "why": "El Niño is one big cause of a weak monsoon, not the only one. In 1997 the warmest water sat near Peru, and a positive Indian Ocean Dipole added rain, so India's monsoon was normal.",
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Why do forecasters give different advice for Tamil Nadu in winter than for the June to September monsoon?",
+   "p": "In El Niño years, what tends to happen to Tamil Nadu's north-east monsoon?",
    "opts": [
-    "A big share of Tamil Nadu's rain comes in a different season",
-    "The sea is cold in winter",
-    "Winter is only a rumour",
-    "Tamil Nadu has no summer rain"
+    "It tends to bring extra rain",
+    "It always fails",
+    "It stops completely",
+    "It starts in June"
    ],
    "a": 0,
-   "why": "Different seasons have different winds and sources of rain. A forecast must fit the season that brings the rain for that place.",
-   "outcome": 4
+   "why": "In El Niño years the north-east monsoon tends to bring extra rain. The same ocean can dry one place and wet another.",
+   "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Why can one El Niño bring floods to one place and drought to another?",
+   "p": "In 2018 Kerala had terrible floods, though India's season ended a little below usual. What does this show?",
    "opts": [
-    "Floods and droughts are the same",
-    "Rain is spread out evenly",
-    "The ocean has no effect on rain",
-    "Each place depends on a different part of the loop"
+    "The total was counted wrongly",
+    "Floods only come in El Niño years",
+    "A below-usual season cannot bring a flood",
+    "A season's total can hide very heavy rain in one place"
    ],
    "a": 3,
-   "why": "The warm water moves rain from one part of the loop to another. Some places gain rain, and some lose it.",
-   "outcome": 4
+   "why": "A season's rain is a total over four months and a whole country. Very heavy rain in one place for a few days can come in any kind of year.",
+   "outcome": 5
   },
   {
    "t": "mcq",
    "p": "Why can forecasters see an El Niño coming months ahead?",
    "opts": [
     "Nobody can, it is always a surprise",
-    "The air carries a message from Peru",
     "The warm water moves slowly, and buoys and satellites track it",
+    "The air carries a message from Peru",
     "Computers can count every raindrop"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A slow wave under the sea carries warm water east over months. Buoys and satellites watch it, and a computer model uses the readings.",
-   "outcome": 5
+   "outcome": 6
   },
   {
    "t": "mcq",
    "p": "Which question about El Niño has no agreed answer yet?",
    "opts": [
-    "Will global warming change how El Niño behaves?",
     "Does the sea get warmer in an El Niño?",
     "Do trade winds blow from east to west?",
+    "Will global warming change how El Niño behaves?",
     "Is Peru wetter in an El Niño?"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The first three are measured and agreed. How El Niño will change in a warmer world is still open, since models disagree and good records are short.",
-   "outcome": 5
+   "outcome": 7
   }
  ],
  "applications": [
@@ -2363,8 +2372,8 @@
    "a": "Because every good experiment has a bit of a spill-over."
   },
   {
-   "j": "What would you call a cricket spinner who bowls at 2 metres each second?",
-   "a": "Kelvin. The ball takes two months to reach the batter."
+   "j": "Why does the Kelvin wave never win a race?",
+   "a": "It only jogs, but it still crosses a whole ocean."
   },
   {
    "j": "What does a farmer say when the monsoon is late?",
@@ -2409,6 +2418,13 @@
    "how": "a1",
    "context": "This problem works out the speed of a wave in the tray.",
    "why_maths": "Speed is distance divided by time, and counting round trips makes a short tray give a time that is easy to measure."
+  },
+  {
+   "problem": "India's usual June to September rain is about 87 centimetres. Deficient means under 90 per cent of that. Below how many centimetres is that?",
+   "answer": "About 78 centimetres.",
+   "explain": "90 per cent is 0.9. 0.9 times 87 is 78.3, so about 78 centimetres. A season one-fifth short gets 0.8 times 87, which is about 70 centimetres.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "why_maths": "A failed monsoon is measured as a share of the usual rain, so per cent is how a shortfall is named."
   }
  ],
  "song": {
@@ -2518,8 +2534,8 @@
    "a": "The boy. It was named by fishers who saw warm water at Christmas."
   },
   {
-   "q": "Who named El Niño, and why?",
-   "a": "Fishers of Peru, who saw warm water arrive around Christmas."
+   "q": "What do we call a run of dry days in the middle of the monsoon season?",
+   "a": "A break. One long break in July can ruin a crop."
   },
   {
    "q": "What is the Walker circulation?",
