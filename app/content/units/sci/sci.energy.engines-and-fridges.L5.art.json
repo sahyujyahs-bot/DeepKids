@@ -1,6 +1,14 @@
 {
- "expl.2": {
+ "expl.0": {
   "src": "media/img/sci.energy.engines-and-fridges.L5/expl.0.webp",
+  "drawn": true
+ },
+ "expl.16": {
+  "src": "media/img/sci.energy.engines-and-fridges.L5/expl.16.webp",
+  "drawn": true
+ },
+ "expl.2": {
+  "src": "media/img/sci.energy.engines-and-fridges.L5/expl.2.webp",
   "drawn": true
  },
  "setup.e1.0": {
