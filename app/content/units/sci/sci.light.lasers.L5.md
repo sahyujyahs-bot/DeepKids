@@ -288,7 +288,7 @@ A laser needs three things: atoms that hold energy, a wave for them to join, and
 ## Story: The Same Green Light
 *A made-up story set in an eye hospital in Madurai, Tamil Nadu. Nila, Pechi paati, Dr. Yasmin and Havildar Murugan are imagined. What is real: doctors treat diabetic damage to the retina with many small spots of green laser light placed on the outer retina, which gives up some side vision to protect the sharp central sight, and armies use invisible laser spots to measure distance and to guide weapons. The numbers the people in the story give are rough.*
 
-The waiting hall had forty-two chairs, and Nila had counted them twice. She was ten, and she had come with Pechi paati, who lived next door and had nobody free to bring her that day. Paati's eyes had drops in them and she could not read the board, so Nila read it for her.
+The waiting hall had forty-two chairs, and Nila had counted them twice. She was ten, and she had come with Pechi paati, who lived next door. Paati's eyes had drops in them, so Nila read the board for her.
 
 'Retina clinic. Laser room two,' said Nila. 'Paati, are they going to put a laser in your eye?'
 
@@ -299,8 +299,6 @@ A man in the next chair laughed. He sat very straight, and one of his own eyes w
 'You know about lasers?' asked Nila.
 
 'I carried one for eleven years,' he said. 'Havildar Murugan, artillery. Not a green one. Ours you could not see at all. I would sit on one hill and point it at a place on another hill, six kilometres off. It told me the distance to the metre.' He stopped. 'And then the guns knew where to send the shell.'
-
-Nila did not know what to say to that.
 
 A doctor in a green coat came out, reading a file as she walked. 'Pechiammal? I am Dr. Yasmin. Is this your helper?'
 
@@ -314,23 +312,21 @@ A doctor in a green coat came out, reading a file as she walked. 'Pechiammal? I 
 
 'You burn her eye to save her eye,' said Nila slowly.
 
-'With light that goes exactly where I send it, and nowhere else. A lamp could never do it. Lamplight spills. This light stays together. It passes through the clear front of her eye as if nothing were there, and it stops at the one spot I chose.'
+'With light that goes exactly where I send it, and nowhere else.  Lamplight spills. This light stays together. It passes through the clear front of her eye as if nothing were there, and it stops at the one spot I chose.'
 
-Havildar Murugan was looking at his hands. 'That is what we used to say. It goes exactly where you send it.' He was quiet for a moment. 'Doctor, my light and your light. Are they the same thing?'
+Havildar Murugan was looking at his hands. 'That is what we used to say. It goes exactly where you send it.'  'Doctor, my light and your light. Are they the same thing?'
 
 'Nearly,' said Dr. Yasmin. 'Yours was a longer wave. The making is the same. Atoms loaded up, let go in step, between two mirrors.'
 
 'Then how is one for healing and one for shelling?' asked Nila. She had not meant to say it aloud.
 
-Neither grown-up answered at once.
-
-'The light does not know which hill it is on,' said the Havildar at last. 'It only keeps its line. Ordinary things fail a little, you understand. A thrown stone drifts. A shout fades. This does not drift. Whatever you have decided, it carries all of it, the whole way.'
+'The light does not know which hill it is on,' said the Havildar at last. 'It only keeps its line.  A thrown stone drifts. A shout fades. This does not drift. Whatever you have decided, it carries all of it, the whole way.'
 
 'So it matters more what you decide,' said Nila.
 
 'It matters exactly as much as it always did,' said Dr. Yasmin, standing up. 'But there is less room to hide. If my hand is wrong by the width of a hair, that is where the burn will be. I cannot say that the light spilled.' She held out her arm to Paati. 'Shall we?'
 
-Nila sat and waited. Through the door she could not see the green flashes, but she counted anyway, tak, tak, tak, guessing. Beside her the Havildar had closed his good eye.
+Nila waited and counted, tak, tak, tak, guessing. Beside her the Havildar had closed his good eye.
 
 'Six kilometres,' she said. 'Did you ever see what was on the other hill?'
 

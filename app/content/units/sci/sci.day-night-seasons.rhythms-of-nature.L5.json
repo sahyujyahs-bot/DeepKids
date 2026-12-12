@@ -40,7 +40,7 @@
   {
    "concept": "Four great outer rhythms come from the movements of the Earth and the Moon",
    "status": "defined",
-   "definition": "The day comes from the Earth's spin, the year from the Earth's journey round the Sun with a tilted axis, the month from the Moon's journey round the Earth, and the tides from the pull of the Moon and Sun on the sea.",
+   "definition": "The day comes from the Earth's spin. The year comes from the Earth's journey round the Sun with a tilted axis. The month comes from the Moon's journey round the Earth. The tides come from the pull of the Moon and Sun on the sea.",
    "description": "Where do the big rhythms come from? Four of them come from the sky. The Earth spins once, and that gives day and night, with a period of 24 hours. The Earth goes round the Sun with its axis leaning, and that gives the year and its seasons. The Moon goes round the Earth, and we see its lit part grow and shrink over 29 and a half days. The Moon's pull, with some help from the Sun, raises the sea, and the coast gets a high tide about every 12 hours and 25 minutes. Other lessons explain each of these. What matters here is that every living being on Earth has lived inside these four rhythms since life began. So it is worth asking how living beings keep in step with them.",
    "examples": [
     "A high tide comes about 50 minutes later each day, because the Moon has moved on a little in its path while the Earth turned.",
@@ -92,7 +92,8 @@
     }
    ],
    "art": "A row of seven bars showing a volunteer's sleep times over a week in a windowless room, each bar starting a little later than the one above.",
-   "context": "This card shows that the body's daily clock is made inside the body, because without sunlight it runs slightly off 24 hours."
+   "context": "This card shows that the body's daily clock is made inside the body, because without sunlight it runs slightly off 24 hours.",
+   "one_view": "Many tests since the 1960s, in people, plants, flies and moulds, show the inner clock, and scientists agree on it. The outside-signal idea of Frank Brown did not hold up."
   },
   {
    "concept": "Light resets the inner clock each morning, through cells in the eye that are not used for seeing pictures",
@@ -111,19 +112,20 @@
     }
    ],
    "art": "A cut-away of an eye with morning light entering, a few cells at the back coloured differently from the rest, and a thin line running from them to a small spot deep in the brain.",
-   "context": "This card explains how the slightly wrong inner clock is put right each day by light, and which cells carry the signal."
+   "context": "This card explains how the slightly wrong inner clock is put right each day by light, and which cells carry the signal.",
+   "one_view": "That light resets the clock through special cells in the eye is shown in many experiments, and scientists agree on it."
   },
   {
    "concept": "A small group of cells in the brain is the main clock, and almost every other cell in the body keeps time too",
    "status": "defined",
-   "definition": "The suprachiasmatic nucleus is a pair of tiny groups of nerve cells deep in the brain, about 20,000 cells in all, that keeps the body's clocks in step with each other and with the light.",
+   "definition": "The suprachiasmatic nucleus is a pair of tiny groups of nerve cells deep in the brain. There are about 20,000 cells in all. They keep the body's clocks in step with each other and with the light.",
    "description": "Where is the clock kept? Deep in the brain, just above the place where the nerves from the two eyes cross, lies a pair of tiny clusters of cells. Together they hold about 20,000 cells and are smaller than a grain of rice. They have a long name, the suprachiasmatic nucleus. They receive the light signal from the eyes. In 1972, scientists found that a rat without these cells loses the daily pattern of sleeping, drinking and running. But these cells are not the only timekeepers. Cells of the liver, the skin, the heart and the gut all keep a daily rhythm, even when grown in a dish. The brain's clock does not make their rhythm. It keeps them in step with each other, the way a conductor keeps a band together.",
    "examples": [
     "After a long flight east or west, the brain's clock shifts within days. The liver's clock follows meal times and shifts at a different speed. For a while the body's clocks disagree, and that is part of feeling unwell after such a journey.",
     "Skin cells repair themselves most busily at night, and the gut prepares its digestive juices before the usual meal time."
    ],
    "perspectives": [],
-   "one_view": "The place and the role of these cells have been shown by many experiments since 1972, including moving the cells from one animal to another, and the findings agree.",
+   "one_view": "The place and the role of these cells have been shown by many experiments since 1972. These include moving the cells from one animal to another. The findings agree.",
    "art": "An outline of a child's body with small clock faces on the brain, heart, liver, gut and skin, and thin lines running from a larger clock face in the brain to each of the others.",
    "context": "This card says where the body's main clock is and shows that nearly every organ keeps time as well."
   },
@@ -135,12 +137,12 @@
    "examples": [
     "A water tank with a float valve works on a similar plan. As the water rises, the float shuts the inlet. As the water is used, the float drops and opens it again.",
     "In 1971 Ronald Konopka and Seymour Benzer found fruit flies whose day ran for 19 hours, or for 28 hours, or had no rhythm at all. All three had a change in the same gene, which they named period.",
-    "A few human families carry a small change in a clock gene, and everyone who has it falls asleep and wakes several hours earlier than most people."
+    "A few human families carry a small change in a clock gene. Everyone who has it falls asleep and wakes several hours earlier than most people."
    ],
    "perspectives": [
     {
      "who": "Jeffrey Hall, Michael Rosbash and Michael Young, who won the Nobel Prize in 2017",
-     "explanation": "In the 1980s and 1990s they found the period gene's DNA, showed that its protein rises and falls each day, and worked out how the loop closes. Ronald Konopka, who had found the gene, had died two years before the prize and was not honoured in his lifetime."
+     "explanation": "In the 1980s and 1990s they found the period gene's DNA. They showed that its protein rises and falls each day, and worked out how the loop closes. Ronald Konopka, who had found the gene, had died two years before the prize and was not honoured in his lifetime."
     },
     {
      "who": "Biologists who study the clock today",
@@ -195,12 +197,12 @@
    "description": "Not every clock is set alike. Some people are ready to sleep by nine and are bright at dawn. Others come alive in the evening and are slow in the morning. This natural timing is called a chronotype. It is partly inherited, and it shifts over a lifetime. Neither kind is lazy or better. Trouble comes when the clock and the world disagree. Fly from Chennai to London, and the clocks on the wall are five and a half hours behind your body. You are wide awake at three in the morning. The body shifts by about an hour a day, so it takes most of a week to settle. People who work at night, such as nurses, drivers and bakers, live with this mismatch for years, and it is hard on the body.",
    "examples": [
     "India keeps one clock time from Gujarat to Arunachal Pradesh, though the Sun rises almost two hours earlier in the east. So people in the Northeast live further ahead of the clock than people in the west.",
-    "Flying east is usually harder than flying west, because the human clock runs slightly long and finds it easier to stretch a day than to shorten one."
+    "Flying east is usually harder than flying west. The human clock runs slightly long, so it finds it easier to stretch a day than to shorten one."
    ],
    "perspectives": [
     {
      "who": "Vagbhata's Ashtanga Hridaya, an Ayurvedic text of about the 7th century CE, in its chapter on the daily routine",
-     "explanation": "It advises a healthy person to rise in the last part of the night, before the Sun, and lays out the day's acts in order after that. Ayurveda calls this ordering of the day dinacharya. It holds that health depends on living in step with the day and the seasons."
+     "explanation": "It advises a healthy person to rise in the last part of the night, before the Sun. It then lays out the day's acts in order. Ayurveda calls this ordering of the day dinacharya. It holds that health depends on living in step with the day and the seasons."
     },
     {
      "who": "Researchers who study sleep timing in large groups of people",
@@ -218,7 +220,7 @@
    "concept": "Shore animals keep time with the tide and the Moon. Whether the Moon also sets human rhythms is still argued",
    "status": "debated",
    "definition": "A tidal rhythm has a period of about 12 hours and 25 minutes, matching the tides. A lunar rhythm has a period of about 29 and a half days, matching the Moon's phases.",
-   "description": "On a shore, the tide matters more than the Sun. Crabs who feed on wet mud come out as the tide falls and hide as it rises. Carry such crabs to a tank far from the sea, and for some days they still become active at the hours of low tide on their home beach. So they have an inner tidal clock as well. Many sea animals also keep time with the Moon. Corals on a reef may all release their eggs on the same few nights of the year, a set number of nights after a full Moon. What about people? Sleep and the monthly cycle of the womb have both been tested against the Moon. Some studies find a small link and others find none.",
+   "description": "On a shore, the tide matters more than the Sun. Crabs who feed on wet mud come out as the tide falls and hide as it rises. Carry such crabs to a tank far from the sea. For some days they still become active at the hours of low tide on their home beach. So they have an inner tidal clock as well. Many sea animals also keep time with the Moon. Corals on a reef may all release their eggs on the same few nights of the year, a set number of nights after a full Moon. What about people? Sleep and the monthly cycle of the womb have both been tested against the Moon. Some studies find a small link and others find none.",
    "examples": [
     "On Australia's Great Barrier Reef, many kinds of coral release their eggs together a few nights after a full Moon in late spring. Scientists first described this in the early 1980s.",
     "Fishing communities on India's coasts keep track of the Moon's phase, because it sets the height of the tide and the catch.",
@@ -245,7 +247,7 @@
    "concept": "Plants tell the season mostly by measuring the length of the night",
    "status": "defined",
    "definition": "Photoperiodism is the way a living being uses the length of day and night to tell the time of year.",
-   "description": "How does a plant know that it is the right month to flower? Temperature is a poor guide. A hot week can come in February and a cool week in June. But the length of the night on a given date is the same every year. In 1920, Wightman Garner and Harry Allard found that some plants flower only when the days are short enough, and others only when the days are long enough. Later tests showed that the plant is really measuring the dark. Give a short-day plant one brief flash of light in the middle of a long night, and they do not flower. To measure the night, a plant needs a clock. So the daily clock is also the tool for telling the season.",
+   "description": "How does a plant know that this is the right month to flower? Temperature is a poor guide. A hot week can come in February and a cool week in June. But the length of the night on a given date is the same every year. In 1920, Wightman Garner and Harry Allard found that some plants flower only when the days are short enough. Others flower only when the days are long enough. Later tests showed that the plant is really measuring the dark. Give a short-day plant one brief flash of light in the middle of a long night, and they do not flower. To measure the night, a plant needs a clock. So the daily clock is also the tool for telling the season.",
    "examples": [
     "Many traditional rice varieties of Bengal, Odisha and Tamil Nadu flower when the nights reach a set length in autumn. Sow them early or late, and they still flower at about the same date.",
     "Chrysanthemums flower as nights lengthen. Growers near Hosur and Bengaluru keep lamps on in the fields at night to hold back the flowering until the market wants it.",
@@ -258,7 +260,8 @@
     }
    ],
    "art": "Two pots of the same plant under two day-and-night bars: one with a long unbroken night and flowers, one with the same night broken by a flash of light and no flowers.",
-   "context": "This card explains how plants tell the time of year, and why they need their daily clock to do it."
+   "context": "This card explains how plants tell the time of year, and why they need their daily clock to do it.",
+   "one_view": "That plants measure the length of the night is shown by the night-break test in many kinds of plants, and scientists agree on it."
   },
   {
    "concept": "Animals follow the year too: they travel, breed, shed and sleep by season, and some carry a yearly clock inside",
@@ -277,7 +280,8 @@
     }
    ],
    "art": "A sky over a hill reservoir at dusk filled with thousands of small falcons, with a faint map line in the corner running from eastern Asia through Nagaland to southern Africa.",
-   "context": "This card gives the yearly rhythms of animals, with Indian examples, and the evidence that some animals carry a yearly clock."
+   "context": "This card gives the yearly rhythms of animals, with Indian examples, and the evidence that some animals carry a yearly clock.",
+   "one_view": "That animals follow the year by day length, and some by an inner yearly clock, is measured in many birds and mammals, and scientists agree on it."
   },
   {
    "concept": "Some living beings count many years between flowerings or hatchings, and nobody knows how they count",
@@ -321,9 +325,9 @@
    "concept": "People's calendars are built from nature's rhythms, and different peoples have chosen different signs",
    "status": "defined",
    "definition": "A calendar is a way of dividing and naming the year. A natural calendar marks the year by events in nature, such as rains, flowerings and the arrival of birds.",
-   "description": "People keep nature's rhythms too, in the form of calendars. The printed calendar counts days by the Sun. But many peoples divided the year by what nature was doing. Sanskrit texts count six seasons, called ritu. Tamil tradition also counts six seasons in the year, from the rainy season to high summer, and six parts of the day, from before dawn to midnight. Harvest festivals in many parts of India fall when the main crop comes in, and many families take part in them. Other peoples used other signs. A calendar built this way is a kind of nature journal, kept by a whole community over hundreds of years. It holds knowledge of what follows what.",
+   "description": "People keep nature's rhythms too, in the form of calendars. The printed calendar counts days by the Sun. But many peoples divided the year by what nature was doing. Sanskrit texts count six seasons, called ritu. Tamil tradition also counts six seasons in the year, from the rainy season to high summer. It counts six parts of the day too, from before dawn to midnight. Harvest festivals in many parts of India fall when the main crop comes in, and many families take part in them. Other peoples used other signs. A calendar built this way is a kind of nature journal, kept by a whole community over hundreds of years. It holds knowledge of what follows what.",
    "examples": [
-    "Kalidasa's poem Ritusamhara, written about 1,500 years ago, has six parts, one for each season, and describes what the trees, the animals and the people do in each.",
+    "Kalidasa's poem Ritusamhara was written about 1,500 years ago. It has six parts, one for each season. It describes what the trees, the animals and the people do in each.",
     "Pongal in Tamil Nadu and Magh Bihu in Assam come in mid-January, after the winter rice harvest. Onam in Kerala comes after the monsoon harvest.",
     "The tamarind tree in the street has a calendar of their own: new red leaves, then small yellow flowers, then green pods, then brown ones."
    ],
@@ -343,26 +347,27 @@
   {
    "concept": "Phenology is the science of when things happen in nature, and its long records show that timings are shifting",
    "status": "defined",
-   "definition": "Phenology is the study of the timing of events in the lives of plants and animals, such as first leaf, first flower, first arrival and first egg.",
+   "definition": "Phenology is the study of the timing of events in the lives of plants and animals. Examples are first leaf, first flower, first arrival and first egg.",
    "description": "When people write down the date of the same event year after year, a new kind of science becomes possible. It is called phenology. The longest record comes from Kyoto in Japan. Court diaries there noted the date of the cherry blossom festival. Scientists have gathered those notes back to the year 812 CE. For a thousand years the date moved up and down round the middle of April. In the last hundred years it has moved steadily earlier, and in 2021 the peak came on 26 March, the earliest in the whole record. Many such records now show spring events coming earlier as the Earth heats. Not every being shifts by the same amount. So flowers and their pollinators can fall out of step, though many also adjust.",
    "examples": [
     "In India, the SeasonWatch project asks schoolchildren and other volunteers to look at one chosen tree every week and note the leaves, flowers and fruit. Thousands of trees are being watched.",
     "The golden shower tree, called kanikonna in Kerala, is expected to flower for Vishu in mid-April. Watchers have reported trees in flower months away from that time.",
-    "In England, a landowner named Robert Marsham began noting the first leaf and first bird of spring in 1736, and his family carried the record on for more than 200 years."
+    "In England, a landowner named Robert Marsham began noting the first leaf and first bird of spring in 1736. His family carried the record on for more than 200 years."
    ],
    "perspectives": [
     {
      "who": "Scientists who study mismatches between plants and animals",
-     "explanation": "Where a bird times her nesting by day length and the caterpillars her chicks eat time their hatching by temperature, a hotter spring can leave the chicks hungry. Some populations have shifted their timing within a few generations. How many can adjust fast enough is one of the questions phenology is trying to answer."
+     "explanation": "A bird may time her nesting by day length. The caterpillars her chicks eat may time their hatching by temperature. Then a hotter spring can leave the chicks hungry. Some populations have shifted their timing within a few generations. How many can adjust fast enough is one of the questions phenology is trying to answer."
     }
    ],
    "art": "A long scatter of dots across 1,200 years showing the date of cherry blossom in Kyoto, wobbling level for most of its length and sloping earlier at the far right, with a cherry branch in flower above it.",
-   "context": "This card names the science of nature's timing, phenology, and shows what very long written records have revealed."
+   "context": "This card names the science of nature's timing, phenology, and shows what very long written records have revealed.",
+   "one_view": "That timings in nature are shifting earlier is shown in many long records, and scientists agree on it. How much each being shifts differs."
   },
   {
    "concept": "A nature journal turns noticing into a record when it has the date, time, place and weather, with drawings, numbers and questions",
    "status": "defined",
-   "definition": "A nature journal is a notebook in which a person records what they observe in nature, in words, drawings and numbers, with the date, time and place of each entry.",
+   "definition": "A nature journal is a notebook in which a person records what they observe in nature. It holds words, drawings and numbers, with the date, time and place of each entry.",
    "description": "Every long record in this lesson began with one person writing something down. What makes a note useful later? Four things go at the top of every entry: the date, the time, the place and the weather. Without them, nobody can compare one entry with another. Then come three kinds of marks. Drawings show shape and position, and you see more when you draw. Numbers show how many, how big and how long. Words show what happened and in what order. Many journal keepers use three prompts: I notice, I wonder, and this reminds me of. Go back to the same spot at the same hour each week. Write only what you saw, and say so when you are not sure.",
    "examples": [
     "Maria Sibylla Merian, born in Germany in 1647, began drawing silkworms at the age of thirteen. She kept journals of caterpillars and the plants they fed on for fifty years, and showed how each kind changes into a moth or butterfly.",
@@ -398,7 +403,8 @@
     }
    ],
    "art": "Two notebook pages side by side: on the left 'What I saw' with a daily tally of sparrows at seven, on the right 'What I changed' with a sketch of a covered window and a new tally.",
-   "context": "This card explains what a journal can and cannot prove, and why a pattern needs a test to find its cause."
+   "context": "This card explains what a journal can and cannot prove, and why a pattern needs a test to find its cause.",
+   "one_view": "That an observation shows what goes together and an experiment shows what causes what is the basic rule of testing, and scientists agree on it."
   },
   {
    "concept": "Every clock people have ever used is a rhythm, and science has no final answer to what time is",
@@ -416,7 +422,7 @@
     },
     {
      "who": "Albert Einstein, in 1905 and 1915",
-     "explanation": "He showed that clocks moving at different speeds, or sitting at different heights above the ground, tick at different rates, and that no one of them is the true one. Experiments with very exact clocks have confirmed this."
+     "explanation": "He showed that clocks moving at different speeds, or sitting at different heights above the ground, tick at different rates. No one of them is the true one. Experiments with very exact clocks have confirmed this."
     },
     {
      "who": "Augustine of Hippo, in North Africa, in his Confessions, book 11, about 400 CE",
@@ -438,7 +444,7 @@
   },
   {
    "text": "Sleep is found very widely among animals, including ones without a brain in a head.",
-   "evidence": "Fruit flies, honeybees, octopuses and roundworms all show a daily resting state from which they are slower to rouse, and they make up for lost rest afterwards. In 2017 scientists reported a sleep-like state in a jellyfish, who has a net of nerves and no central brain. Why animals need sleep is still not fully explained."
+   "evidence": "Fruit flies, honeybees, octopuses and roundworms all show a daily resting state from which they are slower to rouse. They make up for lost rest afterwards. In 2017 scientists reported a sleep-like state in a jellyfish, who has a net of nerves and no central brain. Why animals need sleep is still not fully explained."
   }
  ],
  "challenging": [
@@ -454,7 +460,7 @@
    "claim": "Living beings have no inner clock and are timed by an unknown daily signal from outside.",
    "who": "Frank Brown, in the 1950s and 1960s",
    "for": "Rhythms continued in sealed rooms, and he found that some followed the Moon's day. He reasoned that a faint signal must be getting through.",
-   "against": "Rhythms drift away from 24 hours at a different rate in each being, continue at the South Pole and in space, and can be changed by changing one gene. A mixture of three proteins in a test tube keeps time alone.",
+   "against": "Rhythms drift away from 24 hours at a different rate in each being. They continue at the South Pole and in space, and can be changed by changing one gene. A mixture of three proteins in a test tube keeps time alone.",
    "status": "rejected",
    "context": "This idea was a serious rival for twenty years. Testing it led to some of the best experiments on inner clocks."
   },
@@ -470,7 +476,7 @@
    "claim": "Plants that flower together after many years are counting the years with an inner clock.",
    "who": "Botanists who study bamboos and kurinji",
    "for": "Plants of the same kind flower in the same year even when grown in different countries with different weather.",
-   "against": "No such long-running clock has been found inside a plant. Some scientists think the plants may be counting a yearly signal, such as each dry season, and that this is a different thing from a free-running clock.",
+   "against": "No such long-running clock has been found inside a plant. Some scientists think the plants may be counting a yearly signal, such as each dry season. That is a different thing from a free-running clock.",
    "status": "debated",
    "context": "Everyone agrees that the timing is kept by the plant. How it is kept is unknown."
   }
@@ -512,7 +518,7 @@
    "hint": "Think about who would have to finish an experiment that lasts longer than one scientist's working life."
   },
   {
-   "q": "You are quickest in the late afternoon and slowest before dawn. Are you the same person at both hours?",
+   "q": "At your quickest hour and your slowest hour, you are in the same body. Are you the same person at both?",
    "kind": "deep",
    "hint": "List what changes in you across the day, and what does not."
   },
@@ -561,7 +567,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "People have long known that living beings keep daily habits. About 2,300 years ago a ship's captain named Androsthenes, sailing for Alexander, wrote that the leaves of the tamarind tree open by day and fold at night. For most of history the explanation seemed obvious: living beings respond to the Sun. In 1729 the French astronomer Jean-Jacques de Mairan put a plant in a dark cupboard and saw the leaves keep moving, but few took notice. In the 1950s the question became a real quarrel. Frank Brown in the United States held that beings are timed by a faint outside signal that leaks into every room. Erwin Bünning in Germany and Colin Pittendrigh in the United States held that the clock is inside. The inside view won step by step. Rhythms drifted away from 24 hours. In 1962 they continued at the South Pole on a table turning against the Earth. In 1971 Ronald Konopka and Seymour Benzer found flies with fast, slow and broken clocks, each from a change in one gene. In 1972 the brain's clock cells were found. Around 2000, the eye's light-measuring cells were found. In 2005 a clock was run in a test tube.",
+  "story": "People have long known that living beings keep daily habits. About 2,300 years ago a ship's captain named Androsthenes, sailing for Alexander, wrote about the tamarind tree. Its leaves open by day and fold at night. For most of history the explanation seemed obvious: living beings respond to the Sun. In 1729 the French astronomer Jean-Jacques de Mairan put a plant in a dark cupboard and saw the leaves keep moving, but few took notice. In the 1950s the question became a real quarrel. Frank Brown in the United States held that beings are timed by a faint outside signal that leaks into every room. Erwin Bünning in Germany and Colin Pittendrigh in the United States held that the clock is inside. The inside view won step by step. Rhythms drifted away from 24 hours. In 1962 they continued at the South Pole on a table turning against the Earth. In 1971 Ronald Konopka and Seymour Benzer found flies with fast, slow and broken clocks, each from a change in one gene. In 1972 the brain's clock cells were found. Around 2000, the eye's light-measuring cells were found. In 2005 a clock was run in a test tube.",
   "who": "Androsthenes, Jean-Jacques de Mairan, Frank Brown, Erwin Bünning, Colin Pittendrigh, Ronald Konopka, Seymour Benzer",
   "when": "About 325 BCE to 2005",
   "wrong_idea": "People believed that plants and animals keep time only by responding to the Sun, or to some other signal from outside. It was believable because every rhythm anyone saw was in step with the day. It was shown wrong when rhythms kept going, slightly off 24 hours, in places where no daily signal could reach."
@@ -571,14 +577,14 @@
   "deep_truth": {
    "truth": "In your Body Clock Journal, your temperature rose and fell each day though you sat still for every reading. A loop of genes and proteins in your cells was doing it. Left alone, that loop runs about eleven minutes slow each day. The morning light puts it right. So your daily rhythm is kept by your cells and the turning Earth together, and neither keeps it alone.",
    "habit": "We say 'my body clock' as if it were a watch that we own and carry inside us, complete in itself. That makes the body look like a sealed thing in a world outside it. The clock turns out to need the sky to stay right.",
-   "evidence": "On each of the three days the lowest temperature should have come at waking and the highest in the late afternoon or evening, in the same shape each day. People kept away from daylight keep the same shape but drift later every day."
+   "evidence": "On each of the three days the lowest temperature should have come at waking. The highest should have come in the late afternoon or evening, in the same shape each day. People kept away from daylight keep the same shape but drift later every day."
   },
   "three": {
    "who_am_i": "You are not the same at dawn as at dusk. Your temperature, your speed and your mood ride a curve that your cells keep and the Sun corrects. So part of what makes you 'you' at any hour is where the Earth has turned to.",
    "what_is_life": "Every living being who has been tested keeps time, from a bacterium in a pond to a bamboo forest. Being alive on a spinning planet seems to mean carrying a small copy of that spin inside. Life does not only sit in time. Life keeps time.",
    "what_is_this_world": "The day, the tide, the month and the year are movements of the Earth and Moon. Living beings have taken those movements inside themselves and built bodies, flowerings and journeys on them. The sky's rhythms and life's rhythms are one set of rhythms, seen at different sizes."
   },
-  "thread": "This lesson started with a guess at the time and ended with the question of what time is. In between, one thing kept showing up. A living being's rhythm is never fully their own. The flower's hour is set by the moth's, the moth's by the dusk, and the dusk by the turning Earth. Your own clock is finished each morning by the Sun. Seen this way, a body is less like a sealed box and more like a place where the world's rhythms meet. Consciousness is the ground from which the turning Earth and the timekeeping cell both arise, and the daily meeting of light and eye is one place where that can be noticed. Many scientists would say the clock is chemistry shaped by evolution and needs no more, and their view is given below.",
+  "thread": "This lesson started with a guess at the time and ended with the question of what time is. In between, one thing kept showing up. A living being's rhythm is never fully their own. The flower's hour is set by the moth's, the moth's by the dusk, and the dusk by the turning Earth. Your own clock is finished each morning by the Sun. Seen this way, a body is less like a sealed box and closer to a place where the world's rhythms meet. Consciousness is the ground from which the turning Earth and the timekeeping cell both arise. The daily meeting of light and eye is one place where that can be noticed. Many scientists would say the clock is chemistry shaped by evolution and needs no more, and their view is given below.",
   "teachings": [
    {
     "source": "Tirukkural, chapter 49 ('Knowing the fitting time'), kural 481, by Tiruvalluvar",
@@ -608,7 +614,7 @@
   ],
   "other_view": {
    "who": "Most biologists who study clocks, holding a physicalist view",
-   "view": "The clock is a piece of chemistry that evolution favoured because it helped beings get ready for dawn. It links us to the Sun in the plain sense that light resets it. On this view nothing more is meant by it, and to speak of the world's rhythms 'meeting' in a body is a pleasant picture and no part of the science."
+   "view": "The clock is a piece of chemistry that evolution favoured because it helped beings get ready for dawn. It links us to the Sun in the plain sense that light resets it. On this view nothing more is meant by it. To speak of the world's rhythms 'meeting' in a body is a pleasant picture and no part of the science."
   },
   "practice": {
    "title": "One minute, kept from inside",
@@ -1038,6 +1044,30 @@
    "meaning": "A tool for measuring temperature.",
    "example": "A digital fever thermometer shows your body's temperature in degrees Celsius.",
    "art": "A digital thermometer under an arm."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The pull that magnets have on iron and on each other. The Earth has a weak magnetic field of its own.",
+   "example": "A compass needle points north because of the Earth's magnetism.",
+   "art": "A compass beside a magnet."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A person who leads an orchestra and keeps all the players together.",
+   "example": "The brain's clock keeps the body's clocks together, as a conductor keeps a band together.",
+   "art": "A conductor with a baton."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that scientists count to follow how things heat, move and glow. Science has no final answer to what energy is.",
+   "example": "Cells need a source of energy to keep a clock running.",
+   "art": "A sun and a cell with an arrow between."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change in the kinds of living beings over many generations.",
+   "example": "Inner clocks may have arisen more than once in the long history of evolution.",
+   "art": "A family tree of living beings."
   }
  ],
  "games": [
@@ -1046,7 +1076,7 @@
    "title": "Whose Hour Is It? A card game about who is awake when",
    "mins": 25,
    "players": "1 to 4 players. A parent and a child are enough. Alone, try to score at least 6 of 8.",
-   "context": "In this card game, you match beings and people to the hour of the day when they are active. It shows how living beings and people share one place by using different hours.",
+   "context": "In this card game, you match beings and people to the hour of the day when they are active. Close calls are worth arguing about.",
    "setup": [
     {
      "art": "A table with a pile of being cards, a row of eight time cards and four sector signs: Dawn, Day, Dusk and Night.",
@@ -1079,7 +1109,7 @@
        "b": "Active in: Day"
       },
       {
-       "f": "A tamarind tree has all of its leaves open.",
+       "f": "A tamarind tree has all the small leaves open.",
        "b": "Active in: Day"
       },
       {
@@ -1245,7 +1275,7 @@
    "days": 3,
    "question": "Does your body change in the same way over each of three days: your temperature, your quickness and your sleepiness? And does the pattern repeat?",
    "predict": "Guess at what time of day you will be hottest and quickest, and at what time you will be slowest. Say why you think so.",
-   "fair_test": "You take the same three readings at the same four times each day for three days: on waking, at midday, at about 5 in the evening and just before bed. Each time you sit quietly for five minutes first. The temperature is always taken in the same place on the body, at least 15 minutes after food or drink. The ruler drop is always done by the same helper and caught five times, and the five distances are averaged. The sleepiness score always uses the same 1 to 5 scale.",
+   "fair_test": "You take the same three readings at the same four times each day for three days. The times are on waking, at midday, at about 5 in the evening and just before bed. Each time you sit quietly for five minutes first. The temperature is always taken in the same place on the body, at least 15 minutes after food or drink. The ruler drop is always done by the same helper and caught five times, and the five distances are averaged. The sleepiness score always uses the same 1 to 5 scale.",
    "results_table": [
     "Day and time",
     "Temperature (degrees Celsius)",
@@ -1306,7 +1336,7 @@
      "what": "After the last reading, draw the charts and read them."
     }
    ],
-   "context": "In this experiment you measure your own body four times a day for three days. You look for a daily rise and fall that you did nothing to cause, and you learn what three days of a journal can and cannot show.",
+   "context": "In this experiment you measure your own body four times a day for three days. You look for a daily rise and fall that you did nothing to cause. You learn what three days of a journal can and cannot show.",
    "setup": [
     {
      "art": "A child sitting quietly with a digital thermometer under an arm and a clock on the table.",
@@ -1453,7 +1483,7 @@
     {
      "id": "a1s3",
      "mins": 8,
-     "do": "On the strip, write these in order, with their periods: a heartbeat, a breath, a high tide (about 12 hours 25 minutes), a day, a Moon month (about 29 and a half days), a year. Mark which of them come from the sky, and which from inside you.",
+     "do": "On the strip, write these in order, with their periods. They are a heartbeat, a breath, a high tide (about 12 hours 25 minutes), a day, a Moon month (about 29 and a half days) and a year. Mark which come from the sky, and which from inside you.",
      "say": "Which rhythms come from the Earth and Moon? Which come from your body? How many times does your heart beat in one day?",
      "kid": "Write the six rhythms on the strip in order. Mark the ones from the sky.",
      "adult": false,
@@ -1507,10 +1537,10 @@
      "id": "a2s1",
      "mins": 8,
      "do": "Look and listen from a window, a balcony or a doorway for five minutes at four times: at dawn, at midday, at dusk and at night. At night, stay indoors or with a grown-up, and use a window. Write what you see or hear and the time each time. Never look at the Sun.",
-     "say": "Who is awake now? Which birds, insects, animals and people can you see or hear?",
+     "say": "Who is awake now? Which birds, insects, other animals and people can you see or hear?",
      "kid": "Look and listen for five minutes. Write what you find and the time.",
      "adult": false,
-     "parent": "Stay indoors at night or go out with a grown-up. A crow, a myna, a pigeon, a cat, a dog, a moth by a lamp, a bat, a baker, a milk vendor and a night guard may all show up. Do not go near strange animals.",
+     "parent": "Stay indoors at night or go out with a grown-up. You may see a crow, a myna, a pigeon, a cat, a dog, a moth by a lamp, a bat, a baker, a milk vendor or a night guard. Do not go near strange animals.",
      "wait": "Do the four looks across the day and evening"
     },
     {
@@ -1538,7 +1568,7 @@
    "title": "Jet-lag sums: how long does the body take to catch up?",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you work out how long the body takes to settle after a long flight, using the rule that the clock shifts by about an hour a day. It shows what happens when the body's clock and the clock on the wall disagree.",
+   "context": "In this activity you work out how long the body takes to settle after a long flight. The rule is that the clock shifts by about an hour a day. It shows what happens when the body's clock and the clock on the wall disagree.",
    "materials": [
     {
      "item": "paper and a pencil",
@@ -1571,7 +1601,7 @@
     {
      "id": "a3s1",
      "mins": 7,
-     "do": "Say that when it is noon in Chennai it is 6.30 in the morning in London and 1.30 in the middle of the night in New York, in the northern winter. Ask your child to work out the hour differences: 5.5 hours for London and 10.5 for New York.",
+     "do": "In the northern winter, when it is noon in Chennai it is 6.30 in the morning in London. It is 1.30 in the middle of the night in New York. Ask your child to work out the hour differences: 5.5 hours for London and 10.5 for New York.",
      "say": "If you flew from Chennai to London, your body would still think it was Chennai time. What time would it think it was when the London clocks say noon?",
      "kid": "Work out the time difference for London and New York.",
      "adult": false,
@@ -1584,12 +1614,12 @@
      "say": "If the body shifts one hour a day, how many days to catch up for each journey?",
      "kid": "Divide the hours of difference by 1 each day to get the days.",
      "adult": false,
-     "parent": "Flying east is usually harder than flying west, because the inner clock runs a little long and finds it easier to stretch a day than to shorten one."
+     "parent": "Many travellers find flying east harder than flying west. The inner clock finds a longer day easier than a shorter one."
     },
     {
      "id": "a3s3",
      "mins": 5,
-     "do": "Say that people who work nights live with a mismatch of this kind for years. Ask your child what could help a night worker, such as a dark room for day sleep, bright light during the shift and regular meal times. Say that nobody is lazy for finding night work hard.",
+     "do": "Say that people who work nights live with a mismatch of this kind for years. Ask your child what could help a night worker. Ideas are a dark room for day sleep, bright light during the shift and regular meals. Say that nobody is lazy for finding night work hard.",
      "say": "A night nurse is cold and slow at four in the morning. How could others help her?",
      "kid": "Say how people could help a night worker.",
      "adult": false,
@@ -1762,7 +1792,7 @@
     {
      "id": "ch1s1",
      "mins": 10,
-     "do": "A grown-up makes one tiny hole in the side of the bottle, about 1 centimetre above the base, with a pin or a thin nail. Cover the hole with a piece of tape. Draw a line near the top of the bottle with a marker. Stand the bottle on a tray.",
+     "do": "A grown-up makes one tiny hole in the side of the bottle, about 1 centimetre above the base. Use a pin or a thin nail. Cover the hole with a piece of tape. Draw a line near the top of the bottle with a marker. Stand the bottle on a tray.",
      "say": "A clock needs a steady rhythm. What would a steady stream of water give us?",
      "kid": "A grown-up makes a tiny hole. Cover it with tape. Draw a top line.",
      "adult": true,
@@ -1950,8 +1980,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw one page of a nature journal for a tree. Show the four things at the top, a drawing, a number and a question.",
-     "a": "A page with the date, time, place and weather at the top, a drawing of the tree, a number such as flowers counted, and a question such as 'Why do the moths come at dusk?'",
+     "p": "Draw a journal page for a tree. Show the four top details, a drawing, a number and a question.",
+     "a": "A page with the date, time, place and weather at the top. It has a drawing of the tree, a number such as flowers counted, and a question such as 'Why do the moths come at dusk?'",
      "why": "A journal page is useful when someone else could compare it with another page.",
      "outcome": 5
     },
@@ -1985,7 +2015,7 @@
      "p": "Why is the length of the night a better sign of the season than the temperature?",
      "opts": [
       "The night's length on a date is the same every year",
-      "Plants cannot feel heat",
+      "Plants ignore the seasons",
       "Nights are always warm",
       "Temperature never changes"
      ],
@@ -2139,7 +2169,7 @@
       "A Moon month",
       "A year"
      ],
-     "why": "A beat is under a second, a breath a few seconds, a tide about 12 and a half hours, a day 24 hours, a Moon month about 29 and a half days, and a year about 365 days.",
+     "why": "A beat is under a second and a breath a few seconds. A tide is about 12 and a half hours and a day 24 hours. A Moon month is about 29 and a half days, and a year about 365 days.",
      "outcome": 0
     },
     {
@@ -2276,7 +2306,7 @@
     },
     {
      "t": "write",
-     "p": "A night nurse is cold and slow at four in the morning. Explain this kindly using the body's daily curve, and say one thing that could help.",
+     "p": "A night nurse is cold and slow at four in the morning. Explain kindly, using the daily curve. Say one thing that could help.",
      "lines": 3,
      "a": "At that hour the body temperature and alertness are near their daily lowest, so this is natural and not laziness. Bright light during the shift, a dark room for day sleep and regular meals can help.",
      "why": "A strong answer is kind and uses the daily curve.",
@@ -2564,7 +2594,7 @@
  "applications": [
   "Doctors time some medicines to the hour when the body uses them best. This is called chronotherapy. Ask a pharmacist if any medicine has a time of day on its label, and notice why.",
   "Growers near Hosur and Bengaluru light chrysanthemum fields at night to hold back the flowering until the market needs the flowers. Look for chrysanthemum garlands in a festival week, and notice when they are most sold.",
-  "SeasonWatch, in India, asks schoolchildren and volunteers to note the leaves, flowers and fruit of a chosen tree each week. Look at a tree near you and notice its stage.",
+  "SeasonWatch, in India, asks schoolchildren and volunteers to note the leaves, flowers and fruit of a chosen tree each week. Look at a tree near you and note which stage the tree is at.",
   "Fishers on India's coasts plan their trips by the tide and the phase of the Moon. Look at a tide table or ask a fisher what the Moon tells them.",
   "Hospitals and factories that run all night plan shifts, bright light and sleeping rooms with the body clock in mind. Notice the nurses, guards and bus drivers who work at night, and think what would help them.",
   "Farmers use sowing and harvest calendars built from the rains and the signs of the season, such as Pongal and Onam. Notice a festival near you and the crop that it marks.",

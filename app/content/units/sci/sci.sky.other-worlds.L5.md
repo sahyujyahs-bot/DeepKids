@@ -303,7 +303,7 @@ Follow a single atom of carbon. It is in the air, then in a raindrop, then in a 
 
 The dal had been on the stove for an hour, and it was still hard.
 
-Kayal poked a grain with the spoon and frowned. She was ten, from Nagapattinam on the Tamil coast, and she had come to Leh for a week with her school's science club. At home, dal took twenty-five minutes. She had offered to cook dinner for the guesthouse to show that she could. Now eleven people were waiting, and the dal sat in its open pot, bubbling hard and doing nothing.
+Kayal poked a grain with the spoon and frowned. She was ten, from Nagapattinam on the Tamil coast, and she had come to Leh for a week with her school's science club. At home, dal took twenty-five minutes. Now eleven people were waiting, and the dal sat in its open pot, bubbling hard and doing nothing.
 
 'It is boiling,' she said. 'Look at it. It has been boiling the whole time.'
 
@@ -313,13 +313,13 @@ Dolma came in from the yard with a bucket and took in the scene at a glance. She
 
 She took a pressure cooker from the shelf, tipped the dal in, locked the lid and set the weight on top. 'This pot keeps its steam. The steam presses on the water, and the water gets hotter before it can boil. A hundred and twenty.'
 
-Kayal sat down on an upturned crate. In her bag was a notebook, and in the notebook was a table she had copied the night before. She pulled it out. 'Mars. Air pressure less than one hundredth of ours. Venus. Ninety-two times ours.' She looked at the open pot, still steaming on the back burner. 'That one is Mars. No lid. Everything it has goes out of the top. It will boil dry and never cook anything.'
+Kayal sat down on an upturned crate. She pulled out her notebook, with a table she had copied the night before. 'Mars. Air pressure less than one hundredth of ours. Venus. Ninety-two times ours.' She looked at the open pot, still steaming on the back burner. 'That one is Mars. No lid. Everything it has goes out of the top. It will boil dry and never cook anything.'
 
 'What is Venus?' asked Stanzin.
 
 'A cooker with the weight welded on,' said Kayal. 'And the flame on high. Nothing gets out. It just gets hotter.'
 
-'That one explodes,' said Dolma. 'I have seen it happen. The ceiling in my mother's kitchen had dal on it for a year.'
+'That one explodes,' said Dolma. 'The ceiling in my mother's kitchen had dal on it for a year.'
 
 The cooker on the stove began to tremble. Then the weight lifted, and a jet of steam shot out with a shriek. Stanzin put his hands over his ears. The weight dropped back, and the kitchen was quiet.
 
@@ -327,7 +327,7 @@ Kayal stared at it. 'And that is the Earth.'
 
 'Why?' said Dolma.
 
-'Because it does that. It gets too hot inside, so it lets a little out, and then it closes again. Our teacher said the Earth has something like it. When the Earth heats up, there is more rain, and rain washes the heat-trapping gas out of the air into the rocks. Then it cools. When it cools too much, volcanoes put the gas back.' She watched the weight. 'It keeps itself in between.'
+'Because it does that. It gets too hot inside, so it lets a little out, and then it closes again. When the Earth heats up, there is more rain, and rain washes the heat-trapping gas out of the air into the rocks. Then it cools. When it cools too much, volcanoes put the gas back.' She watched the weight. 'It keeps itself in between.'
 
 The cooker shrieked again. Dolma turned the flame down a little, without looking, the way a person scratches an ear.
 
@@ -335,7 +335,7 @@ The cooker shrieked again. Dolma turned the flame down a little, without looking
 
 Kayal checked her notebook. 'Lakhs of years.'
 
-'Hm.' Dolma wiped her hands. 'When I was his age, the ice above our village came down to the big rock. Now it stops far above. In spring the stream is late, and the barley waits. So in winter we lead water down pipes and let it freeze into a tall cone, taller than this house, and it melts slowly when we need it. Nobody told us to wait lakhs of years.'
+'Hm.' 'When I was his age, the ice above our village came down to the big rock. Now it stops far above. In spring the stream is late, and the barley waits. So in winter we lead water down pipes and let it freeze into a tall cone, taller than this house, and it melts slowly when we need it. Nobody told us to wait lakhs of years.'
 
 'The whistle is too slow,' said Kayal.
 

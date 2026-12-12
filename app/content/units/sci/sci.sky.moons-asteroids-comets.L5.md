@@ -304,19 +304,19 @@ An asteroid is a leftover piece of the cloud that made the Earth. When one falls
 ## Story: The Lake That Fell from the Sky
 *A made-up story set at Lonar Lake in Buldhana district, Maharashtra, which is real. Sharvari, Imran, Sunita tai and Dr. Anjali are imagined. What is real: the crater is about 1.8 kilometres wide and lies in Deccan lava, its water is salty and alkaline, communities of microbes live in it, the lake turned pink for a time in June 2020, and scientists found glass and shocked minerals there that only an impact makes. The story of the demon Lonasura is a local tradition, and the old Daitya Sudan temple stands in Lonar town. What it is like to be a microbe in the lake is not known to anyone.*
 
-The path went down through teak and custard-apple trees, and the lake came up between the trunks a piece at a time. It was round. Sharvari had seen ponds and tanks and one reservoir, and none of them had been round like a plate.
+The path went down through teak and custard-apple trees, and the lake came up between the trunks a piece at a time. It was round. Sharvari had seen ponds and tanks, and none of them had been round like a plate.
 
-She was ten, and she had come with her class from Aurangabad. Imran, who sat next to her in school, was counting steps aloud and had reached four hundred. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.
+She was ten, and she had come with her class from Aurangabad. Imran, her classmate, walked beside her counting steps. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.
 
 'Why is it so round?' asked Sharvari.
 
-'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water. The water is salty because of the demon's blood. The temple in town is named for that day.'
+'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water. The water is salty because of the demon's blood.'
 
 'Is that true?' asked Imran.
 
 'It is what was told,' said Sunita tai. 'Somebody long ago looked at this hole and understood one thing correctly. It was not dug and it did not grow. Something struck it from above.'
 
-Dr. Anjali crouched and picked up a grey stone with holes like a sponge. 'This is lava. Every hill you crossed today is lava, older than the Himalayas. It poured out six and a half crore years ago, around the time the great dinosaurs ended. For a long time geologists said this lake must be a volcano's mouth. It was a reasonable guess. It is a hole in a land made by volcanoes.'
+Dr. Anjali crouched and picked up a grey stone with holes like a sponge. 'This is lava. Every hill you crossed today is lava. It poured out six and a half crore years ago, around the time the great dinosaurs ended. For a long time geologists said this lake must be a volcano's mouth. It was a reasonable guess. It is a hole in a land made by volcanoes.'
 
 'But it was wrong,' said Sharvari.
 
@@ -330,15 +330,15 @@ Imran looked at Sunita tai. 'So your grandmother was wrong.'
 
 'Was she?' said Sunita tai. 'She said something came from the sky and struck the Earth here, and that the lake is what was left. Madam says the same. They differ about who did the throwing.'
 
-Dr. Anjali laughed. 'They differ about more than that. But I will give her grandmother this. She was nearer than the geologists who said volcano.'
+Dr. Anjali laughed. 'But I will give her grandmother this. She was nearer than the geologists who said volcano.'
 
 They reached the shore. The water was green and smelt a little of eggs, and the mud at the edge was crusted white.
 
-'Do not drink it,' said Sunita tai. 'It is saltier than you would like, and soapy. Fish from the river cannot live in the water.'
+'Do not drink it,' said Sunita tai. 'It is salty and soapy. Fish from the river cannot live in the water.'
 
 'So it is dead?' asked Imran.
 
-'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in very few other places. One summer, when the water was low and saltier than usual, a different kind grew, and the whole lake turned pink for some weeks. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'
+'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in very few other places. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'
 
 Sharvari looked across the round water at the far rim. On the worst day this place had ever had, every living being here had been burnt away. And the same day had made a home that nothing else could have made.
 

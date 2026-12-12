@@ -702,7 +702,1079 @@
    "'About four hundred crore years' for the age of life's chain of copies"
   ],
   "flashcard_words": [
-   "mutation", "DNA", "base", "sequence", "substitution", "deletion", "insertion", "chromosome", "codon", "copying slip", "DNA polymerase", "DNA damage", "mutagen", "ultraviolet light", "DNA repair", "enzyme", "ligase", "double-strand break", "gene editing", "body cell", "egg and sperm cells", "inherited", "neutral mutation", "gene", "protein", "amino acid", "haemoglobin", "sickle cell disease", "malaria", "thalassaemia", "genetic condition", "disability", "cancer", "p53", "beneficial mutation", "antibiotic", "evolution", "natural selection", "random", "gene duplication", "jumping gene", "virus", "RNA", "variant", "vaccine", "molecular clock", "landrace", "off-type", "mutation breeding", "radiation", "reference genome", "genome"
+   "mutation",
+   "DNA",
+   "base",
+   "sequence",
+   "substitution",
+   "deletion",
+   "insertion",
+   "chromosome",
+   "codon",
+   "copying slip",
+   "DNA polymerase",
+   "DNA damage",
+   "mutagen",
+   "ultraviolet light",
+   "DNA repair",
+   "enzyme",
+   "ligase",
+   "double-strand break",
+   "gene editing",
+   "body cell",
+   "egg and sperm cells",
+   "inherited",
+   "neutral mutation",
+   "gene",
+   "protein",
+   "amino acid",
+   "haemoglobin",
+   "sickle cell disease",
+   "malaria",
+   "thalassaemia",
+   "genetic condition",
+   "disability",
+   "cancer",
+   "p53",
+   "beneficial mutation",
+   "antibiotic",
+   "evolution",
+   "natural selection",
+   "random",
+   "gene duplication",
+   "jumping gene",
+   "virus",
+   "RNA",
+   "variant",
+   "vaccine",
+   "molecular clock",
+   "landrace",
+   "off-type",
+   "mutation breeding",
+   "radiation",
+   "reference genome",
+   "genome"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Mutation",
+   "meaning": "A lasting change in the order of the letters of DNA, passed on when the DNA is copied. The word says nothing about good or bad.",
+   "example": "Every living being, from a crow to a tulsi plant, carries mutations.",
+   "art": "Two rows of DNA letters, identical except for one letter in a different colour."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A very long molecule in every cell that carries the instructions for building and running a living being. It is a twisted ladder of four kinds of base.",
+   "example": "A human cell holds about two metres of DNA.",
+   "art": "A twisted ladder with four coloured rungs."
+  },
+  {
+   "term": "Base",
+   "meaning": "One of the four kinds of letter in DNA: A, T, G and C. In RNA the letters are A, U, G and C.",
+   "example": "The rung of a DNA ladder is a pair of bases.",
+   "art": "Four coloured shapes labelled A, T, G and C."
+  },
+  {
+   "term": "Sequence",
+   "meaning": "The order of letters along a strand of DNA or RNA.",
+   "example": "The sequence GAG becomes GTG when one base is swapped.",
+   "art": "A row of coloured letters with a bracket under it."
+  },
+  {
+   "term": "Substitution",
+   "meaning": "A change in which one base is swapped for another.",
+   "example": "A swap of A for T in one gene is the sickle cell change.",
+   "art": "One letter in a row circled in red with an arrow to another letter."
+  },
+  {
+   "term": "Deletion",
+   "meaning": "A change in which one or more bases are lost.",
+   "example": "Losing one letter from a gene's middle changes every codon after it.",
+   "art": "A row of letters with one letter crossed out."
+  },
+  {
+   "term": "Insertion",
+   "meaning": "A change in which one or more bases are added.",
+   "example": "Adding one letter to a gene's middle changes every codon after it.",
+   "art": "A row of letters with a new letter written in a gap."
+  },
+  {
+   "term": "Chromosome",
+   "meaning": "One long DNA molecule wound round proteins into a compact package. A human cell has 46.",
+   "example": "Most people have two copies of chromosome 21, and people with Down syndrome have three.",
+   "art": "An X-shaped chromosome with a thread of DNA unwound from it."
+  },
+  {
+   "term": "Codon",
+   "meaning": "A group of three RNA letters that stands for one amino acid, or for stop.",
+   "example": "GCU is a codon that means alanine.",
+   "art": "A strip of letters with brackets under each group of three."
+  },
+  {
+   "term": "Copying slip",
+   "meaning": "A place where the copy of DNA differs from the DNA copied. A slip is a plain fact about the copy, and it does not say that anyone did wrong.",
+   "example": "About one base in a lakh goes in wrong before checking.",
+   "art": "A strip copied from another, with one letter circled where they differ."
+  },
+  {
+   "term": "DNA polymerase",
+   "meaning": "The enzyme who builds a new DNA strand by adding one letter at a time. The enzyme also checks each new letter.",
+   "example": "A human DNA polymerase adds about 50 letters each second.",
+   "art": "An enzyme sliding along a strand with a new strand behind."
+  },
+  {
+   "term": "DNA damage",
+   "meaning": "A chemical change to a base or a break in a strand. It happens thousands of times a day in every cell.",
+   "example": "Sunlight can join two neighbouring T bases in a skin cell.",
+   "art": "A DNA ladder with small sparks on two rungs."
+  },
+  {
+   "term": "Mutagen",
+   "meaning": "Anything that raises the rate of mutation, such as ultraviolet light, X-rays, tobacco smoke or some chemicals.",
+   "example": "Tobacco smoke holds many mutagens.",
+   "art": "A DNA ladder with a sun, smoke and an X-ray symbol around it."
+  },
+  {
+   "term": "Ultraviolet light",
+   "meaning": "Light from the Sun that we cannot see and that can damage the DNA of skin cells.",
+   "example": "Strong midday sun has more ultraviolet light than the early morning sun.",
+   "art": "The Sun with wavy invisible rays shown as dotted lines."
+  },
+  {
+   "term": "DNA repair",
+   "meaning": "The work of enzymes who find damaged or wrongly paired bases, remove them and rebuild the stretch by reading the other strand.",
+   "example": "A weaver mends a torn sari border by following the unbroken pattern beside it.",
+   "art": "An enzyme cutting out a damaged piece and another filling the gap."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A molecule made by a living cell who speeds up one chemical change and is not used up.",
+   "example": "DNA polymerase and ligase are enzymes.",
+   "art": "A folded shape with a pocket cutting a chain."
+  },
+  {
+   "term": "Ligase",
+   "meaning": "The enzyme who seals a gap in a DNA strand by joining the ends.",
+   "example": "After repair, ligase closes the last gap.",
+   "art": "A small enzyme joining two pieces end to end."
+  },
+  {
+   "term": "Double-strand break",
+   "meaning": "A cut through both strands of the DNA at the same place. It is the hardest kind of damage to repair.",
+   "example": "A cell may mend a double-strand break by using an identical copy nearby as a guide.",
+   "art": "A DNA ladder broken in two with a gap between the halves."
+  },
+  {
+   "term": "Gene editing",
+   "meaning": "Changing DNA at a chosen place. Changes in body cells affect one person. Changes in eggs, sperm or early embryos would be inherited.",
+   "example": "In 2023 the first gene-editing medicine was approved, for sickle cell disease.",
+   "art": "A pair of scissors guided to one spot on a DNA ladder."
+  },
+  {
+   "term": "Body cell",
+   "meaning": "Any cell of a body except the ones that become eggs or sperm. A mutation in a body cell stays in that body.",
+   "example": "A skin cell is a body cell.",
+   "art": "A body outline with one small patch of different cells on an arm."
+  },
+  {
+   "term": "Egg and sperm cells",
+   "meaning": "The cells that join to start a new being. A mutation in one of these can be passed on to the next generation.",
+   "example": "A mutation in a cell that becomes an egg may be in every cell of the child.",
+   "art": "An egg and a sperm cell side by side with a small DNA ladder in each."
+  },
+  {
+   "term": "Inherited",
+   "meaning": "Passed from the cells of one generation to the next, in the egg or sperm, or in the seed, pollen or spore.",
+   "example": "The colour of a flower is inherited through its seeds.",
+   "art": "A plant with a seed and a seedling that looks like it."
+  },
+  {
+   "term": "Neutral mutation",
+   "meaning": "A mutation that makes no difference to how well a being lives or has young. Most mutations are neutral or nearly so.",
+   "example": "A change from GCU to GCC still gives the amino acid alanine.",
+   "art": "A strip of DNA mostly shaded grey with a few small changes on the grey."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that carries the information for one protein or one working RNA.",
+   "example": "A human cell has about 20,000 genes for proteins.",
+   "art": "A short bright stretch marked on a long strand."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long chain of amino acids, folded into one exact shape. Proteins do most of the work in a cell.",
+   "example": "Haemoglobin is a protein that carries oxygen in red blood cells.",
+   "art": "A bead chain folded into a ball."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "One of twenty kinds of small piece that are joined in a chain to make a protein.",
+   "example": "Dal, milk and eggs give you amino acids.",
+   "art": "Coloured beads on a thread."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "The protein in red blood cells that carries oxygen from the lungs to every part of the body.",
+   "example": "Haemoglobin is what makes blood red.",
+   "art": "A round red cell with small oxygen dots on a folded protein."
+  },
+  {
+   "term": "Sickle cell disease",
+   "meaning": "A condition in which a person has two changed copies of the haemoglobin gene. Red cells can stiffen into a curved shape and block small blood vessels, which brings pain and tiredness and needs lifelong care.",
+   "example": "In India the sickle cell change is common among many Adivasi communities of central India and the Nilgiris.",
+   "art": "Round red blood cells and a few curved ones in a small blood vessel."
+  },
+  {
+   "term": "Malaria",
+   "meaning": "An illness caused by a tiny living being carried by mosquitoes. It can be deadly, especially for children.",
+   "example": "A person with one changed copy of the sickle cell gene is much less likely to die of malaria.",
+   "art": "A mosquito above a person's arm with tiny dots in the blood."
+  },
+  {
+   "term": "Thalassaemia",
+   "meaning": "A condition in which the body makes too little haemoglobin. About 3 or 4 people in 100 in India carry one changed copy and are well.",
+   "example": "A child with two changed copies needs regular treatment, such as blood transfusions.",
+   "art": "A blood drop with a smaller number of red cells."
+  },
+  {
+   "term": "Genetic condition",
+   "meaning": "A way a body works differently because of a change in DNA. Some bring illness or pain and need medical care. A condition is something a person has, and not what a person is.",
+   "example": "Haemophilia is a genetic condition in which the blood is slow to clot.",
+   "art": "A child and a doctor talking side by side, with a small DNA ladder between them."
+  },
+  {
+   "term": "Disability",
+   "meaning": "A difference in how a body or mind works that, together with barriers in the world around, can make some things hard. The medical model looks at the body and the social model looks at the barriers.",
+   "example": "A child using a wheelchair can enter a school with a ramp and cannot enter a school with steps.",
+   "art": "A school entrance with steps on one side and a ramp on the other."
+  },
+  {
+   "term": "Cancer",
+   "meaning": "A group of illnesses in which a body's own cells divide without the usual limits. It usually needs several changes in the same line of cells, which takes many years.",
+   "example": "Many cancers can be treated, especially when found early.",
+   "art": "A row of cells with one cell passing through three small gates."
+  },
+  {
+   "term": "p53",
+   "meaning": "A protein who senses damaged DNA, halts cell division while repair is done, and tells a badly damaged cell to stop. Elephants have about twenty copies of her gene.",
+   "example": "p53 is one of the safeguards that cells use against cancer.",
+   "art": "A guard-like shape standing at a gate in a row of cells."
+  },
+  {
+   "term": "Beneficial mutation",
+   "meaning": "A mutation that helps a being live or have young in the place where they live. The same change may do nothing, or harm, in another place.",
+   "example": "Many Tibetan and Sherpa people carry a version of a gene that helps them cope with thin mountain air.",
+   "art": "A mountain village with a small DNA mark above it."
+  },
+  {
+   "term": "Antibiotic",
+   "meaning": "A medicine that kills bacteria or stops them from growing. Bacteria who carry a protecting mutation can survive an antibiotic.",
+   "example": "Misusing antibiotics lets resistant bacteria multiply.",
+   "art": "A dish with a clear ring around a tablet and a few survivors inside the ring."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change of living beings over many generations, as inherited differences are sorted by the places in which beings live.",
+   "example": "The many kinds of rice are the result of mutation and selection by farmers over thousands of years.",
+   "art": "A tree of life branching into crow, neem tree and child."
+  },
+  {
+   "term": "Natural selection",
+   "meaning": "The sorting of beings by their surroundings: those whose inherited differences suit the place leave more young.",
+   "example": "Bacteria who survive an antibiotic leave more young than those who do not.",
+   "art": "Many dishes of bacteria with different numbers of survivors."
+  },
+  {
+   "term": "Random",
+   "meaning": "In the study of mutation, not more likely to happen because it would be useful. It does not mean that every base is equally likely to change.",
+   "example": "A flood does not make a rice plant mutate to survive floods.",
+   "art": "A strip of DNA with dots for mutations spread unevenly."
+  },
+  {
+   "term": "Gene duplication",
+   "meaning": "A mutation that leaves a being with an extra copy of a gene. One copy keeps the old job and the other is free to change.",
+   "example": "Our red-green colour sight arose from a copied gene.",
+   "art": "One bar copied into two, and one of them striped."
+  },
+  {
+   "term": "Jumping gene",
+   "meaning": "A stretch of DNA that can move, or be copied, to a new place in the genome. Barbara McClintock found them in maize.",
+   "example": "Streaks on some flowers come from jumping genes moving in and out of colour genes.",
+   "art": "A maize cob with speckled kernels and a piece of DNA hopping."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of DNA or RNA inside a protein coat, who can be copied only inside a living cell.",
+   "example": "The influenza virus carries RNA.",
+   "art": "A small round shape with spikes."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A molecule like DNA, usually a single strand. Some viruses keep their instructions in RNA.",
+   "example": "RNA viruses change fast because the enzymes who copy them do little checking.",
+   "art": "A single wavy strand of letters."
+  },
+  {
+   "term": "Variant",
+   "meaning": "A form of a virus, a gene or a being that differs from others by one or more mutations.",
+   "example": "INSACOG laboratories read virus genomes in India to find new variants.",
+   "art": "Several slightly different virus shapes in a family tree."
+  },
+  {
+   "term": "Vaccine",
+   "meaning": "A medicine that teaches the body's defences to recognise a germ before the germ arrives.",
+   "example": "The influenza vaccine is redesigned each year because the virus changes.",
+   "art": "A small syringe beside a virus drawing."
+  },
+  {
+   "term": "Molecular clock",
+   "meaning": "The idea that neutral mutations build up at a roughly steady rate, so the number of differences between two beings' DNA shows how long ago they shared an ancestor.",
+   "example": "Sarich and Wilson used it in 1967 to estimate when humans and chimpanzees parted.",
+   "art": "A tree of animals with tick marks along each branch and a clock beside it."
+  },
+  {
+   "term": "Landrace",
+   "meaning": "A crop variety developed over many generations by farmers who chose and saved seed from plants with differences they valued.",
+   "example": "Pokkali of Kerala is a landrace of rice that grows in salty water.",
+   "art": "A farmer holding up rice panicles of different colours."
+  },
+  {
+   "term": "Off-type",
+   "meaning": "A plant that differs from the type of the variety in a seed field. A seed company pulls out off-types, and a seed keeper may save one.",
+   "example": "An odd tall plant with a purple stem in a field of green plants is an off-type.",
+   "art": "One tall purple-stemmed plant among rows of green ones."
+  },
+  {
+   "term": "Mutation breeding",
+   "meaning": "Treating seeds with radiation or chemicals to raise the number of mutations, growing them, and choosing any plants with a useful change.",
+   "example": "The Bhabha Atomic Research Centre in Mumbai has released about seventy crop varieties made this way.",
+   "art": "A tray of seeds under a lamp, then a field with one plant circled."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Energy that travels through space or matter, such as light, X-rays and gamma rays. Strong forms can damage DNA.",
+   "example": "A hospital keeps X-ray doses small.",
+   "art": "A lamp with rays passing through a seed."
+  },
+  {
+   "term": "Reference genome",
+   "meaning": "One agreed sequence that scientists compare others against. It is a convenience, and it is not the normal or the best sequence.",
+   "example": "A person's DNA differs from the reference at about 40 to 50 lakh places.",
+   "art": "Many slightly different DNA strips fanned out, with no one on top."
+  },
+  {
+   "term": "Genome",
+   "meaning": "One complete set of a living being's DNA.",
+   "example": "The human genome is about 300 crore base pairs.",
+   "art": "A long bar drawn as a rolled-up thread."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Copy of a Copy Test: do slips pile up, and how much does checking help?",
+   "mins": 84,
+   "days": 2,
+   "question": "If each copy is made from the copy before, do slips pile up along the chain, and does checking after each copy keep the strip nearer to the first one?",
+   "predict": "Before you start, guess how many letters of the sixth strip in each chain will differ from the starting strip. Say why you think so.",
+   "fair_test": "Both chains start from the same strip and have six copies, and every copy is made in 45 seconds, by the same child, with the same pencil. The only thing that differs is the checking. In chain 1, nobody checks. In chain 2, after each copy the child has 30 seconds to compare the new strip with the strip it was copied from, letter by letter, and to correct any difference. The test is done twice, on two days with two different starting strips, because one try can be a fluke. This is a paper model of copying: a child's slips come from tired eyes and hurry, and a cell's slips come from chemistry.",
+   "results_table": [
+    "Chain and strip",
+    "Letters different from the starting strip",
+    "Amino acids different from the starting strip, out of 15"
+   ],
+   "materials": [
+    {
+     "item": "14 paper strips, each about 40 centimetres by 3 centimetres, for one day: 1 starting strip, 5 copies in chain 1 and 5 more in chain 2, and 3 spare",
+     "qty": 14,
+     "buy": "b-paper-strips-mut"
+    },
+    {
+     "item": "a pencil and an eraser",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a grown-up to write the starting strips and compare the strips",
+     "qty": 1
+    },
+    {
+     "item": "paper for the code table and the results",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for each day. Then write what I thought, what I saw and why. Add one sentence on what this paper test cannot tell us.",
+   "context": "In this paper test you copy a strip of letters, then copy your copy, and so on, six times, once with checking and once without. You find out how slips pile up along a chain and how checking holds them back. It shows the pattern and does not show real DNA.",
+   "setup": [
+    {
+     "art": "A starting strip of 45 letters in 15 groups of three, lying beside a clock.",
+     "caption": "1. A grown-up writes the starting strip: 15 groups of three letters, using only A, U, G and C."
+    },
+    {
+     "art": "Six strips in a row on a table, each copied from the one before, with a child writing the last one.",
+     "caption": "2. Chain 1: copy the strip in 45 seconds. Put the old strip face down. Copy the copy. Do this six times."
+    },
+    {
+     "art": "A child comparing a new strip with its source, letter by letter, with a pencil, while a clock runs.",
+     "caption": "3. Chain 2: after each copy, take 30 seconds to compare it with the strip it came from, and fix any difference."
+    },
+    {
+     "art": "A grown-up circling the changed letters on the sixth strip, with the starting strip beside it.",
+     "caption": "4. The grown-up compares strips 2, 4 and 6 with the starting strip, and counts the changed letters."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Show your child the idea. A copy made from a copy keeps every slip of the one before. Ask your child to guess how many letters of the sixth strip will differ from the first, with and without checking. Write the guess down and do not correct it.",
+     "say": "In this test you copy a line of letters, and then copy your copy, six times. In the second chain you also check each copy. How many letters do you think will have changed by the sixth strip? Will checking help? Why do you think so?",
+     "kid": "Guess how many letters will have changed by the sixth copy, with and without checking.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen to the letters along the chain, and why?",
+       "good": [
+        "More letters will change as the chain gets longer, because each slip is copied on.",
+        "Checking will keep the strip nearer to the first one."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Many children think that a copy is always the same as what it was copied from. The test is there to show what happens when it is not."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "A grown-up writes the starting strip for day 1 on a paper strip. Use these 15 groups of three, with a small gap between the groups: UCA AUU CGA GGC AAA UUA GGC UCU CUU GUU UUU CCA CAA AAG UCG. Check that there are 15 groups. Write it again on a second strip as a spare. Copy the code table onto a sheet of paper. U row: UUU Phe, UUC Phe, UUA Leu, UUG Leu, UCU Ser, UCC Ser, UCA Ser, UCG Ser, UAU Tyr, UAC Tyr, UAA Stop, UAG Stop, UGU Cys, UGC Cys, UGA Stop, UGG Trp. C row: CUU Leu, CUC Leu, CUA Leu, CUG Leu, CCU Pro, CCC Pro, CCA Pro, CCG Pro, CAU His, CAC His, CAA Gln, CAG Gln, CGU Arg, CGC Arg, CGA Arg, CGG Arg. A row: AUU Ile, AUC Ile, AUA Ile, AUG Met, ACU Thr, ACC Thr, ACA Thr, ACG Thr, AAU Asn, AAC Asn, AAA Lys, AAG Lys, AGU Ser, AGC Ser, AGA Arg, AGG Arg. G row: GUU Val, GUC Val, GUA Val, GUG Val, GCU Ala, GCC Ala, GCA Ala, GCG Ala, GAU Asp, GAC Asp, GAA Glu, GAG Glu, GGU Gly, GGC Gly, GGA Gly, GGG Gly.",
+     "say": "Here is the first strip. The letters are made up and make no words. The code table will help us at the end. What do you notice about the strip? Can you read it?",
+     "kid": "The grown-up writes the starting strip. Copy the code table onto a sheet.",
+     "adult": false,
+     "parent": "Keep the starting strip safe, and out of sight once the chain begins. Key to the short names: Ala alanine, Arg arginine, Asn asparagine, Asp aspartic acid, Cys cysteine, Gln glutamine, Glu glutamic acid, Gly glycine, His histidine, Ile isoleucine, Leu leucine, Lys lysine, Met methionine, Phe phenylalanine, Pro proline, Ser serine, Thr threonine, Trp tryptophan, Tyr tyrosine, Val valine. Day 2 uses a different starting strip: CGG UCA GCG CUA UCG UGU AUA GCA AAU ACC ACU GUA UAC CCC CAA."
+    },
+    {
+     "id": "s3",
+     "mins": 14,
+     "do": "Chain 1, with no checking. Start the clock. Your child copies the starting strip onto a new strip in 45 seconds, and puts a number 1 on the copy. Turn the starting strip face down and put it away. Now your child copies strip 1 onto a new strip in 45 seconds, and numbers it 2. Put strip 1 face down. Keep going to strip 6. Do not compare any strips with an older one. If a letter is missing or extra, leave it as it is.",
+     "say": "Copy the strip as fast and as well as you can. When the time is up, stop, even if you are not done. Now put the old strip face down and copy the copy. We never look back at the first strip.",
+     "kid": "Copy the strip in 45 seconds. Then copy your copy. Do this six times. Never look at an older strip.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did you make any slips? How do you know?",
+       "good": [
+        "Some letters may differ, but we do not know until we compare.",
+        "Honestly, we cannot tell without comparing."
+       ]
+      }
+     ],
+     "parent": "Strips with a missing or extra letter are possible, since 45 seconds is quick. If a copy is short, leave it short, and if it is long, leave it long. Count each missing or extra letter as one change when you compare."
+    },
+    {
+     "id": "s4",
+     "mins": 20,
+     "do": "Chain 2, with checking. Do the same, with a new set of strips, starting from the same starting strip. After each copy, your child has 30 seconds to compare the new strip with the strip it was copied from, letter by letter, with a finger, and correct any difference. Then put the old strip face down and copy the corrected copy. Do this six times, with copy 1 to copy 6.",
+     "say": "This time you check each copy against the one you copied from. If a letter is different, fix it. Does that keep the chain closer to the first strip?",
+     "kid": "Copy in 45 seconds. Check in 30 seconds and fix slips. Do this six times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the checking like in a cell?",
+       "good": [
+        "Proofreading, where the enzyme checks each new letter.",
+        "A second team that follows and fixes."
+       ]
+      }
+     ],
+     "parent": "A child may find slips only by looking at the copy beside the source. A pencil under each letter helps. If a slip is found, write the right letter over it."
+    },
+    {
+     "id": "s5",
+     "mins": 15,
+     "do": "The grown-up brings the starting strip back. Compare strip 2, strip 4 and strip 6 of each chain with the starting strip, letter by letter. Mark each difference with a circle and write the count in the table. Then translate the starting strip, and strip 6 of each chain, with the code table, and count how many of the 15 amino acids are different.",
+     "say": "Let us count. How many letters are different on strips 2, 4 and 6? Do the numbers go up along the chain? Which chain has fewer changes?",
+     "kid": "Compare strips 2, 4 and 6 with the first one. Count the changes. Translate the first strip and strip 6.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the number of changes go up along the chain?",
+       "good": [
+        "Usually yes in the chain with no checking, and it never goes back down.",
+        "Any honest answer from the counts."
+       ]
+      }
+     ],
+     "parent": "In chain 1 the count of changed letters usually rises along the chain and does not fall, because a slip, once made, is copied faithfully. In chain 2 there are usually fewer. Most children make between 0 and 3 slips on each copy, so after six copies chain 1 often shows 3 to 10 changed letters. In both chains, usually fewer amino acids than letters are changed, because some slips fall on a third letter that makes no difference."
+    },
+    {
+     "id": "s6",
+     "mins": 12,
+     "do": "Day 2: repeat the whole test with the second starting strip, so that one try is not trusted on its own. Compare the two tables. Write what I thought, what I saw and why. Say what the test cannot tell us: a child's slips come from tired eyes and hurry, and a cell's from chemistry, so the numbers are not a cell's numbers.",
+     "say": "What did you find? Was the pattern the same on both days? Where did the slips fall? What does this test not tell us about real cells?",
+     "kid": "Repeat the test with the second strip. Write what you found.",
+     "adult": false,
+     "parent": "If there are no slips at all, cut the copying time to 30 seconds, or copy with the hand not used for writing. Never use this to rank children. Slips are part of copying.",
+     "think": "Checking did not remove every slip. Where did the slips that escaped come from? What would catch more?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Rice and urad on two cloths: the same change helps in one place and not in another",
+   "mins": 25,
+   "days": 1,
+   "context": "This is a model of natural selection. White rice grains and black urad grains are scattered on a white cloth and a black cloth, and a hunter picks the easy ones. You find out why the same change can help in one place and not in another.",
+   "materials": [
+    {
+     "item": "10 grains of white rice and 10 whole black urad dal grains",
+     "qty": 20
+    },
+    {
+     "item": "a white cloth or a sheet of white paper, about 40 centimetres square",
+     "qty": 1
+    },
+    {
+     "item": "a black cloth or a sheet of black paper, about 40 centimetres square",
+     "qty": 1
+    },
+    {
+     "item": "a timer",
+     "qty": 1
+    },
+    {
+     "item": "a bowl for the grains, and a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Play three rounds on the white cloth and then three rounds on the black cloth, and count the grains."
+    }
+   ],
+   "safety": "Rice and dal grains are a choking risk for children under 5. Keep them away from little ones and put every grain back in a bowl at the end.",
+   "record": "Make a table with a row for each round and columns for the white and the black grains left, on each cloth. Then write one sentence on what you saw.",
+   "setup": [
+    {
+     "art": "A white cloth with 10 white rice grains and 10 black urad grains scattered on it.",
+     "caption": "1. Scatter 10 white and 10 black grains on the white cloth."
+    },
+    {
+     "art": "A child with a timer picking grains for 10 seconds while a partner counts.",
+     "caption": "2. The hunter picks as many grains as they can in 10 seconds, but only 10 grains in all."
+    },
+    {
+     "art": "The surviving grains doubled in number, with each survivor getting one more of its own colour.",
+     "caption": "3. Each survivor adds one more grain of the same colour. Then repeat."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Spread the white cloth on a table. Scatter 10 white rice grains and 10 black urad grains over it with a flat hand, not in a heap. The hunter turns away while the grains are scattered.",
+     "say": "Imagine these are small beetles on the ground, white ones and black ones. A bird will hunt them. Which colour do you think the bird will find more easily on a white cloth? Why?",
+     "kid": "Scatter the 10 white and 10 black grains on the white cloth.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which grains do you think will be picked first on a white cloth?",
+       "good": [
+        "The black ones, because they stand out against the white.",
+        "Any guess with a reason about being seen."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "The hunter has 10 seconds and picks the first grains that they see, up to 10 grains. Set them aside. Count how many white and how many black grains are left. Each grain left gives one more grain of the same colour: add one white grain for each white left and one black grain for each black left, and scatter again. Repeat for three rounds. Write the numbers.",
+     "say": "The grains left are the beetles that were not eaten. Each one has young like itself. After three rounds, which colour is more common?",
+     "kid": "Pick for 10 seconds. Count what is left. Double what is left. Do three rounds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the black grains and the white grains on the white cloth?",
+       "good": [
+        "The black ones were picked more, so fewer black ones were left.",
+        "White grew more common."
+       ]
+      }
+     ],
+     "parent": "Expect the black grains to be picked more often on white, so that after three rounds the white grains usually outnumber the black ones. Hunters differ, so this is a pattern and not a rule. If the hunter picks at random, say so honestly."
+    },
+    {
+     "id": "a1s3",
+     "mins": 11,
+     "do": "Swap to the black cloth and start again with 10 white and 10 black grains. Play three rounds in the same way. Compare the two tables. Say what the same change, being white or black, does in each place.",
+     "say": "Now the cloth is black. What do you think will happen? What did being black do on the white cloth, and what does it do on the black cloth?",
+     "kid": "Do three rounds on the black cloth. Compare your tables.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is being white good or bad for the grains?",
+       "good": [
+        "It depends on the cloth: it helps on a white cloth and not on a black one.",
+        "Neither. It depends on the place."
+       ]
+      }
+     ],
+     "parent": "This is a model only. A change in a living being is not picked by one hunter, and grains do not have young. The lesson is the idea of place, and nothing else.",
+     "think": "Sickle cell protects against malaria in one place and brings hardship in another. How is that like the two cloths? How is it not?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Where do the dots land? Slips on a strip where most of the DNA is not genes",
+   "mins": 20,
+   "days": 1,
+   "context": "This is a chance game with numbers. You scatter mutations at random over a strip of 100 squares, a few of which are genes, and count how many land in genes. You find out why most mutations do nothing that can be noticed.",
+   "materials": [
+    {
+     "item": "a sheet of squared paper, or a grid of 10 rows and 10 columns drawn on plain paper",
+     "qty": 1
+    },
+    {
+     "item": "two bowls with 10 paper slips each, numbered 0 to 9 on one bowl, and 0 to 9 on the other",
+     "qty": 2
+    },
+    {
+     "item": "a red pencil and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Colour 3 squares red for genes, then draw 40 pairs of slips and mark each landing."
+    }
+   ],
+   "record": "Count how many of the 40 dots landed in the three red squares, and how many landed elsewhere. Then write what you thought, what you saw and why.",
+   "setup": [
+    {
+     "art": "A 10 by 10 grid with three red squares and the rows and columns numbered 0 to 9.",
+     "caption": "1. Draw a grid of 100 squares. Colour three squares red for genes."
+    },
+    {
+     "art": "Two bowls of numbered slips and a child drawing one slip from each.",
+     "caption": "2. Draw one slip from each bowl. The two numbers give a row and a column. Put a dot there."
+    },
+    {
+     "art": "A grid with 40 dots on it, a few on the red squares and most elsewhere.",
+     "caption": "3. Put each slip back, and draw 40 times. Count the dots on the red squares."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Draw a grid of 10 rows and 10 columns on squared paper. Number the rows 0 to 9 and the columns 0 to 9. Colour three squares red, say row 2 column 7, row 5 column 1 and row 8 column 4. The 100 squares stand for a length of DNA. The red squares stand for genes, which spell out proteins.",
+     "say": "This grid is a strip of DNA. Only three squares in 100 are genes. If a mutation lands on a square at random, how likely is it to land on a gene? Guess how many of 40 dots will land on a red square.",
+     "kid": "Draw the grid. Colour three squares red. Guess how many of 40 dots will land on red.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many of 40 dots do you think will land on a red square?",
+       "good": [
+        "About one, since 3 in 100 of 40 is 1.2.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "In human DNA only about 1 to 2 parts in 100 spell out proteins. Three in 100 is a rounded model for the grid."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Put the numbered slips in the two bowls. Draw one slip from each bowl without looking. The first slip gives the row and the second gives the column. Put a dot on that square. Put both slips back in their bowls and mix. Do this 40 times.",
+     "say": "Each draw is a mutation landing at random. Where will it land? Let us see how many land on a gene.",
+     "kid": "Draw a slip from each bowl. Put a dot where they meet. Do this 40 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did most of the dots land?",
+       "good": [
+        "On the squares that are not red.",
+        "Not on genes."
+       ]
+      }
+     ],
+     "parent": "Expect about one dot, or none, on the red squares in 40 draws, and sometimes two or three. If you try again, the number changes. That is chance."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Count the dots on the red squares and on the others. Work out what per cent of the dots landed on genes. Repeat the 40 draws once more and compare your two counts.",
+     "say": "How many dots landed on a gene? How many landed on a square that is not a gene? Was the second try the same?",
+     "kid": "Count the dots on the red squares. Count the others. Do it again and compare.",
+     "adult": false,
+     "think": "A dot on a gene might spoil a protein, and a dot elsewhere may do nothing. What would happen to a being if all of its DNA were genes?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Four edits to one message: silent, swapped, stopped and shifted",
+   "mins": 25,
+   "days": 1,
+   "context": "This is a paper test of four kinds of change. You make four edits to one message of RNA letters and translate each, to see which edits change little and which change a lot.",
+   "materials": [
+    {
+     "item": "a paper strip with the message AUGAAACUGGAUCCUUGGACAGUCGAAUAA written with no gaps",
+     "qty": 1
+    },
+    {
+     "item": "the code table from the Copy of a Copy Test",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and an eraser",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Translate the message, make four edits, translate each one, and compare."
+    }
+   ],
+   "record": "Make a table with the edit, the amino acids you get, and how many are different from the first translation.",
+   "setup": [
+    {
+     "art": "A strip with 30 letters and brackets under each group of three, translated into ten short names below.",
+     "caption": "1. Write the message and translate it in threes from the first letter."
+    },
+    {
+     "art": "Four copies of the strip, each with one edit circled in red.",
+     "caption": "2. Make four edits on four copies: a third-letter swap, a first-letter swap, a stop, and one inserted letter."
+    },
+    {
+     "art": "A table with five rows of short names and a count of how many differ from the first row.",
+     "caption": "3. Translate each edit and count how many amino acids are different."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Write the message on a strip with no gaps: AUGAAACUGGAUCCUUGGACAGUCGAAUAA. It has 30 letters. Mark it off in threes from the first letter. Translate each group with the code table. You should get Met, Lys, Leu, Asp, Pro, Trp, Thr, Val, Glu and then Stop.",
+     "say": "Here is a message. We read it in threes. What does it say? We will change it in four different ways. Which edit do you think will do the most harm to the chain?",
+     "kid": "Write the message. Mark off the threes. Translate with the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will happen when we change one letter?",
+       "good": [
+        "It depends where, and which letter.",
+        "Any guess with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Make four edits, each on a fresh copy, and translate each one. Edit 1: in the third codon CUG, change the last letter to C, to give CUC. Edit 2: in the fourth codon GAU, change the middle letter to C, to give GCU. Edit 3: in the sixth codon UGG, change the last letter to A, to give UGA. Edit 4: insert the letter G after the third codon, so the strip has 31 letters, and read in threes from the start.",
+     "say": "Edit 1 changes only the last letter. Edit 2 changes the middle letter. Edit 3 changes the last letter of UGG. Edit 4 adds a letter. What do you think each will do?",
+     "kid": "Make the four edits on four copies. Translate each one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which edits changed the chain, and which did not?",
+       "good": [
+        "Edit 1 changed nothing. The others changed the chain.",
+        "Any answer from your translations."
+       ]
+      }
+     ],
+     "parent": "Edit 1: CUG to CUC still gives Leu, so the chain is the same as the first. Edit 2: GAU to GCU gives Ala in place of Asp, so one amino acid is different. Edit 3: UGG to UGA gives Stop in place of Trp, so the chain ends after Pro, in the sixth place. Edit 4: the inserted G shifts every later codon, and the chain reads Met, Lys, Leu, Gly, Ser, Leu, Asp, Ser, Arg, Ile, which is different from the fourth amino acid onwards."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Fill in the table. Say which edit did nothing, which changed one amino acid, which ended the chain early and which changed everything after it. Name each one: silent, swapped, stopped and shifted.",
+     "say": "Which edit would you worry about most? Is a bigger change always a bigger effect?",
+     "kid": "Fill in the table. Say which edit did nothing and which did the most.",
+     "adult": false,
+     "think": "A swap of one letter can end the chain, and a doubled stretch of a lakh of letters in a quiet place can do nothing. Is it the size of the change, or the place, that matters?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The odd one in the tray: finding differences among sprouts, and deciding what to keep",
+   "days": 5,
+   "mins": 55,
+   "context": "In this project you grow 40 moong sprouts in a tray and look for the odd ones. You measure, keep records and decide what to save, as a seed keeper does. You find out how hard it is to tell what caused a difference.",
+   "materials": [
+    {
+     "item": "40 whole moong or methi seeds",
+     "qty": 40,
+     "buy": "b-moong-mut"
+    },
+    {
+     "item": "a steel plate or a shallow tray with a rim",
+     "qty": 1
+    },
+    {
+     "item": "kitchen tissue or a clean cloth, folded to cover the plate",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper for a table and labels",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Soak 40 seeds for 8 to 10 hours, or overnight."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Spread the seeds in rows on wet tissue on a tray, and number the rows."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Look for the first shoots and measure any that have started. Keep the tissue damp."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Measure all the shoots and note any odd ones in colour or shape."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Measure again, draw a chart of the lengths and decide which sprouts to keep and why."
+    }
+   ],
+   "record": "Make a table with the seed number and the length in millimetres on days 3, 4 and 5. Draw a bar chart of day 5 lengths. Write down the odd ones and why you think they differ.",
+   "setup": [
+    {
+     "art": "A steel bowl with 40 moong seeds covered in water on a kitchen counter.",
+     "caption": "1. Day 1: soak 40 seeds in water."
+    },
+    {
+     "art": "Forty seeds in four rows of ten on wet tissue on a steel plate, with numbers on paper slips.",
+     "caption": "2. Day 2: spread the seeds in four rows of ten on wet tissue and number them."
+    },
+    {
+     "art": "A ruler held beside a sprout, with the length written in a table.",
+     "caption": "3. Days 3 to 5: measure each shoot in millimetres and write it down."
+    },
+    {
+     "art": "A bar chart of 40 sprout lengths with a few tall and short bars picked out in colour.",
+     "caption": "4. Day 5: draw the chart, mark the odd ones and decide which to keep."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "In the evening, put 40 moong seeds in a steel bowl and cover them with water by about two finger-widths. Leave them for 8 to 10 hours, or overnight. In cool weather, soak for about 12 hours.",
+     "say": "Seeds are alive and they wake when they drink. Do you think all 40 will grow the same? Why or why not?",
+     "kid": "Soak 40 seeds in water overnight.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do you think all 40 will grow the same?",
+       "good": [
+        "Not exactly the same, since seeds differ in size and in many small ways.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "wait": "Leave the seeds in water overnight"
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Drain the seeds. Fold the kitchen tissue to cover the plate and wet it well, so that it is damp but not floating. Lay the seeds in four rows of ten, with a little space between. Number them 1 to 40 with small paper slips along the edge. Cover the plate with a cloth or a second plate and keep it in a warm, shaded place. Sprinkle a little water on the tissue each day so that it stays damp.",
+     "say": "We will see how much 40 seeds of the same kind differ. Is it fair that every seed has the same water and warmth? Which seeds do you think will come up first?",
+     "kid": "Lay the seeds in rows on wet tissue. Number them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What things are the same for all 40 seeds, and what things might differ?",
+       "good": [
+        "The water, warmth and tray are the same. The seeds themselves might differ.",
+        "Position on the plate might differ."
+       ]
+      }
+     ],
+     "parent": "Moong sprouts quickly in a warm place. In cool weather, put the tray near the top of a refrigerator or inside a steel cupboard where it is a little warmer, and wait one more day. Keep the tissue damp and not flooded."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Look at the seeds and measure any shoots that have appeared, from the seed to the tip, in millimetres. Write the length by the seed number. If a seed has not sprouted, write 0. Sprinkle a little water if the tissue is dry.",
+     "say": "Which seeds have started? Are the first ones in the same place on the tray?",
+     "kid": "Measure any shoots. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which seeds started first, and is there a pattern?",
+       "good": [
+        "Some in one corner, or none in particular.",
+        "Any honest answer."
+       ]
+      }
+     ],
+     "wait": "Keep the tissue damp and wait a day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Measure every shoot in millimetres again and write the numbers in the table. Look for odd ones: a very tall or very short one, a different colour, a bent or twisted shoot, or one with an extra shoot. Write what you see in words.",
+     "say": "Which are the odd ones? Do you think they are different because of a change in their DNA, or because of the tray? How could you tell?",
+     "kid": "Measure every shoot. Look for odd ones. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How could you tell if an odd sprout differs because of a change in their DNA?",
+       "good": [
+        "You could not tell from the sprout alone. You would have to grow its seeds and see.",
+        "A laboratory could read the DNA."
+       ]
+      }
+     ],
+     "wait": "Keep the tissue damp and wait a day"
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Measure for the last time. Draw a bar chart of the 40 lengths, with the seed number across and the length up. Mark the odd ones in colour. Decide which sprouts to keep, if you could plant them, and say why. Write what the project cannot tell us: most of the difference among the sprouts probably comes from seed size, water and position, and only a test over generations would show if any of it is inherited.",
+     "say": "Which sprouts will you keep, if any? What would you want to know before you decided? Is an odd sprout a mistake?",
+     "kid": "Measure again. Draw the chart. Decide which sprouts to keep and say why.",
+     "adult": false,
+     "parent": "Treat the sprouts with respect. After the project, cook or compost the sprouts, or plant a few in a pot. Most of the variation is not from mutation. Do not tell the child which is which. The point is that nobody can tell without testing.",
+     "think": "Is the odd sprout a mistake? A seed keeper might save it, and a seed company might pull it out. What would you say to each of them?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A copying checker you can trust: design a way to catch slips in a copied strip",
+   "mins": 40,
+   "context": "This is a design problem. A child copying a long strip makes slips, and a check takes time. You design a way of checking that catches the most slips in the shortest time.",
+   "problem": "Design a way of checking a copied strip of 45 letters so that it catches as many slips as possible within 30 seconds. There is more than one good answer, and a good answer will not take much longer than the copying itself.",
+   "constraints": [
+    "Use only paper, a pencil, a clock and one or two other people.",
+    "Copy the same starting strip each time, in 45 seconds, with no checking, so that every method starts with a copy that has slips in it.",
+    "Try each checking method on its own copy, with 30 seconds to check and fix.",
+    "Count the letters that still differ from the starting strip afterwards.",
+    "A slip is a letter that is different, missing or extra."
+   ],
+   "materials": [
+    {
+     "item": "paper strips and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a starting strip of 45 letters written by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a partner to help read letters aloud",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A copy and its source side by side with a pencil underlining each group of three letters.",
+     "caption": "1. Copy the starting strip in 45 seconds with no checking, so that there may be slips."
+    },
+    {
+     "art": "Two children, one reading groups of three letters aloud from the source and one pointing to the copy.",
+     "caption": "2. Try a method: one person reads the source aloud, and another points to the copy."
+    },
+    {
+     "art": "A table with each method and the number of letters still different afterwards.",
+     "caption": "3. Count the letters still different, and compare methods."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 12,
+     "do": "A grown-up writes a starting strip of 45 letters, A, U, G and C only, with a gap after every three letters. Your child copies it in 45 seconds without checking. Compare it with the source and count how many letters differ. This is the number of slips to catch. Do this twice, so that you have two copies with slips in them.",
+     "say": "This copy has slips in it. Can you design a check that finds them? Which method do you think will catch the most slips in 30 seconds?",
+     "kid": "Copy the strip in 45 seconds. Count the slips. Do this twice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What method do you think will catch the most slips?",
+       "good": [
+        "Check group by group with a finger, or read aloud with a partner.",
+        "Any guess with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 14,
+     "do": "Try two methods, one on each copy. Method A: your child reads their own copy and the source letter by letter and fixes any difference, in 30 seconds. Method B: a partner reads the source aloud in groups of three while your child follows the copy with a finger and fixes any difference, in 30 seconds. After each, count how many letters still differ from the starting strip.",
+     "say": "Which method caught more slips? Which was quicker? Did either method introduce a new slip?",
+     "kid": "Try method A, then method B. Count the slips that remain.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which method left fewer slips?",
+       "good": [
+        "Usually the one with a second person reading aloud.",
+        "Any honest answer from the counts."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 14,
+     "do": "Invent your own method. For example, count the letters in each group of three, check the first and last letters of each group first, or check from the end to the start. Test your method on a new copy, in 30 seconds, and count the slips that remain. Compare all three methods.",
+     "say": "What did you invent? Did your idea catch more slips than methods A and B? What would a cell do?",
+     "kid": "Invent a method. Test it on a new copy. Count the slips that remain.",
+     "adult": false,
+     "think": "Cells have proofreading in the polymerase and a second team that follows. Why might two layers of checking beat one?"
+    }
+   ],
+   "general": [
+    "Read the copy and the source side by side, group by group, with a finger under each group.",
+    "Have a second person read the source aloud while the copier follows the copy and fixes any difference.",
+    "Check from the end to the start, so that the eye does not skip over a slip it expects."
+   ],
+   "creative": [
+    "Count the letters in each group, so that missing or extra letters show up at once.",
+    "Mark every letter with a tiny tick when checked, so that none is skipped.",
+    "Check each copy twice, with two different methods, as a cell has proofreading and a second team."
+   ],
+   "your_turn": "Invent your own checking method and test it. What did it catch, and what did it miss? Can any method catch every slip?"
+  }
+ ]
 }
