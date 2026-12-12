@@ -104,7 +104,7 @@ Readings come from different places, at slightly different times, from different
 **Definition:** Chaos in weather means that two starts which differ by a very small amount can lead to forecasts that, after some days, look nothing alike.
 
 In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle, typing in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after a few months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums. If an error doubled every day, a 1 degree mistake would become 2, 4, 8 and 16 degrees in four days. That is only an example. In real air the growth is different in different places.
-- e.g. In 1972 CE Lorenz gave a talk with the title: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? It made the 'butterfly effect' a famous phrase.
+- e.g. In 1972 CE Lorenz gave a talk at a meeting of American scientists. The title of the talk, which a colleague suggested, asked: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? It made the 'butterfly effect' a famous phrase.
 - e.g. The model has no chance in it at all. The same start always gives the same forecast.
 - e.g. A pencil balanced on its point falls to the left or right, and the smallest push decides which.
 - **Edward Lorenz, from 1961 and 1963 CE:** The weather follows exact rules, yet no one can use the rules to see far ahead, because no start can be known perfectly.
