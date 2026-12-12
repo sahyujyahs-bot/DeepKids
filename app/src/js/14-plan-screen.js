@@ -31,6 +31,17 @@ function dayFitNote() {
 // The times of the day (Parent profile): the seven days, all picked to start with. The times shown and changed are for the
 // days that are picked: all seven change the usual day, fewer change just those days.
 const dtSel = () => (ui.dtsel && ui.dtsel.length ? ui.dtsel : [1, 2, 3, 4, 5, 6, 0]);
+// the week at a glance: the days that share times, each group a button that picks those days to edit
+function dtSummary() {
+  const G = new Map();
+  [1, 2, 3, 4, 5, 6, 0].forEach((d) => {
+    const t = { ...dayDefaults(), ...((S.dayW || {})[d] || {}) },
+      k = DTF.map(([f]) => t[f]).join("|");
+    G.set(k, { t, days: [...(G.get(k)?.days || []), d] });
+  });
+  if (G.size < 2) return "";
+  return `<div class="col" style="gap:6px">${[...G.values()].map(({ t, days }) => `<button type="button" class="link xs self-start" data-act="dtgroup" data-d="${days.join(",")}">${days.map((d) => DAYN[d]).join(", ")}: lessons ${clock(toMins(t.start))}, lunch ${clock(toMins(t.lunch))}, end ${clock(toMins(t.endAt))}</button>`).join("")}</div>`;
+}
 function dayTimesCard() {
   const sel = dtSel(),
     cur = { ...dayDefaults(), ...((S.dayW || {})[sel[0]] || {}) },
@@ -38,7 +49,8 @@ function dayTimesCard() {
       `<div class="field"><label>${l}</label>${ty === "time" ? `<input class="inp" type="time" data-dt="${f}" value="${cur[f]}">` : `<select class="inp" data-dt="${f}">${opts.map((x) => `<option value="${x}" ${+cur[f] === x ? "selected" : ""}>${x} min</option>`).join("")}</select>`}</div>`;
   return `<div class="sech"><h3>Your day</h3><span class="xs muted">Pick the days, then set the times for them</span></div>
    <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${sel.includes(d)}" data-act="dtday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
-   <p class="xs muted">${sel.length === 7 ? "These times are for every day." : "These times are for " + [1, 2, 3, 4, 5, 6, 0].filter((d) => sel.includes(d)).map((d) => DAYFULL[d]).join(", ") + " only."}</p>
+   <p class="xs muted">${sel.length === 7 ? "Editing every day." : "Editing " + [1, 2, 3, 4, 5, 6, 0].filter((d) => sel.includes(d)).map((d) => DAYFULL[d]).join(", ") + " only."}</p>
+   ${dtSummary()}
    <div class="fgrid">${DTF.map(field).join("")}</div>`;
 }
 /* add by hand: what kind, whose, when, and how it repeats */
@@ -2125,6 +2137,11 @@ Object.assign(ACT, {
     ui.qrun = { ...S.qzopen.run, i: S.qzopen.run.res.length, cur: null };
     ui.qzv = null;
     openSheet({ mode: "quizz" });
+  },
+  dtgroup(b) {
+    ui.dtsel = b.dataset.d.split(",").map(Number);
+    sfx("tap");
+    render();
   },
   dtday(b) {
     const d = +b.dataset.d,
