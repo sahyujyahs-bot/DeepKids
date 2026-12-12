@@ -1,0 +1,21 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Textbook figures not fetched again in the second check (no error known): egg white starts to set from about 60 degrees Celsius, and many human enzymes begin to unfold above about 45 (a worksheet answer uses 'about 45')",
+    "Bacterial proteases for washing powder from a Danish company in the 1960s: not fetched again (Röhm's patent of December 1913 is confirmed)",
+    "Views given for Nigel Scrutton, Dorothee Kern, James Shapiro and David Baker's group fit their known work but their papers were not read; Klinman and Warshel match the two reviews in sources. Needs a reader of the papers",
+    "Thich Nhat Hanh passage in 'The Heart of Understanding' and the Tao Te Ching 76 paraphrase: need a reader of the texts (Tattvartha Sutra 5.21 is confirmed)",
+    "The apple test results as stated, on at least two apple varieties and on brinjal: needs a home trial"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 14 confirmed, 0 corrected, 0 softened, 5 left."
+  }
+ ]
+}

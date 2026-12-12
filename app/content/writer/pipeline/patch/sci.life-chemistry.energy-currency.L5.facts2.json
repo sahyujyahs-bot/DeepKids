@@ -1,0 +1,26 @@
+{
+ "unit": "sci.life-chemistry.energy-currency.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Biochemists who study the origin of life, such as Nick Lane"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Textbook figures not fetched again in the second check (no error known): muscle ATP for 2 to 3 seconds and phosphocreatine for about 10 more (one reference gives 5 to 8), rebuilt in 2 to 3 minutes; heart muscle cells about one third mitochondria; about 40 parts in 100 caught as ATP and 80 to 100 watts at rest; the brown fat leak protein; ATP swab tests; Lavoisier and Laplace 1782 to 1783, Marie-Anne Paulze Lavoisier's records and Pflüger; Emmy Noether 1918; Krebs 1937 and Slater's view",
+    "ATP synthase spinning 'more than a hundred times each second': not fetched again (the 1997 rotation paper and the 1998 paper on 120 degree steps are confirmed on PubMed)",
+    "Uyir meaning life and also breath in Tamil: needs a Tamil reader. Bhagavad Gita 3.14 follows the usual numbering but was not fetched again (Prashna Upanishad 2.4 with the bees, Chandogya 6.7 and Heraclitus fragment 90 are confirmed)",
+    "Views given for George Brooks, Nick Lane and John Sutherland fit their known work (Brooks 2018 and Lane 2015 are in sources) but the papers were not read. Needs a reader",
+    "The peg test results as stated, with at least three children: needs a home trial"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 16 confirmed, 1 corrected (Nick Lane is a biochemist), 0 softened, 5 left."
+  }
+ ]
+}

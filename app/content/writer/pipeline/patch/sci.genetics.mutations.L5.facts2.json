@@ -1,0 +1,41 @@
+{
+ "unit": "sci.genetics.mutations.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Long before anyone knew of DNA, farmers watched for the plant that was different. One ripened early. One stood through a flood. One had a scent. They saved seed from that plant and sowed that seed apart. The rice scientist R. H. Richharia collected many thousands of rice varieties from central India alone, put at between about 17,000 and 20,000 in different accounts, and estimated that India once grew many times that number. Much of this selecting and seed keeping has been the work of women. A variety from Odisha, known to scientists as FR13A, survives two weeks under flood water. In 2006 researchers found the gene responsible, and it has since been bred into widely grown rice. In Odisha the ecologist Debal Deb and farmers working with him keep more than a thousand old varieties growing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "In 1927 Hermann Muller showed that X-rays cause mutations in fruit flies. In 1928 Lewis Stadler showed the same in barley. Breeders saw a use. Treat many seeds, grow them, and look for the rare plant with a useful change. Nothing is added from another being. The plant's own DNA is changed, at random, and people choose. In India, the Bhabha Atomic Research Centre in Mumbai has released dozens of crop varieties, many of them made this way, among them groundnut, moong and rice. In the 1960s a team led by M. S. Swaminathan treated a Mexican wheat with gamma rays and selected Sharbati Sonora, released in 1967, whose amber grain suited Indian chapati makers better than the red grain of its parent. The food is as safe as any other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Since most changes are neutral and arise at a fairly steady rate, they pile up with time. In 1962 Emile Zuckerkandl and Linus Pauling noticed that the more distantly two animals are related, the more their haemoglobin proteins differ, in proportion to time. In 1967 Vincent Sarich and Allan Wilson used this to estimate when the ancestors of humans and chimpanzees parted. They got about 50 lakh years. Most fossil experts then put it at one crore to three crore years, and rejected the result. Later fossil finds moved the estimate close to the clock's. The same method, on a scale of weeks, tells health workers how a virus is spreading from town to town."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.who",
+   "value": "Disability-rights writers such as Rosemarie Garland-Thomson"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Textbook facts not fetched again in the second check (no error known): de Vries 1901; copying slip rates; Lindahl's estimate and the 2015 Nobel Prize; excision of about thirty bases; Doudna and Charpentier 2012, the 2023 sickle cell medicine, Mary-Claire King 1990; 1 to 2 parts in 100 protein-coding and 40 to 50 lakh differences; Kimura 1968 and Ohta 1973; sickle cell history and the 2023 mission; thalassaemia carriers 3 to 4 in 100; Mike Oliver 1983; gutka and mouth cancer; Tomasetti and Vogelstein and the 2016 reply; EPAS1; Luria and Delbrück, Esther Lederberg; Cairns 1988, Monroe 2022; Ohno 1970; McClintock, 'nearly half', Mendel's wrinkled pea; RNA virus slip rates; Zuckerkandl and Pauling 1962; Muller 1927, Stadler 1928; He Jiankui 2018 and the academies' statements; the 2023 pangenome and GenomeIndia; Auerbach and Robson, Ames, Cleaver; bread wheat; 'about four hundred crore years'",
+    "Views given for Ernst Mayr, Andrew Kern and Matthew Hahn, Susan Rosenberg, James Shapiro and Rosemarie Garland-Thomson fit their known work but the papers were not read. Needs a reader. Tom Shakespeare was removed because in print he rejects the argument the card gave him",
+    "Wording on Deaf communities, Indian Sign Language and Down syndrome: needs a reader from those communities",
+    "Richharia's collection: accounts give 17,000 (1971 to 1976), about 19,000 and 20,000; the card now gives the range. Pokkali, Koraput's rice diversity and India's rules on embryo editing were not fetched again",
+    "Dhammapada 277 and Darwin's final sentence follow the usual wording but were not fetched again (Tattvartha Sutra 5.29 or 5.30 is confirmed in both numberings)"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 7 confirmed, 4 corrected (Richharia's count is a range; Sharbati Sonora was treated in 1963 and released in 1967; fossil experts said one to three crore years; Tom Shakespeare removed from a view he rejects), 0 softened, 5 left."
+  }
+ ]
+}

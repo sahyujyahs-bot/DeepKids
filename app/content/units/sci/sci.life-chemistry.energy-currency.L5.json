@@ -327,7 +327,7 @@
    ],
    "perspectives": [
     {
-     "who": "Chemists who study the origin of life, such as Nick Lane",
+     "who": "Biochemists who study the origin of life, such as Nick Lane",
      "explanation": "Proton gradients may be older than ATP. The first cells may have lived on natural gradients in deep-sea vents, and ATP came later as a way to carry that energy about."
     },
     {
@@ -617,31 +617,14 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It uses a spring clothes peg and a clock. It is safe for a healthy child, and a child with a sore or injured hand should use the other hand or count for someone else. The test shows that muscle power fades in seconds and returns with rest. It cannot show ATP directly, and the steps must say so. The card on lactate says plainly that the cause of tiring is not settled, so no quiz answer should name a single cause. The word 'it' is avoided for ATP, cells, mitochondria and enzymes. The story's coin picture is tested against ATP in the last question, so the lesson does not teach the picture as exact. Review 12 Dec 2026: clothes-peg results now stated as expected, not measured; Loop the Coins simulated (always ends in 15 rounds; careful play gives 0 to 2 stalls); ATP synthase 120 degree steps dated 1998.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It uses a spring clothes peg and a clock. It is safe for a healthy child, and a child with a sore or injured hand should use the other hand or count for someone else. The test shows that muscle power fades in seconds and returns with rest. It cannot show ATP directly, and the steps must say so. The card on lactate says plainly that the cause of tiring is not settled, so no quiz answer should name a single cause. The word 'it' is avoided for ATP, cells, mitochondria and enzymes. The story's coin picture is tested against ATP in the last question, so the lesson does not teach the picture as exact. Review 12 Dec 2026: clothes-peg results now stated as expected, not measured; Loop the Coins simulated (always ends in 15 rounds; careful play gives 0 to 2 stalls); ATP synthase 120 degree steps dated 1998. Second fact check (12 Dec 2026): 16 confirmed, 1 corrected (Nick Lane is a biochemist), 0 softened, 5 left.",
   "main_investigation": "The Clothes-Peg Test. Question: how long does a tired muscle need to get the power back, 15 seconds or 2 minutes? Hold a spring clothes peg between the thumb and first finger of the writing hand. A partner watches a clock and calls every 15 seconds. The child squeezes the peg fully open and shut as fast as possible for 60 seconds, and the partner tallies the squeezes in each 15-second block. Run 1: squeeze for 60 seconds, rest exactly 15 seconds, squeeze for 60 seconds again. Then rest fully for 10 minutes. Run 2: squeeze for 60 seconds, rest exactly 2 minutes, squeeze for 60 seconds again. Before starting, the child guesses how the second 60 seconds will compare with the first after each rest, and says why. Count breaths for 30 seconds before the first squeeze and straight after the last. Repeat both runs on two more days, changing which run comes first, because one try can be a fluke and the order might matter. Expected: the tally falls from block to block within each 60 seconds. After 15 seconds of rest the second bout usually starts clearly lower than the first. After 2 minutes of rest it usually starts close to the first. Breathing changes little, because the muscle is small. What the test cannot tell us: the test shows power fading and returning, and does not show which molecule ran short. Scientists still argue about what makes a muscle tire. Backup if the tally does not fall: the peg is too weak, so use two pegs held together or a stiffer peg, or squeeze a rolled pair of socks as hard as possible instead.",
   "verify": [
-   "A resting adult holds about 50 to 100 grams of ATP and turns over about body weight in a day",
-   "About 30 ATP for each glucose by current estimates, and 36 to 38 in older textbooks",
-   "Muscle ATP lasts about 2 to 3 seconds of full effort, phosphocreatine about 10 seconds more, and phosphocreatine is rebuilt in about 2 to 3 minutes",
-   "Phosphocreatine found in 1927 by Fiske and Subbarow and by Philip and Grace Eggleton, ATP found in 1929 by Lohmann and by Fiske and Subbarow, and Subbarow born in Bhimavaram",
-   "Heart muscle cells are about one third mitochondria by volume, and liver cells have a thousand or more",
-   "Hans Krebs 1937, Peter Mitchell 1961 and Nobel 1978, Jennifer Moyle's part, Edward Slater's chemical go-between view",
-   "ATP synthase: three ATP for each turn, more than a hundred turns each second, the 1997 rotation experiment and the 1998 three-step pauses",
-   "About 40 parts in 100 of glucose energy caught as ATP, and a resting adult giving out about 80 to 100 watts",
-   "Brown fat and the proton leak protein",
-   "Lynn Margulis's 1967 paper turned down by many journals, and mitochondria arising about two hundred crore years ago",
-   "Sodium pump found by Jens Christian Skou in 1957 and using roughly a quarter of resting ATP, and the brain using about a fifth of resting energy",
-   "ATP swab tests using firefly enzyme in food factories and hospitals",
-   "Geoffrey Burnstock 1972 and ATP as a signal",
-   "Lavoisier and Laplace's ice experiment of 1782 to 1783 and Marie-Anne Paulze Lavoisier's records, and Pflüger's tissue respiration work",
-   "John Holloszy's 1967 rat training study",
-   "Most lost body fat leaves as breathed-out carbon dioxide (Meerman and Brown 2014)",
-   "Emmy Noether 1918",
-   "Prashna Upanishad's account of prana and the other powers, with the picture of bees following their chief, and uyir meaning life and also used for breath in Tamil",
-   "Chandogya Upanishad 6.7, Heraclitus fragment 90 and Bhagavad Gita 3.14 paraphrases",
-   "Views given for George Brooks, Nick Lane, John Sutherland and Daniel Atkinson are stated as 'researchers such as': confirm each fairly reflects published work",
-   "Denham Harman's theory and its present standing",
-   "The peg test results as stated, with at least three children"
+   "Textbook figures not fetched again in the second check (no error known): muscle ATP for 2 to 3 seconds and phosphocreatine for about 10 more (one reference gives 5 to 8), rebuilt in 2 to 3 minutes; heart muscle cells about one third mitochondria; about 40 parts in 100 caught as ATP and 80 to 100 watts at rest; the brown fat leak protein; ATP swab tests; Lavoisier and Laplace 1782 to 1783, Marie-Anne Paulze Lavoisier's records and Pflüger; Emmy Noether 1918; Krebs 1937 and Slater's view",
+   "ATP synthase spinning 'more than a hundred times each second': not fetched again (the 1997 rotation paper and the 1998 paper on 120 degree steps are confirmed on PubMed)",
+   "Uyir meaning life and also breath in Tamil: needs a Tamil reader. Bhagavad Gita 3.14 follows the usual numbering but was not fetched again (Prashna Upanishad 2.4 with the bees, Chandogya 6.7 and Heraclitus fragment 90 are confirmed)",
+   "Views given for George Brooks, Nick Lane and John Sutherland fit their known work (Brooks 2018 and Lane 2015 are in sources) but the papers were not read. Needs a reader",
+   "The peg test results as stated, with at least three children: needs a home trial"
   ],
   "flashcard_words": [
    "energy",
