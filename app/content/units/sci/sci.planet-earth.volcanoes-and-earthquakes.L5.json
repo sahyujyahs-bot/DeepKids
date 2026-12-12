@@ -4,22 +4,23 @@
  "level": 5,
  "cards_mins": 15,
  "summary": {
-  "text": "When wet, loose sand is shaken hard, the water between its grains pushes them apart, and the ground flows like a thick liquid. Soft ground shakes more than rock, and a building shakes most when the ground rocks in time with its own sway. Earthquake records show a steady pattern: many small quakes, few big ones, and aftershocks that fade slowly. Volcanoes give warnings as they wake, such as swarms of small quakes, bulging ground and gas. At Pinatubo in 1991, a clear forecast and simple alert levels saved thousands of lives.",
+  "text": "At the edge of the sea, hard wet sand turns soft when you wiggle your feet. An earthquake can do the same to the ground under a town. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands, and learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.",
   "art": "A beach at the water's edge with a girl's feet sinking into soft wet sand, and far behind her a tall city and a distant smoking mountain."
  },
  "intro": {
   "hook": "Stand at the edge of the sea where the waves wash in, and wiggle your feet. Why does the hard sand suddenly turn soft and swallow your heels?",
-  "text": "In the last lesson on volcanoes and earthquakes, you learned where they happen and why. This lesson asks a different question. How do people read the ground's warnings, and what makes one building fall while its neighbour stands? You will turn sand into a liquid in a tray. You will make strings swing wildly by shaking in time. You will read a month of real earthquakes, and play a game about when to tell people to leave. You will also learn what to do when the ground shakes. And you will see how people on India's coasts and the Andaman Sea kept tsunami warnings alive.",
+  "text": "The sand goes soft because your wiggling shakes the grains apart for a moment. In this lesson you will make the same thing happen in a tray, and tip a small bottle over without touching it. Most earthquakes are small, and most places in India feel a strong one very rarely. People who understand the ground can build well and know what to do, and that is why this lesson is worth learning calmly. You will find out why the ground shakes and why soft ground shakes more. You will find out why some buildings sway most, and how a warning saves lives when people act on it.",
   "art": "A child at a table with a tray of wet sand, a small bottle tipping over in it, and a ruler with three strings hanging from it."
  },
  "outcomes": [
-  "Explain how shaking can make wet, loose sand flow like a liquid.",
-  "Explain why soft ground and resonance make some buildings shake far more than others.",
-  "Use the pattern of many small and few big quakes, and the fading of aftershocks, to read earthquake records.",
-  "Describe the signs scientists watch for when a volcano is waking up.",
-  "Explain how the Pinatubo forecast and its alert levels saved thousands of lives.",
-  "Discuss how scientists should share uncertain warnings, using L'Aquila and the Koyna Dam as examples.",
-  "Describe what to do when the ground shakes and when a tsunami may come, following India's NDMA advice."
+  "You will be able to explain why the ground shakes, using the words plate, fault and slip.",
+  "You will be able to say what magnitude measures, and why one step up means about 32 times the energy.",
+  "You will be able to read the pattern in a list of earthquakes: many small ones, few large ones, and aftershocks that fade.",
+  "You will be able to explain why soft ground shakes harder and how wet sand can flow like a liquid. You will also explain why a building sways most at its own beat.",
+  "You will be able to say what to do when the ground shakes and when a tsunami may come. The steps follow India's disaster authority, the NDMA. You will know when to call 112.",
+  "You will find out why nobody can predict the day of an earthquake, and what a forecast and an early warning can do.",
+  "You will be able to describe the signs of a waking volcano, and how the forecast at Pinatubo saved thousands of lives.",
+  "You will be able to give two views on how experts should speak about an uncertain danger, using L'Aquila and Koyna as examples."
  ],
  "terms": [
   {
@@ -151,327 +152,460 @@
  ],
  "explanations": [
   {
-   "concept": "Shaking can turn wet sand into a liquid",
+   "concept": "The ground shakes when rock that has been stuck and bending suddenly slips",
    "status": "defined",
-   "description": "Sand is made of grains with tiny gaps between them. Below the water table, those gaps are full of water. Normally the grains press on each other and hold up whatever sits on top. Strong shaking jostles the grains, and they try to pack closer together. The water in the gaps cannot escape fast enough, so it pushes the grains apart. For a few seconds or minutes, the sand acts like a thick liquid. Heavy things sink or tip, and light things such as buried pipes float up.",
+   "definition": "A fault is a crack in the Earth's rock where the two sides can slide past each other. An earthquake is the shaking made when the rock along a fault slips suddenly.",
+   "description": "The outer shell of the Earth is broken into huge slabs called plates. They move a few centimetres a year, about as fast as a fingernail grows. Where two slabs of rock press against each other, the rough faces grip. The plates keep moving, so the rock near the crack slowly bends, as a plastic ruler bends when you push its ends. Bent rock stores energy, as the bent ruler does. Scientists can calculate energy exactly, and still have no final answer to what energy is. After many years the grip fails. The two sides jump past each other, by a few centimetres or a few metres, in seconds. The stored energy spreads out as shaking. That is an earthquake. Afterwards the bending starts again. So an earthquake is a sudden catching-up of a movement that never stopped.",
    "examples": [
-    "Niigata, Japan, 1964: four-storey apartment blocks tipped over, yet their walls hardly cracked.",
-    "Christchurch, New Zealand, 2011: over 400,000 tonnes of sand and silt bubbled up and had to be cleared away.",
-    "On a beach, wet sand at the water's edge turns soft when you wiggle your feet."
+    "Push a heavy almirah across the floor. It stays stuck, then jerks forward. Rock on a fault moves in the same stick-and-jump way.",
+    "The place deep in the ground where the slip begins is called the focus. The spot on the surface straight above it is the epicentre.",
+    "The Class 4 lesson on volcanoes and earthquakes has more on plates and their edges."
    ],
    "perspectives": [],
-   "art": "Four apartment blocks leaning at different angles, one lying on its side, beside a river.",
-   "context": "This is the main idea of the lesson. You will make it happen in a tray in the first experiment.",
-   "definition": "Liquefaction is when shaking makes wet, loose sand lose its strength and flow like a liquid for a while.",
-   "one_view": "Engineers agree on how liquefaction works; the hard part is mapping exactly which ground will liquefy."
+   "one_view": "That earthquakes come from sudden slip on faults is agreed. Harry Fielding Reid worked it out after the San Francisco earthquake of 1906 CE.",
+   "art": "Two blocks of rock pressed together along a crack, shown three times: straight, bent with a fence curved across them, and slipped with the fence broken and shifted.",
+   "context": "This card gives the cause of earthquakes, which every later card builds on."
   },
   {
-   "concept": "Soft ground shakes harder than rock",
-   "status": "idea",
-   "description": "On 19 September 1985 a large earthquake struck off Mexico's Pacific coast. Mexico City was more than 350 km away, yet hundreds of buildings there collapsed. Places on hard rock near the city shook only gently. Much of the city is built on the soft clay of an old lake bed. Soft ground is like a bowl of jelly. Shaking that enters it grows bigger and lasts longer. The clay swayed back and forth about once every 2 seconds, again and again.",
-   "examples": [
-    "Mexico City, 1985: the soft lake-bed clay shook far harder than the rock hills nearby.",
-    "Buildings on rock usually feel less shaking than buildings on soft soil in the same quake.",
-    "Engineers now make maps of soft ground so that buildings there are made stronger."
-   ],
-   "perspectives": [],
-   "art": "A cut-away view of a city on a bowl of soft clay, with big wiggle lines in the clay and small ones in the rock hills around.",
-   "context": "This idea explains why the same earthquake can do very different harm in two places.",
-   "one_view": "Seismologists agree that soft ground amplifies shaking; how much depends on the ground and must be measured place by place."
-  },
-  {
-   "concept": "Every building has its own beat",
+   "concept": "India has many earthquakes and almost no volcanoes, because of how its plate meets its neighbours",
    "status": "defined",
-   "description": "Push a tall tower and it rocks slowly. A short house rocks quickly. Engineers use a rough rule of about one tenth of a second for each storey. So a 20-storey block sways about once every 2 seconds. In Mexico City in 1985, the soft clay shook about once every 2 seconds too. Most of the buildings that fell had about 6 to 15 storeys. As their walls cracked, their sway slowed toward the clay's beat. Each swing then grew bigger, like a swing pushed in time. Few buildings of 1 to 5 storeys, or of more than 15 storeys, were badly damaged.",
+   "definition": "The Indian plate pushes north into Asia along the Himalaya. In the Andaman Sea it sinks beneath a neighbouring plate. The first makes earthquakes. The second makes earthquakes and volcanoes.",
+   "description": "India rides on a plate that moves north-east about 5 centimetres a year. Along the Himalaya it presses into Asia. Both sides are thick continent, and neither sinks. The rock crumples, and faults there slip in large earthquakes. A volcano needs melted rock rising from below. That happens where a plate sinks, or where a plate pulls apart. Neither happens under the Himalaya, so they have no volcanoes. In the Andaman Sea the Indian plate does sink under its neighbour. There India has its one active volcano, Barren Island. Nobody lives on Barren Island. Faults far inside a plate can slip as well, though rarely. That happened at Latur in Maharashtra in 1993, in a region then thought to be quiet.",
    "examples": [
-    "A 5-storey building sways about once every half a second.",
-    "A 2-storey house rocks back and forth about five times each second.",
-    "The 44-storey Latin American Tower in Mexico City stood through the 1985 quake. It rests on piles that reach firm ground."
-   ],
-   "perspectives": [],
-   "art": "A row of buildings of different heights on shaking ground, with the middle-height ones swaying wildly and the others barely moving.",
-   "context": "This is resonance. You will see it with hanging strings in the second experiment.",
-   "definition": "Resonance is when something is pushed again and again in time with its own sway, so the swaying grows bigger and bigger.",
-   "one_view": "Engineers agree on resonance; they design buildings so their sway time does not match the ground's. The one-tenth rule is only rough, and cracking changes a building's sway time."
-  },
-  {
-   "concept": "Many small quakes, few big ones",
-   "status": "idea",
-   "description": "In 1944 two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds almost everywhere on Earth. For each step down in magnitude, there are roughly 10 times as many quakes. Across the world there are roughly 15 earthquakes of magnitude 7 a year. There are roughly 130 of magnitude 6, and about 1,300 of magnitude 5. Each step up in magnitude also means about 32 times more energy. Small quakes happen all the time. Big ones are rare, but the pattern says they will come.",
-   "examples": [
-    "Magnitude 8 or more: about one a year worldwide.",
-    "Magnitude 7: roughly 15 a year.",
-    "Magnitude 6: roughly 130 a year."
-   ],
-   "perspectives": [],
-   "art": "A bar chart with a tiny bar for magnitude 8, a taller bar for 7, a much taller bar for 6, and a bar for 5 that runs off the top.",
-   "context": "This idea lets you read a list of real earthquakes and spot the pattern, which you will do in the first activity.",
-   "one_view": "Seismologists agree on the pattern; they argue about how well it describes the very largest quakes."
-  },
-  {
-   "concept": "Aftershocks fade, but slowly",
-   "status": "defined",
-   "description": "After a big earthquake, the ground keeps shaking with smaller quakes called aftershocks. In 1891 a huge earthquake struck central Japan. A young scientist named Fusakichi Omori counted its aftershocks day after day. In 1894 he published a rule. The number of aftershocks each day falls roughly as one divided by the days since the main quake. On day 10 there are about half as many as on day 5. On day 100 there are about a tenth as many as on day 10. They fade, but a large aftershock can still come.",
-   "examples": [
-    "Day 1 after a big quake: many aftershocks.",
-    "Day 10: far fewer.",
-    "Day 100: only a few, but they still come."
-   ],
-   "perspectives": [],
-   "art": "A line graph that drops steeply at first and then flattens out into a long tail, with tiny houses shaking less and less along it.",
-   "context": "This idea explains why people are told to stay careful for weeks after a big quake.",
-   "definition": "Omori's law says the rate of aftershocks falls roughly as one divided by the time since the main quake.",
-   "one_view": "Seismologists agree aftershocks fade this way; they still cannot say when the largest aftershock will strike."
-  },
-  {
-   "concept": "India shakes, but has almost no volcanoes",
-   "status": "idea",
-   "description": "The Indian Plate moves north by a few centimetres every year and presses into Asia. At the Himalaya, two huge pieces of continent push on each other. Neither sinks easily, so rock crumples and strain builds on faults. Great quakes came at Kangra in 1905, in Bihar and Nepal in 1934, and in Nepal in 2015. Volcanoes need rock that sinks and melts, or hot rock that rises, so the Himalaya has none. India's one confirmed active volcano is Barren Island in the Andaman Sea, where the Indian Plate slides under its neighbour. Nobody lives there. Old faults inside a plate can slip too, as at Latur in 1993. Marie Tharp's maps of the Atlantic sea floor in the 1950s showed a rift down its middle. They helped scientists accept that plates move.",
-   "examples": [
-    "Himalaya: two continents pushing, many earthquakes, no volcanoes.",
-    "Barren Island: India's only confirmed active volcano, on the Andaman plate edge.",
-    "Latur, 1993: a quake in the middle of a plate, far from any edge."
+    "Large Himalayan earthquakes struck Kangra in 1905, Bihar and Nepal in 1934, Assam in 1950 and Nepal in 2015.",
+    "Barren Island is about 140 kilometres from Port Blair. It erupted in 1991 after more than 150 quiet years, and has erupted several times since.",
+    "In the 1950s the American geologist Marie Tharp mapped the floor of the Atlantic Ocean and found a rift along its middle. Her maps helped to convince scientists that plates move."
    ],
    "perspectives": [
     {
      "who": "Geologists",
-     "explanation": "Plate motion explains the Himalaya's quakes, Barren Island's eruptions, and why most of India has no volcanoes."
+     "explanation": "The movement of plates explains the Himalayan earthquakes, Barren Island's eruptions, and why most of India has no volcano. Why faults deep inside a plate slip, as at Latur, is still studied."
     },
     {
      "who": "Many Indian traditions",
-     "explanation": "The Earth is honoured as Bhumi or Prithvi, a mother and a living being. Many people who hold this view also study plates and build with care for the ground."
+     "explanation": "The Earth is honoured as Bhumi or Prithvi, a mother and a living being. Many people who hold this view also study plates and build with care. Science describes forces and rock, and cannot test whether the Earth is a being."
     }
    ],
    "art": "A map of India with the Himalaya shaded as a belt of quakes, a tiny flame mark at the Andaman Sea, and arrows showing the plate moving north.",
-   "context": "This idea links the lesson to plates: where plates push, strain builds, and that tells people where to watch the ground most closely.",
-   "one_view": "Geologists agree that plate motion causes the Himalaya's quakes; they still debate why quakes such as Latur happen far from plate edges. Science explains plates by forces and rock. Whether the Earth is also a being, as many traditions hold, is not something science can test."
+   "context": "This card says where India's earthquakes and its one volcano come from."
   },
   {
-   "concept": "A volcano gives signs as it wakes",
-   "status": "idea",
-   "description": "Rising magma cracks rock on its way up, causing swarms of small earthquakes. Magma also pushes the ground up, so the mountain bulges and tilts. Gases such as sulphur dioxide leak out. In March 1980, Mount St Helens in the USA was shaken by a swarm of small quakes. Soon its north side began to bulge outward by one or two metres a day. Scientists measured the bulge with lasers and tiltmeters. About two months later, the bulging side slid away and the volcano blasted sideways. Volcanoes do not all erupt the same way. Runny magma lets gas escape, so lava often flows quietly. Sticky magma traps gas, so the eruption can be explosive, as at Pinatubo.",
+   "concept": "Shaking travels through the Earth as waves, and instruments record them",
+   "status": "defined",
+   "definition": "Seismic waves are the waves of shaking that spread out from an earthquake. A seismograph is an instrument that draws a wiggly line as the ground moves.",
+   "description": "The slip happens in one place, yet people feel it hundreds of kilometres away. The shaking travels as waves through rock, as ripples travel across a pond. Two kinds travel through the ground. The first to arrive are P waves. They push and pull the rock and move at about 6 kilometres each second. S waves come next. They shake the rock from side to side, move at about 3.5 kilometres each second, and do more damage. A seismograph records both. The gap in time between the P wave and the S wave tells how far away the earthquake was. Readings from three or more stations fix the place. The same waves pass through the deep Earth and show what is inside.",
    "examples": [
-    "Swarms: many small quakes as rock cracks.",
-    "Bulging and tilting: the ground rising as magma pushes up.",
-    "Gas: more sulphur dioxide leaking from the vents."
+    "If the S wave arrives 10 seconds after the P wave, the earthquake was roughly 80 kilometres away.",
+    "In 1936 CE the Danish scientist Inge Lehmann studied waves that had passed through the middle of the Earth. She showed that the Earth has a solid inner core inside its liquid outer core.",
+    "Hang a pen on a 30-centimetre string so that its tip touches a strip of paper. Shake the table, and the heavy pen tends to stay still while the paper moves under it. That is a simple seismograph."
+   ],
+   "perspectives": [],
+   "one_view": "How seismic waves travel is measured every day by thousands of instruments and is agreed.",
+   "art": "An earthquake under the ground sending out two rings of waves marked P and S, and a seismograph on the surface drawing a small wiggle followed by a large one.",
+   "context": "This card explains how shaking travels and how it is recorded, which the cards on magnitude and warnings use."
+  },
+  {
+   "concept": "Magnitude measures the size of an earthquake, and each step up means about 32 times the energy",
+   "status": "defined",
+   "definition": "Magnitude is a number for the size of an earthquake at its source. Each whole step up means a swing 10 times bigger on the record, and about 32 times as much energy released.",
+   "description": "How big was an earthquake? Scientists give one number for the whole event, called its magnitude. It is worked out from the records of seismographs. The scale does not go up evenly, like a ruler. Each whole step means the ground swings 10 times as far on the record. In energy, each step is about 32 times as much. Two steps are 32 times 32, which is about 1,000 times. So a magnitude 7 earthquake releases about 1,000 times the energy of a magnitude 5. Magnitude tells the size at the source. It does not tell how hard a certain town was shaken. That depends on the distance, the depth, and the ground under the town.",
+   "examples": [
+    "Latur in 1993 was magnitude 6.2. Bhuj in 2001 was magnitude 7.7. Bhuj released about 180 times as much energy.",
+    "The great earthquake off Sumatra in 2004 was about magnitude 9.1, about 1,000 times the energy of a magnitude 7.1.",
+    "Charles Richter made the first magnitude scale in California in 1935 CE. Scientists now use a newer scale that works for the largest earthquakes too."
+   ],
+   "perspectives": [],
+   "one_view": "The meaning of magnitude and the figure of about 32 times for each step are agreed.",
+   "art": "A staircase where each step is much taller than the one before, marked 5, 6, 7 and 8, with a small flame on step 5 and a huge one on step 8.",
+   "context": "This card explains the magnitude number that news reports give, and why one step is a large jump."
+  },
+  {
+   "concept": "Small earthquakes are common and large ones are rare, in a steady pattern",
+   "status": "defined",
+   "definition": "For each whole step down in magnitude, there are about 10 times as many earthquakes. This is called the Gutenberg-Richter rule.",
+   "description": "The Earth has earthquakes every day. Almost all are too small to feel. In 1944 CE two scientists in California, Beno Gutenberg and Charles Richter, counted earthquakes of each size. They found a pattern that holds nearly everywhere. Go one step down in magnitude, and there are about 10 times as many earthquakes. In a usual year the whole world has about 1 earthquake of magnitude 8 or more. It has about 15 of magnitude 7, about 130 of magnitude 6, and about 1,300 of magnitude 5. So a small earthquake nearby is ordinary. The pattern also says something sober. In a region with many small earthquakes, a large one will come one day, though nobody can name the day.",
+   "examples": [
+    "Open any list of the past month's earthquakes. You should find about ten times as many of magnitude 5 as of magnitude 6.",
+    "Because each step up is 32 times the energy, the few large earthquakes release far more energy than all the small ones together.",
+    "The pattern counts earthquakes over a whole region and many years. It says nothing about one fault next week."
+   ],
+   "perspectives": [],
+   "one_view": "The pattern is agreed. Scientists argue about whether it holds for the very largest earthquakes a fault can make.",
+   "art": "A bar chart with a tiny bar for magnitude 8, a taller bar for 7, a much taller bar for 6, and a bar for 5 that runs off the top.",
+   "context": "This card gives the pattern in earthquake sizes, which you can check on a real list."
+  },
+  {
+   "concept": "Aftershocks follow a large earthquake and fade slowly",
+   "status": "defined",
+   "definition": "An aftershock is a smaller earthquake that follows a large one in the same area. Omori's law says the number of aftershocks each day falls roughly as one divided by the number of days since the main earthquake.",
+   "description": "A large earthquake is seldom alone. The slip changes the load on the rock round about, and nearby faults adjust with smaller earthquakes. These are called aftershocks. In 1891 CE a great earthquake struck central Japan, and a young scientist, Fusakichi Omori, counted the aftershocks day by day. He found a rule and published it in 1894 CE. The number each day falls as one divided by the days gone by. If day 5 has 40 aftershocks, day 10 has about 20 and day 100 about 2. The fading is quick at first and then very slow. A fairly strong aftershock can still come weeks later. That is why people are asked to stay out of cracked buildings until an engineer has checked them.",
+   "examples": [
+    "After the Bhuj earthquake of 2001, aftershocks went on for many months.",
+    "After the Nepal earthquake of April 2015, a large aftershock of magnitude 7.3 came 17 days later.",
+    "If the ground shakes again after an earthquake, do the same as the first time: drop, cover and hold on."
+   ],
+   "perspectives": [],
+   "one_view": "Seismologists agree aftershocks fade this way. They still cannot say when the largest aftershock will strike.",
+   "art": "A line graph that drops steeply at first and then flattens out into a long tail, with tiny houses shaking less and less along it.",
+   "context": "This card explains aftershocks and why care is needed for weeks after a large earthquake."
+  },
+  {
+   "concept": "The same earthquake shakes soft ground harder than rock",
+   "status": "defined",
+   "definition": "Shaking that passes from hard rock into soft soil or clay becomes bigger and lasts longer. Engineers call this ground amplification.",
+   "description": "Two towns at the same distance from an earthquake can be shaken very differently. The ground under each decides. On 19 September 1985 a large earthquake struck off the Pacific coast of Mexico. Mexico City was more than 350 kilometres away. Parts of the city on hard rock shook gently. Yet hundreds of buildings in the centre collapsed. The centre stands on the soft clay of an old lake bed. Soft ground behaves like a bowl of jelly on a tray. Tap the tray lightly and the jelly wobbles far more than the tray, and goes on wobbling. The clay swayed about once every 2 seconds, again and again, for more than a minute.",
+   "examples": [
+    "Parts of Delhi along the Yamuna, of Kolkata, and of Chennai near the coast and its rivers stand on soft, young soil.",
+    "Engineers make maps of a city's ground, block by block, so that buildings on soft soil can be made stronger.",
+    "A building on rock usually feels less shaking than one on soft soil a few kilometres away."
+   ],
+   "perspectives": [],
+   "one_view": "That soft ground makes shaking bigger is agreed. How much bigger must be measured place by place.",
+   "art": "A cut-away view of a city on a bowl of soft clay, with big wiggle lines in the clay and small ones in the rock hills around.",
+   "context": "This card explains why one earthquake does very different harm in two places."
+  },
+  {
+   "concept": "Shaking can turn loose, wet sand into a liquid for a short time",
+   "status": "defined",
+   "definition": "Liquefaction happens when shaking makes loose sand that is full of water lose its strength and flow like a thick liquid for a while.",
+   "description": "Soft ground can do something stranger than wobble. Sand is grains with small gaps between them. Where the sand lies below the level of underground water, the gaps are full of water. Normally the grains press on one another, and that pressing holds up whatever stands on top. Strong shaking jostles the grains, and they try to settle closer together. The water in the gaps is in the way and cannot escape quickly. So the water takes the load and pushes the grains apart. For some seconds or minutes the grains hardly touch. The sand behaves as a thick liquid. Heavy things sink or tilt, and light things such as empty pipes float up. When the water drains away, the ground is firm again.",
+   "examples": [
+    "In Niigata, Japan, in 1964, four-storey blocks of flats tilted over on liquefied sand. Their walls hardly cracked, and people walked out along them.",
+    "In the Bhuj earthquake of 2001, sand and water spouted from the ground over wide stretches of the Rann of Kutch.",
+    "At the edge of the sea, wet sand turns soft when you wiggle your feet and firm again when you stand still."
+   ],
+   "perspectives": [],
+   "one_view": "Engineers agree on how liquefaction works. The hard part is mapping exactly which ground will liquefy.",
+   "art": "Four apartment blocks leaning at different angles, one lying on its side, beside a river.",
+   "context": "This card explains the main idea of the lesson, which the Sinking House experiment makes in a tray."
+  },
+  {
+   "concept": "Every building has its own beat, and shaking in time with that beat makes it sway most",
+   "status": "defined",
+   "definition": "Resonance happens when something is pushed again and again in time with its own natural sway. Each push adds to the last, and the sway grows large.",
+   "description": "Push a child on a swing. If you push each time the swing comes back, small pushes build a high swing. Pushes at any other moment do little. Buildings have a natural sway as well. A tall tower rocks slowly and a low house rocks quickly. Engineers use a rough rule of one tenth of a second for each storey. So a 10-storey block sways about once a second, and a 20-storey block about once every 2 seconds. In Mexico City in 1985 the clay swayed about once every 2 seconds. Most buildings that fell had 6 to 15 storeys. As their frames cracked, their sway slowed towards 2 seconds. Then each swing of the ground added to the last.",
+   "examples": [
+    "The 44-storey Latin American Tower in Mexico City stood through the 1985 earthquake. Its sway is much slower than 2 seconds, and it rests on piles driven down to firm ground.",
+    "Few buildings of 1 to 5 storeys were badly damaged in the city centre in 1985.",
+    "Hang three strings of different lengths from a stick, each with a weight. Shake the stick in time with one string, and that string swings far more than the others."
+   ],
+   "perspectives": [],
+   "one_view": "Resonance is agreed physics. The one-tenth rule is only rough, and cracking changes a building's sway, so engineers calculate each building separately.",
+   "art": "A row of buildings of different heights on shaking ground, with the middle-height ones swaying wildly and the others barely moving.",
+   "context": "This card explains resonance, which the Swaying Strings experiment shows."
+  },
+  {
+   "concept": "Buildings cause most of the harm in an earthquake, so India maps the risk and sets building rules",
+   "status": "defined",
+   "definition": "A seismic zone is an area marked on India's official map by how strong its earthquake shaking is likely to be. The zones run from II, the lowest, to V, the highest.",
+   "description": "The shaking of the ground seldom hurts anyone directly. Most people who die in earthquakes die because a building falls. So the most useful thing a country can do is build well. At Latur in 1993, many houses had thick walls of loose stone and heavy roofs. They fell in the night, and about 10,000 people died. At Bhuj in Gujarat, on 26 January 2001, about 20,000 people died, many in badly built blocks of flats. India's building code, IS 1893, puts every place into a zone from II to V. More than half of India's land lies in zones III, IV and V. The code tells engineers how strong a building in each zone must be.",
+   "examples": [
+    "Guwahati, Srinagar, Bhuj and the Andaman and Nicobar Islands are in zone V. Delhi is in zone IV. Chennai, Mumbai and Kolkata are in zone III. Bengaluru and Hyderabad are in zone II.",
+    "A safe building is tied together. Its walls, floors and roof are joined by bands and steel so that they move as one box.",
+    "Some round mud houses of Kutch, called bhungas, are reported to have stood in 2001 where newer buildings fell. In Himachal Pradesh, old kath-kuni houses lace timber through stone."
    ],
    "perspectives": [
     {
-     "who": "Volcanologists at the US Geological Survey",
-     "explanation": "Swarms, bulging and gas together are the best warning signs we have."
+     "who": "Structural engineers who write the building code",
+     "explanation": "Every design, old or new, must be tested by calculation and on shaking tables. A tradition by itself is not proof of safety."
     },
     {
-     "who": "Many volcanologists who study restless volcanoes",
-     "explanation": "Many volcanoes show these signs and never erupt, so the signs are clues, not certainties."
-    },
-    {
-     "who": "Many Native Hawaiian families",
-     "explanation": "Kilauea is the home of Pele, a goddess, and a sacred place. Families who hold this view and scientists both watch the mountain closely."
+     "who": "Builders of Kutch and conservation architects",
+     "explanation": "Bhungas and kath-kuni houses were shaped by generations who lived through earthquakes. Their low, light, well-tied forms deserve study before they are replaced."
     }
    ],
-   "art": "A mountain with a swollen side, small lines showing quakes beneath it, a puff of gas at the top and a scientist aiming an instrument from far away.",
-   "context": "This idea is the basis of the Alert Level card game, where you decide what the signs mean."
+   "art": "A map of India shaded in four tones for zones II to V, beside a small house drawn with bands tying its walls together at the base, the windows and the roof.",
+   "context": "This card explains why buildings matter most and how India grades its earthquake risk."
   },
   {
-   "concept": "People can trigger earthquakes",
-   "status": "idea",
-   "description": "The Koyna Dam in Maharashtra was built in a region thought to be stable, far from any plate edge. Its lake began to fill in 1962, and small quakes began soon after. At 4:21 in the morning on 11 December 1967, a magnitude 6.3 earthquake struck. About 180 people died and the town of Koynanagar was badly damaged. Many scientists think the weight of the lake, and water seeping into old cracks, helped faults slip. Quakes there still rise and fall with the water level.",
+   "concept": "When the ground shakes: drop, cover and hold on",
+   "status": "defined",
+   "definition": "Drop, cover and hold on is the advice of India's National Disaster Management Authority, the NDMA, for the moment an earthquake starts.",
+   "description": "Most earthquakes that a person feels are small and do no harm. It still helps to know what to do, because knowing keeps you calm. India's disaster authority, the NDMA, gives three steps. Drop to your hands and knees, so the shaking cannot throw you down. Cover your head and neck, under a strong table if one is near. Hold on until the shaking stops. Stay away from windows, mirrors and tall shelves. Do not run out while the ground is moving, because falling glass and bricks near doorways hurt many people. If you are outdoors, move to open ground, away from buildings, walls and wires. Afterwards, go out calmly by the stairs. Do not use a lift.",
    "examples": [
-    "Koyna, 1967: the largest earthquake known to have been triggered by a reservoir.",
-    "Since 1967 Koyna has had more than 20 quakes of magnitude 5 or more.",
-    "Pumping water deep underground has triggered quakes in other countries too."
+    "A person in a wheelchair locks the wheels, bends forward and covers the head and neck.",
+    "In an emergency anywhere in India, call 112.",
+    "A plan made on a calm day helps. Choose a meeting place outside and save 112 on every phone. Ask one neighbour to check on anyone who needs help to move."
+   ],
+   "perspectives": [],
+   "one_view": "These steps follow the NDMA's published guidance. Schools and offices in zones IV and V practise them in drills.",
+   "art": "A family of different ages crouched under a sturdy table, with a neighbour's hand reaching out to a person in a wheelchair, and a round mud house standing in the background.",
+   "context": "This card gives the safety steps for an earthquake, as India's disaster authority advises."
+  },
+  {
+   "concept": "A tsunami is a set of long sea waves made when the sea floor moves suddenly",
+   "status": "defined",
+   "definition": "A tsunami is a series of very long waves in the sea. Most tsunamis are made when an earthquake lifts or drops a wide area of sea floor.",
+   "description": "When a large earthquake under the sea lifts the sea floor, all the water above is lifted too. The water spreads out as long, low waves. In the deep ocean they travel at about 700 kilometres an hour, as fast as a jet plane. A ship there would hardly notice them. Near the shore the waves slow down and grow tall. On 26 December 2004 an earthquake of about magnitude 9.1 struck off Sumatra. The waves reached the Andaman and Nicobar Islands in minutes and the coast of Tamil Nadu in about two hours. More than 225,000 people died in 14 countries. The Indian Ocean then had no warning system. India now has one, at Hyderabad, working day and night.",
+   "examples": [
+    "NDMA advice near the coast: if strong shaking lasts 20 seconds or more, drop, cover and hold on. Then go at once to higher ground, about 30 metres up or 3 kilometres inland, and keep away from rivers.",
+    "If the sea suddenly pulls far back from the beach, leave the beach at once. Do not wait for a siren, and do not go to look.",
+    "The Indian Tsunami Early Warning Centre at Hyderabad, set up in 2007, can send a warning within about 10 minutes of a large undersea earthquake."
+   ],
+   "perspectives": [],
+   "one_view": "How tsunamis form and travel is agreed, and their arrival times can be calculated.",
+   "art": "A cross-section of the sea: the sea floor jumping up at one side, long low waves crossing deep water, and the waves rising tall near a beach.",
+   "context": "This card explains tsunamis and what to do near the sea, as India's disaster authority advises."
+  },
+  {
+   "concept": "A warning can be a story: Smong, the Moken and the Onge",
+   "status": "defined",
+   "definition": "Traditional warning knowledge is advice about a danger, passed down as stories, songs or carved stones. It can last for generations with no instrument.",
+   "description": "In 2004 some communities close to the earthquake lost very few people. Simeulue is an Indonesian island that was only about 60 kilometres from the place where the earthquake began. The waves arrived within minutes. Islanders there grow up with a story from a tsunami of 1907. If the ground shakes hard and the sea draws back, run to the hills. Their word for the wave is Smong. In 2004 nearly everyone ran, and nearly everyone lived. The Moken, who live by the Andaman Sea in boats and shore villages, tell of the Laboon, a wave that swallows the shore. Many Moken moved to high ground in time. In India's Andaman Islands, almost all of the Onge people survived as well.",
+   "examples": [
+    "In Aneyoshi in Japan, villagers set up a stone after the tsunamis of 1896 and 1933. It says: do not build your homes below this point. In 2011 the water is reported to have stopped just below the stone.",
+    "Tilly Smith, a ten-year-old visitor on a beach in Thailand in 2004, had learned the signs in school two weeks earlier. She told her parents, and the beach was cleared.",
+    "A story has to be retold to stay alive. Simeulue parents tell the Smong story and sing it to their children."
+   ],
+   "perspectives": [
+    {
+     "who": "Elders of Simeulue, of the Moken and of the Onge",
+     "explanation": "A story learned in childhood works in the first minutes, when no message from far away could arrive in time."
+    },
+    {
+     "who": "Scientists at tsunami warning centres",
+     "explanation": "Instruments can warn a far coast where nobody felt the earthquake. Stories protect people close to the source. The two together cover both."
+    }
+   ],
+   "art": "Villagers walking uphill in a calm line away from a beach where the sea has pulled far back, with an elder pointing the way.",
+   "context": "This card shows that warning knowledge can be carried by people as well as by instruments."
+  },
+  {
+   "concept": "Nobody can predict the day of an earthquake, and a few seconds of warning are possible once one starts",
+   "status": "debated",
+   "definition": "A prediction would name the place, time and size of an earthquake beforehand. A forecast gives the chance of one over many years. An early warning is an alert sent after an earthquake has begun, before the strong shaking arrives.",
+   "description": "Can anyone say that an earthquake will strike a town next Tuesday? No. Scientists have looked for a reliable sign for more than a hundred years and have not found one. What they can give is a forecast. They use the pattern of small and large earthquakes and the speed of the plates. From these they work out the chance of strong shaking in a region over the next 30 or 50 years. That is what the zone map is built from. A third thing has become possible. P waves travel faster than the damaging S waves. Instruments near the fault catch the P wave, and a message can reach a city some seconds before the strong shaking. Those seconds are enough to drop, cover and hold on.",
+   "examples": [
+    "Uttarakhand has an early warning system with a phone app, built with the Indian Institute of Technology Roorkee.",
+    "A city 100 kilometres from the fault may get about 15 to 20 seconds of warning. A town right above the fault gets none.",
+    "Before the L'Aquila earthquake in Italy in 2009, weeks of small earthquakes came first. Most such swarms elsewhere end with no large earthquake."
+   ],
+   "perspectives": [
+    {
+     "who": "Most seismologists",
+     "explanation": "Faults are too complicated, and too well hidden, for the day of an earthquake ever to be named. Effort is better spent on strong buildings and early warning."
+    },
+    {
+     "who": "Seismologists who study swarms and other signs",
+     "explanation": "Some large earthquakes do follow swarms of small ones. With enough instruments, the chance for the coming days might one day be stated, as weather forecasts state the chance of rain."
+    },
+    {
+     "who": "People in many countries who watch non-human animals",
+     "explanation": "Reports of dogs, toads and snakes behaving oddly before earthquakes are very old. Careful studies have not yet found a sign that works every time, and the question is still being tested."
+    }
+   ],
+   "art": "A fault on the left sending a fast thin wave and a slow strong wave towards a city on the right, with a phone in the city showing an alert between the two.",
+   "context": "This card separates prediction, forecast and early warning, and says honestly what is not possible."
+  },
+  {
+   "concept": "People can set off earthquakes, as at the Koyna dam",
+   "status": "defined",
+   "definition": "A triggered earthquake is one that human activity helps to start, on a fault that was already under strain. A reservoir is the lake held back by a dam.",
+   "description": "Plates build up the strain in rock. People cannot do that. Yet people can give the last small push to a fault that is already close to slipping. The Koyna dam in Maharashtra stands on the Deccan, far from any plate edge, in country once thought to be free of earthquakes. Its reservoir began to fill in 1962. Small earthquakes began soon after. Before dawn on 11 December 1967, an earthquake of magnitude 6.3 struck. About 180 people died, and the town of Koynanagar was badly damaged. The weight of the water presses on the rock. Water also seeps down into old cracks and makes it easier for the two sides to slide. Earthquakes at Koyna still rise and fall with the level of the reservoir.",
+   "examples": [
+    "Koyna has had more than 20 earthquakes of magnitude 5 or more since 1967.",
+    "Indian scientists have drilled a hole about 3 kilometres deep near Koyna to study the fault directly.",
+    "In some countries, pumping waste water deep underground has set off earthquakes."
    ],
    "perspectives": [
     {
      "who": "Harsh Gupta and other Indian seismologists",
-     "explanation": "Koyna is the clearest case of a lake triggering quakes, because the quakes rise and fall with the water."
+     "explanation": "Koyna is the clearest case in the world of a reservoir setting off earthquakes, because the earthquakes follow the water level year after year."
     },
     {
-     "who": "Some geologists",
-     "explanation": "The faults were already close to slipping, so the lake only set off quakes that would have come anyway, perhaps much later."
+     "who": "Geologists who stress the faults' own strain",
+     "explanation": "The faults were already near to slipping. The reservoir set the date of earthquakes that would have come at some time anyway."
     }
    ],
    "art": "A dam holding back a wide lake in green hills, with small cracks in the rock below the water.",
-   "context": "This idea shows that people can change how the ground behaves, which raises questions about where to build."
+   "context": "This card shows that human works can change how the ground behaves."
   },
   {
-   "concept": "A warning works only if people act on it",
-   "status": "idea",
-   "description": "Before Pinatubo erupted in 1991, many people nearby did not believe the mountain was a volcano. Scientists made a simple scale of five alert levels. Each level said how soon an eruption might come. They drew a hazard map showing which places were in danger. They also showed officials a film of other eruptions, made by the French volcanologists Katia and Maurice Krafft. Many Aeta people, who had lived on the slopes for generations, were among those moved. Many Aeta hold the mountain sacred. Sadly, the Kraffts were killed at Unzen in Japan on 3 June 1991, twelve days before Pinatubo's great eruption.",
+   "concept": "A volcano usually gives signs before erupting, which makes volcanoes easier to forecast than earthquakes",
+   "status": "defined",
+   "definition": "Magma is melted rock under the ground. As magma rises under a volcano, it causes swarms of small earthquakes, makes the ground bulge, and lets out more gas.",
+   "description": "A volcano is an opening where melted rock from below, called magma, reaches the surface. Magma has to force a path upwards, and that gives notice. It cracks rock as it rises, which makes swarms of small earthquakes. It pushes the mountain outwards, so the slopes bulge and tilt by amounts that instruments can measure. Gases such as sulphur dioxide leak from vents in growing amounts. In March 1980, small earthquakes began under Mount St Helens in the United States. The north side of the mountain then bulged outwards by more than a metre a day. Scientists moved people away. Two months later that side slid off and the volcano exploded sideways. The signs are clues. Many volcanoes show them and then go quiet again.",
    "examples": [
-    "Level 3 at Pinatubo: an eruption is possible within two weeks.",
-    "Level 4: an eruption is possible within 24 hours.",
-    "Level 5: an eruption is happening now."
+    "Runny magma lets gas escape, so lava flows out fairly quietly, as in Hawaii. Sticky magma traps gas, so the eruption can be explosive.",
+    "Satellites watch Barren Island, India's one active volcano, because nobody lives close enough to see it.",
+    "Many Native Hawaiian families honour the volcano Kilauea as the home of Pele, and watch the mountain closely, as scientists do."
    ],
    "perspectives": [
     {
-     "who": "Chris Newhall and Raymundo Punongbayan",
-     "explanation": "Clear levels, a hazard map and the Krafft film together made people believe the danger."
+     "who": "Volcano scientists at observatories",
+     "explanation": "Swarms of earthquakes, bulging and gas, read together, are the best warning signs available."
     },
     {
-     "who": "The US Geological Survey report on Pinatubo",
-     "explanation": "Fast action by local leaders, and smaller eruptions that convinced doubters, mattered too, and luck played a part."
+     "who": "Volcano scientists who study restless volcanoes",
+     "explanation": "Many volcanoes show all three signs and do not erupt. So a warning must say 'possible', and people must be told what that means."
+    },
+    {
+     "who": "Many Native Hawaiian families",
+     "explanation": "Kilauea is sacred and is the home of Pele. Knowledge of the mountain's moods has been handed down for many generations."
+    }
+   ],
+   "art": "A mountain with a swollen side, small lines showing quakes beneath it, a puff of gas at the top and a scientist aiming an instrument from far away.",
+   "context": "This card explains the signs of a waking volcano, which the Alert Level game uses."
+  },
+  {
+   "concept": "A forecast saves lives only when people understand it and act: Pinatubo, 1991",
+   "status": "defined",
+   "definition": "An alert level is a simple step on a scale, usually numbered, that tells people how soon an eruption may come and what to do.",
+   "description": "Reading the signs is half the work. The other half is being believed. Forest covered the slopes of Mount Pinatubo in the Philippines, and the mountain had not erupted for about 500 years. Many people nearby did not know that Pinatubo was a volcano. In April 1991 steam burst from its side. Philippine scientists led by Raymundo Punongbayan, with an American team, set up instruments. They then did three plain things. They made a scale of five alert levels. They drew a map of the places in danger. They showed officials and villagers a film of what eruptions do. More than 60,000 people moved away. On 15 June 1991 Pinatubo erupted, in the second-largest eruption of the 1900s. At least 5,000 lives were saved.",
+   "examples": [
+    "Level 3 meant an eruption was possible within two weeks. Level 4 meant possible within 24 hours. Level 5 meant an eruption had begun.",
+    "The film was made by the French volcano scientists Katia and Maurice Krafft. They died at Mount Unzen in Japan on 3 June 1991, twelve days before Pinatubo's great eruption.",
+    "Many Aeta people, who had lived on Pinatubo's slopes for generations, were among those who had to leave their homes."
+   ],
+   "perspectives": [
+    {
+     "who": "Raymundo Punongbayan, Chris Newhall and their teams",
+     "explanation": "Simple levels, a map and a film made the danger real to people who had never seen an eruption."
+    },
+    {
+     "who": "The later report on Pinatubo by the United States Geological Survey",
+     "explanation": "Quick decisions by local leaders mattered as much. So did some good fortune: small early eruptions convinced those who still doubted."
     }
    ],
    "art": "A scientist pointing at a chart of five coloured levels, while village elders watch a film of a volcano on a screen.",
-   "context": "This idea connects the science of warning signs with the people who must decide what to do."
+   "context": "This card joins the science of warning signs to the people who must decide to move."
   },
   {
-   "concept": "A warning can be a story: smong and the Moken",
-   "status": "idea",
-   "description": "A tsunami is a set of long sea waves made when the sea floor moves, most often in a big undersea quake. In deep sea they travel about as fast as a jet plane, around 700 km an hour. On 26 December 2004 a quake of about magnitude 9.1 off Sumatra sent tsunamis across the Indian Ocean. More than 225,000 people died in 14 countries, including on the coasts of Tamil Nadu, Kerala and the Andaman and Nicobar Islands. On Simeulue island in Indonesia, elders told a story from the tsunami of 1907. If the ground shakes hard and the sea pulls back, run to the hills. They call the wave smong. Most islanders reached high ground. The Moken, sea nomads of the Andaman Sea, tell of the laboon, a wave that eats people. Many fled uphill.",
-   "examples": [
-    "Simeulue, 2004: the smong story sent most people to high ground.",
-    "Moken of the Surin Islands, 2004: elders' stories of the laboon told them what a sea pulling back can mean.",
-    "Andaman Islands, 2004: almost all the Onge people survived.",
-    "India today: the Indian Tsunami Early Warning Centre at INCOIS in Hyderabad, set up in 2007, sends warnings to the coasts.",
-    "NDMA advice: if shaking near the coast lasts 20 seconds or more, drop, cover and hold on. Then go at once to higher ground, about 30 metres up or 3 km inland, away from rivers. If the sea pulls back suddenly, leave the beach. Do not wait for a siren."
-   ],
-   "perspectives": [
-    {
-     "who": "Elders of Simeulue and the Moken",
-     "explanation": "Stories handed down over generations carry warnings that last longer than any machine."
-    },
-    {
-     "who": "Scientists at warning centres such as INCOIS",
-     "explanation": "Sea-floor sensors can detect a tsunami hours before it reaches a far coast, where nobody felt shaking, so stories and instruments work best together."
-    }
-   ],
-   "art": "Villagers walking uphill in a calm line away from a beach where the sea has pulled far back, with an elder pointing the way.",
-   "context": "This idea follows warnings from a mountain to the sea: a warning works when people remember it and act on it, even with no instrument."
-  },
-  {
-   "concept": "How should scientists talk about risk?",
+   "concept": "How should scientists speak about a small chance of a great danger?",
    "status": "debated",
-   "description": "From December 2008, many small quakes shook the city of L'Aquila in Italy, and people were frightened. On 31 March 2009, experts met to discuss the risk. Afterwards an official told a reporter that the small quakes were letting the fault relax, which was good news. Most scientists say that idea is wrong. Six days later, a magnitude 6.3 earthquake killed 309 people. Seven experts were found guilty in 2012. A higher court later cleared the six scientists, and only the official's conviction stayed.",
+   "definition": "Risk is the chance that something harmful will happen, together with how bad it would be. Telling people about a risk clearly is a skill of its own.",
+   "description": "From December 2008, hundreds of small earthquakes shook the city of L'Aquila in Italy. People were frightened and wanted advice. On 31 March 2009 a group of experts met. Afterwards an official told a reporter that the small earthquakes were letting the fault release its energy, and that this was good news. That idea is mistaken. Two steps of magnitude are about 1,000 times in energy, so a few hundred small earthquakes release very little of a fault's strain. Six days later an earthquake of magnitude 6.3 struck, and 309 people died. In 2012 a court found seven people guilty. A higher court later cleared the six scientists. The official's conviction stood. Nobody had been asked to predict the earthquake. The argument was over what people had been told.",
    "examples": [
-    "The swarm before L'Aquila did come before a deadly quake.",
-    "Most swarms elsewhere end with no big quake at all.",
-    "Saying 'we do not know' is honest, but people still need advice on what to do."
+    "Most swarms of small earthquakes end quietly. A few do not. Both facts have to be said together.",
+    "'We do not know' is honest. People still need to hear what they can do, such as checking their house and making a plan.",
+    "In the One-Minute Warning challenge you write a short notice for a town in the same position."
    ],
    "perspectives": [
     {
      "who": "Many seismologists around the world",
-     "explanation": "Scientists cannot predict earthquakes, and putting them on trial makes experts afraid to speak."
+     "explanation": "Scientists cannot predict earthquakes. Putting them on trial will make experts afraid to say anything at all."
     },
     {
-     "who": "Some families in L'Aquila",
-     "explanation": "The problem was the calming message. Some said they would have slept outside that night without it."
+     "who": "Some families of L'Aquila",
+     "explanation": "They did not blame anyone for failing to predict. They blamed a calming message. Some said that without it they would have slept outdoors that night, as their grandparents used to do."
+    },
+    {
+     "who": "Researchers who study how risk is explained",
+     "explanation": "Give the chance as a number, say plainly what is not known, and always add something people can do."
     }
    ],
    "art": "A worried crowd in an old stone square, and a group of experts at a long table with microphones.",
-   "context": "This is the big question of the lesson. You will try to write a better warning in the challenge."
-  },
-  {
-   "concept": "Ready for the shaking: strong buildings and a plan",
-   "status": "idea",
-   "description": "Most people who die in earthquakes die when buildings fall. At 8:46 on the morning of 26 January 2001, a magnitude 7.7 earthquake struck Kutch in Gujarat. About 20,000 people died. Many fallen buildings had weak stone walls or poor frames. Some round mud houses of Kutch, called bhungas, are said to have stood where newer buildings fell. Engineers praise their low round shape and light roofs, but not every bhunga survived. India's building rules, IS 1893, place every area in a seismic zone from II to V. More than half of India's land is in zones III to V. So engineers design for the shaking each place is likely to get.",
-   "examples": [
-    "Kutch, 2001: weak stone walls and poor frames fell, while some bhungas stood.",
-    "Latur, 1993: many heavy stone houses with heavy roofs fell, and about 10,000 people died.",
-    "NDMA steps when the ground shakes: drop to your hands and knees, cover your head and neck under a sturdy table, and hold on until it stops. Outside, go to open ground away from buildings and wires. Afterwards, call 112 if anyone needs help.",
-    "A wheelchair user locks the wheels, covers head and neck, and holds on.",
-    "A plan for any family: a meeting place outside, and 112 saved on every phone. Pick a neighbour or friend to check on anyone who needs help to move, such as older people, babies or someone living alone."
-   ],
-   "perspectives": [
-    {
-     "who": "Many engineers",
-     "explanation": "Any building, old or new, should be tested against shaking, because a tradition is not proof."
-    },
-    {
-     "who": "Kutch builders and conservation architects",
-     "explanation": "Local skills, such as bhungas and Himalayan kath-kuni houses that lace wood through stone, are said to have stood through quakes. They deserve study and care."
-    }
-   ],
-   "art": "A family of different ages crouched under a sturdy table, with a neighbour's hand reaching out to a person in a wheelchair, and a round mud house standing in the background.",
-   "context": "This idea turns the lesson into action: knowing how ground and buildings shake tells people how to build and what to do."
+   "context": "This card gives the hard question of the lesson: how to warn people truthfully."
   }
  ],
  "agreed": [
   {
-   "text": "Loose, wet sand is the ground most likely to liquefy.",
-   "evidence": "In Niigata in 1964, damage was worst on loose sand near the river, while the older, firmer sand dunes along the coast had almost no damage."
+   "text": "Loose sand that is full of water is the ground most likely to liquefy.",
+   "evidence": "In Niigata in 1964, engineers mapped the damage street by street. It was worst on loose, wet sand near the river. The older, firmer sand of the dunes along the coast had almost none."
   },
   {
-   "text": "Most volcanoes show warning signs before a big eruption.",
-   "evidence": "At Pinatubo, small quakes, steam explosions and rising gas came for more than two months before the great eruption of 15 June 1991."
+   "text": "Buildings that follow an earthquake code fall far less often.",
+   "evidence": "After the Bhuj earthquake of 2001, engineers surveyed thousands of buildings. Those with bands tying the walls together, and frames built to the code, mostly stood beside others of the same height that fell."
   },
   {
-   "text": "Aftershocks follow nearly every large earthquake and grow fewer with time.",
-   "evidence": "Omori's rule, first fitted to the 1891 Mino-Owari quake in Japan, still fits aftershock counts from Japan, California and New Zealand today."
+   "text": "A tsunami's arrival time can be worked out from the depth of the sea.",
+   "evidence": "The speed of the wave depends only on the depth of the water. In 4,000 metres of water the sum gives about 710 kilometres an hour. Tide gauges round the Indian Ocean in 2004 recorded arrivals that match such sums."
   }
  ],
  "challenging": [
   {
-   "claim": "Many small quakes let a fault relax, so a big quake becomes less likely.",
-   "who": "Said by an official before the L'Aquila quake, and still widely believed.",
-   "for": "Each small quake does let a fault slip a little.",
-   "against": "A magnitude 4 quake releases about a thousand times less energy than a magnitude 6 one, so many small quakes cannot use up the strain. Swarms also sometimes come just before big quakes.",
+   "claim": "Many small earthquakes let a fault release its energy, so a large one becomes less likely.",
+   "who": "An Italian civil protection official before the L'Aquila earthquake of 2009, and many people still",
+   "for": "Each small earthquake does let the fault slip a little.",
+   "against": "A magnitude 4 earthquake releases about one thousandth of the energy of a magnitude 6. A thousand of them would be needed to do the same work, and swarms have far fewer. Some swarms come just before a large earthquake.",
    "status": "rejected",
-   "context": "Seismologists say small quakes cannot use up the strain on a fault. A swarm is a reason for care, not for calm."
+   "context": "A swarm is a reason to check your plan. It is no reason for alarm, and no reason to relax."
   },
   {
-   "claim": "Tall buildings are always the most dangerous place in an earthquake.",
-   "who": "Many people in cities with tall buildings.",
-   "for": "Tall buildings have more floors that could fall.",
-   "against": "In Mexico City in 1985, many of the tallest towers stood, while middle-height blocks that matched the ground's sway fell.",
+   "claim": "Tall buildings are always the most dangerous in an earthquake.",
+   "who": "Many people who live in cities with towers",
+   "for": "A tall building has more floors, and looks as if it must sway most.",
+   "against": "In Mexico City in 1985 many of the tallest towers stood, and blocks of 6 to 15 storeys fell. The danger depends on the ground, on how a building is made, and on whether its sway matches the shaking.",
    "status": "rejected",
-   "context": "Danger depends on the ground, how a building is made, and whether its sway time matches the shaking."
+   "context": "What happens to a building depends on more than its height."
   },
   {
    "claim": "People cannot cause earthquakes.",
-   "who": "Most people, and many engineers, before the 1960s.",
-   "for": "Earthquakes come from forces deep in the Earth that are far bigger than anything people do.",
-   "against": "Quakes began at Koyna soon after its lake filled, and they still rise and fall with the water level.",
+   "who": "Most engineers and scientists before the 1960s CE",
+   "for": "The forces that move plates are vastly greater than anything people do.",
+   "against": "At Koyna, earthquakes began soon after the reservoir filled and still follow its water level. People do not make the strain in the rock. They can set off a fault that is already close to slipping.",
    "status": "rejected",
-   "context": "People cannot make the strain in the rock, but filling lakes or pumping water can trigger faults that are already close to slipping."
+   "context": "This matters when deciding where to build dams and where to pump water underground."
   },
   {
-   "claim": "A swarm of small quakes is a useful warning of a big quake.",
-   "who": "Some seismologists who study the small quakes that come before big ones.",
-   "for": "Some big quakes, such as L'Aquila in 2009, came after weeks of small quakes.",
-   "against": "Most swarms end with no big quake at all, so a swarm alone raises the chance only a little.",
+   "claim": "A swarm of small earthquakes is a useful warning of a large one.",
+   "who": "Some seismologists who study the small earthquakes that come before large ones",
+   "for": "Some large earthquakes, such as L'Aquila in 2009, did follow weeks of small ones.",
+   "against": "Most swarms end with nothing larger. A swarm raises the chance only a little, and nobody can yet tell the two kinds of swarm apart.",
    "status": "debated",
-   "context": "Scientists still argue how much a swarm should change advice to the public."
+   "context": "Scientists still argue over how much a swarm should change the advice given to a town."
+  },
+  {
+   "claim": "Non-human animals sense an earthquake coming, hours or days ahead.",
+   "who": "Reports from many countries over many centuries, and some researchers who have fitted farm animals with movement sensors",
+   "for": "Many animals sense things people do not, such as very low sounds and the first faint P waves. There are many reports of unusual behaviour before earthquakes.",
+   "against": "Most reports were collected after the earthquake, when people remember what fits. Studies that watched animals beforehand are few and do not agree.",
+   "status": "minority",
+   "context": "The question is open, and it can be tested by recording first and checking afterwards."
   }
  ],
  "big_questions": [
   {
    "q": "Is it better to warn people too often, or too rarely?",
    "kind": "big",
-   "hint": "Think about what happens when a warning turns out to be wrong, both ways."
+   "hint": "Think about what a wrong warning costs each way. Think of a fishing family kept ashore, and of a town not told."
   },
   {
-   "q": "Should scientists be blamed when their warnings are wrong?",
-   "kind": "deep",
-   "hint": "Think about the difference between being wrong and being careless."
-  },
-  {
-   "q": "Why do people go back to live near a volcano after it erupts?",
+   "q": "The L'Aquila scientists were tried in court. Should an expert be blamed when a danger they spoke about turns out worse than they said?",
    "kind": "big",
-   "hint": "Think about rich soil, family land and memories."
+   "hint": "Keep 'being wrong' apart from 'being careless'. Ask which one the court was looking at."
+  },
+  {
+   "q": "The same sand was firm ground one second and a liquid the next. So is 'solid' something the sand is, or something the sand is doing?",
+   "kind": "deep",
+   "hint": "Think about what the grains were doing to one another in each case."
   },
   {
    "q": "How can a village remember a danger that comes only once in a hundred years?",
    "kind": "deep",
-   "hint": "Think about stones, songs, stories and maps."
+   "hint": "Think about stories, songs, carved stones, drills and maps. Which would still be there after four generations?"
   },
   {
-   "q": "If people can trigger earthquakes, should some dams never be built?",
+   "q": "Scientists can say that a large earthquake will come to a region and cannot say when. Is that knowledge or the lack of it?",
    "kind": "deep",
-   "hint": "Think about water, electricity and safety together."
+   "hint": "Ask what you could do with that knowledge, and what you could not."
   },
   {
-   "q": "If engineers say a new way of building is stronger than an old local way, how should a village decide?",
+   "q": "If filling a reservoir can set off earthquakes, should some dams never be built?",
+   "kind": "big",
+   "hint": "Weigh water for fields, electricity and safety. Ask who gains and who lives beside the dam."
+  },
+  {
+   "q": "Engineers say a new way of building is stronger. Elders say the old round houses stood through earthquakes. How should a village decide?",
+   "kind": "big",
+   "hint": "Think about who knows the ground, and how each claim could be tested fairly."
+  },
+  {
+   "q": "Many people call the Earth a mother, Bhumi. Geologists speak of plates and faults. Are they describing two Earths or one?",
    "kind": "deep",
-   "hint": "Think about who knows the ground, and how a claim can be tested."
+   "hint": "Ask what question each is answering, and whether one answer rules out the other."
+  },
+  {
+   "q": "People return to live beside volcanoes and on river sand that can liquefy. Are they being careless, or is something else worth the risk?",
+   "kind": "big",
+   "hint": "Think about rich soil, water, work and the place where one's family has always lived."
   }
  ],
  "story": {
   "title": "The Day the Sand Went Soft",
   "mins": 10,
   "read_aloud": true,
-  "note": "Meenakshi and her grandmother are imagined. Liquefaction is real. In Niigata, Japan, in 1964, apartment blocks tipped over on liquefied sand while their walls stayed almost whole, as Paati describes.",
+  "note": "A made-up story. Meenakshi and her grandmother are imagined. What is real: wet sand at the sea's edge does soften when shaken, and in Niigata, Japan, in 1964 blocks of flats tilted over on liquefied sand while their walls stayed almost whole.",
   "text": [
    "Every Sunday evening, Meenakshi and her grandmother walked to Marina Beach. Paati had built bridges for forty years, and she still looked at the ground the way other people looked at the sky.",
    "That Sunday the sea was calm. Small waves slid up the sand, hissed, and slid back.",
@@ -505,11 +639,11 @@
    "Tap. Tap. Tap.",
    "On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like a tired child."
   ],
-  "epiphany": "Wet, loose sand holds you up only while its grains press on each other. Shake it, and the water pushes the grains apart, so the ground flows like a liquid.",
+  "epiphany": "Meenakshi had taken the ground to be the one thing that never changes. The beach showed her that wet, loose sand holds a person up only while its grains press on one another. Shake the grains apart, and the same sand flows.",
   "ask": [
-   "Why did the dry sand higher up the beach stay hard?",
-   "What did Paati do before building a bridge, and why?",
-   "Where near your home might the ground be loose and wet?"
+   "Why did the dry sand higher up the beach stay hard when Meenakshi stamped on it?",
+   "Paati said a strong house is not enough. What else did she say an engineer must look at, and why?",
+   "Where near your home might the ground be loose and wet? How could you find out?"
   ],
   "art": [
    "A girl at the shiny edge of the sea, ankles sunk in wet sand, laughing, with her grandmother beside her.",
@@ -519,11 +653,10 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Mount Pinatubo in the Philippines had been quiet for about 500 years. Many people around it did not know the mountain was a volcano. In April 1991 steam burst from its side. Philippine scientists led by Raymundo Punongbayan asked the US Geological Survey for help, and a team led by Chris Newhall joined them. They set up seismometers to count small quakes, measured the tilt of the ground and tested the gas. They drew a hazard map and made a five-level alert scale. On 5 June they raised the alert to level 3. More than 60,000 people were moved away, including about 15,000 from a large air base. On 15 June 1991, Pinatubo gave the second-largest eruption of the 1900s. A typhoon soaked the ash, and wet ash crushed roofs. About 300 people died during the eruption, most when roofs fell in. The USGS says at least 5,000 lives were saved.",
-  "who": "Raymundo Punongbayan and the Philippine Institute of Volcanology and Seismology, with Chris Newhall and a US Geological Survey team",
+  "story": "Mount Pinatubo in the Philippines had been quiet for about 500 years. People living near it took it for an ordinary mountain. That was reasonable, because forest covered it and nobody alive had seen it erupt. In April 1991 steam burst from its side. Philippine scientists led by Raymundo Punongbayan asked the United States Geological Survey for help, and a team led by Chris Newhall joined them. They set up seismographs to count small earthquakes, measured the tilt of the ground and tested the gas. They drew a map of the places in danger and made a scale of five alert levels. On 5 June they raised the alert to level 3. More than 60,000 people moved away, about 15,000 of them from a large air base. On 15 June 1991 Pinatubo erupted. A typhoon arrived the same day and soaked the ash, and wet ash is heavy. About 300 people died, most of them under roofs that gave way. The United States Geological Survey says at least 5,000 lives were saved.",
+  "who": "Raymundo Punongbayan and the Philippine Institute of Volcanology and Seismology, with Chris Newhall and a team from the United States Geological Survey",
   "when": "April to June 1991",
-  "wrong_idea": "Pinatubo was just a mountain, not a volcano that could erupt.",
-  "context": "Pinatubo showed that watching a volcano is not enough. The forecast saved lives because scientists turned it into simple levels, a map and pictures that people could act on."
+  "wrong_idea": "That Pinatubo was an ordinary mountain that could not erupt. It was believable because the mountain had been quiet for about 500 years and was covered in forest."
  },
  "experiments": [
   {
@@ -2158,20 +2291,28 @@
  ],
  "open_questions": [
   {
-   "q": "Can scientists ever say which swarm will end in a big quake?",
-   "why_open": "Most swarms end quietly, and the few that come before big quakes look much the same at first."
+   "q": "Can scientists ever tell which swarm of small earthquakes will end in a large one?",
+   "why_open": "Most swarms end quietly. The few that come before a large earthquake look much the same at the start, and no measurement yet tells them apart."
   },
   {
-   "q": "How can a city map every patch of ground that could liquefy?",
-   "why_open": "Loose sand can be hidden metres down, and drilling everywhere is slow and costly."
+   "q": "Do any non-human animals sense a coming earthquake early enough to be a warning?",
+   "why_open": "There are many old reports and only a few studies that recorded behaviour beforehand. Those few do not agree."
   },
   {
-   "q": "Why do some reservoirs trigger quakes and most do not?",
-   "why_open": "It depends on hidden faults and how water moves through rock, which is hard to see from above."
+   "q": "How can a city find every patch of ground that could liquefy?",
+   "why_open": "Loose sand can lie hidden several metres down. Drilling everywhere is slow and costly, and quicker methods are still being tested."
   },
   {
-   "q": "How should experts share a small chance of a big disaster?",
-   "why_open": "People hear numbers differently, and both false calm and false alarms can cost lives."
+   "q": "Why do some reservoirs set off earthquakes when most do not?",
+   "why_open": "It depends on hidden faults and on how water moves through cracks deep in the rock. Neither can be seen from the surface."
+  },
+  {
+   "q": "Why do faults deep inside a plate, as at Latur, slip at all?",
+   "why_open": "The strain there builds very slowly and the faults are hard to find. Scientists have several ideas and too few earthquakes to test them."
+  },
+  {
+   "q": "What is the best way to tell people about a small chance of a great danger?",
+   "why_open": "People hear the same number differently. Both false calm and false alarm can cost lives, and researchers are still testing which words work."
   }
  ],
  "ask_kids": [
@@ -2440,23 +2581,23 @@
   ]
  },
  "roots": {
-  "context": "This lesson asked how people read the ground's warnings, and what makes a warning save lives.",
+  "context": "We have been learning why the ground shakes, how it can flow, and how warnings reach people. Now we ask what this tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "The ground is not always solid, and danger is not always where we expect. Wisdom is seeing trouble early, and fearing it rightly.",
-   "habit": "We trust the ground under our feet without thinking, and we either ignore warnings or panic at them.",
-   "evidence": "Hard sand turns to liquid when shaken, middle-height blocks fell while towers stood, and a clear forecast at Pinatubo saved thousands of lives."
+   "truth": "In the Sinking House, dry sand and damp sand should hold the bottle up through many taps. Soaked sand should let the bottle tip after far fewer. The grains are the same in all three tests. So firm ground is something the grains do together, while they press on one another. When shaking and water part them, the same sand flows.",
+   "habit": "We say 'solid ground' as if solid were what the ground is made of, fixed for good. The test shows that solid is a state the grains hold only while they keep touching.",
+   "evidence": "The sand, the box and the bottle stay the same. The sand should stand firm when dry or damp, and let the bottle sink when soaked and tapped."
   },
   "three": {
-   "who_am_i": "You are someone who can learn to read signs, in sand, in buildings and in mountains, and act before trouble comes.",
-   "what_is_life": "Living well means preparing for dangers that may never come, without letting fear rule each day.",
-   "what_is_this_world": "The world moves under us, slowly and sometimes suddenly, and it leaves signs for those who watch."
+   "who_am_i": "You stand up because the floor, the building and the ground under the building are all holding together at this moment. Your own body is held up in the same way, by bones and muscles pressing on one another. You are supported by many things acting together, all the time.",
+   "what_is_life": "People, banyan trees, crabs on the beach and coral animals all live on ground that moves now and then. Many living beings sense shaking that people miss. Nobody knows what an earthquake is like for a crab or a tree. Life everywhere has lasted by building, by rooting and by moving in ways that suit ground that shifts.",
+   "what_is_this_world": "The same slow movement of plates that shakes Bhuj also raised the Himalaya and built the islands of the Andaman Sea. The land people live on was made by the very thing they fear. The steady ground and the shaking ground are one Earth at different moments."
   },
-  "thread": "Meenakshi's sinking feet, the swaying towers and the bulging mountain all carry the same message. The ground shows signs, and careful watchers can learn to read them.",
+  "thread": "You began with your feet sinking in wet sand, and found that firm ground is grains holding one another up. A safe building turned out to be the same kind of thing: parts tied together so that they move as one. A warning works in the same way, when a scientist, an elder, a neighbour and a child each pass it on. Nothing in this lesson stood firm by itself. Consciousness is the ground from which the rock, the sea and those who watch them all arise. Many scientists and engineers do not take that last step, and their view is given below.",
   "teachings": [
    {
-    "source": "Tirukkural, verse 429",
-    "teaching": "Thiruvalluvar wrote, in our own words: the wise, who see trouble coming and guard against it, are spared the terror it brings.",
-    "link": "The Pinatubo scientists saw the trouble coming and moved people in time. Foresight turned a disaster into a rescue.",
+    "source": "Tirukkural, kural 429",
+    "teaching": "Tiruvalluvar says that the wise, who see what is coming and guard against it, are spared the trouble that makes others tremble.",
+    "link": "The scientists at Pinatubo saw the trouble coming and moved people in time. So did the elders of Simeulue with a story. The kural is about wisdom in all of life, and the lesson gives two plain cases.",
     "verse": [
      "எதிரதாக் காக்கும் அறிவினார்க் கில்லை",
      "அதிர வருவதோர் நோய்"
@@ -2464,48 +2605,44 @@
     "verse_lang": "Tamil"
    },
    {
-    "source": "Terada Torahiko, Japanese physicist and writer, essay of 1935",
-    "teaching": "It is easy to fear things too little or too much, but quite difficult to fear them rightly.",
-    "link": "The L'Aquila message feared too little. A warning that makes people panic fears too much. A good warning helps people fear rightly."
+    "source": "Atharva Veda, book 12, hymn 1, the Bhumi Sukta",
+    "teaching": "The hymn praises the Earth who bears all that lives, and who shakes and trembles. The singer says: the Earth is my mother, and I am her child.",
+    "link": "The hymn knows that the ground shakes and still calls the Earth mother. The lesson found that the movement which shakes the land also made the land. The hymn speaks to the Earth as a being, which science cannot test."
    },
    {
-    "source": "The tsunami stone of Aneyoshi, Japan",
-    "teaching": "After deadly tsunamis in 1896 and 1933, villagers carved a warning on a stone: do not build your homes below this point.",
-    "link": "In 2011 the great tsunami is reported to have stopped just below the stone, and the village's homes were spared. The Moken and the people of Simeulue also kept such warnings alive as stories."
+    "source": "Terada Torahiko, Japanese physicist and writer, in an essay of 1935",
+    "teaching": "It is easy to fear a thing too little or too much. To fear it rightly is quite difficult.",
+    "link": "The calming message at L'Aquila feared too little. A rumour that empties a city fears too much. Drop, cover and hold on, and a plan made on a calm day, are ways of fearing rightly."
    }
   ],
   "science": [
    {
-    "text": "Shaken sand that is loose and full of water can flow.",
+    "text": "Loose sand full of water can flow like a liquid when shaken, and becomes firm again when the water drains.",
     "status": "settled"
    },
    {
-    "text": "Buildings shake most when the ground's beat matches their own sway time.",
+    "text": "A building sways most when the ground shakes in time with the building's own sway.",
     "status": "settled"
    },
    {
-    "text": "Filling some reservoirs can trigger earthquakes.",
-    "status": "settled"
-   },
-   {
-    "text": "Which swarms will end in a big earthquake cannot yet be predicted.",
+    "text": "Whether the day of an earthquake can ever be predicted is not known. Most seismologists doubt it.",
     "status": "debated"
    }
   ],
   "other_view": {
-   "who": "Some engineers and disaster planners",
-   "view": "Some experts think forecasts will never be reliable enough, so money is better spent on strong buildings and safe land use than on warnings."
+   "who": "Many engineers and disaster planners, and physicalist thinkers",
+   "view": "They hold that sand, steel and rock follow physical laws and carry no further meaning. Liquefaction is a fact about grains and water, and it says nothing about who we are. On this view the useful response is strong buildings, good maps and clear rules. Talk of everything holding together is, for them, a figure of speech."
   },
   "practice": {
-   "title": "Feel the ground",
+   "title": "Feel the ground hold you",
    "mins": 3,
-   "say": "Stand up with bare feet on the floor. Close your eyes and breathe slowly three times. Feel how the ground holds you up. Shift your weight gently from one foot to the other. Notice that you can feel even tiny changes.",
-   "kid": "Stand with bare feet. Close your eyes. Breathe slowly. Feel the ground holding you up."
+   "say": "Ask your child to stand with bare feet on the floor and close their eyes. They take three slow breaths. Ask them to feel the floor pressing up on their feet. Then ask them to rock very gently from one foot to the other and notice how the body keeps correcting. Say: the floor is held up by the building, the building by the ground, and the ground by the grains pressing together. Ask: how far down does the holding go?",
+   "kid": "Stand with bare feet on the floor. Close your eyes and breathe slowly three times. Feel the floor pressing up on your feet. Rock gently from foot to foot. The floor holds you, the ground holds the floor. How far down does the holding go?"
   },
   "ask": [
-   "What danger in your life do you fear too much, or too little?",
-   "What signs could warn you of a problem before it arrives?",
-   "How could your family remember a lesson for a hundred years?"
+   "The sand was firm and then flowed, and the grains never changed. What else do you call solid that depends on parts holding together?",
+   "Is there a danger you fear too much, or too little? What would fearing it rightly look like?",
+   "The movement that shakes the land also built the land. Can you think of anything else that harms and makes with the same action?"
   ],
   "art": "A small girl standing barefoot on a beach at sunset, with a tall city and a quiet mountain behind her, all reflected in the wet sand."
  },
@@ -2525,12 +2662,18 @@
    "Terada, T. (1935). Two small eruptions. Essay, collected in Terada Torahiko's essays.",
    "National Disaster Management Authority, Government of India (2010). National Disaster Management Guidelines: Management of Tsunamis.",
    "Bureau of Indian Standards. IS 1893 (Part 1): 2016, Criteria for Earthquake Resistant Design of Structures.",
-   "US Geological Survey (1997). Fact Sheet 113-97: Mount Pinatubo and the lives saved by the forecast."
+   "US Geological Survey (1997). Fact Sheet 113-97: Mount Pinatubo and the lives saved by the forecast.",
+   "Reid, H. F. (1910). The Mechanics of the Earthquake. The California Earthquake of April 18, 1906, volume 2. Carnegie Institution of Washington.",
+   "Lehmann, I. (1936). P′. Publications du Bureau Central Séismologique International A14, 87 to 115.",
+   "McAdoo, B. G. and others (2006). Smong: how an oral history saved thousands on Indonesia's Simeulue Island during the December 2004 and March 2005 tsunamis. Earthquake Spectra 22, S661 to S669.",
+   "National Disaster Management Authority, Government of India. Earthquake: do's and don'ts (public guidance).",
+   "Jain, S. K. and others (2002). Bhuj, India earthquake of January 26, 2001 reconnaissance report. Earthquake Spectra 18, supplement A.",
+   "Woith, H. and others (2018). Review: can animals predict earthquakes? Bulletin of the Seismological Society of America 108, 1031 to 1045."
   ]
  },
  "playtest": {
-  "note": "Written in a Duet session, then reviewed. Facts checked against reference pages: Mexico City 1985 (distance, 2-second clay, 6 to 15 storeys), Bhuj 2001, Barren Island, Latur 1993, the 2004 tsunami, NDMA tsunami guidelines (20 seconds, 30 m or 3 km, sea pulling back), IS 1893 zones and the 2025 map that was withdrawn. The NDMA website itself did not load, so drop, cover and hold on was confirmed through the NDMA tsunami guidelines and searches. Videos could not be watched by the reviewer, so a person must watch all three before use. Kept out because other lessons cover them: plates, seismic waves, the Ring of Fire, the Deccan Traps and Pinatubo's cooling of the climate.",
-  "main_investigation": "e1",
+  "note": "Deep parts rewritten on 12 Dec 2026 and told calmly. The ladder went from 12 cards to 18 and now starts with foundations: why the ground shakes, where India's earthquakes and its one volcano come from, seismic waves (with Inge Lehmann), and magnitude (32 times the energy for each step). Then come the pattern of sizes, aftershocks, soft ground, liquefaction, resonance, buildings and zones II to V, the NDMA steps and 112 on their own card, tsunamis, Smong with the Moken and the Onge, prediction against forecast and early warning (new), Koyna, volcano signs, Pinatubo and L'Aquila. The 2025 map with a Zone VI was withdrawn, so the text says zones II to V: recheck before print. The Aneyoshi stone moved from roots to the Smong card. Roots now has a deep truth drawn from the Sinking House. Written on paper: the Sinking House and Swaying Strings have not been tried by a person, so the deep truth says 'should'. No flame, no heat, no mains electricity. Earlier checks by the Duet reviewer are kept in verify. New facts added in this rewrite are listed at the end of verify. Videos must be watched by a person before use.",
+  "main_investigation": "e1. The Sinking House: a box half full of sand is tested dry, then damp, then soaked until it shines. A small bottle weighted with coins stands on the sand as the house. The child first guesses, with a reason, which sand will let the house tip first. The child taps the side of the box with a spoon, one tap each second, and counts the taps until the house tips or sinks, up to 60. Do each three times. Fair test: the same box, sand, house and tapping, with only the water changed.",
   "verify": [
    "Sinking House: soaked sand tips the coin bottle within 60 taps and dry sand clearly takes longer (not tried yet).",
    "Swaying Strings: a child can shake in time with each string and see one swing more (strings of 10, 25 and 50 cm swing about 16, 10 and 7 times in 10 seconds).",
@@ -2563,17 +2706,58 @@
    "Checked: NDMA tsunami guidelines: sea receding means leave the beach; shaking of 20 seconds or more near the coast means drop, cover and hold on, then higher ground; 30 m or 3 km inland; stay away from rivers.",
    "CHECK: NDMA earthquake page wording for drop, cover and hold on and for wheelchair users (lock, cover, hold on); the site did not load.",
    "Checked: Kural 429 in the Arivudaimai chapter; Terada's 1935 essay line about fearing rightly; Aneyoshi stone (tsunamis of 1896 and 1933; check the 2011 claim that the water stopped just below it).",
-   "Checked: Inge Lehmann 1936 inner core; Marie Tharp sea-floor maps with Bruce Heezen in the 1950s."
+   "Checked: Inge Lehmann 1936 inner core; Marie Tharp sea-floor maps with Bruce Heezen in the 1950s.",
+   "NEW 12 Dec 2026: Reid's elastic rebound after 1906; P waves about 6 km a second and S waves about 3.5 in the crust; a 10-second gap is roughly 80 km.",
+   "NEW: Bhuj (7.7) released about 180 times the energy of Latur (6.2): 10 to the power 2.25 is 178. Recomputed.",
+   "NEW: Assam earthquake of 1950; Nepal 2015 aftershock of magnitude 7.3 on 12 May, 17 days after 25 April; Bhuj aftershocks for many months.",
+   "NEW: Barren Island erupted in 1991 after more than 150 quiet years (previous eruption about 1832); watched by satellite.",
+   "NEW: soft young soil under parts of Delhi along the Yamuna, Kolkata and coastal Chennai.",
+   "NEW: sand and water spouting in the Rann of Kutch in 2001 (liquefaction).",
+   "NEW: zone list: Guwahati, Srinagar, Bhuj, Andaman and Nicobar in V; Delhi in IV; Chennai, Mumbai, Kolkata in III; Bengaluru and Hyderabad in II (IS 1893: 2016). Recheck before print.",
+   "NEW: Bhuj survey finding that banded and code-built buildings mostly stood (Jain and others 2002); many deaths in badly built flats.",
+   "NEW: NDMA wording: do not run out during shaking, do not use lifts, stay away from windows; school drills in zones IV and V.",
+   "NEW: tsunami reached the Andaman and Nicobar Islands in minutes and Tamil Nadu in about two hours; INCOIS can warn within about 10 minutes.",
+   "NEW: Simeulue about 60 km from the start of the 2004 earthquake; Smong sung to children (McAdoo and others 2006).",
+   "NEW: Tilly Smith, aged ten, Phuket, 2004.",
+   "NEW: Uttarakhand earthquake early warning app with IIT Roorkee; warning of about 15 to 20 seconds at 100 km.",
+   "NEW: Koyna deep borehole of about 3 km.",
+   "NEW: St Helens bulge 'more than a metre a day' (earlier text: about 1.5 m); people moved away before 18 May.",
+   "NEW: Atharva Veda 12.1 (Bhumi Sukta): 'the Earth is my mother, I am her child', and the line on the Earth trembling. Paraphrased; needs a reader of the text.",
+   "NEW: animal behaviour before earthquakes: review by Woith and others 2018; studies with sensors on farm animals.",
+   "NEW: 'as their grandparents used to do' for sleeping outdoors at L'Aquila (reported at the trial; confirm)."
   ],
   "flashcard_words": [
+   "Plate",
+   "Fault",
+   "Earthquake",
+   "Focus",
+   "Epicentre",
+   "Seismic wave",
+   "P wave",
+   "S wave",
+   "Seismograph",
+   "Magnitude",
+   "Aftershock",
+   "Soft ground",
    "Liquefaction",
    "Resonance",
    "Sway time",
-   "Aftershock",
+   "Seismic zone",
+   "Building code",
+   "NDMA",
+   "Drop, cover and hold on",
+   "Tsunami",
+   "Smong",
+   "Prediction",
+   "Forecast",
+   "Early warning",
    "Swarm",
+   "Reservoir",
+   "Triggered earthquake",
+   "Magma",
    "Tiltmeter",
    "Alert level",
-   "Reservoir"
+   "Risk"
   ]
  }
 }

@@ -1,0 +1,144 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.concept",
+   "value": "A few stars are giants, tens to more than a thousand times as wide as the Sun"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "At the other end from the red dwarfs are the giants. Find Orion, the hunter, in the evening sky of December and January. The red star at the shoulder is Betelgeuse. Betelgeuse is more than a thousand times as wide as the Sun. Put it where the Sun is, and it would fill the space out beyond the path of Mars. Its surface is cooler than the Sun's, which is why it looks red. But the surface is so large that the star gives out about 1 lakh times the Sun's light. A star swells like this when it is near the end of its fuel. A later card explains why."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "Aldebaran, the red star of the nakshatra Rohini, is a giant too, about 90 times as wide as the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A scooter headlamp at the end of your street looks brighter than a lighthouse far out on the coast. Yet the lighthouse gives out far more light. Stars are the same. Sirius looks like the brightest star at night, partly because it is close, about 8.6 light-years away. Rigel looks fainter. But Rigel is about 860 light-years away, and it gives out about 1 lakh times the Sun's light. Estimates run from about 50,000 to 120,000, because its distance is hard to fix. So astronomers separate two things. One is how bright a star looks. The other is its true brightness, the light it really gives out. To find the true brightness they must first measure the distance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "The 1974 Nobel Prize in Physics went to her supervisor, Antony Hewish, for his part in finding pulsars, and to Martin Ryle for other work in radio astronomy. Jocelyn Bell was left out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.who",
+   "value": "Fred Hoyle, in 1974, and other astronomers since"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "A supernova in our own galaxy can be seen without any telescope. So people saw them long before they understood them. In 1006 CE a new star appeared low in the southern sky. Astronomers in China, Egypt, Iraq and Europe wrote about it. Ali ibn Ridwan, in Cairo, wrote that it gave about a quarter of the Moon's light. In 1054 CE astronomers in China recorded a guest star near the horns of Taurus, the Bull. It could be seen in daylight for 23 days. In that place today is the Crab Nebula, a cloud of gas that is still spreading. The old notes give the date. The cloud gives the proof."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "The kitchen's star family activity follows the atoms in a spoon, a tumbler and a pinch of salt back to the stars."
+  },
+  {
+   "op": "set",
+   "path": "explanations.24.description",
+   "value": "How do you draw a map of something you can never leave? In 1785 William Herschel counted stars in hundreds of patches of sky. His sister Caroline Herschel, who found comets herself, helped by writing down and working through the counts. They found about the same number of stars in every direction along the band. So they drew the Sun near the middle. They were fooled by dust. Fine dust floats between the stars and dims far starlight, as smoke hides a far lamp. They could see only the near part of the disc. In 1918 Harlow Shapley measured the distances of old star clusters that lie above and below the dusty disc. The clusters gathered round a point far off in Sagittarius. That point was the real centre."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time people believed the Sun sits near the middle of all the stars. There was a good reason. In 1785 William Herschel in England counted the stars in hundreds of small patches of sky. His sister Caroline Herschel, who found comets herself, helped by writing down and working through the numbers. The counts came out about the same in every direction along the Milky Way. So they drew the Sun near the centre. Jacobus Kapteyn drew much the same map in the early 1900s. In 1912 Henrietta Leavitt at Harvard found a rule that gives the distance of certain stars that brighten and fade. In 1918 Harlow Shapley used her rule on the old clusters that lie above and below the disc. They gathered round a point far off in Sagittarius. In 1930 Robert Trumpler showed why the old maps failed. Dust between the stars dims their light, so every count had stopped at the same short distance. Radio waves and infrared light, which pass through dust, later showed the arms and the bar."
+  },
+  {
+   "op": "set",
+   "path": "explanations.25.examples.2",
+   "value": "The Sun lies on a short side branch between two big arms."
+  },
+  {
+   "op": "set",
+   "path": "terms.3.meaning",
+   "value": "Gas so hot that its atoms are torn apart into loose tiny pieces, which is what the Sun and other stars are made of."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.ask.0.good.0",
+   "value": "Rigel at row 10, and Procyon B at row 1."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Plot the first 8 stars. Find each column from its temperature and each row from its brightness. Put a dot where they meet. Stack dots that share a square. Sirius B: 24,900 degrees, 0.025 Suns. Rigel: 11,800 degrees, 120,000 Suns (the top of the estimates, used so that everyone gets the same row). Sirius A: 9,700 degrees, 25 Suns. Vega: 9,300 degrees, 47 Suns. Altair: 7,300 degrees, 11 Suns. Procyon B: 7,500 degrees, 0.0005 Suns. Canopus (the star Agastya): 7,100 degrees, 16,600 Suns. Procyon A: 6,300 degrees, 7 Suns."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Say one sentence aloud about what you saw. For example: at 100 million years, the 20 and 15 times stars have gone and the Sun has only just begun to shine."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.say",
+   "value": "The rule is simple. Heavy stars burn their fuel fast and live a short time. The guide gives you four lifetimes to start from."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.why",
+   "value": "The lightest stars burn fuel the slowest and live the longest. A star of 0.2 Suns' mass can shine for hundreds of billions of years or more."
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "'Right there, in that crowd. One star among about ten thousand crore, about halfway through its steady years.' Jothi akka pulled her shawl closer. 'You and I are in the photograph too. The question is what we can learn from it.'"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "The facts to read aloud are these. Hydrogen was made in the Big Bang. Carbon is made in stars like the Sun and in heavier stars. Oxygen, sodium and chlorine are made mostly in heavy stars, and iron in exploding stars of several kinds. They are thrown out when the star explodes. Gold may come from neutron star crashes, and scientists still argue about other sources."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.ask.0.good.0",
+   "value": "Inside an exploding star, long before the Sun."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Helium, the second atom made by stars, cools the magnets in hospital MRI scanners and fills balloons. Most of the helium in the universe was made in the Big Bang and in stars. The helium dug from the ground comes from uranium and thorium atoms breaking down slowly in rocks, and stars made those atoms."
+  },
+  {
+   "op": "set",
+   "path": "spotted.3.text",
+   "value": "Pick up a steel spoon, an iron nail or a key. The iron in it was made inside a star that exploded before the Sun was born. Ask where else in the room you can find atoms made in stars."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why is all news from Proxima Centauri old news?",
+    "a": "The light carrying it needs 4.24 years to reach us."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why did the astronomer give up counting the Milky Way's stars one by one?",
+    "a": "At one star each second it would take about 3,200 years, and the tea would go cold."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why is a traffic jam like a spiral arm?",
+    "a": "The cars keep changing, but the jam stays in the same place."
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Not yet tried at home. The Star Lineup, the Millimetre Galaxy walk and the Milky Way on a bedsheet use paper, a tape and a pencil. The Star Lineup rows and columns, the scale sums (4.24 mm, 26 m, 100 m, 2.5 km), the lifetime table and the shuffled control counts were computed by program: the real plot puts 9 of 16 dots within one square of the diagonal ruler line, and a shuffled sheet usually puts 3 to 6 there (9 or more about once in 70 tries). The squeezed air experiment depends on a pump and a firm tyre, and a parent should say 'usually' if the heat is small. No step uses a flame, mains electricity or the Sun. Videos are still to be found. Fact check 11 Dec 2026: the star table was re-read (Canopus now plots in column 3 and Sirius B is 0.056 Suns), Betelgeuse's brightness now agrees at about 100,000 Suns in the table and the card, the Galaxy walk and bedsheet distances were corrected (far edge 76 m; the Sun is halfway out, not a quarter), the Ardra match was marked as debated, two true-or-false items were turned to True, and a sunset step was changed so nobody looks at the Sun. Second fact check (12 Dec 2026): 26 confirmed, 10 corrected, 3 softened, 5 left. Corrected: Star Lineup table values, the gold from the 2017 neutron star merger (about ten Earth masses, not several), and the Gaia count (more than 1.8 billion). Fable rewrite of the deep parts (12 Dec 2026): the cards were reordered so that what a star is, the light ruler, mass, colour, true brightness and fusion come before the graph and the life story. The 19 cards became 27 single-idea cards. The routine parts still point at the old card order and wording and must be aligned."
+  }
+ ]
+}

@@ -83,14 +83,14 @@
    "context": "This card introduces mass, the one number that later decides a star's whole story."
   },
   {
-   "concept": "A few stars are giants, hundreds of times as wide as the Sun",
+   "concept": "A few stars are giants, tens to more than a thousand times as wide as the Sun",
    "status": "defined",
    "definition": "A giant or supergiant is a star that has swelled to many times the Sun's width. Betelgeuse, at Orion's shoulder, is a red supergiant.",
-   "description": "At the other end from the red dwarfs are the giants. Find Orion, the hunter, in the evening sky of December and January. The red star at the shoulder is Betelgeuse. Betelgeuse is roughly 700 times as wide as the Sun. Put it where the Sun is, and it would fill the space out beyond the path of Mars. Its surface is cooler than the Sun's, which is why it looks red. But the surface is so large that the star gives out about 1 lakh times the Sun's light. A star swells like this when it is near the end of its fuel. A later card explains why.",
+   "description": "At the other end from the red dwarfs are the giants. Find Orion, the hunter, in the evening sky of December and January. The red star at the shoulder is Betelgeuse. Betelgeuse is more than a thousand times as wide as the Sun. Put it where the Sun is, and it would fill the space out beyond the path of Mars. Its surface is cooler than the Sun's, which is why it looks red. But the surface is so large that the star gives out about 1 lakh times the Sun's light. A star swells like this when it is near the end of its fuel. A later card explains why.",
    "examples": [
     "In the Indian sky this star is counted among the nakshatras, under the name Ardra. A nakshatra is one of the 27 star patches that the Moon passes in a month.",
     "The same star is Thiruvathirai in Tamil and Thiruvathira in Malayalam.",
-    "Aldebaran, the red star of the nakshatra Rohini, is a giant too, about 44 times as wide as the Sun."
+    "Aldebaran, the red star of the nakshatra Rohini, is a giant too, about 90 times as wide as the Sun."
    ],
    "perspectives": [
     {
@@ -124,7 +124,7 @@
    "concept": "How bright a star looks depends on its distance, so astronomers work out its true brightness",
    "status": "defined",
    "definition": "A star's true brightness is the amount of light it really gives out. How bright it looks from the Earth also depends on how far away it is.",
-   "description": "A scooter headlamp at the end of your street looks brighter than a lighthouse far out on the coast. Yet the lighthouse gives out far more light. Stars are the same. Sirius looks like the brightest star at night, partly because it is close, about 8.6 light-years away. Rigel looks a little fainter. But Rigel is about 860 light-years away, and it gives out tens of thousands of times the Sun's light. So astronomers separate two things. One is how bright a star looks. The other is its true brightness, the light it really gives out. To find the true brightness they must first measure the distance.",
+   "description": "A scooter headlamp at the end of your street looks brighter than a lighthouse far out on the coast. Yet the lighthouse gives out far more light. Stars are the same. Sirius looks like the brightest star at night, partly because it is close, about 8.6 light-years away. Rigel looks fainter. But Rigel is about 860 light-years away, and it gives out about 1 lakh times the Sun's light. Estimates run from about 50,000 to 120,000, because its distance is hard to fix. So astronomers separate two things. One is how bright a star looks. The other is its true brightness, the light it really gives out. To find the true brightness they must first measure the distance.",
    "examples": [
     "Hold up a finger and look at it with one eye, then the other. The finger seems to jump. Near stars jump in the same way when the Earth moves to the other side of the Sun. The size of the jump gives the distance.",
     "Friedrich Bessel in Germany first measured a star's distance in this way in 1838.",
@@ -347,7 +347,7 @@
    "examples": [
     "The Crab Pulsar spins about 30 times each second. It sits in the Crab Nebula, the gas left by a supernova seen in 1054 CE.",
     "The Ooty Radio Telescope in the Nilgiris and the Giant Metrewave Radio Telescope near Pune both study pulsars.",
-    "The 1974 Nobel Prize for the discovery went to her supervisor, Antony Hewish, and to Martin Ryle. Jocelyn Bell was left out."
+    "The 1974 Nobel Prize in Physics went to her supervisor, Antony Hewish, and to Martin Ryle. Hewish was honoured for his part in finding pulsars, and Ryle for other work in radio astronomy. Jocelyn Bell was left out."
    ],
    "perspectives": [
     {
@@ -355,7 +355,7 @@
      "explanation": "She has said that she was not upset, because at that time prizes went to the leaders of projects and not to students. In 2018 she won a large prize of her own and gave all the money to help students from groups that are few in physics."
     },
     {
-     "who": "Fred Hoyle and other astronomers, in 1974 and since",
+     "who": "Fred Hoyle, in 1974, and other astronomers since",
      "explanation": "They said openly that leaving her out was unjust, because she built much of the telescope, found the signal and showed that it was real."
     }
    ],
@@ -366,7 +366,7 @@
    "concept": "People wrote down exploding stars for a thousand years before anyone knew what they were",
    "status": "defined",
    "definition": "A guest star was the old Chinese name for a star that appeared where none had been seen before. Several guest stars were supernovae.",
-   "description": "A supernova in our own galaxy can be seen without any telescope. So people saw them long before they understood them. In 1006 CE a new star appeared low in the southern sky. Astronomers in China, Egypt, Iraq and Europe wrote about it. Ali ibn Ridwan, in Cairo, wrote that it gave a little more than a quarter of the Moon's light. In 1054 CE astronomers in China recorded a guest star near the horns of Taurus, the Bull. It could be seen in daylight for 23 days. In that place today is the Crab Nebula, a cloud of gas that is still spreading. The old notes give the date. The cloud gives the proof.",
+   "description": "A supernova in our own galaxy can be seen without any telescope. So people saw them long before they understood them. In 1006 CE a new star appeared low in the southern sky. Astronomers in China, Egypt, Iraq and Europe wrote about it. Ali ibn Ridwan, in Cairo, wrote that it gave about a quarter of the Moon's light. In 1054 CE astronomers in China recorded a guest star near the horns of Taurus, the Bull. It could be seen in daylight for 23 days. In that place today is the Crab Nebula, a cloud of gas that is still spreading. The old notes give the date. The cloud gives the proof.",
    "examples": [
     "The gas of the Crab Nebula is still moving outward at about 1,500 kilometres each second.",
     "Records of 1054 CE are firm from China and Japan. A few from Arab lands and North America are less certain. None is certain from India or Europe.",
@@ -400,7 +400,7 @@
    "description": "Where do the blown-out layers go? They mix back into the clouds between the stars. This matters because of what they carry. The universe began about 13.8 billion years ago, in the event called the Big Bang. It made almost only hydrogen and helium. Every other kind of atom was built later, inside stars. Stars like the Sun make carbon and nitrogen and puff them out in their shells. Supernovae scatter oxygen, silicon and iron. New stars then form from the enriched clouds. So each generation of stars starts with more heavy atoms than the one before. The first stars had none, so no rocky planets could form around them. The Sun is a later star. The Earth and your body are built from atoms that earlier stars made.",
    "examples": [
     "The oxygen you breathe and the calcium in your bones were made inside stars that ended before the Sun formed.",
-    "The Class 5 lesson on where atoms come from follows each kind of atom to its source.",
+    "The kitchen's star family activity follows the atoms in a spoon, a tumbler and a pinch of salt back to the stars.",
     "The James Webb Space Telescope looks for the earliest galaxies, to find stars made only of hydrogen and helium."
    ],
    "perspectives": [
@@ -484,7 +484,7 @@
    "concept": "Astronomers mapped the Milky Way from inside, and dust hid its true shape for many years",
    "status": "defined",
    "definition": "We cannot step outside the galaxy. Its map is built by measuring where stars and gas are. This is done with kinds of light that dust does not block, such as radio waves and infrared.",
-   "description": "How do you draw a map of something you can never leave? In 1785 William Herschel counted stars in hundreds of patches of sky. His sister Caroline Herschel, a discoverer of comets herself, recorded and worked through the counts. They found about the same number of stars in every direction along the band. So they drew the Sun near the middle. They were fooled by dust. Fine dust floats between the stars and dims far starlight, as smoke hides a far lamp. They could see only the near part of the disc. In 1918 Harlow Shapley measured the distances of old star clusters that lie above and below the dusty disc. The clusters gathered round a point far off in Sagittarius. That point was the real centre.",
+   "description": "How do you draw a map of something you can never leave? In 1785 William Herschel counted stars in hundreds of patches of sky. His sister Caroline Herschel, who found comets herself, helped by writing down and working through the counts. They found about the same number of stars in every direction along the band. So they drew the Sun near the middle. They were fooled by dust. Fine dust floats between the stars and dims far starlight, as smoke hides a far lamp. They could see only the near part of the disc. In 1918 Harlow Shapley measured the distances of old star clusters that lie above and below the dusty disc. The clusters gathered round a point far off in Sagittarius. That point was the real centre.",
    "examples": [
     "Shapley's distances rested on a rule found by Henrietta Leavitt in 1912, which gives the true brightness of certain stars that brighten and fade.",
     "Radio waves and infrared light pass through dust. In the 1950s radio telescopes traced the gas of the spiral arms, and infrared later showed the central bar.",
@@ -515,7 +515,7 @@
    "examples": [
     "At a busy junction in Chennai, cars arrive, wait and leave. The jam sits there for hours.",
     "A wave made by a stadium crowd runs round the ground while every person stays at one seat.",
-    "The Sun lies in a small spur between two big arms."
+    "The Sun lies on a short side branch between two big arms."
    ],
    "perspectives": [
     {
@@ -685,7 +685,7 @@
    "'Perhaps tomorrow night. Perhaps in a hundred thousand years. Nobody knows. For a star, those are almost the same moment. And for as long as people have had a name for it, Ardra has looked the same. The sky only seems still because our lives are short.'",
    "At the end of the night, Jothi akka took Akhila outside. Overhead, a pale band ran from one horizon to the other. 'The Milky Way,' she said. 'The same crowd, young and old, seen edge on, because we sit inside the disc.'",
    "'And where is the Sun?' said Akhila.",
-   "'Right there, in that crowd. One star among more than ten thousand crore, about halfway through its steady years.' Jothi akka pulled her shawl closer. 'You and I are in the photograph too. The question is what we can learn from it.'",
+   "'Right there, in that crowd. One star among about ten thousand crore, about halfway through its steady years.' Jothi akka pulled her shawl closer. 'You and I are in the photograph too. The question is what we can learn from it.'",
    "Akhila looked at the band for a long time. She was thinking of the baby stars in their green cloud, and of the orange one that might end tomorrow or in a hundred thousand years. She was thinking, too, that every star in the band had a stage of its own, and that none of them was only what it looked like tonight."
   ],
   "epiphany": "The sky looks still only because our lives are short. It holds stars of every age at once, and we can read the life of a star from a crowd, since no one lives long enough to watch one star.",
@@ -703,7 +703,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time people believed the Sun sits near the middle of all the stars. There was a good reason. In 1785 William Herschel in England counted the stars in hundreds of small patches of sky. His sister Caroline Herschel recorded and worked through the numbers. The counts came out about the same in every direction along the Milky Way. So they drew the Sun near the centre. Jacobus Kapteyn drew much the same map in the early 1900s. In 1912 Henrietta Leavitt at Harvard found a rule that gives the distance of certain stars that brighten and fade. In 1918 Harlow Shapley used her rule on the old clusters that lie above and below the disc. They gathered round a point far off in Sagittarius. In 1930 Robert Trumpler showed why the old maps failed. Dust between the stars dims their light, so every count had stopped at the same short distance. Radio waves and infrared light, which pass through dust, later showed the arms and the bar.",
+  "story": "For a long time people believed the Sun sits near the middle of all the stars. There was a good reason. In 1785 William Herschel in England counted the stars in hundreds of small patches of sky. His sister Caroline helped him with the numbers. The counts came out about the same in every direction along the Milky Way. So they drew the Sun near the centre. Jacobus Kapteyn drew much the same map in the early 1900s. In 1912 Henrietta Leavitt at Harvard found a rule that gives the distance of certain stars that brighten and fade. In 1918 Harlow Shapley used her rule on the old clusters that lie above and below the disc. They gathered round a point far off in Sagittarius. In 1930 Robert Trumpler showed why the old maps failed. Dust between the stars dims their light, so every count had stopped at the same short distance. Radio waves and infrared light, which pass through dust, later showed the arms and the bar.",
   "who": "William Herschel, Caroline Herschel, Jacobus Kapteyn, Henrietta Leavitt, Harlow Shapley, Robert Trumpler and the Gaia team",
   "when": "1785 CE to 2013 CE",
   "wrong_idea": "The Sun sits near the middle of the Milky Way. It was believable because star counts looked about the same in every direction. Dust dimmed the far stars, so the counts stopped at the same distance everywhere."
@@ -812,18 +812,16 @@
   ]
  },
  "playtest": {
-  "note": "Not yet tried at home. The Star Lineup, the Millimetre Galaxy walk and the Milky Way on a bedsheet use paper, a tape and a pencil. The Star Lineup rows and columns, the scale sums (4.24 mm, 26 m, 100 m, 2.5 km), the lifetime table and the shuffled control counts were computed by program: the real plot puts 9 of 16 dots within one square of the diagonal ruler line, and a shuffled sheet usually puts 3 to 6 there (9 or more about once in 70 tries). The squeezed air experiment depends on a pump and a firm tyre, and a parent should say 'usually' if the warmth is small. No step uses a flame, mains electricity or the Sun. Videos are still to be found. Fact check 11 Dec 2026: the star table was re-read (Canopus now plots in column 3 and Sirius B is 0.056 Suns), Betelgeuse's brightness now agrees at about 100,000 Suns in the table and the card, the Galaxy walk and bedsheet distances were corrected (far edge 76 m; the Sun is halfway out, not a quarter), the Ardra match was marked as debated, two true-or-false items were turned to True, and a sunset step was changed so nobody looks at the Sun. Second fact check (12 Dec 2026): 26 confirmed, 10 corrected, 3 softened, 5 left. Corrected: Star Lineup table values, the gold from the 2017 neutron star merger (about ten Earth masses, not several), and the Gaia count (more than 1.8 billion). Fable rewrite of the deep parts (12 Dec 2026): the cards were reordered so that what a star is, the light ruler, mass, colour, true brightness and fusion come before the graph and the life story. The 19 cards became 27 single-idea cards. The routine parts still point at the old card order and wording and must be aligned.",
+  "note": "Not yet tried at home. The Star Lineup, the Millimetre Galaxy walk and the Milky Way on a bedsheet use paper, a tape and a pencil. The Star Lineup rows and columns, the scale sums (4.24 mm, 26 m, 100 m, 2.5 km), the lifetime table and the shuffled control counts were computed by program: the real plot puts 9 of 16 dots within one square of the diagonal ruler line, and a shuffled sheet usually puts 3 to 6 there (9 or more about once in 70 tries). The squeezed air experiment depends on a pump and a firm tyre, and a parent should say 'usually' if the heat is small. No step uses a flame, mains electricity or the Sun. Videos are still to be found. Fact check 11 Dec 2026: the star table was re-read (Canopus now plots in column 3 and Sirius B is 0.056 Suns), Betelgeuse's brightness now agrees at about 100,000 Suns in the table and the card, the Galaxy walk and bedsheet distances were corrected (far edge 76 m; the Sun is halfway out, not a quarter), the Ardra match was marked as debated, two true-or-false items were turned to True, and a sunset step was changed so nobody looks at the Sun. Second fact check (12 Dec 2026): 26 confirmed, 10 corrected, 3 softened, 5 left. Corrected: Star Lineup table values, the gold from the 2017 neutron star merger (about ten Earth masses, not several), and the Gaia count (more than 1.8 billion). Review and fact check by Sonnet (12 Dec 2026): Rigel's brightness now says about 1 lakh with the range of estimates and the Star Lineup agrees; Betelgeuse is now more than a thousand times as wide (its radius is about 700 to 900 Suns) and Aldebaran about 90 times as wide; the Nobel line now says Ryle's prize was for other work; Ali ibn Ridwan's quarter of the Moon's light is no longer 'a little more'; the pointer to a lesson that does not exist was replaced; helium from the ground is said to come from uranium breaking down; three flat jokes were replaced. All answer keys, the lineup, the game and the sums were recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the cards were reordered so that what a star is, the light ruler, mass, colour, true brightness and fusion come before the graph and the life story. The 19 cards became 27 single-idea cards. The routine parts still point at the old card order and wording and must be aligned.",
   "main_investigation": "The Star Lineup: plot about 16 real stars as sticky dots on graph paper, with colour or temperature along the bottom and brightness up the side. First guess whether the dots will scatter or fall in groups. Then read the groups as stages of a life, and place the Sun, a red dwarf, a red giant and a white dwarf.",
   "verify": [
    "STILL CONTESTED: Ardra as Betelgeuse (a 2024 paper reads the old star lists as pointing to a star in Gemini). The unit says the match is debated.",
    "Isha Upanishad invocation, Thirukkural 336 and Dhammapada 277: the numbers match standard editions; the exact wording needs a reader of the text.",
    "The game's rule (brightness about mass to the power 3.5, life about 10 billion years divided by mass to the power 2.5) is a rounded rule: real exponents run from about 2.3 to 4 with mass, and the Salpeter ratio of about 200 to 1 comes from his slope of 2.35. Kept as stated rough rules.",
-   "Star Lineup values were updated on 12 Dec 2026 to match reference pages (Sirius B 0.025 Suns, Vega 47, Canopus 16,600, Epsilon Eridani 0.33, Betelgeuse 3,500 degrees, Barnard's Star 3,100, Proxima 2,600). Every dot stays in the same square by hand check, so the 9 of 16 count should not change; re-run the program if possible.",
+   "Star Lineup values were set on 12 Dec 2026 from reference pages. Rigel is given as 120,000 Suns, the top of published estimates (about 50,000 to 120,000), so the star card says about 1 lakh and the range. Every dot stays in the same square (re-run by program on 12 Dec 2026: 9 of 16 near the ruler line; a shuffled sheet gives 9 or more about 1 time in 70).",
    "Home trials still needed: a bicycle pump barrel usually warms clearly after 30 strokes into a firm tyre and less with an open outlet.",
-   "New in the rewrite, to confirm: Rigel at about 860 light-years and tens of thousands of Suns; Aldebaran about 44 Sun-widths; the nearest brown dwarf pair (Luhman 16) at about 6.5 light-years, found in 2013; Bessel's first star distance in 1838; helium first noticed in the Sun's light in the 1868 eclipse seen from Guntur.",
-   "Jocelyn Bell's chart: about 30 metres of paper a day and a pulse every 1.3 seconds; her 2018 prize money given for student scholarships; Hoyle's public objection to the 1974 prize.",
-   "Schröder and Smith 2008: the Earth engulfed about 7.6 billion years from now. The white dwarf left by the Sun holds about half the Sun's mass.",
-   "Caroline Herschel is described as recording and working through the star counts. Check the wording against a biography."
+   "Luhman 16 (nearest brown dwarfs, about 6.5 light-years, found 2013) and Hoyle's public objection to the 1974 prize are from memory of well-known accounts; a reader should confirm them.",
+   "Caroline Herschel's part in the star counts: check the wording against a biography."
   ],
   "flashcard_words": [
    "star",
@@ -898,7 +896,7 @@
   },
   {
    "term": "Plasma",
-   "meaning": "Gas so hot that its atoms are torn apart into charged pieces, which is what the Sun and other stars are made of.",
+   "meaning": "Gas so hot that its atoms are torn apart into loose tiny pieces, which is what the Sun and other stars are made of.",
    "example": "The glowing gas of the Sun is plasma, and so is the flash of lightning.",
    "art": "A glowing ball of gas with tiny bright sparks inside it."
   },
@@ -1287,7 +1285,7 @@
     {
      "id": "e1s3",
      "mins": 10,
-     "do": "Plot the first 8 stars. Find each column from its temperature and each row from its brightness. Put a dot where they meet. Stack dots that share a square. Sirius B: 24,900 degrees, 0.025 Suns. Rigel: 11,800 degrees, 120,000 Suns. Sirius A: 9,700 degrees, 25 Suns. Vega: 9,300 degrees, 47 Suns. Altair: 7,300 degrees, 11 Suns. Procyon B: 7,500 degrees, 0.0005 Suns. Canopus (the star Agastya): 7,100 degrees, 16,600 Suns. Procyon A: 6,300 degrees, 7 Suns.",
+     "do": "Plot the first 8 stars. Find each column from its temperature and each row from its brightness. Put a dot where they meet. Stack dots that share a square. Sirius B: 24,900 degrees, 0.025 Suns. Rigel: 11,800 degrees, 120,000 Suns (the top of the estimates, used so that everyone gets the same row). Sirius A: 9,700 degrees, 25 Suns. Vega: 9,300 degrees, 47 Suns. Altair: 7,300 degrees, 11 Suns. Procyon B: 7,500 degrees, 0.0005 Suns. Canopus (the star Agastya): 7,100 degrees, 16,600 Suns. Procyon A: 6,300 degrees, 7 Suns.",
      "say": "Say each star's column and row aloud before you put its dot down. Use the lists on your graph.",
      "kid": "Plot the first 8 stars. Say each column and row aloud.",
      "adult": false,
@@ -1295,7 +1293,7 @@
       {
        "q": "Which star goes highest on your graph, and which goes lowest?",
        "good": [
-        "Rigel and Betelgeuse at row 10, and Procyon B at row 1."
+        "Rigel at row 10, and Procyon B at row 1."
        ]
       }
      ],
@@ -1685,7 +1683,7 @@
      "say": "Everything on this tray is made of atoms. The atoms were made somewhere. Let us trace them.",
      "kid": "Lay out the things. Write the four labels.",
      "adult": false,
-     "parent": "The facts to read aloud are these. Hydrogen was made in the Big Bang. Carbon is made in stars like the Sun and in heavier stars. Oxygen, sodium, chlorine and iron are made in heavy stars and thrown out when they explode. Gold may come from neutron star crashes, and scientists still argue about other sources."
+     "parent": "The facts to read aloud are these. Hydrogen was made in the Big Bang. Carbon is made in stars like the Sun and in heavier stars. Oxygen, sodium and chlorine are made mostly in heavy stars, and iron in exploding stars of several kinds. They are thrown out when the star explodes. Gold may come from neutron star crashes, and scientists still argue about other sources."
     },
     {
      "id": "a2s2",
@@ -1715,7 +1713,7 @@
       {
        "q": "Where was the iron in your blood made?",
        "good": [
-        "Inside a heavy star that exploded, long before the Sun."
+        "Inside an exploding star, long before the Sun."
        ]
       }
      ]
@@ -2244,7 +2242,7 @@
     "Shuffle the 8 age cards and put them in a pile face down. Turn the top age card over. This is how old the cluster is in this round.",
     "Everyone sorts their own star cards into two piles: still shining, or burned out. Do not turn the cards over yet.",
     "Now everyone turns their cards over and reads the backs. A card is still shining if its lifetime is longer than the age on the age card. Score 1 point for each card you put in the right pile.",
-    "Say one sentence aloud about what you saw. For example: at 100 million years, the 20 and 15 times stars have gone and the Sun is only a baby.",
+    "Say one sentence aloud about what you saw. For example: at 100 million years, the 20 and 15 times stars have gone and the Sun has only just begun to shine.",
     "Play all 8 age cards. Every age card is used once, so the game ends after round 8. The player with the most points wins. If players tie, they all win.",
     "Playing alone, keep all 12 star cards. The most you can score is 12 points in each of 8 rounds, which is 96. Try to beat your own score the next time."
    ],
@@ -2253,7 +2251,7 @@
      "id": "g1s1",
      "mins": 5,
      "do": "Cut out the 12 star cards and the 8 age cards. Copy the lifetime guide and the score sheet. Shuffle the star cards and deal them out, then shuffle the age cards into a pile.",
-     "say": "The rule is simple. Heavy stars burn their fuel fast and live a short time. The guide gives you three lifetimes to start from.",
+     "say": "The rule is simple. Heavy stars burn their fuel fast and live a short time. The guide gives you four lifetimes to start from.",
      "kid": "Cut out the cards. Deal the star cards. Read the guide.",
      "adult": false,
      "parent": "Cutting is for the grown-up if the child is under 8. The numbers are imagined, but they follow a rough rule that real clusters also follow."
@@ -2556,7 +2554,7 @@
       "A star of 20 Suns' mass"
      ],
      "a": 0,
-     "why": "The lightest stars burn fuel the slowest and live the longest. A star of 0.2 Suns' mass can shine for trillions of years.",
+     "why": "The lightest stars burn fuel the slowest and live the longest. A star of 0.2 Suns' mass can shine for hundreds of billions of years or more.",
      "outcome": 3
     },
     {
@@ -3203,7 +3201,7 @@
    "art": "A banyan tree with seedlings, a young tree and an old wide tree side by side."
   },
   {
-   "text": "Pick up a steel spoon, a bangle or a key. The iron in it was made inside a star that exploded before the Sun was born. Ask where else in the room you can find atoms made in stars.",
+   "text": "Pick up a steel spoon, an iron nail or a key. The iron in it was made inside a star that exploded before the Sun was born. Ask where else in the room you can find atoms made in stars.",
    "art": "A steel spoon with a thin line leading up to a bright exploding star."
   },
   {
@@ -3224,7 +3222,7 @@
   "Two Indian radio telescopes, one near Pune and one in Ooty, time pulsars. A pulsar's steady blink works like a very exact clock. Scientists use these clocks to look for tiny ripples in space.",
   "Dust hides the middle of the Milky Way from visible light, so astronomers use infrared and radio waves, which pass through it. Thermal cameras use infrared too, to find heat in the dark.",
   "Hanle in Ladakh is India's first dark sky reserve, where lamps are shaded and kept low so telescopes can see faint stars. Shaded street lamps near your home do the same: they light the road and spill little light upward.",
-  "Helium, the second atom made by stars, cools the magnets in hospital MRI scanners and fills balloons. Every bit of it came out of a star or the Big Bang.",
+  "Helium, the second atom made by stars, cools the magnets in hospital MRI scanners and fills balloons. Most of the helium in the universe was made in the Big Bang and in stars. The helium dug from the ground comes from uranium and thorium atoms breaking down slowly in rocks, and stars made those atoms.",
   "The Gaia satellite measures the position of more than 1.8 billion stars. With that map, astronomers can run the motions back and find streams of stars from galaxies that the Milky Way swallowed long ago.",
   "The iron in blood and the calcium in bones were made in stars. Doctors and nutritionists who check iron in food are working with atoms that were made in exploding stars."
  ],
@@ -3242,16 +3240,16 @@
    "a": "About a billion tonnes. Please do not stir your chai with it."
   },
   {
-   "j": "What did the astronomer say about a very hot star that was also very small?",
-   "a": "'It is a white dwarf, so small and yet so hot.'"
+   "j": "Why is all news from Proxima Centauri old news?",
+   "a": "The light carrying it needs 4.24 years to reach us."
   },
   {
    "j": "Why is a spiral galaxy like a dosa?",
    "a": "Both are flat and round, and the best part is in the middle."
   },
   {
-   "j": "What is an astronomer's favourite fruit?",
-   "a": "Star fruit."
+   "j": "Why did the astronomer give up counting the Milky Way's stars one by one?",
+   "a": "At one star each second it would take about 3,200 years, and the tea would go cold."
   },
   {
    "j": "When should you send invitations to the party where the Milky Way meets Andromeda?",
@@ -3266,8 +3264,8 @@
    "a": "It may take trillions of years to get to the end."
   },
   {
-   "j": "How can an astronomer tell that the stars in a cluster are the same age?",
-   "a": "Only their masses differ, so the heavy ones have gone first."
+   "j": "Why is a traffic jam like a spiral arm?",
+   "a": "The cars keep changing, but the jam stays in the same place."
   },
   {
    "j": "Which sweet is also a galaxy?",
