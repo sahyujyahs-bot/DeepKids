@@ -53,7 +53,7 @@
 - **Echo**: A sound or wave that bounces back from a surface to the one who sent it. *e.g.* Radar works by timing echoes.
 - **Groundwater**: Water held in the ground and in rock under our feet, which wells pump up. *e.g.* Satellites showed that groundwater under north-west India was falling.
 - **Galaxy**: A huge family of stars, gas and dust held together by gravity. The Milky Way is our galaxy. *e.g.* The Sun goes round the middle of the Milky Way galaxy.
-- **Eclipse**: The hiding of the Sun or the Moon when one body passes in front of another in line with it. *e.g.* In a solar eclipse the Moon passes in front of the Sun.
+- **Eclipse**: The hiding of the Sun or the Moon when one body passes in front of another in line with it. *e.g.* In a solar eclipse the Moon passes in front of the Sun. Never look at the Sun, even in an eclipse.
 - **Habitat**: The place where a living being or a group of living beings usually lives. *e.g.* The sea is the habitat of a fish.
 - **Mineral**: A solid, non-living material that makes up rocks, such as quartz or salt. *e.g.* A rock from Mars holds minerals.
 - **Density**: How much mass is packed into a space. A dense thing is heavy for its size. *e.g.* A steel spoon is denser than a plastic spoon of the same size.

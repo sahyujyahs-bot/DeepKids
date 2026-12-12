@@ -3,7 +3,7 @@
  "title": "How the solar system was born: why rocky planets are close to the Sun and giants are far away",
  "level": 5,
  "summary": {
-  "text": "Four small rocky planets circle close to the Sun, and four giants circle far away. Why are they sorted like this, if one cloud made them all? In this lesson you find the line in the old cloud where ice could survive, follow how dust grew into planet cores, and see why some cores caught gas and others did not. You also see why scientists still argue about how giant planets begin, and why planet families round other stars do not look like ours.",
+  "text": "Four small rocky planets circle close to the Sun, and four giants circle far away. Why are they sorted like this, if one cloud made them all? In this lesson you find the line in the old cloud where ice could survive. You follow how dust grew into planet cores, and see why some cores caught gas and others did not. You also see why scientists still argue about how giant planets begin, and why planet families round other stars do not look like ours.",
   "art": "A flat spinning disc of gas and dust round a young Sun, with a dotted circle marking the frost line and small rocky bodies inside and large icy bodies outside it."
  },
  "intro": {
@@ -58,11 +58,11 @@
     },
     {
      "who": "The Tolkappiyam, an old Tamil grammar, in its section on the nature of things",
-     "explanation": "The world is a mixing of five, earth, fire, water, air and sky. This is not a theory of planets. It is an old way of saying that the variety of things comes from mixing. It cannot be tested by measuring."
+     "explanation": "It lists five kinds of thing that mix to make the world. This is not a theory of planets. It is an old way of saying that the variety of things comes from mixing. It cannot be tested by measuring."
     },
     {
      "who": "The Taittiriya Upanishad, 2.1",
-     "explanation": "From the Self came space, from space air, from air fire, from fire water and from water the earth. It is a teaching about things unfolding in order, one from another. It is not a test of how planets formed."
+     "explanation": "It names an order in which the elements arise, space first and earth last. It is a teaching about things unfolding in order, one from another. It is not a test of how planets formed."
     }
    ],
    "art": "A row of four sketches: a swirling cloud, a comet hitting the Sun, a star passing and a flat disc with a bright centre.",
@@ -76,7 +76,7 @@
    "examples": [
     "Turn slowly on the spot with your arms stretched out, then pull them in. You turn faster.",
     "The Sun's equator turns at about 2 kilometres each second, while Jupiter moves round the Sun at about 13 kilometres each second.",
-    "In 1974 Donald Lynden-Bell and Jim Pringle showed that in a disc, a little material can move out and carry away the spin while most falls inward."
+    "In 1974 Donald Lynden-Bell and Jim Pringle showed how material moves in a disc. A little material can move out and carry away the spin while most falls inward."
    ],
    "perspectives": [
     {
@@ -138,7 +138,7 @@
    "perspectives": [
     {
      "who": "Many planet-formation researchers, who use about 2.7 to 3 AU for the early snow line",
-     "explanation": "Models of the young disc, and the sort of asteroids found at each distance, place the line near the middle of the belt."
+     "explanation": "Models of the young disc, and the kinds of asteroids found at each distance, place the line near the middle of the belt."
     },
     {
      "who": "Rebecca Martin and Mario Livio, who calculated the snow line's movement in 2012",
@@ -152,7 +152,7 @@
    "concept": "There was more than one line, and each kind of ice froze at its own distance",
    "status": "defined",
    "definition": "Each material freezes at its own temperature, so each had its own frost line at its own distance.",
-   "description": "Water was not the only thing that froze. Water froze at about minus 120 degrees Celsius. Carbon dioxide needed about minus 200, and carbon monoxide about minus 250. So each had its own line, and the colder ones lay farther out. The farther from the Sun, the more kinds of gas turned to ice. Comets and the icy bodies beyond Neptune carry these frozen gases, which is why a comet gives off carbon dioxide and carbon monoxide as it warms. In 2013 the ALMA telescope in Chile saw the carbon monoxide line in the disc of a young star, TW Hydrae, at about 30 AU. That is about as far as Neptune is from the Sun.",
+   "description": "Water was not the only thing that froze. Water froze at about minus 120 degrees Celsius. Carbon dioxide needed about minus 200, and carbon monoxide about minus 250. So each had its own line, and the colder ones lay farther out. The farther from the Sun, the more kinds of gas turned to ice. Comets and the icy bodies beyond Neptune carry these frozen gases, which is why a comet gives off carbon dioxide and carbon monoxide as it warms. In 2013 the ALMA telescope in Chile found the carbon monoxide snow line in the disc of a young star, TW Hydrae, at about 30 AU. That is about as far as Neptune is from the Sun.",
    "examples": [
     "Pluto's surface has ices of nitrogen, methane and carbon monoxide, which the New Horizons spacecraft found in 2015.",
     "A comet's tail begins when the Sun's heat turns its ice to gas.",
@@ -181,7 +181,7 @@
   {
    "concept": "A headwind in the gas made boulders spiral in towards the Sun",
    "status": "idea",
-   "definition": "Gas in a disc is held up partly by its own pressure, so it goes round a little slower than a solid body at the same distance. A pebble in that gas feels a steady headwind and loses speed.",
+   "definition": "Gas in a disc is held up partly by its own pressure. So it goes round a little slower than a solid body at the same distance. A pebble in that gas feels a steady headwind and loses speed.",
    "description": "A rock on its own would go round the Sun at a certain speed. But gas in the cloud is also pushed outward by its own pressure, so it goes a little slower, by about 50 metres each second. A pebble moving through the gas meets a headwind, like a cyclist on a windy road. The headwind slows the pebble, so it drifts inward. Boulders about a metre wide drift fastest, and could fall into the Sun in about a hundred years. That is a big problem. Pebbles must grow into larger bodies faster than they drift away. The drift also carries rock and ice inward from outside.",
    "examples": [
     "A cyclist loses speed against the wind, and a pebble loses speed against the gas.",
@@ -210,7 +210,7 @@
     },
     {
      "who": "Researchers who find the trap too weak or too short-lived",
-     "explanation": "They say that the pile-up may be too small to build a core, and that other pile-up places, such as a pressure bump in the gas, may matter more."
+     "explanation": "They say that the pile-up may be too small to build a core. Other pile-up places, such as a pressure bump in the gas, may matter more."
     }
    ],
    "art": "A line across a disc, ice grains drifting in from the right, melting to vapour at the line and a bank of new ice growing just outside it.",
@@ -219,7 +219,7 @@
   {
    "concept": "A giant planet begins as a core of about ten Earths, then catches gas in a race against the clock",
    "status": "idea",
-   "definition": "Core accretion is the idea that a giant planet first builds a solid core, and when the core is heavy enough, its gravity pulls in a thick envelope of gas.",
+   "definition": "Core accretion is the idea that a giant planet first builds a solid core. When the core is heavy enough, its gravity pulls in a thick layer of gas.",
    "description": "A growing core pulls on the gas around it. While the core is small, the gas leaks away. When the core reaches about 10 times the mass of the Earth, its gravity can hold a thick atmosphere. Then the gas piles on faster and faster. Jupiter ended with about 318 Earth masses, most of it gas. But there is a deadline. The gas of a disc lasts only a few million years, and by about 10 million years most is gone. A core that finishes too late finds the gas gone. So a giant planet is the winner of a race between a growing core and a fading disc.",
    "examples": [
     "Saturn has about 95 Earth masses, and its core is estimated at a few to a few tens of Earth masses.",
@@ -250,7 +250,7 @@
    "concept": "How are giant planets made: from a core growing up, or from a clump of gas collapsing at once?",
    "status": "debated",
    "definition": "Core accretion builds a giant from a solid core that catches gas. Disc instability says a clump of gas in the disc can collapse directly into a giant planet.",
-   "description": "Scientists have two main ideas. Core accretion, developed by James Pollack and colleagues in 1996, grows a core first and then catches gas. It takes a few million years. Disc instability was proposed by Gerard Kuiper in 1951 and revived by Alan Boss in 1997. It says a heavy, cool disc can break into clumps. Each clump shrinks into a giant planet in only a few thousand years. The evidence is mixed. Giants are more common round stars rich in heavy elements, which favours cores. But some giants circle far out, where cores would take too long. Four planets of the star HR 8799 lie 15 to 70 AU out. They were photographed in 2008.",
+   "description": "Scientists have two main ideas. Core accretion, developed by James Pollack and colleagues in 1996, grows a core first and then catches gas. It takes a few million years. Disc instability was proposed by Gerard Kuiper in 1951 and revived by Alan Boss in 1997. It says a heavy, cool disc can break into clumps. Each clump shrinks into a giant planet in only a few thousand years. The evidence is mixed. Giants are more common round stars rich in heavy elements, which favours cores. But some giants circle far out, where cores would take too long. Four planets of the star HR 8799 lie 15 to 70 AU out. The first three were photographed in 2008, and a fourth in 2010.",
    "examples": [
     "In 2005 Debra Fischer and Jeff Valenti showed that stars with more heavy elements are much more likely to have giant planets.",
     "The Sun's four giants fit core accretion, but that does not prove the idea.",
@@ -304,7 +304,7 @@
    "examples": [
     "A small share of the carbon-rich group may have helped to bring water to the Earth, which is one reason the question matters.",
     "The oldest solid bits in meteorites, called calcium-aluminium-rich inclusions, are about 4.567 billion years old.",
-    "Two atoms of oxygen can have the same chemistry but different weights, as two bags of rice can look the same and weigh 1 and 1.1 kilograms."
+    "Two atoms of oxygen can have the same chemistry but different weights. Two bags of rice can also look the same and weigh 1 and 1.1 kilograms."
    ],
    "perspectives": [
     {
@@ -350,12 +350,12 @@
    "examples": [
     "On Venus the Sun rises in the west and sets in the east, once in about 117 Earth days.",
     "Uranus's rings and moons are tipped along with it, which supports one big crash that also made its moons from a disc.",
-    "Mercury is a big ball of iron, with about 70 percent of its mass in its core, and one idea says a crash stripped away some of its rock."
+    "Mercury is a big ball of iron. One idea says a crash stripped away some of its rock."
    ],
    "perspectives": [
     {
      "who": "Erik Slattery and colleagues in 1992, and Jacob Kegerreis and colleagues in 2018",
-     "explanation": "A body about twice the size of the Earth hit the young Uranus and knocked it on its side. Computer models of the crash fit the tilt and some features of its moons."
+     "explanation": "A body about twice the mass of the Earth hit the young Uranus and knocked it on its side. Computer models of the crash fit the tilt and some features of its moons."
     },
     {
      "who": "Alessandro Morbidelli and colleagues, in 2012",
@@ -399,16 +399,16 @@
  ],
  "agreed": [
   {
-   "text": "A young planet has been seen inside a gap in the disc round a young star.",
+   "text": "Baby planets can be photographed while they are still growing.",
    "evidence": "In 2018 astronomers using the Very Large Telescope in Chile photographed a glowing planet, PDS 70 b, inside a gap in a disc. Miriam Keppler led the team. A second planet, PDS 70 c, was found in 2019."
   },
   {
-   "text": "The Sun's equator is tilted about 7 degrees from the flat plane of the planets' orbits.",
+   "text": "The Sun leans a little, about 7 degrees, from the way the planets circle it.",
    "evidence": "Richard Carrington first measured this tilt in 1863 by following sunspots across the Sun. It is still measured the same way, by spacecraft. It is small, but it is not zero, and its cause is still being studied."
   },
   {
    "text": "Mercury's surface is rich in elements that boil easily, such as potassium and sulphur, though it is the planet nearest the Sun.",
-   "evidence": "The MESSENGER spacecraft orbited Mercury from 2011 to 2015 and measured its surface with gamma rays and X-rays. Models that said Mercury lost its easily boiled elements to extreme heat did not fit."
+   "evidence": "The MESSENGER spacecraft orbited Mercury from 2011 to 2015. It measured the surface with gamma rays and X-rays. Models that said Mercury lost its easily boiled elements to extreme heat did not fit."
   },
   {
    "text": "Bodies from other planetary systems pass through ours.",
@@ -524,7 +524,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1796 Pierre-Simon Laplace pictured the Sun leaving rings of gas as it shrank, each ring making a planet. Astronomers soon found that a ring of gas would not clump into one planet, and that the Sun spun far more slowly than the idea needed. By 1900 many liked tidal ideas, in which a passing star pulled gas from the Sun. But in 1939 Lyman Spitzer showed that hot gas torn from the Sun would spread out into space and not clump. In the 1940s Otto Schmidt in the Soviet Union and Carl von Weizsäcker in Germany revived the cloud, with dust that grows into bodies. Viktor Safronov in Moscow then worked out how dust sticks, how bodies pull on each other and how planets grow, in a book of 1969 that NASA translated in 1972. In the 1990s telescopes found flat discs round young stars, and in 2014 the ALMA telescope took a sharp picture of the rings in the disc round HL Tau.",
+  "story": "In 1796 Pierre-Simon Laplace pictured the Sun leaving rings of gas as it shrank, each ring making a planet. Astronomers soon found that a ring of gas would not clump into one planet, and that the Sun spun far more slowly than the idea needed. By 1900 many liked tidal ideas, in which a passing star pulled gas from the Sun. In 1939 Lyman Spitzer then showed that gas torn from a hot Sun would drift off into space instead of making planets. In the 1940s Otto Schmidt in the Soviet Union and Carl von Weizsäcker in Germany revived the cloud, with dust that grows into bodies. Viktor Safronov in Moscow then worked out how dust sticks, how bodies pull on each other and how planets grow. His book of 1969 was translated by NASA in 1972. In the 1990s telescopes found flat discs round young stars. In 2014 the ALMA telescope took a sharp picture of the rings in the disc round HL Tau.",
   "who": "Pierre-Simon Laplace, Lyman Spitzer, Otto Schmidt, Carl von Weizsäcker, Viktor Safronov and the ALMA team",
   "when": "1796 CE to 2014 CE",
   "wrong_idea": "That the planets were pulled out of the Sun by a passing star, or shed from it as rings. Both fitted the flat, same-way pattern, and the star idea seemed to answer where the matter came from. But the star would be extremely rare, and the hot gas would not clump."
@@ -537,7 +537,7 @@
    "evidence": "In the Cold Ruler Line, the same ruler showed fog on one side and none on the other, and the line moved when the ice moved. In the planet table, density changes sharply at the asteroid belt, where the frost line once stood."
   },
   "three": {
-   "who_am_i": "You are made of both sides of the line. The rock and metal in your bones were made inside it. The water, which is most of your body, may have come from beyond it, since scientists still argue how much of the Earth's water came from outside the line.",
+   "who_am_i": "You are made of both sides of the line. The rock and metal in your bones were made inside it. The water, which is most of your body, may have come from beyond it. Scientists still argue how much of the Earth's water came from outside the line.",
    "what_is_life": "Life on Earth needs both rock and water, which were made on two sides of the line. A living being takes in minerals from rock and water from ice and turns them into a body. Life lives where the two sides meet.",
    "what_is_this_world": "The world is shaped by lines, such as the frost line, the shore, the edge of a cloud and the edge of a season. At a line, one condition ends and another begins, and a line can move. A pattern we see now may be only the last picture of a long film."
   },
@@ -561,7 +561,7 @@
   ],
   "science": [
    {
-    "text": "The Sun and planets formed from one spinning cloud about 4.6 billion years ago, and the cold outer part of the cloud held ices that the warm inner part could not.",
+    "text": "The Sun and planets formed from one spinning cloud about 4.6 billion years ago. The cold outer part held ices that the warm inner part could not.",
     "status": "settled"
    },
    {
@@ -576,8 +576,8 @@
   "practice": {
    "title": "A line you can feel",
    "mins": 3,
-   "say": "On a sunny day, find where sunlight meets shade on a floor, a wall or the ground, in a room or on a balcony. Never look at the Sun. Hold one hand in the light and one in the shade, and keep your eyes on your hands. Feel the edge between warm and cool. Take six slow breaths, and think: a line like this helped to sort the planets.",
-   "kid": "Find where sunlight meets shade on the floor. Never look up at the Sun. Put one hand in the light and one in the shade, and look only at your hands. Feel the edge between warm and cool. Breathe slowly six times."
+   "say": "On a sunny day, find where sunlight meets shade on a floor, a wall or the ground. Do it in a room or on a balcony. Never look at the Sun. Hold one hand in the light and one in the shade, and keep your eyes on your hands. Feel the edge between warm and cool. Take six slow breaths, and think: a line like this helped to sort the planets.",
+   "kid": "Find where sunlight meets shade on the floor. Never look up at the Sun. Put one hand in the light and one in the shade. Look only at your hands. Feel the edge between warm and cool. Breathe slowly six times."
   },
   "ask": [
    "If a line can move, which things you think of as fixed might be a line at a moment?",
@@ -634,54 +634,17 @@
   ]
  },
  "playtest": {
-  "note": "Not tried at home. The Cold Ruler Line uses only a steel ruler, ice water and the child's breath, with no flame, no mains electricity and no hot water. It usually shows thick fog near the ice that thins out over a few centimetres. The line may be unclear in a very cold or dry room, so a parent should say 'usually' and use the backup: a steel plate or katori from the freezer fogs at once and clears from the edge as it warms, or the planet table puzzle finds the line in the numbers. The planet table sums were computed by program (near four 1.98 Earths, far four 444.7 Earths, ratio about 225). The game Race for a Core was simulated with 2, 3 and 4 players: it always ends after 8 rounds, and the Beyond zone wins on average but loses when crowded. The spin trade depends on a free-turning chair and is safe only with a grown-up near. Videos are still to be found.",
+  "note": "Not tried at home. The Cold Ruler Line uses only a steel ruler, ice water and the child's breath, with no flame, no mains electricity and no hot water. It usually shows thick fog near the ice that thins out over a few centimetres. The line may be unclear in a very cold or dry room, so a parent should say 'usually' and use the backup: a steel plate or katori from the freezer fogs at once and clears from the edge as it warms, or the planet table puzzle finds the line in the numbers. The planet table sums were computed by program (near four 1.98 Earths, far four 444.7 Earths, ratio about 225). The game Race for a Core was simulated with 2, 3 and 4 players: it always ends after 8 rounds, and the Beyond zone wins on average but loses when crowded. The spin trade depends on a free-turning chair and is safe only with a grown-up near. Videos are still to be found. Fact check 12 Dec 2026: the HR 8799 photograph dates and the Uranus crash mass were corrected, the CO snow line wording now says it was found through a tracer, the Cold Ruler Line now has its backup written in the card, the swivel-chair spin has a longer safety line (not for under 5, short spins, rest between), the spin increase was lowered to a third to a half, and the drift trap tilt now says to tilt until rice slides.",
   "main_investigation": "The Cold Ruler Line: lay a steel ruler (or a long steel strip or spoon) across a table with one end in a bowl of ice and water and the other in the room. Gently breathe a slow, long breath across the ruler from the warm end. Fog should appear on the cold part with a sharp end line. Mark it with a pencil dot on a strip of masking tape. Add more ice, then drain a little ice and add tap water at room temperature, and watch the line move. Predict first which way the line will go. Backup: a steel plate or katori taken from the freezer fogs at once and the fog edge moves as it warms, or sort the planet table by density and distance on paper to find the line in the numbers.",
   "verify": [
-   "The seven clues, especially the tilt limit of about 7 degrees and the ages of 4.4 to 4.57 billion years.",
-   "The dates and names of the history: Swedenborg 1734, Kant 1755, Laplace 1796, Buffon 1749, Chamberlin and Moulton around 1900, Spitzer 1939, Schmidt and Weizsäcker in the 1940s, Safronov 1969 and its NASA translation in 1972, and the ALMA picture of HL Tau in 2014.",
-   "The Tolkappiyam wording on the five elements and its section name. The Taittiriya Upanishad 2.1 wording. Tao Te Ching chapter 42.",
-   "That the Sun holds 99.86 percent of the mass, a tiny share of the spin, and that Jupiter holds about 60 percent of the spin.",
-   "The Sun's rotation of about 25 days and its equatorial speed of about 2 km a second. Jupiter's orbital speed of about 13 km a second.",
-   "Hannes Alfvén's 1942 paper, Lynden-Bell and Pringle's 1974 paper and Blandford and Payne's 1982 paper.",
-   "The distances in AU and densities of the eight planets, the planet masses, the sum of about 2 and 445 Earths and the asteroid belt range of 2.2 to 3.3 AU.",
-   "The model temperatures for a dark rock of 5, minus 150 and minus 220 degrees Celsius, and that the young Sun was about 70 percent as bright.",
-   "The snow line location of about 3 AU, freezing of water at about minus 120 degrees Celsius in the disc, and Martin and Livio's 2012 result.",
-   "Ceres being about a quarter water by weight, and the inner and outer asteroid belt differences.",
-   "Freezing temperatures of carbon dioxide (about minus 200) and carbon monoxide (about minus 250), and the 2013 ALMA CO snow line at about 30 AU in TW Hydrae.",
-   "Pluto's surface ices found by New Horizons in 2015.",
-   "The rock and metal share of about 0.5 percent and the total solids share of about 1.5 percent, and the ratio of about three.",
-   "Headwind speed of about 50 metres a second and drift time of about 100 years for metre-sized boulders.",
-   "Stevenson and Lunine 1988, and Ida and Guillot 2016.",
-   "The 10 Earth-mass core threshold, Jupiter's mass of 318 Earths, disc lifetimes of about 3 to 10 million years, and Juno's fuzzy core results.",
-   "Orbit times and masses of the giants, and what Voyager 2 saw in 1986 and 1989.",
-   "Pollack et al 1996, Kuiper 1951, Boss 1997, Fischer and Valenti 2005, Lambrechts and Johansen 2012, and the HR 8799 planet distances of 15 to 70 AU and the 2008 photographs.",
-   "Mars forming in 2 to 4 million years (Dauphas and Pourmand 2011), Jupiter's core within about a million years, the Earth's 30 to 100 million years, the Moon-forming crash at 50 to 100 million years and the half-life of hafnium-182.",
-   "Mercury being about 70 percent iron by mass.",
-   "The two isotope families of meteorites, Kruijer 2017, Brasser and Mojzsis 2020 and the age of the oldest inclusions of 4.567 billion years.",
-   "The densities of Io, Europa, Ganymede and Callisto, the discovery of Jupiter's moons in 1610 and Simon Marius's role in naming them. The Canup and Ward 2002 model. Triton being a captured body.",
-   "Venus's rotation of about 243 days and year of 225 days, Uranus's tilt of about 98 degrees, and the named crash papers of Slattery et al 1992, Kegerreis et al 2018, Morbidelli et al 2012 and Correia and Laskar 2001.",
-   "51 Pegasi b in 1995, the Kepler findings, TRAPPIST-1 and Kepler-90 details, and more than 5,000 known planets.",
-   "PDS 70 b in 2018 and PDS 70 c in 2019, the Sun's tilt of about 7 degrees and Carrington's 1863 measurement, MESSENGER's findings on Mercury and the 2017 and 2019 interstellar visitors.",
-   "The Nemesis claim of 1984 and the 2014 WISE results, and the Juno findings on Jupiter's core and Liu et al 2019.",
-   "Whether the Munnar frost line sits where the story says, and that many tea workers there come from Tamil-speaking families.",
-   "The ruler fog line: that the line usually lies about 2 to 6 centimetres beyond the water and moves with the ruler when it is pushed deeper. This was estimated, and must be tried.",
-   "The spin trade: that the half-turn count usually rises by a half to a whole as much again with 1-litre bottles on a swivel chair.",
-   "The Chandrayaan-1 water finding in 2009 and the Mount Abu planet discovery in 2018.",
-   "The orbit time rule: years equal distance in AU times its square root, which gives 8, 27 and 64 years at 4, 9 and 16 AU.",
-   "The game numbers in Race for a Core, where 3 blocks stand for about 1 Earth, are imagined and chosen to show the idea.",
-   "Munnar and Ooty frost in the early morning of cold months, and that cold air settles in low places.",
-   "The ruler fog line: that the line usually lies about 2 to 6 centimetres beyond the water and moves with the ruler when it is pushed deeper. This was estimated, and must be tried.",
-   "The spin trade: that the half-turn count usually rises by a half to a whole as much again with 1-litre bottles on a swivel chair.",
-   "The Chandrayaan-1 water finding in 2009 and the Mount Abu planet discovery in 2018.",
-   "The orbit time rule: years equal distance in AU times its square root, which gives 8, 27 and 64 years at 4, 9 and 16 AU.",
-   "The game numbers in Race for a Core, where 3 blocks stand for about 1 Earth, are imagined and chosen to show the idea.",
-   "Munnar and Ooty frost in the early morning of cold months, and that cold air settles in low places.",
-   "The ruler fog line: that the line usually lies about 2 to 6 centimetres beyond the water and moves with the ruler when it is pushed deeper. This was estimated, and must be tried.",
-   "The spin trade: that the half-turn count usually rises by a half to a whole as much again with 1-litre bottles on a swivel chair.",
-   "The Chandrayaan-1 water finding in 2009 and the Mount Abu planet discovery in 2018.",
-   "The orbit time rule: years equal distance in AU times its square root, which gives 8, 27 and 64 years at 4, 9 and 16 AU.",
-   "The game numbers in Race for a Core, where 3 blocks stand for about 1 Earth, are imagined and chosen to show the idea.",
-   "Munnar and Ooty frost in the early morning of cold months, and that cold air settles in low places."
+   "Checked on 12 Dec 2026 against reference pages: the CO snow line at about 30 AU in the disc of TW Hydrae (Qi and colleagues, Science 2013, found through a tracer molecule); the 2018 planet found by scientists at the Physical Research Laboratory in Ahmedabad with the PARAS spectrograph at Mount Abu; the Chandrayaan-1 Moon Mineralogy Mapper finding of water and hydroxyl in 2009.",
+   "Checked by program: the planet table sums (near four 1.98 Earths, far four 444.6 Earths, ratio about 225); the dark-rock temperatures (about 5, minus 150 and minus 220 degrees Celsius from sunlight alone); the game Race for a Core, simulated for 1 to 4 players (it always ends after 8 rounds; the Beyond zone averages about 80 points alone and about 40 when two share; the Inside zone cannot reach 30 blocks).",
+   "STILL TO CHECK (written from memory, not found in a source this pass): the seven clues (the 7 degree limit and the ages of 4.4 to 4.57 billion years); Swedenborg 1734, Kant 1755, Laplace 1796, Buffon 1749, Chamberlin and Moulton, Spitzer 1939, Schmidt and Weizsacker, Safronov 1969 and NASA's 1972 translation, and ALMA's HL Tau picture of 2014.",
+   "STILL TO CHECK: the Tolkappiyam wording and section (Marapiyal of the Porulatikaram), Taittiriya Upanishad 2.1 and Tao Te Ching chapter 42; the Sun holding 99.86 percent of the mass and a tiny share of the spin, with Jupiter holding about 60 percent; Alfven 1942, Lynden-Bell and Pringle 1974, and Blandford and Payne 1982.",
+   "STILL TO CHECK: the snow line at about 3 AU and water freezing at about minus 120 degrees Celsius in the disc; carbon dioxide at about minus 200 and carbon monoxide at about minus 250; Martin and Livio 2012; Ceres about a quarter water; the rock and ice solid shares of 0.5 and 1.5 percent; headwind of about 50 metres a second and a boulder drift time of about 100 years; Stevenson and Lunine 1988 and Ida and Guillot 2016.",
+   "STILL TO CHECK: the 10 Earth-mass core threshold and disc lifetimes of 3 to 10 million years; Juno's fuzzy core; Pollack 1996, Kuiper 1951, Boss 1997, Fischer and Valenti 2005, Lambrechts and Johansen 2012; HR 8799 (15 to 70 AU, first three photographed in 2008, fourth in 2010); Dauphas and Pourmand 2011 (Mars within 2 to 4 million years); Walsh 2011; Kruijer 2017 and Brasser and Mojzsis 2020; the age 4.567 billion years of the oldest inclusions.",
+   "STILL TO CHECK: Galilean moon densities and Simon Marius; Canup and Ward 2002; Venus 243 and 225 days; Uranus tilt 98 degrees; Slattery 1992, Kegerreis 2018 (a body about twice the Earth's mass), Morbidelli 2012, Correia and Laskar 2001; 51 Pegasi b 1995; TRAPPIST-1 and Kepler-90; more than 5,000 known planets; PDS 70 b and c; Carrington 1863 tilt; MESSENGER; 'Oumuamua and Borisov; the Nemesis claim of 1984 and the 2014 WISE result.",
+   "Home trials still needed: the Cold Ruler Line (the fog line usually lies a few centimetres beyond the water and moves when the ruler is pushed deeper; the freezer-plate backup is given); the spin trade (the count usually rises by a third to a half with 1-litre bottles on a swivel chair); the drift trap (the tilt that makes rice slide, usually 20 to 30 degrees); Munnar frost in the early morning of cold months."
   ],
   "flashcard_words": [
    "nebula",
@@ -1047,7 +1010,7 @@
      "say": "The ice water is the cold end of the cloud. The far end of the ruler is the warm end. We want to find where the cold ends.",
      "kid": "Set up the ruler with one end in ice water. Tape a strip.",
      "adult": false,
-     "parent": "Work in a warm room or a kitchen with the window closed. A steel ruler works best. If the fog does not show anywhere, use the backup at the end of this card."
+     "parent": "Work in a warm room or a kitchen with the window closed. A steel ruler works best. If no fog line shows, use this backup. Take a steel plate or a katori that has been in the freezer for 30 minutes. Hold it by the rim with a dry cloth, and never touch it with wet fingers or your tongue. Breathe on it and watch the fog form and clear from the edge as it warms. Or skip to the planet table puzzle, which finds the line in the numbers."
     },
     {
      "id": "e1s2",
@@ -1174,7 +1137,7 @@
      "qty": 1
     }
    ],
-   "safety": "Stop at once if you feel dizzy, and sit still. Keep the floor around the chair clear. Never run or stand up while spinning. A grown-up stays near. Keep the bottles sealed.",
+   "safety": "Stop at once if you feel dizzy, and sit still. Keep the floor around the chair clear. Never run or stand up while spinning. A grown-up stays near. Keep the bottles sealed. Use a steady chair with a flat base on a flat floor, away from stairs, tables and sharp corners. Spin for no more than 10 seconds at a time and rest between spins. Hold the bottles low and close to your body, and do not let go of them. This is not for children under 5, who can watch and count. Anyone who gets dizzy easily, or who has an ear or balance condition, should only count.",
    "record": "Fill in the table. Work out how many times faster the spin was with the arms in. Write what you think, what you saw and why. Last, write what this test cannot tell you. A person is not a cloud. But the same rule holds for any spinning thing: when mass moves towards the middle, the spin speeds up. A real cloud also loses spin to its disc, which a person does not.",
    "context": "In this experiment you spin on a chair with your arms out and then in. You find out why a shrinking cloud spins faster, and why the Sun, which holds almost all the mass, holds almost none of the spin.",
    "setup": [
@@ -1237,7 +1200,7 @@
        ]
       }
      ],
-     "parent": "Usually the count goes up when the arms come in, often by a half to a whole as much again. Friction slows the chair, so a small rise can be hidden. If you see no change, use heavier bottles, or push a little harder."
+     "parent": "Usually the count goes up when the arms come in, by about a third to a half as much again. Friction slows the chair, so a small rise can be hidden. If you see no change, use heavier bottles, or push a little harder."
     },
     {
      "id": "e2s4",
@@ -1484,7 +1447,7 @@
        ]
       }
      ],
-     "parent": "The best estimates put the water line between 2 and 5 AU at different times. The carbon monoxide line was seen at about 30 AU in the disc of a young star called TW Hydrae. That is about as far as Neptune is from the Sun.",
+     "parent": "The best estimates put the water line between 2 and 5 AU at different times. The carbon monoxide line was seen at about 30 AU in the disc of a young star called TW Hydrae. That matches Neptune's distance from the Sun.",
      "think": "If the frost line had stayed at 5 AU, which planet's place would have changed sides?",
      "wait": "Do this on day 3"
     }
@@ -1500,7 +1463,7 @@
    "problem": "Rice, dal and semolina slide down a tilted tray, as pebbles of different sizes drifted inward in the old disc. Build a trap from paper, card and tape. It must hold as many as possible in one place, and let as few as possible slip past. There is more than one good way.",
    "constraints": [
     "Use only things you can find at home. Use no glue that cannot be washed and no flame. Pour over a big sheet of paper, so the grains can be swept up.",
-    "Tilt the tray with a stack of books so it slopes by about 15 degrees. Pour 3 spoons of the mix from the top in one go.",
+    "Tilt the tray on a stack of books until a pinch of rice slides down when you tap the tray, usually at 20 to 30 degrees. Use the same stack for every test. Pour 3 spoons of the mix from the top in one go.",
     "The trap may be made from paper, card, tape and cloth only. It must be fixed to the tray before you pour.",
     "Try at least three traps. Write how many spoons of the mix were caught and how many slipped past."
    ],
@@ -1856,10 +1819,10 @@
    "t": "mcq",
    "p": "Sunlight is 25 times weaker at 5 AU than at 1 AU. What happens to a dark rock at 5 AU?",
    "opts": [
-    "It makes the rock hotter",
-    "It makes no difference",
-    "It makes the rock glow",
-    "It makes the rock much colder"
+    "The rock gets hotter",
+    "Nothing changes",
+    "The rock glows",
+    "The rock gets much colder"
    ],
    "a": 3,
    "why": "Less sunlight means less heating, so a rock settles at a much lower temperature. This is why the old cloud was cold far from the Sun.",
@@ -1963,9 +1926,9 @@
     },
     {
      "t": "truefalse",
-     "p": "Jupiter is nearer to the Sun than Mars is.",
-     "a": false,
-     "why": "False. Mars is at about 1.5 AU and Jupiter at about 5.2 AU.",
+     "p": "Mars is nearer to the Sun than Jupiter is.",
+     "a": true,
+     "why": "True. Mars is at about 1.5 AU and Jupiter at about 5.2 AU.",
      "outcome": 2
     },
     {
@@ -2321,7 +2284,7 @@
       "The Sun has no mass",
       "The Sun spins faster than the planets",
       "Mass cancels spin",
-      "Spin was carried out into the disc, so mass does not set spin"
+      "Spin was carried out into the disc"
      ],
      "a": 3,
      "why": "The Sun holds almost all the mass but little of the spin. Magnetic fields and the disc carried spin outward.",
@@ -2329,7 +2292,7 @@
     },
     {
      "t": "count",
-     "p": "Rock and metal were 0.5 percent of the cloud. With ices, solids were 1.5 percent. How many times more solid was there beyond the line?",
+     "p": "Beyond the line, solids were 1.5 percent of the cloud. Inside, 0.5 percent. How many times more solid was there beyond?",
      "a": 3,
      "why": "1.5 divided by 0.5 is 3.",
      "outcome": 3
