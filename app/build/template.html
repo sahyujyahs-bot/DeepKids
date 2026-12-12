@@ -20501,11 +20501,16 @@ function newUnitsFromLink() {
 }
 function viewNewUnits() {
   const U = Object.values(DATA.units || {}).filter((x) => x.new),
+    notFable = U.filter((x) => x.nf).sort((a, b) => a.title.localeCompare(b.title)),
     byClass = [1, 2, 3, 4, 5].map((c) => [
       c,
-      U.filter((x) => +x.id.match(/\.L(\d)$/)?.[1] === c).sort((a, b) => a.title.localeCompare(b.title)),
+      U.filter((x) => !x.nf && +x.id.match(/\.L(\d)$/)?.[1] === c).sort((a, b) => a.title.localeCompare(b.title)),
     ]);
-  return `<section class="sec pagetop"><h1>New units to check</h1><p class="sm muted">${U.length} units added lately. Tap one to open it and read every part. Nothing here changes the Library.</p><p class="xs"><button class="link" data-tab="library">Back to the Library</button></p></section>${byClass
+  return `<section class="sec pagetop"><h1>New units to check</h1><p class="sm muted">${U.length} units added lately. Tap one to open it and read every part. Nothing here changes the Library.</p><p class="xs"><button class="link" data-tab="library">Back to the Library</button></p></section>${
+    notFable.length
+      ? `<section class="fxnew"><h3 class="fxsh">Not written by Fable · ${notFable.length} unit${notFable.length === 1 ? "" : "s"}</h3><p class="sm muted">Written by another writer (Sonnet or Duet), then reviewed and fact-checked. Read these first.</p>${fxUnitBtns(notFable)}</section>`
+      : ""
+  }${byClass
     .filter(([, L]) => L.length)
     .map(
       ([c, L]) =>
