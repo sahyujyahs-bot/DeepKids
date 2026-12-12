@@ -230,23 +230,27 @@ function trackApply(d) {
   obBuild(true);
   render();
 }
-// every subject in one card: add or leave it out, then its class, its hours a day and its days
+// the subjects as chips to add or leave out, then one card for each subject that is on: its class, hours a day and days
 function subjectsCard() {
-  const word = obLvlWord({ board: S.board });
-  return `<section class="sec" id="paceSec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out. Then set the ${word.toLowerCase()}, time and days for each</span></div><div class="col" style="gap:12px">${visSubj(S.board)
-    .map((k) => {
-      const open = subjOpen(S.board, boardsOn(), k),
-        on = S.subjects.includes(k),
-        chip = `<button class="chip subjchip ${subjClass(k)}${open ? "" : " locked"}" aria-pressed="${on}"${open ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${on ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`;
-      if (!on || !open) return `<div class="card subjset ${subjClass(k)}">${chip}</div>`;
-      const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length ? boardClasses(boardsOn(), k) : [1, 2, 3, 4, 5],
-        l = S.levels[k],
-        cur = schedule(k).filter((x) => x.u.level === l);
-      return `<div class="card subjset ${subjClass(k)}">${chip}<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
+  const word = obLvlWord({ board: S.board }),
+    chips = visSubj(S.board)
+      .map((k) => {
+        const open = subjOpen(S.board, boardsOn(), k);
+        return `<button class="chip subjchip ${subjClass(k)}${open ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${open ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`;
+      })
+      .join(""),
+    cards = S.subjects
+      .filter((k) => subjOpen(S.board, boardsOn(), k))
+      .map((k) => {
+        const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length ? boardClasses(boardsOn(), k) : [1, 2, 3, 4, 5],
+          l = S.levels[k],
+          cur = schedule(k).filter((x) => x.u.level === l);
+        return `<div class="card subjset ${subjClass(k)}"><h4>${SUBJ[k]}</h4><div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
      <div class="row"><select class="inp" style="width:auto;height:40px" id="hpd-${k}" data-hpd="${k}" aria-label="${SUBJ[k]} hours a day">${[0.25, 0.5, 0.75, 1, 1.5, 2, 3].map((v) => `<option value="${v}" ${hpdOf(k) === v ? "selected" : ""}>${v} h a day</option>`).join("")}</select><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((dd) => `<button aria-pressed="${daysOf(k).includes(dd)}" data-act="day" data-s="${k}" data-d="${dd}">${DAYN[dd]}</button>`).join("")}</div></div>
-     <p class="xs muted">${cur.length} lesson days left at this level${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
-    })
-    .join("")}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
+     <p class="xs muted">${cur.length} lesson days left at this ${word.toLowerCase()}${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
+      })
+      .join("");
+  return `<section class="sec" id="paceSec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${chips}</div>${cards ? `<div class="col" style="gap:12px">${cards}</div>` : ""}</section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
 }
 // one to-do: tick it, send it to tomorrow, or remove it
 const tdRow = (t) => {
