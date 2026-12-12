@@ -90,6 +90,7 @@ PLAB = {"intro": "Before we begin", "story": "The story", "terms": "Flashcards",
 CHECK_T = ("mcq", "truefalse", "fill")   # the item types the app checks and records
 
 
+SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.json')) for uid in json.load(open(f)).get('units', [])}
 def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
     [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions, links, schedule, materials, tier]."""
@@ -114,6 +115,7 @@ def unit_parts(u):
             mats = [[m, '', ''] if isinstance(m, str) else [m.get('item', ''), str(m.get('qty', '')), bl.get(m.get('buy'), '')] for m in x.get('materials', [])]
             out.append([o, x['title'], k, x.get('mins') or 10, req, x.get('days') or 1, pre, links, sched, mats]); continue
         if o not in PLAB or not u.get(o): continue
+        if o == 'song' and u['id'] not in SONG_UNITS: continue   # a song part only when its song is written (the app draws no card otherwise, and its button would open nothing)
         m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "quiz": len(u['quiz']), "big_questions": 10,
              "challenging": 8, "videos": sum(v.get('mins', 0) for v in u['videos']), "roots": (u['roots'].get('practice', {}).get('mins') or 3) + 8}.get(o, 5)
         req, pre = (sum(1 for i in u['quiz'] if i.get('t') in CHECK_T), "quiz.") if o == 'quiz' else (0, "")
