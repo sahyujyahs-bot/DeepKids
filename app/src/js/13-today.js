@@ -603,7 +603,7 @@ function findBar() {
     hits = q ? topicHits(q).slice(0, 6) : [],
     mine = q ? liveHits(q) : [];
   return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
-    q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + contentRows(contentMatches(q)) + (hits.length || mine.length || contentMatches(q).n ? "" : liveCard(q)) : ""
+    q ? matchPanel(q) : ""
   }</section>`;
 }
 // a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks

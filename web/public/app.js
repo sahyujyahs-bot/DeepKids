@@ -10917,6 +10917,11 @@ function topicHits(q) {
         if (startsWord(hay, w)) sc++;
       });
       if (u.title.toLowerCase().includes(q)) sc += 5;
+      // a word in the title says more than a word in the summary: "vinegar" finds the vinegar unit before one that only uses it
+      const ti = u.title.toLowerCase();
+      words.forEach((w) => {
+        if (startsWord(ti, w)) sc += 4;
+      });
       return { u, sc };
     })
     .filter((x) => x.sc > 0)
@@ -10976,6 +10981,21 @@ function contentRows(M) {
   ];
   return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
 }
+/* The one answer to anything a family types or tells us (the search bars, an interest, something they did, an item for the
+   HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
+   and the ways to get a lesson written. Every place that takes such text calls this. o.units false: no unit rows (the
+   caller shows its own); o.ai false: no web or AI offer. */
+function matchPanel(q, o = {}) {
+  q = String(q || "").trim();
+  if (!q) return "";
+  const U = o.units === false ? [] : topicHits(q),
+    L = liveHits(q),
+    M = contentMatches(q),
+    any = U.length + L.length + M.n > 0;
+  return L.map(liveRow).join("") + U.map(findRow).join("") + contentRows(M) + (o.ai === false ? "" : liveCard(q, any));
+}
+// under a box where something was typed in: what DeepKids has on it (ui.mq says where it was typed)
+const matchAfter = (kind) => (ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "");
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -11006,7 +11026,7 @@ async function requestLesson(topic, lesson, subj, level) {
     await R.send({ topic, subj, level, lesson });
     S.askedLesson = { ...(S.askedLesson || {}), [topic.toLowerCase()]: today };
     commit();
-    toast("Thank you. DeepKids will write, review and send the full lesson within 24 hours", 4500);
+    toast("Thank you. DeepKids will write, review and send the full lesson within 48 hours", 4500);
     return true;
   } catch (e) {
     toast(e?.code === "rate_limited" ? e.message : "Couldn't send that just now. Please try again in a moment");
@@ -11066,10 +11086,7 @@ function topicsTab() {
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
     h +=
-      liveHits(q).map(liveRow).join("") +
-      hits.map(findRow).join("") +
-      contentRows(contentMatches(q)) +
-      (hits.length || liveHits(q).length || contentMatches(q).n ? "" : liveCard(q)) +
+      matchPanel(q) +
       `</section>`;
     return h;
   }
@@ -11407,6 +11424,7 @@ function viewLibrary() {
          ([k, n]) => `<button class="chip" aria-pressed="${cat === k}" data-act="invcat" data-c="${k}">${n}</button>`,
        )
        .join("")}</div><button class="btn self-start" data-act="invnew">Add</button></div>
+     ${matchAfter("inv")}
      ${inv.length ? `<div class="shelfgrid">${inv.map((i) => shelfThing(i, use)).join("")}</div>` : `<p class="note">Nothing added yet. Add the first thing above.</p>`}
      ${kw.size ? `<div class="card r-you tint"><span class="eyebrow">From your lesson prep</span><p class="sm">You gathered these for lessons. Add them to your home shelf?</p><div class="row">${[...kw].map((k) => `<button class="chip" data-act="invadd" data-n="${esc(k)}" data-c="equipment">${icon("plus")}${esc(k)}</button>`).join("")}</div></div>` : ""}
      <details class="card"><summary class="link pointer">Add a whole list at once</summary>${invCard()}</details></section>`;
@@ -11619,6 +11637,7 @@ Object.assign(ACT, {
     S.inv = [...(S.inv || []), { id, name: n, cat: CATS[ui.invCat] ? ui.invCat : "book" }];
     sfx("ok");
     toast("Added to the shelf");
+    ui.mq = { k: "inv", q: n };
     commit();
     clearIn("invName");
     invFindPicture(id);
@@ -12021,19 +12040,26 @@ function webAnswer(q) {
       ).join("")}<p class="xs muted">Pages open in their own tab. Best read with a grown-up.</p></section>`
     : "";
 }
-function liveCard(q) {
+// What to offer when what was typed has no perfect match: pages from the web (Brave, no AI), the IAm to talk it through,
+// a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
+function liveCard(q, any = false) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="h5">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
-  const asked = (S.askedLesson || {})[q.toLowerCase()];
-  return `<p class="sm">Nothing on “${esc(q)}” yet.</p>${webAnswer(q)}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}<div class="row"><button class="btn sm accent" data-act="iamask" data-q="${esc(q)}">Talk about it with IAm</button>${
-    SAMPLE
-      ? `<button class="btn sm line" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
-      : lockBtn("topic", "btn sm line", "Write this lesson for me")
-  }${
-    asked
-      ? ""
-      : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 24 hours</button>`
-  }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 24 hours.</p>` : ""}`;
+  const asked = (S.askedLesson || {})[q.toLowerCase()],
+    web = !any || ui.webq === q,
+    btns = `<div class="row"><button class="btn sm accent" data-act="iamask" data-q="${esc(q)}">Talk about it with IAm</button>${
+      any && !web ? `<button class="btn sm line" data-act="websearch" data-q="${esc(q)}">Search the web</button>` : ""
+    }${
+      SAMPLE
+        ? `<button class="btn sm line" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
+        : lockBtn("topic", "btn sm line", "Write this lesson for me")
+    }${
+      asked
+        ? ""
+        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
+    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
+    body = `${any ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
+  return any ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>` : body;
 }
 function liveView(id) {
   const L = (S.live || {})[id];
@@ -12047,13 +12073,18 @@ function liveView(id) {
    <section class="sec"><section class="card"><b>${esc(l.indian.who)}</b><p class="sm">${esc(l.indian.what)}</p></section><section class="card"><b>${esc(l.underdog.who)}</b><p class="sm">${esc(l.underdog.what)}</p></section></section>
    <section class="card r-you tint">${
      L.requested
-       ? `<b class="h5">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 24 hours.</p>`
-       : `<b class="h5">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 24 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
+       ? `<b class="h5">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
+       : `<b class="h5">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
    }${L.done ? "" : `<button class="btn sm soft" data-act="flivedone" data-id="${esc(L.id)}">I did it</button>`}</section>`;
 }
 Object.assign(ACT, {
   async freq(b) {
     if (await requestLesson(b.dataset.q)) render();
+  },
+  websearch(b) {
+    ui.webq = b.dataset.q;
+    sfx("tap");
+    render();
   },
   fgen(b) {
     liveGenerate(b.dataset.q);
@@ -14876,7 +14907,7 @@ function findBar() {
     hits = q ? topicHits(q).slice(0, 6) : [],
     mine = q ? liveHits(q) : [];
   return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
-    q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + contentRows(contentMatches(q)) + (hits.length || mine.length || contentMatches(q).n ? "" : liveCard(q)) : ""
+    q ? matchPanel(q) : ""
   }</section>`;
 }
 // a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks
@@ -17638,7 +17669,7 @@ const intBox = () =>
       (x) =>
         `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
     )
-    .join("")}</span>${intAddRow()}${lensChips()}</div>`;
+    .join("")}</span>${intAddRow()}${lensChips()}${matchAfter("int")}</div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -17907,7 +17938,7 @@ function momentView() {
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
    ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
    <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l) => lifeLinkRow(m, l)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
-   ${(() => { const R = contentRows(contentMatches((m.title + " " + (m.text || "")).trim())); return R ? `<section class="sec">${R}</section>` : ""; })()}
+   <section class="sec">${matchPanel((m.title + " " + (m.text || "")).trim(), { units: false, ai: !linked })}</section>
    ${lifeNew(m).length ? (left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : `<p class="sm muted">Nothing ticked. Tick a topic to add it to Up next.</p>`) : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
 }
 // what an interest taught the app: its topics, each with the day its lesson comes up
@@ -18138,6 +18169,7 @@ Object.assign(ACT, {
     const v = (b.closest(".intbox")?.querySelector("input")?.value || "").trim().slice(0, 40);
     if (!v) return;
     addInterest(v);
+    ui.mq = { k: "int", q: v };
     sfx("ok");
     commit();
   },

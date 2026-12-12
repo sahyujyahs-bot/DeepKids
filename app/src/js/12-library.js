@@ -783,6 +783,11 @@ function topicHits(q) {
         if (startsWord(hay, w)) sc++;
       });
       if (u.title.toLowerCase().includes(q)) sc += 5;
+      // a word in the title says more than a word in the summary: "vinegar" finds the vinegar unit before one that only uses it
+      const ti = u.title.toLowerCase();
+      words.forEach((w) => {
+        if (startsWord(ti, w)) sc += 4;
+      });
       return { u, sc };
     })
     .filter((x) => x.sc > 0)
@@ -842,6 +847,21 @@ function contentRows(M) {
   ];
   return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
 }
+/* The one answer to anything a family types or tells us (the search bars, an interest, something they did, an item for the
+   HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
+   and the ways to get a lesson written. Every place that takes such text calls this. o.units false: no unit rows (the
+   caller shows its own); o.ai false: no web or AI offer. */
+function matchPanel(q, o = {}) {
+  q = String(q || "").trim();
+  if (!q) return "";
+  const U = o.units === false ? [] : topicHits(q),
+    L = liveHits(q),
+    M = contentMatches(q),
+    any = U.length + L.length + M.n > 0;
+  return L.map(liveRow).join("") + U.map(findRow).join("") + contentRows(M) + (o.ai === false ? "" : liveCard(q, any));
+}
+// under a box where something was typed in: what DeepKids has on it (ui.mq says where it was typed)
+const matchAfter = (kind) => (ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "");
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -872,7 +892,7 @@ async function requestLesson(topic, lesson, subj, level) {
     await R.send({ topic, subj, level, lesson });
     S.askedLesson = { ...(S.askedLesson || {}), [topic.toLowerCase()]: today };
     commit();
-    toast("Thank you. DeepKids will write, review and send the full lesson within 24 hours", 4500);
+    toast("Thank you. DeepKids will write, review and send the full lesson within 48 hours", 4500);
     return true;
   } catch (e) {
     toast(e?.code === "rate_limited" ? e.message : "Couldn't send that just now. Please try again in a moment");
@@ -932,10 +952,7 @@ function topicsTab() {
     <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
   if (q) {
     h +=
-      liveHits(q).map(liveRow).join("") +
-      hits.map(findRow).join("") +
-      contentRows(contentMatches(q)) +
-      (hits.length || liveHits(q).length || contentMatches(q).n ? "" : liveCard(q)) +
+      matchPanel(q) +
       `</section>`;
     return h;
   }
@@ -1273,6 +1290,7 @@ function viewLibrary() {
          ([k, n]) => `<button class="chip" aria-pressed="${cat === k}" data-act="invcat" data-c="${k}">${n}</button>`,
        )
        .join("")}</div><button class="btn self-start" data-act="invnew">Add</button></div>
+     ${matchAfter("inv")}
      ${inv.length ? `<div class="shelfgrid">${inv.map((i) => shelfThing(i, use)).join("")}</div>` : `<p class="note">Nothing added yet. Add the first thing above.</p>`}
      ${kw.size ? `<div class="card r-you tint"><span class="eyebrow">From your lesson prep</span><p class="sm">You gathered these for lessons. Add them to your home shelf?</p><div class="row">${[...kw].map((k) => `<button class="chip" data-act="invadd" data-n="${esc(k)}" data-c="equipment">${icon("plus")}${esc(k)}</button>`).join("")}</div></div>` : ""}
      <details class="card"><summary class="link pointer">Add a whole list at once</summary>${invCard()}</details></section>`;
@@ -1485,6 +1503,7 @@ Object.assign(ACT, {
     S.inv = [...(S.inv || []), { id, name: n, cat: CATS[ui.invCat] ? ui.invCat : "book" }];
     sfx("ok");
     toast("Added to the shelf");
+    ui.mq = { k: "inv", q: n };
     commit();
     clearIn("invName");
     invFindPicture(id);
