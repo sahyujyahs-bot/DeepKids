@@ -32,7 +32,7 @@
 - **Energy**: What lets things move, heat up or change. A wave twice as tall carries four times as much. *e.g.* A loud sound carries energy that can rattle a window.
 - **Noise cancelling**: Removing a steady noise by adding a copy of it turned upside down. *e.g.* Noise-cancelling headphones make a bus engine's drone fade.
 - **Microphone**: A device that changes sound into an electric signal. *e.g.* A phone has a tiny microphone that hears your voice.
-- **Chip**: A tiny part of a machine that does sums very quickly. *e.g.* The chip in a headphone flips a wave upside down in a few millionths of a second.
+- **Chip**: A tiny part of a machine that does sums very quickly. *e.g.* The chip in a headphone flips a wave upside down in about a ten-thousandth of a second.
 - **Rogue wave**: A sea wave far taller than the waves around it, made when many crests arrive together. *e.g.* In 1995 CE a wave about 26 metres high was measured among waves of about 12 metres.
 - **Standing wave**: A wave pattern that stays in place, with still points and swinging places, made when a wave bounces back and adds to itself. *e.g.* A rope shaken at the right speed makes one wide loop that stays in place.
 - **Node**: A still point of a standing wave. *e.g.* The two fixed ends of a veena string are nodes.
@@ -116,7 +116,7 @@ Engineers use cancelling to make quiet. A noise-cancelling headphone has a tiny 
 ### Cancelling works best on low, steady sounds · *defined*
 **Definition:** The copy must reach the ear at the same moment as the noise. It cancels only within a zone about a tenth of a wavelength wide. Low notes have long wavelengths, so they are cancelled well.
 
-Why do such headphones remove a drone and leave a whistle? There are two reasons. The first is size. The copy cancels the noise only in a small zone, about a tenth of a wavelength across. A drone of 100 hertz has a wavelength of 3.4 metres, so the quiet zone is about 34 centimetres wide. That covers the ear easily. A whistle of 3,400 hertz has a wavelength of 10 centimetres. Its quiet zone is 1 centimetre, smaller than an ear. The second reason is time. The chip must measure the noise, flip it and play it within a few millionths of a second. A steady drone repeats, so the chip can keep up. A sudden clap is over before the chip can copy it.
+Why do such headphones remove a drone and leave a whistle? There are two reasons. The first is size. The copy cancels the noise only in a small zone, about a tenth of a wavelength across. A drone of 100 hertz has a wavelength of 3.4 metres, so the quiet zone is about 34 centimetres wide. That covers the ear easily. A whistle of 3,400 hertz has a wavelength of 10 centimetres. Its quiet zone is 1 centimetre, smaller than an ear. The second reason is time. The chip must measure the noise, flip it and play it within about a ten-thousandth of a second. A steady drone repeats, so the chip can keep up. A sudden clap is over before the chip can copy it.
 - e.g. On a bus, the engine's drone is cut well and the conductor's whistle is not.
 - e.g. A cough or a dropped steel plate gets through, because nothing about it could be predicted.
 - e.g. In a very quiet room a wearer may hear a faint hiss, which is made by the headphone's own electronics.
@@ -135,7 +135,7 @@ Adding can also make something very big. The sea carries waves of many wavelengt
 A wave can add to itself. Tie a rope to a gate and send a steady wave along it. At the gate the wave bounces back. Now two waves share the rope: one going out and one coming back. They add. If you shake at just the right speed, something striking appears. The rope forms one wide loop that swings up and down and does not travel. Shake faster and you can get two loops, with a point in the middle that hardly moves. A pattern like this is called a standing wave. The still points are called nodes. A plucked string of a veena or a guitar does the same, far too fast to see. Its two fixed ends are always nodes.
 - e.g. A skipping rope turned by two children is one loop of a standing wave. Turned twice as fast with a flick, it can form two loops.
 - e.g. Look closely at a plucked tambura string in good light. It looks like a wide blur in the middle that narrows to nothing at the ends.
-- e.g. The Class 4 lesson on waves met standing waves on a rope. Here we find out why only some patterns appear.
+- e.g. Pluck a rubber band stretched between two fingers. The middle swings most, and the two ends stay still.
 ### Only patterns that fit the string can last, so a string rings at 1, 2, 3 times its lowest frequency · *defined*
 **Definition:** A string fixed at both ends can hold only standing waves with a whole number of loops. Their frequencies are 1, 2, 3, 4 times the lowest one, and upwards. These are called harmonics or overtones.
 
@@ -144,13 +144,13 @@ Why only one loop, or two, or three, and never one and a half? Both ends of the 
 - e.g. Touch a ringing string lightly at its exact middle. The one-loop pattern dies and the two-loop pattern stays, so the note jumps up.
 - e.g. A plain drum skin rings in patterns whose frequencies are not whole-number multiples, which is why most drums have no clear note.
 - **Marin Mersenne in France, in 1636 CE, and Joseph Sauveur in about 1700 CE:** Mersenne noticed faint higher notes inside the note of one string. Sauveur showed that they belong to the string ringing in 2, 3 or 4 loops at once, and named the still points nodes.
-- **C. V. Raman in Kolkata, in 1920 CE and after:** He showed that the mridangam and the tabla are unlike other drums. Their makers put a black patch on the skin, and the patch shifts the patterns. The overtones then fall close to 2, 3, 4 and 5 times the lowest. The makers had found this by ear, long before.
+- **C. V. Raman in Kolkata, in 1920 CE and after:** He showed that the mridangam and the tabla are unlike other drums. Their makers put a black patch on the skin, and the patch shifts the patterns. The overtones then fall close to 2, 3, 4 and 5 times the lowest. The makers had found this by ear.
 ### Air in a tube rings in standing waves too, and open and closed tubes give different sets · *defined*
 **Definition:** A tube open at both ends rings at 1, 2, 3, 4 times its lowest frequency. A tube closed at one end rings only at 1, 3, 5 times its lowest frequency.
 
 The air inside a tube can hold standing waves, as a string does. A sound wave runs down the tube, bounces at the end and adds to itself. What matters is the kind of end. At an open end the air is free to move. At a closed end the air cannot move, so there is a node. A bansuri is open at both ends in effect. It holds 1, 2, 3 or 4 loops, so it rings at every multiple of its lowest frequency. A tube closed at one end has one free end and one node. Only odd patterns fit. It rings at 1, 3 and 5 times its lowest frequency. Its lowest note is also lower than that of an open tube of the same length.
 - e.g. A straw blown across the top gives a note. Close the bottom with a finger, and the note drops by about an octave.
-- e.g. A clarinet behaves as a tube closed at one end. Its sound is short of the 2nd and 4th overtones, which gives it a hollow tone.
+- e.g. A clarinet behaves as a tube closed at one end. Its sound has no even harmonics, the ones at 2 and 4 times the lowest. That gives it a hollow tone.
 - e.g. A tube 17 centimetres long, closed at one end, rings near 500 hertz. Its next note is near 1,500 hertz, and there is none at 1,000.
 ### Rooms have standing waves, and so does a microwave oven · *defined*
 **Definition:** Sound bouncing between two walls makes a standing wave when a whole number of half-wavelengths fits between them. The room makes those notes louder.
@@ -240,7 +240,7 @@ One puzzle is left. A veena note is a sum of many pure tones. Your cochlea split
 - **Bhartrihari, a grammarian of about the 400s CE, in his Vakyapadiya:** The meaning of a word arrives whole, in one flash, which he called sphota. The separate sounds, coming one after another, only reveal it.
 
 ## Mostly agreed
-- The mridangam and the tabla ring with harmonics close to whole-number multiples, unlike most drums. *How we know:* In 1920 CE C. V. Raman and Sivakali Kumar reported this in the journal Nature. They sprinkled fine sand on the skins and saw the patterns of the standing waves. The black patch on the skin, made by the drum makers from a paste, shifts the frequencies into a harmonic row.
+- The mridangam and the tabla ring with harmonics close to whole-number multiples, unlike most drums. *How we know:* In 1920 CE C. V. Raman and S. Kumar reported this in the journal Nature. They sprinkled fine sand on the skins and saw the patterns of the standing waves. The black patch on the skin, made by the drum makers from a paste, shifts the frequencies into a harmonic row.
 - On a piano the overtones of a string are slightly higher than exact multiples, so pianos are tuned a little wide. *How we know:* In 1964 Harvey Fletcher measured the overtones of real piano strings. A stiff steel string does not bend as freely as an ideal one, and that raises each overtone a little. Tuners stretch the high notes slightly sharp and the low notes slightly flat to match.
 - The whole Earth rings in standing waves after a very large earthquake. *How we know:* The Sumatra earthquake struck on 26 December 2004. For months afterwards, instruments around the world recorded the Earth swelling and shrinking. One pattern repeated about every 54 minutes and another about every 20 minutes.
 - Many songbirds can sing two different notes at the same moment. *How we know:* A bird's voice organ, the syrinx, has two sides. In 1990 Roderick Suthers recorded the sound from each side separately in singing birds. Each side made its own note, and the two notes added in the air.
@@ -275,7 +275,7 @@ Waves add. A hum, a note, the boom of a room and the pattern on a string are all
 
 - **Rig Veda 1.164.46:** What is real is one, and the wise speak of it in many ways. (One veena note holds many tones, and two phones give one swelling note. The lesson gives a small, exact case of one being many and many being one.)
 - **Chandogya Upanishad, chapter 6 (the teaching of the lump of clay):** By knowing one lump of clay, everything made of clay is known. The different shapes are names, and the clay is what is real. (Every steady sound is made of the same pure tones in different amounts. A veena, a flute and a voice are different recipes of one kind of ingredient.)
-- **The image of Indra's net, from the Avatamsaka Sutra tradition, as taught by the Chinese teacher Fazang (643 to 712 CE):** Picture a net with a jewel at every knot. Each jewel reflects every other jewel, so each holds the whole net. (Every point of that air holds the whole room's sound. A microphone at one point can recover them all.)
+- **The image of Indra's net, from the Avatamsaka Sutra tradition, as taught by the Chinese teacher Fazang (643 to 712 CE):** Picture a net with a jewel at every knot. Each jewel reflects every other jewel, so each holds the whole net. (Every point of the air in a room carries the sum of all the sounds in it. A microphone at one point records that sum.)
 - Science (settled): Waves add where they meet, and every steady sound is a sum of pure tones. This holds for sound, water, light and radio.
 - Science (open): How the ear and brain turn a sum of tones into one heard note, and where a missing note is made, is not fully understood.
 - Other view, Daniel Dennett, a philosopher who studied the mind: The unity we feel in hearing may be less mysterious than it seems. The brain stitches many parts into a story, and the 'one' we hear is a useful summary. On this view no ground of consciousness is needed to explain it.
@@ -664,9 +664,9 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
    **Answer:** 87. *Why:* 3 × 29 = 87 millionths of a second.
 4. (truefalse) Noise-cancelling headphones work best on low, steady sounds.  
    **Answer:** True. *Why:* A low steady sound repeats, and has a long wave, so the quiet zone is big enough to cover an ear.
-5. (mcq) A tube closed at one end rings at 300 hertz in its lowest pattern. What is the next note it can ring?  
-   Options: 900 hertz / 1,200 hertz / 600 hertz / 450 hertz  
-   **Answer:** 900 hertz. *Why:* A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 300 = 900.
+5. (mcq) A tube closed at one end rings at 250 hertz in its lowest pattern. What is the next note it can ring?  
+   Options: 750 hertz / 1,000 hertz / 500 hertz / 375 hertz  
+   **Answer:** 750 hertz. *Why:* A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 250 = 750.
 6. (fill) A string 75 centimetres long is fixed at both ends. The third pattern has a wavelength of ____ centimetres.  
    **Answer:** ['50']. *Why:* The third pattern fits three half-wavelengths into the string, so the wavelength is 2 × 75 ÷ 3 = 50.
 7. (write) Why do two close notes make one note that swells, and not two separate notes?  
@@ -692,7 +692,6 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 
 ## Videos
 - **How Noise-Canceling Headphones Work** (Insider Tech, 4 min) id `zj33WAODsJg`: To see how headphones make a sound wave that cancels an outside sound. *Check:* Found by search: "How Noise-Canceling Headphones Work" by Insider Tech, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read.
-- **Beats: two close notes make a swelling note** (Search a physics teaching channel, 4 min) id `to find`: To hear and see two close notes make a swelling sound. *Check:* No id found yet. Verify the id before use. A parent should preview it.
 - **Fourier Series Audio Demo** (Peter Selinger, 4 min) id `3IAMpH4xF9Q`: To hear simple tones added together into one richer sound, which is the idea that every sound is a sum of pure tones. *Check:* Found by search: "Fourier Series Audio Demo" by Peter Selinger, 3 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
@@ -710,7 +709,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
    **Answer:** An upside-down copy of the hum. *Why:* Where the noise has a crest, the copy has a trough of the same size. At the ear they add to nearly nothing.
 5. (mcq) Why do noise-cancelling headphones work well on an engine's drone and poorly on a sudden clap?  
    Options: Claps are too quiet to copy / A steady sound repeats, so the copy can be made in time / Engines are louder than claps / The microphone only hears low sounds  
-   **Answer:** A steady sound repeats, so the copy can be made in time. *Why:* The chip must flip and play the copy in a few millionths of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied.
+   **Answer:** A steady sound repeats, so the copy can be made in time. *Why:* The chip must flip and play the copy in about a ten-thousandth of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied.
 6. (mcq) A string fixed at both ends has a longest pattern with a wave 100 centimetres long. How long is the string?  
    Options: 100 centimetres / 25 centimetres / 200 centimetres / 50 centimetres  
    **Answer:** 50 centimetres. *Why:* The longest pattern fits half a wavelength between the fixed ends, so the string is half of 100. If you chose 100, you took the whole wave for the string.
@@ -754,7 +753,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 - **Where is the missing note made: in the ear, in the brain, or in both?** Tests support a part for the spacing of tones along the cochlea and a part for the timing of nerve signals. No single account fits every result.
 - **How do rogue waves form, and how often do they come?** Chance adding and the passing of energy between waves can both build a tall wave. Such waves are rare and hard to measure at sea, so the share of each cause is not known.
 - **How does the brain join many tones into one heard note, and keep two instruments apart?** Tones that start together and share a harmonic row are usually heard as one. Why this gives the experience of a single sound has no accepted explanation.
-- **Can sudden, high sounds ever be cancelled in open air?** The copy must arrive within millionths of a second, and the quiet zone for a high note is smaller than an ear. Engineers keep improving both, and nobody knows where the final limit lies.
+- **Can sudden, high sounds ever be cancelled in open air?** The copy must arrive within about a ten-thousandth of a second, and the quiet zone for a high note is smaller than an ear. Engineers keep improving both, and nobody knows where the final limit lies.
 
 ## Questions to ask kids
 - Two ceiling fans make a wobble that neither fan has. Where is the wobble, and how could you show it?

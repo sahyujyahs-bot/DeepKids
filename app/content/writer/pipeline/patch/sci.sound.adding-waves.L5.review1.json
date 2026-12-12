@@ -1,0 +1,89 @@
+{
+ "unit": "sci.sound.adding-waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Why do such headphones remove a drone and leave a whistle? There are two reasons. The first is size. The copy cancels the noise only in a small zone, about a tenth of a wavelength across. A drone of 100 hertz has a wavelength of 3.4 metres, so the quiet zone is about 34 centimetres wide. That covers the ear easily. A whistle of 3,400 hertz has a wavelength of 10 centimetres. Its quiet zone is 1 centimetre, smaller than an ear. The second reason is time. The chip must measure the noise, flip it and play it within about a ten-thousandth of a second. A steady drone repeats, so the chip can keep up. A sudden clap is over before the chip can copy it."
+  },
+  {
+   "op": "set",
+   "path": "terms.16.example",
+   "value": "The chip in a headphone flips a wave upside down in about a ten-thousandth of a second."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "The copy must arrive within about a ten-thousandth of a second, and the quiet zone for a high note is smaller than an ear. Engineers keep improving both, and nobody knows where the final limit lies."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.why",
+   "value": "The chip must flip and play the copy in about a ten-thousandth of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "Pluck a rubber band stretched between two fingers. The middle swings most, and the two ends stay still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "A clarinet behaves as a tube closed at one end. Its sound has no even harmonics, the ones at 2 and 4 times the lowest. That gives it a hollow tone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "He showed that the mridangam and the tabla are unlike other drums. Their makers put a black patch on the skin, and the patch shifts the patterns. The overtones then fall close to 2, 3, 4 and 5 times the lowest. The makers had found this by ear."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "Every point of the air in a room carries the sum of all the sounds in it. A microphone at one point records that sum."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1920 CE C. V. Raman and S. Kumar reported this in the journal Nature. They sprinkled fine sand on the skins and saw the patterns of the standing waves. The black patch on the skin, made by the drum makers from a paste, shifts the frequencies into a harmonic row."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4",
+   "value": {
+    "t": "mcq",
+    "p": "A tube closed at one end rings at 250 hertz in its lowest pattern. What is the next note it can ring?",
+    "opts": [
+     "750 hertz",
+     "1,000 hertz",
+     "500 hertz",
+     "375 hertz"
+    ],
+    "a": 0,
+    "why": "A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 250 = 750.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos",
+   "value": [
+    {
+     "title": "How Noise-Canceling Headphones Work",
+     "channel": "Insider Tech",
+     "youtube": "zj33WAODsJg",
+     "mins": 4,
+     "why": "To see how headphones make a sound wave that cancels an outside sound.",
+     "check": "Found by search: \"How Noise-Canceling Headphones Work\" by Insider Tech, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read."
+    },
+    {
+     "title": "Fourier Series Audio Demo",
+     "channel": "Peter Selinger",
+     "youtube": "3IAMpH4xF9Q",
+     "mins": 4,
+     "why": "To hear simple tones added together into one richer sound, which is the idea that every sound is a sum of pure tones.",
+     "check": "Found by search: \"Fourier Series Audio Demo\" by Peter Selinger, 3 minutes, 45 seconds. Judged by title, channel and length; the description was not read."
+    }
+   ]
+  }
+ ]
+}

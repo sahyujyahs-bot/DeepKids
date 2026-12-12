@@ -499,7 +499,7 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 13. (mcq) Which is the best example of productivity, making new messages from known parts?  
    Options: A dolphin answering her own whistle / A bee waggling straight up the comb / Tits understanding a mix they had never heard / A whale giving the same coda again  
    **Answer:** Tits understanding a mix they had never heard. *Why:* Productivity means making new messages from parts you already have and being understood.
-14. (write) A researcher plays a call to a flock and counts the birds that look up, but she knows which call it is and hopes for a strong answer. What can go wrong, and how could a helper fix it?  
+14. (write) A researcher scores the birds' answers while knowing which call she played. What can go wrong? How can a helper fix it?  
    **Answer:** She may count small movements as 'looking up' because she expects them. A helper who scores the film without knowing which call was played keeps the count fair.. *Why:* A blind test keeps the record fair.
 15. (truefalse) Scientists can measure what a tit does after a call. They cannot yet say what hearing the call is like for her.  
    **Answer:** True. *Why:* True. Tests show what listeners do. There is no test yet for what it is like from the inside.

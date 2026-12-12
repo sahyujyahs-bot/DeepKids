@@ -1,0 +1,15 @@
+{
+ "unit": "sci.animal-behaviour.foraging-and-survival.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify.5",
+   "value": "New in the rewrite, written from memory: Kenward 1978 (about 8 in 10 attacks on single pigeons succeeded, under 2 in 10 on flocks over 50); chital and langur association (Newton 1989); Flower 2011 and 2014 on fork-tailed drongos and meerkats, and drongos switching calls; FitzGibbon and Fanshawe 1988 on wild dogs; Caro's list of hypotheses (the number was removed); bumblebee routes improving with practice (the number of trips was removed); Krebs 1977 moving belt; Cowie 1977 pots of sawdust with harder lids; moose and salt (Belovsky); Hadza grandmothers digging most tubers; Wallace's 1867 letter and 1865 note on female-only mimicry; male-like Mormon females commoner where Roses are rare; Blue Tiger, Dark Blue Tiger and Glassy Tiger as a shared warning; gecko tail wriggling for minutes; Vallin 2005 painted-over eyespots; Ristau's walkers looking at or away from the nest; Brodie newts and snakes; Roeder's moth ears; Lloyd's 'femmes fatales'; fishing bans in the breeding season; more than 36 lakh orders for 10 flowers (10 factorial is 3,628,800)."
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Sonnet review 12 Dec 2026: all 16 game cards recomputed by program (all correct); sums in the worksheets and quiz recomputed; the Shared Bowl simulated for 2, 3 and 4 players (no rule runs out in two to three rounds, the 10-bean rule holds the bowl at 20). Fixed: the warning-sign challenge needed 15 cards, not 10; the honeyeater (an Australian bird) became a bulbul; one worksheet repeated a game card. Softened: the number of bumblebee trips, Caro's eleven reasons, how a Mormon female differs from a Crimson Rose."
+  }
+ ]
+}

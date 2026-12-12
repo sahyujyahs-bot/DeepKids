@@ -466,7 +466,7 @@
    "perspectives": [
     {
      "who": "Betsy Sparrow, Jenny Liu and Daniel Wegner, 2011",
-     "explanation": "When people expect to find a fact later, they put less effort into keeping the fact and more into keeping its location."
+     "explanation": "When people expect to find a fact later, they spend less effort remembering the fact itself. They spend more effort remembering where it is kept."
     },
     {
      "who": "The replication project led by Colin Camerer and others, 2018",
@@ -620,7 +620,7 @@
   {
    "claim": "A running blade gives a long jumper an overall advantage.",
    "who": "The German athletics federation, about Markus Rehm, in 2014",
-   "for": "The 2017 study found a more efficient take-off. It was worth at least 13 centimetres to the best jumper with a blade. In 2021 the Court of Arbitration for Sport turned down Rehm's request to enter the Tokyo Olympics.",
+   "for": "The 2017 study found a more efficient take-off. It was worth at least 13 centimetres to the best jumper with a blade, and the researchers suggested separate classes.",
    "against": "The same study found a slower run-up. Rehm points out that other jumpers use the same blade and jump shorter, so the athlete matters too.",
    "status": "debated",
    "context": "A jump has parts, and the blade affects the parts in opposite directions. No test yet adds them up for every athlete."

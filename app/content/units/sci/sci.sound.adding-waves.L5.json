@@ -162,7 +162,7 @@
    "concept": "Cancelling works best on low, steady sounds",
    "status": "defined",
    "definition": "The copy must reach the ear at the same moment as the noise. It cancels only within a zone about a tenth of a wavelength wide. Low notes have long wavelengths, so they are cancelled well.",
-   "description": "Why do such headphones remove a drone and leave a whistle? There are two reasons. The first is size. The copy cancels the noise only in a small zone, about a tenth of a wavelength across. A drone of 100 hertz has a wavelength of 3.4 metres, so the quiet zone is about 34 centimetres wide. That covers the ear easily. A whistle of 3,400 hertz has a wavelength of 10 centimetres. Its quiet zone is 1 centimetre, smaller than an ear. The second reason is time. The chip must measure the noise, flip it and play it within a few millionths of a second. A steady drone repeats, so the chip can keep up. A sudden clap is over before the chip can copy it.",
+   "description": "Why do such headphones remove a drone and leave a whistle? There are two reasons. The first is size. The copy cancels the noise only in a small zone, about a tenth of a wavelength across. A drone of 100 hertz has a wavelength of 3.4 metres, so the quiet zone is about 34 centimetres wide. That covers the ear easily. A whistle of 3,400 hertz has a wavelength of 10 centimetres. Its quiet zone is 1 centimetre, smaller than an ear. The second reason is time. The chip must measure the noise, flip it and play it within about a ten-thousandth of a second. A steady drone repeats, so the chip can keep up. A sudden clap is over before the chip can copy it.",
    "examples": [
     "On a bus, the engine's drone is cut well and the conductor's whistle is not.",
     "A cough or a dropped steel plate gets through, because nothing about it could be predicted.",
@@ -204,7 +204,7 @@
    "examples": [
     "A skipping rope turned by two children is one loop of a standing wave. Turned twice as fast with a flick, it can form two loops.",
     "Look closely at a plucked tambura string in good light. It looks like a wide blur in the middle that narrows to nothing at the ends.",
-    "The Class 4 lesson on waves met standing waves on a rope. Here we find out why only some patterns appear."
+    "Pluck a rubber band stretched between two fingers. The middle swings most, and the two ends stay still."
    ],
    "perspectives": [],
    "one_view": "That a standing wave is the sum of a wave and its reflection is plain adding. It has been checked on strings, in pipes and with light.",
@@ -228,7 +228,7 @@
     },
     {
      "who": "C. V. Raman in Kolkata, in 1920 CE and after",
-     "explanation": "He showed that the mridangam and the tabla are unlike other drums. Their makers put a black patch on the skin, and the patch shifts the patterns. The overtones then fall close to 2, 3, 4 and 5 times the lowest. The makers had found this by ear, long before."
+     "explanation": "He showed that the mridangam and the tabla are unlike other drums. Their makers put a black patch on the skin, and the patch shifts the patterns. The overtones then fall close to 2, 3, 4 and 5 times the lowest. The makers had found this by ear."
     }
    ],
    "art": "A string between two pegs drawn three times with one, two and three loops, labelled '1 times', '2 times' and '3 times', and a crossed-out drawing with one and a half loops.",
@@ -241,7 +241,7 @@
    "description": "The air inside a tube can hold standing waves, as a string does. A sound wave runs down the tube, bounces at the end and adds to itself. What matters is the kind of end. At an open end the air is free to move. At a closed end the air cannot move, so there is a node. A bansuri is open at both ends in effect. It holds 1, 2, 3 or 4 loops, so it rings at every multiple of its lowest frequency. A tube closed at one end has one free end and one node. Only odd patterns fit. It rings at 1, 3 and 5 times its lowest frequency. Its lowest note is also lower than that of an open tube of the same length.",
    "examples": [
     "A straw blown across the top gives a note. Close the bottom with a finger, and the note drops by about an octave.",
-    "A clarinet behaves as a tube closed at one end. Its sound is short of the 2nd and 4th overtones, which gives it a hollow tone.",
+    "A clarinet behaves as a tube closed at one end. Its sound has no even harmonics, the ones at 2 and 4 times the lowest. That gives it a hollow tone.",
     "A tube 17 centimetres long, closed at one end, rings near 500 hertz. Its next note is near 1,500 hertz, and there is none at 1,000."
    ],
    "perspectives": [],
@@ -467,7 +467,7 @@
  "agreed": [
   {
    "text": "The mridangam and the tabla ring with harmonics close to whole-number multiples, unlike most drums.",
-   "evidence": "In 1920 CE C. V. Raman and Sivakali Kumar reported this in the journal Nature. They sprinkled fine sand on the skins and saw the patterns of the standing waves. The black patch on the skin, made by the drum makers from a paste, shifts the frequencies into a harmonic row."
+   "evidence": "In 1920 CE C. V. Raman and S. Kumar reported this in the journal Nature. They sprinkled fine sand on the skins and saw the patterns of the standing waves. The black patch on the skin, made by the drum makers from a paste, shifts the frequencies into a harmonic row."
   },
   {
    "text": "On a piano the overtones of a string are slightly higher than exact multiples, so pianos are tuned a little wide.",
@@ -628,7 +628,7 @@
    {
     "source": "The image of Indra's net, from the Avatamsaka Sutra tradition, as taught by the Chinese teacher Fazang (643 to 712 CE)",
     "teaching": "Picture a net with a jewel at every knot. Each jewel reflects every other jewel, so each holds the whole net.",
-    "link": "Every point of that air holds the whole room's sound. A microphone at one point can recover them all."
+    "link": "Every point of the air in a room carries the sum of all the sounds in it. A microphone at one point records that sum."
    }
   ],
   "science": [
@@ -673,7 +673,7 @@
   },
   {
    "q": "Can sudden, high sounds ever be cancelled in open air?",
-   "why_open": "The copy must arrive within millionths of a second, and the quiet zone for a high note is smaller than an ear. Engineers keep improving both, and nobody knows where the final limit lies."
+   "why_open": "The copy must arrive within about a ten-thousandth of a second, and the quiet zone for a high note is smaller than an ear. Engineers keep improving both, and nobody knows where the final limit lies."
   }
  ],
  "sources": {
@@ -852,7 +852,7 @@
   {
    "term": "Chip",
    "meaning": "A tiny part of a machine that does sums very quickly.",
-   "example": "The chip in a headphone flips a wave upside down in a few millionths of a second.",
+   "example": "The chip in a headphone flips a wave upside down in about a ten-thousandth of a second.",
    "art": "A small square chip on a board."
   },
   {
@@ -2369,15 +2369,15 @@
     },
     {
      "t": "mcq",
-     "p": "A tube closed at one end rings at 300 hertz in its lowest pattern. What is the next note it can ring?",
+     "p": "A tube closed at one end rings at 250 hertz in its lowest pattern. What is the next note it can ring?",
      "opts": [
-      "900 hertz",
-      "1,200 hertz",
-      "600 hertz",
-      "450 hertz"
+      "750 hertz",
+      "1,000 hertz",
+      "500 hertz",
+      "375 hertz"
      ],
      "a": 0,
-     "why": "A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 300 = 900.",
+     "why": "A tube closed at one end rings only at odd multiples of its lowest note. The next after 1 times is 3 times, and 3 × 250 = 750.",
      "outcome": 3
     },
     {
@@ -2548,7 +2548,7 @@
     "The microphone only hears low sounds"
    ],
    "a": 1,
-   "why": "The chip must flip and play the copy in a few millionths of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied.",
+   "why": "The chip must flip and play the copy in about a ten-thousandth of a second. A drone repeats, so the chip keeps up. A clap is over before it can be copied.",
    "outcome": 2
   },
   {
@@ -2804,15 +2804,6 @@
    "mins": 4,
    "why": "To see how headphones make a sound wave that cancels an outside sound.",
    "check": "Found by search: \"How Noise-Canceling Headphones Work\" by Insider Tech, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read."
-  },
-  {
-   "title": "Beats: two close notes make a swelling note",
-   "channel": "Search a physics teaching channel",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear and see two close notes make a swelling sound.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
   },
   {
    "title": "Fourier Series Audio Demo",

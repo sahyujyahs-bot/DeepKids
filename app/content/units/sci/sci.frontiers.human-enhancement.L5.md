@@ -159,7 +159,7 @@ If notes are part of the mind, do they change the part inside the head? In 2011 
 - e.g. Many adults remember fewer phone numbers by heart than they did before mobile phones.
 - e.g. Some studies found that students who write notes by hand recall more than students who only photograph the board, though later studies did not always agree.
 - e.g. In the Notebook Mind test you find out what happens to your own recall.
-- **Betsy Sparrow, Jenny Liu and Daniel Wegner, 2011:** When people expect to find a fact later, they put less effort into keeping the fact and more into keeping its location.
+- **Betsy Sparrow, Jenny Liu and Daniel Wegner, 2011:** When people expect to find a fact later, they spend less effort remembering the fact itself. They spend more effort remembering where it is kept.
 - **The replication project led by Colin Camerer and others, 2018:** A different experiment from the same paper did not repeat. One strong newspaper story is not yet settled knowledge.
 - **Writers on memory aids for older people:** For a person whose memory is failing, a list or a phone reminder keeps daily life possible. For that person the Google effect is no worry.
 ### More red blood cells carry more oxygen to working muscles · *defined*
@@ -218,7 +218,7 @@ Most people sense that Mantyranta's blood was fair and a syringe of EPO is cheat
   For: In their tests, people who expected the computer to keep the facts recalled fewer facts and recalled better where the facts were saved.  
   Against: In 2018 a large replication project could not repeat a different experiment from the same paper. The memory tests themselves still need repeating by other teams.
 - **A running blade gives a long jumper an overall advantage.** (The German athletics federation, about Markus Rehm, in 2014; *debated*)  
-  For: The 2017 study found a more efficient take-off. It was worth at least 13 centimetres to the best jumper with a blade. In 2021 the Court of Arbitration for Sport turned down Rehm's request to enter the Tokyo Olympics.  
+  For: The 2017 study found a more efficient take-off. It was worth at least 13 centimetres to the best jumper with a blade, and the researchers suggested separate classes.  
   Against: The same study found a slower run-up. Rehm points out that other jumpers use the same blade and jump shorter, so the athlete matters too.
 - **A notebook a person always uses is part of that person's mind.** (Andy Clark and David Chalmers, in the journal Analysis, 1998; *debated*)  
   For: Otto's notebook does the job that Inga's memory does, so it should count in the same way.  
