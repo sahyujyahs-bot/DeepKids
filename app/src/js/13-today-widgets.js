@@ -242,12 +242,17 @@ const uwTried = (cls, act, body, key) =>
 // the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
 // neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
 function uwMakePool() {
-  const maps = intSt().map((x) => ixMap(x.t)),
+  const maps = likesNow().map((x) => ixMap(x.t)),
     lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
     fit = strmItems().filter(
       (B) =>
         !triedOut("make:" + B.id) &&
-        maps.some((m) => m.st?.includes(strmOf(B).k) || B.topics.some((t) => m.t.includes(t.split(".")[1]))),
+        maps.some(
+          (m) =>
+            m.st?.includes(strmOf(B).k) ||
+            B.topics.some((t) => m.t.includes(t.split(".")[1])) ||
+            (m.w.length && ixHas([B.name, B.idea].join(" "), m.w)),
+        ),
     );
   return (
     [
@@ -300,6 +305,21 @@ function intSuggest() {
     .slice(0, 4)
     .map((x) => x[0]);
 }
+// one big why question that fits what they like (an interest, or a book or game at home); the same one stays all day
+function uwWhy(day = dayNo) {
+  const words = likesNow().flatMap((x) => searchWords(x.t)),
+    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => startsWord(x.q.toLowerCase(), w))),
+    n = uwStay(
+      "why",
+      day,
+      () => L[uwSeed(day) % Math.max(1, L.length)]?.n,
+      (k) => L.some((x) => x.n === k),
+    ),
+    x = L.find((q) => q.n === n);
+  return x
+    ? uwTried("k-warm", `data-act="why" data-n="${x.n}"`, `<span class="eyebrow">A big question</span><b>${esc(x.q)}</b>`, "why:" + x.n)
+    : "";
+}
 // when there is nothing left to make for their interests: a few more interests to add, one tap each
 function uwMore() {
   if (uwMakePool().length || (uxSt().moreOff || "") > today) return "";
@@ -310,8 +330,8 @@ function uwMore() {
 }
 // on Today for families who follow a board or the DeepKids track: the same three cards, once they have added interests
 function intToday() {
-  const C = [uwMake(), uwLens(), uwTrivia(), uwMore()].filter(Boolean);
-  return intSt().length && C.length
+  const C = [uwMake(), uwLens(), uwWhy(), uwTrivia(), uwMore()].filter(Boolean);
+  return likesNow().length && C.length
     ? `<section class="sec"><h3 class="fs5">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
     : "";
 }

@@ -20,6 +20,8 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// what the child likes: the interests, and the books and games they have at home
+const likesNow = () => [...intSt(), ...(S.inv || []).map((i) => ({ t: i.name.replace(/([a-z])([A-Z])/g, "$1 $2") }))];
 // what a family searches for becomes an interest, with its units: any track, from Today or the Library
 function searchInterest(q) {
   q = (q || "").trim().slice(0, 40);
