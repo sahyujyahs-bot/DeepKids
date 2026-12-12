@@ -564,12 +564,17 @@ function offerList() {
    ask a why. One at a time, not every day, and never on the first day. [id, title, what, the button's attributes,
    done already without a tick] */
 const EXPLORE = [
-  ["week", "Tell DeepKids about your week", "Classes, outings, chores. Say them in one line, like “Swimming Tue and Thu 5 pm”. Lessons fit around them.", 'data-act="gotab" data-tab="week" data-seg="days" data-focus="dumpText"', () => S.events.length > 0],
   ["photo", "Save a photo of your child's work", "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.", 'data-act="uploads"'],
+  ["interests", "Add what your child loves", "Interests choose the lessons, things to make and trivia you see. Add a few.", 'data-act="profile" data-p="child"', () => intSt().length >= 6],
+  ["week", "Add a class or an outing to your plan", "Swimming on Tuesdays, a trip on Sunday. Lessons fit around them.", 'data-act="toplan"', () => S.events.length > 0],
+  ["shelf", "Add something to your HomeShelf", "Books, kits and games you already have. We match them to your lessons.", 'data-act="gotab" data-tab="library" data-lt="have"'],
+  ["books", "See books worth reading", "Book recommendations and free books to read online.", 'data-act="gotab" data-tab="library" data-lt="suggest"'],
+  ["games", "Check out a game", "Our own games, played right in the app.", 'data-act="gotab" data-tab="library" data-lt="games"'],
   ["iam", "Ask the Guru a “why”", "Children ask one every day. Tap the lion in the corner and ask it together.", 'data-act="exploreiam"'],
   ["streams", "Make something from Streams", "Pick one thing to make with what you have at home.", 'data-act="gotab" data-tab="stream"'],
+  ["parent", "Tell us about you", "Your name, wake-up and prep times, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
+  ["child", "Complete your child's profile", "A photo and the right age help us pick the right lessons.", 'data-act="profile" data-p="child"', () => !!S.photo],
   ["print", "Print a worksheet", "Ten minutes at the table, away from the screen. Find one in the Library.", 'data-act="gotab" data-tab="library"'],
-  ["parent", "Set your day times", "Wake-up, prep and lunch, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
   ["progress", "See how far you've come", "Open Progress: what is done, and how it matches the board.", 'data-act="gotab" data-tab="journey"'],
 ];
 function exploreCard() {
@@ -579,13 +584,15 @@ function exploreCard() {
   const N = (S.nx = S.nx || { done: {}, snooze: {}, pick: null, last: "" }),
     again = (i) => !N.done[i] && !(N.snooze[i] > today),
     auto = (x) => x[4]?.();
-  let x = N.pick?.date === today ? EXPLORE.find((e) => e[0] === N.pick.id) : null;
+  // every other visit: the one picked for this visit stays all visit, and the next is two visits on
+  const v = visitNo();
+  let x = N.pick?.v === v ? EXPLORE.find((e) => e[0] === N.pick.id) : null;
   if (!x) {
-    if (N.last && Math.round((parse(today) - parse(N.last)) / 864e5) < 2) return "";
+    if (N.lastV && v - N.lastV < 2) return "";
     x = EXPLORE.find((e) => again(e[0]) && !auto(e));
     if (!x) return "";
-    N.pick = { date: today, id: x[0] };
-    N.last = today;
+    N.pick = { v, id: x[0] };
+    N.lastV = v;
   }
   if (!again(x[0]) || auto(x)) return "";
   return `<section class="card explore"><span class="eyebrow">Something to try</span><h3>${x[1]}</h3><p class="sm">${x[2]}</p><div class="row">${x[3] ? `<button class="btn sm" ${x[3]}>Show me</button>` : ""}<button class="btn soft sm" data-act="exploredone" data-k="${x[0]}">${icon("check")} Done</button><button class="link xs" data-act="exploresnooze" data-k="${x[0]}">Not now</button></div></section>`;
@@ -596,7 +603,7 @@ function findBar() {
     hits = q ? topicHits(q).slice(0, 6) : [],
     mine = q ? liveHits(q) : [];
   return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
-    q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + (hits.length || mine.length ? "" : liveCard(q)) : ""
+    q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + contentRows(contentMatches(q)) + (hits.length || mine.length || contentMatches(q).n ? "" : liveCard(q)) : ""
   }</section>`;
 }
 // a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks
@@ -1029,6 +1036,7 @@ Object.assign(ACT, {
     tab = b.dataset.tab;
     if (b.dataset.shopr) ui.shopr = b.dataset.shopr;
     if (b.dataset.seg) ui.seg = { ...(ui.seg || {}), [tab]: b.dataset.seg };
+    if (b.dataset.lt) ui.lt = b.dataset.lt;
     sfx("flip");
     render();
     scrollTo(0, 0);

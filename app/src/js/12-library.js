@@ -790,6 +790,58 @@ function topicHits(q) {
     .slice(0, 12)
     .map((x) => x.u);
 }
+/* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
+   research papers. Searching a topic, or telling DeepKids "we played badminton", finds these next to the units. */
+function contentMatches(text, n = 3) {
+  const q = String(text || "").trim().toLowerCase(),
+    words = q ? searchWords(q) : [];
+  if (!words.length) return { streams: [], lens: [], games: [], papers: [], n: 0 };
+  const score = (hay, strong = "") => {
+    hay = hay.toLowerCase();
+    let sc = hay.includes(q) ? 4 : 0;
+    words.forEach((w) => {
+      if (startsWord(hay, w)) sc++;
+      if (strong && startsWord(strong.toLowerCase(), w)) sc += 4;
+    });
+    return sc;
+  };
+  const top = (L, f, g) =>
+    L.map((x) => ({ x, s: score(f(x), g ? g(x) : "") }))
+      .filter((r) => r.s > 0)
+      .sort((a, b) => b.s - a.s)
+      .slice(0, n)
+      .map((r) => r.x);
+  const lensRows = lensAll().flatMap((L) => L.moments.map((m, i) => ({ L, m, i })));
+  const gameRows = Object.entries(DATA.units || {}).flatMap(([id, u]) => (u.games || []).map((g) => ({ id, u, g })));
+  const out = {
+    streams: top(
+      strmItems().filter((B) => !triedOut("make:" + B.id)),
+      (B) => [B.name, B.idea, B.about, (B.topics || []).join(" ")].join(" "),
+      (B) => B.name,
+    ),
+    lens: top(
+      lensRows.filter((r) => !triedOut(lensKey(r.L, r.m))),
+      (r) => [r.L.name, (r.L.match || []).join(" "), (r.L.for || []).join(" "), r.m.t, r.m.see].join(" "),
+      (r) => r.L.name + " " + (r.L.match || []).join(" "),
+    ),
+    games: top(gameRows, (r) => [r.g.t, r.u.title, r.u.topic].join(" "), (r) => r.g.t),
+    papers: top(rsAll(), (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "), (p) => p.title + " " + (p.tags || []).join(" ")),
+  };
+  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length;
+  return out;
+}
+// one result that is not a unit: its kind above, its name, and where it opens
+const matchRow = (kind, title, act) =>
+  `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
+function contentRows(M) {
+  const rows = [
+    ...M.lens.map((r) => matchRow(`Learn through ${esc(r.L.name.toLowerCase())}`, r.m.t, `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`)),
+    ...M.streams.map((B) => matchRow(`Streams › ${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`)),
+    ...M.games.map((r) => matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`)),
+    ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
+  ];
+  return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
+}
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -882,7 +934,8 @@ function topicsTab() {
     h +=
       liveHits(q).map(liveRow).join("") +
       hits.map(findRow).join("") +
-      (hits.length || liveHits(q).length ? "" : liveCard(q)) +
+      contentRows(contentMatches(q)) +
+      (hits.length || liveHits(q).length || contentMatches(q).n ? "" : liveCard(q)) +
       `</section>`;
     return h;
   }

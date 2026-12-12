@@ -10924,6 +10924,58 @@ function topicHits(q) {
     .slice(0, 12)
     .map((x) => x.u);
 }
+/* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
+   research papers. Searching a topic, or telling DeepKids "we played badminton", finds these next to the units. */
+function contentMatches(text, n = 3) {
+  const q = String(text || "").trim().toLowerCase(),
+    words = q ? searchWords(q) : [];
+  if (!words.length) return { streams: [], lens: [], games: [], papers: [], n: 0 };
+  const score = (hay, strong = "") => {
+    hay = hay.toLowerCase();
+    let sc = hay.includes(q) ? 4 : 0;
+    words.forEach((w) => {
+      if (startsWord(hay, w)) sc++;
+      if (strong && startsWord(strong.toLowerCase(), w)) sc += 4;
+    });
+    return sc;
+  };
+  const top = (L, f, g) =>
+    L.map((x) => ({ x, s: score(f(x), g ? g(x) : "") }))
+      .filter((r) => r.s > 0)
+      .sort((a, b) => b.s - a.s)
+      .slice(0, n)
+      .map((r) => r.x);
+  const lensRows = lensAll().flatMap((L) => L.moments.map((m, i) => ({ L, m, i })));
+  const gameRows = Object.entries(DATA.units || {}).flatMap(([id, u]) => (u.games || []).map((g) => ({ id, u, g })));
+  const out = {
+    streams: top(
+      strmItems().filter((B) => !triedOut("make:" + B.id)),
+      (B) => [B.name, B.idea, B.about, (B.topics || []).join(" ")].join(" "),
+      (B) => B.name,
+    ),
+    lens: top(
+      lensRows.filter((r) => !triedOut(lensKey(r.L, r.m))),
+      (r) => [r.L.name, (r.L.match || []).join(" "), (r.L.for || []).join(" "), r.m.t, r.m.see].join(" "),
+      (r) => r.L.name + " " + (r.L.match || []).join(" "),
+    ),
+    games: top(gameRows, (r) => [r.g.t, r.u.title, r.u.topic].join(" "), (r) => r.g.t),
+    papers: top(rsAll(), (p) => [p.title, p.blurb, (p.tags || []).join(" ")].join(" "), (p) => p.title + " " + (p.tags || []).join(" ")),
+  };
+  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length;
+  return out;
+}
+// one result that is not a unit: its kind above, its name, and where it opens
+const matchRow = (kind, title, act) =>
+  `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
+function contentRows(M) {
+  const rows = [
+    ...M.lens.map((r) => matchRow(`Learn through ${esc(r.L.name.toLowerCase())}`, r.m.t, `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`)),
+    ...M.streams.map((B) => matchRow(`Streams › ${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`)),
+    ...M.games.map((r) => matchRow(`Game · ${esc(r.u.title)}`, r.g.t, `data-act="qgame" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`)),
+    ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
+  ];
+  return rows.length ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>` : "";
+}
 function topicRow(u) {
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
@@ -11016,7 +11068,8 @@ function topicsTab() {
     h +=
       liveHits(q).map(liveRow).join("") +
       hits.map(findRow).join("") +
-      (hits.length || liveHits(q).length ? "" : liveCard(q)) +
+      contentRows(contentMatches(q)) +
+      (hits.length || liveHits(q).length || contentMatches(q).n ? "" : liveCard(q)) +
       `</section>`;
     return h;
   }
@@ -14784,12 +14837,17 @@ function offerList() {
    ask a why. One at a time, not every day, and never on the first day. [id, title, what, the button's attributes,
    done already without a tick] */
 const EXPLORE = [
-  ["week", "Tell DeepKids about your week", "Classes, outings, chores. Say them in one line, like “Swimming Tue and Thu 5 pm”. Lessons fit around them.", 'data-act="gotab" data-tab="week" data-seg="days" data-focus="dumpText"', () => S.events.length > 0],
   ["photo", "Save a photo of your child's work", "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.", 'data-act="uploads"'],
+  ["interests", "Add what your child loves", "Interests choose the lessons, things to make and trivia you see. Add a few.", 'data-act="profile" data-p="child"', () => intSt().length >= 6],
+  ["week", "Add a class or an outing to your plan", "Swimming on Tuesdays, a trip on Sunday. Lessons fit around them.", 'data-act="toplan"', () => S.events.length > 0],
+  ["shelf", "Add something to your HomeShelf", "Books, kits and games you already have. We match them to your lessons.", 'data-act="gotab" data-tab="library" data-lt="have"'],
+  ["books", "See books worth reading", "Book recommendations and free books to read online.", 'data-act="gotab" data-tab="library" data-lt="suggest"'],
+  ["games", "Check out a game", "Our own games, played right in the app.", 'data-act="gotab" data-tab="library" data-lt="games"'],
   ["iam", "Ask the Guru a “why”", "Children ask one every day. Tap the lion in the corner and ask it together.", 'data-act="exploreiam"'],
   ["streams", "Make something from Streams", "Pick one thing to make with what you have at home.", 'data-act="gotab" data-tab="stream"'],
+  ["parent", "Tell us about you", "Your name, wake-up and prep times, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
+  ["child", "Complete your child's profile", "A photo and the right age help us pick the right lessons.", 'data-act="profile" data-p="child"', () => !!S.photo],
   ["print", "Print a worksheet", "Ten minutes at the table, away from the screen. Find one in the Library.", 'data-act="gotab" data-tab="library"'],
-  ["parent", "Set your day times", "Wake-up, prep and lunch, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
   ["progress", "See how far you've come", "Open Progress: what is done, and how it matches the board.", 'data-act="gotab" data-tab="journey"'],
 ];
 function exploreCard() {
@@ -14799,13 +14857,15 @@ function exploreCard() {
   const N = (S.nx = S.nx || { done: {}, snooze: {}, pick: null, last: "" }),
     again = (i) => !N.done[i] && !(N.snooze[i] > today),
     auto = (x) => x[4]?.();
-  let x = N.pick?.date === today ? EXPLORE.find((e) => e[0] === N.pick.id) : null;
+  // every other visit: the one picked for this visit stays all visit, and the next is two visits on
+  const v = visitNo();
+  let x = N.pick?.v === v ? EXPLORE.find((e) => e[0] === N.pick.id) : null;
   if (!x) {
-    if (N.last && Math.round((parse(today) - parse(N.last)) / 864e5) < 2) return "";
+    if (N.lastV && v - N.lastV < 2) return "";
     x = EXPLORE.find((e) => again(e[0]) && !auto(e));
     if (!x) return "";
-    N.pick = { date: today, id: x[0] };
-    N.last = today;
+    N.pick = { v, id: x[0] };
+    N.lastV = v;
   }
   if (!again(x[0]) || auto(x)) return "";
   return `<section class="card explore"><span class="eyebrow">Something to try</span><h3>${x[1]}</h3><p class="sm">${x[2]}</p><div class="row">${x[3] ? `<button class="btn sm" ${x[3]}>Show me</button>` : ""}<button class="btn soft sm" data-act="exploredone" data-k="${x[0]}">${icon("check")} Done</button><button class="link xs" data-act="exploresnooze" data-k="${x[0]}">Not now</button></div></section>`;
@@ -14816,7 +14876,7 @@ function findBar() {
     hits = q ? topicHits(q).slice(0, 6) : [],
     mine = q ? liveHits(q) : [];
   return `<section class="sec findbar"><div class="row nowrap"><input class="inp" id="fq" placeholder="What shall we learn? volcanoes, fractions, Akbar…" value="${esc(ui.fq || "")}" maxlength="80"><button class="btn sm" data-act="ffind">${q ? "Clear" : "Find"}</button></div>${
-    q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + (hits.length || mine.length ? "" : liveCard(q)) : ""
+    q ? mine.map(liveRow).join("") + hits.map(findRow).join("") + contentRows(contentMatches(q)) + (hits.length || mine.length || contentMatches(q).n ? "" : liveCard(q)) : ""
   }</section>`;
 }
 // a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks
@@ -15249,6 +15309,7 @@ Object.assign(ACT, {
     tab = b.dataset.tab;
     if (b.dataset.shopr) ui.shopr = b.dataset.shopr;
     if (b.dataset.seg) ui.seg = { ...(ui.seg || {}), [tab]: b.dataset.seg };
+    if (b.dataset.lt) ui.lt = b.dataset.lt;
     sfx("flip");
     render();
     scrollTo(0, 0);
@@ -17846,6 +17907,7 @@ function momentView() {
    ${sk ? `<p class="sm lifeskill">Counts towards <b>${esc(sk.name)}</b> · ${sk.n} session${sk.n === 1 ? "" : "s"}, ${hmin(sk.mins)} so far</p>` : ""}</section>
    ${m.explain ? `<section class="sec lifeexplain">${m.explain.map((x) => `<h3>${esc(x.h)}</h3><p class="sm">${esc(x.p)}</p>`).join("")}</section>` : m.noExplain && !ui.sheet.busy ? `<section class="sec"><p class="sm muted">${m.noExplain === "plus" ? `A short explanation of exactly what they did comes with DeepKids Plus. <button class="link" data-act="plus" data-r="chat">See Plus</button>` : esc(m.noExplain)}</p></section>` : ""}
    <section class="sec"><h3>Topics it links to</h3>${ui.sheet.busy ? `<div class="lifethink" role="status">${youBlob("bl bob", "happy", 'width="44" height="44"')}<span class="sm muted">Finding the learning in this<i></i><i></i><i></i></span></div>` : ""}${m.links.length ? `<div class="card lifelinks">${m.links.map((l) => lifeLinkRow(m, l)).join("")}</div>` : ui.sheet.busy ? "" : `<p class="sm muted">No topic found for this one. It still counts in hours${m.skill ? " and in the skill" : ""}.</p>`}
+   ${(() => { const R = contentRows(contentMatches((m.title + " " + (m.text || "")).trim())); return R ? `<section class="sec">${R}</section>` : ""; })()}
    ${lifeNew(m).length ? (left.length ? `<button class="btn" data-act="lifeq" data-id="${m.id}">Add ${left.length === 1 ? "“" + esc(lifeTarget(left[0].k).name.split(":")[0]) + "”" : left.length + " topics"} to Up next</button><p class="xs muted">They come up right after anything already started, so the next lessons build on what they did.</p>` : `<p class="sm muted">Nothing ticked. Tick a topic to add it to Up next.</p>`) : linked && !ui.sheet.busy ? `<p class="sm muted">Every topic here is already in your plan or in Up next. Tap one to open it.</p>` : ""}</section>`;
 }
 // what an interest taught the app: its topics, each with the day its lesson comes up
