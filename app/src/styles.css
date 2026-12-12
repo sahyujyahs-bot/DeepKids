@@ -8065,12 +8065,6 @@ header.top #backTop {
   margin-top: 14px;
 }
 /* an input that is there for its picker only: its label is what you see and tap */
-.unseen {
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  position: absolute;
-}
 .chip.cc {
   height: 50px;
   font-size: var(--fs-4) !important;

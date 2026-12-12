@@ -409,7 +409,7 @@ function profPlan() {
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
    ${subjectsCard()}
-   <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start and lunch", dayTimesCard())}${rfTiming()}</section>
+   <section class="sec">${rfTiming()}</section>
    ${planUpdateCard()}
    ${acctLine()}</div>`;
 }

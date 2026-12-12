@@ -503,24 +503,21 @@ document.addEventListener("change", (e) => {
   if (t.dataset.dt) {
     const f = t.dataset.dt,
       v = t.type === "time" ? t.value : +t.value,
-      sc = ui.dts || "all";
+      sel = dtSel();
     if (!v && t.type === "time") return;
-    if (sc === "all") S.day = { ...dayDefaults(), [f]: v };
-    else if (sc[0] === "w") {
-      const w = sc.slice(1);
-      S.dayW = { ...(S.dayW || {}), [w]: { ...((S.dayW || {})[w] || {}), [f]: v } };
+    if (sel.length === 7) {
+      // every day: the usual day changes, and no weekday keeps an older time for it
+      S.day = { ...dayDefaults(), [f]: v };
+      S.dayW = Object.fromEntries(
+        Object.entries(S.dayW || {}).map(([w, o]) => [w, Object.fromEntries(Object.entries(o).filter(([k]) => k !== f))]),
+      );
     } else {
-      const d = sc.slice(2);
-      S.dayOver = { ...(S.dayOver || {}), [d]: { ...((S.dayOver || {})[d] || {}), [f]: v } };
+      const W = { ...(S.dayW || {}) };
+      sel.forEach((w) => (W[w] = { ...(W[w] || {}), [f]: v }));
+      S.dayW = W;
     }
     sfx("tap");
     commit();
-    return;
-  }
-  if (t.id === "dtDate" && t.value) {
-    ui.dts = "d:" + t.value;
-    sfx("tap");
-    render();
     return;
   }
   if (t.dataset.rfe) {

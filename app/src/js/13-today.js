@@ -541,16 +541,16 @@ function qaddView() {
 }
 function parentView() {
   const p = S.parent || {},
-    al = S.alarm || { on: false, time: "06:30" },
-    d = dayDefaults();
+    al = S.alarm || { on: false, time: "06:30" };
   setSheetTitle("About you");
   return `<section class="card r-you tint" style="text-align:center;justify-items:center">${youBlob("bob", "happy", 'width="90" height="90"')}<h2 class="fs6">DeepKids is your planning partner</h2><p class="sm muted">It plans your mornings, evenings and the lessons in between. A few things about you help it plan better.</p></section>
    <section class="card"><div class="field"><label for="pName">What should we call you?</label><input class="inp" id="pName" maxlength="40" value="${esc(p.name || pname())}" placeholder="Your name"></div>
-   <div class="fgrid"><div class="field"><label for="pWake">You usually wake up at</label><input class="inp" id="pWake" type="time" value="${al.time}"></div><div class="field"><label for="pPrep">Morning prep time</label><input class="inp" id="pPrep" type="time" value="${d.prepAt}"></div><div class="field"><label for="pStart">Learning starts at</label><input class="inp" id="pStart" type="time" value="${d.start}"></div><div class="field"><label for="pEve">Evening prep time</label><input class="inp" id="pEve" type="time" value="${d.eveAt}"></div></div>
+   <div class="fgrid"><div class="field"><label for="pWake">You usually wake up at</label><input class="inp" id="pWake" type="time" value="${al.time}"></div></div>
    <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" id="pAlarm" ${al.on ? "checked" : ""}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>
    <div class="field"><span>Subjects you'd like more help teaching</span><div class="whos">${S.subjects.map((s) => `<button type="button" aria-pressed="${ui.phelp ? ui.phelp.has(s) : (p.help || []).includes(s)}" data-act="phelp" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></div>
    <div class="field"><label for="pLang">Languages spoken at home</label><input class="inp" id="pLang" maxlength="80" value="${esc(p.langs || "")}" placeholder="Tamil, English"></div>
-   <button class="btn" data-act="psave">Save</button></section>`;
+   <button class="btn" data-act="psave">Save</button></section>
+   <section class="card">${dayTimesCard()}</section>`;
 }
 function offers() {
   return S.subjects
@@ -921,12 +921,6 @@ Object.assign(ACT, {
     };
     ui.phelp = null;
     S.alarm = { on: document.getElementById("pAlarm").checked, time: g("pWake") || "06:30" };
-    S.day = {
-      ...dayDefaults(),
-      prepAt: g("pPrep") || dayDefaults().prepAt,
-      start: g("pStart") || dayDefaults().start,
-      eveAt: g("pEve") || dayDefaults().eveAt,
-    };
     sfx("win");
     S.updatedAt = Date.now();
     if (ui.sheet?.mode === "profile") ui.prof = "";

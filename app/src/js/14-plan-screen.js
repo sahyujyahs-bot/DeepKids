@@ -28,32 +28,18 @@ function dayFitNote() {
   if (!f.n || f.need <= f.have) return "";
   return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} and the warm-up make ${hmTxt(f.need)} of study. Your day runs ${dayDefaults().start} to ${dayDefaults().endAt}; after lunch and breaks that leaves ${hmTxt(Math.max(0, f.have))}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
 }
+// The times of the day (Parent profile): the seven days, all picked to start with. The times shown and changed are for the
+// days that are picked: all seven change the usual day, fewer change just those days.
+const dtSel = () => (ui.dtsel && ui.dtsel.length ? ui.dtsel : [1, 2, 3, 4, 5, 6, 0]);
 function dayTimesCard() {
-  const sc = ui.dts || "all",
-    isD = sc.startsWith("d:"),
-    dt = isD ? sc.slice(2) : "",
-    wd = sc[0] === "w" ? +sc.slice(1) : null,
-    base = dayDefaults(),
-    ov = sc === "all" ? {} : wd != null ? (S.dayW || {})[wd] || {} : (S.dayOver || {})[dt] || {},
-    cur = sc === "all" ? base : wd != null ? { ...base, ...ov } : daySettings(dt);
-  const field = ([f, l, ty, opts]) => {
-    const changed = sc !== "all" && ov[f] != null;
-    return `<div class="field"><label>${l}${changed ? " ✱" : ""}</label>${ty === "time" ? `<input class="inp" type="time" data-dt="${f}" value="${cur[f]}">` : `<select class="inp" data-dt="${f}">${opts.map((x) => `<option value="${x}" ${+cur[f] === x ? "selected" : ""}>${x} min</option>`).join("")}</select>`}</div>`;
-  };
-  const n = Object.keys(ov).length;
-  return `<section class="sec"><div class="sech"><h3>Day times</h3><span class="xs muted">Your usual day, and changes for some days</span></div>
-   <div class="row chips"><button class="chip" aria-pressed="${sc === "all"}" data-act="dts" data-s="all">Usual</button>${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button class="chip" aria-pressed="${wd === d}" data-act="dts" data-s="w${d}">${DAYN[d]}${Object.keys((S.dayW || {})[d] || {}).length ? " ✱" : ""}</button>`).join("")}<label class="chip pointer" aria-pressed="${isD}">📅 ${isD ? esc(fmt(dt)) : "A date"}<input type="date" id="dtDate" value="${dt || today}" class="unseen"></label></div>
-   <div class="card"><p class="xs muted">${sc === "all" ? "Your usual times, every day." : wd != null ? `Every ${DAYFULL[wd]}. Change only what's different; the rest stays as usual.` : `Only on ${esc(fmt(dt))}. This beats the usual and the weekday times.`}</p>
-    <div class="fgrid">${DTF.map(field).join("")}</div>${n ? `<button class="link xs self-start" data-act="dtreset">Back to usual times${wd != null ? " for " + DAYN[wd] : isD ? " for this date" : ""} (${n} changed)</button>` : ""}</div>
-   ${
-     Object.keys(S.dayOver || {}).filter((d) => d >= today && Object.keys(S.dayOver[d]).length).length
-       ? `<p class="xs muted">Dates with their own times: ${Object.keys(S.dayOver)
-           .filter((d) => d >= today && Object.keys(S.dayOver[d]).length)
-           .sort()
-           .map((d) => `<button class="link xs" data-act="dts" data-s="d:${d}">${esc(fmt(d))}</button>`)
-           .join(", ")}</p>`
-       : ""
-   }</section>`;
+  const sel = dtSel(),
+    cur = { ...dayDefaults(), ...((S.dayW || {})[sel[0]] || {}) },
+    field = ([f, l, ty, opts]) =>
+      `<div class="field"><label>${l}</label>${ty === "time" ? `<input class="inp" type="time" data-dt="${f}" value="${cur[f]}">` : `<select class="inp" data-dt="${f}">${opts.map((x) => `<option value="${x}" ${+cur[f] === x ? "selected" : ""}>${x} min</option>`).join("")}</select>`}</div>`;
+  return `<div class="sech"><h3>Your day</h3><span class="xs muted">Pick the days, then set the times for them</span></div>
+   <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${sel.includes(d)}" data-act="dtday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
+   <p class="xs muted">${sel.length === 7 ? "These times are for every day." : "These times are for " + [1, 2, 3, 4, 5, 6, 0].filter((d) => sel.includes(d)).map((d) => DAYFULL[d]).join(", ") + " only."}</p>
+   <div class="fgrid">${DTF.map(field).join("")}</div>`;
 }
 /* add by hand: what kind, whose, when, and how it repeats */
 const QREP = {
@@ -2140,25 +2126,13 @@ Object.assign(ACT, {
     ui.qzv = null;
     openSheet({ mode: "quizz" });
   },
-  dts(b, e, a, k) {
-    ui.dts = b.dataset.s;
+  dtday(b) {
+    const d = +b.dataset.d,
+      sel = new Set(dtSel());
+    sel.has(d) ? sel.size > 1 && sel.delete(d) : sel.add(d);
+    ui.dtsel = [1, 2, 3, 4, 5, 6, 0].filter((x) => sel.has(x));
     sfx("tap");
     render();
-  },
-  dtreset(b, e, a, k) {
-    const sc = ui.dts || "all";
-    if (sc[0] === "w") {
-      const w = { ...(S.dayW || {}) };
-      delete w[sc.slice(1)];
-      S.dayW = w;
-    } else if (sc.startsWith("d:")) {
-      const o = { ...(S.dayOver || {}) };
-      delete o[sc.slice(2)];
-      S.dayOver = o;
-    }
-    sfx("flip");
-    toast("Back to the usual plan");
-    commit();
   },
   wfguide(b, e, a, k) {
     sfx("flip");
