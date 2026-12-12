@@ -79,7 +79,7 @@
       <div class="dots">${FEATS.map((f,i)=>`<i${i?"":' class="on"'}></i>`).join("")}</div></div></div></div>`;
     iamLife();
     const sw=$(".swipe");sw.onscroll=()=>{const k=Math.round(sw.scrollLeft/sw.clientWidth);document.querySelectorAll(".dots i").forEach((d,i)=>d.classList.toggle("on",i===k))};
-    document.querySelectorAll(".dkgo").forEach(x=>x.onclick=async()=>{x.disabled=true;try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){signInScreen("Couldn't start Google sign-in. Try again.")}});
+    document.querySelectorAll(".dkgo").forEach(x=>x.onclick=async()=>{x.disabled=true;try{await showWait("Taking you to Google…");await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){signInScreen("Couldn't start Google sign-in. Try again.")}});
     const gb=$("#dkGuest");if(gb)gb.onclick=()=>{try{localStorage.setItem("dk-guest","1");guestSince();sessionStorage.setItem("dk-gs","1")}catch(e){}location.reload()};
     const b=$("#dkGoogle");
     // Google's own button signs in through a pop-up, which comes back blank on phones (most of all from the home-screen
@@ -92,7 +92,9 @@
      instead of the database's address. Without it (or if Google's script can't load) the plain button above is used. */
   function googleButton(b){
     load("https://accounts.google.com/gsi/client").then(()=>{const g=window.google?.accounts?.id;if(!g)return;
-      g.initialize({client_id:C.googleClientId,ux_mode:"popup",callback:async r=>{const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
+      g.initialize({client_id:C.googleClientId,ux_mode:"popup",callback:async r=>{showWait("Signing you in…");const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
+      // Google offers the account already on this phone in one tap, instead of the long list of every account
+      if(!matchMedia("(display-mode: standalone)").matches)g.prompt();
       const d=document.createElement("div");d.className="dkgo gbtn";b.replaceWith(d);g.renderButton(d,{theme:"outline",size:"large",shape:"pill",text:"continue_with",width:Math.max(200,Math.min(320,innerWidth-40))})}).catch(()=>{})}
 
   /* ---------- helpers ---------- */
@@ -274,6 +276,8 @@
     await send();sb.auth.onAuthStateChange(()=>send())}catch(e){console.warn("service worker",e)}}
 
   /* ---------- load the app ---------- */
+  // the opening screen, drawn again at once when a tap starts something slow (signing in), so the welcome screen never flashes back
+  function showWait(t){let w=document.getElementById("dkLoading");if(!w){w=document.createElement("div");w.id="dkLoading";document.body.appendChild(w)}w.innerHTML=`<div class="dkwait"><i></i><p>${t}</p></div>`}
   function load(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load "+src));document.head.appendChild(s)})}
   // a lesson page links here as /?unit=<id>: keep the unit on this device (the Google sign-in drops the address) so Today can offer it
   function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
@@ -287,7 +291,8 @@
     // the content comes in parts (the host refuses a file over 25 MB): data.json, and the lesson list in data-items-<n>.json
     // the lessons (about 30 MB) start downloading at once for a family that is signed in or trying it out, but not behind the welcome screen: its pictures get the whole connection first
     let _c=null;const content=()=>_c||(_c=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d}),_c.catch(()=>{}),_c);
-    try{if(localStorage.getItem("dk-guest")==="1"||Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k)))content()}catch(e){content()}
+    const appSrc="/app.js?v="+(window.DK_APPV||window.DK_BUILD||"");
+    try{if(localStorage.getItem("dk-guest")==="1"||Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k))){content();fetch(appSrc).catch(()=>{})}}catch(e){content()}
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});
@@ -298,7 +303,7 @@
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
       else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free trial period.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
-    const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
-    await content();await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}
+    const wait=document.getElementById("dkLoading");if(wait)wait.querySelector("p").textContent="Getting your lessons ready…";
+    await content();await load(appSrc);wait?.remove()}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();

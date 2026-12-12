@@ -142,10 +142,10 @@ index = f'''<!doctype html>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{{allow_google_signals:false,allow_ad_personalization_signals:false}})</script>
 {head}
-<style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}</style>
+<style>html,body{{margin:0;background:var(--bg,#FFF6EC)}}#dkLoading{{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}}.dkwait{{text-align:center}}.dkwait i{{display:block;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:dkpulse 1.2s ease-in-out infinite}}.dkwait p{{margin:0;animation:dkfade 1.2s ease-in-out infinite alternate}}@keyframes dkpulse{{0%,100%{{transform:scale(.82);opacity:.7}}50%{{transform:scale(1.08);opacity:1}}}}@keyframes dkfade{{from{{opacity:.55}}to{{opacity:1}}}}@media(prefers-reduced-motion:reduce){{.dkwait i,.dkwait p{{animation:none}}}}</style>
 </head>
 <body>
-<div id="dkLoading">DeepKids Gurukul is opening…</div>
+<div id="dkLoading"><div class="dkwait"><i></i><p>DeepKids Gurukul is opening…</p></div></div>
 {LANDING}
 {body}
 <script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)}</script>
