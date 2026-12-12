@@ -52,7 +52,7 @@
 - **Net zero**: Adding no more greenhouse gas to the air than is taken out again. *e.g.* India has promised to reach net zero by 2070.
 - **Mitigation**: Cutting the greenhouse gases we add, or taking them out of the air. *e.g.* Running an airport on solar panels is mitigation.
 - **Adaptation**: Changing how we live, build and farm so that changes do less harm. *e.g.* Painting a roof white and giving heat warnings are adaptation.
-- **Solar power**: Electricity made from sunlight by solar panels. *e.g.* Kochi's airport runs on its own solar panels.
+- **Solar power**: Electricity made from sunlight by solar panels. *e.g.* Kochi's airport makes as much solar power as it uses.
 - **Ozone layer**: A high layer of ozone gas that takes in most of the Sun's harmful ultraviolet light. *e.g.* Countries repaired it by stopping the gases that harmed it. It is slowly healing.
 - **Ultraviolet**: A kind of light our eyes cannot see, from the Sun, that can burn skin. *e.g.* Sunburn on a beach day comes from ultraviolet light.
 - **Paris Agreement**: A promise made in 2015 by almost every country to hold the rise in average temperature well below 2 degrees Celsius. *e.g.* Countries bring their own plans and report how they are doing.
@@ -64,7 +64,7 @@
 Ladakh in January can be at minus 20 degrees Celsius. Chennai in May can be at 40. Scientists take readings like these from thousands of weather stations, ships, floating buoys and satellites. They average them over the whole Earth and the whole year. The answer is about 15 degrees Celsius. This one number hides every hot afternoon and every cold night. But it is very steady. From one year to the next it changes by only a fraction of a degree. So when this number moves by one whole degree and stays there, something large has changed. The rest of this lesson is about what sets this number.
 - e.g. Your own body has one number like this too. A healthy person's inside temperature stays near 37 degrees Celsius, though the hands may be cold and the forehead hot.
 - e.g. Climate means the usual pattern of weather in a place, taken over about 30 years. The lesson on why Kerala is wet and Ladakh is dry explains this.
-- **Kautilya's Arthashastra, book 2, in the chapter on the officer in charge of farming, written in India about 2,000 years ago:** The text tells the officer to keep a bowl for measuring rain, and lists how much rain different regions usually get. So people in India were keeping numbers on the usual weather of a place long before the thermometer was invented.
+- **Kautilya's Arthashastra, book 2, a book on running a kingdom, composed in India about 2,000 years ago or earlier:** The storehouse chapter of book 2 says to set up a wide bowl as a rain gauge, and the chapter on the officer in charge of farming lists how much rain different regions usually get. So people in India were keeping numbers on the usual weather of a place long before the thermometer was invented.
 - **Scientists who build the temperature record, such as the teams at the India Meteorological Department in Pune:** One station can be wrong. A town grows round it, or the thermometer is moved. So they trust the average only because thousands of separate readings, taken in different ways, show the same change.
 ### Sunlight comes in as light we can see, and the Earth sends heat out as light we cannot see · *defined*
 **Definition:** Infrared is a kind of light that our eyes cannot see and our skin feels as heat. Every object gives off infrared, and a hotter object gives off more.
@@ -89,13 +89,13 @@ Scientists can work out the balance point for a bare Earth. Take the sunlight th
 - e.g. The Moon is the same distance from the Sun as we are, and has almost no air. Its ground reaches about 120 degrees Celsius in the day and falls colder than minus 150 at night.
 - e.g. Venus has very thick air that is mostly carbon dioxide. Its surface is at about 465 degrees Celsius, hot enough to melt lead, though clouds bounce most of its sunlight away.
 - e.g. Mars has carbon dioxide air too, but so thin that it holds very little heat. Its average is about minus 60 degrees Celsius.
-- **Joseph Fourier, a mathematician in France, in 1824:** He calculated that a planet of the Earth's size, at our distance from the Sun, should be much colder than it is. He reasoned that the air must be holding heat in, and he was the first to say so in print.
+- **Joseph Fourier, a mathematician in France, in 1824:** He calculated that a planet of the Earth's size, at our distance from the Sun, should be much colder than it is. He reasoned that the air must be holding heat in, and he was among the first to say so in print.
 - **James Lovelock and Lynn Margulis, in their Gaia hypothesis of the 1970s:** They argued that living beings keep the Earth's air and temperature within the range that suits life, somewhat as a body keeps its own temperature. Most scientists accept that life shapes the air very strongly. Many do not accept that it works like one self-regulating body. The idea is still argued over.
 ### The gases that catch infrared are a very small part of the air · *defined*
 **Definition:** A greenhouse gas is a gas that lets sunlight pass through and takes in infrared. The main ones are water vapour, carbon dioxide, methane, nitrous oxide and ozone.
 
 Air is a mixture of gases. Out of every 100 parts of dry air, about 78 are nitrogen and about 21 are oxygen. These two let infrared pass straight through. The gases that catch infrared are found in the last 1 part. Water vapour, which is water as an invisible gas, does about half of the natural greenhouse effect. Carbon dioxide comes next. Carbon dioxide is the gas you breathe out and that plants take in. It makes up only about 4 parts in every 10,000 parts of air. Methane, the gas in cooking-gas pipes and marshes, is rarer still. So a tiny amount of gas does a very large job. That is why a small change in the amount matters.
-- e.g. Put four drops of ink into a bucket holding 10,000 drops of water, which is about half a litre. The water turns clearly blue. A small part can change how the whole thing treats light.
+- e.g. Put four drops of ink into a bucket holding 10,000 drops of water, which is about half a litre. The water takes on a faint blue tint. A small part can change how the whole thing treats light.
 - e.g. Humid nights in Kochi stay hot, and dry desert nights in Jaisalmer turn cold quickly. Water vapour in the air is holding the ground's heat in Kochi.
 - e.g. Methane rises from flooded paddy fields, from the stomachs of cattle and buffaloes, from rubbish heaps and from leaking gas wells. Methane stays in the air for about 12 years.
 - **John Tyndall, a physicist in London, from 1859:** He built a long tube with a source of infrared at one end and a heat detector at the other. He filled the tube with one gas after another. Oxygen and nitrogen let the infrared through. Water vapour and carbon dioxide blocked a good part of it. His was the first direct measurement of which gases catch infrared.
@@ -118,11 +118,11 @@ The name comes from glasshouses that gardeners in cold countries use. Sunlight p
 **Definition:** Eunice Newton Foote (1819 to 1888) was a scientist and campaigner for women's rights in the United States. She was the first person known to show by experiment that carbon dioxide and moist air heat up more than ordinary air in sunlight.
 
 Eunice Foote worked at home, in New York State. She took glass cylinders about 75 centimetres long and put a thermometer in each. She filled them with different gases: dry air, damp air, and carbon dioxide, which was then called carbonic acid gas. She stood them in the sun and read the thermometers. The cylinder of carbon dioxide got the hottest and took the longest to cool. Damp air got hotter than dry air. She wrote that an atmosphere of this gas would give our Earth a high temperature. Her paper was read out at a large science meeting in August 1856 by a man, Joseph Henry. She did not present it herself. Then her work was forgotten for more than 150 years.
-- e.g. Her paper is titled 'Circumstances Affecting the Heat of the Sun's Rays'. It was printed in the American Journal of Science and Arts in 1856, and is under two pages long.
-- e.g. In 2011 Raymond Sorenson, a retired oil geologist who collects old science books, came across her paper and wrote about it. Only then did historians begin to credit her.
+- e.g. Her paper is titled 'Circumstances Affecting the Heat of the Sun's Rays'. It was printed in the American Journal of Science and Arts in 1856, and is only about two pages long.
+- e.g. In 2011 Raymond Sorenson, a retired petroleum geologist, wrote about her paper and brought it back to wider notice. Only then did historians begin to credit her.
 - e.g. Eunice Foote also signed the 1848 Seneca Falls declaration, one of the first public demands for equal rights for women in the United States.
 - **Historians of science who have studied her paper, such as Roland Jackson in 2019:** Her test showed something real, but it could not tell sunlight apart from infrared. Her gases were being heated by the Sun's rays coming in. The greenhouse effect is about the Earth's infrared going out. John Tyndall's tube, three years later, measured that directly. It is not known if Tyndall had read her paper.
-- **Scientists and writers who campaigned for her recognition after 2011:** She had no laboratory, no post at a university and no place on the stage. She still asked the right question first, and drew the right conclusion about the Earth. They argue that she should be named beside Tyndall wherever the story is told.
+- **Scientists and writers who campaigned for her recognition after 2011:** She had no university laboratory, no post at a university and no place on the stage. She still asked the right question first, and drew the right conclusion about the Earth. They argue that she should be named beside Tyndall wherever the story is told.
 ### Carbon moves round between the air, living beings, the sea and the rocks · *defined*
 **Definition:** The carbon cycle is the path carbon atoms take as they move between the air, living beings, the sea, the soil and rocks. Parts per million, written ppm, counts how many molecules out of every million are of one kind.
 
@@ -144,12 +144,12 @@ Not all dead plants rot. Long ago, in swamps, fallen trees sank into mud with no
 In 1958 a young scientist, Charles David Keeling, set up an instrument high on Mauna Loa, a mountain in Hawaii, far from cities. It measured carbon dioxide in clean air. The first year's average was about 315 parts per million. The measurements have never stopped. By 2024 the reading had passed 420. Air trapped in old ice shows that the level was about 280 before 1750. So carbon dioxide has gone up by about half. How do we know the extra comes from fossil fuels? Carbon atoms come in slightly different weights. Carbon from ancient plants has its own mix of these weights. The air's carbon is shifting towards that mix, year by year.
 - e.g. The graph has a small wave each year. Carbon dioxide dips in the northern summer, when the great forests of the north are in leaf and taking it in, and rises again in winter.
 - e.g. The oxygen in the air is falling by a tiny, measured amount each year, as burning uses it up. The fall is far too small to affect breathing.
-- e.g. India measures greenhouse gases at stations of its own, for example at Hanle in Ladakh and at Cape Rama in Goa.
+- e.g. Indian scientists measure greenhouse gases at stations of their own, for example at Cape Rama in Goa.
 - **Roger Revelle and Hans Suess, ocean scientists in California, in 1957:** Before them, most scientists expected the sea to swallow nearly all the carbon dioxide people made. They showed that sea water takes it up only slowly. They wrote that people were carrying out a large experiment on the planet without having planned it. Keeling's measurements began the next year.
 ### Global warming: the Earth's average temperature has risen by a little over 1 degree Celsius · *defined*
 **Definition:** Global warming is the rise in the Earth's average surface temperature since the late 1800s. Climate change is the wider set of changes that come with it, in rain, ice, seas and seasons.
 
-More greenhouse gas makes the hole in the bucket smaller. So the temperature climbs towards a new balance. Measurements show this. Compared with the years 1850 to 1900, the Earth's average is now hotter by about 1.1 to 1.3 degrees Celsius. One degree sounds like nothing. You would not notice it in a room. But this is an average over the whole planet and the whole year. At the coldest point of the last ice age, ice two kilometres thick lay over Canada. Even then, the average was only about 5 degrees lower than before 1900. So one degree of the Earth's average is a large amount of heat. The land heats faster than the sea, and the far north heats fastest of all.
+More greenhouse gas makes the hole in the bucket smaller. So the temperature climbs towards a new balance. Measurements show this. Compared with the years 1850 to 1900, the Earth's average is now hotter by about 1.1 to 1.3 degrees Celsius. One degree sounds like nothing. You would not notice it in a room. But this is an average over the whole planet and the whole year. At the coldest point of the last ice age, ice two kilometres thick lay over Canada. Even then, the average was only about 5 to 6 degrees lower than before 1900. So one degree of the Earth's average is a large amount of heat. The land heats faster than the sea, and the far north heats fastest of all.
 - e.g. Your body at 37 degrees Celsius is well. At 38 you have a fever and feel it everywhere. A small change in an average can mean a big change in how a whole system works.
 - e.g. India's average temperature rose by about 0.7 degrees Celsius between 1901 and 2018, according to a report by India's Ministry of Earth Sciences in 2020.
 - e.g. More than nine-tenths of the extra heat has gone into the sea, which is why the air has not heated even more.
@@ -177,7 +177,7 @@ Hot air can hold more water vapour than cold air. That is why wet clothes dry fa
 **Definition:** A glacier is a large body of ice on land, formed from many years of packed snow, that flows slowly downhill under its own weight.
 
 High in the Himalaya, snow that falls in winter does not all melt in summer. It packs into ice and forms glaciers. In the dry months, their meltwater feeds streams that villages and rivers depend on. As the air heats, most Himalayan glaciers are losing more ice in summer than they gain in winter. For some years this gives more meltwater. Later, as the ice runs low, it gives less. The effect differs from river to river. The Indus gets a large part of its water from melting snow and ice. The Ganga in the plains gets most of its water from monsoon rain. In Ladakh, where rain is rare, farmers need water in April and May, before the high ice starts to melt.
-- e.g. The Gangotri glacier in Uttarakhand, where the Ganga begins, has melted back by well over a kilometre since surveyors first mapped its end in the 1800s.
+- e.g. The Gangotri glacier in Uttarakhand, where the Ganga begins, has melted back by about 1.7 kilometres since 1935, when surveyors first mapped its end carefully.
 - e.g. From 1987 the engineer Chewang Norphel built 'artificial glaciers' in Ladakh. He led winter stream water into shaded stone-walled steps, where it froze. It melted in spring, just when the fields needed it.
 - e.g. In 2013 the engineer Sonam Wangchuk and his students built the first ice stupa. It is a cone of ice made by spraying piped stream water into the freezing night air. A tall cone has little surface for its size, so it melts slowly.
 - **Glacier scientists who work in the Karakoram range, north-west of Ladakh:** Some glaciers there held steady or even grew for some decades, while most others in the Himalaya shrank. Scientists call this the Karakoram anomaly. They link it to winter snow from western winds, and they are still studying how long it will last.
@@ -189,7 +189,7 @@ Water swells a little when it gets hotter. The sea has taken in most of the extr
 - e.g. Float an ice cube in a tumbler of water and mark the level. When the cube has melted, the level has not moved. A floating piece of ice already pushes aside as much water as it will become.
 - e.g. In the Sundarbans, at the mouth of the Ganga and Brahmaputra, some low islands have lost land to the sea. Families have moved to higher islands. The ground there is also sinking, which adds to the rise.
 - e.g. Mangroves are trees who grow with their roots in salt water. Their tangled roots slow waves and hold mud in place, so the shore builds up.
-- **The economists Saudamini Das and Jeffrey Vincent, in a study published in 2009:** They compared villages in Odisha that were hit by the great cyclone of 1999. Villages with wider belts of mangrove between them and the sea lost fewer lives. Their study is one reason Odisha, Tamil Nadu and Kerala now replant mangroves.
+- **Researchers such as the economists Saudamini Das and Jeffrey Vincent, in a study published in 2009:** They compared hundreds of villages in one district of Odisha that were hit by the great cyclone of 1999. Villages with wider belts of mangrove between them and the sea lost fewer lives. Their study is part of the case for keeping and replanting mangroves, which many coastal states now do. They also found that the government's early warning saved more lives than the mangroves did.
 - **Scientists who study the Antarctic ice sheets:** The rise by the year 2100 is likely to be between about 30 centimetres and 1 metre. The wide range comes from two things nobody can yet state. One is how much greenhouse gas people will add. The other is how quickly the great ice sheets respond to heat.
 ### Farmers and fishers keep climate records of their own, in calendars, sayings and seeds · *defined*
 **Definition:** Traditional knowledge of climate is what farming and fishing communities have learnt about the timing of rain, wind and seasons in their own place. It is built over many generations.
@@ -199,7 +199,7 @@ A thermometer record in India goes back about 150 years. A farming calendar can 
 - e.g. Near Zaheerabad in Telangana, groups of women farmers in the Deccan Development Society keep their own banks of millet and pulse seeds. They pick the varieties that did well in poor rain and share them between villages.
 - e.g. Fishers on the Kerala coast watch for the chakara, a calm muddy patch of sea that forms near the shore in the monsoon and draws fish. They pass on where and when to look for it.
 - **The Tirukkural, chapter 2, 'The greatness of rain', by Tiruvalluvar, written in Tamil about 1,500 to 2,000 years ago:** Its ten couplets say that the world goes on only because rain falls, and that without water no order of life can last. The poet treats rain as the thing every other good depends on. That is very close to how a farmer, and a climate scientist, sees the monsoon.
-- **Varahamihira's Brihat Samhita, written in Ujjain in the 6th century CE:** Several chapters teach how to judge the coming rain from clouds, winds and the months before the monsoon, and how to measure rain in a vessel. Modern tests find that some of these signs work no better than chance. Others record real patterns.
+- **Varahamihira's Brihat Samhita, written in Ujjain in the 6th century CE:** Several chapters teach how to judge the coming rain from clouds, winds and the months before the monsoon, and how much rain to expect. Some of these signs may match real patterns, and others have never been tested.
 - **Scientists at agricultural universities who work with farmers:** A saying cannot give a number, and memories fade or shift. An instrument cannot say what a change did to a crop or a catch. Used together, the two kinds of record give a fuller picture than either alone.
 ### Who put the extra gas in the air, and who should do how much? People disagree, and the question is about fairness · *debated*
 **Definition:** Emissions are the greenhouse gases that people's activities put into the air. They are usually counted in tonnes of carbon dioxide per person per year.
@@ -214,24 +214,24 @@ The extra carbon dioxide did not come equally from everyone. On average, each pe
 **Definition:** Mitigation means cutting the greenhouse gases we add, or taking them back out of the air. Adaptation means changing how we live, build and farm so that the changes do less harm.
 
 The first job is to make the things we need without adding greenhouse gas. Electricity can come from sunlight, wind and falling water. Buses, trains and scooters can run on that electricity. Buildings can be shaped to stay cool. Forests and mangroves that take in carbon can be protected. The second job is to get ready. Some change has already happened, and further change is on the way, because carbon dioxide stays in the air for centuries. So cities plan for heat and heavy rain. Farmers choose seeds and sowing dates to suit the new pattern. Both jobs are under way in India. A family can help with either, in ways that fit its own life. But the largest changes are ones people make together.
-- e.g. Kochi's airport has run fully on its own solar panels since 2015. It was the first airport in the world to do so.
+- e.g. Kochi's airport has made as much solar power as it uses since 2015, and says it was the first airport in the world to do so. It sends spare power to the grid by day and takes power back at night.
 - e.g. Electricity from solar panels now costs about one-tenth of what it cost in 2010. India has set a goal of 500 gigawatts of power from sources other than fossil fuels by 2030.
-- e.g. After a very hot summer in 2010, Ahmedabad made South Asia's first Heat Action Plan in 2013. It gives early warnings, opens drinking-water points, and paints tin and concrete roofs white to bounce sunlight away.
+- e.g. After a very hot summer in 2010, Ahmedabad made South Asia's first Heat Action Plan in 2013. It gives early warnings and opens drinking-water points, and later versions added white 'cool roofs' to bounce sunlight away.
 - e.g. Old houses in Kerala, Tamil Nadu and Rajasthan stay cool with thick walls, courtyards, verandahs and sloping tiled roofs. Architects are using these ideas again.
 - **Engineers and energy planners who favour nuclear power, and those who oppose it:** A nuclear power station makes steady electricity day and night without adding carbon dioxide. Supporters say sun and wind alone cannot run a country's factories. Opponents point to the cost, the long building time and the waste that must be guarded for thousands of years. Countries have chosen differently.
 - **Forest scientists, on planting trees:** Growing trees take carbon out of the air, and old forests hold a great deal. But the world does not have enough spare land for trees to take up all that is being added. Planting one kind of tree in the wrong place, such as on a natural grassland, can harm the beings who live there. So they see trees as one help among many.
 ### Countries have repaired damage to the air before: the ozone layer is healing · *defined*
 **Definition:** The ozone layer is a layer of ozone gas high in the air that takes in most of the Sun's harmful ultraviolet light. The Montreal Protocol of 1987 is the agreement by which countries stopped making the gases that were destroying it.
 
-High above us is a layer of a gas called ozone. It soaks up ultraviolet light from the Sun that would burn skin and harm leaves. In 1974, the chemists Mario Molina and Sherwood Rowland warned that gases used in fridges and spray cans would drift up and break the ozone down. In 1985, scientists in Antarctica found a large thin patch in the layer, which came to be called the ozone hole. Two years later, countries signed the Montreal Protocol. In time every country in the world joined it. Factories switched to other gases. The ozone layer is now slowly recovering, and is expected to be back to its old state around the 2060s. This was a different problem from global warming. But it shows that the world can act together on the air, and that the air responds.
+High above us is a layer of a gas called ozone. It soaks up ultraviolet light from the Sun that would burn skin and harm leaves. In 1974, the chemists Mario Molina and Sherwood Rowland warned that gases used in fridges and spray cans would drift up and break the ozone down. In 1985, scientists in Antarctica found a large thin patch in the layer, which came to be called the ozone hole. Two years later, countries signed the Montreal Protocol. In time every country in the world joined it. Factories switched to other gases. The ozone layer is now slowly recovering. Over most of the world it is expected to be back to its 1980 state around 2040, and over Antarctica around the 2060s. This was a different problem from global warming. But it shows that the world can act together on the air, and that the air responds.
 - e.g. The ozone hole and global warming are often mixed up. The ozone hole lets in more ultraviolet light. Global warming is about infrared being slowed on its way out.
 - e.g. Many of the gases that harmed ozone were strong greenhouse gases as well. So banning them also avoided some heating.
 - **People who study how the climate talks work:** The ozone problem was easier. A few factories made the harmful gases, and other gases could replace them at small cost. Fossil fuels run almost everything. So the same kind of agreement is much harder to reach and to keep, though the ozone treaty shows it is possible.
 ### How hot the Earth gets is not fixed: each bit of gas kept out of the air means less heating · *defined*
 **Definition:** The Paris Agreement of 2015 is a promise by almost every country. They agreed to hold the rise in the Earth's average temperature well below 2 degrees Celsius. They also agreed to try for 1.5.
 
-The bucket picture gives one more piece of news. The water level depends on the size of the hole, and people decide that. So the future temperature is not one number waiting for us. It depends on choices that have not been made yet. Around 2010, studies of the path the world was on pointed to about 4 degrees of heating by the year 2100. With the laws and plans now in place, the same kind of study points to between 2.5 and 3 degrees. That is still more than the Paris goal. But the number has moved, because people acted. No single line divides safe from unsafe. Each tenth of a degree avoided means less heat, gentler floods and a larger amount of ice kept.
-- e.g. If the world stopped adding carbon dioxide, the temperature would stop rising within a few decades. It would not go on climbing for centuries, as people once feared.
+The bucket picture gives one more piece of news. The water level depends on the size of the hole, and people decide that. So the future temperature is not one number waiting for us. It depends on choices that have not been made yet. Around 2010, studies of the path the world was on pointed to about 4 degrees of heating by the year 2100. With the laws and plans now in place, the same kind of study points to about 2.5 to 3 degrees, depending on which promises are counted. That is still more than the Paris goal. But the number has moved, because people acted. No single line divides safe from unsafe. Each tenth of a degree avoided means less heat, gentler floods and a larger amount of ice kept.
+- e.g. If the world stopped adding carbon dioxide, the temperature would stop rising within a few decades. Most studies find that it would not go on climbing for centuries, as people once feared.
 - e.g. The carbon dioxide already added would stay for a very long time. So the temperature would level off, and it would come down only slowly.
 - **Scientists who work out future paths, such as the group called Climate Action Tracker:** They add up every country's laws and promises and run them through climate models. Their estimates come with a wide range, because nobody can know which promises will be kept or exactly how sensitive the climate is.
 - **Young campaigners and many scientists from island countries:** They say that 2.5 degrees is far too much for low islands and for coral reefs. They say that progress so far is too slow to celebrate. For them the 1.5 degree goal is a matter of keeping their homes.
@@ -262,7 +262,7 @@ The bucket picture gives one more piece of news. The water level depends on the 
 ## Roots
 You have tested what a blanket does and learnt how a few gases set the temperature of the Earth. Now we ask what this tells us about ourselves, about life and about the world.
 
-**Deep truth.** In the Ice Under a Blanket test, the wrapped ice cube stayed frozen longest. Your hand in the same cloth got hotter. The cloth made no heat and no cold. It only slowed the heat that was passing through. The greenhouse gases make no heat either, yet a few parts of them in ten thousand set the temperature of a whole planet.  
+**Deep truth.** In the Ice Under a Blanket test, the wrapped ice cube should stay frozen longest. Your hand in the same cloth should get hotter. The cloth makes no heat and no cold. It only slows the heat that passes through. The greenhouse gases make no heat either, yet a few parts of them in ten thousand set the temperature of a whole planet.  
 *Habit it breaks:* We call a blanket 'warm' and say that carbon dioxide 'heats' the Earth, as if the heat were inside the cloth or the gas. That way of speaking hides the real cause, which is a change in how fast heat passes from one thing to another. It also makes us think a thing must be large or powerful to matter.  
 *Evidence:* The bare ice cube should melt first, and the cube under three layers of cloth last. A hand under the same three layers feels hotter within a minute. One cloth gave two opposite results, so the cloth cannot be a source of heat.
 
@@ -278,7 +278,7 @@ This lesson began with a sock and ended with a planet, and the same thing was tr
 - Science (settled): The oxygen in the air was made by living beings. The first were cyanobacteria in the sea, more than two billion years ago. The carbon in living bodies is drawn from the air.
 - Science (debated): James Lovelock and Lynn Margulis proposed that life as a whole keeps the Earth's climate within a range fit for life. That life strongly shapes the air is accepted. That it does so as one self-regulating system is still argued.
 - Other view, Many physicists and chemists who hold a physicalist view: The climate is physics and chemistry: light, molecules and the counting of energy. It needs no talk of oneness to be understood or to be acted on. On this view, 'interbeing' is a lovely way of describing the carbon cycle and adds nothing to it. A person can care for the air simply because other beings will suffer if they do not.
-- Practice, One breath, followed all the way (3 min): Sit comfortably and hold one palm a little in front of your mouth. Breathe out slowly onto your palm. Feel that the breath is hot and damp. That breath carries carbon dioxide. The carbon in that breath came from your last meal. Before that the carbon was in a plant, and before that in the air. Now breathe in. This air has oxygen that a leaf or a tiny sea being gave out. Take three more slow breaths. With each one, quietly follow where the breath came from and where it goes next.
+- Practice, One breath, followed all the way (3 min): Sit comfortably and hold one palm a little in front of your mouth. Breathe out slowly onto your palm. Feel that the breath is warm and damp. That breath carries carbon dioxide. The carbon in that breath came from food you ate. Before that the carbon was in a plant, and before that in the air. Now breathe in. This air has oxygen that a leaf or a tiny sea being gave out. Take three more slow breaths. With each one, quietly follow where the breath came from and where it goes next.
 - Ask: The cloth made no heat, and yet your hand got hotter under it. Where else in your day does something small change a result without supplying anything?
 - Ask: If the carbon in your body was in the air last year and will be in the air again, where does 'you' begin and end?
 - Ask: Living beings made the air, and the air keeps living beings alive. Which one came first, or is that the wrong question?
@@ -353,7 +353,7 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
 ### g1 · The Gate Game: a team game about two jobs, cutting air and getting ready (25 min)
 - **rules:** This game is cooperative. All players win together or lose together, and everyone may talk about every move.; The air counter shows how much heat-catching gas is in the air. When it is higher, every event does more harm.; Start with the air counter on 4 and the harm track on 0. Each player holds 3 action cards.; Turn over the top event card. Say its base harm out loud.; Go round the table, one card each, until 4 action cards have been played this round. With 2 players, each plays 2. With 3 players, the first player also plays a second card. With 4 players, each plays 1. Begin the next round with the next player.; A Cut card moves the air counter down 1. The counter never goes below 0.; A Ready card takes away 1 harm from this event. Each Ready card played this round counts.; After each card, draw back up to 3 cards. When the draw pile is empty, shuffle the discards to make a new pile.; When 4 cards have been played, work out the harm for this event. Harm is the base harm, plus the extra harm from the air table, minus the Ready cards played. Harm is never below 0. Move the harm track up by that amount.; Then the world adds more heat-catching gases: move the air counter up 1. The counter never goes above 10.; If the harm track reaches 11 or more, the town has too much harm and the game ends. Everyone loses.; If you finish all ten events with harm 10 or less, everyone wins.; To make it harder, start the air counter on 5. To make it easier, start it on 3.
 - **Printable cards: 10 event cards (base harm is on the card):** A heatwave hits a big city. Base harm 3.; A burst of monsoon rain floods a low street. Base harm 2.; A cyclone comes in from the sea. Base harm 4.; The rains come late and the seedlings dry. Base harm 3.; A lake of glacier water rises in the hills. Base harm 2.; A hot night passes with no cooling. Base harm 3.; A river floods the fields. Base harm 4.; A village water tank runs low in spring. Base harm 2.; A sea storm eats a stretch of beach. Base harm 3.; A very hot summer dries a pond. Base harm 3.
-- **Printable cards: 12 Cut cards:** Cut: a bus route switches to electric buses. Move the air counter down 1.; Cut: solar panels go on every school roof. Move the air counter down 1.; Cut: a power plant swaps coal for wind power. Move the air counter down 1.; Cut: street lights change to low-power lamps. Move the air counter down 1.; Cut: a leaking cooking-gas pipe is mended. Move the air counter down 1.; Cut: a rubbish heap's methane is collected and used. Move the air counter down 1.; Cut: a railway line is electrified. Move the air counter down 1.; Cut: a village shares a clean cooking stove. Move the air counter down 1.; Cut: a forest is saved from clearing. Move the air counter down 1.; Cut: a factory runs on its own solar panels. Move the air counter down 1.; Cut: a bus stand is built so that more people walk or cycle. Move the air counter down 1.; Cut: a farm pond stops its paddy field bubbling methane by drying the field in mid-season. Move the air counter down 1.
+- **Printable cards: 12 Cut cards:** Cut: a bus route switches to electric buses. Move the air counter down 1.; Cut: solar panels go on every school roof. Move the air counter down 1.; Cut: a power plant swaps coal for wind power. Move the air counter down 1.; Cut: street lights change to low-power lamps. Move the air counter down 1.; Cut: a leaking cooking-gas pipe is mended. Move the air counter down 1.; Cut: a rubbish heap's methane is collected and used. Move the air counter down 1.; Cut: a railway line is electrified. Move the air counter down 1.; Cut: a village shares a clean cooking stove. Move the air counter down 1.; Cut: a forest is saved from clearing. Move the air counter down 1.; Cut: a factory runs on its own solar panels. Move the air counter down 1.; Cut: a bus stand is built so that more people walk or cycle. Move the air counter down 1.; Cut: a paddy field is drained for a few days in mid-season, so it gives off less methane. Move the air counter down 1.
 - **Printable cards: 12 Ready cards:** Ready: a heat warning goes out by phone. Take away 1 harm from this event.; Ready: roofs are painted white. Take away 1 harm from this event.; Ready: a belt of mangrove is planted. Take away 1 harm from this event.; Ready: a new drain carries heavy rain away. Take away 1 harm from this event.; Ready: an ice stupa stores winter water. Take away 1 harm from this event.; Ready: a seed bank hands out millet seed. Take away 1 harm from this event.; Ready: houses are raised on tall bases. Take away 1 harm from this event.; Ready: free drinking-water points open. Take away 1 harm from this event.; Ready: a school becomes a flood shelter. Take away 1 harm from this event.; Ready: a recharge pit lets rain soak into the ground. Take away 1 harm from this event.; Ready: a bus stop gets shade and a water pot. Take away 1 harm from this event.; Ready: a weather radio warns every fishing boat. Take away 1 harm from this event.
 - **Printable sheet: Air extra table:** Air 0, 1 or 2: no extra harm.; Air 3, 4 or 5: 1 extra harm.; Air 6, 7 or 8: 2 extra harm.; Air 9 or 10: 3 extra harm.
 - **g1s1 (5 min)**  
@@ -363,19 +363,19 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
   - Note: Read the rules once together. Encourage the child to lead the team's talk.
 - **g1s2 (8 min)**  
   *Parent does:* Play the first four events. Turn over an event. Play four action cards. Work out the harm. Move the air up 1. Keep the talk open. Let the child say why each card was chosen.  
-  *Parent says:* What is the harm worth this round? Which card did we need most? Is the air strip going up too fast?  
+  *Parent says:* What is the harm worth this round? Which card did we need most? Is the air counter going up too fast?  
   *Child mode:* Play four events. After each, say what the team's cards did.
-  - Ask: Why did the town need Cut cards, if Ready cards take harm away at once? (good: Cut cards slow the air strip, so later events have less extra harm.; Ready cards help now, and Cut cards help for all the later events too.)
+  - Ask: Why did the town need Cut cards, if Ready cards take harm away at once? (good: Cut cards slow the air counter, so later events have less extra harm.; Ready cards help now, and Cut cards help for all the later events too.)
   - Note: Do the harm sum aloud and slowly: base, plus extra from the air table, minus Ready cards.
 - **g1s3 (8 min)**  
   *Parent does:* Play events 5 to 10. If the harm track reaches 11 at any time, stop and talk about what the team would change. If you finish, count the harm on the track.  
-  *Parent says:* How is the air strip now? How much harm is left to spare? What should we play next?  
-  *Child mode:* Play the last six events. Watch the air strip and the harm track.
+  *Parent says:* How is the air counter now? How much harm is left to spare? What should we play next?  
+  *Child mode:* Play the last six events. Watch the air counter and the harm track.
 - **g1s4 (4 min)**  
   *Parent does:* Talk. Did you win or lose? Which job did you play more? What changes if the whole team starts the game with the air on 5 instead of 4?  
   *Parent says:* Cut cards help later. Ready cards help now. Which of the two does a real town need more? Who should decide?  
   *Child mode:* Did the team win? Which job did you use more? What would you change next time?
-  - Note: There is no one right mix of cards. The game shows that both jobs matter, and that the air strip rises each round unless people cut.
+  - Note: There is no one right mix of cards. The game shows that both jobs matter, and that the air counter rises each round unless people cut.
   - Think: Where in your own town would a Cut card, and where would a Ready card, make the biggest difference?
 
 ## Experiments
@@ -439,7 +439,7 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
   *Parent does:* Float three ice cubes in tub A, next to the glass. Stand three ice cubes on the base of the glass in tub B. Then mark the water level on the outside of both tubs with a pen or tape, and write the time.  
   *Parent says:* Before we wait, guess. Will the water in either tub go up when the ice melts? Why do you think so?  
   *Child mode:* Float three cubes in A. Put three cubes on the glass in B. Mark both water levels.
-  - Note: Mark the level after the ice is in place. That way the mark already includes the room that floating ice takes up.
+  - Note: Mark the level after the ice is in place. That way the mark already includes the room that floating ice takes up. No freezer? Ask a neighbour or a juice stall for a few ice cubes, carry them in a closed steel box and start at once.
 - **e2s3 (20 min)**  
   *Parent does:* Leave both tubs in a shady place for about 30 minutes in all, away from a fan. Meanwhile ask your child to draw what is happening to the ice in each tub.  
   *Parent says:* In tub B, where does the melt water go? In tub A, where was the ice already?  
@@ -451,7 +451,7 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
   *Parent says:* Which tub went up? By how much? Is this what you guessed?  
   *Child mode:* Measure the gap between each mark and the new level.
   - Ask: Why did the water not rise when the floating ice melted? (good: The floating ice already pushed aside as much water as its own melted water.; A good answer says that the ice was already making room for its own water.)
-  - Note: Tub B should rise by about half a centimetre to a centimetre. Tub A should show no change, or a change of a millimetre or two from small errors in marking.
+  - Note: In tubs about 10 centimetres wide, tub B should rise by about half a centimetre to a centimetre. Tub A should show no change, or a change of a millimetre or two from small errors in marking.
 - **e2s5 (4 min)**  
   *Parent does:* Write what I think, what I saw and why. Then say what the test cannot show. The sea is much larger than a tub, and sea water is salty. The test shows the idea, not the exact size of sea level rise.  
   *Parent says:* Melting sea ice floats. Melting glaciers on land do not. Which one raises the sea?  
@@ -488,7 +488,7 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
   *Parent does:* Take six cubes from one tray at the same time. Ask your child to guess which plate keeps its ice longer, and why.  
   *Parent says:* Same ice, same plates, same place. Only the shape of the ice changes. Which plate do you think keeps its ice longer?  
   *Child mode:* Guess which plate keeps its ice longer. Say why.
-  - Note: Do not correct the guess. Write it down.
+  - Note: Do not correct the guess. Write it down. No freezer? Ask a neighbour or a juice stall for six cubes, carry them in a closed steel box and start at once.
 - **a2s2 (4 min)**  
   *Parent does:* Pile three cubes touching on plate A. Put three cubes on plate B with a finger-width of space between them. Place both in the shade and write the time.  
   *Parent says:* On which plate do more faces of the ice touch the air?  
@@ -546,15 +546,15 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
 
 ## Challenges
 ### ch1 · A cold box without electricity: keep one ice cube hard for an hour (40 min)
-- **problem:** Keep one freezer ice cube as hard and large as possible for 60 minutes. Use a room with no fan, no freezer and no other ice.
+- **problem:** Keep one freezer ice cube as hard and large as possible for 60 minutes. Use a shady room with no fan and no other ice.
 - **your turn:** Design the cold box you think is best and explain, with your results, why it works. There is more than one good answer, and your answer might use something nobody has tried.
 - **constraints:** Start with one ice cube of about the same size each time.; Use only things from home, with no electricity and no other ice.; The box must be closed for the whole hour.; The cube must stay in the shade, in a room that is not air-conditioned.; Compare by the amount of ice left and the spoonfuls of melt water after 60 minutes.
 - **general:** Line a steel pot with several layers of cloth or newspaper and keep the lid shut, because trapped still air slows heat well.; Wrap the box with a thick woollen shawl or a quilt.; Stand the box on a thick folded cloth, so that heat cannot come in from the floor.
 - **creative:** Pack the ice in sawdust or rice husk inside a pot, because the many small pockets of air in them slow heat.; Nest one box inside a bigger box, with cloth between them.; Reflect the heat away with a shiny layer of foil outside the cloth.
 - **ch1s1 (6 min)**  
-  *Parent does:* First, time a bare cube in the same shady room for 20 minutes. See how fast it melts with no help. Count the spoonfuls of melt water.  
+  *Parent does:* First, see how fast a bare cube melts. Put one on a plate in the same shady room and watch it for 5 minutes. When you close your box in step 2, put a second bare cube on a plate beside it. Both stay for the full 60 minutes.  
   *Parent says:* Before we build, how fast does an ice cube melt with nothing round it? What do you think a good cold box will do?  
-  *Child mode:* Put a cube on a plate in the shade. Count the melt water after 20 minutes.
+  *Child mode:* Put a cube on a plate in the shade and watch it for 5 minutes. Put a second bare cube beside your box when you close it.
   - Note: This is the baseline. It gives your child something to beat.
 - **ch1s2 (12 min)**  
   *Parent does:* Make your cold box. Line a steel pot or box with a thick layer of cloth, newspaper or wool. Put in one cube. Close the lid and tie cloth round the outside. Write what you chose and why.  
@@ -570,10 +570,10 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
   *Parent does:* Open the box. Look at the ice. Count the spoonfuls of melt water. Compare it with the bare cube. Write down what you would change.  
   *Parent says:* How much ice is left? Is that more than the bare cube? What would you change to keep more?  
   *Child mode:* Open the box. Count the water. Compare with the bare cube.
-  - Note: Many boxes will keep ice noticeably longer than a bare cube. If yours does not, check for gaps at the lid.
+  - Note: Many boxes will keep ice noticeably longer than a bare cube. If yours does not, check for gaps at the lid. No freezer? Use two steel tumblers of chilled drinking water, one in the box and one bare, and compare how cold they feel after an hour.
   - Think: If you could carry medicine for a village for a whole day, what would your box need?
 - **ch1s5 (8 min)**  
-  *Parent does:* Make the box better, using what you learned. Change one thing only, such as adding a layer, and test again with a new cube for 30 minutes.  
+  *Parent does:* Make the box better, using what you learned. Change one thing only, such as adding a layer, and test again with a new cube for 60 minutes, with a bare cube beside it.  
   *Parent says:* What single change might help most? How will you test if it helped?  
   *Child mode:* Change one thing. Test again with a new cube.
 
@@ -642,7 +642,7 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
 12. (count) The sea rises 4 millimetres a year. At that steady rate, how many years for a rise of 10 centimetres?  
    **Answer:** 25. *Why:* 10 centimetres is 100 millimetres, and 100 ÷ 4 = 25 years. The real rate may change, so it is an estimate.
 13. (truefalse) If the world stopped adding carbon dioxide, the temperature would stop rising within a few decades.  
-   **Answer:** True. *Why:* True, according to present studies. The gas added already stays in the air for a very long time, so the temperature would level off and come down only slowly.
+   **Answer:** True. *Why:* True, according to the best present estimates, though some studies allow a little more warming or cooling afterwards. The gas added already stays in the air for a very long time, so the temperature would level off and come down only slowly.
 14. (mcq) Why do scientists give climate sensitivity as a range, 2.5 to 4 degrees, and not one number?  
    Options: They have not measured the temperature / Knock-on changes such as clouds are not yet well known / They disagree that carbon dioxide warms the Earth / A range is easier to say  
    **Answer:** Knock-on changes such as clouds are not yet well known. *Why:* All agree on the direction. The size depends on feedbacks such as clouds, which are hard to measure. A range says honestly what is known.
@@ -755,7 +755,7 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
 - You wrapped one hand in cloth and it got hotter. Where did the heat come from?
 - If you were the officer in charge of a village's water, which would you ask the oldest farmer: when the rain started, or how much fell?
 - The air is mostly nitrogen and oxygen, and carbon dioxide is only 4 parts in 10,000. What other small things in your day have large effects?
-- Who in your family or street remembers a different kind of summer or monsoon? What would you ask them?
+- Who in your street, school or town remembers a different kind of summer or monsoon? What would you ask them?
 - Which of the two jobs, cutting gas or getting ready, do you think your town needs more? Why?
 - If you could ask Eunice Foote one question, what would it be?
 - A tall ice cone lasts longer than a flat sheet. Where else have you seen a shape that saves heat or cold?
@@ -765,10 +765,10 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
 - Why did the girl put her ice cube in a sock? *She wanted to see if it would get cold feet!*
 - Why did the thermometer-maker get the job so easily? *She had a lot of degrees.*
 - What do you call a tall cone of ice that saves a whole village's spring water? *Stupa-ndous!*
-- Which game does a carbon atom play all day? *Pass the parcel: air, leaf, cow, you, air again.*
+- Which party game is the carbon cycle like? *Pass the parcel: air, leaf, cow, you, air again.*
 - Why do ragi farmers sleep well in a dry spell? *Their seed bank earns plenty of interest.*
 - Why are mangrove trees the best lifeguards on the coast? *They stand in the water all day and never leave the beach.*
-- Why did the rain gauge go to school? *To learn how to measure up.*
+- What did the teacher say about the neat marks on the rain gauge? *They really measure up!*
 - What is the coolest kind of roof in the city? *A white one. It always shows its bright side.*
 
 ## Connected maths
@@ -789,7 +789,7 @@ What the Ice Remembers (sci.weather.L5): Topic-level song
 - [Rubber bands, a small bag](https://www.amazon.in/s?k=rubber+bands) (tool): To hold the cloth on each katori. Used in e1, ch1. Approximately ₹20 to ₹40. Instead, tie with string or a strip of cloth.
 - [A digital fever thermometer](https://www.amazon.in/s?k=digital+thermometer) (tool): Optional. To read hand temperature in the cloth test and the room temperature in the drying diary. Used in e1, p1. Approximately ₹150 to ₹300. Without it, compare by touch against the cheek.
 - [A 30 centimetre ruler](https://www.amazon.in/s?k=ruler+30+cm) (tool): To measure the water level in the floating-ice test. Used in e2. Approximately ₹10 to ₹30. Instead, mark a strip of paper in millimetres from a tape.
-- [Printing the game and worksheet pages on A4 paper](any stationery or print shop) (printing): For the Gate Game cards, the gas strip and the worksheets. Used in g1. Approximately ₹2 to ₹5 a page. Instead, copy the cards by hand on small pieces of paper.
+- [Printing the game and worksheet pages on A4 paper](any stationery or print shop) (printing): For the Gate Game cards, the air table and the worksheets. Used in g1. Approximately ₹2 to ₹5 a page. Instead, copy the cards by hand on small pieces of paper.
 - [A handful of sawdust or rice husk](any carpenter's shop or rice mill) (material): For the cold box challenge, as one choice of filling. Used in ch1. Often free from a carpenter's shop. Instead, use shredded newspaper.
 
 ## Warm-up
