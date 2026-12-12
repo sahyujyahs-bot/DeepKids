@@ -1,0 +1,1669 @@
+{
+ "unit": "sci.motion.physics-of-sport.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Gravity",
+     "meaning": "The pull of the Earth, which takes about 10 metres per second off a ball's upward speed every second.",
+     "example": "A ball you drop falls to the floor at an ever faster speed.",
+     "art": "A simple labelled drawing for this word: A ball you drop falls to the floor at an ever faster speed."
+    },
+    {
+     "term": "Range",
+     "meaning": "How far a thrown thing travels along the ground before it lands.",
+     "example": "A throw with a range of 6 metres lands 6 metres from the thrower.",
+     "art": "A simple labelled drawing for this word: A throw with a range of 6 metres lands 6 metres from the thrower."
+    },
+    {
+     "term": "Degree",
+     "meaning": "The unit for an angle, where a right angle is 90 degrees and half of it is 45 degrees.",
+     "example": "Open a book half way to a corner and the angle is about 45 degrees.",
+     "art": "A simple labelled drawing for this word: Open a book half way to a corner and the angle is about 45 degrees."
+    },
+    {
+     "term": "Release angle",
+     "meaning": "The angle above the ground at which a ball or javelin leaves the hand.",
+     "example": "A flat throw has a small release angle, and a high lob has a large one.",
+     "art": "A simple labelled drawing for this word: A flat throw has a small release angle, and a high lob has a large one."
+    },
+    {
+     "term": "Protractor",
+     "meaning": "A half-circle ruler with degrees marked on it, used for drawing and measuring angles.",
+     "example": "A school protractor measures the angle at the corner of a set square.",
+     "art": "A simple labelled drawing for this word: A school protractor measures the angle at the corner of a set square."
+    },
+    {
+     "term": "Sum",
+     "meaning": "A calculation that gives an answer from numbers, such as the sum for how far a throw goes.",
+     "example": "A sum says a ball with no air goes farthest at 45 degrees.",
+     "art": "A simple labelled drawing for this word: A sum says a ball with no air goes farthest at 45 degrees."
+    },
+    {
+     "term": "Air resistance",
+     "meaning": "The push of the air against a thing moving through it, which slows light things much more than heavy ones.",
+     "example": "A crumpled newspaper ball is slowed by the air much more than a stone.",
+     "art": "A simple labelled drawing for this word: A crumpled newspaper ball is slowed by the air much more than a stone."
+    },
+    {
+     "term": "Parabola",
+     "meaning": "The smooth curved path of a thrown ball when the air hardly slows it.",
+     "example": "The path of a water jet from a garden hose is nearly a parabola.",
+     "art": "A simple labelled drawing for this word: The path of a water jet from a garden hose is nearly a parabola."
+    },
+    {
+     "term": "Balance point",
+     "meaning": "The point where a thing balances, which moves in a smooth curve when the thing is thrown.",
+     "example": "A spinning ladle that you toss has a balance point that traces a smooth curve.",
+     "art": "A simple labelled drawing for this word: A spinning ladle that you toss has a balance point that traces a smooth curve."
+    },
+    {
+     "term": "Take-off angle",
+     "meaning": "The angle above the ground at which a jumper leaves the ground.",
+     "example": "A long jumper takes off at only about 20 degrees, because she must keep her running speed.",
+     "art": "A jumper's path as a curve, with a small angle marked at the board."
+    },
+    {
+     "term": "Javelin",
+     "meaning": "A long, light spear that athletes throw as far as they can.",
+     "example": "A javelin thrower releases the spear at a low angle.",
+     "art": "A simple labelled drawing for this word: A javelin thrower releases the spear at a low angle."
+    },
+    {
+     "term": "Seam",
+     "meaning": "The raised row of stitches that runs round the middle of a cricket ball.",
+     "example": "A bowler holds the seam upright so that the ball swings.",
+     "art": "A simple labelled drawing for this word: A bowler holds the seam upright so that the ball swings."
+    },
+    {
+     "term": "Swing",
+     "meaning": "A curve in the air from a fast bowler's ball, caused by the seam and one side being shinier.",
+     "example": "An outswinger bends away from a right-handed batter.",
+     "art": "A simple labelled drawing for this word: An outswinger bends away from a right-handed batter."
+    },
+    {
+     "term": "Reverse swing",
+     "meaning": "A swing the opposite way, with an old rough ball bowled very fast, which scientists still discuss.",
+     "example": "An old red ball can swing the other way when it is bowled very fast.",
+     "art": "A simple labelled drawing for this word: An old red ball can swing the other way when it is bowled very fast."
+    },
+    {
+     "term": "Drift",
+     "meaning": "A curve in the air from a spinning ball, caused by the spin.",
+     "example": "A leg-spinner's ball drifts through the air before it lands.",
+     "art": "A simple labelled drawing for this word: A leg-spinner's ball drifts through the air before it lands."
+    },
+    {
+     "term": "Turn",
+     "meaning": "A change of direction when a spinning ball grips the pitch at the bounce.",
+     "example": "A spinner's ball turns sharply on a dry, rough pitch.",
+     "art": "A simple labelled drawing for this word: A spinner's ball turns sharply on a dry, rough pitch."
+    },
+    {
+     "term": "Spin",
+     "meaning": "Turning round and round while moving.",
+     "example": "A cricket ball can spin about 25 to 30 times each second.",
+     "art": "A simple labelled drawing for this word: A cricket ball can spin about 25 to 30 times each second."
+    },
+    {
+     "term": "Pitch",
+     "meaning": "The strip of ground in the middle of a cricket field where the bowler bowls.",
+     "example": "The ball bounces on the pitch before it reaches the batter.",
+     "art": "A simple labelled drawing for this word: The ball bounces on the pitch before it reaches the batter."
+    },
+    {
+     "term": "Humid",
+     "meaning": "Full of a lot of water vapour, so the air feels damp and heavy.",
+     "example": "A cloudy, humid morning is when bowlers say the ball swings more, though tests have not shown it.",
+     "art": "A grey sky over a cricket ground with drops on the grass."
+    },
+    {
+     "term": "Wind tunnel",
+     "meaning": "A tunnel where air is blown past a ball or a model, so that scientists can study how air acts on it.",
+     "example": "Tests of damp air in wind tunnels showed no clear change in swing.",
+     "art": "A ball held in a long tunnel with arrows showing air flowing past."
+    },
+    {
+     "term": "Friction",
+     "meaning": "The rubbing push between two surfaces that touch, which slows sliding and also gives grip.",
+     "example": "A chappal grips a dry floor but slides on a wet one.",
+     "art": "A simple labelled drawing for this word: A chappal grips a dry floor but slides on a wet one."
+    },
+    {
+     "term": "Force",
+     "meaning": "A push or a pull.",
+     "example": "A kite string pulls the kite with a force.",
+     "art": "A simple labelled drawing for this word: A kite string pulls the kite with a force."
+    },
+    {
+     "term": "Newton",
+     "meaning": "The unit in which a force is counted, where a guava of 100 grams presses on your palm with about 1 newton.",
+     "example": "The pull of a kite string might be about 2 newtons.",
+     "art": "A simple labelled drawing for this word: The pull of a kite string might be about 2 newtons."
+    },
+    {
+     "term": "Grip number",
+     "meaning": "The push needed to make a thing slide, divided by its weight, which says how strong the grip between two surfaces is.",
+     "example": "Rubber on a dry floor has a grip number of about 0.9.",
+     "art": "A simple labelled drawing for this word: Rubber on a dry floor has a grip number of about 0.9."
+    },
+    {
+     "term": "Spikes",
+     "meaning": "Small metal points in a runner's shoe that dig into a track and stop the shoe sliding.",
+     "example": "A sprinter's spikes dig into the track at the start.",
+     "art": "A simple labelled drawing for this word: A sprinter's spikes dig into the track at the start."
+    },
+    {
+     "term": "Radius",
+     "meaning": "The distance from the centre of a circle to its edge, so a smaller radius means a tighter bend.",
+     "example": "A runner at 6 metres per second can hold a bend of radius about 4.6 metres.",
+     "art": "A curved track with a line from its centre to its edge."
+    },
+    {
+     "term": "Energy",
+     "meaning": "A number that physicists work out for a situation and that stays the same as things change. Science has no final definition of what energy is underneath the number.",
+     "example": "A ball thrown upwards turns movement energy into height energy and back again.",
+     "art": "A simple labelled drawing for this word: A ball thrown upwards turns movement energy into height energy and back again."
+    },
+    {
+     "term": "Lift",
+     "meaning": "The upward push of the wind on a kite.",
+     "example": "A kite rises when the wind's lift is greater than its weight.",
+     "art": "A simple labelled drawing for this word: A kite rises when the wind's lift is greater than its weight."
+    },
+    {
+     "term": "Manja",
+     "meaning": "Kite string coated with glass or made of nylon, which cuts birds and people.",
+     "example": "Manja was banned across India in 2017 CE, and plain cotton thread is the safe kind.",
+     "art": "A tangle of thread with a bird caught in it and a red cross over it."
+    },
+    {
+     "term": "Stance",
+     "meaning": "How a player stands, with the feet apart and the knees bent, and the body low or high.",
+     "example": "A kabaddi defender crouches in a wide stance.",
+     "art": "A simple labelled drawing for this word: A kabaddi defender crouches in a wide stance."
+    },
+    {
+     "term": "Base",
+     "meaning": "The area on the ground under a body's feet, beyond which the body tips over if its balance point moves.",
+     "example": "A kabaddi defender plants her feet wide apart to make her base large.",
+     "art": "A person from above with a shape drawn round both feet."
+    },
+    {
+     "term": "Weight class",
+     "meaning": "A group in a sport such as boxing or wrestling for people of similar weight, so that they meet fairly.",
+     "example": "Mary Kom boxed in a light weight class.",
+     "art": "A simple labelled drawing for this word: Mary Kom boxed in a light weight class."
+    },
+    {
+     "term": "Fair test",
+     "meaning": "A test in which one thing is changed and everything else is kept the same.",
+     "example": "Throw the same ball with the same effort and change only the angle.",
+     "art": "A simple labelled drawing for this word: Throw the same ball with the same effort and change only the angle."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments",
+   "value": [
+    {
+     "id": "e1",
+     "title": "The Throw Test: which angle goes farthest?",
+     "mins": 35,
+     "days": 1,
+     "question": "A ball is thrown as hard as feels comfortable at 30, 45 and 60 degrees. Which angle goes farthest, and is it the 45 degrees that the sum says?",
+     "predict": "Before throwing, guess which angle will go farthest and which will go the shortest. Say why you think so.",
+     "fair_test": "The same paper ball, the same thrower, the same effort and the same throwing line are used every time. Only the angle changes. Five balls are thrown at each angle, because one throw can be a fluke, and the middle value of the five is used.",
+     "results_table": [
+      "Angle",
+      "Throw 1 (m)",
+      "Throw 2 (m)",
+      "Throw 3 (m)",
+      "Throw 4 (m)",
+      "Throw 5 (m)",
+      "Middle value (m)"
+     ],
+     "materials": [
+      {
+       "item": "sheets of newspaper, crumpled and taped into balls about the size of a tennis ball",
+       "qty": 3
+      },
+      {
+       "item": "masking tape for the throwing line and for marking landings",
+       "qty": 1,
+       "buy": "b-masking-tape"
+      },
+      {
+       "item": "a tape measure or a ruler and string",
+       "qty": 1,
+       "buy": "b-tape"
+      },
+      {
+       "item": "a protractor, and thin card for an angle guide",
+       "qty": 1,
+       "buy": "b-protractor"
+      },
+      {
+       "item": "a corridor, terrace or park with a clear line of about 10 metres",
+       "qty": 1
+      },
+      {
+       "item": "chalk or paper tape for marking landings",
+       "qty": 1
+      },
+      {
+       "item": "paper and a pencil for the table",
+       "qty": 1
+      }
+     ],
+     "safety": "Throw only soft balls, in one direction, with nobody in front. Nobody throws at people or other animals. The helper stands to the side.",
+     "record": "Fill in the table for each angle, five throws each. Find the middle value of each row. Then write three sentences: what you think, what you saw, and why.",
+     "context": "In this experiment you throw paper balls at three angles and measure where they land. You find out which angle goes farthest in real life, and check it against the sum that says 45 degrees.",
+     "setup": [
+      {
+       "art": "A strip of tape across a corridor floor as a throwing line, with a clear line of about ten metres ahead.",
+       "caption": "1. Tape a throwing line. Clear about 10 metres ahead of it, with nobody in front."
+      },
+      {
+       "art": "A piece of card with three lines drawn from one corner at 30, 45 and 60 degrees above the bottom edge.",
+       "caption": "2. Draw an angle guide on card with the protractor: lines at 30, 45 and 60 degrees."
+      },
+      {
+       "art": "A helper holding the card upright beside the thrower and a child throwing along one of the lines.",
+       "caption": "3. The helper stands to the side and holds the card. The thrower aims along a line."
+      },
+      {
+       "art": "Five paper balls landed along the floor with tape marks and a tape measure beside them.",
+       "caption": "4. Mark each landing. Measure from the throwing line."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 6,
+       "do": "Crumple newspaper into balls about the size of a tennis ball and tape them. Tape a throwing line. Clear a line of about 10 metres in front, with nobody in it.",
+       "say": "We throw only soft paper balls, only forward, and nobody stands in front.",
+       "kid": "Make three paper balls. Tape a throwing line. Clear the space in front.",
+       "adult": false,
+       "parent": "A corridor, a park or a flat open terrace well away from its edge works. Keep people and other animals out of the throwing area. If you have no clear space of about 10 metres, use the water-stream backup in the last step."
+      },
+      {
+       "id": "s2",
+       "mins": 6,
+       "do": "Draw three lines from one corner of a thin card, at 30, 45 and 60 degrees above the bottom edge. Use a protractor. The helper holds the card upright beside the thrower, never in front.",
+       "say": "The card shows us the three angles. Aim along each line.",
+       "kid": "Draw an angle guide on card. The helper holds it beside you.",
+       "adult": false,
+       "parent": "An angle guide only has to be about right. Aim along the line by eye. The helper holds the card upright beside the thrower, level with the thrower's hand."
+      },
+      {
+       "id": "s3",
+       "mins": 3,
+       "do": "Ask your child to guess which angle will go farthest and which the shortest. Ask for a reason. Do not correct the guess.",
+       "say": "Which angle do you think will go farthest? Why? Which will land closest?",
+       "kid": "Guess which angle goes farthest. Say why.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which angle will go farthest, and why?",
+         "good": [
+          "Any guess with a reason. Many children say 45 degrees, because the book says so, or 60, because it goes higher.",
+          "A middle angle, because a flat throw lands soon and a high throw goes up and drops."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "s4",
+       "mins": 15,
+       "do": "Throw five balls at each angle, using the same effort each time. Throw at 30 degrees first, then 45, then 60. Mark where each ball lands. Measure from the throwing line and write the distances in the table.",
+       "say": "Same ball, same effort, new angle. Throw, mark, measure.",
+       "kid": "Throw five balls at each angle. Mark and measure each landing.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which angle went farthest, and which went the shortest?",
+         "good": [
+          "Often 30 or 45 goes farthest, close together, and 60 is the shortest.",
+          "Any honest answer from the table."
+         ]
+        }
+       ],
+       "parent": "Paper balls are slowed a lot by air, so expect distances of about 4 to 7 metres. A program estimate with air gives about the same range at 30 and 45 degrees, and a shorter range at 60. Your results may differ from this, and that is a real result. Keep the same effort: not hard for one angle and soft for another."
+      },
+      {
+       "id": "s5",
+       "mins": 3,
+       "do": "Find the middle value of the five throws at each angle. Circle it. Say which angle has the biggest middle value.",
+       "say": "Which row has the biggest middle number? Is it 45 degrees?",
+       "kid": "Find the middle of each row. Circle the biggest.",
+       "adult": false,
+       "parent": "The middle value is the third one when the five distances are put in order from smallest to largest."
+      },
+      {
+       "id": "s6",
+       "mins": 2,
+       "do": "Ask your child to say what they think, what they saw and why. Ask what the test cannot tell: whether the answer would be the same with a heavier ball or another thrower.",
+       "say": "What did the sand, or the floor, teach that the sum did not?",
+       "kid": "Say what you think, what you saw and why. Say what else you would test.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Is the result the same as the sum? What does the sum leave out?",
+         "good": [
+          "The sum leaves out the air and the body. Air slows a light ball, and a thrower can throw harder at some angles than others.",
+          "Any honest answer with a reason."
+         ]
+        }
+       ],
+       "parent": "Backup with no clear space: squeeze a plastic bottle of water gently, in a bathroom or on a balcony with a drain. Aim the stream along each of the three lines. Mark where the stream lands each time. A water stream follows the sums closely, because it is heavy for its size.",
+       "think": "The sum says 45 degrees and the floor may say something else. Which do you trust, and why?"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "title": "Grip number: how steep before it slides?",
+     "mins": 25,
+     "days": 1,
+     "question": "A chappal sits on a board that is slowly tilted. At what tilt does it begin to slide on bare board, on a rough cover and on a board dusted with flour?",
+     "predict": "Before the test, guess which surface will let the chappal stay on the board longest, and which will let it slide soonest. Say why you think so.",
+     "fair_test": "The same chappal, the same board and the same slow lift are used every time. Only the surface of the board changes. The chappal is put on the same spot each time and the board is lifted slowly, a finger-width each second. Each surface is tested three times, because one try can be a fluke, and the middle value is used.",
+     "results_table": [
+      "Surface",
+      "Run",
+      "Lift of the board's end when it slides (cm)",
+      "Grip number from the list"
+     ],
+     "materials": [
+      {
+       "item": "a chappal or a rubber-soled shoe, clean and dry",
+       "qty": 1
+      },
+      {
+       "item": "a flat board or tray about 40 centimetres long",
+       "qty": 1
+      },
+      {
+       "item": "a rough cover for the board, such as a non-slip shelf liner",
+       "qty": 1,
+       "buy": "b-liner"
+      },
+      {
+       "item": "2 spoonfuls of plain flour",
+       "qty": 1
+      },
+      {
+       "item": "a 30 centimetre ruler to hold upright",
+       "qty": 1,
+       "buy": "b-tape"
+      },
+      {
+       "item": "a newspaper to catch the powder, and a cloth to wipe up",
+       "qty": 1
+      }
+     ],
+     "safety": "Do the flour test over a sheet of newspaper, on a table and not on the floor. Wipe up every trace of flour afterwards, because it is very slippery. Do not breathe in the flour.",
+     "record": "Use this list for a 40 centimetre board. It turns the lift into a grip number. The pairs are lift in centimetres, then grip number: 8 and 0.20. 12 and 0.31. 16 and 0.44. 20 and 0.58. 24 and 0.75. 28 and 0.98. Fill in the table for the three surfaces. Circle the middle value for each. Then write what you think, what you saw, and why.",
+     "context": "In this experiment you tilt a board until a chappal begins to slide, on three different surfaces. You find the grip number for each, which shows how much grip a runner's shoe has on the ground, as in the cards on friction.",
+     "setup": [
+      {
+       "art": "A flat board resting on a table with one end raised, a chappal at the top and a ruler held upright at the raised end.",
+       "caption": "1. Rest the board on the table and put the chappal near the top. Lift the end slowly."
+      },
+      {
+       "art": "The board covered with a rough liner, and then dusted with flour on a sheet of newspaper.",
+       "caption": "2. Repeat on a rough cover, and on a board dusted with flour."
+      },
+      {
+       "art": "A table with three rows, one for each surface, and a grip number written beside each.",
+       "caption": "3. Write the lift and the grip number for each surface."
+      }
+     ],
+     "flow": [
+      {
+       "id": "e2s1",
+       "mins": 5,
+       "do": "Put the board on a table, with one end resting on the table. Put the chappal flat near the top of the board. Hold the ruler upright at the end you will lift. Guess which surface will grip best.",
+       "say": "The chappal is going to slide. We want to know at what tilt, for each surface.",
+       "kid": "Put the chappal on the board. Hold the ruler upright. Guess which surface grips best.",
+       "adult": false,
+       "parent": "Use a clean chappal. If the chappal is very light, a grown-up can press it down with one finger before the lift, to even the start."
+      },
+      {
+       "id": "e2s2",
+       "mins": 7,
+       "do": "Lift the end of the board slowly, a finger-width each second. Stop when the chappal starts to slide. Read the lift on the ruler. Do this three times on the bare board. Write the middle lift.",
+       "say": "Lift slowly. Call 'stop' when it starts to slide. What does the ruler say?",
+       "kid": "Lift the board slowly. Read the ruler when the chappal slides. Do it three times.",
+       "adult": false,
+       "parent": "Expect a bare plastic or wood board with a rubber sole to slide at a lift of about 16 to 24 centimetres. That is a grip number of about 0.4 to 0.75. It depends on the board and the sole."
+      },
+      {
+       "id": "e2s3",
+       "mins": 7,
+       "do": "Cover the board with the rough liner. Do three runs and write the middle lift. If the chappal has not slid at a lift of 28 centimetres, stop and write '28 or more'.",
+       "say": "Is the rough cover better or worse for grip than the bare board?",
+       "kid": "Put the rough cover on. Lift slowly three times. Write the lift.",
+       "adult": false,
+       "parent": "A non-slip liner should give a grip number of 1 or more, so the chappal may not slide at all. Stop at 28 centimetres, to keep the board from becoming too steep."
+      },
+      {
+       "id": "e2s4",
+       "mins": 6,
+       "do": "Put the board on newspaper. Dust a spoonful of plain flour over the board and spread it with your finger. Put the chappal on it and lift slowly. Do three runs and write the middle lift. Wipe up all the powder.",
+       "say": "Powder is what carrom players put on a board. What will it do to grip?",
+       "kid": "Dust the board with powder. Lift slowly three times. Wipe up the powder.",
+       "adult": true,
+       "ask": [
+        {
+         "q": "Which surface gave the most grip and which the least?",
+         "good": [
+          "The rough cover gave the most and the powder the least.",
+          "Any honest answer from the table."
+         ]
+        }
+       ],
+       "parent": "Expect the chappal on powder to slide at a lift of about 8 to 12 centimetres, which is a grip number of about 0.2 to 0.3. A carrom board with powder has even less grip. Do this on a table, and wipe the board and the table clean before anyone steps near them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities",
+   "value": [
+    {
+     "id": "a1",
+     "title": "A spinning cup flyer: why does a spinning thing curve?",
+     "mins": 20,
+     "days": 1,
+     "context": "In this activity you make a flyer from two paper cups and a rubber band, spin it and release it. You see a spinning thing curve through the air, which is the idea behind a spinner's drift.",
+     "materials": [
+      {
+       "item": "two paper cups of the same size",
+       "qty": 2
+      },
+      {
+       "item": "a rubber band that fits round the cups",
+       "qty": 1,
+       "buy": "b-bands"
+      },
+      {
+       "item": "masking tape",
+       "qty": 1,
+       "buy": "b-masking-tape"
+      },
+      {
+       "item": "a clear room or corridor about 5 metres long",
+       "qty": 1
+      }
+     ],
+     "safety": "Fly it only along a clear room, with nobody in front. Keep rubber bands and small parts away from children under 5.",
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 20,
+       "what": "Build the flyer, spin it with the band and release it, and watch the path."
+      }
+     ],
+     "record": "Draw the path of the flyer from above for three launches. Write which way it curved and which way it was spinning.",
+     "setup": [
+      {
+       "art": "Two paper cups taped together mouth to mouth, with a rubber band wound around the middle.",
+       "caption": "1. Tape two cups together with the open ends touching. Wind a rubber band round the middle."
+      },
+      {
+       "art": "A hand holding the end of the rubber band while the cups spin and fly forward.",
+       "caption": "2. Hold the end of the band, throw the cups gently forward and let the band unwind. Watch how the cups curve."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a1s1",
+       "mins": 8,
+       "do": "Tape two paper cups together with the open ends touching. Wrap a rubber band once round the middle of the cups, and leave a loose end about 10 centimetres long.",
+       "say": "This flyer will spin when the band unwinds. A spinning ball bends in the air the same way.",
+       "kid": "Tape two cups together. Wrap a band round the middle.",
+       "adult": false,
+       "parent": "Check that the cups are taped firmly and that the band is loose enough to unwind. Keep the band away from children under 5."
+      },
+      {
+       "id": "a1s2",
+       "mins": 12,
+       "do": "Hold the end of the band. Throw the cups gently forward and a little upward, so the band unwinds and the cups spin. Do this three times. Watch the path from above. Draw it each time.",
+       "say": "Does the flyer fly straight? Which way does it curve?",
+       "kid": "Throw the flyer gently. Watch if it curves. Draw the path.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which way did the spinning cups curve, and which way were they spinning?",
+         "good": [
+          "It curved sideways or upwards, depending on which way it was spinning.",
+          "Any honest observation."
+         ]
+        }
+       ],
+       "parent": "The flyer may curve, loop or climb. The way it curves depends on which way it spins. Practise a few launches. If it just falls, wind the band tighter and throw more gently forward.",
+       "think": "A cricket ball that spins drifts in the air. Which part of your flyer test is like that?"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "title": "Draw the kite: three forces that cancel on a string",
+     "mins": 20,
+     "days": 1,
+     "context": "In this activity you draw the forces on a steady kite to scale on squared paper. You measure how hard the string pulls, using numbers from a worked kite.",
+     "materials": [
+      {
+       "item": "squared paper",
+       "qty": 1,
+       "buy": "b-squared"
+      },
+      {
+       "item": "a ruler and a pencil",
+       "qty": 1,
+       "buy": "b-tape"
+      },
+      {
+       "item": "a red pencil and a blue pencil",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 20,
+       "what": "Draw the lift, the push and the weight to scale, and measure the string's pull."
+      }
+     ],
+     "record": "Write the length of the string's arrow in centimetres and the pull in newtons. Say if the kite is steady.",
+     "setup": [
+      {
+       "art": "A kite drawn as a diamond with a blue arrow up for lift, a blue arrow sideways for wind push and a short red arrow down for weight.",
+       "caption": "1. Draw the kite. Draw arrows for the lift (2 newtons), the wind push (1.5) and the weight (0.5)."
+      },
+      {
+       "art": "The same kite with a red arrow along the string, found by adding the arrows.",
+       "caption": "2. Find the string's arrow so that all the forces cancel."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a2s1",
+       "mins": 8,
+       "do": "Use the scale of 2 centimetres for each newton. Draw a small diamond for the kite. Draw an arrow up for the lift of 2 newtons, so 4 centimetres long. Draw an arrow along the ground for the wind push of 1.5 newtons, so 3 centimetres long. Draw an arrow down for the weight of 0.5 newtons, so 1 centimetre long.",
+       "say": "The kite has three forces on it, besides the string. Draw each as an arrow.",
+       "kid": "Draw the kite. Draw three arrows to scale: lift, wind push and weight.",
+       "adult": false,
+       "parent": "Use squared paper so the arrows are straight. The scale is 2 centimetres for each newton."
+      },
+      {
+       "id": "a2s2",
+       "mins": 12,
+       "do": "For the kite to stay still, the string must cancel the other forces. The lift of 2 up, less the weight of 0.5 down, leaves 1.5 up. So the string must pull 1.5 down. The wind pushes 1.5 along the ground, so the string must pull 1.5 back. Draw these two string arrows, then draw the one arrow that joins them. Measure it and divide by 2.",
+       "say": "The string pulls down and back. What is the one arrow that does both?",
+       "kid": "Draw the string's pull: 1.5 down and 1.5 back. Measure the single arrow.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "How hard does the string pull, and at what angle?",
+         "good": [
+          "About 2.1 newtons, at 45 degrees.",
+          "About 4.2 centimetres on the page, which is 2.1 newtons at the 2 centimetre scale."
+         ]
+        }
+       ],
+       "parent": "The single arrow is the long side of a right-angled triangle with two sides of 3 centimetres. It measures about 4.2 centimetres, which is 2.1 newtons. If you have a safe open field and plain cotton thread, you could fly a real kite. Keep away from roads, power lines and roof edges, and never use thread that can cut."
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "title": "Different bodies, different sports: who is built for what?",
+     "mins": 20,
+     "days": 1,
+     "context": "In this activity you match athletes from different Indian sports to the kinds of body and movement that help in each. You see why no one body type is best.",
+     "materials": [
+      {
+       "item": "six small cards or squares of paper",
+       "qty": 6
+      },
+      {
+       "item": "a pencil",
+       "qty": 1
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 20,
+       "what": "Write six sports on cards, add one athlete to each and say what the body needs."
+      }
+     ],
+     "record": "For each sport write one athlete, one body feature that helps, and one thing the sport asks for that is not about the body.",
+     "setup": [
+      {
+       "art": "Six cards on a table, each with a sport name such as javelin, boxing, kabaddi, long jump, archery and para javelin.",
+       "caption": "1. Write one sport on each card."
+      },
+      {
+       "art": "Each card with an athlete's name and two short notes below it.",
+       "caption": "2. Add an athlete and two notes to each card."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a3s1",
+       "mins": 6,
+       "do": "Write six sports on six cards. Choose from javelin, boxing, kabaddi, long jump, hurdles, para javelin, archery, cricket bowling and badminton.",
+       "say": "Every sport asks for something different from a body. What does yours ask for?",
+       "kid": "Write six sports on six cards.",
+       "adult": false,
+       "parent": "Use athletes that you or your child have heard of. If you do not know a name, write 'a player of this sport'. Do not guess a name."
+      },
+      {
+       "id": "a3s2",
+       "mins": 14,
+       "do": "Add one Indian athlete to each card, such as Mary Kom for boxing, Anju Bobby George for long jump, P. T. Usha for hurdles, Devendra Jhajharia for para javelin, Sheetal Devi for archery and Jhulan Goswami for cricket. Write one body feature that helps in that sport. Write one thing that is not about the body.",
+       "say": "Which sport suits long arms? Which suits a small, strong body? What does every sport also need besides a body?",
+       "kid": "Add an athlete to each card. Write what the body needs and what else the sport needs.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Is there one body that is best at all six sports?",
+         "good": [
+          "No. Different sports reward different bodies.",
+          "Any honest answer with an example."
+         ]
+        }
+       ],
+       "think": "Which sport would you like to find out about, and why?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A ball is in the air and no air slows it. What happens to its forward speed?",
+     "opts": [
+      "It slowly falls",
+      "It slowly rises",
+      "It stays the same",
+      "It stops at the top"
+     ],
+     "a": 2,
+     "why": "Gravity acts only downward. Nothing pushes the ball forward or backward after it leaves the hand.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A stone is thrown straight up at 20 metres per second. Gravity takes about 10 metres per second off each second. How long until it stops rising?",
+     "opts": [
+      "About 2 seconds",
+      "About 20 seconds",
+      "About half a second",
+      "It never stops"
+     ],
+     "a": 0,
+     "why": "20 ÷ 10 = 2 seconds. It then takes the same time to come down.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "With no air, which pair of angles lands at the same place?",
+     "opts": [
+      "20 and 40 degrees",
+      "10 and 50 degrees",
+      "45 and 60 degrees",
+      "25 and 65 degrees"
+     ],
+     "a": 3,
+     "why": "Angles that add up to 90 degrees land together. 25 + 65 = 90. The other pairs add up to 60, 60 and 105.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A javelin thrower lets go a little below 45 degrees. Why?",
+     "opts": [
+      "The sum is wrong",
+      "The hand starts high, and the body throws harder when flatter",
+      "Javelins are heavy",
+      "Wind pushes it"
+     ],
+     "a": 1,
+     "why": "The hand lets go about 2 metres up, and legs, back and arm drive harder forward than steeply upward. Speed matters more than angle.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A long jumper arrives at the board at 10 metres per second and takes off at about 20 degrees. Why not 45?",
+     "opts": [
+      "The sand pit is soft",
+      "Gravity is weaker at the board",
+      "A steep take-off would cost too much forward speed",
+      "The board is too short"
+     ],
+     "a": 2,
+     "why": "In one short step she can add only a little upward speed. To leave at 45 degrees she would have to slow down a great deal.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A fast bowler's ball curves in the air because of the seam and one shiny side. What is this bend called?",
+     "opts": [
+      "Turn",
+      "Swing",
+      "Drift",
+      "Bounce"
+     ],
+     "a": 1,
+     "why": "Swing comes from the seam and the shine. Drift comes from spin, and turn happens at the bounce.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A spinning ball changes direction as it lands, because its spin grips the pitch. What is this called?",
+     "opts": [
+      "Swing",
+      "Drift",
+      "Reverse swing",
+      "Turn"
+     ],
+     "a": 3,
+     "why": "Turn happens at the bounce and needs only the pitch. Swing and drift need air.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A runner weighs 500 newtons. The grip number is 0.8. What is the most the ground can push her forward?",
+     "opts": [
+      "400 newtons",
+      "625 newtons",
+      "100 newtons",
+      "500 newtons"
+     ],
+     "a": 0,
+     "why": "0.8 × 500 = 400 newtons. Push harder than that and her foot slips back.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A runner halves her speed on the same ground. What happens to the tightest bend she can hold?",
+     "opts": [
+      "It stays the same",
+      "It becomes twice as tight",
+      "It becomes four times as tight",
+      "It becomes half as tight"
+     ],
+     "a": 2,
+     "why": "Half the speed gives a bend four times as tight. This is why players slow down just before a sharp cut.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A carrom player shakes fine powder on the board. What is the aim?",
+     "opts": [
+      "To add grip",
+      "To make the board heavy",
+      "To stop the coins",
+      "To let the coins glide a long way"
+     ],
+     "a": 3,
+     "why": "Friction is neither good nor bad. Each sport sets the grip it needs, and a carrom player wants very little.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A steady kite has a lift of 2 newtons and a weight of 0.5 newtons. How hard must the string pull down?",
+     "opts": [
+      "0.5 newtons",
+      "1.5 newtons",
+      "2 newtons",
+      "2.5 newtons"
+     ],
+     "a": 1,
+     "why": "Weight cancels part of the lift, and 2 − 0.5 = 1.5 newtons of upward force is left. The string must cancel it.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why do boxing and wrestling have weight classes?",
+     "opts": [
+      "So that people of like size meet",
+      "So the heaviest always wins",
+      "To make matches longer",
+      "Because heavy people are slower"
+     ],
+     "a": 0,
+     "why": "Different sports reward different bodies. Weight classes let people of like size meet.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Throws, angles and the bends of a cricket ball (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you can split a throw into two moves, say why two angles can go equally far, and tell swing, drift and turn apart.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "What does gravity change about a thrown ball?",
+       "opts": [
+        "Its forward speed",
+        "Its up-and-down speed",
+        "Neither of them",
+        "Both equally"
+       ],
+       "a": 1,
+       "why": "Gravity acts only downward. It takes speed off the upward movement and then adds speed to the downward movement.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "Gravity takes about ____ metres per second off the upward speed every second.",
+       "a": [
+        "10",
+        "9.8",
+        "ten"
+       ],
+       "why": "Then it adds the same to the downward speed.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "With no air, 30 degrees and 60 degrees go the same distance.",
+       "a": true,
+       "why": "True. They add up to 90 degrees, and they simply swap the forward speed and the time in the air.",
+       "outcome": 1
+      },
+      {
+       "t": "sort",
+       "p": "Sort each bend of a cricket ball by where it happens.",
+       "cats": [
+        "In the air",
+        "At the bounce"
+       ],
+       "items": [
+        [
+         "swing",
+         "In the air"
+        ],
+        [
+         "drift",
+         "In the air"
+        ],
+        [
+         "turn",
+         "At the bounce"
+        ],
+        [
+         "reverse swing",
+         "In the air"
+        ],
+        [
+         "a carrom ball gripping the pitch",
+         "At the bounce"
+        ]
+       ],
+       "a": "as given",
+       "why": "Swing and drift need air. Turn needs only the pitch.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each bend to its cause.",
+       "pairs": [
+        [
+         "swing",
+         "the seam, and one side being shinier"
+        ],
+        [
+         "drift",
+         "a spinning ball dragging air round"
+        ],
+        [
+         "turn",
+         "a spinning ball gripping the pitch"
+        ],
+        [
+         "reverse swing",
+         "an old rough ball bowled very fast"
+        ]
+       ],
+       "a": "as given",
+       "why": "Three different bends have three different causes.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put these steps in order to work out how far a throw goes.",
+       "a": [
+        "Find the forward speed and the upward speed",
+        "Find how long the ball takes to stop rising",
+        "Double it for the time in the air",
+        "Multiply the forward speed by that time"
+       ],
+       "why": "The upward speed sets the time in the air, and the forward speed turns that time into distance.",
+       "outcome": 1
+      },
+      {
+       "t": "count",
+       "p": "A ball has a forward speed of 14 metres per second and is in the air for 3 seconds. How many metres does it go?",
+       "a": "42",
+       "why": "14 × 3 = 42. The forward speed stays the same all the way, with no air.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Name two things that the no-air sum leaves out, and say what each does to a real throw.",
+       "lines": 3,
+       "a": "The air slows a light ball a great deal and shortens its flight. The hand lets go above the ground, which gives extra time in the air, and a body throws harder at some angles than others.",
+       "why": "The sum is a good guide for a heavy ball and a poor one for a light ball or a jumper.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw the path of a thrown ball. At three points, show the forward arrow and the up-and-down arrow.",
+       "a": "A curved path. The forward arrow is the same length at every point. The up arrow is long at the start, zero at the top and points down on the way back.",
+       "why": "A throw is two movements at once.",
+       "outcome": 0
+      },
+      {
+       "t": "perspective",
+       "p": "Does a cloudy, humid day help a ball to swing?",
+       "views": [
+        {
+         "who": "Fast bowlers and captains",
+         "says": "The ball swings more under cloud. This is a belief built on thousands of matches, and captains choose to bowl first on grey mornings."
+        },
+        {
+         "who": "Rabindra Mehta, a scientist of air flow, who reviewed the evidence in 2005 CE",
+         "says": "Tests in wind tunnels with damp air showed no clear change in swing. The state of the ball and how it is bowled clearly matter, and the weather effect is not clear."
+        }
+       ],
+       "ask": "What would you test to settle it? Whose experience should count?",
+       "a": "Answers vary. A strong answer plans a fair test, such as the same ball and bowling speed on cloudy and clear days, and respects bowlers' experience.",
+       "why": "Nobody has settled it.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "What is a grip number?",
+       "opts": [
+        "How heavy a shoe is",
+        "The speed a runner can reach",
+        "How rough a track looks",
+        "The push to slide a thing divided by its weight"
+       ],
+       "a": 3,
+       "why": "A book of 10 newtons that slides when pushed with 4 newtons has a grip number of 0.4.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "Kabaddi players often play barefoot because bare skin grips well.",
+       "a": true,
+       "why": "True. Bare skin grips well, and the player senses the ground.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Why does a shuttlecock drop steeply after a hard smash?",
+       "opts": [
+        "Air slows the light shuttle a great deal",
+        "The shuttle is heavy",
+        "Gravity is stronger for it",
+        "The racket is wet"
+       ],
+       "a": 0,
+       "why": "The skirt drags on the air, and the shuttle loses most of its speed within a few metres.",
+       "outcome": 2
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Spikes, studs, bare feet on a mat, carrom powder.",
+       "a": "Carrom powder, because it takes grip away. The others add grip.",
+       "why": "Each sport sets the grip it needs.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A kite is steady. What must be true of the forces on it?",
+       "opts": [
+        "The lift is bigger than all the others",
+        "Only the string pulls",
+        "They cancel out",
+        "The wind has stopped"
+       ],
+       "a": 2,
+       "why": "A steady kite is not moving, so the lift, the wind push, the weight and the string's pull must cancel.",
+       "outcome": 6
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Grip, kites and bodies (stretch)",
+     "tier": "stretch",
+     "mins": 25,
+     "context": "This sheet asks you to work with grip numbers, the forces on a kite, and the many bodies and methods of sport.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A runner weighs 300 newtons. The grip number is 0.6. What is the most the ground can push her forward?",
+       "opts": [
+        "120 newtons",
+        "300 newtons",
+        "180 newtons",
+        "500 newtons"
+       ],
+       "a": 2,
+       "why": "0.6 × 300 = 180 newtons. This is the most the ground can push, and pushing harder makes her foot slip.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A runner doubles her speed on the same ground. What happens to the tightest bend she can hold?",
+       "opts": [
+        "It becomes four times as wide",
+        "It becomes twice as wide",
+        "It stays the same",
+        "It becomes half as wide"
+       ],
+       "a": 0,
+       "why": "Half the speed gives a bend four times as tight, so double the speed gives a bend four times as wide.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "Spikes raise the grip between a shoe and a track.",
+       "a": true,
+       "why": "True. Spikes dig into the track, and the shoe can no longer simply slide.",
+       "outcome": 4
+      },
+      {
+       "t": "fill",
+       "p": "The grip number is the push needed to slide a thing divided by its ____.",
+       "a": [
+        "weight"
+       ],
+       "why": "For a 10 newton book that slides at 4 newtons, the grip number is 4 ÷ 10 = 0.4.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each by whether it adds grip or removes it.",
+       "cats": [
+        "Adds grip",
+        "Removes grip"
+       ],
+       "items": [
+        [
+         "a sprinter's spikes",
+         "Adds grip"
+        ],
+        [
+         "chalk powder on a mallakhamb player's hands",
+         "Adds grip"
+        ],
+        [
+         "fine powder on a carrom board",
+         "Removes grip"
+        ],
+        [
+         "a footballer's studs on grass",
+         "Adds grip"
+        ],
+        [
+         "bare feet on a kabaddi mat",
+         "Adds grip"
+        ]
+       ],
+       "a": "as given",
+       "why": "Friction is neither good nor bad. Each sport sets the grip it needs.",
+       "outcome": 5
+      },
+      {
+       "t": "match",
+       "p": "Match each athlete to what she or he is known for.",
+       "pairs": [
+        [
+         "Mary Kom",
+         "six world boxing titles in light weight classes"
+        ],
+        [
+         "Devendra Jhajharia",
+         "javelin with one arm, two Paralympic golds"
+        ],
+        [
+         "Sheetal Devi",
+         "archery with her feet, a Paralympic medal in 2024"
+        ],
+        [
+         "Dick Fosbury",
+         "going over the high jump bar backwards, in 1968"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each found a way of moving that fits the body they have.",
+       "outcome": 7
+      },
+      {
+       "t": "order",
+       "p": "Put these steps in order to find the string's pull on a kite.",
+       "a": [
+        "Lift minus weight leaves 1.5 newtons up",
+        "The string must pull 1.5 newtons down",
+        "The wind pushes 1.5 along, so the string pulls 1.5 back",
+        "Add the two pulls to get about 2.1 newtons along the string"
+       ],
+       "why": "The two equal pulls make the string slant at 45 degrees.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Why must the forces on a kite cancel when the kite stays still? Use the words lift, weight and string.",
+       "lines": 3,
+       "a": "A steady kite is not moving, so nothing is left over. The lift is cancelled by the weight and the string's downward pull, and the wind's push is cancelled by the string's pull back.",
+       "why": "Equal pulls down and back make the string slant at 45 degrees.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Explain why a long jumper takes off near 20 degrees and not 45.",
+       "lines": 3,
+       "a": "She arrives at about 10 metres per second and can add only a little upward speed in one step. To leave at 45 degrees she would have to slow down a great deal, and speed matters more than angle.",
+       "why": "Real jumps differ a little, because the body starts tall and lands low.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw a kite with arrows for the lift, the wind push, the weight and the string's pull. Label each arrow.",
+       "a": "A kite with an arrow up for lift, an arrow along for wind push, a short arrow down for weight, and an arrow along the string slanting down and back.",
+       "why": "A kite stays up when the forces on it balance.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "What do athletes' stories say about the 'best' body for sport?",
+       "views": [
+        {
+         "who": "Mary Kom of Manipur",
+         "says": "She won six world boxing titles in light weight classes, where people of like size meet."
+        },
+        {
+         "who": "Sheetal Devi of Jammu and Kashmir",
+         "says": "She has no arms, shoots a bow with her feet and won a Paralympic medal in 2024 CE."
+        }
+       ],
+       "ask": "Is there one best body? What does each story show?",
+       "a": "Answers vary. A strong answer says that different sports reward different bodies, and that each athlete found a way of moving that fits her body.",
+       "why": "No one kind of body is the right one.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "On a wet floor the grip number falls from 0.9 to 0.5. What must a runner do?",
+       "opts": [
+        "Start harder",
+        "Start more gently, or she slips",
+        "Nothing changes",
+        "Wear heavier shoes"
+       ],
+       "a": 1,
+       "why": "The ground can push her with less force, so she has to start more gently.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A book weighing 10 newtons starts to slide when pushed with 5 newtons. What is the grip number?",
+       "a": "0.5",
+       "why": "5 ÷ 10 = 0.5. The number depends on the two surfaces.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "Swing and drift need air, but turn needs only the pitch.",
+       "a": true,
+       "why": "True. Turn happens at the bounce, when the spinning ball grips the pitch.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "A coach with a camera and a calculation suggests a change that a player would never have tried. What does this show?",
+       "opts": [
+        "Cameras make players faster",
+        "Coaches are always right",
+        "The sums have replaced players' methods",
+        "Players found methods by trying, and sums can give something back"
+       ],
+       "a": 3,
+       "why": "Fosbury's method came first and the physics later. Today the sums give something back.",
+       "outcome": 7
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Sums, weather and rules (challenge)",
+     "tier": "challenge",
+     "mins": 25,
+     "context": "This sheet asks what the sums leave out, what is still debated, and who should decide the rules.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "The sum assumes the ball starts at ground level, but a hand lets go about 2 metres up. What does the extra height do to the best angle?",
+       "opts": [
+        "Raises it above 45 degrees",
+        "Lowers it a little below 45 degrees",
+        "Makes it exactly 45 degrees",
+        "Makes it 90 degrees"
+       ],
+       "a": 1,
+       "why": "The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second the best angle is about 42 degrees.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Tests with damp air in wind tunnels showed no clear change in swing. What can we fairly say?",
+       "opts": [
+        "Bowlers are lying",
+        "Damp air is heavier",
+        "Clouds always help swing",
+        "Bowlers' belief is not yet explained by tests"
+       ],
+       "a": 3,
+       "why": "The belief rests on thousands of matches. Perhaps something else changes on cloudy days, and nobody has settled it.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "Reverse swing happens with a new ball bowled slowly.",
+       "a": false,
+       "why": "False. Reverse swing needs an old, rough ball bowled very fast.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "A wrestler in an akhara works on soft, raked ____, which lets a body slide a little as it lands.",
+       "a": [
+        "earth",
+        "soil",
+        "mud"
+       ],
+       "why": "Someone has chosen the two surfaces to get the right grip number.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "Why does the no-air sum work well for a heavy cricket ball but badly for a shuttlecock?",
+       "lines": 3,
+       "a": "A heavy ball keeps most of its speed, so air hardly changes its path. A shuttlecock weighs about 5 grams and its skirt drags on the air, so it loses most of its speed within a few metres.",
+       "why": "Air slows a light ball a great deal.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "Name two Indian athletes from different sports and say what each shows about bodies and sport.",
+       "lines": 3,
+       "a": "For example Mary Kom, a boxer in light weight classes, and Devendra Jhajharia, who throws the javelin with one arm. Each found a way of moving that fits the body they have.",
+       "why": "No one kind of body is best at every sport.",
+       "outcome": 7
+      },
+      {
+       "t": "draw",
+       "p": "Draw a runner on a bend, and show where the sideways push on her feet comes from.",
+       "a": "A runner leaning into a curved track. An arrow points sideways from the ground to her foot and is labelled friction.",
+       "why": "Turning needs sideways grip, and its limit depends strongly on speed.",
+       "outcome": 4
+      },
+      {
+       "t": "perspective",
+       "p": "Should a race compare runners or their shoes?",
+       "views": [
+        {
+         "who": "World Athletics, the body that makes the rules",
+         "says": "Records fell after springy shoes arrived, so road shoes are limited to soles 40 millimetres thick."
+        },
+        {
+         "who": "Runners who want a race to compare runners",
+         "says": "A race should compare runners, and not their shoes. Many kabaddi and kho-kho players use no shoes at all."
+        }
+       ],
+       "ask": "Where would you draw the line, and who should decide?",
+       "a": "Answers vary. A strong answer weighs fair equipment against the idea that better equipment has always been part of sport, and may name athletes as the people who should be heard.",
+       "why": "Some say better equipment has always been part of sport, and others disagree.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put the story of the high jump in order.",
+       "a": [
+        "High jumpers went over the bar face down or sideways",
+        "Dick Fosbury went over backwards, head first, with his back arched",
+        "He won the Olympic gold in 1968 CE",
+        "The physics later showed that the balance point can pass below the bar"
+       ],
+       "why": "Players found the best methods by trying, and the sums came later.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Why does a kite string slant at 45 degrees in the worked example?",
+       "opts": [
+        "The pulls down and back are equal",
+        "The kite is heavy",
+        "The wind is steady",
+        "The string is thin"
+       ],
+       "a": 0,
+       "why": "Equal pulls down and back make a 45 degree slant.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "Glass-coated or nylon manja is safe to use for kite flying.",
+       "a": false,
+       "why": "False. Manja cuts birds and people, and was banned across India in 2017 CE. Use plain cotton thread only.",
+       "outcome": 6
+      },
+      {
+       "t": "count",
+       "p": "A runner weighs 600 newtons. On a track with a grip number of 0.9, what is the most forward push the ground can give, in newtons?",
+       "a": "540",
+       "why": "0.9 × 600 = 540 newtons.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A kho-kho chaser may not turn back, but she grips the pole and swings round. What does the pole give her?",
+       "opts": [
+        "More speed",
+        "More weight",
+        "The sideways pull that her feet could not",
+        "Less friction"
+       ],
+       "a": 2,
+       "why": "Turning needs sideways grip. The pole gives a sideways pull when her feet would slide.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Why do kabaddi and kho-kho players often play barefoot?",
+       "opts": [
+        "Bare skin grips well and the player senses the ground",
+        "Shoes are not allowed",
+        "Shoes make the ground slippery",
+        "The ground is too soft for shoes"
+       ],
+       "a": 0,
+       "why": "Bare skin grips well on earth or on a mat, and the player can sense the ground.",
+       "outcome": 5
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Wide feet, bent knees, a low balance point, standing on tiptoe.",
+       "a": "Standing on tiptoe, because it raises the balance point and shrinks the base. The others help a kabaddi defender stay steady.",
+       "why": "A body tips over when its balance point moves beyond its base.",
+       "outcome": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup",
+   "value": [
+    {
+     "q": "What is gravity?",
+     "a": "The pull of the Earth. It acts only downward on a thrown ball."
+    },
+    {
+     "q": "What is friction?",
+     "a": "The rubbing push between two surfaces that touch."
+    },
+    {
+     "q": "What is a balance point?",
+     "a": "The point where a thing balances. A thrown thing's balance point moves in a smooth curve."
+    },
+    {
+     "q": "What is a newton?",
+     "a": "A unit of force. A guava of 100 grams presses on your palm with about 1 newton."
+    },
+    {
+     "q": "True or false: air slows a shuttlecock much more than a cricket ball.",
+     "a": "True. The shuttle is light, and its skirt drags on the air."
+    },
+    {
+     "q": "Is the best angle for a ball thrown from a high balcony above or below 45 degrees?",
+     "a": "Below 45 degrees."
+    },
+    {
+     "q": "True or false: people are animals too.",
+     "a": "True. People are animals as well."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "Throw a paper ball at a flat angle and a high angle. Which goes farther? Is it what you thought?",
+    "Look at the sole of a shoe or chappal. Where are the grooves, and what do you think they do on a wet day?",
+    "If you could change one rule of a sport to make it fair to more kinds of bodies, which would you change?",
+    "If a ladle spins end over end through the air, which point of it moves in a smooth curve?",
+    "Why might a sport that is fair for one kind of body not be fair for another?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "What angle does a javelin thrower like best?",
+     "a": "One that is acute."
+    },
+    {
+     "j": "Why did the sprinter wear spikes at the starting line?",
+     "a": "To get a grip on the race."
+    },
+    {
+     "j": "Why do 30 degrees and 60 degrees go to the same place?",
+     "a": "They add up to 90, so they are a perfect match."
+    },
+    {
+     "j": "Why did the paper ball land only five metres away?",
+     "a": "It was too light for the air."
+    },
+    {
+     "j": "Why do kites make good teachers?",
+     "a": "They always show you which way the wind blows."
+    },
+    {
+     "j": "What do you call a ball thrown straight up?",
+     "a": "A very short trip, with a long way down."
+    },
+    {
+     "j": "Why does a spinner like a rough pitch?",
+     "a": "It gives her something to grip."
+    },
+    {
+     "j": "What did the physicist say to the thrower?",
+     "a": "'Not bad, but your sum left out the air.'"
+    },
+    {
+     "j": "Why is a gilli like a clever dancer?",
+     "a": "It tumbles all over the place, yet its balance point keeps one smooth path."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "spotted",
+   "value": [
+    {
+     "text": "Watch a stream of water from a garden hose, a tap or a squeezed bottle. Notice how a flat stream and a steep stream land at different places, and that two angles can land in the same place.",
+     "art": "A water stream from a bottle arching through the air at two different angles."
+    },
+    {
+     "text": "At a cricket match or a video of one, watch a spinner's ball. Notice if it curves in the air and if it changes direction when it lands.",
+     "art": "A spinner delivering a ball that bends in the air and turns on the pitch."
+    },
+    {
+     "text": "Look at the sole of a shoe or chappal. Notice the grooves and bumps, and think about which jobs they do on a dry day and on a wet day.",
+     "art": "The underside of a sports shoe with studs and grooves."
+    },
+    {
+     "text": "On a windy day, look at a kite or a flag. Notice how the string or the pole pulls harder in a gust.",
+     "art": "A kite on a string with a stronger pull marked in a gust."
+    },
+    {
+     "text": "Rest a ruler or a long spoon across one finger and slide it until it stays level. Notice the point where your finger sits. That is the balance point.",
+     "art": "A ruler balanced level on one finger with a small mark at the balance point."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm",
+   "value": {
+    "words": [
+     "ANGLE",
+     "SWING",
+     "GRIPS",
+     "KITES",
+     "THROW"
+    ],
+    "quiz": [
+     [
+      "A thrown ball's forward speed stays steady when no air slows it.",
+      true,
+      "Gravity acts only up and down."
+     ],
+     [
+      "30 degrees and 60 degrees go the same distance with no air.",
+      true,
+      "They add up to 90."
+     ],
+     [
+      "The best angle is always exactly 45 degrees.",
+      false,
+      "Air and the body change it."
+     ],
+     [
+      "Swing happens at the bounce.",
+      false,
+      "Swing happens in the air. Turn happens at the bounce."
+     ],
+     [
+      "A spinner's ball can drift in the air.",
+      true,
+      "The spin bends the path."
+     ],
+     [
+      "Carrom powder adds grip.",
+      false,
+      "It takes grip away."
+     ],
+     [
+      "A runner is pushed forward by the ground.",
+      true,
+      "Friction pushes her forward."
+     ],
+     [
+      "A steady kite has forces that cancel.",
+      true,
+      "Lift, wind push, weight and string pull add to zero."
+     ],
+     [
+      "One body type is best at every sport.",
+      false,
+      "Different sports reward different bodies."
+     ],
+     [
+      "Plain cotton thread is the safe kind for kites.",
+      true,
+      "Thread that cuts puts others at risk."
+     ]
+    ],
+    "odd": [
+     [
+      [
+       "Swing",
+       "Drift",
+       "Turn",
+       "Grip"
+      ],
+      "Grip",
+      "The first three are bends of a cricket ball."
+     ],
+     [
+      [
+       "Javelin",
+       "Shot put",
+       "Long jump",
+       "Marathon"
+      ],
+      "Marathon",
+      "The others fly through the air."
+     ],
+     [
+      [
+       "Spikes",
+       "Chalk on a gymnast's hands",
+       "Yoga mat",
+       "Carrom powder"
+      ],
+      "Carrom powder",
+      "The others add grip, and carrom powder takes grip away."
+     ],
+     [
+      [
+       "Lift",
+       "Weight",
+       "String pull",
+       "Colour"
+      ],
+      "Colour",
+      "The first three are forces on a kite."
+     ],
+     [
+      [
+       "30",
+       "45",
+       "60",
+       "100"
+      ],
+      "100",
+      "The others are throwing angles in the test."
+     ]
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 22
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

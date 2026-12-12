@@ -16,35 +16,40 @@
 7. You will find out why no one kind of body is best for sport, and name Indian athletes of many sports and many bodies.
 
 ## Terms
-- **Projectile**: Anything thrown, hit or kicked that then flies through the air with nothing pushing it on. *e.g.* A ball after it leaves a bowler's hand is a projectile.
-- **Range**: How far a projectile travels along the ground before it lands. *e.g.* A throw with a range of 6 metres lands 6 metres from the thrower.
+- **Gravity**: The pull of the Earth, which takes about 10 metres per second off a ball's upward speed every second. *e.g.* A ball you drop falls to the floor at an ever faster speed.
+- **Mass**: How much matter a thing holds, which we usually weigh in kilograms. *e.g.* A cricket ball has far more mass than a shuttlecock, so air slows it much less.
+- **Range**: How far a thrown thing travels along the ground before it lands. *e.g.* A throw with a range of 6 metres lands 6 metres from the thrower.
+- **Degree**: The unit for an angle, where a right angle is 90 degrees and half of it is 45 degrees. *e.g.* Open a book half way to a corner and the angle is about 45 degrees.
 - **Release angle**: The angle above the ground at which a ball or javelin leaves the hand. *e.g.* A flat throw has a small release angle, and a high lob has a large one.
-- **Degree**: The unit for an angle. A right angle is 90 degrees, and half of it is 45 degrees. *e.g.* Open a book half way to a corner and the angle is about 45 degrees.
 - **Protractor**: A half-circle ruler with degrees marked on it, used for drawing and measuring angles. *e.g.* A school protractor measures the angle at the corner of a set square.
-- **Gravity**: The pull of the Earth that makes things fall and gives a falling thing a faster speed by about 9.8 metres per second each second. Science has not yet explained why mass pulls at all. *e.g.* A ball you drop falls to the floor at an ever faster speed.
-- **Air resistance**: The push of the air against a thing moving through it. It slows light things much more than heavy ones. *e.g.* A crumpled newspaper ball is slowed by the air much more than a stone.
+- **Sum**: A calculation that gives an answer from numbers, such as the sum for how far a throw goes. *e.g.* A sum says a ball with no air goes farthest at 45 degrees.
+- **Air resistance**: The push of the air against a thing moving through it, which slows light things much more than heavy ones. *e.g.* A crumpled newspaper ball is slowed by the air much more than a stone.
 - **Parabola**: The smooth curved path of a thrown ball when the air hardly slows it. *e.g.* The path of a water jet from a garden hose is nearly a parabola.
-- **Balance point**: The average of the places of all the parts of a thing, counting each part by its mass. *e.g.* A spinning ladle that you toss has a balance point that traces a smooth curve.
-- **Seam**: The raised row of stitches that runs round a cricket ball. *e.g.* A bowler holds the seam upright so that the ball swings.
-- **Swing**: The sideways bend of a cricket ball in the air, caused by the seam and the shine of the ball. *e.g.* An outswinger bends away from a right-handed batter.
-- **Drift**: The sideways bend of a spinning ball in the air, caused by the spin. *e.g.* A leg-spinner's ball drifts through the air before it lands.
-- **Turn**: The change of direction of a spinning ball when it grips the pitch at the bounce. *e.g.* A spinner's ball turns sharply on a dry, rough pitch.
-- **Spin**: Turning round and round while moving. *e.g.* A cricket ball can spin about 25 to 30 times each second.
-- **Friction**: The rubbing push between two surfaces that touch, which slows sliding and also gives grip. *e.g.* A chappal grips a dry floor but slides on a wet one.
-- **Grip number**: A number that says how much grip there is between two surfaces. The ground can push a runner forward with at most the grip number times her weight. *e.g.* Rubber on a dry floor has a grip number of about 0.9.
-- **Spikes**: Small metal points in a runner's shoe that dig into a track and raise the grip. *e.g.* A sprinter's spikes dig into the track at the start.
-- **Newton**: The unit in which a force is counted. A mug of water weighs about 2 newtons. *e.g.* The pull of a kite string might be about 2 newtons.
-- **Force**: A push or a pull. *e.g.* A kite string pulls the kite with a force.
-- **Lift**: The upward push of the wind on a kite. *e.g.* A kite rises when the wind's lift is greater than its weight.
-- **Stance**: How a player stands, with the feet apart, the knees bent and the body low or high. *e.g.* A kabaddi defender crouches in a wide stance.
-- **Weight class**: A group in a sport such as boxing or wrestling, for people of similar weight, so that they compete fairly. *e.g.* Mary Kom boxed in a light weight class.
+- **Balance point**: The point where a thing balances, which moves in a smooth curve when the thing is thrown. *e.g.* A spinning ladle that you toss has a balance point that traces a smooth curve.
+- **Take-off angle**: The angle above the ground at which a jumper leaves the ground. *e.g.* A long jumper takes off at only about 20 degrees, because she must keep her running speed.
 - **Javelin**: A long, light spear that athletes throw as far as they can. *e.g.* A javelin thrower releases the spear at a low angle.
-- **Pitch**: The strip of ground in the middle of a cricket field, where the bowler bowls and the batter stands. *e.g.* The ball bounces on the pitch before it reaches the batter.
-- **Sphere**: A ball shape, round on every side. *e.g.* A cricket ball, a carrom coin seen edge on and a tennis ball are all round.
-- **Sum**: A calculation that gives an answer from numbers. In this lesson, a sum is a rule worked out with numbers. *e.g.* A sum says a ball with no air goes farthest at 45 degrees.
-- **Reverse swing**: A swing in the opposite direction to the usual one, with an old rough ball bowled very fast. Scientists still discuss why it happens. *e.g.* An old red ball can swing the other way when it is bowled very fast.
-- **Fair test**: A test in which one thing is changed and everything else is kept the same. *e.g.* Throw the same ball with the same effort and change only the angle.
+- **Seam**: The raised row of stitches that runs round the middle of a cricket ball. *e.g.* A bowler holds the seam upright so that the ball swings.
+- **Swing**: A curve in the air from a fast bowler's ball, caused by the seam and one side being shinier. *e.g.* An outswinger bends away from a right-handed batter.
+- **Reverse swing**: A swing the opposite way, with an old rough ball bowled very fast, which scientists still discuss. *e.g.* An old red ball can swing the other way when it is bowled very fast.
+- **Drift**: A curve in the air from a spinning ball, caused by the spin. *e.g.* A leg-spinner's ball drifts through the air before it lands.
+- **Turn**: A change of direction when a spinning ball grips the pitch at the bounce. *e.g.* A spinner's ball turns sharply on a dry, rough pitch.
+- **Spin**: Turning round and round while moving. *e.g.* A cricket ball can spin about 25 to 30 times each second.
+- **Pitch**: The strip of ground in the middle of a cricket field where the bowler bowls. *e.g.* The ball bounces on the pitch before it reaches the batter.
+- **Humid**: Full of a lot of water vapour, so the air feels damp and heavy. *e.g.* A cloudy, humid morning is when bowlers say the ball swings more, though tests have not shown it.
+- **Wind tunnel**: A tunnel where air is blown past a ball or a model, so that scientists can study how air acts on it. *e.g.* Tests of damp air in wind tunnels showed no clear change in swing.
+- **Friction**: The rubbing push between two surfaces that touch, which slows sliding and also gives grip. *e.g.* A chappal grips a dry floor but slides on a wet one.
+- **Force**: A push or a pull. *e.g.* A kite string pulls the kite with a force.
+- **Newton**: The unit in which a force is counted, where a guava of 100 grams presses on your palm with about 1 newton. *e.g.* The pull of a kite string might be about 2 newtons.
+- **Grip number**: The push needed to make a thing slide, divided by its weight, which says how strong the grip between two surfaces is. *e.g.* Rubber on a dry floor has a grip number of about 0.9.
+- **Spikes**: Small metal points in a runner's shoe that dig into a track and stop the shoe sliding. *e.g.* A sprinter's spikes dig into the track at the start.
+- **Radius**: The distance from the centre of a circle to its edge, so a smaller radius means a tighter bend. *e.g.* A runner at 6 metres per second can hold a bend of radius about 4.6 metres.
 - **Energy**: A number that physicists work out for a situation and that stays the same as things change. Science has no final definition of what energy is underneath the number. *e.g.* A ball thrown upwards turns movement energy into height energy and back again.
+- **Lift**: The upward push of the wind on a kite. *e.g.* A kite rises when the wind's lift is greater than its weight.
+- **Manja**: Kite string coated with glass or made of nylon, which cuts birds and people. *e.g.* Manja was banned across India in 2017 CE, and plain cotton thread is the safe kind.
+- **Stance**: How a player stands, with the feet apart and the knees bent, and the body low or high. *e.g.* A kabaddi defender crouches in a wide stance.
+- **Base**: The area on the ground under a body's feet, beyond which the body tips over if its balance point moves. *e.g.* A kabaddi defender plants her feet wide apart to make her base large.
+- **Weight class**: A group in a sport such as boxing or wrestling for people of similar weight, so that they meet fairly. *e.g.* Mary Kom boxed in a light weight class.
+- **Fair test**: A test in which one thing is changed and everything else is kept the same. *e.g.* Throw the same ball with the same effort and change only the angle.
 
 ## Explanations
 ### A throw is two movements at once: a steady one forward and a changing one up and down · *defined*
@@ -382,7 +387,7 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 - **question:** A chappal sits on a board that is slowly tilted. At what tilt does it begin to slide on bare board, on a rough cover and on a board dusted with flour?
 - **predict:** Before the test, guess which surface will let the chappal stay on the board longest, and which will let it slide soonest. Say why you think so.
 - **fair test:** The same chappal, the same board and the same slow lift are used every time. Only the surface of the board changes. The chappal is put on the same spot each time and the board is lifted slowly, a finger-width each second. Each surface is tested three times, because one try can be a fluke, and the middle value is used.
-- **safety:** Do the powder test over a sheet of newspaper, on a table and not on the floor. Wipe up every trace of powder afterwards, because it is very slippery. Do not breathe in the powder.
+- **safety:** Do the flour test over a sheet of newspaper, on a table and not on the floor. Wipe up every trace of flour afterwards, because it is very slippery. Do not breathe in the flour.
 - **record:** Use this list for a 40 centimetre board. It turns the lift into a grip number. The pairs are lift in centimetres, then grip number: 8 and 0.20. 12 and 0.31. 16 and 0.44. 20 and 0.58. 24 and 0.75. 28 and 0.98. Fill in the table for the three surfaces. Circle the middle value for each. Then write what you think, what you saw, and why.
 - **results table:** Surface | Run | Lift of the board's end when it slides (cm) | Grip number from the list
 - **e2s1 (5 min)**  
@@ -439,12 +444,12 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 ### a3 · Different bodies, different sports: who is built for what? (20 min)
 - **record:** For each sport write one athlete, one body feature that helps, and one thing the sport asks for that is not about the body.
 - **a3s1 (6 min)**  
-  *Parent does:* Write six sports on six cards. Choose from javelin, boxing, kabaddi, long jump, hurdles, para javelin, cricket bowling and badminton.  
+  *Parent does:* Write six sports on six cards. Choose from javelin, boxing, kabaddi, long jump, hurdles, para javelin, archery, cricket bowling and badminton.  
   *Parent says:* Every sport asks for something different from a body. What does yours ask for?  
   *Child mode:* Write six sports on six cards.
   - Note: Use athletes that you or your child have heard of. If you do not know a name, write 'a player of this sport'. Do not guess a name.
 - **a3s2 (14 min)**  
-  *Parent does:* Add one Indian athlete to each card, such as Mary Kom for boxing, Anju Bobby George for long jump, P. T. Usha for hurdles, Devendra Jhajharia for para javelin and Jhulan Goswami for cricket. Write one body feature that helps in that sport. Write one thing that is not about the body.  
+  *Parent does:* Add one Indian athlete to each card, such as Mary Kom for boxing, Anju Bobby George for long jump, P. T. Usha for hurdles, Devendra Jhajharia for para javelin, Sheetal Devi for archery and Jhulan Goswami for cricket. Write one body feature that helps in that sport. Write one thing that is not about the body.  
   *Parent says:* Which sport suits long arms? Which suits a small, strong body? What does every sport also need besides a body?  
   *Child mode:* Add an athlete to each card. Write what the body needs and what else the sport needs.
   - Ask: Is there one body that is best at all six sports? (good: No. Different sports reward different bodies.; Any honest answer with an example.)
@@ -500,115 +505,112 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
   - Note: A heavier sole needs more push to slide, but the tray has to be tilted to the same angle. The grip number does not change with weight, to a first approximation. See if your test agrees.
 
 ## Worksheets
-### A throw is two moves (core) (core, 15 questions)
-1. (mcq) A ball is thrown at 20 metres per second at 45 degrees. Its forward and upward speeds are about:  
-   Options: 20 and 20 metres per second / 14 and 14 metres per second / 10 and 10 metres per second  
-   **Answer:** 14 and 14 metres per second. *Why:* The speed splits into two equal parts at 45 degrees. Each is 20 divided by about 1.41, which is about 14.
-2. (fill) With no air, 30 degrees goes 35 metres. At the same speed, 60 degrees goes ____ metres.  
-   **Answer:** ['35']. *Why:* 30 + 60 = 90, so with no air the two throws go the same distance.
-3. (truefalse) With no air, a throw at 75 degrees goes as far as a throw at 15 degrees.  
-   **Answer:** True. *Why:* 75 + 15 = 90. Two angles that add up to 90 degrees go equally far.
-4. (count) A ball moves forward at 14 metres per second for 2.9 seconds. How many metres does it go?  
-   **Answer:** 41. *Why:* 14 × 2.9 = 40.6, which is about 41 metres. The forward speed stays the same, so distance is speed times time.
-5. (sort) Sort each fact about a throw with no air.  
-   **Answer:** stays the same all through the flight → Forward motion; is slowed by gravity on the way up → Up-and-down motion; is sped up by gravity on the way down → Up-and-down motion; times the time in the air gives the distance → Forward motion. *Why:* Gravity acts only up and down. The forward speed stays steady, so the distance is the forward speed times the time in the air.
-6. (match) Match each bend of a cricket ball to its cause.  
-   **Answer:** swing → seam and shine in the air; drift → spin in the air; turn → spin gripping the pitch; reverse swing → old rough ball bowled very fast. *Why:* Swing and drift happen in the air and turn happens at the bounce. Reverse swing is still a puzzle.
-7. (order) Put these throws in order from the shortest to the longest, with no air.  
-   **Answer:** ['80 degrees', '20 degrees', '60 degrees', '45 degrees']. *Why:* The distances follow the angle number: 80 gives about 0.34, 20 gives 0.64, 60 gives 0.87 and 45 gives 1.
-8. (mcq) A bowler says the ball swings more on a cloudy day. What do wind-tunnel scientists find?  
-   Options: Clouds always make a ball swing / Weather has no effect on anything / It is hard to show that weather alone makes the difference  
-   **Answer:** It is hard to show that weather alone makes the difference. *Why:* The state of the ball and the way it is bowled seem to matter more. This is still debated.
-9. (mcq) A bowler rubs one side of the ball on her trousers. Why?  
-   Options: To keep one side shiny and smooth / To make the ball spin / To flatten the seam  
-   **Answer:** To keep one side shiny and smooth. *Why:* The shiny side and the rough side make the air behave differently, which makes the ball swing.
-10. (write) Why do real throwers release a little below 45 degrees?  
-   **Answer:** The hand is above the ground, which makes a flatter throw better. A thrower can also throw faster at a lower angle. Air slows the ball too, and that favours a lower angle.. *Why:* A strong answer names at least two of: the height of the hand, a harder push at low angles and the air.
-11. (draw) Draw the paths of a 30 degree throw and a 60 degree throw on one picture. Mark where each lands.  
-   **Answer:** Two arcs from the same point: a flat one and a high one, which land at the same place if there is no air, or the flat one farther if there is.. *Why:* With no air, the two paths land together, because 30 + 60 = 90.
-12. (perspective) Imagined views on how to find your best throwing angle.  
-   **Answer:** Answers vary. A strong answer says practice found many methods and physics explained them, so the two help each other.. *Why:* The two views are not opposed. Athletes found the Fosbury flop by trying, and the sums came later.
-13. (truefalse) A ball that swings and a ball that spins bend for the same reason.  
-   **Answer:** False. *Why:* Swing comes from the seam and the shine. A spinning ball bends because of its spin, which is drift in the air and turn at the bounce.
-14. (mcq) A throw at 60 degrees stays up longer than one at 30 degrees. What goes with this?  
-   Options: A faster forward speed / A heavier ball / A slower forward speed  
-   **Answer:** A slower forward speed. *Why:* A steeper throw puts more of the speed into going up, so less goes forward.
-15. (fill) A thrown stick tumbles, but its balance point follows a smooth ____.  
-   **Answer:** ['curve']. *Why:* The balance point follows the curve of a thrown ball, however the stick turns.
+### Throws, angles and the bends of a cricket ball (core) (core, 15 questions)
+1. (mcq) What does gravity change about a thrown ball?  
+   Options: Its forward speed / Its up-and-down speed / Neither of them / Both equally  
+   **Answer:** Its up-and-down speed. *Why:* Gravity acts only downward. It takes speed off the upward movement and then adds speed to the downward movement.
+2. (fill) Gravity takes about ____ metres per second off the upward speed every second.  
+   **Answer:** ['10', '9.8', 'ten']. *Why:* Then it adds the same to the downward speed.
+3. (truefalse) With no air, 30 degrees and 60 degrees go the same distance.  
+   **Answer:** True. *Why:* True. They add up to 90 degrees, and they simply swap the forward speed and the time in the air.
+4. (sort) Sort each bend of a cricket ball by where it happens.  
+   **Answer:** swing → In the air; drift → In the air; turn → At the bounce; reverse swing → In the air; a carrom ball gripping the pitch → At the bounce. *Why:* Swing and drift need air. Turn needs only the pitch.
+5. (match) Match each bend to its cause.  
+   **Answer:** swing → the seam, and one side being shinier; drift → a spinning ball dragging air round; turn → a spinning ball gripping the pitch; reverse swing → an old rough ball bowled very fast. *Why:* Three different bends have three different causes.
+6. (order) Put these steps in order to work out how far a throw goes.  
+   **Answer:** ['Find the forward speed and the upward speed', 'Find how long the ball takes to stop rising', 'Double it for the time in the air', 'Multiply the forward speed by that time']. *Why:* The upward speed sets the time in the air, and the forward speed turns that time into distance.
+7. (count) A ball moves forward at 14 metres per second for 3 seconds in the air. How far does it go?  
+   **Answer:** 42. *Why:* 14 × 3 = 42. The forward speed stays the same all the way, with no air.
+8. (write) Name two things that the no-air sum leaves out, and say what each does to a real throw.  
+   **Answer:** The air slows a light ball a great deal and shortens its flight. The hand lets go above the ground, which gives extra time in the air, and a body throws harder at some angles than others.. *Why:* The sum is a good guide for a heavy ball and a poor one for a light ball or a jumper.
+9. (draw) Draw the path of a thrown ball. At three points, show the forward arrow and the up-and-down arrow.  
+   **Answer:** A curved path. The forward arrow is the same length at every point. The up arrow is long at the start, zero at the top and points down on the way back.. *Why:* A throw is two movements at once.
+10. (perspective) Does a cloudy, humid day help a ball to swing?  
+   **Answer:** Answers vary. A strong answer plans a fair test, such as the same ball and bowling speed on cloudy and clear days, and respects bowlers' experience.. *Why:* Nobody has settled it.
+11. (mcq) What is a grip number?  
+   Options: How heavy a shoe is / The speed a runner can reach / How rough a track looks / The push to slide a thing divided by its weight  
+   **Answer:** The push to slide a thing divided by its weight. *Why:* A book of 10 newtons that slides when pushed with 4 newtons has a grip number of 0.4.
+12. (truefalse) Kabaddi players often play barefoot because bare skin grips well.  
+   **Answer:** True. *Why:* True. Bare skin grips well, and the player senses the ground.
+13. (mcq) Why does a shuttlecock drop steeply after a hard smash?  
+   Options: Air slows the light shuttle a great deal / The shuttle is heavy / Gravity is stronger for it / The racket is wet  
+   **Answer:** Air slows the light shuttle a great deal. *Why:* The skirt drags on the air, and the shuttle loses most of its speed within a few metres.
+14. (odd) Which is the odd one out? Spikes, studs, bare feet on a mat, carrom powder.  
+   **Answer:** Carrom powder, because it takes grip away. The others add grip.. *Why:* Each sport sets the grip it needs.
+15. (mcq) A kite is steady. What must be true of the forces on it?  
+   Options: The lift is bigger than all the others / Only the string pulls / They cancel out / The wind has stopped  
+   **Answer:** They cancel out. *Why:* A steady kite is not moving, so the lift, the wind push, the weight and the string's pull must cancel.
 ### Grip, kites and bodies (stretch) (stretch, 15 questions)
-1. (mcq) A runner must speed up at 4 metres per second each second. About what grip number does she need?  
-   Options: About 4 / About 0.04 / About 0.4  
-   **Answer:** About 0.4. *Why:* The grip number is the speeding up divided by 9.8. 4 ÷ 9.8 is about 0.4.
-2. (fill) At 4 metres per second with a grip number of 0.8, the tightest bend has a radius of about ____ metres.  
-   **Answer:** ['2']. *Why:* The radius is speed times speed divided by the grip number times 9.8. 16 ÷ 7.84 is about 2.
-3. (count) A kite weighs 0.5 newtons and the wind lifts it with 2 newtons. How many newtons must the string pull down?  
-   **Answer:** 1.5. *Why:* The lift is 2 up and the weight is 0.5 down, which leaves 1.5 up. The string must pull 1.5 down.
-4. (mcq) A kite string at 45 degrees pulls back along the ground and down. What is true of the two pulls?  
-   Options: They are equal / The downward pull is bigger / The pull along the ground is zero  
-   **Answer:** They are equal. *Why:* At 45 degrees the two sides of the triangle of forces are equal. Here each is 1.5 newtons, and the string pulls about 2.1.
-5. (sort) Sort each one by whether it adds grip or takes it away.  
-   **Answer:** carrom powder → Takes grip away; a sprinter's spikes → Adds grip; a yoga mat → Adds grip; chalk on a gymnast's hands → Adds grip; a wet tiled floor → Takes grip away. *Why:* Players tune grip up and down. Carrom wants little, and most other sports want a lot.
-6. (match) Match each athlete to her or his sport.  
-   **Answer:** Mary Kom → boxing; Anju Bobby George → long jump; P. T. Usha → hurdles; Devendra Jhajharia → para javelin. *Why:* Each of these athletes is a champion in a sport that rewards a different body.
-7. (order) Put these parts of a spinner's ball in order.  
-   **Answer:** ['The ball leaves the hand', 'It drifts in the air', 'It bounces on the pitch', 'It turns off the pitch']. *Why:* Drift happens in the air before the bounce. Turn happens at the bounce, so it comes last.
-8. (mcq) A runner's speed halves before a turn. The tightest bend she can take becomes:  
-   Options: Half as wide / A quarter as wide / The same  
-   **Answer:** A quarter as wide. *Why:* The radius depends on the speed times itself. Half the speed gives half times half, which is a quarter.
-9. (mcq) Why does a gymnast put chalk on her hands?  
-   Options: To keep the hands dry so that the grip stays high / To make the bar slippery / To make her lighter  
-   **Answer:** To keep the hands dry so that the grip stays high. *Why:* Chalk takes up sweat and keeps friction high. The aim in this sport is more grip.
-10. (truefalse) When a sprinter pushes back on the ground, the ground pushes her forward.  
-   **Answer:** True. *Why:* The friction between the shoe and the ground is the only forward push on her. The ground's push is what speeds her up.
-11. (write) Explain with the three forces why a kite hangs steady.  
-   **Answer:** The wind lifts it up and pushes it along, and its weight pulls it down. The string pulls back and down. When all the forces cancel, the kite is not speeding up in any direction, so it hangs steady.. *Why:* A strong answer names the lift, the wind push, the weight and the string's pull, and says they cancel.
-12. (draw) Draw a kite with arrows for lift, wind push, weight and the string's pull.  
-   **Answer:** A kite with four arrows: lift up, wind push along the ground, weight down and the string's pull back and down.. *Why:* The string's pull is the one that cancels the other three.
-13. (perspective) Imagined views on springy running shoes.  
-   **Answer:** Answers vary. Neither view is marked right. A strong answer says where she would draw the line and why.. *Why:* This is a real debate. The rules limit the thickness of the sole, and people still disagree about fairness.
-14. (mcq) Why is no one body type best at all sports?  
-   Options: All sports are the same / Each sport rewards a different mix of size, reach and strength / Only height matters  
-   **Answer:** Each sport rewards a different mix of size, reach and strength. *Why:* Long arms help in throwing, a small light body helps in gymnastics and short strong levers help in lifting.
-15. (mcq) A para athlete throws a javelin from a seated frame. What is fair to say?  
-   Options: She cannot find a best angle / The sum tells her the angle exactly / Her best angle is found by trying, and may differ  
-   **Answer:** Her best angle is found by trying, and may differ. *Why:* Everyone has a different best angle, since arms, heights and strength differ. Trying shows each person's own.
+1. (mcq) A runner weighs 300 newtons. The grip number is 0.6. What is the most the ground can push her forward?  
+   Options: 120 newtons / 300 newtons / 180 newtons / 500 newtons  
+   **Answer:** 180 newtons. *Why:* 0.6 × 300 = 180 newtons. This is the most the ground can push, and pushing harder makes her foot slip.
+2. (mcq) A runner doubles her speed on the same ground. What happens to the tightest bend she can hold?  
+   Options: It becomes four times as wide / It becomes twice as wide / It stays the same / It becomes half as wide  
+   **Answer:** It becomes four times as wide. *Why:* Half the speed gives a bend four times as tight, so double the speed gives a bend four times as wide.
+3. (truefalse) Spikes raise the grip between a shoe and a track.  
+   **Answer:** True. *Why:* True. Spikes dig into the track, and the shoe can no longer simply slide.
+4. (fill) The grip number is the push needed to slide a thing divided by its ____.  
+   **Answer:** ['weight']. *Why:* For a 10 newton book that slides at 4 newtons, the grip number is 4 ÷ 10 = 0.4.
+5. (sort) Sort each by whether it adds grip or removes it.  
+   **Answer:** a sprinter's spikes → Adds grip; chalk powder on a mallakhamb player's hands → Adds grip; fine powder on a carrom board → Removes grip; a footballer's studs on grass → Adds grip; bare feet on a kabaddi mat → Adds grip. *Why:* Friction is neither good nor bad. Each sport sets the grip it needs.
+6. (match) Match each athlete to what she or he is known for.  
+   **Answer:** Mary Kom → six world boxing titles in light weight classes; Devendra Jhajharia → javelin with one arm, two Paralympic golds; Sheetal Devi → archery with her feet, a Paralympic medal in 2024; Dick Fosbury → going over the high jump bar backwards, in 1968. *Why:* Each found a way of moving that fits the body they have.
+7. (order) Put these steps in order to find the string's pull on a kite.  
+   **Answer:** ['Lift minus weight leaves 1.5 newtons up', 'The string must pull 1.5 newtons down', 'The wind pushes 1.5 along, so the string pulls 1.5 back', 'Add the two pulls to get about 2.1 newtons along the string']. *Why:* The two equal pulls make the string slant at 45 degrees.
+8. (write) Why must the forces on a kite cancel when the kite stays still? Use the words lift, weight and string.  
+   **Answer:** A steady kite is not moving, so nothing is left over. The lift is cancelled by the weight and the string's downward pull, and the wind's push is cancelled by the string's pull back.. *Why:* Equal pulls down and back make the string slant at 45 degrees.
+9. (write) Explain why a long jumper takes off near 20 degrees and not 45.  
+   **Answer:** She arrives at about 10 metres per second and can add only a little upward speed in one step. To leave at 45 degrees she would have to slow down a great deal, and speed matters more than angle.. *Why:* Real jumps differ a little, because the body starts tall and lands low.
+10. (draw) Draw a kite with arrows for the lift, the wind push, the weight and the string's pull. Label each arrow.  
+   **Answer:** A kite with an arrow up for lift, an arrow along for wind push and a short arrow down for weight. Add an arrow along the string, slanting down and back.. *Why:* A kite stays up when the forces on it balance.
+11. (perspective) What do athletes' stories say about the 'best' body for sport?  
+   **Answer:** Answers vary. A strong answer says that different sports reward different bodies, and that each athlete found a way of moving that fits her body.. *Why:* No one kind of body is the right one.
+12. (mcq) On a wet floor the grip number falls from 0.9 to 0.5. What must a runner do?  
+   Options: Start harder / Start more gently, or she slips / Nothing changes / Wear heavier shoes  
+   **Answer:** Start more gently, or she slips. *Why:* The ground can push her with less force, so she has to start more gently.
+13. (count) A book weighing 10 newtons starts to slide when pushed with 5 newtons. What is the grip number?  
+   **Answer:** 0.5. *Why:* 5 ÷ 10 = 0.5. The number depends on the two surfaces.
+14. (truefalse) Swing and drift need air, but turn needs only the pitch.  
+   **Answer:** True. *Why:* True. Turn happens at the bounce, when the spinning ball grips the pitch.
+15. (mcq) A coach with a camera and a calculation suggests a change that a player would never have tried. What does this show?  
+   Options: Cameras make players faster / Coaches are always right / The sums have replaced players' methods / Players found methods by trying, and sums can give something back  
+   **Answer:** Players found methods by trying, and sums can give something back. *Why:* Fosbury's method came first and the physics later. Today the sums give something back.
 ### Sums, weather and rules (challenge) (challenge, 15 questions)
-1. (mcq) A friend says every thrower should use 45 degrees because the sum says so. What is the best reply?  
-   Options: The sum leaves out air and the body / Your friend is right, since sums never fail / The sum is useless, so ignore it  
-   **Answer:** The sum leaves out air and the body. *Why:* The sum is right for a ball with no air and a machine arm. Real throws differ, so test your own.
-2. (mcq) A ball is thrown from the ground to a 3 metre roof at 12 metres per second, no air. Best angle:  
-   Options: Below 45 degrees / Above 45 degrees / Exactly 45 degrees  
-   **Answer:** Above 45 degrees. *Why:* The ball must land higher than it started, so it needs a steeper throw to stay up long enough. The sum gives about 52 degrees.
-3. (fill) At 10 metres per second and 45 degrees, with no air, a ball goes about ____ metres.  
-   **Answer:** ['10']. *Why:* The range is speed times speed divided by 9.8. 100 ÷ 9.8 is about 10.
-4. (count) At 10 metres per second and 30 degrees, with no air, how far does a ball go? Use 0.87 for the angle.  
-   **Answer:** 9. *Why:* The range is 100 × 0.87 ÷ 9.8, which is about 8.9, or 9 metres.
-5. (truefalse) Scientists have fully explained why a cloudy day changes a ball's swing.  
-   **Answer:** False. *Why:* Many bowlers believe it, and wind-tunnel scientists have found it hard to show. This is still debated.
-6. (sort) Sort each claim by how settled it is.  
-   **Answer:** a throw's path with no air is a parabola → Well understood; whether cloud helps a ball to swing → Still debated; whether springy shoes are fair → Still debated; a steady kite's forces cancel → Well understood. *Why:* The parabola and the kite are settled physics. Weather and fairness are open questions.
-7. (mcq) Why must kite thread be plain cotton?  
-   Options: Plain thread flies higher / Plain thread is cheaper / Sharp or coated thread can cut birds and people  
-   **Answer:** Sharp or coated thread can cut birds and people. *Why:* A kite is a game, and a game should not put others at risk. Plain thread is safe.
-8. (mcq) Without air, which of a cricket ball's three bends could still happen?  
-   Options: Swing, because it comes from the seam / Turn, because it comes from the bounce / Drift, because it comes from the spin  
-   **Answer:** Turn, because it comes from the bounce. *Why:* Swing and drift need air. Turn comes from the spinning ball gripping the pitch.
-9. (write) Athletes found good methods by trying, and sums explained them later. What does each add?  
-   **Answer:** Trying finds what works, even when nobody knows why. The sums explain why it works, and they can show new things to try. The two lead each other.. *Why:* A strong answer says what practice gives and what physics gives.
-10. (draw) Sketch a runner's foot on the ground. Show her push on the ground and the ground's push on her.  
-   **Answer:** A foot with an arrow pointing backwards on the ground and an arrow pointing forwards on the foot.. *Why:* The ground pushes her forward because of friction.
-11. (perspective) Imagined views on who should decide the rules for kite flying.  
-   **Answer:** Answers vary. A strong answer gives a rule such as plain thread only, and says who should decide it and why.. *Why:* A game that puts others at risk affects more people than the players. Both views have a point.
-12. (mcq) A ball is thrown outwards from a high balcony. Compared with a throw from the ground, the best angle is:  
-   Options: Higher / The same / Lower  
-   **Answer:** Lower. *Why:* The long fall gives extra time, and a flatter throw makes good use of it.
-13. (odd) Which is the odd one out, and why? A javelin, a shot put, a long jump, a marathon.  
-   **Answer:** A marathon, because the others are about a thing or a body flying through the air.. *Why:* A projectile flies through the air with nothing pushing it on.
-14. (mcq) What is the fairest conclusion from three throws at each angle in the Throw Test?  
-   Options: Report the middle values, even if not 45 / Throw until 45 degrees wins / Ignore throws that disagree with the sum  
-   **Answer:** Report the middle values, even if not 45. *Why:* A fair test reports what happened. The sum is a guide and the floor is the test.
-15. (truefalse) Flying a kite always puts others at risk.  
-   **Answer:** False. *Why:* With plain thread, away from roads, power lines and roof edges, a kite is safe. The risk comes from thread that cuts, or from flying in the wrong place.
+1. (mcq) A hand lets go of a ball about 2 metres above the ground. What does that do to the best angle?  
+   Options: Raises it above 45 degrees / Lowers it a little below 45 degrees / Makes it exactly 45 degrees / Makes it 90 degrees  
+   **Answer:** Lowers it a little below 45 degrees. *Why:* The extra height gives extra time in the air, and a flatter throw uses that time better. For a throw at 12 metres per second the best angle is about 42 degrees.
+2. (mcq) Tests with damp air in wind tunnels showed no clear change in swing. What can we fairly say?  
+   Options: Bowlers are lying / Damp air is heavier / Clouds always help swing / Bowlers' belief is not yet explained by tests  
+   **Answer:** Bowlers' belief is not yet explained by tests. *Why:* The belief rests on thousands of matches. Perhaps something else changes on cloudy days, and nobody has settled it.
+3. (truefalse) Reverse swing happens with a new ball bowled slowly.  
+   **Answer:** False. *Why:* False. Reverse swing needs an old, rough ball bowled very fast.
+4. (fill) A wrestler in an akhara works on soft, raked ____, which lets a body slide a little as it lands.  
+   **Answer:** ['earth', 'soil', 'mud']. *Why:* Someone has chosen the two surfaces to get the right grip number.
+5. (write) Why does the no-air sum work well for a heavy cricket ball but badly for a shuttlecock?  
+   **Answer:** A heavy ball keeps most of its speed, so air hardly changes its path. A shuttlecock weighs about 5 grams and its skirt drags on the air, so it loses most of its speed within a few metres.. *Why:* Air slows a light ball a great deal.
+6. (write) Name two Indian athletes from different sports and say what each shows about bodies and sport.  
+   **Answer:** For example Mary Kom, a boxer in light weight classes, and Devendra Jhajharia, who throws the javelin with one arm. Each found a way of moving that fits the body they have.. *Why:* No one kind of body is best at every sport.
+7. (draw) Draw a runner on a bend, and show where the sideways push on her feet comes from.  
+   **Answer:** A runner leaning into a curved track. An arrow points sideways from the ground to her foot and is labelled friction.. *Why:* Turning needs sideways grip, and its limit depends strongly on speed.
+8. (perspective) Should a race compare runners or their shoes?  
+   **Answer:** Answers vary. A strong answer weighs fair equipment against the view that equipment has always been part of sport. It may name athletes as people to hear.. *Why:* Some say better equipment has always been part of sport, and others disagree.
+9. (order) Put the story of the high jump in order.  
+   **Answer:** ['High jumpers went over the bar face down or sideways', 'Dick Fosbury went over backwards, head first, with his back arched', 'He won the Olympic gold in 1968 CE', 'The physics later showed that the balance point can pass below the bar']. *Why:* Players found the best methods by trying, and the sums came later.
+10. (mcq) Why does a kite string slant at 45 degrees in the worked example?  
+   Options: The pulls down and back are equal / The kite is heavy / The wind is steady / The string is thin  
+   **Answer:** The pulls down and back are equal. *Why:* Equal pulls down and back make a 45 degree slant.
+11. (truefalse) Glass-coated or nylon manja is safe to use for kite flying.  
+   **Answer:** False. *Why:* False. Manja cuts birds and people, and was banned across India in 2017 CE. Use plain cotton thread only.
+12. (count) A runner weighs 600 newtons and the grip number is 0.9. What is the most the ground can push her forward?  
+   **Answer:** 540. *Why:* 0.9 × 600 = 540 newtons.
+13. (mcq) A kho-kho chaser may not turn back, but she grips the pole and swings round. What does the pole give her?  
+   Options: More speed / More weight / The sideways pull that her feet could not / Less friction  
+   **Answer:** The sideways pull that her feet could not. *Why:* Turning needs sideways grip. The pole gives a sideways pull when her feet would slide.
+14. (mcq) Why do kabaddi and kho-kho players often play barefoot?  
+   Options: Bare skin grips well and the player senses the ground / Shoes are not allowed / Shoes make the ground slippery / The ground is too soft for shoes  
+   **Answer:** Bare skin grips well and the player senses the ground. *Why:* Bare skin grips well on earth or on a mat, and the player can sense the ground.
+15. (odd) Which is the odd one out? Wide feet, bent knees, a low balance point, standing on tiptoe.  
+   **Answer:** Standing on tiptoe, because it raises the balance point and shrinks the base. The others help a kabaddi defender stay steady.. *Why:* A body tips over when its balance point moves beyond its base.
 
 ## Videos
 - **Projectile Motion & Parabolas [Science of NFL Football]** (National Science Foundation News, 4 min) id `HB4ws7RoA3M`: To see the curve a thrown ball follows, and how the path depends on the angle of the throw. *Check:* 
@@ -616,51 +618,42 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 - **Cherry-Picking | How the New Ball Swings** (BYJU'S, 3 min) id `ylu7kdmakTA`: To see why a new cricket ball swings in the air, from the seam and the shine. *Check:* 
 
 ## Quiz
-1. (mcq) A ball flies with no air slowing it. Which part of its motion stays steady?  
-   Options: The up-and-down speed / The forward speed / Both speeds  
-   **Answer:** The forward speed. *Why:* Gravity acts only up and down, so it changes the up-and-down speed. The forward speed stays the same.
-2. (mcq) One ball rolls off a table edge. Another drops from the edge at the same moment. Which lands first?  
-   Options: The dropped ball / The rolled ball / They land together  
-   **Answer:** They land together. *Why:* The two moves do not disturb each other. Sideways motion does not change how fast the ball falls.
-3. (mcq) With no air, which two throws at the same speed land in the same place?  
-   Options: 30 and 60 degrees / 30 and 40 degrees / 45 and 60 degrees  
-   **Answer:** 30 and 60 degrees. *Why:* Two angles that add up to 90 degrees go the same distance. 30 + 60 = 90. The other pairs do not add to 90.
-4. (mcq) Why does a very high throw fall short of the best throw?  
-   Options: Gravity is stronger on high throws / A high ball weighs more / It stays up long but moves slowly forward  
-   **Answer:** It stays up long but moves slowly forward. *Why:* Time in the air and forward speed pull in opposite directions. The best throw balances the two.
-5. (mcq) Real throwers often release a little below 45 degrees. Which is a reason?  
-   Options: The hand starts high, and the body throws harder at lower angles / The sum is wrong at 45 degrees / Gravity is weaker on low throws  
-   **Answer:** The hand starts high, and the body throws harder at lower angles. *Why:* The hand is above the ground, which favours a flatter throw. Arms and legs are better placed for a low push. The sum is right for its own question.
-6. (mcq) A shuttlecock hit hard slows quickly and falls steeply. Why?  
-   Options: Gravity pulls feathers harder / Air slows light things much more than heavy ones / It stops spinning  
-   **Answer:** Air slows light things much more than heavy ones. *Why:* The skirt of feathers or plastic drags on the air. A heavy cricket ball loses much less speed.
-7. (mcq) Which bend of a cricket ball happens after it bounces?  
-   Options: Turn, as the spin grips the pitch / Swing, from the seam / Drift, from the shine  
-   **Answer:** Turn, as the spin grips the pitch. *Why:* Swing and drift happen in the air. Turn happens when a spinning ball grips the pitch and changes direction.
-8. (mcq) A fast bowler keeps one side of the ball shiny and the other rough. What is this for?  
-   Options: To help it turn off the pitch / To help the ball swing in the air / To make it heavier  
-   **Answer:** To help the ball swing in the air. *Why:* The rough side and the seam make the air cling longer on that side, and the ball is pushed the other way.
-9. (mcq) A runner's shoe has a grip number of 0.5 on a track. About how fast can she speed up?  
-   Options: 0.5 metres per second, each second / 50 metres per second, each second / 5 metres per second, each second  
-   **Answer:** 5 metres per second, each second. *Why:* The greatest speeding up is the grip number times 9.8, which is about 4.9. The ground can push her forward only as hard as friction allows.
-10. (mcq) What does powder on a carrom board do?  
-   Options: Raises friction, so coins stop sooner / Lowers friction, so coins slide far / Makes coins heavier  
-   **Answer:** Lowers friction, so coins slide far. *Why:* A fine powder separates the coin from the board. Less rubbing means the coin slides farther.
-11. (mcq) A runner slows from 6 to 3 metres per second before a sharp turn. Why?  
-   Options: Her shoes grip better when slow / The ground tilts / A slower runner can turn much tighter without slipping  
-   **Answer:** A slower runner can turn much tighter without slipping. *Why:* The tightest turn depends on the speed times itself. Half the speed makes the tightest turn a quarter as wide.
-12. (mcq) A kite hangs steady in the sky. What does this say about the forces on it?  
-   Options: They cancel out / Only the wind acts on it / The string is slack  
-   **Answer:** They cancel out. *Why:* A steady kite is not speeding up in any direction, so the lift, the wind push, the weight and the string's pull add up to zero.
-13. (mcq) A gust of wind blows on a steady kite. What does the flier feel?  
-   Options: A weaker pull / No change / A stronger pull on the string  
-   **Answer:** A stronger pull on the string. *Why:* A stronger wind pushes and lifts harder, so the string must pull harder to hold the kite.
-14. (mcq) Which statement about bodies and sports is true?  
-   Options: Different sports reward different bodies, and none is best at all / Tall people win every sport / Small people cannot be champions  
-   **Answer:** Different sports reward different bodies, and none is best at all. *Why:* Long arms, short strong levers and a small light body each suit a different sport. Mary Kom and Devendra Jhajharia are champions in very different sports.
-15. (mcq) Athletes found many of the best ways of moving by trying them. What came after?  
-   Options: Nothing, since practice is enough / Physics explained why they work / Rules banned them  
-   **Answer:** Physics explained why they work. *Why:* Practice and physics lead each other. Athletes try, and physics explains, and sometimes explains something new to try.
+1. (mcq) A ball is in the air and no air slows it. What happens to its forward speed?  
+   Options: It slowly falls / It slowly rises / It stays the same / It stops at the top  
+   **Answer:** It stays the same. *Why:* Gravity acts only downward. Nothing pushes the ball forward or backward after it leaves the hand.
+2. (mcq) A stone goes straight up at 20 metres per second. Gravity takes 10 off each second. When does it stop rising?  
+   Options: After 2 seconds / After 20 seconds / After half a second / Never  
+   **Answer:** After 2 seconds. *Why:* 20 ÷ 10 = 2 seconds. It then takes the same time to come down.
+3. (mcq) With no air, which pair of angles lands at the same place?  
+   Options: 20 and 40 degrees / 10 and 50 degrees / 45 and 60 degrees / 25 and 65 degrees  
+   **Answer:** 25 and 65 degrees. *Why:* Angles that add up to 90 degrees land together. 25 + 65 = 90. The other pairs add up to 60, 60 and 105.
+4. (mcq) A javelin thrower lets go a little below 45 degrees. Why?  
+   Options: The sum is wrong / The hand starts high, and the body throws harder when flatter / Javelins are heavy / Wind pushes it  
+   **Answer:** The hand starts high, and the body throws harder when flatter. *Why:* The hand lets go about 2 metres up, and legs, back and arm drive harder forward than steeply upward. Speed matters more than angle.
+5. (mcq) A long jumper arrives at the board at 10 metres per second and takes off at about 20 degrees. Why not 45?  
+   Options: The sand pit is soft / Gravity is weaker at the board / A steep take-off would cost too much forward speed / The board is too short  
+   **Answer:** A steep take-off would cost too much forward speed. *Why:* In one short step she can add only a little upward speed. To leave at 45 degrees she would have to slow down a great deal.
+6. (mcq) A fast bowler's ball curves in the air because of the seam and one shiny side. What is this bend called?  
+   Options: Turn / Swing / Drift / Bounce  
+   **Answer:** Swing. *Why:* Swing comes from the seam and the shine. Drift comes from spin, and turn happens at the bounce.
+7. (mcq) A spinning ball changes direction as it lands, because its spin grips the pitch. What is this called?  
+   Options: Swing / Drift / Reverse swing / Turn  
+   **Answer:** Turn. *Why:* Turn happens at the bounce and needs only the pitch. Swing and drift need air.
+8. (mcq) A runner weighs 500 newtons. The grip number is 0.8. What is the most the ground can push her forward?  
+   Options: 400 newtons / 625 newtons / 100 newtons / 500 newtons  
+   **Answer:** 400 newtons. *Why:* 0.8 × 500 = 400 newtons. Push harder than that and her foot slips back.
+9. (mcq) A runner halves her speed on the same ground. What happens to the tightest bend she can hold?  
+   Options: It stays the same / It becomes twice as tight / It becomes four times as tight / It becomes half as tight  
+   **Answer:** It becomes four times as tight. *Why:* Half the speed gives a bend four times as tight. This is why players slow down just before a sharp cut.
+10. (mcq) A carrom player shakes fine powder on the board. What is the aim?  
+   Options: To add grip / To make the board heavy / To stop the coins / To let the coins glide a long way  
+   **Answer:** To let the coins glide a long way. *Why:* Friction is neither good nor bad. Each sport sets the grip it needs, and a carrom player wants very little.
+11. (mcq) A steady kite has a lift of 2 newtons and a weight of 0.5 newtons. How hard must the string pull down?  
+   Options: 0.5 newtons / 1.5 newtons / 2 newtons / 2.5 newtons  
+   **Answer:** 1.5 newtons. *Why:* Weight cancels part of the lift, and 2 − 0.5 = 1.5 newtons of upward force is left. The string must cancel it.
+12. (mcq) Why do boxing and wrestling have weight classes?  
+   Options: So that people of like size meet / So the heaviest always wins / To make matches longer / Because heavy people are slower  
+   **Answer:** So that people of like size meet. *Why:* Different sports reward different bodies. Weight classes let people of like size meet.
 
 ## Applications
 - Watch a kho-kho match or a video. Find the two poles at the ends of the central lane and see how a chaser runs round one to change direction.
@@ -673,6 +666,7 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 - At a cricket match or a video of one, watch a spinner's ball. Notice if it curves in the air and if it changes direction when it lands.
 - Look at the sole of a shoe or chappal. Notice the grooves and bumps, and think about which jobs they do on a dry day and on a wet day.
 - On a windy day, look at a kite or a flag. Notice how the string or the pole pulls harder in a gust.
+- Try to balance a broom or a long spoon on one finger. Notice that it balances where its weight is evenly shared on both sides, and that this spot is not always in the middle.
 
 ## Open questions
 - **What is it about some days that makes a cricket ball swing more?** Many bowlers say it does, and wind-tunnel results are unclear. The state of the ball, the speed and the bowler's action all change on the same days, so it is hard to separate the causes.
@@ -684,6 +678,8 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 - Throw a paper ball at a flat angle and a high angle. Which goes farther? Is it what you thought?
 - Look at the sole of a shoe or chappal. Where are the grooves, and what do you think they do on a wet day?
 - If you could change one rule of a sport to make it fair to more kinds of bodies, which would you change?
+- If a ladle spins end over end through the air, which point of it moves in a smooth curve?
+- Why might a sport that is fair for one kind of body not be fair for another?
 
 ## Jokes
 - What angle does a javelin thrower like best? *One that is acute.*
@@ -694,10 +690,11 @@ Jaya laid the three paper balls side by side along the marks in the sand, from t
 - What do you call a ball thrown straight up? *A very short trip, with a long way down.*
 - Why does a spinner like a rough pitch? *It gives her something to grip.*
 - What did the physicist say to the thrower? *'Not bad, but your sum left out the air.'*
+- Why is a gilli like a clever dancer? *It tumbles all over the place, yet its balance point keeps one smooth path.*
 
 ## Connected maths
 - A ball is thrown at 12 metres per second with no air. Find its range at 15, 30 and 45 degrees, using range = speed × speed × angle number ÷ 9.8. The angle numbers are 0.5 for 15 degrees, 0.87 for 30 and 1 for 45. Which angle goes farthest? **About 7.3 metres at 15 degrees, 12.8 at 30 and 14.7 at 45. So 45 degrees goes farthest.**. Speed × speed = 144, and 144 ÷ 9.8 = 14.7. Multiply by each angle number: 14.7 × 0.5 = 7.3, 14.7 × 0.87 = 12.8, 14.7 × 1 = 14.7. (queues `math.lines-angles.angles.L5`)
-- A steady kite is lifted with 2 newtons and pushed along the ground with 1.5 newtons. It weighs 0.5 newtons. What are the string's downward pull and backward pull, and what is the length of the string's pull to the nearest tenth of a newton? Use a scale drawing with 2 centimetres for each newton. **The string pulls 1.5 newtons down and 1.5 newtons back. The pull along the string is about 2.1 newtons.**. Lift less weight is 2 − 0.5 = 1.5, so the string pulls down with 1.5. The wind pushes 1.5 along the ground, so the string pulls back with 1.5. Drawn at 2 centimetres for a newton, both arrows are 3 centimetres. The arrow along the string measures about 4.2 centimetres, which is 2.1 newtons. (queues `math.length.standard-units-length.L5`)
+- A steady kite is lifted with 3 newtons and pushed along the ground with 2 newtons. It weighs 1 newton. How hard must the string pull down, and how hard back? How long is the single pull along the string, to the nearest tenth of a newton? Use a drawing with 2 centimetres for each newton. **Down 2 newtons and back 2 newtons, so about 2.8 newtons along the string.**. The lift less the weight is 3 − 1 = 2, so the string pulls down with 2. The wind pushes 2 along the ground, so the string pulls back with 2. Drawn at 2 centimetres for a newton, both arrows are 4 centimetres. The arrow along the string measures about 5.7 centimetres, which is 2.8 newtons. (queues `math.length.standard-units-length.L5`)
 - A runner needs to speed up at 3 metres per second each second. On a dry track the grip number is 0.9. On a wet track it is 0.3. Can she do it on each? Use speeding up = grip number × 9.8. **On the dry track she can speed up by about 8.8, which is enough. On the wet track she can speed up by only about 2.9, which is not enough.**. 0.9 × 9.8 = 8.8, which is more than 3. 0.3 × 9.8 = 2.94, which is less than 3. The ground cannot push her harder than friction allows. (queues `math.multiplication.multiplication-facts.L5`)
 
 ## Song
@@ -716,12 +713,13 @@ How Fast, How Far, How Long? (sci.motion.L5): Topic-level song
 - [Printing of the throw cards and three worksheets](https://www.amazon.in/s?k=printer+paper+a4) (printing): About ₹2 a page at a local print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards and sheets by hand.
 
 ## Warm-up
-- What happens to the forward speed of a ball with no air slowing it? → It stays the same.
-- Which two angles go the same distance with no air? → Two angles that add up to 90 degrees, such as 30 and 60.
+- What is gravity? → The pull of the Earth. It acts only downward on a thrown ball.
 - What is friction? → The rubbing push between two surfaces that touch.
-- What does a spinner's ball do after it hits the pitch? → It turns, because the spin grips the pitch.
-- Is a ball thrown from a high balcony best thrown above or below 45 degrees? → Below 45 degrees.
-- What does the seam of a cricket ball do? → It trips the air so that the ball can swing.
+- What is a balance point? → The point where a thing balances. A thrown thing's balance point moves in a smooth curve.
+- What is a newton? → A unit of force. A guava of 100 grams presses on your palm with about 1 newton.
+- True or false: air slows a shuttlecock much more than a cricket ball. → True. The shuttle is light, and its skirt drags on the air.
+- Is the best angle for a ball thrown from a high balcony above or below 45 degrees? → Below 45 degrees.
+- True or false: people are animals too. → True. People are animals as well.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

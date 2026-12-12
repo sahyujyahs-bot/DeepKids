@@ -1,18 +1,18 @@
 # Design and build: why a tube needs a base, and what trees and engineers know about standing up
 `sci.making-things.design-and-build.L5`
 
-**Summary.** A paper tube rolled from one sheet is strong, and yet it topples at a light tap. Add a wide base, and the same tube stands. Why does a base do so much, and what does a tree's root system have to do with it? In this lesson you follow the whole design cycle, from the person who needs the thing to the failed test that makes the next version better. You see how the numbers behind balance explain a paper tube and a banyan. You see how engineers take ideas from living things and then test every copy.
+**Summary.** A tube rolled from one sheet of paper is strong enough to hold up a steel katori, and yet a light tap knocks it over. Tape the same tube to a wide base and it stands. Why does a base do so much, and how are the roots of a tree like a base? In this lesson you follow the engineers' design cycle. It runs from the person who needs a thing to the failed test that makes the next version better. You also see how designers borrow ideas from trees and bamboo, and why every borrowed idea still has to be tested.
 
-**Intro.** *Roll a sheet of paper into a tube and stand it on the table. It leans, wobbles and falls. Now stand a banyan tree in the same spot. Why does the tree stay up in a storm and your tube does not?* A tube is a strong shape, and a tree is a very tall one. Both have to stay upright, and both are pushed by wind or by a nudge. What makes the difference is not only the tube or the tree. Today you will build a paper stand that must hold a katori on top without falling, and you will test and improve it. You will find the number that says when a thing tips over. Then you will meet the people who design with that number in mind, from bridge growers in Meghalaya to the engineers who landed Chandrayaan-3.
+**Intro.** *Roll a sheet of paper into a tube and stand it on the table. Put a steel katori on top. Now tap the tube lightly. It falls at once. A banyan tree is far taller and carries a huge, heavy crown. Why does the tree stay up in a storm when your tube falls at a tap?* A tube is a strong shape, and still it will not stay standing. A tree is tall and top-heavy, and stays up for a hundred years. The difference lies at the bottom, where each one meets the ground. Today you will design a paper stand that must hold a katori without falling. You will test it, find out why it fails, and improve it, as engineers do. You will work out the tilt at which a stand tips over. Then you will meet people who design with living trees.
 
 ## Learning outcomes
-0. I can describe the steps of the design cycle and explain why it is a loop and not a straight line.
-1. I can write down what a design must do and what limits it, using numbers.
-2. I can score several ideas against a list of needs, and say how the winner changes when the needs change.
-3. I can explain why a rolled tube is stiffer than a flat sheet of the same paper.
-4. I can use a tipping angle to explain why a wider base makes a stand harder to topple, as roots do for a tree.
-5. I can say how designers take an idea from a living thing, and why every copy must still be tested.
-6. I can give an example of a failed test that led to a better design.
+0. You will be able to describe the steps of the design cycle, and explain why it is a loop and not a straight line.
+1. You will be able to write down what a design must do and what limits it, using numbers.
+2. You will be able to score several ideas against a list of needs, and say how the winner changes when the needs count differently.
+3. You will be able to explain why a rolled tube is stiffer than a flat sheet of the same paper.
+4. You will be able to work out when a stand tips over, and name two ways to make a stand steadier.
+5. You will find out how designers borrow an idea from a living being, and why every copy still has to be tested.
+6. You will be able to give an example of a failed test that led to a better design.
 
 ## Terms
 - **Design**: A plan for a thing that solves a problem for particular people. *e.g.* A school bench made in three heights is a design for children of different ages.
@@ -24,7 +24,7 @@
 - **Prototype**: A cheap, quick first version made to answer one question. *e.g.* A tailor makes a trial garment in old cotton before she cuts the silk.
 - **Test to failure**: Adding load or push until the design breaks or falls, to find the weakest point. *e.g.* Stack katoris on a paper tube one by one until it crumples.
 - **Load**: The weight or push that a thing has to carry. *e.g.* A katori resting on top of a paper tube is a load.
-- **Balance point**: The average of the places of all the parts of a thing, counting each by its mass. Also called the centre of mass. *e.g.* A paper tube's balance point is about halfway up it.
+- **Balance point**: The one point where all of an object's weight seems to act. Scientists call it the centre of gravity. *e.g.* A paper tube's balance point is halfway up, and a katori on top lifts it to about 30 centimetres.
 - **Tipping angle**: The angle a stand can be tilted before it falls over. *e.g.* A tall paper tube tips at about 13 degrees, and a wide stand tips at a larger angle.
 - **Base**: The part of a stand that touches the ground or table. The wider it is, the harder the stand is to tip. *e.g.* A card square taped under a paper tube is a base.
 - **Stiff**: Hard to bend. A stiff thing keeps its shape under a push. *e.g.* A rolled sheet of paper is stiff, and a flat sheet of the same paper flops.
@@ -34,229 +34,272 @@
 - **Grain**: The direction in which the fibres of paper mostly lie. Paper tears straighter and bends more easily along the grain. *e.g.* Tear a newspaper strip down the page and across it, and one tear will be straight.
 - **Fibre**: A very thin thread of material. Paper is made of plant fibres pressed together. *e.g.* Torn paper has a fuzzy edge of fibres.
 - **Root**: The part of a plant that grows into the soil, takes in water and holds the plant in place. *e.g.* A coconut palm has thick mats of thin roots spread wide near the surface.
-- **Prop root**: A root that grows from a branch down to the ground and thickens into a pillar. *e.g.* A banyan tree lowers prop roots from its branches.
+- **Prop root**: A root that grows from a branch down to the ground and thickens into a pillar. *e.g.* A banyan lowers prop roots from the branches down to the ground.
 - **Stilt root**: A root that arches out from the trunk and into the ground, so that the tree stands on the roots like legs. *e.g.* Mangroves at Pichavaram stand on stilt roots in soft mud.
 - **Biomimicry**: Taking an idea from how living things solve a problem and testing it as a design. *e.g.* A wide base for a paper tube is an idea taken from a banyan's roots.
 - **Trade-off**: A choice in which gaining one good thing means giving up some of another. *e.g.* A wider stand is more stable but takes more room.
 - **Universal design**: Making things that many different people can use, by asking the people who will use them. *e.g.* A ramp beside steps helps wheelchair users and parents with prams.
-- **Mass**: How much matter a thing holds. It is counted in kilograms or grams. *e.g.* A katori of 100 grams has more mass than a paper tube of 5 grams.
 - **Earthquake**: A shaking of the ground when rock deep below slips suddenly. *e.g.* Many people lost their homes in the Bhuj earthquake of 2001 CE.
-- **Fair test**: A test in which one thing is changed and everything else is kept the same. *e.g.* Test a tube with feet and without feet on the same board and the same cloth.
 - **Ratio**: A way to compare two numbers by dividing one by the other. *e.g.* A base half-width of 3.35 centimetres and a height of 15 centimetres have a ratio of about 0.22.
 - **Orbit**: The path of one thing round another that pulls it, such as a spacecraft round Mars. *e.g.* The Mars Orbiter Mission went into orbit round Mars.
+- **Engineer**: A person who designs and builds things to solve problems. *e.g.* An engineer builds a quick trial, tests it and improves it.
+- **Living root bridge**: A bridge made by guiding the roots of a living rubber fig tree across a stream, until the roots can be walked on. *e.g.* At Nongriat village a bridge with two decks has grown from one tree.
+- **Kerb cut**: A place where the edge of a pavement slopes down to the road, so wheelchairs, prams and handcarts can cross. *e.g.* A child pulling a trolley bag crosses the road easily at a kerb cut.
+- **Jugaad**: The everyday Indian skill of solving a problem at once with whatever is at hand. *e.g.* A cycle rickshaw kept running with a length of wire is back at work the same afternoon.
 
 ## Explanations
-### Design starts with a person and a need, and the first step is to ask who the thing is for · *defined*
-**Definition:** A design is a plan for a thing that solves a problem for particular people. A good design begins by finding out what those people need and what they already have.
+### Design starts with a person and a need. The first question is: who is this for? · *defined*
+**Definition:** To design is to plan a thing that solves a problem for particular people. A good design begins by finding out what those people need and what they already have.
 
-Mansukhbhai Prajapati is a potter in Gujarat. In 2001 a large earthquake shook Gujarat and broke much of his stock. Newspaper reports called the broken clay pots the poor man's fridge. This set him thinking of a clay cooler for people with no electricity or no money for a fridge. He made a clay cooler. Water seeps through the clay and evaporates, and the evaporating water takes heat from the inside, so the food stays cooler. It needs no electricity. He started with the people and what they had, and then chose the material and shape. A designer who starts with the shape first often builds something nobody asked for. A designer who starts with people usually finds a better problem to solve.
-- e.g. A school bench is made in three heights, because a Class 1 child and a Class 5 child do not have legs of the same length.
-- e.g. A water pot with two handles lets a person carry it on a hip or a head, depending on what they are used to.
-- e.g. A ramp beside a staircase is used by wheelchair users, parents with prams and delivery people.
+Mansukhbhai Prajapati is a potter from Gujarat. In 2001 a great earthquake struck the state, and many families lost everything in their homes. A newspaper printed a photograph of a broken clay water pot and called it the poor man's fridge. That set him thinking. Many families had no electricity, or no money for a fridge. What did they need? A way to keep vegetables and milk cool. What did they have? Clay and water. So he designed a cupboard made of clay. Water seeps slowly through its walls and dries off the outside. Drying takes heat away, so the inside stays cooler than the room. It uses no electricity. He began with the people, and only then chose a material and a shape.
 - e.g. A tailor measures the person before cutting any cloth.
-### Write what the design must do and what limits it, with numbers · *defined*
-**Definition:** A criterion is something the design must do, such as reach a height. A constraint is something that limits it, such as how much material, money or time there is.
+- e.g. School benches come in several heights, because a Class 1 child and a Class 5 child have legs of different lengths.
+- e.g. A ramp built beside steps for wheelchair users is also used by people pushing prams and handcarts.
+- **Designers who start from the user, such as Mansukhbhai Prajapati:** They first spend time with the people who have the problem. Only then do they decide what to make. On this view a clever object that nobody needs is a failed design.
+- **Inventors who start from a new material or a new effect:** Some useful things began with a discovery and found their users later. Sticky notes began with a glue that was too weak for its first purpose. On this view, playing with materials is also a way into design.
+### Engineers work in a loop called the design cycle: ask, imagine, plan, build, test, improve, and round again · *defined*
+**Definition:** The design cycle is the set of steps that engineers repeat. They find the need, think of ideas, plan one, build a trial version, test it and improve it. Each test sends the designer back to an earlier step.
 
-Here is the challenge for this lesson. Make a stand from one sheet of A4 paper and 40 centimetres of tape. It must be at least 25 centimetres tall. It must hold a steel katori that weighs 100 grams on top for ten seconds. It must stay up when you nudge it lightly. The height, the load and the nudge are criteria, and you can measure each. The one sheet and the 40 centimetres of tape are constraints. A grown-up may cut the paper with scissors, because a child does not use sharp tools in this lesson. With numbers, two people can test the same design and agree whether it works.
-- e.g. A criterion: the stand must be 25 centimetres tall. You can check it with a ruler.
-- e.g. A constraint: only one sheet of paper. You cannot add more when the first fails.
-- e.g. A school science fair asks for a model that fits on one table and is made of waste material.
-- e.g. A bus shelter must be tall enough for adults and must stay within a fixed cost for the town.
-### Make many ideas first, then score them, and notice that the winner depends on what counts most · *defined*
-**Definition:** A scoring table gives each idea a mark against each need. Adding the marks shows which idea fits best, but the winner can change when some needs count more than others.
+An engineer is a person who designs and builds things to solve problems. Engineers rarely get a design right the first time, and they do not expect to. They work round a loop. First they ask what is needed. Then they imagine many ways to meet the need. They choose one and plan it. They build a quick trial version. They test it, and the test shows what is wrong. Then they improve the design and test again. It is called a cycle because the end leads back to the start. A test may show a weak joint, so they go back to the plan. A test may even show that the need was misunderstood, so they go back to the very first question. A good design has usually been round the loop many times.
+- e.g. A cook perfecting a new sambar tastes, adjusts the tamarind and tastes again. That is a small design cycle.
+- e.g. The Class 3 lesson on design and build goes round the loop once with a boat. This lesson looks closely at each part of it.
+- e.g. A weaver in Kanchipuram tries a new border on a short sample length before setting up the whole loom.
+- **Teachers in engineering colleges such as the Indian Institutes of Technology:** They teach the cycle as named steps in order, because steps can be taught and checked. Different schools name five, six or seven steps.
+- **Many skilled makers, such as potters, weavers and carpenters:** They move between making and testing so fast that the steps cannot be told apart. The hand tests while it shapes. On this view the cycle is a description written afterwards, and real skill lives in practice.
+### Write down what the design must do and what limits it, using numbers · *defined*
+**Definition:** A criterion is something the design must do, such as reach a certain height. A constraint is a limit the designer must stay within, such as how much material, money or time there is.
 
-Sketch six ideas before you build one. Suppose three of them are a tall thin tube, a tube with a wide base and a cone. Score each out of 5 for height, for staying upright and for how easy it is to make. The thin tube gets 5, 1 and 5, which add to 11. The tube with a base gets 5, 4 and 5, which add to 14. The cone gets 3, 5 and 5, which add to 13. The tube with a base wins. Now say that staying upright counts three times as much, because the stand must survive a nudge. The tube with a base now has 5 plus 12 plus 5, which is 22. The cone has 3 plus 15 plus 5, which is 23. The cone wins. The numbers did not change. What counted changed.
-- e.g. A family chooses a school bag by weight, price and strength, and different families weigh these differently.
-- e.g. A town chooses a bridge design by cost, looks and strength, and the winner depends on which of these the town cares about most.
-- e.g. A farmer chooses a pump by cost, running cost and how easy it is to repair.
-- e.g. A group of children picks a game by how many can join, how long it takes and how much space it needs.
-### A prototype is a cheap, quick model that answers one question · *defined*
-**Definition:** A prototype is a first version made to test an idea. It is made of cheap material and is built to answer one question, not to look finished.
+The first step of the cycle, asking, must end in something exact. 'Make a strong stand' cannot be tested. Strong enough for what? Here is the challenge for this lesson, written so that it can be tested. Make a stand from one sheet of A4 paper and 40 centimetres of sticky tape. It must be at least 25 centimetres tall. It must hold a steel katori weighing 100 grams on top for ten seconds. It must stay up when nudged lightly. The height, the load and the nudge are criteria. Each one can be checked with a ruler, a kitchen scale or a finger. The single sheet and the 40 centimetres of tape are constraints. With numbers, two people can test the same stand and agree on whether it passed.
+- e.g. A criterion for a school bag: it must carry 5 kilograms of books without a strap tearing.
+- e.g. A constraint for a science fair model: it must fit on one desk and be made from waste material.
+- e.g. A bus shelter must be tall enough for a grown person to stand in, and must cost no more than the town has set aside.
+### Think of many ideas before building any, and score each one against the needs · *defined*
+**Definition:** A scoring table lists the ideas down the side and the needs along the top. Each idea gets a mark for each need. The totals show which idea fits the needs best.
 
-A tailor does not cut costly silk first. She cuts a trial garment in old cotton, fits it, pins it and marks the changes. Then she cuts the silk once. A prototype does the same job. You can ask one question of a paper stand: does it stay up when I add a katori? You can build the paper version in ten minutes, and if it fails you have lost very little. If you built the final stand out of wood first, you would lose a day and have more to mend. A good prototype is made to be thrown away. The knowledge you gain is what you keep.
-- e.g. An architect builds a cardboard model of a house before any brick is laid.
-- e.g. A cook tries a new masala in a spoonful of dal before cooking the full pot.
-- e.g. A kolam is first practised with a finger on a slate or in wet sand before it is drawn at the door.
-- e.g. A carpenter cuts a joint in a scrap of wood to test the fit.
-### Test to failure, repeat three times, and trust the weakest result · *defined*
-**Definition:** A test to failure keeps adding load until the design breaks or falls. A design can only be promised to carry what its weakest trial carried.
+The first idea that comes to mind is rarely the best one. So designers sketch many ideas before they build anything. For the paper stand, sketch six. Suppose three of them are a tall thin tube, a tube with a wide base and a cone. Now compare them fairly. Draw a table. Give each idea a mark out of 5 for height, for staying upright and for being easy to make. The thin tube gets 5 for height, 1 for staying upright and 5 for ease. That adds up to 11. The tube with a base gets 5, 4 and 5, which is 14. The cone gets 3, 5 and 5, which is 13. The tube with a base has the highest total. A table stops you from choosing an idea only because it was yours.
+- e.g. A family choosing a steel water filter can mark each one for price, size and how easy it is to clean.
+- e.g. Children choosing a game for the lunch break can mark each game for how many can join and how much space it needs.
+- e.g. A farmer choosing a pump marks each one for price, running cost and how easily it can be repaired nearby.
+### Change what counts most, and a different idea wins. So someone has to decide what counts · *defined*
+**Definition:** Needs are not all equally important. When one need is counted more heavily than the others, the totals in a scoring table change, and the winning idea can change with them.
 
-Stand your tube on a table and add katoris one by one until it buckles or falls. Say the first try holds 4 katoris, the second 5 and the third 3. What can you promise? You can promise 3, because on one day the design did fail at 3. Taking the best result would be a hopeful guess. Taking the average of 4 would hide the weak try. Engineers look at where it failed too. Did the paper crumple at the bottom or in the middle? Did the tape come off? The place of failure tells you what to fix. A stand that is never tested to failure only shows what it can do on a good day.
-- e.g. A bridge is loaded with more weight than it will ever carry, and the weakest part is found by where it gives way first.
-- e.g. A chair maker loads a new chair with sandbags and checks the joints.
-- e.g. A tester pulls the straps of a school bag until one tears and notes where it tore.
-- e.g. A lift has a limit painted on its wall well below what it could carry.
-### A rolled tube is stiffer than a flat sheet because the paper is moved far from the middle · *defined*
-**Definition:** When something bends, the material along the middle line is barely stretched or squeezed, and the material far from the line does most of the work. A tube puts all the material far from the middle.
+A scoring table looks like a machine that gives the answer. Look again. The tube with a base scored 5, 4 and 5, and the cone scored 3, 5 and 5. The tube won by 14 to 13. Now suppose the stand will sit on a wobbly desk. Staying upright matters most, so count that mark three times. The tube with a base now has 5 plus 12 plus 5, which is 22. The cone has 3 plus 15 plus 5, which is 23. The cone wins. No mark changed. What changed was the decision about what matters. That decision is made by people before any adding is done. So a table cannot choose for you. It only shows clearly what follows from your choice.
+- e.g. One family picks the lightest school bag and another picks the cheapest. Both chose well, for what they count most.
+- e.g. A town may choose a cheaper bridge or a more beautiful one. The engineers' numbers do not settle which matters more.
+- e.g. If a child who will use the stand says it must fit in a small corner, the wide base may lose marks.
+- **Engineers who use weighted tables:** They say that writing the weights down makes a hidden choice visible. Anyone who disagrees can see exactly where, and argue about that.
+- **Critics such as some community planners:** They say numbers can make a choice look more certain than it is. The people affected should help to set what counts, and some things they value cannot be given a mark at all.
+### A prototype is a quick, cheap trial version made to answer one question · *defined*
+**Definition:** A prototype is an early version of a design, made fast from cheap material. Its purpose is to test one thing, and not to look finished.
 
-Hold a flat sheet of A4 paper on its edge. It flops over at once. Now roll the same sheet along its short side into a tube about 6.7 centimetres across and 29.7 centimetres tall. The tube can hold the weight of a katori or more. The paper has not changed. Its weight, its fibres and its cost are the same. Only the shape changed. When a tube bends, one side is stretched and the other is squeezed. The paper at the stretched and squeezed sides resists. A tube has paper on every side, spread far from the middle line, so it resists bending in every direction. A flat sheet only resists in one direction.
-- e.g. A drinking straw holds its shape, while the same plastic flattened into a strip bends at a touch.
-- e.g. Bird bones are hollow tubes with thin walls, which keeps them light and stiff.
-- e.g. A wheat stalk and a bamboo pole are tubes, and so is a steel scaffold pipe.
-- e.g. A rolled newspaper can hold up a small light object, though the flat sheet cannot.
-### A tall, narrow tube tips over at a small tilt, and the tipping angle can be worked out · *defined*
-**Definition:** A stand tips over when a straight line dropped from its balance point falls outside the edge of its base. The tilt at which this happens is the tipping angle.
+After choosing an idea, do not build the final thing yet. Build a trial. A tailor making a silk blouse in a new cut first cuts the pieces from old cotton. She pins them on the customer and marks every change. Only then does she cut the silk, once. The cotton version is a prototype. It exists to answer a question. Your paper stand is a prototype too. Its question is simple. Does it stay up with a katori on top? You can build it in ten minutes. If it fails, you have lost one sheet of paper and learnt something. A prototype is made to be thrown away. What you keep is what you found out.
+- e.g. An architect builds a cardboard model of a house before a single brick is laid.
+- e.g. A kolam with a new pattern is first tried with a finger in sand or on a slate, before it is drawn at the door.
+- e.g. A cook tries a new masala in one ladle of dal before seasoning the whole pot.
+### Test until the design fails, do it three times, and trust the weakest result · *defined*
+**Definition:** A test to failure keeps adding load until the design breaks or falls. A design can be promised to carry only what it carried in its weakest trial.
 
-Your tube is 6.7 centimetres across and 30 centimetres tall. Its balance point is about halfway up, at 15 centimetres. Tilt the tube. The balance point moves sideways as the tube leans. When the line from the balance point straight down reaches the edge of the base, the tube falls. The edge is 3.35 centimetres from the middle, which is half of 6.7. The tipping angle is the angle whose ratio of 3.35 to 15 matches the tilt. That angle is about 13 degrees. Now put a 100 gram steel katori on top. It weighs about 20 times as much as the tube, so the balance point rises to about 30 centimetres. The angle falls to about 6 degrees. That is why a loaded tall tube topples at the slightest nudge.
-- e.g. A tall glass of water on a table tips with a small push, while a short wide bowl does not.
-- e.g. A bus with passengers standing on the top deck is more likely to tip than one with everyone seated below.
-- e.g. A person standing with feet together sways more than a person with feet apart.
-- e.g. A load of hay piled high on a bullock cart makes the cart tip on a slope.
-### A wide base raises the tipping angle, just as the roots of a tree hold the tree up · *defined*
-**Definition:** A wider base moves the edge of the base farther from the balance point, so the stand must lean farther before it tips.
+How should a prototype be tested? Gently is not enough. Push it until it fails. Stand your tube on the table and add katoris one at a time until it crumples or falls. Do this with three tubes made the same way. Say the first holds 4 katoris, the second 5 and the third 3. What can you promise? Only 3. Choosing 5 would be hoping. Choosing the average, 4, would hide the day it failed at 3. Then look at how each tube failed. Did the paper crumple near the bottom? Did the tape let go? The place where it failed tells you what to change. A design that has never been tested to failure has only shown what it can do on a good day.
+- e.g. The safe load painted inside a lift is far below the load at which the lift was found to fail.
+- e.g. A chair maker piles sandbags on a new chair and watches which joint opens first.
+- e.g. A maker of school bags pulls the straps on a machine until one tears, and notes where.
+### A rolled tube is far stiffer than the same paper lying flat, because the paper is moved away from the middle · *defined*
+**Definition:** When a thing bends, the material along its middle line is hardly strained. The material furthest from the middle does most of the resisting. A tube places all its material far from the middle.
 
-Fix the same 30 centimetre tube to a card base 15 centimetres across. The edge of the base is now 7.5 centimetres from the middle. With the balance point at 15 centimetres, the tipping angle is about 27 degrees. It was 13 degrees before. That is more than double. With the katori on top, the angle is about 14 degrees, compared with 6 without a base. The tube did not change at all. A grown-up can also cut four slits about 4 centimetres up from the bottom. Bend the strips out like feet, to make a base from the tube itself. A tree does the same job with roots. They spread out wide around the trunk, so the tree can lean a long way in the wind before falling.
-- e.g. A banyan tree spreads prop roots from its branches to the ground, giving it a very wide base.
-- e.g. A camera tripod has three legs set wide apart.
-- e.g. A cricket stump set in a wide stand does not fall when the wind blows.
-- e.g. A table fan with a broad base stays upright when the cord is pulled.
-### Roots spread out to widen the base and also grip the soil, and different trees do it in different ways · *defined*
-**Definition:** Roots do two jobs: they widen the area a tree stands on, and they hold the tree down by gripping the soil.
+Now to the stand itself. Hold a sheet of A4 paper upright on its edge. It flops over. Roll the same sheet along its short side and tape it. You have a tube about 6.7 centimetres wide and about 30 centimetres tall. The tube holds up a steel katori. Nothing about the paper changed. Its weight and its fibres are the same. Only the shape is new. Here is why shape matters. When anything bends, one side is stretched and the opposite side is squeezed. The middle is hardly strained at all. So material in the middle does little, and material far from the middle does most of the work. A tube has all its paper far from the middle, in every direction. A flat sheet has none.
+- e.g. A drinking straw keeps its shape. The same plastic pressed flat bends at a touch.
+- e.g. The wing bones of a pigeon and the stalk of a paddy plant are hollow tubes, light and stiff.
+- e.g. The poles of a builders' scaffold are steel tubes and not solid rods, for the same reason.
+### Every object has a balance point, and a heavy load on top lifts that point higher · *defined*
+**Definition:** The balance point of an object is the one point where all its weight seems to act. Scientists call it the centre of gravity, because gravity is the pull of the Earth on the object. Adding a heavy load moves the balance point towards the load.
 
-A coconut palm grows a thick mat of many thin roots from the base of the trunk, which spreads in all directions near the surface. A banyan lowers aerial roots from its branches, and these thicken into pillars. Mangroves, such as those at Pichavaram in Tamil Nadu and in the Sundarbans, stand on stilt roots that arch out from the trunk into soft mud. Each of these widens the base. Roots also pull against the soil, like the tent ropes of a tent, and keep a tree from being lifted. After severe storms, surveys have found that trees on wet ground and trees with shallow roots fell more often.
-- e.g. Mangrove stilt roots hold a tree upright in mud that would not hold a straight trunk.
-- e.g. A coconut palm bends in a cyclone and stands, because its roots grip a wide circle of soil.
-- e.g. The great banyan in the Indian Botanic Garden near Kolkata has hundreds of aerial roots, which hold up its wide crown.
-- e.g. A tent has ropes that pull against pegs in the ground, as roots pull against soil.
-### Rings across a tube stop it from kinking, as the nodes of a bamboo do · *defined*
-**Definition:** A thin-walled tube under load can fold in at one spot, and this is called buckling. A solid wall or a tight ring across the tube makes buckling much harder.
+The tube is stiff, yet a tap knocks it over. To see why, find its balance point. Lay a ruler across one finger and slide it until it stays level. The spot above your finger is the ruler's balance point. The whole weight of the ruler acts as if it were gathered there. Every object has such a point. For a plain tube it is in the middle, halfway up. For your tube, that is 15 centimetres above the table. Now set the katori on top. The katori weighs 100 grams and the paper tube only about 5 grams. The balance point of the two together moves almost all the way up to the katori. It is now about 30 centimetres above the table.
+- e.g. A cricket bat balances on a finger nearer the thick end, because more of the wood is there.
+- e.g. A person carrying a pot of water on the head has a higher balance point than with empty hands.
+- e.g. A bus with a heavy load of luggage on the roof has a higher balance point than the same bus with the luggage stowed below.
+- **Archimedes, in Syracuse in Sicily, in the 3rd century BCE:** Archimedes was the first to work out balance points with mathematics. He showed how to find the balance point of flat shapes such as triangles.
+- **Potters, head-load carriers and boat builders everywhere:** They find and manage the balance point by feel and long practice, with no sums. A woman carrying stacked pots on her head keeps the balance point above her feet at every step.
+### A stand falls when its balance point passes beyond the edge of its base. The tilt at which that happens is the tipping angle · *defined*
+**Definition:** A tilted stand rights itself while a line straight down from its balance point lands inside its base. When the line passes the edge, the stand falls. The tilt at that moment is the tipping angle, measured in degrees.
 
-Bend a drinking straw. It does not break evenly. It kinks at one spot, and then it folds. A paper tube does the same when it is loaded from the top. The thin wall crumples at its weakest point. A bamboo pole is a tube too, but it has a solid wall, called a node, across the inside at regular distances. The node stops the thin wall from folding in. You can copy this. Tape a ring of paper around your tube at its middle and at one third and two thirds. The rings should help the tube carry a larger load before it crumples. Bamboo is used in building across India, from scaffolding in cities to the raised houses of the Mising people in Assam.
-- e.g. A bamboo scaffold that rises many storeys on a building site in an Indian city.
-- e.g. A chang ghar, a house on stilts built by the Mising people in Assam, with bamboo posts.
-- e.g. A drinking straw with a knot of tape in the middle kinks less easily.
-- e.g. A cardboard roll for kitchen foil has a thicker wall than a paper tube, which is why it does not crumple as easily.
-### Corrugated cardboard is a sheet made of many small tubes, and paper has a grain that decides how it bends · *defined*
-**Definition:** Corrugated cardboard has a wavy middle layer glued between two flat sheets. The waves form a row of small arches, and the flat sheets and waves together act like many tubes side by side.
+Tilt the tube slowly. Imagine a string with a small weight hanging from the balance point. While the string hangs inside the base, the tube rocks back upright. At one moment the string hangs exactly over the edge of the base. A hair more and the tube goes over. That tilt is the tipping angle. Tilt is measured in degrees. Upright is 0 degrees, and lying flat is 90. The sum uses two lengths. Take half the width of the base and divide by the height of the balance point. For the plain tube that is 3.35 divided by 15, about 0.22. A list of angles turns 0.22 into about 13 degrees. With the katori on top, the balance point is at 30 centimetres. The sum gives 0.11, and the tube falls at only about 6 degrees.
+- e.g. A tall steel tumbler tips at a small push. A wide, low vessel of the same weight can be tilted a long way and still rocks back.
+- e.g. A person standing with feet together is easier to push off balance than a person with feet apart.
+- e.g. Hay piled high on a bullock cart raises the balance point, and the cart can tip on a sloping road.
+### A wider base lets the stand lean much further before it falls: from about 13 degrees to about 27 · *defined*
+**Definition:** Widening the base moves its edge further out. The line down from the balance point then stays inside the base for a bigger tilt, so the tipping angle is larger.
 
-Look at the cut edge of a cardboard box. You will see a wavy layer between two flat ones. Each wave and the flat sheet above it form a small tube, and all the tubes lie side by side. That is why cardboard is stiff for its weight. Paper itself has a grain. Fibres in paper line up in the direction the paper machine ran. Tear a strip of newspaper down the page and across it. One way the tear is straight and the other way it wanders. Paper is stiffer and tears straighter along the grain. So a paper tube made with the grain running along its length stands taller and carries more than one made the other way.
-- e.g. A parcel box made of corrugated cardboard carries heavy goods across the country.
-- e.g. A newspaper strip tears straight one way and ragged the other.
-- e.g. A tube rolled from a sheet of paper with the grain along the tube is stiffer.
-- e.g. An egg tray is made of paper pulp pressed into arches.
-### The living root bridges of Meghalaya show a design that is grown, not built, and that is finished by later people · *defined*
-**Definition:** A living root bridge is a bridge made from the roots of a living fig tree, guided across a stream by people over many years.
+The sum for the tipping angle shows how to make a stand safer. Make the base wider. Tape the same tube to a square of card 15 centimetres across. Half the width is now 7.5 centimetres. The balance point is still 15 centimetres up. Divide 7.5 by 15 and you get 0.5. The list turns that into about 27 degrees. The same tube now leans twice as far before falling. With the katori on top the stand tips at about 14 degrees, where the plain tube tipped at 6. A base can also be made from the tube itself. A grown-up cuts four slits 4 centimetres long at the bottom, and the strips are folded outward as feet. That stand, with no load, tips at about 30 degrees.
+- e.g. A camera tripod spreads three legs wide for the same reason.
+- e.g. A table fan has a broad, heavy foot so that a tug on its wire does not bring it down.
+- e.g. A brass kuthuvilakku lamp stands on a wide round foot, though its stem is tall and thin.
+### A lower balance point also makes a stand hard to topple: weight at the bottom works even without a wide base · *defined*
+**Definition:** Lowering the balance point makes the sum for the tipping angle larger, even when the base stays narrow. Weight placed low in a stand does this.
 
-In the rainy hills of Meghalaya, the Khasi and Jaintia peoples make bridges from the roots of Indian rubber figs. The tree sends out roots from its trunk. People guide them across a stream along a frame of bamboo or the trunks of areca palms. Over the years the roots thicken and grow together. A bridge can take 15 years or more before it can carry people, and some are said to be centuries old. Because the bridge is alive, it grows stronger as it ages and mends itself. Whoever begins one may not live to see it finished. Each generation does a part, and this long design is passed from person to person.
-- e.g. The double-decker living root bridge at Nongriat in Meghalaya has two levels of roots.
-- e.g. A bridge of this kind can be guided to carry people across a flooded stream during the monsoon.
-- e.g. A banyan tree's prop roots slowly thicken into pillars, which is the same kind of growth.
-- e.g. An orchard planted by one person gives fruit to the next.
-- **Khasi and Jaintia communities, who grow and care for the bridges:** The bridges belong to families and villages, who guide the roots and repair them. The tree and the people together make the bridge.
-- **Civil engineers who study the bridges:** A root bridge is hard to certify, because the load it can carry changes as the roots grow. Engineers who work on it measure it and note that storms and floods can still destroy a bridge.
-### Designers look to living things in four moves: watch, ask why, find the idea, test it in your own material · *defined*
-**Definition:** Biomimicry is the practice of taking an idea from how living things solve a problem and testing it as a design. The idea is copied, not the look.
+The second way to make a stand safer is to bring the balance point down. Suppose the stand must fit in a narrow space, so the base cannot be wide. Close the bottom of the plain tube with a card circle and add 100 grams of rice. The rice is twenty times as heavy as the paper, and it sits at the very bottom. The balance point drops to about 2.5 centimetres above the table. Now do the sum. Half the width is still 3.35 centimetres. Divide by 2.5 and you get about 1.3. The list gives about 53 degrees. The tube can lean more than halfway to the floor and still swing back. So a designer has two tools for standing up. Widen the base, or lower the weight.
+- e.g. A roly-poly toy, the Thanjavur thalaiyatti bommai, has a heavy rounded bottom and comes back upright from almost any tilt.
+- e.g. A boat carries its heaviest cargo low in the hull so that waves do not roll it over.
+- e.g. A tall water bottle stands more firmly when a little water is left in the bottom than when it is empty.
+### A tree's roots widen the base and also grip the soil, and different trees do this in different ways · *defined*
+**Definition:** Roots do two jobs that keep a tree standing. They spread the area the tree stands on, and they hold on to the soil so that the tree cannot be lifted or dragged.
 
-The writer Janine Benyus made this practice well known, and popularised its name, in her book of 1997 CE. A designer works in four moves. First, watch what the living thing does. Second, ask why it works. Third, find the plain idea behind it, such as spread the base wide, or put a wall across a tube. Fourth, try the idea in your own material and test it. A banyan's wide base becomes a card base for a paper tube. A bamboo's nodes become tape rings. Neither copy looks like the tree or the bamboo. The idea was taken, and a test showed that it worked in paper. An earlier lesson gave examples such as the lotus leaf and the kingfisher.
-- e.g. Watch a banyan, ask why it stands, find the idea of a wide base, and make a base for a tube.
-- e.g. Watch a bamboo, ask why it does not fold, find the idea of cross walls, and tape rings on a tube.
-- e.g. Watch a termite mound, ask why it stays cool, and design a building with air channels.
-- e.g. A tailor sees a leaf with a curl at the edge, asks why it sheds water, and makes a hem that does the same.
-### A copy keeps the idea and may lose some of its jobs, so a copy must be tested for each job · *defined*
-**Definition:** A living thing often does several jobs with one feature. A copy made of another material may do only some of them.
+A tree is a tall stand with a heavy top, like the tube with the katori. Wind pushes on the crown. What keeps the tree up? Roots, and they do two things. First, they spread. A coconut palm grows thousands of thin roots from the foot of the trunk, reaching out in a wide circle. A banyan lowers roots from the branches, and these thicken into pillars far from the trunk. Mangrove trees at Pichavaram in Tamil Nadu stand in soft mud on arching stilt roots. Each of these makes a wide base. Second, roots grip. They hold the soil as the ropes and pegs of a tent hold the ground. So when the wind lifts one side, the roots on that side pull back.
+- e.g. The Great Banyan in the botanic garden at Howrah, near Kolkata, stands on a great many pillar roots. They hold up a crown wider than a football field.
+- e.g. A coconut palm bends a long way in a cyclone and often stays standing.
+- e.g. After a storm, fallen trees often lie with a flat plate of shallow roots torn up on one side.
+- **Foresters who study storm damage:** They count which trees fall. Trees with shallow roots and trees in soaked ground fall most. For them the grip of the soil matters as much as the spread of the roots.
+- **Plant scientists who study how trees grow:** They find that a tree shaken by wind grows thicker roots and a thicker trunk on the sides that are strained most. The tree changes their own shape in answer to the forces they meet.
+### A thin tube fails by folding at one spot. Rings across the tube prevent this, as the nodes of bamboo do · *defined*
+**Definition:** Buckling is the sudden folding of a thin wall under load. A ring or a solid wall across a tube holds its round shape and makes buckling much harder.
 
-A paper tube with a card base resists tipping. A root system also resists being pulled out of the ground. The paper base only rests on the table. Tilt the table until the tube slides, and it falls. A tree's roots, in soil, hold on. To copy that second job, you would need to fix the base to the table with pegs, tape or weights. The same goes for bamboo. A paper tube with rings is not as flexible as a bamboo, which bends in a wind and springs back. So each copy needs its own test for each job. The copy does not inherit the living thing's strengths.
-- e.g. A tent peg copies the anchoring job of a root, and a card base copies the widening job.
-- e.g. A rubber bamboo model made with nodes does not spring back as real bamboo does.
-- e.g. A swimming costume copied from a shark's skin is lower in drag in the pool, and does not self-heal as skin does.
-- e.g. A glue strip modelled on a gecko's foot sticks, and does not let go as easily as the gecko's foot.
-### Every design is a trade-off, and constraints can push designers to better ideas · *defined*
-**Definition:** A trade-off is a choice where gaining one good thing means giving up some of another. Designers often work with strict limits on cost, weight and time.
+Your stand now stays upright. Load it with more katoris and it fails in a new way. The tube does not tip. Its thin wall suddenly folds in at one spot and the tube crumples. This is called buckling. Bend a drinking straw and you see the same thing, a sharp kink at one place. A tube is strong only while it stays round. Bamboo has an answer. A bamboo stem is a hollow tube, and every so often along its length there is a solid wall across the inside. These are the nodes, the rings you can see and feel on the outside. Each node holds the tube round. You can copy the idea. Wrap a ring of tape tightly round your tube at three heights. The tube should carry more before it crumples.
+- e.g. Bamboo scaffolding rises many storeys on building sites in Kolkata and Mumbai.
+- e.g. The Mising people of Assam build the chang ghar, a house raised on bamboo posts above the flood.
+- e.g. A cardboard roll from the middle of kitchen foil has a thicker wall than a paper tube, and is much harder to crumple.
+### Corrugated cardboard is a sheet built from rows of small arches, which is why a light box can carry a heavy load · *defined*
+**Definition:** Corrugated cardboard has a wavy layer of paper glued between two flat layers. The waves act as a row of small arches or tubes, and make the board stiff for its weight.
 
-A stronger tube needs thicker paper, which is heavier. A wider base is more stable, but takes more room. Almost every design trades one thing for another. India's Mars Orbiter Mission, launched on 5 November 2013 CE, reached the orbit of Mars on its first attempt in September 2014 CE. It cost close to four hundred and fifty crore rupees, much less than most such missions. The team worked with tight limits on weight and money, and chose simple, tested parts. Women scientists such as Ritu Karidhal and Nandini Harinath were among the leaders of its operations. A strict limit can force a clever idea.
-- e.g. A school bag that is both light and strong costs more than one that is only one of those.
-- e.g. A larger fan moves more air and takes more power.
-- e.g. A thin bridge uses less steel and can wobble in the wind.
-- e.g. A cheap pair of chappals gives less grip than a costly pair of shoes.
-### Failures are information, and a failed landing led to a better lander · *defined*
-**Definition:** A failure shows exactly where a design was wrong, and a team that studies it can make the next version better.
+The idea of the tube can be used many times over in one sheet. Look at the cut edge of a cardboard carton. Between two flat sheets of paper there is a wavy layer. Each wave, with the flat sheet glued above and below it, makes a small tunnel. The board is a row of tiny tubes lying side by side. Like your paper tube, each one keeps its paper away from the middle. So the board is far stiffer than three sheets of paper lying flat on one another, and hardly any heavier. The board is stiff in one direction more than the other. Along the tunnels the board resists bending strongly. Across them the board folds easily, which is how cartons are creased.
+- e.g. A carton of mangoes travels from Ratnagiri to Delhi with other cartons stacked on top, and the fruit at the bottom is not crushed.
+- e.g. A paper egg tray is pressed into rows of cups and domes, which stiffen the tray in the same way.
+- e.g. Roofing sheets of metal are made wavy for the same reason.
+### Paper has a hidden direction, called the grain, and a tube rolled the right way is stiffer · *defined*
+**Definition:** Paper is made of tiny plant fibres. In machine-made paper most of the fibres lie in one direction, called the grain. Paper is stiffer along the grain and bends more easily across it.
 
-On 7 September 2019 CE, the Vikram lander of India's Chandrayaan-2 mission lost contact in the last minutes before landing on the Moon. The team studied what went wrong. Muthayya Vanitha was the project director of Chandrayaan-2. Engineers changed the landing legs, the software and the plan for the landing area. On 23 August 2023 CE, Chandrayaan-3, with project director P. Veeramuthuvel from Tamil Nadu, landed near the Moon's south pole. The first attempt had given a clear list of what to fix. An engineering writer, Henry Petroski, wrote in 1985 CE that failures teach engineers more than successes do.
-- e.g. The Tacoma Narrows Bridge in the United States twisted in the wind and fell in 1940 CE. Engineers have tested bridge models in wind tunnels since.
-- e.g. A first cup of dosa batter that does not rise tells the cook the kitchen was too cold.
-- e.g. A paper tube that crumples at the bottom tells you to add rings there.
-- e.g. A kite that spins and dives shows its tail is too short.
-### Design for everyone means asking the people who use the thing, because bodies and lives differ · *defined*
-**Definition:** Universal design aims to make things that many different people can use. Disability rights groups ask for designers to work with the people who will use the thing, using the saying 'nothing about us without us'.
+A designer must know the material as well as the shape. Paper looks the same in every direction, and it is not. Paper is made of very fine plant fibres. In a paper mill the wet pulp flows on to a moving belt, and most fibres settle pointing along the belt. That direction is the grain. You can find it. Tear a page of newspaper from top to bottom, then from side to side. One tear runs nearly straight. The other wanders. The straight tear runs along the grain. Paper is stiffer along its grain. So a stand is stronger when the grain runs up and down the tube. For most A4 sheets, that means rolling the paper so that the long side stands upright.
+- e.g. Hold a strip of paper out flat by one end. A strip cut along the grain droops less than a strip cut across it.
+- e.g. The pages of a well-made book have the grain running from top to bottom, so that they turn easily and lie flat.
+- e.g. Handmade paper from Sanganer in Rajasthan is lifted from a vat on a screen, and its fibres lie in all directions.
+### In Meghalaya, people grow bridges from the living roots of fig trees, and each bridge is finished by a later generation · *defined*
+**Definition:** A living root bridge is made from the roots of a living rubber fig tree. People guide the roots across a stream for many years, until the roots can be walked on.
 
-A pavement with a gentle cut in the kerb helps a wheelchair user, a parent with a pram and a child with a school trolley bag. Such cuts were first demanded by disability activists in the United States in the 1970s CE, and now many people use them. In India, many bus steps, stairs and railway bridges are difficult for older people, wheelchair users and people who cannot see well. A designer who talks to the people involved finds out what really helps. Examples are a ramp that is not too steep or a handrail at the right height. A design that suits only the designer's own body leaves others out.
-- e.g. A ramp beside a flight of steps in a school.
-- e.g. A door handle that can be pushed with an elbow, useful to a person with full arms.
-- e.g. A tactile strip on a railway platform that people with low vision can feel through a stick or foot.
-- e.g. A school bench with a space beside it for a wheelchair.
-### What counts as good design is debated: local materials, quick fixes and long-lasting simplicity each have supporters · *debated*
-**Definition:** People disagree about what makes a design good. Some value local materials and low cost. Some value clever quick fixes. Some value simple things that last.
+Some designers do not copy roots. They work with the tree. In the very rainy hills of Meghalaya, bridges of wood rot within a few years. The Khasi and Jaintia peoples make bridges that do not rot, because they are alive. A rubber fig tree growing on a stream bank puts out roots from the trunk and branches. People lead these young roots across the stream, along a frame of bamboo or a hollowed trunk of areca palm. Year by year the roots lengthen, thicken and join. After 15 years or more the bridge can carry people. It goes on getting stronger for as long as the tree lives. Some bridges are said to be hundreds of years old. The person who starts a bridge knows that others will finish it.
+- e.g. At Nongriat village there is a bridge with two decks, one above the other, grown from one tree.
+- e.g. When a root is damaged in a flood, the tree grows new roots, and the bridge mends.
+- e.g. Families and villages look after their bridges, tying in new roots every year.
+- **Khasi and Jaintia communities, who grow and care for the bridges:** The bridge belongs to the village and to the tree together. Guiding the roots is care that is handed from older people to younger ones. The work is never complete.
+- **Engineers who have measured the bridges, such as Ferdinand Ludwig and his colleagues in Germany:** They admire a structure that mends itself and grows stronger with age. They note that its strength changes from year to year and differs from bridge to bridge. So nobody can certify a safe load in the way building rules require.
+### To borrow an idea from a living being, designers watch, ask why it works, name the plain idea, and test it in their own material · *defined*
+**Definition:** Biomimicry is the practice of studying how living beings solve a problem and using the idea in a design. What is copied is the idea, and not the look.
 
-Laurie Baker was an architect born in England who made his home in Kerala from about 1970. He built low-cost houses from local brick and tile. He used patterns such as holes in brick walls to let air and light in. He held that a good building uses what is nearby and fits its place. Others praise jugaad, the Indian habit of quick, inventive fixes using what is at hand. Critics say that a fix with no testing can be unsafe. The German designer Dieter Rams argued that good design is long-lasting and as simple as possible. These views do not fully agree, and each has a point.
-- e.g. A house built with local brick and a wide roof that keeps rooms cool without a fan.
-- e.g. A cycle rickshaw mended with a spoon and wire so that it works for another day.
-- e.g. A steel tiffin carrier used for years because its shape and its seals are simple.
-- e.g. A village rebuilt after the 2001 Kutch earthquake, with the architect Brinda Somaya among those who worked on it.
-- **Laurie Baker, architect in Kerala, from about 1970:** Use what is near you, build for the climate and the people, and keep the cost low. A building that fits its place needs less to keep it comfortable.
-- **Supporters of jugaad, such as the writers Navi Radjou and Jaideep Prabhu, 2012:** Frugal, flexible ideas made from what is at hand can solve real problems quickly and cheaply, and they spread when ordinary people copy them.
-- **Critics of quick fixes, including many engineers:** A repair that is not tested can fail without warning, and the people who suffer are often those with the least choice. Careful testing keeps a cheap design safe.
-- **Dieter Rams, German product designer, ten principles:** Good design is as little design as possible, and it lasts. A simple thing that people can use for years wastes less than a new thing every season.
+Taking design ideas from living beings is called biomimicry. The word means copying life. It can be done in four moves. First, watch closely what the living being does. A banyan stands through a storm. Second, ask why it works. The roots reach far out from the trunk. Third, say the idea in plain words that do not mention the tree: spread the base wide. Fourth, try that idea in your own material and test it. A card square under a paper tube looks nothing like a banyan. Yet the card uses the banyan's idea. The same four moves took you from bamboo to tape rings. The third move matters most. A stand shaped and painted like a tree, with a narrow foot, would have copied everything except the idea.
+- e.g. Watch a mangrove, ask why they stand in soft mud, name the idea of many spread legs, and build stilts under a model house.
+- e.g. The American writer Janine Benyus made the practice widely known, and gave it this name, in a book of 1997.
+- e.g. The lesson on inventions copied from nature follows the same moves with walking robots and spider silk.
+- **Janine Benyus and designers who follow her:** They treat living beings as teachers with billions of years of testing behind them. They ask of every problem how life has already solved it.
+- **Biologists who urge caution, such as Steven Vogel:** They point out that a living body is shaped by its history and has to grow, feed and reproduce as well. It is not a design made for one task. An idea from life is a starting point that has to be tested like any other.
+### A copy keeps one idea and may miss the other jobs the living part does, so each job needs its own test · *defined*
+**Definition:** One part of a living being usually does several jobs at once. A copy in another material may do only one of them. Each job the copy is meant to do has to be tested separately.
+
+The card base copied one job of roots: spreading. Roots also grip. Does your base grip? Test it. Stand the tube on its base on a smooth board and raise one end of the board. Long before the tipping angle, the whole stand may slide down and fall off. A tree's roots would have held. To copy the gripping job you must add something: tape to hold the base down, or a rough cloth under it. In the same way, tape rings copy how bamboo nodes stop folding. They do not copy how a bamboo stem bends in the wind and springs back. So a copy does not receive all the strengths of the living being. A designer lists each job the copy must do, and tests every one.
+- e.g. A tent peg copies the gripping job of a root. A card base copies the spreading job. A tent needs both.
+- e.g. Hook-and-loop fastening tape copies the hooks of a burr seed. A burr also has to grow and ripen, which the tape does not.
+- e.g. The Eastgate office building in Harare, Zimbabwe, opened in 1996, was designed to cool itself as a termite mound was thought to.
+- **The architect Mick Pearce, who designed the Eastgate building:** He used the idea that termite mounds draw cool air through tunnels. The building was tested, and it stays comfortable with far less electricity than its neighbours.
+- **The biologist Scott Turner, who measured real termite mounds:** He found that the mounds do not work in the way the designers had believed. The air in them moves in a more complicated way. The building works because it was tested as a building. A copy can succeed even when the idea about the living being was partly mistaken.
+### Every design is a trade: more of one good thing means less of another. Tight limits can lead to better ideas · *defined*
+**Definition:** A trade-off is a choice in which gaining more of one quality means accepting less of another, such as strength against weight, or stability against space.
+
+Thicker paper makes a stronger tube, and a heavier one. A wider base makes a steadier stand, and takes more room on the desk. Nearly every design choice is a trade like this. No design can be best at everything, so a designer decides what to give up. Limits make the trades harder, and sometimes better. India's Mars Orbiter Mission is an example. It was launched on 5 November 2013 and went into orbit round Mars in September 2014, at the first attempt. It cost close to 450 crore rupees, far less than most missions to Mars. The team could not afford a large rocket. So they planned a longer, cleverer path. The spacecraft looped round the Earth for weeks, firing its small engine once in each loop to build up speed.
+- e.g. Ritu Karidhal and Nandini Harinath were among the scientists who led the mission's operations.
+- e.g. Rubber chappals are cheap and light, and give less grip on wet stone than heavier shoes.
+- e.g. A thin footbridge uses less steel and may sway more in the wind.
+### A failure tells a designer exactly what to fix: a lost Moon lander led to one that landed · *defined*
+**Definition:** When a design fails, the way it failed shows where it was weak. A team that studies the failure honestly can correct those points in the next version.
+
+The design cycle says test, then improve. The hardest tests are the ones that fail in public. On 7 September 2019 India's Chandrayaan-2 mission tried to set a lander called Vikram on the Moon. In the last minutes the lander came down too fast, and contact was lost. The engineers did not hide the failure. They studied every reading the lander had sent. The lander had been unable to correct its path quickly enough. So the next lander was given stronger legs, more fuel, and software that could cope with much larger errors. Its landing area was made many times bigger. On 23 August 2023 Chandrayaan-3 landed safely near the Moon's south pole. The first landing had supplied the list of things to fix.
+- e.g. Muthayya Vanitha was project director of Chandrayaan-2. P. Veeramuthuvel, from Tamil Nadu, was project director of Chandrayaan-3.
+- e.g. In 1940 the Tacoma Narrows Bridge in the United States twisted in a steady wind and fell. Since then, models of large bridges are tested in wind before building.
+- e.g. A paper tube that crumples near its foot is telling you where to put the first tape ring.
+- **Henry Petroski, an American engineer and writer, in a book of 1985:** Petroski argued that engineers learn more from failures than from successes. A success shows only that one design worked once. A failure shows where the edge of safety lies.
+- **Engineers who study how teams behave:** They add that a failure teaches only when people feel safe to report mistakes. Where people are blamed and punished, the facts are hidden, and the same failure returns.
+### Bodies and lives differ, so a design for everyone has to be made with the people who will use it · *defined*
+**Definition:** Universal design means making things that people of many ages, sizes and abilities can use. Disabled people's groups ask that designers work with users from the start. Their saying is 'nothing about us without us'.
+
+The first card asked who a design is for. The honest answer is rarely 'someone like me'. Take a pavement. Where the kerb is cut down into a gentle slope, a wheelchair user can cross the road. So can a person pushing a pram, a vendor with a handcart and a child pulling a trolley bag. Such kerb cuts spread widely only after disabled people in the United States demanded them in the 1970s. A designer working alone tends to design for a body like the designer's own. Steps that suit a tall adult may be too high for an older person with stiff knees. The cure is to ask. Designers who work together with the people concerned learn things no drawing shows. They learn how steep a ramp may be, and how high a handrail should sit.
+- e.g. A row of raised bumps along a railway platform edge can be felt through a shoe or a white cane.
+- e.g. A door handle shaped as a lever can be worked with an elbow by someone whose hands are full.
+- e.g. A classroom with space at a desk for a wheelchair lets every child sit with the class.
+- **Disabled people's organisations, in India and around the world:** They hold that people who live with a difficulty know it best. Designs made for them without them often fail, however kindly meant.
+- **Ronald Mace, an American architect who used a wheelchair, in the 1980s:** Mace gave universal design its name. He argued that things should be usable by everyone from the start. Special versions added afterwards cost more and set people apart.
+### People disagree about what makes a design good: local materials, quick clever fixes, or simple things that last · *debated*
+**Definition:** There is no single agreed measure of a good design. Some people value local materials and low cost most. Some value fast, inventive fixes. Some value simplicity and long life. These are differences of values as well as of facts.
+
+After all the testing, one question remains. What is a good design? People who think hard about it disagree. Laurie Baker was an architect, born in England, who worked in Kerala for more than forty years. He built houses of local brick and tile, with patterned gaps in the walls that let in air and light. A good building, he held, uses what is nearby and suits its climate. Others praise jugaad. That is the everyday Indian skill of solving a problem at once with whatever is at hand. Its critics answer that a fix nobody has tested can fail and hurt someone. The German designer Dieter Rams taught something else again. Good design, he said, is as little design as possible, and lasts for years. Each of these views sees something true.
+- e.g. A house with thick walls of local brick and a deep overhanging roof stays cool without a machine.
+- e.g. A cycle rickshaw kept running with a length of wire is back at work the same afternoon.
+- e.g. A steel tiffin carrier of a plain shape serves a family for thirty years.
+- **Laurie Baker, an architect in Kerala, from the 1960s to the 2000s:** Build with what is near, for the climate and the people, at the lowest cost. A building that suits its place needs little electricity to keep it comfortable.
+- **Supporters of jugaad, such as the writers Navi Radjou, Jaideep Prabhu and Simone Ahuja, in a book of 2012:** Thrifty, flexible solutions made from what is at hand meet real needs fast. They spread because ordinary people can copy them.
+- **Critics of quick fixes, among them many engineers:** An untested repair can fail without warning. Those hurt are often people with the least choice. Praise for improvising can also hide the fact that proper services were never provided.
+- **Dieter Rams, a German designer of household products, from the 1970s:** Good design is honest, simple and long-lasting. A plain thing used for many years wastes less than a new thing bought every season.
 
 ## Mostly agreed
-- A hollow tube is far stiffer for its weight than a solid rod of the same material and weight. *How we know:* Galileo wrote in his Two New Sciences, published in 1638 CE, that hollow bones and stalks give more strength for the same material. Engineers now use hollow steel and aluminium tubes in bicycle frames, scaffolds and bridge parts.
-- Trees with shallow roots, and trees in wet soil, fall more often in severe storms. *How we know:* Surveys of forests after Storm Lothar, which crossed Europe in December 1999 CE, recorded which trees fell. Shallow-rooted trees and those on waterlogged ground were among the first to go.
+- A hollow tube is stiffer than a solid rod made from the same amount of the same material. *How we know:* Galileo set out the reasoning in his book Two New Sciences in 1638, using hollow bones and the hollow stalks of grasses. Engineers have confirmed it by bending rods and tubes of equal weight in testing machines. It is why bicycle frames, scaffold poles and the bones of birds are tubes.
+- Trees with shallow roots, and trees in soaked ground, are the ones that fall most in severe storms. *How we know:* After Storm Lothar crossed Europe in December 1999, foresters surveyed large areas of fallen forest and recorded which trees had gone over. Shallow-rooted kinds and trees standing in waterlogged soil had fallen far more often than deep-rooted trees on firm ground.
+- A design made for one group of bodies and habits can fail completely for another. *How we know:* In the 1960s, doctors at the Sawai Man Singh Hospital in Jaipur found that many patients left their imported artificial legs unused. The limbs were made to be worn with shoes and to sit on chairs. The patients walked barefoot, worked in wet fields and sat cross-legged. The limbs were well made and still wrong for them.
+- A structure can grow stronger with age instead of weaker, if it is alive. *How we know:* Researchers who measured living root bridges in Meghalaya found that older bridges had thicker, more tightly joined roots than young ones. The trees keep adding wood where the load is greatest. A bridge of cut timber in the same wet climate rots within a few years.
 
 ## How we found out
-**Ram Chandra Sharma, Dr Pramod Karan Sethi, and the patients who tested the foot, 1968 CE onward.** In the 1960s CE, doctors in India saw that many people who lost a leg did not use the artificial limbs they were given. The limbs were made on Western designs for people who wear shoes, walk on pavement and sit on chairs. Many Indian farmers and labourers walk barefoot through wet fields, squat, and sit cross-legged on the floor. The limbs did not bend in those ways, and they rusted in water. In 1968 CE, Ram Chandra Sharma, a craftsman of Jaipur who worked with wood and rubber, joined with the orthopaedic surgeon Dr P. K. Sethi at the Sawai Man Singh Hospital. They built a foot of rubber and wood. It could be put in water and bent at the ankle, and it could be used barefoot for squatting and cross-legged sitting. They tested and mended it with patients. It cost a small fraction of the imported limbs. A Jaipur organisation, Bhagwan Mahaveer Viklang Sahayata Samiti, later fitted it free of charge to many people.  
-*What people believed before:* A good artificial limb is whatever works in a rich country, so one design suits everyone. It was believable, because the limbs worked well for the people they were made for. It was shown wrong when patients simply did not use them.
+**Ram Chandra Sharma, Dr Pramod Karan Sethi, and the patients who tested the foot, The 1960s, with the first Jaipur foot made in 1968.** In the 1960s, doctors in India noticed something troubling. Many people who had lost a leg were given artificial limbs, and then did not wear them. The limbs followed European and American designs. They were made for people who wear shoes, walk on pavements and sit on chairs. It seemed reasonable to think that a limb that worked well there would work anywhere. But many of the patients were farmers and labourers. They walked barefoot through wet fields, squatted to work and sat cross-legged on the floor. The limbs would not bend that way, and water ruined them. At the Sawai Man Singh Hospital in Jaipur, a craftsman named Ram Chandra Sharma began working with a surgeon, Dr P. K. Sethi. In 1968 they made a foot of rubber and wood. It could bend at the ankle, go into water and be used without a shoe. They tested each version on patients and changed it. It cost a small part of the price of an imported limb.  
+*What people believed before:* That one good design suits everyone, so a limb that works in a rich country will work anywhere. It was believable because the limbs worked well for the people they had been designed for. It was shown wrong when patients simply stopped wearing them.
 
 ## Challenging perspectives
-- **Buildings and bridges can be grown from living things, instead of built from steel and concrete.** (The Khasi and Jaintia communities of Meghalaya, and designers such as Ferdinand Ludwig in Germany, who works with living trees woven into structures; *minority*)  
-  For: A grown structure repairs itself, gets stronger with age and takes in carbon as it grows. The root bridges in Meghalaya have lasted for generations.  
-  Against: A living structure takes decades, its strength is hard to measure and certify, and a storm or disease can destroy it. Most building rules need a known load.
-- **Quick, inventive fixes with local materials, known as jugaad, are as good a way to innovate as formal engineering.** (Writers such as Navi Radjou and Jaideep Prabhu, in a book of 2012 CE; *debated*)  
-  For: Jugaad spreads fast, costs little and meets needs that large firms ignore.  
-  Against: Without testing, a fix can be unsafe. Some critics note that the word can hide the fact that people are forced to improvise because proper services are missing.
+- **Bridges and buildings can be grown from living trees, and need not always be built from steel and concrete.** (The Khasi and Jaintia communities of Meghalaya, and designers such as Ferdinand Ludwig in Germany, who shapes living trees into structures; *minority*)  
+  For: A grown structure mends itself, grows stronger with age and takes carbon out of the air. The root bridges of Meghalaya have carried people for generations in a climate that destroys timber.  
+  Against: A living structure takes decades to grow. Its strength is hard to measure and cannot be certified. A storm, a flood or a disease of the tree can destroy the whole structure. Building rules ask for a known safe load.
+- **Quick, inventive fixes with whatever is at hand, called jugaad, are as good a way to invent as formal engineering.** (The authors of the 2012 book Jugaad Innovation, and many who admire quick fixes; *debated*)  
+  For: Jugaad is fast and cheap, and it meets needs that large companies ignore. A good fix spreads quickly because anyone can copy it.  
+  Against: A fix that is never tested can be unsafe. Some critics add that the word can hide a hard fact. People are often forced to improvise because proper roads, power and services never reached them.
+- **Nature has already found the best design for every problem, so designers should copy living beings.** (Some popular books and advertisements about biomimicry; *debated*)  
+  For: Living beings have been tested by survival for an immense length of time. Many of their solutions use little material and no poisons.  
+  Against: A living body carries its history and must grow, feed and reproduce. Its parts are good enough for that life, and not the best possible for one task. No large animal has wheels, yet wheels are excellent on roads. Each borrowed idea still has to be tested.
 
 ## Roots
-You have built a tube that stands, found why a base helps, and met trees and bridges that do the same. Now we ask what standing tells us about ourselves and the world.
+You have built a tube that stands, worked out why a base helps, and met trees and bridges that stand in the same way. Now we ask what standing tells us about ourselves and the world.
 
-**Deep truth.** In the Tube Stand Test, the tall paper tube toppled at a light nudge. The same tube on a wide base stood firm. The paper did not change. Only what the tube touched changed. A thing stands because of itself and what holds it, and the two cannot be cut apart.  
-*Habit it breaks:* We say 'the tube stands' as if standing belonged to the tube alone. The test shows that standing belongs to the tube and its base together.  
-*Evidence:* The tipping angle rose from about 13 degrees to about 27 degrees by changing only the base. The tube was the same tube.
+**Deep truth.** In the Tube Stand Test, the plain paper tube should fall at a tilt of about 13 degrees. The same tube on a wide base should stand until about 27 degrees. The paper did not change. Only what the tube stood on changed. So standing is something the tube and its base do together.  
+*Habit it breaks:* We say 'the tube stands' or 'the tree stands', as if standing were a power of the thing alone. The test shows that the same tube stands or falls according to what is under it.  
+*Evidence:* The tipping angle should about double when only the base is changed, and the tube itself is left exactly as it was. If your angles differ, write down what you measured.
 
-- *who am i:* You stand because of your feet, the floor, the Earth beneath it and the air that holds you in. You cannot stand alone, and your standing is shared with everything that holds you. 'You' includes the ground under your feet.
-- *what is life:* A tree lives with its soil, its roots, its fungi and its neighbours. No living being stands alone. Life is a way of standing together with others.
-- *what is this world:* From a paper tube to a banyan to a bridge of roots, a standing thing is held by a wider whole. The world looks less like a pile of separate objects and more like things holding each other up.
+- *who am i:* You stay upright because of your feet, the floor, and the pull of the Earth on your balance point. Lift one foot and your whole body shifts to bring that point back over the other. So the standing you call yours is shared with the ground under you.
+- *what is life:* A tree stands with the soil, and the soil is held together by the tree's roots. Each keeps the other in place. Living beings do not stand in the world as a katori stands on a shelf. They and their surroundings hold each other up.
+- *what is this world:* Think of a tube and its base, a tree and the soil, a root bridge and the hill. Each time, what looked like one thing standing alone turned out to be two things standing together. The more closely you look at any standing thing, the more you find holding it up.
 
-A tube and its base, a tree and its roots, and a bridge and its hill all show that standing is shared. The thing and what holds it make one standing. Some old teachers said the same of everything: no thing stands by itself. Consciousness is the ground from which every standing thing arises, and the base that holds each one up is that ground meeting itself. Many scientists do not take this last step, and their view is given below.
+In the test, the base decided whether the tube stood. Roots showed the same for a tree. The bridge at Nongriat showed the same for a tree, a hill and many people together. So 'standing alone' is something we say, and never quite what we find. Many sages taught that no thing exists by itself. The Upanishads say that everything rests on one ground, which they call consciousness. Engineers need only geometry for their sums, and their view is given here as well.
 
-- **Chandogya Upanishad 6.12:** Uddalaka asks his son Shvetaketu to split a seed of a banyan fruit. Inside is something too fine to see, and from it the great tree grows. He says: that fine thing is the self of all this, and you are that. (A banyan's wide roots and heavy crown began as a seed too small to see. The lesson's tube and tree both come from something simple that grows into a standing whole.)
-- **Bhagavad Gita 15.1:** The Gita describes the ashvattha tree, a tree of the world, with its roots above and its branches below. (Many readers take this as a picture of a world held by a source above, so that all that stands is rooted in something not seen. The lesson's roots hold a tree from below, and the verse turns that picture over.)
-- **Tao Te Ching 76:** The stiff and unbending is a companion of death. The soft and yielding is a companion of life. A tree that does not bend is easily broken. (Bamboo bends in the wind and springs back, while a rigid thing snaps. Strength in a standing thing can come from giving a little.)
-- Science (settled): A thing tips over when the line down from its balance point leaves the edge of its base, so a wider base makes it harder to topple. This is settled mechanics.
-- Science (debated): Many trees share water and chemical signals through underground fungi and roots, and some forests may work as connected communities. How much one tree helps another this way is debated.
-- Other view, Engineers and many physicists: A tube stands because of geometry, and a tree stands because of roots and soil. Calling standing 'shared' is a way of speaking. Nothing in the tipping angle requires a ground that is one.
-- Practice, Feet on the Ground (3 min): Stand with your feet together. Lean gently forward and back, and feel how little you can lean before you must step. Now stand with your feet a hand-width apart, and lean again. Feel how much farther you can lean. Think of your feet as roots, and your breath as the wind. Take three slow breaths, and feel the floor holding you.
-- Ask: If your tube needs a base, what do you need that you have never thought of as a base?
+- **Chandogya Upanishad 6.12:** Uddalaka asks his son Shvetaketu to break open a seed from a banyan fruit. The son sees nothing inside. His father says that from this fine essence, too small to see, the great banyan stands. That essence is the self of all this, he says, and you are that. (A banyan's wide roots and heavy crown grew from a seed. The lesson measured how a tree stands. The teaching asks what the tree, and the one measuring, finally stand on.)
+- **Bhagavad Gita 15.1:** The Gita speaks of an ashvattha tree, a fig, with roots above and branches below. (Many readers take this as a picture of a world rooted in a source that cannot be seen. The lesson's trees are held from below. The verse turns the picture over and asks what holds the whole.)
+- **Tao Te Ching, chapter 76:** A living plant is soft and bends. A dead one is stiff and dry. What is stiff and will not bend is broken. What is soft and gives way lasts. (A bamboo and a coconut palm stay standing through a cyclone by bending. In a standing thing, strength can come from giving a little.)
+- Science (settled): A thing tips over when the line straight down from its balance point passes the edge of its base. A wider base or a lower balance point makes it harder to topple.
+- Science (debated): Many trees are joined underground through roots and threads of fungus, and water and chemical signals pass between them. How much one tree helps another in this way is still argued.
+- Other view, Engineers and many physicists: A tube stands because of geometry, and a tree because of roots and soil. To call standing 'shared' is a manner of speaking. Nothing in the sum for a tipping angle needs a single ground beneath everything.
+- Practice, Feet on the ground (3 min): Stand with your feet together. Lean gently forward and back, and notice how little you can lean before you have to step. Now stand with your feet a hand-width apart and lean again. Notice how much further you can go. Bend your knees a little, which lowers your balance point, and lean once more. Then stand still, take three slow breaths and feel the floor holding you up.
+- Ask: Your tube needed a base. What holds you up that you have never thought of as a base?
 - Ask: A root bridge is begun by one person and finished by another. What are you beginning that someone else might finish?
-- Ask: Where would you put the line between the thing that stands and the thing that holds it up?
+- Ask: Where exactly would you draw the line between the thing that stands and the thing that holds it up?
 
 ## Deep and big questions
-- *deep:* A tube stands because of its base. Is it the tube that stands, or the tube and the table together? (hint: Ask what would happen to the same tube on a tilted table, on soft cloth and in space.)
-- *big:* A living root bridge is finished by people who may never cross it. Who is its designer: the tree, the first person or the last? (hint: List everyone and everything that helped it stand, and ask who could leave the list without changing the bridge.)
-- *deep:* A good design is tested until it fails. Can a design ever be called finished? (hint: Think of what happens to a bridge when a heavier truck is invented, or a tree when the soil changes.)
-- *big:* Changing which need counts most changed the winner in the scoring table. Who should decide which needs count, and how would you decide fairly? (hint: Think of a bus shelter in your town and list the people who would use it, then ask what each would say counts most.)
-- *deep:* A tailor cuts a trial garment in cheap cloth first. Why is making a deliberately imperfect version part of making a good one? (hint: Compare how much you learn from a model that cost nothing with a model that cost a lot.)
-- *deep:* A mangrove, a banyan and a coconut palm all stand up, with three different root systems. If one solution does not fit all, what does that say about asking which design is best? (hint: Think of the ground each one stands on, and the wind or tide each meets.)
-- *deep:* Strong and light pull in opposite directions in a paper tube. Is there a point at which nothing more can be gained, and how would you find it? (hint: Try the same tube with more and more tape and notice when the extra weight stops helping.)
-- *big:* Can anything be designed by no one, such as a termite mound, a river bank or a mangrove forest? What do you mean by design when you answer? (hint: Separate a plan made by a mind from a shape that works because of how it was made, and notice if the word fits one or both.)
+- *deep:* The tube stands because of its base. So what is standing: the tube, or the tube and the table together? (hint: Ask what the same tube would do on a tilted table, on a soft cushion and on a moving bus.)
+- *big:* A living root bridge is finished by people who never met the ones who began it. Who is its designer: the tree, the first person or the latest? (hint: List everyone and everything that helped the bridge to stand. Could any one of them be left off the list?)
+- *deep:* Every design is tested until it fails, and then improved. Can a design ever be called finished? (hint: Think of what happens to a bridge when heavier lorries are invented, or to a tree when the soil is washed away.)
+- *big:* Changing what counted most changed the winner in the scoring table. Who should decide what counts most, and how could that be done fairly? (hint: Think of a bus shelter in your area. List the different people who would use it, and what each would say matters most.)
+- *deep:* A tailor first cuts a trial blouse from old cotton, knowing it will be thrown away. Why is making something meant to be thrown away part of making something good? (hint: Compare what you dare to try on a sheet of scrap paper with what you dare to try on your best drawing.)
+- *deep:* A mangrove, a banyan and a coconut palm all stay standing, with three quite different root systems. What does that say about asking which design is best? (hint: Think of the ground each one stands in, and the wind or tide each one meets.)
+- *big:* A termite mound, a river bank and a banyan have shapes that work well, and nobody drew a plan for them. Are they designed? What do you mean by the word when you answer? (hint: Separate a plan made beforehand from a shape that came about through growing and testing. Does the word fit one, or both?)
+- *big:* The engineers of Chandrayaan-3 succeeded because Chandrayaan-2 had failed first. Was the first mission a failure? (hint: Ask what the second team had in their hands that the first team did not.)
+- *big:* A design can be made wider or made bottom-heavy to stop it falling. When you feel unsteady, in body or in mind, which of the two do you do? (hint: Stand on one leg, and notice what your arms and your other leg do without being told.)
 
 ## Story: The Bridge That Is Still Growing
 *A made-up story set near Nongriat in the Khasi Hills of Meghalaya. Daiaphi, Arun and Kong Rimai are imagined. What is real: living root bridges are grown from the roots of Indian rubber fig trees, guided along bamboo or areca trunks over many years, and some are said to be centuries old. A paper tube with a wide base tips at a larger angle than a tube without one. Who the designer of a root bridge is has no single answer.*
 
-It had rained all morning in the Khasi Hills, and the stairs down to the stream at Nongriat were slick as fish. Arun held tight to his school bag. He was nine, and he had come from Coimbatore on a school trip, and he had never seen a forest so green.
+It had rained all morning in the Khasi Hills, and the stone steps down to the stream at Nongriat were slippery. Arun held tight to his school bag. He was nine. He had come from Coimbatore on a school trip, and he had never seen a forest so green.
 
 At the bottom, a girl was sitting on a root as thick as a bullock's leg. 'I am Daiaphi,' she said. 'I am nine. That is our bridge.'
 
-Arun looked. A bridge of living roots arched over the stream. It was grey-brown and knotted, thick as a tree trunk in some places and thin as a rope in others. A tree stood at one end, and its roots ran out, over, and down into the soil on the other side. Water ran under it with a steady hush.
+Arun looked. A bridge of living roots arched over the stream. It was grey-brown and knotted, thick as a tree trunk in some places and thin as a rope in others. A tree stood at one end, and her roots ran out, over, and down into the soil on the other side. Water ran under it with a steady hush.
 
-'Who built it?' asked Arun. Daiaphi laughed. 'Nobody built it. It grew.' 'But somebody must have planned it.' 'Somebody planted the tree and guided its roots,' she said. 'My aunt, Kong Rimai, is still guiding them. Come and see.'
+'Who built it?' asked Arun. Daiaphi laughed. 'Nobody built it. It grew.' 'But somebody must have planned it.' 'Somebody planted the tree and guided her roots,' she said. 'My aunt, Kong Rimai, is still guiding them. Come and see.'
 
 Kong Rimai was kneeling at the far end with a young root in her hands. A frame of split bamboo was tied across the stream, and she was easing the root along it. 'This one will take another ten years to reach the other side,' she said. 'I will not finish it. Someone else will.'
 
@@ -266,27 +309,27 @@ Arun thought that was odd. 'Why start something you cannot finish?' 'The people 
 
 Arun took his school project out of his bag. It was a paper tower he had made for the fair, a tall tube with a katori on top. It had fallen over three times on the bus. He set it on a flat rock. It stood. He set the katori on it, and it leaned and fell.
 
-'It needs feet,' said Daiaphi at once. 'Like roots.' 'My teacher said a base.' 'Roots are a base,' she said. She tore a leaf and laid it flat, then stood the tube on it. 'No. Wider.' She tore two more leaves and spread them out in a star. The tube stood, katori and all. 'The fig tree does that,' she said. 'Look at its feet.'
+'It needs feet,' said Daiaphi at once. 'Like roots.' 'My teacher called it a base,' said Arun. 'Roots are a base,' she said. She picked up a broad fallen leaf, laid it flat and stood the tube on it. 'No. Wider.' She added two more leaves, spread out like a star, and stuck the tube to them with a dab of wet clay. The tube stood, katori and all. 'The fig tree does that,' she said. 'Look at her feet.'
 
-Arun looked at the fig tree. The roots spread out around the trunk, and then dived into the ground, and some climbed across the stream. 'But it does something else too,' said Kong Rimai from across the water. 'The roots hold the bridge, and the bridge holds the roots. When there is a flood, the bridge is not carried away, because it is part of the hill.'
+Arun looked at the fig tree. The roots spread out all round the trunk and then dived into the ground. Some of them reached right across the stream. 'The roots do something more,' called Kong Rimai from across the water. 'They hold on. The bridge is tied into the hill at both ends. When the stream floods, the water cannot carry the bridge away.'
 
-Arun tilted the rock a little. The paper tube slid on its leaves and fell. 'Your feet rest,' said Daiaphi. 'Ours hold.'
+Arun tilted the rock a little. The paper tube slid on its leaves, tipped and fell. 'Your feet only rest on the rock,' said Daiaphi. 'Ours hold.'
 
-'So a copy of roots is not the same as roots,' said Arun slowly. 'Because mine only widens the base.' 'Test it,' said Daiaphi. 'You can fix yours with tape.'
+'So a copy of roots is not the same as roots,' said Arun slowly. 'Mine makes the base wider. It does not grip.' 'Then make it grip,' said Daiaphi. 'And test it again.'
 
-He taped the leaves to the rock with a strip of tape. The tube stood on a tilted rock without sliding. Daiaphi clapped.
+He stuck the leaves down to the rock with strips of tape from his pencil box. Then he tilted the rock as before. This time the tube stayed where it was. Daiaphi clapped.
 
 Daiaphi picked up the paper tube and turned it in her hands. 'Paper is thin,' she said, 'but rolled like this it is strong. The leaf feet make it stand. That is two ideas, and each one does a different job.'
 
-Then he asked what he had really been wondering. 'Who is the designer of this bridge? The tree, the people who guide it, or the people who first thought of it?' Kong Rimai smiled. 'Ask the bridge,' she said. 'It will not answer. Ask the children who will walk across it.'
+Then he asked what he had really been wondering. 'Who is the designer of this bridge? The tree, the people who guide her, or the people who first thought of it?' Kong Rimai smiled. 'I do not know,' she said. 'The tree does the growing. We do the guiding. The ones before us chose the place. You tell me.'
 
-Arun looked across the stream at the roots that were not yet there. The bridge was not finished. It would not be finished while he lived. The thought made him feel small, and somehow glad.
+Arun looked across the stream, along the bamboo frame, to the far bank that the young root had not yet reached. The bridge was not finished. It might not be finished while he lived. He found that he did not mind. He wanted to come back and see how far the root had gone.
 
-**For the parent:** A structure stands because of what it is made of and because of what it stands on. A design can be passed from person to person, and a copy of a living thing keeps its idea but must be tested for every job.
+**For the parent:** A thing stands because of what it is made of and because of what holds it. A copy of roots that only spreads does not grip, so each job has to be tested. And a design can be the work of many hands and a living tree, over more than one lifetime.
 
-- Ask: Daiaphi said the leaves rest and the roots hold. What is the difference, and how would you make a tube that holds?
-- Ask: Kong Rimai will not finish her bridge. Why might someone work on something they cannot finish?
-- Ask: If you had to name one designer for the bridge, who would you name, and why does the answer feel difficult?
+- Ask: Daiaphi said the leaves only rest and the roots hold. What is the difference, and how did Arun make his stand hold?
+- Ask: Kong Rimai will not see her bridge finished. Why might someone work on something they cannot finish?
+- Ask: If you had to name one designer of the bridge, whom would you name? Why is that hard to answer?
 
 ## Games
 ### g1 · Which Tips First? A card game about bases and balance points (25 min)
@@ -471,10 +514,10 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 ## Worksheets
 ### Tubes, bases and tipping (core) (core, 15 questions)
 1. (mcq) Why is a drinking straw harder to bend than a flat strip cut from the same straw?  
-   Options: Its plastic is thicker / Its plastic is spread far from the middle on every side / It weighs more  
+   Options: Its plastic is thicker / Its plastic is spread far from the middle on every side / It weighs more / It has air inside that pushes back  
    **Answer:** Its plastic is spread far from the middle on every side. *Why:* A tube puts material away from the middle line, where it resists stretching and squeezing. The flat strip has material only in one direction.
 2. (mcq) A tube is 5 centimetres wide with its balance point 20 centimetres up. Which sum starts the tipping angle?  
-   Options: 5 ÷ 20 / 20 ÷ 5 / 2.5 ÷ 20  
+   Options: 5 ÷ 20 / 20 ÷ 5 / 10 ÷ 20 / 2.5 ÷ 20  
    **Answer:** 2.5 ÷ 20. *Why:* The edge of the base is half the width from the middle, so half of 5 is 2.5. The ratio of that to the height gives the tilt.
 3. (fill) A stand is 10 centimetres wide with its balance point 10 centimetres up. Half the width divided by the height is ____.  
    **Answer:** ['0.5']. *Why:* Half of 10 is 5, and 5 ÷ 10 = 0.5. A ratio of 0.5 gives a tipping angle of about 27 degrees.
@@ -489,10 +532,10 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 8. (order) Put the steps of the design cycle in order.  
    **Answer:** ['Ask who it is for', 'Write what it must do and its limits', 'Sketch many ideas and score them', 'Build a cheap prototype', 'Test it, even to failure', 'Improve it and test again']. *Why:* The cycle starts with the people. Ideas come before building, and a test sends you back to improve.
 9. (mcq) A table fan has a broad base. Which idea from this lesson does it use?  
-   Options: A wide base raises the tipping angle / A tube is stiffer than a sheet / A prototype is cheap  
+   Options: A wide base raises the tipping angle / A tube is stiffer than a sheet / A prototype is cheap / A rolled sheet carries a load  
    **Answer:** A wide base raises the tipping angle. *Why:* A broad base moves the edge of the base away from the balance point, so the fan must tilt a long way before it falls.
 10. (mcq) A tube folds when loaded with 9, 7 and 8 bottles in three tests. What can a designer promise?  
-   Options: 8 bottles / 9 bottles / 7 bottles  
+   Options: 8 bottles / 9 bottles / 7 bottles / 24 bottles  
    **Answer:** 7 bottles. *Why:* A design can only be promised to carry what its weakest test carried, because it did fail at 7 once.
 11. (write) Why does a tall tube topple at a light nudge, while the same tube with feet does not?  
    **Answer:** The tube's balance point is high and the base is narrow, so a small tilt puts the line down from the balance point outside the base. Feet widen the base, so the tube must tilt farther before the line falls outside it.. *Why:* A strong answer links the balance point and the edge of the base.
@@ -503,14 +546,14 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 14. (truefalse) A paper copy of a banyan's roots will also stop a stand from sliding on a smooth tray.  
    **Answer:** False. *Why:* A paper base only rests on the tray. A root grips. To copy gripping, you must fix the base down, or make it rough.
 15. (mcq) What should a designer ask first?  
-   Options: Who is it for, and what do they already have? / What material is cheapest? / What shape looks best?  
+   Options: What material is cheapest? / What shape looks best? / How can it be made quickly? / Who is it for, and what do they already have?  
    **Answer:** Who is it for, and what do they already have?. *Why:* A design that starts with the people finds out what they need and what they have. A shape chosen first can end up useful to nobody.
 ### Scoring, testing and copying (stretch) (stretch, 15 questions)
 1. (mcq) A scores 5, 2, 4 and B scores 3, 4, 4 for height, strength and ease. Strength counts triple. Who wins?  
-   Options: Idea A, with 15 against 19 / Still a tie / Idea B, with 19 against 15  
+   Options: Idea A, with 19 against 15 / Idea A, with 15 against 19 / Still a tie / Idea B, with 19 against 15  
    **Answer:** Idea B, with 19 against 15. *Why:* With strength triple, A has 5 + 3 × 2 + 4 = 15. B has 3 + 3 × 4 + 4 = 19, so B wins. With plain marks both have 11, which is a tie.
 2. (mcq) A katori is put on top of a tube. What happens to the tipping angle?  
-   Options: It gets smaller, because the balance point rises / It gets bigger, because the tube is heavier / It stays the same  
+   Options: It gets smaller, because the balance point rises / It gets bigger, because the tube is heavier / It stays the same / It gets bigger, because the load pushes down  
    **Answer:** It gets smaller, because the balance point rises. *Why:* The load is much heavier than the paper, so the balance point moves up towards it. A higher balance point means a smaller angle.
 3. (fill) A loaded tube has its balance point 30 centimetres up and a base half-width of 7.5 centimetres. Ratio: ____  
    **Answer:** ['0.25']. *Why:* 7.5 ÷ 30 = 0.25, which is about 14 degrees.
@@ -523,10 +566,10 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 7. (sort) Sort each item by the job it does for a stand.  
    **Answer:** a card square under a tube → Widens the base; a tent peg → Grips the ground; feet cut from the tube → Widens the base; tape fixing the base to the table → Grips the ground. *Why:* Widening and gripping are two separate jobs. A root does both, and a copy must be tested for each.
 8. (mcq) Why do engineers test a design to failure?  
-   Options: To prove it is perfect / To find its weakest point / To make it break on purpose for fun  
+   Options: To prove it is perfect / To find its weakest point / To make it break on purpose for fun / To make it cheaper  
    **Answer:** To find its weakest point. *Why:* The place where it fails shows what to fix. A test that never fails cannot show the weakest point.
 9. (mcq) Why does a designer ask people in wheelchairs about a ramp?  
-   Options: They know what really helps, and the designer may not / It is a rule for all ramps / It makes the ramp cheaper  
+   Options: It is a rule for all ramps / It makes the ramp cheaper / They know what really helps, and the designer may not / A ramp cannot be built without one  
    **Answer:** They know what really helps, and the designer may not. *Why:* A ramp that is too steep or has no handrail is useless. The people who use it find that out first.
 10. (truefalse) A designer who copies only the look of a banyan has used biomimicry.  
    **Answer:** False. *Why:* Biomimicry copies the idea, such as a wide base, and tests it. The look is not the point.
@@ -539,39 +582,40 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 14. (count) A 40 centimetre board is lifted 20 centimetres at one end. Using the lift list, what angle is that?  
    **Answer:** 30. *Why:* The list says that a lift of 20 centimetres on a 40 centimetre board is about 30 degrees.
 15. (mcq) Mangroves stand in soft mud on stilt roots. Which job do the stilt roots do first?  
-   Options: Make the tree heavier / Widen the base on mud that would not hold a straight trunk / Stop the tide  
+   Options: Make the tree heavier / Stop the tide / Hold the leaves up / Widen the base on mud that would not hold a straight trunk  
    **Answer:** Widen the base on mud that would not hold a straight trunk. *Why:* The arching roots spread the tree's weight over a wide base. A straight trunk in soft mud would sink or lean.
 ### Trade-offs, failure and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A tube's base width doubles at the same height. The ratio of half-width to height was 0.22. What is it now?  
-   Options: About 0.45 / About 0.22 / About 0.11  
+   Options: About 0.45 / About 0.22 / About 0.11 / About 0.90  
    **Answer:** About 0.45. *Why:* Doubling the width doubles half the width, so the ratio doubles from 0.22 to about 0.45. That is a tipping angle of about 24 degrees, up from 13.
 2. (mcq) Why does cutting a tube to half its height raise its tipping angle?  
-   Options: The tube is lighter / The balance point is lower, so the ratio is bigger / The tube is stiffer  
+   Options: The tube is lighter / The balance point is lower, so the ratio is bigger / The tube is stiffer / The base is wider  
    **Answer:** The balance point is lower, so the ratio is bigger. *Why:* Half the height means the same half-width divided by half the height, which doubles the ratio. The line down from the balance point stays inside the base for a bigger tilt.
 3. (fill) Coins weighing 20 grams are taped inside the bottom of a 5 gram tube. The balance point moves ____, up or down.  
    **Answer:** ['down']. *Why:* The coins weigh more than the paper and sit low, so the balance point moves down towards them.
 4. (count) An idea scores 2, 5, 3 for looks, strength, ease. These count 1, 2 and 3. What is its total?  
    **Answer:** 21. *Why:* 2 × 1 + 5 × 2 + 3 × 3 = 2 + 10 + 9 = 21.
 5. (mcq) A team has little money. Which is a trade-off?  
-   Options: The stand is made of paper / The stand has a base / Stronger paper costs more  
+   Options: The stand is made of paper / The stand has a base / Stronger paper costs more / The stand is tall  
    **Answer:** Stronger paper costs more. *Why:* A trade-off is gaining one good thing by giving up some of another. Strength is gained and money is given up.
 6. (truefalse) A prototype should look as finished as possible.  
    **Answer:** False. *Why:* A prototype is cheap and made to answer one question. A fancy one wastes time and is hard to throw away.
 7. (sort) Sort each claim by whether people agree about it.  
    **Answer:** a wider base raises the tipping angle → Agreed; what counts as good design → Still debated; a hollow tube is stiffer than a solid rod of the same weight → Agreed; who is the designer of a living root bridge → Still debated. *Why:* Geometry and measurements are agreed. What makes a design good, and who counts as its designer, depend on values.
 8. (mcq) Which test would show that a copied root misses the job of gripping?  
-   Options: Weigh the base / Tilt the board until the base slides / Measure the base's width  
+   Options: Weigh the base / Measure the base's width / Count the tape rings / Tilt the board until the base slides  
    **Answer:** Tilt the board until the base slides. *Why:* Width shows widening only. Sliding shows whether the copy grips, which is a separate job.
 9. (write) A banyan, a palm and a mangrove stand with different roots. What does that say about 'the best design'?  
    **Answer:** Each root system suits its place, such as the soil, the wind and the water, so there is no single best. The best design depends on the conditions and on what matters most.. *Why:* A strong answer names the place and the need as part of the answer.
-10. (order) Put these in the order a designer would meet them.  
-   **Answer:** ['The first trial falls at a light nudge', 'Look at where it failed', 'Change one thing', 'Test again', 'Keep what worked']. *Why:* Each failure leads to a change and a new test. A designer keeps what worked and learns from what did not.
+10. (mcq) You tear a page of newspaper from top to bottom and the tear runs straight. What does that tell you?  
+   Options: Fibres run top to bottom, so it is stiffer that way / The paper is damp / Fibres run side to side, so it is stiffer across / Newspaper has no fibres  
+   **Answer:** Fibres run top to bottom, so it is stiffer that way. *Why:* A tear runs straight along the grain, where most fibres lie. Paper is stiffer along its grain, so a tube stands best with the grain running up and down.
 11. (draw) Draw a tipping tube with the line from its balance point outside the base. Draw it again with feet.  
    **Answer:** Two pictures of the same tilted tube: without feet, the vertical line from the balance point lands outside the base. With feet, it lands inside the wider base.. *Why:* The tube falls when the line from the balance point goes outside the base.
 12. (perspective) Imagined views on testing a quick fix to failure before families use it.  
    **Answer:** Answers vary. A strong answer says the more harm a failure can do, the more testing is needed.. *Why:* Both views are right in some cases. The size of the possible harm decides how much testing is fair.
 13. (mcq) A stand falls over in the wind. What is the best first question?  
-   Options: Who made it badly? / How can we hide that it fell? / Where did it fail, and what did that show?  
+   Options: Who made it badly? / How can we hide that it fell? / Where did it fail, and what did that show? / Should we stop making stands?  
    **Answer:** Where did it fail, and what did that show?. *Why:* The place and manner of the failure show what to fix. Blaming a person or hiding it throws away what the failure can teach.
 14. (odd) Which is the odd one out, and why? A card base, feet cut from the tube, a tent peg, a wider tube.  
    **Answer:** A tent peg, because it grips the ground and the others widen the base.. *Why:* Widening and gripping are separate jobs, and a tent peg does the second one.
@@ -585,47 +629,41 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 
 ## Quiz
 1. (mcq) A first paper stand falls at a light nudge. What should the designer do next?  
-   Options: Throw it away and stop / Study how it fell, change the design and test again / Add tape everywhere without checking  
-   **Answer:** Study how it fell, change the design and test again. *Why:* A failed test shows where the design is wrong. The next version uses that information. If you chose stopping, you missed that failure is useful.
+   Options: Throw it away and stop / Study how it fell, change the design and test again / Add tape everywhere without checking / Ask a scoring table to pick the winner  
+   **Answer:** Study how it fell, change the design and test again. *Why:* A failed test shows where the design is wrong, and the next version uses that. Stopping, or adding tape without looking, wastes what the failure shows.
 2. (mcq) Why is the design cycle drawn as a loop?  
-   Options: Every design takes exactly four steps / The last step is always the first / A test can send you back to an earlier step  
-   **Answer:** A test can send you back to an earlier step. *Why:* After a test, the designer may need new ideas, a new need or a new prototype. So the steps repeat. A straight line would hide that.
+   Options: Every design takes exactly four steps / The last step is always the first / A test can send the designer back to an earlier step / Designers prefer round drawings  
+   **Answer:** A test can send the designer back to an earlier step. *Why:* After a test, the designer may need new ideas, a new plan or a new look at the need. So the steps go round again.
 3. (mcq) A school bench must hold 4 children and cost under ₹2,000. Which is the constraint?  
-   Options: It must cost under ₹2,000 / It must hold 4 children / It must be a bench  
+   Options: It must hold 4 children / It must be a bench / It must be comfortable / It must cost under ₹2,000  
    **Answer:** It must cost under ₹2,000. *Why:* A constraint is a limit on cost, material or time. Holding 4 children is something the bench must do, which is a criterion.
-4. (mcq) A scores 4, 3, 5 and B scores 5, 5, 2 for looks, strength and ease. With strength double, who wins?  
-   Options: Idea A, with 15 against 17 / Still a tie / Idea B, with 17 against 15  
-   **Answer:** Idea B, with 17 against 15. *Why:* A has 4 + 6 + 5 = 15. B has 5 + 10 + 2 = 17. With plain marks both have 12. What counts changed the winner, and the marks did not.
-5. (mcq) Which of these is a criterion you can measure?  
-   Options: The stand is at least 25 centimetres tall / The stand looks nice / The stand is strong  
-   **Answer:** The stand is at least 25 centimetres tall. *Why:* A criterion you can measure names a number you can check with a ruler or a clock. 'Nice' and 'strong' mean different things to different people.
-6. (mcq) A flat A4 sheet flops over, but rolled into a tube it holds a katori. What changed?  
-   Options: The paper became stronger / Only the shape, which puts paper far from the middle line / More paper was added  
-   **Answer:** Only the shape, which puts paper far from the middle line. *Why:* The weight and the fibres are the same. A tube has paper on every side, spread far from the middle line, so it resists bending in every direction.
-7. (mcq) A bamboo pole has a solid wall across it at regular distances. What does each wall do?  
-   Options: Stops the thin wall from folding in / Makes the bamboo heavier / Stops the bamboo from growing  
+4. (mcq) Idea A scores 4, 3, 5 and B scores 5, 5, 2 for looks, strength and ease. Strength counts double. Who wins?  
+   Options: Idea B, with 17 against 15 / Still a tie / Idea A, with 17 against 15 / Idea A, with 15 against 12  
+   **Answer:** Idea B, with 17 against 15. *Why:* A has 4 + 6 + 5 = 15. B has 5 + 10 + 2 = 17. With plain marks both have 12. The marks did not change, but what counts did, and so did the winner.
+5. (mcq) A flat A4 sheet flops over, but rolled into a tube it holds a katori. What changed?  
+   Options: The paper became stronger / More paper was added / Only the shape, which puts paper far from the middle line / The tube became heavier  
+   **Answer:** Only the shape, which puts paper far from the middle line. *Why:* The weight and the fibres are the same. A tube has paper on every side, far from the middle line, so it resists bending in every direction.
+6. (mcq) A bamboo pole has a solid wall across it at regular distances. What does each wall do?  
+   Options: Makes the bamboo heavier / Stops the thin wall from folding in / Stops the bamboo from growing / Lets water drain out  
    **Answer:** Stops the thin wall from folding in. *Why:* The nodes work like the rings on a paper tube. A thin tube folds at its weakest spot, and a wall across it makes that harder.
-8. (mcq) A paper tube is 8 centimetres wide and its balance point is 20 centimetres up. About what tilt makes it fall?  
-   Options: 22 degrees / 11 degrees / 5 degrees  
+7. (mcq) A paper tube is 8 centimetres wide and its balance point is 20 centimetres up. About what tilt makes it fall?  
+   Options: 11 degrees / 22 degrees / 5 degrees / 45 degrees  
    **Answer:** 11 degrees. *Why:* Half the width is 4 centimetres, and 4 ÷ 20 = 0.2, which gives about 11 degrees. If you chose 22, you used the full width and not half of it.
-9. (mcq) Which change makes a tall paper tube hardest to topple?  
-   Options: Use thicker tape on the seam / Colour the paper darker / Bend feet out to widen its base  
-   **Answer:** Bend feet out to widen its base. *Why:* A wider base moves the edge farther from the balance point, so the tube has to tilt farther. Tape and colour do not move the edge.
-10. (mcq) A banyan lowers prop roots to the ground. What do roots do for a tree in a storm?  
-   Options: Make the crown heavier / Widen the base and grip the soil / Only take in water  
-   **Answer:** Widen the base and grip the soil. *Why:* Roots widen the base and also pull against the soil, like tent ropes. Taking in water is another job, and it does not hold the tree up.
-11. (mcq) A tube on a card base slides on a tilted board. A tree in soil does not. What is the copy missing?  
-   Options: A wide enough base / Enough paper / Gripping the ground  
+8. (mcq) 100 grams of rice is put in the closed bottom of a paper tube. What happens to its tipping angle?  
+   Options: It gets smaller, because the tube is heavier / It stays the same, because the base is just as wide / The tube can no longer tip over at all / It gets much larger, because the balance point drops  
+   **Answer:** It gets much larger, because the balance point drops. *Why:* The rice is far heavier than the paper and sits at the bottom, so the balance point drops to about 2.5 centimetres. Half the width divided by that small height is large, and the tube tips at about 53 degrees.
+9. (mcq) A tube on a card base slides down a tilted board. A tree in soil does not slide. What is the copy missing?  
+   Options: A wide enough base / Gripping the ground / Enough paper / A heavier katori  
    **Answer:** Gripping the ground. *Why:* The card base copies widening, and only rests on the board. A root also grips. To copy that job, the base must be fixed down or rough.
-12. (mcq) Which is the last move when a designer copies an idea from a living thing?  
-   Options: Test the idea in your own material / Copy the look exactly / Decide it must work  
-   **Answer:** Test the idea in your own material. *Why:* The four moves are: watch, ask why, find the idea and test it. A copy keeps the idea, and a test shows if it works in a new material.
-13. (mcq) A copy of a bamboo made of paper rings is less springy than real bamboo. What does this show?  
-   Options: Copying never works / Bamboo is not a tube / A copy may do only some of the jobs  
-   **Answer:** A copy may do only some of the jobs. *Why:* A living thing often does several jobs with one feature. A copy must be tested for each job it is meant to do.
-14. (mcq) A stand model collapses in a test. Which record helps most with the next version?  
-   Options: Where it gave way first / That it failed / Who built it  
-   **Answer:** Where it gave way first. *Why:* The place of failure shows what to fix, such as the base, the wall or the tape. 'It failed' alone does not say what to change.
+10. (mcq) Which is the idea a designer takes from the roots of a banyan?  
+   Options: Painting the stand brown / Giving the stand a trunk shape / Making the stand as tall as a tree / Spreading the base wide  
+   **Answer:** Spreading the base wide. *Why:* Biomimicry copies the idea, such as a wide base, and tests it. A stand that copies only the look misses the idea.
+11. (mcq) In 2019 the Chandrayaan-2 lander came down too fast on the Moon and contact was lost. What did the engineers do next?  
+   Options: Studied every reading, and gave the next lander stronger legs, more fuel and better software / Hid the failure and sent the same lander again / Gave up on landing on the Moon / Blamed the engineer who built the legs  
+   **Answer:** Studied every reading, and gave the next lander stronger legs, more fuel and better software. *Why:* The failure showed what to fix. The next lander, on Chandrayaan-3, landed safely in 2023.
+12. (mcq) Which of these is a criterion you can measure?  
+   Options: The stand looks nice / The stand is strong / The stand is at least 25 centimetres tall / The stand is a good design  
+   **Answer:** The stand is at least 25 centimetres tall. *Why:* A criterion you can measure names a number you can check with a ruler or a clock. 'Nice' and 'strong' mean different things to different people.
 
 ## Applications
 - A camera tripod has three legs set wide apart, so it can tilt a long way before it falls. Look at a tripod and notice that the legs are spread more than the camera is wide.
@@ -635,15 +673,16 @@ Arun looked across the stream at the roots that were not yet there. The bridge w
 
 ## Spotted around us
 - Look at a coconut palm or a banyan tree near you. Notice how the roots spread out at the bottom, and ask how far the tree would have to lean before the roots lifted.
-- At a building site, find a bamboo pole and look for the nodes. Notice that the nodes are close together near the bottom, where the pole is under the most load.
+- At a building site, find a bamboo pole and look for the nodes. Notice that the nodes divide the pole into sections, each with a solid wall across the hollow.
 - Find a table fan, a camera tripod or a lamp with a broad base. Notice how wide the base is compared with the height, and push it gently to feel how far it tilts.
 - Look at benches and chairs in different rooms of your school or home. Notice that the heights differ, and ask who each one was made for.
 
 ## Open questions
-- **How do the roots of a tree sense the ground and decide where to grow?** Roots grow towards water and away from rock, and they thicken on the windward side. Plant biologists study how, and have found signals, but they do not have a full account of how a root system makes its whole shape.
-- **How strong can a living root bridge really be, and how long can it last?** Each bridge is different, because each root and each stream is different. Engineers have measured a few, but no general rule yet predicts how much one will carry or how long it will last.
-- **Is there a best design for a given problem, or only a best design for a given set of values?** Scoring tables change winners when the weights change. Designers, ethicists and communities disagree about who sets the weights, and there is no single method that everyone accepts.
-- **Can design be taught as a method, or does it depend on experience that cannot be written down?** Design cycles are taught in schools and used in firms, but many skilled makers, such as potters and weavers, learn by long practice. Researchers do not agree on how much can be put into words.
+- **How does a tree sense wind and soil, and put new root and trunk where they are needed?** A tree shaken by wind grows thicker on the strained sides, and roots grow towards water and around rock. Plant scientists have found some of the signals inside the plant. They do not yet have a full account of how a whole root system takes its shape.
+- **How much can a living root bridge carry, and how long can one last?** Every bridge is different, because every tree and every stream is different. Engineers have measured only a few. No rule yet predicts the safe load or the life of a bridge that is still growing.
+- **Is there a best design for a problem, or only a best design for what a particular group of people values?** A scoring table gives a different winner when the weights change. Designers, philosophers and communities disagree about who should set the weights. No method is accepted by all.
+- **Can designing be fully taught as a set of steps, or does part of it live only in long practice?** Design cycles are taught in schools. Yet many skilled makers, such as potters and weavers, learnt by years of doing, and cannot put all they know into words. Researchers disagree about how much of a skill can be written down.
+- **Why do termite mounds, and other things built by many small animals with no plan, work so well?** Each termite seems to respond only to what is close by. How millions of such responses add up to a mound that suits its climate is only partly understood. Designers copied the mounds before biologists had worked them out.
 
 ## Questions to ask kids
 - Look at a tall stack of steel tiffin boxes. Why would it topple more easily than one box? What could you change so it stands better?
@@ -702,3 +741,6 @@ Look Close, Then Make (sci.making-things.L5): Topic-level song for Making things
 - Studies of the Khasi living root bridges, including those by Ferdinand Ludwig and colleagues
 - ISRO mission documents for Mangalyaan (2013 to 2014), Chandrayaan-2 (2019) and Chandrayaan-3 (2023)
 - Reports on forest damage after Storm Lothar, December 1999
+- Records of the Jaipur foot: P. K. Sethi and colleagues, 'Vulcanized rubber foot for lower limb amputees', Prosthetics and Orthotics International (1978).
+- J. Scott Turner and R. C. Soar, 'Beyond biomimicry: what termites can tell us about realizing the living building' (2008).
+- Steven Vogel, Cats' Paws and Catapults: Mechanical Worlds of Nature and People (1998).

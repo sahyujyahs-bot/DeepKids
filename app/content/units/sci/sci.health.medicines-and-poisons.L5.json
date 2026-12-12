@@ -2439,7 +2439,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a dish of bacteria before the medicine, just after it, and after the survivors have multiplied. Colour the survivors.",
+     "p": "Draw a dish of bacteria before the medicine, just after the medicine, and after the survivors multiply. Colour the survivors.",
      "a": "Three dishes. The first has many light bacteria and one dark one. The second has only the dark one. The third is full of dark bacteria.",
      "why": "The medicine picks out the resistant bacteria, and they multiply.",
      "outcome": 3

@@ -610,7 +610,7 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
    **Answer:** A cold is caused by a virus, and antibiotics act on bacteria. *Why:* Viruses are different from bacteria, and a medicine that stops bacteria does nothing to a virus.
 8. (write) In two sentences, explain why an antibiotic that once worked may stop working. Use the words variety, survive and copy.  
    **Answer:** Copies of bacteria are not perfect, so there is variety, and a rare few can survive the antibiotic. The survivors copy themselves and soon nearly all the bacteria are resistant.. *Why:* The medicine removes the others, and the few who can survive fill the space.
-9. (draw) Draw a dish of bacteria before the medicine, just after it, and after the survivors have multiplied. Colour the survivors.  
+9. (draw) Draw a dish of bacteria before the medicine, just after the medicine, and after the survivors multiply. Colour the survivors.  
    **Answer:** Three dishes. The first has many light bacteria and one dark one. The second has only the dark one. The third is full of dark bacteria.. *Why:* The medicine picks out the resistant bacteria, and they multiply.
 10. (perspective) Who should gain when a healers' plant becomes a medicine that is sold?  
    **Answer:** Answers vary. A strong answer weighs both views and notes that people still argue about who spoke for all the Kani.. *Why:* Laws now try to protect such knowledge, and the argument is not over.

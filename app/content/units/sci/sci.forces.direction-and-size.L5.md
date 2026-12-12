@@ -16,36 +16,37 @@
 
 ## Terms
 - **Direction**: Which way something points or moves, such as east, north or up. *e.g.* The market is 500 metres from your home towards the north-east, so it has a size and a direction.
-- **Scalar**: An amount that has a size only, with no direction. *e.g.* A distance of 700 metres, a time of 5 minutes and a mass of 2 kilograms are scalars.
-- **Vector**: An amount that has a size and a direction, and is drawn as an arrow. *e.g.* A pull of 50 newtons to the north is a vector.
-- **Distance**: How far you travel along your whole path. It is only a number. *e.g.* Walking 400 metres east and then 300 metres north is a distance of 700 metres.
+- **Scalar**: An amount that is told completely by one number and its measure, with no direction. *e.g.* A distance of 700 metres, a time of 5 minutes and a mass of 2 kilograms are scalars.
+- **Vector**: An amount that has a size and a direction, adds by the arrow rule and is drawn as an arrow. *e.g.* A pull of 50 newtons to the north is a vector.
+- **Force**: A push or a pull, which has a size and a direction and so is a vector. *e.g.* A person pulling a rope towards the east with 120 newtons.
+- **Newton**: The unit for measuring a force, where one newton is about the weight of a 100 gram tomato. *e.g.* Two friends pull a cart with 120 and 50 newtons.
+- **Scale**: A rule for drawing, such as 1 centimetre for 10 newtons, so that a length on paper stands for a bigger real amount. *e.g.* An arrow 12 centimetres long stands for a pull of 120 newtons.
+- **Distance**: How far you travel along your whole path, which is a number only. *e.g.* Walking 400 metres east and then 300 metres north is a distance of 700 metres.
 - **Displacement**: The straight arrow from where you started to where you ended up, with a size and a direction. *e.g.* After the walk of 400 metres east and 300 metres north, your displacement is 500 metres to the north-east.
-- **Speed**: How fast something moves. It is a number only. *e.g.* A bus going round a roundabout at 20 kilometres per hour has a steady speed.
-- **Velocity**: Speed together with direction. It is a vector. *e.g.* The same bus has a changing velocity, because its direction keeps changing.
-- **Force**: A push or a pull. It has a size and a direction, so it is a vector. *e.g.* A person pulling a rope towards the east with 120 newtons.
-- **Newton**: The unit for measuring a force. One newton is about the weight of a 100 gram tomato. *e.g.* Two friends pulling a cart with 120 and 50 newtons.
-- **Resultant**: The one force that has the same effect as two or more forces together. *e.g.* A pull of 120 newtons east and a pull of 50 newtons north have a resultant of 130 newtons.
-- **Scale drawing**: A drawing in which a length on paper stands for a bigger real amount, such as 1 centimetre for 10 newtons. *e.g.* An arrow 12 centimetres long stands for a pull of 120 newtons.
-- **Tip to tail**: A way to add arrows. Draw the second arrow from where the first one ends. *e.g.* Draw the 120 newton arrow, then start the 50 newton arrow at its tip.
+- **Speed**: How much distance something covers in each hour or second, which is a number only. *e.g.* A bus going round a roundabout at 20 kilometres per hour has a steady speed.
+- **Velocity**: Speed together with the direction of travel, which makes it a vector. *e.g.* The same bus has a changing velocity, because its direction keeps changing.
+- **Tip to tail**: A way to add arrows by drawing the second arrow from the tip of the first. *e.g.* Draw the 120 newton arrow, then start the 50 newton arrow at its tip.
 - **Right angle**: The corner of a book or a square, which is 90 degrees. *e.g.* East and north make a right angle, like the corner of a floor tile.
-- **Degree**: A unit for measuring angles. A right angle is 90 degrees, and a straight line is 180 degrees. *e.g.* Ropes 60 degrees apart make a narrow V.
+- **Degree**: A unit for measuring angles, where a right angle is 90 degrees and a straight line is 180 degrees. *e.g.* Ropes 60 degrees apart make a narrow V.
 - **Protractor**: A flat tool from a geometry box for measuring angles in degrees. *e.g.* You put the protractor on the corner of two lines to read the angle.
 - **Diagonal**: A straight line across a box from one corner to the opposite corner. *e.g.* The long arrow from the start to the end of two pulls at a right angle is a diagonal of a rectangle.
-- **Square rule**: At a right angle, the long side squared equals the two short sides squared and added. *e.g.* 5 squared is 25, which is 9 plus 16, so sides of 3 and 4 give a long side of 5.
-- **Square root**: The number which, multiplied by itself, gives the number you started with. *e.g.* The square root of 16,900 is 130, because 130 times 130 is 16,900.
-- **Rhombus**: A four-sided shape with all four sides the same length. *e.g.* Two equal pulls at an angle make two sides of a rhombus.
 - **Parallelogram**: A four-sided shape with opposite sides the same length and parallel. *e.g.* The two pulls and their sum can be drawn as a parallelogram, with the sum as its diagonal.
-- **Share of a force**: One of the two parts you get when you split a slanting force into a forward part and a sideways part. Scientists call it a component. *e.g.* A push of 100 newtons along a handle at 30 degrees has a forward share of about 87 newtons.
+- **Resultant**: The single force that does the same job as two or more forces together. *e.g.* A pull of 120 newtons east and a pull of 50 newtons north have a resultant of 130 newtons.
+- **Square**: To square a number is to multiply it by itself. *e.g.* 120 squared is 120 times 120, which is 14,400.
+- **Square rule**: At a right angle, the square of the long side equals the squares of the two short sides added together. *e.g.* 5 squared is 25, which is 9 plus 16, so sides of 3 and 4 give a long side of 5.
+- **Square root**: The number which, multiplied by itself, gives the number you started with. *e.g.* The square root of 16,900 is 130, because 130 times 130 is 16,900.
+- **Component**: One of the two parts, at a right angle to each other, that a slanting force can be split into. *e.g.* A 100 newton push along a handle slanting 30 degrees has a forward component of about 87 newtons.
+- **Triangle of forces**: If three forces keep a thing still, their arrows laid tip to tail make a closed triangle. *e.g.* A hanging lamp, with its weight and two rope pulls, makes a triangle of forces.
+- **Truss**: A frame made of straight bars joined at their ends into triangles. *e.g.* A bridge and a roof frame often have trusses.
 - **Tension**: A pull along a rope, string or bar that is being stretched. *e.g.* A lamp hangs by two ropes, and each rope is in tension.
 - **Compression**: A push along a bar that is being squeezed. *e.g.* A bar holding up a roof is in compression.
-- **Truss**: A frame made of straight bars joined in triangles. *e.g.* A bridge and a roof frame often have trusses.
-- **Triangle of forces**: If three forces keep a thing still, their arrows laid tip to tail make a closed triangle. *e.g.* A hanging lamp, with its weight and two rope pulls, makes a triangle of forces.
-- **Balanced forces**: Forces that add up to nothing, so the thing does not start to move. *e.g.* Two teams pulling a rope with 300 newtons each way keep the rope still.
-- **Pressure**: How hard a force presses on each bit of area. It is a number only, with no direction of its own. *e.g.* A drawing pin has a high pressure at its sharp point.
-- **Electric current**: A flow of electric charge along a wire. It has a direction along the wire, but currents add as plain numbers. *e.g.* Two wires with 3 and 2 amperes joining make 5 amperes in the wire after the junction.
-- **Dik**: The Sanskrit word for direction. The Vaisheshika school counted it as one of the basic substances. *e.g.* The east and the north are called dik in Sanskrit.
-- **Equal pulls**: Pulls that have the same size. *e.g.* Two friends each pull a rope with 100 newtons.
-- **Pointing**: The way the nose of a boat or a plane is aimed. It may not be the way the boat goes over the ground. *e.g.* A boat with its nose straight across a river still drifts downstream.
+- **Pressure**: How hard a force presses on each bit of area, which is a number with no direction of its own. *e.g.* A drawing pin has a high pressure at its sharp point.
+- **Electric current**: A flow of electric charge along a wire, which has a direction along the wire but adds as a plain number. *e.g.* Two wires with 3 and 2 amperes joining make 5 amperes in the wire after the junction.
+- **Ampere**: The unit for counting an electric current. *e.g.* Two wires carrying 3 amperes and 2 amperes join into one wire carrying 5 amperes.
+- **Quaternion**: A kind of number that William Rowan Hamilton invented in 1843 for working out big turns. *e.g.* Phone games and spacecraft use quaternions to turn things on screen and in space.
+- **Pseudovector**: The name physicists give to a spin arrow, which does not flip in a mirror the way a push arrow does. *e.g.* The spin arrow of a wheel along its axle is a pseudovector.
+- **Black hole**: A place in space where gravity is so strong that nothing close by can escape, not even light. *e.g.* Near a black hole the pulls of two masses do not simply add.
+- **Dik**: The Sanskrit word for direction, which thinkers of the Vaisheshika school counted among the basic things the world is made of. *e.g.* Dik is the word for east, north and every other way.
 - **Downstream**: The way a river is flowing, towards the sea. *e.g.* The river carries the boat downstream while it goes across.
 - **Upstream**: The way against a river's flow. *e.g.* To land straight across, the boat points a little upstream.
 
@@ -325,7 +326,7 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 ## Games
 ### g1 · Arrow Sum: a card game about adding pulls (25 min)
 - **rules:** Shuffle the 20 cards and put them in one pile with the problem side up. Nobody looks at the back.; Turn up the top card. Everyone writes an answer on a slip. Use paper for sums, and a ruler and graph paper if you like.; Turn the card over and read the back aloud. Each player who is right earns 1 point.; A card that asks you to defend an answer gives a point for any answer with a good reason. Say your reason aloud.; If two players disagree and each can give a reason from the card, the group decides together.; After 20 cards the game ends. The most points wins. A tie is a shared win.; To play alone, or all together as a team, count how many cards you get right out of 20, and try to beat your last score.
-- **Printable cards: 20 two-sided cards. The problem is on the front and the answer is on the back:** Two pulls at a right angle: 6 newtons east and 8 newtons north. How big is the one pull that does the same job? (back: 10 newtons. 36 + 64 = 100, and the square root of 100 is 10.); Two pulls at a right angle: 5 newtons east and 12 newtons north. How big is the one pull that does the same job? (back: 13 newtons. 25 + 144 = 169, and 13 × 13 = 169.); Two pulls at a right angle: 9 newtons east and 12 newtons north. Is the one pull 21 newtons, or something else? (back: 15 newtons, not 21. 81 + 144 = 225, and 15 × 15 = 225.); A girl walks 20 metres east and then 15 metres north. What are her distance and her displacement? (back: Distance 35 metres. Displacement 25 metres towards the north-east. 400 + 225 = 625, and 25 × 25 = 625.); A boy walks 7 metres west and then 24 metres south. What is his displacement? (back: 25 metres towards the south-west. 49 + 576 = 625.); Two friends each pull a cart with 20 newtons, but from opposite sides of the cart in opposite directions. What is the total pull? (back: 0 newtons. The pulls cancel, and the cart does not move.); Two friends each pull a rope with 30 newtons, side by side in the same direction. What is the total? (back: 60 newtons. Pulls along the same line add as plain numbers.); Two friends each pull a rope with 40 newtons. The ropes are 120 degrees apart. What is the total pull? (back: 40 newtons. The box of the two pulls splits into two triangles with three equal sides, so the diagonal equals each pull.); A push of 80 newtons goes along a handle slanting down 60 degrees from the flat. How much goes forward, and how much presses down? (back: Forward 40 newtons, and down about 69.3 newtons. At 60 degrees the forward share is half of the push.); A push of 50 newtons goes along a handle slanting down 45 degrees. What are the two shares? (back: About 35.4 newtons forward and about 35.4 newtons down. They are equal at 45 degrees.); A ring is pulled 15 newtons east, 15 newtons west, 8 newtons north and 8 newtons south. What happens? (back: It stays still. The east and west pulls cancel, and so do the north and south pulls.); A ring is pulled 50 newtons east, 20 newtons west, 40 newtons north and 10 newtons south. What is the one pull that replaces them? (back: East parts: 50 − 20 = 30. North parts: 40 − 10 = 30. The one pull is about 42.4 newtons, to the north-east.); A boat goes 4 kilometres per hour in still water. A river flows at 3 kilometres per hour. The boat points straight across. How fast does it go over the ground? (back: 5 kilometres per hour, slanting downstream. 16 + 9 = 25.); The same boat is to land straight across the river. About how many degrees upstream from straight across must it point? (back: About 48.6 degrees. The upstream share of the boat's speed must be exactly 3, and 3 over 4 is the sine of the angle.); A scooter goes round a circular track at a steady 25 kilometres per hour. Is its velocity steady? (back: No. The speed is steady, but the direction keeps changing, so the velocity changes.); Two ropes pull a cart, one 50 newtons east and one 50 newtons north. How many forces act on the cart? Defend your answer. (back: Both answers can be defended. There are two real pulls. There is also one single force, about 70.7 newtons to the north-east, that has the same effect as both. Score a point for either answer with a reason.); A lamp hangs still from two ropes. The arrows for its weight and the two rope pulls are laid tip to tail. Is the shape open or closed? (back: Closed, a triangle. The lamp is still, so the three forces add up to nothing.); Three people pull a ring with three ropes, each with the same force, and the ring stays still. What angle is between any two ropes? (back: 120 degrees. The three arrows make a triangle with three equal sides, and three angles of 120 degrees make a full turn of 360.); Is the pressure in a water tank an arrow or a plain number? Say why. (back: A plain number. Pressure pushes the same in every direction, so it has no one direction. A force on a wall is an arrow.); A car drives 50 kilometres north and then 50 kilometres south. What are its distance and its displacement? (back: Distance 100 kilometres. Displacement 0, because it ends where it began.)
+- **Printable cards: 20 two-sided cards. The problem is on the front and the answer is on the back:** Two pulls at a right angle: 6 newtons east and 8 newtons north. How big is the one pull that does the same job? (back: 10 newtons. 36 + 64 = 100, and the square root of 100 is 10.); Two pulls at a right angle: 5 newtons east and 12 newtons north. How big is the one pull that does the same job? (back: 13 newtons. 25 + 144 = 169, and 13 × 13 = 169.); Two pulls at a right angle: 9 newtons east and 12 newtons north. Is the one pull 21 newtons, or something else? (back: 15 newtons, not 21. 81 + 144 = 225, and 15 × 15 = 225.); A girl walks 20 metres east and then 15 metres north. What are her distance and her displacement? (back: Distance 35 metres. Displacement 25 metres towards the north-east. 400 + 225 = 625, and 25 × 25 = 625.); Two wires, carrying 3 amperes and 2 amperes, join into one wire. How many amperes flow in the joined wire? Is current an arrow? (back: 5 amperes, whatever the angle of the join. The angle changes nothing, so current is a plain number and not a vector.); Two friends each pull a cart with 20 newtons, but from opposite sides of the cart in opposite directions. What is the total pull? (back: 0 newtons. The pulls cancel, and the cart does not move.); Two friends each pull a rope with 30 newtons, side by side in the same direction. What is the total? (back: 60 newtons. Pulls along the same line add as plain numbers.); Two friends each pull a rope with 40 newtons. The ropes are 120 degrees apart. What is the total pull? (back: 40 newtons. The box of the two pulls splits into two triangles with three equal sides, so the diagonal equals each pull.); A push of 80 newtons goes along a handle slanting down 60 degrees from the flat. How much goes forward, and how much presses down? (back: Forward 40 newtons, and down about 69.3 newtons. At 60 degrees the forward share is half of the push.); A seller pushes a cart with 100 newtons along a slanting handle. The forward part is 87 newtons and the downward part is 50. Does she push with 100, 87 and 50 newtons, all three? (back: No. She pushes once, with 100 newtons. The two parts describe that one push, so adding all three counts it twice. The parts are the sides of a right triangle: 87 × 87 + 50 × 50 is close to 100 × 100.); A ring is pulled 15 newtons east, 15 newtons west, 8 newtons north and 8 newtons south. What happens? (back: It stays still. The east and west pulls cancel, and so do the north and south pulls.); A ring is pulled 50 newtons east, 20 newtons west, 40 newtons north and 10 newtons south. What is the one pull that replaces them? (back: East parts: 50 − 20 = 30. North parts: 40 − 10 = 30. The one pull is about 42.4 newtons, to the north-east.); A boat goes 4 kilometres per hour in still water. A river flows at 3 kilometres per hour. The boat points straight across. How fast does it go over the ground? (back: 5 kilometres per hour, slanting downstream. 16 + 9 = 25.); The same boat is to land straight across the river. About how many degrees upstream from straight across must it point? (back: About 48.6 degrees. The upstream share of the boat's speed must be exactly 3, and 3 over 4 is the sine of the angle.); A scooter goes round a circular track at a steady 25 kilometres per hour. Is its velocity steady? (back: No. The speed is steady, but the direction keeps changing, so the velocity changes.); Two ropes pull a cart, one 50 newtons east and one 50 newtons north. How many forces act on the cart? Defend your answer. (back: Both answers can be defended. There are two real pulls. There is also one single force, about 70.7 newtons to the north-east, that has the same effect as both. Score a point for either answer with a reason.); A lamp hangs still from two ropes. The arrows for its weight and the two rope pulls are laid tip to tail. Is the shape open or closed? (back: Closed, a triangle. The lamp is still, so the three forces add up to nothing.); Three people pull a ring with three ropes, each with the same force, and the ring stays still. What angle is between any two ropes? (back: 120 degrees. The three arrows make a triangle with three equal sides, and three angles of 120 degrees make a full turn of 360.); Is the pressure in a water tank an arrow or a plain number? Say why. (back: A plain number. Pressure pushes the same in every direction, so it has no one direction. A force on a wall is an arrow.); A car drives 50 kilometres north and then 50 kilometres south. What are its distance and its displacement? (back: Distance 100 kilometres. Displacement 0, because it ends where it began.)
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and 20 boxes in a row for the cards:** Name of each player, then 20 boxes. Tick the box for every card you answered right.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 20 cards. Shuffle them and put them in a pile with the problem side up. Rule up a score sheet with a row for each player.  
@@ -371,14 +372,14 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
   *Parent does:* Kneel on the diagonal side, with your face away from the bands. Put a finger in the thread loop on the third band. Pull away from the ring along the diagonal, until the ring sits exactly on the dot. A helper reads the marks on the third band.  
   *Parent says:* Pull the ring back to the dot. How far did the third band stretch?  
   *Child mode:* Pull the third band along the diagonal until the ring is on the dot. Your helper reads the marks.
-  - Ask: Is the third band stretched more or less than 12 centimetres? (good: A good answer says less, about 8 to 10 centimetres, because the two pulls are at a right angle, not along the same line.)
+  - Ask: Is the third band stretched more or less than 12 centimetres? (good: A good answer says less, about 7 to 9 centimetres, because the two pulls are at a right angle and not along the same line.)
   - Note: Hold still for the count of five, so the bands settle. If the ring will not stay, use a bigger ring. Never let go suddenly.
   - Wait: Count to five before you read the marks
 - **s4 (6 min)**  
   *Parent does:* Let go slowly. Check that the chair bands are still at 18 centimetres between marks, and do the pull two more times. Write the stretch of the third band each time, and find the middle value.  
   *Parent says:* Do we get the same number each time?  
   *Child mode:* Do it two more times. Write the stretches. Find the middle one.
-  - Note: The numbers will not be exactly the same, and bands are not perfectly springy. Expect between about 8 and 10 centimetres. Anything near 12 or below 7 means the chair bands were not matched, so check the marks.
+  - Note: The numbers will not be exactly the same, and bands are not perfectly springy. Expect about 7 to 9 centimetres. A stretch near 12 or below 6 means the chair bands were not matched, so check the marks.
 - **s5 (7 min)**  
   *Parent does:* Take away the two chair bands. Tie one new band to a chair on the diagonal between the two arms. That chair is on the opposite side of the ring from the third band. Stretch the new band as far as the third band was stretched.  
   *Parent says:* Now one band replaces the two. Will the ring stay on the dot?  
@@ -389,7 +390,7 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
   *Parent does:* Work out the two predictions. The plain sum is 6 + 6 = 12 centimetres. The arrow rule is 6 times the square root of 2, which is about 8.5 centimetres. Compare both with your middle value.  
   *Parent says:* Which is nearer to what you found?  
   *Child mode:* Write the two predictions. Compare them with your middle value.
-  - Note: A real band gets stiffer near the end of its stretch, so the third band usually stretches a little less than 8.5. The example band from the Band Balance would stretch about 8 centimetres.
+  - Note: A real band gets stiffer near the end of its stretch, so the third band usually stretches a little less than 8.5. The example band of the Band Balance lesson would stretch about 8 centimetres.
 - **s7 (3 min)**  
   *Parent does:* Write three sentences: what you thought, what you saw and why. Then write what this test cannot tell you, such as whether the rule holds for stronger bands.  
   *Parent says:* What did you think? What did you see? Why do you think it happened?  
@@ -451,29 +452,29 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
   *Child mode:* Draw the boat arrow and the river arrow. Draw the diagonal.
   - Note: The diagonal is 5 centimetres, so the boat goes 5 kilometres per hour over the ground, slanting downstream. This is the 3, 4, 5 triangle again.
 - **a2s2 (10 min)**  
-  *Parent does:* Now draw the river arrow 3 centimetres downstream again. Draw a boat arrow 4 centimetres long, tilted upstream so that the sum points straight across. The tip of the boat arrow must sit 3 centimetres directly across from the river arrow's end. Measure the angle from straight across with a protractor.  
+  *Parent does:* Draw the river arrow 3 centimetres long, pointing downstream. From its tip, draw the boat arrow 4 centimetres long, ending on the straight line across from the start. The sum is the arrow from the start to that end. Measure the angle between the boat arrow and the line across.  
   *Parent says:* To land straight across, the boat points a little upstream. By how many degrees?  
   *Child mode:* Draw a boat arrow tilted upstream. Make the sum point straight across. Measure the angle.
   - Ask: Why must the boat point upstream to go straight across? (good: A good answer says the river pushes the boat downstream, so the boat must push upstream by the same amount.)
-  - Note: The angle is about 49 degrees from straight across, about five fists held at arm's length. The speed across is about 2.6 kilometres per hour.
+  - Note: The angle is about 49 degrees from straight across, close to five fists held at arm's length. The sum arrow is about 2.6 centimetres, so the boat crosses at about 2.6 kilometres per hour.
 - **a2s3 (7 min)**  
   *Parent does:* Write the two speeds over the ground. Pointing straight across, the speed is 5 kilometres per hour, but the boat lands downstream. Pointing upstream, the speed across is about 2.6 kilometres per hour. Say which crossing takes the least time and which lands straight across.  
   *Parent says:* Which crossing is quicker? Which lands where you want?  
   *Child mode:* Write the two speeds. Say which crossing is quicker and which lands straight across.
   - Think: If you were in a hurry to cross but did not mind where you landed, which would you choose?
 ### a3 · Shadow of a push: forward and sideways shares (20 min)
-- **record:** Make a table of forward and sideways shares at each angle for a push of 10 centimetres. Say what happens as the angle grows.
+- **record:** Make a table of forward and downward parts at each angle for a push of 10 centimetres. Say what happens as the angle grows.
 - **a3s1 (7 min)**  
-  *Parent does:* Draw a long flat line. From a point on it, draw four arrows, each 10 centimetres long, at 0, 30, 45 and 60 degrees above the line.  
+  *Parent does:* Draw a long flat line. From a point on it, draw four arrows slanting down below the line. Make each arrow 10 centimetres long, at 0, 30, 45 and 60 degrees.  
   *Parent says:* Imagine each arrow is a push on a cart that moves along the line. Which push is best for moving the cart?  
   *Child mode:* Draw four arrows, each 10 centimetres long, at four angles.
   - Note: Use a protractor. Let 1 centimetre stand for 10 newtons.
 - **a3s2 (8 min)**  
-  *Parent does:* From each arrow tip, drop a short line straight down to the flat line, using the corner of a book. Measure the length along the flat line (the forward share) and the length of the short line (the sideways share). Write them in a table.  
-  *Parent says:* How much of each push goes forward? How much goes sideways?  
-  *Child mode:* Drop a line from each tip. Measure the forward and sideways shares. Write them down.
-  - Ask: As the angle gets bigger, what happens to the forward share? (good: A good answer says it gets smaller, and the sideways share gets bigger.)
-  - Note: Your numbers should be near 10 and 0, 8.7 and 5, 7.1 and 7.1, 5 and 8.7 centimetres. A small error is normal with a ruler.
+  *Parent does:* From each arrow tip, draw a short line straight up to the flat line, using the corner of a book. Measure the length along the flat line (the forward part) and the length of the short line (the downward part). Write them in a table.  
+  *Parent says:* How much of each push goes forward? How much goes down?  
+  *Child mode:* Draw a line from each tip. Measure the forward and downward parts. Write them down.
+  - Ask: As the angle gets bigger, what happens to the forward share? (good: A good answer says it gets smaller, and the downward part gets bigger.)
+  - Note: Your numbers should be near 10 and 0, 8.7 and 5, 7.1 and 7.1, 5 and 8.7 centimetres. A small error is normal with a ruler. Each pair is called the components of that push.
 - **a3s3 (5 min)**  
   *Parent does:* Look at the table. Which angle gives the same forward and sideways share? Which angle is best for pushing a cart along the floor?  
   *Parent says:* Which handle slant is best for a cart? Why?  
@@ -523,7 +524,7 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 
 ## Challenges
 ### ch1 · A washing line that does not pull too hard on its hooks (40 min)
-- **problem:** Hang a cup with 100 millilitres of water, a weight of about 1 newton, from the middle of a thread stretched between two heavy chairs 1 metre apart. Find a sag for which the thread pulls on each chair with about 1 newton or less.
+- **problem:** Hang a cup with 100 millilitres of water, about 1 newton, from the middle of a thread between two heavy chairs 1 metre apart. Find a sag where the thread pulls on each chair with about 1 newton or less.
 - **your turn:** Design a washing line for a balcony 2 metres wide that holds 30 newtons of wet clothes without a big pull on its hooks. Draw it, and say what pull each hook must hold.
 - **constraints:** Thin bands only, stretched no more than double.; The cup hangs over a soft place.; Use things from home. No fire and no mains electricity.; Mark the pull on a band set into the thread, using pen dots.
 - **general:** Hang the line from hooks on higher posts and let it sag more, so each side of the thread is steeper.; Use a thicker, stronger rope for a flat line, because the pull on a flat line can be many times the weight.; Put a prop in the middle, such as a bamboo pole, to hold the line up so that the clothes' weight goes straight down.
@@ -537,8 +538,8 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
   *Parent does:* Change the length of the thread between the chairs so that the sag is about 15 centimetres, then 30, then 50. Measure the dots each time. Write the results in a table.  
   *Parent says:* When is the band stretched most? When is it stretched least?  
   *Child mode:* Change the sag to about 15, 30 and 50 centimetres. Measure the dots each time.
-  - Ask: When the thread is nearly flat, is the pull on the hooks big or small? Why? (good: A good answer says big, because each side of the thread holds up half of the weight at a very slanting angle, so most of its pull is sideways.)
-  - Note: Calculated for a weight of 1 newton and a thread 1 metre between chairs: a sag of 15 centimetres gives about 1.7 newtons on each hook, 20 gives 1.35, 30 gives 0.97 and 50 gives 0.71. A band reads the pull only roughly.
+  - Ask: When the thread is nearly flat, is the pull on the hooks big or small? Why? (good: A good answer says big. Each side holds up half the weight at a very slanting angle, so most of its pull is sideways.)
+  - Note: This is worked out for a weight of 1 newton on a thread 1 metre between chairs. A sag of 15 centimetres gives about 1.7 newtons on each hook. A sag of 20 gives 1.35, 30 gives 0.97 and 50 gives 0.71. A band reads the pull only roughly.
 - **ch1s3 (10 min)**  
   *Parent does:* Now look for solutions. What can you change, other than the sag, to make the pull smaller? Try a lighter cup. Try two threads. Try a bigger sag. Write what works.  
   *Parent says:* What else can you change? What works?  
@@ -577,10 +578,11 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 11. (perspective) Two ropes pull a cart. Should we say there are two forces, or one force?  
    **Answer:** Answers vary. A strong answer says the two-rope way helps for the ropes, and the one-force way helps for the cart's motion. Both are right.. *Why:* Scientists use both ways. They are the same effect described in two ways, and which is useful depends on the question.
 12. (mcq) A 100 newton push along a handle at 30 degrees sends 87 newtons forward. How much goes forward with a flat handle?  
-   Options: 87 newtons / 100 newtons / 13 newtons  
-   **Answer:** 100 newtons. *Why:* At 0 degrees the whole push goes forward, which is 100 newtons. 87 is the share at 30 degrees, and 13 is a made-up difference.
-13. (fill) A ring is pulled 8 newtons east and 3 newtons west. Counting west as a minus, the total east is ____ newtons.  
-   **Answer:** ['5']. *Why:* 8 − 3 = 5. West is the opposite direction, so it takes away from east.
+   Options: 87 newtons / 13 newtons / 0 newtons / 100 newtons  
+   **Answer:** 100 newtons. *Why:* At 0 degrees the whole push goes forward, which is 100 newtons. 87 is the part at 30 degrees, and 13 is a made-up difference.
+13. (mcq) A ring is pulled 8 newtons east and 3 newtons west. Counting west as a minus, what is the total east?  
+   Options: 11 newtons / 5 newtons / 3 newtons / 8 newtons  
+   **Answer:** 5 newtons. *Why:* 8 − 3 = 5. West is the opposite direction, so it takes away from east.
 14. (count) What single pull replaces 8 newtons east and 15 newtons north? Give the answer in newtons.  
    **Answer:** 17. *Why:* 64 + 225 = 289, and the square root of 289 is 17.
 15. (truefalse) A single arrow can stand in for two forces, but the two ropes are still real.  
@@ -591,13 +593,14 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
    **Answer:** 60 newtons. *Why:* At 120 degrees the diagonal equals one pull, so 60 newtons. 120 forgets the angle. 85 is the answer for 90 degrees.
 2. (fill) A push of 80 newtons goes along a handle slanting down at 45 degrees. The forward share is about ____ newtons.  
    **Answer:** ['57']. *Why:* At 45 degrees the shares are equal, so each is the push divided by the square root of 2. 80 ÷ 1.414 = 56.6, or about 57 newtons.
-3. (truefalse) A runner goes once round a 400 metre track in 80 seconds. Her average velocity is 5 metres per second.  
-   **Answer:** False. *Why:* False. Her average speed is 5 metres per second. But her displacement over the lap is zero, so her average velocity is zero.
+3. (mcq) A runner goes once round a 400 metre track in 80 seconds. Which is true of her lap?  
+   Options: Speed 5 metres per second, and velocity 5 as well / Her average speed is zero / Speed 5 metres per second, and average velocity zero / Average velocity 5 metres per second only  
+   **Answer:** Speed 5 metres per second, and average velocity zero. *Why:* She ran 400 metres in 80 seconds, so her speed is 5. Her displacement is zero because she ends where she began, so her average velocity is zero.
 4. (mcq) A ring is pulled 6 newtons east, 2 west, 9 north and 3 south. What single pull replaces these?  
    Options: About 7.2 newtons / 20 newtons / 10 newtons  
    **Answer:** About 7.2 newtons. *Why:* East parts: 6 − 2 = 4. North parts: 9 − 3 = 6. 16 + 36 = 52, and the square root of 52 is about 7.2 newtons. 20 adds all four sizes with no direction.
 5. (order) A 10 newton lamp hangs from two ropes. Order the slants by pull in each rope, smallest first. Slants:  
-   **Answer:** ['75 degrees from the flat', '45 degrees from the flat', '15 degrees from the flat']. *Why:* Each rope pulls with 10 ÷ (2 × the sine of its angle). The pulls are about 5.2, 7.1 and 19.3 newtons. The flatter the ropes, the bigger the pull.
+   **Answer:** ['75 degrees from the flat', '45 degrees from the flat', '15 degrees from the flat']. *Why:* The flatter the ropes, the bigger the pull in each. The pulls are about 5.2, 7.1 and 19.3 newtons.
 6. (match) Match each pair of pulls at a right angle with their single pull.  
    **Answer:** 3 newtons and 4 newtons → 5 newtons; 6 newtons and 8 newtons → 10 newtons; 8 newtons and 15 newtons → 17 newtons; 5 newtons and 12 newtons → 13 newtons. *Why:* In each pair the two sides and the long side make a right triangle. The squares of the short sides add to the square of the long side.
 7. (sort) Sort each one by whether it is a vector.  
@@ -610,21 +613,21 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
    **Answer:** A triangle with a vertical arrow for the weight pointing down and two arrows for the ropes, placed tip to tail so the shape closes. The two rope arrows are of equal length.. *Why:* Three forces that keep a thing still make a closed triangle.
 11. (perspective) Is a direction a real thing in the world, or only a way of comparing places?  
    **Answer:** Answers vary. Neither is marked right. A good answer says both views agree on how to add arrows and disagree on what a direction is.. *Why:* This question has no agreed answer yet. It does not change how we add arrows.
-12. (mcq) Why does a washing line that is nearly flat pull much harder on its hooks than a line that sags?  
-   Options: A flat line is heavier / Hooks are weaker when a line is flat / Each flat side holds the weight at a slant  
-   **Answer:** Each flat side holds the weight at a slant. *Why:* The upward part of the pull in each side is small for a flat line, so the whole pull must be big to hold up the weight.
+12. (mcq) Why does a nearly flat washing line pull much harder on its hooks than a line that sags?  
+   Options: A flat line is heavier / Hooks are weaker when a line is flat / Wind pushes a flat line harder / Most of each pull goes sideways, not up  
+   **Answer:** Most of each pull goes sideways, not up. *Why:* The upward part of each pull is small for a flat line, so the whole pull must be big to hold up the weight.
 13. (count) An 8 newton lamp hangs from two equal ropes slanting 30 degrees up. What is the pull in each rope, in newtons?  
    **Answer:** 8. *Why:* Each rope must give half of the weight, 4 newtons, as an upward share. At 30 degrees the upward share is half of the pull, so the pull is 8 newtons.
 14. (fill) A ring is pulled 20 newtons east, 5 west and 12 north. One pull replaces them: about ____ newtons.  
    **Answer:** ['19']. *Why:* East parts: 20 − 5 = 15. North part: 12. 225 + 144 = 369, and the square root is about 19.2 newtons.
-15. (truefalse) Two ropes pulling a cart in opposite directions give the biggest pull on the cart.  
-   **Answer:** False. *Why:* False. Opposite pulls cancel. Ropes pulling the same way give the biggest total.
+15. (truefalse) A bus goes round a roundabout at a steady 20 kilometres per hour. A force must be pushing it towards the middle.  
+   **Answer:** True. *Why:* True. The speed is steady, but the velocity keeps changing direction, and a velocity changes only when a force acts. The road pushes the bus inwards through the grip of the tyres.
 ### Faulty sums and open questions (challenge) (challenge, 15 questions)
 1. (mcq) Pull A is 30 newtons east and 40 north. Pull B is 30 west and 10 south. What single pull replaces both?  
    Options: 30 newtons north / 100 newtons / 50 newtons north-east  
    **Answer:** 30 newtons north. *Why:* East parts: 30 − 30 = 0. North parts: 40 − 10 = 30. So the single pull is 30 newtons north. 100 adds all four sizes.
-2. (truefalse) Two forces of 6 newtons and 8 newtons can make a total force of 15 newtons if you choose the angle.  
-   **Answer:** False. *Why:* False. The biggest total is 6 + 8 = 14, when they pull the same way. The smallest is 8 − 6 = 2, when they pull opposite ways.
+2. (count) A pull is written (1, 4, 8) for its east, north and upward parts. How big is it, in newtons?  
+   **Answer:** 9. *Why:* The square rule works with three numbers: 1 + 16 + 64 = 81, and the square root of 81 is 9.
 3. (fill) Two equal pulls of 100 newtons make a total of 100 newtons when the ropes are ____ degrees apart.  
    **Answer:** ['120']. *Why:* At 120 degrees the diagonal equals each pull, because the shape splits into two triangles with three equal sides.
 4. (mcq) Which three forces can hold a ring still when pulled in the right directions?  
@@ -635,23 +638,23 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 6. (order) Put these in order from the smallest total force on a ring to the biggest. Each is two pulls of 100 newtons:  
    **Answer:** ['At 150 degrees', 'At 120 degrees', 'At 90 degrees', 'At 60 degrees']. *Why:* The total is about 52, 100, 141 and 173 newtons for 150, 120, 90 and 60 degrees. The smaller the angle, the bigger the total.
 7. (match) Match each word with its meaning.  
-   **Answer:** Displacement → The straight arrow from start to end; Scalar → A size with no direction; Resultant → The one force that replaces several; Triangle of forces → Three forces that keep a thing still. *Why:* These four words are the tools for adding arrows.
-8. (mcq) At what angle below the flat does a push along a handle give equal forward and downward shares?  
-   Options: 45 degrees / 30 degrees / 60 degrees  
-   **Answer:** 45 degrees. *Why:* At 45 degrees the two shares are equal, because the right angle is split into two equal parts. At 30 degrees the forward share is bigger, and at 60 degrees the downward share is bigger.
+   **Answer:** Tension → A pull along a bar that is being stretched; Compression → A push along a bar that is being squeezed; Truss → A frame of straight bars joined in triangles; Resultant → The one force that replaces several. *Why:* Bars in a bridge are stretched or squeezed along their length, and the arrows at each joint close up.
+8. (mcq) At what angle below the flat does a push along a handle give equal forward and downward parts?  
+   Options: 60 degrees / 30 degrees / 45 degrees / 90 degrees  
+   **Answer:** 45 degrees. *Why:* At 45 degrees the two parts are equal, because the right angle is split into two equal halves. At 30 degrees the forward part is bigger, and at 60 degrees the downward part is bigger.
 9. (write) A friend says two 100 newton pulls at a right angle make 200 newtons. Explain the mistake with numbers.  
    **Answer:** At a right angle the two pulls add to the square root of 10,000 + 10,000, which is close to 141 newtons. The friend added the sizes as if the ropes pulled the same way.. *Why:* A strong answer gives 141 newtons and says pulls add as arrows, not plain numbers.
-10. (perspective) A cart is pulled by two ropes at an angle. How many forces act on it?  
-   **Answer:** Answers vary. A good answer says both are right. The two-rope way describes the ropes and the one-force way describes the motion.. *Why:* Both are true descriptions. We say how many forces there are by choosing how to describe the same pulls.
+10. (perspective) A walk ends where it began, so its displacement is zero. What does the arrow keep, and what does it lose?  
+   **Answer:** Answers vary. A good answer says the route matters for time, effort and cost, and the arrow matters for where you finish. Neither view is marked right.. *Why:* Distance keeps the route and displacement keeps the end. Each answers a different question.
 11. (draw) Draw the triangle of forces for 3, 4 and 5 newtons holding a ring still. Label the right angle.  
    **Answer:** A closed triangle with sides in the ratio 3, 4, 5 and a right angle between the 3 and 4 sides. The arrows go tip to tail.. *Why:* The 3, 4, 5 sides close the triangle. Two pulls of 3 and 4 at a right angle are cancelled by a pull of 5.
 12. (count) A plane flies east at 200 kilometres per hour. A wind blows north at 150. What is its ground speed?  
    **Answer:** 250. *Why:* 40,000 + 22,500 = 62,500, and the square root is 250. This is the 3, 4, 5 triangle scaled up by 50.
-13. (truefalse) Speed is the size of the velocity.  
-   **Answer:** True. *Why:* True. Speed has size only. Velocity has the same size and also a direction.
-14. (mcq) A push along a slanting handle gives 60 newtons forward and 80 newtons downward. How hard is the push along the handle?  
-   Options: 140 newtons / 100 newtons / 20 newtons  
-   **Answer:** 100 newtons. *Why:* The two shares are the sides of a right triangle, and 3600 + 6400 = 10,000, so the push is 100 newtons. Adding gives 140, which forgets the angle.
+13. (truefalse) Two quarter turns of a book leave the cover facing the same way, whichever turn comes first.  
+   **Answer:** False. *Why:* False. Big turns done in a different order leave the cover facing a different way, so big turns are not vectors.
+14. (mcq) A push has a forward part of 60 newtons and a downward part of 80. How big is the push?  
+   Options: 140 newtons / 20 newtons / 80 newtons / 100 newtons  
+   **Answer:** 100 newtons. *Why:* The two parts are the short sides of a right triangle, so 3,600 + 6,400 = 10,000, and the push is 100 newtons. Adding gives 140, which ignores the angle.
 15. (write) Write one question about directions or arrows that nobody can answer yet. Say how you might begin to find out.  
    **Answer:** Answers vary. For example: what is a direction when there is nothing else in the world? One could think of ways to compare two places with no map.. *Why:* A good question names something not yet known and a first step to explore it.
 
@@ -662,55 +665,49 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 
 ## Quiz
 1. (mcq) A girl walks 6 metres east and then 8 metres north. What is her displacement?  
-   Options: 14 metres to the north-east / 10 metres to the north-east / 14 metres to the north  
-   **Answer:** 10 metres to the north-east. *Why:* The straight arrow from the start to the end is the diagonal of a 6 by 8 box, so 36 + 64 = 100, and the square root is 10. If you chose 14 you added the two walks, which gives the distance, not the displacement.
+   Options: 14 metres to the north-east / 10 metres to the east / 10 metres to the north-east / 14 metres to the north  
+   **Answer:** 10 metres to the north-east. *Why:* The straight arrow from start to end is the long side of a right triangle with sides 6 and 8. 36 + 64 = 100, and the square root is 10. 14 is the distance walked.
 2. (mcq) A scooter goes round a circular track at 30 kilometres per hour all the way. Which is true?  
-   Options: The speed is steady, but the velocity keeps changing / Both the speed and the velocity are steady / The speed changes but the velocity is steady  
-   **Answer:** The speed is steady, but the velocity keeps changing. *Why:* The needle says 30 all the way, so the speed is steady. But the direction keeps turning, and velocity includes direction, so the velocity changes.
+   Options: The speed is steady, but the velocity keeps changing / Both the speed and the velocity are steady / The speed changes but the velocity is steady / Neither can be said, because the track is a circle  
+   **Answer:** The speed is steady, but the velocity keeps changing. *Why:* The needle says 30 all the way, so the speed is steady. The direction keeps turning, and velocity includes direction, so the velocity changes.
 3. (mcq) One rope pulls 30 newtons east and another 40 newtons north. What single pull does the same job?  
-   Options: 70 newtons, towards the east / 10 newtons, towards the north / 50 newtons, between east and north  
-   **Answer:** 50 newtons, between east and north. *Why:* The two pulls are at a right angle, so the square rule gives 900 + 1,600 = 2,500, and the square root is 50. Adding gives 70, which would be right only if both pulled the same way.
-4. (mcq) Scale: 1 centimetre for 3 newtons. Pulls are 9 newtons east and 12 newtons north. How long is the sum arrow?  
-   Options: 7 centimetres / 5 centimetres / 15 centimetres  
-   **Answer:** 5 centimetres. *Why:* The sum is 15 newtons, because 9 and 12 make a 3 by 4 box with a diagonal of 5. 15 ÷ 3 = 5 centimetres. 7 adds 3 and 4, and 15 forgets to turn newtons into centimetres.
-5. (mcq) Two friends each pull 50 newtons, with ropes 120 degrees apart. How hard do they pull the cart together?  
-   Options: 100 newtons / 0 newtons / 50 newtons  
-   **Answer:** 50 newtons. *Why:* At 120 degrees the box of the two pulls splits into two triangles with three equal sides, so the diagonal is the same as each pull, 50 newtons. 100 forgets the angle, and 0 is only for ropes pulling opposite ways.
-6. (mcq) Why do two friends pulling a cart with ropes wide apart do less work together than two with ropes close together?  
-   Options: Only each pull's part along the middle moves the cart / Wide ropes are heavier / Friends pull harder when they stand close  
-   **Answer:** Only each pull's part along the middle moves the cart. *Why:* Each pull can be split into a part along the line of motion and a part across it. The across parts pull against each other and waste effort.
-7. (mcq) A 200 newton push goes along a handle slanting down 60 degrees. How much goes forward?  
-   Options: 173 newtons / 200 newtons / 100 newtons  
-   **Answer:** 100 newtons. *Why:* At 60 degrees the forward share is half of the push, so 100 newtons. The other share, close to 173 newtons, presses down into the ground. 200 would be right only for a flat handle.
-8. (mcq) For the same push along a handle, which handle angle sends the biggest share forward?  
-   Options: A handle slanting at 45 degrees / A flat handle, at 0 degrees / A handle slanting at 80 degrees  
-   **Answer:** A flat handle, at 0 degrees. *Why:* As the angle grows, the forward share shrinks and the downward share grows. A flat handle sends all of the push forward.
-9. (mcq) A ring is pulled 30 newtons east, 10 west, 20 north and 5 south. What one force replaces all four?  
-   Options: 25 newtons, between east and north / 65 newtons, towards the east / 5 newtons, towards the north  
-   **Answer:** 25 newtons, between east and north. *Why:* East parts: 30 − 10 = 20. North parts: 20 − 5 = 15. A 20 by 15 box has a diagonal of 25 newtons. Adding all four sizes gives 65, which ignores direction.
-10. (mcq) A ring is pulled 40 newtons east, 40 west, 30 north and 30 south. What happens?  
-   Options: The ring moves east / The ring moves north / The ring stays still  
-   **Answer:** The ring stays still. *Why:* The east parts and west parts cancel, and so do the north parts and south parts. The sum is zero.
-11. (mcq) A still lamp hangs from two ropes. Its weight and the two pulls are drawn tip to tail. What shape is it?  
-   Options: A closed triangle / An open zigzag / A straight line  
-   **Answer:** A closed triangle. *Why:* A still thing has a sum of zero, so the arrows come back to the start. That makes a closed triangle for three forces.
-12. (mcq) Three people hold a ring still by pulling three ropes with the same force. What angle is between any two ropes?  
-   Options: 90 degrees / 120 degrees / 60 degrees  
-   **Answer:** 120 degrees. *Why:* Three equal arrows make a triangle with three equal sides when laid tip to tail, so they point 120 degrees apart. 3 × 120 = 360.
-13. (mcq) One person pulls 50 newtons east and another 50 newtons north. Which single pull could replace them both?  
-   Options: 100 newtons to the east / 50 newtons to the north-east / About 71 newtons to the north-east  
-   **Answer:** About 71 newtons to the north-east. *Why:* The square rule gives 2,500 + 2,500 = 5,000, and the square root is about 71. A single pull of the same effect must be 71 newtons at 45 degrees.
-14. (mcq) Two ropes pull a cart. Which statement is the most honest?  
-   Options: There are exactly two forces and no other way to say it / We can say two forces, or one force that replaces them / There is exactly one force and the ropes do not matter  
-   **Answer:** We can say two forces, or one force that replaces them. *Why:* Both ways are true. The two ropes are the real pulls, and the single resultant is the same effect in one arrow. Which one is useful depends on the question we ask.
+   Options: 70 newtons, towards the east / 10 newtons, towards the north / 70 newtons, towards the north-east / 50 newtons, between east and north  
+   **Answer:** 50 newtons, between east and north. *Why:* The pulls are at a right angle, so 900 + 1,600 = 2,500, and the square root is 50. Adding gives 70, which is right only if both pulled the same way.
+4. (mcq) The scale is 1 centimetre for 3 newtons. Pulls of 9 east and 12 north are drawn at a right angle. How long is the sum arrow?  
+   Options: 7 centimetres / 5 centimetres / 15 centimetres / 21 centimetres  
+   **Answer:** 5 centimetres. *Why:* 9 and 12 make a 3 by 4 shape scaled up, so the sum is 15 newtons. 15 ÷ 3 = 5 centimetres. 15 forgets to turn newtons into centimetres.
+5. (mcq) Two friends each pull a cart with 50 newtons, with the ropes 120 degrees apart. How hard do they pull together?  
+   Options: 100 newtons / 0 newtons / 71 newtons / 50 newtons  
+   **Answer:** 50 newtons. *Why:* At 120 degrees the sum is the same as one pull, so 50 newtons. 100 forgets the angle. 71 is the answer for a right angle. 0 is only for opposite ropes.
+6. (mcq) Why do two friends with ropes wide apart pull a cart with less force than with ropes close together?  
+   Options: Part of each pull only fights the other pull / Wide ropes are heavier / Friends pull harder when they stand close / Ropes lose strength when spread  
+   **Answer:** Part of each pull only fights the other pull. *Why:* Each pull has a part along the cart's way and a part across it. The across parts work against each other, so they waste effort.
+7. (mcq) A 200 newton push goes along a handle slanting down 60 degrees. How much of it goes forward?  
+   Options: 173 newtons / 200 newtons / 100 newtons / 150 newtons  
+   **Answer:** 100 newtons. *Why:* At 60 degrees the forward part is half of the push, so 100 newtons. The downward part is close to 173 newtons. 200 would be right only for a flat handle.
+8. (mcq) The same push goes along a handle. Which handle angle sends the biggest part of it forward?  
+   Options: A handle slanting at 45 degrees / A flat handle, at 0 degrees / A handle slanting at 80 degrees / All angles send the same part  
+   **Answer:** A flat handle, at 0 degrees. *Why:* As the angle grows, the forward part shrinks and the downward part grows. A flat handle sends all of the push forward.
+9. (mcq) A ring is pulled 30 newtons east, 10 west, 20 north and 5 south. What single force replaces all four?  
+   Options: 65 newtons, towards the east / 5 newtons, towards the north / 35 newtons, towards the north / 25 newtons, between east and north  
+   **Answer:** 25 newtons, between east and north. *Why:* East parts: 30 − 10 = 20. North parts: 20 − 5 = 15. A 20 by 15 shape has a long side of 25. Adding all four sizes gives 65, which ignores direction.
+10. (mcq) A lamp hangs still from two ropes. Its weight and the two pulls are drawn tip to tail. What shape is it?  
+   Options: A closed triangle / An open zigzag / A straight line / Three arrows pointing the same way  
+   **Answer:** A closed triangle. *Why:* A still thing has a sum of zero, so the arrows end where they began. For three forces that is a closed triangle.
+11. (mcq) Three people hold a ring still by pulling three ropes with equal forces. What angle is between any two ropes?  
+   Options: 90 degrees / 60 degrees / 120 degrees / 180 degrees  
+   **Answer:** 120 degrees. *Why:* Three equal arrows that close make a triangle with three equal sides, so the ropes are 120 degrees apart. Three angles of 120 degrees make a full turn.
+12. (mcq) A seller pushes a cart with 100 newtons along a handle. The push has a forward part of 87 and a downward part of 50. Is she using three forces?  
+   Options: Yes, 100, 87 and 50 are three separate pushes / No, the two parts only describe her one push of 100 newtons / Yes, but only the forward part counts / No, the downward part is not a force at all  
+   **Answer:** No, the two parts only describe her one push of 100 newtons. *Why:* She pushes once. The forward and downward parts are another way to describe the same push, and counting all three would count it twice.
 
 ## Applications
-- Pilots and boat captains do the arrow sum for every trip. A plane pointed east in a crosswind from the south goes north-east over the ground. Ask a grown-up who has travelled by plane or ferry whether the route looked slanted on the map.
-- Fishers in kattumarams and ferrymen across a river such as the Kaveri or the Godavari point the boat a little upstream. Watch a boat crossing a river or a canal and see where it lands compared with where it was pointed.
+- Pilots and boat captains do the arrow sum for every trip. A plane pointed east in a wind from the south lands north of east. Ask a grown-up who has travelled by plane or ferry whether the route looked slanted on the map.
+- Fishers in kattumarams and ferry boatmen on a river such as the Kaveri point the boat a little upstream. Watch a boat cross a river or a canal. See where it lands, and where its nose pointed.
 - A rope from the top of a tent pole to the ground, a guy rope, pulls the pole down and sideways. Look at the poles of a pandal or a tent and notice the slope of each rope.
 - A bridge or a roof frame such as the Howrah Bridge is built of triangles, because a triangle cannot change shape unless a bar changes length. Look at a gate, a bridge or a bicycle frame and find the triangles.
 - A tug of war works better when the team pulls along one line. Try a rope game with a friend and see that two people pulling at a wide angle lose effort.
-- A pulley or a clothes line at an angle pulls sideways on its hooks. Look at a washing line with wet clothes and see where the pull is biggest.
+- A washing line pulled nearly flat pulls hard sideways on its hooks. Look at a line with wet clothes and see where the pull is biggest.
 
 ## Spotted around us
 - On a bus, notice the grab pole and the way passengers lean when it turns. Notice that the bus has a steady speed on a bend but its direction changes.
@@ -733,6 +730,7 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 - Why might a wide washing line break when a thin one with a deeper sag does not?
 - A sailor says: "I never point where I want to go." Could that be right? When?
 - If a direction is only a way to compare, what would "north" mean with nothing else in the world?
+- Two bands held a ring on its dot, and then one band took their place. How many pulls were there, one or two?
 
 ## Jokes
 - Why did the teacher draw an arrow on the board? *To point in the right direction.*
@@ -745,11 +743,11 @@ Mathi wiped the slate with her sleeve, and watched the herons wading along the e
 - How many pulls does it take to move a cart? *Just one, if it is the resultant of all the others.*
 
 ## Connected maths
-- In Three Bands and a Ring, each of two bands stretches 6 centimetres at a right angle. Work out the plain sum and the arrow rule for the third band. **The plain sum is 12 centimetres. The arrow rule is 6 times the square root of 2, which is about 8.5 centimetres.**. The two stretches are at a right angle, so the long side is the square root of 36 + 36 = 72, which is about 8.49. A band that is not perfectly springy gives about 8 to 10. (queues `math.lines-angles.triangles-and-heights.L5`)
+- In Three Bands and a Ring, each of two bands stretches 6 centimetres at a right angle. Work out the plain sum and the arrow rule for the third band. **The plain sum is 12 centimetres. The arrow rule is 6 times the square root of 2, which is about 8.5 centimetres.**. The two stretches are at a right angle, so the long side is the square root of 36 + 36 = 72, which is about 8.49. A band that is not perfectly springy gives about 7 to 9. (queues `math.lines-angles.triangles-and-heights.L5`)
 - Two ropes pull a cart at a right angle, 120 newtons east and 50 newtons north. Find the single pull and its angle from the east arrow. **130 newtons, at about 22.6 degrees north of east.**. 14,400 + 2,500 = 16,900, and the square root is 130. The angle has a tangent of 50 ÷ 120 = 0.417, so it is about 22.6 degrees. (queues `math.lines-angles.measuring-angles.L5`)
 - Two equal pulls of 100 newtons act at angles of 0, 60, 90, 120, 150 and 180 degrees. Write the total for each and say what pattern you see. **200, 173, 141, 100, 52 and 0 newtons. The total falls as the angle grows.**. The total is 2 × 100 × cos(half the angle). The values are 2.00, 1.73, 1.41, 1.00, 0.52 and 0 times 100. A table of these values shows the fall. (queues `math.algebra.graphs-of-rules.L5`)
 - In a river 400 metres wide that flows at 3 kilometres per hour, a boat does 4 in still water. Find the time to cross and the drift when the boat points straight across. Then find the angle to land straight across. **6 minutes and 300 metres of drift. To land straight across, the boat points about 49 degrees upstream, and crosses at about 2.6 kilometres per hour.**. 400 metres is 0.4 kilometres, and 0.4 ÷ 4 = 0.1 hours. 3 × 0.1 = 0.3 kilometres. The angle has a sine of 3 ÷ 4 = 0.75, which is about 48.6 degrees. The speed across is the square root of 16 − 9, which is about 2.65. (queues `math.fractions.ratio-and-proportion.L5`)
-- A ring is pulled by three forces: 30 newtons east and 20 newtons south, then 10 newtons west and 40 newtons north, then 5 newtons east and 5 newtons north. Find the single pull. **About 35 newtons, to the north-east at 45 degrees.**. East parts: 30 − 10 + 5 = 25. North parts: −20 + 40 + 5 = 25. 625 + 625 = 1,250, and the square root is about 35.4. (queues `math.algebra.formulas.L5`)
+- A ring is pulled by three forces. Force A is 30 newtons east and 20 south. Force B is 10 west and 40 north. Force C is 5 east and 5 north. Find the single pull. **About 35 newtons, to the north-east at 45 degrees.**. East parts: 30 − 10 + 5 = 25. North parts: −20 + 40 + 5 = 25. 625 + 625 = 1,250, and the square root is about 35.4. (queues `math.algebra.formulas.L5`)
 - A lamp of 10 newtons hangs from two equal ropes that each slant at 15, 30, 45, 60 and 75 degrees up from the flat. Find the pull in each rope. **About 19.3, 10, 7.1, 5.8 and 5.2 newtons.**. Each rope gives half of the weight, 5 newtons, as an upward share. The pull is 5 divided by the sine of the angle. The sines are 0.259, 0.5, 0.707, 0.866 and 0.966. (queues `math.measurement-basics.scale-models.L5`)
 
 ## Song

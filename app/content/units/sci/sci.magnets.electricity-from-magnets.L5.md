@@ -1,300 +1,382 @@
 # Magnets make electricity: the push-back you feel in your hand, and the machines that spin to make power
 `sci.magnets.electricity-from-magnets.L5`
 
-**Summary.** When you flick a toy motor, it spins for a while. Join its two wires together and it stops much sooner. Why does a closed loop of wire make a spinning shaft harder to turn? In this lesson you feel the push-back of a generator in your own fingers, and learn the rule behind it, called Lenz's law. Then you follow the same idea into the huge machines of a power station, and into the wires that tie a whole country's generators into one.
+**Summary.** Flick the shaft of a toy motor and it spins for a while. Join its two wires together and it stops almost at once, though nothing touched it. What stopped it? In this lesson you feel that push-back in your own fingers and learn the rule behind it, called Lenz's law. Then you follow the same push-back to a power station, and along the wires that join a whole country's generators into one machine.
 
-**Intro.** *Flick the shaft of a small toy motor and count how long it spins. Now join its two wires with a short bit of wire and flick again. The shaft stops almost at once. Nothing touched it. So what stopped it?* A motor and a generator are the same machine. When you turn the shaft by hand, the machine makes a push in its wires. If the wires make a loop, a current can flow, and that current makes a magnetic field that pushes back on the turning. That push-back is the heart of this lesson. It is how a generator takes energy from whatever turns it. It is why a power station needs coal, water, wind or steam. And it is why every switch you flick at home is felt, a tiny bit, in a machine far away.
+**Intro.** *Flick the shaft of a small toy motor and count how long it spins. Now join its two wires with a short bit of wire and flick again. The shaft stops almost at once. Nothing touched it. So what stopped it?* You stopped it yourself, with electricity you had just made. Inside the motor are a coil of wire and two small magnets. When the shaft turns, the coil turns between the magnets, and that can drive a current round a closed loop of wire. The current then pushes back against the turning. Today you will find out how a magnet makes a current, and why the current always pushes back. Then you will see what that push-back has to do with every lamp in India.
 
 ## Learning outcomes
-0. I can say that a coil makes an electric push only when the magnetic field through it is changing, and name three ways to change it.
-1. I can say how the size of the push depends on how fast the field changes and how many turns the coil has.
-2. I can state Lenz's law in simple words, and use it to say which way an induced current pushes.
-3. I can feel and describe the push-back in a motor used as a generator, and say why it must exist.
-4. I can explain why a power station's generator spins at a fixed speed, and how that gives 50 cycles each second.
-5. I can say why electricity is sent over long distances at very high voltage.
-6. I can say how a switch flicked at home reaches the generators of a whole country.
+0. You will be able to explain what a current and a voltage are, and why a current needs a closed loop.
+1. You will be able to show that a magnet makes a current in a coil only while something is changing. You will be able to name three ways to make that change.
+2. You will be able to say what makes the induced voltage bigger: a faster change, or more turns of wire.
+3. You will be able to state Lenz's law in your own words and use it to say which way an induced current pushes.
+4. You will be able to feel the push-back in a toy motor used as a generator, and explain why it has to be there.
+5. You will find out how a power-station generator works, and why India's supply makes 50 cycles each second.
+6. You will be able to explain why electricity travels long distances at very high voltage.
+7. You will find out how a switch flicked at home reaches the generators of a whole country.
 
 ## Terms
+- **Electric current**: A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell. *e.g.* The glow of an LED shows that a current flows through it.
+- **Voltage**: The push that drives an electric current round a loop. *e.g.* One AA cell gives 1.5 volts, and the supply at home gives 230 volts.
+- **Volt**: The unit for the size of an electric push. *e.g.* An AA cell gives about 1.5 volts, and the supply at home is 230 volts.
+- **Ampere**: The unit for the size of an electric current. *e.g.* A small fan takes about a third of an ampere from the supply.
+- **Circuit**: A complete loop of wire that a current can flow round. *e.g.* The wires of a toy motor joined together make a circuit.
+- **Electron**: A tiny particle that carries electric charge and is already inside every wire. *e.g.* When a bulb lights, electrons in the wire all move round the loop together.
+- **Atom**: One of the tiny particles that everything is built from. *e.g.* The heat of a nuclear station comes from splitting atoms.
+- **Magnetic field**: The space around a magnet or a current where it can push or pull another magnet or a piece of iron. *e.g.* A fridge magnet makes a steel pin jump from a finger-width away.
+- **Magnetism**: The pulling and pushing of magnets, and of coils that carry a current. *e.g.* A magnet's magnetism picks up a pin from a table.
+- **Electromagnet**: A coil with a current in it, which acts as a magnet only while the current flows. *e.g.* A crane at a scrapyard drops its steel when the current is switched off.
+- **Coil**: Wire wound round and round, so that the pushes of its turns add up. *e.g.* A coil of 100 turns gives about ten times the push of a coil of 10 turns.
+- **Induction**: Making an electric push in a wire by changing the magnetic field through it. *e.g.* Moving a magnet into a coil of wire makes a push in the coil by induction.
+- **Induced current**: The current driven in a closed loop of wire by induction. *e.g.* A meter joined to a coil flickers while a magnet is moved in or out.
+- **Induced voltage**: The electric push that appears in a coil when the flux through it changes. *e.g.* A coil of 100 turns gives ten times the induced voltage of a coil of 10.
+- **Faraday's law**: The rule that induced voltage grows with how fast the field through a coil changes and with the number of turns. *e.g.* A bicycle dynamo lamp glows brighter when you ride faster.
+- **Flux**: How much magnetic field passes through a loop, which depends on the field's strength, the loop's size and how squarely it faces the field. *e.g.* Rain through a window is the same kind of thing: more rain, a bigger window and facing the rain all let more through.
 - **Generator**: A machine that makes an electric current when its shaft is turned. *e.g.* The small dynamo on a bicycle is a generator that the pedalling turns.
 - **Motor**: A machine that turns a shaft when an electric current flows through it. *e.g.* The motor in a ceiling fan turns the blades when the current flows.
-- **Coil**: Wire wound round and round, so that its turns add up their pushes. *e.g.* A coil of 100 turns gives about ten times the push of a coil of 10 turns.
-- **Flux**: How much magnetic field passes through a loop. It depends on the field's strength, the loop's area and how squarely the loop faces the field. *e.g.* Rain through a window is the same kind of thing: more rain, a bigger window and facing the rain all let more through.
-- **Induction**: Making an electric push in a wire by changing the magnetic field through it. *e.g.* Moving a magnet into a coil of wire makes a push in the coil by induction.
-- **Induced voltage**: The electric push that appears in a coil when the flux through it changes. *e.g.* A meter joined to a coil flickers when a magnet is moved in, and then settles back to zero.
-- **Volt**: The unit for the size of an electric push. *e.g.* An AA cell gives about 1.5 volts, and the supply at home is 230 volts.
-- **Electric current**: A flow of electric charge round a complete loop, such as through a wire, a bulb and a cell. *e.g.* The glow of an LED shows that a current flows through it.
-- **Ampere**: The unit for the size of an electric current. *e.g.* A small fan takes about a third of an ampere from the supply.
-- **Lenz's law**: The rule that an induced current always pushes against the change that makes it. *e.g.* Pushing a magnet into a coil makes the coil push the magnet back.
-- **Push-back**: The pushing against your hand that you feel when you turn a generator that has a current flowing. *e.g.* A hand-crank torch gets harder to crank when the lamp is bright.
-- **Eddy current**: A swirl of induced current inside a solid piece of metal when the field through it changes. *e.g.* A magnet falls slowly down a copper pipe because eddy currents push back on it.
-- **Load**: Whatever takes electricity from a generator, such as lamps, fans and motors. *e.g.* On a festival evening the load on the grid is large because so many lamps are lit.
-- **Rotor**: The spinning part of a generator, which is an electromagnet. *e.g.* A power-station rotor can be as long as a bus.
-- **Stator**: The fixed outer coils of a generator, where the large current is made. *e.g.* The stator stays still while the rotor spins inside it.
-- **Turbine**: A wheel with blades that is turned by steam, water or wind and that turns a generator's shaft. *e.g.* Water falling through a dam at Mettur turns a turbine.
-- **Frequency**: How many times something repeats each second. *e.g.* The electricity supply in India repeats its cycle 50 times each second.
-- **Cycle**: One full forward-and-back swing of the push in a wire. *e.g.* The supply at home makes 50 cycles each second.
-- **Hertz**: The unit for frequency. One hertz is one cycle each second. *e.g.* The supply in India is 50 hertz.
 - **Alternating current**: A current that flows one way and then the other, over and over. *e.g.* The supply at home is alternating current, and a battery gives direct current.
 - **Direct current**: A current that flows one way only. *e.g.* A torch cell gives direct current.
-- **Three-phase power**: Power from three sets of coils, a third of a turn apart, so that the pushes peak one after another. *e.g.* Pylons carry wires in sets of three.
-- **Transformer**: A device that raises or lowers the voltage of an alternating current, using two coils on an iron core. *e.g.* The grey box on a street pole is a transformer that lowers the voltage for homes.
-- **High voltage**: A very large electric push, such as thousands of volts, used to send power a long way. *e.g.* Lines in India carry 400,000 volts or more.
+- **Cycle**: One full forward-and-back swing of the current in a wire. *e.g.* The supply at home makes 50 cycles each second.
+- **Frequency**: How many times something repeats each second. *e.g.* The electricity supply in India repeats its cycle 50 times each second.
+- **Hertz**: The unit for frequency, where one hertz is one cycle each second. *e.g.* The supply in India is 50 hertz.
+- **Lenz's law**: The rule that an induced current always pushes against the change that makes it. *e.g.* Pushing a magnet into a closed coil makes the coil push the magnet back.
+- **Energy**: What lets things move, heat up, glow or change, which science counts with working rules and has no final definition for. *e.g.* A generator turns the energy of the moving shaft into the energy of the current.
+- **Conservation of energy**: The rule that energy is never made from nothing and never lost, and only changes form or moves on. *e.g.* A hand-crank torch gives out as much energy as the hand puts in, less a little lost as heat.
+- **Load**: Whatever takes electricity from a generator, such as lamps, fans and motors. *e.g.* On a festival evening the load on the grid is large because so many lamps are lit.
+- **Push-back**: The pushing against your hand that you feel when you turn a generator that has a current flowing. *e.g.* A hand-crank torch gets harder to crank when the lamp is bright.
+- **Eddy current**: A swirl of induced current inside a solid piece of metal when the field through it changes. *e.g.* A magnet falls slowly down a copper pipe because eddy currents push back on it.
+- **Rotor**: The spinning part of a generator, which in a power station is an electromagnet. *e.g.* A power-station rotor can be as long as a bus.
+- **Stator**: The fixed outer coils of a generator, where the large current is made. *e.g.* The stator stays still while the rotor spins inside it.
+- **Turbine**: A wheel with blades that is turned by steam, water or wind and that turns a generator's shaft. *e.g.* Water falling through a dam at Mettur turns a turbine.
+- **Efficiency**: The share of the energy put in that comes out as the useful kind. *e.g.* A large generator turns about 98 of every 100 units of work into electricity.
+- **Three-phase power**: Power from three sets of coils, a third of a turn apart, so that their pushes peak one after another. *e.g.* Pylons carry wires in sets of three.
+- **Transformer**: Two coils on an iron core that raise or lower the voltage of an alternating current. *e.g.* The grey box on a street pole is a transformer that lowers the voltage for homes.
+- **Power**: How fast energy is made or used, which is voltage multiplied by current and is measured in watts. *e.g.* A ceiling fan may use 75 watts.
+- **Kilowatt-hour**: The energy used by something that uses 1,000 watts for one hour, which is one unit on the electricity bill. *e.g.* A 100-watt lamp lit for 10 hours uses one kilowatt-hour.
 - **Grid**: The linked network of power stations and wires that supplies a whole country. *e.g.* The lamp in your room is part of the grid.
 - **Synchronous**: Running together in step. *e.g.* All the generators of India's main grid turn in step with each other.
 - **Back voltage**: The push made by a motor's own coil as it spins, which opposes the supply that drives it. *e.g.* A fan draws the most current when it starts, because it is still and the back voltage is zero.
-- **Efficiency**: The share of the energy put in that comes out as the useful kind. *e.g.* A large generator turns about 98 of every 100 units of work into electricity.
-- **Energy**: What lets things move, heat up, glow or change. Science has no final definition of energy, only working rules for counting it. *e.g.* A generator turns the energy of the moving shaft into the energy of the current.
-- **Watt**: The unit for how fast energy is used or made. One watt is one joule each second. *e.g.* A ceiling fan may use 75 watts.
-- **Kilowatt-hour**: The amount of energy used by a thing that uses 1,000 watts for one hour. It is one unit on the electricity bill. *e.g.* A 100-watt lamp lit for 10 hours uses one kilowatt-hour.
 - **Inverter**: A box that changes direct current into alternating current. *e.g.* A solar panel makes direct current, and an inverter changes it for the grid.
-- **Symmetry**: A sameness that stays when something is changed, such as the laws of nature staying the same from one day to the next. *e.g.* A pendulum clock swings the same way on Monday and on Friday.
-- **Relativity**: Einstein's theory of how space, time and motion look different to people who move differently. *e.g.* Einstein started his theory of relativity from the puzzle of the moving magnet and the moving coil.
-- **Magnetism**: The pulling and pushing of magnets, and of coils that carry a current. *e.g.* A magnet's magnetism picks up a pin from a table.
+- **LED**: A small light that glows when a small current flows through it in the right direction. *e.g.* A torch with a row of tiny white lights has LEDs.
+- **Perpetual motion machine**: An imagined machine that would run for ever, or give out more energy than it takes in. *e.g.* No such machine has ever worked when it was measured carefully.
 - **Momentum**: The amount of motion something has, which depends on how heavy it is and how fast it goes. *e.g.* A heavy truck moving slowly can have as much momentum as a light scooter moving fast.
-- **Inertia**: The way a heavy thing keeps going, or keeps still, unless something pushes it. *e.g.* A heavy spinning rotor keeps turning for a while after the power stops.
-- **Circuit**: A complete loop of wire that a current can flow round. *e.g.* The wires of a toy motor joined together make a circuit.
-- **LED**: A small light that glows when a current of a small size flows through it in the right direction. *e.g.* A torch with a row of tiny white lights has LEDs.
-- **Heat engine**: A machine that turns heat into movement by letting heat flow from hot to cold. *e.g.* A steam turbine is part of a heat engine.
+- **Ether**: A still, invisible substance that physicists once imagined filled all of space, and that no test has found. *e.g.* Lorentz and others thought that moving through the ether was truly different from standing still in it.
+- **Relativity**: Einstein's theory of how space, time and motion look different to people who move differently. *e.g.* Einstein started the theory of relativity from the puzzle of the moving magnet and the moving coil.
 
 ## Explanations
-### Flux is how much magnetic field passes through a loop, and it depends on three things · *defined*
-**Definition:** Magnetic flux is the strength of the field, times the area of the loop, times how squarely the field passes through the loop.
+### A current is electric charge flowing round a closed loop, and voltage is the push that drives it · *defined*
+**Definition:** An electric current is a flow of electric charge through a wire, measured in amperes. Voltage is the push that drives the current, measured in volts. A current flows only round a complete loop, called a circuit.
 
-Think of rain falling on a window. A window of 2 square metres lets through twice the rain of a window of 1 square metre. How much rain goes through depends on how hard it rains, how big the window is, and how the window is tilted. Face the window into the rain and the most goes through. Turn it edge-on and none does. A loop of wire and a magnetic field work the same way. The amount of field passing through the loop is called the flux. It is bigger for a stronger field, a bigger loop, or a loop that faces the field squarely. It is zero when the loop lies edge-on to the field. Flux is the number that really matters in this lesson. The next cards show that a current appears only when the flux changes.
-- e.g. Turn a loop of wire so that it faces the Earth's field, and the flux through it is largest. Turn it sideways, and the flux is nothing.
-- e.g. A loop of twice the area has twice the flux, if the field and tilt are the same.
-- e.g. A fridge magnet gives a much larger flux through a small coil held close than the Earth's field does.
-### A coil makes an electric push only while the flux through it changes, and faster change or more turns make a bigger push · *defined*
-**Definition:** Faraday's law says the induced push in a coil equals the number of turns, times how fast the flux through each turn is changing.
+Join one AA cell, a torch bulb and two wires into a ring, and the bulb lights. Something is flowing round the ring. It is electric charge, carried by tiny particles called electrons that are already inside every wire. The flow is called a current. The ring is called a circuit. Break the ring at any point and the flow stops everywhere at once. The cell does not make the charge. The cell pushes the charge round. That push is called voltage. One AA cell gives 1.5 volts. A wall socket gives 230 volts, which can kill, so nothing in this lesson uses it. Keep two facts ready. A current needs a closed loop. A current needs a push.
+- e.g. Water in a ring of pipe flows only if a pump pushes it. The pump is like the cell, and the moving water is like the current.
+- e.g. A torch with a loose spring does not light, because the loop is broken.
+- e.g. Two AA cells end to end give 3 volts, and a torch bulb glows brighter.
+### A current makes magnetism, so people asked the opposite question: can a magnet make a current? · *defined*
+**Definition:** A magnetic field is the region around a magnet where it can push or pull. A wire carrying a current also has a magnetic field around it.
 
-A magnet sitting still in a coil makes no push, however strong it is, because the flux is not changing. Push it in, and the flux rises, and a push appears. Hold it again, and the push is gone. Now the numbers. Push the magnet in ten times faster, and the push is ten times bigger, because the same change happens in a tenth of the time. A coil with ten times as many turns gives ten times the push, because every turn adds its own. Two things make a bigger push, then: a faster change, or extra turns. The push is measured in volts. The word for making the push in this way is induction, and the push is called an induced voltage.
-- e.g. A coil with 100 turns, with a magnet pushed in over one second, gives a push ten times bigger than a coil with 10 turns.
-- e.g. Pushing a magnet into a coil in a tenth of a second gives ten times the push of pushing it in over a whole second.
-- e.g. A bicycle dynamo makes more voltage when you cycle faster, so the lamp gets brighter.
-### There are three ways to change the flux: move the magnet, change the current in a nearby coil, or turn the loop · *defined*
-**Definition:** Anything that changes the field, the area or the tilt changes the flux, and so makes an induced push.
+In 1820 the Danish scientist Hans Christian Ørsted switched on a current in a wire. A compass needle lying near the wire turned. So electricity can make magnetism. Wind the wire into a coil and it becomes a magnet that can be switched on and off, called an electromagnet. The news raised a question all over Europe. If a current makes magnetism, can magnetism make a current? For eleven years people tried. They laid strong magnets beside wires and pushed magnets inside coils. They joined the coils to a meter that shows small currents. With the magnet in place, the meter showed nothing. A magnet sitting still, however strong, drives no current. Something was missing, and nobody could say what.
+- e.g. An electromagnet on a scrapyard crane lifts steel while the current flows and drops it when the current stops.
+- e.g. In 1825 Jean-Daniel Colladon in Geneva pushed a magnet into a coil. His meter was in another room, away from the magnet. It is said that by the time he walked there, the needle was back at zero.
+- **Hans Christian Ørsted, Copenhagen, 1820:** He showed that a current moves a compass needle. He believed that the forces of nature are linked, and had looked for this link for years.
+- **Many experimenters between 1820 and 1831:** They reasoned that a strong enough magnet near a wire should drive a steady current. The reasoning was fair, and every test of it failed.
+### A magnet drives a current in a coil only while the magnet is moving: this is called induction · *defined*
+**Definition:** Electromagnetic induction is the making of a voltage in a wire by a changing magnetic field. The current it drives is called an induced current.
 
-Moving a magnet changes the field at the coil. A second way needs no moving parts. A coil that carries a current makes a field. If the current is switched on, or off, or made larger, the field it makes changes, and a second coil near it feels a push. Faraday saw this with two coils wound on one iron ring. The meter flicked when the first coil was switched on or off, and then settled back. The third way is to turn the loop in a field, so that its tilt changes. This is the way almost every generator in the world works, because turning is easy to do again and again. A shaft turns, the tilt changes, and the flux goes up and down.
-- e.g. Move a magnet near a coil: the field changes. Switch a nearby coil on and off: the field also changes.
-- e.g. A bicycle dynamo spins a magnet beside a fixed coil, which changes the field at the coil.
-- e.g. A loop spun at one turn each second has its flux rise and fall once each second. So the push goes forward and back once each second.
-### Lenz's law: the induced current always pushes against the change that makes it · *defined*
-**Definition:** The current in a coil is in the direction that makes a field to oppose the change in flux. It never helps the change.
+In 1831 Michael Faraday in London found the missing piece. He joined a coil of wire to a sensitive meter. There was no cell in the loop. He pushed a bar magnet into the coil, and the meter's needle flicked. He held the magnet still inside the coil, and the needle went back to zero. He pulled the magnet out, and the needle flicked the other way. So the magnet drives a current only while it is moving. What matters is change. A steady magnet gives nothing. Making a current in this way is called induction, and the current is called an induced current. The magnet and the wire never touch. The coil, the moving magnet and the closed loop together do what a cell does.
+- e.g. A torch that you shake to charge has a magnet sliding back and forth through a coil.
+- e.g. A bicycle dynamo holds a magnet that spins beside a coil when the wheel turns. The lamp goes out when the bicycle stops.
+- e.g. Moving the coil over a still magnet works just as well as moving the magnet.
+### A faster change, or more turns of wire, gives a bigger voltage · *defined*
+**Definition:** The induced voltage grows with how fast the magnetic field through the coil changes, and with the number of turns in the coil. This rule is called Faraday's law.
 
-Push the north end of a magnet towards a coil. The current that appears makes the coil's near face into a north pole as well. Two north poles repel, so the coil pushes the magnet away. You must push harder. Pull the magnet away, and the current turns round. Now the coil's near face becomes a south pole, which attracts the magnet and tries to keep it from leaving. Either way, the coil resists what you do. This rule was found by Heinrich Lenz, a physicist who worked in Russia, in 1834. Now ask what would happen if it were the other way. If a coil helped the magnet in, the magnet would speed up, make more current, and speed up again, with no one pushing. That would make energy from nothing. It has never been seen.
-- e.g. A magnet pushed in north end first feels a push back, and the same magnet pulled out feels a pull back. In both, you work against the coil.
-- e.g. A coil with its ends joined resists more than a coil with its ends apart. A closed loop can carry a current and an open one cannot.
-- e.g. A pendulum with a magnet that swings through a coil slows down faster when the coil's ends are joined.
-- **Heinrich Lenz, who worked in St Petersburg, 1834:** He found a rule that tells the direction of every induced current from one idea: it opposes the change. His rule saved long hunts for the direction in each case.
-- **Teachers who prefer the energy argument:** They say Lenz's law is just energy being kept. If a coil helped, the machine would make energy from nothing, so it has to resist. The next cards put numbers on this.
-### The push-back is what a generator charges for the electricity it gives: you can feel it in your hand · *defined*
-**Definition:** A generator's coil pushes back on whatever turns it, and the harder the electrical load, the bigger the push-back. The work done against it is the energy the generator gives out.
+How big is the push that a moving magnet gives? Two things decide. The first is speed. Push the magnet into the coil slowly, and the meter needle moves a little. Push it in ten times faster, and the voltage is about ten times bigger, though it lasts a shorter time. The second is the number of turns. Each turn of the coil gets its own small push from the magnet. The turns are joined end to end, so their pushes add up. A coil of 100 turns gives ten times the voltage of a coil of 10 turns. A stronger magnet helps as well, because there is more field to change.
+- e.g. A bicycle dynamo lamp glows brighter when you ride faster, because the magnet spins faster.
+- e.g. The coil inside a toy motor has a great many turns of hair-thin wire, so that even a slow spin gives a useful voltage.
+- e.g. Walk a magnet slowly past a coil and a small lamp stays dark. Flick it past and the lamp may flash.
+### What has to change is the amount of magnetic field passing through the loop, and there are three ways to change it · *defined*
+**Definition:** Magnetic flux measures how much magnetic field passes through a loop. A voltage is induced whenever the flux through the loop changes.
 
-Take a small toy motor. With its two wires apart, no current can flow, and the shaft spins freely. Join the wires, and a current flows round the loop as the shaft turns. That current makes a push-back, and the shaft feels stiff and soon stops. Put an LED across the wires, and it lights a little while the shaft is turned fast, and you feel a push-back in between. A bigger load means more current, so there is more push-back. The energy you put into turning goes into the current, and then into light, heat or work. A generator therefore gives out exactly as much as is put in, less a little lost as heat. This is why a power station needs something to turn the shaft, and why it must work harder as more lamps are switched on.
-- e.g. Spin a bicycle's raised wheel with the lamp on. You feel the pedals get a little harder to turn.
-- e.g. A hand-crank torch gets harder to crank when the lamp is brighter.
-- e.g. In a motor-generator pair, a motor spins a generator. The motor draws more current when the generator's load is bigger.
-### A moving magnet slows down even over a solid sheet of metal, because currents swirl inside it · *defined*
-**Definition:** Eddy currents are loops of current that appear inside a solid piece of metal when the magnetic field through it changes. By Lenz's law they push against the change.
+Think of rain falling through an open window. How much rain comes through depends on how hard it rains, how big the window is, and how the window faces the rain. A loop of wire in a magnetic field is like that window. The amount of field passing through the loop is called the flux. A stronger field, a bigger loop or a loop facing the field squarely gives more flux. A loop held edge-on to the field has none. Induction happens whenever the flux changes. There are three ways to change it. Move a magnet nearer or further. Change the current in an electromagnet close by. Or turn the loop, so that it faces the field and then lies edge-on.
+- e.g. Faraday wound two coils on one iron ring. When he switched the first coil on or off, the meter on the second coil flicked. Nothing moved.
+- e.g. A loop turned to face the field has the most flux. Turned edge-on, it has none.
+- e.g. Of the three ways, turning is the easiest to keep doing, so almost every generator turns.
+### A loop that keeps turning between magnets gives a current that flows one way and then the other: a generator · *defined*
+**Definition:** A generator is a machine that turns movement into electric current by induction. A current that keeps reversing direction is called an alternating current, or AC. A current that flows one way only is called a direct current, or DC.
 
-A coil is not the only thing that can carry an induced current. A solid sheet of copper or aluminium is made of many possible loops. When a magnet moves near it, circles of current swirl inside the metal. These swirls are called eddy currents. By Lenz's law, they push back against the magnet's motion. In school laboratories, a strong magnet dropped down a copper pipe falls very slowly. Strong magnets of that kind are not for children, since they can pinch, and can harm a phone, a bank card or a pacemaker. Eddy currents are used for good. The brakes of some trains and roller coasters have no rubbing parts. Metal detectors and induction cooktops use them too, and a cooktop heats the pot itself.
-- e.g. Some heavy trains and amusement rides use magnet brakes that slow them without touching.
-- e.g. Transformers use thin, stacked sheets of iron instead of a solid block, to cut the eddy currents that would waste energy as heat.
-- e.g. An induction cooktop, which runs on the wall socket, heats an iron or steel pot with eddy currents and leaves the glass top cooler. It is for adults to use.
-### A power-station generator is a big electromagnet turning inside fixed coils, and its speed sets the 50 cycles of the mains · *defined*
-**Definition:** The rotor is the spinning part, an electromagnet fed with a small current. The stator is the fixed outer ring of coils, where the large current is made. The speed of the rotor decides the frequency of the supply.
+Fix a loop of wire on a shaft between two magnets and turn the shaft. As the loop turns to face the field, the flux through it rises. As it turns on, the flux falls. Then the field passes through the loop from its other side. So the induced voltage pushes one way for half a turn and the other way for the next half. The current in the circuit flows forward, stops, flows backward, stops, again and again. One forward-and-back is called a cycle. The number of cycles each second is called the frequency, and it is measured in hertz. A cell gives a steady one-way current. A turning generator naturally gives the back-and-forth kind.
+- e.g. A loop turned once each second gives one cycle each second, which is 1 hertz.
+- e.g. The supply in Indian homes makes 50 cycles each second. A filament bulb on it brightens and dims 100 times a second, too fast to see.
+- e.g. On 28 October 1831 Faraday spun a copper disc between the poles of a magnet and drew off a steady current. It was the first generator.
+### Lenz's law: an induced current always pushes against the change that makes it · *defined*
+**Definition:** Lenz's law says that an induced current flows in the direction that opposes the change in flux that caused it.
 
-In a big generator the coils stay still and the magnet spins. This is easier, because the huge current that the coils make does not have to pass through any moving, rubbing contact. The spinning part is an electromagnet, so its strength can be changed by changing its small current, and so the output is held steady. One spin of a two-pole magnet makes one full cycle of the push, forward and back. If the shaft spins 50 times each second, which is 3,000 turns each minute, the current makes 50 cycles each second. That is the 50 hertz of the supply in India. A water-turbine generator turns more slowly, perhaps 300 turns a minute. It needs a magnet with more poles to make the same 50 cycles each second.
-- e.g. 3,000 turns a minute is 3,000 divided by 60, which is 50 turns each second, and a two-pole generator makes one cycle per turn.
-- e.g. A rotor with 20 poles, which is 10 pairs, turns 300 times a minute. That is 5 turns each second. Each turn makes 10 cycles, so the supply gets 50 cycles each second.
-- e.g. The rotor of a big steam generator is as long as a bus and weighs many tonnes. It spins in a case full of hydrogen gas, which carries off the heat.
-### Three sets of coils, a third of a turn apart, give smooth power, which is why the grid's wires come in threes · *defined*
-**Definition:** Three-phase power uses three coils spaced a third of a turn apart, so that the three pushes peak one after the other.
+Which way does an induced current flow? Heinrich Lenz, a physicist working in St Petersburg in Russia, found the rule in 1834. Remember that a coil with a current is a magnet. Push the north end of a bar magnet towards a coil. The induced current turns the near end of the coil into a north pole. Two north poles repel, so the coil pushes the magnet back. Now pull the magnet away. The current reverses. The near end of the coil becomes a south pole, which attracts the magnet and holds it back. Either way, the coil works against you. This happens only if the coil's ends are joined, because only a closed loop can carry a current.
+- e.g. Push a magnet in and you feel a push back. Pull it out and you feel a pull back. With a small magnet and coil the force is too weak to notice by hand.
+- e.g. A magnet swinging on a thread just above a closed coil comes to rest sooner than above a coil with its ends apart.
+- e.g. Stop moving the magnet, and the current and the push-back both vanish.
+- **Heinrich Lenz, St Petersburg, 1834:** He tested many arrangements of magnets and coils and found one rule that gives the direction every time. The induced current opposes the change.
+- **Michael Faraday, London, 1831 and after:** He had worked out the direction case by case, with separate rules for a magnet moving in, moving out and turning. Lenz's single rule replaced them.
+### Lenz's law has to be true, because otherwise a magnet and a coil would give energy from nothing · *defined*
+**Definition:** Energy is never made from nothing and never lost. It only passes from one thing to another or changes form. This is called the conservation of energy.
 
-A single coil makes a push that rises and falls, and at some moments it is zero. If three coils are spaced a third of a turn apart, then as the magnet turns, the three pushes reach their peaks one after another. At any moment, at least one of the three is strong. The total power delivered does not dip, and a motor on the supply turns smoothly. The three wires can share the job of returning the current, so three wires carry as much as six would. This is why high-voltage lines in India, as elsewhere, are strung in threes. A house usually takes one of the three, and the line along the road carries all three.
-- e.g. Look at an electricity pylon in the countryside. Each arm carries a set of three wires.
-- e.g. Large factory motors and water pumps use all three wires, since they turn more smoothly and start better.
-- e.g. Nikola Tesla and others developed practical systems with several phases in the 1880s.
-### Different things can turn the shaft, but a generator wastes very little, and the turning is where most energy is lost · *defined*
-**Definition:** A large generator changes about 98 of every 100 units of work into electricity. A steam power station changes only about 35 of every 100 units of fuel energy.
+Suppose the rule went the other way. Suppose a coil helped the magnet in. The magnet would speed up. A faster magnet would induce a bigger current, and that would help it still more. The magnet would rush faster and faster, and the wire would grow hotter, with nobody pushing. Movement and heat would appear from nothing. Nobody has ever seen such a thing. So the current must resist. To keep the magnet moving, your hand has to keep pushing against that resistance. The work your hand does is what turns up in the wire as electrical energy. So Lenz's law is a kind of account book. Whatever the current gives out, someone or something must put in.
+- e.g. A hand-cranked torch gets stiffer to crank the moment the lamp is switched on.
+- e.g. On a bicycle with a dynamo, the lamp is paid for by the rider's legs.
+- **Heinrich Lenz, 1834:** He found his rule by experiment, before the conservation of energy had been stated as a law.
+- **Hermann von Helmholtz, Germany, 1847:** He argued that induction and its direction follow from the conservation of energy. On this view Lenz's law is not a separate law of nature.
+### A toy motor turned by hand is a generator, and the push-back you feel is the electricity being paid for · *defined*
+**Definition:** A load is anything that draws current from a generator, such as a lamp. The more current the load draws, the harder the generator pushes back on whatever turns it.
 
-India has made roughly three-quarters of its electricity in recent years by burning coal to boil water and turn turbines. Nuclear stations, such as Kudankulam in Tamil Nadu, also boil water. Water falling through a dam, as at Mettur in Tamil Nadu or Idukki in Kerala, turns a different kind of turbine. Wind turbines turn the shaft directly. The generator at the end is much the same in all, and it is very efficient. The loss comes earlier, in the heat engine. A steam plant must throw away a large part of the heat it makes. Heat only turns into work when it flows from hot to cold, and some must pass to the cold side. A hydro plant, with no heat engine, can turn more than 90 of every 100 units of the water's energy into electricity.
-- e.g. The Shivanasamudra falls are near Mysuru. A power station there opened in 1902, one of the first in Asia. It sent power about 140 kilometres to the Kolar Gold Fields.
-- e.g. At Muppandal in Kanyakumari district, many wind turbines stand in rows where the wind blows hard for months.
-- e.g. A solar panel makes electricity with no shaft or magnet, and its power is changed into the alternating kind by a separate box called an inverter.
-- **Planners who build the grid, such as engineers in India's power utilities:** They count the coal, water and wind units together, and aim to keep the supply steady while the share from wind and sun rises.
-- **Communities and ecologists who study the cost of dams and mines:** A dam floods land and changes a river's life, and a coal mine and plant change air and water. They ask whose land and rivers carry the cost, and ask for the cost to be counted too.
-### Power travels far at very high voltage, because a hundred-fold less is lost when the current is ten times smaller · *defined*
-**Definition:** A wire wastes power as heat, in proportion to the square of the current. A transformer can raise the voltage, so for the same power the current is smaller and the loss is much smaller.
+Inside a small toy motor a coil sits on the shaft, between two magnets. Turn the shaft by hand, and the coil turns in the field. A voltage appears across the motor's two wires. So a motor turned by hand is a generator. Leave the two wires apart. There is no closed loop, so no current flows, and nothing pushes back. The shaft spins freely. Now join the wires. Current flows, and by Lenz's law it resists the turning. The shaft feels stiff and stops soon. Put a small LED lamp between the wires instead. Less current flows, the push-back is milder, and the LED may glow. Your fingers supply the energy that the wire and the lamp give out as heat and light.
+- e.g. In the Push-Back Test, the motor with joined wires should coast for a much shorter time than the same motor with its wires apart.
+- e.g. Join the wires of two toy motors and turn one shaft. The other shaft should turn a little, because the first is a generator and the second a motor.
+- e.g. This uses no cell. Never join the two ends of a cell with a wire alone.
+### Induced currents also swirl inside solid metal, and they slow a moving magnet without touching it · *defined*
+**Definition:** Eddy currents are loops of induced current inside a solid piece of metal. By Lenz's law they oppose the movement that causes them.
 
-Power is voltage times current. To send the same power at ten times the voltage, you need only one-tenth of the current. The heat lost grows with the square of the current. So one-tenth of the current gives one-hundredth of the loss. That is why power stations raise the voltage with a transformer before sending it out, and why lines carry 400,000 or even 765,000 volts. Near a town, other transformers bring the voltage down, step by step, to the 230 volts of a home. A transformer works by induction. A changing current in one coil makes a changing field in an iron core, and that makes a push in a second coil. It works only with a changing current, which is one reason the grid uses alternating current.
-- e.g. A line that carries 1,000 amperes at 100,000 volts carries the same power at 100 amperes and 1,000,000 volts. The heat lost in the wire falls to a hundredth.
-- e.g. One of India's longest direct-current lines runs between Raigarh in Chhattisgarh and Pugalur in Tamil Nadu. It is about 1,800 kilometres long and carries power from the coal fields to the South.
-- e.g. The humming sound from a pole transformer comes from the iron core shaking slightly 100 times each second.
-### A whole country's generators spin in step as one machine, and every switch you flick shows up in their shafts · *defined*
-**Definition:** In a synchronous grid, all the generators turn in step so that the supply has one frequency. If the demand is greater than the supply, the generators slow down together, and the frequency falls a little.
+A coil is not needed for induction. A flat sheet of copper or aluminium is like countless loops of wire melted together. Move a magnet across the sheet and small whirlpools of current appear in the metal. They are called eddy currents. By Lenz's law they push against the magnet's movement. So a magnet sliding down a sloping aluminium sheet goes more slowly than down a wooden one, though aluminium is not attracted to magnets. Engineers use this as a brake with no rubbing parts. Some high-speed trains and giant swings are slowed this way. An induction cooktop uses eddy currents for heat. A coil under the glass makes a quickly changing field. Currents swirl in the base of the steel pot, and the pot itself heats.
+- e.g. In a school demonstration, a strong magnet dropped down a copper pipe falls very slowly. Such strong magnets pinch fingers and harm phones, cards and pacemakers. They are not for children.
+- e.g. The iron core of a transformer is built from thin sheets with insulation between, to keep eddy currents and wasted heat small.
+- e.g. An induction cooktop runs on the wall socket and is for grown-ups to use.
+- **François Arago, France, 1824:** He found that a spinning copper disc drags a compass needle round with it. Nobody could explain it, since copper is not magnetic.
+- **Léon Foucault, France, 1855:** He showed that a copper disc spun between the poles of a magnet becomes hot and hard to turn. The swirling currents are sometimes called Foucault currents.
+### In a power-station generator a huge electromagnet spins inside fixed coils, and its speed sets the 50 cycles of our supply · *defined*
+**Definition:** The rotor is the part of a generator that spins. The stator is the part that stays still. In a large generator the rotor is an electromagnet and the stator holds the coils where the current is induced.
 
-Since the end of 2013, the whole of India's main grid has run as one synchronous machine. The south is joined to the rest of the country. Every generator on it is locked to the same 50 cycles. Each lamp you turn on draws current, and that current makes a push-back in a generator somewhere. The push-back is shared among all the generators, and each one meets a little more resistance on its shaft. If the demand goes up faster than the fuel and water can be increased, all the shafts slow a little, and the frequency falls below 50. So the push-back you felt in your finger is the same push-back that the grid shows as its frequency.
-- e.g. On a festival evening, millions of lamps are lit within the same hour. Operators watch the frequency in their control room. They raise the output of stations to hold it close to 50.
-- e.g. The frequency of the supply is a number any control room can read, and it rises a little when supply is greater than demand.
-- e.g. A large sudden loss of a power station makes the frequency fall in an instant, and the whole system must respond within seconds.
-### A motor is also a generator, so a spinning motor pushes back against its own supply · *defined*
-**Definition:** The back voltage of a motor is the induced push in its coil as it spins. It grows with the speed and opposes the supply.
+A power-station generator turns the toy motor inside out. The heavy coils stay still, in a ring. An electromagnet spins in the middle. That way the huge induced current never has to cross a sliding contact. A spinning electromagnet has a second advantage. Its strength can be changed by changing its own small current. So the operators can hold the output voltage steady. Each full turn of a simple two-pole magnet gives one cycle. For 50 cycles each second, the rotor must turn 50 times each second. That is 3,000 turns every minute. Steam-driven generators in India spin at exactly this speed, day and night. A water-driven generator turns more slowly. So its rotor carries many poles, and each turn gives many cycles.
+- e.g. A rotor with 20 poles has 10 north-south pairs. At 300 turns a minute, which is 5 turns a second, it gives 5 times 10, or 50 cycles each second.
+- e.g. The rotor of a big steam-driven generator is about as long as a bus and weighs many tonnes.
+- e.g. India, Europe and most of Asia and Africa use 50 hertz. North America uses 60 hertz.
+### Coal, falling water, wind and nuclear heat all do one job: they turn the shaft against the push-back · *defined*
+**Definition:** A turbine is a wheel with blades that is turned by moving steam, water or wind. A power station uses a turbine to turn its generator. Efficiency is the share of the energy put in that comes out in the form we want.
 
-A motor in a fan turns because current flows in its coil in a magnetic field. But the coil is also turning in the field, so it also makes an induced push. By Lenz's law, that push opposes the supply that is driving it. This is called back voltage. When the fan starts, it is still, so the back voltage is nothing, and the current is large. As the fan speeds up, the back voltage grows, and the current falls. If you hold a motor still so it cannot turn, the back voltage vanishes, and the current is high and the coil heats. A fan with a stuck blade hums and runs hot, and it can burn out. Switch off a fan that will not turn, and never push a blade by hand while it is on.
-- e.g. A refrigerator's motor takes a surge of current at start-up, and the lights may dim for a moment.
-- e.g. Electric trains with motors can feed current back to the line when they brake, because the motors act as generators. Many modern electric locomotives do this.
-- e.g. A toy motor that is stopped by a hand takes more current from the cell than a free one, and the cell runs down faster.
-### Who found induction first? Faraday published it in 1831, but Joseph Henry had seen it too · *debated*
-**Definition:** Michael Faraday in London and Joseph Henry in the United States both saw an induced current around 1830 and 1831. Faraday published first. Credit is shared.
+The generator pushes back, so something must keep turning it. In recent years about 70 of every 100 units of India's electricity came from burning coal. The heat boils water, and the steam turns a turbine. A nuclear station such as Kudankulam in Tamil Nadu boils water too, using heat from splitting atoms, the tiny particles that everything is made of. At Mettur in Tamil Nadu and Idukki in Kerala, falling water turns the turbine. At Muppandal near Kanyakumari, wind turns it. The generator itself wastes very little. About 98 of every 100 units of turning work come out as electricity. A steam station as a whole turns only about 35 of every 100 units of the coal's energy into electricity. Most of the rest leaves as heat that cannot be turned into work.
+- e.g. The station at Shivanasamudra on the Kaveri, near Mysuru, opened in 1902. It was one of the first water-driven stations in Asia. Its power went about 140 kilometres to the Kolar Gold Fields.
+- e.g. A water-driven station can turn about 90 of every 100 units of the falling water's energy into electricity, because no heat step is involved.
+- e.g. A solar panel makes electricity with no magnet and no shaft. A box called an inverter turns its direct current into alternating current.
+- **Engineers in India's power companies who plan the supply:** They count coal, water, nuclear, wind and sun together. Their aim is a steady supply at low cost while the share from wind and sun grows.
+- **People who live near dams, mines and coal stations, and ecologists who study them:** A dam floods forests and villages and changes the life of a river. A coal mine and station change the air and the water. These groups ask that such costs be counted, and that the people and other living beings who bear them be heard.
+- **Sadi Carnot, a French engineer, in 1824:** He showed that an engine driven by heat must always pass some heat on to a colder place. So the waste in a steam station is partly a rule of nature, and only partly a matter of better design.
+### Real generators have three sets of coils, which is why power lines come in threes · *defined*
+**Definition:** Three-phase power comes from three sets of coils placed a third of a turn apart round the stator. Their voltages rise and fall one after another.
 
-Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, who wrote science books for readers of all ages, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at the Albany Academy in New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current.
-- e.g. The iron ring that Faraday used, with two coils on it, was the first transformer.
-- e.g. On 28 October 1831 Faraday spun a copper disc between the poles of a magnet and made a steady current, the first generator.
-- **Michael Faraday, London, 1831:** He published first and described each way to make a current. He drew the field as lines in space, which led to a new way to think of fields.
-- **Joseph Henry, Albany, New York, 1830 to 1832:** He found induction by himself, and built the strongest electromagnets of his day. He published later, and he is credited for self-induction.
-- **Jane Marcet, writer of science books, 1769 to 1858:** Her book taught science in plain words, through a talk between a teacher and two girls. Faraday read it as a young apprentice and said it opened chemistry to him.
-### Before 1905, the same current had two different explanations, and Einstein started his theory from that gap · *defined*
-**Definition:** Whether the magnet moves or the coil moves, the same current flows. Before Einstein, the two cases had two separate explanations.
+Look up at a tall power-line tower. The wires hang in sets of three. Here is why. A single coil gives a voltage that swings up and down, and passes through zero 100 times a second. At those moments it delivers no power. So engineers place three sets of coils round the stator, a third of a turn apart. As the rotor turns, the first set reaches its peak, then the second, then the third. At every moment at least one set is pushing strongly. The total power stays steady, and big motors run smoothly on it. The three wires also serve as each other's return path. Three wires can do work that would need six if each set had its own pair.
+- e.g. A home usually receives one of the three, called a phase. The line along the street carries all three.
+- e.g. Large pumps, lifts and factory motors use all three phases.
+- e.g. The pattern of three voltages can make a magnetic field that turns by itself, which drives a motor with no sliding contacts.
+- **Nikola Tesla, working in the United States, and Galileo Ferraris in Italy, in the 1880s:** Each showed that currents out of step with one another can make a turning magnetic field. Tesla patented motors that used it.
+- **Mikhail Dolivo-Dobrovolsky, an engineer working in Germany, about 1889 to 1891:** He built three-phase generators, motors and transformers. In 1891 his team sent three-phase power about 175 kilometres to an exhibition in Frankfurt. He is named less often than Tesla.
+### A transformer changes voltage by induction, with two coils and no moving parts · *defined*
+**Definition:** A transformer is two coils wound on one iron core. An alternating current in the first coil induces a voltage in the second. The voltage is raised or lowered in the same ratio as the numbers of turns.
 
-Hold a coil still and move the magnet towards it. The magnet's moving field makes an electric force in the space around, and that force pushes the charges in the wire. Now hold the magnet still and move the coil. The charges move with the wire through a magnetic field, and a magnetic force pushes them. These are two different explanations for one current, and the current is exactly the same. Albert Einstein opened his 1905 paper on moving bodies by noting this. He thought that nature would not use two different causes for one result. He decided that electric and magnetic fields are two views of one thing, and that which view you see depends on how you move. The idea led to his theory of relativity.
-- e.g. A meter attached to the coil cannot say whether the magnet moved or the coil moved. It shows the same current.
-- e.g. A passenger in a train carrying a magnet sees a magnetic field only, and a watcher on the platform sees a small electric field as well.
-- **Albert Einstein, 1905:** The two explanations are one, seen from two ways of moving. This is why he starts the paper with it.
-- **Physicists before 1905, such as Hendrik Lorentz:** They kept the two explanations and added rules to make them match. Lorentz's equations were later shown to be part of relativity.
-### Induction works through the air, so a phone can charge, a card can be read and a brain can be gently stimulated · *defined*
-**Definition:** Wireless charging and tap cards both use one coil to make a changing field, and a second coil, a little away, to pick it up.
+Remember Faraday's iron ring with two coils. A changing current in the first coil made a changing field in the iron. The changing field induced a voltage in the second coil. Nothing moved. That ring was the first transformer. With alternating current, the field in the core changes all the time, so the second coil gives a steady alternating voltage. Each turn on the core gets the same small voltage. So a second coil with ten times as many turns gives ten times the voltage. A coil with fewer turns gives less. Energy is not gained. When the voltage goes up ten times, the current goes down ten times. A transformer does nothing with a steady direct current, because nothing is changing.
+- e.g. The grey box on a pole in your street is a transformer. It lowers 11,000 volts to the 230 volts of a home.
+- e.g. A phone charger contains a tiny transformer.
+- e.g. A transformer hums because its iron core shakes slightly 100 times each second.
+### Electricity travels far at very high voltage, because a smaller current wastes far less as heat · *defined*
+**Definition:** Electrical power is voltage multiplied by current. The heat wasted in a wire grows with the square of the current, which means the current multiplied by itself.
 
-A wireless phone charger holds a coil that carries a rapidly changing current. The phone has another coil in its back. The changing field from the first makes an induced push in the second, and the push charges the cell. A metro or bus card that you tap has a coil too. The reader's field powers the card for a moment so that it can answer. Both use Lenz's law, since the receiver draws energy from the sender. Doctors use the same idea in a treatment called transcranial magnetic stimulation. A coil held near the head makes a fast changing field, which induces small currents in a chosen part of the brain. Magnets and hearing aids, bank cards and cardiac pacemakers should be kept apart, because a strong or changing field can disturb them.
-- e.g. A phone put on a wireless charger a little off centre charges slowly, because less of the field passes through its coil.
-- e.g. An electric toothbrush base charges the brush without any metal contact, so it can be sealed against water.
-- e.g. In a hospital, a patient with a pacemaker must tell the staff before a scan that uses a big magnet.
-### No machine can give out more than is put in, so every claim of a magnet motor that runs by itself fails · *defined*
-**Definition:** A generator turning a motor that turns the generator would lose some energy as heat at every step, so it would stop. No arrangement of magnets and coils has ever made more energy than it uses.
+Every wire warms a little when current flows, and that heat is wasted. Double the current, and the heat is four times as much. Make the current ten times bigger, and the heat is a hundred times as much. So engineers want the smallest current that can carry the power. Power is voltage times current. The same power can travel as a big current at low voltage, or as a small current at high voltage. At ten times the voltage, the current is a tenth, and the wasted heat is a hundredth. So a transformer at the power station raises the voltage. India's main lines carry 400,000 volts, and some carry 765,000 volts. Near towns, other transformers lower the voltage in stages.
+- e.g. 1,000 amperes at 100,000 volts and 100 amperes at 1,000,000 volts carry the same power. The second wastes a hundredth of the heat in the same wire.
+- e.g. A line about 1,800 kilometres long joins Raigarh in Chhattisgarh to Pugalur in Tamil Nadu. It carries direct current at 800,000 volts. Large electronic stations at each end change the current from alternating to direct and back.
+- e.g. Never go near a fallen wire, a transformer or a tower. Call the electricity board or 112.
+- **Thomas Edison, United States, 1880s:** He sold direct current at low voltage, which he thought safer. It could be sent only a few kilometres, so each neighbourhood needed its own station.
+- **George Westinghouse and Nikola Tesla, United States, 1880s and 1890s:** They backed alternating current, because a transformer can raise its voltage for the journey and lower it for the home. Alternating current won for most uses. Direct current has returned for some very long lines.
+### All of India's generators spin in step as one machine, and every lamp switched on is felt in their shafts · *defined*
+**Definition:** A grid is the network of wires that joins power stations to homes. In a synchronous grid every generator turns in step, so the whole grid has one frequency.
 
-Every few years someone claims a machine that makes its own power from magnets, or a motor joined to a generator that keeps running a lamp. Lenz's law is the reason it cannot work. A generator's push-back takes energy from the shaft. A motor gives back less than it takes, because wires heat and bearings rub. Joined in a loop, the two lose a little each round, and the loop slows and stops. In science, a surprising claim is tested, and if a machine really ran by itself, careful measurement would show it. None has. Testing such claims is not unkind. It is the same method that found induction in the first place: try it, measure it and report what happens.
-- e.g. A bicycle lamp powered by a dynamo makes you pedal a little harder. The light is paid for by your legs.
-- e.g. A hand-crank phone charger gives a few minutes of use for many minutes of cranking.
-### Why can energy be neither made nor lost? Emmy Noether found it comes from a deeper pattern · *idea*
-**Definition:** Noether's theorem says that each exact symmetry of the laws of nature has a quantity that stays the same. The sameness of the laws from one moment to the next goes with the keeping of energy.
+Since the last day of 2013, the main grids of India have been joined into one. Every large generator on it, from Tamil Nadu to Himachal Pradesh, turns in step at the same 50 hertz. Now think of the toy motor. A load on a generator makes a push-back on its shaft. When you switch on a lamp, a little more current flows, and the push-back rises a little. It is shared by every generator in the country. If people switch on lamps faster than the stations can add steam or water, all the shafts slow slightly together. The frequency slips below 50. Operators in control rooms watch that one number and ask stations for more or less. They keep it between about 49.9 and 50.05.
+- e.g. On Deepavali evening, crores of lamps come on within the same hour. The frequency dips until the stations catch up.
+- e.g. If a large station stops suddenly, the frequency drops within seconds, and other stations must respond at once.
+- e.g. When supply is greater than demand, the shafts speed up and the frequency rises a little above 50.
+### A spinning motor is also a generator, so it pushes back against its own supply · *defined*
+**Definition:** The back voltage of a motor is the voltage induced in its own coil as the coil spins. By Lenz's law it opposes the supply that drives the motor.
 
-Everything in this lesson depends on energy being kept. Lenz's law is one way of saying it. But why is energy kept? In 1918, Emmy Noether, a German mathematician, proved something striking. Suppose the laws of nature are the same at every time. Then an experiment done today gives the same result as one done tomorrow. Noether proved that a quantity then stays the same, and that quantity is energy. In the same way, laws that are the same in every place give the keeping of momentum. Whether the laws are truly the same at all times, in the whole universe, is something we can only check by measuring. Some physicists ask whether in an expanding universe, energy is kept in the same sense. This is still discussed.
-- e.g. A pendulum clock swings the same way on Monday and on Friday. Noether's theorem would say that is why its energy is kept.
-- e.g. In a universe that expands, a light wave loses energy as space stretches, and there is no single agreed way to count the lost energy.
-- **Emmy Noether, Göttingen, 1918:** Each smooth symmetry of nature gives a keeping rule. Energy is kept because the laws do not change with time. She had been refused a paid post, and colleagues such as David Hilbert argued that her sex should not stop her.
-- **Some cosmologists who study the expanding universe:** On the largest scales, the laws may not be the same at every time. Then the keeping of energy may not hold in the simple form we use at home.
+The toy motor worked as a generator. The reverse is also true, at the same time. In a running motor, the supply drives current through the coil, and the coil turns. But a coil turning between magnets has a voltage induced in it. By Lenz's law that voltage opposes the supply. It is called the back voltage. The faster the motor spins, the bigger the back voltage, and the smaller the current. At the moment of starting, the motor is still. There is no back voltage, so a large current rushes in. If something jams a motor, the current stays large, and the coil overheats. A grown-up should switch off a fan that hums and does not turn. Nobody should touch the blades of a fan that is switched on.
+- e.g. When a fridge or a water pump starts, the lights may dim for a moment because of the large starting current.
+- e.g. A toy motor held still by a finger drains its cell faster than one spinning freely.
+- e.g. When an electric train brakes, its motors can work as generators and send power back into the overhead wire. Many newer locomotives and metro trains in India do this.
+### Induction works across a gap, so a phone can be charged and a card can be read without touching metal · *defined*
+**Definition:** In wireless charging and in tap cards, one coil makes a quickly changing magnetic field. A second coil a short distance away has a voltage induced in it.
+
+A transformer's two coils share an iron core. Two coils can also share a field across a small gap of air. A wireless phone charger has a flat coil carrying a current that reverses many thousands of times a second. The phone has a flat coil in its back. The changing field induces a voltage in the phone's coil, and that charges the battery. A metro card works the same way. The gate's coil makes a changing field. A coil inside the card picks up just enough energy to run a tiny chip, which sends back the card's number. Doctors use induction too. In a treatment called transcranial magnetic stimulation, a coil held near the head induces small currents in a chosen part of the brain.
+- e.g. A phone placed off-centre on a charging pad charges slowly, because less of the field passes through its coil.
+- e.g. An electric toothbrush charges through its sealed plastic base, with no metal contacts to get wet.
+- e.g. A strong or quickly changing field can disturb a pacemaker or a hearing aid. People who use them follow their doctor's advice near such devices.
+### No machine gives out more energy than is put in, so every 'free energy' magnet machine fails · *defined*
+**Definition:** A perpetual motion machine is an imagined machine that would run for ever, or give out more energy than it takes in. None has ever worked.
+
+Every few years someone announces a machine that runs by itself. Often it is a motor that turns a generator, which powers the motor, with some electricity left over for a lamp. Lenz's law shows why this cannot work. The generator pushes back on the motor exactly as hard as needed to pay for the electricity it gives. At best the two would break even. In real machines the wires warm and the shaft rubs, so a little energy leaves as heat on every turn. The pair slows and stops. Testing such a claim is not unkind. It is the same method that found induction: try it, measure it carefully, and report what happened. So far every such machine that was measured carefully has failed.
+- e.g. A hand-cranked phone charger gives a few minutes of talk for many minutes of cranking.
+- e.g. Videos of 'free energy' machines never show the machine sealed in a box and running for a month under watch.
+- **Inventors of self-running machines, from Bhaskara's mercury wheel described in India in the 12th century CE to online groups today:** Magnets pull without seeming to tire, and a wheel that keeps itself turning looks possible on paper. Many inventors have been sincere.
+- **The French Academy of Sciences, which stopped examining such machines in 1775, and patent offices since:** After centuries without one success, they decided that a claim of perpetual motion must come with a working model. None has passed.
+### Who found induction first? Michael Faraday published in 1831, and Joseph Henry had seen it as well · *debated*
+**Definition:** Michael Faraday in London and Joseph Henry in the United States each found induction, working separately, around 1830 and 1831. Faraday published first.
+
+Discoveries are often made by more than one person. Michael Faraday was the son of a blacksmith. He left school early and became a bookbinder's apprentice, and he read the books he bound. One was Conversations on Chemistry by Jane Marcet, who wrote science in plain words. He later said that this book set him on his path. In 1831 he found induction and published it fully. Joseph Henry taught at the Albany Academy in New York State. He had built the strongest electromagnets of the day, and had seen induced currents in his coils. Teaching filled his days, and he published only after reading of Faraday's work. Historians mostly agree that both found induction independently.
+- e.g. Henry first described self-induction, in which a coil resists a change in its own current. The unit for it is named the henry.
+- e.g. The unit for storing electric charge is named the farad, after Faraday.
+- **Historians who give the first credit to Faraday:** He published first, tested every way of inducing a current, and explained them with one idea, lines of field crossing a wire. Science counts a finding from the day it is shared.
+- **Historians who stress Joseph Henry:** He appears to have seen induction about the same time or earlier, with less time and money for research. He is credited with self-induction.
+- **Historians of science teaching, on Jane Marcet (1769 to 1858):** Her book was a conversation between a woman teacher and two girls. It sold widely and gave Faraday his start. Those who teach and write are part of every discovery, and are seldom named.
+### Move the magnet or move the coil, and the current is the same. That puzzle led Einstein to relativity · *defined*
+**Definition:** Only the movement of the magnet and the coil relative to each other decides the induced current. Before 1905 the two cases were explained in two different ways.
+
+Hold a coil still and move a magnet towards it. Physicists of the 1800s said that the changing magnetic field makes an electric field in the space around. This electric field drives the charges in the wire. Now hold the magnet still and move the coil towards it at the same speed. They gave another explanation. The charges are carried through a magnetic field, and a magnetic force pushes them along the wire. These are two different stories. Yet the meter reads exactly the same. In 1905 Albert Einstein opened a famous paper with this puzzle. He reasoned that nature would not have two causes for one result. He proposed that electric and magnetic fields are one thing, seen differently by observers moving differently. That idea grew into the theory of relativity.
+- e.g. A meter joined to the coil cannot tell whether the magnet moved or the coil moved.
+- e.g. A person walking past a fridge magnet meets a very small electric field as well as the magnetic one. A person standing still meets only the magnetic field.
+- **Hendrik Lorentz and other physicists before 1905:** They kept the two explanations, and thought of space as filled with a still substance called the ether. Moving through the ether and standing still in it were truly different.
+- **Albert Einstein, 1905:** Only relative movement matters, and there is no need for an ether. The two explanations are two views of one event.
+### Why is energy never made or lost? Emmy Noether found a reason, and nobody can yet say what energy is · *idea*
+**Definition:** Noether's theorem says that if the laws of nature are the same at every moment, then a certain quantity can never change. That quantity is energy.
+
+This whole lesson has leaned on one rule: energy is never made from nothing. Why should that be so? In 1918 the German mathematician Emmy Noether proved a surprising link. Suppose an experiment gives the same result whether it is done today or next week. That means the laws of nature do not change with time. Noether proved that in any such world, one quantity must stay the same for ever. That quantity is what we call energy. So the rule comes from a deeper pattern. Even so, science has no final answer to what energy is. Physicists calculate it as a number that stays the same through every change. The physicist Richard Feynman wrote that we have no knowledge of what energy is.
+- e.g. A pendulum swings the same way on Monday as on Friday. Noether's theorem links that sameness to energy being kept.
+- e.g. The universe as a whole is expanding, so it is not the same from one age to the next. Some physicists say that the total energy of the whole universe is then hard even to define.
+- **Emmy Noether, Göttingen, 1918:** Every smooth sameness in nature's laws gives one quantity that is kept. Sameness in time gives energy. Sameness from place to place gives momentum. The university would not pay her for years because she was a woman, and the mathematician David Hilbert argued for her.
+- **Some physicists who study the expanding universe:** Over the whole universe, time is not the same from moment to moment, so the simple rule may not apply. In any region small enough to measure, energy is kept.
+- **The Samkhya thinkers of ancient India, in the teaching called satkaryavada:** Nothing comes from nothing. An effect is already present in its cause in another form, as curd is in milk. This is a philosophical teaching, not a measurement, and it reaches a similar conclusion.
 
 ## Mostly agreed
-- A transformer's output voltage follows its turns: twice as many turns on the second coil gives twice the voltage. *How we know:* Pole transformers are built to this rule, and makers test them with meters before they are installed.
-- Electric trains that brake with their motors send power back along the line. *How we know:* Rail operators measure the returned power. It is the same effect as a hand-turned toy motor lighting an LED.
+- On 30 and 31 July 2012, large parts of the grid in northern and eastern India shut down, and about 60 crore people lost power. *How we know:* The official inquiry found that some lines were carrying more than they safely could. When one switched itself off, others overloaded in turn, and generators fell out of step. It was the largest power cut in history by the number of people affected. The grid's rules were tightened afterwards.
+- Trains that brake with their motors send measurable power back into the line. *How we know:* Rail and metro operators meter the returned energy. The Delhi Metro has reported that braking returns a large share of the energy its trains draw. It is the toy motor lighting an LED, at the size of a train.
+- A guitar pickup and a dynamic microphone work by induction. *How we know:* In an electric guitar, a steel string shakes above a small magnet wrapped in a coil. The moving string changes the field through the coil and induces a tiny alternating voltage. An amplifier makes it loud. Remove the magnet and the pickup gives nothing.
+- An induced voltage also appears in a wire moving through the Earth's own magnetic field. *How we know:* In 1996 a satellite on a wire about 20 kilometres long was let out from a space shuttle. As the wire swept through the Earth's field, about 3,500 volts was measured between its ends.
 
 ## How we found out
-**Hans Christian Ørsted, Michael Faraday, Joseph Henry, Heinrich Lenz, Jane Marcet, 1820 CE to 1834 CE.** In 1820 CE, Hans Christian Ørsted saw a current turn a compass needle. Many people then asked the opposite question: if a current makes magnetism, can magnetism make a current? Many tried with a steady magnet near a wire, and saw nothing. Michael Faraday, who had been a bookbinder's apprentice and was inspired by Jane Marcet's book on chemistry, kept trying. In August 1831 he wound two coils on an iron ring. He saw a flick on his meter only when he switched the first coil on or off. In October he pushed a magnet into a coil and saw the same flick. The current needed a change, and not a steady magnet. Joseph Henry in the United States had seen a similar result in 1830, and published later. In 1834 CE, Heinrich Lenz found a rule for the direction of the current: it always opposes the change. Before that, people thought a steady magnet would be enough.  
-*What people believed before:* That a strong, steady magnet near a wire should make a steady current.
+**Hans Christian Ørsted, Jane Marcet, Michael Faraday, Joseph Henry, Heinrich Lenz, Hermann von Helmholtz, 1820 CE to 1847 CE.** In 1820 CE Hans Christian Ørsted saw a current turn a compass needle. People at once asked the reverse question. If a current makes magnetism, can a magnet make a current? For eleven years they laid strong magnets beside wires and inside coils, and their meters showed nothing. It was a fair guess, and it was wrong. Michael Faraday, once a bookbinder's apprentice who had learnt his first science from Jane Marcet's book, kept trying. In August 1831 he wound two coils on an iron ring. His meter flicked only at the moment he switched the first coil on or off. In October he pushed a magnet into a coil and saw the same flick. A current needed change. Joseph Henry, a teacher in the United States, had seen similar effects and published after Faraday. In 1834 Heinrich Lenz in St Petersburg found that the induced current always opposes the change. In 1847 Hermann von Helmholtz tied this to the rule that energy is never made from nothing.  
+*What people believed before:* People expected a steady current from a strong magnet simply resting near a wire. It was believable because a steady current does make steady magnetism, so the reverse seemed only fair.
 
 ## Challenging perspectives
-- **A magnet motor, or a motor joined to a generator, could run by itself and make free energy.** (Inventors and some online groups, again and again since the 1800s; *rejected*)  
-  For: Magnets pull without being used up, and a motor and a generator can seem to give back what they take.  
-  Against: Every careful test shows that a machine gives out less than it takes in, with the difference lost as heat. Lenz's law means every gain in current is paid for by a push-back.
-- **Energy is not strictly kept in an expanding universe.** (Some cosmologists, in discussions of how light loses energy when space stretches; *debated*)  
-  For: The laws of nature are not the same at every moment on a universe-wide scale, and Noether's link then fails.  
-  Against: Most physicists say that energy is kept in every region small enough to measure. The problem is how to define total energy over all of space.
+- **A strong enough magnet resting near a wire will drive a current.** (Many experimenters between 1820 and 1831; *rejected*)  
+  For: A current makes a steady magnetic field, so it seemed fair that a steady field should make a current.  
+  Against: A meter joined to a coil reads zero for as long as the magnet rests, however strong the magnet. A current would also heat the wire for ever with nothing supplying the energy.
+- **A motor joined to a generator, or a wheel of magnets, can run by itself and give free energy.** (Inventors and some online groups, again and again since at least the 12th century CE; *rejected*)  
+  For: Magnets pull without seeming to be used up, and a motor and a generator each seem able to supply the other.  
+  Against: Every careful test finds that less comes out than goes in, with the difference lost as heat. By Lenz's law, every bit of current is paid for by push-back.
+- **Energy is not strictly conserved in the expanding universe.** (Some cosmologists, who study the history of the universe. Others disagree; *debated*)  
+  For: Light from distant galaxies loses energy as space stretches, and no agreed sum shows where that energy goes.  
+  Against: Other physicists say the sum balances once the energy of gravity is counted properly. Others say the total energy of a whole universe has no clear meaning. All agree that energy is conserved in any region we can measure.
+- **A grid run mostly on sun and wind cannot stay stable, because solar panels have no heavy spinning shafts.** (Some power engineers; *debated*)  
+  For: Heavy rotors resist sudden changes of speed and give operators a few seconds to act. Panels and many wind turbines join the grid through electronics and do not do this by themselves.  
+  Against: Other engineers point to South Australia and Ireland, which already run for hours mostly on wind and sun. Batteries and specially designed electronics can respond faster than any rotor.
 
 ## Roots
-You have felt a generator push back on your finger and followed the same push to the wires of a whole country. Now we ask what that tells us about ourselves and the world.
+We have been learning how a changing magnetic field makes a current, and why the current always pushes back. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** When you join the wires of a toy motor and turn the shaft, you feel a push back on your hand. That push is the price of the current you make. In a power station the same push is spread over huge shafts, and every lamp in a country adds a little to it. So the lamp in your room and the turbine far away are part of one connected happening. Nothing is switched on in one place without an effect in another.  
-*Habit it breaks:* We speak of a switch as a small, private act, and of a power station as a faraway place. The words make the lamp and the turbine look like two separate things.  
-*Evidence:* In the Push-Back Test, the same motor coasted for about the same short time every time its wires were joined. It coasted for much longer when they were apart. The only change was a closed loop that could carry current, and the hand felt it.
+**Deep truth.** When you join the wires of a toy motor and turn the shaft, your fingers meet a push-back. That push-back is the current being paid for. In a power station the same push-back lands on huge shafts, and every lamp in the country adds a little to it. So a lamp in your room and a turbine far away are two ends of one happening. Nothing is switched on in one place only.  
+*Habit it breaks:* We call a switch 'mine' and a power station 'far away'. The words make the lamp and the turbine into two separate things, one small and private, one large and distant.  
+*Evidence:* In the Push-Back Test, the same motor should coast for a long time with its wires apart and stop quickly with them joined. The only change is a closed loop that lets current flow, and the fingers on the shaft feel it.
 
-- *who am i:* Each time you flick a switch, you push a little on machines you have never seen. You are joined by wires to a river, a coal seam, a wind farm. What you call your own lamp is a small part of a shared effort.
-- *what is life:* A living being also takes from the world and gives back, and each exchange has a cost. A leaf takes light and makes sugar. A body takes food and makes motion. Life is a chain of such exchanges, the way a grid is.
-- *what is this world:* Every change in the world is answered by a push-back, from a coil to a tide to a crowd. The world is a place where nothing moves for free, and where each move has an effect on something else.
+- *who am i:* Each time you press a switch, you lean a little on machines you have never seen. Wires join you to a river, a coal seam and a wind. So part of what you do each day happens far from your body. Knowing this, you can ask how far 'I' really reaches.
+- *what is life:* A generator can only pass on what it is given. A living body is like that too. A leaf passes on the Sun's energy as sugar, and your muscles pass on the sugar's energy as movement. Life makes no energy. Life hands energy on, and every handing-on is felt by a giver.
+- *what is this world:* Sunshine lifts sea water into clouds. Rain fills a river. The river turns a shaft, and the shaft lights a lamp. This lesson followed one unbroken chain with no free step in it. The world is joined in this way, each change paid for by another.
 
-A generator cannot give without a cost to the hand that turns it. A grid cannot light one lamp without some shaft feeling the load. The more the lesson is followed, the less the lamp looks separate from the turbine. This is a plain finding about wires and shafts, and it points somewhere. If every act has an effect on something else, then separateness is a way of speaking, and the connection is the fact. One view holds that consciousness is the ground in which the lamp, the shaft and the one who switches all arise. On that view the connection is real at the deepest level. Many scientists do not accept this last step, and their view is given below.
+A generator cannot give a current without the hand that turns it feeling the cost. A grid cannot light one lamp without some shaft feeling the load. The further the lesson followed the wire, the harder it became to say where the lamp ends and the turbine begins. That is a plain finding about wires and shafts. It also points somewhere. One view holds that this joined-up world arises in one ground, consciousness. On that view the lamp, the shaft and the one who presses the switch are not finally separate. Many scientists do not take that last step, and their view is given below.
 
-- **Tattvartha Sutra 5.21, a Jain text, a line often read as 'living beings help one another':** Jain teachers say that living beings are linked by mutual support, and that none lives for itself alone. (The lesson found that no switch is private, since each one is felt in a shaft far away. The text speaks of living beings, and the lesson speaks of machines. Both point to a world where every one leans on others.)
-- **Tao Te Ching, chapter 42, China:** The text says that the many things carry the dark and embrace the light, and that a balance of the two makes them harmonious. (Lenz's law is a balance. Every push is met by an equal and opposite resistance, and the generator gives out what is put in.)
-- **Bhagavad Gita, chapter 3, the verses on the wheel set in motion, read as a teaching of mutual giving:** The text describes a turning wheel in which each gives and receives. It teaches that one who takes and does not give is out of step with it. (The generator and the grid are a turning wheel in which every part gives and takes, and the frequency shows how well they keep step. The text is a teaching about duty, and the lesson takes from it only the picture of a shared wheel.)
-- Science (settled): A current made by induction always opposes the change that makes it, and a generator's electrical energy comes from the work done on its shaft.
-- Science (debated): Noether's theorem links the keeping of energy to the laws of nature being the same at every time. Whether this holds on the scale of the whole universe is debated.
-- Other view, Engineers and physicists who prefer a plain account: A grid is a set of wires and machines linked by physical laws, and no deeper unity needs to be added. To say 'one happening' is only a way of speaking about the same laws acting everywhere.
-- Practice, Feel the Switch (3 min): Stand beside a light switch. Before you press it, say aloud where the power comes from, as far as you know it. Press it. Say what you think has just happened in a wire, and in a machine somewhere. Press it again to turn the light off, and notice that something far away has just eased a little.
+- **Tattvartha Sutra, chapter 5, a Jain text by Umasvati, in a line often read as 'living beings support one another':** Jain teachers say that every living being depends on others and gives to others. None lives by itself alone. (The lesson found that no switch is private, because each is felt on a shaft far away. The text speaks of living beings and the lesson of machines. Both describe a world in which every part leans on others.)
+- **Tao Te Ching, chapter 42 (China):** The text says that all things carry the dark and hold the light, and reach harmony by blending the two. (Lenz's law is a balance of this kind. Every change in the field is met by a current that opposes it, and what the generator gives equals what is put in.)
+- **Bhagavad Gita, chapter 3, the passage on the turning wheel:** The text describes a wheel of giving and receiving, in which rain, food, living beings and action each depend on the next. One who only takes does not keep the wheel turning. (The story's chain of sun, rain, river, shaft and lamp is a wheel of this kind. The text is teaching about duty. The lesson borrows only its picture of a shared wheel.)
+- Science (settled): An induced current always opposes the change that makes it. A generator's electrical energy equals the work done in turning it, less a little lost as heat.
+- Science (debated): Noether's theorem ties the conservation of energy to the laws of nature being the same at every time. Whether energy is conserved for the universe as a whole is debated.
+- Other view, Engineers and physicists who prefer the plain account: A grid is wires and machines obeying the same physical laws. Calling the lamp and the turbine 'one happening' adds nothing to the measurements. On this view the connection is real and it is only physical.
+- Practice, Feel the Switch (3 min): Stand beside a light switch with the light off. Before you press it, say aloud where you think the power comes from, as far back as you can follow it. Now press the switch. Say what has just changed in the wire, and on a shaft far away. Press the switch again to turn the light off. Take one slow breath and notice that something far away has just eased a little.
 - Ask: If every switch changes the load on a far-off shaft, whose lamp is it?
-- Ask: Where does the grid stop and the home begin?
+- Ask: Where does the grid stop and your home begin?
 - Ask: What else in your day is joined to something far away in this way?
 
 ## Deep and big questions
-- *deep:* You spin a toy motor and feel it push back when its wires are joined. You have not touched a battery or a switch. Where did the push-back come from, and where does the energy you spend go? (hint: Follow the energy from your finger, through the loop of wire, and ask what is warmed or lit at the end.)
-- *deep:* If you could make a coil that resisted nothing, what would it do to the magnet, and why could it never be built? (hint: Think about what would happen to a magnet that gets pulled in and is never slowed.)
-- *big:* A lamp lit in your home is felt as a tiny extra push on a turbine hundreds of kilometres away. Is that lamp a separate thing from the turbine, or are they parts of one machine? (hint: Think about the wires, the shafts and the frequency, and where one thing ends and the other begins.)
-- *deep:* A magnet moving past a coil, and a coil moving past a magnet, give the same current but two different explanations. Does it matter if our best explanations come in two when nature gives one result? (hint: Ask what Einstein decided when he found two explanations for one measurement.)
-- *big:* India makes a great deal of electricity from coal, and also has dams, wind farms and solar. Who should decide which to build, and how should the cost to rivers, forests and the people who live there be counted? (hint: Think about who gains, who loses, and who is asked, and about costs that do not appear on a bill.)
-- *big:* Faraday and Henry both found induction, and Faraday is remembered more. Why does one person get the credit when two do the work, and who else is missing from the story? (hint: Think about who published first, who was already known, and who taught them.)
-- *deep:* Noether showed that energy is kept because the laws of nature do not change with time. How could we ever check that the laws were the same a billion years ago? (hint: Think about light from distant stars that left them long ago, and what they tell us about old physics.)
-- *deep:* A generator is very good at its job, and a steam plant is much less so. Is the waste in the steam plant a fault of the engineers, or a rule of the world? (hint: Think about why heat must flow from hot to cold to do work, and where the cold side comes from.)
+- *deep:* You flicked a motor and it stopped itself, with a current that your own flick had made. Where did the energy of your flick go? (hint: Follow it from your finger to the shaft, to the loop of wire. Touch the wire after many flicks.)
+- *deep:* A magnet at rest inside a coil gives nothing. The same magnet moving gives a current. The magnet has not changed. So what is the current made from? (hint: Ask what is different about the moving case, and who is supplying it.)
+- *big:* A lamp lit in your room is felt as a tiny extra load on a turbine hundreds of kilometres away. Are the lamp and the turbine two things, or parts of one machine? (hint: Think about where you would draw the line between them, and what crosses it.)
+- *deep:* Before 1905, physicists had two explanations for one meter reading. Does it matter if our explanations come in twos when nature gives one result? (hint: Ask what Einstein gained by refusing to accept two.)
+- *big:* India makes most of its electricity from coal, and also has dams, wind farms, nuclear stations and solar parks. Who should decide what to build next, and how should the costs to rivers, forests and the people living there be counted? (hint: List who gains and who loses from each choice, and who is asked.)
+- *big:* Faraday is remembered more than Henry, and both more than Jane Marcet. What should count as taking part in a discovery? (hint: Think about who published, who saw it, and who taught the one who saw it.)
+- *deep:* Noether showed that energy is kept if the laws of nature never change with time. How could anyone check that the laws were the same a hundred crore years ago? (hint: Light from far galaxies set out long ago. What could it carry with it?)
+- *deep:* Of every hundred units, a generator wastes 2. A steam station wastes about 65. Is the steam station's waste a failure of engineering, or a rule of the world? (hint: Ask what heat must do in order to turn a turbine, and where it must go afterwards.)
+- *big:* Physicists can count energy to many decimal places and cannot say what it is. Can you truly understand something you can only count? (hint: Think of something you can count and something you can count on. Are they the same?)
 
 ## Story: The Number on the Wall
-*A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched closely and is held close to 50 hertz, a lit festival evening raises demand sharply, and Shivanasamudra had one of the first hydroelectric stations in Asia in 1902.*
+*A made-up story set in a state power control room and at Shivanasamudra, near Mysuru. The people are imagined. What is real: the grid's frequency is watched all the time and held close to 50 hertz, a festival evening raises demand sharply, and the Shivanasamudra station opened in 1902 and sent power to the Kolar Gold Fields.*
 
-On the evening of Deepavali, Kaveri, who was nine, stood in a room with no windows. Her aunt Padma, a shift engineer, had said she could come for half an hour if she stayed behind the yellow line. A long wall of screens glowed in the dim room, and in the middle was a single red number: 50.01.
+On the evening of Deepavali, Kaveri, who was ten, stood in a room with no windows. Her aunt Padma was the shift engineer in charge that night. Kaveri could stay for half an hour if she kept behind the yellow line.
 
-'That is the whole country, in one number,' whispered Padma. 'We call it the frequency. It is how fast every generator in the grid is turning, all together.'
+One long wall was covered in screens. In the middle, in red, was a single number: 50.01.
 
-'All together?' said Kaveri. 'Even the ones far away?'
+'That is the whole country in one number,' Padma said quietly. 'It is how many times a second every generator on the grid goes round. All of them together.'
 
-'Even them. They are all joined by the wires, so they have to turn in step. If one tried to turn faster, the wires would drag it back.'
+'Even the ones far away?'
 
-Outside, it was getting dark. Across the state, people were lighting lamps and switching on strings of lights, and televisions and kitchen mixers. The number on the wall dipped to 50.00, then 49.98. A man at a desk spoke into a phone. A line of figures on the left screen began to climb. 'A station has been asked for more,' said Padma.
+'Even those. They are joined by the wires, so they turn in step. If one tried to run ahead, the others would hold it back.'
 
-'Why did the number go down?' asked Kaveri.
+Outside, it was getting dark. Across the state, people were lighting strings of lamps and switching on televisions and mixers. The number changed. 50.00. Then 49.98. Then 49.96.
 
-Padma smiled. 'You tell me. You flicked your toy motor last week.'
+A man at a desk spoke into a telephone. On a side screen, a row of figures began to climb.
 
-Kaveri thought. She remembered how the shaft had spun easily when the wires were apart, and how it had stopped with a whump when she joined them. 'When you add a load, the turning gets harder,' she said slowly. 'The push-back.'
+'Why is it falling?' Kaveri whispered.
 
-'Each lamp in the city adds a tiny push-back,' said Padma. 'It lands on a shaft somewhere. The shafts all share it. When enough lamps come on in the same few minutes, all the shafts slow a little, and the number falls. We open the steam or the water, the shafts speed up again, and the number goes back.'
+'You tell me,' said Padma. 'What did your toy motor do last week?'
 
-'So the number is the push-back of the whole city.'
+Kaveri thought. With the wires apart, the shaft had spun and spun. With the wires joined, it had stopped as if a thumb had pressed on it. 'When current flows, the turning gets harder,' she said. 'It pushes back.'
 
-'Of the whole country,' said Padma. 'You could say the grid is one great machine, and every switch is a finger on its shaft.'
+'Every lamp that comes on lets a little more current flow,' said Padma. 'So every lamp adds a little push-back. It lands on the shafts, and they share it. When lakhs of lamps come on in the same few minutes, all the shafts slow a tiny bit. That is the number falling.'
 
-Kaveri watched the number climb to 49.99 and then 50.00. She felt strangely small, and strangely large.
+'And the man on the telephone?'
 
-On Sunday they drove to Shivanasamudra, where the Kaveri river falls over two great ledges into a gorge. Beside the road stood an old stone building with tall windows, which had once held the generators. Padma showed her the date on a brass plate. It said 1902. 'Power from this fall was sent more than a hundred kilometres to the Kolar Gold Fields,' she said. 'It was one of the first stations of its kind in Asia.'
+'He has asked a station at a dam to open its gates wider. More water, more push on the turbine. Watch.'
 
-'And it worked the same way?' asked Kaveri.
+49.97. 49.99. 50.00.
 
-'The same rule,' said Padma. 'Water turns a wheel, the wheel turns a magnet inside coils, and the push-back is what carries the energy from the water to the wire. The rule was found by people who were curious about a needle and a coil. Faraday, a bookbinder's apprentice. Henry, a teacher. Lenz, who gave us the law of push-back. And Jane Marcet, who wrote the book that lit Faraday's curiosity.'
+'So the number is the push-back of the whole city,' said Kaveri.
 
-A man selling roasted corn nearby overheard them. 'Electricity is made here,' he said, pleased. 'Every child in Karnataka knows that.'
+'Of the whole country. One enormous machine, and every switch is a finger on its shaft.'
 
-'Made, or moved?' said Padma kindly. 'I used to say made. But the energy was in the falling water, and the wire carries it on. It changes shape on the way. Nothing is made from nothing.'
+Kaveri watched the red number hold steady. She thought of her own finger on the light switch at home. She had never thought it reached anywhere.
 
-The man laughed and offered Kaveri a cob. She thought of her motor. The energy came from her finger, and she could feel it going. She thought of the wall, and the number, and the water falling. A lamp in her house, a shaft in a hall far off, a river, a finger.
+On Sunday they drove to Shivanasamudra, where the river Kaveri drops over two great ledges into a gorge. Below the falls stood an old stone building with tall windows.
 
-She tore the cob in half and gave one half to her aunt. 'It is all one thing,' she said. 'Different sizes.'
+'1902,' said Padma, pointing to the date. 'Power from this water went about 140 kilometres to the Kolar Gold Fields. It was one of the first stations of its kind in Asia.'
 
-'Or one thing in different places,' said Padma. 'There are people who would say that, and others who would say it is only wires.'
+'Did it work the same way?'
 
-Kaveri looked at the white water falling. 'I think I will find out which,' she said.
+'The same rule. The water turns a wheel. The wheel turns a magnet inside coils. The current pushes back on the wheel, and the water has to keep pushing. That is how the energy gets from the river into the wire.'
 
-**For the parent:** The push-back she felt in a toy motor, the number on the wall and the water falling over the ledge are one story of energy changing shape. Each lamp adds a small load to a shaft far away.
+A man selling roasted corn had been listening. 'Electricity is made here,' he said proudly. 'Made from water.'
 
-- Ask: If every lamp is a finger on a distant shaft, who is turning whom?
-- Ask: What would the number on the wall tell you about a country where everyone switched off at once?
+'I used to say made,' Padma said. 'Now I say passed on. The energy was in the falling water. Before that it was in the rain, and before that in the sunshine that lifted the water up from the sea. The generator does not make it. The generator hands it over.'
+
+The man thought about that. 'My grandmother said the river gives light,' he said. 'She would pour a little water back before she filled her pot. To return something.'
+
+'Maybe she and I are saying the same thing,' said Padma. 'Maybe not. I can only tell you what the meters say. Nothing comes out that did not go in.'
+
+He handed Kaveri a cob. She held it and looked at the white water. Sun, sea, rain, river, wheel, magnet, wire, lamp. Her finger on a switch in Mysuru was somewhere on that line.
+
+'When I switch on my lamp tonight,' she said, 'the river has to push a little harder.'
+
+'A very little,' said Padma.
+
+'But not nothing,' said Kaveri. She broke the cob in two and gave her aunt half. 'So where does the machine stop? At the wall of our house? At the switch? At my finger?'
+
+Padma did not answer. The water went on falling.
+
+**For the parent:** The push-back in a toy motor, the number on the control-room wall and the river falling at Shivanasamudra are one chain of energy being handed on. A lamp is never switched on in one place only.
+
+- Ask: If every lamp is a finger on a far-off shaft, where does the machine stop?
+- Ask: Padma said the generator does not make energy and only hands it over. Is there anything that does make energy?
+- Ask: The corn seller's grandmother returned a little water to the river. What do you think she understood?
 
 ## Games
 ### g1 · Hold the 50: a team card game about the grid (25 min)
 - **rules:** The marker on the strip is the frequency of the supply in hertz. It starts at 50. Boxes 49, 50 and 51 are the safe zone.; Shuffle the demand cards and the station cards into two face-down piles. Deal 3 station cards to each player. Players may talk but must not show their cards.; Each round, turn over the top demand card and move the marker as it says. Nothing is checked until every player has played. A 'down' card means demand is up and the shafts slow, so the frequency falls.; Then, in turn, each player plays exactly one station card from their hand, face up. The marker moves at once as the card says. Put each played card in a discard pile.; After everyone has played, check the marker. If it is outside boxes 49 to 51, take a blackout token. The marker does not go back to 50.; Everyone draws back up to 3 station cards. If the station pile runs out, shuffle the discard pile into a new station pile.; If, at the end of a round, the marker is at 47 or below, or at 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses.; If the team plays 8 rounds with fewer than 3 blackouts and no collapse, the team wins. For a harder game, lose at the second blackout.
 - **Printable cards: 16 demand cards:** Festival evening, lamps lit all over town: the marker moves down 3; A huge factory switches on all its machines: the marker moves down 3; Cricket final starts, all televisions on: the marker moves down 2; Hot afternoon, every fan and cooler running: the marker moves down 2; Evening meal, mixers and cookers on: the marker moves down 2; Hot night, air coolers on: the marker moves down 1; School exam week, lights on late: the marker moves down 1; Pumps start in the fields: the marker moves down 1; Cloudy, cool afternoon: the marker stays; Cool night, fans slow: the marker moves up 1; Rain begins, fewer pumps: the marker moves up 1; A holiday, offices closed: the marker moves up 1; Late night, most homes asleep: the marker moves up 2; Cool morning, lamps switched off: the marker moves up 2; Big rain, fans off all over town: the marker moves up 2; A large factory shuts down for the day: the marker moves up 3
-- **Printable cards: 22 station cards:** Idukki dam: gates opened wider: the marker moves up 2; Mettur dam: gates opened wider: the marker moves up 2; Kudankulam: extra output: the marker moves up 2; Shivanasamudra: another turbine started: the marker moves up 1; A steam station: more coal fed in: the marker moves up 1; Muppandal: the wind picks up: the marker moves up 1; Kudankulam: small rise in output: the marker moves up 1; A hydro station: one more gate: the marker moves up 1; A steam station: a boiler warms up: the marker moves up 1; A station holds steady: the marker stays; A station holds steady: the marker stays; A station holds steady: the marker stays; A station holds steady: the marker stays; Muppandal: the wind drops: the marker moves down 1; A steam station: coal supply slows: the marker moves down 1; A dam: gates partly closed to save water: the marker moves down 1; A solar farm at dusk loses its sun: the marker moves down 1; A station: a turbine is stopped for repair: the marker moves down 1; A station: one boiler trips off: the marker moves down 1; A big station: sudden loss of a unit: the marker moves down 2; A big dam: gates closed after rain: the marker moves down 2; A big plant: the whole unit trips off: the marker moves down 2
+- **Printable cards: 22 station cards:** Idukki dam: gates opened wider: the marker moves up 2; Mettur dam: gates opened wider: the marker moves up 2; Kudankulam: extra output: the marker moves up 2; Shivanasamudra: another turbine started: the marker moves up 1; A steam station: more coal fed in: the marker moves up 1; Muppandal: the wind picks up: the marker moves up 1; Kudankulam: small rise in output: the marker moves up 1; A hydro station: one more gate: the marker moves up 1; A steam station: a boiler heats up: the marker moves up 1; A station holds steady: the marker stays; A station holds steady: the marker stays; A station holds steady: the marker stays; A station holds steady: the marker stays; Muppandal: the wind drops: the marker moves down 1; A steam station: coal supply slows: the marker moves down 1; A dam: gates partly closed to save water: the marker moves down 1; A solar farm at dusk loses its sun: the marker moves down 1; A station: a turbine is stopped for repair: the marker moves down 1; A station: one boiler trips off: the marker moves down 1; A big station: sudden loss of a unit: the marker moves down 2; A big dam: gates closed after rain: the marker moves down 2; A big plant: the whole unit trips off: the marker moves down 2
 - **Printable sheet: The frequency strip and 3 blackout tokens:** Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. If the marker passes the end of the strip during a round, write its number beside the strip. Make 3 paper tokens and write 'blackout' on each.
 - **g1s1 (5 min)**  
   *Parent does:* Draw the strip, make the tokens and cut out the cards. Read the rules together. Put the coin on 50.  
   *Parent says:* The marker shows the frequency. When more lamps come on, every generator's shaft meets more push-back and slows a little. What happens to the frequency then?  
   *Child mode:* Draw the strip. Make the tokens. Cut out the cards. Put the coin on 50.
-  - Note: With 4 players the game is easier. With 2 players it is a real challenge. The harder rule makes it hard for all.
+  - Note: Computer play of 40,000 games for each number of players gives the wins below. The team played each card to bring the marker as near to 50 as it could. With 2 players the team wins about 67 of every hundred games. With 3 players it wins about 90, and with 4 about 97. With the harder rule, losing at the second blackout, the wins fall to about 59, 83 and 91. Your games will differ.
 - **g1s2 (18 min)**  
   *Parent does:* Play 8 rounds. Turn over a demand card, move the marker, and then each player plays one station card in turn. Check the marker at the end of each round and take a blackout token if it is outside the safe zone.  
   *Parent says:* Which card should go first, the big one or the small one? What if you play a card that overshoots?  
@@ -481,8 +563,8 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 
 ## Worksheets
 ### Push and push-back (core) (core, 15 questions)
-1. (truefalse) A strong magnet is taped to the table beside a coil. It makes a steady push in the coil.  
-   **Answer:** False. *Why:* False. The push appears only while the flux through the coil is changing. A magnet that stays put changes nothing.
+1. (fill) A current can flow only round a complete ____.  
+   **Answer:** ['loop', 'circuit', 'ring']. *Why:* Break the loop anywhere and the flow stops everywhere at once. A cell pushes the charge round, but only a closed loop lets it flow.
 2. (fill) A loop gets the most flux when it faces the field squarely, and none when it is ____ to the field.  
    **Answer:** ['edge-on', 'edge on']. *Why:* Rain through a window is the picture: facing the rain lets in the most, and turning the window edge-on lets in none.
 3. (match) Match each word to what it means.  
@@ -589,50 +671,51 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 - **Power Stations & The National Grid** (FuseSchool, 4 min) id `A4E35Akk7kM`: To see how big generators in power stations make the electricity that reaches our homes. *Check:* 
 
 ## Quiz
-1. (mcq) A strong magnet is held still inside a coil. What push does the coil make?  
-   Options: A small steady push / A big push, because the magnet is strong / None, because the flux is not changing  
-   **Answer:** None, because the flux is not changing. *Why:* A push appears only while the flux changes. A still magnet changes nothing, however strong it is.
-2. (mcq) Which of these does NOT change the flux through a loop?  
-   Options: Holding both still / Turning the loop in the field / Moving the magnet nearer  
-   **Answer:** Holding both still. *Why:* Flux changes when the field, the area or the tilt changes. Holding everything still changes none of them.
-3. (mcq) A magnet is pushed into a coil five times faster than before. How does the push change?  
-   Options: It is about the same / It is about five times bigger / It is about five times smaller  
-   **Answer:** It is about five times bigger. *Why:* The same change in flux in one-fifth of the time makes a push five times bigger.
-4. (mcq) Coil A has 50 turns and coil B has 200. The same magnet moves the same way. How do their pushes compare?  
-   Options: A gives 4 times the push of B / B gives the same push as A / B gives 4 times the push of A  
-   **Answer:** B gives 4 times the push of A. *Why:* Each turn adds its own push, so 4 times the turns gives 4 times the push.
-5. (mcq) The north end of a magnet is pushed towards a coil. What happens to the coil's near face?  
-   Options: It becomes a south pole and pulls the magnet in / It becomes a north pole and pushes the magnet away / It has no pole  
-   **Answer:** It becomes a north pole and pushes the magnet away. *Why:* By Lenz's law the coil opposes the change. A north pole facing a north pole pushes the magnet back.
-6. (mcq) What would go wrong if an induced current helped the change that made it?  
-   Options: The magnet would speed up and make still more current, from nothing / The coil would get cold / The magnet would stop  
-   **Answer:** The magnet would speed up and make still more current, from nothing. *Why:* A help would grow and grow with nobody pushing, which would make energy from nothing. This has never been seen.
-7. (mcq) Rina spins a toy motor with its wires joined, and the shaft stops quickly. What stopped it?  
-   Options: The wires made the shaft heavier / The wires touched the air / A current in the loop makes a field that pushes back  
-   **Answer:** A current in the loop makes a field that pushes back. *Why:* The spinning shaft makes a current, and the current makes a push-back on the shaft. Nothing touched the shaft.
-8. (mcq) Why does a hand-crank torch feel harder to crank when the lamp is brighter?  
-   Options: The lamp takes more current, so there is more push-back / The crank gets heavier / The air pushes harder  
-   **Answer:** The lamp takes more current, so there is more push-back. *Why:* A bigger load draws more current. More current gives more push-back to work against.
-9. (mcq) A two-pole generator turns 25 times each second. How many cycles each second does it make?  
-   Options: 12 / 25 / 50  
-   **Answer:** 25. *Why:* A two-pole generator makes one cycle for each turn, so 25 turns make 25 cycles.
-10. (mcq) Why is electricity sent a long way at very high voltage?  
-   Options: It travels faster / The wires get lighter / For the same power, the current is smaller and far less heat is lost  
-   **Answer:** For the same power, the current is smaller and far less heat is lost. *Why:* Power is voltage times current. A higher voltage needs less current, and the heat lost depends on the square of the current.
-11. (mcq) The voltage on a line is raised 10 times for the same power. The heat lost in the wire becomes about what?  
-   Options: One hundredth / 10 times as much / The same  
-   **Answer:** One hundredth. *Why:* The current falls to one-tenth, and the heat depends on the square of the current, which is one hundredth.
-12. (mcq) A million lamps come on at once, and no station raises its output. What happens to the grid's frequency?  
-   Options: It does not change / It falls a little / It rises a little  
-   **Answer:** It falls a little. *Why:* The extra current makes more push-back on every generator, so all the shafts slow a little.
+1. (mcq) Tara joins a cell, a bulb and two wires in a ring and the bulb lights. She lifts one wire off the cell. What happens?  
+   Options: The bulb brightens, because more charge is free / The bulb stays lit, because the cell has already pushed charge in / The bulb goes out, because the loop is broken / The bulb goes out, because the cell is empty  
+   **Answer:** The bulb goes out, because the loop is broken. *Why:* A current flows only round a complete loop. Break the ring anywhere and the flow stops everywhere at once.
+2. (mcq) Which of these makes a current in a coil with no cell in it?  
+   Options: A magnet being moved in and out of the coil / A strong magnet resting next to the coil / A strong magnet resting inside the coil / A coil resting in the dark  
+   **Answer:** A magnet being moved in and out of the coil. *Why:* A current appears only while the magnetic field through the coil is changing. A magnet that stays still changes nothing, however strong it is.
+3. (mcq) A magnet is moved into coil A, and then into coil B, which has 3 times as many turns. The speed is the same. How do the voltages compare?  
+   Options: B gives one third of A's voltage / They give equal voltages / B gives 9 times A's voltage / B gives 3 times A's voltage  
+   **Answer:** B gives 3 times A's voltage. *Why:* Each turn gets its own push and the pushes add up. Three times the turns gives three times the voltage.
+4. (mcq) A south pole is pushed towards a coil with joined ends. Which pole does the coil show to it?  
+   Options: North, so the two attract / South, so the two repel / No pole at all / Whichever pole is nearer  
+   **Answer:** South, so the two repel. *Why:* By Lenz's law the coil pushes against the change. Two south poles repel, so the coil pushes the magnet back.
+5. (mcq) Imran turns a toy motor by hand. With its wires apart it spins freely. With the wires joined it feels stiff. Why?  
+   Options: Joined wires make the shaft heavier / Joined wires cool the motor / The wires rub on the shaft / A current can flow, and it pushes back against his turning  
+   **Answer:** A current can flow, and it pushes back against his turning. *Why:* The turning shaft makes a current in the joined loop, and by Lenz's law the current resists the turning. With the wires apart no current can flow.
+6. (mcq) A girl cranks a torch and the lamp glows. Where does the energy of the light come from?  
+   Options: From the torch case / From the work of her arm against the push-back / From a magnet that gives energy for ever / From nowhere  
+   **Answer:** From the work of her arm against the push-back. *Why:* Energy is never made from nothing. Her arm pushes against the push-back, and that work comes out as electricity and then light.
+7. (mcq) Why does a power-station generator spin an electromagnet inside fixed coils?  
+   Options: The huge current need not cross a sliding contact, and the strength can be set / It makes more energy that way / Fixed magnets cannot be made / The coils would melt if they turned  
+   **Answer:** The huge current need not cross a sliding contact, and the strength can be set. *Why:* The large current stays in the fixed coils. The spinning electromagnet's own small current can be changed to hold the voltage steady.
+8. (mcq) A water-driven generator has 20 poles, and a steam generator has 2. Why can the first turn much more slowly?  
+   Options: Water is heavier than steam / It makes fewer cycles each second / Each turn gives many cycles, so fewer turns are needed / Slow turning gives more voltage  
+   **Answer:** Each turn gives many cycles, so fewer turns are needed. *Why:* Each pair of poles gives one cycle in a turn. With 10 pairs the rotor needs only 5 turns a second to make 50 cycles.
+9. (mcq) A town far from a dam gets its power at 400,000 volts, not 4,000. What does this save?  
+   Options: Some metal in the generator / Much of the heat that the wires would waste / The need for any transformer / The time the power takes to arrive  
+   **Answer:** Much of the heat that the wires would waste. *Why:* For the same power a higher voltage needs a smaller current. The heat lost grows with the square of the current, so it falls a great deal.
+10. (mcq) A transformer's second coil has 10 times the turns of its first. A steady 1.5 volt cell is joined to the first. What does the second coil give?  
+   Options: 15 volts, steadily / 0.15 volts, steadily / 1.5 volts, steadily / Nothing, because a steady current makes no change in the field  
+   **Answer:** Nothing, because a steady current makes no change in the field. *Why:* A transformer needs a changing current. A steady cell makes a steady field in the core, so no voltage is induced in the second coil.
+11. (mcq) Everyone in a state switches on a lamp at the same moment. What do the shafts of the generators feel?  
+   Options: A little more push-back, shared by all of them / Nothing at all / Less push-back / Push-back only in the nearest one  
+   **Answer:** A little more push-back, shared by all of them. *Why:* Each lamp draws a little current, and every generator on the grid shares the extra push-back. The shafts slow a little together.
+12. (mcq) Why do grid operators watch the frequency all the time?  
+   Options: It shows the time of day / It shows the voltage in each home / It shows whether supply and demand are in balance / It shows the speed of the wind  
+   **Answer:** It shows whether supply and demand are in balance. *Why:* If demand outruns supply the shafts slow and the frequency falls below 50. If supply outruns demand it rises. Operators ask stations to adjust.
 
 ## Applications
 - Hand-crank torches and radios and bicycle dynamo lamps are small generators turned by a person. The push-back that you feel is the price of the light.
-- Water turns generators at Mettur in Tamil Nadu, Idukki in Kerala and many other dams. A hydro station has no heat engine, so it can waste less than a steam station.
+- Water turns generators at Mettur in Tamil Nadu, Idukki in Kerala and many other dams. A hydro station has no boiler, so it can waste less than a steam station.
 - Wind turbines in rows at Muppandal, in Kanyakumari district, turn generators directly. Their output rises and falls with the wind, and the grid has to make up the difference.
 - The grey transformer on a street pole lowers the voltage from the lines to the 230 volts of a home. The lines run at hundreds of thousands of volts to save power in the wires.
 - Wireless phone chargers and tap cards for buses and metros use a coil in the sender and a coil in the receiver. The changing field of one makes a push in the other.
 - Trains and amusement rides that brake with magnets use eddy currents, so no part rubs. Some electric locomotives turn their motors into generators when they brake and send power back to the line.
+- An induction cooktop makes a quickly changing field under its glass, and the metal base of a steel pot heats by eddy currents. A grown-up uses it, because it runs on the wall socket.
 
 ## Spotted around us
 - Look at the arms of a pylon in the countryside. Count the wires on one arm and notice that they come in threes.
@@ -642,10 +725,11 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 - Hold a phone on a wireless charger a little off centre. Notice that it charges slower, because less of the field passes through its coil.
 
 ## Open questions
-- **Is energy truly kept in the whole universe, or only in each small region we can measure?** Noether's theorem ties the keeping of energy to the laws being the same at all times. In an expanding universe, some physicists say, there is no single agreed way to count the total.
-- **Is a magnetic field a real thing in space, or only a way of working out forces?** The field gives exact answers for every induction test. Whether it is something that exists, and what it is made of, is not settled.
-- **How should a country balance coal, dams, wind and sun, as demand grows?** Each choice has costs and gains for air, rivers, land and people, and people weigh them differently. Science can give numbers, and the weighing is for everyone.
-- **Can a grid with mostly sun and wind, which have no big spinning shafts, hold its frequency steady?** Large spinning machines give the grid a kind of inertia, and solar panels do not. Engineers are testing batteries, controls and other fixes, and the best mix is not yet known.
+- **Is energy conserved for the universe as a whole, or only in each region we can measure?** Noether's theorem needs laws that are the same at all times. In an expanding universe, physicists do not agree on how to add up the total energy, or whether the total means anything.
+- **What is energy?** Physics gives exact rules for counting energy and for how it passes from one form to another. It gives no account of what the thing being counted is.
+- **Is a magnetic field a real thing in empty space, or a way of working out forces between charges?** The field gives exact answers in every induction test, and it carries energy across gaps. What a field is made of, if anything, is not settled.
+- **Can a grid run mostly on sun and wind keep its frequency steady?** Heavy spinning generators steady the grid by themselves. Solar panels do not. Batteries and new electronics are being tried in several countries, and the best mix for a grid as large as India's is not yet known.
+- **How should a country weigh coal, dams, nuclear power, wind and sun against each other?** Each has different costs for air, rivers, land, living beings and people. Science can measure the costs. How to weigh one against another is a question for everyone, and people answer it differently.
 
 ## Questions to ask kids
 - You joined the wires of a toy motor and it stopped sooner. What did you feel in your fingers, and why do you think it was there?
@@ -655,6 +739,7 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 - If the lamps of a whole town come on at once, what do you think happens in the power station?
 - What do you think would happen if two toy motors were joined and both were spun by hand?
 - Which is more important for a big push: a faster magnet or more turns of wire? How would you test it?
+- Faraday's start came from a book by Jane Marcet. Who has helped you learn something, even if their name is not on it?
 
 ## Jokes
 - Why did the electrician bring a ladder to the power station? *She had heard that the voltage was high.*
@@ -712,3 +797,8 @@ The Pull You Cannot See (sci.magnets.L5): Topic-level song
 - Power Grid Corporation of India, pages on the Raigarh to Pugalur direct-current link
 - Karnataka Power Corporation, history of the Shivanasamudra station of 1902
 - Jane Marcet, 'Conversations on Chemistry', and Faraday's own account of reading it
+- H. von Helmholtz, 'Über die Erhaltung der Kraft' (1847).
+- Report of the Enquiry Committee on Grid Disturbance in Northern Region on 30th July 2012 and in Northern, Eastern and North-Eastern Region on 31st July 2012, Ministry of Power, Government of India (August 2012).
+- Indian Electricity Grid Code, frequency band 49.90 to 50.05 hertz (Central Electricity Regulatory Commission).
+- NASA, Tethered Satellite System reflight (TSS-1R), 1996, mission results.
+- R. P. Feynman, The Feynman Lectures on Physics, volume 1, chapter 4 (1963).

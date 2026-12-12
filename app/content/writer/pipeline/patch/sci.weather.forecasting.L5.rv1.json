@@ -1,0 +1,75 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "What humidity is and how it is measured are agreed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "Signs in the sea and wind, learned over generations at one place, warn of a rough day a few hours ahead. Some scientists who have worked with these communities report that many of their signs are sound."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Many panchangams, the yearly almanacs, print a rain forecast for the year. Weather offices do not use them, because nobody has shown by keeping score that they beat chance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Anna Mani, a physicist from Kerala, joined India's weather office in 1948 CE. Her team settled the designs of nearly a hundred kinds of weather instrument and began making them, so that India could make its own."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The word chaos sounds like 'anything can happen'. In science it means something narrower. The air follows its rules exactly. The same start would always give the same weather. The trouble is only that the start is never known exactly, and the error grows. Errors also grow at different speeds for weather of different sizes. A single thunderstorm lasts an hour or two, and its place can be forecast only a few hours ahead. A cyclone lasts for days, and its path can be forecast about a week ahead. The pattern of a whole season changes slowly, and its average can be forecast for months. So 'how far ahead can we see?' depends on the size of the thing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A forecast kept inside a computer protects nobody. So weather offices turn forecasts into warnings in plain words and colours. Green means no warning. Yellow means watch the weather. Orange means get ready. Red means act now, as your district officials say. For the next few hours, forecasters use radar and satellite pictures directly. This is called nowcasting, and it warns of thunderstorms and lightning. For a cyclone, the warning comes days ahead, and whole districts act together. In 2019 CE, Cyclone Fani was forecast days before it crossed the Odisha coast. More than a million people moved to shelters. In 1999 CE a super cyclone had struck the same coast with far less warning, and about 10,000 people died. When Fani came, about 64 died in Odisha."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Lorenz estimated that day-to-day weather cannot be forecast beyond about two weeks. Many forecasters accept that as a rough wall. Today's models are useful for about 7 to 10 days. For forty years the forecasts have gained about one day in every ten years, so there is still room before the wall. Some researchers think the wall can be pushed for some kinds of weather. They point to slow, wide patterns in the tropics. The monsoon has wet spells and dry spells, called active and break spells, and these can be forecast some weeks ahead. Others answer that this is an average over a wide area. For one town on one day, they say, the wall stays."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "When almanac forecasts are written down beforehand and scored against measured weather, they have not been shown to do better than chance for daily weather. Weather offices do not use them."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Researchers have worked with fishing communities in Tamil Nadu and Kerala. Some report that the reading of wind, swell and sea colour gives sound warnings for the next few hours at that shore. Such knowledge is local and short-range, and it fills a gap the 10-kilometre boxes leave."
+  },
+  {
+   "op": "set",
+   "path": "terms.10.example",
+   "value": "Weather offices do not use a panchangam's rain forecast, because nobody has shown, by keeping score, that it beats chance."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "By about 1890 CE people knew that the air gets colder as you climb a mountain. Most thought it went on getting colder all the way up. That fitted every hill anyone had climbed. Nobody could test it higher, because people who went up in balloons fainted from the thin, freezing air, and some died. Around 1900 CE Léon Teisserenc de Bort in France and Richard Assmann in Germany tried something else. They sent up light balloons with a small recording instrument and no passenger. The balloons rose far higher than any person could, then burst. The instruments fell and were collected. Teisserenc de Bort sent up hundreds, and at first he suspected his own instruments. In 1902 CE both men reported the same result. Above about 11 kilometres over Europe, the air stops getting colder. In 1930 CE the Russian scientist Pavel Molchanov added a radio to the balloon, so the readings came down at once. In India, Anna Mani's team later began making weather instruments in India. In 1960 CE the first weather satellite looked down from above."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Small weather becomes unpredictable first and big patterns last. Does that make a cyclone more real than the raindrops inside it?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.ask.0.good.0",
+   "value": "Not many: a few boxes for a small district, a few dozen for a big one."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "A narrower bottle shows the 10 millilitres deeper than 2 millimetres. That is fine for reading, but the rain depth is still 2 millimetres, so convert back as in the next step."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "A walk ends where it began, so its displacement is zero. What does the arrow keep, and what does it lose?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "Two quarter turns of a book, one clockwise and one towards you, leave the cover facing the same way whichever turn comes first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A push along a handle has a forward part of 60 newtons and a downward part of 80. How big is the push?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.opts",
+   "value": [
+    "Speed 5 metres per second, and velocity 5 as well",
+    "Her average speed is zero",
+    "Speed 5 metres per second, and average velocity zero",
+    "Average velocity 5 metres per second only"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "The scale is 1 centimetre for 3 newtons. Pulls of 9 east and 12 north are drawn at a right angle. How long is the sum arrow?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.p",
+   "value": "A lamp hangs still from two ropes. Its weight and the two pulls are drawn tip to tail. What shape is it?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.p",
+   "value": "A seller pushes a cart with 100 newtons along a handle. The push has a forward part of 87 and a downward part of 50. Is she using three forces?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Draw a long flat line. From a point on it, draw four arrows slanting down below the line. Make each arrow 10 centimetres long, at 0, 30, 45 and 60 degrees."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Your numbers should be near 10 and 0, 8.7 and 5, 7.1 and 7.1, 5 and 8.7 centimetres. A small error is normal with a ruler. Each pair is called the components of that push."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment two equal bands pull a ring at a right angle, and a third band holds it still. You measure how far the third band stretches."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.ask.0.good",
+   "value": [
+    "A good answer says big. Each side holds up half the weight at a very slanting angle, so most of its pull is sideways."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Hang a cup with 100 millilitres of water, about 1 newton, from the middle of a thread between two heavy chairs 1 metre apart. Find a sag where the thread pulls on each chair with about 1 newton or less."
+  }
+ ]
+}
