@@ -10526,7 +10526,12 @@ function thingCover(i) {
   return `<span class="cover" style="--c:${col}">${i.img ? `<img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="cemo">${SHELFEMOJI[i.cat] || "✨"}</span>`}</span>`;
 }
 function shelfThing(i, use) {
-  const L = (use[i.id] || []).slice().sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
+  // everything DeepKids has on this thing, found with no web search: the lessons that list it and the lessons, streams, lens, games and questions that match its name
+  const seen = new Set(),
+    L = [...(use[i.id] || []), ...topicHits(i.name)]
+      .filter((u) => !seen.has(u.k) && seen.add(u.k))
+      .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
+    M = contentMatches(i.name),
     pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
   return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
@@ -10536,7 +10541,7 @@ function shelfThing(i, use) {
         : ""
     }</div>
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
-    <details class="thingl"><summary class="link pointer">Lessons that use it · ${L.length}</summary>${
+    <details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
       L.length
         ? L.slice(0, 8)
             .map(
@@ -10544,8 +10549,8 @@ function shelfThing(i, use) {
                 `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
             )
             .join("")
-        : `<p class="xs muted">None yet. When a lesson uses something like this, it shows here.</p>`
-    }</details></div>`;
+        : ""
+    }${contentRows(M)}${L.length + M.n ? "" : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`}</details></div>`;
 }
 // a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
@@ -10583,7 +10588,7 @@ async function invFindPicture(id) {
       const w = await window.DK_PLATFORM.lookup(
         `${spaced} ${i.cat === "game" ? "game" : i.cat === "book" ? "book" : ""}`,
       );
-      if (!w.none) about = `${w.snippet} (${w.site})`;
+      if (!w.none) about = `${w.snippet} (${w.site})`.replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&amp;/g, "&");
     } catch (e) {}
   }
   const j = find();
@@ -11419,7 +11424,6 @@ function viewLibrary() {
          ([k, n]) => `<button class="chip" aria-pressed="${cat === k}" data-act="invcat" data-c="${k}">${n}</button>`,
        )
        .join("")}</div><button class="btn self-start" data-act="invnew">Add</button></div>
-     ${matchAfter("inv")}
      ${inv.length ? `<div class="shelfgrid">${inv.map((i) => shelfThing(i, use)).join("")}</div>` : `<p class="note">Nothing added yet. Add the first thing above.</p>`}
      ${kw.size ? `<div class="card r-you tint"><span class="eyebrow">From your lesson prep</span><p class="sm">You gathered these for lessons. Add them to your home shelf?</p><div class="row">${[...kw].map((k) => `<button class="chip" data-act="invadd" data-n="${esc(k)}" data-c="equipment">${icon("plus")}${esc(k)}</button>`).join("")}</div></div>` : ""}
      <details class="card"><summary class="link pointer">Add a whole list at once</summary>${invCard()}</details></section>`;
@@ -11632,7 +11636,6 @@ Object.assign(ACT, {
     S.inv = [...(S.inv || []), { id, name: n, cat: CATS[ui.invCat] ? ui.invCat : "book" }];
     sfx("ok");
     toast("Added to the shelf");
-    ui.mq = { k: "inv", q: n };
     commit();
     clearIn("invName");
     invFindPicture(id);
