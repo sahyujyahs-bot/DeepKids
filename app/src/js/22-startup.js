@@ -976,15 +976,6 @@ document.addEventListener(
       scrollTo(0, 0);
       return;
     }
-    if (!navHist.length) {
-      e.preventDefault();
-      e.stopPropagation();
-      if (ui.tday) {
-        ui.tday = null;
-      } else tab = "today";
-      render();
-      scrollTo(0, 0);
-    }
   },
   true,
 );

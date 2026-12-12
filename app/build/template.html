@@ -31937,21 +31937,43 @@ function onPopState() {
   if (!ob || S.setup) return navBack();
   if (!obLeave()) history.pushState({ dk: "ob" }, "");
 }
+// the Today home screen is the one place with nothing to go back to
+const navAtRoot = () =>
+  (!!ob && !ob.quiz) || // set-up has its own steps
+  (!navHist.length &&
+  tab === "today" &&
+  !ui.tday &&
+  !ui.strm &&
+  !ui.strmOpen &&
+  !isPage() &&
+  !sheet.open &&
+  !ob?.quiz &&
+  !document.getElementById("fxDlg")?.open);
+// no earlier step is kept: close what is open, one layer at a time, and the last step is Today
+function navHome() {
+  if (sheet.open) return sheet.close();
+  if (isPage()) ui.sheet = null;
+  else if (ui.strmOpen) ui.strmOpen = null;
+  else if (ui.strm) ui.strm = null;
+  else if (ui.tday) ui.tday = null;
+  else tab = "today";
+  render();
+  scrollTo(0, 0);
+}
 function goBack() {
-  if (!navHist.length) {
-    if (sheet.open) sheet.close();
-    return;
-  }
+  if (!navHist.length) return navHome();
   sfx("tap");
+  const n = navHist.length;
   try {
     history.back();
+    setTimeout(() => navHist.length === n && navBack(), 250); // the browser gave no step back: go back ourselves
   } catch (e) {
     navBack();
   }
 }
 function updBack() {
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !(navHist.length || document.getElementById("fxDlg")?.open) || !ACC;
+  if (b) b.hidden = !ACC || navAtRoot();
   const c = document.getElementById("sheetClose"),
     top = navHist[navHist.length - 1];
   if (c && sheet.open) {
@@ -32262,7 +32284,7 @@ function fxWay() {
   const trail = fxCrumbs();
   c.innerHTML = trail ? `<div class="wrap">${trail}</div>` : "";
   const b = document.getElementById("backTop");
-  if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz && !document.getElementById("fxDlg")?.open);
+  if (b) b.hidden = !ACC || navAtRoot();
 }
 const fxHome = () => {
   if (ob && (!obLeave() || !S.setup)) return;
@@ -33452,15 +33474,6 @@ document.addEventListener(
       render();
       scrollTo(0, 0);
       return;
-    }
-    if (!navHist.length) {
-      e.preventDefault();
-      e.stopPropagation();
-      if (ui.tday) {
-        ui.tday = null;
-      } else tab = "today";
-      render();
-      scrollTo(0, 0);
     }
   },
   true,
