@@ -1,11 +1,11 @@
 [
  {
   "id": "sitspot",
-  "name": "My sit spot",
+  "name": "Sit spot journal",
   "level": 1,
-  "idea": "If you sit still in one place and look for a while, you begin to see what was there all along.",
-  "need": "a notebook, a pencil, a place to sit outside or at a window",
-  "about": "Choose one spot and make it yours: under a tree, on a step, at a window. Go back to the same spot again and again. A naturalist's first tool is not a lens. It is sitting still.",
+  "idea": "Sit still in one place for ten minutes and you will see far more than when you walk past. Small beings carry on with their day when you are quiet.",
+  "need": "a notebook, a pencil, a watch or clock, a safe place to sit outside or at an open window, a grown-up nearby",
+  "about": "You will fill one journal page every day for five days, always from the same spot. Each page has a drawing and three sentences. You will learn to see what is really there. This is how naturalists begin.",
   "cover": {
    "k": "draw",
    "w": 160,
@@ -28,7 +28,7 @@
     [
      80,
      14,
-     "date · place · weather"
+     "date, time, place, weather"
     ],
     [
      80,
@@ -54,25 +54,10 @@
   },
   "steps": [
    {
-    "t": "Choose your spot. It should be easy to get to every day, and a place where you can sit safely for ten minutes."
+    "t": "Day 1. Choose your spot. It must be safe: not near a road or water, and not under a coconut palm or a dead branch. A step, a balcony corner, a school-yard bench or an open window all work. A grown-up should be able to see you."
    },
    {
-    "t": "At the top of a page, write the date, the place and the weather. Scientists begin every page this way.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "date",
-      "place",
-      "weather"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Sit quietly for five minutes without writing. Look far, then near, then at the ground. Listen with your eyes closed. Smell the air."
-   },
-   {
-    "t": "Now fill the page. Draw one thing you saw, however roughly. Then finish three sentences. This way of journalling comes from the naturalist John Muir Laws.",
+    "t": "Make your page before you sit. At the top, write the date, the time, the place and the weather. Draw a box for your drawing. Leave room under it for three sentences.",
     "pic": {
      "k": "draw",
      "w": 160,
@@ -95,7 +80,7 @@
       [
        80,
        14,
-       "date · place · weather"
+       "date, time, place, weather"
       ],
       [
        80,
@@ -121,10 +106,79 @@
     }
    },
    {
-    "t": "Come back tomorrow at the same time, and start a new page. What is the same? What has changed?"
+    "t": "Sit down and keep still for five minutes. Do not write yet. Put your phone away. Look far away for one minute. Look near for one minute. Look at the ground for one minute. Then close your eyes and just listen for two minutes."
+   },
+   {
+    "t": "Now open your journal and draw one thing you saw. It can be a bird, an ant, a leaf, a crack in the wall or a cloud. If nothing is moving, draw a leaf or a stone. A rough drawing is fine. Drawing makes you look closely."
+   },
+   {
+    "t": "Finish three sentences under your drawing. I notice: something you saw, heard or smelled. I wonder: a question. It reminds me of: something else you know. Here is an example page. This way of journalling comes from the naturalist John Muir Laws.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 170,
+     "items": [
+      [
+       "paper",
+       "M0 0h200v170h-200Z"
+      ],
+      [
+       "thin",
+       "M8 22H192M8 106H192M8 124H192M8 142H192"
+      ],
+      [
+       "soft",
+       "M40 28h120v66h-120Z"
+      ],
+      [
+       "dark",
+       "M82 62a13 13 0 1 0 26 0a13 13 0 1 0 -26 0"
+      ],
+      [
+       "dark",
+       "M107 50a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M120 49l9 3l-9 3Z"
+      ],
+      [
+       "thin",
+       "M92 74V86M98 74V86M70 60L84 66"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       15,
+       "12 Dec · 7:30 · balcony · clear"
+      ],
+      [
+       100,
+       119,
+       "I notice: a crow on the wall"
+      ],
+      [
+       100,
+       137,
+       "I wonder: where do crows sleep?"
+      ],
+      [
+       100,
+       155,
+       "It reminds me of: a dark cloud"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Days 2 to 5. Come to the same spot at the same time and use a new page each day. If it rains, sit under a roof or at a window. If it is very hot, go early in the morning or sit in shade. If you see no animals at all, write no animals today, and draw the plants, the sky or the ground. That is a real result too."
+   },
+   {
+    "t": "On day 5, put your five pages side by side. At the bottom of the last page write two lines. What was the same every day? What changed?"
    }
   ],
-  "after": "After a week, read all your pages. Which beings did you meet more than once? Did any of them seem to notice you? Try the same spot at a different hour: early morning, noon, dusk.",
+  "after": "You now know that one small place changes from day to day, and that ten quiet minutes show more than a quick look. Try one more page at dusk, from the same spot, and compare it with the morning. Here is an honest question. When a bird or squirrel looked at you, did they notice you? Nobody can say for sure what another animal feels. What could you watch for to find out more?",
   "topics": [
    "sci.habitats",
    "sci.animals",
@@ -138,11 +192,11 @@
  },
  {
   "id": "leafrub",
-  "name": "Leaf rubbings",
+  "name": "Leaf rubbing page",
   "level": 1,
-  "idea": "A leaf is built like a map of rivers. The veins carry water in and food out.",
-  "need": "fallen leaves, thin paper, a wax crayon with the paper peeled off",
-  "about": "Collect leaves that have already fallen, and let the living ones stay on their trees. A crayon rubbing shows the veins more clearly than your eyes can see them.",
+  "idea": "A leaf has veins that spread out like the rivers on a map. Water comes in along the veins. The food the leaf makes goes out along them.",
+  "need": "5 or 6 fallen leaves, thin paper such as copy paper, a wax crayon with the paper peeled off, a pencil, tape, a hard table",
+  "about": "You will make one page of leaf rubbings. Each rubbing shows the veins of a different leaf. You will name the parts of a leaf and sort your leaves into groups. After this you will see how every leaf is built.",
   "cover": {
    "k": "draw",
    "w": 160,
@@ -181,13 +235,67 @@
   },
   "steps": [
    {
-    "t": "Gather five or six fallen leaves from different trees. Choose flat ones that are not too dry."
+    "t": "Find your leaves. Look under trees in a park, a school yard or along a lane. Pick up five or six leaves that have already fallen, from different trees. Choose flat leaves that still bend. Do not pull leaves off living plants. Do not touch plants with itchy hairs or milky juice. Wash your hands afterwards."
    },
    {
-    "t": "Lay a leaf on a hard table with its underside up, where the veins stand out. Cover it with thin paper."
+    "t": "No fallen leaves where you live? Ask a grown-up for a few from the kitchen, such as curry leaf, mint or coriander. A piece of dry banana leaf or a blade of grass also works."
    },
    {
-    "t": "Hold the paper still. Rub the long side of the crayon gently over the leaf. The veins appear.",
+    "t": "Lay one leaf on a hard, flat table with its back side up. The back side is paler, and its veins stand out more. Put a sheet of thin paper over the leaf. Tape the paper to the table so that it cannot slide.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M0 60H180"
+      ],
+      [
+       "soft",
+       "M40 52C60 44 110 44 140 52C110 60 60 60 40 52Z"
+      ],
+      [
+       "paper",
+       "M20 44H160"
+      ],
+      [
+       "dark",
+       "M30 18L150 38L152 30L32 10Z"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       76,
+       "table"
+      ],
+      [
+       135,
+       74,
+       "leaf, back side up"
+      ],
+      [
+       24,
+       38,
+       "paper"
+      ],
+      [
+       90,
+       8,
+       "crayon, on its side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hold the paper still with one hand. With the other hand, rub the long side of the crayon over the leaf. Rub softly, in one direction, until the whole leaf shows. The veins come up as lines. Do not press hard, because the paper will tear."
+   },
+   {
+    "t": "Make five or six rubbings, each on a clean part of the same page, with room under each one. Under each, write where the leaf came from, such as peepal, near the gate. If you do not know the name, write a plain description and ask someone later."
+   },
+   {
+    "t": "Choose your best rubbing. Find the stalk, the midrib down the middle, and the veins that branch off it. Write these three names on the rubbing with arrows.",
     "pic": {
      "k": "draw",
      "w": 160,
@@ -226,23 +334,131 @@
     }
    },
    {
-    "t": "Find the stalk, the midrib down the middle, and the veins that branch off it. Label them on your rubbing."
+    "t": "Sort your leaves into two groups. Most leaves have veins that spread like a net. Grass and banana leaves have veins that run side by side in lines. Write net or parallel under each rubbing.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 100,
+     "items": [
+      [
+       "soft",
+       "M92.0 45.0L91.8 48.3L91.1 51.7L90.0 54.9L88.5 58.0L86.6 61.0L84.4 63.8L81.7 66.4L78.8 68.8L75.5 70.9L72.0 72.7L68.3 74.2L64.4 75.4L60.3 76.3L56.2 76.8L52.0 77.0L47.8 76.8L43.7 76.3L39.6 75.4L35.7 74.2L32.0 72.7L28.5 70.9L25.2 68.8L22.3 66.4L19.6 63.8L17.4 61.0L15.5 58.0L14.0 54.9L12.9 51.7L12.2 48.3L12.0 45.0L12.2 41.7L12.9 38.3L14.0 35.1L15.5 32.0L17.4 29.0L19.6 26.2L22.3 23.6L25.2 21.2L28.5 19.1L32.0 17.3L35.7 15.8L39.6 14.6L43.7 13.7L47.8 13.2L52.0 13.0L56.2 13.2L60.3 13.7L64.4 14.6L68.3 15.8L72.0 17.3L75.5 19.1L78.8 21.2L81.7 23.6L84.4 26.2L86.6 29.0L88.5 32.0L90.0 35.1L91.1 38.3L91.8 41.7Z"
+      ],
+      [
+       "cut",
+       "M4.0 45H92.0"
+      ],
+      [
+       "thin",
+       "M36.0 45L45.6 22.0M36.0 45L45.6 68.0M53.6 45L63.2 22.0M53.6 45L63.2 68.0M71.2 45L80.8 22.0M71.2 45L80.8 68.0"
+      ],
+      [
+       "soft",
+       "M198.0 45.0L197.7 46.7L196.9 48.3L195.6 49.9L193.7 51.5L191.3 53.0L188.5 54.4L185.2 55.7L181.5 56.9L177.4 57.9L173.0 58.9L168.3 59.6L163.5 60.2L158.4 60.7L153.2 60.9L148.0 61.0L142.8 60.9L137.6 60.7L132.5 60.2L127.7 59.6L123.0 58.9L118.6 57.9L114.5 56.9L110.8 55.7L107.5 54.4L104.7 53.0L102.3 51.5L100.4 49.9L99.1 48.3L98.3 46.7L98.0 45.0L98.3 43.3L99.1 41.7L100.4 40.1L102.3 38.5L104.7 37.0L107.5 35.6L110.8 34.3L114.5 33.1L118.6 32.1L123.0 31.1L127.7 30.4L132.5 29.8L137.6 29.3L142.8 29.1L148.0 29.0L153.2 29.1L158.4 29.3L163.5 29.8L168.3 30.4L173.0 31.1L177.4 32.1L181.5 33.1L185.2 34.3L188.5 35.6L191.3 37.0L193.7 38.5L195.6 40.1L196.9 41.7L197.7 43.3Z"
+      ],
+      [
+       "thin",
+       "M102.0 35.4H194.0M102.0 40.2H194.0M102.0 45H194.0M102.0 49.8H194.0M102.0 54.6H194.0"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       92,
+       "net veins"
+      ],
+      [
+       148,
+       92,
+       "parallel veins"
+      ],
+      [
+       52,
+       8,
+       "mango, peepal"
+      ],
+      [
+       148,
+       8,
+       "grass, banana"
+      ]
+     ]
+    }
    },
    {
-    "t": "Rub all your leaves on one page. Look at the edges: which are smooth, which have teeth, which have lobes like fingers?",
+    "t": "Now look at the edges. Write one word under each rubbing: smooth, toothed, lobed (like fingers), or leaflets, which means the leaf is made of many small leaflets, like neem or tamarind.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "smooth edge",
-      "toothed edge",
-      "lobed, like fingers",
-      "many small leaflets"
+     "k": "draw",
+     "w": 230,
+     "h": 66,
+     "items": [
+      [
+       "soft",
+       "M51.0 28.0L50.9 29.6L50.5 31.1L49.9 32.6L49.0 34.1L47.9 35.5L46.6 36.8L45.1 38.0L43.4 39.1L41.5 40.1L39.5 41.0L37.4 41.7L35.1 42.3L32.8 42.7L30.4 42.9L28.0 43.0L25.6 42.9L23.2 42.7L20.9 42.3L18.6 41.7L16.5 41.0L14.5 40.1L12.6 39.1L10.9 38.0L9.4 36.8L8.1 35.5L7.0 34.1L6.1 32.6L5.5 31.1L5.1 29.6L5.0 28.0L5.1 26.4L5.5 24.9L6.1 23.4L7.0 21.9L8.1 20.5L9.4 19.2L10.9 18.0L12.6 16.9L14.5 15.9L16.5 15.0L18.6 14.3L20.9 13.7L23.2 13.3L25.6 13.1L28.0 13.0L30.4 13.1L32.8 13.3L35.1 13.7L37.4 14.3L39.5 15.0L41.5 15.9L43.4 16.9L45.1 18.0L46.6 19.2L47.9 20.5L49.0 21.9L49.9 23.4L50.5 24.9L50.9 26.4Z"
+      ],
+      [
+       "soft",
+       "M105.0 28.0L101.5 30.0L103.9 32.6L99.6 33.9L100.6 36.8L96.0 37.1L95.5 40.1L91.0 39.5L89.1 42.3L85.1 40.7L82.0 43.0L78.9 40.7L74.9 42.3L73.0 39.5L68.5 40.1L68.0 37.1L63.4 36.8L64.4 33.9L60.1 32.6L62.5 30.0L59.0 28.0L62.5 26.0L60.1 23.4L64.4 22.1L63.4 19.2L68.0 18.9L68.5 15.9L73.0 16.5L74.9 13.7L78.9 15.3L82.0 13.0L85.1 15.3L89.1 13.7L91.0 16.5L95.5 15.9L96.0 18.9L100.6 19.2L99.6 22.1L103.9 23.4L101.5 26.0Z"
+      ],
+      [
+       "soft",
+       "M159.0 28.0L158.8 29.3L158.2 30.6L157.3 31.8L156.1 32.8L154.6 33.7L153.0 34.4L151.2 34.9L149.4 35.2L149.5 36.6L149.5 37.9L149.1 39.3L148.4 40.6L147.5 41.8L146.2 42.8L144.8 43.6L143.1 44.2L141.3 44.4L139.5 44.4L137.7 44.1L136.0 43.6L134.4 42.8L133.0 41.9L131.8 40.8L130.9 39.6L129.2 40.2L127.4 40.5L125.5 40.7L123.6 40.6L121.8 40.3L120.1 39.8L118.6 39.0L117.4 38.0L116.5 36.8L115.9 35.6L115.8 34.2L115.9 32.8L116.4 31.5L117.2 30.2L118.2 29.0L119.4 28.0L118.2 27.0L117.2 25.8L116.4 24.5L115.9 23.2L115.8 21.8L115.9 20.4L116.5 19.2L117.4 18.0L118.6 17.0L120.1 16.2L121.8 15.7L123.6 15.4L125.5 15.3L127.4 15.5L129.2 15.8L130.9 16.4L131.8 15.2L133.0 14.1L134.4 13.2L136.0 12.4L137.7 11.9L139.5 11.6L141.3 11.6L143.1 11.8L144.8 12.4L146.2 13.2L147.5 14.2L148.4 15.4L149.1 16.7L149.5 18.1L149.5 19.4L149.4 20.8L151.2 21.1L153.0 21.6L154.6 22.3L156.1 23.2L157.3 24.2L158.2 25.4L158.8 26.7Z"
+      ],
+      [
+       "cut",
+       "M170 28H224"
+      ],
+      [
+       "soft",
+       "M187.0 16.0L187.0 16.4L186.8 16.8L186.7 17.2L186.4 17.6L186.1 18.0L185.7 18.4L185.2 18.7L184.7 19.0L184.1 19.2L183.5 19.5L182.8 19.7L182.2 19.8L181.5 19.9L180.7 20.0L180.0 20.0L179.3 20.0L178.5 19.9L177.8 19.8L177.2 19.7L176.5 19.5L175.9 19.2L175.3 19.0L174.8 18.7L174.3 18.4L173.9 18.0L173.6 17.6L173.3 17.2L173.2 16.8L173.0 16.4L173.0 16.0L173.0 15.6L173.2 15.2L173.3 14.8L173.6 14.4L173.9 14.0L174.3 13.6L174.8 13.3L175.3 13.0L175.9 12.8L176.5 12.5L177.2 12.3L177.8 12.2L178.5 12.1L179.3 12.0L180.0 12.0L180.7 12.0L181.5 12.1L182.2 12.2L182.8 12.3L183.5 12.5L184.1 12.8L184.7 13.0L185.2 13.3L185.7 13.6L186.1 14.0L186.4 14.4L186.7 14.8L186.8 15.2L187.0 15.6Z"
+      ],
+      [
+       "soft",
+       "M187.0 40.0L187.0 40.4L186.8 40.8L186.7 41.2L186.4 41.6L186.1 42.0L185.7 42.4L185.2 42.7L184.7 43.0L184.1 43.2L183.5 43.5L182.8 43.7L182.2 43.8L181.5 43.9L180.7 44.0L180.0 44.0L179.3 44.0L178.5 43.9L177.8 43.8L177.2 43.7L176.5 43.5L175.9 43.2L175.3 43.0L174.8 42.7L174.3 42.4L173.9 42.0L173.6 41.6L173.3 41.2L173.2 40.8L173.0 40.4L173.0 40.0L173.0 39.6L173.2 39.2L173.3 38.8L173.6 38.4L173.9 38.0L174.3 37.6L174.8 37.3L175.3 37.0L175.9 36.8L176.5 36.5L177.2 36.3L177.8 36.2L178.5 36.1L179.3 36.0L180.0 36.0L180.7 36.0L181.5 36.1L182.2 36.2L182.8 36.3L183.5 36.5L184.1 36.8L184.7 37.0L185.2 37.3L185.7 37.6L186.1 38.0L186.4 38.4L186.7 38.8L186.8 39.2L187.0 39.6Z"
+      ],
+      [
+       "soft",
+       "M203.0 14.0L203.0 14.4L202.8 14.8L202.7 15.2L202.4 15.6L202.1 16.0L201.7 16.4L201.2 16.7L200.7 17.0L200.1 17.2L199.5 17.5L198.8 17.7L198.2 17.8L197.5 17.9L196.7 18.0L196.0 18.0L195.3 18.0L194.5 17.9L193.8 17.8L193.2 17.7L192.5 17.5L191.9 17.2L191.3 17.0L190.8 16.7L190.3 16.4L189.9 16.0L189.6 15.6L189.3 15.2L189.2 14.8L189.0 14.4L189.0 14.0L189.0 13.6L189.2 13.2L189.3 12.8L189.6 12.4L189.9 12.0L190.3 11.6L190.8 11.3L191.3 11.0L191.9 10.8L192.5 10.5L193.2 10.3L193.8 10.2L194.5 10.1L195.3 10.0L196.0 10.0L196.7 10.0L197.5 10.1L198.2 10.2L198.8 10.3L199.5 10.5L200.1 10.8L200.7 11.0L201.2 11.3L201.7 11.6L202.1 12.0L202.4 12.4L202.7 12.8L202.8 13.2L203.0 13.6Z"
+      ],
+      [
+       "soft",
+       "M203.0 42.0L203.0 42.4L202.8 42.8L202.7 43.2L202.4 43.6L202.1 44.0L201.7 44.4L201.2 44.7L200.7 45.0L200.1 45.2L199.5 45.5L198.8 45.7L198.2 45.8L197.5 45.9L196.7 46.0L196.0 46.0L195.3 46.0L194.5 45.9L193.8 45.8L193.2 45.7L192.5 45.5L191.9 45.2L191.3 45.0L190.8 44.7L190.3 44.4L189.9 44.0L189.6 43.6L189.3 43.2L189.2 42.8L189.0 42.4L189.0 42.0L189.0 41.6L189.2 41.2L189.3 40.8L189.6 40.4L189.9 40.0L190.3 39.6L190.8 39.3L191.3 39.0L191.9 38.8L192.5 38.5L193.2 38.3L193.8 38.2L194.5 38.1L195.3 38.0L196.0 38.0L196.7 38.0L197.5 38.1L198.2 38.2L198.8 38.3L199.5 38.5L200.1 38.8L200.7 39.0L201.2 39.3L201.7 39.6L202.1 40.0L202.4 40.4L202.7 40.8L202.8 41.2L203.0 41.6Z"
+      ],
+      [
+       "soft",
+       "M219.0 16.0L219.0 16.4L218.8 16.8L218.7 17.2L218.4 17.6L218.1 18.0L217.7 18.4L217.2 18.7L216.7 19.0L216.1 19.2L215.5 19.5L214.8 19.7L214.2 19.8L213.5 19.9L212.7 20.0L212.0 20.0L211.3 20.0L210.5 19.9L209.8 19.8L209.2 19.7L208.5 19.5L207.9 19.2L207.3 19.0L206.8 18.7L206.3 18.4L205.9 18.0L205.6 17.6L205.3 17.2L205.2 16.8L205.0 16.4L205.0 16.0L205.0 15.6L205.2 15.2L205.3 14.8L205.6 14.4L205.9 14.0L206.3 13.6L206.8 13.3L207.3 13.0L207.9 12.8L208.5 12.5L209.2 12.3L209.8 12.2L210.5 12.1L211.3 12.0L212.0 12.0L212.7 12.0L213.5 12.1L214.2 12.2L214.8 12.3L215.5 12.5L216.1 12.8L216.7 13.0L217.2 13.3L217.7 13.6L218.1 14.0L218.4 14.4L218.7 14.8L218.8 15.2L219.0 15.6Z"
+      ],
+      [
+       "soft",
+       "M219.0 40.0L219.0 40.4L218.8 40.8L218.7 41.2L218.4 41.6L218.1 42.0L217.7 42.4L217.2 42.7L216.7 43.0L216.1 43.2L215.5 43.5L214.8 43.7L214.2 43.8L213.5 43.9L212.7 44.0L212.0 44.0L211.3 44.0L210.5 43.9L209.8 43.8L209.2 43.7L208.5 43.5L207.9 43.2L207.3 43.0L206.8 42.7L206.3 42.4L205.9 42.0L205.6 41.6L205.3 41.2L205.2 40.8L205.0 40.4L205.0 40.0L205.0 39.6L205.2 39.2L205.3 38.8L205.6 38.4L205.9 38.0L206.3 37.6L206.8 37.3L207.3 37.0L207.9 36.8L208.5 36.5L209.2 36.3L209.8 36.2L210.5 36.1L211.3 36.0L212.0 36.0L212.7 36.0L213.5 36.1L214.2 36.2L214.8 36.3L215.5 36.5L216.1 36.8L216.7 37.0L217.2 37.3L217.7 37.6L218.1 38.0L218.4 38.4L218.7 38.8L218.8 39.2L219.0 39.6Z"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       28,
+       62,
+       "smooth"
+      ],
+      [
+       82,
+       62,
+       "toothed"
+      ],
+      [
+       136,
+       62,
+       "lobed"
+      ],
+      [
+       198,
+       62,
+       "leaflets"
+      ]
+     ]
     }
    }
   ],
-  "after": "Do the veins in all your leaves branch in the same way? Compare a grass or banana leaf with a peepal or mango leaf. Where else have you seen this branching shape: a river from the air, your own hand, a tree in winter?",
+  "after": "You now know that every leaf has a stalk, a midrib and veins, and that veins are either a net or in lines. Try rubbing tree bark or a coin the same way. Where else have you seen this branching shape: a river from the air, the veins on your wrist, a tree in winter? Here is an honest question. Why do leaves come in so many shapes? Scientists have ideas about water, heat, light and being eaten, but they are still working it out.",
   "topics": [
    "sci.plants"
   ],
@@ -253,156 +469,476 @@
  },
  {
   "id": "birdcount",
-  "name": "Bird count at the window",
+  "name": "Seven-day bird count",
   "level": 2,
-  "idea": "Counting turns looking into knowing. Numbers let you compare one day with another.",
-  "need": "a notebook, a pencil, a window or balcony, ten minutes a day for a week",
-  "about": "Who visits the patch of world outside your window? Count them the way bird scientists do, at the same time each day, and after a week you will know something nobody else knows.",
+  "idea": "Counting turns looking into knowing. Written numbers let you compare one day with another, and one place with another.",
+  "need": "a notebook, a pencil, a ruler, a clock, a window, balcony, school yard or park bench, ten minutes each day for seven days, a grown-up who knows where you are",
+  "about": "You will count the birds at one place for ten minutes every day for a week. At the end you will have a table of numbers and a bar chart. They show which birds visit your place most often. No book has this record, because only you made it.",
   "cover": {
    "k": "draw",
    "w": 210,
-   "h": 90,
+   "h": 100,
    "items": [
     [
      "thin",
-     "M6 76H204"
+     "M6 84H204"
     ],
     [
      "fill",
-     "M16 20h18v56h-18Z"
+     "M16.8 28h18v56h-18Z"
     ],
     [
      "fill",
-     "M57 44h18v32h-18Z"
+     "M56.4 44h18v40h-18Z"
     ],
     [
      "fill",
-     "M98 60h18v16h-18Z"
+     "M96.0 52h18v32h-18Z"
     ],
     [
      "fill",
-     "M139 68h18v8h-18Z"
+     "M135.6 68h18v16h-18Z"
     ],
     [
      "fill",
-     "M180 52h18v24h-18Z"
+     "M175.2 76h18v8h-18Z"
     ]
    ],
    "text": [
     [
+     25.8,
      25,
-     87,
+     "7"
+    ],
+    [
+     25.8,
+     95,
      "crow"
     ],
     [
-     66,
-     87,
+     65.4,
+     41,
+     "5"
+    ],
+    [
+     65.4,
+     95,
      "myna"
     ],
     [
-     107,
-     87,
+     105.0,
+     49,
+     "4"
+    ],
+    [
+     105.0,
+     95,
      "sparrow"
     ],
     [
-     148,
-     87,
-     "?"
+     144.6,
+     65,
+     "2"
     ],
     [
-     187,
-     87,
+     144.6,
+     95,
      "parakeet"
+    ],
+    [
+     184.2,
+     73,
+     "1"
+    ],
+    [
+     184.2,
+     95,
+     "brown one"
+    ],
+    [
+     105.0,
+     10,
+     "days seen out of 7 (example)"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Choose a window and a time, early morning if you can. Each day, watch for exactly ten minutes."
+    "t": "Day 1. Choose where and when. Pick a window, balcony, school yard or park bench where you can see sky, wall or trees. Early morning is best, because most birds are busy in the first hours after sunrise. Use the same place and the same ten minutes every day. Keep both feet on the floor and stay behind the railing. Never touch a bird or a nest."
    },
    {
-    "t": "Make a tally. Each time you see a bird, add a stroke next to that bird's name. Every fifth stroke crosses the four before it.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "crow: |||| ||",
-      "myna: ||||",
-      "sparrow: ||",
-      "the small brown one: |",
-      "parakeet: |||"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "If you do not know a bird's name, do not skip them. Give a nickname, and sketch or describe them: size, colours, beak, what they were doing. You can find the name later."
-   },
-   {
-    "t": "Do this for seven days. Keep the window and the time the same, so that the days can be compared fairly."
-   },
-   {
-    "t": "Add up each bird's strokes for the week and draw a bar for each.",
+    "t": "Before the first count, draw a table. Write bird at the top left and the numbers 1 to 7 along the top for the seven days. Leave the rows under bird empty. You will add each bird's name when you first see them. Here is an example.",
     "pic": {
      "k": "draw",
      "w": 210,
-     "h": 90,
+     "h": 98,
      "items": [
       [
+       "paper",
+       "M0 0h210v84h-210Z"
+      ],
+      [
        "thin",
-       "M6 76H204"
-      ],
-      [
-       "fill",
-       "M16 20h18v56h-18Z"
-      ],
-      [
-       "fill",
-       "M57 44h18v32h-18Z"
-      ],
-      [
-       "fill",
-       "M98 60h18v16h-18Z"
-      ],
-      [
-       "fill",
-       "M139 68h18v8h-18Z"
-      ],
-      [
-       "fill",
-       "M180 52h18v24h-18Z"
+       "M0 14H210M0 28H210M0 42H210M0 56H210M0 70H210M0 84H210M56 0V84M78 0V84M100 0V84M122 0V84M144 0V84M166 0V84M188 0V84"
       ]
      ],
      "text": [
       [
-       25,
-       87,
+       28.0,
+       10,
+       "bird"
+      ],
+      [
+       67.0,
+       10,
+       "1"
+      ],
+      [
+       89.0,
+       10,
+       "2"
+      ],
+      [
+       111.0,
+       10,
+       "3"
+      ],
+      [
+       133.0,
+       10,
+       "4"
+      ],
+      [
+       155.0,
+       10,
+       "5"
+      ],
+      [
+       177.0,
+       10,
+       "6"
+      ],
+      [
+       199.0,
+       10,
+       "7"
+      ],
+      [
+       28.0,
+       24,
        "crow"
       ],
       [
-       66,
-       87,
+       67.0,
+       24,
+       "3"
+      ],
+      [
+       89.0,
+       24,
+       "2"
+      ],
+      [
+       111.0,
+       24,
+       "4"
+      ],
+      [
+       133.0,
+       24,
+       "3"
+      ],
+      [
+       155.0,
+       24,
+       "2"
+      ],
+      [
+       177.0,
+       24,
+       "3"
+      ],
+      [
+       199.0,
+       24,
+       "3"
+      ],
+      [
+       28.0,
+       38,
        "myna"
       ],
       [
-       107,
-       87,
+       67.0,
+       38,
+       "2"
+      ],
+      [
+       89.0,
+       38,
+       "0"
+      ],
+      [
+       111.0,
+       38,
+       "1"
+      ],
+      [
+       133.0,
+       38,
+       "2"
+      ],
+      [
+       155.0,
+       38,
+       "0"
+      ],
+      [
+       177.0,
+       38,
+       "1"
+      ],
+      [
+       199.0,
+       38,
+       "2"
+      ],
+      [
+       28.0,
+       52,
        "sparrow"
       ],
       [
-       148,
-       87,
-       "?"
+       67.0,
+       52,
+       "1"
       ],
       [
-       187,
-       87,
+       89.0,
+       52,
+       "1"
+      ],
+      [
+       111.0,
+       52,
+       "0"
+      ],
+      [
+       133.0,
+       52,
+       "0"
+      ],
+      [
+       155.0,
+       52,
+       "2"
+      ],
+      [
+       177.0,
+       52,
+       "1"
+      ],
+      [
+       199.0,
+       52,
+       "0"
+      ],
+      [
+       28.0,
+       66,
        "parakeet"
+      ],
+      [
+       67.0,
+       66,
+       "0"
+      ],
+      [
+       89.0,
+       66,
+       "0"
+      ],
+      [
+       111.0,
+       66,
+       "2"
+      ],
+      [
+       133.0,
+       66,
+       "0"
+      ],
+      [
+       155.0,
+       66,
+       "0"
+      ],
+      [
+       177.0,
+       66,
+       "0"
+      ],
+      [
+       199.0,
+       66,
+       "3"
+      ],
+      [
+       28.0,
+       80,
+       "brown one"
+      ],
+      [
+       67.0,
+       80,
+       "1"
+      ],
+      [
+       89.0,
+       80,
+       "0"
+      ],
+      [
+       111.0,
+       80,
+       "0"
+      ],
+      [
+       133.0,
+       80,
+       "0"
+      ],
+      [
+       155.0,
+       80,
+       "0"
+      ],
+      [
+       177.0,
+       80,
+       "0"
+      ],
+      [
+       199.0,
+       80,
+       "0"
+      ],
+      [
+       105,
+       94,
+       "example: most seen at once"
       ]
      ]
     }
+   },
+   {
+    "t": "Watch for exactly ten minutes by the clock. Write each kind of bird in a new row. Beside it, write the most you see at the same moment. Three crows on the wall at once is 3. If later you see five at once, change the 3 to 5. Do not add up each arrival, because you would count the same bird again and again."
+   },
+   {
+    "t": "If you do not know a bird's name, do not skip them. Give a nickname such as the brown one. Draw them quickly, or write: size compared with a crow or a sparrow, colours, the beak, and what they were doing. Ask someone or look in a bird book later. Common ones in India are crow, myna, house sparrow, parakeet, pigeon, koel, bulbul and black kite."
+   },
+   {
+    "t": "If you see no birds, write 0 in your table. A zero is a real count. Write what you can hear, too. Birds flying over count. In rain, count from inside, behind the window, and write rain beside the day."
+   },
+   {
+    "t": "Do this for seven days. Keep the place and the time the same, so that the days can be compared fairly. Write the weather beside each day."
+   },
+   {
+    "t": "On day 7, for each bird count the days you saw them. That number is from 0 to 7. Draw one bar for each bird, as tall as its number of days. Write the number above the bar.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 100,
+     "items": [
+      [
+       "thin",
+       "M6 84H204"
+      ],
+      [
+       "fill",
+       "M16.8 28h18v56h-18Z"
+      ],
+      [
+       "fill",
+       "M56.4 44h18v40h-18Z"
+      ],
+      [
+       "fill",
+       "M96.0 52h18v32h-18Z"
+      ],
+      [
+       "fill",
+       "M135.6 68h18v16h-18Z"
+      ],
+      [
+       "fill",
+       "M175.2 76h18v8h-18Z"
+      ]
+     ],
+     "text": [
+      [
+       25.8,
+       25,
+       "7"
+      ],
+      [
+       25.8,
+       95,
+       "crow"
+      ],
+      [
+       65.4,
+       41,
+       "5"
+      ],
+      [
+       65.4,
+       95,
+       "myna"
+      ],
+      [
+       105.0,
+       49,
+       "4"
+      ],
+      [
+       105.0,
+       95,
+       "sparrow"
+      ],
+      [
+       144.6,
+       65,
+       "2"
+      ],
+      [
+       144.6,
+       95,
+       "parakeet"
+      ],
+      [
+       184.2,
+       73,
+       "1"
+      ],
+      [
+       184.2,
+       95,
+       "brown one"
+      ],
+      [
+       105.0,
+       10,
+       "days seen out of 7 (example)"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Under the chart write two sentences. Which bird came on most days? Which came on only one day? Say what you think about why."
    }
   ],
-  "after": "Which bird came most? Was any bird seen on only one day? What might change your count: rain, a cat, a festival with crackers? Every February, people all over India count birds together in the Great Backyard Bird Count. Your tally is the same kind of science.",
+  "after": "You now know which birds visit your place and how often. Try one more week at a different place, such as a park or a lane, and compare the two charts. Here is an honest question. Did you count every bird who came? Some were hidden, and some came before or after your ten minutes. How could you count better? Every February, people across India count birds for at least fifteen minutes in the Great Backyard Bird Count. Your table is the same kind of science.",
   "topics": [
    "sci.animals",
    "sci.animal-behaviour",
@@ -414,11 +950,11 @@
  },
  {
   "id": "moondiary",
-  "name": "Moon diary",
+  "name": "Moon diary page",
   "level": 2,
-  "idea": "The moon changes shape in a pattern that repeats. If you record the pattern, you can predict it.",
-  "need": "a notebook, a pencil, a clear view of the sky, one look each evening for a month",
-  "about": "Everyone has seen the moon. Few people can say what the moon will look like next Tuesday. After one month of this diary, you will be able to.",
+  "idea": "The moon's shape changes in a pattern that repeats about every 29 and a half days. If you write the pattern down, you can predict it.",
+  "need": "a notebook, a pencil, a coin or bottle cap to draw round, a calendar, a view of the sky, one look each day for a month, a grown-up with you on a roof or terrace",
+  "about": "You will keep a moon diary for one month. Each day you draw the moon's shape in a small circle. At the end you will see the pattern yourself, and you will be able to say what the moon will look like next week.",
   "cover": {
    "k": "draw",
    "w": 170,
@@ -434,7 +970,7 @@
     ],
     [
      "paper",
-     "M51 9A11 11 0 0 1 51 31A6 11 0 0 0 51 9"
+     "M51 9A11 11 0 0 1 51 31A6.6 11 0 0 0 51 9"
     ],
     [
      "dark",
@@ -450,7 +986,7 @@
     ],
     [
      "paper",
-     "M117 9A11 11 0 0 1 117 31A6 11 0 0 1 117 9"
+     "M117 9A11 11 0 0 1 117 31A6.6 11 0 0 1 117 9"
     ],
     [
      "dark",
@@ -491,102 +1027,360 @@
   },
   "steps": [
    {
-    "t": "Draw a page of thirty small circles, one for each evening, and write the date under each."
-   },
-   {
-    "t": "Each evening, look for the moon. Shade the circle to show the dark part, and leave the bright part white. If clouds hide the moon, write cloudy. If you cannot find the moon at all, write that too.",
+    "t": "Day 1. Make your page. Draw thirty circles with a coin or a bottle cap, six in a row, five rows. Write the numbers 1 to 30 under them, and the name of the month at the top. Under the number you will write the date each day. The first circles in this example are filled in.",
     "pic": {
      "k": "draw",
-     "w": 170,
-     "h": 46,
+     "w": 200,
+     "h": 178,
      "items": [
       [
-       "dark",
-       "M7 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+       "paper",
+       "M0 0h200v176h-200Z"
       ],
       [
        "dark",
-       "M40 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+       "M9 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
       ],
       [
        "paper",
-       "M51 9A11 11 0 0 1 51 31A6 11 0 0 0 51 9"
+       "M19 20A10 10 0 0 1 19 40A8.4 10 0 0 0 19 20"
       ],
       [
        "dark",
-       "M73 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+       "M41 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
       ],
       [
        "paper",
-       "M84 9A11 11 0 0 1 84 31Z"
+       "M51 20A10 10 0 0 1 51 40A6.8 10 0 0 0 51 20"
       ],
       [
        "dark",
-       "M106 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+       "M73 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
       ],
       [
        "paper",
-       "M117 9A11 11 0 0 1 117 31A6 11 0 0 1 117 9"
+       "M83 20A10 10 0 0 1 83 40A4.8 10 0 0 0 83 20"
       ],
       [
        "dark",
-       "M139 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+       "M105 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
       ],
       [
        "paper",
-       "M139 20a11 11 0 1 0 22 0a11 11 0 1 0 -22 0"
+       "M115 20A10 10 0 0 1 115 40A2.8 10 0 0 0 115 20"
+      ],
+      [
+       "dark",
+       "M137 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M147 20A10 10 0 0 1 147 40A0.8 10 0 0 0 147 20"
+      ],
+      [
+       "dark",
+       "M169 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M179 20A10 10 0 0 1 179 40A1.0 10 0 0 1 179 20"
+      ],
+      [
+       "soft",
+       "M9 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M41 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M73 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M105 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M137 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M169 59a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M9 88a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M41 88a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M73 88a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M105 88a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M137 88a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M169 88a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M9 117a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M41 117a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M73 117a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M105 117a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M137 117a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M169 117a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M9 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M41 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M73 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M105 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M137 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M169 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
       ]
      ],
      "text": [
       [
-       18,
-       44,
-       "new"
+       100,
+       10,
+       "my moon diary: month ______"
+      ],
+      [
+       19,
+       49,
+       "1"
       ],
       [
        51,
-       44,
-       "crescent"
+       49,
+       "2"
       ],
       [
-       84,
-       44,
-       "half"
+       83,
+       49,
+       "3"
       ],
       [
-       117,
-       44,
-       "gibbous"
+       115,
+       49,
+       "4"
       ],
       [
-       150,
-       44,
-       "full"
+       147,
+       49,
+       "5"
+      ],
+      [
+       179,
+       49,
+       "6"
+      ],
+      [
+       19,
+       78,
+       "7"
+      ],
+      [
+       51,
+       78,
+       "8"
+      ],
+      [
+       83,
+       78,
+       "9"
+      ],
+      [
+       115,
+       78,
+       "10"
+      ],
+      [
+       147,
+       78,
+       "11"
+      ],
+      [
+       179,
+       78,
+       "12"
+      ],
+      [
+       19,
+       107,
+       "13"
+      ],
+      [
+       51,
+       107,
+       "14"
+      ],
+      [
+       83,
+       107,
+       "15"
+      ],
+      [
+       115,
+       107,
+       "16"
+      ],
+      [
+       147,
+       107,
+       "17"
+      ],
+      [
+       179,
+       107,
+       "18"
+      ],
+      [
+       19,
+       136,
+       "19"
+      ],
+      [
+       51,
+       136,
+       "20"
+      ],
+      [
+       83,
+       136,
+       "21"
+      ],
+      [
+       115,
+       136,
+       "22"
+      ],
+      [
+       147,
+       136,
+       "23"
+      ],
+      [
+       179,
+       136,
+       "24"
+      ],
+      [
+       19,
+       165,
+       "25"
+      ],
+      [
+       51,
+       165,
+       "26"
+      ],
+      [
+       83,
+       165,
+       "27"
+      ],
+      [
+       115,
+       165,
+       "28"
+      ],
+      [
+       147,
+       165,
+       "29"
+      ],
+      [
+       179,
+       165,
+       "30"
       ]
      ]
     }
    },
    {
-    "t": "Under the circle, note the time and where in the sky the moon was: low or high, and towards which side of your home.",
+    "t": "Work out when to look. From the thin new moon to the full moon, the moon is up in the evening, so look at the same time each evening, just after the light fades. After the full moon, the moon rises later each night. So look late at night with a grown-up, or in the early morning, when it is still up in the western sky. Do not look at the Sun. Stand so that the Sun is behind you or hidden by a building.",
     "pic": {
      "k": "cards",
      "c": [
-      "date",
-      "time",
-      "low or high in the sky?",
-      "towards which side of home?"
+      "thin moon: west, after sunset",
+      "growing: south, evening",
+      "full: east, at sunset",
+      "shrinking: late night, morning"
      ],
      "wide": 1
     }
    },
    {
-    "t": "After a week, look at your row. Is the bright part growing or shrinking? On which side of the moon does the light grow?"
+    "t": "Each day, find the moon. Shade the part of the circle that you cannot see, and leave the bright part white. Under the circle write the date, the time, and where the moon was. Here is what to write.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "date: 14 Dec",
+      "time: 7:10 pm",
+      "height: low or high?",
+      "side of home: E, S or W?"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Predict tomorrow's moon before you look: draw your guess in pencil beside the circle. Keep predicting each evening until the month is done."
+    "t": "If you cannot see the moon, write why: cloudy, hidden by a building, or not up yet. A day or two near the new moon you will not see it at all, because it is in the same part of the sky as the Sun. Write not seen. Never copy the shape from a phone or a calendar. This diary is what you saw."
+   },
+   {
+    "t": "After one week, look at your row. Is the bright part growing or shrinking? On which side of the moon does the bright part grow, the left or the right? Write your answer under the row. In India you will find it grows on the right side."
+   },
+   {
+    "t": "From day 8, before you look each day, draw your guess for today in pencil in the circle. Then look. If you were wrong, shade the real shape over it in pen. Count how many guesses were right at the end."
+   },
+   {
+    "t": "On day 30, count the days from your first full moon to the next, or from one half to the next. Write the number. Then write one sentence for this: next week the moon will look like..."
    }
   ],
-  "after": "How many days passed from one full moon to the next? Find your family's calendar and look for words like purnima and amavasya, or the names of the months. Many calendars in India follow the moon. Why was the moon on some evenings not there at all at your usual time?",
+  "after": "You now know that the moon's shape repeats in about 29 or 30 days. The moon makes no light of its own. The Sun lights half of it, and the shape we see depends on how much of that bright half faces us. Try to guess the date of the next full moon, then check it on your calendar. Look in it for purnima, amavasya and the names of the months, because many Indian calendars follow the moon. The Islamic calendar starts each month when the new crescent is first seen. Here is an honest question. The moon rises about fifty minutes later each day. Why do you think that is? Look at the times in your diary for a clue.",
   "topics": [
    "sci.sky",
    "sci.day-night-seasons"
@@ -597,11 +1391,11 @@
  },
  {
   "id": "shadowstick",
-  "name": "Shadow stick",
+  "name": "Shadow stick: find midday and north-south",
   "level": 3,
-  "idea": "The sun's path across the sky can be read from the ground, by watching one shadow move.",
-  "need": "a straight stick, a sunny open patch of ground, eight or nine small stones, a clock",
-  "about": "Before clocks and compasses, people told the time and found their direction with a stick in the ground. You can do both in one sunny day.",
+  "idea": "The Sun seems to travel across the sky because the Earth turns. One stick's shadow lets you watch this happen, and read midday and north-south from the ground.",
+  "need": "a straight stick as long as your forearm, flat ground that gets sun all day, 7 small stones, chalk or paper slips, a pencil, a ruler, a watch, a compass or phone compass, a grown-up nearby",
+  "about": "You will watch one shadow all day and mark where its tip is every hour. By afternoon your stones make a curve. You will use the curve to find the true middle of the day, and a north-south line on the ground. In old Sanskrit books this stick is called a shanku. People used it long before compasses.",
   "cover": {
    "k": "draw",
    "w": 170,
@@ -648,7 +1442,10 @@
   },
   "steps": [
    {
-    "t": "Push the stick upright into flat ground where the sun will shine all day. Make sure it stands straight.",
+    "t": "Pick a sunny day. You will work from 9 in the morning to 3 in the afternoon. If clouds cover the Sun for a while, mark only when the Sun is out. If it is cloudy all day, try another day."
+   },
+   {
+    "t": "Set up the stick. Choose flat ground where the Sun shines on it from 9 to 3, with no wall or tree shadow. Push the stick firmly upright. Check it is straight by looking at it next to a door edge, from two sides. On a balcony, tape a sheet of paper to the floor and stand a pencil in a lump of clay. Ask everyone at home not to move it.",
     "pic": {
      "k": "draw",
      "w": 170,
@@ -695,17 +1492,109 @@
     }
    },
    {
-    "t": "Put a stone exactly at the tip of the stick's shadow. Write the time on the stone with chalk, or note it in your journal."
+    "t": "At 9:00, put a stone exactly at the tip of the stick's shadow. The tip is a bit blurry, so put the stone in the middle of the blur. Write the time on a paper slip under the stone, or on the stone in chalk. Never look at the Sun. Look only at the shadow on the ground."
    },
    {
-    "t": "Come back every hour and place a new stone at the tip of the shadow. Never look straight at the sun. Look only at the shadow."
+    "t": "Do the same at 10, 11, 12, 1, 2 and 3. If you miss an hour, skip it and write that you did. At each stone, also measure the shadow with a ruler from the stick's foot to the stone. Write the time and the length in a table.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 98,
+     "items": [
+      [
+       "paper",
+       "M0 0h150v84h-150Z"
+      ],
+      [
+       "thin",
+       "M0 14H150M0 28H150M0 42H150M0 56H150M0 70H150M0 84H150M50 0V84M100 0V84"
+      ]
+     ],
+     "text": [
+      [
+       25.0,
+       10,
+       "time"
+      ],
+      [
+       75.0,
+       10,
+       "shadow"
+      ],
+      [
+       125.0,
+       10,
+       "noon?"
+      ],
+      [
+       25.0,
+       24,
+       "9:00"
+      ],
+      [
+       75.0,
+       24,
+       "48 cm"
+      ],
+      [
+       25.0,
+       38,
+       "10:00"
+      ],
+      [
+       75.0,
+       38,
+       "33 cm"
+      ],
+      [
+       25.0,
+       52,
+       "11:00"
+      ],
+      [
+       75.0,
+       52,
+       "23 cm"
+      ],
+      [
+       25.0,
+       66,
+       "12:00"
+      ],
+      [
+       75.0,
+       66,
+       "19 cm"
+      ],
+      [
+       125.0,
+       66,
+       "shortest"
+      ],
+      [
+       25.0,
+       80,
+       "1:00"
+      ],
+      [
+       75.0,
+       80,
+       "24 cm"
+      ],
+      [
+       75,
+       94,
+       "example only"
+      ]
+     ]
+    }
    },
    {
-    "t": "By evening the stones make a curve. Find the stone nearest to the stick: the shortest shadow of the day. At what time was it?",
+    "t": "At 3 o'clock, look at your stones. They make a curve. Find the stone nearest the stick. That is the shortest shadow of the day. At what time was it? The curve will bend a little differently in different months.",
     "pic": {
      "k": "draw",
      "w": 170,
-     "h": 96,
+     "h": 100,
      "items": [
       [
        "dark",
@@ -738,53 +1627,97 @@
       [
        "soft",
        "M146 50a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
-      ],
-      [
-       "red",
-       "M85 84V28"
       ]
      ],
      "text": [
       [
        85,
-       96,
-       "stick"
+       97,
+       "stick, seen from above"
       ],
       [
        20,
        66,
-       "9"
+       "9 am"
       ],
       [
        85,
        18,
-       "shortest"
+       "shortest: noon"
       ],
       [
        150,
        66,
-       "3"
+       "3 pm"
       ]
      ]
     }
    },
    {
-    "t": "Draw a line on the ground from the stick to that stone. This line runs north and south. The sun was at its highest at that moment, and that is your true midday."
+    "t": "Draw a line on the ground from the stick's foot through that stone, and make it longer. The Sun was at its highest at that moment, so this is true midday. The line runs north and south.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 110,
+     "items": [
+      [
+       "dark",
+       "M82 90a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M81 28a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "red",
+       "M85 90V14"
+      ],
+      [
+       "soft",
+       "M16 50a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M146 50a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "thin",
+       "M85 90H160"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       106,
+       "stick"
+      ],
+      [
+       120,
+       34,
+       "noon stone"
+      ],
+      [
+       85,
+       8,
+       "north-south line"
+      ]
+     ]
+    }
    },
    {
-    "t": "Check with a compass or a phone. Then ask: was your true midday at twelve o'clock exactly?",
+    "t": "Check it with a compass or a phone compass, with a grown-up. Which end of the line is north? Was your true midday at 12:00 exactly? India keeps one clock time for the whole country. So the Sun is highest earlier in the east and later in the west: about 12:40 in Mumbai, 12:10 in Chennai, 11:35 in Kolkata, 11:25 in Guwahati.",
     "pic": {
      "k": "cards",
      "c": [
       "shortest shadow at: ___",
-      "my line points: north and south",
-      "compass says: ___"
+      "my line points north and south",
+      "compass says north is: ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Leave the stick, or mark the spot, and repeat on one day each month. Does the shortest shadow stay the same length through the year? Jantar Mantar in Jaipur and Delhi are giant stone instruments built about 300 years ago to do exactly what your stick does.",
+  "after": "You now know how to find true midday and a north-south line with one stick. Leave the stick, or mark the spot, and repeat on the 21st of each month. Does the shortest shadow stay the same length through the year? Here is an honest question. In Chennai, around late April and late August, the noon shadow almost disappears. The Sun is almost overhead. Why would it be that in other months it is not? Jantar Mantar in Jaipur and Delhi are giant stone instruments built about 300 years ago to do what your stick does.",
   "topics": [
    "sci.day-night-seasons",
    "sci.light",
@@ -797,11 +1730,11 @@
  },
  {
   "id": "adopttree",
-  "name": "Adopt a tree",
+  "name": "One tree journal",
   "level": 3,
-  "idea": "A tree is not one being alone. A tree is a home, a kitchen and a meeting place for hundreds of others.",
-  "need": "a notebook, a pencil, a crayon, a long piece of string, a tree you can visit often",
-  "about": "Choose one tree near your home and get to know them properly, the way you would know a friend: what they look like, how they change, and who comes to visit.",
+  "idea": "A tree is not alone. A tree is a home, a food store and a meeting place for many other beings.",
+  "need": "a notebook, a pencil, a crayon, thin paper, a long piece of string, a ruler or tape measure, a tree you can visit often",
+  "about": "You will get to know one tree near your home. You will draw their shape, take a bark rubbing, measure how wide they are, and list who visits. Then you will visit every week for a month and write how the tree changes. At the end you will have a tree journal of about six pages.",
   "cover": {
    "k": "web",
    "w": 200,
@@ -819,7 +1752,7 @@
     ],
     [
      100,
-     12,
+     10,
      "birds"
     ],
     [
@@ -863,26 +1796,94 @@
   },
   "steps": [
    {
-    "t": "Choose your tree. Stand back and draw the whole shape: is the crown round, tall, spreading, drooping?"
+    "t": "Day 1. Choose your tree. Pick one you can reach in a few minutes and sit near safely: away from the road, with no dead branches above, and not a coconut palm. Do not climb. Write the date, the time and the weather. Write the tree's name. If you do not know it, give a nickname and ask a grown-up or a neighbour later."
    },
    {
-    "t": "Go close. Make a rubbing of the bark with paper and crayon. Put a string around the trunk at the height of your chest, and measure the string. That is the tree's girth.",
+    "t": "Stand back and draw the whole shape of the tree. Is the crown round, tall, spreading or drooping? Then draw one leaf and one twig close up. Write what the leaves, flowers or fruit are doing today.",
+    "pic": {
+     "k": "draw",
+     "w": 220,
+     "h": 90,
+     "items": [
+      [
+       "soft",
+       "M10 30a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+      ],
+      [
+       "fill",
+       "M27 50h6v28h-6Z"
+      ],
+      [
+       "soft",
+       "M80 10C68 25 66 55 80 62C94 55 92 25 80 10Z"
+      ],
+      [
+       "fill",
+       "M77 62h6v16h-6Z"
+      ],
+      [
+       "soft",
+       "M110 40C120 12 170 12 180 40C170 52 120 52 110 40Z"
+      ],
+      [
+       "fill",
+       "M142 50h6v28h-6Z"
+      ],
+      [
+       "soft",
+       "M195 28C195 12 215 12 215 28C215 45 195 55 195 28Z"
+      ],
+      [
+       "thin",
+       "M200 26V56M206 26V60M212 28V56"
+      ],
+      [
+       "fill",
+       "M203 48h4v30h-4Z"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       88,
+       "round"
+      ],
+      [
+       80,
+       88,
+       "tall"
+      ],
+      [
+       145,
+       88,
+       "spreading"
+      ],
+      [
+       200,
+       88,
+       "drooping"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Day 2. Go close and make a rubbing of the bark. Hold thin paper on the trunk and rub with the side of a crayon. Then wind the string once round the trunk at the height of your chest. Hold the place where it meets, lay the string along a ruler, and write the length in cm. This is the tree's girth.",
     "pic": {
      "k": "cards",
      "c": [
-      "name, if you know it",
+      "name, or my nickname: ___",
       "girth: ___ cm",
-      "bark: smooth, cracked, flaky?",
-      "leaves, flowers, fruit today"
+      "bark: smooth, cracked or flaky?",
+      "leaves, flowers, fruit: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Sit beside the tree for ten minutes and list everyone you see on or around the tree: ants, birds, squirrels, spiders, moss, fungi, other plants."
+    "t": "Day 3. Sit near the tree for ten minutes. List every being you see on or around the tree: ants, birds, squirrels, spiders, bees, caterpillars, moss, fungi, other plants. Beside each, write what they are doing, such as ants walking up the trunk. Look but do not touch. Keep away from bees, wasps and nests. Do not sit on an ant trail. If you see nobody, look under leaves and in the bark, or come back early in the morning."
    },
    {
-    "t": "Draw the tree in the middle of a page and the visitors around it, with a line from each to the tree. What does each one get from the tree? Does the tree get anything back?",
+    "t": "Day 4. Draw your tree in the middle of a page. Draw each visitor around them. Draw an arrow for each thing that is given: from the tree to the visitor, or from the visitor to the tree. A bird eats fruit, and later carries the seed away. That is two arrows. What does each visitor get? What does the tree get?",
     "pic": {
      "k": "web",
      "w": 200,
@@ -900,7 +1901,7 @@
       ],
       [
        100,
-       12,
+       10,
        "birds"
       ],
       [
@@ -921,33 +1922,58 @@
      ],
      "links": [
       [
-       1,
-       0
+       0,
+       2
       ],
       [
        2,
        0
       ],
       [
-       3,
+       0,
+       3
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       5,
        0
+      ],
+      [
+       0,
+       5
       ],
       [
        4,
        0
       ],
       [
-       5,
-       0
+       0,
+       4
       ]
      ]
     }
    },
    {
-    "t": "Visit once a month and make a new page each time. Note new leaves, flowers, fruit, falling leaves."
+    "t": "Now visit once a week for four weeks, at the same time of day. Each visit, start a new page. Write the date and weather. Tick none, few or many for each line below, and draw one thing that is new.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "new leaves: none few many",
+      "flowers: none few many",
+      "fruit: none few many",
+      "leaves falling: none few many"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "After four weeks, lay your pages side by side. What changed? Then keep visiting once a month for a year if you can. Trees change slowly, so months show more than days."
    }
   ],
-  "after": "After some months, lay your pages side by side. When did the tree flower? When did most visitors come? Children all over India send notes like yours to a project called SeasonWatch, which studies how trees respond as the climate changes.",
+  "after": "You now know that one tree is a home and a food store for many beings, and that the tree changes through the weeks. Try joining SeasonWatch, a project run by the Nature Conservation Foundation in India, where children and schools record the leaves, flowers and fruit of one tree every week. Ask a teacher about it. Here is an honest question. Some trees, such as peepal and neem, drop old leaves in late winter and grow new ones. Others stay green. Why might different trees keep different calendars? Does your tree get anything back from the beings who visit them?",
   "topics": [
    "sci.plants",
    "sci.habitats"
@@ -958,26 +1984,116 @@
  },
  {
   "id": "square",
-  "name": "One square of ground",
+  "name": "Compare two squares of ground",
   "level": 4,
-  "idea": "To know a large place, study a small piece of it very carefully, and then compare pieces.",
-  "need": "four sticks, a piece of string about four hand-spans long, a notebook, a magnifying glass if you have one",
-  "about": "A patch of ground no bigger than a newspaper can hold more kinds of living beings than you would guess. Scientists who study fields and forests use exactly this method.",
+  "idea": "To know a large place, study one small piece of it very carefully. Then study a second piece and compare the two.",
+  "need": "four sticks or pencils, string about 2 metres long (as long as a door is tall), a notebook, a pencil, a watch, a magnifying glass if you have one, shoes or chappals, a grown-up nearby",
+  "about": "You will mark a small square on the ground and count every kind of living being in it for ten minutes. A day later you will do the same in a very different place. You will end with two filled pages and a chart that compare them. Scientists who study fields and forests use this same method, and call the square a quadrat.",
   "cover": {
-   "k": "grid",
-   "rows": [
-    "....",
-    "....",
-    "....",
-    "...."
+   "k": "draw",
+   "w": 130,
+   "h": 130,
+   "items": [
+    [
+     "soft",
+     "M20 20h90v90h-90Z"
+    ],
+    [
+     "cut",
+     "M20 20H110V110H20Z"
+    ],
+    [
+     "dark",
+     "M16 16h8v8h-8Z"
+    ],
+    [
+     "dark",
+     "M106 16h8v8h-8Z"
+    ],
+    [
+     "dark",
+     "M16 106h8v8h-8Z"
+    ],
+    [
+     "dark",
+     "M106 106h8v8h-8Z"
+    ]
+   ],
+   "text": [
+    [
+     65,
+     12,
+     "2 forearms, 50 cm"
+    ],
+    [
+     65,
+     68,
+     "your square"
+    ],
+    [
+     65,
+     126,
+     "stick at each corner"
+    ]
    ]
   },
   "steps": [
    {
-    "t": "Mark out a square on the ground with four sticks and string, each side as long as your forearm. Choose a place that is a little wild."
+    "t": "Day 1. Choose your first square. Pick a place that is a little wild: a corner of a park or field, the edge of a school yard, under a tree, a flower pot, or a crack in a wall. Keep away from roads and water. Wear shoes or chappals. A grown-up should be close."
    },
    {
-    "t": "Draw the square in your journal and divide it into smaller squares, so that you can record where things are.",
+    "t": "Put a stick in the ground at each corner of a square. Each side should be two forearms long, about 50 cm. Tie the string round the four sticks. If the ground is paved, lay four pencils as the edges.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 130,
+     "items": [
+      [
+       "soft",
+       "M20 20h90v90h-90Z"
+      ],
+      [
+       "cut",
+       "M20 20H110V110H20Z"
+      ],
+      [
+       "dark",
+       "M16 16h8v8h-8Z"
+      ],
+      [
+       "dark",
+       "M106 16h8v8h-8Z"
+      ],
+      [
+       "dark",
+       "M16 106h8v8h-8Z"
+      ],
+      [
+       "dark",
+       "M106 106h8v8h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       12,
+       "2 forearms, 50 cm"
+      ],
+      [
+       65,
+       68,
+       "your square"
+      ],
+      [
+       65,
+       126,
+       "stick at each corner"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "In your journal, draw your square big. Divide it into sixteen smaller squares, four rows of four. Write the date, the time, the weather and the kind of ground: grass, soil, paving or under a tree.",
     "pic": {
      "k": "grid",
      "rows": [
@@ -989,10 +2105,10 @@
     }
    },
    {
-    "t": "Look without touching for ten minutes. Count every kind of plant, and every animal who passes through: ants, beetles, spiders, worms, snails. Kneel and look closely. Disturb nothing, and lift no stones without putting them back."
+    "t": "Kneel at the edge and look for ten minutes by the clock. Do not step in. Do not put your hands in the grass or in holes. Do not lift stones, because scorpions and snakes hide under them. Stay away from bees, wasps and red ants. Every different-looking plant or animal gets a letter. Draw it in the small square where you saw it. You do not need names."
    },
    {
-    "t": "Write two numbers: how many different kinds you found, and how many beings in all.",
+    "t": "Count each kind. For ants and other tiny crowds, count up to 20 and then write 20+. Look for ants, beetles, spiders, snails, worms, flies, butterflies, grasshoppers, and plants, moss and tiny seedlings. If you find nothing, write 0. That is a real result. Then write three numbers.",
     "pic": {
      "k": "cards",
      "c": [
@@ -1004,21 +2120,87 @@
     }
    },
    {
-    "t": "Now mark a second square in a very different place: a mown lawn, a paved yard, under a tree. Guess first, then count again."
+    "t": "Day 2. At the same time of day, mark a second square in a very different place: a mown lawn, a paved yard, bare ground, or under a tree. Before you look, write a guess: more kinds, fewer kinds, or the same, and why. Then do the same ten minutes."
    },
    {
-    "t": "Compare the two squares. Which had more kinds of beings? What is different about the two places?",
+    "t": "Compare. Write both results and draw them as bars, side by side. Which square had more kinds? Which had more beings? What is different about the two places? Before you go, leave everything as you found it, and wash your hands.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "square 1: ___ kinds, ___ beings",
-      "square 2: ___ kinds, ___ beings"
+     "k": "draw",
+     "w": 150,
+     "h": 100,
+     "items": [
+      [
+       "thin",
+       "M6 84H144"
+      ],
+      [
+       "fill",
+       "M14.2 60h18v24h-18Z"
+      ],
+      [
+       "soft",
+       "M48.8 72h18v12h-18Z"
+      ],
+      [
+       "fill",
+       "M83.2 28h18v56h-18Z"
+      ],
+      [
+       "soft",
+       "M117.8 48h18v36h-18Z"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       23.2,
+       57,
+       "6"
+      ],
+      [
+       23.2,
+       95,
+       "kinds 1"
+      ],
+      [
+       57.8,
+       69,
+       "3"
+      ],
+      [
+       57.8,
+       95,
+       "kinds 2"
+      ],
+      [
+       92.2,
+       25,
+       "14"
+      ],
+      [
+       92.2,
+       95,
+       "beings 1"
+      ],
+      [
+       126.8,
+       45,
+       "9"
+      ],
+      [
+       126.8,
+       95,
+       "beings 2"
+      ],
+      [
+       75.0,
+       10,
+       "example: two squares"
+      ]
+     ]
     }
    }
   ],
-  "after": "Why might a tidy lawn hold fewer kinds of beings than a wild corner? If you wanted more beings to live near your home, what would you change, and what would you leave alone? Come back after rain and count again.",
+  "after": "You now know that two places very near each other can hold different beings. Try the same squares after rain and count again. Here is an honest question. You counted only for ten minutes, and only what you could see. What might you have missed, such as animals in the soil? How could you find out? Why might a tidy lawn hold fewer kinds than a wild corner? If you wanted more beings near your home, what would you change and what would you leave alone?",
   "topics": [
    "sci.habitats",
    "sci.ecology",
@@ -1032,129 +2214,439 @@
  },
  {
   "id": "weather",
-  "name": "Weather station",
+  "name": "Two-week weather record",
   "level": 4,
-  "idea": "Weather feels random from day to day. Measured and written down, it shows patterns.",
-  "need": "a straight-sided plastic bottle, scissors (a grown-up cuts), a ruler, a marker, a ribbon, a notebook",
-  "about": "Weather scientists depend on thousands of people measuring the same things each day in the same way. Set up your own small station and keep the record for two weeks.",
+  "idea": "Weather feels random from one day to the next. When you measure it the same way every day and write it down, patterns begin to show.",
+  "need": "a straight-sided plastic bottle, scissors (a grown-up cuts), a ruler, a waterproof marker, tape, a ribbon about 30 cm long, a stick, some stones, a notebook, a compass or phone compass",
+  "about": "You will build a rain gauge and a wind ribbon and use them every day for two weeks. Each day you write four things in a table. At the end you will have a table, a bar chart of the rain, and a count of the winds. Weather scientists keep records in much the same way.",
   "cover": {
    "k": "draw",
-   "w": 110,
-   "h": 130,
+   "w": 140,
+   "h": 146,
    "items": [
     [
      "cut",
-     "M30 20V120H80V20"
+     "M30 30V122H80V30"
     ],
     [
      "cut",
-     "M24 6L46 34M86 6L64 34"
+     "M30 30L48 66H62L80 30"
     ],
     [
      "soft",
-     "M31 92h48v27h-48Z"
+     "M31 100h48v22h-48Z"
     ],
     [
      "thin",
-     "M80 110H88M80 100H88M80 90H88M80 80H88M80 70H88M80 60H88"
+     "M80 122H88M80 112H88M80 102H88M80 92H88M80 82H88"
     ]
    ],
    "text": [
     [
-     98,
-     113,
-     "1"
+     55,
+     22,
+     "funnel"
     ],
     [
-     98,
-     93,
-     "3"
+     96,
+     125,
+     "0"
     ],
     [
-     98,
-     73,
-     "5"
+     104,
+     105,
+     "10 mm"
+    ],
+    [
+     104,
+     85,
+     "20 mm"
     ],
     [
      55,
-     110,
-     "rain"
+     138,
+     "water level = 0"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Make a rain gauge. Ask a grown-up to cut the top third off a bottle. Turn the top upside down and sit it in the bottom part, as a funnel. Mark centimetres up the side with a ruler.",
+    "t": "Make the rain gauge. Ask a grown-up to cut the top third off the bottle. Choose a bottle with straight sides. Turn the top upside down and push it into the bottom part as a funnel. Tape it. The funnel keeps rain from drying away.",
     "pic": {
      "k": "draw",
-     "w": 110,
-     "h": 130,
+     "w": 140,
+     "h": 146,
      "items": [
       [
        "cut",
-       "M30 20V120H80V20"
+       "M30 30V122H80V30"
       ],
       [
        "cut",
-       "M24 6L46 34M86 6L64 34"
+       "M30 30L48 66H62L80 30"
       ],
       [
        "soft",
-       "M31 92h48v27h-48Z"
+       "M31 100h48v22h-48Z"
       ],
       [
        "thin",
-       "M80 110H88M80 100H88M80 90H88M80 80H88M80 70H88M80 60H88"
+       "M80 122H88M80 112H88M80 102H88M80 92H88M80 82H88"
       ]
      ],
      "text": [
       [
-       98,
-       113,
-       "1"
+       55,
+       22,
+       "funnel"
       ],
       [
-       98,
-       93,
-       "3"
+       96,
+       125,
+       "0"
       ],
       [
-       98,
-       73,
-       "5"
+       104,
+       105,
+       "10 mm"
+      ],
+      [
+       104,
+       85,
+       "20 mm"
       ],
       [
        55,
-       110,
-       "rain"
+       138,
+       "water level = 0"
       ]
      ]
     }
    },
    {
-    "t": "Stand the gauge in the open, away from walls and trees, and wedge it with stones so that the wind cannot knock it over."
+    "t": "Mark the scale. Pour in a little water until the bumpy bottom is covered and the level is flat. Mark that level 0 with the marker. Then mark every 5 mm above it with the ruler, and write 10, 20, 30 beside the marks. 10 mm is 1 cm."
    },
    {
-    "t": "Tie a ribbon to a stick or railing in an open place. The ribbon streams away from where the wind comes from. Work out north, south, east and west with your shadow stick or a compass."
+    "t": "Put the gauge in an open place, away from walls, trees and dripping roofs. On a balcony, put it on the floor in an open corner. Wedge it with stones so wind cannot knock it over. Do not lean over a railing."
    },
    {
-    "t": "Each day at the same time, record four things. Empty the gauge after you read it.",
+    "t": "Make a wind ribbon. Tie the ribbon to a stick or a railing in an open place. The ribbon points away from where the wind comes from. Wind from the west is called a west wind. Use a compass or a phone compass to see which way is west.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "rain in the gauge: ___ cm",
-      "wind: from which direction?",
-      "sky: clear, some cloud, all cloud",
-      "how the air feels: hot, warm, cool"
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "thin",
+       "M0 80H190"
+      ],
+      [
+       "cut",
+       "M60 80V20"
+      ],
+      [
+       "thin",
+       "M60 24Q90 14 120 26Q140 36 160 30"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       34,
+       16,
+       "wind from here"
+      ],
+      [
+       150,
+       14,
+       "ribbon points away"
+      ],
+      [
+       60,
+       92,
+       "stick"
+      ],
+      [
+       145,
+       60,
+       "wind blows this way"
+      ]
+     ]
     }
    },
    {
-    "t": "Keep the record for fourteen days. Then draw a bar for each day's rain."
+    "t": "Pick one time, such as 8 in the morning before school. India's weather department reads its rain gauges every morning at 8:30. Each day at that time, fill in one row of a table: rain in mm, wind from which direction, sky (clear, some cloud, all cloud), and how the air feels (hot, warm, cool). Then empty the gauge. In thunder or lightning, stay inside and read it later.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 84,
+     "items": [
+      [
+       "paper",
+       "M0 0h210v70h-210Z"
+      ],
+      [
+       "thin",
+       "M0 14H210M0 28H210M0 42H210M0 56H210M0 70H210M24 0V70M64 0V70M124 0V70M168 0V70"
+      ]
+     ],
+     "text": [
+      [
+       12.0,
+       10,
+       "day"
+      ],
+      [
+       44.0,
+       10,
+       "rain mm"
+      ],
+      [
+       94.0,
+       10,
+       "wind from"
+      ],
+      [
+       146.0,
+       10,
+       "sky"
+      ],
+      [
+       189.0,
+       10,
+       "air"
+      ],
+      [
+       12.0,
+       24,
+       "1"
+      ],
+      [
+       44.0,
+       24,
+       "0"
+      ],
+      [
+       94.0,
+       24,
+       "west"
+      ],
+      [
+       146.0,
+       24,
+       "clear"
+      ],
+      [
+       189.0,
+       24,
+       "hot"
+      ],
+      [
+       12.0,
+       38,
+       "2"
+      ],
+      [
+       44.0,
+       38,
+       "12"
+      ],
+      [
+       94.0,
+       38,
+       "south-west"
+      ],
+      [
+       146.0,
+       38,
+       "all cloud"
+      ],
+      [
+       189.0,
+       38,
+       "warm"
+      ],
+      [
+       12.0,
+       52,
+       "3"
+      ],
+      [
+       44.0,
+       52,
+       "4"
+      ],
+      [
+       94.0,
+       52,
+       "south-west"
+      ],
+      [
+       146.0,
+       52,
+       "some"
+      ],
+      [
+       189.0,
+       52,
+       "warm"
+      ],
+      [
+       12.0,
+       66,
+       "4"
+      ],
+      [
+       44.0,
+       66,
+       "0"
+      ],
+      [
+       94.0,
+       66,
+       "west"
+      ],
+      [
+       146.0,
+       66,
+       "clear"
+      ],
+      [
+       189.0,
+       66,
+       "hot"
+      ],
+      [
+       105,
+       80,
+       "example only"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "If no rain falls, write 0. That is a real result. Dry weeks still show wind and sky patterns. You can start again when the rains come. In India the rains arrive at different times: June in Kerala, October to December in Tamil Nadu."
+   },
+   {
+    "t": "After fourteen days, draw a bar for each day's rain, as tall as the number of mm. Then count: on how many days did the wind come from each direction? Write the counts down.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 100,
+     "items": [
+      [
+       "thin",
+       "M6 84H204"
+      ],
+      [
+       "fill",
+       "M13.1 84h14v0h-14Z"
+      ],
+      [
+       "fill",
+       "M41.4 60h14v24h-14Z"
+      ],
+      [
+       "fill",
+       "M69.7 76h14v8h-14Z"
+      ],
+      [
+       "fill",
+       "M98.0 84h14v0h-14Z"
+      ],
+      [
+       "fill",
+       "M126.3 84h14v0h-14Z"
+      ],
+      [
+       "fill",
+       "M154.6 34h14v50h-14Z"
+      ],
+      [
+       "fill",
+       "M182.9 68h14v16h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       20.1,
+       81,
+       "0"
+      ],
+      [
+       20.1,
+       95,
+       "1"
+      ],
+      [
+       48.4,
+       57,
+       "12"
+      ],
+      [
+       48.4,
+       95,
+       "2"
+      ],
+      [
+       76.7,
+       73,
+       "4"
+      ],
+      [
+       76.7,
+       95,
+       "3"
+      ],
+      [
+       105.0,
+       81,
+       "0"
+      ],
+      [
+       105.0,
+       95,
+       "4"
+      ],
+      [
+       133.3,
+       81,
+       "0"
+      ],
+      [
+       133.3,
+       95,
+       "5"
+      ],
+      [
+       161.6,
+       31,
+       "25"
+      ],
+      [
+       161.6,
+       95,
+       "6"
+      ],
+      [
+       189.9,
+       65,
+       "8"
+      ],
+      [
+       189.9,
+       95,
+       "7"
+      ],
+      [
+       105.0,
+       10,
+       "rain in mm each day (example)"
+      ]
+     ]
+    }
    }
   ],
-  "after": "Did the wind come from the same direction on rainy days? Compare your record with the weather report for your town. In India the monsoon winds turn round completely between summer and winter. From which direction does your rain come?",
+  "after": "You now know how to measure rain and wind, and write them in a table. Did the wind come from the same direction on rainy days? Compare your record with the weather report for your town. In India the monsoon winds turn round completely between summer and winter, and bring rain from the south-west in summer and the north-east to Tamil Nadu in October to December. From which direction does your rain come? Here is an honest question. Your gauge catches rain at one spot, but a city can have a downpour on one street and none on the next. How could we know how much rain a whole city gets?",
   "topics": [
    "sci.weather",
    "sci.air"
@@ -1167,11 +2659,11 @@
  },
  {
   "id": "seasonwheel",
-  "name": "Wheel of the year",
+  "name": "Season wheel of my place",
   "level": 5,
-  "idea": "The year turns in a circle, and each living being keeps their own calendar within it.",
-  "need": "a large sheet of paper, a plate to draw around, colours, your journal pages from the whole year",
-  "about": "Many Indian traditions count six seasons, not four. Draw the year as a wheel and fill it with what really happens where you live, from your own notes.",
+  "idea": "The year goes round in a circle. Plants, animals and people each follow their own calendar inside it. Writing them on one wheel lets you compare them.",
+  "need": "a large sheet of paper, a plate to draw round, scissors, colours, a pencil, a ruler, any journal pages you have, and someone older to ask: a grandparent, a neighbour, a farmer or gardener",
+  "about": "You will make a wheel with six seasons and fill each slice with real things from your own place: flowers, birds, rain, festivals and food. You can make most of it in a week from memory and by asking people. Then you keep adding for a year, so the wheel shows how your place really changes.",
   "cover": {
    "k": "draw",
    "w": 160,
@@ -1187,133 +2679,273 @@
     ],
     [
      "soft",
-     "M64 80a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+     "M66 80a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
     ]
    ],
    "text": [
     [
-     103.0,
-     44.2,
+     80,
+     84,
+     "year"
+    ],
+    [
+     102.5,
+     45.0,
      "Vasanta"
     ],
     [
-     126.0,
+     125.0,
      84.0,
      "Grishma"
     ],
     [
-     103.0,
-     123.8,
+     102.5,
+     123.0,
      "Varsha"
     ],
     [
-     57.0,
-     123.8,
+     57.5,
+     123.0,
      "Sharad"
     ],
     [
-     34.0,
+     35.0,
      84.0,
      "Hemanta"
     ],
     [
-     57.0,
-     44.2,
+     57.5,
+     45.0,
      "Shishira"
-    ],
-    [
-     80,
-     84,
-     "year"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Draw a large circle and divide it into six parts, like slices. Name them with the six seasons, or with the names your family uses.",
+    "t": "Day 1. Draw round a plate to make a circle, and cut it out. Fold it in half. Then fold the half into three equal parts, like folding a letter. Open it. The folds divide the circle into six slices. Draw over the folds with a ruler. Write year in the middle."
+   },
+   {
+    "t": "Name the slices. Many Indian traditions count six seasons, not four. Write one name in each slice, going round. Around the outside write the months. Here are the common names and months for much of India.",
     "pic": {
      "k": "draw",
-     "w": 160,
-     "h": 160,
+     "w": 240,
+     "h": 240,
      "items": [
       [
        "paper",
-       "M10 80a70 70 0 1 0 140 0a70 70 0 1 0 -140 0"
+       "M8 120a112 112 0 1 0 224 0a112 112 0 1 0 -224 0"
       ],
       [
        "thin",
-       "M80 80L80.0 10.0M80 80L140.6 45.0M80 80L140.6 115.0M80 80L80.0 150.0M80 80L19.4 115.0M80 80L19.4 45.0"
+       "M120 120L120.0 8.0M120 120L217.0 64.0M120 120L217.0 176.0M120 120L120.0 232.0M120 120L23.0 176.0M120 120L23.0 64.0"
       ],
       [
        "soft",
-       "M64 80a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+       "M106 120a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
       ]
      ],
      "text": [
       [
-       103.0,
-       44.2,
+       120,
+       124,
+       "year"
+      ],
+      [
+       146.0,
+       79.0,
        "Vasanta"
       ],
       [
-       126.0,
-       84.0,
+       163.0,
+       49.5,
+       "Mar-Apr"
+      ],
+      [
+       172.0,
+       124.0,
        "Grishma"
       ],
       [
-       103.0,
-       123.8,
+       206.0,
+       124.0,
+       "May-Jun"
+      ],
+      [
+       146.0,
+       169.0,
        "Varsha"
       ],
       [
-       57.0,
-       123.8,
+       163.0,
+       198.5,
+       "Jul-Aug"
+      ],
+      [
+       94.0,
+       169.0,
        "Sharad"
       ],
       [
-       34.0,
-       84.0,
+       77.0,
+       198.5,
+       "Sep-Oct"
+      ],
+      [
+       68.0,
+       124.0,
        "Hemanta"
       ],
       [
-       57.0,
-       44.2,
+       34.0,
+       124.0,
+       "Nov-Dec"
+      ],
+      [
+       94.0,
+       79.0,
        "Shishira"
       ],
       [
-       80,
-       84,
-       "year"
+       77.0,
+       49.5,
+       "Jan-Feb"
       ]
      ]
     }
    },
    {
-    "t": "Around the outside, write the months that belong to each season where you live. Ask older people: seasons do not fall the same way in Kerala, Ladakh and Bengal.",
+    "t": "Your place may be different. Kerala and Tamil Nadu get rain at different times, Ladakh has snow, and Bengal has its own calendar. In Tamil the six seasons are ilavenil, mudhuvenil, kaar, koothir, munpani and pinpani. Rename the slices and change the months to match what you see and what elders tell you. The slices do not have to be equal."
+   },
+   {
+    "t": "Days 2 and 3. Ask three older people the same three questions. When does the first rain come? Which tree flowers first? When do the cool mornings begin? Write what they say in pencil in the right slice, and write who said it. If they disagree, write both."
+   },
+   {
+    "t": "Days 4 to 6. Add what you know yourself. When did the koel start calling? When did the mango or neem flower? When did the first mosquitoes, dragonflies and frogs come? Use your own journal pages, bird counts and weather record. Here is an example filled slice by slice. No journal yet? Write three things you see today in the slice we are in now.",
     "pic": {
-     "k": "cards",
-     "c": [
-      "Vasanta: spring",
-      "Grishma: summer",
-      "Varsha: rains",
-      "Sharad: autumn",
-      "Hemanta: early winter",
-      "Shishira: late winter"
+     "k": "draw",
+     "w": 240,
+     "h": 240,
+     "items": [
+      [
+       "paper",
+       "M8 120a112 112 0 1 0 224 0a112 112 0 1 0 -224 0"
+      ],
+      [
+       "thin",
+       "M120 120L120.0 8.0M120 120L217.0 64.0M120 120L217.0 176.0M120 120L120.0 232.0M120 120L23.0 176.0M120 120L23.0 64.0"
+      ],
+      [
+       "soft",
+       "M106 120a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       120,
+       124,
+       "year"
+      ],
+      [
+       139.0,
+       91.1,
+       "Vasanta"
+      ],
+      [
+       161.0,
+       48.0,
+       "mango bloom"
+      ],
+      [
+       161.0,
+       59.0,
+       "koel calls"
+      ],
+      [
+       158.0,
+       124.0,
+       "Grishma"
+      ],
+      [
+       202.0,
+       119.0,
+       "hot, dry"
+      ],
+      [
+       202.0,
+       130.0,
+       "mango fruit"
+      ],
+      [
+       139.0,
+       156.9,
+       "Varsha"
+      ],
+      [
+       161.0,
+       190.0,
+       "first rain"
+      ],
+      [
+       161.0,
+       201.0,
+       "frogs call"
+      ],
+      [
+       101.0,
+       156.9,
+       "Sharad"
+      ],
+      [
+       79.0,
+       190.0,
+       "clear sky"
+      ],
+      [
+       79.0,
+       201.0,
+       "dragonflies"
+      ],
+      [
+       82.0,
+       124.0,
+       "Hemanta"
+      ],
+      [
+       38.0,
+       119.0,
+       "cool dawns"
+      ],
+      [
+       38.0,
+       130.0,
+       "dew"
+      ],
+      [
+       101.0,
+       91.1,
+       "Shishira"
+      ],
+      [
+       79.0,
+       48.0,
+       "leaves fall"
+      ],
+      [
+       79.0,
+       59.0,
+       "fog, cold"
+      ]
+     ]
     }
    },
    {
-    "t": "Fill each slice from your own journal. When did the koel start calling? When did the mango or neem flower? When did the first rain come, and the first mosquitoes, dragonflies, frogs?"
+    "t": "Day 7. Add what people do in each season: festivals, foods, crops sown and harvested, clothes. Ask a farmer or gardener what tells them it is time to sow. Write the sign beside the slice. How do these follow what plants, animals and weather are doing?"
    },
    {
-    "t": "Add what people do in each season: festivals, foods, crops sown and harvested, clothes. How do these follow what the plants, animals and weather are doing?"
-   },
-   {
-    "t": "Keep the wheel on a wall and add to it through the year. Next year, start a second wheel beside it and compare."
+    "t": "Put the wheel on a wall. Put a paper arrow on the season we are in. Add something to the wheel every week for a year. Next year, make a second wheel beside it and compare the two."
    }
   ],
-  "after": "Ask a grandparent what came at a different time when they were young: the rains, a flower, a bird. Scientists call the study of these timings phenology, and they use old diaries and memories like your grandparent's to learn how the climate is changing.",
+  "after": "You now know that your place has its own calendar, and that plants, animals and people all follow it. Ask a grandparent what came at a different time when they were young: the rains, a flower, a bird. Scientists call the study of these timings phenology. They use old diaries and memories like your grandparent's to learn how the climate is changing. Here is an honest question. Do the seasons on your wheel start and end on the same dates every year? If not, what might be moving them?",
   "topics": [
    "sci.day-night-seasons",
    "sci.weather"
@@ -1324,169 +2956,395 @@
  },
  {
   "id": "fieldquestion",
-  "name": "Ask the field a question",
+  "name": "A fair test of my own question",
   "level": 5,
-  "idea": "A scientist's work begins with a question that can be answered by looking, counting or measuring.",
-  "need": "your journal, a pencil, a week or more",
-  "about": "You have learned to sit, count, measure and record. Now use all of these to answer a question of your own, one that nobody can simply look up.",
+  "idea": "A scientist's work begins with a question that can be answered by looking, counting or measuring. A fair test changes only one thing.",
+  "need": "your journal, a pencil, a ruler, a clock, a place outdoors, at least five days, a grown-up nearby",
+  "about": "You will choose your own question about nature near you and answer it with numbers. You will plan a fair test, count for at least five days, draw a chart, and write what you found. It is real science, because nobody has counted it in your place before.",
   "cover": {
    "k": "draw",
    "w": 210,
-   "h": 90,
+   "h": 100,
    "items": [
     [
      "thin",
-     "M6 76H204"
+     "M6 84H204"
     ],
     [
      "fill",
-     "M16 20h18v56h-18Z"
+     "M14 52h14v32h-14Z"
+    ],
+    [
+     "soft",
+     "M30 36h14v48h-14Z"
     ],
     [
      "fill",
-     "M57 44h18v32h-18Z"
+     "M54 44h14v40h-14Z"
+    ],
+    [
+     "soft",
+     "M70 60h14v24h-14Z"
     ],
     [
      "fill",
-     "M98 60h18v16h-18Z"
+     "M94 68h14v16h-14Z"
+    ],
+    [
+     "soft",
+     "M110 44h14v40h-14Z"
     ],
     [
      "fill",
-     "M139 68h18v8h-18Z"
+     "M134 60h14v24h-14Z"
+    ],
+    [
+     "soft",
+     "M150 52h14v32h-14Z"
     ],
     [
      "fill",
-     "M180 52h18v24h-18Z"
+     "M174 36h14v48h-14Z"
+    ],
+    [
+     "soft",
+     "M190 44h14v40h-14Z"
     ]
    ],
    "text": [
     [
-     25,
-     87,
-     "crow"
+     105.0,
+     10,
+     "morning dark, evening light (example)"
     ],
     [
-     66,
-     87,
-     "myna"
+     29,
+     95,
+     "day 1"
     ],
     [
-     107,
-     87,
-     "sparrow"
+     69,
+     95,
+     "day 2"
     ],
     [
-     148,
-     87,
-     "?"
+     109,
+     95,
+     "day 3"
     ],
     [
-     187,
-     87,
-     "parakeet"
+     149,
+     95,
+     "day 4"
+    ],
+    [
+     189,
+     95,
+     "day 5"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Choose a question that can be answered by counting or measuring. Not: why are crows clever? But: do more birds visit my window in the morning or in the evening?",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "Question",
-      "My guess, and why",
-      "How I will find out",
-      "What I counted",
-      "What I found",
-      "What I still wonder"
-     ],
-     "wide": 1
-    }
+    "t": "Day 1. Choose a question that can be answered by counting or measuring, and that compares two things. Not: why are crows clever? But one of these. Do more birds visit my window in the morning or the evening? Which of two kinds of flower gets more visitors in five minutes? Do ants find a biscuit crumb faster in shade or in sun? Look but do not touch the insects and birds. Never look at the Sun."
    },
    {
-    "t": "Write your guess, and your reason for the guess. A guess with a reason is called a hypothesis."
-   },
-   {
-    "t": "Plan a fair way to find out. What will you count? For how long? What must stay the same each time, so that only one thing changes?",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "What I change: morning or evening",
-      "What stays the same: place, minutes",
-      "What I count: birds"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Collect your numbers for at least five days. Write down every count, even the ones that spoil your guess. Those are the most interesting."
-   },
-   {
-    "t": "Draw your numbers as bars, side by side.",
+    "t": "Write your page. Write these headings and fill them in: question, my guess and why, what I change, what stays the same, what I count, for how many days. Here is an example. A guess with a reason is called a hypothesis.",
     "pic": {
      "k": "draw",
-     "w": 210,
-     "h": 90,
+     "w": 240,
+     "h": 150,
      "items": [
       [
+       "paper",
+       "M0 0h240v150h-240Z"
+      ],
+      [
        "thin",
-       "M6 76H204"
-      ],
-      [
-       "fill",
-       "M16 20h18v56h-18Z"
-      ],
-      [
-       "fill",
-       "M57 44h18v32h-18Z"
-      ],
-      [
-       "fill",
-       "M98 60h18v16h-18Z"
-      ],
-      [
-       "fill",
-       "M139 68h18v8h-18Z"
-      ],
-      [
-       "fill",
-       "M180 52h18v24h-18Z"
+       "M6 22H234M6 44H234M6 66H234M6 88H234M6 110H234M6 132H234"
       ]
      ],
      "text": [
       [
-       25,
-       87,
-       "crow"
+       120,
+       16,
+       "Q: more birds in morning or evening?"
       ],
       [
-       66,
-       87,
-       "myna"
+       120,
+       38,
+       "Guess: morning, birds feed at dawn"
       ],
       [
-       107,
-       87,
-       "sparrow"
+       120,
+       60,
+       "I change: the time (morning or evening)"
       ],
       [
-       148,
-       87,
-       "?"
+       120,
+       82,
+       "Same: place, 10 minutes, how I count"
       ],
       [
-       187,
-       87,
-       "parakeet"
+       120,
+       104,
+       "I count: birds seen at once"
+      ],
+      [
+       120,
+       126,
+       "I count for: 5 days"
+      ],
+      [
+       120,
+       146,
+       "(example plan)"
       ]
      ]
     }
    },
    {
-    "t": "Write what you found in one or two sentences. Was your guess right? What would you do differently next time? What new question has come up?"
+    "t": "Make it fair. Change only one thing, such as morning or evening. Keep everything else the same: the place, the number of minutes, and how you count. If you change two things you cannot tell which one made the difference. Decide now how you will count, and do not change it halfway."
+   },
+   {
+    "t": "Days 2 to 6 or longer. Do your count each day. Write down every number in a table, even the ones that spoil your guess. Those are the most interesting. Write the weather too. If you see none, write 0. If you miss a day, leave it empty. Do not make a number up.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 98,
+     "items": [
+      [
+       "paper",
+       "M0 0h190v84h-190Z"
+      ],
+      [
+       "thin",
+       "M0 14H190M0 28H190M0 42H190M0 56H190M0 70H190M0 84H190M40 0V84M90 0V84M140 0V84"
+      ]
+     ],
+     "text": [
+      [
+       20.0,
+       10,
+       "day"
+      ],
+      [
+       65.0,
+       10,
+       "morning"
+      ],
+      [
+       115.0,
+       10,
+       "evening"
+      ],
+      [
+       165.0,
+       10,
+       "weather"
+      ],
+      [
+       20.0,
+       24,
+       "1"
+      ],
+      [
+       65.0,
+       24,
+       "4"
+      ],
+      [
+       115.0,
+       24,
+       "6"
+      ],
+      [
+       165.0,
+       24,
+       "clear"
+      ],
+      [
+       20.0,
+       38,
+       "2"
+      ],
+      [
+       65.0,
+       38,
+       "5"
+      ],
+      [
+       115.0,
+       38,
+       "3"
+      ],
+      [
+       165.0,
+       38,
+       "clear"
+      ],
+      [
+       20.0,
+       52,
+       "3"
+      ],
+      [
+       65.0,
+       52,
+       "2"
+      ],
+      [
+       115.0,
+       52,
+       "5"
+      ],
+      [
+       165.0,
+       52,
+       "rain"
+      ],
+      [
+       20.0,
+       66,
+       "4"
+      ],
+      [
+       65.0,
+       66,
+       "3"
+      ],
+      [
+       115.0,
+       66,
+       "4"
+      ],
+      [
+       165.0,
+       66,
+       "clear"
+      ],
+      [
+       20.0,
+       80,
+       "5"
+      ],
+      [
+       65.0,
+       80,
+       "6"
+      ],
+      [
+       115.0,
+       80,
+       "5"
+      ],
+      [
+       165.0,
+       80,
+       "cloud"
+      ],
+      [
+       95,
+       94,
+       "example only"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw your numbers as bars, two for each day, side by side. Colour one dark for morning and one light for evening. Write the number above each bar.",
+    "pic": {
+     "k": "draw",
+     "w": 210,
+     "h": 100,
+     "items": [
+      [
+       "thin",
+       "M6 84H204"
+      ],
+      [
+       "fill",
+       "M14 52h14v32h-14Z"
+      ],
+      [
+       "soft",
+       "M30 36h14v48h-14Z"
+      ],
+      [
+       "fill",
+       "M54 44h14v40h-14Z"
+      ],
+      [
+       "soft",
+       "M70 60h14v24h-14Z"
+      ],
+      [
+       "fill",
+       "M94 68h14v16h-14Z"
+      ],
+      [
+       "soft",
+       "M110 44h14v40h-14Z"
+      ],
+      [
+       "fill",
+       "M134 60h14v24h-14Z"
+      ],
+      [
+       "soft",
+       "M150 52h14v32h-14Z"
+      ],
+      [
+       "fill",
+       "M174 36h14v48h-14Z"
+      ],
+      [
+       "soft",
+       "M190 44h14v40h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       105.0,
+       10,
+       "morning dark, evening light (example)"
+      ],
+      [
+       29,
+       95,
+       "day 1"
+      ],
+      [
+       69,
+       95,
+       "day 2"
+      ],
+      [
+       109,
+       95,
+       "day 3"
+      ],
+      [
+       149,
+       95,
+       "day 4"
+      ],
+      [
+       189,
+       95,
+       "day 5"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add up each column. Which total is bigger? On how many of the days was morning bigger than evening? Write both numbers. A few days is not many, so a small difference may be just chance. Say that too."
+   },
+   {
+    "t": "Write what you found, in two or three sentences. Was your guess right? What would you do differently next time? What new question has come up?"
    }
   ],
-  "after": "Share your finding with someone, and ask them to look for a weakness in how you did it. Scientists do this for one another all the time, and it is a kindness. Could someone else repeat your study in another town?",
+  "after": "You now know how to turn a question into a fair test and a chart. Try your test again in another season, or ask a new question. Here is an honest question. Would someone else get the same result if they repeated your test in another town? How many days would you need before you trust the answer? Share your finding with someone, and ask them to look for a weakness in how you did it. Scientists do this for one another all the time, and it is a kindness.",
   "topics": [
    "sci.how-we-know",
    "sci.ecology"
