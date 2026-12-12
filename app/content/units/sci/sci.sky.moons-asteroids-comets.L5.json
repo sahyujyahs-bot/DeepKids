@@ -85,7 +85,7 @@
    "concept": "The ocean was found by magnetism: salt water answers a changing magnetic field",
    "status": "defined",
    "definition": "A changing magnetic field makes electric currents flow in anything that conducts electricity, and those currents make a magnetic field of their own. This is called induction.",
-   "description": "How can anyone know there is water under kilometres of ice without drilling? Cracks are only a hint. The strong evidence is magnetic. Jupiter has a huge magnetic field, tilted to one side. As Jupiter spins, the field that sweeps past Europa keeps changing direction, about every 5 and a half hours. A changing magnetic field makes electric currents flow in anything that conducts electricity. Those currents make their own small magnetic field in answer. Pure ice does not conduct. Rock hardly does. Salt water does. The Galileo spacecraft measured exactly such an answering field at Europa, flipping in time with Jupiter's. In 2000 Margaret Kivelson's team showed that a shell of salty water near the surface fits the measurements.",
+   "description": "How can anyone know there is water under kilometres of ice without drilling? Cracks are only a hint. The strong evidence is magnetic. Jupiter has a huge magnetic field, tilted to one side. As Jupiter spins, the field that sweeps past Europa keeps changing direction. One full back-and-forth takes about 11 hours, so it flips about every 5 and a half hours. A changing magnetic field makes electric currents flow in anything that conducts electricity. Those currents make their own small magnetic field in answer. Pure ice does not conduct. Rock hardly does. Salt water does. The Galileo spacecraft measured exactly such an answering field at Europa, flipping in time with Jupiter's. In 2000 Margaret Kivelson's team showed that a shell of salty water near the surface fits the measurements.",
    "examples": [
     "A metal detector at a station entrance works the same way: its changing field makes currents in a hidden metal object, and it senses the answering field.",
     "The same test found signs of deep salty water inside Ganymede and Callisto.",
@@ -176,7 +176,7 @@
    "concept": "Pieces of two asteroids have been brought to the Earth, and they hold the building blocks of living chemistry",
    "status": "defined",
    "definition": "A sample-return mission is a spacecraft that collects material from another body and brings it to the Earth for study in laboratories.",
-   "description": "Asteroids are of several kinds. Some are stony. Some are mostly iron and nickel. The commonest kind is dark and rich in carbon. Two spacecraft have brought pieces of carbon-rich asteroids home. Japan's Hayabusa2 returned about 5 grams from the asteroid Ryugu in December 2020. NASA's OSIRIS-REx returned about 120 grams from the asteroid Bennu in September 2023. Both samples held water locked inside minerals. Both held amino acids, the small molecules that living cells link together to build proteins. The Bennu sample also held all five of the molecules that carry the code in DNA and RNA. These are building blocks, and they are not life. They formed in space, without any living being.",
+   "description": "Asteroids are of several kinds. Some are stony. Some are mostly iron and nickel. The commonest kind is dark and rich in carbon. Two spacecraft have brought pieces of carbon-rich asteroids home. Japan's Hayabusa2 returned about 5 grams from the asteroid Ryugu in December 2020. NASA's OSIRIS-REx returned close to 120 grams from the asteroid Bennu in September 2023. Both samples held water locked inside minerals. Both held amino acids, the small molecules that living cells link together to build proteins. The Bennu sample also held all five of the molecules that carry the code in DNA and RNA. These are building blocks, and they are not life. They formed in space, without any living being.",
    "examples": [
     "A meteorite that fell near Murchison in Australia in 1969 held amino acids too. Samples collected in space remove the doubt that such molecules came from the Earth's own soil.",
     "The Bennu sample was opened in a sealed box filled with pure nitrogen, so that the Earth's air and microbes could not touch it.",
@@ -525,7 +525,7 @@
    "'Was she?' said Sunita tai. 'She said something came from the sky and struck the Earth here, and that the lake is what was left. Madam says the same. They differ about who did the throwing.'",
    "Dr. Anjali laughed. 'They differ about more than that. But I will give her grandmother this. She was nearer than the geologists who said volcano.'",
    "They reached the shore. The water was green and smelt a little of eggs, and the mud at the edge was crusted white.",
-   "'Do not drink it,' said Sunita tai. 'It is saltier than you would like, and soapy. Fish from the river cannot live in it.'",
+   "'Do not drink it,' said Sunita tai. 'It is saltier than you would like, and soapy. Fish from the river cannot live in the water.'",
    "'So it is dead?' asked Imran.",
    "'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in very few other places. One summer, when the water was low and saltier than usual, a different kind grew, and the whole lake turned pink for some weeks. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'",
    "Sharvari looked across the round water at the far rim. On the worst day this place had ever had, every living being here had been burnt away. And the same day had made a home that nothing else could have made.",
@@ -665,7 +665,7 @@
    "Triton's backward path; Phobos about 22 km; MMX plans.",
    "Ceres found on 1 January 1801 by Piazzi, about 940 km, about a third of the belt's mass; belt about 3% of the Moon's mass; more than ten lakh (1 million) asteroids known.",
    "Norman Pogson's asteroid discoveries at Madras and the naming of Asia (1861); R. Rajamohan's 1988 discovery at Kavalur of the asteroid named Ramanujan.",
-   "Hayabusa2: about 5 grams from Ryugu, December 2020; OSIRIS-REx: about 120 grams from Bennu, September 2023; amino acids in both; all five nucleobases in the Bennu sample (reported 2025); Murchison 1969; Psyche launch October 2023.",
+   "Hayabusa2: about 5 grams from Ryugu, December 2020; OSIRIS-REx: close to 120 grams from Bennu, September 2023; amino acids in both; all five nucleobases in the Bennu sample (reported 2025); Murchison 1969; Psyche launch October 2023.",
    "Kuiper belt 30 to 50 times the Earth-Sun distance, first object beyond Pluto found 1992; Halley's 76 years and 2061; Halley's nucleus about 15 km.",
    "Varahamihira's comet chapter (name Ketuchara, his naming of Garga and Parashara as sources) and his date; Aristotle's Meteorology Book 1 on comets; Tycho's 1577 parallax result; Halley 1705 and the 1758 return; the Chinese record of 240 BCE.",
    "Rosetta's arrival August 2014, Philae's landing 12 November 2014 and its bounces; comet 67P's heavy hydrogen about three times the Earth's; Earth's seas about 1 in 6,400.",
@@ -684,7 +684,2453 @@
    "Expected results of the Double Drop Crater Test in real flour and sand, including how much the width grows for each doubling of height and whether a slanted drop at this speed stays nearly round."
   ],
   "flashcard_words": [
-   "moon", "natural satellite", "planet", "orbit", "magnetic field", "magnetometer", "core", "aurora", "gravity", "tidal heating", "volcano", "ice shell", "ocean", "induction", "conduct", "atmosphere", "nitrogen", "methane", "radar", "asteroid", "asteroid belt", "dwarf planet", "sample-return mission", "amino acid", "protein", "molecule", "DNA", "comet", "Kuiper belt", "Oort cloud", "deuterium", "meteoroid", "meteor", "meteorite", "crater", "rim", "energy", "energy of motion", "impact", "iridium", "fossil", "dinosaur", "mammal", "species", "mass extinction", "shocked quartz", "lava", "Deccan Traps", "carbon dioxide", "planetary defence", "microbe"
+   "moon",
+   "natural satellite",
+   "planet",
+   "orbit",
+   "magnetic field",
+   "magnetometer",
+   "core",
+   "aurora",
+   "gravity",
+   "tidal heating",
+   "volcano",
+   "ice shell",
+   "ocean",
+   "induction",
+   "conduct",
+   "atmosphere",
+   "nitrogen",
+   "methane",
+   "radar",
+   "asteroid",
+   "asteroid belt",
+   "dwarf planet",
+   "sample-return mission",
+   "amino acid",
+   "protein",
+   "molecule",
+   "DNA",
+   "comet",
+   "Kuiper belt",
+   "Oort cloud",
+   "deuterium",
+   "meteoroid",
+   "meteor",
+   "meteorite",
+   "crater",
+   "rim",
+   "energy",
+   "energy of motion",
+   "impact",
+   "iridium",
+   "fossil",
+   "dinosaur",
+   "mammal",
+   "species",
+   "mass extinction",
+   "shocked quartz",
+   "lava",
+   "Deccan Traps",
+   "carbon dioxide",
+   "planetary defence",
+   "microbe"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Moon",
+   "meaning": "A natural body that goes round a planet. It is also called a natural satellite.",
+   "example": "Jupiter has close to 100 known moons.",
+   "art": "A planet with small moons going round it."
+  },
+  {
+   "term": "Natural satellite",
+   "meaning": "Another name for a moon: a body that formed without human help and goes round a planet.",
+   "example": "The Moon is the Earth's natural satellite.",
+   "art": "The Earth with the Moon beside it."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A large round body that goes round a star.",
+   "example": "The Earth is the third planet from the Sun.",
+   "art": "A row of planets going round the Sun."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path of one thing round another, held in by gravity.",
+   "example": "Ganymede travels in an orbit round Jupiter.",
+   "art": "A moon on a ring round a planet."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. Science has no final answer to why it exists.",
+   "example": "Jupiter's gravity pulls on its moons.",
+   "art": "A ball falling toward the ground."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The space around a magnet or a moving metal core, where it can push or pull.",
+   "example": "Ganymede makes its own magnetic field.",
+   "art": "A bar magnet with curved lines around it."
+  },
+  {
+   "term": "Magnetometer",
+   "meaning": "An instrument that measures magnetism.",
+   "example": "The Galileo spacecraft's magnetometer found Ganymede's field.",
+   "art": "A small box on a long arm of a spacecraft."
+  },
+  {
+   "term": "Core",
+   "meaning": "The deep centre of a world.",
+   "example": "Ganymede has a hot iron core.",
+   "art": "A cut-open world with a glowing centre."
+  },
+  {
+   "term": "Aurora",
+   "meaning": "A glow in the thin gas of a world, steered by its magnetic field.",
+   "example": "The polar lights of the Earth are auroras.",
+   "art": "Green lights over a snowy field."
+  },
+  {
+   "term": "Tidal heating",
+   "meaning": "The heating of a moon's inside when its planet's gravity stretches and squeezes it again and again.",
+   "example": "Io's volcanoes are powered by tidal heating.",
+   "art": "A moon squeezed between a planet and another moon."
+  },
+  {
+   "term": "Volcano",
+   "meaning": "A place where hot melted rock, lava or gas comes out of a world.",
+   "example": "Io has hundreds of active volcanoes.",
+   "art": "A mountain with glowing lava."
+  },
+  {
+   "term": "Ice shell",
+   "meaning": "A thick outer layer of ice on a moon.",
+   "example": "Europa's ice shell may be 15 to 25 kilometres thick.",
+   "art": "A moon cut in half with a white shell and a dark ocean."
+  },
+  {
+   "term": "Ocean",
+   "meaning": "A very large body of water.",
+   "example": "Europa's ocean may hold about twice the water of all the Earth's seas.",
+   "art": "A moon with a layer of water under ice."
+  },
+  {
+   "term": "Induction",
+   "meaning": "Making electric currents flow in a conductor with a changing magnetic field.",
+   "example": "A metal detector works by induction.",
+   "art": "A coil of wire with a magnet moving near it."
+  },
+  {
+   "term": "Conduct",
+   "meaning": "To let electricity pass through. Salt water conducts and pure ice does not.",
+   "example": "Tap water with salt stirred in conducts better than plain water.",
+   "art": "A wire joined to a bulb that glows."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of gas round a world.",
+   "example": "Titan has an atmosphere thicker than the Earth's.",
+   "art": "A planet with a thin blue ring of air."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "A gas that is most of the Earth's air and of Titan's.",
+   "example": "About four fifths of the air round us is nitrogen.",
+   "art": "A flask labelled nitrogen."
+  },
+  {
+   "term": "Methane",
+   "meaning": "A gas made of carbon and hydrogen. It is the main gas in cooking gas pipes and in Titan's air.",
+   "example": "Titan has lakes of liquid methane.",
+   "art": "A lake with the word methane on it."
+  },
+  {
+   "term": "Radar",
+   "meaning": "A way of seeing through haze by sending radio waves and listening to the echo.",
+   "example": "Cassini mapped Titan's lakes by radar.",
+   "art": "A dish sending out waves."
+  },
+  {
+   "term": "Asteroid",
+   "meaning": "A body of rock or metal, smaller than a planet, that goes round the Sun.",
+   "example": "Ceres was the first asteroid found, in 1801.",
+   "art": "A lumpy grey rock in space."
+  },
+  {
+   "term": "Asteroid belt",
+   "meaning": "The wide ring of asteroids between the paths of Mars and Jupiter.",
+   "example": "The belt is nearly empty, and a spacecraft crosses it without steering round anything.",
+   "art": "A ring of rocks between two planets."
+  },
+  {
+   "term": "Dwarf planet",
+   "meaning": "A round body that goes round the Sun but is too small to count as a planet.",
+   "example": "Ceres has been called a dwarf planet since 2006.",
+   "art": "A small round world beside the planets."
+  },
+  {
+   "term": "Sample-return mission",
+   "meaning": "A spacecraft that collects material from another body and brings it to the Earth.",
+   "example": "Hayabusa2 brought home about 5 grams from the asteroid Ryugu.",
+   "art": "A capsule landing under a parachute."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "A small molecule that living cells link together to build proteins.",
+   "example": "Amino acids were found in the Ryugu and Bennu samples.",
+   "art": "A short chain of coloured beads."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A large molecule, made of amino acids, that does many jobs in a living body.",
+   "example": "Muscles and many enzymes are made of proteins.",
+   "art": "A long folded chain of beads."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined together.",
+   "example": "A water molecule is two hydrogen atoms and one oxygen atom.",
+   "art": "Balls joined together."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The molecule in living cells that carries the code for building a body.",
+   "example": "Each of your cells holds your DNA.",
+   "art": "A twisted ladder."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A body of ice, dust and rock that grows a cloud and tails when it comes near the Sun.",
+   "example": "Halley's comet returns about every 76 years.",
+   "art": "A bright head with a long tail."
+  },
+  {
+   "term": "Kuiper belt",
+   "meaning": "A wide ring of icy bodies beyond Neptune, 30 to 50 times as far from the Sun as the Earth is.",
+   "example": "Short-period comets come from the Kuiper belt.",
+   "art": "A ring of icy lumps beyond Neptune."
+  },
+  {
+   "term": "Oort cloud",
+   "meaning": "A huge shell of icy bodies thousands of times farther from the Sun than the Earth is. Nobody has seen it.",
+   "example": "Comets that arrive from every direction are thought to come from the Oort cloud.",
+   "art": "A huge dotted sphere round the Sun."
+  },
+  {
+   "term": "Deuterium",
+   "meaning": "A heavier kind of hydrogen. In the Earth's seas about 1 hydrogen atom in 6,400 is deuterium.",
+   "example": "Rosetta found that comet 67P's water had about three times the Earth's share.",
+   "art": "A hydrogen atom with a heavier centre."
+  },
+  {
+   "term": "Meteoroid",
+   "meaning": "A small piece of rock or metal in space.",
+   "example": "A piece the size of a sand grain is a meteoroid.",
+   "art": "A tiny rock drifting in space."
+  },
+  {
+   "term": "Meteor",
+   "meaning": "The streak of light made when a meteoroid burns up in the air. It is also called a shooting star.",
+   "example": "There are lakhs of meteors each night.",
+   "art": "A streak of light in a night sky."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A piece of rock or metal from space that lands on the ground.",
+   "example": "A meteorite that fell near Murchison in Australia in 1969 held amino acids.",
+   "art": "A dark rock on the ground."
+  },
+  {
+   "term": "Crater",
+   "meaning": "A bowl-shaped hole made when something strikes the ground, or by a volcano.",
+   "example": "Lonar Lake fills a crater 1.8 kilometres wide.",
+   "art": "A round bowl with a raised rim."
+  },
+  {
+   "term": "Rim",
+   "meaning": "The raised edge round a crater, made of what used to be in the hole.",
+   "example": "Your flour crater has a rim of thrown-out flour.",
+   "art": "A bowl-shaped hole with a raised edge."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that stays the same through every change. Science has no final answer to what energy is.",
+   "example": "A ball held up has stored energy, and when it falls the total stays the same.",
+   "art": "A ball at the top of a slope and at the bottom."
+  },
+  {
+   "term": "Energy of motion",
+   "meaning": "The energy a moving thing carries. It grows with mass and with speed multiplied by itself.",
+   "example": "Twice the speed gives four times the energy of motion.",
+   "art": "A fast ball and a slow ball."
+  },
+  {
+   "term": "Impact",
+   "meaning": "A strike when one body hits another at speed.",
+   "example": "The impact at Chicxulub was 6.6 crore years ago.",
+   "art": "A rock about to hit the ground."
+  },
+  {
+   "term": "Iridium",
+   "meaning": "A metal that is very rare in the Earth's surface rocks and more common in asteroids.",
+   "example": "A thin layer rich in iridium is found in rocks around the world.",
+   "art": "A shiny metal drop in a layer of clay."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "A dinosaur bone in rock is a fossil.",
+   "art": "A bone shape in stone."
+  },
+  {
+   "term": "Dinosaur",
+   "meaning": "One of a large group of animals that lived on land for more than 16 crore years. Birds are the living dinosaurs.",
+   "example": "A crow on a wire is a living dinosaur.",
+   "art": "A large animal standing among ferns."
+  },
+  {
+   "term": "Mammal",
+   "meaning": "An animal with fur or hair that feeds young ones on milk.",
+   "example": "Humans, dogs and bats are mammals.",
+   "art": "A small furry animal with a baby."
+  },
+  {
+   "term": "Species",
+   "meaning": "One kind of living being.",
+   "example": "The Asian elephant is one species.",
+   "art": "Two different animals side by side."
+  },
+  {
+   "term": "Mass extinction",
+   "meaning": "A time when a large share of all species die out within a short stretch of the Earth's history.",
+   "example": "About three-quarters of species were lost 6.6 crore years ago.",
+   "art": "A tree of life with many branches cut off."
+  },
+  {
+   "term": "Shocked quartz",
+   "meaning": "Grains of a common mineral with fine cracks that only a sudden, enormous shock can make.",
+   "example": "Shocked quartz was found at Lonar and in the clay layer.",
+   "art": "A cracked grain of sand."
+  },
+  {
+   "term": "Lava",
+   "meaning": "Melted rock that has come out of a volcano.",
+   "example": "The hills of the Deccan are built of hardened lava.",
+   "art": "Hot orange rock flowing down a hill."
+  },
+  {
+   "term": "Deccan Traps",
+   "meaning": "Thick layers of hardened lava covering about 5 lakh square kilometres of western and central India.",
+   "example": "The steps of the hills near Mahabaleshwar are the Deccan Traps.",
+   "art": "Hills built like steps."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas that holds heat in the air.",
+   "example": "Volcanoes pour out carbon dioxide.",
+   "art": "A gas cloud rising from a vent."
+  },
+  {
+   "term": "Planetary defence",
+   "meaning": "The work of finding asteroids and comets that could strike the Earth, and of learning to change the path of one.",
+   "example": "The DART spacecraft tested a way to change an asteroid's path.",
+   "art": "A telescope and a spacecraft and an asteroid."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see without a microscope.",
+   "example": "The tiny beings in Lonar Lake are microbes.",
+   "art": "A tiny round being under a lens."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid, natural substance found in rocks.",
+   "example": "Quartz is a mineral.",
+   "art": "A shiny crystal in a rock."
+  },
+  {
+   "term": "Atom",
+   "meaning": "One tiny piece of an element.",
+   "example": "A gold ring is made of gold atoms.",
+   "art": "A tiny ball with a dot at the centre."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of.",
+   "example": "Ganymede has less than half of Mercury's mass, though it is wider.",
+   "art": "A heavy lump and a light lump."
+  },
+  {
+   "term": "Space",
+   "meaning": "Everything beyond the air, and also the room in which things sit and move. Science has no final answer to what space is.",
+   "example": "The Moon is about 3,84,000 kilometres away through space.",
+   "art": "A dark sky with the Earth and the Moon."
+  },
+  {
+   "term": "Parallax",
+   "meaning": "The way a near thing seems to jump against a far background when you swap viewpoints.",
+   "example": "Hold up a finger and swap eyes, and it jumps against the wall.",
+   "art": "A finger seen against a wall by each eye."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of a surface.",
+   "example": "Titan's air presses about one and a half times as hard as the air in your room.",
+   "art": "A tyre being pumped."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The time when the Moon or the Earth blocks light from the Sun.",
+   "example": "The Moon blocks the Sun in a solar eclipse.",
+   "art": "The Moon in front of the Sun."
+  },
+  {
+   "term": "Time",
+   "meaning": "We measure time by clocks, calendars and the turning of the Earth. Science has no final answer to what time is.",
+   "example": "The asteroid struck 6.6 crore years ago, measured by the age of rocks.",
+   "art": "A clock beside a calendar."
+  },
+  {
+   "term": "Evaporate",
+   "meaning": "To turn from a liquid into a gas.",
+   "example": "Titan's methane evaporates, forms clouds and rains.",
+   "art": "Steam rising from a bowl."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Ganymede is wider than Mercury but has less than half of Mercury's mass. What explains this?",
+   "opts": [
+    "Ganymede is hollow",
+    "Mercury is made of heavier ice",
+    "Ganymede is about half ice, and ice is much lighter than rock and metal",
+    "Ganymede is moving faster"
+   ],
+   "a": 2,
+   "why": "Width and mass are different things. A world of ice and rock has less mass than a world of metal and rock of the same width. If you chose hollow, check what Ganymede is made of.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Titan is at minus 179 degrees Celsius. Why can rain fall there from clouds, but not rain of water?",
+   "opts": [
+    "Water is ice as hard as rock there, and methane can be a liquid",
+    "Titan has no clouds",
+    "Titan's air is made of water",
+    "Rain never falls in thick air"
+   ],
+   "a": 0,
+   "why": "At that cold, water is a solid like rock, while methane can be a gas, a liquid or a solid as water can on Earth. If you chose no clouds, remember Cassini's pictures of rivers and lakes.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Io, Europa and Ganymede keep step with one another. Why does this keep their insides warm?",
+   "opts": [
+    "Jupiter shines on them",
+    "They are made of hot metal",
+    "They are close to the Sun",
+    "Their tugs keep their paths oval, so Jupiter stretches and squeezes them again and again, which makes heat"
+   ],
+   "a": 3,
+   "why": "A moon that moves nearer and farther from Jupiter is kneaded, and kneading makes heat, as bending a clip does. If you chose the Sun, remember how far Jupiter is from it.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "How does a magnetic measurement show that Europa has salt water under its ice?",
+   "opts": [
+    "Salt water glows in the dark",
+    "Salt water makes electric currents when Jupiter's field changes, and those currents make an answering field",
+    "Salt water makes the ice darker",
+    "Salt water is magnetic like iron"
+   ],
+   "a": 1,
+   "why": "Pure ice does not conduct, and rock hardly does, but salt water does. The spacecraft measured an answering field that flipped in time with Jupiter's. If you chose magnetic like iron, remember that the water answers a changing field.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A new body is found beyond Neptune. It is made of ice and dust, and grows a tail when it nears the Sun. What is it?",
+   "opts": [
+    "A comet",
+    "An asteroid",
+    "A meteoroid",
+    "A moon"
+   ],
+   "a": 0,
+   "why": "Comets are bodies of ice and dust from the cold outer solar system. Asteroids formed near the Sun, where ice could not last. If you chose an asteroid, check where each formed.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Samples from Ryugu and Bennu hold amino acids. Why does this not show that life began in space?",
+   "opts": [
+    "Amino acids are poisonous",
+    "The samples were dirty",
+    "They are building blocks that formed without any living being, and building blocks are not life",
+    "Space has no chemicals"
+   ],
+   "a": 2,
+   "why": "Amino acids are the small molecules that cells link into proteins. They can form without life. If you chose dirty, remember the sealed box filled with nitrogen.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "One marble is dropped from 25 centimetres and another from 100 centimetres. How do their speeds at the flour compare?",
+   "opts": [
+    "The second is four times as fast",
+    "The second is about twice as fast",
+    "They are the same",
+    "The second is close to 100 times as fast"
+   ],
+   "a": 1,
+   "why": "Four times the height gives twice the speed. The energy of motion is four times as large. If you chose four times, you counted the energy and not the speed.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a rock make a crater much wider than the rock itself?",
+   "opts": [
+    "The rock keeps digging",
+    "The ground is soft",
+    "The rock grows when it lands",
+    "Its energy of motion turns to heat in an instant, and the ground bursts outwards like an explosion"
+   ],
+   "a": 3,
+   "why": "At 20 kilometres each second the rock does not dig. It stops within about its own length. If you chose digging, check what happens to the energy of motion.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A rock hits the flour at a slant. What shape is the crater?",
+   "opts": [
+    "A long thin line",
+    "Nearly round, since the blast pushes out evenly in all directions",
+    "A triangle",
+    "The crater cannot form"
+   ],
+   "a": 1,
+   "why": "The crater is made by the burst, which spreads evenly, so nearly all craters are round. If you chose long, remember that the rock stops at once and the explosion does the work.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why did geologists look for a layer rich in iridium?",
+   "opts": [
+    "Iridium is rare in the Earth's surface rocks and more common in asteroids",
+    "Iridium glows",
+    "Iridium feeds plants",
+    "Iridium is a gas"
+   ],
+   "a": 0,
+   "why": "A layer rich in a space metal points to space. If you chose glows, remember that the metal was found by chemical measurement.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What reached the dinosaurs far from the crater?",
+   "opts": [
+    "A wave of heat all round the world",
+    "Giant waves everywhere",
+    "Dust, sulphur and soot blocked sunlight for months, and the food chain collapsed",
+    "A sudden freeze that lasted a day"
+   ],
+   "a": 2,
+   "why": "Plants and the tiny algae of the sea stopped growing, the plant-eaters starved and the meat-eaters after them. If you chose heat everywhere, remember the long dark.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the part played by India's Deccan volcanoes hard to settle?",
+   "opts": [
+    "The volcanoes did not erupt at all",
+    "Rocks can be dated only to within some tens of thousands of years, so the order of events is unclear",
+    "The lava has vanished",
+    "Nobody has studied them"
+   ],
+   "a": 1,
+   "why": "The eruptions came in bursts around the time of the impact. If the dates cannot separate them, the order stays open. If you chose vanished, remember the steps of the Western Ghats.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Volcanoes pour out carbon dioxide and sulphur gases. What do these do to the climate?",
+   "opts": [
+    "Both heat it",
+    "Both cool it",
+    "Neither changes it",
+    "Carbon dioxide heats it, sulphur gases cool it and make rain acid"
+   ],
+   "a": 3,
+   "why": "The two gases act in opposite ways, so volcanoes may have stressed living beings in more than one way. If you chose both heat, check each gas.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "After the DART spacecraft hit Dimorphos, what changed?",
+   "opts": [
+    "Its round of the larger asteroid became shorter",
+    "It broke into pieces",
+    "It flew away from the Sun",
+    "It stopped moving"
+   ],
+   "a": 0,
+   "why": "A push changed its path and shortened its round, which shows that a path can be changed on purpose. If you chose breaking apart, remember that the aim was a push and not a break.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a small push given many years ahead enough to move an asteroid off the Earth's path?",
+   "opts": [
+    "Asteroids are very light",
+    "The push makes the asteroid smaller",
+    "A tiny change in speed adds up to a large change in position over a long time",
+    "Years ahead the asteroid is not moving"
+   ],
+   "a": 2,
+   "why": "The same idea made your marble miss the cup by more when you tapped it early. If you chose light, remember that asteroids are large.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Moons, asteroids and comets (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the main facts about the moons, the small bodies and the crater test, and asks you to explain why.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "What is the difference between a moon and an asteroid?",
+     "opts": [
+      "A moon goes round a planet and an asteroid goes round the Sun by itself",
+      "A moon is bigger",
+      "An asteroid is made of ice",
+      "A moon has no rock"
+     ],
+     "a": 0,
+     "why": "Moons go round planets. Asteroids go round the Sun by themselves. Size is not what decides it. If you chose bigger, remember that some moons are tiny.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Jupiter has close to 100 known moons.",
+     "a": true,
+     "why": "True. The number keeps rising as better telescopes find smaller moons.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Europa's ocean was found by measuring its ____ field.",
+     "a": [
+      "magnetic"
+     ],
+     "why": "Salt water answers Jupiter's changing field with an answering field.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each world to what is special about it.",
+     "pairs": [
+      [
+       "Ganymede",
+       "makes its own magnetic field"
+      ],
+      [
+       "Europa",
+       "a hidden salty ocean under ice"
+      ],
+      [
+       "Titan",
+       "rain and lakes of methane"
+      ],
+      [
+       "Io",
+       "hundreds of active volcanoes"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each world is a surprise in its own way. Heat inside, a hidden ocean, thick air or volcanoes.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each body.",
+     "cats": [
+      "Asteroid",
+      "Comet"
+     ],
+     "items": [
+      [
+       "formed near the Sun, where ice could not last",
+       "Asteroid"
+      ],
+      [
+       "about half ice and grows a tail near the Sun",
+       "Comet"
+      ],
+      [
+       "mostly in a belt between Mars and Jupiter",
+       "Asteroid"
+      ],
+      [
+       "comes from the Kuiper belt or the Oort cloud",
+       "Comet"
+      ],
+      [
+       "Ryugu and Bennu",
+       "Asteroid"
+      ]
+     ],
+     "a": "as given",
+     "why": "Asteroids formed near the Sun and comets far out, where ice lasts.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A marble dropped from 100 centimetres hits the flour at about 4.43 metres each second. A marble dropped from 25 centimetres hits at about 2.21. How many times faster is the first, to the nearest whole number?",
+     "a": "2",
+     "why": "4.43 ÷ 2.21 is about 2. Four times the height gives twice the speed.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Your crater from the 100 centimetre drop was not four times wider than the 25 centimetre one. Say what you think happened and why.",
+     "lines": 3,
+     "a": "The crater was wider but by much less than four times. A drop from 4 times the height has twice the speed and four times the energy, and a crater grows more slowly than the energy. A real asteroid at 20 kilometres each second has far more energy than a marble.",
+     "why": "A strong answer says the crater grows slowly with energy and speed.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw your flour crater from the side. Mark the hole, the rim and the thrown-out flour.",
+     "a": "A bowl-shaped hole with a raised rim of flour around it, and a thin ring of thrown-out flour on the outside.",
+     "why": "The rim is made of the flour that used to be in the hole.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the Earth's oldest event to the newest.",
+     "a": [
+      "The Earth forms close to 450 crore years ago",
+      "Dinosaurs begin to live on the Earth",
+      "The asteroid strikes, 6.6 crore years ago",
+      "People appear, about 3 lakh years ago"
+     ],
+     "why": "The Earth is oldest, then the dinosaurs, then the asteroid, then people.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "The impact itself killed every dinosaur in the world on the day.",
+     "a": false,
+     "why": "False. The impact killed what was near it at once. What reached the rest was the long dark, which starved them.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Did the asteroid or India's volcanoes do more to end the dinosaurs?",
+     "views": [
+      {
+       "who": "Most scientists, following the iridium and the crater",
+       "says": "The asteroid was the main cause, since the crater, the iridium and the shocked quartz all date to the same moment."
+      },
+      {
+       "who": "Gerta Keller of Princeton University and others",
+       "says": "The Deccan volcanoes did much of the harm, and the asteroid came when life was already stressed."
+      }
+     ],
+     "ask": "What evidence would help you choose between them?",
+     "a": "Answers vary. A strong answer names evidence such as exact dates, and says that the volcanoes and the impact may both have mattered.",
+     "why": "Most scientists favour the asteroid as the main cause, and some hold the volcanoes did more. Dating cannot yet separate them.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What does the word 'meteor' mean?",
+     "opts": [
+      "A rock from a comet",
+      "A body going round Saturn",
+      "A planet",
+      "The streak of light a meteoroid makes when it burns in the air"
+     ],
+     "a": 3,
+     "why": "A meteoroid is the piece in space. The meteor is its streak of light. If you chose a rock, you meant the meteorite, which lands.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Pieces of rock that land on the ground are called ____.",
+     "a": [
+      "meteorites"
+     ],
+     "why": "A meteoroid in space becomes a meteor in the air and a meteorite on the ground.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Moons, asteroids and comets have names with sharp edges, so every body fits one name.",
+     "a": false,
+     "why": "False. Some asteroids grow tails and some comets lose their ice. The names are drawn by people for convenience.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why did Tycho Brahe say the comet of 1577 was beyond the Moon?",
+     "opts": [
+      "It was much brighter than the Moon",
+      "It did not shift against the stars when seen from different places, as the Moon does",
+      "It moved faster than the Moon",
+      "It had a tail"
+     ],
+     "a": 1,
+     "why": "A near thing jumps against the background when you swap viewpoints, and a far thing hardly moves. If you chose brighter, remember the finger test.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Speed, scale and evidence (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use scales, speeds and clues in harder situations, and to weigh two sides of a debate.",
+   "items": [
+    {
+     "t": "count",
+     "p": "At a scale of 1 centimetre for 500 kilometres, how many centimetres wide is a disc for Titan, which is 5,150 kilometres wide? Give the answer to one decimal place.",
+     "a": "10.3",
+     "why": "5,150 ÷ 500 = 10.3.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A crater is 180 kilometres wide, and the asteroid that made it was about 10 kilometres wide. How many times wider is the crater?",
+     "opts": [
+      "10 times",
+      "180 times",
+      "2 times",
+      "18 times"
+     ],
+     "a": 3,
+     "why": "180 ÷ 10 = 18. Craters are usually 10 to 20 times as wide as the body that made them. If you chose 180, you forgot to divide.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A bullet travels at about 1 kilometre each second and an asteroid at about 20. How many times more energy of motion has each kilogram of the asteroid, if the energy depends on the speed multiplied by itself?",
+     "a": "400",
+     "why": "20 times 20 is 400. Twice the speed gives four times the energy, and 20 times the speed gives 400 times.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "At 1 centimetre for 10 crore years, the asteroid strike 6.6 crore years ago is ____ centimetre from today.",
+     "a": [
+      "0.66"
+     ],
+     "why": "6.6 ÷ 10 = 0.66 centimetres.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Dinosaurs are completely gone from the Earth today.",
+     "a": false,
+     "why": "False. Birds are the one group of dinosaurs that survived, and a crow on a wire is a living dinosaur.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person or team to what they found.",
+     "pairs": [
+      [
+       "Walter Alvarez and colleagues",
+       "a clay layer rich in iridium"
+      ],
+      [
+       "Antonio Camargo and Glen Penfield",
+       "a buried ring under the Yucatán while searching for oil"
+      ],
+      [
+       "Margaret Kivelson and her team",
+       "Ganymede's own magnetic field"
+      ],
+      [
+       "Tycho Brahe",
+       "a comet far beyond the Moon"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each found one clue. Some clues were found long before people saw what they meant.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The ring under the Yucatán was mapped in 1978 but caused little stir. What does this show about how knowledge grows?",
+     "opts": [
+      "Only famous people find clues",
+      "A clue may sit unnoticed until another clue gives it meaning",
+      "Maps are always wrong",
+      "Oil workers cannot do science"
+     ],
+     "a": 1,
+     "why": "In 1991 Alan Hildebrand and others joined the ring to the iridium layer. If you chose famous people, remember that Camargo and Penfield did the mapping.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why did people once think comets were warnings or weather? What changed their minds?",
+     "lines": 3,
+     "a": "Comets appear without warning and fade, so people read them as signs. Aristotle thought they were burning air. Tycho's test of 1577 showed the comet did not shift, so it was far beyond the Moon.",
+     "why": "A strong answer names the old idea and the test that changed it.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each clue by where it points.",
+     "cats": [
+      "Impact",
+      "Volcano"
+     ],
+     "items": [
+      [
+       "tiny glass beads of rock that melted in an instant",
+       "Impact"
+      ],
+      [
+       "a pipe going down under the lake",
+       "Volcano"
+      ],
+      [
+       "grains with fine cracks from a huge shock",
+       "Impact"
+      ],
+      [
+       "hills made of layers of lava",
+       "Volcano"
+      ],
+      [
+       "a raised rim made of thrown-out rock",
+       "Impact"
+      ]
+     ],
+     "a": "as given",
+     "why": "A volcano has a pipe and layers of lava. An impact leaves glass beads, shocked grains and a rim.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Earth and the asteroid to scale, so that the Earth's disc is 25.5 centimetres wide. How wide is the asteroid's dot?",
+     "a": "A large circle for the Earth and a dot of about 0.2 millimetres for the asteroid, which is smaller than a pinprick.",
+     "why": "At 1 centimetre for 500 kilometres, 10 kilometres is 0.02 centimetres, or 0.2 millimetres.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "A person's grandmother tells of the demon Lonasura, and a geologist reads glass beads. Which is a better way to know about Lonar?",
+     "views": [
+      {
+       "who": "Sunita tai, a guide from Lonar town (imagined)",
+       "says": "The story kept the one thing right: something came from above and struck the ground."
+      },
+      {
+       "who": "Dr. Anjali, a geologist (imagined)",
+       "says": "The glass beads, the shocked grains and the missing pipe show what struck and how it happened."
+      }
+     ],
+     "ask": "Can both be true in different ways? What does each tell you that the other cannot?",
+     "a": "Answers vary. A strong answer says the story preserved a true idea over many years and the measurement gave details that the story did not.",
+     "why": "Both are ways of knowing. The tradition is told as a tradition. The measurement can be checked by anyone with the right tools.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which way does a comet's tail point, and why?",
+     "opts": [
+      "Away from the Sun, since the Sun's light and wind push gas and dust away",
+      "Backwards along its path, since it trails behind",
+      "Towards the Sun, since the Sun pulls it",
+      "Always upwards, since gas rises"
+     ],
+     "a": 0,
+     "why": "As a comet nears the Sun, its ice turns to gas and the tail streams out, pushed away from the Sun. On the way out the tail leads. If you chose backwards, check a comet leaving the Sun.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The Deccan Traps cover about 5 ____ square kilometres of India.",
+     "a": [
+      "lakh"
+     ],
+     "why": "A lakh is a hundred thousand, so 5 lakh is 5,00,000 square kilometres.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Planetary defence means shooting asteroids with weapons.",
+     "a": false,
+     "why": "False. It means finding asteroids and learning to change the path of one by a push, as DART did.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Of the asteroids wider than 1 kilometre, more than 9 in 10 are found, but smaller ones are far from fully counted. What follows?",
+     "opts": [
+      "There is no danger at all",
+      "All asteroids are known",
+      "The most dangerous large ones are mostly known, and more searching for small ones is still needed",
+      "The big ones are the only danger"
+     ],
+     "a": 2,
+     "why": "Survey telescopes find points that move across the sky. Smaller ones are harder to see, so counting continues. If you chose no danger, remember that Chelyabinsk was only about 20 metres wide.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Tests, doubts and decisions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you harder reasoning and questions where scientists and others still disagree.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A thing 25 centimetres from your eyes jumps about 90 centimetres against a wall 4 metres away. A thing 200 centimetres from your eyes jumps about 6. How many times bigger is the nearer jump?",
+     "a": "15",
+     "why": "90 ÷ 6 = 15. The nearer a thing, the more it jumps.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Tycho found that the 1577 comet did not jump between towns far apart. Which statement is best?",
+     "opts": [
+      "It was in the air above the towns",
+      "It was at least several times farther away than the Moon",
+      "It was moving too fast to measure",
+      "It was made of the same stuff as the Moon"
+     ],
+     "a": 1,
+     "why": "The Moon jumps against the stars when seen from two places, so a thing with no jump is much farther. If you chose the air, that was Aristotle's idea.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A crater twice as wide always came from a rock twice as fast.",
+     "a": false,
+     "why": "False. A crater grows more slowly than the energy, and a rock's size and mass also matter. Doubling the width needs much more than doubling the speed.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Your friend says 'a rock only 10 kilometres wide cannot matter next to a world 12,756 kilometres wide'. Say what is missing.",
+     "lines": 3,
+     "a": "Speed. An asteroid hits at about 20 kilometres each second, so its energy of motion turns to heat in an instant and bursts outward. The crater is 10 to 20 times as wide as the rock, and the dust blocks sunlight round the whole Earth.",
+     "why": "A strong answer says that speed and effects matter more than size.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which fact is hard to explain if the asteroid alone ended the dinosaurs?",
+     "opts": [
+      "The Deccan volcanoes were erupting at the same time",
+      "The crater is round",
+      "Birds survived",
+      "Iridium is rare on the Earth"
+     ],
+     "a": 0,
+     "why": "The volcanoes poured out gases that could have stressed living beings before or after the strike, so some scientists give them a large share. If you chose round, remember that craters are round.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how long each takes, longest first.",
+     "a": [
+      "Fly a spacecraft to an asteroid and bring a sample home",
+      "Drill into a crater from a ship",
+      "Measure a flour crater with a ruler",
+      "Swap your eyes and read a jump on a wall"
+     ],
+     "why": "A mission takes years, a drilling ship months, a flour crater an hour, and swapping eyes a minute.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each question by how it can be answered.",
+     "cats": [
+      "A measurement can help",
+      "People must decide"
+     ],
+     "items": [
+      [
+       "how wide is a crater",
+       "A measurement can help"
+      ],
+      [
+       "should a probe that may carry Earth's microbes go to Europa",
+       "People must decide"
+      ],
+      [
+       "how fast does a rock hit",
+       "A measurement can help"
+      ],
+      [
+       "should people turn an asteroid aside for the sake of other species too",
+       "People must decide"
+      ],
+      [
+       "how much water is under Europa's ice",
+       "A measurement can help"
+      ]
+     ],
+     "a": "as given",
+     "why": "Measuring can answer how much and how fast. What should be done needs people to think about values as well.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "If there may be living beings in Europa's ocean, should a probe that might carry the Earth's microbes go there?",
+     "views": [
+      {
+       "who": "Scientists who want to search",
+       "says": "Only a probe that goes there can find out whether anyone lives in the ocean."
+      },
+      {
+       "who": "Scientists who stress caution",
+       "says": "Microbes from the Earth could harm or mix with anyone living there, and that cannot be undone."
+      }
+     ],
+     "ask": "What would you want to know before you decided?",
+     "a": "Answers vary. A strong answer weighs finding out against a harm that cannot be undone, and names a careful way, such as cleaning a probe very thoroughly.",
+     "why": "Neither view is silly. Both care about finding the truth and about any living beings there.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why is Lonar Lake a good example of 'a disaster and a home at once'?",
+     "opts": [
+      "The lake is dead",
+      "The lake is fresh water",
+      "The impact that burnt everything there also made a bowl in which a salty lake with tiny living beings formed",
+      "The impact left no mark"
+     ],
+     "a": 2,
+     "why": "The same event made the hole and the home. If you chose the lake is dead, remember that the green water holds crores of tiny beings.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A magnetic field that flips about every 5 and a half hours has a full back-and-forth cycle of about ____ hours.",
+     "a": [
+      "11"
+     ],
+     "why": "Two flips make one full cycle, so 5.5 × 2 = 11.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Sun and a comet with its tail. Show which way the tail points as the comet nears the Sun and as it leaves.",
+     "a": "A comet near the Sun with its tail pointing away from the Sun, and the same on the way out, with the tail ahead.",
+     "why": "The tail points away from the Sun, since light and wind push gas and dust away.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The asteroid Apophis will hit the Earth in 2029.",
+     "a": false,
+     "why": "False. It will pass about 32,000 kilometres above the Earth's surface, and it will not hit.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Ceres was called a planet, then an asteroid, then a dwarf planet. What does this show?",
+     "opts": [
+      "Ceres kept changing",
+      "The names changed while the world did not, so names are working labels",
+      "People made mistakes and learned nothing",
+      "Ceres is not real"
+     ],
+     "a": 1,
+     "why": "People learned more about the belt each time, and the word changed as the knowledge did. If you chose Ceres kept changing, remember that the body stayed the same.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "The rim of your crater was made of flour that used to be in the hole. Say how this shows that making and destroying can be one event.",
+     "lines": 3,
+     "a": "The hole and the rim were made in the same instant from the same flour. The flour that was in the hole is now in the rim, so the event destroyed a flat surface and built a crater.",
+     "why": "A strong answer says that one event does both and the name depends on where you stand.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A tradition such as the Lonasura story can still hold something true.",
+     "a": true,
+     "why": "True. The tradition says that something came from above and struck the ground, which fits what geologists found. Tradition and measurement can say different things about the same place.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Sky Rock Sort: a team card game with 16 cards",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough.",
+   "context": "This is a team game. Together you place 16 cards onto four mats called Moon, Asteroid, Comet and Meteoroid. Some cards are border cases, where two answers are worth defending.",
+   "setup": [
+    {
+     "art": "Four paper mats labelled Moon, Asteroid, Comet and Meteoroid laid side by side, and 16 cards face down in a pile.",
+     "caption": "1. Write the four names on four sheets and lay them out. Shuffle the 16 cards."
+    },
+    {
+     "art": "Two players placing a card on the Asteroid mat while a third reads its back.",
+     "caption": "2. Take turns to turn a card and place it. Read the backs at the end."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 cards (front is a description, back is the best fit)",
+     "items": [
+      {
+       "f": "A lump of rock going round the Sun between Mars and Jupiter, about 940 kilometres wide, called Ceres.",
+       "b": "Asteroid, and the first one found. It is also called a dwarf planet, so both are worth defending."
+      },
+      {
+       "f": "A world 5,268 kilometres wide that goes round Jupiter and makes its own magnetic field.",
+       "b": "Moon. It is Ganymede, the largest moon in the solar system."
+      },
+      {
+       "f": "A body of ice and dust from beyond Neptune that grows a tail near the Sun.",
+       "b": "Comet, from the Kuiper belt or the Oort cloud."
+      },
+      {
+       "f": "A speck of dust from a comet, going round the Sun.",
+       "b": "Meteoroid, since it is a small piece in space. If it burns in the air, it makes a meteor."
+      },
+      {
+       "f": "A moon of Saturn with thick air and lakes of methane.",
+       "b": "Moon. It is Titan."
+      },
+      {
+       "f": "A dark lump a few kilometres across, rich in carbon, from which a spacecraft brought samples home.",
+       "b": "Asteroid, such as Ryugu or Bennu."
+      },
+      {
+       "f": "Mars's moon Phobos, about 22 kilometres across, dark like an asteroid.",
+       "b": "Moon, since it goes round Mars. It may have been an asteroid once, so both are worth defending."
+      },
+      {
+       "f": "A rock about 20 metres wide that broke up in the air over a city in Russia.",
+       "b": "Meteoroid, a small body that met the Earth. It may be called a small asteroid too."
+      },
+      {
+       "f": "A body that looked like an asteroid but has been seen growing a tail.",
+       "b": "Border case. It is an asteroid that acts like a comet. Both are worth defending."
+      },
+      {
+       "f": "A moon of Jupiter with a shell of ice over a deep salty ocean.",
+       "b": "Moon. It is Europa."
+      },
+      {
+       "f": "A comet that has lost its ice and now looks like an asteroid.",
+       "b": "Border case. It was a comet and now looks like an asteroid. Both are worth defending."
+      },
+      {
+       "f": "A body of ice about 15 kilometres long, back every 76 years, called Halley's.",
+       "b": "Comet."
+      },
+      {
+       "f": "A dark piece of rock found on the ground that fell from the sky.",
+       "b": "Meteoroid, called a meteorite once it lands."
+      },
+      {
+       "f": "A small asteroid about 160 metres wide that goes round a larger asteroid.",
+       "b": "Asteroid, with a moon-like job. Both asteroid and moon are worth defending."
+      },
+      {
+       "f": "The innermost large moon of Jupiter, with hundreds of active volcanoes.",
+       "b": "Moon. It is Io."
+      },
+      {
+       "f": "One piece of ice in Saturn's rings, going round the planet.",
+       "b": "Border case. It could be called a tiny moon or a small piece of ice. There is no rule for the smallest moon."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each of the 16 cards, with a box to tick if the team's placing matched",
+     "items": [
+      "Cards 1 to 8. Tick each one the team placed on the right mat.",
+      "Cards 9 to 16. Tick each one the team placed on the right mat.",
+      "Total ticks, out of 16."
+     ]
+    }
+   ],
+   "rules": [
+    "Write Moon, Asteroid, Comet and Meteoroid on four sheets and lay them side by side. Shuffle the 16 cards and stack them with the descriptions face up.",
+    "Take turns round the table. On your turn, read the top card aloud and place it on the mat you think fits best. Say why in one sentence.",
+    "The others may say if they disagree, but the card stays where it was placed. Do not turn the cards over yet.",
+    "When all 16 cards are placed, turn each card over and read its back.",
+    "Tick a card on the score sheet if the team placed it on a mat that the back names as a best fit or as worth defending.",
+    "Border cards, where two answers are worth defending, count if the team gave either one.",
+    "The team has won if it ticked 13 or more out of 16. Playing alone, try to beat your own total next time.",
+    "After the game, pick the card that was the hardest to place and say why the names have no sharp edge."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 16 cards and write the answer from each back on the back of the cut piece. Write the four mat names on four sheets and lay them out. Shuffle the cards.",
+     "say": "There are four kinds of body to sort. Which mat do you think a comet goes on?",
+     "kid": "Cut out the cards. Write the four mat names. Shuffle the cards.",
+     "adult": false,
+     "parent": "Under-5s should be kept from the cut-up paper."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns to read a card and place it on a mat. Say why in one sentence each time. When all 16 are placed, turn the cards over and read the backs together.",
+     "say": "Which mat do you think this card belongs on? How can you tell?",
+     "kid": "Read a card. Place it on a mat. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a card for a comet that lost its ice have two good answers?",
+       "good": [
+        "It started as a comet but now looks like an asteroid, so the name depends on which moment you look at.",
+        "The names are drawn by people for convenience, and the bodies vary smoothly."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the ticks. Pick the border card that was hardest and say why.",
+     "say": "Which card had two good answers? What does that say about the names?",
+     "kid": "Count the ticks. Say which card was hardest.",
+     "adult": false,
+     "think": "Ceres has had three different names while it stayed the same. What changed?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Double Drop Crater Test: how does speed change a crater?",
+   "mins": 35,
+   "days": 1,
+   "question": "A marble is dropped into flour from three heights. Does a crater twice as wide need a drop twice as high?",
+   "predict": "Before the test, guess. Will the crater from a drop of 50 centimetres be twice as wide as the crater from 25 centimetres? What about 100 centimetres? Say why you think so.",
+   "fair_test": "The same marble, the same tray, the same depth of flour and the same smoothing stay the same. Only the height of the drop changes: 25, 50 and 100 centimetres. The marble is let go and never thrown. Each height is dropped three times, because one drop can be a fluke, and the middle width of the three is used.",
+   "results_table": [
+    "Height of drop (centimetres)",
+    "Width 1 (centimetres)",
+    "Width 2",
+    "Width 3",
+    "Middle width",
+    "Middle width divided by the width at 25 centimetres"
+   ],
+   "materials": [
+    {
+     "item": "a steel tray or a deep plate about 30 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "old flour that is past eating, rice flour, fine sand or rava, about 3 centimetres deep",
+     "qty": 1,
+     "buy": "b-flour"
+    },
+    {
+     "item": "a pinch of turmeric or kolam powder, to dust on top",
+     "qty": 1,
+     "buy": "b-turmeric"
+    },
+    {
+     "item": "a marble",
+     "qty": 1,
+     "buy": "b-marble"
+    },
+    {
+     "item": "a measuring tape taped upright on a wall or a table leg",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a ball of clay or dough about the size of the marble",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a book for a slanted ramp",
+     "qty": 1
+    },
+    {
+     "item": "old newspaper to put under the tray",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Marbles are a choking risk for children under 5, so keep them away from small children. Nobody leans over the tray when the marble is dropped, because flour can fly up. Use old flour that is past eating, fine sand or kolam powder. Pour it gently, since flour dust can make some people cough. Do not eat it afterwards. Drop only from heights a child can reach standing on the floor, and do not climb on a chair or stool.",
+   "record": "Fill in the table for the three heights. Work out each middle width divided by the width at 25 centimetres. Write one sentence each for what you think, what you saw and why. Write what a flour tray cannot tell you about a real asteroid.",
+   "context": "In this experiment you drop a marble into flour from three heights and measure the craters. You find out if a drop twice as high gives a crater twice as wide. This shows how a space rock does its damage.",
+   "backup": "If the craters collapse or the marble buries itself, the flour is too loose or too deep. Use 2 centimetres, or switch to fine sand or rava. If the differences are too small to measure, use a larger, heavier ball, such as a steel ball bearing. Or lay a strip of paper across the crater and mark its edges.",
+   "setup": [
+    {
+     "art": "A steel tray on newspaper holding flour smoothed level, with a thin dusting of yellow turmeric on top and a tape fixed upright beside it.",
+     "caption": "1. Fill the tray with about 3 centimetres of flour, smooth it with a ruler and dust turmeric on top."
+    },
+    {
+     "art": "A marble held above the tray at the 25 centimetre mark on the tape, with the child standing back and looking from the side.",
+     "caption": "2. Hold the marble level with the 25 centimetre mark. Let go, and never throw it."
+    },
+    {
+     "art": "A round crater with a raised rim and a ring of white flour thrown over the yellow, with a ruler across it.",
+     "caption": "3. Lift the marble out gently. Measure the crater across from the top of one rim to the top of the other."
+    },
+    {
+     "art": "A book on a slope at 50 centimetres with a marble rolling off it, and a second ball of clay beside it.",
+     "caption": "4. Part 2 is a slanted drop. Part 3 is a clay ball dropped from 50 centimetres."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Spread old flour in the tray to about 3 centimetres deep. Smooth it level with the flat of a ruler, without pressing down. Dust a thin layer of turmeric on top, so that the crater will show up yellow and white. Put old newspaper under the tray and tape the measuring tape upright against a wall or table leg.",
+     "say": "The flour is our ground and the marble is our space rock. Why do you think we smooth it each time?",
+     "kid": "Fill the tray with flour and smooth it. Dust it with turmeric. Fix the tape upright.",
+     "adult": false,
+     "parent": "Keep the marble away from under-5s. At the heights tested, a marble should reach the flour at about 2.21, 3.13 and 4.43 metres each second."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess. If a marble from 25 centimetres makes a crater of a certain width, will a drop from 50 centimetres make a crater twice as wide? And from 100 centimetres? Write the guesses down and do not correct them.",
+     "say": "Will a crater be twice as wide when the drop is twice as high? What do you think, and why?",
+     "kid": "Guess how wide the craters will be. Say why.",
+     "adult": false,
+     "parent": "Guesses are not marked. The surprise is the lesson.",
+     "ask": [
+      {
+       "q": "Will a drop twice as high make a crater twice as wide? Why do you think so?",
+       "good": [
+        "A guess with a reason is good, such as 'yes, twice as hard' or 'a bit wider only'.",
+        "Any answer is fine now, since the drops will show."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Hold the marble with its bottom at 25 centimetres on the tape, above the flour. Stand back so nobody leans over the tray. Let the marble go. Lift it out gently with a spoon. Measure the crater from the top of one rim to the top of the other with the ruler. Write the width. Smooth and dust the flour again. Do this three times.",
+     "say": "Let go, and do not throw. How wide is the crater?",
+     "kid": "Drop from 25 centimetres three times. Measure each crater.",
+     "adult": false,
+     "parent": "The marble may sink into the flour with a small bowl and a raised rim. The rim is made of the flour that used to be in the hole."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Do the same from 50 centimetres and then from 100 centimetres, three drops each. Smooth and dust the flour between drops. Fill in the table. Work out each middle width divided by the width at 25 centimetres.",
+     "say": "The marble from 100 centimetres hits twice as fast as the marble from 25, since four times the height gives twice the speed. How much wider do you think its crater is?",
+     "kid": "Drop three times from 50 centimetres, and three times from 100 centimetres. Measure and write each width.",
+     "adult": false,
+     "parent": "Expect a ratio of about 1.2 for each doubling of height, so about 1.4 from 25 to 100 centimetres. A ratio between 1.1 and 1.5 is normal.",
+     "ask": [
+      {
+       "q": "How did the width change when the height doubled, and when it quadrupled?",
+       "good": [
+        "The crater should get wider with height, but by much less than double. Each doubling of the height should add about a fifth to a third to the width.",
+        "The drop from 100 centimetres hits with four times the energy, yet the crater is only about 1.4 times wider."
+       ]
+      },
+      {
+       "q": "What shape were the craters? What was around each one?",
+       "good": [
+        "Round, each with a raised rim and a ring of white flour thrown out over the yellow.",
+        "The rim is made of the flour that used to be in the hole."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Part 2: roll the marble off a book tilted at about 50 centimetres height, so that it arrives at a slant. First guess if the crater will be round or long. Part 3: drop a ball of clay or dough of about the same size from 50 centimetres and compare. Write what you find.",
+     "say": "Will a marble that comes in at a slant make a long crater or a round one? Will a lighter ball make a bigger or smaller crater?",
+     "kid": "Roll the marble off the book at a slant. Then drop a clay ball from 50 centimetres. Compare the craters.",
+     "adult": false,
+     "parent": "The lighter clay ball should make a smaller crater than the marble from the same height.",
+     "ask": [
+      {
+       "q": "What shape was the crater when the marble came in at a slant?",
+       "good": [
+        "It should be nearly round, because the blast pushes out evenly in every direction.",
+        "Real craters on the Moon are round for the same reason, even when the rock came in at a slant."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "Press the rim back into the hole with your fingers and look at the flour. Write one sentence each for what you thought, what you saw and why. Then say what a flour tray cannot tell you about a real asteroid.",
+     "say": "Does the rim fill the hole? What does that say about making and destroying?",
+     "kid": "Press the rim back. Write your three sentences.",
+     "adult": false,
+     "parent": "The flour tray cannot show heat, vapour or an impact at 20 kilometres each second. At that speed the rock does not dig. It turns its energy of motion into heat, and the ground bursts outward.",
+     "think": "The rim and the hole are one event. Is making a crater destroying something or building something?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Does a far thing jump less? A test like Tycho's",
+   "mins": 20,
+   "days": 1,
+   "question": "When you swap one eye for the other, a thing seems to jump against the far wall. Does a nearer thing jump more, or less, than a farther one?",
+   "predict": "Guess which will jump the most against the wall: a pencil held close, or a mug on a table far from you. Say why you think so.",
+   "fair_test": "You always stand in the same spot, 4 metres from the same wall, and you swap eyes in the same way. Only the distance of the thing from your eyes changes: about 25, 50, 100 and 200 centimetres. Each distance is measured three times.",
+   "results_table": [
+    "Distance of the thing from my eyes (centimetres)",
+    "Jump against the wall (centimetres), 3 tries",
+    "Middle jump",
+    "Jump compared with the 200 centimetre thing"
+   ],
+   "materials": [
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a steel mug or a small bottle",
+     "qty": 1
+    },
+    {
+     "item": "a wall with a strip of paper marked in centimetres taped along it at eye height",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Work out how many times bigger the nearest jump is than the farthest. Write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you swap your eyes and measure how far a thing jumps against a wall. A far thing jumps less, which is how Tycho Brahe showed in 1577 that a comet was far beyond the Moon.",
+   "backup": "If the jumps are too small to measure at 200 centimetres, write 'less than 1' for those. If the wall is nearer than 4 metres, the jumps are smaller but the pattern is the same.",
+   "setup": [
+    {
+     "art": "A child standing 4 metres from a wall with a taped paper scale, holding a pencil at arm's length in front of one eye.",
+     "caption": "1. Stand 4 metres from the wall. Hold the pencil in front of you and look with one eye."
+    },
+    {
+     "art": "The same child with the other eye open, and the pencil seeming to have jumped along the paper scale.",
+     "caption": "2. Swap eyes and read how far the pencil seems to jump on the scale."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Stick a strip of paper marked in centimetres along the wall at eye height. Stand 4 metres from it. Hold the pencil upright in front of your nose at 25 centimetres, with one eye closed, and line it up with a mark on the strip. Ask your partner to read the mark. Then swap eyes, and read where the pencil seems to be. The jump is the difference.",
+     "say": "Where is the pencil against the wall with one eye? With the other? How far did it seem to move?",
+     "kid": "Line up the pencil with a mark. Swap eyes. Read how far it jumped.",
+     "adult": false,
+     "parent": "Use the same distance for the wall every time. Keep your head still and swap eyes only."
+    },
+    {
+     "id": "e2s2",
+     "mins": 9,
+     "do": "Repeat with the pencil at 50 centimetres, with a straight arm. Then stand it on a table at 100 centimetres. Then use the mug on a table at 200 centimetres. Do each distance three times. Write the jumps in the table.",
+     "say": "As the thing gets farther away, does its jump get bigger or smaller?",
+     "kid": "Measure the jump at each distance, three times each. Write them down.",
+     "adult": false,
+     "parent": "With eyes about 6 centimetres apart and the wall 4 metres away, expect jumps near 90, 42, 18 and 6 centimetres. Your numbers will differ, but the pattern should hold.",
+     "ask": [
+      {
+       "q": "What happened to the jump as the thing moved farther from your eyes?",
+       "good": [
+        "It should get smaller. A thing at 25 centimetres might jump by about 90 centimetres on the wall, and a thing at 200 centimetres by about 6 centimetres.",
+        "A farther thing is seen almost along the same line by both eyes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 5,
+     "do": "Work out how many times bigger the nearest jump is than the farthest one. Then say what you would expect if the thing were 400 centimetres away, and what a thing a million times farther would do.",
+     "say": "What would a thing very, very far away do when you swap eyes?",
+     "kid": "Work out how many times bigger the nearest jump is. Say what a very far thing would do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would a comet that is very far away do against the stars when seen from two towns?",
+       "good": [
+        "Almost no jump, because it is far.",
+        "Tycho found the 1577 comet did not shift enough to measure, so it was far beyond the Moon."
+       ]
+      }
+     ],
+     "think": "The Moon does shift between two towns. What did that tell Tycho when the comet did not?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Moons on paper: cut the discs to one scale",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity cuts paper discs for the Earth and some moons, all at one scale. You see how big the moons are, and how small the asteroid was.",
+   "materials": [
+    {
+     "item": "sheets of paper or old newspaper",
+     "qty": 3
+    },
+    {
+     "item": "scissors, used by the child with care",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pin and a string about 15 centimetres long, for drawing circles",
+     "qty": 1
+    },
+    {
+     "item": "a marker",
+     "qty": 1
+    }
+   ],
+   "safety": "Scissors are used with care. Keep paper scraps away from under-5s.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Work out each disc, draw it with a string compass, cut it and compare."
+    }
+   ],
+   "record": "Write each world and its disc's width. Draw a dot the size of the asteroid, if you can.",
+   "setup": [
+    {
+     "art": "A string compass tied to a pencil with a pin at the centre of a circle on paper.",
+     "caption": "1. Draw circles with a pin, a string and a pencil. The string is the radius."
+    },
+    {
+     "art": "Four paper discs of different sizes laid on a floor, labelled Earth, Ganymede, Titan and our Moon.",
+     "caption": "2. Cut the discs and compare them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "At this scale, 1 centimetre stands for 500 kilometres. Take each world's width in kilometres and divide it with 500. That gives the width of its disc in centimetres. The Earth is 12,756 kilometres wide, so its disc is 25.5 centimetres. Work out Ganymede at 5,268, Titan at 5,150, Mercury at 4,879, our Moon at 3,474 and Europa at 3,122.",
+     "say": "If the Earth is a big plate, which of these worlds do you think will be nearly as big as Mercury?",
+     "kid": "Divide each width using 500. Write each answer in centimetres.",
+     "adult": false,
+     "parent": "The answers are about 25.5, 10.5, 10.3, 9.8, 6.9 and 6.2 centimetres. Check each one together."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Draw each disc with a string compass. The radius is half the width. Cut out the discs and lay them on the floor from largest to smallest. Put the Moon's disc on the Earth's. Put Ganymede's disc next to Mercury's.",
+     "say": "Is Ganymede bigger or smaller than Mercury? Is it a moon or a planet?",
+     "kid": "Draw and cut the discs. Lay them out in order.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which moons are wider than the planet Mercury?",
+       "good": [
+        "Ganymede and Titan, since their discs are wider than Mercury's.",
+        "Ganymede has less than half of Mercury's mass, though, because it is about half ice."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "The asteroid that ended the dinosaurs was about 10 kilometres wide. At this scale that is 0.2 millimetres, about the size of a pinprick. Make a dot with a fine-pointed pencil. Look at the Earth's disc beside it. Say how many times wider the Earth is than the asteroid.",
+     "say": "How big is a 10 kilometre rock next to the Earth? How could a rock that small matter so much?",
+     "kid": "Make a tiny dot for the asteroid. Say how many times wider the Earth's disc is.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times wider is the Earth than the asteroid?",
+       "good": [
+        "About 1,276 times, since 12,756 divided by 10 is about 1,276.",
+        "Even so, the asteroid's speed of about 20 kilometres each second gave it enormous energy."
+       ]
+      }
+     ],
+     "think": "Size alone cannot tell how much damage a space rock does. What else matters?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Kneading makes heat: bend a paper clip",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows how bending something back and forth can warm it. It is a small model of how a moon is warmed by being stretched and squeezed again and again.",
+   "materials": [
+    {
+     "item": "a steel paper clip",
+     "qty": 2
+    },
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    }
+   ],
+   "safety": "Bend the clip only 20 times, and no more. If it snaps, its ends can be sharp, so a grown-up helps and the pieces go in the bin. Keep paper clips away from under-5s.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Bend a clip once and 20 times, and feel the difference in heat."
+    }
+   ],
+   "record": "Write if the bend felt cooler, the same or warmer after 20 bends, and why you think so.",
+   "setup": [
+    {
+     "art": "A hand bending a paper clip back and forth at one spot.",
+     "caption": "1. Straighten a clip and bend it back and forth at one spot."
+    },
+    {
+     "art": "A fingertip touching the bent part of the clip.",
+     "caption": "2. Touch the bend lightly with a fingertip to feel its heat."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Straighten a paper clip. Touch the middle with a fingertip. Then bend it back and forth at that one spot, 20 times, at a steady pace. Touch the bend lightly right away. Bend a second clip once only, and touch the bend.",
+     "say": "If you bend a clip again and again, what do you think will happen to the bend?",
+     "kid": "Bend the clip back and forth 20 times. Touch the bend with a fingertip.",
+     "adult": false,
+     "parent": "After 20 bends the bend should feel noticeably warm, though not hot. If it snaps, a grown-up handles the pieces."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Compare the clip bent 20 times and the clip bent once. Write which felt warmer. Then say how this is like Io, Europa and Ganymede going nearer to Jupiter and then farther away on every round.",
+     "say": "Where did the warmth come from? Did anything burn or light a fire?",
+     "kid": "Compare the two clips. Say where the warmth came from.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the heat in the clip come from?",
+       "good": [
+        "From the bending, since the motion of your hand was turned into heat in the metal.",
+        "A moon is stretched and squeezed by gravity again and again, and its inside is warmed in the same way."
+       ]
+      }
+     ],
+     "think": "A moon is stretched by Jupiter's pull and squeezed again and again. What would happen to its inside if the stretching stopped?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Volcano or impact? Sort the clues from Lonar",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity sorts clues found at Lonar Lake in Maharashtra into those that point to a volcano and those that point to an impact. It shows how geologists changed their minds.",
+   "materials": [
+    {
+     "item": "eight small pieces of paper and a pencil",
+     "qty": 8
+    },
+    {
+     "item": "two sheets labelled Volcano and Impact",
+     "qty": 2
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Write each clue on a paper, sort them, and say which clue was most decisive."
+    }
+   ],
+   "record": "Write which clues went where, and which one clue you think settled it.",
+   "setup": [
+    {
+     "art": "Eight paper clues laid on a table.",
+     "caption": "1. Write each clue on its own paper."
+    },
+    {
+     "art": "Two sheets labelled Volcano and Impact with the clues sorted onto them.",
+     "caption": "2. Sort the clues onto the two sheets."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Write each of these clues on its own piece of paper. One: the lake is round with a raised rim. Two: the hills round about are made of lava. Three: the drilled rock under the floor is shattered, and below that it is unshaken. Four: there is no pipe going down. Five: there are tiny glass beads of rock that melted in an instant. Six: there are grains with fine cracks from a huge shock. Seven: the lake is salty. Put each clue where you think it points.",
+     "say": "Which clues do you think point to a volcano? Which to an impact?",
+     "kid": "Write each clue on a paper. Sort them into Volcano and Impact.",
+     "adult": false,
+     "parent": "Several clues are shared. The hills of lava made 'volcano' a reasonable first guess. The missing pipe, the glass beads and the shocked quartz point to an impact."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Look at your two groups. Say which clue you think settled it, and why. Then say how the tradition of Lonasura, told in the town, fits what was found: it says something came from above and struck the ground.",
+     "say": "Which one clue was the strongest? Does the old story fit any of the clues?",
+     "kid": "Say which clue settled it. Say how the old story fits.",
+     "adult": false,
+     "parent": "The tradition of Lonasura is told as a tradition. Its idea that something struck from above is borne out, though the explanation is different.",
+     "ask": [
+      {
+       "q": "Which clue is strongest for an impact, and why?",
+       "good": [
+        "The glass beads and the shocked quartz, because only a sudden, huge shock can make them.",
+        "The lack of a pipe going down also matters, since every volcano has one."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Write one sentence for what you think, what you saw and why. Say what a person from long ago and a geologist can each know about the same place.",
+     "say": "How can an old story and a measurement both say something true?",
+     "kid": "Write what you think about the two ways of knowing.",
+     "adult": false,
+     "think": "Is a measurement the only way to know something about a place?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A strip of time: how long ago was the asteroid?",
+   "days": 3,
+   "mins": 65,
+   "context": "In this project you lay out the Earth's history on a strip of paper. One centimetre stands for 10 crore years. You see where the asteroid and the dinosaurs fall.",
+   "materials": [
+    {
+     "item": "four or five sheets of paper taped end to end, or a roll of paper",
+     "qty": 1,
+     "buy": "b-roll"
+    },
+    {
+     "item": "a ruler and a pencil",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a marker and coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1,
+     "buy": "b-tape"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Work out the lengths with a grown-up, using the scale of 1 centimetre for 10 crore years."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "Draw the strip and mark the events."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Make a zoom strip for the last 16 crore years and show someone."
+    }
+   ],
+   "record": "Write the lengths in a table and keep the finished strips.",
+   "setup": [
+    {
+     "art": "A long paper strip with the Earth's start at one end and today at the other, with a ruler beside it.",
+     "caption": "1. Tape sheets end to end and mark the strip."
+    },
+    {
+     "art": "A second, longer strip for the last 16 crore years with the dinosaurs and the asteroid marked.",
+     "caption": "2. Make a zoom strip for the last 16 crore years."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "The Earth is close to 450 crore years old. At 1 centimetre for 10 crore years, its strip is 45 centimetres long. The dinosaurs lived for more than 16 crore years, which is 1.6 centimetres. The asteroid struck 6.6 crore years ago, which is 0.66 centimetres from today. People like us, Homo sapiens, have been here for about 3 lakh years, which is 0.003 centimetres. Write the lengths in a table.",
+     "say": "How long ago was the asteroid on this strip? How long have people been here?",
+     "kid": "Work out the lengths with a grown-up. Write them in a table.",
+     "adult": false,
+     "parent": "At this scale people have lived for 0.03 millimetres of the strip, thinner than a pencil line. The dinosaurs began at least 2.26 centimetres from today."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Tape paper to make a strip 45 centimetres long. Mark today at the right end and the Earth's start at the left end. Mark the asteroid 0.66 centimetres from the right end. Mark where the dinosaurs lasted, from about 2.3 centimetres to 0.66 centimetres from the right. Mark people with a very fine dot. Colour the dinosaurs.",
+     "say": "Where does the asteroid fall on your strip? How big is the stretch for people?",
+     "kid": "Make the strip. Mark today, the Earth's start, the dinosaurs and the asteroid.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How much of the Earth's history have the dinosaurs filled?",
+       "good": [
+        "About 1.6 centimetres out of 45, which is a little over a thirtieth.",
+        "They lived for more than 16 crore years, and that is still a short stretch of the whole."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Make a second strip for the last 16 crore years, at 1 centimetre for 1 crore years, so it is 16 centimetres long. Mark the asteroid 6.6 centimetres from today, and the stretch of dinosaurs before that. Show both strips to someone and say what surprised you.",
+     "say": "What does this strip show that the big one could not?",
+     "kid": "Make a zoom strip. Show both strips to someone.",
+     "adult": false,
+     "think": "If the whole Earth's history was a day, where would the people be?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Tap it aside: move a rolling marble off target with one tiny push",
+   "mins": 30,
+   "context": "This is a design problem. A marble rolls towards a cup. With one small tap, you must make it miss. You find out when a tap works best, as in the 2022 test that changed an asteroid's path.",
+   "problem": "Make a rolling marble miss a paper cup that it would hit, using one tap with a pencil eraser. Find when to tap so that the smallest tap gives the biggest miss. There is more than one good answer.",
+   "constraints": [
+    "Use a smooth floor with 3 metres of clear space and a ramp made of a book.",
+    "One tap only, with a pencil eraser, and the marble must keep rolling.",
+    "Mark where the marble would have landed with no tap, and measure how far from it the tapped marble lands.",
+    "Keep the marble away from under-5s and do not run after it."
+   ],
+   "materials": [
+    {
+     "item": "a marble",
+     "qty": 1,
+     "buy": "b-marble"
+    },
+    {
+     "item": "a paper cup",
+     "qty": 1
+    },
+    {
+     "item": "a book for a ramp",
+     "qty": 1
+    },
+    {
+     "item": "a tape measure",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "masking tape for marks",
+     "qty": 1,
+     "buy": "b-tape-m"
+    },
+    {
+     "item": "a pencil with an eraser",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A marble rolling down a book ramp towards a cup 3 metres away, with tape marks on the floor at 1, 2 and 3 metres.",
+     "caption": "1. Mark the floor at 1, 2 and 3 metres from the ramp. Put the cup at 3 metres."
+    },
+    {
+     "art": "A pencil eraser tapping the side of a rolling marble near the ramp.",
+     "caption": "2. Tap the marble once from the side, near the start."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Roll the marble down the ramp three times with no tap, and mark where it passes the cup's place each time. This is where it would hit. Use the middle of the three marks as the target.",
+     "say": "Where would the marble hit? Is it the same every time?",
+     "kid": "Roll it three times with no tap. Mark where it ends up.",
+     "adult": false,
+     "parent": "The marble should follow nearly the same line each time. If it wanders, use a smoother floor or a groove in the book."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Now tap the marble once from the side with the pencil eraser, as it passes the 0.5 metre mark, as gently as you can. Mark where it passes the cup's place and measure how far this is from the target. Do this three times. Then tap at the 2 metre mark, with a tap of the same strength, and measure again.",
+     "say": "If you tap early or late, which gives a bigger miss? Why do you think so?",
+     "kid": "Tap near the start, and then near the end. Measure each miss.",
+     "adult": false,
+     "parent": "A tap early should move the marble several times farther sideways than a tap of the same strength near the end.",
+     "ask": [
+      {
+       "q": "Which tap gave the bigger miss, the early one or the late one?",
+       "good": [
+        "The early one, since the sideways push has more time to carry the marble off its line.",
+        "A tiny push far ahead of time adds up, which is why DART's push was planned years ahead."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Now try your own idea. For example, tap with a small puff from a straw, or let a second marble clip the first one near the start. Measure the miss each time and write it in a table.",
+     "say": "What else could push a marble a little, early on?",
+     "kid": "Try your own way to push the marble. Measure the miss.",
+     "adult": false,
+     "think": "If you had a huge rock coming years ahead, what kind of tap would you choose, and when?"
+    }
+   ],
+   "general": [
+    "Tap the marble early, near the ramp, since a small sideways speed adds up over a long roll.",
+    "Tap with the eraser, which makes a small, steady push.",
+    "Make a mark on the floor to know how far you moved the marble."
+   ],
+   "creative": [
+    "Use a puff from a straw, so the push does not touch the marble.",
+    "Let a second, lighter marble clip the first one, as DART hit its asteroid.",
+    "Put a small slope in the path so the marble drifts sideways by itself, and use one tap to start it."
+   ],
+   "your_turn": "Design a way to miss the cup using the smallest push you can. Where did you push, and when? What would you do if you had less time?"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A marble dropped from 25 centimetres reaches the flour at about 2.21 metres each second. From 100 centimetres it reaches about 4.43. How many times faster is the second marble? How many times more energy of motion does it carry, if energy of motion depends on the speed multiplied by itself?",
+   "answer": "About 2 times as fast, and about 4 times the energy.",
+   "explain": "4.43 ÷ 2.21 is about 2. The energy depends on speed times speed, so 2 × 2 = 4.",
+   "math_unit": "math.maths-and-world.maths-and-science.L5",
+   "how": "e1",
+   "context": "This problem uses the speeds of the marble in the Double Drop test.",
+   "why_maths": "Speed has to be multiplied by itself to give energy, which is why speed matters more than size."
+  },
+  {
+   "problem": "The Earth is 12,756 kilometres wide, and the asteroid that struck it 6.6 crore years ago was about 10 kilometres wide. At a scale of 1 centimetre for 500 kilometres, how wide is each? How many times wider is the Earth?",
+   "answer": "The Earth is 25.5 centimetres wide and the asteroid is 0.02 centimetres, or 0.2 millimetres. The Earth is about 1,276 times wider.",
+   "explain": "12,756 ÷ 500 = 25.5 centimetres. 10 ÷ 500 = 0.02 centimetres. 12,756 ÷ 10 = about 1,276.",
+   "math_unit": "math.measurement-basics.scale-models.L5",
+   "how": "a1",
+   "context": "This problem uses the disc scale from the moons activity.",
+   "why_maths": "A scale turns huge distances into sizes you can hold, so you can compare them."
+  },
+  {
+   "problem": "On a strip where 1 centimetre stands for 10 crore years, the Earth is 450 crore years old. How long is the strip? How far from today is the asteroid strike of 6.6 crore years ago? How many times older is the Earth than the strike?",
+   "answer": "The strip is 45 centimetres long and the strike is 0.66 centimetres from today. The Earth is about 68 times older.",
+   "explain": "450 ÷ 10 = 45. 6.6 ÷ 10 = 0.66. 450 ÷ 6.6 is about 68.",
+   "math_unit": "math.ratio.scale.L5",
+   "how": "p1",
+   "context": "This problem uses the time strip from the project.",
+   "why_maths": "A ratio tells how much longer one stretch of time is than another without needing every year written out."
+  },
+  {
+   "problem": "An asteroid hits at about 20 kilometres each second and a bullet at about 1 kilometre each second. If energy of motion depends on speed times speed, how many times more energy does each kilogram of the asteroid carry? The Chicxulub crater is 180 kilometres wide and the asteroid was about 10 kilometres wide. How many times wider is the crater than the asteroid?",
+   "answer": "Each kilogram carries 400 times as much energy. The crater is 18 times as wide as the asteroid.",
+   "explain": "20 × 20 = 400, and 1 × 1 = 1, so 400 times. 180 ÷ 10 = 18, which is inside the usual range of 10 to 20 times.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem uses the speed of a space rock and the size of a crater.",
+   "why_maths": "Comparing by ratios tells how much bigger one thing is than another. It shows why speed matters more than size."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "On a clear night, look at the Moon. Notice the dark patches and the bright patches. With binoculars, if a grown-up has them, you can see round craters. Never look at the Sun.",
+   "art": "A child looking at a bright Moon from a terrace."
+  },
+  {
+   "text": "On a clear dark night, wait for ten minutes and watch the sky for a shooting star. Notice the thin streak of light. Most are made by a speck of dust from a comet or an asteroid, no bigger than a grain of sand.",
+   "art": "A child lying on a terrace looking at a streak of light."
+  },
+  {
+   "text": "Drop a drop of milk or a small pebble into a flat plate of water. Notice the ring that spreads out and the rim that rises. A crater in flour is a slower version of the same thing.",
+   "art": "A drop of milk falling into a plate of water with ripples."
+  },
+  {
+   "text": "If you live in or near Maharashtra, ask about Lonar Lake in Buldhana district. Its crater is round and 1.8 kilometres wide, and its water is salty. If you visit, stay on the paths and ask a guide.",
+   "art": "A round green lake inside a bowl of forest."
+  },
+  {
+   "text": "In a road cutting or quarry on the Deccan plateau, look at the layers in the rock. The flat-topped hills near Mahabaleshwar are built of layers of lava, each one a flow from a volcano that erupted 6.6 crore years ago.",
+   "art": "Layered hills seen from a road."
+  },
+  {
+   "text": "Watch a crow on a wire or a pigeon on a roof. Notice her feet and her way of standing. Birds are the dinosaurs that survived.",
+   "art": "A crow on a wire at sunrise."
+  },
+  {
+   "text": "Drop a cricket ball or a stone onto a patch of sand at a playground, from a low height. Notice the round dent and the raised rim of sand, even when you throw it at a slant.",
+   "art": "A round dent in sand with a ball beside it."
+  }
+ ],
+ "applications": [
+  "Survey telescopes photograph the sky each night and compare the pictures to find points that move. More than 38,000 asteroids that come near the Earth's path are now known. None of those over 1 kilometre wide is on course to hit the Earth soon.",
+  "NASA's DART spacecraft hit the small asteroid Dimorphos in 2022 and made its round shorter, so people learned that a push can change an asteroid's path. Europe's Hera spacecraft is going to measure the crater.",
+  "Japan's Hayabusa2 and NASA's OSIRIS-REx brought home samples of asteroids, and the samples hold amino acids and water locked in minerals. Such samples give a clean look at what formed in space.",
+  "A metal detector at a station entrance works by induction, as Europa's ocean answered Jupiter's field. A changing magnetic field makes currents in hidden metal, and the detector senses the answering field.",
+  "Antonio Camargo and Glen Penfield mapped the buried ring at Chicxulub while searching for oil. Maps of gravity and magnetism are still used to look for oil and to find buried craters.",
+  "A thin layer of iridium-rich clay, found in rocks around the world, serves as a marker of one moment in time. Geologists use such markers to line up rocks from different places.",
+  "Europe's JUICE and NASA's Europa Clipper are on their way to the moons of Jupiter. They will measure the magnetic fields and the ice, to learn how thick the shell is and whether the ocean is salty.",
+  "NASA's Dragonfly, a flying machine with eight rotors, is planned to go to Titan. It will fly from place to place, because Titan's air is thick and its gravity is weak."
+ ],
+ "ask_kids": [
+  "A marble twice as high hits only a little harder at the flour. If an asteroid goes twenty thousand times faster than your marble, what do you think it does?",
+  "Your crater's rim was made from the flour that used to be in the hole. Is making a crater destroying something or building something?",
+  "Nobody has seen Europa's ocean, but scientists say it is there. What would make you believe in something you cannot see?",
+  "Titan has rain and rivers, and no water. What does this say about which parts of the Earth are special and which are common?",
+  "If you were Camargo or Penfield, and your map of a buried ring was not noticed, what would you have done?",
+  "A grandmother's story and a geologist's glass beads both say something struck Lonar. How can two ways of knowing agree?",
+  "Ceres has been called a planet, an asteroid and a dwarf planet. What would you call it, and why?",
+  "If people can turn an asteroid aside, does that mean they should, for every other species too?"
+ ],
+ "jokes": [
+  {
+   "j": "How does a moon get its hair cut?",
+   "a": "Eclipse it!"
+  },
+  {
+   "j": "Why did the astronomer love comets?",
+   "a": "They had a lot of tail-ent."
+  },
+  {
+   "j": "What is the weather forecast on Titan?",
+   "a": "Rain, with a chance of methane."
+  },
+  {
+   "j": "Why did the marble get a medal in the science fair?",
+   "a": "It made a big impact."
+  },
+  {
+   "j": "How do you organise a space party?",
+   "a": "You planet."
+  },
+  {
+   "j": "Why was the Moon's party always a success?",
+   "a": "Because it was full."
+  },
+  {
+   "j": "What do you call a meteoroid that makes it to the ground?",
+   "a": "A meteor-right."
+  },
+  {
+   "j": "What did the astronomer say about Halley's comet?",
+   "a": "'See you in 2061!'"
+  },
+  {
+   "j": "Why did the child's flour crater need a rim?",
+   "a": "Because every good hole needs a lip."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which is bigger, the planet Mercury or the moon Ganymede?",
+   "a": "Ganymede is wider, at 5,268 kilometres against Mercury's 4,879."
+  },
+  {
+   "q": "What is hidden under Europa's ice?",
+   "a": "A salty ocean, found by magnetic measurements."
+  },
+  {
+   "q": "What falls as rain on Titan?",
+   "a": "Liquid methane."
+  },
+  {
+   "q": "What is the difference between a meteoroid, a meteor and a meteorite?",
+   "a": "A meteoroid is a piece in space, a meteor is its streak of light and a meteorite is one that lands."
+  },
+  {
+   "q": "Why does speed matter more than size for a crater?",
+   "a": "Energy of motion grows with speed multiplied by itself, so twice the speed gives four times the energy."
+  },
+  {
+   "q": "Which group of dinosaurs survived?",
+   "a": "Birds."
+  }
+ ],
+ "warm": {
+  "words": [
+   "MOON",
+   "COMET",
+   "CRATER",
+   "IRIDIUM",
+   "TITAN"
+  ],
+  "quiz": [
+   [
+    "A moon goes round a planet and an asteroid goes round the Sun.",
+    true,
+    "Moons go round planets. Asteroids go round the Sun by themselves."
+   ],
+   [
+    "Comets are about half ice.",
+    true,
+    "They formed far out, where ice lasts, and grow tails near the Sun."
+   ],
+   [
+    "A crater's rim is made of what used to be in the hole.",
+    true,
+    "The hole and the rim are made in the same instant."
+   ],
+   [
+    "Twice the speed gives twice the energy of motion.",
+    false,
+    "Energy depends on speed multiplied by itself, so twice the speed gives four times the energy."
+   ],
+   [
+    "Birds are the dinosaurs that survived.",
+    true,
+    "A crow on a wire is a living dinosaur."
+   ],
+   [
+    "Titan has rain of water.",
+    false,
+    "It is far too cold. The liquid is methane."
+   ],
+   [
+    "A thin layer of iridium-rich clay is found around the world.",
+    true,
+    "It marks the moment of the strike 6.6 crore years ago."
+   ],
+   [
+    "The names moon, asteroid and comet have sharp edges.",
+    false,
+    "Some bodies fit two names, and astronomers have no final rule."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.sky.L5",
+  "title": "Star, Planet, Moon",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The impact that ended the dinosaurs",
+   "channel": "a science channel, to be chosen",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the evidence for the asteroid and the long dark.",
+   "check": "The exact video is still to find. Prefer PBS Eons, BBC or a museum channel. Check that it is accurate on the Deccan volcanoes. A parent should preview it."
+  },
+  {
+   "title": "Europa and Titan: moons with oceans and rain",
+   "channel": "NASA or ESA, to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the hidden ocean and the methane rain.",
+   "check": "The exact video is still to find. Prefer a NASA or ESA video. A parent should preview it."
+  },
+  {
+   "title": "Lonar Lake: a crater in Maharashtra",
+   "channel": "a science or travel channel, to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the crater lake and hear how it was found to be an impact.",
+   "check": "The exact video is still to find. Check that the voice-over is accurate. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-flour",
+   "item": "Old flour, rava or fine sand",
+   "kind": "material",
+   "why": "For the crater tray. Old flour or rava past eating costs about ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=rava+1+kg",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Rice flour, kolam powder or fine sand from a hardware shop."
+  },
+  {
+   "id": "b-turmeric",
+   "item": "Turmeric powder",
+   "kind": "material",
+   "why": "For dusting on top of the flour. A small pack costs about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=turmeric+powder+100g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Kolam powder or any bright powder."
+  },
+  {
+   "id": "b-marble",
+   "item": "Glass marbles",
+   "kind": "material",
+   "why": "For the crater test and the marble challenge. A pack costs about ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=glass+marbles+pack",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A small steel ball bearing or a round bead."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "To measure heights, distances and the wall. A tailor's tape costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "A ruler and a piece of string."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To measure craters and lengths. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "p1"
+   ],
+   "plan": "A paper strip marked from a printed ruler."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay or dough",
+   "kind": "material",
+   "why": "For the second ball in the crater test. About ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+kids",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A ball of atta dough."
+  },
+  {
+   "id": "b-roll",
+   "item": "A roll of paper or sheets of paper",
+   "kind": "material",
+   "why": "For the strip of time. About ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=paper+roll+drawing",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Old newspaper taped end to end."
+  },
+  {
+   "id": "b-tape-m",
+   "item": "Masking tape",
+   "kind": "tool",
+   "why": "For marks on the floor. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Chalk or sticky tape."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and mat labels",
+   "kind": "print",
+   "why": "Two printed pages for the game. About ₹5 to ₹10 a page.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Write the 16 cards by hand on paper squares."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a1",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -693,5 +693,2174 @@
    "satellite",
    "newton"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull. Every force comes from one of four basic forces.",
+   "example": "A rubber band pulls and a hand pushes.",
+   "art": "A hand pushing a box and a rope pulling it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between everything that has mass. It is the weakest of the four forces and never cancels.",
+   "example": "The Earth's pull holds a paper clip to the floor and holds the Moon in its orbit.",
+   "art": "The Earth with an arrow pulling a falling clip and the Moon."
+  },
+  {
+   "term": "Electromagnetic force",
+   "meaning": "The force between electric charges and magnets. It holds atoms together and makes touch, friction and a magnet's pull.",
+   "example": "A fridge magnet lifts a paper clip against the Earth's pull.",
+   "art": "A magnet over a paper clip with a short arrow upwards."
+  },
+  {
+   "term": "Strong force",
+   "meaning": "The force that holds protons and neutrons together in a nucleus. It is very strong and reaches only about the width of a few protons.",
+   "example": "The strong force keeps the nucleus of a helium atom in one piece.",
+   "art": "Four dots touching in a tiny ball with a thick bar around them."
+  },
+  {
+   "term": "Weak force",
+   "meaning": "A force that changes one kind of particle into another. It is weak only because it reaches an extremely short distance.",
+   "example": "The weak force lets the Sun shine slowly.",
+   "art": "A neutron turning into a proton with a small arrow."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom, made of protons and neutrons. More than one are nuclei.",
+   "example": "The nucleus of an atom is about a hundred thousand times smaller than the atom.",
+   "art": "A small dark dot in the middle of a larger fuzzy ball."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter made of a nucleus with electrons round it.",
+   "example": "A grain of salt holds more atoms than there are grains of sand on many beaches.",
+   "art": "A small nucleus with two dots circling it."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle in the nucleus that carries a positive electric charge.",
+   "example": "Every atom of hydrogen has one proton.",
+   "art": "A small ball marked plus."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A particle in the nucleus that carries no electric charge.",
+   "example": "A helium nucleus holds two protons and two neutrons.",
+   "art": "A small ball marked zero."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle that carries a negative electric charge and circles the nucleus.",
+   "example": "Electrons moving in a wire make an electric current.",
+   "art": "A tiny dot marked minus near a nucleus."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of matter that comes in two kinds, positive and negative. Like charges push apart and unlike charges pull together.",
+   "example": "A rubbed comb gets charge and can pick up paper.",
+   "art": "A plus and a minus with an arrow between them."
+  },
+  {
+   "term": "Quark",
+   "meaning": "A particle inside a proton or a neutron. Each proton and each neutron has three quarks.",
+   "example": "Quarks are held together by the strong force and cannot be pulled out alone.",
+   "art": "Three small dots joined by lines inside a ball."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something has. Gravity pulls on mass, and mass is never negative.",
+   "example": "A bag of rice has a mass of 1 kilogram.",
+   "art": "A weighing scale with a bag of rice."
+  },
+  {
+   "term": "Distance",
+   "meaning": "How far apart two things are, measured from centre to centre for round bodies.",
+   "example": "The Moon is about 384,400 kilometres from the Earth.",
+   "art": "Two dots with a ruler between them."
+  },
+  {
+   "term": "Reach",
+   "meaning": "How far a force can act before it fades away. A force with a long reach still acts across large distances.",
+   "example": "Gravity has an endless reach and the strong force reaches about the width of a nucleus.",
+   "art": "An arrow with a ruler marking where it ends."
+  },
+  {
+   "term": "Inverse-square rule",
+   "meaning": "If the distance doubles, a force that follows this rule becomes one quarter. If the distance triples, it becomes one ninth.",
+   "example": "A torch's light on a wall is four times as spread out when the wall is twice as far.",
+   "art": "Three squares of growing size with the light thinning."
+  },
+  {
+   "term": "Femtometre",
+   "meaning": "A very small unit of length. It is a millionth of a billionth of a metre, about the width of a proton.",
+   "example": "Two protons in a nucleus sit about one femtometre apart.",
+   "art": "A tiny ruler with one mark."
+  },
+  {
+   "term": "Cancel",
+   "meaning": "When two equal and opposite things add to nothing, as a positive and a negative charge do at a distance.",
+   "example": "A plus charge and a minus charge of the same size cancel when they are far away.",
+   "art": "A plus and a minus joined, with a zero below."
+  },
+  {
+   "term": "Carrier particle",
+   "meaning": "A particle passed to and fro that carries a force across a gap. The photon carries the electromagnetic force.",
+   "example": "In Yukawa's idea, the heavier the carrier, the shorter the reach of the force.",
+   "art": "Two dots passing a small ball between them."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A particle of light. It carries the electromagnetic force.",
+   "example": "Light from a torch is a stream of photons.",
+   "art": "A small wavy arrow."
+  },
+  {
+   "term": "W and Z particles",
+   "meaning": "The heavy carrier particles of the weak force, found at CERN in 1983.",
+   "example": "Their great mass is why the weak force reaches only a tiny distance.",
+   "art": "Two heavy balls marked W and Z."
+  },
+  {
+   "term": "Field",
+   "meaning": "The way a force is spread through space around an object, so that something placed there feels a push or a pull.",
+   "example": "A magnet's field acts on a paper clip without touching it.",
+   "art": "A bar magnet with curved lines around it."
+  },
+  {
+   "term": "Carbon-14",
+   "meaning": "A rare kind of carbon made high in the air. It slowly changes by the weak force, which makes a clock for old wood and bones.",
+   "example": "The amount of carbon-14 in an old piece of wood tells how long ago the tree died.",
+   "art": "A burnt log beside a small clock face."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A very light particle that hardly ever interacts with anything. Trillions pass through your body every second.",
+   "example": "The Sun makes neutrinos by the weak force.",
+   "art": "A thin dotted line passing through a person."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of one thing round another under gravity.",
+   "example": "The Moon follows an orbit round the Earth.",
+   "art": "A small ring round a large ball."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A body that circles a larger one. A satellite can be natural, like the Moon, or made by people.",
+   "example": "A satellite 36,000 kilometres above the equator stays above the same place on the ground.",
+   "art": "A small box with panels above the Earth."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge group of stars, gas and dust held together by gravity.",
+   "example": "Our galaxy is called the Milky Way.",
+   "art": "A spiral of white dots."
+  },
+  {
+   "term": "Dark matter",
+   "meaning": "Unseen matter, guessed because galaxies behave as if they have more pull than visible matter gives. Nobody has found it yet.",
+   "example": "Stars at the edge of a galaxy move faster than the visible matter can explain.",
+   "art": "A galaxy with a faint ring around it marked with a question."
+  },
+  {
+   "term": "Star",
+   "meaning": "A huge ball of hot gas that makes its own light. Gravity squeezes it and the strong force makes the energy.",
+   "example": "The Sun is a star.",
+   "art": "The Sun with arrows pointing inwards and outwards."
+  },
+  {
+   "term": "Fair test",
+   "meaning": "A test in which one thing changes, everything else stays the same, and the test is repeated.",
+   "example": "In the Reach Test only the number of magnets changes.",
+   "art": "Two lines of equal magnets with one more added."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The science of the very small, where energy and matter come in tiny lumps and everyday ideas of position and path stop working. It is the best science we have for atoms and light.",
+   "example": "Quantum physics explains why atoms are stable and how light is made.",
+   "art": "A tiny glowing dot with a wavy cloud around it."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or traces of a living being from long ago, preserved in rock.",
+   "example": "A fossil shell may be millions of years old.",
+   "art": "A rock with the print of a shell."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Which force rules here? A card game with 24 cards",
+   "mins": 20,
+   "players": "alone, with a parent or with friends. 1 to 4 players.",
+   "context": "This is a card game about which of the four forces decides what happens at a given size or distance. Each card gives a scene, and you place it on one of four mats and give a reason. No force is just 'the strongest'. The answer depends on the distance.",
+   "setup": [
+    {
+     "art": "Four mats made from sheets of paper, labelled Strong, Electromagnetic, Weak and Gravity.",
+     "caption": "1. Write the name of one force on each of four sheets of paper and lay them out."
+    },
+    {
+     "art": "A pile of 24 cards face down, each with a scene on the front and the answer on the back.",
+     "caption": "2. Cut out the 24 cards. Shuffle them and put them face down."
+    },
+    {
+     "art": "A score sheet and a small tricky pile.",
+     "caption": "3. Keep a score sheet and leave a space for the tricky pile."
+    }
+   ],
+   "rules": [
+    "The pile has 24 cards, 6 for each of the four forces. Each front describes a scene with a distance or a size. Each back names the force that rules there and a reason.",
+    "Take turns in the same order. On your turn, draw the top card and read the front aloud. Say which mat it belongs on, and say one reason for your choice.",
+    "A different player turns the card over and reads the back. If you chose the right force, you score 1 point and put the card on that mat.",
+    "Bonus: if you also say which other force is too weak, too short in reach or cancelled at this distance, you score 1 more point.",
+    "If you chose a different force, you score nothing. The card goes into the tricky pile. Explain in your own words what the back says.",
+    "Any other player may challenge your choice before the back is read. A challenger who gives a good reason and is right scores 1 point.",
+    "The game ends when the draw pile is empty. With 2, 3 or 4 players, each player draws 12, 8 or 6 cards, so every player draws the same number.",
+    "After the last card, read the tricky pile together. For each card, say why the right force wins at that distance.",
+    "The player with the most points wins. Tied players share the win.",
+    "A single player draws all 24 cards, scores their own placements and tries to beat their score next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and the 4 mats. Write the scene on the front of each card and the answer on the back. Shuffle and put them face down.",
+     "say": "Four forces rule the world, but they rule at different sizes. Each card gives a size. Which force decides what happens there?",
+     "kid": "Cut out the cards. Shuffle. Lay out four mats.",
+     "adult": false,
+     "parent": "Younger children can cut the cards with help. A clean envelope keeps them for another day."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play the pile. After each back is read, ask: what would change if the distance were much bigger or much smaller?",
+     "say": "Which force decides here? What about the others? Why do they not matter at this size?",
+     "kid": "Draw a card. Say which force it is and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card says two protons are 3 femtometres apart. Which force is left at that distance?",
+       "good": [
+        "The electromagnetic force. The strong force has almost gone by then.",
+        "The strong force has faded, so the electric push is the one that is left."
+       ]
+      }
+     ],
+     "parent": "Do not accept 'the strongest force always wins'. The answer depends on distance and on whether the force cancels. The bonus point asks you to say why the other forces do not rule."
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Read the tricky pile. For each card, say why the right force wins at that distance. Add up the points.",
+     "say": "Which card changed your mind? What did you learn about distance?",
+     "kid": "Read the tricky pile. Which card taught you most?",
+     "adult": false,
+     "think": "If you could pick a different distance for a card, which force would win then?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 scene cards with the answer on the back",
+     "items": [
+      {
+       "f": "Two protons sit 1 femtometre apart in a nucleus. Which force keeps them together?",
+       "b": "The strong force. At that gap it is about 100 times the electric push, so the nucleus holds."
+      },
+      {
+       "f": "Three quarks inside a proton are pulled apart. The pull between them does not fade. Which force is it?",
+       "b": "The strong force. Between quarks it does not weaken with distance, which keeps quarks trapped."
+      },
+      {
+       "f": "A helium nucleus of two protons and two neutrons stays in one piece. Which force holds it?",
+       "b": "The strong force. It grips protons and neutrons only to their near neighbours."
+      },
+      {
+       "f": "Two neutrons sit 1 femtometre apart in a nucleus. They have no charge. Which force pulls them together?",
+       "b": "The strong force. It acts on neutrons and protons alike, whatever the charge."
+      },
+      {
+       "f": "Most of the mass of a proton is energy trapped between its quarks. Which force traps it?",
+       "b": "The strong force. Its trapped energy is most of the mass of everyday matter."
+      },
+      {
+       "f": "Two nuclei are brought very close in the middle of a star, and they join into one. Which force finally holds them?",
+       "b": "The strong force. Once the nuclei are close enough, it takes over from the electric push."
+      },
+      {
+       "f": "Your hand rests on a table. The atoms of the hand are about 0.1 nanometre from the atoms of the table. Which force pushes back?",
+       "b": "The electromagnetic force. The electrons of the two surfaces push each other apart."
+      },
+      {
+       "f": "A rubbed comb picks up a scrap of paper against the pull of the whole Earth. Which force does it?",
+       "b": "The electromagnetic force. A small comb can out-pull a planet, since the Earth's pull on one scrap is tiny."
+      },
+      {
+       "f": "A fridge magnet holds a paper clip up against the Earth's pull at a gap of a few centimetres. Which force is it?",
+       "b": "The electromagnetic force. It beats gravity at a short distance and fades fast with distance."
+      },
+      {
+       "f": "Two electrons in the same atom, about 0.1 nanometre apart, push each other away. Which force is it?",
+       "b": "The electromagnetic force. Like charges push apart, and it rules at the size of atoms."
+      },
+      {
+       "f": "The grip of your chappal on the road stops it sliding. Which force makes the grip?",
+       "b": "The electromagnetic force. Friction comes from the pull between the atoms of the two surfaces."
+      },
+      {
+       "f": "Two protons are 3 femtometres apart. The strong force between them has almost gone. Which force still pushes them apart?",
+       "b": "The electromagnetic force. It reaches without limit and has not faded as the strong force has."
+      },
+      {
+       "f": "A single neutron outside a nucleus changes into a proton after about 15 minutes, on average. Which force does this?",
+       "b": "The weak force. It changes one kind of particle into another."
+      },
+      {
+       "f": "Inside the Sun, a proton turns into a neutron and so hydrogen can join to make helium slowly. Which force makes the change?",
+       "b": "The weak force. Because it rarely acts, the Sun burns slowly and steadily."
+      },
+      {
+       "f": "Carbon-14 in an old piece of wood slowly changes into nitrogen. Which force sets this slow clock?",
+       "b": "The weak force. A force that rarely acts makes a steady slow clock."
+      },
+      {
+       "f": "A neutrino has no charge, and the strong force does not act on it. Which force can make it react, rarely?",
+       "b": "The weak force. Gravity acts on a neutrino too, but far less, so the weak force is how it can react."
+      },
+      {
+       "f": "A nucleus gives out an electron and a neutrino by beta decay. Which force is responsible?",
+       "b": "The weak force. It changes a neutron into a proton and sends out the other two particles."
+      },
+      {
+       "f": "Which force is weak only because its carriers are heavy and so its reach is tiny?",
+       "b": "The weak force. A heavy carrier gives a short reach, as in Yukawa's idea."
+      },
+      {
+       "f": "The Moon circles the Earth about 384,400 kilometres away. Which force holds the Moon in its orbit?",
+       "b": "Gravity. The strong, weak and electromagnetic forces cancel or fade at this size, and only gravity adds up."
+      },
+      {
+       "f": "A satellite hangs about 36,000 kilometres above the equator and stays above one place. Which force keeps it in orbit?",
+       "b": "Gravity. At that height it is about one forty-fourth of its ground value, exactly right for the orbit."
+      },
+      {
+       "f": "Stars in a galaxy a hundred thousand light years wide stay together. Which force holds the galaxy?",
+       "b": "Gravity. At this size charges have cancelled. Scientists still argue about whether it needs unseen dark matter."
+      },
+      {
+       "f": "A cricket ball falls from your hand to the ground. Which force pulls it down?",
+       "b": "Gravity. The ball and the Earth attract each other, and the Earth's size gives a pull you can feel."
+      },
+      {
+       "f": "A paper clip dropped from 100 centimetres falls just as it does from 10 centimetres. Which force acts at both heights?",
+       "b": "Gravity. At these heights its pull changes by far less than we could measure."
+      },
+      {
+       "f": "A cloud of gas squeezes into a star. Which force does the squeezing?",
+       "b": "Gravity. It pulls the gas inwards until the middle is hot enough for the strong force to join nuclei."
+      }
+     ]
+    },
+    {
+     "kind": "mats",
+     "title": "4 mats: write one word on each sheet",
+     "items": [
+      "Strong: the force that holds a nucleus together.",
+      "Electromagnetic: the force between charges and magnets.",
+      "Weak: a force that rarely acts and changes particles.",
+      "Gravity: the pull between all things that have mass."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a column for each card drawn, with a column for bonus points",
+     "items": [
+      "Player name, points for each card, bonus points, total.",
+      "Tricky pile: write the cards that were placed wrongly."
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Reach Test: how far does a magnet's pull reach?",
+   "mins": 38,
+   "days": 1,
+   "question": "A magnet can lift a paper clip against the whole Earth's pull. How far away can it do that, and what happens to the gap when you add magnets?",
+   "predict": "Before you stack the magnets, guess what two magnets stacked together will do to the gap, and say why. Will the gap double, grow a little or not change?",
+   "fair_test": "The clip, the thread, the ruler and the person reading the gap all stay the same. Only the number of magnets changes: one, then two, then three of the same kind, stacked in the same direction. The magnet is raised at the same slow speed each time, about a finger-width every two seconds. Each gap is measured three times and the middle value is used, because one try can be a fluke.",
+   "results_table": [
+    "Number of magnets",
+    "Gap 1 (cm)",
+    "Gap 2 (cm)",
+    "Gap 3 (cm)",
+    "Middle gap (cm)",
+    "Gap compared with one magnet (times)"
+   ],
+   "materials": [
+    {
+     "item": "a steel paper clip (not plastic-coated)",
+     "qty": 1,
+     "buy": "b-clips"
+    },
+    {
+     "item": "flat fridge magnets or ceramic ring magnets, all the same size",
+     "qty": 3,
+     "buy": "b-magnets"
+    },
+    {
+     "item": "sewing thread, 30 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres, at least 15 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a clear table",
+     "qty": 1
+    },
+    {
+     "item": "a helper to read the ruler",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Work out how many times bigger each middle gap is than the gap for one magnet. Write what I think, what I saw and why. Then write one thing this test cannot tell us.",
+   "safety": "Keep the magnets away from phones, bank cards and anyone with a heart pacemaker. Use only ordinary fridge or ceramic magnets. Small, very strong magnets are dangerous if swallowed and are not used in this test.",
+   "context": "In this experiment a magnet holds a paper clip up on a thread, and you raise the magnet slowly until the clip drops. You find how the reach of the pull changes when you stack more magnets, and you compare it with the Earth's pull, which holds the clip at every height.",
+   "setup": [
+    {
+     "art": "A steel paper clip tied to a 30-centimetre thread taped to a table, standing up on the thread with a flat magnet a few centimetres above it.",
+     "caption": "1. Tie the clip to one end of the thread and tape the other end to the table. Hold a magnet above the clip so that the clip stands up without touching the magnet."
+    },
+    {
+     "art": "A ruler held upright beside the clip, with the magnet's lower face level with a mark.",
+     "caption": "2. Raise the magnet slowly, about a finger-width every two seconds, until the clip drops. Read the gap on the ruler just before the drop."
+    },
+    {
+     "art": "Three magnets stacked in a column above the clip with the ruler beside them.",
+     "caption": "3. Repeat with two and then three magnets stacked the same way."
+    },
+    {
+     "art": "A clip being lifted by hand to three heights and let go.",
+     "caption": "4. Hold the clip at 10, 50 and 100 centimetres above the table and let it go each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Tie the paper clip to the end of a 30-centimetre thread. Tape the other end to the table so that the clip can lift upright. Lay the ruler flat on the table with its zero at the clip, ready to be held upright. Stack the three magnets so that they are in a neat column and test that they hold together. Take one magnet away.",
+     "say": "A magnet does not touch the clip. We will find how far away it can be before the clip falls. What do you think happens if we use two magnets?",
+     "kid": "Tie the clip. Tape the thread. Get one magnet ready.",
+     "adult": false,
+     "parent": "Ask the helper to hold the ruler upright, with the clip level with its zero, and to read the gap at the moment the clip drops. A clip on a longer thread rises higher, so keep to 30 centimetres."
+    },
+    {
+     "id": "e1s2",
+     "mins": 8,
+     "do": "With one magnet, bring it down from above until the clip stands up on its thread without touching the magnet. Then raise the magnet slowly, about a finger-width every two seconds. Stop at once when the clip drops, and have the helper read the gap just before the drop. Do this three times and write all three gaps.",
+     "say": "Which gap is the middle one? Why do we do it three times?",
+     "kid": "Raise the magnet slowly until the clip drops. Read the gap. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Before you try two magnets, what will happen to the gap, and why?",
+       "good": [
+        "It will get bigger, but I think by less than double.",
+        "It will double, because two magnets pull twice as hard."
+       ]
+      }
+     ],
+     "parent": "Typical gaps for one fridge magnet are 2 to 5 centimetres. If the magnet is too feeble to hold the clip up at all, lay the clip on a smooth plate, slide the magnet towards it along a ruler and record the distance at which the clip first jumps."
+    },
+    {
+     "id": "e1s3",
+     "mins": 7,
+     "do": "Stack two magnets in the same direction and repeat the steps three times. Write the three gaps and the middle one. Then work out how many times bigger it is than the middle gap for one magnet.",
+     "say": "Did the gap double? What is the number? Is it more than double or less?",
+     "kid": "Stack two magnets. Raise them slowly. Read the gap three times.",
+     "adult": false,
+     "parent": "With two magnets the gap should be bigger, but usually only about a tenth to a third bigger, not double. A magnet's far pull fades very quickly with distance, so doubling the magnets reaches only a little farther."
+    },
+    {
+     "id": "e1s4",
+     "mins": 7,
+     "do": "Stack three magnets and repeat. Write the three gaps and the middle gap. Work out how many times bigger it is than the gap for one magnet.",
+     "say": "Now that you have three results, do they follow a pattern? Would ten magnets reach ten times as far?",
+     "kid": "Stack three magnets. Do it three times. Work out how many times bigger the gap is.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did three magnets reach three times as far?",
+       "good": [
+        "No. The gap grew by less than a third, so a magnet's pull fades fast.",
+        "The pull fades so quickly with distance that more magnets help only a little."
+       ]
+      }
+     ],
+     "parent": "Expect a gap that is clearly less than three times the gap for one magnet, often only 20 to 40 percent bigger."
+    },
+    {
+     "id": "e1s5",
+     "mins": 5,
+     "do": "Now lift the clip off its thread and hold it 10 centimetres above the table. Let it go and watch it fall. Repeat at 50 centimetres and 100 centimetres. Say what changes and what does not.",
+     "say": "The Earth's pull is the same at 10, 50 and 100 centimetres. What changes is how long the fall takes. Why?",
+     "kid": "Drop the clip from three heights. What changes?",
+     "adult": false,
+     "parent": "The Earth's pull on the clip is the same at every height you can try. At 100 centimetres up, it changes by about 3 parts in 10 million, far too little to see. A drop from 100 centimetres takes about 0.45 seconds, from 50 centimetres about 0.32 and from 10 centimetres about 0.14, because the distance fallen is different, not the pull."
+    },
+    {
+     "id": "e1s6",
+     "mins": 5,
+     "do": "Write three sentences: what I think, what I saw, why. Then write one thing this test cannot tell us, such as why the magnet's pull fades so fast, or how a magnet's pull compares with the Earth's at the nucleus.",
+     "say": "The magnet beat the Earth at a few centimetres and lost at a hand's width. The Earth never lost. What does that say about strength?",
+     "kid": "Write what I think, what I saw and why. Write one thing the test cannot show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which is the stronger, the magnet or the Earth?",
+       "good": [
+        "It depends on the distance. Close up, the magnet. Far away, only the Earth is left.",
+        "The magnet's pull fades fast and the Earth's does not, so there is no one answer."
+       ]
+      }
+     ],
+     "parent": "The test shows how the reach of a magnet's pull changes with the number of magnets. It cannot tell us the size of the force in newtons, or what happens inside atoms, or whether the four forces started as one.",
+     "think": "Why might the weakest force be the one that ends up ruling the planets?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "How light thins out: a square patch on the wall",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity a phone light shines through a square hole onto a wall from three distances, and you measure how the lit patch grows. This shows why a pull that spreads out from a point follows the inverse-square rule.",
+   "materials": [
+    {
+     "item": "a phone with a torch light, or a small torch with a clear, plain beam",
+     "qty": 1
+    },
+    {
+     "item": "a card with a 2 centimetre square hole cut in the middle",
+     "qty": 1,
+     "buy": "b-card"
+    },
+    {
+     "item": "a plain wall in a room that can be made dim",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Measure the lit patch at three distances and work out its area and how thin the light has become."
+    }
+   ],
+   "record": "Fill in a table with the distance from the light, the side of the patch, the area of the patch, and how many times bigger the area is than the first. Say what happens to the brightness.",
+   "setup": [
+    {
+     "art": "A phone light on a stand of books with a card with a square hole held 10 centimetres in front of it.",
+     "caption": "1. Hold the card with the hole 10 centimetres from the light. Do this in a dim room."
+    },
+    {
+     "art": "A bright square patch on the wall with a tape measure from the phone to the wall at 30 centimetres.",
+     "caption": "2. Put the wall 30 centimetres from the light. Measure the side of the patch."
+    },
+    {
+     "art": "The same phone at 60 centimetres and 90 centimetres from the wall, with patches of growing size.",
+     "caption": "3. Move the phone to 60 and then 90 centimetres from the wall. Keep the card 10 centimetres from the light each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Make the room dim. Tape the card with the 2 centimetre hole so that it stays 10 centimetres in front of the phone light, which shines through the hole at the wall. Put the phone 30 centimetres from the wall. Measure the width of the lit square. Draw its outline with a pencil lightly on paper taped to the wall.",
+     "say": "The same light goes through the same hole. What do you think will happen to the lit square when I move the phone twice as far?",
+     "kid": "Shine the light through the hole. Measure the lit square at 30 centimetres.",
+     "adult": false,
+     "parent": "The edges of the patch are a little fuzzy. Measure the middle of the fuzzy edge each time. A phone light is small, so it works like a point of light."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Move the phone to 60 centimetres from the wall and then to 90 centimetres. Keep the card 10 centimetres in front of the light each time. Measure the side of the lit square each time. Work out the area, which is the side times itself.",
+     "say": "How wide is the lit square now? How many times bigger is it than before? How does the light look?",
+     "kid": "Move the light back. Measure the square each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When the light is twice as far, how much bigger is the lit area, and how bright is the light?",
+       "good": [
+        "The area is about four times bigger, so the same light is spread four times thinner.",
+        "The patch is four times larger, so the light on each part is about a quarter as strong."
+       ]
+      }
+     ],
+     "parent": "For a point of light, the side at 30, 60 and 90 centimetres is about 6, 12 and 18 centimetres, so the areas are about 36, 144 and 324 square centimetres, which is 1, 4 and 9 times the first. Real patches differ by up to a fifth."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Look at the table. If the distance doubles, the area becomes four times as big, and the light on one part becomes one quarter as strong. If it triples, nine times as big. Say why gravity and the electric force follow the same rule.",
+     "say": "Light spreads out evenly. Does a pull spread out evenly? What would that make the rule?",
+     "kid": "Write the rule: if the distance is twice as big, the light is one ____ as strong.",
+     "adult": false,
+     "parent": "A pull that spreads out evenly in every direction from a point thins by the same rule. This is why gravity and the electric force both follow it. The strong and weak forces do not.",
+     "think": "Does the rule stop anywhere, or does the pull keep thinning for ever?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Who sees farther: a clip or a compass?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you slowly bring a magnet towards a paper clip and towards a compass needle, and find the distance at which each first moves. You see that how far a force reaches depends on what it pulls.",
+   "materials": [
+    {
+     "item": "a pocket compass",
+     "qty": 1,
+     "buy": "b-compass"
+    },
+    {
+     "item": "one fridge magnet or a ceramic magnet",
+     "qty": 1,
+     "buy": "b-magnets"
+    },
+    {
+     "item": "a steel paper clip",
+     "qty": 1,
+     "buy": "b-clips"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a smooth plate or a clear table",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Slide a magnet towards a clip and towards a compass, and record the first distance at which each moves."
+    }
+   ],
+   "record": "Write the distance at which the clip first jumps and at which the compass needle first turns, for each of three tries. Write the middle value for each. Say which saw the magnet from farther away, and why you think so.",
+   "safety": "Keep the magnet away from phones, bank cards and anyone with a heart pacemaker. Use only an ordinary fridge or ceramic magnet.",
+   "setup": [
+    {
+     "art": "A paper clip on a smooth plate and a magnet on a ruler sliding towards it.",
+     "caption": "1. Lay the clip on a plate. Slide the magnet along a ruler towards it."
+    },
+    {
+     "art": "A compass on a table with a magnet far away on a ruler.",
+     "caption": "2. Put the compass on the table, away from metal. Slide the magnet along the ruler towards it."
+    },
+    {
+     "art": "Two lines on a page with the distance marked where each first moved.",
+     "caption": "3. Write the distance at which each first moved."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Put the paper clip on a smooth plate. Lay a ruler beside it. Slide the magnet slowly along the ruler towards the clip, from about 20 centimetres away. Stop the instant the clip first jumps or slides. Read the distance. Do it three times.",
+     "say": "The magnet is far away. At what distance will the clip first move?",
+     "kid": "Slide the magnet towards the clip. Read the distance at which the clip first moves.",
+     "adult": false,
+     "parent": "If the clip never moves because the magnet is weak, use a lighter clip or a stronger magnet. A typical fridge magnet makes a clip jump from 1 to 4 centimetres."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Put the compass on the table with its needle settled. Keep every other magnet and metal thing at least 30 centimetres away. Slide the magnet slowly towards the compass along a ruler from about 40 centimetres away. Stop when the needle first turns by about the width of a thumbnail. Read the distance. Do it three times.",
+     "say": "Now do the same with the compass needle. At what distance does the needle first turn? Is it more or less than for the clip?",
+     "kid": "Slide the magnet towards the compass. Read the distance at which the needle turns.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which saw the magnet from farther away, the clip or the compass?",
+       "good": [
+        "The compass. A needle that is a magnet already can turn easily.",
+        "The compass saw it from farther. A clip is not a magnet until the magnet turns it into one."
+       ]
+      }
+     ],
+     "parent": "A compass needle is itself a small magnet that can turn freely, so it responds from many times farther than a clip. A typical result is 10 to 30 centimetres for the compass. The compass is also kept still only by the Earth's weak pull, which is why it turns so easily."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Compare the two middle distances. Say why the same magnet has a different reach for different things. Then ask what this means for the question 'How far does a force reach?'",
+     "say": "The magnet is the same. Why is the reach different? Is the reach a fact about the magnet or about what it pulls?",
+     "kid": "Compare the two distances. Why is the reach different?",
+     "adult": false,
+     "think": "Is there a single number for the reach of a force?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Cancel or add: buttons and coins",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity buttons stand for positive charges and coins for negative ones. You make heaps that are almost neutral, move a few pieces to make them charged, and compare what happens to the electric pull and to the gravity pull.",
+   "materials": [
+    {
+     "item": "10 buttons",
+     "qty": 1,
+     "buy": "b-buttons"
+    },
+    {
+     "item": "10 coins of the same size",
+     "qty": 1
+    },
+    {
+     "item": "2 plates or paper sheets",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Build two neutral heaps, move two coins, and compare the electric and gravity pulls."
+    }
+   ],
+   "record": "Draw the two heaps before and after. Write the net charge of each heap and say what the pull between them is. Say what happens to the gravity pull.",
+   "safety": "Coins and buttons are small parts. Keep them away from children under 5.",
+   "setup": [
+    {
+     "art": "Two plates, each with five buttons and five coins in pairs.",
+     "caption": "1. Make two plates, each holding 5 buttons and 5 coins. Count the charge on each plate."
+    },
+    {
+     "art": "Two coins moved from the left plate to the right plate with an arrow.",
+     "caption": "2. Move two coins from the left plate to the right plate."
+    },
+    {
+     "art": "Two plates with a plus mark and a minus mark and arrows pulling them together.",
+     "caption": "3. Count the charge on each plate again. Draw the pull between them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Put 5 buttons and 5 coins on each of two plates. Say that a button is +1 and a coin is −1. Add up the charge on each plate. Write 0 for each. Say what the electric pull between the plates is, when they are far apart.",
+     "say": "Each plate has as many plus as minus. What is the charge on each plate? What will the electric pull between them be when they are far apart?",
+     "kid": "Count the charge on each plate. Write the number.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the electric pull between two plates that each have a charge of zero?",
+       "good": [
+        "There is none, since the plus and minus cancel.",
+        "None. The plus and minus cancel, but the mass of each plate is still there."
+       ]
+      }
+     ],
+     "parent": "Real matter is almost exactly neutral, which is why you do not feel electric forces from a table or from another person. Only the near, atom-to-atom pulls remain."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Move two coins from the left plate to the right plate. Add up the charge on each plate again. Say which plate is now positive and which is negative. Say whether they will pull together or push apart. Say what has happened to the number of pieces on each plate, which stands for mass.",
+     "say": "The left plate has lost two negative pieces. What is its charge now? What about the right plate? Will they pull or push? What has not changed?",
+     "kid": "Move two coins. Count the charge on each plate. Will they push or pull?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which pull stays the same after the move, and which changes?",
+       "good": [
+        "The pull of gravity stays the same, because the mass is still there. The electric pull appeared only when the charges were moved.",
+        "Gravity is still the sum of the masses. The electric pull is from the net charge."
+       ]
+      }
+     ],
+     "parent": "The left plate is now +2 and the right plate is −2, so they attract. The total number of pieces is unchanged, which is why gravity is unchanged. This is how rubbing a comb makes it pick up paper: a few charges move, and a large electric pull appears."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Say why gravity is always 'adding' and the electric force often 'cancelling'. Ask whether the electric force would win or gravity win between two big heaps that stay neutral.",
+     "say": "Gravity only has one kind of 'charge', mass. The electric force has two. What happens when the two kinds cancel?",
+     "kid": "Say why gravity adds up and the electric pull can cancel.",
+     "adult": false,
+     "think": "If the weakest force adds and the strongest cancels, which wins for a whole planet?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The ladder of sizes: which force rules at each rung",
+   "days": 4,
+   "mins": 70,
+   "context": "In this project you build a paper scroll with ten rungs that run from a proton to a galaxy. At each rung you write the size, the force that rules there and one thing you can find at that size.",
+   "materials": [
+    {
+     "item": "a paper strip about 2 metres long, made from sheets of paper taped together",
+     "qty": 1
+    },
+    {
+     "item": "coloured pens",
+     "qty": 1,
+     "buy": "b-pens"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for working",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 18,
+     "what": "Make the scroll and write the first three rungs: proton, nucleus and atom."
+    },
+    {
+     "day": 2,
+     "mins": 18,
+     "what": "Write rungs 4 to 6: a hair's width, you and a mountain."
+    },
+    {
+     "day": 3,
+     "mins": 18,
+     "what": "Write rungs 7 and 8: the Earth and the Sun."
+    },
+    {
+     "day": 4,
+     "mins": 16,
+     "what": "Write rungs 9 and 10, count the powers of ten, and say which force rules where."
+    }
+   ],
+   "record": "On each rung write the name, the size in metres, how many powers of ten bigger it is than a proton, the force that rules there and one thing from your own life or the sky at that size. Finish with three sentences: what I think, what I saw, why.",
+   "setup": [
+    {
+     "art": "A long paper strip on a floor with ten marks along it and the words Proton at one end and Galaxy at the other.",
+     "caption": "1. Tape sheets together into a strip about 2 metres long and mark ten rungs along it."
+    },
+    {
+     "art": "A rung of the strip with the words Atom, 0.1 nanometre, electromagnetic force, written in coloured pen.",
+     "caption": "2. On each rung write the name, the size and the force that rules there."
+    },
+    {
+     "art": "The scroll hung on a wall with arrows from the rungs to small pictures.",
+     "caption": "3. Hang the scroll up and add a small drawing for each rung."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 18,
+     "do": "Day 1. Make the strip. Write the first three rungs. Rung 1: a proton, about 1 femtometre across, which is 1 times 10 to the power minus 15 metres. The strong force rules. Rung 2: a nucleus, a few femtometres across. The strong force holds it, and the electric push of the protons works against it. Rung 3: an atom, about 0.1 nanometre across, which is 1 times 10 to the power minus 10 metres. The electromagnetic force rules.",
+     "say": "Which force rules at the size of a proton? Which at the size of an atom? How many times bigger is the atom than the proton?",
+     "kid": "Make the strip. Write rungs 1 to 3.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times bigger is an atom than a proton?",
+       "good": [
+        "About 100,000 times bigger, because 0.1 nanometre is 100,000 femtometres.",
+        "It is five powers of ten bigger."
+       ]
+      }
+     ],
+     "parent": "If the child is not used to powers of ten, write the sizes with plain words too: a femtometre is a millionth of a billionth of a metre."
+    },
+    {
+     "id": "p1s2",
+     "mins": 18,
+     "do": "Day 2. Rung 4: the width of a hair, about 0.1 millimetre, which is 1 times 10 to the power minus 4 metres. Rung 5: you, about 1 metre. Rung 6: a mountain such as Mount Everest, about 9 kilometres high. At all three rungs the electromagnetic force holds things together. Gravity pulls things down, and also limits how high a mountain can stand.",
+     "say": "At the size of your own body, which force holds you together? Which force keeps you on the floor? Why can a mountain not be 100 kilometres high?",
+     "kid": "Write rungs 4 to 6.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "At the size of a person, which force holds the body together, and which pulls it to the floor?",
+       "good": [
+        "The electromagnetic force holds the body together, and gravity pulls it down.",
+        "Both are always there, and each does a different job."
+       ]
+      }
+     ],
+     "parent": "Rock gets squashed under its own weight when a mountain gets very tall, so gravity limits how high mountains can rise. Olympus Mons on Mars, about 22 kilometres high, stands on a world where gravity is weaker."
+    },
+    {
+     "id": "p1s3",
+     "mins": 18,
+     "do": "Day 3. Rung 7: the Earth, about 12,700 kilometres across. Gravity has pulled the rock into a ball. Rung 8: the Sun, about 1.4 million kilometres across. Gravity squeezes the Sun's material, the strong force makes the energy, the weak force sets the pace, and the electromagnetic force carries the light out.",
+     "say": "The Earth is round. Why do you think gravity makes big things round? Which forces work together in the Sun?",
+     "kid": "Write rungs 7 and 8.",
+     "adult": false,
+     "parent": "Small bodies such as a small moon can stay lumpy because the rock is strong enough to resist its own gravity. Bodies of more than a few hundred kilometres across are pulled into balls."
+    },
+    {
+     "id": "p1s4",
+     "mins": 16,
+     "do": "Day 4. Rung 9: the distance from the Earth to the Sun, about 150 million kilometres. Gravity holds the Earth in orbit. Rung 10: the Milky Way, about 100,000 light years across, which is about 1 times 10 to the power 21 metres. Gravity holds the stars together, and unseen dark matter may help. Count how many powers of ten there are between the proton and the Milky Way. Write three sentences.",
+     "say": "How many powers of ten are there between a proton and a galaxy? Which force rules most of the rungs? Which force rules at one rung only?",
+     "kid": "Write rungs 9 and 10. Count the powers of ten. Write what I think, what I saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many powers of ten lie between the proton and the galaxy?",
+       "good": [
+        "36. The proton is 10 to the minus 15 and the galaxy is 10 to the 21, so 15 plus 21 is 36.",
+        "About thirty-six steps of ten."
+       ]
+      }
+     ],
+     "parent": "The size of the whole ladder is a factor of 10 followed by 36 zeros, which is the same number as the electric-to-gravity ratio for two protons. They are two different 36s that happen to match, and nobody knows why gravity is so weak.",
+     "think": "Where on the ladder would you place a new force if one were found?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Reach farther: make a clip hang from the biggest gap",
+   "mins": 35,
+   "context": "This is a design problem. You have only three magnets and a few simple things from home, and you try to make a paper clip hang on its thread from the largest possible gap, and you find out which ideas really add reach.",
+   "problem": "Using at most three ordinary magnets and things found at home, make a paper clip stand up on a 30-centimetre thread from the biggest gap you can. There is more than one good answer, and some ideas that sound good add very little.",
+   "constraints": [
+    "Use at most three fridge or ceramic magnets.",
+    "Use the same clip and the same thread every time.",
+    "Measure the gap three times for each design and use the middle value.",
+    "Compare at least three designs, and write down any that did not help."
+   ],
+   "materials": [
+    "the clip and thread from the Reach Test, a ruler, tape, and a few steel things such as a steel lid, a nail and a spoon",
+    {
+     "item": "three fridge or ceramic magnets",
+     "qty": 3,
+     "buy": "b-magnets"
+    },
+    {
+     "item": "a steel nail or a steel screw",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep the magnets away from phones, bank cards and anyone with a heart pacemaker. Use only ordinary fridge or ceramic magnets.",
+   "setup": [
+    {
+     "art": "Three magnets stacked in a column above the clip with a ruler beside them.",
+     "caption": "1. Make a baseline with the three magnets stacked, and measure the gap."
+    },
+    {
+     "art": "A steel lid laid on top of the magnets and a nail pointing down from the bottom magnet.",
+     "caption": "2. Try adding a steel lid on top or a nail underneath."
+    },
+    {
+     "art": "A table of designs with the gap for each.",
+     "caption": "3. Write each design and its middle gap."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Stack all three magnets above the clip and measure the middle gap as in the Reach Test. This is your starting number. Then try one change at a time: put the magnets in different orders, turn one over, or spread them side by side instead of stacking. Write each design and the gap.",
+     "say": "What is the biggest gap that the plain stack can hold? What do you think will add reach?",
+     "kid": "Measure the plain stack of three. Try one change at a time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change added the most, and which added nothing?",
+       "good": [
+        "Stacking added a little, and spreading the magnets side by side often added nothing.",
+        "A steel plate on top sometimes added a bit, and it is worth checking."
+       ]
+      }
+     ],
+     "parent": "Turning one magnet over so that two faces repel or the poles are opposed will make the pull weaker, which is a fine result to record. Results can differ with different magnets."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Try a steel lid or a steel plate laid on top of the stack, away from the clip. Try a nail held against the bottom magnet, so the clip hangs from the nail's tip. Measure the gap from the clip to the nail tip each time. Write which designs gave the biggest gap.",
+     "say": "Which idea gave the biggest gap? Which gave only a small gain? Why might a steel plate help?",
+     "kid": "Try a steel plate on top. Try a nail underneath. Measure the gap each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which design gave the biggest gap, and why do you think so?",
+       "good": [
+        "The one with the steel plate on top, since it pushes more of the pull towards the clip.",
+        "The nail, because it carries the magnetism to a point."
+       ]
+      }
+     ],
+     "parent": "A steel plate on the back of a magnet usually pushes more of its pull towards the front. A nail held to a magnet becomes a magnet for a while and can hold a clip at its tip, but the clip's gap from the nail may not be bigger than from the magnet. Record what you really find."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Compare all your designs. Which is best? Which was a surprise? Draw the best design and write why you think it works. Then write what this challenge cannot tell us.",
+     "say": "Even the best design only changes the gap a little. What does that tell us about the pull of a magnet?",
+     "kid": "Draw your best design. Write why it works.",
+     "adult": false,
+     "think": "If a magnet's pull fades so quickly, how can a magnet hold the clip against the whole Earth at all?"
+    }
+   ],
+   "general": [
+    "Stack all three magnets in a column, which adds a little reach for each added magnet.",
+    "Put a steel plate on the side away from the clip, which often pushes more of the pull towards the clip.",
+    "Hold the clip with a magnet from above and let it hang from the thread, which makes the best use of a short reach."
+   ],
+   "creative": [
+    "Hang a nail from the bottom magnet so the clip hangs from the nail's tip, then measure from the tip.",
+    "Make a ring of three magnets with the clip in the middle, and see whether the gap is larger.",
+    "Use a steel spoon bent against the magnet to make a longer point."
+   ],
+   "your_turn": "Design your own way to increase the gap. What would you try with more magnets, a different clip or a different thread? What would tell you your design is really better? Can any design reach as far as the Earth does?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-magnets",
+   "item": "A pack of flat fridge or ceramic ring magnets, 6 or more of the same size",
+   "kind": "material",
+   "why": "For the Reach Test, the compass activity and the challenge. About ₹60 to ₹150 at a hardware or stationery shop. Do not buy small, very strong magnets.",
+   "url": "https://www.amazon.in/s?k=ceramic+ring+magnets+pack+hardware",
+   "used_in": [
+    "e1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use three identical flat fridge magnets from the kitchen, as long as they are strong enough to hold a clip at about a centimetre."
+  },
+  {
+   "id": "b-clips",
+   "item": "Steel paper clips, a box of 100",
+   "kind": "material",
+   "why": "The clip must be steel and not plastic-coated. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=steel+paper+clips+box",
+   "used_in": [
+    "e1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "A small steel nut or a steel safety pin also works."
+  },
+  {
+   "id": "b-compass",
+   "item": "A small pocket compass",
+   "kind": "tool",
+   "why": "For the activity that compares a clip with a compass. About ₹50 to ₹150 in a stationery or toy shop.",
+   "url": "https://www.amazon.in/s?k=pocket+compass+school",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Float a magnetised needle on a leaf in a bowl of water, or use a phone compass held away from the magnet."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "For the patch of light and the ladder of sizes. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "A strip of paper marked in tens of centimetres from a school ruler."
+  },
+  {
+   "id": "b-card",
+   "item": "A pack of thick card or an old cereal box",
+   "kind": "material",
+   "why": "For the card with a square hole. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=chart+card+pack",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Cut a square hole in a cereal box."
+  },
+  {
+   "id": "b-buttons",
+   "item": "A pack of 10 or more buttons",
+   "kind": "material",
+   "why": "For the cancel or add activity. About ₹20 to ₹30.",
+   "url": "https://www.amazon.in/s?k=assorted+buttons+pack",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use dry beans for plus and coins for minus."
+  },
+  {
+   "id": "b-pens",
+   "item": "A pack of coloured pens",
+   "kind": "material",
+   "why": "For the ladder of sizes scroll. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=colour+pens+pack",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use coloured pencils or a pencil."
+  }
+ ],
+ "videos": [
+  {
+   "title": "The four fundamental forces",
+   "channel": "TED-Ed, Crash Course Kids or a science channel for young viewers",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear the four forces named and compared, as in the cards on reach and strength.",
+   "check": "Find a short, accurate explainer of the four forces for young viewers. Check the title and description. A parent should preview it for any claim that one force is simply 'the strongest'."
+  },
+  {
+   "title": "Why is gravity so weak?",
+   "channel": "TED-Ed or a science channel for young viewers",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet one of the open questions in this lesson, the weakness of gravity.",
+   "check": "Choose a short clip that says plainly that nobody knows why gravity is so weak. A parent should preview it."
+  },
+  {
+   "title": "Bibha Chowdhuri: a physicist from India",
+   "channel": "an Indian science channel or a science museum",
+   "mins": 7,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To hear about the Indian physicist Bibha Chowdhuri, who photographed cosmic-ray tracks in the Himalayas.",
+   "check": "Look for a short, accurate biography from a science museum or an Indian science channel. Check the dates in the description against the lesson's story. A parent should preview it."
+  }
+ ],
+ "links": [
+  {
+   "title": "Bibha Chowdhuri biography at Vigyan Prasar",
+   "url": "https://www.vigyanprasar.gov.in/",
+   "kind": "website",
+   "why": "Vigyan Prasar is India's science popularisation institute. Search for Bibha Chowdhuri on the site with a grown-up."
+  },
+  {
+   "title": "The Hall of Science and the Raman Research Institute, Bengaluru",
+   "url": "https://www.rri.res.in/",
+   "kind": "institute",
+   "why": "A research institute in Bengaluru founded by C. V. Raman. Check the visiting rules before a trip."
+  },
+  {
+   "title": "CERN Education: the four forces",
+   "url": "https://home.cern/science/physics/standard-model",
+   "kind": "website",
+   "why": "CERN's explainer on the Standard Model and the forces."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.forces.L5",
+  "title": "Four Forces, Four Reaches",
+  "note": "Topic-level song"
+ },
+ "spotted": [
+  {
+   "text": "Hold a fridge magnet a hand's width from a steel spoon on the kitchen table. Notice that nothing moves. Slide it slowly closer and notice the distance at which the spoon first stirs. The pull fades fast with distance.",
+   "art": "A fridge magnet near a steel spoon on a table with a ruler."
+  },
+  {
+   "text": "At night, notice how a street lamp's light looks bright near the pole and dim across the road. Walk twice as far and see how much dimmer it is. The same light is spread over a bigger area.",
+   "art": "A street lamp with a bright circle at its foot and a dimmer ring farther out."
+  },
+  {
+   "text": "Watch the Moon rising or in the sky on a clear day. Notice that something unseen holds a ball of rock hundreds of thousands of kilometres away. That is gravity at a long distance.",
+   "art": "A pale daytime Moon over rooftops."
+  },
+  {
+   "text": "Look at a stack of steel plates or tiffin boxes. Notice that when you try to push your hand through the lid, you feel it push back. This is the electromagnetic force acting between atoms.",
+   "art": "A hand pressing on a steel tiffin lid."
+  },
+  {
+   "text": "At a station or a petrol pump, see a magnetic strip on a bank card. Notice the warning not to keep it near a magnet. The card holds its data in a pattern of tiny magnets.",
+   "art": "A bank card beside a small magnet with a cross over the magnet."
+  },
+  {
+   "text": "Put a rubbed plastic comb near small scraps of paper. Notice that the comb lifts them against the Earth's pull. Move it one hand's width away and notice that it stops working.",
+   "art": "A plastic comb over a scrap of paper, with a ruler beside."
+  }
+ ],
+ "applications": [
+  "Engineers park communication satellites about 36,000 kilometres above the equator, where gravity's pull is about one forty-fourth of its ground value, just right for an orbit that matches the Earth's spin. Look at a satellite dish on a roof and notice that it points to one fixed place in the sky.",
+  "Magnets in a fridge door, a speaker or a school's electric bell reach only a few centimetres. Engineers put them very near to what they pull. Look at a fridge door and notice how close the magnet is to the steel.",
+  "Carbon dating uses the slow change of carbon-14 to find how old a piece of wood or bone is. The weak force sets the clock. Look up an old temple or a fossil in a museum and see whether carbon dating was used.",
+  "Doctors use particles and their forces in scanners. A magnetic resonance scanner uses a very strong magnet. Ask a grown-up why you must take off anything made of steel before a scan.",
+  "Electric forces make the atoms of a bridge hold together, and gravity pulls it down. Bridge builders balance the two. Look at a bridge in your town and see how its parts are shaped to carry weight.",
+  "The Indian physicist Bibha Chowdhuri studied cosmic rays with photographic plates in the Himalayas. Look up a map of the mountains near Darjeeling and see the heights where she worked."
+ ],
+ "ask_kids": [
+  "A fridge magnet beats the Earth's pull at one centimetre and loses at a hand's width. Which force is stronger, the magnet or the Earth?",
+  "Why can you not feel the electric force from the person next to you, even though it is huge?",
+  "If gravity is the weakest force, why does it hold the Moon in orbit?",
+  "The weak force is weak because it reaches such a tiny distance. Is a short-reaching force really weak, or just short?",
+  "Nobody knows why gravity is so weak. What question would you ask a physicist?",
+  "If you could add a fifth force, what would it do and what size would it rule?",
+  "Is a force something that exists in things, or something we count?",
+  "If the forces were once one, what does that say about the universe now?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the physicist bring a ladder to school?",
+   "a": "She wanted to reach the next power of ten."
+  },
+  {
+   "j": "Why did the magnet get a job at the paper-clip factory?",
+   "a": "The manager found it very attractive."
+  },
+  {
+   "j": "What did the teacher say to the class who kept leaving their seats?",
+   "a": "'Please sit down. Gravity is on my side.'"
+  },
+  {
+   "j": "What do you call a scientist who studies the weak force?",
+   "a": "Patient, because it hardly ever acts."
+  },
+  {
+   "j": "Why did the child put a ruler beside the magnet?",
+   "a": "To find out how far its attraction reaches."
+  },
+  {
+   "j": "What is a physicist's favourite kind of exam?",
+   "a": "One with a lot of force-d choices."
+  },
+  {
+   "j": "Why did the physicist refuse to say which force was strongest?",
+   "a": "She said it all depends on how far apart you stand."
+  },
+  {
+   "j": "Why was the paper clip so calm in the Reach Test?",
+   "a": "It was suspended in a very tense situation, and had learned to hang loose."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the torch test, the lit square is 6 centimetres wide at 30 centimetres from the wall, 12 centimetres at 60 and 18 at 90. Work out the area at each distance. How many times bigger than the first is each area? If the same light is spread over each area, how strong is the light on each part, compared with the first?",
+   "answer": "The areas are 36, 144 and 324 square centimetres. They are 1, 4 and 9 times the first. The light on each part is 1, one quarter and one ninth as strong.",
+   "explain": "6 × 6 = 36. 12 × 12 = 144. 18 × 18 = 324. 144 ÷ 36 = 4. 324 ÷ 36 = 9. The same light over 4 times the area is one quarter as strong on each part, and over 9 times the area it is one ninth as strong.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "a1",
+   "context": "This problem uses the torch measurements to find the rule for a pull that spreads out from a point.",
+   "why_maths": "Doubling the distance gives 4 times the area and tripling gives 9 times. This shows why gravity and the electric force follow the inverse-square rule."
+  },
+  {
+   "problem": "A force follows the inverse-square rule and is 36 newtons at 1 metre. What is it at 2 metres, 3 metres and 6 metres?",
+   "answer": "9 newtons at 2 metres, 4 newtons at 3 metres and 1 newton at 6 metres.",
+   "explain": "At 2 metres the force is 36 ÷ 4 = 9. At 3 metres it is 36 ÷ 9 = 4. At 6 metres it is 36 ÷ 36 = 1.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem applies the inverse-square rule to a force with a given strength at 1 metre.",
+   "why_maths": "The rule turns a change in distance into a change in force. It lets scientists compare forces at different distances."
+  },
+  {
+   "problem": "A 30-kilogram child weighs about 294 newtons on the ground. At 400 kilometres above the ground, the Earth's pull is about 0.885 of its ground value. What does the child's weight become? Why do astronauts at that height still float?",
+   "answer": "About 260 newtons. They float because they are falling freely round the Earth along with their spacecraft, not because gravity has gone.",
+   "explain": "294 × 0.885 = 260.2. The pull is still about 88 percent of its ground value at 400 kilometres, which is far from zero. Astronauts and their spacecraft fall round the Earth together, so there is nothing pushing up on them from underneath, and they feel weightless.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem uses the Earth's pull at the height of a space station to separate the pull from the feeling of weight.",
+   "why_maths": "Multiplying by a decimal shows that gravity has barely changed, which corrects the common idea that there is no gravity in space."
+  },
+  {
+   "problem": "In the Reach Test, a class found gaps of 3.0, 3.4 and 3.8 centimetres for one, two and three magnets. By what percentage did each gap grow compared with one magnet? If the pull faded evenly, what gaps would two and three magnets give?",
+   "answer": "The gaps grew by about 13 and 27 percent. If the gap grew evenly with the number of magnets, the gaps would be 6.0 and 9.0 centimetres.",
+   "explain": "(3.4 − 3.0) ÷ 3.0 = 0.133, which is 13 percent. (3.8 − 3.0) ÷ 3.0 = 0.267, which is 27 percent. Doubling and tripling 3.0 gives 6.0 and 9.0.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem works with example results from the Reach Test and compares them with an even change.",
+   "why_maths": "A percentage shows how far the real gap was from doubling and tripling, which shows how fast the pull of a magnet fades."
+  },
+  {
+   "problem": "The Earth's pull is the same on a clip at 10, 50 and 100 centimetres above a table. The time to fall is the square root of twice the height divided by 9.8 metres per second squared. How long is the fall from each height, and how many video frames at 30 frames a second does each take?",
+   "answer": "About 0.14, 0.32 and 0.45 seconds. They take about 4, 10 and 14 frames.",
+   "explain": "10 cm: the square root of 2 × 0.1 ÷ 9.8 = 0.143 seconds, about 4.3 frames. 50 cm: 0.319 seconds, about 9.6 frames. 100 cm: 0.452 seconds, about 13.6 frames.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "e1",
+   "context": "This problem works out how long the clip takes to fall in the Reach Test.",
+   "why_maths": "The pull is the same at every height, but the time changes because the distance does. The sums show that a bigger drop takes longer without a bigger pull."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name the four forces of nature.",
+   "a": "Gravity, the electromagnetic force, the strong force and the weak force."
+  },
+  {
+   "q": "If you double the distance for a force that follows the inverse-square rule, what happens to the force?",
+   "a": "It becomes one quarter."
+  },
+  {
+   "q": "Which force holds the nucleus of an atom together?",
+   "a": "The strong force."
+  },
+  {
+   "q": "Why does gravity rule the planets when it is the weakest force?",
+   "a": "It only attracts and never cancels, so it adds up. The electric force mostly cancels."
+  },
+  {
+   "q": "Why is it not enough to say 'the strong force is the strongest'?",
+   "a": "A force changes with distance, so which one is strongest depends on how far apart things are."
+  },
+  {
+   "q": "Why does the Reach Test use three tries for each gap?",
+   "a": "One try can be a fluke, so the middle of three is used."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why is 'which force is strongest?' an incomplete question?",
+   "opts": [
+    "Because every force is exactly as strong as the others",
+    "Because only one force exists",
+    "Because strength cannot be measured",
+    "Strength changes with distance, so it depends how far apart things are"
+   ],
+   "a": 3,
+   "why": "At the size of a nucleus the strong force rules. At the size of atoms it is the electromagnetic force. At the size of planets it is gravity.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A magnet lifts a paper clip against the whole Earth's pull. Which statement is fair?",
+   "opts": [
+    "The magnet is stronger than the Earth everywhere",
+    "At that short gap the magnet wins, and farther off it fades",
+    "The Earth's pull stops near a magnet",
+    "The magnet's pull has no limit"
+   ],
+   "a": 1,
+   "why": "The magnet beats the Earth for a few centimetres. Farther out, the magnet's pull fades and the Earth's pull is still there.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A force follows the inverse-square rule and is 80 newtons at 1 metre. What is it at 4 metres?",
+   "opts": [
+    "5 newtons",
+    "20 newtons",
+    "40 newtons",
+    "10 newtons"
+   ],
+   "a": 0,
+   "why": "4 times the distance gives 4 × 4 = 16 times less. 80 ÷ 16 = 5. Choosing 20 divides only by 4.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A torch's lit patch doubles in width when the wall is twice as far. By how much does its area grow?",
+   "opts": [
+    "Two times",
+    "Three times",
+    "Four times",
+    "Eight times"
+   ],
+   "a": 2,
+   "why": "Width and height both double, so the area is 2 × 2 = 4 times as big, and the same light is spread four times thinner.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does gravity rule the Moon's orbit, though the electric force between charges is far stronger?",
+   "opts": [
+    "Gravity is stronger than the electric force",
+    "The Moon has no charges at all",
+    "The electric force stops at the Earth's air",
+    "The Moon's charges cancel almost exactly, but mass always adds up"
+   ],
+   "a": 3,
+   "why": "Positive and negative charges nearly cancel at a distance. Gravity has one kind of pull, so every atom adds.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a magnet's pull die away within a hand's width, while the Earth's pull does not?",
+   "opts": [
+    "Magnets are lighter than the Earth",
+    "A magnet's poles cancel at a distance, and gravity does not",
+    "Magnets are made of iron",
+    "The Earth is a bigger magnet"
+   ],
+   "a": 1,
+   "why": "A magnet has a north and a south pole, and from far away their pulls nearly cancel. Gravity has one kind of pull only.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "The strong force holds every atom's nucleus together. Why is it never felt in daily life?",
+   "opts": [
+    "It reaches only about a nucleus wide and is gone beyond",
+    "It is too weak to matter",
+    "It only works in space",
+    "It stops when you touch it"
+   ],
+   "a": 0,
+   "why": "The strong force is huge inside a nucleus and gone a few proton-widths away.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In Yukawa's idea, what does a heavy carrier particle give a force?",
+   "opts": [
+    "A long reach",
+    "A stronger pull everywhere",
+    "A short reach",
+    "No reach at all"
+   ],
+   "a": 2,
+   "why": "The heavier the carrier, the shorter the distance the force can act across.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the weak force called weak?",
+   "opts": [
+    "It is always the weakest at every distance",
+    "It cannot change anything",
+    "It has no carrier",
+    "It reaches only a tiny distance, so it rarely acts"
+   ],
+   "a": 3,
+   "why": "At distances smaller than its reach the weak force is not feeble. Its smallness of reach is why it rarely acts.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In three tries a gap is 3.2, 2.9 and 3.1 centimetres. Which is the middle value?",
+   "opts": [
+    "3.2 centimetres",
+    "3.1 centimetres",
+    "2.9 centimetres",
+    "3.07 centimetres"
+   ],
+   "a": 1,
+   "why": "Put the values in order, 2.9, 3.1, 3.2. The one in the middle is 3.1. The average is a different measure.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A student adds a stronger magnet at the same time as the second magnet. What is wrong?",
+   "opts": [
+    "Two things changed, so the cause of the result is unclear",
+    "Nothing, more magnets are always better",
+    "The clip is too small",
+    "The thread is too long"
+   ],
+   "a": 0,
+   "why": "A fair test changes only one thing. If two things change, you cannot say which caused the result.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Gaps for 1, 2 and 3 magnets are 3.0, 3.4 and 3.8 centimetres. What does this show?",
+   "opts": [
+    "Each magnet doubles the reach",
+    "Magnets do not add up",
+    "The pull fades so fast that more magnets add little reach",
+    "The clip is too heavy"
+   ],
+   "a": 2,
+   "why": "Doubling the magnets would double a force. The gap grew by only a small part, so the pull falls off very fast with distance.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about the forces has no agreed answer yet?",
+   "opts": [
+    "Whether gravity pulls the Moon",
+    "Whether magnets lift clips",
+    "Whether the Sun uses the strong force",
+    "Why gravity is so much weaker than the other three forces"
+   ],
+   "a": 3,
+   "why": "The first three are measured. Nobody knows why gravity is so weak.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Physicists once counted electricity and magnetism as two forces, and now count them as one. What does this show?",
+   "opts": [
+    "Electricity has stopped existing",
+    "The count of forces changes as understanding improves",
+    "The old count was a mistake in arithmetic",
+    "Magnetism is a kind of gravity"
+   ],
+   "a": 1,
+   "why": "The number of forces depends on what we choose to call a force, and it has changed before.",
+   "outcome": 5
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Strength, reach and the inverse-square rule (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet checks that you can say why strength and reach are two questions, and use the inverse-square rule.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A lamp lights a card 1 metre away. The card moves to 3 metres. How does the light on each part change?",
+     "opts": [
+      "It becomes one third as strong",
+      "It stays the same",
+      "It becomes one ninth as strong",
+      "It becomes three times as strong"
+     ],
+     "a": 2,
+     "why": "At 3 times the distance the same light covers 3 × 3 = 9 times the area, so each part gets one ninth.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "If the distance doubles, a force that follows the inverse-square rule becomes one ____ as big.",
+     "a": [
+      "quarter",
+      "fourth"
+     ],
+     "why": "Double the distance, 2 × 2 = 4 times less force.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "The Earth's pull on a clip is much weaker at 100 centimetres up than at 10 centimetres up.",
+     "a": false,
+     "why": "False. Over a metre the pull changes by only a few parts in ten million, far too little to see.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two huge piles of ordinary rock sit far apart. Which pull do you notice between them?",
+     "opts": [
+      "Gravity, because the electric pulls nearly cancel",
+      "The electric force, because it is stronger",
+      "The strong force",
+      "The weak force"
+     ],
+     "a": 0,
+     "why": "Each rock has almost equal plus and minus charge, so the electric pulls nearly cancel. Every atom adds to the gravity.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each force by how far it reaches.",
+     "cats": [
+      "Reaches without limit",
+      "Reaches about a nucleus or less"
+     ],
+     "items": [
+      [
+       "Gravity",
+       "Reaches without limit"
+      ],
+      [
+       "The electromagnetic force",
+       "Reaches without limit"
+      ],
+      [
+       "The strong force",
+       "Reaches about a nucleus or less"
+      ],
+      [
+       "The weak force",
+       "Reaches about a nucleus or less"
+      ]
+     ],
+     "a": "as given",
+     "why": "Gravity and the electromagnetic force follow the inverse-square rule and never stop. The strong and weak forces have heavy carriers or special rules that give a very short reach.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each force to the job it does.",
+     "pairs": [
+      [
+       "Strong force",
+       "holds protons and neutrons in a nucleus"
+      ],
+      [
+       "Electromagnetic force",
+       "makes touch, friction and magnet pulls"
+      ],
+      [
+       "Weak force",
+       "changes one particle into another"
+      ],
+      [
+       "Gravity",
+       "holds the Moon in its orbit"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each force rules a different range of sizes, with a different job.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from smallest to largest.",
+     "a": [
+      "A proton",
+      "An atom",
+      "A hair's width",
+      "A mountain",
+      "The Earth"
+     ],
+     "why": "A proton is about a femtometre, an atom about 0.1 nanometre, a hair about 0.1 millimetre, a mountain kilometres and the Earth thousands of kilometres.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why a fridge magnet can lift a clip against the pull of the whole Earth.",
+     "lines": 3,
+     "a": "A good answer says the magnet is very close and its electromagnetic pull is bigger than the Earth's pull on one small clip, at a few centimetres, and that the magnet's pull fades quickly with distance.",
+     "why": "The comparison depends on distance. The magnet's pull is large close up and fades fast.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "In the Reach Test, why do we keep the clip, thread and ruler the same?",
+     "lines": 3,
+     "a": "A fair test changes only one thing, the number of magnets. If anything else changed, you could not tell what made the gap different.",
+     "why": "Keeping everything else the same is what makes a test fair.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a torch shining on a wall from 1 metre and from 2 metres. Show how the lit area changes.",
+     "a": "Two drawings with the farther patch drawn about twice as wide and twice as tall, which is four times the area, with the light thinner.",
+     "why": "The same light spreads over four times the area at twice the distance.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Are there four forces?",
+     "views": [
+      {
+       "who": "Physicists who count four",
+       "says": "Gravity, electromagnetism, the strong force and the weak force are the four that are measured as separate."
+      },
+      {
+       "who": "Physicists who count fewer",
+       "says": "The electromagnetic and weak forces join at high energy, and gravity may be a shape of space and time, so the count may be lower."
+      }
+     ],
+     "ask": "Which view would you choose, and what would you want to find out?",
+     "a": "Answers vary. A strong answer says the number depends on what you call a force and gives a reason.",
+     "why": "The facts about the forces are agreed. The count depends on what we choose to call a force.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A force is 27 newtons at 3 metres and follows the inverse-square rule. What is it at 9 metres?",
+     "a": "3",
+     "why": "9 metres is 3 times the distance, so the force is 3 × 3 = 9 times smaller. 27 ÷ 9 = 3 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about electric charge is true?",
+     "opts": [
+      "Rocks have only positive charge",
+      "Electric charge never cancels",
+      "Plus charges attract each other",
+      "Positive and negative charges in a rock almost exactly cancel"
+     ],
+     "a": 3,
+     "why": "Ordinary matter holds plus and minus in almost exact balance, so from far away the electric force is nearly zero.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says, 'My two magnets reached no farther than one.' What is the best first check?",
+     "opts": [
+      "Say that the test has failed",
+      "Check the magnets match and are stacked alike, then repeat",
+      "Buy bigger magnets",
+      "Say that magnets do not add"
+     ],
+     "a": 1,
+     "why": "A surprising result is a reason to check the set-up and repeat, not to stop.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Physicists know exactly why gravity is so weak.",
+     "a": false,
+     "why": "False. Nobody knows. Several ideas exist, and none has been tested yet.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Why the weakest force can win, and what reach does to atoms and stars (stretch)",
+   "tier": "stretch",
+   "mins": 35,
+   "context": "This sheet asks you to explain cancelling and adding, and to reason about reach.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A table's electric forces on your hand are huge at the surface but not felt from across the room. Why?",
+     "opts": [
+      "Plus and minus nearly cancel, so only a tiny leftover reaches far",
+      "The electric force has a short reach",
+      "The table has no charge",
+      "Your hand blocks the force"
+     ],
+     "a": 0,
+     "why": "The electric force has an endless reach. Opposite charges cancel so well that almost nothing is left over at a distance.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Gravity has only one kind of 'charge', called ____, which is never negative.",
+     "a": [
+      "mass"
+     ],
+     "why": "Because mass is never negative, no gravity pulls cancel, and they add up.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can very large nuclei be hard to hold together?",
+     "opts": [
+      "Neutrons are too heavy",
+      "The strong force reaches the whole atom",
+      "Each proton is pushed by all the others, but the grip is only near",
+      "Protons attract each other"
+     ],
+     "a": 2,
+     "why": "The electric push reaches across the whole nucleus. The strong force grips only near neighbours. In a large nucleus the push grows faster than the grip.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A force carried by a heavy particle has a long reach.",
+     "a": false,
+     "why": "False. The heavier the carrier, the shorter the reach, as in Yukawa's idea.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each particle or idea to its job.",
+     "pairs": [
+      [
+       "Photon",
+       "carries the electromagnetic force"
+      ],
+      [
+       "W and Z particles",
+       "carry the weak force"
+      ],
+      [
+       "A heavy carrier",
+       "gives a short reach"
+      ],
+      [
+       "A carrier with no mass",
+       "gives an endless reach"
+      ]
+     ],
+     "a": "as given",
+     "why": "Carriers pass the force across a gap. The heavier the carrier, the shorter the reach.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of the Reach Test in order.",
+     "a": [
+      "Tie the clip to a thread taped to the table",
+      "Hold a magnet so the clip stands up without touching it",
+      "Raise the magnet slowly until the clip drops and read the gap",
+      "Repeat three times and take the middle value",
+      "Stack more magnets and repeat"
+     ],
+     "why": "The set-up comes first. Then you find the gap, repeat for a fair result and add one more magnet at a time.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Gravity must be the strongest force, since it holds the planets.' Give a fair reply.",
+     "lines": 3,
+     "a": "A good reply says gravity is the weakest force per atom, but it never cancels and it adds up, so for planets and stars it is the force that is left.",
+     "why": "Strength and reach are different questions, and cancelling decides who wins at large sizes.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "The strong grip is only near, but each proton's electric push reaches across a nucleus. What does this suggest about nucleus size?",
+     "lines": 3,
+     "a": "A good answer says there is a limit. Beyond it, the electric push of all the protons beats the strong grip of the nearest, and the nucleus breaks apart.",
+     "why": "Short reach against long reach decides the size of a nucleus.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw two neutral objects far apart, with plus and minus signs inside each. Show why their electric pulls nearly cancel.",
+     "a": "Two objects each with equal plus and minus signs, with arrows showing pulls and pushes of equal size in opposite directions.",
+     "why": "In a neutral object, each pull is cancelled by an equal push.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Why is gravity so weak?",
+     "views": [
+      {
+       "who": "Theorists such as Nima Arkani-Hamed and others",
+       "says": "Gravity may leak into extra directions that we cannot see, which would make it look weak to us."
+      },
+      {
+       "who": "Physicists who are more cautious",
+       "says": "Nobody knows. It may be explained by a deeper theory, or it may be just a number that has no further reason."
+      }
+     ],
+     "ask": "Which view makes more sense to you? What would count as a test?",
+     "a": "Answers vary. A strong answer says what would need to be found, such as a change in gravity at very short distances.",
+     "why": "Several ideas exist and none has been tested. This is an open question.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A lamp gives 100 units of light on a card 1 metre away. How much falls on it at 5 metres?",
+     "opts": [
+      "20 units",
+      "4 units",
+      "25 units",
+      "50 units"
+     ],
+     "a": 1,
+     "why": "Five times the distance gives 5 × 5 = 25 times less light. 100 ÷ 25 = 4.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A girl weighs 440 newtons on the ground. At 36,000 kilometres up, the Earth's pull is 1 part in 44 of that. About how many newtons?",
+     "a": "10",
+     "why": "440 ÷ 44 = 10 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Because the weak force is weak at long distances, it is weak at every distance.",
+     "a": false,
+     "why": "False. At distances far smaller than its reach, the weak force is about as strong as the electromagnetic force.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A patch is 12 centimetres wide at 60 centimetres and 15 at 90 centimetres. What does this suggest?",
+     "opts": [
+      "The rule is wrong",
+      "The torch is too bright",
+      "Something is off, since it should be about 18, so check the set-up",
+      "The wall is too clean"
+     ],
+     "a": 2,
+     "why": "Doubling gives 12 and tripling should give about 18, since the width grows with the distance. A set-up fault is more likely than a broken rule.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the forces that nobody can answer yet. Say how someone might start to look.",
+     "lines": 3,
+     "a": "A good answer asks, for example, why gravity is so weak, or whether the forces were once one, and names a kind of test, such as measuring gravity at very short distances.",
+     "why": "Open questions are the edge of what is known.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Judging claims, distances and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 40,
+   "context": "This sheet asks you to weigh claims about the forces, spot weak reasoning in a test and say what nobody knows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A book says, 'Gravity is weak, so it cannot matter much.' What is a fair reply?",
+     "opts": [
+      "Weak for each atom, but it never cancels, so it rules planets",
+      "It is the strongest force",
+      "It only works on Earth",
+      "It is weaker only inside atoms"
+     ],
+     "a": 0,
+     "why": "Gravity is feeble between two protons, but every atom adds to it, so on large scales it is what is left.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Light on a card is 36 units at 2 metres. How much is it at 3 metres?",
+     "opts": [
+      "24 units",
+      "18 units",
+      "16 units",
+      "12 units"
+     ],
+     "a": 2,
+     "why": "At 3 metres, the distance is 3 ÷ 2 = 1.5 times as big, so the light is 1.5 × 1.5 = 2.25 times less. 36 ÷ 2.25 = 16.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain in two steps why two people standing a metre apart do not feel a large electric force between them.",
+     "lines": 3,
+     "a": "A good answer says each person has almost equal plus and minus charge, so they are almost neutral, and the tiny leftover is far too small to feel.",
+     "why": "Cancelling is why a strong long-reach force is almost invisible in daily life.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Does gravity work in a different way over huge distances?",
+     "views": [
+      {
+       "who": "Many astronomers",
+       "says": "Stars far from a galaxy's centre move faster than the visible matter explains, so there must be unseen dark matter."
+      },
+      {
+       "who": "Researchers such as Mordehai Milgrom",
+       "says": "Gravity itself may work differently over huge distances, so no dark matter is needed."
+      }
+     ],
+     "ask": "Which idea would you test first, and how?",
+     "a": "Answers vary. A strong answer names a test, such as looking for dark matter directly or checking gravity on huge scales, and does not claim that either is proved.",
+     "why": "The measurements of the stars are agreed. What explains them is open.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A class reports that one magnet reached 4 centimetres and three magnets reached 12. What should you ask?",
+     "opts": [
+      "Which class was first?",
+      "What colour were the magnets?",
+      "Who read the ruler?",
+      "Were the magnets the same, and were the gaps measured alike?"
+     ],
+     "a": 3,
+     "why": "A result that triples with the number of magnets would be a surprise, since pulls fade quickly. It is worth checking the set-up.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A heavier carrier particle means that a force reaches farther.",
+     "a": false,
+     "why": "False. A heavier carrier gives a shorter reach.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why the strong force does not make things stick together across a room.",
+     "lines": 3,
+     "a": "A good answer says the strong force reaches only about the width of a nucleus and is gone beyond that, so it cannot act across a room.",
+     "why": "Reach decides where a force can act.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each pull by whether it adds up or can cancel.",
+     "cats": [
+      "Always adds up",
+      "Can cancel"
+     ],
+     "items": [
+      [
+       "Gravity from the atoms of a rock",
+       "Always adds up"
+      ],
+      [
+       "The electric force from a neutral rock",
+       "Can cancel"
+      ],
+      [
+       "A magnet's far pull from both its poles",
+       "Can cancel"
+      ],
+      [
+       "The weight of a pile of rice",
+       "Always adds up"
+      ]
+     ],
+     "a": "as given",
+     "why": "Mass is never negative, so gravity adds. Plus and minus charges, or north and south poles, can cancel.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which two things must you state to say how strong a force is?",
+     "opts": [
+      "Only the colour of the force",
+      "The distance and what it acts on",
+      "Only the name of the force",
+      "The day of the week"
+     ],
+     "a": 1,
+     "why": "A force's strength changes with distance and with what it pulls, so both must be given.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A card with a hole at a fixed place makes a patch 4 centimetres wide at 20 centimetres. How wide is it at 100 centimetres?",
+     "a": "20",
+     "why": "The width grows in proportion to the distance, so 100 ÷ 20 = 5 times as wide, and 4 × 5 = 20 centimetres.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they found.",
+     "pairs": [
+      [
+       "Isaac Newton",
+       "gravity follows the inverse-square rule"
+      ],
+      [
+       "Charles-Augustin de Coulomb",
+       "the electric force follows the same rule"
+      ],
+      [
+       "Hideki Yukawa",
+       "a heavy carrier gives a short reach"
+      ],
+      [
+       "Bibha Chowdhuri",
+       "photographed tracks of cosmic-ray particles in the Himalayas"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each person added a piece to the picture of how forces fade with distance or how particles can be found.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ladder of three sizes: a nucleus, an atom and a planet. Write the force that rules at each.",
+     "a": "Three rungs: a nucleus with the strong force, an atom with the electromagnetic force and a planet with gravity.",
+     "why": "Each force rules its own range of sizes.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Physicists do not yet know why ____ is so much weaker than the other three forces.",
+     "a": [
+      "gravity"
+     ],
+     "why": "The weakness of gravity is one of the open questions in physics.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one change that would make the Reach Test fairer or more exact.",
+     "lines": 3,
+     "a": "A good answer might use a clamp to hold the magnet, a camera to read the gap, more than three tries, or magnets of the same make.",
+     "why": "Better tests have steadier hands, better ways to read and more tries.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "What would you ask a physicist about why there are four forces?",
+     "lines": 3,
+     "a": "Open answers. A good question names something that is not known, such as whether the forces were once one, and says how one might look.",
+     "why": "The best questions are ones that point to a possible test.",
+     "outcome": 5
+    }
+   ]
+  }
+ ]
 }

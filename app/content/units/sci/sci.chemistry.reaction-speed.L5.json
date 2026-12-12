@@ -3,7 +3,7 @@
  "title": "Why reactions are fast or slow: collisions, activation energy, enzymes, light, and filming a reaction",
  "level": 5,
  "summary": {
-  "text": "A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire. Yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You learn that molecules must collide hard enough to get over a hill of energy, that living cells make enzymes to lower the hill, that light can lift a molecule over it, and that scientists have filmed a bond breaking in a millionth of a billionth of a second.",
+  "text": "A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire, yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You learn that molecules must collide hard enough to get over a hill of energy, and that living cells make enzymes to lower it. Light can lift molecules over it too, and laser flashes can film a bond breaking in a millionth of a billionth of a second.",
   "art": "Four small steel katoris of milk in four places: a fridge shelf, a kitchen counter, a cloth-wrapped casserole and one more on the counter with a label 'no starter'."
  },
  "intro": {
@@ -30,7 +30,7 @@
    "examples": [
     "Powdered jaggery dissolves and reacts faster than a lump, because more of its surface can be hit.",
     "A crowded bus stop in Bengaluru at 6 in the evening has more bumps between people than the same stop at 6 in the morning.",
-    "A mixture of hydrogen gas and oxygen gas can sit in a jar at room temperature for years without forming water, though the molecules collide billions of times a second."
+    "Hydrogen gas and oxygen gas can sit in a jar at room temperature for years without forming water. The molecules collide billions of times a second."
    ],
    "perspectives": [],
    "one_view": "Chemists agree that particles must meet to react. The cards that follow say what else is needed.",
@@ -54,7 +54,8 @@
     }
    ],
    "art": "Three pairs of molecules: one pair meeting gently and bouncing apart, one pair meeting hard but wrong way round, and one pair meeting hard with the right ends together and changing.",
-   "context": "This card explains why only a tiny share of collisions lead to a reaction."
+   "context": "This card explains why only a tiny share of collisions lead to a reaction.",
+   "one_view": "That only some collisions lead to a reaction is measured for many reactions, and no chemist argues for another picture."
   },
   {
    "concept": "Activation energy is the hill a reaction must climb before it can go",
@@ -69,11 +70,12 @@
    "perspectives": [
     {
      "who": "Svante Arrhenius in Sweden, in 1889",
-     "explanation": "He proposed that molecules must first gain a certain energy before they can react, and gave a formula that links this energy to how the speed of a reaction changes with temperature. The formula is still used every day."
+     "explanation": "He proposed that molecules must first gain a certain energy before they can react. His formula links this energy to how the speed of a reaction changes with temperature. The formula is still used every day."
     }
    ],
    "art": "A side view of a hillside with a ball in an upper hollow, a ridge marked 'activation energy' and a deeper hollow below marked 'products'.",
-   "context": "This card introduces activation energy with the picture of a ridge between two hollows."
+   "context": "This card introduces activation energy with the picture of a ridge between two hollows.",
+   "one_view": "Activation energy is measured for thousands of reactions, and chemists agree on what it means."
   },
   {
    "concept": "A little more heat gets many more molecules over the hill",
@@ -81,7 +83,7 @@
    "definition": "Temperature measures how fast, on average, the particles of a substance are moving. At any temperature some particles move much faster than the average.",
    "description": "In a tumbler of water, the molecules do not all move at one speed. Most are near the average. A few are much slower and a few are much faster. Only the fastest few have enough energy to get over the hill. Now heat the water a little. The average speed rises only slightly. But the number of very fast molecules rises a great deal. That is why a small change in temperature makes a large change in speed. For many reactions near room temperature, a rise of 10 degrees Celsius roughly doubles the speed. A fridge at 5 degrees is about 25 degrees cooler than an Indian kitchen. So the reactions that spoil food run several times slower inside.",
    "examples": [
-    "From 30 to 40 degrees Celsius the average energy of the molecules rises by only about 3 parts in 100, yet many reactions double in speed.",
+    "From 30 to 40 degrees Celsius the average energy of the molecules rises by only 3 per cent, yet many reactions double in speed.",
     "Idli batter rises overnight in a Chennai summer and may need a whole day in a Shimla winter.",
     "A cricket, an insect, chirps faster on a hot night, because the reactions in their muscles and nerves run faster."
    ],
@@ -93,8 +95,8 @@
   {
    "concept": "At the top of the hill is an in-between state that lasts almost no time",
    "status": "defined",
-   "definition": "The transition state is the arrangement of atoms at the top of the energy hill, when old bonds are partly broken and new bonds are partly made.",
-   "description": "What is happening at the top of the ridge? For an instant the atoms are in neither the old molecules nor the new ones. The old bonds are half broken. The new bonds are half formed. Chemists call this the transition state. It is not a substance. Nobody can collect it in a jar, because it holds more energy than what comes before or after, and it falls one way or the other at once. Chemists worked out in 1935 that it must exist. From the speeds at which atoms move, they reckoned it lasts about a tenth of a millionth of a millionth of a second. For fifty years it seemed that nobody would ever watch it.",
+   "definition": "The transition state is the arrangement of atoms at the top of the energy hill. Old bonds are partly broken and new bonds are partly made.",
+   "description": "What is happening at the top of the ridge? For an instant the atoms are in neither the old molecules nor the new ones. The old bonds are half broken. The new bonds are half formed. Chemists call this the transition state. It is not a substance. Nobody can collect it in a jar. It holds more energy than what comes before or after, and it falls one way or the other at once. Chemists worked out in 1935 that it must exist. From the speeds at which atoms move, they reckoned it lasts about a tenth of a millionth of a millionth of a second. For fifty years it seemed that nobody would ever watch it.",
    "examples": [
     "A high jumper at the top of the jump is neither on the run-up nor on the mat, and cannot stay there.",
     "A coin spinning on its edge will fall to heads or tails. The edge is not a third side you can keep it on.",
@@ -107,7 +109,8 @@
     }
    ],
    "art": "The energy hill again, with three small pictures along it: two separate molecules at the start, a loose cluster with dotted bonds at the top, and two new molecules at the end.",
-   "context": "This card describes the in-between arrangement of atoms at the top of the energy hill."
+   "context": "This card describes the in-between arrangement of atoms at the top of the energy hill.",
+   "one_view": "The transition state has been watched with laser flashes, and chemists agree that it exists."
   },
   {
    "concept": "A catalyst opens a lower path over the hill, and is not used up",
@@ -199,13 +202,14 @@
     }
    ],
    "art": "A hill-shaped graph of 'speed of enzyme' against 'temperature', rising to a peak near 40 degrees and dropping steeply after, with a folded enzyme drawn at the peak and an unfolded chain at the hot end.",
-   "context": "This card explains why enzymes are slow when cold, fastest at one temperature and stopped by too much heat."
+   "context": "This card explains why enzymes are slow when cold, fastest at one temperature and stopped by too much heat.",
+   "one_view": "Enzymes tested in laboratories show a best temperature, and biochemists agree on the cause."
   },
   {
    "concept": "People slow reactions on purpose, often by blocking an enzyme",
    "status": "defined",
    "definition": "An inhibitor is a substance that slows a reaction. Many inhibitors work by sitting in an enzyme's pocket so that the substrate cannot enter.",
-   "description": "Sometimes a slow reaction is what is wanted. Food spoils because bacteria and fungi grow on it, and their enzymes break the food down. Every way of keeping food slows those enzymes or the beings who make them. A fridge lowers the temperature. Salt and sugar draw water out, and enzymes need water to work. The acid in tamarind, lemon and vinegar pushes enzymes away from the acidity at which they work well. Oil on top of a pickle keeps oxygen out. Many medicines also work by blocking one enzyme. Aspirin blocks an enzyme that makes the body's pain signals. Penicillin blocks an enzyme that bacteria need to build their cell walls.",
+   "description": "Sometimes a slow reaction is what is wanted. Food spoils because bacteria and fungi grow on the food, and their enzymes break the food down. Every way of keeping food slows those enzymes or the beings who make them. A fridge lowers the temperature. Salt and sugar draw water out, and enzymes need water to work. The acid in tamarind, lemon and vinegar pushes enzymes away from the acidity at which they work well. Oil on top of a pickle keeps oxygen out. Many medicines also work by blocking one enzyme. Aspirin blocks an enzyme that makes the body's pain signals. Penicillin blocks an enzyme that bacteria need to build their cell walls.",
    "examples": [
     "A mango pickle with enough salt and oil keeps for a year at room temperature. Cut mango alone spoils in a day or two.",
     "A wet spoon dipped in the pickle jar adds water and a few microbes, and that patch may spoil.",
@@ -219,7 +223,7 @@
   {
    "concept": "Light can start a reaction by giving one molecule the energy in a single packet",
    "status": "defined",
-   "definition": "A photochemical reaction is a reaction started by light. Light arrives in packets of energy called photons, and one photon gives all its energy to the one molecule that absorbs it.",
+   "definition": "A photochemical reaction is a reaction started by light. Light arrives in packets of energy called photons. One photon gives all its energy to the one molecule that absorbs it.",
    "description": "Heat shares energy out among all the molecules, and only a few get enough. Light works differently. Light arrives in separate packets called photons. When a molecule absorbs one photon, that single molecule gains the whole packet at once. For visible light, one packet is often more than the activation energy. So that molecule goes straight over the hill, even in a cold room. Only light that is absorbed can do this. Light that passes through or bounces off changes nothing. Blue and ultraviolet photons carry more energy than red ones. That is why sunlight fades a curtain, and why the fading is worst where the Sun falls directly.",
    "examples": [
     "A turmeric stain on a white cloth fades in a day or two on a sunny window sill, and stays for weeks in a cupboard.",
@@ -258,7 +262,7 @@
    "concept": "Seeing begins with a light-driven reaction in your eye",
    "status": "defined",
    "definition": "Retinal is a small molecule in the light-sensing cells of the eye. When retinal absorbs a photon, the molecule changes shape, and this starts the signal to the brain.",
-   "description": "You are using a light-driven reaction to read this. At the back of your eye are millions of light-sensing cells. Each holds a protein with a small bent molecule, called retinal, sitting in its pocket. When a photon is absorbed, the retinal straightens. This change of shape takes about 200 millionths of a billionth of a second. It is one of the fastest reactions known in any living being. The straightened retinal no longer fits the pocket. The protein is pushed into a new shape, and that starts a chain of signals to the brain. Then enzymes bend the retinal back, which takes much longer. Retinal is made from vitamin A, found in carrots, papaya, drumstick leaves and milk.",
+   "description": "You are using a light-driven reaction to read this. At the back of your eye are millions of light-sensing cells. Each holds a protein with a small bent molecule, called retinal, sitting in its pocket. When a photon is absorbed, the retinal straightens. This change of shape takes roughly 200 millionths of a billionth of a second. It is one of the fastest reactions known in any living being. The straightened retinal no longer fits the pocket. The protein is pushed into a new shape, and that starts a chain of signals to the brain. Then enzymes bend the retinal back, which takes much longer. Retinal is made from vitamin A, found in carrots, papaya, drumstick leaves and milk.",
    "examples": [
     "Walk from bright sunlight into a dark room and you see little for some minutes. Much of your retinal has been straightened and has to be bent back.",
     "A person who gets too little vitamin A sees poorly in dim light.",
@@ -270,7 +274,7 @@
      "explanation": "They showed that the only thing light does in seeing is to change the shape of retinal. Everything after that happens in the dark. Wald shared a Nobel Prize in 1967. Hubbard's part in the work was large."
     },
     {
-     "who": "Other beings",
+     "who": "Honeybees, octopuses, crows and other animals with eyes",
      "explanation": "Almost every animal with eyes, from a honeybee to an octopus to a crow, uses a retinal molecule in the same way. What differs is which colours of light their proteins are tuned to. A bee's retinal responds to ultraviolet light that human eyes do not sense."
     }
    ],
@@ -300,7 +304,7 @@
    "examples": [
     "A dancer under a flashing strobe light at a mela seems frozen in each flash.",
     "To change the gap between the two flashes by one femtosecond, the second flash's path is made longer by about three ten-thousandths of a millimetre.",
-    "The same method showed how retinal changes shape in the eye in about 200 femtoseconds."
+    "The same method showed how retinal changes shape in the eye in roughly 200 femtoseconds."
    ],
    "perspectives": [
     {
@@ -322,7 +326,7 @@
    "description": "Atoms are heavy compared with electrons. A bond breaks when electrons shift, and electrons move about a thousand times faster than atoms do. To follow them, the flash must be a thousand times shorter again. That unit is the attosecond. There are about as many attoseconds in one second as there have been seconds since the universe began. From 2001 onwards, physicists learnt to make flashes of light a few hundred attoseconds long. In 2023 the Nobel Prize in Physics went to Anne L'Huillier, Pierre Agostini and Ferenc Krausz for this work. With such flashes, scientists have begun to time how long an electron takes to leave an atom. Chemistry may one day be steered at the level of electrons.",
    "examples": [
     "Bond breaking: tens of femtoseconds. Electrons shifting: tens to hundreds of attoseconds.",
-    "Anne L'Huillier found in 1987 that laser light passing through a gas comes out with many higher tones of light added, as a plucked string gives higher notes above the main one. Those tones are what make attosecond flashes possible.",
+    "Anne L'Huillier found in 1987 that laser light passing through a gas comes out with many higher tones of light added. A plucked string also gives higher notes above the main one. Those tones are what make attosecond flashes possible.",
     "An attosecond flash is so short that it is only a few hundred atoms long as it travels."
    ],
    "perspectives": [],
@@ -333,7 +337,7 @@
   {
    "concept": "How do enzymes get so fast? Scientists disagree about tunnelling and motion",
    "status": "debated",
-   "definition": "Tunnelling is a measured effect in which a very light particle, such as an electron or a hydrogen nucleus, passes through an energy hill without going over the top.",
+   "definition": "Tunnelling is a measured effect. A very light particle, such as an electron or a hydrogen nucleus, passes through an energy hill without going over the top.",
    "description": "Lowering the hill explains most of what an enzyme does. Some researchers think it is not all. Very light particles follow the rules of quantum mechanics, the physics of very small things. By those rules, a light particle sometimes appears on the far side of a thin energy hill without having had the energy to climb it. This is called tunnelling. It is measured, and it is not in doubt. The debate is about enzymes. In many enzymes a hydrogen is moved from one place to another, and tests suggest that the hydrogen often tunnels. Some scientists say enzymes have been shaped by evolution to help this. Others say tunnelling happens just as much without the enzyme, and adds nothing to the speed-up.",
    "examples": [
     "Replace the hydrogen with a heavier form of hydrogen, and some enzyme reactions slow much more than the hill picture predicts. Heavier particles tunnel far less.",
@@ -347,11 +351,11 @@
     },
     {
      "who": "Researchers such as Arieh Warshel, who shared the Nobel Prize in Chemistry in 2013",
-     "explanation": "Computer models show the same amount of tunnelling in water without the enzyme. The enzyme's power comes from the electric charges already arranged in the pocket, which steady the transition state."
+     "explanation": "Computer models show the same amount of tunnelling in water without the enzyme. The enzyme's power comes from electric charges already arranged in the pocket. They steady the transition state."
     },
     {
      "who": "A caution that applies to both sides",
-     "explanation": "Tunnelling is a fact about very light particles. It says nothing about minds or awareness, and claims that quantum physics proves something about consciousness go beyond the evidence."
+     "explanation": "Tunnelling is a fact about very light particles. It says nothing about minds or awareness, and claims that quantum physics proves a fact about consciousness go beyond the evidence."
     }
    ],
    "art": "An energy hill with one arrow going over the top and a second, dotted arrow passing straight through the hill near its base, with a small hydrogen nucleus on the dotted arrow.",
@@ -361,7 +365,7 @@
    "concept": "The first catalysts of life may have been RNA, and nobody knows",
    "status": "idea",
    "definition": "RNA is a chain molecule, related to DNA, that cells use to carry instructions and to build proteins. A ribozyme is an RNA molecule that acts as a catalyst.",
-   "description": "There is a puzzle about how life began. Cells need enzymes to copy their DNA. But enzymes are built from instructions held in DNA. Which came first? In the early 1980s two groups found a possible way out. They found RNA molecules that act as catalysts, with no protein needed. RNA can also carry instructions. So one kind of molecule can do both jobs. This led to the idea of an 'RNA world', a time when RNA both stored information and speeded reactions, before DNA and proteins took over those tasks. One piece of evidence is inside every cell today. The part of the cell that joins amino acids into proteins has RNA, and not protein, at its working centre.",
+   "description": "There is a puzzle about how life began. Cells need enzymes to copy their DNA. But enzymes are built from instructions held in DNA. Which came first? In the early 1980s two groups found a possible way out. They found RNA molecules that act as catalysts, with no protein needed. RNA can also carry instructions. So one kind of molecule can do both jobs. This led to the idea of an 'RNA world'. In it, RNA both stored information and speeded reactions, before DNA and proteins took over those tasks. One piece of evidence is inside every cell today. The part of the cell that joins amino acids into proteins has RNA, and not protein, at its working centre.",
    "examples": [
     "Ribozymes are much slower than most protein enzymes, which may be why proteins took over.",
     "In laboratories, researchers have bred RNA molecules that can copy short pieces of other RNA. None can yet copy the whole of themselves.",
@@ -369,7 +373,7 @@
    ],
    "perspectives": [
     {
-     "who": "Thomas Cech and Sidney Altman, who found ribozymes and shared the Nobel Prize in Chemistry in 1989, and Walter Gilbert, who named the 'RNA world' in 1986",
+     "who": "Thomas Cech and Sidney Altman, who found ribozymes (Nobel Prize, 1989), and Walter Gilbert, who named the 'RNA world' in 1986",
      "explanation": "RNA came first, acting as both the instructions and the catalyst."
     },
     {
@@ -401,7 +405,7 @@
     },
     {
      "who": "Historians of medicine",
-     "explanation": "The match is partial. Agni is one idea within a whole system of doshas and elements, and reading modern enzymes back into it can hide what the old physicians were really saying. It is better to value the observation and keep the two accounts distinct."
+     "explanation": "The match is partial. Agni is one idea within a whole system of doshas and elements. Reading modern enzymes back into it can hide what the old physicians were really saying. It is better to value the observation and keep the two accounts distinct."
     }
    ],
    "art": "An outline of a seated body with one larger flame symbol at the belly and several smaller flame symbols at other places, drawn as a diagram of an idea.",
@@ -411,15 +415,15 @@
  "agreed": [
   {
    "text": "A catalyst speeds a reaction in both directions equally, so it cannot change the final mixture, only how soon it is reached.",
-   "evidence": "When the same reaction is run with and without a catalyst and left long enough, the amounts of each substance at the end are measured to be the same. If a catalyst could shift the end point, it could be used to build a machine that runs for ever with no fuel, and no such machine has ever worked."
+   "evidence": "The same reaction is run with and without a catalyst and left long enough. The amounts of each substance at the end are measured to be the same. If a catalyst could shift the end point, it could be used to build a machine that runs for ever with no fuel. No such machine has ever worked."
   },
   {
    "text": "A firefly's light comes from an enzyme reaction that gives almost no heat.",
    "evidence": "The substance luciferin, the enzyme luciferase, oxygen and the cell's energy-carrying molecule, mixed in a test tube, give the same yellow-green light. Nearly all the energy comes out as light. A filament bulb turns most of its energy into heat."
   },
   {
-   "text": "People differ in which enzymes they make, and this is inherited.",
-   "evidence": "Studies across the world find that most adults stop making much lactase, while in some populations with a long history of dairying, most adults keep making it. The difference has been traced to small changes in the DNA beside the lactase gene."
+   "text": "Honey, which is about four-fifths sugar and less than one-fifth water, keeps for years without spoiling.",
+   "evidence": "Microbes put in honey lose water to the sugar and cannot grow. The same sugar mixed with much more water supports growth. This is the same slowing of spoilage that salt and sugar bring to a pickle or a jam."
   }
  ],
  "challenging": [
@@ -427,7 +431,7 @@
    "claim": "Plants use a quantum effect called coherence to move light energy without loss.",
    "who": "Graham Fleming's and Gregory Engel's groups in the United States, in 2007",
    "for": "Laser tests on light-harvesting proteins from bacteria showed regular beats lasting hundreds of femtoseconds. The teams read these as energy trying several paths at once, as a wave does, and choosing the best.",
-   "against": "Later tests at ordinary temperatures, such as those of Dwayne Miller's group in 2017, found the beats die out far too fast to help, and that most came from the vibrations of the molecules. Many researchers now think ordinary hopping of energy explains the efficiency. Whatever the outcome, this is physics of molecules and tells us nothing about minds.",
+   "against": "Later tests at ordinary temperatures, such as those of Dwayne Miller's group in 2017, found the beats die out far too fast to help. Most came from the vibrations of the molecules. Many researchers now think ordinary hopping of energy explains the efficiency. Whatever the outcome, this is physics of molecules and tells us nothing about minds.",
    "status": "debated",
    "context": "A striking result about photosynthesis was widely reported. Further testing has made most scientists doubt it, though the work goes on."
   },
@@ -539,7 +543,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "People have used fermentation for thousands of years, to make curd, bread, toddy and beer. In the 1850s Louis Pasteur in France showed that living yeast cells are always there when sugar ferments. He concluded that fermentation is an act of life, and needs a whole living cell. It was believable, because nobody had ever seen fermentation without living cells. Some chemists disagreed. They thought substances inside the cell did the work. In 1833 Anselme Payen had already drawn a substance out of sprouted barley that turned starch into sugar. In 1897 Eduard Buchner in Germany settled it. He ground yeast with sand, pressed out the juice and filtered it until no cell was left. He added sugar to keep the juice from spoiling. The juice began to froth. It was fermenting with no living cell in it. The substances were named enzymes. In 1913 Maud Menten, a Canadian doctor, working with Leonor Michaelis in Berlin, measured how the speed of an enzyme reaction depends on how much substrate is present. Their equation is still the first thing every student of enzymes learns. In 1926 James Sumner showed that an enzyme is a protein.",
+  "story": "People have used fermentation for thousands of years, to make curd, bread, toddy and beer. In the 1850s Louis Pasteur in France showed that living yeast cells are always there when sugar ferments. He concluded that fermentation is an act of life, and needs a whole living cell. It was believable, because nobody had ever seen fermentation without living cells. Some chemists disagreed. They thought substances inside the cell did the work. In 1833 Anselme Payen had already drawn a substance out of sprouted barley that turned starch into sugar. In 1897 Eduard Buchner in Germany settled it. He ground yeast with sand, pressed out the juice and filtered it until no cell was left. He added sugar to keep the juice from spoiling. The juice began to froth. It was fermenting with no living cell in it. The substances were named enzymes. In 1913 Maud Menten, a Canadian doctor, worked with Leonor Michaelis in Berlin. They measured how the speed of an enzyme reaction depends on how much substrate is present. Their equation is still the first thing every student of enzymes learns. In 1926 James Sumner showed that an enzyme is a protein.",
   "who": "Anselme Payen, Louis Pasteur, Eduard Buchner, Maud Menten, Leonor Michaelis, James Sumner",
   "when": "1833 to 1926",
   "wrong_idea": "That fermentation needs a whole living cell and a special force of life. It fitted everything people had seen, because living yeast was always present. Buchner's cell-free juice showed that molecules made by the cell do the work, and go on doing it outside."
@@ -549,7 +553,7 @@
   "deep_truth": {
    "truth": "Your katori in the fridge and your katori in the warm wrap held the same milk and the same starter. One set in hours, and one hardly changed. The change was ready in both. In the cold one, an energy hill held it back. So a thing that looks still may be full of changes that are waiting.",
    "habit": "We say a thing is 'stable' or 'doing nothing' when we see no change, and we treat stillness as the lack of any activity. That label hides the collisions that are happening and the hills that hold the change back.",
-   "evidence": "Four katoris of the same milk gave four results in the same hours. The one with no starter and the one in the fridge stayed liquid, while the warm one set, though billions of collisions a second were happening in all four."
+   "evidence": "Four katoris of the same milk gave four results in the same hours. The one with no starter and the one in the fridge stayed liquid, while the warm one set. Billions of collisions a second were happening in all four."
   },
   "three": {
    "who_am_i": "Your body holds thousands of reactions that are ready to go, each held back by a hill. Your enzymes lower the right hill at the right moment. You are alive because of this constant choosing of which changes happen now and which wait. Your stillness, when you sit quietly, is full of it.",
@@ -566,7 +570,7 @@
    {
     "source": "Tao Te Ching, chapter 37",
     "teaching": "The Way never acts, yet nothing is left undone.",
-    "link": "Laozi was describing how a wise ruler lets things take their course. A catalyst is a small, exact case of something that makes a change possible, is not used up, and leaves no mark of itself in the product."
+    "link": "Laozi was describing how a wise ruler lets things take their course. A catalyst is a small, exact case of something that makes a change possible. It is not used up, and it leaves no mark of itself in the product."
    }
   ],
   "science": [
@@ -599,7 +603,7 @@
  "open_questions": [
   {
    "q": "Where does the full speed of an enzyme come from?",
-   "why_open": "Lowering the activation energy explains most of it. Researchers disagree about how much tunnelling and the enzyme's own movements add. Enzymes designed by people from scratch have improved greatly, but most are still slower than natural ones, which suggests something is not yet understood."
+   "why_open": "Lowering the hill explains most of the speed-up. Researchers disagree about how much tunnelling and the enzyme's own movements add. Enzymes designed by people from scratch have improved greatly. Most are still slower than natural ones, so something is not yet understood."
   },
   {
    "q": "What were the first catalysts of life?",
@@ -637,7 +641,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Main investigation suggested: where does curd set fastest? A grown-up heats one tumbler of milk until it is just lukewarm, about as hot as a baby's bath, and the child never handles hot milk. Pour into four small steel katoris. Stir half a teaspoon of curd starter into three of them and none into the fourth. Place one starter katori in the fridge, one on the counter, and one wrapped in a towel inside a closed casserole or steel dabba. The no-starter katori stays on the counter. Check by tilting gently at 3, 6 and 9 hours. Expected: the wrapped one sets first, the counter one sets later (in a hot summer the two may be close), the fridge one stays liquid, the no-starter one stays liquid or thickens only slightly. The comparison between fridge and warm works in every season. Do not taste or drink the no-starter katori, which is plain milk left out for hours: pour it away. The other three can be eaten once set. Optional light test: a turmeric stain on white cloth, half covered, on a sunny sill for one to three days. This one depends on sunshine, so it is not the main investigation. The chewing test in the intro needs plain, unsweetened food. No flame, no boiling by a child and no chemicals are needed. Laser pointers are never used.",
+  "note": "Main investigation: where does curd set fastest? One lot of lukewarm milk in four katoris (fridge, counter, wrapped warm, counter with no starter), checked at 3, 6 and 9 hours, with the next morning as a backup in cool weather. Written on paper only: a person must try it. A grown-up warms the milk to lukewarm only. The no-starter katori is poured away and never tasted. The comparison between the fridge and the warm katori works in every season, and the counter result depends on the room temperature. The hill model uses marbles, which are small parts for children under 5. The turmeric test depends on sunshine and is an optional extra. Chewing plain rice needs pea-sized pieces and no allergy to the food. No flame, no boiling by a child, no strong acid or base and no mains electricity is used. Laser pointers are never used.",
   "main_investigation": "Where does curd set fastest? One lot of lukewarm milk in four katoris: fridge, counter, wrapped warm, and counter with no starter, checked at 3, 6 and 9 hours.",
   "verify": [
    "An air molecule collides several billion times each second at room conditions.",
@@ -669,7 +673,2385 @@
    "Diamond to graphite is favoured at room conditions but immeasurably slow."
   ],
   "flashcard_words": [
-   "reaction", "particle", "molecule", "collision", "collision theory", "successful collision", "bond", "energy", "activation energy", "temperature", "transition state", "catalyst", "catalysis", "catalytic converter", "enzyme", "protein", "starch", "amylase", "saliva", "active site", "substrate", "lactase", "optimum temperature", "denature", "bacteria", "inhibitor", "preserve", "photon", "photochemical reaction", "ultraviolet", "photosynthesis", "chlorophyll", "retinal", "vitamin A", "femtosecond", "laser", "femtochemistry", "attosecond", "electron", "tunnelling", "quantum mechanics", "RNA", "ribozyme", "agni", "fermentation"
+   "reaction",
+   "particle",
+   "molecule",
+   "collision",
+   "collision theory",
+   "successful collision",
+   "bond",
+   "energy",
+   "activation energy",
+   "temperature",
+   "transition state",
+   "catalyst",
+   "catalysis",
+   "catalytic converter",
+   "enzyme",
+   "protein",
+   "starch",
+   "amylase",
+   "saliva",
+   "active site",
+   "substrate",
+   "lactase",
+   "optimum temperature",
+   "denature",
+   "bacteria",
+   "inhibitor",
+   "preserve",
+   "photon",
+   "photochemical reaction",
+   "ultraviolet",
+   "photosynthesis",
+   "chlorophyll",
+   "retinal",
+   "vitamin A",
+   "femtosecond",
+   "laser",
+   "femtochemistry",
+   "attosecond",
+   "electron",
+   "tunnelling",
+   "quantum mechanics",
+   "RNA",
+   "ribozyme",
+   "agni",
+   "fermentation"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Reaction",
+   "meaning": "A change in which atoms are rearranged to make new substances.",
+   "example": "Milk turning to curd is a change that bacteria bring about.",
+   "art": "A simple drawing for the card 'Reaction': milk turning to curd is a change that bacteria bring about."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of matter, such as an atom or a molecule.",
+   "example": "A particle of sugar in tea is far too small to see.",
+   "art": "A simple drawing for the card 'Particle': a particle of sugar in tea is far too small to see."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by bonds that moves about as one piece.",
+   "example": "A water molecule is two hydrogen atoms and one oxygen atom.",
+   "art": "A simple drawing for the card 'Molecule': a water molecule is two hydrogen atoms and one oxygen atom."
+  },
+  {
+   "term": "Collision",
+   "meaning": "When two particles meet and hit each other.",
+   "example": "In a room, one air molecule collides with others several billion times a second.",
+   "art": "A simple drawing for the card 'Collision': in a room, one air molecule collides with others several billion times a second."
+  },
+  {
+   "term": "Collision theory",
+   "meaning": "The idea that particles must collide before they can react, and that only some collisions lead to a reaction.",
+   "example": "Powdered jaggery dissolves faster than a lump because more of it is hit.",
+   "art": "A simple drawing for the card 'Collision theory': powdered jaggery dissolves faster than a lump because more of it is hit."
+  },
+  {
+   "term": "Successful collision",
+   "meaning": "A collision that leads to a reaction. The particles must hit hard enough and with the right parts facing each other.",
+   "example": "A key pushed at a lock sideways does not open it, however hard you push.",
+   "art": "A simple drawing for the card 'Successful collision': a key pushed at a lock sideways does not open it, however hard you push."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A strong hold between two atoms that keeps them joined.",
+   "example": "The bonds in a sugar molecule keep its atoms together.",
+   "art": "A simple drawing for the card 'Bond': the bonds in a sugar molecule keep its atoms together."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What it takes to heat something, move it or change it. Science has no final definition of energy. We use the word for what is needed to make changes happen.",
+   "example": "It takes energy to break the bonds of a starch molecule.",
+   "art": "A simple drawing for the card 'Energy': it takes energy to break the bonds of a starch molecule."
+  },
+  {
+   "term": "Activation energy",
+   "meaning": "The smallest amount of energy that colliding particles need for a reaction to happen.",
+   "example": "A newspaper in air could burn, but it needs a first push of heat.",
+   "art": "A simple drawing for the card 'Activation energy': a newspaper in air could burn, but it needs a first push of heat."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "A measure of how fast, on average, the particles of a substance are moving.",
+   "example": "Milk at 40 degrees Celsius has faster particles than milk at 5 degrees.",
+   "art": "A simple drawing for the card 'Temperature': milk at 40 degrees Celsius has faster particles than milk at 5 degrees."
+  },
+  {
+   "term": "Transition state",
+   "meaning": "The arrangement of atoms at the top of the energy hill, when old bonds are partly broken and new bonds are partly made.",
+   "example": "A high jumper at the top of the jump is in neither the run-up nor the landing.",
+   "art": "A simple drawing for the card 'Transition state': a high jumper at the top of the jump is in neither the run-up nor the landing."
+  },
+  {
+   "term": "Catalyst",
+   "meaning": "A substance that speeds a reaction by giving it a lower path over the energy hill. It is not used up.",
+   "example": "A block coated with platinum in a car's exhaust pipe is a catalyst.",
+   "art": "A simple drawing for the card 'Catalyst': a block coated with platinum in a car's exhaust pipe is a catalyst."
+  },
+  {
+   "term": "Catalytic converter",
+   "meaning": "A block in a vehicle's exhaust pipe, coated with catalyst metals, that turns poisonous gases into less harmful ones.",
+   "example": "Every new autorickshaw and car has a catalytic converter.",
+   "art": "A simple drawing for the card 'Catalytic converter': every new autorickshaw and car has a catalytic converter."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein made by a living cell that acts as a catalyst for one particular reaction.",
+   "example": "Amylase in your saliva is an enzyme.",
+   "art": "A simple drawing for the card 'Enzyme': amylase in your saliva is an enzyme."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long chain molecule, made of amino acids, folded into an exact shape.",
+   "example": "Egg white and hair are mostly protein.",
+   "art": "A simple drawing for the card 'Protein': egg white and hair are mostly protein."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A long chain of sugar units that plants store. It is in rice, wheat and potato.",
+   "example": "Plain idli, roti and boiled rice are full of starch.",
+   "art": "A simple drawing for the card 'Starch': plain idli, roti and boiled rice are full of starch."
+  },
+  {
+   "term": "Amylase",
+   "meaning": "The enzyme in saliva that cuts starch into sugar.",
+   "example": "A chewed piece of plain rice tastes sweet because of amylase.",
+   "art": "A simple drawing for the card 'Amylase': a chewed piece of plain rice tastes sweet because of amylase."
+  },
+  {
+   "term": "Saliva",
+   "meaning": "The watery liquid in your mouth, made by glands under the tongue and in the cheeks.",
+   "example": "Saliva makes dry food wet and starts digesting starch.",
+   "art": "A simple drawing for the card 'Saliva': saliva makes dry food wet and starts digesting starch."
+  },
+  {
+   "term": "Active site",
+   "meaning": "The pocket on an enzyme where the reaction happens.",
+   "example": "The active site of amylase fits starch and nothing else.",
+   "art": "A simple drawing for the card 'Active site': the active site of amylase fits starch and nothing else."
+  },
+  {
+   "term": "Substrate",
+   "meaning": "The molecule that an enzyme works on.",
+   "example": "Starch is the substrate of amylase.",
+   "art": "A simple drawing for the card 'Substrate': starch is the substrate of amylase."
+  },
+  {
+   "term": "Lactase",
+   "meaning": "The enzyme that cuts milk sugar.",
+   "example": "Many adults make little lactase, so plain milk can upset their stomachs.",
+   "art": "A simple drawing for the card 'Lactase': many adults make little lactase, so plain milk can upset their stomachs."
+  },
+  {
+   "term": "Optimum temperature",
+   "meaning": "The temperature at which an enzyme works fastest.",
+   "example": "For the enzymes in your body it is close to 37 degrees Celsius.",
+   "art": "A simple drawing for the card 'Optimum temperature': for the enzymes in your body it is close to 37 degrees Celsius."
+  },
+  {
+   "term": "Denature",
+   "meaning": "To lose the folded shape that a protein needs, so that it stops working.",
+   "example": "Too much heat denatures the enzymes in curd bacteria.",
+   "art": "A simple drawing for the card 'Denature': too much heat denatures the enzymes in curd bacteria."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings, each made of one cell. Many are helpful, such as the ones that turn milk to curd.",
+   "example": "The bacteria in curd feed on milk sugar and turn the milk sour.",
+   "art": "A simple drawing for the card 'Bacteria': the bacteria in curd feed on milk sugar and turn the milk sour."
+  },
+  {
+   "term": "Inhibitor",
+   "meaning": "A substance that slows a reaction, often by sitting in an enzyme's pocket.",
+   "example": "Aspirin is an inhibitor of an enzyme that makes pain signals.",
+   "art": "A simple drawing for the card 'Inhibitor': aspirin is an inhibitor of an enzyme that makes pain signals."
+  },
+  {
+   "term": "Preserve",
+   "meaning": "To keep food from spoiling by slowing the changes that spoil it.",
+   "example": "Salt, oil and sourness preserve a mango pickle.",
+   "art": "A simple drawing for the card 'Preserve': salt, oil and sourness preserve a mango pickle."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A tiny packet of light energy.",
+   "example": "One photon gives all its energy to the one molecule that absorbs it.",
+   "art": "A simple drawing for the card 'Photon': one photon gives all its energy to the one molecule that absorbs it."
+  },
+  {
+   "term": "Photochemical reaction",
+   "meaning": "A reaction started by light.",
+   "example": "Fading of a turmeric stain in sunlight is a photochemical reaction.",
+   "art": "A simple drawing for the card 'Photochemical reaction': fading of a turmeric stain in sunlight is a photochemical reaction."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light with more energy than blue light, which we cannot see.",
+   "example": "Ultraviolet light from the Sun makes your skin produce vitamin D.",
+   "art": "A simple drawing for the card 'Ultraviolet': ultraviolet light from the Sun makes your skin produce vitamin D."
+  },
+  {
+   "term": "Photosynthesis",
+   "meaning": "The reactions in which plants, algae and some bacteria use light to make sugar from carbon dioxide and water.",
+   "example": "A tulsi leaf photosynthesises in the sun.",
+   "art": "A simple drawing for the card 'Photosynthesis': a tulsi leaf photosynthesises in the sun."
+  },
+  {
+   "term": "Chlorophyll",
+   "meaning": "The green substance in leaves that absorbs light for photosynthesis.",
+   "example": "A leaf looks green because chlorophyll reflects green light.",
+   "art": "A simple drawing for the card 'Chlorophyll': a leaf looks green because chlorophyll reflects green light."
+  },
+  {
+   "term": "Retinal",
+   "meaning": "A small bent molecule in the light-sensing cells of the eye. It straightens when it absorbs a photon.",
+   "example": "Retinal is made from vitamin A.",
+   "art": "A simple drawing for the card 'Retinal': retinal is made from vitamin A."
+  },
+  {
+   "term": "Vitamin A",
+   "meaning": "A substance in carrots, papaya, drumstick leaves and milk that the body uses to make retinal.",
+   "example": "A person who gets too little vitamin A sees poorly in dim light.",
+   "art": "A simple drawing for the card 'Vitamin A': a person who gets too little vitamin A sees poorly in dim light."
+  },
+  {
+   "term": "Time",
+   "meaning": "How long something lasts, as clocks measure it. Science has no final definition of time. We use the word for what clocks measure, and nobody yet knows whether time is basic or comes from something deeper.",
+   "example": "A femtosecond is a very short time, and three weeks for a pickle is a long one.",
+   "art": "A simple drawing for the card 'Time': a femtosecond is a very short time, and three weeks for a pickle is a long one."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid that forms naturally in rock.",
+   "example": "Iron and sulphur minerals are found at hot vents on the sea floor.",
+   "art": "A simple drawing for the card 'Mineral': iron and sulphur minerals are found at hot vents on the sea floor."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A kind of invisible light that a microwave oven uses to heat food.",
+   "example": "A microwave oven warms a katori of water in a minute.",
+   "art": "A simple drawing for the card 'Microwave': a microwave oven warms a katori of water in a minute."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing force that slows things that slide over each other.",
+   "example": "A marble rolling on a carpet slows because of friction.",
+   "art": "A simple drawing for the card 'Friction': a marble rolling on a carpet slows because of friction."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A very fast shaking to and fro.",
+   "example": "A plucked guitar string is in vibration.",
+   "art": "A simple drawing for the card 'Vibration': a plucked guitar string is in vibration."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that draws things towards the Earth.",
+   "example": "Gravity pulls a marble down a ramp.",
+   "art": "A simple drawing for the card 'Gravity': gravity pulls a marble down a ramp."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change of living beings over many generations, through which some features become more common.",
+   "example": "Enzymes in living beings have been shaped by evolution over billions of years.",
+   "art": "A simple drawing for the card 'Evolution': enzymes in living beings have been shaped by evolution over billions of years."
+  },
+  {
+   "term": "Femtosecond",
+   "meaning": "One millionth of one billionth of a second.",
+   "example": "One bond breaking takes about 10 to 100 femtoseconds.",
+   "art": "A simple drawing for the card 'Femtosecond': one bond breaking takes about 10 to 100 femtoseconds."
+  },
+  {
+   "term": "Laser",
+   "meaning": "A device that makes a very narrow beam of light of one colour. Lasers can make flashes only femtoseconds long. Never shine a laser at anyone's eyes.",
+   "example": "A hospital laser and a barcode scanner both use laser light.",
+   "art": "A simple drawing for the card 'Laser': a hospital laser and a barcode scanner both use laser light."
+  },
+  {
+   "term": "Femtochemistry",
+   "meaning": "The study of reactions on the scale of femtoseconds, using very short flashes of laser light as a camera.",
+   "example": "Ahmed Zewail won a Nobel Prize for femtochemistry.",
+   "art": "A simple drawing for the card 'Femtochemistry': ahmed Zewail won a Nobel Prize for femtochemistry."
+  },
+  {
+   "term": "Attosecond",
+   "meaning": "One thousandth of a femtosecond. Electrons inside atoms move on this time scale.",
+   "example": "Flashes a few hundred attoseconds long can follow an electron.",
+   "art": "A simple drawing for the card 'Attosecond': flashes a few hundred attoseconds long can follow an electron."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a negative charge on the outside of every atom.",
+   "example": "A bond is made of electrons shared between atoms.",
+   "art": "A simple drawing for the card 'Electron': a bond is made of electrons shared between atoms."
+  },
+  {
+   "term": "Tunnelling",
+   "meaning": "A measured effect in which a very light particle passes through an energy hill without going over the top.",
+   "example": "Tunnelling is part of how the Sun shines.",
+   "art": "A simple drawing for the card 'Tunnelling': tunnelling is part of how the Sun shines."
+  },
+  {
+   "term": "Quantum mechanics",
+   "meaning": "The physics of very small things, such as electrons and atoms.",
+   "example": "It says a light particle can sometimes appear on the far side of a thin hill.",
+   "art": "A simple drawing for the card 'Quantum mechanics': it says a light particle can sometimes appear on the far side of a thin hill."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A chain molecule, related to DNA, that cells use to carry instructions and to build proteins.",
+   "example": "The part of a cell that joins amino acids has RNA at its working centre.",
+   "art": "A simple drawing for the card 'RNA': the part of a cell that joins amino acids has RNA at its working centre."
+  },
+  {
+   "term": "Ribozyme",
+   "meaning": "An RNA molecule that acts as a catalyst.",
+   "example": "Ribozymes are much slower than most protein enzymes.",
+   "art": "A simple drawing for the card 'Ribozyme': ribozymes are much slower than most protein enzymes."
+  },
+  {
+   "term": "Agni",
+   "meaning": "The Sanskrit word for fire. In Ayurveda it names whatever transforms food and body tissues.",
+   "example": "The Charaka Samhita describes a main digestive agni and many smaller ones.",
+   "art": "A simple drawing for the card 'Agni': the Charaka Samhita describes a main digestive agni and many smaller ones."
+  },
+  {
+   "term": "Fermentation",
+   "meaning": "A change made by living yeast or bacteria, with the help of their enzymes, that turns sugars into other substances.",
+   "example": "Curd, idli batter and bread dough all depend on fermentation.",
+   "art": "A simple drawing for the card 'Fermentation': curd, idli batter and bread dough all depend on fermentation."
+  },
+  {
+   "term": "Life",
+   "meaning": "What living beings have and stones do not. Science has no final definition of life. We use the word for beings that grow, sense their world and make more of themselves.",
+   "example": "A curd bacterium is alive, and a steel katori is not.",
+   "art": "A simple drawing for the card 'Life': a curd bacterium is alive, and a steel katori is not."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that carries one set of instructions for a cell.",
+   "example": "A change in the gene beside the lactase gene decides whether an adult keeps making lactase.",
+   "art": "A simple drawing for the card 'Gene': a change in the gene beside the lactase gene decides whether an adult keeps making lactase."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Where does curd set fastest? Four katoris of milk",
+   "mins": 37,
+   "days": 1,
+   "question": "Four katoris hold the same lukewarm milk. Three have a spoon of curd as starter and one does not. Where does the milk set to curd fastest: in the fridge, on the counter or wrapped warm?",
+   "predict": "Guess which katori will set first, which will set last and which will not set at all. Say why you think so.",
+   "fair_test": "All four katoris hold the same amount of the same milk, warmed to the same lukewarm heat at the start. Three get the same amount of the same starter. The only things that change are where each katori sits and, for one, whether it has starter. The fridge katori and the wrapped katori show the effect of heat. The katori with no starter shows that the bacteria in the starter are what make curd. Every katori is checked at 3, 6 and 9 hours by tilting it gently.",
+   "results_table": [
+    "Katori",
+    "At 3 hours (0 to 3)",
+    "At 6 hours",
+    "At 9 hours",
+    "Next morning, if needed"
+   ],
+   "materials": [
+    {
+     "item": "packet milk (full-cream, pasteurised), 400 ml",
+     "qty": 1,
+     "buy": "b-milk"
+    },
+    {
+     "item": "fresh plain curd as starter, 2 teaspoons, from a batch made in the last few days",
+     "qty": 1
+    },
+    {
+     "item": "4 small steel katoris, each with a plate to cover it",
+     "qty": 4
+    },
+    {
+     "item": "a clean teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a towel and a closed steel dabba or casserole, for the wrapped katori",
+     "qty": 1
+    },
+    {
+     "item": "a fridge shelf",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "labels and a pen",
+     "qty": 1
+    },
+    {
+     "item": "a basin of warm tap water for the grown-up to warm the milk",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up warms the milk, only until it feels lukewarm like a baby's bath. A child never handles hot milk. The katori with no starter is poured away and never tasted or drunk.",
+   "record": "Score each katori at each check from 0 to 3. 0 is liquid and slides when tilted. 1 is a little thicker. 2 is a soft set that holds when tilted. 3 is a firm set. Write your guess, what you saw and why.",
+   "context": "In this experiment you set the same milk to curd in four places and check it at 3, 6 and 9 hours. You find out how heat and a starter change how fast milk becomes curd.",
+   "setup": [
+    {
+     "art": "Four steel katoris in a row, labelled fridge, counter, wrapped warm and no starter, each with the same amount of milk.",
+     "caption": "1. Label four katoris. A grown-up warms the milk and you pour the same amount into each."
+    },
+    {
+     "art": "A hand stirring half a teaspoon of curd into milk in a katori with a spoon beside three other katoris.",
+     "caption": "2. Stir half a teaspoon of curd into three katoris. Leave the fourth with no starter."
+    },
+    {
+     "art": "A fridge shelf with one katori, a kitchen counter with two, and a towel-wrapped steel dabba with one.",
+     "caption": "3. Put one katori in the fridge, two on the counter and one wrapped in a towel inside a closed dabba."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Wash four steel katoris and four plates. Label the katoris: fridge, counter, wrapped warm and no starter. Set out milk, curd and a clean spoon.",
+     "say": "Why do you think we use the same milk and the same amount in each katori?",
+     "kid": "Label four katoris. Set out the milk and the curd.",
+     "adult": false,
+     "parent": "Start in the morning, so that the checks at 3, 6 and 9 hours fall in the daytime. Use fresh plain curd, not sweetened or flavoured. Wash your hands and the spoon first."
+    },
+    {
+     "id": "s2",
+     "mins": 2,
+     "do": "Ask the child to guess which katori sets first, which sets last and which does not set at all. Write down the guesses and the reasons.",
+     "say": "Which katori do you think will set first? Which will not set? Why do you think so?",
+     "kid": "Guess which katori sets first and which never sets. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guesses. The test will answer them."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "A grown-up warms 400 millilitres of milk until it feels lukewarm, like a baby's bath. A drop on the inside of the wrist feels pleasantly warm and not hot. Stand the pan in a basin of warm tap water and stir. Or warm it for a short time on the lowest setting. Pour 100 millilitres into each katori.",
+     "say": "Why must the milk be only lukewarm and not hot?",
+     "kid": "A grown-up warms the milk. Pour the same amount into each katori.",
+     "adult": true,
+     "parent": "Hot milk would kill the starter bacteria. If your family uses loose milk, a grown-up first boils it as usual and lets it cool to lukewarm. A child never does this. Packet milk is already treated."
+    },
+    {
+     "id": "s4",
+     "mins": 4,
+     "do": "Stir half a teaspoon of curd into three of the katoris. Stir gently for 10 seconds with the same clean spoon, and wash the spoon in between if needed. Leave the fourth katori with no curd. Cover all four with plates.",
+     "say": "Which katori has no starter, and why do we keep one like that?",
+     "kid": "Stir curd into three katoris. Leave one with none.",
+     "adult": false,
+     "parent": "Use the same amount of starter each time: half a teaspoon. The no-starter katori shows whether warm milk alone sets. Write the start time on the labels."
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "Put the fridge katori on a fridge shelf. Put the counter katori and the no-starter katori side by side on the counter, away from the sun. Wrap the wrapped katori in a towel. Put it inside a closed steel dabba or casserole in a corner of the room.",
+     "say": "Where do you think the bacteria will be busiest? Why?",
+     "kid": "Put each katori in its place. Check the labels.",
+     "adult": false,
+     "parent": "Do not move the katoris before each check. Moving them makes the milk break up. A cool, windy or hot spot changes the result, so keep the counter spot ordinary."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "At 3 hours, tilt each katori gently and look. Does the milk slide, or does it hold its shape? Give each katori a score from 0 to 3 and write it down. Put each back.",
+     "say": "Is any katori thicker than the others? Which one?",
+     "kid": "Tilt each katori gently. Write a score from 0 to 3.",
+     "adult": false,
+     "parent": "Do not stir or poke. A thick or wobbly surface means the curd is starting. In a cool house nothing may have changed yet.",
+     "wait": "Leave the katoris for 3 hours"
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "At 6 hours, tilt each katori gently and score it again.",
+     "say": "Has the order changed since the first look?",
+     "kid": "Tilt each katori gently. Score it again.",
+     "adult": false,
+     "wait": "Leave the katoris for 3 more hours"
+    },
+    {
+     "id": "s8",
+     "mins": 4,
+     "do": "At 9 hours, tilt and score again. If the counter katori has not set, leave it until the next morning and check once more.",
+     "say": "Which katori set first? Which has not set?",
+     "kid": "Tilt each katori. Give the last scores.",
+     "adult": false,
+     "parent": "In a hot kitchen the counter and wrapped katoris may both be set by 6 hours. In a cool house the counter katori may need a whole day. The fridge katori stays liquid in every season.",
+     "wait": "Leave the katoris for 3 more hours"
+    },
+    {
+     "id": "s9",
+     "mins": 5,
+     "do": "Ask the child to say what they thought, what they saw and why. Ask what the fridge katori and the no-starter katori each show.",
+     "say": "What I thought, what I saw, and why: say all three in your own words.",
+     "kid": "Say what you thought, saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell the best temperature, only that warm is much faster than cold. It cannot say how fast the fridge katori would set in a week. Ask: what else could you test?",
+     "ask": [
+      {
+       "q": "Why did the fridge katori stay liquid when it held the same starter?",
+       "good": [
+        "The cold slowed the bacteria and their enzymes.",
+        "Fewer particles had enough energy to react."
+       ]
+      },
+      {
+       "q": "What does the no-starter katori tell us?",
+       "good": [
+        "Warm milk alone does not turn to curd.",
+        "The bacteria in the starter do the work."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "mins": 2,
+     "do": "Pour the no-starter katori down the sink without tasting it. Pour away the fridge katori if it is still liquid. Eat the set curd if it smells pleasantly sour and looks clean. Wash the katoris.",
+     "say": "The no-starter milk sat out for hours. Why do we pour it away?",
+     "kid": "Pour away the no-starter milk. Wash up.",
+     "adult": false,
+     "parent": "Plain milk left out for hours can grow harmful microbes. Never taste it. Curd made from treated milk with a good starter is safe to eat once it has set.",
+     "think": "The curd that set was mostly milk. What do you think the bacteria made from the milk sugar?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The hill model: how high must the push be?",
+   "mins": 25,
+   "days": 1,
+   "question": "A marble must roll over a ridge. How high must it start on a ramp to get over a high ridge, and over a low one?",
+   "predict": "Guess how much higher you must start the marble to get over the high ridge than the low one. Say why you think so.",
+   "fair_test": "The same marble, the same ramp length and the same floor are used each time. Only two things change: the height at which the marble is let go, and the height of the ridge. Each height is tried three times, because one try can be a fluke. The marble is let go and never pushed.",
+   "results_table": [
+    "Ridge height (cm)",
+    "Lowest start height that got over (cm)",
+    "Tries over out of 3"
+   ],
+   "materials": [
+    {
+     "item": "a marble or a small steel ball",
+     "qty": 1,
+     "buy": "b-marbles"
+    },
+    {
+     "item": "a stiff cardboard strip or tray about 40 cm long, to make a ramp",
+     "qty": 1
+    },
+    {
+     "item": "10 or more identical books, each about 2 cm thick",
+     "qty": 10
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a smooth floor with 1.5 metres of clear space",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A marble is a small part. Keep it away from children under 5 and put it away when you finish.",
+   "record": "Fill in the table. Then draw the hill and write the lowest start height next to the ridge height. Write one sentence for what you thought, what you saw and why.",
+   "context": "In this experiment a marble stands for a molecule and a ridge stands for an energy hill. You find out what start height a marble needs to cross a high ridge and a low one.",
+   "setup": [
+    {
+     "art": "A cardboard ramp leaning on a stack of books at the left, a flat floor, and a second cardboard slope rising to the top of a stack of books on the right.",
+     "caption": "1. Make a start ramp on a stack of books. At the other side make a ridge: a slope that rises to the top of a book stack."
+    },
+    {
+     "art": "A marble at the top of the start ramp beside a ruler held upright, and another marble just rolling over the ridge's top edge.",
+     "caption": "2. Let the marble go from a measured height. See if it rolls over the top of the ridge."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Make the start ramp: lean the cardboard strip on a stack of two books (4 centimetres high). Leave 30 centimetres of floor. Build the ridge: lean a second strip on a stack of 4 books, so that its top is 8 centimetres high. Tape the strips so they do not slide.",
+     "say": "Which would you expect to be harder to get over, the 4 centimetre stack or the 8 centimetre ridge?",
+     "kid": "Build the start ramp. Build the ridge. Tape both down.",
+     "adult": false,
+     "parent": "The ridge is the strip's top edge. The marble must roll up the ridge slope and fall off the other side. Use a smooth strip. Check that the marble rolls straight."
+    },
+    {
+     "id": "e2s2",
+     "mins": 2,
+     "do": "Ask the child to guess how high the start must be to get over the 8 centimetre ridge. Ask the same for a 2 centimetre ridge. Write the guesses and reasons.",
+     "say": "How high do you think the start must be? Why do you think so?",
+     "kid": "Guess the start height for the high and the low ridge. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guesses. A common guess is that the start can be lower than the ridge. The marble tells the answer."
+    },
+    {
+     "id": "e2s3",
+     "mins": 8,
+     "do": "With the 8 centimetre ridge, start the marble from 4 centimetres on the start ramp. Let it go without a push. Does it get over? Try three times. Raise the start by 2 centimetres, which is one book, and try three times again. Keep going until it gets over at least twice in three tries. Write the lowest start height.",
+     "say": "Does the marble get over when you start it lower than the ridge?",
+     "kid": "Let the marble go from low heights. Find the lowest start that gets over.",
+     "adult": false,
+     "parent": "Expect the lowest start to be a little above the ridge height, because of friction, so about 8 to 12 centimetres. Use more books under the start ramp and tape them. Record each height.",
+     "ask": [
+      {
+       "q": "What do you notice about the lowest height that works?",
+       "good": [
+        "It is a little higher than the ridge.",
+        "A marble cannot rise higher than where it started."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Now lower the ridge to 2 centimetres by taking away books. Find the lowest start height that gets over, in the same way. Write it.",
+     "say": "Is the lowest start height now lower or higher? By how much?",
+     "kid": "Lower the ridge to 2 centimetres. Find the lowest start height.",
+     "adult": false,
+     "parent": "Expect a start height of about 2 to 4 centimetres. This is the same marble, with a lower pass. A catalyst makes a lower pass for molecules."
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "Look at your table. Draw the ridge and write the lowest start height next to it. Say what the start height stands for in a reaction, and what the ridge height stands for.",
+     "say": "A catalyst is a lower pass. What would a lower pass do to the start height needed?",
+     "kid": "Draw the ridge. Write the lowest start height beside it.",
+     "adult": false,
+     "parent": "The start height stands for the energy of a molecule when it collides. The ridge stands for the activation energy. Put the marble away safely.",
+     "think": "A real reaction has billions of molecules. Which ones do you think get over the hill?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Chew plain rice for two minutes: does it turn sweet?",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you chew plain food slowly and notice how the taste changes. You find out what the enzyme in your saliva does to starch.",
+   "materials": [
+    {
+     "item": "plain boiled rice, one teaspoon, or a pea-sized piece of plain roti or plain idli, with no salt, sugar or chutney",
+     "qty": 1
+    },
+    {
+     "item": "a pea-sized cube of plain paneer",
+     "qty": 1
+    },
+    {
+     "item": "a clock or sand timer",
+     "qty": 1
+    },
+    {
+     "item": "water for rinsing the mouth",
+     "qty": 1
+    },
+    {
+     "item": "a tissue",
+     "qty": 1
+    }
+   ],
+   "safety": "Use pea-sized pieces and sit down while chewing. Skip any food a child is allergic to. Do not do this with children under 5.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Chew plain rice and notice the taste at 30 seconds, 1 minute and 2 minutes. Then repeat with paneer."
+    }
+   ],
+   "record": "Write the taste at the start, at 30 seconds, at 1 minute and at 2 minutes for rice. Write the same for paneer. Circle the one that changed.",
+   "setup": [
+    {
+     "art": "A child sitting with a plate holding a spoon of plain rice and a cube of paneer, and a sand timer beside it.",
+     "caption": "1. Set out plain rice, a cube of paneer and a timer. Rinse your mouth with water."
+    },
+    {
+     "art": "A child chewing slowly with a thoughtful face and a sand timer running.",
+     "caption": "2. Chew the rice slowly for two minutes. Notice the taste at 30 seconds, 1 minute and 2 minutes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 3,
+     "do": "Rinse your mouth with water. Put the plain rice in your mouth and say what it tastes like at the very start. Write the taste.",
+     "say": "What does the rice taste like at the start?",
+     "kid": "Rinse your mouth. Put in the rice. Notice the taste.",
+     "adult": false,
+     "parent": "The food must be plain. Sweetened, spiced or salted food hides the change. A plain unsalted cracker also works."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Chew the rice slowly and do not swallow. Notice the taste at 30 seconds, at 1 minute and at 2 minutes. Write down each. Then spit it into a tissue.",
+     "say": "Does the taste change as you chew? When?",
+     "kid": "Chew slowly for two minutes. Notice the taste each time.",
+     "adult": false,
+     "parent": "Not everyone notices a strong change, and a mild sweetness is a good result. If the rice stays bland, chew for 3 minutes. Keep the pieces small.",
+     "ask": [
+      {
+       "q": "What do you notice about the taste?",
+       "good": [
+        "It begins to taste a little sweet.",
+        "The sweetness grows as I chew."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Rinse your mouth. Chew a pea-sized cube of paneer for two minutes. Notice the taste at the start and the end. Spit it into a tissue.",
+     "say": "Does paneer turn sweet like the rice did? Why might it not?",
+     "kid": "Rinse your mouth. Chew the paneer for two minutes.",
+     "adult": false,
+     "parent": "Paneer holds protein and fat and almost no starch, so there is nothing for amylase to turn into sugar. It is the control for the test."
+    },
+    {
+     "id": "a1s4",
+     "mins": 3,
+     "do": "Say what you found. Ask what in your saliva did the work. Ask what else would be needed to do the same in a tumbler of plain water.",
+     "say": "What is in your saliva that turns starch into sugar?",
+     "kid": "Say what changed and what did the work.",
+     "adult": false,
+     "parent": "Saliva holds amylase, an enzyme that cuts starch into sugar. Wash the tissue away and rinse your mouth.",
+     "think": "In plain water the change would take far longer. What does the enzyme do to the energy hill?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Be the camera: film a falling drop and count the frames",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you film a falling drop with a phone and step through the video frame by frame. You see why a camera needs a very short shutter time to catch a fast change.",
+   "materials": [
+    {
+     "item": "a phone with a slow-motion video mode, or any phone camera",
+     "qty": 1
+    },
+    {
+     "item": "a steel plate or bowl with 2 cm of water, on a table",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon or a dropper",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "a pile of books to hold the phone steady",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Film a drop falling into water, play it back frame by frame, count the frames and work out how long each frame lasts."
+    }
+   ],
+   "record": "Write how many frames you counted from the drop touching the water to the tallest splash, and the length of one frame in milliseconds.",
+   "setup": [
+    {
+     "art": "A phone on a stack of books beside a steel bowl of water, with a hand holding a dropper above the water.",
+     "caption": "1. Prop the phone next to the bowl at water level. Hold the dropper about 20 centimetres above the water."
+    },
+    {
+     "art": "A phone screen showing a paused frame of a drop and a crown-shaped splash, with a frame counter in the corner.",
+     "caption": "2. Play the video back frame by frame. Count the frames from touching to the tallest splash."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Put the bowl on a table and fill it with 2 centimetres of water. Prop the phone on books so that its camera looks at the water's surface from the side. Switch to slow-motion mode. Start filming.",
+     "say": "Why do you think we film in slow motion?",
+     "kid": "Prop the phone beside the bowl. Start slow-motion filming.",
+     "adult": false,
+     "parent": "Slow motion on many phones is 120 or 240 frames each second. If your phone has none, an ordinary video of 30 frames each second still works for a falling ball dropped from 1 metre. Keep the bowl and phone steady."
+    },
+    {
+     "id": "a2s2",
+     "mins": 4,
+     "do": "Hold a dropper or teaspoon about 20 centimetres above the water. Let a single drop fall into the bowl. Stop filming. Repeat once more.",
+     "say": "Can you see the drop hit the water by eye? What did you see?",
+     "kid": "Let one drop fall into the water. Stop the film.",
+     "adult": false,
+     "parent": "Your eye sees a small splash and nothing more. The camera sees a shape that rises like a crown."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Play the film back one frame at a time. Count the frames from the moment the drop touches the water to the tallest point of the splash. Write the number. Work out how long one frame lasts: 1 divided by the number of frames in each second.",
+     "say": "How many frames did the splash take to reach its tallest point?",
+     "kid": "Step through the film. Count frames to the tallest splash.",
+     "adult": false,
+     "parent": "At 240 frames each second, one frame lasts about 4 thousandths of a second, or 4.2 milliseconds. At 30 frames each second it lasts 33 milliseconds.",
+     "ask": [
+      {
+       "q": "How long did the splash take to rise, in seconds?",
+       "good": [
+        "Frames counted divided by frames each second.",
+        "It is a small part of a second."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s4",
+     "mins": 4,
+     "do": "A bond breaks in about 50 femtoseconds. Compare one frame of your film with that. Say how many times shorter than a frame a femtosecond flash must be.",
+     "say": "Could your phone camera film a bond breaking? Why not?",
+     "kid": "Compare your frame with a bond breaking.",
+     "adult": false,
+     "parent": "One frame at 240 frames each second lasts about 83 billion times as long as 50 femtoseconds. Laser flashes can be that short.",
+     "think": "Your frame is millions of millions of times too slow. How did scientists get a camera fast enough?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Turmeric in sunlight and in a cupboard",
+   "mins": 30,
+   "days": 3,
+   "context": "In this project you stain two cloths with turmeric. One goes on a sunny sill and one in a cupboard, each half-covered. You see that light can start a reaction and a cupboard cannot.",
+   "materials": [
+    {
+     "item": "2 squares of white cotton cloth, about 10 cm each",
+     "qty": 2,
+     "buy": "b-cloth"
+    },
+    {
+     "item": "turmeric powder, half a teaspoon, with a few drops of water",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil, 2 strips about 3 cm wide",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "2 clothes pegs or paper clips",
+     "qty": 2
+    },
+    {
+     "item": "a tray or an old plate",
+     "qty": 1
+    },
+    {
+     "item": "a sunny window sill, and a cupboard or drawer",
+     "qty": 1
+    }
+   ],
+   "safety": "Turmeric stains clothes and surfaces, so work over a tray. Never look directly at the Sun.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Make two turmeric stains and let them dry. Cover half of each with foil. Put one cloth on a sunny sill and one in a cupboard."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Lift the foil a little and look. Compare the two cloths."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Take off the foil and compare the covered and uncovered halves of both cloths."
+    }
+   ],
+   "record": "On each day, write how yellow the uncovered half is compared with the covered half, on a scale from 0 (the same) to 3 (much paler). Compare the sill cloth and the cupboard cloth.",
+   "setup": [
+    {
+     "art": "Two white cloths on a tray, each with a yellow turmeric smear and a strip of foil pegged over one half.",
+     "caption": "1. Make a turmeric stain on each cloth. Peg a foil strip over one half of each."
+    },
+    {
+     "art": "A sunny window sill with one cloth and a closed cupboard with the other.",
+     "caption": "2. Put one cloth on a sunny sill. Put the other in a cupboard."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Mix half a teaspoon of turmeric with a few drops of water to make a thin paste. Smear it on both cloths and let them dry on a tray for about 3 hours. Peg a foil strip across one half of each cloth. Put one cloth on a sunny window sill. Put the other in a closed cupboard.",
+     "say": "Which cloth do you think will fade, and which half of it? Why do you think so?",
+     "kid": "Make two turmeric stains. Cover half of each with foil. Put one on the sill, one in the cupboard.",
+     "adult": false,
+     "parent": "The sill needs a spot with direct sun for part of the day. In the monsoon, use the brightest window and give the test up to 5 days. The cloth in the cupboard is the control. Do not look at the Sun.",
+     "wait": "Leave the cloths where they are until tomorrow"
+    },
+    {
+     "id": "p1s2",
+     "mins": 5,
+     "do": "Lift the foil at one corner on each cloth and look at the edge between the covered and uncovered halves. Put the foil back.",
+     "say": "Is the uncovered half of the sill cloth paler than the covered half?",
+     "kid": "Lift the foil a little. Compare the two halves.",
+     "adult": false,
+     "wait": "Leave the cloths until tomorrow"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Take off the foil from both cloths. Compare the covered and uncovered halves. Compare the sill cloth with the cupboard cloth.",
+     "say": "Which half faded, and which cloth faded most?",
+     "kid": "Take off the foil. Compare all four halves.",
+     "adult": false,
+     "parent": "Expect the uncovered half on the sill to be paler, and the cupboard cloth to stay yellow on both halves. Results depend on the sunshine, so this is an optional extra. Dispose of the cloth when finished.",
+     "ask": [
+      {
+       "q": "Why does the cupboard cloth stay the same?",
+       "good": [
+        "No light reaches it, so nothing starts the reaction.",
+        "Light is what makes the turmeric change."
+       ]
+      }
+     ],
+     "think": "Photons carry energy that heat does not carry to just one molecule. What would you test next?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Over the Hill: a dice game with 12 condition cards",
+   "mins": 25,
+   "players": "alone, with a parent, or with friends (1 to 4 players)",
+   "context": "In this dice game you are a molecule that must get over an energy hill. Each round you pick a helper token, then a condition card shows how warm it is, and a dice roll decides if you cross.",
+   "setup": [
+    {
+     "art": "A pile of 12 condition cards face down, a die, and three helper tokens in front of each player.",
+     "caption": "1. Cut out the 12 cards and the helper tokens. Shuffle the cards face down. Each player has a No helper, a Catalyst and an Enzyme token."
+    },
+    {
+     "art": "Players each holding one helper token face down and a condition card turned over in the middle.",
+     "caption": "2. Everyone picks a helper token in secret. Then turn the top condition card over."
+    },
+    {
+     "art": "Players rolling a die and writing a point on a score sheet.",
+     "caption": "3. Each player rolls the die and adds the card's number. Score a point if you reach your hill."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 condition cards",
+     "items": [
+      {
+       "f": "Condition card 1. Fridge shelf. Add -2 to every roll. The enzyme token works slowly: hill 5.",
+       "b": "The cold slows the particles, so fewer reach the hill, and the enzyme works slowly."
+      },
+      {
+       "f": "Condition card 2. Fridge shelf. Add -2 to every roll. The enzyme token works slowly: hill 5.",
+       "b": "The cold slows the particles, so fewer reach the hill, and the enzyme works slowly."
+      },
+      {
+       "f": "Condition card 3. Cool winter morning. Add -1 to every roll. The enzyme token works a little slowly: hill 4.",
+       "b": "A little cooler, so slightly fewer particles reach the hill."
+      },
+      {
+       "f": "Condition card 4. Cool winter morning. Add -1 to every roll. The enzyme token works a little slowly: hill 4.",
+       "b": "A little cooler, so slightly fewer particles reach the hill."
+      },
+      {
+       "f": "Condition card 5. Kitchen counter. Add 0 to every roll. The enzyme token works well: hill 3.",
+       "b": "An ordinary room, where the enzyme works well."
+      },
+      {
+       "f": "Condition card 6. Kitchen counter. Add 0 to every roll. The enzyme token works well: hill 3.",
+       "b": "An ordinary room, where the enzyme works well."
+      },
+      {
+       "f": "Condition card 7. Kitchen counter. Add 0 to every roll. The enzyme token works well: hill 3.",
+       "b": "An ordinary room, where the enzyme works well."
+      },
+      {
+       "f": "Condition card 8. Warm wrap. Add +1 to every roll. The enzyme token works best: hill 3.",
+       "b": "Warm, close to 40 degrees, where the enzyme works best."
+      },
+      {
+       "f": "Condition card 9. Warm wrap. Add +1 to every roll. The enzyme token works best: hill 3.",
+       "b": "Warm, close to 40 degrees, where the enzyme works best."
+      },
+      {
+       "f": "Condition card 10. Warm wrap. Add +1 to every roll. The enzyme token works best: hill 3.",
+       "b": "Warm, close to 40 degrees, where the enzyme works best."
+      },
+      {
+       "f": "Condition card 11. Too hot for helpers. Add +2 to every roll, but the enzyme token is denatured and stops: hill 7.",
+       "b": "Past the best temperature the enzyme comes apart and stops, though the particles are faster."
+      },
+      {
+       "f": "Condition card 12. Too hot for helpers. Add +2 to every roll, but the enzyme token is denatured and stops: hill 7.",
+       "b": "Past the best temperature the enzyme comes apart and stops, though the particles are faster."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "3 helper tokens for each player",
+     "items": [
+      "No helper. Hill 6, in every condition.",
+      "Catalyst. Hill 4, in every condition. Never used up.",
+      "Enzyme. Hill 3 on the counter or warm wrap, 4 on a cool morning, 5 in the fridge, 7 when it is too hot."
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "Score sheet with 12 rounds",
+     "items": [
+      "Round 1 to Round 12: one row each. Columns: the helper you chose, the roll plus the card's number, and a point if you reached the hill.",
+      "Total at the bottom."
+     ]
+    }
+   ],
+   "rules": [
+    "There are 12 rounds, one for each condition card. All players play every round at the same time.",
+    "Each player keeps all three helper tokens for the whole game. A catalyst is never used up, so you can use it again in every round.",
+    "In each round, everyone secretly picks one helper token and puts it face down. Then the top condition card is turned over and read aloud.",
+    "Everyone turns their token over. Each player rolls the die once, then adds the number on the card, which may be negative, to the roll. This total is the collision energy.",
+    "A player scores 1 point if the collision energy reaches or beats the hill of their helper token under the card's condition. The hill is the number on the helper token or the number on the card for an enzyme.",
+    "After round 12 add up the points. The most points wins and a tie is shared. A player alone aims at 7 points. Always choosing the catalyst scores about 6, so 7 beats it.",
+    "If you have no die, write the numbers 1 to 6 on six paper slips, draw one, and put it back after each roll.",
+    "Tokens and cards are small. Keep them away from children under 5."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and the helper tokens. Make 3 tokens for each player. Shuffle the cards and put them face down. Draw a score sheet with 12 rows.",
+     "say": "Which helper do you think is best? Does it depend on how warm it is?",
+     "kid": "Cut out the cards and tokens. Shuffle the cards.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the pieces in an envelope. Dice and tokens are small, so keep them from children under 5."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play 12 rounds. In each round, choose a token in secret and turn over a condition card. Roll the die and add the card's number. Write a point if you beat the hill.",
+     "say": "Which token will you pick before the card is turned? Why?",
+     "kid": "Pick a token. Turn the card. Roll. Add. Score.",
+     "adult": false,
+     "parent": "Players may count the cards already shown to guess what is left. The deck holds 2 fridge, 2 cool, 3 counter, 3 warm wrap and 2 too hot.",
+     "ask": [
+      {
+       "q": "Why does the enzyme do so well on a warm day and so badly when it is too hot?",
+       "good": [
+        "The enzyme's shape comes apart when it is too hot.",
+        "It works fastest at its own best temperature."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Say which token scored best for you and which condition was hardest.",
+     "say": "Which token never lost its power? Which one did?",
+     "kid": "Add the points. Say which token worked best.",
+     "adult": false,
+     "parent": "The catalyst works in all conditions. The enzyme is best in the warm and fails when it is too hot, as real enzymes do.",
+     "think": "A catalyst is not used up. Is that why one token kept working in every round?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Make a winter curd box with no electricity",
+   "mins": 30,
+   "context": "This is a design problem. In a cool winter, curd sets slowly or not at all. You use what you know about heat and bacteria to keep a katori of milk warm enough for hours with things from home.",
+   "problem": "Keep a katori of lukewarm milk with starter at a pleasantly warm heat for 6 hours on a cool day, so that it sets by evening. Use no electricity and no flame. There is more than one good answer.",
+   "constraints": [
+    "Use only things from home. No electric heater, no flame and no hot water that a child must carry.",
+    "A grown-up warms the milk to lukewarm and may fill a bottle with warm tap water. A child never handles hot water.",
+    "Each design holds one katori of the same milk and the same amount of starter.",
+    "Keep a plain katori on the counter as the control. Check each at 3 and 6 hours by tilting gently."
+   ],
+   "materials": [
+    {
+     "item": "4 small steel katoris with lids or plates",
+     "qty": 4
+    },
+    {
+     "item": "400 ml of packet milk and 2 teaspoons of fresh curd",
+     "qty": 1,
+     "buy": "b-milk"
+    },
+    {
+     "item": "towels and a woollen scarf or shawl",
+     "qty": 2
+    },
+    {
+     "item": "a steel dabba or casserole with a lid, a thermos flask or a cooler box",
+     "qty": 1
+    },
+    {
+     "item": "a plastic bottle of warm tap water, for a grown-up to fill",
+     "qty": 1
+    },
+    {
+     "item": "labels and a pen",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Three designs side by side: a katori in a towel-wrapped dabba, a katori beside a warm-water bottle in a box, and a katori in a woollen shawl, with a plain katori on the counter.",
+     "caption": "1. Build three different designs. Keep a plain katori on the counter as a control."
+    },
+    {
+     "art": "A hand tilting a katori of set curd at the 6-hour check with a score card beside it.",
+     "caption": "2. At 3 and 6 hours, tilt each katori gently and score it from 0 to 3."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "A grown-up warms the milk to lukewarm and you pour 100 millilitres into each of four katoris. Stir half a teaspoon of curd into each. Think of three ways to hold in heat and list them. Keep the fourth katori as the control.",
+     "say": "How could you stop the katori from losing its heat to the cool air?",
+     "kid": "A grown-up warms the milk. Stir in the curd. Plan three ways to keep it warm.",
+     "adult": true,
+     "parent": "Heat escapes through every side of the katori. Wool, towels and air gaps slow it. A bottle of warm tap water, with a grown-up filling it, adds heat. Use a lid on the dabba."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Build your three designs. For example, wrap one katori in towels inside a closed dabba. Stand one beside a bottle of warm tap water in a box and cover them with a shawl. Wrap one in a woollen shawl alone. Label each. Keep the control on the counter.",
+     "say": "Which design do you think will keep the heat best? Why?",
+     "kid": "Build three designs. Label them. Keep the control.",
+     "adult": false,
+     "parent": "The warm water bottle must be sealed and may be refilled by a grown-up after 3 hours. Do not use boiling water. Keep the designs away from small children."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Check at 3 hours and at 6 hours. Tilt each katori gently and give a score from 0 to 3. Write down which design set first and which did not.",
+     "say": "Which design set the milk best? What was it doing to the heat?",
+     "kid": "Tilt each katori at 3 and at 6 hours. Score each.",
+     "adult": false,
+     "parent": "If no katori has set by 6 hours, check again the next morning. Results depend on the weather. Pour away any milk that smells bad. Do not taste the control.",
+     "think": "Would the same design work in summer? What might go wrong if it were too warm?",
+     "wait": "Leave the katoris for 3 hours and then 3 more hours"
+    }
+   ],
+   "general": [
+    "Wrap a katori in towels inside a closed steel dabba, so that the heat of the milk stays in.",
+    "Stand the katori next to a sealed bottle of warm tap water in a box and cover both with a shawl.",
+    "Put the katori in a thermos flask or a cooler box that was warmed with warm tap water first."
+   ],
+   "creative": [
+    "Put the katori in a pot of dry rice or dal, so that the grains hold the heat around it like a quilt.",
+    "Stand the katori on a folded woollen scarf in a closed box that sits on a sunny sill, so the sun adds a little heat.",
+    "Make the box smaller so that there is less air to warm, and compare it with a large box."
+   ],
+   "your_turn": "Design a box for a different use, such as keeping idli batter rising in a cold room. What did you change? Do you think any box could keep a steady heat for a whole night?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Collisions, hills and helpers (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can explain why reactions need collisions, what the energy hill is and what a catalyst and an enzyme do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why does powdered jaggery dissolve faster than a lump?",
+     "opts": [
+      "Powder is hotter than a lump",
+      "More of its surface is hit by water particles",
+      "A lump has less sugar",
+      "Powder weighs more"
+     ],
+     "a": 1,
+     "why": "More surface means more collisions in each second. Each collision gives a chance to react.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A collision that leads to a reaction is called a ____ collision.",
+     "a": [
+      "successful"
+     ],
+     "why": "Most collisions do nothing. A successful one has enough energy and the right parts facing each other.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A reaction that gives out energy overall always starts by itself.",
+     "a": false,
+     "why": "False. A newspaper in air could burn and does not, because a first push of energy is needed to get over the hill.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by whether its hill is low or high at room temperature.",
+     "cats": [
+      "Low hill, fast",
+      "High hill, slow"
+     ],
+     "items": [
+      [
+       "a soda tablet fizzing in water",
+       "Low hill, fast"
+      ],
+      [
+       "starch turning to sugar in plain water",
+       "High hill, slow"
+      ],
+      [
+       "starch turning to sugar with amylase",
+       "Low hill, fast"
+      ],
+      [
+       "newspaper in a cupboard catching fire",
+       "High hill, slow"
+      ],
+      [
+       "diamond turning into graphite",
+       "High hill, slow"
+      ]
+     ],
+     "a": "as given",
+     "why": "A low hill means many collisions get over it. An enzyme lowers the hill, so the same change becomes fast.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each catalyst to what it does.",
+     "pairs": [
+      [
+       "A block in an autorickshaw's exhaust",
+       "turns poisonous gases into less harmful ones"
+      ],
+      [
+       "Amylase in saliva",
+       "cuts starch into sugar"
+      ],
+      [
+       "Papain in raw papaya",
+       "cuts proteins, so meat turns tender"
+      ],
+      [
+       "Luciferase in a firefly",
+       "makes light with almost no heat"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a catalyst that makes one reaction go faster and is not used up.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from slowest to fastest.",
+     "a": [
+      "Iron rusting",
+      "Curd setting",
+      "A soda tablet fizzing away",
+      "One bond breaking"
+     ],
+     "why": "Rusting takes years, curd takes hours, a fizz takes a minute and a bond breaks in femtoseconds.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why a catalyst can be used again and again.",
+     "lines": 3,
+     "a": "A catalyst gives the molecules a lower path, and the products leave it. The catalyst is unchanged at the end, so it can help the next molecules.",
+     "why": "A strong answer says that the catalyst is not used up and that it is free to help again.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What is the best temperature for the enzymes in your body?",
+     "opts": [
+      "About 4 degrees Celsius",
+      "About 100 degrees Celsius",
+      "About 0 degrees Celsius",
+      "About 37 degrees Celsius"
+     ],
+     "a": 3,
+     "why": "Body enzymes work fastest near body temperature. Much more heat comes apart their folded shape.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A catalyst changes how much product you finally get.",
+     "a": false,
+     "why": "False. A catalyst only changes how soon the reaction gets to its end. The end mixture is the same.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw an energy hill. Label the start, the products and the activation energy. Add a lower path for a catalyst.",
+     "a": "A line that rises from a high start to a peak and then falls to a lower end. The height from the start to the peak is the activation energy. A lower peak is drawn for the catalyst's path.",
+     "why": "The activation energy is the climb to the top. A catalyst lowers the peak, and the start and end stay the same.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A reaction takes 2 hours at 20 degrees. Each 10 degrees of warmth doubles its speed. How many hours at 40 degrees?",
+     "a": "0.5",
+     "why": "From 20 to 40 degrees is two rises of 10, so the speed is doubled twice, which is 4 times. 2 hours ÷ 4 = half an hour.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is a pickle jar resting, or busy?",
+     "views": [
+      {
+       "who": "A cook who says the pickle is resting",
+       "says": "Nothing is cooked and nothing grows, so it waits quietly."
+      },
+      {
+       "who": "A chemist",
+       "says": "Inside the jar the molecules collide billions of times a second, and only a few get over the hill, so it is full of activity."
+      }
+     ],
+     "ask": "What would you look for to decide which is better?",
+     "a": "Answers vary. A strong answer says that both describe the same jar. The cook describes what is seen, and the chemist describes what is happening below sight.",
+     "why": "Both are true at different scales. A still jar can be busy with collisions that rarely succeed.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A leaf is kept in a dark cupboard for a week. Why does the plant grow pale and thin?",
+     "opts": [
+      "No photons arrive to drive photosynthesis",
+      "The cupboard is too cold for sugar",
+      "The plant gets too much water",
+      "Chlorophyll is poisonous in the dark"
+     ],
+     "a": 0,
+     "why": "Making sugar from carbon dioxide and water goes uphill and needs the energy of light.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Amylase, lactase, papain, aspirin.",
+     "a": "Aspirin, because it is a medicine that blocks an enzyme. The other three are enzymes.",
+     "why": "Enzymes speed up reactions. Aspirin slows one down by blocking the pocket.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A femtosecond is one millionth of a ____ of a second.",
+     "a": [
+      "billionth"
+     ],
+     "why": "One millionth of one billionth of a second is a femtosecond.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Enzymes, light and seeing (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can explain how enzymes work, why they have a best temperature and how light starts reactions.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why can amylase cut starch but not the proteins in a dal?",
+     "opts": [
+      "Its pocket has the shape of starch and nothing else",
+      "Amylase is too hot for proteins",
+      "Proteins have no bonds",
+      "Amylase only works in the fridge"
+     ],
+     "a": 0,
+     "why": "An enzyme works by shape. Only the molecule that fits the pocket is changed.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "An enzyme works faster and faster as the temperature rises, without any limit.",
+     "a": false,
+     "why": "False. Past the best temperature the enzyme's folded shape comes apart and it stops working.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The loss of an enzyme's folded shape by too much heat is called ____.",
+     "a": [
+      "denaturing",
+      "denature"
+     ],
+     "why": "Weak holds keep an enzyme's shape, and too much heat shakes them apart.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Many adults make little lactase. Why can curd be easier for them than milk?",
+     "opts": [
+      "Curd has no sugar at all",
+      "Curd is colder than milk",
+      "Bacteria in curd have already used some of the milk sugar",
+      "Curd has extra lactase made by the child"
+     ],
+     "a": 2,
+     "why": "The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by what starts the change.",
+     "cats": [
+      "Light",
+      "Heat"
+     ],
+     "items": [
+      [
+       "photosynthesis in a leaf",
+       "Light"
+      ],
+      [
+       "curd setting on a warm counter",
+       "Heat"
+      ],
+      [
+       "a turmeric stain fading on a sunny sill",
+       "Light"
+      ],
+      [
+       "idli batter rising in a warm kitchen",
+       "Heat"
+      ],
+      [
+       "your eye seeing a lamp",
+       "Light"
+      ]
+     ],
+     "a": "as given",
+     "why": "Light gives a packet of energy to one molecule. Heat raises how fast all the particles move.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each light-driven reaction to its result.",
+     "pairs": [
+      [
+       "Photosynthesis",
+       "sugar and oxygen from carbon dioxide and water"
+      ],
+      [
+       "Seeing",
+       "retinal changes shape and starts a signal"
+      ],
+      [
+       "Sunlight on skin",
+       "vitamin D is made"
+      ],
+      [
+       "Light on old film",
+       "dark silver grains form"
+      ]
+     ],
+     "a": "as given",
+     "why": "In each case, a photon is absorbed by one molecule and starts a change.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of an enzyme at work in order.",
+     "a": [
+      "The substrate enters the pocket",
+      "Weak holds strain the substrate's bonds",
+      "The bonds change into new molecules",
+      "The new molecules no longer fit and drift away",
+      "The pocket is empty and ready again"
+     ],
+     "why": "The enzyme holds the substrate in the shape of the hilltop, so less extra energy is needed.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "After you walk from bright sunlight into a dark room you see little for some minutes. Why?",
+     "lines": 3,
+     "a": "Much of the retinal in your eye was straightened by the bright light. Enzymes must bend it back before the cells can sense light again, and that takes minutes.",
+     "why": "A strong answer says that the retinal changes shape, and that bending it back is slow.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Most human enzymes stop at about 70 degrees Celsius. Why do bacteria in a hot spring still thrive?",
+     "opts": [
+      "They have no enzymes",
+      "Their enzymes are built to work best near 70 degrees",
+      "Hot springs are not hot",
+      "Heat makes enzymes unnecessary"
+     ],
+     "a": 1,
+     "why": "Each kind of enzyme has its own best temperature, set by its folded shape.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph with temperature across and the speed of an enzyme reaction up. Mark the best temperature.",
+     "a": "A line that rises with temperature to a peak and then drops steeply. The peak is marked as the optimum temperature.",
+     "why": "Heat speeds the reaction until the enzyme starts to come apart, so the speed falls after the peak.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "One step in seeing takes 200 femtoseconds. How many such steps fit into 1,000 femtoseconds?",
+     "a": "5",
+     "why": "1,000 ÷ 200 = 5.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Do enzymes use tunnelling to be fast?",
+     "views": [
+      {
+       "who": "Researchers such as those who study heavy hydrogen in enzymes",
+       "says": "Some enzymes slow down far more than the hill picture predicts when a heavier hydrogen is used, so tunnelling must help."
+      },
+      {
+       "who": "Researchers such as those who model enzymes by computer",
+       "says": "Tunnelling happens as much without the enzyme, so it adds nothing to the speed-up."
+      }
+     ],
+     "ask": "What would you want to measure to decide?",
+     "a": "Answers vary. A strong answer proposes a test that compares the same reaction with and without the enzyme.",
+     "why": "Tunnelling is measured. The argument is about what it adds in enzymes.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Light and heat give energy to molecules in the same way.",
+     "a": false,
+     "why": "False. Heat shares energy among all particles, and only a few get enough. Light gives one packet, all at once, to the one molecule that absorbs it.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A bond breaks in about 50 femtoseconds. A flash lasts 5 femtoseconds. What happens?",
+     "opts": [
+      "The bond cannot be seen at all",
+      "The flash is too short to be seen",
+      "The bond breaks more slowly",
+      "The flash is short enough to catch the bond partly broken"
+     ],
+     "a": 3,
+     "why": "A flash shorter than the movement freezes it, as a strobe light freezes a dancer.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Name one thing in the curd test that keeps it fair, and one change that would make it unfair.",
+     "lines": 3,
+     "a": "Fair: the same milk, the same amount and the same starter in each katori. Unfair: giving one katori more starter or starting with hotter milk.",
+     "why": "A strong answer names something kept the same and something that would add a second change.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty claims and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can spot faulty claims about speed and catalysts and say what scientists still disagree about.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says a catalyst gives a reaction more energy. What is wrong?",
+     "opts": [
+      "Catalysts are always hot",
+      "Catalysts are used up first",
+      "Catalysts make new atoms",
+      "A catalyst lowers the hill and adds no energy"
+     ],
+     "a": 3,
+     "why": "A catalyst opens a lower path. The start and the end stay the same.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A catalyst can make a reaction go the other way, to a different end.",
+     "a": false,
+     "why": "False. A catalyst speeds a reaction in both directions equally, so the final mixture is the same.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "One femtosecond is to one second as one second is to about ____ million years.",
+     "a": [
+      "32",
+      "31.7"
+     ],
+     "why": "One second is 10 to the power 15 femtoseconds, and 10 to the power 15 seconds is about 32 million years.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is the best way to find the best temperature for curd?",
+     "opts": [
+      "Test the same milk and starter at many temperatures",
+      "Test only the fridge",
+      "Use more starter in the warm one",
+      "Make one batch very hot"
+     ],
+     "a": 0,
+     "why": "Only the temperature should change, and many values show where the speed is highest.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of length, shortest first.",
+     "a": [
+      "An attosecond",
+      "A femtosecond",
+      "A millionth of a second",
+      "A thousandth of a second"
+     ],
+     "why": "An attosecond is a thousandth of a femtosecond. A femtosecond is much shorter than a millionth of a second.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement as settled or still argued.",
+     "cats": [
+      "Settled",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "Tunnelling is a measured effect",
+       "Settled"
+      ],
+      [
+       "Enzymes use tunnelling to speed reactions",
+       "Still argued"
+      ],
+      [
+       "Amylase fits starch and nothing else",
+       "Settled"
+      ],
+      [
+       "RNA catalysts came before protein enzymes",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "Measured effects are settled. Whether enzymes use them, and how life began, are open questions.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Give one reason scientists still argue about enzymes and tunnelling.",
+     "lines": 3,
+     "a": "Tunnelling happens with or without an enzyme. So it is hard to tell whether the enzyme has been shaped to use it, or whether it adds nothing.",
+     "why": "A strong answer says that both sides agree on the measurement and disagree on what it means.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why is it wrong to say a still jar of pickle is doing nothing?",
+     "lines": 3,
+     "a": "Its molecules move and collide billions of times each second. Almost all the collisions fail, and the few that succeed make the slow changes.",
+     "why": "A strong answer separates what we see from what happens at the scale of molecules.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the two-flash method. Show the first flash starting the reaction and the second flash reading the atoms.",
+     "a": "A timeline with a first flash at zero and a second flash a few femtoseconds later. The gap grows a little in each picture, and the readings are joined like frames.",
+     "why": "The first flash starts all the molecules together. The second reads the atoms' places after a chosen gap.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Which came first, enzymes or DNA?",
+     "views": [
+      {
+       "who": "Researchers such as those who propose an RNA world",
+       "says": "RNA can carry instructions and also act as a catalyst, so one molecule could do both jobs before DNA and proteins."
+      },
+      {
+       "who": "Researchers such as those who propose reactions on clay or at sea-floor vents",
+       "says": "Simple chemical cycles on a surface could have started before any RNA existed."
+      }
+     ],
+     "ask": "What evidence would help to decide?",
+     "a": "Answers vary. A strong answer asks for evidence about early chemistry, such as experiments that make RNA from simple things.",
+     "why": "Nobody knows how chemistry became life. Each idea explains part of the puzzle.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "One frame of a 240 frames-per-second video lasts how many milliseconds? Round to 1 decimal place.",
+     "a": "4.2",
+     "why": "1,000 milliseconds ÷ 240 = 4.17, which rounds to 4.2.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Penicillin blocks an enzyme that bacteria need to build their cell walls. What do we call penicillin in this role?",
+     "opts": [
+      "A catalyst",
+      "A substrate",
+      "An inhibitor",
+      "A photon"
+     ],
+     "a": 2,
+     "why": "An inhibitor sits in or near an enzyme's pocket so that the enzyme cannot work.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Because curd sets faster when warm, hotter milk always makes curd faster.",
+     "a": false,
+     "why": "False. Too much heat kills the bacteria and denatures their enzymes, so the milk does not set.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A jar of hydrogen and oxygen sits for years without reacting. A spark makes them explode. What did the spark do?",
+     "opts": [
+      "It added new atoms",
+      "It gave the first push over the energy hill",
+      "It lowered the hill for ever",
+      "It removed the oxygen"
+     ],
+     "a": 1,
+     "why": "The spark gave a few molecules enough energy. Their reaction gave out heat that pushed more molecules over.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Photosynthesis, seeing, a fading curtain, rusting in the dark.",
+     "a": "Rusting in the dark, because it is not driven by light. The other three start with absorbed photons.",
+     "why": "Light-driven reactions begin when a molecule absorbs a photon.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Two molecules collide gently with the wrong ends together. What happens?",
+   "opts": [
+    "They react slowly",
+    "They join into one",
+    "They bounce apart unchanged",
+    "They both break up"
+   ],
+   "a": 2,
+   "why": "A collision must be hard enough and with the right parts facing. A gentle, wrong-way hit leaves both unchanged.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Hydrogen and oxygen sit together in a jar at room temperature for years. Why do they not react?",
+   "opts": [
+    "There are no collisions",
+    "Almost no collision is hard enough",
+    "The jar is too cold to hold gas",
+    "They do not like each other"
+   ],
+   "a": 1,
+   "why": "Particles collide all the time. Only collisions with enough energy get over the hill.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A reaction gives out energy overall, and yet it does not start by itself. Why?",
+   "opts": [
+    "Energy cannot be given out",
+    "Products always hold more energy",
+    "The reaction is broken",
+    "A hill of activation energy stands in the way"
+   ],
+   "a": 3,
+   "why": "The old bonds must be loosened first, and that costs energy. Like a ball behind a ridge, the reaction waits for a push.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Warming milk from 10 to 20 degrees Celsius can double a reaction's speed. Why does a small rise matter so much?",
+   "opts": [
+    "Many more molecules have enough energy to cross the hill",
+    "Every molecule doubles its speed",
+    "The hill is lowered",
+    "The molecules grow larger"
+   ],
+   "a": 0,
+   "why": "The average speed rises only a little, but the number of very fast molecules rises a great deal.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A catalyst has helped a reaction. What is true at the end?",
+   "opts": [
+    "The catalyst is used up",
+    "The catalyst is part of the product",
+    "The catalyst is unchanged and can be used again",
+    "The catalyst has become a different substance"
+   ],
+   "a": 2,
+   "why": "A catalyst is a lower path over the hill, and the molecules leave it when they have reacted.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Does a catalyst change how much product you finally get?",
+   "opts": [
+    "Yes, it makes more",
+    "No, it only gets there sooner",
+    "Yes, it makes less",
+    "Yes, it makes a new substance"
+   ],
+   "a": 1,
+   "why": "A catalyst speeds both directions equally. The end mixture is the same.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Curd starter is stirred into milk in a fridge, and nothing happens for a day. Why?",
+   "opts": [
+    "The bacteria are dead",
+    "Milk never sets in a fridge",
+    "Cold makes the milk too thick",
+    "The cold slows the bacteria and their enzymes almost to a stop"
+   ],
+   "a": 3,
+   "why": "The bacteria are still alive. Few molecules have enough energy at 5 degrees to cross the hill.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cook pours curd starter into very hot milk and no curd forms. Why?",
+   "opts": [
+    "Too much heat kills the bacteria and comes apart their enzymes",
+    "Hot milk has no sugar",
+    "Hot milk is too thin",
+    "The starter melts"
+   ],
+   "a": 0,
+   "why": "An enzyme has a best temperature. Past it, the folded shape is lost and the enzyme stops.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can amylase cut starch but not fats?",
+   "opts": [
+    "It is too small for fats",
+    "Fats have no bonds",
+    "Its pocket fits starch and not fats",
+    "Amylase only works in the dark"
+   ],
+   "a": 2,
+   "why": "An enzyme works by shape, so each enzyme speeds only one reaction.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A curtain in a sunny window fades faster than one in a shaded room. Why?",
+   "opts": [
+    "Sunlight is heat only",
+    "Photons in sunlight start changes in the dye",
+    "The curtain is lighter in the sun",
+    "Shade makes cloth stronger"
+   ],
+   "a": 1,
+   "why": "Light arrives in packets, and one packet gives its energy to one molecule, even in a cool room.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A leaf looks green. What does that tell us?",
+   "opts": [
+    "Chlorophyll absorbs green most",
+    "Leaves make green light",
+    "Leaves have no use for light",
+    "Chlorophyll absorbs red and blue light and reflects green"
+   ],
+   "a": 3,
+   "why": "The colours that are absorbed do the work. The green is bounced back to our eyes.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "How long is a femtosecond compared with one second?",
+   "opts": [
+    "A femtosecond is to a second as a second is to about 32 million years",
+    "A thousandth of a second",
+    "A millionth of a second",
+    "A tenth of a second"
+   ],
+   "a": 0,
+   "why": "A femtosecond is a millionth of a billionth of a second, so very short that a second looks like millions of years beside it.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "In the two-flash method of filming a reaction, what does the second flash do?",
+   "opts": [
+    "It starts the reaction",
+    "It stops the reaction",
+    "It takes a reading of where the atoms are",
+    "It cools the molecules"
+   ],
+   "a": 2,
+   "why": "The first flash starts the reaction in all the molecules together. The second reads where the atoms are after a chosen gap.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists agree that tunnelling is real. What are they still arguing about?",
+   "opts": [
+    "Whether electrons exist",
+    "Whether enzymes use it to help reactions along",
+    "Whether hills are real",
+    "Whether enzymes are proteins"
+   ],
+   "a": 1,
+   "why": "Tunnelling is measured. The open question is what it adds in enzymes.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A family tests curd in four places. One katori has no starter. Why?",
+   "opts": [
+    "It is the best katori",
+    "It saves milk",
+    "It makes the other three set faster",
+    "It shows that the starter's bacteria are what make the curd"
+   ],
+   "a": 3,
+   "why": "A control shows what happens when only one thing is left out.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "In the curd test, the fridge katori stays liquid and the warm one sets. Which conclusion is fair?",
+   "opts": [
+    "Warm is much faster than cold, but the best temperature is not yet known",
+    "The fridge kills the bacteria",
+    "40 degrees is the best temperature",
+    "Curd needs no starter"
+   ],
+   "a": 0,
+   "why": "The test compares two places. It cannot find a best temperature without more temperatures.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "As a rough rule, many reactions double in speed for each rise of 10 degrees Celsius. How many times slower is a reaction in a fridge at 5 degrees than on a counter at 30 degrees?",
+   "answer": "About 5.7 times slower.",
+   "explain": "The rise from 5 to 30 degrees is 25 degrees, which is 2.5 steps of 10. The speed is multiplied by 2 for each step, so 2 × 2 × 1.41 is about 5.7. The fridge reaction is about 5.7 times slower. The rule is only rough, and curd bacteria have a best temperature.",
+   "math_unit": "math.number-sense.powers-and-patterns.L5",
+   "how": "e1",
+   "context": "This problem uses a rough doubling rule to compare a fridge with a warm counter.",
+   "why_maths": "Doubling again and again is a pattern that grows very fast, so a small change in heat can make a large change in speed."
+  },
+  {
+   "problem": "One femtosecond is 10 to the power minus 15 of a second. How many years are there in 10 to the power 15 seconds? Use 1 year as about 31.6 million seconds.",
+   "answer": "About 32 million years.",
+   "explain": "10 to the power 15 is a thousand million million. Divide by 31.6 million seconds in a year: 1,000,000,000,000,000 ÷ 31,600,000 = about 31.6 million years, which rounds to 32 million.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem compares a femtosecond with a second by turning seconds into years.",
+   "why_maths": "A comparison with years makes a very small number into something we can feel."
+  },
+  {
+   "problem": "Light travels 299,792,458 metres each second. How far does it travel in one femtosecond, in millionths of a metre?",
+   "answer": "About 0.3 millionths of a metre, which is less than the width of most bacteria.",
+   "explain": "299,792,458 × 0.000000000000001 = 0.0000002998 metres. That is about 0.3 millionths of a metre, or 0.0003 millimetres.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem works out how far light goes in one femtosecond.",
+   "why_maths": "Multiplying a speed by a very short time gives a distance, and place value keeps the decimal in the right place."
+  },
+  {
+   "problem": "A phone films at 240 frames each second. How long does one frame last, in milliseconds? How many times longer is that than a bond breaking in 50 femtoseconds?",
+   "answer": "About 4.2 milliseconds. About 83 billion times longer.",
+   "explain": "1 second ÷ 240 = 0.00417 second, which is 4.17 milliseconds. 4.17 thousandths of a second ÷ 50 millionths of a billionth of a second = about 83,000,000,000.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "a2",
+   "context": "This problem compares a phone camera's frame with the time a bond takes to break.",
+   "why_maths": "A ratio shows how far a camera is from catching a fast change, and why the flash must be shorter than the change."
+  },
+  {
+   "problem": "A molecule is hit 5 billion times each second, and suppose only one hit in every hundred billion works. How many successful hits happen each second, and how long is the wait for one?",
+   "answer": "0.05 a second, so one every 20 seconds.",
+   "explain": "5,000,000,000 ÷ 100,000,000,000 = 0.05. The wait for one is 1 ÷ 0.05 = 20 seconds.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem shows how a slow reaction can be a long queue of very fast events.",
+   "why_maths": "Dividing a large number of collisions by a still larger number of failures shows why even small chances take time to come up."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a pot of curd set last night on the counter and one kept in the fridge. Notice that the counter one is firm and the fridge one is still liquid or thin. Compare the smell.",
+   "art": "Two katoris, one with firm curd and one with milk, on a counter and a fridge shelf."
+  },
+  {
+   "text": "On a hot day, notice that idli or dosa batter rises faster than on a cool day. Look at the bubbles on top and the height of the batter.",
+   "art": "A steel vessel of idli batter with bubbles and a mark showing how far it has risen."
+  },
+  {
+   "text": "Look at a mango pickle jar with oil on top. Notice the layer of oil and the salt. Ask what each one is slowing down.",
+   "art": "A ceramic jar of mango pickle with a clear layer of oil on top."
+  },
+  {
+   "text": "Chew a piece of plain rice or roti for a full minute. Notice how the taste changes. Then try a plain biscuit and see if it changes the same way.",
+   "art": "A child chewing a piece of plain roti with a thoughtful look."
+  },
+  {
+   "text": "Look at a curtain or a poster that has hung near a sunny window. Notice that the side facing the window is paler than the side facing the room.",
+   "art": "A curtain whose edge near the window is paler than the folded part."
+  },
+  {
+   "text": "Look at the medicine bottles in your home. Find which are brown or dark. Notice that light-sensitive medicines are in dark bottles.",
+   "art": "A shelf of small brown medicine bottles in a row."
+  },
+  {
+   "text": "Look at a papaya or a pineapple being cut. Notice the tingle on your tongue if you eat a lot of fresh pineapple. That is an enzyme at work.",
+   "art": "A slice of fresh pineapple with a child touching her tongue."
+  },
+  {
+   "text": "Look at an autorickshaw or car's exhaust pipe at a service centre, and ask about the catalytic converter, a block inside the pipe.",
+   "art": "A mechanic pointing at the silver catalytic converter block under a car."
+  }
+ ],
+ "applications": [
+  "Curd, idli batter and dosa batter depend on bacteria and yeast whose enzymes work fastest in warm kitchens. Cooks in cold places, such as Shimla in winter, wrap the vessel in a shawl or leave it near a warm place.",
+  "Fridges slow the enzymes of the microbes that spoil food. A mango pickle uses salt, sourness and oil instead.",
+  "A mechanic at a service centre can point to the catalytic converter in a new vehicle's exhaust. Inside, a coated honeycomb cleans the gases as they pass.",
+  "Raw papaya paste is rubbed on meat to make it tender, because papain cuts proteins. Fresh pineapple holds a similar enzyme.",
+  "Medicines are kept in brown bottles because dark glass blocks the high-energy light that would break the medicine down.",
+  "Medicines such as aspirin and penicillin work by blocking one enzyme, so that pain signals are made less or bacteria cannot build their walls.",
+  "Laboratories copy small pieces of DNA with an enzyme from hot-spring bacteria that works at about 70 degrees Celsius, as used in some tests for infections."
+ ],
+ "ask_kids": [
+  "Your family sets curd at night. What would you do differently in winter, and why?",
+  "Why do you think a still jar of pickle can be busy inside?",
+  "What do you think a camera would need to film something that happens in a billionth of a second?",
+  "Where in your own body do you think enzymes are working right now?"
+ ],
+ "jokes": [
+  {
+   "j": "How is a pickle jar like a calm swan?",
+   "a": "It looks still on top, and billions of collisions are paddling underneath."
+  },
+  {
+   "j": "What do you call a spoon of curd that is happy to help and never gets used up?",
+   "a": "A very good catalyst."
+  },
+  {
+   "j": "What is the slowest race in the kitchen?",
+   "a": "Curd in a fridge."
+  },
+  {
+   "j": "Why did the scientist not use a phone camera to film a bond breaking?",
+   "a": "A phone frame is about 83 billion times too slow."
+  },
+  {
+   "j": "What do you get if you chew plain rice for two minutes?",
+   "a": "A sweet surprise and a free enzyme demonstration."
+  },
+  {
+   "j": "What do a catalyst and a good guide have in common?",
+   "a": "They both find a lower pass."
+  },
+  {
+   "j": "What did the chemist say about the curd that stayed liquid in the fridge?",
+   "a": "Not a drop of progress."
+  },
+  {
+   "j": "What do you call a marble that gets over the ridge with no push?",
+   "a": "One that started higher."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.chemistry.L5",
+  "title": "Atoms Change Partners",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "What are enzymes and how do they work?",
+   "channel": "To find (TED-Ed, SciShow Kids or Crash Course Kids)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see an enzyme's pocket fitting its substrate and why temperature matters.",
+   "check": "No video chosen yet. Find one made for children, check the title and the description, and preview it."
+  },
+  {
+   "title": "How do scientists film a chemical reaction?",
+   "channel": "To find (BBC, TED-Ed or Veritasium, short)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how very short flashes of laser light freeze atoms in a reaction.",
+   "check": "No video chosen yet. Choose one that matches the femtosecond idea, with no laser pointers shown for children. Preview it."
+  },
+  {
+   "title": "How curd and idli batter ferment",
+   "channel": "To find (an Indian cooking or science channel)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how warmth changes how fast bacteria turn milk to curd.",
+   "check": "No video chosen yet. Check that it gives accurate temperatures and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-milk",
+   "item": "Packet milk, full-cream and pasteurised",
+   "kind": "food",
+   "why": "For the curd test and the winter box. About ₹30 to ₹40 for 500 ml.",
+   "url": "https://www.amazon.in/s?k=full+cream+milk+packet",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Loose milk that a grown-up has boiled and cooled to lukewarm."
+  },
+  {
+   "id": "b-marbles",
+   "item": "A small bag of marbles",
+   "kind": "material",
+   "why": "For the hill model. About ₹10 to ₹30. A marble is a small part for children under 5.",
+   "url": "https://www.amazon.in/s?k=glass+marbles",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "A small steel ball or a round torch cell."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A ruler with millimetres",
+   "kind": "tool",
+   "why": "For the hill model and the film. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=school+ruler+30+cm",
+   "used_in": [
+    "e2",
+    "a2"
+   ],
+   "plan": "A paper strip marked in centimetres against a school ruler."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape",
+   "kind": "material",
+   "why": "To hold the ramp strips. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "A smear of flour paste or a rubber band."
+  },
+  {
+   "id": "b-dropper",
+   "item": "A plastic dropper",
+   "kind": "tool",
+   "why": "For the falling drop. A medical shop sells one for about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=dropper+pipette+plastic",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "A teaspoon or a straw with a fingertip on top."
+  },
+  {
+   "id": "b-cloth",
+   "item": "White cotton handkerchiefs",
+   "kind": "material",
+   "why": "For the turmeric test. About ₹20 to ₹40 each.",
+   "url": "https://www.amazon.in/s?k=white+cotton+handkerchief",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Any old white cotton cloth."
+  },
+  {
+   "id": "b-foil",
+   "item": "Kitchen foil",
+   "kind": "material",
+   "why": "To cover half of each cloth. About ₹60 to ₹120 a roll.",
+   "url": "https://www.amazon.in/s?k=kitchen+aluminium+foil+roll",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A strip of thick dark card."
+  },
+  {
+   "id": "b-dice",
+   "item": "A die",
+   "kind": "game",
+   "why": "For Over the Hill. About ₹10 to ₹30. Any game's die works.",
+   "url": "https://www.amazon.in/s?k=ludo+dice",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Six paper slips numbered 1 to 6 in a bowl."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game and the score sheet",
+   "kind": "service",
+   "why": "Print the cards and the score sheet at a stationery or photocopy shop. About ₹5 to ₹20.",
+   "url": "https://www.amazon.in/s?k=printout+shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand on paper squares."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What must happen before two particles can react?",
+   "a": "They must collide, hard enough and with the right parts facing."
+  },
+  {
+   "q": "What is activation energy?",
+   "a": "The smallest energy that colliding particles need for a reaction."
+  },
+  {
+   "q": "What does a catalyst do to the hill?",
+   "a": "It gives a lower path over it, and is not used up."
+  },
+  {
+   "q": "What is an enzyme?",
+   "a": "A protein made by a living cell that acts as a catalyst for one reaction."
+  },
+  {
+   "q": "Why does curd not set in a fridge?",
+   "a": "The cold slows the bacteria and their enzymes almost to a stop."
+  },
+  {
+   "q": "How long is a femtosecond?",
+   "a": "One millionth of one billionth of a second."
+  }
+ ],
+ "warm": {
+  "words": [
+   "HILLS",
+   "LIGHT",
+   "CURDS",
+   "SLOWS",
+   "PHOTO"
+  ],
+  "quiz": [
+   [
+    "Most collisions between molecules lead to a reaction.",
+    false,
+    "Most collisions fail, because they are too gentle or the wrong way round."
+   ],
+   [
+    "A catalyst is used up as it speeds a reaction.",
+    false,
+    "It comes out of the reaction as it went in, and can help again."
+   ],
+   [
+    "Every enzyme has a temperature at which it works fastest.",
+    true,
+    "Past it, the folded shape comes apart and the enzyme stops."
+   ],
+   [
+    "Light gives its energy to one molecule at a time.",
+    true,
+    "A photon is absorbed by a single molecule."
+   ],
+   [
+    "Curd sets fastest in the fridge.",
+    false,
+    "Cold slows the bacteria. Warm, near 40 degrees, is fastest."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

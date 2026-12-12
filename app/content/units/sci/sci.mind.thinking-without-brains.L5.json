@@ -3,12 +3,12 @@
  "title": "Does thinking need a brain? Single cells, slime moulds, plants and fungi that sense, decide and remember",
  "level": 5,
  "summary": {
-  "text": "A moong sprout has no eyes, no nerves and no brain. Turn the sprout on one side, and within a day the root has bent to grow downwards again. Who sensed the change, and who decided to turn? In this lesson you test that for yourself, and then you meet a bacterium who compares now with a few seconds ago, a slime mould who finds the shortest way through a maze, and plants and fungi who work as networks. Scientists agree on what these beings do, and they argue hard about whether to call it thinking.",
+  "text": "A moong sprout has no eyes, no nerves and no brain. Turn the sprout on one side, and within a day the root has bent to grow downwards again, so who sensed the change and who decided to turn? In this lesson you test that for yourself. Then you meet a bacterium who compares now with a few seconds ago, a slime mould who finds the shortest way through a maze, and plants and fungi who work as networks. Scientists agree on what these beings do, and they argue hard about whether to call it thinking.",
   "art": "A clear plastic box with moong sprouts held against the wall by wet tissue, one root bent in a neat corner towards the floor, and a child's finger pointing at the bend."
  },
  "intro": {
   "hook": "Close your eyes and stand on one leg. Something in you knows which way is down, and corrects you before you fall. Did you think about it? Now ask the same of a root.",
-  "text": "Your body sensed a tilt, weighed it, and moved a muscle, all without a word in your head. That was a small piece of thinking, and most of it happened below your notice. Today you will ask how small a thinker can be. You will turn a sprout and see what the root does. Then you will look at beings made of one single cell, and at beings spread out as threads through soil, and ask what they sense, what they decide and what they remember.",
+  "text": "Your body sensed a tilt, weighed it, and moved a muscle, all without a word in your head. That was a small piece of thinking, and most of it happened below your notice. Today you will ask how small a thinker can be. You will turn a sprout and see what the root does. Then you will look at beings made of one single cell, and at beings spread out as threads through soil. You will ask what they sense, what they decide and what they remember.",
   "art": "A child balancing on one leg with eyes closed, and beside her a sprout lying on one side with a small arrow marked 'down'."
  },
  "outcomes": [
@@ -23,7 +23,7 @@
   {
    "concept": "Thinking has no final definition, so scientists use a working list: sense, weigh, decide, act, remember",
    "status": "idea",
-   "definition": "Cognition is the working word for everything a living being does to take in news about the world, weigh it, choose an action and keep a record for later.",
+   "definition": "Cognition is the working word for what a living being does with news from the world. They take it in, weigh it, choose an action and keep a record for later.",
    "description": "Ask ten scientists what thinking is, and you will get several answers. Science has no final definition of the word. So researchers use a working list instead. Does the being sense something? Do they weigh one signal against another? Do they choose between two actions? Do they act? Do they behave differently next time, which shows a memory? The word for this whole list is cognition. The list is useful because each item can be tested. It leaves one question out on purpose: what it is like, from the inside, to be that being. Thinking is this basic process of sensing, weighing, deciding and remembering, and a brain is one kind of body part that does it. Many scientists keep the word 'thinking' for beings with brains, and their reasons come later in this lesson.",
    "examples": [
     "You pull your hand from a hot steel tumbler before you have a single word in your head. You sensed, decided and acted.",
@@ -135,7 +135,7 @@
    "context": "This card brings single-cell sensing and memory home: the child's own body is full of cells doing it."
   },
   {
-   "concept": "A slime mould is one giant cell who crawls, with no brain and no nerves",
+   "concept": "A slime mould is one giant cell who crawls and senses through a network of tubes, instead of a brain and nerves",
    "status": "defined",
    "definition": "The slime mould Physarum polycephalum is a yellow living being who is neither a plant, an animal nor a fungus. In their crawling stage they are a single cell with many thousands of nuclei.",
    "description": "So far the thinkers were tiny. Now meet one you can see. Physarum polycephalum lives on damp, rotting wood and leaves, where they eat bacteria and bits of fungus. They look like a flat yellow web. The whole web is one cell, and it can grow wider than your hand. Inside, the cell is a net of tubes. Liquid in the tubes flows one way for about a minute, then back the other way. This to-and-fro pumping moves food and signals round the body. It also moves the slime mould, at about 1 centimetre an hour. A nucleus is the part of a cell that holds the DNA. This one cell has thousands of nuclei and no walls between them.",
@@ -332,7 +332,7 @@
   {
    "concept": "How a record can be kept without neurons: four known ways",
    "status": "defined",
-   "definition": "A memory, in the working sense, is any lasting change in a living being that was caused by a past event and alters what the being does later.",
+   "definition": "A memory, in the working sense, is a lasting change in a living being. A past event caused it, and it alters what the being does later.",
    "description": "Bacteria, slime moulds, plants and fungi all keep records. Where? Four ways are known. One is a chemical tag. The bacterium's sensors carry more or fewer small tags, and the count stands for the last few seconds. Two is a gene switch. A gene is a stretch of DNA, and a cell can mark a gene to stay on or off for weeks. Three is the body's own shape. A slime mould's wide tubes and a fungus's thick cords are a record of where food was. Four is a mark left outside, such as a slime trail. Your neurons use the first three as well. A lasting memory in your brain is a change in the shape and strength of the joins between neurons, kept up by gene switches.",
    "examples": [
     "A tree's count of cold days is kept by gene switches, and it is wiped clean when the seeds are made.",
@@ -424,7 +424,7 @@
    "description": "Whatever name we give it, people already use what these beings do. Computer scientists use the slime mould's tube rule and the ants' trail rule to plan delivery routes and data networks. Robot makers build swarms of small, plain robots who follow local rules and still get a shared job done, as bacteria do. Doctors study the signal chemicals of quorum sensing to stop harmful bacteria from acting together. Levin's group and others study the electrical signals between body cells. They hope to learn how to guide the healing of wounds. Farmers and foresters use knowledge of root fungi to help young trees and crops settle in poor soil.",
    "examples": [
     "Nurseries in India add root-fungus powder to the soil of saplings of teak, eucalyptus and fruit trees before planting out.",
-    "In 2020 a team including Michael Levin and the computer scientist Josh Bongard made tiny moving clumps from the skin and heart cells of frog embryos. The cells, with no nerves, moved about and pushed loose bits into piles.",
+    "In 2020 a team including Michael Levin and the computer scientist Josh Bongard made tiny moving clumps from the skin and heart cells of frog embryos. The cells moved about and pushed loose bits into piles.",
     "A delivery company's route software and a slime mould on a plate are solving the same kind of problem."
    ],
    "perspectives": [],
@@ -452,7 +452,7 @@
    "claim": "Plants are conscious and should be studied with the methods used for animal minds.",
    "who": "Researchers such as Monica Gagliano, Paco Calvo and Stefano Mancuso",
    "for": "Plants have electrical signals, many senses and behaviour that changes with experience. Tests borrowed from animal studies have given results that fit learning.",
-   "against": "Lincoln Taiz and co-authors answer that plant signals are slow and local, that no plant structure joins information together as a brain does, and that several key tests have not been repeated by other teams.",
+   "against": "Lincoln Taiz and co-authors answer in three ways. Plant signals are slow and local. No plant structure joins information together as a brain does. Several key tests have not been repeated by other teams.",
    "status": "debated",
    "context": "This is the sharpest present dispute in plant science. It is here because both sides are working scientists using evidence."
   },
@@ -468,7 +468,7 @@
    "claim": "Forest trees feed and warn each other through fungal networks.",
    "who": "Suzanne Simard and many popular books and films",
    "for": "Marked carbon has been followed from one tree to another, and seedlings near old trees sometimes do better.",
-   "against": "The 2023 review by Karst, Jones and Hoeksema found that the amounts moved are small, that the route through the fungus is rarely proved, and that many field tests found no benefit.",
+   "against": "The 2023 review by Karst, Jones and Hoeksema found three things. The amounts moved are small. The route through the fungus is rarely proved. Many field tests found no benefit.",
    "status": "debated",
    "context": "The fungal links are real. How much they matter to the trees is not settled."
   },
@@ -508,7 +508,7 @@
    "hint": "Remember that you cannot look inside another person's experience either. List what you rely on with people."
   },
   {
-   "q": "If plants sense, remember and decide, does that change how a family should eat, farm or cut a tree? Everyone must eat someone.",
+   "q": "If plants sense, remember and decide, does that change how a family should eat, farm or cut a tree, given that everyone must eat someone?",
    "kind": "big",
    "hint": "Jain families, forest communities and farmers have each worked out answers. Compare what each answer protects."
   },
@@ -587,12 +587,12 @@
   "deep_truth": {
    "truth": "In the Turned Sprout Test, the root tip sensed which way was down. The bend came a few millimetres behind the tip, where other cells do the growing. No single cell both sensed and bent. So the turn was made by many cells passing a signal along. A decision can belong to a whole group, with nobody in charge of it.",
    "habit": "We look for 'the decider': the one place, such as a brain or a boss, where a choice is made. That habit makes us think a being with no such place cannot be choosing.",
-   "evidence": "The roots of the turned sprouts bent in a corner behind the tip within a day or two, and the roots of the sprouts left alone did not. The Darwins' cut-tip test shows the sensing is at the tip, and the bending zone is somewhere else."
+   "evidence": "The roots of the turned sprouts bent in a corner behind the tip within a day or two. The roots of the sprouts left alone did not. The Darwins' cut-tip test shows the sensing is at the tip, and the bending zone is somewhere else."
   },
   "three": {
    "who_am_i": "Your choices feel as if one 'you' makes them. Yet no single neuron in your brain decides anything. A choice of yours is made by billions of cells passing signals, like the root's choice with more cells. So 'I decided' is a true report about a whole community of cells.",
    "what_is_life": "Every living being in this lesson senses, weighs and acts to keep going. The bacterium, the slime mould, the root and the fungus all do it. Thinking, in this working sense, looks like part of what being alive is.",
-   "what_is_this_world": "The world is full of deciding that we walk past: in the soil under a footpath, in a pot of curd, in a wet log. A forest floor is a meeting of many kinds of knowing. We are one kind among them, made of the same sort of cells."
+   "what_is_this_world": "The world is full of deciding that we walk past: in the soil under a footpath, in a pot of curd, in a wet log. A forest floor is a meeting of many kinds of knowing. We are one kind among them, made of the same kind of cells."
   },
   "thread": "This lesson began with a root that turned, and it found the same pattern at every size: sense, pass a signal, act, keep a record. The pattern does not depend on neurons, and it does not need a centre. Your own thinking is built from cells who each do a small version of it. Consciousness is the ground from which all of this sensing and choosing arises, in a bacterium as in a child. Most scientists stop before that last step, and their view is given below.",
   "teachings": [
@@ -752,5 +752,2097 @@
    "classification",
    "fair test"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Cognition",
+   "meaning": "The working word for what a living being does to take in news, weigh it, choose an action and keep a record for later.",
+   "example": "A bacterium who swims on towards sugar after comparing it with a few seconds ago is doing cognition in this working sense.",
+   "art": "A small list on a card: sense, weigh, choose, act, remember."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A molecule or a cell that changes when one particular thing touches it and so starts a signal.",
+   "example": "The sensors in a root tip change when starch grains settle to the low side of the cell.",
+   "art": "A tiny key shape fitting a lock shape on a cell's skin."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living part. Some beings are one single cell and some, like you, are made of trillions.",
+   "example": "A bacterium is one cell. A moong sprout is millions of cells.",
+   "art": "A drawing of a round cell with a thin skin and a watery inside."
+  },
+  {
+   "term": "Organism",
+   "meaning": "A living being, whether one cell or many.",
+   "example": "A bacterium, a slime mould and a moong sprout are all organisms.",
+   "art": "A bacterium, a mushroom and a sprout side by side."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A living being made of one very small cell, with no separate nucleus. More than one are bacteria.",
+   "example": "The bacteria in your gut are about two thousandths of a millimetre long.",
+   "art": "A tiny rod-shaped cell with a few thin tails, drawn beside a full stop."
+  },
+  {
+   "term": "Chemotaxis",
+   "meaning": "How a cell moves towards a helpful chemical or away from a harmful one.",
+   "example": "A bacterium swims on while the sugar gets stronger and turns sooner when it gets weaker.",
+   "art": "A wobbly path climbing towards a patch of sugar."
+  },
+  {
+   "term": "Quorum sensing",
+   "meaning": "Bacteria letting out a signal chemical, sensing how much is around, and changing what they do when there is enough.",
+   "example": "Glowing sea bacteria light up only when many of them are crowded together.",
+   "art": "A crowd of small cells with a faint glow around them."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that holds one instruction for a cell. A gene can be switched on or off.",
+   "example": "A cell can keep a gene switched on for weeks after a signal.",
+   "art": "A long thread with one small section lit."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long molecule made by a cell, folded into a shape that does a job such as sensing, building or carrying.",
+   "example": "A sensor on a bacterium's skin is a folded protein.",
+   "art": "A folded ribbon shaped like a tiny tool."
+  },
+  {
+   "term": "Stentor",
+   "meaning": "A trumpet-shaped pond being made of one cell, about half a millimetre long, who lives fixed to plants.",
+   "example": "Stentor bend away from a puff of powder, then tighten, then let go and swim off.",
+   "art": "A blue trumpet-shaped cell fixed to a pond weed."
+  },
+  {
+   "term": "White blood cell",
+   "meaning": "A cell of the body's defence team who moves through blood and tissue and deals with germs.",
+   "example": "A white blood cell called a neutrophil chases a bacterium and turns when the bacterium turns.",
+   "art": "A round cell stretching an arm after a smaller cell."
+  },
+  {
+   "term": "Slime mould",
+   "meaning": "A yellow living being, neither plant, animal nor fungus. In the crawling stage they are one giant cell with many nuclei.",
+   "example": "Physarum polycephalum spreads over a rotting log in the monsoon and crawls about a centimetre an hour.",
+   "art": "A yellow fan-shaped web with thick veins on a dark log."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The part of a cell that holds the cell's DNA. More than one are nuclei.",
+   "example": "A slime mould's single giant cell holds thousands of nuclei.",
+   "art": "A round cell with a darker round centre."
+  },
+  {
+   "term": "Network",
+   "meaning": "A set of places joined by links. A good one is short, quick to cross and still works if one link breaks.",
+   "example": "A railway map joins towns by lines. A slime mould joins oat flakes by tubes.",
+   "art": "Dots joined by lines, some thick and some thin."
+  },
+  {
+   "term": "Habituation",
+   "meaning": "The simplest kind of learning: a being stops answering something that turns out, again and again, to be harmless.",
+   "example": "You stop feeling a watch on your wrist after a few minutes.",
+   "art": "A line of equal puffs of air with the bending shrinking each time."
+  },
+  {
+   "term": "Memory",
+   "meaning": "In the working sense, a lasting change in a living being, caused by a past event, that changes what they do later.",
+   "example": "A slime mould who stays away from their own old trail keeps a memory outside the body.",
+   "art": "A trail of marks on a log with a small arrow turning away."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or a small group of atoms that carries an electric charge.",
+   "example": "Charged ions moving in and out of plant cells make the electrical signals that travel through a leaf.",
+   "art": "A few small circles marked plus and minus passing through a gap in a cell wall."
+  },
+  {
+   "term": "Electrical signal",
+   "meaning": "A wave of ions moving in and out of cells one after another, passing news along a living body.",
+   "example": "A cut on a leaf sends an electrical signal to the next leaf.",
+   "art": "A ripple of small dots moving along a row of cells."
+  },
+  {
+   "term": "Hormone",
+   "meaning": "A chemical made in one part of a living body that travels to another part and changes what that part does.",
+   "example": "A plant hormone called auxin slows growth on the lower side of a sideways root.",
+   "art": "A small arrow carried from a root tip to a bending zone."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull of the Earth on everything near it.",
+   "example": "Gravity tells a root cap which way is down, and pulls the starch grains to the low side of a cell.",
+   "art": "A seed with an arrow pointing to the ground."
+  },
+  {
+   "term": "Root cap",
+   "meaning": "The small cap of cells at the very tip of a root, holding heavy starch grains that settle to the low side.",
+   "example": "In the Turned Sprout Test the root cap senses down and a zone a few millimetres behind does the bending.",
+   "art": "A cut-open root tip with dark grains settled at the bottom of its cells."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being, neither plant nor animal, who feeds by growing a web of fine threads through food such as wood or soil. More than one are fungi.",
+   "example": "A mushroom is only the fruiting part of a fungus. Most of the fungus is hidden underground.",
+   "art": "A mushroom above ground with a web of threads below."
+  },
+  {
+   "term": "Mycelium",
+   "meaning": "The main body of a fungus: a web of fine threads that grows through soil or wood.",
+   "example": "A handful of forest soil can hold kilometres of mycelium.",
+   "art": "A fan of white threads branching and joining."
+  },
+  {
+   "term": "Hypha",
+   "meaning": "One fine thread of a fungus. More than one are hyphae.",
+   "example": "A hypha is thinner than a hair and grows at its tip.",
+   "art": "One thin thread with a branch growing from the side."
+  },
+  {
+   "term": "Mycorrhiza",
+   "meaning": "A partnership between a fungus and a plant root. The fungus passes water and minerals to the plant, and the plant passes sugar to the fungus.",
+   "example": "About nine in ten kinds of land plant have fungus partners on or in their roots.",
+   "art": "A root wrapped in a fine web of threads."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A tiny package that a fungus lets go so that new fungi can start somewhere else.",
+   "example": "A mushroom's job is to make and let go of spores.",
+   "art": "A mushroom cap with dust drifting down from the gills."
+  },
+  {
+   "term": "Neuron",
+   "meaning": "A nerve cell, long and thin, that passes electrical signals very fast. Your brain has about 86 billion.",
+   "example": "A neuron in your leg carries the news of a touch up to your brain.",
+   "art": "A cell with a body, a long tail and branching ends."
+  },
+  {
+   "term": "Basal cognition",
+   "meaning": "Research into sensing, deciding, learning and remembering in beings with no brain, and in single cells and tissues.",
+   "example": "Studying how a slime mould finds food is basal cognition research.",
+   "art": "A tree of life with thinking marked on the thinnest branches too."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "Inner experience, what it is like from the inside to be a being. Science has no final definition of it.",
+   "example": "The hurt of a pinch and the taste of a mango are part of your inner experience.",
+   "art": "A person with a small glowing circle inside the head."
+  },
+  {
+   "term": "Classification",
+   "meaning": "Sorting things into groups by a chosen feature.",
+   "example": "The Tolkappiyam sorts living beings by how many senses they have.",
+   "art": "Cards sorted into piles under labels."
+  },
+  {
+   "term": "Bio-inspired design",
+   "meaning": "Copying a method that living beings use in order to solve a human problem.",
+   "example": "Engineers use the slime mould's tube rule to plan delivery routes.",
+   "art": "A slime mould's web beside a road map."
+  },
+  {
+   "term": "Vaccine",
+   "meaning": "A harmless piece of a germ that is shown to the body so that memory cells learn to deal with the real germ.",
+   "example": "Memory cells keep the lesson of a vaccine for years.",
+   "art": "A small injection beside a row of memory cells."
+  },
+  {
+   "term": "Fair test",
+   "meaning": "A test in which one thing changes, everything else stays the same, and the test is repeated.",
+   "example": "In the Turned Sprout Test only the turn changes between Box A and Box B.",
+   "art": "Two identical boxes, one with a turn arrow."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Run and Tumble: a coin game about how a bacterium finds food",
+   "mins": 20,
+   "players": "alone, with a parent or with friends. 1 to 4 players.",
+   "context": "This is a game on a sugar map. Each player is a bacterium who cannot see the food and can only compare the number on their square with the number they just left. You find out how much the short memory is worth.",
+   "setup": [
+    {
+     "art": "A paper grid of 9 columns and 7 rows with the numbers 1 to 9 written along every row and a small button on each player's start square in column 1.",
+     "caption": "1. Draw the map from the printed rows, or copy the numbers by hand. Put each token on a different square in column 1."
+    },
+    {
+     "art": "Two coins on a plate beside a card that says heads-heads north, heads-tails east, tails-heads south, tails-tails west.",
+     "caption": "2. Keep two coins and the direction card by the map. Coins are small parts, so keep them away from children under 5."
+    },
+    {
+     "art": "A pencil and a score sheet with three rows.",
+     "caption": "3. Write each player's name and the three rounds on the score sheet."
+    }
+   ],
+   "rules": [
+    "The map has 9 columns. Every square in column 1 holds the number 1, every square in column 2 holds the number 2, up to column 9, which holds the number 9. The number is how much sugar is on that square.",
+    "Every player is a bacterium. Everybody starts in column 1, each on a different row if there are several players. A single player uses row 4.",
+    "A bacterium begins by tumbling. Flip both coins and read the direction card. Heads-heads is north, heads-tails is east, tails-heads is south and tails-tails is west. That is your direction.",
+    "On each turn, move one square in your direction. Then compare the number on the square you reached with the number on the square you left.",
+    "If the new number is higher, you run. Next turn, keep the same direction and do not flip the coins. If the new number is the same or lower, you tumble. Next turn, flip both coins for a new direction.",
+    "If your direction would take you off the map, stay where you are and count that as a tumble.",
+    "Rounds 1 and 2: the first player to reach a square marked 9 wins the round and takes 1 point. Players take turns in the same order every time, and a round ends when each player has taken the same number of turns as the winner. If two players reach 9 in the same turn number, both take 1 point. If nobody has reached 9 after 30 turns each, the player on the highest number takes the point, and ties share it.",
+    "Round 3 is the forgetful bacterium. Everyone tumbles on every turn and never runs. Play 20 turns each. The player on the highest number after 20 turns takes 1 point, and ties share it.",
+    "After round 3, count how many turns you took to reach 9 in rounds 1 and 2, and say how far you got in round 3. Say aloud what the short memory was worth.",
+    "The player with the most points wins. If there is a tie, everyone shares the win. A single player compares their own turns in rounds 1 and 2 with their distance in round 3."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Draw the map and the direction card. Write the numbers 1 to 9 along each of 7 rows. Put the tokens on column 1 and the coins on the plate.",
+     "say": "This map shows how much sugar is on each square. A bacterium cannot see the food. They can only feel how much sugar is under them now, and remember how much was under them a moment ago.",
+     "kid": "Draw the sugar map. Put your button on the number 1 column. Keep two coins and the direction card ready.",
+     "adult": false,
+     "parent": "Drawing the map is a good job for the child. Rows can be copied from the printable. Keep small coins away from under-5s."
+    },
+    {
+     "id": "g1s2",
+     "mins": 10,
+     "do": "Play round 1 and round 2 with the run and tumble rules. Keep to the same order of play. After each turn, say aloud 'higher, so run' or 'not higher, so tumble'.",
+     "say": "Each turn ask yourself one question. Is this number higher than the last one? If yes, keep going the same way. If not, flip the coins for a new direction.",
+     "kid": "Move one square. Is the new number higher than the one you left? If yes, run on. If not, flip the coins.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Your bacterium is on number 5 and moves north to another square with number 5. What happens next?",
+       "good": [
+        "The number is the same, not higher, so they tumble and flip the coins.",
+        "They cannot tell they have gone sideways, so they only know the sugar did not rise."
+       ]
+      }
+     ],
+     "parent": "A step north or south keeps the same column, so the number stays the same. That counts as 'not higher', so the bacterium tumbles."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play round 3, the forgetful bacterium, for 20 turns each. Then count and compare.",
+     "say": "Now nobody keeps a memory. Every turn is a tumble. Where do you think you will end up? Say why before you play.",
+     "kid": "Tumble every turn for 20 turns. Where are you? Compare with rounds 1 and 2.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did the short memory change where you ended up?",
+       "good": [
+        "Runs carried me towards higher numbers, and tumbles alone only wandered.",
+        "Comparing with a moment ago was enough to climb, even without knowing where the food was."
+       ]
+      }
+     ],
+     "parent": "Over many plays, a bacterium who runs and tumbles reaches the 9 column in about 10 or 11 turns. A bacterium who tumbles every turn takes more than ten times as long. In round 3 the 20-turn rule stops the round, so everyone can finish.",
+     "think": "The bacterium never saw the whole map. What did they need to remember, and for how long?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "map",
+     "title": "The sugar map: 7 rows, each the same, written out",
+     "items": [
+      "Row 1:  1 2 3 4 5 6 7 8 9",
+      "Row 2:  1 2 3 4 5 6 7 8 9",
+      "Row 3:  1 2 3 4 5 6 7 8 9",
+      "Row 4:  1 2 3 4 5 6 7 8 9",
+      "Row 5:  1 2 3 4 5 6 7 8 9",
+      "Row 6:  1 2 3 4 5 6 7 8 9",
+      "Row 7:  1 2 3 4 5 6 7 8 9"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "Direction card: 4 lines",
+     "items": [
+      "Heads and heads: north, which is up the page.",
+      "Heads and tails: east, which is to the right.",
+      "Tails and heads: south, which is down the page.",
+      "Tails and tails: west, which is to the left."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: three rows for rounds 1 to 3, with a column for each player's turns and points",
+     "items": [
+      "Round 1. Turns to reach 9, then points.",
+      "Round 2. Turns to reach 9, then points.",
+      "Round 3. The forgetful bacterium: number reached after 20 turns, then points."
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Turned Sprout Test: do roots choose a direction?",
+   "mins": 55,
+   "days": 7,
+   "question": "A moong root grows down. If you turn the sprout on their side, what will the root do?",
+   "predict": "Before you turn Box A, guess what the sideways roots will do in the next day. Say why you think so. Then guess what they will do when you turn them again.",
+   "fair_test": "Both boxes hold 3 sprouts of the same age and length, pressed on the same kind of wet tissue, in the same dim cupboard. Box A is turned a quarter turn. Box B is lifted and put back in the same place, so both boxes are handled alike. The only thing that differs is the turn. Three roots in each box are used because one root can be a fluke.",
+   "results_table": [
+    "Root",
+    "Where the tip pointed at the start",
+    "Looks at 24 hours (bent? which way? how far behind the tip?)",
+    "Looks at 48 hours",
+    "After the second turn, at 24 hours"
+   ],
+   "materials": [
+    {
+     "item": "whole green moong, a small handful (about 3 tablespoons)",
+     "qty": 1,
+     "buy": "b-moong"
+    },
+    {
+     "item": "2 clear plastic boxes with straight sides, about the size of a sweets box (a clear zip bag taped to card also works)",
+     "qty": 2,
+     "buy": "b-box"
+    },
+    {
+     "item": "white kitchen tissue or tissue paper",
+     "qty": 1,
+     "buy": "b-tissue"
+    },
+    {
+     "item": "a pen that writes on plastic",
+     "qty": 1
+    },
+    {
+     "item": "a cloth for sprouting, a steel bowl and a plate for a lid",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a dim cupboard or a closed drawer",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for drawing the roots",
+     "qty": 1
+    },
+    {
+     "item": "a strip of tape and 3 or 4 books for propping a box",
+     "qty": 1
+    }
+   ],
+   "record": "Draw each of the 6 roots at the start, at 24 hours, at 48 hours and after the second turn. Fill in the table. Write three sentences: what I think, what I saw, why. Then write one thing this test cannot tell us.",
+   "context": "In this experiment you turn sprouting moong on their side and watch the root tips for two days. Do the roots choose a new direction? Then you turn them again and see whether they choose again.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 5,
+     "what": "Evening: soak the moong in water overnight."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Drain the moong, wrap them in a damp cloth in a covered bowl, and rinse them morning and evening."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "Evening: when the roots are about 1 centimetre long, set up Box A and Box B in the dim cupboard."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Morning: guess, draw the roots, turn Box A a quarter turn, mark the tips, and put both boxes back."
+    },
+    {
+     "day": 5,
+     "mins": 8,
+     "what": "24 hours after the turn: look and draw."
+    },
+    {
+     "day": 6,
+     "mins": 8,
+     "what": "48 hours after the turn: look and draw, then turn Box A a quarter turn again."
+    },
+    {
+     "day": 7,
+     "mins": 7,
+     "what": "24 hours after the second turn: look, draw and write the three sentences."
+    }
+   ],
+   "setup": [
+    {
+     "art": "A steel bowl of moong sprouts under a damp cloth, with roots about a centimetre long.",
+     "caption": "1. Soak the moong overnight and sprout them in a damp cloth until the roots are about 1 centimetre long, usually 1 to 2 days."
+    },
+    {
+     "art": "A clear plastic box with a pad of wet tissue pressed on one wall and three sprouts held against the wall by a second crumpled wet tissue, roots pointing down.",
+     "caption": "2. Press 3 sprouts between wet tissue and the wall of each box, with the roots pointing down. Fill the gap with crumpled wet tissue."
+    },
+    {
+     "art": "Two boxes in a dim cupboard, one with a pen mark at each root tip and a curved arrow showing a quarter turn.",
+     "caption": "3. Mark each tip's place on Box A with a pen. Then turn Box A a quarter turn, like a clock hand going from 12 to 3."
+    },
+    {
+     "art": "A drawing of a root that is straight down in one box and bent in a neat corner in the other.",
+     "caption": "4. Look at 24 and 48 hours and draw each root. Turn Box A again and see whether the roots choose again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 5,
+     "do": "Day 1, evening. Put about 3 tablespoons of whole green moong in a steel bowl. Cover with water by two finger-widths and leave overnight.",
+     "say": "We are going to grow some roots and see if they choose a direction. First the seeds must drink.",
+     "kid": "Put the moong in water and leave them overnight.",
+     "adult": false,
+     "parent": "The moong swell to about twice their size. If you cannot find whole green moong, chana or rajma work, but they take a day or two longer."
+    },
+    {
+     "id": "e1s2",
+     "mins": 5,
+     "do": "Day 2. Drain the moong. Wrap them in a damp cloth in a covered bowl in a warm corner. Rinse them with fresh water in the morning and in the evening, and squeeze out the extra water each time.",
+     "say": "Roots like it damp, not drowned. What do you think will come out first?",
+     "kid": "Drain the moong and wrap them in a damp cloth. Rinse them morning and evening.",
+     "adult": false,
+     "parent": "The first white root tips show in a day. In a cold room or in winter, allow 3 days. In a hot room, rinse three times a day so that the sprouts do not turn slimy."
+    },
+    {
+     "id": "e1s3",
+     "mins": 12,
+     "do": "Day 3, evening. Choose 6 straight sprouts with roots about 1 centimetre long. Fold a sheet of kitchen tissue to fit one wall of a clear box and wet it. Press it against the wall. Press 3 sprouts on it, roots pointing down, and hold them there with a second crumpled wet tissue. Make Box B the same way. Write A on one box and B on the other. Put the lids on loosely and stand both boxes upright in a dim cupboard overnight.",
+     "say": "These roots are growing down. Why do you think that is? What do we think will happen when we turn the box?",
+     "kid": "Put 3 sprouts in each box, roots down, between wet tissue and the wall. Label the boxes A and B. Put them in the cupboard.",
+     "adult": false,
+     "parent": "The tissue must be wet but never standing in water. If the tissue slides, hold it with a strip of tape on the outside of the box. Choose the straightest roots so that you can see the bend easily."
+    },
+    {
+     "id": "e1s4",
+     "mins": 10,
+     "do": "Day 4, morning. Before you look, ask your child to guess what the sideways roots will do and to say why. Take out Box A and draw the 3 roots. Mark each tip's place on the outside of the box with a dot of pen. Turn Box A a quarter turn, like a clock hand moving from 12 to 3. The wall with the sprouts stays standing up, and the roots now point sideways. Prop it with books so that it does not fall. Lift Box B and put it back in the same place without turning it. Close the cupboard.",
+     "say": "What will the sideways roots do? Will they keep going sideways, turn upwards or turn down? Why do you think so?",
+     "kid": "Guess and say why. Draw the starting roots. Turn Box A a quarter turn and mark the root tips. Lift Box B and put it back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What will the sideways roots do in the next day, and what makes you think so?",
+       "good": [
+        "They will bend and grow down, because roots grow down in the soil.",
+        "They will grow on sideways, because nothing tells them which way is down."
+       ]
+      }
+     ],
+     "parent": "Do not tell the answer. Whatever the guess is, it is a good guess, and the test will decide. Box B is lifted and put back so that both boxes are handled alike.",
+     "wait": "Leave both boxes in the dark for 24 hours."
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "Day 5. Take out both boxes. Look at the 3 roots in each. Draw each one. Look for the place where each root bends. Measure from the pen dot to the bend, and from the tip to the bend, in millimetres.",
+     "say": "What do you see in Box A compared with Box B? Where on the root is the bend, near the tip or far behind it?",
+     "kid": "Draw each root. Where is the bend? Measure how far it is behind the tip.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the bend, and what does that tell you?",
+       "good": [
+        "A few millimetres behind the tip. The tip sensed, and growth behind it did the bending.",
+        "The tip is not the part that bends, so some news must have travelled back."
+       ]
+      }
+     ],
+     "parent": "Most turned roots should show a clear curve to downwards, with the bend a few millimetres behind the tip. Box B roots should have gone on straight down. If the roots have hardly grown, in cold weather allow 3 days before the first look, or keep the box in the least cold room.",
+     "wait": "Put both boxes back for another 24 hours."
+    },
+    {
+     "id": "e1s6",
+     "mins": 8,
+     "do": "Day 6. Look at the roots again at 48 hours and draw them. Then turn Box A another quarter turn in the same direction, mark the tips again, lift Box B and put it back.",
+     "say": "The roots have bent. If we turn them again, will they choose again? Guess first.",
+     "kid": "Draw the roots again. Turn Box A a quarter turn the same way. Guess what happens.",
+     "adult": false,
+     "wait": "Put both boxes back for another 24 hours."
+    },
+    {
+     "id": "e1s7",
+     "mins": 7,
+     "do": "Day 7. Look at Box A and Box B for the last time. Draw all 6 roots. Write three sentences: what I think, what I saw, why. Then write one thing this test cannot tell us. Put the sprouts in a compost pot, because they have sat for days at room warmth and are not for eating.",
+     "say": "The roots chose a direction without eyes or a brain. What did they sense, and where? What can this test not tell us?",
+     "kid": "Draw all 6 roots. Write what I think, what I saw and why. Write one thing the test cannot show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "Whether anyone feels the root's choice. We only see the bend.",
+        "Which cells sensed and which bent. For that you would have to cut the tip, as Darwin and his son did."
+       ]
+      }
+     ],
+     "parent": "The result shows that the direction of growth depends on which way is down. It cannot tell us whether the root feels anything, and it cannot tell us how the signal travels. Scientists still argue about whether this counts as thinking, and the next cards show the argument.",
+     "think": "Did the root decide? Or did something decide for the root?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A plant walk: five signs that a plant sensed something",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you look for five signs near your home that a plant has sensed something. It may be light, touch or the Earth's pull. You then sort each sign by the working list.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a potted plant, a street tree or a vegetable from the kitchen (a money plant, tulsi, a gourd vine or a sprouting onion all work)",
+     "qty": 1
+    },
+    {
+     "item": "a phone camera, if you like",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Find five signs, draw each one, and say what the plant sensed and what they did."
+    }
+   ],
+   "record": "Draw each sign in the notebook with a one-line label. Under each, write what the plant sensed, and whether the sign shows sensing, acting or remembering.",
+   "setup": [
+    {
+     "art": "A potted plant on a window sill with all the leaves turned towards the glass.",
+     "caption": "1. Look at a potted plant by a window. Which way do the leaves and stems lean?"
+    },
+    {
+     "art": "A money plant with a thin stem wound round a rail.",
+     "caption": "2. Look for a stem, tendril or vine wound round a rail or a stick."
+    },
+    {
+     "art": "A notebook page with five small drawings and short labels.",
+     "caption": "3. Draw each sign you find and write what the plant sensed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Choose five places to look. Try a pot plant by a window, a vine on a rail and a tree at the roadside. Try a plant in a wall crack and a sprouting onion in the kitchen. Write the five places at the top of the page.",
+     "say": "These plants have no eyes or brains. Let us look for signs that they still sensed something. What signs could you look for?",
+     "kid": "Choose five places to look. Write them at the top of your page.",
+     "adult": false,
+     "parent": "If you have a touch-me-not plant nearby, touch one leaf with a fingertip. The thorns are on the stem, so keep your fingers on the leaves."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Visit each place. Draw what you see. For each, write what the plant seems to have sensed: light, the pull of the Earth, something to hold on to, touch or water. Look at which way the stem, leaves or roots point.",
+     "say": "Which way is the plant leaning? What do you think they are leaning towards? How would they know?",
+     "kid": "Draw each sign. Write what the plant sensed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A sprouting onion on the kitchen shelf has a green shoot that is bent. Which way is it bent and why?",
+       "good": [
+        "Towards the light of the window, because plants sense where light is brightest.",
+        "It grew up against the pull of the Earth, and then bent towards the light."
+       ]
+      }
+     ],
+     "parent": "Common true signs are leaves facing a window, a gourd or money-plant tendril wrapping a rail, and a sapling bending round a wall. A sprout in a dark cupboard grows up against gravity. Do not pull any plant to test a sign."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Go through your five signs. For each one say which of these it shows: sensing, weighing, acting, remembering. Does any sign show all of them? Which sign are you least sure about?",
+     "say": "Which sign was the best proof that a plant is doing something like thinking? What would you test to be surer?",
+     "kid": "Match each sign to sensing, weighing, acting or remembering. Which one are you least sure about?",
+     "adult": false,
+     "think": "Is leaning towards light thinking, or only growing? What would count as the difference?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The race of the pulses: how the shortest tube wins",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity three routes of different lengths join a dot of food to a dot of slime mould. You race a pulse down each route, thicken the winner and thin the others, and see the shortest route win with nobody in charge.",
+   "materials": [
+    {
+     "item": "a sheet of A4 paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "sewing thread, 40 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "3 seeds or buttons of the same kind",
+     "qty": 1
+    },
+    {
+     "item": "an eraser",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw 3 routes, count the pulses on each, thicken the winner and thin the losers, and repeat 3 times."
+    }
+   ],
+   "record": "Draw the three routes at the start and after 3 rounds. Write the length of each route and how many rounds each one won.",
+   "setup": [
+    {
+     "art": "A sheet of paper with a dot marked Slime mould on the left and a dot marked Food on the right, joined by three lines of different lengths.",
+     "caption": "1. Draw a dot called Slime mould and a dot called Food 6 centimetres apart. Join them with three routes: a straight one of 6 centimetres, a curved one of about 10 centimetres and a looping one of about 14 centimetres."
+    },
+    {
+     "art": "A thread laid along each route, then held against a ruler.",
+     "caption": "2. Lay the thread along each route and measure it against the ruler to find its true length."
+    },
+    {
+     "art": "Three seeds at the Slime mould dot, one at the start of each route.",
+     "caption": "3. Put one seed on the start of each route. Each beat of a clap, move every seed forward 1 centimetre along the route."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Draw the dots and the three routes. Measure each route with the thread. Write the lengths beside each. Check that the lengths are about 6, 10 and 14 centimetres.",
+     "say": "A slime mould spreads along every route at once. Which route do you think will be best? Why?",
+     "kid": "Draw three routes between two dots. Measure each with the thread. Write the lengths.",
+     "adult": false,
+     "parent": "The routes need to differ clearly. If they are too close in length, make one route longer with a loop."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Put a seed at the start of each route. Clap steadily. On each clap, slide every seed forward 1 centimetre along the route. The first seed to reach the Food dot wins. Make the route of the winner thick by pencilling over it three times. Rub out half of each losing route so that it is thinner. Now put the seeds back and race again on the thickened and thinned drawing.",
+     "say": "The first pulse of news from the food reaches the slime mould by one route first. Which route will it be? What should the slime mould do about the other routes?",
+     "kid": "Slide the seeds 1 centimetre each clap. The winner gets a thick line and the losers get thinner. Race three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "After three rounds, what has happened to the long routes, and who decided?",
+       "good": [
+        "They have thinned away, and nobody decided. Each round gave the shorter route more.",
+        "A rule applied to every tube, with no one in charge, kept the shortest route."
+       ]
+      }
+     ],
+     "parent": "In a real slime mould, liquid flows faster along a short tube, so a short tube gets more flow. More flow makes the tube thicker, and tubes with little flow shrink. This activity is a paper model of that rule."
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Look at the finished drawing. Count how many claps each route took. Then draw a new maze with two food dots and try the rule again. Ask what the activity cannot tell us about a real slime mould.",
+     "say": "The paper rule gives the shortest route every time. Does that prove a real slime mould uses this rule? What would you check?",
+     "kid": "Look at your drawing. Which route is thickest? What does the paper rule not tell us about a real slime mould?",
+     "adult": false,
+     "think": "If the answer comes from a rule, is the slime mould choosing or only obeying?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Stop answering: how your own body learns to ignore",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you notice a steady thing on your body, such as a watch strap, and see how you stop feeling it. This is habituation, the simplest kind of learning, which cells that are not nerve cells show too.",
+   "materials": [
+    {
+     "item": "a bangle, hair clip or watch strap",
+     "qty": 1
+    },
+    {
+     "item": "a clock that ticks or a running fan",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Notice three steady things, mark when you stop noticing, then change one and notice the news."
+    }
+   ],
+   "record": "Write each steady thing and how many seconds passed before you stopped noticing it. Then write what you noticed when it changed.",
+   "setup": [
+    {
+     "art": "A child sitting still with a strap on one wrist and a finger raised.",
+     "caption": "1. Sit still. Put a strap or band on your wrist. Raise a finger each time you notice it."
+    },
+    {
+     "art": "A clock with a second hand and a pencil beside a page of three short lists.",
+     "caption": "2. Each time you notice the thing, write the second on the clock. Do this for 1 minute."
+    },
+    {
+     "art": "The same child changing the strap's place and holding up three fingers.",
+     "caption": "3. Change one of the steady things and notice what you feel right then."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Pick three steady things: the strap on your wrist, the hum of a fan, the feel of your clothes on your shoulders. Sit still for one minute with each. Every time you notice it, raise a finger and let the parent write the second.",
+     "say": "Can you feel your clothes right now? How long has it been since you thought about them? Why not?",
+     "kid": "Sit still. Raise a finger each time you notice the thing. Note the seconds.",
+     "adult": false,
+     "parent": "If the child notices the thing all through the minute, that is a result too. Try again after a few minutes of play."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Now change one thing. Move the strap to the other wrist, or switch the fan off, or touch the clothes lightly with a finger. Ask your child what they noticed first.",
+     "say": "What did you notice when it changed? Was it the old feeling or a new one?",
+     "kid": "Change the steady thing. What do you notice first?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did you stop noticing, and why did you notice when it changed?",
+       "good": [
+        "The feeling stayed the same and harmless, so the brain stopped sending it on. A change is news.",
+        "Answering a harmless steady thing is a waste, and changes might matter."
+       ]
+      }
+     ],
+     "parent": "This is habituation. Your sensors keep working. Your brain stops passing on news that never changes. The slime mould's drug-test and the Mimosa drop test are the same kind of change in a being with no neurons."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Talk about it. Some beings with no brain also stop answering something harmless that repeats. Does stopping to answer mean they learned something? What is the same and what is different from what your brain does?",
+     "say": "A slime mould stops avoiding a bitter bridge after some days of harmless crossing. How is that like you and your strap?",
+     "kid": "Say how a slime mould and you are alike when you stop answering. Say how you are different.",
+     "adult": false,
+     "think": "Is stopping to answer a kind of remembering?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Lean Log: do shoots choose the light?",
+   "days": 6,
+   "mins": 70,
+   "context": "In this project you grow mustard shoots by a window for 6 days. One dish stays still. The other is turned half a turn each evening. You measure which way and how far the shoots lean and see how a plant keeps choosing as the light changes.",
+   "materials": [
+    {
+     "item": "a teaspoon of rai (mustard) seeds",
+     "qty": 1,
+     "buy": "b-rai"
+    },
+    {
+     "item": "2 shallow plastic lids or steel plates",
+     "qty": 2
+    },
+    {
+     "item": "kitchen tissue",
+     "qty": 1,
+     "buy": "b-tissue"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "a window that gets daylight (any direction)",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "a plain card, to draw behind each shoot",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Wet the tissue in both dishes and sprinkle seeds. Put both dishes in the shade of a window."
+    },
+    {
+     "day": 2,
+     "mins": 8,
+     "what": "Look and wet the tissue. Mark the side of each dish that faces the window."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "Measure the lean of 5 shoots in each dish. Turn Dish T half a turn."
+    },
+    {
+     "day": 4,
+     "mins": 12,
+     "what": "Measure again and turn Dish T half a turn."
+    },
+    {
+     "day": 5,
+     "mins": 12,
+     "what": "Measure again and turn Dish T half a turn."
+    },
+    {
+     "day": 6,
+     "mins": 14,
+     "what": "Last measure. Draw the graph and write the three sentences."
+    }
+   ],
+   "record": "Make a table for Dish S (still) and Dish T (turned). For 5 shoots in each, write the lean each day as the number of millimetres from the foot of the shoot to the tip, measured sideways. Draw a line graph. Write what I think, what I saw and why.",
+   "setup": [
+    {
+     "art": "Two dishes of damp tissue sprinkled with mustard seeds on a window sill, each marked with an arrow towards the window.",
+     "caption": "1. Wet two layers of tissue in each dish. Sprinkle about 20 seeds on each. Mark which side faces the window."
+    },
+    {
+     "art": "A shoot with a pencil held beside it and a ruler laid sideways.",
+     "caption": "2. Hold a ruler flat on the sill and measure how far the tip has moved sideways from the foot."
+    },
+    {
+     "art": "A line graph with two lines, one rising steadily and one zigzagging.",
+     "caption": "3. Draw the sideways lean of 5 shoots against the days for each dish."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 12,
+     "do": "Day 1. Fold two layers of kitchen tissue into each dish and wet them until they are damp and not floating. Sprinkle about 20 mustard seeds over each. Put both dishes on a window sill but out of direct sun, side by side. Write S on one and T on the other.",
+     "say": "Seeds sit in the same light. If we turn one dish each day, what will happen to the shoots in that dish?",
+     "kid": "Wet the tissue. Sprinkle the seeds. Put both dishes on the sill. Label them S and T.",
+     "adult": false,
+     "parent": "Mustard seeds sprout in 1 to 2 days at room temperature. If you cannot find rai, use methi seeds or cress. Keep the tissue damp every day and do not let it dry out."
+    },
+    {
+     "id": "p1s2",
+     "mins": 8,
+     "do": "Day 2. Look at both dishes. Wet the tissue if it is dry. Mark with a pen the edge of each dish that faces the window. Guess which way the shoots will lean, and which dish will lean more.",
+     "say": "Which way do you think the shoots will lean? What would make Dish T different from Dish S?",
+     "kid": "Check the seeds. Mark the window side of each dish. Guess how the shoots will lean.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which dish do you think will lean more, S or T, and why?",
+       "good": [
+        "Dish S, because the light always comes from the same side. In Dish T the light keeps changing side.",
+        "Dish T may zigzag, because each day's lean points to the window from a new side."
+       ]
+      }
+     ],
+     "parent": "By day 3 or 4 the shoots in Dish S should lean clearly towards the window. In Dish T the lean should change when the dish is turned. If the shoots are standing straight, the window may be too dim. Move the dishes nearer the glass."
+    },
+    {
+     "id": "p1s3",
+     "mins": 36,
+     "do": "Days 3, 4 and 5. Each day, measure the lean of 5 shoots in each dish. Hold the ruler flat on the sill beside a shoot and measure the sideways distance from its foot to its tip. Write the lean in the table. Then turn Dish T half a turn, so that its marked edge faces away from the window. Do not turn Dish S.",
+     "say": "Which dish leaned most today? Did the shoots in Dish T change direction after the turn?",
+     "kid": "Measure 5 shoots in each dish. Write the lean. Turn Dish T half a turn.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The shoots in Dish T leaned after you turned them. What changed, and what stayed the same?",
+       "good": [
+        "The side of the light changed. The seeds, tissue and water stayed the same.",
+        "The shoots chose again after the turn."
+       ]
+      }
+     ],
+     "parent": "Shoots keep bending towards the brightest light. The bend happens a little behind the tip, as in the root test. A shoot that leans at a clear angle is easy to see by comparing it with a ruler held straight up."
+    },
+    {
+     "id": "p1s4",
+     "mins": 14,
+     "do": "Day 6. Take the last measurements. Draw a line graph with the days across and the lean up, for Dish S and for Dish T. Write three sentences: what I think, what I saw, why. Write one thing this test cannot tell us. Put the shoots in a compost pot.",
+     "say": "What did Dish S do and what did Dish T do? What does that tell you about how the shoots sense the light?",
+     "kid": "Draw the graph. Write what I think, what I saw and why. Write one thing this test cannot show.",
+     "adult": false,
+     "parent": "The shoots sense light from one side and lean to it. They cannot be asked whether they notice. The test shows what they do, not whether anyone feels the light. Mustard shoots left in the dark are long and pale, so watch the sill."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Roads for six hamlets: short, but still working if one road breaks",
+   "mins": 35,
+   "context": "This is a design problem that a slime mould solved around Tokyo. You join six dots, called hamlets, with thread roads, and balance the total length of road against what happens when one road is cut.",
+   "problem": "Join six hamlets with roads so that every hamlet can reach every other. Keep the total length of road small. Every hamlet must still reach every other if any one road is cut. There is more than one good answer, and none is best for everything.",
+   "constraints": [
+    "Use only straight roads from one hamlet to another.",
+    "Measure the total length of road with a ruler or a thread.",
+    "Test your network by cutting any one road in turn. Count how many hamlets can still reach each other.",
+    "Compare at least three designs."
+   ],
+   "materials": [
+    "a sheet of A4 paper, 6 small buttons or seeds, thread or string, a ruler, tape and scissors",
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Six buttons placed in two rows of three on a sheet of paper, 10 centimetres apart in each row and between the rows.",
+     "caption": "1. Put 6 buttons on the paper in 2 rows of 3, with 10 centimetres between neighbours. These are the hamlets."
+    },
+    {
+     "art": "A network of five roads shaped like a tree, with the five 10-centimetre lengths marked.",
+     "caption": "2. Make a network with the shortest total length. Measure it."
+    },
+    {
+     "art": "The same buttons joined by a ring of six roads.",
+     "caption": "3. Make a network that still works if one road is cut. Measure it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Place the six buttons. Make a network with the least thread that joins every hamlet to every other. Measure the total. Cut one road at a time in your head, or move the thread aside, and count how many hamlets can still reach each other.",
+     "say": "What is the shortest set of roads that joins everyone? What happens if one road is cut?",
+     "kid": "Join all six buttons with the least thread. Test it by taking away one road.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many roads does the shortest network have, and what happens when one is cut?",
+       "good": [
+        "Five roads of 10 centimetres, 50 centimetres in all. Any road that is cut splits the hamlets into two groups.",
+        "A network with the least roads has no spare route."
+       ]
+      }
+     ],
+     "parent": "With 6 buttons in a 2 by 3 grid, five straight 10 centimetre roads is the shortest way to join everyone, 50 centimetres. A cut road splits the group. Try the ring next."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Now try a ring: join the six buttons round the edge in a loop. Measure it. Cut any one road and check that every hamlet can still reach every other. Then try all seven roads of the full ladder (two rows joined by three cross roads) and measure again. Try one design of your own.",
+     "say": "The ring is longer but safer. What did you pay for the safety? Is there a design between the two?",
+     "kid": "Make a ring and measure it. Cut any road. Try the full ladder. Make a design of your own.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you pay for safety?",
+       "good": [
+        "The ring uses 60 centimetres instead of 50, which is 10 more.",
+        "Extra road is the cost of a spare route."
+       ]
+      }
+     ],
+     "parent": "Ring: 6 roads of 10 centimetres, 60 centimetres, and any one cut leaves everyone joined. Full ladder: 7 roads, 70 centimetres. Slime moulds, railway engineers and ants trade length against safety in just this way."
+    }
+   ],
+   "general": [
+    "Join each hamlet to its nearest neighbour until everyone is connected. This gives a short network with no spare route.",
+    "Make a ring so that any one cut leaves everyone joined, and accept the longer road.",
+    "Make a hub in the middle with roads to each hamlet, which is quick to cross and risky if the hub fails."
+   ],
+   "creative": [
+    "Start with all the roads. Remove the least-used ones, as a slime mould thins unused tubes. Stop when the network is as short as you can bear and still works.",
+    "Add one cross road to a short network, which gives a spare route for only 10 more centimetres.",
+    "Give each road a number for how busy it is, and make the busiest roads double thread. Test how that changes things."
+   ],
+   "your_turn": "Move one button and design the network again. What changes? If you were a slime mould in a real maze, how would you know how much safety you want? Is there a best answer?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-moong",
+   "item": "Whole green moong, 250 grams",
+   "kind": "material",
+   "why": "Sprouts for the Turned Sprout Test. About ₹30 to ₹50 at any grocery shop. Chana or rajma also works but takes a day or two longer.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong+250g",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Any grocery shop sells it. Buy once. Spare seeds can start the sprouts again if the first batch fails."
+  },
+  {
+   "id": "b-box",
+   "item": "2 clear plastic boxes with straight sides",
+   "kind": "tool",
+   "why": "The sprouts are pressed against the wall of a clear box so that you can see the roots. About ₹50 to ₹120 for two, from a kitchen store. Any clear container or a strong zip bag taped to card does the same job.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+storage+container+small+set+of+2",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a clear sweets container, a clean ice-cream tub or a zip bag taped to a card instead."
+  },
+  {
+   "id": "b-tissue",
+   "item": "Kitchen tissue roll or tissue paper",
+   "kind": "material",
+   "why": "The wet pad that holds the sprouts and the dishes of the Lean Log. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=kitchen+tissue+roll",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Use a clean white cloth or a folded newspaper layer under a thin cloth."
+  },
+  {
+   "id": "b-rai",
+   "item": "Rai (mustard) seeds, 100 grams",
+   "kind": "material",
+   "why": "For the Lean Log. About ₹15 to ₹25 at any grocery shop. Methi seeds or cress also work.",
+   "url": "https://www.amazon.in/s?k=mustard+seeds+100g",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Methi or cress seeds also sprout in two days."
+  },
+  {
+   "id": "b-pen",
+   "item": "A pen that writes on plastic (permanent marker)",
+   "kind": "tool",
+   "why": "To mark root tips on the outside of the clear box. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=permanent+marker+black",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A strip of tape on the box wall marked with a pencil also works."
+  },
+  {
+   "id": "b-buttons",
+   "item": "6 small buttons or a pack of mixed buttons",
+   "kind": "material",
+   "why": "These stand for hamlets in the roads challenge and for tokens in the game. About ₹20 to ₹30 at a tailor's shop.",
+   "url": "https://www.amazon.in/s?k=assorted+buttons+pack",
+   "used_in": [
+    "ch1",
+    "a2",
+    "g1"
+   ],
+   "plan": "Use dry beans, coins of equal size or small pieces of paper."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How the slime mould solves mazes (a short explainer)",
+   "channel": "a science channel such as TED-Ed or SciShow Kids",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the slime mould crawl through a maze and join food sources, as in the maze card.",
+   "check": "Find a short explainer on Physarum polycephalum from TED-Ed, SciShow Kids or the BBC. Check that the title and description are about slime moulds and that nothing in it says the slime mould feels or thinks as people do. A parent should preview it."
+  },
+  {
+   "title": "Plants and how they sense light and gravity",
+   "channel": "a plant science channel for young viewers such as Crash Course Kids",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see time-lapse roots bend and shoots lean, as in the Turned Sprout Test and the Lean Log.",
+   "check": "Choose a time-lapse of roots or shoots turned on their side. Check the title and description for an accurate account of gravity and light sensing. A parent should preview it."
+  },
+  {
+   "title": "Underground fungus networks",
+   "channel": "a nature documentary channel such as the BBC",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a fungus's thread network and a mushroom as the small visible part, as in the card on mycelium.",
+   "check": "Choose a short BBC or nature clip on fungus threads. Check that it does not claim trees talk or that mother trees feed their young as settled fact. A parent should preview it."
+  }
+ ],
+ "links": [
+  {
+   "title": "Jagadish Chandra Bose Museum, Bose Institute, Kolkata",
+   "url": "https://www.jcbose.ac.in/",
+   "kind": "museum",
+   "why": "The institute in Kolkata founded by J. C. Bose, who built instruments to record the movements and signals of plants. Check the opening times before a visit."
+  },
+  {
+   "title": "Kerala Forest Research Institute, Peechi",
+   "url": "https://www.kfri.res.in/",
+   "kind": "institute",
+   "why": "A research institute near Thrissur, Kerala, that studies forests and the fungi and slime moulds of the Western Ghats."
+  },
+  {
+   "title": "Wikimedia Commons: slime mould images",
+   "url": "https://commons.wikimedia.org/wiki/Category:Physarum_polycephalum",
+   "kind": "images",
+   "why": "Free photographs of Physarum polycephalum with credits, to look at with a parent."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.mind.L5",
+  "title": "Who Is Thinking In There?",
+  "note": "Topic-level song"
+ },
+ "spotted": [
+  {
+   "text": "On the next monsoon walk, look at the underside of a fallen log or a damp wall for a yellow or white patch with veins. It may be a slime mould. Do not touch it with bare hands. Notice that the edge is wider than the middle.",
+   "art": "A yellow fan-shaped patch with thick veins across a dark wet log."
+  },
+  {
+   "text": "Look at a potted plant on a window sill. Notice that the leaves and stems have turned towards the window. Turn the pot half a turn and look again after three or four days.",
+   "art": "A pot plant with leaves tilted towards a window, and a half-turn arrow."
+  },
+  {
+   "text": "Watch a money plant or a gourd vine on a rail. Notice how the thin tendril winds round the rail only on the side that touched. Find a tendril that has not yet touched anything and compare.",
+   "art": "A curled tendril wound three times round a thin metal rail."
+  },
+  {
+   "text": "At the market, look at an onion or a potato that has begun to sprout in the dark. Notice the shoot is pale and long, and bends to the nearest light. A sprout in the dark has gone looking for light.",
+   "art": "A potato with one long pale shoot bending towards a window."
+  },
+  {
+   "text": "Look at a cut loaf of bread kept in a closed box in a humid kitchen for a week. Fuzzy white or green patches are fungus. Notice the thin threads. Do not open or smell it, and ask a grown-up to throw the closed box away.",
+   "art": "A closed clear box with a slice of bread and white fuzzy threads on the crust."
+  },
+  {
+   "text": "On a rainy day, look at the soil in a plant pot or a roadside verge for tiny white threads. They may be a fungus's hyphae. Notice that they seem to run towards food, such as a dead leaf.",
+   "art": "A handful of damp soil with white threads running through it towards a leaf."
+  }
+ ],
+ "applications": [
+  "Delivery and bus companies plan routes with rules copied from slime moulds and ants. Ask a driver or look at a bus map in your town. Notice which roads are used by many routes and which by only one. A slime mould would thicken the busy ones and drop the rest.",
+  "Doctors study the signal chemicals that bacteria use to count each other. If they can block a signal, harmful bacteria may not act together. Look at a medicine strip at home and read what it is for. Many work in other ways, but this is one active idea.",
+  "Vaccines work because defence cells keep a memory of a germ they met in a harmless form. Look at a child's vaccination card. Each dose on it is a lesson for memory cells in the body.",
+  "Farmers in Wayanad, Kerala and the Western Ghats keep forest litter on soil, since fungi and slime moulds in it recycle dead leaves into soil. Look at the leaves piled under a tree and notice the thin white threads in them.",
+  "Robot makers build swarms of simple robots that follow local rules, as bacteria do. Look at a drone show or a toy robot swarm online with a parent. Notice that no robot is in charge, and each follows one simple rule.",
+  "Gardeners turn potted plants every few days so that stems do not bend towards the window. Look at a balcony garden. Notice which pots have been turned and which have bent plants."
+ ],
+ "ask_kids": [
+  "You wake up and stand up without thinking about it. What parts of your body sensed the floor and kept you from falling?",
+  "If a slime mould finds the shortest way through a maze by thickening some tubes and thinning others, what do you think a brain adds?",
+  "A root bends towards the ground. Is that the root choosing, or is it just a rule? How could you tell the difference?",
+  "If you stopped noticing your clothes, did you learn something? What would you call it?",
+  "A mushroom is only a small part of a fungus. If you saw only your hand and nothing else of yourself, what would you think you were?",
+  "Which being in this lesson would you most like to watch for a whole day? What would you look for?",
+  "Nobody can tell what it is like to be a slime mould. Why is that hard? Is it equally hard for other people?",
+  "If a sprout can choose a direction with no brain, what does a brain choose that a sprout cannot?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the child say after turning the sprouts a quarter turn and seeing the roots bend?",
+   "a": "'That went down well.'"
+  },
+  {
+   "j": "Why did the scientist bring a ruler to watch a root grow?",
+   "a": "She wanted to see how it measured up."
+  },
+  {
+   "j": "What sum does a fungus do best?",
+   "a": "Mycelium-ply."
+  },
+  {
+   "j": "Why would a slime mould never win a school race?",
+   "a": "The school would be closed and the teacher would be at home before they got past the first corner."
+  },
+  {
+   "j": "What did the gardener say about the tangled vine on the rail?",
+   "a": "'I give up, it has too many strings attached.'"
+  },
+  {
+   "j": "Why do scientists always check the roots twice?",
+   "a": "Because once is a fluke, and twice is a root-ine."
+  },
+  {
+   "j": "What did the child say about the seed that took four days to sprout?",
+   "a": "'It must have been waiting for the right moment. Or the right moong-th.'"
+  },
+  {
+   "j": "Why was the fungus book so popular at the library?",
+   "a": "It had a lot of spore-ts fans."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A slime mould crawls about 1 centimetre an hour. In a plate maze, the shortest route from the start to the food is 9 centimetres and the longest is 27 centimetres. How long would the slime mould take to cover each route if they crawled steadily? How many times longer is the long route?",
+   "answer": "9 hours and 27 hours. The long route takes 3 times as long.",
+   "explain": "Time is distance divided by speed. 9 ÷ 1 = 9 hours. 27 ÷ 1 = 27 hours. 27 ÷ 9 = 3.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "a2",
+   "context": "This problem uses a slime mould's crawling speed to compare route lengths, as in the paper race of the pulses.",
+   "why_maths": "A slime mould's rule works because a short route gets food news back sooner. Dividing distance by speed shows how much sooner."
+  },
+  {
+   "problem": "In the roads challenge, 6 hamlets can be joined three ways. A short network has five roads of 10 centimetres. A ring has six roads of 10 centimetres. A ladder has seven roads of 10 centimetres. What is the total length of each? How much more road, in percent, is the ring than the short network?",
+   "answer": "50, 60 and 70 centimetres. The ring is 20 percent longer than the short network.",
+   "explain": "5 × 10 = 50. 6 × 10 = 60. 7 × 10 = 70. The ring is 60 − 50 = 10 more. 10 ÷ 50 = 0.2, which is 20 percent.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "ch1",
+   "context": "This problem uses the thread lengths of the roads challenge to measure what a spare route costs.",
+   "why_maths": "Engineers and slime moulds both trade length against safety. A percentage shows the price of safety in a way that works for any size of network."
+  },
+  {
+   "problem": "In the Run and Tumble game, a tumble gives one of 4 directions with equal chance, and only east takes you towards the food. What is the chance that you do not face east after one tumble? What is the chance that you do not face east after three tumbles in a row? What is the chance that you face east at least once in three tumbles?",
+   "answer": "3 out of 4, which is 0.75. About 0.42 for three tumbles in a row. About 0.58 that east comes up at least once.",
+   "explain": "One tumble: 3 of the 4 directions are not east, so 3/4. Three in a row: 3/4 × 3/4 × 3/4 = 27/64, about 0.42. East at least once: 1 − 27/64 = 37/64, about 0.58.",
+   "math_unit": "math.data.averages.L5",
+   "how": "g1",
+   "context": "This problem asks how likely a tumbling bacterium is to turn towards food, using the coin directions of the game.",
+   "why_maths": "A bacterium's run-and-tumble rule works because tumbles sometimes point towards food and the run keeps those lucky turns. Chance shows why the rule climbs."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the five items on the working list of thinking?",
+   "a": "Sense, weigh, decide, act and remember."
+  },
+  {
+   "q": "How does a bacterium know whether the sugar is getting stronger?",
+   "a": "They compare what they sense now with what they sensed a few seconds ago."
+  },
+  {
+   "q": "What is a slime mould made of?",
+   "a": "One giant cell with many nuclei, who senses and acts through a network of tubes."
+  },
+  {
+   "q": "Which part of a root senses down, and where does the bending happen?",
+   "a": "The root cap at the tip senses it. The bending happens a few millimetres behind."
+  },
+  {
+   "q": "A mushroom is the small visible part of what?",
+   "a": "A fungus, whose main body is a web of fine threads called mycelium."
+  },
+  {
+   "q": "Why do scientists repeat a test three times?",
+   "a": "One try can be a fluke."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Scientists have no final definition of 'thinking'. Why do they use a working list such as sense, weigh, decide, act and remember?",
+   "opts": [
+    "Each item can be tested, even though nobody agrees what thinking is",
+    "It proves that every being on the list feels pain",
+    "It is the exact meaning of thinking in every dictionary",
+    "It decides that only animals with brains pass"
+   ],
+   "a": 0,
+   "why": "A list can be tested item by item, so scientists can agree on what a being does. It leaves open what it is like to be that being.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A bacterium is too small to feel which end of their body has more sugar. How do they still find food?",
+   "opts": [
+    "They see the food from far away",
+    "They sense which end is heavier",
+    "They compare the sugar now with the sugar a few seconds ago",
+    "They wait until a larger being carries them"
+   ],
+   "a": 2,
+   "why": "Comparing across time needs no big body. If the sugar is rising they keep running, and if it is falling they tumble sooner.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A bacterium's sugar reading falls from one moment to the next. What does the run-and-tumble rule make them do?",
+   "opts": [
+    "Speed up in the same direction",
+    "Stop moving for an hour",
+    "Turn exactly round to face back",
+    "Tumble sooner and face a new random direction"
+   ],
+   "a": 3,
+   "why": "A falling reading means they are heading the wrong way, so they tumble early. A rising reading makes them run on.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says a slime mould only flows towards wet places. Which test would show whether that is the whole story?",
+   "opts": [
+    "A bigger plate with the same wet route",
+    "A wet route with no food beside a dry route with food",
+    "Waiting longer in the same maze",
+    "A photograph of the plate in dim light"
+   ],
+   "a": 1,
+   "why": "If they only follow wetness they will stay on the wet route. If they end up on the dry route that holds food, something more than wetness is steering.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A maze leaves a slime mould with one thick tube on the shortest route. Who decided which tubes to keep?",
+   "opts": [
+    "A leader cell at the front gave orders",
+    "The shortest tube grew out of the plate wall",
+    "No one. Busy tubes thickened and quiet tubes shrank",
+    "A brain-like lump inside the slime mould picked the route"
+   ],
+   "a": 2,
+   "why": "The rule works on every tube at once. A short tube carries more, grows thicker and carries more still, so no boss is needed.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A plant is dropped gently again and again, and the leaves stop folding. A sideways shake folds them at once. Why shake it?",
+   "opts": [
+    "To check the plants were not just worn out",
+    "To teach the plants a new trick",
+    "To warm the plants up",
+    "To make the drops stronger"
+   ],
+   "a": 0,
+   "why": "If shaking still folds the leaves, the plants can still move. So the stopping after drops is a learned change, not tiredness.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist sees marked carbon move from one tree to another through fungus threads. What is the careful conclusion?",
+   "opts": [
+    "Mother trees feed their young",
+    "Trees decide whom to help",
+    "The fungus is the boss of the forest",
+    "Some carbon moves, but whether it helps the other tree is argued"
+   ],
+   "a": 3,
+   "why": "Seeing the carbon move is a fact. Whether the amount helps the other tree and why is still being tested.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A slime mould avoids ground they crossed before, where they left a slime trail. Which kind of record is this?",
+   "opts": [
+    "A gene switched on for weeks",
+    "A mark left outside the body",
+    "A chemical tag count inside the cell",
+    "A new neuron"
+   ],
+   "a": 1,
+   "why": "The trail works as a memory kept outside the body, since the slime mould reads the trail later and steers away.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In the Turned Sprout Test, Maya lifts only the turned box and leaves the other untouched. What is wrong?",
+   "opts": [
+    "Nothing, a box should be left alone",
+    "The sprouts need more light",
+    "Handling differs, so something besides the turn has changed",
+    "The box should be turned twice"
+   ],
+   "a": 2,
+   "why": "A fair test changes only one thing. Both boxes must be lifted and put back, so the turn is the only difference.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "After a quarter turn, the sideways roots bend down a few millimetres behind the tip. What does this test show?",
+   "opts": [
+    "Which way a root grows depends on which way is down",
+    "Roots feel cold when turned",
+    "Roots need light to bend",
+    "Every root has a tiny brain at the tip"
+   ],
+   "a": 0,
+   "why": "The comparison box stayed straight and the turned roots bent, so the turn made the difference. The test shows the doing, not any feeling.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A student tests one turned root and sees no bend. She says roots do not bend. What is the best reply?",
+   "opts": [
+    "She is right, so stop",
+    "Use a bigger box",
+    "Turn the root twice as far",
+    "One root can be a fluke, so test three or more"
+   ],
+   "a": 3,
+   "why": "One try can be a fluke. A few roots tested together show what usually happens.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two researchers agree a bacterium compares sugar across time. One calls it thinking and one does not. What do they disagree about?",
+   "opts": [
+    "Whether the bacterium compares at all",
+    "Whether to use the word thinking for this doing",
+    "Whether a microscope works",
+    "Whether sugar exists"
+   ],
+   "a": 1,
+   "why": "They agree on the facts of what the cell does. The argument is about the word and where to draw its line.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about a slime mould can nobody yet answer by any experiment?",
+   "opts": [
+    "Whether there is anything it is like to be a slime mould",
+    "Whether they can cross a plate",
+    "Whether they speed up near food",
+    "Whether they leave a trail"
+   ],
+   "a": 0,
+   "why": "We can measure what a slime mould does. Science has no instrument that reads inner experience, in a slime mould or in another person.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do some researchers say thinking is not limited to beings with brains?",
+   "opts": [
+    "Because every cell has a small brain",
+    "Because brains were never needed by anyone",
+    "Sensing, weighing, acting and remembering all happen without neurons",
+    "Because plants have eyes"
+   ],
+   "a": 2,
+   "why": "The working list is met by single cells, slime moulds, plants and fungi. Other researchers reply that the word should still be kept for brains.",
+   "outcome": 5
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "What counts as thinking: sensing, comparing and remembering (core)",
+   "tier": "core",
+   "mins": 30,
+   "context": "This sheet checks that you can use the working list of thinking and say what the cells and beings in this lesson do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pot of water cools slowly. A frog who touched hot water stays away later. Which shows memory?",
+     "opts": [
+      "The frog, because an earlier event changed what the frog does later",
+      "The water, because it changed after being hot",
+      "Both, because both changed",
+      "Neither, because only people remember"
+     ],
+     "a": 0,
+     "why": "Memory in the working sense is a lasting change caused by a past event that changes what a being does later. Cooling is just a change, not a change in behaviour.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A bacterium who compares the sugar now with the sugar a few seconds ago is comparing across ____.",
+     "a": [
+      "time"
+     ],
+     "why": "A body too small to tell the sugar at the two ends compares at two moments instead.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A bacterium needs eyes to find food.",
+     "a": false,
+     "why": "False. A bacterium has thousands of sensor molecules in their skin. Sensors that fit sugar start a signal inside the cell.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is NOT on the working list of thinking?",
+     "opts": [
+      "Sensing",
+      "Choosing between two actions",
+      "Remembering",
+      "Having a face"
+     ],
+     "a": 3,
+     "why": "A face is a body part. The working list is about sensing, weighing, deciding, acting and remembering, which beings with no face also do.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each being by whether they have neurons.",
+     "cats": [
+      "Has neurons",
+      "No neurons"
+     ],
+     "items": [
+      [
+       "a house crow",
+       "Has neurons"
+      ],
+      [
+       "a slime mould",
+       "No neurons"
+      ],
+      [
+       "a moong root",
+       "No neurons"
+      ],
+      [
+       "a goat",
+       "Has neurons"
+      ],
+      [
+       "a bacterium",
+       "No neurons"
+      ]
+     ],
+     "a": "as given",
+     "why": "Neurons are nerve cells. Beings with a brain have them. Bacteria, slime moulds and plants have none, yet they sense and act.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each being to what they do.",
+     "pairs": [
+      [
+       "A bacterium",
+       "compares sugar across a few seconds"
+      ],
+      [
+       "A slime mould",
+       "thickens tubes on short routes"
+      ],
+      [
+       "A moong root",
+       "bends to grow down"
+      ],
+      [
+       "A fungus",
+       "spreads a web of threads"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each being does the doing in a different way, and none needs a brain.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in the order a bacterium follows when the sugar gets weaker.",
+     "a": [
+      "The sensors report less sugar than a few seconds ago",
+      "The cell tumbles sooner",
+      "The cell faces a new direction",
+      "The cell runs on again"
+     ],
+     "why": "The comparison starts the tumble. Then comes a new random direction. Then the run starts again.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A sprout is turned sideways. A day later the root points down. Which statement fits the evidence?",
+     "opts": [
+      "The root saw the floor",
+      "The root needed a brain to turn",
+      "The root sensed the Earth's pull and grew to the new down",
+      "The root was pushed by the tissue"
+     ],
+     "a": 2,
+     "why": "Starch grains settle to the low side of cells in the root cap. News passes to cells behind the tip, which grow unevenly and bend the root.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says only beings with a brain can choose. Give one fact from this lesson and say what it shows.",
+     "lines": 3,
+     "a": "A good answer names one piece of evidence, such as the maze test, and says what a slime mould did. It does not claim anyone knows what a slime mould feels.",
+     "why": "Evidence for what a being does can be given without claiming anything about feelings.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why is it important to repeat a test with 3 sprouts instead of 1?",
+     "lines": 2,
+     "a": "One sprout may not grow, may be damaged or may bend by chance. Three show what usually happens, so one try is not mistaken for a result.",
+     "why": "Repeating guards against a fluke.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a root that has been turned sideways. Show the tip, the place of the bend and an arrow for down.",
+     "a": "A sideways root with a marked tip, a bend a few millimetres behind the tip, and an arrow pointing to the ground.",
+     "why": "The sensing is at the tip and the bending is a few millimetres behind it.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Does sensing and acting without a brain count as thinking?",
+     "views": [
+      {
+       "who": "Researchers who study basal cognition",
+       "says": "Thinking started with the first cells. Neurons are cells that became fast at what all cells do."
+      },
+      {
+       "who": "Researchers who criticise this view",
+       "says": "Doing something clever is not the same as thinking. The word should be kept for beings with brains."
+      }
+     ],
+     "ask": "Which view would you pick, and what is the evidence you would want to see?",
+     "a": "Answers vary. A strong answer names one view, gives a reason and says what it would still like to know. No view is marked right.",
+     "why": "Scientists still argue about the word. Both sides agree on what the beings do.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Science has no final definition of ____, so scientists use a working list.",
+     "a": [
+      "thinking",
+      "cognition"
+     ],
+     "why": "Where science has no final definition, it uses a list that can be tested.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A mushroom is the whole fungus.",
+     "a": false,
+     "why": "False. A mushroom is only the part that makes spores. The main body is a web of threads called mycelium under the soil or wood.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why do researchers say a vaccine works through memory?",
+     "opts": [
+      "The body keeps the germ alive",
+      "Defence cells keep a record of a harmless piece of a germ",
+      "Blood turns into medicine",
+      "The brain stores the vaccine"
+     ],
+     "a": 1,
+     "why": "A vaccine shows the body a safe piece. Memory cells keep the lesson for years and act quickly if the real germ arrives.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Networks, signals and records without neurons (stretch)",
+   "tier": "stretch",
+   "mins": 35,
+   "context": "This sheet asks you to explain how cells, slime moulds, plants and fungi keep records and share news, and to weigh arguments.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a game, a bacterium tumbles on every turn and never runs. Compared with a run-and-tumble bacterium, where will they end up?",
+     "opts": [
+      "At the food faster",
+      "Wandering about, much slower to reach the food",
+      "At the food at exactly the same time",
+      "Further from the food on purpose"
+     ],
+     "a": 1,
+     "why": "Running on when the sugar rises is what makes the climb. Tumbling all the time is a random walk with no bias towards food.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Bacteria that count each other with signal chemicals are using ____ sensing.",
+     "a": [
+      "quorum"
+     ],
+     "why": "Each cell lets out a little signal. When enough builds up, the crowd acts together.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A slime mould is made of many cells joined together like a plant.",
+     "a": false,
+     "why": "False. In the crawling stage a slime mould is one giant cell with many nuclei.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each way of keeping a record to an example.",
+     "pairs": [
+      [
+       "A chemical tag count",
+       "a bacterium's sensors tell the last few seconds"
+      ],
+      [
+       "A gene switch",
+       "a cell keeps a gene on for weeks"
+      ],
+      [
+       "The body's own shape",
+       "a fungus keeps thick cords where food was"
+      ],
+      [
+       "A mark outside the body",
+       "a slime trail on the log"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are four known ways a record is kept without neurons. They differ in where the record sits.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A plant is cut on one leaf. After a few minutes, another leaf makes a defence chemical. What must have travelled?",
+     "opts": [
+      "The cut leaf itself",
+      "A message from the roots to the sky",
+      "Nothing, the second leaf is random",
+      "A signal from the cut leaf to the other leaf"
+     ],
+     "a": 3,
+     "why": "The change in the second leaf, caused by a cut elsewhere, means news travelled. In plants the news is often an electrical signal of moving ions.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these cells and beings in order of size, from smallest to biggest.",
+     "a": [
+      "A bacterium",
+      "A human white blood cell",
+      "A Stentor, a one-cell pond being",
+      "A slime mould crawling over a log"
+     ],
+     "why": "A bacterium is a few thousandths of a millimetre. A white blood cell is several times bigger. A Stentor is about half a millimetre. A slime mould can spread wider than a hand.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by what the evidence supports.",
+     "cats": [
+      "Well supported",
+      "Still argued"
+     ],
+     "items": [
+      [
+       "Slime moulds avoid their own old trails",
+       "Well supported"
+      ],
+      [
+       "Mother trees feed their young",
+       "Still argued"
+      ],
+      [
+       "A bacterium compares sugar across time",
+       "Well supported"
+      ],
+      [
+       "A cell feels pain",
+       "Still argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "What a being does can be measured. What it feels, or how big a helping effect is, is still argued or cannot be measured yet.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "The Turned Sprout Test only shows what roots do. Write one thing it cannot tell us and one test that might help.",
+     "lines": 3,
+     "a": "A strong answer says the test cannot show whether a root feels anything. It suggests a test, such as cutting off the root tip and checking whether bending still happens.",
+     "why": "A result shows the doing and leaves the experience and the inside workings open.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A fungus finds one block of wood, and later a second. Which result suggests the fungus keeps a record?",
+     "opts": [
+      "They put more threads towards the place where the first block was",
+      "The fungus is bigger",
+      "The wood gets darker",
+      "The room is warmer"
+     ],
+     "a": 0,
+     "why": "A lasting change in the body, caused by an earlier event, that changes what the fungus does is a memory in the working sense.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Give one similarity and one difference between your brain's memory and a fungus's memory.",
+     "lines": 3,
+     "a": "A good answer says both are lasting changes caused by past events that change what the being does. The difference could be neurons in the brain and threads or tags in the fungus.",
+     "why": "Memory in the working sense includes both. The ways of keeping it differ.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "A slime mould was put in a maze and chose the shortest route. Does this mean they decided?",
+     "views": [
+      {
+       "who": "A researcher who studies basal cognition",
+       "says": "The slime mould compared routes and kept the best, which is deciding in the working sense."
+      },
+      {
+       "who": "A researcher who prefers a narrow word",
+       "says": "A rule about tubes explains it, and nobody needs to decide. Calling it deciding adds nothing."
+      }
+     ],
+     "ask": "Which reading do you prefer, and what else would you like to know?",
+     "a": "Answers vary. Both agree on the tubes. They disagree on the word.",
+     "why": "The facts of the tube rule are agreed. Whether to call the result deciding is a choice about the word.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A fungus thread grows 2 millimetres in a day. How many days will it need to grow 3 centimetres?",
+     "a": "15",
+     "why": "3 centimetres is 30 millimetres, and 30 ÷ 2 = 15 days.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "The Tolkappiyam, a Tamil grammar, sorts living beings by their senses. What kind of idea is this?",
+     "opts": [
+      "A medicine",
+      "A kind of experiment",
+      "A classification by a chosen feature",
+      "A proof that plants think"
+     ],
+     "a": 2,
+     "why": "Sorting by a chosen feature is classification. It shows that thinkers asked this question long ago.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out: a white blood cell chasing a germ, a root bending down, a stone rolling down a slope, a bacterium running towards sugar.",
+     "a": "A stone rolling down a slope, because nothing in the stone senses and then changes what it does",
+     "why": "The others sense something and act on it in a way that depends on what they sensed. The stone is only pulled by gravity.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw five oat flakes joined by tubes. Make the tubes thick on short routes and thin elsewhere.",
+     "a": "Five dots, a few thick lines on the shorter routes and thinner lines on longer or little-used ones.",
+     "why": "A thick link shows heavy flow and a thin one shows little. This is how a slime mould's network is made.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "The chemical auxin helps carry news from the root tip to the ____ zone.",
+     "a": [
+      "bending",
+      "growing"
+     ],
+     "why": "Auxin moves to the lower side of a sideways root, slows the growth there and makes the root bend.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence, doubt and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 40,
+   "context": "This sheet asks you to judge evidence, find the weak point in a claim, and say what nobody knows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A newspaper says plants learn because touch-me-nots stopped folding after repeated drops. What is the best question to ask first?",
+     "opts": [
+      "Did the plants stop folding because of tiredness or because of learning?",
+      "Which newspaper wrote it?",
+      "Why are plants green?",
+      "How tall were the plants?"
+     ],
+     "a": 0,
+     "why": "The key control is a different shake that still folds the leaves. If it does, the plants were not worn out.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a result that has been tested only once, in one place, not be treated as settled?",
+     "opts": [
+      "Because new results are always wrong",
+      "Because science only counts old results",
+      "Another team may not be able to repeat it",
+      "Because one place has no plants"
+     ],
+     "a": 2,
+     "why": "Science trusts results that other teams repeat. Some claims about plants and fungi were not repeated later.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Should we say a fungus 'communicates' with trees?",
+     "views": [
+      {
+       "who": "Suzanne Simard and others",
+       "says": "Marked carbon moved between trees through fungal links, and this fits a helping network."
+      },
+      {
+       "who": "Researchers who reviewed the evidence in 2023",
+       "says": "The evidence for a helpful forest network is weaker than popular books say, so further tests are needed."
+      }
+     ],
+     "ask": "Which claim do you think is better supported today, and what would persuade you?",
+     "a": "Answers vary. A strong answer separates the movement of carbon, which is measured, from the claim that trees help each other, which is argued.",
+     "why": "Both views use real data, and the disagreement is about how far the data reach.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says a root that bends down must feel the Earth pulling. Why can science not yet say that?",
+     "lines": 3,
+     "a": "Science can say the root cap senses gravity and the root bends. It has no instrument to tell whether anything is felt, in a root or in another person.",
+     "why": "The difference is between what a being does and what it is like to be that being.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Because slime moulds are not made of nerve cells, they cannot learn.",
+     "a": false,
+     "why": "False. Slime moulds stop answering a harmless bitter bridge after some days, which is habituation, the simplest kind of learning.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "In the Turned Sprout Test, one root in Box A did not bend after 48 hours. What should you do?",
+     "opts": [
+      "Say roots do not bend",
+      "Throw out all the results",
+      "Turn the root again at once",
+      "Check it was alive and wet, then repeat the test"
+     ],
+     "a": 3,
+     "why": "One failed root may be dry or dead. The result of the other roots counts, and the test can be repeated, because one try can be a fluke.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Describe a test for whether a sprout's root senses gravity in the tip. You may use cutting off a tip.",
+     "lines": 3,
+     "a": "A strong answer cuts the tip off some roots and turns them as in the test. They should bend less or not at all, while untouched roots bend. It uses a comparison box and several roots.",
+     "why": "Cutting the tip separates the sensing place from the bending place.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Chalmers called the question of why any doing comes with an inner experience the hard problem. What does 'hard' mean here?",
+     "opts": [
+      "It needs too many sums",
+      "No instrument or known test can settle it",
+      "It is a school subject",
+      "Only children can ask it"
+     ],
+     "a": 1,
+     "why": "The hard problem is that science can follow what a brain or a cell does without explaining why anything is felt.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each question by whether it can be tested now.",
+     "cats": [
+      "Can be tested",
+      "Cannot yet be tested"
+     ],
+     "items": [
+      [
+       "Does a slime mould avoid their own trail?",
+       "Can be tested"
+      ],
+      [
+       "What is it like to be a slime mould?",
+       "Cannot yet be tested"
+      ],
+      [
+       "Do sprouts bend after a quarter turn?",
+       "Can be tested"
+      ],
+      [
+       "Is there a first moment of inner experience in a cell?",
+       "Cannot yet be tested"
+      ]
+     ],
+     "a": "as given",
+     "why": "A testable question describes something that can be measured. The others are about inner experience, which has no instrument.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a fair test in order.",
+     "a": [
+      "Decide what changes and what stays the same",
+      "Make a guess and say why",
+      "Run the test several times",
+      "Compare results and say what the test cannot show"
+     ],
+     "why": "A fair test starts with one change and a guess. It repeats and then asks what the result cannot tell us.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "In a test, 3 turned roots and 3 comparison roots are watched. All 3 turned roots bend and none of the others do. How many roots bend?",
+     "a": "3",
+     "why": "Only the 3 turned roots bent. The comparison roots stayed straight, which shows the turn made the difference.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Write one question about thinking that nobody can answer yet. Say how someone might try to find out.",
+     "lines": 3,
+     "a": "A good answer asks, for example, whether any being without a brain has inner experience. It suggests a way to explore it, such as better ways to compare behaviour.",
+     "why": "Open questions are the edge of what is known. Good ones say how a test might begin.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A fair test can show what a root does and also what it feels.",
+     "a": false,
+     "why": "False. A test can show what a root does. Science has no instrument that shows whether a root, or another person, feels anything.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Chemical tag, gene switch, mark outside the body, mirror.",
+     "a": "Mirror, because it is not one of the four known ways to keep a record without neurons",
+     "why": "The other three are ways a record is kept without neurons. A mirror keeps no record.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Calling a root's bending thinking is a fact that every scientist accepts.",
+     "a": false,
+     "why": "False. Scientists agree on what the root does. They argue about whether the word thinking should be used for it.",
+     "outcome": 5
+    }
+   ]
+  }
+ ]
 }

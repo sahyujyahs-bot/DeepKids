@@ -455,33 +455,32 @@
   "note": "A made-up story set in Thanjavur, Tamil Nadu. Revathi, Imran, Nila and the dance debut are imagined. What is real: an electronic flash charges a capacitor to about 300 volts over a few seconds and empties it through a xenon tube in about a thousandth of a second, and the capacitor inside can give a dangerous shock even with the cells taken out.",
   "text": [
    "The hall behind the Big Temple was hot, and the nadaswaram player was tuning. In forty minutes a girl named Nila would dance her arangetram, her first full performance, and Revathi akka had been hired to photograph it.",
-   "Imran was twelve and had been Revathi's helper for three weeks. He carried the bags. He was not yet allowed to touch the big camera. Today she handed him the old flash gun, a black box the size of a tiffin carrier's lid, and four pencil cells.",
+   "Imran was twelve and had been Revathi's helper for three weeks. He carried the bags. Today she handed him the old flash gun, a black box the size of a tiffin carrier's lid, and four pencil cells.",
    "'Load it. Mind the plus and minus.'",
-   "He loaded it and pushed the switch. The box began to sing, a thin note climbing higher and higher like a mosquito going up a staircase. After about four seconds a small orange light came on and the note held steady.",
+   "He loaded it and pushed the switch. The box began to sing, a thin note climbing like a mosquito going up a staircase. After about four seconds an orange light came on and the note held steady.",
    "'Now it is ready,' said Revathi. 'Fire it at the wall.'",
    "He pressed the button. The wall jumped out white, every crack and nail in it, and was gone. The orange light went out. The mosquito started up the staircase again.",
    "Imran blinked the green spots away. 'Akka, these are the same cells as in my torch. My torch does not do that.'",
    "'No. What does your torch do?'",
    "'It is... yellow. It lasts all night if there is a power cut.'",
    "'So the cells have plenty in them. All night's worth. Why is the torch so dim, then?'",
-   "He had no answer. Revathi sat on a folding chair and began cleaning a lens.",
-   "'A cell is a slow giver,' she said. 'Inside it, chemicals have to change before any electricity comes out, and chemicals take their time. You cannot hurry a cell any more than you can hurry rice. So the torch sips, and glows, and lasts. The flash wants the opposite. It wants a small amount, all at once. So for four seconds the box takes a sip, and a sip, and a sip from the cells, and puts each sip aside. Then it lets all of them go together, in one thousandth of a second.'",
+   "He had no answer.",
+   "'A cell is a slow giver,' she said. 'Chemicals have to change inside it before any electricity comes out, and chemicals take their time. You cannot hurry a cell any more than you can hurry rice. The flash wants a small amount all at once. So for four seconds the box takes a sip, and a sip, and a sip from the cells, and puts each aside. Then it lets them all go together, in one thousandth of a second.'",
    "'Puts them aside where?'",
    "'In a part called a capacitor. Two long strips of metal foil rolled up, with a skin between so thin you could not see its edge. The box pulls electrons off one strip and crowds them onto the other. They badly want to go back. The skin will not let them. That is all the saving is.'",
    "Imran turned the box over. 'So it fills up with electricity.'",
-   "'That is what I thought for years,' said Revathi. 'It is not quite right. Nothing is added. Count the electrons in that part before and after, and the number is the same. They have only been moved from one strip to the other. Have you seen the archers at the school ground?'",
+   "'That is what I thought for years,' said Revathi. 'But nothing is added. Count the electrons in that part before and after, and the number is the same. They have only been moved from one strip to the other. Have you seen the archers at the school ground?'",
    "'Yes.'",
    "'When a girl draws her bow, what has she put into it?'",
    "'Nothing. She pulled it.'",
-   "'She pulled it out of its resting shape, slowly, with all the strength of her back. And when she lets go?'",
+   "'She pulled it out of its resting shape, slowly. And when she lets go?'",
    "'It goes back. Fast.'",
-   "'Slow in, fast out. The bow has nothing extra in it. It has been pulled apart from where it wants to be. That box in your hand is a bow that draws itself in four seconds and looses in a thousandth of one.'",
-   "On the stage the drummer struck a few test beats on the mridangam. Each beat was there and gone.",
-   "'And never,' said Revathi, without looking up, 'never open that box. Not even with the cells out. The bow stays drawn for days. A repair man in Kumbakonam does it for me, and he empties it first with a special tool.'",
+   "'Slow in, fast out. The bow has nothing extra in it. It has been pulled from where it wants to be. That box is a bow that draws itself in four seconds and looses in a thousandth of one.'",
+   "'And never,' said Revathi, without looking up, 'never open that box. Not even with the cells out. The bow stays drawn for days. A repair man in Kumbakonam empties it first, with a special tool.'",
    "Imran held the box a little further from his chest.",
-   "The music began. Nila came on in green and gold. Half an hour in, there was a place where she sprang straight up with both knees bent and her arms flung wide. Revathi had told Imran exactly when. He raised the flash gun. The orange light was on.",
+   "The music began. Nila came on in green and gold. Half an hour in, she sprang straight up with both knees bent and her arms flung wide. Revathi had told Imran exactly when. He raised the flash gun. The orange light was on.",
    "White.",
-   "Later, on the small screen at the back of the camera, they looked. Nila hung in the air a hand's height above the boards. Her anklet bells were sharp enough to count. A bead of sweat stood beside her ear, perfectly round.",
+   "Later, on the small screen at the back of the camera, they looked. Nila hung in the air a hand's height above the boards. Her anklet bells were sharp enough to count.",
    "'She was never still like that,' Imran said. 'Not for a moment.'",
    "'For one thousandth of a second she was,' said Revathi. 'Everything is, if you look quickly enough. The cells could not have shown you. They had the energy, and no way to hurry.'",
    "Imran looked at the four small cells in his palm, and at the picture, and back. 'It is the same energy,' he said slowly. 'Only squeezed.'",
@@ -674,6 +673,1334 @@
    "defibrillator",
    "field",
    "fair test"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Capacitor",
+   "meaning": "A part with two conductors close together and an insulator between them. It keeps charge apart and gives it back all at once.",
+   "example": "A camera flash unit uses a capacitor to store energy for a bright flash.",
+   "art": "Two metal sheets with a thin layer between them, rolled into a can."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of matter that comes in two kinds, positive and negative. Like charges push apart and unlike charges pull together.",
+   "example": "A rubbed balloon gets charge and sticks to a wall.",
+   "art": "A plus and a minus with an arrow between them."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle with a negative charge. Electrons move in wires and onto and off the plates of a capacitor.",
+   "example": "In a charged capacitor one plate has extra electrons and the other has the same number missing.",
+   "art": "A tiny dot marked minus moving along a wire."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A material that lets electric charge move through it easily, such as copper or aluminium foil.",
+   "example": "The metal plates of a capacitor are conductors.",
+   "art": "A copper wire with arrows along it."
+  },
+  {
+   "term": "Insulator",
+   "meaning": "A material that does not let charge move through it, such as plastic or dry air.",
+   "example": "The thin layer between the plates of a capacitor is an insulator.",
+   "art": "A thin gap between two metal sheets."
+  },
+  {
+   "term": "Electric current",
+   "meaning": "Charge moving along a path, such as electrons moving through a wire.",
+   "example": "The current from the capacitor lights the LED.",
+   "art": "Arrows along a loop of wire."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "The push that moves charge, measured in volts. Two pencil cells in a row give 3 volts.",
+   "example": "A voltage of 3 volts is a gentle push that is safe to touch.",
+   "art": "A battery with a plus and a minus and an arrow."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit of voltage. A pencil cell gives about 1.5 volts.",
+   "example": "A camera flash raises 3 volts to about 300 volts inside.",
+   "art": "A cell marked 1.5 volts."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What is needed to make things move, heat up or light up. Science has no final definition of energy beyond what it can do and how it is counted.",
+   "example": "A charged capacitor holds energy that lights an LED.",
+   "art": "A bow drawn back with arrows showing a release."
+  },
+  {
+   "term": "Joule",
+   "meaning": "The unit of energy. A charged 4,700 microfarad capacitor at 3 volts holds about 0.02 joules.",
+   "example": "Lifting a small apple by a metre takes about 1 joule.",
+   "art": "A small apple on a table with an arrow up."
+  },
+  {
+   "term": "Farad and microfarad",
+   "meaning": "A farad is the unit of capacitance. A microfarad is a millionth of a farad. The capacitors used here hold 4,700 microfarads.",
+   "example": "A flash capacitor may hold about 100 to 200 microfarads.",
+   "art": "A capacitor labelled with the number and a microfarad sign."
+  },
+  {
+   "term": "Capacitance",
+   "meaning": "How much charge a capacitor can separate for each volt of push. It grows with larger plates, a thinner gap and a better insulator.",
+   "example": "Joining two capacitors side by side doubles the capacitance.",
+   "art": "Two plates of different sizes with the bigger one holding more."
+  },
+  {
+   "term": "Leyden jar",
+   "meaning": "The first device that held a large charge, a glass jar with metal foil on the inside and the outside, made in 1745. It is a capacitor.",
+   "example": "Early experimenters charged Leyden jars from static machines.",
+   "art": "A glass jar coated in foil with a metal rod."
+  },
+  {
+   "term": "LED",
+   "meaning": "A small light that glows when a current passes through it the right way round. Its longer leg goes to the plus side.",
+   "example": "A red LED glows from the charge stored in the capacitor.",
+   "art": "A small dome light with two legs of different length."
+  },
+  {
+   "term": "Resistor",
+   "meaning": "A part that holds back the flow of current. It protects an LED and sets how fast a capacitor empties.",
+   "example": "A 1,000 ohm resistor sits between the capacitor and the LED.",
+   "art": "A small tube with coloured bands."
+  },
+  {
+   "term": "Ohm",
+   "meaning": "The unit of resistance. A resistor of 1,000 ohms is also written 1 kilo-ohm.",
+   "example": "A larger number of ohms means a smaller current for the same voltage.",
+   "art": "A resistor marked 1 k."
+  },
+  {
+   "term": "Cell",
+   "meaning": "A small unit that makes electricity from chemicals. A pencil cell is a cell of 1.5 volts. Two joined end to end give 3 volts.",
+   "example": "The flash unit in the story uses pencil cells.",
+   "art": "A pencil cell with a plus mark on one end."
+  },
+  {
+   "term": "Static electricity",
+   "meaning": "Charge held on a thing that cannot lose it easily, such as a rubbed balloon.",
+   "example": "A rubbed comb picks up small scraps of paper.",
+   "art": "A balloon with plus signs sticking to a wall."
+  },
+  {
+   "term": "Mains electricity",
+   "meaning": "The strong electricity in the wall sockets of a house. It can cause serious harm. This lesson never uses it.",
+   "example": "A socket in the wall carries mains electricity.",
+   "art": "A wall socket with a red cross."
+  },
+  {
+   "term": "Flash unit",
+   "meaning": "The part of a camera that gives a very bright light for a thousandth of a second, using a capacitor.",
+   "example": "A flash unit takes a few seconds to charge and a thousandth of a second to flash.",
+   "art": "A camera with a bright burst and a rising whine."
+  },
+  {
+   "term": "Defibrillator",
+   "meaning": "A medical machine that charges a capacitor and then sends a short burst across a person's chest to restart the heart. It is used only by trained helpers.",
+   "example": "Defibrillators are kept in some airports and railway stations.",
+   "art": "A box with two pads and a heart symbol."
+  },
+  {
+   "term": "Membrane",
+   "meaning": "A thin skin. The membrane round every living cell is made of fats, which are insulators.",
+   "example": "A cell's membrane keeps charges apart like a capacitor.",
+   "art": "A cell with a thin double line around it."
+  },
+  {
+   "term": "Lightning",
+   "meaning": "A giant spark between a cloud and the ground or between clouds, when separated charge breaks through the air.",
+   "example": "A storm cloud and the ground form a capacitor many kilometres wide.",
+   "art": "A jagged line between a cloud and a hill."
+  },
+  {
+   "term": "Supercapacitor",
+   "meaning": "A capacitor that holds far more charge than an ordinary one, used in some buses and machines that need quick bursts of power.",
+   "example": "Some buses recharge a supercapacitor at each stop.",
+   "art": "A large cylinder with a bus behind it."
+  },
+  {
+   "term": "Dielectric",
+   "meaning": "The insulator between the plates of a capacitor. Its molecules turn and stretch a little, so it helps the capacitor hold more.",
+   "example": "The thin skin in the story's capacitor is a dielectric.",
+   "art": "A layer between two plates with small turned arrows."
+  },
+  {
+   "term": "Polarity",
+   "meaning": "The matter of which leg is plus and which is minus. A capacitor with a stripe must have the striped leg joined to the minus side.",
+   "example": "Putting a capacitor in the wrong way round can ruin it.",
+   "art": "A capacitor with a stripe on one side and a minus sign."
+  },
+  {
+   "term": "Battery",
+   "meaning": "Two or more cells joined together. The word was first used by Franklin for joined jars.",
+   "example": "Two pencil cells in a holder make a battery of 3 volts.",
+   "art": "Two cells in a holder."
+  },
+  {
+   "term": "Fair test",
+   "meaning": "A test in which one thing changes, everything else stays the same, and the test is repeated.",
+   "example": "In the Borrowed Glow Test only the charging time, the number of capacitors or the legs touched change.",
+   "art": "Two matching set-ups with one part different."
+  },
+  {
+   "term": "Condenser",
+   "meaning": "Alexandro Volta's old word for a capacitor, because it seemed to condense charge into a small space.",
+   "example": "An old radio manual may call a capacitor a condenser.",
+   "art": "An old radio with a labelled part."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Slow in, fast out: a flash game with beans",
+   "mins": 20,
+   "players": "alone, with a parent or with friends. 1 to 4 players.",
+   "context": "This is a game about charging a capacitor slowly and letting it go in a flash. Each player has a capacitor mat with 8 boxes. Beans stand for charge. A flash scores more when the capacitor holds more charge, but waiting has risks.",
+   "setup": [
+    {
+     "art": "Each player's capacitor mat, a row of 8 numbered boxes on a sheet of paper, with a dish of beans nearby.",
+     "caption": "1. Draw a row of 8 boxes on a sheet for each player, and number them 1 to 8. Keep a dish of dry beans."
+    },
+    {
+     "art": "A die on the table next to a card that says 1 leak, 6 high jump.",
+     "caption": "2. Keep one die for the group and a card that says what a roll of 1 and a roll of 6 mean."
+    },
+    {
+     "art": "A score sheet with 12 rows and a column for each player.",
+     "caption": "3. Make a score sheet with a row for each turn and a column for each player."
+    }
+   ],
+   "rules": [
+    "Each player has a mat with 8 boxes, one for each unit of charge. Beans are the charge. Every player starts with an empty capacitor and 0 points.",
+    "Players take turns in the same order. Each player has 12 turns.",
+    "At the start of your turn, roll the die. If it shows 1, the capacitor leaks, and you take 1 bean off the mat if there is one. If it shows 6, it is a high jump, and a flash this turn scores double. Any other number does nothing.",
+    "Then choose one of two things. Charge: add 1 bean to the next box. Flash: score the number of beans multiplied by itself, then take all the beans off the mat.",
+    "If you charge when all 8 boxes are full, the capacitor is over its rating and fails. You lose all your beans, and your turn ends with no score.",
+    "On your twelfth turn, you must flash if you hold any beans. A capacitor that is never released gives no light, so unreleased charge scores nothing.",
+    "A flash with 4 beans scores 16 points. A flash with 8 beans scores 64. Double the charge gives four times the points. Say this aloud when it comes up.",
+    "After the twelfth turn of every player, add up the scores. The player with the most points wins. Tied players share the win.",
+    "Every player takes the same number of turns, so the game works for 2, 3 or 4 players.",
+    "A single player plays all 12 turns and tries to beat their own score the next day."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Draw the mats, number the boxes 1 to 8, and put out the dish of beans, a die and the score sheet. Read the rules together.",
+     "say": "A flash is charged slowly and released in a thousandth of a second. In this game you charge for many turns and flash once or twice. Why might waiting pay?",
+     "kid": "Draw the mat. Get the beans and the die ready.",
+     "adult": false,
+     "parent": "Beans are small parts. Keep them away from children under 5. Use buttons or paper squares instead for a young child."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play all 12 turns each. After every flash, say how many beans were used and how many points they scored. When someone rolls a 6, say it is a high jump.",
+     "say": "Should you flash now, or charge one more? What could go wrong if you wait?",
+     "kid": "Roll. Then charge or flash. Say your score aloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A flash with 4 beans scores 16 points. How many points would a flash with 8 beans score, and what does that show?",
+       "good": [
+        "64 points, which is 4 times as many. Doubling the charge gives four times the energy.",
+        "Double the beans gives four times the points, which is the square rule for energy."
+       ]
+      }
+     ],
+     "parent": "Energy in a capacitor grows with the square of the voltage, and the voltage is proportional to the charge. That is why the points are the beans multiplied by themselves."
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Add up the scores. Talk about the best plan. Was it better to flash often or to wait?",
+     "say": "What plan scored the most? What did the leak and the failure do to the plans?",
+     "kid": "Add up the scores. Which plan worked best?",
+     "adult": false,
+     "think": "Why does a camera flash take seconds to charge and only a thousandth of a second to flash?"
+    }
+   ],
+   "printables": [
+    {
+     "kind": "mats",
+     "title": "Capacitor mat, one for each player: a row of 8 boxes written out",
+     "items": [
+      "Box 1",
+      "Box 2",
+      "Box 3",
+      "Box 4",
+      "Box 5",
+      "Box 6",
+      "Box 7",
+      "Box 8"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "Die card: 3 lines to copy",
+     "items": [
+      "Roll of 1: the capacitor leaks. Take 1 bean off the mat if there is one.",
+      "Roll of 6: a high jump. A flash this turn scores double.",
+      "Roll of 2, 3, 4 or 5: nothing happens."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: 12 rows for turns, with a column for each player's points and a total row",
+     "items": [
+      "Turn 1 to turn 12: points for each player.",
+      "Total: add each column."
+     ]
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Borrowed Glow Test: what does a capacitor hold, and for how long?",
+   "mins": 42,
+   "days": 1,
+   "question": "If you charge a capacitor from two pencil cells and then take the cells away, how long will the capacitor light a small LED? Does the charging time change the glow? Does a second capacitor change it?",
+   "predict": "Before each run, guess how many seconds the glow will last and say why. Will 20 seconds of charging last longer than 1 second? Will two capacitors last longer than one?",
+   "fair_test": "The LED, the resistor, the two cells and the room light stay the same in every run. In Part 1 only the charging time changes. In Part 2 only the number of capacitors changes. In Part 3 only the number of legs touched to the cells changes. Each run is done three times, because one try can be a fluke, and the middle time is used.",
+   "results_table": [
+    "Part and set-up",
+    "Run 1 (seconds)",
+    "Run 2 (seconds)",
+    "Run 3 (seconds)",
+    "Middle (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "capacitors of 4,700 microfarads, rated 16 volts or more",
+     "qty": 2,
+     "buy": "b-capacitors"
+    },
+    {
+     "item": "red LED, 5 millimetres",
+     "qty": 1,
+     "buy": "b-led"
+    },
+    {
+     "item": "resistor of 1,000 ohms (brown, black, red bands)",
+     "qty": 1,
+     "buy": "b-resistors"
+    },
+    {
+     "item": "fresh pencil cells in a two-cell holder, or taped end to end to give 3 volts",
+     "qty": 2,
+     "buy": "b-cells"
+    },
+    {
+     "item": "short wires with crocodile clips",
+     "qty": 4,
+     "buy": "b-clips-wires"
+    },
+    {
+     "item": "a stopwatch or a clock with a seconds hand",
+     "qty": 1
+    },
+    {
+     "item": "a dim room or a dark corner of a room",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the results table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for all three parts. Circle the middle time for each set-up. Write three sentences: what I think, what I saw, why. Then write what this test cannot tell us.",
+   "safety": "The only electricity used is two fresh pencil cells, which give 3 volts. Never use the mains, never open a device and never use a capacitor from a camera flash or a fan. A capacitor from an old flash or a fan can injure even with the power off. If a capacitor, a wire or a cell feels warm, stop and let it cool.",
+   "context": "In this experiment you charge a capacitor from two pencil cells, take the cells away and see how long the capacitor lights a small LED. You find what changes the time and what does not.",
+   "setup": [
+    {
+     "art": "Two pencil cells in a holder, a capacitor with a stripe, a red LED and a resistor laid out on a table.",
+     "caption": "1. Lay out the cells, capacitors, LED and resistor. Find the striped leg on the capacitor and the longer leg on the LED."
+    },
+    {
+     "art": "A capacitor with its legs touching the plus and minus ends of the cells, the striped leg on the minus end.",
+     "caption": "2. Part 1: touch the capacitor's legs to the cells for 1 second, the striped leg to the minus end."
+    },
+    {
+     "art": "The capacitor joined to the resistor and the LED, with the LED glowing.",
+     "caption": "3. Move the capacitor to the LED and resistor. The striped leg goes to the LED's shorter leg. Time the glow in a dim room."
+    },
+    {
+     "art": "Two capacitors joined side by side, stripe to stripe, with the LED glowing.",
+     "caption": "4. Part 2: join the two capacitors side by side and charge for 5 seconds. Part 3: touch only one leg to the cells."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Join the resistor to the LED's longer leg with a clip. Touch the other end of the resistor to the plus end of the cells and the LED's shorter leg to the minus end. The LED should glow steadily. This checks the LED, the resistor and the cells. Then disconnect.",
+     "say": "The cells can light the LED while they are joined. We will take the cells away and see if the capacitor can do it. What do you think will happen?",
+     "kid": "Check the LED glows when joined to the cells through the resistor.",
+     "adult": false,
+     "parent": "If the LED does not glow, turn it round. The longer leg is plus. Check that the cells are fresh and face the right way in the holder."
+    },
+    {
+     "id": "e1s2",
+     "mins": 10,
+     "do": "Part 1. Touch the capacitor's legs to the cells for 1 second, the striped leg to the minus end. Then take it away and join it to the resistor and LED. The capacitor's plain leg goes through the resistor to the LED's longer leg. The striped leg goes to the LED's shorter leg. In a dim room, time how long the glow lasts, until it is too faint to see. Do this three times with 1 second of charging. Write each time. Ask for the guess before each run.",
+     "say": "Will charging for longer give a longer glow? Say why before you try. How long do you think this one will last?",
+     "kid": "Charge for 1 second. Move the capacitor to the LED. Time the glow. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do you think 20 seconds of charging will light the LED longer than 1 second? Why?",
+       "good": [
+        "Longer charging will fill it more, so the glow will be longer.",
+        "It may fill very fast, so charging longer may make no difference."
+       ]
+      }
+     ],
+     "parent": "A capacitor fills from fresh cells in a few thousandths of a second, so the time is not changed by charging for longer. A calculation, not yet tried, gives a glow of about 10 to 20 seconds, depending on how dim a glow you can still see. If a capacitor is put in the wrong way round it will not glow, and a capacitor can be ruined, so check the stripe each time."
+    },
+    {
+     "id": "e1s3",
+     "mins": 8,
+     "do": "Now repeat Part 1 with 5 seconds of charging and then with 20 seconds. Do each three times. Write all the times and the middle for each. Let the glow fade completely before each new charge.",
+     "say": "Did the longer charging give a longer glow? What does that tell you about how fast the capacitor fills?",
+     "kid": "Charge for 5 seconds, then 20 seconds. Do each three times. Write the times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The glow lasted about the same each time. What does that tell you about how fast the capacitor fills?",
+       "good": [
+        "It fills much faster than a second, so 1 second is already enough.",
+        "It was full almost at once, so charging longer added nothing."
+       ]
+      }
+     ],
+     "parent": "The times should be about the same, as the capacitor is full within a small part of a second. Differences are mostly from timing the end of the glow by eye. There is no need to empty between runs, because each charge refills the capacitor to the same voltage. Let the glow fade before the next charge."
+    },
+    {
+     "id": "e1s4",
+     "mins": 8,
+     "do": "Part 2. Join the two capacitors side by side, stripe to stripe and plain leg to plain leg. Charge them together for 5 seconds. Move them together to the LED and resistor. Time the glow. Do this three times. Compare the middle time with the middle time for one capacitor charged for 5 seconds.",
+     "say": "Two capacitors side by side. Will the glow be longer? By how much?",
+     "kid": "Join two capacitors. Charge for 5 seconds. Time the glow. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many times longer was the glow with two capacitors, and why?",
+       "good": [
+        "About twice as long. Two capacitors hold twice as much charge at the same voltage.",
+        "Side by side, the plates add up, so the same push separates twice as much charge."
+       ]
+      }
+     ],
+     "parent": "Capacitors joined side by side hold the sum of their capacitances at the same voltage. The glow should last about twice as long, and a calculation gives about 20 to 40 seconds."
+    },
+    {
+     "id": "e1s5",
+     "mins": 6,
+     "do": "Part 3, the One Wire check. Empty both capacitors by joining the legs of each to the two ends of the resistor for one minute. Then touch only one leg of one capacitor to one end of the cells. Do not touch the other leg to anything. Move the capacitor to the LED and test it. There should be no glow. Then repeat with both legs on the cells, and the LED should glow.",
+     "say": "If only one leg is joined to the cells, will the capacitor fill? What do you think? Say why.",
+     "kid": "Empty the capacitor. Touch one leg to the cells. Test the LED. Then do it with both legs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does touching only one leg not fill the capacitor?",
+       "good": [
+        "Electrons can only go onto one plate while the same number leave the other plate. With one leg joined, they have nowhere to go.",
+        "Charge is moved from one plate to the other, not poured in."
+       ]
+      }
+     ],
+     "parent": "This is the key result. A capacitor does not take in charge. It moves charge from one plate to the other, so it needs both legs joined. The empty-through-the-resistor minute is a safe way to empty a capacitor.",
+     "wait": "Leave the capacitors joined across the resistor for a minute."
+    },
+    {
+     "id": "e1s6",
+     "mins": 4,
+     "do": "Fill in the table. Write three sentences: what I think, what I saw, why. Write what this test cannot tell us, such as how much energy the capacitor held, or what charge itself is. Empty the capacitors across the resistor before putting them away.",
+     "say": "The cells were out of the loop and the LED still glowed. Where did the glow come from? What did the capacitor really hold?",
+     "kid": "Write what I think, what I saw and why. Write what the test cannot show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the glow come from, when the cells were away?",
+       "good": [
+        "From the charge that the capacitor had separated, which went back through the LED.",
+        "The capacitor held energy in separated charge, and gave it back."
+       ]
+      }
+     ],
+     "parent": "The test shows what changes the time and what does not. It cannot show what charge is, or how much energy was held, without a meter. Science has no final answer to what charge is.",
+     "think": "Nothing was added to the capacitor, and yet it lit a lamp. Where was the energy?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Slow in, fast out: a rubber band and a paper ball",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you pull a rubber band back slowly and let it go fast, and see that the same energy that took many seconds to put in can come out in a fraction of a second. This is the same pattern as a camera flash.",
+   "materials": [
+    {
+     "item": "a thick rubber band",
+     "qty": 1,
+     "buy": "b-bands"
+    },
+    {
+     "item": "two books or two steel tumblers as posts",
+     "qty": 2
+    },
+    {
+     "item": "a ball of paper the size of a marble",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a measuring tape",
+     "qty": 1
+    },
+    {
+     "item": "a clear floor space of 3 metres",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Pull the band back by 5, 10 and 15 centimetres, release the paper ball and measure how far it flies."
+    }
+   ],
+   "record": "Write the pull-back and the distance the ball flew for each of three tries. Write the middle distance for each pull-back. Say what changed and what stayed the same.",
+   "safety": "Fire the ball only along the floor, away from anyone's face. Do not stretch the rubber band beyond 15 centimetres, since a band can snap.",
+   "setup": [
+    {
+     "art": "Two books standing 12 centimetres apart on a table with a rubber band stretched between them and a paper ball resting against the band.",
+     "caption": "1. Stand two books 12 centimetres apart. Stretch a rubber band between them."
+    },
+    {
+     "art": "A hand pulling the paper ball back along a ruler to 5 centimetres.",
+     "caption": "2. Pull the ball back 5 centimetres along a ruler, slowly, in about 5 seconds."
+    },
+    {
+     "art": "A paper ball flying along the floor with a tape measure beside it.",
+     "caption": "3. Let go at once and measure how far the ball flies."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Set up the books and the band. Pull the paper ball back 5 centimetres along the ruler, slowly, taking about 5 seconds. Let go. Measure how far it flies. Do three tries. Then pull back 10 centimetres and 15 centimetres, three tries each.",
+     "say": "It takes you 5 seconds to pull the ball back. How long will the ball take to fly off? How far will it go?",
+     "kid": "Pull the ball back slowly. Let go. Measure the distance. Do each pull-back three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The pull took 5 seconds. The release took a fraction of a second. What does that tell you about where the energy was?",
+       "good": [
+        "It was stored in the band while I pulled, and came out fast.",
+        "The band held the energy I put in slowly."
+       ]
+      }
+     ],
+     "parent": "Typical results: the ball flies about half a metre for a 5-centimetre pull, and several metres for 15 centimetres. A good flight is not guaranteed, so the pattern across the three pull-backs matters more than the exact number."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Now try to give the ball the same push by hand, slowly, over about 5 seconds, using the same distance. Notice that the ball hardly moves. Then flick it quickly with a finger and see it go farther. Say what the band does that a slow hand cannot.",
+     "say": "What did the band do that your slow hand could not? Where did the energy come from?",
+     "kid": "Push the ball slowly by hand. Flick it fast. Compare with the band.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How is the band like the flash unit in the story?",
+       "good": [
+        "Both are filled slowly and let go in a fraction of a second.",
+        "The band is pulled out of its resting shape. The flash separates charges, and both give back fast."
+       ]
+      }
+     ],
+     "parent": "The band is a bow, as in the story. Nothing is added to it. It is pulled out of its resting shape and gives the energy back as it returns. A capacitor is pulled out of its resting state in the same way, by separating charges."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Look at the three pull-backs. Does a pull twice as long make the ball fly twice as far, or farther? Say why you think so. Say what would happen if the band were too strong.",
+     "say": "What happens when you pull twice as far? What would a stronger band do? Where does this pattern appear in a camera?",
+     "kid": "Compare the three pull-backs. Which flew farthest?",
+     "adult": false,
+     "think": "Do you think a capacitor with twice the charge gives twice the flash, or more?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "What does a touchscreen feel? A test with everyday things",
+   "mins": 20,
+   "days": 1,
+   "context": "A touchscreen works because every crossing of two lines under the glass is a tiny capacitor, and a finger changes it. In this activity you test which things the screen feels and which it does not.",
+   "materials": [
+    {
+     "item": "a phone or tablet that you may use for the test",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, a plastic pen, a steel spoon, a dry cloth, a glove, a piece of foil and a slice of cucumber",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the table of results",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Touch each thing to the screen and record whether the screen feels it."
+    }
+   ],
+   "record": "Make a table with each thing in one column and Yes or No for whether the screen feels it. Write what the things that work have in common.",
+   "safety": "Keep the phone away from water. Use only a dry, clean cloth and a slice of cucumber that is wiped dry, never wet food.",
+   "setup": [
+    {
+     "art": "A phone lying on a table with the screen on a drawing app, and a row of items beside it.",
+     "caption": "1. Open a plain drawing app or a clean home screen. Line up the things to test."
+    },
+    {
+     "art": "A fingertip drawing a line on the screen and a pencil next to it making no line.",
+     "caption": "2. Touch each thing to the screen and drag it a little."
+    },
+    {
+     "art": "A table with Yes and No against each item.",
+     "caption": "3. Write whether the screen felt each thing."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Open a drawing app or a page where touches show. Touch the screen with a fingertip and drag. Note it works. Then try each thing in turn: the pencil's wood end, the plastic pen, the steel spoon held in your hand, the dry cloth, the glove, the foil held between your finger and the glass, and the cucumber slice. Write Yes or No.",
+     "say": "Which things do you think the screen will feel? What do they have in common?",
+     "kid": "Try each thing on the screen. Write Yes or No for each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which things did the screen feel?",
+       "good": [
+        "The finger, the cucumber and the foil in my hand, which are conductors.",
+        "The things that let charge move did, and the plastic and wood did not."
+       ]
+      }
+     ],
+     "parent": "A finger is a conductor, because the body is mostly salty water. A steel spoon often works when held in the hand, because the hand and spoon together act as a conductor. A plastic pen, dry wood and cloth are insulators and usually do not work. Results vary by phone, so record what happens."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Look at the table. Sort the things into the ones that are conductors and the ones that are insulators. Say what a touchscreen feels: it feels a conductor that comes close.",
+     "say": "What do the things that worked have in common? What does the screen feel?",
+     "kid": "Sort the things into conductors and insulators.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a touchscreen feel when you touch it?",
+       "good": [
+        "A conductor coming close, which changes the charge stored at that spot.",
+        "Each crossing is a tiny capacitor, and your finger changes it."
+       ]
+      }
+     ],
+     "parent": "Under the glass, a grid of see-through conducting lines forms a tiny capacitor at each crossing. A finger comes close and changes how much charge each crossing holds, and the phone senses the change."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Say why a glove stops a touchscreen working and a wet fingertip makes it work better. Name one other place you meet this, such as a lift button that works by touch.",
+     "say": "Why does a glove stop it? What other things around you might work by feeling a conductor come close?",
+     "kid": "Say why a glove stops it. Name another touch-sensing thing.",
+     "adult": false,
+     "think": "If a capacitor is two conductors with an insulator between, where is the second conductor on a touchscreen?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Move, don't add: twenty beads and two trays",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity beads stand for electrons. You move beads from one tray to another and see that the total never changes, though one tray now has extra and the other is missing some. This is what a charged capacitor is.",
+   "materials": [
+    {
+     "item": "20 beads or dry beans",
+     "qty": 1
+    },
+    {
+     "item": "two plates, one for each plate of a capacitor",
+     "qty": 2
+    },
+    {
+     "item": "a sheet of paper with a line down the middle",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Move beads between plates, count the total and the difference, and then let them go back."
+    }
+   ],
+   "record": "Draw the two plates before and after charging. Write the number of beads on each plate and the total.",
+   "safety": "Beads and beans are small parts. Keep them away from children under 5.",
+   "setup": [
+    {
+     "art": "Two plates, each with 10 beads, with a line of paper between them.",
+     "caption": "1. Put 10 beads on each plate. Each plate is a metal plate that is neutral."
+    },
+    {
+     "art": "Five beads moved from the left plate to the right plate with an arrow.",
+     "caption": "2. Move 5 beads from the left plate to the right plate. This is charging."
+    },
+    {
+     "art": "The beads moving back along an arrow while a small bulb is drawn between the plates.",
+     "caption": "3. Slide the beads back, one at a time. This is the LED glowing."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Put 10 beads on each plate and count the total, which is 20. Say that each plate is neutral. Then move 5 beads from the left plate to the right plate, one at a time. Count the beads on each plate and the total again.",
+     "say": "How many beads are on each plate now? How many in all? Did anything get added?",
+     "kid": "Move 5 beads. Count each plate and the total.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did anything get added when you charged the capacitor?",
+       "good": [
+        "No. The total is still 20. The beads have only moved.",
+        "Nothing was poured in. One plate has extra and the other has fewer."
+       ]
+      }
+     ],
+     "parent": "The left plate has 5 beads and the right plate has 15. The total is 20, the same as before. A real capacitor has billions upon billions of electrons, and the idea is the same: nothing is added."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Try to move beads from the left plate to the right plate with the paper line removed. Notice that nothing stops them from mixing. Put the line back. Say what the line stands for: the insulator, which keeps the beads apart so they cannot slide straight back. Slide the beads back one at a time, to stand for the LED lighting.",
+     "say": "What keeps the beads apart? What would happen if the line were not there?",
+     "kid": "Take away the line. Put it back. Slide the beads back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the paper line stand for, and why is it needed?",
+       "good": [
+        "The insulator, which keeps the separated charges from going straight back.",
+        "Without it the charges would rejoin at once."
+       ]
+      }
+     ],
+     "parent": "The insulator is the thin skin in the story. The charges badly want to go back, and the skin will not let them. When the circuit is joined through the LED, they go back through it."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Say why touching only one wire to the cells would not charge the capacitor. Use the plates and beads to explain.",
+     "say": "If I take beads from the left plate, where do they go? What if there is no way to put them anywhere?",
+     "kid": "Say why one wire cannot charge a capacitor.",
+     "adult": false,
+     "think": "If nothing is added, why do we say a capacitor stores charge?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Glow time against size: a graph from one to four capacitors",
+   "days": 3,
+   "mins": 60,
+   "context": "In this project you join one, two, three and four capacitors side by side, measure how long each lights the LED, and draw a graph of glow time against the number of capacitors. You find the pattern, with a careful repeat on different days.",
+   "materials": [
+    {
+     "item": "capacitors of 4,700 microfarads, rated 16 volts or more",
+     "qty": 4,
+     "buy": "b-capacitors"
+    },
+    {
+     "item": "red LED",
+     "qty": 1,
+     "buy": "b-led"
+    },
+    {
+     "item": "resistor of 1,000 ohms",
+     "qty": 1,
+     "buy": "b-resistors"
+    },
+    {
+     "item": "fresh pencil cells in a two-cell holder",
+     "qty": 2,
+     "buy": "b-cells"
+    },
+    {
+     "item": "short wires with crocodile clips",
+     "qty": 6,
+     "buy": "b-clips-wires"
+    },
+    {
+     "item": "graph paper, a ruler and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a stopwatch or clock",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 22,
+     "what": "Time the glow for 1, 2, 3 and 4 capacitors, three runs each, and write the table."
+    },
+    {
+     "day": 2,
+     "mins": 18,
+     "what": "Repeat in the same dim room with the same cells, and compare with day 1."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Draw the graph, write the pattern and say what could be tested next."
+    }
+   ],
+   "record": "Make a table with the number of capacitors and the middle glow time for each day. Draw a graph with the number of capacitors across and glow time up. Write what I think, what I saw and why.",
+   "safety": "The only electricity used is two pencil cells. Never use a capacitor from a flash unit or a fan. Empty the capacitors across the resistor for a minute at the end of each day.",
+   "setup": [
+    {
+     "art": "One capacitor joined to an LED, then two side by side, then three, then four, in a row of four small pictures.",
+     "caption": "1. Join one, then two, three and four capacitors side by side, stripe to stripe."
+    },
+    {
+     "art": "A stopwatch beside the glowing LED in a dim room.",
+     "caption": "2. Charge each for 5 seconds. Time the glow in the same dim room each time."
+    },
+    {
+     "art": "A graph with points rising along a line.",
+     "caption": "3. Plot glow time against number of capacitors."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 22,
+     "do": "Day 1. Charge 1 capacitor for 5 seconds and time the glow through the resistor and LED. Do it three times and write the middle time. Then join two capacitors side by side, stripe to stripe, and do the same. Then three, then four. Guess each time before the run. Empty all the capacitors across the resistor for a minute at the end.",
+     "say": "Do you think four capacitors will last four times as long as one? Say why.",
+     "kid": "Time the glow for 1, 2, 3 and 4 capacitors. Three runs each.",
+     "adult": false,
+     "parent": "If you have only two capacitors, do 1 and 2 only, and add 3 and 4 when you can get more. A calculation, not yet tried, gives about 9, 19, 28 and 38 seconds for a dim-room glow, though real times may differ."
+    },
+    {
+     "id": "p1s2",
+     "mins": 18,
+     "do": "Day 2. Repeat everything in the same dim room with the same cells. Compare each middle time with Day 1. If your times are different, say why. Cells may have run down a little.",
+     "say": "Are your times the same as yesterday? What could make them different? What stays the same?",
+     "kid": "Repeat the day 1 test. Compare your times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which times were most different from yesterday, and why?",
+       "good": [
+        "The longest ones, since small differences in timing add up.",
+        "The cells had run down a little."
+       ]
+      }
+     ],
+     "parent": "Small differences from day to day are normal. The cells slowly run down, and judging the end of a faint glow by eye is not exact. The pattern should still be clear."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3. Draw a graph of glow time against the number of capacitors, for both days. Write what the line looks like. Say what happens to the glow time if the number of capacitors doubles. Write one thing you would test next.",
+     "say": "What does the graph look like? What would five capacitors do? What can this test not tell us?",
+     "kid": "Draw the graph. Write the pattern. Say what you would test next.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What pattern does the graph show?",
+       "good": [
+        "The glow time grows in step with the number of capacitors, in a straight line.",
+        "Doubling the capacitors about doubles the time."
+       ]
+      }
+     ],
+     "parent": "Joined side by side, capacitors add their capacitance, so the glow should grow about in step with the number. The test cannot tell us how the pattern would hold for much larger capacitors or other LEDs.",
+     "think": "Would the glow last for ever if you used enough capacitors?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A bright blink or a long glow: spend the same charge two ways",
+   "mins": 35,
+   "context": "This is a design problem. A charged capacitor holds a fixed amount of energy, and you choose how fast to spend it. You compare a bright, short blink with a dim, long glow using three different resistors.",
+   "problem": "Using the two capacitors, the LED, the cells and three resistors of 330, 1,000 and 2,200 ohms, find which resistor gives the brightest blink, which gives the longest glow, and what you give up for each. There is more than one good answer.",
+   "constraints": [
+    "Use only the parts listed and fresh pencil cells.",
+    "Charge for 5 seconds each time.",
+    "Time at least three runs for each resistor and use the middle time.",
+    "Judge brightness by eye in a dim room and by comparing with the 1,000 ohm run."
+   ],
+   "materials": [
+    {
+     "item": "two capacitors of 4,700 microfarads, rated 16 volts or more",
+     "qty": 2,
+     "buy": "b-capacitors"
+    },
+    {
+     "item": "red LED",
+     "qty": 1,
+     "buy": "b-led"
+    },
+    {
+     "item": "resistors of 330, 1,000 and 2,200 ohms",
+     "qty": 3,
+     "buy": "b-resistors"
+    },
+    {
+     "item": "fresh pencil cells in a holder",
+     "qty": 2,
+     "buy": "b-cells"
+    },
+    {
+     "item": "wires with crocodile clips",
+     "qty": 4,
+     "buy": "b-clips-wires"
+    },
+    {
+     "item": "stopwatch",
+     "qty": 1
+    }
+   ],
+   "safety": "The only electricity used is two pencil cells. Never use a capacitor from a flash unit or a fan.",
+   "setup": [
+    {
+     "art": "Three resistors laid in a row with their coloured bands, with 330, 1,000 and 2,200 written under them.",
+     "caption": "1. Lay out the three resistors with their values written under them."
+    },
+    {
+     "art": "A capacitor joined to the 330 ohm resistor and the LED, glowing brightly.",
+     "caption": "2. Join one capacitor to each resistor in turn and the LED."
+    },
+    {
+     "art": "A table of three resistors with brightness and time for each.",
+     "caption": "3. Write the brightness and glow time for each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 12,
+     "do": "Join one charged capacitor through the 1,000 ohm resistor to the LED and time the glow, three times. Then do the same with the 330 ohm resistor and the 2,200 ohm resistor. Note the first brightness and the time for each. Write the table.",
+     "say": "Which resistor do you think will give the brightest flash? Which the longest glow? Why?",
+     "kid": "Time the glow with each resistor, three times each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which resistor gave the brightest start and which the longest glow?",
+       "good": [
+        "The 330 ohm gave the brightest start and the shortest glow. The 2,200 ohm gave the dimmest start and the longest.",
+        "A smaller resistor lets the charge out faster, and a larger one lets it out slower."
+       ]
+      }
+     ],
+     "parent": "A calculation for a typical red LED gives glows of about 8, 14 and 20 seconds for 330, 1,000 and 2,200 ohms, with initial currents of about 3.5, 1.2 and 0.56 milliamps. Real times may differ and depend on the LED."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Now use both capacitors side by side with each resistor. Time the glow, three times each. Decide which set-up is best for a quick bright signal and which is best for a long, dim light. Draw the best two designs.",
+     "say": "Which set-up would you use for a bright blink? Which for a long glow? What would you give up?",
+     "kid": "Use two capacitors with each resistor. Choose the best set-up for each job.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you give up when you choose a long glow?",
+       "good": [
+        "Brightness, since the light is dimmer.",
+        "The same energy is spent slowly, so each moment has less."
+       ]
+      }
+     ],
+     "parent": "The energy held is the same, and the resistor chooses how fast it is spent. A flash unit has a very low resistance path to spend its energy in a thousandth of a second."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Compare all your results. Which design would suit a warning light? A night light? A camera flash? Write one reason for each choice and what the challenge cannot tell us.",
+     "say": "Which job needs a bright blink? Which needs a long glow? Can you have both?",
+     "kid": "Pick a design for each job. Write a reason.",
+     "adult": false,
+     "think": "If the energy is fixed, can any design give both a brighter blink and a longer glow?"
+    }
+   ],
+   "general": [
+    "Use a small resistor to spend the energy fast for a bright blink, at the cost of a short time.",
+    "Use a larger resistor to spend the energy slowly for a long glow, at the cost of brightness.",
+    "Join more capacitors side by side to hold more charge and lengthen the glow."
+   ],
+   "creative": [
+    "Charge the capacitor and use two LEDs in a row, which together need a bigger push and so go dark sooner.",
+    "Use a lower resistor with a short charge to make a bright blink, then charge again and repeat to make a flashing signal.",
+    "Use a capacitor with a switch to make a hand-held flash that you charge by hand and release on a push."
+   ],
+   "your_turn": "Design your own light that suits a job you choose, such as a night signal or a quick flash for a photograph. Which resistor and how many capacitors would you use? What would you give up? Could anything give both?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-capacitors",
+   "item": "4 electrolytic capacitors of 4,700 microfarads, rated 16 volts or more",
+   "kind": "material",
+   "why": "The two capacitors for the Borrowed Glow Test, and two more for the project. About ₹30 to ₹50 each at an electronics shop or online. Do not take one from a device.",
+   "url": "https://www.amazon.in/s?k=capacitor+4700uf+16v+electrolytic",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Smaller capacitors of 1,000 or 2,200 microfarads also work. Join several side by side. Ask the shopkeeper for a few of each."
+  },
+  {
+   "id": "b-led",
+   "item": "A pack of red LEDs, 5 millimetres",
+   "kind": "material",
+   "why": "One red LED is needed. About ₹10 to ₹30 for a pack of 10.",
+   "url": "https://www.amazon.in/s?k=red+led+5mm+pack",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "A different colour LED also works but gives different times."
+  },
+  {
+   "id": "b-resistors",
+   "item": "A pack of resistors including 330, 1,000 and 2,200 ohms",
+   "kind": "material",
+   "why": "One 1,000 ohm resistor is needed for the main test, and the other two for the challenge. About ₹20 to ₹40 for an assorted pack.",
+   "url": "https://www.amazon.in/s?k=resistor+assorted+330+1k+2.2k",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Ask the shopkeeper for 5 of each value for a few rupees."
+  },
+  {
+   "id": "b-cells",
+   "item": "4 fresh pencil cells (AA) and a two-cell holder",
+   "kind": "material",
+   "why": "Two fresh cells give 3 volts. About ₹20 to ₹40 for a pack and ₹10 to ₹30 for a holder.",
+   "url": "https://www.amazon.in/s?k=aa+battery+holder+2+cell",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Tape two cells end to end plus to minus and press wires on the ends."
+  },
+  {
+   "id": "b-clips-wires",
+   "item": "A set of wires with crocodile clips",
+   "kind": "tool",
+   "why": "For joining the parts without soldering. About ₹30 to ₹80 for a pack of 10.",
+   "url": "https://www.amazon.in/s?k=alligator+clip+wires+pack",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use short pieces of thin wire stripped at the ends and held with tape."
+  },
+  {
+   "id": "b-bands",
+   "item": "Thick rubber bands, a pack",
+   "kind": "material",
+   "why": "For the rubber band activity. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+thick+pack",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use a hair elastic."
+  },
+  {
+   "id": "b-parts-kit",
+   "item": "A beginner electronics kit with an LED, resistors and clips",
+   "kind": "kit",
+   "why": "One kit may hold the LED, resistors and clips together. Total for all parts together is about ₹100 plus the capacitors. Look for a kit with no mains connection.",
+   "url": "https://www.amazon.in/s?k=beginner+electronics+kit+led+resistor",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Buy the parts one at a time from an electronics shop, which is often cheaper."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How does a camera flash work?",
+   "channel": "a science channel for young viewers such as SciShow Kids or a school science channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a camera flash charged and released, without opening one.",
+   "check": "Find a short explainer on camera flashes. Check that it does not open a flash unit or a charged capacitor. A parent should preview it for any unsafe demonstration."
+  },
+  {
+   "title": "Leyden jar and the story of storing charge",
+   "channel": "a history of science channel such as a science museum",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the Leyden jar of 1745 and how it was found, as in the opening cards.",
+   "check": "Choose a short historical explainer. Check that it does not show a home-made Leyden jar being charged. A parent should preview it."
+  },
+  {
+   "title": "What is a capacitor?",
+   "channel": "TED-Ed or a school physics channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see plates, an insulator and charge moving from one plate to the other, as in the cards.",
+   "check": "Choose a clear animation. Check that the title and description are about a basic capacitor and that no mains or flash capacitor is built. A parent should preview it."
+  }
+ ],
+ "links": [
+  {
+   "title": "Science Gallery or Visvesvaraya Industrial and Technological Museum, Bengaluru",
+   "url": "https://vismuseum.gov.in/",
+   "kind": "museum",
+   "why": "A science museum in Bengaluru with exhibits on electricity. Check the opening times before a visit."
+  },
+  {
+   "title": "Wikimedia Commons: Leyden jar images",
+   "url": "https://commons.wikimedia.org/wiki/Category:Leyden_jars",
+   "kind": "images",
+   "why": "Free pictures of Leyden jars and other early capacitors with credits."
+  },
+  {
+   "title": "Raman Research Institute, Bengaluru",
+   "url": "https://www.rri.res.in/",
+   "kind": "institute",
+   "why": "A research institute in Bengaluru, to look at with a parent."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.electricity.L5",
+  "title": "Slow In, Fast Out",
+  "note": "Topic-level song"
+ },
+ "spotted": [
+  {
+   "text": "Watch a phone or camera flash fire in a dim room. Notice the very short, very bright burst, and the pause before it can fire again. That pause is the capacitor recharging. Do not open any camera or flash.",
+   "art": "A camera flash lighting a face for an instant in a dark room."
+  },
+  {
+   "text": "On a phone, watch the touchscreen respond to a fingertip and not to a plastic pen. Notice what the screen feels. It feels a conductor coming close.",
+   "art": "A fingertip and a plastic pen touching a phone screen."
+  },
+  {
+   "text": "Look at the back of an old torch or radio with the batteries removed, without opening anything. Notice that the cells are slow givers that last, and that the light from a capacitor is quick. Do not open any mains device.",
+   "art": "A torch beside a camera on a shelf."
+  },
+  {
+   "text": "Watch a thunderstorm from a window. Notice the flash and the thunder that comes some seconds later. A cloud and the ground form a capacitor many kilometres wide, and the flash is it emptying. Stay indoors.",
+   "art": "A lightning flash behind a row of rooftops seen from a window."
+  },
+  {
+   "text": "Ask a grown-up about the small round metal can in a ceiling fan or a fridge. It is a capacitor. Notice that it is tucked away in a box and is marked. Never touch it or open the box. An electrician is the only person who should.",
+   "art": "A sealed fan switch box with a warning mark and a closed lid."
+  },
+  {
+   "text": "Look at a plastic comb after you comb dry hair. Notice that it picks up small scraps of paper. Charge has been separated and held for a short time by an insulator.",
+   "art": "A comb over small paper scraps."
+  }
+ ],
+ "applications": [
+  "A camera flash charges a capacitor for a few seconds and releases it in a thousandth of a second. Ask a photographer to show you a flash, and notice the pause before it is ready again.",
+  "A defibrillator charges a capacitor over a few seconds and releases it across a person's chest. It is used only by trained helpers. Look for a defibrillator in a railway station or an airport.",
+  "Some buses use supercapacitors that recharge in seconds at a stop. Ask a grown-up whether there is such a bus or a metro train in your city, and what it does when it brakes.",
+  "Phones and computers use tiny capacitors in their screens and memory chips. Look at your phone's screen and notice that it responds to a finger and not to a plastic pen.",
+  "Living cells keep charges apart across their membranes, so every living being is full of capacitors. Look at a leaf or at your own hand and think about the billions of cells.",
+  "Ceiling fans and some mains appliances use large capacitors inside. Never open them. Call an electrician if a fan hums or stops, and ask them to explain what the part does."
+ ],
+ "ask_kids": [
+  "A camera flash is brighter than a torch, though both use pencil cells. What do you think makes the difference?",
+  "If nothing is added to a charged capacitor, why do we say it stores charge?",
+  "A capacitor can fill in a thousandth of a second and then light an LED for many seconds. How can that be?",
+  "Why must you never open a camera flash, even with the cells out?",
+  "Your body is full of tiny capacitors. What do you think they do?",
+  "A thundercloud and the ground make a capacitor. What is the insulator?",
+  "Could you build a capacitor from things at home? What would be dangerous about it?",
+  "What does the word 'charge' mean to you now?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the electrician bring a ladder to the capacitor class?",
+   "a": "To reach a higher potential."
+  },
+  {
+   "j": "What did the photographer say to the flash gun that took too long to charge?",
+   "a": "Nothing. She just waited, since a flash needs time to get in the mood, said nobody."
+  },
+  {
+   "j": "Why was the physics teacher so good at saving?",
+   "a": "She kept her charges apart."
+  },
+  {
+   "j": "What did the child say after a single wire did not charge the capacitor?",
+   "a": "'That was a one-sided relationship.'"
+  },
+  {
+   "j": "Why did the student bring a bow to the electricity lesson?",
+   "a": "She wanted to show energy that is pulled slowly and released fast."
+  },
+  {
+   "j": "Why do capacitors never get lost?",
+   "a": "They always know both ends of the story."
+  },
+  {
+   "j": "What is a capacitor's favourite kind of music?",
+   "a": "Anything with a build-up and a big finish."
+  },
+  {
+   "j": "How do you make a very slow electrician laugh?",
+   "a": "Tell the joke now and wait for the capacitor to charge."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "The energy in a capacitor is half the capacitance times the voltage times the voltage. A 4,700 microfarad capacitor is charged to 3 volts. How many joules does it hold? What would it hold at 6 volts?",
+   "answer": "About 0.021 joules at 3 volts, and about 0.085 joules at 6 volts, which is 4 times as much.",
+   "explain": "4,700 microfarads is 0.0047 farads. At 3 volts, half of 0.0047 × 3 × 3 is 0.02115 joules. At 6 volts, half of 0.0047 × 6 × 6 is 0.0846 joules. 0.0846 ÷ 0.02115 = 4.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem works out the energy held by the capacitor in the Borrowed Glow Test.",
+   "why_maths": "Doubling the voltage gives four times the energy. This is why a flash capacitor at 300 volts holds so much and is dangerous."
+  },
+  {
+   "problem": "A camera flash capacitor of 120 microfarads is charged to 300 volts. How much energy does it hold? How many times more is that than the capacitor in the Borrowed Glow Test? If it is released in one thousandth of a second, what is the power?",
+   "answer": "5.4 joules, about 255 times more, and 5,400 watts.",
+   "explain": "0.000120 × 300 × 300 ÷ 2 = 5.4 joules. 5.4 ÷ 0.02115 = 255.3. Power is energy divided by time, 5.4 ÷ 0.001 = 5,400 watts.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem compares a flash capacitor with the one in the test.",
+   "why_maths": "A flash holds a small amount of energy but spends it very fast, so the power is large. This is also why it can injure."
+  },
+  {
+   "problem": "The charge on a capacitor is the capacitance times the voltage. How much charge is on a 4,700 microfarad capacitor at 3 volts? One coulomb is about 6 billion billion electrons. About how many electrons moved? How many such capacitors would hold one coulomb?",
+   "answer": "0.0141 coulombs, about 8.8 × 10 to the 16 electrons, and about 71 capacitors.",
+   "explain": "0.0047 × 3 = 0.0141 coulombs. Dividing by one electron's charge of 1.602 × 10 to the minus 19 gives 8.8 × 10 to the 16. 1 ÷ 0.0141 = 70.9, so about 71.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "how": "e1",
+   "context": "This problem counts how much charge moves in the Borrowed Glow Test.",
+   "why_maths": "A tiny charge in a coulomb is a vast number of electrons. The sum shows why a small part can still hold an enormous number of them."
+  },
+  {
+   "problem": "In the Borrowed Glow Test one capacitor lights the LED for about 14 seconds before the glow is too faint to see. Predict the glow time for 2, 3 and 4 capacitors side by side, and say why the time grows in step with the number.",
+   "answer": "About 28, 42 and 56 seconds. The time grows in step because side by side capacitors add their capacitance, so they hold more charge at the same voltage.",
+   "explain": "14 × 2 = 28. 14 × 3 = 42. 14 × 4 = 56. Charge is capacitance times voltage, so double the capacitance holds double the charge, which takes twice as long to leak out at the same current.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "p1",
+   "context": "This problem predicts the results of the glow time project from one measured time.",
+   "why_maths": "A pattern that holds can be used to predict. The straight-line growth is the pattern that the project graph should show."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the three parts of a capacitor?",
+   "a": "Two conductors close together with an insulator between them."
+  },
+  {
+   "q": "When a capacitor is charged, is any extra charge added to the whole device?",
+   "a": "No. Charge is moved from one plate to the other, so the total is unchanged."
+  },
+  {
+   "q": "Which leg of an electrolytic capacitor goes to the minus end of the cells?",
+   "a": "The striped leg."
+  },
+  {
+   "q": "Why must you never open a camera flash?",
+   "a": "Its capacitor can hold enough charge to injure for days, even with the cells out."
+  },
+  {
+   "q": "If the voltage doubles, what happens to the energy in a capacitor?",
+   "a": "It becomes four times as big."
+  },
+  {
+   "q": "Why do we repeat each run three times?",
+   "a": "One try can be a fluke, so the middle of three is used."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a3",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -3,7 +3,7 @@
  "title": "Lasers and masers: how atoms are made to store energy and release it in step, and how that light heals, builds and is used in war",
  "level": 5,
  "summary": {
-  "text": "A laser can mend the back of a living eye without cutting the front, and a laser can also guide a bomb. How does one kind of light do both? In this lesson you shake a rope and find that only certain waves fit between its two ends, which is how a laser's mirrors choose its light. You learn how atoms are lifted to a waiting step and made to let go together, and how the maser did this with microwaves before the laser did it with light. Then you follow lasers into hospitals, factories and armies, and meet the arguments about how they should be used.",
+  "text": "A laser can mend the back of a living eye without cutting the front, and a laser can also guide a bomb. How does one kind of light do both? In this lesson you shake a rope and find that only certain waves fit between its two ends, as a laser's mirrors choose their light. You learn how atoms are lifted to a waiting step and made to let go together, and how the maser did it with microwaves first. Then you follow lasers into hospitals, factories and armies, and meet the arguments about how they should be used.",
   "art": "A child shaking one end of a rope tied to a door handle so that it stands in two steady loops, and above the rope a small drawing of a laser tube with a mirror at each end and a wave standing between them."
  },
  "intro": {
@@ -12,7 +12,7 @@
   "art": "A girl pushing a younger boy on a playground swing, with small arrows marking each push at the same point of the swing's path."
  },
  "outcomes": [
-  "I can explain why a laser needs more atoms on an upper energy level than on a lower one, and why two levels alone cannot do this.",
+  "I can explain why a laser needs more atoms on an upper energy level than on a lower one, and why two levels cannot do it.",
   "I can describe how a third, waiting level lets a pump load the atoms.",
   "I can say what a maser is, how the first one worked, and what masers are used for today.",
   "I can explain how the gap between two mirrors chooses which waves build up, using the fitting waves of a rope.",
@@ -69,7 +69,7 @@
   {
    "concept": "A third, waiting level solves it: pump to one step, and collect on another",
    "status": "defined",
-   "definition": "In a three-level system the pump lifts atoms to a high level, they fall quickly to a middle level where they stay unusually long, and the laser light comes from the drop out of that middle level.",
+   "definition": "In a three-level system the pump lifts atoms to a high level. They fall quickly to a middle level where they stay unusually long. The laser light comes from the drop out of that middle level.",
    "description": "The way out is to use three steps. The pump lifts atoms from the bottom step to the top one. From the top, the atoms fall almost at once to a middle step, giving their spare energy to the material as heat. The middle step is special. An electron stays there thousands or lakhs of times longer than on an ordinary step. Such a step is called metastable. The pump light does not match the drop from the middle step, so it cannot knock those atoms down. Atoms pile up there. Soon the middle step holds more atoms than the bottom. Now a wave that matches the middle-to-bottom drop grows. Nikolai Basov and Alexander Prokhorov in Moscow proposed this in 1955, and Nicolaas Bloembergen at Harvard developed it in 1956.",
    "examples": [
     "In a ruby crystal, chromium atoms wait on the metastable step for about 3 thousandths of a second, which is very long for an atom.",
@@ -99,7 +99,7 @@
   {
    "concept": "Masers became the world's steadiest clocks and most sensitive radio ears",
    "status": "defined",
-   "definition": "A maser's wave keeps time so steadily that it can serve as a clock, and a maser amplifier adds very little noise of its own to a faint radio signal.",
+   "definition": "A maser's wave keeps time so steadily that it can serve as a clock. A maser amplifier adds very little noise of its own to a faint radio signal.",
    "description": "A maser's wave swings at a rate set by the molecule or atom itself, and atoms of one kind are all alike. So a maser makes a very steady beat, and a steady beat is a clock. The hydrogen maser, built in 1960 by Norman Ramsey, Daniel Kleppner and Mark Goldenberg, would gain or lose about one second in several million years. Masers also amplify. A ruby maser cooled close to the coldest possible temperature can make a faint radio whisper stronger while adding almost no hiss. Such masers received the first television pictures relayed by satellite, and signals from spacecraft far past Mars.",
    "examples": [
     "Europe's Galileo navigation satellites each carry hydrogen maser clocks. A satellite clock that is wrong by a millionth of a second puts your position wrong by about 300 metres.",
@@ -160,7 +160,7 @@
    "concept": "The most common laser is a chip smaller than a grain of salt",
    "status": "defined",
    "definition": "A diode laser is a laser whose gain medium is a tiny piece of semiconductor, pumped directly by an electric current.",
-   "description": "Most lasers in the world are neither tubes nor rods. They are diode lasers. A semiconductor is a material, such as the one in LED lamps, that gives out light when an electric current drives electrons across a junction inside it. In a diode laser the junction is the gain medium, the current is the pump, and the polished ends of the chip are the mirrors. The whole laser can be smaller than a grain of salt. Diode lasers were first made in 1962, by teams led by Robert Hall and others, and worked only when very cold. By 1970 they ran at room temperature. They turn about half of their electricity into light, which is far better than most other lasers.",
+   "description": "Most lasers in the world are neither tubes nor rods. They are diode lasers. A semiconductor is a material, such as the one in LED lamps. It gives out light when an electric current drives electrons across a junction inside it. In a diode laser the junction is the gain medium, the current is the pump, and the polished ends of the chip are the mirrors. The whole laser can be smaller than a grain of salt. Diode lasers were first made in 1962, by teams led by Robert Hall and others, and worked only when very cold. By 1970 they ran at room temperature. They turn about half of their electricity into light, which is far better than most other lasers.",
    "examples": [
     "A diode laser at one end of a glass fibre sends the pulses that carry the internet, as the lesson 'Light carries messages' tells.",
     "Diode lasers read discs, print pages in laser printers and measure distance in some phone cameras.",
@@ -178,7 +178,7 @@
    "description": "Two numbers describe how strong a laser is. Energy, counted in joules, says how much. Power, counted in watts, says how fast. One joule delivered over one second is one watt. The same joule delivered in a billionth of a second is a hundred crore watts, for that instant. So a laser can store energy slowly on its waiting step and release it in a very short pulse. Area matters too. A lens can focus a laser beam to a spot thinner than a hair, because the waves are in step and travel together. The same power on a smaller spot heats that spot far more. This is why even a small laser is never pointed at an eye, a person or any other animal.",
    "examples": [
     "A toy laser pointer gives under 5 thousandths of a watt. A factory cutting laser gives from 1,000 to more than 10,000 watts. An LED bulb uses about 9 watts.",
-    "The eye's own lens focuses a laser beam to a tiny spot on the retina, which is why a weak laser can harm an eye when a bright torch does not.",
+    "The eye's own lens focuses a laser beam to a tiny spot on the retina. This is why a weak laser can harm an eye when a bright torch does not.",
     "The first lasers lesson tells how Donna Strickland and Gérard Mourou made very short pulses far more powerful."
    ],
    "perspectives": [],
@@ -219,8 +219,8 @@
   {
    "concept": "Doctors pick the wavelength that the target soaks up and its neighbours do not",
    "status": "defined",
-   "definition": "Different tissues of the body absorb different wavelengths. A laser's wavelength is chosen so that its energy is taken up in the part to be treated and passes through, or stops short of, the rest.",
-   "description": "Each part of the body absorbs some wavelengths strongly and others hardly at all. Choosing the wavelength is choosing where the energy goes. Ultraviolet light at 193 nanometres is absorbed by the cornea, the clear window of the eye, within a layer far thinner than a hair. In 1981 Rangaswamy Srinivasan, who had studied in Chennai, found with Samuel Blum and James Wynne that such pulses remove tissue cleanly without burning what lies beside it. This led to operations that reshape the cornea so that a person can see without spectacles. Each pulse removes about a quarter of a thousandth of a millimetre. The American eye doctor Patricia Bath invented a laser tool for removing cataracts, a clouding of the eye's lens, and patented it in 1988.",
+   "definition": "Different tissues of the body absorb different wavelengths. A laser's wavelength is chosen so that its energy is taken up in the part to be treated. It passes through, or stops short of, the rest.",
+   "description": "Each part of the body absorbs some wavelengths strongly and others hardly at all. Choosing the wavelength is choosing where the energy goes. Ultraviolet light at 193 nanometres is absorbed by the cornea, the clear window of the eye, within a layer far thinner than a hair. In 1981 Rangaswamy Srinivasan, who had studied in Chennai, worked with Samuel Blum and James Wynne. They found that such pulses remove tissue cleanly without burning what lies beside it. This led to operations that reshape the cornea so that a person can see without spectacles. Each pulse removes about a quarter of a thousandth of a millimetre. The American eye doctor Patricia Bath invented a laser tool for removing cataracts, a clouding of the eye's lens, and patented it in 1988.",
    "examples": [
     "Srinivasan's team first tried the ultraviolet laser on leftover turkey from a festival dinner, and saw a clean cut with no charring.",
     "Mani Lal Bhaumik, born in a village in West Bengal, helped develop the excimer laser in the 1970s.",
@@ -268,7 +268,7 @@
    "description": "Armies took up the laser within a few years of 1960. The first uses were the measuring uses. A rangefinder times a pulse to give a gunner the distance to a target. A designator holds an invisible infrared spot on a target. A bomb with a sensor in its nose steers towards the reflected spot. Such bombs were first used in large numbers in 1972, in the war in Vietnam. One could destroy a bridge that hundreds of ordinary bombs had missed. Those who favour them say they hit what is aimed at, so fewer bombs fall on people nearby. Others answer that the aim is only as good as the choice of target, and that easier bombing can mean more bombing.",
    "examples": [
     "The idea of light as a weapon is very old. Later writers told that Archimedes set fire to Roman ships at Syracuse with mirrors, about 212 BCE. Historians doubt that it happened.",
-    "A verse in Act 2 of Kalidasa's play 'Abhijnanashakuntalam' speaks of the suryakanta, the sun-stone, which is cool to touch and gives out fire when another light strikes it.",
+    "A verse in Act 2 of Kalidasa's play 'Abhijnanashakuntalam' speaks of the suryakanta, the sun-stone. It is cool to touch and gives out fire when another light strikes it.",
     "The Greek mathematician Diocles, about 200 BCE, worked out the curve a mirror needs to bring sunlight to one point."
    ],
    "perspectives": [
@@ -314,7 +314,7 @@
   {
    "concept": "A laser can be made without atoms' steps, and even with a living cell",
    "status": "defined",
-   "definition": "A free-electron laser gets its light from a beam of fast electrons shaken from side to side by magnets, and not from electrons dropping between energy levels in atoms.",
+   "definition": "A free-electron laser gets its light from a beam of fast electrons shaken from side to side by magnets. It does not use electrons dropping between energy levels in atoms.",
    "description": "Must the gain medium be a set of atoms with steps? No. In a free-electron laser, electrons fly through a long row of magnets that shake them from side to side. A shaken electron gives out light. With enough distance the electrons bunch up and give out their light in step. Changing the electrons' speed changes the wavelength, down to X-rays. Such machines are kilometres long. They take pictures of molecules in less than a millionth of a millionth of a second. At the other end of the scale, in 2011 two researchers in Boston, Malte Gather and Seok-Hyun Yun, placed one living cell between two tiny mirrors. The cell had been given the gene for a green glowing protein, and they made the laser light.",
    "examples": [
     "The idea of the free-electron laser came from John Madey at Stanford University in 1971.",
@@ -357,7 +357,7 @@
   },
   {
    "text": "Laser light can carry far more information than a radio beam of the same power.",
-   "evidence": "The rate at which a wave can carry information rises with how fast the wave swings, and light swings about a lakh times faster than the radio waves used by spacecraft. In 2023 a NASA spacecraft on its way to the asteroid Psyche sent test data to the Earth by laser from farther away than the Moon, at rates far above its radio link."
+   "evidence": "The rate at which a wave can carry information rises with how fast the wave swings. Light swings about a lakh times faster than the radio waves used by spacecraft. In 2023 a NASA spacecraft on its way to the asteroid Psyche sent test data to the Earth by laser. It was farther away than the Moon, and the rates were far above its radio link."
   },
   {
    "text": "A laser can separate atoms of one element that differ only slightly in weight.",
@@ -420,7 +420,7 @@
    "hint": "Notice what each of them had measured for himself before deciding."
   },
   {
-   "q": "Blinding lasers were banned before they were widely used. Why is it so rare for people to agree not to build something they can build?",
+   "q": "Which other things have people agreed not to make, and what made that possible?",
    "kind": "big",
    "hint": "Think about what each country fears the others will do."
   },
@@ -472,7 +472,7 @@
    "'Through the glass. Sometimes,' he said. 'That is why I am telling you. Look before you point.'",
    "Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only green,' she told Nila. 'Like looking at a parrot very fast.' Nila took her other arm and read the board for her, all the way to the door."
   ],
-  "epiphany": "Laser light keeps together and arrives exactly where it is sent. That is the whole of what makes it useful for mending a retina and for aiming a gun. The exactness does not choose the target. It carries a decision to its end without blurring it, so the decision is seen plainly.",
+  "epiphany": "Laser light keeps together and arrives exactly where it is sent. That is the whole of what makes it useful for mending a retina and for aiming a gun. The exactness leaves the choice of target to people. It carries a decision to its end without blurring it, so the decision is seen plainly.",
   "ask": [
    "Dr. Yasmin gave up a little of the edge of Paati's sight to keep the middle. Can you think of another case where a small loss, exactly placed, prevents a bigger one?",
    "The Havildar said the light 'does not know which hill it is on'. What do you think he meant?",
@@ -485,7 +485,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1917 Albert Einstein showed on paper that a light wave must be able to set off an excited atom. For more than thirty years, most physicists treated this as a detail of no use. Their reason was sound. In every material they knew, nearly all atoms sit on the lowest level, so absorption always beats stimulated emission, and pumping two levels can never lift more than half. In 1928 Rudolf Ladenburg saw the first sign of stimulated emission in glowing gas. In 1939 Valentin Fabrikant in Moscow proposed making light grow, and was ignored. In 1951 Charles Townes thought of sorting excited ammonia molecules from unexcited ones. In 1954, with James Gordon and Herbert Zeiger, he ran the first maser. Nikolai Basov and Alexander Prokhorov reached the same idea in Moscow, and in 1955 proposed pumping with three levels. Nicolaas Bloembergen developed this in 1956. In 1958 Townes and Arthur Schawlow, and separately Gordon Gould, designed a version for light. Theodore Maiman built it from ruby on 16 May 1960. Ali Javan's gas laser followed that year, and Kumar Patel's carbon dioxide laser in 1964.",
+  "story": "In 1917 Albert Einstein showed on paper that a light wave must be able to set off an excited atom. For more than thirty years, most physicists treated this as a detail of no use. Their reason was sound. In every material they knew, nearly all atoms sit on the lowest level, so absorption always beats stimulated emission. Pumping two levels can never lift more than half. In 1928 Rudolf Ladenburg saw the first sign of stimulated emission in glowing gas. In 1939 Valentin Fabrikant in Moscow proposed making light grow, and was ignored. In 1951 Charles Townes thought of sorting excited ammonia molecules from unexcited ones. In 1954, with James Gordon and Herbert Zeiger, he ran the first maser. Nikolai Basov and Alexander Prokhorov reached the same idea in Moscow, and in 1955 proposed pumping with three levels. Nicolaas Bloembergen developed this in 1956. In 1958 Townes and Arthur Schawlow, and separately Gordon Gould, designed a version for light. Theodore Maiman built it from ruby on 16 May 1960. Ali Javan's gas laser followed that year, and Kumar Patel's carbon dioxide laser in 1964.",
   "who": "Albert Einstein, Rudolf Ladenburg, Valentin Fabrikant, Charles Townes, James Gordon, Herbert Zeiger, Nikolai Basov, Alexander Prokhorov, Nicolaas Bloembergen, Arthur Schawlow, Gordon Gould, Theodore Maiman, Ali Javan, C. Kumar N. Patel",
   "when": "1917 to 1964",
   "wrong_idea": "Stimulated emission is real and useless, because in any material absorption wins. This fitted every lamp, flame and star then known. Sorting molecules, and then pumping through a third level, showed that the head count of atoms could be turned upside down."
@@ -618,7 +618,2446 @@
    "Expected results of the Rope That Fits Test with real household ropes, including the 1, 2, 3 ratio and the rise by about half when a 3 metre rope is shortened to 2 metres at the same pull."
   ],
   "flashcard_words": [
-   "laser", "maser", "energy", "energy level", "excited atom", "spontaneous emission", "stimulated emission", "absorption", "amplify", "population inversion", "pumping", "metastable", "three-level system", "microwave", "molecule", "ammonia", "wavelength", "nanometre", "resonant cavity", "standing wave", "gain medium", "infrared", "ultraviolet", "semiconductor", "diode laser", "joule", "watt", "power", "pulse", "diffraction", "retina", "cornea", "cataract", "diabetes", "lidar", "rangefinder", "designator", "drone", "directed-energy weapon", "free-electron laser", "X-ray", "gamma ray", "photon", "boson", "isotope", "electron"
+   "laser",
+   "maser",
+   "energy",
+   "energy level",
+   "excited atom",
+   "spontaneous emission",
+   "stimulated emission",
+   "absorption",
+   "amplify",
+   "population inversion",
+   "pumping",
+   "metastable",
+   "three-level system",
+   "microwave",
+   "molecule",
+   "ammonia",
+   "wavelength",
+   "nanometre",
+   "resonant cavity",
+   "standing wave",
+   "gain medium",
+   "infrared",
+   "ultraviolet",
+   "semiconductor",
+   "diode laser",
+   "joule",
+   "watt",
+   "power",
+   "pulse",
+   "diffraction",
+   "retina",
+   "cornea",
+   "cataract",
+   "diabetes",
+   "lidar",
+   "rangefinder",
+   "designator",
+   "drone",
+   "directed-energy weapon",
+   "free-electron laser",
+   "X-ray",
+   "gamma ray",
+   "photon",
+   "boson",
+   "isotope",
+   "electron"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Laser",
+   "meaning": "A device that makes light by stimulated emission, so that all its waves are the same colour and in step.",
+   "example": "A laser in an eye clinic seals leaking blood vessels at the back of the eye.",
+   "art": "A narrow beam of light leaving a small box."
+  },
+  {
+   "term": "Maser",
+   "meaning": "A device like a laser that amplifies microwaves instead of light.",
+   "example": "The first maser, in 1954, gave out microwaves 1.25 centimetres long.",
+   "art": "A metal box with a thin stream of molecules going in."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that stays the same through every change. Science has no final answer to what energy is.",
+   "example": "A ball held up has stored energy, and when it falls the energy changes form but the total stays the same.",
+   "art": "A ball at the top of a slope and the same ball at the bottom."
+  },
+  {
+   "term": "Atom",
+   "meaning": "One tiny piece of an element. It has a small centre and electrons around it.",
+   "example": "A gold ring is made of gold atoms.",
+   "art": "A tiny ball with a dot in the centre and electrons around it."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle in an atom that can hold only certain amounts of energy.",
+   "example": "An electron that drops to a lower step gives out a portion of light.",
+   "art": "A dot moving round the centre of an atom."
+  },
+  {
+   "term": "Energy level",
+   "meaning": "One of the fixed steps of energy an electron can have inside an atom.",
+   "example": "An electron can stand on one step or another, and never in between.",
+   "art": "A ladder with labelled steps."
+  },
+  {
+   "term": "Excited atom",
+   "meaning": "An atom whose electron sits on a higher energy level than the lowest.",
+   "example": "An atom in a tube light is excited by electricity for a short time.",
+   "art": "An atom with its electron on an upper step."
+  },
+  {
+   "term": "Spontaneous emission",
+   "meaning": "An excited atom giving out light by itself, at a moment and in a direction nobody can predict.",
+   "example": "A tube light shines by spontaneous emission.",
+   "art": "Many atoms giving out light in different directions."
+  },
+  {
+   "term": "Stimulated emission",
+   "meaning": "An excited atom being set off by a passing light wave, and giving out a wave that matches it exactly.",
+   "example": "One wave goes in and two identical waves come out.",
+   "art": "A wave passing an atom and leaving with a twin beside it."
+  },
+  {
+   "term": "Absorption",
+   "meaning": "An atom on a lower level taking in a portion of light and rising to a higher level.",
+   "example": "Light passing through tinted glass comes out weaker because of absorption.",
+   "art": "A light wave going into an atom and not coming out."
+  },
+  {
+   "term": "Amplify",
+   "meaning": "To make a wave stronger.",
+   "example": "A loudspeaker amplifies a sound. A laser amplifies light.",
+   "art": "A small wave growing into a large one."
+  },
+  {
+   "term": "Population inversion",
+   "meaning": "Having more atoms on an upper level than on a lower one, which is the opposite of what is usual.",
+   "example": "A laser needs a population inversion before it can amplify light.",
+   "art": "A tray with more beans on the upper step than the lower."
+  },
+  {
+   "term": "Pumping",
+   "meaning": "Feeding energy into atoms to lift them to a higher level.",
+   "example": "A flash lamp pumps the atoms in a ruby laser.",
+   "art": "A flash lamp lighting a rod, with arrows going up."
+  },
+  {
+   "term": "Metastable",
+   "meaning": "A level where an electron stays unusually long before it drops.",
+   "example": "In ruby, chromium atoms wait on a metastable level for about 3 thousandths of a second.",
+   "art": "An atom on a middle step with a clock beside it."
+  },
+  {
+   "term": "Three-level system",
+   "meaning": "A set of energy levels where the pump lifts atoms to the top. They fall to a waiting middle level, and the light comes from the middle level's drop.",
+   "example": "A ruby laser works as a three-level system.",
+   "art": "Three steps with arrows up, a short fall and a long wait."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A wave of the same kind as light, with a wavelength of a few millimetres to a few centimetres.",
+   "example": "Radar uses microwaves.",
+   "art": "A long wave next to a short wave of light."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined together.",
+   "example": "An ammonia molecule is one nitrogen atom with three hydrogen atoms.",
+   "art": "Balls joined into a small cluster."
+  },
+  {
+   "term": "Ammonia",
+   "meaning": "A gas with a sharp smell, made of nitrogen and hydrogen. It was used in the first maser.",
+   "example": "Some cleaning liquids smell of ammonia.",
+   "art": "A gas jar with four joined balls inside."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The length of one wave, from one crest to the next.",
+   "example": "Red light from a ruby laser has a wavelength of 694 nanometres.",
+   "art": "A wavy line with one wave marked."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "One millionth of a millimetre, used to measure wavelengths of light.",
+   "example": "A hair is about 70,000 nanometres wide.",
+   "art": "A hair next to a ruler marked in nanometres."
+  },
+  {
+   "term": "Resonant cavity",
+   "meaning": "The space between a laser's two mirrors, where only waves that fit between them build up.",
+   "example": "A cavity 30 centimetres long holds only the waves that fit it.",
+   "art": "Two mirrors facing each other with a wave bouncing between them."
+  },
+  {
+   "term": "Standing wave",
+   "meaning": "A wave that stays in one place, with still points and loops, such as a rope shaken at the right speed.",
+   "example": "A rope tied at one end shakes into one, two or three loops.",
+   "art": "A rope with two loops and a still point in the middle."
+  },
+  {
+   "term": "Gain medium",
+   "meaning": "The material inside a laser that is pumped and gives out the stimulated light.",
+   "example": "In the first laser the gain medium was a rod of ruby.",
+   "art": "A glowing rod between two mirrors."
+  },
+  {
+   "term": "Infrared",
+   "meaning": "Light with a longer wavelength than red, which our eyes cannot see.",
+   "example": "A carbon dioxide laser gives infrared light at 10,600 nanometres.",
+   "art": "A band of colours with a dotted part past red."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light with a shorter wavelength than violet, which our eyes cannot see.",
+   "example": "An excimer laser gives ultraviolet light at 193 nanometres.",
+   "art": "A band of colours with a dotted part past violet."
+  },
+  {
+   "term": "Semiconductor",
+   "meaning": "A material, such as the one in LED lamps, that gives out light when a current drives electrons across a junction in it.",
+   "example": "A phone's LED torch uses a semiconductor.",
+   "art": "A tiny chip with two layers and a glow at the join."
+  },
+  {
+   "term": "Diode laser",
+   "meaning": "A laser whose gain medium is a tiny piece of semiconductor, pumped directly by an electric current.",
+   "example": "A diode laser smaller than a grain of salt can send the internet down a glass fibre.",
+   "art": "A chip next to a grain of salt."
+  },
+  {
+   "term": "Joule",
+   "meaning": "The unit of energy. One joule is a small amount, about what it takes to lift a small apple one metre.",
+   "example": "A laser pulse might hold one joule.",
+   "art": "A small apple lifted one metre."
+  },
+  {
+   "term": "Watt",
+   "meaning": "The unit of power. One watt is one joule each second.",
+   "example": "An LED bulb uses about 9 watts.",
+   "art": "A bulb with the number 9 beside it."
+  },
+  {
+   "term": "Power",
+   "meaning": "How fast energy is delivered. It is energy divided by time.",
+   "example": "The same joule delivered in a billionth of a second has a billion times the power.",
+   "art": "A tap giving water slowly and a burst of water."
+  },
+  {
+   "term": "Pulse",
+   "meaning": "A short burst of light or of any wave.",
+   "example": "A laser can store energy and release it in a very short pulse.",
+   "art": "A short flash on a time line."
+  },
+  {
+   "term": "Diffraction",
+   "meaning": "The spreading of a wave after it passes through an opening. A narrower opening spreads it more.",
+   "example": "A laser beam about 1 millimetre wide grows to about a metre wide after a kilometre.",
+   "art": "A beam leaving a narrow hole and spreading out."
+  },
+  {
+   "term": "Retina",
+   "meaning": "The layer of light-sensing cells at the back of the eye.",
+   "example": "A laser can treat the retina through the clear front of the eye.",
+   "art": "A cross-section of an eye with the retina marked at the back."
+  },
+  {
+   "term": "Cornea",
+   "meaning": "The clear window at the front of the eye.",
+   "example": "An ultraviolet laser can reshape the cornea.",
+   "art": "A clear dome at the front of an eye."
+  },
+  {
+   "term": "Cataract",
+   "meaning": "A clouding of the eye's lens that makes vision dim.",
+   "example": "A cataract can be removed with surgery, and laser tools help in some operations.",
+   "art": "An eye lens with a cloudy patch."
+  },
+  {
+   "term": "Diabetes",
+   "meaning": "A condition in which the body has trouble controlling the sugar in the blood. High blood sugar can damage the tiny blood vessels of the retina.",
+   "example": "About 10 crore people in India live with diabetes.",
+   "art": "A fingertip blood test beside a sugar cube."
+  },
+  {
+   "term": "Lidar",
+   "meaning": "A way of measuring distance by firing laser pulses and timing their echoes.",
+   "example": "An aircraft with lidar can map the ground beneath the trees.",
+   "art": "A plane sending many pulses to the ground."
+  },
+  {
+   "term": "Rangefinder",
+   "meaning": "A tool that measures the distance to a target by timing a pulse.",
+   "example": "A rangefinder gives a gunner the distance to a target in metres.",
+   "art": "A small device sending a pulse to a faraway hill."
+  },
+  {
+   "term": "Designator",
+   "meaning": "A tool that marks a target with an invisible spot that a bomb or missile steers towards.",
+   "example": "A bomb with a sensor in its nose steers towards the spot that a designator makes.",
+   "art": "A spot on a building and a bomb curving towards it."
+  },
+  {
+   "term": "Drone",
+   "meaning": "A small aircraft with no pilot on board.",
+   "example": "Lasers are now aimed at drones in tests.",
+   "art": "A small flying machine with four rotors."
+  },
+  {
+   "term": "Directed-energy weapon",
+   "meaning": "A weapon that damages its target with a beam, such as a high-power laser, and not with a bullet or an explosion.",
+   "example": "A laser that heats a drone until it fails is a directed-energy weapon.",
+   "art": "A beam going from a machine to a drone."
+  },
+  {
+   "term": "Free-electron laser",
+   "meaning": "A laser whose light comes from fast electrons shaken from side to side by magnets, and not from steps in atoms.",
+   "example": "Free-electron lasers can make X-rays.",
+   "art": "Electrons flying between rows of magnets."
+  },
+  {
+   "term": "X-ray",
+   "meaning": "Light with a much shorter wavelength than visible light, which can pass through soft parts of the body.",
+   "example": "A hospital X-ray shows a broken bone.",
+   "art": "A bone picture on dark film."
+  },
+  {
+   "term": "Gamma ray",
+   "meaning": "Light with even more energy than X-rays.",
+   "example": "A gamma-ray laser has been discussed for decades and has not been built.",
+   "art": "A band of waves much shorter than X-rays."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A single portion of light.",
+   "example": "A laser beam is a very large number of photons in the same state.",
+   "art": "A tiny packet of light."
+  },
+  {
+   "term": "Boson",
+   "meaning": "A kind of particle, named after Satyendra Nath Bose, that tends to gather in the same state.",
+   "example": "Photons are bosons.",
+   "art": "Many tiny packets gathering in one spot."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "One of two or more kinds of atom of the same element that have slightly different weights.",
+   "example": "Two isotopes of one element have very slightly different energy steps.",
+   "art": "Two balls of the same colour but different sizes."
+  },
+  {
+   "term": "Mirror",
+   "meaning": "A smooth shiny surface that bounces light back.",
+   "example": "A laser has a mirror at each end.",
+   "art": "A mirror with a ray bouncing off it."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose atoms are lined up in a regular pattern.",
+   "example": "A ruby is a crystal, and the first laser used a rod of it.",
+   "art": "A rod of ruby with a pattern of dots."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path of one thing round another, held in by gravity.",
+   "example": "A spacecraft orbits the Moon.",
+   "art": "A spacecraft on a ring round the Moon."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of matter or of light.",
+   "example": "An electron is a particle.",
+   "art": "A tiny dot in a drawing."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid, natural substance found in rocks.",
+   "example": "Ruby is a mineral.",
+   "art": "A red crystal in a rock."
+  },
+  {
+   "term": "Magnet",
+   "meaning": "A thing that pulls on iron and on other magnets.",
+   "example": "A fridge magnet sticks because of magnetism.",
+   "art": "A magnet holding a paper clip."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. Science has no final answer to why it exists.",
+   "example": "A dropped ball falls because of gravity.",
+   "art": "A ball falling toward the ground."
+  },
+  {
+   "term": "Matter",
+   "meaning": "What things are made of. Science has no final definition of matter.",
+   "example": "A stone, water and air are all matter.",
+   "art": "A stone, a glass of water and a balloon."
+  },
+  {
+   "term": "Space",
+   "meaning": "Everything beyond the air, and also the room in which things sit and move. Science has no final answer to what space is.",
+   "example": "The Moon is about 3,84,000 kilometres away through space.",
+   "art": "A dark sky with the Moon and the Earth."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of a surface.",
+   "example": "A tyre pumped up hard has high pressure inside.",
+   "art": "A tyre being pumped with arrows pointing outward."
+  },
+  {
+   "term": "Ruby",
+   "meaning": "A red gemstone, made of crystal with a little chromium in it.",
+   "example": "The first laser used a rod of pink ruby.",
+   "art": "A pink crystal rod."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "The smallest portion in which something, such as light or energy, can come.",
+   "example": "Light comes in quanta called photons.",
+   "art": "A stream of tiny packets of light."
+  },
+  {
+   "term": "Electromagnetic",
+   "meaning": "Having to do with electricity and magnetism together. Light is an electromagnetic wave.",
+   "example": "Radio waves, microwaves and light are all electromagnetic waves.",
+   "art": "A band of waves from radio to gamma rays."
+  },
+  {
+   "term": "Chlorophyll",
+   "meaning": "The green pigment in leaves that takes in sunlight.",
+   "example": "Chlorophyll is why healthy leaves look green.",
+   "art": "A green leaf with a magnified green spot."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The push or pull that a magnet makes on iron and on other magnets.",
+   "example": "A fridge magnet sticks because of magnetism.",
+   "art": "A magnet holding a paper clip."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Energy that travels as waves or particles, such as light, microwaves and X-rays.",
+   "example": "The Sun sends us light and other radiation.",
+   "art": "The Sun with rays going out."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Many atoms sit on the lowest step and a light wave passes through. What happens to the wave?",
+   "opts": [
+    "It grows, because every atom adds a copy",
+    "It stays the same strength",
+    "It fades, because absorption beats stimulated emission",
+    "It turns into a different colour"
+   ],
+   "a": 2,
+   "why": "Atoms on the lower step take in the wave's energy, and few are on the upper step to add copies. So the wave fades. If you chose growing, check how many atoms are on each step.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why can pumping a two-step system with brighter light never put more than half the atoms up?",
+   "opts": [
+    "The same pump light also knocks the atoms that are up back down",
+    "The atoms refuse to climb",
+    "Light cannot be absorbed by atoms",
+    "The pump always gets weaker"
+   ],
+   "a": 0,
+   "why": "At half and half, the pump lifts and drops atoms equally fast, so the count stops at half. If you chose the pump getting weaker, remember that a brighter pump changes only the speed of the balance.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What does the middle waiting step do in a three-step laser?",
+   "opts": [
+    "It makes the atoms heavier",
+    "It turns the pump light into heat",
+    "It lets atoms skip the bottom step",
+    "Atoms stay there long enough to pile up, and the pump light cannot knock them down"
+   ],
+   "a": 3,
+   "why": "The pump light does not match the drop from the middle step. So the atoms collect there and the middle holds more than the bottom. If you chose heavier, remember that levels are about energy, not weight.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a three-step laser, where does the spare energy go when atoms fall from the top step to the middle?",
+   "opts": [
+    "Into the laser beam",
+    "Into the material, as heat",
+    "Back into the pump",
+    "Nowhere"
+   ],
+   "a": 1,
+   "why": "The atoms fall almost at once and give the extra energy to the material as heat. That is why many lasers need cooling. If you chose the beam, note that the beam's light comes from the drop out of the middle step.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The first maser needed no pump lamp. How did it get more molecules up than down?",
+   "opts": [
+    "An electric field steered the upper-level molecules into a metal box",
+    "It heated the molecules",
+    "It cooled the molecules",
+    "It used a ruby rod"
+   ],
+   "a": 0,
+   "why": "Ammonia molecules on the two levels bend differently in an electric field. Townes steered only the upper ones into the box. If you chose a ruby rod, that was the first laser in 1960.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a hydrogen maser be used as a clock?",
+   "opts": [
+    "It runs on a spring",
+    "It is cooled to freezing",
+    "Its wave swings at a rate set by the atom, which is the same for atoms of one kind",
+    "It is always powered by the Sun"
+   ],
+   "a": 2,
+   "why": "Atoms of one kind are all alike, so the wave's beat is very steady. A steady beat is a clock. If you chose a spring, the maser is not mechanical.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A wave comes back from a round trip between two mirrors a little out of step with itself. What happens?",
+   "opts": [
+    "The wave doubles each time",
+    "The trips cancel one another and the wave dies away",
+    "It turns to heat",
+    "It changes to a longer wave"
+   ],
+   "a": 1,
+   "why": "A wave that is out of step with itself adds against itself. Only waves that return in step build up. If you chose doubling, that happens only to waves that fit.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "On a rope tied at one end, you shake at a rate between the rate for one loop and the rate for two. What do you see?",
+   "opts": [
+    "A steady shape with one and a half loops",
+    "A steady shape with one loop",
+    "A rope that stops moving",
+    "No steady shape, only wriggling"
+   ],
+   "a": 3,
+   "why": "Only waves that fit the rope's length can stand, so half-loops do not stand. If you chose one and a half loops, check what happened between the fitting speeds.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "One joule of light is let go in a billionth of a second, and another joule over a full second. How do their powers compare?",
+   "opts": [
+    "They have the same power",
+    "The first has a billion times the power",
+    "The second has more power",
+    "The first has a thousand times more"
+   ],
+   "a": 1,
+   "why": "Power is energy divided by time, so a billion times shorter gives a billion times the power. If you chose same power, you compared the energy and not the speed.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A lens squeezes a torch's light into a spot a third as wide. How much smaller is the area of the spot?",
+   "opts": [
+    "Nine times smaller",
+    "Three times smaller",
+    "Six times smaller",
+    "The same"
+   ],
+   "a": 0,
+   "why": "Area goes with the width multiplied by itself, so a third of the width gives one ninth of the area. If you chose three, you counted the width and not the area.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A doctor wants to treat the back of the eye without cutting the front. Which light helps?",
+   "opts": [
+    "Ultraviolet that is soaked up by the cornea",
+    "Any light, as all light works the same",
+    "A visible wavelength that passes the clear front and is soaked up at the retina",
+    "Infrared that is soaked up by the skin"
+   ],
+   "a": 2,
+   "why": "The wavelength decides where the energy is taken up. Ultraviolet at 193 nanometres is stopped by the cornea at the front. If you chose any light, remember that tissues soak up different colours.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an ultraviolet laser at 193 nanometres cut the cornea cleanly?",
+   "opts": [
+    "The cornea reflects it all",
+    "The cornea soaks it up in a very thin layer, so it removes tissue without burning the neighbouring parts",
+    "It heats the whole eye",
+    "It passes straight through to the retina"
+   ],
+   "a": 1,
+   "why": "A thin layer takes all the light, so each pulse removes a very thin slice. If you chose passing through, that is what green light does at the front of the eye.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What does a laser designator do?",
+   "opts": [
+    "It makes a bomb explode",
+    "It measures the temperature of a target",
+    "It blinds the person who aims it",
+    "It marks a target with an invisible spot that a bomb steers towards"
+   ],
+   "a": 3,
+   "why": "A bomb with a sensor in its nose steers towards the reflected spot. If you chose exploding, the bomb is a separate thing from the spot.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why were lasers made to blind people banned in 1995?",
+   "opts": [
+    "A laser can blind a person far more easily than it can burn metal, and countries agreed to ban them before they were widely used",
+    "They could not be built",
+    "They were too expensive to make",
+    "They only worked in the day"
+   ],
+   "a": 0,
+   "why": "Blinding lasers were banned early. If you chose too expensive, remember that the ban is about harm.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "How a laser makes its light (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how atoms are made to give out light together, and what the mirrors do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A tube light glows because each atom lets go of its light at its own moment. What is this called?",
+     "opts": [
+      "Spontaneous emission",
+      "Stimulated emission",
+      "Absorption",
+      "Pumping"
+     ],
+     "a": 0,
+     "why": "Spontaneous means by itself, at a time nobody can predict. Stimulated emission needs a passing wave. If you chose stimulated, check whether a wave sets the atom off.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A laser's light is a copy of the wave that set the atom off.",
+     "a": true,
+     "why": "True. Stimulated emission gives a new wave that matches the first in wavelength, direction and step.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A laser needs more atoms on the ____ step than on the lower one.",
+     "a": [
+      "upper"
+     ],
+     "why": "This is called a population inversion. Without it, light fades and never grows.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "pumping",
+       "feeding energy into atoms to lift them"
+      ],
+      [
+       "metastable",
+       "a level where atoms wait a long time"
+      ],
+      [
+       "gain medium",
+       "the material that gives the stimulated light"
+      ],
+      [
+       "resonant cavity",
+       "the space between the mirrors"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names one part of how a laser works.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a three-level laser in order.",
+     "a": [
+      "The pump lifts atoms to the top step",
+      "The atoms fall quickly to the middle step",
+      "The atoms pile up on the middle step",
+      "A wave sets them off and the light grows"
+     ],
+     "why": "The order is lift, fall, wait and then growth.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it is a maser, a laser or both.",
+     "cats": [
+      "Maser",
+      "Laser",
+      "Both"
+     ],
+     "items": [
+      [
+       "amplifies microwaves",
+       "Maser"
+      ],
+      [
+       "amplifies visible light",
+       "Laser"
+      ],
+      [
+       "uses stimulated emission",
+       "Both"
+      ],
+      [
+       "first built in 1954 with ammonia",
+       "Maser"
+      ],
+      [
+       "first built in 1960 with ruby",
+       "Laser"
+      ]
+     ],
+     "a": "as given",
+     "why": "A maser and a laser use the same idea at different wavelengths.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says shaking a rope harder will always make a steady shape. What would you tell your friend?",
+     "lines": 3,
+     "a": "Only some speeds make a steady shape, those where a whole number of loops fits the rope's length. Shaking harder at another speed gives only wriggling.",
+     "why": "A strong answer says that a steady shape needs the speed to match the rope, and that the fixed end decides it.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A rope gives one loop at 10 shakes in 10 seconds. About how many shakes in 10 seconds should three loops need?",
+     "a": "30",
+     "why": "The rates are close to 1, 2 and 3 times the slowest, so 3 times 10 is 30.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a rope tied to a door handle in two loops. Mark the fixed end and the still point in the middle.",
+     "a": "A rope from a handle with two loops, a still point marked in the middle and the hand at the other end.",
+     "why": "The fixed end and the middle point do not move. The two loops shake between them.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A laser pointer's beam does not spread out as it travels.",
+     "a": false,
+     "why": "False. Every beam spreads. A beam about 1 millimetre wide grows to about a metre wide after a kilometre.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The same torch light is squeezed to a spot half as wide. How does its brightness on the card change?",
+     "opts": [
+      "It is half as bright",
+      "It stays the same",
+      "It is twice as bright",
+      "It is about four times as bright, since the area is a quarter of the size"
+     ],
+     "a": 3,
+     "why": "Area goes with the width multiplied by itself, so half the width gives a quarter of the area. If you chose twice, you counted width and not area.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "A laser can mend a retina or guide a bomb. Is the laser good, bad or neither?",
+     "views": [
+      {
+       "who": "Dr. Lakshmi, an eye doctor (imagined)",
+       "says": "The laser is only a tool. It does what a person decides. Judge the decision, not the light."
+      },
+      {
+       "who": "Fatima, a teacher in a border village (imagined)",
+       "says": "A tool that makes harm easier to do makes it more likely. Some tools are better left unmade."
+      }
+     ],
+     "ask": "Which view do you find stronger? What would change your mind?",
+     "a": "Answers vary. A strong answer says a beam goes where it is sent, so the choice is the person's. It may add that a tool can make a bad choice easier.",
+     "why": "Neither view is silly. The first says the decision is what matters. The second says that the tool shapes which decisions people make.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why do doctors choose the wavelength of a laser with care?",
+     "opts": [
+      "Bright lasers cost less",
+      "Each part of the body soaks up different colours, so the wavelength decides where the energy goes",
+      "All wavelengths act the same",
+      "Only red light can pass the eye"
+     ],
+     "a": 1,
+     "why": "Choosing the wavelength is choosing where the energy is taken up. If you chose all the same, check what the cornea does to ultraviolet.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Lasers that cut metal in factories usually use light our eyes can see.",
+     "a": false,
+     "why": "False. A carbon dioxide cutting laser gives infrared light, which we cannot see. That is why such machines are closed in.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "In 1995, countries agreed to ban lasers designed to ____ people permanently.",
+     "a": [
+      "blind"
+     ],
+     "why": "The ban is part of an international agreement. It is one of the few weapons banned before it was widely used.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Steps, mirrors and power (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the ideas of levels, fitting waves and power in harder problems.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why did most physicists see stimulated emission as useless for about thirty years after 1917?",
+     "opts": [
+      "It was never seen in a laboratory",
+      "It needed too much money",
+      "Einstein took it back",
+      "In every ordinary material, absorption beats it, because nearly all atoms sit on the lowest step"
+     ],
+     "a": 3,
+     "why": "With most atoms on the bottom, a wave is eaten faster than it is fed. A population inversion was needed. If you chose never seen, remember Ladenburg's neon in 1928.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "If a pump lifts atoms as fast as it knocks them down, the top step can never hold more atoms than the bottom step.",
+     "a": true,
+     "why": "True. At half and half the two events balance. A third, waiting step is needed to go beyond.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A cavity 30 centimetres long holds a wave of 600 nanometres. About ____ half-waves fit.",
+     "a": [
+      "1000000"
+     ],
+     "why": "30 centimetres is 0.30 metres. A half-wave is 300 nanometres, which is 0.0000003 metres. 0.30 ÷ 0.0000003 is 1,000,000.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A rope of half the length fits each shape at about the same rate as the long rope.",
+     "a": false,
+     "why": "False. A shorter rope fits each shape at a faster rate. A 3 metre rope shortened to 2 metres rises by about half.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each laser to its use.",
+     "pairs": [
+      [
+       "helium-neon, a gentle red beam",
+       "a low-power reference beam"
+      ],
+      [
+       "carbon dioxide, 10,600 nanometres",
+       "cutting steel plate"
+      ],
+      [
+       "excimer, 193 nanometres",
+       "reshaping the cornea"
+      ],
+      [
+       "diode, a chip",
+       "carrying the internet down a glass fibre"
+      ]
+     ],
+     "a": "as given",
+     "why": "The wavelength and the power of each laser suit one kind of job.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "The eye's lens focuses a laser beam to a tiny spot on the retina. Why is a weak laser harmful when a bright torch is not?",
+     "opts": [
+      "A laser is always hotter than a torch",
+      "The beam's waves are in step, so they focus to a very small spot with a lot of power on each bit",
+      "A torch is always dimmer",
+      "Lasers use more electricity"
+     ],
+     "a": 1,
+     "why": "A torch is a wide source and cannot focus to such a small spot. A laser can. If you chose hotter, it is the tiny spot and not the laser's temperature.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain, in three sentences, why a short pulse of one joule is far more powerful than a long one.",
+     "lines": 3,
+     "a": "Power is energy divided by time. If the same energy is delivered in a much shorter time, the power is much larger. A billionth of a second against one second gives a billion times the power.",
+     "why": "A strong answer says that power is energy per second and gives the billion.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these events in order, earliest first.",
+     "a": [
+      "Einstein shows that stimulated emission must exist",
+      "Townes and others run the first maser",
+      "Maiman builds the first laser",
+      "Kumar Patel builds the carbon dioxide laser"
+     ],
+     "why": "Einstein reasoned it in 1917, the maser ran in 1954, Maiman's laser worked in 1960 and Patel's followed in 1964.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it is a use of a laser in medicine, in industry or in war.",
+     "cats": [
+      "Medicine",
+      "Industry",
+      "War"
+     ],
+     "items": [
+      [
+       "sealing leaks at the back of the eye",
+       "Medicine"
+      ],
+      [
+       "cutting steel plate",
+       "Industry"
+      ],
+      [
+       "marking a target with an invisible spot",
+       "War"
+      ],
+      [
+       "printing the wiring of a computer chip",
+       "Industry"
+      ],
+      [
+       "reshaping the cornea",
+       "Medicine"
+      ]
+     ],
+     "a": "as given",
+     "why": "The same kind of light does very different jobs, depending on the wavelength and what people decide.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a laser with two mirrors, a gain medium between them and a pump. Show which mirror lets a little light out.",
+     "a": "A rod between two mirrors, a pump shown as a lamp or arrows, and a beam leaving through one mirror marked as partly open.",
+     "why": "The pump loads the gain medium. The mirrors choose the waves that fit. One mirror lets a small share through, and that is the beam.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should scientists refuse to work on weapons?",
+     "views": [
+      {
+       "who": "Dr. Anjali, a physicist who signed the pledge (imagined)",
+       "says": "Science should be used to heal and to understand. Working on weapons spends our skill on harm."
+      },
+      {
+       "who": "Colonel Kavitha, an engineer (imagined)",
+       "says": "Weapons that defend can protect people. If skilled people refuse, the work is done by others with less care."
+      }
+     ],
+     "ask": "Which view would you choose? What would you want to know first?",
+     "a": "Answers vary. A strong answer weighs the harm against the protection, and says what facts about a particular weapon would matter.",
+     "why": "Real scientists have signed pledges. Real scientists have also built defences. Both groups have reasons.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "How does a lidar aircraft map the ground under trees?",
+     "opts": [
+      "It sends lakhs of pulses each second, and some pulses reach the ground through gaps and echo back",
+      "It photographs the ground in sunlight",
+      "It listens for sound",
+      "It measures the heat of leaves"
+     ],
+     "a": 0,
+     "why": "The time of each echo gives the distance. Some pulses pass through gaps in the leaves. If you chose photographing, that cannot see under the leaves.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Light from a laser is the same colour as the pump lamp that lifts its atoms.",
+     "a": false,
+     "why": "False. The pump lifts atoms to a high step, and the laser light comes from a different drop, so it is a different colour.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A laser pulse sent to the Moon goes about 3,84,000 kilometres and returns. About how many seconds does the round trip take? Use 299792 kilometres each second.",
+     "a": "3",
+     "why": "2 times 384,000 is 768,000 kilometres. 768,000 ÷ 299,792 is about 2.56 seconds, which is about 3.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A Moon laser beam leaves a telescope wide and is still several kilometres wide at the Moon. Why make it wide to start?",
+     "opts": [
+      "Wide beams carry more energy per second",
+      "The Moon is wider than the beam",
+      "A wide beam spreads less, so it stays smaller far away",
+      "A narrow beam is never exact"
+     ],
+     "a": 2,
+     "why": "Diffraction is stronger when a beam starts narrow, so engineers widen the beam first with a telescope used backwards. If you chose more energy, remember that the width and the spreading go the other way.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Reasoning, decisions and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you harder reasoning, sums and debates where scientists and others still disagree.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Townes was told his maser was a waste of money. What does this show about how a person decides whether to carry on?",
+     "opts": [
+      "Experts are always right",
+      "Expert advice is evidence, but it can be wrong, so test it with your own results",
+      "Never listen to experts",
+      "Only money decides"
+     ],
+     "a": 1,
+     "why": "Experts told Townes and Maiman that things would not work, and both went on and tested. If you chose always right, remember Maiman's ruby.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A cavity must change by one half-wave to fit the next wave. For a 600 nanometre wave, how many nanometres must the mirror gap move?",
+     "a": "300",
+     "why": "A half-wave of 600 nanometres is 300 nanometres, so the gap must move 300 nanometres, which is 0.0003 millimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A laser's mirrors choose which waves build up, like a rope's two ends choose which shapes stand.",
+     "a": true,
+     "why": "True. Only waves that fit between the mirrors, with a whole number of half-waves, return in step and grow.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says a laser is a kind of very bright lamp. Say two things that make a laser different.",
+     "lines": 3,
+     "a": "A laser's waves are all one wavelength and in step with each other, so the beam stays together and can be focused to a tiny spot. A lamp's atoms each let go at their own moment, so its light spreads in all directions.",
+     "why": "A strong answer names the same wavelength, in step, the beam staying together and the lamp's spontaneous emission.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A cutting laser gives 1,000 watts and a pointer gives 5 thousandths of a watt. How many times stronger is the cutter?",
+     "opts": [
+      "200,000 times",
+      "1,000 times",
+      "5,000 times",
+      "200 times"
+     ],
+     "a": 0,
+     "why": "1,000 ÷ 0.005 = 200,000. If you chose 200, you divided the wrong way round.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A laser that blinds people was banned before it was widely used. This is one of the few weapons banned ____ it spread.",
+     "a": [
+      "before"
+     ],
+     "why": "Banning a weapon before it is widely used is rare. The 1995 agreement is a case.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the size of the wavelength, longest first.",
+     "a": [
+      "Carbon dioxide laser, 10,600 nanometres",
+      "Neodymium laser, 1,064 nanometres",
+      "Ruby laser, 694 nanometres",
+      "Excimer laser, 193 nanometres"
+     ],
+     "why": "Each number is the wavelength in nanometres, from the longest to the shortest.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is it fair to say that laser weapons make war less harmful?",
+     "views": [
+      {
+       "who": "Defence planners who are building such weapons",
+       "says": "A beam that damages only a drone costs very little and carries no explosive, so fewer people are put at risk."
+      },
+      {
+       "who": "Researchers who study arms races",
+       "says": "If a weapon is cheap and easy to use, it is used more, and other countries build their own, so the total harm can rise."
+      }
+     ],
+     "ask": "What evidence would help you decide?",
+     "a": "Answers vary. A strong answer says both effects are possible. It names data that would help, such as how often such weapons are used.",
+     "why": "Neither side has settled it. It is a debate where the facts about use and reply matter.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A teacher says the rope's far end 'does nothing', because it never moves. What is wrong with this?",
+     "opts": [
+      "It is correct, since only moving things count",
+      "The end moves a little",
+      "The still end helps decide which waves can stand",
+      "The end makes the rope heavier"
+     ],
+     "a": 2,
+     "why": "Only waves that fit between fixed points can stand. So the still ends choose the waves. If you chose only moving things count, check what the rope did when the length changed.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each question by whether a laser's light can answer it.",
+     "cats": [
+      "Light can help",
+      "Light cannot settle it"
+     ],
+     "items": [
+      [
+       "how far away is a mirror on the Moon",
+       "Light can help"
+      ],
+      [
+       "how tall are the trees beneath an aircraft",
+       "Light can help"
+      ],
+      [
+       "should laser weapons be built",
+       "Light cannot settle it"
+      ],
+      [
+       "can a gamma-ray laser ever be built",
+       "Light cannot settle it"
+      ],
+      [
+       "how big is a change smaller than an atom's centre",
+       "Light can help"
+      ]
+     ],
+     "a": "as given",
+     "why": "Light helps measure. Questions of should, and questions nobody has solved, need people and further work.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw how a lens and a laser could focus light to a tiny spot, and say why a lamp cannot do the same.",
+     "a": "A beam going through a lens to a tiny spot. A note says a laser's waves travel together and a lamp's light goes every way.",
+     "why": "A laser's waves travel together, so they focus to a small spot. A lamp is a wide source of light going every way.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why is Satyendra Nath Bose's work connected to the laser?",
+     "opts": [
+      "He built the first laser",
+      "Photons tend to gather in the same state, which is why stimulated light is an exact copy",
+      "He found the ruby crystal",
+      "He made the first maser"
+     ],
+     "a": 1,
+     "why": "Bose found the counting rule in 1924 for particles that gather, now called bosons after him. If you chose built the first laser, that was Maiman.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A very bright torch is as dangerous to the eye as a weak laser, because brightness is all that matters.",
+     "a": false,
+     "why": "False. A laser's beam focuses to a tiny spot on the retina, so a weak laser can harm an eye when a bright torch does not.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Name one question about lasers that nobody yet knows the answer to, and say why.",
+     "lines": 3,
+     "a": "For example, whether a gamma-ray laser can be built, or how short a pulse of light can be. Nobody has built a gamma-ray laser, and the shortest pulses are still being made shorter.",
+     "why": "A strong answer names a real open question and says what is missing.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "In a diode laser the electric current is the ____.",
+     "a": [
+      "pump"
+     ],
+     "why": "A diode laser's junction is the gain medium, the current is the pump and the polished ends of the chip are the mirrors.",
+     "outcome": 1
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Right Laser for the Job: a card game with 17 cards",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough.",
+   "context": "This is a game of choosing. You lay out 8 laser cards face up, turn up a job card, and everyone picks the laser that suits the job and says why.",
+   "setup": [
+    {
+     "art": "Eight laser cards face up in two rows of four, with a pile of nine job cards face down.",
+     "caption": "1. Lay out the 8 laser cards face up. Shuffle the 9 job cards and put them face down."
+    },
+    {
+     "art": "Two players each pointing at a laser card while a job card is turned up.",
+     "caption": "2. Turn up a job. Everyone points at a laser and says why."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "8 laser cards (face up)",
+     "items": [
+      "Ruby laser: deep red light of 694 nanometres, in a short flash.",
+      "Helium-neon laser: a gentle red beam from a gas, with low power.",
+      "Green laser: visible light that passes through the clear front of the eye and is soaked up at the back.",
+      "Carbon dioxide laser: strong infrared light of 10,600 nanometres, a main laser for cutting.",
+      "Neodymium crystal laser: infrared light of 1,064 nanometres.",
+      "Excimer laser: ultraviolet light of 193 nanometres, soaked up in a very thin layer.",
+      "Diode laser: a chip smaller than a grain of salt, run straight from electricity.",
+      "Short-pulse laser: stores energy and lets it go in a billionth of a second, so its power is huge for an instant."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "9 job cards (front is the job, back is the good choices)",
+     "items": [
+      {
+       "f": "Reshape the clear front of the eye, so that a person can see without spectacles.",
+       "b": "Good choice: the excimer laser. The cornea soaks up its 193 nanometre ultraviolet light in a layer thinner than a hair, so it removes tissue cleanly without burning its neighbours."
+      },
+      {
+       "f": "Seal leaking blood vessels at the back of the eye through the clear front, for a person with diabetes.",
+       "b": "Good choice: the green laser. Visible light passes the clear front and is soaked up at the retina. The ruby laser's red light was used in 1961 and also passes the front. Both are worth defending."
+      },
+      {
+       "f": "Cut thick steel plate for car bodies.",
+       "b": "Good choice: the carbon dioxide laser, the main cutting laser. The neodymium laser is also used for industrial cutting and welding. Both are worth defending."
+      },
+      {
+       "f": "Send the internet's pulses down a glass fibre.",
+       "b": "Good choice: the diode laser, small and run straight from electricity, which makes the pulses for glass fibres."
+      },
+      {
+       "f": "Mark the date on a medicine strip without ink.",
+       "b": "Good choice: a neodymium or a carbon dioxide laser. Marking lasers are used in industry. Both are worth defending."
+      },
+      {
+       "f": "Send a pulse to the mirrors on the Moon and time its echo.",
+       "b": "Good choice: the short-pulse laser, sent out through a large telescope so the beam is wide and spreads little. Timing the echo needs short pulses."
+      },
+      {
+       "f": "Map the ground under the trees from an aircraft, with lakhs of pulses each second.",
+       "b": "Good choice: a diode or short-pulse laser used in lidar, which times the echo of each pulse."
+      },
+      {
+       "f": "Print the finest wiring of a computer chip.",
+       "b": "Good choice: the excimer laser's ultraviolet light, which projects the chip's pattern onto silicon, lines thinner than a wavelength of visible light."
+      },
+      {
+       "f": "Measure the distance to a distant hilltop by timing a pulse. Some people say this saves lives and others say it makes war easier.",
+       "b": "Good choice: a short-pulse laser, as in a rangefinder, which gives the distance by timing the echo. The argument is real. People who favour it say it reduces missed shots, and others say easier aiming can mean more fighting."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player and a box for each of the 9 jobs",
+     "items": [
+      "Player 1. Points for jobs 1 to 9.",
+      "Player 2. Points for jobs 1 to 9.",
+      "Player 3. Points for jobs 1 to 9.",
+      "Player 4. Points for jobs 1 to 9."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 8 laser cards face up where everyone can see them. Shuffle the 9 job cards and stack them face down.",
+    "Turn up the top job card, showing only the front.",
+    "Each player points at one laser card at the same moment and says in one sentence why it suits the job. Think about what the light must do and what soaks it up.",
+    "Turn the job card over to read the good choices on the back.",
+    "A player scores 1 point if the pointed card is a good choice. A player who chose a different card scores 1 point too if the others agree the reason fits the job.",
+    "Play all 9 jobs. The player with the most points wins. If players tie, they share the win.",
+    "Playing alone, play against the key. Score 1 for every job you get right, and try to beat your own score next time.",
+    "Some jobs have two good choices. Defend yours."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 8 laser cards and the 9 job cards. Write the back of each job card on the back of the cut piece. Lay out the lasers face up and stack the jobs face down.",
+     "say": "Each job needs a light that does a certain thing. Which of these lasers do you already know a job for?",
+     "kid": "Cut out the cards. Lay the lasers face up and stack the jobs.",
+     "adult": false,
+     "parent": "Under-5s should be kept from the cut-up paper."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play all 9 jobs. Turn up one job at a time. Everyone points at a laser and says why. Then turn the card over and score.",
+     "say": "Which laser do you think suits this job? What does the light have to do?",
+     "kid": "Look at the job. Point at a laser. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the green laser chosen for the back of the eye, and not the ultraviolet one?",
+       "good": [
+        "Green passes the clear front of the eye and is soaked up at the retina. Ultraviolet at 193 nanometres is soaked up in the cornea, at the front.",
+        "The choice of wavelength is a choice of where the energy goes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points and say who won. Pick the job where two lasers were both good and say why.",
+     "say": "Which job had two good answers? How did you decide?",
+     "kid": "Count your points. Say which job was hardest.",
+     "adult": false,
+     "think": "The same kind of laser can heal or harm. Where does the choice come in?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Rope That Fits Test: which shakes make a steady shape?",
+   "mins": 30,
+   "days": 1,
+   "question": "A rope is tied at one end and shaken at the other. Does a steady shape appear at every speed of shaking, or only at some?",
+   "predict": "Before you shake, guess if the rope will make a steady shape at any speed, or only at certain speeds. Say why you think so. Then guess how the shaking rate for two loops will compare with the rate for one loop.",
+   "fair_test": "The same rope, the same firm handle, the same pull on the rope and a hand movement of a few centimetres stay the same. Only the speed of shaking changes. For each steady shape the shakes are counted in 10 seconds, three times, because one count can be off. The middle of the three counts is used.",
+   "results_table": [
+    "Shape",
+    "My guess for the rate",
+    "Count 1 (shakes in 10 seconds)",
+    "Count 2",
+    "Count 3",
+    "Middle count",
+    "Rate compared with one loop"
+   ],
+   "materials": [
+    {
+     "item": "a rope about 3 metres long, such as a skipping rope with its handles removed, thick cotton clothesline or a twisted dupatta",
+     "qty": 1,
+     "buy": "b-rope"
+    },
+    {
+     "item": "a firm door handle or window grille at about waist height, with the door latched",
+     "qty": 1
+    },
+    {
+     "item": "a partner to count",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a timer",
+     "qty": 1
+    },
+    {
+     "item": "a tape measure",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "safety": "Check that the door handle or window grille is firm and that the door is latched, so that it cannot swing. Stand where nobody and nothing is within reach of the free rope. Keep your face away from the rope, in case it flicks. Do not stand on a chair, and do not wrap the rope round a wrist or hand. No laser of any kind is used in this lesson, and no torch is shone at any person's or animal's eyes.",
+   "record": "Fill in the table for one, two and three loops, and again for the shorter rope. Write one sentence each for what you think, what you saw and why. Write what this test cannot tell you about a real laser.",
+   "context": "In this experiment you tie a rope at one end and shake the other end. You find out which speeds of shaking make a steady shape, and how those speeds compare. A laser's two mirrors choose light in the same way.",
+   "backup": "If the rope is too light to hold a shape, use a heavier one, such as two cotton dupattas knotted end to end. If three loops are too fast to count, film your hand in slow motion and count from the film. Or use a longer rope of 4 to 5 metres along a corridor. If there is no firm handle, a second person holds the far end still against a wall.",
+   "setup": [
+    {
+     "art": "A rope tied to a door handle, sagging slightly, with a child holding the other end and a partner with a phone timer.",
+     "caption": "1. Tie the rope to a firm handle at waist height. Stand so that the rope sags only a little."
+    },
+    {
+     "art": "A rope standing in one wide loop, then two loops with a still point in the middle, then three loops.",
+     "caption": "2. Shake your hand a few centimetres from side to side. Find the speeds that make one, two and three loops."
+    },
+    {
+     "art": "A partner pointing at a phone timer showing 10 seconds while the child shakes the rope.",
+     "caption": "3. Count the full side-to-side shakes in 10 seconds for each shape, three times each."
+    },
+    {
+     "art": "The same child standing nearer the handle, with a shorter length of rope.",
+     "caption": "4. Shorten the rope to about 2 metres by holding it farther along, and count again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "A grown-up checks that the door handle or window grille is firm and that the door is latched. Tie the rope to it at about waist height with a firm knot. Stand back so the rope sags only a little. Clear the floor of anything to trip over.",
+     "say": "This is the rope's fixed end. It will not move at all. Do you think a fixed end can still change what the rope does?",
+     "kid": "A grown-up checks the handle and the latch. Then tie the rope on, stand back and keep the floor clear.",
+     "adult": true,
+     "parent": "The free end of a rope can flick, so keep other people away and keep faces back. No chairs or climbing."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask your child to guess two things. Will the rope make a steady shape at any speed of shaking? If it makes one loop at one rate, what will the rate for two loops be? Write down the guesses and do not correct them.",
+     "say": "Do you think any speed of shaking will make a steady shape? What rate do you think two loops will need?",
+     "kid": "Guess two things. Will any speed work? How fast for two loops?",
+     "adult": false,
+     "parent": "Guesses are not marked. The surprise is the lesson.",
+     "ask": [
+      {
+       "q": "Will the rope make a steady shape at every speed? Why do you think so?",
+       "good": [
+        "A guess with a reason is good, such as 'yes, because I can shake it any way' or 'no, I think only some speeds work'.",
+        "Any answer is fine now, since the test will show."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Shake your hand a few centimetres from side to side, starting very slowly. Speed up little by little. Look for speeds where the rope stands in one steady shape. You should find one wide loop first. At a faster speed you should find two loops with a still point in the middle, and faster still, three loops with two still points. Between these speeds the rope should only wriggle.",
+     "say": "Shake slowly and speed up a bit at a time. Where does the rope settle into a steady shape?",
+     "kid": "Start slow and speed up. Find the speed for one loop, two loops and three loops.",
+     "adult": false,
+     "parent": "Small hand movements work best. If the rope will not settle, pull it a little tighter.",
+     "ask": [
+      {
+       "q": "What happens between the steady shapes?",
+       "good": [
+        "The rope should only wriggle, with no steady shape.",
+        "Shaking harder at a wrong speed does not help."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "For each steady shape, hold the rate for a few seconds. Your partner counts your full side-to-side shakes in 10 seconds on a phone timer. Do this three times for one loop, two loops and three loops. Write the counts in the table. Work out the middle count and see how each compares with the one-loop rate.",
+     "say": "How many shakes in 10 seconds for one loop? For two? For three? Are the numbers connected?",
+     "kid": "Count the shakes in 10 seconds for each shape. Do it three times. Write the middle count.",
+     "adult": false,
+     "parent": "Expect counts near 1, 2 and 3 times the slowest rate. A rope held more loosely gives smaller numbers.",
+     "ask": [
+      {
+       "q": "How do the rates for two and three loops compare with the rate for one loop?",
+       "good": [
+        "They should be close to 2 times and 3 times the one-loop rate, such as about 10, 20 and 30 shakes in 10 seconds.",
+        "The exact numbers depend on the rope and the pull, but the pattern 1, 2, 3 should hold."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Hold the rope farther along so that the free length is about 2 metres, with about the same pull. First guess what will happen to the three rates. Then count again for one loop, two loops and three loops, once each.",
+     "say": "If the rope is shorter, do you think each rate will go up, down or stay the same? Why?",
+     "kid": "Shorten the rope. Guess first, then count each shape once.",
+     "adult": false,
+     "parent": "The rise of about half comes from 3 divided by 2. The test cannot show light, only a rope. The rope is a picture of the idea that a wave must fit between two fixed points.",
+     "ask": [
+      {
+       "q": "What happened to the rates when the rope was shorter?",
+       "good": [
+        "Each should rise by about half, since 3 metres divided by 2 metres is 1.5.",
+        "A shorter length fits each shape at a faster rate."
+       ]
+      }
+     ],
+     "think": "A laser's mirrors choose which light fits between them, like the rope's ends. What would happen to the colour of a laser if the mirrors were moved closer together?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Same torch, smaller spot: is a focused spot brighter?",
+   "mins": 20,
+   "days": 1,
+   "question": "A lens can squeeze a torch's light into a smaller spot on a card. Does the smaller spot look brighter, and how much smaller is it?",
+   "predict": "Guess what the spot on the card will look like when the lens squeezes it. Will it be brighter, dimmer or the same? Say why you think so.",
+   "fair_test": "The torch, the card, the dark room and the distance from the torch to the card stay the same. Only the lens changes, so you compare no lens with the lens. Each spot is measured three times.",
+   "results_table": [
+    "Set-up",
+    "Width of the spot (centimetres)",
+    "How bright the spot looks (1 dim to 5 bright)",
+    "Area compared with the no-lens spot"
+   ],
+   "materials": [
+    {
+     "item": "a phone torch or a small torch run on a battery",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass",
+     "qty": 1,
+     "buy": "b-magnifier"
+    },
+    {
+     "item": "a sheet of white card or paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a dark room with curtains drawn",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Look only at the card, never into the torch or the lens. Never point the lens at the Sun. No laser pointer is used. A grown-up switches on any lamp.",
+   "record": "Fill in the table. Work out how many times smaller the area of the spot is. Write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you squeeze the light of a torch into a smaller spot with a magnifying glass. You find out how much brighter the same light looks on a smaller spot.",
+   "backup": "If the room is not dark enough, do it in a corridor at night, or put a cloth over your head and the card. If the lens is weak, move the card closer to the lens.",
+   "setup": [
+    {
+     "art": "A phone torch on a book shining at a white card 30 centimetres away in a dark room.",
+     "caption": "1. Shine the torch at the card from 30 centimetres, and measure the spot's width."
+    },
+    {
+     "art": "A magnifying glass between the torch and the card with a small bright spot on the card.",
+     "caption": "2. Hold the lens between the torch and the card. Move it until the spot is smallest."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "Stand the torch on a book so it shines at the card from 30 centimetres, in a dark room. Measure the width of the lit spot with the ruler. Rate how bright it looks from 1 to 5. Do this three times and write the middle one.",
+     "say": "The torch lights a big patch. How wide is it? How bright does it look?",
+     "kid": "Measure the spot without the lens. Rate its brightness.",
+     "adult": false,
+     "parent": "Expect a patch several centimetres wide that looks dim. Keep the torch away from eyes."
+    },
+    {
+     "id": "e2s2",
+     "mins": 8,
+     "do": "Hold the magnifying glass between the torch and the card. Move it slowly along the beam until the spot on the card is as small and clear as you can make it. Measure the width and rate the brightness. Do this three times.",
+     "say": "Move the lens slowly. When is the spot smallest? Is it brighter or dimmer?",
+     "kid": "Hold the lens between the torch and the card. Make the spot small. Measure it and rate how bright it is.",
+     "adult": false,
+     "parent": "The spot is a small image of the torch's light. It will not be a hair-thin dot, because a torch is a wide source.",
+     "ask": [
+      {
+       "q": "What happened to the spot when the lens squeezed it?",
+       "good": [
+        "It should be much smaller and look much brighter, since the same light lands on less area.",
+        "The light of the torch is the same, and it is only squeezed into a smaller space."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "Work out how many times smaller the spot's width is, and then how many times smaller its area is. If the width falls from 6 centimetres to 1 centimetre, the width is 6 times smaller and the area is 36 times smaller.",
+     "say": "If the width is 6 times smaller, how many times smaller is the area? Why?",
+     "kid": "Work out how many times smaller the width and the area are.",
+     "adult": false,
+     "parent": "Area of a circle goes with the width squared. That is why a small spot has so much more light on each bit of it.",
+     "ask": [
+      {
+       "q": "If the width is 6 times smaller, how many times smaller is the area?",
+       "good": [
+        "36 times, since area depends on the width multiplied by itself.",
+        "A small change in width makes a bigger change in area."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Beans on steps: why two steps can never win",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity is a model with made-up rules. You play it with two trays and then with three, and see why a laser needs a third, waiting step.",
+   "materials": [
+    {
+     "item": "dried beans of one kind, such as rajma",
+     "qty": 10,
+     "buy": "b-beans"
+    },
+    {
+     "item": "three plates or trays, labelled Bottom, Top and Middle",
+     "qty": 3
+    },
+    {
+     "item": "a coin",
+     "qty": 1
+    },
+    {
+     "item": "a die (a dice cube)",
+     "qty": 1,
+     "buy": "b-dice"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Beans are a choking risk for children under 5, so keep them away from small children.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Play the two-tray game, then the three-tray game, and compare."
+    }
+   ],
+   "record": "Write how many beans ended on the top tray after 5 rounds of the two-tray game. Then write how many ended on the middle and bottom trays after 3 rounds of the three-tray game.",
+   "setup": [
+    {
+     "art": "Two plates labelled Bottom and Top with ten beans on the Bottom one.",
+     "caption": "1. Put all 10 beans on the Bottom plate."
+    },
+    {
+     "art": "Three plates labelled Bottom, Top and Middle with beans spread among them.",
+     "caption": "2. Add a Middle plate for the three-tray game."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 10,
+     "do": "Put 10 beans on the Bottom plate. Each bean is an atom. Play 5 rounds of the two-tray game. In each round, flip a coin for every bean on both plates. If it is heads, the bean changes plate: Bottom to Top, or Top to Bottom. After 5 rounds, count the beans on the Top plate. Repeat the whole game 3 times.",
+     "say": "The pump lifts atoms up, but it also knocks atoms down. How many beans do you think will end on the Top plate?",
+     "kid": "Play 5 rounds. Flip a coin for each bean. Heads means it moves plate. Count the Top plate.",
+     "adult": false,
+     "parent": "This is a model with made-up rules. The Top plate should hover around 5 of 10 and should rarely reach 8 or more."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Now the three-tray game. Start with all 10 beans on the Bottom plate. In each round, flip a coin for each bean on the Bottom plate. Heads moves a bean to the Top plate. Then move every bean on the Top plate to the Middle plate, because they fall at once. Last, roll the die. If it shows 6, move one bean from the Middle plate back to the Bottom plate. Play 3 rounds and count the beans on the Middle and the Bottom plates.",
+     "say": "Beans on the Middle plate wait. What do you think will happen to the number on the Middle plate?",
+     "kid": "Play 3 rounds. Flip a coin for each bottom bean, move the top ones to the middle, and roll a die for the middle.",
+     "adult": false,
+     "parent": "After 3 rounds the Middle plate should hold more than the Bottom almost every time.",
+     "ask": [
+      {
+       "q": "After 3 rounds, which plate holds more beans, the Middle or the Bottom?",
+       "good": [
+        "The Middle plate should almost always hold more, because atoms wait there.",
+        "This is a population inversion, which is what a laser needs."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Write one sentence each for what you think, what you saw and why. Say how the third plate changed the result.",
+     "say": "What did the third plate change?",
+     "kid": "Write what you saw. Say what the third plate changed.",
+     "adult": false,
+     "think": "Where else could a side step solve a problem that cannot be solved head-on?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Which light does a thing soak up? Torch and coloured wrappers",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity shines a torch through coloured wrappers onto different things. You find out which light each thing soaks up, which is how doctors choose a wavelength for a job.",
+   "materials": [
+    {
+     "item": "a phone torch or a small torch",
+     "qty": 1
+    },
+    {
+     "item": "clear red, green and blue sweet wrappers or coloured cellophane",
+     "qty": 3,
+     "buy": "b-cellophane"
+    },
+    {
+     "item": "a red paper or red chilli, a green leaf, a sheet of black paper and a sheet of white paper",
+     "qty": 1
+    },
+    {
+     "item": "a dark room",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Shine the torch only at the things, never into anybody's eyes. No laser pointer is used.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Light each thing with red, green and blue, and fill in the table."
+    }
+   ],
+   "record": "Fill in a table with the four things down the side and red, green and blue light across the top. Write bright or dark in each box.",
+   "setup": [
+    {
+     "art": "A torch with a red wrapper held over it shining on a green leaf on a table.",
+     "caption": "1. Hold a wrapper over the torch and shine it on one thing."
+    },
+    {
+     "art": "A table with a four by three grid filled with the words bright and dark.",
+     "caption": "2. Fill in a grid for each thing and each colour."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "In a dim room, put a red wrapper over the torch and shine it on the white paper. Then on the red paper, the green leaf and the black paper. For each, write bright or dark. Do the same with green and then blue.",
+     "say": "Which thing do you think will look dark in red light?",
+     "kid": "Light each thing with red, then green, then blue. Write bright or dark.",
+     "adult": false,
+     "parent": "White paper should look bright in all three. Black paper should look dark in all three. A red thing should look bright in red light and dark in green and blue. A green leaf should look dark in red and in blue light."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Look at the grid. For each thing, say which colours it sends back and which it soaks up. Then say which colour a doctor should use to warm something red. The doctor wants the light to be soaked up there.",
+     "say": "Which light does each thing soak up? What would a doctor choose to warm a red thing?",
+     "kid": "Fill in the grid. Say which light each thing soaks up.",
+     "adult": false,
+     "parent": "Light soaked up is turned into heat. That is why a doctor chooses a laser colour that the part to be treated soaks up and the parts in front of it do not.",
+     "ask": [
+      {
+       "q": "Which light would a red thing soak up most, red or green?",
+       "good": [
+        "Green, since a red thing sends red back and soaks up the other colours.",
+        "A thing soaks up the light it does not send back."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Write one sentence each for what you think, what you saw and why. Say what a laser doctor needs to know about a thing before choosing a wavelength.",
+     "say": "What would you need to know about the back of an eye before you chose a light?",
+     "kid": "Write what you saw. Say what a doctor needs to know.",
+     "adult": false,
+     "think": "Why is the front of the eye clear and the back not?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Four voices on laser weapons: a table talk",
+   "mins": 25,
+   "days": 1,
+   "context": "This is a talk with imagined people. Four voices give facts and different views about laser weapons. You pick one, say it aloud and then say what you think.",
+   "materials": [
+    {
+     "item": "four sheets of paper and a pencil",
+     "qty": 4
+    },
+    {
+     "item": "a family member or friend to listen",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Read the four voices, pick one to argue, then say your own view."
+    }
+   ],
+   "record": "Write one sentence each for what the voice you picked says, what you think and why.",
+   "setup": [
+    {
+     "art": "Four paper cards laid on a table, each with a name and two sentences.",
+     "caption": "1. Write each voice on its own card."
+    },
+    {
+     "art": "A child and a grown-up facing each other, one speaking and one listening.",
+     "caption": "2. Take turns to speak a voice aloud."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Read these four imagined voices together. Colonel Kavitha, an engineer, says a laser that burns a drone costs only electricity for each shot, and exact beams could mean fewer harmed people nearby. Fatima, a teacher in a border village, says new weapons often start a race, and it is her village that lives with the fear. Dr. Anjali, a physicist, says she signed a pledge not to work on weapons, because science can be put to healing. Dr. Lakshmi, an eye doctor, says lasers made to blind people were banned in 1995, and shows how a ban can be agreed before a weapon spreads.",
+     "say": "Each of these four people has a real reason. Which voice do you find hardest to disagree with?",
+     "kid": "Read the four voices. Pick one.",
+     "adult": false,
+     "parent": "Keep the talk calm and factual. These voices are imagined but based on real arguments. Real facts: laser weapons that burn drones now exist in tests, including a 30,000 watt laser reported by DRDO at Kurnool in 2025. Lasers designed to blind people were banned by Protocol IV in 1995. More than 100 countries joined."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Each person takes one voice and speaks it for one minute. Then swap. Next, each person says in their own words what they think, without being one of the voices. Listen to the other person's view and write down one thing you had not thought of.",
+     "say": "Say the voice you picked in your own words. Then say what you think.",
+     "kid": "Speak a voice for one minute. Then say what you think.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Could an exact beam still cause harm? How?",
+       "good": [
+        "Yes, if the wrong target is chosen. A beam goes exactly where it is sent, and the choice of target is still a person's decision.",
+        "Easier use can also mean more use."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Write one sentence each for what you think, what you saw and why. Name one question about laser weapons that facts cannot settle.",
+     "say": "Is this a question for science, for people together, or for both?",
+     "kid": "Write your own view in one sentence.",
+     "adult": false,
+     "think": "Which other things have people agreed not to make, and what made that possible?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A one-string instrument: does the length that fits change the note?",
+   "days": 3,
+   "mins": 65,
+   "context": "In this project you build a one-string instrument from a box and a rubber band, and find how its length changes its note. It is the rope test again, with a sound you can hear.",
+   "materials": [
+    {
+     "item": "a shoebox or a tin box without a lid",
+     "qty": 1,
+     "buy": "b-box"
+    },
+    {
+     "item": "two strong rubber bands",
+     "qty": 2,
+     "buy": "b-bands"
+    },
+    {
+     "item": "two pencils to use as bridges",
+     "qty": 2
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone to hum or record a note",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "A rubber band can snap, so keep your face away from it and do not stretch it far. Keep rubber bands away from under-5s.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Build the box and stretch the band over two pencil bridges."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Pluck the band at different lengths and write which notes are higher."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Test half the length, compare with a note of the full length, and explain it with the rope."
+    }
+   ],
+   "record": "Write the length of band used each time and whether the note was higher or lower. On day 3 write what half the length did to the note.",
+   "setup": [
+    {
+     "art": "A shoebox with a rubber band stretched over it and two pencils under the band at each end.",
+     "caption": "1. Stretch a band over the box with a pencil under it at each end."
+    },
+    {
+     "art": "A child plucking the band while pressing it with a finger partway along.",
+     "caption": "2. Press the band with a finger to change the length that can shake."
+    },
+    {
+     "art": "A child humming beside a rubber band to compare notes.",
+     "caption": "3. Hum the note of the band at full length and at half length."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Stretch a rubber band round the box so that it runs across the open top. Slide a pencil under the band at each end as bridges. Pluck it gently with a fingertip. Listen to the note.",
+     "say": "The bridges hold the ends still. What do you think the band will do if you pluck it? Is the note high or low?",
+     "kid": "Stretch the band over the box. Put a pencil bridge at each end. Pluck gently.",
+     "adult": false,
+     "parent": "Keep faces back and do not stretch the band far. The ends are the fixed points that decide the note, like the rope's ends."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Press the band against the box with a finger halfway along and pluck one side. Then press at one third and pluck. Listen each time. Write whether the note was higher or lower than the full length. Use the ruler to write the length that shook.",
+     "say": "When the shaking part is shorter, is the note higher or lower? Why do you think so?",
+     "kid": "Press the band at different places and pluck. Write higher or lower.",
+     "adult": false,
+     "parent": "A shorter length makes a higher note. Half the length should sound one note-family higher, called an octave.",
+     "ask": [
+      {
+       "q": "What happens to the note when the shaking part is shorter?",
+       "good": [
+        "It should get higher, since a shorter length fits waves that shake faster.",
+        "This is the same as the rope getting faster when it was shortened."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Hum the note of the band at full length. Press at halfway and hum that note. Ask a listener if the second note sounds like the same note, only higher. Then explain with the rope: why does half the length go with a faster shake?",
+     "say": "Does half the length sound like the same note, only higher? How is this like the rope?",
+     "kid": "Hum the notes. Say how this is like the rope.",
+     "adult": false,
+     "think": "A laser's mirrors choose the light that fits between them. What do the pencils choose here?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Tune the rope: make a chosen rate with two loops",
+   "mins": 30,
+   "context": "This is a design problem. You choose the length and the pull of a rope so that two loops stand at a rate that you choose beforehand.",
+   "problem": "Make two loops stand on your rope at 24 shakes in 10 seconds, without changing how fast your hand moves. You may change only the rope's length, its pull and the rope itself. There is more than one good answer.",
+   "constraints": [
+    "Use a firm handle, a latched door and clear space, with no chair or climbing.",
+    "The hand moves a few centimetres from side to side.",
+    "Count the shakes in 10 seconds three times for each design and use the middle one.",
+    "No laser of any kind is used."
+   ],
+   "materials": [
+    {
+     "item": "a rope 3 metres long",
+     "qty": 1,
+     "buy": "b-rope"
+    },
+    {
+     "item": "a second rope that is lighter or heavier",
+     "qty": 1,
+     "buy": "b-rope"
+    },
+    {
+     "item": "a tape measure",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone with a timer",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A rope tied to a handle with a child shaking it into two loops.",
+     "caption": "1. Find the two-loop rate of your rope first."
+    },
+    {
+     "art": "A shorter, tighter rope giving two loops at a faster rate.",
+     "caption": "2. Change one thing at a time and count again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Tie your 3 metre rope to a firm handle and find the speed that makes two loops. Count the shakes in 10 seconds, three times. This is your starting rate. Write it down.",
+     "say": "What is your starting rate? Is it higher or lower than 24?",
+     "kid": "Find two loops on the rope. Count the shakes in 10 seconds.",
+     "adult": true,
+     "parent": "Check the handle and the latch first. The starting rate may be about 20 shakes in 10 seconds."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual fixes one at a time. Pull the rope tighter. Make it shorter. Swap it for a lighter rope. After each change, find the two-loop speed again and count. Write each new rate.",
+     "say": "Which change moves the rate towards 24? Does any move it away?",
+     "kid": "Change one thing at a time. Find two loops each time and count the shakes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which changes made the rate higher?",
+       "good": [
+        "A tighter pull, a shorter length and a lighter rope should all raise the rate.",
+        "A looser pull, a longer length or a heavier rope should lower it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Now try a design of your own. Combine two changes, or use two ropes knotted together. Aim for 24. Count three times and write the middle value.",
+     "say": "What is your best design? How close did you get to 24?",
+     "kid": "Make your own design. Count three times. Write the middle.",
+     "adult": false,
+     "think": "Real lasers are tuned by the length between their mirrors. What would you move to tune a laser?"
+    }
+   ],
+   "general": [
+    "Pull the rope tighter, since a tighter rope carries waves faster and fits each shape at a faster rate.",
+    "Make the rope shorter, since a shorter length fits waves that shake faster.",
+    "Use a lighter rope, since a lighter rope carries waves faster."
+   ],
+   "creative": [
+    "Knot two different ropes together, so the heavy part and the light part each fit their own share, and tune where the join sits.",
+    "Tie a small weight at the middle of the rope and see how the rate changes.",
+    "Film your hand and count the shakes slowly, so a counting slip cannot spoil the tuning."
+   ],
+   "your_turn": "Design a rope that gives exactly 24 shakes in 10 seconds with two loops. What did you change, and why do you think that change worked? Is there a way to check your answer without counting?"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A pulse of laser light leaves the Earth for the Moon, 3,84,000 kilometres away, and returns after hitting a mirror there. Light travels 299792 kilometres each second. About how long does the round trip take?",
+   "answer": "About 2.56 seconds.",
+   "explain": "The trip there and back is 2 times 384,000, which is 768,000 kilometres. 768,000 ÷ 299792 is about 2.56 seconds.",
+   "math_unit": "math.time.speed.L5",
+   "context": "This problem uses the pulse sent to the Moon's mirrors.",
+   "why_maths": "Timing an echo and using the speed of light gives a distance, which is how lidar and Moon ranging work."
+  },
+  {
+   "problem": "A cavity 30 centimetres long holds a wave of 600 nanometres. How many half-waves fit, and by how much would the gap have to change to fit one more half-wave?",
+   "answer": "1,000,000 half-waves. The gap must move 300 nanometres.",
+   "explain": "A half-wave is 300 nanometres, which is 0.0000003 metres. 0.30 ÷ 0.0000003 = 1,000,000. One more half-wave needs 300 nanometres more.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem uses the mirrors' gap as a whole number of half-waves.",
+   "why_maths": "Only a whole number of half-waves fits, so the gap must be a whole number of half-waves. This is the sum that decides which colours a laser can give."
+  },
+  {
+   "problem": "A rope 3 metres long gives one, two and three loops at 10, 20 and 30 shakes in 10 seconds. At the same pull, the rate goes up in the same ratio as the length goes down. What rates would you expect when it is 2 metres long?",
+   "answer": "15, 30 and 45 shakes in 10 seconds.",
+   "explain": "3 metres divided by 2 metres is 1.5, so each rate is multiplied by 1.5. 10 times 1.5 is 15, 20 times 1.5 is 30 and 30 times 1.5 is 45.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem scales the rope's rates when the length changes.",
+   "why_maths": "Rate and length go the opposite way in a fixed ratio, which is the maths of why shorter strings and shorter cavities fit faster waves."
+  },
+  {
+   "problem": "A laser pulse holds 2 joules and lasts 4 billionths of a second. What is its power in watts? How does it compare with a 1,000 watt cutter?",
+   "answer": "500 million watts, which is 50 crore watts, and 500,000 times the cutter.",
+   "explain": "Power is energy divided by time. 2 ÷ 0.000000004 = 500,000,000 watts. 500,000,000 ÷ 1,000 = 500,000.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem finds the power of a short pulse.",
+   "why_maths": "Power is energy divided by time, so a very short time gives a very large power, and this is what makes a short pulse useful."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Watch two friends turn a skipping rope. Notice the one wide loop, with the ends held still. A rope shaken at a speed that fits looks like the rope in the test.",
+   "art": "Two children turning a skipping rope in one wide loop."
+  },
+  {
+   "text": "Pluck a rubber band stretched over a box, and then press it halfway along and pluck again. Notice that the shorter length gives a higher note, the same idea as a veena or guitar string.",
+   "art": "A rubber band over a box with a finger pressing at the middle."
+  },
+  {
+   "text": "Look at an eye chart or the board in an eye clinic, if a grown-up takes you. Notice that people with diabetes are told to have their eyes checked each year, and that the treatment can be done without a cut.",
+   "art": "A child reading an eye chart in a clinic."
+  },
+  {
+   "text": "Look at the date on a medicine strip. Some strips are marked by ink and some by a laser that marks without ink. Hold it to the light and notice how fine the letters are.",
+   "art": "A medicine strip with a date stamped in fine letters."
+  },
+  {
+   "text": "If your home has a fibre internet line, ask a grown-up to show you the thin cable from outside. Notice a small light at the router. A diode laser smaller than a grain of salt sends the pulses. Never look into the end of a cable.",
+   "art": "A router with a fibre cable and a small green light."
+  },
+  {
+   "text": "Hold a steel spoon or a cup under a lamp. Notice the bright spot of reflected light on the wall. A wider mirror or a curved one spreads or squeezes the spot, much as a lens does for a laser.",
+   "art": "A steel spoon casting a bright spot on a wall."
+  }
+ ],
+ "applications": [
+  "Eye hospitals, such as Aravind Eye Hospital in Madurai, use laser treatment on the back of the eye. It seals leaking blood vessels in people with diabetes and saves the middle of their sight.",
+  "In an eye operation, an ultraviolet laser removes very thin slices of the cornea to reshape it, so that a person can see clearly without spectacles.",
+  "Factories use cutting lasers to cut steel plate for car bodies and cloth for clothes, and welding lasers join the cases of phone batteries.",
+  "Surat's diamond workshops use lasers to saw diamond, which no steel blade can do well.",
+  "Aircraft with lidar map the ground under the trees. Flown over forest in Guatemala, it found Maya buildings hidden beneath the leaves.",
+  "The LIGO detectors use laser beams on arms 4 kilometres long to sense ripples in space. LIGO-India is being built at Aundha in Maharashtra.",
+  "Hydrogen masers keep time in the satellites of Europe's Galileo navigation system. They also keep time at the radio telescopes that made the first picture of a black hole's shadow.",
+  "Laser weapons that burn small drones are now being tested in several countries, and lasers made to blind people are banned by an agreement of 1995."
+ ],
+ "ask_kids": [
+  "When you turn a skipping rope with a friend, which parts move and which parts stay still? What decides which loops you can make?",
+  "A rubber band over a box makes a higher note when you shorten it. What do you think a shorter pair of laser mirrors would do to the light?",
+  "A laser can mend a retina or guide a bomb. Where does the good or the harm come in?",
+  "A doctor picks a light that a part of the body soaks up. What would happen if she picked a light that passed straight through?",
+  "Why do you think blinding lasers were banned early, when many weapons are never banned?",
+  "A short pulse and a long pulse can hold the same energy. How can one do more?",
+  "If a rule in your home says 'do not point a laser at anyone', who does it protect?",
+  "What is a question about light that you think nobody can answer yet?"
+ ],
+ "jokes": [
+  {
+   "j": "What do you call the best work of a microwave amplifier?",
+   "a": "A maser-piece."
+  },
+  {
+   "j": "Why did the teacher bring a ladder to the lesson on atoms?",
+   "a": "To show the energy steps."
+  },
+  {
+   "j": "Why did the student get top marks in the laser class?",
+   "a": "She was very focused."
+  },
+  {
+   "j": "What did the physics teacher say to the noisy class?",
+   "a": "'Be more like a node and stay still.'"
+  },
+  {
+   "j": "Why did the rope get a gold medal?",
+   "a": "It had the best loops."
+  },
+  {
+   "j": "Why did the pencil bridge get a medal at the music show?",
+   "a": "It held the notes up."
+  },
+  {
+   "j": "What do you call a rope that makes a very steady shape at the right speed?",
+   "a": "A standing wave of applause."
+  },
+  {
+   "j": "Why did the physicist's rope never get lost?",
+   "a": "It was always tied to something."
+  },
+  {
+   "j": "Why was the eye doctor always calm before a laser treatment?",
+   "a": "She knew exactly where the spots would land."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What does stimulated emission give out?",
+   "a": "A new wave that matches the wave that set the atom off, in wavelength, direction and step."
+  },
+  {
+   "q": "What is a population inversion?",
+   "a": "More atoms on an upper energy step than on a lower one."
+  },
+  {
+   "q": "Which came first, the maser or the laser?",
+   "a": "The maser, in 1954. The first laser followed in 1960."
+  },
+  {
+   "q": "What does a laser's pair of mirrors choose?",
+   "a": "Which waves build up: only those that fit between the mirrors."
+  },
+  {
+   "q": "Is power the same as energy?",
+   "a": "No. Power is energy divided by time."
+  },
+  {
+   "q": "Why should a laser never be pointed at an eye?",
+   "a": "Its beam can focus to a tiny spot on the retina and cause harm even when it is weak."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LASER",
+   "MASER",
+   "PULSE",
+   "RETINA",
+   "WAVE"
+  ],
+  "quiz": [
+   [
+    "A laser's light is made by stimulated emission.",
+    true,
+    "A passing wave sets an excited atom off, and the new wave matches the old one."
+   ],
+   [
+    "A two-level system can lift more than half of its atoms with a bright enough pump.",
+    false,
+    "The pump also knocks atoms down, so the count stops at half."
+   ],
+   [
+    "A third, waiting step lets atoms pile up.",
+    true,
+    "Atoms stay on the middle step long enough for it to hold more than the bottom."
+   ],
+   [
+    "The first maser used microwaves from ammonia molecules.",
+    true,
+    "Townes and others made it work in 1954."
+   ],
+   [
+    "Only waves that fit between a laser's mirrors build up.",
+    true,
+    "A wave that returns out of step cancels itself."
+   ],
+   [
+    "Power is the same as energy.",
+    false,
+    "Power is energy delivered each second."
+   ],
+   [
+    "Lasers made to blind people are banned by an agreement of 1995.",
+    true,
+    "More than 100 countries, including India, have joined it."
+   ],
+   [
+    "A laser beam does not spread.",
+    false,
+    "Every beam spreads, though a wide beam spreads less."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.light.L5",
+  "title": "Follow the Light",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How does a laser work? (short explainer)",
+   "channel": "a science education channel, to be chosen",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see stimulated emission and the mirrors explained with pictures.",
+   "check": "The exact video is still to find. Prefer TED-Ed, Veritasium or a university channel, and check that it uses no laser demonstration for children to copy. A parent should preview it."
+  },
+  {
+   "title": "Laser eye treatment for people with diabetes",
+   "channel": "a hospital or medical channel, to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a doctor treats the back of the eye without cutting the front.",
+   "check": "The exact video is still to find. Check the title and description for graphic scenes. A parent should preview it."
+  },
+  {
+   "title": "Standing waves on a rope",
+   "channel": "a physics education channel, to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see one, two and three loops on a rope, as in the first experiment.",
+   "check": "The exact video is still to find. Prefer a short clear demonstration. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-rope",
+   "item": "A cotton rope or a skipping rope about 3 metres long",
+   "kind": "material",
+   "why": "For the rope test and the tuning challenge. A skipping rope or a length of cotton clothesline costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=cotton+rope+3+metre",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Knot two cotton dupattas end to end, or use a long strip of old cloth."
+  },
+  {
+   "id": "b-cellophane",
+   "item": "Coloured cellophane or clear sweet wrappers: red, green and blue",
+   "kind": "material",
+   "why": "To light things with one colour at a time. About ₹20 to ₹60 for a pack of cellophane.",
+   "url": "https://www.amazon.in/s?k=coloured+cellophane+sheets",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Clear coloured sweet wrappers or a coloured plastic folder."
+  },
+  {
+   "id": "b-magnifier",
+   "item": "A magnifying glass",
+   "kind": "tool",
+   "why": "To squeeze the torch's light into a small spot. About ₹40 to ₹150. Never use it at the Sun.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "A clear round glass jar of water, or a lens from an old pair of reading spectacles with a grown-up's leave."
+  },
+  {
+   "id": "b-beans",
+   "item": "Dried beans, such as rajma",
+   "kind": "material",
+   "why": "For the bean model of the steps. About ₹20 to ₹40 for a pack.",
+   "url": "https://www.amazon.in/s?k=rajma+beans",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Buttons or dried peas."
+  },
+  {
+   "id": "b-dice",
+   "item": "A die",
+   "kind": "material",
+   "why": "For the three-tray bean game. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=dice+six+sided",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Write 1 to 6 on six paper squares and pick one from a bag."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "To measure the rope. A tailor's tape costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A ruler and a piece of string."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To measure the spot and the lengths. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "A paper strip marked in millimetres."
+  },
+  {
+   "id": "b-bands",
+   "item": "Strong rubber bands",
+   "kind": "material",
+   "why": "For the one-string instrument. About ₹20 to ₹40 for a pack.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+thick",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A strip of an old bicycle tube or a thick hair elastic."
+  },
+  {
+   "id": "b-box",
+   "item": "A shoebox or tin without a lid",
+   "kind": "material",
+   "why": "For the one-string instrument. Usually free from home.",
+   "url": "",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A steel tiffin box or a plastic tub."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and score sheet",
+   "kind": "print",
+   "why": "Two printed pages for the game. About ₹5 to ₹10 a page.",
+   "url": "",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the 17 cards by hand on paper squares."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a1",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

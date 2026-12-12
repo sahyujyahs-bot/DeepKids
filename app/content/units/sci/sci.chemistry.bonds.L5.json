@@ -3,7 +3,7 @@
  "title": "Shapes of molecules and weak pulls: why water sticks to itself",
  "level": 5,
  "summary": {
-  "text": "A coin can hold a heaped dome of water that stands higher than the coin's rim. What holds the dome up? In this lesson you count the drops, then spoil the dome with one touch of soap. You find that a water molecule has a bent shape with a slightly positive side and a slightly negative side, so water molecules attract each other with weak pulls called hydrogen bonds. Then you follow weak pulls outwards, to floating ice, a gecko on the ceiling, tall trees and the DNA in your cells.",
+  "text": "A coin can hold a heaped dome of water that stands higher than the coin's rim. What holds the dome up? In this lesson you count the drops, then spoil the dome with one touch of soap. You find that bent water molecules, with slightly charged sides, attract each other with weak pulls called hydrogen bonds. Then you follow weak pulls outwards, to floating ice, a gecko on the ceiling, tall trees and the DNA in your cells.",
   "art": "A five-rupee coin with a tall dome of water on it, a dropper above, and a zoom circle showing bent water molecules joined by dotted lines."
  },
  "intro": {
@@ -13,7 +13,7 @@
  },
  "outcomes": [
   "I can say that a molecule has a shape, and build the shapes of methane, ammonia, water and carbon dioxide.",
-  "I can explain that pairs of electrons keep as far apart as they can, and that this sets the shape.",
+  "I can explain that repelling electron pairs set the shape of a molecule.",
   "I can explain why a water molecule has a slightly positive side and a slightly negative side.",
   "I can say what a hydrogen bond is and how much weaker it is than the bonds inside a water molecule.",
   "I can use hydrogen bonds to explain a dome of water on a coin, water climbing a tissue, and ice floating.",
@@ -26,10 +26,10 @@
    "concept": "A molecule has a shape, and a formula does not show it",
    "status": "defined",
    "definition": "A molecule is a group of atoms held together by bonds. The atoms sit at fixed angles to each other, so every molecule has a shape in three directions.",
-   "description": "The formula H₂O says a water molecule has two hydrogen atoms and one oxygen atom. The formula CO₂ says carbon dioxide has one carbon atom and two oxygen atoms. Both have three atoms. So you might guess they look alike. They do not. In carbon dioxide the three atoms sit in a straight line. In water they make a bend, like a boomerang, with an angle of about 104.5 degrees. A formula counts atoms. It says nothing about where they sit. This lesson is about where they sit, and why that matters. How atoms bond in the first place is taught in the lessons on chemical bonds for Class 3 and Class 4.",
+   "description": "The formula H₂O says a water molecule has two hydrogen atoms and one oxygen atom. The formula CO₂ says carbon dioxide has one carbon atom and two oxygen atoms. Both have three atoms. So you might guess they look alike. They do not. In carbon dioxide the three atoms sit in a straight line. In water they make a bend, like a boomerang, with an angle of close to 104.5 degrees. A formula counts atoms. It says nothing about where they sit. This lesson is about where they sit, and why that matters. How atoms bond in the first place is taught in the lessons on chemical bonds for Class 3 and Class 4.",
    "examples": [
     "Carbon dioxide, CO₂: three atoms in a straight line, an angle of 180 degrees.",
-    "Water, H₂O: three atoms in a bend of about 104.5 degrees.",
+    "Water, H₂O: three atoms in a bend of close to 104.5 degrees.",
     "Two keys can be cut from the same amount of the same metal. Only the one with the right shape opens the lock."
    ],
    "perspectives": [],
@@ -77,17 +77,18 @@
     }
    ],
    "art": "A marshmallow-and-toothpick methane model standing on three legs, with the angle 109.5 degrees marked between two toothpicks.",
-   "context": "This card shows that molecules are not flat: methane's four bonds point to the corners of a tetrahedron."
+   "context": "This card shows that molecules are not flat: methane's four bonds point to the corners of a tetrahedron.",
+   "one_view": "The shape of methane has been measured by many methods in many laboratories, and no scientist argues for a different shape."
   },
   {
    "concept": "Pairs that are not shared still take up room: ammonia and water",
    "status": "defined",
    "definition": "A lone pair is a pair of electrons that belongs to one atom and is not shared in a bond. A lone pair repels other pairs just as a bonding pair does.",
-   "description": "Nitrogen in ammonia, NH₃, has four pairs of electrons around it. Three are bonds to hydrogen atoms. The fourth is a lone pair, a pair that is not shared with any atom. The four pairs still point to the corners of a tetrahedron. But only three corners hold atoms. So the atoms make a low pyramid. Oxygen in water also has four pairs. Two are bonds and two are lone pairs. Only two corners hold atoms, so the atoms make a bend. That is the reason water is bent. Lone pairs push a little harder than bonding pairs. They squeeze the angle from 109.5 degrees down to about 107 in ammonia and about 104.5 in water.",
+   "description": "Nitrogen in ammonia, NH₃, has four pairs of electrons around it. Three are bonds to hydrogen atoms. The fourth is a lone pair, a pair that is not shared with any atom. Around the nitrogen, four pairs still point to the corners of a tetrahedron. But only three corners hold atoms. So the atoms make a low pyramid. Oxygen in water also has four pairs. Two are bonds and two are lone pairs. Only two corners hold atoms, so the atoms make a bend. That is the reason water is bent. Lone pairs push a little harder than bonding pairs. They squeeze the angle below 109.5 degrees to close to 107 in ammonia and close to 104.5 in water.",
    "examples": [
     "Methane: four bonds, no lone pair, 109.5 degrees.",
     "Ammonia: three bonds, one lone pair, about 107 degrees, a pyramid.",
-    "Water: two bonds, two lone pairs, about 104.5 degrees, a bend.",
+    "Water: two bonds, two lone pairs, close to 104.5 degrees, a bend.",
     "Build each one from the methane model by pulling off one small marshmallow at a time and leaving the bare toothpick as the lone pair."
    ],
    "perspectives": [],
@@ -122,7 +123,7 @@
    "concept": "Shape decides if the whole molecule has a positive side and a negative side",
    "status": "defined",
    "definition": "A polar molecule has one side that is slightly positive and another side that is slightly negative. Polar bonds make a polar molecule only when the shape does not cancel them out.",
-   "description": "Carbon dioxide has two polar bonds. Each oxygen attracts electrons away from the carbon in the middle. But the molecule is straight, so the two pulls point in exactly opposite directions. They cancel, like two equal teams in a tug of war. The molecule as a whole has no positive side and no negative side. Water also has two polar bonds. But water is bent, so the two pulls do not cancel. The oxygen corner is slightly negative. The side with the two hydrogen atoms is slightly positive. Water is a polar molecule, and it is polar because of the bend. If water were straight, almost nothing else in this lesson would happen.",
+   "description": "Carbon dioxide has two polar bonds. Each oxygen attracts electrons away from the carbon in the middle. But the molecule is straight, so the two pulls point in exactly opposite directions. They cancel, like two equal teams in a tug of war. Taken as a whole, the molecule has no charged side at all. Water also has two polar bonds. But water is bent, so the two pulls do not cancel. The oxygen corner is slightly negative. The side with the two hydrogen atoms is slightly positive. Water is a polar molecule, and it is polar because of the bend. If water were straight, almost nothing else in this lesson would happen.",
    "examples": [
     "Straight carbon dioxide: polar bonds, but a molecule with no charged sides.",
     "Bent water: polar bonds and a polar molecule.",
@@ -144,7 +145,7 @@
   {
    "concept": "A hydrogen bond is the attraction between one water molecule's hydrogen and another's oxygen",
    "status": "defined",
-   "definition": "A hydrogen bond is a weak attraction between a slightly positive hydrogen atom in one molecule and a slightly negative atom, such as oxygen or nitrogen, in another molecule or another part of the same molecule.",
+   "definition": "A hydrogen bond is a weak pull. It acts between a slightly positive hydrogen atom and a slightly negative atom, such as oxygen or nitrogen. The two atoms sit in different molecules, or in different parts of one big molecule.",
    "description": "Opposite charges attract. So the slightly positive hydrogen of one water molecule is attracted to the slightly negative oxygen of the water molecule next to it. This attraction is called a hydrogen bond. It acts between molecules, and it is much weaker than the bonds inside a molecule. Breaking a hydrogen bond in water takes about one-twentieth of the energy needed to break one of the bonds that hold a water molecule together. Each water molecule can hold up to four neighbours this way. In liquid water each hydrogen bond lasts only about a millionth of a millionth of a second. Then it breaks, and a new one forms with another neighbour.",
    "examples": [
     "Inside one water molecule: strong bonds that heat from a stove cannot break.",
@@ -158,7 +159,8 @@
     }
    ],
    "art": "Five bent water molecules, with dotted lines from each hydrogen to a neighbour's oxygen, and solid lines for the bonds inside each molecule.",
-   "context": "This card says what a hydrogen bond is and how weak and brief each one is."
+   "context": "This card says what a hydrogen bond is and how weak and brief each one is.",
+   "one_view": "A hydrogen bond between water molecules is measured with many methods, and chemists agree on what it is. Where it ends is argued in the last card."
   },
   {
    "concept": "Water sticks to itself: drops, domes and a surface that pulls tight",
@@ -177,7 +179,8 @@
     }
    ],
    "art": "A cut-away water drop showing one molecule in the middle with arrows on all sides, and one at the top with arrows only sideways and down.",
-   "context": "This card uses hydrogen bonds to explain surface tension, the cause of the dome of water on a coin."
+   "context": "This card uses hydrogen bonds to explain surface tension, the cause of the dome of water on a coin.",
+   "one_view": "Surface tension is measured in every school and industrial laboratory, and the explanation by molecular pulls is accepted by all chemists."
   },
   {
    "concept": "Water also sticks to other things, and climbs",
@@ -195,7 +198,7 @@
      "explanation": "They proposed that water is pulled up a tree from above, held as one unbroken column by its own cohesion. Most plant scientists accept this."
     },
     {
-     "who": "Plant scientists who have questioned it, such as Ulrich Zimmermann in the 1990s",
+     "who": "Plant scientists who have questioned this idea, such as Ulrich Zimmermann in the 1990s",
      "explanation": "They measured smaller pulls inside trees than the theory needs, and suggested that other pushes also help. Later measurements supported the first view, but how trees repair a broken water column is still studied."
     }
    ],
@@ -210,7 +213,7 @@
    "examples": [
     "Methane, with no charged sides, boils at about 162 degrees below zero Celsius.",
     "Sweat cools you because each bit of water that leaves your skin as vapour carries away the heat needed to break its hydrogen bonds.",
-    "The sea heats up and cools down slowly for the same reason, which keeps coastal cities such as Kochi and Chennai from very hot days and very cold nights."
+    "The sea heats up and cools down slowly for the same reason. This keeps coastal cities such as Kochi and Chennai from very hot days and very cold nights."
    ],
    "perspectives": [],
    "one_view": "These boiling points are measured, and chemists agree that hydrogen bonding explains water's high value.",
@@ -220,7 +223,7 @@
   {
    "concept": "Ice floats because hydrogen bonds hold its molecules in an open pattern",
    "status": "defined",
-   "definition": "In ice, every water molecule is held by four hydrogen bonds in a fixed six-sided pattern with empty space inside it. This makes ice about 8 per cent less dense than liquid water, so ice takes up about 9 per cent more room than the water it came from.",
+   "definition": "In ice, every water molecule is held by four hydrogen bonds in a fixed six-sided pattern with empty space inside it. This makes ice about 8 per cent less dense than liquid water. The same water takes up about 9 per cent more room as ice.",
    "description": "Most solids sink in their own liquid, because the molecules pack closer when they freeze. Water does the opposite. In liquid water the hydrogen bonds keep breaking, so molecules can crowd in close. As water freezes, each molecule settles into four steady hydrogen bonds. These point to the corners of a tetrahedron, the shape that four pairs always take. The pattern that results is open, with six-sided rings and gaps in the middle. The same number of molecules now takes up more room. So ice is lighter than the same volume of water, and it floats. How crystals stack is taught in the Class 5 lesson on crystals.",
    "examples": [
     "A sealed plastic bottle filled to the brim with water bulges or splits in the freezer.",
@@ -236,7 +239,7 @@
    "concept": "Even molecules with no charged sides attract each other a little",
    "status": "defined",
    "definition": "Dispersion forces are very weak attractions between all atoms and molecules. They come from electrons shifting about, which makes brief, tiny charges.",
-   "description": "Methane has no positive side and no negative side. Yet when methane is made cold enough, it turns to liquid. So something must hold its molecules together. The electrons in a molecule are always moving. At one instant, slightly more of them are on one side. For that instant, the molecule has a tiny negative side and a tiny positive side. This pushes the electrons in the next molecule out of balance too, and the two attract. An instant later the pattern has changed, but a new attraction has formed. These are the weakest pulls of all. They add up with size. Bigger molecules have more electrons and more surface, so they hold each other better.",
+   "description": "Methane has no positive side and no negative side. Yet when methane is made cold enough, it turns to liquid. So something must hold its molecules together. The electrons in a molecule are always moving. At one instant, slightly more of them are on one side. For that instant, the molecule has a tiny negative side and a tiny positive side. This pushes the electrons in the next molecule out of balance too, and the two attract. An instant later the pattern has changed, but a new attraction has formed. These are the weakest pulls of all. They add up with size. Bigger molecules have more electrons, plus more surface, so they hold each other better.",
    "examples": [
     "Methane, one carbon atom: a gas at room temperature.",
     "The molecules in cooking oil have chains of about 16 to 18 carbon atoms: a liquid.",
@@ -310,7 +313,8 @@
     }
    ],
    "art": "A short piece of DNA drawn as a twisted ladder, with solid lines along the sides and dotted lines for the rungs: two dots between A and T, three between G and C.",
-   "context": "This card shows hydrogen bonds at work in every living cell, joining the two strands of DNA."
+   "context": "This card shows hydrogen bonds at work in every living cell, joining the two strands of DNA.",
+   "one_view": "The pairing of DNA strands by hydrogen bonds was shown by X-ray pictures and by later measurements, and no rival explanation is held."
   },
   {
    "concept": "Weak pulls fold proteins into the shapes that do life's work",
@@ -447,7 +451,7 @@
   },
   {
    "text": "Cotton takes up water readily and polyester does not, because of the atoms on their chains.",
-   "evidence": "The long molecules of cotton carry many oxygen–hydrogen groups, which form hydrogen bonds with water. Polyester chains carry very few. A cotton cloth can hold many times more water than a polyester cloth of the same weight, which anyone can check with two cloths and a kitchen scale."
+   "evidence": "The long molecules of cotton carry many oxygen–hydrogen groups, which form hydrogen bonds with water. Polyester chains carry very few. A cotton cloth can hold many times more water than a polyester cloth of the same weight, . Anyone can check this with two cloths and a kitchen scale."
   }
  ],
  "challenging": [
@@ -463,15 +467,15 @@
    "claim": "Water keeps a 'memory' of a substance after the substance has been diluted away.",
    "who": "Jacques Benveniste in France, in a paper in the journal Nature in 1988",
    "for": "His laboratory reported that water still acted on cells after an antibody had been diluted until none was left.",
-   "against": "A team sent by the journal watched the test repeated with the samples hidden from the people doing it, and the effect vanished. Hydrogen bonds in liquid water last about a millionth of a millionth of a second, so no pattern can be stored in them.",
+   "against": "A team sent by the journal watched the test repeated. The samples were hidden from the people doing it, and the effect vanished. Hydrogen bonds in liquid water last about a millionth of a millionth of a second, so no pattern can be stored in them.",
    "status": "rejected",
    "context": "This claim was tested fairly and failed. It is here to show how scientists check a surprising result."
   },
   {
    "claim": "Water can be turned into a thick new form called polywater.",
    "who": "Nikolai Fedyakin and Boris Deryagin in the Soviet Union, in the 1960s",
-   "for": "Water condensed inside very thin quartz tubes was thicker than normal water, froze at a much lower temperature and boiled at a much higher one. Laboratories in several countries reported the same.",
-   "against": "Careful analysis found that the samples held dissolved material from the tubes and from people's sweat. Pure samples behaved as ordinary water. Deryagin himself reported in 1973 that polywater did not exist.",
+   "for": "Water collected in very thin quartz tubes was thicker than normal water. It froze at a much lower temperature and boiled at a much higher one. Laboratories in several countries reported the same.",
+   "against": "Careful checks found dissolved material in the samples, from the tubes and from sweat. Pure samples behaved as ordinary water. Deryagin himself reported in 1973 that polywater did not exist.",
    "status": "rejected",
    "context": "For some years many scientists took polywater seriously. The story shows that a result repeated in many laboratories can still be wrong if they all share the same mistake."
   }
@@ -540,7 +544,7 @@
    "'And each hold lasts less than a blink,' said Meenakshi. 'Much less. A millionth of a millionth of a second. Then it lets go and takes hold of another.'",
    "Imran stared at the skater. 'Then the floor is breaking all the time!'",
    "'And mending all the time,' said Parvathi akka. 'The skater does not fall, because there is never a moment when every hold lets go together.'",
-   "A small fish rose, touched the surface from underneath and sank again. 'For the fish it is a ceiling,' said Imran. Parvathi akka pointed to some thin wrigglers hanging head down near the step. 'Mosquito young. For them it is a hook to hang from while they breathe.'",
+   "A small fish rose, touched the surface from underneath and sank again. 'For the fish, the surface is a ceiling,' said Imran. Parvathi akka pointed to some thin wrigglers hanging head down near the step. 'Mosquito young. For them it is a hook to hang from while they breathe.'",
    "A woman came down the steps with a bucket of clothes and a bar of soap. 'Selvi, wash at the tap side today,' Parvathi akka called. 'The skaters are here.' She turned to the children. 'Soap gets in between the water molecules on top. The holding loosens. I have seen a skater go down in soapy water. They cannot row out of it.' Selvi lifted her bucket and went round to the tap.",
    "Meenakshi was quiet for a while. 'So is there one tank, or many? It is a floor for the skater, a ceiling for the fish and a hook for the wrigglers. For me it is something I fall into.'",
    "'I have swept these steps for thirty years,' said Parvathi akka, 'and I cannot tell you. The molecules do one thing. They hold and let go. Each of us meets that holding with a different body.'",
@@ -561,7 +565,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time people who studied liquids thought of a water surface as a thin skin, a layer of its own. It was believable, because a needle can rest on water and a drop keeps a round shape. In about 1880 Agnes Pockels, a young woman in Brunswick, Germany, began to wonder about the greasy film on her washing-up water. She was not allowed to study at a university. So she built a tool in her kitchen, a tin trough with a sliding strip, and a small disc on a balance to measure how hard the surface pulled. Over about ten years she measured how soap, oil and dirt change the pull. In 1891 she wrote to the English physicist Lord Rayleigh. He sent her letter to the journal Nature, which printed it. Her trough became the model for a standard laboratory instrument. Her results showed that the surface is the liquid's own molecules, and that other molecules can crowd in among them. In 1920 Wendell Latimer and Worth Rodebush explained why water's molecules attract each other so well, with the idea later called the hydrogen bond.",
+  "story": "For a long time people who studied liquids thought of a water surface as a thin skin, a layer of its own. It was believable, because a needle can rest on water and a drop keeps a round shape. In about 1880 Agnes Pockels, a young woman in Brunswick, Germany, began to wonder about the greasy film on her washing-up water. She was not allowed to study at a university. So she built a tool in her kitchen. It was a tin trough with a sliding strip, and a small disc on a balance to measure how hard the surface pulled. Over about ten years she measured how soap, oil and dirt change the pull. In 1891 she wrote to the English physicist Lord Rayleigh. He sent her letter to the journal Nature, which printed it. Her trough became the model for a standard laboratory instrument. Her results showed that the surface is the liquid's own molecules, and that other molecules can crowd in among them. In 1920 Wendell Latimer and Worth Rodebush explained why water's molecules attract each other so well, with the idea later called the hydrogen bond.",
   "who": "Agnes Pockels, Lord Rayleigh, Wendell Latimer, Worth Rodebush, Maurice Huggins",
   "when": "About 1880 to 1920",
   "wrong_idea": "That the surface of water is a separate skin lying on the water. It fitted what people saw, because the surface can carry a needle. Measurements showed that the surface is made of the same molecules as the rest, pulled tight because they have neighbours on one side only."
@@ -598,7 +602,7 @@
   ],
   "science": [
    {
-    "text": "The properties of liquid water, such as surface tension and a boiling point of 100 degrees Celsius, belong to many molecules together and cannot be found in one molecule.",
+    "text": "Liquid water has surface tension and boils at 100 degrees Celsius. These properties belong to many molecules together, and cannot be found in one molecule.",
     "status": "settled"
    },
    {
@@ -666,7 +670,7 @@
   "note": "Main investigation: drops on a coin with plain water, soapy water and oil (three tries each, one coin, one dropper, plain water first and oil last), with marshmallow and toothpick models as the second hands-on part. Written on paper only: a person must try it. Expect roughly 15 to 40 drops of plain water on a five-rupee coin and clearly fewer with soapy water. Oil drops are smaller and spread flat, so the lesson compares and never promises a count. Backup if there is no dropper: a straw as a pipette. Coins and toothpicks are hazards for children under 5. The oil jar may need extra soap in some dish liquids. Ice height depends on the freezer. No heat, flame, strong chemicals or mains electricity are used anywhere in this lesson.",
   "main_investigation": "How many drops fit on a coin? Plain water against soapy water against cooking oil, three tries each (about 25 minutes).",
   "verify": [
-   "Angles: water about 104.5 degrees, ammonia about 107, methane 109.5.",
+   "Angles: water close to 104.5 degrees, ammonia about 107, methane 109.5.",
    "Boiling points: hydrogen sulphide about minus 60 degrees Celsius, methane about minus 162.",
    "A hydrogen bond in water takes about one-twentieth of the energy of an O–H bond (about 20 against about 460 kilojoules per mole), and lasts about a picosecond in the liquid.",
    "Sidgwick and Powell 1940, Gillespie and Nyholm 1957. Van 't Hoff and Le Bel 1874, and Kolbe's attack on van 't Hoff.",
@@ -904,10 +908,16 @@
    "art": "A simple drawing for the card 'Dispersion force': dispersion forces hold the molecules of candle wax together."
   },
   {
-   "term": "Vibrate",
-   "meaning": "To shake to and fro very fast.",
-   "example": "A guitar string vibrates when it is plucked.",
-   "art": "A simple drawing for the card 'Vibrate': a guitar string vibrates when it is plucked."
+   "term": "Vibration",
+   "meaning": "A very fast shaking to and fro.",
+   "example": "A plucked guitar string is in vibration.",
+   "art": "A simple drawing for the card 'Vibration': a plucked guitar string is in vibration."
+  },
+  {
+   "term": "Life",
+   "meaning": "What living beings have and stones do not. Science has no final definition of life. We use the word for beings that grow, sense their world and make more of themselves, and chemists still argue about the edges.",
+   "example": "A seed, a gecko and a tree are alive, and a stone is not.",
+   "art": "A simple drawing for the card 'Life': a seed, a gecko and a tree are alive, and a stone is not."
   },
   {
    "term": "Pond skater",
@@ -1058,7 +1068,7 @@
      "say": "Why do you think we use the same coin and the same dropper every time?",
      "kid": "Set out the coin and the three cups. Put the plate under the coin.",
      "adult": false,
-     "parent": "The coin must lie flat and dry. Put a folded tissue under the plate if the table is not level. If you have no dropper, dip a straw in water, press a fingertip over the top end, lift, and let go of the finger a little to release one drop at a time."
+     "parent": "The coin must lie flat and dry. Put a folded tissue under the plate if the table is not level. If you have no dropper, use a straw. Dip it in water and press a fingertip over the top end. Lift it out, then let the finger up a little to release one drop at a time."
     },
     {
      "id": "s2",
@@ -1122,7 +1132,7 @@
      "say": "What I thought, what I saw, and why: say all three in your own words.",
      "kid": "Circle the middle number for each liquid. Say what you thought, saw and why.",
      "adult": false,
-     "parent": "This test counts drops. It does not count molecules, and it cannot show the pulls themselves. Ask: what else could you test to find out if the pulls changed, for example by floating a scrap of paper or a dry hair on the water?",
+     "parent": "This test counts drops. It does not count molecules, and it cannot show the pulls themselves. Ask what else could show that the pulls changed. A scrap of paper or a dry hair floating on the water is one idea.",
      "ask": [
       {
        "q": "Which liquid held the most drops, and which held the fewest?",
@@ -1211,7 +1221,7 @@
      "say": "Where did you point the toothpicks to get them far apart? Does it stand?",
      "kid": "Build methane. Push four toothpicks in, as far apart as you can.",
      "adult": false,
-     "parent": "The finished model stands on three legs with one pointing up. If a child makes a flat cross, ask where there is more room for the toothpicks: in the flat page or out of it. The angle between any two should be about 109.5 degrees."
+     "parent": "The finished model stands on three legs with one pointing up. If a child makes a flat cross, ask where there is more room for the toothpicks: in the flat page or out of it. The angle between any two should be near 109.5 degrees."
     },
     {
      "id": "a1s2",
@@ -1229,7 +1239,7 @@
      "say": "The two marshmallows and the large one make a bend. Why is water bent and not straight?",
      "kid": "Build water. Take off a second small marshmallow. Leave the toothpick.",
      "adult": false,
-     "parent": "The angle is about 104.5 degrees. Lone pairs push a little harder than bonding pairs, so the angle closes a little from 109.5.",
+     "parent": "The angle is near 104.5 degrees. Lone pairs push a little harder than bonding pairs, so the angle closes a little below 109.5.",
      "ask": [
       {
        "q": "Why is water bent?",
@@ -1262,12 +1272,12 @@
     },
     {
      "id": "a1s5",
-     "mins": 4,
+     "mins": 6,
      "do": "Draw the four models side by side. Write the number of atoms, bonds, lone pairs and the shape under each. Count the toothpicks back into a pile.",
      "say": "Which two models have the same number of atoms but different shapes?",
      "kid": "Draw the four models. Count the toothpicks back.",
      "adult": false,
-     "parent": "If you have no marshmallows, use balls of atta dough, soaked chana or pieces of banana. Use thin sticks from a coconut-leaf broom (eerkil) instead of toothpicks. Throw away used toothpicks.",
+     "parent": "Thin sticks from a coconut-leaf broom (eerkil) can take the place of toothpicks. Throw away used toothpicks.",
      "think": "Carbon dioxide and water both have three atoms. A formula counts atoms. What does it leave out?"
     }
    ]
@@ -1340,7 +1350,7 @@
     {
      "id": "a2s1",
      "mins": 5,
-     "do": "A grown-up cuts three strips, each 2 centimetres wide and 12 centimetres long: kitchen tissue, thin cotton cloth and a polythene bag. Half-fill the tumbler with water and stir in a pinch of turmeric. Rest a pencil across the top and tape or fold the top of each strip over it so that the bottom 1 centimetre dips in the water.",
+     "do": "A grown-up cuts three strips, each 2 centimetres wide and 12 centimetres long: kitchen tissue, thin cotton cloth and a polythene bag. Half-fill the tumbler with water and stir in a pinch of turmeric. Rest a pencil across the top. Tape or fold the top of each strip over it, so that the bottom 1 centimetre dips in the water.",
      "say": "Which strip do you think will climb highest? Why do you think so?",
      "kid": "Cut three strips. Hang them with their tips in coloured water.",
      "adult": true,
@@ -1349,7 +1359,7 @@
     {
      "id": "a2s2",
      "mins": 5,
-     "do": "Watch for one minute. Measure how far the coloured water has climbed on each strip, in millimetres, and write it. Measure again at 5 minutes.",
+     "do": "Watch for one minute. Measure how far the coloured water has moved up each strip, in millimetres, and write it. Measure again at 5 minutes.",
      "say": "Which strip has the highest wet line now?",
      "kid": "Measure the wet line at 1 minute and at 5 minutes.",
      "adult": false,
@@ -1375,9 +1385,9 @@
     {
      "id": "a2s4",
      "mins": 5,
-     "do": "Look at the wet tissue and press it lightly. Ask where else you have seen water climb in this way, for example in a rusk or biscuit dipped in tea.",
-     "say": "Where did you see a wet line climb before, in the kitchen or at home?",
-     "kid": "Think of where else water climbs. Draw one example.",
+     "do": "Look at the wet tissue and press it lightly. Ask where else you have seen water rise in this way, for example in a rusk or biscuit dipped in tea.",
+     "say": "Where did you see a wet line rise before, in the kitchen or at home?",
+     "kid": "Think of where else water rises. Draw one example.",
      "adult": false,
      "parent": "Clean up: pour the coloured water down the sink and throw away the strips. Turmeric stains cloth, so wipe spills at once.",
      "think": "A tall tree lifts water far higher than your tissue. What do you think the tree is doing that your tissue is not?"
@@ -1392,7 +1402,7 @@
    "context": "In this activity you shake oil with water in a bottle and time how fast they part. Then you add soap and shake again. You see how soap's two ends join water and oil.",
    "materials": [
     {
-     "item": "a small clear plastic bottle with a lid, about 200 to 500 ml",
+     "item": "a small clear plastic bottle with a lid, 200 to 500 ml",
      "qty": 1,
      "buy": "b-bottle"
     },
@@ -1557,7 +1567,7 @@
      "say": "How much higher is the ice than the water was?",
      "kid": "Measure the ice. Work out how much higher it is.",
      "adult": false,
-     "parent": "Expect the ice to be about 8 to 10 per cent higher than the water was, though a freezer that freezes from the top first can make a hump that reads high. If the cup has bulged out at the sides, the number will be smaller.",
+     "parent": "Expect the ice to be about 8 to 10 per cent higher than the water was. A hump in the middle can make the number read high. If the cup has bulged out at the sides, the number will be smaller.",
      "ask": [
       {
        "q": "Why would ice be higher if there are the same molecules?",
@@ -1690,7 +1700,7 @@
     "In each round, one player reads the front of the top card aloud, and keeps the back hidden. Everyone chooses one shape token and one choice token and hides them under a hand.",
     "A player who thinks they are sure may play a double mark on this round. It doubles all the points that player earns in that round, right or wrong, so a wrong round scores 0 either way.",
     "All players turn their tokens over together. The reader reads the back. A right shape scores 1 point. A right polar choice scores 1 point. Write the points on the score sheet.",
-    "The reader's job passes to the next player each round, and the reader also plays. With 2, 3 or 4 players, the 12 rounds divide so that everyone reads 12 divided by the number of players, which is 6, 4 or 3 times.",
+    "The reader's job passes to the next player each round, and the reader also plays. With 2, 3 or 4 players, everyone reads the same number of times. The 12 rounds divide into 6, 4 or 3 readings each.",
     "After round 12, add up the points. The highest total wins. A tie is shared. One player alone plays against a target of 18 points out of 24.",
     "Under 5s: the cards and tokens are small. Keep them away from young children."
    ],
@@ -1812,7 +1822,7 @@
     {
      "id": "ch1s2",
      "mins": 10,
-     "do": "Make the shedding card. Rub a wax crayon hard over one card until it is covered, or rub a thin film of oil over it with a tissue. Test with three drops and write down what each does.",
+     "do": "Make the shedding card. Rub a wax crayon hard over a card until it is covered. Or rub a thin film of oil over it with a tissue. Test with three drops and write down what each does.",
      "say": "Why do you think wax makes the drop stay round?",
      "kid": "Rub wax or oil on a card. Test with three drops.",
      "adult": false,
@@ -1843,7 +1853,7 @@
     "Tape a layer of kitchen tissue over a card. The drop vanishes in a second or two."
    ],
    "creative": [
-    "Make the wax into small dots with a crayon tip so that a drop touches only the tops of the bumps, as it does on a lotus leaf.",
+    "Make small wax dots with a crayon tip. A drop then touches only the tops of the bumps, as it does on a lotus leaf.",
     "Fold the card into a shallow V-shaped gutter, wax it, and send the drops down the groove into a cup.",
     "Layer tissue under a waxed top with a few holes: a card that sheds some drops and soaks up the rest."
    ],
@@ -1877,7 +1887,7 @@
      "a": [
       "109.5"
      ],
-     "why": "Four electron pairs spread to the corners of a tetrahedron. The angle between any two is about 109.5 degrees.",
+     "why": "Four electron pairs spread to the corners of a tetrahedron. The angle between any two is near 109.5 degrees.",
      "outcome": 0
     },
     {
@@ -1988,8 +1998,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw a water molecule with the slight charges marked on each atom. Then draw a second molecule and show a hydrogen bond between them.",
-     "a": "A bent molecule with a slightly negative sign on the oxygen and slightly positive signs on both hydrogens. A dotted line from a hydrogen of one molecule to the oxygen of the next.",
+     "p": "Draw a water molecule. Mark the slight charges. Then draw a second molecule and show a hydrogen bond between them.",
+     "a": "A bent molecule. A minus sign on the oxygen and plus signs on both hydrogens. A dotted line from a hydrogen of one molecule to the oxygen of the next.",
      "why": "A hydrogen bond joins the slightly positive hydrogen of one molecule to the slightly negative oxygen of its neighbour.",
      "outcome": 3
     },
@@ -2014,7 +2024,7 @@
       }
      ],
      "ask": "What would each view predict if you scooped the surface off with a spoon?",
-     "a": "Answers vary. A strong answer says that the skin view predicts that you could lift a layer, and the second view says that you only scoop water and a new surface forms at once.",
+     "a": "Answers vary. A strong answer says that the skin view predicts a layer you could lift. The second view predicts that you only scoop water, and a new surface forms at once.",
      "why": "Each view fits what people see. The test is what happens when you try to lift the skin.",
      "outcome": 4
     },
@@ -2033,8 +2043,8 @@
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out? The bond between oxygen and hydrogen in water, a hydrogen bond, a dispersion force, a gecko's hold on a wall.",
-     "a": "The bond between oxygen and hydrogen in water, because it is a strong bond inside a molecule. The other three are weak pulls.",
+     "p": "Which is the odd one out: a bond inside water, a hydrogen bond, a dispersion force, a gecko's grip?",
+     "a": "The bond inside water, because it is a strong bond inside a molecule. The other three are weak pulls.",
      "why": "A strong bond keeps atoms in one molecule. Weak pulls act between molecules or between a toe and a wall.",
      "outcome": 3
     },
@@ -2183,8 +2193,8 @@
      "opts": [
       "Straight line",
       "Bent",
-      "Flat triangle",
-      "A line that bends and then cancels"
+      "Either one, because shape does not matter",
+      "Neither, because two polar bonds never make a polar molecule"
      ],
      "a": 1,
      "why": "A bent shape means the two pulls point partly the same way. A straight line makes them cancel.",
@@ -2199,7 +2209,7 @@
     },
     {
      "t": "count",
-     "p": "A short piece of DNA has 5 A to T pairs (2 hydrogen bonds each) and 3 G to C pairs (3 each). How many hydrogen bonds hold it?",
+     "p": "A DNA piece has 5 A–T pairs (2 bonds each) and 3 G–C pairs (3 each). How many hydrogen bonds?",
      "a": "19",
      "why": "5 × 2 = 10 and 3 × 3 = 9. Total 19.",
      "outcome": 6
@@ -2348,7 +2358,7 @@
     },
     {
      "t": "write",
-     "p": "Kolbe, a famous chemist, called molecules with shapes a fantasy because nobody could see one. What would you ask for before you believe a claim about something nobody can see?",
+     "p": "Kolbe called molecule shapes a fantasy, as nobody could see one. What would you ask for before believing?",
      "lines": 3,
      "a": "A test that predicts something new, results that others can repeat, and a way the claim could be shown wrong.",
      "why": "A strong answer asks for evidence that could fail, and notes that ideas about the unseen can still be right.",
@@ -2364,8 +2374,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw a dome of water on a coin from the side. Label the surface, a molecule held on all sides, a molecule held only inwards and sideways, and where soap would enter.",
-     "a": "A dome shape with a molecule deep inside with arrows from all sides, a surface molecule with arrows sideways and down, and soap molecules pushing in at the surface.",
+     "p": "Draw a dome of water on a coin, side view. Label a deep molecule, a surface molecule and where soap enters.",
+     "a": "A dome shape. A deep molecule with arrows from all sides, a surface molecule with arrows sideways and down, and soap molecules entering at the surface.",
      "why": "The surface molecules have neighbours on fewer sides. That is why the surface pulls tight and why soap loosens it.",
      "outcome": 4
     },
@@ -2389,7 +2399,7 @@
     },
     {
      "t": "count",
-     "p": "A cup holds 200 ml of water. It freezes and takes up about 9 per cent more room. How many millilitres does the ice take up?",
+     "p": "A cup holds 200 ml of water. Ice needs 9 per cent more room. How many ml does it fill?",
      "a": "218",
      "why": "9 per cent of 200 is 18. 200 + 18 = 218.",
      "outcome": 4
@@ -2434,7 +2444,7 @@
       "bigger",
       "larger"
      ],
-     "why": "Bigger molecules have more electrons and more surface, so more brief pulls add up.",
+     "why": "Bigger molecules have more electrons, plus more surface, so more brief pulls add up.",
      "outcome": 5
     }
    ]
@@ -2648,15 +2658,15 @@
    "why_maths": "A ratio tells how many times larger one amount is than another, and it still works if your dropper makes bigger or smaller drops than mine."
   },
   {
-   "problem": "Breaking a bond inside a water molecule takes about 460 units of energy. Breaking a hydrogen bond between water molecules takes about 20 units. How many times as much?",
+   "problem": "Breaking a bond inside a water molecule takes roughly 460 units of energy. Breaking a hydrogen bond between water molecules takes about 20 units. How many times as much?",
    "answer": "About 23 times.",
    "explain": "460 ÷ 20 = 23. Books often round this to 'about twenty times'.",
    "math_unit": "math.fractions.ratio-and-proportion.L5",
    "context": "This problem compares the strength of a strong bond with the strength of a weak pull.",
-   "why_maths": "Dividing the bigger number by the smaller says how many times stronger one hold is, which explains why boiling breaks hydrogen bonds and not the bonds inside molecules."
+   "why_maths": "Dividing the bigger number by the smaller says how many times stronger one hold is. This shows why boiling breaks hydrogen bonds and not the bonds inside molecules."
   },
   {
-   "problem": "Each hydrogen bond in liquid water lasts about one millionth of a millionth of a second. A dome of water stands for 60 seconds. About how many times has each hold broken and been remade?",
+   "problem": "A hydrogen bond in liquid water holds for roughly one millionth of a millionth of a second. A dome of water stands for 60 seconds. About how many times has each hold broken and been remade?",
    "answer": "About 60 million million times, which is 60,000,000,000,000.",
    "explain": "One millionth of a millionth is 0.000000000001, which is 1 divided by 1,000,000,000,000. 60 ÷ 0.000000000001 = 60,000,000,000,000. So the number is 60 million million.",
    "math_unit": "math.number-sense.place-value.L5",
@@ -2665,7 +2675,7 @@
   },
   {
    "problem": "A 520 ml sealed bottle is filled with 500 ml of water and put in the freezer. Ice takes up about 9 per cent more room than water. Does the ice fit?",
-   "answer": "No. The ice needs about 545 ml, which is more than 520 ml.",
+   "answer": "No. The ice needs 545 ml or so, which is more than 520 ml.",
    "explain": "Using the more exact density of ice, 500 ÷ 0.917 = 545 ml. Using the round figure, 500 × 1.09 = 545 ml. Either way, 545 is more than 520, so the bottle bulges or splits.",
    "math_unit": "math.number-sense.place-value.L5",
    "how": "p1",
@@ -2709,12 +2719,12 @@
  ],
  "applications": [
   "Soap and washing-up liquid work because one end of each soap molecule joins water and the other joins oil. That lets wash water carry oil and dirt away from a steel plate or a shirt.",
-  "Raincoats and umbrella cloth are made or treated so that rain beads up and rolls off, in the same way that a drop beads on a lotus leaf.",
+  "Raincoats and umbrella cloth are treated so that rain beads up and rolls off, as it does on a lotus leaf.",
   "Cotton clothes feel better than polythene in humid heat because cotton holds water by hydrogen bonds and takes sweat off your skin.",
   "Many medicines work by fitting a pocket on a protein, held there by weak pulls. This is why the shape of a medicine molecule matters.",
   "Laboratories copy small pieces of DNA by warming a sample to part the strands, cooling it, and repeating. Some tests for infections use this.",
   "Engineers have made reusable 'gecko tape' that holds by millions of tiny stalks and peels off with no mark.",
-  "Paneer is made when lemon juice or curd is added to hot milk. The acid changes the weak pulls and the milk proteins clump into a solid."
+  "Paneer forms when lemon juice goes into hot milk. The milk proteins change shape and clump into curds."
  ],
  "ask_kids": [
   "A drop of water hangs from your fingertip. What do you think is stopping it from falling?",

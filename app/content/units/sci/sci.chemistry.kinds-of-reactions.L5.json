@@ -128,16 +128,17 @@
    "examples": [
     "A cycle left out through one monsoon in Mumbai or Kochi shows rust on every scratch.",
     "Burning: fast oxidation, finished in minutes. Rusting: slow oxidation, taking weeks to years.",
-    "Wet steel wool pushed into the bottom of an upturned tumbler standing in water uses up oxygen as it rusts, and the water inside rises by about one-fifth of the tumbler's height in a few days."
+    "Wet steel wool in an upturned tumbler standing in water uses up oxygen as it rusts. In a few days the water inside rises by about one-fifth of the tumbler's height."
    ],
    "perspectives": [
     {
      "who": "Antoine Lavoisier in Paris, in the 1770s, working with Marie-Anne Paulze Lavoisier",
-     "explanation": "He showed by careful weighing that burning and the rusting of metals both take something from the air, and he named it oxygen. Marie-Anne Paulze Lavoisier kept the records, drew the apparatus and translated the English chemists' papers for the laboratory."
+     "explanation": "He weighed things carefully and showed that burning and the rusting of metals both take something from the air. He named it oxygen. Marie-Anne Paulze Lavoisier kept the records, drew the apparatus and translated the English chemists' papers for the laboratory."
     }
    ],
    "art": "A balance with a clean iron nail on one pan and, in a second picture, the same nail fully rusted and the pan lower, with the extra weight marked 'oxygen'.",
-   "context": "This card gives the first meaning of oxidation and shows that rusting and burning are the same kind of reaction at different speeds."
+   "context": "This card gives the first meaning of oxidation and shows that rusting and burning are the same kind of reaction at different speeds.",
+   "one_view": "Burning and rusting were weighed by many chemists after Lavoisier, and all of them found that both add something from the air."
   },
   {
    "concept": "Reduction first meant taking oxygen away, and it is how metal is won from rock",
@@ -218,12 +219,12 @@
   {
    "concept": "A cut apple browns by oxidation, and lemon juice is oxidised in its place",
    "status": "defined",
-   "definition": "An enzyme is a protein made by living cells that speeds up one particular reaction. An antioxidant is a substance that is oxidised easily, and so protects other substances from oxidation.",
+   "definition": "An enzyme is a protein made by a living cell. It speeds up one particular reaction. An antioxidant is oxidised easily, so it protects other substances from oxidation.",
    "description": "Inside an apple's cells are colourless substances and, kept apart from them, an enzyme. A knife breaks the cells open. Now the enzyme, the colourless substances and oxygen from the air all meet. The enzyme helps the oxygen take electrons from the colourless substances. They are oxidised, and they join into brown compounds. Lemon juice stops this in two ways. Lemon juice holds vitamin C, which gives up electrons very easily. The oxygen takes electrons from the vitamin C first, and the apple's own substances are left alone. Lemon juice is also acidic, and the enzyme works slowly in acid. A wrapped slice stays pale for a simpler reason. Little oxygen can reach it.",
    "examples": [
     "Brinjal, potato, banana and raw plantain brown in the same way.",
     "Cooks in Tamil Nadu and Kerala drop cut raw banana and brinjal into water with a little buttermilk or tamarind. The water keeps oxygen out and the acid slows the enzyme.",
-    "The browning of tea leaves, as green leaves are rolled and left in air to make black tea in Assam and the Nilgiris, is the same enzyme at work."
+    "Green tea leaves are rolled and left in air to make black tea in Assam and the Nilgiris. The browning is the same enzyme at work."
    ],
    "perspectives": [
     {
@@ -232,7 +233,8 @@
     }
    ],
    "art": "A zoom into a cut apple surface: broken cells, an enzyme drawn as a small helper shape, oxygen molecules arriving, and colourless dots turning brown.",
-   "context": "This card explains the browning of cut fruit as a redox reaction, and how lemon juice stops it."
+   "context": "This card explains the browning of cut fruit as a redox reaction, and how lemon juice stops it.",
+   "one_view": "Browning of cut fruit by an enzyme and oxygen has been studied in many laboratories, and the account here is the one chemists agree on."
   },
   {
    "concept": "Breathing feeds a slow, stepwise oxidation in every cell",
@@ -329,7 +331,7 @@
    "concept": "In many redox reactions no electron fully leaves, and chemists count as if it did",
    "status": "idea",
    "definition": "An oxidation state is a number chemists give to an atom in a compound. It is the charge the atom would have if every shared electron were handed wholly to the atom that attracts it more.",
-   "description": "When sodium meets chlorine, an electron really does move from one atom to the other. Burning methane is less clear. Carbon dioxide and water are made, and in them every electron is still shared between atoms. Nothing has been handed over completely. The shared electrons have only shifted nearer to oxygen. To keep track, chemists use a rule. They pretend that each shared pair belongs wholly to the atom that attracts it more, and work out a number for each atom called its oxidation state. If the number goes up, they say the atom was oxidised. The rule works very well. But it is bookkeeping, and the world body of chemists revised its definition as recently as 2016.",
+   "description": "When sodium meets chlorine, an electron really does move from one atom to the other. Burning methane is less clear. Carbon dioxide and water are made, and in them every electron is still shared between atoms. Nothing has been handed over completely. The shared electrons have only shifted nearer to oxygen. To keep track, chemists use a rule. They pretend that each shared pair belongs wholly to the atom that attracts it more. Then they work out a number for each atom, called its oxidation state. If the number goes up, they say the atom was oxidised. The rule works very well. But it is bookkeeping, and the world body of chemists revised its definition as recently as 2016.",
    "examples": [
     "Carbon in methane is counted as minus 4. Carbon in carbon dioxide is counted as plus 4. So carbon is said to be oxidised.",
     "No instrument can read an oxidation state straight off an atom.",
@@ -379,7 +381,7 @@
  "agreed": [
   {
    "text": "Iron needs both oxygen and water to rust. Either one alone is not enough.",
-   "evidence": "In a standard school test, one nail is kept in dry air with a drying agent, one in boiled water under a layer of oil to keep air out, and one in tap water open to the air. After a week only the third nail has rusted clearly."
+   "evidence": "In a standard school test, one nail is kept in dry air with a drying agent. A second is kept in boiled water under a layer of oil to keep air out. A third is kept in tap water open to the air. After a week only the third nail has rusted clearly."
   },
   {
    "text": "In a sealed container, the total mass is the same before and after a reaction.",
@@ -394,7 +396,7 @@
   {
    "claim": "Taking antioxidant pills protects the body from damage by oxidation and so prevents disease.",
    "who": "Denham Harman, who proposed in 1956 that ageing is caused by oxidation damage, and many makers of supplements since",
-   "for": "Cells do suffer damage from reactive forms of oxygen. People who eat many fruits and vegetables, which are rich in antioxidants, tend to be healthier.",
+   "for": "Cells do suffer damage from reactive forms of oxygen. People who eat many fruits and vegetables, which are rich in antioxidants, are usually healthier.",
    "against": "Large trials that gave people antioxidant pills, such as beta-carotene and vitamin E, mostly found no benefit. Two trials in the 1990s found more lung cancer among smokers who took beta-carotene. Cells also use reactive oxygen as a signal, so removing it is not simply good.",
    "status": "debated",
    "context": "An idea that sounds like plain chemistry turns out to be much less simple inside a living body. Eating fruit and taking a pill are not the same test."
@@ -538,16 +540,16 @@
    {
     "source": "Bhagavad Gita, chapter 3, verses 14 to 16",
     "teaching": "Beings come from food, food comes from rain, and so a wheel is set turning. One who does not help the wheel turn lives in vain.",
-    "link": "The verses speak of a duty to give back what one takes. The lesson shows a wheel that turns whether anyone intends it or not: plants release oxygen and make sugar, and all who breathe return carbon dioxide and water."
+    "link": "The verses speak of a duty to give back what one takes. The lesson shows a wheel that turns whether anyone intends it or not. Plants release oxygen and make sugar, and all who breathe return carbon dioxide and water."
    }
   ],
   "science": [
    {
-    "text": "The oxygen gas in the air was released by living beings through photosynthesis, and the carbon dioxide breathed out by animals and plants is taken up again in photosynthesis.",
+    "text": "Living beings released the oxygen gas in the air through photosynthesis. The carbon dioxide that animals and plants breathe out is taken up again in photosynthesis.",
     "status": "settled"
    },
    {
-    "text": "The Gaia hypothesis of James Lovelock and Lynn Margulis, from the 1970s, holds that living beings and their surroundings together keep the Earth fit for life, as one system.",
+    "text": "The Gaia hypothesis comes from James Lovelock and Lynn Margulis in the 1970s. It holds that living beings and their surroundings together keep the Earth fit for life, as one system.",
     "status": "debated"
    }
   ],
@@ -603,7 +605,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are still to be written from these cards. Main investigation suggested: the browning race. Four slices from one apple: one bare, one wrapped tightly in cling film or pressed under a steel katori, one dipped in plain water, one dipped in lemon juice. Look every 10 minutes for 40 to 60 minutes. A grown-up does the cutting. Backup if no apple: brinjal, potato or banana, which brown faster. Some apple kinds brown slowly, so allow up to 90 minutes or use brinjal. A longer optional test: wet plain steel wool pushed into the bottom of an upturned plastic tumbler standing in a plate of water, checked daily for 3 to 5 days. Many kitchen scrubbers are stainless steel and will not rust, so this needs plain steel wool from a hardware shop. The copper sulphate displacement is described for reading only, because copper sulphate is not a kitchen substance and should not be handled by a child. Quicklime, kilns and furnaces are for reading only. No flame, no boiling, no strong acid or base and no mixing of cleaning products is needed anywhere.",
+  "note": "Main investigation: the browning race of four slices from one apple (bare, wrapped, dipped in plain water, dipped in lemon juice), checked every 10 minutes for 40 to 60 minutes, with a second round of kitchen liquids and a five-day steel wool project. Written on paper only: a person must try it. A grown-up cuts the fruit. Allow up to 90 minutes if the apple browns slowly, or use banana or brinjal. The rusting project needs plain steel wool, and rusting is slower in cold weather, so allow up to 7 days. The copper sulphate displacement, quicklime, kilns and furnaces are for reading only. No flame, boiling, strong acid or base or mixing of cleaning products is used. Coins are not used in this lesson, but the beads in the hand-over activity are small parts for children under 5.",
   "main_investigation": "The browning race: four slices of one apple (bare, wrapped, dipped in water, dipped in lemon juice) watched for 40 to 60 minutes.",
   "verify": [
    "Baking soda decomposes above about 80 degrees Celsius into washing soda, water and carbon dioxide.",
@@ -632,7 +634,2450 @@
    "Attar made by distillation in Kannauj."
   ],
   "flashcard_words": [
-   "reaction", "substance", "compound", "element", "equation", "combination reaction", "decomposition reaction", "limestone", "quicklime", "slaked lime", "kiln", "displacement reaction", "copper sulphate", "reactivity series", "ore", "double displacement", "precipitate", "hard water", "oxygen", "oxidation", "rust", "reduction", "smelting", "charcoal", "redox", "electron", "enzyme", "antioxidant", "vitamin C", "respiration", "glucose", "mitochondria", "photosynthesis", "cyanobacteria", "corrosion", "oxide layer", "stainless steel", "oxidising agent", "reducing agent", "zinc", "vapour", "oxidation state", "classification", "phlogiston"
+   "reaction",
+   "substance",
+   "compound",
+   "element",
+   "equation",
+   "combination reaction",
+   "decomposition reaction",
+   "limestone",
+   "quicklime",
+   "slaked lime",
+   "kiln",
+   "displacement reaction",
+   "copper sulphate",
+   "reactivity series",
+   "ore",
+   "double displacement",
+   "precipitate",
+   "hard water",
+   "oxygen",
+   "oxidation",
+   "rust",
+   "reduction",
+   "smelting",
+   "charcoal",
+   "redox",
+   "electron",
+   "enzyme",
+   "antioxidant",
+   "vitamin C",
+   "respiration",
+   "glucose",
+   "mitochondria",
+   "photosynthesis",
+   "cyanobacteria",
+   "corrosion",
+   "oxide layer",
+   "stainless steel",
+   "oxidising agent",
+   "reducing agent",
+   "zinc",
+   "vapour",
+   "oxidation state",
+   "classification",
+   "phlogiston"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Reaction",
+   "meaning": "A change in which atoms in some substances are rearranged to make new substances.",
+   "example": "Iron turning to rust is a reaction.",
+   "art": "A simple drawing for the card 'Reaction': iron turning to rust is a reaction."
+  },
+  {
+   "term": "Substance",
+   "meaning": "A kind of matter with its own set of properties, such as iron, water or salt.",
+   "example": "Rust is a new substance, with a colour and a crumbliness that iron does not have.",
+   "art": "A simple drawing for the card 'Substance': rust is a new substance, with a colour and a crumbliness that iron does not have."
+  },
+  {
+   "term": "Element",
+   "meaning": "A substance made of only one kind of atom.",
+   "example": "Iron, oxygen and gold are elements.",
+   "art": "A simple drawing for the card 'Element': iron, oxygen and gold are elements."
+  },
+  {
+   "term": "Compound",
+   "meaning": "A substance made of two or more kinds of atom bonded together.",
+   "example": "Water is a compound of hydrogen and oxygen.",
+   "art": "A simple drawing for the card 'Compound': water is a compound of hydrogen and oxygen."
+  },
+  {
+   "term": "Chemical equation",
+   "meaning": "A line that shows what goes into a reaction and what comes out, with an arrow that means 'changes into'.",
+   "example": "Iron + oxygen → iron oxide is an equation for rusting.",
+   "art": "A simple drawing for the card 'Chemical equation': iron + oxygen → iron oxide is an equation for rusting."
+  },
+  {
+   "term": "Combination reaction",
+   "meaning": "A reaction in which two or more substances join to make one new substance.",
+   "example": "Iron, oxygen and water from the air combine to make rust.",
+   "art": "A simple drawing for the card 'Combination reaction': iron, oxygen and water from the air combine to make rust."
+  },
+  {
+   "term": "Decomposition reaction",
+   "meaning": "A reaction in which one substance splits into two or more simpler substances.",
+   "example": "Baking soda heated in a cake splits into washing soda, water and carbon dioxide.",
+   "art": "A simple drawing for the card 'Decomposition reaction': baking soda heated in a cake splits into washing soda, water and carbon dioxide."
+  },
+  {
+   "term": "Limestone",
+   "meaning": "A rock made of calcium carbonate.",
+   "example": "Many old temple steps and floors are cut from limestone.",
+   "art": "A simple drawing for the card 'Limestone': many old temple steps and floors are cut from limestone."
+  },
+  {
+   "term": "Quicklime",
+   "meaning": "A white solid made by heating limestone. It gets very hot with water and burns skin, so it is for reading only.",
+   "example": "Builders add water to quicklime to make a paste for walls.",
+   "art": "A simple drawing for the card 'Quicklime': builders add water to quicklime to make a paste for walls."
+  },
+  {
+   "term": "Slaked lime",
+   "meaning": "The soft white paste made when quicklime meets water. It hardens in air.",
+   "example": "Slaked lime, or chuna, is used in whitewash and in old lime plaster.",
+   "art": "A simple drawing for the card 'Slaked lime': slaked lime, or chuna, is used in whitewash and in old lime plaster."
+  },
+  {
+   "term": "Kiln",
+   "meaning": "A very hot oven for baking clay, bricks or limestone.",
+   "example": "Potters and brick-makers heat their goods in kilns.",
+   "art": "A simple drawing for the card 'Kiln': potters and brick-makers heat their goods in kilns."
+  },
+  {
+   "term": "Displacement reaction",
+   "meaning": "A reaction in which an element takes the place of another element in a compound.",
+   "example": "Iron takes copper's place in blue copper sulphate.",
+   "art": "A simple drawing for the card 'Displacement reaction': iron takes copper's place in blue copper sulphate."
+  },
+  {
+   "term": "Copper sulphate",
+   "meaning": "A blue compound of copper, sulphur and oxygen. It is poisonous, so it is for reading only.",
+   "example": "A blue crystal of copper sulphate dissolves in water to make a blue liquid.",
+   "art": "A simple drawing for the card 'Copper sulphate': a blue crystal of copper sulphate dissolves in water to make a blue liquid."
+  },
+  {
+   "term": "Reactivity series",
+   "meaning": "A list of metals in order of how readily they react. A metal in the list displaces any metal below it.",
+   "example": "Zinc is above iron, so zinc displaces iron.",
+   "art": "A simple drawing for the card 'Reactivity series': zinc is above iron, so zinc displaces iron."
+  },
+  {
+   "term": "Ore",
+   "meaning": "A rock from which a metal can be obtained.",
+   "example": "Iron ore is red-brown rock that holds iron joined with oxygen.",
+   "art": "A simple drawing for the card 'Ore': iron ore is red-brown rock that holds iron joined with oxygen."
+  },
+  {
+   "term": "Double displacement reaction",
+   "meaning": "A reaction in which two compounds swap partners to make two new compounds.",
+   "example": "Soap and hard water swap partners and make scum.",
+   "art": "A simple drawing for the card 'Double displacement reaction': soap and hard water swap partners and make scum."
+  },
+  {
+   "term": "Precipitate",
+   "meaning": "A solid that forms inside a liquid when two dissolved substances react.",
+   "example": "The grey-white scum in a bucket of hard water is a precipitate.",
+   "art": "A simple drawing for the card 'Precipitate': the grey-white scum in a bucket of hard water is a precipitate."
+  },
+  {
+   "term": "Hard water",
+   "meaning": "Water that holds dissolved calcium or magnesium compounds.",
+   "example": "Hard water leaves a white crust inside a kettle.",
+   "art": "A simple drawing for the card 'Hard water': hard water leaves a white crust inside a kettle."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "The gas that makes up about one-fifth of the air. It is needed for burning, rusting and breathing.",
+   "example": "A candle goes out in a closed jar once the oxygen is used up.",
+   "art": "A simple drawing for the card 'Oxygen': a candle goes out in a closed jar once the oxygen is used up."
+  },
+  {
+   "term": "Oxidation",
+   "meaning": "In its first meaning, a substance combining with oxygen. In its deeper meaning, a substance losing electrons.",
+   "example": "Burning wood and rusting iron are both oxidation.",
+   "art": "A simple drawing for the card 'Oxidation': burning wood and rusting iron are both oxidation."
+  },
+  {
+   "term": "Rust",
+   "meaning": "The red-brown powder that forms when iron combines with oxygen and water.",
+   "example": "Rust forms on a gate left out in the rain.",
+   "art": "A simple drawing for the card 'Rust': rust forms on a gate left out in the rain."
+  },
+  {
+   "term": "Reduction",
+   "meaning": "In its first meaning, a compound losing oxygen. In its deeper meaning, a substance gaining electrons.",
+   "example": "Iron ore is reduced to iron metal in a furnace.",
+   "art": "A simple drawing for the card 'Reduction': iron ore is reduced to iron metal in a furnace."
+  },
+  {
+   "term": "Smelting",
+   "meaning": "Heating an ore to get the metal out of it.",
+   "example": "Indian smelters made iron in small clay furnaces.",
+   "art": "A simple drawing for the card 'Smelting': indian smelters made iron in small clay furnaces."
+  },
+  {
+   "term": "Charcoal",
+   "meaning": "A black solid that is nearly pure carbon, made by heating wood without much air.",
+   "example": "Charcoal took the oxygen out of iron ore in old furnaces.",
+   "art": "A simple drawing for the card 'Charcoal': charcoal took the oxygen out of iron ore in old furnaces."
+  },
+  {
+   "term": "Redox",
+   "meaning": "A reaction in which one substance is oxidised while another is reduced.",
+   "example": "A burning candle is a redox reaction.",
+   "art": "A simple drawing for the card 'Redox': a burning candle is a redox reaction."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a negative charge on the outside of every atom.",
+   "example": "An iron atom gives two electrons to a copper particle in the liquid.",
+   "art": "A simple drawing for the card 'Electron': an iron atom gives two electrons to a copper particle in the liquid."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein made by living cells that speeds up one particular reaction.",
+   "example": "An enzyme in an apple speeds the reaction that makes a cut slice brown.",
+   "art": "A simple drawing for the card 'Enzyme': an enzyme in an apple speeds the reaction that makes a cut slice brown."
+  },
+  {
+   "term": "Antioxidant",
+   "meaning": "A substance that is oxidised easily, so it protects other substances from oxidation.",
+   "example": "Vitamin C in lemon juice is an antioxidant.",
+   "art": "A simple drawing for the card 'Antioxidant': vitamin C in lemon juice is an antioxidant."
+  },
+  {
+   "term": "Vitamin C",
+   "meaning": "A substance in lemons, amla and guava that gives up electrons easily.",
+   "example": "Amla holds a great deal of vitamin C.",
+   "art": "A simple drawing for the card 'Vitamin C': amla holds a great deal of vitamin C."
+  },
+  {
+   "term": "Respiration",
+   "meaning": "The reactions in living cells that oxidise food and release energy the cell can use.",
+   "example": "A sprouting moong seed respires, and so does a banyan tree.",
+   "art": "A simple drawing for the card 'Respiration': a sprouting moong seed respires, and so does a banyan tree."
+  },
+  {
+   "term": "Glucose",
+   "meaning": "A sugar that cells use as fuel. Its formula is C₆H₁₂O₆.",
+   "example": "The glucose in rice and fruit is carried by your blood to your cells.",
+   "art": "A simple drawing for the card 'Glucose': the glucose in rice and fruit is carried by your blood to your cells."
+  },
+  {
+   "term": "Mitochondria",
+   "meaning": "Tiny parts inside cells where most of the steps of respiration happen.",
+   "example": "A muscle cell holds many mitochondria.",
+   "art": "A simple drawing for the card 'Mitochondria': a muscle cell holds many mitochondria."
+  },
+  {
+   "term": "Photosynthesis",
+   "meaning": "The reactions in which plants, algae and some bacteria use light to turn carbon dioxide and water into sugar and oxygen.",
+   "example": "A tulsi leaf photosynthesises in the sun.",
+   "art": "A simple drawing for the card 'Photosynthesis': a tulsi leaf photosynthesises in the sun."
+  },
+  {
+   "term": "Cyanobacteria",
+   "meaning": "Tiny living beings, some of them green or blue-green, that photosynthesise. They were the first to fill the air with oxygen.",
+   "example": "A green film on a pond often holds cyanobacteria.",
+   "art": "A simple drawing for the card 'Cyanobacteria': a green film on a pond often holds cyanobacteria."
+  },
+  {
+   "term": "Corrosion",
+   "meaning": "The slow damage of a metal by reaction with its surroundings.",
+   "example": "Rusting is the corrosion of iron.",
+   "art": "A simple drawing for the card 'Corrosion': rusting is the corrosion of iron."
+  },
+  {
+   "term": "Oxide layer",
+   "meaning": "A thin coat of metal joined with oxygen on the surface of a metal.",
+   "example": "Aluminium vessels are covered by a very thin clear oxide layer.",
+   "art": "A simple drawing for the card 'Oxide layer': aluminium vessels are covered by a very thin clear oxide layer."
+  },
+  {
+   "term": "Stainless steel",
+   "meaning": "Steel with at least about one-tenth chromium, which forms a thin layer that stops rusting.",
+   "example": "A steel tumbler does not rust.",
+   "art": "A simple drawing for the card 'Stainless steel': a steel tumbler does not rust."
+  },
+  {
+   "term": "Oxidising agent",
+   "meaning": "A substance that takes electrons from another substance, and is reduced.",
+   "example": "Oxygen is the oxidising agent when a fuel burns.",
+   "art": "A simple drawing for the card 'Oxidising agent': oxygen is the oxidising agent when a fuel burns."
+  },
+  {
+   "term": "Reducing agent",
+   "meaning": "A substance that gives electrons to another substance, and is oxidised.",
+   "example": "Vitamin C is a reducing agent for the oxygen in a cut apple.",
+   "art": "A simple drawing for the card 'Reducing agent': vitamin C is a reducing agent for the oxygen in a cut apple."
+  },
+  {
+   "term": "Zinc",
+   "meaning": "A bluish-white metal that is above iron in the reactivity series. It boils at 907 degrees Celsius.",
+   "example": "A zinc block on a boat's hull is eaten instead of the steel.",
+   "art": "A simple drawing for the card 'Zinc': a zinc block on a boat's hull is eaten instead of the steel."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A substance in the form of a gas that can turn back into a liquid when it cools.",
+   "example": "Steam is water vapour.",
+   "art": "A simple drawing for the card 'Vapour': steam is water vapour."
+  },
+  {
+   "term": "Oxidation state",
+   "meaning": "A number chemists give each atom in a compound, as a way of keeping track of electrons.",
+   "example": "Carbon in carbon dioxide is counted as plus 4.",
+   "art": "A simple drawing for the card 'Oxidation state': carbon in carbon dioxide is counted as plus 4."
+  },
+  {
+   "term": "Classification",
+   "meaning": "A set of groups that people make to organise what they observe.",
+   "example": "Sorting reactions into combination and decomposition is a classification.",
+   "art": "A simple drawing for the card 'Classification': sorting reactions into combination and decomposition is a classification."
+  },
+  {
+   "term": "Phlogiston",
+   "meaning": "A substance that chemists in the 1700s believed escaped from burning things. It does not exist.",
+   "example": "Phlogiston was an idea that fitted what people saw, and it was wrong.",
+   "art": "A simple drawing for the card 'Phlogiston': phlogiston was an idea that fitted what people saw, and it was wrong."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle with a positive charge, found in the middle of every atom.",
+   "example": "A hydrogen atom has one proton in its middle.",
+   "art": "A simple drawing for the card 'Proton': a hydrogen atom has one proton in its middle."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid that forms naturally in rock, such as the iron minerals in ore.",
+   "example": "Hematite is a red mineral that holds iron.",
+   "art": "A simple drawing for the card 'Mineral': hematite is a red mineral that holds iron."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What it takes to heat something, move it or change it. Science has no final definition of energy. We use the word for what is needed to make changes happen.",
+   "example": "Splitting baking soda needs energy, which an oven supplies as heat.",
+   "art": "A simple drawing for the card 'Energy': splitting baking soda needs energy, which an oven supplies as heat."
+  },
+  {
+   "term": "Life",
+   "meaning": "What living beings have and stones do not. Science has no final definition of life. We use the word for beings that grow, sense their world and make more of themselves.",
+   "example": "A moong seed that sprouts is alive and a pebble is not.",
+   "art": "A simple drawing for the card 'Life': a moong seed that sprouts is alive and a pebble is not."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something holds. It is measured in grams and kilograms.",
+   "example": "Ten grams of iron have a mass of ten grams.",
+   "art": "A simple drawing for the card 'Mass': ten grams of iron have a mass of ten grams."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of matter, such as an atom or a molecule.",
+   "example": "A copper particle in blue liquid takes two electrons from the iron.",
+   "art": "A simple drawing for the card 'Particle': a copper particle in blue liquid takes two electrons from the iron."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The browning race: four slices of one apple",
+   "mins": 34,
+   "days": 1,
+   "question": "A cut apple turns brown in the air. Does a wrap, a dip in plain water or a dip in lemon juice keep the slice pale for longer than leaving it bare?",
+   "predict": "Guess which slice will brown first and which will stay pale longest. Say why you think so.",
+   "fair_test": "All four slices are cut from the same apple at the same time and are the same thickness. They sit side by side on the same table in the same light. Only the treatment changes: bare, wrapped, dipped in plain water for 10 seconds, or dipped in lemon juice for 10 seconds. Each slice is looked at every 10 minutes. The plain water dip is there to show that being wet is not what protects the slice.",
+   "results_table": [
+    "Slice",
+    "At 10 min (score 0 to 4)",
+    "At 20 min",
+    "At 30 min",
+    "At 40 min",
+    "At 60 min if needed"
+   ],
+   "materials": [
+    {
+     "item": "a crisp apple, any kind (a pear or a banana also works)",
+     "qty": 1,
+     "buy": "b-apple"
+    },
+    {
+     "item": "a lemon, squeezed into a katori to give 2 tablespoons of juice",
+     "qty": 1,
+     "buy": "b-lemon"
+    },
+    {
+     "item": "kitchen foil or cling film for one wrap",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "4 flat plates or paper plates",
+     "qty": 4
+    },
+    {
+     "item": "2 katoris, one with plain water and one with lemon juice",
+     "qty": 2
+    },
+    {
+     "item": "paper labels and a pen",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a knife and a chopping board for the grown-up",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up cuts the apple and squeezes the lemon. The cut slices that were left out for an hour or more are not for eating. Eat the leftover apple.",
+   "record": "Score each slice at each check from 0 to 4. 0 is as pale as fresh, 1 is faint cream, 2 is light brown, 3 is brown and 4 is dark brown. Then write what you thought, what you saw and why.",
+   "context": "In this experiment you race four slices of the same apple. You find out what stops a cut apple turning brown, and what that tells us about oxygen and electrons.",
+   "setup": [
+    {
+     "art": "Four plates in a row with labels: bare, wrapped, water and lemon, and a slice of apple on each.",
+     "caption": "1. Cut four slices of the same apple. Label four plates: bare, wrapped, water and lemon."
+    },
+    {
+     "art": "Hands dipping a slice into a katori of lemon juice, with another katori of plain water beside it and a slice wrapped in foil on a plate.",
+     "caption": "2. Wrap one slice tightly. Dip one in water and one in lemon juice for 10 seconds. Leave one bare."
+    },
+    {
+     "art": "Four slices on plates with a clock beside them, the bare slice a little brown and the lemon slice still pale.",
+     "caption": "3. Look at all four every 10 minutes and write a colour score from 0 to 4."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Lay out four plates in a row and label them bare, wrapped, water and lemon. Put a pen and a clock beside them. Put plain water in one katori and lemon juice in another.",
+     "say": "Why do you think we use slices from the same apple?",
+     "kid": "Label four plates. Put water in one katori and lemon juice in another.",
+     "adult": false,
+     "parent": "Use the same plates and put them in the same spot, out of direct sun. A crisp apple gives the clearest result."
+    },
+    {
+     "id": "s2",
+     "mins": 2,
+     "do": "Ask the child to guess which slice browns first, which stays pale longest and why. Write the guess and the reason.",
+     "say": "Which slice do you think will turn brown first? Which will stay pale? Why do you think so?",
+     "kid": "Guess which slice browns first and which stays pale. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. Any guess is a good start."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "A grown-up cuts four slices from one apple, each about 1 centimetre thick and the same size. Put one slice on each plate with the cut face up.",
+     "say": "Why must the slices be the same thickness and cut at the same time?",
+     "kid": "A grown-up cuts four slices. Put one on each plate.",
+     "adult": true,
+     "parent": "Cut all four slices in one go and start the clock the moment they are cut. A thicker slice or a later cut would be an unfair test."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Treat the slices. Leave the bare slice as it is. Wrap the wrapped slice tightly in foil, pressing the foil against the cut face. Dip the water slice in plain water for 10 seconds and put it back. Dip the lemon slice in lemon juice for 10 seconds and put it back. Start the clock.",
+     "say": "What do you think the foil keeps away from the apple?",
+     "kid": "Treat the slices as labelled. Start the clock.",
+     "adult": false,
+     "parent": "Wrap the foil hard against the cut face so that little air is trapped. Let the dipped slices drip for a moment, then lay them cut face up. Note the clock time."
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "At 10 minutes, unwrap the wrapped slice for a moment and look at all four. Give each a colour score from 0 to 4. Re-wrap the foil.",
+     "say": "Which slice has changed colour so far? How can you tell?",
+     "kid": "Look at all four slices. Give each a score from 0 to 4.",
+     "adult": false,
+     "parent": "If nothing has changed at 10 minutes, that is fine. Some apples brown slowly, so allow up to 90 minutes. A banana or a brinjal slice browns much sooner.",
+     "ask": [
+      {
+       "q": "Which slice looks different from the others at 10 minutes?",
+       "good": [
+        "The bare slice is already getting a little yellow or brown.",
+        "The lemon slice is still pale."
+       ]
+      }
+     ],
+     "wait": "Leave the slices for 10 minutes"
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "At 20 minutes, look again and give each slice a score. Note the lemon slice and the water slice. Is the water slice any different from the bare one?",
+     "say": "Does the water slice look more like the bare slice or the lemon slice?",
+     "kid": "Look again at 20 minutes. Write the scores.",
+     "adult": false,
+     "wait": "Leave the slices for another 10 minutes"
+    },
+    {
+     "id": "s7",
+     "mins": 3,
+     "do": "At 30 minutes, look again and give each slice a score. Unwrap the foil slice for a moment.",
+     "say": "Which slice is the darkest now? Which is the palest?",
+     "kid": "Look at 30 minutes. Write the scores.",
+     "adult": false,
+     "wait": "Leave the slices for another 10 minutes"
+    },
+    {
+     "id": "s8",
+     "mins": 3,
+     "do": "At 40 minutes, give a last score to each slice. If the bare slice is still pale, keep going to 60 minutes. Unwrap the foil slice fully and look at the cut face.",
+     "say": "How does the wrapped slice look now that you can see it?",
+     "kid": "Look at 40 minutes. Write the last scores.",
+     "adult": false,
+     "wait": "Leave the slices for another 10 minutes"
+    },
+    {
+     "id": "s9",
+     "mins": 5,
+     "do": "Ask the child to say what they thought, what they saw and why. Ask which treatment helped and what each treatment might be doing.",
+     "say": "What I thought, what I saw, and why: say all three in your own words.",
+     "kid": "Say what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "This test cannot tell vitamin C from acid, because lemon juice has both. A slice dipped in a plain sour liquid, such as diluted vinegar or tamarind water, would help tell them apart. Ask the child how they would test it.",
+     "ask": [
+      {
+       "q": "Why did the wrapped slice stay pale?",
+       "good": [
+        "The foil kept the oxygen away.",
+        "Oxygen from the air cannot reach the cut face."
+       ]
+      },
+      {
+       "q": "Why did the lemon slice stay pale?",
+       "good": [
+        "The lemon juice has something that the oxygen takes electrons from first.",
+        "Vitamin C is oxidised in place of the apple."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s10",
+     "mins": 2,
+     "do": "Throw the slices away or give them to a plant bin. Wash the plates and katoris. Eat the rest of the apple.",
+     "say": "Where did the brown colour come from? Was anything added to the apple?",
+     "kid": "Wash up. Throw the slices away.",
+     "adult": false,
+     "think": "The slices were in the same air. What was different about the pale ones?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "What else keeps a cut slice pale?",
+   "mins": 30,
+   "days": 1,
+   "question": "Which of five kitchen liquids keeps a cut apple slice palest for the longest?",
+   "predict": "Guess which liquid will keep the slice palest after 40 minutes. Say why you think so.",
+   "fair_test": "All slices come from one apple, cut together to the same size. Each is dipped for 10 seconds, then laid cut face up on its own plate in the same place. Only the liquid changes. A bare slice is the control. Each is scored at 15, 30 and 45 minutes.",
+   "results_table": [
+    "Liquid",
+    "At 15 min (score 0 to 4)",
+    "At 30 min",
+    "At 45 min"
+   ],
+   "materials": [
+    {
+     "item": "a crisp apple",
+     "qty": 1,
+     "buy": "b-apple"
+    },
+    {
+     "item": "5 katoris with: plain water, water with a quarter teaspoon of salt, tamarind soaked in water for a few minutes, thin buttermilk, and lemon juice",
+     "qty": 5
+    },
+    {
+     "item": "6 plates",
+     "qty": 6
+    },
+    {
+     "item": "labels and a pen",
+     "qty": 1
+    },
+    {
+     "item": "a clock",
+     "qty": 1
+    },
+    {
+     "item": "a knife and a chopping board for the grown-up",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up cuts the apple. Slices left out for an hour or more are not for eating.",
+   "record": "Score each slice from 0 to 4 at each check. Then rank the liquids from best to worst and write one sentence on why you think the best one worked.",
+   "context": "This is the second round of the browning race. You test five kitchen liquids against a bare slice and find out which protect best. Then you ask what each might be doing.",
+   "setup": [
+    {
+     "art": "Six plates in a row, five labelled with a liquid and one labelled bare, each holding a slice of apple, with five katoris of liquid beside them.",
+     "caption": "1. Label six plates and set out five katoris of liquid. Cut six matching slices."
+    },
+    {
+     "art": "A hand dipping a slice of apple into a katori of buttermilk, and a clock on the table.",
+     "caption": "2. Dip each slice for 10 seconds and put it back on its plate. Start the clock."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Soak a small piece of tamarind in a katori of water for a few minutes. Fill the other katoris with plain water, salty water, thin buttermilk and lemon juice. Label six plates, one for each liquid and one for bare.",
+     "say": "Which liquids do you think will protect the apple? Why do you think so?",
+     "kid": "Fill five katoris. Label six plates.",
+     "adult": false,
+     "parent": "Use only a small amount of each liquid, about 2 tablespoons. Strain the tamarind water if it has seeds. Do not taste the salty water."
+    },
+    {
+     "id": "e2s2",
+     "mins": 6,
+     "do": "A grown-up cuts six slices from one apple, the same size. Dip five in their liquids for 10 seconds each. Put every slice cut face up on its plate. Leave the bare one dry. Start the clock.",
+     "say": "Why do we leave one slice bare?",
+     "kid": "A grown-up cuts six slices. Dip five of them. Leave one bare.",
+     "adult": true,
+     "parent": "The bare slice shows what happens with nothing added, so we can see how much each liquid helps."
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "At 15 minutes, look at all six slices and give each a colour score from 0 to 4. Write the scores.",
+     "say": "Which slices still look fresh? Which look brown?",
+     "kid": "Look at all six at 15 minutes. Score each one.",
+     "adult": false,
+     "wait": "Leave the slices for 15 minutes"
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "At 30 minutes, give each slice a score again.",
+     "say": "Has the order changed since the first look?",
+     "kid": "Score the slices at 30 minutes.",
+     "adult": false,
+     "wait": "Leave the slices for another 15 minutes"
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "At 45 minutes, give the last scores. Rank the liquids from best to worst.",
+     "say": "Which liquid kept the slice palest?",
+     "kid": "Score the slices at 45 minutes. Rank the liquids.",
+     "adult": false,
+     "parent": "Results change with the apple and with how strong each liquid is. Compare the six slices with each other, not with a fixed answer.",
+     "wait": "Leave the slices for another 15 minutes"
+    },
+    {
+     "id": "e2s6",
+     "mins": 5,
+     "do": "Ask which liquids are sour and which are not. Ask which might contain vitamin C. Ask what else could be tested.",
+     "say": "Do the sour liquids protect better than the ones that are not sour? What does that suggest?",
+     "kid": "Sort the liquids into sour and not sour. Compare with the ranking.",
+     "adult": false,
+     "parent": "Acid slows the apple's enzyme, and lemon juice and tamarind are both sour. Lemon juice also holds vitamin C. The test cannot tell which matters more.",
+     "ask": [
+      {
+       "q": "Does being sour seem to matter?",
+       "good": [
+        "Sour liquids slow the enzyme.",
+        "Lemon juice also holds vitamin C."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s7",
+     "mins": 2,
+     "do": "Throw the slices away. Wash the plates and katoris. Pour the salty water and buttermilk down the sink.",
+     "say": "Which would you use to keep banana pale for lunch?",
+     "kid": "Wash up. Throw away the slices.",
+     "adult": false,
+     "think": "Could you design a test that separates vitamin C from sourness?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Act out the hand-over: electrons as beads",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you act out electrons passing from iron to copper, and from vitamin C to oxygen. You see that oxidation and reduction happen together.",
+   "materials": [
+    {
+     "item": "12 dry beads, chana or moong, to stand for electrons",
+     "qty": 12
+    },
+    {
+     "item": "6 small plates or katoris",
+     "qty": 6
+    },
+    {
+     "item": "paper labels and a pen",
+     "qty": 1
+    },
+    {
+     "item": "a friend or a grown-up to be the oxygen",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Act out iron and copper, then vitamin C, oxygen and the apple's own substances."
+    }
+   ],
+   "record": "Draw the plates before and after each hand-over. Write which plate was oxidised and which was reduced.",
+   "setup": [
+    {
+     "art": "Three plates labelled iron each holding two beads, next to three empty plates labelled copper.",
+     "caption": "1. Put 2 beads on each iron plate. Leave the copper plates empty."
+    },
+    {
+     "art": "A hand moving beads from the iron plates to the copper plates.",
+     "caption": "2. Move all the beads from the iron plates to the copper plates. This is the hand-over."
+    },
+    {
+     "art": "Two plates labelled vitamin C and apple, each with 3 beads, and a child as oxygen taking beads from the vitamin C plate first.",
+     "caption": "3. Set vitamin C and apple plates. The oxygen takes beads from vitamin C first."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 4,
+     "do": "Label three plates 'iron' and three plates 'copper in the liquid'. Put 2 beads on each iron plate. Leave the copper plates empty.",
+     "say": "The beads are electrons. Which plates have electrons to give?",
+     "kid": "Put 2 beads on each iron plate. Leave the copper plates empty.",
+     "adult": false,
+     "parent": "This stands for an iron nail in blue copper sulphate liquid. Each iron atom can give 2 electrons. It is a model and not the real thing. Atoms are not plates."
+    },
+    {
+     "id": "a1s2",
+     "mins": 4,
+     "do": "Move the beads from each iron plate to a copper plate. Now count the beads on each plate. Say which plate lost electrons and which gained them.",
+     "say": "Which plates lost electrons? Which plates gained them?",
+     "kid": "Move the beads. Say who lost and who gained.",
+     "adult": false,
+     "parent": "The plates that gained beads stand for copper atoms. They come out of the liquid as red-brown copper metal on the nail.",
+     "ask": [
+      {
+       "q": "Which was oxidised, and which was reduced?",
+       "good": [
+        "Iron lost electrons, so iron was oxidised.",
+        "Copper gained electrons, so copper was reduced."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Set two new plates: 'vitamin C' with 3 beads and 'apple' with 3 beads. The child plays oxygen. Oxygen takes beads one at a time, from vitamin C first. Keep going until the vitamin C plate is empty.",
+     "say": "Why does the oxygen take from vitamin C first and not from the apple?",
+     "kid": "Be the oxygen. Take beads from vitamin C first.",
+     "adult": false,
+     "parent": "Vitamin C gives up electrons more easily than the apple's own substances do. So the apple is spared while the vitamin C lasts."
+    },
+    {
+     "id": "a1s4",
+     "mins": 6,
+     "do": "Now give the oxygen one more bead to take. It has to come from the apple. Ask what that means for the lemon slice after a few hours.",
+     "say": "What happens to the apple once the vitamin C is all used up?",
+     "kid": "Take one more bead. It has to come from the apple.",
+     "adult": false,
+     "parent": "The lemon protects the apple only while the vitamin C lasts. Clear up the beads. Keep beads away from children under 5.",
+     "think": "A lemon slice browns later, but it does brown. What does the model say about why?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Soap meets hard water: two compounds swap partners",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make soapy water and shake it with plain water and with water that has Epsom salt in it. You see the scum that forms when two compounds swap partners.",
+   "materials": [
+    {
+     "item": "a bar of ordinary soap, grated to make 1 teaspoon of shavings",
+     "qty": 1,
+     "buy": "b-soap"
+    },
+    {
+     "item": "2 clear plastic bottles with lids, 250 ml each",
+     "qty": 2
+    },
+    {
+     "item": "tap water, 1 cup",
+     "qty": 1
+    },
+    {
+     "item": "Epsom salt, 2 teaspoons",
+     "qty": 1,
+     "buy": "b-epsom"
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a cup for mixing the soap",
+     "qty": 1
+    },
+    {
+     "item": "a grater or peeler for a grown-up",
+     "qty": 1
+    }
+   ],
+   "safety": "Epsom salt is a medicine for adults. Do not taste it, and keep it out of reach of young children.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the soap mix, shake it with tap water and with Epsom salt water, and compare."
+    }
+   ],
+   "record": "Draw the two bottles side by side. Write how much lather each has and how clear or cloudy the water is.",
+   "setup": [
+    {
+     "art": "Two plastic bottles, one with clear tap water and one with water in which Epsom salt has been stirred, with a spoon between them.",
+     "caption": "1. Make 'hard water' by stirring 2 teaspoons of Epsom salt into one bottle of water."
+    },
+    {
+     "art": "A hand shaking a bottle, and then two bottles side by side, one with a cap of foam and one with a cloudy curdled liquid.",
+     "caption": "2. Add the same soap mix to both bottles, shake each for 10 seconds, and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "A grown-up grates the soap bar to get 1 teaspoon of shavings. Stir them into half a cup of lukewarm tap water in a cup until most have dissolved.",
+     "say": "What do you think will happen when this meets water with Epsom salt in it?",
+     "kid": "A grown-up grates the soap. Stir it into lukewarm water.",
+     "adult": true,
+     "parent": "Use ordinary bar soap or a soap flake. Many liquid dish soaps are made differently and will not make much scum. If the shavings do not dissolve, leave them for 10 minutes and stir again."
+    },
+    {
+     "id": "a2s2",
+     "mins": 4,
+     "do": "Fill each bottle with 150 millilitres of tap water, about three-quarters of a cup. Stir 2 teaspoons of Epsom salt into one bottle until it dissolves. Label it hard.",
+     "say": "Which bottle do you think will lather more?",
+     "kid": "Fill both bottles with tap water. Add Epsom salt to one. Label it hard.",
+     "adult": false,
+     "parent": "Epsom salt is magnesium sulphate. It holds magnesium, which does what the calcium in hard water does."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Add 2 tablespoons of the soap mix to each bottle. Close both lids tightly. Shake each for 10 seconds. Put them down side by side. Look at the lather and the water.",
+     "say": "What is different about the two bottles?",
+     "kid": "Add the same soap mix to both. Shake. Compare.",
+     "adult": false,
+     "parent": "In the hard water, the magnesium swaps places with the sodium in the soap. The new magnesium compound does not dissolve, and it makes the scum. If your tap water is already hard, both bottles may scum, so compare how much.",
+     "ask": [
+      {
+       "q": "What do you see in the hard water bottle?",
+       "good": [
+        "There is a cloudy white scum or curds.",
+        "There is far less lather."
+       ]
+      },
+      {
+       "q": "Where did the soap go in that bottle?",
+       "good": [
+        "It swapped partners with the magnesium and made a solid that does not dissolve.",
+        "It is in the scum."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s4",
+     "mins": 4,
+     "do": "Pour both bottles down the sink with plenty of water. Wash the bottles. Ask where else people notice this, such as a white crust on a tap or a scum ring in a bucket.",
+     "say": "Where have you seen a white crust or a scum ring at home?",
+     "kid": "Pour away. Think where you saw white crust at home.",
+     "adult": false,
+     "think": "This reaction swaps partners and needs no oxygen. Is it a redox reaction?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Rust takes oxygen from the air: steel wool in a tumbler",
+   "mins": 40,
+   "days": 5,
+   "context": "In this project you rust a pad of steel wool in an upturned tumbler standing in water over five days. You see that rusting uses up part of the air.",
+   "materials": [
+    {
+     "item": "a pad of plain steel wool, from a hardware shop, not stainless and not soap-filled",
+     "qty": 1,
+     "buy": "b-steelwool"
+    },
+    {
+     "item": "2 clear plastic tumblers",
+     "qty": 2
+    },
+    {
+     "item": "a wide shallow plastic tray or bowl",
+     "qty": 1
+    },
+    {
+     "item": "tap water",
+     "qty": 1
+    },
+    {
+     "item": "a strip of kitchen tissue, scrunched",
+     "qty": 1,
+     "buy": "b-tissue"
+    },
+    {
+     "item": "a strip of masking tape and a marker",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pinch of salt, optional",
+     "qty": 1
+    }
+   ],
+   "safety": "Steel wool has sharp fibres. A grown-up pulls the pad apart and packs it in. Wash hands afterwards and keep it away from children under 5.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Wet the steel wool and push it into one tumbler. Wet the tissue and push it into the other. Stand both upside down in water and mark the water levels."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Mark and measure the water level in both tumblers."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Mark and measure again. Look at the colour of the steel wool."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Mark and measure again."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Make the last measurement and work out the fraction of the air that was used up."
+    }
+   ],
+   "record": "Each day, write the height of the water in each tumbler in millimetres, measured from the water in the tray. At the end, write the height of the air column at the start and the rise in water in the steel wool tumbler.",
+   "setup": [
+    {
+     "art": "Two clear tumblers upside down in a tray of water, one with a ball of orange-brown steel wool at its closed end and one with a ball of wet tissue.",
+     "caption": "1. Push wet steel wool into one tumbler and wet tissue into the other. Stand both upside down in the tray."
+    },
+    {
+     "art": "A tumbler with water inside risen above the water in the tray, a tape mark and a ruler beside it.",
+     "caption": "2. Mark the water level in each tumbler with tape each day and measure the rise."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "A grown-up pulls the steel wool apart a little. Dip it in tap water and squeeze it lightly. Push it into the closed end of one tumbler so that it stays when turned upside down. Wet a scrunched strip of tissue and push it into the other tumbler. Pour 1 centimetre of tap water into the tray. Stand both tumblers upside down in the tray. Measure the air column in each, from the water to the closed end. Mark the water level with tape.",
+     "say": "What do you think will happen to the water in each tumbler? Why do you think so?",
+     "kid": "Wet the wool and tissue. Stand both tumblers upside down in water. Mark the water level.",
+     "adult": true,
+     "parent": "The tissue tumbler is the control. It shows what the wet and the trapped air do without iron. Keep both on a shelf where they will not be knocked. Cooler weather rusts slower, so allow up to 7 days. If the wool shows no rust at day 3, stir a pinch of salt into the tray water."
+    },
+    {
+     "id": "p1s2",
+     "mins": 5,
+     "do": "Look at both tumblers. Mark the water level on each with tape. Measure the rise from the tray's water level in millimetres and write it. Look at the steel wool.",
+     "say": "Has the water in either tumbler risen? Has the wool changed colour?",
+     "kid": "Mark the water level. Measure the rise.",
+     "adult": false,
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s3",
+     "mins": 5,
+     "do": "Mark and measure again. Look at the colour of the steel wool.",
+     "say": "Is the steel wool turning orange-brown? What does that tell you?",
+     "kid": "Mark and measure again. Look at the wool.",
+     "adult": false,
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s4",
+     "mins": 5,
+     "do": "Mark and measure again. The rise should now be slowing down.",
+     "say": "Is the water still rising as fast? Why might it be slowing?",
+     "kid": "Mark and measure again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the rise slow down?",
+       "good": [
+        "The oxygen is being used up.",
+        "There is less oxygen left to join the iron."
+       ]
+      }
+     ],
+     "wait": "Leave it until tomorrow"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Make the last measurement. Work out the rise as a fraction of the air column's height at the start. Compare it with one-fifth. Pour away the water and throw the steel wool in the bin.",
+     "say": "About what fraction of the air was used up? What is left in the tumbler?",
+     "kid": "Measure last. Work out the rise as a fraction of the air column.",
+     "adult": false,
+     "parent": "Expect a rise of about one-fifth of the air column's height, a little less in a cool room. The rest of the air is mostly nitrogen. The steel wool leaves orange stains, so wipe the tray.",
+     "think": "The four-fifths of air that is left does not rust iron or help a flame. What do you think it is mostly made of?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Two Ways to Sort: a team game with 16 reaction cards",
+   "mins": 25,
+   "players": "alone, with a parent, or with friends (1 to 4 players on one team)",
+   "context": "In this team game you place 16 reactions on a grid that sorts them two ways. One way asks what happens to the partners, and the other asks whether electrons pass. You see that the two ways cut across each other.",
+   "setup": [
+    {
+     "art": "A paper grid of 4 columns and 2 rows with column names across the top and the row names redox and not redox down the side.",
+     "caption": "1. Draw the grid. Columns: Combination, Decomposition, Displacement, Double displacement. Rows: Redox, Not redox."
+    },
+    {
+     "art": "A pile of 16 cards face down beside the grid and a score sheet with a pencil.",
+     "caption": "2. Cut out the 16 cards. Shuffle them. Put them face down beside the grid."
+    },
+    {
+     "art": "A child placing a card in one cell of the grid while a parent holds the back of the card hidden.",
+     "caption": "3. Draw a card. Read it aloud. Choose a cell. Then turn the card over and check."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 reaction cards",
+     "items": [
+      {
+       "f": "Card 1. An iron gate left out in the rain slowly turns red-brown. Iron joins oxygen and water.",
+       "b": "Combination. Redox. Iron combines with oxygen, and each iron atom gives up electrons."
+      },
+      {
+       "f": "Card 2. Charcoal burns in air. Carbon joins oxygen to make carbon dioxide.",
+       "b": "Combination. Redox. Carbon gives electrons to oxygen."
+      },
+      {
+       "f": "Card 3. A cake batter holds baking soda. In the hot oven it splits into washing soda, water and carbon dioxide.",
+       "b": "Decomposition. Not redox. One substance splits, and no electrons pass between substances."
+      },
+      {
+       "f": "Card 4. A battery splits water into hydrogen gas and oxygen gas.",
+       "b": "Decomposition. Redox. One substance splits, and electrons pass in and out."
+      },
+      {
+       "f": "Card 5. A clean iron nail dipped in blue copper sulphate liquid gets a red-brown coat of copper. (Reading only: do not try this.)",
+       "b": "Displacement. Redox. Iron takes copper's place, and iron gives electrons to copper."
+      },
+      {
+       "f": "Card 6. A zinc block bolted near a boat's propeller is slowly eaten while oxygen takes its electrons.",
+       "b": "Combination. Redox. Zinc joins oxygen, and zinc gives up electrons."
+      },
+      {
+       "f": "Card 7. Soap meets hard water. The calcium and the sodium swap places and a scum forms.",
+       "b": "Double displacement. Not redox. Two compounds swap partners, and no electrons pass."
+      },
+      {
+       "f": "Card 8. Baking soda meets vinegar. In the first step the partners swap and carbonic acid forms.",
+       "b": "Double displacement. Not redox. The first step is a partner swap with no electrons passing."
+      },
+      {
+       "f": "Card 9. Light falls on silver bromide on old film. It splits into dark silver and bromine.",
+       "b": "Decomposition. Redox. One substance splits, and electrons pass to the silver."
+      },
+      {
+       "f": "Card 10. Sodium metal meets chlorine gas and makes common salt. (Reading only.)",
+       "b": "Combination. Redox. Each sodium atom gives one electron to a chlorine atom."
+      },
+      {
+       "f": "Card 11. Limestone is heated in a kiln and splits into quicklime and carbon dioxide. (Reading only.)",
+       "b": "Decomposition. Not redox. One substance splits, and no electrons pass."
+      },
+      {
+       "f": "Card 12. Quicklime meets water and makes slaked lime, with a lot of heat. (Reading only.)",
+       "b": "Combination. Not redox. Two substances join, and no electrons pass."
+      },
+      {
+       "f": "Card 13. Two gases, hydrogen and oxygen, join to make water.",
+       "b": "Combination. Redox. Hydrogen gives electrons to oxygen."
+      },
+      {
+       "f": "Card 14. An old copper roof turns green as copper joins oxygen, water and carbon dioxide from the air.",
+       "b": "Combination. Redox. Copper joins other substances and gives up electrons."
+      },
+      {
+       "f": "Card 15. Silver nitrate solution meets salt water and a white solid forms. (Reading only.)",
+       "b": "Double displacement. Not redox. Two compounds swap partners, and no electrons pass."
+      },
+      {
+       "f": "Card 16. Fresh aluminium meets air and gets a very thin clear coat of aluminium oxide.",
+       "b": "Combination. Redox. Aluminium joins oxygen and gives up electrons."
+      }
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "The sorting grid with 4 columns and 2 rows",
+     "items": [
+      "Columns: Combination, Decomposition, Displacement, Double displacement",
+      "Rows: Redox, Not redox",
+      "Draw a line for each column and each row on a sheet of paper. Make each cell big enough to hold two cards."
+     ]
+    },
+    {
+     "kind": "board",
+     "title": "Score sheet with 2 passes",
+     "items": [
+      "Pass 1: write the points for each card, up to 16 cards",
+      "Pass 2: write the points for each tricky card",
+      "Total at the bottom. Team target: 24 out of 32 points"
+     ]
+    }
+   ],
+   "rules": [
+    "This is a team game. All the players share one score and try to beat the target of 24 points. A player alone plays the same way.",
+    "Shuffle the 16 cards face down. In turn, a player draws the top card and reads the front aloud. The other players may talk about it. The player who drew it chooses the cell of the grid for the card, then turns the card over to check.",
+    "A card scores 2 points if both the column and the row were right, and 1 point if only one was right. A card that scores 2 stays in its cell. A card that scores 0 or 1 goes to the tricky pile and is read aloud with its back.",
+    "When the 16 cards have been drawn, shuffle the tricky pile and go through it once more with the same scoring. After the second time a card is read aloud and put in its right cell and the game does not go further.",
+    "Count the points. The most that can be scored is 32. Reach 24 or more and the team wins. Turns pass to the left, and it does not matter if players have drawn different numbers of cards.",
+    "Cards marked reading only describe reactions that are not for a child to try."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Draw a grid of 4 columns and 2 rows on a big sheet of paper. Write the four partner patterns across the top and the words Redox and Not redox down the side. Cut out the 16 cards and shuffle them.",
+     "say": "A reaction can be sorted by what happens to the partners, and also by whether electrons pass. Where do the cards go?",
+     "kid": "Draw the grid. Cut out the cards. Shuffle them.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. The grid and cards can be kept in an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns to draw a card and read it aloud. Decide the column and the row. Turn the card over to check, and write the points. Put wrong cards in the tricky pile. When the pile is done, play the tricky pile once more.",
+     "say": "Which column does this card go in? Which row?",
+     "kid": "Draw a card. Choose a cell. Check the back.",
+     "adult": false,
+     "parent": "Read the back of every card aloud, even when the answer was right. The 'why' is the learning.",
+     "ask": [
+      {
+       "q": "A baking soda and vinegar fizz has two steps. Why does it have a card for the first step only?",
+       "good": [
+        "The fizz is two reactions, one after the other.",
+        "The second step is a decomposition."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "Add up the points and see if the team reached 24. Count how many cells have more than one card. Say which cell has the most.",
+     "say": "Which cell holds the most cards? Which cell holds only one?",
+     "kid": "Add up the points. Find the fullest cell.",
+     "adult": false,
+     "think": "Nearly half the cards are combination and redox. What do rusting, burning and breathing share?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A lunchbox apple that stays pale for four hours",
+   "mins": 30,
+   "context": "This is a design problem. Cut fruit browns in a lunchbox. You use what you know about oxygen and electrons to keep slices pale for four hours with things from the kitchen.",
+   "problem": "Pack cut apple slices so that they still look pale and fresh after 4 hours in a lunchbox, using only things from your kitchen. No fridge and no plastic wrap. There is more than one good answer.",
+   "constraints": [
+    "Use only kitchen things. A grown-up does all the cutting.",
+    "Each method needs its own box or its own wrapper, and a bare slice is kept as the control.",
+    "Use slices from the same apple, cut at the same time and the same size.",
+    "Look at every slice at the start and again after 4 hours, and give each a colour score from 0 to 4."
+   ],
+   "materials": [
+    {
+     "item": "a crisp apple, cut by a grown-up into 8 slices",
+     "qty": 1,
+     "buy": "b-apple"
+    },
+    {
+     "item": "a lemon and a katori",
+     "qty": 1,
+     "buy": "b-lemon"
+    },
+    {
+     "item": "a steel tiffin box or two small steel katoris with plates",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "thin buttermilk or tamarind water in a katori",
+     "qty": 1
+    },
+    {
+     "item": "labels and a pen",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Four small steel boxes or plates, each holding one or two apple slices packed in a different way, and a labelled bare slice beside them.",
+     "caption": "1. Pack the slices four different ways. Keep one slice bare for comparison."
+    },
+    {
+     "art": "The four boxes beside a clock showing four hours later and a row of slices with different colours.",
+     "caption": "2. Look at each slice after 4 hours and score its colour from 0 to 4."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "A grown-up cuts 8 slices from one apple. Think of four ways to keep them pale and list them. Choose one slice for each way and one slice to leave bare.",
+     "say": "What do you know that could help? What keeps oxygen away? What gives oxygen something else to take from?",
+     "kid": "A grown-up cuts the slices. Choose four ways and list them.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which two ideas from the browning race could you use?",
+       "good": [
+        "Wrap the slice to keep oxygen away.",
+        "Dip it in lemon juice so vitamin C is used first."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Pack the slices your four ways and label each. You could wrap one tightly in foil, or dip one in lemon juice. You could press two slices together, cut faces touching, or dip one in buttermilk. Put each in its own box.",
+     "say": "Which of your four ways do you expect to work best? Why do you think so?",
+     "kid": "Pack each slice its own way. Label the boxes.",
+     "adult": false,
+     "parent": "Pressing two cut faces together leaves less cut surface open to the air. Every box should be shut. Keep all of them at room temperature in the same spot."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "After 4 hours, open the boxes. Score each slice from 0 to 4 and compare with the bare slice. Write which way worked best and why you think so.",
+     "say": "Which method kept the apple palest? What was it doing to the oxygen?",
+     "kid": "After 4 hours, score each slice. Which way worked best?",
+     "adult": false,
+     "parent": "Do not eat slices that were left out for 4 hours. Compost them or throw them away. Wash the boxes.",
+     "think": "Would the same way work for banana or brinjal? How could you find out?",
+     "wait": "Leave the boxes for 4 hours"
+    }
+   ],
+   "general": [
+    "Wrap a slice tightly in foil so that little oxygen can reach it.",
+    "Dip a slice in lemon juice so that vitamin C is oxidised in place of the apple.",
+    "Dip a slice in plain water. This does little, and shows that being wet is not enough."
+   ],
+   "creative": [
+    "Press two slices together with the cut faces touching so that each covers the other's cut face.",
+    "Soak a slice in thin buttermilk or tamarind water, as cooks do with banana and brinjal, and see whether sourness alone is enough.",
+    "Pack the slices in a closed steel box with a few slices of lemon and compare with a box with none."
+   ],
+   "your_turn": "Invent a fifth way to keep slices pale and test it against the bare slice. What did you change? Do you think any method could keep a cut apple pale forever?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Kinds of reaction and the electron hand-over (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell combination, decomposition and displacement apart and that you know what oxidation and reduction mean.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two gases join and make one liquid. Which kind of reaction is this?",
+     "opts": [
+      "Decomposition",
+      "Combination",
+      "Displacement",
+      "Double displacement"
+     ],
+     "a": 1,
+     "why": "Two substances go in and one comes out. That is the pattern of a combination.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A reaction in which one substance splits into simpler ones is called a ____ reaction.",
+     "a": [
+      "decomposition"
+     ],
+     "why": "One substance in, two or more out, with energy supplied: decomposition.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Splitting a compound needs energy to be put in.",
+     "a": true,
+     "why": "Bonds must be broken, so heat, light or electricity is needed.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each change by the kind of reaction.",
+     "cats": [
+      "Combination",
+      "Decomposition",
+      "Displacement"
+     ],
+     "items": [
+      [
+       "iron joins oxygen to make rust",
+       "Combination"
+      ],
+      [
+       "baking soda splits in a hot cake",
+       "Decomposition"
+      ],
+      [
+       "iron takes copper's place in a compound",
+       "Displacement"
+      ],
+      [
+       "water is split by a battery",
+       "Decomposition"
+      ],
+      [
+       "carbon joins oxygen when charcoal burns",
+       "Combination"
+      ]
+     ],
+     "a": "as given",
+     "why": "Look at the number of substances that go in and the number that come out. Combination: many in, one out. Decomposition: one in, many out. Displacement: an element takes another's place.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each metal fact to the reason.",
+     "pairs": [
+      [
+       "Gold from Keeladi still shines after 2,000 years",
+       "Gold is at the bottom of the reactivity series"
+      ],
+      [
+       "Iron displaces copper",
+       "Iron is above copper in the series"
+      ],
+      [
+       "Sodium is never found as a metal",
+       "Sodium is very high in the series"
+      ],
+      [
+       "Iron is found as ore",
+       "Iron has joined with oxygen in nature"
+      ]
+     ],
+     "a": "as given",
+     "why": "The series says how readily a metal reacts. The most reactive are always found joined to something else.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these metals in order from most reactive to least reactive.",
+     "a": [
+      "Magnesium",
+      "Zinc",
+      "Iron",
+      "Copper",
+      "Gold"
+     ],
+     "why": "The series runs magnesium, zinc, iron, copper, gold. Each can displace the ones after it.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Rust is heavier than the iron it came from. Where does the extra weight come from?",
+     "lines": 3,
+     "a": "It comes from the oxygen that joined the iron. Ten grams of iron make about 14 grams of dry rust, so about 4 grams of oxygen has been added.",
+     "why": "A strong answer says that rusting adds something from the air.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A nail goes into blue copper sulphate liquid and gets a red-brown coat. What has happened?",
+     "opts": [
+      "The nail has melted",
+      "Rust has formed",
+      "The nail has turned into copper",
+      "Iron took copper's place, and copper came out as metal"
+     ],
+     "a": 3,
+     "why": "Iron is above copper, so iron displaces copper from its compound. The copper comes out as a coat of metal.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Oxidation can happen without oxygen.",
+     "a": true,
+     "why": "In its deeper meaning, oxidation is losing electrons, and iron losing electrons to copper involves no oxygen at all.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw two plates with beads. Show iron giving two electrons to copper. Label oxidised and reduced.",
+     "a": "Iron with two beads moving to a copper plate. Iron is oxidised, copper is reduced.",
+     "why": "The thing that loses electrons is oxidised. The thing that gains them is reduced. Both happen together.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Rusting 10 grams of iron makes about 14 grams of rust. How many grams of that rust are oxygen?",
+     "a": "4",
+     "why": "The rust weighs about 14 grams and 4 of those are oxygen. So 4 out of 14.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Rust: a disease of metal or a slide back to ore?",
+     "views": [
+      {
+       "who": "Mr Varkey in the story, a boat owner",
+       "says": "Rust eats my boat. It is an enemy to fight with paint."
+      },
+      {
+       "who": "Rahel chechi in the story, a boatyard worker",
+       "says": "Rust is iron going back to the oxygen-rich state it came from. Paint is a wall across a slope."
+      }
+     ],
+     "ask": "Which way of speaking helps more when you plan to protect a gate? Why?",
+     "a": "Answers vary. A strong answer says that the first view motivates action and the second tells you what to block, which is oxygen and water, or the slide.",
+     "why": "Both views lead to painting. The second explains why scratches matter and why zinc helps.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a reduction?",
+     "opts": [
+      "Iron ore losing its oxygen in a furnace",
+      "Iron rusting in the rain",
+      "A candle burning",
+      "Charcoal joining oxygen"
+     ],
+     "a": 0,
+     "why": "Reduction is losing oxygen or gaining electrons. Ore loses oxygen. The other three gain oxygen.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Rusting, burning, baking soda in a cake, breathing.",
+     "a": "Baking soda in a cake, because it splits and no electrons pass. The other three are oxidation.",
+     "why": "Rusting, burning and breathing all oxidise something. Heating baking soda is a decomposition that is not redox.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "When one substance is oxidised, another is ____.",
+     "a": [
+      "reduced"
+     ],
+     "why": "Electrons given up by one substance must be taken by another.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Redox in kitchens, furnaces and living things (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can use oxidation and reduction to explain browning, breathing, metal-making and protection from rust.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A slice of apple is dipped in lemon juice and stays pale. What is one reason?",
+     "opts": [
+      "Vitamin C is oxidised in place of the apple",
+      "Lemon juice makes oxygen vanish",
+      "Lemon juice is a kind of paint",
+      "The apple stops respiring"
+     ],
+     "a": 0,
+     "why": "Vitamin C gives up electrons easily, so the oxygen takes from it first. The apple's own substances are left alone.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A banana slice left in water with a little tamarind may brown more slowly than a bare one.",
+     "a": true,
+     "why": "Water slows contact with air, and the acid slows the enzyme. Cooks use this.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "An aluminium vessel lasts for years because of a thin clear ____ layer.",
+     "a": [
+      "oxide"
+     ],
+     "why": "The aluminium oxide clings to the metal and seals it from the air.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Iron oxide, Fe₂O₃, is heated with carbon. What happens to the carbon?",
+     "opts": [
+      "It loses electrons and is reduced",
+      "It stays the same",
+      "It takes the oxygen and is oxidised",
+      "It turns into iron"
+     ],
+     "a": 2,
+     "why": "Carbon gains oxygen, which is oxidation. The iron oxide loses oxygen, which is reduction.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by whether it is redox or not redox.",
+     "cats": [
+      "Redox",
+      "Not redox"
+     ],
+     "items": [
+      [
+       "a candle burning",
+       "Redox"
+      ],
+      [
+       "soap swapping partners with hard water",
+       "Not redox"
+      ],
+      [
+       "a sprouting seed using sugar and oxygen",
+       "Redox"
+      ],
+      [
+       "baking soda splitting in a hot cake",
+       "Not redox"
+      ],
+      [
+       "a nail displacing copper",
+       "Redox"
+      ]
+     ],
+     "a": "as given",
+     "why": "A reaction is redox when electrons pass. In swaps of partners and the splitting of baking soda, no atoms gain or lose electrons.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each place to what it shows.",
+     "pairs": [
+      [
+       "The Delhi iron pillar",
+       "Skilled iron-making in India about 1,600 years ago"
+      ],
+      [
+       "Zawar, Rajasthan",
+       "Zinc made by heating ore in sealed pots over a cool chamber"
+      ],
+      [
+       "The Agaria community of central India",
+       "Iron smelted in small clay furnaces"
+      ],
+      [
+       "Wootz steel of South India",
+       "A famous steel sold far from India"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are examples of Indian metal-making that came long before written chemistry.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of limestone's circle in order.",
+     "a": [
+      "Limestone is heated in a kiln",
+      "It splits into quicklime and carbon dioxide",
+      "Quicklime meets water and becomes slaked lime",
+      "Slaked lime on the wall slowly takes carbon dioxide from the air",
+      "It hardens back into limestone"
+     ],
+     "why": "One decomposition and two combinations make a full circle.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why does the zinc block on a boat's hull get eaten while the steel stays sound?",
+     "lines": 3,
+     "a": "Zinc gives up its electrons more easily than iron, so oxygen takes electrons from the zinc first. The zinc is oxidised in place of the steel.",
+     "why": "A strong answer says that zinc is oxidised first, like vitamin C in the lemon.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Breathing and burning sugar make the same overall products. What is the main difference?",
+     "opts": [
+      "A cell makes no carbon dioxide",
+      "In a cell the electrons pass through many small steps",
+      "A flame uses less oxygen",
+      "A cell uses a different sugar"
+     ],
+     "a": 1,
+     "why": "A flame releases all the energy at once. A cell passes electrons down a chain of steps and catches some energy at each one.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a circle between a leaf and a person. Mark where oxygen goes and where carbon dioxide goes.",
+     "a": "A leaf releasing oxygen to the person, and the person releasing carbon dioxide and water back to the leaf.",
+     "why": "Photosynthesis makes sugar and oxygen. Respiration uses them and returns carbon dioxide and water.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A tumbler holds 15 cm of air above the water. Rusting uses one-fifth of it. How many cm does the water rise?",
+     "a": "3",
+     "why": "15 ÷ 5 = 3 centimetres.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is it fair to say rusting and breathing are the same kind of reaction?",
+     "views": [
+      {
+       "who": "A chemist's view",
+       "says": "Both are oxidation. Oxygen takes electrons from iron in one and from food in the other."
+      },
+      {
+       "who": "A biologist's view",
+       "says": "Breathing is carefully controlled by living cells and makes energy a cell can use. Rusting is not controlled by anyone."
+      }
+     ],
+     "ask": "What do the two views agree on, and what does each add?",
+     "a": "Answers vary. A strong answer says that the chemistry is the same type, and that a living cell steers it with enzymes and steps.",
+     "why": "Both views are true. One looks at the reaction, and the other looks at what a living being does with it.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In the 1700s, chemists said burning things lose phlogiston. What fact did not fit?",
+     "opts": [
+      "Ash is lighter than wood",
+      "A flame looks as if something escapes",
+      "Fires need air",
+      "Metals gain weight when heated in air"
+     ],
+     "a": 3,
+     "why": "Phlogiston should make things lighter, but metals became heavier. Lavoisier showed they join oxygen.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A wrong idea can still help science.",
+     "a": true,
+     "why": "Phlogiston guided about seventy years of careful work, and the facts that did not fit it led to the right idea.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Name one reaction that is hard to put in only one of the four boxes. Say why.",
+     "lines": 3,
+     "a": "A candle burning is a combination with oxygen overall, a decomposition of wax on the way, and a redox reaction throughout. Many steps happen at once.",
+     "why": "A strong answer names a reaction and says why a single box does not hold it.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet checks that you can spot faulty reasoning about reactions and say where sorting reactions stops working.",
+   "items": [
+    {
+     "t": "truefalse",
+     "p": "Copper can displace iron from iron sulphate, because copper is a metal.",
+     "a": false,
+     "why": "False. Copper is below iron in the series, so it cannot displace iron. The reaction goes one way only.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says: 'The lemon was oxidised, so nothing was reduced.' What is wrong?",
+     "opts": [
+      "Lemon cannot be oxidised",
+      "Oxidation needs no electrons",
+      "Reduction means adding more oxygen",
+      "Oxygen took the electrons, so oxygen was reduced"
+     ],
+     "a": 3,
+     "why": "Oxidation and reduction happen together. Whatever takes the electrons is reduced.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Zinc leaves a furnace as a ____ and must be cooled and caught.",
+     "a": [
+      "vapour",
+      "gas"
+     ],
+     "why": "Zinc boils at 907 degrees Celsius, below the heat needed to reduce its ore.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Carbon in methane is counted as minus 4 and in carbon dioxide as plus 4. What do chemists say?",
+     "opts": [
+      "Carbon is oxidised, by their bookkeeping",
+      "Carbon is reduced",
+      "Nothing happens to carbon",
+      "Four electrons have left carbon completely"
+     ],
+     "a": 0,
+     "why": "The electrons are still shared. The numbers are a way to keep track, and the number went up.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how much oxygen they are around, starting with the early Earth.",
+     "a": [
+      "Early Earth with almost no oxygen gas in the air",
+      "Cyanobacteria begin to photosynthesise",
+      "Iron in the seas is oxidised and sinks as rust",
+      "Oxygen builds up in the air",
+      "Plants and animals breathe the oxygen"
+     ],
+     "why": "Living beings made the oxygen. The oxygen then reacted with iron in the sea, which made banded rock, and later made breathing possible.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each fact into 'settled' or 'argued'.",
+     "cats": [
+      "Settled",
+      "Argued"
+     ],
+     "items": [
+      [
+       "Iron needs both oxygen and water to rust",
+       "Settled"
+      ],
+      [
+       "The four patterns should be dropped from school books",
+       "Argued"
+      ],
+      [
+       "Total mass is the same before and after in a sealed flask",
+       "Settled"
+      ],
+      [
+       "Oxidation states show real electron movement",
+       "Argued"
+      ]
+     ],
+     "a": "as given",
+     "why": "Measured facts are settled. How best to sort and teach reactions is a matter of judgement.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A chemist pretends each shared electron pair belongs to the stronger atom. Is it honest to use such a rule?",
+     "lines": 3,
+     "a": "It is honest if we say it is bookkeeping and if it predicts well. The rule works, and chemists say plainly that the electrons are still shared.",
+     "why": "A strong answer says that a useful rule can be honest if it is labelled and tested.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Why is it fair to say that the iron in your gate was oxidised long ago by living beings?",
+     "lines": 3,
+     "a": "Cyanobacteria released oxygen, and this oxidised the dissolved iron in the sea, which made the red ore. People then reduced the ore to get iron, and the gate is oxidising it again.",
+     "why": "A strong answer links living beings, oxygen, ore and rust in one chain.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a see-saw to show that oxidation and reduction happen together. Label what goes up and what goes down.",
+     "a": "A see-saw with oxidation on one end and reduction on the other. Electrons pass from the oxidised end to the reduced end.",
+     "why": "One cannot go without the other, because the electrons must go somewhere.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A series lists 11 metals. How many different pairs can be made from them?",
+     "a": "55",
+     "why": "11 × 10 ÷ 2 = 55. Each pair has exactly one direction, so a single list of 11 settles all 55.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is the 'four patterns' way of sorting reactions worth teaching?",
+     "views": [
+      {
+       "who": "Teachers who keep the four patterns",
+       "says": "A beginner can see the partners change, so it is the easiest first step."
+      },
+      {
+       "who": "Chemists who would sort by what moves",
+       "says": "Sorting by electrons, protons or pairs of electrons shows what is really happening and fits more reactions."
+      }
+     ],
+     "ask": "Could a lesson use both? What would you put first?",
+     "a": "Answers vary. A strong answer says that the two ways answer different questions and that each shows what the other hides.",
+     "why": "No experiment can settle the argument. It is a choice about which view helps learners most.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which reaction is both a combination and not redox?",
+     "opts": [
+      "Rusting of iron",
+      "Burning charcoal",
+      "Quicklime joining water",
+      "Sodium joining chlorine"
+     ],
+     "a": 2,
+     "why": "Quicklime and water join to make slaked lime, and no electrons pass. The other three pass electrons.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Stainless steel does not rust. What is the reason?",
+     "opts": [
+      "It has no iron in it",
+      "Its chromium forms a thin sealing oxide",
+      "It is painted at the factory",
+      "Oxygen cannot react with steel"
+     ],
+     "a": 1,
+     "why": "The oxide layer seals the surface, so no more oxygen reaches the iron. Rust, by contrast, is loose and flaky.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Nothing can be oxidised unless something else is reduced.",
+     "a": true,
+     "why": "Electrons given up by one substance have to be taken by another, so the two changes always come together.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out: a sealed flask, a wrapped apple slice, a zinc block on a hull, a closed lid on a pan.",
+     "a": "The zinc block, because it protects by being used up. The other three keep oxygen away.",
+     "why": "A barrier keeps oxygen out. A sacrificial block takes the oxygen's electrons in place of the metal.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A cook heats baking soda in a cake. One substance splits into three. Which pattern is this?",
+   "opts": [
+    "Combination",
+    "Displacement",
+    "Decomposition",
+    "Double displacement"
+   ],
+   "a": 2,
+   "why": "One substance in, several out: that is decomposition, and heat is what supplies the energy.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A limestone wall is whitewashed with lime. Months later it is hard again. What does this show?",
+   "opts": [
+    "Lime can never change back",
+    "A decomposition can be undone by combinations",
+    "Limestone is a metal",
+    "Whitewash is a paint with no reaction"
+   ],
+   "a": 1,
+   "why": "Heating splits limestone. Water and then air's carbon dioxide put the pieces back, so the circle closes.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Zinc is above iron in the reactivity series. A zinc strip goes into iron sulphate liquid. What happens?",
+   "opts": [
+    "Nothing, since iron is a stronger metal",
+    "The liquid turns into zinc",
+    "Iron sulphate burns",
+    "Zinc displaces iron, which coats the strip"
+   ],
+   "a": 3,
+   "why": "A metal displaces any metal below it. Zinc takes iron's place in the compound and iron comes out as metal.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A gold ring and an iron nail are left in the ground for 2,000 years. Why does the ring still shine?",
+   "opts": [
+    "Gold is low in the series and hardly reacts",
+    "Gold is heavier than iron",
+    "Iron is cleaner than gold",
+    "Rust protects gold"
+   ],
+   "a": 0,
+   "why": "The series runs from most to least reactive, and gold sits at the bottom. Iron is higher and joins oxygen and water.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Soap meets hard water and a scum forms. No free metal appears. Which kind of reaction is it?",
+   "opts": [
+    "Single displacement",
+    "Decomposition",
+    "Double displacement",
+    "Combination"
+   ],
+   "a": 2,
+   "why": "Two compounds swap partners and one of the new compounds does not dissolve. That solid is the scum.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "How can you tell single displacement from double displacement?",
+   "opts": [
+    "Single always makes a gas",
+    "Single has a free element taking a place, and double swaps two compounds",
+    "Double always makes fire",
+    "There is no difference"
+   ],
+   "a": 1,
+   "why": "In a single displacement, an element meets a compound. In a double displacement, two compounds each give a partner to the other.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Magnesium ribbon burns with a white flash and becomes a white powder. Which is true?",
+   "opts": [
+    "Magnesium is reduced",
+    "Magnesium loses oxygen",
+    "Nothing changes in the magnesium",
+    "Magnesium is oxidised"
+   ],
+   "a": 3,
+   "why": "Magnesium joins oxygen and gives up electrons. Both are oxidation.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "An iron nail in blue copper sulphate gets a red coat. No oxygen is involved. Why call it redox?",
+   "opts": [
+    "Electrons pass from iron to copper",
+    "Iron joins oxygen in the liquid",
+    "Copper loses electrons",
+    "Redox needs a flame"
+   ],
+   "a": 0,
+   "why": "Each iron atom gives up electrons and so is oxidised. Copper takes them and is reduced.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Iron ore is heated with charcoal, and the ore is reduced. What happens to the carbon?",
+   "opts": [
+    "It loses oxygen and is reduced",
+    "It becomes iron",
+    "It gains oxygen and is oxidised",
+    "It stays unchanged"
+   ],
+   "a": 2,
+   "why": "The oxygen that leaves the ore has to go somewhere. The carbon takes it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says rust forms but nothing is reduced. What is the problem?",
+   "opts": [
+    "Rust is a reduction",
+    "Oxygen from the air takes the electrons, so it is reduced",
+    "Iron is reduced",
+    "Rust needs no oxygen"
+   ],
+   "a": 1,
+   "why": "Oxidation and reduction are one hand-over seen from two sides.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A slice wrapped tightly stays pale, but a slice dipped in plain water browns. What does this suggest?",
+   "opts": [
+    "Water protects better than wrapping",
+    "Browning needs no air",
+    "Wrapping adds vitamin C",
+    "Oxygen from the air matters, and being wet does not protect"
+   ],
+   "a": 3,
+   "why": "A wrap keeps oxygen away. A water dip does not stop oxygen, so it gives little protection.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Your cells oxidise sugar without a flame. What is the main difference from burning sugar?",
+   "opts": [
+    "The electrons pass in many small steps",
+    "No oxygen is used",
+    "Different products form",
+    "It happens only in plants"
+   ],
+   "a": 0,
+   "why": "A flame releases energy all at once. A cell steps down in stages and captures energy as it goes.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Zawar workers sealed clay pots and set them over a cool chamber. Why?",
+   "opts": [
+    "Zinc needs sunlight",
+    "Clay makes zinc",
+    "Zinc leaves as a vapour that would be oxidised again in air",
+    "To keep the ore wet"
+   ],
+   "a": 2,
+   "why": "In a hot furnace the zinc boils off. The sealed pot keeps air away and the cool chamber catches the vapour as metal.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Aluminium is more reactive than iron, yet an aluminium vessel lasts for decades. Why?",
+   "opts": [
+    "It does not react with oxygen",
+    "Its oxide forms a hard clear layer that seals the metal",
+    "It is painted",
+    "Rust protects it"
+   ],
+   "a": 1,
+   "why": "Aluminium reacts at once, and the thin oxide clings and stops the reaction. Rust is flaky and lets air through.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Some chemists would drop the four patterns from school books. What does that show?",
+   "opts": [
+    "Reactions have no patterns",
+    "The four patterns are wrong facts",
+    "Electrons do not move",
+    "Ways of sorting reactions are our choices and have limits"
+   ],
+   "a": 3,
+   "why": "Both ways of sorting are useful, and both leak. The argument is about which helps learners most.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Ten grams of clean iron rust completely into iron oxide, Fe₂O₃. Iron atoms weigh 55.8 units each and oxygen atoms 16 units each. How many grams of rust form, and how many grams of oxygen were added?",
+   "answer": "About 14.3 grams of rust, and about 4.3 grams of oxygen were added.",
+   "explain": "Two iron atoms weigh 2 × 55.8 = 111.7 units. The compound Fe₂O₃ weighs 111.7 + 3 × 16 = 159.7 units. The rust is 159.7 ÷ 111.7 = 1.43 times as heavy as the iron, so 10 grams make about 14.3 grams. 14.3 − 10 = 4.3 grams of oxygen.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem uses the atoms' weights to work out how much heavier rust is than the iron it came from.",
+   "why_maths": "Weights of atoms let us predict masses in a reaction and check them by weighing."
+  },
+  {
+   "problem": "A tumbler holds 15 centimetres of air above the water. Rusting uses up one-fifth of the air. How high does the water rise? What fraction of the air is left?",
+   "answer": "The water rises 3 centimetres. Four-fifths of the air is left.",
+   "explain": "15 ÷ 5 = 3. The rest is 1 − 1/5 = 4/5 of the air, which is 12 centimetres.",
+   "math_unit": "math.fractions.fractions-of-amounts.L5",
+   "how": "p1",
+   "context": "This problem uses the rise of water in the steel wool project.",
+   "why_maths": "A fraction of a length tells how much of the air was used up, so a ruler can measure oxygen."
+  },
+  {
+   "problem": "Burning or breathing 180 grams of glucose uses 192 grams of oxygen. It makes 264 grams of carbon dioxide and 108 grams of water. Check that nothing is lost, and find how many grams of carbon dioxide are made for each gram of glucose.",
+   "answer": "Both sides total 372 grams, so nothing is lost. About 1.47 grams of carbon dioxide are made for each gram of glucose.",
+   "explain": "Add what goes in: 180 + 192 = 372. Add what comes out: 264 + 108 = 372. They match. Then 264 ÷ 180 = 1.47.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem checks that a reaction keeps the total mass the same.",
+   "why_maths": "Adding both sides shows whether a reaction is balanced, which is how scientists know atoms are not lost."
+  },
+  {
+   "problem": "The reactivity series lists 11 metals. In how many ways can you pick two different metals to test, and how many are below zinc?",
+   "answer": "55 pairs, and 5 metals are below zinc.",
+   "explain": "11 × 10 = 110 ordered choices, and each pair is counted twice, so 110 ÷ 2 = 55. Zinc is sixth in the list, so 11 − 6 = 5 metals are below it: iron, lead, copper, silver and gold.",
+   "math_unit": "math.data.combinations-and-counting.L5",
+   "context": "This problem counts the pairs a reactivity series settles.",
+   "why_maths": "Counting pairs shows why one ordered list is a powerful way to store many facts."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at a cut apple or banana left on a plate. Notice where the colour changes first, and how long it takes. Now put a few drops of lemon juice on one half and compare.",
+   "art": "A cut apple half with a brown edge beside a half with lemon juice on it, both on a plate."
+  },
+  {
+   "text": "Find a rusty gate, grille or cycle chain. Notice where the rust is thickest. It is usually where paint has chipped or water collects.",
+   "art": "A window grille with rust patches around chipped paint."
+  },
+  {
+   "text": "Look at an old copper pot or a brass lamp or a copper roof. Notice the green or dark patches. Rub a clean cloth over the dark part.",
+   "art": "A brass lamp with a dull green patch near its base."
+  },
+  {
+   "text": "Look at a steel tumbler or plate. Notice that it stays bright and does not rust in the rain, though a plain iron nail rusts. Find a rusty nail and compare.",
+   "art": "A steel tumbler beside a rusty iron nail."
+  },
+  {
+   "text": "Look at the white crust inside a kettle or on a tap. Notice where it is thickest. It is hard water leaving a solid behind.",
+   "art": "A tap with a white crust around its spout."
+  },
+  {
+   "text": "Notice that a paper napkin, a wet tissue or a leaf left in a bucket of soapy water looks different in tap water and in rainwater. Check which lathers more.",
+   "art": "Two buckets, one with lots of foam and one with a grey scum ring."
+  },
+  {
+   "text": "Watch a leaf of the tulsi plant on a sunny day. Remember that it is making oxygen that people and other animals breathe.",
+   "art": "A tulsi leaf in sunlight with faint arrows of oxygen leaving it."
+  },
+  {
+   "text": "Notice a steel box of chips or a chip packet. It is filled with nitrogen and not air, so oxygen does not turn the oil rancid.",
+   "art": "A packet of chips with a puffed-up bag."
+  }
+ ],
+ "applications": [
+  "Cut raw banana and brinjal wait in sour water before cooking, in many Kerala and Tamil kitchens. The water keeps oxygen away and the sourness slows the enzyme.",
+  "A zinc block bolted to a ship's steel hull is eaten in place of the steel. Boat yards change the blocks each year, as in a Kerala boatyard.",
+  "Aluminium vessels, steel tumblers and copper pots each protect themselves with a thin oxide layer, but iron does not and has to be painted.",
+  "Fire fighters put out fires by taking away fuel, heat or oxygen. Fire blankets and carbon dioxide extinguishers smother a fire so that oxygen cannot reach the fuel.",
+  "Chip packets and tins of food are filled with nitrogen gas, so that oxygen does not oxidise the oil and food.",
+  "Rockets carry their own oxidising agent. The upper stage of ISRO's LVM3 rocket burns liquid hydrogen with liquid oxygen.",
+  "Metals were won from ore by reduction in small clay furnaces by the Agaria of central India and in sealed pots at Zawar in Rajasthan."
+ ],
+ "ask_kids": [
+  "A cut piece of fruit has turned brown. What would you do to keep another piece pale, and why?",
+  "If a boat owner asked you how to stop rust, what two things would you tell them to keep apart?",
+  "Where in your home can you find a protective layer on a metal?",
+  "You breathe in and out all day. What in you is like a slow, careful fire?"
+ ],
+ "jokes": [
+  {
+   "j": "What gets heavier the older and redder it gets?",
+   "a": "An iron nail left out in the rain."
+  },
+  {
+   "j": "What is the slowest fire in the world?",
+   "a": "A rusty gate."
+  },
+  {
+   "j": "What is the slowest rock-making machine in the world?",
+   "a": "A whitewashed wall."
+  },
+  {
+   "j": "How does a chemist split a cake?",
+   "a": "With a decomposition."
+  },
+  {
+   "j": "What is a person at school?",
+   "a": "A slow, flameless fire in a school bag, burning sugar all day."
+  },
+  {
+   "j": "Why does a boat owner pay for a block of zinc every year?",
+   "a": "It gets eaten so that the hull does not."
+  },
+  {
+   "j": "Why is lemon juice a good bodyguard for an apple slice?",
+   "a": "It gets oxidised first."
+  },
+  {
+   "j": "What is the one rule of the reactivity series?",
+   "a": "Whoever is higher wins the swap."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.chemistry.L5",
+  "title": "Atoms Change Partners",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why do apples turn brown?",
+   "channel": "To find (TED-Ed, SciShow Kids or BBC)",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the enzyme at work in a cut apple and why lemon juice slows it.",
+   "check": "No video chosen yet. Find one made for children, check the title and the description, and preview it."
+  },
+  {
+   "title": "How iron rusts and how to stop it",
+   "channel": "To find (BBC, TED-Ed or Crash Course Kids)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why iron joins oxygen and water and how paint and zinc protect it.",
+   "check": "No video chosen yet. Choose one without lab demonstrations that use strong chemicals. Preview it."
+  },
+  {
+   "title": "The Delhi iron pillar",
+   "channel": "To find (an Indian museum or science channel)",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see one of the best-known pieces of early Indian iron-making and why it has hardly rusted.",
+   "check": "No video chosen yet. Confirm the claims against the verify notes and preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-apple",
+   "item": "Apples or another cut fruit",
+   "kind": "food",
+   "why": "For the browning race and the lunchbox challenge. About ₹150 to ₹250 a kilogram. A pear or banana works too.",
+   "url": "https://www.amazon.in/s?k=apples+fresh",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Banana, pear, potato or brinjal. These brown at different speeds."
+  },
+  {
+   "id": "b-lemon",
+   "item": "Lemons",
+   "kind": "food",
+   "why": "For the lemon dip. About ₹5 to ₹10 each.",
+   "url": "https://www.amazon.in/s?k=lemon+fresh",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "Amla or tamarind water."
+  },
+  {
+   "id": "b-foil",
+   "item": "Kitchen foil or cling film",
+   "kind": "material",
+   "why": "To wrap one slice and keep oxygen away. About ₹60 to ₹120 a roll.",
+   "url": "https://www.amazon.in/s?k=kitchen+aluminium+foil+roll",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "A snug steel katori pressed over the slice."
+  },
+  {
+   "id": "b-steelwool",
+   "item": "Plain steel wool pads",
+   "kind": "material",
+   "why": "For the rusting project. From a hardware shop, about ₹30 to ₹60. It must be plain iron, not stainless and not soap-filled.",
+   "url": "https://www.amazon.in/s?k=steel+wool+plain+fine",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Fine iron wire or iron nails in a wet tissue ball."
+  },
+  {
+   "id": "b-tissue",
+   "item": "Kitchen tissue",
+   "kind": "material",
+   "why": "For the control in the rusting project. About ₹40 to ₹80.",
+   "url": "https://www.amazon.in/s?k=kitchen+tissue+roll",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A clean cotton cloth."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape",
+   "kind": "material",
+   "why": "To mark the water level on tumblers. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A strip of paper stuck on with a smear of flour paste."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A ruler with millimetres",
+   "kind": "tool",
+   "why": "To measure the water rise. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=school+ruler+30+cm",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "A paper strip marked in millimetres against a school ruler."
+  },
+  {
+   "id": "b-soap",
+   "item": "A bar of ordinary washing soap",
+   "kind": "material",
+   "why": "For the hard water test. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=bathing+soap+bar",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Soap flakes. Many liquid dish soaps do not make much scum."
+  },
+  {
+   "id": "b-epsom",
+   "item": "Epsom salt",
+   "kind": "material",
+   "why": "To make a stand-in for hard water. A medical shop sells it for about ₹30 to ₹60. Not for tasting.",
+   "url": "https://www.amazon.in/s?k=epsom+salt",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "A borewell water sample if your water is hard."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game and the score sheet",
+   "kind": "service",
+   "why": "Print the cards and the grid at a stationery or photocopy shop. About ₹5 to ₹20.",
+   "url": "https://www.amazon.in/s?k=printout+shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand on paper squares."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which kind of reaction has one substance going in and several coming out?",
+   "a": "Decomposition."
+  },
+  {
+   "q": "What is the deeper meaning of oxidation?",
+   "a": "Losing electrons."
+  },
+  {
+   "q": "What does lemon juice do to a cut apple?",
+   "a": "It keeps it pale, because vitamin C is oxidised first and the lemon is also sour."
+  },
+  {
+   "q": "What two things does iron need to rust?",
+   "a": "Oxygen and water."
+  },
+  {
+   "q": "Which is higher in the reactivity series, zinc or copper?",
+   "a": "Zinc."
+  },
+  {
+   "q": "Which gas in the air does rusting use up?",
+   "a": "Oxygen, about one-fifth of the air."
+  }
+ ],
+ "warm": {
+  "words": [
+   "REDOX",
+   "OXIDE",
+   "RUSTS",
+   "LEMON",
+   "APPLE"
+  ],
+  "quiz": [
+   [
+    "Oxidation and reduction can happen alone.",
+    false,
+    "Electrons given up by one substance must be taken by another, so they always happen together."
+   ],
+   [
+    "A wrapped apple slice browns more slowly than a bare one.",
+    true,
+    "The wrap keeps oxygen away from the cut face."
+   ],
+   [
+    "Rust is lighter than the iron it came from.",
+    false,
+    "Rust is heavier, because oxygen joins the iron."
+   ],
+   [
+    "Gold is at the bottom of the reactivity series.",
+    true,
+    "It hardly reacts, so it is found as shining metal."
+   ],
+   [
+    "Soap and hard water swap partners and make scum.",
+    true,
+    "Calcium and sodium trade places in a double displacement reaction."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

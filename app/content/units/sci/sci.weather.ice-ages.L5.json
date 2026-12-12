@@ -3,7 +3,7 @@
  "title": "Ice ages and Earth's long cycles: how slow wobbles in the Earth's path bring the ice and take it away, and how old ice keeps the record",
  "level": 5,
  "summary": {
-  "text": "Twenty thousand years ago you could have walked from Rameswaram to Sri Lanka without getting your feet wet. Where had the sea gone? It was piled on the land as ice, two to three kilometres thick, over Canada and northern Europe. In this lesson you build a small ice core in a tumbler and read the past from its layers, as scientists do with ice from Antarctica. You find out how three slow wobbles in the Earth's path round the Sun set the rhythm of the ice, and you meet the puzzles that nobody has solved yet.",
+  "text": "Twenty thousand years ago you could have walked from Rameswaram to Sri Lanka without getting your feet wet. Where had the sea gone? It was piled on the land as ice, two to three kilometres thick, over Canada and northern Europe. In this lesson you build a small ice core in a tumbler and read the past from its layers, as scientists do with ice from Antarctica. You find out how three slow wobbles in the Earth's path set the rhythm of the ice, and what nobody has solved yet.",
   "art": "A map of South India and Sri Lanka joined by a wide strip of dry land, with a dotted line showing today's coast, and a small steel tumbler holding banded ice in the corner."
  },
  "intro": {
@@ -32,7 +32,7 @@
     "The ice sheet on Antarctica today is up to about 4.8 kilometres thick and holds most of the fresh water on Earth."
    ],
    "perspectives": [],
-   "one_view": "The size of the old ice sheets is mapped from the rock and soil they left behind and from the rising of the land since, and all the methods agree closely.",
+   "one_view": "The size of the old ice sheets is mapped from the rock and soil they left behind. It is also mapped from the rising of the land since. All the methods agree closely.",
    "art": "A globe seen from above the North Pole, with today's small white patches of ice and a much larger pale outline showing the ice of 20,000 years ago over Canada and northern Europe.",
    "context": "This card shows how much more ice the Earth carried 20,000 years ago, so the child has a picture of what 'ice age' means."
   },
@@ -42,7 +42,7 @@
    "definition": "Snow that lasts through the summer is buried by the next winter's snow. Year after year the layers pack into ice, and when the ice is thick enough it flows slowly outward under its own weight.",
    "description": "It would be natural to think an ice sheet needs terribly cold winters. It does not. Winters in northern Canada are cold enough for snow today. What matters is the summer. If the summer melts all the snow that fell in winter, nothing builds up. If the summer is a little too cool, some snow is left over. Next winter's snow lands on top. After thousands of such years the pile is hundreds of metres deep. The lower layers are squeezed into solid ice. Ice that thick creeps outward like very stiff dough. So an ice sheet is made by cool summers, held over a very long time. Keep this rule in mind. It becomes the key to the whole puzzle later.",
    "examples": [
-    "If just 30 centimetres of snow are left over each summer, the pile is 3 kilometres deep after 10,000 years, before the snow is squeezed down.",
+    "Suppose just 30 centimetres of snow are left over each summer. After 10,000 years the pile is 3 kilometres deep, before the snow is squeezed down.",
     "White snow bounces most sunlight away, so a snowy patch stays cool and helps itself last. The lesson on how scientists study climate explains this kind of loop.",
     "On Himalayan glaciers, climbers can see a 'snow line'. Above it, snow lasts all year. Below it, summer melts the snow away."
    ],
@@ -91,7 +91,8 @@
     }
    ],
    "art": "A dry, grassy Indian plain 20,000 years ago with ostriches, a distant line of snow mountains with long glaciers, and a small group of people making stone tools by a thin river.",
-   "context": "This card brings the ice age home to India: cooler, drier, with longer glaciers and a weaker monsoon."
+   "context": "This card brings the ice age home to India: cooler, drier, with longer glaciers and a weaker monsoon.",
+   "one_view": "The cooler, drier India of the cold time is read from glacier ridges, desert dunes and sea-floor mud, and these records agree on the main picture."
   },
   {
    "concept": "Carried boulders, scratched rock and U-shaped valleys show where ice once lay",
@@ -106,7 +107,7 @@
    "perspectives": [
     {
      "who": "Most European scholars before the 1830s",
-     "explanation": "They held that a great flood had rolled the boulders into place. It was a reasonable guess, because floods do move rocks. It failed because water rounds and sorts stones, and it cannot carve long straight scratches into hard rock or carry a boulder up and over a hill."
+     "explanation": "They held that a great flood had rolled the boulders into place. It was a reasonable guess, because floods do move rocks. It failed because water rounds and sorts stones. It cannot carve long straight scratches into hard rock, or carry a boulder up and over a hill."
     },
     {
      "who": "Jean-Pierre Perraudin, a mountain hunter and carpenter in the Swiss valley of Bagnes, in 1815",
@@ -201,14 +202,14 @@
    "concept": "Third slow change: the Earth's path stretches from nearly a circle to a slight oval and back, over about 100,000 years",
    "status": "defined",
    "definition": "An orbit is the path of one body round another in space. Eccentricity is the measure of how far an orbit is from a perfect circle.",
-   "description": "The Earth's path round the Sun is called its orbit. The orbit is almost a circle, but not quite. Right now the Earth is about 147 million kilometres from the Sun in early January and about 152 million in early July. That is a difference of 3 parts in 100. The pulls of Jupiter and Saturn slowly change this shape. Over about 100,000 years, and again over about 400,000 years, the orbit goes from nearly a perfect circle to a more stretched oval and back. A more stretched orbit makes the second change, the wobble, count for more. If the orbit were a perfect circle, it would not matter at all which season fell at the nearest point.",
+   "description": "The Earth's path round the Sun is called its orbit. The orbit is almost a circle, but not quite. Right now the Earth is about 147 million kilometres from the Sun in early January and about 152 million in early July. That is a difference of 3 parts in 100. The pulls of Jupiter and Saturn slowly change this shape. The orbit goes from nearly a perfect circle to a more stretched oval and back. This takes about 100,000 years, and again about 400,000 years. A more stretched orbit makes the second change, the wobble, count for more. If the orbit were a perfect circle, it would not matter at all which season fell at the nearest point.",
    "examples": [
-    "At its most stretched, the orbit puts the Earth about 12 parts in 100 further from the Sun at the far end than at the near end.",
+    "At its most stretched, the orbit's far end lies about 12 parts in 100 further from the Sun than its near end.",
     "The stretch changes the total sunlight the Earth gets in a year by only about 2 parts in 1,000. That is the weakest effect of the three.",
     "The path is nearly circular now and will stay so for tens of thousands of years."
    ],
    "perspectives": [],
-   "one_view": "The slow stretching of the Earth's orbit follows from the laws of gravity and the measured positions of the planets, and it can be calculated for millions of years into the past.",
+   "one_view": "The slow stretching of the Earth's orbit follows from the laws of gravity and the measured positions of the planets. It can be calculated for millions of years into the past.",
    "art": "The Sun with two orbits drawn round it, one a circle and one a slight oval, with the Earth shown at its nearest and farthest points on the oval and the distances written beside them.",
    "context": "This card describes the third slow change: the stretching of the Earth's orbit under the pull of the giant planets."
   },
@@ -229,7 +230,7 @@
     },
     {
      "who": "Wladimir Köppen and Alfred Wegener, in Germany, in 1924",
-     "explanation": "Köppen was a climate scientist, and he gave Milankovitch the key advice: cool summers matter more than cold winters, because winters are always cold enough for snow. He and Wegener were among the few who backed the theory early."
+     "explanation": "Köppen was a climate scientist. He gave Milankovitch the key advice. Cool summers matter more than cold winters, because winters are always cold enough for snow. He and Wegener were among the few who backed the theory early."
     },
     {
      "who": "Most geologists from the 1940s to the 1960s",
@@ -256,7 +257,8 @@
     }
    ],
    "art": "A split scene of the same Saharan landscape: on the left a lake with hippopotamuses, grass and herders with cattle, on the right bare dunes with a faded rock painting of swimmers.",
-   "context": "This card shows that the Earth's wobble also changes monsoons, with the green Sahara as the example."
+   "context": "This card shows that the Earth's wobble also changes monsoons, with the green Sahara as the example.",
+   "one_view": "That the monsoon strengthens and weakens in step with the Earth's wobble is found in many records, and scientists agree on it. Only the speed of some changes is argued."
   },
   {
    "concept": "Shells in sea-floor mud recorded how much ice there was, and in 1976 they showed the same rhythms as the sky",
@@ -275,7 +277,8 @@
     }
    ],
    "art": "A research ship above a cut-away of the sea, with a long tube pushed into layered mud on the sea floor, and a magnified circle showing a tiny coiled shell.",
-   "context": "This card explains the evidence that tested Milankovitch's idea: the record of ice kept by shells in sea-floor mud."
+   "context": "This card explains the evidence that tested Milankovitch's idea: the record of ice kept by shells in sea-floor mud.",
+   "one_view": "That shells in mud record the amount of ice is measured in many cores round the world, and the rhythms match the sky's. The old disagreement was about how much of the signal is ice and how much is temperature."
   },
   {
    "concept": "An ice core: snow falls on snow, traps the air between the flakes, and keeps the layers in order",
@@ -284,7 +287,7 @@
    "description": "In the middle of Antarctica almost nothing melts. Each year's snow lands on the last year's snow. Fresh snow is full of air between the flakes. As more snow piles on, the layer below is pressed. About 50 to 100 metres down, the snow becomes solid ice, and the air is sealed in as tiny bubbles. Nothing gets in or out after that. Scientists drill straight down with a hollow drill and bring up the ice, a few metres at a time. A core drilled at a place called Dome C goes more than 3 kilometres deep. Its lowest ice fell as snow about 800,000 years ago. The lesson on how scientists study climate introduces records of the past. Here you see how this one is read.",
    "examples": [
     "Near the top, summer and winter snow look different, so the years can be counted one by one like the rings of a tree. Deeper down the layers are squeezed too thin to count, and other dating methods are used.",
-    "India keeps ice cores from Antarctica in a cold room at about minus 20 degrees Celsius at the National Centre for Polar and Ocean Research in Goa.",
+    "At the National Centre for Polar and Ocean Research in Goa, India keeps ice cores from Antarctica. They lie in a cold room at about minus 20 degrees Celsius.",
     "In January 2025 a European team in Antarctica reached ice thought to be at least 1.2 million years old. They are still studying it."
    ],
    "perspectives": [],
@@ -309,7 +312,8 @@
     }
    ],
    "art": "A length of ice core lying on a table with a few darker bands, one labelled 'volcanic ash' and one labelled 'dust', and a graph line of temperature rising and falling along its length.",
-   "context": "This card explains how temperature, dust and volcanic ash are read from the ice of a core."
+   "context": "This card explains how temperature, dust and volcanic ash are read from the ice of a core.",
+   "one_view": "That the share of heavy water in snow follows temperature is measured directly in rain and snow today. No other account is held."
   },
   {
    "concept": "The bubbles hold real air from the past, and carbon dioxide in them rose and fell with the temperature",
@@ -341,10 +345,10 @@
   {
    "concept": "The 100,000-year puzzle: the weakest of the three cycles seems to set the strongest rhythm, and nobody is sure why",
    "status": "idea",
-   "definition": "The 100,000-year problem is the unanswered question of why the glacial cycles of the last million years follow a 100,000-year rhythm, when the stretch of the orbit changes sunlight so little.",
+   "definition": "The 100,000-year problem is an unanswered question. Why do the glacial cycles of the last million years follow a 100,000-year rhythm, when the stretch of the orbit changes sunlight so little?",
    "description": "Milankovitch's theory passed its test, but it left a hard puzzle. Of the three slow changes, the stretch of the orbit alters sunlight the least. Yet for the last million years the big swings of ice have come about every 100,000 years, the rhythm of the stretch. And there is a second puzzle. Before about a million years ago, the ice followed the 41,000-year rhythm of the tilt. Then it switched. The sky did not change its cycles at that time. So something on the Earth must have changed. Scientists have several ideas. None has won. This is a place where you can see science unfinished.",
    "examples": [
-    "One count suggests the ice sheets now melt away on every second or third tilt cycle, which gives gaps of about 80,000 or 120,000 years that average near 100,000.",
+    "One count suggests the ice sheets now melt away on every second or third tilt cycle. That gives gaps of about 80,000 or 120,000 years, which average near 100,000.",
     "The new ice core reaching back 1.2 million years was drilled to find out what the air was like across the time of the switch."
    ],
    "perspectives": [
@@ -358,7 +362,7 @@
     },
     {
      "who": "Scientists who look to carbon dioxide",
-     "explanation": "If the carbon dioxide in the air was slowly falling over millions of years, the Earth would have cooled past a point where ice sheets could outlast the weaker summers. They hope the oldest ice will show if this happened."
+     "explanation": "Suppose the carbon dioxide in the air was slowly falling over millions of years. Then the Earth would have cooled past a point where ice sheets could outlast the weaker summers. They hope the oldest ice will show if this happened."
     }
    ],
    "art": "A graph whose left half shows small, quick up-and-down waves labelled '41,000 years' and whose right half shows large, slow saw-teeth labelled '100,000 years', with a large question mark at the point where they change.",
@@ -367,12 +371,12 @@
   {
    "concept": "Stalagmites, tree rings, corals and lake mud keep records too, and scientists trust a date only when several agree",
    "status": "defined",
-   "definition": "A proxy is something in nature that recorded the climate of the past in its own layers, such as ice, mud, a stalagmite, a tree ring or a coral.",
-   "description": "One kind of record could be wrong in a way nobody has noticed. So scientists do not rest on ice alone. A stalagmite grows upward from a cave floor as water drips on it, adding a thin layer each year or each wet season. A tree adds a ring each year, wide in a good year and narrow in a hard one. A coral adds bands to their stony skeleton. Lake mud settles in yearly sheets. Each of these was made by a different process, in a different place. When a dry spell shows up in a cave in Meghalaya, in lake mud in Rajasthan and in dust in a Greenland core at the same date, it is very unlikely to be a mistake.",
+   "definition": "A proxy is something in nature that recorded the climate of the past in its own layers. Examples are ice, mud, a stalagmite, a tree ring or a coral.",
+   "description": "One kind of record could be wrong in a way nobody has noticed. So scientists do not rest on ice alone. A stalagmite grows upward from a cave floor as water drips on it, adding a thin layer each year or each wet season. A tree adds a ring each year, wide in a good year and narrow in a hard one. A coral adds bands to their stony skeleton. Lake mud settles in yearly sheets. Each of these was made by a different process, in a different place. Suppose a dry spell shows up at one date in three places. They are a cave in Meghalaya, lake mud in Rajasthan and dust in a Greenland core. Then it is very unlikely to be a mistake.",
    "examples": [
     "The stalagmite from Mawmluh Cave near Cherrapunji records a long weakening of the monsoon beginning about 4,200 years ago.",
     "Teak trees in Kerala and Madhya Pradesh form clear yearly rings. Scientists have used them to estimate monsoon rain for several hundred years back.",
-    "Pollen grains last for thousands of years in mud. Each kind of plant has pollen of its own shape, so old mud shows which plants grew nearby."
+    "Pollen grains last for thousands of years in mud. Pollen grains differ in shape from one kind of plant to another, so old mud shows which plants grew nearby."
    ],
    "perspectives": [
     {
@@ -381,7 +385,8 @@
     }
    ],
    "art": "Four round or striped cross-sections in a row: an ice core, a stalagmite, a tree trunk and a coral, each with bands, joined by a dotted line through one matching band in each.",
-   "context": "This card shows that ice cores are checked against other natural records, and why agreement between them matters."
+   "context": "This card shows that ice cores are checked against other natural records, and why agreement between them matters.",
+   "one_view": "A change that shows in several different records at one date is more likely real. That is a basic rule of evidence, and scientists agree on it."
   },
   {
    "concept": "Over the Earth's whole history, ice at the poles is unusual, and India's rocks hold a much older ice age",
@@ -399,7 +404,7 @@
     },
     {
      "who": "Joseph Kirschvink in 1992, and Paul Hoffman and colleagues in 1998, on 'Snowball Earth'",
-     "explanation": "They argued that more than 600 million years ago the whole Earth froze over, sea included, and thawed only when volcanoes had built up enough carbon dioxide. Rocks left by ice at places that were then near the Equator support this."
+     "explanation": "They argued that more than 600 million years ago the whole Earth froze over, sea included. It thawed only when volcanoes had built up enough carbon dioxide. Rocks left by ice at places that were then near the Equator support this."
     },
     {
      "who": "Scientists who prefer a 'slushball' Earth",
@@ -416,13 +421,13 @@
    "description": "Each swing of the ice moved living communities. Forests of the north shifted south as the ice came and went back as it left. They did this over thousands of years, as seeds landed a little further on in each generation. Some animals were suited to the cold, such as the woolly mammoth. Our own kind of human has existed for about 300,000 years. So people lived through at least two full cold times. For nearly all that time, everyone lived by gathering and hunting. Then the last cold time ended, and the climate became unusually steady. Within a few thousand years, people in several parts of the world had separately begun to farm. The steady climate may have made it possible to depend on a harvest.",
    "examples": [
     "At Mehrgarh, in Balochistan, people were growing barley and wheat about 9,000 years ago.",
-    "The painted rock shelters at Bhimbetka in Madhya Pradesh were used by people over many thousands of years, and some of the paintings may be more than 10,000 years old.",
+    "People used the painted rock shelters at Bhimbetka in Madhya Pradesh over many thousands of years. Some of the paintings may be more than 10,000 years old.",
     "When the sea was low, many animals crossed between lands that are now islands. That is partly why Sri Lanka and South India share so many kinds of plants and animals."
    ],
    "perspectives": [
     {
      "who": "Peter Richerson, Robert Boyd and Robert Bettinger, in 2001",
-     "explanation": "They argued that farming was impossible during the cold time, because the climate swung too sharply from decade to decade and the air was low in carbon dioxide, which plants need. On this view farming was bound to begin once the Holocene arrived."
+     "explanation": "They argued that farming was impossible during the cold time. The climate swung too sharply from decade to decade, and the air was low in carbon dioxide, which plants need. On this view farming was bound to begin once the Holocene arrived."
     },
     {
      "who": "Archaeologists who study early farming villages",
@@ -465,23 +470,23 @@
  ],
  "agreed": [
   {
-   "text": "At the end of the last cold time, the climate around the North Atlantic lurched back to near-glacial cold for about 1,200 years, and then recovered within a few decades.",
-   "evidence": "Greenland ice cores, lake mud in Europe and pollen records all show this cold snap, called the Younger Dryas, from about 12,900 to 11,700 years ago. The speed of the changes at each end is read from yearly layers in the ice. It shows that the climate can also shift in jumps, and not only in slow cycles."
+   "text": "At the end of the last cold time, the climate around the North Atlantic lurched back to near-glacial cold for about 1,200 years. Then it recovered within a few decades.",
+   "evidence": "Greenland ice cores, lake mud in Europe and pollen records all show this cold snap. It is called the Younger Dryas, and it ran from about 12,900 to 11,700 years ago. The speed of the changes at each end is read from yearly layers in the ice. It shows that the climate can also shift in jumps, and not only in slow cycles."
   },
   {
    "text": "During the last cold time, the Greenland climate jumped between colder and milder states about 25 times, each jump taking only decades.",
    "evidence": "These swings were found in two Greenland ice cores drilled about 30 kilometres apart in the early 1990s, and the two cores matched layer for layer. They are named Dansgaard-Oeschger events after Willi Dansgaard and Hans Oeschger. They are far too quick to be caused by the orbit, and are linked to changes in the currents of the Atlantic Ocean."
   },
   {
-   "text": "The length of the day and the positions of the planets can be worked out backwards for tens of millions of years, and rock layers of that age show the same cycles.",
-   "evidence": "Banded rocks laid down on old sea floors, in Italy and elsewhere, show repeating bundles of layers that match the 21,000, 41,000, 100,000 and 400,000-year cycles. Geologists now use these bands as a clock to date rocks."
+   "text": "The length of the day and the positions of the planets can be worked out backwards for tens of millions of years. Rock layers of that age show the same cycles.",
+   "evidence": "Banded rocks laid down on old sea floors, in Italy and elsewhere, show repeating bundles of layers. These match the 21,000, 41,000, 100,000 and 400,000-year cycles. Geologists now use these bands as a clock to date rocks."
   }
  ],
  "challenging": [
   {
    "claim": "Early farmers prevented a new glacial from starting, thousands of years before factories.",
    "who": "William Ruddiman, from 2003",
-   "for": "In earlier mild spells, carbon dioxide and methane fell steadily after the peak. In ours, carbon dioxide began to rise about 7,000 years ago and methane about 5,000 years ago, near the times when forest clearing and rice farming spread.",
+   "for": "In earlier mild spells, carbon dioxide and methane fell steadily after the peak. In ours, carbon dioxide began to rise about 7,000 years ago and methane about 5,000 years ago. These are near the times when forest clearing and rice farming spread.",
    "against": "The number of people then was small, and many scientists calculate that they could not have released that much gas. Natural sources, such as the sea and wetlands, can explain the rise. The closest matching mild spell in the past also stayed mild for a long time.",
    "status": "minority",
    "context": "This idea asks how long people have been changing the climate. It is taken seriously and is not accepted by most scientists."
@@ -489,7 +494,7 @@
   {
    "claim": "A comet or asteroid striking or exploding over North America caused the Younger Dryas cold snap.",
    "who": "Richard Firestone and a group of colleagues, from 2007",
-   "for": "They report a thin dark layer of that age at many sites, holding tiny beads of melted rock and unusual metals of the kind an impact could make.",
+   "for": "They report a thin dark layer of that age at many sites. It holds tiny beads of melted rock and unusual metals of the kind an impact could make.",
    "against": "Other teams have not found the same markers at the same sites, and no crater of the right age is confirmed. Most scientists hold that a flood of meltwater from the shrinking ice sheet poured into the Atlantic and slowed the current that carries heat north.",
    "status": "minority",
    "context": "This is a present-day argument over one sudden cold event, with evidence offered on both sides."
@@ -609,7 +614,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Two hundred years ago, scholars in Europe were puzzled by huge boulders that sat far from any rock of their kind. Most held that a great flood had carried them. That fitted what people knew, because floods move stones. People who lived among glaciers saw it differently. In 1815, Jean-Pierre Perraudin, a hunter and carpenter in the Swiss Alps, told the engineer Jean de Charpentier that the scratched rocks down his valley showed the glacier had once reached there. Charpentier thought the idea too wild. The engineer Ignace Venetz believed Perraudin and gathered proof. By the 1830s Charpentier was convinced. In 1837 the young scientist Louis Agassiz, who had learnt from them, announced that ice had once covered much of Europe. The botanist Karl Schimper gave it the name 'ice age' that same year. In India in 1856, William and Henry Blanford and William Theobald saw that a boulder bed at Talchir in Odisha had been left by ice far older still. The flood idea failed because water rounds and sorts stones, and cannot carve long straight scratches into hard rock or lift boulders over hills. What caused the ice remained unknown for another hundred years.",
+  "story": "Two hundred years ago, scholars in Europe were puzzled by huge boulders that sat far from any rock of their kind. Most held that a great flood had carried them. That fitted what people knew, because floods move stones. People who lived among glaciers saw it differently. In 1815, Jean-Pierre Perraudin, a hunter and carpenter in the Swiss Alps, spoke to the engineer Jean de Charpentier. He said the scratched rocks down his valley showed the glacier had once reached there. Charpentier thought the idea too wild. The engineer Ignace Venetz believed Perraudin and gathered proof. By the 1830s Charpentier was convinced. In 1837 the young scientist Louis Agassiz, who had learnt from them, announced that ice had once covered much of Europe. The botanist Karl Schimper gave it the name 'ice age' that same year. In India in 1856, William and Henry Blanford and William Theobald saw that a boulder bed at Talchir in Odisha was left by ice. That ice was far older still. The flood idea failed because water rounds and sorts stones, and cannot carve long straight scratches into hard rock or lift boulders over hills. What caused the ice remained unknown for another hundred years.",
   "who": "Jean-Pierre Perraudin, Ignace Venetz, Jean de Charpentier, Louis Agassiz, Karl Schimper, William Blanford, Henry Blanford, William Theobald",
   "when": "1815 to 1856",
   "wrong_idea": "Scholars believed a great flood had rolled the boulders into place. It was believable because floods do move rocks and nobody had seen an ice sheet. It was shown wrong by marks that only moving ice makes, first pointed out by people who lived beside glaciers."
@@ -619,14 +624,14 @@
   "deep_truth": {
    "truth": "In the Tumbler Ice Core, the pepper in the lowest layer was the same pepper that went in on the first evening. It was not a note about that evening. It was a piece of that evening, still there under every later layer. The air in deep Antarctic ice is the real air of 800,000 years ago. So part of the past has not gone anywhere, and people can hold it in their hands.",
    "habit": "We say that the past is 'gone' and lives on only in memory, in stories or in writing. That habit makes the present look cut off from what came before. The ice shows the past still present as a thing, lying under today and holding today up.",
-   "evidence": "When the reader took the tumbler core apart from the bottom, each marker should have been found exactly where the maker's secret diary said it was put, days earlier, with nothing replaced. The bottom layer was the oldest and every later layer rested on it."
+   "evidence": "The reader took the tumbler core apart from the bottom. Each marker should have been found exactly where the maker's secret diary said it was put, days earlier, with nothing replaced. The bottom layer was the oldest and every later layer rested on it."
   },
   "three": {
    "who_am_i": "Your ancestors lived through at least two full cold times and walked on shores that are now under the sea. The water in your body has been snow on an ice sheet and has been deep ocean, many times over. You are made of material that has been through every cycle in this lesson.",
    "what_is_life": "Forests moved as the ice came and went, a little further with each generation of seeds. Living beings did not only suffer the cycles. Tiny sea beings wrote the record in their shells, and living beings took carbon dioxide from the air and gave it back. Life is one of the things that keeps the Earth's rhythm.",
    "what_is_this_world": "The pull of Jupiter and Saturn shapes the Earth's path. The path shapes the summer sunlight. The sunlight decides the ice, the ice decides the sea level, and the sea level decides where the shore of India lies. No part of this chain is 'the Earth's climate' by itself."
   },
-  "thread": "This lesson joined things that seem to have nothing to do with each other: a distant planet, a speck of dust in ice, a tiny shell in mud, a festival date in January. Each one was needed to explain the others. It also showed that deep time is not somewhere else. It is under your feet, in layers, and each layer is made of the same water and air that are moving about today. Consciousness is the ground from which the planets, the ice and the reader of the ice all arise, and the long cycles are one way that ground moves. Many scientists would say the cycles are gravity and chemistry and nothing more, and their view is given below.",
+  "thread": "This lesson joined things that seem to have nothing to do with each other. They were a distant planet, a speck of dust in ice, a tiny shell in mud and a festival date in January. Each one was needed to explain the others. It also showed that deep time is not somewhere else. It is under your feet, in layers, and each layer is made of the same water and air that are moving about today. Consciousness is the ground from which the planets, the ice and the reader of the ice all arise. The long cycles are one way that ground moves. Many scientists would say the cycles are gravity and chemistry and nothing more, and their view is given below.",
   "teachings": [
    {
     "source": "Rig Veda, book 1, hymn 164, the hymn of the seer Dirghatamas",
@@ -656,13 +661,13 @@
   ],
   "other_view": {
    "who": "Many geologists and physicists, and the Charvaka thinkers of ancient India",
-   "view": "The cycles are the working of gravity, sunlight and chemistry on matter. They have no direction, no purpose and no awareness behind them. On this view, finding ourselves in the cycles is a comfort people add, and the honest lesson of deep time is how small and brief we are."
+   "view": "The cycles are the working of gravity, sunlight and chemistry on matter. They have no direction, no purpose and no awareness behind them. On this view, finding ourselves in the cycles is a comfort people add. The honest lesson of deep time is how small and brief we are."
   },
   "practice": {
    "title": "Listening to a layer",
    "mins": 3,
    "say": "Drop one ice cube into a steel tumbler of water. Hold the tumbler close to your ear and close your eyes. Listen for the small cracks and pops as the ice melts and its bubbles open. Each pop is air that was shut in when the cube froze, joining the air of the room. Breathe in slowly through your nose. Then sit still for one minute and think of the ground under this building. Think of the layers under the floor: soil, older soil, rock, older rock. You are sitting on top of all of that time.",
-   "kid": "Put an ice cube in a tumbler of water and hold it near your ear. Close your eyes and listen to the pops. That is shut-in air joining the room's air. Breathe in slowly. Then sit still and think of all the layers under the floor, each older than the one above."
+   "kid": "Put an ice cube in a tumbler of water. Hold it near your ear. Close your eyes and listen to the pops. That is shut-in air joining the room's air. Breathe in slowly. Then sit still. Think of all the layers under the floor, each older than the one above."
   },
   "ask": [
    "The lowest layer in your tumbler was the oldest, and everything else rested on it. What in your own life is a lowest layer that everything else rests on?",
@@ -690,7 +695,7 @@
   },
   {
    "q": "Can stories passed down by word of mouth remember events from 7,000 years ago or more?",
-   "why_open": "Some coastal stories match old shorelines closely. But there is no way to test how long an unwritten memory can last, and a story can match the land by chance or by later retelling."
+   "why_open": "Some coastal stories match old shorelines closely. But there is no way to test how long an unwritten memory can last. A story can also match the land by chance or by later retelling."
   }
  ],
  "sources": {
@@ -752,7 +757,2361 @@
    "Scandinavia rising close to 1 centimetre a year."
   ],
   "flashcard_words": [
-   "ice sheet", "glacier", "ice age", "glacial", "interglacial", "Holocene", "Last Glacial Maximum", "sea level", "erratic", "moraine", "U-shaped valley", "cycle", "axis", "tilt", "precession", "orbit", "eccentricity", "Milankovitch cycles", "latitude", "monsoon", "sediment core", "foraminifera", "ice core", "bubble", "atom", "molecule", "heavy water", "carbon dioxide", "parts per million", "volcanic ash", "proxy", "stalagmite", "tree ring", "pollen", "continent", "Snowball Earth", "mammoth", "farming", "projection", "methane", "Younger Dryas", "geologist"
+   "ice sheet",
+   "glacier",
+   "ice age",
+   "glacial",
+   "interglacial",
+   "Holocene",
+   "Last Glacial Maximum",
+   "sea level",
+   "erratic",
+   "moraine",
+   "U-shaped valley",
+   "cycle",
+   "axis",
+   "tilt",
+   "precession",
+   "orbit",
+   "eccentricity",
+   "Milankovitch cycles",
+   "latitude",
+   "monsoon",
+   "sediment core",
+   "foraminifera",
+   "ice core",
+   "bubble",
+   "atom",
+   "molecule",
+   "heavy water",
+   "carbon dioxide",
+   "parts per million",
+   "volcanic ash",
+   "proxy",
+   "stalagmite",
+   "tree ring",
+   "pollen",
+   "continent",
+   "Snowball Earth",
+   "mammoth",
+   "farming",
+   "projection",
+   "methane",
+   "Younger Dryas",
+   "geologist"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Ice sheet",
+   "meaning": "A huge mass of ice on land, larger than 50,000 square kilometres. Today only Antarctica and Greenland have them.",
+   "example": "Twenty thousand years ago an ice sheet lay over almost all of Canada.",
+   "art": "A white dome of ice with the sea at its edge."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A body of ice on land that flows slowly downhill under its own weight.",
+   "example": "Himalayan glaciers feed rivers such as the Ganga and the Indus.",
+   "art": "A grey-white river of ice in a mountain valley."
+  },
+  {
+   "term": "Ice age",
+   "meaning": "A long time when the Earth has ice sheets at its poles.",
+   "example": "Antarctica and Greenland have ice sheets today, so a geologist says we are still in an ice age.",
+   "art": "A globe with white caps at both poles."
+  },
+  {
+   "term": "Glacial",
+   "meaning": "A cold time inside an ice age, when the ice sheets spread wide.",
+   "example": "About 20,000 years ago, the Earth was near the height of a glacial.",
+   "art": "A globe with large white patches over the north."
+  },
+  {
+   "term": "Interglacial",
+   "meaning": "A milder time between two glacials, when the ice sheets shrink.",
+   "example": "We live in an interglacial. It has lasted about 11,700 years so far.",
+   "art": "A green globe with small ice caps."
+  },
+  {
+   "term": "Holocene",
+   "meaning": "The name for the mild span of the last 11,700 years.",
+   "example": "Every farm, every city and all writing began in the Holocene.",
+   "art": "A timeline strip with the last small piece coloured green."
+  },
+  {
+   "term": "Last Glacial Maximum",
+   "meaning": "The coldest part of the last glacial, about 20,000 years ago, when the ice was at its widest.",
+   "example": "Then the sea stood about 120 metres lower than today.",
+   "art": "A map of the world with ice sheets at their widest."
+  },
+  {
+   "term": "Sea level",
+   "meaning": "The average height of the sea's surface.",
+   "example": "At the Last Glacial Maximum sea level was about 120 metres lower than today.",
+   "art": "A tide gauge post in the sea with two marks."
+  },
+  {
+   "term": "Erratic",
+   "meaning": "A boulder that a glacier carried far from the rock it came from.",
+   "example": "A giant boulder of granite sitting alone on a plain of limestone is an erratic.",
+   "art": "A huge boulder on grass with no similar rock nearby."
+  },
+  {
+   "term": "Moraine",
+   "meaning": "A ridge of mixed stones and mud that a glacier dropped at its edge.",
+   "example": "Long ridges of boulders in Himalayan valleys mark where a glacier's end once stood.",
+   "art": "A curved ridge of stones in front of a glacier."
+  },
+  {
+   "term": "U-shaped valley",
+   "meaning": "A valley with wide, smooth walls ground out by a glacier.",
+   "example": "Many valleys in Ladakh and Sikkim have this shape. A river valley is a V.",
+   "art": "A U shape and a V shape side by side."
+  },
+  {
+   "term": "Cycle",
+   "meaning": "A change that comes round again and again.",
+   "example": "The year is a cycle. So is the rise and fall of the tide. Cycles help us count time, though science has no final definition of time.",
+   "art": "A circle of arrows."
+  },
+  {
+   "term": "Axis",
+   "meaning": "The imagined line through the North and South Poles that the Earth spins round.",
+   "example": "A spinning top turns on its axis.",
+   "art": "A tilted line through a globe."
+  },
+  {
+   "term": "Tilt",
+   "meaning": "The angle by which the Earth's axis leans away from upright. Today it is 23.4 degrees.",
+   "example": "The tilt is why we have summer and winter.",
+   "art": "A globe leaning to one side."
+  },
+  {
+   "term": "Precession",
+   "meaning": "The slow circling of the direction in which a spinning thing's axis points.",
+   "example": "The Earth's axis completes one circle in about 26,000 years, as a slowing top's end draws a circle.",
+   "art": "A top whose upper end draws a small circle."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path of one body round another in space.",
+   "example": "The Earth's orbit round the Sun takes one year.",
+   "art": "A planet on an oval path round the Sun."
+  },
+  {
+   "term": "Eccentricity",
+   "meaning": "How far an orbit is from a perfect circle.",
+   "example": "The Earth's orbit has a small eccentricity today, so it is nearly a circle.",
+   "art": "A circle and a stretched oval side by side."
+  },
+  {
+   "term": "Milankovitch cycles",
+   "meaning": "The three slow changes in the Earth's tilt, wobble and orbit, which set the timing of the glacial cycles.",
+   "example": "They repeat about every 41,000, 26,000 and 100,000 years.",
+   "art": "Three wavy lines of different lengths."
+  },
+  {
+   "term": "Latitude",
+   "meaning": "How far north or south of the Equator a place is, in degrees.",
+   "example": "Chennai is at about 13 degrees north. Milankovitch worked out sunlight at 65 degrees north.",
+   "art": "A globe with lines of latitude."
+  },
+  {
+   "term": "Monsoon",
+   "meaning": "The winds and rains that come to India from the sea in summer.",
+   "example": "The wobble of the Earth makes the monsoon stronger or weaker over thousands of years.",
+   "art": "Dark clouds over a green field."
+  },
+  {
+   "term": "Sediment core",
+   "meaning": "A long rod of mud drilled from the sea floor, with layers laid down one on another.",
+   "example": "Shells in a sediment core record how much ice there was on land.",
+   "art": "A tall rod of layered mud next to a ship."
+  },
+  {
+   "term": "Foraminifera",
+   "meaning": "Tiny sea beings who build shells. Their shells sink into the mud when they die.",
+   "example": "Each shell is about the size of a grain of sand.",
+   "art": "A microscope view of tiny spiral shells."
+  },
+  {
+   "term": "Ice core",
+   "meaning": "A rod of ice, about 10 centimetres wide, drilled from top to bottom of an ice sheet.",
+   "example": "The deepest Antarctic core holds ice that fell as snow about 800,000 years ago.",
+   "art": "A silver tube with a rod of cloudy ice."
+  },
+  {
+   "term": "Bubble",
+   "meaning": "A small pocket of air shut inside ice or water.",
+   "example": "The tiny bubbles in an ice core hold the old air itself.",
+   "art": "An ice cube with small white bubbles."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building piece of matter. Everything is made of atoms.",
+   "example": "A water molecule is made of two hydrogen atoms and one oxygen atom.",
+   "art": "Three small coloured balls."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "Water, carbon dioxide and methane are all molecules.",
+   "art": "A bent three-ball water molecule."
+  },
+  {
+   "term": "Heavy water",
+   "meaning": "Water whose molecules hold a slightly heavier kind of hydrogen or oxygen atom. It is rare and not harmful.",
+   "example": "The share of heavy water in old snow tells the temperature when the snow fell.",
+   "art": "Two beakers with a few darker dots in one."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas made of one carbon atom and two oxygen atoms. It slows the escape of heat from the Earth.",
+   "example": "In ice core bubbles it was about 180 parts per million in cold times and about 280 in mild times.",
+   "art": "A three-ball model with grey in the middle."
+  },
+  {
+   "term": "Parts per million",
+   "meaning": "A way to say how small a part is. Written ppm, it counts how many in every million.",
+   "example": "280 parts per million means 280 of every million molecules of air are carbon dioxide.",
+   "art": "A big square of dots with a few coloured."
+  },
+  {
+   "term": "Volcanic ash",
+   "meaning": "Tiny grains of rock thrown into the air by a volcano.",
+   "example": "A thick layer of ash from the Toba volcano can be seen at Jwalapuram in Andhra Pradesh.",
+   "art": "A volcano with a grey cloud and a layer of ash in the ground."
+  },
+  {
+   "term": "Proxy",
+   "meaning": "Something in nature that kept a record of the climate in its own layers, such as ice, mud, a stalagmite or a tree ring.",
+   "example": "A stalagmite is a proxy for how much monsoon rain fell.",
+   "art": "A tree stump with rings and an arrow labelled 'wet year'."
+  },
+  {
+   "term": "Stalagmite",
+   "meaning": "A rock spike that grows up from a cave floor as mineral water drips on it.",
+   "example": "The layers of a stalagmite near Cherrapunji record the strength of the monsoon.",
+   "art": "A cave with a spike growing up from the floor."
+  },
+  {
+   "term": "Tree ring",
+   "meaning": "The ring of new wood a tree adds each year. It is wide in a good year and narrow in a hard one.",
+   "example": "Teak trees in Kerala have clear yearly rings.",
+   "art": "A cut stump with rings and a ruler."
+  },
+  {
+   "term": "Pollen",
+   "meaning": "The tiny grains that flowers make. Each kind of plant makes grains of a different shape.",
+   "example": "Pollen in old mud shows which plants grew nearby thousands of years ago.",
+   "art": "A microscope view of spiky and smooth grains."
+  },
+  {
+   "term": "Continent",
+   "meaning": "One of the great land masses of the Earth, such as Asia, Africa or Antarctica.",
+   "example": "India was once joined to Africa, Antarctica and Australia in one great southern land.",
+   "art": "A map of the continents."
+  },
+  {
+   "term": "Snowball Earth",
+   "meaning": "The idea that more than 600 million years ago the whole Earth, sea included, froze over.",
+   "example": "Scientists still argue how complete the ice was.",
+   "art": "A white globe."
+  },
+  {
+   "term": "Mammoth",
+   "meaning": "A large, hairy relative of the elephant who lived in cold lands during the glacial times.",
+   "example": "Mammoths lived on cold grasslands in the north.",
+   "art": "A big hairy mammoth in a snowy field."
+  },
+  {
+   "term": "Farming",
+   "meaning": "Growing plants and keeping animals for food in one place.",
+   "example": "At Mehrgarh, people were growing barley and wheat about 9,000 years ago.",
+   "art": "A field of barley with a mud house."
+  },
+  {
+   "term": "Projection",
+   "meaning": "A careful estimate of what will happen in the future, worked out from what is known today.",
+   "example": "Scientists project when the next glacial might begin.",
+   "art": "A graph line going forward as a dotted line."
+  },
+  {
+   "term": "Methane",
+   "meaning": "A gas made of one carbon atom and four hydrogen atoms. It is a greenhouse gas.",
+   "example": "Methane bubbles are found in ice cores and rise from rice fields.",
+   "art": "A rice field with small bubbles."
+  },
+  {
+   "term": "Younger Dryas",
+   "meaning": "A cold snap about 12,900 to 11,700 years ago, when the North Atlantic returned to near-glacial cold for about 1,200 years.",
+   "example": "Greenland ice cores show it began and ended within a few decades.",
+   "art": "A graph with a sharp dip."
+  },
+  {
+   "term": "Geologist",
+   "meaning": "A scientist who studies rocks, soil and the history of the Earth.",
+   "example": "The Blanford brothers and William Theobald were geologists who found the old ice in Odisha.",
+   "art": "A person with a hammer by a rock face."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The time when the Moon hides the Sun, or the Earth's shadow falls on the Moon.",
+   "example": "Old records of eclipses let astronomers check how the Earth's spin and tilt have changed.",
+   "art": "The Moon passing in front of the Sun."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "Fossils of ostriches and hippopotamuses show which beings lived where in the past.",
+   "art": "A leaf print pressed in a stone."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other. It holds the planets in their orbits.",
+   "example": "Jupiter's gravity slowly changes the shape of the Earth's orbit. Science can say what gravity does but has no final answer to why.",
+   "art": "Two spheres with arrows pulling them together."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Put It in Time: a timeline game of 20 events from the ice ages",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. Alone, try to place all your cards with no more than 6 mistakes.",
+   "context": "In this card game, you place events along a timeline from the oldest to the newest, without seeing their dates. It shows how long ago things happened and how very recent the history of people is.",
+   "setup": [
+    {
+     "art": "A table with one card face up in the middle and each player holding four cards with the date side hidden.",
+     "caption": "1. Shuffle the 20 cards. Put one in the middle. Deal four to each player. Hold them so that you see the event side only."
+    },
+    {
+     "art": "A row of cards from the oldest on the left to the newest on the right, with a gap where a new card is being placed.",
+     "caption": "2. Take turns placing a card in the row, from the oldest on the left to the newest on the right."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "20 event cards (front: the event, back: how long ago)",
+     "items": [
+      {
+       "f": "The whole Earth may have frozen over in 'Snowball Earth'.",
+       "b": "More than 600 million years ago"
+      },
+      {
+       "f": "Ice covers parts of the great southern land that includes India, and leaves the Talchir boulder bed in Odisha.",
+       "b": "About 300 million years ago"
+      },
+      {
+       "f": "Relatives of alligators live on islands in the Arctic.",
+       "b": "About 50 million years ago"
+      },
+      {
+       "f": "Antarctica gets its great ice sheet.",
+       "b": "About 34 million years ago"
+      },
+      {
+       "f": "Big ice sheets begin to grow in the north.",
+       "b": "About 2.6 million years ago"
+      },
+      {
+       "f": "The ice's rhythm changes from 41,000 years to about 100,000 years.",
+       "b": "About 1 million years ago"
+      },
+      {
+       "f": "The deepest snow in an Antarctic ice core fell.",
+       "b": "About 800,000 years ago"
+      },
+      {
+       "f": "Our own kind of human, Homo sapiens, first lives on the Earth.",
+       "b": "About 300,000 years ago"
+      },
+      {
+       "f": "Hippopotamuses live in the rivers of England in a mild spell.",
+       "b": "About 125,000 years ago"
+      },
+      {
+       "f": "The Toba volcano in Sumatra erupts, and its ash falls on India.",
+       "b": "About 74,000 years ago"
+      },
+      {
+       "f": "The Last Glacial Maximum: ice sheets at their widest and the sea 120 metres lower.",
+       "b": "About 20,000 years ago"
+      },
+      {
+       "f": "The Younger Dryas cold snap begins.",
+       "b": "About 12,900 years ago"
+      },
+      {
+       "f": "The Holocene, our mild spell, begins.",
+       "b": "About 11,700 years ago"
+      },
+      {
+       "f": "People grow barley and wheat at Mehrgarh in Balochistan.",
+       "b": "About 9,000 years ago"
+      },
+      {
+       "f": "The sea stops rising after the ice sheets melt.",
+       "b": "About 7,000 years ago"
+      },
+      {
+       "f": "The wet Sahara turns back into desert.",
+       "b": "About 5,000 years ago"
+      },
+      {
+       "f": "A long dry spell begins, and the Meghalayan Age is named after it.",
+       "b": "About 4,200 years ago"
+      },
+      {
+       "f": "Hipparchus finds that the stars' positions have drifted.",
+       "b": "About 2,150 years ago"
+      },
+      {
+       "f": "Milutin Milankovitch publishes his full work on the sunlight and the ice.",
+       "b": "In 1941, about 85 years ago"
+      },
+      {
+       "f": "Hays, Imbrie and Shackleton report the rhythms in sea-floor mud.",
+       "b": "In 1976, about 50 years ago"
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 20 cards. Turn one card over and put it in the middle with its date side up. This starts the timeline. Deal 4 cards to each player. Players look at the event side only.",
+    "The timeline runs from the oldest on the left to the newest on the right.",
+    "On your turn, choose one card from your hand. Say where you think it fits in the timeline: before the first card, after the last card, or between two cards.",
+    "Place the card there and turn it over to show the date. Check the whole row. Every card must be in order, oldest on the left.",
+    "If it is in the right place, it stays in the row. If not, move it to the 'tricky pile' beside the table. Then take a new card from the draw pile into your hand, if there is one.",
+    "Cards on the tricky pile are never used again in this game. Read them aloud with the date, and talk about why they were hard.",
+    "The first player to place every card in their hand wins. If the draw pile is empty, play on with the cards in hand. The game always ends, because each turn uses up one card.",
+    "With 2 players each has 4 cards. With 3 or 4 players each has 4 cards too. There are enough cards for 4 players: 4 hands of 4, one in the middle and 3 in the draw pile.",
+    "Alone: place four cards, drawing a new card to your hand after every card you play, until the draw pile is empty. Try to make no more than 6 mistakes."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 20 cards. Shuffle them. Put one in the middle, date side up. Deal four to each player, with the date side hidden. Read the rules together.",
+     "say": "This is a timeline game. The oldest events go on the left. Which events in the deck do you think are oldest?",
+     "kid": "Cut out the cards. Shuffle. Put one in the middle. Take four each.",
+     "adult": false,
+     "parent": "Cutting is for a grown-up if the child is under 8. The dates are on the back and must stay hidden from the player who holds the card."
+    },
+    {
+     "id": "g1s2",
+     "mins": 14,
+     "do": "Take turns. Choose a card, say where you think it goes, place it and turn it over. If it is in the right place, it stays. If not, it goes to the tricky pile. Play until someone has placed all their cards.",
+     "say": "Where does this card belong? Is it older or newer than the one next to it? Why do you think so?",
+     "kid": "Take turns. Choose a card. Say where it goes. Turn it over.",
+     "adult": false,
+     "parent": "Talk about every card, right or wrong. Some of the dates are far apart, and some are close.",
+     "ask": [
+      {
+       "q": "Which two events in the row are the closest in time?",
+       "good": [
+        "Answers will vary with the cards placed. A good answer reads the dates and compares them."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Read the tricky pile aloud. Count how many of the 20 events happened after the Holocene began. Say what that tells us about how long people have kept records.",
+     "say": "How many of the 20 events are in the last 12,000 years? What does that say about how long our history is?",
+     "kid": "Read the tricky pile. Count the events in the last 12,000 years.",
+     "adult": false,
+     "parent": "Eight of the twenty events fall in the last 12,000 years. If the timeline were a 600 million year strip one metre long, those 12,000 years would be a line 0.02 millimetres wide.",
+     "think": "If the whole timeline were one metre long, how much of it would the last 12,000 years take?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Tumbler Ice Core: five secret years, read on day 4",
+   "mins": 60,
+   "days": 4,
+   "question": "Can you read five hidden 'years' from a core of frozen layers, using only the thickness of each layer and the dust frozen in it?",
+   "predict": "Before you slide the core out, guess what you will be able to tell about each year and what you will not. Say why you think so.",
+   "fair_test": "The maker builds five layers in one clear plastic tumbler. Each layer is poured from fridge-cold water onto ice that is already hard. A snowy year is a layer 2 centimetres deep and a dry year is 1 centimetre deep. Every layer starts with a line of mustard seeds. A windy dry year gets a pinch of tea leaves, a volcano year gets a pinch of pepper powder, and a plain year gets nothing. The reader has not seen the diary. The reader measures each layer with the same ruler and compares the answers with the diary afterwards.",
+   "results_table": [
+    "Layer (1 is the oldest, at the bottom)",
+    "Thickness of the ice (centimetres)",
+    "Dust or flecks seen",
+    "My reading of the year",
+    "The diary says"
+   ],
+   "materials": [
+    {
+     "item": "a tall clear plastic tumbler, at least 12 centimetres tall and about 6 centimetres wide",
+     "qty": 1,
+     "buy": "b-tumbler"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "black or dark mustard seeds, about 50 in all",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of tea leaves, from a tea packet",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of black pepper powder",
+     "qty": 1
+    },
+    {
+     "item": "fridge-cold drinking water in a jug",
+     "qty": 1
+    },
+    {
+     "item": "a steel tablespoon",
+     "qty": 1
+    },
+    {
+     "item": "a freezer shelf with room for the tumbler",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the secret diary and the results",
+     "qty": 1
+    }
+   ],
+   "safety": "Pepper powder and tea leaves are for sprinkling only. Do not sniff the pepper. Keep seeds away from children under 5, who might put them in the mouth.",
+   "record": "The maker writes the secret diary before day 1 and keeps it hidden. The reader fills in the table on day 4 and then writes what I think, what I saw and why.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 12,
+     "what": "Evening: the maker writes the secret diary, lays the first seed line and pours layer 1. Freeze overnight."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Morning: layer 2. Evening: layer 3. Freeze each one until hard."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Morning: layer 4. Evening: layer 5. Freeze overnight."
+    },
+    {
+     "day": 4,
+     "mins": 28,
+     "what": "Morning: the reader predicts, slides out the core, measures, decodes, then compares with the diary."
+    }
+   ],
+   "context": "In this experiment one person builds a core of five frozen layers over three days and another person reads the years from it. You find out how scientists read the past from layers that nobody wrote down.",
+   "setup": [
+    {
+     "art": "A clear plastic tumbler with a ruler beside it, a line of mustard seeds at the bottom and a first layer of water 2 centimetres deep.",
+     "caption": "1. Lay a line of mustard seeds at the bottom. Pour layer 1 down the back of a spoon until it is as deep as the diary says."
+    },
+    {
+     "art": "The tumbler in a freezer on a shelf with a label saying the day and the time.",
+     "caption": "2. Freeze the tumbler. Write the day and the time on a label."
+    },
+    {
+     "art": "A finished core with five layers, each topped with a line of mustard seeds, some with brown flecks or black specks.",
+     "caption": "3. Add a new layer each morning and evening. Each layer starts with a new line of seeds."
+    },
+    {
+     "art": "A hand sliding a solid core out of a tumbler, with a ruler laid along it and a table to fill in.",
+     "caption": "4. On day 4, slide the core out. Measure each layer from seed line to seed line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 12,
+     "do": "The maker chooses five years in secret and writes them in a diary, oldest first. Example: snowy with pepper, dry with tea, snowy, dry, dry with tea. Then lay a line of ten mustard seeds on the tumbler floor. Pour layer 1 gently down the back of a spoon until the water is as deep as the diary says. If the year has dust, sprinkle it on the water. Freeze it overnight.",
+     "say": "I will write five secret years. A snowy year is a layer 2 centimetres deep. A dry year is 1 centimetre deep. Tea leaves mean a windy year. Pepper means a volcano year.",
+     "kid": "Maker: write five secret years. Lay mustard seeds in the tumbler. Pour layer 1 and freeze it.",
+     "adult": false,
+     "parent": "A tumbler 6 centimetres wide needs about 28 millilitres of water for each centimetre of depth, so 57 for a snowy year. Measure the real depth with a ruler. Layers must not be deeper in total than about 9 centimetres, so the ice has room to swell. Use a tumbler that is wider at the top, never glass.",
+     "ask": [
+      {
+       "q": "Why should each layer start with a line of seeds?",
+       "good": [
+        "So that the layers can be told apart after they freeze.",
+        "A good answer says the line marks where one year ends and the next begins."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s2",
+     "mins": 5,
+     "do": "Next morning, check that layer 1 is hard by tapping it with a spoon. Add a line of ten seeds on the ice. For a year with tea or pepper, sprinkle a pinch on the new water. Then pour layer 2 down the back of a spoon, from fridge-cold water, to the depth in the diary. Freeze it again.",
+     "say": "The new water must be cold, or the layer under it will melt. Why does that matter?",
+     "kid": "Maker: check the ice is hard. Add seeds. Pour layer 2. Freeze.",
+     "adult": false,
+     "parent": "Pouring on the back of a spoon stops the water from cutting into the ice. If the layer is not hard, wait until it is. Each layer needs about 8 to 10 hours.",
+     "wait": "Leave the tumbler in the freezer all day"
+    },
+    {
+     "id": "e1s3",
+     "mins": 5,
+     "do": "In the evening, check that layer 2 is hard. Add seeds, add the dust the diary says, and pour layer 3. Freeze overnight.",
+     "say": "Layer 3 goes on top of layer 2. Which layer is older, the one at the bottom or the one at the top?",
+     "kid": "Maker: seeds, dust, layer 3. Freeze.",
+     "adult": false,
+     "wait": "Leave the tumbler overnight"
+    },
+    {
+     "id": "e1s4",
+     "mins": 5,
+     "do": "On day 3 morning, add layer 4 in the same way. Check first that the ice is hard.",
+     "say": "Look at the layers so far through the side of the tumbler. Can you see the seed lines? Do not tell the reader what they mean.",
+     "kid": "Maker: check, seeds, dust, layer 4. Freeze.",
+     "adult": false,
+     "wait": "Leave the tumbler all day"
+    },
+    {
+     "id": "e1s5",
+     "mins": 5,
+     "do": "On day 3 evening, add layer 5, the newest year. Freeze it overnight. The core is now ready, with the oldest year at the bottom and the newest year at the top.",
+     "say": "That is five years in one tumbler. Tomorrow someone who did not see the diary will try to read them.",
+     "kid": "Maker: add layer 5. Freeze overnight.",
+     "adult": false,
+     "wait": "Leave the tumbler overnight"
+    },
+    {
+     "id": "e1s6",
+     "mins": 4,
+     "do": "On day 4 morning, bring the tumbler to the reader. Give the reader the key: 2 centimetres means snowy, 1 centimetre means dry, tea means windy, pepper means volcano, neither means plain. Ask the reader to guess what will be easy to read and what will be hard.",
+     "say": "Before you slide it out, tell me what you think you will be able to read, and what you will not. Why do you think so?",
+     "kid": "Reader: guess what you can read and what you cannot. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. The reader has not seen the diary, so the maker should keep it out of sight."
+    },
+    {
+     "id": "e1s7",
+     "mins": 10,
+     "do": "Run cool tap water over the outside of the tumbler for about 20 seconds. Slide the core out onto a plate. Lay the ruler along it. Find the seed lines. Measure the ice between each pair of lines, from the bottom up, and write the numbers.",
+     "say": "Start from the bottom, the oldest layer. Measure between the seed lines. How thick is each layer? What is frozen inside it?",
+     "kid": "Reader: slide out the core. Measure each layer from seed line to seed line.",
+     "adult": false,
+     "parent": "If the core will not slide out, read it through the side of the tumbler. Ice swells a little, so layers measure about 9 per cent more than the water did. A snowy layer reads about 2 centimetres and a dry layer about 1 centimetre. Measure to the nearest half-centimetre."
+    },
+    {
+     "id": "e1s8",
+     "mins": 8,
+     "do": "Ask the reader to write the five years from oldest to newest, each with a reason. Example: Layer 2 is 1 centimetre thick. It has tea flecks. So it was a dry, windy year. Then the maker shows the diary and they compare.",
+     "say": "Which years did you read right? Which did you get wrong? Why?",
+     "kid": "Write the five years from oldest to newest. Give a reason for each. Then check the diary.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the bubbles in the ice come from?",
+       "good": [
+        "From air in the water, which was shut in when the water froze.",
+        "A good answer says the bubbles are air that was dissolved in the tap water and sealed in the ice, as in a real core."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s9",
+     "mins": 6,
+     "do": "Say what this test cannot show. Real layers get thinner as they sink and are squeezed, so deep layers cannot be counted one by one. Real cores are also dated by dust, ash and the heavy water in them. Then swap jobs: the reader becomes the maker for the next core.",
+     "say": "In a real core, the oldest layers are thin as a page. What would you do to read them?",
+     "kid": "Say what the tumbler core cannot show. Then swap jobs.",
+     "adult": false,
+     "parent": "Backup: if you have no freezer, or the layers will not freeze hard, use the dry core in a bottle activity. Tell the reader the key and ask for the same reading.",
+     "think": "What would a reader a million years from now make of your tumbler core, and what could they never know?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The dry core in a bottle: the same game with no freezer",
+   "mins": 30,
+   "days": 1,
+   "context": "In this activity the maker builds five layers from dry grains in one sitting, and the reader decodes them through the side of a clear bottle. It is the backup for the tumbler core and also a quick way to play again.",
+   "materials": [
+    {
+     "item": "a clear plastic bottle with a wide mouth, at least 15 centimetres tall",
+     "qty": 1,
+     "buy": "b-bottle"
+    },
+    {
+     "item": "rava, white and cream",
+     "qty": 1
+    },
+    {
+     "item": "atta, light brown",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of tea leaves",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of turmeric powder",
+     "qty": 1
+    },
+    {
+     "item": "a paper funnel made from a rolled sheet",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Maker builds the five-year core. Reader decodes it. Swap jobs."
+    }
+   ],
+   "record": "A table with five rows: the thickness, the dust, my reading of the year and the diary.",
+   "setup": [
+    {
+     "art": "A clear bottle on a table with a paper funnel in its mouth and bowls of rava and atta beside it.",
+     "caption": "1. Stand the bottle upright. Put the funnel in its mouth."
+    },
+    {
+     "art": "A side view of a bottle with five layers, alternating cream rava and brown atta, with a thin line of yellow turmeric in one and tea leaves in another.",
+     "caption": "2. Pour layers in turn. Use rava for odd years and atta for even years so the layers show."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "The maker writes a secret diary of five years, oldest first. A snowy year is a layer 2 centimetres deep. A dry year is 1 centimetre deep. A windy year gets a pinch of tea leaves on top. A volcano year gets a pinch of turmeric. Then pour layer 1 of rava through the funnel until it is as deep as the diary says.",
+     "say": "I will write five secret years, then build them from the bottom up. Which layer will be the oldest?",
+     "kid": "Maker: write the diary. Pour layer 1 of rava through the funnel.",
+     "adult": false
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Pour layers 2 to 5, alternating atta and rava so that each layer shows. Measure with the ruler held outside the bottle. Add the pinch of dust the diary says on the top of each layer. Do not shake the bottle.",
+     "say": "Why do we alternate the two colours?",
+     "kid": "Pour layers 2 to 5. Alternate atta and rava. Add the dust the diary says.",
+     "adult": false,
+     "parent": "Pour slowly, and keep the bottle upright. If the layers tilt, tap the bottle gently on a folded cloth until they flatten."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Give the reader the key and the bottle. The reader measures each layer through the side, writes the five years from oldest to newest, and gives a reason for each. Then check the diary.",
+     "say": "Start at the bottom. How thick is each layer? What is lying on top of it?",
+     "kid": "Reader: measure each layer. Write the five years. Give a reason for each.",
+     "adult": false,
+     "parent": "The key: 2 centimetres means snowy, 1 centimetre means dry, tea means windy, turmeric means volcano."
+    },
+    {
+     "id": "a1s4",
+     "mins": 6,
+     "do": "Talk about what went wrong or right. Say what is easier in this bottle than in a real core. Then swap jobs and play again.",
+     "say": "A real core has layers thin as paper deep down. How would that change the game?",
+     "kid": "Say what is easier in the bottle than in a real core. Swap jobs.",
+     "adult": false,
+     "think": "What would you add to the bottle to show a year of fire?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Ten winters and ten summers: when does a snow pile grow?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you do the sums for a snow pile on a mountain over ten years. You find the rule that a pile grows only when summers melt less than the winters bring.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Fill in three tables of ten years each and say which piles grow."
+    }
+   ],
+   "record": "Three tables of ten years each, with the depth of the pile at the end of each year.",
+   "setup": [
+    {
+     "art": "Three tables on a page, each with ten rows for years and columns for snow added, snow melted and pile depth.",
+     "caption": "1. Draw three tables with ten rows and three columns."
+    },
+    {
+     "art": "A mountain side with a snow pile marked at three depths and a ruler beside it.",
+     "caption": "2. Mark the starting pile as 0 centimetres."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Say the rule aloud. Each winter, 30 centimetres of snow fall on the pile. Each summer some melts. Table A: summers melt 30 centimetres. Table B: summers melt 28 centimetres. Table C: summers melt 25 centimetres. The pile starts at 0. Ask your child to guess which piles will be deeper after ten years, and why.",
+     "say": "Each winter brings 30 centimetres. Which summer melts the most? Which pile will be deepest after ten years? Why do you think so?",
+     "kid": "Each winter brings 30 centimetres. Guess which pile will be deepest after ten years.",
+     "adult": false
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Fill in the three tables for ten years. After each year, the new depth is the old depth, plus 30, minus the melt. The piles should end at 0, 20 and 50 centimetres.",
+     "say": "What is left over each year in each table? Does the leftover add up?",
+     "kid": "Fill in the tables. Each year: old depth, plus 30, minus the melt.",
+     "adult": false,
+     "parent": "Table A stays at 0. Table B grows 2 centimetres each year, so it ends at 20. Table C grows 5 centimetres each year, so it ends at 50."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Talk about the sums. A difference of 2 or 5 centimetres each summer sounds tiny. Ask what happens if it goes on for 10,000 years. Then ask how this connects to the Earth's slow wobbles.",
+     "say": "A summer that melts only a little less than the winter brings leaves a little snow. Why does that matter after thousands of years?",
+     "kid": "Say why a small leftover matters after a long time.",
+     "adult": false,
+     "parent": "At 30 centimetres left over, 10,000 years give 3 kilometres. At 5 centimetres left over, 10,000 years give 500 metres. The Earth's wobbles can make summers in the far north a little cooler for thousands of years.",
+     "think": "What would the table look like if the summers got cooler very slowly over 20 years?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The wobbling top: the tip of its axis draws a circle",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you watch a spinning top as it slows and see its axis draw a slow circle. The Earth's axis does the same in about 26,000 years.",
+   "materials": [
+    {
+     "item": "a spinning top with a string, a lattu",
+     "qty": 1,
+     "buy": "b-top"
+    },
+    {
+     "item": "a small paper flag stuck on a toothpick or a sticker",
+     "qty": 1
+    },
+    {
+     "item": "a smooth, flat floor or a large steel tray",
+     "qty": 1
+    },
+    {
+     "item": "a phone for filming (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Spin the top five times, watch the tip of its axis, and draw what you see."
+    }
+   ],
+   "record": "A drawing from above of the path of the top end of the axis, and one sentence saying which way the circle went.",
+   "setup": [
+    {
+     "art": "A spinning top on a smooth floor with a small flag stuck on its top end.",
+     "caption": "1. Stick a small paper flag or sticker on the top end of the top."
+    },
+    {
+     "art": "A view from above of the flag moving in a slow circle while the top spins.",
+     "caption": "2. Spin the top and watch the flag from above."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Spin the top on a flat, smooth floor or a large tray. Watch the top end of the axis, where the flag is. At first it stays nearly still. Ask your child to guess what it will do as the top slows.",
+     "say": "A top spins on its tip. What do you think the top end will do as the top slows down?",
+     "kid": "Spin the top. Watch the flag. Guess what it will do as the top slows.",
+     "adult": false,
+     "parent": "Keep the floor clear. A top that flies off can hit a shin."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Spin it five times. Each time, watch the flag as the top slows. The flag should start to draw a circle, a little at a time, before the top falls. Draw the path you saw from above.",
+     "say": "Does the flag move in a circle? Does the circle get larger as the top slows?",
+     "kid": "Spin the top five times. Draw the circle the flag makes.",
+     "adult": false,
+     "parent": "The top end of the axis circles round while the top spins. This slow circling is called precession. Expect a small circle that grows as the top slows. If the top is badly made, the circle may be uneven."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Say what is the same and what is different about the Earth. The Earth's axis also draws a circle, but a circle takes about 26,000 years. The pull of the Sun and the Moon on the Earth's bulging middle does what gravity does to the top.",
+     "say": "A top circles in a few seconds. The Earth takes about 26,000 years. What would you see from the ground if the Earth's axis circled?",
+     "kid": "Say what is the same and what is different about the Earth.",
+     "adult": false,
+     "parent": "Over the centuries, the star the Earth's axis points to changes. Today it points near Dhruva, also called Polaris.",
+     "think": "How could people notice something that takes 26,000 years?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Lower the sea: how India and Sri Lanka became one land",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you build a tray model of two lands on a shallow shelf, then take water out as the ice ages did. You see what appears when the sea drops.",
+   "materials": [
+    {
+     "item": "a shallow steel tray or a large plastic tub",
+     "qty": 1
+    },
+    {
+     "item": "modelling clay or stiff atta dough",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a cup and a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Build the lands, fill the tray, lower the sea in steps and draw each stage."
+    }
+   ],
+   "record": "Three drawings from above: the high sea, the middle sea and the low sea, and one sentence on what appeared.",
+   "setup": [
+    {
+     "art": "A tray with two clay mounds 4 centimetres tall joined by a low clay ridge 1 centimetre tall, seen from above.",
+     "caption": "1. Build two mounds 4 centimetres tall and join them with a ridge 1 centimetre tall."
+    },
+    {
+     "art": "The same tray filled with water to 3 centimetres, so that the mounds are islands and the ridge is hidden.",
+     "caption": "2. Fill the tray with water to 3 centimetres."
+    },
+    {
+     "art": "The tray after taking out water, with the ridge showing as a dry bridge between the two lands.",
+     "caption": "3. Take out water with a cup until the ridge shows."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 8,
+     "do": "Press the clay firmly to the tray bottom. Make two mounds 4 centimetres tall, one for India and one for Sri Lanka. Join them with a low ridge 1 centimetre tall. Draw the model from above.",
+     "say": "This ridge stands for the shallow sea floor between India and Sri Lanka. What will we see if the sea drops?",
+     "kid": "Build two tall mounds. Join them with a low ridge. Draw the model.",
+     "adult": false,
+     "parent": "Make sure the clay sticks to the tray so that water does not creep underneath. Atta dough works for 25 minutes but softens, so keep the tray still."
+    },
+    {
+     "id": "a4s2",
+     "mins": 5,
+     "do": "Pour water into the tray to a depth of 3 centimetres. The two mounds should be islands and the ridge should be hidden. Ask your child to guess what happens as water is taken out.",
+     "say": "The sea is high. The two lands look apart. What do you think we will see if we take water out, one cup at a time?",
+     "kid": "Fill the tray. Guess what you will see as water is taken out.",
+     "adult": false
+    },
+    {
+     "id": "a4s3",
+     "mins": 8,
+     "do": "Take out water, a cup at a time, into a bowl. Stop at 2 centimetres and draw the model. Then take out more and stop at 0.6 centimetres, and draw again. The ridge should appear as dry land between the two mounds.",
+     "say": "What do you see at 2 centimetres? What do you see at 0.6? Where did the water go?",
+     "kid": "Take out water. Draw the tray at 2 and at 0.6 centimetres.",
+     "adult": false,
+     "parent": "On the tray, 1 centimetre stands for 50 metres of real height. So taking out 2.4 centimetres of water stands for the 120 metres that the sea fell. The water in your bowl stands for the ice on land.",
+     "ask": [
+      {
+       "q": "Where did the sea go in the real ice age?",
+       "good": [
+        "It was locked up as ice on the land, in the great ice sheets.",
+        "A good answer says that the sea water became snow and ice on land."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a4s4",
+     "mins": 4,
+     "do": "Say what the model cannot show. The real shelf was much wider. The real sea fell more slowly. The real land sank under the weight of the ice. When the ice melted, the sea came back.",
+     "say": "Pour the water back in. What happens to the bridge? How long did it take in real life?",
+     "kid": "Pour the water back. Say what happens to the bridge.",
+     "adult": false,
+     "parent": "The real sea took about 10,000 years to come back, and stopped rising about 7,000 years ago.",
+     "think": "What other places would have been joined to each other when the sea was low?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The dust catchers: a record that nobody writes",
+   "days": 12,
+   "mins": 60,
+   "context": "In this project you leave white cards out for twelve days to catch dust, and compare each card with the weather. You see how dust can be a record of windy, dry or wet times, as in an ice core.",
+   "materials": [
+    {
+     "item": "4 pieces of white card, each 10 by 10 centimetres",
+     "qty": 4
+    },
+    {
+     "item": "clear sticky tape, one roll",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a window ledge or a balcony shelf under a cover",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass (optional)",
+     "qty": 1,
+     "buy": "b-magnifier"
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Stick a 5 centimetre strip of tape, sticky side up, on card 1. Put it on the ledge. Write the date."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Cover card 1 with clear tape. Put out card 2."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Cover card 2. Put out card 3."
+    },
+    {
+     "day": 10,
+     "mins": 10,
+     "what": "Cover card 3. Put out card 4."
+    },
+    {
+     "day": 12,
+     "mins": 20,
+     "what": "Cover card 4. Put the four cards side by side and compare them with the weather you wrote down."
+    }
+   ],
+   "record": "A table with the date and the weather words for each three days. Use words such as windy, still, dry, humid and rainy. Add the amount of dust: none, a little or a lot.",
+   "setup": [
+    {
+     "art": "A white card on a window ledge with a strip of clear tape stuck on it, sticky side up, under a small cover.",
+     "caption": "1. Stick a strip of clear tape, sticky side up, on a white card. Put it on a sheltered ledge."
+    },
+    {
+     "art": "Four cards in a row with notes under each: dates, weather words and a dust note.",
+     "caption": "2. Put the four finished cards in a row. Write the dates and the weather words under each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "On day 1, cut a 5 centimetre strip of clear tape. Stick it sticky side up on card 1. Put the card on a sheltered ledge where air can reach but rain cannot. Write the date. Ask your child to guess which three days will give the most dust, and why.",
+     "say": "A card in the open air will catch whatever the air carries. Which kind of weather do you think brings the most dust? Why do you think so?",
+     "kid": "Stick tape on a card, sticky side up. Put it on a ledge. Guess which weather brings the most dust.",
+     "adult": false,
+     "parent": "Place the card where the wind can reach it but the rain cannot. A shelf under an awning works. Do not place it where people brush against it."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Every three days, cover the finished card with a second piece of clear tape, so that the dust is sealed in. Write the date and the weather words on it. Put out the next card. On each of these days, write one or two weather words as well.",
+     "say": "What was the weather these three days? Which card would you expect to hold more dust?",
+     "kid": "Every three days, seal the card with tape. Write the dates. Put out a new card.",
+     "adult": false,
+     "wait": "Do this on days 4, 7 and 10"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 12, seal card 4. Put all four cards side by side. Look at each with a magnifying glass or your eyes. Say which has the most dust and which the least. Compare with the weather words.",
+     "say": "Which card has the most dust? What was the weather like? Does your guess fit what you see?",
+     "kid": "Put the four cards side by side. Which has the most dust? What was the weather?",
+     "adult": false,
+     "parent": "Dust amounts depend on where you live. If no pattern shows, say so. That is a result too. A real core shows its pattern over very many years, and so a short test may not.",
+     "think": "If your cards were buried under snow for a thousand years, what could a reader tell about your twelve days?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A core drill from a straw: lift out layers in the right order",
+   "mins": 40,
+   "context": "This is a design problem. Scientists take a core so that layers come out in the order they lie. You build a model of the layers from dough and try to lift a core out with a straw.",
+   "problem": "Take a core from a block of layered dough so that the layers come out whole, in the right order, and unmixed.",
+   "constraints": [
+    "Use only things from home. No electricity.",
+    "The core must show at least four layers, in the right order.",
+    "You may not cut the dough block open to look inside.",
+    "Try a core three times and count how many times the layers come out in order."
+   ],
+   "materials": [
+    {
+     "item": "stiff atta dough, split into three parts coloured plain, yellow with turmeric and pink with beetroot juice",
+     "qty": 1
+    },
+    {
+     "item": "a flat-bottomed container about 8 centimetres deep",
+     "qty": 1
+    },
+    {
+     "item": "wide clear drinking straws or a clean pen barrel",
+     "qty": 3,
+     "buy": "b-straw"
+    },
+    {
+     "item": "a skewer or a thin stick for pushing the core out",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "setup": [
+    {
+     "art": "A container with five layers of dough in plain, yellow and pink, each layer 1.5 centimetres deep.",
+     "caption": "1. Build five layers of dough in the container, alternating the colours."
+    },
+    {
+     "art": "A clear straw pushed straight down through all five layers, with a thumb over its top.",
+     "caption": "2. Push a straw straight down through all the layers."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Press the dough into the container in five layers, each about 1.5 centimetres deep. Alternate plain, yellow and pink. Write the order of the layers from the bottom up and hide it from the reader.",
+     "say": "In a real ice sheet, the layers are in a record. What is the order you will have to preserve?",
+     "kid": "Build five layers of dough, bottom to top. Write the order.",
+     "adult": false,
+     "parent": "Press each layer down firmly so that there are no gaps. Do not tell the reader the order."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Push a straw straight down to the bottom, with a gentle twist. Cover the top with your thumb. Lift the straw out slowly. Use the skewer to push the core out onto a plate.",
+     "say": "Did the layers come out in the same order they lay? How could you tell?",
+     "kid": "Push the straw straight down. Lift it out. Push the core out onto a plate.",
+     "adult": false,
+     "parent": "If the core slides out of the straw, press the straw into the bottom of the container before lifting, or twist it slowly."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try the core three times in different places. Count how many times the layers came out whole and in order. Change one thing about your method each time, such as the twist or the speed.",
+     "say": "What made a good core? What made a bad core?",
+     "kid": "Try three cores. Change one thing each time. Count the good ones.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would a real drill need that a straw does not have?",
+       "good": [
+        "Strength to cut hard ice, a way to lift a long rod and a way to keep it cold.",
+        "A good answer names something that keeps the layers in order."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 10,
+     "do": "Compare your best core with the order you wrote. Say how a scientist would store it so that nothing mixes. Then improve the method and try one last time.",
+     "say": "How would you carry a core of ice from the ice sheet to a lab without mixing the layers or melting it?",
+     "kid": "Compare the core with the order you wrote. Make one improvement and try again.",
+     "adult": false,
+     "parent": "Real cores are cut into short pieces, labelled with their depth, and kept cold in a cold room.",
+     "think": "What would you take a core of in your own place if you wanted to read its past?"
+    }
+   ],
+   "general": [
+    "Use a straw with a smooth, wide mouth, push it straight down, and twist gently as you lift.",
+    "Wet the straw a little so that the dough does not stick to it.",
+    "Cover the top with a thumb or a small piece of dough to hold the core in."
+   ],
+   "creative": [
+    "Cut a straw lengthways and wrap it back round the core so that you can open it and look, like a half-pipe.",
+    "Use a larger tube such as a clean pen barrel, and push the core out with a skewer.",
+    "Freeze the dough first so that the layers keep their edges, then take the core."
+   ],
+   "your_turn": "Invent the way you think best to take a core from layers and keep the layers in order. There is more than one good way, and yours may be one nobody has tried."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "The cold times and how to read them (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what the Earth was like 20,000 years ago and how ice sheets grow.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Ice covered Canada and northern Europe 20,000 years ago, but not India. What did India get?",
+     "opts": [
+      "A thick ice sheet from the sea",
+      "A stronger monsoon and no glaciers",
+      "Longer Himalayan glaciers and a weaker monsoon",
+      "No change at all"
+     ],
+     "a": 2,
+     "why": "India stayed ice-free but became cooler and drier. Glaciers in the Himalaya reached further, and the monsoon was weaker.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "At the peak of the last cold time, the sea stood about ____ metres lower than today.",
+     "a": [
+      "120"
+     ],
+     "why": "About 120 metres. The water was stored on land as ice.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "An ice sheet needs the coldest winters possible to grow.",
+     "a": false,
+     "why": "False. Winters in the north are already cold enough for snow. What matters is whether the summer melts all of it.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement is true in the scientist's meaning of the words?",
+     "opts": [
+      "We live in an interglacial inside an ice age",
+      "The ice age ended with the mammoths",
+      "There are no glaciers today",
+      "An interglacial has no ice anywhere"
+     ],
+     "a": 0,
+     "why": "Ice sheets still lie on Antarctica and Greenland, so the ice age goes on. We are in a milder spell inside it.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each fact into glacial or interglacial.",
+     "cats": [
+      "Glacial",
+      "Interglacial"
+     ],
+     "items": [
+      [
+       "Ice sheets spread wide over Canada",
+       "Glacial"
+      ],
+      [
+       "The sea stands about 120 metres lower",
+       "Glacial"
+      ],
+      [
+       "Hippopotamuses live in English rivers about 125,000 years ago",
+       "Interglacial"
+      ],
+      [
+       "All farms and cities so far",
+       "Interglacial"
+      ],
+      [
+       "The sea is high and ice sheets are small",
+       "Interglacial"
+      ]
+     ],
+     "a": "as given",
+     "why": "A glacial is a cold time of wide ice. An interglacial is a mild time of small ice.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each slow change to how long its cycle takes.",
+     "pairs": [
+      [
+       "Nodding of the tilt",
+       "about 41,000 years"
+      ],
+      [
+       "Circling of the axis",
+       "about 26,000 years"
+      ],
+      [
+       "Stretching of the orbit",
+       "about 100,000 years"
+      ],
+      [
+       "The Earth's own year",
+       "one year"
+      ]
+     ],
+     "a": "as given",
+     "why": "The three Milankovitch cycles are very slow. The Earth's year is a much shorter cycle.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, earliest first.",
+     "a": [
+      "James Croll works out how the orbit could bring ice",
+      "Köppen advises Milankovitch",
+      "Milankovitch publishes his full work",
+      "Hays, Imbrie and Shackleton report rhythms in sea-floor mud"
+     ],
+     "why": "Croll came in the 1860s and 1870s, Köppen in 1924, Milankovitch in 1941 and the mud test in 1976.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says the bubbles in an ice core are 'just air'. Explain why they are a record.",
+     "lines": 3,
+     "a": "They are samples of the real air from when the snow was sealed. The gases in them, such as carbon dioxide, can be measured, so they tell what the air was like long ago.",
+     "why": "A strong answer says that the air is old, sealed and measurable.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Earth with its tilted axis. Use arrows for the nodding, the circling and the stretching of the orbit.",
+     "a": "A globe with a tilted axis, a double arrow for the nodding, a circle for the axis circling, and an oval orbit that stretches.",
+     "why": "Each change affects the Earth's sunlight in its own slow rhythm.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Old stories of the sea rising: memory or chance?",
+     "views": [
+      {
+       "who": "Researchers such as Patrick Nunn and Nicholas Reid",
+       "says": "Stories from many Aboriginal peoples describe drowned lands and match old shorelines, so some may be 7,000 years old."
+      },
+      {
+       "who": "Other scholars",
+       "says": "A story can fit the land by chance or by later retelling, and nobody can test how long an unwritten memory lasts."
+      }
+     ],
+     "ask": "What would help you decide? Which kind of detail would be hard to invent?",
+     "a": "Answers vary. A strong answer asks for details that match the real old shoreline, and for stories told separately by distant peoples.",
+     "why": "Both views are held by serious scholars, and the question is still open.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "The Holocene is the mild spell that began about 11,700 years ago.",
+     "a": true,
+     "why": "True. All farms, cities and writing began within it.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a snowy mountain with very hot summers grow no ice sheet?",
+     "opts": [
+      "There is too much snow",
+      "The ice flows away at once",
+      "Heat makes snow heavy",
+      "Each summer melts all of the winter's snow"
+     ],
+     "a": 3,
+     "why": "A pile builds only if some snow survives the summer. If it all melts, nothing is left to bury.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "The sea fell 120 metres and came back over about 10,000 years. About how many millimetres a year, on average?",
+     "a": "12",
+     "why": "120 metres is 120,000 millimetres, and 120,000 ÷ 10,000 = 12 millimetres a year.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "How can scientists read the temperature of long ago from old ice?",
+     "opts": [
+      "From the colour of the ice",
+      "From the share of heavy water in the ice",
+      "From the thickness of the layer",
+      "From how much the ice weighs"
+     ],
+     "a": 1,
+     "why": "Colder journeys leave less heavy water in the snow. Measuring that share in each slice gives the temperature.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about ice ages that nobody can answer yet, and say how someone might look for the answer.",
+     "lines": 3,
+     "a": "Examples: why the ice follows a 100,000-year rhythm, whether the Earth was fully frozen, or when the next glacial will come. A good answer names what to measure or compare.",
+     "why": "Asking what is not yet known is how science grows.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Three slow changes and the evidence (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can tell what each slow change does and what each piece of evidence shows.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Snow adds 30 centimetres each winter and the summer melts 29. What happens over 1,000 years?",
+     "opts": [
+      "The pile never changes",
+      "The pile grows about 10 metres",
+      "The pile grows about 300 metres",
+      "The pile melts away"
+     ],
+     "a": 1,
+     "why": "1 centimetre is left over each year. 1,000 years give 1,000 centimetres, which is 10 metres. The snow below is squeezed, so the ice is a little less.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "The tilt nods from 22.1 to 24.5 degrees. How many degrees is the whole swing?",
+     "a": "2.4",
+     "why": "24.5 - 22.1 = 2.4 degrees.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Most geologists accepted Milankovitch's idea as soon as he published it.",
+     "a": false,
+     "why": "False. Many rejected it for decades, because the changes in sunlight seemed too small and the dates of the cold times did not fit. Mud cores in 1976 changed that.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why did Köppen's advice matter to Milankovitch?",
+     "opts": [
+      "It showed that ice melts in winter",
+      "It found the 100,000-year beat",
+      "It dated the ice cores",
+      "It pointed him to cool summers, not cold winters"
+     ],
+     "a": 3,
+     "why": "Winters are always cold enough for snow. Summer decides how much survives, so the sunlight of the far north in summer was the number to work out.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by where it is read from.",
+     "cats": [
+      "Sea-floor mud",
+      "Ice core"
+     ],
+     "items": [
+      [
+       "Heavy oxygen in tiny shells",
+       "Sea-floor mud"
+      ],
+      [
+       "Old air with carbon dioxide",
+       "Ice core"
+      ],
+      [
+       "Dust blown from far deserts",
+       "Ice core"
+      ],
+      [
+       "Foraminifera shells",
+       "Sea-floor mud"
+      ],
+      [
+       "Ash from big volcanoes",
+       "Ice core"
+      ]
+     ],
+     "a": "as given",
+     "why": "The mud holds shells that recorded how much ice there was. The ice holds old air, dust and ash.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "James Croll",
+       "worked out how orbit changes could bring ice"
+      ],
+      [
+       "Wladimir Köppen",
+       "advised that cool summers matter most"
+      ],
+      [
+       "Hays, Imbrie and Shackleton",
+       "found the sky's rhythms in sea-floor mud"
+      ],
+      [
+       "Jean-Pierre Perraudin",
+       "saw that a glacier once filled his valley"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each added a step: an idea, a key hint, a test, and the first sign that ice was ever there.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these cycles in order of length, shortest first.",
+     "a": [
+      "The Earth's year",
+      "The circling of the axis",
+      "The nodding of the tilt",
+      "The stretching of the orbit"
+     ],
+     "why": "A year is 1 year, the circling is about 26,000, the nodding about 41,000 and the stretching about 100,000 years.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why was India's monsoon weaker during the last cold time?",
+     "lines": 3,
+     "a": "The land heated less in summer, so it pulled less wet air in from the sea, and the rains were weaker.",
+     "why": "A strong answer links the land's heating to the pull of the monsoon winds.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw an ice core slice with three years: snowy, dry and windy, and volcano. Label each.",
+     "a": "Three layers, bottom to top. A thick layer with no dust for the snowy year. A thin layer with brown flecks for the dry windy year. A layer with a dark band of ash for the volcano year.",
+     "why": "Thickness shows snow. Dust shows wind. Ash shows eruptions.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Which came first at the end of a cold time in Antarctica: the heating or the carbon dioxide?",
+     "views": [
+      {
+       "who": "Researchers on the Vostok core, 2003",
+       "says": "Antarctic temperature began to rise about 800 years before carbon dioxide."
+      },
+      {
+       "who": "Researchers who re-dated the bubbles in 2013",
+       "says": "With a better age gap between bubbles and ice, the two rose at almost the same time."
+      }
+     ],
+     "ask": "What would you want to measure more carefully to decide?",
+     "a": "Answers vary. A strong answer says the age of the air in a bubble is younger than the ice, so the gap must be worked out well.",
+     "why": "All agree the gas also adds heat once it rises. The order is still being worked out.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A mild spell about 125,000 years ago had hippopotamuses in English rivers. What does it show?",
+     "opts": [
+      "Mild spells came before ours, and some were a little warmer",
+      "Hippopotamuses can live in the cold",
+      "Ice ages never end",
+      "The Earth had no tilt then"
+     ],
+     "a": 0,
+     "why": "Our interglacial is not the first. Earlier ones are known from fossils and sea level records.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Mud cores gave rhythms of about 23,000 years. About how many whole rhythms fit in 450,000 years, to the nearest whole number?",
+     "a": "20",
+     "why": "450,000 ÷ 23,000 = 19.6, which is about 20.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists know exactly why the ice changed to a 100,000-year rhythm.",
+     "a": false,
+     "why": "False. The question is still open, with three main ideas and no winner.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A layer in an ice core holds a lot of volcanic ash. What can you tell?",
+     "opts": [
+      "The year was very snowy",
+      "The sea was low",
+      "A big eruption happened at that time",
+      "The ice formed in summer"
+     ],
+     "a": 2,
+     "why": "Ash from great eruptions falls over wide areas and is frozen into the snow. It helps match one core with another.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "The shortest day is around 21 December, but Makar Sankranti is around 14 January. How does the Earth's wobble explain the gap?",
+     "lines": 3,
+     "a": "The festival day matched the shortest day about 1,700 years ago. Since then the Earth's axis has slowly circled, so the seasons have shifted against the calendar by about 24 days.",
+     "why": "A strong answer names the circling of the axis, which is precession, and gives the gap of about 24 days.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and open puzzles (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to reason through odd cases and to weigh the ideas that scientists still debate.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why can a small cooling of northern summers, kept up for thousands of years, build a huge ice sheet?",
+     "opts": [
+      "A little snow left over each year adds up",
+      "Cold summers freeze the sea",
+      "Summer sunlight makes snow heavy",
+      "An ice sheet needs no snow"
+     ],
+     "a": 0,
+     "why": "Left-over snow is buried and squeezed to ice. Over thousands of years the small yearly gain becomes kilometres.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If the Earth's orbit were a perfect circle, it would not matter which season fell at the nearest point.",
+     "a": true,
+     "why": "True. The Earth would be the same distance from the Sun in every season, so the circling of the axis would change nothing.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Today the Earth is nearest the Sun in early January. What does that do to northern winters?",
+     "opts": [
+      "It makes them much colder",
+      "It makes the tilt larger",
+      "It makes them a little milder",
+      "It has no effect at all"
+     ],
+     "a": 2,
+     "why": "The Earth is closest in the northern winter, so winters get a little more sunlight and summers a little less. The effect is small today.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "In an ice core, scientists read temperature from the share of ____ water in each slice.",
+     "a": [
+      "heavy"
+     ],
+     "why": "Heavy water falls out of a cloud first. The colder the journey, the less is left.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why did many geologists reject Milankovitch's theory before 1976, and what changed their minds?",
+     "lines": 3,
+     "a": "The changes in sunlight seemed too small, and the dates then available showed only four cold times. Mud cores in 1976 showed the rhythms of the sky, with eight cold times in 800,000 years.",
+     "why": "A strong answer gives both reasons for the rejection and the new evidence.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "The tilt cycle takes 41,000 years. About how many whole tilt cycles fit in 400,000 years?",
+     "a": "10",
+     "why": "400,000 ÷ 41,000 = 9.8, which is about 10.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Tree ring, stalagmite, Dome C ice core, tomorrow's weather forecast.",
+     "a": "The weather forecast, because it looks ahead. The other three are records of the past.",
+     "why": "A proxy is a natural record made in the past. A forecast is an estimate of the future.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each unsolved puzzle to an idea offered for it.",
+     "pairs": [
+      [
+       "The 100,000-year beat",
+       "big ice sheets grow slowly and then collapse"
+      ],
+      [
+       "The switch about a million years ago",
+       "ice scraped away loose soil and grew thicker"
+      ],
+      [
+       "A fully frozen Earth",
+       "a belt of open water may have survived"
+      ],
+      [
+       "The end of the mammoths",
+       "climate change, hunting or both"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each puzzle has several ideas, and none has yet won.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for how an ice core forms a record.",
+     "a": [
+      "Snow falls on snow",
+      "The lower layers are pressed",
+      "Snow becomes solid ice with sealed air bubbles",
+      "A drill brings up a rod of ice"
+     ],
+     "why": "Layers pile up year after year. At 50 to 100 metres, pressed snow becomes ice and seals air in. Scientists then drill it out.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Earth's orbit as a slightly squashed circle, with the Sun a little off centre. Mark January and July.",
+     "a": "An oval nearly like a circle, with the Sun a little to one side. January is at the nearer point and July at the farther point.",
+     "why": "The orbit is nearly circular. The difference between the nearest and farthest is about 3 parts in 100.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "One team found temperature rising 800 years before carbon dioxide. A later team found both rising together. What follows?",
+     "opts": [
+      "The first team was wrong about everything",
+      "The order is still being worked out",
+      "Carbon dioxide has no effect",
+      "The temperature never changed"
+     ],
+     "a": 1,
+     "why": "Re-dating the bubbles changed the gap. All agree the gas also adds heat once it rises.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Did early farmers stop a new ice age from starting?",
+     "views": [
+      {
+       "who": "Researchers such as William Ruddiman",
+       "says": "Carbon dioxide began to rise about 7,000 years ago and methane about 5,000, when forests were cleared and rice farming spread."
+      },
+      {
+       "who": "Most other scientists",
+       "says": "There were too few people, and natural causes can explain the rise."
+      }
+     ],
+     "ask": "What evidence would convince you?",
+     "a": "Answers vary. A strong answer asks for gas amounts that early farmers could really have released.",
+     "why": "The idea is taken seriously but is a minority view, so neither view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why are teak rings from Kerala useful beside ice cores?",
+     "opts": [
+      "They are older than ice cores",
+      "They record the sea level",
+      "They hold bubbles of old air",
+      "They are a separate record that can confirm other records"
+     ],
+     "a": 3,
+     "why": "A change that shows in several different kinds of record is unlikely to be a mistake.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "India lay under a thick ice sheet 20,000 years ago.",
+     "a": false,
+     "why": "False. India had longer glaciers in the Himalaya, a weaker monsoon and a cooler, drier land, but no ice sheet.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "People may have put off the next ice age by tens of thousands of years. Is that good, bad or the wrong question?",
+     "lines": 3,
+     "a": "Answers vary. A strong answer says who would be helped and who harmed, among people and other beings, and looks at the time scale.",
+     "why": "A thoughtful answer treats it as a question of values as well as science.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why was the sea about 120 metres lower 20,000 years ago?",
+   "opts": [
+    "The Sun had dried it up",
+    "A lot of its water was stored on land as ice",
+    "The Moon had pulled it away",
+    "It had drained into the ground"
+   ],
+   "a": 1,
+   "why": "Snow is made from sea water that evaporated. In the cold time, it stayed on land as ice instead of running back. If you chose another reason, think about where the missing water could go.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "The sea between India and Sri Lanka is shallow. With the sea 120 metres lower, what joined them?",
+   "opts": [
+    "A deeper, wider strait",
+    "The same strait as today",
+    "A frozen river",
+    "A wide plain of dry land"
+   ],
+   "a": 3,
+   "why": "A shallow sea floor lies close to the surface, so a fall of 120 metres leaves it dry. The tray model showed the same: the low ridge appeared as land.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Snow on a high mountain lasts through every summer for thousands of years. What happens to the lower layers?",
+   "opts": [
+    "The weight above squeezes them into solid ice",
+    "They melt from below",
+    "They turn to water vapour",
+    "They stay loose snow"
+   ],
+   "a": 0,
+   "why": "Each year's snow buries the one before. The weight presses the lower layers into ice. If it melted, the pile could not build.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two mountains get the same winter snow. Which is likelier to grow an ice sheet?",
+   "opts": [
+    "The one with colder winters",
+    "The one with hotter summers",
+    "The one with cooler summers",
+    "Neither could"
+   ],
+   "a": 2,
+   "why": "Winters are cold enough for snow almost everywhere high or far north. What decides is how much of that snow survives the summer.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A geologist says we live in an ice age. What does she mean?",
+   "opts": [
+    "Mammoths still live in the north",
+    "The Earth has ice sheets at its poles",
+    "Winters are long everywhere",
+    "Glaciers cover every mountain"
+   ],
+   "a": 1,
+   "why": "For a geologist, an ice age is a long time with ice sheets at the poles. Antarctica and Greenland have them now. Inside it, ice spreads and shrinks.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which slow change repeats about every 41,000 years?",
+   "opts": [
+    "The circling of the axis",
+    "The stretching of the orbit",
+    "The Earth's yearly turn",
+    "The nodding of the Earth's tilt"
+   ],
+   "a": 3,
+   "why": "The tilt swings between about 22.1 and 24.5 degrees in 41,000 years. The axis circles in about 26,000 years and the orbit stretches over about 100,000.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The Earth's axis circles once in about 26,000 years. What changes as it circles?",
+   "opts": [
+    "How fast the Earth spins",
+    "The size of the tilt angle",
+    "Which season falls when the Earth is nearest the Sun",
+    "How bright the Sun is"
+   ],
+   "a": 2,
+   "why": "The tilt stays the same, but its direction turns. That moves the seasons round the orbit, so the nearest point comes in different seasons.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Milankovitch said cool northern summers matter more than cold winters. Why?",
+   "opts": [
+    "Winters are cold enough anyway, so summer decides what survives",
+    "Snow only falls in summer",
+    "Summer sunlight turns into ice",
+    "Winters in the north are warm"
+   ],
+   "a": 0,
+   "why": "Snow falls in winter nearly everywhere in the far north. Whether any is left over depends on how much the summer melts.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Shells in sea-floor mud showed rhythms of about 23,000, 42,000 and 100,000 years. What did that show?",
+   "opts": [
+    "The shells were slowly moving",
+    "The ice has no rhythm at all",
+    "The mud was only 23,000 years old",
+    "The ice rose and fell in step with the sky's cycles"
+   ],
+   "a": 3,
+   "why": "The rhythms of the ice matched the rhythms of the wobble, tilt and stretch. That was the test that Milankovitch's idea needed.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the air in an ice-core bubble a little younger than the ice round it?",
+   "opts": [
+    "Air gets younger inside ice",
+    "Snow stays open to the air for years before it seals",
+    "Ice ages faster than air",
+    "Bubbles form when the ice melts"
+   ],
+   "a": 1,
+   "why": "Air moves through loose snow for decades or centuries before the snow is pressed solid. The bubble holds the air of the time it sealed.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A thin layer in a core holds a lot of dust. Which kind of year does it suggest?",
+   "opts": [
+    "A snowy, calm year",
+    "A warm, wet year",
+    "A dry, windy year",
+    "A year of heavy monsoon"
+   ],
+   "a": 2,
+   "why": "Dry years add little snow, so the layer is thin. Wind carries dust from far deserts. A snowy year would have a thick layer.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about ice ages is still unsettled?",
+   "opts": [
+    "Why the ice follows a 100,000-year beat",
+    "Whether the Earth's tilt ever changes",
+    "Whether snow can turn into ice",
+    "Whether ice once covered Canada"
+   ],
+   "a": 0,
+   "why": "The orbit's stretch changes sunlight very little, yet the last million years of ice follow it. No explanation has won. The other questions are settled.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "At the National Centre for Polar and Ocean Research in Goa, scientists keep ice cores in a cold room and read the Earth's past from them. Find out where its building stands in Goa.",
+  "Stalagmites and tree rings from India are used to rebuild past monsoons, which helps scientists judge what a weak monsoon looks like. Notice that a teak table or door may have rings you can see.",
+  "Planners of coasts and ports use maps of old sea levels to see which coasts were land once. Look at a map of the coast of Tamil Nadu and Sri Lanka and note how shallow the strait is.",
+  "Indian almanacs still use the ayanamsha, the gap caused by the slow circling of the Earth's axis, to line up the calendar with the stars. Look up the date of Makar Sankranti in an almanac.",
+  "Pollen and mud layers under lakes tell farmers' scientists what the climate and crops of the past were. Notice a pond or a lake bed that has dried near you.",
+  "Dating of volcanic ash layers such as the Toba ash in Andhra Pradesh helps archaeologists date the tools that people left. Notice any layer of ash or sand in a road cutting."
+ ],
+ "spotted": [
+  {
+   "text": "Hold an ice cube up to a window in the evening, never towards the Sun. Look for the cloudy white bubbles in the middle.",
+   "art": "An ice cube held up to a window with cloudy bubbles in the centre."
+  },
+  {
+   "text": "Look at a roadside cutting, a brick wall or a cut cake. Notice the layers and which one is oldest, at the bottom.",
+   "art": "A roadside cutting with coloured layers of soil."
+  },
+  {
+   "text": "Look at a cut tree stump or a sawn log for rings. Count a few and see which are wide and which are narrow.",
+   "art": "A sawn log with rings and a child counting them."
+  },
+  {
+   "text": "Find a big boulder that is alone on a plain or a hill, where no other rocks like it are nearby. Think how it might have got there.",
+   "art": "A large lone boulder on a grassy hill."
+  },
+  {
+   "text": "Look at a Hindu or Tamil almanac or calendar and find Makar Sankranti or Pongal. Compare its date with the shortest day, around 21 December.",
+   "art": "A calendar page with 14 January and 21 December circled."
+  },
+  {
+   "text": "After a windy dry week, run a finger along a window ledge. Notice the dust and think what it would look like in a thousand layers.",
+   "art": "A dusty window ledge with a finger line through the dust."
+  }
+ ],
+ "ask_kids": [
+  "You built five layers over three days. What would a reader a thousand years from now know about you from them, and what would they never know?",
+  "The sea was 120 metres lower and people walked on the old shelf. What would you have wanted to bring on a walk across it?",
+  "Is the oldest layer at the bottom or the top? Where else in your home or street are oldest layers at the bottom?",
+  "Who was the first to see that the glacier had once filled the valley? Why do you think the scholars did not believe him at first?",
+  "A top draws a circle in seconds and the Earth in 26,000 years. What else turns very slowly that we cannot notice?",
+  "If an old story in your family or your place talks of the sea or a river changing, how would you test it?",
+  "We live in a mild spell that may last a very long time. What does that make you think or wonder?",
+  "Why do you think scientists check an ice core against tree rings and stalagmites?"
+ ],
+ "jokes": [
+  {
+   "j": "Why was the glacier scientist the best at parties?",
+   "a": "She always knew how to break the ice."
+  },
+  {
+   "j": "Why is the Earth the slowest top in the world?",
+   "a": "One wobble takes 26,000 years!"
+  },
+  {
+   "j": "How do you know a scientist is reading an ice core?",
+   "a": "She has a lot of cold cases."
+  },
+  {
+   "j": "Which game do glaciers always win?",
+   "a": "Slide and seek."
+  },
+  {
+   "j": "Why wasn't the farmer worried about the next ice age?",
+   "a": "It is not due for 50,000 years, so she put it on the back burner."
+  },
+  {
+   "j": "Why did the stalagmite win the school quiz?",
+   "a": "It always gave the right drip-lomatic answer."
+  },
+  {
+   "j": "What do you call a person who reads old mud?",
+   "a": "A sediment-al person."
+  },
+  {
+   "j": "Why did the sea go to the gym 20,000 years ago?",
+   "a": "To lose 120 metres."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A core has layers of 2, 1, 2, 1 and 1 centimetres, oldest first. How thick is the whole core? What is the average thickness of a year? How many of the years were snowy, if a snowy year is 2 centimetres?",
+   "answer": "7 centimetres in all, 1.4 centimetres a year on average, and 2 snowy years.",
+   "explain": "2 + 1 + 2 + 1 + 1 = 7. 7 ÷ 5 = 1.4. The 2 centimetre layers are the snowy years, and there are two of them.",
+   "math_unit": "math.data.line-graphs.L4",
+   "how": "e1",
+   "context": "This problem uses the five layers of the tumbler core to find a total and an average.",
+   "why_maths": "An average tells us what a typical year looks like. Scientists use it to compare long records."
+  },
+  {
+   "problem": "Each year, snow brings 30 centimetres to a pile. If the summer melts 25 centimetres, how much is left over each year? How deep is the pile after 10,000 years, in metres? How many years would it take to reach 2 kilometres?",
+   "answer": "5 centimetres a year, 500 metres after 10,000 years, and 40,000 years to reach 2 kilometres.",
+   "explain": "30 - 25 = 5. 5 × 10,000 = 50,000 centimetres, which is 500 metres. 2 kilometres is 2,000 metres, which is 200,000 centimetres. 200,000 ÷ 5 = 40,000.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "a2",
+   "context": "This problem uses the snow pile from the activity to show how a small yearly gain builds a great depth.",
+   "why_maths": "Multiplying a small amount by a very large number of years shows why tiny changes can make an ice sheet."
+  },
+  {
+   "problem": "In the last 800,000 years, the 41,000 year tilt cycle, the 26,000 year circling and the 100,000 year stretch have each repeated. How many of each fit in 800,000 years, to one decimal place?",
+   "answer": "About 19.5 tilt cycles, about 30.8 circlings and exactly 8 stretch cycles.",
+   "explain": "800,000 ÷ 41,000 = 19.5. 800,000 ÷ 26,000 = 30.8. 800,000 ÷ 100,000 = 8. The eight stretch cycles match the eight glacial cycles.",
+   "math_unit": "math.division.division-facts.L5",
+   "context": "This problem counts how many times each slow cycle has repeated in the time of the longest ice core.",
+   "why_maths": "Division tells us how many times a cycle fits into a long time. Scientists compare these counts with the number of cold times."
+  },
+  {
+   "problem": "The sea rose by 120 metres in about 10,000 years. Today it is rising about 4 millimetres a year. How many millimetres a year was the old rise on average? How many times faster than today was it?",
+   "answer": "12 millimetres a year, which is 3 times as fast as today.",
+   "explain": "120 m = 120,000 mm. 120,000 ÷ 10,000 = 12. 12 ÷ 4 = 3.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares the speed of the sea's rise after the ice age with today's rise.",
+   "why_maths": "A ratio of two rates tells how much faster or slower one change is than another. It lets us put old and new changes side by side."
+  },
+  {
+   "problem": "The deepest Antarctic ice core is about 3,000 metres long and holds ice about 800,000 years old. On average, how many millimetres of ice does one year take up? Why are the real layers near the top thicker than this?",
+   "answer": "About 3.75 millimetres a year on average. The layers near the top are thicker because the weight above squeezes the older layers thin.",
+   "explain": "3,000 m = 3,000,000 mm. 3,000,000 ÷ 800,000 = 3.75. The top layers have not yet been squeezed.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem works out how thin a year becomes in a very long core.",
+   "why_maths": "Changing metres to millimetres and dividing shows why deep layers cannot be counted one by one."
+  },
+  {
+   "problem": "Makar Sankranti matched the shortest day about 1,700 years ago. The axis's circling shifts the date by about 1 day every 72 years. About how many days have the two moved apart in 1,700 years? Check it against the real gap of about 24 days.",
+   "answer": "About 23.6 days, which is about 24 days.",
+   "explain": "1,700 ÷ 72 = 23.6. This is close to the real gap of about 24 days, so the rate fits.",
+   "math_unit": "math.division.division-facts.L5",
+   "context": "This problem tests the circling of the Earth's axis against a festival date.",
+   "why_maths": "A rate times a time tells how far a slow change has gone. Checking it against a known gap shows whether the rate is right."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.weather.L5",
+  "title": "What the Ice Remembers",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How scientists drill and read an ice core",
+   "channel": "NASA, BBC or a polar research channel (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a real core being drilled and the layers and bubbles being read.",
+   "check": "A person must find a short film of about 5 minutes. It should show layers and bubbles. Check that the title and description are calm."
+  },
+  {
+   "title": "The three wobbles of the Earth, the Milankovitch cycles, explained simply",
+   "channel": "TED-Ed or a science channel (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the tilt, the circling and the stretch animated.",
+   "check": "A person must find a short, accurate animation and check its numbers against the lesson, such as 41,000 and 26,000 years."
+  },
+  {
+   "title": "India's ice core lab in Goa and Antarctic research",
+   "channel": "NCPOR, Doordarshan or a news channel (to find)",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the cold room and the people who work on cores in India.",
+   "check": "A person must find a short film from a trusted channel and check the title and description before adding the id."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tumbler",
+   "item": "A tall clear plastic tumbler, 12 to 15 centimetres tall and about 6 centimetres wide, wider at the top",
+   "kind": "tool",
+   "why": "To build and freeze the five-layer core. It must be plastic and tall enough, with room for ice to swell.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+tumbler+tall",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Approximately ₹30 to ₹80. Instead, use a clean, tall, clear plastic juice bottle with the top cut off by a grown-up."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To measure each layer.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm",
+   "used_in": [
+    "e1",
+    "a1",
+    "a4",
+    "ch1"
+   ],
+   "plan": "Approximately ₹10 to ₹30. Instead, mark a strip of paper in centimetres."
+  },
+  {
+   "id": "b-bottle",
+   "item": "Wide-mouthed clear plastic jar or bottle, 15 centimetres tall or more",
+   "kind": "tool",
+   "why": "For the dry core in a bottle, the backup with no freezer.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+jar+wide+mouth",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Approximately ₹30 to ₹80. Instead, reuse a clean clear plastic jar."
+  },
+  {
+   "id": "b-top",
+   "item": "A spinning top with a string, a lattu",
+   "kind": "toy",
+   "why": "To watch the circling of its axis.",
+   "url": "https://www.amazon.in/s?k=wooden+spinning+top+lattu",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Approximately ₹30 to ₹100. Instead, spin a large coin on a flat table and watch it wobble."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay, one small pack",
+   "kind": "material",
+   "why": "To build the two lands and the ridge in the tray model.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+kids",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "Approximately ₹50 to ₹100. Instead, use stiff atta dough, which softens in water after about 25 minutes."
+  },
+  {
+   "id": "b-straw",
+   "item": "Wide clear drinking straws, a pack",
+   "kind": "tool",
+   "why": "To act as a core drill in the challenge.",
+   "url": "https://www.amazon.in/s?k=wide+drinking+straws+smoothie",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Approximately ₹30 to ₹60. Instead, use a clean pen barrel."
+  },
+  {
+   "id": "b-tape",
+   "item": "Clear sticky tape, one roll",
+   "kind": "tool",
+   "why": "To catch dust on the cards.",
+   "url": "https://www.amazon.in/s?k=clear+tape+roll",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Approximately ₹20 to ₹40. Instead, use a thin film of cooking oil on a card, which is messier."
+  },
+  {
+   "id": "b-magnifier",
+   "item": "A small magnifying glass",
+   "kind": "tool",
+   "why": "Optional. To look closely at the dust on the cards.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Approximately ₹50 to ₹150. Instead, use a phone camera zoom."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 20 game cards and the worksheets on A4 paper",
+   "kind": "printing",
+   "why": "For the timeline game cards, two-sided if possible.",
+   "url": "any stationery or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Approximately ₹2 to ₹5 a page. Instead, copy each card by hand on both sides of a small piece of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the oldest layer in a core?",
+   "a": "The one at the bottom."
+  },
+  {
+   "q": "What are the white specks in an ice cube?",
+   "a": "Bubbles of air that were in the water when it froze."
+  },
+  {
+   "q": "What is a glacier?",
+   "a": "A large body of ice on land that flows slowly downhill."
+  },
+  {
+   "q": "What does 'interglacial' mean?",
+   "a": "A milder time between two cold times, when the ice shrinks."
+  },
+  {
+   "q": "What does the Earth's tilt cause?",
+   "a": "The seasons."
+  },
+  {
+   "q": "What do cool summers do to snow?",
+   "a": "Let some survive from one winter to the next."
+  },
+  {
+   "q": "Where is the National Centre for Polar and Ocean Research?",
+   "a": "In Goa, at Vasco da Gama."
+  }
+ ],
+ "warm": {
+  "words": [
+   "LAYER",
+   "CYCLE",
+   "SNOWY",
+   "ORBIT",
+   "CORES"
+  ],
+  "quiz": [
+   [
+    "The oldest layer in an ice core is at the bottom.",
+    true,
+    "Each year's snow falls on top of the year before."
+   ],
+   [
+    "India lay under a thick ice sheet 20,000 years ago.",
+    false,
+    "India had longer glaciers and a weaker monsoon, but no ice sheet."
+   ],
+   [
+    "Ice sheets need the coldest winters possible to grow.",
+    false,
+    "What matters is whether summers melt all the winter's snow."
+   ],
+   [
+    "The Earth's tilt nods between 22.1 and 24.5 degrees.",
+    true,
+    "It takes about 41,000 years to go through the whole nod."
+   ],
+   [
+    "The bubbles in an ice core hold real air from long ago.",
+    true,
+    "They were sealed in as the snow turned to ice."
+   ],
+   [
+    "Scientists have fully explained the 100,000-year rhythm.",
+    false,
+    "It is one of the biggest open questions about ice ages."
+   ],
+   [
+    "We live in an ice age, in a milder spell inside it.",
+    true,
+    "Antarctica and Greenland still have ice sheets."
+   ],
+   [
+    "Tree rings are a record of the past.",
+    true,
+    "Each ring is one year of growth, wide in good years and narrow in hard ones."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a4"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "a4",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a4",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

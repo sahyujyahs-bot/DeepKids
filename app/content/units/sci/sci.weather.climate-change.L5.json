@@ -3,7 +3,7 @@
  "title": "Climate and climate change: how a few gases in the air keep the Earth from freezing, why the Earth is heating, and what people can do",
  "level": 5,
  "summary": {
-  "text": "A blanket has no fire and no battery inside. So why are you hot under it, and what would the same blanket do to a cube of ice? In this lesson you test that with ice and cloth, and find that a blanket makes no heat at all. Then you meet the gases that do a similar job for the whole Earth, and Eunice Foote, who tested one of them in 1856. You see why adding to those gases is heating the Earth, what that changes for India's monsoon, glaciers and coasts, and what people are doing about it.",
+  "text": "A blanket has no fire and no battery inside, so why are you hot under it, and what would it do to a cube of ice? You test that with ice and cloth, and find that a blanket makes no heat at all. Then you meet the gases that do a similar job for the whole Earth, and Eunice Foote, who tested one of them in 1856. You see why adding to those gases heats the Earth, what that changes for India's monsoon, glaciers and coasts, and what people are doing about it.",
   "art": "Two ice cubes on a steel plate, one bare and one wrapped in three layers of cotton cloth, with a child's hand inside a sock beside them."
  },
  "intro": {
@@ -17,14 +17,14 @@
   "I can tell what Eunice Foote tested in 1856, what she found, and what her test could not show.",
   "I can explain where the extra carbon dioxide in the air comes from, and how scientists measured its rise.",
   "I can describe what a hotter Earth changes for India's monsoon, glaciers and coasts, using numbers.",
-  "I can tell apart the two jobs people are doing: putting less greenhouse gas into the air, and getting ready for the changes.",
+  "I can tell apart cutting the greenhouse gas and getting ready for the changes, the two jobs people are doing.",
   "I can give more than one view on who should do how much, and say what scientists still do not know."
  ],
  "explanations": [
   {
    "concept": "The whole Earth has an average temperature, and it is about 15 degrees Celsius",
    "status": "defined",
-   "definition": "The Earth's average surface temperature is the average of the air temperature just above the land and the sea, over the whole planet and the whole year. It is about 15 degrees Celsius.",
+   "definition": "The Earth's average surface temperature is the average air temperature just above the land and the sea. It is taken over the whole planet and the whole year. It is about 15 degrees Celsius.",
    "description": "Ladakh in January can be at minus 20 degrees Celsius. Chennai in May can be at 40. Scientists take readings like these from thousands of weather stations, ships, floating buoys and satellites. They average them over the whole Earth and the whole year. The answer is about 15 degrees Celsius. This one number hides every hot afternoon and every cold night. But it is very steady. From one year to the next it changes by only a fraction of a degree. So when this number moves by one whole degree and stays there, something large has changed. The rest of this lesson is about what sets this number.",
    "examples": [
     "Your own body has one number like this too. A healthy person's inside temperature stays near 37 degrees Celsius, though the hands may be cold and the forehead hot.",
@@ -121,20 +121,21 @@
     }
    ],
    "art": "A square of 10,000 tiny dots standing for air, nearly all grey for nitrogen and oxygen, with just 4 dots coloured red and labelled 'carbon dioxide'.",
-   "context": "This card names the greenhouse gases and shows how little of the air they are, so the child sees why small additions count."
+   "context": "This card names the greenhouse gases and shows how little of the air they are, so the child sees why small additions count.",
+   "one_view": "That carbon dioxide and water vapour catch infrared, and nitrogen and oxygen let it pass, is a laboratory measurement. No scientist disputes it."
   },
   {
    "concept": "A greenhouse gas molecule takes in infrared, shakes, and sends it out again in every direction",
    "status": "defined",
    "definition": "A molecule is a group of atoms joined together. A greenhouse gas molecule can bend and stretch in ways that match infrared, so the molecule takes the infrared in and gives it out again.",
-   "description": "Everything is made of tiny particles called atoms. Atoms join into groups called molecules. A carbon dioxide molecule is one carbon atom with an oxygen atom on each side. The three atoms can bend and stretch like balls on springs. Infrared from the ground has just the right rhythm to set this shaking going. The molecule takes the infrared in, shakes, and then gives infrared out again. But it sends it out in a random direction. About half goes upward and about half goes back down. So some of the heat that was leaving is returned to the ground. Nitrogen and oxygen molecules are pairs of two matching atoms. They cannot shake in the way that catches infrared.",
+   "description": "Everything is made of tiny pieces called atoms. Atoms join into groups called molecules. A carbon dioxide molecule is one carbon atom with an oxygen atom on each side. The three atoms can bend and stretch like balls on springs. Infrared from the ground has just the right rhythm to set this shaking going. The molecule takes the infrared in, shakes, and then gives infrared out again. But it sends it out in a random direction. About half goes upward and about half goes back down. So some of the heat that was leaving is returned to the ground. Nitrogen and oxygen molecules are pairs of two matching atoms. They cannot shake in the way that catches infrared.",
    "examples": [
     "Push a child on a swing in time with the swing, and the swing takes up your push. Push at the wrong rhythm, and very little happens. A molecule takes in only the light whose rhythm matches its own shaking.",
     "A water molecule has three atoms in a bent shape, and methane has five atoms. Both can shake in many ways, so both catch infrared.",
-    "Heat leaving the ground may be caught and sent on many times, by one molecule after another, before it finally escapes from the top of the air."
+    "Heat leaving the ground may be caught and sent on many times. One molecule after another passes it on, before it finally escapes from the top of the air."
    ],
    "perspectives": [],
-   "one_view": "How these molecules take in and give out infrared has been measured in laboratories for more than 150 years, and the same physics is used to build gas sensors. No other account of it is held by scientists today.",
+   "one_view": "How these molecules take in and give out infrared has been measured in laboratories for more than 150 years. The same physics is used to build gas sensors. No other account of it is held by scientists today.",
    "art": "A carbon dioxide molecule drawn as three balls joined by springs, with a wavy red arrow coming up from the ground into it and several wavy red arrows leaving it in all directions.",
    "context": "This card zooms in to one molecule to show what 'catching heat' really means."
   },
@@ -190,7 +191,7 @@
    "description": "The carbon in carbon dioxide does not stay in the air. Plants take carbon dioxide in and build their bodies from the carbon. Animals, including people, eat plants and breathe carbon dioxide out. Fungi and bacteria break down dead bodies and return carbon to the air. The sea takes in carbon dioxide and gives it out. For about 10,000 years before 1750, these flows nearly balanced. Carbon dioxide stayed close to 280 parts per million. That means 280 of every million molecules of air were carbon dioxide. Your own breathing does not add to the total. The carbon you breathe out came from food, and the food plants took it from the air a short while ago.",
    "examples": [
     "A coconut tree's trunk, leaves and nuts are built mostly from carbon the tree took out of the air, joined with water from the soil.",
-    "When a fallen leaf rots on a forest floor in the Western Ghats, fungi and bacteria feed on the leaf and breathe the carbon back out as carbon dioxide.",
+    "A fallen leaf rots on a forest floor in the Western Ghats. Fungi and bacteria feed on the leaf and breathe the carbon back out as carbon dioxide.",
     "Sea animals such as corals and clams build shells from carbon dissolved in sea water. Over millions of years, heaps of such shells become limestone rock."
    ],
    "perspectives": [],
@@ -202,7 +203,7 @@
    "concept": "Coal, oil and gas hold carbon that was buried for millions of years, and burning them returns it in a few hundred",
    "status": "defined",
    "definition": "A fossil fuel is coal, oil or natural gas. It formed from the bodies of plants and tiny sea beings that were buried and pressed under rock for millions of years.",
-   "description": "Not all dead plants rot. Long ago, in swamps, fallen trees sank into mud with no air, and they were buried before fungi and bacteria could break them down. Under heat and pressure, over millions of years, they became coal. Tiny beings that lived in ancient seas became oil and gas in the same slow way. Their carbon was locked out of the cycle. From about 1750, people began to dig up coal and burn it to drive engines. Later came oil and gas. Burning joins the carbon to oxygen and makes carbon dioxide. So carbon that took millions of years to store is going back into the air within a few hundred years. The cycle cannot take it up as fast as it arrives.",
+   "description": "Not all dead plants rot. Long ago, in swamps, fallen trees sank into mud with no air, and they were buried before fungi and bacteria could break them down. Under heat and the weight of rock above, over millions of years, they became coal. Tiny beings that lived in ancient seas became oil and gas in the same slow way. Their carbon was locked out of the cycle. From about 1750, people began to dig up coal and burn it to drive engines. Later came oil and gas. Burning joins the carbon to oxygen and makes carbon dioxide. So carbon that took millions of years to store is going back into the air within a few hundred years. The cycle cannot take it up as fast as it arrives.",
    "examples": [
     "Much of India's coal lies in Jharkhand, Odisha and Chhattisgarh. Most of it formed about 300 to 250 million years ago, from forests that grew when India lay far to the south.",
     "Burning one litre of petrol puts about 2.3 kilograms of carbon dioxide into the air. The gas weighs more than the petrol because each carbon atom joins two oxygen atoms from the air.",
@@ -231,13 +232,14 @@
     }
    ],
    "art": "A rising zig-zag line graph from 315 in 1958 to above 420 in 2024, with a small drawing of a hut on a mountain top and a forest that breathes the yearly wave.",
-   "context": "This card gives the measurement that shows carbon dioxide rising, and how scientists know where the extra comes from."
+   "context": "This card gives the measurement that shows carbon dioxide rising, and how scientists know where the extra comes from.",
+   "one_view": "The rise in carbon dioxide is measured directly at many stations round the world. The arguments are about what to do, not about whether the gas has risen."
   },
   {
    "concept": "Global warming: the Earth's average temperature has risen by a little over 1 degree Celsius",
    "status": "defined",
    "definition": "Global warming is the rise in the Earth's average surface temperature since the late 1800s. Climate change is the wider set of changes that come with it, in rain, ice, seas and seasons.",
-   "description": "More greenhouse gas makes the hole in the bucket smaller. So the temperature climbs towards a new balance. Measurements show this. Compared with the years 1850 to 1900, the Earth's average is now hotter by about 1.1 to 1.3 degrees Celsius. One degree sounds like nothing. You would not notice it in a room. But this is an average over the whole planet and the whole year. At the coldest point of the last ice age, when ice two kilometres thick lay over Canada, the average was only about 5 degrees lower than before 1900. So one degree of the Earth's average is a large amount of heat. The land heats faster than the sea, and the far north heats fastest of all.",
+   "description": "More greenhouse gas makes the hole in the bucket smaller. So the temperature climbs towards a new balance. Measurements show this. Compared with the years 1850 to 1900, the Earth's average is now hotter by about 1.1 to 1.3 degrees Celsius. One degree sounds like nothing. You would not notice it in a room. But this is an average over the whole planet and the whole year. At the coldest point of the last ice age, ice two kilometres thick lay over Canada. Even then, the average was only about 5 degrees lower than before 1900. So one degree of the Earth's average is a large amount of heat. The land heats faster than the sea, and the far north heats fastest of all.",
    "examples": [
     "Your body at 37 degrees Celsius is well. At 38 you have a fever and feel it everywhere. A small change in an average can mean a big change in how a whole system works.",
     "India's average temperature rose by about 0.7 degrees Celsius between 1901 and 2018, according to a report by India's Ministry of Earth Sciences in 2020.",
@@ -260,7 +262,7 @@
    "concept": "How much hotter for each doubling of carbon dioxide? Scientists agree on the direction and still argue about the exact number",
    "status": "debated",
    "definition": "Climate sensitivity is the rise in the Earth's average temperature that would follow, in the end, if the carbon dioxide in the air were doubled.",
-   "description": "Everyone who studies this agrees that more carbon dioxide means a hotter Earth. The open question is how much. Scientists ask it in a fixed way: if carbon dioxide doubles, from 280 to 560 parts per million, how many degrees does the Earth gain in the end? The gas alone would give about 1 degree. But heating sets off other changes. Hotter air holds more water vapour, which is a greenhouse gas too. Ice melts, and dark ground takes in more sunlight. Clouds change, and nobody is yet sure which way. These add to the first degree. Today's best estimate is about 3 degrees, with a likely range from 2.5 to 4. The lesson on how scientists study climate explains these knock-on effects.",
+   "description": "Everyone who studies this agrees that more carbon dioxide means a hotter Earth. The open question is how much. Scientists ask it in a fixed way. If carbon dioxide doubles, from 280 to 560 parts per million, how many degrees does the Earth gain in the end? The gas alone would give about 1 degree. But heating sets off other changes. Hotter air holds more water vapour, which is a greenhouse gas too. Ice melts, and dark ground takes in more sunlight. Clouds change, and nobody is yet sure which way. These add to the first degree. Today's best estimate is about 3 degrees, with a likely range from 2.5 to 4. The lesson on how scientists study climate explains these knock-on effects.",
    "examples": [
     "At the present rate, carbon dioxide would reach double its old level some time in the second half of this century.",
     "The range matters. At 2.5 degrees per doubling, people have more time to act than at 4."
@@ -313,7 +315,7 @@
    "examples": [
     "The Gangotri glacier in Uttarakhand, where the Ganga begins, has melted back by well over a kilometre since surveyors first mapped its end in the 1800s.",
     "From 1987 the engineer Chewang Norphel built 'artificial glaciers' in Ladakh. He led winter stream water into shaded stone-walled steps, where it froze. It melted in spring, just when the fields needed it.",
-    "In 2013 the engineer Sonam Wangchuk and his students built the first ice stupa: a cone of ice made by spraying piped stream water into the freezing night air. A tall cone has little surface for its size, so it melts slowly."
+    "In 2013 the engineer Sonam Wangchuk and his students built the first ice stupa. It is a cone of ice made by spraying piped stream water into the freezing night air. A tall cone has little surface for its size, so it melts slowly."
    ],
    "perspectives": [
     {
@@ -335,7 +337,7 @@
    "description": "Water swells a little when it gets hotter. The sea has taken in most of the extra heat, so the sea takes up more room. That is one reason the sea is rising. The other is ice on land. When glaciers and the ice sheets of Greenland and Antarctica melt, new water runs into the sea. Ice that is already floating adds nothing when it melts. The world's sea level has risen by more than 20 centimetres since 1900. It is now rising by about 4 millimetres a year. That is slow enough for people to plan for. India has thousands of kilometres of coast, and big cities such as Mumbai, Chennai, Kochi and Kolkata sit close to sea level.",
    "examples": [
     "Float an ice cube in a tumbler of water and mark the level. When the cube has melted, the level has not moved. A floating piece of ice already pushes aside as much water as it will become.",
-    "In the Sundarbans, at the mouth of the Ganga and Brahmaputra, some low islands have lost land to the sea, and families have moved to higher islands. The ground there is also sinking, which adds to the rise.",
+    "In the Sundarbans, at the mouth of the Ganga and Brahmaputra, some low islands have lost land to the sea. Families have moved to higher islands. The ground there is also sinking, which adds to the rise.",
     "Mangroves are trees who grow with their roots in salt water. Their tangled roots slow waves and hold mud in place, so the shore builds up."
    ],
    "perspectives": [
@@ -345,7 +347,7 @@
     },
     {
      "who": "Scientists who study the Antarctic ice sheets",
-     "explanation": "The rise by the year 2100 is likely to be between about 30 centimetres and 1 metre. The wide range comes from two things nobody can yet state: how much greenhouse gas people will add, and how quickly the great ice sheets respond to heat."
+     "explanation": "The rise by the year 2100 is likely to be between about 30 centimetres and 1 metre. The wide range comes from two things nobody can yet state. One is how much greenhouse gas people will add. The other is how quickly the great ice sheets respond to heat."
     }
    ],
    "art": "A cut-away of a coast showing mangrove trees with stilt roots in shallow water, small waves breaking among the roots, and a fishing village on calm ground behind them.",
@@ -354,7 +356,7 @@
   {
    "concept": "Farmers and fishers keep climate records of their own, in calendars, sayings and seeds",
    "status": "defined",
-   "definition": "Traditional knowledge of climate is what farming and fishing communities have learnt over many generations about the timing of rain, wind and seasons in their own place.",
+   "definition": "Traditional knowledge of climate is what farming and fishing communities have learnt about the timing of rain, wind and seasons in their own place. It is built over many generations.",
    "description": "A thermometer record in India goes back about 150 years. A farming calendar can hold the experience of many more generations. In Kerala, farmers divide the year into 27 periods called njattuvela, each about two weeks long, named by the Sun's place among the stars. Each has its own expected rain and its own job. The Thiruvathira njattuvela, in late June, is known for steady rain and is the time to plant pepper vines. Calendars like this are a kind of climate record. When farmers say that the rain of a named period now comes late, or all at once, they are reporting a change. Scientists now compare such reports with instrument records. Often the two agree, and each catches things the other misses.",
    "examples": [
     "Millets such as ragi, jowar and bajra need much less water than paddy, and ripen even when the rain is patchy. Many farmers are sowing them again as the rain becomes less steady.",
@@ -408,7 +410,7 @@
    "concept": "People are doing two jobs at once: putting less greenhouse gas into the air, and getting ready for the changes",
    "status": "defined",
    "definition": "Mitigation means cutting the greenhouse gases we add, or taking them back out of the air. Adaptation means changing how we live, build and farm so that the changes do less harm.",
-   "description": "The first job is to make the things we need without adding greenhouse gas. Electricity can come from sunlight, wind and falling water. Buses, trains and scooters can run on that electricity. Buildings can be shaped to stay cool. Forests and mangroves that take in carbon can be protected. The second job is to get ready. Some change has already happened and more is on the way, because carbon dioxide stays in the air for centuries. So cities plan for heat and heavy rain. Farmers choose seeds and sowing dates to suit the new pattern. Both jobs are under way in India. A family can help with either, in ways that fit its own life. But the largest changes are ones people make together.",
+   "description": "The first job is to make the things we need without adding greenhouse gas. Electricity can come from sunlight, wind and falling water. Buses, trains and scooters can run on that electricity. Buildings can be shaped to stay cool. Forests and mangroves that take in carbon can be protected. The second job is to get ready. Some change has already happened, and further change is on the way, because carbon dioxide stays in the air for centuries. So cities plan for heat and heavy rain. Farmers choose seeds and sowing dates to suit the new pattern. Both jobs are under way in India. A family can help with either, in ways that fit its own life. But the largest changes are ones people make together.",
    "examples": [
     "Kochi's airport has run fully on its own solar panels since 2015. It was the first airport in the world to do so.",
     "Electricity from solar panels now costs about one-tenth of what it cost in 2010. India has set a goal of 500 gigawatts of power from sources other than fossil fuels by 2030.",
@@ -444,13 +446,14 @@
     }
    ],
    "art": "A side view of the Earth with a thin blue band high in the air labelled 'ozone', a patch over Antarctica drawn thin in 1985 and nearly filled in a second, later picture.",
-   "context": "This card tells a true story of countries agreeing to protect the air and succeeding, and says how that problem differs from global warming."
+   "context": "This card tells a true story of countries agreeing to protect the air and succeeding, and says how that problem differs from global warming.",
+   "one_view": "Satellites and balloons both measure the ozone layer recovering. No scientist disputes it."
   },
   {
    "concept": "How hot the Earth gets is not fixed: each bit of gas kept out of the air means less heating",
    "status": "defined",
-   "definition": "The Paris Agreement of 2015 is a promise by almost every country to hold the rise in the Earth's average temperature well below 2 degrees Celsius, and to try for 1.5.",
-   "description": "The bucket picture gives one more piece of news. The water level depends on the size of the hole, and people decide that. So the future temperature is not one number waiting for us. It depends on choices that have not been made yet. Around 2010, studies of the path the world was on pointed to about 4 degrees of heating by the year 2100. With the laws and plans now in place, the same kind of study points to between 2.5 and 3 degrees. That is still more than the Paris goal. But the number has moved, because people acted. No single line divides safe from unsafe. Each tenth of a degree avoided means less heat, gentler floods and more ice kept.",
+   "definition": "The Paris Agreement of 2015 is a promise by almost every country. They agreed to hold the rise in the Earth's average temperature well below 2 degrees Celsius. They also agreed to try for 1.5.",
+   "description": "The bucket picture gives one more piece of news. The water level depends on the size of the hole, and people decide that. So the future temperature is not one number waiting for us. It depends on choices that have not been made yet. Around 2010, studies of the path the world was on pointed to about 4 degrees of heating by the year 2100. With the laws and plans now in place, the same kind of study points to between 2.5 and 3 degrees. That is still more than the Paris goal. But the number has moved, because people acted. No single line divides safe from unsafe. Each tenth of a degree avoided means less heat, gentler floods and a larger amount of ice kept.",
    "examples": [
     "If the world stopped adding carbon dioxide, the temperature would stop rising within a few decades. It would not go on climbing for centuries, as people once feared.",
     "The carbon dioxide already added would stay for a very long time. So the temperature would level off, and it would come down only slowly."
@@ -462,7 +465,7 @@
     },
     {
      "who": "Young campaigners and many scientists from island countries",
-     "explanation": "They say that 2.5 degrees is far too much for low islands and for coral reefs, and that progress so far is too slow to celebrate. For them the 1.5 degree goal is a matter of keeping their homes."
+     "explanation": "They say that 2.5 degrees is far too much for low islands and for coral reefs. They say that progress so far is too slow to celebrate. For them the 1.5 degree goal is a matter of keeping their homes."
     }
    ],
    "art": "A fan of three dotted lines rising from today's temperature towards the year 2100: a steep one fading out labelled 'the old path', a middle one labelled 'today's plans', and a gentle one labelled 'the Paris goal'.",
@@ -511,8 +514,8 @@
   {
    "claim": "A little more carbon dioxide is good, because plants grow faster with it.",
    "who": "Some plant scientists and writers, pointing to satellite studies of a 'greening' Earth",
-   "for": "Plants build themselves from carbon dioxide. Satellites show that many regions, including parts of India, have become leafier since the 1980s, partly for this reason and partly because of farming and tree planting.",
-   "against": "The gain slows when plants run short of water or of nutrients in the soil. Experiments also find that rice and wheat grown in air with more carbon dioxide hold a little less protein, iron and zinc. And the heat and uneven rain that come with the gas can cancel the gain.",
+   "for": "Plants build themselves from carbon dioxide. Satellites show that many regions, including parts of India, have become leafier since the 1980s. The cause is partly this gas and partly farming and tree planting.",
+   "against": "The gain slows when plants run short of water or of the food they take from the soil. Experiments also find that rice and wheat grown in air with more carbon dioxide hold a little less protein, iron and zinc. And the heat and uneven rain that come with the gas can cancel the gain.",
    "status": "minority",
    "context": "Part of this claim is true and measured. The disagreement is over whether the good outweighs the harm, and most scientists think it does not."
   }
@@ -571,7 +574,7 @@
   "note": "A made-up story set at a ferry jetty in Kochi, Kerala. The people, the stuck gate and the conversation are imagined. What is real: the Earth's temperature is a balance between energy coming in and energy going out, carbon dioxide stays in the air for centuries, the sea on Kerala's coast is rising, and mangroves are being planted along that coast. A crowd at a gate is only a picture of the balance, and like every picture the story's own people notice where it stops fitting.",
   "text": [
    "The evening boat was late, and the jetty at Vypin was filling up. Ameena, who was ten, stood by the ticket window with her school bag between her feet. Behind the glass sat Mary chechi, who had sold ferry tickets here for twenty-two years.",
-   "People came in from the road in ones and twos. At the far end of the shed, a wide gate let them out onto the ramp, where a small boat shuttled across all day. Today one half of the gate was jammed shut. The shed was packed, and the air was hot with bodies.",
+   "People came in from the road in ones and twos. At the far end of the shed, a wide gate let them out onto the ramp, where a small boat shuttled across all day. Today one half of the gate was jammed shut. The shed was packed and hot.",
    "'Chechi, why are there so many people today?' asked Ameena. 'Is there a festival?'",
    "'Count them coming in,' said Mary chechi. 'One minute.'",
    "Ameena counted. 'About thirty.'",
@@ -580,7 +583,7 @@
    "On the bench by the window, old Varghese was mending a net. 'The sea is doing that,' he said, not looking up. 'When I was a boy, high tide stopped at the third step of the landing. Now it reaches the fifth. My cousin's front yard down the coast is under the water.'",
    "A college student called Joel, squashed beside the bench, shook his head. 'The sea has always gone up and down, uncle. Twenty thousand years ago this coast was many kilometres further out. It is natural.'",
    "'It took thousands of years then,' said Varghese. 'I am talking about one man's life.'",
-   "Ameena was only half listening. She was staring at the gate. In class that week they had learnt about the gases in the air that hold heat in. She had not really seen how a gas could heat anything. Now she thought she did.",
+   "Ameena was staring at the gate. In class that week they had learnt about the gases in the air that hold heat in. She had not really seen how a gas could heat anything. Now she thought she did.",
    "'Chechi,' she said slowly. 'The people from the road are the sunlight. The same number, every day. The gate is the way heat gets out to space. The gas is the jammed half. Nobody sent extra sunlight. The way out got narrower. So the heat piles up, until it pushes out as fast as it comes in.'",
    "'Then it settles by itself,' said Joel. 'You said so. The crowd stopped growing.'",
    "'It settled fuller,' said Ameena. 'And only because the gate stopped where it was. We are still pushing the real one shut, a little more each year.'",
@@ -591,7 +594,7 @@
    "'One morning's rust jammed it,' said Shylaja, wiping her hands. 'It will take all week to free it properly.'",
    "'And my cousin's yard?' said Varghese.",
    "Nobody answered at once. 'The gate will not bring it back,' said Mary chechi at last. 'She has moved to her daughter's place inland. The panchayat is planting kandal trees where the sea wall broke. There are two jobs, Varghese. Someone mends the gate. And someone looks after the people who are already squeezed.'",
-   "The boat's horn sounded. The crowd began to move. Ameena picked up her bag and looked round at the faces. An auntie with a basket of fish. Two boys in football jerseys. A man asleep on his feet. Not one of them had done anything wrong by coming to catch a boat. The jam was in the gate. A gate was a thing that people had built, so people could mend it.",
+   "The boat's horn sounded. The crowd began to move. Ameena picked up her bag and looked round at the faces. An auntie with a basket of fish. Two boys in football jerseys. Not one of them had done anything wrong by coming to catch a boat. The jam was in the gate. A gate was a thing that people had built, so people could mend it.",
    "But as she walked down the ramp, she kept turning over one more question. Shylaja was paid to hold that spanner. Who should hold the spanner for the real gate: the ones who had used it longest, or everybody at once?"
   ],
   "epiphany": "The Earth is not getting more sunlight. The way out for heat has been made narrower, so heat builds up until as much leaves as arrives, at a higher temperature. What people narrowed, people can widen again, though slowly, and meanwhile those already affected need care.",
@@ -620,11 +623,11 @@
    "evidence": "The bare ice cube should melt first, and the cube under three layers of cloth last. A hand under the same three layers feels hotter within a minute. One cloth gave two opposite results, so the cloth cannot be a source of heat."
   },
   "three": {
-   "who_am_i": "The carbon in your muscles and bones was in the air not long ago. A plant took it in, and you ate the plant, or an animal who ate the plant. With each breath out, you hand some back. So you are one of the places the carbon cycle passes through.",
+   "who_am_i": "The carbon in your muscles and bones was in the air not long ago. A plant took in that carbon, and you ate the plant, or an animal who ate the plant. With each breath out, you hand some back. So you are one of the places the carbon cycle passes through.",
    "what_is_life": "Living beings made the air. The oxygen in it was put there by tiny beings in the sea and by plants. Coal is forest that was never returned. Life is not only something that the climate happens to. Life is one of the makers of the climate.",
    "what_is_this_world": "The Earth's temperature is not a fixed fact about the Earth. It is a balance, kept from moment to moment by the Sun, the air, the sea, the ice and every living being together. Change one of them a little, and the balance point moves for all."
   },
-  "thread": "This lesson began with a sock and ended with a planet, and the same thing was true of both. The heat was never in the covering. It was in the flow, and the covering changed the flow. Once you see that, the line between you and the air gets harder to draw. The air is partly made of what living beings breathed out, and your body is partly made of what the air gave. Consciousness is the ground from which the Sun, the air and the breather all arise, and the carbon cycle is one visible way in which they are joined. Many scientists would stop at the chemistry and not take this last step, and their view is given below.",
+  "thread": "This lesson began with a sock and ended with a planet, and the same thing was true of both. The heat was never in the covering. It was in the flow, and the covering changed the flow. Once you see that, the line between you and the air gets harder to draw. The air is partly made of what living beings breathed out, and your body is partly made of what the air gave. Consciousness is the ground from which the Sun, the air and the breather all arise. The carbon cycle is one visible way in which they are joined. Many scientists would stop at the chemistry and not take this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Tirukkural, chapter 2 ('The greatness of rain'), kurals 11 and 20, by Tiruvalluvar",
@@ -644,7 +647,7 @@
   ],
   "science": [
    {
-    "text": "The oxygen in the air was made by living beings, first by cyanobacteria in the sea more than two billion years ago, and the carbon in living bodies is drawn from the air.",
+    "text": "The oxygen in the air was made by living beings. The first were cyanobacteria in the sea, more than two billion years ago. The carbon in living bodies is drawn from the air.",
     "status": "settled"
    },
    {
@@ -659,8 +662,8 @@
   "practice": {
    "title": "One breath, followed all the way",
    "mins": 3,
-   "say": "Sit comfortably and hold one palm a little in front of your mouth. Breathe out slowly onto your palm. Feel that the breath is hot and damp. That breath carries carbon dioxide. The carbon in it came from your last meal. Before that it was in a plant, and before that it was in the air. Now breathe in. This air has oxygen that a leaf or a tiny sea being gave out. Take three more slow breaths. With each one, quietly follow where the breath came from and where it goes next.",
-   "kid": "Hold your palm near your mouth. Breathe out slowly and feel the hot, damp air. That carbon came from your food, and before that from a plant, and before that from the air. Breathe in, and think of the leaf that gave out this oxygen. Do it three more times."
+   "say": "Sit comfortably and hold one palm a little in front of your mouth. Breathe out slowly onto your palm. Feel that the breath is hot and damp. That breath carries carbon dioxide. The carbon in that breath came from your last meal. Before that the carbon was in a plant, and before that in the air. Now breathe in. This air has oxygen that a leaf or a tiny sea being gave out. Take three more slow breaths. With each one, quietly follow where the breath came from and where it goes next.",
+   "kid": "Hold your palm near your mouth. Breathe out slowly and feel the hot, damp air. The carbon came from your food. Before that it was in a plant. Before that it was in the air. Breathe in, and think of the leaf that gave out this oxygen. Do it three more times."
   },
   "ask": [
    "The cloth made no heat, and yet your hand got hotter under it. Where else in your day does something small change a result without supplying anything?",
@@ -742,7 +745,2304 @@
    "Burning one litre of petrol gives about 2.3 kilograms of carbon dioxide."
   ],
   "flashcard_words": [
-   "climate", "average", "infrared", "energy", "energy balance", "greenhouse effect", "greenhouse gas", "atmosphere", "nitrogen", "oxygen", "water vapour", "carbon dioxide", "methane", "atom", "molecule", "glasshouse", "carbon", "carbon cycle", "parts per million", "fossil fuel", "coal", "Keeling Curve", "global warming", "climate change", "climate sensitivity", "monsoon", "glacier", "ice stupa", "meltwater", "sea level", "ice sheet", "mangrove", "millet", "emissions", "net zero", "mitigation", "adaptation", "solar power", "ozone layer", "ultraviolet", "Paris Agreement"
+   "climate",
+   "average",
+   "infrared",
+   "energy",
+   "energy balance",
+   "greenhouse effect",
+   "greenhouse gas",
+   "atmosphere",
+   "nitrogen",
+   "oxygen",
+   "water vapour",
+   "carbon dioxide",
+   "methane",
+   "atom",
+   "molecule",
+   "glasshouse",
+   "carbon",
+   "carbon cycle",
+   "parts per million",
+   "fossil fuel",
+   "coal",
+   "Keeling Curve",
+   "global warming",
+   "climate change",
+   "climate sensitivity",
+   "monsoon",
+   "glacier",
+   "ice stupa",
+   "meltwater",
+   "sea level",
+   "ice sheet",
+   "mangrove",
+   "millet",
+   "emissions",
+   "net zero",
+   "mitigation",
+   "adaptation",
+   "solar power",
+   "ozone layer",
+   "ultraviolet",
+   "Paris Agreement"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Climate",
+   "meaning": "The usual pattern of weather in a place, taken over about 30 years.",
+   "example": "Kerala has a wet, warm climate. Ladakh has a cold, dry one.",
+   "art": "Two small pictures: a rainy palm coast and a dry snowy valley."
+  },
+  {
+   "term": "Average",
+   "meaning": "One number that stands for many numbers. Add them all up and divide by how many there are.",
+   "example": "Marks of 6, 8 and 10 have an average of 8, because 24 divided by 3 is 8.",
+   "art": "Three stacks of blocks levelled into three equal stacks."
+  },
+  {
+   "term": "Infrared",
+   "meaning": "A kind of light that our eyes cannot see and our skin feels as heat.",
+   "example": "A wall that stood in the sun all day gives off infrared after sunset. Your palm feels it.",
+   "art": "A palm held near a warm wall with wavy red arrows."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that scientists count to follow how things heat, move and glow. It stays the same while everything else changes.",
+   "example": "Sunlight arrives as energy and leaves the Earth again as infrared energy. Science has no final answer to what energy is.",
+   "art": "A sun, an Earth and arrows labelled 'in' and 'out'."
+  },
+  {
+   "term": "Energy balance",
+   "meaning": "The state in which a planet sends out as much energy each second as it takes in.",
+   "example": "A bucket under a running tap, with a hole, stops rising when water out equals water in.",
+   "art": "A bucket with a tap above and a hole below, level marked."
+  },
+  {
+   "term": "Greenhouse effect",
+   "meaning": "The heating of the Earth's surface by gases in the air that slow the escape of infrared.",
+   "example": "Without it the Earth would average about minus 18 degrees Celsius, not plus 15.",
+   "art": "Infrared arrows rising from the ground, some turned back down by gas molecules."
+  },
+  {
+   "term": "Greenhouse gas",
+   "meaning": "A gas that lets sunlight pass and takes in infrared. Water vapour, carbon dioxide, methane and nitrous oxide are examples.",
+   "example": "Carbon dioxide is only about 4 parts in every 10,000 parts of air, yet it matters a lot.",
+   "art": "Four coloured dots among thousands of grey dots."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air that wraps round the Earth.",
+   "example": "Rain, clouds and wind all happen in the lowest part of the atmosphere.",
+   "art": "The Earth as a ball with a thin blue shell round it."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "The gas that makes up about 78 parts in every 100 of dry air.",
+   "example": "A balloon blown up with your breath holds mostly nitrogen. It lets infrared pass straight through.",
+   "art": "A balloon with many grey dots inside."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "The gas that makes up about 21 parts in every 100 of dry air and that most living beings breathe.",
+   "example": "A flame goes out when a glass is put over it, because the oxygen inside is used up.",
+   "art": "A leaf giving out small blue bubbles."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as an invisible gas in the air.",
+   "example": "Wet clothes dry because the water leaves them as vapour. A cold tumbler gets drops on it as vapour turns back to water.",
+   "art": "A wet cloth with faint wavy lines rising from it."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas made of one carbon atom and two oxygen atoms. Living beings breathe it out and plants take it in.",
+   "example": "A fizzy drink has carbon dioxide in it, and so does your breath on a cold morning.",
+   "art": "A three-ball model with one grey ball between two red balls."
+  },
+  {
+   "term": "Methane",
+   "meaning": "A gas made of one carbon atom and four hydrogen atoms. It is a strong greenhouse gas and stays in the air for about 12 years.",
+   "example": "Methane rises from flooded paddy fields, marshes, rubbish heaps and the stomachs of cattle.",
+   "art": "A paddy field with small bubbles rising from the water."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building piece of matter. Everything is made of atoms.",
+   "example": "A carbon atom and two oxygen atoms join to make one carbon dioxide molecule.",
+   "art": "Three small coloured balls."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+   "art": "A bent three-ball water molecule."
+  },
+  {
+   "term": "Glasshouse",
+   "meaning": "A building with clear walls and a clear roof, used to grow plants. Also called a greenhouse.",
+   "example": "Farmers near Ooty grow flowers under plastic tunnels, which work like a glasshouse.",
+   "art": "A small glass building full of green plants."
+  },
+  {
+   "term": "Carbon",
+   "meaning": "An atom that is in all living things and in coal, oil and gas.",
+   "example": "The black in a burnt chapati is mostly carbon. Your own body holds a lot of carbon.",
+   "art": "A black lump labelled 'carbon' beside a leaf."
+  },
+  {
+   "term": "Carbon cycle",
+   "meaning": "The path that carbon takes between the air, living beings, the sea and rocks.",
+   "example": "A coconut tree takes carbon from the air. Fungi on a fallen leaf breathe the carbon back out.",
+   "art": "A loop of arrows through air, tree, cow, mushroom and sea."
+  },
+  {
+   "term": "Parts per million",
+   "meaning": "A way to say how small a part is. Written ppm, it counts how many in every million.",
+   "example": "420 parts per million means 420 of every million molecules of air are carbon dioxide.",
+   "art": "A big square of a million tiny dots with 420 coloured."
+  },
+  {
+   "term": "Fossil fuel",
+   "meaning": "Coal, oil or natural gas, made from the bodies of plants and tiny sea beings buried for millions of years.",
+   "example": "Petrol for a scooter is made from oil. Burning it gives carbon dioxide.",
+   "art": "A layer cake of earth with a black coal seam."
+  },
+  {
+   "term": "Coal",
+   "meaning": "A black rock made from plants buried in swamps for millions of years. It burns.",
+   "example": "Much of India's coal lies in Jharkhand, Odisha and Chhattisgarh.",
+   "art": "A heap of black coal on a truck."
+  },
+  {
+   "term": "Keeling Curve",
+   "meaning": "The graph of carbon dioxide in the air, measured at Mauna Loa in Hawaii every day since 1958.",
+   "example": "It rises year after year, with a small wave each year as northern forests grow and rest.",
+   "art": "A zig-zag line climbing from 315 to above 420."
+  },
+  {
+   "term": "Global warming",
+   "meaning": "The rise in the Earth's average surface temperature since the late 1800s.",
+   "example": "The average is now a little over 1 degree Celsius higher than in 1850 to 1900.",
+   "art": "A thermometer with a mark climbing up it."
+  },
+  {
+   "term": "Climate change",
+   "meaning": "The wider set of changes in rain, ice, seas and seasons that come with a changing climate.",
+   "example": "Heavier bursts of monsoon rain and shrinking glaciers are parts of climate change.",
+   "art": "A rain calendar and a melting glacier side by side."
+  },
+  {
+   "term": "Climate sensitivity",
+   "meaning": "How many degrees the Earth's average would finally rise if carbon dioxide doubled.",
+   "example": "The best estimate is about 3 degrees, with a likely range of 2.5 to 4.",
+   "art": "A dial from 1 to 6 with a green band."
+  },
+  {
+   "term": "Monsoon",
+   "meaning": "The winds and rains that come to India from the sea in summer.",
+   "example": "Kerala's rain begins with the monsoon, usually in early June.",
+   "art": "Dark clouds over a green paddy field."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A large body of ice on land that flows slowly downhill under its own weight.",
+   "example": "The Gangotri glacier in Uttarakhand is where the river Ganga begins.",
+   "art": "A grey-white river of ice between rock walls."
+  },
+  {
+   "term": "Ice stupa",
+   "meaning": "A cone of ice made by spraying stream water into freezing air, to store winter water for spring.",
+   "example": "Sonam Wangchuk and his students built the first one in Ladakh in 2013.",
+   "art": "A tall white cone of ice beside a village."
+  },
+  {
+   "term": "Meltwater",
+   "meaning": "Water made when ice or snow melts.",
+   "example": "In spring, meltwater from snow fills the streams of Ladakh.",
+   "art": "A stream running out from under a snowfield."
+  },
+  {
+   "term": "Sea level",
+   "meaning": "The average height of the sea's surface.",
+   "example": "Since 1900 the sea level has risen by more than 20 centimetres.",
+   "art": "A tide gauge post standing in the sea."
+  },
+  {
+   "term": "Ice sheet",
+   "meaning": "A huge, thick layer of ice on land that covers a whole region. Greenland and Antarctica have the two big ones.",
+   "example": "Ice that slides off an ice sheet into the sea adds water to the sea.",
+   "art": "A white dome of ice with the sea at its edge."
+  },
+  {
+   "term": "Mangrove",
+   "meaning": "A kind of tree who grows with the roots in salty water. Their tangled roots slow waves.",
+   "example": "The Sundarbans in West Bengal and Bangladesh is a huge mangrove forest.",
+   "art": "Mangrove trees on stilt roots in shallow water."
+  },
+  {
+   "term": "Millet",
+   "meaning": "A small, hardy grain such as ragi, jowar or bajra, who grows well with little water.",
+   "example": "Many farmers in the Deccan sow ragi and jowar again because the rain is less steady.",
+   "art": "A head of ragi beside a bowl of ragi porridge."
+  },
+  {
+   "term": "Emissions",
+   "meaning": "The greenhouse gases that people's activities put into the air.",
+   "example": "Making cement, burning coal in a power plant and driving a petrol car all give emissions.",
+   "art": "A chimney with a grey plume labelled 'carbon dioxide'."
+  },
+  {
+   "term": "Net zero",
+   "meaning": "Adding no more greenhouse gas to the air than is taken out again.",
+   "example": "India has promised to reach net zero by 2070.",
+   "art": "A set of scales with equal amounts in and out."
+  },
+  {
+   "term": "Mitigation",
+   "meaning": "Cutting the greenhouse gases we add, or taking them out of the air.",
+   "example": "Running an airport on solar panels is mitigation.",
+   "art": "Solar panels beside a runway."
+  },
+  {
+   "term": "Adaptation",
+   "meaning": "Changing how we live, build and farm so that changes do less harm.",
+   "example": "Painting a roof white and giving heat warnings are adaptation.",
+   "art": "A woman painting a flat roof white."
+  },
+  {
+   "term": "Solar power",
+   "meaning": "Electricity made from sunlight by solar panels.",
+   "example": "Kochi's airport runs on its own solar panels.",
+   "art": "A row of blue panels on a roof."
+  },
+  {
+   "term": "Ozone layer",
+   "meaning": "A high layer of ozone gas that takes in most of the Sun's harmful ultraviolet light.",
+   "example": "Countries repaired it by stopping the gases that harmed it. It is slowly healing.",
+   "art": "A thin blue band high above the Earth."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "A kind of light our eyes cannot see, from the Sun, that can burn skin.",
+   "example": "Sunburn on a beach day comes from ultraviolet light.",
+   "art": "A purple wave arrow reaching a child's shoulder."
+  },
+  {
+   "term": "Paris Agreement",
+   "meaning": "A promise made in 2015 by almost every country to hold the rise in average temperature well below 2 degrees Celsius.",
+   "example": "Countries bring their own plans and report how they are doing.",
+   "art": "Many flags round a table."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Gate Game: a team game about two jobs, cutting air and getting ready",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. Alone, play all the hands yourself.",
+   "context": "This is a team card game. Everyone plays for one town over ten events, and the town is safe only if the team does both jobs: cutting the gases and getting ready.",
+   "setup": [
+    {
+     "art": "A table with a air counter strip numbered 0 to 10 with a coin at 4, and a harm track numbered 0 to 11.",
+     "caption": "1. Draw a air strip from 0 to 10 and a harm track from 0 to 11. Put a coin at air 4 and another at harm 0."
+    },
+    {
+     "art": "Two piles of cards: ten event cards face down, and twenty-four action cards face down, with three cards in each player's hand.",
+     "caption": "2. Shuffle the ten event cards and the twenty-four action cards. Deal three action cards to each player."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "10 event cards (base harm is on the card)",
+     "items": [
+      "A heatwave hits a big city. Base harm 3.",
+      "A burst of monsoon rain floods a low street. Base harm 2.",
+      "A cyclone comes in from the sea. Base harm 4.",
+      "The rains come late and the seedlings dry. Base harm 3.",
+      "A lake of glacier water rises in the hills. Base harm 2.",
+      "A hot night passes with no cooling. Base harm 3.",
+      "A river floods the fields. Base harm 4.",
+      "A village water tank runs low in spring. Base harm 2.",
+      "A sea storm eats a stretch of beach. Base harm 3.",
+      "A very hot summer dries a pond. Base harm 3."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 Cut cards",
+     "items": [
+      "Cut: a bus route switches to electric buses. Move the air counter down 1.",
+      "Cut: solar panels go on every school roof. Move the air counter down 1.",
+      "Cut: a power plant swaps coal for wind power. Move the air counter down 1.",
+      "Cut: street lights change to low-power lamps. Move the air counter down 1.",
+      "Cut: a leaking cooking-gas pipe is mended. Move the air counter down 1.",
+      "Cut: a rubbish heap's methane is collected and used. Move the air counter down 1.",
+      "Cut: a railway line is electrified. Move the air counter down 1.",
+      "Cut: a village shares a clean cooking stove. Move the air counter down 1.",
+      "Cut: a forest is saved from clearing. Move the air counter down 1.",
+      "Cut: a factory runs on its own solar panels. Move the air counter down 1.",
+      "Cut: a bus stand is built so that more people walk or cycle. Move the air counter down 1.",
+      "Cut: a farm pond stops its paddy field bubbling methane by drying the field in mid-season. Move the air counter down 1."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "12 Ready cards",
+     "items": [
+      "Ready: a heat warning goes out by phone. Take away 1 harm from this event.",
+      "Ready: roofs are painted white. Take away 1 harm from this event.",
+      "Ready: a belt of mangrove is planted. Take away 1 harm from this event.",
+      "Ready: a new drain carries heavy rain away. Take away 1 harm from this event.",
+      "Ready: an ice stupa stores winter water. Take away 1 harm from this event.",
+      "Ready: a seed bank hands out millet seed. Take away 1 harm from this event.",
+      "Ready: houses are raised on tall bases. Take away 1 harm from this event.",
+      "Ready: free drinking-water points open. Take away 1 harm from this event.",
+      "Ready: a school becomes a flood shelter. Take away 1 harm from this event.",
+      "Ready: a recharge pit lets rain soak into the ground. Take away 1 harm from this event.",
+      "Ready: a bus stop gets shade and a water pot. Take away 1 harm from this event.",
+      "Ready: a weather radio warns every fishing boat. Take away 1 harm from this event."
+     ]
+    },
+    {
+     "kind": "sheet",
+     "title": "Air extra table",
+     "items": [
+      "Air 0, 1 or 2: no extra harm.",
+      "Air 3, 4 or 5: 1 extra harm.",
+      "Air 6, 7 or 8: 2 extra harm.",
+      "Air 9 or 10: 3 extra harm."
+     ]
+    }
+   ],
+   "rules": [
+    "This game is cooperative. All players win together or lose together, and everyone may talk about every move.",
+    "The air counter shows how much heat-catching gas is in the air. When it is higher, every event does more harm.",
+    "Start with the air counter on 4 and the harm track on 0. Each player holds 3 action cards.",
+    "Turn over the top event card. Say its base harm out loud.",
+    "Go round the table, one card each, until 4 action cards have been played this round. With 2 players, each plays 2. With 3 players, the first player also plays a second card. With 4 players, each plays 1. Begin the next round with the next player.",
+    "A Cut card moves the air counter down 1. The counter never goes below 0.",
+    "A Ready card takes away 1 harm from this event. Each Ready card played this round counts.",
+    "After each card, draw back up to 3 cards. When the draw pile is empty, shuffle the discards to make a new pile.",
+    "When 4 cards have been played, work out the harm for this event. Harm is the base harm, plus the extra harm from the air table, minus the Ready cards played. Harm is never below 0. Move the harm track up by that amount.",
+    "Then the world adds more heat-catching gases: move the air counter up 1. The counter never goes above 10.",
+    "If the harm track reaches 11 or more, the town has too much harm and the game ends. Everyone loses.",
+    "If you finish all ten events with harm 10 or less, everyone wins.",
+    "To make it harder, start the air counter on 5. To make it easier, start it on 3."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards and the sheets. Shuffle the event cards and the action cards in two piles. Set the air counter to 4 and the harm track to 0. Deal three action cards to each player.",
+     "say": "We are one team and one town. Two jobs matter: Cut cards cut the gases, and Ready cards get us ready for the harm. Why might we need both?",
+     "kid": "Cut out the cards. Set the air to 4 and the harm to 0. Take three action cards each.",
+     "adult": false,
+     "parent": "Read the rules once together. Encourage the child to lead the team's talk."
+    },
+    {
+     "id": "g1s2",
+     "mins": 8,
+     "do": "Play the first four events. Turn over an event. Play four action cards. Work out the harm. Move the air up 1. Keep the talk open. Let the child say why each card was chosen.",
+     "say": "What is the harm worth this round? Which card did we need most? Is the air strip going up too fast?",
+     "kid": "Play four events. After each, say what the team's cards did.",
+     "adult": false,
+     "parent": "Do the harm sum aloud and slowly: base, plus extra from the air table, minus Ready cards.",
+     "ask": [
+      {
+       "q": "Why did the town need Cut cards, if Ready cards take harm away at once?",
+       "good": [
+        "Cut cards slow the air strip, so later events have less extra harm.",
+        "Ready cards help now, and Cut cards help for all the later events too."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 8,
+     "do": "Play events 5 to 10. If the harm track reaches 11 at any time, stop and talk about what the team would change. If you finish, count the harm on the track.",
+     "say": "How is the air strip now? How much harm is left to spare? What should we play next?",
+     "kid": "Play the last six events. Watch the air strip and the harm track.",
+     "adult": false
+    },
+    {
+     "id": "g1s4",
+     "mins": 4,
+     "do": "Talk. Did you win or lose? Which job did you play more? What changes if the whole team starts the game with the air on 5 instead of 4?",
+     "say": "Cut cards help later. Ready cards help now. Which of the two does a real town need more? Who should decide?",
+     "kid": "Did the team win? Which job did you use more? What would you change next time?",
+     "adult": false,
+     "parent": "There is no one right mix of cards. The game shows that both jobs matter, and that the air strip rises each round unless people cut.",
+     "think": "Where in your own town would a Cut card, and where would a Ready card, make the biggest difference?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Ice Under a Blanket: does a cloth make heat?",
+   "mins": 40,
+   "days": 1,
+   "question": "A cloth is wrapped round an ice cube. Does the ice melt faster, slower or at the same speed as a bare cube? And what does the same cloth do to your hand?",
+   "predict": "Guess which of the three ice cubes melts first and which melts last. Say why you think so. Also guess what the cloth will do to your hand.",
+   "fair_test": "Three ice cubes of the same size come from the same tray at the same moment. Each sits in an identical steel katori in the same shady spot, away from a fan and from sunshine. Only the wrapping changes: none, one cloth, three cloths. The cloths are dry and the same kind. Each cube stays for the same 20 minutes. The hand test uses the same cloth, folded three times, on one hand while the other hand stays bare.",
+   "results_table": [
+    "Katori",
+    "Wrapping",
+    "Ice left after 20 minutes (large, medium, small, none)",
+    "Spoonfuls of melt water",
+    "Which hand felt hotter?"
+   ],
+   "materials": [
+    {
+     "item": "3 ice cubes of the same size from one tray",
+     "qty": 3,
+     "buy": "b-icetray"
+    },
+    {
+     "item": "3 identical steel katoris",
+     "qty": 3
+    },
+    {
+     "item": "a steel tray or plate to stand them on",
+     "qty": 1
+    },
+    {
+     "item": "an old cotton cloth, cut into 4 equal pieces about 30 centimetres square",
+     "qty": 4,
+     "buy": "b-cloth"
+    },
+    {
+     "item": "rubber bands",
+     "qty": 3,
+     "buy": "b-rubber"
+    },
+    {
+     "item": "a steel teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a digital fever thermometer (optional, for the hand test)",
+     "qty": 1,
+     "buy": "b-thermo"
+    },
+    {
+     "item": "paper and a pencil for the table",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Then write three short lines: what I think, what I saw, and why.",
+   "context": "In this experiment you test what a cloth really does to heat. You find that the same cloth keeps ice cold and a hand hot, so the cloth makes no heat of its own.",
+   "setup": [
+    {
+     "art": "Three steel katoris on a tray, each with one ice cube, one bare, one with a single cloth tied on with a rubber band, one with three cloths.",
+     "caption": "1. Put one cube in each katori. Leave A bare. Wrap B in one cloth. Wrap C in three cloths."
+    },
+    {
+     "art": "The tray with the three katoris on a shady shelf, with a clock beside it showing the start time.",
+     "caption": "2. Stand the tray in a shady spot away from a fan. Write down the time."
+    },
+    {
+     "art": "A child with one hand wrapped in three layers of cloth and the other hand bare, resting on a table.",
+     "caption": "3. Wrap one hand in three layers and keep the other bare for two minutes."
+    },
+    {
+     "art": "Three katoris unwrapped in a row, with different amounts of ice and water, and a teaspoon beside them.",
+     "caption": "4. After 20 minutes, unwrap each cube and count the spoonfuls of melt water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Put three steel katoris on a tray. Take three ice cubes of the same size from one tray. Ask your child to guess before anything is touched.",
+     "say": "Here are three ice cubes. One stays bare. One gets one cloth. One gets three cloths. Which will melt first, and why do you think so?",
+     "kid": "Guess which cube melts first and which melts last. Say why.",
+     "adult": false,
+     "parent": "Write the guess down and do not correct it. A guess that the cloth will warm the ice is as welcome as one that the cloth will protect it.",
+     "ask": [
+      {
+       "q": "Where do you think the heat that melts the ice comes from?",
+       "good": [
+        "The warm air of the room, or the tray, or the hand that held it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Put one cube in each katori. Leave katori A bare. Wrap katori B in one cloth. Wrap katori C in three cloths. Wrap round the sides and over the top. Tie each wrap with a rubber band.",
+     "say": "We wrap the outside of the katori, so the melt water stays inside and the cloth stays dry. Why is it good to keep the cloth dry?",
+     "kid": "Put one cube in each katori. Wrap B in one cloth. Wrap C in three cloths. Leave A bare.",
+     "adult": false,
+     "parent": "If the cubes are different sizes, use the three most alike. Do this quickly, because ice starts melting as soon as it leaves the freezer."
+    },
+    {
+     "id": "s3",
+     "mins": 2,
+     "do": "Carry the tray to a shady spot away from a fan and from direct sunshine. Write down the time. The cubes must now stay untouched for 20 minutes.",
+     "say": "Look at the clock. We will open them at the time that is 20 minutes from now.",
+     "kid": "Put the tray in the shade. Write down the time.",
+     "adult": false,
+     "wait": "Leave the cubes for 20 minutes in all"
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Now the hand test. Fold the extra cloth into three layers and wrap it round one of your child's hands. Keep the other hand bare. Both hands rest on the table for two minutes. Then your child touches the back of each hand to a cheek. If you have a fever thermometer, hold its tip in the palm of each hand for a minute. Write the numbers.",
+     "say": "Which hand do you think will be hotter after two minutes? Why do you think so?",
+     "kid": "Wrap one hand in three layers. Keep the other bare. Wait two minutes. Then feel each one on your cheek.",
+     "adult": false,
+     "parent": "The wrapped hand should feel hotter, and the thermometer, if used, should read about a degree or more higher. Hands differ, so ask your child to say what they feel, not what they expect.",
+     "ask": [
+      {
+       "q": "The same cloth kept the ice cold and made the hand hot. Did the cloth make heat or cold?",
+       "good": [
+        "Neither. It slowed the heat moving through it.",
+        "A good answer says the cloth changed how fast heat passed, and made none itself."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 11,
+     "do": "While you wait, ask your child to draw the three katoris. Add arrows for heat coming in from the room. Make the arrows thinner where a cloth is in the way. Let the child say where else heat could come from.",
+     "say": "Draw where the heat comes from and where it goes. Which arrows are thin, and why?",
+     "kid": "Draw the three katoris. Draw arrows for heat coming in. Make the arrows thin where there is cloth.",
+     "adult": false,
+     "parent": "The heat comes from the room's air, which is warmer than the ice. Do not open the wraps early, because that lets heat in and spoils the test.",
+     "wait": "Open the cubes when 20 minutes have passed since step 3"
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Unwrap the cubes at the 20 minute mark. Look at each cube and note whether the ice left is large, medium, small or none. Spoon the melt water from each katori into a clean katori and count the spoonfuls.",
+     "say": "Which cube has the most ice left? Which has the most water? Is that what you guessed?",
+     "kid": "Unwrap the cubes. Look at the ice left. Count the spoonfuls of water.",
+     "adult": false,
+     "parent": "Expect the bare cube to have melted most and the three-cloth cube least. If the room is very hot, check at 10 minutes. If it is cold, check at 30 minutes. If you have no freezer, use steel tumblers of chilled drinking water, one bare and one wrapped, and compare how cold they feel after 20 minutes."
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Write the three lines: what I think, what I saw, and why. Then say what the test cannot show. The cloth slows heat mostly by holding still air. Greenhouse gases catch infrared. So the test shows the slowing, and not how the gases do it.",
+     "say": "The cloth made no heat and no cold. It slowed the heat moving through it. What in the air above us might slow heat in the same way?",
+     "kid": "Write what you thought, what you saw, and why. The cloth made no heat. It slowed heat down.",
+     "adult": false,
+     "parent": "This is the picture that the rest of the lesson uses. Keep the words 'slows the heat' and avoid 'the cloth is warm'.",
+     "think": "Where else does something slow heat without making any, such as a lid on a pot or a thick quilt?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Floating ice and land ice: which melting raises the water?",
+   "mins": 40,
+   "days": 1,
+   "question": "When ice melts into water, does the water level rise? Does it matter if the ice was floating in the water or standing on land above the water?",
+   "predict": "Guess whether the level will rise in the tub with floating ice, in the tub with ice on a steel glass, in both or in neither. Say why you think so.",
+   "fair_test": "Two identical clear tubs hold the same depth of water and the same upturned steel glass. Each gets the same number of ice cubes from the same tray. Only the place of the ice changes: floating in the water, or standing on the glass above the water. The level is marked on the outside after the ice is in place, so that the mark shows the starting height. Both tubs stand side by side for the same 30 minutes.",
+   "results_table": [
+    "Tub",
+    "Where the ice was",
+    "Level mark at the start (centimetres from the bottom)",
+    "Level after 30 minutes (centimetres)",
+    "Change (millimetres)"
+   ],
+   "materials": [
+    {
+     "item": "2 identical clear plastic tubs about 10 centimetres wide, such as curd tubs or clear containers",
+     "qty": 2
+    },
+    {
+     "item": "2 identical small steel glasses, for standing upside down in the tubs",
+     "qty": 2
+    },
+    {
+     "item": "6 ice cubes of the same size",
+     "qty": 6,
+     "buy": "b-icetray"
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pen or a piece of tape to mark the level on the outside",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Then write what I think, what I saw and why. Draw the two tubs at the start and the end.",
+   "context": "In this experiment you find out which kind of melting ice raises the sea. The answer explains why melting sea ice does not raise the sea, but melting glaciers on land do.",
+   "setup": [
+    {
+     "art": "Two clear tubs with the same depth of water and an upturned steel glass in each.",
+     "caption": "1. Put water about 5 centimetres deep in each tub and stand a steel glass upside down in each."
+    },
+    {
+     "art": "In one tub three ice cubes float in the water. In the other tub three cubes sit on the base of the upturned glass, above the water.",
+     "caption": "2. Float three cubes in tub A. Stand three cubes on the glass in tub B."
+    },
+    {
+     "art": "A pen mark on the outside of each tub at the level of the water, with a clock beside the tubs.",
+     "caption": "3. Mark the water level on the outside of each tub. Write the time."
+    },
+    {
+     "art": "The two tubs after 30 minutes, with a gap between the pen mark and the new level in tub B.",
+     "caption": "4. After 30 minutes, measure how far the water is above each mark."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Put about 5 centimetres of water in each tub. Stand one steel glass upside down in each tub, so that its base stays above the water. Make the two tubs match.",
+     "say": "We make the two tubs as alike as we can. Why does that matter for a fair test?",
+     "kid": "Fill both tubs to the same depth. Stand a steel glass upside down in each.",
+     "adult": false,
+     "parent": "Use water from the tap at room temperature. Check that the base of each steel glass stands well above the water."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "Float three ice cubes in tub A, next to the glass. Stand three ice cubes on the base of the glass in tub B. Then mark the water level on the outside of both tubs with a pen or tape, and write the time.",
+     "say": "Before we wait, guess. Will the water in either tub go up when the ice melts? Why do you think so?",
+     "kid": "Float three cubes in A. Put three cubes on the glass in B. Mark both water levels.",
+     "adult": false,
+     "parent": "Mark the level after the ice is in place. That way the mark already includes the room that floating ice takes up."
+    },
+    {
+     "id": "e2s3",
+     "mins": 20,
+     "do": "Leave both tubs in a shady place for about 30 minutes in all, away from a fan. Meanwhile ask your child to draw what is happening to the ice in each tub.",
+     "say": "In tub B, where does the melt water go? In tub A, where was the ice already?",
+     "kid": "Wait. Draw what is happening to the ice in each tub.",
+     "adult": false,
+     "parent": "If the ice has not all melted in 30 minutes because the room is cold, wait until it has. If the room is very hot, check at 20 minutes.",
+     "wait": "Leave the tubs for 30 minutes in all"
+    },
+    {
+     "id": "e2s4",
+     "mins": 6,
+     "do": "Measure the gap between each pen mark and the new water level with the ruler. Write the numbers in millimetres.",
+     "say": "Which tub went up? By how much? Is this what you guessed?",
+     "kid": "Measure the gap between each mark and the new level.",
+     "adult": false,
+     "parent": "Tub B should rise by about half a centimetre to a centimetre. Tub A should show no change, or a change of a millimetre or two from small errors in marking.",
+     "ask": [
+      {
+       "q": "Why did the water not rise when the floating ice melted?",
+       "good": [
+        "The floating ice already pushed aside as much water as its own melted water.",
+        "A good answer says that the ice was already making room for its own water."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s5",
+     "mins": 4,
+     "do": "Write what I think, what I saw and why. Then say what the test cannot show. The sea is much larger than a tub, and sea water is salty. The test shows the idea, not the exact size of sea level rise.",
+     "say": "Melting sea ice floats. Melting glaciers on land do not. Which one raises the sea?",
+     "kid": "Write what you thought, what you saw, and why. Say which kind of ice raises the sea.",
+     "adult": false,
+     "parent": "The ice cubes here stand for two real things. One is ice already floating in the sea. The other is ice on land, such as a glacier or a big ice sheet."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The bucket on paper: where does the water level settle?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you do the sums for a bucket with a tap and a hole, to find where the level stops rising. It shows how a smaller hole raises the balance point, as fewer ways out of the air do for the Earth.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator (optional)",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Work out six minutes of bucket levels on paper, then change the hole and work out again."
+    }
+   ],
+   "record": "Write the two tables of water levels and one sentence on where each level settled.",
+   "setup": [
+    {
+     "art": "A paper table with columns for minutes 1 to 6 and a column for the water level in millilitres.",
+     "caption": "1. Draw a table with six rows, one for each minute."
+    },
+    {
+     "art": "A bucket picture with a tap above and a hole near the bottom, with two arrows labelled 'in' and 'out'.",
+     "caption": "2. Draw a bucket, a tap and a hole. Write 'in' and 'out' on the arrows."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Say the rule aloud. Each minute, half of the water in the bucket leaves through the hole. Then 64 millilitres arrive from the tap. The bucket starts empty. Work out the level after minute 1.",
+     "say": "At the start the bucket is empty. Half of nothing leaves. Then 64 millilitres arrive. What is the level after minute 1?",
+     "kid": "Rule: half the water leaves. Then 64 more arrive. Start empty. Find the level after minute 1.",
+     "adult": false,
+     "parent": "The level after minute 1 is 64 millilitres."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Work out minutes 2 to 6. Each time, take half of the old level and add 64. The levels should read 64, 96, 112, 120, 124 and 126. Ask your child to guess where the level will settle.",
+     "say": "Is the level still going up? Is it going up by less each time? Where do you think it stops?",
+     "kid": "Find the levels for minutes 2 to 6. Guess where the level will stop.",
+     "adult": false,
+     "parent": "The level settles at 128, where half of 128 leaving equals the 64 coming in. Let your child see this for themselves from the pattern of smaller steps."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Now make the hole smaller. Only one quarter of the water leaves each minute, and 64 millilitres still arrive. Work out five minutes. The levels should read 64, 112, 148, 175 and about 195. Ask where this level will settle.",
+     "say": "The tap has not changed. Only the hole is smaller. Will the level settle higher or lower than before? How high?",
+     "kid": "Now only a quarter leaves each minute. Find five minutes of levels. Guess where it settles.",
+     "adult": false,
+     "parent": "This level settles at 256, because a quarter of 256 is 64. The hole is half as big in effect, and the settled level is twice as high."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Ask your child what the tap, the hole and the water level stand for on the Earth. Write one sentence of your own.",
+     "say": "Sunlight is the tap. The hole is the way heat leaves. What does a smaller hole do to the Earth's temperature?",
+     "kid": "What stands for sunlight? What stands for the way heat leaves? What does a smaller hole do?",
+     "adult": false,
+     "parent": "Greenhouse gases make the way out for heat narrower. The temperature then rises until as much heat leaves as arrives.",
+     "think": "What would the level do if the tap ran faster and the hole stayed the same?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Spread out or piled up: which ice lasts longer?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you compare the same ice melting in two shapes. It shows why a tall cone of ice, like a Ladakh ice stupa, melts slowly.",
+   "materials": [
+    {
+     "item": "6 ice cubes of the same size",
+     "qty": 6,
+     "buy": "b-icetray"
+    },
+    {
+     "item": "2 identical steel plates",
+     "qty": 2
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a steel teaspoon",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Arrange the ice two ways, wait 20 minutes, then compare."
+    }
+   ],
+   "record": "Draw the two plates at the start and after 20 minutes, and write which lasted longer.",
+   "setup": [
+    {
+     "art": "One steel plate with three ice cubes piled in a tight heap, and another plate with three cubes spaced apart.",
+     "caption": "1. Pile three cubes on plate A. Spread three cubes apart on plate B."
+    },
+    {
+     "art": "The two plates side by side in the shade, with a clock and a spoon.",
+     "caption": "2. Stand both plates in the same shady spot and note the time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 4,
+     "do": "Take six cubes from one tray at the same time. Ask your child to guess which plate keeps its ice longer, and why.",
+     "say": "Same ice, same plates, same place. Only the shape of the ice changes. Which plate do you think keeps its ice longer?",
+     "kid": "Guess which plate keeps its ice longer. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. Write it down."
+    },
+    {
+     "id": "a2s2",
+     "mins": 4,
+     "do": "Pile three cubes touching on plate A. Put three cubes on plate B with a finger-width of space between them. Place both in the shade and write the time.",
+     "say": "On which plate do more faces of the ice touch the air?",
+     "kid": "Pile three cubes on plate A. Spread three on plate B.",
+     "adult": false
+    },
+    {
+     "id": "a2s3",
+     "mins": 12,
+     "do": "Wait 20 minutes. During the wait, ask your child to draw each plate and to colour the parts of the ice that touch the air.",
+     "say": "Colour the sides of the ice that the air can touch. Which plate has more coloured sides?",
+     "kid": "Wait. Draw each plate. Colour the sides the air touches.",
+     "adult": false,
+     "wait": "Leave the plates for 20 minutes in all"
+    },
+    {
+     "id": "a2s4",
+     "mins": 5,
+     "do": "At 20 minutes, look at the ice and the water on each plate. Say which plate has more ice left. Link it to the ice stupa, where a tall cone has little surface for its size.",
+     "say": "Which plate kept more ice? How does that explain why a tall cone of ice lasts through spring?",
+     "kid": "Look at both plates. Which kept more ice? Why?",
+     "adult": false,
+     "parent": "Piled ice should last longer. Ice touches the warm air only on its outer faces, so a pile has less of it exposed.",
+     "think": "How could a village build an ice stupa taller and still keep its surface small for its size?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Ask someone who has watched the rain for years",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you ask an older person about how the weather has changed in your place. It shows how people's own records and instrument records can be put side by side.",
+   "materials": [
+    {
+     "item": "paper and a pencil for notes",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Choose a person, ask four questions, write down what they say and compare it with something measured."
+    }
+   ],
+   "record": "Write down what the person said, in their own words, and one thing you could measure to check it.",
+   "setup": [
+    {
+     "art": "A child sitting with an older neighbour at a door, writing notes in a notebook.",
+     "caption": "1. Choose an older person you know, such as a neighbour, a shopkeeper, a farmer or a teacher."
+    },
+    {
+     "art": "A notebook page with four questions and spaces for answers.",
+     "caption": "2. Write four questions on a page before you meet."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Choose a grown-up who has lived in your place for many years. This may be a neighbour, a shopkeeper, a farmer, a fisher or a teacher. Plan four questions. Example: When did the rains start when you were young? Do they start at the same time now?",
+     "say": "Who in your place has watched the weather for a long time? What would you most like to ask?",
+     "kid": "Choose a person. Write four questions about rain and heat.",
+     "adult": false
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Ask the questions and write the answers in the person's own words. Ask about the first rain, the hottest months, the water in wells or streams, and what the person grew or caught.",
+     "say": "Please tell me how the rain and the heat were when you were young. What has changed, and what has not?",
+     "kid": "Ask your questions. Write the answers in their words.",
+     "adult": false,
+     "parent": "Some people will say much has changed and some will say little. Both answers are data. Do not argue with what the person remembers."
+    },
+    {
+     "id": "a3s3",
+     "mins": 9,
+     "do": "Ask your child for one thing the person said that a measurement could check, such as rainfall records. Look up your city's yearly rain or heat figures if you wish.",
+     "say": "What did the person say that an instrument could check? What would the instrument not be able to tell us?",
+     "kid": "Pick one thing they said. How could you check it with a number?",
+     "adult": false,
+     "parent": "A rain gauge shows the total, while a farmer may care about when the rain came. Each record catches something the other misses.",
+     "think": "If the person's memory and the numbers disagree, which would you trust, and what else would you ask?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Seven-day drying diary: how fast does the air take water?",
+   "days": 7,
+   "mins": 90,
+   "context": "In this project you time how long one wet cloth takes to dry each day for a week. Air takes water from a cloth as water vapour, and hot, dry air takes it faster. This is the same water vapour that carries rain in the monsoon.",
+   "materials": [
+    {
+     "item": "a small cotton handkerchief, always the same one",
+     "qty": 1,
+     "buy": "b-cloth"
+    },
+    {
+     "item": "a clothes peg or a hook near a window",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a digital thermometer (optional)",
+     "qty": 1,
+     "buy": "b-thermo"
+    },
+    {
+     "item": "paper for the diary",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Wet the cloth, squeeze it, hang it up, check each 30 minutes, and write down the time it feels dry."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Repeat the same steps at the same hour. Write one word for the weather."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Repeat and write the drying time."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Repeat and write the drying time."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Repeat and write the drying time."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Repeat and write the drying time."
+    },
+    {
+     "day": 7,
+     "mins": 25,
+     "what": "Repeat once more. Then draw a bar for each day's drying time and compare it with the weather words."
+    }
+   ],
+   "record": "A table with the day, the weather word (dry, humid, rainy, cool or hot), the hour you hung the cloth and the time it was dry. On day 7, a bar chart.",
+   "setup": [
+    {
+     "art": "A small cotton handkerchief hanging from a peg near a window, with drops falling from it.",
+     "caption": "1. Soak the handkerchief and squeeze it by twisting it ten times. Hang it by the window."
+    },
+    {
+     "art": "A diary page with seven rows, one for each day, and columns for weather and drying time.",
+     "caption": "2. Rule a diary page with a row for each of seven days."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Soak the cloth, squeeze it by twisting ten times and hang it on the same peg in the same spot. Write down the time. Check it every 30 minutes by touch and write down when it feels dry.",
+     "say": "Squeeze the cloth the same way every day. Why does the squeezing have to be the same each time?",
+     "kid": "Wet the cloth. Twist it ten times. Hang it on the peg. Check it every half hour.",
+     "adult": false,
+     "parent": "On very humid or rainy days the cloth may not dry by evening. Write 'not dry by night' and note how much of it was damp. That is a result too.",
+     "ask": [
+      {
+       "q": "What do you think will make the cloth dry faster: a hot day or a cool day, a dry day or a humid day?",
+       "good": [
+        "A hot, dry day dries it fastest, because hot, dry air can take more water."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 55,
+     "do": "Repeat on each of the next days at the same hour. Write one word for the weather, and the time the cloth is dry. If you have a thermometer, write the room temperature too.",
+     "say": "Is today's cloth drier or wetter than yesterday's at the same time? What is the weather doing?",
+     "kid": "Do the same steps at the same time. Write one weather word and the drying time.",
+     "adult": false,
+     "wait": "Do this on days 2 to 6"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "On day 7, repeat once more. Then draw one bar for each day, as long as the drying time. Write a sentence about which weather dried the cloth fastest and slowest.",
+     "say": "Look at your seven bars. Which weather gave the shortest bar? Which gave the longest? What was the air doing?",
+     "kid": "Draw a bar for each day. Say which weather dried the cloth fastest.",
+     "adult": false,
+     "parent": "Warm, dry days should give short bars, and cool or humid days long ones. Hotter air can hold more water vapour, which is why a heavy burst of monsoon rain can fall from hot air.",
+     "think": "If every day of the week had been as hot and as humid as the hottest, what would the bars look like?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A cold box without electricity: keep one ice cube hard for an hour",
+   "mins": 40,
+   "context": "This is a design problem. People who carry ice, vaccines, fish or medicine to places with no cold room need to slow heat down. You build a cold box with things from home and test it.",
+   "problem": "Keep one freezer ice cube as hard and large as possible for 60 minutes. Use a room with no fan, no freezer and no other ice.",
+   "constraints": [
+    "Start with one ice cube of about the same size each time.",
+    "Use only things from home, with no electricity and no other ice.",
+    "The box must be closed for the whole hour.",
+    "The cube must stay in the shade, in a room that is not air-conditioned.",
+    "Compare by the amount of ice left and the spoonfuls of melt water after 60 minutes."
+   ],
+   "materials": [
+    {
+     "item": "ice cubes of the same size",
+     "qty": 4,
+     "buy": "b-icetray"
+    },
+    {
+     "item": "a steel box or a covered steel pot",
+     "qty": 1
+    },
+    {
+     "item": "old cotton cloth, newspaper, an old woollen shawl or socks",
+     "qty": 1,
+     "buy": "b-cloth"
+    },
+    {
+     "item": "sawdust from a carpenter or a shop, or rice husk (optional)",
+     "qty": 1
+    },
+    {
+     "item": "rubber bands or string",
+     "qty": 1,
+     "buy": "b-rubber"
+    },
+    {
+     "item": "a steel teaspoon",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A steel pot with an ice cube resting in a nest of folded cloth and newspaper, with a lid on top.",
+     "caption": "1. Choose a box and line it with something that slows heat."
+    },
+    {
+     "art": "A bare ice cube on a plate beside a wrapped cold box, with a clock between them.",
+     "caption": "2. Test a bare cube beside your box. Write the start time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "First, time a bare cube in the same shady room for 20 minutes. See how fast it melts with no help. Count the spoonfuls of melt water.",
+     "say": "Before we build, how fast does an ice cube melt with nothing round it? What do you think a good cold box will do?",
+     "kid": "Put a cube on a plate in the shade. Count the melt water after 20 minutes.",
+     "adult": false,
+     "parent": "This is the baseline. It gives your child something to beat."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Make your cold box. Line a steel pot or box with a thick layer of cloth, newspaper or wool. Put in one cube. Close the lid and tie cloth round the outside. Write what you chose and why.",
+     "say": "Which material do you think slows heat best? Why do you think so?",
+     "kid": "Line the pot with cloth, paper or wool. Put in a cube. Close it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What part of the box do you think matters most: the lining, the lid or the layers outside?",
+       "good": [
+        "Any answer with a reason is good. Heat comes in through every side, so all of them matter."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 6,
+     "do": "Wait for 60 minutes without opening the box. While you wait, draw heat arrows going into your box and mark where you think the most arrows get through.",
+     "say": "Where is the weakest place in your box? Why?",
+     "kid": "Draw where heat gets into your box. Wait one hour.",
+     "adult": false,
+     "wait": "Leave the box shut for 60 minutes"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Open the box. Look at the ice. Count the spoonfuls of melt water. Compare it with the bare cube. Write down what you would change.",
+     "say": "How much ice is left? Is that more than the bare cube? What would you change to keep more?",
+     "kid": "Open the box. Count the water. Compare with the bare cube.",
+     "adult": false,
+     "parent": "Many boxes will keep ice noticeably longer than a bare cube. If yours does not, check for gaps at the lid.",
+     "think": "If you could carry medicine for a village for a whole day, what would your box need?"
+    },
+    {
+     "id": "ch1s5",
+     "mins": 8,
+     "do": "Make the box better, using what you learned. Change one thing only, such as adding a layer, and test again with a new cube for 30 minutes.",
+     "say": "What single change might help most? How will you test if it helped?",
+     "kid": "Change one thing. Test again with a new cube.",
+     "adult": false
+    }
+   ],
+   "general": [
+    "Line a steel pot with several layers of cloth or newspaper and keep the lid shut, because trapped still air slows heat well.",
+    "Wrap the box with a thick woollen shawl or a quilt.",
+    "Stand the box on a thick folded cloth, so that heat cannot come in from the floor."
+   ],
+   "creative": [
+    "Pack the ice in sawdust or rice husk inside a pot, because the many small pockets of air in them slow heat.",
+    "Nest one box inside a bigger box, with cloth between them.",
+    "Reflect the heat away with a shiny layer of foil outside the cloth."
+   ],
+   "your_turn": "Design the cold box you think is best and explain, with your results, why it works. There is more than one good answer, and your answer might use something nobody has tried."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Gas, air and the bucket (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how a balance sets the Earth's temperature and what greenhouse gases do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Sunlight reaches the Earth at a steady rate. As the Earth gets hotter, what happens to the infrared it sends out?",
+     "opts": [
+      "It stays the same however hot the Earth gets",
+      "It increases, until it matches the sunlight coming in",
+      "It stops once the Earth is warm",
+      "It falls, because hotter things give out less"
+     ],
+     "a": 1,
+     "why": "A hotter Earth gives off more infrared. The temperature stops rising when the infrared going out equals the sunlight coming in.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Out of every 100 parts of dry air, about ____ parts are nitrogen.",
+     "a": [
+      "78"
+     ],
+     "why": "Nitrogen is about 78 parts in 100 and oxygen about 21. The gases that catch infrared are found in the last 1 part.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Carbon dioxide is a greenhouse gas because it makes heat of its own.",
+     "a": false,
+     "why": "False. Like the cloth in the ice test, the gas makes no heat. It slows the infrared that is leaving.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which list holds only greenhouse gases?",
+     "opts": [
+      "Nitrogen, oxygen, methane, ozone",
+      "Oxygen, nitrogen, helium, neon",
+      "Nitrogen, carbon dioxide, oxygen, methane",
+      "Water vapour, carbon dioxide, methane, ozone"
+     ],
+     "a": 3,
+     "why": "Water vapour, carbon dioxide, methane and ozone each catch infrared. Nitrogen and oxygen let it pass.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what it does to the carbon dioxide in the air.",
+     "cats": [
+      "Adds to the air",
+      "Takes out of the air"
+     ],
+     "items": [
+      [
+       "burning coal in a power plant",
+       "Adds to the air"
+      ],
+      [
+       "a coconut tree growing taller",
+       "Takes out of the air"
+      ],
+      [
+       "heating limestone in a cement kiln",
+       "Adds to the air"
+      ],
+      [
+       "mangrove trees growing in a new belt",
+       "Takes out of the air"
+      ],
+      [
+       "a petrol scooter riding on a road",
+       "Adds to the air"
+      ]
+     ],
+     "a": "as given",
+     "why": "Burning fossil fuels and heating limestone send carbon back to the air. Growing trees take it in and build their bodies from it.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each help to the problem it works on.",
+     "pairs": [
+      [
+       "mangrove roots",
+       "waves eating a coast"
+      ],
+      [
+       "ice stupa",
+       "no water in spring"
+      ],
+      [
+       "millet seed bank",
+       "patchy rain"
+      ],
+      [
+       "white roofs",
+       "heat in a city"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each help meets a different change: waves, water, rain or heat.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from first to last, for how carbon from an old swamp reaches the air today.",
+     "a": [
+      "Plants grow in a swamp",
+      "Plants are buried under mud and rock",
+      "Coal forms over millions of years",
+      "Coal is dug up and burnt",
+      "Carbon dioxide goes into the air"
+     ],
+     "why": "The carbon was out of the cycle for millions of years. Burning puts it back in a few hundred.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'A blanket makes heat, so greenhouse gases must make heat.' Use the ice test to answer.",
+     "lines": 3,
+     "a": "The same cloth kept the ice cold and made the hand hot. So the cloth makes no heat. It slows heat moving through it. The gases do the same job for the heat leaving the Earth.",
+     "why": "A strong answer uses both parts of the test: the cold cube and the hot hand.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the bucket picture for the Earth. Label the tap, the hole and the water level.",
+     "a": "A bucket with a tap above labelled 'sunlight', a hole near the bottom labelled 'infrared leaving', and a level mark labelled 'temperature'. A smaller hole means a higher level.",
+     "why": "The picture shows that the temperature is a level set by the balance between in and out.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Two views on who should cut gas first.",
+     "views": [
+      {
+       "who": "A country that is still building its cities (an imagined view)",
+       "says": "The countries that grew rich on coal and oil put in most of the gas. They should cut first and help others."
+      },
+      {
+       "who": "A country with a very large population (an imagined view)",
+       "says": "The air counts the total that everyone adds today. Every large country must cut now."
+      }
+     ],
+     "ask": "Which rule would you choose, or what would you add? Why?",
+     "a": "Answers vary. A strong answer names what each rule counts (past or present) and what it leaves out.",
+     "why": "Both views count something real. No view is marked right, because the choice is about fairness as well as numbers.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "If sea ice that is already floating melts, the sea level rises a lot.",
+     "a": false,
+     "why": "False. Ice that is floating already pushes aside as much water as it will become. Ice on land is what adds water to the sea.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Hotter air can hold about 7 per cent more water vapour for each degree. What does this make more likely?",
+     "opts": [
+      "Heavier bursts of monsoon rain",
+      "Rain that never falls",
+      "Cooler nights in all places",
+      "Less water in the air"
+     ],
+     "a": 0,
+     "why": "Air that holds more water can let go of more in one burst. Total rain changes little, but bursts get heavier.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Carbon dioxide was about 315 ppm in 1958 and is about 420 ppm now. By how many ppm has it risen?",
+     "a": "105",
+     "why": "420 - 315 = 105 parts per million. The Keeling Curve records this rise.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is mitigation?",
+     "opts": [
+      "Building a wall against the sea",
+      "Sending heat warnings by phone",
+      "Replacing a diesel generator with solar panels",
+      "Painting a flat roof white"
+     ],
+     "a": 2,
+     "why": "Mitigation cuts the gases that are added. A wall, a warning and a white roof get ready for changes already coming.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write one question about climate that nobody can answer yet, and say how people could look for the answer.",
+     "lines": 3,
+     "a": "Examples: how clouds will change, how fast the ice sheets melt, or what the monsoon will do in 50 years. A good answer says what to measure or compare.",
+     "why": "Asking what is not yet known is how science grows.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Heat, history and the changes in India (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can tell what each piece of evidence shows and what changes in India.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "The Moon is as far from the Sun as the Earth is, yet its night side is far colder. Why?",
+     "opts": [
+      "It is much smaller than the Earth",
+      "Its ground cannot take in sunlight",
+      "It has almost no air to slow the heat leaving",
+      "It spins too fast for night"
+     ],
+     "a": 2,
+     "why": "With almost no air, there are no gases to catch infrared, so heat leaves quickly at night. Our air slows that.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Parts per million counts how many molecules in every ____ are of one kind.",
+     "a": [
+      "million",
+      "1,000,000",
+      "1000000"
+     ],
+     "why": "420 parts per million means 420 molecules in every million.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Eunice Foote's 1856 test showed that carbon dioxide catches the infrared leaving the Earth.",
+     "a": false,
+     "why": "False. Her cylinders sat in sunlight, so the test could not tell Sun's rays from the Earth's infrared. Tyndall's tube later measured infrared directly.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A closed car in the sun gets hot mainly because",
+     "opts": [
+      "Its walls stop the hot air blowing away",
+      "Its glass catches infrared like carbon dioxide",
+      "Its seats make heat",
+      "Sunlight cannot leave through glass"
+     ],
+     "a": 0,
+     "why": "A glasshouse works mostly by stopping hot air from rising and mixing. This is why the name 'greenhouse effect' only partly fits.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one: does it add greenhouse gas, or is it a change caused by the heating?",
+     "cats": [
+      "Adds greenhouse gas",
+      "Change caused by heating"
+     ],
+     "items": [
+      [
+       "burning coal",
+       "Adds greenhouse gas"
+      ],
+      [
+       "Himalayan glaciers losing more ice than they gain",
+       "Change caused by heating"
+      ],
+      [
+       "making cement",
+       "Adds greenhouse gas"
+      ],
+      [
+       "heavier bursts of monsoon rain",
+       "Change caused by heating"
+      ],
+      [
+       "sea level rising",
+       "Change caused by heating"
+      ]
+     ],
+     "a": "as given",
+     "why": "Burning and making cement put carbon into the air. Melting glaciers, heavy rain and a rising sea are changes that follow from the heating.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they showed.",
+     "pairs": [
+      [
+       "Joseph Fourier",
+       "the Earth should be colder than it is"
+      ],
+      [
+       "Eunice Foote",
+       "carbon dioxide heated most in sunlight"
+      ],
+      [
+       "John Tyndall",
+       "which gases block infrared"
+      ],
+      [
+       "Charles David Keeling",
+       "carbon dioxide is rising year by year"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each step built on the one before. Together they show how people came to know that the air could be changed.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of average temperature, coldest first.",
+     "a": [
+      "Mars, with thin carbon dioxide air",
+      "The Earth with no heat-catching gases",
+      "The Earth as it is",
+      "Venus, with thick carbon dioxide air"
+     ],
+     "why": "Mars is about minus 60, a bare Earth about minus 18, the real Earth about 15 and Venus about 465 degrees Celsius.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Why does the Earth's temperature stop rising at a new level, and not rise for ever?",
+     "lines": 3,
+     "a": "A hotter Earth sends out more infrared. The temperature rises until the heat going out equals the heat coming in, and then it settles at that new, higher level.",
+     "why": "A strong answer says that outflow grows as the planet warms, until it matches the inflow.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw two rain calendars with the same total rain: one steady, one in bursts. Mark the one a ragi field likes.",
+     "a": "One calendar with small drops on many days and one with a huge drop on a few days. The steady one suits the ragi field, because the soil can drink it.",
+     "why": "The same total can be gentle or harmful, depending on how it is spread.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Planting trees is one help. How much can it do?",
+     "views": [
+      {
+       "who": "A research team at ETH Zurich in Switzerland, 2019",
+       "says": "New forests on spare land could hold a large amount of carbon."
+      },
+      {
+       "who": "Critics of that study",
+       "says": "The sum was too high, because it counted grasslands, which are rich places in their own right, and left out carbon already in the soil."
+      }
+     ],
+     "ask": "What would you want to know before planting a thousand trees in your town?",
+     "a": "Answers vary. Good answers ask who lives there already, which trees fit, who will water them and how long they will live.",
+     "why": "Everyone agrees forests help. The argument is about how much, so no view is marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A village with a wide mangrove belt lost fewer lives in a cyclone. What is a fair reason?",
+     "opts": [
+      "Mangroves stop cyclones forming",
+      "Mangroves make the sea colder",
+      "Mangroves hide the village",
+      "Tangled roots slow waves and hold mud"
+     ],
+     "a": 3,
+     "why": "Roots slow waves and hold the mud, so the shore builds up. Mangroves do not stop a cyclone, but they weaken what reaches the land.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "The sea rises 4 millimetres a year. At that steady rate, how many years for a rise of 10 centimetres?",
+     "a": "25",
+     "why": "10 centimetres is 100 millimetres, and 100 ÷ 4 = 25 years. The real rate may change, so it is an estimate.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If the world stopped adding carbon dioxide, the temperature would stop rising within a few decades.",
+     "a": true,
+     "why": "True, according to present studies. The gas added already stays in the air for a very long time, so the temperature would level off and come down only slowly.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do scientists give climate sensitivity as a range, 2.5 to 4 degrees, and not one number?",
+     "opts": [
+      "They have not measured the temperature",
+      "Knock-on changes such as clouds are not yet well known",
+      "They disagree that carbon dioxide warms the Earth",
+      "A range is easier to say"
+     ],
+     "a": 1,
+     "why": "All agree on the direction. The size depends on feedbacks such as clouds, which are hard to measure. A range says honestly what is known.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A campaign says personal habits are the main way to solve climate change. Give one point for and one against.",
+     "lines": 3,
+     "a": "For: choices add up and anyone can start. Against: most emissions come from how power, steel, cement and transport are made, which no household controls.",
+     "why": "Researchers still debate how to balance personal choices and larger changes.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and fair shares (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to reason about odd cases, history and what is fair.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A thick cloud blanket over Delhi makes a night warmer than a clear night. Why?",
+     "opts": [
+      "Clouds make heat at night",
+      "Clouds bring heat from the Sun",
+      "Clouds stop the ground cooling at all",
+      "Clouds slow the infrared leaving the ground"
+     ],
+     "a": 3,
+     "why": "Clouds and gases slow the infrared leaving, as the cloth slowed heat in the ice test. They do not stop it, and they do not make heat.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A gas that lets sunlight through but catches infrared would warm a planet even if it made no heat.",
+     "a": true,
+     "why": "True. The planet warms until the infrared that gets out matches the sunlight coming in, and that takes a higher temperature when the way out is narrower.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A tap fills a bucket twice as fast and the hole stays the same. Where does the level settle?",
+     "opts": [
+      "It settles at the same height",
+      "It settles lower",
+      "It settles higher, where more water leaves",
+      "It never settles"
+     ],
+     "a": 2,
+     "why": "More water arriving needs more leaving. A deeper bucket pushes water out faster, so the level rises until the two match.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Hotter air holds about ____ per cent more water vapour for each degree Celsius.",
+     "a": [
+      "7",
+      "seven"
+     ],
+     "why": "The air's capacity rises about 7 per cent for each degree, which is why heavy bursts get heavier.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why does your own breathing not add carbon dioxide to the air's total, while burning coal does?",
+     "lines": 3,
+     "a": "The carbon you breathe out came from food, and plants took it from the air a short time ago, so it is only moving round. Coal's carbon was buried for millions of years, so burning it adds carbon that was out of the cycle.",
+     "why": "A strong answer separates recent carbon, which circles, from buried carbon, which is new to the air.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Carbon dioxide rose from 280 ppm to 420 ppm. By what per cent did it rise?",
+     "a": "50",
+     "why": "420 - 280 = 140, and 140 ÷ 280 = 0.5, which is 50 per cent.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Solar panels on a roof, white paint on a roof, mangroves, an ice stupa.",
+     "a": "Solar panels, because they cut the gas that is added. The other three help people cope with changes already coming.",
+     "why": "Mitigation cuts the gases. Adaptation gets ready. Solar panels belong to the first job and the others to the second.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each view to the worry behind it.",
+     "pairs": [
+      [
+       "India at the climate talks",
+       "countries that grew rich earlier put in most gas"
+      ],
+      [
+       "The United States and European Union",
+       "the air counts today's total from everyone"
+      ],
+      [
+       "Researchers at the World Inequality Lab",
+       "the richest tenth causes close to half of emissions"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each view counts a real thing. Choosing between them is a question of fairness.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order of when they happened, earliest first.",
+     "a": [
+      "Fourier says the Earth should be colder than it is",
+      "Foote tests gases in sunlight",
+      "Tyndall measures which gases block infrared",
+      "Arrhenius works out the effect of doubling carbon dioxide",
+      "Keeling begins daily measurements on Mauna Loa"
+     ],
+     "why": "These came in 1824, 1856, 1859, 1896 and 1958. Each one added to what came before.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw the carbon cycle of a cup of tea: air, tea plant, cup, you, and back to the air.",
+     "a": "A loop of arrows: air to tea leaf, leaf to the cup, cup to your body, your breath back to the air. The loop is closed.",
+     "why": "Carbon moves round a loop. Drawing it shows that your breath only moves carbon along.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A farmer says the rain changed, but the gauge shows the same yearly total. What else would you measure?",
+     "lines": 3,
+     "a": "How many rainy days there are, how heavy the heaviest days are, and when the first rain comes. The total can stay the same while the pattern changes.",
+     "why": "A strong answer looks past the total to timing and size of bursts.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A city must choose between a heat action plan now and a new solar farm. What is the best reasoning?",
+     "opts": [
+      "Do only the solar farm, because heat will stop",
+      "Do both, since each does a different job",
+      "Do only the plan, because gas does not matter",
+      "Wait, because science is not sure at all"
+     ],
+     "a": 1,
+     "why": "Some heating will happen whatever is done now, so ready the people. More heating can be prevented, so cut the gas.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should every country cut its emissions down to the same amount for each person?",
+     "views": [
+      {
+       "who": "A fairness-by-numbers view (imagined)",
+       "says": "Every person has an equal right to the air, so every country's share is its people times the same amount."
+      },
+      {
+       "who": "A view from a country that grew rich earlier (imagined)",
+       "says": "Rich countries have used most of the air already. They should cut faster, and others should have more room to grow."
+      },
+      {
+       "who": "A view of ability to pay (imagined)",
+       "says": "Those who can afford to change fastest should do it first, whoever added the gas in the past."
+      }
+     ],
+     "ask": "Which rule do you think is most fair, and who might disagree?",
+     "a": "Answers vary. A strong answer names who each rule helps and what it leaves out.",
+     "why": "No view is marked right, because fairness is a question of values and not of measurement.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a question that science can answer, not a question of values?",
+     "opts": [
+      "How much carbon dioxide is in the air today",
+      "Who should pay the most for cutting gas",
+      "How fast a country must give up coal to be fair",
+      "What a good climate is for a child"
+     ],
+     "a": 0,
+     "why": "Measuring the gas is science. Who pays, how fast and what is good involve values as well.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A scientist whose work was forgotten for 150 years must have been wrong.",
+     "a": false,
+     "why": "False. Eunice Foote's finding was sound for what it tested. People did not hear it for reasons of who was at the meeting and who was listened to.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A pot on a low stove stops getting hotter. What does that tell us?",
+   "opts": [
+    "The stove has stopped giving heat",
+    "The pot has stopped losing heat",
+    "Heat leaving the pot now equals heat arriving",
+    "The pot can hold no more heat ever"
+   ],
+   "a": 2,
+   "why": "The pot warms until it loses heat as fast as it gains it. If you chose that the stove has stopped, the stove is still giving heat. It is simply being matched by the heat leaving.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two sinks fill from taps running at the same rate. Sink B has a bigger leak at the bottom. Which settles lower?",
+   "opts": [
+    "Sink B, with the bigger leak",
+    "Sink A, with the smaller leak",
+    "Both settle at the same level",
+    "Neither ever settles"
+   ],
+   "a": 0,
+   "why": "A bigger hole lets out more at each depth, so the level stops rising sooner and lower. A smaller hole is what raises the settled level, as fewer ways out of the air raise the Earth's temperature.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Carbon dioxide is only about 4 parts in 10,000 of the air. Why can it still change the Earth's temperature?",
+   "opts": [
+    "It makes extra heat of its own",
+    "It bounces all sunlight back to space",
+    "It is heavy and sinks to the ground",
+    "It catches infrared that would otherwise leave"
+   ],
+   "a": 3,
+   "why": "A gas can slow heat leaving without making any, as a cloth slows heat in the ice test. The amount needed is small because the gas takes in infrared very well.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which pair of gases lets infrared pass straight through?",
+   "opts": [
+    "Carbon dioxide and methane",
+    "Oxygen and nitrogen",
+    "Water vapour and carbon dioxide",
+    "Methane and water vapour"
+   ],
+   "a": 1,
+   "why": "Oxygen and nitrogen molecules are pairs of matching atoms. They cannot shake in the way that catches infrared. The other pairs each hold a gas that does.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which statement about Eunice Foote's 1856 test is fair?",
+   "opts": [
+    "It measured infrared leaving the Earth",
+    "It proved people were changing the air",
+    "Carbon dioxide heated most, but sunlight and infrared were not separated",
+    "Dry air heated more than carbon dioxide"
+   ],
+   "a": 2,
+   "why": "Her cylinders sat in sunlight, so the test could not say whether infrared leaving a planet was caught. It still showed that gases differ in how they heat. Tyndall's tube later measured infrared directly.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What did Tyndall's tube measure that Foote's cylinders could not?",
+   "opts": [
+    "How hot the Sun was",
+    "How much infrared each gas let through",
+    "How cold the sea was",
+    "How much carbon dioxide trees took in"
+   ],
+   "a": 1,
+   "why": "Tyndall sent infrared through each gas and measured what arrived at the other end. That tests infrared directly, which Foote's sunlit cylinders did not.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "How do scientists know the extra carbon dioxide comes from burning fossil fuels?",
+   "opts": [
+    "The air's carbon has shifted towards the mix found in ancient plants",
+    "Factories report it once a year",
+    "Volcanoes now erupt every week",
+    "Nobody can tell where it comes from"
+   ],
+   "a": 0,
+   "why": "Carbon atoms come in slightly different weights, and carbon from old plants has its own mix. That mix is appearing in the air, which points to fossil fuel as the source.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The Keeling Curve has a small wave each year. What causes the dip in the northern summer?",
+   "opts": [
+    "People burn less coal in summer",
+    "The Sun gets weaker in summer",
+    "The sea gives out more gas in summer",
+    "Northern forests in leaf take in more carbon dioxide"
+   ],
+   "a": 3,
+   "why": "Leaves take carbon dioxide in when they grow, and the northern land holds more forest than the south. The yearly wave rides on a rising line, which is the extra gas from fossil fuels.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "India's total monsoon rain is about the same, but farmers say the rain has changed. What fits the records?",
+   "opts": [
+    "Every rain gauge in India is wrong",
+    "Heavy bursts are more common and gentle rainy days fewer",
+    "Rain now falls only in winter",
+    "The monsoon has stopped coming"
+   ],
+   "a": 1,
+   "why": "A total hides the pattern. A crop needs steady rain over many days. The same water in one afternoon runs off.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "An ice stupa lasts longer than a flat sheet of the same amount of ice. Why?",
+   "opts": [
+    "Ice in a cone is colder inside",
+    "Flat ice faces the Sun more",
+    "A tall cone has little surface for its size",
+    "Spray ice is a different kind of ice"
+   ],
+   "a": 2,
+   "why": "Ice melts mainly where its surface touches warm air and sunshine. A cone has less surface for the same amount of ice. Your pile and spread-out plates showed the same thing.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A town paints roofs white and sends heat warnings by phone. Which job is this?",
+   "opts": [
+    "Adaptation: getting ready for heat that is coming",
+    "Mitigation: cutting the gases we add",
+    "Net zero: adding no gas at all",
+    "Neither, because it does nothing about heat"
+   ],
+   "a": 0,
+   "why": "White roofs and warnings reduce harm from heat that will come anyway. Mitigation would cut the gas itself, which is the other job. Both are needed.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "One country says 'you added the most so far.' Another says 'you add the most now.' What follows?",
+   "opts": [
+    "One must have the numbers wrong",
+    "Science alone can say who is right",
+    "Fairness only needs counting by country",
+    "Both count something real, and choosing is a question of values"
+   ],
+   "a": 3,
+   "why": "Past and present totals can both be measured. Which should decide who cuts first is a question of fairness, which measurement alone cannot settle.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Heat action plans, such as Ahmedabad's from 2013, use early warnings, drinking-water points and white roofs to protect people in a heatwave. Find out if your city has one.",
+  "Meteorologists use the fact that hotter air holds more water to give early warnings for heavy rain. Listen for 'orange alert' or 'red alert' in a forecast and notice what it asks people to do.",
+  "Farmers choose millets such as ragi and jowar when rain is patchy, because they need less water than paddy. Look at the grain section of a shop for millet flour and notice where it comes from.",
+  "Ladakhi villages build ice stupas and artificial glaciers to hold winter water until spring. Notice how a tall, thin cone keeps its ice longer than a flat sheet.",
+  "Mangrove planting along the coasts of Odisha, Tamil Nadu and Kerala protects villages from waves and storms. Notice any belt of trees along a coast or a river near you.",
+  "Solar panels at Kochi's airport and on many schools and homes cut the gas added to the air. Look for panels on roofs on your way to school and count them.",
+  "Old houses with thick walls, courtyards and sloping tiled roofs stay cool without electricity. Look at an old building near you and notice how it keeps out the heat."
+ ],
+ "spotted": [
+  {
+   "text": "Touch a steel tumbler of cold water after it has stood in a warm room for ten minutes, and then touch one wrapped in a cloth. Notice which one stays cold longer.",
+   "art": "Two steel tumblers, one wrapped in a cloth, with a child's hand touching each."
+  },
+  {
+   "text": "On a clear night and then on a cloudy night, notice whether it feels colder outside. Clouds slow the heat leaving the ground.",
+   "art": "Two night sky pictures, one clear and one with clouds, with a child at a window."
+  },
+  {
+   "text": "Look at the roofs from a high place. See which are white, which are dark and which are green. Notice which kinds of roof feel hot at midday.",
+   "art": "A rooftop view of white, dark and green roofs in a city."
+  },
+  {
+   "text": "Watch a wet cloth dry on a washing line on a dry day and on a humid day. Notice how many hours each takes.",
+   "art": "A washing line with cloths on a bright day and on a cloudy day."
+  },
+  {
+   "text": "Look at the electricity meter, a solar panel on a nearby roof or a bus stand. Notice where the power in your street might come from.",
+   "art": "A solar panel on a roof and an electric meter in a stairwell."
+  },
+  {
+   "text": "Look at the sea wall or the river bank in your place after rain. Notice where plants hold the soil and where it washes away.",
+   "art": "A river bank with roots on one side and bare mud washing away on the other."
+  }
+ ],
+ "ask_kids": [
+  "You wrapped one hand in cloth and it got hotter. Where did the heat come from?",
+  "If you were the officer in charge of a village's water, which would you ask the oldest farmer: when the rain started, or how much fell?",
+  "The air is mostly nitrogen and oxygen, and carbon dioxide is only 4 parts in 10,000. What other small things in your day have large effects?",
+  "Who in your family or street remembers a different kind of summer or monsoon? What would you ask them?",
+  "Which of the two jobs, cutting gas or getting ready, do you think your town needs more? Why?",
+  "If you could ask Eunice Foote one question, what would it be?",
+  "A tall ice cone lasts longer than a flat sheet. Where else have you seen a shape that saves heat or cold?",
+  "Which is easier to change, the way the electricity is made, or how much each person uses? Who decides each one?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the girl put her ice cube in a sock?",
+   "a": "She wanted to see if it would get cold feet!"
+  },
+  {
+   "j": "Why did the thermometer-maker get the job so easily?",
+   "a": "She had a lot of degrees."
+  },
+  {
+   "j": "What do you call a tall cone of ice that saves a whole village's spring water?",
+   "a": "Stupa-ndous!"
+  },
+  {
+   "j": "Which game does a carbon atom play all day?",
+   "a": "Pass the parcel: air, leaf, cow, you, air again."
+  },
+  {
+   "j": "Why do ragi farmers sleep well in a dry spell?",
+   "a": "Their seed bank earns plenty of interest."
+  },
+  {
+   "j": "Why are mangrove trees the best lifeguards on the coast?",
+   "a": "They stand in the water all day and never leave the beach."
+  },
+  {
+   "j": "Why did the rain gauge go to school?",
+   "a": "To learn how to measure up."
+  },
+  {
+   "j": "What is the coolest kind of roof in the city?",
+   "a": "A white one. It always shows its bright side."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A bucket loses half its water each minute, and then 64 millilitres arrive. Starting empty, the levels are 64, 96, 112, 120. Work out the next two levels, and say where the level settles. Then say where it settles if only a quarter leaves each minute.",
+   "answer": "124 and 126. The level settles at 128. With a quarter leaving, it settles at 256.",
+   "explain": "Next levels: 120 ÷ 2 + 64 = 124, then 124 ÷ 2 + 64 = 126. It settles where the water leaving equals 64: half of 128 is 64. If a quarter leaves, a quarter of 256 is 64, so the level is twice as high.",
+   "math_unit": "math.algebra.graphs-of-rules.L5",
+   "how": "a1",
+   "context": "This problem uses the bucket from the paper activity, and shows that halving the way out doubles the level where it settles.",
+   "why_maths": "A settling level is found where the amount leaving equals the amount arriving. This is the same sum that sets the Earth's temperature."
+  },
+  {
+   "problem": "Carbon dioxide was 280 ppm in 1750 and is 420 ppm now. Find the rise in ppm. Write the rise as a fraction of 280, then as a per cent. Then write 420 ppm as a fraction of the air, as a decimal per cent.",
+   "answer": "140 ppm, which is 140 over 280, or one half, or 50 per cent. 420 ppm is 0.042 per cent of the air.",
+   "explain": "420 - 280 = 140. 140 ÷ 280 = 0.5, so the rise is 50 per cent. 420 in a million is 420 ÷ 1,000,000 = 0.00042, which is 0.042 out of every 100.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem uses the Keeling Curve numbers to show how a very small part of the air can rise by a half.",
+   "why_maths": "Fractions and per cent let us compare a small part with a whole, and a rise with a starting amount. A tiny part can still change by a lot."
+  },
+  {
+   "problem": "Hotter air can hold 7 per cent more water vapour for each extra degree. A cup of air holds 100 units of vapour today. How many units can it hold if the air gets 1, 2 and 3 degrees hotter? Is the total at 3 degrees 21 more, or a bit more than 21?",
+   "answer": "107, about 114.5 and about 122.5. The rise at 3 degrees is about 22.5, a bit more than 21.",
+   "explain": "Each degree multiplies the amount by 1.07. 100 × 1.07 = 107. 107 × 1.07 = 114.49. 114.49 × 1.07 = 122.5. Each step adds 7 per cent of a larger number, so the gain grows a little each time.",
+   "math_unit": "math.algebra.graphs-of-rules.L5",
+   "context": "This problem shows how heavier bursts of rain follow from air that can hold more water.",
+   "why_maths": "A repeated per cent rise gives a pattern that grows faster than adding the same amount each time. This is how many climate numbers behave."
+  },
+  {
+   "problem": "In an ice test, a bare 20 gram cube lost 14 grams of ice in 20 minutes. The cube under three cloths lost 6 grams. How many times as much did the bare cube melt? What fraction of the heat got through the three cloths, compared with the bare cube?",
+   "answer": "14 ÷ 6 is about 2.3 times as much. About 6 out of 14, which is about 0.43 or a little under a half.",
+   "explain": "Melting ice takes heat, so the grams melted measure the heat that arrived. 14 ÷ 6 = 2.33. And 6 ÷ 14 = 0.43. Three cloths let through a little under half the heat.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem turns the melted ice into a ratio of heat that arrived, to show how much the cloth slowed the heat.",
+   "why_maths": "A ratio tells how many times larger one thing is than another. It lets us say how much a cloth, or a gas, slows heat."
+  },
+  {
+   "problem": "Each person in town A adds 2 tonnes of carbon dioxide a year, and each person in town B adds 14 tonnes. Each town has 1,000 people. How much does each town add? How many times as much is town B? If town B cut 14 tonnes to 7 for each person, how much would be saved a year?",
+   "answer": "Town A adds 2,000 tonnes and town B adds 14,000 tonnes. B adds 7 times as much. Cutting to 7 each saves 7,000 tonnes a year.",
+   "explain": "2 × 1,000 = 2,000. 14 × 1,000 = 14,000. 14,000 ÷ 2,000 = 7. At 7 each, the town adds 7,000, so 14,000 - 7,000 = 7,000 tonnes are saved.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "context": "This problem compares two imagined towns to show why fair shares depend on how the sums are counted.",
+   "why_maths": "Counting by person or by town gives different pictures. Maths lets us see what each way of counting leaves out."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.weather.L5",
+  "title": "What the Ice Remembers",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The greenhouse effect explained in a few minutes",
+   "channel": "TED-Ed, SciShow Kids or Crash Course Kids (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the greenhouse effect drawn as sunlight in and infrared out.",
+   "check": "A person must find a video of about 5 minutes. It should use infrared and a balance, and avoid fear. Read its title and description before adding the id."
+  },
+  {
+   "title": "Ice stupas of Ladakh, with Sonam Wangchuk",
+   "channel": "A news or documentary channel (to find)",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a village stores winter water as ice for spring.",
+   "check": "A person must find a short, accurate film and check that the title and description are calm and match the lesson."
+  },
+  {
+   "title": "How we know about carbon dioxide: the Keeling Curve",
+   "channel": "NASA or a science channel (to find)",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the rising line from Mauna Loa and the yearly wave.",
+   "check": "A person must find a short film from a science agency and check its numbers against the lesson."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-icetray",
+   "item": "An ice tray with cube moulds",
+   "kind": "tool",
+   "why": "To make ice cubes of the same size for the ice tests. Most freezers come with one.",
+   "url": "https://www.amazon.in/s?k=ice+cube+tray",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Approximately ₹60 to ₹150. Instead, use a clean steel or plastic egg-cup or a small cup, and cut the ice into pieces of the same size."
+  },
+  {
+   "id": "b-cloth",
+   "item": "Old cotton cloth, such as a worn dupatta or bedsheet",
+   "kind": "material",
+   "why": "For wrapping ice and for the drying diary. Cut into squares of the same size.",
+   "url": "https://www.amazon.in/s?k=cotton+cloth+pieces",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Free from old clothes. A tailor's shop may give scraps."
+  },
+  {
+   "id": "b-rubber",
+   "item": "Rubber bands, a small bag",
+   "kind": "tool",
+   "why": "To hold the cloth on each katori.",
+   "url": "https://www.amazon.in/s?k=rubber+bands",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Approximately ₹20 to ₹40. Instead, tie with string or a strip of cloth."
+  },
+  {
+   "id": "b-thermo",
+   "item": "A digital fever thermometer",
+   "kind": "tool",
+   "why": "Optional. To read hand temperature in the cloth test and the room temperature in the drying diary.",
+   "url": "https://www.amazon.in/s?k=digital+thermometer",
+   "used_in": [
+    "e1",
+    "p1"
+   ],
+   "plan": "Approximately ₹150 to ₹300. Without it, compare by touch against the cheek."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To measure the water level in the floating-ice test.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Approximately ₹10 to ₹30. Instead, mark a strip of paper in millimetres from a tape."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game and worksheet pages on A4 paper",
+   "kind": "printing",
+   "why": "For the Gate Game cards, the gas strip and the worksheets.",
+   "url": "any stationery or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Approximately ₹2 to ₹5 a page. Instead, copy the cards by hand on small pieces of paper."
+  },
+  {
+   "id": "b-sawdust",
+   "item": "A handful of sawdust or rice husk",
+   "kind": "material",
+   "why": "For the cold box challenge, as one choice of filling.",
+   "url": "any carpenter's shop or rice mill",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Often free from a carpenter's shop. Instead, use shredded newspaper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which melts first: a bare ice cube, or one wrapped in cloth?",
+   "a": "The bare cube melts first. The cloth slows the heat coming in."
+  },
+  {
+   "q": "What does infrared feel like on your skin?",
+   "a": "Heat. We cannot see it, but we can feel it."
+  },
+  {
+   "q": "Which two gases make up nearly all the air?",
+   "a": "Nitrogen and oxygen."
+  },
+  {
+   "q": "Name two greenhouse gases.",
+   "a": "Water vapour, carbon dioxide, methane, nitrous oxide or ozone."
+  },
+  {
+   "q": "What does 'ppm' stand for?",
+   "a": "Parts per million."
+  },
+  {
+   "q": "What is the difference between weather and climate?",
+   "a": "Weather is one day. Climate is the usual pattern over about 30 years."
+  },
+  {
+   "q": "Why do clear winter nights feel colder than cloudy ones?",
+   "a": "With no cloud, the ground's infrared leaves more easily."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CLOTH",
+   "HEATS",
+   "GASES",
+   "OCEAN",
+   "RAINS"
+  ],
+  "quiz": [
+   [
+    "A blanket makes heat of its own.",
+    false,
+    "A blanket only slows the heat that you give off. It makes none."
+   ],
+   [
+    "The Earth's average temperature is about 15 degrees Celsius.",
+    true,
+    "It is the average over every place and every season."
+   ],
+   [
+    "Nitrogen and oxygen catch infrared.",
+    false,
+    "They let infrared pass straight through. Carbon dioxide, methane and water vapour catch it."
+   ],
+   [
+    "Eunice Foote tested gases in sunlight in 1856.",
+    true,
+    "She found that carbon dioxide heated most."
+   ],
+   [
+    "Floating ice that melts raises the sea level a lot.",
+    false,
+    "It already pushes aside the water it becomes. Ice on land adds water."
+   ],
+   [
+    "Most Himalayan glaciers are losing more ice than they gain.",
+    true,
+    "Measurements show most are shrinking, though a few Karakoram glaciers held steady."
+   ],
+   [
+    "Cutting gases and getting ready for changes are the same job.",
+    false,
+    "Mitigation cuts the gas. Adaptation gets ready for the change."
+   ],
+   [
+    "Scientists agree on the direction of the heating but not the exact size.",
+    true,
+    "More carbon dioxide means a hotter Earth. The exact number depends on feedbacks such as clouds."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
