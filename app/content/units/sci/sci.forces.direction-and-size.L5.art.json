@@ -1,10 +1,22 @@
 {
- "expl.8": {
-  "src": "media/img/sci.forces.direction-and-size.L5/expl.4.webp",
+ "expl.13": {
+  "src": "media/img/sci.forces.direction-and-size.L5/expl.13.webp",
   "drawn": true
  },
- "expl.13": {
+ "expl.6": {
+  "src": "media/img/sci.forces.direction-and-size.L5/expl.6.webp",
+  "drawn": true
+ },
+ "expl.7": {
   "src": "media/img/sci.forces.direction-and-size.L5/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.forces.direction-and-size.L5/expl.8.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.forces.direction-and-size.L5/expl.9.webp",
   "drawn": true
  },
  "setup.e1.1": {
