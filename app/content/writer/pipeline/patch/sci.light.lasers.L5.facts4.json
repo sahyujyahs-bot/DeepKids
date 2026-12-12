@@ -1,0 +1,34 @@
+{
+ "unit": "sci.light.lasers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The first working device did not use light at all. Microwaves are electromagnetic waves a few millimetres to a few centimetres long, the kind used in radar. In 1951 the American physicist Charles Townes, who had worked on wartime radar, thought of a way to get an inverted head count without any pump. Ammonia molecules can sit on an upper or a lower energy level. An electric field bends the paths of the two kinds differently. Townes sent a thin stream of ammonia through such a field and steered only the upper-level molecules into a metal box. In 1953 or 1954 (sources differ), with James Gordon and Herbert Zeiger, he made it work. The box gave out steady microwaves 1.25 centimetres long. They called it a maser."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The material that is pumped is called the gain medium. Each material has its own energy steps, so each gives its own wavelength. Engineers choose the medium for the job. A gas of helium and neon gives a gentle red beam. Ali Javan, born in Tehran, built the first one in 1960 with William Bennett and Donald Herriott. Carbon dioxide gas gives strong infrared light at 10,600 nanometres, which our eyes cannot see. C. Kumar N. Patel, born in Baramati in Maharashtra, invented this laser in 1963 or 1964 (sources differ), and it became the main laser for cutting. A crystal holding the element neodymium gives infrared at 1,064 nanometres. A gas mixture called an excimer gives ultraviolet, at 193 nanometres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "A lidar survey of forest in Guatemala, flown in 2016 and reported in 2018, showed tens of thousands of Maya buildings hidden under the trees."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No laser of any kind is used in this lesson, by a child or by a grown-up, and that includes laser pointers, toys and levels. A laser is never pointed at an eye, a person, any other animal, a mirror, a window or an aircraft. Nobody opens a disc player, a printer or a scanner. The only light sources in any hands-on part are a torch or a phone torch, kept off everyone's eyes. Never look at the Sun. No mains electricity, no flame. The main investigation uses only a rope: check that the door handle or grille is firm, that the door is latched so that it cannot swing, and that nobody stands where the free rope could flick them. The parts on war are stated factually, without fear and without glory, and give more than one view. Never assume a family shape. The story is made up and its people are imagined. Fact check 12 Dec 2026: about 27 items checked. Fine after a source check: Protocol IV (111 parties, India since 2 September 1999, UN Treaty Collection and ICRC), DRDO's 30 kW laser test of 13 April 2025 at Kurnool (The Hindu, Times of India), the suryakanta simile in Act 2 of Abhijnanashakuntalam (Monier Williams edition), Bhaumik's excimer laser at Northrop in 1973. Corrected or softened: Bhaumik's birthplace (removed, not confirmed), the hydrogen maser stability line, the vague 'millionths of a millionth' pulse length (now attoseconds), the challenge wording that contradicted itself, a loose weight on the rope (now a soft one), a backup for the lens spot, 'warm' to 'heat', the octave line, and the Moon round-trip rounding. Second fact check (12 Dec 2026): 19 confirmed, 0 corrected, 0 softened, 9 left. Confirmed from sources: Ladenburg 1928, Fabrikant 1939, Basov and Prokhorov 1955, Gould 1957, Maiman 16 May 1960 and the journal's refusal, Javan (Tehran, 1960), Patel (Baramati), diode lasers 1962 and 1970, hydrogen maser 1960, the Vikram retroreflector (12 December 2023), ICMR-INDIAB (10.1 crore), Aravind 1976 and Dr. Natchiar as a founding member, Srinivasan (University of Madras, 1981, the turkey), Bath 1988, laser-guided bombs (first tried 1968, large use 1972), the pledge (close to 7,000 signers) and the 1987 report, Bose 1924 in Dhaka, the 2023 Psyche laser link, ISRO's printed engine (9 May 2024), 13.5 nm from tin, LIGO-India at Aundha, the unrepeated 1999 hafnium claim. Facts confirmed 13 Dec 2026: 18 confirmed, 3 corrected, 3 open. Corrected: the first maser is dated 1953 or 1954 (sources differ; the paper is 1954), the carbon dioxide laser 1963 or 1964 (sources differ), and the Guatemala lidar survey was flown in 2016 and reported in 2018. Confirmed from sources: excited-level lifetime and ruby's 3 millisecond level, the maser's ten billionths of a watt (Science News, 1955), pointer limit of 5 milliwatts, cutting lasers of 1 to 12 kilowatts and more, the Moon beam of about 2 to 6.5 km, the 1961 ruby laser operation in New York (22 November 1961), Surat's share (about 9 in 10 by trade estimates), LIGO's 4 km arms and the 2015 detection, the metre of 1983, Madey 1971, Galileo and Event Horizon Telescope masers, Gather and Yun's cell surviving, Gita 6.19, Dhammapada 1 and Tao Te Ching 11. The excimer 0.25 micrometre per pulse figure is not in the lesson (sources give 0.2 to 0.9), so it was dropped from the list."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Pointer beam about a metre wide after 1 km: a usual divergence of about 1 milliradian, but no source page was read.",
+    "Hundreds of spots per sitting and some loss of side vision in laser treatment for diabetic retinopathy: needs a medical source (the 1961 ruby laser treatment itself was confirmed).",
+    "Expected results of the Rope That Fits Test with real household ropes, including the 1, 2, 3 ratio and the rise by about half when a 3 metre rope is shortened to 2 metres at the same pull (needs a home trial)."
+   ]
+  }
+ ]
+}

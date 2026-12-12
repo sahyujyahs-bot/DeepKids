@@ -15,7 +15,7 @@
 6. I can describe how people look for dangerous asteroids, and how one asteroid's path was changed on purpose in 2022.
 
 ## Terms
-- **Moon**: A natural body that goes round a planet. It is also called a natural satellite. *e.g.* Jupiter has close to 100 known moons.
+- **Moon**: A natural body that goes round a planet. It is also called a natural satellite. *e.g.* Jupiter has more than 110 known moons.
 - **Natural satellite**: Another name for a moon: a body that formed without human help and goes round a planet. *e.g.* The Moon is the Earth's natural satellite.
 - **Planet**: A large round body that goes round a star. *e.g.* The Earth is the third planet from the Sun.
 - **Orbit**: The path of one thing round another, held in by gravity. *e.g.* Ganymede travels in an orbit round Jupiter.
@@ -26,7 +26,7 @@
 - **Aurora**: A glow in the thin gas of a world, steered by its magnetic field. *e.g.* The polar lights of the Earth are auroras.
 - **Tidal heating**: The heating of a moon's inside when its planet's gravity stretches and squeezes it again and again. *e.g.* Io's volcanoes are powered by tidal heating.
 - **Volcano**: A place where hot melted rock, lava or gas comes out of a world. *e.g.* Io has hundreds of active volcanoes.
-- **Ice shell**: A thick outer layer of ice on a moon. *e.g.* Europa's ice shell may be 15 to 25 kilometres thick.
+- **Ice shell**: A thick outer layer of ice on a moon. *e.g.* Europa's ice shell may be 15 to 30 kilometres thick.
 - **Ocean**: A very large body of water. *e.g.* Europa's ocean may hold about twice the water of all the Earth's seas.
 - **Induction**: Making electric currents flow in a conductor with a changing magnetic field. *e.g.* A metal detector works by induction.
 - **Conduct**: To let electricity pass through. Salt water conducts and pure ice does not. *e.g.* Tap water with salt stirred in conducts better than plain water.
@@ -80,7 +80,7 @@
 ### A moon is a natural body that goes round a planet, and more than 400 are known · *defined*
 **Definition:** A moon, or natural satellite, is a body that formed without human help and goes round a planet or another body smaller than a star.
 
-The Earth has one moon. Mars has two small ones. Jupiter has close to 100 known moons, and Saturn has 274 by the count of 2025. Mercury and Venus have none. The number keeps rising, because better telescopes find smaller and smaller moons. Moons are very different from one another. Some are lumps of rock a few kilometres across. A few are worlds, with their own layers, weather or seas. Three of those worlds are the subject of the next cards. Two of them, Ganymede and Europa, go round Jupiter. Galileo Galilei first saw them in January 1610. The third, Titan, goes round Saturn.
+The Earth has one moon. Mars has two small ones. Jupiter has more than 110 known moons, and Saturn has about 290, by the counts of mid-2026. Mercury and Venus have none. The number keeps rising, because better telescopes find smaller and smaller moons. Moons are very different from one another. Some are lumps of rock a few kilometres across. A few are worlds, with their own layers, weather or seas. Three of those worlds are the subject of the next cards. Two of them, Ganymede and Europa, go round Jupiter. Galileo Galilei first saw them in January 1610. The third, Titan, goes round Saturn.
 - e.g. Seven moons in the solar system are wider than 2,500 kilometres: our Moon, Io, Europa, Ganymede, Callisto, Titan and Triton.
 - e.g. Most of Saturn's newly counted moons are only a few kilometres across.
 - e.g. The German astronomer Simon Marius saw Jupiter's four large moons at about the same time as Galileo, and gave them the names used today.
@@ -101,7 +101,7 @@ Jupiter is five times as far from the Sun as the Earth is, and its moons are bit
 ### Europa has a salty ocean under its ice, with about twice the water of all the Earth's seas · *defined*
 **Definition:** Europa is a moon of Jupiter, 3,122 kilometres wide, with a shell of ice over a deep ocean of liquid water.
 
-Europa is a little smaller than our Moon. Its surface is bright ice at about minus 160 degrees Celsius. It is one of the smoothest bodies known, with very few craters. Something keeps wiping the old surface away. Long dark cracks cross it, and in places the ice has broken into rafts that have drifted and frozen again. Tidal heating can explain this. Under a shell of ice perhaps 15 to 25 kilometres thick, there is thought to be an ocean 60 to 150 kilometres deep. That would be about twice the water in all the Earth's oceans. Where there is liquid water, rock and a source of energy, could there be life? Nobody knows.
+Europa is a little smaller than our Moon. Its surface is bright ice at about minus 160 degrees Celsius. It is one of the smoothest bodies known, with very few craters. Something keeps wiping the old surface away. Long dark cracks cross it, and in places the ice has broken into rafts that have drifted and frozen again. Tidal heating can explain this. Under a shell of ice perhaps 15 to 30 kilometres thick (estimates differ), there is thought to be an ocean 60 to 150 kilometres deep. That would be about twice the water in all the Earth's oceans. Where there is liquid water, rock and a source of energy, could there be life? Nobody knows.
 - e.g. The deepest part of the Earth's ocean is about 11 kilometres. Europa's ocean may be more than five times as deep.
 - e.g. NASA's Europa Clipper, launched in October 2024, is due to reach Jupiter in 2030 and fly past Europa about 50 times.
 - e.g. The lesson 'Life beyond Earth' tells how living beings on the Earth's sea floor live without sunlight.
@@ -122,9 +122,9 @@ Titan was found by the Dutch astronomer Christiaan Huygens in 1655. It is the se
 ### On Titan it rains, and rivers run to seas, but the liquid is methane · *defined*
 **Definition:** Titan has a cycle like the Earth's water cycle, in which liquid methane evaporates, forms clouds, falls as rain and collects in lakes and seas.
 
-On the Earth, water rises as vapour, makes clouds, rains and runs back to the sea. Titan is the only other place known where a liquid does this today. It is far too cold for liquid water. Water there is ice as hard as rock, and makes the hills and pebbles. But at minus 179 degrees Celsius, methane can be a gas, a liquid or a solid, as water can on the Earth. The spacecraft Cassini mapped Titan by radar through the haze. It found river valleys with branches, and hundreds of lakes near the north pole. The largest sea, Kraken Mare, is about as large as the Caspian Sea, the largest lake on the Earth.
+On the Earth, water rises as vapour, makes clouds, rains and runs back to the sea. Titan is the only other place known where a liquid does this today. It is far too cold for liquid water. Water there is ice as hard as rock, and makes the hills and pebbles. But at minus 179 degrees Celsius, methane can be a gas, a liquid or a solid, as water can on the Earth. The spacecraft Cassini mapped Titan by radar through the haze. It found river valleys with branches, and hundreds of lakes near the north pole. The largest sea, Kraken Mare, is somewhat larger than the Caspian Sea, the largest lake on the Earth.
 - e.g. Titan's raindrops are thought to be larger than the Earth's and to fall about as slowly as snow, because the gravity is weak and the air is thick.
-- e.g. Cassini's infrared camera saw sunlight glint off a Titan sea, smooth as a mirror, and radar found waves only a few millimetres high.
+- e.g. Cassini's infrared camera saw sunlight glint off a Titan sea, smooth as a mirror, and radar found waves no more than about a centimetre high.
 - e.g. Titan also has a salty water ocean deep under its ice, by the evidence of how its shape flexes.
 - **Most planetary scientists:** Titan shows that rain, rivers and seas do not need water. They need a substance near the temperature where it changes between gas and liquid. The pattern is general, and the Earth is one case of it.
 - **Astrobiologists who study chemistry for life, following a 2005 proposal by Chris McKay and Heather Smith:** Life as we know it uses liquid water. A quite different chemistry might use liquid methane. If so, it should use up certain gases near the surface. Some measurements hint at this, and they have other, non-living explanations too.
@@ -183,8 +183,8 @@ Where did the Earth's water come from? The young Earth formed hot and close to t
 ### Small pieces strike the Earth all the time, and large ones very rarely · *defined*
 **Definition:** A meteoroid is a small piece of rock or metal in space. The bigger the piece, the more rarely one of that size meets the Earth.
 
-Space near the Earth holds countless small pieces broken off asteroids or shed by comets. The Earth sweeps up tens of tonnes of this material each day, almost all as dust. The rule is that small is common and large is rare. A piece the size of a sand grain makes a shooting star, and there are lakhs each night. A piece about 20 metres wide arrives once in several decades. One such piece came over the Russian city of Chelyabinsk on 15 February 2013. It broke apart about 30 kilometres up. The blast wave shattered windows across the city, and about 1,500 people were hurt, mostly by flying glass. A piece 1 kilometre wide arrives perhaps once in several lakh years.
-- e.g. Lonar Lake in Buldhana district, Maharashtra, fills a crater 1.8 kilometres wide, made by a body perhaps 60 metres across. Estimates of its age run from about 35,000 to about 5,70,000 years.
+Space near the Earth holds countless small pieces broken off asteroids or shed by comets. By different estimates the Earth sweeps up from a few to a few hundred tonnes of this material each day, almost all as dust. The rule is that small is common and large is rare. A piece the size of a sand grain makes a shooting star, and there are lakhs each night. A piece about 20 metres wide arrives once in several decades. One such piece came over the Russian city of Chelyabinsk on 15 February 2013. It broke apart about 30 kilometres up. The blast wave shattered windows across the city, and about 1,500 people were hurt, mostly by flying glass. A piece 1 kilometre wide arrives perhaps once in several lakh years.
+- e.g. Lonar Lake in Buldhana district, Maharashtra, fills a crater 1.8 kilometres wide, made by a rocky body that fell from space. Estimates of its age run from about 35,000 to about 5,70,000 years.
 - e.g. In 1908 a body exploded over the Tunguska forest in Siberia and flattened trees over about 2,000 square kilometres.
 - e.g. The first lesson on meteors explains why a falling piece glows.
 ### A space rock does its damage by its speed, and its crater is far wider than the rock · *defined*
@@ -197,7 +197,7 @@ Why does a rock make a hole so much bigger than itself? A moving thing carries e
 ### A thin layer of clay, found all over the world, holds a metal that comes from space · *defined*
 **Definition:** Iridium is a metal that is very rare in the Earth's surface rocks and much more common in asteroids. A thin layer rich in iridium, 6.6 crore years old, is found in rocks around the world.
 
-Dinosaurs lived on the Earth for more than 16 crore years. Their fossils stop in rocks 6.6 crore years old. For a long time nobody knew why. In the late 1970s the geologist Walter Alvarez was studying layered rock near Gubbio in Italy. Between the last layer with many tiny sea fossils and the first layer with few, there was a band of clay about a centimetre thick. He asked his parent, the physicist Luis Alvarez, how to tell how long the clay took to settle. They chose to measure iridium, which drifts down in space dust at a slow, steady rate. The chemists Helen Michel and Frank Asaro did the measuring. The clay held about 30 times as much iridium as the rock above and below it.
+Dinosaurs lived on the Earth for more than 16 crore years. Their fossils stop in rocks 6.6 crore years old. For a long time nobody knew why. In the late 1970s the geologist Walter Alvarez was studying layered rock near Gubbio in Italy. Between the last layer with many tiny sea fossils and the first layer with few, there was a band of clay about a centimetre thick. He asked his parent, the physicist Luis Alvarez, how to tell how long the clay took to settle. They chose to measure iridium, which drifts down in space dust at a slow, steady rate. The chemists Helen Michel and Frank Asaro did the measuring. The clay held about 30 times as much iridium as the rock above and below it, though an early report gave 25 times.
 - e.g. No slow rain of dust could explain so much. In 1980 the four proposed that an asteroid about 10 kilometres wide had struck, and that its dust had settled over the whole Earth.
 - e.g. The same iridium layer was then found at more than 100 places, on land and under the sea, from Denmark to New Zealand.
 - e.g. The layer also holds grains of quartz with fine cracks that only a sudden, enormous shock can make, and tiny beads of once-molten rock.
@@ -545,7 +545,7 @@ Imran had found a flat stone and was about to skim it. He looked at the green wa
 1. (mcq) What is the difference between a moon and an asteroid?  
    Options: A moon goes round a planet and an asteroid goes round the Sun by itself / A moon is bigger / An asteroid is made of ice / A moon has no rock  
    **Answer:** A moon goes round a planet and an asteroid goes round the Sun by itself. *Why:* Moons go round planets. Asteroids go round the Sun by themselves. Size is not what decides it. If you chose bigger, remember that some moons are tiny.
-2. (truefalse) Jupiter has close to 100 known moons.  
+2. (truefalse) Jupiter has more than 100 known moons.  
    **Answer:** True. *Why:* True. The number keeps rising as better telescopes find smaller moons.
 3. (fill) Europa's ocean was found by measuring its ____ field.  
    **Answer:** ['magnetic']. *Why:* Salt water answers Jupiter's changing field with an answering field.

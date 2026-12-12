@@ -135,14 +135,21 @@ function uwStay(slot, day, pick, ok) {
 // two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
 function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
   const fresh = uwPicksFresh(day, first),
+    // a unit that was started comes back every day, in the first place, until it is finished or turned down
+    going = uwGoingIds().filter((id) => !uxNo().includes(id)),
     out = [];
   for (let i = 0; i < 2; i++) {
     const p = uwStay(
       "u" + i,
       day,
-      () => fresh.find((x) => !out.some((o) => o.id === x.id)),
+      () =>
+        (i === 0 && going[0] ? { id: going[0], why: "You started this. Finish it" } : null) ||
+        fresh.find((x) => !out.some((o) => o.id === x.id)),
       (x) =>
-        DATA.units?.[x.id] && uwState(x.id) === "none" && !uxNo().includes(x.id) && !out.some((o) => o.id === x.id),
+        DATA.units?.[x.id] &&
+        ["none", "learning"].includes(uwState(x.id)) &&
+        !uxNo().includes(x.id) &&
+        !out.some((o) => o.id === x.id),
     );
     if (p) out.push(p);
   }

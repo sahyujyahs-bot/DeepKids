@@ -1,0 +1,45 @@
+{
+ "unit": "sci.light.light-fingerprints.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Reading the amount of an element from a line needs a model of the Sun's surface gas: how hot it is, and how it moves. For decades astronomers used a simple model with smooth layers. In the 2000s, teams built computer models in which the gas boils and churns, as the real surface does. With these, the lines gave less oxygen, carbon and nitrogen than before. Oxygen came out about a quarter lower, and carbon and nitrogen about a fifth lower. But the Sun's surface also shakes with sound waves, and the way it shakes depends on what is inside. That second method fits the older, higher amounts. Both methods are careful, and they disagree."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "Under the newer reading, the elements heavier than helium make up about 1.3 parts in every 100 of the Sun's mass. Under the older one they make up about 1.7. A study in 2022 gave about 1.65, so the question is still open."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "Older sums for the Sun gave all the elements heavier than helium as about 1.7 parts in every 100 of its mass. A newer reading gives about 1.3 parts. By what fraction did the amount fall? Oxygen fell by a little over a quarter. Why might the whole group fall by less than oxygen does?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "It fell by 0.4 of 1.7, which is about 24 per cent. Oxygen fell by more (a little over a quarter), so the whole group fell by less because the other heavy elements changed less."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "1.7 minus 1.3 is 0.4. 0.4 divided by 1.7 is about 0.24, or 24 per cent. Oxygen fell by about 28 per cent, and carbon and nitrogen by about 19 per cent. The group also holds other elements whose amounts moved less, so the total fell by less than oxygen did."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No flame test and no burning of any chemical is done at home, by a child or by a grown-up. The lesson only describes flame tests as laboratory work. Never look at the Sun, and never point the disc or any lens at the Sun: use a torch, a phone screen and the lamps already fitted in the home, switched on by a grown-up. Do not look at the reflection of a very bright lamp from close by for long, and keep the phone torch off everyone's eyes. No laser pointer. No mains electricity is handled by the child. A disc can crack into sharp pieces if bent, so it is not bent or cut. Never assume a family shape. The story is made up and its people are imagined. Fact check 12 Dec 2026: about 24 items checked. Fine after a source check: Payne's thesis quotes and Russell's 1925 and 1929 words (AAS, AMNH, Smithsonian, DeVorkin), Cannon over 350,000 stars, Pogson at Masulipatam and the D3 line, Kodaikanal founded 1 April 1899, helium at Guntur 1868. Corrected or softened: Saha's 1920 place of work (sources disagree, so dropped), Kodaikanal 'recording since 1899' (founded 1899, regular records from the early 1900s), Cannon's speed, the older solar heavy-element value (about 1.7, not 2, and the linked maths question), helium line position 187.6 mm on the strip, AstroSat gratings. Also fixed: the box project told a grown-up to cut a disc against the safety rule (now a whole disc), the bean count for white beans (35), the nebulium 'no empty places' line, and the phone-screen water-drop spot. Second fact check (12 Dec 2026): 24 confirmed, 4 corrected, 1 softened, 7 left. Corrected: the 2001 sodium reading on HD 209458 b is now doubted (a later study did not find it), Fleming worked as a maid in the director's home, Cannon's speed (about three a minute) and 'nearly deaf'. Facts confirmed 13 Dec 2026: 6 confirmed, 2 corrected, 4 open. Corrected: the newer solar heavy-element share is about 1.34 (so about 1.3, not 1.4; Asplund 2009 gives 0.0134 and Grevesse and Sauval 1998 gives 0.0169), and the newer oxygen, carbon and nitrogen drop is about 28 per cent for oxygen and about 19 per cent for carbon and nitrogen, not a quarter to a third for all three. Confirmed: CD 1.6 and DVD 0.74 micrometre track spacings (0.74 is for 4.7 GB discs), Saha's 1920 workplace (sources disagree, lesson gives none), Resourcesat crop mapping (FASAL), X-ray fluorescence on museum paintings, B2FH 1957, Milgrom 1983."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Vaisheshika treatment of tejas: the Sinha 1923 translation (archive.org) says fire has colour and touch and that hotness is natural to it, but no passage was found that counts the Sun's light as tejas; needs a reader of the text or its commentaries.",
+    "The anecdote of Bunsen and Kirchhoff and the distant city fire (written as 'are said to have'): not found in any source read (Science History Institute, the 1860 paper pages, Royal Society of Chemistry).",
+    "Vera Rubin working with Kent Ford from the 1960s: sources read confirm Rubin's flat rotation curves but did not give the Rubin and Ford papers or dates.",
+    "Expected results of the Disc Spectrum Survey on real phone screens, LED torches, tube lights and sweet wrappers (needs a home trial)."
+   ]
+  }
+ ]
+}
