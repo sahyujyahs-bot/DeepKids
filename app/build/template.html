@@ -3421,90 +3421,6 @@ a.btn {
 .nudge-card .nb {
   animation: bob 2.4s ease-in-out infinite;
 }
-.wk1h {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-}
-.wk1dots {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-}
-.wk1dots > button:not(.wk1arr) {
-  width: 22px;
-  height: 22px;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-}
-.wk1dots > button:not(.wk1arr)::before {
-  content: "";
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--line);
-}
-.wk1dots > button.on::before {
-  background: var(--sun);
-}
-.wk1dots > button.cur::before {
-  width: 13px;
-  height: 13px;
-  box-shadow:
-    0 0 0 2px var(--surface),
-    0 0 0 4px var(--sun);
-}
-.wk1arr {
-  position: relative;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: var(--sunk);
-  color: var(--ink);
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-}
-.wk1arr svg {
-  width: 16px;
-  height: 16px;
-}
-.wk1arr:disabled {
-  opacity: 0.35;
-  cursor: default;
-}
-.wk1ok {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 600;
-  color: var(--good);
-}
-.wk1ok svg {
-  width: 18px;
-  height: 18px;
-}
-.wk1t {
-  flex-wrap: nowrap;
-  align-items: flex-start;
-  gap: 10px;
-}
-.wk1t h3 {
-  font-size: var(--fs-5);
-}
-.wk1t > svg {
-  flex: none;
-  width: 40px;
-  height: 40px;
-}
 @keyframes dkglow {
   50% {
     box-shadow: 0 0 0 6px rgba(255, 214, 90, 0.35);
@@ -6351,9 +6267,6 @@ header.top #backTop {
 
 /* gentle motion: the first-week guide breathes, a finished card pops */
 @media (prefers-reduced-motion: no-preference) {
-  .wk1 {
-    animation: breathe 4s ease-in-out infinite;
-  }
   .fxc.isdone {
     animation: donepop 0.5s ease-out;
   }
@@ -6729,11 +6642,6 @@ header.top #backTop {
 }
 /* small round buttons keep their look and take a finger-sized tap */
 .tt.compact .ck::before,
-.wk1arr::before {
-  content: "";
-  position: absolute;
-  inset: -6px;
-}
 .tt.compact .ck .ico {
   width: 18px;
   height: 18px;
@@ -6846,11 +6754,6 @@ header.top #backTop {
   border: 0;
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
-}
-.wk1 {
-  display: grid;
-  gap: 10px;
-  margin-top: 24px;
 }
 .morebtn {
   margin-top: 24px;
@@ -9474,6 +9377,12 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .planupdate ul {
   margin: 0;
   padding-left: 20px;
+}
+
+.explore {
+  display: grid;
+  gap: 8px;
+  background: var(--card, #fff);
 }
 </style>
 
@@ -24498,123 +24407,35 @@ function offerList() {
     ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="h4">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · ${pw(nx.u)} ${nx.n} of ${nx.tot}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
     : `<p class="sm muted">Everything planned is done. Explore anything you like.</p>`;
 }
-/* The first week: one small thing a day, so a new family meets the app a piece at a time.
-   [id, title, what to do, the "Show me" button's attributes, done already without a tick] */
-const WEEK1 = [
-  [
-    "lesson",
-    "Do one lesson together",
-    "Pick the first lesson on today's list and do it with your child. Tick it when you finish.",
-    "",
-    () => S.log.length > 0,
-  ],
-  [
-    "unit",
-    "Try one experiment",
-    "Open today's science topic and do its experiment with things from your kitchen. Most take 15 minutes.",
-    'data-act="wk1exp"',
-    () => Object.keys(fxSt().time).length > 0,
-  ],
-  [
-    "week",
-    "Tell DeepKids your week",
-    "Type or say your classes, outings and chores, like “Swimming Tue and Thu 5 pm”. Lessons fit around them.",
-    'data-act="gotab" data-tab="week" data-seg="days" data-focus="dumpText"',
-    () => S.events.length > 0,
-  ],
-  [
-    "print",
-    "Print one worksheet",
-    "Print a worksheet for one of your lessons. Ten minutes at the table, away from the screen.",
-    'data-act="wk1ws"',
-  ],
-  [
-    "iam",
-    "Ask the Guru a “why”",
-    "Children ask one every day. Tap IAm in the corner and ask it together, then try the answer out.",
-    'data-act="wk1iam"',
-  ],
-  [
-    "photo",
-    "Save your child's work",
-    "Take a photo of a drawing, a model or a worksheet. It goes into Skills and photos in Progress.",
-    'data-act="uploads"',
-  ],
-  [
-    "journey",
-    "See how far you've come",
-    "Open Progress: what's done, and how it matches the board. One week in!",
-    'data-act="gotab" data-tab="journey"',
-  ],
+/* Now and then, one small thing to try, so a family finds what the app can do: tell us about the week, save a photo,
+   ask a why. One at a time, not every day, and never on the first day. [id, title, what, the button's attributes,
+   done already without a tick] */
+const EXPLORE = [
+  ["week", "Tell DeepKids about your week", "Classes, outings, chores. Say them in one line, like “Swimming Tue and Thu 5 pm”. Lessons fit around them.", 'data-act="gotab" data-tab="week" data-seg="days" data-focus="dumpText"', () => S.events.length > 0],
+  ["photo", "Save a photo of your child's work", "A drawing, a model, a worksheet. It goes into Skills and photos in Progress.", 'data-act="uploads"'],
+  ["iam", "Ask the Guru a “why”", "Children ask one every day. Tap the lion in the corner and ask it together.", 'data-act="exploreiam"'],
+  ["streams", "Make something from Streams", "Pick one thing to make with what you have at home.", 'data-act="gotab" data-tab="stream"'],
+  ["print", "Print a worksheet", "Ten minutes at the table, away from the screen. Find one in the Library.", 'data-act="gotab" data-tab="library"'],
+  ["parent", "Set your day times", "Wake-up, prep and lunch, so the plan fits your day.", 'data-act="parent"', () => !!S.parent?.saved],
+  ["progress", "See how far you've come", "Open Progress: what is done, and how it matches the board.", 'data-act="gotab" data-tab="journey"'],
 ];
-const wk1Done = ([id, , , , auto]) => !!(S.wk1?.done?.[id] || auto?.());
-// the lessons a first-week step can open: today's, then what's next in each subject
-const wk1Lessons = () => [
-  ...dayPlan(today)
-    .filter((i) => i.kind === "lesson")
-    .map((i) => i.u),
-  ...offers().map((o) => o.nx.u),
-];
-// the guide's lesson, experiment and printable come from the family's own track: on the DeepKids track a DeepKids unit
-// (today's, else the first one), on a board track their board's lessons, and a DeepKids unit only when one is in today's plan
-const wk1Unit = () =>
-  wk1Lessons().find((u) => u.board === "unit") ||
-  (onDkTrack() ? unitBy("unit|" + Object.values(DATA.units || {}).sort((a, b) => a.order - b.order)[0]?.id) : null);
-// Day 2: an experiment opens at once. DeepKids track: the first experiment of a DeepKids unit. Board track: the
-// experiment step of today's science lesson from their own book
-function wk1Experiment() {
-  const sci = dayPlan(today).filter((i) => i.kind === "lesson" && i.u.subj === "sci"),
-    it = sci.find((i) => !i.done) || sci[0],
-    u =
-      it?.u.board === "unit"
-        ? it.u
-        : onDkTrack()
-          ? wk1Lessons().find((x) => x.board === "unit" && x.subj === "sci") || wk1Unit()
-          : null;
-  if (u) return fxOpenExperiment(u.c.unit);
-  if (it) return playItem(it, true);
-  tab = "library";
-  ui.lt = "topics";
-  render();
-}
-// Day 1 starts a lesson from the card: a DeepKids unit (named by its subject), or today's first lesson, or the next one
-function wk1Lesson(d0) {
-  const U = wk1Unit();
-  if (U)
-    return [
-      `Start with ${/^[aeiou]/i.test(SUBJ[U.subj]) ? "an" : "a"} ${SUBJ[U.subj].toLowerCase()} unit together: “${chT(U)}”. It opens right here.`,
-      `<button class="btn sm" data-act="wk1unit">${icon("play")}Start the unit</button>`,
-    ];
-  const L = dayPlan(today).find((i) => i.kind === "lesson" && !i.done),
-    o = !L && offers()[0];
-  if (L)
-    return [
-      `Today's first lesson is “${chT(L.u)}”. Start it here and do it with your child.`,
-      `<button class="btn sm" data-act="play" data-id="${L.id}">${icon("play")}Start the lesson</button>`,
-    ];
-  if (o)
-    return [
-      `No lesson is planned for today. If you like, start the next one now: “${chT(o.nx.u)}”.`,
-      `<button class="btn sm" data-act="more" data-s="${o.s}">${icon("play")}Start it now</button>`,
-    ];
-  return [d0, ""];
-}
-function firstWeekCard() {
-  if (!S.setup || S.wk1?.off) return "";
-  // the guide lives for the family's first seven days and opens on that day's step; the dots and arrows look back or ahead
-  if (!S.wk1?.start) S.wk1 = { ...(S.wk1 || {}), start: today }; // families set up before the guide had a start day begin today
-  const k = Math.round((parse(today) - parse(S.wk1.start)) / 864e5);
-  if (k < 0 || k > 6) return "";
-  const v = ui.wk1at ?? k,
-    [id, t, d0, go] = WEEK1[v],
-    done = wk1Done(WEEK1[v]),
-    [d, show] = id === "lesson" ? wk1Lesson(d0) : [d0, go ? `<button class="btn sm" ${go}>Show me</button>` : ""],
-    step = (i, ic, label) =>
-      `<button type="button" class="wk1arr" data-act="wk1go" data-i="${i}" aria-label="${label}" ${i < 0 || i > 6 ? "disabled" : ""}>${icon(ic)}</button>`,
-    head = (n) =>
-      `<div class="wk1h"><span class="eyebrow">Your first week · Day ${n + 1} of 7</span><span class="wk1dots">${step(n - 1, "back", "Day before")}${WEEK1.map((s, i) => `<button type="button" data-act="wk1go" data-i="${i}" class="${wk1Done(s) ? "on" : ""} ${i === n ? "cur" : ""}" aria-label="Day ${i + 1}: ${esc(s[1])}" ${i === n ? 'aria-current="step"' : ""}></button>`).join("")}${step(n + 1, "next", "Day after")}</span></div>`;
-  return `<section class="card wk1">${head(v)}<div class="row wk1t">${blob("var(--sun)", 6 + v, done ? "happy" : "wow", "nb", 'width="40" height="40"')}<div><h3>${t}</h3><p class="sm">${d}</p></div></div>
-   <div class="row">${show}${done ? `<span class="wk1ok">${icon("check")} Done</span>` : `<button class="btn soft sm" data-act="wk1done" data-k="${id}">${icon("check")} Done</button>`}<button class="link xs" data-act="wk1off">Hide this guide</button></div></section>`;
+function exploreCard() {
+  if (!S.setup) return "";
+  if (!S.since) S.since = today;
+  if (S.since === today) return "";
+  const N = (S.nx = S.nx || { done: {}, snooze: {}, pick: null, last: "" }),
+    again = (i) => !N.done[i] && !(N.snooze[i] > today),
+    auto = (x) => x[4]?.();
+  let x = N.pick?.date === today ? EXPLORE.find((e) => e[0] === N.pick.id) : null;
+  if (!x) {
+    if (N.last && Math.round((parse(today) - parse(N.last)) / 864e5) < 2) return "";
+    x = EXPLORE.find((e) => again(e[0]) && !auto(e));
+    if (!x) return "";
+    N.pick = { date: today, id: x[0] };
+    N.last = today;
+  }
+  if (!again(x[0]) || auto(x)) return "";
+  return `<section class="card explore"><span class="eyebrow">Something to try</span><h3>${x[1]}</h3><p class="sm">${x[2]}</p><div class="row">${x[3] ? `<button class="btn sm" ${x[3]}>Show me</button>` : ""}<button class="btn soft sm" data-act="exploredone" data-k="${x[0]}">${icon("check")} Done</button><button class="link xs" data-act="exploresnooze" data-k="${x[0]}">Not now</button></div></section>`;
 }
 // search at the top of Today: a topic in, the units we have out, each one to do now, tomorrow or later
 function findBar() {
@@ -24627,7 +24448,7 @@ function findBar() {
 }
 // a family that pressed Build my plan with the standard settings is shown where to change them, for its first two weeks
 const paceNudgeDue = () =>
-  S.setup && !S.paceSeen && !!S.wk1?.start && Math.round((parse(today) - parse(S.wk1.start)) / 864e5) <= 14;
+  S.setup && !S.paceSeen && !!S.since && Math.round((parse(today) - parse(S.since)) / 864e5) <= 14;
 function viewToday() {
   const items = dayPlan(today),
     real = items.filter(isTask),
@@ -24664,7 +24485,7 @@ function viewToday() {
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
-  h += `<div class="todaygrid">${firstWeekCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
+  h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
     h += `<section class="donecard">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>${lessons.length ? "Lessons done! Keep going?" : "Want to start something?"}</h2>${offerList()}</section>`;
   if (real.length) h += `<div class="tt compact daydrag">${real.map((i) => tRow(i, today, f)).join("")}</div>`;
@@ -25027,53 +24848,19 @@ Object.assign(ACT, {
     toast("Noted: didn't happen");
     commit();
   },
-  wk1done(b, e, a, k) {
-    S.wk1 = { ...(S.wk1 || {}), done: { ...(S.wk1?.done || {}), [b.dataset.k]: today } };
-    ui.wk1at = null;
+  exploredone(b) {
+    S.nx = { ...(S.nx || {}), done: { ...(S.nx?.done || {}), [b.dataset.k]: today } };
     sfx("win");
-    toast(
-      WEEK1.every(wk1Done)
-        ? "Your first week is done. Well done, both of you!"
-        : "Lovely. The next one is waiting for tomorrow.",
-    );
+    toast("Lovely. We'll suggest something else another day.");
     commit();
   },
-  wk1go(b, e, a, k) {
-    ui.wk1at = +b.dataset.i;
+  exploresnooze(b) {
+    S.nx = { ...(S.nx || {}), snooze: { ...(S.nx?.snooze || {}), [b.dataset.k]: addDays(today, 5) } };
     sfx("flip");
-    render();
+    commit();
   },
-  wk1exp(b, e, a, k) {
-    wk1Experiment();
-  },
-  wk1unit(b, e, a, k) {
-    fxOpen(wk1Unit().c.unit);
-  },
-  wk1ws(b, e, a, k) {
-    // the first lesson with something to print: a DeepKids unit opens at its first worksheet, a DeepKids
-    // lesson at its own worksheet, a board chapter at its topic's worksheets
-    const u = wk1Unit() || wk1Lessons().find((x) => x.c?.p?.worksheets?.length || wsOf(x).length);
-    if (u?.board === "unit")
-      fxOpen(u.c.unit).then(() => {
-        const i = (FXALL?.sections || []).findIndex((x) => x.id.startsWith("ws-"));
-        if (i >= 0) fxGo(i, 0);
-      });
-    else if (u?.c?.p?.worksheets?.length) openSheet({ mode: "ws", k: u.k, w: u.c.p.worksheets[0].id });
-    else if (u) openSheet({ mode: "wsv", k: u.k, i: 0 });
-    else {
-      tab = "library";
-      ui.lt = "science";
-      render();
-    }
-  },
-  wk1iam(b, e, a, k) {
+  exploreiam() {
     document.getElementById("fxFab")?.click();
-  },
-  wk1off(b, e, a, k) {
-    S.wk1 = { ...(S.wk1 || {}), off: true };
-    sfx("flip");
-    toast("Hidden. You can find every feature from the menu.");
-    commit();
   },
   gotab(b, e, a, k) {
     navPush();
@@ -30665,7 +30452,7 @@ function obBuild(stay) {
   d.plus = d.mode !== "books";
   const picks = d.interests || [];
   delete d.interests; // S.interests holds interest records (addInterest), not the names picked here
-  Object.assign(S, d, { setup: true, wk1: { ...(S.wk1 || {}), start: S.wk1?.start || today } });
+  Object.assign(S, d, { setup: true, since: S.since || today });
   picks.forEach(addInterest);
   ob = null;
   if (!stay) tab = "today";
@@ -32427,7 +32214,22 @@ function guideSteps(key, page = ui.guide ? ui.guide.page : !S.guide?.seen?.[guid
   );
 }
 // called after every render: shows the tips for a screen the parent hasn't seen yet
+// the walkthrough opens by itself only in a family's first three visits; the help button always opens it
+function visitNo() {
+  try {
+    if (!sessionStorage.getItem("dk-visit")) {
+      sessionStorage.setItem("dk-visit", "1");
+      S.visits = (S.visits || 0) + 1;
+      save();
+    } else if (!S.visits) {
+      S.visits = 1; // this visit began before the family's data was loaded
+      save();
+    }
+  } catch (x) {}
+  return S.visits || 1;
+}
 function guideCheck() {
+  if (visitNo() > 3) return;
   const key = guideScreen();
   if (!key || !(S.guide?.on ?? true) || S.guide?.seen?.[key] || ui.guide) return;
   if (guideSteps(key).length) setTimeout(() => guideStart(key, false), 300);

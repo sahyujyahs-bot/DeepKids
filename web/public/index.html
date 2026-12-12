@@ -3447,90 +3447,6 @@ a.btn {
 .nudge-card .nb {
   animation: bob 2.4s ease-in-out infinite;
 }
-.wk1h {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-}
-.wk1dots {
-  display: flex;
-  align-items: center;
-  gap: 2px;
-}
-.wk1dots > button:not(.wk1arr) {
-  width: 22px;
-  height: 22px;
-  padding: 0;
-  border: 0;
-  background: none;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-}
-.wk1dots > button:not(.wk1arr)::before {
-  content: "";
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--line);
-}
-.wk1dots > button.on::before {
-  background: var(--sun);
-}
-.wk1dots > button.cur::before {
-  width: 13px;
-  height: 13px;
-  box-shadow:
-    0 0 0 2px var(--surface),
-    0 0 0 4px var(--sun);
-}
-.wk1arr {
-  position: relative;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: var(--sunk);
-  color: var(--ink);
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-}
-.wk1arr svg {
-  width: 16px;
-  height: 16px;
-}
-.wk1arr:disabled {
-  opacity: 0.35;
-  cursor: default;
-}
-.wk1ok {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-weight: 600;
-  color: var(--good);
-}
-.wk1ok svg {
-  width: 18px;
-  height: 18px;
-}
-.wk1t {
-  flex-wrap: nowrap;
-  align-items: flex-start;
-  gap: 10px;
-}
-.wk1t h3 {
-  font-size: var(--fs-5);
-}
-.wk1t > svg {
-  flex: none;
-  width: 40px;
-  height: 40px;
-}
 @keyframes dkglow {
   50% {
     box-shadow: 0 0 0 6px rgba(255, 214, 90, 0.35);
@@ -6377,9 +6293,6 @@ header.top #backTop {
 
 /* gentle motion: the first-week guide breathes, a finished card pops */
 @media (prefers-reduced-motion: no-preference) {
-  .wk1 {
-    animation: breathe 4s ease-in-out infinite;
-  }
   .fxc.isdone {
     animation: donepop 0.5s ease-out;
   }
@@ -6755,11 +6668,6 @@ header.top #backTop {
 }
 /* small round buttons keep their look and take a finger-sized tap */
 .tt.compact .ck::before,
-.wk1arr::before {
-  content: "";
-  position: absolute;
-  inset: -6px;
-}
 .tt.compact .ck .ico {
   width: 18px;
   height: 18px;
@@ -6872,11 +6780,6 @@ header.top #backTop {
   border: 0;
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
-}
-.wk1 {
-  display: grid;
-  gap: 10px;
-  margin-top: 24px;
 }
 .morebtn {
   margin-top: 24px;
@@ -9501,6 +9404,12 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   margin: 0;
   padding-left: 20px;
 }
+
+.explore {
+  display: grid;
+  gap: 8px;
+  background: var(--card, #fff);
+}
 </style>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}</style>
 </head>
@@ -9554,9 +9463,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="94c33039efa43a79c9";window.DK_APPV="94c33039ef";window.DK_DATAV="a43aa68ddc";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=94c33039efa43a79c9"></script>
+<script>window.DK_BUILD="518e7675c0a43a79c9";window.DK_APPV="518e7675c0";window.DK_DATAV="a43aa68ddc";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=518e7675c0a43a79c9"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=94c33039efa43a79c9"></script>
+<script src="/platform.js?v=518e7675c0a43a79c9"></script>
 </body>
 </html>

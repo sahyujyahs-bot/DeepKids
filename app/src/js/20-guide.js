@@ -199,7 +199,22 @@ function guideSteps(key, page = ui.guide ? ui.guide.page : !S.guide?.seen?.[guid
   );
 }
 // called after every render: shows the tips for a screen the parent hasn't seen yet
+// the walkthrough opens by itself only in a family's first three visits; the help button always opens it
+function visitNo() {
+  try {
+    if (!sessionStorage.getItem("dk-visit")) {
+      sessionStorage.setItem("dk-visit", "1");
+      S.visits = (S.visits || 0) + 1;
+      save();
+    } else if (!S.visits) {
+      S.visits = 1; // this visit began before the family's data was loaded
+      save();
+    }
+  } catch (x) {}
+  return S.visits || 1;
+}
 function guideCheck() {
+  if (visitNo() > 3) return;
   const key = guideScreen();
   if (!key || !(S.guide?.on ?? true) || S.guide?.seen?.[key] || ui.guide) return;
   if (guideSteps(key).length) setTimeout(() => guideStart(key, false), 300);
