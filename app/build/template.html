@@ -19874,10 +19874,11 @@ function thingCover(i) {
 function shelfThing(i, use) {
   // everything DeepKids has on this thing, found with no web search: the lessons that list it and the lessons, streams, lens, games and questions that match its name
   const seen = new Set(),
-    L = [...(use[i.id] || []), ...topicHits(i.name)]
+    name = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
+    L = [...(use[i.id] || []), ...topicHits(name, 1, 30)]
       .filter((u) => !seen.has(u.k) && seen.add(u.k))
       .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    M = contentMatches(i.name),
+    M = contentMatches(name, 8),
     pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
   return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
@@ -19889,7 +19890,7 @@ function shelfThing(i, use) {
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
     <details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
       L.length
-        ? L.slice(0, 8)
+        ? L.slice(0, 30)
             .map(
               (u) =>
                 `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
@@ -20217,14 +20218,17 @@ const SEARCHSKIP = new Set(
     " ",
   ),
 );
+// "EscapeGravity" is two words; "dreams", "dreaming" and "dream" are one (the plural and -ing are dropped, and a word start finds the rest)
 const searchWords = (q) =>
   String(q)
+    .replace(/([a-z])([A-Z])/g, "$1 $2")
     .toLowerCase()
     .split(/[^a-z0-9]+/)
-    .filter((w) => w.length > 2 && !SEARCHSKIP.has(w));
+    .filter((w) => w.length > 2 && !SEARCHSKIP.has(w))
+    .map((w) => w.replace(/(ies|ing|es|s)$/, (m) => (w.length - m.length >= 4 ? "" : m)));
 // the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
 const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
-function topicHits(q, min = 1) {
+function topicHits(q, min = 1, max = 12) {
   q = q.trim().toLowerCase();
   if (!q) return [];
   const words = searchWords(q);
@@ -20256,7 +20260,7 @@ function topicHits(q, min = 1) {
     })
     .filter((x) => x.sc >= min)
     .sort((a, b) => b.sc - a.sc)
-    .slice(0, 12)
+    .slice(0, max)
     .map((x) => x.u);
 }
 /* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
