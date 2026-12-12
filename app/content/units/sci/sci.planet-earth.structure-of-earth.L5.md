@@ -1,18 +1,19 @@
 # Inside the Earth: moving plates, drifting continents and how we know
 `sci.planet-earth.structure-of-earth.L5`
 
-**Summary.** The ground under your feet is moving north at about the speed your fingernails grow. In this lesson you find out how the Earth's stiff outer shell is broken into plates. You see what happens where they pull apart, push together and slide past. You follow the clues that proved it, from stripes on the sea floor to fossils on different continents and pictures made with earthquake waves. You also meet the questions that geologists still argue about.
+**Summary.** The ground under your feet is moving north-east about as fast as your fingernails grow. How could anyone know that, or know what lies thousands of kilometres below? In this lesson you learn the Earth's layers and how earthquake waves reveal them. You find out how the stiff outer shell is broken into plates that pull apart, push together and slide past. You follow the clues that proved it, from stripes on the sea floor to fossils in Odisha, and meet the questions geologists still argue about.
 
-**Intro.** *Push a flat strip of dough from both ends. Now pull the same strip apart. Does it do the same thing both times?* It does not. Pushed, it piles up into folds. Pulled, it thins and splits. The same stuff made two shapes, and the only change was the direction of the push. The Earth's ground does the same on a very slow scale. Where plates push, the land piles up into mountains, and where plates pull, it splits into valleys and seas. Today you will find out how we know this, even though nobody can see it happen.
+**Intro.** *Push a flat strip of dough from both ends. Now pull the same strip apart. Does it do the same thing both times?* It does not. Pushed, the dough piles up into folds. Pulled, it thins and splits. The dough was the same both times. Only the direction of the force changed. The rock of the Earth's outer shell behaves in a similar way, very slowly. Where the shell is pushed together, the land piles up into mountains. Where the shell is pulled apart, it splits and a sea can open. Today you will find out what the Earth is like inside, and how its shell moves. You will also find out how anyone can know this, when nobody has been deeper than a few kilometres.
 
 ## Learning outcomes
 0. You will be able to name the three layers of the Earth, crust, mantle and core, and say what each is like.
-1. You will find out what a plate is, and name the three ways plates meet: pulling apart, pushing together and sliding past.
-2. You will be able to use a speed in centimetres a year to work out how far a plate moves in a very long time.
-3. You will be able to explain two clues that the sea floor spreads: the age of its rock and the magnetic stripes on it.
-4. You will be able to say what happens where a plate under the sea sinks, and where two continents push into each other.
-5. You will be able to describe three kinds of evidence that the continents once moved, such as matching fossils.
-6. You will find out two ways scientists look inside the Earth without drilling: earthquake waves and squeezing tiny specks of rock.
+1. You will be able to explain how earthquake waves show the layers, and what Inge Lehmann found in 1936.
+2. You will find out what a plate is, and name the three ways plates meet: pulling apart, pushing together and sliding past.
+3. You will be able to use a speed in centimetres a year to work out how far a plate moves in a very long time.
+4. You will be able to explain two proofs that the sea floor spreads: the age of its rock and the magnetic stripes on it.
+5. You will be able to say what happens where sea floor sinks, and where two continents push into each other.
+6. You will be able to describe three kinds of evidence that the continents have moved, such as matching fossils.
+7. You will find out what geologists still argue about, such as what moves the plates and when they began to move.
 
 ## Terms
 - **Plate**: A slab of the Earth's stiff outer shell. It carries continents and sea floor together. *e.g.* India's plate holds India and part of the Indian Ocean floor.
@@ -49,214 +50,250 @@
 - **Continental shelf**: The shallow edge of a continent that lies under the sea. *e.g.* The coasts of South America and Africa fit best at the edge of the shelf.
 
 ## Explanations
-### The Earth has layers: a thin crust, a thick mantle and a core of iron · *defined*
-**Definition:** The crust is the thin outer skin of rock. The mantle is the thick layer of hot rock under it. The core is the centre, made mostly of iron.
+### The Earth has three main layers: a thin crust, a thick mantle and a core of iron · *defined*
+**Definition:** The crust is the thin outer skin of rock. The mantle is the thick layer of hot rock below the crust. The core is the centre of the Earth, made mostly of iron.
 
-Think of a mango. It has a thin skin, thick flesh and a hard stone in the middle. The Earth has three layers like that. The crust is the skin, the rock under your feet. It is about 6 kilometres thick under the sea and about 35 under the continents. Under it lies the mantle, about 2,900 kilometres of hot rock. It is solid, but over millions of years it flows very slowly, like thick dough. At the centre is the core, made mostly of iron. Its outer part is liquid and its inner part is solid. The crust and the top of the mantle together make a stiff shell. This shell is broken into pieces called plates.
-- e.g. Cut a mango and you see skin, flesh and stone. They are a small picture of crust, mantle and core.
-- e.g. The Himalaya and the Deccan both stand on the crust, which is a very thin skin compared with the whole Earth.
-- e.g. No one has drilled through the crust. The deepest hole ever made is about 12 kilometres, and the mantle begins far deeper.
+Cut a mango in half. You see a thin skin, thick flesh and a hard stone in the middle. The Earth is layered in a similar way. The crust is the skin. It is the rock under your feet, about 35 kilometres thick under the land and about 6 kilometres thick under the sea. Below it is the mantle, about 2,900 kilometres of hot rock. At the centre is the core, a ball mostly of iron. The outer part of the core is liquid and the inner part is solid. From the ground to the very centre is about 6,400 kilometres. On a mango-sized Earth, the crust would be thinner than the mango's skin.
+- e.g. The Himalaya and the Deccan both stand on the crust. Even Mount Everest, almost 9 kilometres high, is a small bump on it.
+- e.g. The centre of the Earth is at about 5,000 degrees Celsius or more, about as hot as the surface of the Sun.
+- e.g. The deepest hole ever drilled, in Russia, went about 12 kilometres down. It did not get through the crust.
+### Earthquake waves travel through the whole Earth, and they are how we see inside · *defined*
+**Definition:** An earthquake sends waves through the Earth. A seismograph is an instrument that records the shaking when the waves arrive. The waves change speed and bend where the rock changes.
+
+Nobody has ever seen the mantle. So how can a book say how thick it is? The answer comes from earthquakes. When rock breaks in an earthquake, waves spread out through the whole Earth, as ripples spread from a stone dropped in a pond. Instruments called seismographs record the waves when they arrive, even on the far side of the world. The waves travel faster in some kinds of rock than in others, and they turn where one kind of rock gives way to another. By timing the waves at many places, scientists work out where the changes lie. In 1909 CE Andrija Mohorovičić, in Croatia, found the bottom of the crust this way. Waves that dipped below it arrived sooner than they should, because the mantle rock carried them faster.
+- e.g. A doctor uses sound waves to make a picture of a baby before birth. Earthquake waves are used on the Earth in much the same way.
+- e.g. Tap a ripe watermelon and an unripe one. The sound differs, and you learn about the inside without cutting.
+- e.g. India's National Centre for Seismology keeps more than a hundred seismographs across the country.
+### One kind of wave cannot cross liquid, and that is how the liquid outer core and the solid inner core were found · *defined*
+**Definition:** Earthquakes send out two main kinds of wave through the Earth. P waves push and pull the rock and pass through solid and liquid. S waves shake the rock sideways and pass only through solid.
+
+An earthquake sends two kinds of wave through the Earth. P waves squeeze and stretch the rock, as sound does to air. S waves shake the rock from side to side. S waves have one weakness. They cannot travel through a liquid. On the far side of the Earth from an earthquake, seismographs record no S waves at all. Something liquid in the middle blocks them. So the outer core must be liquid, and it starts about 2,900 kilometres down. In 1936 CE the Danish scientist Inge Lehmann found something more. Faint P waves were arriving in a zone where a wholly liquid core would send none. She showed that they had bounced off a solid ball inside the liquid. That ball is the inner core.
+- e.g. Shake one end of a rope sideways and the wave runs along it. You cannot send that kind of wave through a bucket of water.
+- e.g. Inge Lehmann worked from the records of an earthquake in New Zealand in 1929 CE. Her paper had one of the shortest titles in science: a single letter P with a mark.
+- e.g. Richard Oldham, who had worked at the Geological Survey of India, showed in 1906 CE that the Earth has a core. Beno Gutenberg measured its depth in 1913 CE.
+### The stiff outer shell of the Earth is broken into plates, which ride on mantle rock that slowly flows · *defined*
+**Definition:** A plate is a huge slab of the Earth's stiff outer shell, about 100 kilometres thick. It is made of the crust and the top of the mantle together. The plates rest on hotter mantle rock that flows very slowly.
+
+The mantle is solid rock. Yet it is so hot that over millions of years it creeps, the way a block of tar on a hot road slowly sags and spreads. The top 100 kilometres or so of the Earth is cooler and stiff. This stiff shell is cracked into pieces, as the shell of a boiled egg cracks when you tap it. The pieces are called plates. A plate is far bigger than a country, and a plate is not the same as a continent. The Indian plate carries India and also a wide stretch of the floor of the Indian Ocean. Each plate rides slowly on the creeping rock below.
+- e.g. Tap a boiled egg all over and the shell breaks into a few large pieces and many small ones. The Earth's shell is like that.
+- e.g. By one count the Earth has 7 large plates. In 2003 CE the geologist Peter Bird mapped 52, counting the small ones.
+- e.g. The Pacific plate is almost all sea floor. The African plate carries a continent with sea floor all round it.
+- **Geologists who count 7 or 8 large plates:** The large plates carry almost all of the Earth's surface, so the small ones can be treated as pieces of their edges.
+- **Peter Bird, in 2003 CE:** Careful maps of earthquakes show 52 plates, large and small. Where one plate ends and the next begins is partly a choice of the map-maker.
 ### Plates move about as fast as a fingernail grows, and over millions of years that is very far · *defined*
-**Definition:** Plate motion is measured in centimetres a year. Over millions of years a few centimetres a year add up to thousands of kilometres.
+**Definition:** Plate movement is measured in centimetres a year. Over millions of years, a few centimetres a year add up to thousands of kilometres.
 
-The plates do not stand still. Satellite navigation receivers fixed to the ground show that India moves north-east by about 4 to 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the plate moves about as fast as a nail. Your body does not notice it. But the time is very long. In 1,000 years the plate moves 50 metres. In a million years it moves 50 kilometres. In 50 million years it moves 2,500 kilometres. This is the sum: 5 centimetres times 50 million years. That is more than the distance from Chennai to the Himalaya, which is about 1,900 kilometres in a straight line. Slow things, added up for long enough, can move a whole land.
-- e.g. In your own life of about 80 years, India moves about 4 metres.
+The plates are moving now. Satellite receivers fixed to bedrock show that India moves north-east by about 5 centimetres every year. A fingernail grows about 3 to 4 centimetres in a year, so the two speeds are close. Nobody notices it. The surprise comes when you multiply by a very long time. In 1,000 years India moves 50 metres. In a million years India moves 50 kilometres. In 50 million years India moves 2,500 kilometres. That is more than the distance from Chennai to the Himalaya, which is about 1,900 kilometres. A movement too slow to notice, kept up long enough, carries a whole land across an ocean.
+- e.g. In a life of 80 years, the ground under a person in India moves about 4 metres.
 - e.g. Different plates move at different speeds, from about 1 centimetre a year to about 10.
-- e.g. Satellite measurements began in the 1980s CE, and they match what rocks say about the past.
-### The action is at the edges of the plates, which meet in three ways · *defined*
-**Definition:** Two plates can move apart, move together, or slide past each other. These are called divergent, convergent and transform edges.
+- e.g. Measuring by satellite began in the 1980s CE. The speeds match what the rocks say about the past.
+### Almost everything happens at the edges of plates, where they meet in three ways · *defined*
+**Definition:** Two plates can move apart, move towards each other, or slide past each other. Geologists call these divergent, convergent and transform edges.
 
-A plate is a slab of the Earth's stiff outer shell, about 100 kilometres thick, and it carries continents and sea floor together. A plate is not the same as a continent. India's plate holds India and also a part of the Indian Ocean floor. Inside a plate, little happens. At the edges, plates pull apart, push together or slide past. Each way makes different land and different quakes. Pulling apart makes new sea floor, pushing together makes trenches and mountains, and sliding makes long cracks. The number of plates is a choice. By one count there are 7 big plates, and by another more than 50 large and small.
-- e.g. Pull apart: the middle of the Atlantic Ocean. Push together: the Himalaya and the Andaman islands. Slide past: the San Andreas Fault in California.
-- e.g. Most of the world's earthquakes and volcanoes lie along the plate edges.
-- e.g. A table of three edges can be made with two hands: pull them apart, push them together, slide one past the other.
-- **Geologists who count 7 major plates:** They group the big plates and treat the rest as small ones.
-- **Peter Bird, in 2003 CE:** He mapped about 50 plates, large and small, using the best data. Where one plate ends and another begins is partly a choice.
-### Where plates pull apart, new sea floor is made · *defined*
-**Definition:** A mid-ocean ridge is an underwater mountain chain where two plates move apart and new rock rises to fill the gap.
+The middle of a plate is mostly quiet. The edges are where the land is made, broken and shaken. Hold your two hands flat, side by side. You can pull them apart. You can push them together. You can slide one past the other. Plates do the same three things. Where plates pull apart, a gap opens and new sea floor forms in it. Where plates push together, one may sink under the other, or the land may crumple into mountains. Where plates slide past, the ground breaks along a long crack. If you mark the world's earthquakes and volcanoes on a map, most of them fall in narrow lines. Those lines are the edges of the plates.
+- e.g. Pulling apart: the middle of the Atlantic Ocean. Pushing together: the Himalaya, and the Andaman and Nicobar Islands. Sliding past: the San Andreas Fault in California.
+- e.g. Chennai and Hyderabad sit far inside the Indian plate, which is why large earthquakes are rare there.
+- e.g. The ring of volcanoes round the Pacific Ocean marks the edges of the Pacific plate and its neighbours.
+### Where plates pull apart, hot rock rises and makes new sea floor · *defined*
+**Definition:** A mid-ocean ridge is a long chain of mountains under the sea, where two plates move apart and new rock rises into the gap.
 
-Down the middle of the Atlantic Ocean runs a ridge of undersea mountains, about 16,000 kilometres long. Here two plates move apart by about 2 to 3 centimetres a year. Hot rock rises from the mantle into the gap, cools and hardens into new sea floor. Then the new floor is pulled apart too, and fresh rock rises. So the sea floor grows from the middle outwards, like two conveyor belts leaving a station. Iceland is a part of this ridge that rises above the sea. On land, the same pulling can be seen in East Africa. There the ground is splitting along the Great Rift Valley and may one day form a new sea.
-- e.g. Iceland has gaps in the ground that widen by a few centimetres a year.
-- e.g. The Red Sea began as a rift, and is slowly widening.
-- e.g. Parts of the ridge have been explored by small submarines, and seen to be hot springs with strange animals around them.
-### The ocean floor is young, which shows that it is made and destroyed · *defined*
-**Definition:** The rocks of the open sea floor are almost nowhere older than about 200 million years. The oldest rocks on land are billions of years old.
+Start with pulling apart. Down the middle of the Atlantic Ocean runs a chain of undersea mountains about 16,000 kilometres long. Along its crest the two sides move apart by 2 to 3 centimetres a year. Hot rock from the mantle rises into the gap. It cools and hardens into new sea floor. Then that new floor is pulled apart too, and more rock rises. So the sea floor grows outwards from the middle, like two conveyor belts leaving one station in opposite directions. The crack down the crest was first seen on paper. In 1952 CE the American geologist Marie Tharp was drawing the sea floor from ships' depth readings. She found a deep valley running along the top of the ridge.
+- e.g. Marie Tharp's colleague Bruce Heezen at first dismissed her valley as 'girl talk'. A year later, a map of undersea earthquakes fell exactly along her valley, and he changed his mind.
+- e.g. Iceland is a part of the ridge that stands above the sea. Its ground has open cracks that widen by about 2 centimetres a year.
+- e.g. In East Africa the land itself is being pulled apart along the Great Rift Valley. The Red Sea began in the same way.
+### The sea floor is young everywhere, so it must be made and destroyed · *defined*
+**Definition:** The rock of the open sea floor is almost nowhere older than about 200 million years. Rock on the continents can be 4,000 million years old.
 
-Scientists have drilled and dated the sea floor all over the world. The youngest rock is at the ridges, just made. The farther from the ridge, the older the rock, up to roughly 180 to 200 million years. Almost no sea floor is older. Yet some rocks on land are 4,000 million years old. If the sea floor had always been there, it would be as old as the Earth. It is not. This means that new floor is made at the ridges and old floor is destroyed somewhere. The ocean floor is like a conveyor belt that carries rock from where it is made to where it goes back into the Earth. The land, being lighter, stays on top.
-- e.g. A map of sea-floor ages looks like a coloured ribbon along each ridge.
-- e.g. If a rock is 200 million years old, it could have been carried more than 5,000 kilometres from the ridge.
-- e.g. The oldest open-ocean sea floor lies in the western Pacific.
-### Magnetic stripes on the sea floor are a tape recording of the spreading · *defined*
-**Definition:** Rocks that cool from lava hold a record of the Earth's magnetic direction at that time. The Earth's field flips every so often, so the sea floor has stripes of alternating direction.
+If new sea floor keeps forming, there is a way to check. The rock should be youngest at the ridge and older on either side. Ships have drilled into the sea floor all over the world and measured the age of the rock. It is as predicted. The rock at the ridge is new. Farther from the ridge the rock is older, step by step, up to about 180 to 200 million years. Hardly any sea floor is older than that. Yet some rocks on land are 4,000 million years old. So the sea floor cannot be a lasting part of the Earth. It is made at the ridges, carried away, and destroyed somewhere else. The next but one card finds where.
+- e.g. On a map coloured by age, each ridge has matching bands of colour on its two sides.
+- e.g. At 2.5 centimetres a year, rock that is 200 million years old has travelled about 5,000 kilometres from its ridge.
+- e.g. The oldest sea floor of the open ocean lies in the western Pacific, far from any ridge.
+### Magnetic stripes on the sea floor are a recording of its spreading · *defined*
+**Definition:** When lava cools, tiny grains of iron mineral in it line up with the Earth's magnetic field and stay that way. The Earth's field has reversed many times, so sea floor of different ages is magnetised in opposite directions.
 
-The Earth acts like a giant magnet because of the iron churning in its core. Every few hundred thousand years, on average, its north and south poles swap places. When lava cools into new sea floor, tiny grains of iron mineral in it line up with the field of that time, and freeze. Ships towing instruments found stripes on the sea floor. One strip of rock has its field pointing one way, the next strip points the other way, and then the first way again. The stripes are the same on both sides of a ridge, like a mirror. In 1963 CE Fred Vine, Drummond Matthews and Lawrence Morley explained them: the ridge makes new rock, which records the field, and then moves away. The stripes are a tape recording of the spreading.
-- e.g. The last flip was roughly 780,000 years ago.
-- e.g. The stripes were found by ships tracking back and forth, each on a long line.
-- e.g. Where the spreading is fast the stripes are wide, and where slow they are narrow.
-### Where plates push together, the heavy sea floor sinks into the mantle · *defined*
-**Definition:** Subduction is when one plate bends and sinks under another. The line where it bends is a deep ocean trench.
+A second proof is magnetic. The Earth is a giant magnet, because of the liquid iron moving in its outer core. A compass needle lines up with that magnet. So do tiny grains of iron mineral in lava, and when the lava hardens they are fixed in place. Every few hundred thousand years, at uneven intervals, the Earth's magnet reverses. North becomes south. Ships towing magnetic instruments found long stripes on the sea floor. In one stripe the grains point north. In the next they point south. The pattern on one side of a ridge is the mirror image of the pattern on the other. New rock records the field of its day, moves aside, and the next rock records the next.
+- e.g. The last reversal was about 780,000 years ago. A compass then would have pointed south.
+- e.g. Fred Vine and Drummond Matthews in Britain, and Lawrence Morley in Canada, explained the stripes in 1963 CE. Morley's paper was turned down by two journals.
+- e.g. Where the sea floor spreads fast, the stripes are wide. Where it spreads slowly, they are narrow.
+### Where plates push together, old sea floor bends down and sinks into the mantle · *defined*
+**Definition:** Subduction is the sinking of one plate under another. A trench is the deep groove in the sea floor where the plate bends down.
 
-The old sea floor is cold and heavy. Where it meets another plate, it bends down and slides under, back into the mantle. The bend makes a trench, the deepest places on Earth. The Mariana Trench is about 11 kilometres deep. As the plate sinks, it grinds and breaks, and makes earthquakes in a slanting zone that goes down to about 700 kilometres. The sinking plate also carries water, which helps the rock above to melt, and the melted rock rises to make a line of volcanoes. Along the plate edge from Sumatra to the Andaman and Nicobar islands, the Indian plate sinks under a neighbour. Barren Island in the Andaman Sea, India's only confirmed active volcano, is part of this line.
-- e.g. In December 2004 CE a great earthquake along this line sent a tsunami across the Indian Ocean, which reached the coast of Tamil Nadu.
-- e.g. Japan, Chile and Indonesia lie on subduction zones and have many volcanoes.
-- e.g. The slanting line of earthquakes was first mapped by Kiyoo Wadati in Japan and Hugo Benioff in the United States.
-### Earthquake waves can show a sunken plate, hundreds of kilometres down · *defined*
-**Definition:** Seismic tomography uses waves from many earthquakes to make a three-dimensional picture of the inside of the Earth. A CT scan pictures the body in the same way.
+Now the second kind of edge, pushing together. This is where old sea floor is destroyed. Sea floor that has travelled far from its ridge has grown cold and heavy. Where it meets another plate, it bends and slides down under, back into the mantle. This is called subduction. The bend makes a trench. The Mariana Trench in the Pacific is about 11 kilometres deep, the deepest place in any ocean. The sinking plate sticks and slips as it goes down, which makes earthquakes as deep as 700 kilometres. It also carries water down. The water helps the hot rock above to melt, and the melted rock rises to build a line of volcanoes.
+- e.g. From Sumatra to the Andaman and Nicobar Islands, the Indian plate sinks under its neighbour. Barren Island, India's only confirmed active volcano, stands on this line.
+- e.g. On 26 December 2004 a very large earthquake on this edge caused a tsunami, a series of great sea waves. The waves reached the coast of Tamil Nadu.
+- e.g. Kiyoo Wadati in Japan and Hugo Benioff in the United States mapped the sloping band of deep earthquakes that marks a sinking plate.
+### Earthquake waves can make a picture of a sunken plate, far down in the mantle · *defined*
+**Definition:** Seismic tomography makes a picture of the inside of the Earth from the waves of many earthquakes. A hospital scanner pictures the inside of a body in a similar way.
 
-Earthquake waves travel faster through cold rock and slower through hot rock. Thousands of earthquakes are recorded at thousands of stations. A computer works out where the waves ran fast and where they ran slow, and builds a picture. The picture shows cold, fast slabs sinking from the trenches into the mantle, some going down more than 2,000 kilometres, nearly to the core. So the old sea floor does not vanish. It can be followed down as a cold sheet. This is how we know without any drill. A sunken plate lies under the edge of Asia, from the long-gone sea that once lay between India and Asia.
-- e.g. The picture is blurred, as a photograph from far away would be.
-- e.g. Only the biggest features can be seen, and not small ones.
-- e.g. India's National Centre for Seismology runs a network of seismographs whose records are used in such work.
+Does the sunken sea floor really go down, or is that a guess? The waves from the first cards can answer. Earthquake waves travel a little faster through cold rock and a little slower through hot rock. Thousands of earthquakes are recorded at thousands of seismographs. A computer compares all the travel times and maps where the waves ran fast and where slow. The maps show cold slabs slanting down from the trenches. Some reach more than 2,000 kilometres deep, close to the core. So the old sea floor can be followed on its way down. One such slab lies deep under India and Tibet. It is the floor of a sea that once lay between India and Asia.
+- e.g. That lost sea is called the Tethys. Its floor sank as India moved north.
+- e.g. The pictures are blurred, like a photograph of a face taken from very far away. Only large features show.
+- e.g. Different research groups get the same large slabs and disagree about small details.
 ### Where two continents meet, neither sinks, and the land crumples into mountains · *defined*
-**Definition:** Continental crust is lighter than the mantle and too thick to sink easily. When two continents collide, the rock is squeezed, folded and piled up.
+**Definition:** The rock of continents is lighter than the rock of the sea floor and of the mantle. When two continents are pushed together, neither can sink, so the rock is squeezed, folded and piled up.
 
-Sea floor is dense and sinks. Continents are made of lighter rock, and they float high. When the Indian plate carried India north into Asia, the sea floor between them sank. When the sea floor was gone, the two continents met, and neither would go down. So the rock was squeezed upwards, folded like a rug pushed across a floor. The folds made the Himalaya, and the thick, high Tibetan Plateau. The crust under them is 50 to 70 kilometres thick. India is still pushing at about 5 centimetres a year. Satellite measurements show that the mountains are shortening by about 2 centimetres a year, and rising by a few millimetres a year.
-- e.g. The rock at the top of Everest holds fossils of sea animals, because it was once sea floor.
-- e.g. Great earthquakes along the Himalaya are the jolts of the squeeze.
-- e.g. Pushing two thick books on a table towards each other makes a ridge between them.
-### Where plates slide past each other, the ground can jump along a long crack · *defined*
-**Definition:** A transform fault is a long crack where two plates slide past each other sideways.
+Sea floor is heavy and sinks. Continents are made of lighter rock, and they stay afloat on the mantle as a wooden block floats on water. The Indian plate once had sea floor in front of India. That floor sank under Asia as India moved north. About 50 million years ago the sea floor was used up, and India itself met Asia. Neither land could go down. The rock between them was squeezed, as dough piles into folds when you push it from both ends. The folds are the Himalaya, and behind them rose the high plateau of Tibet. The crust there is up to 70 kilometres thick, twice the usual. India is still pushing, and the mountains are still rising by a few millimetres a year.
+- e.g. The grey rock at the top of Mount Everest is limestone with fossils of sea animals in it. It was once sea floor.
+- e.g. Satellite receivers show the ground across the Himalaya being squeezed shorter by about 2 centimetres a year.
+- e.g. The large earthquakes of the Himalaya are sudden slips in this slow squeeze.
+### Where plates slide past each other, the ground sticks for years and then jumps · *defined*
+**Definition:** A transform fault is a long crack in the Earth's shell where two plates slide past each other sideways.
 
-In California the Pacific plate slides north-west past the North American plate at about 3 to 4 centimetres a year. They do not slide smoothly. The rocks catch on each other and stick for decades. Then, in an earthquake, they slip all at once. In 1906 CE the ground along the San Andreas Fault jumped several metres in seconds, and fences and roads were cut and shifted sideways. On the seabed, the ridges are also cut into short pieces by such cracks. No new land is made or lost at a transform fault, but the ground shakes.
-- e.g. The Chaman Fault, between the Indian plate and the Eurasian plate in Pakistan and Afghanistan, is another example.
-- e.g. A road built across a sliding fault is bent by a few centimetres every year.
-- e.g. Shaking happens when a stuck fault slips all at once.
-### Old lava is a compass and a latitude meter · *defined*
-**Definition:** Reading the magnetic direction frozen into old rock is called palaeomagnetism. It shows the latitude where the rock formed.
+The third kind of edge neither makes nor destroys any plate. Two plates slide past each other along a crack called a transform fault. In California the Pacific plate slides north-west past the North American plate at about 3 to 4 centimetres a year. The sliding is not smooth. The rock faces grip each other and stay stuck for many years, while the plates on either side go on moving and the rock bends. Then the grip fails and the two sides jump. In 1906 CE the ground along the San Andreas Fault jumped by up to 6 metres in under a minute. Fences and roads that crossed the fault were cut and shifted sideways.
+- e.g. The Chaman Fault, in Pakistan and Afghanistan, is a sliding edge of the Indian plate.
+- e.g. Push a heavy almirah slowly. It stays stuck, then jerks forward. A stuck fault moves in the same stick-and-jump way.
+- e.g. The mid-ocean ridges are cut into short lengths by hundreds of such faults.
+### What moves the plates? Heat from inside the Earth, and scientists argue about how · *debated*
+**Definition:** The Earth's inside is hot. Mantle rock heated from below slowly rises, and cooler rock slowly sinks. This slow circling is called convection. How it moves the plates is not agreed.
 
-When lava cools, the iron grains in it line up with the Earth's magnetic field and are fixed there. Latitude means how far north or south of the Equator a place is. The field points differently at different latitudes. Near the Equator it lies flat, and near a pole it points steeply down. So the angle of the frozen grains tells the latitude at which the rock cooled. If a rock now in Madurai shows it cooled far south of the Equator, then the rock, and the land beneath it, have travelled north. In this way rocks of India of different ages show the route of the plate. It ran from far south in the southern hemisphere to where India is today. Indian geologists have been mapping this for decades.
-- e.g. A compass needle in your hand points to the pole. The frozen grains do the same, but a long time ago.
-- e.g. Rocks of different ages from the same place give a track of latitudes, like footprints.
-- e.g. The method can say how far north a rock moved, but it cannot say how far east or west.
-### Fossils, coal and ice scratches match across oceans, and show the lands were once joined · *defined*
-**Definition:** Gondwana was a great southern land that held South America, Africa, India, Australia and Antarctica together, until about 180 million years ago.
+Something must supply the push for all this. The source is heat. The Earth has kept heat from the time it formed. Some of the materials in its rock also give off a little heat all the time. Hot rock deep in the mantle rises very slowly, and cooler rock sinks, as sambar circles in a pot over a flame. In 1931 CE the British geologist Arthur Holmes proposed that this slow circling carries the continents. Most geologists now think the plates do much of the work themselves, and the towel on the table shows how. A cold, heavy edge of sea floor sinks into the mantle and drags the plate behind it. A wet towel sliding off a table pulls the dry part after it in the same way. Plates with long sinking edges do move fastest.
+- e.g. The Pacific plate has sinking edges along much of its rim and moves about 7 to 10 centimetres a year. The African plate has almost none and moves about 2.
+- e.g. The Indian plate once moved at about 15 centimetres a year or more, very fast for a plate. Why it did so is still studied.
+- e.g. The mantle circles about as slowly as the plates move. One full turn takes hundreds of millions of years.
+- **Arthur Holmes, from 1931 CE:** Slow currents in the mantle carry the plates along on their backs, as a conveyor belt carries a box.
+- **Donald Forsyth and Seiya Uyeda, in 1975 CE, and many geologists since:** The main force is the pull of a plate's own sinking edge. They found that the speed of a plate goes with the length of its sinking edge.
+- **Geologists who model the whole mantle:** Plates and mantle are one system. A sinking plate is itself the downward part of the mantle's circling, so asking which moves which may be the wrong question.
+### Matching fossils, coal and ice scratches show that the southern lands were once joined · *defined*
+**Definition:** Gondwana was a great southern land in which South America, Africa, India, Australia and Antarctica were joined. It began to break up about 180 million years ago.
 
-A fern-like plant called Glossopteris, from about 250 million years ago, is found as a fossil in India, Africa, South America, Australia and Antarctica. Its seeds were heavy and could not have crossed an ocean. A small freshwater reptile called Mesosaurus is found as a fossil in only two places, Brazil and South Africa. A freshwater animal could not have crossed the South Atlantic. In the Talchir rocks of Odisha, India has stones and boulders scratched by ice. They date from about 300 million years ago, when ice covered land that was then near the South Pole. Most of India's coal, in places such as Jharkhand and Odisha, lies in rocks of Gondwana age. It was made from forests that grew long ago in that southern land.
-- e.g. The coasts of South America and Africa fit best at the edge of the continental shelf. This is the shallow sea floor just off the coast, and it fits better than the shoreline.
-- e.g. Alfred Wegener used such matches in 1912 CE, but he could not say what moved the continents.
-- e.g. A mountain chain in eastern America matches one in Scotland and Norway.
-- **Alfred Wegener, in 1915 CE:** Matching fossils and rocks show that the continents were once joined and drifted apart.
-- **Geologists who held that land bridges sank, until the 1960s CE:** They said animals crossed on narrow bridges of land that later sank under the sea. They had no way to explain matching rocks and ice scratches.
-### A plate moving over a fixed hot spot leaves a trail of volcanoes · *defined*
-**Definition:** A hotspot is a place where hot rock rises from deep in the mantle to the surface. A plate that moves over it leaves a line of volcanoes, oldest at the far end.
+If plates move, the continents were once in other places. The rocks keep a record. A fossil is the shape or remains of a living being of long ago, kept in rock. A plant called Glossopteris lived about 250 million years ago. Their fossil leaves are found in India, Africa, South America, Australia and Antarctica. Their seeds were too heavy to cross an ocean. A small freshwater reptile called Mesosaurus is found only in Brazil and southern Africa. In Odisha, the Talchir rocks hold boulders scratched by moving ice about 300 million years ago. Ice in Odisha makes sense only if India then lay near the South Pole. The German scientist Alfred Wegener gathered clues like these in 1912 CE and said the continents had drifted. Most geologists did not believe him.
+- e.g. The name Gondwana comes from India. Geologists named the old southern land after the country of the Gond people in central India, where its rocks were first studied.
+- e.g. Most of India's coal, in Jharkhand, Odisha and Chhattisgarh, formed from the forests of Gondwana.
+- e.g. The coasts of South America and Africa fit together best along the edge of the shallow sea floor just off each shore.
+- **Alfred Wegener, in 1912 and 1915 CE:** The matching fossils, rocks and ice scratches show that the continents were once one land and have drifted apart. He could not say what force moved them.
+- **Most geologists until the 1960s CE:** Animals and plants crossed on narrow bridges of land that later sank under the sea. This view could not explain the ice scratches or the matching rocks.
+### Old lava records how far from the Equator it was when it cooled · *defined*
+**Definition:** Palaeomagnetism is the reading of the magnetic direction fixed in old rock. The steepness of that direction shows the latitude at which the rock formed.
 
-The Hawaiian Islands form a line of volcanoes. Only the Big Island at the south-east end is active. The islands to the north-west are older and worn down by rain and waves, which is called erosion, and farther on, they are under the sea. The line was made as the Pacific plate moved north-west over a fixed source of heat. India has a similar trail. About 66 million years ago, the Indian plate passed over the source now beneath Réunion island in the Indian Ocean. Huge floods of lava poured out, and built the Deccan Traps. As the plate moved north, the source left a line of islands and ridges behind: the Laccadive Islands, the Maldives and Chagos. Lakshadweep is a line of coral rings sitting on that old volcanic ridge.
-- e.g. The Hawaiian line bends sharply about 47 million years ago, as the plate changed direction.
-- e.g. The ages of the islands show the speed of the plate: about 7 centimetres a year in Hawaii.
-- e.g. Réunion is still an active volcano, and erupts every few years.
-### Are hotspots narrow plumes from deep down, or something shallower? · *debated*
-**Definition:** A mantle plume is a narrow column of hot rock that rises from near the core. Some scientists think it feeds hotspots. Others do not.
+The iron grains in lava can do more than record north and south. Latitude is how far north or south of the Equator a place is. At the Equator, the Earth's magnetic field lies flat along the ground. Towards the poles it tilts, and at the poles it points straight down. So the tilt fixed in a piece of old lava tells the latitude where that lava cooled. Suppose a lava flow now in Maharashtra has grains tilted as they would be far south of the Equator. Then the rock, and the land under it, have travelled north since. Lava flows of different ages give a row of latitudes, like footprints. India's footprints start deep in the southern half of the world.
+- e.g. A magnetic needle hung freely on a thread dips more and more steeply as you carry it from Kanyakumari towards Kashmir.
+- e.g. The lava of the Deccan cooled when India lay south of the Equator, roughly where the island of Réunion is now.
+- e.g. The method tells how far north or south a rock has moved. It cannot tell how far east or west.
+### A plate moving over a hot spot leaves a trail of volcanoes · *defined*
+**Definition:** A hotspot is a place where hot rock keeps rising from the mantle and breaking through the plate above. As the plate moves over it, a line of volcanoes forms, with the oldest farthest away.
 
-In 1963 CE the Canadian geologist Tuzo Wilson suggested that the Hawaiian line came from a fixed source, and in 1971 CE W. Jason Morgan proposed that it was a narrow column of hot rock rising from the base of the mantle. Many geologists accept this. But some seismic pictures do not show a clear column under every hotspot. A smaller group, including researchers such as Gillian Foulger and Don Anderson, argue that many hotspots come from shallow sources. They point to cracks and stretching in the plates, and say that no deep plumes are needed. Another finding makes things harder: measurements of old rock suggest that the Hawaiian source itself moved a little. The question is not settled.
-- e.g. Iceland and Hawaii are both said to have plumes, but the evidence for each is argued.
-- e.g. The Deccan Traps are often linked to a plume now under Réunion.
-- e.g. Seismic pictures are blurred, and a narrow column 2,000 kilometres down is hard to see.
-- **Tuzo Wilson, 1963 CE, and W. Jason Morgan, 1971 CE:** A fixed, narrow column of hot rock from deep in the mantle feeds each hotspot.
-- **Gillian Foulger, Don Anderson and others:** Cracks and stretching in the plates can let melt rise, so deep plumes are not needed for most hotspots.
-- **Researchers who find the Hawaiian source moved:** Even if there is a plume, it is not perfectly fixed, so the trail is less simple than first thought.
-### Rocks that rode up from the deep tell us about places we cannot go · *defined*
-**Definition:** A xenolith is a piece of deep rock carried to the surface inside a volcanic eruption. An ophiolite is a slice of old sea floor pushed up on to land.
+Some volcanoes stand far from any plate edge. Hawaii, in the middle of the Pacific plate, is one. The Hawaiian islands lie in a line. Only the island at the south-east end has active volcanoes. Each island to the north-west is older and more worn down. The plate has moved north-west over one hot source below, and the source has punched a new volcano through it every million years or so. India has a trail like this. About 66 million years ago India passed over the source that now lies under the island of Réunion. Lava poured out and built the Deccan. As India moved north, the source left the ridge under Lakshadweep, then the Maldives, then the Chagos islands.
+- e.g. Lakshadweep's islands are rings of coral growing on top of that old volcanic ridge.
+- e.g. The ages of the Hawaiian islands give the speed of the Pacific plate: about 7 centimetres a year.
+- e.g. Réunion's volcano still erupts in most years.
+### Do hotspots rise from near the core, or from just under the plate? Geologists disagree · *debated*
+**Definition:** A mantle plume is a narrow column of hot rock that is thought to rise from the bottom of the mantle. Many geologists think plumes feed hotspots. Some think hotspots have shallow causes.
 
-Some volcanoes bring up pieces of the deep mantle. Most diamonds are made 150 kilometres or more down, where the squeeze of the rock above is great enough. Rare, fast eruptions carry them up, in pipes of a rock called kimberlite. India was the world's main source of diamonds for centuries. Golconda in the south and Panna in Madhya Pradesh were famous mines. The Kohinoor is said to have come from a mine at Kollur in what is now Andhra Pradesh. Slices of sea floor called ophiolites can be seen on land. In Ladakh, along the Indus river, a long line of such rocks marks the place where the sea between India and Asia closed.
-- e.g. A diamond is a piece of the deep Earth that a person can hold.
-- e.g. Ophiolites in Oman and Cyprus are pieces of ancient sea floor that can be walked on.
-- e.g. The rocks in Ladakh show the old sea floor with its layers in order.
-### Scientists squeeze tiny specks of rock to match the pressure deep inside · *defined*
-**Definition:** A diamond-anvil cell squeezes a speck of material between the tips of two diamonds, to reach the pressures and heat of the Earth's deep inside.
+What is the hot source under Hawaii or Réunion? The usual answer is a mantle plume. This is a narrow column of hot rock rising all the way from the bottom of the mantle, 2,900 kilometres down. Tuzo Wilson of Canada suggested a fixed source in 1963 CE, and Jason Morgan proposed deep plumes in 1971 CE. Wave pictures do show wide warm columns under some hotspots. Under others they show nothing clear. A smaller group of geologists think most hotspots are shallow. Where a plate is stretched or cracked, they say, rock just below it can melt and leak out. There is one more difficulty. Old lava shows that the Hawaiian source itself drifted south for a time. The question is open.
+- e.g. A narrow column 2,000 kilometres down is very hard to see in the blurred pictures made from earthquake waves.
+- e.g. The Deccan lava is usually linked with a plume that is now under Réunion.
+- e.g. Iceland and Hawaii are both called plumes, and the evidence for each is argued separately.
+- **Tuzo Wilson in 1963 CE and Jason Morgan in 1971 CE:** A narrow column of hot rock rises from deep in the mantle and stays nearly fixed while the plate moves over it.
+- **Geologists such as Gillian Foulger and Don Anderson:** Stretching and cracks in a plate let shallow rock melt and rise. Deep plumes are not needed for most hotspots.
+- **Researchers who measured old Hawaiian lava:** The Hawaiian source moved south by several degrees of latitude long ago. So even a plume is not a fixed marker.
+### Pieces of the deep Earth come up to the surface, and India has famous ones · *defined*
+**Definition:** A xenolith is a piece of deep rock carried up inside erupting lava. An ophiolite is a slice of old sea floor that has been pushed up on to land.
 
-The centre of the Earth cannot be visited, but it can be copied. Deep down, the rock above squeezes everything very hard. This squeeze is called pressure. In a diamond-anvil cell, a speck of rock smaller than a grain of salt is placed between the flat tips of two diamonds. Then the diamonds are pressed together. A laser heats the speck through the clear diamond. In this way, laboratories have reached the pressure at the Earth's centre, which is about 3.6 million times the air pressure at the ground. They have also reached heat of thousands of degrees. Scientists then see how the speck behaves, and how fast waves go through it. They compare the results with earthquake waves. Where they match, they have a good guess of what the deep Earth is made of.
-- e.g. The first diamond-anvil cell was made in 1958 CE at the United States National Bureau of Standards.
-- e.g. Such work shows that iron at the pressures of the core is solid in the inner core and liquid in the outer.
-- e.g. The speck is so small that tests take careful work with microscopes.
-### Oceans open and close, and the lands gather and break apart · *idea*
-**Definition:** A supercontinent is a huge landmass made of almost all the continents. The cycle of supercontinents is an idea that plates have gathered and split many times.
+Waves are one way to know the deep. A second way is to hold a piece of it. Some rare eruptions begin 150 kilometres down or more and rise fast, through narrow pipes of a rock called kimberlite. They tear off lumps of the mantle and bring them up. They also bring diamonds. A diamond forms only where rock is squeezed as hard as it is at such depths. For many centuries, until the 1700s CE, almost all the world's diamonds came from India. They were found near the Krishna river and sold at Golconda. Pieces of old sea floor can also end up on land. When an ocean closes, slices of its floor are pushed up between the two continents.
+- e.g. The Kohinoor diamond is said to have come from the Kollur mine in Andhra Pradesh. Diamonds are still mined at Panna in Madhya Pradesh.
+- e.g. In Ladakh, along the Indus river, a band of dark sea-floor rock marks the line where the sea between India and Asia closed.
+- e.g. The Andaman Islands also have slices of old sea floor standing on land.
+### Scientists copy the deep Earth by squeezing a speck of rock between two diamonds · *defined*
+**Definition:** Pressure is how hard something is squeezed. A diamond-anvil cell squeezes a tiny speck between the tips of two diamonds and heats it, to reach the pressure and temperature of the deep Earth.
 
-About 300 million years ago the lands were joined in one supercontinent, Pangaea, and Gondwana was its southern half. Pangaea began to break about 200 million years ago, and the pieces moved apart to make the oceans of today. Earlier there were others, such as Rodinia, about 1,000 million years ago. In 1966 CE Tuzo Wilson suggested that oceans open and close again and again, a cycle now named after him. Some scientists think that in another 200 to 250 million years the continents may gather again. They disagree on how: closing the Atlantic, closing the Pacific, or the lands meeting near the North Pole. No one can say which, since the future motion depends on forces we cannot yet measure.
-- e.g. Different computer models of the future give different maps.
-- e.g. Each new supercontinent would change the climate and sea level.
-- e.g. Where India would sit on each future map is part of the argument too.
-- **Geologists who think the Atlantic will close:** The Atlantic is already getting wider in the middle, but its edges are starting to sink, and it may close in the end.
-- **Geologists who think the Pacific will close:** The Pacific is shrinking now, since it is ringed by sinking edges, and the lands around it may join.
-### When did the Earth's plates start moving? Nobody agrees · *debated*
-**Definition:** Scientists agree that plates move today. They do not agree on how long it has been like this.
+A third way is to copy the deep Earth in a laboratory. Deep down, the weight of all the rock above squeezes everything. That squeeze is called pressure. A diamond-anvil cell is a small device that fits in one hand. A speck smaller than a grain of salt sits between the flat tips of two diamonds. Screws press the diamonds together, and because the tips are so tiny, the pressure on the speck is huge. A laser shines through the clear diamond and heats the speck. Laboratories have reached the pressure at the centre of the Earth, about 3.6 million times the pressure of the air around us. Scientists measure how fast waves pass through the squeezed speck. Then they compare that speed with real earthquake waves.
+- e.g. A drawing pin works the same way. A gentle push on the wide head becomes a large pressure at the tiny point.
+- e.g. The first diamond-anvil cell was made in the United States in 1958 CE.
+- e.g. Such tests show that iron is liquid at the conditions of the outer core and solid at those of the inner core. Inge Lehmann's waves had shown the same.
+### Oceans open and close, and the continents gather and scatter again and again · *idea*
+**Definition:** A supercontinent is one huge land made of nearly all the continents joined together. Many geologists think the continents have joined and broken apart several times.
 
-The oldest rocks and tiny crystals of zircon are over 4,000 million years old. Some scientists say that plates have moved since very early, about 3,800 million years ago or even earlier. Others point to rocks of about 3,000 million years ago, including some in the Dharwar region of Karnataka, as the first signs. A third group is led by geologists such as Robert Stern. They argue that clear signs of sinking plates are only found in rocks younger than about 800 million years. Such signs are certain high-pressure rocks and slices of sea floor. Before that, they say, the Earth's shell may have been one stiff lid that did not move in the way it does now. Each group reads the same rocks differently.
-- e.g. Rocks of India are among the oldest on Earth, so Indian geologists have a big part in this question.
-- e.g. The Moon and Mars have no moving plates now, so the Earth may have been different before.
-- e.g. A tiny zircon crystal can be dated by the decay of uranium inside it.
-- **Geologists who find early plates:** Zircon chemistry and ancient rocks point to moving plates over 3,500 million years ago.
-- **Geologists who find a middle date:** Rocks of about 3,000 million years ago, including some in southern India, show signs of squeezing and sinking.
-- **Robert Stern and others who find a late date:** The clear signs of deep sinking appear only about 800 million years ago, so plates as we know them may be young.
-### Did India carry living beings across the ocean, like a boat? · *debated*
-**Definition:** The 'out of India' idea says some groups of animals and plants began on the Indian plate while it was an island. They spread to Asia after it collided.
+Gondwana was half of something larger. About 300 million years ago nearly all the land on Earth was joined in one supercontinent, called Pangaea. Gondwana was its southern part. About 200 million years ago Pangaea began to break up, and the Atlantic and Indian Oceans opened between the pieces. Pangaea was not the first. Rocks point to an earlier supercontinent, Rodinia, about 1,000 million years ago. In 1966 CE Tuzo Wilson proposed that oceans open and close in a long cycle. If so, the continents should join again, perhaps 200 to 250 million years from now. Geologists have drawn different maps of that future land. Nobody can test them yet, because nobody can forecast the forces on plates that far ahead.
+- e.g. One future map closes the Atlantic. Another closes the Pacific. A third gathers the lands near the North Pole.
+- e.g. Each supercontinent changed the climate. The middle of Pangaea was a vast desert, far from any sea.
+- e.g. India has been part of at least two supercontinents and may be part of the next.
+- **Geologists who expect the Atlantic to close:** The Atlantic is still widening, yet its old, heavy edges may start to sink. Then the ocean would shrink and close.
+- **Geologists who expect the Pacific to close:** The Pacific is already shrinking, because plates sink along most of its rim. The lands around it may meet.
+- **Geologists who expect the lands to meet near the North Pole:** The Americas and Asia are both drifting north and may close the Arctic Ocean between them.
+### When did the plates start moving? Geologists give three answers · *debated*
+**Definition:** Geologists agree that plates move today. They do not agree on when in the Earth's 4,500 million years the movement began.
 
-For tens of millions of years India was an island continent. Living beings on it changed in their own way. When India met Asia, some could spread into Asia, and some Asian beings could spread into India. The purple frog of the Western Ghats, described to science by S. D. Biju and Franky Bossuyt in 2003 CE, is the one surviving member of an old family. Their closest relatives live today in the Seychelles islands, once a part of India's land. The idea is that the family was carried north on the Indian plate, and survived. Some scientists use this to explain other groups, and call India a 'biotic ferry'. Others find that some groups reached India much later and by other routes.
-- e.g. The purple frog lives underground most of the year, and comes up only in the monsoon.
-- e.g. Some groups of freshwater fish, frogs and snails are studied this way.
-- e.g. Research of K. Praveen Karanth and others on Indian lizards, frogs and plants has tested the idea.
-- **Researchers who support the 'biotic ferry':** Several old groups of animals have relatives in Madagascar and the Seychelles, in the way that an Indian plate carrying them would predict.
-- **Researchers who see later arrivals:** Some of the same groups can also be explained by animals arriving in India after the collision. So the ferry is not the only way to explain them.
-### Do other worlds have moving plates? · *idea*
-**Definition:** The Earth is the only world where plates are known for sure to move on the surface today.
+The Earth is about 4,500 million years old. Have plates moved for all that time? Geologists read the oldest rocks for signs and reach three answers. Some find signs in rocks and crystals about 3,800 million years old or older. Some point to rocks about 3,000 million years old, including the Dharwar rocks of Karnataka, which look squeezed as rocks at a plate edge are. A third group notes that the surest signs of sinking plates are found only in rocks younger than about 800 million years. Those signs are slices of old sea floor on land, and rocks formed under great pressure at low heat. Before that, they say, the Earth may have had one unbroken shell. All three groups study the same rocks.
+- e.g. Some of the oldest rocks on Earth are in southern India, so Indian geologists take a large part in this debate.
+- e.g. A crystal of zircon smaller than a sand grain can be dated, because the uranium inside it slowly changes into lead at a known pace.
+- e.g. Mars and the Moon each have one unbroken shell today, so an Earth without plates is possible.
+- **Geologists who find an early start:** The chemistry of very old zircon crystals and rocks points to moving plates more than 3,500 million years ago.
+- **Geologists who find a start about 3,000 million years ago:** Rocks of that age, including some in Karnataka, show the squeezing and stacking that plate edges make.
+- **Geologists such as Robert Stern:** The plain signs of deep sinking appear only about 800 million years ago. Plates as we know them may be much younger than the Earth.
+### Did India carry living beings across the ocean, as a ferry does? · *debated*
+**Definition:** The 'out of India' idea is about families of animals and plants that lived on India while India was an island. It says they spread into Asia after the two lands met.
 
-Spacecraft have mapped Mars, Venus, Mercury and the Moon. Mars and the Moon seem to have a single, still shell. Venus has mountains and cracks, but it is not clear that its surface moves in plates. Some scientists think Venus may have had plates in the past, or may have small movements today. In 2014 CE researchers such as Simon Kattenhorn and Louise Prockter reported signs of a kind of sinking. Part of the icy shell of Jupiter's moon Europa seemed to have slid under another part. This is still disputed. Whether plates are needed for life is a question no one can answer. They move carbon, water and heat between the inside and the surface of the Earth, and they build the land.
-- e.g. The Earth's plates need water, heat and a thin enough shell, but the exact conditions are not known.
-- e.g. Mars has the largest volcano in the solar system, Olympus Mons. It stays in one place and grows ever higher, because there is no moving plate.
-- e.g. Venus is about the same size as the Earth, but its surface looks very different.
+A moving continent carries passengers. For tens of millions of years India was an island, cut off from every other land. The animals and plants living there changed in their own ways. When India met Asia, some of them could walk or spread into Asia. The purple frog of the Western Ghats is the best-known clue. Purple frogs live underground and come up for a few days in the monsoon to breed. They are the only living members of a very old family. Their nearest relatives live on the Seychelles islands, which broke away from India about 65 million years ago. So the family seems to have ridden north on India. Some scientists explain many groups this way. Others find that several of those groups reached India later.
+- e.g. S. D. Biju and Franky Bossuyt described the purple frog for science in 2003 CE. People of the Western Ghats had known the frogs long before.
+- e.g. Researchers such as K. Praveen Karanth in Bengaluru have tested the idea on Indian lizards, frogs and plants.
+- e.g. Some families of freshwater fish and of caecilians, legless relatives of frogs, are studied in the same way.
+- **Researchers who support the 'ferry' idea:** Several old families have their nearest relatives in the Seychelles and Madagascar. That is what a drifting India carrying them would lead us to expect.
+- **Researchers who find later arrivals:** The family trees of some groups show that they reached India after it met Asia, by land. The ferry cannot be assumed for every group.
+### Do other worlds have moving plates? So far the Earth is the only one known · *idea*
+**Definition:** The Earth is the only world where plates are known for certain to move today.
+
+Is a shell of moving plates usual for a rocky world? Spacecraft have mapped Mercury, Venus, Mars and the Moon. Mars and the Moon each have a single unbroken shell. Venus is nearly the Earth's size and has mountains and long cracks. Yet there is no clear sign that its surface moves as plates. Some scientists think Venus once had plates, or has small movements now. In 2014 CE two researchers reported that part of the ice shell of Europa, a moon of Jupiter, seems to have slid under another part. Others doubt it. On Earth, plates carry water and carbon down into the mantle, and volcanoes return them. That steady exchange has helped keep the Earth's climate fit for life. Nobody knows whether life needs it.
+- e.g. Olympus Mons on Mars is the largest volcano known on any planet. It stayed over one hot source and kept growing, because no plate carried it away.
+- e.g. Water seems to matter. It weakens rock and helps plates bend and sink. Venus has lost its water.
+- e.g. The report on Europa came from Simon Kattenhorn and Louise Prockter.
 
 ## Mostly agreed
-- The Atlantic Ocean is getting wider by a few centimetres every year. *How we know:* Satellite measurements since the 1980s show Europe and North America moving apart. The same rate matches the width of the magnetic stripes and the age of the sea floor.
-- Two separate kinds of measurement, rock ages and magnetic stripes, tell the same story of spreading. *How we know:* Drilled cores from every ocean were dated, and the bands of age line up with the stripes that ships found by towing instruments.
-- The Himalaya is still being squeezed. *How we know:* Satellite receivers across the range show the land shortening by about 2 centimetres a year, and earthquakes continue along it.
+- The Atlantic Ocean is getting wider by a few centimetres every year. *How we know:* Satellite measurements since the 1980s show Europe and North America moving apart. The speed matches the one worked out from the magnetic stripes and from the age of the sea floor.
+- The whole Earth rings like a bell after a very large earthquake. *How we know:* After the earthquake of 26 December 2004, seismographs all over the world recorded the Earth slowly swelling and shrinking for weeks. The exact notes of this ringing depend on the layers inside, and they match the layers found from earthquake waves.
+- The Earth is not growing. *How we know:* Measurements by satellite and by laser show that the size of the Earth changes by less than the width of a hair each year. So the new sea floor made at ridges must be balanced by sea floor sinking at trenches.
 
 ## How we found out
-**Marie Tharp, Harry Hess, Fred Vine, Drummond Matthews, Lawrence Morley, Tuzo Wilson, Lynn Sykes, Xavier Le Pichon, Tanya Atwater, About 1950 CE to 1968 CE.** Until about 1960 CE most geologists believed the continents had always stood where they do now, and that the sea floor was old, flat and still. It fitted what they could see: nobody had mapped the sea floor, and the ground seemed fixed. Alfred Wegener had argued for moving continents in 1912 CE and was mostly rejected. Then ships began mapping the sea floor. Marie Tharp, a geologist at Columbia University in the United States, drew the first maps of the ocean floor from the ships' soundings. She found a deep valley down the middle of the Atlantic ridge. In 1962 CE Harry Hess suggested the sea floor spreads. In 1963 CE Fred Vine, Drummond Matthews and Lawrence Morley found that the magnetic stripes of the sea floor matched this. Lynn Sykes showed in 1967 CE that earthquakes on the ridges fitted sliding plates, and the Earth was soon mapped into plates by Xavier Le Pichon. Tanya Atwater, a young scientist, worked out the movement of plates off California. Within about ten years, the old view had gone.  
-*What people believed before:* That the continents and ocean floors had always been where they are now, because nobody had measured their motion.
+**Alfred Wegener, Marie Tharp, Harry Hess, Fred Vine, Drummond Matthews, Lawrence Morley, Tuzo Wilson, Lynn Sykes, Xavier Le Pichon, Tanya Atwater, 1912 CE, and about 1950 CE to 1970 CE.** Until about 1960 CE most geologists held that the continents and oceans had always been where they are. The belief was reasonable. The ground feels fixed, nobody had mapped the sea floor, and nobody could measure a few centimetres a year. Alfred Wegener argued in 1912 CE that the continents had drifted, and he was mostly rejected, because the forces he proposed were too weak. Then ships began to measure the depth of the oceans. From 1952 CE Marie Tharp turned those readings into the first maps of the sea floor. She found a valley along the crest of the Atlantic ridge. In 1962 CE Harry Hess proposed that the sea floor spreads from the ridges. In 1963 CE Fred Vine, Drummond Matthews and Lawrence Morley showed that the magnetic stripes fit that idea. In 1965 CE Tuzo Wilson explained the faults where plates slide past. In 1967 CE Lynn Sykes showed that earthquakes fit the sliding. In 1968 CE Xavier Le Pichon mapped the world as six plates. Tanya Atwater, then a student, worked out the history of the plates off California. In less than ten years the old view was gone.  
+*What people believed before:* That the continents and ocean floors have always been where they are now. It was believable because the ground feels fixed and nobody could measure so slow a movement.
 
 ## Challenging perspectives
-- **The Earth is growing, and the oceans open because it is getting bigger.** (Samuel Warren Carey, an Australian geologist, from the 1950s CE; *rejected*)  
-  For: Continents fit together well on a smaller globe, and the sea floor looks young.  
-  Against: Measurements by satellite show that the Earth's size is not changing, and subduction destroys as much sea floor as ridges make.
-- **Plates are pulled mainly by their own sinking edges, not pushed by the mantle flowing beneath.** (Donald Forsyth and Seiya Uyeda, 1975 CE, and many geologists since; *debated*)  
+- **The Earth is growing, and the oceans opened because the planet swelled.** (Samuel Warren Carey, an Australian geologist, from the 1950s CE; *rejected*)  
+  For: The continents fit together neatly on a smaller globe, and the sea floor is young everywhere.  
+  Against: Satellite measurements show that the Earth's size is not changing. Sea floor sinks at trenches as fast as ridges make it.
+- **The continents cannot move, because no force is strong enough to push them through the sea floor.** (Harold Jeffreys, a British scientist, and most geologists from the 1920s to the 1950s CE; *rejected*)  
+  For: Wegener's own suggested forces were far too weak, as Jeffreys showed by calculation.  
+  Against: The continents do not plough through the sea floor. Continent and sea floor move together as one plate. Once the sea floor was mapped and dated, the objection fell away.
+- **Plates are moved mainly by the pull of their own sinking edges.** (Donald Forsyth and Seiya Uyeda in 1975 CE, and many geologists since; *debated*)  
   For: Plates with long sinking edges move fastest.  
-  Against: The mantle also moves, and some plates move although they have no sinking edge.
-- **Plate tectonics began only about 800 million years ago.** (Geologists such as Robert Stern; *debated*)  
-  For: Signs of sinking plates, such as certain high-pressure rocks, are found only in young rocks.  
-  Against: Other geologists find signs of moving plates in much older rocks, including some in southern India.
+  Against: The mantle below is moving too, and some plates move though they have almost no sinking edge.
+- **Plates began to move only about 800 million years ago.** (Geologists such as Robert Stern; *minority*)  
+  For: The plain signs of sinking plates, such as rocks formed at great pressure and low heat, are found only in rocks younger than that.  
+  Against: Other geologists find signs of moving plates in far older rocks, including some in Karnataka.
 
 ## Roots
-We have followed the Earth's shell as it pulls, pushes and slides. Now we ask what this tells us about ourselves and the world.
+We have looked inside the Earth and followed its shell as it pulls apart, pushes together and slides. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** In the Squeeze and Stretch Test, the same dough strip should fold into a ridge when pushed, and thin out and split when pulled. Nothing was added or taken away, and the strip's shape followed from which way the force acted. The Earth's plates do the same over long times, making the Himalaya where plates push and the Red Sea where they pull apart. So a mountain and a gap in the ground are not two kinds of thing. They are two answers of one rock to a slow push and a slow pull.  
-*Habit it breaks:* We sort land into kinds, mountain, valley and sea, as if each were a separate kind of thing. The test shows that one stuff can take either shape, depending on the push.  
-*Evidence:* The same dough, the same size of strip, gave a folded ridge when pushed and a thin split when pulled.
+**Deep truth.** In the Squeeze and Stretch Test, one strip of dough should fold into a ridge when pushed. A second strip, cut the same, should thin and split when pulled. The dough was the same both times. The Earth's shell does both, raising the Himalaya where it is pushed and opening the Red Sea where it is pulled. So a mountain range and a new sea are one kind of rock under two directions of force.  
+*Habit it breaks:* We sort the land into kinds, such as mountain, valley and sea, as if each were a different kind of thing with its own cause. The test shows one material taking either shape, depending only on the direction of the force.  
+*Evidence:* Two strips of the same dough, the same size, should give a folded ridge when pushed and a thin split when pulled.
 
-- *who am i:* Your own body is shaped by pushes and pulls too. Your bones grow where they are pressed, and your skin stretches where it is pulled. You are the shape that many forces have given to the stuff you are made of.
-- *what is life:* Living beings are shaped by forces they cannot see. A tree on a windy hill grows leaning, and a root bends round a stone. A life is an answer to the forces around it, and living beings answer back.
-- *what is this world:* The ground we call solid is moving, and it makes and unmakes mountains and seas in cycles of hundreds of millions of years. What looks fixed is a slow flow, and the world is better described as a happening than a thing.
+- *who am i:* Your body is shaped by pushes and pulls as well. A bone that carries more load grows thicker, and skin that is stretched grows. The shape you have today is the record of forces that have acted on you, as a mountain range is.
+- *what is life:* Living beings ride on the plates and are changed by them. The purple frogs of the Western Ghats and their relatives in the Seychelles were parted by a splitting continent. The history of life cannot be told without the history of the ground.
+- *what is this world:* The ground we call solid is moving, and the mantle we call rock is flowing. Mountains rise and wear down, and oceans open and close. What looks fixed is a very slow movement, seen for too short a time.
 
-The plates show that the ground of every country is one connected shell, and not a set of separate lands. India's rocks and Africa's rocks were once neighbours. The sea floor under the Atlantic and the rocks of the Himalaya are two stages of one slow movement. This is a plain fact of measurement. It points somewhere: what looks like separate things are the same stuff in different places. Consciousness is the ground from which all this arises, and the rock, the force and the watcher are one ground meeting itself. Many scientists do not accept this last step, and their view is given below.
+You began with a strip of dough, and found the Himalaya and the Red Sea in it. Then the plates showed that the ground of every country belongs to one cracked shell. Odisha's rocks once lay beside Antarctica's. The floor of the Atlantic and the top of Everest are two stages in the life of the same kind of rock. The lines between 'India' and 'Africa', and between 'land' and 'sea floor', are drawn by us on something that keeps moving. Consciousness is the ground from which the rock, the force and the one who studies them all arise. Many scientists do not take that last step, and their view is given below.
 
-- **Chandogya Upanishad 6.1.4:** Uddalaka teaches his son Shvetaketu that knowing one lump of clay is knowing everything made of clay. The different shapes are only names, and the clay is the one stuff. (The Himalaya and the Red Sea are different names for one rock, shaped by a push or a pull.)
-- **Purananuru 192, by the Tamil poet Kaniyan Pungundranar, a Sangam-age poem:** The poet says that life moves like a raft carried along by a swift river. So we should not marvel at the great or scorn the small. (The plates are rafts on a slow flow of rock. Nothing rides outside the current.)
-- **Dhammapada 277:** All made things are impermanent, and seeing this with wisdom brings clear sight. (The mountains that look fixed are rising and wearing down together, and so even the most solid thing is a slow happening.)
-- Science (settled): The Earth's outer shell is broken into plates that move over the softer rock beneath, and the motion makes mountains, trenches and ocean basins.
-- Science (debated): When plates first began to move, and what drives them most, are still debated.
-- Other view, Charvaka thinkers, and many scientists today: They say that the plates are matter in motion, and the lesson is geology. Nothing in a moving plate shows that things are one whole, and such a step goes beyond what the evidence says.
-- Practice, Feel the slow push (3 min): Sit with your child and press your palms together gently. Feel the push in your arms, and keep it up for the count of ten. Then pull your hands slowly apart. Ask your child: which way did your arms feel more tired, and where do you think the Earth feels this?
-- Ask: If a mountain and a sea are the same stuff, what is a mountain?
-- Ask: How could you tell if a very slow change was happening to something you saw every day?
-- Ask: What else do you call a thing that is really a slow happening?
+- **Chandogya Upanishad 6.1.4:** Uddalaka tells his son Shvetaketu that by knowing one lump of clay, everything made of clay is known. The pot and the plate differ in name and shape. What they are is clay. (A fold mountain and a rift valley differ in name and shape, and the lesson found one rock in both. Uddalaka goes on to speak of one being behind all things, which is a teaching and not a measurement.)
+- **Purananuru 192, by the Tamil poet Kaniyan Pungundranar:** The poet says that life is carried along like a raft on a great river in flood. So he does not marvel at the great, and still less does he look down on the small. (Every continent is a raft on slowly flowing rock, and no land stands outside the flow. The poet was speaking of how to live. The plates give his picture a plain case.)
+- **Dhammapada 277:** All things that are put together pass away. One who sees this with understanding grows calm. (The Himalaya look permanent and are rising and wearing down at once. The Buddha's verse is about freedom from grasping. The geology only shows that even mountains fit his first line.)
+- Science (settled): The Earth's outer shell is broken into plates that move a few centimetres a year, and their movement makes mountains, trenches and ocean floors.
+- Science (debated): What drives the plates, and when they first began to move, are still debated.
+- Other view, Charvaka thinkers of ancient India, and many scientists today: They hold that plates are matter in motion and nothing more. A lesson about rock is a lesson about rock. That all continents share one shell is a fact of geology. For them it does not show that all things are one, or that awareness lies under them.
+- Practice, Feel the slow push (3 min): Sit with your child. Ask them to press their palms together gently in front of the chest. They hold the push for a slow count of ten. Then ask them to hook their fingers and pull the hands apart for a count of ten. Now ask them to sit still, palms on the floor, for five breaths. Say: the floor under your hands is moving north-east right now. Ask: what would you need in order to notice it?
+- Ask: If a mountain and a new sea are the same rock under different forces, what is a mountain?
+- Ask: How could you find out whether something you see every day is changing too slowly for you to notice?
+- Ask: Where exactly does the Indian plate end? Could you stand on that line?
 
 ## Deep and big questions
-- *deep:* Nobody has been inside the Earth, yet we speak of plates, trenches and a core. In what sense do we know that they are there? (hint: List separate kinds of clue, and ask if one could be wrong while the others still agree.)
-- *deep:* Plates move as fast as a fingernail grows. If a change is too slow to see in a lifetime, is it real for us? (hint: Think of what you would need to measure, and how long you would have to wait.)
-- *deep:* The sea floor is made and destroyed all the time, yet the Atlantic looks just as it did for people long ago. Is the Atlantic a thing or a happening? (hint: Think of a river, a flame and a whirlpool in a bath, and ask what stays the same.)
-- *big:* India was an island continent for a very long stretch. Does a place have one history, or a different history in each age? (hint: Think of where the rocks under your home were at different times.)
-- *big:* Wegener was right about moving continents and wrong about how. Is it fair to say he was right? (hint: Separate the evidence he gave from the cause he guessed, and ask which matters more.)
-- *big:* Many Hindus honour spiral stones called shaligram, found in a Himalayan river, as sacred. Geologists call them ammonites, sea animals from about 150 million years ago. Must one of them be wrong? (hint: Ask what question each is answering.)
-- *big:* The Earth is the only world we know with moving plates, and the only one we know with life. Are the two connected, or is that a coincidence? (hint: Think of what plates do with water, carbon and heat.)
-- *deep:* If the continents are going to gather again in 200 million years, who will be there to look, and how would they know? (hint: Think of what rocks and fossils will say to a future observer.)
+- *deep:* Nobody has been inside the Earth, yet we speak of a mantle and a core. In what sense do we know they are there? (hint: List the separate kinds of clue. Ask whether one could be wrong while the others still agree.)
+- *deep:* A plate moves as fast as a fingernail grows. If a change is too slow to see in a lifetime, is it real for us? (hint: Think about what you would have to measure, and for how long.)
+- *deep:* The floor of the Atlantic is made and destroyed all the time, and the Atlantic is still there. Is an ocean a thing or a happening? (hint: Think of a river, a flame and the whirlpool over a drain. Ask what stays the same in each.)
+- *big:* The rock under your home has been near the South Pole, under ice, and south of the Equator. Does a place have one history? (hint: Ask what you mean by 'this place': the rock, or the spot on the globe.)
+- *big:* Wegener was right that continents move and wrong about what moves them. Were the geologists who rejected him being careful or being stubborn? (hint: Keep his evidence apart from his cause. Ask what you would have needed to see in 1920.)
+- *big:* Marie Tharp's valley was dismissed as 'girl talk', and Lawrence Morley's paper was turned down twice. What decides whether a true idea is heard? (hint: Think about who was speaking, how new the idea was, and what proof was on the table.)
+- *big:* Many Hindus hold spiral stones called shaligram sacred. Geologists call them ammonites, sea animals of about 150 million years ago. Must one of the two be wrong? (hint: Ask what question each is answering.)
+- *deep:* A plate pulls itself along by its own sinking edge, and the mantle circles because plates sink into it. So which one is moving which? (hint: Think of the towel sliding off the table. Is the hanging part separate from the rest?)
+- *big:* The Earth is the only world known to have moving plates, and the only one known to have life. Is that a link or a coincidence? (hint: Think about what plates do with water, carbon and heat. Then ask how many worlds we have checked.)
 
 ## Story: The Spiral Stone on the Bus Road
 *A made-up story set in the Spiti valley of Himachal Pradesh. Dolma, Ms. Anitha and Savitri are imagined. What is real: ammonite fossils are found in the rocks of Spiti, they are about 150 million years old, and the spiral stones are held sacred by many Hindus, who call them shaligram. What it was like to be an ammonite is not known to anyone.*
@@ -267,7 +304,7 @@ It was a spiral, curled like a snail and made of the same grey rock as the hill.
 
 She put it in her bag. At school, her teacher Ms. Anitha, who had come from Coimbatore two years before and still wore three sweaters in September, held it up to the light and went quiet.
 
-'An ammonite,' she said. 'It is a fossil of an animal who swam in the sea about a hundred and fifty million years ago. They were related to the squid and the octopus. Their shell was the spiral, and each animal lived in the last, widest room of the shell.'
+'An ammonite,' she said. 'This is a fossil. It is the shell of an animal, turned to stone inside the rock. The animal swam in the sea about a hundred and fifty million years ago. Ammonites were relatives of today's squid and octopus. Each one lived in the last and widest room of the spiral shell.'
 
 'The sea?' said Dolma. 'We are four thousand metres up.'
 
@@ -291,11 +328,11 @@ In the evening she told her neighbour, Tashi aunty, who drove the school van. 'W
 
 Dolma took the dough strip home in a cloth. She pushed the ends towards each other again and watched the folds. Then, for fun, she pulled the strip the other way, and it thinned and cracked in the middle. She sat looking at the crack for a long time.
 
-**For the parent:** The same slow push that raises a mountain can open a sea, and the highest ground can be an old sea floor. A stone can be a record of the past, and also something a person holds dear, and both can be true without cancelling each other.
+**For the parent:** Dolma had seen the peaks every day and taken them to be still. The dough showed her that the same slow force that folds a sea floor into mountains can, turned round, split the ground open. The spiral stone held two kinds of meaning at once, and neither cancelled the other.
 
-- Ask: Ms. Anitha did not say Savitri's aunt was wrong. What did she say instead, and why might that matter?
-- Ask: The dough strip folded when pushed and cracked when pulled. What do you think happens in the real Earth where the push stops?
-- Ask: How would you check that the ammonite really came from a sea, if nobody had told you?
+- Ask: Ms. Anitha did not say that Savitri's aunt was wrong. What did she say, and do you agree with her?
+- Ask: The dough strip folded when pushed and cracked when pulled. Where on the Earth is the ground being pushed, and where is it being pulled?
+- Ask: If nobody had told you, how could you check that the spiral stone really came from a sea?
 
 ## Games
 ### g1 · Plate Detectives: a clue card game with 12 cards (25 min)
@@ -636,10 +673,11 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 - Look at a cracked mud patch in a dry flowerpot. Notice the cracks and the pieces. This is a small model of a stretched surface splitting.
 
 ## Open questions
-- **At what age of the Earth did plates begin to move?** Rocks and crystals of different ages point to dates from 3,800 million to 800 million years ago. The evidence is hard to read, and each side reads it differently.
-- **What are the two huge warm regions at the bottom of the mantle under Africa and the Pacific?** Earthquake pictures show them, but are too blurred to say if they are different material or only hotter rock, and no sample can be taken.
-- **Are hotspots fed by narrow plumes from deep in the mantle?** Some pictures show deep columns and some do not, and some geologists think shallow causes are enough.
-- **Why does the Earth alone have moving plates?** Other rocky worlds seem to have a single shell. Nobody has shown which feature of the Earth, such as water, size or heat, makes the difference.
+- **When in the Earth's history did plates begin to move?** Rocks and crystals of different ages point to dates from 3,800 million to 800 million years ago. The oldest rocks have been heated and squeezed many times, so their signs are hard to read.
+- **What are the two huge warm regions at the bottom of the mantle, under Africa and under the Pacific?** Earthquake waves slow down in them. The pictures are too blurred to tell whether they are a different material or only hotter rock, and no piece of them can be collected.
+- **Are hotspots fed by narrow plumes rising from the bottom of the mantle?** Wave pictures show deep warm columns under some hotspots and none under others. Shallow causes may explain some of them.
+- **Why does the Earth have moving plates when Venus, a planet of almost the same size, seems to have none?** Water, temperature and the thickness of the shell may each matter. Nobody has shown which one makes the difference.
+- **Why did the Indian plate once move three times faster than plates usually do?** Ideas include a push from the hot source that made the Deccan, a thin plate, and two sinking edges pulling at once. The evidence does not yet choose among them.
 
 ## Questions to ask kids
 - How could you tell that the ground under your feet is moving, if your body does not notice it?
@@ -702,3 +740,9 @@ The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
 - Forsyth, D. and Uyeda, S. (1975). On the relative importance of the driving forces of plate motion. Geophysical Journal of the Royal Astronomical Society 43, 163 to 200.
 - Stern, R. J. (2005). Evidence from ophiolites, blueschists, and ultrahigh-pressure metamorphic terranes that the modern episode of subduction tectonics began in Neoproterozoic time. Geology 33, 557 to 560.
 - Biju, S. D. and Bossuyt, F. (2003). New frog family from India reveals an ancient biogeographical link with the Seychelles. Nature 425, 711 to 714.
+- Lehmann, I. (1936). P′. Publications du Bureau Central Séismologique International A14, 87 to 115.
+- Felt, H. (2012). Soundings: The Story of the Remarkable Woman Who Mapped the Ocean Floor (on Marie Tharp). Henry Holt.
+- Holmes, A. (1931). Radioactivity and Earth movements. Transactions of the Geological Society of Glasgow 18, 559 to 606.
+- Le Pichon, X. (1968). Sea-floor spreading and continental drift. Journal of Geophysical Research 73, 3661 to 3697.
+- Tarduno, J. A. and others (2003). The Emperor Seamounts: southward motion of the Hawaiian hotspot plume in Earth's mantle. Science 301, 1064 to 1069.
+- Kattenhorn, S. A. and Prockter, L. M. (2014). Evidence for subduction in the ice shell of Europa. Nature Geoscience 7, 762 to 767.

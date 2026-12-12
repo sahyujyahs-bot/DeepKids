@@ -783,22 +783,130 @@
  },
  "terms": [
   {
+   "term": "Planet",
+   "meaning": "A big ball that goes round a star and shines only by that star's light.",
+   "example": "The Earth and Jupiter are planets.",
+   "art": "A round ball going round a star."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path an object takes as it goes round another, held by gravity.",
+   "example": "Jupiter takes about 12 years for one orbit.",
+   "art": "A ring round a Sun with a planet on it."
+  },
+  {
+   "term": "Astronomical unit",
+   "meaning": "A ruler for space, which is the average distance from the Earth to the Sun, about 15 crore kilometres, and is written AU.",
+   "example": "Jupiter is 5.2 AU from the Sun.",
+   "art": "A line from the Earth to the Sun marked 1 AU."
+  },
+  {
+   "term": "Asteroid belt",
+   "meaning": "The wide ring of rocky lumps between Mars and Jupiter.",
+   "example": "Ceres is the biggest body in the asteroid belt.",
+   "art": "A ring of small rocks between two orbits."
+  },
+  {
+   "term": "Asteroid",
+   "meaning": "A rocky lump that goes round the Sun, much smaller than a planet.",
+   "example": "Ceres is the biggest body in the asteroid belt.",
+   "art": "A lumpy grey rock in space."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A lump of ice and rock that grows a tail when the Sun warms it.",
+   "example": "A comet's tail begins when the Sun turns its ice to gas.",
+   "art": "A small bright head with a long tail."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing, which we use to say how heavy a planet is.",
+   "example": "The Earth's mass is the unit used for other planets.",
+   "art": "A balance with a small ball and a large ball."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass is packed into a space, so that water holds 1 gram in each cubic centimetre.",
+   "example": "Rocky planets are dense, and the giants are not.",
+   "art": "Two boxes of the same size, one with many dots and one with few."
+  },
+  {
+   "term": "Rocky planet",
+   "meaning": "A small planet made mostly of rock and metal, such as Mercury, Venus, the Earth and Mars.",
+   "example": "The Earth is the densest rocky planet.",
+   "art": "Four small planets near a Sun."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A stone from space that has fallen to the ground.",
+   "example": "Meteorites keep a record of the early solar system.",
+   "art": "A rock with a burnt skin."
+  },
+  {
+   "term": "Billion",
+   "meaning": "A thousand million, which is 100 crore.",
+   "example": "The planets are about 4.6 billion years old.",
+   "art": "A stack of a thousand blocks, each block standing for a million."
+  },
+  {
+   "term": "Radioactive dating",
+   "meaning": "A way to date a rock by measuring how much of an unstable kind of atom has broken down into another kind.",
+   "example": "Clair Patterson used it on meteorites in 1956 to find about 4.55 billion years.",
+   "art": "A clock face drawn inside a rock."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "The time in which half of a kind of unstable atom breaks down.",
+   "example": "The main kind of uranium has a half-life of about 4.5 billion years.",
+   "art": "A pile of dots that is half as big after each marked time."
+  },
+  {
    "term": "Nebula",
-   "meaning": "A cloud of gas and dust in space. The Sun and planets formed from one.",
+   "meaning": "A huge cloud of gas and dust in space, from which the Sun and planets formed.",
    "example": "The Orion Nebula is a cloud where stars are being born.",
    "art": "A glowing cloud with bright dots inside."
   },
   {
+   "term": "Gravity",
+   "meaning": "The pull that all things have on each other, which makes a cloud shrink.",
+   "example": "Gravity pulls the old cloud inward.",
+   "art": "Arrows pointing towards a centre."
+  },
+  {
+   "term": "Theory",
+   "meaning": "An explanation that has been tested many times against evidence.",
+   "example": "The nebular theory explains the clues of motion, sorting and age.",
+   "art": "A line of clues leading to one explanation."
+  },
+  {
+   "term": "Hypothesis",
+   "meaning": "An idea that can be tested, before it has been tested many times.",
+   "example": "A passing star pulling out the planets was once a hypothesis.",
+   "art": "A question mark above a notebook."
+  },
+  {
    "term": "Disc",
-   "meaning": "A flat, spinning ring of gas and dust round a young star, where planets form.",
+   "meaning": "A flat, turning ring of gas and dust round a young star, where planets form.",
    "example": "Telescopes see discs round many young stars.",
    "art": "A flat disc round a bright young star seen from the side."
   },
   {
-   "term": "Frost line",
-   "meaning": "The distance from a young star beyond which water is frozen into ice grains. Also called the snow line.",
-   "example": "In our young cloud the frost line lay at about 3 AU.",
-   "art": "A dotted circle round a young Sun with ice grains outside it."
+   "term": "Spin",
+   "meaning": "Turning round a middle line, as a top does.",
+   "example": "The Sun spins once in about 25 days.",
+   "art": "A top with a curved arrow round it."
+  },
+  {
+   "term": "Angular momentum",
+   "meaning": "The amount of turning motion a thing has, which cannot vanish but can pass from one thing to another.",
+   "example": "A skater spins faster when she pulls in her arms.",
+   "art": "A skater with arms out and then in."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The region around a magnet where it pushes and pulls, and the young Sun had a strong one.",
+   "example": "A fridge magnet has a small magnetic field.",
+   "art": "A bar magnet with curved lines from one end to the other."
   },
   {
    "term": "Vapour",
@@ -807,40 +915,22 @@
    "art": "Wavy lines rising from a cup."
   },
   {
+   "term": "Frost line",
+   "meaning": "The distance from a young star beyond which water is frozen into ice grains, which is also called the snow line.",
+   "example": "In the young solar system the frost line lay at about 3 AU.",
+   "art": "A dotted circle round a young Sun with ice grains outside it."
+  },
+  {
    "term": "Ice grain",
-   "meaning": "A tiny speck of frozen water, ammonia or another ice, in space.",
+   "meaning": "A tiny speck of frozen water or another ice in space.",
    "example": "Beyond the frost line, grains of rock were coated in ice.",
    "art": "A rock grain with a white coat."
   },
   {
-   "term": "Condensation",
-   "meaning": "Turning from a vapour to a liquid or a solid as a material cools.",
-   "example": "Drops that form on a cold glass of water are condensation.",
-   "art": "Drops on the outside of a cold glass."
-  },
-  {
-   "term": "Density",
-   "meaning": "How much mass is packed into a space. Water is 1 gram in each cubic centimetre.",
-   "example": "Rocky planets are dense, and giants are not.",
-   "art": "Two boxes of the same size, one with many dots and one with few."
-  },
-  {
-   "term": "Astronomical unit",
-   "meaning": "A ruler for space: the average distance from the Earth to the Sun, about 150 million kilometres. Written AU.",
-   "example": "Jupiter is 5.2 AU from the Sun.",
-   "art": "A line from the Earth to the Sun marked 1 AU."
-  },
-  {
-   "term": "Angular momentum",
-   "meaning": "The amount of spin a system has. It cannot just vanish, but it can move from one place to another.",
-   "example": "A skater spins faster when she pulls in her arms.",
-   "art": "A skater with arms out and then in."
-  },
-  {
-   "term": "Magnetic field",
-   "meaning": "The region around a magnet where it pushes and pulls. A young star's field can carry spin away.",
-   "example": "A fridge magnet has a small magnetic field.",
-   "art": "A bar magnet with curved lines from one end to the other."
+   "term": "Atom",
+   "meaning": "A tiny building block of all matter.",
+   "example": "Hydrogen and oxygen atoms make water.",
+   "art": "A small ball with a hazy cloud round a dark centre."
   },
   {
    "term": "Pebble",
@@ -855,34 +945,76 @@
    "art": "A large rock in a disc with a headwind arrow."
   },
   {
+   "term": "Planetesimal",
+   "meaning": "A solid body from about a kilometre to hundreds of kilometres wide, built from the dust of the disc.",
+   "example": "Asteroids and comets are planetesimals that never grew into planets.",
+   "art": "A lumpy grey body a few kilometres wide in a disc."
+  },
+  {
+   "term": "Headwind",
+   "meaning": "The drag a body feels because the gas of the disc moves a little more slowly than the body does.",
+   "example": "The headwind made pebbles and boulders drift towards the Sun.",
+   "art": "A pebble moving against arrows of gas pointing back at it."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of a surface, which partly holds up the gas of a disc.",
+   "example": "Air pressure pushes on the sides of a balloon.",
+   "art": "Arrows pushing outward on the walls of a balloon."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The drag between two things that rub or move past each other.",
+   "example": "A pebble feels friction from the gas it moves through.",
+   "art": "Two surfaces rubbing with small arrows against the motion."
+  },
+  {
+   "term": "Cold trap",
+   "meaning": "A place where a gas that drifts in turns back to a solid.",
+   "example": "Water vapour that spreads outward from the frost line freezes again just beyond it.",
+   "art": "A cold steel tumbler with drops of water on its outside."
+  },
+  {
    "term": "Core",
-   "meaning": "The solid middle of a planet. A giant planet starts as a heavy core.",
+   "meaning": "The solid middle of a planet, and a giant planet begins as a heavy core.",
    "example": "A giant core of about 10 Earth masses can hold a thick atmosphere.",
    "art": "A planet cut open with a small hard ball in the middle."
   },
   {
-   "term": "Gas giant",
-   "meaning": "A huge planet made mostly of hydrogen and helium. Jupiter and Saturn are gas giants.",
-   "example": "Jupiter has about 318 times the Earth's mass.",
+   "term": "Core accretion",
+   "meaning": "The idea that a giant planet first builds a solid core of about ten Earths and then pulls in gas.",
+   "example": "Jupiter ended with about 318 Earth masses, most of it gas.",
+   "art": "A core with gas rushing in around it."
+  },
+  {
+   "term": "Disc instability",
+   "meaning": "The idea that a heavy clump of gas in the disc can collapse straight into a giant planet.",
+   "example": "Alan Boss revived this idea in 1997.",
+   "art": "A clump forming in a disc and shrinking into a ball."
+  },
+  {
+   "term": "Giant planet",
+   "meaning": "A huge planet made mostly of hydrogen and helium, such as Jupiter and Saturn.",
+   "example": "Jupiter has about 318 times the mass of the Earth.",
    "art": "A large banded planet with a small Earth beside it."
   },
   {
    "term": "Ice giant",
-   "meaning": "A planet made mostly of water, ammonia and methane ices and rock, with a thin layer of gas. Uranus and Neptune are ice giants.",
+   "meaning": "A planet made mostly of water, ammonia and methane ices and rock, with a thin layer of gas, such as Uranus and Neptune.",
    "example": "Only Voyager 2 has visited Uranus and Neptune.",
    "art": "A blue planet cut open with a thin gas layer and thick middle."
   },
   {
-   "term": "Rocky planet",
-   "meaning": "A small planet made mostly of rock and metal. Mercury, Venus, Earth and Mars are rocky planets.",
-   "example": "The Earth is the densest rocky planet.",
-   "art": "Four small planets near a Sun."
-  },
-  {
-   "term": "Embryo",
+   "term": "Planetary embryo",
    "meaning": "A body about the size of the Moon or Mars that formed early and then collided and merged with others.",
    "example": "Mars may be an embryo that never grew up.",
    "art": "A small round body in a disc beside a larger one."
+  },
+  {
+   "term": "Collision",
+   "meaning": "The crash of one body into another.",
+   "example": "A collision tipped Uranus on its side, many scientists think.",
+   "art": "Two bodies about to crash with arrows."
   },
   {
    "term": "Isotope",
@@ -891,16 +1023,16 @@
    "art": "Three balls of the same kind with slightly different sizes."
   },
   {
-   "term": "Meteorite",
-   "meaning": "A rock from space that has fallen to the ground.",
-   "example": "Meteorites keep a record of the early solar system.",
-   "art": "A rock with a burnt skin."
+   "term": "Mineral",
+   "meaning": "A solid, non-living material that makes up rocks, such as quartz or salt.",
+   "example": "Meteorites hold minerals that tell how old they are.",
+   "art": "A grey rock cut open to show small crystals."
   },
   {
-   "term": "Orbit",
-   "meaning": "The path an object takes as it goes round another, held by gravity.",
-   "example": "Jupiter takes about 12 years for one orbit.",
-   "art": "A ring round a Sun with a planet on it."
+   "term": "Moon",
+   "meaning": "A natural body that goes round a planet.",
+   "example": "Jupiter has four large moons.",
+   "art": "A planet with a small ball going round it."
   },
   {
    "term": "Exoplanet",
@@ -915,100 +1047,10 @@
    "art": "A large planet very close to a bright star."
   },
   {
-   "term": "Migration",
-   "meaning": "The movement of a planet inward or outward from where it formed.",
-   "example": "Some hot Jupiters formed far out and moved inward.",
-   "art": "A planet with an arrow showing it moving towards its star."
-  },
-  {
-   "term": "Collision",
-   "meaning": "The crash of one body into another.",
-   "example": "A collision tipped Uranus on its side, many scientists think.",
-   "art": "Two bodies about to crash with arrows."
-  },
-  {
-   "term": "Accretion",
-   "meaning": "Growing by collecting more material, a grain at a time.",
-   "example": "A core grows by accretion of pebbles.",
-   "art": "A core with small grains falling onto it."
-  },
-  {
-   "term": "Asteroid belt",
-   "meaning": "The ring of rocky bodies between Mars and Jupiter.",
-   "example": "Ceres is the biggest body in the asteroid belt.",
-   "art": "A ring of small rocks between two orbits."
-  },
-  {
-   "term": "Comet",
-   "meaning": "A lump of ice and rock that grows a tail when the Sun warms it.",
-   "example": "A comet's tail begins when the Sun turns its ice to gas.",
-   "art": "A small bright head with a long tail."
-  },
-  {
-   "term": "Theory",
-   "meaning": "An explanation that has been tested many times against evidence.",
-   "example": "The cloud theory explains seven clues about the planets.",
-   "art": "A line of clues leading to one explanation."
-  },
-  {
-   "term": "Hypothesis",
-   "meaning": "A first, testable idea about how something works, before it has been tested.",
-   "example": "A passing star pulling out the planets was once a hypothesis.",
-   "art": "A question mark above a notebook."
-  },
-  {
-   "term": "Radioactive clock",
-   "meaning": "A way to date a rock by measuring how much of an unstable atom has turned into another kind.",
-   "example": "Radioactive clocks show that Mars formed in a few million years.",
-   "art": "A clock face drawn inside a rock."
-  },
-  {
-   "term": "Spin",
-   "meaning": "Turning round a middle line, as a top does. A planet or a star can spin.",
-   "example": "The Sun spins once in about 25 days.",
-   "art": "A top with a curved arrow round it."
-  },
-  {
-   "term": "Gravity",
-   "meaning": "The pull that every object with mass has on every other. It makes a cloud shrink.",
-   "example": "Gravity pulls the old cloud inward.",
-   "art": "Arrows pointing towards a centre."
-  },
-  {
-   "term": "Mass",
-   "meaning": "How much matter an object holds. We use it to say how heavy a planet is.",
-   "example": "The Earth's mass is the unit used for other planets.",
-   "art": "A balance with a small ball and a large ball."
-  },
-  {
-   "term": "Atom",
-   "meaning": "The tiny building block of all matter. Rock, ice and gas are made of atoms.",
-   "example": "Hydrogen and oxygen atoms make water.",
-   "art": "A small ball with a hazy cloud round a dark centre."
-  },
-  {
-   "term": "Friction",
-   "meaning": "The drag between two things that rub or move past each other, which slows them and makes heat.",
-   "example": "A pebble feels friction from the gas it moves through.",
-   "art": "Two surfaces rubbing with small arrows against the motion."
-  },
-  {
-   "term": "Fossil",
-   "meaning": "The preserved trace of a living being from long ago, such as a shell or a footprint in rock.",
-   "example": "Some scientists once thought a Mars meteorite held tiny fossils.",
-   "art": "A shell shape in a grey rock."
-  },
-  {
-   "term": "Mineral",
-   "meaning": "A solid, non-living material that makes up rocks, such as quartz or salt.",
-   "example": "Meteorites hold minerals that tell how old they are.",
-   "art": "A grey rock cut open to show small crystals."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "How hard something pushes on each bit of a surface. Gas in a disc is held up partly by its pressure.",
-   "example": "Air pressure pushes on the sides of a balloon.",
-   "art": "Arrows pushing outward on the walls of a balloon."
+   "term": "Telescope",
+   "meaning": "An instrument that collects light or radio waves to show far things.",
+   "example": "The ALMA telescope in Chile photographed discs round young stars.",
+   "art": "A large dish or tube pointed at the sky."
   },
   {
    "term": "Solid",
@@ -1018,27 +1060,9 @@
   },
   {
    "term": "Gas",
-   "meaning": "A material with no fixed shape that spreads to fill any space. Hydrogen and helium are gases.",
+   "meaning": "A material with no fixed shape that spreads to fill any space.",
    "example": "The air is a mixture of gases.",
    "art": "A balloon with dots spreading out inside."
-  },
-  {
-   "term": "Planet",
-   "meaning": "A big ball that goes round a star and shines only by the star's light. It has swept its path clear of other big bodies.",
-   "example": "The Earth is a planet.",
-   "art": "A round ball going round a star."
-  },
-  {
-   "term": "Moon",
-   "meaning": "A natural body that goes round a planet.",
-   "example": "Jupiter has four large moons.",
-   "art": "A planet with a small ball going round it."
-  },
-  {
-   "term": "Telescope",
-   "meaning": "An instrument that collects light or radio waves to show faraway things.",
-   "example": "The ALMA telescope in Chile photographed discs round young stars.",
-   "art": "A large dish or tube pointed at the sky."
   }
  ],
  "experiments": [
@@ -1199,7 +1223,7 @@
        ]
       }
      ],
-     "think": "If the line moved when the cold moved, how might the frost line in the old cloud have moved when the Sun grew brighter?"
+     "think": "If the line moved when the cold moved, how might the frost line in the old cloud have moved as the disc cooled?"
     }
    ]
   },
@@ -1537,7 +1561,7 @@
      "id": "p1s3",
      "mins": 25,
      "do": "Colour a pale band from 2 to 5 centimetres to show where the frost line may have been as the cloud changed. Mark a dotted line at 30 centimetres for carbon monoxide, which froze only far out. Write a short story of the line on the back of the strip, in three sentences.",
-     "say": "The line was not fixed. It moved as the cloud cooled and as the Sun grew brighter.",
+     "say": "The line was not fixed. It moved as the disc cooled and changed.",
      "kid": "Colour the range for the moving line. Mark the far line.",
      "adult": false,
      "ask": [
@@ -1815,29 +1839,55 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A story about the planets fits only three of seven clues. How should scientists treat it?",
+   "p": "A planet 0.8 AU from the Sun has a density of 5. What is it likely to be?",
    "opts": [
-    "As true, because three is enough",
-    "As true, because it is old",
-    "As weak, since a strong story must fit all the clues",
-    "As false only if nobody likes it"
+    "A gas giant",
+    "An ice giant",
+    "A rocky planet",
+    "A comet"
    ],
    "a": 2,
-   "why": "A story that explains only some clues leaves the rest unexplained, so it is weak. A theory earns trust by fitting all the clues, as seven witnesses must agree.",
+   "why": "Near the Sun, planets are dense rock and metal. Gas giants and ice giants lie far out and have densities near 1.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "The eight planets go round the Sun the same way in nearly one flat plane. What does that suggest?",
+   "p": "A story about the planets explains their flat orbits but not their age. How should scientists treat it?",
    "opts": [
-    "They formed from one flat spinning disc",
-    "They were caught one by one",
-    "The Sun pulls them flat",
-    "It is only chance"
+    "As weak, since a strong story must explain all the clues",
+    "As true, because it is old",
+    "As true, because it explains one clue",
+    "As false only if nobody likes it"
    ],
    "a": 0,
-   "why": "A flat, same-way pattern is what a spinning disc would make. Captured planets would come from every direction, as comets do.",
-   "outcome": 0
+   "why": "A story that leaves a clue unexplained is weak. A theory earns trust by explaining the planets' motion, their sorting and their age together.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A skater spins faster when she pulls in her arms. What does this tell you about a shrinking cloud?",
+   "opts": [
+    "Its turning does not change",
+    "It stops turning as it shrinks",
+    "It turns slower as it shrinks",
+    "It turns faster as it shrinks"
+   ],
+   "a": 3,
+   "why": "A turning thing that pulls its matter inward turns faster. The cloud shrank a great deal, so its slow turning became fast.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why did the shrinking, turning cloud become a flat disc and not a ball?",
+   "opts": [
+    "The Sun pressed the cloud flat",
+    "Gas above and below fell in, but gas going round stayed out",
+    "The cloud froze into a flat sheet",
+    "Magnets flattened the cloud"
+   ],
+   "a": 1,
+   "why": "Gas along the line of turning can fall straight towards the middle sheet. Gas moving round the line is held out by its own motion. So the cloud stays wide at the sides and becomes a disc.",
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -1845,63 +1895,24 @@
    "opts": [
     "The Sun has no spin at all",
     "The planets weigh more than the Sun",
-    "The cloud was too cold to spin",
-    "A shrinking cloud should spin faster, so the Sun should spin far faster"
+    "A shrinking cloud should spin faster, so the Sun should spin far faster",
+    "The cloud was too cold to spin"
    ],
-   "a": 3,
+   "a": 2,
    "why": "A skater spins faster when she pulls in her arms, and a cloud should too. The Sun spins slowly, so spin must have been carried out into the disc.",
-   "outcome": 1
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "Buffon said a comet hit the Sun and flung out the planets. Why was this idea set aside?",
    "opts": [
-    "Comets are too small to exist",
     "It would make planet families very rare, and the hot matter would not clump",
+    "Comets are too small to exist",
     "Planets cannot be flat",
     "The Sun is too cold"
    ],
-   "a": 1,
-   "why": "Calculations showed that hot gas torn from the Sun would spread out and not clump. The cloud idea needs only what clouds do all the time.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A planet 0.8 AU from the Sun has a density of 5. What is it likely to be?",
-   "opts": [
-    "A gas giant",
-    "An ice giant",
-    "A comet",
-    "A rocky planet"
-   ],
-   "a": 3,
-   "why": "Near the Sun, planets are dense rock and metal. Gas giants and ice giants lie far out and have densities near 1.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "Jupiter has about 318 Earth masses. The four rocky planets together have about 2. About how many times more is Jupiter?",
-   "opts": [
-    "About 160 times",
-    "About 16 times",
-    "About 640 times",
-    "About 1,600 times"
-   ],
    "a": 0,
-   "why": "318 divided by 2 is 159, which is about 160. Jupiter alone outweighs the four rocky planets by far.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A cold glass gathers drops in a humid kitchen. What does this show?",
-   "opts": [
-    "Water seeps through the glass",
-    "Cold glass makes water",
-    "Water vapour in the air turns to liquid on a cold surface",
-    "The glass is leaking"
-   ],
-   "a": 2,
-   "why": "Vapour that touches a surface cold enough turns back to a liquid. In the old cloud, vapour turned to ice beyond the frost line in the same way.",
+   "why": "Calculations showed that hot gas torn from the Sun would spread out and not clump. The cloud idea needs only what clouds do all the time.",
    "outcome": 3
   },
   {
@@ -1909,38 +1920,25 @@
    "p": "Carbon monoxide freezes at a far lower temperature than water. Where was its line in the old cloud?",
    "opts": [
     "In the same place as the water line",
-    "Much farther from the Sun than the water line",
+    "There was no line for it",
     "Closer to the Sun than the water line",
-    "There was no line for it"
+    "Much farther from the Sun than the water line"
    ],
-   "a": 1,
+   "a": 3,
    "why": "A material freezes only where it is cold enough, and carbon monoxide needs far lower temperatures. So its line lay much farther out.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "Sunlight is 25 times weaker at 5 AU than at 1 AU. What happens to a dark rock at 5 AU?",
    "opts": [
     "The rock gets hotter",
-    "Nothing changes",
+    "The rock gets much colder",
     "The rock glows",
-    "The rock gets much colder"
+    "Nothing changes"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Less sunlight means less heating, so a rock settles at a much lower temperature. This is why the old cloud was cold far from the Sun.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "The young Sun slowly grew brighter. What would that do to the frost line?",
-   "opts": [
-    "Move it outwards, since heat reaches farther",
-    "Move it inwards",
-    "Leave it where it was",
-    "Split it in two"
-   ],
-   "a": 0,
-   "why": "More heat reaches farther out, so ice survives only at greater distances. The frost line moved outward as the Sun brightened.",
    "outcome": 4
   },
   {
@@ -1960,12 +1958,12 @@
    "t": "mcq",
    "p": "Why must a giant's core grow quickly?",
    "opts": [
-    "The core will melt if it waits",
     "The disc's gas lasts only a few million years",
+    "The core will melt if it waits",
     "Cores stop when the Sun spins",
     "A core can grow only on the first day"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The gas fades, so a core must be heavy enough to catch it before it goes. A giant is the winner of a race with the fading disc.",
    "outcome": 5
   },
@@ -1986,12 +1984,12 @@
    "t": "mcq",
    "p": "Many other families have a giant very close to its star. What does this suggest about our rule?",
    "opts": [
-    "The rule may fit only one example, or giants may move in",
     "The rule is proved for all stars",
+    "The rule may fit only one example, or giants may move in",
     "Other stars have no planets",
     "Those giants are not real"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Our family looked like a rule until we saw others. A giant close to its star may have formed far out and moved in, or the rule may not hold.",
    "outcome": 7
   }
@@ -2015,7 +2013,7 @@
      ],
      "a": 2,
      "why": "The same-way, flat pattern of the orbits is a clue. The planets differ in size, moons and make-up.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -2024,13 +2022,19 @@
       "Sun"
      ],
      "why": "An AU is about 150 million kilometres. Planets are measured against it.",
-     "outcome": 2
+     "outcome": 0
     },
     {
-     "t": "truefalse",
-     "p": "Mars is nearer to the Sun than Jupiter is.",
-     "a": true,
-     "why": "True. Mars is at about 1.5 AU and Jupiter at about 5.2 AU.",
+     "t": "mcq",
+     "p": "According to the nebular theory, where did the planets form?",
+     "opts": [
+      "In a flat, turning disc round the young Sun",
+      "From a comet that hit the Sun",
+      "Far away, and were caught one by one",
+      "Inside the Sun, and were thrown out"
+     ],
+     "a": 0,
+     "why": "The theory says a turning cloud shrank and flattened. The Sun formed at the centre and the planets grew in the disc, so they share the disc's age, plane and direction.",
      "outcome": 2
     },
     {
@@ -2060,7 +2064,7 @@
      ],
      "a": "as given",
      "why": "The four near planets are small and rocky. The four far ones are giants.",
-     "outcome": 2
+     "outcome": 0
     },
     {
      "t": "match",
@@ -2081,18 +2085,18 @@
      ],
      "a": "as given",
      "why": "The frost line is the distance beyond which water froze. Vapour is the invisible form, and ice grains were the frozen form.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Why was the old cloud cold far from the Sun?",
      "opts": [
-      "Sunlight gets weaker with distance",
+      "Ice made it cold from the start",
       "The Sun was off at the edge",
       "Space far away makes cold",
-      "Ice made it cold from the start"
+      "Sunlight gets weaker with distance"
      ],
-     "a": 0,
+     "a": 3,
      "why": "Sunlight spreads out and weakens with distance, so the farther from the Sun, the colder. This is why Mercury is baked and Neptune is frozen.",
      "outcome": 4
     },
@@ -2101,12 +2105,12 @@
      "p": "Put the growth of a giant planet in order.",
      "a": [
       "Dust grains stick together",
-      "Pebbles and boulders grow",
+      "Pebbles gather into bodies kilometres wide",
       "A core of about 10 Earths forms",
       "The core catches a thick layer of gas",
       "A giant planet"
      ],
-     "why": "A giant starts from dust and grows by collecting material until the core is heavy enough to catch gas.",
+     "why": "A giant starts from dust, which grows into pebbles and then bodies kilometres wide. When the core is heavy enough, it catches gas.",
      "outcome": 5
     },
     {
@@ -2122,25 +2126,25 @@
      "lines": 3,
      "a": "Answers vary. Breath holds water vapour. When it touches a cold surface, the vapour cools and turns to tiny drops. On a warm spoon it stays as vapour.",
      "why": "Vapour turns to a liquid or a solid on a surface cold enough. The frost line works the same way for ice.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw the young Sun with a dotted frost line. Show bare rock grains inside it and ice-coated grains outside it.",
      "a": "A Sun with a dotted circle. Inside the circle are plain grains and outside are grains with white coats.",
      "why": "Inside the line only rock and metal could be solid. Outside, ice also froze onto the grains.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Why did Uranus and Neptune catch only a little gas?",
      "opts": [
       "They are made of solid iron",
-      "They are too hot",
+      "Their cores grew slowly far out, and the gas was nearly gone",
       "They formed before the Sun",
-      "Their cores grew slowly far out, and the gas was nearly gone"
+      "They are too hot"
      ],
-     "a": 3,
+     "a": 1,
      "why": "Far from the Sun, everything takes longer. By the time their cores were heavy enough, most of the gas had gone.",
      "outcome": 5
     },
@@ -2149,14 +2153,14 @@
      "p": "Laplace's idea, that the Sun left rings of gas that became planets, had no problems.",
      "a": false,
      "why": "False. A ring of gas would not clump into one planet, and the Sun spins too slowly for the idea.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "label",
      "p": "Draw the eight planets in a line from the Sun. Label the rocky four, the giants and the belt.",
      "a": "A line with the Sun at one end. Four small planets are marked rocky, a band between Mars and Jupiter is marked asteroid belt, and four large planets are marked giants.",
      "why": "The belt lies where the frost line once stood, between the rocky and the giant planets.",
-     "outcome": 2
+     "outcome": 0
     },
     {
      "t": "perspective",
@@ -2181,7 +2185,7 @@
      "p": "Which is the odd one out? Mercury, Venus, Earth, Jupiter.",
      "a": "Jupiter",
      "why": "Mercury, Venus and Earth are small rocky planets. Jupiter is a giant.",
-     "outcome": 2
+     "outcome": 0
     }
    ]
   },
@@ -2196,12 +2200,12 @@
      "t": "mcq",
      "p": "A dark rock is 4 times as far from the Sun as the Earth. How much sunlight does it get?",
      "opts": [
-      "One quarter",
       "One sixteenth",
+      "One quarter",
       "One eighth",
       "One half"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Sunlight weakens as the square of the distance. 4 times 4 is 16, so it gets one sixteenth.",
      "outcome": 4
     },
@@ -2210,7 +2214,7 @@
      "p": "Light takes 8.3 minutes to cross 1 AU. Jupiter is 5.2 AU away. About how many minutes to reach it?",
      "a": 43,
      "why": "5.2 times 8.3 is about 43 minutes.",
-     "outcome": 2
+     "outcome": 0
     },
     {
      "t": "fill",
@@ -2223,11 +2227,17 @@
      "outcome": 5
     },
     {
-     "t": "truefalse",
-     "p": "Water and carbon monoxide froze at the same distance from the Sun.",
-     "a": false,
-     "why": "False. Carbon monoxide needs far lower temperatures, so its line lay much farther out.",
-     "outcome": 3
+     "t": "mcq",
+     "p": "Which of these planets lay beyond the frost line when it formed?",
+     "opts": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Jupiter"
+     ],
+     "a": 3,
+     "why": "The frost line lay at about 3 AU. Jupiter is at 5.2 AU, so it formed beyond the line. Mars, the Earth and Venus are inside it.",
+     "outcome": 4
     },
     {
      "t": "match",
@@ -2242,8 +2252,8 @@
        "A clump of gas in the disc collapses at once"
       ],
       [
-       "Pebble accretion",
-       "A core sweeps up pebbles that drift past"
+       "Sweeping up pebbles",
+       "A core grows fast by catching pebbles that drift past"
       ]
      ],
      "a": "as given",
@@ -2288,27 +2298,27 @@
       "Carbon monoxide freezes"
      ],
      "why": "A material freezes where it is cold enough. Water freezes at the highest temperature, so its line is nearest, and carbon monoxide needs the lowest, so its line is farthest.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "Why did the cloud need a way to lose spin?",
      "opts": [
-      "Shrinking makes it spin faster, but the Sun spins slowly",
       "The cloud was too heavy to turn",
+      "Shrinking makes it spin faster, but the Sun spins slowly",
       "Spin makes a cloud cold",
       "The planets needed to stop"
      ],
-     "a": 0,
+     "a": 1,
      "why": "If the Sun had kept the cloud's spin, it would spin so fast it would break apart. So the spin was carried outward.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "The far four weigh 444.6 Earths and the near four 1.98. About how many times heavier are the far four?",
      "a": 225,
      "why": "444.6 divided by 1.98 is about 225.",
-     "outcome": 2
+     "outcome": 0
     },
     {
      "t": "write",
@@ -2364,11 +2374,13 @@
      "outcome": 7
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out? Core accretion, disc instability, pebble accretion, nebular hypothesis.",
-     "a": "Nebular hypothesis",
-     "why": "The first three are ideas for how giant planets form. The nebular hypothesis is about the whole solar system.",
-     "outcome": 1
+     "t": "fill",
+     "p": "A shrinking cloud turns ____, as a skater does when she pulls in her arms.",
+     "a": [
+      "faster"
+     ],
+     "why": "When a turning thing pulls its matter inward, it turns faster. The cloud shrank a great deal.",
+     "outcome": 2
     }
    ]
   },
@@ -2381,23 +2393,23 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A student says the Sun should spin fast because it holds most of the mass. What is wrong?",
+     "p": "A student says the Sun, which holds nearly all the mass, must hold nearly all the spin. What is wrong?",
      "opts": [
       "The Sun has no mass",
       "The Sun spins faster than the planets",
       "Mass cancels spin",
-      "Spin was carried out into the disc"
+      "The spin was carried out to the planets"
      ],
      "a": 3,
-     "why": "The Sun holds almost all the mass but little of the spin. Magnetic fields and the disc carried spin outward.",
-     "outcome": 1
+     "why": "The Sun holds 99.86 percent of the mass but only about 1 percent of the spin. The planets carry the rest, and Jupiter alone carries about 60 percent.",
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "Beyond the line, solids were 1.5 percent of the cloud. Inside, 0.5 percent. How many times more solid was there beyond?",
      "a": 3,
      "why": "1.5 divided by 0.5 is 3.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "truefalse",
@@ -2408,23 +2420,23 @@
     },
     {
      "t": "mcq",
-     "p": "What moved the frost line outward over time?",
+     "p": "What moved the frost line inward over time?",
      "opts": [
-      "The cloud grew colder",
       "The young Sun grew brighter",
+      "The disc cooled",
       "The planets pulled it",
       "Nothing moved it"
      ],
      "a": 1,
-     "why": "More light means more heat farther out, so ice survived only at greater distances. The line moved with the Sun's brightness and the cloud's changes.",
-     "outcome": 3
+     "why": "As the disc cooled, water could freeze nearer the Sun. Estimates put the line between 2 and 5 AU at different times.",
+     "outcome": 4
     },
     {
      "t": "write",
      "p": "Why was the frost line not at one fixed distance in the old cloud?",
      "lines": 4,
-     "a": "Answers vary. The cloud cooled and the Sun brightened, so the place where water could freeze changed over time.",
-     "why": "A line made by temperature moves when the temperature moves, as the white edge on the hill moved through the morning.",
+     "a": "Answers vary. The disc cooled and changed, so the place where water could freeze moved. Estimates put it between 2 and 5 AU at different times.",
+     "why": "A line made by temperature moves when the temperature moves.",
      "outcome": 4
     },
     {
@@ -2465,14 +2477,14 @@
      "t": "mcq",
      "p": "Which of these would show that a planet is mostly ice and gas, and not rock?",
      "opts": [
-      "A low density, near 1 gram in each cubic centimetre",
-      "A high density near 5 grams",
       "A tilt of 7 degrees",
+      "A high density near 5 grams",
+      "A low density, near 1 gram in each cubic centimetre",
       "A short orbit"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Rock and metal are dense. Ices and gases are light, so a planet of mostly ice and gas has a low density.",
-     "outcome": 2
+     "outcome": 0
     },
     {
      "t": "sort",
@@ -2519,7 +2531,7 @@
      "ask": "What evidence would you use to choose?",
      "a": "Answers vary. A good answer says that discs have been seen round young stars, and that matter torn from the Sun would not clump.",
      "why": "The cloud idea explains more and needs nothing rare. It had its own problem with spin, which later work solved.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2538,14 +2550,14 @@
     },
     {
      "t": "mcq",
-     "p": "Pebble accretion tries to fix which problem of core accretion?",
+     "p": "Sweeping up drifting pebbles tries to fix which problem of core accretion?",
      "opts": [
-      "Cores are too hot",
-      "The Sun spins too slowly",
       "Cores take too long to grow far out",
+      "The Sun spins too slowly",
+      "Cores are too hot",
       "Gas never fades"
      ],
-     "a": 2,
+     "a": 0,
      "why": "Sweeping up drifting pebbles lets cores grow quickly, even far out, before the gas goes.",
      "outcome": 6
     },
@@ -2561,7 +2573,7 @@
      "p": "Which is the odd one out? Water, carbon dioxide, carbon monoxide, rock.",
      "a": "Rock",
      "why": "Water, carbon dioxide and carbon monoxide each froze at a different distance. Rock was solid everywhere in the disc.",
-     "outcome": 3
+     "outcome": 4
     }
    ]
   }
@@ -2724,7 +2736,7 @@
   "Weather forecasters work out when moist air will cool enough to make fog. Airports in Delhi and other cities depend on such forecasts, because fog turns vapour into drops that hide a runway.",
   "The Chandrayaan-1 spacecraft carried an American instrument that found signs of water on the Moon in 2009 CE. Knowing where ice can survive helps people choose where to look for water on other worlds.",
   "Scientists measure isotopes in rock and water to trace where they came from. The same idea sorts meteorites into two families and tells river researchers where a spring's water began.",
-  "Radioactive clocks date old rocks and fossils. The same method shows that the oldest solid grains in meteorites are about 4.57 billion years old.",
+  "Radioactive clocks date old rocks and meteorites. The same method shows that the oldest solid grains in meteorites are about 4.57 billion years old.",
   "Scientists in Ahmedabad found a planet round another star in 2018 CE. They used a spectrograph at Mount Abu."
  ],
  "ask_kids": [
@@ -2744,8 +2756,8 @@
    "a": "A condensed version."
   },
   {
-   "j": "Why do the rocky planets never have ice cream?",
-   "a": "They were born inside the frost line."
+   "j": "Why is the Sun a poor place to keep ice cream?",
+   "a": "It lies far inside the frost line."
   },
   {
    "j": "Why was the skater good at science?",
@@ -2760,8 +2772,8 @@
    "a": "A round trip."
   },
   {
-   "j": "Why does a pebble in a disc never win a race?",
-   "a": "It always runs into a headwind."
+   "j": "Why do astronomers prefer AU to kilometres when they measure the planets?",
+   "a": "Because 30 beats 4.5 billion in a hurry."
   },
   {
    "j": "What do you call a planet made of ice and gas?",
@@ -2840,7 +2852,7 @@
  "warmup": [
   {
    "q": "What is a planet?",
-   "a": "A large round body that goes round a star and has cleared its path."
+   "a": "A big ball that goes round a star and shines only by that star's light."
   },
   {
    "q": "Name the four rocky planets.",
@@ -2884,7 +2896,7 @@
    [
     "The frost line stayed at one distance for ever.",
     false,
-    "It moved as the cloud cooled and as the Sun brightened."
+    "It moved as the disc cooled and changed."
    ],
    [
     "The four giant planets weigh much more than the four rocky planets together.",
@@ -2924,9 +2936,9 @@
    [
     "Scientists agree on how giant planets begin.",
     false,
-    "Core accretion, disc instability and pebble accretion are all argued."
+    "Core accretion and disc instability are both argued."
    ]
   ]
  },
- "cards_mins": 20
+ "cards_mins": 24
 }

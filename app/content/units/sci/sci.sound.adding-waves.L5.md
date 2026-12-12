@@ -675,7 +675,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
    **Answer:** 3. *Why:* 36 beats in 12 seconds is 3 beats each second, and the gap in hertz equals the beats each second.
 9. (order) Rank these note pairs by swells each second, fastest first.  
    **Answer:** ['600 and 612 hertz', '600 and 605 hertz', '600 and 604 hertz', '600 and 601 hertz']. *Why:* The rate equals the gap in hertz: 12, 5, 4 and 1 swells each second.
-10. (mcq) A veena note has tones at 1, 2, 3 and 4 times its lowest. The lowest is 220 hertz. What is the fourth?  
+10. (mcq) A veena note has tones at 1, 2, 3 and 4 times its lowest, 220 hertz. What is the fourth?  
    Options: 224 hertz / 660 hertz / 880 hertz / 1,100 hertz  
    **Answer:** 880 hertz. *Why:* The fourth tone is 4 times the lowest, and 4 × 220 = 880 hertz.
 11. (perspective) How does the brain find the missing 100 hertz note in tones of 200, 300 and 400 hertz?  

@@ -2,7 +2,7 @@
  "id": "sci.chemistry.metals-and-colours.L5",
  "title": "Metals, colours and special compounds: the atom in the middle",
  "level": 5,
- "cards_mins": 12,
+ "cards_mins": 20,
  "summary": {
   "text": "A ruby is red and an emerald is green, yet the same metal, chromium, colours both, so how can one metal give two colours? Many strong colours come from single metal atoms and from whatever is packed around each one. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.",
   "art": "A red stone and a green stone side by side on a dark cloth. Between them, a small sketch of one atom ringed by six neighbours."
@@ -25,111 +25,219 @@
  "terms": [
   {
    "term": "Atom",
-   "meaning": "The smallest piece of an element that is still that element.",
-   "example": "One ruby holds billions of aluminium atoms and a few chromium atoms mixed among them.",
-   "art": "A single small sphere labelled atom."
+   "meaning": "The smallest piece of an element that is still that element, far too small to see.",
+   "example": "A dot of ink holds more atoms than there are people on Earth.",
+   "art": "A copper wire cut again and again down to one dot."
   },
   {
-   "term": "Ion",
-   "meaning": "An atom that has lost or gained electrons, so it carries a charge.",
-   "example": "The blue in copper sulphate solution comes from copper ions, not from copper metal.",
-   "art": "A sphere with a small plus sign beside it."
+   "term": "Element",
+   "meaning": "A substance made of only one kind of atom.",
+   "example": "Copper, iron, gold, oxygen and carbon are elements.",
+   "art": "A few dots of one colour in a box."
   },
   {
-   "term": "Electron",
-   "meaning": "A tiny particle that moves around the outside of an atom.",
-   "example": "Light is absorbed when an electron on a metal atom is lifted to a higher step.",
-   "art": "A sphere with a smaller dot curving around it."
+   "term": "Metal",
+   "meaning": "An element that is shiny when clean, can be beaten into sheets or drawn into wires, and carries heat and electricity well.",
+   "example": "Copper and iron are metals, and most elements are metals.",
+   "art": "A shiny sheet and a wire."
   },
   {
    "term": "Compound",
-   "meaning": "Two or more kinds of atom joined in a fixed arrangement.",
-   "example": "Copper sulphate is a compound of copper, sulphur, oxygen and water.",
-   "art": "Two different spheres joined by a short line."
+   "meaning": "A new substance made when atoms of different elements join.",
+   "example": "Rust is a compound of iron, oxygen and water.",
+   "art": "Two kinds of dot joined in pairs."
   },
   {
    "term": "Molecule",
-   "meaning": "A group of atoms joined together that can stand on its own. Water and sugar are both made of molecules.",
-   "example": "One chlorophyll molecule holds well over a hundred atoms around a single magnesium.",
-   "art": "A ring of joined spheres."
+   "meaning": "A small group of atoms joined together.",
+   "example": "A water molecule is two hydrogen atoms and one oxygen atom.",
+   "art": "One big dot and two small dots joined."
   },
   {
    "term": "Neighbours",
-   "meaning": "The atoms or groups packed around a metal atom and joined to it.",
-   "example": "In copper sulphate solution, six water molecules are the neighbours of each copper ion.",
-   "art": "One sphere with six smaller shapes around it."
+   "meaning": "The atoms packed around a metal atom and joined to it.",
+   "example": "In copper sulphate crystals, water molecules are the neighbours of each copper atom.",
+   "art": "A central dot with six dots around it."
+  },
+  {
+   "term": "White light",
+   "meaning": "Light that holds every colour, from red to violet.",
+   "example": "Sunlight looks white, and a rainbow shows the colours inside it.",
+   "art": "A beam of light splitting into a rainbow."
   },
   {
    "term": "Absorb",
-   "meaning": "To take light in and not let it pass or bounce back.",
-   "example": "A ruby absorbs much of the blue, green and yellow light, so the light that reaches you is red.",
-   "art": "An arrow of light entering a stone and stopping."
+   "meaning": "To take light in so that it neither passes through nor bounces back.",
+   "example": "A leaf absorbs red and blue light and sends back green.",
+   "art": "A leaf with red and blue arrows going in and a green arrow coming out."
   },
   {
    "term": "Pigment",
-   "meaning": "A coloured substance that gives its colour to whatever holds it.",
+   "meaning": "A coloured powder used in paint, or a coloured substance in a living thing.",
    "example": "The green pigment in a leaf is chlorophyll.",
-   "art": "A smear of green paste on a white tile."
+   "art": "A heap of coloured powder."
   },
   {
    "term": "Dye",
-   "meaning": "A colour that soaks into cloth or paper and stays there.",
-   "example": "Myrobalan nuts give a dye that turns black when iron is added.",
-   "art": "A strip of cloth half in a dark pot."
+   "meaning": "A colour that soaks into cloth and stays there.",
+   "example": "Kadukai nuts give a dye for cloth.",
+   "art": "A cloth dipped in a dye bath."
   },
   {
    "term": "Mordant",
-   "meaning": "A metal salt used to lock a dye into cloth and change its colour.",
-   "example": "Alum and iron are two of the mordants used in Indian dyeing.",
-   "art": "A spoon of white powder beside a dye pot."
+   "meaning": "A metal compound that fixes a dye in cloth and changes its colour.",
+   "example": "Alum and iron water are two mordants.",
+   "art": "A cloth soaked in a pale liquid before the dye bath."
+  },
+  {
+   "term": "Alum",
+   "meaning": "A compound of aluminium, sold in grocery shops as phitkari or padikaram.",
+   "example": "A dyer soaks cloth in alum water before the dye bath.",
+   "art": "A clear lump of alum."
   },
   {
    "term": "Crystal",
    "meaning": "A solid whose atoms sit in a repeating pattern.",
-   "example": "Corundum is a crystal of aluminium and oxygen, and a ruby is corundum with chromium in it.",
-   "art": "A six sided stone with lines showing a repeating pattern."
+   "example": "A ruby is a crystal with a few chromium atoms in it.",
+   "art": "A gem with a pattern of dots inside."
+  },
+  {
+   "term": "Corundum",
+   "meaning": "A crystal of aluminium and oxygen that is colourless when pure.",
+   "example": "A ruby and a blue sapphire are both corundum.",
+   "art": "A clear crystal with dots."
+  },
+  {
+   "term": "Beryl",
+   "meaning": "A crystal that is colourless when pure.",
+   "example": "An emerald is beryl with chromium in it.",
+   "art": "A clear six-sided crystal."
   },
   {
    "term": "Chromium",
    "meaning": "A hard metal whose atoms colour both ruby and emerald.",
-   "example": "In a ruby, a small share of the places in the crystal, often around one in a hundred, hold chromium instead of aluminium.",
-   "art": "A grey metal lump labelled chromium."
+   "example": "In a ruby about one place in a hundred holds a chromium atom.",
+   "art": "A few red dots among many clear dots."
   },
   {
-   "term": "Haemoglobin",
-   "meaning": "The substance in blood that carries oxygen, with iron at its middle.",
-   "example": "Haemoglobin is what makes your blood red.",
-   "art": "A red disc shaped blood cell."
+   "term": "Electron",
+   "meaning": "A tiny piece of matter on the outside of an atom, far smaller than the atom.",
+   "example": "Light is absorbed when an electron on a metal atom is lifted to a higher level.",
+   "art": "A small dot circling a bigger dot."
+  },
+  {
+   "term": "Energy level",
+   "meaning": "One of the steps, like a shelf, where an electron can sit. Each step has its own amount of energy.",
+   "example": "Absorbing light lifts an electron from a lower shelf to a higher one.",
+   "art": "Two shelves with a dot jumping between them."
+  },
+  {
+   "term": "Model",
+   "meaning": "A picture or a rule that predicts many results and leaves some things out.",
+   "example": "The shelf picture predicts most colours well, and it misses a few.",
+   "art": "A small drawing standing for a big idea."
+  },
+  {
+   "term": "Flame test",
+   "meaning": "A way a chemist finds out which metal is in a powder by the colour it gives to a flame, done only in a laboratory.",
+   "example": "Strontium gives a red flame and barium gives a green one.",
+   "art": "A fireworks burst with red and green stars, drawn from far away."
   },
   {
    "term": "Chlorophyll",
-   "meaning": "The green substance in a leaf that catches light, with magnesium at its middle.",
-   "example": "Chlorophyll and haemoglobin are built on the same kind of ring.",
-   "art": "A green leaf with a ring sketched on it."
+   "meaning": "The green substance in a leaf that catches sunlight, with magnesium at its middle.",
+   "example": "Chlorophyll helps a plant make sugar from sunlight.",
+   "art": "A flat ring with a magnesium dot at the centre."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "The red substance in blood that carries oxygen, with iron at the middle of its coloured part.",
+   "example": "Haemoglobin carries oxygen from your lungs to every part of you.",
+   "art": "A flat ring with an iron dot at the centre."
+  },
+  {
+   "term": "Haem",
+   "meaning": "The coloured part of haemoglobin, a flat ring with one iron atom at its middle.",
+   "example": "The iron in haem is held by four nitrogen neighbours.",
+   "art": "A flat ring with an iron dot at the centre."
   },
   {
    "term": "Haemocyanin",
-   "meaning": "A substance some animals use instead of haemoglobin, with copper in it.",
-   "example": "An octopus has haemocyanin, so the blood turns blue when it carries oxygen.",
-   "art": "An octopus with a pale blue drop beside her."
+   "meaning": "A substance some animals use to carry oxygen, which holds copper atoms in pairs.",
+   "example": "An octopus has haemocyanin, so her blood is blue when it carries oxygen.",
+   "art": "A pair of copper dots holding an oxygen molecule."
   },
   {
-   "term": "Magnet",
-   "meaning": "Something that pulls on iron and, if it can swing freely, points north and south.",
-   "example": "A single molecule can act as a magnet, but only when it is very cold.",
-   "art": "A bar magnet with two ends marked."
-  },
-  {
-   "term": "Alloy",
-   "meaning": "A mix of metals melted together, such as bronze (copper and tin) or brass (copper and zinc).",
-   "example": "Bidri ware is cast from an alloy that is mostly zinc with a little copper.",
-   "art": "Two metal lumps melting into one."
+   "term": "Tannin",
+   "meaning": "A substance in tea and some nuts that gives a dry, mouth-puckering taste and takes iron into its grip.",
+   "example": "Tannins turn iron water in tea to a dark grey or black.",
+   "art": "Tea leaves with small dots around an iron atom."
   },
   {
    "term": "Patina",
-   "meaning": "A thin coloured skin that forms on a metal where it meets air, water or salts.",
-   "example": "The green-brown surface on an old temple bronze is a patina.",
-   "art": "An old bronze lamp with a green brown skin."
+   "meaning": "A thin coloured crust that forms on a metal where it meets air, water or salt.",
+   "example": "A blue-green crust grows on a copper vessel left in a damp place.",
+   "art": "A copper pot with a green crust."
+  },
+  {
+   "term": "Rust",
+   "meaning": "The orange-brown, flaky compound of iron, oxygen and water.",
+   "example": "An iron gate left unpainted slowly turns to rust.",
+   "art": "A gate with orange flakes."
+  },
+  {
+   "term": "Alloy",
+   "meaning": "Two or more metals melted together.",
+   "example": "Brass is an alloy of copper and zinc.",
+   "art": "Two metals pouring into one mould."
+  },
+  {
+   "term": "Brass",
+   "meaning": "A yellow alloy of copper and zinc.",
+   "example": "Brass looks yellow like gold, though copper is pink-brown and zinc is bluish-grey.",
+   "art": "A yellow brass lamp."
+  },
+  {
+   "term": "Bronze",
+   "meaning": "An alloy of copper with a little tin, harder than either metal.",
+   "example": "The Swamimalai bronze images are cast from bronze.",
+   "art": "A small bronze image."
+  },
+  {
+   "term": "Ore",
+   "meaning": "A rock that holds a compound of a metal.",
+   "example": "Zinc is freed from its ore by distillation.",
+   "art": "A rock with a bright vein."
+  },
+  {
+   "term": "Distillation",
+   "meaning": "Collecting a vapour by cooling it back into a liquid.",
+   "example": "At Zawar, zinc vapour was cooled to liquid metal in a chamber below a clay pot.",
+   "art": "A clay pot with a tube leading to a cool chamber."
+  },
+  {
+   "term": "Bidri ware",
+   "meaning": "Metalwork from Bidar in Karnataka, with silver set into a zinc alloy that is turned black with a paste.",
+   "example": "A Bidri vase has silver patterns on a deep, soft black.",
+   "art": "A black vase with silver patterns."
+  },
+  {
+   "term": "Unpaired electron",
+   "meaning": "An electron that sits alone, with no partner pointing the opposite way, so that its small magnetic pull is not cancelled.",
+   "example": "Iron, manganese and chromium atoms have unpaired electrons.",
+   "art": "A single arrow without a partner."
+  },
+  {
+   "term": "Single-molecule magnet",
+   "meaning": "A magnet made of one molecule, which keeps its magnetic direction only when it is very cold.",
+   "example": "The first one held twelve manganese atoms and worked only below about minus 269 degrees Celsius.",
+   "art": "A tiny magnet inside a frosty box."
+  },
+  {
+   "term": "Kelvin",
+   "meaning": "A temperature scale that starts at the coldest possible temperature, about 273 degrees below zero Celsius.",
+   "example": "The best single-molecule magnets keep their direction below about 80 kelvin.",
+   "art": "A thermometer that starts at the coldest point."
   }
  ],
  "explanations": [
@@ -767,7 +875,7 @@
   {
    "id": "e1",
    "title": "The Ink That Makes Itself: iron in four cups",
-   "mins": 45,
+   "mins": 55,
    "days": 3,
    "context": "You are going to make writing ink out of tea and rusty nails, which is close to what Kayal's aunt does with cloth. Iron water on its own is a pale orange. Tea on its own is brown. Put them together and you should get something far darker than either. Then you will find out whether anything else in the cup changes the result. Nothing in this study is heated.",
    "question": "Does iron water turn tea black, and does it matter what else is already in the cup?",
@@ -833,6 +941,15 @@
     }
    ],
    "flow": [
+    {
+     "id": "s0",
+     "mins": 10,
+     "do": "Day 1. 1. Put four iron nails, rusty if you have them, in a jar and cover them with white vinegar. 2. Put the lid on loosely and leave the jar in a corner. 3. Put the tea dust in cold water in a second jar and leave it for the two days.",
+     "say": "Iron needs a few days to go into the vinegar. We start it now and use it on day 3.",
+     "kid": "Put the nails in a jar of vinegar. Put the tea dust in cold water.",
+     "adult": false,
+     "parent": "The vinegar turns pale orange as iron goes into it. Rusty nails work fastest, and two days is usually enough. If the liquid is still clear, wait one more day. Nothing is heated."
+    },
     {
      "id": "s1",
      "mins": 10,
@@ -1194,7 +1311,7 @@
      "id": "a2s1",
      "mins": 15,
      "context": "Build both rings before you decide what goes in them.",
-     "do": "1. Cut and glue the first ring from four green pieces. 2. Cut and glue the second ring from four red pieces. 3. Check that a button sits in the middle of each one.",
+     "do": "1. Cut four green pieces and glue them in a ring, leaving a space in the middle. These are four nitrogen neighbours. 2. Cut four red pieces and glue them in a second ring in the same way. 3. Check that a button sits in the middle of each one.",
      "say": "Each five sided piece stands for one small ring of atoms. Four of them joined in a circle is the plan both substances use.",
      "kid": "Build two rings that look the same apart from their colour."
     },
@@ -1325,7 +1442,7 @@
       },
       {
        "f": "The red of your blood.",
-       "b": "Iron, at the middle of a ring made of four smaller rings."
+       "b": "Iron, at the middle of a flat ring held by four nitrogen atoms."
       },
       {
        "f": "The green of a mango leaf.",
@@ -1345,7 +1462,7 @@
       },
       {
        "f": "The deep blue of copper sulphate crystals, seen in a photograph.",
-       "b": "Copper, with water packed around every copper ion."
+       "b": "Copper, with water packed around every copper atom."
       },
       {
        "f": "The white of copper sulphate powder after a laboratory dries it.",
@@ -1372,8 +1489,8 @@
        "b": "Iron, held by the tannins from the nuts."
       },
       {
-       "f": "The red of vitamin B12, which is why some B12 tablets are pink.",
-       "b": "Cobalt, in a close cousin of the chlorophyll ring."
+       "f": "The deep black of a Bidri vase.",
+       "b": "A zinc alloy whose surface took new neighbours from a paste made with soil from the walls of Bidar fort. The silver in it stays silver."
       },
       {
        "f": "The deep blue of the paint called Prussian blue.",
@@ -1714,11 +1831,12 @@
      "opts": [
       "Red light made inside the stone",
       "A few chromium atoms spread through it",
-      "A red coating on the outside"
+      "A red coating on the outside",
+      "Red dye soaked in by the jeweller"
      ],
      "a": 1,
-     "why": "The chromium sits in place of a small share of the aluminium atoms.",
-     "outcome": 0
+     "why": "A few of the aluminium places in the crystal hold chromium atoms instead, and those atoms absorb some light.",
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -1727,14 +1845,14 @@
       "absorbs"
      ],
      "why": "The rest of the light reaches your eye, and that is the colour you see.",
-     "outcome": 2
+     "outcome": 1
     },
     {
      "t": "truefalse",
-     "p": "Copper sulphate crystals are blue because water is among the neighbours packed around each copper ion.",
+     "p": "Copper sulphate crystals are blue because water is among the neighbours packed around each copper atom.",
      "a": true,
      "why": "A laboratory can drive the water off, and then the same copper is a white powder.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -1742,17 +1860,20 @@
      "opts": [
       "Iron",
       "Copper",
+      "Calcium",
       "Magnesium"
      ],
-     "a": 2,
-     "why": "Iron is at the middle of haem instead, in the same kind of ring.",
-     "outcome": 3
+     "a": 3,
+     "why": "Iron is at the middle of haem instead, in the same kind of flat ring.",
+     "outcome": 4
     },
     {
-     "t": "count",
-     "p": "Suppose a stone holds chromium in one aluminium place in every hundred. How many chromium atoms sit in four hundred places?",
-     "a": "4",
-     "why": "One in every hundred means four in four hundred.",
+     "t": "fill",
+     "p": "A substance made of only one kind of atom is called an ____.",
+     "a": [
+      "element"
+     ],
+     "why": "Copper, iron, gold, oxygen and carbon are elements. A compound joins atoms of different elements.",
      "outcome": 0
     },
     {
@@ -1761,23 +1882,25 @@
      "opts": [
       "She uses copper instead of iron",
       "Her blood is cold",
-      "The sea stains it"
+      "The sea stains it",
+      "She has no blood vessels"
      ],
      "a": 0,
-     "why": "Her substance is haemocyanin, which holds pairs of copper atoms.",
-     "outcome": 3
+     "why": "Her substance is haemocyanin, which holds pairs of copper atoms and holds oxygen between them.",
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "A molecule sized magnet only keeps its direction when it is",
+     "p": "A molecule-sized magnet keeps its direction only when it is",
      "opts": [
-      "very hot",
-      "in water",
-      "very cold"
+      "Very hot",
+      "In water",
+      "Very cold",
+      "Spinning fast"
      ],
      "a": 2,
-     "why": "The best of them lose it above about 80 kelvin.",
-     "outcome": 4
+     "why": "The best of them keep their direction below about 80 kelvin, which is close to 193 degrees below zero Celsius.",
+     "outcome": 6
     },
     {
      "t": "write",
@@ -1800,13 +1923,13 @@
        "magnesium"
       ],
       [
-       "blue green crust on a tap",
+       "blue-green crust on a tap",
        "copper"
       ]
      ],
      "a": "pairs as given",
      "why": "Three of the commonest colours around you, and three different metals.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "sort",
@@ -1835,38 +1958,40 @@
      ],
      "a": "Metal behind it: rust and a ruby. No metal: turmeric and beetroot.",
      "why": "Rust and ruby have metals. Turmeric and beetroot are coloured by carbon based substances.",
-     "outcome": 0
+     "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "You add iron water to strong tea and it goes almost black. What changed?",
+     "p": "A copper vessel left in a damp place grows a blue-green crust. What is the crust?",
      "opts": [
-      "The iron turned into another metal",
-      "What is holding the iron atoms",
-      "The tea got stronger"
+      "Paint that has flaked off",
+      "A new compound of copper with oxygen, water and carbon dioxide",
+      "Copper turned into a different metal",
+      "Salt left by the water"
      ],
      "a": 1,
-     "why": "Same iron, new neighbours, new colour. That is the lesson in one cup.",
-     "outcome": 1
+     "why": "Copper atoms joined with oxygen, water and a gas from the air. The crust is a new compound with its own colour, and the copper under it is unchanged.",
+     "outcome": 2
     },
     {
      "t": "draw",
      "p": "Draw the ring that chlorophyll and haem share, and put the right metal at the middle of each.",
-     "a": "Two rings built from four smaller rings, one with magnesium at the centre and one with iron.",
-     "why": "Drawing it is the quickest way to remember that the ring is shared.",
-     "outcome": 3
+     "a": "Two flat rings, each with four nitrogen atoms around a metal at the centre, one with magnesium at the middle and one with iron.",
+     "why": "Drawing it is the quickest way to remember that the plan is shared and the metal differs.",
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Which pair of stones is coloured by the same metal?",
+     "p": "A blue sapphire and a ruby are both corundum. What makes them different colours?",
      "opts": [
-      "Ruby and emerald",
-      "Ruby and sapphire",
-      "Emerald and beetroot"
+      "One is made of aluminium and the other of copper",
+      "The ruby is painted red",
+      "The sapphire is a different metal",
+      "Different atoms mixed in: iron and titanium, or chromium"
      ],
-     "a": 0,
-     "why": "Both hold chromium. The squeeze on it differs, so one is red and one is green.",
-     "outcome": 0
+     "a": 3,
+     "why": "Corundum is colourless when pure. A little chromium makes it red. A little iron and a little titanium make it blue.",
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -1883,7 +2008,7 @@
      "lines": 2,
      "a": "A ruby does not make any light. It takes much of the blue, green and yellow out of the light that falls on it and leaves the red.",
      "why": "Nothing is made. Something is removed.",
-     "outcome": 2
+     "outcome": 1
     }
    ]
   },
@@ -1899,39 +2024,41 @@
      "opts": [
       "The amount of chromium",
       "The age of the stone",
-      "How closely the oxygen atoms around the chromium are held"
+      "The size of the stone",
+      "How tightly the oxygen atoms around the chromium are held"
      ],
-     "a": 2,
+     "a": 3,
      "why": "Tighter oxygens in corundum, looser in beryl, so different colours are absorbed.",
-     "outcome": 0
-    },
-    {
-     "t": "fill",
-     "p": "Alfred Werner showed that a metal atom holds a fixed number of ____ in a definite shape.",
-     "a": [
-      "neighbours"
-     ],
-     "why": "Most often six, at the corners of two pyramids joined base to base.",
-     "outcome": 0
-    },
-    {
-     "t": "truefalse",
-     "p": "Taking the magnesium out of chlorophyll leaves the green unchanged.",
-     "a": false,
-     "why": "The green turns a dull olive brown, which is what a sour dressing does to spinach.",
      "outcome": 3
     },
     {
+     "t": "fill",
+     "p": "Alfred Werner proposed that a metal atom holds a fixed number of ____ in a fixed shape.",
+     "a": [
+      "neighbours"
+     ],
+     "why": "Most often six: four in a square, one above and one below.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Chlorophyll and haem both have a flat ring with one metal atom at the middle, held by four nitrogen neighbours.",
+     "a": true,
+     "why": "The plan is the same. The metal is magnesium in chlorophyll and iron in haem.",
+     "outcome": 4
+    },
+    {
      "t": "mcq",
-     "p": "Why did Jorgensen's chain idea fail?",
+     "p": "Two cobalt compounds had the same atoms, one green and one purple. What did Werner propose?",
      "opts": [
-      "It gave no reason for two colours from one formula",
-      "It was never tested",
-      "It needed six neighbours"
+      "Six neighbours can sit in two different arrangements",
+      "The two were the same compound",
+      "Purple cobalt holds more atoms",
+      "Colour has nothing to do with neighbours"
      ],
      "a": 0,
-     "why": "Werner's shape allows exactly two arrangements, which matched the two colours.",
-     "outcome": 0
+     "why": "Two chlorine neighbours can sit side by side or on opposite sides. Two arrangements give two colours.",
+     "outcome": 2
     },
     {
      "t": "order",
@@ -1943,46 +2070,54 @@
       "compare each washed square with its partner in daylight"
      ],
      "why": "The metal goes on the cloth before the dye, and the comparison comes last.",
-     "outcome": 1
+     "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "In the three dish study, which dish is the fair comparison for the vinegar and salt dish?",
+     "p": "In the three-dish study, which dish is the fair comparison for the vinegar and salt dish?",
      "opts": [
       "The dry dish",
+      "The dish with no copper",
       "The plain water dish",
       "No comparison is needed"
      ],
-     "a": 1,
+     "a": 2,
      "why": "It is wet in the same way, without the vinegar and salt.",
-     "outcome": 1
-    },
-    {
-     "t": "write",
-     "p": "The field model is called a model, not a law. Give one thing it gets right and one thing it misses.",
-     "lines": 2,
-     "a": "It gets the ruby and emerald pair right from the measured distances. It misses colours that come from an electron jumping between two metal atoms.",
-     "why": "Knowing what a model misses is as useful as knowing what it explains.",
      "outcome": 2
     },
     {
-     "t": "count",
-     "p": "Your ink recipe uses 5 drops of iron water for 50 millilitres of tea. How many drops for 200 millilitres?",
-     "a": "20",
-     "why": "200 is four times 50, so multiply the drops by four.",
+     "t": "write",
+     "p": "The shelf picture of colour is called a model. Give one thing it explains and one thing it misses.",
+     "lines": 3,
+     "a": "It explains why ruby and emerald differ: closer neighbours push the shelves further apart. It misses colours made when an electron hops between two metal atoms, such as Prussian blue.",
+     "why": "Knowing what a model misses is as useful as knowing what it explains.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A white cloth and a black cloth lie in the sun. Which statement is right?",
+     "opts": [
+      "The white cloth absorbs more light",
+      "Black absorbs more light, and white sends back more",
+      "Neither absorbs any light",
+      "Both absorb the same"
+     ],
+     "a": 1,
+     "why": "A black thing absorbs nearly every colour, and a white thing absorbs almost none. A coloured thing sits between.",
      "outcome": 1
     },
     {
      "t": "mcq",
      "p": "Which of these is coloured without any metal at all?",
      "opts": [
-      "Indigo on jeans",
       "Rust on a gate",
-      "A blue sapphire"
+      "A blue sapphire",
+      "A ruby",
+      "Indigo on jeans"
      ],
-     "a": 0,
-     "why": "Indigo is a carbon based dye. No metal sits at the middle of it.",
-     "outcome": 0
+     "a": 3,
+     "why": "Indigo is a dye built mostly of carbon. No metal sits at the middle of it.",
+     "outcome": 7
     },
     {
      "t": "match",
@@ -2003,7 +2138,7 @@
      ],
      "a": "pairs as given",
      "why": "Iron, copper and magnesium, all in rings or pairs held by something bigger.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2021,7 +2156,7 @@
      "ask": "Whose answer would leave a child less likely to be wrong later?",
      "a": "The second chemist's answer leaves a child less likely to be wrong later, because the exceptions come with the rule.",
      "why": "The second view asks for more work and leaves fewer wrong ideas behind.",
-     "outcome": 2
+     "outcome": 7
     },
     {
      "t": "sort",
@@ -2050,32 +2185,33 @@
      ],
      "a": "The metal's neighbours: blue copper sulphate and a ruby. An electron jumping between two metal atoms: Prussian blue and a blue sapphire.",
      "why": "The first two work by the squeeze. The last two involve a jump between metal atoms.",
-     "outcome": 2
+     "outcome": 7
     },
     {
      "t": "truefalse",
      "p": "A magnet made of one molecule would store data more tightly than a disk does.",
      "a": true,
      "why": "That is the attraction of it. The cold is what stops it being used.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw Werner's arrangement: one metal atom with six neighbours around it.",
      "a": "A central sphere with four neighbours in a square around it and one above and one below.",
      "why": "This shape is behind the chromium in a ruby, the copper in solution and the cobalt compounds.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "mcq",
-     "p": "Which Indian dyeing result shows the mordant deciding the colour?",
+     "p": "A dyer wants cloth dyed in kadukai to come out grey to black. Which mordant should she use?",
      "opts": [
-      "Kadukai gives yellow always",
-      "Iron water alone dyes cloth black",
-      "Kadukai with alum gives yellow and with iron gives black"
+      "Iron water",
+      "Plain water",
+      "Salt water",
+      "Alum water"
      ],
-     "a": 2,
-     "why": "One dye pot, two mordants, two colours. That is the story in this lesson.",
+     "a": 0,
+     "why": "Kadukai with iron gives grey to black, and with alum it gives yellow.",
      "outcome": 5
     }
    ]
@@ -2092,31 +2228,33 @@
      "opts": [
       "Chromium gives red in ruby and green in emerald",
       "Colours are hard to see",
-      "All stones hold iron"
+      "All stones hold iron",
+      "Red stones hold only copper"
      ],
      "a": 0,
-     "why": "One counter example settles it. A colour is a question, not an answer.",
-     "outcome": 0
+     "why": "One counter-example settles it. Same metal, two colours.",
+     "outcome": 3
     },
     {
      "t": "write",
      "p": "Explain in three sentences why a ruby is red, using the words absorb, chromium and neighbours.",
      "lines": 2,
-     "a": "A ruby holds chromium among six oxygen neighbours. Those neighbours are held closely, which makes the chromium absorb green light. The light left over for your eye is red.",
+     "a": "A ruby holds chromium among six oxygen neighbours. Those neighbours are held closely, which makes the chromium absorb violet and yellow-green light. The light left over for your eye is mostly red.",
      "why": "If you can write these three sentences you have the heart of the lesson.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
-     "p": "In the three dish study, the dry dish barely changed in three days. What does that show?",
+     "p": "In the three-dish study, the dry dish barely changed in three days. What does that show?",
      "opts": [
       "Copper cannot change colour",
+      "The dish was wrong",
       "Air alone works very slowly without water",
-      "The dish was wrong"
+      "Dry copper never changes"
      ],
-     "a": 1,
-     "why": "Water and salt speed the work up. The dry dish is the slow comparison.",
-     "outcome": 1
+     "a": 2,
+     "why": "Water and salt speed the change up. The dry dish is the slow comparison.",
+     "outcome": 2
     },
     {
      "t": "perspective",
@@ -2134,35 +2272,36 @@
      "ask": "Which view takes more account of what we do not yet know?",
      "a": "The first view takes more account of what we do not yet know, because it values what is learnt on the way.",
      "why": "The first view values what is learnt along the way, even if nothing is built soon.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "count",
      "p": "A single molecule magnet holds twelve manganese atoms. How many manganese atoms in three hundred such molecules?",
      "a": "3600",
      "why": "Multiply twelve by three hundred.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "Why does your iron ink turn browner over many years?",
+     "p": "Lemon juice is added to the tea before the iron water, and the black is weaker. Why?",
      "opts": [
-      "The paper absorbs the ink",
-      "Tannins fade in the dark",
-      "The iron slowly changes form on the paper"
+      "Lemon turns iron into another metal",
+      "The acid makes it harder for the tannins to hold the iron",
+      "Lemon makes the tea stronger",
+      "Lemon is a dye"
      ],
-     "a": 2,
-     "why": "Old letters show this. The iron does not stay in one form forever.",
+     "a": 1,
+     "why": "Without a good grip from the tannins, the iron keeps its pale colour.",
      "outcome": 2
     },
     {
      "t": "fill",
-     "p": "Vitamin B12 is built on a close cousin of the chlorophyll ring, with ____ at its middle.",
+     "p": "An octopus has blue blood because her haemocyanin holds ____ atoms in pairs.",
      "a": [
-      "cobalt"
+      "copper"
      ],
-     "why": "A fourth metal, doing a fourth job, in the same family of rings.",
-     "outcome": 3
+     "why": "One oxygen molecule is held between the two copper atoms of each pair.",
+     "outcome": 4
     },
     {
      "t": "write",
@@ -2170,31 +2309,45 @@
      "lines": 2,
      "a": "Human blood holds iron and is red everywhere in the body, and dark red when it has given up its oxygen. An octopus really does have blue blood, because it carries oxygen on copper instead.",
      "why": "The claim is wrong about people and right about a different animal.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Which change would turn blue copper sulphate white?",
+     "p": "Which change would turn blue copper sulphate white, in a laboratory?",
      "opts": [
       "Adding more water",
-      "Driving off the water around each copper ion",
-      "Cooling it"
+      "Cooling it",
+      "Shining light on it",
+      "Driving off the water around each copper atom"
      ],
-     "a": 1,
-     "why": "In a laboratory, heating does it, and the last water only leaves near 200 degrees Celsius.",
-     "outcome": 1
+     "a": 3,
+     "why": "The blue needs water. Drive the water off, and a white powder is left.",
+     "outcome": 3
     },
     {
-     "t": "order",
-     "p": "Put the steps of the ink study in the order you did them.",
-     "a": [
-      "pour equal cold tea into four cups",
-      "add lemon to cup three and alum to cup four",
-      "add iron water to cups two, three and four",
-      "order the cups from palest to darkest"
+     "t": "match",
+     "p": "Match each craft to the place that is known for it.",
+     "pairs": [
+      [
+       "Aranmula kannadi, a metal mirror",
+       "Kerala"
+      ],
+      [
+       "Bidri ware, silver on a black zinc alloy",
+       "Bidar in Karnataka"
+      ],
+      [
+       "Zinc made by distillation in clay pots",
+       "Zawar near Udaipur in Rajasthan"
+      ],
+      [
+       "Cast bronze images by the wax and clay method",
+       "Swamimalai in Tamil Nadu"
+      ]
      ],
-     "why": "Setting up the differences before adding the iron is what makes it a fair test.",
-     "outcome": 1
+     "a": "as given",
+     "why": "Each craft belongs to families of skilled metalworkers who deserve the credit.",
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -2223,31 +2376,31 @@
      ],
      "a": "Agreed: chromium in ruby and emerald, and magnesium in chlorophyll. Still argued about: designing a colour with certainty, and data in one molecule magnets.",
      "why": "Two settled facts and two live arguments.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "draw",
      "p": "Draw your three dishes on day 1 and on day 3, with their labels.",
      "a": "Six small drawings in two rows of three, with the vinegar and salt piece blue green by day 3.",
      "why": "A before and after drawing is a result, not a decoration.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "label",
      "p": "Label this drawing of a copper ion in solution.",
      "labels": [
-      "copper ion",
+      "copper atom",
       "water neighbour",
       "the gap where a neighbour could be swapped"
      ],
      "art": "A central sphere ringed by six small bent shapes, one of them drawn faintly.",
      "a": [
-      "copper ion: the metal atom at the centre, carrying a charge",
-      "water neighbour: one of the six water pieces holding on around it",
+      "copper atom: the metal atom at the centre",
+      "water neighbour: one of the water pieces holding on around it",
       "the gap where a neighbour could be swapped: the faint shape, where another piece can take a water's place"
      ],
      "why": "Swapping those neighbours is how chemists change the colour on purpose.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "truefalse",
@@ -2258,15 +2411,16 @@
     },
     {
      "t": "mcq",
-     "p": "What is the most useful question to ask about any strong colour?",
+     "p": "What is the most useful question to ask about a strong colour?",
      "opts": [
-      "Which metal, and what is holding it?",
+      "Is a metal behind it, and what is packed around the metal?",
       "Is it bright or dull?",
-      "Is it natural or artificial?"
+      "Is it natural or made in a factory?",
+      "Is it warm or cool?"
      ],
      "a": 0,
-     "why": "That question is the whole lesson, and it works on stones, blood and cloth.",
-     "outcome": 2
+     "why": "The question works on stones, blood and cloth, and it also lets you see when no metal is behind the colour.",
+     "outcome": 7
     }
    ]
   }
@@ -2274,154 +2428,167 @@
  "quiz": [
   {
    "t": "mcq",
+   "p": "An iron nail left in the rain slowly turns orange-brown and crumbly. What has happened?",
+   "opts": [
+    "The iron has turned into a different metal",
+    "Iron atoms have joined with oxygen to make a new compound",
+    "Orange paint has soaked into the nail",
+    "The nail has turned back into plain iron ore"
+   ],
+   "a": 1,
+   "why": "Iron atoms join with oxygen and water from the air. The compound they make is rust, which looks nothing like grey iron.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Table salt is made of sodium, a soft silvery metal, and chlorine, a green gas. What does this show?",
+   "opts": [
+    "Sodium keeps its silver colour inside salt",
+    "Salt is a mixture you can pick apart with your fingers",
+    "Chlorine is a metal",
+    "A compound can look nothing like the atoms in it"
+   ],
+   "a": 3,
+   "why": "Salt is a new substance. It is neither soft, silvery nor green, so a metal atom inside a compound does not show the colour of the metal.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A hibiscus looks red in sunlight. What best explains why?",
+   "opts": [
+    "It absorbs most of the green and blue light and sends back the red",
+    "It makes red light inside itself",
+    "It adds red to the white light",
+    "It soaks up the red light and sends back the rest"
+   ],
+   "a": 0,
+   "why": "A coloured thing does not add colour to light. It removes some colours, and your eye receives what remains.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A patch of cloth absorbs nearly all the light that falls on it. What colour does it look?",
+   "opts": [
+    "White",
+    "Bright yellow",
+    "Black",
+    "Clear"
+   ],
+   "a": 2,
+   "why": "Almost nothing is sent back to your eye, so the cloth looks black. A white cloth absorbs almost nothing.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Iron water is pale orange on its own. In cold tea it turns almost black. What changed?",
+   "opts": [
+    "The iron turned into another metal",
+    "What is packed around the iron atoms",
+    "The tea became stronger",
+    "The stirring made it dark"
+   ],
+   "a": 1,
+   "why": "Substances from the tea, called tannins, took the place of water around each iron atom. Same iron, new neighbours, new colour.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Copper rests on tissue with vinegar and salt, on tissue with plain water, and on dry tissue. Which has most crust after three days?",
+   "opts": [
+    "The copper on plain water",
+    "The dry copper",
+    "All three the same",
+    "The copper on vinegar and salt"
+   ],
+   "a": 3,
+   "why": "Vinegar and salt help the copper atoms find new neighbours fastest. The dry copper changes least.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
    "p": "A ruby and an emerald are coloured by the same metal. Which one?",
    "opts": [
-    "Iron",
     "Chromium",
-    "Copper"
-   ],
-   "a": 1,
-   "why": "A small share of the aluminium places in each stone holds chromium.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "What is at the middle of the colour in a ruby, in blood and in a leaf?",
-   "opts": [
-    "A lump of metal",
-    "A gas",
-    "A single metal atom held by something bigger"
-   ],
-   "a": 2,
-   "why": "Spread thin and held in place, not in lumps.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "In the ink study, what made the tea go almost black?",
-   "opts": [
-    "Iron atoms held by the tannins",
-    "More tea leaves",
-    "The stirring"
-   ],
-   "a": 0,
-   "why": "Iron water on its own is pale orange.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "In the three dish study, which piece of copper changed most?",
-   "opts": [
-    "The one on plain water",
-    "The dry one",
-    "The one on vinegar and salt"
-   ],
-   "a": 2,
-   "why": "New neighbours arrive fastest when there is water and salt.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "Why does a leaf look green?",
-   "opts": [
-    "It makes green light",
-    "It absorbs red and blue light and leaves the green",
-    "It is painted"
-   ],
-   "a": 1,
-   "why": "Nothing makes the colour. The rest of the light is removed.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A thing that absorbs almost every colour looks",
-   "opts": [
-    "black",
-    "white",
-    "blue"
-   ],
-   "a": 0,
-   "why": "Nothing much is left for your eye.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "Which metal does haemoglobin use to carry oxygen?",
-   "opts": [
+    "Iron",
     "Copper",
-    "Magnesium",
-    "Iron"
+    "Magnesium"
    ],
-   "a": 2,
-   "why": "It sits at the middle of a ring built from four smaller rings.",
+   "a": 0,
+   "why": "Both crystals are colourless when pure. A few aluminium atoms are replaced by chromium atoms. The oxygen neighbours sit closer in ruby and further away in emerald.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "An octopus's blood turns blue because she uses",
+   "p": "Which pair of metals is matched correctly with its job?",
    "opts": [
-    "copper",
-    "iron",
-    "cobalt"
-   ],
-   "a": 0,
-   "why": "Her substance is haemocyanin, with pairs of copper atoms.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "A single molecule magnet loses its direction when it is",
-   "opts": [
-    "cooled",
-    "warmed",
-    "shaken"
-   ],
-   "a": 1,
-   "why": "The first needed to be colder than about four kelvin, and the best now work below about 80 kelvin.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "How many manganese atoms are in the molecule that first showed this effect?",
-   "opts": [
-    "Two",
-    "A hundred",
-    "Twelve"
+    "Copper in haemoglobin, and iron in haemocyanin",
+    "Magnesium in haemoglobin, and iron in chlorophyll",
+    "Iron in haemoglobin, and magnesium in chlorophyll",
+    "Iron in haemocyanin, and copper in chlorophyll"
    ],
    "a": 2,
-   "why": "A cube of four ringed by eight others.",
+   "why": "Haemoglobin and chlorophyll share a ring with one metal at the middle, iron in haem and magnesium in chlorophyll. Haemocyanin uses pairs of copper atoms.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "What is a mordant?",
+   "p": "Two dyers soak cloth, one in alum and one in iron water, then use the same kadukai bath. What do they find?",
    "opts": [
-    "A kind of cloth",
-    "A metal salt that fixes a dye and changes its colour",
-    "A strong dye"
+    "Both come out the same colour",
+    "The two cloths come out different colours",
+    "Neither cloth takes any dye",
+    "Only the alum cloth takes dye"
    ],
    "a": 1,
-   "why": "Alum and iron are the two used most in India.",
+   "why": "The metal atom grips the dye molecule, so the colour depends on the metal. Alum gives yellow, and iron gives grey to black.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Kadukai with alum gives yellow and kadukai with iron gives black. What does that show?",
+   "p": "What do the artisans of Bidar rub on the zinc alloy to turn it a deep, soft black?",
    "opts": [
-    "The mordant decides the colour",
-    "The dye was weak",
-    "Iron is black"
+    "Ash from a furnace",
+    "A paste of soot from a lamp",
+    "Black paint",
+    "A paste made with soil from the old walls of Bidar fort"
+   ],
+   "a": 3,
+   "why": "The soil gives the alloy new neighbours, and the surface turns black. The silver set into the cuts does not change.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A magnet made of one molecule keeps its direction only when it is",
+   "opts": [
+    "Very cold, far below the freezing point of water",
+    "Very hot",
+    "Shaken hard",
+    "Wet"
    ],
    "a": 0,
-   "why": "One pot, two mordants, two colours.",
-   "outcome": 5
+   "why": "The first needed about 269 degrees below zero Celsius, and the best now work up to close to 193 below zero. Warmer than that, the direction is lost.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these colours has no metal behind it?",
+   "opts": [
+    "The orange-brown of rust",
+    "The red of a ruby",
+    "The yellow of turmeric",
+    "The blue of a sapphire"
+   ],
+   "a": 2,
+   "why": "Turmeric, beetroot and indigo get their colour from large molecules built mostly of carbon. Rust, ruby and sapphire all owe their colour to metal atoms.",
+   "outcome": 7
   }
  ],
  "applications": [
   "Dyers in Andhra Pradesh and Gujarat choose alum or iron to get three colours from one dye pot. That is the oldest working use of this chemistry.",
   "Gem laboratories measure which colours a stone absorbs, to tell a natural stone from one grown in a factory.",
   "Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently.",
-  "Paint makers test new pigments in trays of real samples, because a strong colour that fades in sunlight is no use on a wall."
+  "Paint makers test new pigments in trays of real samples, because a strong colour that fades in sunlight is no use on a wall.",
+  "Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint."
  ],
  "spotted": [
   {
@@ -2429,12 +2596,14 @@
    "art": "An old brass tap with a blue green patch around its base."
   },
   {
-   "text": "Look at a bunch of greens that has been sitting in a sour dressing. The bright green has gone a drab olive, because the acid has pushed the magnesium out of the chlorophyll.",
-   "art": "A bowl of dressed greens with the leaves looking dull and olive."
+   "text": "Look at a brass lamp, bell or kitchen vessel at home or in a temple. Notice its yellow colour. Copper is pink-brown and zinc is bluish-grey, and the alloy is neither."
   },
   {
    "text": "Look at a rusty gate, an old iron nail or the edge of an iron tava. The orange brown is iron joined to oxygen and water, a new colour from the same metal.",
    "art": "A rusty iron gate with orange brown flakes at its hinges."
+  },
+  {
+   "text": "On Deepavali night, watch the fireworks from a safe distance, with a grown-up beside you. Notice the red, green and blue stars. Each colour is a metal in the heat: strontium gives red, barium green and copper blue-green. Never go near them."
   }
  ],
  "open_questions": [
@@ -2462,7 +2631,9 @@
  "ask_kids": [
   "If the same metal can look red or green, what else that you call a thing's own quality might really be about its surroundings?",
   "Would you rather find out a new colour by accident or work it out on paper first? Say why.",
-  "Your blood and a leaf use the same ring with different metals. Does that make you and the plant relatives, or is one good design simply used twice?"
+  "Your blood and a leaf use the same ring with different metals. Does that make you and the plant relatives, or is one good design simply used twice?",
+  "An iron pillar in Delhi has stood in sun and monsoon for about 1,600 years with only a thin skin of rust. What would you want to find out about how it was made?",
+  "Brass is yellow, though copper is pink-brown and zinc is bluish-grey. What other mixtures change how a thing looks?"
  ],
  "jokes": [
   {
@@ -2683,16 +2854,16 @@
    "a": "The skin is doing that, not the blood. You will meet the blue blood claim properly in this lesson."
   },
   {
-   "q": "A ruby is red and an emerald is green. Guess whether they share a metal.",
-   "a": "They do. Both are coloured by chromium, which surprises almost everyone."
+   "q": "What do we call a substance made of only one kind of atom?",
+   "a": "An element. Copper, iron and oxygen are elements."
   },
   {
    "q": "What colour is rust, and what colour is the iron it came from?",
    "a": "Orange brown, from grey metal. Same iron, new neighbours."
   },
   {
-   "q": "Why do you think a leaf is green rather than black?",
-   "a": "It absorbs red and blue light well and leaves the green. A plant uses green light less well."
+   "q": "What is a patina?",
+   "a": "A thin coloured crust that forms on a metal where it meets air, water or salt."
   },
   {
    "q": "Have you seen a green patch on an old tap or lock at home?",

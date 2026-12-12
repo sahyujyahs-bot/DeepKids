@@ -94,7 +94,7 @@ What is repeating inside the atoms? The answer is in the electrons. The electron
 ### Reading the map: along a row, atoms shrink and change from metal to non-metal. Down a column, atoms grow · *defined*
 **Definition:** Moving right along a row, each atom has one more proton, which pulls the electrons in tighter, so atoms get smaller. Moving down a column, each atom has one more shell of electrons, so atoms get bigger.
 
-Now the table can be read like a map. Go along the second row, from lithium to neon. Lithium is a soft metal, and beryllium is a harder metal. Boron and carbon are hard solids that are not metals. Nitrogen, oxygen, fluorine and neon are gases. So a row runs from metal on the left to non-metal on the right. Each step right adds one proton, and the stronger pull draws the electrons in. A lithium atom is nearly three times as wide as a fluorine atom. Now go down group 1, from lithium to caesium. Each atom has one more shell than the atom above, so each is wider. The outer electron is farther from the centre and held less tightly. That is why potassium reacts harder than lithium.
+Now the table can be read like a map. Go along the second row, from lithium to neon. Lithium is a soft metal, and beryllium is a harder metal. Boron and carbon are hard solids that are not metals. Nitrogen, oxygen, fluorine and neon are gases. So a row runs from metal on the left to non-metal on the right. Each place to the right adds one proton, and the stronger pull draws the electrons in. A lithium atom is nearly three times as wide as a fluorine atom. Now go down group 1, from lithium to caesium. Each atom has one more shell than the atom above, so each is wider. The outer electron is farther from the centre and held less tightly. That is why potassium reacts harder than lithium.
 - e.g. Widths of atoms down group 1, measured as a radius in picometres. A picometre is a millionth of a millionth of a metre. Lithium 145, sodium 180, potassium 220, rubidium 235, caesium 260.
 - e.g. Radii across row 2, in picometres: lithium 145, beryllium 105, boron 85, carbon 70, nitrogen 65, oxygen 60, fluorine 50.
 - e.g. Metals fill the left and the middle of the table, and non-metals sit at the right. Along the stair-step line between them are in-between elements such as silicon, from which computer chips are made.
@@ -386,7 +386,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
   *Parent does:* Lay the 20 cards from hydrogen to calcium in one row, lightest first. Put a red dot on every card whose habit says it reacts hard with water. Put a green dot on every card whose habit says it attacks metals. Put a blue dot on every card whose habit says it does nothing.  
   *Parent says:* Lay the first 20 cards in a row by weight. Colour-dot three kinds of habit. Look at where each colour returns. What pattern do you see?  
   *Child mode:* Lay out 20 cards by weight. Put red, green and blue dots on three habits. What repeats?
-  - Ask: How many steps apart are the red dots? (good: Eight, from lithium to sodium and from sodium to potassium, until the swap near argon and potassium.)
+  - Ask: How many places apart are the red dots? (good: Eight, from lithium to sodium and from sodium to potassium, until the swap near argon and potassium.)
   - Note: Expect red dots on lithium, sodium and potassium, green dots on fluorine and chlorine, and blue dots on helium, neon and argon. By weight, potassium (39.1) comes before argon (39.9), so the pattern breaks near the end of the row. This is deliberate.
   - Think: What do you think the repeat of eight means?
 - **s3 (6 min)**  
@@ -567,7 +567,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
    **Answer:** 18. *Why:* 2 + 8 + 8 = 18. These are the elements from hydrogen to argon.
 11. (mcq) Why does potassium react harder than lithium?  
    Options: It has fewer electrons / Its atom is smaller / Its outer electron is farther out, held less tightly / Its outer electron is closer in  
-   **Answer:** Its outer electron is farther out, held less tightly. *Why:* Each step down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.
+   **Answer:** Its outer electron is farther out, held less tightly. *Why:* Each place down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.
 12. (truefalse) The table is ordered by the number of protons in each atom.  
    **Answer:** True. *Why:* True. The number of protons is the atomic number, and ordering by it removes every mix-up that weight caused.
 13. (mcq) Which row lengths does the table have, in order?  
@@ -732,7 +732,7 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
 - The neighbours of the empty box are silicon (weight 28.1, density 2.33), tin (118.7, 7.29), gallium (69.7, 5.91) and arsenic (74.9, 5.73). Find the average weight and density, and the difference of the weight guess from germanium's 72.6. **Weight about 72.9 and density about 5.3. The weight guess is 0.3 above the real 72.6.**. Weights: 28.1 + 118.7 + 69.7 + 74.9 = 291.4, and 291.4 ÷ 4 = 72.85, about 72.9. Densities: 2.33 + 7.29 + 5.91 + 5.73 = 21.26, and 21.26 ÷ 4 = 5.315, about 5.3. The difference is 72.9 − 72.6 = 0.3, which is about 0.4 percent. (queues `math.data.averages.L5`)
 - Row lengths are 2, 8, 8, 18, 18, 32 and 32. Halve each, write the halves as squares, and add the seven row lengths. **The halves are 1, 4, 4, 9, 9, 16 and 16, which are 1, 2, 2, 3, 3, 4 and 4 squared. The total is 118.**. 2 ÷ 2 = 1, 8 ÷ 2 = 4, 18 ÷ 2 = 9 and 32 ÷ 2 = 16. 2 + 8 + 8 + 18 + 18 + 32 + 32 = 118. (queues `math.algebra.formulas.L5`)
 - Chlorine has atoms of weight 35 and 37, and its table weight is 35.45. What share of the atoms must weigh 35? Give your answer as a percentage. **About 77.5 percent.**. Let x be the share of 35s. Then 35x + 37(1 − x) = 35.45. So 37 − 2x = 35.45, and x = 1.55 ÷ 2 = 0.775. That is 77.5 percent. The real share is about 76 percent, since the true masses are a little below 35 and 37. (queues `math.data.averages.L5`)
-- The melting points of the alkali metals are lithium 181 degrees, sodium 98, potassium 63, rubidium 39 and caesium 28.5. Find the fall at each step. Does the melting point fall by the same amount each step? **The falls are 83, 35, 24 and 10.5 degrees. No, they get smaller each step.**. 181 − 98 = 83. 98 − 63 = 35. 63 − 39 = 24. 39 − 28.5 = 10.5. The steps shrink, so the melting points level off. (queues `math.data.line-graphs.L5`)
+- The melting points of the alkali metals are lithium 181 degrees, sodium 98, potassium 63, rubidium 39 and caesium 28.5. Find the fall from each metal to the next. Is the fall the same each time? **The falls are 83, 35, 24 and 10.5 degrees. No, they get smaller each time.**. 181 − 98 = 83. 98 − 63 = 35. 63 − 39 = 24. 39 − 28.5 = 10.5. The falls shrink, so the melting points level off. (queues `math.data.line-graphs.L5`)
 
 ## Song
 Atoms Change Partners (sci.chemistry.L5): Topic-level song

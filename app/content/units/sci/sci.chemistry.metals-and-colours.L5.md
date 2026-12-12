@@ -1,220 +1,318 @@
 # Metals, colours and special compounds: the atom in the middle
 `sci.chemistry.metals-and-colours.L5`
 
-**Summary.** A ruby is red and an emerald is green, and a few chromium atoms colour both of them. Copper sulphate is blue when water is packed around the copper and white without it. Many strong colours come from one metal atom and from whatever is packed around it. Change the neighbours and the colour changes. You will make ink from iron, grow a crust on copper, dye cloth with three metals and meet a magnet the size of one molecule.
+**Summary.** A ruby is red and an emerald is green, yet the same metal, chromium, colours both, so how can one metal give two colours? Many strong colours come from single metal atoms and from whatever is packed around each one. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.
 
-**Intro.** *A ruby and an emerald are coloured by the same metal. One comes out red and the other green. What else is different?* Many of the strong colours you have seen in a stone, a dye or a living body have a metal atom at the middle of them. Iron sits at the centre of the substance that makes blood red. Magnesium sits at the centre of the green in a leaf. Copper joins with air and water to make a crust on an old vessel, blue green. The strange part is that the metal alone is not enough. What sits around the metal matters just as much. A chromium atom held fairly tightly in corundum gives red. The same chromium, held a little more loosely in beryl, gives green. Not every colour has a metal in it, and you will meet three that do not. By the end you will be able to look at a colour and ask a useful question: is there a metal, and what is holding it?
+**Intro.** *A ruby and an emerald are coloured by the same metal. One is red and the other is green. If the metal is the same, what is different?* Copper wire is pink-brown, and the crust on an old copper vessel is blue-green. An iron nail is grey, rust is orange, and iron mixed with tea is black. So a metal does not have one colour that it carries everywhere. Today you will find out what a metal atom is and how a thing gets a colour. Then you will follow one idea through stones, blood, leaves, dyed cloth and old Indian metalwork. The colour depends on the metal and on what is holding the metal.
 
 ## Learning outcomes
-0. I can explain that many strong colours come from one metal atom held inside a larger structure, and that some colours have no metal in them.
-1. I can show with my own results that the same metal gives a different colour when its neighbours change.
-2. I can explain that a coloured thing takes some colours out of the light and sends the rest to my eye.
-3. I can compare the iron in haemoglobin, the magnesium in chlorophyll and the copper in haemocyanin.
-4. I can say what a molecule sized magnet is and why it has not replaced the magnets in a computer.
-5. I can name three ways people in India use a metal to fix or change a colour.
+0. You will be able to say what an atom, a metal and a compound are. You will also say why a compound can look nothing like the metal inside it.
+1. You will be able to explain that a coloured thing takes some colours out of white light and sends the rest to your eye.
+2. You will be able to show with your own results that the same metal gives a different colour when its neighbours change.
+3. You will be able to explain in simple, true words why a ruby is red and an emerald is green. You will also explain why copper sulphate is blue only with water.
+4. You will be able to compare the iron in haemoglobin, the magnesium in chlorophyll and the copper in haemocyanin.
+5. You will be able to name four ways that makers in India use metals for colour and shine, and credit the communities who do the work.
+6. You will find out what a molecule-sized magnet is, and why it has not yet replaced the magnets in a computer.
+7. You will find out which colours have no metal in them, and where chemists still cannot predict a colour.
 
 ## Terms
-- **Atom**: The smallest piece of an element that is still that element. *e.g.* One ruby holds billions of aluminium atoms and a few chromium atoms mixed among them.
-- **Ion**: An atom that has lost or gained electrons, so it carries a charge. *e.g.* The blue in copper sulphate solution comes from copper ions, not from copper metal.
-- **Electron**: A tiny particle that moves around the outside of an atom. *e.g.* Light is absorbed when an electron on a metal atom is lifted to a higher step.
-- **Compound**: Two or more kinds of atom joined in a fixed arrangement. *e.g.* Copper sulphate is a compound of copper, sulphur, oxygen and water.
-- **Molecule**: A group of atoms joined together that can stand on its own. Water and sugar are both made of molecules. *e.g.* One chlorophyll molecule holds well over a hundred atoms around a single magnesium.
-- **Neighbours**: The atoms or groups packed around a metal atom and joined to it. *e.g.* In copper sulphate solution, six water molecules are the neighbours of each copper ion.
-- **Absorb**: To take light in and not let it pass or bounce back. *e.g.* A ruby absorbs much of the blue, green and yellow light, so the light that reaches you is red.
-- **Pigment**: A coloured substance that gives its colour to whatever holds it. *e.g.* The green pigment in a leaf is chlorophyll.
-- **Dye**: A colour that soaks into cloth or paper and stays there. *e.g.* Myrobalan nuts give a dye that turns black when iron is added.
-- **Mordant**: A metal salt used to lock a dye into cloth and change its colour. *e.g.* Alum and iron are two of the mordants used in Indian dyeing.
-- **Crystal**: A solid whose atoms sit in a repeating pattern. *e.g.* Corundum is a crystal of aluminium and oxygen, and a ruby is corundum with chromium in it.
-- **Chromium**: A hard metal whose atoms colour both ruby and emerald. *e.g.* In a ruby, a small share of the places in the crystal, often around one in a hundred, hold chromium instead of aluminium.
-- **Haemoglobin**: The substance in blood that carries oxygen, with iron at its middle. *e.g.* Haemoglobin is what makes your blood red.
-- **Chlorophyll**: The green substance in a leaf that catches light, with magnesium at its middle. *e.g.* Chlorophyll and haemoglobin are built on the same kind of ring.
-- **Haemocyanin**: A substance some animals use instead of haemoglobin, with copper in it. *e.g.* An octopus has haemocyanin, so the blood turns blue when it carries oxygen.
-- **Magnet**: Something that pulls on iron and, if it can swing freely, points north and south. *e.g.* A single molecule can act as a magnet, but only when it is very cold.
-- **Alloy**: A mix of metals melted together, such as bronze (copper and tin) or brass (copper and zinc). *e.g.* Bidri ware is cast from an alloy that is mostly zinc with a little copper.
-- **Patina**: A thin coloured skin that forms on a metal where it meets air, water or salts. *e.g.* The green-brown surface on an old temple bronze is a patina.
+- **Atom**: The smallest piece of an element that is still that element, far too small to see. *e.g.* A dot of ink holds more atoms than there are people on Earth.
+- **Element**: A substance made of only one kind of atom. *e.g.* Copper, iron, gold, oxygen and carbon are elements.
+- **Metal**: An element that is shiny when clean, can be beaten into sheets or drawn into wires, and carries heat and electricity well. *e.g.* Copper and iron are metals, and most elements are metals.
+- **Compound**: A new substance made when atoms of different elements join. *e.g.* Rust is a compound of iron, oxygen and water.
+- **Molecule**: A small group of atoms joined together. *e.g.* A water molecule is two hydrogen atoms and one oxygen atom.
+- **Neighbours**: The atoms packed around a metal atom and joined to it. *e.g.* In copper sulphate crystals, water molecules are the neighbours of each copper atom.
+- **White light**: Light that holds every colour, from red to violet. *e.g.* Sunlight looks white, and a rainbow shows the colours inside it.
+- **Absorb**: To take light in so that it neither passes through nor bounces back. *e.g.* A leaf absorbs red and blue light and sends back green.
+- **Pigment**: A coloured powder used in paint, or a coloured substance in a living thing. *e.g.* The green pigment in a leaf is chlorophyll.
+- **Dye**: A colour that soaks into cloth and stays there. *e.g.* Kadukai nuts give a dye for cloth.
+- **Mordant**: A metal compound that fixes a dye in cloth and changes its colour. *e.g.* Alum and iron water are two mordants.
+- **Alum**: A compound of aluminium, sold in grocery shops as phitkari or padikaram. *e.g.* A dyer soaks cloth in alum water before the dye bath.
+- **Crystal**: A solid whose atoms sit in a repeating pattern. *e.g.* A ruby is a crystal with a few chromium atoms in it.
+- **Corundum**: A crystal of aluminium and oxygen that is colourless when pure. *e.g.* A ruby and a blue sapphire are both corundum.
+- **Beryl**: A crystal that is colourless when pure. *e.g.* An emerald is beryl with chromium in it.
+- **Chromium**: A hard metal whose atoms colour both ruby and emerald. *e.g.* In a ruby about one place in a hundred holds a chromium atom.
+- **Electron**: A tiny piece of matter on the outside of an atom, far smaller than the atom. *e.g.* Light is absorbed when an electron on a metal atom is lifted to a higher level.
+- **Energy level**: One of the steps, like a shelf, where an electron can sit. Each step has its own amount of energy. *e.g.* Absorbing light lifts an electron from a lower shelf to a higher one.
+- **Model**: A picture or a rule that predicts many results and leaves some things out. *e.g.* The shelf picture predicts most colours well, and it misses a few.
+- **Flame test**: A way a chemist finds out which metal is in a powder by the colour it gives to a flame, done only in a laboratory. *e.g.* Strontium gives a red flame and barium gives a green one.
+- **Chlorophyll**: The green substance in a leaf that catches sunlight, with magnesium at its middle. *e.g.* Chlorophyll helps a plant make sugar from sunlight.
+- **Haemoglobin**: The red substance in blood that carries oxygen, with iron at the middle of its coloured part. *e.g.* Haemoglobin carries oxygen from your lungs to every part of you.
+- **Haem**: The coloured part of haemoglobin, a flat ring with one iron atom at its middle. *e.g.* The iron in haem is held by four nitrogen neighbours.
+- **Haemocyanin**: A substance some animals use to carry oxygen, which holds copper atoms in pairs. *e.g.* An octopus has haemocyanin, so her blood is blue when it carries oxygen.
+- **Tannin**: A substance in tea and some nuts that gives a dry, mouth-puckering taste and takes iron into its grip. *e.g.* Tannins turn iron water in tea to a dark grey or black.
+- **Patina**: A thin coloured crust that forms on a metal where it meets air, water or salt. *e.g.* A blue-green crust grows on a copper vessel left in a damp place.
+- **Rust**: The orange-brown, flaky compound of iron, oxygen and water. *e.g.* An iron gate left unpainted slowly turns to rust.
+- **Alloy**: Two or more metals melted together. *e.g.* Brass is an alloy of copper and zinc.
+- **Brass**: A yellow alloy of copper and zinc. *e.g.* Brass looks yellow like gold, though copper is pink-brown and zinc is bluish-grey.
+- **Bronze**: An alloy of copper with a little tin, harder than either metal. *e.g.* The Swamimalai bronze images are cast from bronze.
+- **Ore**: A rock that holds a compound of a metal. *e.g.* Zinc is freed from its ore by distillation.
+- **Distillation**: Collecting a vapour by cooling it back into a liquid. *e.g.* At Zawar, zinc vapour was cooled to liquid metal in a chamber below a clay pot.
+- **Bidri ware**: Metalwork from Bidar in Karnataka, with silver set into a zinc alloy that is turned black with a paste. *e.g.* A Bidri vase has silver patterns on a deep, soft black.
+- **Unpaired electron**: An electron that sits alone, with no partner pointing the opposite way, so that its small magnetic pull is not cancelled. *e.g.* Iron, manganese and chromium atoms have unpaired electrons.
+- **Single-molecule magnet**: A magnet made of one molecule, which keeps its magnetic direction only when it is very cold. *e.g.* The first one held twelve manganese atoms and worked only below about minus 269 degrees Celsius.
+- **Kelvin**: A temperature scale that starts at the coldest possible temperature, about 273 degrees below zero Celsius. *e.g.* The best single-molecule magnets keep their direction below about 80 kelvin.
 
 ## Explanations
-### Many strong colours come from one metal atom held inside something bigger · *defined*
-**Definition:** Many coloured compounds are one metal atom, spread thinly inside a larger structure that holds it.
+### Everything is made of atoms, and metals are one big family of them · *defined*
+**Definition:** An atom is the smallest piece of a substance such as iron or copper. Elements are the simplest substances. Metals are the elements that are shiny, can be beaten into sheets and carry electricity.
 
-A ruby, red blood and a green leaf are not coloured by a lump of metal. In each one, single metal atoms sit spread out inside a much larger arrangement. The arrangement holds each metal atom in place and decides how it meets light. Take the metal out and the colour changes or goes. Not every colour works this way: turmeric, beetroot and indigo have no metal in them.
-- e.g. Pull the magnesium out of chlorophyll and the green turns a dull olive brown.
-- e.g. Pure corundum with no chromium in it is colourless, and is used for scratch resistant watch glass.
-- e.g. The clear part of blood, once the red cells are spun out, is a pale straw yellow.
-- **Chemists:** They call the metal atom the centre and the things around it the neighbours, and treat the two together as one unit.
-### Colour is what is left of the light after a thing has taken its share · *defined*
-**Definition:** A thing looks coloured because it absorbs part of the light and leaves the rest for your eye.
+Break a copper wire in half, and in half again. If you could go on, you would reach a piece that cannot be cut and still be copper. That piece is called an atom. Atoms are far too small to see. A dot of ink holds more atoms than there are people on Earth. A substance made of only one kind of atom is called an element. Copper is an element. So are iron, gold, oxygen and carbon. About 90 elements are found in nature, and most of them are metals. Metals are shiny when clean. They can be beaten into sheets and drawn into wires. They carry heat and electricity well. This lesson is about what metal atoms do to colour.
+- e.g. A steel tumbler is mostly iron atoms. A copper water pot is copper atoms. A gold bangle is mostly gold atoms.
+- e.g. The oxygen you breathe and the carbon in charcoal are elements that are not metals.
+- e.g. Magnesium, calcium and sodium are metals too, though you rarely see them as shiny lumps.
+### When atoms of different kinds join, they make a compound that can look nothing like the metal · *defined*
+**Definition:** A compound is a substance in which atoms of two or more elements are joined together. A compound has its own colour and its own behaviour, different from those of the elements in it.
 
-White light holds every colour. When light lands on a ruby, the stone takes in much of the violet, blue, green and yellow and lets the red part through. Your eye gets what is left over. That is why a thing looks the colour it does. A coloured stone mostly removes colours from the light and makes none of its own. (A ruby can also glow red a little, but that is a separate effect.)
-- e.g. Copper sulphate solution takes in red and yellow light, which is why what reaches you looks blue.
-- e.g. A leaf takes in mostly red and blue light and uses green less well, so green is what is sent back to your eye.
-- e.g. A black cloth takes in nearly every colour, which is also why it heats up fastest in the sun.
-- **Chemists:** They describe it as absorption, and they measure exactly which colours a substance removes.
-- **Painters:** They talk about which colour a paint throws back, which is the same fact seen from the other side.
-### The same metal atom gives different colours when its neighbours change · *defined*
-**Definition:** Changing the atoms packed around a metal changes which colours the compound absorbs.
+Atoms of different elements can join. The new substance is called a compound. A compound is not a mixture you can pick apart with your fingers. It is a new substance, with a new look. An iron nail is grey and hard. Leave it out in the rain, and iron atoms join with oxygen from the air. The compound they make is rust, which is orange-brown and crumbly. Copper is pink-brown. Joined with other atoms it can be blue, green or black. Table salt is a compound of sodium, a soft silvery metal, and chlorine, a green gas. Salt is neither soft, silvery nor green. So a metal atom inside a compound does not show the colour of the metal.
+- e.g. The red soil of the Deccan and of Kerala's laterite hills gets its colour from compounds of iron and oxygen.
+- e.g. Limestone and chalk are compounds of the metal calcium, and they are white.
+- e.g. The green stone malachite is a compound of copper. For thousands of years people have heated it to get copper metal.
+### A thing looks coloured because it takes some colours out of white light · *defined*
+**Definition:** White light is a mix of all the colours of the rainbow. A coloured substance absorbs, which means takes in, some of those colours. The colours that are left reach your eye.
 
-This is the main idea of the lesson. A copper ion with water packed around it is pale blue. The same copper ion with other neighbours can be green, deep blue or almost white. The metal has not changed at all. Only what is holding it has changed. The neighbours push on the metal's outer electrons, and that push sets which colours get absorbed.
-- e.g. Iron in water is a pale yellow, and the same iron in tea turns almost black.
-- e.g. Copper metal is pink brown, and copper in a blue green crust on an old vessel is not.
-- e.g. A chromium atom in corundum looks red, and in beryl the same atom looks green.
-- **Chemists:** They say the neighbours set the size of a gap that the metal's electrons must jump, and the gap decides the colour.
-- **Dyers:** They know it as a working rule, that the same dye pot gives different colours depending on which metal salt went in first.
-### Water among the neighbours of copper makes it blue, and taking the water away makes it white · *defined*
-**Definition:** The blue of copper sulphate comes from copper with water among its neighbours.
+Before asking about metals, ask what colour is. Sunlight looks white, and a rainbow shows that it holds every colour, from red to violet. When white light falls on a thing, the thing takes in some of those colours. Scientists say it absorbs them. The rest bounces off or passes through, and that is what your eye receives. A red hibiscus absorbs most of the green and blue light and sends back the red. A leaf absorbs red and blue and sends back green. A black umbrella absorbs nearly everything. White cloth absorbs almost nothing. So a coloured thing does not add colour to the light. It removes some colours, and you see what remains.
+- e.g. A red ruby in white light lets the red through. Under pure green light the same ruby looks nearly black.
+- e.g. A black shirt gets hotter in the sun than a white one, because the light it absorbs turns into heat.
+- e.g. Blue copper sulphate in water absorbs red and orange light. What passes through looks blue.
+- **Isaac Newton in England, in experiments of the 1660s CE:** He split sunlight with a glass prism and joined the colours back into white. He concluded that the colours are already in white light, and that things look coloured by sending back some colours more than others.
+- **Painters and dyers in every country:** They speak of the colour a paint or a dye gives. That is the same fact seen from the other side: the colour a paint gives is the part of the light it does not absorb.
+### Many strong colours come from single metal atoms spread thinly inside something bigger · *defined*
+**Definition:** In a ruby, in red blood and in a green leaf, the colour depends on single metal atoms. Each one sits apart from the others, held inside a much larger structure. Some colours have no metal in them at all.
 
-Blue copper sulphate crystals are not dry inside. Each copper ion in them has water molecules packed around it, locked into the crystal. In a laboratory, heating drives that water off as steam and leaves a white powder. A drop of water on the white powder brings the blue straight back. This is shown on paper only: copper sulphate is poisonous and is never for home.
-- e.g. Chemists use this change as a test for water: white copper sulphate powder turns blue when water touches it.
-- e.g. In a laboratory the crystals lose two of their five water molecules at about 63 degrees Celsius.
-- e.g. The last water molecule only leaves near 200 degrees Celsius.
-- **Chemists:** They write the blue solid as copper sulphate with five waters, and the white one as copper sulphate with none.
-### Ruby and emerald hold the same chromium, and the squeeze on it decides red or green · *defined*
-**Definition:** The same chromium gives red in corundum and green in beryl, because the oxygens around it sit at slightly different distances.
+Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, about one place in a hundred holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.
+- e.g. Clear, colourless corundum, the same crystal as ruby with no chromium, is used for the scratch-proof glass of some watches.
+- e.g. When the red cells are taken out of blood, the liquid left behind is pale yellow.
+- e.g. Kumkum is traditionally made from turmeric and slaked lime. Its red comes from the turmeric molecule changing, with no metal atom at the centre.
+### The same metal gives different colours when its neighbours change · *defined*
+**Definition:** The atoms and molecules packed closely around a metal atom are its neighbours. Changing the neighbours changes which colours of light the metal atom absorbs.
 
-A ruby is corundum, which is aluminium and oxygen. An emerald is beryl, a crystal of beryllium, aluminium, silicon and oxygen. Neither stone is pure. A small share of the places, an impurity, holds a chromium atom instead. About one in a hundred is the figure often given for a ruby. Emeralds can hold vanadium too. In both stones the chromium sits among six oxygen atoms. In corundum the oxygens sit a little closer, so the squeeze is a little tighter. The stone mainly absorbs violet, blue and yellow green, and leaves red. In beryl the squeeze is a little weaker, so more red and yellow is absorbed and green gets through.
-- e.g. With no chromium, corundum is clear and beryl is a pale stone with little colour.
-- e.g. Iron and titanium in the same corundum give a blue sapphire instead of a red ruby.
-- e.g. A ruby looks slightly different under a tube light and under the sun, because the two lights hold different amounts of red.
-- **Gemmologists:** They test a stone's colour under more than one light, because the colour depends on what the light holds.
-- **Chemists:** They measure the distance from the chromium to each oxygen, and the tighter squeeze goes with the red stone.
-### Six neighbours around one metal: the picture Alfred Werner drew · *defined*
-**Definition:** A metal atom in a compound holds a fixed number of neighbours in a definite arrangement in space.
+Here is the main idea of the lesson. A metal atom inside a compound always has other atoms packed around it. Call them its neighbours. The colour depends on the metal and on its neighbours together. Take copper. With water molecules around each copper atom, the compound is sky blue. With a mix of water and air around the copper, a blue-green crust forms. With chlorine atoms around it in strong salt water, it is green. The copper has not changed. Only the neighbours have. Iron does the same. Iron in vinegar water is pale orange. Add cold tea, and it turns black at once, because substances from the tea have taken the place of water around each iron atom.
+- e.g. In your ink test, pale orange iron water and brown tea should make a black liquid darker than either.
+- e.g. A copper vessel is pink-brown where it is polished and blue-green where a crust has grown.
+- e.g. Chromium in a ruby looks red. Chromium in an emerald looks green.
+- **Chemists, since the work of Alfred Werner in the 1890s CE:** They treat a metal atom and its close neighbours as one unit, and study how the colour shifts when one neighbour is swapped for another.
+- **Dyers of Andhra Pradesh, Tamil Nadu, Gujarat and Rajasthan:** They have long worked by the rule that one dye bath gives different colours depending on which metal salt the cloth met first. They found the rule by trial over many generations.
+### Copper sulphate is blue only while water is packed around the copper · *defined*
+**Definition:** Blue copper sulphate crystals hold five water molecules for every copper atom. With the water driven off, the same compound is a white powder. Adding water brings the blue back.
 
-In the early 1890s nobody knew how the neighbours were arranged. Alfred Werner in Zurich found the answer. A metal atom holds a set number of neighbours in a definite shape. Most often it holds six of them. Four sit in a square around the metal, with one above and one below. Werner also split apart two things that had been muddled. One is how much charge the metal carries. The other is how many neighbours it holds.
-- e.g. Two compounds with the same formula, one green and one purple, differ only in where two of the six neighbours sit.
-- e.g. Werner later made a compound with no carbon in it that came in left handed and right handed forms, which only a definite shape allows.
-- e.g. He was given the Nobel Prize in chemistry in 1913 for this picture.
-- **Alfred Werner:** He argued that the arrangement in space is real and can be worked out from which compounds exist.
-- **Sophus Jorgensen:** In Copenhagen he held that the neighbours hang off the metal in chains. He gave that idea up when the two cobalt compounds of one formula proved too much for it.
-### Chlorophyll holds magnesium and haem holds iron, in the same kind of ring · *defined*
-**Definition:** Chlorophyll and haem share a ring built from four smaller rings, and differ in the metal held at its centre.
+Copper sulphate is a compound of copper, sulphur and oxygen. Schools and farms use it, and its crystals are bright blue. The blue needs water. Inside each crystal, water molecules are locked in place around every copper atom. A molecule is a small group of atoms joined together, and a water molecule is two hydrogen atoms and one oxygen atom. In a laboratory, a chemist can heat the crystals gently. The water leaves as steam, and a white powder is left. One drop of water on the powder turns it blue again. So the blue was never in the copper alone. This is for reading only. Copper sulphate is poisonous and is not for home, and nothing in this lesson is heated.
+- e.g. Chemists use white copper sulphate as a test for water. If a liquid turns the powder blue, the liquid contains water.
+- e.g. The five water molecules make up about 36 parts in every 100 of the blue crystal's weight.
+- e.g. Grape growers in Maharashtra and Karnataka spray Bordeaux mixture, made from copper sulphate and lime, against fungus. They wear gloves and masks.
+### Ruby and emerald hold the same chromium, held a little tighter in one than in the other · *defined*
+**Definition:** A ruby is the crystal corundum with a little chromium in it. An emerald is the crystal beryl with a little chromium in it. The chromium has six oxygen neighbours in both stones, slightly closer in ruby.
 
-The green of a leaf and the red of your blood are built on a similar plan. Both have a large flat ring made from four smaller rings joined in a circle. At the middle of that ring sits one metal atom. In chlorophyll it is magnesium. In haem, the coloured part of haemoglobin, it is iron. One ring catches light for a plant. The other carries oxygen around your body. The jobs are different, and both the metal and the surroundings of the ring matter.
-- e.g. Vitamin B12 is built on a close cousin of the same ring, with cobalt at its middle.
-- e.g. Without its magnesium, chlorophyll turns olive, so the metal changes the colour even though the ring carries much of it.
-- e.g. A cut spinach leaf left in a sour dressing for hours turns a drab olive colour.
-- **Biologists:** They point out that the same ring plan appears in very different living things.
-- **Chemists:** They treat the ring as a set of four neighbours, so the same rule about neighbours applies to living things as to stones.
-### Some animals carry oxygen with copper, and their blood turns blue · *defined*
-**Definition:** Haemocyanin carries oxygen on pairs of copper atoms, and turns blue when it is carrying it.
+Now the gems. A ruby is a crystal called corundum, made of aluminium and oxygen. An emerald is a different crystal, called beryl. Both crystals are colourless when pure. In both, a few aluminium atoms are replaced by chromium atoms. Each chromium atom sits among six oxygen atoms. In ruby those six oxygens sit a little closer to the chromium. That tighter hold makes the chromium absorb violet light and yellow-green light. Mostly red passes through, with a little blue. In emerald the six oxygens sit a little further away. The looser hold shifts what is absorbed. Now violet and red light are taken in, and green passes through. One metal, two crystals, two colours.
+- e.g. Corundum with iron and titanium in place of chromium is a blue sapphire.
+- e.g. Some emeralds get part of their green from another metal, vanadium.
+- e.g. A ruby also glows faintly red under strong light. That glow is added to the red that passes through.
+- **Gemmologists, who test and grade gemstones:** They look at a stone under more than one kind of light, because the colour seen depends on which colours the light contains.
+- **Chemists who measure crystals with X-rays:** They have measured the distance from the chromium to its oxygens in both stones. The shorter distance goes with the red stone, and the longer with the green.
+### A metal atom holds a fixed number of neighbours in a fixed shape, most often six · *defined*
+**Definition:** A metal atom in a compound holds a set number of neighbours, arranged around it in a definite shape. The most common number is six: four in a square around the metal, one above and one below.
 
-Iron is not the only choice. Octopuses, many snails, crabs and horseshoe crabs use a substance called haemocyanin, which holds pairs of copper atoms. When those copper atoms take up oxygen, the blood turns blue. When they let the oxygen go, the blue fades and the blood is almost colourless. So the colour of blood tells you which metal an animal uses.
-- e.g. A horseshoe crab's haemocyanin is built from forty eight joined chains.
-- e.g. Tarantulas and emperor scorpions use copper in their blood too.
-- e.g. Some worms use iron but hold it differently, and their blood can look green.
-- **Some marine biologists:** They suggest copper suits cold water with little oxygen in it, which is where many of these animals live.
-- **Chemists:** They note that the two copper atoms hold one oxygen molecule between them and let it go again unharmed.
-### A mordant is a metal that locks a dye to cloth and changes its colour on the way · *defined*
-**Definition:** A mordant is a metal salt that bonds a dye to cloth, changing the dye's colour as it does so.
+Six oxygens around a chromium atom is no accident. In the 1800s chemists had a puzzle. Two compounds of the metal cobalt had exactly the same atoms in the same numbers. One was green and the other purple. How could that be? In 1893 CE Alfred Werner, a young chemist in Zurich, proposed an answer. A metal atom holds a fixed number of neighbours in a fixed shape. Most often it holds six. Four sit in a square around the metal, one sits above and one below. In the cobalt compounds two of the six neighbours are chlorine atoms. They can sit side by side, or on opposite sides. That gives two arrangements, and two colours.
+- e.g. In the purple cobalt compound the two chlorine atoms sit side by side. In the green one they sit opposite each other.
+- e.g. The chromium in ruby and emerald, and the copper in blue copper sulphate, each have six neighbours in this shape.
+- e.g. Werner received the Nobel Prize in Chemistry in 1913 for this work.
+- **Sophus Jørgensen in Copenhagen, in the 1870s to 1890s CE:** He held that the neighbours hang from the metal in chains, like beads on a string. His careful experiments gave Werner much of the evidence that Werner used.
+- **Alfred Werner in Zurich, from 1893 CE:** He held that the neighbours sit around the metal in a definite shape in space. His picture predicted exactly how many forms each compound should have, and those forms were found.
+### Why neighbours change the colour: they change how much energy the metal's electrons need to jump · *idea*
+**Definition:** Atoms hold electrons. In a metal atom some electrons can jump from a lower energy level to a higher one by absorbing light. The neighbours set the size of that jump, and so the colour of light absorbed.
 
-Most plant dyes wash out of cloth. Dyers fix them with a metal salt called a mordant. The metal atom joins to the cloth on one side and to the dye on the other. Because the dye is now a neighbour of a metal atom, its colour changes as well. One dye pot can give three colours from three mordants. This is old, careful work and it is still done in Indian dyeing yards.
-- e.g. Myrobalan nuts with alum give a soft yellow, and the same nuts with iron give grey to black.
-- e.g. Madder root with alum gives red, and with iron gives a dull purple brown.
-- e.g. Rusty water kept in a pot with jaggery is a traditional way to make an iron mordant.
-- **Kalamkari and block printing dyers in Andhra Pradesh and Gujarat:** They treat the mordant as the real decision in the work, and the dye as the easy part.
-- **Textile chemists:** They describe the metal atom as a bridge, with the cloth on one side and the dye on the other.
-### Indian metalworkers who make colour and shine from metals · *defined*
-**Definition:** Indian metalworkers have long made colour and shine by choosing the alloy and the surface treatment.
+Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower level or a higher level of energy. Energy here means the ability to make something move or change. Science has no final definition of what energy is. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. Blue and violet light carry more energy than red light. Neighbours packed close push the two shelves further apart. Then higher-energy light is absorbed. Neighbours held loosely leave the shelves closer, and lower-energy light is absorbed. This picture is a model. It predicts most colours well, and it leaves things out.
+- e.g. The model correctly predicts that the tighter hold in ruby and the looser hold in emerald give different colours.
+- e.g. Swap the water around copper for ammonia, and the model predicts a deeper blue. That is what is seen in a laboratory.
+- e.g. A zinc atom has no room on its upper shelf for a jump. Zinc compounds are mostly white, as the model predicts.
+- **Hans Bethe in 1929 CE and John Van Vleck in the 1930s CE:** They treated the neighbours as electric charges pushing on the metal's electrons. With little arithmetic this explains the colours and the magnetism of many compounds.
+- **Chemists who use fuller theories, from the 1950s CE:** Electrons are in fact shared between the metal and its neighbours, and are not simply pushed. The simple picture gives wrong answers for some compounds, so it is kept as a first sketch.
+### Some deep blues come from an electron hopping between two metal atoms · *defined*
+**Definition:** In some compounds two metal atoms sit close together, and light can move an electron from one to the other. This absorbs light very strongly and gives deep colours.
 
-Indian craft families have long used what a metal meets to make colour. Bidri artisans of Bidar in Karnataka cast an alloy of mostly zinc with a little copper. They rub it with a paste made with soil from the walls of Bidar fort. The alloy turns deep black and the silver inlay stays bright. In Aranmula in Kerala, a few families of the Vishwakarma community polish a copper and tin alloy by hand into a metal mirror. At Zawar in Rajasthan, zinc was distilled on a large scale by about the 12th century CE. The records seldom name the makers, so the work is credited to the communities who kept it.
-- e.g. The iron pillar in Delhi was made around 400 CE and stands about 7 metres tall. It has resisted rust for about 1,600 years. Researchers credit a thin protective layer on its surface.
-- e.g. Sthapati families of Swamimalai in Tamil Nadu cast temple bronzes. Old bronze takes a green brown patina, like your copper dish.
-- e.g. The Aranmula mirror reflects from its metal surface itself, with no glass in front, and its makers keep the exact recipe as family knowledge.
-- **Craft families of Bidar, Aranmula and Swamimalai:** They hold the working knowledge, learned by doing and passed on in the family, and say the recipe is part of the craft.
-- **Metallurgists:** They study these objects with instruments, and find that the old makers reached precise alloys and surfaces without knowing the atoms.
-### Why the squeeze decides the colour: the field idea · *idea*
-Here is the working model chemists use. A metal atom's outer electrons sit on steps of different heights. Neighbours packed around the metal push those steps apart. Tight neighbours push them far apart, so it takes more energetic, bluer light to lift an electron. Loose neighbours leave a smaller gap, so redder light is enough. The model is a picture, not the whole truth, and chemists are careful to call it a model.
-- e.g. It predicts the ruby and emerald pair correctly from the measured distances.
-- e.g. It explains why swapping water for ammonia around copper deepens the blue.
-- e.g. It does not explain the deep blue of some paints, where electrons jump between two metal atoms.
-- **Chemists who use the model:** They say it gets the colours and the magnetic behaviour of most compounds right with very little arithmetic.
-- **Chemists who warn about it:** They point out that it treats neighbours as simple pushes, when in truth electrons are shared between metal and neighbour.
-### Some blues come from an electron jumping between two different metal atoms · *idea*
-Not every colour works by the squeeze. In some compounds two metal atoms sit side by side, and light can push an electron from one to the other. That jump absorbs a great deal of light and gives very strong colours. Prussian blue, the deep blue used in paints and in the first blueprints, works in this way, with iron atoms of two kinds. A blue sapphire gets its blue partly from a jump between an iron atom and a titanium atom.
-- e.g. Prussian blue holds iron in two forms, and neither form alone is that colour.
-- e.g. In a blue sapphire the iron and titanium sit in the same corundum that makes a ruby, and the jump between them gives the blue.
-- e.g. Prussian blue was first made by accident in Berlin in the early 1700s.
-- **Chemists studying mixed charge compounds:** They treat the pair of atoms as the coloured unit, not either atom on its own.
-- **Chemists teaching beginners:** They often leave this out, which is why many people believe one simple rule covers every colour.
-### One molecule can work as a magnet, but only when it is very cold · *defined*
-**Definition:** A single molecule magnet is one molecule that keeps its own magnetic direction, which so far it can only do when very cold.
+The shelf picture does not cover every colour. In some compounds two metal atoms sit near each other with a single atom between them. Light can knock an electron across from one metal atom to the other. This hop absorbs light far more strongly than a jump inside one atom. The colours it gives are deep. Blue sapphire works this way. It is corundum with a little iron and a little titanium, and the electron hops from iron to titanium. The paint colour Prussian blue works this way too. It holds iron atoms of two kinds, and electrons hop between them. Neither kind of iron alone is blue.
+- e.g. Prussian blue was first made by accident in Berlin in about 1706 by the colour maker Johann Diesbach.
+- e.g. In 1843 the botanist Anna Atkins used a Prussian-blue printing method to make the first book illustrated with photographs, of seaweeds.
+- e.g. The old blueprints of engineers and architects were blue for the same reason.
+### Heated metal atoms give out light of their own colours, which is how fireworks are coloured · *defined*
+**Definition:** When atoms of a metal are heated strongly in a flame, their electrons jump up and fall back, giving out light. Each metal gives out its own colours. This is light given out, and not light absorbed.
 
-An ordinary magnet needs a lump of metal holding many atoms that agree on a direction. In 1993 a group in Florence that included Roberta Sessoli and Dante Gatteschi showed something odd. A single molecule holding twelve manganese atoms can keep its own direction for a while, with no lump around it. That molecule is called a single molecule magnet. The catch is the cold. Below about four kelvin, which is colder than minus 269 degrees Celsius, it holds its direction. Above that it loses it.
-- e.g. The twelve manganese atoms sit as a small cube of four ringed by eight others.
-- e.g. In 2018 a group reported a molecule with one dysprosium atom that holds its direction up to about 80 kelvin, about minus 193 degrees Celsius.
-- e.g. That is warmer than liquid nitrogen boils, and still far colder than any home freezer.
-- **Researchers such as Roberta Sessoli, chemist in Florence:** They showed the effect and argued that a store built from single molecules could pack data far more tightly.
-- **Computer engineers:** They answer that a store needing liquid helium or liquid nitrogen to stay cold is no use in a phone or a laptop.
-### Nobody can yet design a new colour from scratch and be sure of it · *debated*
-You might expect that chemists can now sit down and design a compound of any colour they want. In practice they can often explain a colour after they see it, and they still make and test real samples to find a new one. Computers have made the guessing better and have not ended it. Pigment makers still run trays of samples.
-- e.g. New pigments are usually found by making and testing many samples and looking.
-- e.g. A famous strong blue pigment was found by accident in 2009 by Mas Subramanian's group at Oregon State University, who were looking for materials for electronics.
-- e.g. Older strong pigments were often replaced because they held poisonous metals, not because better ones were designed.
-- **Computational chemists:** They argue that predictions are now good enough to narrow a search from thousands of guesses to a handful.
-- **Pigment makers:** They answer that making it, grinding it and checking that it lasts in sunlight is most of the work, and no computer does that.
+So far, metal atoms have taken colours out of light. They can also give light out. Watch from a safe distance on Deepavali night. The red, green and blue stars of the fireworks are coloured by metals. In the heat, electrons in the metal atoms jump to a higher level and fall back. As they fall, they give out light. Each metal gives its own colours. Strontium gives red. Barium gives green. Copper gives blue-green. Sodium, the metal in table salt, gives yellow. Chemists use this to find out which metal is in a powder. They call it a flame test, and it belongs in a laboratory. Nothing here is to be tried with a flame at home.
+- e.g. When salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt.
+- e.g. The firework makers of Sivakasi in Tamil Nadu mix compounds of strontium, barium and copper to get red, green and blue.
+- e.g. Old-style yellow street lamps glow with the light of hot sodium atoms.
+- **Robert Bunsen and Gustav Kirchhoff in Germany, in 1860 CE:** They passed the light of flames through a prism and found that each element gives its own set of bright lines. With this they discovered two new metals, caesium and rubidium.
+- **Pierre Janssen, watching the Moon cover the Sun from Guntur in India, on 18 August 1868:** He saw a yellow line in the Sun's light that matched no known element. Norman Lockyer in England studied the same line and named the new element helium. It was found on Earth only in 1895.
+### The green of a leaf and the red of blood are built on the same ring, with a different metal in the middle · *defined*
+**Definition:** Chlorophyll, the green substance in leaves, and haem, the red part of haemoglobin in blood, are both built on a flat ring of atoms. Chlorophyll holds a magnesium atom at the centre. Haem holds an iron atom.
+
+Living bodies use the neighbour idea too. A leaf is green because of a substance called chlorophyll. Blood is red because of a substance called haemoglobin. Look at the coloured part of each, and you find the same plan. There is a flat ring, built mostly of carbon and nitrogen atoms. At the centre of the ring sits one metal atom, held by four nitrogen neighbours. In chlorophyll the metal is magnesium. In haem, the coloured part of haemoglobin, the metal is iron. The jobs are different. Chlorophyll catches sunlight, and the plant uses that energy to make sugar. Haemoglobin carries oxygen from your lungs to every part of you. The metal and the ring together do the work.
+- e.g. Leave cut spinach or curry leaves in lemon juice for some hours. Acid pulls the magnesium out of chlorophyll, and the green turns olive-brown.
+- e.g. Vitamin B12 is built on a close cousin of the same ring, with the metal cobalt at the centre.
+- e.g. A person with too little iron in their food makes too little haemoglobin and tires easily. Doctors call this anaemia.
+- **Richard Willstätter in Germany, in the 1900s CE:** He showed that chlorophyll contains magnesium and that the magnesium is part of the molecule, not a stray impurity. He received a Nobel Prize in 1915.
+- **Dorothy Hodgkin and her group in Oxford, in the 1950s CE:** They worked out the full structure of vitamin B12 from the way its crystals scatter X-rays, and found the cobalt at the centre of its ring. She received a Nobel Prize in 1964.
+### Some animals carry oxygen with copper, and their blood is blue · *defined*
+**Definition:** Haemocyanin is a substance in the blood of octopuses, snails, crabs and spiders. It carries oxygen on pairs of copper atoms. It is blue when carrying oxygen and almost colourless without it.
+
+Iron is one choice. Some animals use copper. An octopus, a garden snail, a crab and a spider all carry oxygen with a substance called haemocyanin. It holds copper atoms in pairs. One oxygen molecule is held between the two copper atoms of a pair. With oxygen held, the blood is blue. When the oxygen is given up, the blood is almost colourless. Human blood changes too, in its own way. With oxygen, haemoglobin is bright red. Without oxygen it is dark red. It is never blue. Veins look blue only because of the way skin scatters light. So the colour of an animal's blood tells you which metal carries their oxygen.
+- e.g. Horseshoe crabs on the coast of Odisha have blue blood. They are older as a group than the dinosaurs.
+- e.g. Some sea worms carry oxygen with iron held in a different way, and their blood looks green.
+- e.g. Blood without oxygen is pulled very slightly by a magnet, and blood with oxygen is not. Brain scanners use this difference.
+- **Marine biologists who study animals of cold seas:** They suggest that haemocyanin works well in cold water that holds little oxygen, where many of these animals live. It does not explain every case.
+- **Chemists who study how oxygen is held:** They point out that both iron and copper can hold an oxygen molecule and let it go again unharmed. Few other metals in living bodies can do that.
+### Iron and tea make black ink, because substances in tea become iron's new neighbours · *defined*
+**Definition:** Tea contains substances called tannins. When tannins meet iron in water, they pack around each iron atom and form a blue-black compound. People have made ink this way for more than a thousand years.
+
+You can watch neighbours change in a cup. Soak rusty nails in vinegar for a few days. Iron goes into the liquid, which turns pale orange. Now brew strong tea in cold water. Tea holds substances called tannins. They give tea its dry, mouth-puckering taste. Add drops of the iron water to the cold tea. The mix should turn dark grey or black within seconds. The tannins have pushed water aside and packed around each iron atom. With these new neighbours, iron absorbs nearly all colours of light. Add lemon juice first, and the black should be weaker. The acid in lemon makes it harder for tannins to hold the iron. This is iron-tannin ink.
+- e.g. Kalamkari artists of Srikalahasti and Machilipatnam make their black outline ink, kasimi, by leaving scrap iron and jaggery in water for weeks.
+- e.g. Many old manuscripts in Europe and West Asia were written in ink made from iron and oak galls, which are rich in tannin.
+- e.g. A cut raw banana or brinjal darkens on an iron knife or tawa, partly because their tannins meet iron.
+### A mordant is a metal that fixes a dye to cloth and changes its colour · *defined*
+**Definition:** A mordant is a metal compound that joins a dye to cloth. The metal atom holds the cloth on one side and the dye on the other. Because the dye becomes a neighbour of the metal, the colour changes too.
+
+Dyers use the same chemistry on cloth. Most plant dyes wash out of cotton. To fix them, dyers first soak the cloth in a metal compound, called a mordant. Two are common. Alum is a compound of aluminium, sold in grocery shops as phitkari or padikaram. Iron water is made from scrap iron. The metal atoms cling to the cloth. When the cloth goes into the dye bath, each metal atom also grips a dye molecule. Now the dye cannot wash away. And because the dye is a neighbour of a metal atom, its colour depends on the metal. The dye from kadukai nuts gives yellow with alum and grey to black with iron. One bath, two colours.
+- e.g. The root of the madder plant, called manjistha, gives red on cloth treated with alum and purple-brown on cloth treated with iron.
+- e.g. Block printers of Bagru in Rajasthan and Ajrakhpur in Kutch print the mordant on the cloth in patterns. Colour then appears only where the mordant is.
+- e.g. A scrap of dyed cotton found at Mohenjo-daro, about 4,000 years old, is reported to have been dyed red with madder and a mordant.
+- **Kalamkari and block-print dyers of Andhra Pradesh, Tamil Nadu, Gujarat and Rajasthan:** They treat the mordant as the real decision in the work. The dye bath is the easy part. Their knowledge is taught by doing, from one generation to the next.
+- **Textile chemists:** They describe the metal atom as a bridge. The cloth fibre is on one side and the dye on the other. They measure how strongly each metal holds each dye.
+### Copper left in air and damp grows a blue-green crust · *defined*
+**Definition:** A patina is a thin coloured layer that forms on a metal as its surface atoms join with oxygen, water and other substances from the air. On copper and bronze the patina is blue-green.
+
+A metal surface also finds new neighbours without anyone's help. Polish a copper vessel with tamarind, and it shines pink-brown. Leave it in a damp place for months, and a blue-green crust grows. At the surface, copper atoms have joined with oxygen, water and a gas from the air called carbon dioxide. Near the sea, salt joins in. The crust is a new compound, and it has its own colour. Such a layer is called a patina. Under the crust the copper is unchanged. Wipe a spot, and the pink-brown metal shows again. Vinegar and salt speed the change, so you can grow a crust in three days. Do not taste the crust, and wash your hands after touching it.
+- e.g. The copper-covered roofs of some temples in Kerala and Karnataka turn from bright brown to dull green over the years.
+- e.g. Old bronze images take a green-brown patina. Bronze is mostly copper, so the same chemistry is at work.
+- e.g. Cooks have long cleaned copper and brass with tamarind or lemon and salt, because acid dissolves the crust.
+### Iron rusts, yet the iron pillar in Delhi has stood in the open for about 1,600 years · *defined*
+**Definition:** Rust is an orange-brown compound that forms when iron joins with oxygen and water. The Delhi iron pillar has rusted very little, because a thin, tight layer formed on its surface and protects the iron beneath.
+
+Iron also finds neighbours in air and water. The result is rust, an orange-brown compound of iron, oxygen and water. Rust is flaky. It falls away, and fresh iron beneath rusts in turn. So an iron gate left unpainted is slowly eaten. In Delhi stands an iron pillar about 7 metres tall. It was made around 400 CE, in the time of the Gupta kings. After about 1,600 years of sun and monsoon it has only a thin skin of rust. The ironworkers who forged it used iron that held a little of the element phosphorus. With phosphorus, a thin and tightly packed layer formed on the surface. That layer keeps air and water away from the iron below.
+- e.g. The pillar weighs about 6 tonnes. It was built up by hammering together many hot lumps of iron.
+- e.g. The names of the ironworkers were not recorded. The pillar's own inscription praises a king.
+- e.g. Paint, oil and a coat of zinc all protect iron in the same way, by keeping air and water off the surface.
+- **The ironworkers of the Gupta period, known only by their work:** They made iron in small clay furnaces with charcoal, without limestone. This left phosphorus in the metal. Whether they knew that their iron resisted rust better is not recorded.
+- **R. Balasubramaniam, a metallurgist at IIT Kanpur, in studies around 2000:** He examined the rust on the pillar and found a thin layer of an iron compound containing phosphorus next to the metal. He showed that this layer is what slows the rusting.
+### Mixing metals makes an alloy with a colour and shine of its own · *defined*
+**Definition:** An alloy is a metal made by melting two or more elements together, most of them metals. An alloy can differ from its ingredients in colour, hardness and shine.
+
+Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand for days. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay.
+- e.g. An ordinary mirror reflects from a coating behind the glass. The Aranmula kannadi reflects from its front surface, so a fingertip touches its own image with no gap.
+- e.g. The Swamimalai sthapatis shape each image in wax, coat it in clay, melt the wax out and pour bronze in. The clay is broken, so every image is made once only.
+- e.g. The brass lamps of Nachiarkoil in Tamil Nadu and the bell-metal vessels of Kerala are other alloys of copper.
+- **The mirror makers of Aranmula and the sthapatis of Swamimalai:** They hold the exact mixtures and methods as family knowledge, taught by working beside an elder. They consider the recipe to be part of the craft and do not publish it.
+- **Archaeometallurgists such as Sharada Srinivasan in Bengaluru:** She has studied these objects with instruments. The Aranmula alloy holds close to one part tin in three, the proportion that gives the brightest and most even mirror. The makers reached it without instruments.
+### Zinc boils away when its ore is heated, and the smelters of Zawar learned to catch it · *defined*
+**Definition:** Zinc turns to vapour at about 907 degrees Celsius, which is below the heat needed to free it from its ore. At Zawar in Rajasthan, smelters collected the vapour and cooled it to liquid zinc on a large scale by about the 1100s CE.
+
+Brass needs zinc, and zinc is hard to make. Most metals are freed from their ores by strong heating with charcoal, and the metal collects as a liquid. An ore is a rock that holds a compound of a metal. Zinc behaves differently. At the heat needed to free it, zinc has already boiled. It leaves as a vapour and burns away in the air. At Zawar, near Udaipur in Rajasthan, smelters found an answer. They packed the ore into small clay pots, each with a clay tube. They set the pots upside down in a furnace. The zinc vapour passed down the tube into a cool chamber below and turned to liquid metal. Collecting a vapour this way is called distillation.
+- e.g. Heaps of used clay pots at Zawar show that zinc was made there in very large amounts, over several hundred years.
+- e.g. In Europe, zinc was first made on a large scale in the 1740s CE at Bristol in England, by a method close to that of Zawar.
+- e.g. The names of the Zawar smelters were not written down. The work is credited to their community.
+- **Paul Craddock of the British Museum, with Indian colleagues, who excavated at Zawar in the 1980s:** They found furnaces with rows of clay pots still in place. They dated large-scale zinc making there to about the 1100s CE, with some signs of earlier work.
+- **The Rasaratna Samuccaya, an Indian text on metals and ores of about the 1200s or 1300s CE:** It describes heating zinc ore in a closed pot with a tube so that the metal collects below. Scholars read this as a written account of the method the smelters used.
+### Bidri workers grow a deep black on their metal so that silver shines against it · *defined*
+**Definition:** Bidri ware is made of an alloy of zinc with a little copper, inlaid with silver. A paste containing soil from the old fort of Bidar turns the alloy matt black and leaves the silver bright.
+
+Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste made with soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years.
+- e.g. A finished Bidri vase shows silver flowers and vines on a black as dark as a moonless night.
+- e.g. The makers test the fort soil by tasting a pinch. Soil from old, sheltered walls works, and other soil does not.
+- e.g. Pure zinc does not blacken well in the paste. The little copper in the alloy is needed.
+- **The Bidri artisans of Bidar:** They hold that the soil of the fort is what makes the black, and they choose it by taste and by long experience. The knowledge passes within families and workshops.
+- **Researchers such as Susan La Niece of the British Museum:** They analysed the black layer and the soil. The soil holds salts that act on the copper in the alloy, and the black colour comes from copper compounds formed at the surface.
+### The electrons that give a metal atom its colour can also make it a tiny magnet · *defined*
+**Definition:** Magnetism is the pull that a magnet has. Each electron behaves as a very small magnet. In most substances electrons are paired, and their pulls cancel. In many compounds of iron, manganese, chromium and cobalt, some electrons are unpaired. Then each metal atom is a tiny magnet.
+
+Metal atoms in compounds have one more surprise. Each electron behaves as a very small magnet. In most atoms the electrons sit in pairs, pointing opposite ways. Their pulls cancel. In metals such as iron, manganese and chromium, some of the outer electrons are single. These are the same electrons that jump between levels and give colour. Their pulls do not cancel. So each such metal atom, sitting in a compound, is a tiny magnet. In an ordinary lump of a compound these tiny magnets point in all directions, and you notice nothing. In a bar magnet, vast numbers of iron atoms point the same way. A magnet you can hold needs that agreement.
+- e.g. A fridge magnet holds many millions of millions of atoms whose tiny magnets point one way.
+- e.g. A strong magnet pulls very slightly on some coloured compounds of iron and manganese.
+- e.g. Neighbours matter here too. Iron with one set of neighbours has four single electrons, and with another set it has none.
+### One molecule can behave as a magnet, so far only when it is extremely cold · *defined*
+**Definition:** A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. The best so far lose their direction above about 80 kelvin, which is about 193 degrees below zero Celsius.
+
+Could one molecule be a whole magnet? In 1993 a team in Florence in Italy showed that it can. Roberta Sessoli, Dante Gatteschi and their colleagues studied a molecule with twelve atoms of the metal manganese at its heart. The Polish chemist Tadeusz Lis had first made it in 1980. Cooled enough, each single molecule kept its magnetic direction, north one way and south the other. A computer disk stores each bit of data in a patch of metal holding very many atoms. One molecule is far smaller. The difficulty is the cold. That first molecule works only below about 269 degrees below zero Celsius. In 2018 a molecule built around one atom of the metal dysprosium worked up to nearly 193 degrees below zero.
+- e.g. Scientists count very low temperatures in kelvin, starting from the coldest possible. 4 kelvin is about 269 degrees below zero Celsius.
+- e.g. Liquid nitrogen, used in hospitals and laboratories, boils at 77 kelvin. The 2018 molecule works just above that.
+- e.g. A home freezer is close to 255 kelvin, far too hot for any molecule magnet known so far.
+- **Researchers such as Roberta Sessoli in Florence:** A store built from single molecules could hold far more data in the same space. Each new molecule works at a higher temperature than the last, so the work is worth continuing.
+- **Computer engineers:** A store that must be kept colder than liquid nitrogen cannot go into a phone or a laptop. Until a molecule works near room temperature, ordinary magnetic patches will stay.
+### Nobody can yet design a new colour on paper and be sure of it · *debated*
+**Definition:** Chemists can usually explain a colour once they have seen it. They cannot yet reliably predict the exact colour of a new compound before making it. New pigments are still found by making and testing.
+
+With all this knowledge, can a chemist design any colour and then make it? Not yet. A pigment is a coloured powder used in paint. Chemists can usually explain a pigment's colour after seeing it. Predicting the exact colour of a compound that has never been made is much harder. Small changes in the neighbours shift the colour, and the sums are heavy even for large computers. So new pigments are still found at the bench. In 2009 Andrew Smith, a student in Mas Subramanian's laboratory at Oregon State University, took a sample from the furnace. The team was looking for materials for electronics. The sample was a brilliant blue. It is now sold as a pigment called YInMn blue.
+- e.g. YInMn blue is named after its three metals: yttrium, indium and manganese. Its colour comes from the manganese and its neighbours.
+- e.g. Mas Subramanian grew up in Chennai and studied at the University of Madras and IIT Madras.
+- e.g. Several older bright pigments were given up because they contained poisonous lead, arsenic or mercury.
+- **Computational chemists, who model compounds on computers:** Predictions are now good enough to cut a search from thousands of possible compounds to a few dozen worth making. They expect the remaining gap to keep shrinking.
+- **Pigment makers:** Making the powder, grinding it, and checking that it survives sunlight, rain and heat is most of the work. No computer does that part.
 
 ## Mostly agreed
-- Blue copper sulphate loses about 36 parts in every hundred of its weight when all its water is driven off. *How we know:* Chemists weigh the blue crystals, dry them in a laboratory until they are white, and weigh them again. The five water molecules make up roughly that share of the weight. This is a laboratory job and is not for home, because the crystals are poisonous. Adding water brings both the blue and the weight back.
-- A red stone can be grown on purpose by adding chromium to colourless corundum. *How we know:* Factories have grown ruby this way for over a hundred years. Corundum with no chromium in it is clear, and is sold as watch glass. Adding the chromium is what adds the red.
-- The cobalt at the centre of the vitamin B12 ring was found by working out the crystal atom by atom. *How we know:* Dorothy Hodgkin and her group in Oxford did that work in the 1950s, using the way the crystal bends X-rays. She was given the Nobel Prize in chemistry in 1964.
-- Horseshoe crab blood is drawn in laboratories and is plainly blue in the bottle. *How we know:* It is collected because it reacts to bacterial poisons, and it is used to test medicines. Some of the crabs die after being bled, and their numbers are a worry, so researchers are working on tests that need no crab blood. Anyone who has seen a bottle of it has seen copper carrying oxygen.
+- A ruby can be made in a factory by adding a little chromium to colourless corundum. *How we know:* Auguste Verneuil in France published a method in 1902, and rubies have been grown this way ever since. Corundum grown without chromium is clear and is used as watch glass. Adding chromium is the only thing that adds the red.
+- Helium was found in the Sun, by the colour of its light, 27 years before it was found on Earth. *How we know:* In 1868 a yellow line was seen in sunlight while the Moon covered the Sun, as watched from Guntur. It matched no element known. In 1895 William Ramsay collected a gas from a rock on Earth, and its light gave the same line.
+- Horseshoe crab blood is blue, and it is used to test medicines. *How we know:* The blood clots on meeting poisons that bacteria make. So laboratories use the blood to check that injections are clean. Some crabs die after being bled, and their numbers are a worry. Laboratories are moving to tests that need no crab blood.
+- Blood that has given up its oxygen is weakly pulled by a magnet, and blood carrying oxygen is not. *How we know:* Linus Pauling and Charles Coryell measured this in 1936. When oxygen joins the iron in haemoglobin, the iron's single electrons pair up. The colour and the magnetism change together. Brain scanners have used the difference since the 1990s.
 
 ## How we found out
-**Alfred Werner in Zurich, arguing with Sophus Jorgensen in Copenhagen, The 1890s, with Werner's paper in 1893 and his Nobel Prize in 1913.** Dyers knew about mordants for a very long time, and gem cutters knew that stones of one kind came in different colours. Nobody could say why. In the 1800s chemists found a puzzle they could not drop. Certain compounds of cobalt had exactly the same formula and came in different colours, one green and one purple. The accepted answer was that the extra ammonia and chloride hung off the metal in chains. Sophus Jorgensen in Copenhagen worked out that idea carefully. Alfred Werner in Zurich argued something else. A metal atom holds a fixed set of neighbours in a definite shape in space, most often six of them. The idea came to him in the early 1890s and his paper appeared in 1893. His picture allowed exactly two arrangements for the cobalt compound, which matched the two colours found. Jorgensen gave up the chain idea only when that argument became impossible to answer. Werner was given the Nobel Prize in 1913. The colour of a stone, the colour of blood and the colour of a dyed cloth all turned out to need the same picture.  
-*What people believed before:* That the extra ammonia and chloride hung off a metal atom in chains, like beads on a string. The chains gave no reason why two compounds with one formula should have two colours.
+**Sophus Jørgensen, Alfred Werner, The 1870s to 1913 CE.** How can two compounds made of exactly the same atoms have different colours? In the 1800s chemists could not let this puzzle go. Dyers had long known that a metal changes a dye, and gem cutters knew that one kind of stone comes in several colours. Nobody could say why. Then came two compounds of cobalt, identical in what they contained. One was green and one was purple. The accepted idea was that the extra atoms hung from the metal in chains, like beads on a string. Sophus Jørgensen in Copenhagen defended it with careful experiments, and it fitted the rules chemists then trusted. In 1893 CE Alfred Werner, aged 26, proposed something else. A metal atom holds six neighbours in a fixed shape in space. Two of them can sit side by side or opposite, which gives exactly two forms. For twenty years Werner made the compounds his picture predicted, and the ones it forbade were never found. Jørgensen accepted the result. Werner received a Nobel Prize in 1913.  
+*What people believed before:* That the atoms attached to a metal hang from it in chains, like beads on a string. It was believable because carbon compounds, the best understood of the time, are built as chains.
 
 ## Challenging perspectives
-- **The colour of a stone tells you which metal is in it.** (Many people buying stones in a market, and plenty of books for children; *rejected*)  
-  For: It is often true. Iron gives a green to many stones, and copper gives blues and greens to many others.  
-  Against: Chromium colours a ruby red and an emerald green. One metal, two colours, so the colour alone cannot name the metal.
-- **A magnet the size of one molecule will hold the data in tomorrow's computers.** (Some researchers in molecular magnets, since the 1990s, among them chemists in Florence; *debated*)  
-  For: One molecule is far smaller than the patch of metal a disk uses for one bit, so a store could be far denser.  
-  Against: Even the best of these molecules lose their direction above about 80 kelvin, and keeping a phone that cold is not possible.
-- **Blood is blue inside the body and turns red when it meets air.** (Many people, looking at the blue lines on the back of a hand; *rejected*)  
-  For: Veins really do look blue through the skin, and blood from a vein is darker than blood from a cut on a fingertip.  
-  Against: Human blood holds iron and is red everywhere in the body, dark red when it has given up its oxygen. Skin is what makes a vein look blue.
-- **The dye decides the colour of the cloth.** (Most people dyeing at home for the first time; *rejected*)  
-  For: The dye bath usually looks close to the colour that comes out, and a strong bath gives a strong colour.  
-  Against: One myrobalan bath gives soft yellow with alum and near black with iron. The mordant decided the colour, not the dye.
-- **A pinch of cooking soda is the right way to keep cooked greens bright.** (Cooks who were taught the trick, and the food scientists who warn against it; *debated*)  
-  For: It works. The soda keeps the chlorophyll from turning olive, so the green stays bright.  
-  Against: The same soda softens the vegetable towards a mush and breaks down part of its vitamin C.
+- **The colour of a stone tells you which metal is in it.** (Many buyers and sellers of stones, and many children's books on gems; *rejected*)  
+  For: It is often a fair guess. Copper gives blues and greens to many stones, and iron gives yellows, browns and reds to many others.  
+  Against: Ruby and emerald share one colouring metal. The colour depends on the metal and its neighbours together, so colour alone cannot name the metal.
+- **Blood is blue inside the body and turns red when it meets air.** (Many people, and some older school charts that drew veins in blue; *rejected*)  
+  For: Veins do look blue through the skin, and blood drawn from a vein is darker than blood from a cut fingertip.  
+  Against: Human blood is red everywhere in the body: bright red with oxygen and dark red without. Veins look blue because of how skin scatters light. Blue blood belongs to animals that use copper, such as octopuses.
+- **The dye decides the colour of the cloth.** (Most people dyeing cloth at home for the first time; *rejected*)  
+  For: The dye bath usually looks close to the colour that comes out, and a stronger bath gives a stronger colour.  
+  Against: One kadukai bath gives soft yellow with alum and near-black with iron. The mordant metal decides the colour as much as the dye does.
+- **A pinch of cooking soda is the right way to keep cooked greens bright.** (Many home cooks and restaurant cooks, against the advice of most food scientists; *debated*)  
+  For: It works. Soda stops acid from pulling the magnesium out of chlorophyll, so the green stays bright.  
+  Against: The same soda softens the vegetable towards mush and destroys part of its vitamin C. Quick cooking with the lid off keeps most of the green without soda.
+- **Molecule-sized magnets will store the data in future computers.** (Some researchers in molecular magnetism, since the 1990s; *debated*)  
+  For: One molecule is far smaller than the patch of metal a disk uses for one bit. The working temperature has risen from 4 kelvin to 80 kelvin in 25 years.  
+  Against: 80 kelvin is still far colder than any home freezer. Nobody knows if a molecule can hold its direction in a warm room. Other ways of storing data keep improving.
+- **The makers of the Delhi pillar knew a secret method to stop rust.** (Many popular books and websites about ancient India; *debated*)  
+  For: The pillar has resisted rust for about 1,600 years, far better than most modern iron left in the open.  
+  Against: Studies point to phosphorus left in the iron by the ordinary furnace method of the time, and to Delhi's dry air for much of the year. Similar iron in damp places has rusted more.
 
 ## Roots
-This lesson asks a question that reaches past chemistry. A thing's colour looks like the thing's own quality. It turns out to depend on what is holding it. Old stories and old teachings in India kept circling the same idea.
+We have been learning how a metal atom and its neighbours together decide a colour. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** A quality that looks like it belongs to a thing can turn out to belong to whatever is holding it.  
-*Habit it breaks:* When something surprises you about a thing, ask what is holding it.  
-*Evidence:* In the three dish study the copper on vinegar and salt should grow a blue green crust within three days. The dry piece usually stays bright. Wipe a spot of the crust and the same pink brown metal is still underneath.
+**Deep truth.** In the ink test, iron water was pale orange and tea was brown. Together they turned black, though no new metal was added. A chromium atom is red in a ruby and green in an emerald. So a colour does not belong to the metal. It appears when a metal, its neighbours and light meet.  
+*Habit it breaks:* We say 'copper is pink', 'rust is orange' and 'rubies are red', as if each thing owned its colour and carried it everywhere. The lesson shows that the colour changes when the neighbours change, though the metal stays the same.  
+*Evidence:* In the four-cup ink test, the same drops of iron water are pale orange in water. They should give black in tea and a weaker grey in tea with lemon. In the copper test, the crust is blue-green and the metal under it is still pink-brown.
 
-- *who am i:* Some of what you are is the iron and magnesium and copper in you. The rest is the arrangement that holds them, and that arrangement is being rebuilt all the time.
-- *what is life:* Living things use rings of the same plan with a different metal at the centre, for different jobs.
-- *what is this world:* A world where a quality as obvious as colour turns out to be a relationship, not a possession.
+- *who am i:* The red of your blood is iron held in a ring, and the iron came from your food. That iron is bright red when it holds oxygen and dark red when it lets go. Even your own colour is made by what is holding what, moment by moment.
+- *what is life:* A leaf holds magnesium in a ring, your blood holds iron in nearly the same ring, and an octopus carries oxygen with copper. Living beings share a small set of plans and change the metal at the centre. The likeness points to a shared beginning.
+- *what is this world:* A quality as plain as colour turns out to depend on a metal, its neighbours and the light together. Nothing in this lesson had a colour alone. The world is made of things that show what they are only in company.
 
-A dyer's pot in a Tamil village. A chemist arguing in Zurich. A magnet the size of one molecule. The same question runs through all three. What is holding it?
+A dyer's pot, a ruby, a drop of blood and a Bidri vase gave the same answer. The colour was never in the metal alone. It came from the metal together with what held it, and with the light. So asking what colour a thing is also means asking what company it is in. Consciousness is the ground from which the metal, its neighbours, the light and the one who sees all arise. Many scientists accept the chemistry and not this last sentence, and another view is given below.
 
-- **The Panchatantra, The Blue Jackal, from Purnabhadra's recension of 1199 CE:** A jackal falls into a dyer's vat and comes out blue. The other forest animals have never seen such a creature and make him their king. He keeps the throne until he hears a pack of jackals howling and howls back, and then everyone sees what he is. (The vat gave him a colour and nothing else. This story is very old and it carries the same fact as this lesson. A colour can come from the surroundings and say nothing about what is inside.)
-- **The Yoga Sutras of Patanjali, sutra 1.41, in BonGiovanni's English translation:** When the movements of the mind are under control, the mind becomes like a transparent crystal and takes the form of whatever is set before it. (Patanjali uses a clear crystal to describe a mind that shows what is placed near it. In this lesson a clear crystal really does take its colour from the few stray atoms held inside it.)
-- Science (settled): A coloured substance absorbs part of the light and leaves the rest for your eye.
-- Science (settled): The atoms packed around a metal set which colours that metal absorbs.
-- Science (settled): A stone of one kind comes in several colours, depending on which stray atoms it holds.
-- Science (idea): The field model explains most colours and treats neighbours as simple pushes, which is not the whole truth.
-- Science (open): Which metals living things came to use at the middle of their rings, and why those four, is still open.
-- Other view, A painter: A painter would say the colour is in the seeing and not in the stone. The same ruby looks different under a tube light and in the sun. The chemist and the painter are both right about different halves of it.
-- Practice, What is holding it? (3 min): Pick one coloured thing in the room. Say its colour out loud. Then ask out loud what is holding the colour, and give your best guess with a reason. Do it for one thing a day for a week.
-- Ask: Is a colour something a thing has, or something that happens between a thing and the light?
-- Ask: The blue jackal lost the throne when he howled. What did the forest learn about colour?
-- Ask: If your surroundings change what you do, how much of what you do is yours?
+- **The Panchatantra, Book 1, the story of the blue jackal:** A jackal falls into a dyer's vat of indigo and comes out blue. The forest animals take him for a new kind of creature and make him king. When he hears jackals howl, he howls back, and they see who he is. (The vat gave the jackal a colour and changed nothing else about him. The old story and this lesson agree that a colour can come from what surrounds a being.)
+- **The Yoga Sutras of Patanjali, first chapter (the sutra numbered 1.41 in most editions):** A mind that has become still is like a clear crystal. It takes on the colour of whatever is placed beside it. (Patanjali chose a clear crystal as his picture. In this lesson a clear crystal of corundum takes its whole colour from a few atoms held inside it.)
+- **Nagarjuna, the Mulamadhyamakakarika, a Buddhist text of about the 100s or 200s CE:** Nothing has a nature of its own, apart from everything else. Each thing is what it is through the conditions it depends on. (The lesson found no colour that a metal has alone. Each colour depended on neighbours and light. Nagarjuna says this of everything, which goes further than the chemistry does.)
+- Science (settled): The atoms packed around a metal atom set which colours of light the metal absorbs. The same metal gives different colours with different neighbours.
+- Science (idea): The picture of neighbours pushing electron levels apart explains most colours. It treats neighbours too simply and is kept as a model.
+- Science (open): Why living beings came to use iron, magnesium, copper and cobalt at the centre of their rings is still open.
+- Other view, Galileo Galilei, in his book The Assayer of 1623, and many physicists since: Colours are not in things at all. A stone has only shape, size and motion in its parts. Colour exists only in the one who sees. On this view the lesson describes which light a ruby sends out, and the redness itself is added by the eye and brain.
+- Practice, In what company? (3 min): Sit with your child near a window. Pick one coloured thing: a leaf, a steel tumbler, a red cloth. Look at it quietly for five slow breaths. Then carry it into shade, and then under a lamp. Ask: did the colour change? Did the thing change? What was the colour made of each time?
+- Ask: Is a colour something a thing has, or something that happens when a thing, its neighbours and light meet?
+- Ask: The blue jackal was the same jackal. What did the forest animals take the colour to mean?
+- Ask: The iron in your blood changes colour as it picks up and lets go of oxygen. What else about you depends on what you are holding?
 
 ## Deep and big questions
-- *deep:* If a thing's colour depends on its surroundings, is the colour a fact about the thing? (hint: Think about the chromium in the two stones. The chromium atom is the same.)
-- *big:* Why do we care more about a red stone than about the same red in a drop of blood? (hint: Rarity, hardness and work. Ask who decided a ruby was worth more.)
-- *deep:* Is it fair to call the field idea true when the chemists who use it call it a model? (hint: Compare a model that predicts well with a picture that is exactly right.)
-- *big:* Living things use iron, magnesium, copper and cobalt at the middle of their rings. Why those four? (hint: Think about which metals were easy to find in sea water long ago.)
-- *big:* Should we spend money on a magnet that only works far colder than a freezer? (hint: Many useful things began as laboratory curiosities. Many others stayed curiosities.)
+- *deep:* Chromium is red in a ruby and green in an emerald. So what colour is chromium? (hint: Ask whether the question has an answer if you are not told what is around the chromium.)
+- *deep:* If a thing's colour depends on its neighbours and on the light, is the colour a fact about the thing? (hint: Think of the ruby under white light and under green light. What stayed the same about the ruby?)
+- *big:* Your blood and a leaf carry almost the same ring, with iron in one and magnesium in the other. Why would animals and plants share a plan? (hint: Think about where animals and plants came from, very long ago.)
+- *big:* The dyers, the Bidri workers and the mirror makers got their chemistry right without knowing about atoms. Did they know the chemistry? (hint: Ask what 'knowing' needs: being able to do it, or being able to explain it.)
+- *big:* A ruby and a drop of blood are both red because of a metal atom and its neighbours. Why do people treasure one and wash off the other? (hint: List what makes a ruby costly. Then ask which of the two you could live without.)
+- *deep:* Chemists call their shelf picture of electrons a model, and they know it leaves things out. Is it fair to call a model true? (hint: Compare a map that gets you home with a photograph of every street.)
+- *deep:* The same single electrons give a metal atom its colour and its magnetism. Are colour and magnetism two things, or one thing seen in two ways? (hint: Think of blood: when oxygen joins the iron, both the colour and the magnetism change together.)
+- *big:* The names of the people who made the Delhi pillar and the zinc of Zawar were never written down. Who should be credited for a discovery made by many unnamed people? (hint: Think about who is named on a temple, a bridge or a book, and who did the work.)
 
 ## Story: The Pot That Gave Two Colours
-*Read it in one sitting if you can. The turn comes at the line where the second cloth comes out of the pot.*
+*A made-up story set in a dyer's yard in Tamil Nadu. Kayal, Sornam and Pacchai are imagined. The dyeing is real: kadukai (myrobalan) gives pale yellow on plain cotton and grey to black on cotton that has first been dipped in iron water, and dyers do keep a pot of scrap iron and jaggery in water for this. The adults handle the dye pot.*
 
 Kayal was eleven, and she had been told twice already not to put her hands in the pot.
 
@@ -278,15 +376,13 @@ She wrote the four counts in the back of her notebook so she would not forget th
 
 **For the parent:** The dye pot was the same for every cloth. What changed the colour was the iron already sitting in the cloth, holding the dye.
 
-- Ask: Why was Kayal sure at first that her aunt had swapped the cloths?
-- Ask: What did the bucket of nails and jaggery put into the cloth?
-- Ask: Kayal cut four squares and used four different soaking times. What was she testing?
-- Ask: Pacchai says she learned it the slow way. What is the slow way, and what is the quicker way Kayal used?
+- Ask: Kayal first thought her aunt had swapped the cloths. What made that easier to believe than the truth?
+- Ask: Pacchai learned the rule 'the slow way', over years. Kayal tested it in one day with four squares. What did each of them know at the end that the other did not?
 
 ## Games
 ### g1 · Which Metal Is It? A card game of colours (20 min)
 - **rules:** Read the front aloud, name a metal and give one reason, then turn the card over.; A correct metal with a reason scores two. A correct metal with no reason scores one.; Saying no metal correctly scores three, because those cards are the traps.; If two players disagree, both say their reason and the rest of the table votes before the card is turned.; With three players, read the sixteenth card aloud together and score it for nobody, so everyone has had five cards. With two or four players, every player gets the same number of cards.
-- **Printable cards: Sixteen two sided cards: the colour on the front, the metal on the back:** The red of a ruby. (back: Chromium, squeezed tightly among six oxygen atoms in corundum.); The green of an emerald. (back: Chromium again, held more loosely in beryl. Same metal as the ruby.); The red of your blood. (back: Iron, at the middle of a ring made of four smaller rings.); The green of a mango leaf. (back: Magnesium, at the middle of the same kind of ring.); The blue of an octopus's blood when she is carrying oxygen. (back: Copper, in pairs, in a substance called haemocyanin.); The blue green crust on an old copper tap. (back: Copper, joined to oxygen and water and whatever else is in the air.); The orange brown of rust on a gate. (back: Iron, joined to oxygen and water.); The deep blue of copper sulphate crystals, seen in a photograph. (back: Copper, with water packed around every copper ion.); The white of copper sulphate powder after a laboratory dries it. (back: The same copper, with the water gone. No water means no blue.); The blue of a sapphire. (back: Iron and titanium together, in the same corundum that makes a ruby.); The yellow of turmeric. (back: No metal. A carbon based substance does this one.); The deep red of beetroot. (back: No metal. Another carbon based substance.); The blue of old jeans. (back: No metal. Indigo is a carbon based dye.); The black of cloth dyed with kadukai and iron water. (back: Iron, held by the tannins from the nuts.); The red of vitamin B12, which is why some B12 tablets are pink. (back: Cobalt, in a close cousin of the chlorophyll ring.); The deep blue of the paint called Prussian blue. (back: Iron, in two different forms side by side, with an electron jumping between them.)
+- **Printable cards: Sixteen two sided cards: the colour on the front, the metal on the back:** The red of a ruby. (back: Chromium, squeezed tightly among six oxygen atoms in corundum.); The green of an emerald. (back: Chromium again, held more loosely in beryl. Same metal as the ruby.); The red of your blood. (back: Iron, at the middle of a flat ring held by four nitrogen atoms.); The green of a mango leaf. (back: Magnesium, at the middle of the same kind of ring.); The blue of an octopus's blood when she is carrying oxygen. (back: Copper, in pairs, in a substance called haemocyanin.); The blue green crust on an old copper tap. (back: Copper, joined to oxygen and water and whatever else is in the air.); The orange brown of rust on a gate. (back: Iron, joined to oxygen and water.); The deep blue of copper sulphate crystals, seen in a photograph. (back: Copper, with water packed around every copper atom.); The white of copper sulphate powder after a laboratory dries it. (back: The same copper, with the water gone. No water means no blue.); The blue of a sapphire. (back: Iron and titanium together, in the same corundum that makes a ruby.); The yellow of turmeric. (back: No metal. A carbon based substance does this one.); The deep red of beetroot. (back: No metal. Another carbon based substance.); The blue of old jeans. (back: No metal. Indigo is a carbon based dye.); The black of cloth dyed with kadukai and iron water. (back: Iron, held by the tannins from the nuts.); The deep black of a Bidri vase. (back: A zinc alloy whose surface took new neighbours from a paste made with soil from the walls of Bidar fort. The silver in it stays silver.); The deep blue of the paint called Prussian blue. (back: Iron, in two different forms side by side, with an electron jumping between them.)
 - **g1s1 (5 min)**  
   *Parent does:* 1. Shuffle the cards and stack them with the colour showing. 2. Read the five rules aloud. 3. Decide who goes first.  
   *Parent says:* Three of these cards have no metal behind them. Watch out for them.  
@@ -303,13 +399,18 @@ She wrote the four counts in the back of her notebook so she would not forget th
   - Ask: Which card shows one metal with and without its neighbours? (good: The blue crystals and the white powder, both copper sulphate.)
 
 ## Experiments
-### e1 · The Ink That Makes Itself: iron in four cups (45 min, 3 days)
+### e1 · The Ink That Makes Itself: iron in four cups (55 min, 3 days)
 - **question:** Does iron water turn tea black, and does it matter what else is already in the cup?
 - **predict:** Write down what colour you think each of the four cups will be, and why you think so.
 - **fair test:** Use the same amount of tea in every cup, from the same jar. Add the same number of drops of iron water to cups two, three and four. Stir each one the same number of turns and hold every cup against the same white paper when you judge the colour.
 - **record:** Fill in your table for all four cups. Then write one line saying which cup went darkest and which barely changed.
 - **results table:** Cup | What was in it first | Colour before the iron water | Colour after the iron water
 - **schedule:** day 1: Start the iron water (nails in vinegar) and the cold brewed tea. (10 min); day 3: Strain the tea and run the four cups, then write with your ink. (45 min)
+- **s0 (10 min)**  
+  *Parent does:* Day 1. 1. Put four iron nails, rusty if you have them, in a jar and cover them with white vinegar. 2. Put the lid on loosely and leave the jar in a corner. 3. Put the tea dust in cold water in a second jar and leave it for the two days.  
+  *Parent says:* Iron needs a few days to go into the vinegar. We start it now and use it on day 3.  
+  *Child mode:* Put the nails in a jar of vinegar. Put the tea dust in cold water.
+  - Note: The vinegar turns pale orange as iron goes into it. Rusty nails work fastest, and two days is usually enough. If the liquid is still clear, wait one more day. Nothing is heated.
 - **s1 (10 min) · grown-up needed**  
   *Parent does:* 1. Strain the cold brewed tea. 2. Set out your four cups and label them. 3. Pour the same amount of cold tea into each cup.  
   *Parent says:* Tea leaves hold substances called tannins. The same kind of substance is in the kadukai nuts in the story.  
@@ -384,7 +485,7 @@ She wrote the four counts in the back of her notebook so she would not forget th
   *Child mode:* Write down the rule you were using, in your own words.
 ### a2 · Two Rings, Two Metals: build the ring on paper (35 min)
 - **a2s1 (15 min)**  
-  *Parent does:* 1. Cut and glue the first ring from four green pieces. 2. Cut and glue the second ring from four red pieces. 3. Check that a button sits in the middle of each one.  
+  *Parent does:* 1. Cut four green pieces and glue them in a ring, leaving a space in the middle. These are four nitrogen neighbours. 2. Cut four red pieces and glue them in a second ring in the same way. 3. Check that a button sits in the middle of each one.  
   *Parent says:* Each five sided piece stands for one small ring of atoms. Four of them joined in a circle is the plan both substances use.  
   *Child mode:* Build two rings that look the same apart from their colour.
 - **a2s2 (12 min)**  
@@ -470,64 +571,65 @@ She wrote the four counts in the back of her notebook so she would not forget th
 ## Worksheets
 ### Metals and colours (core) (core, 15 questions)
 1. (mcq) Where does the colour of a ruby come from?  
-   Options: Red light made inside the stone / A few chromium atoms spread through it / A red coating on the outside  
-   **Answer:** A few chromium atoms spread through it. *Why:* The chromium sits in place of a small share of the aluminium atoms.
+   Options: Red light made inside the stone / A few chromium atoms spread through it / A red coating on the outside / Red dye soaked in by the jeweller  
+   **Answer:** A few chromium atoms spread through it. *Why:* A few of the aluminium places in the crystal hold chromium atoms instead, and those atoms absorb some light.
 2. (fill) A thing looks coloured because it ____ part of the light that falls on it.  
    **Answer:** ['absorbs']. *Why:* The rest of the light reaches your eye, and that is the colour you see.
-3. (truefalse) Copper sulphate crystals are blue because water is among the neighbours packed around each copper ion.  
+3. (truefalse) Copper sulphate crystals are blue because water is among the neighbours packed around each copper atom.  
    **Answer:** True. *Why:* A laboratory can drive the water off, and then the same copper is a white powder.
 4. (mcq) Which metal is at the middle of chlorophyll?  
-   Options: Iron / Copper / Magnesium  
-   **Answer:** Magnesium. *Why:* Iron is at the middle of haem instead, in the same kind of ring.
-5. (count) Suppose a stone holds chromium in one aluminium place in every hundred. How many chromium atoms sit in four hundred places?  
-   **Answer:** 4. *Why:* One in every hundred means four in four hundred.
+   Options: Iron / Copper / Calcium / Magnesium  
+   **Answer:** Magnesium. *Why:* Iron is at the middle of haem instead, in the same kind of flat ring.
+5. (fill) A substance made of only one kind of atom is called an ____.  
+   **Answer:** ['element']. *Why:* Copper, iron, gold, oxygen and carbon are elements. A compound joins atoms of different elements.
 6. (mcq) An octopus's blood turns blue when she carries oxygen. Why?  
-   Options: She uses copper instead of iron / Her blood is cold / The sea stains it  
-   **Answer:** She uses copper instead of iron. *Why:* Her substance is haemocyanin, which holds pairs of copper atoms.
-7. (mcq) A molecule sized magnet only keeps its direction when it is  
-   Options: very hot / in water / very cold  
-   **Answer:** very cold. *Why:* The best of them lose it above about 80 kelvin.
+   Options: She uses copper instead of iron / Her blood is cold / The sea stains it / She has no blood vessels  
+   **Answer:** She uses copper instead of iron. *Why:* Her substance is haemocyanin, which holds pairs of copper atoms and holds oxygen between them.
+7. (mcq) A molecule-sized magnet keeps its direction only when it is  
+   Options: Very hot / In water / Very cold / Spinning fast  
+   **Answer:** Very cold. *Why:* The best of them keep their direction below about 80 kelvin, which is close to 193 degrees below zero Celsius.
 8. (write) Name one thing a metal is used for in Indian dyeing, and say what it does.  
    **Answer:** A mordant such as alum or iron is used to lock the dye into the cloth, and it changes the dye's colour as well.. *Why:* The mordant is the real decision in dyeing work.
 9. (match) Match each colour to the metal behind it.  
-   **Answer:** red blood → iron; green leaf → magnesium; blue green crust on a tap → copper. *Why:* Three of the commonest colours around you, and three different metals.
+   **Answer:** red blood → iron; green leaf → magnesium; blue-green crust on a tap → copper. *Why:* Three of the commonest colours around you, and three different metals.
 10. (sort) Sort these into colours with a metal behind them and colours without.  
    **Answer:** rust → metal behind it; turmeric → no metal; a ruby → metal behind it; beetroot → no metal. *Why:* Rust and ruby have metals. Turmeric and beetroot are coloured by carbon based substances.
-11. (mcq) You add iron water to strong tea and it goes almost black. What changed?  
-   Options: The iron turned into another metal / What is holding the iron atoms / The tea got stronger  
-   **Answer:** What is holding the iron atoms. *Why:* Same iron, new neighbours, new colour. That is the lesson in one cup.
+11. (mcq) A copper vessel left in a damp place grows a blue-green crust. What is the crust?  
+   Options: Paint that has flaked off / A new compound of copper with oxygen, water and carbon dioxide / Copper turned into a different metal / Salt left by the water  
+   **Answer:** A new compound of copper with oxygen, water and carbon dioxide. *Why:* Copper atoms joined with oxygen, water and a gas from the air. The crust is a new compound with its own colour, and the copper under it is unchanged.
 12. (draw) Draw the ring that chlorophyll and haem share, and put the right metal at the middle of each.  
-   **Answer:** Two rings built from four smaller rings, one with magnesium at the centre and one with iron.. *Why:* Drawing it is the quickest way to remember that the ring is shared.
-13. (mcq) Which pair of stones is coloured by the same metal?  
-   Options: Ruby and emerald / Ruby and sapphire / Emerald and beetroot  
-   **Answer:** Ruby and emerald. *Why:* Both hold chromium. The squeeze on it differs, so one is red and one is green.
+   **Answer:** Two flat rings, each with four nitrogen atoms around a metal at the centre, one with magnesium at the middle and one with iron.. *Why:* Drawing it is the quickest way to remember that the plan is shared and the metal differs.
+13. (mcq) A blue sapphire and a ruby are both corundum. What makes them different colours?  
+   Options: One is made of aluminium and the other of copper / The ruby is painted red / The sapphire is a different metal / Different atoms mixed in: iron and titanium, or chromium  
+   **Answer:** Different atoms mixed in: iron and titanium, or chromium. *Why:* Corundum is colourless when pure. A little chromium makes it red. A little iron and a little titanium make it blue.
 14. (fill) A metal salt used to fix a dye to cloth is called a ____.  
    **Answer:** ['mordant']. *Why:* Alum and iron are the two used most in India.
 15. (write) A friend says a ruby makes red light. Correct them in one sentence.  
    **Answer:** A ruby does not make any light. It takes much of the blue, green and yellow out of the light that falls on it and leaves the red.. *Why:* Nothing is made. Something is removed.
 ### Metals and colours (stretch) (stretch, 15 questions)
 1. (mcq) Ruby and emerald both hold chromium. What makes one red and one green?  
-   Options: The amount of chromium / The age of the stone / How closely the oxygen atoms around the chromium are held  
-   **Answer:** How closely the oxygen atoms around the chromium are held. *Why:* Tighter oxygens in corundum, looser in beryl, so different colours are absorbed.
-2. (fill) Alfred Werner showed that a metal atom holds a fixed number of ____ in a definite shape.  
-   **Answer:** ['neighbours']. *Why:* Most often six, at the corners of two pyramids joined base to base.
-3. (truefalse) Taking the magnesium out of chlorophyll leaves the green unchanged.  
-   **Answer:** False. *Why:* The green turns a dull olive brown, which is what a sour dressing does to spinach.
-4. (mcq) Why did Jorgensen's chain idea fail?  
-   Options: It gave no reason for two colours from one formula / It was never tested / It needed six neighbours  
-   **Answer:** It gave no reason for two colours from one formula. *Why:* Werner's shape allows exactly two arrangements, which matched the two colours.
+   Options: The amount of chromium / The age of the stone / The size of the stone / How tightly the oxygen atoms around the chromium are held  
+   **Answer:** How tightly the oxygen atoms around the chromium are held. *Why:* Tighter oxygens in corundum, looser in beryl, so different colours are absorbed.
+2. (fill) Alfred Werner proposed that a metal atom holds a fixed number of ____ in a fixed shape.  
+   **Answer:** ['neighbours']. *Why:* Most often six: four in a square, one above and one below.
+3. (truefalse) Chlorophyll and haem both have a flat ring with one metal atom at the middle, held by four nitrogen neighbours.  
+   **Answer:** True. *Why:* The plan is the same. The metal is magnesium in chlorophyll and iron in haem.
+4. (mcq) Two cobalt compounds had the same atoms, one green and one purple. What did Werner propose?  
+   Options: Six neighbours can sit in two different arrangements / The two were the same compound / Purple cobalt holds more atoms / Colour has nothing to do with neighbours  
+   **Answer:** Six neighbours can sit in two different arrangements. *Why:* Two chlorine neighbours can sit side by side or on opposite sides. Two arrangements give two colours.
 5. (order) Put these steps of the dye book in the order you do them.  
    **Answer:** ['soak squares in iron water and alum water', 'dye all six squares in one tea bath', 'wash one square from each pair', 'compare each washed square with its partner in daylight']. *Why:* The metal goes on the cloth before the dye, and the comparison comes last.
-6. (mcq) In the three dish study, which dish is the fair comparison for the vinegar and salt dish?  
-   Options: The dry dish / The plain water dish / No comparison is needed  
+6. (mcq) In the three-dish study, which dish is the fair comparison for the vinegar and salt dish?  
+   Options: The dry dish / The dish with no copper / The plain water dish / No comparison is needed  
    **Answer:** The plain water dish. *Why:* It is wet in the same way, without the vinegar and salt.
-7. (write) The field model is called a model, not a law. Give one thing it gets right and one thing it misses.  
-   **Answer:** It gets the ruby and emerald pair right from the measured distances. It misses colours that come from an electron jumping between two metal atoms.. *Why:* Knowing what a model misses is as useful as knowing what it explains.
-8. (count) Your ink recipe uses 5 drops of iron water for 50 millilitres of tea. How many drops for 200 millilitres?  
-   **Answer:** 20. *Why:* 200 is four times 50, so multiply the drops by four.
+7. (write) The shelf picture of colour is called a model. Give one thing it explains and one thing it misses.  
+   **Answer:** It explains why ruby and emerald differ: closer neighbours push the shelves further apart. It misses colours made when an electron hops between two metal atoms, such as Prussian blue.. *Why:* Knowing what a model misses is as useful as knowing what it explains.
+8. (mcq) A white cloth and a black cloth lie in the sun. Which statement is right?  
+   Options: The white cloth absorbs more light / Black absorbs more light, and white sends back more / Neither absorbs any light / Both absorb the same  
+   **Answer:** Black absorbs more light, and white sends back more. *Why:* A black thing absorbs nearly every colour, and a white thing absorbs almost none. A coloured thing sits between.
 9. (mcq) Which of these is coloured without any metal at all?  
-   Options: Indigo on jeans / Rust on a gate / A blue sapphire  
-   **Answer:** Indigo on jeans. *Why:* Indigo is a carbon based dye. No metal sits at the middle of it.
+   Options: Rust on a gate / A blue sapphire / A ruby / Indigo on jeans  
+   **Answer:** Indigo on jeans. *Why:* Indigo is a dye built mostly of carbon. No metal sits at the middle of it.
 10. (match) Match each living thing to the metal it carries oxygen or catches light with.  
    **Answer:** a child → iron; an octopus → copper; a mango leaf, for catching light instead → magnesium. *Why:* Iron, copper and magnesium, all in rings or pairs held by something bigger.
 11. (perspective) Should a school teach the field model as if it were true?  
@@ -538,45 +640,45 @@ She wrote the four counts in the back of her notebook so she would not forget th
    **Answer:** True. *Why:* That is the attraction of it. The cold is what stops it being used.
 14. (draw) Draw Werner's arrangement: one metal atom with six neighbours around it.  
    **Answer:** A central sphere with four neighbours in a square around it and one above and one below.. *Why:* This shape is behind the chromium in a ruby, the copper in solution and the cobalt compounds.
-15. (mcq) Which Indian dyeing result shows the mordant deciding the colour?  
-   Options: Kadukai gives yellow always / Iron water alone dyes cloth black / Kadukai with alum gives yellow and with iron gives black  
-   **Answer:** Kadukai with alum gives yellow and with iron gives black. *Why:* One dye pot, two mordants, two colours. That is the story in this lesson.
+15. (mcq) A dyer wants cloth dyed in kadukai to come out grey to black. Which mordant should she use?  
+   Options: Iron water / Plain water / Salt water / Alum water  
+   **Answer:** Iron water. *Why:* Kadukai with iron gives grey to black, and with alum it gives yellow.
 ### Metals and colours (challenge) (challenge, 15 questions)
 1. (mcq) Someone says a stone's colour tells you its metal. What is the best single answer?  
-   Options: Chromium gives red in ruby and green in emerald / Colours are hard to see / All stones hold iron  
-   **Answer:** Chromium gives red in ruby and green in emerald. *Why:* One counter example settles it. A colour is a question, not an answer.
+   Options: Chromium gives red in ruby and green in emerald / Colours are hard to see / All stones hold iron / Red stones hold only copper  
+   **Answer:** Chromium gives red in ruby and green in emerald. *Why:* One counter-example settles it. Same metal, two colours.
 2. (write) Explain in three sentences why a ruby is red, using the words absorb, chromium and neighbours.  
-   **Answer:** A ruby holds chromium among six oxygen neighbours. Those neighbours are held closely, which makes the chromium absorb green light. The light left over for your eye is red.. *Why:* If you can write these three sentences you have the heart of the lesson.
-3. (mcq) In the three dish study, the dry dish barely changed in three days. What does that show?  
-   Options: Copper cannot change colour / Air alone works very slowly without water / The dish was wrong  
-   **Answer:** Air alone works very slowly without water. *Why:* Water and salt speed the work up. The dry dish is the slow comparison.
+   **Answer:** A ruby holds chromium among six oxygen neighbours. Those neighbours are held closely, which makes the chromium absorb violet and yellow-green light. The light left over for your eye is mostly red.. *Why:* If you can write these three sentences you have the heart of the lesson.
+3. (mcq) In the three-dish study, the dry dish barely changed in three days. What does that show?  
+   Options: Copper cannot change colour / The dish was wrong / Air alone works very slowly without water / Dry copper never changes  
+   **Answer:** Air alone works very slowly without water. *Why:* Water and salt speed the change up. The dry dish is the slow comparison.
 4. (perspective) Is a one molecule magnet worth public money today?  
    **Answer:** The first view takes more account of what we do not yet know, because it values what is learnt on the way.. *Why:* The first view values what is learnt along the way, even if nothing is built soon.
 5. (count) A single molecule magnet holds twelve manganese atoms. How many manganese atoms in three hundred such molecules?  
    **Answer:** 3600. *Why:* Multiply twelve by three hundred.
-6. (mcq) Why does your iron ink turn browner over many years?  
-   Options: The paper absorbs the ink / Tannins fade in the dark / The iron slowly changes form on the paper  
-   **Answer:** The iron slowly changes form on the paper. *Why:* Old letters show this. The iron does not stay in one form forever.
-7. (fill) Vitamin B12 is built on a close cousin of the chlorophyll ring, with ____ at its middle.  
-   **Answer:** ['cobalt']. *Why:* A fourth metal, doing a fourth job, in the same family of rings.
+6. (mcq) Lemon juice is added to the tea before the iron water, and the black is weaker. Why?  
+   Options: Lemon turns iron into another metal / The acid makes it harder for the tannins to hold the iron / Lemon makes the tea stronger / Lemon is a dye  
+   **Answer:** The acid makes it harder for the tannins to hold the iron. *Why:* Without a good grip from the tannins, the iron keeps its pale colour.
+7. (fill) An octopus has blue blood because her haemocyanin holds ____ atoms in pairs.  
+   **Answer:** ['copper']. *Why:* One oxygen molecule is held between the two copper atoms of each pair.
 8. (write) Your friend says blood is blue inside the body. Answer them in two sentences, kindly.  
    **Answer:** Human blood holds iron and is red everywhere in the body, and dark red when it has given up its oxygen. An octopus really does have blue blood, because it carries oxygen on copper instead.. *Why:* The claim is wrong about people and right about a different animal.
-9. (mcq) Which change would turn blue copper sulphate white?  
-   Options: Adding more water / Driving off the water around each copper ion / Cooling it  
-   **Answer:** Driving off the water around each copper ion. *Why:* In a laboratory, heating does it, and the last water only leaves near 200 degrees Celsius.
-10. (order) Put the steps of the ink study in the order you did them.  
-   **Answer:** ['pour equal cold tea into four cups', 'add lemon to cup three and alum to cup four', 'add iron water to cups two, three and four', 'order the cups from palest to darkest']. *Why:* Setting up the differences before adding the iron is what makes it a fair test.
+9. (mcq) Which change would turn blue copper sulphate white, in a laboratory?  
+   Options: Adding more water / Cooling it / Shining light on it / Driving off the water around each copper atom  
+   **Answer:** Driving off the water around each copper atom. *Why:* The blue needs water. Drive the water off, and a white powder is left.
+10. (match) Match each craft to the place that is known for it.  
+   **Answer:** Aranmula kannadi, a metal mirror → Kerala; Bidri ware, silver on a black zinc alloy → Bidar in Karnataka; Zinc made by distillation in clay pots → Zawar near Udaipur in Rajasthan; Cast bronze images by the wax and clay method → Swamimalai in Tamil Nadu. *Why:* Each craft belongs to families of skilled metalworkers who deserve the credit.
 11. (sort) Sort these claims by whether chemists agree about them.  
    **Answer:** chromium colours both ruby and emerald → agreed; a new colour can be designed on a computer and be certain → still argued about; chlorophyll holds magnesium → agreed; one molecule magnets will hold data one day → still argued about. *Why:* Two settled facts and two live arguments.
 12. (draw) Draw your three dishes on day 1 and on day 3, with their labels.  
    **Answer:** Six small drawings in two rows of three, with the vinegar and salt piece blue green by day 3.. *Why:* A before and after drawing is a result, not a decoration.
 13. (label) Label this drawing of a copper ion in solution.  
-   **Answer:** ['copper ion: the metal atom at the centre, carrying a charge', 'water neighbour: one of the six water pieces holding on around it', "the gap where a neighbour could be swapped: the faint shape, where another piece can take a water's place"]. *Why:* Swapping those neighbours is how chemists change the colour on purpose.
+   **Answer:** ['copper atom: the metal atom at the centre', 'water neighbour: one of the water pieces holding on around it', "the gap where a neighbour could be swapped: the faint shape, where another piece can take a water's place"]. *Why:* Swapping those neighbours is how chemists change the colour on purpose.
 14. (truefalse) A mordant changes only how well a dye sticks, not its colour.  
    **Answer:** False. *Why:* It changes both. The metal becomes a neighbour of the dye, so the colour changes too.
-15. (mcq) What is the most useful question to ask about any strong colour?  
-   Options: Which metal, and what is holding it? / Is it bright or dull? / Is it natural or artificial?  
-   **Answer:** Which metal, and what is holding it?. *Why:* That question is the whole lesson, and it works on stones, blood and cloth.
+15. (mcq) What is the most useful question to ask about a strong colour?  
+   Options: Is a metal behind it, and what is packed around the metal? / Is it bright or dull? / Is it natural or made in a factory? / Is it warm or cool?  
+   **Answer:** Is a metal behind it, and what is packed around the metal?. *Why:* The question works on stones, blood and cloth, and it also lets you see when no metal is behind the colour.
 
 ## Videos
 - **How Do Gemstones ACTUALLY Get Their Color?** (Oria Gems, 2 min) id `nquEkTC2EZU`: A short look at how a metal atom sitting inside a clear stone gives the stone its colour. *Check:* 
@@ -584,64 +686,69 @@ She wrote the four counts in the back of her notebook so she would not forget th
 - **Why is the Statue of Liberty Green?** (Reactions, 4 min) id `_ZSLrXtg1-o`: Copper meeting air and water makes a green crust, the same change as the three dish study. *Check:* 
 
 ## Quiz
-1. (mcq) A ruby and an emerald are coloured by the same metal. Which one?  
-   Options: Iron / Chromium / Copper  
-   **Answer:** Chromium. *Why:* A small share of the aluminium places in each stone holds chromium.
-2. (mcq) What is at the middle of the colour in a ruby, in blood and in a leaf?  
-   Options: A lump of metal / A gas / A single metal atom held by something bigger  
-   **Answer:** A single metal atom held by something bigger. *Why:* Spread thin and held in place, not in lumps.
-3. (mcq) In the ink study, what made the tea go almost black?  
-   Options: Iron atoms held by the tannins / More tea leaves / The stirring  
-   **Answer:** Iron atoms held by the tannins. *Why:* Iron water on its own is pale orange.
-4. (mcq) In the three dish study, which piece of copper changed most?  
-   Options: The one on plain water / The dry one / The one on vinegar and salt  
-   **Answer:** The one on vinegar and salt. *Why:* New neighbours arrive fastest when there is water and salt.
-5. (mcq) Why does a leaf look green?  
-   Options: It makes green light / It absorbs red and blue light and leaves the green / It is painted  
-   **Answer:** It absorbs red and blue light and leaves the green. *Why:* Nothing makes the colour. The rest of the light is removed.
-6. (mcq) A thing that absorbs almost every colour looks  
-   Options: black / white / blue  
-   **Answer:** black. *Why:* Nothing much is left for your eye.
-7. (mcq) Which metal does haemoglobin use to carry oxygen?  
-   Options: Copper / Magnesium / Iron  
-   **Answer:** Iron. *Why:* It sits at the middle of a ring built from four smaller rings.
-8. (mcq) An octopus's blood turns blue because she uses  
-   Options: copper / iron / cobalt  
-   **Answer:** copper. *Why:* Her substance is haemocyanin, with pairs of copper atoms.
-9. (mcq) A single molecule magnet loses its direction when it is  
-   Options: cooled / warmed / shaken  
-   **Answer:** warmed. *Why:* The first needed to be colder than about four kelvin, and the best now work below about 80 kelvin.
-10. (mcq) How many manganese atoms are in the molecule that first showed this effect?  
-   Options: Two / A hundred / Twelve  
-   **Answer:** Twelve. *Why:* A cube of four ringed by eight others.
-11. (mcq) What is a mordant?  
-   Options: A kind of cloth / A metal salt that fixes a dye and changes its colour / A strong dye  
-   **Answer:** A metal salt that fixes a dye and changes its colour. *Why:* Alum and iron are the two used most in India.
-12. (mcq) Kadukai with alum gives yellow and kadukai with iron gives black. What does that show?  
-   Options: The mordant decides the colour / The dye was weak / Iron is black  
-   **Answer:** The mordant decides the colour. *Why:* One pot, two mordants, two colours.
+1. (mcq) An iron nail left in the rain slowly turns orange-brown and crumbly. What has happened?  
+   Options: The iron has turned into a different metal / Iron atoms have joined with oxygen to make a new compound / Orange paint has soaked into the nail / The nail has turned back into plain iron ore  
+   **Answer:** Iron atoms have joined with oxygen to make a new compound. *Why:* Iron atoms join with oxygen and water from the air. The compound they make is rust, which looks nothing like grey iron.
+2. (mcq) Table salt is made of sodium, a soft silvery metal, and chlorine, a green gas. What does this show?  
+   Options: Sodium keeps its silver colour inside salt / Salt is a mixture you can pick apart with your fingers / Chlorine is a metal / A compound can look nothing like the atoms in it  
+   **Answer:** A compound can look nothing like the atoms in it. *Why:* Salt is a new substance. It is neither soft, silvery nor green, so a metal atom inside a compound does not show the colour of the metal.
+3. (mcq) A hibiscus looks red in sunlight. What best explains why?  
+   Options: It absorbs most of the green and blue light and sends back the red / It makes red light inside itself / It adds red to the white light / It soaks up the red light and sends back the rest  
+   **Answer:** It absorbs most of the green and blue light and sends back the red. *Why:* A coloured thing does not add colour to light. It removes some colours, and your eye receives what remains.
+4. (mcq) A patch of cloth absorbs nearly all the light that falls on it. What colour does it look?  
+   Options: White / Bright yellow / Black / Clear  
+   **Answer:** Black. *Why:* Almost nothing is sent back to your eye, so the cloth looks black. A white cloth absorbs almost nothing.
+5. (mcq) Iron water is pale orange on its own. In cold tea it turns almost black. What changed?  
+   Options: The iron turned into another metal / What is packed around the iron atoms / The tea became stronger / The stirring made it dark  
+   **Answer:** What is packed around the iron atoms. *Why:* Substances from the tea, called tannins, took the place of water around each iron atom. Same iron, new neighbours, new colour.
+6. (mcq) Copper rests on tissue with vinegar and salt, on tissue with plain water, and on dry tissue. Which has most crust after three days?  
+   Options: The copper on plain water / The dry copper / All three the same / The copper on vinegar and salt  
+   **Answer:** The copper on vinegar and salt. *Why:* Vinegar and salt help the copper atoms find new neighbours fastest. The dry copper changes least.
+7. (mcq) A ruby and an emerald are coloured by the same metal. Which one?  
+   Options: Chromium / Iron / Copper / Magnesium  
+   **Answer:** Chromium. *Why:* Both crystals are colourless when pure. A few aluminium atoms are replaced by chromium atoms. The oxygen neighbours sit closer in ruby and further away in emerald.
+8. (mcq) Which pair of metals is matched correctly with its job?  
+   Options: Copper in haemoglobin, and iron in haemocyanin / Magnesium in haemoglobin, and iron in chlorophyll / Iron in haemoglobin, and magnesium in chlorophyll / Iron in haemocyanin, and copper in chlorophyll  
+   **Answer:** Iron in haemoglobin, and magnesium in chlorophyll. *Why:* Haemoglobin and chlorophyll share a ring with one metal at the middle, iron in haem and magnesium in chlorophyll. Haemocyanin uses pairs of copper atoms.
+9. (mcq) Two dyers soak cloth, one in alum and one in iron water, then use the same kadukai bath. What do they find?  
+   Options: Both come out the same colour / The two cloths come out different colours / Neither cloth takes any dye / Only the alum cloth takes dye  
+   **Answer:** The two cloths come out different colours. *Why:* The metal atom grips the dye molecule, so the colour depends on the metal. Alum gives yellow, and iron gives grey to black.
+10. (mcq) What do the artisans of Bidar rub on the zinc alloy to turn it a deep, soft black?  
+   Options: Ash from a furnace / A paste of soot from a lamp / Black paint / A paste made with soil from the old walls of Bidar fort  
+   **Answer:** A paste made with soil from the old walls of Bidar fort. *Why:* The soil gives the alloy new neighbours, and the surface turns black. The silver set into the cuts does not change.
+11. (mcq) A magnet made of one molecule keeps its direction only when it is  
+   Options: Very cold, far below the freezing point of water / Very hot / Shaken hard / Wet  
+   **Answer:** Very cold, far below the freezing point of water. *Why:* The first needed about 269 degrees below zero Celsius, and the best now work up to close to 193 below zero. Warmer than that, the direction is lost.
+12. (mcq) Which of these colours has no metal behind it?  
+   Options: The orange-brown of rust / The red of a ruby / The yellow of turmeric / The blue of a sapphire  
+   **Answer:** The yellow of turmeric. *Why:* Turmeric, beetroot and indigo get their colour from large molecules built mostly of carbon. Rust, ruby and sapphire all owe their colour to metal atoms.
 
 ## Applications
 - Dyers in Andhra Pradesh and Gujarat choose alum or iron to get three colours from one dye pot. That is the oldest working use of this chemistry.
 - Gem laboratories measure which colours a stone absorbs, to tell a natural stone from one grown in a factory.
 - Doctors measure the colour of blood through a fingertip clip, because haemoglobin with oxygen and without it absorb light differently.
 - Paint makers test new pigments in trays of real samples, because a strong colour that fades in sunlight is no use on a wall.
+- Families of metalworkers keep old crafts alive at Aranmula, Bidar, Swamimalai and Zawar. Their alloys and patinas give colour and shine without paint.
 
 ## Spotted around us
 - Look at an old brass or copper tap or lock in your house. The green patch on it is copper with new neighbours, and bright metal is still underneath.
-- Look at a bunch of greens that has been sitting in a sour dressing. The bright green has gone a drab olive, because the acid has pushed the magnesium out of the chlorophyll.
+- Look at a brass lamp, bell or kitchen vessel at home or in a temple. Notice its yellow colour. Copper is pink-brown and zinc is bluish-grey, and the alloy is neither.
 - Look at a rusty gate, an old iron nail or the edge of an iron tava. The orange brown is iron joined to oxygen and water, a new colour from the same metal.
+- On Deepavali night, watch the fireworks from a safe distance, with a grown-up beside you. Notice the red, green and blue stars. Each colour is a metal in the heat: strontium gives red, barium green and copper blue-green. Never go near them.
 
 ## Open questions
-- **Why do living things use iron, magnesium, copper and cobalt for their central atoms?** Which metals were easy to find in the early sea is part of the answer, and the rest is still argued about.
-- **Can a molecule sized magnet be made that works at room temperature?** Each new one holds its direction a little warmer, and nobody knows whether there is a limit.
-- **Can a brand new pigment be designed on a computer and be certain before it is made?** Predictions have got much better and makers still run trays of real samples to be sure.
-- **Why do some animals use copper for oxygen and their close relatives use iron?** Cold water with little oxygen in it suits copper, and that does not explain every case.
+- **Why do living beings use iron, magnesium, copper and cobalt at the centre of their rings, and not other metals?** Which metals were dissolved in the early seas is one part of the answer. Which metals can hold oxygen or catch light is another. How the two parts fit together is still argued.
+- **Can a molecule-sized magnet be made that works at room temperature?** Each record so far has needed a new kind of molecule. Nobody knows whether there is a limit that molecules cannot pass.
+- **Can the exact colour of a new compound be worked out before it is made?** The sums for electrons shared between a metal and its neighbours are too heavy to do exactly. Predictions improve each year, and makers still test real samples.
+- **Why do some animals carry oxygen with copper while their close relatives use iron?** Cold water with little oxygen may favour copper. That does not explain every case, and the history of how each group came to their metal is only partly known.
+- **Did the ironworkers who made the Delhi pillar intend it to resist rust?** No record of their aims survives. The phosphorus in the iron came from their ordinary method, and whether they chose that method for this reason cannot be shown.
 
 ## Questions to ask kids
 - If the same metal can look red or green, what else that you call a thing's own quality might really be about its surroundings?
 - Would you rather find out a new colour by accident or work it out on paper first? Say why.
 - Your blood and a leaf use the same ring with different metals. Does that make you and the plant relatives, or is one good design simply used twice?
+- An iron pillar in Delhi has stood in sun and monsoon for about 1,600 years with only a thin skin of rust. What would you want to find out about how it was made?
+- Brass is yellow, though copper is pink-brown and zinc is bluish-grey. What other mixtures change how a thing looks?
 
 ## Jokes
 - What is red in a ruby and green in an emerald? *Chromium, the same atom with different neighbours.*
@@ -681,9 +788,9 @@ What Is Holding You (sci.chemistry.L5): Topic-level song
 
 ## Warm-up
 - Look at the back of your hand. Why do the lines under the skin look blue when your blood is red? → The skin is doing that, not the blood. You will meet the blue blood claim properly in this lesson.
-- A ruby is red and an emerald is green. Guess whether they share a metal. → They do. Both are coloured by chromium, which surprises almost everyone.
+- What do we call a substance made of only one kind of atom? → An element. Copper, iron and oxygen are elements.
 - What colour is rust, and what colour is the iron it came from? → Orange brown, from grey metal. Same iron, new neighbours.
-- Why do you think a leaf is green rather than black? → It absorbs red and blue light well and leaves the green. A plant uses green light less well.
+- What is a patina? → A thin coloured crust that forms on a metal where it meets air, water or salt.
 - Have you seen a green patch on an old tap or lock at home? → That is copper joined to things in the air. You will grow some yourself in this lesson.
 - Could one single molecule work as a magnet, do you think? → It can, and only when it is very cold. That is the puzzle at the end of this lesson.
 
@@ -697,6 +804,7 @@ What Is Holding You (sci.chemistry.L5): Topic-level song
 - The two studies were designed for this unit, after checking that no other unit in the app uses them.
 - The dyeing story is built on ordinary Indian mordant practice with myrobalan, alum and iron water.
 - Not yet tried at home. The playtest notes say what to watch.
+- DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'.
 - The colours of rubies and emeralds, LibreTexts: about one aluminium place in a hundred holds chromium in each, the chromium sits among six oxygens, and the shorter chromium to oxygen distances in corundum give red while the longer ones in beryl give green.
 - Copper(II) sulfate, Wikipedia: the anhydrous form is white and the pentahydrate bright blue, with two waters lost near 63 degrees Celsius, two more near 109 and the last near 200.
 - Coloration, nitrogenous pigments, Britannica: haem holds a ferrous iron atom at its centre, the chlorophylls are magnesium porphyrin compounds, and every porphyrin is built on a large ring made from four pyrrole rings.
@@ -709,5 +817,15 @@ What Is Holding You (sci.chemistry.L5): Topic-level song
 - Complex ions and colour, Chemguide: copper sulphate solution is pale blue because it absorbs red light, and swapping water for ammonia around the copper deepens the blue by widening the gap the electrons must jump.
 - Guo and others, Science 2018: a dysprosium metallocene single molecule magnet with magnetic hysteresis up to 80 kelvin.
 - Indian metal traditions: Susan La Niece, Bidri ware and its black patina (2015); Sharada Srinivasan, Aranmula metal mirror (NIAS, 2023); Craddock and others on zinc at Zawar (via NIAS lectures); NIAS Metals and Civilizations on the Delhi iron pillar; Kerala GI listing for Aranmula Kannadi.
+- R. Balasubramaniam, 'On the corrosion resistance of the Delhi iron pillar', Corrosion Science 42, 2000.
+- P. T. Craddock, I. C. Freestone, L. K. Gurjar, A. Middleton and L. Willies, 'Zinc in India', in 2000 Years of Zinc and Brass, British Museum Occasional Paper 50, 1990.
+- G. Kirchhoff and R. Bunsen, 'Chemical analysis by observation of spectra', Annalen der Physik und Chemie 110, 1860; accounts of the 1868 eclipse observed at Guntur and the naming of helium.
+- L. Pauling and C. D. Coryell, 'The magnetic properties and structure of hemoglobin, oxyhemoglobin and carbonmonoxyhemoglobin', Proceedings of the National Academy of Sciences 22, 1936.
+- T. Lis, 'Preparation, structure, and magnetic properties of a dodecanuclear mixed-valence manganese carboxylate', Acta Crystallographica B 36, 1980.
+- A. E. Smith, H. Mizoguchi, K. Delaney, N. A. Spaldin, A. W. Sleight and M. A. Subramanian, 'Mn3+ in trigonal bipyramidal coordination: a new blue chromophore', Journal of the American Chemical Society 131, 2009.
+- H. Bethe, 'Termaufspaltung in Kristallen', Annalen der Physik 395, 1929; J. H. Van Vleck, The Theory of Electric and Magnetic Susceptibilities, 1932.
+- D. C. Hodgkin and colleagues, 'Structure of vitamin B12', Nature 178, 1956; R. Willstätter, Nobel lecture on chlorophyll, 1920 (prize of 1915).
 - The Panchatantra, Purnabhadra's recension of 1199 CE, Book 1, The Blue Jackal, English text on Wikisource.
 - The Yoga Sutras of Patanjali, sutra 1.41, BonGiovanni translation, sacred-texts.com.
+- Nagarjuna, Mulamadhyamakakarika (for example in the translation of Jay Garfield, The Fundamental Wisdom of the Middle Way, 1995).
+- Galileo Galilei, Il Saggiatore (The Assayer), 1623.

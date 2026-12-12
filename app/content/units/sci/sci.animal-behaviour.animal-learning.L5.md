@@ -3,7 +3,7 @@
 
 **Summary.** A dog runs to the kitchen when a biscuit tin rattles. A crow drops stones into a tube of water until a floating worm rises within reach. Are these the same kind of learning? You play the Clap Game, in which one person teaches another a secret action using only claps, and you find out what the learner really used. Then you follow how scientists studied learning from signals, from rewards, from watching others and from solving new problems, and where they still disagree.
 
-**Intro.** *A friend leaves the room. The rest of you pick a secret action, such as touching the water pot. When she comes back, nobody may speak or point. One person may clap each time she moves closer. Could she find the pot?* Most people find the pot within a few minutes, and many cannot say how they did it. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. They found that learning depends on signals, on rewards and, most of all, on surprise. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?
+**Intro.** *A friend leaves the room. The rest of you pick a secret action, such as touching the water pot. When she comes back, nobody may speak or point. One person may clap each time she moves closer. Could she find the pot?* Many people find the pot within a few minutes, and many cannot say how they did it. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. They found that learning depends on signals, on rewards and on surprise. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?
 
 ## Learning outcomes
 0. You will be able to say what learning is, and how scientists can tell that a being has learned something.
@@ -34,7 +34,7 @@
 - **Nerve cell**: A cell in the body that carries messages by tiny electrical and chemical signals. Another word is neuron. *e.g.* Nerve cells carry the message of a touch from your finger to your brain.
 - **Law of effect**: The idea that actions followed by good results become more likely. *e.g.* A cat who escapes a box by pulling a loop pulls the loop more quickly next time.
 - **Latent learning**: Learning that does not show until there is a reason to use it. *e.g.* You know the way to the shop from walking past, though nothing rewarded you for it.
-- **Cognitive map**: A picture of a place kept in the mind, built from moving about in it. *e.g.* A crow who has flown over a town can fly straight to a new food source.
+- **Cognitive map**: A picture of a place kept in the mind, built from moving about in it. *e.g.* A child who has often walked round a market can find the shortest way to a new shop.
 - **Instinctive drift**: The return of a trained animal to her own natural habits, even when they cost her the reward. *e.g.* A dog trained to fetch may still shake the toy as if she had caught it.
 - **Imitation**: Copying the move itself. *e.g.* A child copies each hand step used to open a lock.
 - **Emulation**: Copying the result and finding one's own way to reach it. *e.g.* A child sees a friend get water from a tap and finds her own way to turn it.
@@ -106,7 +106,7 @@ For sixty years people thought a link formed whenever two things happened togeth
 ### Certain brain cells in monkeys seem to signal the gap between what was expected and what came · *debated*
 **Definition:** A brain is built of nerve cells, which pass quick signals to one another. A nerve cell 'fires' when it sends a signal. Some nerve cells release a chemical called dopamine. In tests, these cells fire at a surprising reward and go quiet when an expected reward is missing.
 
-If learning follows surprise, can surprise be found inside a brain? In the 1990s CE, Wolfram Schultz and colleagues recorded single nerve cells in the brains of monkeys. These cells release a chemical called dopamine. First, a drop of juice arrived with no warning. The cells fired. Then a light was switched on before each drop. Once the monkey had learned this, the cells fired at the light and stayed calm at the juice. The juice was no longer a surprise. Last, the light came on and no juice followed. At the moment the juice was due, the cells went quiet. So these cells seem to signal the difference between what was expected and what came.
+If learning follows surprise, can surprise be found inside a brain? In the 1990s CE, Wolfram Schultz and colleagues recorded single nerve cells in the brains of monkeys. These cells release a chemical called dopamine. First, a drop of juice arrived with no warning. The cells fired. Then a light was switched on before each drop. Once the monkey had learned this, the cells fired at the light and stayed quiet at the juice. The juice was no longer a surprise. Last, the light came on and no juice followed. At the moment the juice was due, the cells went quiet. So these cells seem to signal the difference between what was expected and what came.
 - e.g. Juice that comes without warning: the cells fire.
 - e.g. Juice that comes after a light that always brings juice: the cells fire at the light, and not at the juice.
 - e.g. A light with no juice after it: the cells go quiet at the moment the juice was due.
@@ -147,7 +147,7 @@ Should a dog be taught with biscuits or with scolding? In 2020 CE a team led by 
 ### 'Superstition' in pigeons: did rewards that came by the clock teach odd habits? · *debated*
 **Definition:** When food arrives at fixed times, whatever the animal does, some animals develop odd repeated actions. Scientists disagree about whether chance rewards taught these actions.
 
-The next three cards show where rewards alone fall short. In 1948 CE, Skinner put hungry pigeons in boxes, one bird to a box. A machine dropped grain every 15 seconds, whatever the pigeon was doing. After a while, six of the eight pigeons were each repeating an odd action. One turned in circles. One kept pushing their head into a top corner. Skinner said the food had rewarded whatever each bird happened to be doing. He compared this to a person's lucky habit. In 1971 CE, John Staddon and Virginia Simmelhag repeated the test and watched more closely. Near the time food was due, every pigeon did much the same thing: pecking movements near the food tray. Those are what pigeons do when food is close.
+The next three cards show where rewards alone fall short. In 1948 CE, Skinner put hungry pigeons in boxes, one bird to a box. A machine dropped grain every 15 seconds, whatever the pigeon was doing. After a while, six of the eight pigeons were each repeating an odd action. One turned in circles. One kept thrusting her head into an upper corner. Skinner said the food had rewarded whatever each bird happened to be doing. He compared this to a person's lucky habit. In 1971 CE, John Staddon and Virginia Simmelhag repeated the test and watched more closely. Near the time food was due, every pigeon did much the same thing: pecking movements near the food tray. Those are what pigeons do when food is close.
 - e.g. One pigeon turned in circles between one delivery of grain and the next.
 - e.g. A bowler who took five wickets in a certain cap may wear that cap in every match afterwards.
 - e.g. A person who taps a lift button many times may feel the taps bring the lift sooner.
@@ -168,7 +168,7 @@ Does learning need a reward at all? In 1930 CE, Edward Tolman and Charles Honzik
 
 Can rewards build any action in any animal? Marian and Keller Breland found the limit. They trained a raccoon to pick up a coin and drop the coin into a metal box for food. With one coin, this went well. With two coins, the raccoon began to rub them together and dip them in and out of the box. She would not let go, though letting go was the only way to get fed. Raccoons rub and dip their food before eating. The coins had come to stand for food, and the food habit took over. Pigs trained with wooden coins began to push them along the ground with their snouts, as pigs do with food. The Brelands reported this in 1961 CE.
 - e.g. A raccoon rubs two coins together for minutes and loses her reward.
-- e.g. A pig drops a wooden coin and roots at the coin with their snout, when carrying it to a piggy bank would earn food.
+- e.g. A pig drops a wooden coin and roots at the coin with her snout, when carrying it to a piggy bank would earn food.
 - e.g. A dog taught to fetch a toy may stop to shake the toy hard, as dogs do with caught prey.
 - **Marian Breland and Keller Breland, in 1961 CE:** Rewards work on a body that already has the habits of her kind. A trainer has to work with those habits and cannot write over them.
 - **Strict followers of Skinner:** With a better-planned set of rewards, the wanted action could still be built. To them the drift shows a weak training plan and not a limit of rewards.
@@ -184,13 +184,13 @@ So far each learner learned from her own tries. Many animals also learn from oth
 ### A copied habit can spread through a group and outlast those who started it · *defined*
 **Definition:** A habit that members of a group learn from one another, and that lasts after its first users are gone, is called a tradition. Many scientists call the traditions of a group their culture.
 
-A copied habit can last longer than any one animal. In 1953 CE, on Koshima island in Japan, a young female macaque was seen washing sandy sweet potatoes in a stream. The researchers called her Imo. Her playmates and her mother took up washing first. Within some years most of the troop washed their potatoes, and infants born later learned from their mothers. In 2014 CE, Lucy Aplin and colleagues tested copying in wild great tits near Oxford. A puzzle box had a small door that slid left or right. Either way, a bird reached the worm inside. The team taught two birds in each area one way only. Soon most local birds opened the box, nearly all in the way their own area's first birds used. A year later that way remained.
+A copied habit can last longer than any one animal. In 1953 CE, on Koshima island in Japan, a young female macaque was seen washing sandy sweet potatoes in a stream. The researchers called her Imo. Her playmates and her mother took up washing first. Within some years most of the troop washed their potatoes, and infants born later learned from their mothers. In 2015 CE, Lucy Aplin and colleagues tested copying in wild great tits near Oxford. A puzzle box had a small door that slid left or right. Either way, a bird reached the worm inside. The team taught two birds in each area one way only. Soon most local birds opened the box, nearly all in the way their own area's first birds used. A year later that way remained.
 - e.g. Imo, a young female macaque, began washing sweet potatoes. The habit passed to her playmates and later to infants.
 - e.g. In one wood, great tits slid the door left. In another, they slid the door right. Both ways gave the same worm.
 - e.g. Birds who moved to a new area often switched to the way used by the birds there.
 - **Japanese researchers on Koshima, among them Masao Kawai, who wrote about the troop in 1965 CE:** Monkeys learned potato washing from one another, along lines of play and family. They called this a kind of culture, at a time when the word was kept for people.
 - **Bennett Galef, a Canadian psychologist, in 1990 CE:** Washing spread slowly, over years. Each monkey may have found washing alone, helped by people handing out potatoes near water. Slow spread does not prove copying.
-- **Lucy Aplin and colleagues, in 2014 CE:** In the great tit test, both ways worked equally well, so only copying explains why each area kept one way. This answers the doubt for these birds.
+- **Lucy Aplin and colleagues, in 2015 CE:** In the great tit test, both ways worked equally well, so only copying explains why each area kept one way. This answers the doubt for these birds.
 ### Solving a problem by seeing the answer, or by fast trying? Köhler and the chimpanzee Sultan · *debated*
 **Definition:** Solving a problem suddenly, as if seeing the answer, is called insight. Whether non-human animals have insight, or try things quickly and keep what works, is argued.
 
@@ -208,13 +208,13 @@ Many children in India know the story of the thirsty crow who drops pebbles into
 - e.g. New Caledonian crows chose heavy objects that sink, and left light ones that float.
 - e.g. The crows failed with a U-shaped tube, where the stone had to go into a different opening from the one with the worm.
 - **Christopher Bird and Nathan Emery, in 2009 CE:** The rooks solved the problem quickly and used bigger stones first. They seem to understand that stones push water up.
-- **Sarah Jelbert and colleagues, in 2014 CE:** The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. A child of about eight passes the U-tube test.
+- **Sarah Jelbert and colleagues, in 2014 CE:** The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. Children tend to pass a test like the U-tube only at about seven or eight years old.
 ### Other bodies, other answers: an octopus with coconut shells and an elephant with a cube · *debated*
 **Definition:** Animals with very different bodies solve problems in ways that suit those bodies. Whether they plan ahead, or try things and keep what works, is still argued.
 
 Crows and chimpanzees are not the only solvers. In 2009 CE, Julian Finn and colleagues reported on veined octopuses filmed off Indonesia. An octopus dug up half a coconut shell from the sea floor and carried the shell away, walking stiffly on arm tips. The shell was of no use while being carried. Later the octopus pulled two halves together and hid inside. In 2011 CE, Preston Foerder and colleagues reported on Kandula, a young male Asian elephant at a zoo in Washington. Fruit hung too high for his trunk. For several sessions he did not reach it. Then he rolled a big plastic cube under the fruit, stood on the cube with his front feet and took the fruit. Nobody had shown him.
 - e.g. A veined octopus carried coconut shell halves for up to 20 metres across open sand, and used them later as a shelter.
-- e.g. Kandula rolled a cube under hanging fruit and stood on the cube. Later he fetched the cube from another part of the yard.
+- e.g. Kandula rolled a cube under hanging fruit and stood on the cube.
 - e.g. Each of an octopus's eight arms can taste and feel what it touches, and holds a large share of the animal's nerve cells.
 - **Julian Finn and colleagues, in 2009 CE:** Carrying a shell that is useless now and useful later looks like planning. They called this tool use in an animal with no backbone.
 - **Scientists who ask for more tests:** An octopus hides under any object that fits. Carrying a shell may grow out of that habit, with no plan in mind. A film cannot show which is true.
@@ -232,8 +232,8 @@ Every card so far ran into one difficulty. Nobody can look inside a learner. In 
 ### A reward may be three things: wanting, liking and learning · *idea*
 **Definition:** Researchers such as Kent Berridge propose that wanting a thing, enjoying it, and learning how to get it are separate. In rats, each seems to depend on different parts of the brain.
 
-This lesson has used the word 'reward' as if a reward were one thing. Look closer. When a rat tastes sugar water, the tongue makes small licking movements. Newborn human babies and monkeys make similar movements at a sweet taste. Researchers take these as signs of liking. Kent Berridge and colleagues changed the dopamine in rats' brains. With more dopamine, a rat worked much harder to get sugar. Yet the licking signs at the taste did not grow. So wanting went up while liking stayed the same. Learning what to do may be a third thing again. What any of the three is like for the rat is not known. Science can measure what she does. Science cannot yet measure what she feels.
-- e.g. A rat works twice as hard for sugar after a change in the brain, while the tongue signs at the taste stay the same.
+This lesson has used the word 'reward' as if a reward were one thing. Look closer. When a rat tastes sugar water, the tongue makes small licking movements. Newborn human babies and monkeys make similar movements at a sweet taste. Researchers take these as signs of liking. Kent Berridge and colleagues changed the dopamine in the brains of rats and mice. With more dopamine, the animal worked much harder to get sugar. Yet the licking signs at the taste did not grow. So wanting went up while liking stayed the same. Learning what to do may be a third thing again. What any of the three is like for the rat is not known. Science can measure what she does. Science cannot yet measure what she feels.
+- e.g. A rat works much harder for sugar after a change in the brain, while the tongue signs at the taste stay the same.
 - e.g. A person can badly want one more sweet and find, on eating it, little enjoyment.
 - e.g. A person can go on scrolling on a phone, wanting the next picture, while enjoying none of them.
 - **Kent Berridge and colleagues, from the 1990s CE:** Wanting, liking and learning run on separate systems in the brain. A reward is a bundle of the three.
@@ -609,8 +609,8 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    **Answer:** Two falling lines. The 'every time' line falls fast and the 'sometimes' line falls slowly.. *Why:* A habit that was rewarded now and then lasts longer after rewards stop.
 ### Faulty claims and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A leaflet says, 'A dog who drools at a bell is thinking about food.' What is wrong with this?  
-   Options: Dogs do not drool / Bells are not signals / Dogs never learn / The drool shows a link, not a thought  
-   **Answer:** The drool shows a link, not a thought. *Why:* The drool is something we can measure. What the dog experiences is something science cannot yet say.
+   Options: Dogs do not drool / Bells are not signals / Dogs never learn / The drool shows a link, but cannot show what she thinks  
+   **Answer:** The drool shows a link, but cannot show what she thinks. *Why:* The drool is something we can measure. What the dog experiences is something science cannot yet say.
 2. (mcq) A zoo says an elephant 'understood' a box puzzle after one try. What further test would help?  
    Options: Give her the same puzzle again / Give her a puzzle where the old rule fails / Give her no food / Ask the keeper  
    **Answer:** Give her a puzzle where the old rule fails. *Why:* A new puzzle can show whether she follows a rule or sees why it works.
@@ -626,7 +626,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 7. (perspective) Did chance rewards teach pigeons a 'superstition'?  
    **Answer:** Answers vary. A good answer says both fit some facts and suggests a new test, such as a different timing.. *Why:* Scientists still argue, and the debate is a good example of how a fact is read in two ways.
 8. (sort) Did each being learn a signal, or learn from a result of her own action?  
-   **Answer:** A street dog keeps away from a man who once threw a stone at her → Signal learned; A crow tips a bin lid more often because scraps followed → Result learned; A cat rubs against legs until she is fed → Result learned; A cat runs to the kitchen at the sound of a tin opening → Signal learned. *Why:* In signal learning, one thing comes before another. In result learning, the being's own action brings the result.
+   **Answer:** A street dog keeps away from a man who once threw a stone at her → Signal learned; A child folds a paper boat a new way, it floats, and she folds it that way again → Result learned; A cat rubs against legs until she is fed → Result learned; A cat runs to the kitchen at the sound of a tin opening → Signal learned. *Why:* In signal learning, one thing comes before another. In result learning, the being's own action brings the result.
 9. (mcq) In a Clap Game, Round A took 2 minutes and Round B took 4, with a different target. What can we conclude?  
    Options: Eyes may have helped, but one learner cannot prove it / Eyes did the whole job / Claps are useless / Round B was too easy  
    **Answer:** Eyes may have helped, but one learner cannot prove it. *Why:* Different targets and one learner mean the result is only a hint.
@@ -674,7 +674,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    Options: The reward was too big / Dogs cannot learn from rewards / A body's own habits can pull against a reward / She is bored of the toy  
    **Answer:** A body's own habits can pull against a reward. *Why:* Rewards do not write on a blank body. A trained animal may return to her natural habits.
 9. (mcq) Rats wander a maze 10 days with no food. When food appears, they soon match rats fed from day 1. What does this suggest?  
-   Options: They had learned the maze before food appeared / Food makes mice smarter at once / They learned the maze only on day 12 / They ran by luck  
+   Options: They had learned the maze before food appeared / Food makes rats smarter at once / They learned the maze only on day 12 / They ran by luck  
    **Answer:** They had learned the maze before food appeared. *Why:* Learning can happen without a reward and show up when it pays. This is called latent learning.
 10. (mcq) A crow lands at a bin where others feed, then finds her own way in. Which kind of copying is this?  
    Options: Copying the move / Not copying at all / Copying the result / Going where others go  
@@ -739,7 +739,7 @@ Every Creature Has a Way (sci.animal-behaviour.L5): Topic-level song
 ## Things to buy
 - [A small notebook and a pencil, about ₹40.](https://www.amazon.in/s?k=pocket+notebook) (stationery): For the results tables, the maps and the Signal Diary. Used in e1, e2, a2, p1. 
 - [Card sheets or thick paper for printing, about ₹50 for 10 sheets.](https://www.amazon.in/s?k=a4+card+sheets) (stationery): For printing the Hot-and-Cold Grid pieces. Used in g1. 
-- [A bag of marbles, about ₹30 to ₹60, or pebbles from the garden.](https://www.amazon.in/s?k=glass+marbles) (tool): For the Crow's Tube. Steel nuts from a hardware shop also work. Used in c1. 
+- [A few large pebbles from the garden, about 2 to 3 centimetres across, or a bag of large glass marbles about 2.5 centimetres across, about ₹30 to ₹60.](https://www.amazon.in/s?k=glass+marbles) (tool): For the Crow's Tube. Small marbles will not do, because each takes up too little room. Steel nuts from a hardware shop also work. Used in c1. 
 - [A narrow clear plastic tumbler, about ₹40, or a slim jar from the kitchen.](https://www.amazon.in/s?k=clear+plastic+tumbler) (household): For the Crow's Tube. A narrow glass jar from the kitchen also works. Used in c1. 
 - [Two or three plastic dabbas with snap lids, about ₹60 each.](https://www.amazon.in/s?k=plastic+snap+lid+container) (household): For the Three Ways to Copy activity. Any lidded container works. Used in a1. 
 - [A die, about ₹10 from a toy shop, or a ludo set.](https://www.amazon.in/s?k=dice) (tool): For the Sometimes-Star Test. Used in e2. 

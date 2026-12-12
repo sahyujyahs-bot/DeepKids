@@ -87,7 +87,7 @@
    "concept": "Reading the map: along a row, atoms shrink and change from metal to non-metal. Down a column, atoms grow",
    "status": "defined",
    "definition": "Moving right along a row, each atom has one more proton, which pulls the electrons in tighter, so atoms get smaller. Moving down a column, each atom has one more shell of electrons, so atoms get bigger.",
-   "description": "Now the table can be read like a map. Go along the second row, from lithium to neon. Lithium is a soft metal, and beryllium is a harder metal. Boron and carbon are hard solids that are not metals. Nitrogen, oxygen, fluorine and neon are gases. So a row runs from metal on the left to non-metal on the right. Each step right adds one proton, and the stronger pull draws the electrons in. A lithium atom is nearly three times as wide as a fluorine atom. Now go down group 1, from lithium to caesium. Each atom has one more shell than the atom above, so each is wider. The outer electron is farther from the centre and held less tightly. That is why potassium reacts harder than lithium.",
+   "description": "Now the table can be read like a map. Go along the second row, from lithium to neon. Lithium is a soft metal, and beryllium is a harder metal. Boron and carbon are hard solids that are not metals. Nitrogen, oxygen, fluorine and neon are gases. So a row runs from metal on the left to non-metal on the right. Each place to the right adds one proton, and the stronger pull draws the electrons in. A lithium atom is nearly three times as wide as a fluorine atom. Now go down group 1, from lithium to caesium. Each atom has one more shell than the atom above, so each is wider. The outer electron is farther from the centre and held less tightly. That is why potassium reacts harder than lithium.",
    "examples": [
     "Widths of atoms down group 1, measured as a radius in picometres. A picometre is a millionth of a millionth of a metre. Lithium 145, sodium 180, potassium 220, rubidium 235, caesium 260.",
     "Radii across row 2, in picometres: lithium 145, beryllium 105, boron 85, carbon 70, nitrogen 65, oxygen 60, fluorine 50.",
@@ -1071,7 +1071,7 @@
      "adult": false,
      "ask": [
       {
-       "q": "How many steps apart are the red dots?",
+       "q": "How many places apart are the red dots?",
        "good": [
         "Eight, from lithium to sodium and from sodium to potassium, until the swap near argon and potassium."
        ]
@@ -2079,7 +2079,7 @@
       "Its outer electron is closer in"
      ],
      "a": 2,
-     "why": "Each step down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.",
+     "why": "Each place down a column adds a shell. The outer electron is farther from the nucleus and is let go more easily.",
      "outcome": 2
     },
     {
@@ -2633,12 +2633,12 @@
    "why_maths": "An atomic weight is an average, so you can work backwards from it to the mix of atoms that made it."
   },
   {
-   "problem": "The melting points of the alkali metals are lithium 181 degrees, sodium 98, potassium 63, rubidium 39 and caesium 28.5. Find the fall at each step. Does the melting point fall by the same amount each step?",
-   "answer": "The falls are 83, 35, 24 and 10.5 degrees. No, they get smaller each step.",
-   "explain": "181 − 98 = 83. 98 − 63 = 35. 63 − 39 = 24. 39 − 28.5 = 10.5. The steps shrink, so the melting points level off.",
+   "problem": "The melting points of the alkali metals are lithium 181 degrees, sodium 98, potassium 63, rubidium 39 and caesium 28.5. Find the fall from each metal to the next. Is the fall the same each time?",
+   "answer": "The falls are 83, 35, 24 and 10.5 degrees. No, they get smaller each time.",
+   "explain": "181 − 98 = 83. 98 − 63 = 35. 63 − 39 = 24. 39 − 28.5 = 10.5. The falls shrink, so the melting points level off.",
    "math_unit": "math.data.line-graphs.L5",
    "context": "This problem looks for the pattern in a column of the table.",
-   "why_maths": "Looking at the size of each step shows whether a change is steady or slowing. Patterns in the table are often not straight lines."
+   "why_maths": "Looking at the size of each fall shows whether a change is steady or slowing. Patterns in the table are often not straight lines."
   }
  ],
  "spotted": [
