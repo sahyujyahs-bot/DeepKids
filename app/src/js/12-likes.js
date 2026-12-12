@@ -164,11 +164,15 @@ function dislikedTab() {
         others.map(([title, rows]) => likeSec(title, rows)).join("")
     : `<section class="sec"><div class="card"><p class="sm">Nothing here yet. Tap the thumbs-down on a card on Today and it is kept here, and not offered again.</p></div></section>`;
 }
+// what a chapter or research paper open as a sheet or a page is hearted as
+const sheetLikeKey = () => {
+  const m = ui.sheet?.mode;
+  return m === "chapter" ? ui.sheet.k : m === "paper" ? "paper|" + ui.sheet.p : "";
+};
 // a chapter or paper open in the sheet shows its heart beside the read-aloud button
 function sheetLike() {
   const ex = document.getElementById("sheetExtra"),
-    m = ui.sheet?.mode,
-    key = m === "chapter" ? ui.sheet.k : m === "paper" ? "paper|" + ui.sheet.p : "";
+    key = sheetLikeKey();
   ex?.querySelector(".likebtn")?.remove();
   if (ex && key) ex.insertAdjacentHTML("beforeend", likeBtn(key, "this", "inkheart"));
 }

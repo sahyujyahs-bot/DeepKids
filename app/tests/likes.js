@@ -34,13 +34,17 @@ const { chromium } = require("playwright");
     links: [],
     queued: [],
   }));
+  // any research paper that is in the content (the list changes as papers are added)
+  const probe = await open({ ...base, interests: ints });
+  const PID = await probe.evaluate("rsAll()[0].id");
+  await probe.close();
   for (const [name, extra] of [
     ["Unschooling", { unschool: true }],
     ["DeepKids", {}],
   ]) {
-    const p = await open({ ...base, ...extra, interests: ints, rs: { read: {}, like: { ants: 1 } } });
+    const p = await open({ ...base, ...extra, interests: ints, rs: { read: {}, like: { [PID]: 1 } } });
     await p.evaluate("render()");
-    if (!(await p.evaluate("S.likes && S.likes['paper|ants'] && !S.rs.like")))
+    if (!(await p.evaluate(`S.likes && S.likes['paper|${PID}'] && !S.rs.like`)))
       bad.push(name + ": an old paper like did not move over");
     await p.evaluate("fxOpen('sci.sky.moon-phases.L3')");
     await p.waitForSelector("#fxDlg .fxlike");
@@ -55,10 +59,10 @@ const { chromium } = require("playwright");
     await p.evaluate("document.querySelector('#fxDlg .fxlike').click()");
     if (await p.evaluate("!!S.likes['unit|sci.sky.moon-phases.L3']"))
       bad.push(name + ": the unit heart did not turn off");
-    await p.evaluate("fxClose(true); openSheet({ mode: 'paper', p: 'ants', i: 0 })");
-    await p.waitForSelector("#sheetExtra .likebtn");
-    await p.evaluate("document.querySelector('#sheetExtra .likebtn').click()");
-    if (await p.evaluate("!!S.likes['paper|ants']")) bad.push(name + ": the paper heart did not turn off");
+    await p.evaluate(`fxClose(true); openSheet({ mode: 'paper', p: '${PID}', i: 0 })`);
+    await p.waitForSelector(".pagehead .likebtn, #sheetExtra .likebtn");
+    await p.evaluate("document.querySelector('.pagehead .likebtn, #sheetExtra .likebtn').click()");
+    if (await p.evaluate(`!!S.likes['paper|${PID}']`)) bad.push(name + ": the paper heart did not turn off");
     await p.close();
   }
   const p = await open({ ...base, unschool: true, interests: ints });

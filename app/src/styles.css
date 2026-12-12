@@ -9291,6 +9291,14 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   right: 82px;
 }
 /* beside the read-aloud button in a sheet's header: on plain paper, so ink, not white */
+.uwtools .likebtn.inkheart {
+  width: 32px;
+  height: 32px;
+}
+.uwtools .likebtn.inkheart svg {
+  width: 22px;
+  height: 22px;
+}
 .likebtn.inkheart {
   position: static;
   color: var(--ink);
