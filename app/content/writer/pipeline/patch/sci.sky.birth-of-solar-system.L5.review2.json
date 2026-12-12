@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "In 2013 the ALMA telescope located the carbon monoxide line in the disc of a young star, TW Hydrae. It did this through another molecule that marks where the carbon monoxide has frozen. The line lies about 30 AU from the star, as far as Neptune is from the Sun."
+  }
+ ]
+}

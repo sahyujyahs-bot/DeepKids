@@ -62,7 +62,7 @@ Put out some cups and some saucers. You can find out whether there are as many c
 ### The lodge with no last room: a full lodge takes one more guest · *defined*
 **Definition:** Hilbert's hotel is a thought experiment: an imagined lodge with one room for every counting number. It shows how a set with no last member behaves.
 
-Imagine a lodge with a room for every counting number: room 1, room 2, room 3, without end. Every room has a guest. Late at night one more traveller arrives. In any real lodge the answer would be 'no rooms'. Here the manager makes an announcement. 'Each guest, please move to the room numbered one higher than your own.' The guest in room 1 goes to room 2. The guest in room 2 goes to room 3. The guest in room 500 goes to room 501. Every guest has a room to go to, because every number has a next number. Nobody is sent away, and no room is built. Room 1 is now empty, and the traveller takes it. The German mathematician David Hilbert told this story in 1924.
+Imagine a lodge with a room for every counting number: room 1, room 2, room 3, without end. Every room has a guest. Late at night one more traveller arrives. In any real lodge the answer would be 'no rooms'. Here the manager makes an announcement. 'Each guest, please move to the room numbered one higher than your own.' The guest in room 1 goes to room 2. The guest in room 2 goes to room 3. The guest in room 500 goes to room 501. Every guest has a room to go to, because every number has a next number. Nobody is sent away, and no room is built. Room 1 is now empty, and the traveller takes it. The German mathematician David Hilbert told this story in 1924. He called the building a hotel. This lesson says lodge.
 - e.g. A lodge with 40 rooms cannot do this, because the guest in room 40 has no room 41 to go to.
 - e.g. If ten travellers arrive together, every guest moves up ten rooms, and rooms 1 to 10 fall empty.
 - e.g. After the move the lodge is full again, and the same announcement would work again.
@@ -95,7 +95,7 @@ The even numbers are only a part of the counting numbers, and still they pair of
 **Definition:** A set is countable if its members can be arranged in one list, with a first, a second and a third. Every member must be reached sooner or later.
 
 A set that can be put in a single list is called countable. The even numbers are countable. Surely the fractions are not. Between 0 and 1 alone there are endlessly many, and between any two fractions there is another. They look far too crowded to list. Georg Cantor found a way. Write the fractions in a grid. Row 1 holds 1/1, 1/2, 1/3 and onward. Row 2 holds 2/1, 2/2, 2/3. Do not walk along a row, because a row never ends. Walk in a zig-zag along the slanting lines, starting at the corner. Each slanting line is finite, so you finish it and go on to the next. Every fraction sits in some square, and the walk reaches every square.
-- e.g. The walk goes 1/1, then 1/2 and 2/1, then 3/1, 2/2 and 1/3, and onward.
+- e.g. The walk goes 1/1, then 1/2 and 2/1, then 3/1 and 1/3, and onward. The fraction 2/2 is skipped, because 1/1 already has a place.
 - e.g. Fractions such as 2/4 are skipped, because 1/2 already has a place.
 - e.g. The fraction 37/1000 is reached on slanting line number 1036.
 ### Endless decimals: can they all be put in one list? · *defined*
@@ -128,8 +128,8 @@ Cantor was not the first to say that the endless comes in kinds. Jaina scholars 
 - e.g. Endless in one direction: a line that starts at a point and goes on one way.
 - e.g. Endless in two directions: a line that goes on both ways.
 - e.g. A Jaina text describes a huge number found by filling vast pits with mustard seeds. The text says that number is still not endless.
-- **George Gheverghese Joseph, a historian of mathematics born in Kerala:** The Jaina scholars were the first to see that not all infinities are the same, an idea Europe reached only in the 1800s.
-- **Historians who compare the two systems closely, such as Kim Plofker:** The Jaina kinds and Cantor's sizes sort by different tests. Credit the Jaina insight fully, and do not read Cantor's theorems back into it.
+- **George Gheverghese Joseph, a historian of mathematics born in Kerala:** He argued that the Jaina scholars were among the first to see that not all infinities are the same. Europe reached that idea only in the 1800s.
+- **Other historians of mathematics:** The Jaina kinds and Cantor's sizes sort by different tests. Credit the Jaina insight fully, and do not read Cantor's theorems back into it.
 ### A guess about the gap between two infinities that the rules of maths cannot settle · *debated*
 The counting numbers are one size of infinity, and the decimals are a bigger one. Is there a size in between? Cantor guessed there is none. He tried for years to prove it and could not. This guess is called the continuum hypothesis. All of maths is built from a short list of starting rules, called axioms. In 1940 Kurt Godel proved that the usual axioms can never show the guess to be false. In 1963 Paul Cohen proved that the same axioms can never show it to be true. So the guess can never be settled from those rules. You may add it as a new rule, or add its opposite. Either way, maths stays free of contradiction.
 - e.g. Cohen was given the Fields Medal, a leading prize in maths, in 1966.
@@ -141,16 +141,16 @@ The counting numbers are one size of infinity, and the decimals are a bigger one
 ### Endlessly many pieces can add up to a finite total · *defined*
 **Definition:** An infinite series is an endless row of numbers added together. Some infinite series come closer and closer to one fixed total.
 
-Infinity also appears in adding. Cut a paper strip in half and lay one half down. Cut the remaining piece in half and lay one piece beside it. Go on. The pieces are one half, one quarter, one eighth, without end. Yet together they never grow longer than the one strip you began with. Endlessly many pieces make a finite total of 1. In Kerala, about 1400 CE, Madhava of Sangamagrama found a remarkable sum of this kind. Take 1, subtract one third, add one fifth, subtract one seventh, and go on. The total comes closer and closer to a quarter of pi. Later scholars of his school wrote the sums down, among them Nilakantha and Jyesthadeva. Europeans found the same sum about 250 years later.
+Infinity also appears in adding. Cut a paper strip in half and lay one half down. Cut the remaining piece in half and lay one piece beside it. Go on. The pieces are one half, one quarter, one eighth, without end. Yet together they never grow longer than the one strip you began with. Endlessly many pieces make a finite total of 1. In Kerala, about 1400 CE, Madhava of Sangamagrama found a remarkable sum of this kind. Take 1, subtract one third, add one fifth, subtract one seventh, and go on. The total comes closer and closer to a quarter of pi. Later scholars of his school wrote the sums down, among them Nilakantha and Jyesthadeva. Europeans found the same sum more than 200 years later.
 - e.g. One half plus one quarter plus one eighth, continued for ever, comes to exactly 1.
 - e.g. After ten pieces the strip is short of whole by less than a thousandth part.
 - e.g. One plus one plus one, continued for ever, has no finite total. Only some endless sums settle.
 - **Historians such as George Gheverghese Joseph:** They suggest that Kerala's results may have reached Europe through Jesuit missionaries in Kochi in the 1500s CE.
-- **Historians such as Kim Plofker:** No document showing such a journey has been found. Until one is, the Kerala and European discoveries are best treated as separate.
+- **Other historians of mathematics:** No document showing such a journey has been found. Until one is, the Kerala and European discoveries are best treated as separate.
 ### Dividing by zero: Indian mathematicians asked first, and maths now leaves it undefined · *defined*
 **Definition:** Undefined means that no answer can be given without breaking the rules of arithmetic. Division by zero is undefined.
 
-Share 6 laddus among 2 children, and each gets 3. Now divide 6 by smaller and smaller numbers. Six divided by 1 is 6. Six divided by one tenth is 60. Six divided by one hundredth is 600. As the divider shrinks towards zero, the answer grows without limit. So what is 6 divided by zero itself? Indian mathematicians were the first to ask, because they were the first to treat zero as a number. Brahmagupta wrote in 628 CE that zero divided by zero is zero. Mahavira, in Karnataka about 850 CE, wrote that a number divided by zero stays unchanged. Bhaskara, about 1150 CE, called the result khahara, an endless quantity. Today none of these rules is kept. Division by zero is left undefined.
+Share 6 laddus among 2 children, and each gets 3. Now divide 6 by smaller and smaller numbers. Six divided by 1 is 6. Six divided by one tenth is 60. Six divided by one hundredth is 600. As the divider shrinks towards zero, the answer grows without limit. So what is 6 divided by zero itself? Indian mathematicians were the first known to write rules for it, because they were the first to treat zero as a number. Brahmagupta wrote in 628 CE that zero divided by zero is zero. Mahavira, in Karnataka about 850 CE, wrote that a number divided by zero stays unchanged. Bhaskara, about 1150 CE, called the result khahara, an endless quantity. Today none of these rules is kept. Division by zero is left undefined.
 - e.g. If 6 divided by 0 were some number, that number times 0 would have to be 6. But any number times 0 is 0.
 - e.g. A calculator asked for 6 divided by 0 shows 'Error'.
 - e.g. Zero divided by zero is undefined too, because every number times 0 gives 0, so every number would be an answer.
@@ -172,7 +172,7 @@ When a very heavy star runs out of fuel, its own gravity crushes it inward. If t
 - e.g. In 1930 the young S. Chandrasekhar, who studied in Chennai, worked out that a heavy enough star must go on collapsing. For years the leading astronomer of his day called the result absurd.
 - e.g. Black holes are real and observed. What happens at their centres is unknown.
 - **Roger Penrose, whose 1965 proof built on Raychaudhuri's equation:** Within Einstein's theory the singularity cannot be avoided. So the theory itself announces the place where it fails.
-- **Abhay Ashtekar, a physicist born in Maharashtra, and his co-workers:** In their theory, space comes in tiny grains. Collapse then stops while the matter still has some size, and the first instant becomes a bounce from an earlier universe.
+- **Abhay Ashtekar, an Indian-born physicist, and his co-workers:** In their theory, space comes in tiny grains. Collapse then stops while the matter still has some size, and the first instant becomes a bounce from an earlier universe.
 - **String theorists such as Ashoke Sen of India:** They picture the smallest bits of matter as tiny strings in place of points, and hope the infinities vanish as Planck's did. No experiment has yet tested either new theory.
 ### Is the universe itself endless? Nobody can yet tell · *debated*
 Does space go on for ever? Telescopes cannot settle it by looking, for a simple reason. Light takes time to travel, and the universe has a finite age, about 1,380 crore years. So we can receive light only from within a certain distance. That distance is now about 4,600 crore light years in every direction. A light year is the distance light travels in a year. Beyond it we cannot see. There is one clue. The Planck satellite measured the oldest light in the sky. From it, scientists worked out that space is flat, to within a small error. Flat means that lines which start parallel stay parallel. An endless universe would be flat. So would a finite one so huge that its curve is too gentle to measure.
@@ -195,7 +195,7 @@ Nobody has ever met an endless collection of anything. Yet the proofs in this le
 
 ## Mostly agreed
 - A line and a square have the same number of points. *How we know:* Cantor found a pairing between the points of a line and the points of a square in 1877. He wrote to Richard Dedekind, 'I see it, but I do not believe it.' Dedekind checked the proof and confirmed it.
-- The story of the endless hotel was told aloud for more than twenty years before most people could read it. *How we know:* The historian Helge Kragh traced it to Hilbert's lecture of January 1924. The lecture notes were printed only in 2013. George Gamow's book of 1947 spread the story.
+- The story of the endless lodge was told in a lecture long before it reached the public. *How we know:* The historian Helge Kragh traced it to Hilbert's lecture of January 1924, where it was a hotel. The lecture notes were printed only in 2013. George Gamow's book of 1947 spread the story.
 - The decimals of pi never fall into a repeat. *How we know:* In 1761 the Swiss mathematician Johann Lambert proved that pi cannot be written as a fraction, so its decimals can never repeat. Computers have since worked out more than a lakh crore of its digits, and no repeat appears.
 
 ## How we found out
@@ -229,7 +229,7 @@ We have been learning how to compare endless sets by pairing, and where an answe
 *Habit it breaks:* We learn rules from finite heaps, such as 'a part is less than the whole'. Then we treat them as if they must hold of everything. The label 'obvious' hides where a rule came from.  
 *Evidence:* Pairing 1 with 2, 2 with 4 and 3 with 6 matches every counting number with an even number. In the lodge, doubling every room number empties endlessly many rooms and sends no guest away.
 
-- *who am i:* Your body is finite, and your days can be counted. Yet with a pencil and one rule you proved something about sets that never end, and you were certain. So you are not limited to what you can hold or finish. A mind can reach, by reasoning, where no counting could ever go.
+- *who am i:* Your body is finite, and your days can be counted. Yet with a pencil and one rule you proved a fact about sets that never end, and you were certain. So you are not limited to what you can hold or finish. A mind can reach, by reasoning, where no counting could ever go.
 - *what is life:* Every living being is finite: so many cells, so many breaths. Still, each one meets a world with no last detail, since between any two points on a leaf there are more points. Life is the finite meeting the endless at every moment, and finding ways to act without ever finishing the count.
 - *what is this world:* Where the equations of physics give infinity, at the centre of a black hole and at the first instant, our theories stop. The world goes on past the edge of each theory. So an answer of infinity marks a limit of the theory and may not be a fact about the world. Whether the world itself is endless is still unknown.
 
@@ -237,7 +237,7 @@ You began with a full lodge that took one more guest. The reason was that an end
 
 - **The peace verse recited with the Isha Upanishad ('purnam adah, purnam idam'):** In paraphrase: that is whole, and this is whole. The whole comes out of the whole. When the whole is taken from the whole, the whole remains. (Take the even numbers out of the counting numbers, and an equally endless set of odd numbers remains. The verse speaks of the ground of all things and not of sets. The maths shows only that 'take away and lose nothing' is not a contradiction.)
 - **Bhaskara II, Bijaganita, about 1150 CE, on the quantity he called khahara:** Bhaskara wrote of a quantity that has zero as its divisor. Nothing added to it or taken from it changes it. He compared this to the unchanging Infinite, in which no change occurs when worlds appear or dissolve. (His picture matches the lodge, which is no fuller after a guest arrives. His rule for dividing by zero was not kept. An idea can be dropped as arithmetic and still have seen something true.)
-- **Jaina texts on number, including the Anuyogadvara Sutra:** Jaina scholars sorted numbers into those that can be counted, those beyond counting and those that are endless. They named five kinds of the endless: in one direction, in two directions, in area, everywhere, and for ever. (They saw that 'endless' is not one thing, about two thousand years before Cantor proved it by pairing. Their test was different from his, and the shared insight is that the endless can be studied with care.)
+- **Jaina texts on number, including the Anuyogadvara Sutra:** Jaina scholars sorted numbers into those that can be counted, those beyond counting and those that are endless. They went on to name five different kinds of the endless. (They saw that 'endless' is not one thing, about two thousand years before Cantor proved it by pairing. Their test was different from his, and the shared insight is that the endless can be studied with care.)
 - Science (settled): Two sets are the same size when their members can be paired off one to one.
 - Science (settled): The decimals cannot be listed, so they form a larger infinity than the counting numbers.
 - Science (settled): Whether a size lies between those two cannot be decided from the usual axioms.
@@ -333,7 +333,7 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
 
 ## Games
 ### g1 · Same Size, Bigger or Finite? A sorting card game (20 min)
-- **rules:** Shuffle the cards and place them face down.; On your turn, read a card aloud and place it under one of the three labels.; For a same-size card, say the pairing you would use.; Turn the card over. A match scores 2 points, and a correct pairing scores 1 more.; A wrong label with a sensible reason still scores 1 point.; After all 16 cards, name the card that surprised you most.
+- **rules:** Shuffle the cards and place them face down. With 3 or 5 players, set the pencil card aside so 15 cards go round evenly.; On your turn, read a card aloud and place it under one of the three labels.; For a same-size card, say the pairing you would use.; Turn the card over. A match scores 2 points, and a correct pairing scores 1 more.; A wrong label with a sensible reason still scores 1 point.; After all 16 cards, name the card that surprised you most.
 - **Printable cards: 16 two-sided cards: the collection on the front, the answer on the back:** All the even numbers. (back: Same size. Pair 1 with 2, 2 with 4, 3 with 6. Nothing is left over on either side.); All the odd numbers. (back: Same size. Pair 1 with 1, 2 with 3, 3 with 5, and carry on.); All the fractions. (back: Same size. The zig-zag walk through the grid reaches every one of them.); All the endless decimals between 0 and 1. (back: Bigger. The diagonal trick always builds one that your list missed.); All the counting numbers that end in 7. (back: Same size. Pair 1 with 7, 2 with 17, 3 with 27, and carry on.); The grains of rice in a full sack. (back: Finite. Somebody could reach the last grain, even if the counting took weeks.); The rooms in Lodge Kamatchi. (back: Finite. There are forty, and room 40 has a wall after it.); All the counting numbers above a million. (back: Same size. Pair 1 with 1000001, 2 with 1000002, and carry on.); All the points on a line one metre long. (back: Bigger. Each point can be written as an endless decimal, so the diagonal trick works here too.); All the multiples of a thousand. (back: Same size. Pair 1 with 1000, 2 with 2000, 3 with 3000.); The people living in Madurai. (back: Finite. The number is large and it changes, but there is a last person.); All the square numbers. (back: Same size. Galileo paired 1 with 1, 2 with 4, 3 with 9 in 1638.); All the prime numbers. (back: Same size. There is no last prime, as Euclid showed, and they can be listed in order.); The letters you can write before a pencil runs out. (back: Finite. Every pencil has a last letter in it.); All the whole numbers, below zero as well as above. (back: Same size. Pair 1 with 0, 2 with 1, 3 with minus 1, 4 with 2, 5 with minus 2.); All the ways to colour an endless row of squares black or white. (back: Bigger. Read black as 0 and white as 1, and the diagonal trick beats any list.)
 - **s1 (3 min)**  
   *Parent does:* 1. Lay out the three labels. 2. Do the even numbers card together as an example.  
@@ -431,7 +431,7 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
   *Child mode:* Number the fractions as the arrow reaches them.
   - Check: Will the zig-zag walk ever miss a square? → **No, every square sits on one of the slants**
 - **s3 (8 min)**  
-  *Parent does:* Cross out any fraction equal to one you numbered already, such as two quarters, and skip it. Then say which number three fifths received.  
+  *Parent does:* Cross out any fraction equal to one you numbered already, such as two halves and two quarters, and skip it. Then say which number three fifths received.  
   *Parent says:* A queue gives each fraction one place, so repeats are skipped.  
   *Child mode:* Say which number three fifths received.
   - Ask: Does the queue ever end? (good: No. It is an endless list, which is exactly what countable means.)
@@ -460,7 +460,7 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
   - Note: Keep the dried beans away from children under five, who could choke on them.
 - **p1s2 (15 min)**  
   *Parent does:* 1. Carry on from square nine. 2. Count out each pile into a bowl if you still can. 3. Stop at the first square you cannot count out, and write down which square that was. 4. Write one line about why you had to stop.  
-  *Parent says:* Note the exact square where real grains gave up. That number is worth remembering.  
+  *Parent says:* Note the exact square where real grains gave up. A half kilo packet holds roughly 1,200 beans, so it should run out near square 11.  
   *Child mode:* Carry on doubling with real grains. Which square made you stop? Why?
 - **p1s3 (10 min)**  
   *Parent does:* 1. Use the calculator for squares thirteen to twenty. 2. Double each time and write the number down. 3. Check one of them by hand, to see that the calculator is doing what you are doing.  
@@ -472,7 +472,7 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
   *Child mode:* Carry on to square thirty-two. Write that number in digits and in words.
   - Ask: Is this number bigger than the number of people in India? (good: Yes, by a long way.; It is more than two thousand million, which is more than India's people.)
 - **p1s5 (10 min)**  
-  *Parent does:* 1. Count out one hundred grains and weigh them, or weigh them in a spoon and count how many fill it. 2. Work out the weight of the pile on square thirty-two. 3. Compare it with a sack of rice from the shop.  
+  *Parent does:* 1. Count out one hundred grains and weigh them, or weigh them in a spoon and count how many fill it. 2. Work out the weight of the pile on square thirty-two. 3. Compare it with a sack of rice from the shop. No kitchen scale? Ask a shopkeeper to weigh one hundred beans for you.  
   *Parent says:* One hundred grains gives us a weight we can multiply up. Then compare it with a shop sack.  
   *Child mode:* Weigh one hundred grains. How heavy is square thirty-two? How many shop sacks is that?
 - **p1s6 (10 min)**  
@@ -543,12 +543,12 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
 15. (odd) Odd one out, and why? The even numbers, the fractions, the prime numbers, the endless decimals.  
    **Answer:** The endless decimals, because they are the only collection here that cannot be put in one list.. *Why:* The other three are all countable.
 ### Infinity and its sizes (stretch) (stretch, 15 questions)
-1. (mcq) Where did the story of the endless hotel come from?  
+1. (mcq) Where did the story of the endless lodge, which Hilbert called a hotel, come from?  
    Options: A newspaper puzzle / A hotel in Berlin / A book by Galileo / A lecture David Hilbert gave in January 1924  
    **Answer:** A lecture David Hilbert gave in January 1924. *Why:* The lecture notes were printed only in 2013.
-2. (fill) The physicist ____ put the hotel story into a book in 1947.  
+2. (fill) The physicist ____ put Hilbert's lodge story into a book in 1947.  
    **Answer:** ['Gamow']. *Why:* George Gamow wrote One, Two, Three... Infinity.
-3. (truefalse) Hilbert published the hotel story himself.  
+3. (truefalse) Hilbert published the lodge story himself.  
    **Answer:** False. *Why:* False. His lecture notes were printed only in 2013.
 4. (write) How did Bhaskara describe a number divided by zero?  
    **Answer:** He called it khahara, an endless quantity that stays the same however much you add to it or take from it.. *Why:* He wrote this about 1150 CE.
@@ -673,7 +673,7 @@ She wrote it down, and under it one more line. 'Half of my lodge is as big as al
 - **Does anything in nature come in an infinite amount?** Every measurement ever made has given a finite number. Some theories use infinite quantities, and nobody knows whether those are features of nature or of the theories.
 - **What is at the centre of a black hole?** Einstein's theory gives infinity there. Quantum physics should take over at such small sizes, and no tested theory yet joins the two.
 - **Is infinity real, or a very useful idea?** Maths gives the same theorems on either view, so proofs cannot decide. The question belongs to philosophy as much as to maths.
-- **Did the endless sums found in Kerala travel to Europe?** The sums appear in Kerala about 250 years earlier, and there was contact through the port of Kochi. No document showing the knowledge being passed on has been found.
+- **Did the endless sums found in Kerala travel to Europe?** The sums appear in Kerala more than 200 years earlier, and there was contact through the port of Kochi. No document showing the knowledge being passed on has been found.
 
 ## Questions to ask kids
 - Would you rather run a lodge with forty rooms or one with no last room?

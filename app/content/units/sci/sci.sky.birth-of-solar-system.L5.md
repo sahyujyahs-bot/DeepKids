@@ -70,7 +70,7 @@
 
 The Sun is a star, a huge ball of hot gas that makes its own light. Eight planets go round it. A planet is a big ball that goes round a star and shines only by that star's light. The path a planet follows is its orbit. The Sun and everything that goes round it are together called the solar system. Kilometres are clumsy for such distances. So astronomers use the distance from the Earth to the Sun as a ruler. It is about 15 crore kilometres, and it is called one astronomical unit, or 1 AU. On this ruler Mercury is at 0.4 AU, Venus at 0.7, the Earth at 1 and Mars at 1.5. Then comes a wide gap. Jupiter is at 5.2 AU, Saturn at 9.6, Uranus at 19 and Neptune at 30.
 - e.g. Light takes about 8 minutes from the Sun to the Earth, about 43 minutes to Jupiter and about 4 hours to Neptune.
-- e.g. If the Sun were at Kanyakumari and Neptune at Srinagar, the Earth would be only about 100 kilometres up the road, near Tirunelveli.
+- e.g. If the Sun were at Kanyakumari and Neptune at Srinagar, the Earth would be only about 100 kilometres up the road, just past Tirunelveli.
 - e.g. Between Mars and Jupiter lies the asteroid belt, a wide ring of rocky lumps called asteroids.
 ### The planets come in two kinds: four small rocky ones near the Sun and four giants far away · *defined*
 **Definition:** Density is how much mass is packed into each cubic centimetre of a thing. The four inner planets are dense rock and metal. The four outer planets are large and much less dense, made mostly of gas and ices.
@@ -110,7 +110,7 @@ Why a disc, and not a ball? Two things happen when a turning cloud shrinks. Firs
 ### The Sun has nearly all the mass but very little of the spin, and that nearly sank the cloud idea · *idea*
 **Definition:** Angular momentum is the scientists' name for the amount of turning motion a thing has. It can be passed from one thing to another, but it cannot just vanish.
 
-There is a problem in this story. If the cloud turned faster as it shrank, the Sun at its centre should be spinning very fast. A spin that fast would tear the Sun apart. In fact the Sun turns slowly, once in about 25 days. The amount of turning motion a thing has is called its angular momentum. It can be passed on, but it never simply vanishes. The Sun holds 99.86 percent of the solar system's mass. Yet it holds only about 1 percent of the angular momentum. The planets, far out on their orbits, carry the rest. Jupiter alone carries about 60 percent. So while the Sun was forming, spin must have been passed outward from the centre to the disc. For 150 years nobody could say how.
+There is a problem in this story. If the cloud turned faster as it shrank, the Sun at its centre should be spinning very fast. A spin that fast would tear the Sun apart. In fact the Sun turns slowly, once in about 25 days. The amount of turning motion a thing has is called its angular momentum. It can be passed on, but it never simply vanishes. The Sun holds 99.86 percent of the solar system's mass. Yet it holds less than 1 percent of the angular momentum. The planets, far out on their orbits, carry the rest. Jupiter alone carries about 60 percent. So while the Sun was forming, spin must have been passed outward from the centre to the disc. For 150 years nobody could say how.
 - e.g. Turn slowly on the spot with your arms stretched out, then pull them in. You turn faster, because the same turning motion is packed into a smaller circle.
 - e.g. The Sun's equator moves at about 2 kilometres each second. Jupiter moves round the Sun at about 13 kilometres each second.
 - e.g. A magnetic field is the push and pull that surrounds a magnet. The young Sun had a strong one.
@@ -149,7 +149,7 @@ Water as a gas is called water vapour. It rises unseen from a pot of hot rasam. 
 **Definition:** Each material freezes at its own temperature, so each had its own frost line at its own distance.
 
 Water is not the only thing that can freeze. Carbon dioxide is the gas in the bubbles of a soda. It freezes at a much lower temperature than water does. So its frost line lay farther from the Sun. Carbon monoxide, another gas, freezes at a lower temperature still, and its line lay farther out again. In the thin gas of the disc, the three froze at about minus 120, minus 200 and minus 250 degrees Celsius. So the disc had a row of lines, one beyond another. The farther from the Sun, the more kinds of ice there were to build with. Comets formed in the far cold. That is why a comet gives off carbon dioxide and carbon monoxide, as well as water vapour, when it nears the Sun.
-- e.g. In 2013 the ALMA telescope found the carbon monoxide line in the disc of a young star, TW Hydrae. It lies about 30 AU from the star, about as far as Neptune is from the Sun.
+- e.g. In 2013 the ALMA telescope located the carbon monoxide line in the disc of a young star, TW Hydrae. It did this through another molecule that marks where the carbon monoxide has frozen. The line lies about 30 AU from the star, as far as Neptune is from the Sun.
 - e.g. Pluto's surface has ices of nitrogen, methane and carbon monoxide. The New Horizons spacecraft found them in 2015.
 - e.g. Dry ice, the smoking white block that keeps ice cream cold in a cart, is frozen carbon dioxide. It is far colder than water ice, and it must never be touched with bare hands.
 ### Beyond the frost line there was about three times as much solid material to build with · *defined*
@@ -495,7 +495,7 @@ The next morning, she went back to the hill before dawn. The line was a little h
   *Parent says:* The line was not fixed. It moved as the disc cooled and changed.  
   *Child mode:* Colour the range for the moving line. Mark the far line.
   - Ask: Why did you colour a band and not draw one line? (good: The line moved, so it was in a range of places at different times.; A single value does not fit all times.)
-  - Note: The best estimates put the water line between 2 and 5 AU at different times. The carbon monoxide line was seen at about 30 AU in the disc of a young star called TW Hydrae. That matches Neptune's distance from the Sun.
+  - Note: The best estimates put the water line between 2 and 5 AU at different times. The carbon monoxide line was located at about 30 AU in the disc of a young star called TW Hydrae, through a tracer molecule. That matches Neptune's distance from the Sun.
   - Think: If the frost line had stayed at 5 AU, which planet's place would have changed sides?
   - Wait: Do this on day 3
 
@@ -603,7 +603,7 @@ The next morning, she went back to the hill before dawn. The line was a little h
 ### Faulty reasoning, moving lines and other planet families (challenge) (challenge, 15 questions)
 1. (mcq) A student says the Sun, which holds nearly all the mass, must hold nearly all the spin. What is wrong?  
    Options: The Sun has no mass / The Sun spins faster than the planets / Mass cancels spin / The spin was carried out to the planets  
-   **Answer:** The spin was carried out to the planets. *Why:* The Sun holds 99.86 percent of the mass but only about 1 percent of the spin. The planets carry the rest, and Jupiter alone carries about 60 percent.
+   **Answer:** The spin was carried out to the planets. *Why:* The Sun holds 99.86 percent of the mass but less than 1 percent of the spin. The planets carry the rest, and Jupiter alone carries about 60 percent.
 2. (count) Beyond the line, solids were 1.5 percent of the cloud. Inside, 0.5 percent. How many times more solid was there beyond?  
    **Answer:** 3. *Why:* 1.5 divided by 0.5 is 3.
 3. (truefalse) A giant planet's core that finishes too late finds the gas gone, and stays small.  

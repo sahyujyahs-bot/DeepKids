@@ -193,7 +193,7 @@
   {
    "concept": "The lodge with no last room: a full lodge takes one more guest",
    "status": "defined",
-   "description": "Imagine a lodge with a room for every counting number: room 1, room 2, room 3, without end. Every room has a guest. Late at night one more traveller arrives. In any real lodge the answer would be 'no rooms'. Here the manager makes an announcement. 'Each guest, please move to the room numbered one higher than your own.' The guest in room 1 goes to room 2. The guest in room 2 goes to room 3. The guest in room 500 goes to room 501. Every guest has a room to go to, because every number has a next number. Nobody is sent away, and no room is built. Room 1 is now empty, and the traveller takes it. The German mathematician David Hilbert told this story in 1924.",
+   "description": "Imagine a lodge with a room for every counting number: room 1, room 2, room 3, without end. Every room has a guest. Late at night one more traveller arrives. In any real lodge the answer would be 'no rooms'. Here the manager makes an announcement. 'Each guest, please move to the room numbered one higher than your own.' The guest in room 1 goes to room 2. The guest in room 2 goes to room 3. The guest in room 500 goes to room 501. Every guest has a room to go to, because every number has a next number. Nobody is sent away, and no room is built. Room 1 is now empty, and the traveller takes it. The German mathematician David Hilbert told this story in 1924. He called the building a hotel. This lesson says lodge.",
    "examples": [
     "A lodge with 40 rooms cannot do this, because the guest in room 40 has no room 41 to go to.",
     "If ten travellers arrive together, every guest moves up ten rooms, and rooms 1 to 10 fall empty.",
@@ -272,7 +272,7 @@
    "definition": "A set is countable if its members can be arranged in one list, with a first, a second and a third. Every member must be reached sooner or later.",
    "description": "A set that can be put in a single list is called countable. The even numbers are countable. Surely the fractions are not. Between 0 and 1 alone there are endlessly many, and between any two fractions there is another. They look far too crowded to list. Georg Cantor found a way. Write the fractions in a grid. Row 1 holds 1/1, 1/2, 1/3 and onward. Row 2 holds 2/1, 2/2, 2/3. Do not walk along a row, because a row never ends. Walk in a zig-zag along the slanting lines, starting at the corner. Each slanting line is finite, so you finish it and go on to the next. Every fraction sits in some square, and the walk reaches every square.",
    "examples": [
-    "The walk goes 1/1, then 1/2 and 2/1, then 3/1, 2/2 and 1/3, and onward.",
+    "The walk goes 1/1, then 1/2 and 2/1, then 3/1 and 1/3, and onward. The fraction 2/2 is skipped, because 1/1 already has a place.",
     "Fractions such as 2/4 are skipped, because 1/2 already has a place.",
     "The fraction 37/1000 is reached on slanting line number 1036."
    ],
@@ -347,10 +347,10 @@
    "perspectives": [
     {
      "who": "George Gheverghese Joseph, a historian of mathematics born in Kerala",
-     "explanation": "The Jaina scholars were the first to see that not all infinities are the same, an idea Europe reached only in the 1800s."
+     "explanation": "He argued that the Jaina scholars were among the first to see that not all infinities are the same. Europe reached that idea only in the 1800s."
     },
     {
-     "who": "Historians who compare the two systems closely, such as Kim Plofker",
+     "who": "Other historians of mathematics",
      "explanation": "The Jaina kinds and Cantor's sizes sort by different tests. Credit the Jaina insight fully, and do not read Cantor's theorems back into it."
     }
    ],
@@ -387,7 +387,7 @@
    "concept": "Endlessly many pieces can add up to a finite total",
    "status": "defined",
    "definition": "An infinite series is an endless row of numbers added together. Some infinite series come closer and closer to one fixed total.",
-   "description": "Infinity also appears in adding. Cut a paper strip in half and lay one half down. Cut the remaining piece in half and lay one piece beside it. Go on. The pieces are one half, one quarter, one eighth, without end. Yet together they never grow longer than the one strip you began with. Endlessly many pieces make a finite total of 1. In Kerala, about 1400 CE, Madhava of Sangamagrama found a remarkable sum of this kind. Take 1, subtract one third, add one fifth, subtract one seventh, and go on. The total comes closer and closer to a quarter of pi. Later scholars of his school wrote the sums down, among them Nilakantha and Jyesthadeva. Europeans found the same sum about 250 years later.",
+   "description": "Infinity also appears in adding. Cut a paper strip in half and lay one half down. Cut the remaining piece in half and lay one piece beside it. Go on. The pieces are one half, one quarter, one eighth, without end. Yet together they never grow longer than the one strip you began with. Endlessly many pieces make a finite total of 1. In Kerala, about 1400 CE, Madhava of Sangamagrama found a remarkable sum of this kind. Take 1, subtract one third, add one fifth, subtract one seventh, and go on. The total comes closer and closer to a quarter of pi. Later scholars of his school wrote the sums down, among them Nilakantha and Jyesthadeva. Europeans found the same sum more than 200 years later.",
    "examples": [
     "One half plus one quarter plus one eighth, continued for ever, comes to exactly 1.",
     "After ten pieces the strip is short of whole by less than a thousandth part.",
@@ -399,7 +399,7 @@
      "explanation": "They suggest that Kerala's results may have reached Europe through Jesuit missionaries in Kochi in the 1500s CE."
     },
     {
-     "who": "Historians such as Kim Plofker",
+     "who": "Other historians of mathematics",
      "explanation": "No document showing such a journey has been found. Until one is, the Kerala and European discoveries are best treated as separate."
     }
    ],
@@ -410,7 +410,7 @@
    "concept": "Dividing by zero: Indian mathematicians asked first, and maths now leaves it undefined",
    "status": "defined",
    "definition": "Undefined means that no answer can be given without breaking the rules of arithmetic. Division by zero is undefined.",
-   "description": "Share 6 laddus among 2 children, and each gets 3. Now divide 6 by smaller and smaller numbers. Six divided by 1 is 6. Six divided by one tenth is 60. Six divided by one hundredth is 600. As the divider shrinks towards zero, the answer grows without limit. So what is 6 divided by zero itself? Indian mathematicians were the first to ask, because they were the first to treat zero as a number. Brahmagupta wrote in 628 CE that zero divided by zero is zero. Mahavira, in Karnataka about 850 CE, wrote that a number divided by zero stays unchanged. Bhaskara, about 1150 CE, called the result khahara, an endless quantity. Today none of these rules is kept. Division by zero is left undefined.",
+   "description": "Share 6 laddus among 2 children, and each gets 3. Now divide 6 by smaller and smaller numbers. Six divided by 1 is 6. Six divided by one tenth is 60. Six divided by one hundredth is 600. As the divider shrinks towards zero, the answer grows without limit. So what is 6 divided by zero itself? Indian mathematicians were the first known to write rules for it, because they were the first to treat zero as a number. Brahmagupta wrote in 628 CE that zero divided by zero is zero. Mahavira, in Karnataka about 850 CE, wrote that a number divided by zero stays unchanged. Bhaskara, about 1150 CE, called the result khahara, an endless quantity. Today none of these rules is kept. Division by zero is left undefined.",
    "examples": [
     "If 6 divided by 0 were some number, that number times 0 would have to be 6. But any number times 0 is 0.",
     "A calculator asked for 6 divided by 0 shows 'Error'.",
@@ -464,7 +464,7 @@
      "explanation": "Within Einstein's theory the singularity cannot be avoided. So the theory itself announces the place where it fails."
     },
     {
-     "who": "Abhay Ashtekar, a physicist born in Maharashtra, and his co-workers",
+     "who": "Abhay Ashtekar, an Indian-born physicist, and his co-workers",
      "explanation": "In their theory, space comes in tiny grains. Collapse then stops while the matter still has some size, and the first instant becomes a bounce from an earlier universe."
     },
     {
@@ -542,8 +542,8 @@
    "evidence": "Cantor found a pairing between the points of a line and the points of a square in 1877. He wrote to Richard Dedekind, 'I see it, but I do not believe it.' Dedekind checked the proof and confirmed it."
   },
   {
-   "text": "The story of the endless hotel was told aloud for more than twenty years before most people could read it.",
-   "evidence": "The historian Helge Kragh traced it to Hilbert's lecture of January 1924. The lecture notes were printed only in 2013. George Gamow's book of 1947 spread the story."
+   "text": "The story of the endless lodge was told in a lecture long before it reached the public.",
+   "evidence": "The historian Helge Kragh traced it to Hilbert's lecture of January 1924, where it was a hotel. The lecture notes were printed only in 2013. George Gamow's book of 1947 spread the story."
   },
   {
    "text": "The decimals of pi never fall into a repeat.",
@@ -1051,7 +1051,7 @@
      "id": "s3",
      "mins": 8,
      "context": "Now you tidy the queue.",
-     "do": "Cross out any fraction equal to one you numbered already, such as two quarters, and skip it. Then say which number three fifths received.",
+     "do": "Cross out any fraction equal to one you numbered already, such as two halves and two quarters, and skip it. Then say which number three fifths received.",
      "say": "A queue gives each fraction one place, so repeats are skipped.",
      "kid": "Say which number three fifths received.",
      "ask": [
@@ -1225,7 +1225,7 @@
     }
    ],
    "rules": [
-    "Shuffle the cards and place them face down.",
+    "Shuffle the cards and place them face down. With 3 or 5 players, set the pencil card aside so 15 cards go round evenly.",
     "On your turn, read a card aloud and place it under one of the three labels.",
     "For a same-size card, say the pairing you would use.",
     "Turn the card over. A match scores 2 points, and a correct pairing scores 1 more.",
@@ -1469,7 +1469,7 @@
      "mins": 15,
      "context": "Day 2",
      "do": "1. Carry on from square nine. 2. Count out each pile into a bowl if you still can. 3. Stop at the first square you cannot count out, and write down which square that was. 4. Write one line about why you had to stop.",
-     "say": "Note the exact square where real grains gave up. That number is worth remembering.",
+     "say": "Note the exact square where real grains gave up. A half kilo packet holds roughly 1,200 beans, so it should run out near square 11.",
      "kid": "Carry on doubling with real grains. Which square made you stop? Why?"
     },
     {
@@ -1501,7 +1501,7 @@
      "id": "p1s5",
      "mins": 10,
      "context": "Day 5",
-     "do": "1. Count out one hundred grains and weigh them, or weigh them in a spoon and count how many fill it. 2. Work out the weight of the pile on square thirty-two. 3. Compare it with a sack of rice from the shop.",
+     "do": "1. Count out one hundred grains and weigh them, or weigh them in a spoon and count how many fill it. 2. Work out the weight of the pile on square thirty-two. 3. Compare it with a sack of rice from the shop. No kitchen scale? Ask a shopkeeper to weigh one hundred beans for you.",
      "say": "One hundred grains gives us a weight we can multiply up. Then compare it with a shop sack.",
      "kid": "Weigh one hundred grains. How heavy is square thirty-two? How many shop sacks is that?"
     },
@@ -1726,7 +1726,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Where did the story of the endless hotel come from?",
+     "p": "Where did the story of the endless lodge, which Hilbert called a hotel, come from?",
      "opts": [
       "A newspaper puzzle",
       "A hotel in Berlin",
@@ -1739,7 +1739,7 @@
     },
     {
      "t": "fill",
-     "p": "The physicist ____ put the hotel story into a book in 1947.",
+     "p": "The physicist ____ put Hilbert's lodge story into a book in 1947.",
      "a": [
       "Gamow"
      ],
@@ -1748,7 +1748,7 @@
     },
     {
      "t": "truefalse",
-     "p": "Hilbert published the hotel story himself.",
+     "p": "Hilbert published the lodge story himself.",
      "a": false,
      "why": "False. His lecture notes were printed only in 2013.",
      "outcome": 2
@@ -2285,7 +2285,7 @@
   },
   {
    "q": "Did the endless sums found in Kerala travel to Europe?",
-   "why_open": "The sums appear in Kerala about 250 years earlier, and there was contact through the port of Kochi. No document showing the knowledge being passed on has been found."
+   "why_open": "The sums appear in Kerala more than 200 years earlier, and there was contact through the port of Kochi. No document showing the knowledge being passed on has been found."
   }
  ],
  "ask_kids": [
@@ -2569,7 +2569,7 @@
    "evidence": "Pairing 1 with 2, 2 with 4 and 3 with 6 matches every counting number with an even number. In the lodge, doubling every room number empties endlessly many rooms and sends no guest away."
   },
   "three": {
-   "who_am_i": "Your body is finite, and your days can be counted. Yet with a pencil and one rule you proved something about sets that never end, and you were certain. So you are not limited to what you can hold or finish. A mind can reach, by reasoning, where no counting could ever go.",
+   "who_am_i": "Your body is finite, and your days can be counted. Yet with a pencil and one rule you proved a fact about sets that never end, and you were certain. So you are not limited to what you can hold or finish. A mind can reach, by reasoning, where no counting could ever go.",
    "what_is_life": "Every living being is finite: so many cells, so many breaths. Still, each one meets a world with no last detail, since between any two points on a leaf there are more points. Life is the finite meeting the endless at every moment, and finding ways to act without ever finishing the count.",
    "what_is_this_world": "Where the equations of physics give infinity, at the centre of a black hole and at the first instant, our theories stop. The world goes on past the edge of each theory. So an answer of infinity marks a limit of the theory and may not be a fact about the world. Whether the world itself is endless is still unknown."
   },
@@ -2587,7 +2587,7 @@
    },
    {
     "source": "Jaina texts on number, including the Anuyogadvara Sutra",
-    "teaching": "Jaina scholars sorted numbers into those that can be counted, those beyond counting and those that are endless. They named five kinds of the endless: in one direction, in two directions, in area, everywhere, and for ever.",
+    "teaching": "Jaina scholars sorted numbers into those that can be counted, those beyond counting and those that are endless. They went on to name five different kinds of the endless.",
     "link": "They saw that 'endless' is not one thing, about two thousand years before Cantor proved it by pairing. Their test was different from his, and the shared insight is that the endless can be studied with care."
    }
   ],
@@ -2650,7 +2650,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep parts rewritten 12 Dec 2026 for clear reading. The cards now run in this order: finite and infinite, infinity is not a number, pairing, the lodge, the bus (new), even numbers, a part matched with its whole (Dedekind, with Bhaskara's echo), fractions, what endless decimals are (new, split from the diagonal card), the diagonal trick (writes 5, or 6 for a 5, and says why), no biggest infinity (new), the Jaina sorting (new card, credited with its difference from Cantor stated), the continuum guess, endless sums (Madhava), dividing by zero (with Mahavira added and the 6, 60, 600 run), the hot-glow infinity (new, split out), singularities (expanded, with Raychaudhuri, Chandrasekhar, Ashtekar and Sen), the size of the universe, and views on whether infinity is real. 'All infinities are equal' is given only as a rejected claim. Written on paper and not yet tried at home. The main investigation is the Diagonal Hunt (e2), with pencil and paper only. Earlier source checks of 11 Dec 2026 stand for the items they covered.",
+  "note": "Deep parts rewritten 12 Dec 2026 for clear reading. The cards now run in this order: finite and infinite, infinity is not a number, pairing, the lodge, the bus (new), even numbers, a part matched with its whole (Dedekind, with Bhaskara's echo), fractions, what endless decimals are (new, split from the diagonal card), the diagonal trick (writes 5, or 6 for a 5, and says why), no biggest infinity (new), the Jaina sorting (new card, credited with its difference from Cantor stated), the continuum guess, endless sums (Madhava), dividing by zero (with Mahavira added and the 6, 60, 600 run), the hot-glow infinity (new, split out), singularities (expanded, with Raychaudhuri, Chandrasekhar, Ashtekar and Sen), the size of the universe, and views on whether infinity is real. 'All infinities are equal' is given only as a rejected claim. Written on paper and not yet tried at home. The main investigation is the Diagonal Hunt (e2), with pencil and paper only. Earlier source checks of 11 Dec 2026 stand for the items they covered. Full review 12 Dec 2026: the Jaina five kinds of infinity, Brahmagupta (zero divided by zero as zero) and Madhava (about 1400 CE) were checked against MacTutor; all quiz and worksheet keys were checked by hand and by program; the diagonal trick (5, or 6 for a 5) is right everywhere. Corrected: the word hotel now explained once (Hilbert's word, 'lodge' here); a fraction walk example that numbered 2/2; European rediscovery 'more than 200 years later'; two Jaina and Kerala attributions softened.",
   "main_investigation": "e2",
   "verify": [
    "Galileo, Two New Sciences, 1638: pairing numbers with squares and the words equal, greater, less failing for endless collections.",
@@ -2661,7 +2661,6 @@
    "Godel believed the continuum hypothesis has a definite answer; Woodin (Harvard) works on stronger axioms.",
    "Kronecker taught Cantor in Berlin and opposed completed infinite sets.",
    "Hilbert argued for Emmy Noether to be allowed to teach in Gottingen.",
-   "Kovalevskaya: doctorate 1874, Stockholm professor 1889, theorem on equations using power series.",
    "Madhava: dates about 1350 to 1425 (MacTutor; other sources say about 1340), pi series credited via Nilakantha's Tantrasangraha and Jyesthadeva's Yuktibhasha.",
    "Whether Kerala mathematics reached Europe is disputed, and the unit says so.",
    "Euclid proved there is no last prime.",
@@ -2688,12 +2687,13 @@
    "Cohen's own leaning that the continuum hypothesis is false; Hamkins's multiverse view.",
    "Planck 1900 and the infinite answer of the older theory for a hot object's glow.",
    "Raychaudhuri's equation (1955, Kolkata) and its use in Penrose's 1965 theorem; Chandrasekhar's 1930 result and Eddington's rejection; Ashtekar's bounce (2006, with Pawlowski and Singh); Ashoke Sen as a string theorist.",
-   "Katie Bouman's role in the 2019 black hole image.",
    "Universe's age about 1,380 crore years; visible radius about 4,600 crore light years; Planck 2018 flatness to about half a percent; Luminet's finite wrapped-space proposal and searches.",
    "Cantor's 1874 paper as the source for 'nearly all decimals are not fractions'.",
    "A 25 kilogram sack of rice holding about ten lakh grains (at about 25 milligrams a grain).",
    "Bhaskara's comparison of khahara with the unchanging Infinite: MacTutor wording was checked earlier; this rewrite paraphrases it again.",
-   "Lambert's 1761 proof that pi is not a fraction; pi computed to more than a lakh crore (a trillion) digits."
+   "Lambert's 1761 proof that pi is not a fraction; pi computed to more than a lakh crore (a trillion) digits.",
+   "Ashtekar's birthplace is left out (Indian-born only). Kim Plofker is no longer named: the cautions on Jaina and Kerala priority are given as 'other historians of mathematics'.",
+   "Rajma packet: check that a half kilo packet runs out near square 11 of the Doubling Week (about 1,200 beans)."
   ],
   "flashcard_words": [
    "Set",
