@@ -201,7 +201,7 @@ function appSetBody() {
 }
 // Profile → Subscription: the membership, AI credits and the log-in
 function subBody() {
-  return `${billingCard()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  return `${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
   ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
 }
 // the last thing on the Profile: wipe this family and start again
@@ -565,7 +565,8 @@ Object.assign(ACT, {
     const g = (id) => document.getElementById(id)?.value;
     if (g("sName") != null) S.child = g("sName").trim();
     if (+g("sAge")) S.age = +g("sAge");
-    if (g("sStart")) S.start = g("sStart");
+    // only a later day (or bringing a later day back to today) changes it: the day the plan began stays as it was
+    if (g("sStart") && (g("sStart") > today || S.start > today)) S.start = g("sStart");
     sfx("ok");
     S.updatedAt = Date.now();
     render();

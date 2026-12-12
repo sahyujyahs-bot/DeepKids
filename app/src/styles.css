@@ -1603,6 +1603,11 @@ dialog.sheet::backdrop {
   max-width: 560px;
   margin: 0 auto;
 }
+/* a row of chips and the box to add one are two things: keep them apart, at every width */
+.chips + .row.nowrap,
+.obgrp + .row.nowrap {
+  margin-top: 12px;
+}
 .obmain {
   display: grid;
   align-content: start;

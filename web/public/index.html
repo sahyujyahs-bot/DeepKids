@@ -1638,6 +1638,11 @@ dialog.sheet::backdrop {
   max-width: 560px;
   margin: 0 auto;
 }
+/* a row of chips and the box to add one are two things: keep them apart, at every width */
+.chips + .row.nowrap,
+.obgrp + .row.nowrap {
+  margin-top: 12px;
+}
 .obmain {
   display: grid;
   align-content: start;
@@ -9614,9 +9619,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="56bfea71b627d9ff32";window.DK_APPV="56bfea71b6";window.DK_DATAV="27d92a5fec";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=56bfea71b627d9ff32"></script>
+<script>window.DK_BUILD="38785cd1c427d9ff32";window.DK_APPV="38785cd1c4";window.DK_DATAV="27d92a5fec";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=38785cd1c427d9ff32"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=56bfea71b627d9ff32"></script>
+<script src="/platform.js?v=38785cd1c427d9ff32"></script>
 </body>
 </html>
