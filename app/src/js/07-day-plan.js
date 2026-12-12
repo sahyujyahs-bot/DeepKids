@@ -460,7 +460,7 @@ function buildDayPlan(date) {
       sub: l.done
         ? "Done ✓"
         : (late ? `Doesn't fit before your day ends at ${d.endAt || "18:30"} · do it any time, or move it · ` : "") +
-          `${pw(l.u)} ${l.n} of ${l.tot}` +
+          lessonPos(l.u, l.n, l.tot) +
           (l.u.c?.x
             ? ` · ${daySteps(l.u, l.n, l.tot)
                 .map((z) => z.label)
@@ -1795,7 +1795,7 @@ async function prepBriefHtml(u, n, tot) {
         `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
     )
     .join(" · ");
-  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${pw(u)} ${n} of ${tot}</span></div><b class="h5">${esc(chT(u))}</b>
+  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="h5">${esc(chT(u))}</b>
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {

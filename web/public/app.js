@@ -1372,10 +1372,19 @@ const estHours = (u) =>
           : DEF_UNIT_H[u.board][u.subj];
 const hoursFor = (u) => S.hrs[u.k] ?? estHours(u);
 // what a unit's days are called: a DeepKids unit has parts, and its days are sessions; a chapter's days are its parts
-const pw = (u) => (u?.board === "unit" ? "Session" : "Part");
+// where a lesson is: a DeepKids unit by its parts (it runs until its Required and Recommended parts are done, however many
+// days that takes), a book chapter by its sessions
+const lessonPos = (u, n, tot) => {
+  if (u?.board !== "unit") return `Part ${n} of ${tot}`;
+  const P = DATA.units?.[u.c.unit]?.parts || [],
+    core = fxCoreOf(P),
+    X = fxStates(u.c.unit);
+  return `${core.filter((p) => X[P.indexOf(p)] === "done").length} of ${core.length} parts done`;
+};
+const lessonWord = (u) => (u?.board === "unit" ? "lesson" : "part");
 const sessionsFor = (u) =>
   u.board === "unit"
-    ? fxLogged(u.c.unit) + fxDays(u).length
+    ? fxLogged(u.c.unit) + (fxDays(u).length ? fxDaysLeft(u) : 0)
     : u.c?.p
       ? u.c.p.days.length
       : Math.max(1, Math.ceil(hoursFor(u) / hpdOf(u.subj) - 1e-9));
@@ -2030,7 +2039,7 @@ function buildDayPlan(date) {
       sub: l.done
         ? "Done ✓"
         : (late ? `Doesn't fit before your day ends at ${d.endAt || "18:30"} · do it any time, or move it · ` : "") +
-          `${pw(l.u)} ${l.n} of ${l.tot}` +
+          lessonPos(l.u, l.n, l.tot) +
           (l.u.c?.x
             ? ` · ${daySteps(l.u, l.n, l.tot)
                 .map((z) => z.label)
@@ -3365,7 +3374,7 @@ async function prepBriefHtml(u, n, tot) {
         `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
     )
     .join(" · ");
-  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${pw(u)} ${n} of ${tot}</span></div><b class="h5">${esc(chT(u))}</b>
+  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="h5">${esc(chT(u))}</b>
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {
@@ -3629,7 +3638,7 @@ function nextMsg(s, k) {
     u = unitBy(k);
   if (sc && sc.u.k === k)
     return sc.date === today
-      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${pw(sc.u)} ${sc.n} of ${sc.tot}.`
+      ? `Done. Today's ${SUBJ[s]} lesson is now ${chT(sc.u)}, ${lessonPos(sc.u, sc.n, sc.tot)}.`
       : `Done. ${chT(sc.u)} is your next ${SUBJ[s]} lesson, on ${fmt(sc.date)}.`;
   return `Done. ${chT(u)} is now first in the ${SUBJ[s]} queue.`;
 }
@@ -4258,7 +4267,7 @@ function playerView() {
   if (!it.u) return "";
   const st = stepState(it),
     pct = Math.min(100, (st.filter((x) => x.ok).length / st.length) * 100);
-  setSheetTitle(`${chT(it.u)} · ${pw(it.u)} ${P.n} of ${P.tot}`);
+  setSheetTitle(`${chT(it.u)} · ${lessonPos(it.u, P.n, P.tot)}`);
   let h = `<div class="ptrack"><span style="width:${pct}%"></span>${sblob(P.s, "happy", "rider", `style="left:${Math.max(5, pct)}%"`)}</div>`;
   h += secBar(st, P.i);
   if (P.i >= st.length) {
@@ -9340,23 +9349,6 @@ const fxLogged = (id) => {
   const ticked = S.log.some((l) => l.date === today && l.key === "unit|" + id && l.kind !== "skipped");
   return [...fxWorkedDays(id)].filter((d) => d < today || (d === today && ticked)).length;
 };
-function fxPack(u, L) {
-  const cap = fxCap(u),
-    D = [];
-  let cur = [],
-    m = 0;
-  for (const p of L) {
-    if (cur.length && m + p[3] > cap) {
-      D.push(cur);
-      cur = [];
-      m = 0;
-    }
-    cur.push(p);
-    m += p[3];
-  }
-  if (cur.length) D.push(cur);
-  return D;
-}
 // how much of a unit's main parts are done, 0 to 1
 function fxCover(u) {
   const X = fxStates(u.c.unit),
@@ -9364,39 +9356,25 @@ function fxCover(u) {
     core = fxCoreOf(P);
   return core.length ? core.filter((p) => X[P.indexOf(p)] === "done").length / core.length : 0;
 }
-// The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
-// time; whatever is still pending when the day ends moves up into the next session.
+// A unit stays on Today until its Required and Recommended parts are done, however many days that takes: what is left of
+// them is the lesson. (No part is tied to a day; the family goes through them at its own pace.)
 function fxDays(u) {
   const id = u.c.unit,
     P = fxParts(u),
     X = fxStates(id),
-    D = fxSt().done[id] || {},
-    isDone = (p) => X[P.indexOf(p)] === "done",
-    core = fxCoreOf(P),
-    cap = fxCap(u);
-  if (S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped"))
-    return fxPack(
-      u,
-      core.filter((p) => !isDone(p)),
-    );
-  const g = [];
-  let m = 0;
-  for (const p of core) {
-    if (isDone(p) && D["at:" + p[0]] && D["at:" + p[0]] !== today) continue;
-    if (g.length && m + p[3] > cap) break;
-    g.push(p);
-    m += p[3];
-  }
-  return g.length
-    ? [
-        g,
-        ...fxPack(
-          u,
-          core.filter((p) => !isDone(p) && !g.includes(p)),
-        ),
-      ]
-    : [];
+    left = fxCoreOf(P).filter((p) => X[P.indexOf(p)] !== "done");
+  return left.length ? [left] : [];
 }
+// about how many more days that is at the family's daily minutes: an estimate for the calendar, never a limit
+const fxDaysLeft = (u) =>
+  Math.max(
+    1,
+    Math.ceil(
+      fxDays(u)
+        .flat()
+        .reduce((a, p) => a + p[3], 0) / fxCap(u),
+    ),
+  );
 function fxDayPlan(u) {
   const D = [...Array(fxLogged(u.c.unit)).fill([]), ...fxDays(u)];
   return D.length ? D : [[]];
@@ -9594,25 +9572,9 @@ function fxLogSession(id) {
   if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
     const X = fxStates(id),
       P = fxParts(u);
-    if (g.every((p) => X[P.indexOf(p)] === "done") || (F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
+    if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
-  if (u) fxNoteDay(u);
   save();
-}
-// What today's session held, kept in S.fx.sess to set against the plan later: the parts planned when the day began (set
-// once), the parts done and the seconds spent since.
-function fxNoteDay(u) {
-  const id = u.c.unit,
-    F = fxSt(),
-    E = ((F.sess[id] = F.sess[id] || {})[today] ||= {
-      n: fxLogged(id) + 1,
-      plan: (fxDays(u)[0] || []).map((p) => p[0]),
-      mins: (fxDays(u)[0] || []).reduce((a, p) => a + p[3], 0),
-    });
-  E.done = fxParts(u)
-    .filter((p) => F.done[id]?.["at:" + p[0]] === today)
-    .map((p) => p[0]);
-  E.secs = F.day[id]?.[today] || 0;
 }
 // Dates every part that is now done; a part done just now also adds its linked units to the plan
 function fxStamp(id) {
@@ -10143,6 +10105,8 @@ Object.assign(ACT, {
     }
     sfx("flip");
     openSheet({ mode: "lens", k: b.dataset.k, m: b.dataset.m ?? -1 });
+    // the moment that was tapped is the open one: bring it to the top of the screen
+    document.querySelector("details.lensmo[open]")?.scrollIntoView({ block: "start" });
   },
 });
 
@@ -11197,7 +11161,7 @@ function swapView() {
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
-       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${pw(u)} ${done(u.k)} of ${sessionsFor(u)}` : `${sessionsFor(u)} lesson days`}${
+       return `<div class="taskrow ${subjClass(u.subj)}"><span class="unit" style="all:unset"><span class="no">${/^\d+$/.test(u.n) ? u.n : i + 1}</span></span><div><b class="h4">${esc(u.title)}</b><p class="xs muted">${statusOf(u.k) === "learning" ? `In progress · ${lessonPos(u, done(u.k), sessionsFor(u))}` : `${sessionsFor(u)} lesson days`}${
          ok
            ? ""
            : ` · first: ${need
@@ -14349,7 +14313,7 @@ function ioptsView() {
   const a = (act, label, sub, cls = "line", extra = "") =>
     `<button class="iopt ${cls}" data-act="${act}" data-id="${it.id}" data-date="${date}" ${extra}><b>${label}</b>${sub ? `<span>${sub}</span>` : ""}</button>`;
   const started = L && stepState(it).some((x) => x.ok);
-  let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · ${pw(it.u)} ${it.n} of ${it.tot}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
+  let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · ${lessonPos(it.u, it.n, it.tot)}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
   if (L && foundation(it.u))
     h += `<p class="xs muted">This is a Class ${foundation(it.u)} foundation unit, added so there are no gaps in the ideas. If ${esc(S.child || "your child")} already knows it, choose “Not today” and the plan moves on.</p>`;
   if (L) {
@@ -14357,7 +14321,7 @@ function ioptsView() {
       (date === today
         ? a("play", started ? "Keep going" : "Start the lesson", "Opens the step-by-step lesson", "green")
         : "") +
-      a("iofin", "We already did it", `Marks ${pw(it.u)} ${it.n} done${date === today ? " now" : ""}`) +
+      a("iofin", "We already did it", `Marks this ${lessonWord(it.u)} done${date === today ? " now" : ""}`) +
       (date === today ? a("iosnz", "Later today", "Moves it out of the way for an hour") : "") +
       a(
         "skip",
@@ -14371,7 +14335,7 @@ function ioptsView() {
         "Skip this part",
         it.u.board === "unit"
           ? "It comes back on the next lesson day, and shows as skipped in the history"
-          : `We move on to ${pw(it.u)} ${Math.min(it.tot, it.n + 1)}. It shows as skipped in the history`,
+          : `We move on to the next ${lessonWord(it.u)}. It shows as skipped in the history`,
         "line warn",
       );
   } else {
@@ -14640,11 +14604,11 @@ function tRow(it, date, focus) {
   const drag = date === today && !it.done && !it.anytime && DAYMOVE.has(it.kind),
     L = it.kind === "lesson" ? lessonLines(it) : null,
     mid = L
-      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">Session ${it.n}${it.tot ? ` of ${it.tot}` : ""}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
+      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${it.n}${it.tot ? " of " + it.tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => { const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`; return it.kind === "lesson" && it.u?.k ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>` : ck; })()}${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => { const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`; return it.kind === "lesson" && it.u?.k ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>` : ck; })()}${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
 }
 function timeline(date) {
   const items = dayPlan(date),
@@ -14888,7 +14852,7 @@ function offers() {
 function offerList() {
   const L = offers();
   return L.length
-    ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="h4">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · ${pw(nx.u)} ${nx.n} of ${nx.tot}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
+    ? `<div class="col" style="gap:8px">${L.map(({ s, nx }) => `<div class="offer ${subjClass(s)}">${sblob(s)}<span style="min-width:0"><b class="h4">${esc(chT(nx.u))}</b><br><span class="xs muted">${SUBJ[s]} · ${lessonPos(nx.u, nx.n, nx.tot)}</span><br><span class="xs est">${estTxt(nx.u, nx.n, nx.tot)}</span></span><button class="btn sm" data-act="more" data-s="${s}">Start</button></div>`).join("")}</div>`
     : `<p class="sm muted">Everything planned is done. Explore anything you like.</p>`;
 }
 /* Now and then, one small thing to try, so a family finds what the app can do: tell us about the week, save a photo,
@@ -15004,7 +14968,7 @@ function lessonLinkCard() {
   const id = lessonLinkId();
   if (!id) return "";
   const started = fxUnitSt("unit|" + id) !== "none";
-  return `<section class="sec fxlink"><button class="fxcont" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : "From the lesson you were reading"}</span><b>${esc(DATA.units[id].title)}</b><span class="btn sm">${started ? "Continue" : "Start this lesson"}</span></span></button><button class="iconbtn fxlinkx" data-act="lessonlinkx" aria-label="Close">${icon("close")}</button></section>`;
+  return `<section class="sec fxlink"><button class="fxcont" data-act="fxopen" data-go="continue" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : "From the lesson you were reading"}</span><b>${esc(DATA.units[id].title)}</b><span class="btn sm">${started ? "Continue" : "Start this lesson"}</span></span></button><button class="iconbtn fxlinkx" data-act="lessonlinkx" aria-label="Close">${icon("close")}</button></section>`;
 }
 function fxTodayTop(animate) {
   const units = Object.keys(DATA.units || {}).map((id) => ({
@@ -15019,7 +14983,7 @@ function fxTodayTop(animate) {
     const I = DATA.units[c.id],
       X = fxStates(c.id),
       pct = Math.round((100 * X.filter((z) => z === "done").length) / Math.max(1, X.length));
-    cont = `<button class="fxcont" data-act="fxopen" data-u="${esc(c.id)}"><img src="${esc(unitPic(c.id))}" alt=""><span><span class="xs muted">Continue learning</span><b>${esc(I.title)}</b><span class="fxbar"><i style="width:${pct}%"></i></span><span class="xs muted">${pct}% done</span></span></button>`;
+    cont = `<button class="fxcont" data-act="fxopen" data-go="continue" data-u="${esc(c.id)}"><img src="${esc(unitPic(c.id))}" alt=""><span><span class="xs muted">Continue learning</span><b>${esc(I.title)}</b><span class="fxbar"><i style="width:${pct}%"></i></span><span class="xs muted">${pct}% done</span></span></button>`;
   }
   const L = dayPlan(today).filter((x) => x.kind === "lesson"),
     pic = !L.length
@@ -18365,7 +18329,7 @@ function doneItems() {
     .forEach((l) => {
       const u = unitBy(l.key);
       if (!u) return;
-      const t = `${pw(u)} ${l.n} of ${sessionsFor(u)} done: ${chT(u)}`;
+      const t = `${lessonPos(u, l.n, sessionsFor(u))}: ${chT(u)}`;
       if (seen.has(t + "|" + u.k)) return;
       seen.add(t + "|" + u.k);
       out.push({ ty: "les", u, title: t, date: l.date, open: `data-act="chapter" data-k="${u.k}"` });
@@ -23613,11 +23577,11 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`${pw(it.u)} ${it.n} marked done`);
+      toast(`Marked done`);
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");
-      toast(`Skipped ${pw(it.u)} ${it.n}`);
+      toast(`Skipped`);
     } else if (act === "iosnz") {
       S.snz = { ...(S.snz || {}), [key]: nowMin() + 60 };
       sfx("flip");
@@ -24260,7 +24224,7 @@ document.addEventListener(
     const b = e.target.closest?.("[data-act=fxopen]");
     if (b) {
       e.stopPropagation();
-      fxOpen(b.dataset.u, false, "", b.dataset.part);
+      fxOpen(b.dataset.u, b.dataset.go === "continue", "", b.dataset.part);
     }
   },
   true,
@@ -24328,7 +24292,7 @@ document.addEventListener(
     if (b) {
       e.stopImmediatePropagation();
       e.preventDefault();
-      fxOpen(b.dataset.k.slice(5));
+      fxOpen(b.dataset.k.slice(5), fxUnitSt(b.dataset.k) === "learning");
     }
   },
   true,

@@ -1904,23 +1904,6 @@ const fxLogged = (id) => {
   const ticked = S.log.some((l) => l.date === today && l.key === "unit|" + id && l.kind !== "skipped");
   return [...fxWorkedDays(id)].filter((d) => d < today || (d === today && ticked)).length;
 };
-function fxPack(u, L) {
-  const cap = fxCap(u),
-    D = [];
-  let cur = [],
-    m = 0;
-  for (const p of L) {
-    if (cur.length && m + p[3] > cap) {
-      D.push(cur);
-      cur = [];
-      m = 0;
-    }
-    cur.push(p);
-    m += p[3];
-  }
-  if (cur.length) D.push(cur);
-  return D;
-}
 // how much of a unit's main parts are done, 0 to 1
 function fxCover(u) {
   const X = fxStates(u.c.unit),
@@ -1928,39 +1911,25 @@ function fxCover(u) {
     core = fxCoreOf(P);
   return core.length ? core.filter((p) => X[P.indexOf(p)] === "done").length / core.length : 0;
 }
-// The sessions still to do, in order. Today's session holds what was done today plus the next parts that fit the day's
-// time; whatever is still pending when the day ends moves up into the next session.
+// A unit stays on Today until its Required and Recommended parts are done, however many days that takes: what is left of
+// them is the lesson. (No part is tied to a day; the family goes through them at its own pace.)
 function fxDays(u) {
   const id = u.c.unit,
     P = fxParts(u),
     X = fxStates(id),
-    D = fxSt().done[id] || {},
-    isDone = (p) => X[P.indexOf(p)] === "done",
-    core = fxCoreOf(P),
-    cap = fxCap(u);
-  if (S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped"))
-    return fxPack(
-      u,
-      core.filter((p) => !isDone(p)),
-    );
-  const g = [];
-  let m = 0;
-  for (const p of core) {
-    if (isDone(p) && D["at:" + p[0]] && D["at:" + p[0]] !== today) continue;
-    if (g.length && m + p[3] > cap) break;
-    g.push(p);
-    m += p[3];
-  }
-  return g.length
-    ? [
-        g,
-        ...fxPack(
-          u,
-          core.filter((p) => !isDone(p) && !g.includes(p)),
-        ),
-      ]
-    : [];
+    left = fxCoreOf(P).filter((p) => X[P.indexOf(p)] !== "done");
+  return left.length ? [left] : [];
 }
+// about how many more days that is at the family's daily minutes: an estimate for the calendar, never a limit
+const fxDaysLeft = (u) =>
+  Math.max(
+    1,
+    Math.ceil(
+      fxDays(u)
+        .flat()
+        .reduce((a, p) => a + p[3], 0) / fxCap(u),
+    ),
+  );
 function fxDayPlan(u) {
   const D = [...Array(fxLogged(u.c.unit)).fill([]), ...fxDays(u)];
   return D.length ? D : [[]];
@@ -2158,25 +2127,9 @@ function fxLogSession(id) {
   if (g && !S.log.some((l) => l.date === today && l.key === u.k && l.kind !== "skipped")) {
     const X = fxStates(id),
       P = fxParts(u);
-    if (g.every((p) => X[P.indexOf(p)] === "done") || (F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
+    if ((F.day[id]?.[today] || 0) >= fxCap(u) * 60) logSession(u, "plan");
   }
-  if (u) fxNoteDay(u);
   save();
-}
-// What today's session held, kept in S.fx.sess to set against the plan later: the parts planned when the day began (set
-// once), the parts done and the seconds spent since.
-function fxNoteDay(u) {
-  const id = u.c.unit,
-    F = fxSt(),
-    E = ((F.sess[id] = F.sess[id] || {})[today] ||= {
-      n: fxLogged(id) + 1,
-      plan: (fxDays(u)[0] || []).map((p) => p[0]),
-      mins: (fxDays(u)[0] || []).reduce((a, p) => a + p[3], 0),
-    });
-  E.done = fxParts(u)
-    .filter((p) => F.done[id]?.["at:" + p[0]] === today)
-    .map((p) => p[0]);
-  E.secs = F.day[id]?.[today] || 0;
 }
 // Dates every part that is now done; a part done just now also adds its linked units to the plan
 function fxStamp(id) {

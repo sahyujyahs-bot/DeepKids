@@ -128,7 +128,7 @@ function doneItems() {
     .forEach((l) => {
       const u = unitBy(l.key);
       if (!u) return;
-      const t = `${pw(u)} ${l.n} of ${sessionsFor(u)} done: ${chT(u)}`;
+      const t = `${lessonPos(u, l.n, sessionsFor(u))}: ${chT(u)}`;
       if (seen.has(t + "|" + u.k)) return;
       seen.add(t + "|" + u.k);
       out.push({ ty: "les", u, title: t, date: l.date, open: `data-act="chapter" data-k="${u.k}"` });

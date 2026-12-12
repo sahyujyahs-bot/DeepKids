@@ -128,11 +128,11 @@ Object.assign(ACT, {
     if (act === "iofin") {
       logSession(it.u, "plan");
       sfx("win");
-      toast(`${pw(it.u)} ${it.n} marked done`);
+      toast(`Marked done`);
     } else if (act === "ioskip") {
       logSession(it.u, "skipped");
       sfx("flip");
-      toast(`Skipped ${pw(it.u)} ${it.n}`);
+      toast(`Skipped`);
     } else if (act === "iosnz") {
       S.snz = { ...(S.snz || {}), [key]: nowMin() + 60 };
       sfx("flip");

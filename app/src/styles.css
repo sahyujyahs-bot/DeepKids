@@ -9292,3 +9292,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   justify-items: center;
   align-self: start;
 }
+
+.lensmo {
+  scroll-margin-top: 72px; /* clear of the header when a moment is scrolled to */
+}

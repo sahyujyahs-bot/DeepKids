@@ -599,7 +599,7 @@ document.addEventListener(
     const b = e.target.closest?.("[data-act=fxopen]");
     if (b) {
       e.stopPropagation();
-      fxOpen(b.dataset.u, false, "", b.dataset.part);
+      fxOpen(b.dataset.u, b.dataset.go === "continue", "", b.dataset.part);
     }
   },
   true,
@@ -667,7 +667,7 @@ document.addEventListener(
     if (b) {
       e.stopImmediatePropagation();
       e.preventDefault();
-      fxOpen(b.dataset.k.slice(5));
+      fxOpen(b.dataset.k.slice(5), fxUnitSt(b.dataset.k) === "learning");
     }
   },
   true,

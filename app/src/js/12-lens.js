@@ -92,5 +92,7 @@ Object.assign(ACT, {
     }
     sfx("flip");
     openSheet({ mode: "lens", k: b.dataset.k, m: b.dataset.m ?? -1 });
+    // the moment that was tapped is the open one: bring it to the top of the screen
+    document.querySelector("details.lensmo[open]")?.scrollIntoView({ block: "start" });
   },
 });

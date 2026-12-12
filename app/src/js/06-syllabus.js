@@ -200,10 +200,19 @@ const estHours = (u) =>
           : DEF_UNIT_H[u.board][u.subj];
 const hoursFor = (u) => S.hrs[u.k] ?? estHours(u);
 // what a unit's days are called: a DeepKids unit has parts, and its days are sessions; a chapter's days are its parts
-const pw = (u) => (u?.board === "unit" ? "Session" : "Part");
+// where a lesson is: a DeepKids unit by its parts (it runs until its Required and Recommended parts are done, however many
+// days that takes), a book chapter by its sessions
+const lessonPos = (u, n, tot) => {
+  if (u?.board !== "unit") return `Part ${n} of ${tot}`;
+  const P = DATA.units?.[u.c.unit]?.parts || [],
+    core = fxCoreOf(P),
+    X = fxStates(u.c.unit);
+  return `${core.filter((p) => X[P.indexOf(p)] === "done").length} of ${core.length} parts done`;
+};
+const lessonWord = (u) => (u?.board === "unit" ? "lesson" : "part");
 const sessionsFor = (u) =>
   u.board === "unit"
-    ? fxLogged(u.c.unit) + fxDays(u).length
+    ? fxLogged(u.c.unit) + (fxDays(u).length ? fxDaysLeft(u) : 0)
     : u.c?.p
       ? u.c.p.days.length
       : Math.max(1, Math.ceil(hoursFor(u) / hpdOf(u.subj) - 1e-9));
