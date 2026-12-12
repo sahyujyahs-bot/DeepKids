@@ -521,7 +521,10 @@ function fxCrumbs() {
   const T = navTrail().filter((c) => c.t);
   if (T.length < 2) return "";
   CRUMBGO = T.map((c) => c.go);
-  return T.map((c, i) => (i < T.length - 1 ? `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button><i>›</i>` : `<b>${esc(c.t)}</b>`)).join("");
+  // the page's own heading names where you are, so the trail holds only the ways back
+  return T.slice(0, -1)
+    .map((c, i) => `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button>`)
+    .join("<i>›</i>");
 }
 function fxWay() {
   const w = document.querySelector("header.top .wrap");

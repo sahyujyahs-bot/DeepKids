@@ -26,7 +26,7 @@ function qgameView() {
   const g = gamesAll().find((x) => x.uid === ui.sheet.u && x.id === ui.sheet.g);
   setSheetTitle(g ? g.t : "Game");
   if (!g) return "";
-  return `<section class="sec"><span class="eyebrow">${esc(g.pl)}${g.mins ? " · " + g.mins + " min" : ""}</span><h2>${esc(g.t)}</h2><p class="xs muted">From the unit “${esc(g.ut)}”</p></section>
+  return `<section class="sec"><span class="eyebrow">${esc(g.pl)}${g.mins ? " · " + g.mins + " min" : ""}</span><p class="xs muted">From the unit “${esc(g.ut)}”</p></section>
    ${g.slips?.length ? `<section class="sec"><h3>Write these on ${g.slips.length} paper slips</h3><div class="slips">${g.slips.map((s) => `<span>${esc(s)}</span>`).join("")}</div></section>` : `<section class="sec"><p class="sm"><b>Nothing to print or write.</b></p></section>`}
    <section class="sec"><h3>How to play</h3><ol class="rules">${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol></section>
    <section class="sec"><button class="btn soft" data-act="gameopen" data-u="${esc(g.uid)}" data-g="${esc(g.id)}">Open it in the unit</button></section>`;

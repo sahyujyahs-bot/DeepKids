@@ -19212,7 +19212,7 @@ function qgameView() {
   const g = gamesAll().find((x) => x.uid === ui.sheet.u && x.id === ui.sheet.g);
   setSheetTitle(g ? g.t : "Game");
   if (!g) return "";
-  return `<section class="sec"><span class="eyebrow">${esc(g.pl)}${g.mins ? " · " + g.mins + " min" : ""}</span><h2>${esc(g.t)}</h2><p class="xs muted">From the unit “${esc(g.ut)}”</p></section>
+  return `<section class="sec"><span class="eyebrow">${esc(g.pl)}${g.mins ? " · " + g.mins + " min" : ""}</span><p class="xs muted">From the unit “${esc(g.ut)}”</p></section>
    ${g.slips?.length ? `<section class="sec"><h3>Write these on ${g.slips.length} paper slips</h3><div class="slips">${g.slips.map((s) => `<span>${esc(s)}</span>`).join("")}</div></section>` : `<section class="sec"><p class="sm"><b>Nothing to print or write.</b></p></section>`}
    <section class="sec"><h3>How to play</h3><ol class="rules">${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol></section>
    <section class="sec"><button class="btn soft" data-act="gameopen" data-u="${esc(g.uid)}" data-g="${esc(g.id)}">Open it in the unit</button></section>`;
@@ -24602,8 +24602,13 @@ Object.assign(ACT, {
       it = dayPlan(date).find((i) => i.id === b.dataset.id);
     if (!it) return;
     if (it.kind === "event" && evGate(it, date)) return;
-    if (["warm", "refresh"].includes(it.kind) && !it.done) {
-      openSheet({ mode: "iopts", date, id: it.id });
+    if (["warm", "refresh"].includes(it.kind)) {
+      const key = date + "|" + it.id;
+      if (it.done) delete S.tl[key];
+      else S.tl[key] = Date.now();
+      sfx(it.done ? "flip" : "win");
+      toast(it.done ? "Marked as not done" : "Marked as done");
+      commit();
       return;
     }
     if (it.kind === "prep") {
@@ -31692,20 +31697,20 @@ function readable(el) {
     .replace(/\s+/g, " ")
     .trim();
 }
+// what is read: the lesson player's step, else the window that is open, else the page on screen (a page is drawn in #main)
 function readNow() {
-  if (sheet.open) {
-    const st = document.querySelector("#sheetBody .stage");
-    if (st) return speak(readable(st));
+  const st = document.querySelector("#sheetBody .stage, #main .stage");
+  if (st) return speak(readable(st));
+  if (sheet.open)
     return speak(
       document.getElementById("sheetTitle").textContent + ". " + readable(document.getElementById("sheetBody")),
     );
-  }
   speak(readable(document.getElementById("main")));
 }
 function autoRead() {
-  if (S.autoRead && sheet.open && ui.sheet?.mode === "player")
+  if (S.autoRead && ui.sheet?.mode === "player")
     setTimeout(() => {
-      const st = document.querySelector("#sheetBody .stage");
+      const st = document.querySelector("#sheetBody .stage, #main .stage");
       if (st) speak(readable(st));
     }, 250);
 }
@@ -32747,7 +32752,10 @@ function fxCrumbs() {
   const T = navTrail().filter((c) => c.t);
   if (T.length < 2) return "";
   CRUMBGO = T.map((c) => c.go);
-  return T.map((c, i) => (i < T.length - 1 ? `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button><i>›</i>` : `<b>${esc(c.t)}</b>`)).join("");
+  // the page's own heading names where you are, so the trail holds only the ways back
+  return T.slice(0, -1)
+    .map((c, i) => `<button class="fxcr" data-crumb="${i}">${esc(c.t)}</button>`)
+    .join("<i>›</i>");
 }
 function fxWay() {
   const w = document.querySelector("header.top .wrap");

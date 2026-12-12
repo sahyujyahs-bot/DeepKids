@@ -220,20 +220,20 @@ function readable(el) {
     .replace(/\s+/g, " ")
     .trim();
 }
+// what is read: the lesson player's step, else the window that is open, else the page on screen (a page is drawn in #main)
 function readNow() {
-  if (sheet.open) {
-    const st = document.querySelector("#sheetBody .stage");
-    if (st) return speak(readable(st));
+  const st = document.querySelector("#sheetBody .stage, #main .stage");
+  if (st) return speak(readable(st));
+  if (sheet.open)
     return speak(
       document.getElementById("sheetTitle").textContent + ". " + readable(document.getElementById("sheetBody")),
     );
-  }
   speak(readable(document.getElementById("main")));
 }
 function autoRead() {
-  if (S.autoRead && sheet.open && ui.sheet?.mode === "player")
+  if (S.autoRead && ui.sheet?.mode === "player")
     setTimeout(() => {
-      const st = document.querySelector("#sheetBody .stage");
+      const st = document.querySelector("#sheetBody .stage, #main .stage");
       if (st) speak(readable(st));
     }, 250);
 }

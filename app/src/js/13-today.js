@@ -908,8 +908,13 @@ Object.assign(ACT, {
       it = dayPlan(date).find((i) => i.id === b.dataset.id);
     if (!it) return;
     if (it.kind === "event" && evGate(it, date)) return;
-    if (["warm", "refresh"].includes(it.kind) && !it.done) {
-      openSheet({ mode: "iopts", date, id: it.id });
+    if (["warm", "refresh"].includes(it.kind)) {
+      const key = date + "|" + it.id;
+      if (it.done) delete S.tl[key];
+      else S.tl[key] = Date.now();
+      sfx(it.done ? "flip" : "win");
+      toast(it.done ? "Marked as not done" : "Marked as done");
+      commit();
       return;
     }
     if (it.kind === "prep") {
