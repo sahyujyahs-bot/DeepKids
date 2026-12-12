@@ -3557,7 +3557,7 @@ function stepBody(u, name) {
   if (k === "act")
     return `<p class="sm muted">Tick each one when it's done.</p><div class="tasks-inline">${c.act.map((e, i) => taskLine(u, "act" + i, e)).join("")}</div>`;
   if (k === "game")
-    return `<p><b>${esc(c.game[0])}.</b> ${esc(c.game[1])}</p><div class="tasks-inline">${taskLine(u, "game", "We played it")}</div>`;
+    return `<p><b>${esc(c.game[0])}.</b> ${esc(c.game[1])}</p><div class="tasks-inline">${taskLine(u, "game", "Mark as done")}</div>`;
   if (k === "proj")
     return `<p><b>${esc(c.proj[0])}.</b> ${esc(c.proj[1])}</p><p class="sm muted">You end up with: ${esc(c.proj[2])}.</p><div class="row"><button class="btn soft sm" data-act="startexp" data-title="${esc(c.proj[0])}" data-topic="${esc(u.title)}">Track as an ongoing project</button></div><div class="tasks-inline">${taskLine(u, "proj", "Project finished")}</div>`;
   return "";
@@ -6945,7 +6945,7 @@ function quizRunView() {
     if (!R.saved) {
       R.saved = true;
     }
-    return `<p class="note">${left === 0 ? "Time's up before any question was answered." : "Stopped before any question was answered."} Nothing was saved.</p><div class="row"><button class="btn accent" data-act="qzagain">Try again</button><button class="btn line" data-act="qzend">Done</button></div>`;
+    return `<p class="note">${left === 0 ? "Time's up before any question was answered." : "Stopped before any question was answered."} Nothing was saved.</p><div class="row"><button class="btn accent" data-act="qzagain">Try again</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   if (over) {
     if (!R.saved) {
@@ -7133,7 +7133,7 @@ function refreshAnswersView() {
           `<section class="card"><span class="eyebrow">${i + 1} of ${r.slots.length} · ${esc(rfTitle(s.k))} · ${rfRight(s.k)} of ${RF_PER} right so far</span>${qCard(s.q, ra[s.q.id])}</section>`,
       )
       .join("") +
-    `<div class="row"><button class="btn green wide" data-act="tlcheck" data-id="refresh" data-date="${date}">${icon("check")}${it.done ? "Done ✓" : "We did it"}</button></div><button class="link" data-act="rfset">Refresher settings and lists →</button>`
+    `<div class="row">${doneBtn(!!it.done, `data-act="tlcheck" data-id="refresh" data-date="${date}"`)}</div><button class="link" data-act="rfset">Refresher settings and lists →</button>`
   );
 }
 function refreshView() {
@@ -8776,7 +8776,7 @@ const FXANS = ["quiz", "worksheets"];
 // the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
 function fxDoneRow(u, s) {
   const on = !!fxSt().done[u.id]?.["man:" + s.id];
-  return `<div class="fxrow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✓ Done" : "Mark as done"}</button></div>`;
+  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"`)}</div>`;
 }
 function fxShowSection(si, ci) {
   const u = FXU,
@@ -11670,6 +11670,9 @@ Object.assign(ACT, {
 const likeSt = () => (S.likes = S.likes || {});
 const likeOn = (key) => !!likeSt()[key];
 // the heart: plain, no circle; red and filled when liked. attr is how its press is heard (the unit dialog uses data-fx)
+// the one button for "this is done", wherever something can be marked done: it reads "Mark as done", then "✓ Done", and a second tap takes it back
+const doneBtn = (on, attrs) =>
+  `<button class="btn sm donebtn ${on ? "green" : "soft"}" aria-pressed="${on}" ${attrs}>${on ? "✓ Done" : "Mark as done"}</button>`;
 const likeBtn = (key, label, cls = "", attr = 'data-act="like"') =>
   `<button class="likebtn ${cls}" ${attr} data-k="${esc(key)}" aria-pressed="${likeOn(key)}" aria-label="${likeOn(key) ? "Liked" : "Like"}: ${esc(label)}">${icon("heart")}</button>`;
 function likeToggle(key) {
@@ -13434,7 +13437,7 @@ const triedDone = (k) => !!triedSt().done[k];
 const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
 const triedRow = (k, name) =>
-  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ Done" : "Mark as done"}</button>${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
+  `<div class="row triedrow">${doneBtn(triedDone(k), `data-act="tried" data-k="${esc(k)}"`)}${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
@@ -14026,7 +14029,7 @@ const uwGoingIds = () =>
     .sort((a, b) => uwTime(b) - uwTime(a));
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
-  `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Mark as done: ${esc(label)}" title="Mark as done">${icon("check")}</button>`}</span>`;
 // a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const gm = (uxSt().game = uxSt().game || {}),
@@ -15967,7 +15970,7 @@ function workItems(all) {
           `Part ${i + 1} of ${P.length}` +
           (x === "pending" ? " · reached the end, questions left" : multi ? ` · runs ${p[5]} days` : ""),
         open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
-        go: x === "going" ? "Continue" : x === "none" ? "Start" : "Finish it",
+        go: x === "none" ? "Start" : "Continue",
       });
     });
   });
@@ -16230,7 +16233,7 @@ function goingView() {
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span><br><button class="link xs" data-act="close" data-e="${e.id}">Finish it</button></div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
+        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span><br>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
       })
       .join("")}</div></section>`;
   return h;
@@ -16453,7 +16456,7 @@ const evRow = (e) =>
         )
         .join(
           "",
-        )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Done</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
+        )}</div><div class="row">${doneBtn(false, 'data-act="ted" data-id=""')}<button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
     : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
 // Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
 function plansAdded() {
@@ -16617,7 +16620,7 @@ function todoView() {
       ...ex.map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="pk"><span class="eyebrow">Tracking daily · day ${day}</span><b>${esc(e.title)}</b><p class="xs muted">${esc(e.topic || "")}${c ? " · checked today" : ""}</p><div class="row"><button class="btn soft sm" data-act="check" data-e="${e.id}">${c ? "Checked today ✓" : "Check today"}</button><button class="link xs" data-act="close" data-e="${e.id}">Finish it</button></div></div>`;
+        return `<div class="pk"><span class="eyebrow">Tracking daily · day ${day}</span><b>${esc(e.title)}</b><p class="xs muted">${esc(e.topic || "")}${c ? " · checked today" : ""}</p><div class="row"><button class="btn soft sm" data-act="check" data-e="${e.id}">${c ? "Checked today ✓" : "Check today"}</button>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div></div>`;
       }),
     ].join(""),
     "No projects running right now.",
@@ -17711,7 +17714,7 @@ Object.assign(ACT, {
       x.end = today;
       sfx("win");
       confetti();
-      toast("Finished: " + x.title);
+      toast("Marked as done");
       commit();
     }
   },
@@ -24434,7 +24437,8 @@ document.addEventListener(
     }
     save();
     b.textContent = undo ? "Mark as done" : "✓ Done";
-    b.classList.toggle("fxgo", !!undo);
+    b.classList.toggle("green", !undo);
+    b.classList.toggle("soft", !!undo);
     b.setAttribute("aria-pressed", String(!undo));
     b.closest(".fxpart")?.classList.toggle("done", !undo);
     const clk = document.querySelector("#fxDlg .fxclock");

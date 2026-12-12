@@ -495,7 +495,7 @@ function workItems(all) {
           `Part ${i + 1} of ${P.length}` +
           (x === "pending" ? " · reached the end, questions left" : multi ? ` · runs ${p[5]} days` : ""),
         open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
-        go: x === "going" ? "Continue" : x === "none" ? "Start" : "Finish it",
+        go: x === "none" ? "Start" : "Continue",
       });
     });
   });
@@ -758,7 +758,7 @@ function goingView() {
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span><br><button class="link xs" data-act="close" data-e="${e.id}">Finish it</button></div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
+        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span><br>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
       })
       .join("")}</div></section>`;
   return h;
@@ -981,7 +981,7 @@ const evRow = (e) =>
         )
         .join(
           "",
-        )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Done</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
+        )}</div><div class="row">${doneBtn(false, 'data-act="ted" data-id=""')}<button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
     : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
 // Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
 function plansAdded() {
@@ -1145,7 +1145,7 @@ function todoView() {
       ...ex.map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="pk"><span class="eyebrow">Tracking daily · day ${day}</span><b>${esc(e.title)}</b><p class="xs muted">${esc(e.topic || "")}${c ? " · checked today" : ""}</p><div class="row"><button class="btn soft sm" data-act="check" data-e="${e.id}">${c ? "Checked today ✓" : "Check today"}</button><button class="link xs" data-act="close" data-e="${e.id}">Finish it</button></div></div>`;
+        return `<div class="pk"><span class="eyebrow">Tracking daily · day ${day}</span><b>${esc(e.title)}</b><p class="xs muted">${esc(e.topic || "")}${c ? " · checked today" : ""}</p><div class="row"><button class="btn soft sm" data-act="check" data-e="${e.id}">${c ? "Checked today ✓" : "Check today"}</button>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div></div>`;
       }),
     ].join(""),
     "No projects running right now.",
@@ -2239,7 +2239,7 @@ Object.assign(ACT, {
       x.end = today;
       sfx("win");
       confetti();
-      toast("Finished: " + x.title);
+      toast("Marked as done");
       commit();
     }
   },

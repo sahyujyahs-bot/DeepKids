@@ -222,7 +222,6 @@ Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined
 - **Required:** `intro`, `explanations`, `quiz`, the first experiment, the first activity, and any part a quiz question needs (its `how`).
 - **Recommended:** `roots` (with its deep truth), `big_questions`, `terms`, `how_we_found_out`.
 - **Optional:** everything else. It is still fully written.
-- Write the first experiment to be one real investigation: 20 minutes or more, a result the child does not know beforehand. A demonstration or act-out does not count.
 - What a family does first must work in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Garden and park activities are welcome later, marked "if you have a garden or a park nearby". Put lead times in the plan.
 
 ---

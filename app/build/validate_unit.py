@@ -237,8 +237,6 @@ def writers_kit(u, path):
     if not 3 <= len(sents) <= 5: T.append(f"summary is {len(sents)} sentences (3-5)")
     if not 5 <= len(u.get("warmup", [])) <= 10: T.append(f"warmup: {len(u.get('warmup', []))} questions (5-10)")
     exp = {x.get("id"): x for x in u.get("experiments", [])}
-    first = next(iter(exp.values()), None)
-    if first and first.get("mins", 0) < 20: T.append("the first experiment must be one real investigation of 20+ minutes whose result the child does not know beforehand")
     for x in u.get("experiments", []): 
         if x.get("mins", 20) < 5: T.append(f"experiment {x.get('id')}: {x.get('mins')} minutes is too short to be a real investigation")
     q = u.get("quiz", [])

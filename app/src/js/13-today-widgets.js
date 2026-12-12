@@ -184,7 +184,7 @@ const uwGoingIds = () =>
     .sort((a, b) => uwTime(b) - uwTime(a));
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
-  `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Mark as done: ${esc(label)}" title="Mark as done">${icon("check")}</button>`}</span>`;
 // a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const gm = (uxSt().game = uxSt().game || {}),

@@ -21,7 +21,7 @@ You are writing one DeepKids unit for Indian homeschooling families with childre
 - `why_maths` on every maths problem; maths must grow out of something the child did in this unit.
 - `context` on every card that could be read cold.
 - `roots` with all its parts (PHILOSOPHY.md), led by a `deep_truth` that grows out of this unit's science and names the habit of thinking it breaks (see the founder's SCI Cards, `ideas/scientists.json`, field `fundamental_truth_what_it_whispers`): exact sources, one honest other view, a practice, open questions never answered for the child.
-- No spine and no session limit: the build tiers every part as required, recommended or optional (see SPEC_UNIT.md). The first experiment is one real investigation (20+ minutes, result unknown beforehand).
+- No spine and no session limit: the build tiers every part as required, recommended or optional (see SPEC_UNIT.md).
 - Every experiment's `predict` asks for a guess **and the reason for it**. The parent's `say` never explains before the child has said what they think and what they saw (WRITING.md rule 17).
 - `how_we_found_out`: the real discovery story, 80–200 words, with an idea people once held that turned out wrong, and how it was shown wrong.
 - No stock lines: the summary leads with the puzzle, never "This unit is about…"; no "Let's finish like real scientists" (WRITING.md rule 18). Questions about meaning come from the science, not from morals (rule 19). At most half the maths problems are just reading or adding measurements (rule 20).

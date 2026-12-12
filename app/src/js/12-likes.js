@@ -3,6 +3,9 @@
 const likeSt = () => (S.likes = S.likes || {});
 const likeOn = (key) => !!likeSt()[key];
 // the heart: plain, no circle; red and filled when liked. attr is how its press is heard (the unit dialog uses data-fx)
+// the one button for "this is done", wherever something can be marked done: it reads "Mark as done", then "✓ Done", and a second tap takes it back
+const doneBtn = (on, attrs) =>
+  `<button class="btn sm donebtn ${on ? "green" : "soft"}" aria-pressed="${on}" ${attrs}>${on ? "✓ Done" : "Mark as done"}</button>`;
 const likeBtn = (key, label, cls = "", attr = 'data-act="like"') =>
   `<button class="likebtn ${cls}" ${attr} data-k="${esc(key)}" aria-pressed="${likeOn(key)}" aria-label="${likeOn(key) ? "Liked" : "Like"}: ${esc(label)}">${icon("heart")}</button>`;
 function likeToggle(key) {

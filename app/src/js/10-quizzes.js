@@ -391,7 +391,7 @@ function quizRunView() {
     if (!R.saved) {
       R.saved = true;
     }
-    return `<p class="note">${left === 0 ? "Time's up before any question was answered." : "Stopped before any question was answered."} Nothing was saved.</p><div class="row"><button class="btn accent" data-act="qzagain">Try again</button><button class="btn line" data-act="qzend">Done</button></div>`;
+    return `<p class="note">${left === 0 ? "Time's up before any question was answered." : "Stopped before any question was answered."} Nothing was saved.</p><div class="row"><button class="btn accent" data-act="qzagain">Try again</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
   if (over) {
     if (!R.saved) {
@@ -579,7 +579,7 @@ function refreshAnswersView() {
           `<section class="card"><span class="eyebrow">${i + 1} of ${r.slots.length} · ${esc(rfTitle(s.k))} · ${rfRight(s.k)} of ${RF_PER} right so far</span>${qCard(s.q, ra[s.q.id])}</section>`,
       )
       .join("") +
-    `<div class="row"><button class="btn green wide" data-act="tlcheck" data-id="refresh" data-date="${date}">${icon("check")}${it.done ? "Done ✓" : "We did it"}</button></div><button class="link" data-act="rfset">Refresher settings and lists →</button>`
+    `<div class="row">${doneBtn(!!it.done, `data-act="tlcheck" data-id="refresh" data-date="${date}"`)}</div><button class="link" data-act="rfset">Refresher settings and lists →</button>`
   );
 }
 function refreshView() {

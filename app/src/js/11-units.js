@@ -1331,7 +1331,7 @@ const FXANS = ["quiz", "worksheets"];
 // the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
 function fxDoneRow(u, s) {
   const on = !!fxSt().done[u.id]?.["man:" + s.id];
-  return `<div class="fxrow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✓ Done" : "Mark as done"}</button></div>`;
+  return `<div class="fxrow">${doneBtn(on, `data-fx="did" data-id="${esc(s.id)}"`)}</div>`;
 }
 function fxShowSection(si, ci) {
   const u = FXU,

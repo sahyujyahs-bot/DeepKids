@@ -708,7 +708,8 @@ document.addEventListener(
     }
     save();
     b.textContent = undo ? "Mark as done" : "✓ Done";
-    b.classList.toggle("fxgo", !!undo);
+    b.classList.toggle("green", !undo);
+    b.classList.toggle("soft", !!undo);
     b.setAttribute("aria-pressed", String(!undo));
     b.closest(".fxpart")?.classList.toggle("done", !undo);
     const clk = document.querySelector("#fxDlg .fxclock");
