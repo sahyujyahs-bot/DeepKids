@@ -50,7 +50,7 @@
    "perspectives": [
     {
      "who": "Anaxagoras, a Greek thinker, about 450 BCE",
-     "explanation": "He said the Sun is a red-hot stone, bigger than the south of Greece. People around him held the Sun to be a god, and he was put on trial for saying this. He was wrong about the stone and the size, but right that the Sun is a hot body that can be studied."
+     "explanation": "He is said to have taught that the Sun is a red-hot stone, bigger than the south of Greece. People around him held the Sun to be a god, and accounts say he was put on trial for this. He was wrong about the stone and the size, but right that the Sun is a hot body that can be studied."
     },
     {
      "who": "Astronomers today",
@@ -188,8 +188,8 @@
    "description": "Where does the energy of fusion come from? Weigh what goes in and what comes out. Four hydrogen nuclei go in. One helium nucleus comes out. The helium has a little less mass than the four hydrogen nuclei had. Take 1,000 grams of hydrogen. After fusion there are about 993 grams of helium. Seven grams are missing. They have not been lost. They have left as energy, mostly light and heat. In 1905 Albert Einstein showed that mass and energy can change into each other. His rule is written E = mc². It says: multiply the missing mass by the speed of light, and by the speed of light again. The speed of light is a huge number, so a little mass gives a great deal of energy.",
    "examples": [
     "Seven grams is about the mass of two small coins. Turned fully into energy, it could supply a small town with electricity for a year or more.",
-    "Burning 1,000 grams of coal turns far less than a millionth of a gram into energy. That is why fusion gives so much more from the same fuel.",
-    "The lesson on E = mc² works through this rule slowly."
+    "Burning 1,000 grams of coal turns less than a millionth of a gram into energy. That is why fusion gives so much more from the same fuel.",
+    "In a nuclear power station on the Earth, splitting very heavy atoms also turns a tiny part of their mass into heat. The Sun does it the other way round, by joining the lightest atoms."
    ],
    "perspectives": [],
    "one_view": "The rule E = mc² has been tested in many ways and is settled. What energy itself is, nobody can say. The physicist Richard Feynman wrote that physics today has no knowledge of what energy is. We use the word for a count that stays the same when things change.",
@@ -365,7 +365,7 @@
    "examples": [
     "Wolf made one number for each day. It is ten times the number of spot groups, plus the number of single spots. Three groups and 8 spots give 10 times 3 plus 8, which is 38.",
     "The Kodaikanal Observatory has photographed the Sun on nearly every clear day since the early 1900s.",
-    "The strongest cycle on record peaked in 1958, with a yearly average above 280 on Wolf's scale. Some cycles peak below 100."
+    "The strongest cycle on record peaked in 1958, with a smoothed Wolf number of about 285. Some cycles peak below 100."
    ],
    "perspectives": [
     {
@@ -429,7 +429,7 @@
    "description": "The Earth has warmed by more than 1 degree Celsius since the late 1800s. Could the Sun be the cause? It is a fair question, because sunlight is where the Earth's heat comes from. The measurements answer it. Over a cycle the Sun's light changes by only one part in a thousand. That is far too small. And since the 1980s the Sun's output has gone slightly down, while the Earth has gone on warming. The two lines on the graph move in opposite ways. Climate scientists find that the main cause is carbon dioxide and other gases that people have added to the air. These gases hold back some of the heat that the Earth sends out to space.",
    "examples": [
     "If the Sun were the cause, the high air and the low air would both warm. In fact the low air has warmed and the high air has cooled, which is the mark of heat held back by gases.",
-    "The lesson on how heat moves explains how these gases take in heat rays."
+    "The lesson on climate science follows this evidence further."
    ],
    "perspectives": [
     {
@@ -753,7 +753,7 @@
    "'How many times?' asked Kavitha.",
    "'More times than any number you know. From the middle to the surface is seven hundred thousand kilometres. If light could run straight, it would take two seconds. But its path turns at random, one short step after another, and the trip takes about a hundred thousand years. Some say less, some say more. The sunlight on your hands tonight began its climb before there was a single city on Earth.'",
    "Imran frowned. 'And I was the quick one. Is there a quick one in the Sun?'",
-   "'There is. A tiny particle called a neutrino. It does not bump into the crowd at all. It slips out of the Sun in two seconds, and reaches us in eight minutes. Billions go through your body each second, and you feel nothing.'",
+   "'There is. A tiny particle called a neutrino. It does not bump into the crowd at all. It slips out of the Sun in two seconds, and reaches us in eight minutes. Trillions go through your body every second, and you feel nothing.'",
    "Kavitha was quiet for a while. 'So two messages left the middle of the Sun in the same moment,' she said slowly. 'One arrives in eight minutes. One arrives in a hundred thousand years.'",
    "'Yes,' said Dr. Sarala, 'and here is the part I love. Detectors deep underground catch a few neutrinos, and they tell us how bright the Sun's middle is now. The sunlight on your hands tells us how bright it was a hundred thousand years ago. The two numbers agree closely. So the middle of the Sun has stayed steady in all that time.' She smiled. 'Nobody lived long enough to watch that. A crowd and a note were enough to work out how.'",
    "'Nobody in the crowd knew how far the note had come,' said Kavitha. 'Each person saw only the hand in front.'",
@@ -889,14 +889,14 @@
   ]
  },
  "playtest": {
-  "note": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 12 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try average of the blue box is usually 3 to 5.5 times the red box's, and below 2 only about once in 20. The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found. Fact check 11 Dec 2026: 8 groups of claims checked against reference pages; the core size was corrected to a fifth of the way out (the poster core is now 14 centimetres), CME times softened to 'the fastest', the Kepler star count and grand-minima count softened, the older abundance value changed to 1.7 percent, the Moon rocks claim removed, and the rocket and cyclist journey times corrected. Second fact check (12 Dec 2026): 30 confirmed, 5 corrected, 3 softened, 4 left. Corrected: a proton waits about 9 billion years (not 10), the superflare waiting-time claim now shows the studies disagree, the highest sunspot count, and Wolf's date. Fable rewrite of the deep parts (12 Dec 2026): the 23 cards became 32 single-idea cards in learning order. Atoms, plasma, what the Sun is made of (Cecilia Payne) and a map of the layers now come before fusion. Electric charge has its own card before tunnelling. New cards: the layers, the corona's heat, the solar wind, and today's warming as its own card. The routine parts still point at the old card order and wording and must be aligned.",
+  "note": "Not tried at home. The main investigation uses only coins, paper and a pencil. There is no flame, no mains electricity and no looking at the Sun, even by projection. The shadow activity uses only a pencil and the shadow it casts, with a torch backup for a cloudy day. By program, the exact mean number of steps to leave the red box (3 squares from the middle) is about 10.4 and for the blue box (6 squares) about 42.2. A single try varies a lot, from about 3 to 24 steps for the red box and 9 to 100 for the blue box, so each box needs 5 tries averaged. The 5-try ratio of blue to red is about 4 but ranges from about 2 to 8 nine times in ten, and is below 2 only about once in 20 (simulated again on 12 Dec 2026). The tumbler test gives a chance of 1 in 216 for three right rankings. Videos are still to be found. Fact check 11 Dec 2026: 8 groups of claims checked against reference pages; the core size was corrected to a fifth of the way out (the poster core is now 14 centimetres), CME times softened to 'the fastest', the Kepler star count and grand-minima count softened, the older abundance value changed to 1.7 percent, the Moon rocks claim removed, and the rocket and cyclist journey times corrected. Second fact check (12 Dec 2026): 30 confirmed, 5 corrected, 3 softened, 4 left. Corrected: a proton waits about 9 billion years (not 10), the superflare waiting-time claim now shows the studies disagree, the highest sunspot count, and Wolf's date. Review by Sonnet (12 Dec 2026): the Coin Walk ratio range was wrong ('usually 3 to 5.5' held only half the time) and now says 2 to 8; the 1958 sunspot peak is given as a smoothed number (about 285), not a yearly average; quiz item 5 now tests the fusion-rate sum (the old one is covered by the worksheet); two pointers to lessons that may not exist were replaced; two jokes in which the Sun notices or keeps a diary were replaced; Anaxagoras is worded 'is said to'; every sum, journey time and answer key was recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the 23 cards became 32 single-idea cards in learning order. Atoms, plasma, what the Sun is made of (Cecilia Payne) and a map of the layers now come before fusion. Electric charge has its own card before tunnelling. New cards: the layers, the corona's heat, the solar wind, and today's warming as its own card. The routine parts still point at the old card order and wording and must be aligned.",
   "main_investigation": "The Coin Walk: on a grid of squares on paper, a counter starts in the middle. Two coin flips choose each step (two heads north, head then tail east, tail then head south, two tails west). Count the steps until the counter reaches the edge of a box 3 squares from the middle, five tries, then the same for a box 6 squares from the middle. First predict whether doubling the width doubles the steps or does more. The average should be about 4 times larger. Backup: roll a die, with 1 north, 2 east, 3 south, 4 west, and roll again on 5 or 6.",
   "verify": [
    "Aditya-L1 launch video (RBAlcAl_Leg): needs a person to watch it and confirm that it shows no one looking at the Sun.",
    "Rig Veda 3.62.10, Bhagavad Gita 15.12 and the Great Hymn to the Aten (about 1340 BCE, in the tomb of Ay at Amarna): numbers match standard editions; the exact wording needs a reader of the text.",
-   "Cycle 25 peaked in about October 2024 on the smoothed count, but a peak is only certain afterwards; the highest smoothed count on record (cycle 19, 1958) is about 285 on one scale and nearer 295 on another, so the unit says 'above 280'. The Aten date is approximate.",
-   "Home trials still needed: steel tumblers usually ring lower with more water; a 30-step random walk usually ends about 5 or 6 squares from the start.",
-   "New in the rewrite, to confirm: Samrat Yantra at Jaipur reads to within a few seconds (often quoted as 2 seconds); Anaxagoras's trial and his 'bigger than the Peloponnese' line; Cecilia Payne 1925, Russell's objection and his 1929 paper, and her 1956 professorship; helium at the 1868 eclipse seen from Guntur.",
+   "Cycle 25 peaked in about October 2024 on the smoothed count, but a peak is only certain afterwards; the highest smoothed count on record (cycle 19, 1958) is about 285 on the current scale. The Aten date is approximate.",
+   "Home trials still needed: steel tumblers usually ring lower with more water; a 30-step random walk usually ends about 5 squares from the start (re-run by program: mean 4.9).",
+   "Anaxagoras's trial and his 'bigger than the Peloponnese' line are traditional accounts (worded 'is said to'); Cecilia Payne 1925, Russell's objection and his 1929 paper, her 1956 professorship; Samrat Yantra 'within a few seconds'.",
    "Chinese sunspot record of 28 BCE; Harriot, the Fabricius family, Scheiner and Galileo 1610 to 1612.",
    "Ruby Payne-Scott: secret marriage, permanent post withdrawn in 1950. Annie Maunder's share in the 1904 butterfly diagram. Carrington's finding of the uneven turning about 1860. Sabine 1852.",
    "Corona: Grotrian and Edlén about 1940; Alfvén 1942; Parker's nanoflares 1988. Solar wind: Parker 1958 and Chandrasekhar as editor overruling the reviewers; Biermann 1951; Luna 1 in 1959, Mariner 2 in 1962; more than 10 lakh tonnes each second; Voyager 1 in 2012.",
@@ -1387,7 +1387,7 @@
       {
        "q": "How many times bigger was the big box's average?",
        "good": [
-        "Usually between 3 and 5, and about 4 is expected. This is more than the 2 of a straight walk.",
+        "Usually between about 2 and 8, and about 4 is expected. This is more than the 2 of a straight walk.",
         "Doubling the size makes about 4 times the steps."
        ]
       },
@@ -1398,7 +1398,7 @@
        ]
       }
      ],
-     "parent": "Usually the 5-try average of the big box is between 3 and 5.5 times the small box's, and about 4 times is expected. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family.",
+     "parent": "About 4 times is expected. Nine times out of ten, the 5-try average of the big box is between 2 and 8 times the small box's. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family.",
      "think": "If the box were 12 squares wide, about how many steps would you expect?"
     }
    ]
@@ -1497,7 +1497,7 @@
     {
      "id": "e2s4",
      "mins": 10,
-     "do": "Round 1 to 3. The helper shuffles the tumblers behind a cloth while you shut your eyes. You tap each one, then say the order from the lowest note to the highest. The helper writes the true order. Do three rounds with a new shuffle each time.",
+     "do": "Round 1 to 3. The helper shuffles the tumblers behind a cloth while you shut your eyes. You tap each one, then say the order from the lowest note to the highest. The helper writes the true order. Do three rounds with a new shuffle each time. Do not look into the tumblers while you tap.",
      "say": "Shut your eyes. Tap each tumbler once. Say the order from the lowest to the highest.",
      "kid": "Shut your eyes. Tap and rank the notes. Do three rounds.",
      "adult": false,
@@ -1732,7 +1732,7 @@
    "context": "In this project you draw a quarter of the Sun on a big sheet, with its core, a middle layer and its surface. One centimetre stands for 10,000 kilometres. You find out how big the core is and how small the Earth is.",
    "materials": [
     {
-     "item": "a big sheet of chart paper about 70 centimetres square, or newspaper taped together",
+     "item": "a big sheet of chart paper about 75 centimetres square, or newspaper taped together",
      "qty": 1,
      "buy": "b-paper"
     },
@@ -1841,7 +1841,7 @@
       {
        "q": "How far did the wandering path get in 30 steps, and the straight path?",
        "good": [
-        "The straight path gets 30 centimetres. The wandering path usually gets only about 5 or 6 centimetres from the start.",
+        "The straight path gets 30 centimetres. The wandering path usually gets only about 5 centimetres from the start, and often between 2 and 8.",
         "A random walk gets far less far than a straight one."
        ]
       }
@@ -2205,15 +2205,15 @@
   },
   {
    "t": "mcq",
-   "p": "Four hydrogen nuclei make one helium nucleus that is a little lighter. Where does the missing mass go?",
+   "p": "Each second the Sun turns about 4 million tonnes of mass into light. Only 0.7 percent of the hydrogen that fuses leaves in this way. About how much hydrogen fuses each second?",
    "opts": [
-    "It turns into more hydrogen",
-    "It stays hidden inside the helium",
-    "It leaves as light and heat",
-    "It sinks into the Earth"
+    "About 4 million tonnes",
+    "About 28 million tonnes",
+    "About 600 million tonnes",
+    "About 6,000 million tonnes"
    ],
    "a": 2,
-   "why": "Einstein's rule says mass can leave as heat and light. About 0.7 percent of the hydrogen's mass goes this way, and that is why the Sun shines.",
+   "why": "4 million divided by 0.007 is about 570 million, close to the 600 million tonnes the Sun fuses. The other 99.3 percent stays as helium.",
    "outcome": 3
   },
   {
@@ -3113,12 +3113,12 @@
    "a": "'Do not worry. They come and go every 11 years.'"
   },
   {
-   "j": "What happens to the Sun's mass every second?",
-   "a": "About 4 million tonnes leave as light, and the Sun hardly notices."
+   "j": "How much mass does the Sun lose every second?",
+   "a": "About 4 million tonnes. Yet it weighs almost the same as it did last year."
   },
   {
-   "j": "What is a tree ring?",
-   "a": "The Sun's diary, with one page for each year."
+   "j": "Why can a tree ring tell you about the Sun's past?",
+   "a": "Quiet years and busy years leave different amounts of carbon-14 in each year's ring, so every ring is a page of the record."
   },
   {
    "j": "Why does a good astronomer never look at the Sun?",

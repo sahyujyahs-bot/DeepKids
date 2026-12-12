@@ -31,7 +31,7 @@
 - **Crystal**: A solid whose atoms sit in a repeating pattern. *e.g.* A ruby is a crystal with a few chromium atoms in it.
 - **Corundum**: A crystal of aluminium and oxygen that is colourless when pure. *e.g.* A ruby and a blue sapphire are both corundum.
 - **Beryl**: A crystal that is colourless when pure. *e.g.* An emerald is beryl with chromium in it.
-- **Chromium**: A hard metal whose atoms colour both ruby and emerald. *e.g.* In a ruby about one place in a hundred holds a chromium atom.
+- **Chromium**: A hard metal whose atoms colour both ruby and emerald. *e.g.* In a ruby roughly one place in a hundred, or fewer, holds a chromium atom.
 - **Electron**: A tiny piece of matter on the outside of an atom, far smaller than the atom. *e.g.* Light is absorbed when an electron on a metal atom is lifted to a higher level.
 - **Energy level**: One of the steps, like a shelf, where an electron can sit. Each step has its own amount of energy. *e.g.* Absorbing light lifts an electron from a lower shelf to a higher one.
 - **Model**: A picture or a rule that predicts many results and leaves some things out. *e.g.* The shelf picture predicts most colours well, and it misses a few.
@@ -51,7 +51,7 @@
 - **Bidri ware**: Metalwork from Bidar in Karnataka, with silver set into a zinc alloy that is turned black with a paste. *e.g.* A Bidri vase has silver patterns on a deep, soft black.
 - **Unpaired electron**: An electron that sits alone, with no partner pointing the opposite way, so that its small magnetic pull is not cancelled. *e.g.* Iron, manganese and chromium atoms have unpaired electrons.
 - **Single-molecule magnet**: A magnet made of one molecule, which keeps its magnetic direction only when it is very cold. *e.g.* The first one held twelve manganese atoms and worked only below about minus 269 degrees Celsius.
-- **Kelvin**: A temperature scale that starts at the coldest possible temperature, about 273 degrees below zero Celsius. *e.g.* The best single-molecule magnets keep their direction below about 80 kelvin.
+- **Kelvin**: A temperature scale that starts at the coldest possible temperature, about 273 degrees below zero Celsius. *e.g.* A molecule reported in 2018 keeps its direction below about 80 kelvin.
 
 ## Explanations
 ### Everything is made of atoms, and metals are one big family of them · *defined*
@@ -80,7 +80,7 @@ Before asking about metals, ask what colour is. Sunlight looks white, and a rain
 ### Many strong colours come from single metal atoms spread thinly inside something bigger · *defined*
 **Definition:** In a ruby, in red blood and in a green leaf, the colour depends on single metal atoms. Each one sits apart from the others, held inside a much larger structure. Some colours have no metal in them at all.
 
-Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, about one place in a hundred holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.
+Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, roughly one place in a hundred, or fewer, holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.
 - e.g. Clear, colourless corundum, the same crystal as ruby with no chromium, is used for the scratch-proof glass of some watches.
 - e.g. When the red cells are taken out of blood, the liquid left behind is pale yellow.
 - e.g. Kumkum is traditionally made from turmeric and slaked lime. Its red comes from the turmeric molecule changing, with no metal atom at the centre.
@@ -138,7 +138,7 @@ The shelf picture does not cover every colour. In some compounds two metal atoms
 **Definition:** When atoms of a metal are heated strongly in a flame, their electrons jump up and fall back, giving out light. Each metal gives out its own colours. This is light given out, and not light absorbed.
 
 So far, metal atoms have taken colours out of light. They can also give light out. Watch from a safe distance on Deepavali night. The red, green and blue stars of the fireworks are coloured by metals. In the heat, electrons in the metal atoms jump to a higher level and fall back. As they fall, they give out light. Each metal gives its own colours. Strontium gives red. Barium gives green. Copper gives blue-green. Sodium, the metal in table salt, gives yellow. Chemists use this to find out which metal is in a powder. They call it a flame test, and it belongs in a laboratory. Nothing here is to be tried with a flame at home.
-- e.g. When salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt.
+- e.g. If salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt. A grown-up minds the stove, and children only watch.
 - e.g. The firework makers of Sivakasi in Tamil Nadu mix compounds of strontium, barium and copper to get red, green and blue.
 - e.g. Old-style yellow street lamps glow with the light of hot sodium atoms.
 - **Robert Bunsen and Gustav Kirchhoff in Germany, in 1860 CE:** They passed the light of flames through a prism and found that each element gives its own set of bright lines. With this they discovered two new metals, caesium and rubidium.
@@ -159,7 +159,7 @@ Iron is one choice. Some animals use copper. An octopus, a garden snail, a crab 
 - e.g. Horseshoe crabs on the coast of Odisha have blue blood. They are older as a group than the dinosaurs.
 - e.g. Some sea worms carry oxygen with iron held in a different way, and their blood looks green.
 - e.g. Blood without oxygen is pulled very slightly by a magnet, and blood with oxygen is not. Brain scanners use this difference.
-- **Marine biologists who study animals of cold seas:** They suggest that haemocyanin works well in cold water that holds little oxygen, where many of these animals live. It does not explain every case.
+- **Marine biologists who study animals of cold seas:** They suggest that haemocyanin carries oxygen well in cold water, where many of these animals live. It does not explain every case.
 - **Chemists who study how oxygen is held:** They point out that both iron and copper can hold an oxygen molecule and let it go again unharmed. Few other metals in living bodies can do that.
 ### Iron and tea make black ink, because substances in tea become iron's new neighbours · *defined*
 **Definition:** Tea contains substances called tannins. When tannins meet iron in water, they pack around each iron atom and form a blue-black compound. People have made ink this way for more than a thousand years.
@@ -174,7 +174,7 @@ You can watch neighbours change in a cup. Soak rusty nails in vinegar for a few 
 Dyers use the same chemistry on cloth. Most plant dyes wash out of cotton. To fix them, dyers first soak the cloth in a metal compound, called a mordant. Two are common. Alum is a compound of aluminium, sold in grocery shops as phitkari or padikaram. Iron water is made from scrap iron. The metal atoms cling to the cloth. When the cloth goes into the dye bath, each metal atom also grips a dye molecule. Now the dye cannot wash away. And because the dye is a neighbour of a metal atom, its colour depends on the metal. The dye from kadukai nuts gives yellow with alum and grey to black with iron. One bath, two colours.
 - e.g. The root of the madder plant, called manjistha, gives red on cloth treated with alum and purple-brown on cloth treated with iron.
 - e.g. Block printers of Bagru in Rajasthan and Ajrakhpur in Kutch print the mordant on the cloth in patterns. Colour then appears only where the mordant is.
-- e.g. A scrap of dyed cotton found at Mohenjo-daro, about 4,000 years old, is reported to have been dyed red with madder and a mordant.
+- e.g. A scrap of dyed cotton found at Mohenjo-daro, more than 4,000 years old, is reported to have been dyed red with madder and a mordant.
 - **Kalamkari and block-print dyers of Andhra Pradesh, Tamil Nadu, Gujarat and Rajasthan:** They treat the mordant as the real decision in the work. The dye bath is the easy part. Their knowledge is taught by doing, from one generation to the next.
 - **Textile chemists:** They describe the metal atom as a bridge. The cloth fibre is on one side and the dye on the other. They measure how strongly each metal holds each dye.
 ### Copper left in air and damp grows a blue-green crust · *defined*
@@ -196,12 +196,12 @@ Iron also finds neighbours in air and water. The result is rust, an orange-brown
 ### Mixing metals makes an alloy with a colour and shine of its own · *defined*
 **Definition:** An alloy is a metal made by melting two or more elements together, most of them metals. An alloy can differ from its ingredients in colour, hardness and shine.
 
-Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand for days. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay.
+Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand with great care. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay.
 - e.g. An ordinary mirror reflects from a coating behind the glass. The Aranmula kannadi reflects from its front surface, so a fingertip touches its own image with no gap.
 - e.g. The Swamimalai sthapatis shape each image in wax, coat it in clay, melt the wax out and pour bronze in. The clay is broken, so every image is made once only.
 - e.g. The brass lamps of Nachiarkoil in Tamil Nadu and the bell-metal vessels of Kerala are other alloys of copper.
 - **The mirror makers of Aranmula and the sthapatis of Swamimalai:** They hold the exact mixtures and methods as family knowledge, taught by working beside an elder. They consider the recipe to be part of the craft and do not publish it.
-- **Archaeometallurgists such as Sharada Srinivasan in Bengaluru:** She has studied these objects with instruments. The Aranmula alloy holds close to one part tin in three, the proportion that gives the brightest and most even mirror. The makers reached it without instruments.
+- **Archaeometallurgists such as Sharada Srinivasan in Bengaluru:** She has studied these objects with instruments. One analysis of the Aranmula alloy found close to one part tin in three, a proportion that gives a bright, silvery-white mirror. The makers' own recipe is a family secret, and they reached it without instruments.
 ### Zinc boils away when its ore is heated, and the smelters of Zawar learned to catch it · *defined*
 **Definition:** Zinc turns to vapour at about 907 degrees Celsius, which is below the heat needed to free it from its ore. At Zawar in Rajasthan, smelters collected the vapour and cooled it to liquid zinc on a large scale by about the 1100s CE.
 
@@ -214,21 +214,21 @@ Brass needs zinc, and zinc is hard to make. Most metals are freed from their ore
 ### Bidri workers grow a deep black on their metal so that silver shines against it · *defined*
 **Definition:** Bidri ware is made of an alloy of zinc with a little copper, inlaid with silver. A paste containing soil from the old fort of Bidar turns the alloy matt black and leaves the silver bright.
 
-Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste made with soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years.
+Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste of salts and soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years.
 - e.g. A finished Bidri vase shows silver flowers and vines on a black as dark as a moonless night.
-- e.g. The makers test the fort soil by tasting a pinch. Soil from old, sheltered walls works, and other soil does not.
+- e.g. Makers say that soil from old, sheltered parts of the fort works, and that other soil does not give the same black.
 - e.g. Pure zinc does not blacken well in the paste. The little copper in the alloy is needed.
-- **The Bidri artisans of Bidar:** They hold that the soil of the fort is what makes the black, and they choose it by taste and by long experience. The knowledge passes within families and workshops.
-- **Researchers such as Susan La Niece of the British Museum:** They analysed the black layer and the soil. The soil holds salts that act on the copper in the alloy, and the black colour comes from copper compounds formed at the surface.
+- **The Bidri artisans of Bidar:** They hold that the soil of the fort is what makes the black, and they choose it by long experience. The knowledge passes within families and workshops.
+- **Materials scientists who have studied Bidri ware:** They found that the paste holds a salt called ammonium chloride, and that the soil adds salts of its own. Together they act on the alloy's surface, and the black layer is rich in copper compounds.
 ### The electrons that give a metal atom its colour can also make it a tiny magnet · *defined*
 **Definition:** Magnetism is the pull that a magnet has. Each electron behaves as a very small magnet. In most substances electrons are paired, and their pulls cancel. In many compounds of iron, manganese, chromium and cobalt, some electrons are unpaired. Then each metal atom is a tiny magnet.
 
 Metal atoms in compounds have one more surprise. Each electron behaves as a very small magnet. In most atoms the electrons sit in pairs, pointing opposite ways. Their pulls cancel. In metals such as iron, manganese and chromium, some of the outer electrons are single. These are the same electrons that jump between levels and give colour. Their pulls do not cancel. So each such metal atom, sitting in a compound, is a tiny magnet. In an ordinary lump of a compound these tiny magnets point in all directions, and you notice nothing. In a bar magnet, vast numbers of iron atoms point the same way. A magnet you can hold needs that agreement.
-- e.g. A fridge magnet holds many millions of millions of atoms whose tiny magnets point one way.
+- e.g. A fridge magnet holds more atoms than anyone could count, and their tiny magnets point one way.
 - e.g. A strong magnet pulls very slightly on some coloured compounds of iron and manganese.
 - e.g. Neighbours matter here too. Iron with one set of neighbours has four single electrons, and with another set it has none.
 ### One molecule can behave as a magnet, so far only when it is extremely cold · *defined*
-**Definition:** A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. The best so far lose their direction above about 80 kelvin, which is about 193 degrees below zero Celsius.
+**Definition:** A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. A molecule reported in 2018 keeps it up to about 80 kelvin, which is about 193 degrees below zero Celsius.
 
 Could one molecule be a whole magnet? In 1993 a team in Florence in Italy showed that it can. Roberta Sessoli, Dante Gatteschi and their colleagues studied a molecule with twelve atoms of the metal manganese at its heart. The Polish chemist Tadeusz Lis had first made it in 1980. Cooled enough, each single molecule kept its magnetic direction, north one way and south the other. A computer disk stores each bit of data in a patch of metal holding very many atoms. One molecule is far smaller. The difficulty is the cold. That first molecule works only below about 269 degrees below zero Celsius. In 2018 a molecule built around one atom of the metal dysprosium worked up to nearly 193 degrees below zero.
 - e.g. Scientists count very low temperatures in kelvin, starting from the coldest possible. 4 kelvin is about 269 degrees below zero Celsius.
@@ -266,7 +266,7 @@ With all this knowledge, can a chemist design any colour and then make it? Not y
 - **The dye decides the colour of the cloth.** (Most people dyeing cloth at home for the first time; *rejected*)  
   For: The dye bath usually looks close to the colour that comes out, and a stronger bath gives a stronger colour.  
   Against: One kadukai bath gives soft yellow with alum and near-black with iron. The mordant metal decides the colour as much as the dye does.
-- **A pinch of cooking soda is the right way to keep cooked greens bright.** (Many home cooks and restaurant cooks, against the advice of most food scientists; *debated*)  
+- **A pinch of cooking soda is the right way to keep cooked greens bright.** (Many home cooks and restaurant cooks, though many food scientists advise against it; *debated*)  
   For: It works. Soda stops acid from pulling the magnesium out of chlorophyll, so the green stays bright.  
   Against: The same soda softens the vegetable towards mush and destroys part of its vitamin C. Quick cooking with the lid off keeps most of the green without soda.
 - **Molecule-sized magnets will store the data in future computers.** (Some researchers in molecular magnetism, since the 1990s; *debated*)  
@@ -289,7 +289,7 @@ We have been learning how a metal atom and its neighbours together decide a colo
 
 A dyer's pot, a ruby, a drop of blood and a Bidri vase gave the same answer. The colour was never in the metal alone. It came from the metal together with what held it, and with the light. So asking what colour a thing is also means asking what company it is in. Consciousness is the ground from which the metal, its neighbours, the light and the one who sees all arise. Many scientists accept the chemistry and not this last sentence, and another view is given below.
 
-- **The Panchatantra, Book 1, the story of the blue jackal:** A jackal falls into a dyer's vat of indigo and comes out blue. The forest animals take him for a new kind of creature and make him king. When he hears jackals howl, he howls back, and they see who he is. (The vat gave the jackal a colour and changed nothing else about him. The old story and this lesson agree that a colour can come from what surrounds a being.)
+- **The Panchatantra, the story of the blue jackal:** A jackal falls into a dyer's vat of indigo and comes out blue. The forest animals take him for a new kind of creature and make him king. When he hears jackals howl, he howls back, and they see who he is. (The vat gave the jackal a colour and changed nothing else about him. The old story and this lesson agree that a colour can come from what surrounds a being.)
 - **The Yoga Sutras of Patanjali, first chapter (the sutra numbered 1.41 in most editions):** A mind that has become still is like a clear crystal. It takes on the colour of whatever is placed beside it. (Patanjali chose a clear crystal as his picture. In this lesson a clear crystal of corundum takes its whole colour from a few atoms held inside it.)
 - **Nagarjuna, the Mulamadhyamakakarika, a Buddhist text of about the 100s or 200s CE:** Nothing has a nature of its own, apart from everything else. Each thing is what it is through the conditions it depends on. (The lesson found no colour that a metal has alone. Each colour depended on neighbours and light. Nagarjuna says this of everything, which goes further than the chemistry does.)
 - Science (settled): The atoms packed around a metal atom set which colours of light the metal absorbs. The same metal gives different colours with different neighbours.
@@ -360,7 +360,7 @@ On the first evening, while Kayal was eating, Sornam had dipped one of the squar
 
 "On its own, yes. Put the kadukai around it and it is black."
 
-She held up a wrinkled nut from the basket. Kadukai, myrobalan, the nut that gave the pot its brown. "The brown is only the dye. What the cloth already holds sets the colour. Alum and it is yellow. Iron and it is black. A thin iron water gives grey, and a strong one gives black."
+She held up a wrinkled nut from the basket. Kadukai, myrobalan, the nut that gave the pot its brown. "The brown is only the dye. What the cloth already holds sets the colour. Plain cloth or alum and it is yellow. Iron and it is black. A thin iron water gives grey, and a strong one gives black."
 
 Kayal did not believe it yet. So she tested it, which is what her grandmother had done, and everyone before them who had got a colour wrong and wanted to know why.
 
@@ -524,7 +524,7 @@ She wrote the four counts in the back of her notebook so she would not forget th
 - **p1s2 (25 min)**  
   *Parent does:* 1. Strain the cold brewed tea into a bowl. 2. Put all six squares in together and move them about. 3. Leave them for one hour, moving them now and then. 4. Lift each one out with a peg, rinse it under the tap, and hang the pairs in order.  
   *Parent says:* One bath, six squares, the same hour. If they come out in different colours, the cloth did that, not the tea.  
-  *Child mode:* All six squares go in the same tea. Fifteen minutes. Then rinse and hang them in order.
+  *Child mode:* All six squares go in the same tea. One hour. Then rinse and hang them in order.
   - Ask: All six sat in the same bath. So where did the different colours come from? (good: From the metal already on the cloth.; The tea is the same, so the cloth must be the difference.)
   - Note: No heat is used anywhere: the tea is brewed in cold water, so there is nothing hot to carry. Cold tea gives paler colours than a hot bath, so expect softer shades.
 - **p1s3 (15 min)**  
@@ -585,9 +585,9 @@ She wrote the four counts in the back of her notebook so she would not forget th
 6. (mcq) An octopus's blood turns blue when she carries oxygen. Why?  
    Options: She uses copper instead of iron / Her blood is cold / The sea stains it / She has no blood vessels  
    **Answer:** She uses copper instead of iron. *Why:* Her substance is haemocyanin, which holds pairs of copper atoms and holds oxygen between them.
-7. (mcq) A molecule-sized magnet keeps its direction only when it is  
-   Options: Very hot / In water / Very cold / Spinning fast  
-   **Answer:** Very cold. *Why:* The best of them keep their direction below about 80 kelvin, which is close to 193 degrees below zero Celsius.
+7. (mcq) Why can a one-molecule magnet not yet go inside a phone?  
+   Options: It is far too large / It has no north pole / It only works far colder than a home freezer / It needs a very hot oven  
+   **Answer:** It only works far colder than a home freezer. *Why:* A molecule reported in 2018 keeps its direction only below about 80 kelvin, close to 193 degrees below zero Celsius. A home freezer is far warmer, and a phone is warmer still.
 8. (write) Name one thing a metal is used for in Indian dyeing, and say what it does.  
    **Answer:** A mordant such as alum or iron is used to lock the dye into the cloth, and it changes the dye's colour as well.. *Why:* The mordant is the real decision in dyeing work.
 9. (match) Match each colour to the metal behind it.  
@@ -632,7 +632,7 @@ She wrote the four counts in the back of her notebook so she would not forget th
    **Answer:** Indigo on jeans. *Why:* Indigo is a dye built mostly of carbon. No metal sits at the middle of it.
 10. (match) Match each living thing to the metal it carries oxygen or catches light with.  
    **Answer:** a child → iron; an octopus → copper; a mango leaf, for catching light instead → magnesium. *Why:* Iron, copper and magnesium, all in rings or pairs held by something bigger.
-11. (perspective) Should a school teach the field model as if it were true?  
+11. (perspective) Should a school teach the shelf picture of colour as if it were true?  
    **Answer:** The second chemist's answer leaves a child less likely to be wrong later, because the exceptions come with the rule.. *Why:* The second view asks for more work and leaves fewer wrong ideas behind.
 12. (sort) Sort these four by what decides the colour.  
    **Answer:** blue copper sulphate → the metal's neighbours; a ruby → the metal's neighbours; Prussian blue → an electron jumping between two metal atoms; a blue sapphire → an electron jumping between two metal atoms. *Why:* The first two work by the squeeze. The last two involve a jump between metal atoms.
@@ -662,7 +662,7 @@ She wrote the four counts in the back of her notebook so she would not forget th
 7. (fill) An octopus has blue blood because her haemocyanin holds ____ atoms in pairs.  
    **Answer:** ['copper']. *Why:* One oxygen molecule is held between the two copper atoms of each pair.
 8. (write) Your friend says blood is blue inside the body. Answer them in two sentences, kindly.  
-   **Answer:** Human blood holds iron and is red everywhere in the body, and dark red when it has given up its oxygen. An octopus really does have blue blood, because it carries oxygen on copper instead.. *Why:* The claim is wrong about people and right about a different animal.
+   **Answer:** Human blood holds iron. It is red everywhere in the body, and dark red when it has given up its oxygen. Octopuses carry oxygen on copper instead, so their blood really is blue.. *Why:* The claim is wrong about people and right about a different animal.
 9. (mcq) Which change would turn blue copper sulphate white, in a laboratory?  
    Options: Adding more water / Cooling it / Shining light on it / Driving off the water around each copper atom  
    **Answer:** Driving off the water around each copper atom. *Why:* The blue needs water. Drive the water off, and a white powder is left.
@@ -718,7 +718,7 @@ She wrote the four counts in the back of her notebook so she would not forget th
    **Answer:** A paste made with soil from the old walls of Bidar fort. *Why:* The soil gives the alloy new neighbours, and the surface turns black. The silver set into the cuts does not change.
 11. (mcq) A magnet made of one molecule keeps its direction only when it is  
    Options: Very cold, far below the freezing point of water / Very hot / Shaken hard / Wet  
-   **Answer:** Very cold, far below the freezing point of water. *Why:* The first needed about 269 degrees below zero Celsius, and the best now work up to close to 193 below zero. Warmer than that, the direction is lost.
+   **Answer:** Very cold, far below the freezing point of water. *Why:* The first needed about 269 degrees below zero Celsius, and a molecule reported in 2018 works up to close to 193 below zero. Warmer than that, the direction is lost.
 12. (mcq) Which of these colours has no metal behind it?  
    Options: The orange-brown of rust / The red of a ruby / The yellow of turmeric / The blue of a sapphire  
    **Answer:** The yellow of turmeric. *Why:* Turmeric, beetroot and indigo get their colour from large molecules built mostly of carbon. Rust, ruby and sapphire all owe their colour to metal atoms.
@@ -740,7 +740,7 @@ She wrote the four counts in the back of her notebook so she would not forget th
 - **Why do living beings use iron, magnesium, copper and cobalt at the centre of their rings, and not other metals?** Which metals were dissolved in the early seas is one part of the answer. Which metals can hold oxygen or catch light is another. How the two parts fit together is still argued.
 - **Can a molecule-sized magnet be made that works at room temperature?** Each record so far has needed a new kind of molecule. Nobody knows whether there is a limit that molecules cannot pass.
 - **Can the exact colour of a new compound be worked out before it is made?** The sums for electrons shared between a metal and its neighbours are too heavy to do exactly. Predictions improve each year, and makers still test real samples.
-- **Why do some animals carry oxygen with copper while their close relatives use iron?** Cold water with little oxygen may favour copper. That does not explain every case, and the history of how each group came to their metal is only partly known.
+- **Why do some animals carry oxygen with copper while their close relatives use iron?** Cold water may favour copper. That does not explain every case, and the history of how each group came to their metal is only partly known.
 - **Did the ironworkers who made the Delhi pillar intend it to resist rust?** No record of their aims survives. The phosphorus in the iron came from their ordinary method, and whether they chose that method for this reason cannot be shown.
 
 ## Questions to ask kids

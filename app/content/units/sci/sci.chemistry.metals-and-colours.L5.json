@@ -116,7 +116,7 @@
   {
    "term": "Chromium",
    "meaning": "A hard metal whose atoms colour both ruby and emerald.",
-   "example": "In a ruby about one place in a hundred holds a chromium atom.",
+   "example": "In a ruby roughly one place in a hundred, or fewer, holds a chromium atom.",
    "art": "A few red dots among many clear dots."
   },
   {
@@ -236,7 +236,7 @@
   {
    "term": "Kelvin",
    "meaning": "A temperature scale that starts at the coldest possible temperature, about 273 degrees below zero Celsius.",
-   "example": "The best single-molecule magnets keep their direction below about 80 kelvin.",
+   "example": "A molecule reported in 2018 keeps its direction below about 80 kelvin.",
    "art": "A thermometer that starts at the coldest point."
   }
  ],
@@ -298,7 +298,7 @@
    "concept": "Many strong colours come from single metal atoms spread thinly inside something bigger",
    "status": "defined",
    "definition": "In a ruby, in red blood and in a green leaf, the colour depends on single metal atoms. Each one sits apart from the others, held inside a much larger structure. Some colours have no metal in them at all.",
-   "description": "Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, about one place in a hundred holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.",
+   "description": "Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, roughly one place in a hundred, or fewer, holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon.",
    "examples": [
     "Clear, colourless corundum, the same crystal as ruby with no chromium, is used for the scratch-proof glass of some watches.",
     "When the red cells are taken out of blood, the liquid left behind is pale yellow.",
@@ -437,7 +437,7 @@
    "definition": "When atoms of a metal are heated strongly in a flame, their electrons jump up and fall back, giving out light. Each metal gives out its own colours. This is light given out, and not light absorbed.",
    "description": "So far, metal atoms have taken colours out of light. They can also give light out. Watch from a safe distance on Deepavali night. The red, green and blue stars of the fireworks are coloured by metals. In the heat, electrons in the metal atoms jump to a higher level and fall back. As they fall, they give out light. Each metal gives its own colours. Strontium gives red. Barium gives green. Copper gives blue-green. Sodium, the metal in table salt, gives yellow. Chemists use this to find out which metal is in a powder. They call it a flame test, and it belongs in a laboratory. Nothing here is to be tried with a flame at home.",
    "examples": [
-    "When salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt.",
+    "If salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt. A grown-up minds the stove, and children only watch.",
     "The firework makers of Sivakasi in Tamil Nadu mix compounds of strontium, barium and copper to get red, green and blue.",
     "Old-style yellow street lamps glow with the light of hot sodium atoms."
    ],
@@ -490,7 +490,7 @@
    "perspectives": [
     {
      "who": "Marine biologists who study animals of cold seas",
-     "explanation": "They suggest that haemocyanin works well in cold water that holds little oxygen, where many of these animals live. It does not explain every case."
+     "explanation": "They suggest that haemocyanin carries oxygen well in cold water, where many of these animals live. It does not explain every case."
     },
     {
      "who": "Chemists who study how oxygen is held",
@@ -523,7 +523,7 @@
    "examples": [
     "The root of the madder plant, called manjistha, gives red on cloth treated with alum and purple-brown on cloth treated with iron.",
     "Block printers of Bagru in Rajasthan and Ajrakhpur in Kutch print the mordant on the cloth in patterns. Colour then appears only where the mordant is.",
-    "A scrap of dyed cotton found at Mohenjo-daro, about 4,000 years old, is reported to have been dyed red with madder and a mordant."
+    "A scrap of dyed cotton found at Mohenjo-daro, more than 4,000 years old, is reported to have been dyed red with madder and a mordant."
    ],
    "perspectives": [
     {
@@ -580,7 +580,7 @@
    "concept": "Mixing metals makes an alloy with a colour and shine of its own",
    "status": "defined",
    "definition": "An alloy is a metal made by melting two or more elements together, most of them metals. An alloy can differ from its ingredients in colour, hardness and shine.",
-   "description": "Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand for days. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay.",
+   "description": "Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand with great care. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay.",
    "examples": [
     "An ordinary mirror reflects from a coating behind the glass. The Aranmula kannadi reflects from its front surface, so a fingertip touches its own image with no gap.",
     "The Swamimalai sthapatis shape each image in wax, coat it in clay, melt the wax out and pour bronze in. The clay is broken, so every image is made once only.",
@@ -593,7 +593,7 @@
     },
     {
      "who": "Archaeometallurgists such as Sharada Srinivasan in Bengaluru",
-     "explanation": "She has studied these objects with instruments. The Aranmula alloy holds close to one part tin in three, the proportion that gives the brightest and most even mirror. The makers reached it without instruments."
+     "explanation": "She has studied these objects with instruments. One analysis of the Aranmula alloy found close to one part tin in three, a proportion that gives a bright, silvery-white mirror. The makers' own recipe is a family secret, and they reached it without instruments."
     }
    ],
    "art": "A pink-brown lump labelled copper and a grey lump labelled zinc with an arrow to a yellow brass lamp, and beside it an oval Aranmula mirror on a brass frame reflecting a child's face.",
@@ -626,20 +626,20 @@
    "concept": "Bidri workers grow a deep black on their metal so that silver shines against it",
    "status": "defined",
    "definition": "Bidri ware is made of an alloy of zinc with a little copper, inlaid with silver. A paste containing soil from the old fort of Bidar turns the alloy matt black and leaves the silver bright.",
-   "description": "Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste made with soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years.",
+   "description": "Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste of salts and soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years.",
    "examples": [
     "A finished Bidri vase shows silver flowers and vines on a black as dark as a moonless night.",
-    "The makers test the fort soil by tasting a pinch. Soil from old, sheltered walls works, and other soil does not.",
+    "Makers say that soil from old, sheltered parts of the fort works, and that other soil does not give the same black.",
     "Pure zinc does not blacken well in the paste. The little copper in the alloy is needed."
    ],
    "perspectives": [
     {
      "who": "The Bidri artisans of Bidar",
-     "explanation": "They hold that the soil of the fort is what makes the black, and they choose it by taste and by long experience. The knowledge passes within families and workshops."
+     "explanation": "They hold that the soil of the fort is what makes the black, and they choose it by long experience. The knowledge passes within families and workshops."
     },
     {
-     "who": "Researchers such as Susan La Niece of the British Museum",
-     "explanation": "They analysed the black layer and the soil. The soil holds salts that act on the copper in the alloy, and the black colour comes from copper compounds formed at the surface."
+     "who": "Materials scientists who have studied Bidri ware",
+     "explanation": "They found that the paste holds a salt called ammonium chloride, and that the soil adds salts of its own. Together they act on the alloy's surface, and the black layer is rich in copper compounds."
     }
    ],
    "art": "A Bidri vase, matt black with a bright silver vine pattern, beside a small heap of reddish soil and a worker's hand rubbing paste on a grey unfinished piece.",
@@ -651,7 +651,7 @@
    "definition": "Magnetism is the pull that a magnet has. Each electron behaves as a very small magnet. In most substances electrons are paired, and their pulls cancel. In many compounds of iron, manganese, chromium and cobalt, some electrons are unpaired. Then each metal atom is a tiny magnet.",
    "description": "Metal atoms in compounds have one more surprise. Each electron behaves as a very small magnet. In most atoms the electrons sit in pairs, pointing opposite ways. Their pulls cancel. In metals such as iron, manganese and chromium, some of the outer electrons are single. These are the same electrons that jump between levels and give colour. Their pulls do not cancel. So each such metal atom, sitting in a compound, is a tiny magnet. In an ordinary lump of a compound these tiny magnets point in all directions, and you notice nothing. In a bar magnet, vast numbers of iron atoms point the same way. A magnet you can hold needs that agreement.",
    "examples": [
-    "A fridge magnet holds many millions of millions of atoms whose tiny magnets point one way.",
+    "A fridge magnet holds more atoms than anyone could count, and their tiny magnets point one way.",
     "A strong magnet pulls very slightly on some coloured compounds of iron and manganese.",
     "Neighbours matter here too. Iron with one set of neighbours has four single electrons, and with another set it has none."
    ],
@@ -663,7 +663,7 @@
   {
    "concept": "One molecule can behave as a magnet, so far only when it is extremely cold",
    "status": "defined",
-   "definition": "A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. The best so far lose their direction above about 80 kelvin, which is about 193 degrees below zero Celsius.",
+   "definition": "A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. A molecule reported in 2018 keeps it up to about 80 kelvin, which is about 193 degrees below zero Celsius.",
    "description": "Could one molecule be a whole magnet? In 1993 a team in Florence in Italy showed that it can. Roberta Sessoli, Dante Gatteschi and their colleagues studied a molecule with twelve atoms of the metal manganese at its heart. The Polish chemist Tadeusz Lis had first made it in 1980. Cooled enough, each single molecule kept its magnetic direction, north one way and south the other. A computer disk stores each bit of data in a patch of metal holding very many atoms. One molecule is far smaller. The difficulty is the cold. That first molecule works only below about 269 degrees below zero Celsius. In 2018 a molecule built around one atom of the metal dysprosium worked up to nearly 193 degrees below zero.",
    "examples": [
     "Scientists count very low temperatures in kelvin, starting from the coldest possible. 4 kelvin is about 269 degrees below zero Celsius.",
@@ -752,7 +752,7 @@
   },
   {
    "claim": "A pinch of cooking soda is the right way to keep cooked greens bright.",
-   "who": "Many home cooks and restaurant cooks, against the advice of most food scientists",
+   "who": "Many home cooks and restaurant cooks, though many food scientists advise against it",
    "for": "It works. Soda stops acid from pulling the magnesium out of chlorophyll, so the green stays bright.",
    "against": "The same soda softens the vegetable towards mush and destroys part of its vitamin C. Quick cooking with the lid off keeps most of the green without soda.",
    "status": "debated",
@@ -846,7 +846,7 @@
    "\"Iron,\" said Sornam. \"Rust in water, with a little jaggery. My mother kept that bucket going for forty years.\"",
    "\"But the water in the bucket is orange.\"",
    "\"On its own, yes. Put the kadukai around it and it is black.\"",
-   "She held up a wrinkled nut from the basket. Kadukai, myrobalan, the nut that gave the pot its brown. \"The brown is only the dye. What the cloth already holds sets the colour. Alum and it is yellow. Iron and it is black. A thin iron water gives grey, and a strong one gives black.\"",
+   "She held up a wrinkled nut from the basket. Kadukai, myrobalan, the nut that gave the pot its brown. \"The brown is only the dye. What the cloth already holds sets the colour. Plain cloth or alum and it is yellow. Iron and it is black. A thin iron water gives grey, and a strong one gives black.\"",
    "Kayal did not believe it yet. So she tested it, which is what her grandmother had done, and everyone before them who had got a colour wrong and wanted to know why.",
    "She cut four small squares from the end of the yellow cloth. She left one alone. She dipped one in the nail bucket for a count of ten, one for a count of a hundred, and one for as long as it took to sing a whole song. She put all four in the brown pot with four different knots, so she could tell them apart.",
    "That evening she hung them in a row. Pale yellow. Soft grey. Deep grey. Black.",
@@ -1759,7 +1759,7 @@
      "context": "Day 2",
      "do": "1. Strain the cold brewed tea into a bowl. 2. Put all six squares in together and move them about. 3. Leave them for one hour, moving them now and then. 4. Lift each one out with a peg, rinse it under the tap, and hang the pairs in order.",
      "say": "One bath, six squares, the same hour. If they come out in different colours, the cloth did that, not the tea.",
-     "kid": "All six squares go in the same tea. Fifteen minutes. Then rinse and hang them in order.",
+     "kid": "All six squares go in the same tea. One hour. Then rinse and hang them in order.",
      "ask": [
       {
        "q": "All six sat in the same bath. So where did the different colours come from?",
@@ -1891,15 +1891,15 @@
     },
     {
      "t": "mcq",
-     "p": "A molecule-sized magnet keeps its direction only when it is",
+     "p": "Why can a one-molecule magnet not yet go inside a phone?",
      "opts": [
-      "Very hot",
-      "In water",
-      "Very cold",
-      "Spinning fast"
+      "It is far too large",
+      "It has no north pole",
+      "It only works far colder than a home freezer",
+      "It needs a very hot oven"
      ],
      "a": 2,
-     "why": "The best of them keep their direction below about 80 kelvin, which is close to 193 degrees below zero Celsius.",
+     "why": "A molecule reported in 2018 keeps its direction only below about 80 kelvin, close to 193 degrees below zero Celsius. A home freezer is far warmer, and a phone is warmer still.",
      "outcome": 6
     },
     {
@@ -2142,7 +2142,7 @@
     },
     {
      "t": "perspective",
-     "p": "Should a school teach the field model as if it were true?",
+     "p": "Should a school teach the shelf picture of colour as if it were true?",
      "views": [
       {
        "who": "A chemistry teacher",
@@ -2307,7 +2307,7 @@
      "t": "write",
      "p": "Your friend says blood is blue inside the body. Answer them in two sentences, kindly.",
      "lines": 2,
-     "a": "Human blood holds iron and is red everywhere in the body, and dark red when it has given up its oxygen. An octopus really does have blue blood, because it carries oxygen on copper instead.",
+     "a": "Human blood holds iron. It is red everywhere in the body, and dark red when it has given up its oxygen. Octopuses carry oxygen on copper instead, so their blood really is blue.",
      "why": "The claim is wrong about people and right about a different animal.",
      "outcome": 4
     },
@@ -2566,7 +2566,7 @@
     "Wet"
    ],
    "a": 0,
-   "why": "The first needed about 269 degrees below zero Celsius, and the best now work up to close to 193 below zero. Warmer than that, the direction is lost.",
+   "why": "The first needed about 269 degrees below zero Celsius, and a molecule reported in 2018 works up to close to 193 below zero. Warmer than that, the direction is lost.",
    "outcome": 6
   },
   {
@@ -2621,7 +2621,7 @@
   },
   {
    "q": "Why do some animals carry oxygen with copper while their close relatives use iron?",
-   "why_open": "Cold water with little oxygen may favour copper. That does not explain every case, and the history of how each group came to their metal is only partly known."
+   "why_open": "Cold water may favour copper. That does not explain every case, and the history of how each group came to their metal is only partly known."
   },
   {
    "q": "Did the ironworkers who made the Delhi pillar intend it to resist rust?",
@@ -2938,7 +2938,7 @@
   "thread": "A dyer's pot, a ruby, a drop of blood and a Bidri vase gave the same answer. The colour was never in the metal alone. It came from the metal together with what held it, and with the light. So asking what colour a thing is also means asking what company it is in. Consciousness is the ground from which the metal, its neighbours, the light and the one who sees all arise. Many scientists accept the chemistry and not this last sentence, and another view is given below.",
   "teachings": [
    {
-    "source": "The Panchatantra, Book 1, the story of the blue jackal",
+    "source": "The Panchatantra, the story of the blue jackal",
     "teaching": "A jackal falls into a dyer's vat of indigo and comes out blue. The forest animals take him for a new kind of creature and make him king. When he hears jackals howl, he howls back, and they see who he is.",
     "link": "The vat gave the jackal a colour and changed nothing else about him. The old story and this lesson agree that a colour can come from what surrounds a being."
    },
@@ -3022,7 +3022,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards, up from 14: atoms, metals and compounds come first, then what colour is, then the neighbour idea; new cards on flame colours (reading only), iron-tannin ink, copper patina, rust and the Delhi pillar, alloys, Zawar zinc, Bidri, and the electrons behind magnetism). Nothing in the deep part asks for heat: copper sulphate, flame tests and all furnace work are described for reading only. Written in a Duet session and reviewed on 11 December 2026. Not yet tried at home. About 32 claims were looked at: the Indian metal items (Bidri, Aranmula, Zawar, Delhi pillar) and the 80 kelvin molecule magnet record were checked against web sources; the rest were checked against the unit's named sources and not all were reopened. The ink and dye recipes use cold brewed tea and vinegar iron water, so no step uses heat; they are untested.",
+  "note": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards, up from 14: atoms, metals and compounds come first, then what colour is, then the neighbour idea; new cards on flame colours (reading only), iron-tannin ink, copper patina, rust and the Delhi pillar, alloys, Zawar zinc, Bidri, and the electrons behind magnetism). Nothing in the deep part asks for heat: copper sulphate, flame tests and all furnace work are described for reading only. Written in a Duet session and reviewed on 11 December 2026. Not yet tried at home. About 32 claims were looked at: the Indian metal items (Bidri, Aranmula, Zawar, Delhi pillar) and the 80 kelvin molecule magnet record were checked against web sources; the rest were checked against the unit's named sources and not all were reopened. The ink and dye recipes use cold brewed tea and vinegar iron water, so no step uses heat; they are untested. Review 12 Dec 2026: read every card in order, rechecked every key and number by hand and by program. Checked by web: the Bidri paste (soil from Bidar fort with ammonium chloride on a zinc alloy with about one part copper in sixteen), Aranmula (front-surface mirror, Vishwakarma workshops, one study with about a third tin, recipe kept secret), Zawar (zinc distillation from the 1100s CE, dates differ between sources). Removed the unsupported soil-tasting claim and the La Niece attribution, softened the Aranmula polishing and tin lines, the ruby chromium share, the cold-water haemocyanin line, and the single-molecule magnet record (now 'reported in 2018'). Fixed a one-hour versus fifteen-minute mismatch in the dye book, a story line that said alum for an un-mordanted cloth, a worksheet item that repeated a quiz item, and a stray 'it' for octopuses. Everything in the home studies stays unheated. Art key expl.7 sits on the right card.",
   "watch": [
    "In the ink study, whether the lemon cup really stays lighter than the plain iron cup. If it does not, the tea may be too weak or too much iron water went in.",
    "In the three dish study, whether anything shows by day 2. In a dry room it may take the full three days, and the tissue may need to stay damp.",
@@ -3033,37 +3033,12 @@
    "Whether a copper scrubber strand works as well as solid copper wire for growing the crust in three days."
   ],
   "verify": [
-   "About one chromium atom in a hundred aluminium places in a ruby, and the emerald figure (softened to 'often given').",
-   "The ruby against emerald absorption description (tighter squeeze, red) in plain words.",
-   "Haemocyanin of the horseshoe crab built of forty eight chains.",
-   "Sessoli, Gatteschi and colleagues, Florence, 1993, twelve manganese cluster, blocking near four kelvin.",
-   "The 2009 Oregon State discovery of YInMn blue led by Mas Subramanian.",
-   "Kadukai with alum gives yellow, and with iron gives grey to black; madder with alum red and with iron purple brown.",
-   "Rusty vinegar iron water plus cold brewed tea gives a dark ink within seconds (untested).",
-   "Cold brewed tea for six cotton squares for one hour gives visible colour (untested).",
-   "Vinegar and salt grow a blue green crust on copper wire within three days (untested).",
-   "Horseshoe crab bleeding: some crabs die; tests without crab blood are being developed.",
-   "Swamimalai sthapati families casting by lost wax, and the green brown patina on old bronze.",
-   "Prussian blue first made by accident in Berlin in the early 1700s.",
-   "Ruby absorbs violet and yellow-green and passes mostly red with a little blue; emerald absorbs violet and red and passes green (simple wording of the standard account).",
-   "Janssen at Guntur, 18 August 1868; Lockyer naming helium; Ramsay finding helium on Earth in 1895.",
-   "Bunsen and Kirchhoff 1860 CE, caesium and rubidium found by flame colours; firework colours (strontium red, barium green, copper blue-green, sodium yellow); Sivakasi.",
-   "Kumkum traditionally from turmeric and slaked lime (many shop kumkums use other colourings).",
-   "Bordeaux mixture used by grape growers in Maharashtra and Karnataka.",
-   "Kalamkari kasimi (scrap iron and jaggery fermented in water) at Srikalahasti and Machilipatnam; raw banana and brinjal darkening on iron.",
-   "Mohenjo-daro cotton fragment reported as madder-dyed with a mordant; Bagru and Ajrakhpur mordant printing.",
-   "Delhi pillar: about 7 metres, about 6 tonnes, around 400 CE, forge-welded lumps; Balasubramaniam's phosphorus-rich protective layer; no limestone in the furnaces.",
-   "Aranmula alloy close to one part tin in three (Sharada Srinivasan); Nachiarkoil brass lamps; Kerala bell metal.",
-   "Zawar: clay pots upside down with tubes, about the 1100s CE; Bristol in the 1740s CE; Rasaratna Samuccaya dated to about the 1200s or 1300s CE and describing downward distillation.",
-   "Bidri: alloy mostly zinc with a little copper, craft about 600 years old in Bidar, makers tasting the fort soil, pure zinc not blackening (La Niece).",
-   "Tadeusz Lis first making the twelve-manganese molecule in 1980; Andrew Smith as the student who took YInMn blue from the furnace in 2009; Mas Subramanian's schooling in Chennai, University of Madras and IIT Madras.",
-   "Hans Bethe 1929 CE and John Van Vleck 1930s CE for the model of neighbours pushing electron levels; zinc compounds mostly white.",
-   "Pauling and Coryell 1936 on the magnetism of blood with and without oxygen; iron with four or no single electrons depending on neighbours.",
-   "Verneuil's flame-grown ruby published in 1902; Diesbach and Prussian blue in about 1706; Anna Atkins's cyanotype book of 1843.",
-   "Werner aged 26 in 1893 CE; the purple cobalt compound having the two chlorines side by side and the green one opposite.",
-   "Horseshoe crabs on the Odisha coast; 'older as a group than the dinosaurs'.",
-   "Nagarjuna dated to about the 100s or 200s CE; Galileo's The Assayer (1623) on colours residing in the perceiver; Yoga Sutra 1.41 numbering.",
-   "Willstätter (chlorophyll contains magnesium, Nobel 1915)."
+   "Home trials still needed: ink in four cups (cold-brew tea, effect of lemon and alum), three copper dishes, five-day dye book.",
+   "Delhi iron pillar details (about 7 metres, about 6 tonnes, phosphorus layer) and Balasubramaniam's studies.",
+   "Aranmula alloy share of tin (one study, makers keep their recipe) and the name of the researcher; Susan La Niece's Bidri study (source not found online).",
+   "Kalamkari kasimi, Mohenjo-daro madder cloth, Nachiarkoil lamps, Swamimalai wax method: details from craft sources.",
+   "Yoga Sutra 1.41, Nagarjuna's date, the blue jackal tale and Galileo's Assayer: exact wording and place.",
+   "Ruby and emerald chromium to oxygen distances, ammonia deepening the blue (reference pages), whether a molecule magnet above 80 kelvin has been reported since 2018."
   ],
   "main_investigation": "The Ink That Makes Itself: add drops of iron water (rusty nails soaked in vinegar) to four cups of cold-brewed tea, one of them with lemon juice, and compare the colours.",
   "flashcard_words": [

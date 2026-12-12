@@ -3,7 +3,7 @@
  "title": "Engines and fridges: how a cycle turns heat into movement, why every engine throws heat away, and how a fridge runs the cycle backwards",
  "level": 5,
  "summary": {
-  "text": "A bottle with a balloon on its neck sags in ice water and swells again in the air of the room. Can that swelling lift a coin, and what stops it from lifting more and more? In this lesson you build a small engine that runs on ice water and the heat of the room. You find out why every engine must throw some of its heat away to a cold place. You also find out how a fridge runs an engine's cycle backwards, and moves about three times as much heat as the electricity it uses.",
+  "text": "A bottle with a balloon on its neck sags in ice water and swells again in the air of the room. Can that swelling lift a coin, and what stops it from lifting ever heavier things? In this lesson you build a small engine that runs on ice water and the heat of the room. You find out why every engine must throw some of its heat away to a cold place. You also find out how a fridge runs an engine's cycle backwards, and moves about three times as much heat as the electricity it uses.",
   "art": "A plastic bottle with a balloon on its neck standing in a bowl of ice water beside a ruler and a small coin on a card."
  },
  "intro": {
@@ -12,13 +12,13 @@
   "art": "A child lifting a bottle with a balloon out of a bowl of ice water, with a coin on a small card resting on the balloon."
  },
  "outcomes": [
-  "You will be able to draw an engine's cycle as a loop on a graph of pressure against volume, and say what the area inside the loop means.",
+  "You will be able to draw an engine's cycle as a loop on a graph, and say what the area inside the loop means.",
   "You will be able to explain why the gas must be cooled before the piston returns, so that every engine throws some heat away.",
   "You will be able to work out the best share of heat an engine can turn into work, from the hot and cold temperatures in kelvin.",
   "You will find out why real engines fall below this limit, and why running an engine harder lowers its share.",
   "You will be able to compare the shares of a steam locomotive, a car engine and a power station.",
-  "You will be able to explain that a fridge is an engine run backwards, and work out its best score from the cold temperature and the gap.",
-  "You will find out how a heat pump delivers more heat than the electricity it uses, and why a smaller gap saves electricity in an air conditioner.",
+  "You will be able to explain that a fridge is an engine run backwards, and work out its best score.",
+  "You will find out how a heat pump delivers more heat than the electricity it uses, and why a smaller gap saves electricity.",
   "You will be able to say why heat at a high temperature is worth more than the same amount of heat at a low temperature."
  ],
  "explanations": [
@@ -36,7 +36,7 @@
    "perspectives": [],
    "one_view": "What an engine is and how its parts move are matters of plain description, and are agreed.",
    "art": "A cylinder cut open to show gas inside and a piston joined by a rod to a wheel, drawn twice: piston in, and piston pushed out with the wheel turned half round.",
-   "context": "This card says what an engine, a cylinder, a piston and a cycle are, so that the rest of the lesson can ask what a cycle costs."
+   "context": "This card says what an engine, a cylinder, a piston and a cycle are. The rest of the lesson asks what a cycle costs."
   },
   {
    "concept": "The work of one cycle is what the gas gives on the way out, minus what the return costs",
@@ -83,7 +83,7 @@
    "description": "Why did the gas push back with only 1,000 newtons on the return? Because it had been cooled. A cooler gas pushes less hard. Think what happens without cooling. The gas stays hot. It pushes back with the full 3,000 newtons all the way. The return costs 150 joules, exactly what the push out gave. The net work is nothing, and the loop is squashed flat. So an engine needs two places. It needs a hot place, to heat the gas so that it pushes hard on the way out. It also needs a cold place, to take heat from the gas so that the return is cheap. The heat given to the cold place does no work. Every engine has to throw that heat away.",
    "examples": [
     "A car's cold place is the air. Heat leaves through the hot exhaust pipe and through the radiator at the front.",
-    "A power station by the sea at Kudankulam or Ennore takes in sea water as its cold place and sends the water back a few degrees hotter.",
+    "A power station by the sea, as at Kudankulam or Ennore, takes in sea water as its cold place. It sends the water back a few degrees hotter.",
     "The tall, wide towers at many power stations are cooling towers. The white cloud above them is water mist, carrying thrown-away heat."
    ],
    "perspectives": [],
@@ -118,7 +118,7 @@
    "concept": "The best share of its heat that any engine can turn into work depends only on two temperatures",
    "status": "defined",
    "definition": "The share of an engine is the part of its heat that becomes work. The best possible share is one minus the cold temperature over the hot temperature, with both measured in kelvin.",
-   "description": "Of the heat an engine takes in, how much can become work? Call that part the engine's share. In 1824 a young French engineer, Sadi Carnot, found that the best possible share depends only on the temperature of the hot place and of the cold place. The fuel, the gas and the design do not come into it. The sum needs temperatures in kelvin. The kelvin scale counts up from the coldest temperature there can be. To get kelvin, add 273 to the Celsius number. Take a power station with steam at 540 degrees Celsius, which is 813 kelvin. Its cooling water is at 40 degrees, which is 313 kelvin. Work out 313 over 813. That is about 0.39, the part that must be thrown away. The rest, about 0.61, is the best share. So at most 61 joules of every 100 can become work.",
+   "description": "Of the heat an engine takes in, how much can become work? Call that part the engine's share. In 1824 a young French engineer, Sadi Carnot, found something surprising. The best possible share depends only on how hot the hot place is and how cold the cold place is. The fuel and the design do not come into it. The sum needs kelvin. The kelvin scale counts up from the coldest temperature there can be. To get kelvin, add 273 to the Celsius number. Take a power station with steam at 540 degrees Celsius, which is 813 kelvin. Its cooling water is at 40 degrees, which is 313 kelvin. Work out 313 over 813. That is about 0.39, the part that must be thrown away. So at most 61 joules of every 100 can become work.",
    "examples": [
     "Hotter steam helps. With steam at 640 degrees Celsius, which is 913 kelvin, the best share rises to about 66 of every 100.",
     "A colder cold place helps too. That is one reason power stations are built beside rivers and the sea.",
@@ -140,8 +140,8 @@
   {
    "concept": "The best possible engine never lets heat cross a gap in temperature, and so it must run endlessly slowly",
    "status": "defined",
-   "definition": "Carnot's ideal engine takes in heat only while its gas is at the hot temperature and gives out heat only while its gas is at the cold temperature. In between, the gas changes temperature by expanding or being squeezed with no heat passing.",
-   "description": "What would an engine with the best share look like? Carnot worked it out. Waste happens whenever heat flows across a gap in temperature without doing work, as when hot tea cools on a table. So the ideal engine never allows that. Its cycle has four steps. First the gas touches the hot place and expands, taking in heat while staying at the hot temperature. Second it is cut off from all heat and expands further. Expanding cools a gas, and it cools right down to the cold temperature. Third it touches the cold place and is squeezed, giving out heat. Fourth it is cut off again and squeezed until it is back at the hot temperature. There is a price. Heat flows very slowly between things at almost the same temperature. So the ideal engine takes for ever.",
+   "definition": "Carnot's ideal engine takes in heat only while its gas is at the hot temperature. It gives out heat only while its gas is at the cold temperature. In between, the gas changes temperature by expanding or being squeezed with no heat passing.",
+   "description": "What would an engine with the best share look like? Waste happens whenever heat flows across a gap in temperature without doing work, as when hot tea cools on a table. So the ideal engine never allows that. Its cycle has four steps. First the gas touches the hot place and expands, taking in heat while staying at the hot temperature. Second it is cut off from all heat and expands further. Expanding cools a gas, and it cools right down to the cold temperature. Third it touches the cold place and is squeezed, giving out heat. Fourth it is cut off again and squeezed until it is back at the hot temperature. There is a price. Heat flows very slowly between things at almost the same temperature. So the ideal engine takes for ever.",
    "examples": [
     "A gas that expands with no heat coming in cools down. Air let out of a cycle tyre valve feels cool for this reason.",
     "A gas that is squeezed with no heat escaping heats up. A cycle pump grows hot at the bottom end.",
@@ -156,7 +156,7 @@
    "concept": "Work is particles moving together and heat is particles moving every which way. That is why some heat must be thrown away",
    "status": "defined",
    "definition": "In work, enormous numbers of particles move in the same direction. In heat, they move in all directions at random. Ordered motion turns into random motion easily. The reverse needs a flow of heat from hot to cold, and some heat has to be passed on.",
-   "description": "Why can heat not all become work? Look at the particles. A gas is made of tiny particles flying about. When a piston moves, all its particles move together, the same way. That is work. In a hot gas the particles fly in every direction at once. That is heat. Together turns into every-which-way all the time. A rolling ball stops, and its motion has become the jiggling of the floor's particles. The reverse never happens by itself. It would be like tossing 100 coins and getting 100 heads. An engine does not wait for luck. It lets heat flow from hot to cold and makes part of that flow push a piston one way. The jumble that is left has to go somewhere. The cold place takes it. The lesson on the laws of energy counts these chances.",
+   "description": "Why can heat not all become work? Look at the particles. A gas is made of tiny particles flying about. When a piston moves, all its particles move together, the same way. That is work. In a hot gas the particles fly in every direction at once. That is heat. Together turns into every-which-way all the time, as when a rolling ball stops and heats the floor a little. The reverse never happens by itself. It would be like tossing 100 coins and getting 100 heads. An engine does not wait for luck. It lets heat flow from hot to cold and makes part of that flow push a piston one way. The jumble that is left has to go somewhere. The cold place takes it. The lesson on the laws of energy counts these chances.",
    "examples": [
     "A cyclist brakes hard. All the cycle's motion becomes heat in the brake blocks and rims, and that heat never pushes the cycle forward again.",
     "Shake a tray of 2 coins and you often get all heads. With 100 coins the chance is about 1 in a million million million million million.",
@@ -198,7 +198,7 @@
    "examples": [
     "A car uses the least fuel for each kilometre at a moderate, steady speed. Racing the engine gives more power and burns far more fuel for each kilometre.",
     "A cyclist changes gear so that the legs turn at the pace where muscles work best.",
-    "The formula uses a square root. The square root of a number is the number that, multiplied by itself, gives it. In place of cold over hot, the formula uses its square root."
+    "The formula uses a square root. The square root of 9 is 3, because 3 times 3 is 9. In place of cold over hot, the formula uses the square root of cold over hot."
    ],
    "perspectives": [
     {
@@ -305,7 +305,7 @@
      "explanation": "Rant gave the name exergy to the part of any energy that could be turned into work in given surroundings. Engineers add up exergy to find where a factory is throwing quality away."
     },
     {
-     "who": "Energy labels on most appliances",
+     "who": "The makers of energy labels in most countries",
      "explanation": "They count only the amount of energy, in units of electricity. By that count an immersion rod scores a perfect 100. Both ways of counting are correct, and they answer different questions."
     }
    ],
@@ -338,7 +338,7 @@
   {
    "concept": "A fridge is an engine run backwards: work goes in, and heat is carried from a cold place to a hotter one",
    "status": "defined",
-   "definition": "A fridge uses work to move heat out of a cold box and into the warmer room. It does this by making a fluid colder than the box, so heat flows into the fluid, and then hotter than the room, so heat flows out of it.",
+   "definition": "A fridge uses work to move heat out of a cold box and into the warmer room. It makes a fluid colder than the box, so that heat flows into the fluid. Then it makes the fluid hotter than the room, so that heat flows out.",
    "description": "Heat flows by itself from hot to cold. A fridge has to move heat the other way, out of a cold box into a kitchen at 30 degrees Celsius. No machine can push heat uphill directly. The trick is to let heat flow downhill twice. A special fluid runs round a closed pipe. A pump called a compressor squeezes the fluid, and squeezing makes it hot, hotter than the kitchen. In the black coil at the back, heat flows from the hot fluid into the room. Then the fluid passes through a narrow gap and expands, which makes it very cold, colder than the inside of the box. In the coil inside the box, heat flows from the food into the fluid. On the loop graph, this cycle runs the opposite way round. Work goes in.",
    "examples": [
     "Put a hand near the back or the sides of a fridge that is running. The heat you feel came out of the food, plus the work of the compressor.",
@@ -374,7 +374,7 @@
    "context": "This card puts a number on how well a fridge can work, and shows that the gap decides it."
   },
   {
-   "concept": "A heat pump heats a room or a tank of water by moving heat in, and delivers three or four times the energy it uses",
+   "concept": "A heat pump heats by moving heat in, and delivers three or four times as much heat as the electricity it uses",
    "status": "defined",
    "definition": "A heat pump is a fridge used for its hot side. It takes heat from cold outside air, water or ground and delivers it to a place that needs heating. It gives out more heat than the electricity it uses.",
    "description": "Turn the fridge round. Let its cold coil sit outdoors and its hot coil indoors. Now the machine takes heat from the outside air and delivers it into the room. This is a heat pump. An ordinary electric heater turns 1 unit of electricity into 1 unit of heat. A heat pump uses 1 unit of electricity to move heat. It delivers about 3 or 4 units into the room. The extra 2 or 3 came from the air outside, which ends up slightly colder. No rule is broken, because that heat already existed. The colder it is outdoors, the wider the gap, and the lower the score. Air conditioners sold in north India that also heat rooms in winter are heat pumps. So are the water heaters now fitted in many hotels and hospitals.",
@@ -420,7 +420,7 @@
    "context": "This card uses the fridge's score to explain why a slightly higher setting saves electricity."
   },
   {
-   "concept": "A fridge needs work, and the work need not come from a motor: fridges run by a small heater, or by an electric current through two materials",
+   "concept": "The work a fridge needs can come without a motor: from a small heater, or from an electric current through two materials",
    "status": "defined",
    "definition": "The compressor is one way to supply the work a fridge needs. An absorption fridge is driven by heat alone. A thermoelectric cooler is driven by a current through a joint between two materials.",
    "description": "Must a fridge have a compressor? In 1922 two students in Stockholm, Baltzar von Platen and Carl Munters, designed a fridge with no moving parts at all. A small heat source drives a mixture of fluids round a loop of pipe. One fluid soaks up the other and is then boiled out of it again. This does the job of the compressor. It is called an absorption fridge. It is silent, and it runs wherever there is a source of heat. A second kind uses a finding by Jean Peltier in France in 1834. When an electric current passes through a joint between two different materials, one side of the joint cools and the other heats. Small cool boxes for cars use this. Their scores are low, but they are light and have nothing to wear out.",
@@ -473,7 +473,7 @@
    "concept": "How small can an engine be? Scientists have run one with a single atom, and are testing whether the rules still hold",
    "status": "idea",
    "definition": "For engines made of a few particles, the pushes jump about from moment to moment. The limit on engines holds on average, while single short runs can do better or worse. How the rules work at this size is being studied.",
-   "description": "The limit on engines is about crowds of particles. What happens with very few? In 2016 a team in Mainz, Germany, held a single charged atom in a trap made of electric forces. They heated and cooled it in turn. The atom swung back and forth and delivered a tiny, measured amount of work. It was an engine made of one atom. With so few particles, luck matters. In one short run a tiny engine can beat the limit. In the next it falls short. Over many runs the limit holds. Living cells contain machines this small. A molecule called kinesin carries loads along tracks inside a cell, in steps of 8 billionths of a metre. Each step uses one molecule of ATP, the cell's small energy store. Kinesin is not a heat engine, since the whole cell is at one temperature.",
+   "description": "The limit on engines is about crowds of particles. What happens with very few? In 2016 a team in Mainz, Germany, held a single charged atom in a trap made of electric forces. They heated and cooled it in turn. The atom swung back and forth and delivered a tiny, measured amount of work. It was an engine made of one atom. With so few particles, luck matters. One short run can beat the limit and the next falls short. Over many runs the limit holds. Living cells contain machines this small. A molecule called kinesin carries loads along tracks inside a cell, in steps of 8 billionths of a metre. Each step uses one molecule of ATP, the cell's small energy store. Kinesin is not a heat engine, since the whole cell is at one temperature.",
    "examples": [
     "A kinesin molecule can take about a hundred steps each second, pulling a load much bigger than themselves.",
     "A tiny bead in water is knocked about by water particles. Now and then the knocks carry it uphill for an instant, and never for long.",
@@ -512,7 +512,7 @@
   },
   {
    "text": "The exhaust and the cooling water of an engine together carry away more energy than the engine delivers as work.",
-   "evidence": "Engine makers measure this on a test bed. They weigh the fuel burned, measure the turning force and speed at the shaft, and measure the temperature and flow of the exhaust and the cooling water. For a petrol car engine the three parts come to about a quarter as work and about a third each for exhaust and cooling."
+   "evidence": "Engine makers measure this on a test bed. They weigh the fuel burned and measure the turning force and speed at the shaft. They also measure the temperature and flow of the exhaust and the cooling water. For a petrol car engine the three parts come to about a quarter as work and about a third each for exhaust and cooling."
   }
  ],
  "challenging": [
@@ -594,7 +594,7 @@
   "read_aloud": true,
   "note": "A made-up story set in Kochi. The people, the seed game and the plate on the engine-room door are imagined. The science is real: a ferry's diesel engine sends warm cooling water and hot exhaust into the harbour and the air, an ice plant carries heat out of water into the air, and a real engine turns well under half of its fuel's heat into work. The temperature of 600 kelvin is a round number chosen for an easy sum.",
   "text": [
-   "At seven in the morning the ferry from Ernakulam to Fort Kochi was loud with its engine and with gulls. Anagha, who was ten, sat on the lower deck with a cloth bag of tamarind seeds in her lap. Her teacher, Beena miss, had counted out one hundred of them. 'Each seed stands for one bit of heat from the burning diesel,' she said. 'The engine takes in all hundred. The seeds it turns into work, to push the boat, go into this tin. Any seed it cannot use goes on the harbour pile.'",
+   "At seven in the morning the ferry from Ernakulam to Fort Kochi was loud with its engine and with gulls. Anagha, who was ten, sat on the lower deck with a cloth bag of tamarind seeds in her lap. Her teacher, Beena miss, had counted out one hundred of them. 'Each seed stands for one bit of heat from the burning diesel,' she said. 'The engine takes in all hundred. The seeds it turns into work, to push the boat, go into this tin. Any seed the engine cannot use goes on the harbour pile.'",
    "'How many can go in the tin?' asked Anagha.",
    "'That is what we are going to find out,' said Beena miss.",
    "Salim, who was also ten and sat beside her, grabbed the bag. 'All of them! Easy.' He poured one hundred seeds into the tin and shook it. 'See? The ferry is a perfect engine.'",
@@ -641,10 +641,10 @@
   "deep_truth": {
    "truth": "In the Ice-Water Engine, five minutes in the ice should give a bigger lift than one minute. But the one-minute rounds should give more lift for each minute spent. So the engine that waits for everything to settle does the most in a round and the least in an hour. To deliver work quickly, an engine has to waste more of its heat. The best share belongs to an engine that never hurries.",
    "habit": "We speak of 'the efficiency' of an engine as one fixed number, like its weight. The test should show that the number changes with how fast the engine is run.",
-   "evidence": "In the Ice-Water Engine, a short wait should give a smaller lift in each round and more lift in each minute. If your numbers differ, write them down as they are."
+   "evidence": "In the Ice-Water Engine, a short wait should give a smaller lift in each round, yet a bigger lift for each minute. If your numbers differ, write them down as they are."
   },
   "three": {
-   "who_am_i": "Your body gives off roughly 100 watts of heat all day. It is not a heat engine, yet it makes the same trade between thrift and speed. You can walk for hours, and you can sprint for seconds. Much of what you call your nature is a pace you have chosen.",
+   "who_am_i": "All day your body gives off about as much heat as an old light bulb. It is not a heat engine, yet it makes the same trade between thrift and speed. You can walk for hours, and you can sprint for seconds. Much of what you call your nature is a pace you have chosen.",
    "what_is_life": "A tortoise and a sparrow live at different paces, and each pace has its cost. A fast life uses more food each day. A slow life uses more time for each task. No living being gets both speed and thrift.",
    "what_is_this_world": "An engine, a river and a storm all run on a difference: a hot place and a cold place, a high lake and a low sea. The Earth lies between a hot Sun and cold space. Everything that happens here takes a share of that flow, and nothing keeps it."
   },
@@ -668,7 +668,7 @@
   ],
   "science": [
    {
-    "text": "No engine can turn all its heat into work, and the best share is set only by the temperatures of the hot place and the cold place.",
+    "text": "No engine can turn all its heat into work. The best share is set only by the temperatures of the hot place and the cold place.",
     "status": "settled"
    },
    {

@@ -16,39 +16,45 @@
 7. You will be able to describe ways to care for an older person that keep them safe, heard and in charge of their own day.
 
 ## Terms
-- **Ageing**: The slow loss, over many years, of a body's power to repair itself. *e.g.* A scraped knee heals in a few days at age nine and takes longer at age ninety.
+- **Ageing**: The body mending itself more slowly as the years pass. *e.g.* A scraped knee closes in a few days at age nine and takes weeks at age ninety.
 - **Lifespan**: How long a living being lives. *e.g.* A mouse lives about two years and a giant tortoise can pass one hundred and fifty.
-- **Elder**: An older person whom a family or a neighbourhood respects for what they know. *e.g.* The woman in your lane who knows every family's story is an elder.
-- **Cell**: The smallest living part of a body, too small to see without a microscope. *e.g.* Your skin is made of millions of cells, packed like tiny bricks.
-- **DNA**: The long molecule inside a cell that holds the instructions for building and running the body. *e.g.* Each of your cells carries a copy of the same DNA, like a recipe book kept in every kitchen of a big house.
-- **Damage**: A change that stops part of a cell working properly. *e.g.* Sunlight on bare skin can harm the DNA in skin cells even on a cloudy day.
-- **Repair**: A cell fixing a damaged part, or clearing it away. *e.g.* A cut on a finger closes in a few days because skin cells mend and divide.
-- **Renewal**: Old cells being replaced by new ones made when other cells divide. *e.g.* The lining of your gut is replaced every few days.
-- **Protein**: A molecule that does a job inside a cell, such as building, carrying or mending. *e.g.* The stretch in a rubber-band-like part of your skin comes from proteins.
-- **Carbon-14**: A rare kind of carbon that scientists can use as a marker to date cells and old things. *e.g.* Carbon-14 from bomb tests in the 1950s and 1960s let researchers tell how old a person's heart cells are.
-- **Stem cell**: A cell that can divide to make new cells of different kinds. *e.g.* Stem cells in your bone marrow keep making new blood cells.
-- **Senescent cell**: A cell that has stopped dividing for good but has not died. *e.g.* In a healing wound, senescent cells send out messages and are then cleared away.
-- **Autophagy**: The way a cell breaks down its own worn parts and reuses the pieces. *e.g.* Baker's yeast, the same kind that raises idli batter, showed scientists how the recycling works.
-- **Lysosome**: A small sac inside a cell where worn parts are cut into pieces for reuse. *e.g.* A lysosome works like the sorting bin at a recycling centre.
-- **Apoptosis**: A tidy, planned way for a cell to die when signals tell the cell to do so. *e.g.* Cells in the gaps between your fingers died on purpose before you were born, so each finger stood free.
-- **Natural selection**: The process by which kinds of living beings who leave more young become more common over many generations. *e.g.* Mice who hide from owls better leave more young, so careful hiding becomes common.
-- **Trade-off**: Getting more of one good thing costs some of another. *e.g.* A student who spends the evening playing has less time left to study.
-- **Prediction**: A statement of what should be seen if an idea is true. *e.g.* If safe places give longer lives, animals in safe places should live longer.
-- **Gene**: A short stretch of DNA that carries one instruction. *e.g.* TP53 is a gene that helps damaged cells to self-destruct.
-- **Rule of thumb**: A pattern that is often true but has exceptions. *e.g.* Bigger mammals usually live longer, but bats and people break the pattern.
-- **Verified age**: An age confirmed by records made at the time, such as a hatching date or a tag. *e.g.* A tortoise with a tag put on at hatching has a verified age.
-- **Growth ring**: The layer of wood a tree adds under her bark each year. *e.g.* Count the rings on a cut log to find the tree's age in years.
-- **Heartwood**: The dark, dead middle of a tree trunk, which holds the tree up. *e.g.* Teak heartwood lasts a hundred years in a door or a boat.
-- **Matriarch**: The older female who leads a family group. *e.g.* An older elephant matriarch leads her herd to water in a dry year.
+- **Maximum lifespan**: The longest age ever recorded for one kind of being. *e.g.* The longest age checked for a person is 122 years, and for a mouse about 4.
+- **Cell**: The smallest living part of a body, far too small to see without a microscope. *e.g.* A person has about 30 trillion cells, and a hen's egg yolk begins as just one cell.
+- **Molecule**: A tiny piece of a substance, far smaller than a cell. *e.g.* DNA is a very long molecule, and so is each protein.
+- **DNA**: The long, thin molecule inside a cell that holds her instructions. *e.g.* Each of your cells carries a copy of the same DNA, like a recipe book kept in every kitchen of a big house.
+- **Gene**: One recipe in the instructions of DNA, which the cell reads to make a protein. *e.g.* TP53 is a gene that helps damaged cells to self-destruct.
+- **Protein**: A tiny worker or building part in a cell, made by reading a gene. *e.g.* The stretch in a rubber-band-like part of your skin comes from proteins.
+- **Damage**: A change that stops a part of a cell from working properly. *e.g.* Sunlight on bare skin can harm the DNA in skin cells even on a cloudy day.
+- **Repair**: A cell mending a damaged part, often with repair proteins. *e.g.* A cut on a finger closes in a few days because skin cells mend and divide.
+- **Renewal**: Worn cells being replaced by new ones. *e.g.* The lining of your gut is replaced every few days.
+- **Divide**: When a cell copies her DNA and splits into two new cells. *e.g.* The cells at the root of a fingernail divide often, so a lost nail grows back in a few months.
+- **Apoptosis**: Planned cell death, a tidy way for a cell to die when signals say the time has come. *e.g.* Cells in the gaps of a growing hand die on purpose, so that each finger stands free.
+- **Senescent cell**: A cell who has stopped dividing for good but has not died. *e.g.* In a healing wound, senescent cells send out messages and are then cleared away.
+- **Autophagy**: A cell breaking down her own worn parts and using the pieces again. *e.g.* Baker's yeast, the same kind that raises idli batter, showed scientists how the recycling works.
+- **Lysosome**: A small recycling sac in a cell where worn parts are cut into pieces. *e.g.* A lysosome works like the sorting bin at a recycling centre.
+- **Carbon-14**: A rare kind of carbon that scientists used as a marker to tell when a cell was made. *e.g.* Carbon-14 from bomb tests in the 1950s and 1960s let researchers tell how old a person's heart cells are.
+- **Natural selection**: The way a helpful feature becomes common over many generations, because beings who have it leave more young. *e.g.* In one field, soil-coloured mice are harder for owls to see, so after many generations most mice there are that colour.
+- **Trait**: A feature that passes from parents to young. *e.g.* Fur colour in mice is a trait, and so is how sharp their hearing is.
+- **Trade-off**: Getting more of one good thing costs some of another. *e.g.* A family that spends its month's money on a new cycle cannot also spend it on a trip.
+- **Prediction**: What should be seen if an idea is true, so that a test can check it. *e.g.* If safe places give longer lives, animals in safe places should live longer.
+- **Rule of thumb**: A pattern that is often true but has exceptions. *e.g.* Bigger animals usually live longer, but bats and birds live longer than their size suggests.
+- **Rate of living idea**: The old idea that every body has a fixed amount of living to use up. *e.g.* A mouse and an elephant have about the same number of heartbeats in a lifetime, but a person has about three times as many.
+- **Verified age**: An age shown by a record made at the time, such as a hatching date or a tag. *e.g.* A tortoise with a tag put on at hatching has a verified age.
+- **Estimate**: A careful working-out of an age from clues, when no record exists. *e.g.* Scientists estimated one bowhead whale at 211 years from changes in her eye lens.
+- **Margin of error**: How far off an estimate may be. *e.g.* The estimate of 211 years for one whale could be off by some decades.
+- **Paradox**: Something true that seems as if it should not be. *e.g.* A whale has far more cells than a person, yet her cells do not go wrong more often.
 - **Colony**: A group of the same kind of animal who live together and share the work. *e.g.* Naked mole-rats live in underground colonies with one breeding queen.
-- **Neuron**: A nerve cell, which carries messages in the brain and body. *e.g.* Many neurons in your brain are with you for life.
-- **Processing speed**: How fast the brain handles new information. *e.g.* Solving a new kind of puzzle quickly shows processing speed.
+- **Growth ring**: The layer of wood a tree adds each year, which shows as a ring in a cut trunk. *e.g.* Count the rings on a cut log to find the tree's age in years.
+- **Heartwood**: The dark wood in the middle of an old trunk, which is no longer alive and holds the tree up. *e.g.* Teak heartwood lasts a hundred years in a door or a boat.
+- **Atom**: A tiny piece of matter, far too small to see, that everything is made of. *e.g.* The water in a cell is made of atoms, and the same kinds of atoms were once in soil and air.
+- **Processing speed**: How fast a brain handles something new. *e.g.* Solving a new kind of puzzle quickly shows processing speed.
+- **Matriarch**: The older female who leads a family group of animals. *e.g.* An older elephant matriarch leads her herd to water in a dry year.
+- **Elder**: An older member of a group whose long experience others can draw on. *e.g.* The woman in your lane who knows every family's story is an elder.
 - **Ageism**: Judging or treating people unfairly because of their age. *e.g.* Saying 'too old to learn' about a person without asking them is ageism.
-- **Healthspan**: The number of years a person lives in good health. *e.g.* A person who lives 90 years and stays active for 85 of them has a long healthspan.
+- **Healthspan**: The number of years of a life that are lived in good health. *e.g.* A person who lives 90 years and stays active for 85 of them has a long healthspan.
 - **Evidence**: What we observe or measure that helps us decide whether an idea is true. *e.g.* Wider tree rings in wet years are evidence that rings record the rain.
 - **Friction**: The grip or drag between two things that touch and slide or turn. *e.g.* A rubber band round a jar lid grips it, because rubber has more friction than smooth plastic.
-- **Atom**: A tiny piece of matter, far too small to see, that everything is made of. *e.g.* The water in a cell is made of atoms, and the same kinds of atoms were once in soil and air.
-- **Germination**: The start of a seed's growth, when a tiny root first pushes out. *e.g.* A moong seed on a damp cloth shows a tiny white root on the second or third day.
+- **Energy**: What a body gets from food and uses to move, grow and mend. *e.g.* A body can spend its energy on growing, on having young or on careful repair.
 
 ## Explanations
 ### Ageing is the body mending itself more slowly as the years pass · *idea*
@@ -373,7 +379,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 ## Games
 ### g1 · The Lifespan Line: a card game about how long beings live (25 min)
 - **rules:** Each card shows a living being on the front and how long she or he lives on the back. Keep the backs hidden until a card is placed.; With 2, 3 or 4 players, deal 3 cards to each player. Turn the top card of the pile over to start the line. Keep the rest face down as the draw pile.; On your turn, pick one card from your hand and read the front aloud. Say where it goes in the line, from the shortest life on the left to the longest life on the right.; Turn over the cards on each side of the spot you chose, then turn over your own card. If your card fits between them, it stays in the line with the back showing.; If your card does not fit, take it out and put it in the tricky pile. Then draw one card from the draw pile, if any are left. If the pile is empty, you draw nothing.; The game ends as soon as one player has no cards left in hand. That player wins. If nobody has emptied a hand after every card is played or set aside, the player with the most cards in the line wins.; A tie is shared. Play again and swap who starts.; At the end, turn the tricky pile over and talk it through. Which lives surprised you? A longer life is not a better life. It only means more years.
-- **Printable cards: 16 lifespan cards:** A mayfly, as an adult (back: About 1 day. Her young live for a year or more in the water, but the adult lives only a short time.); A fruit fly in a laboratory (back: About 2 months.); A rice plant (back: About 4 to 5 months. She grows, makes seed and then dies.); A mouse (back: About 2 years.); A dog (back: About 10 to 15 years.); A naked mole-rat (back: More than 30 years. Scientists are still arguing about whether they age at all.); Brandt's bat (back: 41 years has been recorded. He weighs only a few grams.); An Asian elephant (back: 60 years or more.); Wisdom, a Laysan albatross (back: At least 70 years. She was ringed in 1956 and was still raising a chick.); A person (back: About 80 years in a long life. For this game use 80. The longest known human life was about 122 years.); A teak tree in Kerala (back: Well over 100 years.); A giant tortoise (back: More than 150 years.); A bowhead whale (back: More than 200 years, say scientists, who read the age from chemistry and old harpoon points.); A Greenland shark (back: More than 270 years, measured by scientists.); The Sri Maha Bodhi tree in Sri Lanka (back: More than 2,300 years. Old chronicles say she was planted in 288 BCE.); A bristlecone pine in California (back: More than 4,800 years.)
+- **Printable cards: 16 lifespan cards:** A mayfly, as an adult (back: About 1 day. Her young live for a year or more in the water, but the adult lives only a short time.); A fruit fly in a laboratory (back: About 2 months.); A rice plant (back: About 4 to 5 months. She grows, makes seed and then dies.); A mouse (back: About 2 years.); A dog (back: About 10 to 15 years.); A naked mole-rat (back: More than 30 years. Scientists are still arguing about whether they age at all.); Brandt's bat (back: 41 years has been recorded. He weighs only a few grams.); An Asian elephant (back: 60 years or more.); Wisdom, a Laysan albatross (back: At least 70 years. She was ringed in 1956 and was still raising a chick.); A person (back: About 80 years in a long life. For this game use 80. The longest known human life was about 122 years.); A teak tree in Kerala (back: Well over 100 years.); A giant tortoise (back: More than 150 years.); A bowhead whale (back: More than 200 years, say scientists, who read the age from chemistry and old harpoon points.); A Greenland shark (back: About 270 years or more, estimated by scientists.); The Sri Maha Bodhi tree in Sri Lanka (back: More than 2,300 years. Old chronicles say she was planted in 288 BCE.); A bristlecone pine in California (back: More than 4,800 years.)
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 16 cards and shuffle them. Deal 3 cards to each player and turn one card over to start the line. Read the rules together.  
   *Parent says:* We will place beings in a line by how long they live. What do you think the longest life in the line will be?  
@@ -467,7 +473,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
   - Ask: What does the model leave out? (good: Cells are replaced, so damage is not all kept.; Real repair does not use a single limit.; Different parts of a body have different speeds.)
   - Think: If repair slows only a little each year, what could you see after many years?
 ### a2 · Reading rain from rings: a model log you draw (25 min)
-- **record:** Keep your drawing and the table. Write which year was wettest and which was driest in the record you read back.
+- **record:** Keep your drawing and the table. Write which years were the driest and which were the wettest in the record you read back.
 - **a2s1 (5 min)**  
   *Parent does:* Read the 12-year record aloud. Years 1 to 4 are good, year 5 is poor and years 6 to 8 are average. Years 9 and 10 are good, year 11 is poor and year 12 is good. Say which years make wide rings.  
   *Parent says:* In this made-up record, which years do you think will have the widest rings, and which the thinnest?  
@@ -479,10 +485,10 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
   *Child mode:* Draw 12 rings from the dot out. Wide for good rain, thin for poor.
   - Note: A pencil and ruler work better than a pen. Colour the thin rings darker if you like.
 - **a2s3 (10 min)**  
-  *Parent does:* Swap circles with a partner, or hide your record and read your own drawing a day later. Count the rings and say which year was driest and which was wettest.  
-  *Parent says:* Look at the circle. Count the rings from the middle. Which year looks driest?  
-  *Child mode:* Count the rings. Find the driest year and the wettest.
-  - Ask: How could you tell the driest year from the rings? (good: It is the thinnest ring.; It is the ring with the least space between its two lines.)
+  *Parent does:* Swap circles with a partner, or hide your record and read your own drawing a day later. Count the rings and say which years were driest and which were wettest.  
+  *Parent says:* Look at the circle. Count the rings from the middle. Which years look driest?  
+  *Child mode:* Count the rings. Find the driest years and the wettest.
+  - Ask: How could you tell the driest years from the rings? (good: They are the thinnest rings.; They are the rings with the least space between their two lines.)
   - Ask: What can the rings not tell you? (good: They do not tell how much rain, only that it was more or less.; They do not tell what else changed, such as cold or damage.)
   - Think: A tree keeps every year. What do you keep from each year of your own life?
 ### a3 · A home walk for everyone: spotting what helps and what trips (25 min)
@@ -506,7 +512,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
   - Think: How can a home work for people of every age at once?
 
 ## Projects
-### p1 · An elder's layers: ask, listen and write down what they know (75 min, 4 days)
+### p1 · An elder's knowledge: ask, listen and write it down (75 min, 4 days)
 - **record:** One page about a story, a skill or something the elder shared. Add their name only if they agree. Add one sentence about what you learned about asking.
 - **schedule:** day 1: Choose a person and ask with your grown-up if they would like to talk. Write 4 questions. (15 min); day 2: Do the interview with your grown-up beside you. Write down answers in short notes. (25 min); day 3: Write or draw what you learned on one page. (20 min); day 4: Show the page to the person. Ask if you got it right and say thank you. (15 min)
 - **p1s1 (15 min)**  
@@ -563,110 +569,112 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
   - Think: Who besides an older person has a weak grip at times?
 
 ## Worksheets
-### What ageing is and who lives how long (core) (core, 15 questions)
-1. (mcq) A friend says, 'Ageing is just counting birthdays.' Which fact answers her best?  
-   Options: Everyone with the same birthday count is the same / Same-age people can differ in strength and repair / A tree has no birthdays / Cells never change  
-   **Answer:** Same-age people can differ in strength and repair. *Why:* Years lived is one measure, and how well a body works is another. They do not always agree, so ageing is more than a birthday count.
-2. (fill) Ageing is the slow loss of the body's power to ____ itself.  
-   **Answer:** ['repair']. *Why:* Ageing is the slow loss of the power to repair, which is the balance between damage and repair shifting over years.
-3. (truefalse) Knowing a person's age in years tells you exactly how well their body works.  
-   **Answer:** False. *Why:* False. Two people of the same age can differ a great deal in strength and health, so age in years is only one clue.
-4. (sort) Sort each one into damage or repair.  
-   **Answer:** sunlight harms the DNA in a skin cell → Damage; a molecule fixes a crack in DNA → Repair; a cell wraps a worn part for recycling → Repair; chemicals from food harm a gut cell → Damage; a cut closes as skin cells divide → Repair. *Why:* Damage is a change that stops a part working. Repair fixes the part or clears it away. Both go on all the time in every body.
-5. (match) Match each being or thing to the way its age can be found.  
-   **Answer:** a tree trunk → count the growth rings; a tortoise with a tag → read the record made at hatching; a person → look at the birth record; a seed in a packet → read the date on the packet. *Why:* Each has a different way. A tree keeps a ring for each year, and the others depend on a record made at the time.
-6. (order) Put these in order from the shortest life to the longest.  
-   **Answer:** ['An adult mayfly', 'A mouse', 'A dog', 'A giant tortoise']. *Why:* A mayfly adult lives a day or so, a mouse about two years, a dog 10 to 15 and a giant tortoise more than 150.
-7. (write) Name two things that tend to stay or improve as people get older, and one thing that tends to slow down.  
-   **Answer:** Two from: knowledge, vocabulary, calm, skills, closeness to others, wisdom about what matters. One from: speed at brand-new puzzles, how quickly a scrape heals, the time it takes to do some tasks.. *Why:* Older people often know more and feel calmer, while some tasks take more time. Every person is different.
-8. (draw) Draw a balance with damage on one side and repair on the other. Show how it tips slowly over many years.  
-   **Answer:** A balance with two pans. Repair is slightly higher over time and damage lower, or damage pans slowly sinking over many years, with labels.. *Why:* Ageing is a slow shift in the balance between damage and repair, not one event.
-9. (perspective) Two ways to decide how old a being is.  
-   **Answer:** Answers vary. A strong answer says that years are easy to measure. A body's working may differ for two beings of the same age, so the two views can disagree.. *Why:* There is no single agreed definition of old. Each view measures something real.
-10. (mcq) A tadpole's tail slowly goes as her legs grow. Which process is this like?  
-   Options: Planned cell death, where cells die on purpose / A cell that stops dividing and stays / Damage from sunlight / A cell making more cells  
-   **Answer:** Planned cell death, where cells die on purpose. *Why:* The tail cells die on purpose when signals tell them to. That is apoptosis, a tidy part of how a body is built.
-11. (truefalse) Growing old is the same thing as being ill.  
-   **Answer:** False. *Why:* False. Ageing is a slow change in repair and many older people are well. Being ill is a separate problem, and young people can be ill too.
-12. (fill) A log shows 45 rings. The tree grew for about ____ years.  
-   **Answer:** ['45']. *Why:* A tree adds one ring each year, so the number of rings is her age in years.
-13. (count) A mouse lives about 2 years and a person about 80. How many mouse lifespans fit into one person's life?  
-   **Answer:** 40. *Why:* 80 ÷ 2 = 40. A mouse lives a small part of the time a person does.
-14. (odd) Which is the odd one out? Years lived, how well the body works, chemical signs in cells, shoe size.  
-   **Answer:** Shoe size, because it says nothing about repair or years.. *Why:* The other three say something real about age or repair. Shoe size does not.
-15. (mcq) Someone tells an older woman, 'Leave that to the young ones.' What is the best first thing to do?  
-   Options: Tell her she is too slow / Do it for her at once / Ask her whether she would like help / Take away her tools  
-   **Answer:** Ask her whether she would like help. *Why:* Good care leaves the person in charge of what she can do. Asking respects her. Doing it at once takes away her choice.
-### Why bodies age and how long beings live (stretch) (stretch, 15 questions)
-1. (mcq) On a safe island with no hunters, more animals reach old age. What should happen to harm that shows late?  
-   Options: It becomes harmless at once / It is weeded out less / It is weeded out more strongly / It becomes more common  
-   **Answer:** It is weeded out more strongly. *Why:* With no hunters, more animals reach old age, so harm that shows late is tested more often and removed more. Where few live long, such harm is rarely tested.
-2. (mcq) A queen honey bee lays eggs for years while workers live weeks. Why does this fit the trade-off idea only partly?  
-   Options: Queens never lay eggs / More eggs does not always mean a shorter life / Workers are older than queens / Trade-offs only apply to humans  
-   **Answer:** More eggs does not always mean a shorter life. *Why:* The trade-off idea says energy spent on young costs repair. The queen lays thousands of eggs and lives long, so the picture has exceptions.
-3. (truefalse) A harmful change that shows only after age 90 could easily pass from parent to child.  
-   **Answer:** True. *Why:* True. People usually have their children long before, so selection does not weed out harm that arrives late.
-4. (fill) A bristlecone pine has lived about 4,800 years and a person about 80. About ____ person lifetimes fit into the pine's life.  
-   **Answer:** ['60']. *Why:* 4,800 ÷ 80 = 60. The pine's life is as long as sixty human lives one after the other.
-5. (sort) Sort each by whether it tends to slow with age or tends to stay or rise.  
-   **Answer:** speed at solving brand-new puzzles → Tends to slow; vocabulary and general knowledge → Tends to stay or rise; how quickly a scrape heals → Tends to slow; feeling calm, in many surveys → Tends to stay or rise; knowing what matters most → Tends to stay or rise. *Why:* Studies find some things slow and some keep growing. These are averages, and each person differs.
-6. (match) Match each idea to its plain meaning.  
-   **Answer:** autophagy → a cell recycling its own worn parts; apoptosis → a planned, tidy death of a cell; senescent cell → a cell that stopped dividing but stays; renewal → old cells replaced by new ones. *Why:* Each word names one job in how a body keeps itself going. The jobs work together, and none of them is the only cause of ageing.
-7. (order) Put these in the order they happen.  
-   **Answer:** ['Sunlight harms DNA in a skin cell', 'Repair molecules mend most of the harm', 'A few hits are missed and stay', 'Missed hits build up over many years']. *Why:* Damage comes in, repair mends nearly all of it, and the few missed hits slowly pile up. That is how ageing builds.
-8. (write) Mice in the wild rarely live to three years. Explain, using this fact, why ageing does not need a plan.  
-   **Answer:** Few wild mice live to old age, so harm that shows late is rarely tested by natural selection and can stay in the kind. So ageing is what is left over, with no plan needed.. *Why:* The weak testing of late-life harm explains ageing without a purpose.
-9. (write) Two old tortoise shells: one has a hatching record, the other only a shopkeeper's story. Which age can be trusted more, and why?  
-   **Answer:** The one with records made at the time can be trusted more. The shopkeeper's story is only an estimate until a record or test supports it.. *Why:* A claim of age needs a record made at the time. Without one, it is only an estimate.
-10. (draw) Draw the end of a log with one very dry year and one very wet year. Label the rings.  
-   **Answer:** A log end with rings. One ring is very thin and labelled dry year, and one is very wide and labelled wet year. The bark and the thin living layer are marked.. *Why:* A wide ring follows good rain and a thin ring follows poor rain.
-11. (perspective) Should medicine aim at more years of life or more good years?  
-   **Answer:** Answers vary. A strong answer weighs good years against years alone, and may name older people themselves as missing.. *Why:* Scientists disagree about the aim. No view is marked right here.
-12. (mcq) A teak log from a dry region has mostly thin rings. What is the best guess about her years?  
-   Options: Many years were dry / Her years were all wet / She was a very young tree / She grew very fast  
-   **Answer:** Many years were dry. *Why:* Thin rings follow poor rain. Many thin rings suggest many dry years, though other things such as cold or damage can also thin a ring.
-13. (truefalse) A longer lifespan always means a bigger body.  
-   **Answer:** False. *Why:* False. Many bats are tiny and outlive larger animals, so size is only part of the answer.
-14. (count) An imagined animal's heart beats 100 times a minute for 10 years. One year has 525,600 minutes. About how many million beats?  
-   **Answer:** 526. *Why:* 100 × 525,600 × 10 = 525,600,000, which is about 526 million.
-15. (odd) Which is the odd one out? A clear floor, a night light, a bathroom seat, or leaving an elder out of decisions.  
-   **Answer:** Leaving an elder out of decisions, because it takes away a voice. The others help older people stay safe and independent.. *Why:* Good care keeps people safe and in charge of what they can do. Leaving someone out of decisions does the opposite.
-### Evidence, doubt and care (challenge) (challenge, 15 questions)
-1. (mcq) A study of one kind of animal on one island supports an idea. Why is it not proof?  
-   Options: One study is always wrong / Islands cannot be studied / Animals do not age on islands / One place and one animal, so more tests are needed  
-   **Answer:** One place and one animal, so more tests are needed. *Why:* A single test supports an idea and does not prove it. Scientists look for tests in other places and with other animals.
-2. (mcq) Two careful studies of the same idea give different answers. What is the best next step?  
-   Options: Check what differed between them and test again / Pick the one you like / Ignore both / Say science is useless  
-   **Answer:** Check what differed between them and test again. *Why:* Differences in the animals, the food or the control groups can explain different answers. Checking what differed is how scientists make progress.
-3. (truefalse) If people who think kindly about ageing live longer in one study, this proves that kind thoughts cause long life.  
-   **Answer:** False. *Why:* False. Healthier people may also think more kindly about ageing, so the study cannot show cause and effect on its own.
-4. (fill) A log's thinnest ring is the 20th counted from the bark. That poor year was about ____ years ago.  
-   **Answer:** ['20']. *Why:* Counting from the bark backwards, one ring is one year, so the 20th ring is about 20 years back.
-5. (write) Some researchers say ageing should be called a disease, and many doctors disagree. Give one reason for each side.  
-   **Answer:** For: if ageing is a disease, it could get research and medicine. Against: almost everyone ages, and most older people are not ill. Calling it a disease may treat older people as sick.. *Why:* Both sides have reasons. Scientists have not settled it.
-6. (write) Give two small examples of ageist talk and say how to rephrase each one kindly.  
-   **Answer:** 'Too old to learn' could become 'Would you like to learn it? We can go slowly.' 'Don't bother him' could become 'Would he like to join in?'. *Why:* Ageism judges people by age and not by what they can do.
-7. (draw) Draw a plan of a room made safe and welcoming for any older person, and mark five things that help.  
-   **Answer:** A room plan with a clear floor, a night light, a seat, a handrail and a chair near the window, marked with ticks and labels.. *Why:* Good design supports independence for people of every age.
-8. (perspective) What does a neighbourhood owe the people who have lived in it longest?  
-   **Answer:** Answers vary. A strong answer names company, a voice and safety, and notes that older people themselves must be asked.. *Why:* No single answer is right. The reasons matter more than the choice.
-9. (order) Put these in the order of the reasoning.  
-   **Answer:** ['Most wild animals die before old age', 'Selection rarely tests harm that arrives late', 'Late harm can stay in a kind', 'Ageing is what is left when selection acts only weakly on late life']. *Why:* Each step follows from the one before. The chain explains ageing with no plan.
-10. (mcq) A nerve cell cannot divide. Why does recycling matter more for her than for a skin cell?  
-   Options: She never wears out / She is replaced every week / She cannot divide to dilute what builds up / She makes no proteins  
-   **Answer:** She cannot divide to dilute what builds up. *Why:* A dividing cell shares worn parts between two cells. A nerve cell keeps all hers, so recycling is her main way to stay tidy.
-11. (mcq) Biologists measure age in three ways that do not always agree. What does this show about the word 'old'?  
-   Options: There is no single agreed definition of 'old' / Old means the same everywhere / Only years matter / Old is a mistake  
-   **Answer:** There is no single agreed definition of 'old'. *Why:* Years, working and chemical signs each tell something, so scientists work with several ideas and leave the word open.
-12. (truefalse) Ageing exists so that old beings make room for the young.  
-   **Answer:** False. *Why:* False. Peter Medawar showed that no purpose is needed. Late harm is simply weeded out weakly.
-13. (count) Suppose a bowhead whale lives 200 years and a mouse 2 years. How many times longer is the whale's life?  
-   **Answer:** 100. *Why:* 200 ÷ 2 = 100. The whale's life is a hundred mouse lifetimes.
-14. (write) Design a fair test of a claim that a tree is 500 years old. What would you count or look for?  
-   **Answer:** Count rings from a core sample taken by a tree scientist, compare with other trees, and look for records of planting. Check the count with a second counter.. *Why:* A fair claim of age needs a record or a count that others can repeat.
-15. (mcq) Which question is best to start a conversation with an older neighbour about her life?  
-   Options: Are you too old to do that? / What was it like when you were a child? / Do you remember anything? / Why are you so slow?  
-   **Answer:** What was it like when you were a child?. *Why:* An open question invites a story and shows respect. The others judge or limit her.
+### What ageing is and what happens inside cells (core) (core, 15 questions)
+1. (mcq) Two women are both seventy. One climbs a hill every morning, and the other finds stairs hard. What does this show?  
+   Options: The first woman is not really seventy / Ageing is an illness that only some people catch / Years lived do not tell how well a body works / The second woman has no cells that repair  
+   **Answer:** Years lived do not tell how well a body works. *Why:* The years are the same and the bodies are not. Years lived are one clue, and how well a body mends and works is another.
+2. (fill) Ageing is the body ____ itself more slowly as the years pass.  
+   **Answer:** ['mending', 'repairing', 'mends', 'repairs']. *Why:* Ageing is a slow change in how quickly and how fully a body mends itself.
+3. (truefalse) Ageing is an illness that only some people catch.  
+   **Answer:** False. *Why:* False. Every body that lives long enough goes through ageing, and a person stays fully themselves all the way.
+4. (sort) Sort each one into harms the cell or mends the cell.  
+   **Answer:** sunlight reaching skin cells → Harms the cell; chemicals from food → Harms the cell; a repair protein finding a broken spot on DNA → Mends the cell; a lysosome cutting up a worn part → Mends the cell; the cell's own work wearing out her parts → Harms the cell. *Why:* Sunlight, food chemicals and the cell's own work all cause damage. Repair proteins and recycling mend or clear it.
+5. (match) Match each word to its meaning.  
+   **Answer:** DNA → the long molecule that holds a cell's instructions; gene → one recipe in those instructions; protein → a tiny worker or building part in the cell; cell → the smallest living part of a body. *Why:* The cell reads a gene to make a protein, and the proteins do the cell's work.
+6. (order) Put these in order from biggest to smallest.  
+   **Answer:** ["A person's body", 'A cell', 'The DNA thread inside a cell', 'One gene']. *Why:* A body is built of cells, each cell holds DNA, and a gene is one stretch of the DNA.
+7. (mcq) The DNA in one cell is damaged thousands of times a day. Why does the cell usually keep working?  
+   Options: Repair proteins find and mend almost every damaged spot within hours / The damage is too small ever to matter / Damaged cells are never used / DNA grows back each night  
+   **Answer:** Repair proteins find and mend almost every damaged spot within hours. *Why:* Almost every hit is mended. A very small share is missed, and over many years the misses add up.
+8. (write) In two sentences, explain why ageing is a slow shift and not a sudden event. Use the words damage and repair.  
+   **Answer:** Damage and repair both go on every day. Repair mends almost all damage, and a few missed hits slowly add up over many years, so the balance shifts a little at a time.. *Why:* Ageing is a slow shift in the balance between damage and repair. Nothing sudden happens.
+9. (mcq) Which parts of a body are renewed slowest, or hardly at all?  
+   Options: The lining of the gut / The skin / Red blood cells / Most nerve cells in the brain  
+   **Answer:** Most nerve cells in the brain. *Why:* The gut lining is renewed in days, skin in about a month and red blood cells in about four months. Most nerve cells stay for life.
+10. (truefalse) A cell who dies on purpose in a tidy way is always a sign of illness.  
+   **Answer:** False. *Why:* False. Planned cell death shapes a body and clears out badly damaged cells. It is called apoptosis.
+11. (count) Strips of cells die on purpose to free the five fingers of a growing hand. How many strips die?  
+   **Answer:** 4. *Why:* Four gaps lie between five fingers. Planned cell death in those four strips frees each finger.
+12. (draw) Draw one cell with her DNA thread. Show a damaged spot and a repair protein mending it. Label three parts.  
+   **Answer:** A round cell with a coiled DNA thread. One spot on the thread is cracked, and a small repair protein sits on the crack. Labels: cell, DNA, repair protein.. *Why:* Damage and repair happen inside every cell, all day long.
+13. (perspective) Two ways to decide how old a body is.  
+   **Answer:** Answers vary. A strong answer notes that a fit person of eighty may be 'younger' in working than an unwell person of sixty. So the two views can disagree.. *Why:* Scientists have no single final definition of ageing. Each view measures something real.
+14. (odd) Which is the odd one out? Sunlight, chemicals from food, the cell's own work, repair proteins.  
+   **Answer:** Repair proteins, because they mend damage while the others cause it.. *Why:* Sunlight, food chemicals and the cell's own work all damage a cell. Repair proteins mend her.
+15. (mcq) A mayfly adult lives about a day. A bristlecone pine has lived over 4,800 years. What does this show?  
+   Options: Ageing runs at the same speed in every being / Ageing runs at very different speeds in different kinds of being / Only plants age / Mayflies do not age  
+   **Answer:** Ageing runs at very different speeds in different kinds of being. *Why:* Lives can be hours or thousands of years. So the number of years alone does not say how old a being is.
+### Why bodies age and how old long-lived beings are (stretch) (stretch, 15 questions)
+1. (mcq) A harmful change shows itself only after age 90 in people. Why can it pass on easily?  
+   Options: Nobody lives to 90 / Carriers have usually had children long before, so selection rarely tests it / Old people cannot carry genes / It always skips a generation  
+   **Answer:** Carriers have usually had children long before, so selection rarely tests it. *Why:* Selection tests a feature by who lives and has young. Harm that arrives after the children are born is hardly tested.
+2. (mcq) In one paddy field, green beetles are harder for birds to see than brown beetles. After many generations, what is likely?  
+   Options: Brown beetles turn green one by one / Each beetle picks her colour / Nothing changes / Green beetles become more common  
+   **Answer:** Green beetles become more common. *Why:* Beetles who are seen less often live to leave more young. Over many generations their colour becomes common. This is natural selection.
+3. (truefalse) A harmful change that shows at age one is removed from a kind faster than one that shows at age three.  
+   **Answer:** True. *Why:* True. Many more animals reach age one than age three, so the early harm is tested far more often.
+4. (fill) Natural selection tests a feature by whether its owners live and have ____.  
+   **Answer:** ['young', 'offspring', 'babies', 'children']. *Why:* A feature that helps a being leave more young becomes common. One that harms the young is removed.
+5. (sort) Sort each harm into removed quickly or can stay in a kind.  
+   **Answer:** a harm that stops a young animal growing → Removed quickly; a harm that shows at age one in wild mice → Removed quickly; a harm that shows only after age 80 in people → Can stay in a kind; a harm that shows only late in life → Can stay in a kind; a harm that kills a hatchling → Removed quickly. *Why:* Harm that comes early is tested by almost every member of a kind. Harm that comes late is tested weakly.
+6. (order) Put these steps in the order of the reasoning.  
+   **Answer:** ['Most wild mice die young', 'Harm that shows late is rarely tested', 'Late harm can pass from parents to young', 'Ageing is what remains where selection hardly reaches']. *Why:* Each step follows from the one before. Ageing needs no plan.
+7. (match) Match each being to the clue that helps date her or him.  
+   **Answer:** a bowhead whale → a slow change in the eye lens; Jonathan, a tortoise on Saint Helena → a photograph from the 1880s showing him full-sized; Wisdom, an albatross → a ring put on her leg in 1956; the sacred fig in Sri Lanka → old chronicles that give a planting date. *Why:* Each clue is a different kind of record or measure. Some are records made at the time, and some are estimates.
+8. (mcq) Adwaita's age of 250 years has never been verified. What would verify it?  
+   Options: A record made then, such as a hatching date or tag / Many visitors repeating the story / Calling him very old / The size of his shell  
+   **Answer:** A record made then, such as a hatching date or tag. *Why:* An age is verified only when a record made at the time shows it. Without one, it is an estimate.
+9. (mcq) A scientist writes, 'The whale is 211 years old, give or take some decades.' What does 'give or take' show?  
+   Options: The scientist is guessing wildly / The whale is exactly 211 / Every estimate has a margin of error / Whales cannot be dated  
+   **Answer:** Every estimate has a margin of error. *Why:* A margin of error says how far off an estimate may be. A careful estimate states it.
+10. (count) A mouse lives about 3 years. A naked mole-rat can live over 30. How many times longer is her life?  
+   **Answer:** 10. *Why:* 30 ÷ 3 = 10. A naked mole-rat can live about ten times as long as a mouse of the same size.
+11. (write) Steven Austad compared island opossums, with no hunters, to mainland opossums. What did he predict, and why is it not proof?  
+   **Answer:** He tested the prediction that opossums living safely should age more slowly. The island opossums lived longer. But it was one island and one kind of animal, and the island also differed in other ways, so more tests are needed.. *Why:* A test can support an idea without proving it. Scientists look for tests in other places.
+12. (draw) Draw a nerve cell as a long thread, with worn parts going to a lysosome. Label the lysosome.  
+   **Answer:** A long thin cell shaped like a thread. Small worn parts travel along it to a round sac labelled lysosome, where they are cut up for reuse.. *Why:* Recycling in a cell breaks down worn parts. Nerve cells depend on it most, because they are not replaced.
+13. (perspective) Does spending energy on having young cost a body her repair?  
+   **Answer:** Answers vary. A strong answer notes that queens breed heavily and live long, so the trade-off idea cannot be the whole story.. *Why:* The trade-off idea is debated. Fruit flies fit it, and honey bees do not.
+14. (odd) Odd one out: a tadpole's tail going, fingers freed in a paddle, a skin cell peeling, a cell that stops dividing.  
+   **Answer:** The cell that stops dividing and stays alive, because she does not die. The other three are planned cell death.. *Why:* Planned cell death removes cells on purpose. A stopped cell stays alive and keeps sending messages.
+15. (truefalse) A cell who has stopped dividing for good is always dead.  
+   **Answer:** False. *Why:* False. A senescent cell stays alive and sends out chemical messages. She just cannot divide.
+### Gains, elders, fairness and care (challenge) (challenge, 15 questions)
+1. (mcq) A fisherwoman at Kovalam has read the sky and sea for fifty years. A newcomer cannot. What does this show?  
+   Options: Speed always rises with age / Knowledge cannot grow after forty / Older people cannot learn / Knowledge can keep growing while speed at brand-new tasks slows  
+   **Answer:** Knowledge can keep growing while speed at brand-new tasks slows. *Why:* Studies find that some things slow and some keep growing. These are averages, and each person differs.
+2. (sort) Sort each by whether it tends to slow with age or tends to stay or rise.  
+   **Answer:** speed at solving brand-new puzzles → Tends to slow; how many words a person knows → Tends to stay or rise; general knowledge → Tends to stay or rise; how quickly a scrape heals → Tends to slow; giving time to what matters most → Tends to stay or rise. *Why:* These are averages. Many people learn new skills late in life.
+3. (truefalse) In 2004 most islanders on Simeulue ran uphill when the sea drew back, because elders kept telling the 1907 story.  
+   **Answer:** True. *Why:* True. The story was passed down, and very few people died.
+4. (mcq) In the 1993 drought at Tarangire, families led by older matriarchs lost fewer calves. What is the best reading?  
+   Options: Older leaders may hold knowledge that helps the whole herd / Older elephants run faster / Calves prefer older leaders / Droughts hurt only younger leaders  
+   **Answer:** Older leaders may hold knowledge that helps the whole herd. *Why:* Researchers suggest that an older matriarch knows more about who is who and where to go. This is a link, and not yet a proof.
+5. (mcq) Which sentence is ageist?  
+   Options: 'Would you like to learn it? We can go slowly.' / 'What was it like when you were a child?' / 'Don't ask him, he is too old to follow.' / 'Aunty, what do you think we should do?'  
+   **Answer:** 'Don't ask him, he is too old to follow.'. *Why:* Ageism judges what a person can do by age alone. The other three ask and invite.
+6. (truefalse) One study found that people who thought well of ageing lived 7.5 years longer. This proves that kind thoughts lengthen life.  
+   **Answer:** False. *Why:* False. Healthier people may simply think more kindly about ageing. The study shows a link and does not prove a cause.
+7. (write) Rewrite these two ageist remarks more kindly: 'She is too old to learn that.' and 'Don't ask him, he won't follow.'  
+   **Answer:** 'Would you like to learn it? We can go at your pace.' and 'Would he like to join in? Let us ask him.'. *Why:* Kind talk asks and gives time, and does not decide from age alone.
+8. (order) A neighbour of any age falls in your lane. Put these in the best order.  
+   **Answer:** ['Stay calm and do not try to lift them', 'Call a grown-up at once', 'If it is an emergency, call 112']. *Why:* The card says to call a grown-up at once, not to lift the person, and to call 112 in an emergency.
+9. (odd) Odd one out: a clear floor, a night light, a bathroom seat, doing for them what they can do themselves.  
+   **Answer:** Doing things for them that they can still do, because it takes away their choice. The others make a home safer.. *Why:* Good care helps with what a person cannot do and leaves them in charge of what they can do.
+10. (perspective) What does good care for an older person mean?  
+   **Answer:** Answers vary. A strong answer says to ask the elder, because the best care follows what each person wants.. *Why:* Both views are real. Neither replaces asking the person.
+11. (mcq) The date 288 BCE for the Sri Maha Bodhi comes from old chronicles, untested by science. How should we say it?  
+   Options: As a tested fact / As what the old chronicles record, not yet tested by science / As a lie / As proved by her rings  
+   **Answer:** As what the old chronicles record, not yet tested by science. *Why:* A date from old records is worth stating with its source. It stays unverified until a test supports it.
+12. (mcq) A whale has a thousand times more cells than a person, but no more cell trouble. What clue comes from elephants?  
+   Options: About twenty copies of a gene that tells damaged cells to die / They have no DNA / They live only a year / They eat no food  
+   **Answer:** About twenty copies of a gene that tells damaged cells to die. *Why:* The gene is called TP53. People have two copies and African elephants about twenty. The full answer is not known.
+13. (count) A person has two copies of the TP53 gene. An African elephant has about twenty. How many times more?  
+   **Answer:** 10. *Why:* 20 ÷ 2 = 10. More copies may let elephants remove damaged cells more strongly.
+14. (draw) Draw a plan of a street corner made safe and welcoming for every older person. Mark five things that help.  
+   **Answer:** A street corner with a level path, a bench in the shade, a handrail, a light and a ramp, each labelled and ticked.. *Why:* Good design supports people of every age to stay independent.
+15. (write) Pills and creams are sold as anti-ageing. Why would a scientist not advise a family to buy them?  
+   **Answer:** The studies were on animals or adults, and the results were mixed. Two monkey studies disagreed. Most such products have no good evidence.. *Why:* Scientists wait for careful evidence. Children are growing and need full meals.
 
 ## Videos
 - **Why do our bodies age?** (Monica Menesini | TED-Ed, 5 min) id `GASaqPv0t0g`: To see why cells slowly lose their power to repair themselves as the years pass. *Check:* 
@@ -674,45 +682,42 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 - **What happens when your DNA is damaged?** (Monica Menesini | TED-Ed, 5 min) id `vP8-5Bhd2ag`: To see how a cell repairs damage to its DNA, and why that repair matters. *Check:* 
 
 ## Quiz
-1. (mcq) A mouse is old at two years and a tortoise is young at fifty. What does this show about 'old'?  
-   Options: It means the same number of years for everyone / It depends on the kind of being / It only applies to people / It means being ill  
-   **Answer:** It depends on the kind of being. *Why:* A kind's lifespan sets what counts as old. Choosing the same number of years for everyone ignores that.
-2. (mcq) Which is the best fair test of whether seed age changes sprouting?  
-   Options: Sprout one old seed in sun and one fresh seed in the dark / Look at the seeds and guess / Sprout 20 old and 20 fresh seeds the same way and compare / Ask someone who has a garden  
-   **Answer:** Sprout 20 old and 20 fresh seeds the same way and compare. *Why:* A fair test changes one thing, the age, and keeps the cloth, the water and the place the same, with enough seeds to avoid a fluke.
-3. (mcq) Cells are damaged every day, yet bodies last for decades. Which explains this best?  
-   Options: The damage is too small to count / Repair mends nearly all the damage / Cells cannot be damaged / Damage is always completely mended  
-   **Answer:** Repair mends nearly all the damage. *Why:* Repair mends nearly all of it, and the few missed hits slowly build up. Saying all is mended ignores the slow build-up.
-4. (mcq) Why can a cell that stops dividing be useful to a body?  
-   Options: It repairs other cells at once / It makes the body stronger / It cannot pass on a mistake or grow out of control / It is always harmless  
-   **Answer:** It cannot pass on a mistake or grow out of control. *Why:* A stopped cell cannot copy a fault. But many such cells left behind may upset those near them, so they are not always harmless.
-5. (mcq) Mice with weaker recycling inside their cells often age faster. What does this suggest?  
-   Options: Recycling causes all ageing / Recycling has nothing to do with ageing / Only nerve cells recycle / Cell recycling helps keep a body in good repair  
-   **Answer:** Cell recycling helps keep a body in good repair. *Why:* Weak recycling goes with faster ageing, which suggests that it helps repair. It is one part, not the whole story.
-6. (mcq) Most wild birds of one kind die in their first winter. Why is harm at age ten weeded out weakly?  
-   Options: Hardly any birds live to age ten to be tested / Old birds have many chicks / Harm at ten is always mended / Ten-year-old birds are stronger  
-   **Answer:** Hardly any birds live to age ten to be tested. *Why:* A trait that rarely gets tested is weakly weeded out. So harm that arrives late can stay.
-7. (mcq) A fish in a dangerous river puts more energy into young and less into repair. Why might this pay off?  
-   Options: Hunters make repair stronger / Few live long, so repair for old age would rarely be used / Young fish repair themselves / Repair costs nothing  
-   **Answer:** Few live long, so repair for old age would rarely be used. *Why:* Energy spent on repair for a long life is wasted if most do not live long. Energy spent on young is used at once.
-8. (mcq) A farmer says her tortoise is 300 years old, but no early records exist. How should a scientist treat this?  
-   Options: As an unproven estimate until records or tests support it / As a fact / As a lie / As proof that tortoises live 300 years  
-   **Answer:** As an unproven estimate until records or tests support it. *Why:* A verified age needs a record made at the time. A claim without records is an estimate to be checked.
-9. (mcq) Many small bats outlive dogs much larger than they. What does this show about the pattern that bigger animals live longer?  
-   Options: The pattern is always true / Dogs live longest / Bats never age / It is a rule of thumb with exceptions  
-   **Answer:** It is a rule of thumb with exceptions. *Why:* A rule of thumb is often true but has exceptions. Bats and birds break the pattern.
-10. (mcq) A teak slice has 40 rings and ring number 25 is very thin. What might the thin ring say?  
-   Options: The rains were poor in that year / That year had a lot of rain / The tree was ill / The tree was cut then  
-   **Answer:** The rains were poor in that year. *Why:* A thin ring follows poor rain. Other causes are possible, such as cold or damage, but rain is the usual first guess.
-11. (mcq) A person's speed at brand-new puzzles slows through middle age while her knowledge keeps growing. What does this show?  
-   Options: Knowledge fades first / Everything slows at once / Some things slow while others improve with age / Older people cannot learn  
-   **Answer:** Some things slow while others improve with age. *Why:* Studies find both patterns. Saying everything slows is a stereotype, and the evidence does not support it.
-12. (mcq) A shopkeeper says to a worker, 'You are too old for the new till,' without asking her. Why is this ageism?  
-   Options: It is based on a test of her skill / It is the law / It is a polite way to help / It judges ability by age alone, with no evidence about her  
-   **Answer:** It judges ability by age alone, with no evidence about her. *Why:* Ageism judges people by age and not by what they can do. A fair way is to ask her and give her time to learn.
-13. (mcq) A neighbour can still button her own coat but moves slowly. Which is the better help?  
-   Options: Wait, and offer help only if she asks / Tell her she is too slow / Do it for her at once / Hurry her along  
-   **Answer:** Wait, and offer help only if she asks. *Why:* Good care leaves her in charge of what she can do. Doing it for her takes away her choice.
+1. (mcq) The same scrape is on a child's elbow and an elder's elbow. What do biologists say is different?  
+   Options: The older scrape is a different kind / How quickly and how fully the body mends it / The older elbow has no cells / Only older skin gets scraped  
+   **Answer:** How quickly and how fully the body mends it. *Why:* Ageing is the body mending itself more slowly, so the same scrape takes longer to heal. Nothing else about the scrape has to change.
+2. (mcq) A mouse is 2 years old and a giant tortoise is 40. Which is nearer the end of her life?  
+   Options: The tortoise, because 40 is more than 2 / Both the same, since both are adults / Neither, because only people age / The mouse, because two years is already old for a mouse  
+   **Answer:** The mouse, because two years is already old for a mouse. *Why:* A kind's lifespan sets what counts as old. A mouse is old at about two years, and a giant tortoise can pass 150.
+3. (mcq) Sunlight on a cloudy day damages the DNA in a skin cell. What most likely happens next?  
+   Options: Repair proteins find the damaged spot and mend it within hours / The cell at once turns into a senescent cell / The whole body ages by a year / A new body is made  
+   **Answer:** Repair proteins find the damaged spot and mend it within hours. *Why:* Repair proteins move along DNA, find each damaged spot and mend it. Almost every hit is mended within hours.
+4. (mcq) Why can a cell who stops dividing for good be useful to a body?  
+   Options: She mends the cells near her / She makes the body grow faster / She cannot copy her damage into new cells / She turns back into a healthy young cell  
+   **Answer:** She cannot copy her damage into new cells. *Why:* A stopped cell cannot pass on mistakes. But many such cells left behind can upset the cells around them later.
+5. (mcq) Why does recycling matter most to nerve cells?  
+   Options: They divide more often than any other cell / They are rarely replaced, so what piles up inside stays for life / They contain no proteins / They live for only a few days  
+   **Answer:** They are rarely replaced, so what piles up inside stays for life. *Why:* Most nerve cells in the brain stay for life, so worn parts cannot be shared out by dividing. Recycling is how they stay tidy.
+6. (mcq) Most small fish in a river are eaten in their first year. Why is harm that shows at age eight rarely removed?  
+   Options: Almost no fish live to eight, so natural selection hardly tests it / Old fish always have many young / Harm at eight is always mended / Hunters prefer old fish  
+   **Answer:** Almost no fish live to eight, so natural selection hardly tests it. *Why:* Natural selection tests a feature by whether its owners live and have young. Where almost none reach eight, harm that shows then is hardly tested.
+7. (mcq) Kind X lives among many hunters. Kind Y lives on a safe island. By the trade-off idea, who gains most from repair?  
+   Options: Kind X, because hunters make repair pay off / Both the same / Neither, because repair costs nothing / Kind Y, because careful repair is more likely to be used  
+   **Answer:** Kind Y, because careful repair is more likely to be used. *Why:* Repair is wasted on a body that a hunter may soon take. It pays where a long life is likely. This idea is debated and has exceptions.
+8. (mcq) A giant tortoise came to a harbour in 1900, already fully grown. What is true of her age in 2026?  
+   Options: Exactly 126 years / Less than 126 years / More than 126 years, because she was already grown in 1900 / Nobody can say anything  
+   **Answer:** More than 126 years, because she was already grown in 1900. *Why:* She had lived at least her growing years before 1900, and 126 years have passed since. So she is more than 126. A fuller figure needs a record.
+9. (mcq) The elephant family led by an older matriarch tells friends from strangers better. What does this suggest?  
+   Options: A long life can gather knowledge that a whole group uses / Older elephants hear better / Younger elephants cannot hear / Strangers never call  
+   **Answer:** A long life can gather knowledge that a whole group uses. *Why:* Researchers found that families with older matriarchs bunched together only for real strangers. Knowledge built over years helps the group.
+10. (mcq) A teacher tells an older volunteer, 'You are too old to help paint,' without asking her. What makes this ageism?  
+   Options: It is polite, so it is fair / She asked to be told / The teacher tested her painting / It judges what she can do by her age alone  
+   **Answer:** It judges what she can do by her age alone. *Why:* Ageism treats a person as less able only because of age. Asking her what she would like to do is the fair way.
+11. (mcq) An older man in your lane cooks his own tea but walks slowly with a stick. Which help respects him?  
+   Options: Do everything for him before he asks / Ask what help he would like, and let him do the rest / Take his stick so he walks faster / Tell him to stay seated all day  
+   **Answer:** Ask what help he would like, and let him do the rest. *Why:* Good care helps with what a person cannot do and leaves them in charge of what they can do.
+12. (mcq) A teacher says, 'Ageing is not an illness.' Which fact supports her best?  
+   Options: Only people who are ill age / Ageing can be cured by a pill / Every body that lives long enough goes through it / Ageing happens only to people  
+   **Answer:** Every body that lives long enough goes through it. *Why:* Every body that lives long enough ages, and a person stays fully themselves all the way. Ageing is a slow change in mending, not a disease.
 
 ## Applications
 - Doctors who care for older people, called geriatricians, use what scientists learn about repair and damage to plan how to keep people strong, steady and independent.
@@ -725,7 +730,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 ## Spotted around us
 - Look at the cut end of a log, a plank or a wooden stool leg at a carpenter's shop. Notice rings and count them. Notice that some rings are wide and some are thin.
 - At a temple, a park or a street corner, look at a very old tree such as a banyan or peepal. Notice the thick trunk, the new green leaves at the tips and the old branches.
-- Look at a scab on your own knee or finger, with a grown-up's help if it hurts. Notice the dark scab on top and pink new skin under it. That is repair going on.
+- Look at a scab on your own knee or finger, with a grown-up's help if it hurts. Notice the dark scab on top and pink new skin under it. That is repair going on, and skin cells dividing to close the cut.
 - Find the oldest packet of seeds or dal in your kitchen and the freshest. Notice the date on each packet and think what the date tells you.
 - Watch an older neighbour at a task they do well, such as sorting rice, tying a knot or fixing a bicycle. Notice how few movements they use.
 - On a walk, count how many places have a handrail, a seat in the shade, a level path or a ramp. Notice who else uses them besides older people.
@@ -749,15 +754,15 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 - Why is reading tree rings like reading a diary? *Each year gets one page, and the wet years get the widest pages.*
 - How long is the calendar of an adult mayfly? *One page, and sometimes you tear it off the same day.*
 - A neighbour who is eighty was handed a new phone game. What happened next? *She won three rounds before the child had finished explaining the rules.*
-- Why would a naked mole-rat make a poor sundial? *She lives underground, where there is no sun to make a shadow.*
 - Why do visitors call one banyan tree a forest? *With so many trunks, one tree looks like a whole wood.*
 - Why does a teak tree never need a birthday cake? *Her rings already count the years.*
 - Why does a dry seed in a tin not need a watch? *She starts when the rain comes, not when the clock says so.*
 - A tortoise and a hare both cross a finish line. Which of them is older? *Usually the tortoise, by about a hundred and forty years.*
 - Why do elders make the best librarians? *They are full of stories, and nobody has to whisper to ask for one.*
+- Why did the island opossums in no hurry take their time growing old? *No hunters were chasing them, so there was no need to rush.*
 
 ## Connected maths
-- Find how many heartbeats each animal has in a lifetime. A mouse's heart beats close to 600 times a minute and lives about 2 years. An Asian elephant beats about 30 times a minute and lives about 60 years. A person beats about 70 times a minute and lives about 80 years. One year has 525,600 minutes. **The mouse has about 630 million beats, the elephant about 946 million and the person about 2.9 billion. The mouse and elephant are within one and a half times of each other, but the person has about three times as many.**. Mouse: 600 × 525,600 × 2 = 630,720,000. Elephant: 30 × 525,600 × 60 = 946,080,000. Person: 70 × 525,600 × 80 = 2,943,360,000. The mouse and the elephant land close together even though their lives differ by 30 times. That is the rate of living idea. The person is a big exception. (queues `math.number-sense.place-value.L5`)
+- About 60 billion of your 30 trillion cells, which is 6,000 crore, die and are replaced in one day. How many days would it take to replace all 30 trillion cells at that rate? Why is the real answer different? **500 days. In real bodies some cells are replaced in days and some are kept for life, so the answer is different for each part of the body.**. 30 trillion is 30,000 billion, and 30,000 ÷ 60 = 500. The gut lining is renewed in a few days. Most nerve cells in the brain are never replaced. So one number cannot describe the whole body. (queues `math.number-sense.place-value.L5`)
 
 ## Song
 This Body Is a Universe (sci.body.L5): Topic-level song
@@ -773,11 +778,12 @@ This Body Is a Universe (sci.body.L5): Topic-level song
 
 ## Warm-up
 - What is the part of a tree trunk that is still alive? → A thin layer just under the bark.
-- What does a thin growth ring tell you about the year it grew? → Rain or growing conditions were poor that year.
-- True or false: Elephants and people are both animals. → True. People are animals too.
+- True or false: elephants and people are both animals. → True. People are animals too.
 - What is a cell? → The smallest living part of a body.
 - A seed waits in a packet for a year. Is she alive? → Yes. She is alive and waiting.
-- What does 'ageing' mean in biology? → A slow loss, over many years, of the body's power to repair itself.
+- What does 'ageing' mean in biology? → The body mending itself more slowly as the years pass.
+- What is DNA? → The long, thin molecule inside a cell that holds her instructions.
+- What does a repair protein do? → She finds a damaged spot on DNA and mends it.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

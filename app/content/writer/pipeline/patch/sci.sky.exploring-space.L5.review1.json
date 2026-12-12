@@ -1,0 +1,93 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Nobody can put a planet on a weighing scale. A moon does the job. Mass is the amount of matter in a thing. A planet with more mass pulls harder. A moon at a given distance must then move faster to stay in orbit. Compare two moons. Our Moon is 3.84 lakh kilometres from the Earth and takes 27.3 days for a lap. Io is 4.22 lakh kilometres from Jupiter, nearly the same distance. But Io finishes a lap in only 1.77 days. Io is going about 17 times as fast. So Jupiter must pull far harder than the Earth. Isaac Newton's law of gravity turns this into a sum. The sum gives Jupiter about 318 times the mass of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "In 1981 the satellite APPLE was carried through the countryside on a bullock cart, in a photograph that is now famous."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Satellites are put at different heights for different jobs. Height changes everything, because the Earth's pull grows weaker as you go up. A low satellite must move very fast to stay in orbit. The space station, about 400 kilometres up, goes round in about 92 minutes. People on board see about 16 sunrises a day. Low satellites are close, so their cameras see sharp detail. A satellite about 20,000 kilometres up moves more slowly and takes about 12 hours for a lap. Satellites of the GPS kind, which help phones find their position, fly there. At about 36,000 kilometres, one lap takes a whole day. And the Moon, 3.84 lakh kilometres up, takes about 27 days. The higher the satellite, the wider its view and the slower its lap."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A phone can show where you are to within a few metres. It does this by listening. About 20,000 kilometres up, navigation satellites circle the Earth. Each one carries a very exact clock. It keeps sending a radio message that gives its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system is called NavIC. The GPS satellites fly about 20,000 kilometres up. Most NavIC satellites fly higher, near the high ring, so that they stay over India and the sea round it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "The lesson on relativity takes this idea further."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.3",
+   "value": "Sample return: the Apollo astronauts brought back 382 kilograms of Moon rock. Robot spacecraft have brought back grains of three asteroids, which are rocky bodies that orbit the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The deepest hole ever drilled goes down about 12 kilometres. The centre of the Earth is about 6,400 kilometres down. So how do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Instruments called seismometers, all over the world, record the waves as they arrive. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham saw that waves reaching the far side of the Earth came late, so the Earth must have a core. The side-to-side waves did not come through it at all. Scientists later read this as a sign that the outer part of the core is liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there at all. She showed that inside the liquid there is a solid ball. This ball is the inner core."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "He saw that some waves arrive late on the far side, and said the Earth has a distinct core."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the Earth has a core. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down, and the side-to-side waves that cannot cross it showed that its outer part is liquid. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "A signal goes up and down, about 72,000 kilometres, which takes about a quarter of a second. So a reply comes back about half a second after you stop speaking."
+  },
+  {
+   "op": "set",
+   "path": "story.title",
+   "value": "What the Sea Showed First"
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "'A storm's. Far away. A storm shoves the sea, and the push runs out in every direction as long, slow waves. Those waves run faster than the storm itself, so the sea shows us first.' She did not take her eyes off the water. 'Tell the others to bring the boats in.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "Menaka looked from one to the other. 'The sea's news came by waves. The satellite's news came by light, and the weather office's by radio. Which came first?'"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Satellites that measure the Earth's pull found a hollow in gravity in the Indian Ocean, where there is a little less mass deep underground. What causes it is still being studied. The sea surface follows the pull, so water is drawn into a shallow dip there."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "NISAR launch on 30 July 2025 into a Sun-synchronous orbit is from official pages; the 12-day repeat is reported by news sources only.",
+    "Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4: numbers match standard editions; the exact wording needs a reader of the text.",
+    "Voyager 1's distance and signal delay change every day (one light-day, about 25.9 billion kilometres, on 18 November 2026 CE); the counts of moons of Jupiter and Saturn also keep growing ('more than' is kept). Re-check once a year.",
+    "Home trials still needed: the Sealed Jar Survey results with real tubs; the whirled-moon times (computed about 9, 6.3 and 4.5 seconds for 10 laps).",
+    "Aryabhata's lines on the Moon and planets shining by sunlight and on the turning Earth (Aryabhatiya, Gola section) are paraphrased; Kusumapura as Patna is the usual reading.",
+    "Aryabhata built in sheds at Peenya near Bengaluru; Thumba 1963 and the bicycle; M. Vanitha's and Ritu Karidhal's roles on Chandrayaan-2; Lehmann's oatmeal boxes (widely reported, from memory); the rover-team remark is given without a name on purpose.",
+    "The falling bottle example (water stops running from the hole while the bottle falls) should be tried outdoors over a bucket before it is shown."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Not tried at home. The Sealed Jar Survey is done at a table with sealed tubs, uses no flame, no mains electricity and no looking at the Sun, and a grown-up prepares the jars out of sight. Use plastic or steel containers, never glass, and items too big to swallow for homes with a child under 5. The whirled moon test depends on a steady string and a soft bag, and a parent should say 'usually': by program, 100, 200 and 400 gram pulls on a 50 gram bag at 40 centimetres give about 9, 6.3 and 4.5 seconds for 10 laps. The three-circles map was checked by program: the satellites at (8,18), (0,0) and (20,6) with distances 12, 10 and 12 fix the spot (8,6). The rover map was solved by program: the shortest message has 9 commands. Videos are still to be found. Fact check 12 Dec 2026: Phailin deaths softened to 'fewer than 100', the Earth-Moon and map checks stood, two lines about microbes and about unfinished rules were reworded, the whirled-moon safety line was lengthened, and quiz 1 no longer rests on the 2024 PT5 fact. Second fact check (12 Dec 2026): 40 confirmed, 3 corrected, 0 softened, 4 left. Corrected: Voyager 1 is now about one light-day (about 26 billion kilometres, about 24 hours for a signal) away. Review by Sonnet (12 Dec 2026): Io is about 17 times as fast as the Moon, not 15; the APPLE bullock-cart reason was removed; GPS and NavIC heights are now told apart; Oldham's 1906 finding is now worded as the discovery of a core (the liquid outer core came from later work); asteroid sample returns are three; a pointer to a lesson that does not exist was replaced; the phone-call delay line was fixed; sea 'tells' and 'said' became 'shows'. The rover map (shortest message 9 commands), the three-circles map, the whirled-moon times, all journey times and every answer key were recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the 19 cards became 27 single-idea cards. New cards: why a satellite stays up, why astronauts float, polar orbits, the clock effect of relativity as its own card, reading light (Chandrayaan-1 and water on the Moon), telescopes above the air (AstroSat), quakes on the Moon and Mars as its own card, and the argument about people or robots. The routine parts still point at the old card order and wording and must be aligned."
+  }
+ ]
+}

@@ -25,8 +25,8 @@
 - **Synthetic biology**: Designing and building new living things, or rebuilding old ones, as an engineer designs a machine. *e.g.* Printing a genome from chemicals is synthetic biology.
 - **Living factory**: A tank of bacteria or yeast carrying an added gene, so that they make something useful. *e.g.* Yeast in a tank make human insulin.
 - **Fermenter**: A large tank in which yeast or bacteria are grown to make something useful. *e.g.* A fermenter can hold thousands of litres of yeast and sugar.
-- **Cassette**: One short printed piece of DNA, made so that each end matches the end of the next piece. *e.g.* The 2010 team ordered 1,078 cassettes of 1,080 letters each.
-- **Overlap**: The part of two pieces that is the same, so that they can be lined up and joined in the right order. *e.g.* Each cassette shared 80 letters with the next one.
+- **Cassette**: One short printed piece of DNA, made so that each end matches the end of the next piece. *e.g.* The 2010 team ordered about a thousand cassettes.
+- **Overlap**: The part of two pieces that is the same, so that they can be lined up and joined in the right order. *e.g.* Each cassette shared a short stretch of letters with the next one.
 - **Minimal cell**: A cell with as few genes as the builders could leave and still have the cell live and divide. *e.g.* The stripped-down cell made in 2016 has 473 genes.
 - **Quasi-essential gene**: A gene a cell can live without for a short time but needs in order to grow well. *e.g.* The first designs for the minimal cell left out quasi-essential genes, so the cells did not grow.
 - **Watermark**: A message written into a built genome on purpose, so that the builders can show the DNA is theirs. *e.g.* The 2010 genome carried four watermarks with names, a web address and quotations.
@@ -77,7 +77,7 @@ Bakers' yeast, the yeast used in bread, keeps their DNA in sixteen long pieces. 
 ### Job three, making a whole genome from chemicals · *defined*
 **Definition:** A whole genome is made by printing short pieces of DNA and joining them in rounds, from short to medium to long.
 
-A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So in 2010 a team in the United States ordered 1,078 short pieces from a company, each about 1,080 letters long. Builders call each short printed piece a cassette. The ends of neighbouring pieces were made the same, 80 letters long, so that the right pieces could be lined up in order. That shared part is called an overlap. Yeast cells then joined the pieces, ten at a time, in three rounds. At the end there was one loop of about 1,080,000 letters: a whole bacterial genome made from chemicals.
+A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So in 2010 a team in the United States ordered about a thousand short pieces from a company. Builders call each short printed piece a cassette. The ends of neighbouring pieces were made the same, so that the right pieces could be lined up in order. That shared part is called an overlap. The pieces were then joined, in rounds, into longer and longer pieces. At the end there was one loop of about 1,080,000 letters: a whole bacterial genome made from chemicals.
 - e.g. Matching overlaps work like a tailor matching the pattern on two pieces of cloth before stitching.
 - e.g. The company read every short piece letter by letter before sending the pieces.
 ### The first printed genome grew nothing, and why · *defined*
@@ -116,7 +116,7 @@ The same group then asked how few genes a cell can live with. The bacterium of 2
 ### Why the first designs of the small cell failed · *defined*
 **Definition:** A quasi-essential gene is one a cell can live without for a short time, but needs in order to grow well.
 
-Before that living small cell, two teams each wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. Neither design lived. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists.
+Before that living small cell, the team wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. The first designs did not live. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists.
 - e.g. Some genes back each other up, so either one may go, but not both.
 - e.g. Think of an aircraft with two engines. She flies on one engine and crashes with none.
 ### A malaria medicine brewed in tanks, and why the tanks stood idle · *debated*
@@ -129,7 +129,7 @@ Malaria is carried by mosquitoes and makes millions of people ill. One of the be
 ### Living sensors, fuels, and laboratories in India · *idea*
 **Definition:** A biosensor is a living being, or a part of one, designed to give a signal when they meet a chosen chemical.
 
-Living factories make more than medicine. Yeast already turn sugarcane juice and grain into ethanol, and India mixes this fuel into petrol. A fuel made from living beings, or from what they make, is called a biofuel. Researchers have also designed bacteria who change colour near a chemical such as arsenic in water. Such a colour-changing bacterium is called a biosensor. In India, ICGEB in New Delhi runs the first publicly funded biofoundry, where researchers design yeast and bacteria. CSIR-CFTRI in Mysuru works on useful substances made by engineered yeast. At IISER Pune, Amrita Hazra studies how RNA can be designed to switch cell jobs.
+Living factories make more than medicine. Yeast already turn sugarcane juice and grain into ethanol, and India mixes this fuel into petrol. A fuel made from living beings, or from what they make, is called a biofuel. Researchers have also designed bacteria who change colour near a chemical such as arsenic in water. Such a colour-changing bacterium is called a biosensor. In India, ICGEB in New Delhi runs the first publicly funded biofoundry, where researchers design yeast and bacteria. CSIR-CFTRI in Mysuru works on useful substances made by engineered yeast. At IISER Pune, Amrita Hazra studies the enzymes that microbes use to make chemicals.
 - e.g. Government plans, such as the BioE3 policy, now pay for biofoundries in India.
 - e.g. A colour-changing bacterium in a bottle in a laboratory is very different from one put into a village well, which would need approval.
 ### DNA as a library: a book written in letters · *defined*
@@ -155,7 +155,7 @@ Many of the molecules in living beings come in two mirror forms, like a left han
 - e.g. Single mirror-form molecules are already made in tiny amounts in laboratories.
 - e.g. The warning asks for wide discussion now, though the authors think the work is at least a decade away.
 - **The 2024 group of scientists, including synthetic biologists:** Mirror bacteria could be a danger with no known cure, so the world should agree not to build them before anyone is able to.
-- **Some other researchers, such as Andrew Ellington of the University of Texas:** The danger is overstated. Mirror bacteria would be poor at competing with ordinary ones. A warning given so far ahead could stop useful research.
+- **Some other researchers:** The danger is overstated. Mirror bacteria would be poor at competing with ordinary ones. A warning given so far ahead could stop useful research.
 ### Who owns, who gains, who decides · *debated*
 A patent is a legal right. It lets an inventor stop others from making an invention for some years, usually about twenty. In 1980 the United States Supreme Court allowed a patent on a bacterium changed by Ananda Chakrabarty, a scientist born in India. Since then made microbes have been patented. Supporters say patents pay for costly work. Others say living beings and their genes should not be owned, and that patents keep prices high. The Berkeley team gave their rights away free. In India, rules made in 1989 cover genetically engineered living beings. Each institute has a biosafety committee. The Department of Biotechnology oversees research. A committee called GEAC must approve any release into the environment.
 - e.g. A made microbe in a sealed tank is governed by different rules from one released into a lake or a field.
@@ -182,7 +182,7 @@ The printed genome of 2010 carried four hidden messages, written in DNA letters.
 - A microbe can be made to die without a chemical that only people can supply. *How we know:* In 2015 two teams watched very large numbers of changed bacteria for one to three weeks, and found none alive without the laboratory chemical.
 
 ## How we found out
-**Clyde Hutchison, Craig Venter, John Glass, Daniel Gibson, Elizabeth Strychalski of NIST, and their team in the United States, the 1990s to 2016.** In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? Two teams each wrote a design on paper, from what biology knew, and built it. Neither cell lived. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job. Venter later said the work showed how little is known, rather than how much.  
+**Clyde Hutchison, Craig Venter, John Glass, Daniel Gibson, Elizabeth Strychalski of NIST, and their team in the United States, the 1990s to 2016.** In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? The group wrote designs on paper, from what biology knew, and built them. The first cells did not live. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job.  
 *What people believed before:* The genes a cell truly needs could be worked out on paper, from what biologists already understood.
 
 ## Challenging perspectives
@@ -191,7 +191,7 @@ The printed genome of 2010 carried four hidden messages, written in DNA letters.
   Against: Venter himself said they had not created life from scratch, because they used a living cell to start the genome. Baltimore said the team had copied life closely, not created it.
 - **Nobody should ever build mirror bacteria.** (A large group of scientists in the journal Science, 2024; *debated*)  
   For: The defences of living beings grip molecules by shape. A mirror microbe might spread with nothing able to stop them.  
-  Against: Other researchers, such as Andrew Ellington, say the danger is overstated. They say mirror bacteria would compete poorly. They also say a warning this far ahead could stop useful research.
+  Against: Some other researchers say the danger is overstated. They say mirror bacteria would compete poorly. They also say a warning this far ahead could stop useful research.
 - **Printing a whole genome is the best way to learn how cells work.** (Debated among geneticists; *debated*)  
   For: Building a genome forces builders to find every part a cell needs, as the failed paper designs showed.  
   Against: Some geneticists say that changing living genomes in many places teaches as much and costs far less.
@@ -252,7 +252,7 @@ She slid two paper strips together on the bench until their printed letters line
 
 'Then you join them?'
 
-'Yeast cells join them for us. Ten little pieces make a medium piece. Ten medium ones make a big piece.'
+'Then they are joined in rounds. Little pieces make medium pieces, and medium pieces make big ones.'
 
 Keerthana thought about this. 'What if one letter is wrong?'
 
@@ -262,7 +262,7 @@ She told the story while they walked to the cold room. The cold room smelled of 
 
 A group had printed a whole bacterial genome, more than a million letters. They had put the printed loop inside a living cell of a close relative.
 
-'And it lived?'
+'And did the cell live?'
 
 'Not the first time. The dishes stayed empty. So they built mixed loops, half printed and half natural, and tested them piece by piece.'
 
@@ -301,7 +301,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 ## Games
 ### g1 · Moved, Rewritten or Built? A sorting card game (20 min)
 - **rules:** Shuffle the cards and place them face down.; On your turn, read a card aloud and place it under one of the three labels.; Give one reason for your choice.; Turn the card over. A match scores 2 points. A good reason scores 1 point even when your guess was wrong.; Four cards belong under none of the labels. Spotting one of those scores 3 points.; After all 16 cards, say which card surprised you most.
-- **Printable cards: 16 two-sided cards: the piece of work on the front, the kind on the back:** Bacteria given the human gene for insulin, in 1978. (back: Moved a gene. Synthetic copies of the human insulin genes went into a bacterium that was otherwise unchanged.); The bacterial genome printed from chemicals in 2010. (back: Printed a genome. All 1,080,000 letters were made in a machine.); The cell with 473 genes, published in 2016. (back: Printed a genome. The small genome was built from chemicals after genes were knocked out.); All sixteen chromosomes of bakers' yeast, redesigned and rebuilt. (back: Rewrote a genome. The yeast still behave as yeast, with much of their DNA replaced.); Escherichia coli changed to need a laboratory amino acid. (back: Rewrote a genome. Some essential genes of a living bacterium were changed.); Yeast given plant genes so they make a malaria medicine. (back: Moved genes. Genes from sweet wormwood and other sources were put into yeast.); A glowing jellyfish gene put into a mouse. (back: Moved a gene. One gene for a glowing protein was added.); The new seventeenth yeast chromosome that no yeast ever had. (back: Printed, in part. A whole new chromosome was designed from scratch and built, though not a whole genome.); A cow bred for more milk over many years, with no gene put in on purpose. (back: None of the three. This is ordinary breeding, not synthetic biology.); Bt cotton, which carries a bacterial gene against caterpillars. (back: Moved a gene. One bacterial gene went into a cotton plant.); A hidden message written in DNA letters inside a built genome. (back: Printed a genome. The watermark was written into the genome as it was designed.); Mirror bacteria, which scientists asked the world not to build. (back: None of the three yet. Nobody has built them, and many argue nobody should.); Taking a gene out of a mouse to see what happens. (back: None of the three. Removing a gene is editing, not building.); Printing a short piece of DNA to order from a company. (back: Printed a genome, in part. Short printed pieces are the material for a whole genome.); Swapping one printed piece for a natural one to find a fault. (back: Printed a genome, in part. This is how the 2010 team hunted the missing letter.); Sourdough kept alive by feeding it flour for years. (back: None of the three. The wild yeast and bacteria were never changed.)
+- **Printable cards: 16 two-sided cards: the piece of work on the front, the kind on the back:** Bacteria given the human gene for insulin, in 1978. (back: Moved a gene. Synthetic copies of the human insulin genes went into a bacterium that was otherwise unchanged.); The bacterial genome printed from chemicals in 2010. (back: Printed a genome. All 1,080,000 letters were made in a machine.); The cell with 473 genes, published in 2016. (back: Printed a genome. The small genome was built from chemicals after genes were knocked out.); All sixteen chromosomes of bakers' yeast, redesigned and rebuilt. (back: Rewrote a genome. The yeast still behave as yeast, with much of their DNA replaced.); A common laboratory bacterium changed to need a laboratory amino acid. (back: Rewrote a genome. Some essential genes of a living bacterium were changed.); Yeast given plant genes so they make a malaria medicine. (back: Moved genes. Genes from sweet wormwood and other sources were put into yeast.); A glowing jellyfish gene put into a mouse. (back: Moved a gene. One gene for a glowing protein was added.); The new seventeenth yeast chromosome that no yeast ever had. (back: Printed, in part. A whole new chromosome was designed from scratch and built, though not a whole genome.); A cow bred for more milk over many years, with no gene put in on purpose. (back: None of the three. This is ordinary breeding, not synthetic biology.); Bt cotton, which carries a bacterial gene against caterpillars. (back: Moved a gene. One bacterial gene went into a cotton plant.); A hidden message written in DNA letters inside a built genome. (back: Printed a genome. The watermark was written into the genome as it was designed.); Mirror bacteria, which scientists asked the world not to build. (back: None of the three yet. Nobody has built them, and many argue nobody should.); Taking a gene out of a mouse to see what happens. (back: None of the three. Removing a gene is editing, not building.); Printing a short piece of DNA to order from a company. (back: Printed a genome, in part. Short printed pieces are the material for a whole genome.); Swapping one printed piece for a natural one to find a fault. (back: Printed a genome, in part. This is how the 2010 team hunted the missing letter.); Sourdough kept alive by feeding the mix flour for years. (back: None of the three. The wild yeast and bacteria were never changed.)
 - **s1 (3 min)**  
   *Parent does:* Lay out the three labels. Do one card together as an example.  
   *Parent says:* Many news reports use the words building life for all three kinds.  
@@ -403,34 +403,34 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
   - Ask: Can both methods run at once? (good: Yes. Some people argue the tanks should run steadily at a small size, as a backup.)
 
 ## Projects
-### p1 · An Afternoon of Yeast: what a living thing cannot do without (105 min)
-- **safety:** Nobody drinks or tastes the jars. Use only dry baking yeast and tap water that is just warm to the hand, never hot. Do not put lids on the jars, because the gas needs to escape. Keep the jars out of reach of small children and pets. When you finish, pour everything down the sink the same day, rinse the jars and wash your hands. Do not keep the jars for another day.
-- **record:** A table with a row for each time (20, 40, 60, 80 and 100 minutes) and a column for each jar. Write the height of the froth in millimetres, measured from the water line. Then a graph with the time along the bottom and one line for each jar. At the end, write one line about what happened when the starved jar was fed.
-- **p1s1 (25 min)**  
-  *Parent does:* 1. Put a teaspoon of yeast and a teaspoon of sugar in jar one. 2. Fill it halfway with water from the tap, just warm to your hand. 3. Jar two gets yeast and warm water, no sugar. 4. Jar three gets sugar and warm water, no yeast. 5. Jar four gets yeast and sugar, with cold water from the fridge. 6. Stir each one, mark the water line, and wait twenty minutes. 7. Measure the froth above the line on each jar.  
-  *Parent says:* Each jar is missing one thing. That is the only difference between them, which is what makes this a fair test.  
-  *Child mode:* Set up four jars. Mark the water line on each. Wait twenty minutes. Measure the froth.
-  - Ask: Which jar do you think will froth most, and why? (good: Jar one, because it has everything.; Jar one, since the others each lack something the yeast needs.)
-  - Ask: Why keep jar three with no yeast at all? (good: To show that sugar and water alone do nothing.; It tells you the froth comes from something alive.)
-  - Note: Dry yeast from a baking shelf works best. Keep the jars somewhere out of the sun, open, and out of reach of small children. If nothing froths at all, the yeast may be old: try a fresh packet.
-- **p1s2 (20 min)**  
-  *Parent does:* 1. Measure the froth on all four jars with the ruler. 2. Write the four numbers in the table. 3. Smell jar one and jar two, and write what each smells like.  
-  *Parent says:* Measure from the water line each time. Same ruler, same place, same time of day.  
-  *Child mode:* Measure the froth in all four jars. Write the numbers. What does each one smell like?
-- **p1s3 (20 min)**  
-  *Parent does:* 1. Measure all four jars first and write the numbers. 2. Now stir a teaspoon of sugar into jar two, the one that never had any. 3. Watch it for ten minutes. 4. Write down how long it took before anything happened.  
-  *Parent says:* Jar two has been alive but hungry for an hour. We give it sugar now and see whether the yeast froth again.  
-  *Child mode:* Measure first. Then feed jar two a spoon of sugar. Watch ten minutes. What happens?
-  - Ask: Jar two was still and quiet. Was the yeast dead or waiting? (good: Waiting, if the yeast froth again after the sugar.; The feeding is what tells you which it was.)
-- **p1s4 (20 min)**  
-  *Parent does:* 1. Measure all four jars. 2. Write the numbers. 3. Compare jar two with jar one, which has had sugar all along.  
-  *Parent says:* Jar two may be catching up. Measure how far behind it still is.  
-  *Child mode:* Measure all four. Is jar two catching up with jar one?
-- **p1s5 (20 min)**  
-  *Parent does:* 1. Measure all four one last time. 2. Draw a graph with the time along the bottom and the froth up the side, with a line for each jar. 3. Mark the feeding time on jar two's line. 4. Write three lines. Which thing could the yeast not do without? Which one only slowed the yeast down? What would a team building life from parts still have to supply? 5. Pour everything down the sink, rinse the jars and wash your hands.  
-  *Parent says:* Four lines on one grid. Then say which missing thing stopped the yeast and which only slowed the yeast down.  
-  *Child mode:* Draw your four lines on one graph. Which missing thing stopped the yeast? Which one only slowed the yeast down?
-  - Ask: The smallest bacterium ever built still needs food, a suitable temperature and water. Why can a part list never be the whole story? (good: Because a living thing needs the right surroundings too.; A list of parts says nothing about what it has to be given.)
+### p1 · The Headline Detective: what did they really make? (90 min, 5 days)
+- **safety:** Read the news with a grown-up, who chooses where to look. Do not search the web alone. If a story is frightening, put it aside and choose another.
+- **record:** A table with a row for each headline. Write the date, the headline, what they made, what they started from, the kind, and your plainer headline. On day 5, add one short paragraph on the headline that promised the most.
+- **schedule:** day 1: Write the four kinds on a card: moved a gene, rewrote a genome, printed a genome, none of these. Rule the table. Sort the three sample headlines with a grown-up. (20 min); day 2: Find one real news story about genes, DNA, yeast, bacteria, medicines made in tanks or food made in a laboratory. Fill one row of the table. (15 min); day 3: Find a second story. Fill a row, and write what the builders started from. (15 min); day 4: Find a third story. Fill a row, and write a plainer headline for it. (15 min); day 5: Read all your rows. Pick the headline that promised the most, and write what was really done. (25 min)
+- **p1s1 (20 min)**  
+  *Parent does:* 1. Write the four kinds on a card, using a different colour for each. 2. Rule your table with six columns. 3. With a grown-up, read these three sample headlines. 'Scientists create life in a laboratory.' 'Yeast brewed to make malaria medicine.' 'Gene-changed cotton stops caterpillars.' 4. For each, write what they made, what they started from, and which kind it was.  
+  *Parent says:* A headline has to be short, so it often promises more than was done. The two questions show what was really done.  
+  *Child mode:* Make the card and the table. Fill three rows from the sample headlines.
+  - Ask: The first sample says 'create life'. What did the 2010 team start from? (good: A living cell, and a printed genome.; They did not start from nothing.)
+  - Note: Sit with your child when reading the news.
+- **p1s2 (15 min)**  
+  *Parent does:* 1. With a grown-up, find one real news story about genes, DNA, yeast or bacteria. A medicine made in tanks or food made in a laboratory will also do. 2. Copy its headline into a new row. 3. Write what they made and what they started from. 4. Colour the kind.  
+  *Parent says:* If the story does not say what they started from, write 'not said'. That is a finding too.  
+  *Child mode:* Find one story. Fill one row and colour the kind.
+- **p1s3 (15 min)**  
+  *Parent does:* 1. Find a second story, on a different subject if you can. 2. Fill a new row. 3. Write in your own words what the builders started from. 4. Say whether any living cell or living being was already there.  
+  *Parent says:* Every case in the lesson began with something already alive. See whether your story is the same.  
+  *Child mode:* Find a second story. Fill a row. What was already alive?
+  - Ask: Did anyone in the story start from chemicals alone? (good: Probably not. Nobody has yet done that.; If the story says so, ask what the cell or the machine already had.)
+- **p1s4 (15 min)**  
+  *Parent does:* 1. Find a third story. 2. Fill a new row. 3. Write a plainer headline that says exactly what was done and what it started from. 4. Read your plainer headline to a grown-up and ask whether it is true.  
+  *Parent says:* A plainer headline is longer and less exciting. That is the price of being exact.  
+  *Child mode:* Find a third story. Write a plainer headline for it.
+- **p1s5 (25 min)**  
+  *Parent does:* 1. Read all your rows and count how many were in each kind. 2. Pick the headline that promised the most. 3. Write three lines: what it promised, what was really done, and what was already there. 4. Put your best plainer headline at the top of the page.  
+  *Parent says:* Now you can do what the lesson asked: ask what exactly was made, and what it started from.  
+  *Child mode:* Count the kinds. Pick the headline that promised the most. Write what was really done.
+  - Ask: Why might a headline writer prefer the exciting words? (good: Exciting words make people read.; Short headlines have no room for the careful details.)
 
 ## Challenges
 ### c1 · Design a Safety Catch: bacteria for a treatment tank (45 min)
@@ -465,8 +465,8 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 4. (mcq) Why do neighbouring printed pieces of DNA have the same letters at their ends?  
    Options: To make them heavier / To make the genome shorter / To keep them from mixing / So the right pieces can be lined up in order  
    **Answer:** So the right pieces can be lined up in order. *Why:* This shared part is called an overlap.
-5. (count) Each short printed piece was about 1,080 letters long. How many letters are in 10 of them?  
-   **Answer:** 10800. *Why:* 1,080 times 10 is 10,800.
+5. (count) A short printed piece of DNA has 1,000 letters. How many letters are in 10 such pieces?  
+   **Answer:** 10000. *Why:* 1,000 times 10 is 10,000.
 6. (write) The cell that received the printed DNA in 2010 was not empty. What did she already have?  
    **Answer:** She was a living cell, with her membrane, her proteins and the machinery that reads DNA.. *Why:* The printed instructions were read by machinery the cell already had.
 7. (truefalse) Nobody has yet made a living cell starting from chemicals alone.  
@@ -477,7 +477,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 9. (match) Match each word to its meaning.  
    **Answer:** Gene → a stretch of DNA with the instructions for one job; Genome → all the DNA of a living being; Chromosome → one long piece of DNA with many genes; Cassette → one short printed piece of DNA. *Why:* These words are used throughout the lesson.
 10. (order) Put the 2010 work in order.  
-   **Answer:** ['Short pieces are printed by a company', 'Yeast joins the pieces in three rounds', 'One loop of about 1,080,000 letters is made', 'The loop is started inside a living cell']. *Why:* The pieces came first, then the joined loop, then the living cell.
+   **Answer:** ['Short pieces are printed by a company', 'The pieces are joined, in rounds', 'One loop of about 1,080,000 letters is made', 'The loop is started inside a living cell']. *Why:* The pieces came first, then the joined loop, then the living cell.
 11. (sort) Sort each piece of work into the job it belongs to.  
    **Answer:** yeast given plant genes for a malaria medicine → Moving a gene; redesigning all sixteen yeast chromosomes → Rewriting a genome; the bacterial loop printed in 2010 → Making a genome from chemicals; bacteria given the human insulin gene → Moving a gene. *Why:* Three very different jobs go by one name.
 12. (write) Name two things that yeast or bacteria are used to make.  
@@ -546,11 +546,11 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 9. (count) The 2010 bacterium had 901 genes and the minimal cell has 473. How many fewer genes does the minimal cell have?  
    **Answer:** 428. *Why:* 901 minus 473 is 428.
 10. (draw) Draw two printed pieces of DNA with matching ends, and show how they line up.  
-   **Answer:** Two pieces with the same letters at the meeting ends, joined to make a longer piece.. *Why:* Matching overlaps let yeast join the pieces in the right order.
+   **Answer:** Two pieces with the same letters at the meeting ends, joined to make a longer piece.. *Why:* Matching overlaps let the pieces be joined in the right order.
 11. (write) Who should own a living thing that somebody built? Give one view and one reason.  
    **Answer:** Answers vary. A strong answer weighs paying for costly work against owning living beings and their genes.. *Why:* People disagree, and some teams give their rights away free.
 12. (match) Match each Indian place to its work.  
-   **Answer:** ICGEB in New Delhi → a publicly funded biofoundry; CSIR-CFTRI in Mysuru → useful substances from engineered yeast; IISER Pune → designing RNA to switch cell jobs; Biocon in Bengaluru → human insulin made with yeast. *Why:* Indian laboratories and companies take part in this work.
+   **Answer:** ICGEB in New Delhi → a publicly funded biofoundry; CSIR-CFTRI in Mysuru → useful substances from engineered yeast; IISER Pune → studying the enzymes microbes use to make chemicals; Biocon in Bengaluru → human insulin made with yeast. *Why:* Indian laboratories and companies take part in this work.
 13. (mcq) Which statement about the 2010 experiment is accurate?  
    Options: A cell was made from chemicals alone / A new animal was made / The genome was copied from a virus / A printed genome was started in a living bacterial cell  
    **Answer:** A printed genome was started in a living bacterial cell. *Why:* Nobody has yet started from chemicals alone.
@@ -572,10 +572,10 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 2. (mcq) Bacteria are given the human gene for insulin. Which of the three jobs called building life is this?  
    Options: Moving a gene / Rewriting a genome / Making a genome from chemicals / None of the three  
    **Answer:** Moving a gene. *Why:* A gene is moved into a living bacterium that is otherwise unchanged.
-3. (mcq) Why did the 2010 team order 1,078 short pieces of DNA, not one long piece?  
+3. (mcq) Why did the 2010 team order about a thousand short pieces of DNA, not one long piece?  
    Options: Short pieces are cheaper to post / Yeast cannot hold long DNA / Long DNA cannot be read / A machine joins DNA letters accurately only for a short stretch  
    **Answer:** A machine joins DNA letters accurately only for a short stretch. *Why:* Each short piece could be checked before the pieces were joined.
-4. (mcq) The ends of neighbouring printed pieces carried the same 80 letters. What was that for?  
+4. (mcq) The ends of neighbouring printed pieces carried the same letters. What was that for?  
    Options: To make the DNA longer / So that the right pieces could be lined up in order / To hide a watermark / To keep the pieces from sticking  
    **Answer:** So that the right pieces could be lined up in order. *Why:* The shared part is called an overlap.
 5. (mcq) In 2010 the printed loop of DNA was started inside what?  
@@ -641,7 +641,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 - Why is a dough with no water like a cell with no food? *Neither gets anywhere.*
 
 ## Connected maths
-- Suppose 1,078 printed pieces are joined ten at a time. How many joining jobs are needed in the first round, and how many pieces are in the last job? **108 jobs, with 8 pieces in the last one**. 1,078 divided by 10 is 107 with 8 left over. Those 8 still need one job, so 107 plus 1 is 108. This is close to the real count, roughly a hundred and ten. (queues `math.division.remainders-and-cycles.L5`)
+- Suppose a team has 1,075 short printed pieces and puts them in groups of 10. How many groups are needed, and how many pieces are in the last group? **108 groups, with 5 pieces in the last one**. 1,075 divided by 10 is 107 with 5 left over. Those 5 still need a group, so 107 plus 1 is 108. (queues `math.division.remainders-and-cycles.L5`)
 - The parent bacterium had 901 genes. The minimal cell has 473. What percentage of the genes were kept? **About 52.5 percent**. 473 out of 901 works out as 0.525. That is 52.5 percent, or just over half. (queues `math.fractions.percentages.L5`)
 - The factory could make nearly 60 tonnes of the medicine a year, which was about one third of what the world needed. How much did the world need in all? **180 tonnes a year**. If 60 tonnes is one third, the whole is 3 times 60, which is 180. (queues `math.fractions.ratio-and-proportion.L5`)
 - One letter was missing out of 1,080,000. Write that as a decimal fraction of the whole genome. **About 0.0000009**. 1 divided by 1,080,000 is roughly nine ten-millionths, which is 0.0000009. (queues `math.number-sense.small-numbers.L5`)
@@ -650,7 +650,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 What Should We Change? (sci.frontiers.L5): Topic-level song
 
 ## Links
-- [The first cell run by a printed genome (J. Craig Venter Institute)](https://www.jcvi.org/media-center/first-self-replicating-synthetic-bacterial-cell-constructed-j-craig-venter-institute) · reference: The builders' own account of the 1,078 pieces, the three rounds of joining and the missing letter.
+- [The first cell run by a printed genome (J. Craig Venter Institute)](https://www.jcvi.org/media-center/first-self-replicating-synthetic-bacterial-cell-constructed-j-craig-venter-institute) · reference: The builders' own account of how the genome was built and the missing letter.
 - [Bacteria that cannot live without a laboratory chemical (Harvard Medical School)](https://hms.harvard.edu/news/no-escape) · reference: How the designer diet method works, from the Harvard team's own news page.
 - [The last rewritten yeast chromosome (Macquarie University)](https://www.mq.edu.au/faculty-of-science-and-engineering/news/news-stories/final-piece-in-synthetic-yeast-puzzle-delivered) · reference: The end of the yeast rewriting project, for parents who want the newest part of the story.
 
@@ -661,14 +661,13 @@ What Should We Change? (sci.frontiers.L5): Topic-level song
 - [A pair of round-tipped scissors, about ₹80.](https://www.amazon.in/s?k=kids+scissors+round+tip) (stationery): For cutting the strips and cards. Used in e2, g1. 
 - [A set of coloured marker pens, about ₹150.](https://www.amazon.in/s?k=coloured+marker+pens) (stationery): For marking the three safety catches and the panel signs. Used in c1, a1, p1. 
 - [A rolling pin and board, about ₹250, if you do not have one.](https://www.amazon.in/s?k=chapati+rolling+pin+board) (household): For rolling the test doughs. Used in e1. 
-- [A packet of dry yeast, about ₹40, from the baking shelf of any big grocery shop.](https://www.amazon.in/s?k=active+dry+yeast+sachet) (material): For the four jars in An Afternoon of Yeast. Used in p1. 
 
 ## Warm-up
 - What does DNA do in a living thing? → It carries the instructions.
 - Where do you find yeast at home? → In bread, idli batter or a packet in the kitchen.
 - What is a gene? → A stretch of DNA with the instructions for one job.
 - Can you build something without knowing how it works? → Answers vary. A copied machine is one example.
-- What would stop an escaped microbe from spreading? → Answers vary. Needing something it cannot find outside is one way.
+- What would stop an escaped microbe from spreading? → Answers vary. Needing something the microbe cannot find outside is one way.
 - Who makes the insulin that people with diabetes use? → Bacteria or yeast carrying the human instructions for insulin.
 
 ## Plan

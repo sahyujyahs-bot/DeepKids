@@ -1,0 +1,22 @@
+{
+ "unit": "sci.chemistry.metals-and-colours.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards, up from 14: atoms, metals and compounds come first, then what colour is, then the neighbour idea; new cards on flame colours (reading only), iron-tannin ink, copper patina, rust and the Delhi pillar, alloys, Zawar zinc, Bidri, and the electrons behind magnetism). Nothing in the deep part asks for heat: copper sulphate, flame tests and all furnace work are described for reading only. Written in a Duet session and reviewed on 11 December 2026. Not yet tried at home. About 32 claims were looked at: the Indian metal items (Bidri, Aranmula, Zawar, Delhi pillar) and the 80 kelvin molecule magnet record were checked against web sources; the rest were checked against the unit's named sources and not all were reopened. The ink and dye recipes use cold brewed tea and vinegar iron water, so no step uses heat; they are untested. Review 12 Dec 2026: read every card in order, rechecked every key and number by hand and by program. Checked by web: the Bidri paste (soil from Bidar fort with ammonium chloride on a zinc alloy with about one part copper in sixteen), Aranmula (front-surface mirror, Vishwakarma workshops, one study with about a third tin, recipe kept secret), Zawar (zinc distillation from the 1100s CE, dates differ between sources). Removed the unsupported soil-tasting claim and the La Niece attribution, softened the Aranmula polishing and tin lines, the ruby chromium share, the cold-water haemocyanin line, and the single-molecule magnet record (now 'reported in 2018'). Fixed a one-hour versus fifteen-minute mismatch in the dye book, a story line that said alum for an un-mordanted cloth, a worksheet item that repeated a quiz item, and a stray 'it' for octopuses. Everything in the home studies stays unheated. Art key expl.7 sits on the right card."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trials still needed: ink in four cups (cold-brew tea, effect of lemon and alum), three copper dishes, five-day dye book.",
+    "Delhi iron pillar details (about 7 metres, about 6 tonnes, phosphorus layer) and Balasubramaniam's studies.",
+    "Aranmula alloy share of tin (one study, makers keep their recipe) and the name of the researcher; Susan La Niece's Bidri study (source not found online).",
+    "Kalamkari kasimi, Mohenjo-daro madder cloth, Nachiarkoil lamps, Swamimalai wax method: details from craft sources.",
+    "Yoga Sutra 1.41, Nagarjuna's date, the blue jackal tale and Galileo's Assayer: exact wording and place.",
+    "Ruby and emerald chromium to oxygen distances, ammonia deepening the blue (reference pages), whether a molecule magnet above 80 kelvin has been reported since 2018."
+   ]
+  }
+ ]
+}

@@ -90,13 +90,13 @@
   {
    "term": "Cassette",
    "meaning": "One short printed piece of DNA, made so that each end matches the end of the next piece.",
-   "example": "The 2010 team ordered 1,078 cassettes of 1,080 letters each.",
+   "example": "The 2010 team ordered about a thousand cassettes.",
    "art": "Several short paper strips laid in a row with matching ends."
   },
   {
    "term": "Overlap",
    "meaning": "The part of two pieces that is the same, so that they can be lined up and joined in the right order.",
-   "example": "Each cassette shared 80 letters with the next one.",
+   "example": "Each cassette shared a short stretch of letters with the next one.",
    "art": "Two paper strips sliding together where their printed letters match."
   },
   {
@@ -253,7 +253,7 @@
   {
    "concept": "Job three, making a whole genome from chemicals",
    "status": "defined",
-   "description": "A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So in 2010 a team in the United States ordered 1,078 short pieces from a company, each about 1,080 letters long. Builders call each short printed piece a cassette. The ends of neighbouring pieces were made the same, 80 letters long, so that the right pieces could be lined up in order. That shared part is called an overlap. Yeast cells then joined the pieces, ten at a time, in three rounds. At the end there was one loop of about 1,080,000 letters: a whole bacterial genome made from chemicals.",
+   "description": "A machine can join DNA letters one at a time, but only for a short stretch before mistakes creep in. So in 2010 a team in the United States ordered about a thousand short pieces from a company. Builders call each short printed piece a cassette. The ends of neighbouring pieces were made the same, so that the right pieces could be lined up in order. That shared part is called an overlap. The pieces were then joined, in rounds, into longer and longer pieces. At the end there was one loop of about 1,080,000 letters: a whole bacterial genome made from chemicals.",
    "examples": [
     "Matching overlaps work like a tailor matching the pattern on two pieces of cloth before stitching.",
     "The company read every short piece letter by letter before sending the pieces."
@@ -262,7 +262,7 @@
    "art": "A three-level diagram: many short strips joining into fewer medium strips, then into large ones, then into a closed loop.",
    "context": "This card explains the third job, and the idea of matching overlaps that you copy in the Ten Strips activity.",
    "definition": "A whole genome is made by printing short pieces of DNA and joining them in rounds, from short to medium to long.",
-   "one_view": "Nobody argues about this way of working. The pieces, the overlaps and the three rounds of joining are all written down in the published paper."
+   "one_view": "Nobody argues about this way of working. The idea of short pieces with matching ends, joined in rounds, is written down in the published paper."
   },
   {
    "concept": "The first printed genome grew nothing, and why",
@@ -367,7 +367,7 @@
   {
    "concept": "Why the first designs of the small cell failed",
    "status": "defined",
-   "description": "Before that living small cell, two teams each wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. Neither design lived. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists.",
+   "description": "Before that living small cell, the team wrote down on paper the genes they believed a cell must have. They used what biology books said and some early test results. The first designs did not live. Better tests then showed why. Some genes are not strictly needed for a cell to stay alive, but are needed for healthy growth. Researchers call them quasi-essential genes. The paper designs had left them out. After three more rounds of designing, building and testing, a living cell appeared. Thinking on paper had not been enough. The cells themselves showed which genes were missing from the designers' lists.",
    "examples": [
     "Some genes back each other up, so either one may go, but not both.",
     "Think of an aircraft with two engines. She flies on one engine and crashes with none."
@@ -403,7 +403,7 @@
   {
    "concept": "Living sensors, fuels, and laboratories in India",
    "status": "idea",
-   "description": "Living factories make more than medicine. Yeast already turn sugarcane juice and grain into ethanol, and India mixes this fuel into petrol. A fuel made from living beings, or from what they make, is called a biofuel. Researchers have also designed bacteria who change colour near a chemical such as arsenic in water. Such a colour-changing bacterium is called a biosensor. In India, ICGEB in New Delhi runs the first publicly funded biofoundry, where researchers design yeast and bacteria. CSIR-CFTRI in Mysuru works on useful substances made by engineered yeast. At IISER Pune, Amrita Hazra studies how RNA can be designed to switch cell jobs.",
+   "description": "Living factories make more than medicine. Yeast already turn sugarcane juice and grain into ethanol, and India mixes this fuel into petrol. A fuel made from living beings, or from what they make, is called a biofuel. Researchers have also designed bacteria who change colour near a chemical such as arsenic in water. Such a colour-changing bacterium is called a biosensor. In India, ICGEB in New Delhi runs the first publicly funded biofoundry, where researchers design yeast and bacteria. CSIR-CFTRI in Mysuru works on useful substances made by engineered yeast. At IISER Pune, Amrita Hazra studies the enzymes that microbes use to make chemicals.",
    "examples": [
     "Government plans, such as the BioE3 policy, now pay for biofoundries in India.",
     "A colour-changing bacterium in a bottle in a laboratory is very different from one put into a village well, which would need approval."
@@ -477,7 +477,7 @@
      "explanation": "Mirror bacteria could be a danger with no known cure, so the world should agree not to build them before anyone is able to."
     },
     {
-     "who": "Some other researchers, such as Andrew Ellington of the University of Texas",
+     "who": "Some other researchers",
      "explanation": "The danger is overstated. Mirror bacteria would be poor at competing with ordinary ones. A warning given so far ahead could stop useful research."
     }
    ],
@@ -572,7 +572,7 @@
    "claim": "Nobody should ever build mirror bacteria.",
    "who": "A large group of scientists in the journal Science, 2024",
    "for": "The defences of living beings grip molecules by shape. A mirror microbe might spread with nothing able to stop them.",
-   "against": "Other researchers, such as Andrew Ellington, say the danger is overstated. They say mirror bacteria would compete poorly. They also say a warning this far ahead could stop useful research.",
+   "against": "Some other researchers say the danger is overstated. They say mirror bacteria would compete poorly. They also say a warning this far ahead could stop useful research.",
    "status": "debated",
    "context": "This is an argument about a risk that cannot be measured yet, because the thing does not exist."
   },
@@ -644,12 +644,12 @@
    "'This is a gene,' said Vaishnavi. 'Nine hundred letters. The machine makes short pieces. The end of each piece matches the start of the next one.'",
    "She slid two paper strips together on the bench until their printed letters lined up.",
    "'Then you join them?'",
-   "'Yeast cells join them for us. Ten little pieces make a medium piece. Ten medium ones make a big piece.'",
+   "'Then they are joined in rounds. Little pieces make medium pieces, and medium pieces make big ones.'",
    "Keerthana thought about this. 'What if one letter is wrong?'",
    "Vaishnavi laughed, but not happily. 'Then nothing grows. And you hunt for three months. That happened to a famous team in America.'",
    "She told the story while they walked to the cold room. The cold room smelled of clean plastic and old paper.",
    "A group had printed a whole bacterial genome, more than a million letters. They had put the printed loop inside a living cell of a close relative.",
-   "'And it lived?'",
+   "'And did the cell live?'",
    "'Not the first time. The dishes stayed empty. So they built mixed loops, half printed and half natural, and tested them piece by piece.'",
    "'Like finding which bulb in the string is dead,' said Keerthana.",
    "'Exactly like that. Ten of their eleven big pieces worked. So the fault was in the eleventh. Then they read that piece letter by letter.'",
@@ -678,7 +678,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? Two teams each wrote a design on paper, from what biology knew, and built it. Neither cell lived. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job. Venter later said the work showed how little is known, rather than how much.",
+  "story": "In 1995 a team including Clyde Hutchison and Craig Venter read all the DNA letters of a very small bacterium. In 1999 Hutchison led work to find which of her genes could be spared. After the printed cell of 2010, with 901 genes, the group asked a plainer question. How few genes can a cell live with? The group wrote designs on paper, from what biology knew, and built them. The first cells did not live. Better tests then found genes that are not strictly needed for life, but are needed for healthy growth. That explained the failures. The team kept those genes and went through three more rounds of designing, building and testing. In 2016 they published a living cell with 473 genes. Of those, 149, about one in three, still have no known job.",
   "who": "Clyde Hutchison, Craig Venter, John Glass, Daniel Gibson, Elizabeth Strychalski of NIST, and their team in the United States",
   "when": "the 1990s to 2016",
   "wrong_idea": "The genes a cell truly needs could be worked out on paper, from what biologists already understood.",
@@ -876,7 +876,7 @@
        "The colour of the paper"
       ],
       "a": 1,
-      "why": "The repeated words are the overlap, just like the 80 shared letters in a DNA piece."
+      "why": "The repeated words are the overlap, just like the shared letters at the ends of printed DNA pieces."
      }
     },
     {
@@ -1137,7 +1137,7 @@
        "b": "Rewrote a genome. The yeast still behave as yeast, with much of their DNA replaced."
       },
       {
-       "f": "Escherichia coli changed to need a laboratory amino acid.",
+       "f": "A common laboratory bacterium changed to need a laboratory amino acid.",
        "b": "Rewrote a genome. Some essential genes of a living bacterium were changed."
       },
       {
@@ -1181,7 +1181,7 @@
        "b": "Printed a genome, in part. This is how the 2010 team hunted the missing letter."
       },
       {
-       "f": "Sourdough kept alive by feeding it flour for years.",
+       "f": "Sourdough kept alive by feeding the mix flour for years.",
        "b": "None of the three. The wild yeast and bacteria were never changed."
       }
      ]
@@ -1326,143 +1326,144 @@
  "projects": [
   {
    "id": "p1",
-   "title": "An Afternoon of Yeast: what a living thing cannot do without",
-   "days": 1,
-   "mins": 105,
-   "context": "A team in America cut a bacterium down to 473 genes and found that taking out more stopped the cell growing well. You cannot cut genes at home, but you can take away what a living being needs from outside and watch what happens. In this project you set up four jars of baker's yeast, each missing one thing, and measure the froth over about two hours. After an hour you give the starved jar its sugar back.",
+   "title": "The Headline Detective: what did they really make?",
+   "days": 5,
+   "mins": 90,
+   "context": "Many news reports say that scientists 'made life'. In this project you read news on five days and ask two questions each time: what exactly did they make, and what did they start from? You sort each story into the kinds from the lesson and write a plainer headline. This is a paper and reading project. Nothing is grown, mixed or tested at home.",
    "materials": [
     {
-     "item": "a packet of dry baking yeast",
-     "qty": 1,
-     "buy": "b-yeast"
-    },
-    {
-     "item": "sugar",
+     "item": "a newspaper, or a news page that a grown-up opens and reads with you",
      "qty": 1
     },
     {
-     "item": "four clear glasses or jars of the same size, left open",
-     "qty": 4
-    },
-    {
-     "item": "a ruler and a marker that writes on glass, or sticky labels",
-     "qty": 1,
-     "buy": "b-pens"
-    },
-    {
-     "item": "a squared notebook for the table and the graph",
+     "item": "a notebook for the headline table",
      "qty": 1,
      "buy": "b-paper"
     },
     {
-     "item": "a teaspoon",
-     "qty": 1
+     "item": "coloured pens, one colour for each kind",
+     "qty": 4,
+     "buy": "b-pens"
     },
     {
-     "item": "a clock or phone timer",
+     "item": "a ruler",
      "qty": 1
     }
    ],
    "schedule": [
     {
      "day": 1,
-     "mins": 105,
-     "what": "Set up four open jars. Measure the froth every twenty minutes, and feed the starved jar after an hour. Then graph the results, wash up and pour everything down the sink."
+     "mins": 20,
+     "what": "Write the four kinds on a card: moved a gene, rewrote a genome, printed a genome, none of these. Rule the table. Sort the three sample headlines with a grown-up."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Find one real news story about genes, DNA, yeast, bacteria, medicines made in tanks or food made in a laboratory. Fill one row of the table."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Find a second story. Fill a row, and write what the builders started from."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Find a third story. Fill a row, and write a plainer headline for it."
+    },
+    {
+     "day": 5,
+     "mins": 25,
+     "what": "Read all your rows. Pick the headline that promised the most, and write what was really done."
     }
    ],
-   "record": "A table with a row for each time (20, 40, 60, 80 and 100 minutes) and a column for each jar. Write the height of the froth in millimetres, measured from the water line. Then a graph with the time along the bottom and one line for each jar. At the end, write one line about what happened when the starved jar was fed.",
+   "record": "A table with a row for each headline. Write the date, the headline, what they made, what they started from, the kind, and your plainer headline. On day 5, add one short paragraph on the headline that promised the most.",
    "setup": [
     {
-     "art": "Four glasses in a row, labelled 'everything', 'no sugar', 'no yeast' and 'cold'.",
-     "caption": "1. Set up four open jars, each missing one thing, and label every one."
+     "caption": "1. Write the four kinds on a card, one colour for each kind.",
+     "art": "A card with four coloured labels: moved a gene, rewrote a genome, printed a genome, none of these."
     },
     {
-     "art": "A hand holding a ruler against a glass, measuring the froth above the water line.",
-     "caption": "2. Measure the froth from the water line upwards, in millimetres, every twenty minutes."
+     "caption": "2. Rule a table with six columns: date, headline, what they made, what they started from, kind, my plainer headline.",
+     "art": "A hand ruling a table in a notebook, with the column headings written along the top."
     },
     {
-     "art": "A spoon of sugar going into the jar labelled 'no sugar'.",
-     "caption": "3. At one hour, feed the starved jar and watch it for ten minutes."
+     "caption": "3. Cut out or copy a headline into each row, and colour the kind.",
+     "art": "A newspaper page beside a notebook table where one row is filled in and coloured."
     }
    ],
    "flow": [
     {
      "id": "p1s1",
-     "mins": 25,
-     "context": "Set up",
-     "do": "1. Put a teaspoon of yeast and a teaspoon of sugar in jar one. 2. Fill it halfway with water from the tap, just warm to your hand. 3. Jar two gets yeast and warm water, no sugar. 4. Jar three gets sugar and warm water, no yeast. 5. Jar four gets yeast and sugar, with cold water from the fridge. 6. Stir each one, mark the water line, and wait twenty minutes. 7. Measure the froth above the line on each jar.",
-     "say": "Each jar is missing one thing. That is the only difference between them, which is what makes this a fair test.",
-     "kid": "Set up four jars. Mark the water line on each. Wait twenty minutes. Measure the froth.",
+     "mins": 20,
+     "context": "Day 1",
+     "do": "1. Write the four kinds on a card, using a different colour for each. 2. Rule your table with six columns. 3. With a grown-up, read these three sample headlines. 'Scientists create life in a laboratory.' 'Yeast brewed to make malaria medicine.' 'Gene-changed cotton stops caterpillars.' 4. For each, write what they made, what they started from, and which kind it was.",
+     "say": "A headline has to be short, so it often promises more than was done. The two questions show what was really done.",
+     "kid": "Make the card and the table. Fill three rows from the sample headlines.",
      "ask": [
       {
-       "q": "Which jar do you think will froth most, and why?",
+       "q": "The first sample says 'create life'. What did the 2010 team start from?",
        "good": [
-        "Jar one, because it has everything.",
-        "Jar one, since the others each lack something the yeast needs."
-       ]
-      },
-      {
-       "q": "Why keep jar three with no yeast at all?",
-       "good": [
-        "To show that sugar and water alone do nothing.",
-        "It tells you the froth comes from something alive."
+        "A living cell, and a printed genome.",
+        "They did not start from nothing."
        ]
       }
      ],
-     "parent": "Dry yeast from a baking shelf works best. Keep the jars somewhere out of the sun, open, and out of reach of small children. If nothing froths at all, the yeast may be old: try a fresh packet."
+     "parent": "Sit with your child when reading the news."
     },
     {
      "id": "p1s2",
-     "mins": 20,
-     "context": "Forty minutes",
-     "do": "1. Measure the froth on all four jars with the ruler. 2. Write the four numbers in the table. 3. Smell jar one and jar two, and write what each smells like.",
-     "say": "Measure from the water line each time. Same ruler, same place, same time of day.",
-     "kid": "Measure the froth in all four jars. Write the numbers. What does each one smell like?"
+     "mins": 15,
+     "context": "Day 2",
+     "do": "1. With a grown-up, find one real news story about genes, DNA, yeast or bacteria. A medicine made in tanks or food made in a laboratory will also do. 2. Copy its headline into a new row. 3. Write what they made and what they started from. 4. Colour the kind.",
+     "say": "If the story does not say what they started from, write 'not said'. That is a finding too.",
+     "kid": "Find one story. Fill one row and colour the kind."
     },
     {
      "id": "p1s3",
-     "mins": 20,
-     "context": "One hour: feeding",
-     "do": "1. Measure all four jars first and write the numbers. 2. Now stir a teaspoon of sugar into jar two, the one that never had any. 3. Watch it for ten minutes. 4. Write down how long it took before anything happened.",
-     "say": "Jar two has been alive but hungry for an hour. We give it sugar now and see whether the yeast froth again.",
-     "kid": "Measure first. Then feed jar two a spoon of sugar. Watch ten minutes. What happens?",
+     "mins": 15,
+     "context": "Day 3",
+     "do": "1. Find a second story, on a different subject if you can. 2. Fill a new row. 3. Write in your own words what the builders started from. 4. Say whether any living cell or living being was already there.",
+     "say": "Every case in the lesson began with something already alive. See whether your story is the same.",
+     "kid": "Find a second story. Fill a row. What was already alive?",
      "ask": [
       {
-       "q": "Jar two was still and quiet. Was the yeast dead or waiting?",
+       "q": "Did anyone in the story start from chemicals alone?",
        "good": [
-        "Waiting, if the yeast froth again after the sugar.",
-        "The feeding is what tells you which it was."
+        "Probably not. Nobody has yet done that.",
+        "If the story says so, ask what the cell or the machine already had."
        ]
       }
      ]
     },
     {
      "id": "p1s4",
-     "mins": 20,
-     "context": "Eighty minutes",
-     "do": "1. Measure all four jars. 2. Write the numbers. 3. Compare jar two with jar one, which has had sugar all along.",
-     "say": "Jar two may be catching up. Measure how far behind it still is.",
-     "kid": "Measure all four. Is jar two catching up with jar one?"
+     "mins": 15,
+     "context": "Day 4",
+     "do": "1. Find a third story. 2. Fill a new row. 3. Write a plainer headline that says exactly what was done and what it started from. 4. Read your plainer headline to a grown-up and ask whether it is true.",
+     "say": "A plainer headline is longer and less exciting. That is the price of being exact.",
+     "kid": "Find a third story. Write a plainer headline for it."
     },
     {
      "id": "p1s5",
-     "mins": 20,
-     "context": "One hundred minutes",
-     "do": "1. Measure all four one last time. 2. Draw a graph with the time along the bottom and the froth up the side, with a line for each jar. 3. Mark the feeding time on jar two's line. 4. Write three lines. Which thing could the yeast not do without? Which one only slowed the yeast down? What would a team building life from parts still have to supply? 5. Pour everything down the sink, rinse the jars and wash your hands.",
-     "say": "Four lines on one grid. Then say which missing thing stopped the yeast and which only slowed the yeast down.",
-     "kid": "Draw your four lines on one graph. Which missing thing stopped the yeast? Which one only slowed the yeast down?",
+     "mins": 25,
+     "context": "Day 5",
+     "do": "1. Read all your rows and count how many were in each kind. 2. Pick the headline that promised the most. 3. Write three lines: what it promised, what was really done, and what was already there. 4. Put your best plainer headline at the top of the page.",
+     "say": "Now you can do what the lesson asked: ask what exactly was made, and what it started from.",
+     "kid": "Count the kinds. Pick the headline that promised the most. Write what was really done.",
      "ask": [
       {
-       "q": "The smallest bacterium ever built still needs food, a suitable temperature and water. Why can a part list never be the whole story?",
+       "q": "Why might a headline writer prefer the exciting words?",
        "good": [
-        "Because a living thing needs the right surroundings too.",
-        "A list of parts says nothing about what it has to be given."
+        "Exciting words make people read.",
+        "Short headlines have no room for the careful details."
        ]
       }
      ]
     }
    ],
-   "safety": "Nobody drinks or tastes the jars. Use only dry baking yeast and tap water that is just warm to the hand, never hot. Do not put lids on the jars, because the gas needs to escape. Keep the jars out of reach of small children and pets. When you finish, pour everything down the sink the same day, rinse the jars and wash your hands. Do not keep the jars for another day."
+   "safety": "Read the news with a grown-up, who chooses where to look. Do not search the web alone. If a story is frightening, put it aside and choose another.",
+   "backup": "If you cannot find a real story on a day, use a sample headline again with new questions. Or ask a grown-up to find a story about a medicine made in tanks, a new crop or food made in a laboratory. The story need not mention DNA."
   }
  ],
  "worksheets": [
@@ -1517,9 +1518,9 @@
     },
     {
      "t": "count",
-     "p": "Each short printed piece was about 1,080 letters long. How many letters are in 10 of them?",
-     "a": "10800",
-     "why": "1,080 times 10 is 10,800.",
+     "p": "A short printed piece of DNA has 1,000 letters. How many letters are in 10 such pieces?",
+     "a": "10000",
+     "why": "1,000 times 10 is 10,000.",
      "outcome": 1
     },
     {
@@ -1580,7 +1581,7 @@
      "p": "Put the 2010 work in order.",
      "a": [
       "Short pieces are printed by a company",
-      "Yeast joins the pieces in three rounds",
+      "The pieces are joined, in rounds",
       "One loop of about 1,080,000 letters is made",
       "The loop is started inside a living cell"
      ],
@@ -1982,7 +1983,7 @@
      "t": "draw",
      "p": "Draw two printed pieces of DNA with matching ends, and show how they line up.",
      "a": "Two pieces with the same letters at the meeting ends, joined to make a longer piece.",
-     "why": "Matching overlaps let yeast join the pieces in the right order.",
+     "why": "Matching overlaps let the pieces be joined in the right order.",
      "outcome": 1
     },
     {
@@ -2007,7 +2008,7 @@
       ],
       [
        "IISER Pune",
-       "designing RNA to switch cell jobs"
+       "studying the enzymes microbes use to make chemicals"
       ],
       [
        "Biocon in Bengaluru",
@@ -2084,7 +2085,7 @@
   },
   {
    "t": "mcq",
-   "p": "Why did the 2010 team order 1,078 short pieces of DNA, not one long piece?",
+   "p": "Why did the 2010 team order about a thousand short pieces of DNA, not one long piece?",
    "opts": [
     "Short pieces are cheaper to post",
     "Yeast cannot hold long DNA",
@@ -2097,7 +2098,7 @@
   },
   {
    "t": "mcq",
-   "p": "The ends of neighbouring printed pieces carried the same 80 letters. What was that for?",
+   "p": "The ends of neighbouring printed pieces carried the same letters. What was that for?",
    "opts": [
     "To make the DNA longer",
     "So that the right pieces could be lined up in order",
@@ -2306,12 +2307,12 @@
  ],
  "maths": [
   {
-   "problem": "Suppose 1,078 printed pieces are joined ten at a time. How many joining jobs are needed in the first round, and how many pieces are in the last job?",
-   "answer": "108 jobs, with 8 pieces in the last one",
-   "explain": "1,078 divided by 10 is 107 with 8 left over. Those 8 still need one job, so 107 plus 1 is 108. This is close to the real count, roughly a hundred and ten.",
+   "problem": "Suppose a team has 1,075 short printed pieces and puts them in groups of 10. How many groups are needed, and how many pieces are in the last group?",
+   "answer": "108 groups, with 5 pieces in the last one",
+   "explain": "1,075 divided by 10 is 107 with 5 left over. Those 5 still need a group, so 107 plus 1 is 108.",
    "math_unit": "math.division.remainders-and-cycles.L5",
    "how": "e2",
-   "context": "In Ten Strips you joined pieces in rounds, as the yeast did.",
+   "context": "In Ten Strips you matched pieces and rebuilt a page.",
    "why_maths": "A leftover group still needs its own job, so a remainder changes the real answer."
   },
   {
@@ -2375,7 +2376,7 @@
    "title": "The first cell run by a printed genome (J. Craig Venter Institute)",
    "url": "https://www.jcvi.org/media-center/first-self-replicating-synthetic-bacterial-cell-constructed-j-craig-venter-institute",
    "kind": "reference",
-   "why": "The builders' own account of the 1,078 pieces, the three rounds of joining and the missing letter."
+   "why": "The builders' own account of how the genome was built and the missing letter."
   },
   {
    "title": "Bacteria that cannot live without a laboratory chemical (Harvard Medical School)",
@@ -2456,16 +2457,6 @@
    "used_in": [
     "e1"
    ]
-  },
-  {
-   "id": "b-yeast",
-   "item": "A packet of dry yeast, about ₹40, from the baking shelf of any big grocery shop.",
-   "kind": "material",
-   "why": "For the four jars in An Afternoon of Yeast.",
-   "url": "https://www.amazon.in/s?k=active+dry+yeast+sachet",
-   "used_in": [
-    "p1"
-   ]
   }
  ],
  "warmup": [
@@ -2487,7 +2478,7 @@
   },
   {
    "q": "What would stop an escaped microbe from spreading?",
-   "a": "Answers vary. Needing something it cannot find outside is one way."
+   "a": "Answers vary. Needing something the microbe cannot find outside is one way."
   },
   {
    "q": "Who makes the insulin that people with diabetes use?",
@@ -2631,19 +2622,19 @@
   ]
  },
  "playtest": {
-  "note": "Written in a Duet session, then reviewed on 11 Dec 2026 with every claim checked against sources. Rewritten on 12 Dec 2026 so that the cards read clearly in order: the lesson now starts with what living things do, what a cell is and what DNA is, then the word synthetic, then the three jobs one at a time, then what the 2010 experiment really showed, then the useful work, then the many views, then who decides, and last why this work belongs only in approved laboratories. Earlier fact check: 36 claims checked against the Science, Nature and Nobel pages, JCVI, Sanofi, PATH, Biocon, ICGEB and India's DBT pages and news reports. 27 were fine; 6 were corrected (the receiving cell was a living cell and not an emptied one; Venter himself said life was not created from scratch; the designer diet counts; the start year of the yeast project; the first failed designs were two teams' designs and the 'missing third' figure was removed; the criticism of the mirror bacteria warning); 2 were softened; 1 was removed. The home yeast jars were cut from five days to one afternoon, so nothing is kept growing. Not yet tried at home.",
-  "main_investigation": "Leave It Out, the dough test in which a recipe is cut to its bare bones, one part at a time (activity e2)",
+  "note": "Written in a Duet session, then reviewed on 11 Dec 2026 with every claim checked against sources. Rewritten on 12 Dec 2026 so that the cards read clearly in order: the lesson now starts with what living things do, what a cell is and what DNA is, then the word synthetic, then the three jobs one at a time, then what the 2010 experiment really showed, then the useful work, then the many views, then who decides, and last why this work belongs only in approved laboratories. Earlier fact check: 36 claims checked against the Science, Nature and Nobel pages, JCVI, Sanofi, PATH, Biocon, ICGEB and India's DBT pages and news reports. 27 were fine; 6 were corrected (the receiving cell was a living cell and not an emptied one; Venter himself said life was not created from scratch; the designer diet counts; the start year of the yeast project; the first failed designs were two teams' designs and the 'missing third' figure was removed; the criticism of the mirror bacteria warning); 2 were softened; 1 was removed. The home yeast jars were removed in the safety audit of 12 Dec 2026: no child culture any microbe at home in this lesson. The project is now a paper and reading task (The Headline Detective). The 2010 assembly method is told only in general terms (short pieces with matching ends, joined in rounds): the exact piece sizes, overlap length and joining steps were taken out. Not yet tried at home.",
+  "main_investigation": "Leave It Out, the dough test in which a recipe is cut to its bare bones, one part at a time (experiment e1)",
   "verify": [
-   "Videos: titles, channels and ids were checked, but no helper watched the three videos in full. A parent should watch 'JCVI-syn3.0 Minimal Cell', 'Insulin From Bacteria To You' (NIH, replaced the lab-technique video) and the UC Berkeley malaria video before the lesson.",
    "The Jain and Advaita Vedanta lines in the card on many views are short paraphrases: a teacher of each tradition should confirm them.",
-   "Indian patent law: that microorganisms can be patented in India, and that a patent lasts about twenty years.",
-   "That Thomas Ray's Tierra began in the early 1990s, and that the Avida group describes the work as in the card.",
    "That Ananda Chakrabarty's 1980 US Supreme Court case concerned a modified bacterium, and that he was born in India.",
    "That a student or research team has designed an arsenic biosensor bacterium in a laboratory, as the biosensor card says.",
    "Leave It Out: check that six small doughs can be made and rolled in forty-five minutes.",
    "Ten Strips: check that ten strips are enough to show the difference, that cutting takes under ten minutes, and that the halving hunt for the changed letter works.",
-   "An Afternoon of Yeast: check that the four jars froth within twenty minutes in your season, that the no-sugar jar froths after feeding, and that the cold jar froths less.",
-   "Should We Build It: check that the six cards can be decided in twenty minutes without the panel losing interest."
+   "Should We Build It: check that the six cards can be decided in twenty minutes without the panel losing interest.",
+   "The Headline Detective project (p1): check that a child can find a real story on each day with a grown-up, or can use the three sample headlines.",
+   "Videos: titles, channels and ids were checked, but no helper watched the three videos in full. A parent should watch 'JCVI-syn3.0 Minimal Cell', 'Insulin From Bacteria To You' (NIH) and the UC Berkeley malaria video before the lesson.",
+   "Indian patent law: that microorganisms can be patented in India, and that a patent lasts about twenty years. Thomas Ray's Tierra in the early 1990s and the Avida group's description of their work.",
+   "The 2010 watermark story (46 names, the misquoted Feynman line, Caltech's blackboard photograph) and the claim that Biocon's insulin yeast is Pichia: from memory and press accounts."
   ],
   "flashcard_words": [
    "Life",

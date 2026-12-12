@@ -83,21 +83,21 @@ One perceptron can do very little. The answer was to stack many, in rows called 
 
 Now compare the living original with the computer. A nerve signal travels at most about 120 metres in a second. A signal in a computer chip moves lakhs of times faster. A neuron fires a few hundred times a second at most, and a chip does crores of sums in that time. Yet you recognise a friend's face in less than half a second. In 1982 Jerome Feldman and Dana Ballard did the arithmetic. In half a second there is time for only about a hundred neuron steps in a row. No program of that time could find a face in so few steps. So the brain cannot be working one step after another. Crores of neurons each do a little, all together.
 - e.g. One fast worker carrying bricks one at a time, compared with a thousand slow workers each passing one brick along.
-- e.g. Your whole brain runs on about 20 watts, the power of a dim bulb. A large computer centre running a big network needs as much power as a town.
+- e.g. Your whole brain runs on about 20 watts, the power of a dim bulb. A large computer centre running a big network can use as much power as a small town.
 - e.g. Chips made for neural networks now also do thousands of small sums at once.
 ### One real neuron does far more than one artificial neuron · *debated*
-Is an artificial neuron a fair copy of a real one? An artificial neuron is one sum and one threshold. A real neuron in the outer layer of the brain has thousands of synapses spread over a tree of branches. Each branch can add up its own signals and pass on a result of its own. The neuron is also alive. Chemicals in the blood and the time of day change how the neuron responds. In 2021 David Beniaguev, Idan Segev and Michael London in Israel tested the match. They asked how big a network must be to behave like one detailed model of such a neuron. The network needed five to eight layers. So one real neuron behaves more like a small network than like one artificial neuron.
+Is an artificial neuron a fair copy of a real one? An artificial neuron is one sum and one threshold. A real neuron in the outer layer of the brain has thousands of synapses spread over a tree of branches. Each branch can add up its own signals and pass on a result of its own. The neuron is also alive. Chemicals in the blood and the state of the body change how the neuron responds. In 2021 David Beniaguev, Idan Segev and Michael London in Israel tested the match. They asked how big a network must be to behave like one detailed model of such a neuron. The network needed five to eight layers. So one real neuron behaves more like a small network than like one artificial neuron.
 - e.g. One artificial neuron: one sum.
 - e.g. One real neuron of the brain's outer layer: about as much as a network five to eight layers deep.
 - e.g. A tired, hungry brain responds differently from a rested one, and no weight in the Mango Machine changes with hunger.
 - **David Beniaguev, Idan Segev and Michael London, 2021:** Single neurons are far more powerful than the units in artificial networks. A brain may hold much more computing than a count of its neurons suggests.
-- **Engineers who build networks, such as Yann LeCun:** An aeroplane flies without flapping. A program may not need to copy every detail of a neuron to do a useful job.
+- **Many engineers who build networks:** An aeroplane flies without flapping. A program may not need to copy every detail of a neuron to do a useful job.
 ### Brains come in many designs: bee, crow and octopus · *defined*
 **Definition:** A brain is a gathering of neurons that brings together signals from the senses and guides what the body does. Different animals have brains built on very different plans.
 
 'The brain' is not one thing. A honeybee's brain is smaller than a sesame seed and holds about ten lakh neurons. Martin Giurfa and his team showed in 2001 that honeybees can learn 'same' and 'different'. A bee who has learnt to pick the matching colour will then pick the matching smell. New Caledonian crows shape twigs into hooks to pull insects from holes. In a laboratory in 2002, a crow called Betty bent a straight wire into a hook to lift a small bucket of food. A bird's brain has no layered outer sheet like ours, yet does this. An octopus has about 50 crore neurons, and about two thirds of them are in her eight arms. Each arm can work partly by itself.
 - e.g. A honeybee tells her hive-mates the direction and distance of flowers by the angle and length of a dance.
-- e.g. A house crow in Chennai drops a hard nut on a road and waits for a car wheel to crack it.
+- e.g. Some city crows, such as carrion crows in Japan, drop a hard nut on a road and wait for a car wheel to crack it.
 - e.g. An octopus arm that touches a crab can start to grip before any signal has gone to the central brain.
 - **Aurore Avargues-Weber and Martin Giurfa, 2013:** Ideas such as 'same', 'different', 'above' and 'below' can be learnt by a brain of ten lakh neurons. A large brain is not needed for them.
 - **Binyamin Hochner, who studies octopuses:** An octopus's body and brain work as one design. Much of the control lives in the arms, so asking 'where is the mind?' has no simple answer.
@@ -144,14 +144,14 @@ Here brains and computers meet directly. When you intend to move your hand, neur
 - **Leigh Hochberg, John Donoghue and the BrainGate team:** The motor cortex keeps producing movement signals for many years after paralysis, so they can be read and put to use.
 - **Doctors and scholars of medical ethics, such as Judy Illes:** An implant means brain surgery and care for life. The risks must be weighed afresh for each person, and trial volunteers must not be abandoned if a company closes.
 ### Signals for speech can be turned into words, so brain privacy now matters · *debated*
-Speaking is also movement, of the lips, tongue and throat. In 2023 Pat Bennett, who had lost clear speech to a nerve illness, took part in a trial at Stanford University. Sensors lay over the part of her brain that drives the muscles of speech. When she tried to say a sentence, a network turned the firing patterns into words on a screen. The words came at 62 a minute. Ordinary talk is about 160. About one word in four was wrong. In 2025 the same group reported picking up a little silent 'inner speech' in four volunteers, with many errors. They also tested a password that the person thinks, to switch the reader on. Today's implants cannot read thoughts in general. The question of who may see brain signals has still become real.
+Speaking is also movement, of the lips, tongue and throat. In 2023 Pat Bennett, who had lost clear speech to a nerve illness, took part in a trial at Stanford University. Tiny sensors had been placed in the part of her brain that drives the muscles of speech. When she tried to say a sentence, a network turned the firing patterns into words on a screen. The words came at 62 a minute. Ordinary talk is roughly 160 words a minute. About one word in four was wrong. In 2025 the same group reported picking up a little silent 'inner speech' in four volunteers, with many errors. They also tested a password that the person thinks, to switch the reader on. Today's implants cannot read thoughts in general. The question of who may see brain signals has still become real.
 - e.g. Pat Bennett wrote that she hoped such devices would help people who cannot speak to stay connected to the wider world.
 - e.g. Before such trials, a person who could not move might spell with eye blinks, at about one word in two minutes.
 - e.g. In 2021 Chile changed its constitution to protect the activity of the brain.
 - **People who have lost speech, such as Pat Bennett:** For them the device restores conversation, work and friendship. They ask that the research be done quickly and made affordable.
 - **Rafael Yuste, a brain scientist who campaigns for 'neurorights':** Brain signals are the most private information a person has. Laws should protect them before any device for the general public can record them.
 ### Can a machine be creative? · *debated*
-In 1843 Ada Lovelace wrote notes on a calculating engine designed by Charles Babbage. She wrote that the engine could do whatever people know how to order it to do, and could originate nothing. In 1950 Alan Turing argued against her. A machine shaped by examples, he said, could surprise its makers. Go is a board game about 2,500 years old, from China. In 2016 the program AlphaGo played Lee Sedol of Korea, winner of 18 world titles. Its weights had been set from human games, and then from lakhs of games against copies of the same program. In the second game its 37th move was one that, by its makers' figures, a person would play about once in 10,000. Experts first called the move a mistake. The move won the game.
+In 1843 Ada Lovelace wrote notes on a calculating engine designed by Charles Babbage. She wrote that the engine could do whatever people know how to order it to do, and could originate nothing. In 1950 Alan Turing argued against her. A machine shaped by examples, he said, could surprise its makers. Go is a board game about 2,500 years old, from China. In 2016 the program AlphaGo played Lee Sedol of Korea, winner of 18 world titles. Its weights had been set from human games, and then from very many games against copies of the same program. In the second game its 37th move was one that, by its makers' figures, a person would play about once in 10,000. Experts first called the move a mistake. The move won the game.
 - e.g. In the fourth game Lee Sedol's 78th move was also rated at about 1 in 10,000, and he won that game.
 - e.g. A network asked for a picture 'in the style of Raja Ravi Varma' recombines features drawn from very many existing pictures.
 - e.g. A child who invents a new rule for a street game has made something nobody taught her.
@@ -173,7 +173,7 @@ Gather what the cards have shown. Brains and networks share some things: units t
 **Definition:** Experience, here, means that it is like something to be a being: to taste a mango, feel pain or see red. Science has no agreed account of how experience arises.
 
 When you taste a mango, there is something it is like for you. That is experience. Science can trace which neurons fire when you taste. Science cannot yet say why any firing comes with an inner taste at all. In 2024 many scientists signed the New York Declaration. It says there is strong evidence of experience in mammals and birds. It also says there is a realistic chance of experience in fishes, octopuses, crabs and insects. For computers there is no agreement, and no accepted test. In 2023 a group of 19 researchers checked existing AI programs against the main scientific theories. They judged that none was a strong candidate. They added that nothing obvious rules out machines that might be. A chat helper producing the words 'I feel sad' settles nothing either way.
-- e.g. A crow, a bee and an octopus are living beings, and many scientists hold that each has some experience.
+- e.g. A crow, a bee and an octopus are living beings, and many scientists think it is a real possibility that each has some experience.
 - e.g. A chat helper's sentence about feelings is produced from patterns in text written by people who had feelings.
 - e.g. A parrot who says 'hello' and a recording that says 'hello' make the same sound for very different reasons.
 - **Functionalist philosophers such as Hilary Putnam and Daniel Dennett:** Experience depends on the pattern of activity, whatever the material. The right pattern in a computer would have experience.
@@ -191,10 +191,10 @@ Everything in this lesson works with paper, cards and beans. If you do use an AI
 ## Mostly agreed
 - Connections between real neurons grow stronger when the neurons are active together. *How we know:* In 1973 Tim Bliss and Terje Lomo, working in Norway, measured this in rabbit brains. After a burst of signals, a synapse passed on stronger signals for hours.
 - Learning changes the physical shape of a brain. *How we know:* In 2000 Eleanor Maguire's team scanned London taxi drivers, who must memorise thousands of streets. A part of the brain used for finding the way was larger in them, and largest in those who had driven longest.
-- A network trained on examples can solve a problem that people could not solve by writing rules. *How we know:* A protein is a chain that folds into a shape. For 50 years nobody could work out the shape from the chain. In 2020 a network called AlphaFold, trained on known shapes, did so for most proteins. Its makers shared a Nobel Prize in 2024.
+- A network trained on examples can solve a problem that people could not solve by writing rules. *How we know:* A protein is a chain that folds into a shape. For 50 years nobody could work out the shape from the chain. In 2020 a network called AlphaFold, trained on known shapes, did so for many proteins. Its makers shared a Nobel Prize in 2024.
 
 ## How we found out
-**Cathy Hutchinson, with Leigh Hochberg, John Donoghue and the BrainGate team, 2005 to 2012.** For most of the 1900s, doctors held that when a body has not moved for years, the brain's signals for moving fade away. It seemed sensible, because unused muscles do waste. Cathy Hutchinson of the United States had a stroke that left her unable to move her arms or legs or to speak. Her mind was clear. In 2005, many years after the stroke, she chose to join a trial called BrainGate. Surgeons placed a sensor with 96 hair-thin wires on her motor cortex. The neurons there still fired whenever she tried to move her arm. Session by session, a program was adjusted to match the firing to the movements she intended. In April 2011 she guided a robot arm to a bottle of coffee, raised it and drank through a straw. She had not served herself a drink in about 15 years. Leigh Hochberg, one of the scientists, said the team would never forget her smile.  
+**Cathy Hutchinson, with Leigh Hochberg, John Donoghue and the BrainGate team, 2005 to 2012.** For many years, some doctors expected that when a body has not moved for years, the brain's signals for moving would fade away. It seemed sensible, because unused muscles do waste. Cathy Hutchinson of the United States had a stroke that left her unable to move her arms or legs or to speak. Her mind was clear. In 2005, many years after the stroke, she chose to join a trial called BrainGate. Surgeons placed a sensor with 96 hair-thin wires on her motor cortex. The neurons there still fired whenever she tried to move her arm. Session by session, a program was adjusted to match the firing to the movements she intended. In April 2011 she guided a robot arm to a bottle of coffee, raised it and drank through a straw. She had not served herself a drink in about 15 years. Leigh Hochberg, one of the scientists, said the team would never forget her smile.  
 *What people believed before:* After many years without movement, the brain stops producing signals for movement. It was believable because muscles that are not used do waste away, and nobody had been able to look.
 
 ## Challenging perspectives
@@ -327,7 +327,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
 
 ## Games
 ### g1 · Brain, computer or both? 16 cards to sort (20 min)
-- **rules:** Shuffle the cards and place them face down.; On your turn, read a card aloud and put it under Brain, Computer or Both.; Give one reason for your choice.; Turn the card over. A match scores 2 points. A good reason scores 1 point even if your choice was different.; After all 16 cards, pick the card everyone argued about most.
+- **rules:** Shuffle the cards and place them face down. With 3 or 5 players, set the last card (the octopus) aside so 15 cards go round evenly.; On your turn, read a card aloud and put it under Brain, Computer or Both.; Give one reason for your choice.; Turn the card over. A match scores 2 points. A good reason scores 1 point even if your choice was different.; After all 16 cards, pick the card everyone argued about most.
 - **Printable cards: 16 two-sided cards: an ability on the front, the best answer and a reason on the back:** Adds a million big numbers in one second. (back: Computer. A chip takes billions of steps each second.); Learns a new word after hearing it once or twice. (back: Brain. Young children often learn a word from very few examples.); Keeps working after a few of its parts are damaged. (back: Brain. Other neurons can often take over some of the work.); Remembers every word of a thousand books exactly. (back: Computer. Stored text stays exactly the same.); Recognises a familiar face in under a second. (back: Both. Brains do this easily, and picture programs can sort faces too, with mistakes.); Gets fooled by a faint pattern nobody can see. (back: Computer. Adversarial images fool picture programs but not people.); Gets fooled by an optical illusion. (back: Brain. Illusions trick the way our brains fill in what we see.); Finds strong Go moves by practising against copies of itself. (back: Computer. The AlphaGo program, made by a team at DeepMind, was adjusted this way and also searches ahead.); Learns by changing the strength of its connections. (back: Both. Synapses change in brains, and weights change in networks.); Works with crores of slow parts all at the same moment. (back: Brain. Neurons are slow, but crores work in parallel.); Has reasons, wishes and feelings about a sweet mango. (back: Brain. People and other animals have these. Whether any computer could have them is something nobody agrees on.); Bends a straight wire into a hook to reach food. (back: Brain. A New Caledonian crow called Betty did this in a laboratory in 2002.); Learns that two shapes are the same or different. (back: Both. Honeybees, with about a million neurons, can learn this, and so can programs adjusted with many examples.); Needs thousands of labelled pictures to get good at sorting cats. (back: Computer. Many picture programs need huge numbers of examples.); Plans to move a hand years after the hand stopped moving. (back: Brain. The motor cortex kept making plans in BrainGate participants.); Works eight arms, each partly by itself. (back: Brain. An octopus has most of her neurons in her arms, and each arm works partly by itself.)
 - **s1 (3 min)**  
   *Parent does:* Lay out the labels Brain, Computer and Both. Do one card together as an example.  
@@ -407,7 +407,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
   *Child mode:* Write your four clues and marks, and score a drawing of a banana.
   - Note: No phone or camera app is needed. The point is to feel how a rule can be right for the wrong reasons. Please do not upload family photos or faces to any app for this lesson.
 - **s2 (14 min)**  
-  *Parent does:* Draw two cards that score 6 or more but are clearly not bananas, such as a yellow crescent moon. Then draw two bananas that score under 6, such as a green banana or one seen from the end. Score each card.  
+  *Parent does:* Draw two cards that score 6 or more but are clearly not bananas. A long, thin yellow crescent moon scores 3 plus 2 plus 2, which is 7. Then draw two bananas that score under 6, such as a green banana or one seen from the end. Score each card.  
   *Parent says:* Change one thing at a time, so you know which clue caused the mistake.  
   *Child mode:* Draw four tricky cards and write each score.
   - Ask: Which card fooled the rule most easily? (good: Answers vary. A card that copies the highest-scoring clues, such as yellow and curved, usually works best.)
@@ -448,12 +448,12 @@ Then Paati gave her a slice, and for a while she stopped writing.
   *Child mode:* List the features you can see. Give each a mark. Use only the marks to sort the ten test cards.
   - Ask: Your rule got some wrong. Is the rule broken? (good: No, it only saw ten examples.; It has not seen enough yet to know which features matter.)
 - **p1s3 (20 min)**  
-  *Parent does:* 1. Add ten more training cards, so you have twenty. 2. Look at the ones your rule got wrong yesterday. 3. Change the marks, or add a feature you had missed. 4. Score the same ten test cards again and write the number down.  
+  *Parent does:* 1. Add ten more training cards, so you have twenty. 2. Score your rule on the twenty training cards and look at the ones it gets wrong. 3. Change the marks, or add a feature you had missed. 4. Score the same ten test cards again and write the number down.  
   *Parent says:* Change the marks because of what went wrong. That is what training is, done slowly by hand.  
   *Child mode:* Add ten cards. Fix your marks. Score the same ten test cards again.
   - Note: Keep the test cards the same all week. Changing them would make the three scores impossible to compare.
 - **p1s4 (20 min)**  
-  *Parent does:* 1. Add twenty more training cards, so you have forty. 2. Go through them and change the marks again. 3. Score the same ten test cards. 4. Write the number next to your other two.  
+  *Parent does:* 1. Add twenty more training cards, so you have forty. 2. Score your rule on the forty training cards and change the marks again where it goes wrong. 3. Score the same ten test cards. 4. Write the number next to your other two.  
   *Parent says:* Four times as many examples as on day 2. Let us see what that bought us.  
   *Child mode:* Add twenty cards. Fix the marks again. Score the same ten test cards.
 - **p1s5 (15 min)**  
@@ -501,7 +501,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
    **Answer:** False. *Why:* False. After a right answer nothing changes.
 7. (write) In the Mango Machine, what did the beans settle on?  
    **Answer:** Smell counted about twice as much as softness for ripeness.. *Why:* The final weights were 1 bean for softness and 2 for smell.
-8. (mcq) Nerve signals are slower than chip signals. How can the brain still know a friend's face in half a second?  
+8. (mcq) Nerve signals are slower than chip signals. How can the brain still recognise a friend's face in half a second?  
    Options: Crores of neurons each do a little, all at the same moment / Each neuron is faster than a chip / The brain keeps a photograph of every face / Faces are very simple  
    **Answer:** Crores of neurons each do a little, all at the same moment. *Why:* This is working in parallel.
 9. (match) Match each word to its meaning.  
@@ -515,7 +515,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
 13. (label) Label this drawing of the Mango Machine.  
    **Answer:** ['the inputs: the softness and smell scores', 'the weights: the beans on each saucer', 'the answer: the word on the back of the card']. *Why:* Each part has a job in the machine.
 14. (mcq) Which is a safe way to use an AI helper?  
-   Options: Type your school and address so it knows you / Believe every date it gives / Use it only with a grown-up you trust beside you / Keep chatting if it makes you uneasy  
+   Options: Type your school and address, because the chat asks / Believe every date it gives / Use it only with a grown-up you trust beside you / Keep chatting if it makes you uneasy  
    **Answer:** Use it only with a grown-up you trust beside you. *Why:* Keep private things private, check what matters, and stop if a chat upsets you.
 15. (perspective) Is a brain a kind of computer?  
    **Answer:** Answers vary. A strong answer names something brains and networks share and something they do not.. *Why:* The question is still open.
@@ -535,7 +535,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
 6. (match) Match each researcher to their work.  
    **Answer:** Donald Hebb → proposed that synapses used together grow stronger; Ian Goodfellow → showed the panda and gibbon trick; Brenden Lake → tested learning new letters from one example; Joy Buolamwini and Timnit Gebru → tested face programs and found they worked worse for some people. *Why:* Each changed how we think about brains and machines.
 7. (write) Why must the brain work in parallel?  
-   **Answer:** Neurons are slow, so only by all working at once can they know a face in under half a second.. *Why:* Feldman and Ballard found there is time for only about a hundred steps in a row.
+   **Answer:** Neurons are slow, so only by all working at once can they recognise a face in under half a second.. *Why:* Feldman and Ballard found there is time for only about a hundred steps in a row.
 8. (write) In One Look, why could you spot zibs after only one example?  
    **Answer:** You already knew about circles, dots and tails, so you only had to learn how they fit together.. *Why:* People use what they already know to learn fast.
 9. (count) Round 1 had 3 mistakes, round 2 had 2 and round 3 had 0. What is the total?  
@@ -571,7 +571,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
 7. (sort) Sort each as a feature of a handwritten 8 or not.  
    **Answer:** a loop at the top → Feature of 8; a loop at the bottom → Feature of 8; a straight tail → Not a feature of 8; the two loops touching → Feature of 8. *Why:* Networks pick out features like these in their middle layers.
 8. (mcq) A speech program trained mostly on one accent makes more mistakes with other speakers. Why?  
-   Options: Whatever is missing from the training examples is missing from the network / The program is tired / Other accents are harder for all programs / The program does not like them  
+   Options: Whatever is missing from the training examples is missing from the network / The program's screen is too small / Other accents are harder for all programs / Other speakers talk too slowly  
    **Answer:** Whatever is missing from the training examples is missing from the network. *Why:* The weights of a network come from its examples.
 9. (count) With weights 1 and 2 and threshold 6, what smell score makes a mango with softness 0 ripe?  
    **Answer:** 3. *Why:* 3 times 2 is 6, which reaches the threshold.
@@ -596,7 +596,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
 - **How To Play Go (Beginner Tutorial)** (Gather Together Games, 4 min) id `cFVM_hwh56s`: To see how the old board game Go is played, before the lesson's talk of the Go program AlphaGo. No screen time is needed for the rest of the lesson. *Check:* 
 
 ## Quiz
-1. (mcq) A neuron receives nudges from thousands of other neurons. When does does the neuron fire?  
+1. (mcq) A neuron receives nudges from thousands of other neurons. When does the neuron fire?  
    Options: Whenever one nudge arrives / Only when a nudge is very loud / When the nudges arriving together add up to enough / Never, because neurons do not touch  
    **Answer:** When the nudges arriving together add up to enough. *Why:* One nudge alone is too little. A neuron fires when the nudges add up.
 2. (mcq) After many rides on a bicycle, the neurons used for balancing work better. What did Donald Hebb propose happens?  
@@ -643,7 +643,7 @@ Then Paati gave her a slice, and for a while she stopped writing.
 - In 2016, ICRISAT and Microsoft sent 175 farmers in Kurnool, Andhra Pradesh, Telugu text messages on when to sow groundnut. The advice came from programs that looked for patterns in 30 years of rain records. It was a small pilot, and farmers' own knowledge still mattered.
 
 ## Spotted around us
-- When a phone suggests the next word as you type, it is using a learned network to guess.
+- When a phone suggests the next word as you type, it is using a trained network to predict the likely word.
 - Watch someone choose fruit at a market. Count how many clues they use at once.
 - With a grown-up beside you, try voice typing in your own language. Which words does it get wrong? Say nothing private.
 

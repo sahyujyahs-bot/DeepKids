@@ -16,21 +16,29 @@
 7. You will be able to say what the green, yellow, orange and red warnings mean, and compare instrument forecasts with the reading of signs.
 
 ## Terms
+- **Weather**: What the air is doing at a place at one time. *e.g.* Hot, dry and breezy in Jaisalmer this afternoon.
+- **Temperature**: How hot or cold the air is, measured in degrees Celsius. *e.g.* A thermometer in the shade reads 34 degrees in Madurai.
+- **Wind**: Air that is moving, described by its speed and the direction it comes from. *e.g.* A sea breeze in Chennai comes from the east, so it is an easterly wind.
+- **Anemometer**: A pole with spinning cups that turn faster as the wind gets stronger. *e.g.* An anemometer on a school roof spins fast before a storm.
+- **Water vapour**: Water as a gas, which you cannot see. *e.g.* Wet clothes on a line dry because their water goes into the air as vapour.
+- **Humidity**: How much water vapour the air holds, as a share out of 100 of the most it could hold. *e.g.* A sticky afternoon in Kochi has humidity above 80 out of 100.
+- **Air pressure**: How hard the air presses on a surface, because of the weight of all the air above. *e.g.* A falling pressure reading often comes before rain.
+- **Barometer**: An instrument that measures air pressure. *e.g.* A falling barometer often means cloud and rain are coming.
+- **Hectopascal**: The unit in which air pressure is measured. At sea level the air reads about 1,013. *e.g.* A cyclone's centre can read below 950 hectopascals.
+- **Swell**: The long, slow waves that roll across the sea. *e.g.* Fishing families on the Coromandel coast read the swell before they launch a boat.
+- **Panchangam**: A yearly almanac of dates, which in many places also prints a rain forecast for the year. *e.g.* Weather offices do not use a panchangam's rain forecast, because its scores do not beat chance.
 - **Forecast**: A statement of what the weather will probably be, worked out from readings taken now. *e.g.* A phone app says rain is likely at four in the afternoon.
 - **Snapshot**: A set of readings taken at many places at the same moment. *e.g.* India's weather office reads its stations at fixed hours, so Chennai and Delhi describe the same moment.
 - **Weather station**: A place with instruments that read the air near the ground. *e.g.* An automatic station on a farm sends a reading every few minutes.
-- **Air pressure**: How hard the air above pushes on each patch of ground. *e.g.* A falling pressure reading often comes before rain.
-- **Humidity**: How much water vapour is in the air. *e.g.* A sticky afternoon in Chennai has high humidity.
 - **Buoy**: A floating instrument that reads the sea and the air just above it. *e.g.* Buoys in the Indian Ocean send their readings to a satellite.
 - **Weather balloon**: A big balloon filled with a light gas, which lifts a box of instruments high into the sky. *e.g.* A balloon let go from a weather office rises for about 100 minutes.
 - **Radiosonde**: The small box of instruments under a weather balloon, which sends its readings to the ground by radio. *e.g.* A radiosonde that lands in a field has a label asking the finder to ring the weather office.
-- **Stratosphere**: The layer of air above about 11 kilometres over Europe and about 16 over India, where the air stops getting colder as you climb. *e.g.* Weather balloons burst high in the stratosphere.
 - **Satellite**: A spacecraft that goes round the Earth. *e.g.* INSAT satellites send cloud pictures of the Indian Ocean.
-- **Orbit**: The path of one thing going round another. *e.g.* The Moon's orbit round the Earth takes about a month.
 - **Geostationary satellite**: A satellite high above the Equator that goes round as fast as the Earth turns, so it stays over one place. *e.g.* It sends a new cloud picture of the same large part of the world every 15 to 30 minutes.
-- **Polar orbit**: A path over both poles. The Earth turns beneath the satellite, so it sees every place in a day. *e.g.* A polar satellite flies much lower than a geostationary one and sees more detail.
+- **Polar satellite**: A satellite that flies low over both poles, so the Earth turns beneath it and it sees every place. *e.g.* A polar satellite sees more detail than a geostationary one, but only a few times a day.
 - **Radio wave**: An invisible wave that carries signals through air and space. *e.g.* Radio waves bring a radiosonde's readings down to the ground, and a song to an FM radio.
 - **Radar**: A machine that sends out radio waves and listens for the echo from raindrops. *e.g.* A radar on the coast shows where a cyclone's rain is and how heavy it is.
+- **Echo**: A wave that bounces back from what it hits. *e.g.* Raindrops send a little of a radar's radio waves back as an echo.
 - **Doppler radar**: A radar that also notices a small change in the echo, which shows if raindrops move towards it or away. *e.g.* A Doppler radar can show how fast the wind blows inside a storm.
 - **Weather model**: A computer program that works out how the air will change, using the laws of motion and heat. *e.g.* India runs its own models at weather centres in Pune and Noida.
 - **Grid**: A pattern of equal boxes laid over a map or the sky. *e.g.* A weather model's grid has boxes about 10 kilometres wide.
@@ -38,12 +46,15 @@
 - **Chaos**: When exact rules give results that a very small difference at the start can change a great deal. *e.g.* Two marbles started a finger-width apart can end far apart after three forks.
 - **Butterfly effect**: The idea that a tiny change can grow into a big one later. *e.g.* A pencil balanced on its point falls whichever way the smallest push says.
 - **Ensemble**: A set of forecasts made by one model, each from a slightly different start. *e.g.* Fifty runs are made, and 35 of them show rain on Thursday.
-- **Probability**: A number that says how likely something is. *e.g.* A chance of 70 out of 100 means rain is likely, and not certain.
 - **Reliable forecast**: A forecast whose chances come true about as often as it says, over many days. *e.g.* On days given 30 out of 100, it should rain on about 3 days in every 10.
 - **Cyclone**: A huge spinning storm over warm sea, with strong wind and heavy rain. *e.g.* The coasts of Odisha and Tamil Nadu get cyclone warnings days ahead.
-- **Seasonal forecast**: A forecast of whether a coming season will be wetter, drier, hotter or cooler than usual. *e.g.* India's weather office gives a first monsoon forecast in April.
-- **Quantum physics**: The science of the very smallest things, where the rules give chances and not exact answers. *e.g.* Light and atoms are described by quantum physics.
 - **Tropics**: The warm belt of the Earth on both sides of the Equator. *e.g.* Storms in the tropics grow from small patches of heat and moisture.
+- **Seasonal forecast**: A forecast of whether a coming season will be wetter, drier, hotter or cooler than usual. *e.g.* India's weather office gives a first monsoon forecast in April.
+- **El Niño**: A wide stretch of the Pacific Ocean turning warmer than usual, which often goes with a weaker monsoon. *e.g.* In an El Niño year, forecasters watch the monsoon closely.
+- **Atom**: One of the tiny building blocks that everything is made of. *e.g.* A drop of water is made of a huge number of atoms.
+- **Warning**: A forecast turned into advice, in four colours: green, yellow, orange and red. *e.g.* An orange warning for heavy rain asks a district to get ready.
+- **Nowcasting**: Forecasting the next few hours straight from radar and satellite pictures. *e.g.* Nowcasting warns of a thunderstorm an hour before it arrives.
+- **AI weather model**: A computer program trained on years of past weather, which forecasts from the patterns it has learned. *e.g.* An AI weather model can make a 10-day forecast in about a minute.
 
 ## Explanations
 ### Four numbers describe the air at one place: temperature, wind, humidity and pressure · *defined*
@@ -314,7 +325,7 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 ## Games
 ### g1 · Make the Call: a forecast card game with 12 cards (25 min)
 - **rules:** Shuffle the 12 cards. Put them in one pile with the situation side up.; Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.; The reader turns the top card, reads the situation aloud and keeps the back hidden.; The guesser says the call and gives a reason. They may talk it over for 10 seconds.; The reader reads the back. A good call earns 1 point. A good reason, which matches the idea on the back, earns 1 point.; If the call is wrong, the guesser still earns the point for a reason that matches the idea. Then the card goes to the discard pile.; The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.; The player with the most points wins. A tie is a shared win. Then talk about which card was hardest.
-- **Printable cards: 12 forecast cards (front is the situation, back is the call and the reason):** Why do forecasters use many runs with tiny changes, and not just one? (back: No start is exact. The spread of the runs shows how sure to be.); Of 50 runs, 47 send a cyclone to Odisha and 3 send it far north. What do you do with the 3? (back: Mention them. The forecast is still sure, but a small chance of another track should be told.); Name the three causes of a wrong forecast. (back: The start, with gaps and faulty readings. The model, with boxes that are too wide. And errors that grow, which is chaos.); A forecaster said 50 out of 100 for rain on 40 days. It rained on 38 of them. Was she reliable? (back: No. About 20 wet days were expected, and 38 is far more. Her chances were too low.); A forecaster always says 100 out of 100 for rain. It rains on 60 of 100 days. Is she reliable? (back: No. A chance of 100 out of 100 must come true every time. She was wrong on 40 days.); A cyclone forms far out in the Bay of Bengal, 500 kilometres from any land station. Which tools can still see it? (back: Satellites, and ships and buoys at sea. A land station is too far away.); The model must guess the air over a wide stretch of open ocean, where nobody took readings. What kind of trouble is that? (back: Trouble with the start, the first of the three causes. More buoys and satellites help.); The readings are perfect, the model is perfect, and the forecast for 20 days ahead still fails. Why? (back: Errors grow, and nobody can measure every last decimal. This is chaos, the third cause.); A farmer asks if it will rain at noon on 14 July, months ahead. Should the forecaster say yes or no? (back: Neither. Only a chance is honest, and the detail of one day is lost far ahead.); Why can better satellites not remove the two-week limit? (back: They improve the start, but errors still grow. Nothing removes that third cause.); Which can be forecast further ahead: a cyclone crossing Odisha, or rain on your street at 3 pm? (back: The cyclone, up to about a week. Big, slow things stay forecastable longer than small, quick ones.); A program trained on forty years of weather maps makes a ten-day forecast in a minute. What do careful forecasters worry about? (back: That it may fail for a storm unlike any it has seen. Weather offices test it next to the physics models.)
+- **Printable cards: 12 forecast cards (front is the situation, back is the call and the reason):** Why do forecasters use many runs with tiny changes, and not just one? (back: No start is exact. The spread of the runs shows how sure to be.); Of 50 runs, 47 send a cyclone to Odisha and 3 send it far north. What do you do with the 3? (back: Mention them. The forecast is still sure, but a small chance of another track should be told.); Name the three causes of a wrong forecast. (back: The start, with gaps and faulty readings. The model, with boxes that are too wide. And errors that grow, which is chaos.); A forecaster said 50 out of 100 for rain on 40 days. It rained on 38 of them. Was she reliable? (back: No. About 20 wet days were expected, and 38 is far more. Her chances were too low.); A forecaster always says 100 out of 100 for rain. It rains on 60 of 100 days. Is she reliable? (back: No. A chance of 100 out of 100 must come true every time. She was wrong on 40 days.); A cyclone forms far out in the Bay of Bengal, 500 kilometres from any land station. Which tools can still see it? (back: Satellites, and ships and buoys at sea. A land station is too far away.); The barometer in a seaside town has fallen all afternoon, and clouds are building from the west. What does that suggest? (back: Air is rising, which cools and makes cloud, so rain may be on the way. The reading is a warning sign.); The readings are perfect, the model is perfect, and the forecast for 20 days ahead still fails. Why? (back: Errors grow, and nobody can measure every last decimal. This is chaos, the third cause.); A farmer asks if it will rain at noon on 14 July, months ahead. Should the forecaster say yes or no? (back: Neither. Only a chance is honest, and the detail of one day is lost far ahead.); The weather office shows your district in orange. What does that colour ask of you? (back: Get ready, as your district officials say. Yellow means watch the weather and red means act now. In an emergency call 112.); Which can be forecast further ahead: a cyclone crossing Odisha, or rain on your street at 3 pm? (back: The cyclone, up to about a week. Big, slow things stay forecastable longer than small, quick ones.); A program trained on forty years of weather maps makes a ten-day forecast in a minute. What do careful forecasters worry about? (back: That it may fail for a storm unlike any it has seen. Weather offices test it next to the physics models.)
 - **Printable score sheet: Score sheet, to copy by hand: one column for each player and 12 rows, one for each card:** For each card, write a tick for a good call and a tick for a good reason.; At the end, add up each column. The player with the most points wins. A tie is a shared win.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the situation on the front and the answer on the back.  
@@ -325,7 +336,7 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
   *Parent does:* Play the game. After each card, spend 10 seconds on the reason: was the problem the start, the model, or growing errors?  
   *Parent says:* Listen to the situation. What call would you make? Which of the three causes is it about?  
   *Child mode:* Listen to the card. Make the call. Give a reason.
-  - Ask: Which two cards were about the same cause? (good: The gap over the ocean and the missing station both come from the start.; The perfect model and the two close runs are both about growing errors.)
+  - Ask: Which card was about growing errors? (good: The perfect model whose forecast for 20 days ahead still fails.; The card about the two-week limit.)
 - **g1s3 (5 min)**  
   *Parent does:* Count the points. Pick the hardest card and explain it to someone who has not played.  
   *Parent says:* Which card was hardest? Can you explain it now?  
@@ -492,9 +503,9 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
    **Answer:** ['boxes', 'a grid of boxes', 'grid boxes']. *Why:* The boxes are about 10 kilometres wide, and there are many layers of them.
 5. (order) Put these steps of making a forecast in order.  
    **Answer:** ['Readings are collected at one moment', 'Readings are blended into a best starting picture', 'The model moves every box a few minutes ahead', 'The step is repeated thousands of times', 'Forecasters read the result']. *Why:* The start comes first. The stepping repeats until the day asked for, and then people read it.
-6. (mcq) A forecast for 8 days ahead needs thousands of short jumps. What happens to a tiny error at the start?  
-   Options: It vanishes after the first step / It is carried through every step / It only matters on the first day / It is fixed by the computer  
-   **Answer:** It is carried through every step. *Why:* Each step starts from the one before, so any error at the start is carried with it all the way.
+6. (mcq) The air holds all the water vapour it can, humidity 100 out of 100. What happens to any more vapour?  
+   Options: It turns into wind / It turns into tiny drops / It stays as vapour for ever / It makes the barometer rise  
+   **Answer:** It turns into tiny drops. *Why:* At 100 the air is full, and any more vapour turns into tiny drops. That is how fog, dew and cloud form.
 7. (count) A model has boxes 10 kilometres wide. How many boxes fit in a line along 500 kilometres?  
    **Answer:** 50. *Why:* 500 divided by 10 is 50.
 8. (write) In your own words, say why even a perfect computer cannot forecast a month of daily weather.  
@@ -509,22 +520,22 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 12. (mcq) A farmer in Madurai wants to plan which crop to sow for the season. Which forecast helps most?  
    Options: The exact hour of tomorrow's first shower / A cloud picture from last week / A seasonal outlook for the monsoon / A report of a storm in another country  
    **Answer:** A seasonal outlook for the monsoon. *Why:* Seasonal outlooks give the chance of a wetter or drier season. They are less sure than tomorrow's forecast, but they match the farmer's question.
-13. (odd) Which is the odd one out, and why? Weather station, buoy, radiosonde, ensemble.  
-   **Answer:** Ensemble. The other three are instruments that take readings. An ensemble is a set of model runs.. *Why:* The first three measure the air or sea. An ensemble is made on a computer from the readings.
+13. (match) Match each warning colour with what it asks of you.  
+   **Answer:** green → no warning; yellow → watch the weather; orange → get ready; red → act now, as your district officials say. *Why:* The four colours turn a forecast into advice that people can act on.
 14. (perspective) A farmer's forecast failed. Was it the forecaster's mistake?  
    **Answer:** Answers vary. A strong answer prefers the forecaster's view, because a chance forecast is judged over many similar days. It says it would count the rainy days among all the 70 out of 100 days.. *Why:* Both views are honest, but a single dry day cannot show that a 70 out of 100 forecast was wrong.
-15. (write) Make up a forecast with a number for tomorrow where you live. Say how you would check it after 20 days.  
-   **Answer:** A forecast with a clear yes or no and a chance, such as '6 in 10 that the afternoon is cloudy'. A check collects the days given the same chance and counts how often it happened.. *Why:* Checking over many days, and not one, is how a chance forecast is judged.
+15. (fill) The four numbers that describe the air are temperature, wind, humidity and ____.  
+   **Answer:** ['pressure', 'air pressure']. *Why:* Air pressure is how hard the air presses on a surface, because of the weight of the air above.
 ### Chaos, ensembles and scores (stretch) (stretch, 15 questions)
 1. (mcq) Which sentence about chaos is right?  
    Options: Chaos means anything can happen / Chaos means the rules are broken / Exact rules can give results that are hard to forecast / Chaos only happens on stormy days  
    **Answer:** Exact rules can give results that are hard to forecast. *Why:* A chaotic system follows exact rules. Tiny differences at the start grow, so the far result cannot be seen.
-2. (truefalse) A pencil balanced on its point falls left or right according to the smallest push, so its fall is hard to forecast.  
-   **Answer:** True. *Why:* True. The rules of motion are exact, but the tiny push at the start decides the result.
+2. (truefalse) A falling barometer often warns that cloud and rain are coming.  
+   **Answer:** True. *Why:* True. Where air is rising, the pressure at the ground falls. Rising air cools and makes cloud.
 3. (count) An error of 1 degree doubles every day. How many degrees is it after 5 days?  
    **Answer:** 32. *Why:* 1, 2, 4, 8, 16, 32. That is 1 times 2 five times, which is 32.
-4. (fill) A single thunderstorm lasts an hour or two, so its place can only be forecast a few ____ ahead.  
-   **Answer:** ['hours']. *Why:* Small, quick things lose their predictability first.
+4. (fill) A satellite sees the top of a cloud. A ____ sends radio waves and sees the rain inside it.  
+   **Answer:** ['radar', 'weather radar']. *Why:* The echo from raindrops shows where the rain is and how heavy it is.
 5. (match) Match each thing with how far ahead its detail can be forecast.  
    **Answer:** a single thunderstorm → a few hours; the path of a cyclone → about a week; a whole season's average → months. *Why:* The bigger and slower the thing, the further ahead we can see it.
 6. (mcq) In 50 runs, 35 show rain. What chance would the forecaster most likely quote?  
@@ -549,8 +560,8 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 14. (mcq) A model with 10 kilometre boxes forecasts a narrow ridge of hills badly. Why?  
    Options: The ridge is narrower than a box, so it is smoothed out / The ridge is too high for the model / Hills do not affect the weather / The computer is too fast  
    **Answer:** The ridge is narrower than a box, so it is smoothed out. *Why:* A feature smaller than a box is lost inside one number. This is the second cause of a wrong forecast.
-15. (truefalse) A forecast for the whole monsoon season is less sure than tomorrow's forecast, and it still helps farmers.  
-   **Answer:** True. *Why:* True. It gives a chance of a wetter or drier season, which is useful for planning even though it cannot say what any one day will do.
+15. (truefalse) A weather saying that nobody has ever tested by counting is as trustworthy as a measured forecast.  
+   **Answer:** False. *Why:* False. A sign is worth as much as its score over many days. The fair test is the same for signs and for instruments.
 ### Faulty scores and open questions (challenge) (challenge, 15 questions)
 1. (mcq) Ten days each had a '10 out of 100' rain chance. It rained on 4 days. What is the best reading?  
    Options: The chances were exactly right / Probably too low: 4 wet days is rare / Ten days can never tell us anything / She must have been told the answer  
@@ -582,10 +593,10 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 13. (mcq) A weather office halves the width of its boxes, from 10 to 5 kilometres. How many boxes does one layer then need?  
    Options: Twice as many / The same number / Four times as many / Half as many  
    **Answer:** Four times as many. *Why:* Each box is twice as long and twice as wide, so four small boxes fit in one old box. The work grows even more, since time steps also shrink.
-14. (odd) Which is the odd one out, and why? Chaos, butterfly effect, ensemble, rolling a fair die.  
-   **Answer:** Rolling a fair die. The other three belong to exact rules where a tiny start difference grows. A fair die has real chance.. *Why:* Chaos is about exact rules that cannot be followed far, and is different from real chance.
-15. (truefalse) A model with no chance in it, started twice from exactly the same numbers, gives the same forecast twice.  
-   **Answer:** True. *Why:* True. The rules are exact, so the same start always gives the same result. Only a different start gives a different forecast.
+14. (count) Sea-level pressure is about 1,013 hectopascals. A cyclone's centre reads 950. How many hectopascals does it fall?  
+   **Answer:** 63. *Why:* 1,013 minus 950 is 63.
+15. (write) Boats were told to stay ashore, and the storm did not come. Give one reason the warning was fair, and one cost.  
+   **Answer:** A fair warning is given before the result is known, from a chance that was real. The cost is a day's catch lost for fishing families.. *Why:* A warning has a cost, so false alarms matter. A warning is still judged over many days, and not by one.
 
 ## Videos
 - **Preparing and Launching a Weather Balloon** (National Weather Service, 2 min) id `dLpyTodmfg8`: To see how a weather balloon carries instruments up into the air to measure the weather. *Check:* Found by search: "Preparing and Launching a Weather Balloon" by National Weather Service, 2 minutes, 12 seconds. Judged by title, channel and length; the description was not read.
@@ -593,53 +604,42 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 - **How are Cyclones formed | Hurricanes and Cyclones** (Curious DNA, 6 min) id `FxF8fPdtGao`: To see how warm sea water builds a cyclone, the storm that forecasts warn about. *Check:* Found by search: "How are Cyclones formed | Hurricanes and Cyclones" by Curious DNA, 5 minutes, 37 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
-1. (mcq) A forecaster needs the wind and temperature 20 kilometres above a city. Which tool reads that high up?  
-   Options: A weather station on the roof of the weather office / A buoy anchored in a nearby sea / A weather balloon carrying a radiosonde / A rain gauge in a village  
+1. (mcq) Humidity is one of the four numbers that describe the air. What does it tell you?  
+   Options: How hard the air above pushes on the ground / How much water vapour is in the air / How fast the air is moving / How hot or cold the air is  
+   **Answer:** How much water vapour is in the air. *Why:* Humidity is the amount of water vapour, the invisible gas form of water, in the air. Pressure, wind and temperature are the other three numbers.
+2. (mcq) The barometer at a school has fallen all afternoon, and clouds are building. What does the falling reading suggest?  
+   Options: The Sun will soon come out / The wind has stopped / The air has become dry / Rain is more likely, because air is rising  
+   **Answer:** Rain is more likely, because air is rising. *Why:* Where air is rising, the pressure at the ground falls. Rising air cools and makes cloud, so a falling barometer often means rain.
+3. (mcq) A forecaster needs the wind and temperature 20 kilometres above a city. Which tool reads that high up?  
+   Options: A weather balloon carrying a radiosonde / A weather station on the roof of the weather office / A buoy anchored in a nearby sea / A rain gauge in a village  
    **Answer:** A weather balloon carrying a radiosonde. *Why:* A balloon lifts instruments through the sky and sends readings by radio. A station, a buoy and a rain gauge sit near the ground or sea.
-2. (mcq) A cyclone is forming far out at sea, where no ship sails. Which tool shows the whole cloud from above?  
-   Options: A weather satellite / A land weather station / A rain gauge in a village / A farmer's wind vane  
+4. (mcq) A cyclone is forming far out at sea, where no ship sails. Which tool shows the whole cloud from above?  
+   Options: A land weather station / A rain gauge in a village / A weather satellite / A farmer's wind vane  
    **Answer:** A weather satellite. *Why:* A satellite looks down on the whole sea at once. Land stations and gauges only read the place where they stand.
-3. (mcq) Why do forecasters want all the readings taken at the same moment?  
-   Options: Instruments only work at midnight and noon / Readings from one hour are always more correct / A model cannot use more than one number / Air moves, so readings from different times give a mixed-up picture  
-   **Answer:** Air moves, so readings from different times give a mixed-up picture. *Why:* A snapshot is like one photograph. Readings taken at different times show the air in different places and would not fit together.
-4. (mcq) A model has boxes 10 kilometres wide. A thunderstorm cloud is 3 kilometres wide. What follows?  
-   Options: The model draws the cloud exactly / It cannot see the cloud well, so it uses rough rules / The model ignores all clouds / The forecast is perfect for that day  
+5. (mcq) A model has boxes 10 kilometres wide. A thunderstorm cloud is 3 kilometres wide. What follows?  
+   Options: The model draws the cloud exactly / The model ignores all clouds / The forecast is perfect for that day / It cannot see the cloud well, so it uses rough rules  
    **Answer:** It cannot see the cloud well, so it uses rough rules. *Why:* A feature smaller than a box is hidden inside one number. The model has to guess what such clouds do, which is one cause of a wrong forecast.
-5. (mcq) Why does a model need thousands of short jumps to forecast ten days ahead?  
-   Options: Each step is a different weather office / Computers can only count to a few minutes / Ten days is too short for a model / Each step covers a few minutes, and the next starts from it  
+6. (mcq) Why does a model need thousands of short jumps to forecast ten days ahead?  
+   Options: Each step is a different weather office / Each step covers a few minutes, and the next starts from it / Computers can only count to a few minutes / Ten days is too short for a model  
    **Answer:** Each step covers a few minutes, and the next starts from it. *Why:* The laws of motion and heat are used to move every box ahead a few minutes. The result of each step becomes the start of the next.
-6. (mcq) Why are new readings blended with the model's own last forecast, and not put in raw?  
-   Options: Raw readings have gaps and errors, so the boxes would not fit / The model prefers its own numbers to real ones / Raw readings are always too high / It saves paper  
-   **Answer:** Raw readings have gaps and errors, so the boxes would not fit. *Why:* Wind blowing into a box with no way out makes nonsense. Blending gives a start that fits together and is trusted by how good each reading is.
 7. (mcq) Two runs of a model with no chance in it start a tiny rounding apart. A week on, they differ. Why?  
    Options: Real chance decided the weather / The computer made a mistake in one run / The rules are exact, and a small difference grows step by step / Rounding always gives wrong answers  
    **Answer:** The rules are exact, and a small difference grows step by step. *Why:* This is chaos. The same start would give the same forecast every time, but a tiny difference at the start can grow into a big one.
-8. (mcq) Better satellites and balloons are added. Which cause of wrong forecasts do they help most?  
-   Options: Growing errors, which they remove completely / The start: gaps and faulty readings / Smaller boxes in the model / The speed of the computer  
-   **Answer:** The start: gaps and faulty readings. *Why:* More and better readings improve the starting picture. They cannot remove the growth of errors, and they do not change the boxes.
-9. (truefalse) If the weather follows exact rules, a perfect computer could forecast the daily weather a year ahead.  
-   **Answer:** False. *Why:* False. Nobody can measure the start to every last decimal, and tiny errors grow. So even a perfect model fails after about two weeks.
-10. (mcq) Out of 40 runs of one model, 36 send a cyclone to the same coast. What can the forecaster say?  
-   Options: The 4 runs are the true ones / She must wait until all 40 agree / She should warn the other coast instead / She can warn that coast with good confidence  
+8. (mcq) Out of 40 runs of one model, 36 send a cyclone to the same coast. What can the forecaster say?  
+   Options: She can warn that coast with good confidence / The 4 runs are the true ones / She must wait until all 40 agree / She should warn the other coast instead  
    **Answer:** She can warn that coast with good confidence. *Why:* Most runs agree, so small errors did not change the track much. A few runs elsewhere still show some doubt, so she keeps watching.
-11. (mcq) Runs fan out, half towards Odisha and half towards Andhra Pradesh. What is the honest message?  
-   Options: Choose the coast with the nicer weather / Wait for one run to prove right / Either coast could be hit, so warn both and update often / The forecast is useless  
-   **Answer:** Either coast could be hit, so warn both and update often. *Why:* The spread is information. It tells people how unsure the best forecast is, so they can prepare in both places.
-12. (mcq) A forecaster gave '20 out of 100' for rain on 50 days. It rained on 10 of them. What does this suggest?  
-   Options: Her chances were too high / Reliable: 20 out of 100 of 50 days is 10 / One day tells us nothing, so no judgement is possible / Her chances were too low  
+9. (mcq) A forecaster gave '20 out of 100' for rain on 50 days. It rained on 10 of them. What does this suggest?  
+   Options: Her chances were too high / One day tells us nothing, so no judgement is possible / Her chances were too low / Reliable: 20 out of 100 of 50 days is 10  
    **Answer:** Reliable: 20 out of 100 of 50 days is 10. *Why:* 20 per cent of 50 is 10, and 10 days were wet. A reliable forecaster is judged over many days of the same chance.
-13. (mcq) A forecaster said '90 out of 100' for rain. It stayed dry. Was she surely wrong?  
-   Options: Yes, because dry means wrong / No, because forecasts are never checked / Yes, because she should have said 100 / No. One day cannot tell. Check all her 90 out of 100 days  
-   **Answer:** No. One day cannot tell. Check all her 90 out of 100 days. *Why:* A forecast of 90 out of 100 is expected to be dry about 1 day in 10. Only many such days show whether her numbers are honest.
-14. (mcq) Which is easiest to forecast months ahead?  
-   Options: Whether this year's monsoon will be wetter than usual / Which street gets a shower on 14 July / The exact minute a storm starts next month / Whether a particular cloud forms at noon  
+10. (mcq) Which is easiest to forecast months ahead?  
+   Options: Which street gets a shower on 14 July / The exact minute a storm starts next month / Whether this year's monsoon will be wetter than usual / Whether a particular cloud forms at noon  
    **Answer:** Whether this year's monsoon will be wetter than usual. *Why:* Big, slow patterns such as a whole season can be forecast as an average. Small, quick things lose their detail within hours or days.
-15. (mcq) Why can the ocean help forecasters look months ahead?  
-   Options: It never changes at all / It forecasts for the air / It holds heat for months, so it changes slowly / Its waves are faster than air  
-   **Answer:** It holds heat for months, so it changes slowly. *Why:* Warm or cool patches in the sea last for months and change the weather above them, so they carry a kind of memory.
-16. (mcq) Humidity is one of the four numbers that describe the air. What does it tell you?  
-   Options: How hard the air above pushes on the ground / How much water vapour is in the air / How fast the air is moving / How hot or cold the air is  
-   **Answer:** How much water vapour is in the air. *Why:* Humidity is the amount of water vapour, the invisible gas form of water, in the air. Pressure, wind and temperature are the other three numbers.
+11. (mcq) A district is shown in orange on the weather office's warning map. What does orange ask of you?  
+   Options: Get ready, as your district officials advise / Nothing, because there is no warning / Watch the weather only / Act now  
+   **Answer:** Get ready, as your district officials advise. *Why:* Green means no warning, yellow means watch the weather, orange means get ready and red means act now.
+12. (mcq) A fisher reads the swell and says a rough day is coming. How can anyone judge such a sign fairly?  
+   Options: Trust it, because it is old / Write it down first, then keep score over many days / Ignore it, because it is not an instrument / Judge it after one day  
+   **Answer:** Write it down first, then keep score over many days. *Why:* A sign is worth as much as its score over many days. The same fair test suits instruments and signs.
 
 ## Applications
 - The coasts of Odisha, Andhra Pradesh and Tamil Nadu get cyclone warnings days ahead. The forecast cone and the runs that make it are what a district official reads when deciding whether to move people to shelters.
@@ -654,7 +654,7 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 - Watch the evening sky from a window. Notice whether the clouds are moving and which way. Say what you would forecast for the next hour.
 - Look at a newspaper's weather map. Find a city where no temperature is printed. Notice how the map leaves gaps.
 - On a news report about a cyclone, look for a map with a cone. Notice that the cone gets wider far from today.
-- On a clear night, look at the sky and try to count how many of the lights are planes. Satellites, planes and stars look different. Notice how a moving light crosses the sky without blinking. Do this from a terrace or window with a grown-up.
+- Look at the district warning map on the news or a weather app. Find the colours green, yellow, orange and red, and say what each one asks people to do.
 - Look at a flag or ribbon tied to a tall pole or chimney. Notice the wind direction at the top and compare it with the wind at your own height.
 
 ## Open questions
@@ -669,11 +669,12 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 - If the forecast says 70 out of 100 for rain, would you carry an umbrella? What would make you change your mind?
 - Who do you know who reads the sky or the wind to plan their day? What do they look for?
 - If you could know the weather three weeks ahead, who would want to know it first, and why?
+- Which of the four numbers, temperature, wind, humidity or pressure, would you check first before a long walk, and why?
 
 ## Jokes
 - Why did the forecaster carry both a sunhat and an umbrella? *She said 50 out of 100, and she believes in both.*
 - What is a forecaster's favourite number? *Seventy. It is a sure maybe.*
-- Why did the weather balloon go to school? *To get a higher education.*
+- Why does a radiosonde come down under a parachute? *Because what goes up must come down, and a soft landing keeps the instruments safe.*
 - What do you call a forecast of 100 out of 100 rain in Cherrapunji? *A good guess.*
 - Why did the forecaster take a ladder to work? *She wanted to check the high pressure.*
 - How does a forecaster pay for her coffee? *With a chance of change.*
@@ -686,6 +687,7 @@ Deepa pinned the torn red balloon to the wall beside the calendar. She ruled fou
 - A model has boxes 10 kilometres wide. The Earth's surface is about 510 million square kilometres. How many boxes cover one layer, and how many across 100 layers? **5.1 million boxes in one layer, and 510 million across 100 layers.**. One box covers 10 times 10, which is 100 square kilometres. So 510 million square kilometres hold 5.1 million boxes. Times 100 layers is 510 million. (queues `math.number-sense.place-value.L5`)
 - A weather balloon climbs at 5 metres each second. How many minutes does it take to reach 30 kilometres? **100 minutes.**. 30 kilometres is 30,000 metres. 30,000 divided by 5 is 6,000 seconds. 6,000 divided by 60 is 100 minutes. (queues `math.fractions.ratio-and-proportion.L5`)
 - A rain gauge opening is 8 centimetres wide. How many millilitres make a 2 millimetre shower on it? Use 3.14 for pi. **About 10 millilitres.**. The radius is 4 centimetres. The area is 3.14 times 4 times 4, about 50 square centimetres. The depth is 0.2 centimetres. So the volume is 50 times 0.2, about 10 millilitres. (queues `math.area-perimeter.area.L5`)
+- At sea level the air presses with about 1 kilogram on each square centimetre. A notebook page is 20 centimetres by 15 centimetres. About how much air rests on the page? **About 300 kilograms.**. The page covers 20 times 15, which is 300 square centimetres. Each square centimetre carries about 1 kilogram, so 300 times 1 is about 300 kilograms. (queues `math.area-perimeter.area.L5`)
 
 ## Song
 Which Way Does the Wind Go? (sci.weather.L5): Topic-level song

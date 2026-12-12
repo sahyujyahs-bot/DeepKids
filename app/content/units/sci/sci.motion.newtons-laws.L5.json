@@ -3,12 +3,12 @@
  "title": "Newton's three laws: every push has a partner push, and how rockets and balloons use it",
  "level": 5,
  "summary": {
-  "text": "Blow up a balloon and let it go, and it shoots across the room. Tie the end shut, and the same balloon with the same air inside does not move at all. What is the difference? In this lesson you test both balloons on a thread track and work out Newton's third law: when one thing pushes another, the other pushes back just as hard. Then you put Newton's three laws together to explain walking, rowing, squids and rockets, and find out where the laws stop working.",
+  "text": "Blow up a balloon and let it go, and it shoots across the room, but tie the end shut and it does not move at all. What is the difference, when the air inside is the same? In this lesson you test both balloons on a thread track and work out Newton's third law. When one thing pushes another, the other pushes back just as hard. Then you put Newton's three laws together to explain walking, rowing, squids and rockets, and find out where the laws stop working.",
   "art": "A balloon on a straw sliding along a taut thread, with its nozzle pointing back and a small streamer blown backward behind it."
  },
  "intro": {
   "hook": "Blow up a balloon and let it go. It zips across the room. Blow it up again and tie the end shut. Now it goes nowhere. The air inside is the same. What is different?",
-  "text": "Guess first, and say why. Then try both balloons on a thread stretched across your room. The answer rests on a law that Isaac Newton printed in 1687. A push never comes alone. Every push has a partner push. That one law explains how you walk, how a snake boat is rowed, how a squid swims and how a rocket climbs where there is no air. Today you will test it, and then find out why the two partner pushes never cancel each other.",
+  "text": "Guess first, and say why. Then try both balloons on a thread stretched across your room. The answer rests on a law that Isaac Newton printed in 1687. A push never comes alone. Every push has a partner push. That one law explains how you walk, how a snake boat is rowed and how a squid swims. It also explains how a rocket climbs where there is no air. Today you will test it, and then find out why the two partner pushes never cancel each other.",
   "art": "A child with a balloon on a thread track across a room, a peg holding the nozzle shut, and a second balloon already flying along a second thread."
  },
  "outcomes": [
@@ -39,7 +39,7 @@
   {
    "concept": "First law: a thing keeps doing what it is doing until a net force acts on it",
    "status": "defined",
-   "definition": "Newton's first law says that a thing at rest stays at rest, and a moving thing keeps moving in a straight line at a steady speed, unless a net force acts on it.",
+   "definition": "Newton's first law says that a thing at rest stays at rest unless a net force acts on it. A moving thing keeps moving in a straight line at a steady speed unless a net force acts.",
    "description": "Flick a carrom striker across a board dusted with powder. The striker glides a long way. On a rough floor the same flick carries it a hand's width. The rougher the surface, the sooner the striker stops. So what stops it is friction, the rubbing force of the surface. With less and less friction, the striker goes further and further. With none, the striker would never stop. This is Newton's first law. A thing does not need a force to keep moving. A thing needs a net force only to change its motion: to start, stop, speed up, slow down or turn. The tendency of every thing to keep its motion is called inertia.",
    "examples": [
     "When a bus brakes hard, the standing passengers lurch forward. Their bodies simply keep moving while the bus slows under their feet.",
@@ -58,8 +58,8 @@
    "description": "The first law says a net force changes motion. The second law says by how much. Mass is the amount of matter in a thing, counted in kilograms. Push an empty shopping trolley and a full one equally hard. The empty one picks up speed quickly, and the full one slowly. Scientists measure 'picking up speed' as acceleration: the speed gained in each second. The second law is a division. Acceleration equals net force divided by mass. A net force of 60 newtons on a trolley of 20 kilograms gives 60 divided by 20, which is 3. The trolley gains 3 metres per second of speed in every second. The same force on 60 kilograms gives only 1 metre per second in every second.",
    "examples": [
     "Double the net force on the same trolley and the acceleration doubles, from 3 to 6 metres per second in every second.",
-    "A cricket ball and a tennis ball thrown with the same force leave the hand at different speeds, because the cricket ball has more than twice the mass.",
-    "A loaded lorry takes far longer to reach speed, and far longer to stop, than a car with the same push or the same braking force."
+    "Throw a cricket ball and a tennis ball with the same force. The tennis ball leaves the hand faster, because the cricket ball has more than twice the mass.",
+    "A loaded lorry takes far longer to reach speed than a car given the same push. It also takes far longer to stop with the same braking force."
    ],
    "perspectives": [],
    "one_view": "The second law is measured with carts and force sensors in schools everywhere. Why mass resists a push at all is an open question, listed at the end of this lesson.",
@@ -69,7 +69,7 @@
   {
    "concept": "Third law: if A pushes B, then B pushes A just as hard, the opposite way",
    "status": "defined",
-   "definition": "Newton's third law says that forces always come in pairs. If thing A pushes or pulls thing B, then B pushes or pulls A with a force of the same size in the opposite direction, at the same moment.",
+   "definition": "Newton's third law says that forces always come in pairs. If thing A pushes or pulls thing B, then B pushes or pulls A at the same moment. The two forces have the same size and opposite directions.",
    "description": "Now the law this lesson is about. Press your palm hard against a wall. Your palm is squashed flat. Something is pressing on your hand, and it can only be the wall. Whenever you push the wall, the wall pushes you. Push with 50 newtons, and the wall pushes back with 50 newtons. The two forces together are called a pair. A good habit is to say the pair as two short sentences. 'My hand pushes the wall.' 'The wall pushes my hand.' You can measure a pair. Hook two spring balances together and pull one, while a friend just holds the other. A spring balance shows a pull in newtons. Both balances always show the same number.",
    "examples": [
     "A foot kicks a football with 200 newtons. During the kick the football pushes back on the foot with 200 newtons.",
@@ -114,7 +114,7 @@
   {
    "concept": "Equal forces can make very unequal changes, because each thing has its own mass",
    "status": "defined",
-   "definition": "The two forces of a pair are equal. The acceleration each force causes is that force divided by the mass of the thing it acts on, so the lighter thing changes its motion more.",
+   "definition": "The two forces of a pair are equal. The acceleration each force causes is that force divided by the mass of the thing it acts on. So the lighter thing changes its motion more.",
    "description": "If the forces of a pair are equal, why do the two things often behave so differently? Two skaters stand face to face on smooth ice. Meena has a mass of 40 kilograms. Her uncle has a mass of 60 kilograms. They push each other apart with 60 newtons for one second. Use the second law on each skater separately. Meena's acceleration is 60 divided by 40, which is 1.5. Her uncle's is 60 divided by 60, which is 1. After that second, Meena glides away at 1.5 metres per second, and her uncle glides the other way at 1 metre per second. The forces were exactly equal. The changes of motion were not, because the masses were not.",
    "examples": [
     "A bat and a ball push each other equally hard. The light ball flies off, and the heavy bat barely slows.",
@@ -155,7 +155,7 @@
    "definition": "Anything that moves itself along does so by pushing something else backward. The forward push it receives is the partner of that backward push.",
    "description": "Now use the third law on moving about. When you walk, your foot presses the floor and pushes it backward. The floor pushes your foot forward, and that forward push is what moves you. You can check this on a wet bathroom floor. The foot slips, the floor cannot be pushed back, and you get no push forward. A rower dips the oar and drives water towards the back of the boat. The water pushes the oar, and so the boat, towards the front. A squid draws sea water into her body and squirts it out through a narrow funnel. The water goes one way and the squid goes the other. Every swimmer, runner, bird and boat moves forward by sending something backward.",
    "examples": [
-    "On Punnamada Lake in Alappuzha, a snake boat with close to a hundred rowers is driven forward by all the paddles pushing water backward on the same beat.",
+    "On Punnamada Lake in Alappuzha, a snake boat carries close to a hundred rowers. All the paddles push water backward on the same beat, and the boat is driven forward.",
     "A fish sweeps her tail from side to side and sends water backward. A frog kicks water backward with both hind feet.",
     "A swimmer who pushes off the wall of the pool is pushed away by the wall."
    ],
@@ -203,16 +203,16 @@
    "concept": "A rocket is pushed by the gas it throws out, so it needs no air to push against",
    "status": "defined",
    "definition": "A rocket burns fuel and sends hot gas out of its tail at great speed. The gas pushes the rocket forward. The size of this push, called thrust, is the mass of gas sent out each second multiplied by its speed.",
-   "description": "A rocket is the astronaut's spanner and the balloon's air on a huge scale. It carries fuel, burns it, and sends the hot gas out of its tail. The rocket pushes the gas down. The gas pushes the rocket up. Take a rocket with a mass of 100 tonnes. Each second it sends out 600 kilograms of gas at 3,000 metres per second. The thrust is 600 times 3,000, which is 1,800,000 newtons. The rocket's weight is close to 981,000 newtons. The net force is the difference, 819,000 newtons, upward. The second law gives the acceleration: 819,000 divided by 100,000 kilograms is about 8 metres per second in every second. As fuel burns away, the mass falls, and the acceleration grows.",
+   "description": "A rocket is the astronaut's spanner and the balloon's air on a huge scale. It carries fuel, burns it, and sends the hot gas out of its tail. The rocket pushes the gas down. The gas pushes the rocket up. Take a rocket with a mass of 100 tonnes. Each second it sends out 600 kilograms of gas at 3,000 metres per second. The thrust is 600 times 3,000, which is 1,800,000 newtons. The rocket's weight is close to 981,000 newtons. The net force is the difference, 819,000 newtons, upward. The second law gives the acceleration. Divide 819,000 newtons by the mass in kilograms, which is 100,000. The answer is about 8 metres per second in every second. As fuel burns away, the mass falls, and the acceleration grows.",
    "examples": [
-    "The Saturn V rocket that carried people to the Moon burned about 13 tonnes of fuel each second at lift-off, for a thrust of about 34 million newtons.",
+    "The Saturn V rocket carried people to the Moon. At lift-off it burned about 13 tonnes of fuel each second, for a thrust of about 34 million newtons.",
     "A rocket engine gives a little more thrust in empty space than on the ground, because no outside air presses back on its nozzle.",
-    "India's LVM3 rocket, which launched Chandrayaan-3 from Sriharikota in 2023, weighed about 640 tonnes at lift-off, and most of that was fuel."
+    "India's LVM3 rocket, which launched Chandrayaan-3 from Sriharikota in 2023, weighed close to 640 tonnes at lift-off, and most of that was fuel."
    ],
    "perspectives": [
     {
      "who": "Konstantin Tsiolkovsky, a schoolteacher in the Russian town of Kaluga, in 1903",
-     "explanation": "He had been nearly deaf since childhood and had taught himself from library books. He worked out how the final speed of a rocket depends on the speed of its gas and on how much of its mass is fuel. He argued that rockets could reach space, when almost nobody took the idea seriously."
+     "explanation": "He had been nearly deaf since childhood and had taught himself from library books. He worked out what sets the final speed of a rocket. It depends on the speed of the gas and on how much of the rocket's mass is fuel. He argued that rockets could reach space, when almost nobody took the idea seriously."
     },
     {
      "who": "Robert Goddard, an American physicist, from about 1915",
@@ -235,7 +235,7 @@
    "perspectives": [
     {
      "who": "The smiths and rocket soldiers of Mysore, and Indian historians of technology such as Roddam Narasimha",
-     "explanation": "The smiths, whose names are not recorded, solved a hard problem of materials with the good iron of the region. Narasimha, an aerospace scientist in Bengaluru, studied the surviving rockets and argued that they were a true step forward in rocket design, made in India."
+     "explanation": "The names of the smiths are not recorded. They solved a hard problem with the good iron of the region. Narasimha was an aerospace scientist in Bengaluru. He studied the rockets that survive, and argued that they were a real advance in rocket design, made in India."
     },
     {
      "who": "The people the rockets were used against, in Mysore's wars and afterwards in Europe and America",
@@ -249,7 +249,7 @@
    "concept": "Thumba, 1963: India's space rockets began in a fishing village in Kerala",
    "status": "defined",
    "definition": "On 21 November 1963 a small research rocket was launched from Thumba, near Thiruvananthapuram. It was the first launch of India's space programme.",
-   "description": "India's space rockets began peacefully, on a beach. Thumba is a fishing village near Thiruvananthapuram. Scientists led by Vikram Sarabhai wanted the site because it lies close to the Earth's magnetic equator, a good place to study the upper air. The land held homes and the church of St Mary Magdalene. By the usual telling, the Bishop of Trivandrum, Peter Bernard Pereira, asked his congregation one Sunday whether they would give up the church and the land for science, and the fishing families agreed. They moved to a new village nearby. The church became the first workshop and office. On the evening of 21 November 1963, a small rocket rose from the beach. High up, it let out a cloud of sodium vapour that glowed orange in the dusk.",
+   "description": "India's space rockets began peacefully, on a beach. Thumba is a fishing village near Thiruvananthapuram. Scientists led by Vikram Sarabhai wanted the site because it lies close to the Earth's magnetic equator, a good place to study the upper air. The land held homes and the church of St Mary Magdalene. By the usual telling, the Bishop of Trivandrum, Peter Bernard Pereira, spoke to his congregation one Sunday. He asked whether they would give up the church and the land for science. The fishing families agreed. They moved to a new village nearby. The church became the first workshop and office. On the evening of 21 November 1963, a small rocket rose from the beach. High up, it let out a cloud of sodium vapour that glowed orange in the dusk.",
    "examples": [
     "The first rocket, a Nike-Apache, was supplied by the United States, and its sodium instrument came from France. The team at Thumba put it together and launched it.",
     "By the usual telling, rocket parts were carried to the launch pad on a bicycle. Accounts differ on some details of those first days.",
@@ -295,7 +295,7 @@
    "concept": "The Earth itself is a turning viewpoint, and Foucault's pendulum shows it",
    "status": "defined",
    "definition": "A Foucault pendulum is a heavy weight on a long wire, free to swing in any direction. The line of its swing slowly turns over the floor, because the Earth is turning underneath.",
-   "description": "The ground under you is not a perfectly steady viewpoint, because the Earth turns once a day. In 1851 the French scientist Léon Foucault found a way to show this indoors. In the Panthéon, a tall domed building in Paris, he hung a 28 kilogram ball on a steel wire 67 metres long and set it swinging. A swinging pendulum keeps to its own line unless a sideways force acts, as the first law says. Yet hour by hour the line of the swing crept round over the floor, about 11 degrees each hour. No force was turning the pendulum. The floor, with Paris and the whole Earth, was turning under it. At Paris a full turn takes about 32 hours. Nearer the equator the creeping is slower.",
+   "description": "The ground under you is not a perfectly steady viewpoint, because the Earth turns once a day. In 1851 the French scientist Léon Foucault found a way to show this indoors. The Panthéon is a tall domed building in Paris. Under its dome he hung a 28 kilogram ball on a steel wire 67 metres long, and set it swinging. A swinging pendulum keeps to its own line unless a sideways force acts, as the first law says. Yet hour by hour the line of the swing crept round over the floor, about 11 degrees each hour. No force was turning the pendulum. The floor, with Paris and the whole Earth, was turning under it. At Paris a full turn takes about 32 hours. Nearer the equator the creeping is slower.",
    "examples": [
     "A Foucault pendulum hangs in the new Parliament building in New Delhi. There a full turn takes about 50 hours.",
     "At the North Pole the line of swing would go round once in 24 hours. On the equator it would not turn at all.",
@@ -318,7 +318,7 @@
    "concept": "The laws earned trust by predicting a comet's return and an unseen planet",
    "status": "defined",
    "definition": "A scientific law is trusted most when it predicts something nobody has yet seen, and the thing is then found. Newton's laws did this for Halley's comet and for the planet Neptune.",
-   "description": "Why did the world come to trust these laws? They said what would happen before it happened. In 1705 Edmond Halley used them to argue that the comets of 1531, 1607 and 1682 were one comet on a long loop, due back about 1758. Halley died before then. Before then, three people in Paris set out to fix the date: Alexis Clairaut, Jérôme Lalande and Nicole-Reine Lepaute. For months they worked out by hand how the pulls of Jupiter and Saturn would delay the comet. They predicted that it would pass the Sun in mid-April 1759, give or take a month. It passed on 13 March. In 1846 the laws pointed to an unseen planet tugging at Uranus. Astronomers looked there and found Neptune.",
+   "description": "Why did the world come to trust these laws? They said what would happen before it happened. In 1705 Edmond Halley used them on the comets seen in 1531, 1607 and 1682. He argued that they were one comet on a long loop, due back about 1758. Halley died before then. Before then, three people in Paris set out to fix the date: Alexis Clairaut, Jérôme Lalande and Nicole-Reine Lepaute. For months they worked out by hand how the pulls of Jupiter and Saturn would delay the comet. They predicted that it would pass the Sun in mid-April 1759, give or take a month. It passed on 13 March. In 1846 the laws pointed to an unseen planet tugging at Uranus. Astronomers looked there and found Neptune.",
    "examples": [
     "Urbain Le Verrier in France and John Couch Adams in England each worked out where the unseen planet should be. Johann Galle in Berlin found Neptune on the night Le Verrier's letter reached him.",
     "Halley's comet last passed the Sun in 1986, and is due again in 2061.",
@@ -344,8 +344,8 @@
    "description": "Newton did not start from nothing. In Greece, about 350 BCE, Aristotle taught that a thing moves only while something keeps pushing it. That matched carts and ploughs, and it was believed for many centuries. Others doubted it. In China, a text of the Mohist school from about the 300s BCE says that motion stops because of an opposing force. In India, thinkers of the Vaisheshika school described vega. Vega is a quality given to an arrow by the bow, which keeps the arrow going until something stops it. Ibn Sina in Persia, about 1020 CE, wrote that a thrown thing would never stop in empty space. Galileo in Italy and Descartes in France came closer still in the 1600s. Newton joined these threads and added the second and third laws.",
    "examples": [
     "Aristotle said a thrown stone keeps going because the air rushes round behind and pushes it. John Philoponus of Alexandria, about 530 CE, pointed out that air mostly gets in the way.",
-    "Jean Buridan in Paris, about 1350 CE, called the thing given to a thrown stone 'impetus', and said it grows with the stone's weight and speed.",
-    "Galileo rolled balls down one smooth slope and up another, and argued that on a level, perfectly smooth floor a ball would roll on without end."
+    "Jean Buridan in Paris, about 1350 CE, called the thing given to a thrown stone 'impetus'. He said it grows with the stone's weight and speed.",
+    "Galileo rolled balls down one smooth slope and up another. He argued that on a level, perfectly smooth floor a ball would roll on without end."
    ],
    "perspectives": [
     {
@@ -387,7 +387,7 @@
    "concept": "Which comes first, the push or the push back? Neither, and the deeper rule is about momentum",
    "status": "idea",
    "definition": "The two forces of a pair arise together, and neither causes the other. For fast-moving electric charges the two forces need not be equal at each instant. A deeper rule, that total momentum stays the same, still holds.",
-   "description": "The old words 'action' and 'reaction' suggest that one force comes first and the other answers it. That is not what happens. When your hand meets the wall, there is one meeting with two sides. Swap the names, and nothing changes. There is also a limit to the pair rule. No push can cross space faster than light. So for things far apart, or for electric charges moving very fast, the two forces need not match at each instant. Physicists then use a deeper rule. Every moving thing has momentum, which is its mass multiplied by its velocity. In any meeting, the total momentum stays the same. For the fast charges, some momentum is carried for a while by the electric and magnetic field between them.",
+   "description": "The old words 'action' and 'reaction' suggest that one force comes first and the other answers it. That is not what happens. When your hand meets the wall, there is one meeting with two sides. Swap the names, and nothing changes. There is also a limit to the pair rule. No push can cross space faster than light. So for things far apart, or for electric charges moving very fast, the two forces need not match at each instant. Physicists then use a deeper rule. Every moving thing has momentum, which is its mass multiplied by its velocity. Velocity is speed together with direction. In any meeting, the total momentum stays the same. For the fast charges, some momentum is carried for a while by the electric and magnetic field between them.",
    "examples": [
     "Clap your hands. Neither hand hits 'first'. Each feels the other at the same moment.",
     "Light carries momentum. Sunlight pushes very gently on everything it strikes, and spacecraft with large thin 'solar sails' have been pushed along by it.",
@@ -410,11 +410,11 @@
  "agreed": [
   {
    "text": "A rocket engine gives more thrust in empty space than at the ground.",
-   "evidence": "Engines are fired inside large chambers from which the air has been pumped out, and the thrust is measured on a frame fitted with force gauges. The reading is higher than in open air, because no outside air presses back on the gas leaving the nozzle. Every spacecraft that changes course far from the Earth confirms it."
+   "evidence": "Engines are fired inside large chambers from which the air has been pumped out. The thrust is measured on a frame fitted with force gauges. The reading is higher than in open air, because no outside air presses back on the gas leaving the nozzle. Every spacecraft that changes course far from the Earth confirms it."
   },
   {
    "text": "When a cannon, a fire hose or a fielder's arm sends something forward, the sender is pushed backward at the same moment.",
-   "evidence": "Firefighters train to hold a hose with two or three people, because the water leaving the nozzle pushes the hose back with a force that can be measured on a gauge. Force plates under the feet of bowlers and throwers record the backward push on the body at the instant of release."
+   "evidence": "Firefighters train to hold a hose with two or three people. The water leaving the nozzle pushes the hose back, with a force that can be measured on a gauge. Force plates under the feet of bowlers and throwers record the backward push on the body at the instant of release."
   },
   {
    "text": "In a crash between a heavy vehicle and a light one, the two forces are equal at every instant.",
@@ -430,7 +430,7 @@
    "claim": "Newton's third law is exactly true for every pair of forces, at every instant.",
    "who": "Most school textbooks, against physicists such as Richard Feynman in his Lectures on Physics",
    "for": "For things that touch, for spring balances and for gravity at ordinary distances, the two forces are equal as closely as anyone can measure.",
-   "against": "For fast-moving electric charges and for things very far apart, the two forces need not be equal at each instant. Some momentum is carried by the field in between. The rule that total momentum stays the same still holds.",
+   "against": "When electric charges move very fast, or two things are very far apart, the two pushes can differ for a short time. The field between them carries the difference as momentum, and none of it is lost.",
    "status": "rejected",
    "context": "Physicists agree that the simple law is an excellent everyday rule and not the deepest one."
   },
@@ -445,7 +445,7 @@
   {
    "claim": "Newton's second law changes at extremely small accelerations, and this explains how the outer stars of galaxies move.",
    "who": "Mordehai Milgrom, since 1983, and a minority of physicists",
-   "for": "A small change to the second law at tiny accelerations fits the speeds of stars at the edges of many galaxies, with no unseen matter needed.",
+   "for": "A small change to the second law at tiny accelerations fits the speeds of stars at the edges of many galaxies. No unseen matter is needed.",
    "against": "Most astronomers prefer dark matter, because it also accounts for how galaxies cluster and how they bend light. The changed law fits those less well. No test has yet decided between them.",
    "status": "minority",
    "context": "Even the most tested laws in physics are still being questioned at their edges."
@@ -617,7 +617,7 @@
  "open_questions": [
   {
    "q": "Why does mass resist being pushed?",
-   "why_open": "Physicists measure inertia exactly and use it every day. A field named after Peter Higgs gives some particles their mass. Most of the mass of ordinary matter comes from the energy that binds the parts of each proton together. Why any of this should resist a push has no complete answer."
+   "why_open": "Physicists measure inertia exactly and use it every day. A field named after Peter Higgs gives some particles their mass. Most of the mass of ordinary matter comes from the energy that binds together the tiny parts deep inside every atom. Why any of this should resist a push has no complete answer."
   },
   {
    "q": "What makes a viewpoint steady?",
@@ -657,7 +657,7 @@
  },
  "playtest": {
   "note": "Deep part rewritten for readability on 12 Dec 2026 (same facts, clearer order: force and net force, the first law, the second law, the third law, why pairs do not cancel, the book on the table, equal forces and unequal changes, gravity pairs, walking and rowing, nothing to push on, the balloon, the rocket, Mysore, Thumba, the steady viewpoint, Foucault, predictions, before Newton, where the laws stop, push and push back). Written on paper and not yet tried by a person. The Balloon Track uses balloons, thread, a drinking straw, tape and a clothes peg, with no flame, no mains electricity and no hot water. A burst balloon is a choking risk: a grown-up picks up every piece at once and keeps pieces from children under 8. Check for latex allergy and use a non-latex balloon if needed. The old single card on India's rockets is now two cards. The Mysore card names the rockets as weapons and acknowledges the harm. The Thumba card credits the Bishop of Trivandrum (Peter Bernard Pereira) and the fishing families, 'by the usual telling', and keeps only the bicycle (the bullock cart photograph commonly shown is from a 1981 satellite, so it is left out). A Foucault card is new. Sums recomputed in this pass: 60/40 and 60/60 for the skaters, 1 x 5 / 80 = 0.0625 metres per second for the astronaut, thrust 1,800,000, weight 981,000, net 819,000 newtons and 8.19 metres per second each second for the rocket, Paris pendulum 11.3 degrees an hour and 31.8 hours, Delhi about 50 hours.",
-  "main_investigation": "The Balloon Track. Tie about 4 metres of smooth thread tightly between two heavy chairs at waist height, and hang a bright paper flag on the thread so that everyone can see it. Slide a drinking straw onto the thread before you tie the second end. Tape a balloon along the straw with its nozzle pointing back along the thread. Blow up the balloon and hold the nozzle shut with a clothes peg. First guess what each test will do, and say why. Test A: with the peg still on, let go of the balloon. It should not move. Test B: take the peg off. The balloon should shoot along the thread, and a strip of tissue paper held just behind the nozzle should blow backward. Measure how far the balloon goes. Test C: blow the balloon up bigger, measuring round it with a piece of string, and measure again. Test D: tape two coins to the straw and run it again. Do each test three times and write down the middle distance. If the straw sticks, pull the thread tighter, rub the thread with a little candle wax, or use a thinner thread. If the balloon swings sideways, tape it more firmly along the straw. Safety: keep faces away from the nozzle, walk round the thread and never through it, and never aim a balloon at anyone.",
+  "main_investigation": "The Balloon Track. Tie about 5 metres of smooth thread tightly between two heavy chairs at waist height, and hang a bright paper flag on the thread so that everyone can see it. Slide a drinking straw onto the thread before you tie the second end. Tape a balloon along the straw with its nozzle pointing back along the thread. Blow up the balloon and hold the nozzle shut with a clothes peg. First guess what each test will do, and say why. Test A: with the peg still on, let go of the balloon. It should not move. Test B: take the peg off. The balloon should shoot along the thread, and a strip of tissue paper held just behind the nozzle should blow backward. Measure how far the balloon goes. Test C: blow the balloon up bigger, measuring round it with a piece of string, and measure again. Test D: tape two coins to the straw and run it again. Do each test three times and write down the middle distance. If the straw sticks, pull the thread tighter, rub the thread with a little candle wax, or use a thinner thread. If the balloon swings sideways, tape it more firmly along the straw. Safety: keep faces away from the nozzle, walk round the thread and never through it, and never aim a balloon at anyone.",
   "verify": [
    "The sums: skaters 1.5 and 1.0 metres per second, mosquito and bus ratio, Earth's acceleration, Earth-Moon force and the 4,670 kilometre point, astronaut 0.06 metres per second, rocket thrust 1.8 million newtons and about 8 metres per second each second (recomputed by program).",
    "A snake boat in Alappuzha has close to 100 rowers, and women's teams row in some races.",

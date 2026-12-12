@@ -1,0 +1,137 @@
+{
+ "unit": "sci.chemistry.metals-and-colours.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Now bring metals and colour together. A ruby is not a lump of metal. Neither is a drop of blood or a leaf. Yet each owes its colour to metal atoms. They are not clumped together. They sit one by one, spread thinly through a larger structure that holds each atom in its place. In a ruby, roughly one place in a hundred, or fewer, holds an atom of the metal chromium. Take the chromium away, and the stone is as clear as glass. Not every colour works like this. The yellow of turmeric, the red of beetroot and the blue of indigo have no metal in them. Their colour comes from large molecules built mostly of carbon."
+  },
+  {
+   "op": "set",
+   "path": "terms.15.example",
+   "value": "In a ruby roughly one place in a hundred, or fewer, holds a chromium atom."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "If salty water boils over on a gas stove, the flame flashes yellow. That is sodium from the salt. A grown-up minds the stove, and children only watch."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "They suggest that haemocyanin carries oxygen well in cold water, where many of these animals live. It does not explain every case."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Cold water may favour copper. That does not explain every case, and the history of how each group came to their metal is only partly known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "A scrap of dyed cotton found at Mohenjo-daro, more than 4,000 years old, is reported to have been dyed red with madder and a mordant."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Metals can be given new neighbours on purpose, by melting two together. The result is called an alloy. Copper is pink-brown and zinc is bluish-grey. Melt them together, and the alloy is brass, which is yellow like gold. Copper with a little tin is bronze, which is harder than either. Copper with a great deal of tin is silver-white and takes a polish like glass. In Aranmula in Kerala, a few families of the Vishwakarma community cast this last alloy and polish it by hand with great care. The result is the Aranmula kannadi, a mirror made of metal. At Swamimalai in Tamil Nadu, sthapati families cast bronze images by a method using wax and clay."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "She has studied these objects with instruments. One analysis of the Aranmula alloy found close to one part tin in three, a proportion that gives a bright, silvery-white mirror. The makers' own recipe is a family secret, and they reached it without instruments."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Some makers grow a patina on purpose. In Bidar in Karnataka, artisans cast vases, boxes and plates from an alloy that is mostly zinc, with a little copper. They cut fine patterns into the grey surface and hammer silver wire into the cuts. Then comes the step that makes Bidri ware. They rub the piece with a paste of salts and soil taken from the old walls of Bidar fort. In a short while the alloy turns a deep, soft black. The silver does not change. Only the alloy has taken new neighbours from the paste. The black layer is thin, and it lasts for centuries. The craft has been practised in Bidar for about 600 years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Makers say that soil from old, sheltered parts of the fort works, and that other soil does not give the same black."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "They hold that the soil of the fort is what makes the black, and they choose it by long experience. The knowledge passes within families and workshops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.who",
+   "value": "Materials scientists who have studied Bidri ware"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "They found that the paste holds a salt called ammonium chloride, and that the soil adds salts of its own. Together they act on the alloy's surface, and the black layer is rich in copper compounds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "A fridge magnet holds more atoms than anyone could count, and their tiny magnets point one way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.definition",
+   "value": "A single-molecule magnet is one molecule that keeps its own magnetic direction. The first was shown in 1993. A molecule reported in 2018 loses its direction above about 80 kelvin, which is about 193 degrees below zero Celsius."
+  },
+  {
+   "op": "set",
+   "path": "terms.35.example",
+   "value": "A molecule reported in 2018 keeps its direction below about 80 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.why",
+   "value": "The first needed about 269 degrees below zero Celsius, and a molecule reported in 2018 works up to close to 193 below zero. Warmer than that, the direction is lost."
+  },
+  {
+   "op": "set",
+   "path": "story.text.23",
+   "value": "She held up a wrinkled nut from the basket. Kadukai, myrobalan, the nut that gave the pot its brown. \"The brown is only the dye. What the cloth already holds sets the colour. Plain cloth or alum and it is yellow. Iron and it is black. A thin iron water gives grey, and a strong one gives black.\""
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.who",
+   "value": "Many home cooks and restaurant cooks, though many food scientists advise against it"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "The Panchatantra, the story of the blue jackal"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.kid",
+   "value": "All six squares go in the same tea. One hour. Then rinse and hang them in order."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "Should a school teach the shelf picture of colour as if it were true?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Human blood holds iron and is red everywhere in the body, and dark red when it has given up its oxygen. An octopus really does have blue blood, because octopuses carry oxygen on copper instead."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6",
+   "value": {
+    "t": "mcq",
+    "p": "Why can a one-molecule magnet not yet go inside a phone?",
+    "opts": [
+     "It is far too large",
+     "It has no north pole",
+     "It keeps its direction only when it is much colder than a home freezer",
+     "It needs a very hot oven"
+    ],
+    "a": 2,
+    "why": "A molecule reported in 2018 keeps its direction only below about 80 kelvin, close to 193 degrees below zero Celsius. A home freezer is far warmer, and a phone is warmer still.",
+    "outcome": 6
+   }
+  }
+ ]
+}

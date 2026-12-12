@@ -110,7 +110,7 @@ Moons are not all quiet, grey balls like ours. Io, a moon of Jupiter, has more a
 ### A moon lets us weigh its planet: the faster the moon goes round, the heavier the planet · *defined*
 **Definition:** The pull of a planet sets how fast a moon at a given distance must go. So the distance of a moon and the time of one lap give the mass of the planet.
 
-Nobody can put a planet on a weighing scale. A moon does the job. Mass is the amount of matter in a thing. A planet with more mass pulls harder. A moon at a given distance must then move faster to stay in orbit. Compare two moons. Our Moon is 3.84 lakh kilometres from the Earth and takes 27.3 days for a lap. Io is 4.22 lakh kilometres from Jupiter, nearly the same distance. But Io finishes a lap in only 1.77 days. Io is going about 15 times as fast. So Jupiter must pull far harder than the Earth. Isaac Newton's law of gravity turns this into a sum. The sum gives Jupiter about 318 times the mass of the Earth.
+Nobody can put a planet on a weighing scale. A moon does the job. Mass is the amount of matter in a thing. A planet with more mass pulls harder. A moon at a given distance must then move faster to stay in orbit. Compare two moons. Our Moon is 3.84 lakh kilometres from the Earth and takes 27.3 days for a lap. Io is 4.22 lakh kilometres from Jupiter, nearly the same distance. But Io finishes a lap in only 1.77 days. Io is going about 17 times as fast. So Jupiter must pull far harder than the Earth. Isaac Newton's law of gravity turns this into a sum. The sum gives Jupiter about 318 times the mass of the Earth.
 - e.g. Pluto's mass was a guess until its moon Charon was found in 1978 by James Christy. Once Charon's lap was timed, Pluto turned out to have only about one sixth of the mass of our Moon.
 - e.g. Mercury and Venus have no moons. They were weighed by the way they tugged spacecraft that flew past.
 - e.g. The same sum on the Moon's lap gives the mass of the Earth: about 6 followed by 24 zeros, in kilograms.
@@ -119,12 +119,12 @@ Nobody can put a planet on a weighing scale. A moon does the job. Mass is the am
 
 For all of history the Earth had one satellite. That changed on 4 October 1957. The Soviet Union launched Sputnik 1, a metal ball 58 centimetres wide that sent out a radio beep. People round the world tuned in to hear it pass overhead. A few months later the first American satellite, Explorer 1, made a discovery. It found a belt of fast particles trapped round the Earth. India began with small rockets launched from Thumba, a fishing village near Thiruvananthapuram, in 1963. India's first satellite was Aryabhata, named after the astronomer. A team led by U. R. Rao built it in sheds near Bengaluru, and a Soviet rocket launched it on 19 April 1975. In July 1980 India's own rocket, SLV-3, put the satellite Rohini into orbit from Sriharikota.
 - e.g. In the early years at Thumba, rocket parts were carried to the launch pad on a bicycle. A church building served as the first office.
-- e.g. In 1981 the satellite APPLE was tested on a bullock cart, because a cart has no metal to disturb the radio test.
+- e.g. In 1981 the satellite APPLE was carried through the countryside on a bullock cart, in a photograph that is now famous.
 - e.g. Katherine Johnson was an African American mathematician at NASA. She worked out by hand the paths of the first American astronauts. In 1962 John Glenn asked her to check the computer's numbers before he flew.
 ### The higher a satellite flies, the slower it moves and the longer each lap takes · *defined*
 **Definition:** The Earth's pull grows weaker with height. So a low satellite must move fast and has a short lap, and a high satellite moves more slowly and has a long lap.
 
-Satellites are put at different heights for different jobs. Height changes everything, because the Earth's pull grows weaker as you go up. A low satellite must move very fast to stay in orbit. The space station, about 400 kilometres up, goes round in about 92 minutes. People on board see about 16 sunrises a day. Low satellites are close, so their cameras see sharp detail. A satellite about 20,000 kilometres up moves more slowly and takes about 12 hours for a lap. Satellites that help phones find their position fly there. At about 36,000 kilometres, one lap takes a whole day. And the Moon, 3.84 lakh kilometres up, takes about 27 days. The higher the satellite, the wider its view and the slower its lap.
+Satellites are put at different heights for different jobs. Height changes everything, because the Earth's pull grows weaker as you go up. A low satellite must move very fast to stay in orbit. The space station, about 400 kilometres up, goes round in about 92 minutes. People on board see about 16 sunrises a day. Low satellites are close, so their cameras see sharp detail. A satellite about 20,000 kilometres up moves more slowly and takes about 12 hours for a lap. Satellites of the GPS kind, which help phones find their position, fly there. At about 36,000 kilometres, one lap takes a whole day. And the Moon, 3.84 lakh kilometres up, takes about 27 days. The higher the satellite, the wider its view and the slower its lap.
 - e.g. India's Cartosat satellites fly low and take sharp pictures of roads, fields and buildings.
 - e.g. The space station crosses the evening sky in about 5 minutes, as a bright, steady dot that does not blink. NASA's Spot the Station page tells when to look.
 - e.g. The ladder of laps: 92 minutes at 400 kilometres, 12 hours at 20,200 kilometres, 24 hours at 35,786 kilometres.
@@ -154,7 +154,7 @@ A cyclone is a huge spinning storm that forms over a warm sea. A ship or a town 
 ### A phone finds its position by timing radio signals from satellites · *defined*
 **Definition:** A navigation satellite keeps sending out its position and the exact time. A receiver measures how long each signal took to arrive, and so how far away each satellite is.
 
-A phone can show where you are to within a few metres. It does this by listening. About 20,000 kilometres up, navigation satellites circle the Earth. Each one carries a very exact clock. It keeps sending a radio message that gives its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system is called NavIC.
+A phone can show where you are to within a few metres. It does this by listening. Navigation satellites circle the Earth, the GPS ones about 20,000 kilometres up. Each carries a very exact clock and keeps sending a radio message with its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system, NavIC, has most of its satellites higher up, near the high ring, over India and the sea round it.
 - e.g. If you know you are 290 kilometres from Chennai, 500 from Hyderabad and 350 from Kochi, only one place on the map fits.
 - e.g. A mistake of one billionth of a second in the timing puts the position out by 30 centimetres. A billion is a thousand million.
 - e.g. NavIC can send storm warnings to fishing boats far from the coast, where phones have no signal.
@@ -163,7 +163,7 @@ A phone can show where you are to within a few metres. It does this by listening
 
 The timing has to be so exact that something strange shows up. In 1905 and 1915 Albert Einstein worked out that time does not pass at the same rate everywhere. A clock that moves fast ticks a little more slowly. A clock high up, where gravity is weaker, ticks a little faster. For a navigation satellite the second effect is bigger. Its clock gains about 38 millionths of a second every day, compared with a clock on the ground. That sounds like nothing. But signals travel 3 lakh kilometres each second. Left alone, the error in position would grow by about 10 kilometres every day. So engineers set the satellite clocks to allow for it. Every phone that shows a map is using Einstein's theory.
 - e.g. In 1971 Joseph Hafele and Richard Keating flew very exact clocks round the world on passenger aeroplanes. The clocks came back slightly out of step with clocks left on the ground, by the amounts the theory gave.
-- e.g. The Class 5 lesson on the speed of light and time takes this idea further.
+- e.g. The lesson on relativity takes this idea further.
 ### Two satellites chasing each other weighed the water under north India · *defined*
 **Definition:** GRACE was a pair of satellites that followed each other round the Earth. Changes in the gap between them showed where the Earth's pull was stronger or weaker.
 
@@ -213,17 +213,17 @@ Some places are too far for satellites of the Earth to study well. Then a spacec
 - e.g. Flyby: Voyager 2 is the only spacecraft that has passed Uranus and Neptune, in 1986 and 1989.
 - e.g. Orbiter: India's Mangalyaan entered orbit round Mars on 24 September 2014. India was the first country to succeed at Mars on its first try.
 - e.g. Lander and rover: Chandrayaan-3's lander Vikram set down near the Moon's south pole on 23 August 2023. Its rover Pragyan drove about 100 metres.
-- e.g. Sample return: the Apollo astronauts brought back 382 kilograms of Moon rock. Robot spacecraft have brought back grains of two asteroids, which are rocky bodies that orbit the Sun.
+- e.g. Sample return: the Apollo astronauts brought back 382 kilograms of Moon rock. Robot spacecraft have brought back grains of three asteroids, which are rocky bodies that orbit the Sun.
 - **M. Vanitha, project director, and Ritu Karidhal, mission director, of Chandrayaan-2 in 2019:** They led the mission whose orbiter still circles the Moon. Its lander crashed in the last minutes. The team studied the failure and changed the design, and Chandrayaan-3 landed safely four years later.
 - **Planners who must choose among missions:** A lander studies one spot in depth. An orbiter studies a whole world thinly. With a fixed budget they cannot have both everywhere, and they often disagree about which a question deserves.
 ### Waves from earthquakes show what is inside the Earth · *defined*
 **Definition:** Seismology is the study of the waves that travel through a planet after a quake. The waves change speed and direction in different layers, and one kind cannot pass through liquid.
 
-The deepest hole ever drilled goes down about 12 kilometres. The centre of the Earth is about 6,400 kilometres down. So how do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Instruments called seismometers, all over the world, record the waves as they arrive. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham found that such waves do not arrive on the far side of the Earth. So part of the inside must be liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there at all. She showed that inside the liquid there is a solid ball. This ball is the inner core.
+The deepest hole ever drilled goes down about 12 kilometres, but the centre is 6,400 kilometres down. How do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Seismometers all over the world record the waves. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham saw that waves reaching the far side of the Earth came late, so the Earth must have a core. The side-to-side waves did not come through it at all. Later this was read as a sign that the outer core is liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there. She showed that inside the liquid lies a solid ball, the inner core.
 - e.g. Inge Lehmann kept her records on cards in empty oatmeal boxes and did her sums by hand.
 - e.g. An ultrasound scan uses sound waves in the same way, to look inside a body without opening it.
 - e.g. Rock at the surface is about 2.7 times as dense as water, but the whole Earth averages 5.5. Weighing had already hinted that something heavy lies deep inside.
-- **Richard Oldham, in 1906:** He saw that some waves arrive late or not at all on the far side, and said the Earth has a distinct core.
+- **Richard Oldham, in 1906:** He saw that some waves arrive late on the far side, and said the Earth has a distinct core.
 - **Inge Lehmann, in 1936:** She used faint waves that others had written off as errors, and found that the core has a solid centre. Her idea was later confirmed.
 ### The same listening works on the Moon and on Mars · *defined*
 **Definition:** A seismometer placed on another world records its quakes and the thuds of meteorites striking it. The waves show what that world is like inside.
@@ -284,13 +284,13 @@ Nobody has stood on Titan, at the centre of the Earth or on Venus. Each is known
 - **Jain thinkers, in the teaching of anekantavada, many-sidedness:** Reality has many sides, and each report is true from one point of view. Jain teachers used the story of blind men and an elephant, in which each touches one part. A full picture needs all the reports.
 
 ## Mostly agreed
-- The sea is not the same height everywhere. South of India it is about 100 metres lower than a smooth, ball-like reference shape of the Earth. *How we know:* Satellites that measure the Earth's pull found a hollow in gravity in the Indian Ocean, where there is a little less mass underground. The sea surface follows the pull, so water is drawn into a shallow dip there.
+- The sea is not the same height everywhere. South of India it is about 100 metres lower than a smooth, ball-like reference shape of the Earth. *How we know:* Satellites that measure the Earth's pull found a hollow in gravity in the Indian Ocean, where there is a little less mass deep underground. What causes it is still being studied. The sea surface follows the pull, so water is drawn into a shallow dip there.
 - The International Space Station sinks about 2 kilometres each month and has to be given a small push to stay up. *How we know:* Even at 400 kilometres there is a trace of air. It drags on the station and slows it. Engineers fire rockets every few weeks to lift the station back up.
 - Voyager 1 and Voyager 2 have left the bubble of the Sun's wind and are in the space between the stars. *How we know:* Voyager 1 crossed the edge in August 2012 and Voyager 2 in November 2018. Each saw a sudden jump in the density of the surrounding gas, as the Sun's wind gave way to the gas between the stars.
 - The Moon's pull is slowing the Earth's spin, so each day gets longer by about 2 thousandths of a second every hundred years. *How we know:* Ancient Babylonian and Chinese records of eclipses give the places where an eclipse was seen. They do not match a steady spin, but they match one that has been slowing. Fossil corals that record days in a year agree.
 
 ## How we found out
-**Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann, 1774 CE to 1936 CE.** For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the middle behaves as a liquid. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen.  
+**Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann, 1774 CE to 1936 CE.** For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the Earth has a core. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down. Side-to-side waves cannot cross it, which showed that its outer part is liquid. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen.  
 *What people believed before:* That the Earth is solid rock all the way through. It was believable because rock is all anyone could see, and nobody could dig more than a few kilometres.
 
 ## Challenging perspectives
@@ -340,7 +340,7 @@ Nobody has touched Mars with their own hand, yet we know its core, its air and i
 - *deep:* Even an astronaut standing on the Moon knows it only through light, sound and touch. Is being in a place really different from receiving messages from it, or is it also messages? (hint: Think about a dream, a photograph and a place you are standing in, and what each one gives your senses.)
 - *big:* A robot can explore Mars for a small part of what it costs to send a person, and nobody's life is at risk. Is anything lost if no person ever goes? (hint: Think about what a photograph of the sea gives you and what standing in the waves gives you. Then ask who pays, and who takes the risk.)
 
-## Story: What the Sea Said First
+## Story: What the Sea Showed First
 *Made up. Kuppamma, Menaka and Ayesha madam are invented, and so is the storm. Pulicat Lake and the island of Sriharikota across it are real, and so is the way long swell from a distant cyclone arrives before the storm and can give days of warning.*
 
 In November, before the sun was up, the boats along the Pulicat shore lay tied in a long dark row. Kuppamma stood at the water's edge with her feet in the foam. She was sixty, and she had been going out to sea since she was twelve. Menaka, who was nine and lived next door, stood beside her with two cups of tea.
@@ -349,7 +349,7 @@ The wind was almost nothing, and the sky was clear. But the sea was moving in a 
 
 'Whose is it?' asked Menaka.
 
-'A storm's. Far away. A storm shoves the sea, and the push runs out in every direction as long, slow waves. Those waves run faster than the storm itself, so the sea tells us first.' She did not take her eyes off the water. 'Tell the others to bring the boats in.'
+'A storm's. Far away. A storm shoves the sea, and the push runs out in every direction as long, slow waves. Those waves run faster than the storm itself, so the sea shows us first.' She did not take her eyes off the water. 'Tell the others to bring the boats in.'
 
 'But there is not a cloud,' said Menaka.
 
@@ -367,7 +367,7 @@ Ayesha laughed. 'That is true. The satellite sees the whole of it from far above
 
 'And if one of us were wrong,' said Ayesha, 'the other would notice.'
 
-Menaka looked from one to the other. 'The sea sent its message by waves. The satellite sent its message by light, and the weather office by radio. Which came first?'
+Menaka looked from one to the other. 'The sea's news came by waves. The satellite's news came by light, and the weather office's by radio. Which came first?'
 
 'The light came first,' said Ayesha. 'It crossed from space in a flash. The radio came second. The wave came last, and it still came before the storm.'
 
@@ -531,7 +531,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
   *Parent says:* A satellite call has a quarter of a second each way, so the pause is about half a second. Does it feel odd?  
   *Child mode:* Talk with a half-second pause before each reply.
   - Ask: How did the half-second pause feel? (good: A little awkward. People start to talk at the same time.; People learn to wait or to talk in longer pieces.)
-  - Note: The signal goes up and down about 36,000 kilometres each way, which takes about a quarter of a second. So a reply comes back about half a second after you stop speaking.
+  - Note: A signal goes up and down, about 72,000 kilometres, which takes about a quarter of a second. So a reply comes back about half a second after you stop speaking.
 - **a2s2 (6 min)**  
   *Parent does:* Now make a Mars call. Let one second stand for one minute. Mars can be 3 to 22 minutes away, so use 8 seconds for a typical wait. Write three questions on one note. Pass it. Your friend waits 8 seconds and writes three answers. No other message may be sent until the reply arrives.  
   *Parent says:* On a Mars call you cannot ask a follow-up. You must put everything in one message.  

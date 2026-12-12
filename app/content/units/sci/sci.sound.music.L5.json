@@ -45,7 +45,7 @@
    "examples": [
     "The thin string of a veena or a sitar shakes fast and sounds high. The thick string shakes slowly and sounds low.",
     "A small ghungroo rings higher than a big temple bell, because the small bell shakes more times each second.",
-    "The note that many musicians tune to is 440 hertz. A man's speaking voice is near 120 hertz."
+    "A grown-up's speaking voice is lower than 250 hertz."
    ],
    "perspectives": [],
    "one_view": "That a higher frequency is heard as a higher pitch is measured and agreed. Pitch is what a listener hears, so it is close to frequency and is not the same thing.",
@@ -94,7 +94,7 @@
    "concept": "A ruler is different: halve its free length, and its frequency goes up four times",
    "status": "defined",
    "definition": "For a bar or ruler held at one end, half the free length gives four times the frequency. That is a rise of two octaves.",
-   "description": "Does the halving rule belong to music, or only to strings? Test something that is not a string. Hold a thin steel ruler flat on a table with 20 centimetres sticking out over the edge. Press it down firmly and flick the tip. It flaps about 10 times each second. Now leave only 10 centimetres sticking out. It flaps about 40 times each second, a low buzz. Leave 5 centimetres, and it gives roughly 160 hertz, a clear note. Each halving has multiplied the frequency by four. That is two octaves, where a string gives one. So 'half the length, double the note' is a rule about strings and tubes. A ruler follows a different rule.",
+   "description": "Does the halving rule belong to music, or only to strings? Test something that is not a string. Hold a thin steel ruler, about half a millimetre thick, flat on a table with 20 centimetres sticking out over the edge. Press it down firmly and flick the tip. It flaps about 10 times each second. Now leave only 10 centimetres sticking out. It flaps about 40 times each second, a low buzz. Leave 5 centimetres, and it gives roughly 160 hertz, a clear note. Each halving has multiplied the frequency by four. That is two octaves, where a string gives one. So 'half the length, double the note' is a rule about strings and tubes. A ruler follows a different rule.",
    "examples": [
     "On a xylophone, the bar that sounds one octave higher is about 0.7 times as long, and not half as long.",
     "The metal tongues of a morsing, the mouth harp of Carnatic music, and of a kalimba follow the ruler's rule.",
@@ -127,7 +127,7 @@
    "description": "The step up to 220 hertz, starting at 110, is one octave. The step up to 1,760 hertz, starting at 880, is also one octave. The first step adds 110 hertz. The second adds 880. Yet to the ear they are steps of exactly the same size. So the ear does not measure how many hertz were added. The ear measures how many times the frequency was multiplied. In both steps the answer is two. The number of times one thing is bigger than another is called a ratio. That is why a tune can be sung higher or lower and stay the same tune. Every frequency is multiplied by the same number, so every ratio between the notes is kept.",
    "examples": [
     "A singer's low, middle and high sa might be 110, 220 and 440 hertz. Each is double the one before.",
-    "A harmonium's lowest key and highest key may differ by a few thousand hertz, yet they are only three or four octaves apart.",
+    "A harmonium's lowest key may be near 130 hertz and its highest near 1,500. That is a gap of well over a thousand hertz, yet it is only about three and a half octaves.",
     "Loudness is heard in ratios too. A sound with ten times the power is heard as roughly twice as loud."
    ],
    "perspectives": [
@@ -147,7 +147,7 @@
    "concept": "Twelve equal steps lead from one sa to the next",
    "status": "defined",
    "definition": "On a harmonium or piano the octave is divided into twelve steps of equal ratio. Each step multiplies the frequency by about 1.06, and twelve steps multiply it by exactly 2.",
-   "description": "Count the keys on a harmonium from one sa up to the next sa, black and white together. There are twelve steps. The ear measures by multiplying, so each step is made the same ratio. What number, used twelve times, multiplies a frequency by two? The answer is about 1.0595. Start at 440 hertz. One step up is 466.2. The next is 493.9, and the next 523.3. After twelve steps you reach 880, exactly double. This way of tuning is called equal temperament. Because every step is the same ratio, a tune can start from any key and keep its shape. A harmonium with a scale changer uses this. The Class 4 lesson tells how the sum was first worked out.",
+   "description": "Count the keys on a harmonium from one sa up to the next sa, black and white together. There are twelve steps. The ear measures by multiplying, so each step is made the same ratio. What number, used twelve times, multiplies a frequency by two? The answer is about 1.0595. Start at 440 hertz. One step up is 466.2. The next is 493.9, and the next 523.3. After twelve steps you reach 880, exactly double. This way of tuning is called equal temperament. Because every step is the same ratio, a tune can start from any key and keep its shape. A harmonium with a scale changer uses this.",
    "examples": [
     "Starting at 440 hertz, the next three keys are 466.2, 493.9 and 523.3 hertz. Each is the one before times 1.0595.",
     "A singer who finds a film song too high can ask the keyboard player to move every note down by two steps.",
@@ -156,7 +156,7 @@
    "perspectives": [
     {
      "who": "Zhu Zaiyu, a prince and scholar in China, in 1584 CE",
-     "explanation": "He worked out the twelve equal steps exactly, using an abacus. Simon Stevin in the Netherlands reached nearly the same numbers a few years afterwards."
+     "explanation": "He worked out the twelve equal steps exactly, using an abacus. Simon Stevin in the Netherlands reached nearly the same numbers some years later."
     },
     {
      "who": "Many musicians of Carnatic and Hindustani music",
@@ -202,7 +202,7 @@
    "definition": "A five-note scale is called pentatonic. The gaps 2, 2, 3, 2, 3 add up to 12 and give the scale called Mohanam in Carnatic music and Bhoopali in Hindustani music.",
    "description": "A scale need not have seven notes. Play only the black keys of a harmonium, starting on the first of the group of three. You hear five notes with the gaps 2, 2, 3, 2, 3. Carnatic music calls this scale Mohanam. Hindustani music calls it Bhoopali. Its notes are sa, re, ga, pa, dha. It has no gap of 1, so no two of its notes sit tightly side by side. Tunes in it are easy to sing and hard to spoil. Five-note scales are found in the folk songs of many places, from Tamil Nadu and Assam to China, Scotland and West Africa. They are not found everywhere. Many peoples use six or seven notes, or steps smaller than any key on a harmonium.",
    "examples": [
-    "A tune made up on the black keys alone will sound pleasant to most listeners, whichever keys are pressed.",
+    "A tune made up on the black keys alone often sounds pleasant to many listeners, whichever keys are pressed.",
     "Many lullabies, bhajans and school songs stay within five notes.",
     "The Carnatic ragas Hamsadhwani and Hindolam are five-note scales with other patterns of gaps."
    ],
@@ -231,7 +231,7 @@
    ],
    "perspectives": [
     {
-     "who": "Venkatamakhin in about 1660 CE, and Govindacharya in the 1700s CE",
+     "who": "Venkatamakhin in about 1660 CE, and Govindacharya some time later",
      "explanation": "Venkatamakhin counted every allowed way to place the notes and reached 72. Govindacharya gave the scales the names used today. Many of the 72 had never been sung when the plan was made."
     },
     {
@@ -317,8 +317,8 @@
   {
    "concept": "A phrase played three times can be made to end exactly on the first beat of the cycle",
    "status": "defined",
-   "definition": "A tihai is a phrase played three times so that its very last stroke falls on the first beat of the next cycle. Three phrases and two gaps must add up to one more than the beats they fill.",
-   "description": "Counting lets a player plan an ending. In Hindustani music a favourite ending is the tihai. A short phrase is played three times, and the very last stroke must fall on sam, the first beat of the next cycle. This takes a sum. Take teental, with 16 beats. Sam is the beat after 16, so the strokes and gaps must add up to 17. A phrase of 5 strokes with gaps of 1 beat works: 5 and 1 and 5 and 1 and 5 make 17. In Adi tala, with 8 beats, you need 9. A phrase of 3 strokes played three times with no gap gives 9. Carnatic players call such a three-fold ending a mora. Players work these sums in their heads while playing.",
+   "definition": "A tihai is a phrase played three times so that its very last stroke falls on the first beat of the next cycle. When it starts on sam, three phrases and two gaps must add up to the cycle plus one beat.",
+   "description": "In Hindustani music a favourite ending is the tihai. A short phrase is played three times, and the very last stroke must fall on sam, the first beat of the next cycle. This takes a sum. Say the tihai starts on sam, the first beat. Take teental, with 16 beats. The next sam is beat 17, so the strokes and gaps must fill 17 beats. A phrase of 5 strokes with gaps of 1 beat works: 5 and 1 and 5 and 1 and 5 make 17. In Adi tala, with 8 beats, you need 9. A phrase of 3 strokes played three times with no gap gives 9. Carnatic players call such a three-fold ending a mora. A tihai that starts later in the cycle has fewer beats to fill: the beats left, plus one.",
    "examples": [
     "For jhaptal, with 10 beats, the total must be 11. A phrase of 3 strokes with gaps of 1 beat gives 3, 1, 3, 1, 3, which is 11.",
     "For a 12-beat cycle the total must be 13. A phrase of 3 strokes with gaps of 2 beats gives 13.",
@@ -490,7 +490,7 @@
  "agreed": [
   {
    "text": "A drum can be made to give a clear pitch, though most drums do not.",
-   "evidence": "A plain drum skin vibrates in patterns whose frequencies do not line up, so its sound has no clear note. In 1920 CE C. V. Raman and Sivakali Kumar showed that the mridangam and the tabla are different. The black patch on the skin, added by the makers, pulls the frequencies into a row of whole-number multiples. That is why these drums can be tuned to the singer's sa."
+   "evidence": "A plain drum skin vibrates in patterns whose frequencies do not line up, so its sound has no clear note. In 1920 CE C. V. Raman and S. Kumar showed that the mridangam and the tabla are different. The black patch on the skin, added by the makers, pulls the frequencies into a row of whole-number multiples. That is why these drums can be tuned to the singer's sa."
   },
   {
    "text": "Music from all over the world shares some features, such as a steady beat and a small set of pitches. No feature is found in every piece.",
@@ -596,7 +596,7 @@
    "The workshop smelt of jackwood and warm wax. Amudha, who was nine, stood in the doorway with her friend Faisal, who was ten, and watched a woman bend over a long veena with a thin brush. Her name was Savitri, and she had made veenas in Thanjavur for thirty years.",
    "'You may touch,' said Savitri, without looking up, 'if you promise to be gentle.'",
    "Amudha had learned something at school that she wanted to try. She pressed a string firmly at a fret near the middle and plucked it. The note jumped up. It sounded like the same sa, only brighter. 'Half the length, double the note,' she said. 'Our teacher told us. An octave.'",
-   "'Quite right,' said Savitri. 'And that is why my frets are where they are.' She tapped the little ridges. 'Each step up shortens the string by the same fraction, about one part in eighteen. Twelve steps make exactly half. I set every fret in wax, so I can nudge it a little for each raga.' She grinned. 'The sums tell me where to begin. My ears tell me where to stop.'",
+   "'Quite right,' said Savitri. 'And that is why my frets are where they are.' She tapped the little ridges. 'Each step up shortens the string by the same fraction, about one part in eighteen. Twelve steps make exactly half. I set every fret in wax, so I can nudge it a little where my ears want it.' She grinned. 'The sums tell me where to begin. My ears tell me where to stop.'",
    "Faisal picked a steel ruler off the bench. 'Does this follow the same rule?'",
    "'Try it,' said Savitri.",
    "Faisal pressed the ruler under a heavy block with twenty centimetres sticking out. He flicked the tip. It made a slow wobble, too low to be a note. He slid the ruler back until only ten centimetres stuck out and flicked again. The wobble was much quicker. He halved it again, to five centimetres. Now there was a note, clear and high.",
@@ -607,7 +607,7 @@
    "'Then how do I know which sounds are pleasant?' asked Amudha.",
    "'Ask the sound four questions,' said Savitri. 'Is it steady or jagged? Is it smooth or rough? Is it soft or piercing? Is it clear or muddy? Then ask yourself one more. Did I choose it? A steady, smooth, clear sound is pleasant to most people. A jagged, piercing one is not. But the rule has exceptions, and your own exceptions tell you about yourself.' She laughed. 'The hammer is jagged. But I chose it a long time ago.'",
    "Faisal wrote the four questions in the dust on the bench with his finger.",
-   "A radio on the shelf was playing an old film song, and Savitri began tapping the bench in time with it. 'Clap on one, three fingers. Clap and wave. Clap and wave. Eight beats, and it comes round again. The film song is in eight, and so is the kriti I learned as a girl. You know Adi tala.' They joined in. After the third round she held up a hand. 'Now an ending. Say ta ki ta. Three strokes. Say it three times, starting on one. Count what that makes.'",
+   "A radio on the shelf was playing an old film song, and Savitri began tapping the bench in time with it. 'Clap on one, three fingers. Clap and wave. Clap and wave. Eight beats, and it comes round again. The film song is in eight, and so is the kriti I learned as a girl. You know Adi tala.' They joined in. After the third round she held up a hand. 'Now an ending. Say dha dhin na, one stroke on each beat. Three strokes. Say it three times, starting on one. Count what that makes.'",
    "Faisal counted on his fingers. 'Three, three, three. That is nine. But the cycle has only eight.'",
    "'So where does the ninth stroke fall?' said Savitri. 'On one of the next round. That is the whole trick. The last stroke lands on one, and it feels like arriving home. The drummers work that sum while their hands are flying.'",
    "On the way home Amudha was quiet for a long time. 'The string has its rule. The ruler has its rule. The drum has another.'",
@@ -742,24 +742,16 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards: vibration, then frequency and pitch, come first; new cards on tightness and thickness of a string and on notes sounded together; folk and film music now sit beside Carnatic and Hindustani in the cards on scales, rhythm and song shape). The tihai sum was corrected: the last stroke falls on sam, so three phrases and two gaps add up to one more than the cycle (17 for teental, 9 for Adi tala). Quiz, worksheet, maths and game items on the tihai must follow this sum. Written on paper and not yet tried by a person. Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness. Fact check 11 Dec 2026: 20 items checked. Sources agreed on 9 (Venkatamakhin 1660 and the 72 melakartas, Govindacharya, Bhatkhande's ten thaats, Nagarathnamma's dates, Tirukkural 66, Taittiriya 1.2, Tao Te Ching 12, Savage 2015's 304 recordings, Mehr 2019). Corrected 4: Nagarathnamma's memorial was begun in 1921 and finished in 1925; the Natya Shastra names eight rasas; the straw width (bubble-tea straws are wider); one quiz answer that repeated an activity. Softened 3: Savage and Mehr findings, and the veena frets line. Removed 0. Still unverified 6 (listed). Second fact check (12 Dec 2026): 22 confirmed, 2 corrected, 2 softened, 2 left. Corrected: the fret-ladder strip now says the marks are measured from the bridge, so a child can compare them with a real instrument; Kural 66 now says the child's own lisping words.",
+  "note": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards: vibration, then frequency and pitch, come first; new cards on tightness and thickness of a string and on notes sounded together; folk and film music now sit beside Carnatic and Hindustani in the cards on scales, rhythm and song shape). The tihai sum was corrected: the last stroke falls on sam, so three phrases and two gaps add up to one more than the cycle (17 for teental, 9 for Adi tala). Quiz, worksheet, maths and game items on the tihai must follow this sum. Written on paper and not yet tried by a person. Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness. Fact check 11 Dec 2026: 20 items checked. Sources agreed on 9 (Venkatamakhin 1660 and the 72 melakartas, Govindacharya, Bhatkhande's ten thaats, Nagarathnamma's dates, Tirukkural 66, Taittiriya 1.2, Tao Te Ching 12, Savage 2015's 304 recordings, Mehr 2019). Corrected 4: Nagarathnamma's memorial was begun in 1921 and finished in 1925; the Natya Shastra names eight rasas; the straw width (bubble-tea straws are wider); one quiz answer that repeated an activity. Softened 3: Savage and Mehr findings, and the veena frets line. Removed 0. Still unverified 6 (listed). Second fact check (12 Dec 2026): 22 confirmed, 2 corrected, 2 softened, 2 left. Corrected: the fret-ladder strip now says the marks are measured from the bridge, so a child can compare them with a real instrument; Kural 66 now says the child's own lisping words. Review 12 Dec 2026: read every card in order, rechecked all keys and numbers by hand and by program (equal steps, fret marks, closed-straw lengths, ruler frequencies from beam theory, Land-on-Sam game solved for all 13 cycles). Corrected the tihai sum: three phrases and two gaps fill the cycle plus one only when the tihai starts on sam, now stated; fixed two wrong answers (a 14-beat game answer and a 10-beat activity answer) and an activity answer that said a short pattern landed on sam. Removed a Class 4 pointer, softened Stevin's date, Govindacharya's date, the harmonium range and the fret-by-raga line, and removed jokes in which notes quarrel. Art key expl.7 sits on the right card.",
   "main_investigation": "Halve the Ruler: flick a ruler pinned over a table edge at free lengths of 8, 4 and 2 centimetres, read the pitches on a tuner, and compare the ratio of 4 with the ratio of 2 for a string.",
   "verify": [
-   "Tirukkural 66, Taittiriya Upanishad 1.2 and Tao Te Ching chapter 12: the numbers match standard editions; the exact wording needs a reader of the text. The Natya Shastra date range is by the usual account and some scholars date it earlier or later; the ninth rasa, shanta, was added by later writers.",
-   "Home trials still needed: ruler pitches depend on the ruler's material and thickness (worked out for a 2-millimetre plastic ruler: about 90, 360 and 1,400 hertz at 8, 4 and 2 centimetres; for a 0.5-millimetre steel one: 64, 255 and 1,020). Straw-pipe lengths assume 343 metres each second and straws about 0.6 centimetres wide, so they may need trimming. Veena frets are set in wax and moved by ear, so they match the paper strip only roughly.",
-   "Tihai sum corrected to 3 phrases + 2 gaps = cycle + 1 (last stroke on sam): a tabla or mridangam player should confirm the worked examples (5,1,5,1,5 = 17 in teental; 3,3,3 = 9 in Adi tala; 3,1,3,1,3 = 11 in jhaptal; 3,2,3,2,3 = 13 in a 12-beat cycle) and that Carnatic players call a three-fold ending a mora.",
-   "All India Radio kept the harmonium off its broadcasts from 1940 for about thirty years (lifted in stages from 1971).",
-   "Mersenne 1636 CE for the three rules of strings; four times the pull doubling the frequency (arithmetic from the rule).",
-   "Ektara: some forms (the gopichand) let the player squeeze the bamboo arms to bend the note; Baul singers of Bengal.",
-   "Morsing and kalimba tongues following the bar rule; xylophone octave bar about 0.7 times as long (free bar, same thickness).",
-   "Kalyani as melakarta 65 and Sankarabharanam as 29; Natabhairavi as the natural minor; Hamsadhwani and Hindolam as five-note ragas; Yaman and Kalyani as counterparts.",
-   "Film composers M. S. Viswanathan, Ilaiyaraaja and A. R. Rahman building tunes on ragas (general statement about their work).",
-   "Keherwa (8) and dadra (6) as the common cycles of folk and film songs; garba and bhangra felt in twos; vanchipattu as leader and refrain.",
-   "McDermott and colleagues 2016 (Tsimane'); Cook and colleagues 2013 (the sea lion Ronan); S. S. Stevens 1950s; Hollis Taylor on pied butcherbird song (the card applies her argument to birdsong in general, with the magpie-robin as the Indian example).",
-   "Annamacharya's songs on copper plates and their pallavi and charanam plan; Nagarathnamma winning women the right to sing at the Thiruvaiyaru festival.",
-   "Raman and Kumar 1920 on the mridangam and tabla patch (in agreed).",
-   "Sarngadeva writing in the Deccan in the 1200s CE; Longfellow's 'universal language' line dated to the 1830s CE.",
-   "The Taittiriya reference is now given by chapter without a verse number."
+   "Home trials still needed: Halve the Ruler (expect a ratio near 4), sound sort, straw pipes, missing beat.",
+   "Raman and S. Kumar 1920; mridangam and tabla harmonic overtones.",
+   "Annamacharya (1408 to 1503 CE, copper plates) and Bangalore Nagarathnamma (memorial finished 1925, women's right to sing at the festival).",
+   "Venkatamakhin about 1660 CE, Govindacharya's date, Bhatkhande's thaats, and All India Radio's harmonium ban from 1940.",
+   "Tirukkural 66, Taittiriya Shiksha Valli 1.2 and Tao Te Ching 12: exact wording.",
+   "Savage 2015, Mehr 2019, Winkler 2009, Snowball, Ronan, Hollis Taylor on birdsong, Glass and Singer, and the 1 in 20 figure for music anhedonia.",
+   "Thanjavur veena frets set in wax (story)."
   ],
   "flashcard_words": [
    "vibration",
@@ -961,7 +953,7 @@
   },
   {
    "term": "Tihai",
-   "meaning": "A ending in which a phrase is played three times so that the last stroke lands exactly on sam.",
+   "meaning": "An ending in which a phrase is played three times so that the last stroke lands exactly on sam.",
    "example": "A phrase of 3 beats played three times with no rest lands on sam in a cycle of 8.",
    "art": "Three phrases and a dot on sam."
   },
@@ -1324,7 +1316,7 @@
       {
        "q": "How many beats is that in all?",
        "good": [
-        "8, because 3 times 2 plus 2 times 1 is 8."
+        "8 beats, so the last stroke falls on beat 8, one short of sam. It needs 9."
        ]
       }
      ]
@@ -1338,9 +1330,9 @@
      "adult": false,
      "ask": [
       {
-       "q": "How long is each rest for 10 beats and a phrase of 2?",
+       "q": "A cycle has 14 beats and the phrase is 5 beats. How long is each rest?",
        "good": [
-        "2 beats, because 3 times 2 plus 2 times 2 is 10."
+        "No rest at all, because 3 times 5 is already 15, which is the cycle plus one."
        ]
       }
      ],
@@ -1560,7 +1552,7 @@
    ],
    "setup": [
     {
-     "art": "A phone with a metronome app showing 90 beats a minute and a child tapping her knee.",
+     "art": "A phone with a metronome app showing 60 beats a minute and a child tapping her knee.",
      "caption": "1. Tap a steady beat on your knee."
     },
     {
@@ -1968,9 +1960,9 @@
      "adult": false,
      "ask": [
       {
-       "q": "A cycle has 14 beats. Which phrase and rest fit?",
+       "q": "A cycle has 13 beats. Which phrase and rest fit?",
        "good": [
-        "A phrase of 4 and a rest of 1, because 3 times 4 plus 2 times 1 is 14."
+        "A phrase of 4 and a rest of 1, because 3 times 4 plus 2 times 1 is 14, which is 13 plus one."
        ]
       }
      ]
@@ -2511,12 +2503,12 @@
      "p": "Which fact from the lesson shows that a taste for notes sounded together is partly learned?",
      "opts": [
       "Every tune uses all twelve positions",
-      "Indian music uses a drone, and Western music uses chords",
+      "Tsimane' listeners rated smooth and rough pairs equally pleasant",
       "A string doubles its pitch when halved",
       "Babies keep time to a beat"
      ],
      "a": 1,
-     "why": "Peoples who grew up with different music like different combinations of notes. So the taste is shaped by what we hear as well as by the sound.",
+     "why": "Listeners who grew up with little Western music did not prefer the smooth pairs. So the liking for them is shaped by what we hear, as well as by the sound.",
      "outcome": 7
     },
     {
@@ -2761,8 +2753,8 @@
    "a": "An octave, and a happy singer."
   },
   {
-   "j": "Why does a five-note scale never cause a quarrel?",
-   "a": "It has no one-step gaps, so no two notes stand too close together."
+   "j": "Why is a five-note scale easy on the ear?",
+   "a": "It has no one-step gaps, so no two of its notes sit too close together."
   },
   {
    "j": "Why did the school bell get a five at half past three and a one at eight?",
@@ -2777,8 +2769,8 @@
    "a": "Three phrases plus two rests equals the cycle plus one."
   },
   {
-   "j": "How do you make a five-note scale sound smooth?",
-   "a": "Leave out the one-step notes, and nobody will tread on anybody's toes."
+   "j": "How many one-step gaps does a five-note scale have?",
+   "a": "None, and that is why it sounds smooth."
   },
   {
    "j": "Why did the girl count to seventeen before her last drum stroke?",
@@ -2904,7 +2896,7 @@
    "item": "Plain drinking straws about 6 millimetres wide",
    "kind": "material",
    "why": "For the five-note straw pipe. A pack costs about ₹30 to ₹100.",
-   "url": "https://www.amazon.in/s?k=bubble+tea+straws",
+   "url": "https://www.amazon.in/s?k=plain+drinking+straws",
    "used_in": [
     "ch1"
    ],

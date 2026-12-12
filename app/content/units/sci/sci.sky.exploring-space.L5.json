@@ -109,7 +109,7 @@
    "concept": "A moon lets us weigh its planet: the faster the moon goes round, the heavier the planet",
    "status": "defined",
    "definition": "The pull of a planet sets how fast a moon at a given distance must go. So the distance of a moon and the time of one lap give the mass of the planet.",
-   "description": "Nobody can put a planet on a weighing scale. A moon does the job. Mass is the amount of matter in a thing. A planet with more mass pulls harder. A moon at a given distance must then move faster to stay in orbit. Compare two moons. Our Moon is 3.84 lakh kilometres from the Earth and takes 27.3 days for a lap. Io is 4.22 lakh kilometres from Jupiter, nearly the same distance. But Io finishes a lap in only 1.77 days. Io is going about 15 times as fast. So Jupiter must pull far harder than the Earth. Isaac Newton's law of gravity turns this into a sum. The sum gives Jupiter about 318 times the mass of the Earth.",
+   "description": "Nobody can put a planet on a weighing scale. A moon does the job. Mass is the amount of matter in a thing. A planet with more mass pulls harder. A moon at a given distance must then move faster to stay in orbit. Compare two moons. Our Moon is 3.84 lakh kilometres from the Earth and takes 27.3 days for a lap. Io is 4.22 lakh kilometres from Jupiter, nearly the same distance. But Io finishes a lap in only 1.77 days. Io is going about 17 times as fast. So Jupiter must pull far harder than the Earth. Isaac Newton's law of gravity turns this into a sum. The sum gives Jupiter about 318 times the mass of the Earth.",
    "examples": [
     "Pluto's mass was a guess until its moon Charon was found in 1978 by James Christy. Once Charon's lap was timed, Pluto turned out to have only about one sixth of the mass of our Moon.",
     "Mercury and Venus have no moons. They were weighed by the way they tugged spacecraft that flew past.",
@@ -127,7 +127,7 @@
    "description": "For all of history the Earth had one satellite. That changed on 4 October 1957. The Soviet Union launched Sputnik 1, a metal ball 58 centimetres wide that sent out a radio beep. People round the world tuned in to hear it pass overhead. A few months later the first American satellite, Explorer 1, made a discovery. It found a belt of fast particles trapped round the Earth. India began with small rockets launched from Thumba, a fishing village near Thiruvananthapuram, in 1963. India's first satellite was Aryabhata, named after the astronomer. A team led by U. R. Rao built it in sheds near Bengaluru, and a Soviet rocket launched it on 19 April 1975. In July 1980 India's own rocket, SLV-3, put the satellite Rohini into orbit from Sriharikota.",
    "examples": [
     "In the early years at Thumba, rocket parts were carried to the launch pad on a bicycle. A church building served as the first office.",
-    "In 1981 the satellite APPLE was tested on a bullock cart, because a cart has no metal to disturb the radio test.",
+    "In 1981 the satellite APPLE was carried through the countryside on a bullock cart, in a photograph that is now famous.",
     "Katherine Johnson was an African American mathematician at NASA. She worked out by hand the paths of the first American astronauts. In 1962 John Glenn asked her to check the computer's numbers before he flew."
    ],
    "perspectives": [],
@@ -139,7 +139,7 @@
    "concept": "The higher a satellite flies, the slower it moves and the longer each lap takes",
    "status": "defined",
    "definition": "The Earth's pull grows weaker with height. So a low satellite must move fast and has a short lap, and a high satellite moves more slowly and has a long lap.",
-   "description": "Satellites are put at different heights for different jobs. Height changes everything, because the Earth's pull grows weaker as you go up. A low satellite must move very fast to stay in orbit. The space station, about 400 kilometres up, goes round in about 92 minutes. People on board see about 16 sunrises a day. Low satellites are close, so their cameras see sharp detail. A satellite about 20,000 kilometres up moves more slowly and takes about 12 hours for a lap. Satellites that help phones find their position fly there. At about 36,000 kilometres, one lap takes a whole day. And the Moon, 3.84 lakh kilometres up, takes about 27 days. The higher the satellite, the wider its view and the slower its lap.",
+   "description": "Satellites are put at different heights for different jobs. Height changes everything, because the Earth's pull grows weaker as you go up. A low satellite must move very fast to stay in orbit. The space station, about 400 kilometres up, goes round in about 92 minutes. People on board see about 16 sunrises a day. Low satellites are close, so their cameras see sharp detail. A satellite about 20,000 kilometres up moves more slowly and takes about 12 hours for a lap. Satellites of the GPS kind, which help phones find their position, fly there. At about 36,000 kilometres, one lap takes a whole day. And the Moon, 3.84 lakh kilometres up, takes about 27 days. The higher the satellite, the wider its view and the slower its lap.",
    "examples": [
     "India's Cartosat satellites fly low and take sharp pictures of roads, fields and buildings.",
     "The space station crosses the evening sky in about 5 minutes, as a bright, steady dot that does not blink. NASA's Spot the Station page tells when to look.",
@@ -207,7 +207,7 @@
    "concept": "A phone finds its position by timing radio signals from satellites",
    "status": "defined",
    "definition": "A navigation satellite keeps sending out its position and the exact time. A receiver measures how long each signal took to arrive, and so how far away each satellite is.",
-   "description": "A phone can show where you are to within a few metres. It does this by listening. About 20,000 kilometres up, navigation satellites circle the Earth. Each one carries a very exact clock. It keeps sending a radio message that gives its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system is called NavIC.",
+   "description": "A phone can show where you are to within a few metres. It does this by listening. Navigation satellites circle the Earth, the GPS ones about 20,000 kilometres up. Each carries a very exact clock and keeps sending a radio message with its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system, NavIC, has most of its satellites higher up, near the high ring, over India and the sea round it.",
    "examples": [
     "If you know you are 290 kilometres from Chennai, 500 from Hyderabad and 350 from Kochi, only one place on the map fits.",
     "A mistake of one billionth of a second in the timing puts the position out by 30 centimetres. A billion is a thousand million.",
@@ -225,7 +225,7 @@
    "description": "The timing has to be so exact that something strange shows up. In 1905 and 1915 Albert Einstein worked out that time does not pass at the same rate everywhere. A clock that moves fast ticks a little more slowly. A clock high up, where gravity is weaker, ticks a little faster. For a navigation satellite the second effect is bigger. Its clock gains about 38 millionths of a second every day, compared with a clock on the ground. That sounds like nothing. But signals travel 3 lakh kilometres each second. Left alone, the error in position would grow by about 10 kilometres every day. So engineers set the satellite clocks to allow for it. Every phone that shows a map is using Einstein's theory.",
    "examples": [
     "In 1971 Joseph Hafele and Richard Keating flew very exact clocks round the world on passenger aeroplanes. The clocks came back slightly out of step with clocks left on the ground, by the amounts the theory gave.",
-    "The Class 5 lesson on the speed of light and time takes this idea further."
+    "The lesson on relativity takes this idea further."
    ],
    "perspectives": [],
    "one_view": "The size of the effect is measured daily and matches the theory closely. What time itself is, science cannot yet say. Clocks measure it, and physicists still argue about whether time is a basic part of the world.",
@@ -338,7 +338,7 @@
     "Flyby: Voyager 2 is the only spacecraft that has passed Uranus and Neptune, in 1986 and 1989.",
     "Orbiter: India's Mangalyaan entered orbit round Mars on 24 September 2014. India was the first country to succeed at Mars on its first try.",
     "Lander and rover: Chandrayaan-3's lander Vikram set down near the Moon's south pole on 23 August 2023. Its rover Pragyan drove about 100 metres.",
-    "Sample return: the Apollo astronauts brought back 382 kilograms of Moon rock. Robot spacecraft have brought back grains of two asteroids, which are rocky bodies that orbit the Sun."
+    "Sample return: the Apollo astronauts brought back 382 kilograms of Moon rock. Robot spacecraft have brought back grains of three asteroids, which are rocky bodies that orbit the Sun."
    ],
    "perspectives": [
     {
@@ -357,7 +357,7 @@
    "concept": "Waves from earthquakes show what is inside the Earth",
    "status": "defined",
    "definition": "Seismology is the study of the waves that travel through a planet after a quake. The waves change speed and direction in different layers, and one kind cannot pass through liquid.",
-   "description": "The deepest hole ever drilled goes down about 12 kilometres. The centre of the Earth is about 6,400 kilometres down. So how do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Instruments called seismometers, all over the world, record the waves as they arrive. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham found that such waves do not arrive on the far side of the Earth. So part of the inside must be liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there at all. She showed that inside the liquid there is a solid ball. This ball is the inner core.",
+   "description": "The deepest hole ever drilled goes down about 12 kilometres, but the centre is 6,400 kilometres down. How do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Seismometers all over the world record the waves. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham saw that waves reaching the far side of the Earth came late, so the Earth must have a core. The side-to-side waves did not come through it at all. Later this was read as a sign that the outer core is liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there. She showed that inside the liquid lies a solid ball, the inner core.",
    "examples": [
     "Inge Lehmann kept her records on cards in empty oatmeal boxes and did her sums by hand.",
     "An ultrasound scan uses sound waves in the same way, to look inside a body without opening it.",
@@ -366,7 +366,7 @@
    "perspectives": [
     {
      "who": "Richard Oldham, in 1906",
-     "explanation": "He saw that some waves arrive late or not at all on the far side, and said the Earth has a distinct core."
+     "explanation": "He saw that some waves arrive late on the far side, and said the Earth has a distinct core."
     },
     {
      "who": "Inge Lehmann, in 1936",
@@ -520,7 +520,7 @@
  "agreed": [
   {
    "text": "The sea is not the same height everywhere. South of India it is about 100 metres lower than a smooth, ball-like reference shape of the Earth.",
-   "evidence": "Satellites that measure the Earth's pull found a hollow in gravity in the Indian Ocean, where there is a little less mass underground. The sea surface follows the pull, so water is drawn into a shallow dip there."
+   "evidence": "Satellites that measure the Earth's pull found a hollow in gravity in the Indian Ocean, where there is a little less mass deep underground. What causes it is still being studied. The sea surface follows the pull, so water is drawn into a shallow dip there."
   },
   {
    "text": "The International Space Station sinks about 2 kilometres each month and has to be given a small push to stay up.",
@@ -614,7 +614,7 @@
   }
  ],
  "story": {
-  "title": "What the Sea Said First",
+  "title": "What the Sea Showed First",
   "mins": 8,
   "read_aloud": true,
   "note": "Made up. Kuppamma, Menaka and Ayesha madam are invented, and so is the storm. Pulicat Lake and the island of Sriharikota across it are real, and so is the way long swell from a distant cyclone arrives before the storm and can give days of warning.",
@@ -622,7 +622,7 @@
    "In November, before the sun was up, the boats along the Pulicat shore lay tied in a long dark row. Kuppamma stood at the water's edge with her feet in the foam. She was sixty, and she had been going out to sea since she was twelve. Menaka, who was nine and lived next door, stood beside her with two cups of tea.",
    "The wind was almost nothing, and the sky was clear. But the sea was moving in a slow, heavy way, in long humps rolling in from the east, one after another, as if the whole Bay of Bengal were breathing. Kuppamma counted under her breath. 'Fifteen,' she said. 'Fifteen counts between one hump and the next. That is not our wind.'",
    "'Whose is it?' asked Menaka.",
-   "'A storm's. Far away. A storm shoves the sea, and the push runs out in every direction as long, slow waves. Those waves run faster than the storm itself, so the sea tells us first.' She did not take her eyes off the water. 'Tell the others to bring the boats in.'",
+   "'A storm's. Far away. A storm shoves the sea, and the push runs out in every direction as long, slow waves. Those waves run faster than the storm itself, so the sea shows us first.' She did not take her eyes off the water. 'Tell the others to bring the boats in.'",
    "'But there is not a cloud,' said Menaka.",
    "Old Hasan, who owned the next boat, folded his arms. 'The sky is blue,' he said. 'Last month the weather office said rain, and we lost a day's fish for nothing.' Kuppamma did not argue. 'Count with me,' she said. He counted, slowly, with his lips moving, and after a while his arms came unfolded.",
    "Her phone buzzed. It was a message from the weather office in Chennai. A deep depression had formed in the Bay of Bengal, about eight hundred kilometres east, and was growing. It was expected to cross the coast in two days. Fishing boats must not go to sea. Menaka read it out loud. Kuppamma nodded, the way you nod when two clocks show the same time.",
@@ -631,7 +631,7 @@
    "Ayesha laughed. 'That is true. The satellite sees the whole of it from far above, but only the top. It cannot tell me what the water is doing here at Pulicat.'",
    "'The sea cannot tell me how wide the storm is, or where its eye will go,' said Kuppamma. 'Alone, I know it is coming. Alone, you know its shape. Together, we know when.'",
    "'And if one of us were wrong,' said Ayesha, 'the other would notice.'",
-   "Menaka looked from one to the other. 'The sea sent its message by waves. The satellite sent its message by light, and the weather office by radio. Which came first?'",
+   "Menaka looked from one to the other. 'The sea's news came by waves. The satellite's news came by light, and the weather office's by radio. Which came first?'",
    "'The light came first,' said Ayesha. 'It crossed from space in a flash. The radio came second. The wave came last, and it still came before the storm.'",
    "'And each one told us only a part,' said Menaka slowly.",
    "That night the boats were hauled up the beach and tied to the palmyra posts. The swell grew until the surf could be heard from the village. On the second day the wind rose, the rain came sideways and the lake turned grey. On the third morning the sky was washed and the storm had passed to the north. No boat was lost. Old Hasan said nothing, but he brought Kuppamma a cup of tea.",
@@ -652,7 +652,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the middle behaves as a liquid. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen.",
+  "story": "For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the Earth has a core. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down. Side-to-side waves cannot cross it, which showed that its outer part is liquid. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen.",
   "who": "Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann",
   "when": "1774 CE to 1936 CE",
   "wrong_idea": "That the Earth is solid rock all the way through. It was believable because rock is all anyone could see, and nobody could dig more than a few kilometres."
@@ -759,18 +759,15 @@
   ]
  },
  "playtest": {
-  "note": "Not tried at home. The Sealed Jar Survey is done at a table with sealed tubs, uses no flame, no mains electricity and no looking at the Sun, and a grown-up prepares the jars out of sight. Use plastic or steel containers, never glass, and items too big to swallow for homes with a child under 5. The whirled moon test depends on a steady string and a soft bag, and a parent should say 'usually': by program, 100, 200 and 400 gram pulls on a 50 gram bag at 40 centimetres give about 9, 6.3 and 4.5 seconds for 10 laps. The three-circles map was checked by program: the satellites at (8,18), (0,0) and (20,6) with distances 12, 10 and 12 fix the spot (8,6). The rover map was solved by program: the shortest message has 9 commands. Videos are still to be found. Fact check 12 Dec 2026: Phailin deaths softened to 'fewer than 100', the Earth-Moon and map checks stood, two lines about microbes and about unfinished rules were reworded, the whirled-moon safety line was lengthened, and quiz 1 no longer rests on the 2024 PT5 fact. Second fact check (12 Dec 2026): 40 confirmed, 3 corrected, 0 softened, 4 left. Corrected: Voyager 1 is now about one light-day (about 26 billion kilometres, about 24 hours for a signal) away. Fable rewrite of the deep parts (12 Dec 2026): the 19 cards became 27 single-idea cards. New cards: why a satellite stays up, why astronauts float, polar orbits, the clock effect of relativity as its own card, reading light (Chandrayaan-1 and water on the Moon), telescopes above the air (AstroSat), quakes on the Moon and Mars as its own card, and the argument about people or robots. The routine parts still point at the old card order and wording and must be aligned.",
+  "note": "Not tried at home. The Sealed Jar Survey is done at a table with sealed tubs, uses no flame, no mains electricity and no looking at the Sun, and a grown-up prepares the jars out of sight. Use plastic or steel containers, never glass, and items too big to swallow for homes with a child under 5. The whirled moon test depends on a steady string and a soft bag, and a parent should say 'usually': by program, 100, 200 and 400 gram pulls on a 50 gram bag at 40 centimetres give about 9, 6.3 and 4.5 seconds for 10 laps. The three-circles map was checked by program: the satellites at (8,18), (0,0) and (20,6) with distances 12, 10 and 12 fix the spot (8,6). The rover map was solved by program: the shortest message has 9 commands. Videos are still to be found. Fact check 12 Dec 2026: Phailin deaths softened to 'fewer than 100', the Earth-Moon and map checks stood, two lines about microbes and about unfinished rules were reworded, the whirled-moon safety line was lengthened, and quiz 1 no longer rests on the 2024 PT5 fact. Second fact check (12 Dec 2026): 40 confirmed, 3 corrected, 0 softened, 4 left. Corrected: Voyager 1 is now about one light-day (about 26 billion kilometres, about 24 hours for a signal) away. Review by Sonnet (12 Dec 2026): Io is about 17 times as fast as the Moon, not 15; the APPLE bullock-cart reason was removed; GPS and NavIC heights are now told apart; Oldham's 1906 finding is now worded as the discovery of a core (the liquid outer core came from later work); asteroid sample returns are three; a pointer to a lesson that does not exist was replaced; the phone-call delay line was fixed; sea 'tells' and 'said' became 'shows'. The rover map (shortest message 9 commands), the three-circles map, the whirled-moon times, all journey times and every answer key were recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the 19 cards became 27 single-idea cards. New cards: why a satellite stays up, why astronauts float, polar orbits, the clock effect of relativity as its own card, reading light (Chandrayaan-1 and water on the Moon), telescopes above the air (AstroSat), quakes on the Moon and Mars as its own card, and the argument about people or robots. The routine parts still point at the old card order and wording and must be aligned.",
   "main_investigation": "The Sealed Jar Survey: a grown-up seals three opaque containers, each holding a different mystery (for example, water and a spoon, dry rice and a steel nut, and a ball of foil in air). The child acts as a space agency and may use only four missions. Flyby: look and lift once. Orbiter: roll it on the floor and tilt it. Lander: shake it and listen with an ear against a cup. Weigh: compare weights on a kitchen scale or a hand balance. After each mission the child writes one clue and a guess. Then they open the jar to check. They see that no single mission gave the answer, and that the clues together did. Backup: if the grown-up has few containers, use two, and repeat with different contents on another day.",
   "verify": [
    "NISAR launch on 30 July 2025 into a Sun-synchronous orbit is from official pages; the 12-day repeat is reported by news sources only.",
    "Rig Veda 1.164.46, Thirukkural 423 and Udana 6.4: numbers match standard editions; the exact wording needs a reader of the text.",
    "Voyager 1's distance and signal delay change every day (one light-day, about 25.9 billion kilometres, on 18 November 2026 CE); the counts of moons of Jupiter and Saturn also keep growing ('more than' is kept). Re-check once a year.",
    "Home trials still needed: the Sealed Jar Survey results with real tubs; the whirled-moon times (computed about 9, 6.3 and 4.5 seconds for 10 laps).",
-   "New in the rewrite, to confirm: orbital speed about 7.8 kilometres each second; Kanyakumari to Kashmir in about seven minutes at 28,000 kilometres each hour (about 3,000 kilometres); gravity at 400 kilometres about nine tenths of that on the ground; about 16 sunrises a day on the station.",
-   "Aryabhata's lines on the Moon and planets shining by sunlight and on the turning Earth (Aryabhatiya, Gola section); Kusumapura as Patna.",
-   "Thumba 1963 and the bicycle; APPLE on a bullock cart in 1981 and the reason given (no metal); Aryabhata built in sheds at Peenya near Bengaluru; Katherine Johnson and John Glenn in 1962; PSLV 104 satellites in 2017; about 2,000 working satellites before 2019.",
-   "Rakesh Sharma 1984 (about a week); Shubhanshu Shukla 2025 (about 18 days on the station); Sunita Williams more than 600 days in space and her father's roots in Gujarat; Kalpana Chawla born in Karnal; Harrison Schmitt's orange soil in 1972; Rees and Goldsmith's book of 2022; the rover-team remark is given without a name on purpose.",
-   "Chandrayaan-1: the M3 instrument (NASA, team led by Carle Pieters) and the water pattern reported in 2009; the Moon Impact Probe on 14 November 2008. M. Vanitha and Ritu Karidhal's roles on Chandrayaan-2. AstroSat 2015. InSight: more than 1,300 marsquakes. Apollo seismic data restudied in 2011. Hafele and Keating 1971. Lehmann's oatmeal boxes. Byalalu dishes used for Aditya-L1.",
+   "Aryabhata's lines on the Moon and planets shining by sunlight and on the turning Earth (Aryabhatiya, Gola section) are paraphrased; Kusumapura as Patna is the usual reading.",
+   "Aryabhata built in sheds at Peenya near Bengaluru; Thumba 1963 and the bicycle; M. Vanitha's and Ritu Karidhal's roles on Chandrayaan-2; Lehmann's oatmeal boxes (widely reported, from memory); the rover-team remark is given without a name on purpose.",
    "The falling bottle example (water stops running from the hole while the bottle falls) should be tried outdoors over a bucket before it is shown."
   ],
   "flashcard_words": [
@@ -1630,7 +1627,7 @@
        ]
       }
      ],
-     "parent": "The signal goes up and down about 36,000 kilometres each way, which takes about a quarter of a second. So a reply comes back about half a second after you stop speaking."
+     "parent": "A signal goes up and down, about 72,000 kilometres, which takes about a quarter of a second. So a reply comes back about half a second after you stop speaking."
     },
     {
      "id": "a2s2",

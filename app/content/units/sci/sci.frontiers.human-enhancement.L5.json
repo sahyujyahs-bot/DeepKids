@@ -381,7 +381,7 @@
    "concept": "Brain implants read signals from the brain so that a person can move a cursor or a robot arm",
    "status": "debated",
    "definition": "A brain implant, often called a brain chip, is a small set of fine wires placed on or in the brain. It picks up the tiny electric signals of brain cells and passes them to a computer.",
-   "description": "Brain cells signal to one another with tiny electric pulses. When you decide to move your hand, cells in one strip of the brain become busy. In a paralysed person those cells are still busy, but their signals no longer reach the hand. In 2004 an American team placed a chip smaller than a fingernail on that strip in Matthew Nagle, who was paralysed from the neck down. The chip carried nearly a hundred hair-thin wires. A computer was set up to match each pattern of signals to the movement he intended. He moved a cursor on a screen. In 2012 a woman paralysed for nearly 15 years used such a chip to guide a robot arm. She lifted a bottle and drank her coffee. So far every such implant has been for illness or paralysis.",
+   "description": "Brain cells signal to one another with tiny electric pulses. When you decide to move your hand, cells in one strip of the brain become busy. In a paralysed person those cells are still busy, but their signals no longer reach the hand. In 2004 an American team placed a chip smaller than a fingernail on that strip in Matthew Nagle, who was paralysed from the neck down. The chip carried nearly a hundred hair-thin wires. A computer was set up to match each pattern of signals to the movement he intended. He moved a cursor on a screen. In 2011 a woman paralysed for nearly 15 years used such a chip to guide a robot arm, and her team reported it in 2012. She lifted a bottle and drank her coffee. So far every such implant has been for illness or paralysis.",
    "examples": [
     "A person who cannot speak or move chooses letters on a screen by intending to move a hand.",
     "A different implant sends steady pulses deep into the brain to calm the shaking of Parkinson's disease. Many hospitals fit it, including some in India.",
@@ -1984,7 +1984,7 @@
     },
     {
      "t": "mcq",
-     "p": "In 2012 a woman paralysed for nearly 15 years used a brain implant to guide a robot arm. What did she do?",
+     "p": "In 2011 a woman paralysed for nearly 15 years used a brain implant to guide a robot arm. What did she do?",
      "opts": [
       "Walked across a room",
       "Lifted a bottle and drank her coffee",

@@ -1,0 +1,1365 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Weather",
+     "meaning": "What the air is doing at a place at one time.",
+     "example": "Hot, dry and breezy in Jaisalmer this afternoon.",
+     "art": "A simple labelled drawing of this scene: Hot, dry and breezy in Jaisalmer this afternoon."
+    },
+    {
+     "term": "Temperature",
+     "meaning": "How hot or cold the air is, measured in degrees Celsius.",
+     "example": "A thermometer in the shade reads 34 degrees in Madurai.",
+     "art": "A simple labelled drawing of this scene: a thermometer in the shade reads 34 degrees in Madurai."
+    },
+    {
+     "term": "Wind",
+     "meaning": "Air that is moving, described by its speed and the direction it comes from.",
+     "example": "A sea breeze in Chennai comes from the east, so it is an easterly wind.",
+     "art": "A simple labelled drawing of this scene: a sea breeze in Chennai comes from the east, so it is an easterly wind."
+    },
+    {
+     "term": "Anemometer",
+     "meaning": "A pole with spinning cups that turn faster as the wind gets stronger.",
+     "example": "An anemometer on a school roof spins fast before a storm.",
+     "art": "A simple labelled drawing of this scene: an anemometer on a school roof spins fast before a storm."
+    },
+    {
+     "term": "Water vapour",
+     "meaning": "Water as a gas, which you cannot see.",
+     "example": "Wet clothes on a line dry because their water goes into the air as vapour.",
+     "art": "A simple labelled drawing of this scene: wet clothes on a line dry because their water goes into the air as vapour."
+    },
+    {
+     "term": "Humidity",
+     "meaning": "How much water vapour the air holds, as a share out of 100 of the most it could hold.",
+     "example": "A sticky afternoon in Kochi has humidity above 80 out of 100.",
+     "art": "A simple labelled drawing of this scene: a sticky afternoon in Kochi has humidity above 80 out of 100."
+    },
+    {
+     "term": "Air pressure",
+     "meaning": "How hard the air presses on a surface, because of the weight of all the air above.",
+     "example": "A falling pressure reading often comes before rain.",
+     "art": "A simple labelled drawing of this scene: a falling pressure reading often comes before rain."
+    },
+    {
+     "term": "Barometer",
+     "meaning": "An instrument that measures air pressure.",
+     "example": "A falling barometer often means cloud and rain are coming.",
+     "art": "A simple labelled drawing of this scene: a falling barometer often means cloud and rain are coming."
+    },
+    {
+     "term": "Hectopascal",
+     "meaning": "The unit in which air pressure is measured. At sea level the air reads about 1,013.",
+     "example": "A cyclone's centre can read below 950 hectopascals.",
+     "art": "A simple labelled drawing of this scene: a cyclone's centre can read below 950 hectopascals."
+    },
+    {
+     "term": "Swell",
+     "meaning": "The long, slow waves that roll across the sea.",
+     "example": "Fishing families on the Coromandel coast read the swell before they launch a boat.",
+     "art": "A simple labelled drawing of this scene: Fishing families on the Coromandel coast read the swell before they launch a boat."
+    },
+    {
+     "term": "Panchangam",
+     "meaning": "A yearly almanac of dates, which in many places also prints a rain forecast for the year.",
+     "example": "Weather offices do not use a panchangam's rain forecast, because its scores do not beat chance.",
+     "art": "A simple labelled drawing of this scene: Weather offices do not use a panchangam's rain forecast, because its scores do not beat chance."
+    },
+    {
+     "term": "Forecast",
+     "meaning": "A statement of what the weather will probably be, worked out from readings taken now.",
+     "example": "A phone app says rain is likely at four in the afternoon.",
+     "art": "A simple labelled drawing of this scene: a phone app says rain is likely at four in the afternoon."
+    },
+    {
+     "term": "Snapshot",
+     "meaning": "A set of readings taken at many places at the same moment.",
+     "example": "India's weather office reads its stations at fixed hours, so Chennai and Delhi describe the same moment.",
+     "art": "A simple labelled drawing of this scene: India's weather office reads its stations at fixed hours, so Chennai and Delhi describe the same moment."
+    },
+    {
+     "term": "Weather station",
+     "meaning": "A place with instruments that read the air near the ground.",
+     "example": "An automatic station on a farm sends a reading every few minutes.",
+     "art": "A simple labelled drawing of this scene: an automatic station on a farm sends a reading every few minutes."
+    },
+    {
+     "term": "Buoy",
+     "meaning": "A floating instrument that reads the sea and the air just above it.",
+     "example": "Buoys in the Indian Ocean send their readings to a satellite.",
+     "art": "A simple labelled drawing of this scene: buoys in the Indian Ocean send their readings to a satellite."
+    },
+    {
+     "term": "Weather balloon",
+     "meaning": "A big balloon filled with a light gas, which lifts a box of instruments high into the sky.",
+     "example": "A balloon let go from a weather office rises for about 100 minutes.",
+     "art": "A simple labelled drawing of this scene: a balloon let go from a weather office rises for about 100 minutes."
+    },
+    {
+     "term": "Radiosonde",
+     "meaning": "The small box of instruments under a weather balloon, which sends its readings to the ground by radio.",
+     "example": "A radiosonde that lands in a field has a label asking the finder to ring the weather office.",
+     "art": "A simple labelled drawing of this scene: a radiosonde that lands in a field has a label asking the finder to ring the weather office."
+    },
+    {
+     "term": "Satellite",
+     "meaning": "A spacecraft that goes round the Earth.",
+     "example": "INSAT satellites send cloud pictures of the Indian Ocean.",
+     "art": "A simple labelled drawing of this scene: INSAT satellites send cloud pictures of the Indian Ocean."
+    },
+    {
+     "term": "Geostationary satellite",
+     "meaning": "A satellite high above the Equator that goes round as fast as the Earth turns, so it stays over one place.",
+     "example": "It sends a new cloud picture of the same large part of the world every 15 to 30 minutes.",
+     "art": "A simple labelled drawing of this scene: it sends a new cloud picture of the same large part of the world every 15 to 30 minutes."
+    },
+    {
+     "term": "Polar satellite",
+     "meaning": "A satellite that flies low over both poles, so the Earth turns beneath it and it sees every place.",
+     "example": "A polar satellite sees more detail than a geostationary one, but only a few times a day.",
+     "art": "A simple labelled drawing of this scene: a polar satellite sees more detail than a geostationary one, but only a few times a day."
+    },
+    {
+     "term": "Radio wave",
+     "meaning": "An invisible wave that carries signals through air and space.",
+     "example": "Radio waves bring a radiosonde's readings down to the ground, and a song to an FM radio.",
+     "art": "A simple labelled drawing of this scene: radio waves bring a radiosonde's readings down to the ground, and a song to an FM radio."
+    },
+    {
+     "term": "Radar",
+     "meaning": "A machine that sends out radio waves and listens for the echo from raindrops.",
+     "example": "A radar on the coast shows where a cyclone's rain is and how heavy it is.",
+     "art": "A simple labelled drawing of this scene: a radar on the coast shows where a cyclone's rain is and how heavy it is."
+    },
+    {
+     "term": "Echo",
+     "meaning": "A wave that bounces back from what it hits.",
+     "example": "Raindrops send a little of a radar's radio waves back as an echo.",
+     "art": "A simple labelled drawing of this scene: Raindrops send a little of a radar's radio waves back as an echo."
+    },
+    {
+     "term": "Doppler radar",
+     "meaning": "A radar that also notices a small change in the echo, which shows if raindrops move towards it or away.",
+     "example": "A Doppler radar can show how fast the wind blows inside a storm.",
+     "art": "A simple labelled drawing of this scene: a Doppler radar can show how fast the wind blows inside a storm."
+    },
+    {
+     "term": "Weather model",
+     "meaning": "A computer program that works out how the air will change, using the laws of motion and heat.",
+     "example": "India runs its own models at weather centres in Pune and Noida.",
+     "art": "A simple labelled drawing of this scene: India runs its models at weather centres in Pune and Noida."
+    },
+    {
+     "term": "Grid",
+     "meaning": "A pattern of equal boxes laid over a map or the sky.",
+     "example": "A weather model's grid has boxes about 10 kilometres wide.",
+     "art": "A simple labelled drawing of this scene: a weather model's grid has boxes about 10 kilometres wide."
+    },
+    {
+     "term": "Data assimilation",
+     "meaning": "The job that blends new readings with the model's own last forecast, to make the best starting picture.",
+     "example": "A faulty station's reading is trusted less when it is blended in.",
+     "art": "A simple labelled drawing of this scene: a faulty station's reading is trusted less when it is blended in."
+    },
+    {
+     "term": "Chaos",
+     "meaning": "When exact rules give results that a very small difference at the start can change a great deal.",
+     "example": "Two marbles started a finger-width apart can end far apart after three forks.",
+     "art": "A simple labelled drawing of this scene: two marbles started a finger-width apart can end far apart after three forks."
+    },
+    {
+     "term": "Butterfly effect",
+     "meaning": "The idea that a tiny change can grow into a big one later.",
+     "example": "A pencil balanced on its point falls whichever way the smallest push says.",
+     "art": "A simple labelled drawing of this scene: a pencil balanced on its point falls whichever way the smallest push says."
+    },
+    {
+     "term": "Ensemble",
+     "meaning": "A set of forecasts made by one model, each from a slightly different start.",
+     "example": "Fifty runs are made, and 35 of them show rain on Thursday.",
+     "art": "A simple labelled drawing of this scene: fifty runs are made, and 35 of them show rain on Thursday."
+    },
+    {
+     "term": "Reliable forecast",
+     "meaning": "A forecast whose chances come true about as often as it says, over many days.",
+     "example": "On days given 30 out of 100, it should rain on about 3 days in every 10.",
+     "art": "A simple labelled drawing of this scene: on days given 30 out of 100, it should rain on about 3 days in every 10."
+    },
+    {
+     "term": "Cyclone",
+     "meaning": "A huge spinning storm over warm sea, with strong wind and heavy rain.",
+     "example": "The coasts of Odisha and Tamil Nadu get cyclone warnings days ahead.",
+     "art": "A simple labelled drawing of this scene: the coasts of Odisha and Tamil Nadu get cyclone warnings days ahead."
+    },
+    {
+     "term": "Tropics",
+     "meaning": "The warm belt of the Earth on both sides of the Equator.",
+     "example": "Storms in the tropics grow from small patches of heat and moisture.",
+     "art": "A simple labelled drawing of this scene: storms in the tropics grow from small patches of heat and moisture."
+    },
+    {
+     "term": "Seasonal forecast",
+     "meaning": "A forecast of whether a coming season will be wetter, drier, hotter or cooler than usual.",
+     "example": "India's weather office gives a first monsoon forecast in April.",
+     "art": "A simple labelled drawing of this scene: India's weather office gives a first monsoon forecast in April."
+    },
+    {
+     "term": "El Niño",
+     "meaning": "A wide stretch of the Pacific Ocean turning warmer than usual, which often goes with a weaker monsoon.",
+     "example": "In an El Niño year, forecasters watch the monsoon closely.",
+     "art": "A simple labelled drawing of this scene: In an El Niño year, forecasters watch the monsoon closely."
+    },
+    {
+     "term": "Warning",
+     "meaning": "A forecast turned into advice, in four colours: green, yellow, orange and red.",
+     "example": "An orange warning for heavy rain asks a district to get ready.",
+     "art": "A simple labelled drawing of this scene: an orange warning for heavy rain asks a district to get ready."
+    },
+    {
+     "term": "Nowcasting",
+     "meaning": "Forecasting the next few hours straight from radar and satellite pictures.",
+     "example": "Nowcasting warns of a thunderstorm an hour before it arrives.",
+     "art": "A simple labelled drawing of this scene: Nowcasting warns of a thunderstorm an hour before it arrives."
+    },
+    {
+     "term": "AI weather model",
+     "meaning": "A computer program trained on years of past weather, which forecasts from the patterns it has learned.",
+     "example": "An AI weather model can make a 10-day forecast in about a minute.",
+     "art": "A simple labelled drawing of this scene: an AI weather model can make a 10-day forecast in about a minute."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games",
+   "value": [
+    {
+     "id": "g1",
+     "title": "Make the Call: a forecast card game with 12 cards",
+     "mins": 25,
+     "players": "2 to 4 players. A parent and a child are enough.",
+     "context": "This is a card game. One player reads a forecasting situation, and another player makes the call and gives the reason. The back of the card holds the answer.",
+     "setup": [
+      {
+       "art": "Twelve cards cut from a printed sheet and laid in a pile with the situation side up.",
+       "caption": "1. Cut out the 12 cards and shuffle them. Put them in one pile with the situation side up."
+      },
+      {
+       "art": "Two players facing each other, one reading a card aloud and keeping the back hidden.",
+       "caption": "2. The reader holds the card so only they can see the back. The guesser answers aloud."
+      },
+      {
+       "art": "A score sheet with a column for each player and a tick for each point.",
+       "caption": "3. Score 1 point for a good call and 1 point for a good reason. Add up at the end."
+      }
+     ],
+     "printables": [
+      {
+       "kind": "cards",
+       "title": "12 forecast cards (front is the situation, back is the call and the reason)",
+       "items": [
+        {
+         "f": "Why do forecasters use many runs with tiny changes, and not just one?",
+         "b": "No start is exact. The spread of the runs shows how sure to be."
+        },
+        {
+         "f": "Of 50 runs, 47 send a cyclone to Odisha and 3 send it far north. What do you do with the 3?",
+         "b": "Mention them. The forecast is still sure, but a small chance of another track should be told."
+        },
+        {
+         "f": "Name the three causes of a wrong forecast.",
+         "b": "The start, with gaps and faulty readings. The model, with boxes that are too wide. And errors that grow, which is chaos."
+        },
+        {
+         "f": "A forecaster said 50 out of 100 for rain on 40 days. It rained on 38 of them. Was she reliable?",
+         "b": "No. About 20 wet days were expected, and 38 is far more. Her chances were too low."
+        },
+        {
+         "f": "A forecaster always says 100 out of 100 for rain. It rains on 60 of 100 days. Is she reliable?",
+         "b": "No. A chance of 100 out of 100 must come true every time. She was wrong on 40 days."
+        },
+        {
+         "f": "A cyclone forms far out in the Bay of Bengal, 500 kilometres from any land station. Which tools can still see it?",
+         "b": "Satellites, and ships and buoys at sea. A land station is too far away."
+        },
+        {
+         "f": "The barometer in a seaside town has fallen all afternoon, and clouds are building from the west. What does that suggest?",
+         "b": "Air is rising, which cools and makes cloud, so rain may be coming. A falling barometer often means cloud and rain."
+        },
+        {
+         "f": "The readings are perfect, the model is perfect, and the forecast for 20 days ahead still fails. Why?",
+         "b": "Errors grow, and nobody can measure every last decimal. This is chaos, the third cause."
+        },
+        {
+         "f": "A farmer asks if it will rain at noon on 14 July, months ahead. Should the forecaster say yes or no?",
+         "b": "Neither. Only a chance is honest, and the detail of one day is lost far ahead."
+        },
+        {
+         "f": "The weather office shows your district in orange. What does that colour ask of you?",
+         "b": "Get ready, as your district officials say. Yellow means watch the weather and red means act now. In an emergency call 112."
+        },
+        {
+         "f": "Which can be forecast further ahead: a cyclone crossing Odisha, or rain on your street at 3 pm?",
+         "b": "The cyclone, up to about a week. Big, slow things stay forecastable longer than small, quick ones."
+        },
+        {
+         "f": "A program trained on forty years of weather maps makes a ten-day forecast in a minute. What do careful forecasters worry about?",
+         "b": "That it may fail for a storm unlike any it has seen. Weather offices test it next to the physics models."
+        }
+       ]
+      },
+      {
+       "kind": "score sheet",
+       "title": "Score sheet, to copy by hand: one column for each player and 12 rows, one for each card",
+       "items": [
+        "For each card, write a tick for a good call and a tick for a good reason.",
+        "At the end, add up each column. The player with the most points wins. A tie is a shared win."
+       ]
+      }
+     ],
+     "rules": [
+      "Shuffle the 12 cards. Put them in one pile with the situation side up.",
+      "Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.",
+      "The reader turns the top card, reads the situation aloud and keeps the back hidden.",
+      "The guesser says the call and gives a reason. They may talk it over for 10 seconds.",
+      "The reader reads the back. A good call earns 1 point. A good reason, which matches the idea on the back, earns 1 point.",
+      "If the call is wrong, the guesser still earns the point for a reason that matches the idea. Then the card goes to the discard pile.",
+      "The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.",
+      "The player with the most points wins. A tie is a shared win. Then talk about which card was hardest."
+     ],
+     "flow": [
+      {
+       "id": "g1s1",
+       "mins": 5,
+       "do": "Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the situation on the front and the answer on the back.",
+       "say": "Each card is a forecasting situation. We make the call and give the reason. Which kind of forecast do you think is hardest to make?",
+       "kid": "Cut out the cards. Shuffle them. Read the rules.",
+       "adult": false,
+       "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time."
+      },
+      {
+       "id": "g1s2",
+       "mins": 15,
+       "do": "Play the game. After each card, spend 10 seconds on the reason: was the problem the start, the model, or growing errors?",
+       "say": "Listen to the situation. What call would you make? Which of the three causes is it about?",
+       "kid": "Listen to the card. Make the call. Give a reason.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Which card was about growing errors?",
+         "good": [
+          "The perfect model whose forecast for 20 days ahead still fails.",
+          "The card about the two-week limit."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "g1s3",
+       "mins": 5,
+       "do": "Count the points. Pick the hardest card and explain it to someone who has not played.",
+       "say": "Which card was hardest? Can you explain it now?",
+       "kid": "Count the points. Explain one hard card.",
+       "adult": false,
+       "think": "Which card would you add for a place that you know?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Readings, models and starts (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks how the air is measured, how a model uses the readings, and what a forecast number means.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which readings does a radiosonde send down as it rises?",
+       "opts": [
+        "Only the temperature at the ground",
+        "Pictures of the clouds",
+        "The rain in a village gauge",
+        "Temperature, humidity and pressure at every height"
+       ],
+       "a": 3,
+       "why": "The box of instruments under the balloon measures the air as it climbs, and also notes where it is, which shows the wind.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "Most of the Earth's surface is sea, so there are big gaps in the map where nobody takes readings.",
+       "a": true,
+       "why": "True. Ships and buoys are few compared with the size of the oceans, so the model has to guess in the gaps.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each tool with what it sees.",
+       "pairs": [
+        [
+         "weather station",
+         "the air near the ground in one place"
+        ],
+        [
+         "weather balloon",
+         "a line of readings from the ground upward"
+        ],
+        [
+         "geostationary satellite",
+         "one side of the world, again and again"
+        ],
+        [
+         "radar",
+         "rain inside a storm and where it moves"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each tool sees a different part of the air. A forecast joins them all.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "A weather model cuts the air into ____ and works out how each one changes a few minutes ahead.",
+       "a": [
+        "boxes",
+        "a grid of boxes",
+        "grid boxes"
+       ],
+       "why": "The boxes are about 10 kilometres wide, and there are many layers of them.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put these steps of making a forecast in order.",
+       "a": [
+        "Readings are collected at one moment",
+        "Readings are blended into a best starting picture",
+        "The model moves every box a few minutes ahead",
+        "The step is repeated thousands of times",
+        "Forecasters read the result"
+       ],
+       "why": "The start comes first. The stepping repeats until the day asked for, and then people read it.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "The air holds all the water vapour it can, humidity 100 out of 100. What happens to any more vapour?",
+       "opts": [
+        "It turns into wind",
+        "It turns into tiny drops",
+        "It stays as vapour for ever",
+        "It makes the barometer rise"
+       ],
+       "a": 1,
+       "why": "At 100 the air is full, and any more vapour turns into tiny drops. That is how fog, dew and cloud form.",
+       "outcome": 0
+      },
+      {
+       "t": "count",
+       "p": "A model has boxes 10 kilometres wide. How many boxes fit in a line along 500 kilometres?",
+       "a": "50",
+       "why": "500 divided by 10 is 50.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "In your own words, say why even a perfect computer cannot forecast a month of daily weather.",
+       "lines": 3,
+       "a": "A good answer says that nobody can measure the start exactly. A tiny error grows with every jump until the forecast is nothing like the real weather. It may mention chaos and about two weeks.",
+       "why": "The rules are exact, but the start can never be exact. Errors grow and the detail is lost after about two weeks.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw ten forecast tracks for a cyclone: some that agree, some that fan out. Label the surer warning.",
+       "a": "Two drawings. In the first, ten lines run together to one coast, and are labelled surer. In the second, the lines spread to several coasts, and are labelled less sure.",
+       "why": "Agreement between runs means small errors did not matter much. A fan means they did, so the forecast is less sure.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which set of 10 runs gives forecasters the most confidence?",
+       "opts": [
+        "All ten put the rain on the same day",
+        "Five put it on Monday and five on Friday",
+        "Each run says a different month",
+        "Nine say no rain and one says rain"
+       ],
+       "a": 0,
+       "why": "When runs from slightly different starts all agree, the answer is steady. Many different answers mean the start matters a lot.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "A forecaster who says 'rain, 100 out of 100' on every day can never be called reliable unless it rains every day.",
+       "a": true,
+       "why": "True. A reliable forecaster's chances come true as often as she says. A forecast of 100 out of 100 must be right every time to be reliable.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A farmer in Madurai wants to plan which crop to sow for the season. Which forecast helps most?",
+       "opts": [
+        "The exact hour of tomorrow's first shower",
+        "A cloud picture from last week",
+        "A seasonal outlook for the monsoon",
+        "A report of a storm in another country"
+       ],
+       "a": 2,
+       "why": "Seasonal outlooks give the chance of a wetter or drier season. They are less sure than tomorrow's forecast, but they match the farmer's question.",
+       "outcome": 6
+      },
+      {
+       "t": "match",
+       "p": "Match each warning colour with what it asks of you.",
+       "pairs": [
+        [
+         "green",
+         "no warning"
+        ],
+        [
+         "yellow",
+         "watch the weather"
+        ],
+        [
+         "orange",
+         "get ready"
+        ],
+        [
+         "red",
+         "act now, as your district officials say"
+        ]
+       ],
+       "a": "as given",
+       "why": "The four colours turn a forecast into advice that people can act on.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "A farmer's forecast failed. Was it the forecaster's mistake?",
+       "views": [
+        {
+         "who": "A farmer in a dry spell (an imagined view)",
+         "says": "She said rain on Thursday and it stayed dry. She was careless."
+        },
+        {
+         "who": "A forecaster (an imagined view)",
+         "says": "I said 70 out of 100. A dry day is one of the 30. My numbers are judged over many days, and not by one."
+        }
+       ],
+       "ask": "Which view fits how forecasts are judged, and what would you count to decide?",
+       "a": "Answers vary. A strong answer prefers the forecaster's view, because a chance forecast is judged over many similar days. It says it would count the rainy days among all the 70 out of 100 days.",
+       "why": "Both views are honest, but a single dry day cannot show that a 70 out of 100 forecast was wrong.",
+       "outcome": 5
+      },
+      {
+       "t": "fill",
+       "p": "The four numbers that describe the air are temperature, wind, humidity and ____.",
+       "a": [
+        "pressure",
+        "air pressure"
+       ],
+       "why": "Air pressure is how hard the air presses on a surface, because of the weight of the air above.",
+       "outcome": 0
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Chaos, ensembles and scores (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks why small errors grow, what a set of runs shows, and how a chance forecast is scored.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which sentence about chaos is right?",
+       "opts": [
+        "Chaos means anything can happen",
+        "Chaos means the rules are broken",
+        "Exact rules can give results that are hard to forecast",
+        "Chaos only happens on stormy days"
+       ],
+       "a": 2,
+       "why": "A chaotic system follows exact rules. Tiny differences at the start grow, so the far result cannot be seen.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "A falling barometer often warns that cloud and rain are coming.",
+       "a": true,
+       "why": "True. Where air is rising, the pressure at the ground falls. Rising air cools and makes cloud.",
+       "outcome": 0
+      },
+      {
+       "t": "count",
+       "p": "An error of 1 degree doubles every day. How many degrees is it after 5 days?",
+       "a": "32",
+       "why": "1, 2, 4, 8, 16, 32. That is 1 times 2 five times, which is 32.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "A satellite sees the top of a cloud. A ____ sends radio waves and sees the rain inside it.",
+       "a": [
+        "radar",
+        "weather radar"
+       ],
+       "why": "The echo from raindrops shows where the rain is and how heavy it is.",
+       "outcome": 1
+      },
+      {
+       "t": "match",
+       "p": "Match each thing with how far ahead its detail can be forecast.",
+       "pairs": [
+        [
+         "a single thunderstorm",
+         "a few hours"
+        ],
+        [
+         "the path of a cyclone",
+         "about a week"
+        ],
+        [
+         "a whole season's average",
+         "months"
+        ]
+       ],
+       "a": "as given",
+       "why": "The bigger and slower the thing, the further ahead we can see it.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "In 50 runs, 35 show rain. What chance would the forecaster most likely quote?",
+       "opts": [
+        "70 out of 100",
+        "35 out of 100",
+        "50 out of 100",
+        "85 out of 100"
+       ],
+       "a": 0,
+       "why": "35 out of 50 is 35 divided by 50, which is 0.7, or 70 out of 100.",
+       "outcome": 4
+      },
+      {
+       "t": "sort",
+       "p": "Sort each report as sure or less sure.",
+       "cats": [
+        "Sure",
+        "Less sure"
+       ],
+       "items": [
+        [
+         "All 50 runs send the cyclone to one coast",
+         "Sure"
+        ],
+        [
+         "The runs split between two coasts",
+         "Less sure"
+        ],
+        [
+         "25 of 50 runs show rain",
+         "Less sure"
+        ],
+        [
+         "49 of 50 runs show no rain",
+         "Sure"
+        ]
+       ],
+       "a": "as given",
+       "why": "Runs that agree show a steady answer. Runs that split show that the start matters.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A forecaster gave 30 out of 100 on 20 days, and it rained on 6 days. What does it show?",
+       "opts": [
+        "She gave chances that were too low",
+        "Her chances look reliable, since 30 per cent of 20 is 6",
+        "She gave chances that were too high",
+        "She must have forecast wrongly"
+       ],
+       "a": 1,
+       "why": "30 per cent of 20 days is 6 days. The result matches her chance, so her numbers look reliable.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Five days each had a 20 out of 100 rain chance. It rained on none. What does that show?",
+       "opts": [
+        "Her chances were certainly too high",
+        "Her chances were certainly too low",
+        "Forecasts can never be checked",
+        "Too few days: this happens a third of the time"
+       ],
+       "a": 3,
+       "why": "The chance of 5 dry days, each at 80 out of 100, is 0.8 multiplied 5 times, about 0.33. That is not rare.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put these in order from forecast furthest ahead to forecast least far ahead.",
+       "a": [
+        "Whether this season is wetter than usual",
+        "Whether a cyclone crosses the coast next week",
+        "Whether rain falls on your street at 3 pm in ten days"
+       ],
+       "why": "Slow, large patterns last longest. Small quick showers are lost in hours or days.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Explain why a forecaster can say a lot about a whole season, but little about one day in it.",
+       "lines": 3,
+       "a": "A good answer says that different things change at different speeds. The ocean holds heat for months, so its patterns can be followed. The detail of single days is lost in about two weeks, because small errors grow.",
+       "why": "The same fact explains both limits: slow things stay predictable and quick things do not.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw a grid of boxes over a map, and show one box passing its numbers on to the box beside it.",
+       "a": "A map with a grid of squares and an arrow from one square to the next. The first square holds numbers for temperature, pressure, humidity and wind.",
+       "why": "In a model, each box works out its change using the numbers of its neighbours, then the whole sky is moved a few minutes on.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "Is tomorrow's weather already decided?",
+       "views": [
+        {
+         "who": "A physicist who stresses exact rules (an imagined view)",
+         "says": "If the rules are exact, tomorrow is fixed, even if nobody can know it."
+        },
+        {
+         "who": "A forecaster who stresses what can be known (an imagined view)",
+         "says": "A future that nobody can see far ahead is, for us, open. We can only give chances."
+        }
+       ],
+       "ask": "Which view would you test, and how?",
+       "a": "Answers vary. No view is marked right. A strong answer separates 'decided' from 'knowable'. It says what could be tested, such as whether runs from exactly the same start always give the same forecast.",
+       "why": "This is a question about what 'decided' means. Both views fit the known facts about exact rules and unmeasurable starts.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "A model with 10 kilometre boxes forecasts a narrow ridge of hills badly. Why?",
+       "opts": [
+        "The ridge is narrower than a box, so it is smoothed out",
+        "The ridge is too high for the model",
+        "Hills do not affect the weather",
+        "The computer is too fast"
+       ],
+       "a": 0,
+       "why": "A feature smaller than a box is lost inside one number. This is the second cause of a wrong forecast.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "A weather saying that nobody has ever tested by counting is as trustworthy as a measured forecast.",
+       "a": false,
+       "why": "False. A sign is worth as much as its score over many days. The fair test is the same for signs and for instruments.",
+       "outcome": 7
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Faulty scores and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "context": "This sheet asks you to spot weak reasoning about forecasts, and to think about questions that are still open.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Ten days each had a '10 out of 100' rain chance. It rained on 4 days. What is the best reading?",
+       "opts": [
+        "The chances were exactly right",
+        "Probably too low: 4 wet days is rare",
+        "Ten days can never tell us anything",
+        "She must have been told the answer"
+       ],
+       "a": 1,
+       "why": "At 10 out of 100, about 1 wet day in 10 is expected. Four or more happens about 1 time in 80 (about 1.3 per cent), so the chances were probably too low.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "If computers become fast enough, daily weather could be forecast a year ahead.",
+       "a": false,
+       "why": "False. The limit comes from errors growing, and a faster computer does not remove that.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "An error starts at 0.25 degrees and doubles every day. After how many days is it first more than 4 degrees?",
+       "a": "5",
+       "why": "0.25, 0.5, 1, 2, 4, then 8 on day 5. It equals 4 on day 4 and passes 4 on day 5.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Why do forecasters change each ensemble run by amounts as small as the measuring errors?",
+       "opts": [
+        "To confuse the computer",
+        "To make the runs agree",
+        "To save time",
+        "To see how much those unavoidable errors could matter"
+       ],
+       "a": 3,
+       "why": "No start is exact. By changing it a little in each run, forecasters see how far the answer could go.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "A cyclone map shows a cone that gets wider further from today. What does the widening show?",
+       "lines": 3,
+       "a": "The runs spread out the further ahead they go, because small errors grow. So the forecaster is less sure about the place of the cyclone far ahead.",
+       "why": "A wider cone is an honest picture of growing uncertainty, not of a bigger storm.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which cause of wrong forecasts would stay even with a perfect model and perfect computers?",
+       "opts": [
+        "Errors growing from the tiny uncertainty at the start",
+        "Gaps over the ocean",
+        "Boxes that are too wide",
+        "Faulty instruments"
+       ],
+       "a": 0,
+       "why": "Better instruments and bigger computers can reduce the first two causes. Nothing removes the third: nobody can measure the start exactly.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each problem with the fix that suits it.",
+       "pairs": [
+        [
+         "gaps over the open sea",
+         "more buoys and satellites"
+        ],
+        [
+         "boxes too wide to see a thunderstorm",
+         "smaller boxes and faster computers"
+        ],
+        [
+         "no start can be exact",
+         "ensemble runs and chances"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each cause has its own remedy. The last cause cannot be removed, so forecasters live with it by giving chances.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "Among all the days given a 70 out of 100 chance, rain should fall on about ____ in every 100.",
+       "a": [
+        "70",
+        "seventy"
+       ],
+       "why": "That is what reliable means: the chance matches how often it happens.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each statement as solid or still debated.",
+       "cats": [
+        "Solid",
+        "Still debated"
+       ],
+       "items": [
+        [
+         "Small errors grow in the air",
+         "Solid"
+        ],
+        [
+         "Two weeks is a hard wall for daily weather",
+         "Still debated"
+        ],
+        [
+         "Ensembles show how sure to be",
+         "Solid"
+        ],
+        [
+         "Programs trained on old maps will replace physics models",
+         "Still debated"
+        ]
+       ],
+       "a": "as given",
+       "why": "The growth of errors is measured and agreed. How far ahead the wall lies, and what learning programs can do, are still being studied.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "Give one reason a farmer might prefer a seasonal outlook even though it is less sure than tomorrow's forecast.",
+       "lines": 3,
+       "a": "A farmer plans the crop and seed months ahead, so a chance of a wetter or drier season matches the decision. A day-by-day forecast cannot be made that far ahead.",
+       "why": "A forecast is useful when it fits the question being asked, even if it is less sure.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw a graph: quoted chance across, how often it happened up. Draw the line for a reliable forecaster.",
+       "a": "A graph whose axes both run from 0 to 100, with a straight line from the bottom left corner to the top right corner.",
+       "why": "For a reliable forecaster, the 30 out of 100 days are wet about 30 times, and the 80 out of 100 days about 80 times. So the points lie on a diagonal.",
+       "outcome": 5
+      },
+      {
+       "t": "perspective",
+       "p": "A program learned from forty years of weather maps. Should a weather office trust it in a record cyclone?",
+       "views": [
+        {
+         "who": "A team that builds such programs (an imagined view)",
+         "says": "It has matched or beaten the physics models on many tests, and it is fast and cheap."
+        },
+        {
+         "who": "A careful forecaster (an imagined view)",
+         "says": "It has never seen a storm like this one, and it cannot explain what it forecasts."
+        }
+       ],
+       "ask": "What evidence would you collect to decide?",
+       "a": "Answers vary. No view is marked right. A strong answer suggests scoring both kinds over many storms, including rare ones, and running them side by side.",
+       "why": "Both views are real, and the question is still open. Evidence over many cases is the only fair way.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "A weather office halves the width of its boxes, from 10 to 5 kilometres. How many boxes does one layer then need?",
+       "opts": [
+        "Twice as many",
+        "The same number",
+        "Four times as many",
+        "Half as many"
+       ],
+       "a": 2,
+       "why": "Each box is twice as long and twice as wide, so four small boxes fit in one old box. The work grows even more, since time steps also shrink.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "Sea-level air pressure is about 1,013 hectopascals. At the centre of a strong cyclone it falls to 950. By how many hectopascals does it fall?",
+       "a": "63",
+       "why": "1,013 minus 950 is 63.",
+       "outcome": 0
+      },
+      {
+       "t": "write",
+       "p": "A weather office tells boats to stay ashore, and the storm does not come. Give one reason the warning was still fair, and one cost.",
+       "lines": 3,
+       "a": "A fair warning is given before the result is known, from a chance that was real. The cost is a day's catch lost for fishing families.",
+       "why": "A warning has a cost, so false alarms matter. A warning is still judged over many days, and not by one.",
+       "outcome": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Humidity is one of the four numbers that describe the air. What does it tell you?",
+     "opts": [
+      "How hard the air above pushes on the ground",
+      "How much water vapour is in the air",
+      "How fast the air is moving",
+      "How hot or cold the air is"
+     ],
+     "a": 1,
+     "why": "Humidity is the amount of water vapour, the invisible gas form of water, in the air. Pressure, wind and temperature are the other three numbers.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "The barometer at a school has fallen all afternoon, and clouds are building. What does the falling reading suggest?",
+     "opts": [
+      "The Sun will soon come out",
+      "The wind has stopped",
+      "The air has become dry",
+      "Rain is more likely, because air is rising"
+     ],
+     "a": 3,
+     "why": "Where air is rising, the pressure at the ground falls. Rising air cools and makes cloud, so a falling barometer often means rain.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A forecaster needs the wind and temperature 20 kilometres above a city. Which tool reads that high up?",
+     "opts": [
+      "A weather balloon carrying a radiosonde",
+      "A weather station on the roof of the weather office",
+      "A buoy anchored in a nearby sea",
+      "A rain gauge in a village"
+     ],
+     "a": 0,
+     "why": "A balloon lifts instruments through the sky and sends readings by radio. A station, a buoy and a rain gauge sit near the ground or sea.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A cyclone is forming far out at sea, where no ship sails. Which tool shows the whole cloud from above?",
+     "opts": [
+      "A land weather station",
+      "A rain gauge in a village",
+      "A weather satellite",
+      "A farmer's wind vane"
+     ],
+     "a": 2,
+     "why": "A satellite looks down on the whole sea at once. Land stations and gauges only read the place where they stand.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A model has boxes 10 kilometres wide. A thunderstorm cloud is 3 kilometres wide. What follows?",
+     "opts": [
+      "The model draws the cloud exactly",
+      "The model ignores all clouds",
+      "The forecast is perfect for that day",
+      "It cannot see the cloud well, so it uses rough rules"
+     ],
+     "a": 3,
+     "why": "A feature smaller than a box is hidden inside one number. The model has to guess what such clouds do, which is one cause of a wrong forecast.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a model need thousands of short jumps to forecast ten days ahead?",
+     "opts": [
+      "Each step is a different weather office",
+      "Each step covers a few minutes, and the next starts from it",
+      "Computers can only count to a few minutes",
+      "Ten days is too short for a model"
+     ],
+     "a": 1,
+     "why": "The laws of motion and heat are used to move every box ahead a few minutes. The result of each step becomes the start of the next.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two runs of a model with no chance in it start a tiny rounding apart. A week on, they differ. Why?",
+     "opts": [
+      "Real chance decided the weather",
+      "The computer made a mistake in one run",
+      "The rules are exact, and a small difference grows step by step",
+      "Rounding always gives wrong answers"
+     ],
+     "a": 2,
+     "why": "This is chaos. The same start would give the same forecast every time, but a tiny difference at the start can grow into a big one.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Out of 40 runs of one model, 36 send a cyclone to the same coast. What can the forecaster say?",
+     "opts": [
+      "She can warn that coast with good confidence",
+      "The 4 runs are the true ones",
+      "She must wait until all 40 agree",
+      "She should warn the other coast instead"
+     ],
+     "a": 0,
+     "why": "Most runs agree, so small errors did not change the track much. A few runs elsewhere still show some doubt, so she keeps watching.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A forecaster gave '20 out of 100' for rain on 50 days. It rained on 10 of them. What does this suggest?",
+     "opts": [
+      "Her chances were too high",
+      "One day tells us nothing, so no judgement is possible",
+      "Her chances were too low",
+      "Reliable: 20 out of 100 of 50 days is 10"
+     ],
+     "a": 3,
+     "why": "20 per cent of 50 is 10, and 10 days were wet. A reliable forecaster is judged over many days of the same chance.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which is easiest to forecast months ahead?",
+     "opts": [
+      "Which street gets a shower on 14 July",
+      "The exact minute a storm starts next month",
+      "Whether this year's monsoon will be wetter than usual",
+      "Whether a particular cloud forms at noon"
+     ],
+     "a": 2,
+     "why": "Big, slow patterns such as a whole season can be forecast as an average. Small, quick things lose their detail within hours or days.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A district is shown in orange on the weather office's warning map. What does orange ask of you?",
+     "opts": [
+      "Get ready, as your district officials advise",
+      "Nothing, because there is no warning",
+      "Watch the weather only",
+      "Act now"
+     ],
+     "a": 0,
+     "why": "Green means no warning, yellow means watch the weather, orange means get ready and red means act now.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A fisher reads the swell and says a rough day is coming. How can anyone judge such a sign fairly?",
+     "opts": [
+      "Trust it, because it is old",
+      "Write it down first, then keep score over many days",
+      "Ignore it, because it is not an instrument",
+      "Judge it after one day"
+     ],
+     "a": 1,
+     "why": "A sign is worth as much as its score over many days. The same fair test suits instruments and signs.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "spotted",
+   "value": [
+    {
+     "text": "Open a weather app and look at tomorrow's rain. Find the number with a percentage and say what 'out of 100' means. Notice how the chance changes between morning and evening.",
+     "art": "A phone screen showing a rain forecast with a percentage and a small cloud."
+    },
+    {
+     "text": "Watch the evening sky from a window. Notice whether the clouds are moving and which way. Say what you would forecast for the next hour.",
+     "art": "A child at a window watching clouds drift across an evening sky."
+    },
+    {
+     "text": "Look at a newspaper's weather map. Find a city where no temperature is printed. Notice how the map leaves gaps.",
+     "art": "A newspaper weather map of India with some cities left blank."
+    },
+    {
+     "text": "On a news report about a cyclone, look for a map with a cone. Notice that the cone gets wider far from today.",
+     "art": "A news map showing a cyclone track with a widening cone."
+    },
+    {
+     "text": "Look at the district warning map on the news or a weather app. Find the colours green, yellow, orange and red, and say what each one asks people to do.",
+     "art": "A phone screen showing a district map in green, yellow, orange and red."
+    },
+    {
+     "text": "Look at a flag or ribbon tied to a tall pole or chimney. Notice the wind direction at the top and compare it with the wind at your own height.",
+     "art": "A tall tree with a ribbon streaming at the top and a child below on the ground."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "What would you forecast for the sky at 5 this evening, and how sure are you out of 10?",
+    "If the forecast says 70 out of 100 for rain, would you carry an umbrella? What would make you change your mind?",
+    "Who do you know who reads the sky or the wind to plan their day? What do they look for?",
+    "If you could know the weather three weeks ahead, who would want to know it first, and why?",
+    "Which of the four numbers, temperature, wind, humidity or pressure, would you check first before a long walk, and why?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why did the forecaster carry both a sunhat and an umbrella?",
+     "a": "She said 50 out of 100, and she believes in both."
+    },
+    {
+     "j": "What is a forecaster's favourite number?",
+     "a": "Seventy. It is a sure maybe."
+    },
+    {
+     "j": "Why does a radiosonde come down under a parachute?",
+     "a": "Because what goes up must come down, and a soft landing keeps the instruments safe."
+    },
+    {
+     "j": "What do you call a forecast of 100 out of 100 rain in Cherrapunji?",
+     "a": "A good guess."
+    },
+    {
+     "j": "Why did the forecaster take a ladder to work?",
+     "a": "She wanted to check the high pressure."
+    },
+    {
+     "j": "How does a forecaster pay for her coffee?",
+     "a": "With a chance of change."
+    },
+    {
+     "j": "Who did the weather office blame for the surprise shower in Madurai?",
+     "a": "Nobody. Too many butterflies were flapping to pick just one."
+    },
+    {
+     "j": "What does a forecaster answer when you ask about the weather next month?",
+     "a": "Ask me again in two weeks."
+    },
+    {
+     "j": "What do you call fifty model runs that all agree on rain?",
+     "a": "A downpour of agreement."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths",
+   "value": [
+    {
+     "problem": "A forecast error of 0.5 degrees doubles every day. After how many whole days is it more than 10 degrees?",
+     "answer": "5 days. The error goes 0.5, 1, 2, 4, 8, then 16.",
+     "explain": "After 1 day it is 1, after 2 days 2, after 3 days 4, after 4 days 8, and after 5 days 16. So 16 is the first value over 10, and it comes after 5 days.",
+     "math_unit": "math.multiplication.scaling.L4",
+     "how": "e1",
+     "context": "This problem follows a small error as it doubles, as it can in the air.",
+     "why_maths": "Doubling is how a small error grows into a large one, and it shows why forecasts lose their detail so quickly."
+    },
+    {
+     "problem": "A model has boxes 10 kilometres wide. The Earth's surface is about 510 million square kilometres. How many boxes cover one layer, and how many across 100 layers?",
+     "answer": "5.1 million boxes in one layer, and 510 million across 100 layers.",
+     "explain": "One box covers 10 times 10, which is 100 square kilometres. So 510 million square kilometres hold 5.1 million boxes. Times 100 layers is 510 million.",
+     "math_unit": "math.number-sense.place-value.L5",
+     "how": "a2",
+     "context": "This problem counts the boxes of a whole weather model.",
+     "why_maths": "Counting boxes shows why a forecast needs one of the fastest computers in the world."
+    },
+    {
+     "problem": "A weather balloon climbs at 5 metres each second. How many minutes does it take to reach 30 kilometres?",
+     "answer": "100 minutes.",
+     "explain": "30 kilometres is 30,000 metres. 30,000 divided by 5 is 6,000 seconds. 6,000 divided by 60 is 100 minutes.",
+     "math_unit": "math.fractions.ratio-and-proportion.L5",
+     "context": "This problem turns a speed and a height into a time.",
+     "why_maths": "Distance divided by speed gives the time, which tells forecasters how long a balloon's readings take to arrive."
+    },
+    {
+     "problem": "A rain gauge opening is 8 centimetres wide. How many millilitres make a 2 millimetre shower on it? Use 3.14 for pi.",
+     "answer": "About 10 millilitres.",
+     "explain": "The radius is 4 centimetres. The area is 3.14 times 4 times 4, about 50 square centimetres. The depth is 0.2 centimetres. So the volume is 50 times 0.2, about 10 millilitres.",
+     "math_unit": "math.area-perimeter.area.L5",
+     "how": "ch1",
+     "context": "This problem links the depth of rain to the volume of water in a gauge.",
+     "why_maths": "Rain is reported as a depth, and the volume that falls into a gauge depends on the area of its opening."
+    },
+    {
+     "problem": "At sea level the air presses with about 1 kilogram on each square centimetre. A notebook page is 20 centimetres by 15 centimetres. About how much air rests on the page?",
+     "answer": "About 300 kilograms.",
+     "explain": "The page covers 20 times 15, which is 300 square centimetres. Each square centimetre carries about 1 kilogram, so 300 times 1 is about 300 kilograms.",
+     "math_unit": "math.area-perimeter.area.L5",
+     "context": "This problem puts a number on the weight of the air above a page.",
+     "why_maths": "Area times a weight on each square centimetre gives the total push, and shows why air pressure is real though we do not feel it."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm",
+   "value": {
+    "words": [
+     "CHAOS",
+     "RADAR",
+     "MODEL",
+     "CLOUD",
+     "WINDS"
+    ],
+    "quiz": [
+     [
+      "A weather balloon reads the air high above the ground.",
+      true,
+      "It carries instruments up to about 30 kilometres."
+     ],
+     [
+      "A model forecast is made in one big step.",
+      false,
+      "It is made of thousands of small steps, each a few minutes long."
+     ],
+     [
+      "A forecast of 70 out of 100 can be right even on a dry day.",
+      true,
+      "It says rain is likely, not certain."
+     ],
+     [
+      "Chaos means the weather has no rules.",
+      false,
+      "The rules are exact, but small differences at the start grow."
+     ],
+     [
+      "Satellites can see cloud tops from space.",
+      true,
+      "They also sense heat, so they work at night."
+     ],
+     [
+      "Runs that fan out show a surer forecast.",
+      false,
+      "Agreement shows a surer forecast. A fan shows doubt."
+     ],
+     [
+      "Seas hold heat for months.",
+      true,
+      "This helps seasonal forecasts."
+     ],
+     [
+      "A radar picks up rain inside a storm, and a satellite sees the cloud tops.",
+      true,
+      "Each tool sees a different part of the storm."
+     ]
+    ],
+    "odd": [
+     [
+      [
+       "Station",
+       "Buoy",
+       "Balloon",
+       "Ensemble"
+      ],
+      "Ensemble",
+      "The first three take readings. An ensemble is a set of model runs."
+     ],
+     [
+      [
+       "Geostationary",
+       "Polar",
+       "Satellite",
+       "Umbrella"
+      ],
+      "Umbrella",
+      "The first three are about satellites. An umbrella is for rain."
+     ],
+     [
+      [
+       "Chaos",
+       "Butterfly",
+       "Fan of runs",
+       "Rolling a die"
+      ],
+      "Rolling a die",
+      "The first three are about exact rules and a sensitive start. A fair die has real chance."
+     ],
+     [
+      [
+       "Pressure",
+       "Humidity",
+       "Wind",
+       "Chapati"
+      ],
+      "Chapati",
+      "The first three are weather numbers. A chapati is food."
+     ]
+    ]
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

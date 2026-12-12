@@ -128,7 +128,7 @@ So far the helpers restored something or opened a door. A few people have gone t
 ### Brain implants read signals from the brain so that a person can move a cursor or a robot arm · *debated*
 **Definition:** A brain implant, often called a brain chip, is a small set of fine wires placed on or in the brain. It picks up the tiny electric signals of brain cells and passes them to a computer.
 
-Brain cells signal to one another with tiny electric pulses. When you decide to move your hand, cells in one strip of the brain become busy. In a paralysed person those cells are still busy, but their signals no longer reach the hand. In 2004 an American team placed a chip smaller than a fingernail on that strip in Matthew Nagle, who was paralysed from the neck down. The chip carried nearly a hundred hair-thin wires. A computer was set up to match each pattern of signals to the movement he intended. He moved a cursor on a screen. In 2012 a woman paralysed for nearly 15 years used such a chip to guide a robot arm. She lifted a bottle and drank her coffee. So far every such implant has been for illness or paralysis.
+Brain cells signal to one another with tiny electric pulses. When you decide to move your hand, cells in one strip of the brain become busy. In a paralysed person those cells are still busy, but their signals no longer reach the hand. In 2004 an American team placed a chip smaller than a fingernail on that strip in Matthew Nagle, who was paralysed from the neck down. The chip carried nearly a hundred hair-thin wires. A computer was set up to match each pattern of signals to the movement he intended. He moved a cursor on a screen. In 2011 a woman paralysed for nearly 15 years used such a chip to guide a robot arm, and her team reported it in 2012. She lifted a bottle and drank her coffee. So far every such implant has been for illness or paralysis.
 - e.g. A person who cannot speak or move chooses letters on a screen by intending to move a hand.
 - e.g. A different implant sends steady pulses deep into the brain to calm the shaking of Parkinson's disease. Many hospitals fit it, including some in India.
 - e.g. Since 2024 several companies have been testing newer chips in paralysed volunteers.
@@ -575,7 +575,7 @@ Nila pushed her glasses up and opened her notebook. She wrote: Everyone uses som
    **Answer:** Answers vary. A strong answer compares the notebook with memory.. *Why:* Philosophers still argue about this.
 14. (label) Label the parts of a running blade.  
    **Answer:** ['the curved strip: bends on landing and springs back', 'where an ankle would be: a blade has no ankle', "the wearer's own leg: joined to the blade"]. *Why:* A blade has no ankle or foot muscles, so it works differently from a foot.
-15. (mcq) In 2012 a woman paralysed for nearly 15 years used a brain implant to guide a robot arm. What did she do?  
+15. (mcq) In 2011 a woman paralysed for nearly 15 years used a brain implant to guide a robot arm. What did she do?  
    Options: Walked across a room / Lifted a bottle and drank her coffee / Spoke her first words / Wrote a letter by hand  
    **Answer:** Lifted a bottle and drank her coffee. *Why:* The implant read the signals of her brain cells and a computer turned them into movement.
 ### Restoring and adding (challenge) (challenge, 15 questions)

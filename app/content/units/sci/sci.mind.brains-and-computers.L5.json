@@ -249,7 +249,7 @@
    "description": "Now compare the living original with the computer. A nerve signal travels at most about 120 metres in a second. A signal in a computer chip moves lakhs of times faster. A neuron fires a few hundred times a second at most, and a chip does crores of sums in that time. Yet you recognise a friend's face in less than half a second. In 1982 Jerome Feldman and Dana Ballard did the arithmetic. In half a second there is time for only about a hundred neuron steps in a row. No program of that time could find a face in so few steps. So the brain cannot be working one step after another. Crores of neurons each do a little, all together.",
    "examples": [
     "One fast worker carrying bricks one at a time, compared with a thousand slow workers each passing one brick along.",
-    "Your whole brain runs on about 20 watts, the power of a dim bulb. A large computer centre running a big network needs as much power as a town.",
+    "Your whole brain runs on about 20 watts, the power of a dim bulb. A large computer centre running a big network can use as much power as a small town.",
     "Chips made for neural networks now also do thousands of small sums at once."
    ],
    "perspectives": [],
@@ -260,7 +260,7 @@
   {
    "concept": "One real neuron does far more than one artificial neuron",
    "status": "debated",
-   "description": "Is an artificial neuron a fair copy of a real one? An artificial neuron is one sum and one threshold. A real neuron in the outer layer of the brain has thousands of synapses spread over a tree of branches. Each branch can add up its own signals and pass on a result of its own. The neuron is also alive. Chemicals in the blood and the time of day change how the neuron responds. In 2021 David Beniaguev, Idan Segev and Michael London in Israel tested the match. They asked how big a network must be to behave like one detailed model of such a neuron. The network needed five to eight layers. So one real neuron behaves more like a small network than like one artificial neuron.",
+   "description": "Is an artificial neuron a fair copy of a real one? An artificial neuron is one sum and one threshold. A real neuron in the outer layer of the brain has thousands of synapses spread over a tree of branches. Each branch can add up its own signals and pass on a result of its own. The neuron is also alive. Chemicals in the blood and the state of the body change how the neuron responds. In 2021 David Beniaguev, Idan Segev and Michael London in Israel tested the match. They asked how big a network must be to behave like one detailed model of such a neuron. The network needed five to eight layers. So one real neuron behaves more like a small network than like one artificial neuron.",
    "examples": [
     "One artificial neuron: one sum.",
     "One real neuron of the brain's outer layer: about as much as a network five to eight layers deep.",
@@ -272,7 +272,7 @@
      "explanation": "Single neurons are far more powerful than the units in artificial networks. A brain may hold much more computing than a count of its neurons suggests."
     },
     {
-     "who": "Engineers who build networks, such as Yann LeCun",
+     "who": "Many engineers who build networks",
      "explanation": "An aeroplane flies without flapping. A program may not need to copy every detail of a neuron to do a useful job."
     }
    ],
@@ -286,7 +286,7 @@
    "description": "'The brain' is not one thing. A honeybee's brain is smaller than a sesame seed and holds about ten lakh neurons. Martin Giurfa and his team showed in 2001 that honeybees can learn 'same' and 'different'. A bee who has learnt to pick the matching colour will then pick the matching smell. New Caledonian crows shape twigs into hooks to pull insects from holes. In a laboratory in 2002, a crow called Betty bent a straight wire into a hook to lift a small bucket of food. A bird's brain has no layered outer sheet like ours, yet does this. An octopus has about 50 crore neurons, and about two thirds of them are in her eight arms. Each arm can work partly by itself.",
    "examples": [
     "A honeybee tells her hive-mates the direction and distance of flowers by the angle and length of a dance.",
-    "A house crow in Chennai drops a hard nut on a road and waits for a car wheel to crack it.",
+    "Some city crows, such as carrion crows in Japan, drop a hard nut on a road and wait for a car wheel to crack it.",
     "An octopus arm that touches a crab can start to grip before any signal has gone to the central brain."
    ],
    "perspectives": [
@@ -415,7 +415,7 @@
   {
    "concept": "Signals for speech can be turned into words, so brain privacy now matters",
    "status": "debated",
-   "description": "Speaking is also movement, of the lips, tongue and throat. In 2023 Pat Bennett, who had lost clear speech to a nerve illness, took part in a trial at Stanford University. Sensors lay over the part of her brain that drives the muscles of speech. When she tried to say a sentence, a network turned the firing patterns into words on a screen. The words came at 62 a minute. Ordinary talk is about 160. About one word in four was wrong. In 2025 the same group reported picking up a little silent 'inner speech' in four volunteers, with many errors. They also tested a password that the person thinks, to switch the reader on. Today's implants cannot read thoughts in general. The question of who may see brain signals has still become real.",
+   "description": "Speaking is also movement, of the lips, tongue and throat. In 2023 Pat Bennett, who had lost clear speech to a nerve illness, took part in a trial at Stanford University. Tiny sensors had been placed in the part of her brain that drives the muscles of speech. When she tried to say a sentence, a network turned the firing patterns into words on a screen. The words came at 62 a minute. Ordinary talk is roughly 160 words a minute. About one word in four was wrong. In 2025 the same group reported picking up a little silent 'inner speech' in four volunteers, with many errors. They also tested a password that the person thinks, to switch the reader on. Today's implants cannot read thoughts in general. The question of who may see brain signals has still become real.",
    "examples": [
     "Pat Bennett wrote that she hoped such devices would help people who cannot speak to stay connected to the wider world.",
     "Before such trials, a person who could not move might spell with eye blinks, at about one word in two minutes.",
@@ -437,7 +437,7 @@
   {
    "concept": "Can a machine be creative?",
    "status": "debated",
-   "description": "In 1843 Ada Lovelace wrote notes on a calculating engine designed by Charles Babbage. She wrote that the engine could do whatever people know how to order it to do, and could originate nothing. In 1950 Alan Turing argued against her. A machine shaped by examples, he said, could surprise its makers. Go is a board game about 2,500 years old, from China. In 2016 the program AlphaGo played Lee Sedol of Korea, winner of 18 world titles. Its weights had been set from human games, and then from lakhs of games against copies of the same program. In the second game its 37th move was one that, by its makers' figures, a person would play about once in 10,000. Experts first called the move a mistake. The move won the game.",
+   "description": "In 1843 Ada Lovelace wrote notes on a calculating engine designed by Charles Babbage. She wrote that the engine could do whatever people know how to order it to do, and could originate nothing. In 1950 Alan Turing argued against her. A machine shaped by examples, he said, could surprise its makers. Go is a board game about 2,500 years old, from China. In 2016 the program AlphaGo played Lee Sedol of Korea, winner of 18 world titles. Its weights had been set from human games, and then from very many games against copies of the same program. In the second game its 37th move was one that, by its makers' figures, a person would play about once in 10,000. Experts first called the move a mistake. The move won the game.",
    "examples": [
     "In the fourth game Lee Sedol's 78th move was also rated at about 1 in 10,000, and he won that game.",
     "A network asked for a picture 'in the style of Raja Ravi Varma' recombines features drawn from very many existing pictures.",
@@ -497,7 +497,7 @@
    "definition": "Experience, here, means that it is like something to be a being: to taste a mango, feel pain or see red. Science has no agreed account of how experience arises.",
    "description": "When you taste a mango, there is something it is like for you. That is experience. Science can trace which neurons fire when you taste. Science cannot yet say why any firing comes with an inner taste at all. In 2024 many scientists signed the New York Declaration. It says there is strong evidence of experience in mammals and birds. It also says there is a realistic chance of experience in fishes, octopuses, crabs and insects. For computers there is no agreement, and no accepted test. In 2023 a group of 19 researchers checked existing AI programs against the main scientific theories. They judged that none was a strong candidate. They added that nothing obvious rules out machines that might be. A chat helper producing the words 'I feel sad' settles nothing either way.",
    "examples": [
-    "A crow, a bee and an octopus are living beings, and many scientists hold that each has some experience.",
+    "A crow, a bee and an octopus are living beings, and many scientists think it is a real possibility that each has some experience.",
     "A chat helper's sentence about feelings is produced from patterns in text written by people who had feelings.",
     "A parrot who says 'hello' and a recording that says 'hello' make the same sound for very different reasons."
    ],
@@ -549,7 +549,7 @@
   },
   {
    "text": "A network trained on examples can solve a problem that people could not solve by writing rules.",
-   "evidence": "A protein is a chain that folds into a shape. For 50 years nobody could work out the shape from the chain. In 2020 a network called AlphaFold, trained on known shapes, did so for most proteins. Its makers shared a Nobel Prize in 2024."
+   "evidence": "A protein is a chain that folds into a shape. For 50 years nobody could work out the shape from the chain. In 2020 a network called AlphaFold, trained on known shapes, did so for many proteins. Its makers shared a Nobel Prize in 2024."
   }
  ],
  "challenging": [
@@ -701,7 +701,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of the 1900s, doctors held that when a body has not moved for years, the brain's signals for moving fade away. It seemed sensible, because unused muscles do waste. Cathy Hutchinson of the United States had a stroke that left her unable to move her arms or legs or to speak. Her mind was clear. In 2005, many years after the stroke, she chose to join a trial called BrainGate. Surgeons placed a sensor with 96 hair-thin wires on her motor cortex. The neurons there still fired whenever she tried to move her arm. Session by session, a program was adjusted to match the firing to the movements she intended. In April 2011 she guided a robot arm to a bottle of coffee, raised it and drank through a straw. She had not served herself a drink in about 15 years. Leigh Hochberg, one of the scientists, said the team would never forget her smile.",
+  "story": "For many years, some doctors expected that when a body has not moved for years, the brain's signals for moving would fade away. It seemed sensible, because unused muscles do waste. Cathy Hutchinson of the United States had a stroke that left her unable to move her arms or legs or to speak. Her mind was clear. In 2005, many years after the stroke, she chose to join a trial called BrainGate. Surgeons placed a sensor with 96 hair-thin wires on her motor cortex. The neurons there still fired whenever she tried to move her arm. Session by session, a program was adjusted to match the firing to the movements she intended. In April 2011 she guided a robot arm to a bottle of coffee, raised it and drank through a straw. She had not served herself a drink in about 15 years. Leigh Hochberg, one of the scientists, said the team would never forget her smile.",
   "who": "Cathy Hutchinson, with Leigh Hochberg, John Donoghue and the BrainGate team",
   "when": "2005 to 2012",
   "wrong_idea": "After many years without movement, the brain stops producing signals for movement. It was believable because muscles that are not used do waste away, and nobody had been able to look.",
@@ -981,7 +981,7 @@
      "id": "s2",
      "mins": 14,
      "context": "Now you try to fool your own rule.",
-     "do": "Draw two cards that score 6 or more but are clearly not bananas, such as a yellow crescent moon. Then draw two bananas that score under 6, such as a green banana or one seen from the end. Score each card.",
+     "do": "Draw two cards that score 6 or more but are clearly not bananas. A long, thin yellow crescent moon scores 3 plus 2 plus 2, which is 7. Then draw two bananas that score under 6, such as a green banana or one seen from the end. Score each card.",
      "say": "Change one thing at a time, so you know which clue caused the mistake.",
      "kid": "Draw four tricky cards and write each score.",
      "ask": [
@@ -1190,7 +1190,7 @@
     }
    ],
    "rules": [
-    "Shuffle the cards and place them face down.",
+    "Shuffle the cards and place them face down. With 3 or 5 players, set the last card (the octopus) aside so 15 cards go round evenly.",
     "On your turn, read a card aloud and put it under Brain, Computer or Both.",
     "Give one reason for your choice.",
     "Turn the card over. A match scores 2 points. A good reason scores 1 point even if your choice was different.",
@@ -1441,7 +1441,7 @@
      "id": "p1s3",
      "mins": 20,
      "context": "Day 3",
-     "do": "1. Add ten more training cards, so you have twenty. 2. Look at the ones your rule got wrong yesterday. 3. Change the marks, or add a feature you had missed. 4. Score the same ten test cards again and write the number down.",
+     "do": "1. Add ten more training cards, so you have twenty. 2. Score your rule on the twenty training cards and look at the ones it gets wrong. 3. Change the marks, or add a feature you had missed. 4. Score the same ten test cards again and write the number down.",
      "say": "Change the marks because of what went wrong. That is what training is, done slowly by hand.",
      "kid": "Add ten cards. Fix your marks. Score the same ten test cards again.",
      "parent": "Keep the test cards the same all week. Changing them would make the three scores impossible to compare."
@@ -1450,7 +1450,7 @@
      "id": "p1s4",
      "mins": 20,
      "context": "Day 4",
-     "do": "1. Add twenty more training cards, so you have forty. 2. Go through them and change the marks again. 3. Score the same ten test cards. 4. Write the number next to your other two.",
+     "do": "1. Add twenty more training cards, so you have forty. 2. Score your rule on the forty training cards and change the marks again where it goes wrong. 3. Score the same ten test cards. 4. Write the number next to your other two.",
      "say": "Four times as many examples as on day 2. Let us see what that bought us.",
      "kid": "Add twenty cards. Fix the marks again. Score the same ten test cards."
     },
@@ -1547,7 +1547,7 @@
     },
     {
      "t": "mcq",
-     "p": "Nerve signals are slower than chip signals. How can the brain still know a friend's face in half a second?",
+     "p": "Nerve signals are slower than chip signals. How can the brain still recognise a friend's face in half a second?",
      "opts": [
       "Crores of neurons each do a little, all at the same moment",
       "Each neuron is faster than a chip",
@@ -1653,7 +1653,7 @@
      "t": "mcq",
      "p": "Which is a safe way to use an AI helper?",
      "opts": [
-      "Type your school and address so it knows you",
+      "Type your school and address, because the chat asks",
       "Believe every date it gives",
       "Use it only with a grown-up you trust beside you",
       "Keep chatting if it makes you uneasy"
@@ -1768,7 +1768,7 @@
      "t": "write",
      "p": "Why must the brain work in parallel?",
      "lines": 2,
-     "a": "Neurons are slow, so only by all working at once can they know a face in under half a second.",
+     "a": "Neurons are slow, so only by all working at once can they recognise a face in under half a second.",
      "why": "Feldman and Ballard found there is time for only about a hundred steps in a row.",
      "outcome": 4
     },
@@ -1984,9 +1984,9 @@
      "p": "A speech program trained mostly on one accent makes more mistakes with other speakers. Why?",
      "opts": [
       "Whatever is missing from the training examples is missing from the network",
-      "The program is tired",
+      "The program's screen is too small",
       "Other accents are harder for all programs",
-      "The program does not like them"
+      "Other speakers talk too slowly"
      ],
      "a": 0,
      "why": "The weights of a network come from its examples.",
@@ -2088,7 +2088,7 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A neuron receives nudges from thousands of other neurons. When does does the neuron fire?",
+   "p": "A neuron receives nudges from thousands of other neurons. When does the neuron fire?",
    "opts": [
     "Whenever one nudge arrives",
     "Only when a nudge is very loud",
@@ -2254,7 +2254,7 @@
  ],
  "spotted": [
   {
-   "text": "When a phone suggests the next word as you type, it is using a learned network to guess.",
+   "text": "When a phone suggests the next word as you type, it is using a trained network to predict the likely word.",
    "art": "A phone screen with three suggested words above the keyboard."
   },
   {
@@ -2652,33 +2652,23 @@
   ]
  },
  "playtest": {
-  "note": "Deep parts rewritten 12 Dec 2026 for clear reading. Foundations now come first: two new cards on what a living neuron is and how synapses add and strengthen, before any artificial neuron. The artificial neuron is taught as arithmetic, with the Mango Machine numbers (weights 3 and 1, threshold 6). New cards: bias from training examples (split from the adversarial card), what a chat helper is (a network set to continue text), speech interfaces and privacy (split from the movement card), and whether a brain is a computer. Programs are never said to know, want or feel; 'learning' for a machine is defined once as weights changed until mistakes are few. The story keeps the same bean numbers (start 3 and 1; mistakes 3, 2, 0; end 1 and 2) and has a new ending in which Meena and Paati disagree. Written on paper and not yet tried at home. All activities are on paper, cards and beans, with no app. Earlier fact checks of 11 Dec 2026 stand for the items they covered.",
+  "note": "Deep parts rewritten 12 Dec 2026 for clear reading. Foundations now come first: two new cards on what a living neuron is and how synapses add and strengthen, before any artificial neuron. The artificial neuron is taught as arithmetic, with the Mango Machine numbers (weights 3 and 1, threshold 6). New cards: bias from training examples (split from the adversarial card), what a chat helper is (a network set to continue text), speech interfaces and privacy (split from the movement card), and whether a brain is a computer. Programs are never said to know, want or feel; 'learning' for a machine is defined once as weights changed until mistakes are few. The story keeps the same bean numbers (start 3 and 1; mistakes 3, 2, 0; end 1 and 2) and has a new ending in which Meena and Paati disagree. Written on paper and not yet tried at home. All activities are on paper, cards and beans, with no app. Earlier fact checks of 11 Dec 2026 stand for the items they covered. Full review and fact check 12 Dec 2026: Mango Machine rounds simulated by program (3, 2, 0 mistakes; end 1 and 2); all quiz and worksheet keys checked by hand and program. Checked against sources: Willett 2023 (62 words a minute, 23.8 percent errors), Kunz 2025 (four participants, password), Hutchinson (12 April 2011, Hochberg's 'smile' quote), AlphaGo moves 37 and 78 (1 in 10,000) and Lee Sedol's 18 titles. Corrected: sensors in (not over) the brain; a Fool the Rule card that could not reach 6; Training Set days 3 and 4 no longer look at test cards; 'know' and 'does not like' removed for machines and programs.",
   "main_investigation": "e1",
   "verify": [
-   "Mango Machine: check that a child can do the sums and bean changes without help after two cards.",
+   "Mango Machine: check that a child can do the sums and bean changes without help after two cards. (The three rounds, 3, 2 and 0 mistakes, and the end weights 1 and 2 were checked by program.)",
    "One Look: check that parents can draw convincing zibs and near-misses in about five minutes.",
-   "Fool the Rule: check that a child can make a yellow, curved card that scores 6 or more and a real banana that scores under 6.",
+   "Fool the Rule: check that a child can make a long yellow crescent card that scores 6 or more and a real banana that scores under 6.",
    "Videos: a grown-up should watch the Nature Video clip, the Science Buddies neural-network clip and the Go tutorial once before use; they could not be watched here.",
    "Feldman and Ballard's 'about 100 steps' and nerve speeds up to about 120 metres a second come from standard textbooks and were not re-checked online.",
-   "Jean-Dominique Bauby (1997, blinking his left eyelid) and Childline 1098 are well known but were not re-checked online.",
-   "Indian women researchers in speech and language technology (for example at IISc and the IITs) could not be confirmed here, so none are named; a person could add one after checking.",
-   "New in the rewrite and written from memory: Herculano-Houzel's 2009 count of about 86 billion neurons; Hebb 1949; Bliss and Lomo 1973 in rabbits; McCulloch and Pitts 1943; the Mark I Perceptron's 400 light sensors and motor-driven knobs; Minsky and Papert 1969.",
+   "Jean-Dominique Bauby (1997, blinking his left eyelid; about one word in two minutes) and Childline 1098 were not re-checked online.",
+   "Herculano-Houzel's 2009 count of about 86 billion neurons; Hebb 1949; Bliss and Lomo 1973 in rabbits; McCulloch and Pitts 1943; the Mark I Perceptron's 400 light sensors; Minsky and Papert 1969: from textbooks, not re-checked.",
    "Brain power of about 20 watts, and a child of four having about 16,000 waking hours.",
-   "Giurfa and others (2001, Nature): bees trained on matching colours transferred to matching smells.",
-   "Betty the crow lifted a small bucket with her bent wire (Weir and others 2002).",
-   "Stop-sign sticker study (Eykholt and others 2018): the network reported a speed-limit sign.",
-   "ImageNet: more than a crore (14 million) images labelled by online workers; Mary Gray's writing on hidden labour ('Ghost Work', 2019).",
-   "Bender, Gebru and others (2021), 'On the dangers of stochastic parrots'; Geoffrey Hinton's public statements that large language models understand.",
-   "Language models having 'many thousand crore' weights (hundreds of billions).",
-   "Chile's 2021 constitutional change on brain activity; Rafael Yuste and neurorights; Judy Illes on trial volunteers.",
-   "Eye-blink spelling at about one word in two minutes (from Bauby's account).",
-   "Ordinary speech at about 160 words a minute.",
-   "New York Declaration on Animal Consciousness (April 2024) wording; Butlin, Long and others (2023), 19 authors, on consciousness in AI.",
-   "Go as about 2,500 years old; Lee Sedol's remark that the move was creative and beautiful.",
-   "Earlier comparisons of the brain to water pipes, a clock and a telephone exchange (as recounted by John Searle and others).",
-   "Ol Chiki as a script most children will not have seen; Lake's test used the Omniglot set of 50 alphabets.",
-   "Daniel Dennett's and Hilary Putnam's positions as summarised; Alison Gopnik on children learning by acting.",
-   "Maguire and others (2000), London taxi drivers and the hippocampus; AlphaFold (2020) and the 2024 Nobel Prize in Chemistry."
+   "Giurfa and others (2001): bees trained on matching colours transferred to matching smells. Betty the crow (Weir and others 2002). Stop-sign sticker study (Eykholt and others 2018). Carrion crows dropping nuts on roads in Japan.",
+   "ImageNet: more than a crore images labelled by online workers; Mary Gray's 'Ghost Work'; Bender, Gebru and others (2021); Geoffrey Hinton's public statements; Chile's 2021 change; Rafael Yuste; Judy Illes; Dennett and Putnam positions; Gopnik on children acting.",
+   "Language models having 'many thousand crore' weights (hundreds of billions); Ol Chiki as a script in the Omniglot set of 50 alphabets.",
+   "New York Declaration on Animal Consciousness (2024) wording; Butlin, Long and others (2023), 19 authors, on consciousness in AI.",
+   "Go as about 2,500 years old; Lee Sedol's remark that the move was creative.",
+   "Indian women researchers in speech and language technology could not be confirmed here, so none are named; a person could add one after checking."
   ],
   "flashcard_words": [
    "Neuron",

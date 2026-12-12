@@ -80,7 +80,7 @@ The Sun is a star, a huge ball of very hot gas that makes its own light. It is a
 - e.g. About 13 lakh Earths would fit inside the Sun.
 - e.g. The Earth's average density is about 5.5 times water's, nearly four times the Sun's.
 - e.g. The solar system is the Sun and everything that goes round it. The Sun holds 99.86 percent of all its mass.
-- **Anaxagoras, a Greek thinker, about 450 BCE:** He said the Sun is a red-hot stone, bigger than the south of Greece. People around him held the Sun to be a god, and he was put on trial for saying this. He was wrong about the stone and the size, but right that the Sun is a hot body that can be studied.
+- **Anaxagoras, a Greek thinker, about 450 BCE:** He is said to have taught that the Sun is a red-hot stone, bigger than the south of Greece. People around him held the Sun to be a god, and accounts say he was put on trial for this. He was wrong about the stone and the size, but right that the Sun is a hot body that can be studied.
 - **Astronomers today:** They measure the Sun's width from its distance and the angle it covers in the sky. They find its mass from the time the planets take to go round it. Both numbers are known to better than one part in a thousand.
 ### At the centre, the weight of all the layers above squeezes and heats the gas · *defined*
 **Definition:** Gravity pulls every layer of the Sun inward, so each layer is pressed by all the layers above it. The press and the heat are greatest at the centre.
@@ -140,8 +140,8 @@ If protons cannot force their way together, how does fusion happen at all? Very 
 
 Where does the energy of fusion come from? Weigh what goes in and what comes out. Four hydrogen nuclei go in. One helium nucleus comes out. The helium has a little less mass than the four hydrogen nuclei had. Take 1,000 grams of hydrogen. After fusion there are about 993 grams of helium. Seven grams are missing. They have not been lost. They have left as energy, mostly light and heat. In 1905 Albert Einstein showed that mass and energy can change into each other. His rule is written E = mc². It says: multiply the missing mass by the speed of light, and by the speed of light again. The speed of light is a huge number, so a little mass gives a great deal of energy.
 - e.g. Seven grams is about the mass of two small coins. Turned fully into energy, it could supply a small town with electricity for a year or more.
-- e.g. Burning 1,000 grams of coal turns far less than a millionth of a gram into energy. That is why fusion gives so much more from the same fuel.
-- e.g. The lesson on E = mc² works through this rule slowly.
+- e.g. Burning 1,000 grams of coal turns less than a millionth of a gram into energy. That is why fusion gives so much more from the same fuel.
+- e.g. In a nuclear power station on the Earth, splitting very heavy atoms also turns a tiny part of their mass into heat. The Sun does it the other way round, by joining the lightest atoms.
 ### Every second the Sun fuses about 60 crore tonnes of hydrogen, and about 40 lakh tonnes of mass leave as light · *defined*
 **Definition:** The Sun gives out about 380 trillion trillion watts. By Einstein's rule, about 4 million tonnes of mass leave as energy each second. For that, about 600 million tonnes of hydrogen must fuse each second.
 
@@ -216,7 +216,7 @@ A loop that breaks through the surface has two feet. The field comes out of the 
 For 200 years after the telescope, nobody saw a pattern in the spots. Then in 1826 Heinrich Schwabe, a pharmacist in Dessau in Germany, began to count them on every clear day. He was hoping to catch a new planet crossing the Sun. He never found one. After 17 years he noticed something else. The number of spots rose for some years and then fell again. Rudolf Wolf in Switzerland then gathered old records and found that the rise and fall takes about 11 years. In the quiet years, weeks pass without a single spot. In the busy years, there are dozens at once. The cycles are numbered. Cycle 25 began in December 2019 and was busiest around 2024.
 - e.g. Wolf made one number for each day. It is ten times the number of spot groups, plus the number of single spots. Three groups and 8 spots give 10 times 3 plus 8, which is 38.
 - e.g. The Kodaikanal Observatory has photographed the Sun on nearly every clear day since the early 1900s.
-- e.g. The strongest cycle on record peaked in 1958, with a yearly average above 280 on Wolf's scale. Some cycles peak below 100.
+- e.g. The strongest cycle on record peaked in 1958, with a smoothed Wolf number of about 285. Some cycles peak below 100.
 - **Annie Maunder and Walter Maunder, at Greenwich in England, in 1904:** They plotted where on the Sun the spots appear. Each cycle starts with spots far from the equator. As the years pass, new spots appear closer and closer to the equator. The chart looks like a row of butterflies. Annie Maunder was a trained mathematician, and for years her share in the work went without credit.
 - **Samuel Heinrich Schwabe, the pharmacist who found the cycle:** He was not a paid astronomer, and at first few took notice of his paper of 1843. Wolf's long records and a mention in a famous book by Alexander von Humboldt made others look again.
 ### Every 11 years the Sun's magnetic poles swap, and why they do is not fully understood · *idea*
@@ -241,7 +241,7 @@ Spots are dark. So you would expect a Sun with many spots to give a little less 
 
 The Earth has warmed by more than 1 degree Celsius since the late 1800s. Could the Sun be the cause? It is a fair question, because sunlight is where the Earth's heat comes from. The measurements answer it. Over a cycle the Sun's light changes by only one part in a thousand. That is far too small. And since the 1980s the Sun's output has gone slightly down, while the Earth has gone on warming. The two lines on the graph move in opposite ways. Climate scientists find that the main cause is carbon dioxide and other gases that people have added to the air. These gases hold back some of the heat that the Earth sends out to space.
 - e.g. If the Sun were the cause, the high air and the low air would both warm. In fact the low air has warmed and the high air has cooled, which is the mark of heat held back by gases.
-- e.g. The lesson on how heat moves explains how these gases take in heat rays.
+- e.g. The lesson on climate science follows this evidence further.
 - **Researchers who measure the Sun's total light from satellites, since 1978:** They find a change of about 0.1 percent over each cycle and no upward trend since the 1980s. This rules out the Sun as the main cause of the recent warming.
 - **Researchers who study the upper air, such as Lesley Gray and colleagues:** They find that changes in the Sun's ultraviolet light affect the ozone layer and the winds high up. This may nudge winter weather in some regions. The effect is real but small.
 ### From about 1645 to 1715 CE, sunspots almost vanished · *debated*
@@ -399,7 +399,7 @@ They sat on the steps by the temple tank, with the low light gold on the towers.
 
 Imran frowned. 'And I was the quick one. Is there a quick one in the Sun?'
 
-'There is. A tiny particle called a neutrino. It does not bump into the crowd at all. It slips out of the Sun in two seconds, and reaches us in eight minutes. Billions go through your body each second, and you feel nothing.'
+'There is. A tiny particle called a neutrino. It does not bump into the crowd at all. It slips out of the Sun in two seconds, and reaches us in eight minutes. Trillions go through your body every second, and you feel nothing.'
 
 Kavitha was quiet for a while. 'So two messages left the middle of the Sun in the same moment,' she said slowly. 'One arrives in eight minutes. One arrives in a hundred thousand years.'
 
@@ -482,9 +482,9 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
   *Parent does:* Work out the average steps for each box. Divide the big box's average by the small box's average. Compare this with the 2 that a straight walk gives.  
   *Parent says:* Is the big box's average twice the small box's, or more? What does that say about a path that wanders?  
   *Child mode:* Work out both averages. Divide big by small.
-  - Ask: How many times bigger was the big box's average? (good: Usually between 3 and 5, and about 4 is expected. This is more than the 2 of a straight walk.; Doubling the size makes about 4 times the steps.)
+  - Ask: How many times bigger was the big box's average? (good: Usually between about 2 and 8, and about 4 is expected. This is more than the 2 of a straight walk.; Doubling the size makes about 4 times the steps.)
   - Ask: Why does light inside the Sun take so long to get out? (good: Each step goes in a random direction, so its path wanders, as the counter did.)
-  - Note: Usually the 5-try average of the big box is between 3 and 5.5 times the small box's, and about 4 times is expected. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family.
+  - Note: About 4 times is expected. Nine times out of ten, the 5-try average of the big box is between 2 and 8 times the small box's. It is below 2 only about once in 20. If your ratio looks odd, add more tries or pool tries with another family.
   - Think: If the box were 12 squares wide, about how many steps would you expect?
 ### e2 · Tap and listen: can sound show what is inside a tumbler? (25 min)
 - **question:** Can you tell how full a steel tumbler is from the sound alone? The Sun's insides are read the same way, from waves that ring through it.
@@ -508,7 +508,7 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
   *Child mode:* Tap each tumbler. Listen to the notes.
   - Note: Hold the spoon loosely and let it bounce back, so the tumbler can ring. The more water, the lower the note usually is.
 - **e2s4 (10 min)**  
-  *Parent does:* Round 1 to 3. The helper shuffles the tumblers behind a cloth while you shut your eyes. You tap each one, then say the order from the lowest note to the highest. The helper writes the true order. Do three rounds with a new shuffle each time.  
+  *Parent does:* Round 1 to 3. The helper shuffles the tumblers behind a cloth while you shut your eyes. You tap each one, then say the order from the lowest note to the highest. The helper writes the true order. Do three rounds with a new shuffle each time. Do not look into the tumblers while you tap.  
   *Parent says:* Shut your eyes. Tap each tumbler once. Say the order from the lowest to the highest.  
   *Child mode:* Shut your eyes. Tap and rank the notes. Do three rounds.
   - Ask: How did you decide which was lowest? (good: I listened for the deepest note. The tumbler with more water rang lower.)
@@ -583,7 +583,7 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
   *Parent does:* Cut a paper circle 1.3 centimetres wide for the Earth. Stick it beside the Sun with a note that says: 150 metres away at this scale. Then, starting in the core, draw a coin-walk path of 30 steps with 1 centimetre between dots. Draw a straight line with the same number of steps beside it.  
   *Parent says:* The Earth is tiny beside the Sun. And light does not go straight. The wandering path shows how little distance it gains in 30 steps.  
   *Child mode:* Add the Earth and a 30-step coin-walk path from the core.
-  - Ask: How far did the wandering path get in 30 steps, and the straight path? (good: The straight path gets 30 centimetres. The wandering path usually gets only about 5 or 6 centimetres from the start.; A random walk gets far less far than a straight one.)
+  - Ask: How far did the wandering path get in 30 steps, and the straight path? (good: The straight path gets 30 centimetres. The wandering path usually gets only about 5 centimetres from the start, and often between 2 and 8.; A random walk gets far less far than a straight one.)
   - Note: At this scale the Earth is 1.3 centimetres wide. It is about 150 million kilometres from the Sun, which is 15,000 centimetres, or 150 metres.
   - Think: The real light takes about 100,000 years to climb out. What would your poster need to show how many steps that is?
   - Wait: Do this on day 3
@@ -743,9 +743,9 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 4. (mcq) Why does the Sun use up its hydrogen slowly, and not all at once?  
    Options: The Sun has very little air to burn in / Protons join only by a rare chance, called tunnelling / Only the surface can fuse hydrogen / Helium stops fusion at once  
    **Answer:** Protons join only by a rare chance, called tunnelling. *Why:* Protons nearly always bounce back. Once in a very long while one tunnels close enough to join. The core holds so many protons that a huge number fuse each second, yet the fuel lasts billions of years.
-5. (mcq) Four hydrogen nuclei make one helium nucleus that is a little lighter. Where does the missing mass go?  
-   Options: It turns into more hydrogen / It stays hidden inside the helium / It leaves as light and heat / It sinks into the Earth  
-   **Answer:** It leaves as light and heat. *Why:* Einstein's rule says mass can leave as heat and light. About 0.7 percent of the hydrogen's mass goes this way, and that is why the Sun shines.
+5. (mcq) Each second the Sun turns about 4 million tonnes of mass into light. Only 0.7 percent of the hydrogen that fuses leaves in this way. About how much hydrogen fuses each second?  
+   Options: About 4 million tonnes / About 28 million tonnes / About 600 million tonnes / About 6,000 million tonnes  
+   **Answer:** About 600 million tonnes. *Why:* 4 million divided by 0.007 is about 570 million, close to the 600 million tonnes the Sun fuses. The other 99.3 percent stays as helium.
 6. (mcq) Why do neutrinos give news of the core now, but sunlight does not?  
    Options: Light needs thousands of years to climb out / Light is too slow to cross space / Neutrinos are made at the surface / Light is not made in the core  
    **Answer:** Light needs thousands of years to climb out. *Why:* Light from the core zigzags for many thousands of years before it leaves, so it tells what the core did long ago. Neutrinos leave in about 2 seconds.
@@ -807,8 +807,8 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 - Why does a coin walk not get far from home? *Because half its steps undo the other half.*
 - How many neutrinos does it take to change a light bulb? *None. They go straight through.*
 - What did the doctor say about the Sun's spots? *'Do not worry. They come and go every 11 years.'*
-- What happens to the Sun's mass every second? *About 4 million tonnes leave as light, and the Sun hardly notices.*
-- What is a tree ring? *The Sun's diary, with one page for each year.*
+- How much mass does the Sun lose every second? *About 4 million tonnes. Yet it weighs almost the same as it did last year.*
+- Why can a tree ring tell you about the Sun's past? *Quiet years and busy years leave different amounts of carbon-14 in each year's ring, so every ring is a page of the record.*
 - Why does a good astronomer never look at the Sun? *Because the best views come from a spacecraft.*
 
 ## Connected maths

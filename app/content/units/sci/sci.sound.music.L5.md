@@ -43,7 +43,7 @@
 - **Sam**: The first beat of a tala cycle, where a phrase usually ends. *e.g.* A tihai ends with its last stroke on sam.
 - **Gati**: In Carnatic music, the number of equal parts into which each beat is split. *e.g.* Tisra gati splits each beat into three.
 - **Konnakol**: Speaking drum syllables aloud, such as ta ka di mi, to count and play rhythms. *e.g.* A drummer says 'ta ka di mi' to practise four strokes in a beat.
-- **Tihai**: A ending in which a phrase is played three times so that the last stroke lands exactly on sam. *e.g.* A phrase of 3 beats played three times with no rest lands on sam in a cycle of 8.
+- **Tihai**: An ending in which a phrase is played three times so that the last stroke lands exactly on sam. *e.g.* A phrase of 3 beats played three times with no rest lands on sam in a cycle of 8.
 - **Mora**: The Carnatic name for a three-fold ending, like a tihai. *e.g.* A mora ends a piece by landing on the first beat of the cycle.
 - **Pallavi**: The returning first part of a Carnatic song, which the singer comes back to after each other part. *e.g.* After each verse, the singer returns to the pallavi.
 - **Charanam**: A later part of a Carnatic kriti, after which the singer returns to the pallavi. *e.g.* A kriti can have one or more charanams.
@@ -66,7 +66,7 @@ Pluck a rubber band stretched over an open box, and watch it. The band becomes a
 Pluck a short, tight rubber band and then a long, loose one. Both blur. The short, tight band is shaking more times in each second. The number of shakes in one second is called the frequency. It is counted in hertz. A band that shakes 200 times in a second has a frequency of 200 hertz. Now listen. The short band gives a higher note. How high or low a note sounds is called its pitch. More shakes each second give a higher pitch. Fewer give a lower pitch. How hard you pluck changes the loudness and leaves the pitch alone. Music is made by choosing pitches and choosing when to sound them.
 - e.g. The thin string of a veena or a sitar shakes fast and sounds high. The thick string shakes slowly and sounds low.
 - e.g. A small ghungroo rings higher than a big temple bell, because the small bell shakes more times each second.
-- e.g. The note that many musicians tune to is 440 hertz. A man's speaking voice is near 120 hertz.
+- e.g. A grown-up's speaking voice is lower than 250 hertz.
 ### Halve the length of a string, and its frequency doubles · *defined*
 **Definition:** For a string kept at the same tightness, half the length gives twice the frequency. A note with twice the frequency is said to be one octave higher.
 
@@ -86,7 +86,7 @@ Length is one of three things that set a string's note. The second is tightness.
 ### A ruler is different: halve its free length, and its frequency goes up four times · *defined*
 **Definition:** For a bar or ruler held at one end, half the free length gives four times the frequency. That is a rise of two octaves.
 
-Does the halving rule belong to music, or only to strings? Test something that is not a string. Hold a thin steel ruler flat on a table with 20 centimetres sticking out over the edge. Press it down firmly and flick the tip. It flaps about 10 times each second. Now leave only 10 centimetres sticking out. It flaps about 40 times each second, a low buzz. Leave 5 centimetres, and it gives roughly 160 hertz, a clear note. Each halving has multiplied the frequency by four. That is two octaves, where a string gives one. So 'half the length, double the note' is a rule about strings and tubes. A ruler follows a different rule.
+Does the halving rule belong to music, or only to strings? Test something that is not a string. Hold a thin steel ruler, about half a millimetre thick, flat on a table with 20 centimetres sticking out over the edge. Press it down firmly and flick the tip. It flaps about 10 times each second. Now leave only 10 centimetres sticking out. It flaps about 40 times each second, a low buzz. Leave 5 centimetres, and it gives roughly 160 hertz, a clear note. Each halving has multiplied the frequency by four. That is two octaves, where a string gives one. So 'half the length, double the note' is a rule about strings and tubes. A ruler follows a different rule.
 - e.g. On a xylophone, the bar that sounds one octave higher is about 0.7 times as long, and not half as long.
 - e.g. The metal tongues of a morsing, the mouth harp of Carnatic music, and of a kalimba follow the ruler's rule.
 - e.g. A plastic ruler follows the same rule of four, though its notes differ from a steel ruler's.
@@ -102,18 +102,18 @@ Why should a 20-centimetre ruler and a 60-centimetre string differ? Ask what pul
 
 The step up to 220 hertz, starting at 110, is one octave. The step up to 1,760 hertz, starting at 880, is also one octave. The first step adds 110 hertz. The second adds 880. Yet to the ear they are steps of exactly the same size. So the ear does not measure how many hertz were added. The ear measures how many times the frequency was multiplied. In both steps the answer is two. The number of times one thing is bigger than another is called a ratio. That is why a tune can be sung higher or lower and stay the same tune. Every frequency is multiplied by the same number, so every ratio between the notes is kept.
 - e.g. A singer's low, middle and high sa might be 110, 220 and 440 hertz. Each is double the one before.
-- e.g. A harmonium's lowest key and highest key may differ by a few thousand hertz, yet they are only three or four octaves apart.
+- e.g. A harmonium's lowest key may be near 130 hertz and its highest near 1,500. That is a gap of well over a thousand hertz, yet it is only about three and a half octaves.
 - e.g. Loudness is heard in ratios too. A sound with ten times the power is heard as roughly twice as loud.
 - **Ernst Weber and Gustav Fechner in Germany, in the 1800s CE:** They found that many senses, including hearing, touch and sight, respond to ratios. A change is noticed when a thing grows by a certain fraction of itself.
 - **S. S. Stevens at Harvard University, in the 1950s CE:** He measured the senses again and found that each one follows its own curve. Pitch follows ratios closely. Loudness and brightness follow ratios only roughly.
 ### Twelve equal steps lead from one sa to the next · *defined*
 **Definition:** On a harmonium or piano the octave is divided into twelve steps of equal ratio. Each step multiplies the frequency by about 1.06, and twelve steps multiply it by exactly 2.
 
-Count the keys on a harmonium from one sa up to the next sa, black and white together. There are twelve steps. The ear measures by multiplying, so each step is made the same ratio. What number, used twelve times, multiplies a frequency by two? The answer is about 1.0595. Start at 440 hertz. One step up is 466.2. The next is 493.9, and the next 523.3. After twelve steps you reach 880, exactly double. This way of tuning is called equal temperament. Because every step is the same ratio, a tune can start from any key and keep its shape. A harmonium with a scale changer uses this. The Class 4 lesson tells how the sum was first worked out.
+Count the keys on a harmonium from one sa up to the next sa, black and white together. There are twelve steps. The ear measures by multiplying, so each step is made the same ratio. What number, used twelve times, multiplies a frequency by two? The answer is about 1.0595. Start at 440 hertz. One step up is 466.2. The next is 493.9, and the next 523.3. After twelve steps you reach 880, exactly double. This way of tuning is called equal temperament. Because every step is the same ratio, a tune can start from any key and keep its shape. A harmonium with a scale changer uses this.
 - e.g. Starting at 440 hertz, the next three keys are 466.2, 493.9 and 523.3 hertz. Each is the one before times 1.0595.
 - e.g. A singer who finds a film song too high can ask the keyboard player to move every note down by two steps.
 - e.g. On a veena, each fret shortens the string by about one part in eighteen, which raises the note by one step.
-- **Zhu Zaiyu, a prince and scholar in China, in 1584 CE:** He worked out the twelve equal steps exactly, using an abacus. Simon Stevin in the Netherlands reached nearly the same numbers a few years afterwards.
+- **Zhu Zaiyu, a prince and scholar in China, in 1584 CE:** He worked out the twelve equal steps exactly, using an abacus. Simon Stevin in the Netherlands reached nearly the same numbers some years later.
 - **Many musicians of Carnatic and Hindustani music:** A raga needs some notes a little higher or lower than the twelve equal steps. The Natya Shastra speaks of 22 small steps, called shrutis, in an octave. For this reason All India Radio kept the harmonium off its broadcasts for about thirty years from 1940.
 ### Indian music names the twelve positions with seven notes and their variants · *defined*
 **Definition:** The seven notes are sa, re, ga, ma, pa, dha and ni. Sa and pa are fixed. The other five each have a second position, which makes twelve positions in all.
@@ -133,7 +133,7 @@ No tune uses all twelve positions equally. A tune chooses some of them. The chos
 **Definition:** A five-note scale is called pentatonic. The gaps 2, 2, 3, 2, 3 add up to 12 and give the scale called Mohanam in Carnatic music and Bhoopali in Hindustani music.
 
 A scale need not have seven notes. Play only the black keys of a harmonium, starting on the first of the group of three. You hear five notes with the gaps 2, 2, 3, 2, 3. Carnatic music calls this scale Mohanam. Hindustani music calls it Bhoopali. Its notes are sa, re, ga, pa, dha. It has no gap of 1, so no two of its notes sit tightly side by side. Tunes in it are easy to sing and hard to spoil. Five-note scales are found in the folk songs of many places, from Tamil Nadu and Assam to China, Scotland and West Africa. They are not found everywhere. Many peoples use six or seven notes, or steps smaller than any key on a harmonium.
-- e.g. A tune made up on the black keys alone will sound pleasant to most listeners, whichever keys are pressed.
+- e.g. A tune made up on the black keys alone often sounds pleasant to many listeners, whichever keys are pressed.
 - e.g. Many lullabies, bhajans and school songs stay within five notes.
 - e.g. The Carnatic ragas Hamsadhwani and Hindolam are five-note scales with other patterns of gaps.
 - **The Lüshi Chunqiu, a Chinese book of about 239 BCE, and the followers of Pythagoras in Greece:** Start on any note. Jump to the note with one and a half times its frequency, which sounds very smooth beside it. Do this four times, and bring the notes down into one octave. The result is this five-note scale.
@@ -145,7 +145,7 @@ How many seven-note scales can there be? Carnatic music answers by counting. Sa 
 - e.g. The six ri and ga pairs are ri1 ga1, ri1 ga2, ri1 ga3, ri2 ga2, ri2 ga3 and ri3 ga3.
 - e.g. Sankarabharanam is number 29 of the 72. Kalyani is number 65.
 - e.g. If ma had three positions, the count would be 3 times 6 times 6, which is 108.
-- **Venkatamakhin in about 1660 CE, and Govindacharya in the 1700s CE:** Venkatamakhin counted every allowed way to place the notes and reached 72. Govindacharya gave the scales the names used today. Many of the 72 had never been sung when the plan was made.
+- **Venkatamakhin in about 1660 CE, and Govindacharya some time later:** Venkatamakhin counted every allowed way to place the notes and reached 72. Govindacharya gave the scales the names used today. Many of the 72 had never been sung when the plan was made.
 - **Vishnu Narayan Bhatkhande, a music scholar, in the early 1900s CE:** He sorted Hindustani ragas into ten thaats, chosen because many well-loved ragas fall into them. His list starts from the music that is sung, and not from every possible count.
 ### Two notes sounded together can be smooth or rough, and people have argued for 2,500 years about why · *debated*
 **Definition:** Some pairs of notes sound smooth together and others sound rough. One explanation uses simple ratios of frequency. Another uses the fast wobble made by notes that are close together. A third says much of it is learned.
@@ -179,9 +179,9 @@ Go inside a single beat. A drummer can fill one beat with several quick, equal s
 - e.g. A dhol player in a procession doubles the strokes inside each beat when the dancers want more energy.
 - e.g. Five strokes in a beat feel uneven at first, because 5 cannot be split into two equal halves.
 ### A phrase played three times can be made to end exactly on the first beat of the cycle · *defined*
-**Definition:** A tihai is a phrase played three times so that its very last stroke falls on the first beat of the next cycle. Three phrases and two gaps must add up to one more than the beats they fill.
+**Definition:** A tihai is a phrase played three times so that its very last stroke falls on the first beat of the next cycle. When it starts on sam, three phrases and two gaps must add up to the cycle plus one beat.
 
-Counting lets a player plan an ending. In Hindustani music a favourite ending is the tihai. A short phrase is played three times, and the very last stroke must fall on sam, the first beat of the next cycle. This takes a sum. Take teental, with 16 beats. Sam is the beat after 16, so the strokes and gaps must add up to 17. A phrase of 5 strokes with gaps of 1 beat works: 5 and 1 and 5 and 1 and 5 make 17. In Adi tala, with 8 beats, you need 9. A phrase of 3 strokes played three times with no gap gives 9. Carnatic players call such a three-fold ending a mora. Players work these sums in their heads while playing.
+In Hindustani music a favourite ending is the tihai. A short phrase is played three times, and the very last stroke must fall on sam, the first beat of the next cycle. This takes a sum. Say the tihai starts on sam, the first beat. Take teental, with 16 beats. The next sam is beat 17, so the strokes and gaps must fill 17 beats. A phrase of 5 strokes with gaps of 1 beat works: 5 and 1 and 5 and 1 and 5 make 17. In Adi tala, with 8 beats, you need 9. A phrase of 3 strokes played three times with no gap gives 9. Carnatic players call such a three-fold ending a mora. A tihai that starts later in the cycle has fewer beats to fill: the beats left, plus one.
 - e.g. For jhaptal, with 10 beats, the total must be 11. A phrase of 3 strokes with gaps of 1 beat gives 3, 1, 3, 1, 3, which is 11.
 - e.g. For a 12-beat cycle the total must be 13. A phrase of 3 strokes with gaps of 2 beats gives 13.
 - e.g. A listener who knows the cycle feels the ending coming as the third phrase begins.
@@ -249,7 +249,7 @@ After all these patterns, what is music? Is the dawn song of a magpie-robin musi
 - **Researchers of birdsong such as Hollis Taylor:** Some birds invent, practise and vary their songs far beyond what is needed to hold a territory. She argues that leaving their songs out of 'music' is a human habit and not a finding.
 
 ## Mostly agreed
-- A drum can be made to give a clear pitch, though most drums do not. *How we know:* A plain drum skin vibrates in patterns whose frequencies do not line up, so its sound has no clear note. In 1920 CE C. V. Raman and Sivakali Kumar showed that the mridangam and the tabla are different. The black patch on the skin, added by the makers, pulls the frequencies into a row of whole-number multiples. That is why these drums can be tuned to the singer's sa.
+- A drum can be made to give a clear pitch, though most drums do not. *How we know:* A plain drum skin vibrates in patterns whose frequencies do not line up, so its sound has no clear note. In 1920 CE C. V. Raman and S. Kumar showed that the mridangam and the tabla are different. The black patch on the skin, added by the makers, pulls the frequencies into a row of whole-number multiples. That is why these drums can be tuned to the singer's sa.
 - Music from all over the world shares some features, such as a steady beat and a small set of pitches. No feature is found in every piece. *How we know:* In 2015 Patrick Savage and colleagues studied 304 recordings from around the world. They found 18 features that were common in every region. Two of them were a regular beat and scales of seven notes or fewer. Not one feature was present in all 304 recordings.
 - Listeners can often tell what a song from an unfamiliar culture is for. *How we know:* In 2019 Samuel Mehr and colleagues played songs from many small societies to listeners in many countries. The listeners did not know the languages. They picked out lullabies, dance songs and healing songs more often than chance would give.
 
@@ -316,7 +316,7 @@ The workshop smelt of jackwood and warm wax. Amudha, who was nine, stood in the 
 
 Amudha had learned something at school that she wanted to try. She pressed a string firmly at a fret near the middle and plucked it. The note jumped up. It sounded like the same sa, only brighter. 'Half the length, double the note,' she said. 'Our teacher told us. An octave.'
 
-'Quite right,' said Savitri. 'And that is why my frets are where they are.' She tapped the little ridges. 'Each step up shortens the string by the same fraction, about one part in eighteen. Twelve steps make exactly half. I set every fret in wax, so I can nudge it a little for each raga.' She grinned. 'The sums tell me where to begin. My ears tell me where to stop.'
+'Quite right,' said Savitri. 'And that is why my frets are where they are.' She tapped the little ridges. 'Each step up shortens the string by the same fraction, about one part in eighteen. Twelve steps make exactly half. I set every fret in wax, so I can nudge it a little where my ears want it.' She grinned. 'The sums tell me where to begin. My ears tell me where to stop.'
 
 Faisal picked a steel ruler off the bench. 'Does this follow the same rule?'
 
@@ -338,7 +338,7 @@ Savitri smiled and shook her head. 'To me it is the best sound in the world. It 
 
 Faisal wrote the four questions in the dust on the bench with his finger.
 
-A radio on the shelf was playing an old film song, and Savitri began tapping the bench in time with it. 'Clap on one, three fingers. Clap and wave. Clap and wave. Eight beats, and it comes round again. The film song is in eight, and so is the kriti I learned as a girl. You know Adi tala.' They joined in. After the third round she held up a hand. 'Now an ending. Say ta ki ta. Three strokes. Say it three times, starting on one. Count what that makes.'
+A radio on the shelf was playing an old film song, and Savitri began tapping the bench in time with it. 'Clap on one, three fingers. Clap and wave. Clap and wave. Eight beats, and it comes round again. The film song is in eight, and so is the kriti I learned as a girl. You know Adi tala.' They joined in. After the third round she held up a hand. 'Now an ending. Say dha dhin na, one stroke on each beat. Three strokes. Say it three times, starting on one. Count what that makes.'
 
 Faisal counted on his fingers. 'Three, three, three. That is nine. But the cycle has only eight.'
 
@@ -371,7 +371,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
   *Parent does:* Play 8 rounds. Turn over a cycle card, and race to lay a phrase card and a rest card that fit. Say the sum aloud. Score as in the rules.  
   *Parent says:* Turn over a cycle card and add 1. Does 3 times the phrase plus 2 times the rest give that number?  
   *Child mode:* Turn over a cycle card. Race to find a pair that fits.
-  - Ask: A cycle has 14 beats. Which phrase and rest fit? (good: A phrase of 4 and a rest of 1, because 3 times 4 plus 2 times 1 is 14.)
+  - Ask: A cycle has 13 beats. Which phrase and rest fit? (good: A phrase of 4 and a rest of 1, because 3 times 4 plus 2 times 1 is 14, which is 13 plus one.)
 - **g1s3 (5 min)**  
   *Parent does:* Add up the points. Find a cycle with two different pairs that fit and say why that happens.  
   *Parent says:* Which cycle had more than one answer? Why can that happen?  
@@ -465,12 +465,12 @@ Amudha thought. 'We test it on the thing. And then we listen.'
   *Parent does:* Make a phrase of three beats, such as clap-clap-clap. Play it three times in a row with no rest. Count the beats: that is 9. In a cycle of 8, beat 9 is sam of the next cycle, so the last stroke lands on sam. Try a phrase of two beats with a rest of one beat. Count how many beats it takes, and say if it lands on sam.  
   *Parent says:* A phrase, a rest, a phrase, a rest, a phrase. Where does the last beat land?  
   *Child mode:* Clap a two-beat phrase three times with a one-beat rest between. Count the beats.
-  - Ask: How many beats is that in all? (good: 8, because 3 times 2 plus 2 times 1 is 8.)
+  - Ask: How many beats is that in all? (good: 8 beats, so the last stroke falls on beat 8, one short of sam. It needs 9.)
 - **a1s3 (7 min)**  
   *Parent does:* Now try a cycle of 10 beats. Keep a phrase of 3 beats and work out how long each rest must be to land on sam. The strokes and rests must add to 11, the cycle plus one. Write the sum 3 times the phrase plus 2 times the rest, and see if it equals 11.  
   *Parent says:* If the phrase stays the same and the cycle is longer, what must change?  
   *Child mode:* Find the rest that fits a 10-beat cycle. Check with a sum.
-  - Ask: How long is each rest for 10 beats and a phrase of 2? (good: 2 beats, because 3 times 2 plus 2 times 2 is 10.)
+  - Ask: A cycle has 14 beats and the phrase is 5 beats. How long is each rest? (good: No rest at all, because 3 times 5 is already 15, which is the cycle plus one.)
   - Think: Why does the last stroke feel like arriving home, when the sum comes out exactly?
 ### a2 · The fret ladder: twelve steps on a strip of paper (25 min)
 - **record:** Keep the strip. Write the position of steps 1, 6 and 12, and one sentence about why step 12 is the middle.
@@ -690,8 +690,8 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 11. (truefalse) A soft sound cannot be unpleasant.  
    **Answer:** False. *Why:* A soft scratch of a fork on a plate can be unpleasant because it is jagged. Loudness is only one thing.
 12. (mcq) Which fact from the lesson shows that a taste for notes sounded together is partly learned?  
-   Options: Every tune uses all twelve positions / Indian music uses a drone, and Western music uses chords / A string doubles its pitch when halved / Babies keep time to a beat  
-   **Answer:** Indian music uses a drone, and Western music uses chords. *Why:* Peoples who grew up with different music like different combinations of notes. So the taste is shaped by what we hear as well as by the sound.
+   Options: Every tune uses all twelve positions / Tsimane' listeners rated smooth and rough pairs equally pleasant / A string doubles its pitch when halved / Babies keep time to a beat  
+   **Answer:** Tsimane' listeners rated smooth and rough pairs equally pleasant. *Why:* Listeners who grew up with little Western music did not prefer the smooth pairs. So the liking for them is shaped by what we hear, as well as by the sound.
 13. (write) Is a bird's song music? Say what you would need to decide.  
    **Answer:** Answers vary. A good answer says that there is no agreed definition of music. It asks if music needs a maker with a plan, or if any sound listened to as music counts. The answer depends on the definition.. *Why:* Without an agreed definition, the answer depends on what we mean by music.
 14. (draw) Draw a cycle of 8 beats grouped 3 plus 3 plus 2. Show the groups as boxes and mark the claps.  
@@ -780,11 +780,11 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 - How did the ruler win the high jump? *Its free end was halved, and it went up two octaves.*
 - Why did the drummer carry a calculator to the concert? *To check that her last phrase would land on sam.*
 - What do you get if you multiply a note by two? *An octave, and a happy singer.*
-- Why does a five-note scale never cause a quarrel? *It has no one-step gaps, so no two notes stand too close together.*
+- Why is a five-note scale easy on the ear? *It has no one-step gaps, so no two of its notes sit too close together.*
 - Why did the school bell get a five at half past three and a one at eight? *It was the same bell. The listener had changed.*
 - Why did the music teacher say that halved rulers do not follow the rules? *A halved string doubles its pitch, but a halved ruler quadruples it.*
 - What is a tabla player's favourite sum? *Three phrases plus two rests equals the cycle plus one.*
-- How do you make a five-note scale sound smooth? *Leave out the one-step notes, and nobody will tread on anybody's toes.*
+- How many one-step gaps does a five-note scale have? *None, and that is why it sounds smooth.*
 - Why did the girl count to seventeen before her last drum stroke? *Sam is the beat after sixteen, and she wanted to land on it.*
 
 ## Connected maths
@@ -804,7 +804,7 @@ Back and Forth, Again and Again (sci.sound.L5): Topic-level song
 ## Things to buy
 - [A thin steel ruler or a stiff plastic ruler of 30 centimetres with millimetres](https://www.amazon.in/s?k=steel+ruler+30+cm) (tool): For the Halve the Ruler test, the paper string and the straw lengths. About ₹20 to ₹80. Used in e1, a2, ch1. Use a school ruler. A thin steel one gives clearer notes.
 - [A roll of masking tape](https://www.amazon.in/s?k=masking+tape) (material): For the paper string and for taping the straws. About ₹20 to ₹60. Used in a2, ch1. Use thin strips of paper and a little flour paste.
-- [Plain drinking straws about 6 millimetres wide](https://www.amazon.in/s?k=bubble+tea+straws) (material): For the five-note straw pipe. A pack costs about ₹30 to ₹100. Used in ch1. Roll stiff paper into thin tubes and tape one end shut.
+- [Plain drinking straws about 6 millimetres wide](https://www.amazon.in/s?k=plain+drinking+straws) (material): For the five-note straw pipe. A pack costs about ₹30 to ₹100. Used in ch1. Roll stiff paper into thin tubes and tape one end shut.
 - [A small pack of balloons](https://www.amazon.in/s?k=balloons+pack) (material): For one sound in the sound sort. About ₹20 to ₹50. Used in e2. Leave the balloon out and pick another quiet sound.
 - [A small toy keyboard or a phone piano app](https://www.amazon.in/s?k=toy+piano+keyboard) (toy): An optional way to play the black-key scale. A toy keyboard costs about ₹500 to ₹1,500, and a phone app is free. Used in a3. Use a free piano app on a phone.
 - [Printing for the game cards and worksheets](https://www.amazon.in/s?k=printing+paper+A4) (print): For the 21 cards of Land on Sam and the three worksheets. About ₹10 to ₹30 at a print shop. Used in g1. Copy the cards by hand onto paper squares.

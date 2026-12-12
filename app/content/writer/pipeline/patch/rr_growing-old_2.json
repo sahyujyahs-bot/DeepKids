@@ -1,0 +1,1325 @@
+{
+ "unit": "sci.body.growing-old.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Ageing",
+     "meaning": "The body mending itself more slowly as the years pass.",
+     "example": "A scraped knee closes in a few days at age nine and takes weeks at age ninety.",
+     "art": "A scraped knee shown healing over three small drawings, one fast and one slow."
+    },
+    {
+     "term": "Lifespan",
+     "meaning": "How long a living being lives.",
+     "example": "A mouse lives about two years and a giant tortoise can pass one hundred and fifty.",
+     "art": "A line of a mouse, a dog, an elephant and a tortoise with bars for how long each lives."
+    },
+    {
+     "term": "Maximum lifespan",
+     "meaning": "The longest age ever recorded for one kind of being.",
+     "example": "The longest age checked for a person is 122 years, and for a mouse about 4.",
+     "art": "A bar chart with a tall bar for a person and a tiny bar for a mouse, each with a flag at the top."
+    },
+    {
+     "term": "Cell",
+     "meaning": "The smallest living part of a body, far too small to see without a microscope.",
+     "example": "A person has about 30 trillion cells, and a hen's egg yolk begins as just one cell.",
+     "art": "A drawing of skin cells packed in rows, with a magnifying glass over them."
+    },
+    {
+     "term": "Molecule",
+     "meaning": "A tiny piece of a substance, far smaller than a cell.",
+     "example": "DNA is a very long molecule, and so is each protein.",
+     "art": "A cell with one long thread of DNA drawn inside it, and a magnifying glass over the thread."
+    },
+    {
+     "term": "DNA",
+     "meaning": "The long, thin molecule inside a cell that holds her instructions.",
+     "example": "Each of your cells carries a copy of the same DNA, like a recipe book kept in every kitchen of a big house.",
+     "art": "A twisted ladder shape coiled inside a round cell."
+    },
+    {
+     "term": "Gene",
+     "meaning": "One recipe in the instructions of DNA, which the cell reads to make a protein.",
+     "example": "TP53 is a gene that helps damaged cells to self-destruct.",
+     "art": "A short bright segment on a long DNA ladder."
+    },
+    {
+     "term": "Protein",
+     "meaning": "A tiny worker or building part in a cell, made by reading a gene.",
+     "example": "The stretch in a rubber-band-like part of your skin comes from proteins.",
+     "art": "A cell with coloured blobs doing jobs, with labels for building, carrying and mending."
+    },
+    {
+     "term": "Damage",
+     "meaning": "A change that stops a part of a cell from working properly.",
+     "example": "Sunlight on bare skin can harm the DNA in skin cells even on a cloudy day.",
+     "art": "A skin cell with a small crack in its DNA ladder."
+    },
+    {
+     "term": "Repair",
+     "meaning": "A cell mending a damaged part, often with repair proteins.",
+     "example": "A cut on a finger closes in a few days because skin cells mend and divide.",
+     "art": "Tiny molecules patching a crack in a DNA ladder."
+    },
+    {
+     "term": "Renewal",
+     "meaning": "Worn cells being replaced by new ones.",
+     "example": "The lining of your gut is replaced every few days.",
+     "art": "A row of old cells being swapped for new ones along a tube."
+    },
+    {
+     "term": "Divide",
+     "meaning": "When a cell copies her DNA and splits into two new cells.",
+     "example": "The cells at the root of a fingernail divide often, so a lost nail grows back in a few months.",
+     "art": "One round cell pinching into two, with a copy of the DNA thread in each."
+    },
+    {
+     "term": "Apoptosis",
+     "meaning": "Planned cell death, a tidy way for a cell to die when signals say the time has come.",
+     "example": "Cells in the gaps of a growing hand die on purpose, so that each finger stands free.",
+     "art": "A hand shape in a baby with webbing slowly disappearing between the fingers."
+    },
+    {
+     "term": "Senescent cell",
+     "meaning": "A cell who has stopped dividing for good but has not died.",
+     "example": "In a healing wound, senescent cells send out messages and are then cleared away.",
+     "art": "A pale, still cell among busy cells, with small message dots coming out of it."
+    },
+    {
+     "term": "Autophagy",
+     "meaning": "A cell breaking down her own worn parts and using the pieces again.",
+     "example": "Baker's yeast, the same kind that raises idli batter, showed scientists how the recycling works.",
+     "art": "A cell wrapping a worn part in a bubble and carrying it to a recycling sac."
+    },
+    {
+     "term": "Lysosome",
+     "meaning": "A small recycling sac in a cell where worn parts are cut into pieces.",
+     "example": "A lysosome works like the sorting bin at a recycling centre.",
+     "art": "A cell with a sac holding scrap pieces being cut up."
+    },
+    {
+     "term": "Carbon-14",
+     "meaning": "A rare kind of carbon that scientists used as a marker to tell when a cell was made.",
+     "example": "Carbon-14 from bomb tests in the 1950s and 1960s let researchers tell how old a person's heart cells are.",
+     "art": "A tiny tag on a cell with a calendar behind it."
+    },
+    {
+     "term": "Natural selection",
+     "meaning": "The way a helpful feature becomes common over many generations, because beings who have it leave more young.",
+     "example": "In one field, soil-coloured mice are harder for owls to see, so after many generations most mice there are that colour.",
+     "art": "A field of mice, with an owl above and a few mice slipping into holes."
+    },
+    {
+     "term": "Trait",
+     "meaning": "A feature that passes from parents to young.",
+     "example": "Fur colour in mice is a trait, and so is how sharp their hearing is.",
+     "art": "Two mice, one dark and one pale, with a line to their young who have the same fur colours."
+    },
+    {
+     "term": "Trade-off",
+     "meaning": "Getting more of one good thing costs some of another.",
+     "example": "A family that spends its month's money on a new cycle cannot also spend it on a trip.",
+     "art": "A balance with 'repair' on one pan and 'young' on the other."
+    },
+    {
+     "term": "Prediction",
+     "meaning": "What should be seen if an idea is true, so that a test can check it.",
+     "example": "If safe places give longer lives, animals in safe places should live longer.",
+     "art": "A child writing a guess in a notebook before an experiment."
+    },
+    {
+     "term": "Rule of thumb",
+     "meaning": "A pattern that is often true but has exceptions.",
+     "example": "Bigger animals usually live longer, but bats and birds live longer than their size suggests.",
+     "art": "A line of animals ordered by size, with a bat marked out of place."
+    },
+    {
+     "term": "Rate of living idea",
+     "meaning": "The old idea that every body has a fixed amount of living to use up.",
+     "example": "A mouse and an elephant have about the same number of heartbeats in a lifetime, but a person has about three times as many.",
+     "art": "A mouse, an elephant and a person, each with a heart and a counter of beats."
+    },
+    {
+     "term": "Verified age",
+     "meaning": "An age shown by a record made at the time, such as a hatching date or a tag.",
+     "example": "A tortoise with a tag put on at hatching has a verified age.",
+     "art": "A tortoise with a small tag on the shell and a notebook beside it."
+    },
+    {
+     "term": "Estimate",
+     "meaning": "A careful working-out of an age from clues, when no record exists.",
+     "example": "Scientists estimated one bowhead whale at 211 years from changes in her eye lens.",
+     "art": "A whale's eye with a lens, and a scientist's notebook with a number and a question mark."
+    },
+    {
+     "term": "Margin of error",
+     "meaning": "How far off an estimate may be.",
+     "example": "The estimate of 211 years for one whale could be off by some decades.",
+     "art": "A number line with 211 marked, and a stretch on each side shown in colour."
+    },
+    {
+     "term": "Paradox",
+     "meaning": "Something true that seems as if it should not be.",
+     "example": "A whale has far more cells than a person, yet her cells do not go wrong more often.",
+     "art": "A big whale and a small person with a question mark between them."
+    },
+    {
+     "term": "Colony",
+     "meaning": "A group of the same kind of animal who live together and share the work.",
+     "example": "Naked mole-rats live in underground colonies with one breeding queen.",
+     "art": "A cutaway of tunnels with small animals in several rooms."
+    },
+    {
+     "term": "Growth ring",
+     "meaning": "The layer of wood a tree adds each year, which shows as a ring in a cut trunk.",
+     "example": "Count the rings on a cut log to find the tree's age in years.",
+     "art": "The cut end of a log with thick and thin rings and a pencil pointing to the centre."
+    },
+    {
+     "term": "Heartwood",
+     "meaning": "The dark wood in the middle of an old trunk, which is no longer alive and holds the tree up.",
+     "example": "Teak heartwood lasts a hundred years in a door or a boat.",
+     "art": "A cut log with a dark middle, a pale outer ring and a thin living layer marked under the bark."
+    },
+    {
+     "term": "Atom",
+     "meaning": "A tiny piece of matter, far too small to see, that everything is made of.",
+     "example": "The water in a cell is made of atoms, and the same kinds of atoms were once in soil and air.",
+     "art": "A cell zoomed in until tiny balls of atoms are drawn, with a label for water."
+    },
+    {
+     "term": "Processing speed",
+     "meaning": "How fast a brain handles something new.",
+     "example": "Solving a new kind of puzzle quickly shows processing speed.",
+     "art": "A stopwatch beside a puzzle with a brain drawn beside it."
+    },
+    {
+     "term": "Matriarch",
+     "meaning": "The older female who leads a family group of animals.",
+     "example": "An older elephant matriarch leads her herd to water in a dry year.",
+     "art": "A large elephant at the front of a herd with calves following."
+    },
+    {
+     "term": "Elder",
+     "meaning": "An older member of a group whose long experience others can draw on.",
+     "example": "The woman in your lane who knows every family's story is an elder.",
+     "art": "An older woman sitting on a verandah step talking to two children."
+    },
+    {
+     "term": "Ageism",
+     "meaning": "Judging or treating people unfairly because of their age.",
+     "example": "Saying 'too old to learn' about a person without asking them is ageism.",
+     "art": "A speech bubble saying 'too old to learn' with a cross through it."
+    },
+    {
+     "term": "Healthspan",
+     "meaning": "The number of years of a life that are lived in good health.",
+     "example": "A person who lives 90 years and stays active for 85 of them has a long healthspan.",
+     "art": "Two bars of the same length, one filled mostly with green for good health years."
+    },
+    {
+     "term": "Evidence",
+     "meaning": "What we observe or measure that helps us decide whether an idea is true.",
+     "example": "Wider tree rings in wet years are evidence that rings record the rain.",
+     "art": "A notebook page of measurements beside a magnifying glass."
+    },
+    {
+     "term": "Friction",
+     "meaning": "The grip or drag between two things that touch and slide or turn.",
+     "example": "A rubber band round a jar lid grips it, because rubber has more friction than smooth plastic.",
+     "art": "A hand with a rubber band turning a jar lid, with small arrows showing the grip."
+    },
+    {
+     "term": "Energy",
+     "meaning": "What a body gets from food and uses to move, grow and mend.",
+     "example": "A body can spend its energy on growing, on having young or on careful repair.",
+     "art": "A plate of food with an arrow to a runner, a seedling and a person mending a shirt."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities",
+   "value": [
+    {
+     "id": "a1",
+     "title": "Damage and repair with beans: why small misses pile up",
+     "mins": 25,
+     "days": 1,
+     "context": "This activity models damage and repair with a die and dried beans. You find out how repair that is only a little weaker, repeated round after round, leaves a much bigger pile of damage. It is a model, and the real body is far more complicated.",
+     "materials": [
+      {
+       "item": "a die",
+       "qty": 1,
+       "buy": "at home"
+      },
+      {
+       "item": "dried beans or chana, as counters",
+       "qty": 60,
+       "buy": "any grocery shop"
+      },
+      {
+       "item": "two paper plates or bowls, one for 'damage' and one for 'mended'",
+       "qty": 2,
+       "buy": "at home"
+      },
+      {
+       "item": "a pencil and the notebook",
+       "qty": 1,
+       "buy": "at home"
+      }
+     ],
+     "safety": "Keep beans away from children under 5, who may put them in the mouth.",
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 25,
+       "what": "Play three sets of 20 rounds with the die and beans. Write the damage pile after each set."
+      }
+     ],
+     "record": "Write the leftover damage after each set of 20 rounds in a small table. Use three rows: repair up to 5, repair up to 4, repair up to 3. Draw the three piles.",
+     "setup": [
+      {
+       "art": "A plate marked damage, a heap of beans and a die on a table.",
+       "caption": "1. Put the beans in a heap, the die beside it and an empty plate marked 'damage'."
+      },
+      {
+       "art": "A hand moving beans from the damage plate to a bowl marked mended.",
+       "caption": "2. Roll the die. Put that many beans on the damage plate. Then take beans off, up to the repair limit."
+      },
+      {
+       "art": "A pile of beans on the damage plate beside a notebook with a tally.",
+       "caption": "3. After 20 rounds, count what is left on the damage plate."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a1s1",
+       "mins": 5,
+       "do": "Set the repair limit at 5. Each round, roll the die and put that many beans on the damage plate. Then take away up to 5 beans and put them in the mended bowl. At the end of each round, tip the mended beans back into the heap so you never run out. Play 20 rounds.",
+       "say": "Each round the body gets hurt a little and repairs most of it. A 6 leaves one bean behind. What do you think the pile will look like after 20 rounds?",
+       "kid": "Roll. Add beans. Take away up to 5. Play 20 rounds.",
+       "adult": false,
+       "parent": "This is a model. A real cell has thousands of kinds of damage and repair. Write the guess first."
+      },
+      {
+       "id": "a1s2",
+       "mins": 8,
+       "do": "Empty the plates. Set the repair limit at 4 and play 20 rounds again. Count the leftover beans.",
+       "say": "Repair is a little weaker now. What do you think the pile will be this time, and why?",
+       "kid": "Repair up to 4 now. Play 20 rounds. Count what is left.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "The limit went from 5 to 4. Was the pile a little bigger or much bigger?",
+         "good": [
+          "Much bigger, because misses add up every round.",
+          "A little bigger would not show so many leftover beans."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "a1s3",
+       "mins": 7,
+       "do": "Set the repair limit at 3 and play 20 rounds again. Count the leftover beans. Compare all three piles.",
+       "say": "Repair dropped by only one bean each time. What happened to the pile?",
+       "kid": "Repair up to 3 now. Play 20 rounds. Compare three piles.",
+       "adult": false,
+       "parent": "On average the leftover pile is close to 0 or 1 bean with a limit of 5. It is about 2 with a limit of 4, and about 12 with a limit of 3. One run can differ, so try a second set."
+      },
+      {
+       "id": "a1s4",
+       "mins": 5,
+       "do": "Talk about what the model shows and what it leaves out. Real bodies also mend in other ways, and cells can be replaced.",
+       "say": "What does the model show about how ageing builds up slowly? What does the model leave out?",
+       "kid": "Say what the beans show. Say what they leave out.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "What does the model leave out?",
+         "good": [
+          "Cells are replaced, so damage is not all kept.",
+          "Real repair does not use a single limit.",
+          "Different parts of a body have different speeds."
+         ]
+        }
+       ],
+       "think": "If repair slows only a little each year, what could you see after many years?"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "title": "Reading rain from rings: a model log you draw",
+     "mins": 25,
+     "days": 1,
+     "context": "You draw the rings a tree would grow for a made-up record of 12 years of rain. You find out why wide rings follow good rain and thin rings follow poor rain. Then you read someone else's drawing backwards, as scientists read a tree's age.",
+     "materials": [
+      {
+       "item": "a plain paper circle about 20 centimetres across, cut from a sheet or a paper plate",
+       "qty": 2,
+       "buy": "at home"
+      },
+      {
+       "item": "a ruler",
+       "qty": 1,
+       "buy": "at home"
+      },
+      {
+       "item": "coloured pencils",
+       "qty": 3,
+       "buy": "at home"
+      },
+      {
+       "item": "a pencil",
+       "qty": 1,
+       "buy": "at home"
+      }
+     ],
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 25,
+       "what": "Draw the rings from the rain record, swap with another person and read the rain back from their drawing."
+      }
+     ],
+     "record": "Keep your drawing and the table. Write which years were the driest and which were the wettest in the record you read back.",
+     "setup": [
+      {
+       "art": "A paper circle with a dot in its centre and a ruler beside it.",
+       "caption": "1. Mark a dot in the middle of the circle. This is the first year of the tree's life."
+      },
+      {
+       "art": "A paper circle with rings drawn outward in thick and thin gaps.",
+       "caption": "2. Draw a ring around the dot for each year. Make the gap about 1 centimetre for a good year, 5 millimetres for an average year and 2 millimetres for a poor year."
+      },
+      {
+       "art": "Two people looking at each other's circles of rings with a table of years.",
+       "caption": "3. Swap drawings with someone else and read their rain record backwards from the rings."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a2s1",
+       "mins": 5,
+       "do": "Read the 12-year record aloud. Years 1 to 4 are good, year 5 is poor and years 6 to 8 are average. Years 9 and 10 are good, year 11 is poor and year 12 is good. Say which years make wide rings.",
+       "say": "In this made-up record, which years do you think will have the widest rings, and which the thinnest?",
+       "kid": "Read the rain record. Guess which years make wide rings.",
+       "adult": false,
+       "parent": "The record is imagined. Real trees also record cold, fire and other things in their rings."
+      },
+      {
+       "id": "a2s2",
+       "mins": 10,
+       "do": "Draw the rings from the middle outward, one for each year. Use about 1 centimetre for a good year, 5 millimetres for an average year and 2 millimetres for a poor year.",
+       "say": "Start from the dot. Draw one ring for each year, wide or thin.",
+       "kid": "Draw 12 rings from the dot out. Wide for good rain, thin for poor.",
+       "adult": false,
+       "parent": "A pencil and ruler work better than a pen. Colour the thin rings darker if you like."
+      },
+      {
+       "id": "a2s3",
+       "mins": 10,
+       "do": "Swap circles with a partner, or hide your record and read your own drawing a day later. Count the rings and say which years were driest and which were wettest.",
+       "say": "Look at the circle. Count the rings from the middle. Which years look driest?",
+       "kid": "Count the rings. Find the driest years and the wettest.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "How could you tell the driest years from the rings?",
+         "good": [
+          "They are the thinnest rings.",
+          "They are the rings with the least space between their two lines."
+         ]
+        },
+        {
+         "q": "What can the rings not tell you?",
+         "good": [
+          "They do not tell how much rain, only that it was more or less.",
+          "They do not tell what else changed, such as cold or damage."
+         ]
+        }
+       ],
+       "think": "A tree keeps every year. What do you keep from each year of your own life?"
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "title": "A home walk for everyone: spotting what helps and what trips",
+     "mins": 25,
+     "days": 1,
+     "context": "This is a safety walk through one room with a grown-up. You look for what helps anyone, young or old, to move easily, as in the card on care, and you draw one change you would make. You see how good design helps many ages at once.",
+     "materials": [
+      {
+       "item": "a grown-up to walk with you",
+       "qty": 1,
+       "buy": "at home"
+      },
+      {
+       "item": "paper and a pencil",
+       "qty": 1,
+       "buy": "at home"
+      },
+      {
+       "item": "a ruler or tape measure",
+       "qty": 1,
+       "buy": "at home"
+      },
+      {
+       "item": "a torch, for dim corners",
+       "qty": 1,
+       "buy": "at home"
+      }
+     ],
+     "safety": "Do not lift or move heavy furniture. Ask the grown-up to move anything big or to test a loose rug.",
+     "schedule": [
+      {
+       "day": 1,
+       "mins": 25,
+       "what": "Walk through one room with a grown-up, mark what helps and what could trip someone, and draw one change."
+      }
+     ],
+     "record": "Draw the room from above. Mark helpful things with a tick and tripping things with a cross. Write one change you would make.",
+     "setup": [
+      {
+       "art": "A paper with a simple room plan: a door, a rug and a stool.",
+       "caption": "1. Choose one room, such as the bathroom path or the hall. Draw it from above on paper."
+      },
+      {
+       "art": "A child with a pencil and a grown-up walking along a hall with a torch.",
+       "caption": "2. Walk through it with a grown-up. Mark ticks and crosses."
+      },
+      {
+       "art": "A drawing of a hall with a small lamp and a bench added.",
+       "caption": "3. Draw one change that would help everyone, such as a light or a clear path."
+      }
+     ],
+     "flow": [
+      {
+       "id": "a3s1",
+       "mins": 7,
+       "do": "Draw the room from above. Show doors, steps, rugs, furniture and lights. Ask a grown-up which parts of the room they walk through each day.",
+       "say": "Which parts of this room do people walk through most? Do you know where a light is on at night?",
+       "kid": "Draw the room from above. Show doors, steps and lights.",
+       "adult": false,
+       "parent": "Do this with a grown-up in the room. Do not ask the grown-up about their own health. Treat it as a design problem for anyone."
+      },
+      {
+       "id": "a3s2",
+       "mins": 10,
+       "do": "Walk through the room slowly. Look for clear floors, lights, handles and seats. Look for loose rugs, cables, wet patches and steps. Tick the helpful things. Cross the tripping things.",
+       "say": "What helps a person walk through this room? What could make someone trip, whatever their age?",
+       "kid": "Walk slowly. Tick what helps. Cross what could trip someone.",
+       "adult": true,
+       "parent": "Adults move or fix anything the child finds. The child does not lift furniture or touch a loose rug that is hard to move."
+      },
+      {
+       "id": "a3s3",
+       "mins": 8,
+       "do": "Choose one change and draw it. Say who it would help. Show the plan to the grown-up and ask if it can be done.",
+       "say": "Which one change would help the most people? Who else, besides an older person, would it help?",
+       "kid": "Pick one change. Draw it. Say who it helps.",
+       "adult": false,
+       "ask": [
+        {
+         "q": "Who else would a clear floor and a light help?",
+         "good": [
+          "A child carrying something.",
+          "Anyone walking at night.",
+          "A person with a bag or a sprained ankle."
+         ]
+        }
+       ],
+       "think": "How can a home work for people of every age at once?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths",
+   "value": [
+    {
+     "problem": "About 60 billion of your 30 trillion cells, which is 6,000 crore, die and are replaced in one day. How many days would it take to replace all 30 trillion cells at that rate? Why is the real answer different?",
+     "answer": "500 days. In real bodies some cells are replaced in days and some are kept for life, so the answer is different for each part of the body.",
+     "explain": "30 trillion is 30,000 billion. 30,000 ÷ 60 = 500. The gut lining is renewed in a few days, and most nerve cells in the brain are never replaced, so one number cannot describe the whole body.",
+     "math_unit": "math.number-sense.place-value.L5",
+     "context": "This problem uses the number of cells and the daily planned cell death from the cards. You see how big a body's renewal is, and you practise crore and lakh crore too.",
+     "why_maths": "Dividing a total by a daily rate says how long a job would take. Comparing it with what really happens shows why a simple average can mislead."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "What ageing is and what happens inside cells (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks that you know what ageing is, what cells, DNA and proteins are, and how damage, repair and renewal fit together.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Two women are both seventy. One climbs a hill every morning, and the other finds stairs hard. What does this show?",
+       "opts": [
+        "The first woman is not really seventy",
+        "Ageing is an illness that only some people catch",
+        "Years lived do not tell how well a body works",
+        "The second woman has no cells that repair"
+       ],
+       "a": 2,
+       "why": "The years are the same and the bodies are not. Years lived are one clue, and how well a body mends and works is another.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "Ageing is the body ____ itself more slowly as the years pass.",
+       "a": [
+        "mending",
+        "repairing",
+        "mends",
+        "repairs"
+       ],
+       "why": "Ageing is a slow change in how quickly and how fully a body mends itself.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "Ageing is an illness that only some people catch.",
+       "a": false,
+       "why": "False. Every body that lives long enough goes through ageing, and a person stays fully themselves all the way.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each one into harms the cell or mends the cell.",
+       "cats": [
+        "Harms the cell",
+        "Mends the cell"
+       ],
+       "items": [
+        [
+         "sunlight reaching skin cells",
+         "Harms the cell"
+        ],
+        [
+         "chemicals from food",
+         "Harms the cell"
+        ],
+        [
+         "a repair protein finding a broken spot on DNA",
+         "Mends the cell"
+        ],
+        [
+         "a lysosome cutting up a worn part",
+         "Mends the cell"
+        ],
+        [
+         "the cell's own work wearing out her parts",
+         "Harms the cell"
+        ]
+       ],
+       "a": "as given",
+       "why": "Sunlight, food chemicals and the cell's own work all cause damage. Repair proteins and recycling mend or clear it.",
+       "outcome": 2
+      },
+      {
+       "t": "match",
+       "p": "Match each word to its meaning.",
+       "pairs": [
+        [
+         "DNA",
+         "the long molecule that holds a cell's instructions"
+        ],
+        [
+         "gene",
+         "one recipe in those instructions"
+        ],
+        [
+         "protein",
+         "a tiny worker or building part in the cell"
+        ],
+        [
+         "cell",
+         "the smallest living part of a body"
+        ]
+       ],
+       "a": "as given",
+       "why": "The cell reads a gene to make a protein, and the proteins do the cell's work.",
+       "outcome": 2
+      },
+      {
+       "t": "order",
+       "p": "Put these in order from biggest to smallest.",
+       "a": [
+        "A person's body",
+        "A cell",
+        "The DNA thread inside a cell",
+        "One gene"
+       ],
+       "why": "A body is built of cells, each cell holds DNA, and a gene is one stretch of the DNA.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "The DNA in one cell is damaged thousands of times a day. Why does the cell usually keep working?",
+       "opts": [
+        "Repair proteins find and mend almost every damaged spot within hours",
+        "The damage is too small ever to matter",
+        "Damaged cells are never used",
+        "DNA grows back each night"
+       ],
+       "a": 0,
+       "why": "Almost every hit is mended. A very small share is missed, and over many years the misses add up.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "In two sentences, explain why ageing is a slow shift and not a sudden event. Use the words damage and repair.",
+       "lines": 3,
+       "a": "Damage and repair both go on every day. Repair mends almost all damage, and a few missed hits slowly add up over many years, so the balance shifts a little at a time.",
+       "why": "Ageing is a slow shift in the balance between damage and repair. Nothing sudden happens.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which parts of a body are renewed slowest, or hardly at all?",
+       "opts": [
+        "The lining of the gut",
+        "The skin",
+        "Red blood cells",
+        "Most nerve cells in the brain"
+       ],
+       "a": 3,
+       "why": "The gut lining is renewed in days, skin in about a month and red blood cells in about four months. Most nerve cells stay for life.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "A cell who dies on purpose in a tidy way is always a sign of illness.",
+       "a": false,
+       "why": "False. Planned cell death shapes a body and clears out badly damaged cells. It is called apoptosis.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "Strips of cells die on purpose to free the five fingers of a growing hand. How many strips die?",
+       "a": "4",
+       "why": "Four gaps lie between five fingers. Planned cell death in those four strips frees each finger.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw one cell with her DNA thread. Show a damaged spot and a repair protein mending it. Label three parts.",
+       "a": "A round cell with a coiled DNA thread. One spot on the thread is cracked, and a small repair protein sits on the crack. Labels: cell, DNA, repair protein.",
+       "why": "Damage and repair happen inside every cell, all day long.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "Two ways to decide how old a body is.",
+       "views": [
+        {
+         "who": "Doctors who care for older people, called geriatricians",
+         "says": "They look at what a person can do, such as walking and managing their own day, more than at the birthday count."
+        },
+        {
+         "who": "Biologists who study ageing in laboratories",
+         "says": "They count the loss of working power, or the rise in the chance of dying, as years pass."
+        }
+       ],
+       "ask": "Which would you use to say that a body is 'old'? When could the two disagree?",
+       "a": "Answers vary. A strong answer notes that a fit person of eighty may be 'younger' in working than an unwell person of sixty, so the two views can disagree.",
+       "why": "Scientists have no single final definition of ageing. Each view measures something real.",
+       "outcome": 0
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Sunlight, chemicals from food, the cell's own work, repair proteins.",
+       "a": "Repair proteins, because they mend damage while the others cause it.",
+       "why": "Sunlight, food chemicals and the cell's own work all damage a cell. Repair proteins mend her.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "A mayfly adult lives about a day. A bristlecone pine has lived over 4,800 years. What does this show?",
+       "opts": [
+        "Ageing runs at the same speed in every being",
+        "Ageing runs at very different speeds in different kinds of being",
+        "Only plants age",
+        "Mayflies do not age"
+       ],
+       "a": 1,
+       "why": "Lives can be hours or thousands of years. So the number of years alone does not say how old a being is.",
+       "outcome": 1
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Why bodies age and how old long-lived beings are (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet asks you to follow the reasoning about natural selection, to read clues to age, and to weigh up some tests.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A harmful change shows itself only after age 90 in people. Why can it pass on easily?",
+       "opts": [
+        "Nobody lives to 90",
+        "Carriers have usually had children long before, so selection rarely tests it",
+        "Old people cannot carry genes",
+        "It always skips a generation"
+       ],
+       "a": 1,
+       "why": "Selection tests a feature by who lives and has young. Harm that arrives after the children are born is hardly tested.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "In one paddy field, green beetles are harder for birds to see than brown beetles. After many generations, what is likely?",
+       "opts": [
+        "Brown beetles turn green one by one",
+        "Each beetle picks her colour",
+        "Nothing changes",
+        "Green beetles become more common"
+       ],
+       "a": 3,
+       "why": "Beetles who are seen less often live to leave more young. Over many generations their colour becomes common. This is natural selection.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "A harmful change that shows at age one is removed from a kind faster than one that shows at age three.",
+       "a": true,
+       "why": "True. Many more animals reach age one than age three, so the early harm is tested far more often.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "Natural selection tests a feature by whether its owners live and have ____.",
+       "a": [
+        "young",
+        "offspring",
+        "babies",
+        "children"
+       ],
+       "why": "A feature that helps a being leave more young becomes common. One that harms the young is removed.",
+       "outcome": 3
+      },
+      {
+       "t": "sort",
+       "p": "Sort each harm into removed quickly or can stay in a kind.",
+       "cats": [
+        "Removed quickly",
+        "Can stay in a kind"
+       ],
+       "items": [
+        [
+         "a harm that stops a young animal growing",
+         "Removed quickly"
+        ],
+        [
+         "a harm that shows at age one in wild mice",
+         "Removed quickly"
+        ],
+        [
+         "a harm that shows only after age 80 in people",
+         "Can stay in a kind"
+        ],
+        [
+         "a harm that shows only late in life",
+         "Can stay in a kind"
+        ],
+        [
+         "a harm that kills a hatchling",
+         "Removed quickly"
+        ]
+       ],
+       "a": "as given",
+       "why": "Harm that comes early is tested by almost every member of a kind. Harm that comes late is tested weakly.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put these steps in the order of the reasoning.",
+       "a": [
+        "Most wild mice die young",
+        "Harm that shows late is rarely tested",
+        "Late harm can pass from parents to young",
+        "Ageing is what remains where selection hardly reaches"
+       ],
+       "why": "Each step follows from the one before. Ageing needs no plan.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each being to the clue that helps date her or him.",
+       "pairs": [
+        [
+         "a bowhead whale",
+         "a slow change in the eye lens"
+        ],
+        [
+         "Jonathan, a tortoise on Saint Helena",
+         "a photograph from the 1880s showing him full-sized"
+        ],
+        [
+         "Wisdom, an albatross",
+         "a ring put on her leg in 1956"
+        ],
+        [
+         "the sacred fig in Sri Lanka",
+         "old chronicles that give a planting date"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each clue is a different kind of record or measure. Some are records made at the time, and some are estimates.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Adwaita's age of 250 years has never been verified. What would verify it?",
+       "opts": [
+        "A record made then, such as a hatching date or tag",
+        "Many visitors repeating the story",
+        "Calling him very old",
+        "The size of his shell"
+       ],
+       "a": 0,
+       "why": "An age is verified only when a record made at the time shows it. Without one, it is an estimate.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A scientist writes, 'The whale is 211 years old, give or take some decades.' What does 'give or take' show?",
+       "opts": [
+        "The scientist is guessing wildly",
+        "The whale is exactly 211",
+        "Every estimate has a margin of error",
+        "Whales cannot be dated"
+       ],
+       "a": 2,
+       "why": "A margin of error says how far off an estimate may be. A careful estimate states it.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A mouse lives about 3 years. A naked mole-rat can live over 30. How many times longer is her life?",
+       "a": "10",
+       "why": "30 ÷ 3 = 10. A naked mole-rat can live about ten times as long as a mouse of the same size.",
+       "outcome": 1
+      },
+      {
+       "t": "write",
+       "p": "Steven Austad compared island opossums, with no hunters, to mainland opossums. What did he predict, and why is it not proof?",
+       "lines": 3,
+       "a": "He tested the prediction that opossums living safely should age more slowly. The island opossums lived longer. But it was one island and one kind of animal, and the island also differed in other ways, so more tests are needed.",
+       "why": "A test can support an idea without proving it. Scientists look for tests in other places.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw a nerve cell as a long thread, with worn parts going to a lysosome. Label the lysosome.",
+       "a": "A long thin cell shaped like a thread. Small worn parts travel along it to a round sac labelled lysosome, where they are cut up for reuse.",
+       "why": "Recycling in a cell breaks down worn parts. Nerve cells depend on it most, because they are not replaced.",
+       "outcome": 2
+      },
+      {
+       "t": "perspective",
+       "p": "Does spending energy on having young cost a body her repair?",
+       "views": [
+        {
+         "who": "Tom Kirkwood, in 1977",
+         "says": "A body has limited energy. Spend it first on surviving to have young, and only second on mending for a long life."
+        },
+        {
+         "who": "Researchers who study social insects",
+         "says": "Queens of ants, bees and termites breed heavily and still outlive their workers many times over."
+        }
+       ],
+       "ask": "Which view fits queen honey bees better? What would you want to test next?",
+       "a": "Answers vary. A strong answer notes that queens breed heavily and live long, so the trade-off idea cannot be the whole story.",
+       "why": "The trade-off idea is debated. Fruit flies fit it, and honey bees do not.",
+       "outcome": 3
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: a tadpole's tail going, fingers freed in a paddle, a skin cell peeling, a cell that stops dividing.",
+       "a": "The cell that stops dividing and stays alive, because she does not die. The other three are planned cell death.",
+       "why": "Planned cell death removes cells on purpose. A stopped cell stays alive and keeps sending messages.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "A cell who has stopped dividing for good is always dead.",
+       "a": false,
+       "why": "False. A senescent cell stays alive and sends out chemical messages. She just cannot divide.",
+       "outcome": 2
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Gains, elders, fairness and care (challenge)",
+     "tier": "challenge",
+     "mins": 35,
+     "context": "This sheet asks you to judge evidence about older age, to spot ageism, and to think about how to care well.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A fisherwoman at Kovalam has read the sky and sea for fifty years. A newcomer cannot. What does this show?",
+       "opts": [
+        "Speed always rises with age",
+        "Knowledge cannot grow after forty",
+        "Older people cannot learn",
+        "Knowledge can keep growing while speed at brand-new tasks slows"
+       ],
+       "a": 3,
+       "why": "Studies find that some things slow and some keep growing. These are averages, and each person differs.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each by whether it tends to slow with age or tends to stay or rise.",
+       "cats": [
+        "Tends to slow",
+        "Tends to stay or rise"
+       ],
+       "items": [
+        [
+         "speed at solving brand-new puzzles",
+         "Tends to slow"
+        ],
+        [
+         "how many words a person knows",
+         "Tends to stay or rise"
+        ],
+        [
+         "general knowledge",
+         "Tends to stay or rise"
+        ],
+        [
+         "how quickly a scrape heals",
+         "Tends to slow"
+        ],
+        [
+         "giving time to what matters most",
+         "Tends to stay or rise"
+        ]
+       ],
+       "a": "as given",
+       "why": "These are averages. Many people learn new skills late in life.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "In 2004 most islanders on Simeulue ran uphill when the sea drew back, because elders kept telling the 1907 story.",
+       "a": true,
+       "why": "True. The story was passed down, and very few people died.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "In the 1993 drought at Tarangire, families led by older matriarchs lost fewer calves. What is the best reading?",
+       "opts": [
+        "Older leaders may hold knowledge that helps the whole herd",
+        "Older elephants run faster",
+        "Calves prefer older leaders",
+        "Droughts hurt only younger leaders"
+       ],
+       "a": 0,
+       "why": "Researchers suggest that an older matriarch knows more about who is who and where to go. This is a link, and not yet a proof.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Which sentence is ageist?",
+       "opts": [
+        "'Would you like to learn it? We can go slowly.'",
+        "'What was it like when you were a child?'",
+        "'Don't ask him, he is too old to follow.'",
+        "'Aunty, what do you think we should do?'"
+       ],
+       "a": 2,
+       "why": "Ageism judges what a person can do by age alone. The other three ask and invite.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "One study found that people who thought well of ageing lived 7.5 years longer. This proves that kind thoughts lengthen life.",
+       "a": false,
+       "why": "False. Healthier people may simply think more kindly about ageing. The study shows a link and does not prove a cause.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Rewrite these two ageist remarks more kindly: 'She is too old to learn that.' and 'Don't ask him, he won't follow.'",
+       "lines": 3,
+       "a": "'Would you like to learn it? We can go at your pace.' and 'Would he like to join in? Let us ask him.'",
+       "why": "Kind talk asks and gives time, and does not decide from age alone.",
+       "outcome": 6
+      },
+      {
+       "t": "order",
+       "p": "A neighbour of any age falls in your lane. Put these in the best order.",
+       "a": [
+        "Stay calm and do not try to lift them",
+        "Call a grown-up at once",
+        "If it is an emergency, call 112"
+       ],
+       "why": "The card says to call a grown-up at once, not to lift the person, and to call 112 in an emergency.",
+       "outcome": 7
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out: a clear floor, a night light, a bathroom seat, doing for them what they can do themselves.",
+       "a": "Doing things for them that they can still do, because it takes away their choice. The others make a home safer.",
+       "why": "Good care helps with what a person cannot do and leaves them in charge of what they can do.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "What does good care for an older person mean?",
+       "views": [
+        {
+         "who": "Confucius, in the Analects, about 500 BCE",
+         "says": "Giving parents food is not enough, because we feed dogs and horses too. Care means kindness and respect together."
+        },
+        {
+         "who": "People who live in care homes and those who support them",
+         "says": "Some elders choose a care home for skilled help and company. Others feel cut off. The best care follows what each person wants."
+        }
+       ],
+       "ask": "What is the first thing a family should ask an elder? Whose voice should come first?",
+       "a": "Answers vary. A strong answer says to ask the elder, because the best care follows what each person wants.",
+       "why": "Both views are real. Neither replaces asking the person.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "The date 288 BCE for the Sri Maha Bodhi comes from old chronicles, untested by science. How should we say it?",
+       "opts": [
+        "As a tested fact",
+        "As what the old chronicles record, not yet tested by science",
+        "As a lie",
+        "As proved by her rings"
+       ],
+       "a": 1,
+       "why": "A date from old records is worth stating with its source. It stays unverified until a test supports it.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "A whale has a thousand times more cells than a person, yet her cells go wrong no more often. What clue comes from elephants?",
+       "opts": [
+        "About twenty copies of a gene that tells damaged cells to die",
+        "They have no DNA",
+        "They live only a year",
+        "They eat no food"
+       ],
+       "a": 0,
+       "why": "The gene is called TP53. People have two copies and African elephants about twenty. The full answer is not known.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "A person has two copies of the TP53 gene. An African elephant has about twenty. How many times more?",
+       "a": "10",
+       "why": "20 ÷ 2 = 10. More copies may let elephants remove damaged cells more strongly.",
+       "outcome": 2
+      },
+      {
+       "t": "draw",
+       "p": "Draw a plan of a street corner made safe and welcoming for every older person. Mark five things that help.",
+       "a": "A street corner with a level path, a bench in the shade, a handrail, a light and a ramp, each labelled and ticked.",
+       "why": "Good design supports people of every age to stay independent.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Pills and creams are sold as anti-ageing. Why would a scientist not advise a family to buy them?",
+       "lines": 3,
+       "a": "The studies were on animals or adults, and the results were mixed. Two monkey studies disagreed. Most such products have no good evidence.",
+       "why": "Scientists wait for careful evidence. Children are growing and need full meals.",
+       "outcome": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "The same scrape is on a child's elbow and an elder's elbow. What do biologists say is different?",
+     "opts": [
+      "The older scrape is a different kind",
+      "How quickly and how fully the body mends it",
+      "The older elbow has no cells",
+      "Only older skin gets scraped"
+     ],
+     "a": 1,
+     "why": "Ageing is the body mending itself more slowly, so the same scrape takes longer to heal. Nothing else about the scrape has to change.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A mouse is 2 years old and a giant tortoise is 40. Which is nearer the end of her life?",
+     "opts": [
+      "The tortoise, because 40 is more than 2",
+      "Both the same, since both are adults",
+      "Neither, because only people age",
+      "The mouse, because two years is already old for a mouse"
+     ],
+     "a": 3,
+     "why": "A kind's lifespan sets what counts as old. A mouse is old at about two years, and a giant tortoise can pass 150.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Sunlight on a cloudy day damages the DNA in a skin cell. What most likely happens next?",
+     "opts": [
+      "Repair proteins find the damaged spot and mend it within hours",
+      "The cell at once turns into a senescent cell",
+      "The whole body ages by a year",
+      "A new body is made"
+     ],
+     "a": 0,
+     "why": "Repair proteins move along DNA, find each damaged spot and mend it. Almost every hit is mended within hours.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a cell who stops dividing for good be useful to a body?",
+     "opts": [
+      "She mends the cells near her",
+      "She makes the body grow faster",
+      "She cannot copy her damage into new cells",
+      "She turns back into a healthy young cell"
+     ],
+     "a": 2,
+     "why": "A stopped cell cannot pass on mistakes. But many such cells left behind can upset the cells around them later.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does recycling matter most to nerve cells?",
+     "opts": [
+      "They divide more often than any other cell",
+      "They are rarely replaced, so what piles up inside stays for life",
+      "They contain no proteins",
+      "They live for only a few days"
+     ],
+     "a": 1,
+     "why": "Most nerve cells in the brain stay for life, so worn parts cannot be shared out by dividing. Recycling is how they stay tidy.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Most small fish in a river are eaten in their first year. Why is harm that shows at age eight rarely removed?",
+     "opts": [
+      "Almost no fish live to eight, so natural selection hardly tests it",
+      "Old fish always have many young",
+      "Harm at eight is always mended",
+      "Hunters prefer old fish"
+     ],
+     "a": 0,
+     "why": "Natural selection tests a feature by whether its owners live and have young. Where almost none reach eight, harm that shows then is hardly tested.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Kind X lives among many hunters. Kind Y lives on a safe island. By the trade-off idea, which gains most from careful repair?",
+     "opts": [
+      "Kind X, because hunters make repair pay off",
+      "Both the same",
+      "Neither, because repair costs nothing",
+      "Kind Y, because careful repair is more likely to be used"
+     ],
+     "a": 3,
+     "why": "Repair is wasted on a body that a hunter may soon take. It pays where a long life is likely. This idea is debated and has exceptions.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A giant tortoise came to a harbour in 1900, already fully grown. What is the best thing to say about her age in 2026?",
+     "opts": [
+      "Exactly 126 years",
+      "Less than 126 years",
+      "More than 126 years, because she was already grown in 1900",
+      "Nobody can say anything"
+     ],
+     "a": 2,
+     "why": "She had lived at least her growing years before 1900, and 126 years have passed since. So she is more than 126. A fuller figure needs a record.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The elephant family led by an older matriarch tells friends from strangers better. What does this suggest?",
+     "opts": [
+      "A long life can gather knowledge that a whole group uses",
+      "Older elephants hear better",
+      "Younger elephants cannot hear",
+      "Strangers never call"
+     ],
+     "a": 0,
+     "why": "Researchers found that families with older matriarchs bunched together only for real strangers. Knowledge built over years helps the group.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A teacher tells an older volunteer, 'You are too old to help paint,' without asking her. What makes this ageism?",
+     "opts": [
+      "It is polite, so it is fair",
+      "She asked to be told",
+      "The teacher tested her painting",
+      "It judges what she can do by her age alone"
+     ],
+     "a": 3,
+     "why": "Ageism treats a person as less able only because of age. Asking her what she would like to do is the fair way.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "An older man in your lane cooks his own tea but walks slowly with a stick. Which help respects him?",
+     "opts": [
+      "Do everything for him before he asks",
+      "Ask what help he would like, and let him do the rest",
+      "Take his stick so he walks faster",
+      "Tell him to stay seated all day"
+     ],
+     "a": 1,
+     "why": "Good care helps with what a person cannot do and leaves them in charge of what they can do.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A teacher says, 'Ageing is not an illness.' Which fact supports her best?",
+     "opts": [
+      "Only people who are ill age",
+      "Ageing can be cured by a pill",
+      "Every body that lives long enough goes through it",
+      "Ageing happens only to people"
+     ],
+     "a": 2,
+     "why": "Every body that lives long enough ages, and a person stays fully themselves all the way. Ageing is a slow change in mending, not a disease.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

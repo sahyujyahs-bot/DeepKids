@@ -1,0 +1,30 @@
+{
+ "unit": "sci.frontiers.synthetic-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Read the news with a grown-up, who chooses where to look. Do not search the web alone. If a story is frightening, put it aside and choose another."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Sit with your child when reading the news."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.backup",
+   "value": "If you cannot find a real story on a day, use a sample headline again with new questions. Or ask a grown-up to find a story about a medicine made in tanks, a new crop or food made in a laboratory. The story need not mention DNA."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.record",
+   "value": "A table with a row for each headline. Write the date, the headline, what they made, what they started from, the kind, and your plainer headline. On day 5, add one short paragraph on the headline that promised the most."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "1. With a grown-up, find one real news story about genes, DNA, yeast or bacteria. A medicine made in tanks or food made in a laboratory will also do. 2. Copy its headline into a new row. 3. Write what they made and what they started from. 4. Colour the kind."
+  }
+ ]
+}
