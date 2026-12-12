@@ -3,27 +3,16 @@
  "ops": [
   {
    "op": "set",
-   "path": "videos.0",
+   "path": "videos.2",
    "value": {
-    "title": "Atoms | Learn about protons, neutrons, and electrons",
-    "channel": "Learn Bright",
-    "youtube": "oPXXiH4M2_4",
-    "mins": 4,
-    "why": "To see what an atom is made of: protons, neutrons and electrons.",
-    "check": "Found by search: \"Atoms | Learn about protons, neutrons, and electrons\" by Learn Bright, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read."
-   }
-  },
-  {
-   "op": "set",
-   "path": "videos.1",
-   "value": {
-    "title": "Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)",
-    "channel": "Anna Frebel",
-    "youtube": "f4db4R9Lvnk",
-    "mins": 6,
-    "why": "To see how starlight shows which atoms a distant star is made of.",
-    "check": "Found by search: \"Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)\" by Anna Frebel, 6 minutes, 14 seconds. Judged by title, channel and length; the description was not read."
+    "title": "GMRT : World's largest Radio telescope in NCRA Pune.",
+    "channel": "Praveen purohit",
+    "mins": 5,
+    "youtube": "NS13wzbnPDQ",
+    "why": "To see the Giant Metrewave Radio Telescope near Pune, which listens to radio waves from far-off stars and gas."
    }
   }
- ]
+ ],
+ "dropped": [],
+ "leftover": []
 }

@@ -1,17 +1,4 @@
-{
- "unit": "sci.animal-behaviour.born-knowing.L5",
- "ops": [
-  {
-   "op": "set",
-   "path": "videos.1",
-   "value": {
-    "title": "Prenatal Development: What Babies Learn in the Womb",
-    "channel": "Sprouts",
-    "youtube": "UA-Tk9qlG9A",
-    "mins": 9,
-    "why": "To see how a baby's senses start to work before birth.",
-    "check": "Found by search: \"Prenatal Development: What Babies Learn in the Womb\" by Sprouts, 8 minutes, 32 seconds. Judged by title, channel and length; the description was not read."
-   }
-  }
- ]
-}
+{"unit": "sci.animal-behaviour.born-knowing.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "We met the world's first domesticated foxes", "channel": "Verge Science", "mins": 10, "youtube": "4dwjS_eI-lQ", "why": "To meet the foxes bred only for calm behaviour near people, and see what choosing parents can change in a few generations."}},
+{"op": "set", "path": "videos.2", "value": {"title": "How pigeons took over the world", "channel": "TED-Ed", "mins": 4, "youtube": "z3QPYXNPaaE", "why": "To see how pigeons came to live alongside people in cities, and why they are so calm around us."}}
+], "dropped": [], "leftover": []}

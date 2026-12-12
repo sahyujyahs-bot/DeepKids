@@ -707,7 +707,7 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
 ## Videos
 - **Atoms | Learn about protons, neutrons, and electrons** (Learn Bright, 4 min) id `oPXXiH4M2_4`: To see what an atom is made of: protons, neutrons and electrons. *Check:* Found by search: "Atoms | Learn about protons, neutrons, and electrons" by Learn Bright, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read.
 - **Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)** (Anna Frebel, 6 min) id `f4db4R9Lvnk`: To see how starlight shows which atoms a distant star is made of. *Check:* Found by search: "Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)" by Anna Frebel, 6 minutes, 14 seconds. Judged by title, channel and length; the description was not read.
-- **A video on the Giant Metrewave Radio Telescope** (To find: National Centre for Radio Astrophysics or a science channel, 5 min) id `to find`: To see an Indian telescope near Pune that listens to hydrogen and pulsars. *Check:* Find a short video on the GMRT. Check that it is accurate on hydrogen's 21 centimetre wave, and that a parent previews it.
+- **GMRT : World's largest Radio telescope in NCRA Pune.** (Praveen purohit, 5 min) id `NS13wzbnPDQ`: To see the Giant Metrewave Radio Telescope near Pune, which listens to radio waves from far-off stars and gas. *Check:* 
 
 ## Quiz
 1. (mcq) Two balloons are rubbed the same way on dry hair and hung side by side. They swing apart. What does that show?  

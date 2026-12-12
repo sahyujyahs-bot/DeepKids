@@ -614,8 +614,8 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
 
 ## Videos
 - **How Do Birds Know Where To Go When They Migrate?** (BrainStuff - HowStuffWorks, 3 min) id `4JUYyMHOHb8`: To see the ways migrating birds find their way: the Sun, stars and Earth's magnetism. *Check:* Found by search: "How Do Birds Know Where To Go When They Migrate?" by BrainStuff - HowStuffWorks, 2 minutes, 37 seconds. Judged by title, channel and length; the description was not read.
-- **Olive ridley turtles nesting in India** (to be chosen: an Indian wildlife or conservation channel, 5 min) id `to find`: To see turtle hatchlings crawl to the sea and how volunteers guard the nests. *Check:* Check that volunteers follow the no-touch and no-flash rules in the film.
-- **Making a compass with a fridge magnet** (to be chosen: a short clip that magnetises a needle with a fridge magnet, 3 min) id `to find`: To make a simple compass from a magnet and a needle, and see how Earth's magnetism points north. *Check:* Blanked on 12 Dec 2026: the earlier pick (LeoG, yNrpxAv8SHQ) could not be checked for the kind of magnet and the page text was not readable. A new clip must use a fridge magnet or bar magnet, never a small strong magnet, and show the needle handled by a grown-up.
+- **Over 6 Lakh Eggs Laid By Olive Ridley Turtles On Odisha's Beaches** (India Today Global, 2 min) id `CahOxuKG2N8`: To see the olive ridley turtles that come ashore to nest on Odisha's beaches, and the thousands of eggs they lay. *Check:* 
+- **Making a Magnet Using the Stroke Method** (Next Generation Science, 1 min) id `ok9GkzRiymM`: To see how a steel needle is made magnetic by stroking it with a magnet, the step before a compass. *Check:* 
 
 ## Quiz
 1. (mcq) Which clue still works for a night migrant under thick cloud?  

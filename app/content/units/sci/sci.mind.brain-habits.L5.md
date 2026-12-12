@@ -648,6 +648,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 ## Videos
 - **The benefits of daydreaming** (Elizabeth Cox | TED-Ed, 4 min) id `oiAQlDBJ88U`: To see why the mind wanders, and how daydreams can help with planning and ideas. *Check:* 
 - **Why is it so hard to break a bad habit?** (TED-Ed, 5 min) id `wr6fQ4KpbRM`: To see how a habit starts by itself, and why noticing it comes before changing it. *Check:* 
+- **Your Brain is Plastic** (SciShow, 4 min) id `5KLPxDtMqe8`: To see that the brain's connections change with practice, so a new habit can be built one step at a time. *Check:* 
 
 ## Quiz
 1. (mcq) A grown-up's brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?  

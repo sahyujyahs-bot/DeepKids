@@ -685,7 +685,7 @@ Gowri did not open the packet yet. She stood at the railing and thought about it
 ## Videos
 - **Boyle's Law of Ideal Gases** (The Sci Guys, 5 min) id `eR49g3ubTBg`: To see that squeezing a gas makes it push harder, in a clear experiment. *Check:* 
 - **Charles's Law of Ideal Gases** (The Sci Guys, 5 min) id `NplVuTrr59U`: To see that a gas free to grow expands as it warms. *Check:* 
-- **Weather balloons and the push of the air** (to be chosen, 5 min) id `to find`: To watch a weather balloon expand as it rises and burst at height. *Check:* Pick a video from a weather service and check that its figures for height and size match the lesson.
+- **Weather Balloons and Radiosondes** (CoCoRaHS HQ, 3 min) id `pcLkkoR2LS4`: To see how weather balloons carry instruments up into the air, where the push of the air is much weaker than at the ground. *Check:* 
 
 ## Quiz
 1. (mcq) A tyre is pumped up and sealed. Why does the air push on the whole inside wall?  

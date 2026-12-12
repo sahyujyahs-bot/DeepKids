@@ -2595,13 +2595,11 @@
  "links": [],
  "videos": [
   {
-   "title": "The farm-fox experiment on tameness",
-   "channel": "to be chosen: BBC, NOVA or TED-Ed",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how foxes bred for tameness changed over generations.",
-   "check": "Find a short clip and check the title and the description. Avoid fan edits and any 'alpha' framing."
+   "title": "We met the world's first domesticated foxes",
+   "channel": "Verge Science",
+   "mins": 10,
+   "youtube": "4dwjS_eI-lQ",
+   "why": "To meet the foxes bred only for calm behaviour near people, and see what choosing parents can change in a few generations."
   },
   {
    "title": "Prenatal Development: What Babies Learn in the Womb",
@@ -2612,13 +2610,11 @@
    "check": "Found by search: \"Prenatal Development: What Babies Learn in the Womb\" by Sprouts, 8 minutes, 32 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "City birds and getting used to people",
-   "channel": "to be chosen: BBC or Indian wildlife channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch birds near people and think about calm and distance.",
-   "check": "Check that nobody feeds, chases or touches a wild bird in the film."
+   "title": "How pigeons took over the world",
+   "channel": "TED-Ed",
+   "mins": 4,
+   "youtube": "z3QPYXNPaaE",
+   "why": "To see how pigeons came to live alongside people in cities, and why they are so calm around us."
   }
  ],
  "buy": [

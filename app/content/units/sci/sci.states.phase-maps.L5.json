@@ -2819,13 +2819,11 @@
    "why": "To see a map of water's states with temperature and pressure, as in this unit."
   },
   {
-   "title": "Why water boils at a lower temperature on a mountain",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear why the boiling point falls with height, with numbers for a real mountain.",
-   "check": "Check that the numbers for the boiling points match those in the lesson."
+   "title": "Atmospheric Pressure and Boiling",
+   "channel": "Wayne Breslyn (Dr. B.)",
+   "mins": 3,
+   "youtube": "aiwynTBdln8",
+   "why": "To see that lowering the air pressure lets water boil at a lower temperature, shown in a simple classroom demonstration."
   }
  ],
  "buy": [

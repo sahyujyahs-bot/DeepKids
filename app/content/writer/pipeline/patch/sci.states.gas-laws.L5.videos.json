@@ -3,25 +3,16 @@
  "ops": [
   {
    "op": "set",
-   "path": "videos.0",
+   "path": "videos.2",
    "value": {
-    "title": "Boyle's Law of Ideal Gases",
-    "channel": "The Sci Guys",
-    "mins": 5,
-    "youtube": "eR49g3ubTBg",
-    "why": "To see that squeezing a gas makes it push harder, in a clear experiment."
-   }
-  },
-  {
-   "op": "set",
-   "path": "videos.1",
-   "value": {
-    "title": "Charles's Law of Ideal Gases",
-    "channel": "The Sci Guys",
-    "mins": 5,
-    "youtube": "NplVuTrr59U",
-    "why": "To see that a gas free to grow expands as it warms."
+    "title": "Weather Balloons and Radiosondes",
+    "channel": "CoCoRaHS HQ",
+    "mins": 3,
+    "youtube": "pcLkkoR2LS4",
+    "why": "To see how weather balloons carry instruments up into the air, where the push of the air is much weaker than at the ground."
    }
   }
- ]
+ ],
+ "dropped": [],
+ "leftover": []
 }

@@ -1,29 +1,3 @@
-{
- "unit": "sci.sound.adding-waves.L5",
- "ops": [
-  {
-   "op": "set",
-   "path": "videos.0",
-   "value": {
-    "title": "How Noise-Canceling Headphones Work",
-    "channel": "Insider Tech",
-    "youtube": "zj33WAODsJg",
-    "mins": 4,
-    "why": "To see how headphones make a sound wave that cancels an outside sound.",
-    "check": "Found by search: \"How Noise-Canceling Headphones Work\" by Insider Tech, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read."
-   }
-  },
-  {
-   "op": "set",
-   "path": "videos.2",
-   "value": {
-    "title": "Fourier Series Audio Demo",
-    "channel": "Peter Selinger",
-    "youtube": "3IAMpH4xF9Q",
-    "mins": 4,
-    "why": "To hear simple tones added together into one richer sound, which is the idea that every sound is a sum of pure tones.",
-    "check": "Found by search: \"Fourier Series Audio Demo\" by Peter Selinger, 3 minutes, 45 seconds. Judged by title, channel and length; the description was not read."
-   }
-  }
- ]
-}
+{"unit": "sci.sound.adding-waves.L5", "ops": [
+{"op": "insert", "list": "videos", "after": "end", "item": {"title": "Why Overlapping Sound Waves Create Beats", "channel": "MagiAcademyMedia", "mins": 3, "youtube": "RjX4xm1inZQ", "why": "To hear how two nearly equal tones make a wobbling loudness, because their waves add and cancel in turn."}}
+], "dropped": [], "leftover": []}

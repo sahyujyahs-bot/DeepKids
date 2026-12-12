@@ -646,7 +646,7 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
 ## Videos
 - **Learned Behaviours in Animals** (Next Generation Science, 4 min) id `DMQwgHaQ0vI`: To see that many animal behaviours are learned, not born knowing. *Check:* Found by search: "Learned Behaviours in Animals" by Next Generation Science, 4 minutes, 18 seconds. Judged by title, channel and length; the description was not read.
 - **Tool-Making Crows Are Even Smarter Than We Thought** (Nat Geo Wild, 2 min) id `UZM9GpLXepU`: To see wild crows learning to make and use tools, so that learning is not only what parents teach. *Check:* Found by search: "Tool-Making Crows Are Even Smarter Than We Thought" by Nat Geo Wild, 2 minutes, 25 seconds. Judged by title, channel and length; the description was not read.
-- **Reward-based training with a click** (to be chosen: a veterinary behaviour group or TED-Ed, 5 min) id `to find`: To see how a click marks the right action in shaping. *Check:* Check that the film shows reward-based training only and no harsh methods.
+- **Inside 'Puppy Kindergarten': Science-backed methods for training your dog** (New Scientist, 5 min) id `pCVKrbphVzo`: To see how rewarding each small good step teaches a new behaviour, the same idea as shaping. *Check:* 
 
 ## Quiz
 1. (mcq) Which one of these is learning?  

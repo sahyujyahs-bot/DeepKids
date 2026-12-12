@@ -1,0 +1,22 @@
+{
+ "unit": "sci.frontiers.synthetic-life.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Jain and Advaita Vedanta lines in the card on many views are short paraphrases: a teacher of each tradition should confirm them.",
+    "Leave It Out: check that six small doughs can be made and rolled in forty-five minutes.",
+    "Ten Strips: check that ten strips are enough to show the difference, that cutting takes under ten minutes, and that the halving hunt for the changed letter works.",
+    "Should We Build It: check that the six cards can be decided in twenty minutes without the panel losing interest.",
+    "The Headline Detective project (p1): check that a child can find a real story on each day with a grown-up, or can use the three sample headlines.",
+    "Videos: titles, channels and ids were checked, but no helper watched the three videos in full. A parent should watch 'JCVI-syn3.0 Minimal Cell', 'Insulin From Bacteria To You' (NIH) and the UC Berkeley malaria video before the lesson."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 4 confirmed, 0 corrected, 0 softened, 6 left."
+  }
+ ]
+}

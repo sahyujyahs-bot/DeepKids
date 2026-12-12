@@ -1,0 +1,21 @@
+{
+ "unit": "sci.mind.brains-and-computers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Mango Machine: check that a child can do the sums and bean changes without help after two cards. (The three rounds, 3, 2 and 0 mistakes, and the end weights 1 and 2 were checked by program.)",
+    "One Look: check that parents can draw convincing zibs and near-misses in about five minutes.",
+    "Fool the Rule: check that a child can make a long yellow crescent card that scores 6 or more and a real banana that scores under 6.",
+    "Videos: a grown-up should watch the Nature Video clip, the Science Buddies neural-network clip and the Go tutorial once before use; they could not be watched here.",
+    "Indian women researchers in speech and language technology could not be confirmed here, so none are named; a person could add one after checking."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 5 left."
+  }
+ ]
+}

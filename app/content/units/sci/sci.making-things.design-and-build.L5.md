@@ -625,7 +625,7 @@ Arun looked across the stream, along the bamboo frame, to the far bank that the 
 ## Videos
 - **Think Like an Engineer: Let's Design a Solution!** (SciShow Kids, 6 min) id `M6t26J-Bbkg`: To see the steps an engineer takes, from a need to a tested design. *Check:* 
 - **The Engineering Process: Crash Course Kids #12.2** (Crash Course Kids, 5 min) id `fxJWin195kU`: To see how a design is planned, tested and improved again. *Check:* 
-- **Why tubes are strong** (to find, 5 min) id `to find`: To see why a hollow tube is stiff for its weight, with bamboo or bones as examples. *Check:* Search for a short video on why hollow tubes are strong. A parent should preview it.
+- **What Makes Bridges So Strong?** (SciShow Kids, 4 min) id `oVOnRPefcno`: To see how shapes and structure, not only the material, make a build strong enough to hold weight. *Check:* 
 
 ## Quiz
 1. (mcq) A first paper stand falls at a light nudge. What should the designer do next?  

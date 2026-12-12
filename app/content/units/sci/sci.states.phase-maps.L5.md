@@ -656,7 +656,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
 ## Videos
 - **Boiling Water On Mount Everest!** (BBC Earth Science, 3 min) id `8lyqFkFsH28`: To see why water boils at a lower temperature on a high mountain. *Check:* 
 - **The phase diagram of water** (Taylor Sparks, 4 min) id `u_NEebhEre0`: To see a map of water's states with temperature and pressure, as in this unit. *Check:* 
-- **Why water boils at a lower temperature on a mountain** (to be chosen, 5 min) id `to find`: To hear why the boiling point falls with height, with numbers for a real mountain. *Check:* Check that the numbers for the boiling points match those in the lesson.
+- **Atmospheric Pressure and Boiling** (Wayne Breslyn (Dr. B.), 3 min) id `aiwynTBdln8`: To see that lowering the air pressure lets water boil at a lower temperature, shown in a simple classroom demonstration. *Check:* 
 
 ## Quiz
 1. (mcq) A spot on the map for water is at 30 degrees Celsius and 1 kilopascal. What is the water there?  

@@ -577,7 +577,7 @@ Janani put the letter into the notebook, between the page of dry June and the pa
 ## Videos
 - **El Niño and La Niña Explained: How the Pacific Shapes Weather** (Woods Hole Oceanographic Institution, 4 min) id `OHJyJ5OaHio`: To see how the warm and cool phases of the Pacific Ocean change rain around the world. *Check:* Found by search: "El Niño and La Niña Explained: How the Pacific Shapes Weather" by Woods Hole Oceanographic Institution, 3 minutes, 53 seconds. Judged by title, channel and length; the description was not read.
 - **Indian Monsoon Explained - Through Animation** (PW OnlyIAS, 7 min) id `DuX133AeeyY`: To see how the monsoon winds form and bring rain to India, shown as an animation. *Check:* Found by search: "Indian Monsoon Explained - Through Animation" by PW OnlyIAS, 7 minutes, 12 seconds. Judged by title, channel and length; the description was not read.
-- **Ocean buoys and satellites: how El Niño is watched** (NOAA or a science channel, 4 min) id `to find`: To see the line of buoys along the Pacific Equator and how their readings are used. *Check:* Open the video and check its title and description before using it.
+- **TAO EL Nino Observing System** (NOAAPMEL, 3 min) id `nzBAWirHMvA`: To see the rows of ocean buoys that measure the warm and cold water of the Pacific, the way El Niño is watched. *Check:* 
 
 ## Quiz
 1. (mcq) What starts India's south-west monsoon each year?  

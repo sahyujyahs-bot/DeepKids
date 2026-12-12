@@ -689,7 +689,7 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
 ## Videos
 - **Hooke's Law and the Newton Spring Balance** (learnwithmac, 8 min) id `zJs27xNdKOM`: To see how a spring balance works and how to mark one with known weights. *Check:* 
 - **GCSE Physics Revision: Required Practical 6: Stretching a Spring** (Freesciencelessons, 4 min) id `jQAt3e6Bz7U`: To see a spring stretch by equal steps for equal weights, and why the graph is a straight line. *Check:* 
-- **Elastic limit and permanent stretch** (to be found, 5 min) id `to find`: To see a spring stretched past its limit that does not return. *Check:* Find a video that shows a spring staying longer after an overload.
+- **Springs | Forces & Motion | Physics** (FuseSchool, 5 min) id `ZG2XJut8TeU`: To see how a spring stretches in proportion to the pull, and what happens when it is pulled too far. *Check:* 
 
 ## Quiz
 1. (mcq) A spring stretches 5 centimetres under a bag of 200 millilitres of water. The bag is changed to 600 millilitres. If the rule holds, how far does it stretch now?  

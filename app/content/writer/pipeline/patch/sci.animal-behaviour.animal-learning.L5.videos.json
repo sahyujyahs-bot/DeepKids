@@ -1,29 +1,3 @@
-{
- "unit": "sci.animal-behaviour.animal-learning.L5",
- "ops": [
-  {
-   "op": "set",
-   "path": "videos.0",
-   "value": {
-    "title": "Learned Behaviours in Animals",
-    "channel": "Next Generation Science",
-    "youtube": "DMQwgHaQ0vI",
-    "mins": 4,
-    "why": "To see that many animal behaviours are learned, not born knowing.",
-    "check": "Found by search: \"Learned Behaviours in Animals\" by Next Generation Science, 4 minutes, 18 seconds. Judged by title, channel and length; the description was not read."
-   }
-  },
-  {
-   "op": "set",
-   "path": "videos.1",
-   "value": {
-    "title": "Tool-Making Crows Are Even Smarter Than We Thought",
-    "channel": "Nat Geo Wild",
-    "youtube": "UZM9GpLXepU",
-    "mins": 2,
-    "why": "To see wild crows learning to make and use tools, so that learning is not only what parents teach.",
-    "check": "Found by search: \"Tool-Making Crows Are Even Smarter Than We Thought\" by Nat Geo Wild, 2 minutes, 25 seconds. Judged by title, channel and length; the description was not read."
-   }
-  }
- ]
-}
+{"unit": "sci.animal-behaviour.animal-learning.L5", "ops": [
+{"op": "set", "path": "videos.2", "value": {"title": "Inside 'Puppy Kindergarten': Science-backed methods for training your dog", "channel": "New Scientist", "mins": 5, "youtube": "pCVKrbphVzo", "why": "To see how rewarding each small good step teaches a new behaviour, the same idea as shaping."}}
+], "dropped": [], "leftover": []}

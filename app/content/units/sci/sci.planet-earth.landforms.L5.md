@@ -644,7 +644,7 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
 ## Videos
 - **Understanding India's Stunning Physical Features** (Terra & Time, 7 min) id `iB-lPCrD45c`: To see India's mountains, plains, plateau and desert in one clear picture. *Check:* Found by search: "Understanding India's Stunning Physical Features" by Terra & Time, 7 minutes, 17 seconds. Judged by title, channel and length; the description was not read.
 - **Why Do Rivers Have Deltas?** (MinuteEarth, 3 min) id `A47ythEcz74`: To see how a river drops mud where it meets the sea and builds new land. *Check:* Found by search: "Why Do Rivers Have Deltas?" by MinuteEarth, 2 minutes, 35 seconds. Judged by title, channel and length; the description was not read.
-- **The Thar Desert and the Luni river: why a river can vanish in sand** (A documentary or Indian science channel, 6 min) id `to find`: To see the Thar's dunes, thorny plants and a seasonal river. *Check:* Open the video and check its title and description before using it. Choose one made for general viewers.
+- **Luni River | Luni River start point to end point** (The KnowLedGium, 3 min) id `Leb9TXaBygc`: To follow the Luni river across Rajasthan, the only major river of the Thar desert, and see where its water ends. *Check:* 
 
 ## Quiz
 1. (mcq) Rain freezes in a crack of a Himalayan rock and splits it. The pieces stay where they fall. What is this?  

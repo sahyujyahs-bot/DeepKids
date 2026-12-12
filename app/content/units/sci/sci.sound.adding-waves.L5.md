@@ -693,6 +693,7 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
 ## Videos
 - **How Noise-Canceling Headphones Work** (Insider Tech, 4 min) id `zj33WAODsJg`: To see how headphones make a sound wave that cancels an outside sound. *Check:* Found by search: "How Noise-Canceling Headphones Work" by Insider Tech, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read.
 - **Fourier Series Audio Demo** (Peter Selinger, 4 min) id `3IAMpH4xF9Q`: To hear simple tones added together into one richer sound, which is the idea that every sound is a sum of pure tones. *Check:* Found by search: "Fourier Series Audio Demo" by Peter Selinger, 3 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
+- **Why Overlapping Sound Waves Create Beats** (MagiAcademyMedia, 3 min) id `RjX4xm1inZQ`: To hear how two nearly equal tones make a wobbling loudness, because their waves add and cancel in turn. *Check:* 
 
 ## Quiz
 1. (mcq) A crest 3 centimetres high meets a trough 3 centimetres deep. How high is the water at that point?  

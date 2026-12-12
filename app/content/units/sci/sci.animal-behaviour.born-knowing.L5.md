@@ -610,9 +610,9 @@ The mynah took off over the canteen roof. Ilakkiya wondered which of her three g
    **Answer:** A seat far from a tree with a bird, a labelled distance of at least 5 metres, and no food.. *Why:* A safe spot keeps the bird's behaviour her own.
 
 ## Videos
-- **The farm-fox experiment on tameness** (to be chosen: BBC, NOVA or TED-Ed, 5 min) id `to find`: To see how foxes bred for tameness changed over generations. *Check:* Find a short clip and check the title and the description. Avoid fan edits and any 'alpha' framing.
+- **We met the world's first domesticated foxes** (Verge Science, 10 min) id `4dwjS_eI-lQ`: To meet the foxes bred only for calm behaviour near people, and see what choosing parents can change in a few generations. *Check:* 
 - **Prenatal Development: What Babies Learn in the Womb** (Sprouts, 9 min) id `UA-Tk9qlG9A`: To see how a baby's senses start to work before birth. *Check:* Found by search: "Prenatal Development: What Babies Learn in the Womb" by Sprouts, 8 minutes, 32 seconds. Judged by title, channel and length; the description was not read.
-- **City birds and getting used to people** (to be chosen: BBC or Indian wildlife channel, 5 min) id `to find`: To watch birds near people and think about calm and distance. *Check:* Check that nobody feeds, chases or touches a wild bird in the film.
+- **How pigeons took over the world** (TED-Ed, 4 min) id `z3QPYXNPaaE`: To see how pigeons came to live alongside people in cities, and why they are so calm around us. *Check:* 
 
 ## Quiz
 1. (mcq) A squirrel freezes when the shadow of a kite passes over her. Which answer says what freezing is good for?  
