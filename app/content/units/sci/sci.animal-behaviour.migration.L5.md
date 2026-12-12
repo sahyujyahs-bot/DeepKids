@@ -6,13 +6,13 @@
 **Intro.** *Close your eyes and point to where the Sun rises. Now open them and check with a window. How did you know, with no instrument and no map?* You use many clues without noticing them: where the light fell this morning, the sounds of the street, a remembered turn. Animals that travel across oceans and continents do the same, with clues we have only just learned to find. Some read the Sun, some the stars, some the pattern in the blue sky, and some the Earth's magnetism, which people cannot feel at all. Today you make a simple compass. Then you follow the scientists who put birds under artificial skies and turtles in tanks, to ask how a traveller keeps her course.
 
 ## Learning outcomes
-0. I can name the clues that migrating animals use to find direction, and say when each one works and when it fails.
-1. I can explain why a Sun compass needs a clock, and work out how far the Sun seems to move in several hours.
-2. I can describe how a scientist tested a bird's star compass in a planetarium.
-3. I can say how the Earth's magnetic field changes with place, and why that could work as a map.
-4. I can explain what scientists know and do not know about how animals sense the Earth's magnetism.
-5. I can make a floating-needle compass, test it in my own home, and say what disturbs it.
-6. I can say why bright lights and radio noise lead travellers astray, and how to watch wild animals without harming them.
+0. You will be able to name the clues that travelling animals use to find their way, such as the Sun, the stars and the Earth's magnetism. For each clue you will say when it works and when it fails.
+1. You will find out why a bird who steers by the Sun needs an inner clock, because the Sun keeps moving across the sky. You will work out how far the Sun seems to move in a few hours.
+2. You will find out how a scientist tested a bird's star compass by putting her under an artificial night sky in a planetarium.
+3. You will find out how the Earth's magnetic field is different in different places. You will see why this could work like a map for a traveller.
+4. You will be able to say what scientists know and do not know about how an animal's body senses the Earth's magnetism.
+5. You will make a compass from a needle floating on water, and test it in your own home. You will find out what disturbs it.
+6. You will find out why bright lights and radio noise can lead travelling animals the wrong way. You will also learn how to watch wild animals without harming them.
 
 ## Terms
 - **Migration**: A regular journey that a kind of animal makes between places, usually once or twice a year. *e.g.* Many birds fly from cold places to warm ones each autumn.
@@ -54,7 +54,7 @@
 ### Travelling animals have many compasses, and each is a clue the world gives · *defined*
 **Definition:** A compass is any clue that tells which way you are facing. Animals use the Sun, the stars, the pattern of light in the sky, the Earth's magnetism, smell and landmarks. Each works well in some conditions and fails in others.
 
-A good traveller needs a direction and a way to hold it. The Sun works by day, but clouds hide it and it moves across the sky. Stars work on clear nights, and they also turn. The Earth's magnetism works by day and night, under cloud, but it is very weak. Smell can work over the sea if the wind and the air are right. Landmarks work only where an animal has been before. No single clue works everywhere and always. So many animals carry several compasses and check one against another. The next cards take them one at a time, in the order scientists found them.
+A good traveller needs a direction and a way to hold it. The Sun works by day, but clouds hide it and it moves across the sky. Stars work on clear nights, and they also turn. The Earth's magnetism works by day and night, under cloud, but it is very weak. Magnetism is the pull that a magnet has, and the whole Earth acts like one giant magnet. Smell can work over the sea if the wind and the air are right. Landmarks work only where an animal has been before. No single clue works everywhere and always. So many animals carry several compasses and check one against another. The next cards take them one at a time, in the order scientists found them.
 - e.g. A starling uses the Sun by day. A thrush uses the stars on a clear night. A turtle uses the Earth's magnetism in the open sea.
 - e.g. A cloudy day hides the Sun and the stars, and the magnetic compass still works.
 - e.g. A pigeon over a town follows roads and rivers, which only work for a bird who has flown there.
@@ -97,7 +97,7 @@ In the 1960s CE, the American biologist Stephen Emlen studied indigo buntings, s
 - e.g. A time-lapse photo of the night sky shows stars as circles around a point in the north.
 - **Stephen Emlen, in 1967 CE and the 1970s CE:** Young birds learn a compass from the sky itself, by watching it turn. They are born ready to learn it, and the sky teaches the rest.
 ### The Pole Star sits almost at the centre of the turning sky, and its height above the horizon matches your latitude · *defined*
-**Definition:** The Pole Star, also called Dhruva or Polaris, is within about one degree of the point around which the northern sky turns. Its height above the north horizon, in degrees, is about equal to your latitude.
+**Definition:** The Pole Star, also called Dhruva or Polaris, is within about one degree of the point around which the northern sky turns. Its height above the north horizon, in degrees, is about equal to your latitude, which is how far north of the equator you are.
 
 Stars near the centre of the turning sky make small circles, and the Pole Star hardly seems to move. From Kanyakumari, at latitude about 8 degrees north, the Pole Star is about 8 degrees above the northern horizon. From Chennai, at about 13 degrees north, it is about 13 degrees up. From Delhi, at about 29 degrees north, about 29 degrees up. So a traveller who can measure the Pole Star's height can tell how far north she is. In India the star has long been known as Dhruva, the steady one. In many Hindu weddings the couple is shown it as a sign of steadiness. It cannot be seen from most of the Southern Hemisphere.
 - e.g. From Chennai the Pole Star sits low in the north, about 13 degrees above the horizon.
@@ -115,7 +115,7 @@ In 2013 CE, Marie Dacke and her team at Lund University in Sweden studied dung b
 - **Marie Dacke and colleagues at Lund University, from 2003 CE and in 2013 CE:** Beetles use the bright polarised light of the Moon on moonlit nights, and the Milky Way on moonless nights. A tiny insect with a tiny brain reads the sky.
 - **Scientists who study insects of India:** Indian dung beetles are many and varied, and their navigation has been little studied. The same tests could be tried on them.
 ### The Earth is a giant magnet whose strength and tilt change from place to place · *defined*
-**Definition:** The Earth has a magnetic field that reaches through the air, the ground and every body. Its strength is about 25 to 65 microtesla. Its tilt into the ground, called inclination, runs from level at the magnetic equator to straight down at the magnetic poles.
+**Definition:** The Earth has a magnetic field, the space around it where its pull can be felt. This field reaches through the air, the ground and every body. Its strength is about 25 to 65 microtesla, a tiny unit for the strength of a magnetic field. Its tilt into the ground, called inclination, runs from level at the magnetic equator to straight down at the magnetic poles.
 
 A compass needle lines up with the Earth's field. The field is weak. A fridge magnet's field at its surface is roughly a hundred times stronger. The field is stronger near the poles, about 60 microtesla, and weaker near the equator, about 25 to 35. The field's lines also tilt into the ground. At the magnetic equator they run level. Near a magnetic pole they dive straight down. In between, they tilt at an angle that changes steadily with latitude. So strength and tilt together can say roughly where you are. The magnetic equator runs across southern India, close to Thiruvananthapuram, and it drifts slowly over the years. India's first rocket was launched in 1963 CE from Thumba, near there, partly for that reason.
 - e.g. A compass needle floating on water turns to line up with the field.
@@ -130,9 +130,9 @@ In the 1960s CE, Wolfgang Wiltschko and Roswitha Wiltschko, in Frankfurt, put Eu
 - e.g. Reversing the up-down part of the field turned robins round. Reversing the whole field did not.
 - **Wolfgang and Roswitha Wiltschko, from the 1960s CE:** Birds have a compass that reads the tilt of the Earth's field. It works for them in all weather, and they can use it day or night.
 ### How does a body sense a magnetic field? Three ideas, and none is settled · *debated*
-**Definition:** Scientists agree that some animals sense the Earth's field. They do not agree on how. The main ideas are a light-sensitive protein in the eye, tiny iron crystals, and electricity made by moving through a field.
+**Definition:** Scientists agree that some animals sense the Earth's field. They do not agree on how. The main ideas are a light-sensitive protein in the eye called cryptochrome, tiny iron crystals, and electricity made by moving through a field.
 
-One idea is that a protein called cryptochrome in a bird's eye changes with the field. The bird may then see a pattern laid over what she sees. In 2014 CE, Svenja Engels, Henrik Mouritsen and colleagues found that weak radio noise from the city confused robins in their lab. The robins were fine once the lab was shielded with aluminium. This fits the idea. A second idea is that tiny crystals of iron in the beak or elsewhere act as a magnet. In 2012 CE, Christian Treiber and colleagues showed that iron-rich cells found in pigeon beaks were immune cells, not sensors. A third idea, for sharks and rays, is that they feel tiny electric currents made as they swim through the field.
+One idea is that a protein called cryptochrome in a bird's eye changes with the field. A protein is a tiny machine inside a cell. The bird may then see a pattern laid over what she sees. In 2014 CE, Svenja Engels, Henrik Mouritsen and colleagues found that weak radio noise from the city confused robins in their lab. The robins were fine once the lab was shielded with aluminium. This fits the idea. A second idea is that tiny crystals of iron in the beak or elsewhere act as a magnet. In 2012 CE, Christian Treiber and colleagues showed that iron-rich cells found in pigeon beaks were immune cells, not sensors. A third idea, for sharks and rays, is that they feel tiny electric currents made as they swim through the field.
 - e.g. Weak radio noise confused robins in a lab until aluminium shielding was put around it.
 - e.g. Iron-rich cells in pigeon beaks turned out to be immune cells.
 - e.g. A shark has jelly-filled pores on her head that detect very weak electric fields.
@@ -142,7 +142,7 @@ One idea is that a protein called cryptochrome in a bird's eye changes with the 
 ### Sea turtles may read a magnetic map as well as a compass · *defined*
 **Definition:** A map tells where you are, and not only which way to face. If the field's strength and tilt differ from place to place, an animal that senses them could tell where she is.
 
-Kenneth Lohmann and Catherine Lohmann, at the University of North Carolina, studied loggerhead sea turtle hatchlings. Hatchlings from Florida swim out to the open Atlantic and travel round it. In 2001 CE, the team put hatchlings in a tank with coils and set the field to match different places on the route. In three widely separated regions, the hatchlings swam in directions that would help keep them in the currents of the North Atlantic gyre. So the field of each place seemed to say 'turn this way here'. Lohmann and his team also suggest that adult turtles find the beach where they hatched by remembering its magnetic signature.
+Kenneth Lohmann and Catherine Lohmann, at the University of North Carolina, studied loggerhead sea turtle hatchlings. Hatchlings from Florida swim out to the open Atlantic and travel round it, carried by a great ring of ocean currents called the North Atlantic gyre. In 2001 CE, the team put hatchlings in a tank with coils and set the field to match different places on the route. In three widely separated regions, the hatchlings swam in directions that would help keep them in the currents. So the field of each place seemed to say 'turn this way here'. Lohmann and his team also suggest that adult turtles find the beach where they hatched by remembering its magnetic signature.
 - e.g. Hatchlings in a tank swam in different directions when the field was set to match different places on their route.
 - e.g. A turtle's trip round the Atlantic follows a ring of ocean currents.
 - e.g. The field at a beach changes slowly over years, and nesting places shift a little as it does.

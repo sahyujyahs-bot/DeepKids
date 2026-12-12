@@ -1,0 +1,17 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.concept",
+   "value": "A weather model cuts the air into boxes and works out each box a few minutes ahead, again and again"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.p",
+   "value": "A forecast for 8 days ahead needs thousands of short jumps. What happens to a tiny error at the start?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

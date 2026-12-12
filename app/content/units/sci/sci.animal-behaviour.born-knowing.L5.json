@@ -33,11 +33,11 @@
    "perspectives": [
     {
      "who": "Niko Tinbergen, a Dutch scientist who worked in Oxford, in 1963 CE",
-     "explanation": "Any behaviour needs four answers: what sets it off now, how it grew in one life, what it is for, and how the kind came to have it. A scientist who gives only one answer has not finished. Tinbergen set these four out in 1963 so that scientists would stop talking past each other."
+     "explanation": "Any behaviour needs four answers. These are what sets it off now, how it grew in one life, what it is for, and how the kind came to have it. A scientist who gives only one answer has not finished. Tinbergen set these four out in 1963 so that scientists would stop talking past each other."
     },
     {
      "who": "Ernst Mayr, a German-born biologist, in 1961 CE",
-     "explanation": "The four questions fall into two groups. The first two ask what is happening in one body, now and as she grows. Mayr called this the nearby cause. The last two ask what the behaviour is for and how the whole kind came to have it over many generations. He called this the long-ago cause. For the kitten, her eyes and her play are the nearby cause, and her hunting ancestors are the long-ago cause. Mixing the two groups causes many arguments."
+     "explanation": "Scientists sort the four questions into two groups. This is one way to sort them, and Mayr called the groups proximate and ultimate. The first group is the cause right now: how the behaviour happens in the body (the immediate cause). It holds question one, what sets it off, and question two, how it grew in one life. The second group is the cause over many generations: why this kind of animal came to have it (the long-term cause). It holds question three, what it is for, and question four, how the kind came to have it. For the kitten, her eyes and her play are the immediate cause. Her hunting ancestors are the long-term cause. Mixing the two groups causes many arguments."
     }
    ],
    "art": "A kitten pouncing at a string, with four arrows leading to four small pictures: eyes and muscles, siblings playing, a hunting cat, and a line of ancestors.",
@@ -738,16 +738,16 @@
    "art": "A crow ducking low as a small stone flies past."
   },
   {
-   "term": "Nearby cause",
-   "meaning": "What is happening in one body, now or as she grows, to make a behaviour happen.",
-   "example": "A kitten's eyes seeing a string move is a nearby cause of her pounce.",
+   "term": "Immediate cause",
+   "meaning": "How a behaviour happens in the body right now, and how it grew in one life.",
+   "example": "A kitten's eyes seeing a string move and her play with her sisters are the immediate cause of her pounce.",
    "art": "A kitten's eyes and muscles lit up as a string swings."
   },
   {
-   "term": "Long-ago cause",
-   "meaning": "What a behaviour is for, and how the whole kind came to have it over many generations.",
+   "term": "Long-term cause",
+   "meaning": "Why this kind of animal came to have a behaviour: what the behaviour is for, and how the kind came to have it over many generations.",
    "example": "Cats whose ancestors pounced well left more kittens, so pouncing became common.",
-   "art": "A line of cats from long ago to a kitten today, each smaller pounce leading on."
+   "art": "A line of cats from long ago to a kitten today, each pounce leading on."
   },
   {
    "term": "Innate",

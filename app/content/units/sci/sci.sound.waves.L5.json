@@ -23,7 +23,7 @@
   {
    "concept": "A vibration passing through air or water is a wave",
    "definition": "A vibration is a quick back-and-forth shaking. A wave is that shaking passed on from one bit of material to the next. The material that carries it is called the medium.",
-   "description": "Pluck a tight rubber band. It shakes quickly back and forth. That shaking is a vibration. The band pushes the air touching it. That air pushes the air next to it, and so on. The air does not travel to your ear. Only the push does. A push passed along like this is a wave. The air that carries it is called the medium. Water can be a medium too. Drop a pebble in a bucket, and ripples run out through the water.",
+   "description": "Pluck a tight rubber band. It shakes quickly back and forth. That shaking is a vibration. The band pushes the air touching it. That air pushes the next air, and the next air pushes the one after. The air does not travel to your ear. Only the push does. A push passed along like this is a wave. The air that carries it is called the medium. Water can be a medium too. Drop a pebble in a bucket, and ripples run out through the water.",
    "examples": [
     "A ghungroo on a dancer's ankle rings because tiny metal balls inside it shake back and forth. That shaking passes through the air as a wave, and the air is the medium.",
     "Strike a bell and touch it lightly. You can feel it buzz. The buzz is the vibration, and the sound you hear is the wave it sends through the air.",
@@ -142,7 +142,7 @@
    "concept": "When a wave enters a new material, its frequency stays and its wavelength changes",
    "status": "defined",
    "definition": "A wave's frequency is set by its source and does not change where it passes into a new material. Its speed and wavelength are set by the new material.",
-   "description": "Now follow a wave as it goes from one material into another, for example from air into water. A 440-hertz note leaves a speaker in air and meets the surface of a pool of water. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 ÷ 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the edge between the two materials. If 440 crests arrive each second, 440 must leave each second. So the beat is kept, and the speed and wavelength are reset by the new material. Whatever the source sets stays, and whatever the place sets changes. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
+   "description": "Now follow a wave from one material into another. A 440-hertz note leaves a speaker in air and meets the surface of a pool of water. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 ÷ 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the edge between the two materials. If 440 crests arrive each second, 440 must leave each second. So the source sets the beat, and the new material sets the speed and length. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
    "examples": [
     "A 440-hertz note has a wave of 0.78 metres in air, and 3.4 metres in water.",
     "A note played by a speaker under water has the same pitch as in air. Its wave is more than four times longer.",

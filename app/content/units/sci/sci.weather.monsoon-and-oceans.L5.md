@@ -6,12 +6,12 @@
 **Intro.** *Blow gently along a tray of water for half a minute. Where does the water gather? Now stop blowing. What happens to the water?* The water may heap up a little at the far end while you blow, and slides back when you stop. The Pacific Ocean does something like this. Steady winds heap warm water at one side. When the winds ease, the water slides back, and the rain moves with it. This is El Niño. Today you will find out how it works. You will also see how a change on one side of the Earth can take the rain from a field on the other.
 
 ## Learning outcomes
-0. I can say what the Pacific Ocean and its winds look like in a usual year.
-1. I can describe what changes in an El Niño and in a La Niña.
-2. I can explain how a warm Pacific can reduce India's monsoon rain.
-3. I can give reasons why not every El Niño brings a drought.
-4. I can explain why El Niño can bring more rain to Tamil Nadu in winter.
-5. I can say how El Niño is now forecast months ahead, and what is still not known.
+0. You will be able to describe the Pacific Ocean and its winds in a usual year, with warm water heaped in the west and cool water in the east.
+1. You will be able to say what changes in an El Niño and in a La Niña, the two swings away from the usual.
+2. You will find out how a warm Pacific can reduce India's monsoon rain, even though it lies thousands of kilometres away.
+3. You will be able to give reasons why not every El Niño brings a drought to India.
+4. You will find out why El Niño can bring more rain to Tamil Nadu in the winter northeast monsoon.
+5. You will be able to say how El Niño is now forecast months ahead, and what scientists still do not know.
 
 ## Terms
 - **Monsoon**: A wind that changes direction with the season and brings a rainy season. *e.g.* The wet south-west wind of June to September brings most of India's rain.
@@ -56,14 +56,14 @@ A failed monsoon is not one with no rain. It is a season with much less rain tha
 ### In a usual year, steady winds heap warm water up in the western Pacific · *defined*
 **Definition:** The trade winds are steady winds that blow from east to west near the Equator. In the Pacific they push the warm surface water towards Indonesia.
 
-The Pacific Ocean along the Equator is more than 15,000 kilometres wide, wider than the distance from Chennai to Cape Town. Steady winds, the trade winds, blow along it from east to west. They push the sun-warmed top layer of water the same way. The warm water piles up in the west, near Indonesia and Australia. There the sea is about 29 or 30 degrees Celsius, and it stands about half a metre higher than in the east. In the east, near Peru, the sea is cooler, about 22 to 25 degrees. So a usual Pacific is warm in the west, cool in the east, and tilted. You can see a small copy of this by blowing across a tray of water.
+The Pacific Ocean along the Equator, the imaginary line round the middle of the Earth, is more than 15,000 kilometres wide, wider than the distance from Chennai to Cape Town. Steady winds, the trade winds, blow along it from east to west. They push the sun-warmed top layer of water the same way. The warm water piles up in the west, near Indonesia and Australia. There the sea is about 29 or 30 degrees Celsius, and it stands about half a metre higher than in the east. In the east, near Peru, the sea is cooler, about 22 to 25 degrees. So a usual Pacific is warm in the west, cool in the east, and tilted. You can see a small copy of this by blowing across a tray of water.
 - e.g. Blow across a tray of water for half a minute and the water heaps a little at the far end.
 - e.g. Sailors learned the trade winds long ago, and used them to cross the oceans.
 - e.g. The warm pool in the west is about as large as the whole of India many times over.
 ### Cold water rises along the coast of Peru, and the surface layer is thin there · *defined*
 **Definition:** Upwelling is cold, deep water rising to the surface. The thermocline is the layer where the sea changes quickly from warm above to cold below.
 
-The trade winds push the warm top layer of the sea westwards. Deeper water rises to fill its place along the coast of Peru and along the Equator. This deep water is cold, and full of the food that tiny sea plants need. So the cold water near Peru is rich in life, and Peru has one of the world's great fisheries, for a small silvery fish, the anchoveta. The layer that divides warm from cold, the thermocline, lies about 150 metres down in the west and only about 50 metres down in the east. The warm layer is thick in the west and thin in the east.
+The trade winds push the warm top layer of the sea westwards. Deeper water rises to fill its place along the coast of Peru and along the Equator. This deep water is cold, and full of the food that tiny sea plants need. So the cold water near Peru is rich in life. Peru has one of the world's great fisheries, for a small silvery fish, the anchoveta. The layer that divides warm from cold is called the thermocline. It lies about 150 metres down in the west and only about 50 metres down in the east. The warm layer is thick in the west and thin in the east.
 - e.g. The anchoveta fishery of Peru catches more fish than almost any other.
 - e.g. Seabirds along the Peruvian coast live on these fish, and their droppings, called guano, were once shipped across the world as farm manure.
 - e.g. A thin warm layer in the east means that a small change in the wind can change the surface quickly.
@@ -72,19 +72,19 @@ The trade winds push the warm top layer of the sea westwards. Deeper water rises
 
 Warm water heats the air above it. The warm air rises, cools, and its water vapour turns to cloud and heavy rain. So Indonesia, over the warm pool, is very wet. High up, the air flows east, and sinks over the cool eastern Pacific, where sinking air brings clear, dry weather. Then it returns west along the sea surface as the trade wind. So the trade wind, the warm pool, the rain and the sinking air are one loop. The loop is named for Sir Gilbert Walker, who headed India's weather observatories from 1904 CE. He found a link in the records, but he did not know of the loop. Jacob Bjerknes described the loop in 1969 CE.
 - e.g. The loop is about 15,000 kilometres long, round the Equator part of the Pacific.
-- e.g. The same pattern of rise and sink in a cooking pot of boiling dal is a very small copy of such a loop.
+- e.g. Dal in a pot on the stove rises in the middle and sinks at the edges. It is a very small copy of such a loop.
 - e.g. Sinking air is dry because as it falls it is squeezed and gets warmer, so clouds melt away.
-### Pressure goes up in one place as it goes down in another, in the Southern Oscillation · *defined*
+### Air pressure rises in one place as it falls in another, in a see-saw called the Southern Oscillation · *defined*
 **Definition:** The Southern Oscillation is a see-saw in air pressure between the western and eastern tropical Pacific. When pressure is high in one, it is low in the other.
 
-After the famine and weak monsoon of 1899 CE, Gilbert Walker and the staff of India's weather department began a search. They looked through old records of the whole world for a pattern that could forecast the monsoon. They did thousands of sums by hand. They found a see-saw. When air pressure was high over the eastern Pacific, near Tahiti, it was usually low over northern Australia and Indonesia. It was the other way round too. He named it the Southern Oscillation. He also saw that the monsoon was often weak in years when the pressure was high over Indonesia. Today the see-saw is measured as the difference between pressure at Tahiti and at Darwin in Australia.
+Air has weight. The air above you pushes down on you and on the ground, and this push is called air pressure. It differs from place to place and from day to day. After the famine and weak monsoon of 1899 CE, Gilbert Walker and the staff of India's weather department began a search. They looked through old weather records from the whole world for a pattern that could forecast the monsoon. They did thousands of sums by hand. They found a see-saw. When air pressure was high over the eastern Pacific, near Tahiti, it was usually low over northern Australia and Indonesia. It was the other way round too. He named it the Southern Oscillation. He also saw that the monsoon was often weak in years when the pressure was high over Indonesia. Today the see-saw is measured as the difference between pressure at Tahiti and at Darwin in Australia.
 - e.g. Walker's team did their work with pencil and paper. Computers did not yet exist.
 - e.g. His see-saw was found by looking, with no knowledge yet of the sea beneath.
 - e.g. The Southern Oscillation is named 'Southern' because its centres lie south of the Equator.
 ### In El Niño years the trade winds weaken and the warm water flows back east · *defined*
 **Definition:** El Niño is a time, once every few years, when the trade winds weaken and the warm surface water of the Pacific spreads east. The name means 'the boy' in Spanish.
 
-When the trade winds ease, the heaped-up warm water is no longer held in the west. It slides east along the Equator, towards Peru, and the surface of the sea there warms by several degrees. The rain follows the warm water. Indonesia and Australia get dry, while Peru and Ecuador get floods. The thermocline flattens, so cold water no longer rises easily off Peru, and the anchoveta catch can drop. Fishers in Peru, who saw the warm water arrive around Christmas, named it El Niño after the Christ child. Scientists now call it an El Niño when a patch of the central Pacific stays at least half a degree warmer than usual for several months.
+When the trade winds ease, the heaped-up warm water is no longer held in the west. It slides east along the Equator, towards Peru, and the surface of the sea there warms by several degrees. The rain follows the warm water. Indonesia and Australia get dry, while Peru and Ecuador get floods. The thermocline flattens, so cold water no longer rises easily off Peru, and the anchoveta catch can drop. Fishers in Peru, who saw the warm water arrive around Christmas, named it El Niño after the Christ child. Scientists now call it an El Niño when one patch of the central Pacific stays warmer than usual. The patch must be at least half a degree warmer, for several months.
 - e.g. The strong El Niños of 1982 to 1983 CE and 1997 to 1998 CE changed rainfall on nearly every continent.
 - e.g. A warm patch of half a degree sounds small, but this much ocean water holds a vast amount of heat.
 - e.g. The anchoveta catch of Peru fell sharply in the El Niño of 1972 to 1973 CE, when heavy fishing also played a part.
@@ -100,7 +100,7 @@ Why does a small change in the winds turn into a huge event? Because the sea and
 ### An El Niño starts with a burst of wind and a slow wave under the sea · *defined*
 **Definition:** A Kelvin wave is a slow, long wave that travels along the Equator under the sea surface and carries a bulge of warm water.
 
-An El Niño often begins with bursts of westerly wind over the western Pacific, which blow for a week or two against the usual trade winds. They push a bulge of warm water eastwards beneath the surface. The bulge travels as a Kelvin wave at about 2 to 3 metres each second. That is roughly the speed of a person jogging, and it takes about two to three months to cross the Pacific. When it reaches Peru, the surface warms. A person on a ship would not see the wave at all. At the top it raises the sea by only a few centimetres. Far below, it shifts the warm layer by tens of metres. This slow travel is why forecasters see El Niño coming months ahead.
+An El Niño often begins with bursts of wind from the west over the western Pacific. They blow for a week or two against the usual trade winds. They push a bulge of warm water eastwards beneath the surface. The bulge travels as a Kelvin wave at about 2 to 3 metres each second. That is roughly the speed of a person jogging, and it takes about two to three months to cross the Pacific. When it reaches Peru, the surface warms. A person on a ship would not see the wave at all. At the top it raises the sea by only a few centimetres. Far below, it shifts the warm layer by tens of metres. This slow travel is why forecasters see El Niño coming months ahead.
 - e.g. Moored buoys from the 1980s in the Pacific, and satellites that measure sea height, show the wave.
 - e.g. A wave in a long bath, started at one end, takes time to reach the other end.
 - e.g. Because the wave is slow, scientists have time to warn farmers and fishers.
@@ -133,14 +133,14 @@ The monsoon needs a great deal of air to rise over South Asia and draw wet wind 
 
 Not every El Niño dries India. In 1997 a strong El Niño came with a good monsoon. And some failed monsoons came without any El Niño. Other causes are studied. A late start to the monsoon can shorten the season. Long 'breaks' in the middle, when the rain stops for two weeks, can ruin a crop. A slow pulse of cloud and rain travels east round the tropics every 30 to 60 days. It is called the Madden-Julian Oscillation, and it helps to switch the monsoon on and off. In the 1880s CE the British scientist Henry Blanford proposed heavy winter snow on the Himalaya as a cause of a weak monsoon. Later tests give mixed results. Scientists use the word 'idea' for such causes, because none has been proved to be the main one.
 - e.g. In the early part of June, a late arrival over Kerala can mean the whole season is short.
-- e.g. A break in August, when the monsoon trough moves to the Himalaya foothills, makes central and southern India drier.
+- e.g. A break in August, when the line of low air pressure that pulls in the monsoon rain moves north to the foot of the Himalaya, makes central and southern India drier.
 - e.g. Dust and smoke in the air may change the way clouds form, but how much is not yet agreed.
 - **Forecasters who study sub-seasonal pulses such as the Madden-Julian Oscillation:** These pulses decide the timing of the wet and dry spells inside a season.
 - **Henry Blanford, from the 1880s CE:** He proposed that heavy snow on the Himalaya and nearby lands could weaken the monsoon. Later tests have not settled it.
 ### There is more than one kind of El Niño, and the link to India has been changing · *debated*
 **Definition:** A classic El Niño has its warmest water in the east, near Peru. A central Pacific El Niño, also called El Niño Modoki, has its warmest water in the middle of the ocean.
 
-In 2007 CE researchers such as Karumuri Ashok described a second kind of El Niño, with the warmest patch in the middle of the Pacific. In 2006 CE, researchers such as K. Krishna Kumar and Balaji Rajagopalan showed that a failed monsoon in 2002 and a normal one in 1997 fit a pattern. Warm water in the central Pacific tends to hurt India more than warm water near Peru. A study in 1999 CE found that the link between El Niño and India's rain had weakened since about 1980. Why is debated. Some blame warming of the Indian Ocean. Others say natural swings over decades are enough. A third group points to the new kinds of El Niño. So even a famous link can change.
+In 2007 CE researchers such as Karumuri Ashok described a second kind of El Niño, with the warmest patch in the middle of the Pacific. In 2006 CE, researchers such as K. Krishna Kumar and Balaji Rajagopalan compared the two kinds. The strong El Niño of 1997 had its warmest water near Peru, and India's monsoon was normal. The El Niño of 2002 had its warmest water in the middle of the Pacific, and the monsoon failed. Warm water in the central Pacific tends to hurt India more than warm water near Peru. A study in 1999 CE found that the link between El Niño and India's rain had weakened since about 1980. Why is debated. Some blame warming of the Indian Ocean. Others say natural swings over decades are enough. A third group points to the new kinds of El Niño. So even a famous link can change.
 - e.g. Two El Niños of the same size, but with the warm patch in two places, may bring different rain to India.
 - e.g. If the link keeps weakening, forecasters who rely on El Niño alone will do worse.
 - e.g. Indian scientists such as Karumuri Ashok and K. Krishna Kumar have written papers on El Niño that many others have read.
@@ -157,7 +157,7 @@ A strong El Niño brings floods to Peru and Ecuador, drought and forest fires to
 ### Farmers in the Andes read the stars to forecast El Niño's rain · *defined*
 **Definition:** A forecast does not have to come from a machine. Careful, long observation can also carry knowledge, and sometimes science can test it.
 
-In the high Andes of Peru, farmers of Quechua communities plant potatoes at a time that depends on how the Pleiades star cluster looks in June. If the stars look dim and hazy, they plant later. A study published in 2000 CE by the researchers Benjamin Orlove, John Chiang and Mark Cane found that this practice works. In El Niño years, thin high clouds that are hard to see spread over the sky, and the Pleiades look dim. El Niño also brings less rain to the Andes, so a late planting avoids the dry start. The farmers did not need to know about the Pacific warm patch. They had kept a careful watch for generations. The study checked the sign against satellite records of high cloud, rainfall and potato harvests.
+In the high Andes of Peru, Quechua farmers decide when to plant potatoes by looking at the Pleiades star cluster in June. If the stars look dim and hazy, they plant later. A study published in 2000 CE by the researchers Benjamin Orlove, John Chiang and Mark Cane found that this practice works. In El Niño years, thin high clouds that are hard to see spread over the sky, and the Pleiades look dim. El Niño also brings less rain to the Andes, so a late planting avoids the dry start. The farmers did not need to know about the Pacific warm patch. They had kept a careful watch for generations. The study checked the sign against satellite records of high cloud, rainfall and potato harvests.
 - e.g. A hazy sky in June is a clue the farmers could see, with no instrument.
 - e.g. In India too, farmers pass on sayings about winds, clouds and birds. Some have been checked against records and some have not.
 - e.g. A sign like this is a clue and not a promise, and it can be read together with other forecasts.

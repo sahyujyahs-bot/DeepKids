@@ -1,0 +1,159 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.concept",
+   "value": "A weather model cuts the air into boxes and works out each box a few minutes at a time"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A forecast for 10 days ahead means thousands of short jumps ahead in time. A small mistake at the start is carried through all of them."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.3.parent",
+   "value": "The answer is 4, since the box is 2 times as long and 2 times as wide. Smaller boxes also need shorter jumps in time, so the work grows by more than 4 times."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.p",
+   "value": "A forecast for 8 days ahead needs thousands of short jumps in time. What does that mean for a tiny error at the start?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": "A good answer says that nobody can measure the start exactly. A tiny error grows with every jump until the forecast is nothing like the real weather. It may mention chaos and about two weeks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Readings come from different places, at slightly different times, from different instruments. Some are a little wrong. Gaps are guessed. If all this is put straight into a model, the boxes do not fit each other. Wind blowing into a box with no way out makes nonsense. That was Richardson's trouble. So forecasters do one more job before each forecast. They take the model's own forecast for this time, which has no gaps. They nudge it towards the new readings, and weigh each reading by how much they trust it. The result is the best picture of the air now, and it is a blend, never a pure measurement. A very large part of a forecaster's work is in this step."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Data assimilation is the job that blends new readings with the model's own last forecast, to give the best starting picture of the air."
+  },
+  {
+   "op": "set",
+   "path": "terms.18.meaning",
+   "value": "The job that blends new readings with the model's own last forecast, to make the best starting picture."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "India runs its own models at the Indian Institute of Tropical Meteorology in Pune. It also runs them at the National Centre for Medium Range Weather Forecasting in Noida."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "India has a network of automatic weather stations. A cyclone forming far out in the Bay of Bengal may be far from all of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A satellite sees the top of a cloud. A radar sees the rain inside and below it. The radar turns slowly, sends a short burst of radio waves, and listens. The longer the echo takes to return, the farther the rain. The stronger the echo, the heavier the rain. Doppler radars also notice a small change in the returning wave. It is like an ambulance siren, which sounds higher as it comes towards you and lower as it goes away. In the same way, the change shows whether raindrops move towards the radar or away. So the radar can show how fast the air is moving inside a storm. A radar reaches only a few hundred kilometres, so many radars are placed in a ring."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "Forecasters cannot remove chaos. The ensemble uses it, because the spread of the runs shows how sure to be."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The detail of the air is lost in about two weeks. The ocean keeps its heat for months. A large body of water holds its heat for months, and warm or cool patches change the weather above for a season. So forecasters cannot say whether it rains on 14 July. They can say whether the monsoon of that year is likely to be stronger or weaker. They watch the Pacific and Indian oceans, and their numbers are given as chances. These forecasts are less sure than tomorrow's, and they sometimes fail. India's weather office gives its first monsoon forecast in April. So the limit on the day-to-day weather and the better forecasts for a season come from the same fact, that different things change at different speeds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Lorenz estimated about two weeks as the limit of daily weather. Many forecasters accept this as a rough wall. Good models now give useful guidance for about 7 to 10 days, and every ten years this has gained about a day. Some researchers hope that clever methods will push the limit a little further. They point to slow, wide patterns in the tropics. The pulses that bring the active and break spells of the monsoon can be forecast for several weeks. Others say that smaller storms will always lose their predictability fast, whatever the instruments. Both say the same thing about the first week: there is still much room to improve."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Today's forecasts reach about a week. The wall is at about two weeks, so there are still several days to win."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "The European Centre for Medium-Range Weather Forecasts and other offices keep scores of their forecasts every day for decades. The accuracy of the 5-day forecast has risen steadily."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Careful tests of long diaries and almanacs against measured weather have not found success beyond chance for daily weather. Weather offices do not use them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Since 2022 CE, several research teams have built programs trained on about 40 years of past weather maps. Training means showing the program the maps again and again, until it learns which patterns come before which weather. Examples include Pangu-Weather, FourCastNet and GraphCast. Once trained, they make a 10-day forecast in about a minute on one machine, where the physics models need a supercomputer for hours. In tests, some beat the old models on many measures. But these programs have no physics inside them. Some forecasters worry that they may fail in rare events such as a record cyclone, because the program has not seen anything like it. So weather offices test them carefully, and some now run them next to the old models."
+  },
+  {
+   "op": "set",
+   "path": "outcomes",
+   "value": [
+    "You will find out which four numbers describe the air at any place, and why forecasters take them at the same moment in many places.",
+    "You will be able to name the main ways the air is measured: stations on the ground, weather balloons, satellites and radar.",
+    "You will be able to explain how a weather model, which is a computer program, cuts the sky into boxes and works out the next few days.",
+    "You will be able to say why even a perfect model goes wrong after about two weeks, because tiny differences at the start grow (this is called chaos).",
+    "You will find out what an ensemble is, which is a set of many forecasts started a little differently, and what it tells forecasters about how sure to be.",
+    "You will be able to say how a chance forecast, such as 70 out of 100, is judged: by counting over many days and not by one day.",
+    "You will find out why the weather of a whole season can be forecast better than the weather of a single day."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Now you know the four numbers for one place. But one set of four numbers at your home is not enough. The air that will rain on you tomorrow is somewhere else today. So forecasters collect the four numbers from thousands of places, all at the same moment. The world agrees on fixed times for this, such as midnight and noon by the clock of Greenwich. Greenwich is a place in London that the world uses as its zero line for time. A map made from readings taken at one moment is like one photograph of the whole sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples",
+   "value": [
+    "India's weather office takes readings at fixed times each day, so a reading from Chennai and one from Delhi describe the same moment.",
+    "Photographs of a cricket match taken a minute apart would show different fielders. Readings taken at different times would give a wrong picture of the air in the same way."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Could anyone work out tomorrow's weather by sums alone? About a hundred years ago, one scientist tried it by hand. In 1904 CE the Norwegian scientist Vilhelm Bjerknes said that forecasting was a problem of physics: know the air now, and calculate it forward. In 1922 CE the English scientist Lewis Fry Richardson published a try. He worked out, by hand, how the air over Europe would change in 6 hours. It took him weeks. His answer was far off. It said the pressure would rise sharply, and in fact it hardly changed. The mistake did not come from his method. It came from the readings he began with, which did not fit together. His idea was right, and the first working computer forecast came in 1950 CE. Richardson also pictured a hall with 64,000 people, each working out one box, so the sums could keep up with the weather."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Why can even a perfect model not see far ahead? Because tiny differences at the start grow. In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle. He typed in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after a few months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.8.examples",
+   "after": -1,
+   "item": "Imagine a mistake that doubles every day. A 1 degree mistake becomes 2, 4, 8 and 16 degrees in four days. This is only an example, because in real air the growth is different in different places."
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": -1,
+   "item": {
+    "concept": "Four numbers describe the air at any place",
+    "status": "defined",
+    "definition": "The four numbers of weather are temperature, wind, humidity and air pressure.",
+    "description": "Temperature is how hot or cold the air is. Wind is how fast the air moves, and in which direction. Humidity is how much water vapour is in the air. Water vapour is water as an invisible gas. Air pressure is how hard the air above you pushes down on the ground. Air is light, but a very tall column of it has weight. These four numbers together tell a forecaster what the air at one place is doing. Change in them, such as falling pressure or rising humidity, is often the first sign of rain.",
+    "examples": [
+     "On a sticky afternoon in Chennai the humidity is high, and the air feels wet on your skin.",
+     "A phone app usually shows temperature and wind, and sometimes humidity.",
+     "When a storm is coming, the air pressure often falls for a day or two before the rain."
+    ],
+    "perspectives": [],
+    "one_view": "The four numbers are agreed measurements, and every weather office in the world uses them.",
+    "art": "A town square with four small instruments: a thermometer, a wind vane, a damp-cloth hygrometer and a pressure gauge, each with a label.",
+    "context": "This card says what the four numbers are, so the next card can say why forecasters need them from many places at once."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

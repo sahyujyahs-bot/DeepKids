@@ -6,13 +6,13 @@
 **Intro.** *A friend leaves the room. You and the others pick a secret action, such as touching the water pot. When she comes back you may not speak or point. You may only clap when she moves closer. Could she find the pot?* Most people find the pot in a few minutes, and they cannot always say how. You will play this game today and watch what the learner really uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons, and what they learned about signals, rewards and surprise. You will also meet crows, an octopus and an elephant who solved problems nobody had shown them. The big question is how much of learning is a lesson that goes in, and how much is a conversation between a being and the world.
 
 ## Learning outcomes
-0. I can tell learning a signal from learning by reward, and give an example of each from my own day.
-1. I can describe Pavlov's test and explain why a signal must predict something to be learned.
-2. I can explain shaping, and why a reward that comes only sometimes keeps a habit going the longest.
-3. I can describe two limits found by scientists: the raccoon who rubbed the coins, and the rats who learned a maze with no reward.
-4. I can tell three kinds of copying apart: going where others go, copying the result and copying the move.
-5. I can describe a test of problem-solving, and say why scientists still disagree about whether an animal understood.
-6. I can run the Clap Game, and explain what the learner used besides the claps.
+0. You will be able to tell two kinds of learning apart. In one, a signal comes before something important, like the sizzle of a tadka before food. In the other, an action brings a result, like a reward. You will give one example of each from your own day.
+1. You will find out what Pavlov did with dogs and a bell. You will see that a sound must come before the food, and tell the dog something new, to be learned.
+2. You will find out how a new action is taught in small steps, each one rewarded (the word is shaping). You will also see why a reward that comes only now and then keeps a habit going the longest.
+3. You will find out two things that did not fit the first ideas. A raccoon rubbed coins together instead of dropping them in a box. Rats learned a maze with no reward at all.
+4. You will be able to tell three kinds of copying apart. One is going to the place where others are. One is copying the result. One is copying the exact move.
+5. You will find out how scientists test whether an animal understands a problem. You will see why they still disagree about what a crow or a chimpanzee understood.
+6. You will play the Clap Game, where one person teaches another a secret action using only claps. You will find out what the learner used besides the claps.
 
 ## Terms
 - **Learning**: A lasting change in what a being does, because of what happened to her. *e.g.* A crow who learns that the school bell means scraps now waits near the canteen at that time.
@@ -27,12 +27,12 @@
 - **Schedule of reinforcement**: The rule for when a reward comes: every time, every few tries, or at times nobody can predict. *e.g.* A phone that only sometimes shows a new message.
 - **Extinction**: The fading of a learned response when the signal no longer comes before the result. *e.g.* A dog hardly drools at a bell after many bells with no food.
 - **Spontaneous recovery**: The return of a faded response after a rest, even with no new lessons. *e.g.* A dog drools again at a bell after a day's rest.
-- **Generalisation**: Responding to signals that are like the one learned. *e.g.* A puppy first comes at any sharp call.
+- **Generalisation**: Responding to signals that are like the one the being learned. *e.g.* A puppy first comes at any sharp call.
 - **Discrimination**: Learning to respond to one signal and not to others. *e.g.* A puppy learns to come at her own name and not at other words.
 - **Prediction**: A guess about what will come next, based on what has come before. *e.g.* A dog who hears the tin open predicts a biscuit.
 - **Surprise**: The gap between what a being expected and what happened. Learning follows surprise. *e.g.* A siren at an odd hour makes you look up, though the noon siren does not.
 - **Blocking**: When a new signal is ignored because another signal already predicts the result. *e.g.* A cat who knows the tin means food ignores a new light that comes with the tin.
-- **Dopamine**: A chemical messenger that some nerve cells release. Some dopamine cells fire for surprising rewards. *e.g.* Some dopamine cells fire when juice comes without warning.
+- **Dopamine**: A chemical messenger that some nerve cells release. Some dopamine cells fire, which means send a quick signal, for surprising rewards. *e.g.* Some dopamine cells fire when juice comes without warning.
 - **Nerve cell**: A cell in the body that carries messages by tiny electrical and chemical signals. Another word is neuron. *e.g.* Nerve cells carry the message of a touch from your finger to your brain.
 - **Law of effect**: The idea that actions followed by good results become more likely. *e.g.* A cat who escapes a box by pulling a loop pulls the loop more quickly next time.
 - **Latent learning**: Learning that does not show until there is a reason to use it. *e.g.* You know the way to the shop from walking past, though nothing rewarded you for it.
@@ -51,14 +51,14 @@
 
 ## Explanations
 ### The world teaches in two main ways: by what comes before, and by what follows what you did · *defined*
-**Definition:** Conditioning means a learned link. Classical conditioning is learning that one thing predicts another, such as a sound before food. Operant conditioning is learning that an action leads to a result, such as pressing a lever and getting food.
+**Definition:** Learning a link means a being learns that two things go together. Scientists call this conditioning. Classical conditioning is learning that one thing comes before another, such as a sound before food. Operant conditioning is learning that an action leads to a result, such as pressing a lever and getting food.
 
 A dog hears a biscuit tin open, and her mouth waters before any biscuit appears. That is learning a signal: the sound has come before food many times. Another dog sits, and a biscuit follows. After some tries she sits more often. That is learning from a reward: her own action led to something. In the first kind, the dog does nothing to make the food come. In the second, her action matters. Real life mixes both. The next cards take them one at a time, then go on to copying and solving problems.
 - e.g. A child's mouth waters when she hears a tadka sizzling in the next room: a signal learned.
 - e.g. A street dog avoids a man who once threw a stone at her: the sight of him has become a signal.
 - e.g. A crow learns that tipping a loose bin lid opens a way to scraps: an action that led to a result.
 ### Pavlov found that a sound can make a dog's mouth water, if the sound comes before food · *defined*
-**Definition:** A conditioned signal is a sound, sight or smell that a being has learned to respond to. It came before something important, such as food. After many pairings, the body responds to the signal alone.
+**Definition:** A conditioned signal is a sound, sight or smell that a being has learned to answer. It came before something important, such as food. After many pairings, the body answers the signal alone.
 
 Ivan Pavlov, a Russian scientist, won a Nobel Prize in 1904 CE for his work on how the body digests food. He measured how much saliva dogs made when they ate. He noticed that his dogs began to drool when they saw the person who fed them, before any food came. So he tested it. He sounded a bell, a buzzer or a metronome just before giving food. After many pairings, the sound alone made a dog drool. The first drool needs no lesson. The drool to the sound is learned. His team collected saliva through a small opening made by an operation in a dog's cheek. We would not use that method today.
 - e.g. A dog drools at the sound of a bell that has come before food many times.
@@ -94,9 +94,9 @@ Does a link form whenever two things simply happen together? In 1967 CE the Amer
 - **Researchers who prefer to speak of expectations:** An animal who is surprised must have had a picture of what was coming. They say animals form expectations about the world.
 - **Researchers who prefer to speak only of links:** The rule can be written without any picture inside the animal. They say that adding 'expectation' goes beyond what the tests show.
 ### In monkeys, certain brain cells seem to signal the difference between what was expected and what came · *debated*
-**Definition:** Dopamine is a chemical messenger that some nerve cells release. In some tests, dopamine cells fire for a surprising reward, and fall silent when an expected reward does not come.
+**Definition:** Dopamine is a chemical messenger that some nerve cells release. A nerve cell 'fires' when it sends a quick signal. In some tests, dopamine cells fire for a surprising reward, and fall silent when an expected reward does not come.
 
-In the 1990s CE, Wolfram Schultz and colleagues recorded from single dopamine cells in the brains of monkeys. First, a drop of juice came with no warning, and the cells fired. After the monkey learned that a light came before the juice, the cells fired at the light, and no longer at the juice. If the light came and the juice did not, the cells paused when the juice should have come. So the cells seem to signal the gap between what was expected and what happened. Many scientists think this is how the brain carries out the surprise rule. Others think dopamine is more about wanting than about learning.
+The last card said that learning follows surprise. Can we see surprise inside a brain? In the 1990s CE, Wolfram Schultz and colleagues recorded from single dopamine cells in the brains of monkeys. First, a drop of juice came with no warning, and the cells fired. After the monkey learned that a light came before the juice, the cells fired at the light, and no longer at the juice. If the light came and the juice did not, the cells paused when the juice should have come. So the cells seem to signal the gap between what was expected and what happened. Many scientists think this is how the brain carries out the surprise rule. Others think dopamine is more about wanting than about learning.
 - e.g. A monkey's dopamine cells fire for juice she did not expect, and not for juice she did.
 - e.g. When expected juice does not come, the cells pause for a moment.
 - e.g. After learning, the cells fire at the light that comes before the juice.
@@ -105,7 +105,7 @@ In the 1990s CE, Wolfram Schultz and colleagues recorded from single dopamine ce
 ### Reward learning: Thorndike's cats and Skinner's boxes · *defined*
 **Definition:** Reinforcement is a result that makes the action before it more likely. Punishment is a result that makes the action before it less likely.
 
-In 1898 CE the American psychologist Edward Thorndike put hungry cats into puzzle boxes. To reach the fish outside, a cat had to pull a loop or press a lever. Cats made many random moves, and slowly found the one that worked. Over many tries the time to escape fell steadily. Thorndike called this the law of effect: actions followed by good results become more likely. In the 1930s CE, B. F. Skinner built a box for rats and pigeons, with a lever or a disc that gave a food pellet, and recorded every press. Reinforcement ties an action to its result. The action must come first.
+Now go back to the second kind of learning, from a reward. In 1898 CE the American psychologist Edward Thorndike put hungry cats into puzzle boxes. To reach the fish outside, a cat had to pull a loop or press a lever. Cats made many random moves, and slowly found the one that worked. Over many tries the time to escape fell steadily. Thorndike called this the law of effect: actions followed by good results become more likely. In the 1930s CE, B. F. Skinner built a box for rats and pigeons, with a lever or a disc that gave a food pellet, and recorded every press. Reinforcement ties an action to its result. The action must come first.
 - e.g. A pigeon pecks a disc and grain drops, so she pecks more often.
 - e.g. A dog sits and a biscuit follows, so sitting becomes more likely.
 - e.g. A rat learns that pressing a lever stops a mild buzz, so pressing becomes more likely.
@@ -121,7 +121,7 @@ How do you teach a pigeon to turn a full circle? You cannot wait for her to do i
 ### How often a reward comes decides how long a habit lasts · *defined*
 **Definition:** A schedule of reinforcement is the rule for when a reward comes. A reward that comes sometimes, at times that cannot be predicted, keeps behaviour going the longest.
 
-A rat gets food for every lever press. Then the food stops. The rat tries a few more times and gives up quickly. Another rat got food only after some presses, with the number changing each time. When the food stops, this rat goes on pressing for much longer. In 1957 CE, Charles Ferster and B. F. Skinner described many of these schedules in careful detail. So an unpredictable reward holds a habit the longest. This is why a slot machine and the pings of a phone are hard to put down. It is also why a trainer rewards every try while teaching, and only sometimes after.
+A rat gets food for every lever press. Then the food stops. The rat tries a few more times and gives up quickly. Another rat got food only after some presses, with the number changing each time. When the food stops, this rat goes on pressing for much longer. In 1957 CE, Charles Ferster and B. F. Skinner described many of these schedules in careful detail. So an unpredictable reward holds a habit the longest. This is why the pings of a phone are hard to put down. It is also why a trainer rewards every try while teaching, and only sometimes after.
 - e.g. A rat who got food for every press stops soon after food stops. A rat who got it now and then goes on much longer.
 - e.g. A crow who sometimes finds scraps at a window keeps checking it for weeks.
 - e.g. A phone that only sometimes shows a new message gets checked again and again.
@@ -137,7 +137,7 @@ Many trainers use rewards. Some use pain, loud noises or fear. In 2020 CE a team
 ### 'Superstition' in pigeons: did chance rewards teach them odd habits? · *debated*
 **Definition:** Suppose a reward comes at fixed times, whatever the animal does. Some animals then develop odd habits. Scientists argue about whether chance rewards taught them, or whether the habits come from the animals' own food-seeking.
 
-In 1948 CE, B. F. Skinner put hungry pigeons in boxes and gave them food every 15 seconds, whatever they did. Most of the pigeons developed odd habits. One turned in circles. One tossed her head. Another swung her head from side to side. Skinner said the pigeons acted as if their action had caused the food, as a person might do a lucky dance. In 1971 CE, John Staddon and Virginia Simmelhag watched again. They found that the odd actions were often natural food-seeking movements that came when food was due. So the pigeons may not have learned a superstition. They may have been doing what pigeons do as food draws near.
+Rewards can work even by chance. In 1948 CE, B. F. Skinner put hungry pigeons in boxes and gave them food every 15 seconds, whatever they did. Most of the pigeons developed odd habits. One turned in circles. One tossed her head. Another swung her head from side to side. Skinner said the pigeons acted as if their action had caused the food, as a person might do a lucky dance. In 1971 CE, John Staddon and Virginia Simmelhag watched again. They found that the odd actions were often natural food-seeking movements that came when food was due. So the pigeons may not have learned a superstition. They may have been doing what pigeons do as food draws near.
 - e.g. A pigeon turned in circles while waiting for the next food.
 - e.g. A person who wears the same shirt on a day their team won may do it again next time.
 - e.g. A bowler who rubs the ball in a special way before every over may feel it helps.
@@ -156,7 +156,7 @@ In 1930 CE, Edward Tolman and Charles Honzik at Berkeley put rats into a maze wi
 ### A being's own habits can beat the reward: instinctive drift · *defined*
 **Definition:** Instinctive drift is a trained animal's return to her own natural habits, even when they cost her the reward.
 
-Marian and Keller Breland trained raccoons to put coins into a small box for food. A raccoon who held two coins began to rub them together and dip them, instead of dropping them in, though this delayed her food. The Brelands reported this in 1961 CE and called it instinctive drift. Raccoons rub and dip food while feeding, and the coins had become like food in her behaviour. They found similar drift in pigs, who rooted the coins. So rewards do not write on a blank body. The body brings its own habits, and they pull. A body also seems ready to link a taste with later sickness, as the ice cream study under 'Mostly agreed' shows. That is a second case of what a body is ready to learn.
+Marian and Keller Breland trained raccoons to put coins into a small box for food. A raccoon who held two coins began to rub them together and dip them, instead of dropping them in, though this delayed her food. The Brelands reported this in 1961 CE and called it instinctive drift. Raccoons rub and dip food while feeding, and the coins had become like food in her behaviour. They found similar drift in pigs, who rooted the coins. So rewards do not write on a blank body. The body brings its own habits, and they pull.
 - e.g. A raccoon rubs coins together instead of dropping them into the box.
 - e.g. A pig roots a wooden coin along the ground instead of carrying it to a piggy bank.
 - e.g. A dog trained to fetch may still shake the toy as if she had caught prey.
@@ -165,7 +165,7 @@ Marian and Keller Breland trained raccoons to put coins into a small box for foo
 ### Copying is not one thing: going where others go, copying the result, or copying the move · *defined*
 **Definition:** Local enhancement is being drawn to a place where others are doing something. Emulation is copying the result and finding one's own way. Imitation is copying the move itself.
 
-In the 1920s CE in England, blue tits, small birds, began pecking through the foil tops of milk bottles left on doorsteps to drink the cream. The habit appeared in many towns and spread over the next decades. In 1949 CE James Fisher and Robert Hinde collected reports from across Britain. Did each bird watch another and copy the move? Or did she learn that bottles on steps were worth a visit, then find the trick alone? Both are possible. In the 1960s CE, a test was devised for the move itself. Budgerigars watched another bird open a food well with her beak or her foot. The watchers mostly used the same method.
+So far each animal learned from her own tries. Many also learn by watching others. In the 1920s CE in England, blue tits, small birds, began pecking through the foil tops of milk bottles left on doorsteps to drink the cream. The habit appeared in many towns and spread over the next decades. In 1949 CE James Fisher and Robert Hinde collected reports from across Britain. Did each bird watch another and copy the move? Or did she learn that bottles on steps were worth a visit, then find the trick alone? Both are possible. In the 1960s CE, a test was devised for the move itself. Budgerigars watched another bird open a food well with her beak or her foot. The watchers mostly used the same method.
 - e.g. A blue tit comes to a doorstep because she saw others there, then finds the bottle top by pecking.
 - e.g. A child sees someone get water from a tap and finds her own way to turn it.
 - e.g. A budgerigar who watched a beak-opener usually opens the food well with her beak.
@@ -199,7 +199,7 @@ In 2009 CE, Julian Finn, Tom Tregenza and Mark Norman reported on veined octopus
 - **Julian Finn and colleagues, in 2009 CE:** The octopus carried a shell for later use, which looks like planning for a future need. The researchers called it tool use in an animal without a backbone, and other scientists debate whether that name fits.
 - **Scientists who urge caution:** A shell used as a shelter may be an extension of what an octopus does with any object that can hide her. Having a plan in mind is a bigger claim than the video shows.
 ### How to read an animal's mind fairly: the rule of caution, and its critics · *debated*
-**Definition:** Morgan's canon says to explain an action by the simplest mental process that fits. Anthropodenial is a name for refusing to see the minds that animals may have.
+**Definition:** Morgan's canon is a rule: explain an action by the simplest mental process that fits. Anthropodenial is a name for refusing to see the minds that animals may have.
 
 In 1894 CE, the British psychologist Conwy Lloyd Morgan wrote a rule. Do not explain an action by a higher mental power if a lower one can explain it. It was meant to stop people from reading too much into an animal's actions. Frans de Waal, a Dutch-born primate scientist, argued in 1999 CE that over-caution is a mistake too. He called it anthropodenial, as if only human beings could think. Jain teaching, in the Tattvartha Sutra, chapter 2, sorts living beings by the senses they have, and says some have a mind. Scientists agree that we should test claims and not assume them, and still argue about where to start.
 - e.g. A dog who looks 'guilty' may be reading the owner's face, and not remembering a deed.
@@ -211,7 +211,7 @@ In 1894 CE, the British psychologist Conwy Lloyd Morgan wrote a rule. Do not exp
 ### A reward is not one thing: wanting, liking and learning may be separate · *idea*
 **Definition:** Researchers such as Kent Berridge argue that three things are different. They are the wish for something, the pleasure in having it, and the learning of what to do next. They seem to use different parts of the brain.
 
-When a rat tastes something sweet, she makes tongue movements that are much the same in babies and in many other mammals. Researchers read these as signs of liking. Kent Berridge and colleagues found that they could change a rat's 'wanting', meaning how hard she worked to reach sugar. The 'liking' signs when she tasted it did not change. So wanting and liking can come apart. The learning of what to do, from the surprise rule, may be a third thing. What each is like to the being who has it is not known. We can measure what she does, and we do not know how it feels.
+The first cards spoke of rewards as if a reward were one thing. When a rat tastes something sweet, she makes tongue movements that are much the same in babies and in many other mammals. Researchers read these as signs of liking. Kent Berridge and colleagues found that they could change a rat's 'wanting', meaning how hard she worked to reach sugar. The 'liking' signs when she tasted it did not change. So wanting and liking can come apart. The learning of what to do, from the surprise rule, may be a third thing. What each is like to the being who has it is not known. We can measure what she does, and we do not know how it feels.
 - e.g. A rat works harder for sugar after a brain change, though her tongue signs of liking stay the same.
 - e.g. A person can want a snack she knows she will not enjoy.
 - e.g. A bee may keep returning to a flower that no longer pays, while her learning has moved on.

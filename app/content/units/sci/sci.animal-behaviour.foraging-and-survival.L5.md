@@ -6,13 +6,13 @@
 **Intro.** *Look at a plate of rice and dal. The first spoonfuls are easy to pick up, and the last grains stick to the plate. Do you chase every grain? Why, or why not?* Every animal must decide where to feed, what to eat and when to stop. Most of these choices cost time, and some cost safety. Scientists ask a plain question: what is the best choice, and do animals seem to make it? Then they ask how an animal avoids becoming food. Some hide, some warn, and some copy another animal's look or sound. You will test the first question with your own hands today, and follow the second through butterflies, fireflies and birds.
 
 ## Learning outcomes
-0. I can say what a forager has to choose, and what it means for a choice to be the best one under a stated rule.
-1. I can explain, with numbers, why leaving a patch while some food is left can bring more food than emptying it.
-2. I can run the Patch Test, compare three rules and say what changes if the walk between bowls gets longer.
-3. I can explain how a hungry animal and a safe animal feed differently, and why.
-4. I can tell warning colours, a harmless copy and a shared warning apart, and explain why a copy fails if it becomes too common.
-5. I can describe three prey tricks and say which parts scientists still argue about.
-6. I can explain why communities that share a forest, a pond or a pasture make rules about taking.
+0. You will find out what choices an animal makes when she looks for food. You will see what it means for a choice to be the best one under a stated rule, such as 'most food for the time spent'.
+1. You will be able to show with numbers why leaving a patch of food while some is still left can bring more food than emptying it.
+2. You will run the Patch Test with bowls of rice and beans. You will compare three rules for moving between the bowls, and say what changes if the walk between bowls gets longer.
+3. You will find out why a hungry animal and a well-fed animal feed in different places, and what each is balancing.
+4. You will be able to tell three things apart. One is warning colours on a bad-tasting animal. One is a harmless copy of those colours. One is two bad-tasting animals sharing a warning. You will also see why a copy stops working if there are too many copies.
+5. You will find out about three tricks that prey use, such as eyespots, a dropped tail and a high leap. You will say which parts scientists still argue about.
+6. You will find out why people who share a forest, a pond or a pasture make rules about how much each may take.
 
 ## Terms
 - **Forage**: To look for food and gather or catch it. *e.g.* A bee forages for nectar and a crow forages in a market.
@@ -50,14 +50,14 @@
 
 ## Explanations
 ### Foraging is a string of choices, and scientists ask what the best choice would be · *defined*
-**Definition:** Optimal foraging theory asks what feeding choice would bring the most food for the time and risk. 'Optimal' means best under a stated rule, such as 'most energy each minute'. It is a tool for making predictions, and not a claim that animals calculate.
+**Definition:** Optimal foraging theory asks which feeding choice would bring the most food for the time and risk. 'Optimal' means best under a stated rule, such as 'most energy each minute'. It is a tool for making predictions, and not a claim that animals do sums.
 
-A forager has to choose where to feed, what to take and when to move on. Each choice costs time and energy, and sometimes safety. In 1966 CE, the American biologists Robert MacArthur, Eric Pianka and Merritt Emlen each wrote about this. They said natural selection should favour animals whose choices bring the most energy for the time spent. Animals whose choices were poor would have left fewer young. This was turned into models that make exact predictions, which can be tested with real animals. The next cards follow three of the main questions: what to eat, when to leave, and how to stay safe.
+A forager has to choose where to feed, what to take and when to move on. Each choice costs time and energy, and sometimes safety. In 1966 CE, the American biologists Robert MacArthur, Eric Pianka and Merritt Emlen each wrote about this. They said natural selection should favour animals whose choices bring the most energy for the time spent. Natural selection means that animals whose ways suited their life left more young, so those ways became common. Animals whose choices were poor left fewer young. This was turned into models that make exact predictions, which can be tested with real animals. The next cards follow three of the main questions: what to eat, when to leave, and how to stay safe.
 - e.g. A purple sunbird visits some flowers and skips others, and each visit costs her time and energy.
 - e.g. A goat nibbles one bush for a while and then moves to the next.
 - e.g. A crow in a market chooses which stall to watch and when to fly to the next.
 ### What to eat: a big meal that takes long to handle can pay less than a small one that is quick · *defined*
-**Definition:** The profit of a food item is the energy it gives divided by the time it takes to find, catch and eat it. A forager should take items with higher profit first, and take lower-profit items only when the best ones are scarce.
+**Definition:** The profit of a food item is the energy it gives, divided by the time it takes to find, catch and eat it. A forager should take items with higher profit first. She should take lower-profit items only when the best ones are scarce.
 
 Imagine a bird that can take a big grub that gives 10 units of energy and takes 2 seconds to handle. That is 5 units a second. Or a small grub that gives 2 units in half a second, which is 4 units a second. The big one is better, and she should skip the small one when big ones are common. In 1978 CE, Robert Elner and Roger Hughes watched shore crabs choose mussels. The crabs mostly took medium-sized mussels. Small ones gave too little, and the biggest took too long to crack. In 1977 CE, John Krebs and colleagues found that great tits took small items less often when big ones were plentiful.
 - e.g. A shore crab picks medium-sized mussels, and leaves the smallest and the biggest.
@@ -82,9 +82,9 @@ Imagine five flowers spread across a field. There are 120 ways to visit all five
 - e.g. There are 120 orders for five flowers, and over three million for ten.
 - e.g. A delivery person in a town finds a good order for her stops by trying a few and remembering which was quicker.
 ### Food against safety: a hungry or a safe animal feeds in different places · *defined*
-**Definition:** The giving-up density is the amount of food an animal leaves behind in a patch before she moves on. If a place feels risky, she leaves more behind.
+**Definition:** The giving-up density is the amount of food an animal leaves behind in a patch before she moves on. If a place is risky for her, she leaves more food behind.
 
-Feeding in the open costs safety, because a forager with her head down cannot watch for hunters. In the 1980s CE, Joel Brown and Burt Kotler set out trays of seeds mixed with sand for gerbils in the Negev desert. The gerbils picked seeds from the trays and left. The seeds left in a tray were a measure of how risky the place had felt. More was left in trays out in the open or in bright moonlight than in trays under bushes. A review by Steven Lima and Lawrence Dill in 1990 CE found the same pattern in many animals. Hungry animals take more risks than well-fed ones.
+Feeding in the open costs safety, because a forager with her head down cannot watch for hunters. In the 1980s CE, Joel Brown and Burt Kotler set out trays of seeds mixed with sand for gerbils in the Negev desert. The gerbils picked seeds from the trays and left. The seeds left in a tray showed how risky the place was for them. More was left in trays out in the open or in bright moonlight than in trays under bushes. A review by Steven Lima and Lawrence Dill in 1990 CE found the same pattern in many animals. Hungry animals take more risks than well-fed ones.
 - e.g. Gerbils left more seeds in trays in open ground than in trays under a bush.
 - e.g. More seeds were left on bright moonlit nights, when a hunter could see better.
 - e.g. A pigeon on a busy road eats a few grains and looks up, and one on a quiet roof eats longer.
@@ -118,7 +118,7 @@ The Hadza are people in Tanzania who still live partly by gathering and hunting.
 - **Kristen Hawkes and colleagues, in 1998 CE:** Older women's foraging fed their grandchildren, and so helped more of their family line to survive. This may be one reason why human women live long after they stop having children.
 - **Scientists who stress other causes:** The grandmother idea may be only part of the answer. Mothers, fathers and other relatives also share the work of feeding children, and many things shaped how long people live.
 ### Warning colours: bright means 'I taste bad' · *defined*
-**Definition:** Aposematism is the use of bright colours or patterns to warn hunters that an animal is bad to eat. A hunter who has tried one learns to avoid the colour.
+**Definition:** Warning colours are bright colours or patterns that tell hunters an animal is bad to eat. The scientific name for this is aposematism. A hunter who has tried one learns to avoid the colour.
 
 Why are some caterpillars and butterflies bright, when brown would hide them? In 1867 CE, Alfred Russel Wallace suggested to Charles Darwin that bright caterpillars were warning birds that they were bad to eat. In 1958 CE, Jane Van Zandt Brower tested this with blue jays and monarch butterflies. A jay that had eaten a monarch was sick and later refused monarchs. In India, the Plain Tiger caterpillar feeds on the milkweed plant called aak, which has bitter chemicals. The caterpillar stores those chemicals in her body, and the butterfly keeps them. The Crimson Rose and the Common Rose, two black-and-red butterflies, do the same with the poisons of the birthwort plants their caterpillars eat.
 - e.g. A blue jay that ate a monarch and was ill avoided monarchs afterwards.
@@ -138,10 +138,10 @@ In 1862 CE, the English naturalist Henry Walter Bates reported, after eleven yea
 ### A false signal works only while true signals are common · *defined*
 **Definition:** A copy is safe only because hunters have learned the real warning. If copies become more common than the real thing, the hunters learn that the look often means a tasty meal, and the copy stops being safe.
 
-Imagine a hunting bird who tries 10 butterflies with the warning pattern. Suppose 9 are toxic and 1 is a harmless copy. The bird gets sick 9 times in 10, and learns to avoid the pattern. The copy lives. Now suppose 1 is toxic and 9 are harmless copies. The bird gets a good meal 9 times in 10, and learns that the pattern means food. The copy is eaten. So a copy needs the real thing to be common. In 1862 CE, Bates argued this, and later tests have supported it. A drongo's false alarm calls work in the same way. They work only because most alarm calls are true.
+Imagine a hunting bird who tries 10 butterflies with the warning pattern. Suppose 9 are toxic and 1 is a harmless copy. The bird gets sick 9 times in 10, and learns to avoid the pattern. The copy lives. Now suppose 1 is toxic and 9 are harmless copies. The bird gets a good meal 9 times in 10, and learns that the pattern means food. The copy is eaten. So a copy needs the real thing to be common. In 1862 CE, Bates argued this, and later tests have supported it. The same holds for a false signal in sound. A drongo is a black bird of India. Some drongos give a false alarm call so that other birds fly off and leave their food. This works only because most alarm calls are true.
 - e.g. With 9 toxic and 1 copy, a bird learns to avoid the pattern.
 - e.g. With 1 toxic and 9 copies, a bird learns that the pattern means food.
-- e.g. A drongo's false alarm calls work only because most alarm calls are true.
+- e.g. Some drongos give a false alarm call, and it works only because most alarm calls are true.
 ### Two bad-tasting species can share one warning, and share the cost of teaching it · *defined*
 **Definition:** Müllerian mimicry is when two or more bad-tasting species look alike. A hunter needs to learn only one pattern, and each species loses fewer individuals while she learns.
 

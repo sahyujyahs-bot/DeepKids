@@ -12,23 +12,38 @@
   "art": "A marble on a tilted tray with three round blocks, two thin paths from nearly the same start ending far apart."
  },
  "outcomes": [
-  "I can name the main ways the air is measured: stations, balloons, satellites and radar.",
-  "I can explain how a weather model uses the readings to work out the next few days.",
-  "I can say why a perfect model would still go wrong after about two weeks.",
-  "I can explain what a set of many forecast runs tells us.",
-  "I can say how a probability forecast is judged over many days.",
-  "I can say why a season can be forecast better than a single day."
+  "You will find out which four numbers describe the air at any place, and why forecasters take them at one moment.",
+  "You will be able to name the main ways the air is measured: stations, weather balloons, satellites and radar.",
+  "You will be able to explain how a weather model, a computer program, cuts the sky into boxes and works out the next days.",
+  "You will be able to say why even a perfect model goes wrong after about two weeks. Tiny differences at the start grow, and this is called chaos.",
+  "You will find out what an ensemble is. It is a set of many forecasts started a little differently, and it shows how sure to be.",
+  "You will be able to say how a chance forecast, such as 70 out of 100, is judged. We count over many days, not one day.",
+  "You will find out why the weather of a whole season can be forecast better than the weather of one day."
  ],
  "explanations": [
+  {
+   "concept": "Four numbers describe the air at any place",
+   "status": "defined",
+   "definition": "The four numbers of weather are temperature, wind, humidity and air pressure.",
+   "description": "Temperature is how hot or cold the air is. Wind is how fast the air moves, and in which direction. Humidity is how much water vapour is in the air. Water vapour is water as an invisible gas. Air pressure is how hard the air above you pushes down on the ground. Air is light, but a very tall column of it has weight. These four numbers together tell a forecaster what the air at one place is doing. Change in them, such as falling pressure or rising humidity, is often the first sign of rain.",
+   "examples": [
+    "On a sticky afternoon in Chennai the humidity is high, and the air feels wet on your skin.",
+    "A phone app usually shows temperature and wind, and sometimes humidity.",
+    "When a storm is coming, the air pressure often falls for a day or two before the rain."
+   ],
+   "perspectives": [],
+   "one_view": "The four numbers are agreed measurements, and every weather office in the world uses them.",
+   "art": "A town square with four small instruments: a thermometer, a wind vane, a damp-cloth hygrometer and a pressure gauge, each with a label.",
+   "context": "This card says what the four numbers are, so the next card can say why forecasters need them from many places at once."
+  },
   {
    "concept": "A forecast starts with a snapshot of the air at one moment",
    "status": "defined",
    "definition": "A weather snapshot is a set of readings of temperature, pressure, humidity and wind, taken at many places at the same moment.",
-   "description": "Before anyone can say what the air will do, they must know what it is doing now. Four numbers describe the air at a place: temperature, air pressure, humidity and wind. One set of four numbers at your home is not enough. The air that will rain on you tomorrow is somewhere else today. So forecasters collect the four numbers from thousands of places, all taken at the same moment. The world agrees on fixed times for this, such as midnight and noon on the clock of Greenwich in London. A map made from readings taken at the same moment is like one photograph of the whole sky.",
+   "description": "Now you know the four numbers for one place. But one set of four numbers at your home is not enough. The air that will rain on you tomorrow is somewhere else today. So forecasters collect the four numbers from thousands of places, all at the same moment. The world agrees on fixed times for this, such as midnight and noon by the clock of Greenwich. Greenwich is a place in London that the world uses as its zero line for time. A map made from readings taken at one moment is like one photograph of the whole sky.",
    "examples": [
     "India's weather office takes readings at fixed times each day, so a reading from Chennai and one from Delhi describe the same moment.",
-    "Photographs of a cricket match taken a minute apart would show different fielders. Readings taken at different times would give a wrong picture of the air in the same way.",
-    "Two of the four numbers, temperature and wind, are the ones a phone app shows."
+    "Photographs of a cricket match taken a minute apart would show different fielders. Readings taken at different times would give a wrong picture of the air in the same way."
    ],
    "perspectives": [],
    "one_view": "Taking readings together at fixed hours is a worldwide agreement, and no serious rival method exists.",
@@ -41,7 +56,7 @@
    "definition": "A weather station is a place with instruments that read the air near the ground. Ships and floating buoys do the same at sea.",
    "description": "Weather stations stand in towns, airports, farms and on hilltops. Automatic ones send a reading every few minutes without anyone there. Ships and buoys report from the sea. But the Earth is large. Seven-tenths of its surface is ocean, and ships follow a few busy routes. Mountains, deserts, forests and the poles have few stations. In these gaps, nobody has a reading. The air in a gap is a blank on the map, and the computer must guess it from the readings around. A gap of a few hundred kilometres over the Bay of Bengal can hide the start of a storm.",
    "examples": [
-    "India has a network of automatic weather stations, and a cyclone forming far out in the Bay of Bengal may be far from all of them.",
+    "India has a network of automatic weather stations. A cyclone forming far out in the Bay of Bengal may be far from all of them.",
     "Ocean buoys anchored in the Indian Ocean are looked after by Indian institutes such as the National Institute of Ocean Technology in Chennai.",
     "Ships passing through send readings even when they are not weather ships."
    ],
@@ -84,7 +99,7 @@
    "concept": "Radar sees rain inside a storm, and where it is moving",
    "status": "defined",
    "definition": "Weather radar sends out radio waves. Raindrops send a small part back, and the radar uses it to find where rain is and how it moves.",
-   "description": "A satellite sees the top of a cloud. A radar sees the rain inside and below it. The radar turns slowly, sends a short burst of radio waves, and listens. The longer the echo takes to return, the farther the rain. The stronger the echo, the heavier the rain. Doppler radars also notice a small change in the returning wave, which shows whether the raindrops move towards the radar or away. So the radar can show how fast the air is moving inside a storm. A radar reaches only a few hundred kilometres, so many radars are placed in a ring.",
+   "description": "A satellite sees the top of a cloud. A radar sees the rain inside and below it. The radar turns slowly, sends a short burst of radio waves, and listens. The longer the echo takes to return, the farther the rain. The stronger the echo, the heavier the rain. Doppler radars also notice a small change in the returning wave. It is like an ambulance siren, which sounds higher as it comes towards you and lower as it goes away. In the same way, the change shows whether raindrops move towards the radar or away. So the radar can show how fast the air is moving inside a storm. A radar reaches only a few hundred kilometres, so many radars are placed in a ring.",
    "examples": [
     "India has a chain of Doppler radars along its coasts and in its cities. They watch cyclones come ashore.",
     "A thunderstorm over a city can build in under an hour. Radar can show its heavy core before it arrives.",
@@ -96,13 +111,13 @@
    "context": "This card shows how forecasters look inside storms."
   },
   {
-   "concept": "A weather model cuts the air into boxes and works out each box, step by step",
+   "concept": "A weather model cuts the air into boxes and works out each box a few minutes ahead, again and again",
    "status": "defined",
    "definition": "A weather model is a computer program. It divides the air into a grid of boxes. Then it uses the laws of motion and heat to work out how each box changes over a few minutes.",
    "description": "Imagine the whole sky as a huge stack of boxes. A model's boxes are about 10 kilometres wide, and there are about a hundred layers on top of each other. That makes hundreds of millions of boxes. Each box starts with the readings of the snapshot. The program then asks, for each box: how does the wind push the air in? How does the Sun heat the air? How much water turns into cloud? Then it moves the whole sky ahead by a few minutes. It does this again and again, thousands of times, until it reaches tomorrow and the days after. This takes some of the fastest computers in the world.",
    "examples": [
-    "India runs its own models at the Indian Institute of Tropical Meteorology in Pune and at the National Centre for Medium Range Weather Forecasting in Noida.",
-    "A forecast for 10 days ahead means thousands of small steps. A small mistake at the start is carried through all of them.",
+    "India runs its own models at the Indian Institute of Tropical Meteorology in Pune. It also runs them at the National Centre for Medium Range Weather Forecasting in Noida.",
+    "A forecast for 10 days ahead means thousands of short jumps ahead. A small mistake at the start is carried through all of them.",
     "The laws used are ones a school child meets. Air pushed by pressure moves, hot air rises, and water vapour turns to drops when it cools."
    ],
    "perspectives": [],
@@ -114,8 +129,9 @@
    "concept": "A weather forecast was first worked out by hand, and it came out wrong",
    "status": "defined",
    "definition": "Numerical weather prediction means working out the weather ahead by calculation from the laws of physics.",
-   "description": "In 1904 CE the Norwegian scientist Vilhelm Bjerknes said that forecasting was a problem of physics: know the air now, and calculate it forward. In 1922 CE the English scientist Lewis Fry Richardson published a try. He worked out, by hand, how the air over Europe would change in 6 hours. It took him weeks. His answer was far off. It said the pressure would rise sharply, and in fact it hardly changed. The mistake did not come from his method. It came from the readings he began with, which did not fit together. His idea was right, and the first working computer forecast came in 1950 CE. Richardson also pictured a hall with 64,000 people, each working out one box, so the sums could keep up with the weather.",
+   "description": "Could anyone work out tomorrow's weather by sums alone? About a hundred years ago, one scientist tried it by hand. In 1904 CE the Norwegian scientist Vilhelm Bjerknes said that forecasting was a problem of physics: know the air now, and calculate it forward. In 1922 CE the English scientist Lewis Fry Richardson published a try. He worked out, by hand, how the air over Europe would change in 6 hours. It took him weeks. His answer was far off. It said the pressure would rise sharply, and in fact it hardly changed. The mistake did not come from his method. It came from the readings he began with, which did not fit together. His idea was right, and the first working computer forecast came in 1950 CE.",
    "examples": [
+    "Richardson also pictured a hall with 64,000 people, each working out one box, so the sums could keep up with the weather.",
     "Richardson had worked as a driver with an ambulance unit in France in the First World War. He did much of the sums in rest periods, and some of his papers were lost for a time.",
     "The first computer forecast in 1950 CE used a machine called ENIAC. Klara Dan von Neumann was one of the people who set up its instructions.",
     "A modern supercomputer does Richardson's whole forecast in less than a second."
@@ -128,8 +144,8 @@
   {
    "concept": "A model needs its starting numbers made to fit together before it can run",
    "status": "defined",
-   "definition": "Data assimilation is the step that blends new readings with the model's own last forecast, to give the best starting picture of the air.",
-   "description": "Readings come from different places, at slightly different times, from different instruments. Some are a little wrong. Gaps are guessed. If all this is put straight into a model, the boxes do not fit each other. Wind blowing into a box with no way out makes nonsense. That was Richardson's trouble. So forecasters do a step before each forecast. They take the model's own forecast for this time, which has no gaps. They nudge it towards the new readings, and weigh each reading by how much they trust it. The result is the best picture of the air now, and it is a blend, never a pure measurement. A very large part of a forecaster's work is in this step.",
+   "definition": "Data assimilation is the job that blends new readings with the model's own last forecast, to give the best starting picture of the air.",
+   "description": "Readings come from different places, at slightly different times, from different instruments. Some are a little wrong. Gaps are guessed. If all this is put straight into a model, the boxes do not fit each other. Wind blowing into a box with no way out makes nonsense. That was Richardson's trouble. So forecasters do one more job before each forecast. They take the model's own forecast for this time, which has no gaps. They nudge it towards the new readings, and weigh each reading by how much they trust it. The result is the best picture of the air now, and it is a blend, never a pure measurement. A very large part of a forecaster's work is in this step.",
    "examples": [
     "A large weather centre receives hundreds of millions of readings a day and uses tens of millions of them, most from satellites. Each is weighed by how far to trust it.",
     "A reading from a station that has been faulty for a week is trusted less.",
@@ -144,8 +160,9 @@
    "concept": "Tiny differences at the start grow into big differences later",
    "status": "defined",
    "definition": "Chaos in weather means that two starts which differ by a very small amount can lead to forecasts that, after some days, look nothing alike.",
-   "description": "In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle, typing in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after a few months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums. If an error doubled every day, a 1 degree mistake would become 2, 4, 8 and 16 degrees in four days. That is only an example. In real air the growth is different in different places.",
+   "description": "Why can even a perfect model not see far ahead? Because tiny differences at the start grow. In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle. He typed in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after a few months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums.",
    "examples": [
+    "Imagine a mistake that doubles every day. A 1 degree mistake becomes 2, 4, 8 and 16 degrees in four days. This is only an example, because in real air the growth is different in different places.",
     "In 1972 CE Lorenz gave a talk at a meeting of American scientists. The title of the talk, which a colleague suggested, asked: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? It made the 'butterfly effect' a famous phrase.",
     "The model has no chance in it at all. The same start always gives the same forecast.",
     "A pencil balanced on its point falls to the left or right, and the smallest push decides which."
@@ -186,7 +203,7 @@
    "examples": [
     "Cyclone track maps show a 'cone'. It is wider far from today, because the runs spread out.",
     "Cyclone Fani in 2019 CE was forecast days before she crossed the Odisha coast, and over a million people were moved to shelters.",
-    "The ensemble was a way to use chaos instead of fighting it."
+    "Forecasters cannot remove chaos. The ensemble uses it, because the spread of the runs shows how sure to be."
    ],
    "perspectives": [],
    "one_view": "Ensembles are used by all major weather offices.",
@@ -227,7 +244,7 @@
    "concept": "The sea keeps its heat for months, so some things can be forecast months ahead",
    "status": "defined",
    "definition": "A seasonal forecast says whether a coming season is likely to be wetter, drier, hotter or cooler than usual. It does not say what a single day will do.",
-   "description": "The detail of the air is lost in about two weeks. The ocean keeps its heat for months. A large body of water holds its heat for months, and warm or cool patches change the weather above for a season. So forecasters cannot say whether it rains on 14 July. They can say whether the monsoon of that year is likely to be stronger or weaker. They watch the Pacific and Indian oceans, and their numbers are given as chances. These forecasts are less sure than tomorrow's, and they sometimes fail. India's weather office gives its first monsoon forecast in April. So the limit on the day-to-day weather and the skill for the season come from the same fact, that different things change at different speeds.",
+   "description": "The detail of the air is lost in about two weeks. The ocean keeps its heat for months. A large body of water holds its heat for months, and warm or cool patches change the weather above for a season. So forecasters cannot say whether it rains on 14 July. They can say whether the monsoon of that year is likely to be stronger or weaker. They watch the Pacific and Indian oceans, and their numbers are given as chances. These forecasts are less sure than tomorrow's, and they sometimes fail. India's weather office gives its first monsoon forecast in April. So the limit on the day-to-day weather and the better forecasts for a season come from the same fact, that different things change at different speeds.",
    "examples": [
     "A forecast that the monsoon will be 'normal' tells a farmer less than a forecast for the next two weeks.",
     "Ocean heat is why forecasters watch El Niño, a warm patch of the Pacific that can change the monsoon.",
@@ -242,7 +259,7 @@
    "concept": "Computer programs that learn from old weather are now forecasting too",
    "status": "debated",
    "definition": "An AI weather model is a computer program that finds patterns in decades of past weather. It uses them to forecast, without working out the laws of physics step by step.",
-   "description": "Since 2022 CE, several research teams have built programs trained on about 40 years of past weather maps. Examples include Pangu-Weather, FourCastNet and GraphCast. Once trained, they make a 10-day forecast in about a minute on one machine, where the physics models need a supercomputer for hours. In tests, some beat the old models on many measures. But these programs have no physics inside them. Some forecasters worry that they may fail in rare events such as a record cyclone, because the program has not seen anything like it. So weather offices test them carefully, and some now run them next to the old models.",
+   "description": "Since 2022 CE, several research teams have built programs trained on about 40 years of past weather maps. Training means showing the program the maps again and again, until it learns which patterns come before which weather. Examples include Pangu-Weather, FourCastNet and GraphCast. Once trained, they make a 10-day forecast in about a minute on one machine, where the physics models need a supercomputer for hours. In tests, some beat the old models on many measures. But these programs have no physics inside them. Some forecasters worry that they may fail in rare events such as a record cyclone, because the program has not seen anything like it. So weather offices test them carefully, and some now run them next to the old models.",
    "examples": [
     "A physics model and an AI model may be used together, and when they agree the forecast is trusted more.",
     "An AI model learns from the physics models' own past results, so it depends on them.",
@@ -269,9 +286,9 @@
    "concept": "Is two weeks a wall that no instrument can break?",
    "status": "debated",
    "definition": "Scientists agree that errors grow. They do not agree on exactly how far ahead the details of daily weather can ever be seen.",
-   "description": "Lorenz estimated about two weeks as the limit of daily weather. Many forecasters accept this as a rough wall. Good models now give useful guidance for about 7 to 10 days, and every ten years this has gained about a day. Some researchers hope that clever methods will push the skill a little beyond. They point to slow, wide patterns in the tropics. The pulses that bring the active and break spells of the monsoon can be forecast for several weeks. Others say that smaller storms will always lose their predictability fast, whatever the instruments. Both say the same thing about the first week: there is still much room to improve.",
+   "description": "Lorenz estimated about two weeks as the limit of daily weather. Many forecasters accept this as a rough wall. Good models now give useful guidance for about 7 to 10 days, and every ten years this has gained about a day. Some researchers hope that clever methods will push the limit a little further. They point to slow, wide patterns in the tropics. The pulses that bring the active and break spells of the monsoon can be forecast for several weeks. Others say that smaller storms will always lose their predictability fast, whatever the instruments. Both say the same thing about the first week: there is still much room to improve.",
    "examples": [
-    "Between the wall and today's skill there are still several days to win.",
+    "Today's forecasts reach about a week. The wall is at about two weeks, so there are still several days to win.",
     "A forecast of the weekly average rain for the next four weeks is already being issued in India.",
     "Better instruments cannot remove chaos, they can only push the start of the problem a little later."
    ],
@@ -296,7 +313,7 @@
  "agreed": [
   {
    "text": "Weather forecasts for 5 days ahead today are about as good as forecasts for 1 day ahead were in about 1980.",
-   "evidence": "The European Centre for Medium-Range Weather Forecasts and other offices keep scores of their forecasts every day for decades. The skill of the 5-day forecast has risen steadily."
+   "evidence": "The European Centre for Medium-Range Weather Forecasts and other offices keep scores of their forecasts every day for decades. The accuracy of the 5-day forecast has risen steadily."
   },
   {
    "text": "Weather balloons rise to about 30 kilometres. They show that the air stops getting colder above a certain height, about 11 kilometres over Europe and about 16 over India.",
@@ -320,7 +337,7 @@
    "claim": "The Moon and planets can forecast the weather months ahead.",
    "who": "Traditional almanacs in many cultures, and some modern writers",
    "for": "The Moon does move the tides, and some people have kept long diaries that seem to match.",
-   "against": "Careful tests of long diaries and almanacs against measured weather have not found skill beyond chance for daily weather. Weather offices do not use them.",
+   "against": "Careful tests of long diaries and almanacs against measured weather have not found success beyond chance for daily weather. Weather offices do not use them.",
    "status": "rejected",
    "context": "This is here because many families hold such sayings, and the way to test them is to keep score."
   },
@@ -646,7 +663,7 @@
   },
   {
    "term": "Data assimilation",
-   "meaning": "The step that blends new readings with the model's own last forecast, to make the best starting picture.",
+   "meaning": "The job that blends new readings with the model's own last forecast, to make the best starting picture.",
    "example": "A faulty station's reading is trusted less when it is blended in.",
    "art": "A simple labelled drawing of this scene: a faulty station's reading is trusted less when it is blended in."
   },
@@ -1150,7 +1167,7 @@
      "say": "If each box becomes half as wide, how many new boxes fit inside one old box? What would the computer need?",
      "kid": "Halve the width. Count the small boxes inside one big box.",
      "adult": false,
-     "parent": "The answer is 4, since the box is 2 times as long and 2 times as wide. Smaller boxes also need smaller time steps, so the work grows by more than 4 times.",
+     "parent": "The answer is 4, since the box is 2 times as long and 2 times as wide. Smaller boxes also need shorter jumps, so the work grows by more than 4 times.",
      "think": "Four times the boxes, plus more steps in time. Why does that need a faster computer?"
     }
    ]
@@ -1496,7 +1513,7 @@
     },
     {
      "t": "mcq",
-     "p": "A forecast for 8 days ahead needs thousands of steps. What does that mean for a tiny error at the start?",
+     "p": "A forecast for 8 days ahead needs thousands of short jumps. What happens to a tiny error at the start?",
      "opts": [
       "It vanishes after the first step",
       "It is carried through every step",
@@ -1518,7 +1535,7 @@
      "t": "write",
      "p": "In your own words, say why even a perfect computer cannot forecast a month of daily weather.",
      "lines": 3,
-     "a": "A good answer says that nobody can measure the start exactly. A tiny error grows with every step until the forecast is nothing like the real weather. It may mention chaos and about two weeks.",
+     "a": "A good answer says that nobody can measure the start exactly. A tiny error grows with every jump until the forecast is nothing like the real weather. It may mention chaos and about two weeks.",
      "why": "The rules are exact, but the start can never be exact. Errors grow and the detail is lost after about two weeks.",
      "outcome": 2
     },
@@ -1998,7 +2015,7 @@
    ],
    "a": 2,
    "why": "A balloon lifts instruments through the sky and sends readings by radio. A station, a buoy and a rain gauge sit near the ground or sea.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2011,7 +2028,7 @@
    ],
    "a": 0,
    "why": "A satellite looks down on the whole sea at once. Land stations and gauges only read the place where they stand.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2024,7 +2041,7 @@
    ],
    "a": 3,
    "why": "A snapshot is like one photograph. Readings taken at different times show the air in different places and would not fit together.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2037,11 +2054,11 @@
    ],
    "a": 1,
    "why": "A feature smaller than a box is hidden inside one number. The model has to guess what such clouds do, which is one cause of a wrong forecast.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "Why does a model need thousands of small steps to forecast ten days ahead?",
+   "p": "Why does a model need thousands of short jumps to forecast ten days ahead?",
    "opts": [
     "Each step is a different weather office",
     "Computers can only count to a few minutes",
@@ -2050,7 +2067,7 @@
    ],
    "a": 3,
    "why": "The laws of motion and heat are used to move every box ahead a few minutes. The result of each step becomes the start of the next.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2063,7 +2080,7 @@
    ],
    "a": 0,
    "why": "Wind blowing into a box with no way out makes nonsense. Blending gives a start that fits together and is trusted by how good each reading is.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2076,7 +2093,7 @@
    ],
    "a": 2,
    "why": "This is chaos. The same start would give the same forecast every time, but a tiny difference at the start can grow into a big one.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2089,14 +2106,14 @@
    ],
    "a": 1,
    "why": "More and better readings improve the starting picture. They cannot remove the growth of errors, and they do not change the boxes.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "truefalse",
    "p": "If the weather follows exact rules, a perfect computer could forecast the daily weather a year ahead.",
    "a": false,
    "why": "False. Nobody can measure the start to every last decimal, and tiny errors grow. So even a perfect model fails after about two weeks.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2109,7 +2126,7 @@
    ],
    "a": 3,
    "why": "Most runs agree, so small errors did not change the track much. A few runs elsewhere still show some doubt, so she keeps watching.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2122,7 +2139,7 @@
    ],
    "a": 2,
    "why": "The spread is information. It tells people how unsure the best forecast is, so they can prepare in both places.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2135,7 +2152,7 @@
    ],
    "a": 1,
    "why": "20 per cent of 50 is 10, and 10 days were wet. A reliable forecaster is judged over many days of the same chance.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2148,7 +2165,7 @@
    ],
    "a": 3,
    "why": "A forecast of 90 out of 100 is expected to be dry about 1 day in 10. Only many such days show whether her numbers are honest.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2161,7 +2178,7 @@
    ],
    "a": 0,
    "why": "Big, slow patterns such as a whole season can be forecast as an average. Small, quick things lose their detail within hours or days.",
-   "outcome": 5
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2174,7 +2191,20 @@
    ],
    "a": 2,
    "why": "Warm or cool patches in the sea last for months and change the weather above them, so they carry a kind of memory.",
-   "outcome": 5
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Humidity is one of the four numbers that describe the air. What does it tell you?",
+   "opts": [
+    "How hard the air above pushes on the ground",
+    "How much water vapour is in the air",
+    "How fast the air is moving",
+    "How hot or cold the air is"
+   ],
+   "a": 1,
+   "why": "Humidity is the amount of water vapour, the invisible gas form of water, in the air. Pressure, wind and temperature are the other three numbers.",
+   "outcome": 0
   }
  ],
  "applications": [

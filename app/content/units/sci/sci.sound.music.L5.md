@@ -6,12 +6,12 @@
 **Intro.** *Press a stretched string at its middle and pluck half of it. The note jumps up. Now hold a ruler over a table's edge, flick it, then flick it again with half as much sticking out. The note jumps up again. Is it by the same amount?* Many people learn the rule 'half the length, double the note' and think it belongs to music itself. Today you will test it on a string and on a ruler, and be surprised. Then you will look at the patterns that music is built from: steps of pitch, counted beats and returning phrases. Last, you will ask what makes a sound pleasant or unpleasant, and whether the answer is in the sound or in the listener.
 
 ## Learning outcomes
-0. I can explain that halving a string's length doubles its pitch and gives an octave, and say how a ruler differs.
-1. I can say how our ears count pitch steps by multiplying, not adding.
-2. I can describe a scale as a pattern of steps, and compare Indian and Western scales built from the same twelve positions.
-3. I can count a rhythm cycle, and work out how a phrase repeated three times can land back on the first beat.
-4. I can sort sounds as pleasant or unpleasant and give two reasons that come from the sound and one that comes from the listener.
-5. I can say why 'pleasant' is not decided by the sound alone.
+0. You will be able to explain that halving a string's length doubles its pitch, so the note rises by one octave. You will also see how a ruler differs.
+1. You will be able to say why our ears count steps of pitch by multiplying and not by adding.
+2. You will be able to describe a scale as a pattern of steps, and to compare Indian and Western scales built from the same twelve positions.
+3. You will be able to count a rhythm cycle, and to work out how a phrase played three times can land exactly on the first beat.
+4. You will be able to sort sounds into pleasant and unpleasant. You will give two reasons that come from the sound and one that comes from the listener.
+5. You will be able to explain why 'pleasant' is not decided by the sound alone.
 
 ## Terms
 - **Pitch**: How high or low a note sounds. It is set by the frequency. *e.g.* A thin string gives a higher pitch than a thick one.
@@ -42,9 +42,17 @@
 - **Veena**: A long-necked Indian string instrument with frets, played by plucking. *e.g.* The Thanjavur veena is made in Thanjavur in Tamil Nadu.
 - **Rasa**: A lasting mood that art can bring to a listener, such as love, wonder or calm. The idea is from old Indian writing on art. *e.g.* A song of calm gives a listener the rasa of peace.
 - **Pressure**: How hard something pushes on a surface. A pressure cooker keeps steam pushing on its walls. *e.g.* When you press a balloon, the air inside pushes back on the rubber.
-- **Energy**: A word scientists use for what lets things move, heat up or change. There is no final definition. We use it as a number that stays the same when things change. *e.g.* A struck string has energy of movement that it hands on to the air as sound.
+- **Energy**: What lets things move, heat up or change. There is no final definition of it. A swinging bell has it, and hands it on to the air as sound. *e.g.* A struck string has energy of movement that it hands on to the air as sound.
+- **Vibration**: A quick back-and-forth shaking, such as a plucked string or a tabla skin makes. *e.g.* Touch a ringing bell lightly and you can feel it buzz. The buzz is its vibration.
 
 ## Explanations
+### Sound starts as a vibration, and its frequency sets how high the note sounds · *defined*
+**Definition:** A vibration is a quick back-and-forth shaking. Its frequency is the number of shakes in one second. A higher frequency gives a higher note.
+
+A tabla skin, a rubber band and a veena string all make sound by shaking quickly back and forth. That shaking is a vibration. The number of shakes in one second is the frequency, counted in hertz. A higher frequency sounds like a higher note, and how high a note sounds is its pitch. Pluck a thin veena string and a thick one. The thin one shakes more times each second, so its note is higher. The next cards use this to look at the patterns that music is made from.
+- e.g. A small ghungroo bell rings higher than a big temple bell, because the small one shakes more times each second.
+- e.g. Tap a dholak skin near the edge and then near the middle. The note changes because the skin shakes at a different rate.
+- e.g. Press a rubber band against a table, pluck it and then shorten it. A shorter band shakes faster and sounds higher.
 ### Halving the length of a string doubles its pitch, and halving again quadruples it · *defined*
 **Definition:** With the same tension and thickness, a string half as long makes a note with twice the frequency, which is one octave higher.
 
@@ -62,28 +70,29 @@ Hold a thin steel ruler firmly over a table edge with 20 centimetres sticking ou
 ### A bar rings four times faster when halved because it becomes eight times stiffer and half as heavy · *defined*
 **Definition:** A shorter bar is much harder to bend. How fast it rings depends on how stiff it is compared with how heavy it is.
 
-Try bending a long ruler and then a short piece of the same ruler. The short one resists much more. Halve the length, and the bar is eight times harder to bend but only half as heavy. For its weight, it is eight divided by a half, which is sixteen times stiffer. A bar's ringing rate follows the square root of that number, and the square root of 16 is 4. So the bar rings four times as fast. A string works differently. Its pull comes from its tension, and that does not change when the string is shortened. So halving the string halves the time of each swing. The Class 4 lesson showed that stiffness and weight set the speed of sound. The same pair decides here.
+Try bending a long ruler and then a short piece of the same ruler. The short one resists much more. Halve the length, and the bar is eight times harder to bend but only half as heavy. For its weight, it is eight divided by a half, which is sixteen times stiffer. A bar's ringing rate follows the square root of that number. The square root of 16 is 4, because 4 times 4 is 16. So the bar rings four times as fast. A string works differently. Its pull comes from its tension, which is how tightly it is pulled. The tension does not change when the string is shortened. So halving the string halves the time of each swing. The Class 4 lesson showed that stiffness and weight set the speed of sound. The same pair decides here.
 - e.g. A long plank across two bricks bends under a person. A short piece of the same plank hardly bends at all.
 - e.g. A smaller drum of the same kind sounds higher than a larger one, because a smaller skin rings faster.
 - e.g. In a set of tuned bars, the longest bar is the lowest and gets much longer than the highest bar.
 ### Our ears count in ratios, so every octave sounds like the same size of step · *defined*
 **Definition:** We hear the same musical step whenever the frequency is multiplied by the same number. We do not hear steps by the difference in hertz.
 
-The jump between 110 and 220 hertz is one octave, and so is the jump between 880 and 1,760. The first jump adds 110 hertz and the second adds 880, which is eight times more, yet both sound like the same size of step. The ear counts how many times the pitch has been multiplied, and not how many hertz have been added. That is why a piano's keys are equally spaced but their frequencies are not. A piano's lowest note is about 27.5 hertz and its highest about 4,186. That is a factor of roughly 150, or roughly seven doublings, spread over 88 keys. In the 1800s Ernst Weber and Gustav Fechner found that many senses, including sight, respond to ratios.
+The jump between 110 and 220 hertz is one octave, and so is the jump between 880 and 1,760. The first jump adds 110 hertz and the second adds 880, which is eight times more, yet both sound like the same size of step. The ear counts how many times the pitch has been multiplied, and not how many hertz have been added. That is why a piano's keys are equally spaced but their frequencies are not. A piano's lowest note is about 27.5 hertz and its highest about 4,186. That is about 150 times higher, or roughly seven doublings, spread over 88 keys.
 - e.g. Sa in the three octaves of a singer might be 110, 220 and 440 hertz. Each is a doubling, and each sounds like the same step.
 - e.g. A tune sung higher or lower still sounds like the same tune, because every ratio between the notes is kept.
-- e.g. A ladder of loudness works the same way. Loudness works in ratios too. A sound with 10 times the power is heard as about twice as loud. That is a rule of thumb, and not an exact law.
+- e.g. Loudness works in ratios too. A sound with 10 times the power is heard as about twice as loud. That is a rule of thumb, and not an exact law.
+- e.g. In the 1800s Ernst Weber and Gustav Fechner found that many senses, including sight, respond to ratios.
 ### Twelve equal steps lead from one sa to the next, and each step multiplies the pitch by about 1.06 · *defined*
 **Definition:** Each of the twelve steps multiplies the frequency by about 1.0595. Twelve of them together multiply it by exactly 2.
 
-Take the note A at 440 hertz. Multiply by 1.0595 and you get 466.2 hertz. Multiply again and you get 493.9. Again, and you get 523.3, a note called C. Twelve such steps bring you to 880, exactly double. The number 1.0595 is the one that gives 2 when it is multiplied by itself twelve times. A harmonium or a piano is tuned in these twelve equal steps. A harmonium with a scale changer moves every note up by the same ratio, which is why a song keeps its tune. The Class 4 lesson told how this tuning was worked out in 1584 CE.
+Our ears count in ratios, so music cuts one octave into twelve equal steps. Take the note A at 440 hertz. Multiply by 1.0595 and you get 466.2 hertz. Multiply again and you get 493.9. Again, and you get 523.3, a note called C. Twelve such steps bring you to 880, exactly double. The number 1.0595 is the one that gives 2 when it is multiplied by itself twelve times. A harmonium or a piano is tuned in these twelve equal steps. A harmonium with a scale changer moves every note up by the same ratio, which is why a song keeps its tune. The Class 4 lesson told how this tuning was worked out in 1584 CE.
 - e.g. Starting from A at 440 hertz, the next notes are 466.2, 493.9 and 523.3. Each is the one before times 1.0595.
 - e.g. A harmonium's scale changer lets a singer move the whole scale up a few steps. The song keeps its shape and sits where the voice is comfortable.
 - e.g. Singing sa re ga from any starting note keeps the same ratios.
 ### The octave holds twelve positions, and Indian music names them with seven main notes and five variants · *defined*
 **Definition:** Seven main notes, four lowered forms and one raised form together give twelve positions in each octave.
 
-Count the steps from one sa to the next sa. There are twelve. Indian music names them using seven main notes and variants. Re, ga, dha and ni each have a lowered form, called komal. Ma has a raised form, called tivra. Sa and pa have no variants. That makes seven plus four plus one, which is twelve. In Carnatic music the names are ri, ga, dha and ni, each in more than one form, and two forms of ma. Some forms share the same position, so the count of positions is still twelve. A raga uses some of these twelve notes, and not others.
+Now we name those twelve positions, as Indian music does. Count the steps from one sa to the next sa. There are twelve. Indian music names them using seven main notes and variants. Re, ga, dha and ni each have a lowered form, called komal. Ma has a raised form, called tivra. Sa and pa have no variants. That makes seven plus four plus one, which is twelve. Carnatic music names the notes a little differently. It has ri, ga, dha and ni, each in several forms, and two forms of ma. Some of these forms sit on the same position, so there are still twelve positions. A raga uses some of these twelve notes, and not others.
 - e.g. If sa is C on a harmonium, the seven white keys are sa re ga ma pa dha ni. The five black keys are komal re, komal ga, tivra ma, komal dha and komal ni.
 - e.g. The raga Bhairav uses komal re and komal dha. The raga Yaman uses tivra ma.
 - e.g. A singer who moves sa to another key keeps the same pattern of steps.
@@ -94,19 +103,19 @@ Start on any note and count the twelve positions. A scale picks seven of them wi
 - e.g. The notes 'do re mi fa so la ti do', the way a film song or a school lesson sings them, follow this pattern.
 - e.g. A tune can be moved from one start note to another and keep every step in the same place.
 - e.g. A parent scale with the same pattern has the same gaps, and so the same feel, wherever its sa is.
-### Five-note scales appear in many places, and one has the same steps as Mohanam and Bhoopali · *defined*
+### Some scales have only five notes, and Indian music has two names for one of them · *defined*
 **Definition:** A pentatonic scale has five notes in an octave. The step pattern 2, 2, 3, 2, 3 adds to 12.
 
-Play only the five black keys of a piano, in order, and you hear a five-note scale. Its steps are 2, 3, 2, 2, 3, which is the pattern 2, 2, 3, 2, 3 started at a different note. Carnatic music calls this pattern Mohanam, and Hindustani music calls it Bhoopali. It has no steps of 1, so any notes played together sound smooth. Scales of five notes appear in music from many places, such as China, Scotland and West Africa. They do not appear everywhere. Many cultures use scales of six, seven or more notes, or steps smaller than a piano's.
+Play only the five black keys of a piano, in order, and you hear a five-note scale. Its steps are 2, 3, 2, 2, 3, which is the pattern 2, 2, 3, 2, 3 started at a different note. Carnatic music calls this pattern Mohanam, and Hindustani music calls it Bhoopali. It has no small gaps of 1, so any notes played together sound smooth. Scales of five notes appear in music from many places, such as China, Scotland and West Africa. They do not appear everywhere. Many cultures use scales of six, seven or more notes, or steps smaller than a piano's.
 - e.g. A tune made only from the black keys of a piano will never sound wrong.
 - e.g. The Mohanam notes are sa, ri, ga, pa and dha. The Bhoopali notes are the same in the Hindustani names.
 - e.g. Many lullabies and school songs use a five-note scale, because they are easy to sing.
-- **The Lushi Chunqiu, a Chinese book of about 239 BCE, and followers of Pythagoras in Greece:** Stack the ratio 3 to 2 four times, starting from one note, and fold the notes back into one octave. You get five notes with the pattern 2, 2, 3, 2, 3. So the five-note scale comes from a chain of the most settled interval.
+- **The Lushi Chunqiu, a Chinese book of about 239 BCE, and followers of Pythagoras in Greece:** Take a note, and then a note 1.5 times higher. Together they sound very smooth. This jump is called a ratio of 3 to 2. Repeat the jump from each new note, four times in all. Fold the notes down into one octave, and you get five notes with the pattern 2, 2, 3, 2, 3. So the five-note scale can come from repeating one smooth jump.
 - **Ethnomusicologists, who study the music of many peoples:** They warn against saying that one scale is natural to all ears. A five-note scale is common but not universal, and each tradition builds its music from its own sets of notes.
 ### The 72 parent scales of Carnatic music come from counting: 2 times 6 times 6 · *defined*
 **Definition:** A Carnatic parent scale keeps sa and pa fixed. It chooses one of two ma, and then positions for ri and ga and for dha and ni, in order.
 
-Sa and pa are fixed. Ma has two choices, a lower and a raised one. Now ri and ga. They share four possible positions, and ri must sit below ga. The number of ways to choose 2 of 4 places is 6. The six pairs are ri1 ga1, ri1 ga2, ri1 ga3, ri2 ga2, ri2 ga3 and ri3 ga3. Dha and ni work the same way, with 6 ways. Multiply: 2 times 6 times 6 is 72. These are the 72 parent scales, called melakartas. The 72-scale plan was worked out by Venkatamakhin in the 1600s CE and tidied by later teachers such as Govindacharya. Hindustani music sorts raga families in another way.
+Carnatic music sorts all its scales by counting. Sa and pa are fixed. Ma has two choices, a lower and a raised one. Now ri and ga. They share four possible positions, and ri must sit below ga. The number of ways to choose 2 of 4 places is 6. The six pairs are ri1 ga1, ri1 ga2, ri1 ga3, ri2 ga2, ri2 ga3 and ri3 ga3. Dha and ni work the same way, with 6 ways. Multiply: 2 times 6 times 6 is 72. These are the 72 parent scales, called melakartas. The 72-scale plan was worked out by Venkatamakhin in the 1600s CE and tidied by later teachers such as Govindacharya. Hindustani music sorts raga families in another way.
 - e.g. The six ri-ga pairs are ri1 ga1, ri1 ga2, ri1 ga3, ri2 ga2, ri2 ga3 and ri3 ga3.
 - e.g. The Dheerasankarabharanam scale, with gaps of 2, 2, 1, 2, 2, 2 and 1, is one of the 72.
 - e.g. If ma could take three forms, there would be 3 times 6 times 6, which is 108.
@@ -115,7 +124,7 @@ Sa and pa are fixed. Ma has two choices, a lower and a raised one. Now ri and ga
 ### Rhythm is a pattern of counted beats that repeats, and Indian music names each cycle · *defined*
 **Definition:** A tala is a repeating cycle of beats, with names for its claps and waves.
 
-A rhythm cycle is a count that goes round and round. The Hindustani teental has 16 beats in four groups of 4. The first beat is called sam. Players clap on beats 1, 5 and 13 and wave an open hand on beat 9, marking an empty beat. In Carnatic music, Adi tala has 8 beats, counted as 4 plus 2 plus 2. The first group has a clap and three finger counts. The next two groups each have a clap and a wave. Counting lets singers and players know where they are in the cycle. After the last beat, the cycle begins again.
+Music has patterns in time as well as in pitch. That pattern is rhythm. A rhythm cycle is a count that goes round and round. The Hindustani teental has 16 beats in four groups of 4. The first beat is called sam. Players clap on beats 1, 5 and 13 and wave an open hand on beat 9, marking an empty beat. In Carnatic music, Adi tala has 8 beats, counted as 4 plus 2 plus 2. The first group has a clap and three finger counts. The next two groups each have a clap and a wave. Counting lets singers and players know where they are in the cycle. After the last beat, the cycle begins again.
 - e.g. A drum phrase for teental is spoken as Dha Dhin Dhin Dha, Dha Dhin Dhin Dha, Dha Tin Tin Ta, Ta Dhin Dhin Dha. That is 16 syllables.
 - e.g. Dadra has 6 beats in two groups of 3. Jhaptal has 10 beats, 2 plus 3 plus 2 plus 3. Ektal has 12 beats in groups of 2.
 - e.g. In Adi tala, the count is clap, little finger, ring finger, middle finger, then clap and wave, clap and wave.
@@ -129,21 +138,21 @@ Six beats can be counted 3 plus 3, as in the Hindustani dadra tala, or 2 plus 2 
 ### Inside each beat the pulse can be split into 3, 4, 5, 7 or 9, and these splits have names · *defined*
 **Definition:** In Carnatic music the way a beat is split is called gati. Tisra gives 3 parts, chatusra 4, khanda 5, misra 7 and sankirna 9.
 
-A drummer can fill a single beat with different numbers of strokes. Four equal strokes in a beat is chatusra, spoken 'ta ka di mi'. Three is tisra, 'ta ki ta'. Five is khanda, 'ta ka ta ki ta'. Seven is misra, and nine is sankirna. These syllables are used for speaking drum patterns aloud, a practice called konnakol. The same beat feels very different at 3 and at 4. A tune that moves from 4 strokes in a beat to 3 and then to 5 feels as if it speeds up and slows down. The beat itself does not change at all.
+A single beat can also be split into smaller strokes. A drummer can fill a single beat with different numbers of strokes. Four equal strokes in a beat is chatusra, spoken 'ta ka di mi'. Three is tisra, 'ta ki ta'. Five is khanda, 'ta ka ta ki ta'. Seven is misra, and nine is sankirna. These syllables are used for speaking drum patterns aloud, a practice called konnakol. The same beat feels very different at 3 and at 4. A tune that moves from 4 strokes in a beat to 3 and then to 5 feels as if it speeds up and slows down. The beat itself does not change at all.
 - e.g. Say 'ta ka di mi' four times, then 'ta ki ta' four times, while tapping the same steady beat gently on your knee. The beat does not move, but the speech does.
 - e.g. A tabla player speaks syllables such as dha, dhin and na, which stand for particular strokes.
 - e.g. A beat split into 5 should feel a little uneven at first, because 5 does not divide into two equal halves.
 ### A tihai repeats a phrase three times to land exactly on the first beat of the cycle · *defined*
-**Definition:** In a tihai, a phrase of P beats is played three times with a gap of g beats between. It lands on the first beat when 3 times P plus 2 times g equals the length of the cycle.
+**Definition:** In a tihai, a phrase is played three times with a gap between each. It lands on the first beat when 3 times the phrase length plus 2 times the gap length equals the length of the cycle.
 
-A tihai is a drum or singing pattern that closes a phrase. The player plays a phrase, rests, plays it again, rests, and plays it a third time. The last beat lands exactly on sam, the first beat of the cycle. This is arithmetic. In teental, with 16 beats, a phrase of 4 beats and gaps of 2 beats works. That is because 3 times 4 plus 2 times 2 equals 16. In jhaptal, with 10 beats, a phrase of 2 beats and gaps of 2 works, because 3 times 2 plus 2 times 2 equals 10. In an 8-beat cycle, a phrase of 2 beats and gaps of 1 works, because 6 plus 2 is 8.
+Counting beats lets players end a phrase exactly on sam. A tihai is a drum or singing pattern that closes a phrase. The player plays a phrase, rests, plays it again, rests, and plays it a third time. The last beat lands exactly on sam, the first beat of the cycle. This is arithmetic. In teental, with 16 beats, a phrase of 4 beats and gaps of 2 beats works. That is because 3 times 4 plus 2 times 2 equals 16. In jhaptal, with 10 beats, a phrase of 2 beats and gaps of 2 works, because 3 times 2 plus 2 times 2 equals 10. In an 8-beat cycle, a phrase of 2 beats and gaps of 1 works, because 6 plus 2 is 8.
 - e.g. For a 12-beat cycle, a phrase of 4 beats with no gaps fits. So does a phrase of 3 beats with gaps of 1 and a half beats.
 - e.g. Players find these fits by counting long before they write them down.
 - e.g. A listener who hears the third phrase begin on time feels the landing coming before it arrives.
 ### Songs repeat a returning part, and that pattern of returns is a shape we remember · *defined*
 **Definition:** Many songs have a part that returns after each other part. Examples are the pallavi of a Carnatic kriti and the chorus of a popular song.
 
-A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the charanam. After each part the singer returns to the pallavi. This gives the song a shape you can find your way around, as a courtyard gives a house a centre. Many songs elsewhere do the same with verses and a chorus. A shape that returns is easy to remember and easy to join in. It is also easy to vary, because the returning part can be sung with a new ornament each time. Annamacharya of Tallapaka lived from 1408 CE to 1503 CE. He set thousands of songs in Telugu in a form with a returning pallavi and several charanams.
+Songs also have a pattern of parts that come back. A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the charanam. After each part the singer returns to the pallavi. This gives the song a shape you can find your way around, as a courtyard gives a house a centre. Many songs elsewhere do the same with verses and a chorus. A shape that returns is easy to remember and easy to join in. It is also easy to vary, because the returning part can be sung with a new ornament each time.
 - e.g. A folk song with a chorus that everyone joins is built the same way.
 - e.g. A call-and-response song, where a leader sings one line and the group answers, is a shape too.
 - e.g. A lullaby that repeats one tune with changing words has a returning part.
@@ -152,14 +161,14 @@ A Carnatic kriti usually has three parts: the pallavi, the anupallavi and the ch
 ### A sound's pleasantness is not only its loudness: sounds can be sorted by what the sound itself does · *defined*
 **Definition:** Sounds can be sorted by whether they are steady or jagged, smooth or rough, soft or piercing, and clear or muddled.
 
-Try sorting some sounds. The hum of a tambura is steady, smooth and clear. Rain on a tin roof is soft and a little jumbled, yet many people find it calm. A chalk squeak is jagged and piercing. A brake squeal is rough and piercing. A drill is loud, rough and hard to ignore. Loudness is only one thing. A soft, rough sound can be unpleasant, and a loud, smooth one can be pleasant. Four questions help. Is it steady or jagged? Is it smooth or rough? Is it soft or piercing? Is it clear or muddled? Most people find steady, smooth and clear sounds pleasant, though there are many exceptions.
+So far we looked at patterns in notes and beats. Now ask a different question. Why do some sounds feel nice and others do not? Try sorting some sounds. The hum of a tambura is steady, smooth and clear. Rain on a tin roof is soft and a little jumbled, yet many people find it calm. A chalk squeak is jagged and piercing. A brake squeal is rough and piercing. A drill is loud, rough and hard to ignore. Loudness is only one thing. A soft, rough sound can be unpleasant, and a loud, smooth one can be pleasant. Four questions help. Is it steady or jagged? Is it smooth or rough? Is it soft or piercing? Is it clear or muddled? Most people find steady, smooth and clear sounds pleasant, though there are many exceptions.
 - e.g. A flute note, a tambura hum, rain on leaves and a cat's purr are steady and smooth.
 - e.g. A chalk squeak, a brake squeal and a drill are jagged or rough.
 - e.g. A loud temple drum can be pleasant, because it is steady and clear. A soft scratch of a fork on a plate can be unpleasant, because it is jagged.
 ### Rough and scratchy sounds sit where the ear is most sensitive and their loudness shakes very fast · *defined*
-**Definition:** A rough sound has loudness that shakes about 30 to 150 times a second. Many scratchy sounds also sit where the ear is most sensitive.
+**Definition:** A rough sound gets louder and softer very quickly, about 30 to 150 times in one second. Many scratchy sounds also sit where the ear is most sensitive.
 
-The ear is most sensitive to pitches of about 2,000 to 5,000 hertz. That is where a screech, a scrape and a knife on a plate have much of their energy. Many people find them hard to bear. Some sounds are rough in another way, with their loudness shaking quickly, about 30 to 150 times a second. Researchers who studied human screams found that they have this kind of roughness. They think it grabs attention. So alarms are often made rough, because their job is to be hard to ignore. A siren or a cooker's whistle is meant to be hard to ignore. An unpleasant sound can be a sound doing its job. The Class 5 lesson on noise looks at how warning sounds are made.
+The ear is most sensitive to pitches of about 2,000 to 5,000 hertz. That is where a screech, a scrape and a knife on a plate have most of their sound. Many people find them hard to bear. Some sounds are rough in another way, with their loudness rising and falling very quickly, about 30 to 150 times a second. Researchers who studied people's screams found that they have this kind of roughness. They think it grabs attention. So alarms are often made rough, because their job is to be hard to ignore. A siren or a cooker's whistle is meant to be hard to ignore. An unpleasant sound can be a sound doing its job. The Class 5 lesson on noise looks at how warning sounds are made.
 - e.g. A fork scraped on a plate has much of its sound in the 2,000 to 5,000 hertz range.
 - e.g. A smoke alarm's beeps are rough and piercing so that they wake a sleeper.
 - e.g. A baby's cry is rough in the same way, which makes it hard to ignore.
@@ -173,7 +182,7 @@ A school bell is a joy at half past three and a nuisance at eight. A song that i
 ### Why patterns feel good: one idea is that the brain guesses what comes next · *debated*
 **Definition:** One idea says that music pleases us when our guesses about what comes next are met, or cleverly broken. It is one of several ideas that scientists argue about.
 
-A rhythm that returns lets the brain guess the next beat. When the guess is right, it feels good. When the music plays a surprise and then settles it, it feels better still. A tihai that lands on sam is such a moment. This is one idea about why patterns in music please us, and it is not proven. Others point to feelings, to dance, or to courtship and bonding. Nobody has a final explanation for why music exists at all. It is found in every human culture that has been studied.
+Why do patterns in sound please us at all? A rhythm that returns lets the brain guess the next beat. When the guess is right, it feels good. When the music plays a surprise and then settles it, it feels better still. A tihai that lands on sam is such a moment. This is one idea about why patterns in music please us, and it is not proven. Others point to feelings, to dance, or to courtship and bonding. Nobody has a final explanation for why music exists at all. It is found in every human culture that has been studied.
 - e.g. A tune that stops one note before the last, and then ends, can make a listener feel cheated or pleased.
 - e.g. A drummer who plays slightly off the beat on purpose, and then returns, can make a crowd smile.
 - e.g. A joke works in a similar way: you guess an ending, and the ending is something else.
