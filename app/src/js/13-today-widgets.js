@@ -137,7 +137,7 @@ const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button>${likeBtn("unit|" + id, u.title)}</div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
 }
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
@@ -158,13 +158,33 @@ function uwFinish() {
         .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
     : "";
 }
+// every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
+const uwTools = (key, label, o = {}) =>
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label) : ""}<button class="plain uwic" data-act="${o.no || "triedno"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button><button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button></span>`;
 // a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
-  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
-    g = u?.games[uwSeed(day) % u.games.length];
-  return g
-    ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
-    : "";
+  const gm = (uxSt().game = uxSt().game || {}),
+    find = (k) => {
+      const [id, gid] = String(k || "").split("|"),
+        g = DATA.units?.[id]?.games?.find((x) => x.id === gid);
+      return g && !triedOut("game:" + k) ? { u: DATA.units[id], g } : null;
+    };
+  // the game stays the same all day, even after the family opens it and comes back, until it is done or turned down
+  let it = find(gm[day]);
+  if (!it) {
+    const pool = picks
+      .flatMap((p) => (DATA.units?.[p.id]?.games || []).map((g) => ({ u: DATA.units[p.id], g })))
+      .filter((x) => !triedOut("game:" + x.u.id + "|" + x.g.id));
+    it = pool[uwSeed(day) % Math.max(1, pool.length)];
+    if (it) {
+      gm[day] = it.u.id + "|" + it.g.id;
+      save();
+    }
+  }
+  if (!it) return "";
+  const { u, g } = it,
+    key = u.id + "|" + g.id;
+  return `<div class="uw uw-game k-games"><button class="plain uwopen" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>${uwTools("game:" + key, g.t, { like: "game|" + key })}</div>`;
 }
 // one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
 function uwNew(day = dayNo) {
@@ -187,7 +207,7 @@ function uwBite() {
 }
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
-  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button><button class="link xs uwno" data-act="triedno" data-k="${esc(key)}">Not for me</button></div>`;
+  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key })}</div>`;
 // the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
 // neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
 function uwMakePool() {
@@ -414,6 +434,13 @@ Object.assign(ACT, {
   uwmoreoff() {
     uxSt().moreOff = addDays(today, 7);
     sfx("flip");
+    commit();
+  },
+  uwdone(b) {
+    const D = (fxSt().done[b.dataset.u] = fxSt().done[b.dataset.u] || {});
+    D["unit:man"] = today;
+    sfx("ok");
+    toast("Marked done. It comes back in the refresher.");
     commit();
   },
   uwno(b) {
