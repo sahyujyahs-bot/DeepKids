@@ -296,7 +296,7 @@
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
-      else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"")}
+      else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free trial period.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
     await content();await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}

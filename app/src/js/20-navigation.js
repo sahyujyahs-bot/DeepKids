@@ -588,7 +588,10 @@ Object.assign(ACT, {
     sfx("tap");
     trackApply(d);
     if (way === "unschool" && (S.interests || []).length < 3)
-      toast("Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.", 6000);
+      toast(
+        "Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.",
+        6000,
+      );
   },
   trackboard(b) {
     const d = obFromPlan();

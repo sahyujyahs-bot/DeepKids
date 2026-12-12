@@ -38,7 +38,8 @@ const { chromium } = require("playwright");
       signIn: async () => window.__calls.push("signIn"),
       signOut: async () => window.__calls.push("signOut"),
     };
-    openSheet({ mode: "profile", p: "sub" });
+    ui.prof = "sub";
+    openSheet({ mode: "profile" });
   });
   await p.waitForSelector('[data-act="signin"]');
   await p.click('[data-act="signin"]');
@@ -48,12 +49,13 @@ const { chromium } = require("playwright");
   await p.evaluate(() => {
     sheet.close?.();
     ui.sheet = null;
+    ui.prof = "";
     tab = "today";
     window.DK_PLATFORM = { guest: false, plus: () => ({ on: true }) };
     signInReturn();
   });
-  const at = await p.evaluate("({ mode: ui.sheet?.mode, p: ui.sheet?.p })");
-  if (at.mode !== "profile" || at.p !== "sub")
+  const at = await p.evaluate("({ mode: ui.sheet?.mode, prof: ui.prof })");
+  if (at.mode !== "profile" || at.prof !== "sub")
     bad.push("after signing in they are not back on Subscription: " + JSON.stringify(at));
   await b.close();
   console.log(bad.length ? "signinhere FAIL\n" + bad.join("\n") : "signinhere ok");

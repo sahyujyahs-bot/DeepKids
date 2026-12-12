@@ -36,7 +36,7 @@ function accountCard() {
   const d = ui.saved;
   if (window.DK_PLATFORM?.guest)
     return `<section class="card col"><b class="h5">Sign in to keep your plan safe</b>
-   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free week.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
+   <p class="sm muted">Your plan is only on this device. If it is lost or cleared, the plan goes with it. Signing in keeps it and brings it to any device. Your try-out has ${window.DK_PLATFORM.guestLeft?.() ?? 3} day${window.DK_PLATFORM.guestLeft?.() === 1 ? "" : "s"} left; signing in starts your free trial period.</p><button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   return `<section class="card col"><span class="eyebrow">Logged in</span><b class="h5">${esc(ph)}</b><button class="btn soft sm self-start" data-act="logout">Log out</button>
    <button class="btn line sm self-start" data-act="checksaved">${ui.savedBusy ? "Reading…" : "Check what's saved"}</button>
    ${
@@ -60,21 +60,21 @@ function accountCard() {
 // the family's set-up as it stands now, to change a part of it (here, or in Plan settings) and build the plan again
 const obFromPlan = () =>
   JSON.parse(
-      JSON.stringify({
-        child: S.child,
-        age: S.age,
-        board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
-        unschool: !!S.unschool,
-        interests: (S.interests || []).map((x) => x.t),
-        plus: S.plus,
-        subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
-        levels: S.levels,
-        // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
-        picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
-        hpd: S.hpd || DEF_HPD,
-        mode: S.mode || (S.plus ? "booksplus" : "books"),
-      }),
-    );
+    JSON.stringify({
+      child: S.child,
+      age: S.age,
+      board: S.setup ? S.board : "combined", // a new family starts on the DeepKids track; a family changing its set-up keeps its own
+      unschool: !!S.unschool,
+      interests: (S.interests || []).map((x) => x.t),
+      plus: S.plus,
+      subjects: S.setup ? S.subjects : S.subjects.filter((x) => subjOpen("combined", [], x)), // new families start on the DeepKids track, with the subjects that are open
+      levels: S.levels,
+      // a family changing its set-up has already chosen each subject's class, so pressing Build my plan must not reset them to the age's class
+      picked: S.setup ? Object.fromEntries(S.subjects.map((x) => [x, 1])) : {},
+      hpd: S.hpd || DEF_HPD,
+      mode: S.mode || (S.plus ? "booksplus" : "books"),
+    }),
+  );
 function startOnboarding() {
   ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
@@ -305,7 +305,9 @@ function obSide(d) {
   return `<span class="eyebrow">Your plan so far</span>
    <h2 class="obsn">${esc(d.child || "Your child")}${d.age ? ", age " + d.age : ""}</h2>
    <dl class="obsl"><dt>Track</dt><dd>${track || "Not chosen yet"}</dd>${
-     !d.unschool && d.board && d.board !== "none" ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>` : ""
+     !d.unschool && d.board && d.board !== "none"
+       ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>`
+       : ""
    }${d.unschool && (d.interests || []).length ? `<dt>Curious about</dt><dd>${(d.interests || []).length} picked</dd>` : ""}</dl>
    ${day ? `<p class="sm"><b>What a day looks like.</b> ${day}</p>` : ""}
    <p class="sm muted"><b>Why we ask.</b> Age sets the starting level. You can change anything later, any time.</p>`;

@@ -30,7 +30,7 @@ function signInHere() {
   try {
     localStorage.setItem(
       "dk-return",
-      JSON.stringify({ tab, sheet: ui.sheet ? { mode: ui.sheet.mode, p: ui.sheet.p } : null }),
+      JSON.stringify({ tab, prof: ui.prof, sheet: ui.sheet ? { mode: ui.sheet.mode, p: ui.sheet.p } : null }),
     );
   } catch (e) {}
   sfx("tap");
@@ -46,6 +46,7 @@ function signInReturn() {
   } catch (e) {}
   if (!r || window.DK_PLATFORM?.guest || !S.setup) return;
   if (r.tab) tab = r.tab;
+  if (r.prof) ui.prof = r.prof;
   if (r.sheet?.mode) openSheet(r.sheet);
   else render();
 }

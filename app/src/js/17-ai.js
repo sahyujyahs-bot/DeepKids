@@ -18,6 +18,22 @@ const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 
 // one plan and its price, as a line: "Yearly · ₹2,999 (₹250 a month)"
 const planLine = (p) =>
   `<span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round(p.inr / p.months) * 100)} a month)</span>` : ""}</span>`;
+// what the button says to keep a plan going: "Renew next month", "Renew for a year"
+const renewLabel = (p) =>
+  p.months === 1 ? "Renew next month" : p.months === 12 ? "Renew for a year" : `Renew for ${p.months} months`;
+// auto-pay in plain words, from the subscription row: on, waiting, not finished, ending or off
+function autoPaySay(sub) {
+  if (!sub) return "off. Nothing is set up.";
+  const end = sub.current_end ? dayOf(sub.current_end) : "";
+  if (sub.status === "created")
+    return "not finished. You started setting it up and it was not completed. Nothing is charged except the ₹5 set-up, which is refunded. You can cancel it here.";
+  if (sub.status === "pending") return "waiting for your bank to confirm.";
+  if (["active", "authenticated"].includes(sub.status))
+    return sub.cancel_at_period_end
+      ? `off. Your plan ends on ${end}.`
+      : `on${sub.inr ? ` · ${priceSay(sub)}` : ""}. ${end ? `Next charge on ${end}.` : "The first charge comes when your free trial period ends."}`;
+  return "off. Your last plan has ended.";
+}
 // someone trying the app has no account: the plans and prices come from the server's public list, once, and the page is drawn again
 function guestPlans() {
   if (ui.plans === undefined && window.DK_PLATFORM?.plans) {
@@ -32,7 +48,7 @@ function guestPlans() {
   }
   const J = ui.plans;
   return J?.prices?.length
-    ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free week ends.</p>`
+    ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free trial period ends.</p>`
     : "";
 }
 // the family's plan in plain words: which day of the free week, when it ends, what is paid and when it renews
@@ -45,15 +61,20 @@ function planSay(P) {
     price = sub?.inr ? ` · ${priceSay(sub)}` : "";
   if (live && sub.cancel_at_period_end)
     return `Ends on ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active") return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
+  if (live && sub.status === "active")
+    return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
   // a plan switched to: it waits for the day the old one ends
   if (live && sub.status === "authenticated" && sub.current_end)
     return `${planName(sub.months)} plan${price} starts on ${dayOf(sub.current_end)}`;
   if (live && left > 0)
-    return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
-  if (left > 0) return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
-  if (P.until && new Date(P.until) > now) return `Free membership ends on ${dayOf(P.until)}. Subscribe to continue after that`;
-  return "Your free week has ended. Subscribe to continue";
+    return `Free trial period: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (left > 0) return `Free trial period: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
+  // a date on the account with no payment behind it is free time (the trial, or time given to the account)
+  if (P.until && new Date(P.until) > now)
+    return (P.history || []).some((h) => h.kind !== "ai")
+      ? `Member until ${dayOf(P.until)}. Subscribe to continue after that`
+      : `Free trial period ends on ${dayOf(P.until)}. Subscribe to continue after that`;
+  return "Your free trial period has ended. Subscribe to continue";
 }
 function billingView() {
   setSheetTitle("Plan and subscription");
@@ -64,17 +85,21 @@ function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
-    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
+    return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts your free trial period. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
     ending = live && sub.cancel_at_period_end,
+    // an auto-pay that was started but not finished ("created") can be cancelled too
+    cancellable =
+      sub && ["active", "authenticated", "pending", "created"].includes(sub.status) && !sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
       `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
-    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
+    plans = P.prices.map((p) => planRow(p, "subscribe", ending ? renewLabel(p) : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
-    switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),
+    switches = longer.map((p) => planRow(p, "switchplan", renewLabel(p))).join(""),
+    now = live && !ending ? P.prices.find((p) => p.months === sub.months) : null,
     // a subscription started now is charged only when the free time ends; today Razorpay takes ₹5 to set up auto-pay and gives it back
     free = Math.max(Date.parse(P.trial) || 0, Date.parse(P.until) || 0),
     chargeNote =
@@ -89,11 +114,15 @@ function billingBody() {
         `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
-  return `<section class="card"><span class="eyebrow">Your plan</span><b class="h4">${esc(planSay(P))}</b>
-    ${live && !ending ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>Cancel subscription</button>` : ""}
-    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free week"} ends. Until then you keep your current plan.</p>` : ""}
+  const email = window.DK_PLATFORM?.user?.()?.email;
+  return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="h4">${esc(planSay(P))}</b>
+    ${live ? "" : `<p class="sm">You are not on a monthly or yearly plan yet. Nothing is charged until you subscribe.</p>`}
+    <p class="sm"><b>Auto-pay:</b> ${esc(autoPaySay(sub))}</p>
+    ${now ? `<div class="row" style="justify-content:space-between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
+    ${cancellable ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>${live ? "Cancel subscription" : "Cancel the auto-pay set-up"}</button>` : ""}
+    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
-    <p class="xs muted">${live && !ending ? "It renews by itself until you cancel here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) until you cancel here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
+    <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
   <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
 }
@@ -695,7 +724,15 @@ Object.assign(ACT, {
     billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m));
   },
   cancelsub(b, e, a, k) {
-    if (!confirm("Cancel your subscription? You keep everything you paid for until the period ends.")) return;
+    const st = window.DK_PLATFORM.plus?.()?.subscription?.status;
+    if (
+      !confirm(
+        st === "created"
+          ? "Cancel the auto-pay set-up? Nothing more will be charged."
+          : "Cancel your subscription? You keep everything you paid for until the period ends, and nothing more is charged.",
+      )
+    )
+      return;
     billingDo(() => window.DK_PLATFORM.cancelSubscription());
   },
 });

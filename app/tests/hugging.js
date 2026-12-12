@@ -21,12 +21,12 @@ const SCREENS = [
   ["library disliked", "tab = 'library'; ui.lt = 'disliked'; ui.sheet = null"],
   ["library home shelf", "tab = 'library'; ui.lt = 'have'; ui.sheet = null"],
   ["streams", "tab = 'stream'; ui.sheet = null"],
-  ["profile", "openSheet({ mode: 'profile' })"],
-  ["profile child", "openSheet({ mode: 'profile', p: 'child' })"],
-  ["profile parent", "openSheet({ mode: 'profile', p: 'parent' })"],
-  ["profile plan", "openSheet({ mode: 'profile', p: 'plan' })"],
-  ["profile app", "openSheet({ mode: 'profile', p: 'app' })"],
-  ["profile subscription", "openSheet({ mode: 'profile', p: 'sub' })"],
+  ["profile", "ui.prof = ''; openSheet({ mode: 'profile' })"],
+  ["profile child", "ui.prof = 'child'; openSheet({ mode: 'profile' })"],
+  ["profile parent", "ui.prof = 'parent'; openSheet({ mode: 'profile' })"],
+  ["profile plan", "ui.prof = 'plan'; openSheet({ mode: 'profile' })"],
+  ["profile app", "ui.prof = 'app'; openSheet({ mode: 'profile' })"],
+  ["profile subscription", "ui.prof = 'sub'; openSheet({ mode: 'profile' })"],
   ["billing", "openSheet({ mode: 'billing' })"],
 ];
 (async () => {
