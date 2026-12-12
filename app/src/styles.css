@@ -9272,25 +9272,25 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 /* Today on a wide screen: the greeting across the top, the search above the day on the left, the cards on the right */
 @media (min-width: 1000px) {
-  .wrap:has(> .thero) {
+  .wrap:has(> .thero):has(> .todaygrid) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 320px;
     grid-auto-rows: min-content;
     column-gap: 24px;
     align-items: start;
   }
-  .wrap:has(> .thero) > * {
+  .wrap:has(> .thero):has(> .todaygrid) > * {
     grid-column: 2;
   }
-  .wrap:has(> .thero) > .thero {
+  .wrap:has(> .thero):has(> .todaygrid) > .thero {
     grid-column: 1 / -1;
     grid-row: 1;
   }
-  .wrap:has(> .thero) > .findbar {
+  .wrap:has(> .thero):has(> .todaygrid) > .findbar {
     grid-column: 1;
     grid-row: 2;
   }
-  .wrap:has(> .thero) > .todaygrid {
+  .wrap:has(> .thero):has(> .todaygrid) > .todaygrid {
     grid-column: 1;
     grid-row: 3 / span 40;
   }
