@@ -1,0 +1,51 @@
+{
+ "unit": "sci.day-night-seasons.rhythms-of-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.1.explanation",
+   "value": "It divides the Tamil country into five kinds of land, and gives each its own season and its own hour. The mountain land has the cold season and midnight. The forest land has the rainy season and evening. The 'middle' land, which later readers name as the dry land, has summer and midday. So about 2,000 years ago, Tamil poets already treated a place, a season and a time of day as belonging together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A clock that gains 11 minutes a day would be an hour and a half wrong after a week. So the inner clock must be corrected every day. The correcting signal is light, most of all the light of morning. In people and other mammals, the signal enters through the eyes. In the early 2000s, scientists found that the eye has a third kind of light-sensing cell, beside the two kinds used for seeing. These cells are few and are spread across the back of the eye. They do not help to make a picture. They measure how bright the world is and send that news to the brain's clock. Some people who cannot see at all still have these cells, and their clocks still follow the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "In 2005 scientists grew plants whose clocks ran short, normal or long, under days of matching and non-matching length. Plants whose clock matched the day grew faster, made more green pigment and survived better."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Your clock does not only decide when you sleep. Nearly everything in your body follows a daily curve. Your inside temperature is lowest about two hours before you usually wake. It climbs through the day and peaks in the late afternoon or early evening, about half a degree Celsius higher. As darkness comes, a small gland in the brain releases melatonin into the blood. Melatonin tells every organ that night has begun. In the first hours of deep sleep, the body releases the hormone that makes children grow. Towards morning another hormone rises and gets the body ready to move. So you are quickest and strongest in the late afternoon and slowest in the hours before dawn. Your three-day journal should show the first part of this curve."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "Rice is a short-day plant, and many traditional rice varieties flower when the nights reach a set length in autumn. Sow such a variety early or late, and it still flowers at about the same date."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "When people write down the date of the same event year after year, a new kind of science becomes possible. It is called phenology. The longest record comes from Kyoto in Japan. Court diaries there noted the date of the cherry blossom festival. Scientists have gathered those notes back to the year 812 CE. For a thousand years the date moved up and down round the middle of April. In the last hundred years it has moved steadily earlier, and the peak in 2021 came at the end of March, the earliest date in the whole record. Many such records now show spring events coming earlier as the Earth heats. Not every being shifts by the same amount. So flowers and their pollinators can fall out of step, though many also adjust."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Pavalamalli and moths: sources read confirm that the flowers open at dusk and fall by dawn, but none names the moths that visit them; needs someone who has watched the tree at dusk.",
+    "Gwinner's warblers: the text says the inner year was 'a little shorter than twelve months'; a page read gave about ten months only for ground squirrels, and none gave the warbler figure.",
+    "Amur falcons: the round trip of about 22,000 kilometres was not found in any page read (they pass Doyang and Pangti for about two months, route to southern Africa confirmed).",
+    "Chrysanthemum fields lit at night in India: a page read lists lighting and shading as production methods but names no Indian growers.",
+    "Kyoto: sources read say 2021 was the earliest bloom in the record from 812; the exact days (26 March 2021, 25 March 2023) were not read, so the card now gives no exact day."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nFacts confirmed 13 Dec 2026: 5 confirmed, 6 corrected, 5 open. Corrected: Tolkappiyam pairings (sutras 6 to 12: the dry land is the 'middle' land with summer and midday), the date of the third light-sensing cell, the 2005 plant study (no 20, 24, 28 hour figures), the daily body temperature peak (late afternoon, about 0.5 degree), the rice wording, and the Kyoto record. Confirmed: red blood cell rhythm (2011), Garner and Allard and the night-break test, kurinji in 2006 and 2018, the 2017 jellyfish study, the Basel 2013 figures, growth hormone in early deep sleep."
+  }
+ ]
+}

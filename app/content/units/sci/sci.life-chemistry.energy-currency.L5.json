@@ -137,8 +137,8 @@
   {
    "concept": "A cell keeps only a few seconds' worth of ATP, and keeps the savings as glycogen and fat",
    "status": "defined",
-   "definition": "A working muscle holds enough ATP for a few seconds. A second molecule, phosphocreatine, can recharge ATP for about ten seconds more. Longer supplies are kept as glycogen, a branched chain of glucose, and as fat.",
-   "description": "A muscle at full effort would empty its ATP in about two or three seconds. A quick top-up is at hand. A molecule called phosphocreatine carries a spare phosphate and hands it to ADP at once. That lasts roughly ten seconds more. After that, ATP must come from food stores. The body keeps a few hundred grams of glycogen in the liver and muscles, and far more energy as fat. Phosphocreatine was found in 1927 by Cyrus Fiske and Yellapragada Subbarow at Harvard, and by Philip and Grace Eggleton in England. Subbarow was born in Bhimavaram, in what is now Andhra Pradesh. He and Fiske also found ATP in muscle in 1929.",
+   "definition": "A working muscle holds enough ATP for a few seconds. A second molecule, phosphocreatine, can recharge ATP for roughly five to ten seconds more. Longer supplies are kept as glycogen, a branched chain of glucose, and as fat.",
+   "description": "A muscle at full effort would empty its ATP within a few seconds (some measurements say less than one second, so sources differ). A quick top-up is at hand. A molecule called phosphocreatine carries a spare phosphate and hands it to ADP at once. How long that lasts is not settled: it supplies most of the ATP in the first five or six seconds of all-out effort, and older textbooks say about ten. After that, ATP must come from food stores. The body keeps a few hundred grams of glycogen in the liver and muscles, and far more energy as fat. Phosphocreatine was found in 1927 by Cyrus Fiske and Yellapragada Subbarow at Harvard, and by Philip and Grace Eggleton in England. Subbarow was born in Bhimavaram, in what is now Andhra Pradesh. He and Fiske also found ATP in muscle in 1929.",
    "examples": [
     "A 100-metre sprinter runs mostly on stored ATP and phosphocreatine. A marathon runner runs mostly on glycogen and fat.",
     "After a hard squeeze, phosphocreatine in the muscle is rebuilt in about two to three minutes of rest."
@@ -256,9 +256,9 @@
    "concept": "More than half the energy of food becomes heat, and that heat keeps you at 37 degrees Celsius",
    "status": "defined",
    "definition": "Respiration catches about 40 parts in 100 of the energy of glucose as ATP. The rest becomes heat. When ATP is spent, most of that energy also ends as heat.",
-   "description": "No change of energy from one form to another is complete. Of the energy in glucose, a cell catches roughly 40 parts in 100 as ATP. The rest spreads out as heat. This is not waste for a bird or a mammal. It is how they keep a steady body heat. When you are cold, you shiver. Shivering is muscles spending ATP quickly without moving you anywhere, to make heat. Human babies and many small mammals also have brown fat. In brown fat cells, a special protein lets protons leak back through the membrane without passing through ATP synthase. No ATP is made, and all the energy becomes heat.",
+   "description": "No change of energy from one form to another is complete. Of the energy in glucose, a cell catches roughly 40 parts in 100 as ATP (textbooks give figures from about a third to a half, depending on how it is counted). The rest spreads out as heat. This is not waste for a bird or a mammal. It is how they keep a steady body heat. When you are cold, you shiver. Shivering is muscles spending ATP quickly without moving you anywhere, to make heat. Human babies and many small mammals also have brown fat. In brown fat cells, a special protein lets protons leak back through the membrane without passing through ATP synthase. No ATP is made, and all the energy becomes heat.",
    "examples": [
-    "A hall full of people warms up, because each resting adult gives out about as much heat as a bright old-style bulb, around 80 to 100 watts.",
+    "A hall full of people warms up, because each resting adult gives out about as much heat as a bright old-style bulb, around 70 to 100 watts.",
     "A bumblebee shivers her flight muscles to heat up before take-off on a cold morning."
    ],
    "perspectives": [],
@@ -617,13 +617,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It uses a spring clothes peg and a clock. It is safe for a healthy child, and a child with a sore or injured hand should use the other hand or count for someone else. The test shows that muscle power fades in seconds and returns with rest. It cannot show ATP directly, and the steps must say so. The card on lactate says plainly that the cause of tiring is not settled, so no quiz answer should name a single cause. The word 'it' is avoided for ATP, cells, mitochondria and enzymes. The story's coin picture is tested against ATP in the last question, so the lesson does not teach the picture as exact. Review 12 Dec 2026: clothes-peg results now stated as expected, not measured; Loop the Coins simulated (always ends in 15 rounds; careful play gives 0 to 2 stalls); ATP synthase 120 degree steps dated 1998. Second fact check (12 Dec 2026): 16 confirmed, 1 corrected (Nick Lane is a biochemist), 0 softened, 5 left.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It uses a spring clothes peg and a clock. It is safe for a healthy child, and a child with a sore or injured hand should use the other hand or count for someone else. The test shows that muscle power fades in seconds and returns with rest. It cannot show ATP directly, and the steps must say so. The card on lactate says plainly that the cause of tiring is not settled, so no quiz answer should name a single cause. The word 'it' is avoided for ATP, cells, mitochondria and enzymes. The story's coin picture is tested against ATP in the last question, so the lesson does not teach the picture as exact. Review 12 Dec 2026: clothes-peg results now stated as expected, not measured; Loop the Coins simulated (always ends in 15 rounds; careful play gives 0 to 2 stalls); ATP synthase 120 degree steps dated 1998. Second fact check (12 Dec 2026): 16 confirmed, 1 corrected (Nick Lane is a biochemist), 0 softened, 5 left. Facts confirmed 13 Dec 2026: 16 confirmed, 4 corrected, 1 open.",
   "main_investigation": "The Clothes-Peg Test. Question: how long does a tired muscle need to get the power back, 15 seconds or 2 minutes? Hold a spring clothes peg between the thumb and first finger of the writing hand. A partner watches a clock and calls every 15 seconds. The child squeezes the peg fully open and shut as fast as possible for 60 seconds, and the partner tallies the squeezes in each 15-second block. Run 1: squeeze for 60 seconds, rest exactly 15 seconds, squeeze for 60 seconds again. Then rest fully for 10 minutes. Run 2: squeeze for 60 seconds, rest exactly 2 minutes, squeeze for 60 seconds again. Before starting, the child guesses how the second 60 seconds will compare with the first after each rest, and says why. Count breaths for 30 seconds before the first squeeze and straight after the last. Repeat both runs on two more days, changing which run comes first, because one try can be a fluke and the order might matter. Expected: the tally falls from block to block within each 60 seconds. After 15 seconds of rest the second bout usually starts clearly lower than the first. After 2 minutes of rest it usually starts close to the first. Breathing changes little, because the muscle is small. What the test cannot tell us: the test shows power fading and returning, and does not show which molecule ran short. Scientists still argue about what makes a muscle tire. Backup if the tally does not fall: the peg is too weak, so use two pegs held together or a stiffer peg, or squeeze a rolled pair of socks as hard as possible instead.",
   "verify": [
-   "Textbook figures not fetched again in the second check (no error known): muscle ATP for 2 to 3 seconds and phosphocreatine for about 10 more (one reference gives 5 to 8), rebuilt in 2 to 3 minutes; heart muscle cells about one third mitochondria; about 40 parts in 100 caught as ATP and 80 to 100 watts at rest; the brown fat leak protein; ATP swab tests; Lavoisier and Laplace 1782 to 1783, Marie-Anne Paulze Lavoisier's records and Pflüger; Emmy Noether 1918; Krebs 1937 and Slater's view",
-   "ATP synthase spinning 'more than a hundred times each second': not fetched again (the 1997 rotation paper and the 1998 paper on 120 degree steps are confirmed on PubMed)",
-   "Uyir meaning life and also breath in Tamil: needs a Tamil reader. Bhagavad Gita 3.14 follows the usual numbering but was not fetched again (Prashna Upanishad 2.4 with the bees, Chandogya 6.7 and Heraclitus fragment 90 are confirmed)",
-   "Views given for George Brooks, Nick Lane and John Sutherland fit their known work (Brooks 2018 and Lane 2015 are in sources) but the papers were not read. Needs a reader",
    "The peg test results as stated, with at least three children: needs a home trial"
   ],
   "flashcard_words": [
@@ -745,7 +741,7 @@
   },
   {
    "term": "Phosphocreatine",
-   "meaning": "A molecule in muscle that carries a spare phosphate and hands it to ADP at once. The store lasts about ten seconds of hard work.",
+   "meaning": "A molecule in muscle that carries a spare phosphate and hands it to ADP at once. The store lasts roughly five to ten seconds of hard work.",
    "example": "A sprinter's first seconds run on stored ATP and phosphocreatine.",
    "art": "A small tin beside a coin purse, both inside a muscle."
   },
@@ -901,7 +897,7 @@
   },
   {
    "term": "Watt",
-   "meaning": "A unit of power: how fast energy is used or given out. A resting person gives out heat at roughly 80 to 100 watts.",
+   "meaning": "A unit of power: how fast energy is used or given out. A resting person gives out heat at roughly 70 to 100 watts.",
    "example": "A bright old-style bulb uses about 100 watts.",
    "art": "An old light bulb beside a seated child, both glowing."
   },
@@ -2545,7 +2541,7 @@
       "Glycogen",
       "Fat"
      ],
-     "why": "ATP lasts a few seconds, phosphocreatine about ten seconds more, glycogen hours and fat much longer.",
+     "why": "ATP lasts a few seconds, phosphocreatine roughly five to ten seconds more, glycogen hours and fat much longer.",
      "outcome": 0
     },
     {

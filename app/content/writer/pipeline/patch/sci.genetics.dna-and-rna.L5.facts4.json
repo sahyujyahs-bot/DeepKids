@@ -1,0 +1,100 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 30 letters each second. A human cell must add about 1,200 crore new letters, 600 crore on each new strand. One polymerase working alone from one end would need more than ten years. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours."
+  },
+  {
+   "op": "set",
+   "path": "terms.11.example",
+   "value": "A human DNA polymerase adds about 30 letters each second."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "A human cell must add about 1,200 crore new letters when it copies its DNA: 600 crore base pairs, with a new letter on each of two strands. One DNA polymerase adds about 30 letters each second. How many years would one polymerase need, working alone from one end? Two polymerases would need how long? Each origin has two forks and each fork has two polymerases, four in all. How many origins working together would finish in 8 hours?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A polymerase adds about 30 letters a second and still makes very few slips. One reason is the fit. A wrong base does not sit well against its partner. Even so, about one letter in a lakh goes in wrong. The polymerase senses the poor fit, backs up one step, cuts the wrong letter off and tries again. This is called proofreading. It brings the slips down to about one in a crore. A second team follows behind and catches most of the rest. In the end about one letter in a hundred crore is copied wrongly. The few changes that remain are called mutations, and another lesson is about them."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "A cell must add 1,200 crore new letters. One polymerase adds 30 each second. One polymerase alone needs about ____ years. Give a whole number."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.why",
+   "value": "12,000,000,000 ÷ 30 = 400,000,000 seconds, which is about 12.7 years. So about 13 years."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "About 12.7 years for one. About 6.3 years for two. At least about 3,500 origins."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "1,200 crore = 12,000,000,000. 12,000,000,000 ÷ 30 = 400,000,000 seconds. There are 86,400 seconds in a day, so that is about 4,630 days, or about 12.7 years. Two polymerases take half as long, about 6.3 years. In 8 hours there are 8 × 60 × 60 = 28,800 seconds. Four polymerases at one origin add 120 letters a second, which is 3,456,000 letters in 8 hours. 12,000,000,000 ÷ 3,456,000 is about 3,472, so about 3,500 origins at the least. Real cells use many thousands, a few thousand at a time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "A stretch has a function only if losing it would matter to the being. By that test, studies comparing species suggest somewhere between about 5 and 15 parts in 100 of human DNA is needed (Graur and colleagues put it at under 10)."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Which is the odd one out? ENCODE's 80 per cent, 5 to 15 per cent, 1 to 2 per cent, 100 per cent."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.why",
+   "value": "About 1 to 2 per cent of human DNA codes for protein, 5 to 15 per cent is thought to be needed, and 80 per cent shows some activity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The ribosome has two parts that close round the message. Inside are three seats for tRNAs. A loaded tRNA enters the first seat and pairs with the codon there. The growing chain is passed onto the new amino acid. The ribosome shifts along by one codon, and the emptied tRNA leaves from the third seat. A human ribosome adds about five amino acids a second. From about 1980 the Israeli scientist Ada Yonath worked to grow crystals of ribosomes, which most colleagues thought could not be done. She used ribosomes from heat-loving microbes, because they are sturdy. In 2000 the full shapes were mapped. At the spot where amino acids are joined there is only RNA, with no protein nearby."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Ada Yonath grew crystals of ribosomes from heat-loving microbes, and shared the Nobel Prize in Chemistry in 2009 for mapping them. Her maps help companies to design new antibiotics."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Bhartrihari, Vakyapadiya, about the 5th century CE"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.a",
+   "value": [
+    "13",
+    "thirteen"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Human cell copying: an eight-hour copying time, and the bacterial figures (about a thousand letters a second, about 40 minutes): the pages read gave fork speeds and origin spacing but not S-phase length or bacterial figures",
+    "Grunberg-Manago 1955, Chapeville 1962, the ribosome speed of about five amino acids a second, Noller 1992, royal jelly and queen bees, calico cats, Khorana's repeating-pattern method, and the exact words of McClintock's lecture: the pages read did not mention them",
+    "Evelyn Fox Keller's part in the 'genome as a program' view: no page read gives her wording; needs a reader of her essays",
+    "Zhuangzi chapter 26 fish-trap paraphrase: the translations found could not be opened; needs a reader of the text"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Facts confirmed 13 Dec 2026: 32 confirmed, 4 corrected, 4 open."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

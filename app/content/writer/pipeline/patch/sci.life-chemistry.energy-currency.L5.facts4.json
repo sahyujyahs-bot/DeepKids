@@ -1,0 +1,54 @@
+{
+ "unit": "sci.life-chemistry.energy-currency.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A muscle at full effort would empty its ATP within a few seconds (some measurements say less than one second, so sources differ). A quick top-up is at hand. A molecule called phosphocreatine carries a spare phosphate and hands it to ADP at once. How long that lasts is not settled: it supplies most of the ATP in the first five or six seconds of all-out effort, and older textbooks say about ten. After that, ATP must come from food stores. The body keeps a few hundred grams of glycogen in the liver and muscles, and far more energy as fat. Phosphocreatine was found in 1927 by Cyrus Fiske and Yellapragada Subbarow at Harvard, and by Philip and Grace Eggleton in England. Subbarow was born in Bhimavaram, in what is now Andhra Pradesh. He and Fiske also found ATP in muscle in 1929."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A working muscle holds enough ATP for a few seconds. A second molecule, phosphocreatine, can recharge ATP for roughly five to ten seconds more. Longer supplies are kept as glycogen, a branched chain of glucose, and as fat."
+  },
+  {
+   "op": "set",
+   "path": "terms.12.meaning",
+   "value": "A molecule in muscle that carries a spare phosphate and hands it to ADP at once. The store lasts roughly five to ten seconds of hard work."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.why",
+   "value": "ATP lasts a few seconds, phosphocreatine roughly five to ten seconds more, glycogen hours and fat much longer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "No change of energy from one form to another is complete. Of the energy in glucose, a cell catches roughly 40 parts in 100 as ATP (textbooks give figures from about a third to a half, depending on how it is counted). The rest spreads out as heat. This is not waste for a bird or a mammal. It is how they keep a steady body heat. When you are cold, you shiver. Shivering is muscles spending ATP quickly without moving you anywhere, to make heat. Human babies and many small mammals also have brown fat. In brown fat cells, a special protein lets protons leak back through the membrane without passing through ATP synthase. No ATP is made, and all the energy becomes heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A hall full of people warms up, because each resting adult gives out about as much heat as a bright old-style bulb, around 70 to 100 watts."
+  },
+  {
+   "op": "set",
+   "path": "terms.38.meaning",
+   "value": "A unit of power: how fast energy is used or given out. A resting person gives out heat at roughly 70 to 100 watts."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The peg test results as stated, with at least three children: needs a home trial"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Facts confirmed 13 Dec 2026: 16 confirmed, 4 corrected, 1 open."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

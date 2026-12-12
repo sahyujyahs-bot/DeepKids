@@ -61,7 +61,7 @@
    "concept": "Copying is done by a team of enzymes, starting at thousands of places at once",
    "status": "defined",
    "definition": "DNA replication is the copying of DNA. It begins at places called origins. At each origin an enzyme called helicase opens the ladder, and enzymes called DNA polymerases build the new strands.",
-   "description": "DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 50 letters each second. A human cell must add about 1,200 crore new letters, 600 crore on each new strand. One polymerase working alone from one end would need eight years or more. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours.",
+   "description": "DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 30 letters each second. A human cell must add about 1,200 crore new letters, 600 crore on each new strand. One polymerase working alone from one end would need more than ten years. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours.",
    "examples": [
     "A bacterium has one ring of DNA and one origin. Their polymerases add about a thousand letters a second and finish in about 40 minutes.",
     "Painting a long compound wall goes faster when twenty painters each start at a different spot."
@@ -103,7 +103,7 @@
    "concept": "The copying team checks its own work",
    "status": "defined",
    "definition": "Proofreading is the checking of each newly added letter by DNA polymerase. A wrongly paired letter is cut out and replaced before the enzyme moves on.",
-   "description": "A polymerase adds about 50 letters a second and still makes very few slips. One reason is the fit. A wrong base does not sit well against its partner. Even so, about one letter in a lakh goes in wrong. The polymerase senses the poor fit, backs up one step, cuts the wrong letter off and tries again. This is called proofreading. It brings the slips down to about one in a crore. A second team follows behind and catches most of the rest. In the end about one letter in a hundred crore is copied wrongly. The few changes that remain are called mutations, and another lesson is about them.",
+   "description": "A polymerase adds about 30 letters a second and still makes very few slips. One reason is the fit. A wrong base does not sit well against its partner. Even so, about one letter in a lakh goes in wrong. The polymerase senses the poor fit, backs up one step, cuts the wrong letter off and tries again. This is called proofreading. It brings the slips down to about one in a crore. A second team follows behind and catches most of the rest. In the end about one letter in a hundred crore is copied wrongly. The few changes that remain are called mutations, and another lesson is about them.",
    "examples": [
     "Copying the whole of a 500-page book by hand with one wrong letter would still be far less exact than a cell.",
     "The proofreading needs a 3' end to cut back from. Some scientists think this is why polymerases build in one direction only."
@@ -275,7 +275,7 @@
    "concept": "The ribosome joins the amino acids, and the working centre of the ribosome is RNA",
    "status": "defined",
    "definition": "A ribosome is a large particle of RNA and protein that moves along an RNA message, takes in loaded tRNAs one by one and joins their amino acids into a chain. The joining is done by the ribosome's RNA.",
-   "description": "The ribosome has two parts that close round the message. Inside are three seats for tRNAs. A loaded tRNA enters the first seat and pairs with the codon there. The growing chain is passed onto the new amino acid. The ribosome shifts along by one codon, and the emptied tRNA leaves from the third seat. A human ribosome adds about five amino acids a second. From about 1980 the Israeli scientist Ada Yonath worked to grow crystals of ribosomes, which most colleagues thought could not be done. She used ribosomes from microbes of hot springs and the Dead Sea, because they are sturdy. In 2000 the full shapes were mapped. At the spot where amino acids are joined there is only RNA, with no protein nearby.",
+   "description": "The ribosome has two parts that close round the message. Inside are three seats for tRNAs. A loaded tRNA enters the first seat and pairs with the codon there. The growing chain is passed onto the new amino acid. The ribosome shifts along by one codon, and the emptied tRNA leaves from the third seat. A human ribosome adds about five amino acids a second. From about 1980 the Israeli scientist Ada Yonath worked to grow crystals of ribosomes, which most colleagues thought could not be done. She used ribosomes from heat-loving microbes, because they are sturdy. In 2000 the full shapes were mapped. At the spot where amino acids are joined there is only RNA, with no protein nearby.",
    "examples": [
     "Many ribosomes follow one another along a single message, like buses along one route.",
     "Several antibiotics work by blocking the ribosomes of bacteria, which differ slightly from ours."
@@ -331,7 +331,7 @@
     },
     {
      "who": "Critics such as Dan Graur and T. Ryan Gregory",
-     "explanation": "A stretch has a function only if losing it would matter to the being. By that test, studies comparing species suggest about 10 to 15 parts in 100 of human DNA is needed."
+     "explanation": "A stretch has a function only if losing it would matter to the being. By that test, studies comparing species suggest somewhere between about 5 and 15 parts in 100 of human DNA is needed (Graur and colleagues put it at under 10)."
     }
    ],
    "art": "A long bar representing the genome with a very thin slice coloured for protein-coding, a wider slice shaded with question marks, and an onion beside it.",
@@ -566,7 +566,7 @@
     "link": "Zhuangzi was speaking of how people cling to words. A cell does something of the same shape. The RNA message is made to carry a meaning to the ribosome, and when the protein is made the message is taken apart. The letters were for the sake of what they led to."
    },
    {
-    "source": "Bhartrihari, Vakyapadiya, first book, about the 5th century CE",
+    "source": "Bhartrihari, Vakyapadiya, about the 5th century CE",
     "teaching": "The grammarian Bhartrihari taught that the meaning of a sentence is grasped as a whole. It is not present in any single sound, and the sounds only reveal it to a listener who knows the language.",
     "link": "This is a teaching about human speech. The lesson finds a parallel in the cell that can be tested. No single base means anything. Three together mean something only in a fixed frame, and only to a cell whose tRNAs are loaded in the usual way."
    },
@@ -648,17 +648,13 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a paper model and the steps must say so: it tests what a shift in the starting point does to a translation, and does not show real RNA. The lesson points in one line to the earlier lessons for the ladder, the pairing rule, Photo 51 and the first account of the code, and does not repeat them. The card on bija speaks of 'the two who provide the seed' and assumes nothing about who raises a child. No pronoun 'it' is used for DNA, RNA, enzymes, ribosomes, cells or viruses in the cards. Check that later parts keep to this. Review 12 Dec 2026: story moved from Modi to Grantha script; copying sums now count 1,200 crore new letters; tRNA game simulated (ends, all ten cards in the deck). Second fact check (12 Dec 2026): 12 confirmed, 3 corrected (Charaka: the text does not say the other organs are spared; a view is no longer pinned on Dominik Wujastyk; Evelyn Fox Keller was a historian of science), 1 softened (copying speed), 8 left.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a paper model and the steps must say so: it tests what a shift in the starting point does to a translation, and does not show real RNA. The lesson points in one line to the earlier lessons for the ladder, the pairing rule, Photo 51 and the first account of the code, and does not repeat them. The card on bija speaks of 'the two who provide the seed' and assumes nothing about who raises a child. No pronoun 'it' is used for DNA, RNA, enzymes, ribosomes, cells or viruses in the cards. Check that later parts keep to this. Review 12 Dec 2026: story moved from Modi to Grantha script; copying sums now count 1,200 crore new letters; tRNA game simulated (ends, all ten cards in the deck). Second fact check (12 Dec 2026): 12 confirmed, 3 corrected (Charaka: the text does not say the other organs are spared; a view is no longer pinned on Dominik Wujastyk; Evelyn Fox Keller was a historian of science), 1 softened (copying speed), 8 left. Facts confirmed 13 Dec 2026: 32 confirmed, 4 corrected, 4 open.",
   "main_investigation": "The One-Letter-Late Test. Question: if reading starts one letter late, does the protein change a little or a lot? Materials: a paper strip, a pencil, paper squares in several colours or crayons, and a codon table written out in the lesson. The grown-up writes this message on the strip with no spaces: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. Step 1: the child marks off threes from the first letter and uses the table to find the amino acid for each codon, giving each amino acid its own colour or its three-letter name. This should give ten amino acids and then a stop. Step 2: the child guesses how many of the ten will stay the same if reading starts at the second letter, and says why. Step 3: mark off threes from the second letter on a fresh copy of the strip and translate again. Step 4: do the same from the third letter. Step 5: now return to the first frame and change only the third letter of four codons to another letter, guess, and translate. Record every result in a table: frame, number of positions unchanged out of ten. Do each translation twice, on two days or by two people, because a slip in reading the table is easy. Expected: starting one or two letters late changes most or nearly all of the amino acids, and a stop may appear early or not at all. Changing third letters leaves many amino acids the same. What the test cannot tell us: the test shows how the code behaves on paper, and does not show how a real ribosome finds the start. Backup: if the table is hard to use, give the child a table that lists only the codons on the strip.",
   "verify": [
-   "Test strip recomputed by program: from letter 1 ten amino acids then stop; from letter 2 two of ten the same; from letter 3 none the same and an early stop; four third-letter changes leave eight of ten the same (not run again in the second check)",
-   "Human copying speed: measured fork speeds are about 17 to 50 letters a second, so 50 is the top of the range and the 'eight years' sums are rough. Origins, eight hours and the bacterial figures are textbook values, not fetched again",
-   "Textbook facts not fetched again in the second check (no error known): Meselson and Stahl 1958 and Delbrück 1954; Kornberg 1956; error rates; telomeres, Greider and Blackburn 1984, Hayflick 1961; Mullis 1983; Jacob and Monod 1961 and McClintock's lecture; the 1961 code experiments and Grunberg-Manago 1955; codon facts; Hoagland and Zamecnik 1958; Chapeville 1962; ribosome speed, Noller 1992, structures in 2000; Temin, Mizutani and Baltimore 1970; Ambros, Ruvkun and Nobel 2024; ENCODE's 80 parts in 100; Waddington 1942, royal jelly, calico cats; James Wang 1971, Karikó and Weissman",
-   "Ada Yonath's start 'about 1980' and her choice of hot-spring microbes; Holley's 'about seven years' and 77 letters; Khorana's 77 base pair gene: not found on the pages fetched",
-   "Views given for Edith Heard, Eva Jablonka, Dan Graur, T. Ryan Gregory, Denis Noble, Marcello Barbieri and Michael Yarus fit their known work but the papers were not read. Needs a reader",
-   "Charaka Samhita Sharirasthana: the six sources of a new being (chapter 3) and the parts of the seed (chapter 4, verses 30 and 31) are confirmed from one online translation; a reader of the text should check the wording",
-   "Saraswathi Mahal Library: about 49,000 volumes in all; a count of palm-leaf bundles was not found, so the story says only 'thousands'",
-   "Zhuangzi chapter 26 and Vakyapadiya first book paraphrases: need a reader of the texts (Mundaka Upanishad 1.1.7 is confirmed)"
+   "Human cell copying: an eight-hour copying time, and the bacterial figures (about a thousand letters a second, about 40 minutes): the pages read gave fork speeds and origin spacing but not S-phase length or bacterial figures",
+   "Grunberg-Manago 1955, Chapeville 1962, the ribosome speed of about five amino acids a second, Noller 1992, royal jelly and queen bees, calico cats, Khorana's repeating-pattern method, and the exact words of McClintock's lecture: the pages read did not mention them",
+   "Evelyn Fox Keller's part in the 'genome as a program' view: no page read gives her wording; needs a reader of her essays",
+   "Zhuangzi chapter 26 fish-trap paraphrase: the translations found could not be opened; needs a reader of the text"
   ],
   "flashcard_words": [
    "DNA",
@@ -787,7 +783,7 @@
   {
    "term": "DNA polymerase",
    "meaning": "The enzyme who builds a new DNA strand by adding one letter at a time to match the old strand. The enzyme also checks each letter.",
-   "example": "A human DNA polymerase adds about 50 letters each second.",
+   "example": "A human DNA polymerase adds about 30 letters each second.",
    "art": "An enzyme sliding along a strand, with a new strand growing behind."
   },
   {
@@ -2547,12 +2543,12 @@
     },
     {
      "t": "fill",
-     "p": "A cell must add 1,200 crore new letters. One polymerase adds 50 each second. One polymerase alone needs about ____ years. Give a whole number.",
+     "p": "A cell must add 1,200 crore new letters. One polymerase adds 30 each second. One polymerase alone needs about ____ years. Give a whole number.",
      "a": [
-      "8",
-      "eight"
+      "13",
+      "thirteen"
      ],
-     "why": "12,000,000,000 ÷ 50 = 240,000,000 seconds, which is about 7.6 years. So about 8 years.",
+     "why": "12,000,000,000 ÷ 30 = 400,000,000 seconds, which is about 12.7 years. So about 13 years.",
      "outcome": 1
     },
     {
@@ -2614,9 +2610,9 @@
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out? ENCODE's 80 per cent, 10 to 15 per cent, 1 to 2 per cent, 100 per cent.",
+     "p": "Which is the odd one out? ENCODE's 80 per cent, 5 to 15 per cent, 1 to 2 per cent, 100 per cent.",
      "a": "100 per cent, because no one claims it. The others are the numbers that scientists give for different meanings of function.",
-     "why": "About 1 to 2 per cent of human DNA codes for protein, 10 to 15 per cent is thought to be needed, and 80 per cent shows some activity.",
+     "why": "About 1 to 2 per cent of human DNA codes for protein, 5 to 15 per cent is thought to be needed, and 80 per cent shows some activity.",
      "outcome": 6
     },
     {
@@ -2710,9 +2706,9 @@
  ],
  "maths": [
   {
-   "problem": "A human cell must add about 1,200 crore new letters when it copies its DNA: 600 crore base pairs, with a new letter on each of two strands. One DNA polymerase adds about 50 letters each second. How many years would one polymerase need, working alone from one end? Two polymerases would need how long? Each origin has two forks and each fork has two polymerases, four in all. How many origins working together would finish in 8 hours?",
-   "answer": "About 7.6 years for one. About 3.8 years for two. At least about 2,100 origins.",
-   "explain": "1,200 crore = 12,000,000,000. 12,000,000,000 ÷ 50 = 240,000,000 seconds. There are 86,400 seconds in a day, so that is about 2,778 days, or about 7.6 years. Two polymerases take half as long, about 3.8 years. In 8 hours there are 8 × 60 × 60 = 28,800 seconds. Four polymerases at one origin add 200 letters a second, which is 5,760,000 letters in 8 hours. 12,000,000,000 ÷ 5,760,000 is about 2,083, so about 2,100 origins at the least. Real cells use many thousands, a few thousand at a time.",
+   "problem": "A human cell must add about 1,200 crore new letters when it copies its DNA: 600 crore base pairs, with a new letter on each of two strands. One DNA polymerase adds about 30 letters each second. How many years would one polymerase need, working alone from one end? Two polymerases would need how long? Each origin has two forks and each fork has two polymerases, four in all. How many origins working together would finish in 8 hours?",
+   "answer": "About 12.7 years for one. About 6.3 years for two. At least about 3,500 origins.",
+   "explain": "1,200 crore = 12,000,000,000. 12,000,000,000 ÷ 30 = 400,000,000 seconds. There are 86,400 seconds in a day, so that is about 4,630 days, or about 12.7 years. Two polymerases take half as long, about 6.3 years. In 8 hours there are 8 × 60 × 60 = 28,800 seconds. Four polymerases at one origin add 120 letters a second, which is 3,456,000 letters in 8 hours. 12,000,000,000 ÷ 3,456,000 is about 3,472, so about 3,500 origins at the least. Real cells use many thousands, a few thousand at a time.",
    "math_unit": "math.number-sense.large-numbers.L5",
    "how": "a2",
    "context": "This problem uses the real numbers of DNA copying, to show why a cell needs many origins.",
@@ -2805,7 +2801,7 @@
   "Forest departments use PCR on droppings and hair to tell which tiger passed by, without ever meeting the tiger.",
   "Katalin Karikó and Drew Weissman found that a changed base keeps a cell from destroying an RNA message as foreign. This made RNA vaccines possible, and they received the Nobel Prize in 2023.",
   "Many medicines against HIV block the enzyme reverse transcriptase, and some antibiotics block the ribosomes of bacteria, which differ slightly from ours. Ask a doctor or a pharmacist how such medicines are tested.",
-  "Ada Yonath grew crystals of ribosomes from microbes of hot springs and the Dead Sea, and shared the Nobel Prize in Chemistry in 2009 for mapping them. Her maps help companies to design new antibiotics.",
+  "Ada Yonath grew crystals of ribosomes from heat-loving microbes, and shared the Nobel Prize in Chemistry in 2009 for mapping them. Her maps help companies to design new antibiotics.",
   "Bacteria have a repressor that switches off lactose-cutting genes until lactose is there. Engineers use such switches to make microbes produce a medicine only when they are given a chosen sugar.",
   "Researchers can now write whole genomes by chemistry. In 2010 a team led by Craig Venter wrote the DNA of a small bacterium and placed that DNA in a cell, which then lived and divided."
  ],

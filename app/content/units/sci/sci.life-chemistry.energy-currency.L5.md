@@ -28,7 +28,7 @@
 - **Recharge**: To join a phosphate back onto ADP so that ADP becomes ATP again. This takes energy that comes from food. *e.g.* A torch cell can be recharged and used again, as ADP is.
 - **Currency**: Something that everyone in a market accepts as payment. ATP is called the energy currency of the cell because every energy-needing job accepts it. *e.g.* A ten-rupee coin buys tea at one stall and bananas at another.
 - **Glucose**: A sugar made by plants that cells take apart for energy. It is the main sugar in blood. *e.g.* The rice you eat is made of long chains of glucose.
-- **Phosphocreatine**: A molecule in muscle that carries a spare phosphate and hands it to ADP at once. The store lasts about ten seconds of hard work. *e.g.* A sprinter's first seconds run on stored ATP and phosphocreatine.
+- **Phosphocreatine**: A molecule in muscle that carries a spare phosphate and hands it to ADP at once. The store lasts roughly five to ten seconds of hard work. *e.g.* A sprinter's first seconds run on stored ATP and phosphocreatine.
 - **Glycogen**: A branched chain of glucose that the liver and muscles use to keep energy for longer than a few seconds. *e.g.* A marathon runner uses glycogen and fat for most of a long race.
 - **Fat**: A store of food energy that the body keeps in fat cells. Fat holds far more energy than the same weight of glycogen. *e.g.* The ghee, oil and groundnuts you eat hold fat.
 - **Breathing**: Moving air in and out of the lungs. Breathing brings oxygen to the blood and carries carbon dioxide away. *e.g.* You breathe faster after running because your muscle cells need more oxygen.
@@ -54,7 +54,7 @@
 - **Signal**: A message that passes from one cell to another. ATP leaking from a damaged cell is one kind of signal. *e.g.* When you scrape your knee, spilt ATP is one of the first signals that calls the repair cells.
 - **Prana**: The word in Indian thought for the moving breath that keeps beings alive. Qi is the Chinese word for a similar idea. Both are ideas from philosophy and medicine, and not the same as ATP. *e.g.* In Tamil, the word uyir means life, and is also used for breath.
 - **Kilocalorie**: A unit for measuring the energy in food. One gram of sugar holds about 4 kilocalories. *e.g.* The label on a packet of biscuits gives the kilocalories in 100 grams.
-- **Watt**: A unit of power: how fast energy is used or given out. A resting person gives out heat at roughly 80 to 100 watts. *e.g.* A bright old-style bulb uses about 100 watts.
+- **Watt**: A unit of power: how fast energy is used or given out. A resting person gives out heat at roughly 70 to 100 watts. *e.g.* A bright old-style bulb uses about 100 watts.
 - **Mineral**: A simple substance such as iron, zinc or phosphorus that the body needs in small amounts. *e.g.* Dal, milk, ragi and groundnuts give the body phosphorus, which goes into every ATP.
 
 ## Explanations
@@ -102,9 +102,9 @@ A cell has thousands of jobs and many kinds of food. Without a common carrier, e
 - **Teachers who prefer the rechargeable cell picture:** ATP is like a small rechargeable cell in a torch, charged and run down over and over. This shows the loop, which coins do not.
 - **Biochemists such as Daniel Atkinson:** What matters is the share of ATP compared with ADP. A cell keeps ATP far more plentiful than ADP, and the energy comes from that imbalance, as water flows only where there is a slope.
 ### A cell keeps only a few seconds' worth of ATP, and keeps the savings as glycogen and fat · *defined*
-**Definition:** A working muscle holds enough ATP for a few seconds. A second molecule, phosphocreatine, can recharge ATP for about ten seconds more. Longer supplies are kept as glycogen, a branched chain of glucose, and as fat.
+**Definition:** A working muscle holds enough ATP for a few seconds. A second molecule, phosphocreatine, can recharge ATP for roughly five to ten seconds more. Longer supplies are kept as glycogen, a branched chain of glucose, and as fat.
 
-A muscle at full effort would empty its ATP in about two or three seconds. A quick top-up is at hand. A molecule called phosphocreatine carries a spare phosphate and hands it to ADP at once. That lasts roughly ten seconds more. After that, ATP must come from food stores. The body keeps a few hundred grams of glycogen in the liver and muscles, and far more energy as fat. Phosphocreatine was found in 1927 by Cyrus Fiske and Yellapragada Subbarow at Harvard, and by Philip and Grace Eggleton in England. Subbarow was born in Bhimavaram, in what is now Andhra Pradesh. He and Fiske also found ATP in muscle in 1929.
+A muscle at full effort would empty its ATP within a few seconds (some measurements say less than one second, so sources differ). A quick top-up is at hand. A molecule called phosphocreatine carries a spare phosphate and hands it to ADP at once. How long that lasts is not settled: it supplies most of the ATP in the first five or six seconds of all-out effort, and older textbooks say about ten. After that, ATP must come from food stores. The body keeps a few hundred grams of glycogen in the liver and muscles, and far more energy as fat. Phosphocreatine was found in 1927 by Cyrus Fiske and Yellapragada Subbarow at Harvard, and by Philip and Grace Eggleton in England. Subbarow was born in Bhimavaram, in what is now Andhra Pradesh. He and Fiske also found ATP in muscle in 1929.
 - e.g. A 100-metre sprinter runs mostly on stored ATP and phosphocreatine. A marathon runner runs mostly on glycogen and fat.
 - e.g. After a hard squeeze, phosphocreatine in the muscle is rebuilt in about two to three minutes of rest.
 ### Breathing brings oxygen in, and cellular respiration is what cells do with it · *defined*
@@ -151,8 +151,8 @@ When a muscle works harder than its oxygen supply allows, the first stage of res
 ### More than half the energy of food becomes heat, and that heat keeps you at 37 degrees Celsius · *defined*
 **Definition:** Respiration catches about 40 parts in 100 of the energy of glucose as ATP. The rest becomes heat. When ATP is spent, most of that energy also ends as heat.
 
-No change of energy from one form to another is complete. Of the energy in glucose, a cell catches roughly 40 parts in 100 as ATP. The rest spreads out as heat. This is not waste for a bird or a mammal. It is how they keep a steady body heat. When you are cold, you shiver. Shivering is muscles spending ATP quickly without moving you anywhere, to make heat. Human babies and many small mammals also have brown fat. In brown fat cells, a special protein lets protons leak back through the membrane without passing through ATP synthase. No ATP is made, and all the energy becomes heat.
-- e.g. A hall full of people warms up, because each resting adult gives out about as much heat as a bright old-style bulb, around 80 to 100 watts.
+No change of energy from one form to another is complete. Of the energy in glucose, a cell catches roughly 40 parts in 100 as ATP (textbooks give figures from about a third to a half, depending on how it is counted). The rest spreads out as heat. This is not waste for a bird or a mammal. It is how they keep a steady body heat. When you are cold, you shiver. Shivering is muscles spending ATP quickly without moving you anywhere, to make heat. Human babies and many small mammals also have brown fat. In brown fat cells, a special protein lets protons leak back through the membrane without passing through ATP synthase. No ATP is made, and all the energy becomes heat.
+- e.g. A hall full of people warms up, because each resting adult gives out about as much heat as a bright old-style bulb, around 70 to 100 watts.
 - e.g. A bumblebee shivers her flight muscles to heat up before take-off on a cold morning.
 ### Plants make ATP too, with light in their chloroplasts and with oxygen in their mitochondria · *defined*
 **Definition:** A chloroplast is a green compartment in plant cells where light is used to make sugar. Chloroplasts make ATP with light. Plant cells also have mitochondria and respire day and night.
@@ -615,7 +615,7 @@ She dropped the coin into the next customer's hand. 'Keep it moving,' she said.
 5. (write) A friend says eating sugar will make the muscles recover faster. Design a fair peg test.  
    **Answer:** Use the same peg, hand and partner. Do the 2-minute-rest run on one day with sugar and on another without. Do three tries on each, and compare the patterns. A single try is not enough.. *Why:* A strong answer changes only the sugar, keeps the rest the same, and repeats the test more than once.
 6. (order) Put these in order from the one that runs out first to the one that lasts longest in a working muscle.  
-   **Answer:** ['Stored ATP', 'Phosphocreatine', 'Glycogen', 'Fat']. *Why:* ATP lasts a few seconds, phosphocreatine about ten seconds more, glycogen hours and fat much longer.
+   **Answer:** ['Stored ATP', 'Phosphocreatine', 'Glycogen', 'Fat']. *Why:* ATP lasts a few seconds, phosphocreatine roughly five to ten seconds more, glycogen hours and fat much longer.
 7. (match) Match each name to what was found.  
    **Answer:** Peter Mitchell and Jennifer Moyle → protons are pumped to make ATP; Lynn Margulis → mitochondria descend from bacteria; Jens Christian Skou → the sodium pump in cell membranes; Yellapragada Subbarow → phosphocreatine and ATP in muscle. *Why:* Each one added a piece to the story of how cells make and spend ATP.
 8. (mcq) Which question about energy has no agreed answer?  
