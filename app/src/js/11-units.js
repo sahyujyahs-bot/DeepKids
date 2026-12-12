@@ -1329,6 +1329,11 @@ function fxMap() {
 const FXDO = ["experiments", "projects", "activities", "games", "challenges"];
 // parts whose work is the answers: answering what they ask is as good as reading to the end
 const FXANS = ["quiz", "worksheets"];
+// the one Done button, at the foot of a part's last card: tap it to mark the part done, tap again to take it back
+function fxDoneRow(u, s) {
+  const on = !!fxSt().done[u.id]?.["man:" + s.id];
+  return `<div class="fxrow fxdonerow"><button class="fxb ${on ? "" : "fxgo"}" data-fx="did" data-id="${esc(s.id)}" aria-pressed="${on}">${on ? "✔ Marked done" : "✔ Mark this part done"}</button></div>`;
+}
 function fxShowSection(si, ci) {
   const u = FXU,
     F = fxSt(),
@@ -1339,11 +1344,7 @@ function fxShowSection(si, ci) {
   FXSI = si;
   fxUnwatch();
   const body = FXALL.filter((c) => c.sec === s.id);
-  const end = {
-    key: "end." + s.id,
-    html: `<div class="fxtxt fxlead">${fxStar()}<h2>${FXDO.includes(s.kind) ? "Did you do it" : "Done"}: ${esc(s.title)}</h2>${SL[si + 1] ? "" : `<p>🎉 That was the last part. ${fxScore(u)}</p>`}<div class="fxrow">${FXDO.includes(s.kind) ? `<button class="fxb fxgo" data-fx="did" data-id="${esc(s.id)}">✔ We did it</button>` : ""}<button class="fxb" aria-pressed="false" data-fx="map">Close this part</button><button class="fxb" aria-pressed="false" data-fx="sec" data-s="${si}">${icon("again")} Do it again</button></div></div>`,
-  };
-  FXCARDS = [...body, end];
+  FXCARDS = body;
   const last = FXCARDS.length - 1,
     // a card's label that only repeats the part's own name is left out (the header above it says it)
     same = (t) =>
@@ -1355,7 +1356,7 @@ function fxShowSection(si, ci) {
       si,
       FXCARDS.map(
         (c, i) =>
-          `<section class="fxc${F.done[u.id]?.[c.key] ? " isdone" : ""}" data-i="${i}" data-key="${esc(c.key)}">${i < last ? `<div class="fxch"><span class="fxmeta">${c.label || (last > 1 ? `${i + 1} of ${last}` : "")}</span><button data-fx="save" aria-label="Save this card" aria-pressed="${!!F.saved[u.id]?.[c.key]}">${F.saved[u.id]?.[c.key] ? "❤️" : "🤍"}</button><button data-fx="read" aria-label="Read this card aloud">🔊</button></div>` : ""}${c.html.replace(/<span class="fxeb">([^<]*)<\/span>/, (m, t) => (same(t) ? "" : m))}</section>`,
+          `<section class="fxc${F.done[u.id]?.[c.key] ? " isdone" : ""}" data-i="${i}" data-key="${esc(c.key)}">${`<div class="fxch"><span class="fxmeta">${c.label || (last > 0 ? `${i + 1} of ${last + 1}` : "")}</span><button data-fx="save" aria-label="Save this card" aria-pressed="${!!F.saved[u.id]?.[c.key]}">${F.saved[u.id]?.[c.key] ? "❤️" : "🤍"}</button><button data-fx="read" aria-label="Read this card aloud">🔊</button></div>`}${c.html.replace(/<span class="fxeb">([^<]*)<\/span>/, (m, t) => (same(t) ? "" : m))}${i === last ? fxDoneRow(u, s) : ""}</section>`,
       ).join(""),
     ),
     page = d.querySelector(".fxpage"),
@@ -1373,26 +1374,7 @@ function fxShowSection(si, ci) {
     rootMargin: "-30% 0px -60% 0px",
   });
   li.querySelectorAll(".fxc").forEach((c) => reading.observe(c));
-  // the part is done once its last card has stayed on screen for a moment
-  const ending = new IntersectionObserver(
-    ([e]) => {
-      clearTimeout(FXENDT);
-      if (!e.isIntersecting || FXDO.includes(s.kind)) return;
-      FXENDT = setTimeout(() => {
-        const F2 = fxSt(),
-          D = (F2.done[u.id] = F2.done[u.id] || {});
-        at(last);
-        if (!D["sec:" + s.id]) sfx?.("chime");
-        D["sec:" + s.id] = 1;
-        li.classList.add("done");
-        document.querySelector("#fxDlg .fxclock").textContent = fxClock(u);
-        save();
-      }, 1500);
-    },
-    { root: page, threshold: 0.6 },
-  );
-  ending.observe(li.querySelector(`.fxc[data-i="${last}"]`));
-  FXOBS = [reading, ending];
+  FXOBS = [reading];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
   // a part opened low on the screen comes up, so its first card is in view and the tap is seen to work
@@ -2107,7 +2089,10 @@ function fxPS(id, p) {
   let a = 0;
   if (p[6]) for (const k in D) if (k.startsWith("q:" + p[6])) a++;
   const ok = a >= (p[4] || 0),
-    reached = !!D["sec:" + p[0]] || (FXANS.includes(p[2]) && p[4] > 0 && ok);
+    // scrolling past is not reading: a part to read counts once its allocated time has been spent on it;
+    // things to do with the hands only when the family says so; answers count for a quiz or worksheet
+    stayed = !FXDO.includes(p[2]) && T >= (p[3] || 1) * 60,
+    reached = stayed || (FXANS.includes(p[2]) && p[4] > 0 && ok);
   if (reached && ok) {
     if ((p[5] || 1) > 1) {
       const s0 = D["start:" + p[0]];
@@ -2118,6 +2103,14 @@ function fxPS(id, p) {
   if (reached) return "pending";
   if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
   return "none";
+}
+// the share of all a unit's questions that were answered
+function fxAnsShare(id) {
+  const I = DATA.units?.[id] || {},
+    D = fxSt().done[id] || {},
+    tot = (I.parts || []).reduce((n, p) => n + (p[6] ? (p[4] || 0) : 0), 0),
+    got = Object.keys(D).filter((k) => k.startsWith("q:")).length;
+  return tot ? got / tot : 0;
 }
 function fxStates(id) {
   return drawnOnce("fxs|" + id, () => fxStatesOf(id));
@@ -2143,11 +2136,12 @@ function fxUnitStOf(k) {
     X = fxStates(id),
     sp = new Set(fxCoreOf(P).map((p) => p[0]));
   if (X.length && X.every((x) => x === "done")) return "mastered";
-  // done: marked by the family, or four in five of the main parts finished (the extras are optional)
+  // done: marked by the family, every main part finished (the extras are optional), or 70% of its questions answered
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
   if (
     fxSt().done[id]?.["unit:man"] ||
-    (core.length && core.filter(([, x]) => x === "done").length / core.length >= 0.8)
+    (core.length && core.every(([, x]) => x === "done")) ||
+    fxAnsShare(id) >= 0.7
   )
     return "completed";
   return X.some((x) => x !== "none") || Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:"))

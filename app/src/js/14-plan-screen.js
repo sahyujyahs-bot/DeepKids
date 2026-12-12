@@ -144,8 +144,9 @@ function stateCtl(ty, u, id) {
   return `<div class="wkctl ${cls}"><span class="xs"><b>${lab}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
 }
 // a settings block that stays closed until it is opened: a card with a line on what is inside, and an arrow
+// a fold stays as the family left it: opened, it stays open through every tap inside it (the page is drawn again each time)
 const planFold = (title, note, html, open) =>
-  `<details class="card planfold"${open ? " open" : ""}><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
+  `<details class="card planfold" data-fold="${esc(title)}"${(ui.folds?.[title] ?? open) ? " open" : ""}><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
 // which track the family chose, and the way to change it
 // the family's track in a few words: Unschooling, DeepKids, Waldorf, or the board chosen
 const trackName = () => {

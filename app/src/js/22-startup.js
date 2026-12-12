@@ -707,20 +707,28 @@ document.addEventListener(
     if (!b || !FXU) return;
     e.preventDefault();
     e.stopPropagation();
-    const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {});
-    D["man:" + b.dataset.id] = 1;
-    D["sec:" + b.dataset.id] = 1;
-    // a game played counts on Today too: that game is not offered again
-    if (DATA.units?.[FXU.id]?.games?.some((g) => g.id === b.dataset.id)) triedSt().done["game:" + FXU.id + "|" + b.dataset.id] = today;
-    fxStamp(FXU.id);
+    const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {}),
+      id = b.dataset.id,
+      undo = b.dataset.fx === "did" && D["man:" + id];
+    if (undo) {
+      delete D["man:" + id];
+      delete D["sec:" + id];
+    } else {
+      D["man:" + id] = 1;
+      D["sec:" + id] = 1;
+      // a game played counts on Today too: that game is not offered again
+      if (DATA.units?.[FXU.id]?.games?.some((g) => g.id === id)) triedSt().done["game:" + FXU.id + "|" + id] = today;
+      fxStamp(FXU.id);
+    }
     save();
-    b.textContent = "✔ Marked done";
-    b.disabled = true;
-    toast(
-      b.dataset.fx === "did"
-        ? "Done, well done! It moves to History. Today will show the next one."
-        : "Marked done. It moves to History.",
-    );
+    b.textContent = undo ? "✔ Mark this part done" : "✔ Marked done";
+    b.classList.toggle("fxgo", !!undo);
+    b.setAttribute("aria-pressed", String(!undo));
+    b.closest(".fxpart")?.classList.toggle("done", !undo);
+    const clk = document.querySelector("#fxDlg .fxclock");
+    if (clk) clk.textContent = fxClock(FXU);
+    if (b.dataset.fx === "paper") b.disabled = true;
+    toast(undo ? "Taken back. It is not done yet." : b.dataset.fx === "did" ? "Marked done. Well done!" : "Marked done. It moves to History.");
   },
   true,
 );
@@ -1022,3 +1030,13 @@ boot().then(() => {
   loadReady();
   playEnter();
 });
+
+// remember which folds are open, so a tap inside one does not close it when the page is drawn again
+document.addEventListener(
+  "toggle",
+  (e) => {
+    const d = e.target;
+    if (d?.matches?.("details.planfold[data-fold]")) (ui.folds = ui.folds || {})[d.dataset.fold] = d.open;
+  },
+  true,
+);
