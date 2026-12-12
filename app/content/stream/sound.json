@@ -1,132 +1,308 @@
 [
  {
   "id": "feelsound",
-  "name": "Feel a sound",
+  "name": "Make a drum and watch rice jump",
   "level": 1,
-  "idea": "Every sound is made by something shaking very fast. The shaking is called vibration, and it travels through the air to your ears.",
-  "need": "a balloon or a piece of thin plastic, a bowl or tin, a rubber band, a few grains of rice or rava, a steel plate, a spoon",
-  "about": "A sound cannot be seen. Its shaking can be felt with your fingers and watched with a few grains of rice.",
+  "idea": "Every sound is made by something shaking back and forth very fast. The shaking is called vibration. It travels through the air to your ears.",
+  "need": "a thin polythene bag (a carry bag), a steel dabba or wide bowl about 15 cm across, 2 rubber bands, 10 grains of rice or rava, a steel plate, a steel spoon, scissors. Keep rubber bands and grains away from children under 5.",
+  "about": "You will make a small drum and put rice on its skin. Then you will make sounds near it, and the rice will jump. This shows that sound is shaking you can see, not only hear. You will also feel the shaking in your own throat.",
   "cover": {
    "k": "draw",
    "w": 180,
-   "h": 90,
+   "h": 104,
    "items": [
     [
      "cut",
-     "M40 40V80H110V40"
+     "M40 46V88H110V46"
     ],
     [
      "paper",
-     "M36 40C60 34 90 34 114 40"
+     "M36 46C60 40 90 40 114 46"
+    ],
+    [
+     "red",
+     "M38 52H112"
     ],
     [
      "dark",
-     "M56 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+     "M54 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
     ],
     [
      "dark",
-     "M70 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+     "M68 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
     ],
     [
      "dark",
-     "M82 31a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+     "M80 37a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
     ],
     [
      "dark",
-     "M94 27a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+     "M92 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
     ],
     [
      "thin",
-     "M130 30C138 36 138 50 130 56M140 24C152 34 152 52 140 62"
+     "M130 36C138 42 138 56 130 62M140 30C152 40 152 58 140 68"
     ]
    ],
    "text": [
     [
      75,
      14,
-     "rice jumps"
+     "rice grains jump"
     ],
     [
-     136,
-     82,
-     "a loud sound"
+     75,
+     102,
+     "bowl 15 cm wide"
+    ],
+    [
+     150,
+     86,
+     "sound"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Put two fingers gently on the front of your throat and hum. Then stop. What do your fingers feel each time?"
+    "t": "First feel a sound in your body. Rest two fingertips lightly on the front of your throat. Hum a long 'mmm'. Your fingers feel a buzz. Stop humming. The buzz stops. Now hum a low note, then a high note. Does the buzz feel the same?"
    },
    {
-    "t": "Stretch a cut balloon or thin plastic tightly over a bowl and hold it with a rubber band. You have made a drum skin. Sprinkle a few grains of rice on top.",
+    "t": "Make the drum skin. Cut a piece of polythene bag about 25 cm wide. Lay it over the open top of the bowl. Pull the edges down until the skin is flat and tight, like the top of a drum. Press a rubber band around the rim to hold it. Put a second rubber band over the first, in case it slips.",
     "pic": {
      "k": "draw",
      "w": 180,
-     "h": 90,
+     "h": 104,
      "items": [
       [
        "cut",
-       "M40 40V80H110V40"
+       "M40 46V88H110V46"
       ],
       [
        "paper",
-       "M36 40C60 34 90 34 114 40"
+       "M36 46C60 40 90 40 114 46"
+      ],
+      [
+       "red",
+       "M38 52H112"
       ],
       [
        "dark",
-       "M56 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       "M54 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
       ],
       [
        "dark",
-       "M70 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       "M68 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
       ],
       [
        "dark",
-       "M82 31a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       "M80 37a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
       ],
       [
        "dark",
-       "M94 27a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
-      ],
-      [
-       "thin",
-       "M130 30C138 36 138 50 130 56M140 24C152 34 152 52 140 62"
+       "M92 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
       ]
      ],
      "text": [
       [
        75,
-       14,
-       "rice jumps"
+       22,
+       "10 grains of rice"
       ],
       [
-       136,
-       82,
-       "a loud sound"
+       75,
+       102,
+       "bowl 15 cm wide"
+      ],
+      [
+       148,
+       72,
+       "rubber band"
       ]
      ]
     }
    },
    {
-    "t": "Hold a steel plate near the bowl and bang it with a spoon. Do not touch the bowl. Watch the rice."
+    "t": "Test the skin. Tap the middle gently with one fingertip. It should sound like a soft drum. If it flaps, pull the edges tighter and fix the rubber bands again. Then put 10 grains of rice on the middle of the skin. Keep the bowl still on the table.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M40 46V88H110V46"
+      ],
+      [
+       "paper",
+       "M36 46C60 40 90 40 114 46"
+      ],
+      [
+       "red",
+       "M38 52H112"
+      ],
+      [
+       "dark",
+       "M54 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M68 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M80 37a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M92 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       22,
+       "10 grains of rice"
+      ],
+      [
+       75,
+       102,
+       "bowl 15 cm wide"
+      ],
+      [
+       148,
+       72,
+       "rubber band"
+      ]
+     ]
+    }
    },
    {
-    "t": "Try a quiet sound, then a loud one. Try your own voice, close to the skin: a low hum, then a high one.",
+    "t": "Now use your voice. Hold your mouth about 5 cm above the skin. Sing a soft, steady 'aaa'. Do not shout: loud sounds can hurt ears. Watch the rice. Then sing a higher 'aaa', and a lower one. Which note makes the rice hop most?",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M40 46V88H110V46"
+      ],
+      [
+       "paper",
+       "M36 46C60 40 90 40 114 46"
+      ],
+      [
+       "red",
+       "M38 52H112"
+      ],
+      [
+       "dark",
+       "M54 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M68 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M80 37a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M92 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M62 8C70 14 80 14 88 8M58 2C68 10 82 10 92 2"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       24,
+       "mouth 5 cm above"
+      ],
+      [
+       75,
+       102,
+       "sing a soft, steady aaa"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now use the plate. Ask a friend to hold the steel plate about 10 cm to the side of the drum. It must not touch the drum. Tap the plate once, lightly, with the spoon. Keep your ears away from the plate. Watch the rice.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M96 46V88H166V46"
+      ],
+      [
+       "paper",
+       "M92 46C116 40 146 40 170 46"
+      ],
+      [
+       "dark",
+       "M110 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M124 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M138 37a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M12 30V80M12 30H44V80H12"
+      ],
+      [
+       "red",
+       "M46 56H92"
+      ]
+     ],
+     "text": [
+      [
+       28,
+       22,
+       "steel plate"
+      ],
+      [
+       70,
+       60,
+       "10 cm"
+      ],
+      [
+       132,
+       102,
+       "drum, not touched"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write what the rice does each time. Use these words: nothing, small hops, big hops. Test a light tap on the plate, then a firmer tap. Test your voice too. Does a louder sound make the rice move more?",
     "pic": {
      "k": "cards",
      "c": [
-      "quiet bang: rice ___",
-      "loud bang: rice ___",
-      "my voice: rice ___"
+      "light tap on plate: rice ___",
+      "firmer tap on plate: rice ___",
+      "my voice, soft: rice ___",
+      "my voice, a little higher: rice ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Bang the plate again and then pinch its edge with your fingers. What happens to the sound when the shaking stops?"
+    "t": "Last, ring the plate with the spoon and listen. Then lightly touch the plate with your fingertips while it is still ringing. You feel a tickle, and the ringing stops. The tickle was the plate shaking. Your fingers stopped the shaking, so they stopped the sound."
    }
   ],
-  "after": "Nothing touched the rice, and yet it jumped. What carried the shaking from the plate to the drum skin? Touch a speaker while music plays, a purring cat, a ringing temple bell. Many deaf dancers and musicians follow music by feeling the vibrations through the floor. How do you think that feels?",
+  "after": "You can now show that sound is shaking: you felt it in your throat and saw it move the rice. Nothing touched the rice, yet it jumped. What carried the shaking from the plate to the drum skin? Try this next: rest your fingertips on a radio playing quiet music, and feel it hum. Do not turn it up loud. Many people who are deaf feel music through the floor and their hands. Evelyn Glennie, a deaf percussionist from Scotland, plays barefoot to feel the shaking. How do you think that feels?",
   "topics": [
    "sci.sound"
   ],
@@ -137,15 +313,15 @@
  },
  {
   "id": "stringphone",
-  "name": "String telephone",
+  "name": "Make a string telephone",
   "level": 1,
-  "idea": "Sound travels through solid things, such as a tight string, as well as through air.",
-  "need": "two paper cups or small tins, about ten steps of cotton string, a pin or nail (a grown-up makes the holes), two matchsticks or paper clips",
-  "about": "A whisper carried across the whole room along a piece of string. Children everywhere have made these for more than a hundred years, and they still work.",
+  "idea": "Sound can travel along a tight string, as well as through the air. The bottom of the cup shakes like a drum skin, the string carries the shaking, and the far cup shakes too.",
+  "need": "2 plastic or paper cups, 5 metres of thin cotton string or nylon thread, 2 pieces of straw about 2 cm long (or 2 big buttons), a nail (only a grown-up uses it), scissors. Keep straw pieces and buttons away from children under 5.",
+  "about": "You will make a telephone from two cups and a string. A friend will hear your whisper from across the room, with no battery and no phone. It shows that sound can travel along a solid thing.",
   "cover": {
    "k": "draw",
    "w": 200,
-   "h": 70,
+   "h": 84,
    "items": [
     [
      "cut",
@@ -158,39 +334,146 @@
     [
      "thin",
      "M34 36H166"
+    ],
+    [
+     "red",
+     "M34 62H166"
     ]
    ],
    "text": [
     [
      100,
-     28,
+     30,
      "string pulled tight"
     ],
     [
-     22,
-     66,
-     "speak"
+     100,
+     76,
+     "5 metres"
+    ],
+    [
+     34,
+     14,
+     "speak softly"
     ],
     [
      178,
-     66,
+     14,
      "listen"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Ask a grown-up to make a small hole in the middle of the bottom of each cup."
+    "t": "Cut a piece of string 5 metres long. That is about 10 big steps. A grown-up makes a small hole in the middle of the bottom of each cup with the nail. The hole should be just wide enough for the string.",
+    "pic": {
+     "k": "draw",
+     "w": 160,
+     "h": 96,
+     "items": [
+      [
+       "cut",
+       "M30 10H120L108 70H42Z"
+      ],
+      [
+       "cut",
+       "M36 70H114"
+      ],
+      [
+       "thin",
+       "M75 70V92"
+      ],
+      [
+       "dark",
+       "M71.5 60a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"
+      ],
+      [
+       "red",
+       "M40 70H50"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       6,
+       "cup, seen from the side"
+      ],
+      [
+       138,
+       60,
+       "knot inside"
+      ],
+      [
+       110,
+       84,
+       "string"
+      ],
+      [
+       30,
+       80,
+       "hole"
+      ]
+     ]
+    }
    },
    {
-    "t": "Thread one end of the string through each hole, from the outside in. Tie each end around a matchstick inside the cup so that it cannot pull back out."
+    "t": "Push one end of the string through the hole from the outside into the cup. Inside the cup, tie the end around a 2 cm piece of straw, or tie it to a big button. The straw or button must be bigger than the hole, so the string cannot pull out. Pull the string to check. Do the same with the other cup.",
+    "pic": {
+     "k": "draw",
+     "w": 160,
+     "h": 96,
+     "items": [
+      [
+       "cut",
+       "M30 10H120L108 70H42Z"
+      ],
+      [
+       "cut",
+       "M36 70H114"
+      ],
+      [
+       "thin",
+       "M75 70V92"
+      ],
+      [
+       "dark",
+       "M71.5 60a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"
+      ],
+      [
+       "red",
+       "M40 70H50"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       6,
+       "cup, seen from the side"
+      ],
+      [
+       138,
+       60,
+       "knot inside"
+      ],
+      [
+       110,
+       84,
+       "string"
+      ],
+      [
+       30,
+       80,
+       "hole"
+      ]
+     ]
+    }
    },
    {
-    "t": "Two people take a cup each and walk apart until the string is pulled tight. The string must not touch anything.",
+    "t": "Two people take a cup each. Walk apart until the string is straight and tight. Do not pull hard. The string must touch nothing: not your hand, not a door, not a chair. Keep it at chest height, away from where people walk. Nobody runs.",
     "pic": {
      "k": "draw",
      "w": 200,
-     "h": 70,
+     "h": 84,
      "items": [
       [
        "cut",
@@ -203,44 +486,54 @@
       [
        "thin",
        "M34 36H166"
+      ],
+      [
+       "soft",
+       "M7 64a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "soft",
+       "M183 64a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
       ]
      ],
      "text": [
       [
        100,
        28,
-       "string pulled tight"
+       "tight, touching nothing"
       ],
       [
-       22,
-       66,
-       "speak"
-      ],
-      [
-       178,
-       66,
-       "listen"
+       100,
+       70,
+       "chest height, clear of doors and chairs"
       ]
      ]
     }
    },
    {
-    "t": "One person whispers into a cup. The other holds a cup over one ear. Then swap."
+    "t": "Take turns. One person speaks softly into the cup, as if telling a secret. Speak only a few words. The other person holds the open end of the other cup over one ear. Then swap. Never shout into the cup. It can hurt the listener's ear."
    },
    {
-    "t": "Test what stops it. Let the string go slack. Pinch the string in the middle. Let it touch a chair.",
+    "t": "Feel the shaking. One person hums softly into a cup. The other touches the string lightly with a fingertip, near their own cup. What do you feel?"
+   },
+   {
+    "t": "Now test what the sound needs. Try each of these and write: clear, faint, or nothing. First the tight string. Then walk closer so the string is slack. Then pinch the string with your fingers in the middle. Then let the string touch a chair.",
     "pic": {
      "k": "cards",
      "c": [
-      "string tight: ___",
-      "string slack: ___",
-      "string pinched: ___"
+      "string tight: sound ___",
+      "string slack: sound ___",
+      "string pinched in middle: ___",
+      "string touching a chair: ___"
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Write what you found. The sound needs the string to be tight and free to shake. A slack string, a pinched string and a string touching a chair all stop the shaking from passing along."
    }
   ],
-  "after": "Follow the sound's journey: voice, air in the cup, bottom of the cup, string, bottom of the other cup, air, ear. What is shaking at each step? Does the phone work around a corner? Does wool work as well as cotton string? Can three people share one line?",
+  "after": "You can now make a telephone with no battery. Follow the sound's path. Your voice shakes the air in the cup. The air shakes the cup bottom. The cup bottom shakes the string, and the string shakes the other cup, the air in it, and the listener's ear. What is shaking at each step? Try this next: use a second string and a third cup, so that three people can share one line. Does your phone work around a corner? Why or why not? Children in many countries have made this toy, and it works the same way everywhere.",
   "topics": [
    "sci.sound"
   ],
@@ -251,132 +544,287 @@
  },
  {
   "id": "strawpipes",
-  "name": "Straw pipes",
+  "name": "Make a set of straw pipes",
   "level": 2,
-  "idea": "A short tube of air gives a high note and a long tube gives a low note.",
-  "need": "eight paper or plastic straws (or thin bamboo or papaya-leaf stalks), scissors, tape, a ruler, a little clay or wax to block the ends",
-  "about": "Blow across a row of tubes and play a tune. Pipes like these are among the oldest instruments on Earth, played from the Andes to China and the islands of the Pacific.",
+  "idea": "When you blow across the top of a tube that is closed at the bottom, the air inside shakes. A shorter tube gives a higher note. A longer tube gives a lower note. A tube half as long gives the same note one step higher, called an octave.",
+  "need": "7 plastic straws about 20 cm long (one spare), a ruler, a marker, clear tape, scissors (a grown-up cuts). Keep tape squares and straw bits away from children under 5.",
+  "about": "You will make a row of six straw pipes, each 2 cm shorter than the last. You will blow across the tops and find which gives the highest note. Then you will play a short tune. Pipes like these are among the oldest instruments in the world.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 90,
+   "h": 112,
    "items": [
     [
      "paper",
-     "M30 10h12v70h-12Z"
+     "M13 16h14v80h-14Z"
     ],
     [
      "paper",
-     "M46 10h12v62h-12Z"
+     "M43 16h14v72h-14Z"
     ],
     [
      "paper",
-     "M62 10h12v54h-12Z"
+     "M73 16h14v64h-14Z"
     ],
     [
      "paper",
-     "M78 10h12v46h-12Z"
+     "M103 16h14v56h-14Z"
     ],
     [
      "paper",
-     "M94 10h12v38h-12Z"
+     "M133 16h14v48h-14Z"
     ],
     [
      "paper",
-     "M110 10h12v30h-12Z"
-    ],
-    [
-     "red",
-     "M24 24H128"
+     "M163 16h14v40h-14Z"
     ]
    ],
    "text": [
     [
-     36,
-     90,
-     "long: low"
+     20.0,
+     10,
+     ""
     ],
     [
-     156,
-     44,
-     "short: high"
+     20.0,
+     107,
+     "20"
+    ],
+    [
+     50.0,
+     10,
+     ""
+    ],
+    [
+     50.0,
+     99,
+     "18"
+    ],
+    [
+     80.0,
+     10,
+     ""
+    ],
+    [
+     80.0,
+     91,
+     "16"
+    ],
+    [
+     110.0,
+     10,
+     ""
+    ],
+    [
+     110.0,
+     83,
+     "14"
+    ],
+    [
+     140.0,
+     10,
+     ""
+    ],
+    [
+     140.0,
+     75,
+     "12"
+    ],
+    [
+     170.0,
+     10,
+     ""
+    ],
+    [
+     170.0,
+     67,
+     "10"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Block one end of a straw with a little clay. Hold the open end against your lower lip and blow across the top, as if across the mouth of a bottle. Keep trying until you hear a note."
+    "t": "First make one pipe. Take one whole straw, 20 cm long. Press a small square of tape over one end so that no air can leak out. This is the closed end. The other end is the open top."
    },
    {
-    "t": "Cut a second straw to half the length, block its end and blow. Is the note higher or lower?"
-   },
-   {
-    "t": "Cut eight straws so that each is about a finger-width shorter than the one before. Block one end of each.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "longest: 20 cm",
-      "then 18, 16, 15, 13, 12, 11",
-      "shortest: 10 cm"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Lay the straws in a row from longest to shortest, open ends level, and tape them together.",
+    "t": "Learn to blow it. Touch the open top to your lower lip, just under the edge of the lip. Blow a thin, gentle stream of air across the top. Do not blow into it. It is like blowing across a bottle top. Tilt the straw a little until you hear a soft hoot. It can take many tries. Blow gently, and stop if you feel dizzy.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 90,
+     "h": 104,
      "items": [
       [
        "paper",
-       "M30 10h12v70h-12Z"
+       "M80 24h12v66h-12Z"
       ],
       [
-       "paper",
-       "M46 10h12v62h-12Z"
+       "dark",
+       "M79 84h14v6h-14Z"
       ],
       [
-       "paper",
-       "M62 10h12v54h-12Z"
+       "thin",
+       "M30 18H140"
       ],
       [
-       "paper",
-       "M78 10h12v46h-12Z"
-      ],
-      [
-       "paper",
-       "M94 10h12v38h-12Z"
-      ],
-      [
-       "paper",
-       "M110 10h12v30h-12Z"
-      ],
-      [
-       "red",
-       "M24 24H128"
+       "cut",
+       "M52 26C60 34 100 34 108 26"
       ]
      ],
      "text": [
       [
-       36,
-       90,
-       "long: low"
+       95,
+       10,
+       "blow across the top, not into it"
       ],
       [
-       156,
+       150,
+       88,
+       "tape: closed end"
+      ],
+      [
+       40,
        44,
-       "short: high"
+       "lower lip"
+      ],
+      [
+       150,
+       40,
+       "open end"
       ]
      ]
     }
    },
    {
-    "t": "Play up and down the row. Find a tune you know by trying. Trim a straw a little if its note sounds wrong to you: you can cut more off, but never put it back."
+    "t": "Now ask a grown-up to cut the other straws. Mark each length with the ruler first. Cut one straw at each of these lengths: 18 cm, 16 cm, 14 cm, 12 cm and 10 cm. Write the length with the marker near the top of each straw. Put tape over the bottom end of each one, as on your first pipe.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "20 cm, 18 cm, 16 cm,",
+      "14 cm, 12 cm, 10 cm",
+      "tape over every bottom end"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Try the biggest difference first. Blow the 20 cm pipe, then the 10 cm pipe. The short pipe is half as long. Is its note higher or lower? You should hear the same kind of note, but higher. Musicians call that one octave up."
+   },
+   {
+    "t": "Now blow all six pipes, from the longest to the shortest. Give each a number from 1 (the lowest note) to 6 (the highest). Write the numbers in the table. Is there a pattern?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "20 cm: note number ___",
+      "18 cm: note number ___",
+      "16 cm: note number ___",
+      "14 cm: note number ___",
+      "12 cm: note number ___",
+      "10 cm: note number ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Lay the six straws in a row, longest on the left. Keep the open tops level in a line. Tape across all of them in two places, near the top and near the bottom. You have made a set of pan pipes.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M13 16h14v80h-14Z"
+      ],
+      [
+       "paper",
+       "M43 16h14v72h-14Z"
+      ],
+      [
+       "paper",
+       "M73 16h14v64h-14Z"
+      ],
+      [
+       "paper",
+       "M103 16h14v56h-14Z"
+      ],
+      [
+       "paper",
+       "M133 16h14v48h-14Z"
+      ],
+      [
+       "paper",
+       "M163 16h14v40h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       20.0,
+       10,
+       ""
+      ],
+      [
+       20.0,
+       107,
+       "20"
+      ],
+      [
+       50.0,
+       10,
+       ""
+      ],
+      [
+       50.0,
+       99,
+       "18"
+      ],
+      [
+       80.0,
+       10,
+       ""
+      ],
+      [
+       80.0,
+       91,
+       "16"
+      ],
+      [
+       110.0,
+       10,
+       ""
+      ],
+      [
+       110.0,
+       83,
+       "14"
+      ],
+      [
+       140.0,
+       10,
+       ""
+      ],
+      [
+       140.0,
+       75,
+       "12"
+      ],
+      [
+       170.0,
+       10,
+       ""
+      ],
+      [
+       170.0,
+       67,
+       "10"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play it. Blow gently across the tops, one by one, from the longest to the shortest. Then invent a short tune. Write it as a list of lengths, for example: 20, 16, 12, 16, 20. Play it for a friend, softly."
    }
   ],
-  "after": "What is vibrating inside the straw? There is nothing in it but air. Why does a shorter tube give a higher note? Look at a bansuri: where is the long tube, and how does covering the holes change its length? Blow across bottles holding different amounts of water and put them in order.",
+  "after": "You can now make a pipe with any note you choose, just by changing its length. Roughly, your 20 cm pipe shakes the air about 430 times each second, and your 10 cm pipe about 860 times. The steps of 2 cm are equal, but are the changes in the notes equal? Compare 20 and 18 with 12 and 10. Pipes like these are played in many places. The siku comes from the Andes, the nai from Romania, and there are others in China and the Pacific islands. In India, the bansuri is a bamboo flute. When the player lifts a finger from a hole, does the air column inside get longer or shorter?",
   "topics": [
    "sci.sound"
   ],
@@ -388,119 +836,317 @@
  },
  {
   "id": "bandbox",
-  "name": "Rubber-band strings",
+  "name": "Make a rubber-band string box",
   "level": 2,
-  "idea": "A string gives a higher note when it is tighter, thinner or shorter.",
-  "need": "an open box or a steel dabba without its lid, four to six rubber bands of different thickness, two pencils",
-  "about": "The veena, the sitar, the sarod, the ektara of the Baul singers: every string instrument works by the same three rules. Find them with rubber bands and a box.",
+  "idea": "A plucked string shakes and makes a note. A shorter string gives a higher note. A tighter string gives a higher note. With the same pull, a thinner string gives a higher note.",
+  "need": "an open box about 20 cm long (a shoe box without its lid, or a steel dabba), 4 rubber bands of the same length (a mix of thin and thick if you have them), 2 pencils, a ruler, a marker, a strip of tape. Keep rubber bands and pencils away from children under 5.",
+  "about": "The veena, the sitar, the sarod and the ektara of the Baul singers all make music from strings. You will make a one-box version with rubber bands. You will test how length and tightness change the note, and then play five notes.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 90,
+   "h": 100,
    "items": [
     [
      "cut",
-     "M30 26H140V76H30Z"
+     "M20 20h150v56h-150Z"
     ],
     [
      "thin",
-     "M30 36H140M30 46H140M30 56H140M30 66H140"
+     "M20 30H170"
+    ],
+    [
+     "thin",
+     "M20 40H170"
+    ],
+    [
+     "thin",
+     "M20 50H170"
+    ],
+    [
+     "thin",
+     "M20 60H170"
     ],
     [
      "dark",
-     "M54 22h4v58h-4Z"
+     "M40 14h4v68h-4Z"
     ],
     [
-     "soft",
-     "M96 51a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+     "dark",
+     "M146 14h4v68h-4Z"
     ]
    ],
    "text": [
     [
-     56,
-     14,
+     95,
+     10,
+     "rubber bands on a box"
+    ],
+    [
+     42,
+     92,
      "pencil bridge"
     ],
     [
-     150,
-     14,
-     "rubber bands"
+     148,
+     92,
+     "pencil bridge"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Stretch four rubber bands around an open box, over the open side, with gaps between them. Pluck each one."
-   },
-   {
-    "t": "Use bands of different thickness. Which gives the lower note: thick or thin?",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "thick band: ___ note",
-      "thin band: ___ note"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Slide a pencil under the bands at each end of the box, to lift them clear. The notes ring out longer and clearer.",
+    "t": "Take the open box. Stretch 4 rubber bands along its length, over the open top, with about 2 cm between them. Each band should be stretched, not loose, but never more than double its length: a band can snap and sting. Keep your face to the side, away from the bands.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 90,
+     "h": 100,
      "items": [
       [
        "cut",
-       "M30 26H140V76H30Z"
+       "M20 20h150v56h-150Z"
       ],
       [
        "thin",
-       "M30 36H140M30 46H140M30 56H140M30 66H140"
+       "M20 30H170"
+      ],
+      [
+       "thin",
+       "M20 40H170"
+      ],
+      [
+       "thin",
+       "M20 50H170"
+      ],
+      [
+       "thin",
+       "M20 60H170"
       ],
       [
        "dark",
-       "M54 22h4v58h-4Z"
+       "M40 14h4v68h-4Z"
       ],
       [
-       "soft",
-       "M96 51a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+       "dark",
+       "M146 14h4v68h-4Z"
       ]
      ],
      "text": [
       [
-       56,
-       14,
+       95,
+       10,
+       "rubber bands on a box"
+      ],
+      [
+       42,
+       92,
        "pencil bridge"
       ],
       [
-       150,
-       14,
-       "rubber bands"
+       148,
+       92,
+       "pencil bridge"
       ]
      ]
     }
    },
    {
-    "t": "Pluck one band, then pull it tighter at the side of the box and pluck again. What does tightening do?"
+    "t": "Lay one pencil across the box 3 cm from each end, under the bands. The bands now rest on the pencils, lifted off the box. The part of a band between the two pencils is the string. Measure it with a ruler. On a 20 cm box it is about 14 cm. Write your number down.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M20 20h150v56h-150Z"
+      ],
+      [
+       "thin",
+       "M20 30H170"
+      ],
+      [
+       "thin",
+       "M20 40H170"
+      ],
+      [
+       "thin",
+       "M20 50H170"
+      ],
+      [
+       "thin",
+       "M20 60H170"
+      ],
+      [
+       "dark",
+       "M40 14h4v68h-4Z"
+      ],
+      [
+       "dark",
+       "M146 14h4v68h-4Z"
+      ],
+      [
+       "red",
+       "M42 90H148"
+      ]
+     ],
+     "text": [
+      [
+       95,
+       10,
+       "rubber bands along the box"
+      ],
+      [
+       42,
+       100,
+       "pencil"
+      ],
+      [
+       148,
+       100,
+       "pencil"
+      ],
+      [
+       95,
+       100,
+       "string 14 cm"
+      ]
+     ]
+    }
    },
    {
-    "t": "Press one band down against the box halfway along, and pluck the short part. What does shortening do?",
+    "t": "Pluck each band once with your thumb, gently, from the side. Listen. The box helps. It shakes with the string and moves more air. So the sound is louder than a band held in your hand. The sound is still quiet, so keep your ear away from the box."
+   },
+   {
+    "t": "Test length. Pluck one band along its whole length. Then press the band down on the box with one finger, exactly halfway between the pencils, at 7 cm. Pluck the 7 cm part on one side. Is the note higher or lower than before? Then press at 3.5 cm from a pencil and pluck that short part.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M20 20h150v56h-150Z"
+      ],
+      [
+       "thin",
+       "M20 50H170"
+      ],
+      [
+       "dark",
+       "M40 14h4v68h-4Z"
+      ],
+      [
+       "dark",
+       "M146 14h4v68h-4Z"
+      ],
+      [
+       "red",
+       "M95 24V76"
+      ],
+      [
+       "soft",
+       "M90 50a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       68,
+       12,
+       "7 cm"
+      ],
+      [
+       122,
+       12,
+       "7 cm"
+      ],
+      [
+       95,
+       96,
+       "press down here with a finger"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write what you heard. Fill in the table with higher or lower than the whole band.",
     "pic": {
      "k": "cards",
      "c": [
-      "thicker: ___",
-      "tighter: ___",
-      "shorter: ___"
+      "whole band, 14 cm: the start note",
+      "half, 7 cm: ___ than the start",
+      "a quarter, 3.5 cm: ___ than 7 cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Tune your box by ear: tighten and loosen until the bands give notes that sound good going up in steps. Play a rhythm, then a tune."
+    "t": "Test tightness. Hold one rubber band between your thumbs, 10 cm apart, low in front of you, with your face turned away. Pluck it with a finger. Then pull your thumbs apart to 14 cm and pluck again. Never stretch it more than double. Is the tighter band higher or lower?",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 100,
+     "items": [
+      [
+       "soft",
+       "M34 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M84 22a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M46 22H84"
+      ],
+      [
+       "soft",
+       "M34 66a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M104 66a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "thin",
+       "M46 66H104"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       8,
+       "10 cm apart: pluck"
+      ],
+      [
+       75,
+       92,
+       "14 cm apart: pluck again"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test thickness. Pluck a thin band and a thick band on the box. You may hear almost no difference. Rubber is a surprise: a thick band is heavier, which makes the note lower. But a thick band is also pulled harder, which makes it higher. The two nearly cancel. Strings of cotton or steel are different. With the same pull, a thicker string always gives a lower note."
+   },
+   {
+    "t": "Make five notes from one band. Press the band down on the box at the distances in the table. Measure each distance from the left pencil, and pluck the part between the pencil and your finger. Make small marks with the marker on the tape beside the box. The band stretches, so each note may sound a little high. Slide your finger a little further away if so.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "sa: whole string, 14 cm",
+      "re: press 12.4 cm from the pencil",
+      "ga: press 11.2 cm",
+      "ma: press 10.5 cm",
+      "pa: press 9.3 cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Play sa re ga ma pa, then pa ma ga re sa. Then play a tune you know. Frere Jacques fits: sa re ga sa, sa re ga sa, ga ma pa, ga ma pa."
    }
   ],
-  "after": "Watch a plucked band closely: can you see it shake? Which shakes faster, a high note or a low one? Watch someone play a sitar, a guitar or a violin: when do they use each of the three rules? Why does the box matter? Pluck a band stretched between your fingers and compare.",
+  "after": "You can now make a string instrument and say what changes its note: length, tightness, and thickness. Watch a plucked band closely. Can you see it shake? Which do you think shakes faster, a high note or a low note? Watch someone play a veena, a sitar or an ektara. When do they press the string to make it shorter, and when do they change the pull? The ektara of the Baul singers changes its note by squeezing the neck to change the pull on the string. Here is a question: how could you give a thin and a thick string exactly the same pull?",
   "topics": [
    "sci.sound"
   ],
@@ -511,11 +1157,11 @@
  },
  {
   "id": "jaltarang",
-  "name": "Jal tarang",
+  "name": "Make a jal tarang with glasses and water",
   "level": 3,
-  "idea": "When you tap a bowl, the bowl itself vibrates, and water slows it down. When you blow across a bottle, the air inside vibrates. The two give opposite results.",
-  "need": "five to eight glasses or china bowls of the same kind, water, a jug, a wooden spoon or pencil, three glass bottles of the same kind",
-  "about": "Jal tarang means waves in water. A row of bowls, each holding a different amount of water, tapped with thin sticks, has been played in India for at least four hundred years, and a few musicians still play ragas on it. Tune your own, and then meet a puzzle.",
+  "idea": "When you tap a glass, the glass and the water shake together. More water makes them heavier, so the note is lower. When you blow across a bottle, the air inside shakes. More water leaves less room for air, so the note is higher. The two give opposite results.",
+  "need": "5 tall glasses or steel tumblers of the same kind, about 10 cm tall, 3 bottles of the same kind with narrow necks, water, a jug, a ruler, a spoon, a pencil, a folded cloth. Glass can chip or break. A grown-up checks every glass, and nobody uses a chipped one.",
+  "about": "Jal tarang means waves in water. It is an old Indian instrument. The player taps a row of bowls with water in them, each filled to a different level, using light sticks. You will tune your own row to five notes. Then you will meet a puzzle: blowing gives the opposite result to tapping.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -523,65 +1169,100 @@
    "items": [
     [
      "soft",
-     "M21 56.0h22v10.0h-22Z"
+     "M15 26h22v40h-22Z"
     ],
     [
      "cut",
-     "M20 16V66H44V16"
+     "M14 16V66H38V16"
     ],
     [
      "soft",
-     "M55 46.0h22v20.0h-22Z"
+     "M49 36h22v30h-22Z"
     ],
     [
      "cut",
-     "M54 16V66H78V16"
+     "M48 16V66H72V16"
     ],
     [
      "soft",
-     "M89 36.0h22v30.0h-22Z"
+     "M83 46h22v20h-22Z"
     ],
     [
      "cut",
-     "M88 16V66H112V16"
+     "M82 16V66H106V16"
     ],
     [
      "soft",
-     "M123 26.0h22v40.0h-22Z"
+     "M117 56h22v10h-22Z"
     ],
     [
      "cut",
-     "M122 16V66H146V16"
+     "M116 16V66H140V16"
     ],
     [
      "cut",
-     "M160 30L176 14"
+     "M150 16V66H174V16"
     ]
    ],
    "text": [
     [
-     32,
-     82,
-     "high"
+     26,
+     10,
+     "sa"
     ],
     [
-     134,
-     82,
-     "low"
+     26,
+     80,
+     "8 cm"
     ],
     [
-     170,
-     44,
-     "tap"
+     60,
+     10,
+     "re"
+    ],
+    [
+     60,
+     80,
+     "6 cm"
+    ],
+    [
+     94,
+     10,
+     "ga"
+    ],
+    [
+     94,
+     80,
+     "4 cm"
+    ],
+    [
+     128,
+     10,
+     "ma"
+    ],
+    [
+     128,
+     80,
+     "2 cm"
+    ],
+    [
+     162,
+     10,
+     "pa"
+    ],
+    [
+     162,
+     80,
+     "empty"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Stand five glasses of the same kind in a row. Tap each gently on the rim with a wooden spoon. They sound nearly the same."
+    "t": "Put the folded cloth on a table, away from the edge. Stand the 5 glasses in a row on it, with a little gap between them. Tap each glass gently on the side, just under the rim, with the pencil. Tap softly. With no water, they all sound about the same."
    },
    {
-    "t": "Pour a different amount of water into each: almost empty, a quarter, half, three quarters, nearly full. Tap again.",
+    "t": "Pour water into each glass, from left to right, to these heights. Use the ruler to measure from the bottom: 8 cm, 6 cm, 4 cm, 2 cm, and nothing in the last glass. These are only starting amounts, because every glass is a little different.",
     "pic": {
      "k": "draw",
      "w": 190,
@@ -589,90 +1270,203 @@
      "items": [
       [
        "soft",
-       "M21 56.0h22v10.0h-22Z"
+       "M15 26h22v40h-22Z"
       ],
       [
        "cut",
-       "M20 16V66H44V16"
+       "M14 16V66H38V16"
       ],
       [
        "soft",
-       "M55 46.0h22v20.0h-22Z"
+       "M49 36h22v30h-22Z"
       ],
       [
        "cut",
-       "M54 16V66H78V16"
+       "M48 16V66H72V16"
       ],
       [
        "soft",
-       "M89 36.0h22v30.0h-22Z"
+       "M83 46h22v20h-22Z"
       ],
       [
        "cut",
-       "M88 16V66H112V16"
+       "M82 16V66H106V16"
       ],
       [
        "soft",
-       "M123 26.0h22v40.0h-22Z"
+       "M117 56h22v10h-22Z"
       ],
       [
        "cut",
-       "M122 16V66H146V16"
+       "M116 16V66H140V16"
       ],
       [
        "cut",
-       "M160 30L176 14"
+       "M150 16V66H174V16"
       ]
      ],
      "text": [
       [
-       32,
-       82,
-       "high"
+       26,
+       10,
+       "sa"
       ],
       [
-       134,
-       82,
-       "low"
+       26,
+       80,
+       "8 cm"
       ],
       [
-       170,
-       44,
-       "tap"
+       60,
+       10,
+       "re"
+      ],
+      [
+       60,
+       80,
+       "6 cm"
+      ],
+      [
+       94,
+       10,
+       "ga"
+      ],
+      [
+       94,
+       80,
+       "4 cm"
+      ],
+      [
+       128,
+       10,
+       "ma"
+      ],
+      [
+       128,
+       80,
+       "2 cm"
+      ],
+      [
+       162,
+       10,
+       "pa"
+      ],
+      [
+       162,
+       80,
+       "empty"
       ]
      ]
     }
    },
    {
-    "t": "Which glass gives the lowest note: the fullest or the emptiest? Put them in order from low to high.",
+    "t": "Tap each glass again, softly, with the pencil. Which glass gives the lowest note? Which gives the highest? Write the answer in the table.",
     "pic": {
      "k": "cards",
      "c": [
-      "most water: ___ note",
-      "least water: ___ note"
+      "most water, 8 cm: ___ note",
+      "least water, empty: ___ note"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Tune by adding or taking away a spoonful of water at a time, until the notes climb in steps that sound right to you: sa, re, ga, ma, pa. Play a tune."
+    "t": "Now tune. Sing sa re ga ma pa, one note at a time. Tap the first glass and sing its note: this is your sa. Tap the second and sing it: your re. To make a glass lower, add a spoonful of water. To make it higher, pour a spoonful out. Keep changing the water until the five glasses sound like sa re ga ma pa, going up in steps."
    },
    {
-    "t": "Now the puzzle. Pour the same amounts into three bottles. Do not tap: blow across the top of each. Which gives the lowest note this time?",
+    "t": "Measure the water height in each glass with the ruler, and write it down. Then you can build the instrument again tomorrow.",
     "pic": {
      "k": "cards",
      "c": [
-      "tapped, most water: ___",
-      "blown, most water: ___"
+      "sa: water ___ cm",
+      "re: water ___ cm",
+      "ga: water ___ cm",
+      "ma: water ___ cm",
+      "pa: water ___ cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "The answers are opposite. Think about what is vibrating each time: the glass and water when you tap, the air above the water when you blow."
+    "t": "Play a tune. Frere Jacques fits your five notes: sa re ga sa, sa re ga sa, ga ma pa, ga ma pa. Tap lightly, so that you can hear each note ring."
+   },
+   {
+    "t": "Now the puzzle. Stand 3 bottles of the same kind on the table. Pour water into them: none in the first, 5 cm in the second, 10 cm in the third. Do not tap them. Blow gently across the top of each one, as you did across a straw pipe. Which gives the lowest note?",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 98,
+     "items": [
+      [
+       "cut",
+       "M32 12V30L24 36V76H48V36L40 30V12"
+      ],
+      [
+       "thin",
+       "M22 8H38"
+      ],
+      [
+       "soft",
+       "M81 61h22v15h-22Z"
+      ],
+      [
+       "cut",
+       "M88 12V30L80 36V76H104V36L96 30V12"
+      ],
+      [
+       "thin",
+       "M78 8H94"
+      ],
+      [
+       "soft",
+       "M137 46h22v30h-22Z"
+      ],
+      [
+       "cut",
+       "M144 12V30L136 36V76H160V36L152 30V12"
+      ],
+      [
+       "thin",
+       "M134 8H150"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       90,
+       "empty"
+      ],
+      [
+       92,
+       90,
+       "5 cm"
+      ],
+      [
+       148,
+       90,
+       "10 cm"
+      ],
+      [
+       140,
+       6,
+       "blow across each top"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write both answers in the table. The most water gave the lowest note when you tapped. What did it give when you blew? The two results are opposite. Think about what shakes each time. Tapped: the glass and the water. Blown: the air above the water.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "tapped, most water: lowest note",
+      "blown, most water: ___ note"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "More water makes the glass heavier, and heavy things vibrate slowly: a low note. More water leaves less air in the bottle, and a short column of air vibrates fast: a high note. Which other instruments are tapped, and which are blown? Does salt water or oil give a different note from plain water? Test it.",
+  "after": "You can now tune a row of glasses and say why water changes the note. More water makes the glass heavier, and a heavier thing usually shakes more slowly, so the note is lower. More water in a bottle leaves less room for air. A smaller space of air shakes faster, so the note is higher. A tabla is tapped. A bansuri is blown. Which other instruments are tapped, and which are blown? Try this next: put salt water in one glass in place of plain water. Does the note change? Here is a question: why do tapping and blowing give opposite results?",
   "topics": [
    "sci.sound"
   ],
@@ -683,11 +1477,11 @@
  },
  {
   "id": "spoongong",
-  "name": "The spoon gong",
+  "name": "Make a spoon gong that rings like a bell",
   "level": 3,
-  "idea": "Sound travels better through solids than through air. The same sound can seem small through the air and huge through a string and your bones.",
-  "need": "a metal spoon (and later a fork, a ladle, a hanger), about one metre of cotton string, a table edge",
-  "about": "A small spoon that rings like a great temple bell, and only you can hear it. The secret is the path the sound takes to your ears.",
+  "idea": "Sound travels faster through solid things than through air. Sound goes about 15 times faster through steel than through air. A solid can also pass the shaking to your ear bones, with little lost on the way.",
+  "need": "a steel spoon, a second spoon, a fork, a steel ladle or katori with a handle, a wire coat hanger, about 1 metre of cotton string, some wool, a thin rubber band, a table. A grown-up ties the hanger and checks that its ends are not sharp. Keep string away from children under 5.",
+  "about": "A small spoon can ring like a great temple bell, but only you can hear it. The trick is the path the sound takes to your ears. You will make a hanging spoon and listen to it two ways. Then you will find out which strings carry sound best.",
   "cover": {
    "k": "draw",
    "w": 170,
@@ -703,7 +1497,7 @@
     ],
     [
      "dark",
-     "M80 80h10v14h-10z"
+     "M80 80h10v14h-10Z"
     ]
    ],
    "text": [
@@ -718,7 +1512,7 @@
      "string"
     ],
     [
-     112,
+     125,
      92,
      "spoon"
     ]
@@ -726,13 +1520,49 @@
   },
   "steps": [
    {
-    "t": "Tie the middle of the string around the handle of a spoon, so that the spoon hangs with two long ends of string."
+    "t": "Tie the middle of the 1 metre string around the handle of the spoon, close to the bowl, with a double knot. Hold the two ends up together. The spoon hangs in the middle, with about 50 cm of string on each side.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 110,
+     "items": [
+      [
+       "cut",
+       "M20 8L85 70L150 8"
+      ],
+      [
+       "dark",
+       "M80 70h10v22h-10Z"
+      ],
+      [
+       "soft",
+       "M78 96a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       22,
+       "50 cm"
+      ],
+      [
+       140,
+       22,
+       "50 cm"
+      ],
+      [
+       85,
+       108,
+       "spoon hangs free"
+      ]
+     ]
+    }
    },
    {
-    "t": "Let the spoon swing against a table edge. Listen to the small clink it makes through the air."
+    "t": "Hold the two ends of the string in one hand, so that the spoon hangs free. It must not touch the table or your body. Ask a friend to tap the spoon very gently with the second spoon. Listen through the air. It makes a small, quiet clink. Rate it from 1 (very quiet) to 5 (very loud) and write it down."
    },
    {
-    "t": "Now wrap one end of the string around each first finger. Press those fingertips gently against the flaps at the front of your ears, to close them. Lean forward so that the spoon hangs free.",
+    "t": "Now wind each end of the string once, loosely, around the tip of a first finger. Lean forward so that the spoon hangs free. Rest your fingertips gently on the little flap at the front of each ear, so that they cover the ear opening. Do not push fingers into your ears.",
     "pic": {
      "k": "draw",
      "w": 170,
@@ -748,7 +1578,7 @@
       ],
       [
        "dark",
-       "M80 80h10v14h-10z"
+       "M80 80h10v14h-10Z"
       ]
      ],
      "text": [
@@ -758,34 +1588,65 @@
        "you"
       ],
       [
-       34,
+       32,
        58,
        "string"
       ],
       [
-       112,
+       125,
        92,
        "spoon"
+      ],
+      [
+       85,
+       8,
+       "fingertips on ear flaps"
       ]
      ]
     }
    },
    {
-    "t": "Swing the spoon against the table again. What do you hear now?",
+    "t": "Ask your friend to tap the spoon again, just as gently as before. What do you hear now? Rate it from 1 to 5. If it sounds too loud, ask your friend to tap more softly. Never tap hard.",
     "pic": {
      "k": "cards",
      "c": [
-      "through the air: ___",
-      "through the string: ___"
+      "through the air: ___ out of 5",
+      "through cotton string: ___ out of 5"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Change the spoon for a fork, a big ladle, a metal hanger. Which sounds deepest? Try wool or a rubber band in place of the string."
+    "t": "Test other strings. Use wool, a thin rubber band, and nylon thread if you have it, in place of the cotton string. Rate each sound from 1 to 5. Which carries the sound best? Which carries it worst?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "cotton string: ___ out of 5",
+      "wool: ___ out of 5",
+      "rubber band: ___ out of 5",
+      "nylon thread: ___ out of 5"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Test other things on the cotton string: the fork, the ladle or katori, and the hanger. Tap each one gently, and listen through the string. Which sounds deepest? Which rings longest?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "spoon: note ___, rings ___",
+      "fork: note ___, rings ___",
+      "ladle: note ___, rings ___",
+      "hanger: note ___, rings ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Try a table. Rest one ear and cheek lightly on a wooden table. Ask a friend to tap the far end of the table with a finger, about 1 metre away. Listen. Then lift your head and listen to the same tap through the air. Which is clearer?"
    }
   ],
-  "after": "The spoon made the same vibration both times. Why did so little reach you through the air? Put your ear flat on a table and ask someone to scratch the far end. People once put an ear to the ground or to a railway line to hear what was coming: never do this on a railway. Elephants send rumbles through the ground and feel them with their feet. What might that be useful for?",
+  "after": "You can now explain why a spoon sounds so big through a string. The shaking goes along the string and your bones to your ear, and little of it is lost on the way. The air carries only a small part of it. Does the note seem deeper or higher through the string? Why do you think so? People once put an ear to the ground to hear who was coming. Never do this on a railway line. Elephants send rumbles through the ground and feel them with their feet. What might that be useful for?",
   "topics": [
    "sci.sound"
   ],
@@ -796,11 +1657,11 @@
  },
  {
   "id": "strawreed",
-  "name": "The straw that squawks",
+  "name": "Make a straw reed that squawks",
   "level": 4,
-  "idea": "A reed is a thin strip that flaps open and shut very fast in your breath. The length of the tube behind it sets the note.",
-  "need": "several paper or plastic straws, scissors",
-  "about": "The shehnai of the north and the nadaswaram of the south both begin with a pair of thin reeds pressed between the lips. Make a reed from a straw in one minute, and then change its note while you play.",
+  "idea": "A reed is a thin flap that opens and shuts very fast when you blow past it. The tube behind it sets the note: a shorter tube gives a higher note.",
+  "need": "6 plastic straws about 20 cm long, scissors (a grown-up cuts), a ruler, a marker. Each person uses their own straw. Keep straw bits away from children under 5.",
+  "about": "The shehnai of the north and the nadaswaram of the south both start with thin reeds that you press between your lips. You will make a reed from a straw. Then you will change its note, first by making the straw shorter, then by cutting finger holes.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -832,82 +1693,248 @@
     [
      130,
      14,
-     "snip here while blowing"
+     "shorter straw, higher note"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Flatten the last two centimetres of a straw by pulling it between your teeth or pressing with a ruler. It must stay flat."
-   },
-   {
-    "t": "Cut the flat end into a point: one snip from each side, so that two thin flaps are left.",
+    "t": "Take one straw, 20 cm long. Squeeze the last 2 cm of one end flat. Press it on a table with the back of a spoon, until it is as flat as a ribbon. It must stay flat.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 70,
+     "h": 80,
      "items": [
       [
        "paper",
-       "M50 26h120v16h-120Z"
+       "M55 24h100v18h-100Z"
       ],
       [
-       "paper",
-       "M50 26L20 32V36L50 42Z"
+       "soft",
+       "M45 28h10v10h-10Z"
       ],
       [
        "red",
-       "M50 22V46"
-      ],
-      [
-       "thin",
-       "M110 20V48M130 20V48M150 20V48"
+       "M55 20V46"
       ]
      ],
      "text": [
       [
-       62,
-       60,
-       "flat, cut to a point"
+       45,
+       16,
+       "flat, 2 cm"
       ],
       [
-       130,
-       14,
-       "snip here while blowing"
+       110,
+       60,
+       "the rest stays round"
+      ],
+      [
+       156,
+       16,
+       "open end"
       ]
      ]
     }
    },
    {
-    "t": "Put the pointed end inside your mouth, past your lips, close your lips softly around the straw and blow hard. Move the straw in and out a little until it squawks."
+    "t": "A grown-up cuts the flat end into a point. Cut one corner from each side, at a slant, so that a point is left, like an arrow tip. The two thin flaps that remain are your reed.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M55 24h100v18h-100Z"
+      ],
+      [
+       "paper",
+       "M55 24L45 33L55 42"
+      ],
+      [
+       "red",
+       "M55 24L45 29M55 42L45 37"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       60,
+       "cut two corners"
+      ],
+      [
+       125,
+       60,
+       "20 cm in all"
+      ],
+      [
+       60,
+       16,
+       "two thin flaps: the reed"
+      ]
+     ]
+    }
    },
    {
-    "t": "If no sound comes, flatten the tip more, or blow harder, or press your lips a little tighter. It can take ten tries."
+    "t": "Put the pointed end into your mouth, just past your lips, about 1 cm. Close your lips softly around the straw. Do not bite the reed. Blow a steady, firm breath, not a hard one. Slide the straw in and out a little until it squawks. Point the open end away from other people's ears."
    },
    {
-    "t": "Now, while you blow one long note, snip pieces off the far end of the straw with scissors, one after another. Listen to the note.",
+    "t": "If there is no sound, check three things. Is the tip flat, with the two flaps lying together? Are your lips closed over the whole tip? Is your breath steady? It can take ten tries. Stop if you feel dizzy."
+   },
+   {
+    "t": "Now change the length. Blow one long note and listen. Ask a grown-up to cut 4 cm off the open end. Blow again. Do this at 20 cm, 16 cm, 12 cm and 8 cm. Write if each note is higher or lower than the one before.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "paper",
+       "M40 8h100v12h-100Z"
+      ],
+      [
+       "paper",
+       "M40 28h80v12h-80Z"
+      ],
+      [
+       "paper",
+       "M40 48h60v12h-60Z"
+      ],
+      [
+       "paper",
+       "M40 68h40v12h-40Z"
+      ],
+      [
+       "dark",
+       "M34 8h6v12h-6Z"
+      ],
+      [
+       "dark",
+       "M34 28h6v12h-6Z"
+      ],
+      [
+       "dark",
+       "M34 48h6v12h-6Z"
+      ],
+      [
+       "dark",
+       "M34 68h6v12h-6Z"
+      ]
+     ],
+     "text": [
+      [
+       162,
+       18,
+       "20 cm"
+      ],
+      [
+       142,
+       38,
+       "16 cm"
+      ],
+      [
+       122,
+       58,
+       "12 cm"
+      ],
+      [
+       102,
+       78,
+       "8 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write what you found.",
     "pic": {
      "k": "cards",
      "c": [
-      "long straw: ___ note",
-      "each snip: the note goes ___"
+      "20 cm to 16 cm: note went ___",
+      "16 cm to 12 cm: note went ___",
+      "12 cm to 8 cm: note went ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Make a straw with three small holes cut along the top. Cover and uncover them with your fingers as you blow.",
+    "t": "Now make a straw with holes. Take a new 20 cm straw and make a reed on it, as before. A grown-up cuts three small notches in the same side, at 9 cm, 12 cm and 15 cm from the reed end. Each notch should be about 3 mm wide.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M30 40h100v12h-100Z"
+      ],
+      [
+       "dark",
+       "M72.5 46a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "dark",
+       "M87.5 46a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "dark",
+       "M102.5 46a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "red",
+       "M30 62H130"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       34,
+       "9"
+      ],
+      [
+       90,
+       24,
+       "12"
+      ],
+      [
+       105,
+       34,
+       "15"
+      ],
+      [
+       30,
+       80,
+       "reed end"
+      ],
+      [
+       130,
+       80,
+       "open end"
+      ],
+      [
+       95,
+       96,
+       "holes: cm from the reed end"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cover the three holes with three fingertips, and blow. This is the lowest note. Then lift the finger from the hole nearest the open end. Then lift the next one, then the last. The note climbs. The holes are small, so the steps may be smaller than you expect. That is fine.",
     "pic": {
      "k": "cards",
      "c": [
-      "all holes covered: ___ note",
-      "all holes open: ___ note"
+      "3 holes covered: lowest, 20 cm tube",
+      "lift hole at 15 cm: tube is 15 cm",
+      "lift hole at 12 cm: tube is 12 cm",
+      "lift hole at 9 cm: highest, 9 cm tube"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Feel the reed buzz against your lips: that is the vibration, hundreds of times a second. Why does a shorter tube give a higher note? Slide a wider straw over the first to make a trombone you can lengthen. Bismillah Khan played the shehnai, once kept for weddings and temples, on the world's concert stages. Listen to a recording and hear the reed.",
+  "after": "You can now make a reed and change its note by length and by holes. Your reed shakes hundreds of times each second. Opening a hole makes the tube behave as if it were shorter. Why does that give a higher note? The shehnai and the nadaswaram use a pair of thin reeds, and great musicians play them. Bismillah Khan took the shehnai from weddings and temples to concert halls around the world. Thiruvaduthurai Rajarathinam Pillai was a master of the nadaswaram. Listen to a recording of either and hear the reed. Try this next: slide a wider straw over the first to make a trombone you can lengthen.",
   "topics": [
    "sci.sound"
   ],
@@ -919,11 +1946,11 @@
  },
  {
   "id": "tala",
-  "name": "A drum and a tala",
+  "name": "Make a drum and play a tala",
   "level": 4,
-  "idea": "Rhythm is counting that you can hear. A tala is a cycle of beats that repeats, with claps and waves to mark where you are.",
-  "need": "a tin, pot or bucket, a balloon or thick plastic sheet, strong rubber bands or string, your hands",
-  "about": "Indian music counts time in cycles called talas, and listeners keep the count on their hands: a clap for a strong beat, a wave of the hand for an empty one. Build a drum, learn two talas, and then invent one.",
+  "idea": "A tala is a cycle of beats that repeats again and again. The first beat of the cycle is called sam. Claps and waves show where you are in the cycle.",
+  "need": "a steel dabba, pot or plastic tub with a smooth rim (a grown-up covers any sharp edge with tape), a thin polythene bag or a big balloon, 2 strong rubber bands, scissors, your hands. Keep rubber bands away from children under 5.",
+  "about": "Indian music counts time in cycles called talas. Listeners keep the count on their hands: a clap for a strong beat, a wave for an empty one. You will build a drum, learn two talas, play a game with them, and invent your own.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -935,99 +1962,195 @@
     ],
     [
      "soft",
-     "M37 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+     "M41 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ],
     [
      "soft",
-     "M55 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+     "M59 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ],
     [
      "soft",
-     "M73 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+     "M77 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ],
     [
      "dark",
-     "M97 24a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+     "M99 24a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
     ],
     [
      "soft",
-     "M121 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+     "M127 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ],
     [
      "soft",
-     "M139 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+     "M145 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ],
     [
      "soft",
-     "M157 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+     "M163 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ]
    ],
    "text": [
     [
      20,
-     50,
+     48,
      "clap"
     ],
     [
-     104,
-     50,
-     "clap"
+     106,
+     48,
+     "wave"
     ],
     [
-     150,
-     50,
-     "count 4 + 4"
+     94,
+     10,
+     "6 beats: dadra"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Make the drum. Cut the neck off a balloon and stretch the rest tightly over a tin or a pot. Hold it with rubber bands. Tap the middle, then the edge: two different sounds."
+    "t": "Make the drum. Cut a piece of polythene bag about 10 cm wider all round than the mouth of the dabba. Lay it over the mouth and pull it flat and tight. Press a rubber band around the rim to hold it. Put the second rubber band over the first.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M40 40V86H130V40"
+      ],
+      [
+       "paper",
+       "M36 40C70 34 100 34 134 40"
+      ],
+      [
+       "red",
+       "M38 46H132"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       24,
+       "skin pulled tight"
+      ],
+      [
+       150,
+       60,
+       "rubber band"
+      ],
+      [
+       85,
+       102,
+       "tin or dabba"
+      ]
+     ]
+    }
    },
    {
-    "t": "Learn dadra, a cycle of 6 beats in two groups of three. Count aloud: 1 2 3, 4 5 6. Clap on 1, wave on 4.",
+    "t": "Find two sounds. Tap the middle of the skin with your fingertips. Then tap near the edge. Listen. Which sound is deeper? Which is sharper? Write your answer.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 104,
+     "items": [
+      [
+       "cut",
+       "M40 40V86H130V40"
+      ],
+      [
+       "paper",
+       "M36 40C70 34 100 34 134 40"
+      ],
+      [
+       "red",
+       "M38 46H132"
+      ],
+      [
+       "dark",
+       "M82 37a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M45 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       24,
+       "middle: deeper"
+      ],
+      [
+       30,
+       24,
+       "edge"
+      ],
+      [
+       85,
+       102,
+       "tin or dabba, skin pulled tight"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the skin. Ask a friend to pull the loose edges of the polythene outward, so the skin gets tighter, while you tap the middle. Does the note go higher or lower? A tabla player tunes the drum by changing how tight the skin is.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "tighter skin: note goes ___",
+      "looser skin: note goes ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Learn dadra. It has 6 beats in two groups of three. Say it aloud: 1 2 3, then 4 5 6. Say the drum words too: dha dhi na, dha tu na. Clap on beat 1. Wave your open hand on beat 4. Keep going round and round without a gap.",
     "pic": {
      "k": "cards",
      "c": [
       "1 2 3 | 4 5 6",
-      "clap . . | wave . ."
+      "clap . . | wave . .",
+      "dha dhi na | dha tu na"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Keep the cycle going round without a gap, and play it on your drum: a deep stroke in the middle on 1, a light stroke at the edge on 4, soft taps between."
+    "t": "Now play dadra on your drum. On beat 1 hit the middle of the skin: a deep stroke. On beat 4 touch the edge lightly. Tap very softly on the other beats. Say the drum words as you play. Go round 4 times without stopping."
    },
    {
-    "t": "Learn teental, a cycle of 16 beats in four groups of four. Clap on 1, clap on 5, wave on 9, clap on 13.",
+    "t": "Learn teental. It has 16 beats in four groups of four. Clap on beats 1, 5 and 13. Wave on beat 9. Say it aloud, and clap along. The words are in the table.",
     "pic": {
      "k": "cards",
      "c": [
-      "1 2 3 4 | 5 6 7 8",
-      "clap . . . | clap . . .",
-      "9 10 11 12 | 13 14 15 16",
-      "wave . . . | clap . . ."
+      "beats 1-4: dha dhin dhin dha (clap)",
+      "beats 5-8: dha dhin dhin dha (clap)",
+      "beats 9-12: dha tin tin ta (wave)",
+      "beats 13-16: ta dhin dhin dha (clap)"
      ],
      "wide": 1
     }
    },
    {
-    "t": "One person keeps teental on their hands while another plays any pattern on the drum. The game: however far you wander, land together on beat 1."
+    "t": "Play the game. One person keeps teental on their hands and says the count. The other plays any pattern on the drum. However far you wander, you must land together on beat 1. If you miss, start again and keep going. Take turns."
    },
    {
-    "t": "Invent your own tala: choose a number of beats, split it into groups, and decide where the claps and waves go. Teach it to someone.",
+    "t": "Invent your own tala. Choose a number of beats between 5 and 9. Split it into groups. For example, 8 beats could be 3 + 3 + 2. Choose where the claps and the wave go. Write it in the table, and teach it to someone.",
     "pic": {
      "k": "cards",
      "c": [
       "my tala: ___ beats",
       "groups: ___",
-      "claps on: ___"
+      "claps on beats: ___",
+      "wave on beat: ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Beat 1 has a name of its own, sam, and musicians and listeners enjoy arriving on it together. Rupak has 7 beats, grouped 3, 2, 2: can you keep it? Listen to a tabla or mridangam solo and try to find beat 1. Tighten or wet your drum skin: what happens to its note?",
+  "after": "You can now keep two talas and make your own. Beat 1 has its own name, sam, and musicians and listeners enjoy arriving on it together. Rupak has 7 beats in groups of 3, 2 and 2. It starts on a wave, not a clap. Can you keep it? Carnatic music also counts talas: adi tala has 8 beats. Try this next: listen to a tabla or mridangam solo and find the sam. Here is a question: where in your day do you hear a beat that repeats?",
   "topics": [
    "sci.sound",
    "math.patterns"
@@ -1040,68 +2163,441 @@
  },
  {
   "id": "tune",
-  "name": "An instrument that plays a tune",
+  "name": "Make a pan flute that plays a tune",
   "level": 5,
-  "idea": "An instrument is a set of vibrating things whose notes have been chosen and fixed. Tuning is measuring by ear.",
-  "need": "whatever you choose from the earlier activities: bottles and water, straws, rubber bands and a box, tins, bowls. Tape, scissors, a marker, paper",
-  "about": "Each instrument so far taught one rule. Now use the rules to design an instrument of your own with at least five notes, tune it, write down a tune, and play it for someone.",
+  "idea": "A scale is a set of notes with fixed steps between them. For pipes, each note's length is the first length divided by a fixed number. A pipe half as long gives the same note, one octave higher.",
+  "need": "11 plastic straws about 20 cm long (3 are spares), a ruler, a marker, clear tape, scissors (a grown-up cuts). Paper and pencil. Keep tape and straw bits away from children under 5.",
+  "about": "You have learned that a shorter pipe gives a higher note. Now use that rule to build a real instrument: a pan flute with eight pipes, from sa up to the next sa. You will tune it by ear, write a tune with the note names, and play it for someone. The lengths come from a rule that you can check yourself.",
   "cover": {
-   "k": "cards",
-   "c": [
-    "sa  re  ga  ma  pa  dha  ni  sa",
-    "my instrument: five notes or more",
-    "one tune, written down"
+   "k": "draw",
+   "w": 190,
+   "h": 112,
+   "items": [
+    [
+     "paper",
+     "M11 16h14v80h-14Z"
+    ],
+    [
+     "paper",
+     "M33 16h14v71.2h-14Z"
+    ],
+    [
+     "paper",
+     "M55 16h14v64h-14Z"
+    ],
+    [
+     "paper",
+     "M77 16h14v60h-14Z"
+    ],
+    [
+     "paper",
+     "M99 16h14v53.2h-14Z"
+    ],
+    [
+     "paper",
+     "M121 16h14v48h-14Z"
+    ],
+    [
+     "paper",
+     "M143 16h14v42.8h-14Z"
+    ],
+    [
+     "paper",
+     "M165 16h14v40h-14Z"
+    ]
    ],
-   "wide": 1
+   "text": [
+    [
+     18.0,
+     10,
+     "sa"
+    ],
+    [
+     18.0,
+     107.0,
+     "20"
+    ],
+    [
+     40.0,
+     10,
+     "re"
+    ],
+    [
+     40.0,
+     98.2,
+     "17.8"
+    ],
+    [
+     62.0,
+     10,
+     "ga"
+    ],
+    [
+     62.0,
+     91.0,
+     "16"
+    ],
+    [
+     84.0,
+     10,
+     "ma"
+    ],
+    [
+     84.0,
+     87.0,
+     "15"
+    ],
+    [
+     106.0,
+     10,
+     "pa"
+    ],
+    [
+     106.0,
+     80.2,
+     "13.3"
+    ],
+    [
+     128.0,
+     10,
+     "dha"
+    ],
+    [
+     128.0,
+     75.0,
+     "12"
+    ],
+    [
+     150.0,
+     10,
+     "ni"
+    ],
+    [
+     150.0,
+     69.8,
+     "10.7"
+    ],
+    [
+     172.0,
+     10,
+     "sa'"
+    ],
+    [
+     172.0,
+     67.0,
+     "10"
+    ]
+   ]
   },
   "steps": [
    {
-    "t": "Choose how your instrument will make sound: tapped, blown or plucked. Choose what will change the note: length, tightness, thickness or amount of water.",
+    "t": "Plan the instrument. It has 8 pipes: sa re ga ma pa dha ni sa. Each pipe is shorter than the one before. Each note's length is 20 cm divided by a number. The numbers are 1, 1.125, 1.25, 1.333, 1.5, 1.667, 1.875 and 2. These give the steps of the do re mi scale. Other music uses other steps, and none is the only right one.",
     "pic": {
      "k": "cards",
      "c": [
-      "sound made by: ___",
-      "note changed by: ___"
+      "sa: 20 cm (the longest)",
+      "re: 20 ÷ 1.125 = 17.8 cm",
+      "ga: 20 ÷ 1.25 = 16 cm",
+      "ma: 20 ÷ 1.333 = 15 cm",
+      "pa: 20 ÷ 1.5 = 13.3 cm",
+      "dha: 20 ÷ 1.667 = 12 cm",
+      "ni: 20 ÷ 1.875 = 10.7 cm",
+      "sa': 20 ÷ 2 = 10 cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Build the lowest note first. Sing it: this is your sa."
+    "t": "A grown-up cuts the straws at the lengths in the table. Mark each straw with the ruler first. Cut one straw for each note. Write the note name on each straw with the marker. 17.8 means 17 cm and 8 mm. Keep the 3 spare straws.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M11 16h14v80h-14Z"
+      ],
+      [
+       "paper",
+       "M33 16h14v71.2h-14Z"
+      ],
+      [
+       "paper",
+       "M55 16h14v64h-14Z"
+      ],
+      [
+       "paper",
+       "M77 16h14v60h-14Z"
+      ],
+      [
+       "paper",
+       "M99 16h14v53.2h-14Z"
+      ],
+      [
+       "paper",
+       "M121 16h14v48h-14Z"
+      ],
+      [
+       "paper",
+       "M143 16h14v42.8h-14Z"
+      ],
+      [
+       "paper",
+       "M165 16h14v40h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       18.0,
+       10,
+       "sa"
+      ],
+      [
+       18.0,
+       107.0,
+       "20"
+      ],
+      [
+       40.0,
+       10,
+       "re"
+      ],
+      [
+       40.0,
+       98.2,
+       "17.8"
+      ],
+      [
+       62.0,
+       10,
+       "ga"
+      ],
+      [
+       62.0,
+       91.0,
+       "16"
+      ],
+      [
+       84.0,
+       10,
+       "ma"
+      ],
+      [
+       84.0,
+       87.0,
+       "15"
+      ],
+      [
+       106.0,
+       10,
+       "pa"
+      ],
+      [
+       106.0,
+       80.2,
+       "13.3"
+      ],
+      [
+       128.0,
+       10,
+       "dha"
+      ],
+      [
+       128.0,
+       75.0,
+       "12"
+      ],
+      [
+       150.0,
+       10,
+       "ni"
+      ],
+      [
+       150.0,
+       69.8,
+       "10.7"
+      ],
+      [
+       172.0,
+       10,
+       "sa'"
+      ],
+      [
+       172.0,
+       67.0,
+       "10"
+      ]
+     ]
+    }
    },
    {
-    "t": "Build the next note a step higher, by ear: re. Sing sa re, sa re, and adjust until the step sounds right. Then ga, ma and pa.",
+    "t": "Press a small square of tape over one end of every straw, so that no air leaks. This is the closed end. Hold each pipe with the open end up."
+   },
+   {
+    "t": "Test the idea first. Blow across the sa pipe and across the last pipe, sa again. The short pipe is half as long. Does it sound like the same note, higher? Then sing your sa and blow re. Do they sound like the first two notes of do re mi?"
+   },
+   {
+    "t": "Tune by ear. Play the pipes in order, sa up to sa. Listen for a note that sounds too low. Ask a grown-up to trim 2 mm off its open end, then blow again. If a note sounds too high, cut a spare straw 2 mm longer than that pipe, seal it, and use it instead. Repeat until the steps sound right."
+   },
+   {
+    "t": "Lay the pipes in a row, longest on the left, with the open tops level. Tape across them in two places. Keep the pipes in this order: sa re ga ma pa dha ni sa.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M11 16h14v80h-14Z"
+      ],
+      [
+       "paper",
+       "M33 16h14v71.2h-14Z"
+      ],
+      [
+       "paper",
+       "M55 16h14v64h-14Z"
+      ],
+      [
+       "paper",
+       "M77 16h14v60h-14Z"
+      ],
+      [
+       "paper",
+       "M99 16h14v53.2h-14Z"
+      ],
+      [
+       "paper",
+       "M121 16h14v48h-14Z"
+      ],
+      [
+       "paper",
+       "M143 16h14v42.8h-14Z"
+      ],
+      [
+       "paper",
+       "M165 16h14v40h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       18.0,
+       10,
+       "sa"
+      ],
+      [
+       18.0,
+       107.0,
+       "20"
+      ],
+      [
+       40.0,
+       10,
+       "re"
+      ],
+      [
+       40.0,
+       98.2,
+       "17.8"
+      ],
+      [
+       62.0,
+       10,
+       "ga"
+      ],
+      [
+       62.0,
+       91.0,
+       "16"
+      ],
+      [
+       84.0,
+       10,
+       "ma"
+      ],
+      [
+       84.0,
+       87.0,
+       "15"
+      ],
+      [
+       106.0,
+       10,
+       "pa"
+      ],
+      [
+       106.0,
+       80.2,
+       "13.3"
+      ],
+      [
+       128.0,
+       10,
+       "dha"
+      ],
+      [
+       128.0,
+       75.0,
+       "12"
+      ],
+      [
+       150.0,
+       10,
+       "ni"
+      ],
+      [
+       150.0,
+       69.8,
+       "10.7"
+      ],
+      [
+       172.0,
+       10,
+       "sa'"
+      ],
+      [
+       172.0,
+       67.0,
+       "10"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure each pipe again, and write its length in the table beside the plan. Are they the same? How big is the biggest difference?",
     "pic": {
      "k": "cards",
      "c": [
-      "sa: ___ cm / ___ ml",
-      "re: ___",
-      "ga: ___",
-      "ma: ___",
-      "pa: ___"
+      "sa: plan 20 | mine ___ cm",
+      "re: plan 17.8 | mine ___ cm",
+      "ga: plan 16 | mine ___ cm",
+      "ma: plan 15 | mine ___ cm",
+      "pa: plan 13.3 | mine ___ cm",
+      "dha: plan 12 | mine ___ cm",
+      "ni: plan 10.7 | mine ___ cm",
+      "sa': plan 10 | mine ___ cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Measure each note's tube, string or water, and write it down, so that you can build the instrument again."
-   },
-   {
-    "t": "Find a tune you know by trying notes, and write it with the note names. Mark each sound-maker with its name.",
+    "t": "Find a tune you know by trying the notes. Write it with the note names. This one is a start: sa sa pa pa dha dha pa, ma ma ga ga re re sa. Then write your own.",
     "pic": {
      "k": "cards",
      "c": [
       "my tune:",
-      "sa sa re ga ..."
+      "sa sa pa pa dha dha pa",
+      "ma ma ga ga re re sa"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Play for a listener. Ask what was hard to hear or play, and improve one thing: a firmer stand, a better striker, a sixth note."
+    "t": "Play it softly for a listener. Ask what was hard to hear or to play. Improve one thing: a firmer tape, a better tuned pipe, or a new tune."
    }
   ],
-  "after": "Look at your measurements. Is there a pattern in the lengths as the notes climb? Find the tube or string that sounds the same note as your sa but higher: how does its length compare? Different musical traditions divide that gap into different steps, and none is the correct one. Listen to the same tune on two instruments: how do you tell them apart when the notes are the same?",
+  "after": "You can now design, build and tune an instrument. Look at your table. When you halve the length, what happens to the note? Look at the lengths: does each step get shorter by the same amount? Try this next. Make a second instrument, such as a row of glasses with water or a box with rubber bands, and tune it to the same notes. Other music divides the octave into different steps. Listen to the same tune on two instruments. Notes are the same, so how can you tell the instruments apart?",
   "topics": [
    "sci.sound"
   ],
@@ -1113,133 +2609,206 @@
  },
  {
   "id": "quietbox",
-  "name": "The quiet box",
+  "name": "Find which lining makes a box quietest",
   "level": 5,
-  "idea": "Soft, thick, airy materials soak up sound, and hard, smooth ones throw it back. A fair test shows which works best.",
-  "need": "a ticking clock or a phone playing one steady quiet sound, a shoe box with a lid, lining materials of the same thickness: newspaper, cloth, cotton wool, egg trays, foil, thermocol, a measuring tape or your steps, a quiet room",
-  "about": "Noise is one of the most common kinds of pollution in Indian cities, and it harms sleep, learning and hearing, for people and for birds and other animals too. Find out by testing which materials stop sound best.",
+  "idea": "Soft, thick, fluffy materials soak up sound that bounces around. Hard, smooth materials throw it back. A fair test, where only one thing changes, shows which material works best.",
+  "need": "a ticking clock (or a phone playing one soft steady beep at low volume, never with earphones), a shoe box with a lid, a folded cloth, lining materials cut to fit: newspaper, cloth, cotton wool, egg tray pieces, foil, thermocol, tape, a measuring tape, paper and pencil, a quiet room or hall about 6 metres long. Keep small pieces away from children under 5.",
+  "about": "Noise is one of the most common kinds of pollution in Indian cities. It harms sleep and learning, and it can damage hearing, for people and for other animals. You will make a box and test which lining keeps a sound inside best. Use a fair test, and keep the sound soft.",
   "cover": {
    "k": "draw",
    "w": 190,
-   "h": 90,
+   "h": 86,
    "items": [
     [
      "cut",
-     "M50 20H130V76H50Z"
+     "M10 16h56v50h-56Z"
     ],
     [
      "soft",
-     "M56 26H124V70H56Z"
+     "M14 20h48v42h-48Z"
     ],
     [
      "dark",
-     "M81 48a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+     "M31 44a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
     ],
     [
-     "thin",
-     "M140 36C146 42 146 54 140 60M150 30C160 40 160 56 150 66"
+     "red",
+     "M70 56H170"
+    ],
+    [
+     "soft",
+     "M171 56a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
     ]
    ],
    "text": [
     [
-     90,
-     14,
-     "box with a lining"
+     38,
+     10,
+     "box with lining"
     ],
     [
-     90,
-     88,
-     "ticking clock or phone"
+     120,
+     50,
+     "measure this distance"
     ],
     [
      176,
-     80,
-     "how far?"
+     76,
+     "you"
+    ],
+    [
+     38,
+     82,
+     "clock inside"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Put the ticking clock in the empty box and close the lid. Walk backward from the box until you can only just hear it. Measure that distance. This is your comparison.",
+    "t": "Plan the test. A fair test changes only one thing. Here, only the lining changes. Everything else stays the same, every time. Look at the list. Why does each one matter?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "same clock, on the same folded cloth",
+      "same box, lid closed",
+      "same listener, same start point",
+      "same steps, same room",
+      "same thickness of lining",
+      "only the lining changes"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a no-lining test first. Put the ticking clock on the folded cloth inside the empty box. Close the lid. Put the box on a table at one end of the room. Keep the sound soft.",
     "pic": {
      "k": "draw",
      "w": 190,
-     "h": 90,
+     "h": 86,
      "items": [
       [
        "cut",
-       "M50 20H130V76H50Z"
+       "M10 16h56v50h-56Z"
       ],
       [
        "soft",
-       "M56 26H124V70H56Z"
+       "M14 20h48v42h-48Z"
       ],
       [
        "dark",
-       "M81 48a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+       "M31 44a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
       ],
       [
-       "thin",
-       "M140 36C146 42 146 54 140 60M150 30C160 40 160 56 150 66"
+       "red",
+       "M70 56H170"
+      ],
+      [
+       "soft",
+       "M171 56a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
       ]
      ],
      "text": [
       [
-       90,
-       14,
-       "box with a lining"
+       38,
+       10,
+       "box with lining"
       ],
       [
-       90,
-       88,
-       "ticking clock or phone"
+       120,
+       50,
+       "measure this distance"
       ],
       [
        176,
-       80,
-       "how far?"
+       76,
+       "you"
+      ],
+      [
+       38,
+       82,
+       "clock inside"
       ]
      ]
     }
    },
    {
-    "t": "Decide what must stay the same in every test: the sound, the box, the room, the listener, the thickness of the lining. Why does each matter?"
+    "t": "Start at the far end of the room, about 6 metres away, facing the box. Walk slowly towards it, one step at a time, and stop each step to listen. Stop at the first spot where you can just hear the ticking. Measure the distance from your feet to the box with the tape. Write it in the table. Do not walk backward. Do not hold the box."
    },
    {
-    "t": "Before testing, put the materials in the order you expect, from best to worst at blocking sound."
-   },
-   {
-    "t": "Line the box all round with one material, put the clock in, close the lid and find the distance again. Do each test twice.",
+    "t": "Do the no-lining test a second time. Write both numbers. Then find the average: add them, and halve the total. A small distance means a quieter box, because you had to come close to hear it.",
     "pic": {
      "k": "cards",
      "c": [
-      "no lining: ___ steps",
-      "newspaper: ___ steps",
-      "cloth: ___",
-      "cotton wool: ___",
-      "egg trays: ___",
-      "foil: ___"
+      "material: try 1 | try 2 | average",
+      "no lining: ___ | ___ | ___ cm",
+      "newspaper: ___ | ___ | ___ cm",
+      "cloth: ___ | ___ | ___ cm",
+      "cotton wool: ___ | ___ | ___ cm",
+      "egg tray: ___ | ___ | ___ cm",
+      "foil: ___ | ___ | ___ cm"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Draw a bar for each material. Which worked best? What do the best ones have in common?",
+    "t": "Before testing, write your guess. Put the materials in order, from best to worst at keeping the sound in. Newspaper, cloth, cotton wool, egg tray, foil, thermocol."
+   },
+   {
+    "t": "Line the box all round with one material: the floor, the four sides and the inside of the lid. Stick it with tape. Put the clock on its cloth. Close the lid. Walk in from 6 metres and measure. Do it twice. Write the numbers. Take the lining out and test the next material in the same way."
+   },
+   {
+    "t": "Draw a bar for each material, with the average distance as its height. Which bar is the shortest? Which is the tallest? What do the best materials have in common? Soft? Thick? Full of air?",
     "pic": {
-     "k": "cards",
-     "c": [
-      "best: ___",
-      "worst: ___",
-      "the best ones are all: ___"
+     "k": "draw",
+     "w": 190,
+     "h": 96,
+     "items": [
+      [
+       "thin",
+       "M20 10V76H180"
+      ],
+      [
+       "paper",
+       "M40 36h24v40h-24Z"
+      ],
+      [
+       "paper",
+       "M80 20h24v56h-24Z"
+      ],
+      [
+       "paper",
+       "M120 50h24v26h-24Z"
+      ]
      ],
-     "wide": 1
+     "text": [
+      [
+       52,
+       88,
+       "A"
+      ],
+      [
+       92,
+       88,
+       "B"
+      ],
+      [
+       132,
+       88,
+       "C"
+      ],
+      [
+       100,
+       8,
+       "example only: shorter bar = quieter box"
+      ]
+     ]
     }
    },
    {
-    "t": "Combine the two best materials in layers. Is the result better than either alone?"
+    "t": "Put the two best materials together in layers, and test again. Is the result better than either one alone? Write the distance."
    }
   ],
-  "after": "Why is judging by ear a weak way to measure? How could you make the test fairer: a second listener who does not know which lining is inside? Why are cinema walls covered in cloth, and why does an empty room echo? Where is the loudest place in your day? What could be changed there, and who would you need to persuade?",
+  "after": "You can now run a fair test and use numbers to say which material worked best. Judging by ear alone is a weak way to measure. How could you make the test fairer? A second listener who does not know which lining is inside could help. The soft linings soak up sound that bounces around inside the box. Heavy, thick walls are what block sound passing through. Why are cinema walls covered in cloth, and why does an empty room echo? Where is the loudest place in your day? What could change there, and who would you need to persuade? Indian law sets limits on noise in homes and quiet zones, lower at night.",
   "topics": [
    "sci.sound",
    "sci.how-we-know",
