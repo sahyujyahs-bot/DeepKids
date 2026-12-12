@@ -1836,38 +1836,24 @@
     },
     {
      "t": "mcq",
-     "p": "A short rubber band and a long one are plucked with the same push. The short one blurs more times in each second. Which statement is right?",
-     "opts": [
-      "The short band has the larger amplitude",
-      "Both bands have the same frequency",
-      "The long band has the higher pitch",
-      "The short band has the higher frequency and the higher pitch"
-     ],
-     "a": 3,
-     "why": "More shakes each second is a higher frequency, and a higher frequency sounds as a higher pitch.",
-     "outcome": 2
-    },
-    {
-     "t": "mcq",
      "p": "A wave has a frequency of 50 hertz and a speed of 340 metres each second. How long is each wave?",
      "opts": [
-      "6.8 metres",
+      "0.15 metres",
       "290 metres",
       "17,000 metres",
-      "0.15 metres"
+      "6.8 metres"
      ],
-     "a": 0,
+     "a": 3,
      "why": "Wavelength is speed divided by frequency, so 340 ÷ 50 = 6.8. If you chose 0.15, you turned the sum upside down.",
      "outcome": 2
     },
     {
      "t": "fill",
-     "p": "The size of a shake is called its ____, and the number of shakes in one second is its ____.",
+     "p": "The size of a shake is called its ____.",
      "a": [
-      "amplitude",
-      "frequency"
+      "amplitude"
      ],
-     "why": "A bigger shake is a bigger amplitude. The number of shakes each second is the frequency, counted in hertz.",
+     "why": "A bigger shake is a bigger amplitude and gives a louder sound. The number of shakes each second is the frequency, and it sets the pitch.",
      "outcome": 1
     },
     {
@@ -1887,12 +1873,12 @@
      "t": "mcq",
      "p": "A tube is 30 centimetres long and 4.5 centimetres wide. About how long is the wave inside it?",
      "opts": [
-      "About 0.33 metres",
-      "About 0.6 metres",
       "About 0.65 metres",
+      "About 0.6 metres",
+      "About 0.33 metres",
       "About 0.3 metres"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The wave is 2 × (0.30 + 0.6 × 0.045), which is about 0.65 metres. 0.3 is only the length, and 0.6 forgets the end extras.",
      "outcome": 3
     },
@@ -1942,11 +1928,11 @@
      "p": "In air, a high whistle and a low drum travel at what speeds?",
      "opts": [
       "The drum is faster",
-      "The same speed",
       "The whistle is faster",
+      "The same speed",
       "It depends on how loud they are"
      ],
-     "a": 1,
+     "a": 2,
      "why": "In the same air, every pitch travels at the same speed. If they did not, music from far away would arrive as a smear.",
      "outcome": 4
     },
@@ -2020,11 +2006,11 @@
      "p": "Why can a light microscope not show a single atom?",
      "opts": [
       "Atoms are too bright",
-      "Atoms make no shadow",
+      "Light waves are far longer than an atom",
       "Light moves too slowly",
-      "Light waves are far longer than an atom"
+      "Atoms make no shadow"
      ],
-     "a": 3,
+     "a": 1,
      "why": "A wave cannot show detail much smaller than its own length. Light waves are thousands of times longer than an atom.",
      "outcome": 6
     }
@@ -2101,7 +2087,7 @@
     },
     {
      "t": "count",
-     "p": "Red light has waves 700 nanometres long in air. In glass it goes two-thirds as fast. How long are its waves in glass?",
+     "p": "Red light has 700-nanometre waves in air. In glass it goes two-thirds as fast. How long are its waves in glass?",
      "a": "470",
      "why": "The frequency stays the same, so the wavelength shrinks in the same ratio as the speed: 700 × 2/3 is near 470 nanometres.",
      "outcome": 5
@@ -2352,7 +2338,7 @@
     },
     {
      "t": "odd",
-     "p": "Odd one out: speed of sound in air, speed of a pool ripple, speed of light in glass, frequency of a tabla note.",
+     "p": "Odd one out: sound speed in air, ripple speed in a pool, light speed in glass, frequency of a tabla note.",
      "a": "The frequency of a tabla note",
      "why": "The three speeds are set by the material the wave is in. The frequency is set by the source, which here is the tabla.",
      "outcome": 4
@@ -2469,7 +2455,7 @@
   },
   {
    "t": "mcq",
-   "p": "A very long wave goes 3 metres each second in water 1 metre deep. How fast is it in water 100 metres deep?",
+   "p": "A very long wave goes 3 metres each second in water 1 metre deep. How fast is it in 100 metres of water?",
    "opts": [
     "About 30 metres each second",
     "About 3 metres each second",

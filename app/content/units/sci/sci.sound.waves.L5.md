@@ -537,44 +537,41 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
   - Think: Real harbours must also let boats in. How could a harbour wall do both jobs?
 
 ## Worksheets
-### Speed, frequency and wavelength (core) (core, 16 questions)
+### Speed, frequency and wavelength (core) (core, 15 questions)
 1. (count) Crests 0.5 metres apart pass a post, and 6 crests pass each second. How many metres each second does the wave travel?  
    **Answer:** 3. *Why:* Speed equals frequency times wavelength, so 6 × 0.5 = 3 metres each second.
 2. (mcq) A short rubber band shakes more times each second than a long one. Which statement is right?  
    Options: The short band has the larger amplitude / The short band has the higher frequency and the higher pitch / The long band has the higher pitch / Both bands have the same frequency  
    **Answer:** The short band has the higher frequency and the higher pitch. *Why:* More shakes each second is a higher frequency, and a higher frequency sounds as a higher pitch.
-3. (mcq) A short rubber band and a long one are plucked with the same push. The short one blurs more times in each second. Which statement is right?  
-   Options: The short band has the larger amplitude / Both bands have the same frequency / The long band has the higher pitch / The short band has the higher frequency and the higher pitch  
-   **Answer:** The short band has the higher frequency and the higher pitch. *Why:* More shakes each second is a higher frequency, and a higher frequency sounds as a higher pitch.
-4. (mcq) A wave has a frequency of 50 hertz and a speed of 340 metres each second. How long is each wave?  
-   Options: 6.8 metres / 290 metres / 17,000 metres / 0.15 metres  
+3. (mcq) A wave has a frequency of 50 hertz and a speed of 340 metres each second. How long is each wave?  
+   Options: 0.15 metres / 290 metres / 17,000 metres / 6.8 metres  
    **Answer:** 6.8 metres. *Why:* Wavelength is speed divided by frequency, so 340 ÷ 50 = 6.8. If you chose 0.15, you turned the sum upside down.
-5. (fill) The size of a shake is called its ____, and the number of shakes in one second is its ____.  
-   **Answer:** ['amplitude', 'frequency']. *Why:* A bigger shake is a bigger amplitude. The number of shakes each second is the frequency, counted in hertz.
-6. (order) Put these steps of the tube slap in order.  
+4. (fill) The size of a shake is called its ____.  
+   **Answer:** ['amplitude']. *Why:* A bigger shake is a bigger amplitude and gives a louder sound. The number of shakes each second is the frequency, and it sets the pitch.
+5. (order) Put these steps of the tube slap in order.  
    **Answer:** ['Measure the length and the width of the tube', 'Slap the tube and read the pitch five times', 'Take the middle reading', 'Work out the wavelength', 'Multiply the pitch by the wavelength']. *Why:* You need the tube's size first. Then you collect readings and use the middle one, and then you do the sums.
-7. (mcq) A tube is 30 centimetres long and 4.5 centimetres wide. About how long is the wave inside it?  
-   Options: About 0.33 metres / About 0.6 metres / About 0.65 metres / About 0.3 metres  
+6. (mcq) A tube is 30 centimetres long and 4.5 centimetres wide. About how long is the wave inside it?  
+   Options: About 0.65 metres / About 0.6 metres / About 0.33 metres / About 0.3 metres  
    **Answer:** About 0.65 metres. *Why:* The wave is 2 × (0.30 + 0.6 × 0.045), which is about 0.65 metres. 0.3 is only the length, and 0.6 forgets the end extras.
-8. (write) Why do we use the middle of five readings, and not just one slap?  
+7. (write) Why do we use the middle of five readings, and not just one slap?  
    **Answer:** A good answer says that a short pop is hard for a phone to read, so any one reading can be wrong. The middle of five is less likely to be a fluke. A rough reading in the middle is more trustworthy than the extremes.. *Why:* A single reading can be off. The middle of several is steadier.
-9. (sort) Sort each one by what mainly decides it.  
+8. (sort) Sort each one by what mainly decides it.  
    **Answer:** the speed of sound in air → Decided by the material; the frequency of a drum note → Decided by the source; the speed of light in glass → Decided by the material; how many times a harmonium reed shakes each second → Decided by the source; the speed of a ripple in water → Decided by the material. *Why:* The source sets how often the wave begins, which is the frequency. The material it crosses sets how fast the wave goes.
-10. (mcq) In air, a high whistle and a low drum travel at what speeds?  
-   Options: The drum is faster / The same speed / The whistle is faster / It depends on how loud they are  
+9. (mcq) In air, a high whistle and a low drum travel at what speeds?  
+   Options: The drum is faster / The whistle is faster / The same speed / It depends on how loud they are  
    **Answer:** The same speed. *Why:* In the same air, every pitch travels at the same speed. If they did not, music from far away would arrive as a smear.
-11. (count) Sound goes 1,480 metres each second in water. A note of 740 hertz enters a pool. How long is each wave?  
+10. (count) Sound goes 1,480 metres each second in water. A note of 740 hertz enters a pool. How long is each wave?  
    **Answer:** 2. *Why:* Wavelength is speed divided by frequency, so 1,480 ÷ 740 = 2 metres. The frequency stayed 740 hertz when the note entered the water.
-12. (draw) Draw a wave going from air into water. Show equal crests arriving and leaving each second, but wider apart in water.  
+11. (draw) Draw a wave going from air into water. Show equal crests arriving and leaving each second, but wider apart in water.  
    **Answer:** A line of crests in the left half, close together, and a line of crests in the right half, farther apart. A border between them, and the same number of crests marked per second on each side.. *Why:* The wavelength is longer in water, but the frequency is the same.
-13. (match) Match each thing to what it shows.  
+12. (match) Match each thing to what it shows.  
    **Answer:** Hearing a friend in the next room → Long waves spread round a doorway; A sharp shadow of a door → Light waves are very short and hardly spread; The mesh in an oven door → Holes smaller than the wave stop it; A phone losing signal in a lift → Metal walls close every gap. *Why:* Each effect comes from the size of the wave compared with the size of the gap or the hole.
-14. (write) A girl behind a doorway 1 metre wide talks and shines a torch through it. What reaches you, and why?  
+13. (write) A girl behind a doorway 1 metre wide talks and shines a torch through it. What reaches you, and why?  
    **Answer:** A good answer says the voice spreads into the whole room behind the doorway, because its waves are about as long as the doorway is wide. The light goes almost straight through and makes a sharp patch, because its waves are far shorter than the doorway.. *Why:* The size of the wave compared with the gap decides how much it spreads.
-15. (perspective) Is light a wave or a stream of packets?  
+14. (perspective) Is light a wave or a stream of packets?  
    **Answer:** Answers vary. A strong answer sees that both views fit all the tests and sums, and that nobody agrees on one picture of what light is between tests.. *Why:* Physicists agree on the sums that predict each result. They disagree about the picture of what light is between tests.
-16. (mcq) Why can a light microscope not show a single atom?  
-   Options: Atoms are too bright / Atoms make no shadow / Light moves too slowly / Light waves are far longer than an atom  
+15. (mcq) Why can a light microscope not show a single atom?  
+   Options: Atoms are too bright / Light waves are far longer than an atom / Light moves too slowly / Atoms make no shadow  
    **Answer:** Light waves are far longer than an atom. *Why:* A wave cannot show detail much smaller than its own length. Light waves are thousands of times longer than an atom.
 ### Tubes, borders and detail (stretch) (stretch, 15 questions)
 1. (count) Sound goes 340 metres each second. A whistle makes 1,700 waves each second. How many centimetres long is each wave?  
@@ -591,7 +588,7 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
    **Answer:** ['A bass drum note of 100 hertz', "A child's voice of 400 hertz", 'A whistle of 3,400 hertz', 'A dog whistle of 20,000 hertz']. *Why:* In the same air, a higher frequency means a shorter wavelength.
 6. (write) A tsunami crosses the deep ocean at about 700 kilometres an hour. A pond ripple crawls. Why is a tsunami so fast?  
    **Answer:** A good answer says that the speed of a very long wave depends on the depth of the water. In 4,000 metres of water such a wave goes about 200 metres each second. A tsunami is hundreds of kilometres long, so even the deep ocean is shallow for it. A pond ripple is short and slow.. *Why:* Speed depends on depth for very long waves, and deeper water means faster.
-7. (count) Red light has waves 700 nanometres long in air. In glass it goes two-thirds as fast. How long are its waves in glass?  
+7. (count) Red light has 700-nanometre waves in air. In glass it goes two-thirds as fast. How long are its waves in glass?  
    **Answer:** 470. *Why:* The frequency stays the same, so the wavelength shrinks in the same ratio as the speed: 700 × 2/3 is near 470 nanometres.
 8. (mcq) The same note has waves about four times longer in water than in air. Why?  
    Options: Water makes the note lower / The note gets four times louder / Sound goes about four times faster in water / The frequency is four times higher  
@@ -637,7 +634,7 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
    **Answer:** Show finer detail than a light microscope. *Why:* A wave cannot show detail much smaller than its length. A shorter wave can show finer detail.
 11. (draw) Draw a graph with frequency across and wavelength up, for sound in air. Mark 100, 200 and 400 hertz.  
    **Answer:** A curve that falls from left to right. At 100 hertz the wavelength is about 3.4 metres. At 200 hertz it is about 1.7 metres, and at 400 hertz about 0.85 metres.. *Why:* Wavelength is speed divided by frequency, so doubling the frequency halves the wavelength.
-12. (odd) Odd one out: speed of sound in air, speed of a pool ripple, speed of light in glass, frequency of a tabla note.  
+12. (odd) Odd one out: sound speed in air, ripple speed in a pool, light speed in glass, frequency of a tabla note.  
    **Answer:** The frequency of a tabla note. *Why:* The three speeds are set by the material the wave is in. The frequency is set by the source, which here is the tabla.
 13. (mcq) A far storm sends long and short sea waves into the ocean together. After several days, which reach the beach first?  
    Options: The short ones / They arrive together / The tall ones, whatever their length / The long ones  
@@ -671,7 +668,7 @@ Nandana looked again at the shining water. It no longer looked flat to her. Long
 6. (mcq) What mainly sets the speed of a sound in a room?  
    Options: How high the note is / How hard the source is struck / The size of the source / The material it travels through  
    **Answer:** The material it travels through. *Why:* In the same air, every note goes at the same speed. The source sets the frequency, and the material sets the speed.
-7. (mcq) A very long wave goes 3 metres each second in water 1 metre deep. How fast is it in water 100 metres deep?  
+7. (mcq) A very long wave goes 3 metres each second in water 1 metre deep. How fast is it in 100 metres of water?  
    Options: About 30 metres each second / About 3 metres each second / About 300 metres each second / About 0.03 metres each second  
    **Answer:** About 30 metres each second. *Why:* For long waves, 100 times deeper water gives 10 times the speed. So 3 × 10 = 30 metres each second.
 8. (mcq) A note of 440 hertz passes from air into water. What stays the same?  

@@ -2,7 +2,7 @@
  "id": "sci.frontiers.human-enhancement.L5",
  "title": "Should humans upgrade themselves? Glasses, blades, notebooks and the line between fixing and boosting",
  "level": 5,
- "cards_mins": 15,
+ "cards_mins": 20,
  "summary": {
   "text": "Glasses help eyes to focus, and binoculars let the same eyes see a bird a kilometre away. Both are lenses, so why does one feel like ordinary help and the other like something extra? People have long added tools to their bodies and minds, from walking sticks to machines that keep a heart in time. In this lesson you test when a tool really helps, and whether a notebook changes what you remember. Then you weigh real arguments about sport, brain implants and gene changes, guided by the disabled and Deaf people who know these helpers best.",
   "art": "A row of everyday helpers on a wooden table: a pair of glasses, a notebook, a walking stick, a running blade, a phone and a small pacemaker, with a girl looking along the row."
@@ -24,16 +24,22 @@
  ],
  "terms": [
   {
-   "term": "Enhancement",
-   "meaning": "A change that makes a body or mind able to do more than it usually could.",
-   "example": "Binoculars are an enhancement, because no eye can see that far by itself.",
-   "art": "A girl looking through binoculars at a bird far away on a branch."
+   "term": "Helper",
+   "meaning": "Anything a person adds to the body or mind that changes what that person can do.",
+   "example": "A walking stick, a pencil and a pair of chappals are all helpers.",
+   "art": "A child with a pencil, a stick and a bicycle beside her."
   },
   {
    "term": "Treatment",
-   "meaning": "Care that heals or eases an illness or injury, or gives back an ability.",
+   "meaning": "Help that brings a working of the body back towards its usual range.",
    "example": "A plaster cast that helps a broken arm heal is a treatment.",
-   "art": "A child with an arm in a plaster cast, smiling."
+   "art": "A plaster cast on an arm."
+  },
+  {
+   "term": "Enhancement",
+   "meaning": "Help that takes a working of the body beyond its usual range.",
+   "example": "Binoculars are an enhancement, because no eye can see that far by itself.",
+   "art": "Binoculars looking at a far hill."
   },
   {
    "term": "Prosthesis",
@@ -48,8 +54,14 @@
    "art": "A long jumper in mid-air with a curved black blade below one knee."
   },
   {
+   "term": "Jaipur Foot",
+   "meaning": "A low-cost artificial foot of rubber and wood, first made in Jaipur in 1968, that bends and can be worn without a shoe.",
+   "example": "A farmer who lost a leg below the knee can squat in the field on a Jaipur Foot.",
+   "art": "A rubber and wood foot with toes beside a pair of bare feet."
+  },
+  {
    "term": "Pacemaker",
-   "meaning": "A small machine put inside the body that sends tiny electric pulses to keep the heart beating at a steady rate.",
+   "meaning": "A small machine inside the body that sends tiny electric pulses to the heart when the heart's own timing signal fails.",
    "example": "Arne Larsson received the first fully implanted pacemaker in 1958.",
    "art": "A round device the size of a large coin, with two thin wires leading to a heart."
   },
@@ -58,6 +70,60 @@
    "meaning": "A made object placed inside the body by surgery, meant to stay there.",
    "example": "A pacemaker is an implant, and so is a cochlear implant.",
    "art": "An outline of a person with a small device marked under the skin of the chest."
+  },
+  {
+   "term": "Cochlear implant",
+   "meaning": "A device with a microphone behind the ear and a thin wire in the inner ear that passes electric signals to the hearing nerve.",
+   "example": "A family may talk with doctors and with Deaf adults before deciding about a cochlear implant.",
+   "art": "A small device behind an ear with a thin wire into the inner ear."
+  },
+  {
+   "term": "Deaf community",
+   "meaning": "People who are deaf and share a sign language and a culture of their own.",
+   "example": "Many members of the Deaf community see being Deaf as a way of life, not as something broken.",
+   "art": "A group of friends laughing and talking in sign language around a table."
+  },
+  {
+   "term": "Lived expertise",
+   "meaning": "Knowledge that comes from living in a particular body every day, which no measurement from outside fully replaces.",
+   "example": "A wheelchair user in Bengaluru knows which kerbs and lifts in her area work.",
+   "art": "A person in a wheelchair pointing out a ramp to an engineer."
+  },
+  {
+   "term": "Impairment",
+   "meaning": "A part of the body or mind that works in a different way from most, such as a missing limb or low vision. It describes a body, and is not a fault of the person.",
+   "example": "Sheetal Devi, a Paralympic medallist and world champion, was born without arms. She is the expert on how her own body works.",
+   "art": "A girl drawing a bow with her foot while sitting on a stool."
+  },
+  {
+   "term": "Social model of disability",
+   "meaning": "The idea that people are disabled less by their bodies than by a world built without them in mind. The world can change.",
+   "example": "A school with a ramp and a teacher who signs removes barriers, without changing any child.",
+   "art": "A school door with steps on one side and a ramp on the other."
+  },
+  {
+   "term": "Brain implant",
+   "meaning": "A small set of fine wires placed on or in the brain that picks up its tiny electric signals and passes them to a computer.",
+   "example": "A paralysed person moves a cursor on a screen with a brain implant.",
+   "art": "A thin grid of wires on a drawing of a brain, joined to a screen."
+  },
+  {
+   "term": "Gene therapy",
+   "meaning": "Changing genes in some cells of one person to treat an illness, in a way that is not passed to children.",
+   "example": "Editing blood-making cells treats sickle cell disease in one person.",
+   "art": "A cell with a small edit mark on one strand."
+  },
+  {
+   "term": "Gene variant",
+   "meaning": "A version of a gene that differs from the common one and may change how a body works.",
+   "example": "Eero Mantyranta's family carries a variant that makes extra red blood cells.",
+   "art": "Two beaded strands, one with a single different bead."
+  },
+  {
+   "term": "Extended mind",
+   "meaning": "The idea that tools outside the body, such as a notebook, can be part of how a person thinks and remembers.",
+   "example": "Otto's notebook did the job that memory does for most people.",
+   "art": "A man reading a small notebook on a street corner, with a dotted line from his head to the page."
   },
   {
    "term": "Red blood cell",
@@ -78,70 +144,22 @@
    "art": "A kidney sending small arrows to a bone, where new red discs appear."
   },
   {
+   "term": "Bone marrow",
+   "meaning": "The soft inside of bones, where red blood cells are made.",
+   "example": "EPO tells the bone marrow to make more red blood cells.",
+   "art": "A bone cut open to show soft red marrow."
+  },
+  {
    "term": "Doping",
    "meaning": "Taking a banned drug or using a banned method to do better in sport.",
    "example": "Injecting extra EPO before a race is doping.",
    "art": "A syringe with a red cross over it beside a running track."
   },
   {
-   "term": "Altitude",
-   "meaning": "How high a place is above the level of the sea.",
-   "example": "Ooty is at a high altitude, so the air has less oxygen in each breath.",
-   "art": "A mountain town with a dashed line from the sea up to it, labelled with a height."
-  },
-  {
    "term": "Paralympic class",
    "meaning": "A group in which athletes with similar kinds and amounts of impairment compete together, so the contest tests skill.",
    "example": "Class T64 is for runners and jumpers with one leg affected below the knee.",
    "art": "Three runners on a track, each with a small card showing a class code."
-  },
-  {
-   "term": "Impairment",
-   "meaning": "A part of the body or mind that works in a different way from most, such as a missing limb or low vision. It describes a body, and is not a fault of the person.",
-   "example": "Sheetal Devi, a Paralympic medallist and world champion, was born without arms. She is the expert on how her own body works.",
-   "art": "A girl drawing a bow with her foot while sitting on a stool."
-  },
-  {
-   "term": "Assistive device",
-   "meaning": "A tool that helps a person do a task that is hard for their body, such as a walking stick, hearing aid, ramp or screen reader.",
-   "example": "A ramp is an assistive device for anyone who cannot climb steps.",
-   "art": "A ramp beside steps at a school door, with a wheelchair and a trolley both going up the ramp."
-  },
-  {
-   "term": "Social model of disability",
-   "meaning": "The idea that people are disabled less by their bodies than by a world built without them in mind. The world can change.",
-   "example": "A school with a ramp and a teacher who signs removes barriers, without changing any child.",
-   "art": "A school door with steps on one side and a ramp on the other."
-  },
-  {
-   "term": "Jaipur Foot",
-   "meaning": "A low-cost artificial foot of rubber and wood, first made in Jaipur in 1968, that bends and can be worn without a shoe.",
-   "example": "A farmer who lost a leg below the knee can squat in the field on a Jaipur Foot.",
-   "art": "A rubber and wood foot with toes beside a pair of bare feet."
-  },
-  {
-   "term": "Extended mind",
-   "meaning": "The idea that tools outside the body, such as a notebook, can be part of how a person thinks and remembers.",
-   "example": "Otto's notebook did the job that memory does for most people.",
-   "art": "A man reading a small notebook on a street corner, with a dotted line from his head to the page."
-  },
-  {
-   "term": "Cochlear implant",
-   "meaning": "A device with a microphone outside the ear and a thin wire placed in the inner ear by surgery. It sends electric signals to the hearing nerve. This gives sound information that is different from hearing without help. Some deaf people choose one, and many do not.",
-   "example": "A family may talk with doctors and with Deaf adults before deciding about a cochlear implant for a child.",
-   "art": "A small device behind an ear with a thin wire into the inner ear."
-  },
-  {
-   "term": "Deaf community",
-   "meaning": "People who are deaf and share a sign language and a culture of their own. A capital D names this community.",
-   "example": "Many members of the Deaf community see being Deaf as a way of life, not as something broken.",
-   "art": "A group of friends laughing and talking in sign language around a table."
-  },
-  {
-   "term": "Giftedness",
-   "meaning": "The idea that our talents are given to us, not made, so we should accept them with thanks.",
-   "example": "Michael Sandel uses giftedness to argue against designing children.",
-   "art": "Two open hands holding a small glowing seed."
   }
  ],
  "explanations": [
@@ -752,10 +770,10 @@
   {
    "id": "e1",
    "title": "Pea Race: does a tool always help?",
-   "mins": 40,
+   "mins": 48,
    "days": 1,
-   "context": "In this experiment, you move 20 dried peas from one bowl to another using fingers, a spoon, tweezers and chopsticks. You time each way. Then you practise with chopsticks and time them again. You find out when a tool is a boost and when it gets in the way.",
-   "question": "Which way moves 20 peas fastest, and does practice change the answer?",
+   "context": "In this experiment, you move 20 dried peas from one bowl to another using fingers, a spoon, tweezers and chopsticks, and time each way. Then you practise with chopsticks and time them again. Last, you give the spoon and the tweezers a second job. You find out when a tool is a help and when it gets in the way.",
+   "question": "Which way moves 20 peas fastest, does practice change the answer, and does the best tool stay the same for a different job?",
    "predict": "Which way do you think will be fastest, and which slowest? Write your guess and the reason you think so.",
    "fair_test": "Use the same 20 peas and the same two bowls, 30 centimetres apart, every time. Move one pea at a time with one hand. Do three tries for each way, and take turns between ways so no way always goes last.",
    "results_table": [
@@ -796,7 +814,7 @@
     }
    ],
    "safety": "Keep the peas away from very young children, who might put them in their mouths or noses. Point the tweezers down while you work.",
-   "record": "Fill in the table for each way. Then add one more row for chopsticks after practice.",
+   "record": "Fill in the table for each way, one pea at a time. Add a row for chopsticks after practice. Then add two rows for the second job: spoon with many peas at a time, and tweezers with many peas at a time, one try each.",
    "setup": [
     {
      "caption": "1. Put two bowls 30 centimetres apart. Count 20 peas into the left bowl.",
@@ -854,15 +872,49 @@
     {
      "id": "s4",
      "mins": 8,
-     "context": "Now you work out what you found.",
+     "context": "Now you work out what you found for the first job.",
      "do": "Work out the average for each way. Compare it with your guess.",
-     "say": "A tool is only a boost for the right job, in practised hands.",
+     "say": "A tool is quick for one job and slow for another.",
      "kid": "Write one sentence on which tool helped and which got in the way.",
      "ask": [
       {
        "q": "Which job would chopsticks beat fingers at?",
        "good": [
         "Picking up slippery noodles."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "context": "Now you give the tools a second job.",
+     "do": "Move all 20 peas again, but now you may take as many at a time as you like. Use only the spoon, then only the tweezers. One try each. Write both times.",
+     "say": "Last time the spoon moved one pea at a time. Now it may scoop. Does the best tool change when the job changes?",
+     "kid": "Move all 20 peas with the spoon, then with the tweezers. Write both times.",
+     "ask": [
+      {
+       "q": "Which tool won the second job, and why?",
+       "good": [
+        "The spoon, because it scoops many peas at once.",
+        "The same tool can win one job and lose another."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "context": "Now you give the tools a second job.",
+     "do": "Move all 20 peas again, but now you may take as many at a time as you like. Use only the spoon, then only the tweezers. One try each. Write both times.",
+     "say": "Last time the spoon moved one pea at a time. Now it may scoop. Does the best tool change when the job changes?",
+     "kid": "Move all 20 peas with the spoon, then with the tweezers. Write both times.",
+     "ask": [
+      {
+       "q": "Which tool won the second job, and why?",
+       "good": [
+        "The spoon, because it scoops many peas at once.",
+        "The same tool can win one job and lose another."
        ]
       }
      ]
@@ -982,10 +1034,10 @@
  "activities": [
   {
    "id": "a1",
-   "title": "Fix or Boost? A line across the room",
+   "title": "Restore or Add? A line across the room",
    "mins": 30,
    "days": 1,
-   "context": "In this activity, you tie a string across a room. One end means fixing and the other means boosting. Each family member places picture cards along the line and explains why. You see how differently people draw the line.",
+   "context": "In this activity, you tie a string across a room. One end means restoring and the other end means adding. Each family member places picture cards along the line and explains why. You see how differently people draw the line.",
    "materials": [
     {
      "item": "a long string or a saree border, about 3 metres",
@@ -1007,7 +1059,7 @@
    "record": "A photo or drawing of where the cards ended up, with one note on the card that caused the biggest argument.",
    "setup": [
     {
-     "caption": "1. Tie or tape a string across the room. Label one end fixing and the other end boosting.",
+     "caption": "1. Tie or tape a string across the room. Label one end restoring and the other end adding.",
      "art": "A string across a room with a card saying fixing at one end and boosting at the other."
     },
     {
@@ -1028,7 +1080,7 @@
      "id": "s2",
      "mins": 14,
      "context": "Now each person places cards on the line.",
-     "do": "Take turns. Peg each card where you think it belongs between fixing and boosting. Say one reason.",
+     "do": "Take turns. Peg each card where you think it belongs between restoring and adding. Say one reason.",
      "say": "There is no answer sheet. The reasons matter most. The cards are about helpers, not people. If someone in your group uses one of these helpers, ask them first.",
      "kid": "Place your cards and give a reason for each.",
      "ask": [
@@ -1049,14 +1101,14 @@
      "kid": "Talk about one card that moved.",
      "check": {
       "t": "mcq",
-      "q": "Why might an older person place reading glasses nearer fixing than a young person does?",
+      "q": "Why might an older person place reading glasses nearer restoring than a young person does?",
       "options": [
        "Older people dislike glasses",
        "Glasses are newer than phones",
        "Close-up sight fades with age, so glasses bring back what most people lose"
       ],
       "a": 2,
-      "why": "Reading glasses restore what most people lose with age."
+      "why": "Reading glasses bring back a working that most people lose with age."
      }
     }
    ]
@@ -1175,7 +1227,7 @@
      "items": [
       {
        "f": "Glasses in a 100 metres sprint.",
-       "b": "Allowed. Glasses and contact lenses are allowed in almost every sport."
+       "b": "Allowed. Seeing clearly is not counted as a boost."
       },
       {
        "f": "Injecting EPO before a cycle race.",
@@ -1280,7 +1332,7 @@
      "mins": 3,
      "context": "This is the end of the game.",
      "do": "Count the cards under each label. Pick one rule you would change, and say why.",
-     "say": "Rule-makers decide what each sport is meant to test.",
+     "say": "Rule-makers decide what each sport is meant to test. WADA asks three things: does it boost, does it risk health, and does it go against the spirit of sport?",
      "kid": "Name one rule you would change."
     }
    ]
@@ -1337,7 +1389,7 @@
     "Ask Paati what job she most wants help with, and design for that."
    ],
    "your_turn": "Choose one job: the jar, the tap or the tumbler. Make your helper. Time yourself doing the job with and without the helper, then improve it. If an elder would like to try it, ask them, and change it with their ideas.",
-   "context": "This is a design challenge about helping, not boosting. Occupational therapists design helpers like this every day with the people who use them, as the makers of the Jaipur Foot did. A good helper fits one person and one job.",
+   "context": "This is a design challenge about helpers. Occupational therapists design helpers like this every day with the people who use them, as the makers of the Jaipur Foot did. A good helper fits one person and one job, and the person who uses it is the expert.",
    "setup": [
     {
      "caption": "1. The problem: stiff, weak fingers cannot grip a jar lid or a thin tumbler.",
@@ -1393,7 +1445,7 @@
    "title": "Seven Days With One Tool",
    "days": 7,
    "mins": 70,
-   "context": "Arguments about upgrading people are easier to follow once you have tried one small upgrade yourself. In this project you pick one thing you would like to do better. You count it for two days with no help. Then you use one simple tool for five days and keep counting. At the end you say whether your tool was fixing something or boosting it, and what it cost you.",
+   "context": "Arguments about upgrading people are easier to follow once you have tried one small upgrade yourself. In this project you pick one thing you would like to do better. You count it for two days with no help. Then you use one simple tool for five days and keep counting. At the end you say whether your tool was restoring something or adding something new, and what it cost you.",
    "materials": [
     {
      "item": "a pocket notebook and a pen",
@@ -1446,7 +1498,7 @@
      "what": "Compare the two days without and the five with, and write what you found."
     }
    ],
-   "record": "A table with a row for each of the seven days. Write whether you used the tool, the number you counted, and one line about how it felt. On the last day, write the average for the two days without the tool and for the five days with it. Then say whether your tool was fixing or boosting.",
+   "record": "A table with a row for each of the seven days. Write whether you used the tool, the number you counted, and one line about how it felt. On the last day, write the average for the two days without the tool and for the five days with it. Then say whether your tool was restoring or adding.",
    "setup": [
     {
      "caption": "1. Day 1: pick one thing to count, and count two days before you change anything.",
@@ -1533,9 +1585,9 @@
      "id": "p1s7",
      "mins": 15,
      "context": "Day 7",
-     "do": "1. Add the two days with no tool and halve the total. 2. Add the five days with the tool and divide by five. 3. Draw a small graph of all seven days, with a gap where the tool started. 4. Write three lines: what the tool changed, what it cost, and whether you would call it fixing or boosting.",
-     "say": "Work out both averages. Then say whether this tool was fixing something or boosting it, and why.",
-     "kid": "Work out your two averages. Draw the graph. Was your tool fixing or boosting? Why?",
+     "do": "1. Add the two days with no tool and halve the total. 2. Add the five days with the tool and divide by five. 3. Draw a small graph of all seven days, with a gap where the tool started. 4. Write three lines: what the tool changed, what it cost, and whether you would call it restoring or adding.",
+     "say": "Work out both averages. Then say whether this tool was restoring something or adding something new, and why.",
+     "kid": "Work out your two averages. Draw the graph. Was your tool restoring or adding? Why?",
      "ask": [
       {
        "q": "Somebody else might call your tool the opposite of what you called it. Can you both be right?",
@@ -1552,62 +1604,65 @@
  "worksheets": [
   {
    "id": "ws-core",
-   "title": "Fixing and boosting (core)",
+   "title": "Restoring and adding (core)",
    "tier": "core",
    "mins": 25,
    "items": [
     {
      "t": "mcq",
-     "p": "Which of these is closest to fixing?",
+     "p": "Which of these brings a working of the body back towards its usual range?",
      "opts": [
       "Binoculars",
       "A hearing aid",
-      "Night-vision goggles"
+      "Night-vision goggles",
+      "A bicycle"
      ],
      "a": 1,
-     "why": "A hearing aid brings hearing back towards usual.",
+     "why": "A hearing aid makes sounds louder for ears that pick up less. That is restoring.",
      "outcome": 0
     },
     {
      "t": "fill",
-     "p": "A change that lets a body do more than it usually could is an ____.",
+     "p": "Help that takes a working of the body beyond the usual range is called ____.",
      "a": [
-      "enhancement"
+      "enhancement",
+      "an enhancement"
      ],
-     "why": "Binoculars are an enhancement for the eyes.",
+     "why": "Binoculars take sight beyond any eye.",
      "outcome": 0
     },
     {
      "t": "truefalse",
-     "p": "Glasses were first made in Italy around 1290 CE.",
+     "p": "Glasses were first made in northern Italy near 1290 CE.",
      "a": true,
-     "why": "True. A sermon of 1306 said they were less than twenty years old.",
+     "why": "True. A preacher in 1306 CE said the craft was not yet twenty years old.",
      "outcome": 0
     },
     {
      "t": "mcq",
-     "p": "What does a pacemaker send to the heart?",
+     "p": "What does a pacemaker send to the heart when a beat is late?",
      "opts": [
       "Extra blood",
       "Sound waves",
-      "Tiny electric pulses"
+      "A drink of oxygen",
+      "A tiny electric pulse"
      ],
-     "a": 2,
-     "why": "The pulses start each beat when the heart's own signal fails.",
+     "a": 3,
+     "why": "The pulse makes the heart muscle squeeze.",
      "outcome": 1
     },
     {
      "t": "count",
-     "p": "Arne Larsson got his first pacemaker in 1958 and died in 2001. How many years did he live with pacemakers?",
-     "a": "43",
-     "why": "2001 minus 1958 is 43.",
+     "p": "Arne Larsson got his first pacemaker in 1958 and lived 43 more years. In what year did he die?",
+     "a": "2001",
+     "why": "1958 plus 43 is 2001.",
      "outcome": 1
     },
     {
      "t": "write",
-     "p": "In the Pea Race, which tool helped most, and why?",
+     "p": "In the Pea Race, name one job where the spoon beat the tweezers and one where it lost.",
      "lines": 2,
-     "a": "Often fingers or the spoon, because they suit small round peas.",
+     "a": "The spoon won when moving many peas at a time. It lost when picking up one pea at a time.",
      "why": "A tool helps only for the job it fits.",
      "outcome": 2
     },
@@ -1615,7 +1670,7 @@
      "t": "truefalse",
      "p": "A tool always makes a job faster.",
      "a": false,
-     "why": "False. Chopsticks can be slower than fingers for peas until you practise.",
+     "why": "False. Chopsticks are slow for a child who has never used them, and quick for a person who eats with them daily.",
      "outcome": 2
     },
     {
@@ -1624,7 +1679,7 @@
      "pairs": [
       [
        "Prosthesis",
-       "a made part that replaces a missing body part"
+       "a made part that takes the place of a missing body part"
       ],
       [
        "Implant",
@@ -1632,36 +1687,37 @@
       ],
       [
        "Doping",
-       "using a banned drug or method in sport"
+       "using a method or substance that sport's rules ban"
       ],
       [
-       "Altitude",
-       "height above the sea"
+       "Red blood cell",
+       "carries oxygen from the lungs to the body"
       ]
      ],
      "a": "pairs as given",
      "why": "These words come up throughout the lesson.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "write",
      "p": "What job did Otto's notebook do for him?",
      "lines": 2,
-     "a": "It held the facts his memory could not keep, such as addresses.",
+     "a": "It held the facts his memory could not keep, such as an address.",
      "why": "Clark and Chalmers said it did the job memory does for Inga.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "What do red blood cells carry?",
+     "p": "What do red blood cells carry from the lungs to the muscles?",
      "opts": [
       "Oxygen",
+      "Sound",
       "Food for the brain only",
-      "Sound"
+      "Light"
      ],
      "a": 0,
-     "why": "They carry oxygen from the lungs to the muscles and the rest of the body.",
-     "outcome": 4
+     "why": "More red blood cells mean more oxygen each minute, so a runner tires later.",
+     "outcome": 7
     },
     {
      "t": "sort",
@@ -1672,7 +1728,7 @@
      ],
      "items": [
       [
-       "training in the hills",
+       "training in the mountains",
        "Allowed"
       ],
       [
@@ -1680,22 +1736,22 @@
        "Banned"
       ],
       [
-       "coffee before a race",
+       "a tent with thin air",
        "Allowed"
       ],
       [
-       "a hidden bicycle motor",
+       "a road shoe with a sole thicker than 40 millimetres",
        "Banned"
       ]
      ],
      "a": "as given",
      "why": "These are real rules today.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "draw",
-     "p": "Draw a line from fixing to boosting and place glasses, binoculars and a vaccine on it.",
-     "a": "A line with glasses near fixing, binoculars near boosting and a vaccine somewhere in between.",
+     "p": "Draw a slope from restoring to adding. Place glasses, binoculars and a vaccine on it.",
+     "a": "A slope with glasses nearer restoring, binoculars nearer adding and a vaccine in between.",
      "why": "The vaccine is hard to place, which is the point.",
      "outcome": 0
     },
@@ -1707,81 +1763,89 @@
       "the wires",
       "the heart"
      ],
-     "art": "A small round device under the skin with two wires running to a heart.",
+     "art": "A small round device under the skin near the shoulder, with two wires running to a heart.",
      "a": [
       "the device: makes the tiny pulses",
-      "the wires: carry pulses to the heart",
-      "the heart: beats when each pulse arrives"
+      "the wire: carries the pulses to the heart",
+      "the heart: squeezes when each pulse arrives"
      ],
      "why": "Each part has one job.",
      "outcome": 1
     },
     {
+     "t": "mcq",
+     "p": "Why was the Jaipur Foot made to bend at the ankle and be worn without a shoe?",
+     "opts": [
+      "Shoes were banned",
+      "It was made for racing only",
+      "Many people squat, sit cross-legged and walk barefoot",
+      "It was cheaper to leave out the shoe"
+     ],
+     "a": 2,
+     "why": "Its makers designed it around how people really live.",
+     "outcome": 3
+    },
+    {
      "t": "perspective",
-     "p": "Should Revathi race in the same race as everyone else?",
+     "p": "Should Revathi, who runs on a blade, race in lane four with everyone else?",
      "views": [
       {
        "who": "Sowmya's aunt",
-       "says": "No. The blade might be a spring that helps her."
+       "says": "No. The blade is a spring and might help her."
       },
       {
        "who": "Revathi",
-       "says": "Yes. The blade has no ankle and nearly throws me off on the bend."
+       "says": "Yes. The blade has no ankle, and I lose two steps at the start."
       }
      ],
      "ask": "What would you decide, and why?",
-     "a": "Answers vary. A strong answer says what the race is meant to test.",
-     "why": "This is the same question sport rule-makers face.",
-     "outcome": 5
-    },
-    {
-     "t": "odd",
-     "p": "Odd one out, and why? Glasses, hearing aid, walking stick, hidden bicycle motor.",
-     "a": "The hidden bicycle motor. The others are open helpers for daily life, but the motor is hidden to cheat in a race.",
-     "why": "The motor is a hidden boost used to cheat.",
-     "outcome": 0
+     "a": "Answers vary. A strong answer says what the race is meant to test, and that Revathi speaks first about her own leg.",
+     "why": "This is the question sport rule-makers face.",
+     "outcome": 3
     }
    ]
   },
   {
    "id": "ws-stretch",
-   "title": "Fixing and boosting (stretch)",
+   "title": "Restoring and adding (stretch)",
    "tier": "stretch",
    "mins": 25,
    "items": [
     {
      "t": "mcq",
-     "p": "Who helped persuade the surgeon to fit Arne Larsson's pacemaker?",
+     "p": "Who pressed the surgeon and the engineer to try a pacemaker on Arne Larsson?",
      "opts": [
-      "His wife, Else-Marie",
       "His neighbour",
-      "A newspaper editor"
+      "A newspaper editor",
+      "His employer",
+      "His wife, Else-Marie"
      ],
-     "a": 0,
-     "why": "She read about the pacemaker and would not take no for an answer.",
+     "a": 3,
+     "why": "She read about pacemakers tested in dogs and would not take no for an answer.",
      "outcome": 1
     },
     {
      "t": "mcq",
-     "p": "Why does living in the mountains give a runner more red blood cells?",
+     "p": "Why does living high in the mountains give a runner more red blood cells?",
      "opts": [
+      "Thin air makes the kidneys release more EPO",
       "Mountain food is richer",
-      "Cold air makes blood red",
-      "Thin air makes the kidneys release more EPO"
+      "Cold air turns blood red",
+      "Mountain water has iron in it"
      ],
-     "a": 2,
-     "why": "Less oxygen in each breath makes the body make more red blood cells.",
-     "outcome": 4
+     "a": 0,
+     "why": "Less oxygen in each breath makes the body ask for more red blood cells.",
+     "outcome": 7
     },
     {
      "t": "fill",
      "p": "Eero Mantyranta won ____ Olympic gold medals in skiing in 1964.",
      "a": [
-      "3",
-      "three"
+      "2",
+      "two"
      ],
-     "why": "A gene change in his family made his bone marrow answer EPO strongly.",
-     "outcome": 4
+     "why": "He won the 15 and the 30 kilometre races.",
+     "outcome": 7
     },
     {
      "t": "fill",
@@ -1789,31 +1853,31 @@
      "a": [
       "8.24"
      ],
-     "why": "He was then left out of the European Championships.",
-     "outcome": 4
+     "why": "He was then left out of the European team.",
+     "outcome": 7
     },
     {
      "t": "truefalse",
-     "p": "In the Cologne-led study, jumpers with a blade approached the board more slowly but took off in a more effective way.",
+     "p": "The 2017 study with Markus Rehm found that jumpers with a blade run up more slowly and take off more efficiently.",
      "a": true,
-     "why": "True. The study found a slower run-up and a different take-off, and suggested separate categories.",
-     "outcome": 4
+     "why": "True. The two effects pull in opposite directions.",
+     "outcome": 7
     },
     {
      "t": "match",
      "p": "Match each person to their idea.",
      "pairs": [
       [
-       "Norman Daniels",
-       "treatment brings us back to normal working"
+       "Mike Oliver",
+       "named the social model of disability"
       ],
       [
        "John Harris",
-       "making a well person better can be good"
+       "a safe boost open to all could make life fairer"
       ],
       [
        "Michael Sandel",
-       "accept talents as gifts"
+       "treat talents as gifts, and stay humble"
       ],
       [
        "Andy Clark",
@@ -1821,55 +1885,60 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Each of them gave a different answer to the upgrade question.",
-     "outcome": 5
+     "why": "Each gave a different answer to a hard question.",
+     "outcome": 7
     },
     {
      "t": "write",
-     "p": "In Notebook Mind, why did the parent take the notebook away?",
+     "p": "In Notebook Mind, why did the parent take the notebook away before the test?",
      "lines": 2,
-     "a": "To find out whether believing the notes were safe made you remember fewer words.",
-     "why": "This is inspired by the 2011 Google effect tests.",
-     "outcome": 3
+     "a": "To find out whether expecting the notebook to keep the words makes you remember fewer of them.",
+     "why": "This is like the 2011 Google effect test.",
+     "outcome": 6
     },
     {
-     "t": "write",
-     "p": "Why are Paralympic classes used?",
-     "lines": 2,
-     "a": "So that athletes with similar impairments compete together, and skill and training decide the result.",
+     "t": "mcq",
+     "p": "What is a Paralympic class for?",
+     "opts": [
+      "Making every race the same length",
+      "Letting the fastest runner win easily",
+      "Grouping athletes with similar impairments, so skill and training decide",
+      "Keeping some athletes out"
+     ],
+     "a": 2,
      "why": "Class T64 is one example.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "count",
      "p": "Rehm jumped 8.24 metres in 2014 and 8.72 metres in 2023. How many centimetres further was the second jump?",
      "a": "48",
      "why": "8.72 minus 8.24 is 0.48 metres, which is 48 centimetres.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "sort",
-     "p": "Sort each as adding a new sense or fixing a lost one.",
+     "p": "Sort each helper by what it does.",
      "cats": [
-      "Adds a new sense",
-      "Fixes a lost one"
+      "Adds beyond the usual",
+      "Brings a working back towards usual"
      ],
      "items": [
       [
        "Harbisson's colour antenna",
-       "Adds a new sense"
+       "Adds beyond the usual"
       ],
       [
-       "a cochlear implant",
-       "Fixes a lost one"
+       "a hearing aid",
+       "Brings a working back towards usual"
       ],
       [
-       "glasses for blurred sight",
-       "Fixes a lost one"
+       "night-vision goggles",
+       "Adds beyond the usual"
       ],
       [
-       "an infrared camera that shows heat",
-       "Adds a new sense"
+       "a plaster cast",
+       "Brings a working back towards usual"
       ]
      ],
      "a": "as given",
@@ -1890,10 +1959,10 @@
     },
     {
      "t": "draw",
-     "p": "Draw what happens in the body when a runner trains in the mountains.",
-     "a": "Thin air, then a kidney sending EPO, then a bone making more red blood cells, then stronger running.",
+     "p": "Draw what happens in the body of a runner who trains in the mountains.",
+     "a": "Thin air, then the kidneys send EPO, then the bone marrow makes more red blood cells, then stronger running.",
      "why": "This is the body's own boost.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "perspective",
@@ -1911,60 +1980,66 @@
      "ask": "Which view do you agree with more, and why?",
      "a": "Answers vary. A strong answer compares the notebook with memory.",
      "why": "Philosophers still argue about this.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "label",
      "p": "Label the parts of a running blade.",
      "labels": [
-      "the socket",
-      "the curved blade",
-      "the sole"
+      "the curved strip",
+      "where an ankle would be",
+      "the wearer's own leg"
      ],
-     "art": "A curved carbon blade joined to a socket that fits a leg below the knee, with a rubber pad at the bottom.",
+     "art": "A person with a running blade fixed below the right knee, mid-stride.",
      "a": [
-      "the socket: fits the leg",
-      "the curved blade: bends and springs back",
-      "the sole: grips the track"
+      "the curved strip: bends on landing and springs back",
+      "where an ankle would be: a blade has no ankle",
+      "the wearer's own leg: joined to the blade"
      ],
-     "why": "A blade has no ankle, so it works differently from a foot.",
-     "outcome": 4
+     "why": "A blade has no ankle or foot muscles, so it works differently from a foot.",
+     "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "Why did a bioethics committee refuse Harbisson's operation?",
+     "p": "In 2012 a woman paralysed for nearly 15 years used a brain implant to guide a robot arm. What did she do?",
      "opts": [
-      "It was too cheap",
-      "It does not repair a lost sense, and it carries risks",
-      "He was too young"
+      "Walked across a room",
+      "Lifted a bottle and drank her coffee",
+      "Spoke her first words",
+      "Wrote a letter by hand"
      ],
      "a": 1,
-     "why": "He found a doctor to operate without giving a name. Operations like this are risky, which is why committees and rules matter.",
+     "why": "The implant read the signals of her brain cells and a computer turned them into movement.",
      "outcome": 5
     }
    ]
   },
   {
    "id": "ws-challenge",
-   "title": "Fixing and boosting (challenge)",
+   "title": "Restoring and adding (challenge)",
    "tier": "challenge",
    "mins": 30,
    "items": [
     {
      "t": "write",
-     "p": "Injected EPO is banned, but thin-air tents are allowed. Both raise red blood cells. Explain why someone might think this is fair.",
+     "p": "Injected EPO is banned, but thin-air tents are allowed. Both raise red blood cells. Why does sport treat them differently?",
      "lines": 2,
-     "a": "The tents use the body's own response and are not banned, while injections add a drug and carry health risks.",
-     "why": "A strong answer names safety or the spirit of sport.",
-     "outcome": 4
+     "a": "Injected EPO boosts performance and endangers health. The tent was judged safe enough, and any two of the three tests are enough for a ban.",
+     "why": "A strong answer names health or the spirit of sport.",
+     "outcome": 7
     },
     {
-     "t": "write",
-     "p": "Name one reason a family might choose a cochlear implant for a deaf child, and one reason not to.",
-     "lines": 3,
-     "a": "For: early sound can help with spoken language and school. Against: the family may use sign language and see Deaf life as a way of life, or may worry about surgery. Both are real choices.",
-     "why": "Families, doctors and Deaf people weigh this in different ways.",
-     "outcome": 5
+     "t": "mcq",
+     "p": "Many deaf people live well without a cochlear implant. Why?",
+     "opts": [
+      "Implants are banned",
+      "Deaf people cannot learn sign language",
+      "Implants never carry sound",
+      "They use a sign language and belong to a Deaf community with its own culture"
+     ],
+     "a": 3,
+     "why": "Deaf life is a language and a culture, not something broken.",
+     "outcome": 3
     },
     {
      "t": "perspective",
@@ -1982,34 +2057,39 @@
      "ask": "Which view do you agree with more?",
      "a": "Answers vary. A strong answer says what sport is for.",
      "why": "This is an open debate.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "mcq",
-     "p": "What does Sheetal Devi's story show about helping a body do a job?",
+     "p": "What does Sheetal Devi's story show about doing a job with a body?",
      "opts": [
       "Only machines can help",
       "Practice does not matter",
-      "A new way of working, found with practice and coaches"
+      "A way of working can be found with coaches and practice",
+      "Artificial arms always work"
      ],
      "a": 2,
-     "why": "Prosthetic arms did not work for her, and she and her coaches found another way.",
+     "why": "Artificial arms did not work for her, so she and her coaches found another way.",
      "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "Every result in the 2011 Google effect paper has been confirmed by large repeat tests.",
      "a": false,
-     "why": "False. In 2018 a large project could not repeat a different test from the same paper, and the memory finding needs more testing.",
-     "outcome": 3
+     "why": "False. In 2018 a large project did not get the same result for another test from the paper.",
+     "outcome": 6
     },
     {
-     "t": "fill",
-     "p": "Arne Larsson had ____ pacemakers in all.",
-     "a": [
-      "26"
+     "t": "mcq",
+     "p": "How many pacemakers did Arne Larsson have in all?",
+     "opts": [
+      "43",
+      "26",
+      "2",
+      "70"
      ],
-     "why": "Each new one was better than the last.",
+     "a": 1,
+     "why": "He had 26 over 43 years.",
      "outcome": 1
     },
     {
@@ -2039,15 +2119,15 @@
      ],
      "a": "as given",
      "why": "Rules weigh both safety and fairness.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "order",
      "p": "Put Arne Larsson's story in order.",
      "a": [
-      "His heart beats too slowly",
-      "Else-Marie reads about the pacemaker",
-      "Senning fits the first device",
+      "His heartbeat keeps stopping",
+      "Else-Marie presses the doctors to try a pacemaker",
+      "The first pacemaker is fitted in 1958",
       "He lives 43 more years"
      ],
      "why": "His wife's push made the first operation happen.",
@@ -2055,16 +2135,16 @@
     },
     {
      "t": "count",
-     "p": "The first pacemaker paced the heart at 70 beats a minute. How many beats is that in 10 minutes?",
+     "p": "A resting heart beats about 70 times a minute. How many beats is that in 10 minutes?",
      "a": "700",
      "why": "70 times 10 is 700.",
      "outcome": 1
     },
     {
      "t": "draw",
-     "p": "Design and draw a helper, such as a tool, a ramp or a learning aid. Mark whether it fixes or boosts.",
-     "a": "Any clear drawing with a label for fixing or boosting and a reason.",
-     "why": "Thinking about a design helps you see why people choose differently.",
+     "p": "Design and draw a helper, such as a tool, a ramp or a learning aid. Say whether it restores or adds.",
+     "a": "Any clear drawing with a label for restoring or adding and a reason.",
+     "why": "Thinking about a design shows why people place the line differently.",
      "outcome": 0
     },
     {
@@ -2080,22 +2160,22 @@
       "Inga's memory: inside her head"
      ],
      "why": "Clark and Chalmers say both do the same job.",
-     "outcome": 3
+     "outcome": 6
     },
     {
      "t": "match",
-     "p": "Match each test to what it showed.",
+     "p": "Match each activity to what it showed.",
      "pairs": [
       [
        "Pea Race",
-       "a tool helps one job and not another"
+       "one tool can be quick at one job and slow at another"
       ],
       [
        "Notebook Mind",
        "notes may change what we remember"
       ],
       [
-       "Fix or Boost line",
+       "Restore or Add line",
        "people draw the line in different places"
       ],
       [
@@ -2104,12 +2184,12 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Each activity tests one idea about upgrading.",
+     "why": "Each activity tests one idea.",
      "outcome": 2
     },
     {
      "t": "write",
-     "p": "If a safe memory pill cost a lot, who should get it first? Give a reason.",
+     "p": "A safe gene treatment costs many crores of rupees. Who should get it first? Give a reason.",
      "lines": 2,
      "a": "Answers vary. A strong answer weighs need, fairness and what happens to people who cannot pay.",
      "why": "Cost is a big part of the real debate.",
@@ -2119,19 +2199,20 @@
      "t": "mcq",
      "p": "Which is the best summary of Michael Sandel's view?",
      "opts": [
-      "All upgrades should be allowed",
-      "Accepting talents as gifts keeps us humble and caring",
-      "Sport should have no rules"
+      "Treating talents as gifts keeps us humble and caring",
+      "All boosts should be allowed",
+      "Sport should have no rules",
+      "Gifts are never fair"
      ],
-     "a": 1,
+     "a": 0,
      "why": "He worries that designing ourselves crowds out gratitude.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "odd",
-     "p": "Odd one out, and why? A pacemaker, a cochlear implant, a colour antenna, a hearing aid.",
-     "a": "The colour antenna, because it adds a new sense instead of fixing one that was lost.",
-     "why": "The others bring back a body's usual working.",
+     "p": "Odd one out, and why? A pacemaker, a hearing aid, a plaster cast, a colour antenna.",
+     "a": "The colour antenna, because it adds a sense no human eye has. The others bring a working back towards usual.",
+     "why": "Harbisson's antenna reads infrared and ultraviolet.",
      "outcome": 0
     }
    ]
@@ -2140,171 +2221,171 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "Which is the clearest example of boosting, not fixing?",
+   "p": "Glasses were a wonder in 1300 CE and are ordinary now. What does this show about the line between restoring and adding?",
    "opts": [
-    "A plaster cast",
-    "Night-vision goggles",
-    "Reading glasses at fifty"
-   ],
-   "a": 1,
-   "why": "No human eye can see in the dark like that.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "Why is the line between fixing and boosting hard to draw?",
-   "opts": [
-    "Many helpers, like vaccines, fit both",
-    "Nobody uses helpers",
-    "Fixing is always banned"
-   ],
-   "a": 0,
-   "why": "A vaccine prepares a healthy body, so it sits in between.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "What does a pacemaker do?",
-   "opts": [
-    "Pumps blood by itself",
-    "Cleans the blood",
-    "Sends tiny pulses so the heart beats steadily"
+    "The line is fixed by the lenses",
+    "Glasses have changed their shape",
+    "The line moves with time, because people decide it together",
+    "The line never matters"
    ],
    "a": 2,
-   "why": "It takes over the timing when the heart's own signal fails.",
+   "why": "Where 'restoring' stops is a choice people make together, and it shifts.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A pacemaker senses each heartbeat. When does it send its own pulse?",
+   "opts": [
+    "When a beat is late",
+    "At every beat, whatever the heart does",
+    "Only when the person sleeps",
+    "Only when the heart is too fast"
+   ],
+   "a": 0,
+   "why": "It sends a pulse when the heart's own signal fails.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "What did Arne Larsson's life show?",
+   "p": "Many doctors once said a machine could not stay inside a living body. What did Arne Larsson's 43 years with pacemakers show?",
    "opts": [
-    "Pacemakers last only a day",
-    "A machine can work inside the body for a lifetime",
-    "Surgery always fails"
+    "Pacemakers work only for a day",
+    "The body always attacks them",
+    "Only dogs can have them",
+    "A machine can share an organ's work for a lifetime"
    ],
-   "a": 1,
+   "a": 3,
    "why": "He lived 43 years with 26 pacemakers.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "In the Pea Race, why can chopsticks be slow at first?",
+   "p": "A spoon is quick for moving rice and useless for one mustard seed. What does this show about tools?",
    "opts": [
-    "They are too heavy",
-    "Chopsticks cannot touch peas",
-    "They suit some jobs and need practice"
+    "A tool is good at every job",
+    "Whether a tool helps depends on the job, the body and the practice",
+    "A tool is bad for every job",
+    "Only a new tool is worth using"
    ],
-   "a": 2,
-   "why": "Practice can make a slow tool fast.",
+   "a": 1,
+   "why": "A tool has no fixed worth by itself.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "What did Sheetal Devi do when prosthetic arms did not work for her?",
+   "p": "Before the Jaipur Foot, artificial legs in India were copies of European ones. What did the makers of the Jaipur Foot do differently?",
    "opts": [
-    "Learned to shoot a bow with her feet",
-    "Gave up archery",
-    "Used a motor"
-   ],
-   "a": 0,
-   "why": "She became world para archery champion in 2025.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "What did Clark and Chalmers say about Otto's notebook?",
-   "opts": [
-    "It is just paper",
-    "It is a kind of computer",
-    "It can count as part of his mind"
+    "They copied a limb from abroad again",
+    "They made it only for racing",
+    "They watched and listened to the people who wore the limbs",
+    "They asked doctors alone"
    ],
    "a": 2,
-   "why": "It did the same job as memory does for Inga.",
+   "why": "They shaped it around squatting, sitting cross-legged and walking barefoot.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "What happened when a different test from the 2011 Google effect paper was repeated at large scale in 2018?",
+   "p": "A wheelchair user in your town knows which kerbs, bus steps and lifts work. What is this knowledge called?",
    "opts": [
-    "It was proved beyond doubt",
-    "The result did not appear again",
-    "Nobody tried"
+    "Lived expertise",
+    "Borrowed expertise",
+    "A guess",
+    "A slogan"
    ],
-   "a": 1,
-   "why": "So the paper's wider ideas need more testing.",
+   "a": 0,
+   "why": "It comes from living in a body every day, and no outside measurement replaces it.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "What does EPO signal the bone marrow to do?",
+   "p": "A girl who uses a wheelchair cannot enter a school with three steps. A ramp is built and she goes in. What does the social model say changed?",
    "opts": [
-    "Make more red blood cells",
-    "Stop making blood",
-    "Make bones longer"
-   ],
-   "a": 0,
-   "why": "More red blood cells carry more oxygen.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "Why was Markus Rehm left out of the 2014 European Championships?",
-   "opts": [
-    "He jumped too short",
-    "His federation said the blade gave him an advantage",
-    "He was injured"
+    "Her body, which got stronger",
+    "The world around her, not her body",
+    "Her wish to go in",
+    "Nothing at all"
    ],
    "a": 1,
-   "why": "Later research found a slower run-up but a different, more effective take-off.",
+   "why": "Disability, in this view, is what happens when the world is built for only one kind of body.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "What does Michael Sandel worry about?",
+   "p": "A brain implant lets a paralysed person move a cursor. What does it read?",
    "opts": [
-    "Glasses are dangerous",
-    "Sport is too fair",
-    "Designing ourselves may crowd out gratitude"
+    "The person's thoughts as words",
+    "The beating of the heart",
+    "Light from the screen",
+    "Tiny electric signals of brain cells that plan a movement"
    ],
-   "a": 2,
-   "why": "He argues for accepting talents as gifts.",
+   "a": 3,
+   "why": "The cells are still busy, but their signals no longer reach the hand.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Why do Deaf organisations ask that every deaf child can learn a sign language, with or without an implant?",
+   "p": "A gene treatment edits the blood-making cells of one person with sickle cell disease. How does it differ from changing an embryo?",
    "opts": [
-    "Sign language is a first language, and Deaf life is a culture",
-    "Implants are never allowed",
-    "Sign language is only for hearing people"
+    "The change stays in that one person, and an embryo change would pass to later generations",
+    "The change passes to all children",
+    "There is no difference",
+    "Embryo changes are cheaper and so allowed"
    ],
    "a": 0,
-   "why": "Not everyone who is different wants to be changed, and a language from birth matters.",
+   "why": "Most countries, India among them, do not allow embryo changes.",
    "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "Why was the Jaipur Foot designed to bend and be worn without a shoe?",
+   "p": "According to Clark and Chalmers, when can a notebook count as part of a person's mind?",
    "opts": [
-    "Shoes were banned",
-    "It was made for racing only",
-    "Many people squat, sit cross-legged and walk barefoot"
+    "When it is made of paper",
+    "When it is brand new",
+    "When the person always has it, trusts it and uses it without fuss",
+    "When someone else keeps it"
    ],
    "a": 2,
-   "why": "Its makers designed it around how people really live.",
-   "outcome": 5
+   "why": "Otto's notebook did the job that memory does for Inga.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Three athletes raise their red blood cells: one by mountain training, one in a thin-air tent, one by injecting EPO. Only the third is banned. Why?",
+   "opts": [
+    "Mountains are illegal",
+    "The tent is more dangerous",
+    "EPO makes no difference to blood",
+    "Injected EPO both boosts performance and endangers health"
+   ],
+   "a": 3,
+   "why": "WADA bans a method when any two of its three tests are met.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Eero Mantyranta won two gold medals in 1964 and took nothing banned. What did scientists find in 1993?",
+   "opts": [
+    "He had injected EPO",
+    "Many in his family carry a gene variant that makes extra red blood cells",
+    "He trained on a mountain",
+    "He had a tiny hidden motor"
+   ],
+   "a": 1,
+   "why": "He was born with what another skier could only get from a syringe.",
+   "outcome": 7
   }
  ],
  "applications": [
-  "Doctors fit pacemakers, cochlear implants and new hip joints every day to give people back what illness or age took.",
+  "Doctors fit pacemakers, new hip joints and, for people who choose them, cochlear implants every day.",
   "Sports bodies write rules on blades, suits, shoes and drugs, and test athletes to keep contests fair.",
-  "Occupational therapists design grips, ramps and tools so people with weak or missing limbs can live on their own.",
+  "Occupational therapists design grips, ramps and tools with the people who will use them, so they can live on their own terms.",
   "Schools and families decide how much to let children lean on phones and calculators while they learn."
  ],
  "spotted": [
   {
-   "text": "Count the people wearing glasses on a bus or in a shop. Glasses are the most common upgrade you will see.",
-   "art": "A crowded city bus with several passengers in glasses."
+   "text": "Look around your home and street for helpers that open a place to more people: ramps, handrails, lifts, low bus floors, signs with large print. Notice which make the place easier for many people, not only a few.",
+   "art": "A street with a ramp beside steps, a handrail and a low-floor bus."
   },
   {
    "text": "Watch the Paralympics or a para sports event. Notice the class codes next to each athlete's name.",
@@ -2344,7 +2425,8 @@
  "ask_kids": [
   "What helps you every day that you hardly notice?",
   "If you could add one new sense, what would it be?",
-  "Should a race test the body you were born with, or how hard you trained?"
+  "Should a race test the body you were born with, or how hard you trained?",
+  "Who should decide whether a person gets a helper, and who should be asked first?"
  ],
  "jokes": [
   {
@@ -2391,12 +2473,12 @@
    "why_maths": "An average evens out lucky and unlucky tries, so you can compare tools fairly."
   },
   {
-   "problem": "Reports say the skier Eero Mantyranta had about half as many red blood cells again as usual. Suppose a small blood sample from a usual person holds 200 red blood cells under a microscope. How many would a sample like his hold?",
+   "problem": "Imagine a skier whose blood holds half as many red blood cells again as usual. A usual small sample holds 200 red blood cells under a microscope. How many would a sample of his blood hold?",
    "answer": "About 300 cells",
    "explain": "Half of 200 is 100. 200 plus 100 is 300.",
    "math_unit": "math.fractions.percentages.L5",
    "how": "g1",
-   "context": "In the game, you met the rules about EPO and red blood cells.",
+   "context": "In Allowed or Banned, you met the rules about EPO and red blood cells.",
    "why_maths": "Percentages show how big a natural gift or a boost really is."
   },
   {
@@ -2409,12 +2491,12 @@
    "why_maths": "Comparing distances in the right units shows how much an athlete improved."
   },
   {
-   "problem": "Arne Larsson's first pacemaker went in on 8 October 1958. He lived until 28 December 2001. About how many years is that, and about how many pacemakers per 10 years did he have if he had 26?",
-   "answer": "About 43 years, and about 6 pacemakers every 10 years",
-   "explain": "2001 minus 1958 is 43. 26 divided by 43 is about 0.6 a year, which is about 6 every 10 years.",
+   "problem": "Arne Larsson's first pacemaker went in during 1958, and he lived 43 more years with pacemakers. If he had 26 pacemakers in all, about how many did he have per 10 years?",
+   "answer": "About 6 pacemakers every 10 years",
+   "explain": "26 divided by 43 is about 0.6 a year, which is about 6 every 10 years.",
    "math_unit": "math.time.duration.L5",
    "how": "a1",
-   "context": "In Fix or Boost, you placed a pacemaker card on the line.",
+   "context": "In Restore or Add you placed a pacemaker card on the line.",
    "why_maths": "Working out lengths of time shows how long a machine shared the work of his heart."
   }
  ],

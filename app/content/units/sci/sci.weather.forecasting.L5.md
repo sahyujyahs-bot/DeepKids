@@ -1,18 +1,19 @@
 # Forecasting the weather: satellites, balloons, computer models and why forecasts go wrong
 `sci.weather.forecasting.L5`
 
-**Summary.** A weather office says it will rain on Thursday, and Thursday is dry. Who made the mistake? In this lesson you follow a forecast from its readings to a computer that works out the sky box by box. Then you see why even a perfect machine would be wrong after about two weeks. You also see how forecasters turn that into a measure of how sure they are.
+**Summary.** A weather office says rain is likely on Thursday, and Thursday stays dry. Did someone make a mistake? In this lesson you follow a forecast from four numbers about the air to a computer that works out the sky box by box. You find out why even a perfect computer could not see the day-to-day weather beyond about two weeks. Then you learn how forecasters turn that limit into a number that says how sure they are.
 
-**Intro.** *Roll a marble down a tray with a few round obstacles. Now roll it again from a place only a finger-width away. Does it end up in the same spot?* Probably not, and nothing was added to the second roll. Each obstacle makes a tiny difference a little bigger. The air works in a similar way. Tomorrow's weather is worked out from today's readings, and a tiny gap in those readings can grow into a big gap in the forecast. Today you will find out where the readings come from and how a computer turns them into a forecast. You will also see why forecasters now say 'how sure' as well as 'what'.
+**Intro.** *Roll a marble down a tilted tray with a few round blocks in the way. Now roll it again from a spot only a finger-width away. Does it end up in the same place?* Often it does not, and nothing was added to the second roll. Each block made the small gap between the two paths a little bigger. The air behaves in a similar way. Tomorrow's weather is worked out from today's readings of the air, and no reading is ever perfectly exact. A tiny error in the readings can grow into a big error in the forecast. Today you will find out which readings a forecast needs and where they come from. You will see how a computer turns them into a forecast. You will also see why a careful forecaster says how sure she is, as well as what she expects.
 
 ## Learning outcomes
-0. You will find out which four numbers describe the air at any place, and why forecasters take them at one moment.
-1. You will be able to name the main ways the air is measured: stations, weather balloons, satellites and radar.
-2. You will be able to explain how a weather model, a computer program, cuts the sky into boxes and works out the next days.
-3. You will be able to say why even a perfect model goes wrong after about two weeks. Tiny differences at the start grow, and this is called chaos.
-4. You will find out what an ensemble is. It is a set of many forecasts started a little differently, and it shows how sure to be.
-5. You will be able to say how a chance forecast, such as 70 out of 100, is judged. We count over many days, not one day.
-6. You will find out why the weather of a whole season can be forecast better than the weather of one day.
+0. You will be able to name the four numbers that describe the air at a place, and say what humidity and air pressure are.
+1. You will be able to say how stations, weather balloons, satellites and radar measure the air, and where the gaps are.
+2. You will be able to explain how a weather model cuts the sky into boxes and works out the next days.
+3. You will be able to explain why even a perfect model goes wrong after about two weeks, and why chaos is not the same as chance.
+4. You will find out what an ensemble is, and how the spread of its runs becomes a chance such as 70 out of 100.
+5. You will be able to judge a chance forecast fairly, by counting over many days.
+6. You will find out why a whole season can be forecast months ahead when a single day cannot.
+7. You will be able to say what the green, yellow, orange and red warnings mean, and compare instrument forecasts with the reading of signs.
 
 ## Terms
 - **Forecast**: A statement of what the weather will probably be, worked out from readings taken now. *e.g.* A phone app says rain is likely at four in the afternoon.
@@ -45,227 +46,270 @@
 - **Tropics**: The warm belt of the Earth on both sides of the Equator. *e.g.* Storms in the tropics grow from small patches of heat and moisture.
 
 ## Explanations
-### Four numbers describe the air at any place · *defined*
-**Definition:** The four numbers of weather are temperature, wind, humidity and air pressure.
+### Four numbers describe the air at one place: temperature, wind, humidity and pressure · *defined*
+**Definition:** Weather is what the air is doing at a place at one time. Four measurements describe it: temperature, wind, humidity and air pressure.
 
-Temperature is how hot or cold the air is. Wind is how fast the air moves, and in which direction. Humidity is how much water vapour is in the air. Water vapour is water as an invisible gas. Air pressure is how hard the air above you pushes down on the ground. Air is light, but a very tall column of it has weight. These four numbers together tell a forecaster what the air at one place is doing. Change in them, such as falling pressure or rising humidity, is often the first sign of rain.
-- e.g. On a sticky afternoon in Chennai the humidity is high, and the air feels wet on your skin.
-- e.g. A phone app usually shows temperature and wind, and sometimes humidity.
-- e.g. When a storm is coming, the air pressure often falls for a day or two before the rain.
-### A forecast starts with a snapshot of the air at one moment · *defined*
-**Definition:** A weather snapshot is a set of readings of temperature, pressure, humidity and wind, taken at many places at the same moment.
+Step outside and you can already tell two things about the air. You can tell how hot it is, and how hard it is blowing. Temperature is how hot or cold the air is, measured in degrees Celsius with a thermometer. Wind is moving air. A forecaster notes its speed and the direction it comes from, so a sea breeze in Chennai is an easterly wind. Two more things are harder to sense. Humidity is the amount of water hidden in the air. Air pressure is how hard the air presses on everything. These four numbers are where every forecast begins. The next two cards explain humidity and pressure, because they are the two that most often warn of rain.
+- e.g. A weather line for Madurai might read: 34 degrees Celsius, wind from the south-west at 12 kilometres an hour, humidity 60 out of 100, pressure 1,008.
+- e.g. A thermometer for the air is kept in the shade, about a grown-up's shoulder height above the ground. In sunlight the thermometer itself heats up and reads too high.
+- e.g. A wind vane points to where the wind comes from. Spinning cups on a pole, called an anemometer, turn faster as the wind gets stronger.
+### Humidity is the amount of invisible water in the air · *defined*
+**Definition:** Water vapour is water as a gas, which you cannot see. Humidity is how much water vapour the air holds. Relative humidity compares that amount with the most the air could hold at its temperature.
 
-Now you know the four numbers for one place. But one set of four numbers at your home is not enough. The air that will rain on you tomorrow is somewhere else today. So forecasters collect the four numbers from thousands of places, all at the same moment. The world agrees on fixed times for this, such as midnight and noon by the clock of Greenwich. Greenwich is a place in London that the world uses as its zero line for time. A map made from readings taken at one moment is like one photograph of the whole sky.
-- e.g. India's weather office takes readings at fixed times each day, so a reading from Chennai and one from Delhi describe the same moment.
-- e.g. Photographs of a cricket match taken a minute apart would show different fielders. Readings taken at different times would give a wrong picture of the air in the same way.
-### Stations, ships and buoys measure the air and sea near the ground, and there are big gaps · *defined*
-**Definition:** A weather station is a place with instruments that read the air near the ground. Ships and floating buoys do the same at sea.
+Wet clothes on a line dry, and the water does not vanish. The water has gone into the air as water vapour, a gas you cannot see. Air always has some of this vapour, sometimes a little and sometimes a lot. Air can hold only so much. Hot air can hold more than cold air. Forecasters give humidity as a share out of 100. At 50 the air holds half of what it could. At 100 the air is full, and any more vapour turns into tiny drops. That is how fog, dew and cloud form. So high humidity means the air is close to making cloud. Rising humidity before the monsoon is one of the plainest signs that rain is near.
+- e.g. In Kochi in July the humidity is often above 80 out of 100. Sweat dries slowly, so the day feels sticky.
+- e.g. In Jaisalmer in May the humidity can be below 20 out of 100. Clothes dry in under an hour.
+- e.g. A cold steel tumbler of buttermilk gets wet on the outside. The air touching the tumbler cools, can hold less vapour, and leaves the extra as drops.
+### Air pressure is the push of all the air above you · *defined*
+**Definition:** Air has weight. Air pressure is how hard the air presses on a surface, because of the weight of all the air above. It is measured with a barometer, in units called hectopascals.
 
-Weather stations stand in towns, airports, farms and on hilltops. Automatic ones send a reading every few minutes without anyone there. Ships and buoys report from the sea. But the Earth is large. Seven-tenths of its surface is ocean, and ships follow a few busy routes. Mountains, deserts, forests and the poles have few stations. In these gaps, nobody has a reading. The air in a gap is a blank on the map, and the computer must guess it from the readings around. A gap of a few hundred kilometres over the Bay of Bengal can hide the start of a storm.
-- e.g. India has a network of automatic weather stations. A cyclone forming far out in the Bay of Bengal may be far from all of them.
-- e.g. Ocean buoys anchored in the Indian Ocean are looked after by Indian institutes such as the National Institute of Ocean Technology in Chennai.
-- e.g. Ships passing through send readings even when they are not weather ships.
+Air feels like nothing, yet air has weight. Above you is a column of air many kilometres tall. At sea level that column presses on every square centimetre with about the weight of a one-kilogram bag of rice. You are not crushed, because the air inside your body pushes back equally. A barometer measures this push. At sea level it reads about 1,013 hectopascals, and the reading changes a little from day to day. Where air is rising, the pressure at the ground falls. Rising air cools and makes cloud. So a falling barometer often means cloud and rain are coming. A steady or rising barometer usually means clear weather.
+- e.g. Go up a hill by bus to Ooty or Munnar and your ears may pop. There is less air above you, so the pressure is lower.
+- e.g. In the centre of a strong cyclone in the Bay of Bengal the pressure can fall below 950 hectopascals.
+- e.g. The Italian scientist Evangelista Torricelli made the first barometer in 1643 CE, from a glass tube of mercury.
+### People forecast from signs long before instruments, and many still do · *debated*
+**Definition:** Traditional forecasting reads signs in the sky, the wind, the sea and other living beings. Instrument forecasting reads numbers. Both look for change in the air.
+
+A falling barometer is a sign. People have read signs of the same kind for thousands of years, without instruments. Fishing families on the coasts of Tamil Nadu and Kerala read the sea before they launch a boat. They look at its colour, at the long slow waves called swell, and at the direction of the wind. Farmers in many states watch the western sky, a ring round the Moon, and the days when ants carry their eggs uphill. Some signs have a clear cause. A ring round the Moon is light bent by thin, high ice cloud, which often arrives a day before rain. Other signs have never been tested by counting. A sign is worth as much as its score over many days.
+- e.g. Ask an older neighbour for one weather saying, if you know someone who has one. Write it down and test it for a month.
+- e.g. North Indian farmers have passed on rhyming weather sayings for centuries. Many are linked with the names Ghagh and Bhaddari.
+- e.g. Many panchangams, the yearly almanacs, print a rain forecast for the year. Weather offices do not use them, because scores kept over many years do not beat chance.
+- **Fishing communities of the Coromandel and Malabar coasts:** Signs in the sea and wind, learned over generations at one place, warn of a rough day a few hours ahead. Scientists who have worked with these communities report that many of the signs are sound.
+- **Weather scientists:** Signs work for a few hours to a day at one place. They cannot see a cyclone that is still 1,000 kilometres out at sea.
+- **Researchers who compare the two:** The fair test is the same for both: write the forecast down first, then keep score over many days.
+### A forecast starts with a snapshot: the four numbers from many places at one moment · *defined*
+**Definition:** A weather snapshot is a set of readings of temperature, wind, humidity and pressure taken at many places at the same moment.
+
+Signs and instruments at your own home tell you about the air above your home. But the air that will rain on you tomorrow is somewhere else today. Monsoon air over Kerala this morning may be over Karnataka by tomorrow. So forecasters collect the four numbers from thousands of places. All the readings are taken at the same agreed moments. These are set by the clock of Greenwich in London, which the world uses to set its time. Two of them are midnight and noon there. Midnight there is 5.30 in the morning in India. Put on a map, readings from one moment make a single picture of the whole sky. Readings from different times would be like joining photographs of a cricket match taken minutes apart.
+- e.g. A reading from Chennai and a reading from Delhi at 5.30 in the morning describe the same moment, so they can go on one map.
+- e.g. India's weather office, the India Meteorological Department, was set up in 1875 CE. One reason was a cyclone that struck Kolkata in 1864 CE with almost no warning.
+### Stations, ships and buoys measure near the ground, and they leave big gaps · *defined*
+**Definition:** A weather station is a set of instruments that reads the air near the ground. Ships and anchored floats called buoys do the same at sea.
+
+Most readings of the snapshot come from weather stations. They stand at airports, farms, schools and hilltops. Many are automatic and send a reading every few minutes with nobody there. At sea, ships and floating buoys report. Still the Earth is large. About seven-tenths of its surface is ocean, and ships keep to a few busy routes. Mountains, deserts, forests and the poles have few stations. Where nobody measures, the map has a blank. A blank a few hundred kilometres wide over the Bay of Bengal can hide the start of a storm. Stations are also useful only if every instrument reads true, in every place, in the same way.
+- e.g. Anna Mani, a physicist from Kerala, joined India's weather office in 1948 CE. She led the team that designed and tested about a hundred kinds of weather instrument, so that India could make its own.
+- e.g. Buoys anchored in the Bay of Bengal and the Arabian Sea are looked after by the National Institute of Ocean Technology in Chennai.
+- e.g. Merchant ships send weather readings as they sail, though they are not weather ships.
 ### Weather balloons measure the air high above the ground · *defined*
-**Definition:** A radiosonde is a small box of instruments that a weather balloon lifts up through the sky. It measures temperature, humidity and pressure on the way and sends them to the ground by radio.
+**Definition:** A radiosonde is a small box of instruments carried up by a weather balloon. It measures temperature, humidity and pressure as it climbs and sends them down by radio.
 
-Weather happens high in the air, not only at your feet. A weather balloon is filled with a light gas and carries the box up at about 5 metres each second. As the balloon rises, the air gets thinner, and the balloon swells until it bursts, often at about 30 kilometres up. A small parachute brings the box down. The box also notes where it is, so the forecasters can tell how fast the wind carried it. Balloons go up from hundreds of places in the world, usually twice a day. Each one gives a straight line of readings from the ground to the edge of space.
-- e.g. At 5 metres each second, a balloon takes about 100 minutes to climb 30 kilometres.
-- e.g. Boxes that land in fields are sometimes found by farmers. The box is small, light and cheap to replace.
-- e.g. Before balloons, people sent up kites carrying instruments. In 1902 CE, Léon Teisserenc de Bort in France and Richard Assmann in Germany used balloons with instruments. They found that over Europe the air stops getting colder above about 11 kilometres. Near the Equator, over India, that height is higher, at about 16 kilometres.
-### Satellites look at the whole sky at once, from two kinds of orbit · *defined*
-**Definition:** A weather satellite is a spacecraft that photographs clouds and measures heat from space. A geostationary satellite stays above one spot of the Equator. A polar satellite goes over the poles.
+Stations read the air at the ground. Rain is made much higher up. So forecasters send instruments up. A weather balloon filled with a light gas lifts a small box at about 5 metres each second. The box measures temperature, humidity and pressure all the way and radios them down. It also reports where it is, so forecasters can work out the wind that carried it. The air gets thinner with height, so the balloon swells. At about 30 kilometres up the balloon bursts, and a small parachute brings the box down. Balloons go up from several hundred places in the world, usually twice a day. Each gives one line of readings from the ground to far above the clouds.
+- e.g. At 5 metres each second a balloon climbs 30 kilometres in 6,000 seconds, which is 100 minutes.
+- e.g. A box sometimes lands in a field and is found by a farmer. It is small, light and carries a label saying what it is.
+- e.g. Balloons showed that the air stops getting colder above a certain height. Over India that height is about 16 kilometres.
+### Satellites watch the whole sky from above, from two kinds of path · *defined*
+**Definition:** A weather satellite is a spacecraft that photographs clouds and measures heat rays from space. A geostationary satellite stays above one spot on the Equator. A polar satellite passes over the poles.
 
-A geostationary satellite sits about 36,000 kilometres above the Equator. At that height it goes round exactly as fast as the Earth turns, so it stays over one place. It sees one side of the world all the time, and sends a new picture every 15 to 30 minutes. A polar satellite flies much lower, at about 800 kilometres, and goes over both poles. The Earth turns beneath it, so in a day it sees every place. It sees more closely, but each place only a few times a day. By day satellites see clouds with sunlight. By day and night they also sense heat. A very cold cloud top means a very tall cloud, and tall clouds bring heavy rain.
-- e.g. India's INSAT satellites watch the Indian Ocean. In 2002 CE India launched its first satellite built only for weather. It was renamed Kalpana-1 in 2003 CE, after the astronaut Kalpana Chawla.
-- e.g. The first weather satellite, TIROS-1 of the United States, sent its first cloud pictures in April 1960 CE.
-- e.g. Satellites can follow cloud shapes from one picture to the next and work out the wind.
-### Radar sees rain inside a storm, and where it is moving · *defined*
-**Definition:** Weather radar sends out radio waves. Raindrops send a small part back, and the radar uses it to find where rain is and how it moves.
+Balloons go up from only a few hundred places. Satellites fill much of the rest. A geostationary satellite is about 36,000 kilometres above the Equator. At that height it circles the Earth once a day, exactly as the Earth turns, so it stays over one place. It sends a new picture of half the world every 15 to 30 minutes. A polar satellite flies much lower, at about 800 kilometres, and passes over both poles. The Earth turns beneath it, so it sees every place, though only a few times a day. Satellites see cloud by sunlight, and by day and night they sense heat rays. A very cold cloud top means a very tall cloud. Tall clouds bring heavy rain.
+- e.g. India's INSAT satellites watch the Indian Ocean day and night. India's first satellite built only for weather went up in 2002 CE. It was renamed Kalpana-1 in 2003 CE, after the astronaut Kalpana Chawla.
+- e.g. The first weather satellite, TIROS-1 of the United States, sent cloud pictures in April 1960 CE.
+- e.g. By following one cloud from picture to picture, forecasters work out the wind over the open sea.
+### Radar sees the rain inside a storm, and which way it is moving · *defined*
+**Definition:** A weather radar sends out radio waves. Raindrops send a little back as an echo. From the echo the radar works out where the rain is, how heavy it is and how it moves.
 
-A satellite sees the top of a cloud. A radar sees the rain inside and below it. The radar turns slowly, sends a short burst of radio waves, and listens. The longer the echo takes to return, the farther the rain. The stronger the echo, the heavier the rain. Doppler radars also notice a small change in the returning wave. It is like an ambulance siren, which sounds higher as it comes towards you and lower as it goes away. In the same way, the change shows whether raindrops move towards the radar or away. So the radar can show how fast the air is moving inside a storm. A radar reaches only a few hundred kilometres, so many radars are placed in a ring.
-- e.g. India has a chain of Doppler radars along its coasts and in its cities. They watch cyclones come ashore.
-- e.g. A thunderstorm over a city can build in under an hour. Radar can show its heavy core before it arrives.
-- e.g. A radar cannot see rain beyond hills in the way, so the hills hide some places.
-### A weather model cuts the air into boxes and works out each box a few minutes ahead, again and again · *defined*
-**Definition:** A weather model is a computer program. It divides the air into a grid of boxes. Then it uses the laws of motion and heat to work out how each box changes over a few minutes.
+A satellite sees the top of a cloud. A radar sees the rain inside and below. The radar dish turns slowly, sends a short burst of radio waves, and listens. The longer the echo takes, the farther away the rain is. The stronger the echo, the heavier the rain. A Doppler radar also notices a small change in the echo. An ambulance siren sounds higher coming towards you and lower going away. In the same way, the echo changes when raindrops move towards the radar or away from it. So the radar shows the wind inside a storm. One radar reaches only a few hundred kilometres, so many are placed in a chain.
+- e.g. India has a chain of Doppler radars along its coasts and in big cities such as Chennai, Kochi, Visakhapatnam and Kolkata.
+- e.g. A thunderstorm over Bengaluru can build in under an hour. Radar shows its heavy core before the rain arrives.
+- e.g. Hills block the radio waves, so a radar cannot see rain in the valley behind a hill.
+### A weather model cuts the air into boxes and works out each box a few minutes ahead · *defined*
+**Definition:** A weather model is a computer program. It divides the air into a grid of boxes. Then it uses the laws of motion and heat to work out how each box changes over a few minutes, again and again.
 
-Imagine the whole sky as a huge stack of boxes. A model's boxes are about 10 kilometres wide, and there are about a hundred layers on top of each other. That makes hundreds of millions of boxes. Each box starts with the readings of the snapshot. The program then asks, for each box: how does the wind push the air in? How does the Sun heat the air? How much water turns into cloud? Then it moves the whole sky ahead by a few minutes. It does this again and again, thousands of times, until it reaches tomorrow and the days after. This takes some of the fastest computers in the world.
-- e.g. India runs its own models at the Indian Institute of Tropical Meteorology in Pune. It also runs them at the National Centre for Medium Range Weather Forecasting in Noida.
-- e.g. A forecast for 10 days ahead means thousands of short jumps ahead. A small mistake at the start is carried through all of them.
-- e.g. The laws used are ones a school child meets. Air pushed by pressure moves, hot air rises, and water vapour turns to drops when it cools.
-### A weather forecast was first worked out by hand, and it came out wrong · *defined*
-**Definition:** Numerical weather prediction means working out the weather ahead by calculation from the laws of physics.
+Now the readings are in. How do they become a forecast? A computer program called a weather model treats the sky as a huge stack of boxes. Each box is about 10 kilometres wide, and there are about a hundred layers. That makes hundreds of millions of boxes. Each box starts with its four numbers from the snapshot. For each box the program asks three things. Which way does pressure push the air? How much does the Sun heat it? How much vapour turns into cloud? Then it moves the whole sky ahead by a few minutes. It repeats this thousands of times, until it reaches tomorrow and the days after. Only some of the fastest computers in the world can keep up.
+- e.g. India runs its models at the Indian Institute of Tropical Meteorology in Pune and at the National Centre for Medium Range Weather Forecasting in Noida.
+- e.g. The laws used are simple ones. Air moves from high pressure towards low pressure, heated air rises, and vapour turns to drops when air cools.
+- e.g. A 10-day forecast is thousands of short moves ahead, each built on the one before.
+### The first forecast by calculation was done by hand, and it came out wrong · *defined*
+**Definition:** Numerical weather prediction means working out future weather by calculation from the laws of physics.
 
-Could anyone work out tomorrow's weather by sums alone? About a hundred years ago, one scientist tried it by hand. In 1904 CE the Norwegian scientist Vilhelm Bjerknes said that forecasting was a problem of physics: know the air now, and calculate it forward. In 1922 CE the English scientist Lewis Fry Richardson published a try. He worked out, by hand, how the air over Europe would change in 6 hours. It took him weeks. His answer was far off. It said the pressure would rise sharply, and in fact it hardly changed. The mistake did not come from his method. It came from the readings he began with, which did not fit together. His idea was right, and the first working computer forecast came in 1950 CE.
-- e.g. Richardson also pictured a hall with 64,000 people, each working out one box, so the sums could keep up with the weather.
-- e.g. Richardson had worked as a driver with an ambulance unit in France in the First World War. He did much of the sums in rest periods, and some of his papers were lost for a time.
-- e.g. The first computer forecast in 1950 CE used a machine called ENIAC. Klara Dan von Neumann was one of the people who set up its instructions.
-- e.g. A modern supercomputer does Richardson's whole forecast in less than a second.
-### A model needs its starting numbers made to fit together before it can run · *defined*
-**Definition:** Data assimilation is the job that blends new readings with the model's own last forecast, to give the best starting picture of the air.
+The box method is older than computers, and its first try failed in a way that still matters. In 1904 CE the Norwegian scientist Vilhelm Bjerknes said forecasting was a problem of physics: measure the air now, then calculate it forward. The English scientist Lewis Fry Richardson tried it with pencil and paper. He worked out how the air over Europe would change in 6 hours. The sums took him about six weeks. His answer said the pressure would rise sharply. In fact it hardly changed. His method was sound. His starting readings did not fit one another, and the sums turned that small misfit into a huge error. He published it all, error included, in 1922 CE.
+- e.g. Richardson pictured a round hall holding 64,000 people, each working out one box, so that the sums could keep up with the weather.
+- e.g. He did much of the work while serving with an ambulance unit in France during the First World War.
+- e.g. The first forecast by computer came in 1950 CE, on a machine called ENIAC. Klara Dan von Neumann taught the team how to write its instructions.
+- e.g. A modern supercomputer does Richardson's six weeks of sums in less than a second.
+### Before a model runs, the readings must be blended into one picture that fits together · *defined*
+**Definition:** Data assimilation is the job of blending new readings with the model's own latest forecast, to give the best starting picture of the air.
 
-Readings come from different places, at slightly different times, from different instruments. Some are a little wrong. Gaps are guessed. If all this is put straight into a model, the boxes do not fit each other. Wind blowing into a box with no way out makes nonsense. That was Richardson's trouble. So forecasters do one more job before each forecast. They take the model's own forecast for this time, which has no gaps. They nudge it towards the new readings, and weigh each reading by how much they trust it. The result is the best picture of the air now, and it is a blend, never a pure measurement. A very large part of a forecaster's work is in this step.
-- e.g. A large weather centre receives hundreds of millions of readings a day and uses tens of millions of them, most from satellites. Each is weighed by how far to trust it.
-- e.g. A reading from a station that has been faulty for a week is trusted less.
-- e.g. The step is a little like fitting a map together from many people's different descriptions of one street.
+Richardson's trouble still has to be solved before every forecast. Readings come from different instruments, at slightly different times. Some are a little wrong, and some places have none. Put straight into the boxes, they do not fit. So forecasters begin with the model's own forecast for this moment, which has a value in every box. Then they nudge it towards the new readings. Each reading is weighed by how far it can be trusted. A station that has been faulty all week counts for less. The result is the best picture of the air right now. It is a blend of measuring and calculating. No forecast in the world starts from pure measurement.
+- e.g. A large weather centre receives hundreds of millions of readings a day and uses tens of millions of them. Most come from satellites.
+- e.g. The job is a little like drawing one street map from many people's descriptions, trusting most the people who know the street best.
+- e.g. Over the open ocean, where there are few readings, the starting picture leans more on the model's own forecast.
 ### Tiny differences at the start grow into big differences later · *defined*
-**Definition:** Chaos in weather means that two starts which differ by a very small amount can lead to forecasts that, after some days, look nothing alike.
+**Definition:** In the weather, two starting pictures that differ by a very small amount lead to forecasts that, after some days, look nothing alike. Scientists call this chaos.
 
-Why can even a perfect model not see far ahead? Because tiny differences at the start grow. In 1961 CE the American scientist Edward Lorenz ran a simple weather model on his computer. To save time he restarted a run from the middle. He typed in a number rounded from 0.506127 to 0.506. The difference was less than one part in a thousand. For a short while the two runs matched. Then they drifted apart, and after a few months of model time they looked like two different weathers. In 1963 CE he wrote up the idea with a very small model of three equations. His helper, the programmer Ellen Fetter, ran many of the sums.
-- e.g. Imagine a mistake that doubles every day. A 1 degree mistake becomes 2, 4, 8 and 16 degrees in four days. This is only an example, because in real air the growth is different in different places.
-- e.g. In 1972 CE Lorenz gave a talk at a meeting of American scientists. The title of the talk, which a colleague suggested, asked: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? It made the 'butterfly effect' a famous phrase.
-- e.g. The model has no chance in it at all. The same start always gives the same forecast.
-- e.g. A pencil balanced on its point falls to the left or right, and the smallest push decides which.
-- **Edward Lorenz, from 1961 and 1963 CE:** The weather follows exact rules, yet no one can use the rules to see far ahead, because no start can be known perfectly.
-- **Pierre-Simon Laplace, in 1814 CE:** He wrote that a mind which knew every position and force would see the whole future. Chaos shows that nobody could ever know a start well enough to use this.
-### Chaos is not chance, and it limits some things sooner than others · *defined*
-**Definition:** A system is chaotic when its rules are exact but small differences at the start grow quickly. This is different from a system with real chance in it.
+The starting picture is the best possible, and it is still not exact. Does a tiny error matter? In 1961 CE the American scientist Edward Lorenz found out by accident. He was running a small weather model on a computer. To save time he restarted one run from the middle and typed in 0.506 in place of 0.506127. The difference was less than one part in a thousand. At first the new run matched the old one. Then the two drifted apart. After some months of model time they showed two quite different weathers. The rules had not changed, and no chance was involved. The tiny gap had grown at every move ahead, as it did for your marble.
+- e.g. Picture an error that doubles each day. An error of 1 degree becomes 2, 4, 8 and then 16 degrees in four days. Real errors grow at different speeds in different places.
+- e.g. Two programmers wrote and ran Lorenz's models: Margaret Hamilton, and after her Ellen Fetter, whom his paper of 1963 CE thanks.
+- e.g. A pencil balanced on its point will fall, and the smallest push decides which way.
+- e.g. In 1972 CE Lorenz gave a talk whose title asked whether the flap of a butterfly's wings in Brazil could set off a tornado in Texas. A colleague suggested the title. It gave us the phrase 'butterfly effect'.
+- **Pierre-Simon Laplace, a French mathematician, in 1814 CE:** A mind that knew where every speck of matter is, and every force on it, would see the whole future. Exact rules mean a future that can be worked out.
+- **Edward Lorenz, from 1961 CE:** The weather does follow exact rules. Yet nobody can use them to see far ahead, because no starting picture can ever be exact.
+### Chaos is not chance, and small weather is lost sooner than big weather · *defined*
+**Definition:** A chaotic system follows exact rules, and small differences at the start grow quickly. That is different from chance, where the rules themselves leave the result open.
 
-It is easy to hear 'chaos' and think 'anything can happen'. That is wrong. A chaotic system follows its rules exactly. The problem is that a tiny error grows, and nobody can measure the start perfectly. Different parts of the weather grow errors at different speeds. A single thunderstorm lasts an hour or two, and its place cannot be forecast more than a few hours ahead. A cyclone lasts days, and its path can be forecast for about a week. The wide pattern of a whole season changes slowly, so it can be forecast as an average for months. So 'how far ahead can we see?' has no single answer. It depends on the size of the thing.
-- e.g. A forecaster can say a cyclone will cross Odisha in 3 days. Nobody can say which street in Bhubaneswar will get a shower in 3 days.
-- e.g. Tomorrow's high temperature is easier to forecast than whether a given hour has rain.
-- e.g. For the exact detail of daily weather, scientists think the limit is about two weeks, even with perfect instruments.
-### Forecasters run the model many times with tiny changes, to see how sure to be · *defined*
-**Definition:** An ensemble is a set of forecasts, all made by one model, each from a slightly different start. If the forecasts agree, forecasters are surer. If they spread out, they are less sure.
+The word chaos sounds like 'anything can happen'. In science it means something narrower. The air follows its rules exactly. The same start would always give the same weather. The trouble is only that the start is never known exactly, and the error grows. Errors also grow at different speeds for weather of different sizes. A single thunderstorm lasts an hour or two, and its place can be forecast only a few hours ahead. A cyclone lasts for days, and her path can be forecast about a week ahead. The pattern of a whole season changes slowly, and its average can be forecast for months. So 'how far ahead can we see?' depends on the size of the thing.
+- e.g. A forecaster can say that a cyclone will cross the Odisha coast in 3 days. Nobody can say which street in Bhubaneswar will get a shower in 3 days.
+- e.g. Tomorrow's highest temperature is easier to forecast than the hour at which rain will start.
+- e.g. For the day-to-day detail of weather, most scientists put the limit at about two weeks, even with perfect instruments.
+### Forecasters run the model many times, and the spread of the runs shows how sure to be · *defined*
+**Definition:** An ensemble is a set of forecasts from one model, each started from a slightly different picture. Where the runs agree, the forecast is trusted. Where they spread, it is not.
 
-Since no start is exact, forecasters make not one forecast but about 50. Each run begins from the best picture, with tiny changes of the size of the measuring errors. Then they look at the bunch. When all 50 runs send a cyclone to the same coast, the forecast is trusted. When the runs fan out, some to Odisha and some to Bangladesh, forecasters say so, and the warning area is wide. A forecast of rain with a chance of 70 out of 100 usually means that about 35 of 50 runs showed rain. So the answer 'it depends' has become a number. The spread is as useful as the forecast itself.
-- e.g. Cyclone track maps show a 'cone'. It is wider far from today, because the runs spread out.
-- e.g. Cyclone Fani in 2019 CE was forecast days before she crossed the Odisha coast, and over a million people were moved to shelters.
-- e.g. Forecasters cannot remove chaos. The ensemble uses it, because the spread of the runs shows how sure to be.
-### A model is wrong for three different reasons · *defined*
-**Definition:** A forecast can be wrong because the start was wrong, because the model is too rough, or because errors grow. These are three separate causes.
+If the start can never be exact, one forecast alone could mislead. So forecasters make about 50. Each run starts from the best picture with tiny changes, about as big as the measuring errors. Then they look at all the runs together. This set is called an ensemble. When all 50 runs send a cyclone to the same stretch of coast, the forecast is trusted. When some runs go to Odisha and some to Bangladesh, forecasters say so and warn a wider area. The spread also gives a number. If 35 of the 50 runs show rain over your district, the chance of rain is 35 out of 50, which is 70 out of 100.
+- e.g. A cyclone track map shows a 'cone' that widens with each day ahead, because the runs spread further apart.
+- e.g. The European weather centre started making ensemble forecasts every day in 1992 CE.
+- e.g. The ensemble does not remove chaos. It measures how much chaos matters this time.
+### A chance forecast can only be judged over many days · *defined*
+**Definition:** A chance forecast is reliable when, among all the days given the same chance, the event happened on about that share of the days.
 
-Cause one: the start. Gaps and faulty readings mean the snapshot is never exact. Cause two: the model. Its boxes are 10 kilometres wide. A thunderstorm cloud is only a few kilometres wide, and a hill range such as the Western Ghats is a narrow ridge. The model cannot see them well, so it uses rough rules to guess. Cause three: chaos. Even a perfect model with a perfect start would be wrong in the end, because nobody can measure to every last decimal. Better satellites and balloons help cause one. Faster computers and smaller boxes help cause two. Nothing in sight removes cause three.
-- e.g. A model with 10 kilometre boxes may show light rain over all of a city, when the real rain falls only on one side.
-- e.g. When a forecast fails, people may blame the forecaster. Often the cause is one of these three, and not carelessness.
-- e.g. India's forecasters find the tropics harder, since storms there grow from small patches of heat and moisture.
-### A forecast is judged by many days, not by one · *defined*
-**Definition:** A probability forecast is reliable when, among all the days that got the same chance, the event happened about that share of times.
+Suppose the forecast says 70 out of 100 for rain, and the day stays dry. Was the forecast wrong? One day cannot tell you. A 70 also means that 30 days out of every 100 stay dry. To judge, collect every day on which the forecaster said 70. If rain fell on about 7 of every 10 of those days, the forecaster's numbers can be trusted. If rain fell on only 3 of every 10, the numbers were too high. A forecaster who always said 'certain rain' or 'certain dry' would sound surer and would be caught out more often. Weather offices score their forecasts this way month after month, and publish the scores.
+- e.g. Ten days that each had a chance of 20 out of 100 should bring about 2 rainy days. None, or 5, would suggest the numbers are off.
+- e.g. Ten tosses of a coin rarely give exactly 5 heads. In the same way, ten days cannot settle a forecast, and a hundred days say much more.
+- e.g. A doctor, a cricket commentator and a weather forecaster can all be scored like this, if they give their chances beforehand.
+### A forecast goes wrong for three separate reasons · *defined*
+**Definition:** A forecast can fail because the starting picture was wrong, because the model is too rough, or because small errors grow. Only the first two can be improved.
 
-Suppose a forecaster says 30 out of 100 for rain on a day, and it stays dry. Was the forecast wrong? No single day can tell. To judge, collect all the days she said 30 out of 100. If it rained on about 3 of every 10 of them, she was reliable. If it rained on 8 of 10, her numbers were too low, and if on none, too high. A forecaster who said 0 or 100 every time would be wrong sometimes and could never be fully right in a trustworthy way. The honest forecaster says how sure they are, and then is scored over a long run. This is how weather offices check their models, month after month.
-- e.g. Ten days each with a 20 out of 100 chance should have about 2 rainy days. Zero or 5 rainy days would be a warning that the forecast is off.
-- e.g. A coin flipped ten times does not give exactly 5 heads. Ten days do not settle a forecast either.
-- e.g. A forecast of 'it will rain' for a whole season is nearly useless. A forecast of how likely rain is on each day is worth far more.
-### The sea keeps its heat for months, so some things can be forecast months ahead · *defined*
-**Definition:** A seasonal forecast says whether a coming season is likely to be wetter, drier, hotter or cooler than usual. It does not say what a single day will do.
+When Thursday's rain does not come, three different things may have happened. One, the start was wrong. A gap or a faulty reading left the starting picture a little off. Two, the model is too rough. Its boxes are about 10 kilometres wide. A thundercloud is only a few kilometres wide, and the Western Ghats are a narrow wall of hills. The model cannot see such things properly, so it uses rough rules for them. Three, chaos. Even a perfect model with an excellent start drifts away from the real sky in the end. More satellites and balloons shrink the first cause. Faster computers and smaller boxes shrink the second. Nothing known removes the third.
+- e.g. A model with 10-kilometre boxes may spread light rain over all of Hyderabad, when the real rain falls hard on one side of the city only.
+- e.g. In 2025 CE India began running a model with boxes about 6 kilometres wide, to see small storms better.
+- e.g. Forecasting is harder in the tropics, where India lies. Storms here grow from small patches of heat and moisture that the boxes miss.
+### The sea changes slowly, so a whole season can be forecast though a single day cannot · *defined*
+**Definition:** A seasonal forecast says whether a coming season is likely to be wetter, drier, hotter or cooler than usual over a large area. It says nothing about a single day.
 
-The detail of the air is lost in about two weeks. The ocean keeps its heat for months. A large body of water holds its heat for months, and warm or cool patches change the weather above for a season. So forecasters cannot say whether it rains on 14 July. They can say whether the monsoon of that year is likely to be stronger or weaker. They watch the Pacific and Indian oceans, and their numbers are given as chances. These forecasts are less sure than tomorrow's, and they sometimes fail. India's weather office gives its first monsoon forecast in April. So the limit on the day-to-day weather and the better forecasts for a season come from the same fact, that different things change at different speeds.
-- e.g. A forecast that the monsoon will be 'normal' tells a farmer less than a forecast for the next two weeks.
-- e.g. Ocean heat is why forecasters watch El Niño, a warm patch of the Pacific that can change the monsoon.
-- e.g. Farmers in Tamil Nadu use the agricultural weather services that send district forecasts by phone.
-### Computer programs that learn from old weather are now forecasting too · *debated*
-**Definition:** An AI weather model is a computer program that finds patterns in decades of past weather. It uses them to forecast, without working out the laws of physics step by step.
+The detail of the air is lost in about two weeks. The sea is different. Water takes far longer than air to heat up or cool down. A patch of the ocean that is warmer than usual stays so for months, and all that time it heats and moistens the air above it. So forecasters watch the Pacific and Indian Oceans. They cannot say whether it will rain in Thanjavur on 14 July. They can say whether the whole monsoon is likely to bring more or less rain than usual. India's weather office gives its first monsoon forecast in April and updates it at the end of May. These forecasts are given as chances, and they do sometimes fail.
+- e.g. El Niño is the name for a wide stretch of the Pacific turning warmer than usual. It often goes with a weaker monsoon, though not always. The Class 5 lesson on the monsoon and the oceans follows it.
+- e.g. A farmer in Karnataka choosing between ragi and a thirstier crop is helped by a season forecast. For the day of sowing she needs the forecast for the next few days.
+- e.g. District farm forecasts are sent to farmers' phones twice a week in many states.
+### A forecast helps only when it becomes a warning that people can act on · *defined*
+**Definition:** A weather warning turns a forecast into advice. India's weather office uses four colours: green for no warning, yellow for 'be aware', orange for 'be prepared' and red for 'take action'.
 
-Since 2022 CE, several research teams have built programs trained on about 40 years of past weather maps. Training means showing the program the maps again and again, until it learns which patterns come before which weather. Examples include Pangu-Weather, FourCastNet and GraphCast. Once trained, they make a 10-day forecast in about a minute on one machine, where the physics models need a supercomputer for hours. In tests, some beat the old models on many measures. But these programs have no physics inside them. Some forecasters worry that they may fail in rare events such as a record cyclone, because the program has not seen anything like it. So weather offices test them carefully, and some now run them next to the old models.
-- e.g. A physics model and an AI model may be used together, and when they agree the forecast is trusted more.
-- e.g. An AI model learns from the physics models' own past results, so it depends on them.
-- e.g. Nobody yet knows how an AI model handles a storm unlike any in its training.
-- **Teams that built GraphCast, Pangu-Weather and similar programs:** The programs match or beat the best physics models on many tests, and they run far faster and cheaper.
-- **Forecasters and physicists who urge care:** A program that has learned only from the past may fail in new situations, such as a warming climate with unseen extremes. It also cannot explain why it forecasts what it does.
-- **Weather offices that run both kinds:** The best way may be a mix, using physics where laws are known and learning where the physics is rough.
-### Is two weeks a wall that no instrument can break? · *debated*
-**Definition:** Scientists agree that errors grow. They do not agree on exactly how far ahead the details of daily weather can ever be seen.
+A forecast kept inside a computer protects nobody. So weather offices turn forecasts into warnings in plain words and colours. Green means no warning. Yellow means watch the weather. Orange means get ready. Red means act now, as your district officials say. For the next few hours, forecasters use radar and satellite pictures directly. This is called nowcasting, and it warns of thunderstorms and lightning. For a cyclone, the warning comes days ahead, and whole districts act together. In 2019 CE, Cyclone Fani was forecast days before she crossed the Odisha coast. More than a million people moved to shelters. A cyclone of similar strength in 1999 CE had killed about 10,000 people. In 2019 CE about 64 died.
+- e.g. During a red warning for very heavy rain in Chennai or Kochi, schools close and people stay away from rivers, the sea and flooded roads.
+- e.g. In a thunderstorm, go indoors and stay away from trees and open ground. In an emergency in India, call 112.
+- e.g. A warning also has a cost. Fishing families lose a day's catch each time boats are told to stay ashore, so a false alarm matters to them.
+### Programs that learn from old weather now forecast too, and scientists are still testing them · *debated*
+**Definition:** An AI weather model is a computer program trained on many years of past weather. It forecasts from the patterns it has learned, without working through the laws of physics box by box.
 
-Lorenz estimated about two weeks as the limit of daily weather. Many forecasters accept this as a rough wall. Good models now give useful guidance for about 7 to 10 days, and every ten years this has gained about a day. Some researchers hope that clever methods will push the limit a little further. They point to slow, wide patterns in the tropics. The pulses that bring the active and break spells of the monsoon can be forecast for several weeks. Others say that smaller storms will always lose their predictability fast, whatever the instruments. Both say the same thing about the first week: there is still much room to improve.
-- e.g. Today's forecasts reach about a week. The wall is at about two weeks, so there are still several days to win.
-- e.g. A forecast of the weekly average rain for the next four weeks is already being issued in India.
-- e.g. Better instruments cannot remove chaos, they can only push the start of the problem a little later.
-- **Edward Lorenz and many later forecasters:** A fixed limit of about two weeks follows from how fast small errors grow in the air.
-- **Researchers of slow tropical patterns, including those who study the monsoon's active and break spells:** Some large, slow patterns can be forecast several weeks ahead, so the limit depends on what is forecast.
-- **Physicists who study chaos:** Even if the limit moves a little, every method that depends on a measured start will hit a wall.
+All the models so far calculate with the laws of physics. Since 2022 CE a second kind has appeared. Research teams showed a program about 40 years of past weather maps, again and again, until it learned which patterns follow which. Three such programs are called Pangu-Weather, FourCastNet and GraphCast. Once trained, a program makes a 10-day forecast in about a minute on one machine. A physics model needs a supercomputer for much longer. In tests, some of these programs beat the best physics models on many scores. Yet nobody can open the program and read why it forecast what it did. It has also never seen a storm stronger than those in its 40 years.
+- e.g. The past weather maps used for training were themselves made by blending readings with a physics model. So the new programs depend on the old ones.
+- e.g. Some weather offices now run both kinds side by side. When the two agree, the forecast is trusted more.
+- e.g. Cyclone tracks are among the things the learned programs have forecast well in tests.
+- **The teams that built GraphCast, Pangu-Weather and similar programs:** The programs match or beat the best physics models on many tests, and they are far faster and cheaper to run.
+- **Forecasters and physicists who urge care:** A program that has learned only from the past may fail in a record-breaking storm, or in a warmer climate. It also cannot explain its forecast.
+- **Weather offices that run both kinds:** The best forecast may come from a mix: physics where the laws are well known, and learning where the model's rules are rough.
+### Is two weeks a wall that no instrument can break? Scientists disagree · *debated*
+**Definition:** Scientists agree that errors grow. They do not agree on exactly how far ahead the day-to-day weather can ever be forecast.
+
+Lorenz estimated that day-to-day weather cannot be forecast beyond about two weeks. Many forecasters accept that as a rough wall. Today's models are useful for about 7 to 10 days. For forty years the forecasts have gained about one day in every ten years, so there is still room before the wall. Some researchers think the wall can be pushed for some kinds of weather. They point to slow, wide patterns in the tropics. The monsoon has wet spells and dry spells, called active and break spells, and these can be forecast two to four weeks ahead. Others answer that this is an average over a wide area. For one town on one day, they say, the wall stays.
+- e.g. A forecast for 5 days ahead today is about as good as a forecast for 1 day ahead was around 1980.
+- e.g. India's weather office issues a forecast of weekly rain for each of the next four weeks. It gives averages, not days.
+- e.g. Better instruments cannot stop errors growing. They can only make the first error smaller.
+- **Edward Lorenz and many later forecasters:** A limit of about two weeks follows from how fast small errors grow in the air.
+- **Researchers of the monsoon's active and break spells:** Some large, slow patterns can be forecast several weeks ahead. So the limit depends on what you are forecasting.
+- **Physicists who study chaos:** The limit may move a little, yet every method that begins from a measured start must meet a wall somewhere.
 
 ## Mostly agreed
-- Weather forecasts for 5 days ahead today are about as good as forecasts for 1 day ahead were in about 1980. *How we know:* The European Centre for Medium-Range Weather Forecasts and other offices keep scores of their forecasts every day for decades. The accuracy of the 5-day forecast has risen steadily.
-- Weather balloons rise to about 30 kilometres. They show that the air stops getting colder above a certain height, about 11 kilometres over Europe and about 16 over India. *How we know:* Instruments sent up since 1902 CE have found the same layered pattern over every part of the world.
-- Warnings of cyclones, based on satellite and model tracks, saved many lives in Odisha in 2019. *How we know:* More than a million people were moved to shelters before Cyclone Fani crossed the coast. About 64 people died, against more than 10,000 in the super cyclone of 1999.
+- The air does not keep getting colder all the way up. *How we know:* Balloons with instruments, sent up since about 1900 CE, find the same thing everywhere. The air cools with height up to about 11 kilometres over Europe and about 16 kilometres over India. Above that it stops cooling and then slowly warms.
+- Forecasts have improved by about one day in every ten years. *How we know:* Weather centres score every forecast against what really happened. They have kept these scores for decades. The scores show that a 5-day forecast today is about as accurate as a 1-day forecast was around 1980.
+- Most of the readings that go into a forecast now come from satellites. *How we know:* Large weather centres publish counts of the readings they use each day. Satellites supply by far the largest share. In tests where satellite readings are left out, the forecasts get clearly worse, most of all over the southern oceans.
 
 ## How we found out
-**Léon Teisserenc de Bort, Richard Assmann, Pavel Molchanov, and the team of the first weather satellite, TIROS-1, About 1900 CE to 1960 CE.** By 1890 CE people could tell the air gets colder as you climb a mountain. Many thought it kept getting colder all the way up, to the edge of the sky. It fitted what they felt on every hill. But nobody had been high enough to test it. Kites and balloons with a person in them could not go far, and some of the people died from cold and thin air. Around 1900 CE, Léon Teisserenc de Bort in France and Richard Assmann in Germany sent up light balloons. They carried a small recording instrument and no passenger. The balloons rose far higher than any person, then burst and fell, and the instruments were picked up and read. Teisserenc de Bort sent up hundreds. In 1902 CE both men reported that above about 11 kilometres, over Europe, the air stopped getting colder. It stayed the same, or even warmed. The shock was great, and so was the way it was found: by a cheap thing that went where no person could. In 1930 CE the Russian scientist Pavel Molchanov sent up a balloon with a radio, so the readings came down at once. In 1960 CE the first weather satellite looked down from above.  
-*What people believed before:* That the air gets colder with height all the way up, because it does on every mountain a person can climb.
+**Léon Teisserenc de Bort, Richard Assmann, Pavel Molchanov, Anna Mani, and the team of the first weather satellite, TIROS-1, About 1900 CE to 1960 CE.** By about 1890 CE people knew that the air gets colder as you climb a mountain. Most thought it went on getting colder all the way up. That fitted every hill anyone had climbed. Nobody could test it higher, because people who went up in balloons fainted from the thin, freezing air, and some died. Around 1900 CE Léon Teisserenc de Bort in France and Richard Assmann in Germany tried something else. They sent up light balloons with a small recording instrument and no passenger. The balloons rose far higher than any person could, then burst. The instruments fell and were collected. Teisserenc de Bort sent up hundreds, and at first he suspected his own instruments. In 1902 CE both men reported the same result. Above about 11 kilometres over Europe, the air stops getting colder. In 1930 CE the Russian scientist Pavel Molchanov added a radio to the balloon, so the readings came down at once. In India, Anna Mani's team later built instruments of this kind at home. In 1960 CE the first weather satellite looked down from above.  
+*What people believed before:* That the air gets colder with height all the way up. It was believable because the air does get colder on every mountain a person can climb.
 
 ## Challenging perspectives
-- **A butterfly's wings could really set off a tornado weeks later.** (A popular reading of Edward Lorenz's talk of 1972 CE; *debated*)  
-  For: A tiny change in the air does grow in a model, and Lorenz's computer runs showed it.  
-  Against: Lorenz asked it as a question. Real air has so many other tiny changes that no one flap can be picked out as the cause. Most scientists use the butterfly as a picture of sensitivity, not as a cause.
-- **The Moon and planets can forecast the weather months ahead.** (Traditional almanacs in many cultures, and some modern writers; *rejected*)  
-  For: The Moon does move the tides, and some people have kept long diaries that seem to match.  
-  Against: Careful tests of long diaries and almanacs against measured weather have not found success beyond chance for daily weather. Weather offices do not use them.
-- **Quantum chance makes the weather truly random, so a perfect forecast is impossible even in principle.** (Some physicists; *minority*)  
-  For: At the smallest scale, physics gives only chances, and these may add to the tiny differences chaos grows.  
-  Against: Chaos is already enough to stop long forecasts, with no need for quantum chance. Most weather scientists treat air as following exact rules.
+- **The flap of a butterfly's wings can really cause a tornado weeks later.** (A popular reading of Edward Lorenz's talk of 1972 CE; *debated*)  
+  For: In a model, a change as small as a butterfly's flap does grow until the whole forecast is different. Lorenz's runs showed this.  
+  Against: Lorenz put it as a question. The real air holds countless tiny stirrings at every moment, and no single one can be picked out as the cause of a storm. Most scientists use the butterfly as a picture of how sensitive the air is.
+- **The Moon and the planets can forecast the weather months ahead.** (Many printed almanacs in India and other countries; *rejected*)  
+  For: The Moon does raise the tides, and some families have long diaries that seem to match the almanac.  
+  Against: When almanac forecasts are written down beforehand and scored against measured weather, they do no better than chance for daily weather. Weather offices do not use them.
+- **The signs that fishing and farming communities read are worth nothing beside instruments.** (Some officials and engineers; *debated*)  
+  For: Signs cannot see a cyclone far out at sea, and many sayings fail when they are tested.  
+  Against: Researchers have worked with fishing communities in Tamil Nadu and Kerala. They report that the reading of wind, swell and sea colour gives sound warnings for the next few hours at that shore. Such knowledge is local and short-range, and it fills a gap the 10-kilometre boxes leave.
+- **Chance at the level of atoms makes the weather truly random, so a perfect forecast is impossible even in principle.** (Some physicists; *minority*)  
+  For: For the smallest things, physics gives only chances. These tiny chances could be among the small differences that chaos makes large.  
+  Against: Chaos alone already stops long forecasts. Weather models treat the air as following exact rules, and they work. Whether chance among atoms adds anything has not been measured.
 
 ## Roots
-We have followed a forecast from its readings to its limits. Now we ask what knowing and not knowing the future tells us about ourselves and the world.
+We have followed a forecast from four numbers to its limit. Now we ask what knowing the future, and not knowing it, tells us about ourselves and the world.
 
-**Deep truth.** In the Forks Test, two marbles started a finger-width apart usually end in the same bin, or a bin next to it, after one block. After three blocks they usually end in different bins. If your tray does not do this, an honest 'no' is still a result. Nothing was added to either roll, and the small gap simply grew at each fork. So a forecast that goes wrong need not come from a wrong rule or a careless forecaster. The weather can follow exact rules and still be impossible to see far ahead.  
-*Habit it breaks:* We think that if something follows exact rules, then we ought to be able to predict it, and that a wrong prediction means a mistake. The test separates 'exact' from 'predictable'.  
-*Evidence:* The marble followed the same tray and the same rules every time, and the ends usually spread out as the forks increased.
+**Deep truth.** In the Forks Test, two marbles start a finger-width apart. After one block they usually end close together. After three blocks they usually end far apart. Nothing was added, and the tray's rules never changed. So a thing can follow exact rules and still be impossible to see far ahead.  
+*Habit it breaks:* We take 'follows exact rules' and 'can be predicted' to be one and the same. So we treat every wrong forecast as somebody's mistake. The test shows that the two are separate.  
+*Evidence:* The marble met the same tray, the same blocks and the same slope every time. The gap between two nearly equal starts should still grow with each block the marble meets.
 
-- *who am i:* You make small forecasts all day: where a ball will land, whether the bus will come. Many neuroscientists think the brain works by guessing ahead and then correcting itself. You do not need to be sure to act well, and you can learn from the days when you were wrong.
-- *what is life:* Living beings read the signs of coming weather too. Many plants flower as the days lengthen, and many birds begin to nest. They do not know the future. They act on clues that are usually right, and this is what a forecast does.
-- *what is this world:* The world follows rules, and yet it is full of surprise, because tiny differences grow. Small differences join every part of the air to every other part. So no part can be fully understood alone.
+- *who am i:* You forecast all day long. You judge where a ball will land and whether the bus will be late. Many scientists who study the brain think it works by guessing ahead and then correcting itself. So you are already a forecaster, and you can learn to say how sure you are.
+- *what is life:* Other living beings act on signs of coming weather too. Many trees flower as the days lengthen, and many birds begin to nest before the rains. Nobody knows what such sensing is like for a tree or a bird. What can be seen is that each of them acts on clues that are usually right, as a forecaster does.
+- *what is this world:* The world keeps to its rules and still surprises us, because small differences grow. A reading missed over the Bay of Bengal can change the forecast for Madurai. So no patch of the air can be understood without the rest.
 
-The sky above you holds the small differences of the whole world. A forecast is made by joining readings from stations, ships, balloons and satellites into one picture. Where the picture is blurry, the forecast fades. The weather is not a separate thing in each place. It is one moving whole, and any piece we cut out of it loses its meaning. Consciousness is the ground from which all this arises, and the forecaster, the instrument and the sky are one ground meeting itself. Many scientists do not accept this last step, and their view is given below.
+A forecast is made by joining readings from stations, ships, balloons and satellites into one picture. Where one part of the picture is blank, the forecast for every other part gets worse. The weather is one moving whole, and the lines we draw between 'here' and 'there' are ours. You breathe that same air, and your own breath is one of its tiny stirrings. Consciousness is the ground from which the sky, the instrument and the forecaster all arise. Many scientists do not take that last step, and their view is given below.
 
-- **Rig Veda 10.129, the Nasadiya Sukta:** The hymn asks how the world began. It ends by saying that perhaps the one who watches from the highest place knows, or perhaps even that one does not. (The hymn is comfortable with an honest 'we do not know'. A forecast does the same when it says seventy in a hundred and not 'yes'.)
-- **Udana 6.4, the story of the blind men and the elephant, in the Pali Canon:** Some blind men touch different parts of an elephant, and each says the elephant is like a pot, a rope or a wall. They quarrel because each holds only one part. (Each run of the model is one possible weather. Taken together the fifty runs show the shape of what may come, and no one run is the truth.)
-- **Tao Te Ching, chapter 64:** A tree that fills a person's arms grows from a tiny shoot, and a journey of a thousand miles starts beneath one's feet. (Small beginnings become large endings. The marbles and the weather show this with numbers.)
-- Science (settled): Small errors in the start of a weather model grow, and so forecasts of daily detail lose skill after about two weeks.
-- Science (open): Whether the world is exact, or has real chance deep in its smallest parts, is not decided.
-- Other view, Pierre-Simon Laplace, in 1814 CE, and many physicists since: Laplace held that a mind which knew every position and force would know all of the future. Chaos shows that nobody can know the start well enough. Laplace's view says that the exactness is still there, so it is our knowing that is limited, not the world. Other physicists think quantum chance puts real randomness in the world itself.
-- Practice, Say how sure you are (3 min): Sit by a window with your child. Look at the sky together. Ask your child to say what the weather will be in an hour. Then ask for a number out of 10 for how sure they are. Write both down. In an hour look again. Do not mark it right or wrong. Only ask: was my number a good one? Do this a few days in a row.
-- Ask: If the weather follows exact rules, is it still free to surprise us? What would 'free' mean here?
-- Ask: Is it better to be told a number you can use, or to be told nothing until the sky is certain?
-- Ask: How is a forecast like a story told by many people who each saw one part?
+- **Rig Veda 10.129, the Nasadiya Sukta:** The hymn asks how the world began. Its last lines say that perhaps the one who looks on from the highest heaven knows, or perhaps even that one does not know. (The hymn is at ease with an honest 'we do not know'. A forecaster does something similar when she says seventy out of a hundred and not a plain yes.)
+- **Udana 6.4 in the Pali Canon, the story of the blind men and the elephant:** Men who cannot see each touch one part of an elephant. Each says the elephant is like the part he touched, a pot or a rope or a pillar, and they quarrel. (Each run of the model is one possible sky. No single run is the truth. The fifty together show the shape of what may come.)
+- **Tao Te Ching, chapter 64:** A tree too wide to put your arms round grows from a tiny shoot. A journey of a thousand li starts from where your feet stand. (Laozi was writing about how to act early, while things are small. The marbles and the weather show with numbers that small beginnings can become large endings.)
+- Science (settled): Small errors in the starting picture of the air grow, so forecasts of day-to-day detail fade after about two weeks.
+- Science (open): Whether the world is exact all the way down, or has real chance in its smallest parts, is not decided.
+- Other view, Pierre-Simon Laplace, in 1814 CE, and many physicists since: Laplace held that the world runs by exact rules, like a clock. On this view chaos is only a limit on what we can know. The future is fixed, and nothing more needs to be said about wholeness or awareness. Other physicists disagree with him from another side, and think the smallest parts of the world hold real chance.
+- Practice, Say how sure you are (3 min): Sit by a window with your child and look at the sky together. Ask your child to say what the weather will be in one hour. Then ask for a number out of 10 for how sure they are. Write both down. In an hour, look again. Do not mark it right or wrong. Ask only: was your number a good one? Do this for a few days.
+- Ask: If the weather follows exact rules, can it still surprise us? What would 'surprise' mean then?
+- Ask: Is it better to be given a number you can use now, or to be told nothing until the sky is certain?
+- Ask: Your breath is one of the tiny stirrings in the air. Where does 'the weather' begin and where do you end?
 
 ## Deep and big questions
-- *deep:* If the weather follows exact rules, is tomorrow already decided? And if nobody can ever know it, does it matter? (hint: Separate 'decided' from 'knowable', and ask what each word needs.)
-- *deep:* She said rain was likely, 70 out of 100, and the day stayed dry. Was she wrong, or truthful about a day that happened to be dry? (hint: Think about what you would have to count to find out, and how many days.)
-- *deep:* Every forecast uses a gap-filled guess for the places nobody measures. Is a forecast a discovery or a story we build from clues? (hint: Think of what a detective does with missing evidence, and how a forecast is checked afterwards.)
-- *big:* A computer program trained on forty years of old weather may forecast well without knowing any physics. Does it understand the weather, or only copy it? (hint: Ask what you would test to tell the difference, and whether the same question can be asked of a person.)
-- *big:* Richardson imagined 64,000 people each working out one patch of sky. Is the sky itself a very large calculation, and the computer only a smaller copy of it? (hint: Compare what the sky does with what the computer does, and ask what is the same and what is not.)
-- *big:* Farmers read clouds and birds. Computers read satellites. When they disagree about tomorrow, whose knowledge counts, and how could we find out? (hint: Think of how to keep score fairly across many days.)
-- *deep:* Small things lose predictability first. Does that mean a large pattern is more real than the small things inside it? (hint: Think of a cyclone and the single raindrops in it, and ask which one you can name, follow and forecast.)
-- *big:* If people knew the weather of the next month, how would life in a city or on a farm change, and would everyone be better off? (hint: Think of who would use the knowledge first, and who would be left out.)
+- *deep:* If the weather follows exact rules, is tomorrow's weather already decided today? And if nobody can ever work it out, does that make any difference? (hint: Keep the word 'decided' apart from the word 'knowable'. Ask what each one needs.)
+- *deep:* The forecaster said 70 out of 100 for rain and the day stayed dry. Was she wrong, or was she truthful about a day that happened to be dry? (hint: Think about what you would have to count to find out, and how many days you would need.)
+- *deep:* Every forecast starts from a picture that is partly measured and partly worked out. Is a forecast something we discover, or something we build? (hint: Think of how a detective works with missing clues, and how a forecast is checked afterwards.)
+- *big:* A program trained on forty years of weather may forecast well without using any physics. Does such a program understand the weather? (hint: Ask what test could tell understanding from copying. Then ask whether the same test works for a person.)
+- *big:* Richardson pictured 64,000 people each working out one patch of sky. Is the sky itself doing a kind of calculation, with the computer as a small copy? (hint: List what the sky does and what the computer does. Which parts are the same?)
+- *big:* A fisher reads the swell and says the sea will turn rough. The app says calm. How would you decide whom to trust tomorrow, and next year? (hint: Think about how far ahead each can see, how wide an area each covers, and how to keep score.)
+- *deep:* Small weather becomes unpredictable first and big patterns last. Does that make a cyclone more real than the raindrops inside her? (hint: Ask which of the two you can name, follow and forecast, and whether that is the same as being real.)
+- *big:* A red warning keeps a fishing family ashore, and then the storm turns away. Was the warning a mistake? (hint: Think about what the forecasters knew when they gave it, and what a missed warning would have cost.)
+- *big:* If everyone knew next month's weather exactly, how would life in a city or on a farm change? Would everyone gain equally? (hint: Think of who would get the knowledge first and who could act on it.)
 
 ## Story: The Box in the Millet Field
-*A made-up story set in inland Tamil Nadu. Deepa, Ponnuthai and Dr. Revathi are imagined. What is real: weather balloons carry instrument boxes that can land in fields, and forecasters run a model about 50 times with tiny changes. What it is like to be a field or a cloud is not known to anyone.*
+*A made-up story set in inland Tamil Nadu. Deepa, Ponnuthai and Dr. Revathi are imagined. What is real: weather balloons carry instrument boxes that can land in fields, forecasters run a model about 50 times with tiny changes, and a ring round the Moon is made by thin high cloud. Ponnuthai's own signs are imagined examples of the signs farmers read.*
 
-The box landed in the millet field on a bright Tuesday morning, and Deepa, who was nine, found it before the birds did. It was light as a dried gourd, with a torn red balloon on a string and a small white parachute caught in the stalks.
+The box landed in the millet field on a bright Tuesday morning. Deepa, who was nine, found it caught in the stalks. It was as light as a dried gourd. A torn red balloon hung from it on a string, and beside it lay a small white parachute.
 
 'Do not open it,' said Ponnuthai, who farmed the next plot. She turned the box over. A label in Tamil and English said that this was a weather instrument, and gave a number to call.
 
-Deepa called. A woman answered from the weather office in Chennai. Her name was Dr. Revathi. 'Where did it land?' she asked, and laughed when Deepa said the millet field. 'It went up from our station two days ago, and the wind carried it far to the west. It climbed about thirty kilometres, past the highest clouds. It sent us the temperature, the damp and the wind all the way up. Then the balloon burst, and your field caught it.'
+Deepa called. A woman answered from the weather office in Chennai. Her name was Dr. Revathi. 'It went up from our station yesterday,' she said. 'It climbed about thirty kilometres, far above the highest clouds. All the way up it sent us the temperature, the pressure and the humidity of the air. Then the balloon burst, and the wind carried the box to your field.'
 
-Deepa held the phone so that Ponnuthai could hear too. 'Thirty kilometres?' said Ponnuthai. 'My bullocks have not gone that far in their lives. Does the box know when it will rain?'
+Deepa held the phone so that Ponnuthai could hear. 'Does your box know when it will rain?' asked Ponnuthai. 'I want to sow my groundnut. There was a ring round the Moon last night, and the wind has gone round to the west. I say rain by Thursday.'
 
-'The box does not know,' said Dr. Revathi. 'But we give its numbers to a computer, along with thousands of others, from stations, ships and satellites. The computer cuts the sky above India into boxes, and works out what each box does in the next few minutes. Then it does it again, thousands of times.'
+'The box only measures,' said Dr. Revathi. 'We give its numbers to a computer, with numbers from thousands of stations, ships and satellites. The computer cuts the sky above India into boxes. It works out what each box does in the next few minutes, and then the next few, thousands of times over.'
 
-'Then you can tell me if the rain will come on Thursday,' said Ponnuthai. 'I want to put in the groundnut seed.'
+'Then the computer can tell me yes or no,' said Ponnuthai.
 
-There was a short silence on the line. 'I cannot say yes or no,' said Dr. Revathi. 'Here is what I can do. I run the computer fifty times. Each time I change the starting numbers by a tiny amount, smaller than any instrument can tell. This morning thirty-five of the fifty runs give rain on Thursday and fifteen do not. So I say seventy in a hundred.'
+The line was quiet for a moment. 'It cannot,' said Dr. Revathi. 'Our numbers are never exact, and a small error grows. So I run the computer fifty times. Each time I change the starting numbers by a tiny amount, smaller than our instruments can tell apart. This morning thirty-five of the fifty runs give your district rain on Thursday. Fifteen stay dry. So I say seventy out of a hundred.'
 
-Ponnuthai thought about that. 'So fifteen of your fifty skies stay dry.'
+Ponnuthai thought about that. 'Fifteen of your fifty skies stay dry. And you cannot tell which sky is ours.'
 
-'And I cannot tell which sky is ours,' said Dr. Revathi. 'If the start were perfect, the fifty runs would agree. But there are gaps in what we measure, and a small gap grows. Last month the runs were all in agreement for a week, and I could tell the people of Rameswaram a cyclone was coming. This month they are split.'
+'No,' said Dr. Revathi. 'Last month all fifty runs agreed for a whole week, and I could warn Rameswaram about a cyclone four days ahead. This week they are split. I would sooner tell you that than pretend.'
 
-Deepa looked at the box in her hands. 'Then this box helps the fifty runs to come closer.'
+'My ring round the Moon does not give me a number,' said Ponnuthai. 'It says rain or it says nothing.'
 
-'Every box helps,' said Dr. Revathi. 'Yours will not change the answer for Thursday. But with more boxes, and more satellites, a forecast that once could see three days ahead can see five. In some weeks, it will see seven.'
+'Your ring is thin ice cloud, very high up,' said Dr. Revathi. 'It often comes a day before rain. It is a good sign. Has anyone counted how often it is right?'
 
-Ponnuthai said she would sow half her seed on Wednesday and keep half back, and she told the plan to Deepa as if it were a bargain. Deepa wrote it down. If the seventy came true, the half would have enough water. If the thirty came true, the other half would be safe.
+Nobody had. Ponnuthai laughed, a short surprised laugh.
 
-On Thursday morning Deepa went out to the millet field before school. The sky was grey, and there was a low line of cloud to the west, and no rain yet. By afternoon the first drops fell on the dust, and the smell of wet soil rose from the fields. Ponnuthai, standing in her doorway, held out a palm to the rain and said nothing.
+She decided to sow half her seed on Wednesday and keep half back. Deepa wrote the plan in her notebook. If the seventy came true, the sown half would get its water. If the thirty came true, the other half would still be safe in the sack.
 
-That night Deepa looked at her page. Dr. Revathi had said seventy in a hundred. It had rained, and Deepa could not tell from one day if she had spoken the truth. 'You would need to ask about a hundred days like it,' Dr. Revathi said when Deepa called back, 'and count the rainy ones. If about seventy of them were wet, then I told you the truth every time, including the days that stayed dry.'
+On Thursday morning the sky was grey, with a low line of cloud to the west, and no rain. By afternoon the first drops fell on the dust, and the smell of wet soil rose from the fields. Ponnuthai stood in her doorway and held out her palm.
 
-Deepa put the torn red balloon on her wall, beside the wall calendar. She started a column on it for the forecast's number, and one for what really happened, and a third, for the days she would add, one by one, until there were a hundred.
+That night Deepa called the weather office again. 'You said seventy and it rained. So you were right.'
 
-**For the parent:** A forecast is not a promise about one day. It is an honest statement of how sure the best clues allow, and it can only be judged over many days. The sky follows exact rules, and our clues are never exact enough to follow it forever.
+'You cannot tell that from one day,' said Dr. Revathi. 'If Thursday had stayed dry, I would not have been wrong either. Collect a hundred days on which I say seventy. Count the wet ones. If about seventy are wet, my numbers are honest, and that includes the dry days.'
 
-- Ask: Ponnuthai sowed half her seed and kept half back. What does that tell you about how to use a number like seventy in a hundred?
-- Ask: Dr. Revathi could not say which of the fifty skies was the real one. Does that make her forecast less useful, or more honest?
-- Ask: How would you count the days to find out if a forecaster is telling the truth?
+'And Ponnuthai's ring?' asked Deepa.
+
+'The same test,' said Dr. Revathi. 'Write down what the sign says before the day comes. Then count.'
+
+Deepa pinned the torn red balloon to the wall beside the calendar. She ruled four columns. One was for the weather office's number. One was for Ponnuthai's signs. One was for what the sky really did. The last was for Deepa's own guess, with a number for how sure she was. Then she filled in the first row.
+
+**For the parent:** Deepa had thought a forecast was a promise about one day. She found that a forecast says how sure the best clues allow anyone to be, and that it can be judged only by counting over many days. The same count can test a computer, an old sign and her own guess.
+
+- Ask: Ponnuthai sowed half her seed and kept half back. What does that tell you about how to use a number like seventy out of a hundred?
+- Ask: Dr. Revathi could not say which of the fifty skies was the real one. Does saying so make her forecast less useful or more useful?
+- Ask: Ponnuthai's sign gives a yes or a no, and the weather office gives a number. Which would you find easier to test, and why?
 
 ## Games
 ### g1 · Make the Call: a forecast card game with 12 cards (25 min)
@@ -614,10 +658,11 @@ Deepa put the torn red balloon on her wall, beside the wall calendar. She starte
 - Look at a flag or ribbon tied to a tall pole or chimney. Notice the wind direction at the top and compare it with the wind at your own height.
 
 ## Open questions
-- **How far ahead can the details of the weather be forecast, even with perfect instruments?** Lorenz estimated about two weeks. The limit depends on the kind of weather, and new methods may move it for some things. Nobody has proved where it lies.
-- **Can a computer program trained only on past weather forecast a kind of storm it has never met?** AI weather models are new and have been tested on only a few years of real events. How they behave in new extremes is not yet known.
-- **Is the weather exact in the smallest parts, or does it have real chance?** Physics describes the smallest things in terms of chances. It is not agreed whether that chance changes weather in any way that chaos does not already explain.
-- **How can forecasts for the tropics, where storms grow from small patches of heat, be made as good as those for cooler lands?** Tropical storms depend on small cloud processes that models cannot see in 10 kilometre boxes. Smaller boxes need computers that do not yet exist at the needed speed.
+- **How far ahead can day-to-day weather ever be forecast, even with perfect instruments?** Lorenz estimated about two weeks. The limit seems to differ for different kinds of weather, and nobody has proved where it lies.
+- **Can a program trained only on past weather forecast a storm stronger than any it has seen?** AI weather models are only a few years old. They have been tested on few record-breaking events, and nobody can yet read from the program why it forecasts as it does.
+- **Does chance among atoms change the weather in any way that chaos does not already explain?** Physics describes the smallest things by chances. No measurement has yet shown whether those chances grow into differences in the weather.
+- **How can forecasts for the tropics, where India lies, become as good as those for cooler countries?** Tropical storms grow from small clouds that boxes of 6 to 10 kilometres cannot see. Boxes of 1 kilometre over the whole world need computers faster than any now used for daily forecasts.
+- **Which signs read by farmers and fishers really do forecast the weather, and how far ahead?** Few of the signs have been written down beforehand and scored over many seasons. Until they are, nobody can say which are sound.
 
 ## Questions to ask kids
 - What would you forecast for the sky at 5 this evening, and how sure are you out of 10?
@@ -678,3 +723,6 @@ Which Way Does the Wind Go? (sci.weather.L5): Topic-level song
 - Bauer, P., Thorpe, A. and Brunet, G. (2015). The quiet revolution of numerical weather prediction. Nature 525, 47 to 55.
 - Lam, R. and others (2023). Learning skillful medium-range global weather forecasting (GraphCast). Science 382, 1416 to 1421.
 - India Meteorological Department and the Indian Institute of Tropical Meteorology, public descriptions of their observing networks and models.
+- Fetter, Hamilton and Lorenz: Sokol, J. (2019). The hidden heroines of chaos. Quanta Magazine.
+- Sur, A. (2011). Dispersed Radiance: Caste, Gender, and Modern Science in India (on Anna Mani). Navayana.
+- India Meteorological Department, colour-coded warning scheme and extended range forecasts (public pages).

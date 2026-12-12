@@ -879,118 +879,220 @@
  },
  "terms": [
   {
-   "term": "Light-year",
-   "meaning": "The distance light travels in one year, about 9.46 trillion kilometres. It measures distance, not time.",
-   "example": "The nearest star after the Sun is 4.24 light-years away.",
-   "art": "A beam of light crossing a long ruler marked in years."
+   "term": "Star",
+   "meaning": "A huge ball of very hot gas, held together by its own gravity, that makes its own light and heat.",
+   "example": "The Sun is a star, and the only one close to us.",
+   "art": "The Sun as a huge glowing ball with a tiny Earth beside it."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A big ball that goes round a star and shines only by that star's light.",
+   "example": "Mars is a planet that goes round the Sun.",
+   "art": "A small ball going round a bright star."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that every thing has on every other thing, and bigger things pull harder.",
+   "example": "Gravity pulls a gas cloud inward until a star forms.",
+   "art": "A cloud of dots drawn inward by arrows towards a centre."
+  },
+  {
+   "term": "Plasma",
+   "meaning": "Gas so hot that its atoms are torn apart into charged pieces, which is what the Sun and other stars are made of.",
+   "example": "The glowing gas of the Sun is plasma, and so is the flash of lightning.",
+   "art": "A glowing ball of gas with tiny bright sparks inside it."
   },
   {
    "term": "Light-second",
-   "meaning": "The distance light travels in one second, about 300,000 kilometres.",
+   "meaning": "The distance light travels in one second, about 3 lakh kilometres.",
    "example": "The Moon is about 1.3 light-seconds from the Earth.",
    "art": "A short ray of light between the Earth and the Moon, with one second marked."
   },
   {
-   "term": "Surface temperature",
-   "meaning": "How hot the outside of a star is. It decides the colour of the star's light.",
-   "example": "A red star has a cooler surface than a blue-white star.",
-   "art": "Three stars, red, yellow and blue-white, with the hottest marked."
+   "term": "Light-minute",
+   "meaning": "The distance light travels in one minute, about 1.8 crore kilometres.",
+   "example": "The Sun is about 8 light-minutes from the Earth.",
+   "art": "A ray of light between the Sun and the Earth with 8 minutes marked."
   },
   {
-   "term": "Brightness of a star",
-   "meaning": "How much light a star really gives out, counted in Suns. The Sun is 1.",
-   "example": "Rigel gives out about 120,000 times as much light as the Sun.",
-   "art": "A small lamp beside a huge floodlight, marked 1 and 120,000."
+   "term": "Light-year",
+   "meaning": "The distance light travels in one year, about 9.46 lakh crore kilometres, so it measures distance and not time.",
+   "example": "The nearest star after the Sun is 4.24 light-years away.",
+   "art": "A beam of light crossing a long ruler marked in years."
+  },
+  {
+   "term": "Billion",
+   "meaning": "A thousand million, which is 100 crore.",
+   "example": "The Sun is about 4.6 billion years old.",
+   "art": "A tall stack of a thousand blocks, each block standing for a million."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing, so a heavier star has more mass.",
+   "example": "A star with 10 times the Sun's mass has 10 times as much matter as the Sun.",
+   "art": "A balance with a small ball on one side and a much bigger ball on the other."
   },
   {
    "term": "Red dwarf",
-   "meaning": "A small, cool, dim star that has only a fraction of the Sun's mass.",
+   "meaning": "A small, cool, dim star with only a fraction of the Sun's mass.",
    "example": "Proxima Centauri is a red dwarf. Nobody can see it without a telescope.",
    "art": "A tiny red ball beside the much larger yellow Sun."
   },
   {
    "term": "Giant",
-   "meaning": "A star that has swelled to many times the Sun's width and shines far brighter than a main band star of the same colour.",
-   "example": "Arcturus and Betelgeuse are giants.",
+   "meaning": "A star that has swelled to many times the Sun's width, and the biggest ones are called supergiants.",
+   "example": "Betelgeuse is a red supergiant, and Aldebaran is a giant.",
    "art": "A huge orange star beside a small yellow Sun."
   },
   {
-   "term": "Red giant",
-   "meaning": "A star near the end of its life that has swelled and cooled, so it glows red.",
-   "example": "In about 5 billion years the Sun will become a red giant.",
-   "art": "A very large red star with the orbits of two planets inside it."
+   "term": "Nakshatra",
+   "meaning": "One of the 27 star patches of the Indian sky that the Moon passes through in a month.",
+   "example": "Ardra is the nakshatra of the red star Betelgeuse, and Rohini is the nakshatra of Aldebaran.",
+   "art": "A ring of the sky divided into 27 patches with the Moon in one of them."
   },
   {
-   "term": "White dwarf",
-   "meaning": "The small, hot, dim core left when a star like the Sun has shed its outer layers.",
-   "example": "Sirius B is a white dwarf about as wide as the Earth.",
-   "art": "A tiny white dot beside the Earth drawn to the same size."
+   "term": "Temperature of a star",
+   "meaning": "How hot the outside of a star is, which sets the colour of its light.",
+   "example": "A red star has a cooler surface than a blue-white star.",
+   "art": "Three stars, red, yellow and blue-white, with the hottest marked."
   },
   {
-   "term": "Main sequence",
-   "meaning": "The diagonal band on a plot of stars, where stars spend most of their lives.",
-   "example": "The Sun sits in the middle of the main sequence.",
-   "art": "A graph with a band of dots running from top left to bottom right."
+   "term": "True brightness",
+   "meaning": "The light a star really gives out, counted in Suns, while how bright it looks also depends on its distance.",
+   "example": "Betelgeuse gives out about 1 lakh times as much light as the Sun.",
+   "art": "A small lamp beside a huge floodlight, marked 1 and 100,000."
   },
   {
    "term": "Hertzsprung-Russell diagram",
-   "meaning": "A graph with each star's colour along the bottom and its brightness up the side.",
+   "meaning": "A graph of stars with colour along the bottom and true brightness up the side.",
    "example": "The Star Lineup you plot is a small Hertzsprung-Russell diagram.",
    "art": "A graph with dots in three groups: a band, a top corner and a bottom corner."
   },
   {
+   "term": "Main sequence",
+   "meaning": "The slanting band on that graph where most stars spend most of their lives.",
+   "example": "The Sun sits in the middle of the main sequence.",
+   "art": "A graph with a band of dots running from top left to bottom right."
+  },
+  {
+   "term": "White dwarf",
+   "meaning": "The small, hot, dim core that is left when a star like the Sun has shed its outer layers.",
+   "example": "Sirius B is a white dwarf about as wide as the Earth.",
+   "art": "A tiny white dot beside the Earth drawn to the same size."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of all matter, far too small to see.",
+   "example": "Gold and iron are made of different kinds of atoms.",
+   "art": "A small ball with a tiny dark centre and a hazy cloud around it."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest and most common atom, and the fuel of stars.",
+   "example": "Water holds hydrogen that was made in the Big Bang.",
+   "art": "A single small ball with one smaller ball circling it."
+  },
+  {
+   "term": "Helium",
+   "meaning": "The second lightest atom, which stars make from hydrogen.",
+   "example": "A helium balloon floats because helium is lighter than air.",
+   "art": "A floating balloon with a small label He."
+  },
+  {
+   "term": "Core",
+   "meaning": "The very hot middle of a star, where fusion happens.",
+   "example": "The core of the Sun is about 1.5 crore degrees Celsius.",
+   "art": "A cut-away star with a bright centre marked core."
+  },
+  {
+   "term": "Fusion",
+   "meaning": "The joining of small atoms into bigger ones, which gives out energy as heat and light.",
+   "example": "In the Sun's core, hydrogen atoms fuse to make helium.",
+   "art": "Four small balls joining into one larger ball with a flash."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The time when the Moon moves in front of the Sun and hides it for a few minutes.",
+   "example": "Helium was first noticed in the Sun's light during an eclipse seen from Guntur in 1868.",
+   "art": "The Moon in front of the Sun with a bright ring of light round its edge."
+  },
+  {
    "term": "Star cluster",
-   "meaning": "A group of stars born together from one cloud, so all have the same age.",
+   "meaning": "A group of stars that formed together from one cloud, so they are all about the same age.",
    "example": "The Pleiades, called Krittika in India, are a star cluster.",
    "art": "A tight group of blue-white stars wrapped in faint haze."
   },
   {
    "term": "Turn-off point",
-   "meaning": "The place on a cluster's plot where the main band ends, because heavier stars above it have already died.",
+   "meaning": "The place on a cluster's graph where the main band stops, because the heavier stars above it have used up their fuel.",
    "example": "The turn-off point sits lower in an older cluster.",
    "art": "Two bands of dots, with the top of the older one cut off."
   },
   {
+   "term": "Nebula",
+   "meaning": "A cloud of gas and dust in space, and some are places where stars are being born.",
+   "example": "The Orion Nebula is a nursery of newborn stars.",
+   "art": "A glowing cloud with bright dots inside it."
+  },
+  {
    "term": "Protostar",
-   "meaning": "A clump of gas that glows as gravity squeezes it, but is not yet hot enough for fusion.",
+   "meaning": "A clump of gas that glows from the squeeze of its own gravity but is not yet hot enough for fusion.",
    "example": "A protostar sits hidden inside the Orion Nebula.",
    "art": "A glowing clump inside a dark cloud, with a disc around it."
   },
   {
-   "term": "Fusion",
-   "meaning": "Joining small atoms into bigger ones, which gives out energy.",
-   "example": "In the Sun's core, hydrogen atoms fuse to make helium.",
-   "art": "Four small balls joining into one larger ball with a flash."
+   "term": "Infrared",
+   "meaning": "Light that our eyes cannot see, which passes through dust better than the light we see.",
+   "example": "Infrared telescopes see baby stars hidden inside dark clouds.",
+   "art": "A dark cloud with infrared rays passing through and a baby star behind."
   },
   {
    "term": "Brown dwarf",
-   "meaning": "An object heavier than the biggest planets but too light to fuse ordinary hydrogen.",
+   "meaning": "A ball of gas heavier than a planet but too light to fuse ordinary hydrogen.",
    "example": "A brown dwarf has between about 13 and 80 times Jupiter's mass.",
    "art": "A dim brown ball between a planet and a star, with masses marked."
   },
   {
+   "term": "Meteorite",
+   "meaning": "A stone that falls from space and lands on the Earth.",
+   "example": "Meteorites hold traces of atoms that were made just before the Sun formed.",
+   "art": "A glowing stone falling through the sky towards the ground."
+  },
+  {
+   "term": "Red giant",
+   "meaning": "A star near the end of its fuel that has swelled and cooled, so it glows red.",
+   "example": "In about 5 billion years the Sun will become a red giant.",
+   "art": "A very large red star with the orbits of two planets inside it."
+  },
+  {
    "term": "Planetary nebula",
-   "meaning": "The glowing shell of gas thrown off by a dying star like the Sun. It has nothing to do with planets.",
+   "meaning": "The glowing shell of gas thrown off by a dying star like the Sun, which has nothing to do with planets.",
    "example": "The Ring Nebula is a planetary nebula that a small telescope can show.",
    "art": "A glowing ring with a small white dot in the middle."
   },
   {
    "term": "Supernova",
-   "meaning": "The explosion that ends the life of a very heavy star.",
+   "meaning": "The explosion that ends the shining of a very heavy star.",
    "example": "In 1054 CE, a supernova was seen in daylight for 23 days.",
    "art": "A very bright burst in the sky with a ring of gas flying outward."
   },
   {
-   "term": "Neutron star",
-   "meaning": "The collapsed core of a heavy star, about 20 kilometres wide, made of neutrons.",
-   "example": "A teaspoon of neutron star would weigh about a billion tonnes.",
-   "art": "A tiny ball drawn on a city map, with its width marked."
+   "term": "Neutrino",
+   "meaning": "A tiny particle that passes through almost everything.",
+   "example": "About two dozen neutrinos from a supernova in 1987 CE were caught on Earth.",
+   "art": "A stream of tiny dots passing straight through the Earth."
   },
   {
-   "term": "Pulsar",
-   "meaning": "A spinning neutron star whose beam sweeps past us, so we see a regular blink.",
-   "example": "The Crab Pulsar blinks about 30 times each second.",
-   "art": "A lighthouse with two beams sweeping across a night sky."
+   "term": "Neutron",
+   "meaning": "A tiny particle found in the centre of an atom.",
+   "example": "A neutron star is made almost only of neutrons.",
+   "art": "A small atom with its tiny centre opened up to show its parts."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "The collapsed core of a heavy star, about 20 kilometres wide, made almost only of neutrons.",
+   "example": "A teaspoon of neutron star would weigh about a billion tonnes.",
+   "art": "A tiny ball drawn on a city map, with its width marked."
   },
   {
    "term": "Black hole",
@@ -999,94 +1101,76 @@
    "art": "A dark circle with bent lines of light curving around it."
   },
   {
-   "term": "Nebula",
-   "meaning": "A cloud of gas and dust in space. Some are nurseries where stars are born.",
-   "example": "The Orion Nebula is a nursery of newborn stars.",
-   "art": "A glowing cloud with bright dots inside it."
-  },
-  {
-   "term": "Galaxy",
-   "meaning": "A huge family of stars, gas and dust held together by gravity.",
-   "example": "The Milky Way is our galaxy, and the Andromeda galaxy is its large neighbour.",
-   "art": "A spiral of stars with a bright middle."
-  },
-  {
-   "term": "Spiral arm",
-   "meaning": "A long curved band of a galaxy where stars, gas and dust are more crowded and new stars are born.",
-   "example": "The Sun lies in a small spur between two big arms.",
-   "art": "A pinwheel galaxy with its curved arms marked."
-  },
-  {
-   "term": "Bulge",
-   "meaning": "The round, crowded middle of a galaxy, with a bar of stars in the Milky Way.",
-   "example": "The bulge of the Milky Way lies towards the constellation Sagittarius.",
-   "art": "A side view of a thin plate with a swelling in the middle."
-  },
-  {
-   "term": "Halo",
-   "meaning": "The faint, round cloud of very old stars and clusters that surrounds a galaxy.",
-   "example": "Old, tight star clusters sit in the halo above and below the disc.",
-   "art": "A spiral galaxy inside a large faint sphere of dots."
-  },
-  {
-   "term": "Infrared",
-   "meaning": "Light that our eyes cannot see, but that we feel as heat. It passes through dust better than visible light.",
-   "example": "Infrared telescopes see baby stars hidden inside dark clouds.",
-   "art": "A dark cloud with infrared rays passing through and a baby star behind."
-  },
-  {
-   "term": "Radio waves",
-   "meaning": "Waves like light that our eyes cannot see. They pass through dust and are used to map gas in galaxies.",
-   "example": "The Giant Metrewave Radio Telescope near Pune listens to radio waves from space.",
-   "art": "A large dish pointed at the sky with waves coming in."
-  },
-  {
-   "term": "Dust",
-   "meaning": "Tiny grains of rock, soot and ice between the stars that dim and redden the light behind them.",
-   "example": "Dust blocks visible light from the centre of the Milky Way.",
-   "art": "A faint star seen through a cloud of small specks."
-  },
-  {
    "term": "Gravitational waves",
-   "meaning": "Ripples in space made when very heavy objects, such as two neutron stars, crash together.",
+   "meaning": "Ripples in space made when very heavy things, such as two neutron stars, crash together.",
    "example": "Detectors on Earth caught gravitational waves from a neutron star crash in 2017 CE.",
    "art": "Ripples spreading out from two small dark balls spiralling together."
   },
   {
-   "term": "Neutrino",
-   "meaning": "A tiny particle that passes through almost everything. Collapsing stars release a huge number of them.",
-   "example": "About two dozen neutrinos from a supernova in 1987 CE were caught on Earth.",
-   "art": "A stream of tiny dots passing straight through the Earth."
+   "term": "Radio waves",
+   "meaning": "A kind of light that our eyes cannot see, which passes through dust and can be caught by a radio telescope.",
+   "example": "The Giant Metrewave Radio Telescope near Pune listens to radio waves from space.",
+   "art": "A large dish pointed at the sky with waves coming in."
   },
   {
-   "term": "Magnetar",
-   "meaning": "A neutron star with an extremely strong magnetic field, which sometimes gives out giant flares.",
-   "example": "A giant flare from a magnetar in 2004 CE may have made some heavy atoms.",
-   "art": "A small star with curved lines of force and a burst of light."
+   "term": "Pulsar",
+   "meaning": "A spinning neutron star whose beam sweeps past the Earth, so that we receive a regular blink.",
+   "example": "The Crab Pulsar blinks about 30 times each second.",
+   "art": "A lighthouse with two beams sweeping across a night sky."
   },
   {
-   "term": "Blue straggler",
-   "meaning": "A star in an old cluster that looks younger than its neighbours, because it merged with another star or took gas from it.",
-   "example": "Many old clusters hold blue stragglers.",
-   "art": "An old cluster of red stars with a few bright blue dots among them."
+   "term": "Guest star",
+   "meaning": "The old Chinese name for a star that appeared where none had been seen before.",
+   "example": "The guest star of 1054 CE is now the Crab Nebula.",
+   "art": "An old scroll with a bright new star marked near the Bull."
   },
   {
    "term": "Heavy atoms",
-   "meaning": "Atoms heavier than helium, such as carbon, oxygen and iron. They were made inside stars.",
+   "meaning": "Atoms heavier than helium, such as carbon, oxygen and iron, which were made inside stars.",
    "example": "The iron in a steel spoon was made inside a star that exploded.",
    "art": "A periodic table with the heavy atoms marked and a star beside it."
   },
   {
-   "term": "Hydrogen",
-   "meaning": "The lightest atom, and the main fuel of stars. Most of the Sun is hydrogen.",
-   "example": "Water holds hydrogen that was made in the Big Bang.",
-   "art": "A single small ball with one smaller ball circling it."
+   "term": "Big Bang",
+   "meaning": "The start of the universe about 13.8 billion years ago, which made almost only hydrogen and helium.",
+   "example": "The Big Bang made almost only hydrogen and helium.",
+   "art": "A bright burst spreading outward."
   },
   {
-   "term": "Helium",
-   "meaning": "The second lightest atom. Stars make it from hydrogen, and some of it dates from the Big Bang.",
-   "example": "A helium balloon floats because helium is lighter than air.",
-   "art": "A floating balloon with a small label He."
+   "term": "Magnetar",
+   "meaning": "A neutron star with an extremely strong magnetic field.",
+   "example": "A giant flare from a magnetar in 2004 CE may have made some heavy atoms.",
+   "art": "A small star with curved lines of force and a burst of light."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge gathering of stars, gas and dust held together by gravity.",
+   "example": "The Milky Way is our galaxy, and the Andromeda galaxy is its large neighbour.",
+   "art": "A spiral of stars with a bright middle."
+  },
+  {
+   "term": "Disc",
+   "meaning": "The flat, round part of a galaxy where most of its stars lie.",
+   "example": "The disc of the Milky Way is about 1 lakh light-years across and 1,000 light-years thick.",
+   "art": "A flat plate seen from the side with a bulge in the middle."
+  },
+  {
+   "term": "Bulge",
+   "meaning": "The round, crowded middle of a galaxy.",
+   "example": "The bulge of the Milky Way lies towards the constellation Sagittarius.",
+   "art": "A side view of a thin plate with a swelling in the middle."
+  },
+  {
+   "term": "Dust",
+   "meaning": "Tiny grains of rock, soot and ice between the stars that dim the light behind them.",
+   "example": "Dust blocks visible light from the centre of the Milky Way.",
+   "art": "A faint star seen through a cloud of small specks."
+  },
+  {
+   "term": "Spiral arm",
+   "meaning": "A long curved band of a galaxy where stars, gas and dust are more crowded and many new stars form.",
+   "example": "The Sun lies in a small spur between two big arms.",
+   "art": "A pinwheel galaxy with its curved arms marked."
   },
   {
    "term": "Orbit",
@@ -1095,40 +1179,10 @@
    "art": "A small ball going round a larger ball along a curved path."
   },
   {
-   "term": "Mass",
-   "meaning": "How much matter an object holds. A heavier star has more mass.",
-   "example": "A star with 10 times the Sun's mass has 10 times as much matter as the Sun.",
-   "art": "A balance with a small ball on one side and a much bigger ball on the other."
-  },
-  {
-   "term": "Atom",
-   "meaning": "The tiny building block of all matter. A star is made of atoms.",
-   "example": "Gold and iron are made of different kinds of atoms.",
-   "art": "A small ball with a tiny dark centre and a hazy cloud around it."
-  },
-  {
-   "term": "Pressure",
-   "meaning": "How hard something pushes on each bit of a surface. Squeezing a gas raises its pressure.",
-   "example": "A pumped-up tyre holds air at a high pressure.",
-   "art": "A tyre being pumped, with arrows pushing inwards on the air."
-  },
-  {
-   "term": "Gravity",
-   "meaning": "The pull that every object with mass has on every other. It holds stars, galaxies and the Earth together.",
-   "example": "Gravity pulls a gas cloud inward until a star forms.",
-   "art": "A cloud of dots drawn inward by arrows towards a centre."
-  },
-  {
-   "term": "Planet",
-   "meaning": "A big ball that goes round a star and shines only by the star's light. The Earth is a planet.",
-   "example": "Mars is a planet that goes round the Sun.",
-   "art": "A small ball going round a bright star."
-  },
-  {
-   "term": "Big Bang",
-   "meaning": "The start of the universe, about 13.8 billion years ago.",
-   "example": "The Big Bang made almost only hydrogen and helium.",
-   "art": "A bright burst spreading outward."
+   "term": "Blue straggler",
+   "meaning": "A star in an old cluster that looks younger than its neighbours because it merged with another star or took gas from it.",
+   "example": "Many old clusters hold blue stragglers.",
+   "art": "An old cluster of red stars with a few bright blue dots among them."
   }
  ],
  "experiments": [
@@ -1682,7 +1736,7 @@
    "title": "The hazy bottle: how dust dims and reddens a lamp",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you shine a torch through a bottle of water and add milk to make it hazy. You find out how dust between the stars dims and reddens the light of faraway stars.",
+   "context": "In this activity you shine a torch through a bottle of water and add milk to make it hazy. You find out how dust between the stars dims the light of faraway stars, which is why the first maps of the Milky Way went wrong.",
    "materials": [
     {
      "item": "a clear plastic bottle of 1 litre or more, with the label removed and the cap on",
@@ -1832,7 +1886,7 @@
      "caption": "1. Day 1: draw a circle 100 centimetres across with a string. Draw a bulge in the middle."
     },
     {
-     "art": "The disc with the Sun marked as a dot a quarter of the way out, and a small cloud next to it.",
+     "art": "The disc with the Sun marked as a dot about halfway out from the middle, and a small cloud next to it.",
      "caption": "2. Day 2: mark the Sun 26 centimetres from the centre and the Orion Nebula 1.3 centimetres from the Sun."
     },
     {
@@ -2245,33 +2299,33 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A star is 12 light-years away. It flashes brightly tonight. When did the flash really happen?",
+   "p": "Venus often shines brighter than any star in the evening sky. What makes it shine?",
    "opts": [
-    "Tonight, as we see it",
-    "12 days ago",
-    "12 years ago",
-    "12 years from now"
+    "Fusion in its core",
+    "The squeeze of its own gravity",
+    "Sunlight bouncing off its clouds",
+    "Dust glowing round it"
    ],
    "a": 2,
-   "why": "Light from a star 12 light-years away takes 12 years to reach us, so we see the flash 12 years after it happened. If you chose tonight, the light would need to travel at no time at all.",
+   "why": "Venus is a planet, so it shines only because sunlight bounces off its clouds. A star makes its own light by fusion. If you chose fusion, you were thinking of a star.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "A radio signal from probe A takes 20 minutes to reach us. One from probe B takes 4 hours. Which is true?",
+   "p": "A star is 12 light-years away. It flashes brightly tonight. When did the flash really happen?",
    "opts": [
-    "Probe B is 12 times as far",
-    "Probe A is farther",
-    "Both are the same distance",
-    "Probe B is 4 times as far"
+    "12 years ago",
+    "12 days ago",
+    "Tonight, as we see it",
+    "12 years from now"
    ],
    "a": 0,
-   "why": "Signals travel at one speed, so time shows distance. 4 hours is 240 minutes, and 240 divided by 20 is 12. If you chose 4 times, the hours and minutes were not changed to the same unit.",
-   "outcome": 0
+   "why": "Light from a star 12 light-years away takes 12 years to reach us, so we see the flash 12 years after it happened. If you chose tonight, the light would need to travel at no time at all.",
+   "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "A new star is red and shines about 100,000 times as bright as the Sun. Where does it plot?",
+   "p": "A star is red and shines about 100,000 times as bright as the Sun. Where does it plot?",
    "opts": [
     "On the main band beside the Sun",
     "Among the white dwarfs",
@@ -2280,7 +2334,7 @@
    ],
    "a": 3,
    "why": "A cool red star can only shine that bright if it is huge, so it sits high among the giants. A red star on the main band is a faint red dwarf. White dwarfs are hot but very dim.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2293,33 +2347,33 @@
    ],
    "a": 1,
    "why": "If any colour and brightness could occur, the dots would scatter. A band means that mass, and stage of life, set a star's colour and brightness together. Age and distance are not what makes the band.",
-   "outcome": 1
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What happens in the core of the Sun that keeps it shining?",
+   "opts": [
+    "Helium atoms split back into hydrogen",
+    "Gas burns, using air from space",
+    "Hydrogen atoms join to make helium and give out energy",
+    "Gravity pulls light out of the gas"
+   ],
+   "a": 2,
+   "why": "In the core, hydrogen atoms are pushed together so hard that four make one atom of helium. This is fusion, and it gives out heat and light. No fire or air is needed.",
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "Star X has 30 times the Sun's mass. How long does it shine compared with the Sun?",
    "opts": [
-    "Longer, because it has more fuel",
+    "Far shorter, a few million years",
     "About the same",
     "Billions of years longer",
-    "Far shorter, a few million years"
-   ],
-   "a": 3,
-   "why": "Star X has 30 times the fuel but burns it thousands of times faster, so its fuel runs out sooner. Choosing longer counts the fuel and leaves out the speed of burning.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "Why has no red dwarf died yet?",
-   "opts": [
-    "They burn so slowly that they outlast the universe's age so far",
-    "They are too far away to die",
-    "They do not burn any fuel",
-    "Nobody has looked for it"
+    "Longer, because it has more fuel"
    ],
    "a": 0,
-   "why": "A red dwarf uses its fuel so slowly that it can shine for trillions of years. The universe is only 13.8 billion years old, so none has had time to end.",
-   "outcome": 2
+   "why": "Star X has 30 times the fuel but burns it thousands of times faster, so its fuel runs out sooner. Choosing longer counts the fuel and leaves out the speed of burning.",
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2327,12 +2381,12 @@
    "opts": [
     "A star 30 times heavier that exploded",
     "A planet that lit up",
-    "A star about the size of the Sun that shed its layers",
-    "A cloud where a star is about to form"
+    "A cloud where a star is about to form",
+    "A star about the size of the Sun that shed its layers"
    ],
-   "a": 2,
+   "a": 3,
    "why": "A glowing shell with a white dwarf at the centre is the end of a star like the Sun. A star 30 times heavier would leave a neutron star or a black hole after an explosion.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2345,7 +2399,7 @@
    ],
    "a": 1,
    "why": "A heavy star builds iron in its core. Fusing iron takes in energy, so the core collapses and the star explodes. The Sun's core never gets hot enough to go beyond carbon and oxygen.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2353,77 +2407,51 @@
    "opts": [
     "In the Big Bang",
     "In the Earth's core as the Earth formed",
-    "In the Sun's core, as it shines today",
-    "Inside a star, and thrown out when it exploded"
+    "Inside a star, and thrown out when it exploded",
+    "In the Sun's core, as it shines today"
    ],
-   "a": 3,
+   "a": 2,
    "why": "The Big Bang made almost only hydrogen and helium. Iron is made inside stars and spread by explosions. The Earth's core only holds iron that was already there.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "Why could the very first stars not have rocky planets?",
-   "opts": [
-    "Only hydrogen and helium existed, and rock needs heavier atoms",
-    "Planets cannot form near a star",
-    "The first stars were too cold",
-    "Light from the first stars melted rock"
-   ],
-   "a": 0,
-   "why": "Rock is made of oxygen, silicon, iron and other heavy atoms. The first stars had none of them to build a planet from, until stars made them.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
    "p": "Why do we see the Milky Way as a band across the sky?",
    "opts": [
-    "It is a long thin tube of stars",
-    "Dust hides every other direction",
     "We sit inside a flat disc and look along it",
+    "Dust hides every other direction",
+    "It is a long thin tube of stars",
     "It is a glow in the air near the Earth"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Looking along the disc, our view crosses billions of stars. Looking out of the disc, we see few. Aristotle thought the band was a glow in the air, but Galileo's telescope showed that it is stars.",
-   "outcome": 5
+   "outcome": 6
   },
   {
    "t": "mcq",
    "p": "Why do infrared telescopes see the middle of the Milky Way better than ordinary light?",
    "opts": [
     "Infrared is brighter than visible light",
-    "Infrared passes through dust that blocks visible light",
+    "The middle makes only infrared",
     "Dust glows in infrared only",
-    "The middle makes only infrared"
+    "Infrared passes through dust that blocks visible light"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Dust grains take in and bounce away visible light, so the middle is hidden. Infrared has a longer wave and passes through the dust.",
-   "outcome": 6
+   "outcome": 7
   },
   {
    "t": "mcq",
    "p": "Two galaxies pass through each other. Why do almost no stars hit one another?",
    "opts": [
+    "Stars are tiny compared with the gaps between them",
     "Stars push each other away",
-    "Galaxies stop before they meet",
     "Gravity makes stars bounce off",
-    "Stars are tiny compared with the gaps between them"
-   ],
-   "a": 3,
-   "why": "If the Sun were a marble in Chennai, the nearest star would be another marble in Bengaluru. Most of a galaxy is empty space, so stars rarely meet.",
-   "outcome": 7
-  },
-  {
-   "t": "mcq",
-   "p": "Which is the best model for the Milky Way's disc?",
-   "opts": [
-    "A thin plate with a bulge in the middle",
-    "A round ball",
-    "A long thin rod",
-    "A flat sheet with no middle"
+    "Galaxies stop before they meet"
    ],
    "a": 0,
-   "why": "The disc is far wider than it is thick, with a crowded bulge in the middle. We see it as a band because we sit inside it.",
-   "outcome": 5
+   "why": "If the Sun were a marble in Chennai, the nearest star would be another marble in Bengaluru. Most of a galaxy is empty space, so stars rarely meet.",
+   "outcome": 7
   }
  ],
  "worksheets": [
@@ -2445,23 +2473,23 @@
      ],
      "a": 2,
      "why": "Light takes 40 years to cross 40 light-years. A light-second is only about 300,000 kilometres, so it cannot match a 40-year journey.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
-     "p": "Light travels about 300,000 kilometres each ____.",
+     "p": "Light travels about 3 lakh kilometres each ____.",
      "a": [
       "second"
      ],
      "why": "A light-second is the distance light covers in one second. A light-year is the distance it covers in one year.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "A star can look bright in the sky only because it is near, even if it gives out little light.",
      "a": true,
      "why": "True. How bright a star looks depends on both its distance and the light it gives out. A near, modest star can look brighter than a far, powerful one.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "sort",
@@ -2495,7 +2523,7 @@
      ],
      "a": "as given",
      "why": "The Sun and Proxima are on the main band, where stars spend most of their lives. Betelgeuse and Arcturus have swelled. Sirius B is the small hot core of a star like the Sun.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2516,7 +2544,7 @@
      ],
      "a": "as given",
      "why": "A star's colour shows how hot its surface is. Red is the coolest and blue-white is the hottest.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2529,7 +2557,7 @@
      ],
      "a": 0,
      "why": "The lightest stars burn fuel the slowest and live the longest. A star of 0.2 Suns' mass can shine for trillions of years.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "order",
@@ -2543,7 +2571,7 @@
       "A neutron star or black hole"
      ],
      "why": "A heavy star forms in a cloud, shines for a short while, swells, explodes and leaves a neutron star or a black hole.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2556,7 +2584,7 @@
      ],
      "a": 3,
      "why": "The Big Bang made almost only hydrogen and helium. Iron, carbon and gold were made later, inside stars or in explosions and crashes.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2564,20 +2592,26 @@
      "lines": 4,
      "a": "Answers vary. Gold is not made in the Sun or the Earth. It was made in a star explosion or a crash of neutron stars before the Sun formed. The cloud that made the Sun held those atoms.",
      "why": "Atoms heavier than iron are made in violent events. The Sun and the Earth formed from clouds that already held them.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "The Sun sits at the middle of the Milky Way.",
      "a": false,
      "why": "False. The Sun is about halfway out, about 26,000 light-years from the middle.",
-     "outcome": 5
+     "outcome": 6
     },
     {
-     "t": "count",
-     "p": "At 1 millimetre for each light-year, how many metres away is a star 2,000 light-years from us?",
-     "a": 2,
-     "why": "2,000 light-years is 2,000 millimetres, which is 2 metres. Divide millimetres by 1,000 to get metres.",
+     "t": "mcq",
+     "p": "Which of these shines only by the light that a star gives it?",
+     "opts": [
+      "Betelgeuse",
+      "Mars",
+      "Sirius",
+      "Proxima Centauri"
+     ],
+     "a": 1,
+     "why": "Mars is a planet. A planet shines only by the light of a star. Betelgeuse, Sirius and Proxima Centauri are stars that make their own light.",
      "outcome": 0
     },
     {
@@ -2585,14 +2619,14 @@
      "p": "Draw the star plot. Label the giants, the main band and the white dwarfs.",
      "a": "A graph with hot at the left and cool at the right, bright at the top and dim at the bottom. The main band runs from top left to bottom right. Giants are at the top right. White dwarfs are at the bottom left.",
      "why": "The three groups sit in set places on the graph, because colour and brightness depend on a star's size and stage.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "draw",
      "p": "Draw a heavy star as an onion, with its layers from the hydrogen outside to the iron core inside.",
      "a": "An onion with layers labelled hydrogen, helium, carbon, oxygen, silicon and an iron core at the centre.",
      "why": "A heavy star fuses heavier and heavier atoms in layers, and the iron core is where fusion stops giving out energy.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2610,14 +2644,16 @@
      "ask": "Can both views be true? What would you call it, and why?",
      "a": "Answers vary. Both can be true: the atoms go on while the star as we knew it ends. A good answer says what it is that ends and what goes on.",
      "why": "Science says what happens to the atoms. Whether to call it death is a choice of words, and many views are fair.",
-     "outcome": 3
+     "outcome": 4
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out? Bulge, halo, disc, blue straggler.",
-     "a": "Blue straggler",
-     "why": "The bulge, halo and disc are parts of a galaxy. A blue straggler is a single star in an old cluster.",
-     "outcome": 5
+     "t": "fill",
+     "p": "Four atoms of ____ join in a star's core to make one atom of helium.",
+     "a": [
+      "hydrogen"
+     ],
+     "why": "This joining is called fusion, and it gives out the heat and light of the star. Hydrogen is the fuel of a star.",
+     "outcome": 3
     }
    ]
   },
@@ -2632,14 +2668,14 @@
      "t": "mcq",
      "p": "A cluster's main band stops at stars of 3 times the Sun's mass. About how old is the cluster?",
      "opts": [
-      "About 10 million years",
       "About 600 million years",
+      "About 10 million years",
       "About 10 billion years",
       "About 100 billion years"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A star of 3 Suns lives about 640 million years. Stars heavier than that are gone, so the band ends there. The cluster is about as old as that star's life.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -2648,27 +2684,27 @@
       "32"
      ],
      "why": "It has 4 times the fuel and burns it 128 times as fast. So its life is 4 divided by 128, which is 1 over 32. Its life is one thirty-second of the Sun's 10 billion years, about 300 million years.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A star twice as heavy as the Sun has twice the fuel, so it lives twice as long.",
      "a": false,
      "why": "False. It has twice the fuel but shines about 11 times as bright, so it uses its fuel up faster. Its life is about one fifth of the Sun's.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
-     "p": "A white dwarf and a neutron star both have about the Sun's mass. Which is packed more tightly?",
+     "p": "A white dwarf is as wide as the Earth. A neutron star holds more mass than the Sun in a ball 20 kilometres wide. Which is packed more tightly?",
      "opts": [
-      "The white dwarf, as wide as a city",
-      "The white dwarf, as wide as a coconut",
+      "The white dwarf, because it is wider",
       "They are packed equally",
-      "The neutron star, as wide as a city"
+      "Neither, because both are empty",
+      "The neutron star, in a far smaller ball"
      ],
      "a": 3,
-     "why": "A white dwarf is as wide as the Earth. A neutron star holds about the same mass in about 20 kilometres, so it is far more tightly packed.",
-     "outcome": 3
+     "why": "A neutron star squeezes at least as much matter as the Sun into a ball the size of a city. The white dwarf holds about half the Sun's mass in a ball as wide as the Earth.",
+     "outcome": 4
     },
     {
      "t": "match",
@@ -2693,7 +2729,7 @@
      ],
      "a": "as given",
      "why": "Hydrogen came first. Stars made the heavier atoms and spread them. Where most gold comes from is still argued.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -2722,7 +2758,7 @@
      ],
      "a": "as given",
      "why": "The first two come from many stars and clusters. The last two are open questions.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "order",
@@ -2735,27 +2771,33 @@
       "The Andromeda galaxy"
      ],
      "why": "The Moon is about 1.3 light-seconds away, the Sun about 8 light-minutes, Neptune about 4 light-hours, Proxima 4.24 light-years and Andromeda 2.5 million light-years.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
      "p": "If the Milky Way's disc were as wide as a 100-metre pitch, about how thick would it be?",
      "opts": [
-      "About 1 metre",
       "About 10 centimetres",
+      "About 1 metre",
       "About 10 metres",
       "About 50 metres"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The disc is about 100,000 light-years wide and about 1,000 light-years thick, which is a ratio of 100 to 1.",
-     "outcome": 5
+     "outcome": 6
     },
     {
-     "t": "count",
-     "p": "The Sun moves at 220 kilometres each second. How many kilometres is that in one hour?",
-     "a": 792000,
-     "why": "220 times 3,600 seconds is 792,000 kilometres, or about 800,000.",
-     "outcome": 5
+     "t": "mcq",
+     "p": "A ball of gas has 40 times the mass of Jupiter. Which name fits it best?",
+     "opts": [
+      "A planet",
+      "A red giant",
+      "A brown dwarf",
+      "A white dwarf"
+     ],
+     "a": 2,
+     "why": "Between about 13 and 80 times Jupiter's mass, a ball is too light to fuse ordinary hydrogen but heavier than a planet. Astronomers do not agree on where exactly to draw the line.",
+     "outcome": 0
     },
     {
      "t": "write",
@@ -2763,27 +2805,27 @@
      "lines": 3,
      "a": "Answers vary. Dust dims distant stars, so the counts stopped at about the same distance in every direction. The Sun looked central because nothing beyond the dust could be counted.",
      "why": "Dust blocks visible light, so the dimming hid the true edge. Radio and infrared light later showed the real shape.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "draw",
      "p": "Draw the Milky Way from the side and from above. Mark where the Sun is in each.",
      "a": "A side view like a thin plate with a bulge, and a top view like a spiral with a bar. The Sun is marked about halfway out, in the disc.",
      "why": "The Sun sits in the disc, about halfway out from the middle.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
      "p": "Why were old, tight clusters above and below the disc useful for finding the centre?",
      "opts": [
-      "They are the brightest things in the sky",
-      "They sit exactly at the centre",
       "Little dust hides them, so they can be seen far away",
+      "They sit exactly at the centre",
+      "They are the brightest things in the sky",
       "They never move"
      ],
-     "a": 2,
+     "a": 0,
      "why": "Harlow Shapley found these clusters centred on a point in Sagittarius. Dust is thin above and below the disc, so he could see them from afar.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "truefalse",
@@ -2815,7 +2857,7 @@
      "p": "Which is the odd one out? White dwarf, neutron star, black hole, red giant.",
      "a": "Red giant",
      "why": "A white dwarf, a neutron star and a black hole are what is left when a star has ended. A red giant is still shining by fusion.",
-     "outcome": 3
+     "outcome": 4
     }
    ]
   },
@@ -2837,21 +2879,21 @@
      ],
      "a": 3,
      "why": "The star shines about 36,000 times as bright, so the fuel goes much faster, and its life is only a few million years. Counting only the fuel leaves out the burning speed.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "A 5-Sun star shines 100 times as bright. The Sun lives 10,000 million years. How many million years does the star live?",
      "a": 500,
      "why": "It has 5 times the fuel and burns it 100 times as fast. So its life is 5 divided by 100, which is one twentieth of the Sun's. 10,000 million divided by 20 is 500 million years.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A black hole with the Sun's mass would pull the Earth just as hard as the Sun does now.",
      "a": true,
      "why": "True. Gravity depends on mass and distance. The Earth would keep its orbit.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2864,7 +2906,7 @@
      ],
      "a": 1,
      "why": "One neutron star crash in 2017 made gold. But gold is also found in very old stars, so another source, such as a rare supernova, may share the work.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2872,7 +2914,7 @@
      "lines": 4,
      "a": "Answers vary. A jam stays at a junction while cars come and go. An arm is a place where stars crowd, and stars move in and out of it.",
      "why": "Waves of crowding last while their parts are replaced.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "order",
@@ -2885,7 +2927,7 @@
       "Measuring more than 1.8 billion stars with Gaia"
      ],
      "why": "Each step corrected the one before it. Dust explained why the first maps were wrong, and radio and infrared light saw through the dust.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "match",
@@ -2906,7 +2948,7 @@
      ],
      "a": "as given",
      "why": "Radio waves and infrared pass through dust. Visible light is best for stars not hidden by dust.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2919,7 +2961,7 @@
      ],
      "a": 2,
      "why": "Heavy blue stars live only a few million years. If they are still on the band, the cluster must be young.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -2948,7 +2990,7 @@
      ],
      "a": "as given",
      "why": "Stars above about 8 Suns end in a supernova. Lighter stars shed a shell and leave a white dwarf.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2966,7 +3008,7 @@
      "ask": "What evidence would settle it?",
      "a": "Answers vary. A good answer asks for more crashes seen, or heavy atoms measured in more old stars.",
      "why": "This is an open question. Each side has real evidence, and neither is a straw man.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2974,7 +3016,7 @@
      "lines": 4,
      "a": "Answers vary. A star whose light left it long ago may have changed or ended since. Its light takes years or centuries to reach us.",
      "why": "Light takes time to cross space, so we see stars as they were.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "draw",
@@ -2994,21 +3036,27 @@
      ],
      "a": 0,
      "why": "A star of 1.5 Suns lives about 3.6 billion years, so it has gone. Stars lighter than the Sun live longer than 12 billion years.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "count",
      "p": "A supernova seen in 1054 CE was 6,500 light-years away. How many years before 1054 CE did it explode?",
      "a": 6500,
      "why": "Its light needed 6,500 years to reach us, so the star exploded 6,500 years before people saw it.",
-     "outcome": 0
+     "outcome": 1
     },
     {
-     "t": "odd",
-     "p": "Which is the odd one out? Ring Nebula, Crab Nebula, Veil Nebula, Orion Nebula.",
-     "a": "Orion Nebula",
-     "why": "The Ring, Crab and Veil Nebulae are clouds left by dying stars. The Orion Nebula is a nursery where stars are being born.",
-     "outcome": 3
+     "t": "mcq",
+     "p": "Jocelyn Bell saw a tiny beat every 1.3 seconds on her chart. What sends such a beat?",
+     "opts": [
+      "A galaxy passing through another",
+      "A white dwarf slowly cooling",
+      "A red giant swelling and shrinking",
+      "A spinning neutron star, whose beam sweeps past the Earth"
+     ],
+     "a": 3,
+     "why": "A spinning neutron star sends narrow beams of radio waves. Each time a beam sweeps past the Earth, a radio telescope catches a blink. Such a star is called a pulsar.",
+     "outcome": 4
     }
    ]
   }
@@ -3165,6 +3213,10 @@
   {
    "text": "Look at the colour of a red traffic light seen through a misty windscreen, or of the sky glow after sunset. Never look straight at the Sun, even when it is low. Haze and dust take out the blue light and leave the red, as dust between the stars does.",
    "art": "A low orange Sun behind a haze over a city skyline."
+  },
+  {
+   "text": "On a clear evening in December or January, find Orion. The red star at his shoulder is Betelgeuse, the nakshatra Ardra. The blue-white star at his foot is Rigel. Say which of the two has the hotter surface, and why you think so.",
+   "art": "The figure of Orion with a red star at the shoulder and a blue-white star at the foot."
   }
  ],
  "applications": [
@@ -3181,7 +3233,8 @@
   "Pick one thing from your kitchen. Which star do you think its atoms came from?",
   "A spiral arm stays while the stars in it keep moving. What else do you know that stays while its parts change?",
   "If you could not step outside your street to see it, how would you draw a map of it? What could fool your map?",
-  "Is a star that ends a death or a change? What would you say, and why?"
+  "Is a star that ends a death or a change? What would you say, and why?",
+  "Jocelyn Bell noticed the first pulsar, and the prize went to other people. How would you share credit in a team?"
  ],
  "jokes": [
   {
@@ -3189,8 +3242,8 @@
    "a": "About a billion tonnes. Please do not stir your chai with it."
   },
   {
-   "j": "Why did the Sun not need to go to college?",
-   "a": "It already has about 5,500 degrees."
+   "j": "What did the astronomer say about a very hot star that was also very small?",
+   "a": "'It is a white dwarf, so small and yet so hot.'"
   },
   {
    "j": "Why is a spiral galaxy like a dosa?",
@@ -3213,8 +3266,8 @@
    "a": "It may take trillions of years to get to the end."
   },
   {
-   "j": "Why do the stars in a cluster never argue about who is older?",
-   "a": "They were all born on the same day."
+   "j": "How can an astronomer tell that the stars in a cluster are the same age?",
+   "a": "Only their masses differ, so the heavy ones have gone first."
   },
   {
    "j": "Which sweet is also a galaxy?",
@@ -3385,5 +3438,5 @@
    ]
   ]
  },
- "cards_mins": 20
+ "cards_mins": 28
 }

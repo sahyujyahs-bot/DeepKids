@@ -2,7 +2,7 @@
  "id": "sci.chemistry.equilibrium.L5",
  "title": "Reactions that go both ways: how a balance settles, and how to tip it",
  "level": 5,
- "cards_mins": 12,
+ "cards_mins": 20,
  "summary": {
   "text": "Stir salt into water and it disappears, until a point where no more will go in. From then on the water looks still, yet salt is leaving the heap and landing on it at the same speed. Many reactions do the same, running forwards and backwards at once and settling where the two speeds match. In this lesson you build such a balance from two tumblers and two straws, and watch a salt crystal change shape without changing weight. Then you learn the rule for tipping a balance, and see it at work in a factory, a cave, your blood and the sea.",
   "art": "A girl moving water between two tumblers with a wide straw and a thin straw, with the water levels marked."
@@ -24,111 +24,165 @@
  "terms": [
   {
    "term": "Reaction",
-   "meaning": "A change in which substances swap their pieces around and come out as different substances.",
+   "meaning": "A reaction is a change in which substances swap their pieces around and come out as different substances.",
    "example": "Vinegar poured on cooking soda reacts, and the fizz is a new gas.",
-   "art": "Two labelled jars pouring into one, with bubbles rising."
+   "art": "A simple labelled picture for the word 'Reaction': Vinegar poured on cooking soda reacts, and the fizz is a new gas."
+  },
+  {
+   "term": "Product",
+   "meaning": "A product is a new substance made in a reaction.",
+   "example": "The fizz of vinegar on cooking soda is a new gas, and the gas is a product.",
+   "art": "A simple labelled picture for the word 'Product': The fizz of vinegar on cooking soda is a new gas, and the gas is a product."
   },
   {
    "term": "Reversible reaction",
-   "meaning": "A reaction whose products can turn back into what they were made from, in the same conditions.",
+   "meaning": "A reversible reaction is one whose products can turn back into the substances they were made from.",
    "example": "Hydrated copper sulphate turns white when heated and blue again when water is added.",
-   "art": "An arrow pointing right above an arrow pointing left, between two jars."
-  },
-  {
-   "term": "Rate",
-   "meaning": "How fast a reaction goes. It is measured as an amount changed in a stretch of time.",
-   "example": "A rate of two grams a minute means two grams change every minute.",
-   "art": "A stopwatch beside a jar with a measuring scale up its side."
-  },
-  {
-   "term": "Equilibrium",
-   "meaning": "The settled state a reversible reaction reaches, where the forward rate and the backward rate are the same. Nothing is seen to change, and both directions are still running.",
-   "example": "In a sealed bottle of fizzy drink, gas keeps leaving the liquid and returning to it at the same speed, so the bubbles seem still.",
-   "art": "Two arrows of exactly equal length pointing opposite ways."
-  },
-  {
-   "term": "Settling point",
-   "meaning": "How far a reaction has gone when it reaches its balance. Some reactions settle with nearly everything turned, others with hardly any.",
-   "example": "Two reactions in the same conditions can settle at quite different points.",
-   "art": "A sliding marker on a bar labelled at one end start and at the other end finished."
-  },
-  {
-   "term": "Dissolve",
-   "meaning": "To break up into pieces so small that they spread through a liquid and cannot be seen.",
-   "example": "Salt dissolves in water, and sand does not.",
-   "art": "Grains breaking into dots that spread through a glass."
-  },
-  {
-   "term": "Saturated solution",
-   "meaning": "A solution holding as much of a substance as it can at that temperature, with undissolved solid sitting in it.",
-   "example": "Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water.",
-   "art": "A glass of clear liquid with a small heap of grains resting at the bottom."
-  },
-  {
-   "term": "Solubility",
-   "meaning": "The amount of a substance that will dissolve in a given amount of liquid at a given temperature.",
-   "example": "The solubility of table salt in water is 36 grams per 100 grams at 25 degrees Celsius.",
-   "art": "A balance pan of grains beside a measuring jug of water."
-  },
-  {
-   "term": "Concentration",
-   "meaning": "How crowded a substance is in a mixture. More of it in the same space means a higher concentration.",
-   "example": "Two spoons of squash in a glass make a higher concentration than one.",
-   "art": "Two glasses drawn with dots, one crowded and one sparse."
-  },
-  {
-   "term": "Catalyst",
-   "meaning": "Something that makes a reaction go faster without being used up by it.",
-   "example": "Iron is the catalyst used for making ammonia in a factory.",
-   "art": "A small grey lump sitting in a tube with arrows speeding past it."
-  },
-  {
-   "term": "Yield",
-   "meaning": "How much of the wanted substance you actually get out of a reaction.",
-   "example": "An ammonia plant gets about 15 parts out of every 100 on each pass through.",
-   "art": "A funnel with a measured amount coming out of the bottom."
-  },
-  {
-   "term": "Ammonia",
-   "meaning": "A gas made of nitrogen and hydrogen. Fertiliser for crops is made from it.",
-   "example": "Factories make ammonia from nitrogen in the air and hydrogen.",
-   "art": "A flask with a nitrogen atom joined to three hydrogen atoms."
-  },
-  {
-   "term": "Le Chatelier's rule",
-   "meaning": "A guide that says a settled reaction which is pushed will move in whichever direction undoes some of the push.",
-   "example": "Pour in extra of a starting substance and the reaction uses some of the extra up.",
-   "art": "A see-saw with a hand pressing one side and the plank tilting back."
+   "art": "A simple labelled picture for the word 'Reversible reaction': Hydrated copper sulphate turns white when heated and blue again when water is added."
   },
   {
    "term": "Closed container",
-   "meaning": "A container nothing can get into or out of. Balances only settle properly in one.",
+   "meaning": "A closed container is one that nothing can get into or out of, and a balance only settles properly in one.",
    "example": "A stoppered flask is closed, and an open pan on a stove is not.",
-   "art": "A flask with a stopper beside an open pan, one ticked and one crossed."
+   "art": "A simple labelled picture for the word 'Closed container': A stoppered flask is closed, and an open pan on a stove is not."
   },
   {
-   "term": "Haemoglobin",
-   "meaning": "The red substance in blood that picks up oxygen in the lungs and lets it go in the rest of the body.",
-   "example": "The red of your blood comes from haemoglobin.",
-   "art": "A red blood cell with small circles joining and leaving it."
+   "term": "Rate",
+   "meaning": "The rate of a reaction is how fast it goes, measured as an amount changed in a stretch of time.",
+   "example": "A rate of two grams a minute means two grams change every minute.",
+   "art": "A simple labelled picture for the word 'Rate': A rate of two grams a minute means two grams change every minute."
+  },
+  {
+   "term": "Equilibrium",
+   "meaning": "Equilibrium is the settled state where the forward and backward rates are equal, so the amounts hold steady.",
+   "example": "In a sealed bottle of fizzy drink, gas keeps leaving the liquid and returning to it at the same speed, so the bubbles seem still.",
+   "art": "A simple labelled picture for the word 'Equilibrium': In a sealed bottle of fizzy drink, gas keeps leaving the liquid and returning to it at the same speed, so the bubbles seem still."
+  },
+  {
+   "term": "Settling point",
+   "meaning": "The settling point is how far a reaction has gone when it reaches its balance.",
+   "example": "Some reactions settle with nearly everything turned into product, and others settle with hardly any.",
+   "art": "A simple labelled picture for the word 'Settling point': Some reactions settle with nearly everything turned into product, and others settle with hardly any."
+  },
+  {
+   "term": "Equilibrium constant",
+   "meaning": "The equilibrium constant is the one number chemists write for a reaction's settling point at a given temperature.",
+   "example": "Two reactions at the same temperature can have very different equilibrium constants.",
+   "art": "A simple labelled picture for the word 'Equilibrium constant': Two reactions at the same temperature can have very different equilibrium constants."
+  },
+  {
+   "term": "Marked atom",
+   "meaning": "A marked atom is an atom that instruments can follow, because it is slightly heavier than usual or gives out faint rays.",
+   "example": "Marked atoms added to a settled mixture turn up on both sides.",
+   "art": "A simple labelled picture for the word 'Marked atom': Marked atoms added to a settled mixture turn up on both sides."
   },
   {
    "term": "Atom",
-   "meaning": "One of the tiny pieces that all ordinary stuff is built from. Atoms join together to make salt, water and you.",
+   "meaning": "An atom is one of the tiny pieces that all ordinary stuff is built from.",
    "example": "A single grain of table salt holds far more atoms than there are people on Earth.",
-   "art": "A grid of small balls in two colours, drawn as a cube."
+   "art": "A simple labelled picture for the word 'Atom': A single grain of table salt holds far more atoms than there are people on Earth."
+  },
+  {
+   "term": "Electron",
+   "meaning": "An electron is a very light piece of an atom with negative charge.",
+   "example": "Atoms in a hot star keep losing electrons and getting them back.",
+   "art": "A simple labelled picture for the word 'Electron': Atoms in a hot star keep losing electrons and getting them back."
+  },
+  {
+   "term": "Dissolve",
+   "meaning": "To dissolve is to break up into pieces so small that they spread through a liquid and cannot be seen.",
+   "example": "Salt dissolves in water, and sand does not.",
+   "art": "A simple labelled picture for the word 'Dissolve': Salt dissolves in water, and sand does not."
+  },
+  {
+   "term": "Saturated solution",
+   "meaning": "A saturated solution is one where solid dissolves and lands back at the same speed.",
+   "example": "Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water.",
+   "art": "A simple labelled picture for the word 'Saturated solution': Water at 25 degrees Celsius goes no further than 36 grams of salt for every 100 grams of water."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A crystal is a solid whose pieces sit in a regular pattern, such as a grain of salt.",
+   "example": "A crystal of rock salt has sharp corners and flat faces.",
+   "art": "A simple labelled picture for the word 'Crystal': A crystal of rock salt has sharp corners and flat faces."
+  },
+  {
+   "term": "Le Chatelier's rule",
+   "meaning": "Le Chatelier's rule says that a settled reaction which is pushed will move in whichever direction undoes part of the push.",
+   "example": "Pour in extra of a starting substance and the reaction uses some of the extra up.",
+   "art": "A simple labelled picture for the word 'Le Chatelier's rule': Pour in extra of a starting substance and the reaction uses some of the extra up."
   },
   {
    "term": "Pressure",
-   "meaning": "How hard something is being pressed from all sides. Pushing gas into a smaller space raises its pressure.",
+   "meaning": "Pressure is how hard a gas presses on the walls of its container, and squeezing a gas into less room raises it.",
    "example": "A cycle pump raises the pressure inside a tyre until the tyre goes hard.",
-   "art": "A hand pressing the plunger of a syringe, with the air inside drawn more crowded."
+   "art": "A simple labelled picture for the word 'Pressure': A cycle pump raises the pressure inside a tyre until the tyre goes hard."
+  },
+  {
+   "term": "Catalyst",
+   "meaning": "A catalyst is something that makes a reaction go faster without being used up, and it leaves the settling point alone.",
+   "example": "Iron is the catalyst used for making ammonia in a factory.",
+   "art": "A simple labelled picture for the word 'Catalyst': Iron is the catalyst used for making ammonia in a factory."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "An enzyme is a catalyst made by a living being, which makes one reaction in a body go faster.",
+   "example": "An enzyme in saliva speeds up the breaking down of starch.",
+   "art": "A simple labelled picture for the word 'Enzyme': An enzyme in saliva speeds up the breaking down of starch."
+  },
+  {
+   "term": "Ammonia",
+   "meaning": "Ammonia is a gas made of nitrogen and hydrogen, and fertiliser for crops is made from it.",
+   "example": "Factories make ammonia from nitrogen in the air and hydrogen.",
+   "art": "A simple labelled picture for the word 'Ammonia': Factories make ammonia from nitrogen in the air and hydrogen."
+  },
+  {
+   "term": "Fertiliser",
+   "meaning": "A fertiliser is a substance added to soil to give plants the nitrogen and other food they need.",
+   "example": "Much fertiliser is made from ammonia.",
+   "art": "A simple labelled picture for the word 'Fertiliser': Much fertiliser is made from ammonia."
+  },
+  {
+   "term": "Limestone",
+   "meaning": "Limestone is a rock made of the same chalky substance as shells.",
+   "example": "Rainwater with carbon dioxide in it slowly dissolves limestone and hollows out caves.",
+   "art": "A simple labelled picture for the word 'Limestone': Rainwater with carbon dioxide in it slowly dissolves limestone and hollows out caves."
+  },
+  {
+   "term": "Stalactite",
+   "meaning": "A stalactite is a stone icicle that grows down from the roof of a cave as drops of water leave a little rock behind.",
+   "example": "A stalactite often grows less than a millimetre in a year.",
+   "art": "A simple labelled picture for the word 'Stalactite': A stalactite often grows less than a millimetre in a year."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "Carbon dioxide is the gas you breathe out, made of one carbon atom and two oxygen atoms.",
+   "example": "Rainwater picks up carbon dioxide as it soaks through soil.",
+   "art": "A simple labelled picture for the word 'Carbon dioxide': Rainwater picks up carbon dioxide as it soaks through soil."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "Haemoglobin is the red substance in blood that picks up oxygen in the lungs and lets it go in the rest of the body.",
+   "example": "The red of your blood comes from haemoglobin.",
+   "art": "A simple labelled picture for the word 'Haemoglobin': The red of your blood comes from haemoglobin."
   },
   {
    "term": "Acid",
-   "meaning": "A substance that tastes sour, turns certain dyes a particular colour, and reacts with chalk and with metals.",
-   "example": "Lemon juice and vinegar are both acids that are safe to taste.",
-   "art": "A cut lemon beside a strip of paper that has changed colour."
+   "meaning": "An acid is a sour substance that turns certain dyes a particular colour and reacts with chalk and with metals.",
+   "example": "Lemon juice and vinegar are both acids that we use in food.",
+   "art": "A simple labelled picture for the word 'Acid': Lemon juice and vinegar are both acids that we use in food."
+  },
+  {
+   "term": "pH",
+   "meaning": "The pH is a number that tells how acid a liquid is, and a lower number means more acid.",
+   "example": "The sea's surface has fallen by about 0.1 on the pH scale.",
+   "art": "A simple labelled picture for the word 'pH': The sea's surface has fallen by about 0.1 on the pH scale."
+  },
+  {
+   "term": "Steady state",
+   "meaning": "A steady state is a level that holds still only because things keep flowing through it, unlike a balance.",
+   "example": "A bucket with a small hole holds its level under a running tap, and empties when the tap is turned off.",
+   "art": "A simple labelled picture for the word 'Steady state': A bucket with a small hole holds its level under a running tap, and empties when the tap is turned off."
   }
  ],
  "explanations": [
@@ -607,7 +661,7 @@
   {
    "id": "e1",
    "title": "The Two Straw Transfer: build a balance you can watch",
-   "mins": 50,
+   "mins": 55,
    "days": 1,
    "context": "In this experiment two tumblers stand for the two sides of a reaction. Water stands for the stuff being changed. A wide straw moves water from A to B and a thin straw moves it back, over and over. Each straw lifts a column of water as tall as the water in its tumbler, so a fuller tumbler loses more each round. The levels settle and stop changing while both straws keep working. Then you swap a straw and watch the balance move to a new place.",
    "question": "Will the two levels settle and hold steady even though you never stop moving water between them?",
@@ -735,7 +789,7 @@
   {
    "id": "e2",
    "title": "The Crystal That Keeps Busy: three days with a saturated jar",
-   "mins": 47,
+   "mins": 45,
    "days": 3,
    "context": "In this experiment you make a saturated salt solution and drop one large crystal of rock salt into it. Then you leave it alone in a covered jar for three days. If dissolving had simply stopped, nothing at all should happen. What you find is that the crystal has changed shape while the weight of solid has stayed within about a gram. That is what tells you both directions are still running.",
    "question": "Can a crystal change shape while sitting in a solution that will not dissolve any more of it?",
@@ -750,7 +804,7 @@
    "schedule": [
     {
      "day": 1,
-     "mins": 25,
+     "mins": 23,
      "what": "make the saturated solution, weigh and draw the crystal, put it in and cover the jar."
     },
     {
@@ -929,7 +983,7 @@
       {
        "q": "Which pushes can you use for a card where nothing moves?",
        "good": [
-        "Adding a catalyst, adding more of a solid, squeezing when both sides have the same number of gas pieces, or leaving it alone."
+        "Adding a catalyst, squeezing when both sides have the same number of gas pieces, adding marked atoms, or leaving it alone."
        ]
       }
      ],
@@ -945,14 +999,14 @@
      "kid": "Test your cards and talk through the ones that were missed.",
      "check": {
       "t": "mcq",
-      "q": "Why does adding more of a solid to this reaction change nothing?",
+      "q": "Why does adding a catalyst leave the final amounts alone?",
       "options": [
-       "Solids never react",
-       "The solid is a catalyst",
-       "Its crowding stays the same, however much you add"
+       "It speeds both directions by the same amount",
+       "It is used up at once",
+       "It works only backwards"
       ],
-      "a": 2,
-      "why": "Adding more of a solid does not change how crowded it is."
+      "a": 0,
+      "why": "A catalyst raises the forward and backward rates together, so they become equal at the same place."
      }
     }
    ]
@@ -1158,8 +1212,8 @@
        "b": "No change. Both sides take the same room, so squeezing gives neither side an advantage."
       },
       {
-       "f": "A lump of solid is added to a reaction that already has solid in it.",
-       "b": "No change. A solid is just as crowded whether there is a little of it or a lot."
+       "f": "A tiny amount of one substance made with marked atoms is added to a settled mixture.",
+       "b": "No change in the totals. Marked atoms turn up on both sides, so both directions are still running."
       },
       {
        "f": "The lid is taken off and a gas product escapes.",
@@ -1518,10 +1572,11 @@
      "p": "What is happening in a reaction that has settled?",
      "opts": [
       "Nothing is happening at all",
+      "Only the forward direction runs",
       "Both directions run at the same rate",
-      "Only the forward direction runs"
+      "Only the backward direction runs"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Equal rates each way is what makes the amounts hold steady.",
      "outcome": 0
     },
@@ -1546,10 +1601,11 @@
      "p": "A solution that will dissolve no more of a substance is called:",
      "opts": [
       "Reversible",
+      "Saturated",
       "Catalysed",
-      "Saturated"
+      "Dissolved"
      ],
-     "a": 2,
+     "a": 1,
      "why": "Saturated means the dissolving and the coming back out run at the same rate.",
      "outcome": 2
     },
@@ -1564,11 +1620,12 @@
      "t": "mcq",
      "p": "More of a starting substance is added to a settled reaction. What happens?",
      "opts": [
-      "More product forms",
+      "The reaction runs backwards only",
       "Less product forms",
-      "Nothing changes"
+      "Nothing changes",
+      "More product forms"
      ],
-     "a": 0,
+     "a": 3,
      "why": "The forward direction speeds up until the rates match again at a new point.",
      "outcome": 3
     },
@@ -1576,11 +1633,12 @@
      "t": "mcq",
      "p": "A catalyst is added to a settled reaction. What happens to the amount of product?",
      "opts": [
-      "It goes up",
+      "It stays the same",
       "It goes down",
-      "It stays the same"
+      "It goes up",
+      "It falls at first and then rises"
      ],
-     "a": 2,
+     "a": 0,
      "why": "A catalyst speeds both directions equally, so the settling point does not move.",
      "outcome": 4
     },
@@ -1638,7 +1696,7 @@
        "Does not move it"
       ],
       [
-       "Adding more of a solid",
+       "Squeezing a reaction with the same number of gas molecules on both sides",
        "Does not move it"
       ],
       [
@@ -1655,10 +1713,11 @@
      "p": "Why does a salt pan keep making salt instead of settling?",
      "opts": [
       "Salt is added every day",
+      "The sea water is heated",
       "The sun keeps taking water away",
-      "The sea water is heated"
+      "The pan is cooled at night"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Taking water away crowds what is left, so more salt has to come out.",
      "outcome": 5
     },
@@ -1672,20 +1731,21 @@
     },
     {
      "t": "draw",
-     "p": "Draw two tumblers with a wide straw and a thin straw, and mark where the water levels settle.",
-     "a": "A drawing with the thin straw tumbler holding the higher level.",
-     "why": "The tumbler that gets the thin straw ends up fuller, because its straw lifts less each time.",
-     "outcome": 0
+     "p": "Draw tumblers A and B, with a wide straw in A and a thin straw in B. Mark where the levels settle.",
+     "a": "B's level is about 4 times as high as A's, with the thin straw standing in the fuller tumbler B.",
+     "why": "A thin straw lifts less water, so it needs a taller column to match the wide straw. B settles about 4 times as high as A.",
+     "outcome": 1
     },
     {
      "t": "mcq",
      "p": "In the Two Straw Transfer, what shows that the balance has been reached?",
      "opts": [
-      "The levels stop changing",
       "The straws stop moving",
-      "One tumbler empties"
+      "The levels stop changing",
+      "One tumbler empties",
+      "Both tumblers hold the same amount"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The straws never stop, which is the whole point of the model.",
      "outcome": 0
     },
@@ -1711,11 +1771,12 @@
      "t": "mcq",
      "p": "At the start of a reversible reaction, which direction is faster?",
      "opts": [
-      "The backward one",
+      "The forward one",
       "They start equal",
-      "The forward one"
+      "The backward one",
+      "Neither moves at the start"
      ],
-     "a": 2,
+     "a": 0,
      "why": "There is plenty to work with forwards and almost nothing to come back.",
      "outcome": 0
     },
@@ -1739,11 +1800,12 @@
      "t": "mcq",
      "p": "Which of these changes the settling point itself rather than just shifting along it?",
      "opts": [
-      "Changing the temperature",
+      "Adding more of a starting substance",
       "Adding a catalyst",
-      "Adding a solid"
+      "Changing the temperature",
+      "Stirring harder"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Heat changes the two rates by different amounts, so the point itself moves.",
      "outcome": 3
     },
@@ -1765,7 +1827,8 @@
      "opts": [
       "The colour keeps changing",
       "Marked atoms turn up on both sides",
-      "The container gets warm"
+      "The container gets warm",
+      "The container gets heavier"
      ],
      "a": 1,
      "why": "A marked atom could only cross over if the reaction were still working.",
@@ -1790,13 +1853,14 @@
      "t": "mcq",
      "p": "Why does an ammonia plant not simply run cold to get more ammonia?",
      "opts": [
-      "It would take far too long",
+      "Cold makes the gas leak",
       "Cold breaks the catalyst",
-      "Cold gives less ammonia"
+      "Cold gives less ammonia",
+      "It would take far too long"
      ],
-     "a": 0,
+     "a": 3,
      "why": "Cooling helps the settling point and ruins the speed.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "match",
@@ -1812,7 +1876,7 @@
       ],
       [
        "Claude Berthollet",
-       "Noticed salt deposits beside Egyptian soda lakes"
+       "Saw a reaction running backwards beside the soda lakes of Egypt"
       ]
      ],
      "a": "pairs as given",
@@ -1886,15 +1950,16 @@
     },
     {
      "t": "mcq",
-     "p": "Why can a balance only settle properly in a closed container?",
+     "p": "A candle flame holds the same size for minutes. What kind of state is it?",
      "opts": [
-      "Open containers are colder",
-      "Air stops the reaction",
-      "In an open one something keeps escaping"
+      "A steady state, fed by wax and air",
+      "A balance, like the tumblers",
+      "A saturated solution",
+      "A closed container"
      ],
-     "a": 2,
-     "why": "Anything that escapes never gets the chance to go back.",
-     "outcome": 1
+     "a": 0,
+     "why": "Wax and air flow in and heat flows out, so the flame holds only while it is fed. A balance needs nothing to flow through it.",
+     "outcome": 6
     }
    ]
   },
@@ -1910,7 +1975,8 @@
      "opts": [
       "One has more water in it",
       "Each reaction has its own settling point",
-      "One was stirred harder"
+      "One was stirred harder",
+      "One was started a day earlier"
      ],
      "a": 1,
      "why": "The settling point is a fact about the reaction itself.",
@@ -1928,11 +1994,12 @@
      "t": "mcq",
      "p": "Haemoglobin loosens its hold on oxygen in a working muscle. What pushed it?",
      "opts": [
-      "Carbon dioxide making the blood more acid",
+      "The lungs filling with air",
       "The muscle getting warmer",
-      "The blood moving faster"
+      "The blood moving faster",
+      "Carbon dioxide making the blood more acid"
      ],
-     "a": 0,
+     "a": 3,
      "why": "The acidity shift is what tips that balance.",
      "outcome": 5
     },
@@ -1952,7 +2019,7 @@
      "ask": "Can both of these be true at once? Say how.",
      "a": "Both can be true at once. Schrodinger means the whole body, and the chemists mean single reactions inside it.",
      "why": "Schrodinger is talking about the whole body, and the chemists about single reactions inside it.",
-     "outcome": 1
+     "outcome": 6
     },
     {
      "t": "count",
@@ -1965,11 +2032,12 @@
      "t": "mcq",
      "p": "A reaction has the same number of gas pieces on both sides. What does squeezing it do?",
      "opts": [
-      "Doubles the product",
+      "Nothing to where it settles",
       "Halves the product",
-      "Nothing to where it settles"
+      "Doubles the product",
+      "Stops the reaction"
      ],
-     "a": 2,
+     "a": 0,
      "why": "Neither side gains an advantage, because neither takes less room.",
      "outcome": 3
     },
@@ -1996,12 +2064,13 @@
      "p": "Why is the no change label the one that wins the card game?",
      "opts": [
       "There are more of them",
-      "Three kinds of push change nothing and people expect them to",
-      "They are easier to read"
+      "They are easier to read",
+      "Several pushes change nothing and people expect them to",
+      "They are worth more points"
      ],
-     "a": 1,
-     "why": "A catalyst, a solid and equal gas pieces all look as if they should do something.",
-     "outcome": 4
+     "a": 2,
+     "why": "A catalyst, equal gas pieces and leaving it alone all look as if they should do something.",
+     "outcome": 3
     },
     {
      "t": "order",
@@ -2043,7 +2112,7 @@
      ],
      "a": "Measured: the salt figure and the drop in the sea. Worked out from a rule: the squeezing one. Still argued about: the teaching one.",
      "why": "Notice that the argued one is about teaching, not about chemistry.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "draw",
@@ -2083,10 +2152,11 @@
      "p": "Which of these was a balance tipped by accident?",
      "opts": [
       "Boiling a sauce down",
+      "The sea turning more acid",
       "Cooling ammonia to take it out",
-      "The sea turning more acid"
+      "Salt drying in a pan"
      ],
-     "a": 2,
+     "a": 1,
      "why": "Nobody set out to shift the chemistry of the sea.",
      "outcome": 5
     }
@@ -2109,16 +2179,16 @@
   },
   {
    "t": "mcq",
-   "p": "A tank is filled by a tap at 2 litres a minute and drained at 2 litres a minute. Which is the best match for a settled reaction?",
+   "p": "A bucket with a small hole holds one level under a running tap. What is it?",
    "opts": [
-    "The level slowly rises",
-    "The water has stopped moving",
-    "The tank is slowly emptying",
-    "The level stays steady while water flows in and out"
+    "A catalyst at work",
+    "A balance, like the two tumblers",
+    "A saturated solution",
+    "A steady state, since water keeps flowing through it"
    ],
    "a": 3,
-   "why": "Equal flows in and out hold the level steady, just as equal rates hold the amounts.",
-   "outcome": 0
+   "why": "Water passes through the bucket, and the level holds only while the tap runs. A balance would hold with nothing flowing in or out.",
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2163,12 +2233,12 @@
    "t": "mcq",
    "p": "A few spoons of water are added to a saturated salt solution with a heap at the bottom. What should happen to the heap?",
    "opts": [
-    "Some of it dissolves, until the solution is saturated again",
     "It grows bigger",
+    "Some of it dissolves, until the solution is saturated again",
     "Nothing, because saturated solutions cannot change",
     "It turns into sugar"
    ],
-   "a": 0,
+   "a": 1,
    "why": "More water can hold more salt at the settled point, so some of the heap dissolves.",
    "outcome": 2
   },
@@ -2189,12 +2259,12 @@
    "t": "mcq",
    "p": "In an ammonia plant, which push gives more ammonia but is limited by how much pressure thick steel can hold?",
    "opts": [
-    "Adding a catalyst",
     "Higher pressure",
+    "Adding a catalyst",
     "A hotter reactor",
     "Fewer rounds of recycling"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Squeezing favours ammonia, and a hotter reactor gives less of it.",
    "outcome": 3
   },
@@ -2202,12 +2272,12 @@
    "t": "mcq",
    "p": "A chemist finds a new catalyst a thousand times faster. A friend says it will give a thousand times more product. What is the best reply?",
    "opts": [
-    "It will reach the settling point sooner, not further",
     "Yes, speed always means more",
+    "It will reach the settling point sooner, not further",
     "It will give a thousand times less",
     "It will stop the reaction settling at all"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A catalyst speeds both directions by the same amount.",
    "outcome": 4
   },
@@ -2217,10 +2287,10 @@
    "opts": [
     "They lower the pressure needed",
     "They make the product purer",
-    "They make the settling point higher",
-    "Waiting years is no use to anybody"
+    "Waiting years is no use to anybody",
+    "They make the settling point higher"
    ],
-   "a": 3,
+   "a": 2,
    "why": "A reaction that settles in seconds instead of years can be a business.",
    "outcome": 4
   },
@@ -2230,10 +2300,10 @@
    "opts": [
     "The sea growing more acid",
     "Rain falling on a salt pan",
-    "Cooling ammonia gas until it turns liquid and can be taken out",
-    "Dew settling on grass at night"
+    "Dew settling on grass at night",
+    "Cooling ammonia gas until it turns liquid and can be taken out"
    ],
-   "a": 2,
+   "a": 3,
    "why": "Taking the product away pulls the balance along for another pass.",
    "outcome": 5
   },
@@ -2255,7 +2325,7 @@
   "A cook boiling a sauce down keeps taking water away as vapour, so more water keeps leaving. An ammonia plant uses a similar trick by taking the product away.",
   "Soft drink factories hold carbon dioxide in the liquid by squeezing it in and then sealing the bottle before the balance can move.",
   "Doctors watch the acidity of a patient's blood, because the same shift that frees oxygen in a muscle can go too far.",
-  "Water softeners in hard water areas work by swapping one kind of atom for another in a reaction that can be run both ways."
+  "Water softeners swap the salts of hard water for harmless ones in a reaction that can be run both ways. Strong salt water run through them the other way sets them up to work again."
  ],
  "spotted": [
   {
@@ -2324,8 +2394,8 @@
    "a": "About fifteen, so the gas goes round again, like an auto-rickshaw on a loop."
   },
   {
-   "j": "Why does a see-saw make a good chemistry model?",
-   "a": "Push one end and you can watch exactly which way the plank moves."
+   "j": "Why did the two tumblers never go quiet?",
+   "a": "The straws kept carrying water both ways, even when the levels held still."
   },
   {
    "j": "What is the worst weather for a salt pan?",
@@ -2360,7 +2430,7 @@
    "why_maths": "Working out a share of a large amount is the sum a plant manager does all day."
   },
   {
-   "problem": "At the start of the Two Straw Transfer the wide straw lifts 8 millilitres out of A in a round and the thin straw puts back 2. What is the net move in one round, and how many rounds of that size move 48 millilitres?",
+   "problem": "At the start of the Two Straw Transfer the wide straw lifts 8 millilitres out of A in a round. The thin straw puts back 2. What is the net move in one round, and how many rounds of that size move 48 millilitres?",
    "answer": "A net move of 6 millilitres, and 8 rounds",
    "explain": "Take 2 from 8 to get 6. Then divide 48 by 6, which gives 8. In the real experiment the amounts change every round, so this is only true right at the start.",
    "math_unit": "math.algebra.balance-and-missing-numbers.L5",

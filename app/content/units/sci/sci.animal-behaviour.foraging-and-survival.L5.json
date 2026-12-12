@@ -802,7 +802,7 @@
    "sacred grove"
   ]
  },
- "cards_mins": 15,
+ "cards_mins": 25,
  "terms": [
   {
    "term": "Forage",
@@ -836,7 +836,7 @@
   },
   {
    "term": "Energy",
-   "meaning": "What a body needs to move, grow and stay warm. Food gives a body energy. Science has no single final definition of energy beyond what it does.",
+   "meaning": "What a body needs to move, grow and keep its heat. Food gives a body energy.",
    "example": "A sunbird gets energy from nectar.",
    "art": "A sunbird drinking from a flower."
   },
@@ -853,20 +853,8 @@
    "art": "A bucket filling with a timer."
   },
   {
-   "term": "Marginal value rule",
-   "meaning": "A rule for leaving a patch. Leave when the food coming in falls to the average for the whole area, including the time spent travelling.",
-   "example": "A bee leaves a flower when the nectar slows to the average rate.",
-   "art": "A bee leaving a flower with a graph of falling food."
-  },
-  {
-   "term": "Trade-off",
-   "meaning": "A choice where getting more of one good thing means getting less of another.",
-   "example": "A bird that looks up often is safer but eats less.",
-   "art": "A set of scales with food on one side and safety on the other."
-  },
-  {
    "term": "Giving-up density",
-   "meaning": "The amount of food an animal leaves in a patch before she moves on. If a place feels risky, she leaves more.",
+   "meaning": "The amount of food an animal leaves in a patch before she moves on. The riskier the place, the more she leaves.",
    "example": "Gerbils left more seeds in open trays than in trays under bushes.",
    "art": "Two trays, one in the open and one under a bush, with seeds left."
   },
@@ -898,7 +886,7 @@
    "term": "Batesian mimicry",
    "meaning": "When a harmless species looks like a bad-tasting one, and is left alone by hunters who have learned the warning.",
    "example": "The Common Mormon copies the Crimson Rose.",
-   "art": "A harmless butterfly beside a toxic one with matching wings."
+   "art": "A harmless butterfly beside a bitter one with matching wings."
   },
   {
    "term": "Müllerian mimicry",
@@ -955,12 +943,6 @@
    "art": "A small forest with a shrine at its edge."
   },
   {
-   "term": "Pressure",
-   "meaning": "A push or force that makes something change. In nature, anything that makes some ways of living leave more young is called a pressure.",
-   "example": "The pressure to run faster is strong on a rabbit, who runs for her life.",
-   "art": "A rabbit running with a fox behind and arrows."
-  },
-  {
    "term": "Nectar",
    "meaning": "The sweet liquid inside many flowers that bees and other animals drink.",
    "example": "A bee drinks nectar from a flower.",
@@ -973,28 +955,64 @@
    "art": "A yellow network of tubes spreading over oat flakes."
   },
   {
-   "term": "Natural enemy",
-   "meaning": "A kind of animal that hunts or eats another kind in the wild.",
-   "example": "A bird is a natural enemy of butterflies.",
-   "art": "A bird watching a butterfly."
-  },
-  {
    "term": "Nobel Prize",
    "meaning": "A famous prize given each year for great work in science and other fields.",
    "example": "Elinor Ostrom won a Nobel Prize for her study of shared patches.",
    "art": "A gold medal on a ribbon."
   },
   {
-   "term": "Toxic",
-   "meaning": "Poisonous or harmful to eat.",
-   "example": "A toxic butterfly makes a bird ill if the bird eats her.",
-   "art": "A butterfly with a warning sign."
+   "term": "Handling time",
+   "meaning": "The time needed to catch, open and swallow one item of food.",
+   "example": "A crab needs several minutes to crack a large mussel.",
+   "art": "A shore crab cracking a mussel with a small clock beside her."
   },
   {
-   "term": "Species",
-   "meaning": "A kind of living being whose members can have young together.",
-   "example": "Common Mormon and Crimson Rose are two species.",
-   "art": "A Common Mormon beside a Crimson Rose."
+   "term": "Model",
+   "meaning": "A simplified picture, written in numbers, of how something works.",
+   "example": "A model of 'most energy each minute' predicts that crabs take middle-sized mussels.",
+   "art": "A page of numbers beside a crab and a mussel."
+  },
+  {
+   "term": "Marginal value theorem",
+   "meaning": "A proof that a forager does best by leaving a patch when the rate in it falls to the average rate for the whole area.",
+   "example": "A bee leaves a flower head when the nectar slows to her average.",
+   "art": "A bee leaving a flower with a falling line beside her."
+  },
+  {
+   "term": "Flock",
+   "meaning": "A group of birds that feed or fly together.",
+   "example": "A flock of woodpigeons took off sooner than a lone pigeon when a hawk came.",
+   "art": "A flock of pigeons on a field with a few heads up."
+  },
+  {
+   "term": "Tuber",
+   "meaning": "A thick root that stores food, such as a sweet potato or a yam.",
+   "example": "Hadza women dig tubers nearly every day.",
+   "art": "A woman digging a thick root with a stick."
+  },
+  {
+   "term": "Camouflage",
+   "meaning": "Colours and patterns that help an animal blend into the background.",
+   "example": "A green grasshopper on green grass.",
+   "art": "A grasshopper hidden on a blade of grass."
+  },
+  {
+   "term": "Warning colours",
+   "meaning": "Bright colours that tell hunters 'I am bad to eat'. The scientific word is aposematism.",
+   "example": "The black, white and yellow stripes of a Plain Tiger caterpillar.",
+   "art": "A striped caterpillar on a milkweed leaf."
+  },
+  {
+   "term": "Mimic",
+   "meaning": "An animal who looks or sounds like another kind and gains from it.",
+   "example": "A harmless hoverfly is striped like a wasp.",
+   "art": "A hoverfly beside a wasp."
+  },
+  {
+   "term": "Model (the one copied)",
+   "meaning": "The kind of animal that a mimic looks like.",
+   "example": "The poisonous Crimson Rose is the model for a female Common Mormon.",
+   "art": "A Crimson Rose butterfly with a Common Mormon beside her."
   }
  ],
  "games": [
@@ -1310,7 +1328,7 @@
      "think": "Is 'empty everything' ever the best choice? When would it be?"
     }
    ],
-   "backup": "If beans are found too fast, use two cups of rice in each bowl, or use smaller green moong. If beans are too hard to find, use less rice or paler rice and darker beans. If 55 minutes is too long, do the first three runs in one sitting and the rest later. If you have only two people, the timekeeper also hides the beans, and the picker looks away while she does."
+   "backup": "If beans are found too fast, use two cups of rice in each bowl, or use smaller green moong. If beans are too hard to find, use less rice or paler rice and darker beans. If 75 minutes is too long, do the first three runs in one sitting and the rest later. If you have only two people, the timekeeper also hides the beans, and the picker looks away while she does."
   },
   {
    "id": "e2",
@@ -1929,7 +1947,7 @@
      "p": "A forager should always empty a patch before she leaves.",
      "a": false,
      "why": "False. The last bits come slowly, so leaving earlier can bring more food over the whole trip.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -1954,7 +1972,7 @@
      ],
      "a": "pairs as given",
      "why": "These four words describe different ways that looks work as signals.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -1984,7 +2002,7 @@
      ],
      "a": "as given",
      "why": "A warning is the real signal, a copy is a harmless look-alike, and a shared warning is two real ones.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "order",
@@ -1996,7 +2014,7 @@
       "Write the beans collected"
      ],
      "why": "The bowls must be ready before picking, and the count is written at the end of the run.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2004,14 +2022,14 @@
      "lines": 2,
      "a": "Practice makes a picker better and luck changes, so swapping and repeating show what the rule does.",
      "why": "Mixing order and people spreads the effect of practice and luck.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "draw",
      "p": "Draw a graph with time in a bowl across and total beans up. Show a line that rises fast, then flattens.",
      "a": "A curved line that is steep at the start and nearly flat at the end.",
      "why": "The first beans are easy and the last ones are slow, so the line flattens.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2024,7 +2042,7 @@
      ],
      "a": 0,
      "why": "Time spent looking up is time not spent eating, so more food is left in a risky place.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2042,11 +2060,11 @@
      "ask": "What rule might both sides accept?",
      "a": "Answers vary. A good answer suggests a limit, such as fallen wood only, or a share for each family.",
      "why": "Both views care about the village. A limit protects the grove for later.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "count",
-     "p": "A bird gets 9 units, then 3 (made up). The walk takes 1 minute. What is her rate if she stays 2 minutes?",
+     "p": "Gains are 9, then 3 units (made up). The walk takes 1 minute. What is her rate for a 2 minute stay?",
      "a": "4",
      "why": "9 + 3 = 12 units over 2 + 1 = 3 minutes. 12 ÷ 3 = 4 a minute.",
      "outcome": 1
@@ -2056,7 +2074,7 @@
      "p": "A copy is safer when copies are more common than the real thing.",
      "a": false,
      "why": "False. Hunters learn that the look means a good meal, and the copy is eaten.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2069,7 +2087,7 @@
      ],
      "a": 2,
      "why": "A startled hunter may hesitate, which gives the prey time to get away.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "write",
@@ -2077,14 +2095,20 @@
      "lines": 2,
      "a": "The hungry animal, because she has more to lose by not eating.",
      "why": "Hunger raises the cost of not feeding, so the risk is more worth taking.",
-     "outcome": 3
+     "outcome": 4
     },
     {
-     "t": "odd",
-     "p": "Odd one out: bitter butterfly, harmless copy, wasp with yellow bands, firefly copying a signal to catch a meal.",
-     "a": "The firefly, because she is a hunter using a false signal. The others are prey using looks to be left alone.",
-     "why": "Aggressive mimicry is for catching food. The others are for staying safe.",
-     "outcome": 4
+     "t": "mcq",
+     "p": "Units gathered in minutes 1 to 4: 6, 5, 1, 0 (made up). The walk takes 1 minute. Which stay is best?",
+     "opts": [
+      "4 minutes",
+      "1 minute",
+      "3 minutes",
+      "2 minutes"
+     ],
+     "a": 3,
+     "why": "Stay 1: 6 ÷ 2 = 3. Stay 2: 11 ÷ 3 = 3.67. Stay 3: 12 ÷ 4 = 3. Stay 4: 12 ÷ 5 = 2.4. Two minutes is best.",
+     "outcome": 2
     }
    ]
   },
@@ -2096,7 +2120,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A big grub takes 4 seconds for 8 units. A small one takes 1 second for 3 (made up). Which gives more a second?",
+     "p": "Big grub: 8 units in 4 seconds. Small grub: 3 units in 1 second (made up). Which gives more a second?",
      "opts": [
       "The big grub, 2 a second against 1",
       "The small grub, 3 a second against 2",
@@ -2118,21 +2142,21 @@
      ],
      "a": 2,
      "why": "The rule says to leave when staying no longer beats the average of the whole trip, including the walk.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "count",
-     "p": "Gains are 12, 6, 3 and 1 units in minutes 1 to 4 (made up). The walk takes 2 minutes. What is her best rate?",
+     "p": "Gains in minutes 1 to 4: 12, 6, 3, 1 (made up). The walk takes 2 minutes. What is her best rate?",
      "a": "4.5",
      "why": "Stay 1: 12 ÷ 3 = 4. Stay 2: 18 ÷ 4 = 4.5. Stay 3: 21 ÷ 5 = 4.2. Stay 4: 22 ÷ 6 = 3.7. The best is 4.5.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "In the Patch Test, you can be sure that Rule B will beat Rule A every time.",
      "a": false,
      "why": "False. Luck and practice matter, so Rule B usually wins but not always.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2140,7 +2164,7 @@
      "lines": 2,
      "a": "The walk stands for travel time between patches. With a longer walk, the best time to stay in each bowl gets longer.",
      "why": "A costlier move makes it worth staying longer in each patch.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -2169,7 +2193,7 @@
      ],
      "a": "as given",
      "why": "A risky place or a full stomach makes a forager leave more. Hunger or cover makes her stay longer.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "match",
@@ -2194,7 +2218,7 @@
      ],
      "a": "pairs as given",
      "why": "Each uses looks or signals in a different way.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "order",
@@ -2206,11 +2230,11 @@
       "Each species loses about 5"
      ],
      "why": "The bird needs 10 in all when the look is shared, so each species loses about half.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "mcq",
-     "p": "Bag A: 9 toxic and 1 copy. Bag B: 1 toxic and 9 copies. In which does a bird learn the pattern means food?",
+     "p": "Bag A: 9 bad-tasting, 1 copy. Bag B: 1 bad-tasting, 9 copies. Where does a bird learn 'this pattern is food'?",
      "opts": [
       "Bag B",
       "Bag A",
@@ -2219,7 +2243,7 @@
      ],
      "a": 0,
      "why": "In Bag B, most butterflies with the pattern are tasty, so the bird learns they are food.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2246,7 +2270,7 @@
       "distraction"
      ],
      "why": "A distraction display draws the hunter away from the eggs or chicks.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "write",
@@ -2254,28 +2278,34 @@
      "lines": 2,
      "a": "A sacred grove where cutting is limited, a pasture where cows graze one part at a time, or a fishing season.",
      "why": "Rules help a shared patch last.",
-     "outcome": 6
+     "outcome": 7
     },
     {
-     "t": "count",
-     "p": "How many orders are there for visiting 6 flowers once each?",
-     "a": "720",
-     "why": "6 × 5 × 4 × 3 × 2 × 1 = 720.",
-     "outcome": 1
+     "t": "mcq",
+     "p": "Chital deer often feed beneath langur monkeys. Why is this good for both?",
+     "opts": [
+      "The langurs eat the chital's food",
+      "Chital make the trees grow",
+      "Langurs protect the chital by fighting",
+      "Each kind's alarm call warns the other"
+     ],
+     "a": 3,
+     "why": "Langurs see far from the treetops and bark at a leopard. Chital have a keen nose and call when they smell one. Each kind runs when the other gives an alarm.",
+     "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "Scientists agree exactly how much a plover understands when she leads a hunter from her nest.",
      "a": false,
      "why": "False. Scientists still argue about how much she understands.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a table for the Patch Test: rules down the side, runs across the top, and where the beans go.",
      "a": "A table with Rules A, B, C and D as rows, and runs 1 and 2 as columns, with room for beans.",
      "why": "A clear table makes the comparison easy.",
-     "outcome": 2
+     "outcome": 3
     }
    ]
   },
@@ -2300,7 +2330,7 @@
     },
     {
      "t": "mcq",
-     "p": "Patches X and Y both give 6, 4, 2, 1. The walk is 1 minute at X, 4 at Y. Where should she stay longer?",
+     "p": "Patches X and Y give 6, 4, 2, 1. Walks: 1 minute from X, 4 from Y. Where should she stay longer?",
      "opts": [
       "Patch Y, because the walk is longer",
       "Patch X",
@@ -2309,7 +2339,7 @@
      ],
      "a": 0,
      "why": "Best stay for X is 2 minutes and for Y is 3 minutes. A longer walk makes staying longer pay.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "count",
@@ -2323,7 +2353,7 @@
      "p": "A false signal can work only while the true signals are common.",
      "a": true,
      "why": "True. A copy is safe only because hunters have learned the real warning.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2331,7 +2361,7 @@
      "lines": 3,
      "a": "A bird must eat about 10 to learn a pattern. With one shared pattern, she learns after 10 in all, so each species loses about 5.",
      "why": "A shared look splits the cost of teaching the bird.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2344,7 +2374,7 @@
      ],
      "a": 1,
      "why": "To count as mimicry, a copy must fool an audience. That needs a test with real hunters.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2362,7 +2392,7 @@
      "ask": "Which is closer to what you think, and why?",
      "a": "Answers vary. A good answer separates what the animal does from the human idea of lying.",
      "why": "Both views describe the same facts. The question is which word fits.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "fill",
@@ -2371,7 +2401,7 @@
       "density"
      ],
      "why": "More is left in a place that feels risky.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "write",
@@ -2379,7 +2409,7 @@
      "lines": 2,
      "a": "Each child takes one, and the tray is passed round once before anyone takes a second.",
      "why": "A rule can keep a shared patch from running out.",
-     "outcome": 6
+     "outcome": 7
     },
     {
      "t": "order",
@@ -2391,7 +2421,7 @@
       "Stay 1 minute"
      ],
      "why": "Rates: stay 2 is 2.8, stay 3 is 2.67, stay 4 is 2.43, stay 1 is 2.25 a minute.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2416,14 +2446,14 @@
      ],
      "a": "pairs as given",
      "why": "These are four different prey tricks.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "If Rule B beats Rule A in one run, you can be sure leaving early is always better.",
      "a": false,
      "why": "False. One run can be luck. You need many runs.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -2436,14 +2466,14 @@
      ],
      "a": 3,
      "why": "Hunger makes the risk more worth taking.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw two bags: 9 bad-tasting and 1 copy, and 1 bad-tasting and 9 copies. Show what a bird learns from each.",
      "a": "Two bags with dots and plain beads, and a bird avoiding the first and eating from the second.",
      "why": "Copies are safe only when the real thing is common.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2459,29 +2489,29 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "In optimal foraging, what does 'best' mean?",
+   "p": "A purple sunbird visits flower after flower. What does her feeding cost her?",
    "opts": [
-    "Best in every way, always",
-    "Best under a stated rule",
-    "The biggest meal at any cost",
-    "The choice that is safest for everyone"
+    "Colour, size and smell",
+    "Time, energy and safety",
+    "Water, soil and light",
+    "Voice, wings and beak"
    ],
    "a": 1,
-   "why": "'Optimal' always depends on a rule we state, such as most food each minute. It is a tool for prediction.",
+   "why": "Flying uses energy, each flower takes time, and a bird with her beak in a flower cannot watch for danger.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "A student says, 'Optimal foraging means a bee does sums.' What is a better view?",
+   "p": "Crow A picks 24 scraps in 6 minutes. Crow B picks 21 in 3 minutes. Both times include walking. Who has the better rate?",
    "opts": [
-    "The bee counts nectar in her head",
-    "Bees cannot choose anything",
-    "Models describe plants, not animals",
-    "A model guesses the rule her body follows"
+    "The first crow, because she picked more",
+    "Both, because both picked many",
+    "The first crow, because she worked longer",
+    "The second crow, 7 a minute against 4"
    ],
    "a": 3,
-   "why": "Models are tools for guessing the rules shaped over generations. The bee does not need to calculate.",
-   "outcome": 0
+   "why": "24 ÷ 6 = 4 a minute. 21 ÷ 3 = 7 a minute. A rate counts all the time, so the second crow does better though she picked fewer.",
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2494,7 +2524,7 @@
    ],
    "a": 0,
    "why": "Stay 1: 7 ÷ 3 = 2.3. Stay 2: 12 ÷ 4 = 3.0. Stay 3: 13 ÷ 5 = 2.6. Stay 4: 13 ÷ 6 = 2.2. The best is 2 minutes.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2507,7 +2537,7 @@
    ],
    "a": 2,
    "why": "A long walk makes each move more costly, so a patch is worth more time before she leaves.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -2520,58 +2550,32 @@
    ],
    "a": 3,
    "why": "A single run can be luck. Repeating and swapping show what the rule really does.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "In the Patch Test, why does the picker walk once round a chair after each bowl?",
-   "opts": [
-    "It helps her find beans",
-    "It stands for travel time to the next patch",
-    "It is a way to count",
-    "It gives her a rest"
-   ],
-   "a": 1,
-   "why": "Travel takes time, and that cost is part of the choice of when to leave.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A forager leaves more food behind in an open place than under cover. What does this suggest?",
-   "opts": [
-    "There was no food in the open place",
-    "She likes open places more",
-    "The open place feels riskier, so she feeds less there",
-    "Cover makes food taste bad"
-   ],
-   "a": 2,
-   "why": "Time spent watching for hunters is time not spent feeding, so more food is left in a risky place.",
    "outcome": 3
   },
   {
    "t": "mcq",
    "p": "Why might a very hungry animal take more risks than a well-fed one?",
    "opts": [
-    "She has more to lose by not eating",
     "She cannot see danger",
+    "She has more to lose by not eating",
     "She is braver by nature",
     "She does not need to eat"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Hunger makes the cost of not eating bigger, so the risk is more worth taking.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A butterfly has bright orange and black wings and tastes bitter. What do the colours do?",
+   "p": "A pigeon feeding alone looks up often. In a flock of 50 she looks up less. Why is she still safer?",
    "opts": [
-    "They hide her from everyone",
-    "They help her find a mate only",
-    "They make her taste bitter",
-    "They warn hunters who have tried her before"
+    "Many eyes are watching, so danger is noticed sooner",
+    "The flock hides her food",
+    "Hawks cannot see large flocks",
+    "Pigeons in flocks are never caught"
    ],
-   "a": 3,
-   "why": "Bright colours warn hunters who have learned that the pattern means a bad meal.",
+   "a": 0,
+   "why": "In a flock some head is always up. Each bird can spend less time looking up, so more time feeding.",
    "outcome": 4
   },
   {
@@ -2579,26 +2583,26 @@
    "p": "A harmless butterfly looks like a bad-tasting one. When is she safest?",
    "opts": [
     "When copies are more common than the real kind",
-    "When the bad-tasting kind is common",
     "When she is the brightest",
+    "When the bad-tasting kind is common",
     "When there are no hunters"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A hunter who often meets the real bad-tasting kind learns to avoid the pattern, and the copy gets the benefit.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
    "p": "Two bad-tasting species look alike. Why does this help both?",
    "opts": [
-    "A hunter learns one pattern, so each loses fewer",
     "They taste better together",
+    "A hunter learns one pattern, so each loses fewer",
     "They hide from each other",
     "They breed together"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A hunter must eat some before she learns. When two species share a pattern, they share that cost.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2606,25 +2610,12 @@
    "opts": [
     "Scientists know exactly why",
     "Scientists think they do not work",
-    "Scientists agree they work and argue about exactly why",
-    "Prey choose them by calculation"
-   ],
-   "a": 2,
-   "why": "Several tricks have been tested and seem to work. How and why exactly is still argued.",
-   "outcome": 5
-  },
-  {
-   "t": "mcq",
-   "p": "A parent bird acts hurt and leads a hunter away from her nest. What do scientists argue about?",
-   "opts": [
-    "Whether the nest exists",
-    "Whether the display works every time",
-    "Whether hunters eat eggs",
-    "How much she understands about what the hunter will do"
+    "Prey choose them by calculation",
+    "Scientists agree they work and argue about exactly why"
    ],
    "a": 3,
-   "why": "The display seems to work. How much the bird plans is not known.",
-   "outcome": 5
+   "why": "Several tricks have been tested and seem to work. How and why exactly is still argued.",
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2637,7 +2628,7 @@
    ],
    "a": 0,
    "why": "When everyone takes all she can, there is too little left to double, and the bowl is used up.",
-   "outcome": 6
+   "outcome": 7
   },
   {
    "t": "mcq",
@@ -2650,7 +2641,7 @@
    ],
    "a": 2,
    "why": "A shared patch can be used up when each user takes all she can. Rules help it last.",
-   "outcome": 6
+   "outcome": 7
   }
  ],
  "applications": [
@@ -2658,7 +2649,7 @@
   "Gardeners who plant flowering shrubs in clumps with gaps between know that bees visit a clump for a while and then move on.",
   "Road designers who put reflective stripes on poles are using the idea of warning colours, with bright, simple patterns that drivers learn once.",
   "Medicine bottles and hot-water signs use red and black or yellow and black, which people learn as warnings across places.",
-  "Wildlife watchers keep away from nests, because a parent bird who leaves to lead them off cannot feed or warm her chicks."
+  "Wildlife watchers keep away from nests, because a parent bird who leaves to lead them off cannot feed her chicks or shelter them."
  ],
  "spotted": [
   {
@@ -2670,7 +2661,7 @@
    "art": "A pigeon on a road corner looking up and another on a quiet roof."
   },
   {
-   "text": "At a garden or park, look for a butterfly with bold orange and black wings. Notice whether she flies slowly and does not hurry away, as a bitter-tasting kind may.",
+   "text": "At a garden or park, look for a butterfly with bold orange and black wings. Notice whether she flies slowly and does not hurry away, as some bitter-tasting kinds do.",
    "art": "An orange and black butterfly flying slowly over a garden path."
   },
   {
@@ -2686,7 +2677,9 @@
   "When have you left food on your plate on purpose? Why did you decide to stop?",
   "If you had to pick fruit from a tree and the best fruit was far away, how long would you stay at each tree?",
   "Which signs do you know without reading them? How did you learn them?",
-  "What rule does your class or building have for sharing something so that it does not run out?"
+  "What rule does your class or building have for sharing something so that it does not run out?",
+  "A butterfly looks like a bitter one, but she is harmless. Why does her trick fail if too many copies exist?",
+  "Why might a gazelle leap high when she sees a hunter, instead of running at once?"
  ],
  "jokes": [
   {

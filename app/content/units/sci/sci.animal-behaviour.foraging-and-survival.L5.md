@@ -1,18 +1,19 @@
 # Finding food and staying alive: choosing where to feed, and the tricks of hunters, prey and mimics
 `sci.animal-behaviour.foraging-and-survival.L5`
 
-**Summary.** A bee leaves a flower that still has nectar in it, so is she wasting food? You play the Patch Test with bowls of rice and beans, and find out what happens when you empty every bowl or leave early. Then you meet a butterfly that copies a bad-tasting one, a firefly who copies a signal to hunt, and a bird who leads hunters away. You will see that every trick works only because of who is watching, and that scientists still argue about how much of it animals choose.
+**Summary.** A bee flies off from a flower that still has nectar in it. Is she wasting food? You play the Patch Test with bowls of rice and hidden beans, and find out whether emptying every bowl or leaving early collects more. Then you meet a harmless butterfly of India who looks like a poisonous one, and a firefly who hunts with a borrowed signal. Each trick works only because of who is watching.
 
-**Intro.** *Look at a plate of rice and dal. The first spoonfuls are easy to pick up, and the last grains stick to the plate. Do you chase every grain? Why, or why not?* Every animal must decide where to feed, what to eat and when to stop. Most of these choices cost time, and some cost safety. Scientists ask a plain question: what is the best choice, and do animals seem to make it? Then they ask how an animal avoids becoming food. Some hide, some warn, and some copy another animal's look or sound. You will test the first question with your own hands today, and follow the second through butterflies, fireflies and birds.
+**Intro.** *Look at a plate of rice and dal. The first spoonfuls come easily. The last grains stick to the plate. Do you chase every grain? Why, or why not?* Every animal has to find food, and has to avoid becoming food. Both take decisions. Where shall I feed? What is worth eating? When is it time to move on? Is this spot safe? Scientists ask what the best decision would be, and then watch whether real animals come close. Today you test the question with your own hands, picking beans from bowls of rice. After that you follow the other half of the story: how hunted animals hide, warn, bluff and copy, and how hunters answer back.
 
 ## Learning outcomes
-0. You will find out what choices an animal makes when she looks for food. You will see what it means for a choice to be the best one under a stated rule, such as 'most food for the time spent'.
-1. You will be able to show with numbers why leaving a patch of food while some is still left can bring more food than emptying it.
-2. You will run the Patch Test with bowls of rice and beans. You will compare three rules for moving between the bowls, and say what changes if the walk between bowls gets longer.
-3. You will find out why a hungry animal and a well-fed animal feed in different places, and what each is balancing.
-4. You will be able to tell three things apart. One is warning colours on a bad-tasting animal. One is a harmless copy of those colours. One is two bad-tasting animals sharing a warning. You will also see why a copy stops working if there are too many copies.
-5. You will find out about three tricks that prey use, such as eyespots, a dropped tail and a high leap. You will say which parts scientists still argue about.
-6. You will find out why people who share a forest, a pond or a pasture make rules about how much each may take.
+0. You will be able to say what foraging is, and what a forager pays for food in time, energy and safety.
+1. You will be able to work out a rate, such as beans for each minute, and use it to compare two ways of feeding.
+2. You will be able to show with numbers why leaving a patch while some food is left can bring more food than emptying it. You will see why a longer journey makes a longer stay worthwhile.
+3. You will run the Patch Test with bowls of rice and beans. You will compare three rules for when to leave a bowl, and test what a longer walk does.
+4. You will find out why a hungry animal and a well-fed animal feed in different places, and why feeding in a group is safer.
+5. You will be able to tell three things apart. One is a warning colour on a bad-tasting animal. One is a harmless copy of that warning. One is a warning shared by two bad-tasting animals. You will see why a copy fails when copies become too common.
+6. You will find out about tricks that work in the moment of danger. Among them are eyespots, a dropped tail, a high leap and a parent bird's broken-wing act. You will say what scientists still argue about.
+7. You will find out why people who share a forest, a pond or a pasture make rules about how much each may take.
 
 ## Terms
 - **Forage**: To look for food and gather or catch it. *e.g.* A bee forages for nectar and a crow forages in a market.
@@ -20,12 +21,10 @@
 - **Patch**: A place where food is clumped together, such as a flower head, a bush or a pool. *e.g.* A flower head is a patch for a bee.
 - **Optimal**: Best under a stated rule, such as 'most food each minute'. It does not mean best in every way. *e.g.* The best time to leave a flower is optimal for getting the most nectar each minute.
 - **Natural selection**: The way that beings whose ways of living work well leave more young, so those ways become common over many generations. *e.g.* Birds who happened to leave a patch at a good moment raised more young.
-- **Energy**: What a body needs to move, grow and stay warm. Food gives a body energy. Science has no single final definition of energy beyond what it does. *e.g.* A sunbird gets energy from nectar.
+- **Energy**: What a body needs to move, grow and keep its heat. Food gives a body energy. *e.g.* A sunbird gets energy from nectar.
 - **Profit**: How much food a choice brings, divided by the time it takes. *e.g.* A big grub that takes a long time to eat may give less profit than a small, quick one.
 - **Rate**: How much of something comes in each minute or hour, such as food a minute. *e.g.* A bee who gets 12 units in 3 minutes has a rate of 4 units a minute.
-- **Marginal value rule**: A rule for leaving a patch. Leave when the food coming in falls to the average for the whole area, including the time spent travelling. *e.g.* A bee leaves a flower when the nectar slows to the average rate.
-- **Trade-off**: A choice where getting more of one good thing means getting less of another. *e.g.* A bird that looks up often is safer but eats less.
-- **Giving-up density**: The amount of food an animal leaves in a patch before she moves on. If a place feels risky, she leaves more. *e.g.* Gerbils left more seeds in open trays than in trays under bushes.
+- **Giving-up density**: The amount of food an animal leaves in a patch before she moves on. The riskier the place, the more she leaves. *e.g.* Gerbils left more seeds in open trays than in trays under bushes.
 - **Predator**: An animal who hunts and eats other animals. Another word is hunter. *e.g.* A kingfisher is a predator of small fish.
 - **Prey**: An animal who is hunted and eaten by others. *e.g.* A small fish is prey for a kingfisher.
 - **Aposematism**: The use of bright colours or patterns to warn hunters that an animal is bad to eat. Another name is warning colours. *e.g.* The bright orange of a Plain Tiger butterfly is a warning.
@@ -40,181 +39,219 @@
 - **Gene**: A short stretch of DNA, the instructions inside cells, that helps build a body. *e.g.* One gene, doublesex, switches the wing pattern of a female Mormon.
 - **Commons**: A shared patch, such as a forest, fishery or pasture, that many people use. *e.g.* A village pasture that every family may graze is a commons.
 - **Sacred grove**: A patch of forest set apart by tradition, where cutting trees and hunting are limited. *e.g.* The devarakadu of Kodagu and the kavu of Kerala are sacred groves.
-- **Pressure**: A push or force that makes something change. In nature, anything that makes some ways of living leave more young is called a pressure. *e.g.* The pressure to run faster is strong on a rabbit, who runs for her life.
 - **Nectar**: The sweet liquid inside many flowers that bees and other animals drink. *e.g.* A bee drinks nectar from a flower.
 - **Slime mould**: A single huge cell that spreads as a network of tubes and finds food. A slime mould has neither brain nor nerves. *e.g.* A slime mould can find the short path through a maze.
-- **Natural enemy**: A kind of animal that hunts or eats another kind in the wild. *e.g.* A bird is a natural enemy of butterflies.
 - **Nobel Prize**: A famous prize given each year for great work in science and other fields. *e.g.* Elinor Ostrom won a Nobel Prize for her study of shared patches.
-- **Toxic**: Poisonous or harmful to eat. *e.g.* A toxic butterfly makes a bird ill if the bird eats her.
-- **Species**: A kind of living being whose members can have young together. *e.g.* Common Mormon and Crimson Rose are two species.
+- **Handling time**: The time needed to catch, open and swallow one item of food. *e.g.* A crab needs several minutes to crack a large mussel.
+- **Model**: A simplified picture, written in numbers, of how something works. *e.g.* A model of 'most energy each minute' predicts that crabs take middle-sized mussels.
+- **Marginal value theorem**: A proof that a forager does best by leaving a patch when the rate in it falls to the average rate for the whole area. *e.g.* A bee leaves a flower head when the nectar slows to her average.
+- **Flock**: A group of birds that feed or fly together. *e.g.* A flock of woodpigeons took off sooner than a lone pigeon when a hawk came.
+- **Tuber**: A thick root that stores food, such as a sweet potato or a yam. *e.g.* Hadza women dig tubers nearly every day.
+- **Camouflage**: Colours and patterns that help an animal blend into the background. *e.g.* A green grasshopper on green grass.
+- **Warning colours**: Bright colours that tell hunters 'I am bad to eat'. The scientific word is aposematism. *e.g.* The black, white and yellow stripes of a Plain Tiger caterpillar.
+- **Mimic**: An animal who looks or sounds like another kind and gains from it. *e.g.* A harmless hoverfly is striped like a wasp.
+- **Model (the one copied)**: The kind of animal that a mimic looks like. *e.g.* The poisonous Crimson Rose is the model for a female Common Mormon.
 
 ## Explanations
-### Foraging is a string of choices, and scientists ask what the best choice would be · *defined*
-**Definition:** Optimal foraging theory asks which feeding choice would bring the most food for the time and risk. 'Optimal' means best under a stated rule, such as 'most energy each minute'. It is a tool for making predictions, and not a claim that animals do sums.
+### Foraging is searching for food, and every search has a price · *defined*
+**Definition:** Foraging means searching for food and collecting it. A forager pays for food with time, with energy and sometimes with safety. An animal who hunts others is a predator. An animal who is hunted is prey.
 
-A forager has to choose where to feed, what to take and when to move on. Each choice costs time and energy, and sometimes safety. In 1966 CE, the American biologists Robert MacArthur, Eric Pianka and Merritt Emlen each wrote about this. They said natural selection should favour animals whose choices bring the most energy for the time spent. Natural selection means that animals whose ways suited their life left more young, so those ways became common. Animals whose choices were poor left fewer young. This was turned into models that make exact predictions, which can be tested with real animals. The next cards follow three of the main questions: what to eat, when to leave, and how to stay safe.
-- e.g. A purple sunbird visits some flowers and skips others, and each visit costs her time and energy.
-- e.g. A goat nibbles one bush for a while and then moves to the next.
-- e.g. A crow in a market chooses which stall to watch and when to fly to the next.
-### What to eat: a big meal that takes long to handle can pay less than a small one that is quick · *defined*
-**Definition:** The profit of a food item is the energy it gives, divided by the time it takes to find, catch and eat it. A forager should take items with higher profit first. She should take lower-profit items only when the best ones are scarce.
+A purple sunbird in a garden in Thrissur visits a hibiscus, then another, then skips three and flies to the next bush. She is foraging. Food is never free. Flying uses energy, the fuel a body gets from food. Each flower takes time. And a bird with her beak deep in a flower cannot watch for a cat. So each mouthful has a price in energy, in time and in safety. Most animals are on both sides of this. A sunbird eats spiders and may be eaten by a shikra, a small hawk. The one who eats is called the predator, and the one eaten is the prey. This lesson takes finding food first, and staying alive second.
+- e.g. A goat nibbles one bush for a while and then walks to the next. The walk costs time in which she eats nothing.
+- e.g. A crow at a fish market watches one stall, and loses the chance to watch the others.
+- e.g. A garden lizard is a predator to a moth and prey to a kite.
+### To compare ways of feeding, work out a rate: how much food for each minute · *defined*
+**Definition:** A rate is one amount divided by another. A feeding rate is the amount of food collected divided by the time taken, including time spent travelling.
 
-Imagine a bird that can take a big grub that gives 10 units of energy and takes 2 seconds to handle. That is 5 units a second. Or a small grub that gives 2 units in half a second, which is 4 units a second. The big one is better, and she should skip the small one when big ones are common. In 1978 CE, Robert Elner and Roger Hughes watched shore crabs choose mussels. The crabs mostly took medium-sized mussels. Small ones gave too little, and the biggest took too long to crack. In 1977 CE, John Krebs and colleagues found that great tits took small items less often when big ones were plentiful.
-- e.g. A shore crab picks medium-sized mussels, and leaves the smallest and the biggest.
-- e.g. A great tit takes only big mealworm pieces when they are common, and small ones too when big ones are rare.
-- e.g. A child at a table eats the sweets first, then the fruit, and then the rest as the best ones run low.
-- **Robert Elner and Roger Hughes, in 1978 CE:** Crabs chose the mussel sizes that gave the most energy for the time taken to crack them. The biggest mussels were not the best.
-- **John Krebs and colleagues, in 1977 CE:** Great tits dropped the small items when big ones were common, as the rule predicts. They did not drop them completely, which suggests they must also check what is there.
-### When to leave a patch: go when the last bit of food comes slower than the average · *defined*
-**Definition:** A patch is a place where food is clumped, such as a flower head, a bush or a pool. The marginal value rule says when to leave a patch. Leave when the rate of food coming in drops to the average rate for the whole area, including the time spent travelling.
+Which is better: a big meal far away, or a small one close by? To compare, we need one number. Suppose you shell peas for a kitchen. In one bowl the pods are fat. You shell 30 peas in 3 minutes, which is 10 peas a minute. In another bowl the pods are thin. You shell 30 peas in 5 minutes, which is 6 peas a minute. The first bowl gives a better rate. Now add travel. If the fat pods are in a shop 7 minutes away, the whole job takes 10 minutes for 30 peas. That is only 3 peas a minute. A rate must count all the time spent, and not only the eating time.
+- e.g. 12 beans picked in 3 minutes is a rate of 4 beans a minute.
+- e.g. A kingfisher who catches 2 fish in 10 minutes at a pond does better than one who catches 3 fish in 30 minutes at a river.
+- e.g. In the Patch Test, your walk round the chair is counted in the three minutes, just as a bee's flight between flowers is.
+### Scientists ask what the best feeding choice would be, and then check real animals · *defined*
+**Definition:** Some beings have bodies and habits that suit their lives well. They leave more young, so those bodies and habits become common. This is natural selection. 'Optimal' means best under a stated rule. Optimal foraging theory works out the best feeding choice under a rule, such as 'most energy for each minute'. It then compares that choice with what animals do.
 
-Suppose, with made-up numbers, a bee takes 10 units of nectar from a flower head in the first minute. She takes 6 more in the second, 3 more in the third and 1 more in the fourth. Travelling to the next flower head takes 2 minutes. Staying 1 minute gives 10 units in 3 minutes, which is 3.3 a minute. Staying 2 minutes gives 16 units in 4 minutes, which is 4 a minute. Staying 3 gives 19 in 5, which is 3.8. Staying 4 gives 20 in 6, which is 3.3. The best is 2 minutes. She leaves 4 units behind, and does better than if she stayed to the end. In 1976 CE, Eric Charnov wrote this rule down. In 1977 CE, Richard Cowie found great tits stayed longer when the travel time was made longer.
-- e.g. A bee leaves a flower head after about two minutes in the example, with 4 units still there.
-- e.g. Great tits in an aviary stayed longer at a patch when the walk to the next one was longer.
-- e.g. A goat leaves a bush when the leaves left are small and hard to reach.
-- **Eric Charnov, in 1976 CE:** A forager who leaves exactly when her rate drops to the average does best. This is true for any patch where the food gets harder to find as it is used up.
-- **Richard Cowie, in 1977 CE:** Tests with great tits support the rule. The birds stayed longer when travel took longer, as predicted. They did not match the exact numbers.
-### Bees learn short routes between flowers: the travelling salesman problem · *defined*
-**Definition:** A bee who visits many flowers has to choose the order. The shortest route that visits every flower once is hard to find, and bumblebees learn good ones by trying.
+Why should animals be good at choosing food? Among the sunbirds of long ago, some fed in ways that brought more food for the effort. They could raise more chicks, and many chicks inherited their parents' ways. Over many generations, good ways of feeding became common. This process is called natural selection. In 1966 CE, the American biologists Robert MacArthur, Eric Pianka and John Merritt Emlen turned this into a method. First state a rule, such as 'get the most energy for each minute'. Then work out, with numbers, which choice is best under that rule. 'Optimal' is the word for that best choice. Last, watch real animals. If they do something else, the rule has left out something that matters to them.
+- e.g. Rule: most energy for each minute. Prediction: skip small prey when large prey are easy to find. Then watch whether a bird does so.
+- e.g. A train timetable says when a train should arrive. When the train is late, the timetable has still told you something.
+- e.g. No sunbird works out sums. The claim is only that her inherited and learned habits bring her close to the best choice.
+### What to eat: a big meal that takes long to open can pay less than a smaller, quicker one · *defined*
+**Definition:** The profit of a food item is the energy it gives divided by the time needed to catch, open and swallow it. Scientists call that time the handling time.
 
-Imagine five flowers spread across a field. There are 120 ways to visit all five in order, and over three million ways for ten. Mathematicians call finding the shortest route the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine let bumblebees visit five artificial flowers that gave sugar water. At first the bees visited the flowers in the order they found them. After more trips, they settled on routes that were shorter, though they never tried them all. A bee has a tiny brain, and she learns a good route by trying and remembering which trip was shorter.
-- e.g. A bumblebee visiting five artificial flowers settled on a short route after many trips.
-- e.g. There are 120 orders for five flowers, and over three million for ten.
-- e.g. A delivery person in a town finds a good order for her stops by trying a few and remembering which was quicker.
-### Food against safety: a hungry or a safe animal feeds in different places · *defined*
-**Definition:** The giving-up density is the amount of food an animal leaves behind in a patch before she moves on. If a place is risky for her, she leaves more food behind.
+The first choice is what to eat. Bigger is not always better. A shore crab eats mussels, which are shellfish with hard shells. A large mussel holds the most meat, but the crab may need several minutes to crack the shell. A small mussel cracks at once and holds very little. In 1978 CE, Robert Elner and Roger Hughes measured the energy in mussels of each size, and the time crabs took to open them. Energy divided by time was highest for middle-sized mussels. Then they offered crabs a free choice. The crabs mostly took the middle-sized ones. When those ran short, the crabs took larger and smaller mussels as well.
+- e.g. A big grub gives 10 units of energy and takes 2 seconds to swallow: 5 units a second. A small grub gives 2 units in half a second: 4 units a second. The big grub pays better.
+- e.g. A squirrel with a hard nut may drop that nut for a softer one that can be opened in half the time.
+- e.g. A child shelling groundnuts leaves the tiny ones for last.
+- **Robert Elner and Roger Hughes, in Wales, in 1978 CE:** Crabs chose the size of mussel that gave the most energy for the time spent cracking. The largest mussels were not the best.
+- **John Krebs and colleagues at Oxford, in 1977 CE:** Great tits, small garden birds, picked pieces of mealworm from a moving belt. When big pieces came often, the birds mostly ignored small ones, as predicted. They still took a few small pieces, perhaps to keep checking what was on offer.
+### When to leave: go while some food is left, at the moment your rate would start to fall · *defined*
+**Definition:** A patch is a spot where food is gathered together, such as one flower head, one bush or one bowl. Food in a patch gets harder to find as the patch empties. The best time to leave is when staying longer would lower the forager's overall rate.
 
-Feeding in the open costs safety, because a forager with her head down cannot watch for hunters. In the 1980s CE, Joel Brown and Burt Kotler set out trays of seeds mixed with sand for gerbils in the Negev desert. The gerbils picked seeds from the trays and left. The seeds left in a tray showed how risky the place was for them. More was left in trays out in the open or in bright moonlight than in trays under bushes. A review by Steven Lima and Lawrence Dill in 1990 CE found the same pattern in many animals. Hungry animals take more risks than well-fed ones.
-- e.g. Gerbils left more seeds in trays in open ground than in trays under a bush.
-- e.g. More seeds were left on bright moonlit nights, when a hunter could see better.
-- e.g. A pigeon on a busy road eats a few grains and looks up, and one on a quiet roof eats longer.
-- **Joel Brown and Burt Kotler, from the 1980s CE:** The food left in a patch measures fear. Where a place feels safe, an animal takes more of the food and leaves less.
-- **Steven Lima and Lawrence Dill, in 1990 CE:** Hunger changes how much risk an animal will take. She must balance her need to eat and her need not to be eaten, and the balance moves with how hungry she is.
-### Do animals really calculate the best choice? Scientists argue · *debated*
-**Definition:** Optimal foraging models predict what choice would be best. Scientists argue about how often real animals match the prediction, and what it would mean if they do.
+The second choice is when to move on. Take a bee on a flower head, with made-up numbers. In her first minute she collects 10 units of nectar. In the second minute she gets 6 more, in the third 3 more, and in the fourth only 1 more. The flight to the next flower head takes 2 minutes. If she always stays 1 minute, she gets 10 units every 3 minutes: 3.3 a minute. Staying 2 minutes gives 16 units every 4 minutes: 4 a minute. Staying 3 gives 19 every 5: 3.8 a minute. Staying 4 gives 20 every 6: 3.3 a minute. The best is 2 minutes. She leaves 4 units behind, and still collects more in a day than a bee who drains every flower.
+- e.g. Stay 1 minute: 3.3 units a minute. Stay 2: 4. Stay 3: 3.8. Stay 4: 3.3. The middle wins.
+- e.g. A goat leaves a bush when the leaves still on the bush are small, thorny or out of reach.
+- e.g. In the Patch Test, the last two beans in a bowl can take longer to find than the first six in a fresh bowl.
+- **Eric Charnov, an American biologist, in 1976 CE:** He proved with mathematics that a forager does best by leaving when the rate in the patch falls to the average rate for the whole area. The rule is called the marginal value theorem.
+- **Scientists who tested the rule on real animals:** Animals usually stay a little longer than the rule says. A patch may be hiding more food than it seems, so staying to check has some value.
+### The longer the journey to the next patch, the longer it pays to stay · *defined*
+**Definition:** When travel between patches takes more time, the best stay in each patch becomes longer, and the forager should empty each patch further.
 
-A bee does not do sums. She follows rules in her body that have been shaped over many generations. Models are tools for guessing what those rules may be. Sometimes the predictions fit well, as with the great tits and the crabs. Sometimes they fail, because the animal needs a balanced diet, has to avoid poison, or has other needs. In 1987 CE, Graham Pierce and John Ollason wrote a famous paper called 'Eight reasons why optimal foraging theory is a complete waste of time'. Other scientists answered that a model that is sometimes wrong is still useful, because the failures show what else matters. Science has no final definition of life or of choosing, and nobody can say what a choice feels like to a bee.
-- e.g. A model predicts that a crab takes medium mussels, and real crabs mostly do.
-- e.g. A model of the best diet may fail for a grazing animal that needs salt, which is not in the plan.
-- e.g. A map is a tool that is wrong in places, and still helps you find your way.
-- **Graham Pierce and John Ollason, in 1987 CE:** Models that are tuned until they fit cannot be proved wrong, so they do not test anything. They said much of the work was not real science.
-- **Eric Charnov, John Krebs and others who defended the models:** A model with clear numbers makes clear predictions, and a wrong prediction teaches something. The aim is to find out what the animal is dealing with, and not to prove that she is perfect.
-### A slime mould, a single huge cell, finds short paths between food · *debated*
-**Definition:** A slime mould such as Physarum is one huge cell that spreads as a network of tubes. In tests, the network ends up joining food by short routes.
+What if the flower heads are far apart? Use the same bee and the same flower, but make the flight 6 minutes long. Staying 1 minute now gives 10 units every 7 minutes: 1.4 a minute. Staying 2 gives 16 every 8: 2.0 a minute. Staying 3 gives 19 every 9: 2.1 a minute. Staying 4 gives 20 every 10: 2.0 a minute. The best stay has moved from 2 minutes to 3. A costly journey makes each patch worth more. In 1977 CE, Richard Cowie tested this at Oxford with great tits in a large indoor cage. Food was hidden in small pots of sawdust. When he made it slower for a bird to start on a new pot, the birds stayed longer at each pot.
+- e.g. With a 2-minute flight the best stay is 2 minutes. With a 6-minute flight the best stay is 3 minutes.
+- e.g. A family who has travelled two hours to a mango orchard picks more from each tree than a family who lives next door.
+- e.g. Starlings carrying food to their chicks bring more in each beakful when the feeding place is further from the nest.
+### Bumblebees learn a short route around many flowers · *defined*
+**Definition:** A forager who visits many feeding spots must choose an order. Bumblebees improve their order with practice until the route is short.
 
-In 2000 CE, Toshiyuki Nakagaki and colleagues in Japan put a slime mould in a maze, with two oat flakes at the two ends. The slime mould first filled the whole maze with tubes. Then the tubes in dead ends shrank and the tubes along the shortest path to the food grew thicker. In 2010 CE, Atsushi Tero and colleagues placed oat flakes in the pattern of cities around Tokyo. The network that grew looked much like the real railway network. A slime mould is a single cell. She has neither brain nor nerves, but she senses food and changes shape in response. Scientists argue about whether to call this choosing, or only chemistry.
-- e.g. A slime mould filled a maze with tubes, then kept only the short path between two food sources.
-- e.g. Slime moulds spread around oat flakes placed like the cities around Tokyo and made a network like the railway.
-- e.g. A path in a field gets trodden wider where many feet go, and fades where few do.
-- **Toshiyuki Nakagaki and Atsushi Tero and their colleagues:** The slime mould solves a problem about the best routes, though she has neither brain nor nerves, so problem-solving does not need a nervous system.
-- **Scientists who prefer to avoid words like 'solve' and 'choose':** Tubes that carry more food grow thicker, and tubes that carry less shrink. This is a simple loop of chemistry, and it makes no sense to say that the slime mould planned a network.
-### People forage too, and women's foraging has been underrated · *debated*
-**Definition:** The ideas about choosing food have been used to study people who live by hunting and gathering. Kristen Hawkes found that Hadza women's gathering in Tanzania mattered more than was thought.
+A bee also has to decide the order of her visits. With 5 flowers there are 120 possible orders. With 10 flowers there are more than 36 lakh. Mathematicians call the search for the shortest round the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine set out artificial flowers in a large room. Each flower gave a drop of sugar water. Each bumblebee was let in, one bee at a time, again and again. At first a bee visited the flowers in the order she had found them, which made a long, crossing path. Over many trips she tried changes and kept the shorter ones. After about 25 trips, most bees flew a short loop.
+- e.g. Five flowers can be visited in a hundred and twenty different orders. A bee finds a good one without trying them all.
+- e.g. A postwoman learns a good order for the houses on her round in her first few weeks.
+- e.g. A bee who flies the same loop of flowers every day is said to have a trapline.
+### Food against safety: an animal leaves more food behind where the danger is greater · *defined*
+**Definition:** The amount of food a forager leaves in a patch when quitting is called the giving-up density. The riskier the patch, the more food is left.
 
-The Hadza are people in Tanzania who still live partly by gathering and hunting. Kristen Hawkes and colleagues spent years watching how they choose food. The women dig tubers and gather berries, and they bring home steady amounts every day. Men hunt big animals, and bring home meat on some days and nothing on most. The study found that the women's gathering fed children and older relatives more reliably. In 1998 CE, Hawkes and colleagues put forward the grandmother idea. Older women's foraging helped their grandchildren survive. This may be part of why women live long after their own children are grown. Other scientists argue about how much it explains.
-- e.g. Hadza women dig tubers and gather berries, giving a steady supply.
-- e.g. Hadza men's hunts bring large amounts of meat now and then.
-- e.g. In a market, a person chooses a stall by price, distance and wait, as a forager chooses a patch.
-- **Kristen Hawkes and colleagues, in 1998 CE:** Older women's foraging fed their grandchildren, and so helped more of their family line to survive. This may be one reason why human women live long after they stop having children.
-- **Scientists who stress other causes:** The grandmother idea may be only part of the answer. Mothers, fathers and other relatives also share the work of feeding children, and many things shaped how long people live.
-### Warning colours: bright means 'I taste bad' · *defined*
-**Definition:** Warning colours are bright colours or patterns that tell hunters an animal is bad to eat. The scientific name for this is aposematism. A hunter who has tried one learns to avoid the colour.
+So far only food counted. Safety counts too. In the 1980s CE, Joel Brown and Burt Kotler found a way to measure it. In the Negev desert in Israel, they set out trays of sand with a known number of seeds mixed in. Small desert rodents called gerbils dug for the seeds at night. Next morning the researchers counted the seeds left over. Trays under bushes were left nearly empty. Trays in the open, where an owl can strike, were left with many seeds. On bright moonlit nights even more seeds were left. So the leftovers measure fear. Later studies found that a hungry animal leaves less behind than a well-fed one. Hunger pushes an animal to accept more risk.
+- e.g. Gerbils left few seeds in trays under a bush and many seeds in trays on open sand.
+- e.g. A sparrow at grains on a busy footpath takes two pecks and looks up. On a quiet rooftop the same sparrow feeds with long gaps between looks.
+- e.g. In the Giving-Up Test, you leave more beans in the bowl where a helper keeps calling 'check'.
+- **Joel Brown and Burt Kotler, from the 1980s CE:** The food left in a tray shows how dangerous that spot is for the forager. The trays let a scientist ask an animal how safe she finds a place.
+- **Steven Lima and Lawrence Dill, in a review of 1990 CE:** Nearly every feeding decision is also a safety decision. A model that counts only energy will be wrong wherever predators are about.
+### Many eyes: feeding in a group makes each feeder safer · *defined*
+**Definition:** In a group, more eyes are watching, so danger is noticed sooner. Each animal can spend less time looking up and more time feeding.
 
-Why are some caterpillars and butterflies bright, when brown would hide them? In 1867 CE, Alfred Russel Wallace suggested to Charles Darwin that bright caterpillars were warning birds that they were bad to eat. In 1958 CE, Jane Van Zandt Brower tested this with blue jays and monarch butterflies. A jay that had eaten a monarch was sick and later refused monarchs. In India, the Plain Tiger caterpillar feeds on the milkweed plant called aak, which has bitter chemicals. The caterpillar stores those chemicals in her body, and the butterfly keeps them. The Crimson Rose and the Common Rose, two black-and-red butterflies, do the same with the poisons of the birthwort plants their caterpillars eat.
-- e.g. A blue jay that ate a monarch and was ill avoided monarchs afterwards.
-- e.g. The Plain Tiger stores bitter chemicals from the aak plant her caterpillar ate.
-- e.g. Wasps and bees wear yellow and black, which many birds learn to avoid.
-- **Alfred Russel Wallace, in 1867 CE, and Jane Van Zandt Brower, in 1958 CE:** Bright colours work as a warning only if hunters can learn them. Wallace gave the idea and Brower tested it with live birds and butterflies.
-- **Scientists who study the colour vision of birds:** A warning colour must be easy for the hunter's eyes to see, and eyes differ. A bird may see ultraviolet patterns that we cannot, so what looks bright to us is not always what the bird reads.
-### A harmless copy: the Common Mormon dresses as a bad-tasting Rose · *defined*
-**Definition:** Batesian mimicry is when a harmless species looks like a bad-tasting one, and so gets left alone by hunters who have learned the warning.
+One answer to danger is company. A pigeon feeding alone must keep lifting her head. In a flock, some head is always up. In 1978 CE, Robert Kenward flew a trained goshawk, a large hawk, at flocks of woodpigeons in England. Against a single pigeon, the hawk made a catch in about 8 of 10 attacks. Against flocks of more than 50, the hawk caught a pigeon in fewer than 2 of 10. Bigger flocks took off sooner. Animals of different kinds can share the watching. In Indian forests, chital deer often feed beneath trees where langur monkeys are eating. The langurs see far from the treetops and bark at a leopard or a tiger. The chital have a keen nose, and call when they smell one.
+- e.g. A hawk surprised lone pigeons in most attacks, and large flocks in very few.
+- e.g. Chital gather under langurs and eat the leaves and fruit the langurs drop. Each kind runs when the other gives an alarm call.
+- e.g. In a group there is a cost too: the food must be shared among more mouths.
+### Do real animals follow the best choice? Scientists argue about what the models are worth · *debated*
+**Definition:** A model is a simplified picture, written in numbers, of how something works. Optimal foraging models predict the best choice. Scientists disagree about how well animals match the predictions, and about what a match would show.
 
-In 1862 CE, the English naturalist Henry Walter Bates reported, after eleven years in the Amazon, that some harmless butterflies looked like bad-tasting ones from other families. He said natural selection explained it, because copies that looked more like the real ones were eaten less. In India, the Common Mormon butterfly is a case. A female Mormon comes in three forms. One looks like the male. Two others look like the toxic Rose butterflies. Wallace noticed in 1865 CE that in some such butterflies only the females mimic. In 2014 CE, Krushnamegh Kunte and colleagues at the National Centre for Biological Sciences in Bengaluru showed that one gene switches the female's wing pattern. The gene is called doublesex.
-- e.g. A female Common Mormon in one form looks like the male, and in two other forms looks like toxic Rose butterflies.
-- e.g. Hoverflies are harmless flies marked like wasps.
-- e.g. One gene, doublesex, controls which wing pattern a female Mormon has.
-- **Henry Walter Bates, in 1862 CE:** Mimicry is natural selection in action. A copy that looks more like the toxic one is less often eaten, so over generations it comes to look very like the toxic one.
-- **Krushnamegh Kunte and colleagues, in 2014 CE:** A single gene switches between wing patterns in the female Mormon. This shows how a complex pattern can change in a single step.
-### A false signal works only while true signals are common · *defined*
-**Definition:** A copy is safe only because hunters have learned the real warning. If copies become more common than the real thing, the hunters learn that the look often means a tasty meal, and the copy stops being safe.
+How good is this whole method? Sometimes it predicts well, as with the crabs and the great tits. Sometimes it fails. A cow needs salt as well as energy. A monkey must avoid leaves that are poisonous. A model that counts only energy misses these. In 1987 CE, Graham Pierce and John Ollason wrote a paper with a rude title. They called it 'Eight reasons why optimal foraging theory is a complete waste of time'. Their main complaint was this. When a prediction failed, researchers added something to the model until it fitted. A model that can always be patched can never be shown wrong. Defenders answered that each failure pointed to something real that mattered to the animal.
+- e.g. A model predicts that crabs take middle-sized mussels, and they mostly do.
+- e.g. A model of 'most energy' fails for a moose, who must also eat poor-quality water plants to get enough salt.
+- e.g. A road map is wrong in places and still gets you to Madurai. A map that was redrawn after every wrong turn would tell you nothing new.
+- **Graham Pierce and John Ollason, in 1987 CE:** A model that is adjusted until it fits cannot fail, so it tests nothing. They also doubted that animals are ever perfectly suited to their lives.
+- **Researchers such as John Krebs and Eric Charnov, who defended the models:** A model with clear numbers makes a clear prediction. When the prediction is wrong, the scientist learns what else the animal is dealing with. The aim was never to prove animals perfect.
+- **Scientists who study rules of thumb:** A bee may follow a simple habit, such as 'leave after two empty flowers in a row'. Such a habit comes close to the best choice without any sum. What deciding is like for the bee, nobody can say.
+### A slime mould, one giant cell, joins food by short paths · *debated*
+**Definition:** A slime mould such as Physarum is a single giant cell who spreads as a network of fine tubes. In tests, the network changes until food sources are joined by short routes.
 
-Imagine a hunting bird who tries 10 butterflies with the warning pattern. Suppose 9 are toxic and 1 is a harmless copy. The bird gets sick 9 times in 10, and learns to avoid the pattern. The copy lives. Now suppose 1 is toxic and 9 are harmless copies. The bird gets a good meal 9 times in 10, and learns that the pattern means food. The copy is eaten. So a copy needs the real thing to be common. In 1862 CE, Bates argued this, and later tests have supported it. The same holds for a false signal in sound. A drongo is a black bird of India. Some drongos give a false alarm call so that other birds fly off and leave their food. This works only because most alarm calls are true.
-- e.g. With 9 toxic and 1 copy, a bird learns to avoid the pattern.
-- e.g. With 1 toxic and 9 copies, a bird learns that the pattern means food.
-- e.g. Some drongos give a false alarm call, and it works only because most alarm calls are true.
-### Two bad-tasting species can share one warning, and share the cost of teaching it · *defined*
-**Definition:** Müllerian mimicry is when two or more bad-tasting species look alike. A hunter needs to learn only one pattern, and each species loses fewer individuals while she learns.
+Does finding a good route need a brain? In 2000 CE, Toshiyuki Nakagaki and colleagues in Japan placed a yellow slime mould in a small maze. A slime mould is one giant cell, flat and slimy, who lives on damp rotting leaves. They put oat flakes at the two ends of the maze. The slime mould first spread tubes through every passage. Within hours the tubes in dead ends shrank away. One thick tube remained, along the shortest path between the oats. In 2010 CE, Atsushi Tero and colleagues set out oat flakes in the pattern of the towns around Tokyo. The slime mould's network came out much like the real railway map. A slime mould senses food and reshapes their whole body in answer.
+- e.g. A slime mould filled a maze with tubes, then kept only the shortest path between two oat flakes.
+- e.g. Around oat flakes laid out like the towns near Tokyo, the network came to look like the railway lines.
+- e.g. A footpath across a maidan grows wide where many feet pass, and fades where few do.
+- **Toshiyuki Nakagaki, Atsushi Tero and their colleagues:** A slime mould solves a route problem as one cell, by sensing food and reshaping the whole body. So solving problems does not depend on having a brain or nerves.
+- **Scientists who avoid the words 'solve' and 'choose' here:** Tubes that carry more flow grow thicker, and tubes that carry less shrink. They see a simple loop of chemistry, and no planning. Whether such a loop deserves the word 'choosing' is the open point.
+### People forage too, and the food women gather was long undercounted · *debated*
+**Definition:** The same questions about choosing food have been asked of people who live by gathering and hunting. Among the Hadza of Tanzania, the food gathered by women turned out to matter more than earlier studies had said.
 
-In 1879 CE, the German-born naturalist Fritz Müller, who lived in Brazil, saw that several toxic butterflies looked alike. He did a sum. Suppose a young bird must eat 10 butterflies before she learns to avoid a pattern. If two toxic species look different, each loses 10. If they look the same, the bird learns after 10 in all, and each species loses about 5. So looking alike saves both. Several tiger and crow butterflies of India are thought to share a warning in this way, though the evidence for each pair varies. Some biologists argue that Batesian and Müllerian mimicry are not two boxes, but ends of a line, depending on how bad each species tastes.
-- e.g. Two toxic species with different patterns each lose 10 butterflies to teach one bird.
-- e.g. Two toxic species with the same pattern lose about 5 each.
-- e.g. Several tiger and crow butterflies of India look alike in orange and black, and are thought to share a warning.
-- **Fritz Müller, in 1879 CE:** Toxic species that look alike share the cost of teaching hunters, so both gain. He proved it with a simple sum.
-- **Michael Speed and other biologists who study mimicry:** A mimic that is a little bad-tasting is neither Batesian nor Müllerian. The two kinds are ends of a line, and many cases sit in between.
+Human animals forage as well. The Hadza people of Tanzania, in East Africa, get much of their food by gathering and hunting. Earlier writers called such peoples 'hunters' and wrote mostly about men. From the 1980s CE, Kristen Hawkes and her colleagues weighed the food that each person brought to camp, day after day. Women dug tubers, which are thick roots, and picked berries. They came home with food nearly every day. Men hunted large animals. They brought a great deal of meat on a few days and nothing on most days. Grandmothers dug the most tubers of all. Children whose grandmothers gathered for them grew better. In 1998 CE, Hawkes proposed that this help from grandmothers is one reason human women live long after their last child is born.
+- e.g. Hadza women's digging and berry picking gave a steady supply of food. Big-game hunting gave a rare feast.
+- e.g. In many Indian forests, women of Adivasi communities gather tubers, greens, honey and mahua flowers for their households.
+- e.g. A shopper choosing between a near shop with a long queue and a far shop with none is weighing travel against waiting.
+- **Kristen Hawkes and colleagues, in 1998 CE:** Older women's gathering fed their grandchildren, so more of those children lived. Long life after child-bearing was favoured in this way. This is called the grandmother hypothesis.
+- **Scientists who stress other causes:** Fathers, older brothers and sisters, and other relatives also feed children. Long life has many causes, and the grandmother effect may be one among several.
+### Staying alive: most prey hide, and some do the opposite with warning colours · *defined*
+**Definition:** Colours that help an animal blend into the background are called camouflage. Bright colours that announce 'I am bad to eat' are called warning colours. The scientific word for warning colours is aposematism.
+
+Now the other half: not being eaten. Most prey hide. A grasshopper is green on grass, and a moth is brown on bark. This is called camouflage. Some animals do the opposite and stand out. The caterpillar of the Plain Tiger butterfly, common all over India, is striped in black, white and yellow. The caterpillar feeds on the milkweed called erukku in Tamil and aak in Hindi, and stores the plant's bitter poison. The orange butterfly keeps that poison. A bird who eats one is sick and remembers the colours. In 1958 CE, Jane Van Zandt Brower tested this with monarch butterflies, relatives of the Plain Tiger. Blue jays who had eaten one monarch vomited, and afterwards refused every monarch offered.
+- e.g. A blue jay who ate one monarch and was sick refused monarchs afterwards on sight.
+- e.g. The Crimson Rose and the Common Rose, black butterflies with red bodies, carry poison from the creepers their caterpillars eat.
+- e.g. Yellow and black stripes on wasps and hornets are warning colours that many birds learn.
+- **Alfred Russel Wallace, in a letter to Charles Darwin in 1867 CE:** Darwin could not explain why some caterpillars are so gaudy. Wallace proposed that the colours warn birds of a bad taste, and suggested testing the idea with birds.
+- **Scientists who study the eyes of birds:** A warning must be bright to the predator's eye. Birds see ultraviolet light, which people cannot. So a pattern that looks plain to us may be bold to a bird, and the other way round.
+### A harmless copy: the female Common Mormon looks like a poisonous Rose · *defined*
+**Definition:** Sometimes a harmless kind of animal looks like a bad-tasting kind. Predators who have learned the warning leave both alone. This is called Batesian mimicry. The copy is the mimic. The one copied is the model.
+
+A warning can be borrowed. In 1862 CE, the English naturalist Henry Walter Bates reported on eleven years in the Amazon forest. He had found harmless butterflies who looked almost exactly like poisonous butterflies of quite different families. Birds who had learned the poisonous pattern left the harmless ones alone too. India has a famous case in gardens everywhere. The Common Mormon is a black swallowtail butterfly, and good to eat. The male has a band of pale spots. Females come in three forms. One looks like the male. One looks like the poisonous Common Rose. One looks like the poisonous Crimson Rose. In 2014 CE, Krushnamegh Kunte and colleagues in Bengaluru found that one gene, named doublesex, switches a female between these wing patterns.
+- e.g. A female Common Mormon of one form can be told from a Crimson Rose mainly by her black body. The Rose has a red body.
+- e.g. Hoverflies are harmless flies striped in yellow and black like wasps.
+- e.g. Only female Mormons are mimics. Wallace noticed female-only mimicry in swallowtails in 1865 CE.
+- **Henry Walter Bates, in 1862 CE:** Among harmless butterflies, those who happened to look a little like a poisonous kind were eaten less often. Over many generations the likeness grew close. He offered this as natural selection seen at work.
+- **Krushnamegh Kunte and colleagues, at the National Centre for Biological Sciences, in 2014 CE:** One gene acts as a switch for the whole wing pattern. This explains how a female can be a full mimic or no mimic, with nothing in between.
+### A false warning works only while true warnings are common · *defined*
+**Definition:** A mimic is safe only because predators have learned the real warning. If mimics become more common than the models, predators learn that the pattern usually means a good meal, and the protection is lost.
+
+There is a limit to copying. Picture a young bird who tries 10 butterflies with the red-and-black pattern. If 9 are poisonous Roses and 1 is a Mormon, the bird is sick 9 times. The bird learns to avoid the pattern, and Mormons are safe. Now suppose 1 is a Rose and 9 are Mormons. The bird gets 9 good meals, and learns that the pattern means food. Mormons are eaten, and so are some Roses. So a mimic depends on the model staying common. This is true of false signals in sound as well. In the Kalahari desert of Africa, fork-tailed drongos give true alarm calls when a hawk appears. Sometimes a drongo gives a false alarm, and steals the food that fleeing animals drop.
+- e.g. 9 Roses and 1 Mormon: the bird learns 'avoid'. 1 Rose and 9 Mormons: the bird learns 'eat'.
+- e.g. Where Roses are rare, more female Mormons are of the male-like form, which gains nothing from mimicry.
+- e.g. Meerkats stop running from a drongo who gives the same false alarm too often. The drongo then switches to copying a different alarm call.
+- **Henry Walter Bates, in 1862 CE:** He noted that mimics are usually much rarer than their models, and gave the reason set out above.
+- **Tom Flower and colleagues, who studied drongos in the Kalahari, from 2011 CE:** A false alarm works only because most alarms are true. Drongos who overuse one false call are soon ignored. The racket-tailed drongos of Indian forests are skilled copiers of other birds' calls. Whether they steal food in this way is less studied.
+### Two bad-tasting kinds can share one warning, and share the cost of teaching it · *defined*
+**Definition:** When two or more bad-tasting kinds of animal look alike, this is called Müllerian mimicry. Predators need to learn only one pattern, so fewer of each kind die in the teaching.
+
+Why would two poisonous butterflies look alike? Fritz Müller, a German naturalist living in Brazil, answered this in 1879 CE with a sum. Suppose the young birds of a forest must each eat 10 butterflies of a pattern before learning to avoid that pattern. If two poisonous kinds have different patterns, each kind loses 10 butterflies for every bird. If they share one pattern, the bird learns after 10 in all. Each kind loses only about 5. Both gain, and neither is cheating. This was one of the first uses of mathematics to explain how living beings came to be as they are. In India, the Blue Tiger, the Dark Blue Tiger and the Glassy Tiger look alike and are all bad-tasting.
+- e.g. Two different patterns: each kind loses 10 butterflies to teach one bird. One shared pattern: each loses about 5.
+- e.g. Many kinds of wasp and bee share yellow and black bands.
+- e.g. In a shared warning, the rarer kind gains more, because it loses a smaller number.
+- **Fritz Müller, in 1879 CE:** Bad-tasting kinds who look alike share the cost of teaching each new generation of predators. His sum showed that both kinds gain.
+- **Researchers such as Michael Speed, who study mimicry today:** Suppose one kind tastes only a little bad. That kind may weaken the warning for a stronger-tasting partner. So harmless copying and shared warning are two ends of one line, with many cases in between.
 ### A copy that hunts: the firefly who answers another firefly's signal · *defined*
-**Definition:** Aggressive mimicry is when a hunter copies a signal that her prey trusts, in order to come close.
+**Definition:** When a predator copies a signal that the prey trusts, in order to get close, this is called aggressive mimicry.
 
-Male fireflies of one kind fly at night and flash, and a female on the ground flashes back after a set pause. A male who sees a reply flies down. In 1965 CE, the American biologist James Lloyd found that females of another firefly, Photuris, copy the reply of the first kind. A male flies down, and she eats him. In 1997 CE, Thomas Eisner and colleagues found that by eating the male, she also gets chemicals that make her taste bad to spiders. So one signal, a flash with a pause, is true for one kind of firefly and false when sent by another. Photuris females are hunters who have learned a code that is not their own.
-- e.g. A Photuris female copies the flash reply of another kind of firefly and eats the male who comes.
-- e.g. She also takes in defence chemicals from the male she eats.
-- e.g. A Photuris female uses the signal as a hunting call.
-- **James Lloyd, in 1965 CE:** A signal that works as a message for one species can be used as bait by another. The first such case was found in these fireflies.
-- **Thomas Eisner and colleagues, in 1997 CE:** The same hunt gives the female a second benefit: she takes up chemicals that protect her. A single trick can pay in more than one way.
-### Prey tricks: sudden eyespots, tails that drop and high leaps · *debated*
-**Definition:** Prey have many ways to fool or warn a hunter in the moment of danger. Scientists agree that these work, and argue about exactly why.
+Predators can be mimics too. Fireflies find mates by flashing. A male of the firefly group Photinus flies about, giving his own kind's pattern of flashes. A female of his kind, sitting in the grass, answers with one flash after an exact pause. He lands beside her. In 1965 CE, the American biologist James Lloyd found a cheat. Females of a larger firefly, Photuris, watch for Photinus males. A Photuris female answers with the same pause that a Photinus female would use. The male lands, and she eats him. In 1997 CE, Thomas Eisner and colleagues found that she gains more than a meal. Photinus males carry a bitter chemical. After eating one, she tastes bitter to spiders.
+- e.g. A Photuris female can copy the answering flash of several different kinds of firefly.
+- e.g. An anglerfish in the deep sea waves a small glowing lure that looks like food, and swallows the fish who come close.
+- e.g. Some spiders pluck another spider's web in the way a trapped insect would, and catch the owner who comes to look.
+- **James Lloyd, in 1965 CE:** A signal that is an honest message within one kind of animal can be used as bait by another kind. He called these females 'femmes fatales'.
+- **Thomas Eisner and colleagues, in 1997 CE:** The hunting female also takes over her prey's chemical defence. One trick pays her twice.
+### Tricks for the moment of danger: sudden eyespots, a tail that drops, a high leap · *debated*
+**Definition:** Prey have ways to startle, distract or discourage a predator at the last moment. Scientists agree that these work, and argue about why some of them do.
 
-A peacock butterfly opens her wings and shows large eyespots. In 2005 CE, Adrian Vallin and colleagues in Sweden tested blue tits. The birds were scared off by the eyespots more often than by wings with no spots. A house gecko, common in Indian homes, can drop her tail when grabbed. The tail twitches for some time and holds the hunter's attention while she escapes. A Thomson's gazelle in Africa leaps high with all four feet when she sees a cheetah, a movement called stotting. In 1986 CE, Tim Caro reviewed ideas about why. One is that it tells the hunter she is fit and not worth chasing. Blackbuck in India, in grasslands like Velavadar and Ranebennur, also leap high when alarmed.
-- e.g. A peacock butterfly flashes eyespots, and blue tits fly away more often.
-- e.g. A house gecko drops her tail, and the tail twitches while she runs.
-- e.g. A gazelle stots, and blackbuck of India leap high with all four feet when alarmed.
-- **Tim Caro, in 1986 CE, on the 'I am fit' idea:** Stotting tells a hunter that the prey is strong and ready, and is not worth the chase. Hunters give up sooner on gazelles who stot.
-- **Other researchers on stotting:** Stotting may also warn other gazelles, confuse a hunter or help the gazelle see over tall grass. Several of these may be true at once.
-### A parent bird leads hunters away from her nest, and scientists argue about how much she plans this · *debated*
-**Definition:** A distraction display is when a parent bird acts as if she is hurt, to draw a hunter away from her eggs or chicks.
+What if a predator is already close? Three tricks. One: startle. A peacock butterfly of Europe rests with wings closed, looking like a dead leaf. Disturbed, the butterfly snaps the wings open and shows four large eyespots. In 2005 CE, Adrian Vallin and colleagues let blue tits attack these butterflies. Butterflies with eyespots painted over were mostly eaten. Butterflies with eyespots mostly survived. Two: distract. A house gecko seized by the tail drops the tail, which goes on wriggling while the gecko runs. Three: discourage. A blackbuck at Velavadar in Gujarat, seeing a wolf, bounces high on stiff legs before running. This looks like a waste of time. Many scientists think the leaps show the predator that this animal is strong and would be hard to catch.
+- e.g. Blue tits backed away from peacock butterflies whose eyespots were showing, and ate most of those whose spots were painted out.
+- e.g. A gecko's dropped tail wriggles for several minutes. A new tail grows over some weeks.
+- e.g. Thomson's gazelles in Africa make the same stiff-legged leaps, called stotting, when wild dogs or cheetahs appear.
+- **Tim Caro, who studied gazelles and cheetahs, in 1986 CE:** He listed eleven possible reasons for stotting and tested them. The evidence best fitted the idea that the leaps tell the predator 'I have seen you'.
+- **Clare FitzGibbon and John Fanshawe, in 1988 CE:** Wild dogs chased the gazelles who stotted least, and those gazelles were caught more often. So the leaps seem to be an honest sign of fitness.
+- **Researchers who point to other uses:** High leaps may also warn the herd, or give a better view over tall grass. Several of these may be true together.
+### A parent bird leads a predator away from her nest, and scientists argue about how much she intends · *debated*
+**Definition:** A parent bird may act as if injured, and so draw a predator away from her eggs or chicks. The act is called a distraction display.
 
-Some ground-nesting birds, such as plovers and lapwings, run from the nest with a drooping wing, calling as if hurt. A hunter follows her, and she leads the hunter away, then flies off. Red-wattled lapwings of India nest on the ground, and have been reported to do something like this when a hunter comes near. In the 1980s CE and 1990s CE, Carolyn Ristau watched piping plovers do this. She found that the bird seemed to watch where the intruder was looking, and showed the display more strongly when the intruder looked towards the nest. This suggested that the birds respond to what the hunter does. How much the bird understands is argued. If you find a nest, stay away and do not follow the parent.
-- e.g. A plover runs from her nest with a drooping wing, and a hunter follows.
-- e.g. Ristau's plovers displayed more when the person looked at the nest.
-- e.g. A red-wattled lapwing calls loudly and circles above a person near her nest.
-- **Carolyn Ristau, from the 1980s CE:** The plover's display changes with what the intruder does, as if she keeps track of what the intruder is attending to. This is evidence of flexible behaviour, and maybe of something like planning.
-- **Scientists who prefer simple explanations:** The bird may follow a set of rules: when an intruder comes close, and does not leave, act hurt. These could be built in and need no plan.
-### Hunters and prey run an arms race, and the two sides have different stakes · *defined*
-**Definition:** An arms race is a long chain of changes, in which each improvement in one side makes the other side change. The life-dinner principle says prey have more at stake than hunters.
+Some tricks protect the young. Plovers and lapwings nest on open ground. When a fox or a person walks near the nest, the parent runs off, dragging one wing and calling as if badly hurt. The predator follows the easy catch. When both are far from the nest, the bird flies up, unharmed. Red-wattled lapwings, the 'did-he-do-it' birds of Indian fields, are reported to do this. In the 1980s CE, Carolyn Ristau tested piping plovers on beaches in the United States. People walked past nests, either looking towards the nest or looking away. The plovers left the nest sooner, and stayed away longer, for walkers who looked towards the nest. If you ever see a bird acting hurt, walk away. Do not follow her.
+- e.g. A plover drags a wing along the sand, always moving away from her nest.
+- e.g. Plovers reacted more strongly to a walker who looked towards the nest than to one who looked at the sea.
+- e.g. A red-wattled lapwing circles and screams above anyone who comes near her eggs.
+- **Carolyn Ristau, in studies from the 1980s CE:** The plover adjusts her act to where the intruder is looking and going. This suits a bird who has a purpose, to lead the intruder away, and checks whether the act is working.
+- **Scientists who prefer simpler explanations:** Inborn rules could give the same result. One such rule: 'if a fox comes within 20 metres of the nest, act hurt, and keep the act up while the fox follows'. No intention is needed. Present tests cannot tell the two views apart.
+### Predators and prey change each other over many generations, and prey have more to lose · *defined*
+**Definition:** An improvement on one side leads to an answering change on the other side. This goes on for generation after generation. Biologists call it an arms race. The 'life-dinner principle' says that the prey's side is pushed harder, because prey lose more by failing.
 
-In 1979 CE, Richard Dawkins and John Krebs wrote that a rabbit runs for her life and a fox runs for her dinner. If the fox fails, she loses a meal. If the rabbit fails, she loses everything. So the pressure to improve may be stronger on prey. In the American Pacific Northwest, some rough-skinned newts carry a strong poison. Edmund Brodie and colleagues found that garter snakes that eat the newts are resistant to it in places where newts are very toxic. Where the snakes are more resistant, the newts are more toxic. Each side has driven the other on. In 1973 CE, Leigh Van Valen called this the Red Queen effect, after a character who has to keep running to stay in place.
-- e.g. A fox who misses a rabbit loses a meal, and a rabbit who is caught loses her life.
-- e.g. Garter snakes are more resistant to newt poison where newts are more toxic.
-- e.g. Faster prey and faster hunters keep the same balance for both.
-- **Richard Dawkins and John Krebs, in 1979 CE:** Prey face stronger pressure than hunters, because losing is worse for them. The life-dinner principle explains why prey are often well defended.
-- **Edmund Brodie and colleagues, from the 1990s CE:** The newt and snake show an arms race that can be measured. The poison of the newt and the resistance of the snake both rose together in the same places.
-### When is a look-alike really mimicry? The mimic octopus and the scientists who ask · *debated*
-**Definition:** To count as mimicry, a copy must look like a model, fool an audience and gain from it. Scientists test each part, and not every claimed case passes every test.
+Every trick so far invites an answer. In 1979 CE, Richard Dawkins and John Krebs borrowed a line from an old fable. The rabbit runs faster than the fox, because the rabbit is running for life and the fox only for dinner. A fox who fails can try again. A rabbit who fails cannot. So prey are selected harder. Still, predators do answer. In western North America lives the rough-skinned newt, an animal like a small lizard with soft skin. This newt's skin holds a deadly poison. Garter snakes there eat the newts and survive. Edmund Brodie the younger and Edmund Brodie the third measured both animals at many places. Where the newts were most poisonous, the snakes were most resistant. Each had pushed the other on.
+- e.g. A fox who misses a rabbit loses one meal. A rabbit who is caught loses everything.
+- e.g. In some valleys the newts carry enough poison to kill many people, and the local snakes can still eat them.
+- e.g. Bats hunt moths by sound. Some moths have ears tuned to bat calls, and dive when they hear one.
+- **Richard Dawkins and John Krebs, in 1979 CE:** Failure costs prey far more than it costs predators. So prey are usually a step ahead, and defences are often very good.
+- **Leigh Van Valen, an American biologist, in 1973 CE:** Each kind of living being must keep changing just to stay as well-suited as before, because the others keep changing too. He named this the Red Queen idea, after a character in a story who runs hard to stay in one place.
+### When is a look-alike really mimicry? The mimic octopus is still being tested · *debated*
+**Definition:** To count as mimicry, a likeness must fool some watcher and bring the copier a gain. Scientists test each part, and some famous cases have not yet passed every test.
 
-In 2001 CE, Mark Norman, Julian Finn and Tom Tregenza described an octopus in Indonesian waters who seemed to copy other animals. When she swam above the sand, she spread her arms like a poisonous lionfish. At other times she hid six arms in a hole and waved the other two in opposite directions, like a banded sea snake. Some scientists think this is a case of mimicry that changes with the danger. Others say that no hunter has been shown to be fooled, and the octopus may only be moving in ways that happen to resemble something else. It is hard to prove, since it needs a test with a real hunter. The claim is still discussed.
-- e.g. An octopus swims with her arms spread like a lionfish.
-- e.g. The same octopus hides six arms and waves two like a banded sea snake.
-- e.g. A person who walks like another person is a copy, but not a trick unless someone is fooled.
-- **Mark Norman, Julian Finn and Tom Tregenza, in 2001 CE:** The octopus changes how she looks and moves depending on the kind of danger. This looks like mimicry of several different animals.
-- **Scientists who ask for tests with real hunters:** Without a hunter who is fooled, a likeness could be chance. A claim of mimicry needs evidence that the audience is deceived and the copy gains.
-### People who share a patch make rules to leave some behind · *debated*
-**Definition:** A shared patch, such as a forest, a fishery or a pasture, can be used up if each user takes all she can. Many communities have made rules to stop this.
+How do scientists decide that a likeness is mimicry? Take a hard case. In 2001 CE, Mark Norman, Julian Finn and Tom Tregenza described an octopus from muddy sea floors in Indonesia. This octopus seemed to copy several poisonous animals. Swimming, the octopus trailed all eight striped arms, like the spines of a lionfish. Bothered by small fish, the octopus hid six arms in a hole and stretched two out, like a banded sea snake. Is this mimicry? Three things must be shown. The copy resembles a model. Some predator is fooled. The copier gains. For the octopus, the first is clear. The second and third are not yet shown, because nobody has tested real predators.
+- e.g. An octopus swims with arms trailing like the spines of a lionfish.
+- e.g. The same octopus shows two banded arms, like a sea snake, to fish who are known to be eaten by sea snakes.
+- e.g. A stick insect looks like a twig. Tests with birds have shown that birds do overlook them.
+- **Mark Norman, Julian Finn and Tom Tregenza, in 2001 CE:** The octopus switches between likenesses to suit the threat. They proposed this as the first animal known to mimic several models.
+- **Scientists who ask for tests with predators:** A likeness seen by a human diver may mean little to a fish. Until a predator is shown to be fooled, 'mimicry' is a suggestion and not a finding.
+### People who share a patch make rules so that some is left · *debated*
+**Definition:** A commons is a patch shared by many users, such as a village forest, a fishing ground or a pasture. A commons can be used up if each user takes as much as possible. Many communities have made rules that prevent this.
 
-A forager who takes everything from a patch may do worse over a season, as the Patch Test suggests. But when many foragers share one patch, each one who leaves food behind may leave it for another. In 1968 CE, Garrett Hardin called this the tragedy of the commons. Elinor Ostrom studied communities that shared forests, fisheries and fields, and won a Nobel Prize in 2009 CE for it. She found that many had made their own rules about who may take what, and when, and had kept a patch healthy for centuries. In India, sacred groves, such as the devarakadu in Kodagu in Karnataka and the kavu in Kerala, are patches where taking is limited by tradition.
-- e.g. A village that allows grazing in one part of a pasture at a time keeps its grass healthy.
-- e.g. Sacred groves in Kodagu and Kerala are places where cutting and hunting are limited by custom.
-- e.g. A school canteen that gives each child one serving shares a patch with a rule.
-- **Garrett Hardin, in 1968 CE:** Each user gains by taking more, and the cost is shared by all. So a shared patch is used up unless it is owned or controlled from outside.
-- **Elinor Ostrom, from 1990 CE:** Communities can make and enforce their own rules, and many have done so for centuries. A shared patch does not have to be used up.
-- **Madhav Gadgil and Indian ecologists who studied sacred groves:** Sacred groves in the Western Ghats have kept patches of forest standing under local customs. They show that rules about leaving some can last when they are part of a community's beliefs.
+Go back to the bee who left nectar behind. Alone, she gains by leaving, because the flower refills for her. A shared patch is different. What one forager leaves, another may take. In 1968 CE the American biologist Garrett Hardin argued that a shared pasture must end in ruin. Each herder gains by adding one more animal, so every herder adds one. He called this the tragedy of the commons. Elinor Ostrom, an American political scientist, went and looked. She studied shared forests, fishing grounds and water channels in many countries. Many communities had made their own rules about who may take what, and when. Some had kept their commons healthy for hundreds of years. She received a Nobel Prize in 2009 CE.
+- e.g. Many villages in the hills open one slope for grazing at a time, and rest the others.
+- e.g. Sacred groves, called kavu in Kerala and devarakadu in Kodagu, are forest patches where custom forbids cutting and hunting.
+- e.g. Many fishing communities on India's coasts stop fishing in the breeding season, by custom and now also by law.
+- **Garrett Hardin, in 1968 CE:** Each user gains everything from taking more, and bears only a small share of the damage. So a commons will be ruined unless it is owned privately or controlled by a government.
+- **Elinor Ostrom, in her book of 1990 CE:** Real communities often avoid the tragedy. They talk, agree on limits, watch one another and punish cheating. She listed the features that lasting commons share.
+- **Madhav Gadgil and other Indian ecologists, from the 1970s CE:** Sacred groves of the Western Ghats have protected old forest and the sources of streams for centuries. A rule lasts when it is part of what a community holds dear.
 
 ## Mostly agreed
-- Starlings feeding young carry bigger loads when the feeding place is farther from the nest. *How we know:* In 1984 CE, Alex Kacelnik watched starlings bring mealworms to a nest from feeders placed at different distances. The farther the feeder, the more mealworms each bird carried on each trip, as the best-rate rule predicts.
+- Starlings feeding young carry bigger loads when the feeding place is farther from the nest. *How we know:* In 1984 CE, Alex Kacelnik watched starlings bring mealworms to a nest from feeders placed at different distances. The farther the feeder, the more mealworms each bird carried on each trip, as the card on long journeys predicts.
 - Hummingbirds can remember which flowers they have emptied, and avoid them until the nectar has refilled. *How we know:* In the 1990s CE, Susan Healy and Andy Hurly studied rufous hummingbirds. They used artificial flowers that refilled after a set time. The birds visited flowers that had refilled and avoided those that had not.
 - Some butterflies store poisons from the plants their caterpillars eat, and keep them as adults. *How we know:* Miriam Rothschild, an English naturalist, studied the chemical defences of butterflies such as the monarch. She helped to show that the poisons in the adult came from the plants the caterpillar ate.
+- Bats and moths are in an arms race fought in sound. *How we know:* From the 1950s CE, Kenneth Roeder recorded the nerve signals from the ears of moths. The ears answered to the high calls of hunting bats, and moths who heard a bat close by dived or looped. Some tiger moths answer with clicks of their own.
 
 ## How we found out
-**Henry Walter Bates, Alfred Russel Wallace, Fritz Müller, Krushnamegh Kunte and colleagues, 1862 CE to 2014 CE.** For a long time, naturalists thought that butterflies of different families looked alike by accident, or because a Creator had planned it. Henry Walter Bates spent eleven years in the Amazon, from 1848 CE. In 1862 CE he showed that some harmless butterflies had the same colours as bad-tasting ones in other families, in the same places. He said natural selection explained it: copies that looked more like the toxic ones were eaten less and left more young. It was believable because it fitted what he saw so exactly. Charles Darwin welcomed it as strong support for his theory. In 1879 CE, Fritz Müller used a simple sum to explain why bad-tasting species also look alike. In 2014 CE, Krushnamegh Kunte and his team in Bengaluru found that a single gene switches the pattern in the Common Mormon. A century and a half of ideas turned into a gene that anyone can name.  
-*What people believed before:* That butterflies of different families looked alike by accident, or by a plan, and that no natural cause could explain such an exact likeness.
+**Henry Walter Bates, Fritz Müller, Jane Van Zandt Brower, Krushnamegh Kunte and colleagues, 1862 CE to 2014 CE.** Why would a butterfly look exactly like a butterfly of a different family? Before 1860 CE, naturalists had two answers: chance, or the plan of a Creator. Both were easy to accept, because nobody could think of a natural cause for so exact a likeness. Henry Walter Bates collected insects in the Amazon for eleven years from 1848 CE. He noticed that the look-alikes always flew in the same places as their doubles, and that the doubles were kinds that birds left alone. In 1862 CE he proposed that birds were the cause. Harmless butterflies who looked a little like a bad-tasting kind were eaten less, and left more young. Charles Darwin welcomed the paper warmly. In 1879 CE Fritz Müller explained with a sum why bad-tasting kinds also look alike. In 1958 CE Jane Van Zandt Brower showed with live blue jays that birds really do learn the warning. In 2014 CE Krushnamegh Kunte's team in Bengaluru found the gene that switches the pattern in the Common Mormon.  
+*What people believed before:* That butterflies of different families look alike by chance or by design, with no natural cause.
 
 ## Challenging perspectives
 - **Animals always feed in the way that brings in the most energy.** (Early textbooks on optimal foraging; *rejected*)  
@@ -222,27 +259,27 @@ A forager who takes everything from a patch may do worse over a season, as the P
   Against: Many animals also balance their diet, avoid poisons, watch for hunters and sometimes explore. A rule that fits one animal in one place can fail in another.
 - **Bright colours on an animal always mean poison.** (Many popular books and visitors to forests; *rejected*)  
   For: Many bright animals are toxic, such as monarchs and poison dart frogs.  
-  Against: Harmless copies are bright too. Some bright colours are for attracting mates and have nothing to do with poison. A bright animal must be tested before she is trusted, and not touched.
-- **A gazelle's stotting tells a hunter that she is fit and not worth chasing.** (Tim Caro and colleagues, in 1986 CE; *debated*)  
-  For: Hunters seem to give up sooner on gazelles that stot, and the leaps cost energy, so only fit gazelles may be able to afford them.  
-  Against: Stotting may also warn other gazelles or confuse the hunter. Some tests have not found that hunters back off.
+  Against: Harmless mimics are bright too. Some bright colours attract mates and have nothing to do with poison. So a bright colour is a clue and never a proof. No wild animal should be touched, whatever the colours.
+- **A high, stiff-legged leap tells a predator that the leaper is fit and not worth chasing.** (Tim Caro in 1986 CE, and Clare FitzGibbon and John Fanshawe in 1988 CE; *debated*)  
+  For: Wild dogs more often chased gazelles who leapt least, and caught them more often. Leaping costs energy, so a weak animal cannot fake a high leap.  
+  Against: Leaps may also warn the herd or help the leaper see over grass. The evidence comes mainly from gazelles in Africa. For blackbuck in India the idea has hardly been tested.
 
 ## Roots
 You tested when to leave a bowl, and followed hunters, prey and mimics. Now we ask what this says about who we are and what the world is.
 
-**Deep truth.** In the Patch Test, you compared emptying every bowl with leaving when the beans got hard to find. Leaving earlier should usually collect more beans in the same time, because the last bean costs more time than a fresh bowl would. Bees and tits seem to follow a similar rule. A forager who leaves some behind also leaves the patch able to recover. So taking everything is rarely the way to eat the most.  
-*Habit it breaks:* We picture the best eater as the one who takes the most from where she stands. The test shows that the best eater leaves while food remains, and that 'enough' is part of eating well.  
-*Evidence:* In the Patch Test, the rule 'leave when it gets slow' should usually give more beans in three minutes than 'empty every bowl'. With a longer walk between bowls, the best time to stay should be a little longer, but the change may be too small to see.
+**Deep truth.** In the Patch Test, emptying every bowl should usually collect fewer beans than leaving when the beans get slow to find. The last bean in a bowl costs more time than the first beans in a fresh bowl. So the forager who gets the most is one who leaves food behind. Taking everything and eating well turn out to be different things.  
+*Habit it breaks:* We picture the best eater as the one who takes the most from the spot where she stands. The test shows that the best eater leaves while food remains. 'Enough' is part of eating well.  
+*Evidence:* Under the rule 'leave when it gets slow', a picker should usually collect more beans in three minutes than under 'empty every bowl'. With a longer walk between bowls, staying longer should pay better, though the difference may be small.
 
-- *who am i:* You decide every day when enough is enough, in a meal, a game or a task. Your body and your mind have their own rules about when to move on, and you can learn to listen to them.
-- *what is life:* A bee leaves nectar and the flower fills again. A butterfly wears another's colours and the bird remembers both. Life is a net of leaving and taking, in which no being feeds alone.
-- *what is this world:* The world is one patch used by many. Every tool an animal has, from a warning colour to a false signal, depends on what the others around her are doing.
+- *who am i:* Every day you decide when enough is enough: at a meal, in a game, in a piece of work. The Patch Test shows that this stopping is a skill, and that a bee has the same skill. You share your way of deciding with every forager.
+- *what is life:* A bee leaves nectar, and the flower refills. A Mormon wears a Rose's colours, and is safe only while Roses are common. In this lesson no living being fed or survived alone. Science has no final definition of life. This lesson adds that every life we looked at was held up by other lives.
+- *what is this world:* A warning colour means nothing without a bird who has learned to read the warning. A false alarm works only among true ones. So what a thing is depends on who else is there. The world is less a set of separate things than a web of meetings.
 
-A forager leaves a patch with something in it. A mimic lives because the real thing is common. A bird learns a warning and passes the warning on to her young. Each being's way of living is held up by what others do. Taking all is rarely the best way to eat, and leaving some is part of the pattern that keeps a patch alive. The things of the world are joined in such a way that no one can be fully described without the others. Consciousness is the ground from which the eater and the eaten both arise, and a food web is that ground feeding itself. Many scientists would say this last step goes beyond the evidence, and their view is below.
+A forager leaves a patch with something still in it. A mimic lives because the model is common. A warning works because a bird once learned. Each being's way of living is held up by what others do. So no being in this lesson can be fully described alone. Consciousness is the ground from which the eater and the eaten both arise, and a food web is that ground feeding itself. Many scientists would say this last step goes beyond the evidence, and their view is given below.
 
-- **Isha Upanishad, verse 1:** Enjoy through renunciation. Do not covet anyone's wealth. (The verse asks for enjoying without grasping at everything. The science of the lesson shows foragers who leave something do better than those who take all, which is a parallel and not a proof.)
+- **Isha Upanishad, verse 1:** Enjoy through renunciation. Do not covet anyone's wealth. (The verse asks a person to enjoy without grasping at everything. In the Patch Test, the picker who does not grasp at the last bean ends with more. This is a parallel between a teaching and a finding, and not a proof of either.)
 - **Taittiriya Upanishad, third chapter, the Bhrigu section:** Food is to be respected and not despised or wasted, because beings come from food and return to it. (The food web in the lesson shows each being made of what others have eaten, and returning to the soil. The text states the same circle in the language of a teaching.)
-- **Tattvartha Sutra, chapter 5 (the Jain teaching 'living beings support one another'):** Living beings render service to one another. (The bee feeds on the flower and carries her pollen, the Mormon relies on the Rose and the bird learns from both. In nature too, beings support each other, and not always on purpose.)
+- **Tattvartha Sutra, chapter 5 (the Jain teaching 'living beings support one another'):** Living beings render service to one another. (The bee feeds at the flower and carries the flower's pollen. The Mormon depends on the Rose, and the chital on the langur. Living beings do support one another, though often with no purpose of doing so.)
 - Science (settled): Foragers in many animals leave patches before they are empty, and take longer to leave when the next patch is farther away.
 - Science (open): Scientists still argue whether animals follow the best rule because of selection alone, or by learning and rules of thumb as well. What any animal feels while she chooses is not known.
 - Other view, Garrett Hardin, who wrote 'The Tragedy of the Commons' in 1968 CE: In a shared patch, each user does best by taking as much as she can, because the cost of overuse is spread over everyone. If one leaves some behind, others gain and she loses, unless a rule or an owner makes everyone do it.
@@ -256,11 +293,12 @@ A forager leaves a patch with something in it. A mimic lives because the real th
 - *deep:* A model says a forager should leave when her rate drops to the average. A bee does not do sums. In what sense is the model true? (hint: Compare a map that guides you with a person who has never seen it.)
 - *deep:* A harmless butterfly is safe because she looks like a poisonous one. Is that a trick, a lie, or only a pattern? (hint: Ask who, if anyone, is doing the pretending: the butterfly, her genes or the history of the birds.)
 - *deep:* A copy stops working if copies outnumber the real thing. What does that say about whether any signal can be trusted? (hint: Think of a shop where most of the coins are fake, and what the shopkeeper would do.)
-- *big:* A lapwing leads a hunter away from her nest. Does she know the hunter will follow, or does her body do it? Does it matter to the eggs? (hint: Compare asking what the lapwing feels with asking what the lapwing does.)
-- *deep:* A slime mould is a single cell, and still joins food by short paths. Is she choosing? (hint: Decide what you would need to see before you would call something a choice.)
+- *big:* A lapwing leads a predator away from her nest. Does she intend the predator to follow, or does her body simply do this? Does the answer matter to the eggs? (hint: Compare asking what the lapwing does with asking what the lapwing means by it.)
+- *deep:* A slime mould is one cell, and still joins food by short paths. Is the slime mould choosing? (hint: Decide what you would need to see before you called something a choice.)
 - *big:* If a village leaves part of a forest alone, who benefits: the forest, the animals or the village? (hint: Follow what happens to the fruit, the birds and the next season's harvest.)
 - *big:* A hungry animal takes risks that a fed one avoids. When are you most willing to take a risk, and who decides? (hint: Think about the last time you hurried to finish something because you were hungry or tired.)
 - *big:* Every eater is food for someone. In a food web, what is left that is 'mine'? (hint: Trace where the energy in your last meal came from, and where your own body's energy goes.)
+- *big:* Chital listen to langurs, and langurs listen to chital. Whose alarm call is it, once both kinds depend on it? (hint: Think about a school bell. Does the bell belong to the one who rings it or to all who act on it?)
 
 ## Story: Leave Some for Later
 *A made-up story set on a school terrace garden in Kochi. The people are imagined, and so is the club's count. The science is real: foragers leave a patch before it is empty, Common Mormon females do copy toxic Rose butterflies, and a single gene called doublesex switches the pattern. Nobody in the story catches, touches or follows a wild animal.*
@@ -285,11 +323,11 @@ They played for three minutes each. Pavithra left each bowl when the beans got h
 
 'Does the butterfly count?' asked Pavithra.
 
-'No,' said Dr. Fathima. 'No butterfly counts anything. Butterflies who happened to leave at about the right moment got more food and raised more young. The rule is in their bodies now. What it feels like to follow it, nobody knows.'
+'No,' said Dr. Fathima. 'No butterfly counts anything. Butterflies who happened to leave at about the right moment got more food and raised more young. The rule is in their bodies now. What following that rule is like for a butterfly, nobody knows.'
 
 Just then a large black and red butterfly landed on a lantana head. Anwar jumped. 'A Crimson Rose! Birds will not eat her. She tastes awful.'
 
-Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Common Mormon. She is dressed as a Rose.' She explained that Rose caterpillars eat poisonous plants, and the poison stays in the butterfly, and birds who have tasted one learn to avoid it. A Mormon who looks like a Rose is left alone, though she is harmless. 'In 2014, scientists in Bengaluru found that a single gene, called doublesex, switches a female Mormon's wing pattern.'
+Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Common Mormon. She is dressed as a Rose.' She explained that Rose caterpillars eat poisonous plants, and the poison stays in the butterfly, and birds who have tasted one learn to avoid that pattern. A Mormon who looks like a Rose is left alone, though she is harmless. 'A few years ago, scientists in Bengaluru found that a single gene, called doublesex, switches a female Mormon's wing pattern.'
 
 'So she is lying,' said Anwar.
 
@@ -297,11 +335,15 @@ Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Comm
 
 'So she needs the real Roses,' said Pavithra.
 
-Anwar frowned. 'If the Rose tastes bad, is the Rose a liar too?' 'No,' said Dr. Fathima. 'The Rose is only what she is. Her colours are true. A true warning and a false one can look the same, and that is the whole trouble. A bird has to learn which to trust, and she learns by meeting many of each.'
+Anwar frowned. 'If the Rose tastes bad, is the Rose a liar too?'
+
+'No,' said Dr. Fathima. 'The Rose is only what she is. Her colours are true. A true warning and a false one can look the same, and that is the whole trouble. A bird has to learn which to trust, and she learns by meeting many of each.'
 
 A bulbul landed on a branch near the lantana. The club held its breath. The butterfly opened and closed her wings. The bulbul looked, hopped once, and flew away. Nobody knew why. Dr. Fathima wrote it down anyway.
 
-'And the bee?' asked Pavithra. 'Does she know she leaves nectar behind?' Dr. Fathima shrugged. 'Flowers fill again over the next hours, so a bee who leaves some behind finds more when she comes back. Whether she knows it, no one can say.'
+'And the bee?' asked Pavithra. 'Does she know she leaves nectar behind?'
+
+Dr. Fathima shrugged. 'Flowers fill again over the next hours, so a bee who leaves some behind finds more when she comes back. Whether she knows it, no one can say.'
 
 Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a flower with a drop of nectar left. On the other was a Mormon beside a Rose. Underneath she wrote: Nothing feeds alone. The flower needs the bee, the Mormon needs the Rose and the bird needs both to learn what is safe.
 
@@ -520,7 +562,7 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    **Answer:** In the open place. *Why:* Time spent looking up is time not spent eating, so more food is left in a risky place.
 10. (perspective) Should a village let anyone cut firewood from its grove?  
    **Answer:** Answers vary. A good answer suggests a limit, such as fallen wood only, or a share for each family.. *Why:* Both views care about the village. A limit protects the grove for later.
-11. (count) A bird gets 9 units, then 3 (made up). The walk takes 1 minute. What is her rate if she stays 2 minutes?  
+11. (count) Gains are 9, then 3 units (made up). The walk takes 1 minute. What is her rate for a 2 minute stay?  
    **Answer:** 4. *Why:* 9 + 3 = 12 units over 2 + 1 = 3 minutes. 12 ÷ 3 = 4 a minute.
 12. (truefalse) A copy is safer when copies are more common than the real thing.  
    **Answer:** False. *Why:* False. Hunters learn that the look means a good meal, and the copy is eaten.
@@ -529,16 +571,17 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    **Answer:** A moment to escape. *Why:* A startled hunter may hesitate, which gives the prey time to get away.
 14. (write) A hungry animal and a well-fed animal reach an open place. Who takes more risk, and why?  
    **Answer:** The hungry animal, because she has more to lose by not eating.. *Why:* Hunger raises the cost of not feeding, so the risk is more worth taking.
-15. (odd) Odd one out: bitter butterfly, harmless copy, wasp with yellow bands, firefly copying a signal to catch a meal.  
-   **Answer:** The firefly, because she is a hunter using a false signal. The others are prey using looks to be left alone.. *Why:* Aggressive mimicry is for catching food. The others are for staying safe.
+15. (mcq) Units gathered in minutes 1 to 4: 6, 5, 1, 0 (made up). The walk takes 1 minute. Which stay is best?  
+   Options: 4 minutes / 1 minute / 3 minutes / 2 minutes  
+   **Answer:** 2 minutes. *Why:* Stay 1: 6 ÷ 2 = 3. Stay 2: 11 ÷ 3 = 3.67. Stay 3: 12 ÷ 4 = 3. Stay 4: 12 ÷ 5 = 2.4. Two minutes is best.
 ### Rates, risk and copies (stretch) (stretch, 15 questions)
-1. (mcq) A big grub takes 4 seconds for 8 units. A small one takes 1 second for 3 (made up). Which gives more a second?  
+1. (mcq) Big grub: 8 units in 4 seconds. Small grub: 3 units in 1 second (made up). Which gives more a second?  
    Options: The big grub, 2 a second against 1 / The small grub, 3 a second against 2 / They give the same / The big grub, because it is bigger  
    **Answer:** The small grub, 3 a second against 2. *Why:* 8 ÷ 4 = 2 a second. 3 ÷ 1 = 3 a second. A small quick meal can beat a big slow one.
 2. (mcq) According to the leaving rule, a forager should leave a patch when the food coming in falls to what?  
    Options: Zero / Half of what she began with / The average rate for the whole area, including travel / The rate of the first minute  
    **Answer:** The average rate for the whole area, including travel. *Why:* The rule says to leave when staying no longer beats the average of the whole trip, including the walk.
-3. (count) Gains are 12, 6, 3 and 1 units in minutes 1 to 4 (made up). The walk takes 2 minutes. What is her best rate?  
+3. (count) Gains in minutes 1 to 4: 12, 6, 3, 1 (made up). The walk takes 2 minutes. What is her best rate?  
    **Answer:** 4.5. *Why:* Stay 1: 12 ÷ 3 = 4. Stay 2: 18 ÷ 4 = 4.5. Stay 3: 21 ÷ 5 = 4.2. Stay 4: 22 ÷ 6 = 3.7. The best is 4.5.
 4. (truefalse) In the Patch Test, you can be sure that Rule B will beat Rule A every time.  
    **Answer:** False. *Why:* False. Luck and practice matter, so Rule B usually wins but not always.
@@ -550,7 +593,7 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    **Answer:** Plain Tiger butterfly → bitter, with warning colours; Common Mormon female → harmless, copies the Rose; Photuris firefly → copies a signal to catch a meal; Peacock butterfly → flashes eyespots at a bird. *Why:* Each uses looks or signals in a different way.
 8. (order) Put Müller's sum in order.  
    **Answer:** ['A young bird must eat 10 butterflies to learn a pattern', 'Two bitter species look different, so each loses 10', 'Two bitter species look alike, so the bird needs 10 in all', 'Each species loses about 5']. *Why:* The bird needs 10 in all when the look is shared, so each species loses about half.
-9. (mcq) Bag A: 9 toxic and 1 copy. Bag B: 1 toxic and 9 copies. In which does a bird learn the pattern means food?  
+9. (mcq) Bag A: 9 bad-tasting, 1 copy. Bag B: 1 bad-tasting, 9 copies. Where does a bird learn 'this pattern is food'?  
    Options: Bag B / Bag A / Both / Neither  
    **Answer:** Bag B. *Why:* In Bag B, most butterflies with the pattern are tasty, so the bird learns they are food.
 10. (perspective) Do animals 'calculate' the best choice?  
@@ -559,8 +602,9 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    **Answer:** ['distraction']. *Why:* A distraction display draws the hunter away from the eggs or chicks.
 12. (write) Give one example of a rule people make to leave some behind in a shared patch.  
    **Answer:** A sacred grove where cutting is limited, a pasture where cows graze one part at a time, or a fishing season.. *Why:* Rules help a shared patch last.
-13. (count) How many orders are there for visiting 6 flowers once each?  
-   **Answer:** 720. *Why:* 6 × 5 × 4 × 3 × 2 × 1 = 720.
+13. (mcq) Chital deer often feed beneath langur monkeys. Why is this good for both?  
+   Options: The langurs eat the chital's food / Chital make the trees grow / Langurs protect the chital by fighting / Each kind's alarm call warns the other  
+   **Answer:** Each kind's alarm call warns the other. *Why:* Langurs see far from the treetops and bark at a leopard. Chital have a keen nose and call when they smell one. Each kind runs when the other gives an alarm.
 14. (truefalse) Scientists agree exactly how much a plover understands when she leads a hunter from her nest.  
    **Answer:** False. *Why:* False. Scientists still argue about how much she understands.
 15. (draw) Draw a table for the Patch Test: rules down the side, runs across the top, and where the beans go.  
@@ -569,7 +613,7 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 1. (mcq) A model of the best diet fails for a grazing animal who needs salt. What does this show?  
    Options: The model is useless / Grazers do not choose / The model left out a need / Salt is not food  
    **Answer:** The model left out a need. *Why:* Failures of a model show what the model left out.
-2. (mcq) Patches X and Y both give 6, 4, 2, 1. The walk is 1 minute at X, 4 at Y. Where should she stay longer?  
+2. (mcq) Patches X and Y give 6, 4, 2, 1. Walks: 1 minute from X, 4 from Y. Where should she stay longer?  
    Options: Patch Y, because the walk is longer / Patch X / Neither / Both the same  
    **Answer:** Patch Y, because the walk is longer. *Why:* Best stay for X is 2 minutes and for Y is 3 minutes. A longer walk makes staying longer pay.
 3. (count) In Patch X above, what is the best rate in units a minute, to one decimal place?  
@@ -607,12 +651,12 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 - **Sacred groves of India** (to be chosen: an Indian conservation channel, 5 min) id `to find`: To see how communities keep a patch of forest with rules. *Check:* Check that the film names the place and the community.
 
 ## Quiz
-1. (mcq) In optimal foraging, what does 'best' mean?  
-   Options: Best in every way, always / Best under a stated rule / The biggest meal at any cost / The choice that is safest for everyone  
-   **Answer:** Best under a stated rule. *Why:* 'Optimal' always depends on a rule we state, such as most food each minute. It is a tool for prediction.
-2. (mcq) A student says, 'Optimal foraging means a bee does sums.' What is a better view?  
-   Options: The bee counts nectar in her head / Bees cannot choose anything / Models describe plants, not animals / A model guesses the rule her body follows  
-   **Answer:** A model guesses the rule her body follows. *Why:* Models are tools for guessing the rules shaped over generations. The bee does not need to calculate.
+1. (mcq) A purple sunbird visits flower after flower. What does her feeding cost her?  
+   Options: Colour, size and smell / Time, energy and safety / Water, soil and light / Voice, wings and beak  
+   **Answer:** Time, energy and safety. *Why:* Flying uses energy, each flower takes time, and a bird with her beak in a flower cannot watch for danger.
+2. (mcq) Crow A picks 24 scraps in 6 minutes. Crow B picks 21 in 3 minutes. Both times include walking. Who has the better rate?  
+   Options: The first crow, because she picked more / Both, because both picked many / The first crow, because she worked longer / The second crow, 7 a minute against 4  
+   **Answer:** The second crow, 7 a minute against 4. *Why:* 24 ÷ 6 = 4 a minute. 21 ÷ 3 = 7 a minute. A rate counts all the time, so the second crow does better though she picked fewer.
 3. (mcq) A flower gives 7, 5, 1 and 0 units (made up). The walk takes 2 minutes. How long should she stay?  
    Options: 2 minutes / 1 minute / 3 minutes / 4 minutes  
    **Answer:** 2 minutes. *Why:* Stay 1: 7 ÷ 3 = 2.3. Stay 2: 12 ÷ 4 = 3.0. Stay 3: 13 ÷ 5 = 2.6. Stay 4: 13 ÷ 6 = 2.2. The best is 2 minutes.
@@ -622,34 +666,25 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 5. (mcq) In the Patch Test, Rule B beat Rule A once and lost once. What is the best next step?  
    Options: Say Rule A is better / Change the beans / Stop, since the test failed / Repeat it and swap pickers  
    **Answer:** Repeat it and swap pickers. *Why:* A single run can be luck. Repeating and swapping show what the rule really does.
-6. (mcq) In the Patch Test, why does the picker walk once round a chair after each bowl?  
-   Options: It helps her find beans / It stands for travel time to the next patch / It is a way to count / It gives her a rest  
-   **Answer:** It stands for travel time to the next patch. *Why:* Travel takes time, and that cost is part of the choice of when to leave.
-7. (mcq) A forager leaves more food behind in an open place than under cover. What does this suggest?  
-   Options: There was no food in the open place / She likes open places more / The open place feels riskier, so she feeds less there / Cover makes food taste bad  
-   **Answer:** The open place feels riskier, so she feeds less there. *Why:* Time spent watching for hunters is time not spent feeding, so more food is left in a risky place.
-8. (mcq) Why might a very hungry animal take more risks than a well-fed one?  
-   Options: She has more to lose by not eating / She cannot see danger / She is braver by nature / She does not need to eat  
+6. (mcq) Why might a very hungry animal take more risks than a well-fed one?  
+   Options: She cannot see danger / She has more to lose by not eating / She is braver by nature / She does not need to eat  
    **Answer:** She has more to lose by not eating. *Why:* Hunger makes the cost of not eating bigger, so the risk is more worth taking.
-9. (mcq) A butterfly has bright orange and black wings and tastes bitter. What do the colours do?  
-   Options: They hide her from everyone / They help her find a mate only / They make her taste bitter / They warn hunters who have tried her before  
-   **Answer:** They warn hunters who have tried her before. *Why:* Bright colours warn hunters who have learned that the pattern means a bad meal.
-10. (mcq) A harmless butterfly looks like a bad-tasting one. When is she safest?  
-   Options: When copies are more common than the real kind / When the bad-tasting kind is common / When she is the brightest / When there are no hunters  
+7. (mcq) A pigeon feeding alone looks up often. In a flock of 50 she looks up less. Why is she still safer?  
+   Options: Many eyes are watching, so danger is noticed sooner / The flock hides her food / Hawks cannot see large flocks / Pigeons in flocks are never caught  
+   **Answer:** Many eyes are watching, so danger is noticed sooner. *Why:* In a flock some head is always up. Each bird can spend less time looking up, so more time feeding.
+8. (mcq) A harmless butterfly looks like a bad-tasting one. When is she safest?  
+   Options: When copies are more common than the real kind / When she is the brightest / When the bad-tasting kind is common / When there are no hunters  
    **Answer:** When the bad-tasting kind is common. *Why:* A hunter who often meets the real bad-tasting kind learns to avoid the pattern, and the copy gets the benefit.
-11. (mcq) Two bad-tasting species look alike. Why does this help both?  
-   Options: A hunter learns one pattern, so each loses fewer / They taste better together / They hide from each other / They breed together  
+9. (mcq) Two bad-tasting species look alike. Why does this help both?  
+   Options: They taste better together / A hunter learns one pattern, so each loses fewer / They hide from each other / They breed together  
    **Answer:** A hunter learns one pattern, so each loses fewer. *Why:* A hunter must eat some before she learns. When two species share a pattern, they share that cost.
-12. (mcq) Which statement about prey tricks, such as eyespots, is fair?  
-   Options: Scientists know exactly why / Scientists think they do not work / Scientists agree they work and argue about exactly why / Prey choose them by calculation  
+10. (mcq) Which statement about prey tricks, such as eyespots, is fair?  
+   Options: Scientists know exactly why / Scientists think they do not work / Prey choose them by calculation / Scientists agree they work and argue about exactly why  
    **Answer:** Scientists agree they work and argue about exactly why. *Why:* Several tricks have been tested and seem to work. How and why exactly is still argued.
-13. (mcq) A parent bird acts hurt and leads a hunter away from her nest. What do scientists argue about?  
-   Options: Whether the nest exists / Whether the display works every time / Whether hunters eat eggs / How much she understands about what the hunter will do  
-   **Answer:** How much she understands about what the hunter will do. *Why:* The display seems to work. How much the bird plans is not known.
-14. (mcq) In the Shared Bowl game, every player takes as much as she can each round. What happens?  
+11. (mcq) In the Shared Bowl game, every player takes as much as she can each round. What happens?  
    Options: The bowl runs out in a few rounds / The bowl doubles each round / Nobody takes anything / The bowl stays full  
    **Answer:** The bowl runs out in a few rounds. *Why:* When everyone takes all she can, there is too little left to double, and the bowl is used up.
-15. (mcq) Why have some communities made rules about taking from a forest?  
+12. (mcq) Why have some communities made rules about taking from a forest?  
    Options: Rules make trees taller / Forests grow faster with fewer people / A patch can be used up if each takes all / Nobody wants to take anything  
    **Answer:** A patch can be used up if each takes all. *Why:* A shared patch can be used up when each user takes all she can. Rules help it last.
 
@@ -658,26 +693,29 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
 - Gardeners who plant flowering shrubs in clumps with gaps between know that bees visit a clump for a while and then move on.
 - Road designers who put reflective stripes on poles are using the idea of warning colours, with bright, simple patterns that drivers learn once.
 - Medicine bottles and hot-water signs use red and black or yellow and black, which people learn as warnings across places.
-- Wildlife watchers keep away from nests, because a parent bird who leaves to lead them off cannot feed or warm her chicks.
+- Wildlife watchers keep away from nests, because a parent bird who leaves to lead them off cannot feed her chicks or shelter them.
 
 ## Spotted around us
 - Watch a bee or a butterfly at a flowering shrub. Notice how long she stays on one flower head before she leaves for the next. Keep your distance and do not touch her.
 - Watch pigeons or crows at a busy road corner. Notice how often they look up while eating, and whether they feed longer on a quiet roof. Keep your distance and put out no food.
-- At a garden or park, look for a butterfly with bold orange and black wings. Notice whether she flies slowly and does not hurry away, as a bitter-tasting kind may.
+- At a garden or park, look for a butterfly with bold orange and black wings. Notice whether she flies slowly and does not hurry away, as some bitter-tasting kinds do.
 - Look for a hoverfly on a flower. Notice its yellow and black stripes. Notice that it is not a wasp.
 - Look at a sign with red and black or yellow and black stripes, such as on a road or a hot-water tap. Notice that you know it is a warning without reading it.
 
 ## Open questions
-- **How do foragers measure the rate at which food is coming in, with no clock and no counting?** The models need a rate, and animals seem to use something that works like one. What in the body does the job is not known.
+- **How does a forager keep track of a rate, with no clock and no counting?** The models need a rate, and animals behave as if they had one. What in a bee's or a bird's body does this work is not known.
 - **How much of a predator's and prey's behaviour is set by the genes, and how much is learned or chosen on the day?** The doublesex story shows that one gene can switch a whole pattern. For most tricks, the genes and the learning have not been separated.
 - **Do real hunters in the wild get fooled by mimics in the ways that tests with captive birds suggest?** Most tests used birds in cages, with a few kinds of butterflies. Watching wild birds with wild butterflies, in India, is hard and has rarely been done.
 - **Which look-alike butterflies of India really share a warning, and which are copies?** The pairs are many and the bad-tasting chemicals are known for only a few. A test needs the chemistry and the behaviour of the local birds.
+- **Do the drongos of Indian forests use false alarm calls to steal food, as fork-tailed drongos do in Africa?** Racket-tailed drongos copy the calls of many birds and lead mixed flocks. Careful tests of false alarms have been done mainly in the Kalahari.
 
 ## Questions to ask kids
 - When have you left food on your plate on purpose? Why did you decide to stop?
 - If you had to pick fruit from a tree and the best fruit was far away, how long would you stay at each tree?
 - Which signs do you know without reading them? How did you learn them?
 - What rule does your class or building have for sharing something so that it does not run out?
+- A butterfly looks like a bitter one, but she is harmless. Why does her trick fail if too many copies exist?
+- Why might a gazelle leap high when she sees a hunter, instead of running at once?
 
 ## Jokes
 - Why is the last bean in the bowl the most expensive? *It costs the most time.*
@@ -756,3 +794,9 @@ Every Creature Has a Way (sci.animal-behaviour.L5): Topic-level song
 - Kacelnik, A. (1984). Central place foraging in starlings. Journal of Animal Ecology, 53.
 - Healy, S. D., Hurly, T. A. (1995). Spatial memory in rufous hummingbirds: a field test. Animal Learning and Behavior, 23.
 - Isha Upanishad 1. Taittiriya Upanishad chapter 3. Tattvartha Sutra chapter 5.
+- Kenward, R. E. (1978). Hawks and doves: factors affecting success and selection in goshawk attacks on woodpigeons. Journal of Animal Ecology, 47.
+- Newton, P. N. (1989). Associations between langur monkeys and chital deer: chance encounters or a mutualism? Ethology, 83.
+- Flower, T. (2011). Fork-tailed drongos use deceptive mimicked alarm calls to steal food. Proceedings of the Royal Society B, 278.
+- FitzGibbon, C. D., Fanshawe, J. H. (1988). Stotting in Thomson's gazelles: an honest signal of condition. Behavioral Ecology and Sociobiology, 23.
+- Roeder, K. D. (1962). The behaviour of free flying moths in the presence of artificial ultrasonic pulses. Animal Behaviour, 10.
+- Ostrom, E. (1990). Governing the Commons. Cambridge University Press.

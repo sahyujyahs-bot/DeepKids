@@ -673,154 +673,130 @@
  },
  "terms": [
   {
-   "term": "Speed of sound",
-   "meaning": "How far sound travels in each second. In air at 20 degrees Celsius it is about 343 metres each second.",
-   "example": "A worker hammers a roof 343 metres away. You hear the knock one second after you see the hammer land.",
-   "art": "A roof far across a field with a hammer and sound lines reaching a listener."
-  },
-  {
-   "term": "Wave",
-   "meaning": "A push or a wobble that moves from place to place without the stuff itself travelling along.",
-   "example": "A cloth shaken along a washing line sends a bump from one end to the other, and the cloth stays where it was.",
-   "art": "A rope with a bump travelling along it."
-  },
-  {
-   "term": "Vacuum",
-   "meaning": "A space with almost no matter in it, not even air.",
-   "example": "The space between the stars is close to a vacuum.",
-   "art": "A box with no dots inside, beside a box full of dots."
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A struck steel tumbler vibrates, and you feel it buzz on a fingertip.",
+   "art": "A steel tumbler with buzz marks round the rim."
   },
   {
    "term": "Particle",
-   "meaning": "A piece of matter far too small to see. Air is made of particles that are always moving.",
+   "meaning": "A piece of matter far too small to see. Air is made of particles that never stop moving.",
    "example": "A sugar-cube of room air holds about 25 million million million particles.",
-   "art": "A sugar cube with tiny dots inside it."
+   "art": "Tiny dots bumping in a box."
   },
   {
    "term": "Medium",
-   "meaning": "The stuff that a wave travels through, such as air, water or a steel rail.",
-   "example": "Sound crosses the air in your room, and the air is its medium.",
-   "art": "Sound lines passing through air, water and a steel rod."
+   "meaning": "The material that hands a push on, such as air, water or a steel rail.",
+   "example": "Air is the medium for the sound of a chenda in a ground.",
+   "art": "Sound lines passing through air."
+  },
+  {
+   "term": "Speed of sound",
+   "meaning": "How far sound travels in one second. In air at 20 degrees Celsius it is about 343 metres each second.",
+   "example": "A hammer on a roof 343 metres away is heard one second after you see it fall.",
+   "art": "A hammer on a roof and a clock."
   },
   {
    "term": "Echo",
-   "meaning": "Sound that bounces off something large and hard and comes back, a little later than the sound that made it.",
-   "example": "You shout at a hill and hear your own shout again a few seconds later.",
-   "art": "A child shouting at a hillside with a line out and back."
+   "meaning": "Sound that bounces off a big, hard thing and comes back a little later.",
+   "example": "You clap facing a school wall and hear a fainter clap a moment later.",
+   "art": "A clap going to a wall and coming back."
   },
   {
-   "term": "Round trip",
-   "meaning": "A journey to a place and back again. The sound of an echo makes a round trip, so it covers twice the distance to the wall.",
-   "example": "A wall 34 metres away gives a round trip of 68 metres.",
-   "art": "A line to a wall and an arrow back."
+   "term": "Stopwatch lateness",
+   "meaning": "The small delay, about a fifth of a second, between an event and a finger pressing the stopwatch.",
+   "example": "A finger that is late by 0.2 seconds spoils the timing of one clap and echo.",
+   "art": "A finger above a stopwatch button."
   },
   {
    "term": "Reverberation",
-   "meaning": "The lingering blur of many echoes that come back so soon after one another that the ear cannot tell them apart.",
+   "meaning": "The lingering blur of many echoes that return so soon one after another that the ear cannot tell them apart.",
    "example": "A clap in a tiled bathroom seems to ring on for a moment.",
-   "art": "A clap in a small tiled room with curved lines bouncing off all the walls."
+   "art": "A clap with many echo lines in a small tiled room."
   },
   {
-   "term": "Pitch",
-   "meaning": "How high or low a note sounds.",
-   "example": "A sitar's thin string gives a higher pitch than a thick string.",
-   "art": "Two notes on a staircase, a high one and a low one."
+   "term": "Energy",
+   "meaning": "What lets things move, heat up or change.",
+   "example": "A swinging bell has energy of movement, and it hands some on to the air as sound.",
+   "art": "A swinging bell with sound lines."
   },
   {
    "term": "Hertz",
-   "meaning": "A unit for counting how many times something happens each second. A note of 500 hertz has 500 pushes each second.",
-   "example": "A low hum is near 100 hertz and a whistle is about 3,000 hertz.",
-   "art": "A tuning fork with the number 440 beside it."
+   "meaning": "The unit for counting how many times something happens each second.",
+   "example": "A note of 700 hertz has 700 pushes each second.",
+   "art": "A tuning fork next to the number 700."
   },
   {
    "term": "Frequency",
-   "meaning": "The number of waves or pushes that pass each second. It is measured in hertz.",
+   "meaning": "The number of pushes or waves that pass each second, counted in hertz.",
    "example": "A drum beaten twice each second has a frequency of 2 hertz.",
-   "art": "A line of equal waves with a clock showing one second."
+   "art": "Crests passing a post with a clock."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one squeezed place in a sound wave to the next.",
+   "example": "A high whistle has a wavelength of about 10 centimetres.",
+   "art": "A row of squeezed and thin places with an arrow between two squeezed ones."
   },
   {
    "term": "Ultrasound",
-   "meaning": "Sound too high for people to hear, with more than about 20,000 vibrations each second.",
-   "example": "A car's reversing sensor sends out ultrasound and listens for its echo.",
-   "art": "A car's rear bumper with a fan of sound lines hitting a wall."
+   "meaning": "Sound too high for people to hear, above about 20,000 hertz.",
+   "example": "A car's reversing sensor sends out ultrasound and listens for the echo.",
+   "art": "A bumper with sound lines going to a wall."
   },
   {
    "term": "Echolocation",
    "meaning": "Finding where things are by sending out sound and listening for the echo.",
-   "example": "A cave swiftlet clicks as she flies, and the echoes tell her where the cave wall is.",
-   "art": "A small bird in a dark cave with click lines bouncing back."
+   "example": "A cave swiftlet clicks as she flies, and the echoes tell her where the wall is.",
+   "art": "A small bird in a cave with click lines to the wall."
   },
   {
-   "term": "Pressure",
-   "meaning": "How hard something pushes on a surface. A sound wave is a pattern of small changes in the pressure of the air.",
-   "example": "When you press a balloon between your hands, the air inside pushes back on the rubber.",
-   "art": "A balloon pressed between two hands."
+   "term": "Vacuum",
+   "meaning": "A space with almost no matter in it, not even air.",
+   "example": "The jar in Robert Boyle's test had almost all its air pumped out.",
+   "art": "An empty glass jar with a ticking watch hanging inside."
   },
   {
-   "term": "Energy",
-   "meaning": "What lets things move, heat up or change. There is no final definition of it. A swinging bell has it, and hands it on to the air as sound.",
-   "example": "A swinging bell has energy of movement that it hands on to the air as sound.",
-   "art": "A swinging bell passing its movement to the air around it."
-  },
-  {
-   "term": "Octave",
-   "meaning": "A doubling of pitch. In singing, it is the jump from sa to the upper sa.",
-   "example": "A string half as long gives a note one octave higher.",
-   "art": "A string and a half-length string, with the higher note marked."
-  },
-  {
-   "term": "Nanometre",
-   "meaning": "A unit of length that is a millionth of a millimetre.",
-   "example": "An air particle at sea level travels about 70 nanometres between bumps.",
-   "art": "A ruler magnified so that a millimetre is cut into a million parts."
-  },
-  {
-   "term": "Interstellar space",
-   "meaning": "The space between the stars, where there is almost no matter.",
-   "example": "Voyager 1 has travelled out into the space between the stars.",
-   "art": "A small spacecraft passing between two bright stars."
+   "term": "Akasha",
+   "meaning": "A word in old Indian thought for the space that is everywhere and holds everything. Scholars read it in more than one way.",
+   "example": "Old Indian schools asked whether sound belongs to akasha.",
+   "art": "A starry sky with a ring of sound lines."
   },
   {
    "term": "Radio wave",
-   "meaning": "A wave of electric and magnetic pushes that can cross empty space. It is in the same family as light and it is not sound.",
-   "example": "A message from a control room reaches a spacecraft by radio wave.",
-   "art": "A dish aerial sending a wave to a spacecraft."
-  },
-  {
-   "term": "Plasma",
-   "meaning": "A gas so hot that its tiny pieces glow and are torn apart. The Sun is made of plasma.",
-   "example": "The glowing gas inside the Sun is plasma.",
-   "art": "A glowing ball with charged particles inside."
+   "meaning": "A wave of electric and magnetic pushes that can cross empty space. It is in the same family as light and is not sound.",
+   "example": "Astronauts outside a spacecraft talk to each other by radio waves.",
+   "art": "A helmet with waves leaving it."
   },
   {
    "term": "Sonification",
-   "meaning": "Changing numbers from measurements into pitch or loudness, so that they can be heard.",
-   "example": "A graph of the Sun's brightness can be played as a tune, with higher brightness as a higher note.",
-   "art": "A graph line turned into a row of notes."
+   "meaning": "Changing numbers from measurements into pitch or loudness so that they can be heard.",
+   "example": "A graph of the Sun's brightness can be played as a tune, with brighter as a higher note.",
+   "art": "A graph with a note beside each point."
   },
   {
-   "term": "Galaxy cluster",
-   "meaning": "A group of hundreds or thousands of galaxies held together by gravity, with hot gas between them.",
-   "example": "The Perseus cluster is a huge group of galaxies, bound together by gravity.",
-   "art": "Many small spiral galaxies in a cloud of faint gas."
+   "term": "Galaxy",
+   "meaning": "A gathering of thousands of millions of stars. The Sun belongs to one, the Milky Way.",
+   "example": "The Milky Way is the galaxy we live in.",
+   "art": "A spiral of stars."
+  },
+  {
+   "term": "Cluster of galaxies",
+   "meaning": "A group of galaxies held together by gravity, with very hot thin gas between them.",
+   "example": "The Perseus cluster has ripples in its gas that are sound waves.",
+   "art": "Several galaxies inside a glowing cloud."
+  },
+  {
+   "term": "Octave",
+   "meaning": "A halving or doubling of frequency, a step of one octave in music.",
+   "example": "A string half as long gives a note one octave higher.",
+   "art": "Two notes on a staircase, one twice the frequency of the other."
   },
   {
    "term": "Light-year",
    "meaning": "The distance light travels in one year, about 9.5 million million kilometres.",
-   "example": "A galaxy 500 million light-years away is so far that its light left it before there were people.",
-   "art": "A beam of light crossing a long line of stars."
-  },
-  {
-   "term": "Observatory",
-   "meaning": "A building or station with telescopes for watching the sky.",
-   "example": "The Kodaikanal Solar Observatory in Tamil Nadu has watched the Sun for over a hundred years.",
-   "art": "A white domed building on a hill in mist."
-  },
-  {
-   "term": "Akasha",
-   "meaning": "A word from old Indian thought for the all-pervading space that holds everything. It does not mean the same as the sky.",
-   "example": "Old Indian schools asked whether sound belongs to akasha.",
-   "art": "A wide still space with sound lines inside it."
+   "example": "The pattern in the oldest light is seen roughly 500 million light-years apart in galaxies.",
+   "art": "A beam of light crossing a long ruler of years."
   }
  ],
  "experiments": [
@@ -1849,14 +1825,14 @@
      ],
      "a": 1,
      "why": "Both leave at the same moment. Light covers the ground almost at once and sound takes a fraction of a second. If you chose slow ears, move the watcher farther and the gap grows.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "count",
      "p": "A flash, and the bang comes 15 seconds later. About how many kilometres away is the storm?",
      "a": "5",
      "why": "Every 3 seconds is about 1 kilometre, and 15 ÷ 3 = 5.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1866,14 +1842,14 @@
       "340"
      ],
      "why": "Sound crosses about 343 metres each second at 20 degrees.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "An echo is a new sound that the wall makes.",
      "a": false,
      "why": "A wall makes no sound. It turns your own sound around, so you hear it again a little later.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -1886,7 +1862,7 @@
      ],
      "a": 3,
      "why": "The trip is 34 metres and 34 ÷ 343 is about 0.1 seconds. Two tenths would be a wall 34 metres away.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "order",
@@ -1898,7 +1874,7 @@
       "A hillside 500 metres away"
      ],
      "why": "A nearer wall returns the sound sooner, because the trip there and back is shorter.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -1906,7 +1882,7 @@
      "lines": 3,
      "a": "A good answer says that the sound crosses a short distance in a fraction of a second. A finger on a stopwatch is late by about a fifth of a second. Twenty claps make a long time, so the same finger error is small compared with it.",
      "why": "The error of the finger stays the same size, while the total time grows. So the error becomes a small part of the time.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -1939,7 +1915,7 @@
      ],
      "a": "as given",
      "why": "A longer time and repeated tries shrink the error. Loudness does not change the speed, and shoes have nothing to do with it.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
@@ -1952,14 +1928,14 @@
      ],
      "a": 0,
      "why": "Only the temperature changes the speed in air. Pitch and loudness do not.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "A high whistle crosses a field faster than a low drum.",
      "a": false,
      "why": "In the same air, all notes go at the same speed. If they did not, music from far away would arrive as a smear.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -1972,14 +1948,14 @@
      ],
      "a": 2,
      "why": "Each particle moves a tiny way and bumps the next. The push travels, and the particles stay near their places.",
-     "outcome": 4
+     "outcome": 0
     },
     {
      "t": "draw",
      "p": "Draw eight dots for air particles. Show a push going from the left end to the right, though no dot travels far.",
      "a": "A row of dots with an arrow of the push passing from dot to dot. Each dot shows only a short back-and-forth movement, such as a small double arrow. The push arrow runs the length of the row.",
      "why": "A sound is a push passed on. Each dot only moves a little and the push goes the whole way.",
-     "outcome": 4
+     "outcome": 0
     },
     {
      "t": "perspective",
@@ -1997,7 +1973,7 @@
      "ask": "Which view would you choose? Is there a way both could be right?",
      "a": "Answers vary. A strong answer says that the gaps between stars are almost empty, so sound cannot cross them. Inside thick gas, such as the Sun, sound does exist. The two views are about different places.",
      "why": "Both views are right about different places. The first is about the empty gaps and the second is about thick gas in space.",
-     "outcome": 4
+     "outcome": 7
     },
     {
      "t": "match",
@@ -2022,7 +1998,7 @@
      ],
      "a": "as given",
      "why": "Each one has a different source. Only the Sun's ringing and an echo are sound waves in matter, and a sonified recording is a human choice.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2030,7 +2006,7 @@
      "lines": 3,
      "a": "A good answer says that sound needs particles to pass the push on. In empty space there are almost none, so the bang could not cross to a listener. It could be heard by someone inside a spacecraft with air. The film makers may add sound because the audience is not in space.",
      "why": "The answer uses the idea that sound is a push handed on by particles.",
-     "outcome": 5
+     "outcome": 6
     }
    ]
   },
@@ -2052,14 +2028,14 @@
      ],
      "a": 3,
      "why": "A smaller gap means a shorter distance. Each 3 seconds less is about 1 kilometre closer.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "count",
      "p": "A storm is 2.4 kilometres away. About how many seconds pass between the flash and the bang?",
      "a": "7",
      "why": "2,400 ÷ 343 is about 7 seconds. You can also use 3 seconds for each kilometre, which gives 7.2.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -2069,7 +2045,7 @@
       "3.0"
      ],
      "why": "The trip there and back is 1,028 metres. 1,028 ÷ 343 = 3.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2082,7 +2058,7 @@
      ],
      "a": 0,
      "why": "In 0.4 seconds the sound travels 0.4 × 343, which is about 137 metres, and that is the trip there and back. The wall is about 70 metres away.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "order",
@@ -2095,7 +2071,7 @@
       "Work out twice the distance divided by that time"
      ],
      "why": "You must know the distance first. Then you make the claps and time them, and then you do the sums.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2103,14 +2079,14 @@
      "lines": 3,
      "a": "A good answer reports the middle value, 340. The tries differ because a finger is not exactly on time. The middle value is less likely to be a fluke. Some answers also report the range of 330 to 351.",
      "why": "The middle of several tries is steadier than any one. The spread tells how big the finger error is.",
-     "outcome": 2
+     "outcome": 3
     },
     {
-     "t": "truefalse",
-     "p": "If a steady wind blows from you to the wall, it greatly changes the time of a clap and its echo.",
-     "a": false,
-     "why": "The wind speeds the clap up on the way out and slows it on the way back. The two nearly cancel in the total time.",
-     "outcome": 2
+     "t": "count",
+     "p": "A cave swiftlet clicks and hears the echo 0.02 seconds later. About how many metres away is the cave wall?",
+     "a": "3.4",
+     "why": "The sound covers 343 × 0.02 = 6.9 metres there and back. The wall is half of that, about 3.4 metres.",
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2123,7 +2099,7 @@
      ],
      "a": 2,
      "why": "It is 331 at 0 degrees and rises about 0.6 for each degree. 331 + 0.6 × 35 is about 352 metres each second.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2141,14 +2117,14 @@
      "ask": "Which would you choose? What does 'now' mean for each?",
      "a": "Answers vary. A strong answer says that the listener uses 'now' for the moment of hearing, and the physicist uses it for the moment of striking. Both are consistent. The gap grows with distance.",
      "why": "Each view uses 'now' for a different moment. The sound's delay is what separates them.",
-     "outcome": 3
+     "outcome": 1
     },
     {
      "t": "odd",
      "p": "Which does NOT change how fast sound goes through air: warmer air, colder air, a louder shout, a hotter day?",
      "a": "A louder shout",
      "why": "Temperature changes the speed. A louder shout is a bigger push, which goes at the same speed.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2161,7 +2137,7 @@
      ],
      "a": 1,
      "why": "A push moves only when particles bump again and again. Where they are too far apart, the push is not handed on.",
-     "outcome": 4
+     "outcome": 0
     },
     {
      "t": "write",
@@ -2169,14 +2145,14 @@
      "lines": 3,
      "a": "A good answer says that sound is a push handed on by bumping. In a room, the particles bump into each other billions of times each second. Between the stars a particle travels very far before it meets another, so no push can be handed on.",
      "why": "The gap between particles decides whether a push can be passed on.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a wall, a person who claps, and the path of the sound. Mark the distance there and the distance back.",
      "a": "A person at one side, a wall at the other, a line going to the wall and another back, each marked with the same distance. The whole trip is marked as twice that distance.",
      "why": "The echo trip is the distance there plus the distance back.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2201,13 +2177,19 @@
      ],
      "a": "as given",
      "why": "Sound needs matter close enough to pass on a push. Radio waves do not need matter.",
-     "outcome": 5
+     "outcome": 7
     },
     {
-     "t": "truefalse",
-     "p": "A 'sound of space' recording is a sound that crossed space and was recorded as it arrived.",
-     "a": false,
-     "why": "These recordings are measured data that people turned into sound. A different choice of pitch would give a different sound.",
+     "t": "mcq",
+     "p": "Why must a reversing sensor halve the time it measures before it finds the distance?",
+     "opts": [
+      "Ultrasound is too high to time",
+      "Sound goes faster near the wall",
+      "The sensor hears its own click twice",
+      "The sound goes to the wall and back"
+     ],
+     "a": 3,
+     "why": "The timed gap covers the way there and the way back. Only half of it belongs to the distance to the wall.",
      "outcome": 5
     }
    ]
@@ -2223,34 +2205,34 @@
      "t": "mcq",
      "p": "A sensor assumes sound goes 343 metres each second, but cold air makes it 337. What will the sensor show?",
      "opts": [
-      "A distance about 2 percent too near",
-      "The right distance",
       "A distance about 2 percent too far",
+      "The right distance",
+      "A distance about 2 percent too near",
       "A distance twice as far"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The sensor works out distance as 343 times the half-time. The sound is really slower, so the same time means a shorter distance. The sensor reads too far by 343 metres each second ÷ 337, about 2 percent.",
-     "outcome": 2
+     "outcome": 5
     },
     {
      "t": "count",
      "p": "20 claps take 10.6 seconds at a wall 90 metres away. What speed of sound, in metres each second, is that?",
      "a": "340",
      "why": "2 × 90 ÷ (10.6 ÷ 20) = 180 ÷ 0.53, which is about 340 metres each second.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
      "p": "A hill is three times as far as another. How does the echo delay compare?",
      "opts": [
-      "Three times as long",
-      "The same",
       "Nine times as long",
+      "The same",
+      "Three times as long",
       "One third as long"
      ],
-     "a": 0,
+     "a": 2,
      "why": "The delay is 2 × distance ÷ speed, so it grows in step with the distance. Three times the distance gives three times the delay.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2258,27 +2240,27 @@
      "lines": 3,
      "a": "1.2 ÷ 3 = 0.4 seconds each, so 2 × 60 ÷ 0.4 = 300 metres each second. It is lower than 343 because the finger error of about 0.2 seconds is a big part of 1.2 seconds. With 20 claps, the same error is a small part of 7 seconds.",
      "why": "The finger error stays about the same, so it matters more when the total time is short.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "At the same temperature, thinner air on a mountain top carries sound at the same speed.",
      "a": true,
      "why": "In air, the speed depends on the temperature, not on how thin the air is. It is usually slower up high only because the air is colder.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Sound is much faster in helium than in air at the same temperature. Why?",
+     "p": "Sound goes 331 metres each second at 0 degrees and 355 at 40 degrees. About how much faster is that?",
      "opts": [
-      "Helium is hotter than air",
-      "Helium is thicker than air",
-      "Helium pushes sound with a gas pump",
-      "Helium particles are lighter and move quicker"
+      "7 parts in every thousand faster",
+      "7 parts in every hundred faster",
+      "70 parts in every hundred faster",
+      "Exactly twice as fast"
      ],
-     "a": 3,
-     "why": "Lighter particles at the same temperature move faster and hand the push on sooner.",
-     "outcome": 3
+     "a": 1,
+     "why": "355 − 331 = 24, and 24 ÷ 331 is about 0.07. The particles speed up by about the same share, which is why the push goes faster.",
+     "outcome": 4
     },
     {
      "t": "order",
@@ -2290,7 +2272,7 @@
       "A valley wall 1.7 kilometres away"
      ],
      "why": "The delay grows with the distance: about 0.01 seconds, 0.12 seconds, 2 seconds and 10 seconds.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2298,7 +2280,7 @@
      "lines": 3,
      "a": "A person inside the bottle with the bell would hear it, because the air in the bottle carries the push to the ear. A person outside, with empty space between, would not hear it. The bottle's wall might carry a small vibration to a hand that touches it.",
      "why": "Sound needs matter all the way from the bell to the ear. Touching the bottle gives matter all the way.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2316,20 +2298,20 @@
      "ask": "Which would you choose? What would you call them?",
      "a": "Answers vary. A strong answer sees that the data are real and the mapping to pitch is a choice. A different choice would sound different. The name can mislead if people forget the choice.",
      "why": "Both have a point. The data are real, and the sound is made by a person's choice.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
      "p": "One scientist turns brightness into pitch and another turns it into loudness. What is true?",
      "opts": [
       "Only one is real sound",
-      "Both are true to the data in different ways",
+      "Both are wrong because nobody heard space",
       "The higher pitch is the right one",
-      "Both are wrong because nobody heard space"
+      "Both are true to the data in different ways"
      ],
-     "a": 1,
+     "a": 3,
      "why": "Sonification is a choice by the maker. Each map keeps the pattern in the numbers, but in a different way.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "fill",
@@ -2338,34 +2320,34 @@
       "13"
      ],
      "why": "4,500 ÷ 343 is about 13 seconds. You can also use 3 seconds for each kilometre, which gives 13.5.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "draw",
      "p": "Draw a graph with distance to the wall across and echo delay up. Mark 17, 34, 68 and 170 metres.",
      "a": "A straight line rising from the corner of the graph. It passes 0.1 seconds at 17 metres, 0.2 at 34 metres, 0.4 at 68 metres and 1.0 at 170 metres.",
      "why": "Delay grows in step with distance, so the points lie on a straight line from the corner.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out: light, radio, X-rays, thunder?",
+     "p": "Which is the odd one out: light, a radio signal, starlight or thunder?",
      "a": "Thunder",
-     "why": "Light, radio and X-rays are waves that cross empty space. Thunder is a sound and needs matter.",
-     "outcome": 4
+     "why": "Light, a radio signal and starlight can cross empty space. Thunder is sound and needs matter.",
+     "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "Why does wind hardly change the clap-echo time?",
+     "p": "Sound waves can cross the Perseus cluster, though space there is nearly empty. Why?",
      "opts": [
-      "Sound cannot be blown",
-      "Wind only moves the clapper",
-      "It helps the sound one way and slows it the other",
-      "Wind makes sound louder only"
+      "Its gas is thin, but the cluster is huge",
+      "The waves are carried by radio",
+      "The galaxies hum to each other",
+      "Sound crosses any space"
      ],
-     "a": 2,
-     "why": "A tailwind adds speed on the way out and a headwind removes the same on the way back, so the total is about the same.",
-     "outcome": 2
+     "a": 0,
+     "why": "Between the galaxies lies very hot gas. It is thin, but a cluster is so large that pushes can still be handed on.",
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2373,7 +2355,7 @@
      "lines": 3,
      "a": "Answers vary. A good answer asks about something truly open. One example is how thin a gas must be before sound stops. It names a measurement or experiment that could begin to answer it.",
      "why": "Open questions have no single answer yet. A strong question says what would be measured.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   }
@@ -2381,172 +2363,42 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "You see lightning, and the thunder comes 12 seconds later. About how far away is the storm?",
+   "p": "A steel tumbler is tapped and buzzes. What travels from the tumbler to your ear through the air?",
    "opts": [
-    "About 12 kilometres",
-    "About 1 kilometre",
-    "About 4 kilometres",
-    "About 400 metres"
+    "The same air particles, flying all the way",
+    "A push handed on from one particle to the next",
+    "A wind that blows out of the tumbler",
+    "A piece of the tumbler's steel"
    ],
-   "a": 2,
-   "why": "Every 3 seconds is about 1 kilometre, so 12 seconds is about 4 kilometres. If you chose 12 kilometres, you counted a kilometre for each second.",
+   "a": 1,
+   "why": "Each air particle moves a tiny way and bumps its neighbour. Only the push travels. The particles come back near where they were.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "Why do you see lightning at once but hear the thunder later?",
+   "p": "You see lightning, and the thunder comes 12 seconds later. About how far away is the storm?",
    "opts": [
-    "Light travels far faster than sound",
-    "The bang is made after the flash",
-    "Sound has farther to go than light",
-    "Thunder starts when lightning ends"
+    "About 12 kilometres",
+    "About 1 kilometre",
+    "About 400 metres",
+    "About 4 kilometres"
    ],
-   "a": 0,
-   "why": "Both start together and cover the same distance. Light crosses it almost at once and sound takes seconds. If you chose a later bang, try timing both over a long distance.",
-   "outcome": 0
+   "a": 3,
+   "why": "Every 3 seconds is about 1 kilometre, so 12 seconds is about 4 kilometres. If you chose 12 kilometres, you counted a kilometre for each second.",
+   "outcome": 1
   },
   {
    "t": "mcq",
    "p": "A girl claps facing a wall 85 metres away. About when does she hear the echo?",
    "opts": [
+    "About half a second later",
     "About a quarter of a second later",
     "About one second later",
-    "About two seconds later",
-    "About half a second later"
+    "About two seconds later"
    ],
-   "a": 3,
-   "why": "The sound goes there and back, 170 metres, and 170 divided by 343 metres each second is about 0.5 seconds. If you chose a quarter, you used the distance one way only.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A teacher claps in a classroom and hears no clear echo. What is the best reason?",
-   "opts": [
-    "Walls inside a room make no echo",
-    "Echoes come back so soon they blur with the clap",
-    "Sound cannot bounce off a wall indoors",
-    "The clap is too quiet to bounce"
-   ],
-   "a": 1,
-   "why": "A wall 4 metres away returns the clap in about 0.02 seconds. The ear cannot separate a sound from an echo that close. Walls do bounce sound inside rooms.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A friend times one clap and its echo from a wall 10 metres away with a phone stopwatch. Why is her speed poor?",
-   "opts": [
-    "Sound slows down in small rooms",
-    "Stopwatches cannot time sound",
-    "Ten metres is too far for an echo",
-    "Her finger's delay is far bigger than 0.06 seconds"
-   ],
-   "a": 3,
-   "why": "The trip takes about 0.06 seconds and a finger is late by about 0.2 seconds. A long track and many claps make the error small beside the time.",
+   "a": 0,
+   "why": "The sound goes there and back, 170 metres, and 170 ÷ 343 is about 0.5 seconds. If you chose a quarter, you used the distance one way only.",
    "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "In a test, 20 claps take 7 seconds at a wall 60 metres away. Which working gives the speed of sound?",
-   "opts": [
-    "2 × 60 ÷ (7 ÷ 20)",
-    "60 ÷ 7",
-    "60 × 20 ÷ 7",
-    "2 × 60 × 7 ÷ 20"
-   ],
-   "a": 0,
-   "why": "One clap and echo takes 7 ÷ 20 seconds and covers 2 × 60 metres. If you chose 60 ÷ 7, you forgot the trip back and the 20 claps.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "The same road is crossed by sound on a hot afternoon and on a cool morning. When is the speed greater?",
-   "opts": [
-    "On the cool morning",
-    "The same in both",
-    "On the hot afternoon",
-    "Only when the sound is louder"
-   ],
-   "a": 2,
-   "why": "In warmer air the particles move faster and hand on the push sooner. Speed rises by about 0.6 metres each second for each degree. The cool morning is slower.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "A shout and a whisper start together and cross 100 metres. Which arrives first?",
-   "opts": [
-    "They arrive together",
-    "The shout, because it is stronger",
-    "The whisper, because it is lighter",
-    "The shout, by about a second"
-   ],
-   "a": 0,
-   "why": "In the same air, loudness does not change the speed. A stronger shout is only a bigger push, and a bigger push goes no faster.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "Why does warmer air carry sound faster?",
-   "opts": [
-    "Warm air has fewer particles to cross",
-    "Faster particles pass the push on sooner",
-    "Heat makes the sound louder",
-    "The Sun pushes the sound along"
-   ],
-   "a": 1,
-   "why": "Sound is a push handed from particle to particle. Warmer particles move faster and bump sooner, so the push moves on sooner.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "A bell rings outside a spacecraft, in empty space. Why can nobody hear it?",
-   "opts": [
-    "Space is too cold for bells to ring",
-    "The dark soaks the sound up",
-    "Too few particles to pass the push on",
-    "The bell cannot shake without air"
-   ],
-   "a": 2,
-   "why": "The bell can shake, but there are too few particles to hand the push on. Inside the spacecraft, where there is air, a bell is heard.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "Two astronauts on a spacewalk talk to each other. What carries their voices across the gap?",
-   "opts": [
-    "Radio waves, which need no air",
-    "Sound waves in the vacuum",
-    "Louder voices inside the helmets",
-    "Faint air between them"
-   ],
-   "a": 0,
-   "why": "A microphone turns the voice into a radio wave, which crosses space. A speaker turns it back to sound in the other helmet. Sound itself does not cross the gap.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "A recording called the 'sound of a black hole' is played on a radio programme. What is it?",
-   "opts": [
-    "Sound that crossed space to a microphone",
-    "Measured data that people turned into sound",
-    "A recording made inside a black hole",
-    "A tune a computer made up"
-   ],
-   "a": 1,
-   "why": "People change numbers from telescopes into pitch or loudness. Another choice would give another sound. No sound crossed the gap between the stars.",
-   "outcome": 5
-  },
-  {
-   "t": "mcq",
-   "p": "Which of these places in space can carry real sound waves?",
-   "opts": [
-    "The gap between the Earth and the Moon",
-    "The empty space between two stars",
-    "The space around a comet's tail",
-    "The thick hot gas inside the Sun"
-   ],
-   "a": 3,
-   "why": "Sound travels wherever gas is thick enough for particles to bump. The gaps listed are almost empty.",
-   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2559,7 +2411,111 @@
    ],
    "a": 2,
    "why": "The sound goes across and back, so the trip is 4 × 343 = 1,372 metres, and the valley is half of that. If you chose 1,400, you forgot the trip back.",
-   "outcome": 1
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A friend times one clap and its echo, from a wall 10 metres away, with a stopwatch. Why is her speed poor?",
+   "opts": [
+    "Sound slows down near small walls",
+    "Her finger's lateness is far bigger than the 0.06 seconds she times",
+    "Stopwatches cannot time sound",
+    "Ten metres is too far for an echo"
+   ],
+   "a": 1,
+   "why": "The trip takes about 0.06 seconds, and a finger is late by about 0.2 seconds. A long distance and many claps make the lateness small beside the time.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In a test, 20 claps take 7 seconds at a wall 60 metres away. Which working gives the speed of sound?",
+   "opts": [
+    "60 ÷ 7",
+    "60 × 20 ÷ 7",
+    "2 × 60 × 7 ÷ 20",
+    "2 × 60 ÷ (7 ÷ 20)"
+   ],
+   "a": 3,
+   "why": "One clap and echo takes 7 ÷ 20 seconds and covers 2 × 60 metres. If you chose 60 ÷ 7, you forgot the trip back and the 20 claps.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A shout and a whisper start together and cross 100 metres of the same air. Which arrives first?",
+   "opts": [
+    "They arrive together",
+    "The shout, because it is stronger",
+    "The whisper, because it is lighter",
+    "The shout, by about a second"
+   ],
+   "a": 0,
+   "why": "In the same air, loudness does not change the speed. A louder shout is a bigger push, and a bigger push goes no faster.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does sound go a little faster in warmer air?",
+   "opts": [
+    "Warm air has fewer particles to cross",
+    "Heat makes the sound louder",
+    "Faster particles hand the push on sooner",
+    "The Sun pushes the sound along"
+   ],
+   "a": 2,
+   "why": "Sound is a push handed from particle to particle. In hotter air the particles move faster and bump their neighbours sooner.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A reversing sensor sends ultrasound and the echo returns 0.012 seconds later. About how far is the wall behind the car?",
+   "opts": [
+    "About 4 metres",
+    "About 2 metres",
+    "About 1 metre",
+    "About 0.4 metres"
+   ],
+   "a": 1,
+   "why": "The sound covers 343 × 0.012, about 4 metres, there and back. The wall is half of that, about 2 metres. If you chose 4, you forgot to halve.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A bell rings outside a spacecraft, in empty space. Why can nobody outside hear it?",
+   "opts": [
+    "Space is too cold for bells to ring",
+    "The dark soaks the sound up",
+    "The bell cannot shake without air",
+    "There are too few particles to hand the push on"
+   ],
+   "a": 3,
+   "why": "The bell can shake, but between the stars there are almost no particles to pass the push on. Inside the spacecraft, where there is air, the bell is heard.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which place in space can carry real sound waves?",
+   "opts": [
+    "The thick hot gas inside the Sun",
+    "The gap between the Earth and the Moon",
+    "The empty space between two stars",
+    "The space around a comet's tail"
+   ],
+   "a": 0,
+   "why": "Sound travels wherever matter is thick enough for particles to bump. Inside the Sun the gas is thick. The other gaps are almost empty.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "A recording called the 'sound of a black hole' is played on a radio programme. What is it?",
+   "opts": [
+    "Sound that crossed space to a microphone",
+    "A recording made inside a black hole",
+    "Measured data that people turned into sound",
+    "A tune a computer made up"
+   ],
+   "a": 2,
+   "why": "People change numbers from telescopes into pitch or loudness by a rule they choose. A different rule gives a different sound.",
+   "outcome": 7
   }
  ],
  "spotted": [
@@ -2607,7 +2563,7 @@
   "If you clap at a hill and the echo comes back after 4 seconds, how far is the hill, and how did you work it out?",
   "A friend says sound is slower in the cold, because everything slows down in the cold. Is that right? How would you test it?",
   "Why do astronauts talk by radio when they are outside their spacecraft? What would happen if they used only their voices?",
-  "A recording called 'the sound of a planet' is played. What questions would you ask about it before you trusted the name?",
+  "Why might scientists turn numbers from a telescope into sound, and not only draw a graph? What would be lost?",
   "When you hear a sound from far away, are you hearing the present or the past? How would you explain it to a younger child?",
   "What would be easier to hear in a big hall, a slow drum or a fast drum? Why?"
  ],
@@ -2622,7 +2578,7 @@
   },
   {
    "j": "What did the astronaut say about the space band?",
-   "a": "'Great show, but I could not hear a note.'"
+   "a": "'Great show, but not a note crossed the gap.'"
   },
   {
    "j": "Why did Ilakkiya stop counting at nineteen and run indoors?",
@@ -2634,7 +2590,7 @@
   },
   {
    "j": "Why did the drummer at the back of the hall play a little early?",
-   "a": "She wanted her beat to arrive on time, since sound was running late."
+   "a": "The sound takes time to cross the hall, and she wanted her beat to arrive on time."
   },
   {
    "j": "Why did the teacher ask the class to clap in the playground?",
@@ -2676,6 +2632,15 @@
    "how": "a4",
    "context": "This problem uses the staircase chirp to show how two quantities change in opposite ways.",
    "why_maths": "When one quantity is divided into another, doubling one halves the result, which is how pitch and step depth are linked."
+  },
+  {
+   "problem": "At 0 degrees Celsius sound goes 331 metres each second in air, and at 40 degrees it goes 355. By what percent does the speed rise?",
+   "answer": "About 7 percent.",
+   "explain": "355 − 331 = 24. 24 ÷ 331 = 0.0725, which is about 7 percent.",
+   "math_unit": "math.time.duration.L5",
+   "how": "e1",
+   "context": "This problem uses the figures on how heat changes the speed of sound.",
+   "why_maths": "A percent rise compares the change with the starting amount, so different rises can be compared fairly."
   }
  ],
  "song": {
@@ -2857,12 +2822,12 @@
    "a": "No. All notes go at the same speed in the same air."
   },
   {
-   "q": "Why can astronauts not shout to each other across empty space?",
-   "a": "There are too few particles to pass the push on, so sound cannot cross."
+   "q": "Which kind of wave can cross empty space: sound or radio?",
+   "a": "Radio. Sound needs particles to hand the push on."
   },
   {
-   "q": "What is a recording called 'the sound of a planet' made from?",
-   "a": "Measured data that people have turned into sound."
+   "q": "What is a particle?",
+   "a": "A piece of matter far too small to see. Air is made of particles that never stop moving."
   }
  ],
  "warm": {

@@ -689,247 +689,271 @@
  "terms": [
   {
    "term": "Acid",
-   "meaning": "A sour kind of material, such as lemon juice or vinegar. In chemistry it is a material that gives a proton to something else. Never taste a test liquid.",
+   "meaning": "An acid is a sour kind of material that gives a proton to something else, and a test liquid is never tasted.",
    "example": "Lemon juice, tamarind and curd all hold acids.",
    "art": "A simple labelled picture for the word 'Acid': Lemon juice, tamarind and curd all hold acids."
   },
   {
    "term": "Base",
-   "meaning": "A material that takes a proton from something else. Soap and baking soda are bases.",
+   "meaning": "A base is a material that takes a proton from something else, such as soap or baking soda.",
    "example": "Baking soda in water is a base, and so is soapy water.",
    "art": "A simple labelled picture for the word 'Base': Baking soda in water is a base, and so is soapy water."
   },
   {
    "term": "Alkali",
-   "meaning": "A base that dissolves in water. The word comes from the Arabic for the ashes of a plant.",
+   "meaning": "An alkali is a base that dissolves in water, and the word comes from the Arabic for the ashes of a plant.",
    "example": "Ash from burnt plants, mixed with water, makes an alkali that cleans cloth.",
    "art": "A simple labelled picture for the word 'Alkali': Ash from burnt plants, mixed with water, makes an alkali that cleans cloth."
   },
   {
+   "term": "Indicator",
+   "meaning": "An indicator is a plant dye that changes colour when the acid in a liquid changes.",
+   "example": "Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.",
+   "art": "A simple labelled picture for the word 'Indicator': Red cabbage water is red-pink in sour liquids and blue-green in baking soda water."
+  },
+  {
+   "term": "Kshara",
+   "meaning": "Kshara is a plant-ash alkali described in the Sushruta Samhita, an old Indian medical text.",
+   "example": "Papad khar is a kitchen salt made from plant ash.",
+   "art": "A simple labelled picture for the word 'Kshara': Papad khar is a kitchen salt made from plant ash."
+  },
+  {
+   "term": "Atom",
+   "meaning": "An atom is a tiny piece of matter, and hydrogen is the smallest kind.",
+   "example": "A hydrogen atom is one proton with one electron around it.",
+   "art": "A simple labelled picture for the word 'Atom': A hydrogen atom is one proton with one electron around it."
+  },
+  {
    "term": "Proton",
-   "meaning": "A very small positive piece in the middle of every atom. A hydrogen ion is a bare proton.",
+   "meaning": "A proton is a very small positive piece in the middle of every atom.",
    "example": "A hydrogen atom without its electron is one proton.",
    "art": "A simple labelled picture for the word 'Proton': A hydrogen atom without its electron is one proton."
   },
   {
+   "term": "Electron",
+   "meaning": "An electron is a very light piece of an atom with negative charge.",
+   "example": "A hydrogen atom that loses its electron is left as one proton.",
+   "art": "A simple labelled picture for the word 'Electron': A hydrogen atom that loses its electron is left as one proton."
+  },
+  {
    "term": "Hydrogen ion",
-   "meaning": "A hydrogen atom that has lost its electron, so it is a bare proton with a positive charge.",
+   "meaning": "A hydrogen ion is a hydrogen atom that has lost its electron, so it is a bare proton with positive charge.",
    "example": "More hydrogen ions in a liquid means more acid.",
    "art": "A simple labelled picture for the word 'Hydrogen ion': More hydrogen ions in a liquid means more acid."
   },
   {
    "term": "Hydronium",
-   "meaning": "A water molecule with a proton hooked on, written H3O+. It is what a hydrogen ion really is in water.",
+   "meaning": "Hydronium is a water molecule with a proton hooked on, written H3O+.",
    "example": "In vinegar, each free hydrogen ion sits on a water molecule as hydronium.",
    "art": "A simple labelled picture for the word 'Hydronium': In vinegar, each free hydrogen ion sits on a water molecule as hydronium."
   },
   {
-   "term": "Strong acid",
-   "meaning": "An acid that hands over a proton in almost every molecule.",
-   "example": "Hydrochloric acid in your stomach is a strong acid.",
-   "art": "A simple labelled picture for the word 'Strong acid': Hydrochloric acid in your stomach is a strong acid."
+   "term": "Hydroxide ion",
+   "meaning": "A hydroxide ion is what is left of a water molecule that has given away a proton, written OH−.",
+   "example": "Bases fill water with hydroxide ions.",
+   "art": "A simple labelled picture for the word 'Hydroxide ion': Bases fill water with hydroxide ions."
   },
   {
-   "term": "Weak acid",
-   "meaning": "An acid that hands over a proton in only a small share of its molecules.",
-   "example": "Vinegar holds a weak acid, and only about 1 molecule in 200 lets go.",
-   "art": "A simple labelled picture for the word 'Weak acid': Vinegar holds a weak acid, and only about 1 molecule in 200 lets go."
-  },
-  {
-   "term": "Concentration",
-   "meaning": "How much of a material there is in a certain amount of liquid.",
-   "example": "Strong tea has a higher concentration of tea than weak tea.",
-   "art": "A simple labelled picture for the word 'Concentration': Strong tea has a higher concentration of tea than weak tea."
-  },
-  {
-   "term": "Dilute",
-   "meaning": "A liquid with only a little of the material in it, because water was added.",
-   "example": "A few drops of lemon juice in a bucket of water make a dilute liquid.",
-   "art": "A simple labelled picture for the word 'Dilute': A few drops of lemon juice in a bucket of water make a dilute liquid."
+   "term": "Bicarbonate",
+   "meaning": "Bicarbonate is the working part of baking soda, the partner base of carbonic acid, and it takes protons.",
+   "example": "Bicarbonate in your blood helps to keep its pH steady.",
+   "art": "A simple labelled picture for the word 'Bicarbonate': Bicarbonate in your blood helps to keep its pH steady."
   },
   {
    "term": "pH",
-   "meaning": "A number that tells how acid or how base a liquid is. Below 7 is acid, 7 is neutral and above 7 is base. Each whole number lower means 10 times more free hydrogen ions.",
+   "meaning": "The pH is a number that tells how many hydrogen ions a liquid holds, and each whole number lower means 10 times more.",
    "example": "Lemon juice has a lower pH than plain water.",
    "art": "A simple labelled picture for the word 'pH': Lemon juice has a lower pH than plain water."
   },
   {
    "term": "Neutral",
-   "meaning": "Neither acid nor base. A liquid with equal numbers of hydrogen ions and hydroxide ions. At 25 degrees this is pH 7.",
+   "meaning": "A liquid is neutral when its hydrogen ions and hydroxide ions are equal in number, which is pH 7 at 25 degrees.",
    "example": "Pure water is neutral.",
    "art": "A simple labelled picture for the word 'Neutral': Pure water is neutral."
   },
   {
+   "term": "Acetic acid",
+   "meaning": "Acetic acid is the weak acid of vinegar.",
+   "example": "Vinegar is a few parts in a hundred acetic acid in water.",
+   "art": "A simple labelled picture for the word 'Acetic acid': Vinegar is a few parts in a hundred acetic acid in water."
+  },
+  {
+   "term": "Hydrochloric acid",
+   "meaning": "Hydrochloric acid is a strong acid, and it is the acid inside a stomach.",
+   "example": "Hydrochloric acid in your stomach is a strong acid.",
+   "art": "A simple labelled picture for the word 'Hydrochloric acid': Hydrochloric acid in your stomach is a strong acid."
+  },
+  {
+   "term": "Strong acid",
+   "meaning": "A strong acid is an acid whose molecules hand over their protons almost every time.",
+   "example": "Hydrochloric acid in your stomach is a strong acid.",
+   "art": "A simple labelled picture for the word 'Strong acid': Hydrochloric acid in your stomach is a strong acid."
+  },
+  {
+   "term": "Weak acid",
+   "meaning": "A weak acid is an acid whose molecules keep most of their protons and let only a few go.",
+   "example": "In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 lets go.",
+   "art": "A simple labelled picture for the word 'Weak acid': In a glass of acetic acid at pH 2.9, only about 1 molecule in 75 lets go."
+  },
+  {
+   "term": "Concentrated",
+   "meaning": "A concentrated liquid has a lot of the material in each litre, and a dilute liquid has only a little.",
+   "example": "Kitchen vinegar is a fairly concentrated weak acid.",
+   "art": "A simple labelled picture for the word 'Concentrated': Kitchen vinegar is a fairly concentrated weak acid."
+  },
+  {
+   "term": "Dilute",
+   "meaning": "A dilute liquid has only a little of the material in it, because water was added.",
+   "example": "A few drops of lemon juice in a bucket of water make a dilute liquid.",
+   "art": "A simple labelled picture for the word 'Dilute': A few drops of lemon juice in a bucket of water make a dilute liquid."
+  },
+  {
    "term": "Partner base",
-   "meaning": "What is left when an acid has handed over its proton. It can take a proton back.",
+   "meaning": "A partner base is what is left when an acid has handed over its proton, and it can take a proton back.",
    "example": "Acetate is the partner base of vinegar's acid.",
    "art": "A simple labelled picture for the word 'Partner base': Acetate is the partner base of vinegar's acid."
   },
   {
-   "term": "Buffer",
-   "meaning": "A liquid that holds a weak acid and its partner base together, so that its pH hardly moves when acid or base is added.",
-   "example": "Blood is a buffer that stays near pH 7.4.",
-   "art": "A simple labelled picture for the word 'Buffer': Blood is a buffer that stays near pH 7.4."
-  },
-  {
-   "term": "Capacity",
-   "meaning": "How much acid or base a buffer can soak up before its pH changes fast.",
-   "example": "A cup with more baking soda has more capacity.",
-   "art": "A simple labelled picture for the word 'Capacity': A cup with more baking soda has more capacity."
-  },
-  {
-   "term": "Bicarbonate",
-   "meaning": "The partner base of carbonic acid. It is the particle in baking soda that takes protons.",
-   "example": "Bicarbonate in your blood helps to keep its pH steady.",
-   "art": "A simple labelled picture for the word 'Bicarbonate': Bicarbonate in your blood helps to keep its pH steady."
-  },
-  {
-   "term": "Carbonic acid",
-   "meaning": "A weak acid made when carbon dioxide dissolves in water. It falls apart into water and carbon dioxide again.",
-   "example": "Fizzy water holds carbonic acid.",
-   "art": "A simple labelled picture for the word 'Carbonic acid': Fizzy water holds carbonic acid."
-  },
-  {
    "term": "Acetate",
-   "meaning": "The partner base of acetic acid, the acid in vinegar.",
+   "meaning": "Acetate is the partner base of acetic acid, the acid in vinegar.",
    "example": "Hand warmers that click hold sodium acetate.",
    "art": "A simple labelled picture for the word 'Acetate': Hand warmers that click hold sodium acetate."
   },
   {
-   "term": "Carbon dioxide",
-   "meaning": "A gas made of one carbon atom and two oxygen atoms. You breathe it out.",
-   "example": "The fizz of baking soda and lemon juice is carbon dioxide.",
-   "art": "A simple labelled picture for the word 'Carbon dioxide': The fizz of baking soda and lemon juice is carbon dioxide."
+   "term": "Buffer",
+   "meaning": "A buffer is a liquid that holds a weak acid and its partner base together, so its pH hardly moves when acid or base is added.",
+   "example": "Blood is a buffer that stays near pH 7.4.",
+   "art": "A simple labelled picture for the word 'Buffer': Blood is a buffer that stays near pH 7.4."
   },
   {
-   "term": "Indicator",
-   "meaning": "A plant dye that changes colour when the acid in a liquid changes.",
-   "example": "Red cabbage water is red-pink in sour liquids and blue-green in baking soda water.",
-   "art": "A simple labelled picture for the word 'Indicator': Red cabbage water is red-pink in sour liquids and blue-green in baking soda water."
+   "term": "Balance point",
+   "meaning": "The balance point is the pH where a weak acid is half in its acid form and half in its partner form.",
+   "example": "The balance point of acetic acid is pH 4.76.",
+   "art": "A simple labelled picture for the word 'Balance point': The balance point of acetic acid is pH 4.76."
+  },
+  {
+   "term": "Capacity",
+   "meaning": "The capacity of a buffer is how much acid or base it can soak up before its pH changes fast.",
+   "example": "A cup with more baking soda has more capacity.",
+   "art": "A simple labelled picture for the word 'Capacity': A cup with more baking soda has more capacity."
   },
   {
    "term": "Titration",
-   "meaning": "A way of finding how much acid is in a liquid by adding drops of a known liquid until an indicator changes colour.",
+   "meaning": "A titration is a way of finding how much acid is in a liquid by adding drops of a known liquid until an indicator changes colour.",
    "example": "Dairies use titration to test how sour milk is.",
    "art": "A simple labelled picture for the word 'Titration': Dairies use titration to test how sour milk is."
   },
   {
-   "term": "Amino acid",
-   "meaning": "One of the small pieces that join in a chain to make a protein.",
-   "example": "Glutamic acid, an amino acid, gives food a savoury taste.",
-   "art": "A simple labelled picture for the word 'Amino acid': Glutamic acid, an amino acid, gives food a savoury taste."
+   "term": "Carbonic acid",
+   "meaning": "Carbonic acid is a weak acid made when carbon dioxide dissolves in water.",
+   "example": "Fizzy water holds carbonic acid.",
+   "art": "A simple labelled picture for the word 'Carbonic acid': Fizzy water holds carbonic acid."
   },
   {
-   "term": "Nucleic acid",
-   "meaning": "A long chain such as DNA, with a negative charge on every link.",
-   "example": "DNA stands for deoxyribonucleic acid.",
-   "art": "A simple labelled picture for the word 'Nucleic acid': DNA stands for deoxyribonucleic acid."
-  },
-  {
-   "term": "Fatty acid",
-   "meaning": "A part of fats and oils, with a proton-giving end and a long tail of carbon.",
-   "example": "Butyric acid gives ghee its smell.",
-   "art": "A simple labelled picture for the word 'Fatty acid': Butyric acid gives ghee its smell."
-  },
-  {
-   "term": "Ascorbic acid",
-   "meaning": "Vitamin C, a weak acid found in amla, guava and lime.",
-   "example": "Amla pickle is sour partly because of ascorbic acid.",
-   "art": "A simple labelled picture for the word 'Ascorbic acid': Amla pickle is sour partly because of ascorbic acid."
+   "term": "Carbon dioxide",
+   "meaning": "Carbon dioxide is a gas made of one carbon atom and two oxygen atoms, which you breathe out.",
+   "example": "The fizz of baking soda and lemon juice is carbon dioxide.",
+   "art": "A simple labelled picture for the word 'Carbon dioxide': The fizz of baking soda and lemon juice is carbon dioxide."
   },
   {
    "term": "Haemoglobin",
-   "meaning": "The protein in red blood cells that carries oxygen and also soaks up protons.",
+   "meaning": "Haemoglobin is the protein in red blood cells that carries oxygen and also soaks up protons.",
    "example": "Haemoglobin gives blood its red colour.",
    "art": "A simple labelled picture for the word 'Haemoglobin': Haemoglobin gives blood its red colour."
   },
   {
    "term": "Kidney",
-   "meaning": "One of two body parts that clean the blood and adjust how much bicarbonate it holds.",
+   "meaning": "A kidney is one of two body parts that clean the blood and adjust how much bicarbonate it holds.",
    "example": "The kidneys work slowly, over hours and days.",
    "art": "A simple labelled picture for the word 'Kidney': The kidneys work slowly, over hours and days."
   },
   {
-   "term": "Superacid",
-   "meaning": "An acid stronger than the strongest ordinary acids, made and kept only by trained chemists.",
-   "example": "No home or school test uses a superacid.",
-   "art": "A simple labelled picture for the word 'Superacid': No home or school test uses a superacid."
-  },
-  {
-   "term": "Molecule",
-   "meaning": "A group of atoms joined together that acts as one piece.",
-   "example": "A vinegar glass holds many acetic acid molecules.",
-   "art": "A simple labelled picture for the word 'Molecule': A vinegar glass holds many acetic acid molecules."
-  },
-  {
-   "term": "Mole",
-   "meaning": "A very large count of molecules, about 6 followed by 23 zeros, used so chemists can weigh them.",
-   "example": "A mole of baking soda weighs 84 grams.",
-   "art": "A simple labelled picture for the word 'Mole': A mole of baking soda weighs 84 grams."
-  },
-  {
-   "term": "Dissolve",
-   "meaning": "To spread through a liquid as separate molecules.",
-   "example": "Baking soda dissolves in water.",
-   "art": "A simple labelled picture for the word 'Dissolve': Baking soda dissolves in water."
-  },
-  {
-   "term": "Reaction",
-   "meaning": "A change in which atoms swap partners and new materials form.",
-   "example": "Lemon juice and baking soda react and give carbon dioxide.",
-   "art": "A simple labelled picture for the word 'Reaction': Lemon juice and baking soda react and give carbon dioxide."
-  },
-  {
    "term": "Lactic acid",
-   "meaning": "A weak acid made by muscles in hard exercise, and by the microbes in curd.",
+   "meaning": "Lactic acid is a weak acid made by muscles in hard exercise and by the microbes in curd.",
    "example": "Curd holds lactic acid.",
    "art": "A simple labelled picture for the word 'Lactic acid': Curd holds lactic acid."
   },
   {
    "term": "Lactate",
-   "meaning": "The partner base of lactic acid. Muscles use it as a fuel.",
+   "meaning": "Lactate is the partner base of lactic acid, and muscles can use it as a fuel.",
    "example": "Researchers found that lactate moves from muscle to muscle.",
    "art": "A simple labelled picture for the word 'Lactate': Researchers found that lactate moves from muscle to muscle."
   },
   {
    "term": "Citric acid",
-   "meaning": "The weak acid in lemons.",
+   "meaning": "Citric acid is the weak acid in lemons.",
    "example": "Lemon juice is sour because of citric acid.",
    "art": "A simple labelled picture for the word 'Citric acid': Lemon juice is sour because of citric acid."
   },
   {
-   "term": "Kshara",
-   "meaning": "A plant-ash alkali described in the Sushruta Samhita, an old Indian medical text.",
-   "example": "Papad khar is a kitchen salt made from plant ash.",
-   "art": "A simple labelled picture for the word 'Kshara': Papad khar is a kitchen salt made from plant ash."
+   "term": "Amino acid",
+   "meaning": "An amino acid is one of the small pieces that join in a chain to make a protein.",
+   "example": "Glutamic acid, an amino acid, gives food a savoury taste.",
+   "art": "A simple labelled picture for the word 'Amino acid': Glutamic acid, an amino acid, gives food a savoury taste."
   },
   {
-   "term": "Plasma",
-   "meaning": "The clear yellowish liquid part of blood, in which the blood cells float.",
-   "example": "Plasma carries bicarbonate and proteins that soak up protons.",
-   "art": "A simple labelled picture for the word 'Plasma': Plasma carries bicarbonate and proteins that soak up protons."
+   "term": "Fatty acid",
+   "meaning": "A fatty acid is a part of fats and oils, with a proton-giving end and a long tail of carbon.",
+   "example": "Butyric acid gives ghee its smell.",
+   "art": "A simple labelled picture for the word 'Fatty acid': Butyric acid gives ghee its smell."
   },
   {
-   "term": "Pressure",
-   "meaning": "The push of a gas or a liquid on each bit of a surface.",
-   "example": "Air at 3,500 metres pushes less than air at sea level, so each breath holds less oxygen.",
-   "art": "A simple labelled picture for the word 'Pressure': Air at 3,500 metres pushes less than air at sea level, so each breath holds less oxygen."
+   "term": "Nucleic acid",
+   "meaning": "A nucleic acid is a long chain such as DNA, with a negative charge on every link.",
+   "example": "DNA stands for deoxyribonucleic acid.",
+   "art": "A simple labelled picture for the word 'Nucleic acid': DNA stands for deoxyribonucleic acid."
+  },
+  {
+   "term": "Ascorbic acid",
+   "meaning": "Ascorbic acid is vitamin C, a weak acid found in amla, guava and lime.",
+   "example": "Amla pickle is sour partly because of ascorbic acid.",
+   "art": "A simple labelled picture for the word 'Ascorbic acid': Amla pickle is sour partly because of ascorbic acid."
+  },
+  {
+   "term": "Superacid",
+   "meaning": "A superacid is an acid stronger than pure sulphuric acid, made and kept only by trained chemists.",
+   "example": "No home or school test uses a superacid.",
+   "art": "A simple labelled picture for the word 'Superacid': No home or school test uses a superacid."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is a group of atoms joined together that acts as one piece.",
+   "example": "A vinegar glass holds many acetic acid molecules.",
+   "art": "A simple labelled picture for the word 'Molecule': A vinegar glass holds many acetic acid molecules."
+  },
+  {
+   "term": "Mole",
+   "meaning": "A mole is a very large count of molecules, about 6 followed by 23 zeros, used so chemists can weigh them.",
+   "example": "A mole of baking soda weighs 84 grams.",
+   "art": "A simple labelled picture for the word 'Mole': A mole of baking soda weighs 84 grams."
+  },
+  {
+   "term": "Dissolve",
+   "meaning": "To dissolve is to spread through a liquid as separate molecules.",
+   "example": "Baking soda dissolves in water.",
+   "art": "A simple labelled picture for the word 'Dissolve': Baking soda dissolves in water."
+  },
+  {
+   "term": "Reaction",
+   "meaning": "A reaction is a change in which atoms swap partners and new materials form.",
+   "example": "Lemon juice and baking soda react and give carbon dioxide.",
+   "art": "A simple labelled picture for the word 'Reaction': Lemon juice and baking soda react and give carbon dioxide."
   },
   {
    "term": "Matter",
-   "meaning": "A word for what things are made of. Science has no single final definition of matter, but we use it for anything that has mass and takes up room.",
+   "meaning": "Matter is a word for what things are made of, and science has no single final definition of it.",
    "example": "Water, baking soda and the cup are all matter.",
    "art": "A simple labelled picture for the word 'Matter': Water, baking soda and the cup are all matter."
   },
   {
    "term": "Energy",
-   "meaning": "A word we use for what it takes to make something change or move. Science has no single final definition of energy, but scientists can count how much there is before and after a change.",
+   "meaning": "Energy is a word for what it takes to make something change or move, and nobody has one final definition of it.",
    "example": "Muscles use energy and make acid as they work.",
    "art": "A simple labelled picture for the word 'Energy': Muscles use energy and make acid as they work."
   },
   {
    "term": "Time",
-   "meaning": "A word for how long things take and in what order they happen. Science has no final answer on what time is, and you can question it.",
+   "meaning": "Time is a word for how long things take and in what order they happen, and science has no final answer on what time is.",
    "example": "Breath changes blood pH in seconds, and the kidneys take hours.",
    "art": "A simple labelled picture for the word 'Time': Breath changes blood pH in seconds, and the kidneys take hours."
   }
@@ -1045,7 +1069,7 @@
        ]
       }
      ],
-     "parent": "A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Keep the same straw, the same angle and the same finger pressure for all three cups, because drop size changes the count."
+     "parent": "A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Keep the same straw, the same angle and the same finger grip for all three cups, because drop size changes the count."
     },
     {
      "id": "s4",
@@ -1852,21 +1876,21 @@
      "p": "What does an acid hand to water?",
      "opts": [
       "An electron",
-      "A neutron",
       "A proton, which is a bare hydrogen ion",
+      "A water molecule",
       "A whole hydrogen atom"
      ],
-     "a": 2,
+     "a": 1,
      "why": "A hydrogen atom is one proton and one electron. An acid hands over the proton and keeps the electron.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
-     "p": "When ammonia is in water, it takes a proton from water. So ammonia is the base and water is the ____.",
+     "p": "Red cabbage water is purple. A few drops of lemon juice turn it ____.",
      "a": [
-      "acid"
+      "pink"
      ],
-     "why": "The proton giver is the acid. Water gave a proton, so water is the acid in this meeting.",
+     "why": "Cabbage dye turns pink in an acid and blue or green in a base. It is an indicator.",
      "outcome": 0
     },
     {
@@ -1874,7 +1898,7 @@
      "p": "Water can be an acid in one meeting and a base in another.",
      "a": true,
      "why": "True. Water gives a proton to ammonia and takes one from vinegar's acid, so it plays both parts.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "sort",
@@ -1885,11 +1909,11 @@
      ],
      "items": [
       [
-       "1 in 200 vinegar molecules hands over its proton",
+       "1 in 75 acetic acid molecules hands over its proton",
        "Strength"
       ],
       [
-       "a litre holds 0.001 mole of acid",
+       "a litre holds only a few grams of the acid",
        "Concentration"
       ],
       [
@@ -1911,7 +1935,7 @@
      ],
      "a": "as given",
      "why": "Strength is the share of molecules that let go. Concentration is how many molecules there are in the litre.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -1936,7 +1960,7 @@
      ],
      "a": "as given",
      "why": "Strong and weak are about how readily an acid lets go. Dilute and concentrated are about how much there is.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "order",
@@ -1947,7 +1971,7 @@
       "Water with a big spoon of baking soda"
      ],
      "why": "A bigger store of partner base holds the pH steady for more drops of acid.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -1955,14 +1979,14 @@
      "lines": 2,
      "a": "If there is much more of the weak acid, it has a bigger reserve of acid to be used up. Strength tells how readily it lets go, but the amount tells how much there is to let go.",
      "why": "A strong answer separates strength from amount and says baking soda use depends on the amount.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "draw",
      "p": "Draw a sponge as a buffer. Show drops going in, the base soaking them up, and what happens when it is full.",
      "a": "A sponge with arrows of drops going in and being soaked up. When it is full, a puddle spills out and the pH changes fast.",
      "why": "A buffer is a store, like a sponge. It holds steady while it has room, and then the pH moves quickly.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "perspective",
@@ -1980,47 +2004,47 @@
      "ask": "Which fits baking soda better, and why?",
      "a": "Answers vary. A strong answer says baking soda takes a proton from lemon juice and gives one to a strong base, so the part-in-a-meeting view fits it better.",
      "why": "Both views are used. The second covers more cases.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "count",
-     "p": "In a glass of vinegar, 1 molecule in 200 hands over its proton. How many free hydrogen ions come from 600 molecules?",
-     "a": "3",
-     "why": "600 ÷ 200 = 3.",
-     "outcome": 1
+     "p": "In acetic acid, 1 molecule in 75 hands over its proton. How many free hydrogen ions come from 300 molecules?",
+     "a": "4",
+     "why": "300 ÷ 75 = 4.",
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "A buffer holds a weak acid and its partner. What happens when a base is added?",
      "opts": [
-      "The weak acid gives protons to the base",
+      "The pH jumps at once",
       "The partner base gives protons to the base",
       "Both partners disappear",
-      "The pH jumps at once"
+      "The weak acid gives protons to the base"
      ],
-     "a": 0,
+     "a": 3,
      "why": "A base wants protons. The weak acid in the buffer supplies them, so the base is used up and the pH hardly moves.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A buffer can soak up acid for ever.",
      "a": false,
      "why": "False. A buffer holds only as much partner base as it has. When this is used up, the pH changes fast.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
      "p": "What does breathing do for blood pH?",
      "opts": [
-      "It adds oxygen, which makes the blood basic",
+      "It removes carbon dioxide, which makes carbonic acid",
       "It stores protons in the lungs",
       "It has no effect on blood pH",
-      "It removes carbon dioxide, which makes carbonic acid"
+      "It adds oxygen, which makes the blood basic"
      ],
-     "a": 3,
+     "a": 0,
      "why": "Carbon dioxide in the blood forms carbonic acid. Breathing out more carbon dioxide lowers the acid and raises the pH a little.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "fill",
@@ -2029,14 +2053,14 @@
       "more"
      ],
      "why": "A bigger store of partner base soaks up more.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "odd",
      "p": "Which is not a definition chemists use today? Proton giver. Electron-pair taker. Oxygen holder. Giver of hydrogen ions in water.",
      "a": "Oxygen holder, the idea that every acid must contain oxygen. This old idea was given up when hydrochloric acid was found to hold none.",
      "why": "The first three are definitions that chemists use. The oxygen idea was tested and failed.",
-     "outcome": 5
+     "outcome": 6
     }
    ]
   },
@@ -2051,14 +2075,14 @@
      "t": "mcq",
      "p": "Vinegar and a dilute strong acid have the same pH. Which soaks up more baking soda?",
      "opts": [
-      "The strong acid, since it is stronger",
       "The vinegar, since it holds a big reserve of acid",
+      "The strong acid, since it is stronger",
       "They soak up the same",
       "Neither soaks up any"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The weak acid has many molecules that have not yet let go. As baking soda removes free hydrogen ions, more molecules let go, so it keeps working.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "fill",
@@ -2067,27 +2091,27 @@
       "concentration"
      ],
      "why": "A weak acid can be concentrated and a strong acid can be dilute.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "count",
-     "p": "A buffer holds 0.005 mole of acetate. Adding 0.0001 mole of acid uses up that much acetate. How much is left?",
-     "a": "0.0049",
-     "why": "0.005 − 0.0001 = 0.0049.",
-     "outcome": 2
+     "p": "A cup holds 5 grams of baking soda. A drop uses up 0.1 gram. How many grams are left after 20 drops?",
+     "a": "3",
+     "why": "20 × 0.1 = 2 grams used. 5 − 2 = 3 grams are left.",
+     "outcome": 3
     },
     {
      "t": "mcq",
      "p": "Acetic acid's balance point is 4.8, carbonic acid's is 6.1 and ammonium's is 9.3. Which pair buffers best near pH 5?",
      "opts": [
-      "Acetic acid and acetate",
-      "Ammonium and ammonia",
       "Carbonic acid and bicarbonate",
+      "Ammonium and ammonia",
+      "Acetic acid and acetate",
       "Pure water"
      ],
-     "a": 0,
+     "a": 2,
      "why": "A buffer works best close to the acid's own balance point. 4.8 is the nearest to 5.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2095,14 +2119,14 @@
      "lines": 2,
      "a": "Breathing blows out carbon dioxide and acts in seconds. The kidneys adjust bicarbonate and act over hours and days. Breathing is faster.",
      "why": "A strong answer names both helpers and gives the difference in speed.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw a graph: drops added across, colour or pH up. Show plain water and a baking soda cup, and where each jumps.",
      "a": "Two lines. Plain water: a quick fall after a few drops. Baking soda cup: a long flat part and then a sudden fall after many drops.",
      "why": "The flat part is the store being spent. The jump is where it runs out.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2124,7 +2148,7 @@
      "ask": "What would you test to tell these views apart?",
      "a": "Answers vary. A good answer proposes a test that follows lactate and protons separately in working muscle, such as measuring each in blood during exercise.",
      "why": "No view is marked right, since researchers still discuss the roles of lactate and hydrogen ions.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
@@ -2138,13 +2162,13 @@
      "p": "In a drop count, which change would not be fair?",
      "opts": [
       "Using the same cup size for each",
-      "Using the same amount of cabbage water",
+      "Using a bigger dropper for the second cup",
       "Stopping at the same pink",
-      "Using a bigger dropper for the second cup"
+      "Using the same amount of cabbage water"
      ],
-     "a": 3,
+     "a": 1,
      "why": "A fair test changes one thing only. A bigger dropper changes the drop size as well as the cup, so the counts cannot be compared.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "order",
@@ -2157,7 +2181,7 @@
       "Compare the counts"
      ],
      "why": "The cups must be set up first. The count comes next, and the comparison is last.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "match",
@@ -2182,14 +2206,14 @@
      ],
      "a": "as given",
      "why": "The body uses a team. Each part works at its own speed.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "A strong acid is dangerous in any amount.",
      "a": false,
      "why": "False. A few drops of a strong acid in a bucket of water make a dilute liquid that is gentle. The amount and the strength both count.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2197,12 +2221,12 @@
      "opts": [
       "To make the eye drop sour",
       "To make the drops bigger",
-      "To hold pH steady when the eye adds acid or base",
-      "To colour the drops"
+      "To colour the drops",
+      "To hold pH steady when the eye adds acid or base"
      ],
-     "a": 2,
+     "a": 3,
      "why": "A buffer holds the pH close to that of tears, so the drop is comfortable and stays that way.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2210,14 +2234,14 @@
      "lines": 2,
      "a": "Lemon A is sourer, since fewer drops hold enough acid to use up the same store. Drop size could change the counts, so use the same dropper and repeat.",
      "why": "A strong answer says fewer drops means more acid per drop, and names drop size as a source of error.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Citric acid, acetic acid, lactic acid, hydrochloric acid.",
      "a": "Hydrochloric acid, because it is a strong acid. The other three are weak acids.",
      "why": "The first three hand over only a few protons. Hydrochloric acid hands over almost all.",
-     "outcome": 1
+     "outcome": 2
     }
    ]
   },
@@ -2235,7 +2259,7 @@
       "7.1"
      ],
      "why": "In blood, the ratio is bicarbonate to carbonic acid. 6.1 + 1 = 7.1. A ratio of 20 to 1, with a power of 1.3, gives 7.4.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2243,12 +2267,12 @@
      "opts": [
       "Baking soda gets weaker in a big pool",
       "Big pools make more acid",
-      "The pH meter reads higher",
-      "A bigger store soaks up more acid before it runs out"
+      "A bigger store soaks up more acid before it runs out",
+      "The pH meter reads higher"
      ],
-     "a": 3,
+     "a": 2,
      "why": "More water means more acid arrives, so the store must be larger to last as long.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2256,7 +2280,7 @@
      "lines": 2,
      "a": "A buffer is a store of partner base. Like a sponge, it soaks up acid until it is full. After that, the next drops move the pH quickly. A body must refill its store to keep steady.",
      "why": "A strong answer says the store is used up, and that steadiness needs refilling.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "perspective",
@@ -2274,7 +2298,7 @@
      "ask": "Do both views agree that the pH is falling? Which words would you put on a poster, and why?",
      "a": "Both views agree that the sea's pH is falling and that this can harm some shell and coral builders. They differ only in the words. A good answer picks words and says what those words may make people think.",
      "why": "The science is settled. Only the wording is discussed, and both sides accept the measurements.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -2287,41 +2311,41 @@
      ],
      "a": 1,
      "why": "Boron trifluoride takes an electron pair, so it is an acid in Lewis's sense. It has no proton to give.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "Chemists have settled on one true definition of an acid.",
      "a": false,
      "why": "False. Chemists keep three, because each works best in its own place.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw two arrows, breath and kidneys, showing how each acts on blood pH. Label the speed of each.",
      "a": "One arrow marked breath, fast, seconds. One marked kidneys, slow, hours and days. Both point at the blood pH.",
      "why": "The body holds steady with a fast helper and a slow helper.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "count",
-     "p": "A cup holds 0.005 mole of baking soda. Each drop adds 0.00004 mole of acid. How many drops use up the soda?",
+     "p": "A cup holds 5 grams of baking soda. A drop uses up 0.04 gram. How many drops use up the soda?",
      "a": "125",
-     "why": "0.005 ÷ 0.00004 = 125.",
-     "outcome": 2
+     "why": "5 ÷ 0.04 = 125.",
+     "outcome": 5
     },
     {
      "t": "mcq",
      "p": "A cup takes 5 drops with plain water and 50 drops with baking soda. What is the ratio?",
      "opts": [
-      "10 times as many",
+      "55 times as many",
       "5 times as many",
       "45 times as many",
-      "55 times as many"
+      "10 times as many"
      ],
-     "a": 0,
+     "a": 3,
      "why": "50 ÷ 5 = 10. The ratio compares the stores, even when the lemon juice or the dropper changes.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "write",
@@ -2329,14 +2353,14 @@
      "lines": 2,
      "a": "Tap water may carry natural bicarbonate in one city and not another. The size of the drop or the sourness of the lemon may differ.",
      "why": "A strong answer names the water, the dropper or the juice as causes, and says to compare ratios.",
-     "outcome": 4
+     "outcome": 5
     },
     {
      "t": "truefalse",
-     "p": "Hydrofluoric acid is a weak acid but among the most dangerous.",
+     "p": "Pure acetic acid, with no water in it, is a weak acid and still burns skin badly.",
      "a": true,
-     "why": "True. It is weak in how readily it lets go, but the fluoride it carries goes deep and attacks calcium. Weak does not mean harmless.",
-     "outcome": 1
+     "why": "True. Weak means its molecules let go of protons less readily. The harm also depends on how much acid there is, and pure acid is very concentrated.",
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2361,20 +2385,20 @@
      ],
      "a": "as given",
      "why": "Each idea fits some acids and misses others. The oxygen idea was dropped when hydrochloric acid, which has none, was studied.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
      "p": "Two people hold the same blood pH. One lives on the coast and one in Leh. What differs?",
      "opts": [
-      "Their blood pH",
-      "The acid in their stomachs only",
       "How much they breathe and how much bicarbonate their blood holds",
+      "The acid in their stomachs only",
+      "Their blood pH",
       "Nothing at all"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The same pH can be held in different ways. A body in thin air breathes more and carries less bicarbonate.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "fill",
@@ -2383,7 +2407,7 @@
       "1"
      ],
      "why": "At the acid's own pH, half is acid and half is partner. Within one step of it, both are in good amounts.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2391,7 +2415,7 @@
      "lines": 2,
      "a": "A full tank of water at home is spent each day and refilled by the pump. Or a phone battery that drains and is charged. Answers vary.",
      "why": "A strong answer finds something that stays steady only because it is refilled.",
-     "outcome": 5
+     "outcome": 4
     }
    ]
   }
@@ -2399,16 +2423,29 @@
  "quiz": [
   {
    "t": "mcq",
+   "p": "Soap turns a turmeric stain on a cloth red-brown. What does that tell you about the soap?",
+   "opts": [
+    "It is an acid",
+    "It is a base",
+    "It is plain water",
+    "It is a strong acid"
+   ],
+   "a": 1,
+   "why": "Turmeric stays yellow in acids and turns red-brown in bases such as soapy water. A colour can tell which kind of material is in the wash.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
    "p": "A hydrogen ion in water is really a bare proton attached to what?",
    "opts": [
     "An electron",
-    "A neutron",
-    "A water molecule",
-    "An oxygen atom on its own"
+    "A second proton",
+    "An oxygen atom on its own",
+    "A water molecule"
    ],
-   "a": 2,
+   "a": 3,
    "why": "A bare proton pulls hard, so it hooks onto a water molecule at once and makes H3O+. It never swims alone.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2421,72 +2458,46 @@
    ],
    "a": 0,
    "why": "Water gives a proton to ammonia and takes one from vinegar's acid. So the same particle can be an acid or a base, depending on whom it meets.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "A litre of strong acid and a litre of weak acid each hold 0.1 mole. Which has more free hydrogen ions?",
+   "p": "Two glasses hold equal numbers of acid molecules, one strong and one weak. Which has more free hydrogen ions?",
    "opts": [
     "The weak acid",
     "They have the same number",
-    "It cannot be told",
-    "The strong acid"
+    "The strong acid",
+    "It cannot be told"
    ],
-   "a": 3,
-   "why": "A strong acid lets go of nearly every proton, so it has far more free hydrogen ions. A weak acid keeps most of its protons.",
-   "outcome": 1
+   "a": 2,
+   "why": "A strong acid hands over almost every proton, so it has far more free hydrogen ions. A weak acid keeps most of its protons.",
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "A weak acid can use up more baking soda than a strong acid. When?",
    "opts": [
     "When it is warmer",
-    "When there is much more of the weak acid",
+    "Never, since strong beats weak",
     "When it is stronger",
-    "Never, since strong beats weak"
+    "When there is much more of the weak acid"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Baking soda use depends on how much acid there is, strong or weak. A big amount of weak acid has a big reserve.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "Strength tells how readily an acid lets go of protons. What else decides how harmful it is?",
-   "opts": [
-    "Its colour",
-    "Its smell",
-    "How much of it there is",
-    "Nothing else"
-   ],
-   "a": 2,
-   "why": "A little strong acid can be gentler than a lot of a weak one. Strength and amount both count, and so does what else the acid does.",
-   "outcome": 1
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "A buffer holds a weak acid and its partner. Why does a squeeze of acid hardly move its pH?",
    "opts": [
-    "The partner base soaks up the added protons",
     "The weak acid gets stronger",
+    "The partner base soaks up the added protons",
     "The water absorbs the added acid",
     "The partner makes more acid"
    ],
-   "a": 0,
-   "why": "Protons from the new acid meet the partner base, which takes them. They are held loosely by the weak acid that forms.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A baking soda cup takes 50 drops to turn pink. A cup with twice the baking soda takes about how many?",
-   "opts": [
-    "25",
-    "100",
-    "50",
-    "200"
-   ],
    "a": 1,
-   "why": "Twice the store soaks up about twice as much. 2 × 50 = 100.",
-   "outcome": 2
+   "why": "Protons from the new acid meet the partner base, which takes them. They are held loosely by the weak acid that forms.",
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2494,38 +2505,38 @@
    "opts": [
     "The acid becomes weaker",
     "The drops get bigger",
-    "The colour fades",
-    "The partner base has nearly all been used up"
+    "The partner base has nearly all been used up",
+    "The colour fades"
    ],
-   "a": 3,
+   "a": 2,
    "why": "A buffer can soak up only as much as its partner base holds. When this is gone, the next drops move the pH a lot.",
-   "outcome": 2
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "A person breathes very fast for a minute. What happens to the carbon dioxide in the blood, and to blood pH?",
    "opts": [
-    "Carbon dioxide rises, and pH rises",
-    "Carbon dioxide falls, and pH falls",
     "Carbon dioxide falls, and pH rises a little",
+    "Carbon dioxide falls, and pH falls",
+    "Carbon dioxide rises, and pH rises",
     "Nothing changes at all"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Breathing out carbon dioxide removes carbonic acid. With less acid the pH rises a little.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "Breath changes blood pH in seconds, and the kidneys take hours. Why does a body use both?",
    "opts": [
-    "One is fast, one is slow, so they cover different needs",
     "They do the same job twice",
+    "One is fast, one is slow, so they cover different needs",
     "Only one works at a time",
     "They cancel each other"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Breath answers a sudden push at once. The kidneys rebuild the store over hours and days, so the buffer does not run out.",
-   "outcome": 3
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -2533,51 +2544,38 @@
    "opts": [
     "How strong the lemon juice is",
     "How warm each cup is",
-    "How big each cup is",
-    "How much each cup could soak up before changing"
+    "How much each cup could soak up before changing",
+    "How big each cup is"
    ],
-   "a": 3,
+   "a": 2,
    "why": "More drops means a bigger store of partner base in the cup. The lemon juice and the cup size were the same.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
    "p": "A student counts drops with a small dropper for one cup and a big dropper for another. What is wrong?",
    "opts": [
     "Nothing, any dropper will do",
-    "Drop size changes the count, so the dropper must be the same",
+    "The cups must be different sizes",
     "Lemon juice changes colour",
-    "The cups must be different sizes"
+    "Drop size changes the count, so the dropper must be the same"
    ],
-   "a": 1,
+   "a": 3,
    "why": "A fair test changes one thing only. A bigger drop holds more juice, so the count would be lower for the same store.",
-   "outcome": 4
+   "outcome": 5
   },
   {
    "t": "mcq",
    "p": "Which question has no single agreed answer?",
    "opts": [
-    "How many protons a hydrogen ion holds",
-    "Whether vinegar is a weak acid",
     "Which of three definitions of an acid is the true one",
+    "Whether vinegar is a weak acid",
+    "How many protons a hydrogen ion holds",
     "Whether blood has a pH"
    ],
-   "a": 2,
-   "why": "Chemists use three definitions, each for its own job, and no one has a final answer. The other three are settled.",
-   "outcome": 5
-  },
-  {
-   "t": "mcq",
-   "p": "Lactic acid was blamed for sore muscles for a hundred years. What does the debate now show?",
-   "opts": [
-    "Old explanations can change when new evidence comes in",
-    "Old explanations are always wrong",
-    "Scientists should not trust experiments",
-    "Muscles make no acid at all"
-   ],
    "a": 0,
-   "why": "Later work showed that lactate is also a fuel and that the protons of hard exercise come from other changes. The idea was tested and changed.",
-   "outcome": 5
+   "why": "Chemists use three definitions, each for its own job, and no one has a final answer. The other three are settled.",
+   "outcome": 6
   }
  ],
  "maths": [
@@ -2714,6 +2712,10 @@
   {
    "q": "Which helper changes blood pH faster, breath or kidneys?",
    "a": "Breath."
+  },
+  {
+   "q": "What do we call a dye that changes colour as acid changes, like red cabbage water?",
+   "a": "An indicator."
   }
  ],
  "warm": {
@@ -2738,7 +2740,7 @@
    [
     "Vinegar is a strong acid.",
     false,
-    "Only about 1 vinegar molecule in 200 lets go of its proton."
+    "In a glass of acetic acid, only about 1 molecule in 75 lets go of its proton."
    ],
    [
     "Baking soda can take a proton from lemon juice.",
@@ -2829,7 +2831,7 @@
    ]
   ]
  },
- "cards_mins": 20,
+ "cards_mins": 25,
  "song": {
   "topic_level": "sci.chemistry.L5",
   "title": "Atoms Change Partners",
