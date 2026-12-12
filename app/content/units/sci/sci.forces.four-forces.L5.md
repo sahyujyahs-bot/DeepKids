@@ -609,7 +609,7 @@ Going up in the cage, Selvi kept her hand flat on the wire side and felt it shak
 ## Videos
 - **The 4 Forces Explained | Electro-magnetism, Strong, Weak and Gravity** (Science Workshop, 3 min) id `xTvp8fbL3hI`: To see the four forces of nature, and which of them holds an atom together. *Check:* Channel not on the preferred list. Not watched.
 - **Why is gravity so weak?** (Washington University in St. Louis, 3 min) id `wz0UJX4pDYk`: To see why gravity is far weaker than the magnet's pull on a paper clip. *Check:* 
-- **Bibha Chowdhuri: a physicist from India** (an Indian science channel or a science museum, 7 min) id `to find`: To hear about the Indian physicist Bibha Chowdhuri, who photographed cosmic-ray tracks in the Himalayas. *Check:* Look for a short, accurate biography from a science museum or an Indian science channel. Check the dates in the description against the lesson's story. A parent should preview it.
+- **Episode 10: Bibha Chowdhuri: The Forgotten Pioneer of Cosmic Rays** (The Science Odyssey, 5 min) id `2K4gInvV2Bw`: To hear about Bibha Chowdhuri, an Indian physicist who studied particles that arrive on Earth from space, called cosmic rays. *Check:* 
 
 ## Quiz
 1. (mcq) Why is 'which force is strongest?' an incomplete question?  

@@ -677,7 +677,7 @@ Nobody in the boatyard had an answer ready. The rain began again.
 ## Videos
 - **Why Do Apples Turn Brown?** (SciShow, 3 min) id `gbArE5dv0W4`: To see why a cut apple turns brown in the air, a chemical change. *Check:* 
 - **Rusting of Iron** (AumSum, 3 min) id `qd2B9yCKzc0`: To see how iron joins with air and water to make rust, a chemical change. *Check:* Kids' channel; not on the preferred list. Not watched.
-- **The Delhi iron pillar** (To find (an Indian museum or science channel), 6 min) id `to find`: To see one of the best-known pieces of early Indian iron-making and why it has hardly rusted. *Check:* No video chosen yet. Confirm the claims against the verify notes and preview it.
+- **What is unique about the iron pillar at Qutub Minar?** (The Hindu, 5 min) id `m2-zzc1pkP4`: To see what makes the iron pillar at Qutub Minar in Delhi special, a famous Indian example of iron that has rusted very little for centuries. *Check:* 
 
 ## Quiz
 1. (mcq) A cook heats baking soda in a cake. One substance splits into three. Which pattern is this?  

@@ -59,11 +59,11 @@ Mark any video to remove. Each id was found by a title and channel search and ch
 | sci.electricity.storing-charge.L5 | Camera Flash Working Principle (Application of Capacitor) | Anniappan Academy | 5 | DhkPb9eoO84 | To see how a camera flash saves energy in a capacitor and lets it go in a burst. | Very few views; check it shows no mains wiring or repair before keeping. Not watched. |
 | sci.electricity.storing-charge.L5 | The Physics of the LEIDEN JAR | AAPT Films | 4 | e2EWeOVCO5o | To see how a Leyden jar stores static charge, the first capacitor. | Shows a static demonstration; children should watch, not build one. Not watched. |
 | sci.electricity.storing-charge.L5 | Capacitors and capacitance | Khan Academy (Khan Academy Medicine channel) | 6 | u-jigaMJT10 | To see how a capacitor stores charge, and how much it holds. | The channel is listed as Khan Academy Medicine; check the content is the physics lesson. Not watched. |
+| sci.chemistry.kinds-of-reactions.L5 | What is unique about the iron pillar at Qutub Minar? | The Hindu | 5 | m2-zzc1pkP4 | To see what makes the iron pillar at Qutub Minar in Delhi special, a famous Indian example of iron that has rusted very little for centuries. | Not watched; judged by title and channel. The same id is also used in sci.chemistry.reaction-speed.L4. |
+| sci.life-chemistry.enzymes.L5 | Green Tea vs. Black Tea: Same Plant, Different Drink | History of Simple Things | 8 | iuXW0iM7rhc | To see how the same tea leaf becomes green or black tea depending on how long it is left to change in the air. | Not watched; judged by title and channel. The same id is also used in sci.changes.kitchen-science.L4. |
+| sci.forces.four-forces.L5 | Episode 10: Bibha Chowdhuri: The Forgotten Pioneer of Cosmic Rays | The Science Odyssey | 5 | 2K4gInvV2Bw | To hear about Bibha Chowdhuri, an Indian physicist who studied particles that arrive on Earth from space, called cosmic rays. | Not watched; judged by title and channel. Small channel (about 180 views); preview before keeping. |
 
 ## Blank slots (nothing good found)
-
 - sci.weather.ice-ages.L5, slot 3: India's ice core lab in Goa: the only match was a news feature on NCPOR's general work, not on the ice core. Left blank.
-- sci.chemistry.kinds-of-reactions.L5, slot 3: The Delhi iron pillar: the search results were speculative videos with unsourced claims. Left blank.
-- sci.life-chemistry.enzymes.L5, slot 2: Tea from the same leaf (green and black): the search found only factory tours with few views or brand adverts, and no good Indian match. Left blank.
 - sci.genetics.mutations.L5, slot 1: DNA repair (Lindahl, Sancar, Modrich): the short clips were news items, and the longer explainers were pitched at adults. Left blank.
-- sci.forces.four-forces.L5, slot 3: Bibha Chowdhuri (Indian physicist): the best match, a teacher's video, cannot be embedded (YouTube refused it). Left blank.
+
