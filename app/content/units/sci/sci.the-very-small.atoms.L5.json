@@ -853,292 +853,292 @@
  },
  "terms": [
   {
+   "term": "Electric charge",
+   "meaning": "Electric charge is what makes some things push or pull each other without touching, and it comes in two kinds.",
+   "example": "A plastic pen rubbed on dry hair carries charge, so it lifts small bits of paper.",
+   "art": "A simple labelled picture for the word 'Electric charge': A plastic pen rubbed on dry hair carries charge, so it lifts small bits of paper."
+  },
+  {
+   "term": "Positive charge",
+   "meaning": "Positive charge is one of the two kinds of charge, the kind a proton carries, and it pulls on negative charge.",
+   "example": "Each proton in the nucleus carries one smallest amount of positive charge.",
+   "art": "A simple labelled picture for the word 'Positive charge': Each proton in the nucleus carries one smallest amount of positive charge."
+  },
+  {
+   "term": "Negative charge",
+   "meaning": "Negative charge is the other kind of charge, the kind an electron carries, and it pulls on positive charge.",
+   "example": "Each electron carries one smallest amount of negative charge.",
+   "art": "A simple labelled picture for the word 'Negative charge': Each electron carries one smallest amount of negative charge."
+  },
+  {
+   "term": "Neutral",
+   "meaning": "A thing is neutral when it holds equal amounts of both kinds of charge, so their pushes and pulls cancel.",
+   "example": "A carbon atom with 6 protons and 6 electrons is neutral.",
+   "art": "A simple labelled picture for the word 'Neutral': A carbon atom with 6 protons and 6 electrons is neutral."
+  },
+  {
    "term": "Atom",
-   "meaning": "A tiny piece of matter made of protons, neutrons and electrons. Every kind of atom is counted by its pieces.",
+   "meaning": "An atom is the tiny piece of a material such as gold, iron or oxygen, built from protons, neutrons and electrons.",
    "example": "A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds.",
    "art": "A simple labelled picture for the word 'Atom': A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds."
   },
   {
    "term": "Proton",
-   "meaning": "A piece of an atom with one electron's worth of positive charge, found in the nucleus.",
+   "meaning": "A proton is a piece of an atom that carries one smallest amount of positive charge and sits in the nucleus.",
    "example": "Hydrogen has 1 proton and gold has 79.",
    "art": "A simple labelled picture for the word 'Proton': Hydrogen has 1 proton and gold has 79."
   },
   {
    "term": "Neutron",
-   "meaning": "A piece of an atom with no charge, found in the nucleus beside the protons.",
+   "meaning": "A neutron is a piece of an atom that carries no charge and sits in the nucleus beside the protons.",
    "example": "A carbon atom has 6 protons and usually 6 neutrons.",
    "art": "A simple labelled picture for the word 'Neutron': A carbon atom has 6 protons and usually 6 neutrons."
   },
   {
    "term": "Electron",
-   "meaning": "A very light piece of an atom with one electron's worth of negative charge, found outside the nucleus.",
+   "meaning": "An electron is a very light piece of an atom that carries one smallest amount of negative charge and moves outside the nucleus.",
    "example": "A neutral carbon atom has 6 electrons, the same as its number of protons.",
    "art": "A simple labelled picture for the word 'Electron': A neutral carbon atom has 6 electrons, the same as its number of protons."
   },
   {
    "term": "Nucleus",
-   "meaning": "The tiny centre of an atom, where the protons and neutrons are packed together.",
+   "meaning": "The nucleus is the tiny centre of an atom, where the protons and neutrons are packed together.",
    "example": "In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair.",
    "art": "A simple labelled picture for the word 'Nucleus': In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair."
   },
   {
-   "term": "Electric charge",
-   "meaning": "Something some pieces of matter carry. It makes them push or pull without touching. It is positive or negative.",
-   "example": "A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge.",
-   "art": "A simple labelled picture for the word 'Electric charge': A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge."
-  },
-  {
-   "term": "Smallest amount of charge",
-   "meaning": "The charge of one electron. Any charge is a whole number of these, never a part of one.",
-   "example": "A drop with 5 extra electrons carries 5 smallest amounts of negative charge.",
-   "art": "A simple labelled picture for the word 'Smallest amount of charge': A drop with 5 extra electrons carries 5 smallest amounts of negative charge."
-  },
-  {
-   "term": "Ion",
-   "meaning": "An atom that has gained or lost electrons, so it carries a charge.",
-   "example": "A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge.",
-   "art": "A simple labelled picture for the word 'Ion': A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge."
-  },
-  {
    "term": "Element",
-   "meaning": "A kind of atom, picked out by its number of protons.",
+   "meaning": "An element is a material made of only one kind of atom, and the number of protons names the kind.",
    "example": "Every atom with 8 protons is oxygen, whatever its number of neutrons.",
    "art": "A simple labelled picture for the word 'Element': Every atom with 8 protons is oxygen, whatever its number of neutrons."
   },
   {
-   "term": "Isotope",
-   "meaning": "One of the atoms of an element that has a different number of neutrons.",
-   "example": "Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons.",
-   "art": "A simple labelled picture for the word 'Isotope': Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons."
+   "term": "Smallest amount of charge",
+   "meaning": "The smallest amount of charge is the charge of one electron, and every charge is a whole number of these.",
+   "example": "A drop with 5 extra electrons carries 5 smallest amounts of negative charge.",
+   "art": "A simple labelled picture for the word 'Smallest amount of charge': A drop with 5 extra electrons carries 5 smallest amounts of negative charge."
   },
   {
-   "term": "Deuterium",
-   "meaning": "A kind of hydrogen whose nucleus holds one neutron as well as one proton.",
-   "example": "Water made with deuterium is called heavy water.",
-   "art": "A simple labelled picture for the word 'Deuterium': Water made with deuterium is called heavy water."
+   "term": "Electric current",
+   "meaning": "An electric current is charge on the move, such as electrons flowing along a wire.",
+   "example": "A phone charger sends a current of electrons along its wire.",
+   "art": "A simple labelled picture for the word 'Electric current': A phone charger sends a current of electrons along its wire."
   },
   {
-   "term": "Quark",
-   "meaning": "A particle that is a part of a proton or a neutron. Nobody has ever found one alone.",
-   "example": "A proton is two up quarks and one down quark.",
-   "art": "A simple labelled picture for the word 'Quark': A proton is two up quarks and one down quark."
+   "term": "Ampere",
+   "meaning": "An ampere is the unit for measuring an electric current, in charge passing each second.",
+   "example": "A phone charger that gives one ampere moves about 6 billion billion electrons each second.",
+   "art": "A simple labelled picture for the word 'Ampere': A phone charger that gives one ampere moves about 6 billion billion electrons each second."
   },
   {
-   "term": "Up quark",
-   "meaning": "A quark that carries two-thirds of one electron's worth of positive charge.",
-   "example": "Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton.",
-   "art": "A simple labelled picture for the word 'Up quark': Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton."
-  },
-  {
-   "term": "Down quark",
-   "meaning": "A quark that carries one-third of one electron's worth of negative charge.",
-   "example": "A neutron holds one up quark and two down quarks.",
-   "art": "A simple labelled picture for the word 'Down quark': A neutron holds one up quark and two down quarks."
-  },
-  {
-   "term": "Antiquark",
-   "meaning": "The partner of a quark with the opposite charge. Quark and antiquark can bind in pairs.",
-   "example": "A pion is made of a quark and an antiquark.",
-   "art": "A simple labelled picture for the word 'Antiquark': A pion is made of a quark and an antiquark."
-  },
-  {
-   "term": "Pion",
-   "meaning": "A particle made of one quark and one antiquark, found in showers when cosmic rays hit the air.",
-   "example": "Pions carry the pull between protons and neutrons in a nucleus.",
-   "art": "A simple labelled picture for the word 'Pion': Pions carry the pull between protons and neutrons in a nucleus."
-  },
-  {
-   "term": "Pentaquark",
-   "meaning": "A particle that seems to be made of five quarks. Scientists argue about how the five are held.",
-   "example": "Detectors at CERN saw signs of pentaquarks in 2015.",
-   "art": "A simple labelled picture for the word 'Pentaquark': Detectors at CERN saw signs of pentaquarks in 2015."
-  },
-  {
-   "term": "Neutrino",
-   "meaning": "A very light particle with no charge that hardly ever bumps into anything. It leaves when a neutron turns into a proton.",
-   "example": "Billions of neutrinos from the Sun pass through your thumbnail every second.",
-   "art": "A simple labelled picture for the word 'Neutrino': Billions of neutrinos from the Sun pass through your thumbnail every second."
+   "term": "Ion",
+   "meaning": "An ion is an atom that has gained or lost electrons, so it carries a charge.",
+   "example": "A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge.",
+   "art": "A simple labelled picture for the word 'Ion': A sodium atom that lets one electron go is a sodium ion with one electron's worth of positive charge."
   },
   {
    "term": "Mass",
-   "meaning": "How hard a thing is to get moving. Weight comes from it.",
+   "meaning": "Mass tells how hard a thing is to get moving, and on Earth more mass means more weight.",
    "example": "A cricket ball has more mass than a table tennis ball, so it is harder to start moving.",
    "art": "A simple labelled picture for the word 'Mass': A cricket ball has more mass than a table tennis ball, so it is harder to start moving."
   },
   {
-   "term": "Atomic mass unit",
-   "meaning": "A small unit for weighing atoms, defined so that a carbon-12 atom is exactly 12 units.",
-   "example": "A proton weighs about 1 unit.",
-   "art": "A simple labelled picture for the word 'Atomic mass unit': A proton weighs about 1 unit."
+   "term": "Exclusion principle",
+   "meaning": "The exclusion principle is the rule that no two electrons can crowd into the same place while moving in the same way.",
+   "example": "The exclusion principle is one reason your hand cannot sink into a table.",
+   "art": "A simple labelled picture for the word 'Exclusion principle': The exclusion principle is one reason your hand cannot sink into a table."
   },
   {
-   "term": "Femtometre",
-   "meaning": "A length of one millionth of a billionth of a metre. Used for the width of a nucleus.",
-   "example": "A proton is a bit less than 1 femtometre in radius.",
-   "art": "A simple labelled picture for the word 'Femtometre': A proton is a bit less than 1 femtometre in radius."
+   "term": "Field",
+   "meaning": "A field is how a push or pull reaches out into the space around a thing, strong near it and weak far away.",
+   "example": "A magnet makes a field that you can see by the way iron filings line up.",
+   "art": "A simple labelled picture for the word 'Field': A magnet makes a field that you can see by the way iron filings line up."
   },
   {
-   "term": "Nanometre",
-   "meaning": "A length of one billionth of a metre, or a millionth of a millimetre.",
-   "example": "Red light has a wavelength of about 656 nanometres.",
-   "art": "A simple labelled picture for the word 'Nanometre': Red light has a wavelength of about 656 nanometres."
+   "term": "Microwave",
+   "meaning": "A microwave is a radio wave of short length, the kind used in kitchen ovens and in some telescopes.",
+   "example": "In 1947 microwaves were used to measure the hydrogen atom's small shift.",
+   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to measure the hydrogen atom's small shift."
   },
   {
-   "term": "Radius",
-   "meaning": "The distance from the centre of a round thing to its edge. For an atom it is a rough number, because an atom has no sharp edge.",
-   "example": "A proton has a radius of about 0.84 femtometres.",
-   "art": "A simple labelled picture for the word 'Radius': A proton has a radius of about 0.84 femtometres."
+   "term": "Energy",
+   "meaning": "Energy is a word for what it takes to make something change or move, and nobody has one final definition of it.",
+   "example": "A cricket ball in flight has energy of movement.",
+   "art": "A simple labelled picture for the word 'Energy': A cricket ball in flight has energy of movement."
   },
   {
    "term": "White dwarf",
-   "meaning": "The Earth-sized core left when a star like the Sun dies, where atoms are pressed close.",
+   "meaning": "A white dwarf is the Earth-sized core left when a star like the Sun dies, with its atoms pressed close.",
    "example": "A teaspoon of white dwarf would weigh several tonnes.",
    "art": "A simple labelled picture for the word 'White dwarf': A teaspoon of white dwarf would weigh several tonnes."
   },
   {
    "term": "Neutron star",
-   "meaning": "The core of a dead star that has been squeezed until electrons and protons became neutrons.",
+   "meaning": "A neutron star is the core of a dead star that has been squeezed until its electrons and protons became neutrons.",
    "example": "A neutron star is only about 20 kilometres wide and has more mass than the Sun.",
    "art": "A simple labelled picture for the word 'Neutron star': A neutron star is only about 20 kilometres wide and has more mass than the Sun."
   },
   {
    "term": "Pulsar",
-   "meaning": "A neutron star that spins and flashes radio waves towards Earth like a lighthouse.",
+   "meaning": "A pulsar is a spinning neutron star that sweeps a beam of radio waves round like a lighthouse.",
    "example": "The Giant Metrewave Radio Telescope near Pune listens to pulsars.",
    "art": "A simple labelled picture for the word 'Pulsar': The Giant Metrewave Radio Telescope near Pune listens to pulsars."
   },
   {
-   "term": "Field",
-   "meaning": "A region of space in which a force can act, such as an electric field.",
-   "example": "A magnet makes a field that you can see by the way iron filings line up.",
-   "art": "A simple labelled picture for the word 'Field': A magnet makes a field that you can see by the way iron filings line up."
+   "term": "Isotope",
+   "meaning": "Isotopes are atoms of one element that have different numbers of neutrons.",
+   "example": "Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons.",
+   "art": "A simple labelled picture for the word 'Isotope': Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons."
   },
   {
-   "term": "Vacuum",
-   "meaning": "A space with no pieces of matter in it. Fields can still be there.",
-   "example": "The space between two flat metal plates in the Casimir test is a vacuum.",
-   "art": "A simple labelled picture for the word 'Vacuum': The space between two flat metal plates in the Casimir test is a vacuum."
+   "term": "Deuterium",
+   "meaning": "Deuterium is a kind of hydrogen whose nucleus holds one neutron as well as one proton.",
+   "example": "Water made with deuterium is called heavy water.",
+   "art": "A simple labelled picture for the word 'Deuterium': Water made with deuterium is called heavy water."
+  },
+  {
+   "term": "Tritium",
+   "meaning": "Tritium is a kind of hydrogen whose nucleus holds two neutrons as well as one proton.",
+   "example": "Hydrogen has three isotopes: plain hydrogen, deuterium and tritium.",
+   "art": "A simple labelled picture for the word 'Tritium': Hydrogen has three isotopes: plain hydrogen, deuterium and tritium."
+  },
+  {
+   "term": "Strong force",
+   "meaning": "The strong force is a pull between protons and neutrons that acts only when they almost touch, and it holds a nucleus together.",
+   "example": "The strong force beats the electric push between the two protons of a helium nucleus.",
+   "art": "A simple labelled picture for the word 'Strong force': The strong force beats the electric push between the two protons of a helium nucleus."
+  },
+  {
+   "term": "Atomic mass unit",
+   "meaning": "The atomic mass unit is a tiny unit for weighing atoms, and one unit is close to the mass of one proton.",
+   "example": "A helium atom has a mass of 4.0026 units.",
+   "art": "A simple labelled picture for the word 'Atomic mass unit': A helium atom has a mass of 4.0026 units."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A neutrino is a very light particle with no charge that hardly ever bumps into anything.",
+   "example": "Billions of neutrinos from the Sun pass through your thumbnail every second.",
+   "art": "A simple labelled picture for the word 'Neutrino': Billions of neutrinos from the Sun pass through your thumbnail every second."
+  },
+  {
+   "term": "Quark",
+   "meaning": "A quark is a piece inside a proton or a neutron that nobody has ever found alone.",
+   "example": "A proton is two up quarks and one down quark.",
+   "art": "A simple labelled picture for the word 'Quark': A proton is two up quarks and one down quark."
+  },
+  {
+   "term": "Up quark",
+   "meaning": "An up quark is a quark that carries two-thirds of the smallest amount of charge, positive.",
+   "example": "Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton.",
+   "art": "A simple labelled picture for the word 'Up quark': Two up quarks and one down quark add up to the one electron's worth of positive charge of a proton."
+  },
+  {
+   "term": "Down quark",
+   "meaning": "A down quark is a quark that carries one-third of the smallest amount of charge, negative.",
+   "example": "A neutron holds one up quark and two down quarks.",
+   "art": "A simple labelled picture for the word 'Down quark': A neutron holds one up quark and two down quarks."
   },
   {
    "term": "Weak force",
-   "meaning": "One of the basic forces. It lets a down quark turn into an up quark.",
-   "example": "The weak force is at work when the Sun turns hydrogen into helium.",
-   "art": "A simple labelled picture for the word 'Weak force': The weak force is at work when the Sun turns hydrogen into helium."
+   "meaning": "The weak force is a force that can turn a down quark into an up quark.",
+   "example": "The weak force is at work when a free neutron turns into a proton.",
+   "art": "A simple labelled picture for the word 'Weak force': The weak force is at work when a free neutron turns into a proton."
   },
   {
-   "term": "Ampere",
-   "meaning": "A unit for how many charges pass in a second through a wire.",
-   "example": "A phone charger that gives one ampere moves about 6 billion billion electrons each second.",
-   "art": "A simple labelled picture for the word 'Ampere': A phone charger that gives one ampere moves about 6 billion billion electrons each second."
+   "term": "Antiquark",
+   "meaning": "An antiquark is the twin of a quark, with the opposite charge.",
+   "example": "A pion is made of a quark and an antiquark.",
+   "art": "A simple labelled picture for the word 'Antiquark': A pion is made of a quark and an antiquark."
   },
   {
-   "term": "Spectrum",
-   "meaning": "The set of colours that a light is made of, spread out so each colour can be seen on its own.",
-   "example": "A rainbow is the spectrum of sunlight spread by raindrops.",
-   "art": "A simple labelled picture for the word 'Spectrum': A rainbow is the spectrum of sunlight spread by raindrops."
+   "term": "Pion",
+   "meaning": "A pion is a particle made of one quark and one antiquark, made when fast particles from space strike the air.",
+   "example": "Pions are made in showers high above the Earth, and each lasts only a tiny part of a second.",
+   "art": "A simple labelled picture for the word 'Pion': Pions are made in showers high above the Earth, and each lasts only a tiny part of a second."
   },
   {
-   "term": "Half-life",
-   "meaning": "The time in which half of a crowd of unstable atoms or particles has changed.",
-   "example": "The half-life of carbon-14 is about 5,730 years.",
-   "art": "A simple labelled picture for the word 'Half-life': The half-life of carbon-14 is about 5,730 years."
-  },
-  {
-   "term": "Radioactive",
-   "meaning": "Describes an atom whose nucleus can change by itself and send out rays or particles.",
-   "example": "Carbon-14 is radioactive, and carbon-12 is not.",
-   "art": "A simple labelled picture for the word 'Radioactive': Carbon-14 is radioactive, and carbon-12 is not."
-  },
-  {
-   "term": "Wavelength",
-   "meaning": "The length of one full wave. For light, it sets the colour.",
-   "example": "Red light has a longer wavelength than violet light.",
-   "art": "A simple labelled picture for the word 'Wavelength': Red light has a longer wavelength than violet light."
+   "term": "Pentaquark",
+   "meaning": "A pentaquark is a particle that seems to be made of five quarks, and scientists argue about how the five are held.",
+   "example": "Detectors at CERN saw signs of pentaquarks in 2015.",
+   "art": "A simple labelled picture for the word 'Pentaquark': Detectors at CERN saw signs of pentaquarks in 2015."
   },
   {
    "term": "Gluon",
-   "meaning": "A particle that holds quarks together inside a proton or a neutron.",
+   "meaning": "A gluon is a particle that carries the strong force between quarks.",
    "example": "Part of the spin of a proton is thought to come from its gluons.",
    "art": "A simple labelled picture for the word 'Gluon': Part of the spin of a proton is thought to come from its gluons."
   },
   {
-   "term": "Fusion",
-   "meaning": "Joining small nuclei to make a bigger one, with a little mass given out as light and heat.",
-   "example": "The Sun joins hydrogen nuclei into helium.",
-   "art": "A simple labelled picture for the word 'Fusion': The Sun joins hydrogen nuclei into helium."
+   "term": "Radius",
+   "meaning": "The radius is the distance from the centre of a round thing to its edge, and for an atom it is only a rough number.",
+   "example": "A proton has a radius of about 0.84 femtometres.",
+   "art": "A simple labelled picture for the word 'Radius': A proton has a radius of about 0.84 femtometres."
+  },
+  {
+   "term": "Femtometre",
+   "meaning": "A femtometre is one millionth of a billionth of a metre, used for the width of a nucleus.",
+   "example": "A proton is a bit less than 1 femtometre in radius.",
+   "art": "A simple labelled picture for the word 'Femtometre': A proton is a bit less than 1 femtometre in radius."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A nanometre is one billionth of a metre, or a millionth of a millimetre.",
+   "example": "Red light has a wavelength of about 656 nanometres.",
+   "art": "A simple labelled picture for the word 'Nanometre': Red light has a wavelength of about 656 nanometres."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The wavelength is the length of one full wave, and for light it sets the colour.",
+   "example": "Red light has a longer wavelength than violet light.",
+   "art": "A simple labelled picture for the word 'Wavelength': Red light has a longer wavelength than violet light."
+  },
+  {
+   "term": "Radioactive",
+   "meaning": "A radioactive atom has a nucleus that can change by itself and send out rays or particles.",
+   "example": "Carbon-14 is radioactive, and carbon-12 is not.",
+   "art": "A simple labelled picture for the word 'Radioactive': Carbon-14 is radioactive, and carbon-12 is not."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Radiation is energy that travels out from a source, such as light or the rays from an unstable nucleus.",
+   "example": "A radioactive atom gives out radiation when its nucleus changes.",
+   "art": "A simple labelled picture for the word 'Radiation': A radioactive atom gives out radiation when its nucleus changes."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "A half-life is the time in which half of a crowd of unstable atoms or particles has changed.",
+   "example": "The half-life of carbon-14 is about 5,730 years.",
+   "art": "A simple labelled picture for the word 'Half-life': The half-life of carbon-14 is about 5,730 years."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "Gravity is the pull between things that have mass, and science has no final answer on why it exists.",
+   "example": "Gravity squeezes a dying star into a white dwarf or a neutron star.",
+   "art": "A simple labelled picture for the word 'Gravity': Gravity squeezes a dying star into a white dwarf or a neutron star."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is a group of atoms joined together that acts as one piece.",
+   "example": "Two hydrogen atoms and one oxygen atom make one water molecule.",
+   "art": "A simple labelled picture for the word 'Molecule': Two hydrogen atoms and one oxygen atom make one water molecule."
+  },
+  {
+   "term": "Space (empty space)",
+   "meaning": "Space is the room where things can sit and move, and science has no final answer on what space is.",
+   "example": "Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields.",
+   "art": "A simple labelled picture for the word 'Space (empty space)': Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields."
   },
   {
    "term": "Paramanu",
-   "meaning": "The Sanskrit word for the smallest piece of matter in the old Indian schools of Vaisheshika and Jain thought.",
+   "meaning": "Paramanu is the Sanskrit word for the smallest piece of matter in the old Indian schools of Vaisheshika and Jain thought.",
    "example": "Kanada's school taught that the world is made of paramanu.",
    "art": "A simple labelled picture for the word 'Paramanu': Kanada's school taught that the world is made of paramanu."
   },
   {
    "term": "Kolam",
-   "meaning": "A pattern drawn on the ground with rice flour, built from dots and lines.",
+   "meaning": "A kolam is a pattern drawn on the ground with rice flour, built from dots and lines.",
    "example": "A kolam of fifteen dots stays a pattern even if you cannot pick up the pattern itself.",
    "art": "A simple labelled picture for the word 'Kolam': A kolam of fifteen dots stays a pattern even if you cannot pick up the pattern itself."
-  },
-  {
-   "term": "Space (empty space)",
-   "meaning": "A word that sounds exact but is not. We use it for the room where things can sit and move. Science has no final answer on what space is, and you can question it.",
-   "example": "Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields.",
-   "art": "A simple labelled picture for the word 'Space (empty space)': Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields."
-  },
-  {
-   "term": "Energy",
-   "meaning": "A word we use for what it takes to make something change or move. Science has no single final definition of energy, but scientists can count how much is there before and after a change.",
-   "example": "A cricket ball in flight has energy of movement.",
-   "art": "A simple labelled picture for the word 'Energy': A cricket ball in flight has energy of movement."
-  },
-  {
-   "term": "Molecule",
-   "meaning": "A group of atoms joined together that acts as one piece.",
-   "example": "Two hydrogen atoms and one oxygen atom make one water molecule.",
-   "art": "A simple labelled picture for the word 'Molecule': Two hydrogen atoms and one oxygen atom make one water molecule."
-  },
-  {
-   "term": "Microwave",
-   "meaning": "A radio wave of short length, used in kitchen ovens and in some telescopes.",
-   "example": "In 1947 microwaves were used to measure the hydrogen atom's small shift.",
-   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to measure the hydrogen atom's small shift."
-  },
-  {
-   "term": "Electromagnetic wave",
-   "meaning": "A wave of electric and magnetic fields. Light, radio waves and microwaves are all kinds.",
-   "example": "The 21 centimetre wave from hydrogen is an electromagnetic wave.",
-   "art": "A simple labelled picture for the word 'Electromagnetic wave': The 21 centimetre wave from hydrogen is an electromagnetic wave."
-  },
-  {
-   "term": "Frequency",
-   "meaning": "How many times a wave or a swing repeats each second.",
-   "example": "An ammonia molecule flips inside out about 24 billion times a second.",
-   "art": "A simple labelled picture for the word 'Frequency': An ammonia molecule flips inside out about 24 billion times a second."
-  },
-  {
-   "term": "Gravity",
-   "meaning": "The pull between things that have mass. Science has no final answer on why it exists, but we can measure it.",
-   "example": "Gravity squeezes a dying star into a white dwarf or a neutron star.",
-   "art": "A simple labelled picture for the word 'Gravity': Gravity squeezes a dying star into a white dwarf or a neutron star."
-  },
-  {
-   "term": "Density",
-   "meaning": "How much mass sits in a given space, such as a cubic centimetre.",
-   "example": "A teaspoon of a white dwarf has a very high density.",
-   "art": "A simple labelled picture for the word 'Density': A teaspoon of a white dwarf has a very high density."
-  },
-  {
-   "term": "Inertia",
-   "meaning": "The way a thing keeps on as it is, unless something changes it. A heavy thing has more.",
-   "example": "A heavy cart is harder to start than a light one.",
-   "art": "A simple labelled picture for the word 'Inertia': A heavy cart is harder to start than a light one."
-  },
-  {
-   "term": "Radiation",
-   "meaning": "Energy that travels out from a source, such as light or the rays from an unstable nucleus.",
-   "example": "A radioactive atom gives out radiation when its nucleus changes.",
-   "art": "A simple labelled picture for the word 'Radiation': A radioactive atom gives out radiation when its nucleus changes."
   }
  ],
  "experiments": [
@@ -1313,7 +1313,7 @@
        ]
       }
      ],
-     "parent": "An 8 metre hall gives 8,000 millimetres divided by 100,000, which is 0.08 millimetre. The ratio is a rough one, since an atom has no sharp edge."
+     "parent": "An 8 metre hall gives 8,000 millimetres divided by 100,000, which is 0.08 millimetre. The ratio is a rough one, since an atom has no sharp edge. The lesson gives the ratio as a range, about 60,000 to 1 lakh, so we use 1 lakh to keep the sum easy."
     },
     {
      "id": "s7",
@@ -1436,7 +1436,7 @@
      "id": "a1s4",
      "mins": 4,
      "do": "Draw the three strings as three necklaces and write the total charge under each. Write one sentence that says why the quarks inside a proton must add up to a whole amount.",
-     "say": "Draw all three necklaces, with the charges. Why do the charges of three quarks add up to whole amounts, though each quark has a part of one electron's worth of charge?",
+     "say": "Draw all three necklaces, with the charges. Each quark has only a part of one electron's worth of charge. Why do three of them still add up to a whole amount?",
      "kid": "Draw your three necklaces. Write the total charge under each.",
      "adult": false,
      "think": "Quarks have parts of one electron's worth of charge, yet nobody has found one alone. What does that tell you?"
@@ -1754,7 +1754,7 @@
        ]
       }
      ],
-     "parent": "About 3 rounds give 12.5 in 100, so about 17,190 years, which is about 17,000. For free neutrons one round is about 10 minutes, and after 3 rounds, 30 minutes, about 12 in 100 are left.",
+     "parent": "About 3 rounds give 12.5 in 100, so about 17,190 years, which is about 17,000. For free neutrons one round is about 10 minutes, and after 3 rounds, 30 minutes, about 12 in 100 are left. The free neutron in the lesson lasts about 15 minutes on average. That matches a half-life of about 10 minutes, since the average is longer than the half-life.",
      "think": "Carbon-14 dating uses a ladder of halvings. What would limit the age of seeds that this method can date?"
     }
    ]
@@ -2065,13 +2065,13 @@
      "p": "Neon has 10 protons. A neutral neon atom with 12 neutrons has how many electrons?",
      "opts": [
       "12",
-      "10",
       "22",
+      "10",
       "2"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A neutral atom has as many electrons as protons, so 10. The neutrons are in the nucleus and do not change the charge.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -2080,14 +2080,14 @@
       "0"
      ],
      "why": "Each proton is +1 and each electron is −1. 8 − 8 = 0, so the atom is neutral.",
-     "outcome": 0
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A chlorine atom that gains an electron also gains a proton.",
      "a": false,
      "why": "False. An ion forms when electrons come or go. The number of protons never changes in this, so the atom stays chlorine.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -2125,7 +2125,7 @@
      ],
      "a": "as given",
      "why": "Compare protons with electrons. Equal means neutral. Fewer electrons means positive. More electrons means negative.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "match",
@@ -2150,7 +2150,7 @@
      ],
      "a": "as given",
      "why": "The number of protons names the element, whatever the neutrons and electrons.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "order",
@@ -2162,7 +2162,7 @@
       "A carbon atom"
      ],
      "why": "An electron is far lighter than a proton. A helium atom holds 2 protons and 2 neutrons, and a carbon atom holds 6 and 6.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "write",
@@ -2170,14 +2170,14 @@
      "lines": 2,
      "a": "The proton is far heavier than the electron, so the electron adds almost nothing. The weight sits in the nucleus.",
      "why": "A strong answer compares the two pieces and says where the weight is.",
-     "outcome": 2
+     "outcome": 1
     },
     {
      "t": "draw",
      "p": "Draw bead models of helium and oxygen. Show how many beads of each colour, and where each colour goes.",
      "a": "Helium: 2 red and 2 white in a small centre, 2 black spread round it. Oxygen: 8 red and 8 white in the centre, 8 black round it.",
      "why": "Both use the same three colours. Only the counts change, and the red and white pieces share the centre.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "perspective",
@@ -2195,27 +2195,27 @@
      "ask": "Which sentence would you put in a school book, and why?",
      "a": "Answers vary. Both views agree on the sizes. They differ on whether the word 'empty' hides something that is really there.",
      "why": "Neither view is wrong about the numbers. The question is about the word 'empty'.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "count",
      "p": "A hydrogen atom is 50 metres wide. Its proton is 100,000 times narrower. How many tenths of a millimetre is that?",
      "a": "5",
      "why": "50 metres is 50,000 millimetres. 50,000 ÷ 100,000 is 0.5 millimetre, which is 5 tenths.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "In the quark picture, what is the difference between a proton and a neutron?",
      "opts": [
       "The neutron holds an electron",
-      "The proton holds no quarks",
+      "One quark is up in one and down in the other",
       "The neutron holds one more proton",
-      "One quark is up in one and down in the other"
+      "The proton holds no quarks"
      ],
-     "a": 3,
+     "a": 1,
      "why": "A proton is up, up, down and a neutron is up, down, down. They differ in one quark. There is no electron or extra proton inside.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "fill",
@@ -2224,34 +2224,28 @@
       "3"
      ],
      "why": "+2 + 2 − 1 = 3 thirds, which is one whole amount.",
-     "outcome": 3
+     "outcome": 5
     },
     {
-     "t": "mcq",
-     "p": "A flame turns yellow when common salt is put in it. What does the yellow light tell us?",
-     "opts": [
-      "Sodium atoms are present",
-      "The flame is cold",
-      "Salt is made of hydrogen",
-      "The light came from a star"
-     ],
-     "a": 0,
-     "why": "Sodium atoms give out light at a yellow colour of their own. The colour is a fingerprint of the atom.",
-     "outcome": 4
+     "t": "truefalse",
+     "p": "Two different elements can give out exactly the same set of coloured lines.",
+     "a": false,
+     "why": "False. No other element gives the same set of colours as hydrogen, so the colours name the atom.",
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "If two careful ways of measuring disagree, one of them must have been careless.",
      "a": false,
      "why": "False. Both may be careful and still miss something, as in the argument over timing a free neutron. The gap itself is the news.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Proton, neutron, electron, nucleus.",
      "a": "The nucleus, because it is a group made of protons and neutrons, while the other three are single pieces of an atom.",
      "why": "A nucleus is built from protons and neutrons. The others are the pieces.",
-     "outcome": 0
+     "outcome": 1
     }
    ]
   },
@@ -2266,14 +2260,14 @@
      "t": "mcq",
      "p": "Carbon-14 has 6 protons. How many neutrons does it have?",
      "opts": [
-      "6",
-      "14",
       "8",
+      "14",
+      "6",
       "20"
      ],
-     "a": 2,
+     "a": 0,
      "why": "The number after the name is protons plus neutrons. 14 − 6 = 8.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -2282,26 +2276,26 @@
       "20"
      ],
      "why": "37 − 17 = 20.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "Hydrogen and deuterium have the same number of protons.",
      "a": true,
      "why": "True. Deuterium is hydrogen with one neutron added, so the protons are the same and it is still hydrogen.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "order",
-     "p": "Put these in order of width, from the narrowest to the widest.",
+     "p": "Put these in order from the least charge to the most charge.",
      "a": [
-      "A proton",
-      "A hydrogen atom",
-      "A red blood cell",
-      "A human hair"
+      "A down quark",
+      "A neutron",
+      "An up quark",
+      "A proton"
      ],
-     "why": "A proton is about a femtometre across and an atom about a tenth of a nanometre. A red blood cell is a few thousandths of a millimetre, and a hair about 0.08 millimetre.",
-     "outcome": 2
+     "why": "A down quark has minus one-third. A neutron has none. An up quark has plus two-thirds, and a proton has plus one whole amount.",
+     "outcome": 3
     },
     {
      "t": "match",
@@ -2326,7 +2320,7 @@
      ],
      "a": "as given",
      "why": "Add thirds: up is +2 and down is −1. So uud is +3 thirds, udd is 0, ddd is −3 thirds and uuu is +6 thirds.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "sort",
@@ -2355,7 +2349,7 @@
      ],
      "a": "as given",
      "why": "Only the number of protons names an element. Neutron numbers can differ in the same element.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "write",
@@ -2363,27 +2357,27 @@
      "lines": 2,
      "a": "Gold's, 5 times bigger. Hydrogen's is 0.08 millimetre and gold's is 0.4 millimetre, and 0.4 ÷ 0.08 = 5.",
      "why": "8,000 mm ÷ 100,000 = 0.08 mm. 8,000 mm ÷ 20,000 = 0.4 mm. 100,000 ÷ 20,000 = 5.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
      "p": "A cube 10 centimetres wide is cut into cubes 1 millimetre wide. How many small cubes are there?",
      "opts": [
-      "1,000,000",
-      "1,000",
       "10,000",
+      "1,000",
+      "1,000,000",
       "100,000"
      ],
-     "a": 0,
+     "a": 2,
      "why": "10 centimetres is 100 millimetres. 100 × 100 × 100 is 1,000,000.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw a neutron turning into a proton, with its quarks and their charges before and after.",
      "a": "Before: up, down, down, with +2, −1, −1 thirds, total 0. After: up, up, down, with total +1. An electron and a neutrino leave, and the electron carries −1.",
      "why": "Charge stays balanced: +1 in the proton and −1 in the electron make 0, the neutron's charge.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2401,49 +2395,49 @@
      "ask": "What would you test first, and why?",
      "a": "Answers vary. A good answer picks a test that could show a hidden fault in one method. Examples are a trap with different walls or a beam with a different counter.",
      "why": "Neither team is known to be wrong. A sensible plan tests the weakest step in each method.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "count",
-     "p": "A magnesium ion has 12 protons and 10 electrons. Count one electron's worth of charge as 1. What is its charge? Write +2 as 2.",
+     "p": "A magnesium ion has 12 protons and 10 electrons. What is its charge, counting one electron's worth as 1?",
      "a": "2",
      "why": "12 − 10 = 2, so the ion carries two electrons' worth of positive charge.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "truefalse",
-     "p": "A star's colour lines depend only on which atoms it holds, and not on how hot it is.",
-     "a": false,
-     "why": "False. Heat strips electrons off atoms and changes which lines show. So the lines tell both the atoms and the heat.",
-     "outcome": 4
+     "p": "The light of a star can tell us both which atoms it holds and how hot the star is.",
+     "a": true,
+     "why": "True. The set of colours names the atoms, and the colours of a star's light also tell how hot the star is.",
+     "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "Hydrogen's red line is seen at a longer wavelength in a distant galaxy. What is the best reading?",
+     "p": "A galaxy billions of years away gives out hydrogen's own set of colours. What does that tell us?",
      "opts": [
-      "Hydrogen there is a different kind of atom",
-      "That galaxy holds no hydrogen",
-      "The telescope bent the red line",
-      "Space stretched the light, but the atoms are alike"
+      "Atoms there have no electrons",
+      "Atoms there are built from the same pieces as atoms here",
+      "That galaxy is made of gold",
+      "Hydrogen is rare in galaxies"
      ],
-     "a": 3,
-     "why": "The pattern of lines is the same, only moved towards red. The pattern shows the atom is hydrogen, and the shift shows the stretching of space.",
-     "outcome": 4
+     "a": 1,
+     "why": "Light carries the fingerprint of its atoms. The same fingerprint far away means the same counted pieces.",
+     "outcome": 6
     },
     {
      "t": "write",
      "p": "Gold and oxygen are made of the same three pieces. Explain how they can still be different, without using the word 'special'.",
      "lines": 2,
-     "a": "They differ in how many of each piece they hold and how the pieces sit. Gold has 79 protons and oxygen has 8, and the electrons arrange differently.",
-     "why": "A strong answer names the count and the arrangement as the difference.",
-     "outcome": 0
+     "a": "They differ in the counts. Gold has 79 protons and oxygen has 8, with matching electrons, and no special piece is added to either.",
+     "why": "A strong answer names the count of protons as the difference and says that the same three pieces are used.",
+     "outcome": 3
     },
     {
      "t": "odd",
      "p": "Which one is settled, and the others open? Neutron life in two tests, proton decay, protons in gold, equal and opposite charges.",
      "a": "How many protons a gold atom has, because that is settled by counting. The others are open questions.",
      "why": "Gold has 79 protons, found by many methods. The other three are things scientists still do not know.",
-     "outcome": 5
+     "outcome": 7
     }
    ]
   },
@@ -2465,7 +2459,7 @@
      ],
      "a": 1,
      "why": "150 m is 150,000 mm. 150,000 ÷ 100,000 = 1.5 mm. The other answers divide by the wrong power of ten.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "fill",
@@ -2474,7 +2468,7 @@
       "15"
      ],
      "why": "100,000 has 5 zeros. Multiplying three of them gives 5 + 5 + 5 = 15 zeros.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "mcq",
@@ -2487,7 +2481,7 @@
      ],
      "a": 3,
      "why": "Free particles are found only with whole amounts. Quarks carry thirds, but only inside groups that add up to whole amounts.",
-     "outcome": 0
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2495,7 +2489,7 @@
      "lines": 2,
      "a": "They have the same number of protons, so they have the same number of electrons when neutral. The electrons decide how an atom joins with others, so the chemistry is the same.",
      "why": "A strong answer says that chemistry depends on electrons, which depend on protons, and not on neutrons.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "order",
@@ -2508,7 +2502,7 @@
       "Name the atoms"
      ],
      "why": "You must collect the light before you can spread it. You find the lines before you can match them. The match comes last, and then you can name the atoms.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "match",
@@ -2533,14 +2527,14 @@
      ],
      "a": "as given",
      "why": "A plus sign means fewer electrons than protons. A minus sign means more. The number shows how many.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "truefalse",
      "p": "A neutron contains an electron, because an electron comes out when a free neutron changes.",
      "a": false,
      "why": "False. The electron is made in the change. Before it, the neutron holds only quarks.",
-     "outcome": 3
+     "outcome": 5
     },
     {
      "t": "perspective",
@@ -2558,15 +2552,15 @@
      "ask": "What would you tell a child who asks how big a proton is?",
      "a": "Answers vary. A good answer gives the number and says what it means: the size of the charge cloud measured by bounce tests, not a hard edge.",
      "why": "Both views fit the data. They differ in what 'size' should mean for a thing with no edge.",
-     "outcome": 2
+     "outcome": 5
     },
     {
      "t": "write",
      "p": "How could you test if a proton has parts inside? Say what you would fire and what you would look for.",
      "lines": 2,
-     "a": "Fire fast electrons at protons and count how they bounce at each angle. If the proton has hard points inside, some electrons will bounce back at wide angles.",
-     "why": "Bounce tests are how a hard centre was found in gold atoms and parts inside protons.",
-     "outcome": 3
+     "a": "Fire fast electrons at protons and count how they bounce at each angle. If there are hard points inside, some electrons bounce sharply away.",
+     "why": "Bounce tests are how quarks were found inside protons, from 1968 at Stanford.",
+     "outcome": 5
     },
     {
      "t": "mcq",
@@ -2579,21 +2573,21 @@
      ],
      "a": 0,
      "why": "One line can match by chance, as helium and sodium have lines near each other. A whole fingerprint is the proof.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "count",
-     "p": "A cube 1 centimetre wide is cut into cubes 0.1 millimetre wide. How many small cubes fit in it?",
-     "a": "1000000",
-     "why": "1 cm is 100 × 0.1 mm. 100 × 100 × 100 = 1,000,000.",
-     "outcome": 2
+     "p": "A cube 1 centimetre wide is cut into cubes 0.2 millimetre wide. How many small cubes fit in it?",
+     "a": "125000",
+     "why": "1 cm is 10 mm, and 10 ÷ 0.2 = 50 cubes along each edge. 50 × 50 × 50 = 125,000.",
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw a hydrogen atom across an 8 metre hall. Show the proton, its thickness, and where the electron is.",
      "a": "A long line labelled 8 m. A tiny dot at the middle, labelled 0.08 millimetre, about a hair. A faint mist along the whole line for the electron.",
      "why": "The proton is one hair in the middle and the electron is a faint cloud through the whole hall.",
-     "outcome": 2
+     "outcome": 4
     },
     {
      "t": "fill",
@@ -2602,7 +2596,7 @@
       "24"
      ],
      "why": "34 − 10 = 24.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "mcq",
@@ -2615,19 +2609,32 @@
      ],
      "a": 2,
      "why": "Only a change in protons changes the element. Neutrons give isotopes and electrons give ions.",
-     "outcome": 1
+     "outcome": 3
     },
     {
      "t": "truefalse",
-     "p": "A hotter star made of the same atoms shows exactly the same lines as a cooler one.",
+     "p": "A proton has been seen falling apart in the great water tanks.",
      "a": false,
-     "why": "False. Heat changes which lines are strong, because it strips electrons off atoms.",
-     "outcome": 4
+     "why": "False. In more than twenty years of watching, no clear case has been seen, so protons last longer than the searches can reach.",
+     "outcome": 7
     }
    ]
   }
  ],
  "quiz": [
+  {
+   "t": "mcq",
+   "p": "Two balloons are rubbed the same way on dry hair and hung side by side. They swing apart. What does that show?",
+   "opts": [
+    "They are neutral",
+    "They carry different kinds of charge",
+    "They carry the same kind of charge",
+    "Both carry only positive charge"
+   ],
+   "a": 2,
+   "why": "The same kinds of charge push apart, and different kinds pull together. A neutral balloon would not swing away.",
+   "outcome": 0
+  },
   {
    "t": "mcq",
    "p": "Which piece of an atom carries no electric charge?",
@@ -2639,33 +2646,46 @@
    ],
    "a": 0,
    "why": "Only the neutron has no charge. An electron is negative and a proton is positive. A nucleus holds protons, so it is positive.",
-   "outcome": 0
+   "outcome": 1
   },
   {
    "t": "mcq",
    "p": "Why does almost all of an atom's weight sit in its nucleus?",
    "opts": [
     "Electrons are heavier but there are fewer of them",
-    "Protons and neutrons are far heavier than electrons",
+    "Gravity pulls the electrons' weight into the centre",
     "The nucleus is wider than the electron cloud",
-    "Gravity pulls the electrons' weight into the centre"
+    "Protons and neutrons are far heavier than electrons"
+   ],
+   "a": 3,
+   "why": "The heavy pieces, the protons and neutrons, are in the nucleus. An electron is far lighter. The cloud sets the width, and the nucleus sets the weight.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "An oil drop carries the charge of 4 electrons. Which charge could another drop carry?",
+   "opts": [
+    "2 and a half electrons' worth",
+    "6 electrons' worth",
+    "3 and a half electrons' worth",
+    "a quarter of an electron's worth"
    ],
    "a": 1,
-   "why": "The heavy pieces, the protons and neutrons, are in the nucleus. An electron is far lighter. The cloud sets the width, and the nucleus sets the weight.",
+   "why": "Charge comes only in whole numbers of the smallest amount. A drop can carry 6 of them, and never half of one.",
    "outcome": 2
   },
   {
    "t": "mcq",
    "p": "An atom has 9 protons, 10 neutrons and 10 electrons. What is it?",
    "opts": [
-    "A neutral fluorine atom",
+    "A fluorine atom with one extra electron, so a negative ion",
     "A neon atom",
     "A positive ion of fluorine",
-    "A fluorine atom with one extra electron, so a negative ion"
+    "A neutral fluorine atom"
    ],
-   "a": 3,
+   "a": 0,
    "why": "Nine protons make it fluorine. Ten electrons is one more than the protons, so it carries one electron's worth of negative charge. The neutrons do not change the charge.",
-   "outcome": 1
+   "outcome": 3
   },
   {
    "t": "mcq",
@@ -2678,72 +2698,59 @@
    ],
    "a": 2,
    "why": "The number of protons names the element. A different number of neutrons gives an isotope of the same element. An ion would need a different number of electrons.",
-   "outcome": 1
+   "outcome": 3
   },
   {
    "t": "mcq",
    "p": "A hydrogen atom is 100,000 times wider than its proton. Stretched to 4 metres, how wide is the proton?",
    "opts": [
     "4 millimetres, as wide as a grain of rice",
-    "0.4 millimetre, as wide as a pencil dot",
+    "0.04 millimetre, thinner than a hair",
     "40 millimetres, as wide as a bangle",
-    "0.04 millimetre, thinner than a hair"
+    "0.4 millimetre, as wide as a pencil dot"
    ],
-   "a": 3,
+   "a": 1,
    "why": "4 metres is 4,000 millimetres. 4,000 divided by 100,000 is 0.04. The other answers divide by 1,000 or 10,000 or less.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A cube gets 10 times narrower in every direction. How many times less room does it take?",
-   "opts": [
-    "1,000 times less",
-    "10 times less",
-    "30 times less",
-    "100 times less"
-   ],
-   "a": 0,
-   "why": "Room depends on length, width and height. 10 × 10 × 10 is 1,000. Choosing 10 or 30 counts only one direction.",
-   "outcome": 2
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "If atoms are mostly empty, why can you not push your hand through a wall?",
    "opts": [
     "The gaps in the wall are too small for a hand",
-    "The electron clouds of hand and wall push apart",
+    "Empty space is hard when it is squeezed",
     "The nuclei of the wall touch your hand",
-    "Empty space is hard when it is squeezed"
+    "The electron clouds of hand and wall push apart"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Your hand never touches the wall. The electrons of each push on the electrons of the other. Nuclei are far too small and far away to be touched.",
-   "outcome": 2
+   "outcome": 4
   },
   {
    "t": "mcq",
    "p": "Up quarks carry +2 thirds and down quarks −1 third. Which three make a particle with no charge?",
    "opts": [
     "Two up and one down",
-    "Three down",
     "One up and two down",
+    "Three down",
     "Three up"
    ],
-   "a": 2,
+   "a": 1,
    "why": "One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole amount. Three down give −3 thirds. Three up give +6 thirds.",
-   "outcome": 3
+   "outcome": 5
   },
   {
    "t": "mcq",
    "p": "When a free neutron turns into a proton, what changes inside it?",
    "opts": [
-    "An electron that was inside it comes out",
+    "A down quark turns into an up quark",
     "A proton is added to it",
     "Its quarks are swapped for electrons",
-    "A down quark turns into an up quark"
+    "An electron that was inside it comes out"
    ],
-   "a": 3,
+   "a": 0,
    "why": "One down quark becomes an up quark. The electron that leaves is made at the moment of the change, and was not there before.",
-   "outcome": 3
+   "outcome": 5
   },
   {
    "t": "mcq",
@@ -2751,38 +2758,12 @@
    "opts": [
     "The star is hotter than the lamp",
     "The telescope made hydrogen atoms",
-    "The star holds hydrogen atoms",
-    "The star is a lamp of hydrogen gas"
+    "The star is a lamp of hydrogen gas",
+    "The star holds hydrogen atoms"
    ],
-   "a": 2,
-   "why": "Each kind of atom gives its own set of lines. A match means that atom is there. The lines alone do not tell the heat.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "A friend thinks atoms in a far galaxy might be built differently from ours. What is the best test?",
-   "opts": [
-    "Compare its light colours with atoms in a laboratory",
-    "Weigh a sample of the galaxy",
-    "Ask which galaxy is the oldest",
-    "Count the stars in the galaxy"
-   ],
-   "a": 0,
-   "why": "Light carries the fingerprint of the atoms that made it. If the lines match those made on Earth, the atoms are alike. Weighing a galaxy is not possible.",
-   "outcome": 4
-  },
-  {
-   "t": "mcq",
-   "p": "Two careful teams time one kind of particle. Their answers differ by more than their errors. What is the best next step?",
-   "opts": [
-    "Average the two and call it settled",
-    "Look for a hidden fault or a new effect in each method",
-    "Trust the newer team",
-    "Drop the team with the longer time"
-   ],
-   "a": 1,
-   "why": "A gap larger than the errors means something is not understood. Averaging, trusting one team or dropping one hides the puzzle, and a puzzle is how science moves on.",
-   "outcome": 5
+   "a": 3,
+   "why": "Each kind of atom gives its own set of colours, like a fingerprint. A match means that atom is there.",
+   "outcome": 6
   },
   {
    "t": "mcq",
@@ -2790,25 +2771,12 @@
    "opts": [
     "How many protons a gold atom has",
     "What charge a neutron carries",
-    "Whether a proton is heavier than an electron",
-    "Why the electron and the proton have exactly opposite charges"
-   ],
-   "a": 3,
-   "why": "Both charges are measured very precisely, and no accepted theory explains why they cancel. The other three are settled by counting and measuring.",
-   "outcome": 5
-  },
-  {
-   "t": "mcq",
-   "p": "A sodium atom loses one electron. What happens to its number of protons?",
-   "opts": [
-    "It falls to 10",
-    "It rises to 12",
-    "It stays at 11",
-    "It changes to 0"
+    "Why the electron and the proton have exactly opposite charges",
+    "Whether a proton is heavier than an electron"
    ],
    "a": 2,
-   "why": "Only electrons come and go in an ion. The protons are in the nucleus and keep the atom sodium.",
-   "outcome": 1
+   "why": "Both charges are measured very precisely, and no accepted theory explains why they cancel. The other three are settled by counting and measuring.",
+   "outcome": 7
   }
  ],
  "maths": [
@@ -2854,7 +2822,7 @@
    "art": "A hand holding the zari border of a silk sari up to a window, with a gold chain beside it."
   },
   {
-   "text": "Rub a plastic comb on dry hair, then hold it over small bits of paper. Notice that the paper jumps to the comb. Electrons moved from the hair to the comb, so the comb has a charge.",
+   "text": "Rub a plastic comb on dry hair, then hold it over small bits of paper. Notice that the paper jumps to the comb before it touches. The rubbing left electric charge on the comb, and charge pulls without touching.",
    "art": "A comb picking up small paper bits above a table, with a child watching."
   },
   {
@@ -2946,6 +2914,14 @@
   {
    "q": "What makes one element different from another?",
    "a": "The number of protons in each atom."
+  },
+  {
+   "q": "What do we call a thing that holds equal amounts of both kinds of charge?",
+   "a": "Neutral."
+  },
+  {
+   "q": "We cannot pour charge into a cup. How do we know it is there?",
+   "a": "By what it does: it pushes or pulls without touching."
   }
  ],
  "warm": {
@@ -3061,7 +3037,7 @@
    ]
   ]
  },
- "cards_mins": 20,
+ "cards_mins": 25,
  "song": {
   "topic_level": "sci.the-very-small.L5",
   "title": "Why the Very Small Is Strange",
