@@ -162,9 +162,30 @@ const trackName = () => {
             .filter(Boolean)
             .join(", ") || BOARDN[b]);
 };
+// Plan settings: the track, changed right here (no trip back through set-up). The plan is built again from the same choices.
 function trackCard() {
-  const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${S.unschool ? intBox() : bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  const isB = ["ncert", "cambridge", "nios"].includes(S.board),
+    cur = S.unschool ? "unschool" : isB ? "board" : S.board === "waldorf" ? "waldorf" : "combined",
+    names = { board: "Board", combined: "DeepKids", unschool: "Unschooling" };
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><div class="seg">${Object.entries(names)
+    .map(([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`)
+    .join("")}</div><p class="xs muted">${TRACK_SAY[cur]}</p>${
+    isB
+      ? `<div class="row chips">${[
+          ["ncert", "NCERT / CBSE"],
+          ["cambridge", "Cambridge Primary"],
+          ["nios", "NIOS"],
+        ]
+          .map(([k, n]) => `<button type="button" class="chip" aria-pressed="${S.board === k}" data-act="trackboard" data-b="${k}">${S.board === k ? "✓ " : ""}${n}</button>`)
+          .join("")}</div>`
+      : ""
+  }${S.unschool ? intBox() : bandNote(boardsOn())}</div></section>`;
+}
+// builds the plan again from the same choices with the track (or board) changed, and stays on this page
+function trackApply(d) {
+  ob = { d };
+  obBuild(true);
+  render();
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(

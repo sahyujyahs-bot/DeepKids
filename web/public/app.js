@@ -15802,9 +15802,30 @@ const trackName = () => {
             .filter(Boolean)
             .join(", ") || BOARDN[b]);
 };
+// Plan settings: the track, changed right here (no trip back through set-up). The plan is built again from the same choices.
 function trackCard() {
-  const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${S.unschool ? intBox() : bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  const isB = ["ncert", "cambridge", "nios"].includes(S.board),
+    cur = S.unschool ? "unschool" : isB ? "board" : S.board === "waldorf" ? "waldorf" : "combined",
+    names = { board: "Board", combined: "DeepKids", unschool: "Unschooling" };
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><div class="seg">${Object.entries(names)
+    .map(([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`)
+    .join("")}</div><p class="xs muted">${TRACK_SAY[cur]}</p>${
+    isB
+      ? `<div class="row chips">${[
+          ["ncert", "NCERT / CBSE"],
+          ["cambridge", "Cambridge Primary"],
+          ["nios", "NIOS"],
+        ]
+          .map(([k, n]) => `<button type="button" class="chip" aria-pressed="${S.board === k}" data-act="trackboard" data-b="${k}">${S.board === k ? "✓ " : ""}${n}</button>`)
+          .join("")}</div>`
+      : ""
+  }${S.unschool ? intBox() : bandNote(boardsOn())}</div></section>`;
+}
+// builds the plan again from the same choices with the track (or board) changed, and stays on this page
+function trackApply(d) {
+  ob = { d };
+  obBuild(true);
+  render();
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -20694,9 +20715,9 @@ function accountCard() {
        : ""
    }</section>`;
 }
-function startOnboarding() {
-  ob = {
-    d: JSON.parse(
+// the family's set-up as it stands now, to change a part of it (here, or in Plan settings) and build the plan again
+const obFromPlan = () =>
+  JSON.parse(
       JSON.stringify({
         child: S.child,
         age: S.age,
@@ -20711,8 +20732,9 @@ function startOnboarding() {
         hpd: S.hpd || DEF_HPD,
         mode: S.mode || (S.plus ? "booksplus" : "books"),
       }),
-    ),
-  };
+    );
+function startOnboarding() {
+  ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
     try {
@@ -20765,14 +20787,29 @@ const obTrack = (d) => {
     cur = d.unschool ? "unschool" : isB ? "board" : d.board,
     say = cur === "combined" ? TRACK_SAY.combined + " Recommended." : TRACK_SAY[cur];
   // Waldorf is not offered to new families for now; a family already on it keeps its button
-  return `<div class="field"><span>Choose your track</span><div class="seg">${[
+  const CARD = {
+    board: ["Board", "Follow NCERT, Cambridge or NIOS chapter by chapter, made deeper."],
+    combined: ["DeepKids", "Our own lessons by topic and level, planned for every day. Recommended."],
+    unschool: ["Unschooling", "No fixed timetable. Choose what your child is curious about."],
+  };
+  const cards = `<div class="trackcards">${[
+    ["board", 'data-obtrack="board"'],
+    ["combined", 'data-b="combined" data-way="deep"'],
+    ["unschool", 'data-b="combined" data-way="unschool"'],
+  ]
+    .map(
+      ([k, a]) =>
+        `<button type="button" class="trackcard" aria-pressed="${cur === k}" ${a}><b>${CARD[k][0]}</b><span>${CARD[k][1]}</span></button>`,
+    )
+    .join("")}</div>`;
+  return `<div class="field"><span>Choose your track</span>${cards}<div class="seg trackseg">${[
     ["board", 'data-obtrack="board"', "Board"],
     ["combined", 'data-b="combined" data-way="deep"', "DeepKids"],
     ["unschool", 'data-b="combined" data-way="unschool"', "Unschooling"],
     ...(d.board === "waldorf" ? [["waldorf", 'data-b="waldorf"', "Waldorf"]] : []),
   ]
     .map(([k, a, n]) => `<button type="button" aria-pressed="${cur === k}" ${a}>${n}</button>`)
-    .join("")}</div><span class="xs muted">${say}</span></div>
+    .join("")}</div><span class="xs muted tracksay">${say}</span></div>
     ${
       isB
         ? `<div class="field"><span>Which board?</span><div class="row chips">${[
@@ -20912,12 +20949,31 @@ const obInterests = (d) => {
    )}
    <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
+// wide screens: what has been chosen so far, kept beside the questions
+function obSide(d) {
+  const isB = ["ncert", "cambridge", "nios"].includes(d.board),
+    track = d.unschool ? "Unschooling" : isB ? "Board" : d.board === "combined" ? "DeepKids" : "",
+    day = d.unschool
+      ? "Two topics a day from what your child loves, plus a game, something to make and something new."
+      : isB
+        ? "Your board's chapters, planned day by day, with extra depth, activities and games."
+        : d.board === "combined"
+          ? "Each day: a lesson with its story, an activity or experiment, and a game."
+          : "";
+  return `<span class="eyebrow">Your plan so far</span>
+   <h2 class="obsn">${esc(d.child || "Your child")}${d.age ? ", age " + d.age : ""}</h2>
+   <dl class="obsl"><dt>Track</dt><dd>${track || "Not chosen yet"}</dd>${
+     !d.unschool && d.board && d.board !== "none" ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>` : ""
+   }${d.unschool && (d.interests || []).length ? `<dt>Curious about</dt><dd>${(d.interests || []).length} picked</dd>` : ""}</dl>
+   ${day ? `<p class="sm"><b>What a day looks like.</b> ${day}</p>` : ""}
+   <p class="sm muted"><b>Why we ask.</b> Age sets the starting level. You can change anything later, any time.</p>`;
+}
 function viewOnboarding() {
   const d = ob.d;
   d.boards = d.boards || (["ncert", "cambridge", "nios"].includes(d.board) ? [d.board] : []);
   d.picked = d.picked || {};
   if (ob.quiz) return fxObQuiz();
-  return `<div class="ob"><h1>Let's plan a year of learning at home</h1>${acctLine()}<div class="field"><label for="obName">Who is learning?</label><input class="inp" id="obName" maxlength="40" value="${esc(d.child || "")}" placeholder="Child's name, like Aarav"></div><div class="field"><span>Age</span><div class="ages">${[5, 6, 7, 8, 9, 10, 11].map((a) => `<button type="button" aria-pressed="${d.age === a}" data-age="${a}">${a}</button>`).join("")}</div></div>${obTrack(d)}${d.unschool ? obInterests(d) : obSubjClass(d)}${fxObNav(`Build my plan${icon("next")}`)}</div>`;
+  return `<div class="ob"><aside class="obside" aria-label="Your plan so far">${obSide(d)}</aside><div class="obmain"><h1>Let's plan a year of learning at home</h1>${acctLine()}<div class="obrow"><div class="field"><label for="obName">Who is learning?</label><input class="inp" id="obName" maxlength="40" value="${esc(d.child || "")}" placeholder="Child's name, like Aarav"></div><div class="field"><span>Age</span><div class="ages">${[5, 6, 7, 8, 9, 10, 11].map((a) => `<button type="button" aria-pressed="${d.age === a}" data-age="${a}">${a}</button>`).join("")}</div></div></div>${obTrack(d)}${d.unschool ? obInterests(d) : obSubjClass(d)}${fxObNav(`Build my plan${icon("next")}`)}</div></div>`;
 }
 // Checks the form, then builds the plan
 function obNext() {
@@ -20960,7 +21016,7 @@ function obNext() {
   );
 }
 // makes the plan from what was chosen, and goes into the app
-function obBuild() {
+function obBuild(stay) {
   const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
@@ -20986,11 +21042,13 @@ function obBuild() {
   Object.assign(S, d, { setup: true, wk1: { ...(S.wk1 || {}), start: S.wk1?.start || today } });
   picks.forEach(addInterest);
   ob = null;
-  tab = "today";
+  if (!stay) tab = "today";
   commit();
   document.querySelector(".building")?.remove();
-  sfx("win");
-  confetti();
+  if (!stay) {
+    sfx("win");
+    confetti();
+  }
   const f = dayFit();
   if (f.n && f.need > f.have)
     setTimeout(
@@ -23372,9 +23430,31 @@ Object.assign(ACT, {
       toast(ok || !store ? "Saved" : "Couldn't reach your account. Saved on this phone; it will retry."),
     );
   },
-  redo(b, e, a, k) {
-    sheet.close();
-    startOnboarding();
+  trackset(b) {
+    const d = obFromPlan(),
+      way = b.dataset.t;
+    if (way === "board") {
+      d.unschool = false;
+      d.boards = d.boards?.length ? d.boards : ["ncert"];
+      d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
+    } else {
+      d.board = "combined";
+      d.unschool = way === "unschool";
+      d.subjects = [...DK_OPEN];
+    }
+    sfx("tap");
+    trackApply(d);
+    if (way === "unschool" && (S.interests || []).length < 3)
+      toast("Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.", 6000);
+  },
+  trackboard(b) {
+    const d = obFromPlan();
+    d.boards = [b.dataset.b];
+    d.board = b.dataset.b;
+    d.subjects = obBoardSubjects(d);
+    sfx("tap");
+    trackApply(d);
   },
 });
 
