@@ -253,6 +253,17 @@ function pinOrder(s, q) {
     ...R.filter((x) => statusOf(x.u.k) !== "learning"),
   ];
 }
+// the opposite of logSession: a lesson ticked off by mistake goes back to not done
+function unlogSession(u, date) {
+  const i = S.log.findIndex((l) => l.date === date && l.key === u.k && l.kind !== "skipped");
+  if (i < 0) return;
+  S.log.splice(i, 1);
+  const p = u.board !== "unit" && S.progress[u.k];
+  if (!p) return;
+  p.sessions = Math.max(0, (p.sessions || 0) - 1);
+  if (!p.sessions) p.status = "none";
+  else if (p.status === "completed" && p.sessions < sessionsFor(u)) p.status = "learning";
+}
 function logSession(u, kind) {
   if (u.board === "unit") {
     const d = new Date();

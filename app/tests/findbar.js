@@ -316,6 +316,7 @@ const { chromium } = require("playwright");
     ),
     "",
   );
+  console.log("DBG", await p.evaluate(() => JSON.stringify({ tab, ready: readyCard().slice(0, 80), live: Object.keys(S.live || {}), shared: (SHARED?.ready || []).length })));
   await p.evaluate(() => document.querySelector('[data-act="fready"]').click());
   await p.waitForTimeout(500);
   check(

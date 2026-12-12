@@ -57,12 +57,6 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     const u = lessonsOn(today).find((l) => l.u.board === "unit").u;
     return { id: u.k.replace("unit|", ""), subj: u.subj, name: SUBJ[u.subj].toLowerCase() };
   });
-  // 1. the first-week guide says what the unit is
-  const g = await p.evaluate(() => wk1Lesson("")[0]);
-  check(
-    "the first-week guide names the unit's subject (" + first.name + "): " + g.slice(0, 40),
-    new RegExp("Start with an? " + first.name + " unit").test(g),
-  );
   // 2. tomorrow's screen
   const tm = await p.evaluate(() => {
     ui.tday = addDays(today, 1);

@@ -9279,3 +9279,10 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 8px;
   background: var(--card, #fff);
 }
+
+.tcend {
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  align-self: start;
+}

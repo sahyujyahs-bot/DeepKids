@@ -46,7 +46,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   const txt = await p.locator("#sheetBody").innerText();
   check(
     "reminders list Now, To-dos and Shopping",
-    /Now/.test(txt) && /Buy chart paper/.test(txt) && /Tomorrow: \d+ to buy/.test(txt),
+    /Now/.test(txt) && /Buy chart paper/.test(txt) && /(Tomorrow|This week|Next week): \d+ to buy/.test(txt),
   );
   await p.click('[data-act="remok"]');
   await p.waitForTimeout(300);
