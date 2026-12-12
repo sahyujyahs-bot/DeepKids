@@ -918,7 +918,11 @@ function strmFor(id) {
     .slice(0, 2);
 }
 // open one thing to make, from the Stream or from anywhere else
+// started things (a stream activity, a lens moment) come back each day until they are done or turned down
+const beganSt = () => (triedSt().began = triedSt().began || {});
 function strmGo(id) {
+  beganSt()["make:" + id] ||= today;
+  save();
   navPush();
   tab = "stream";
   ui.strmOpen = id;

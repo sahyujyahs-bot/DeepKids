@@ -48,9 +48,10 @@ function uwLens(day = dayNo) {
       day,
       () => {
         const P = lensLeft(),
+          began = P.find((x) => beganSt()[at(x)]),
           liked = P.filter((x) => likeOn(at(x))),
           from = liked.length ? liked : P;
-        const one = from[uwSeed(day) % Math.max(1, from.length)];
+        const one = began || from[uwSeed(day) % Math.max(1, from.length)];
         return one ? at(one) : null;
       },
       (k) => lensLeft().some((x) => at(x) === k),
@@ -83,6 +84,12 @@ function lensView() {
 }
 Object.assign(ACT, {
   lens(b) {
+    const L0 = lensAll().find((x) => x.k === b.dataset.k),
+      m0 = L0?.moments[+b.dataset.m];
+    if (L0 && m0) {
+      beganSt()[lensKey(L0, m0)] ||= today;
+      save();
+    }
     sfx("flip");
     openSheet({ mode: "lens", k: b.dataset.k, m: b.dataset.m ?? -1 });
   },

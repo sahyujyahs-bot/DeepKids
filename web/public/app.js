@@ -10063,9 +10063,10 @@ function uwLens(day = dayNo) {
       day,
       () => {
         const P = lensLeft(),
+          began = P.find((x) => beganSt()[at(x)]),
           liked = P.filter((x) => likeOn(at(x))),
           from = liked.length ? liked : P;
-        const one = from[uwSeed(day) % Math.max(1, from.length)];
+        const one = began || from[uwSeed(day) % Math.max(1, from.length)];
         return one ? at(one) : null;
       },
       (k) => lensLeft().some((x) => at(x) === k),
@@ -10098,6 +10099,12 @@ function lensView() {
 }
 Object.assign(ACT, {
   lens(b) {
+    const L0 = lensAll().find((x) => x.k === b.dataset.k),
+      m0 = L0?.moments[+b.dataset.m];
+    if (L0 && m0) {
+      beganSt()[lensKey(L0, m0)] ||= today;
+      save();
+    }
     sfx("flip");
     openSheet({ mode: "lens", k: b.dataset.k, m: b.dataset.m ?? -1 });
   },
@@ -13344,7 +13351,11 @@ function strmFor(id) {
     .slice(0, 2);
 }
 // open one thing to make, from the Stream or from anywhere else
+// started things (a stream activity, a lens moment) come back each day until they are done or turned down
+const beganSt = () => (triedSt().began = triedSt().began || {});
 function strmGo(id) {
+  beganSt()["make:" + id] ||= today;
+  save();
   navPush();
   tab = "stream";
   ui.strmOpen = id;
@@ -14175,6 +14186,8 @@ function uwMake(day = dayNo) {
       "make",
       day,
       () => {
+        const began = strmItems().find((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id));
+        if (began) return began.id;
         const pool = uwMakePool(),
           liked = pool.filter((x) => likeOn("make:" + x.id)),
           from = liked.length ? liked : pool;
@@ -16301,11 +16314,52 @@ function finishList() {
       .map((x) => x.title),
   ];
 }
+/* Started and left: what is still going on (the unit in its subject's lesson time, a project with its daily check-in, a
+   stream or lens that comes back each day) is not listed here. What was started and then swapped out, skipped, shuffled
+   away or forgotten is. */
+function unitsNow() {
+  const ids = new Set();
+  if (S.unschool) uwPicks().forEach((p) => ids.add(p.id));
+  else
+    (typeof upcoming === "function" ? upcoming() : [])
+      .filter((x) => x.date <= addDays(today, 7) && x.u?.k?.startsWith("unit|"))
+      .forEach((x) => ids.add(x.u.k.slice(5)));
+  return ids;
+}
+// a check-in project is left when it has gone two days without a check-in
+const expLeft = (e) => !e.closed && Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
+function startedItems() {
+  const now = unitsNow(),
+    inNow = (x) => now.has(x.u?.k?.slice(5));
+  const out = [
+    ...lessonsGoing().filter((x) => !inNow(x)),
+    ...workItems().filter((x) => x.state === "going" && !inNow(x)),
+  ];
+  // streams and lens moments that were started, not done, and are not the one Today is showing
+  const shown = new Set(["make:" + (uxSt().stay?.v?.make || "")]);
+  strmItems()
+    .filter((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id) && !shown.has("make:" + B.id))
+    .forEach((B) =>
+      out.push({ ty: "proj", title: B.name, st: "going", sub: `Streams › ${strmOf(B).name} · Level ${B.level}`, open: `data-act="strmopen" data-id="${esc(B.id)}"`, go: "Continue", stream: 1 }),
+    );
+  lensAll().forEach((L) =>
+    L.moments.forEach((m, i) => {
+      const k = lensKey(L, m);
+      if (beganSt()[k] && !triedOut(k) && k !== uxSt().stay?.v?.lens)
+        out.push({ ty: "proj", title: m.t, st: "going", sub: `Learn through ${L.name.toLowerCase()}`, open: `data-act="lens" data-k="${L.k}" data-m="${i}"`, go: "Continue", stream: 1 });
+    }),
+  );
+  return out;
+}
+const startedRow = (x) =>
+  x.stream
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-1)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    : taskRow(x);
 function goingView() {
-  // a started unit is not listed here: it comes back in its subject's lesson time until it is finished. This list holds the
-  // projects, worksheets, experiments and the like that were started and not finished
-  const L = bySubj(workItems().filter((x) => x.state === "going")),
-    ex = (S.exps || []).filter((e) => !e.closed);
+  // only what was started and left: see startedItems
+  const L = bySubj(startedItems().filter((x) => !x.stream)),
+    SX = startedItems().filter((x) => x.stream),
+    ex = (S.exps || []).filter(expLeft);
   const Q = S.qzopen?.run;
   let h =
     (Q
@@ -16316,8 +16370,10 @@ function goingView() {
       "Nothing started yet. When you start a project, experiment, worksheet or quiz, it stays here until it's finished.",
       (x) => taskRow(x),
     );
+  if (SX.length)
+    h += `<section class="sec"><div class="sech"><h3 class="fs5">🎨 Streams and lens</h3><span class="pill">${SX.length}</span></div><div class="col" style="gap:8px">${SX.map(startedRow).join("")}</div></section>`;
   if (ex.length)
-    h += `<section class="sec"><div class="sech"><h3 class="fs5">🌱 Daily check-ins</h3><span class="pill">${ex.length}</span></div><div class="col" style="gap:8px">${ex
+    h += `<section class="sec"><div class="sech"><h3 class="fs5">🌱 Daily check-ins left</h3><span class="pill">${ex.length}</span></div><div class="col" style="gap:8px">${ex
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
@@ -18646,9 +18702,9 @@ function onTrackView() {
 }
 // Progress → Overview: what was started and is not finished yet, each with a Finish button
 function startedSec() {
-  const U = workItems().filter((x) => x.state === "going");
+  const U = startedItems();
   return U.length
-    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col" style="gap:8px">${U.map((x) => taskRow(x)).join("")}</div>`}</section>`
+    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col" style="gap:8px">${U.map(startedRow).join("")}</div>`}</section>`
     : "";
 }
 function viewJourneyTabs() {

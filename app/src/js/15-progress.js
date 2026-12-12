@@ -260,9 +260,9 @@ function onTrackView() {
 }
 // Progress → Overview: what was started and is not finished yet, each with a Finish button
 function startedSec() {
-  const U = workItems().filter((x) => x.state === "going");
+  const U = startedItems();
   return U.length
-    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col" style="gap:8px">${U.map((x) => taskRow(x)).join("")}</div>`}</section>`
+    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col" style="gap:8px">${U.map(startedRow).join("")}</div>`}</section>`
     : "";
 }
 function viewJourneyTabs() {

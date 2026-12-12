@@ -663,11 +663,52 @@ function finishList() {
       .map((x) => x.title),
   ];
 }
+/* Started and left: what is still going on (the unit in its subject's lesson time, a project with its daily check-in, a
+   stream or lens that comes back each day) is not listed here. What was started and then swapped out, skipped, shuffled
+   away or forgotten is. */
+function unitsNow() {
+  const ids = new Set();
+  if (S.unschool) uwPicks().forEach((p) => ids.add(p.id));
+  else
+    (typeof upcoming === "function" ? upcoming() : [])
+      .filter((x) => x.date <= addDays(today, 7) && x.u?.k?.startsWith("unit|"))
+      .forEach((x) => ids.add(x.u.k.slice(5)));
+  return ids;
+}
+// a check-in project is left when it has gone two days without a check-in
+const expLeft = (e) => !e.closed && Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
+function startedItems() {
+  const now = unitsNow(),
+    inNow = (x) => now.has(x.u?.k?.slice(5));
+  const out = [
+    ...lessonsGoing().filter((x) => !inNow(x)),
+    ...workItems().filter((x) => x.state === "going" && !inNow(x)),
+  ];
+  // streams and lens moments that were started, not done, and are not the one Today is showing
+  const shown = new Set(["make:" + (uxSt().stay?.v?.make || "")]);
+  strmItems()
+    .filter((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id) && !shown.has("make:" + B.id))
+    .forEach((B) =>
+      out.push({ ty: "proj", title: B.name, st: "going", sub: `Streams › ${strmOf(B).name} · Level ${B.level}`, open: `data-act="strmopen" data-id="${esc(B.id)}"`, go: "Continue", stream: 1 }),
+    );
+  lensAll().forEach((L) =>
+    L.moments.forEach((m, i) => {
+      const k = lensKey(L, m);
+      if (beganSt()[k] && !triedOut(k) && k !== uxSt().stay?.v?.lens)
+        out.push({ ty: "proj", title: m.t, st: "going", sub: `Learn through ${L.name.toLowerCase()}`, open: `data-act="lens" data-k="${L.k}" data-m="${i}"`, go: "Continue", stream: 1 });
+    }),
+  );
+  return out;
+}
+const startedRow = (x) =>
+  x.stream
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-1)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    : taskRow(x);
 function goingView() {
-  // a started unit is not listed here: it comes back in its subject's lesson time until it is finished. This list holds the
-  // projects, worksheets, experiments and the like that were started and not finished
-  const L = bySubj(workItems().filter((x) => x.state === "going")),
-    ex = (S.exps || []).filter((e) => !e.closed);
+  // only what was started and left: see startedItems
+  const L = bySubj(startedItems().filter((x) => !x.stream)),
+    SX = startedItems().filter((x) => x.stream),
+    ex = (S.exps || []).filter(expLeft);
   const Q = S.qzopen?.run;
   let h =
     (Q
@@ -678,8 +719,10 @@ function goingView() {
       "Nothing started yet. When you start a project, experiment, worksheet or quiz, it stays here until it's finished.",
       (x) => taskRow(x),
     );
+  if (SX.length)
+    h += `<section class="sec"><div class="sech"><h3 class="fs5">🎨 Streams and lens</h3><span class="pill">${SX.length}</span></div><div class="col" style="gap:8px">${SX.map(startedRow).join("")}</div></section>`;
   if (ex.length)
-    h += `<section class="sec"><div class="sech"><h3 class="fs5">🌱 Daily check-ins</h3><span class="pill">${ex.length}</span></div><div class="col" style="gap:8px">${ex
+    h += `<section class="sec"><div class="sech"><h3 class="fs5">🌱 Daily check-ins left</h3><span class="pill">${ex.length}</span></div><div class="col" style="gap:8px">${ex
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);

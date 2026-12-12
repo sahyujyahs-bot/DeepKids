@@ -263,6 +263,8 @@ function uwMake(day = dayNo) {
       "make",
       day,
       () => {
+        const began = strmItems().find((B) => beganSt()["make:" + B.id] && !triedOut("make:" + B.id));
+        if (began) return began.id;
         const pool = uwMakePool(),
           liked = pool.filter((x) => likeOn("make:" + x.id)),
           from = liked.length ? liked : pool;
