@@ -20,7 +20,7 @@
 - **Spike**: The quick, all-or-nothing electrical pulse that a neuron sends along its fibre. *e.g.* A neuron says more by firing more spikes each second.
 - **Synapse**: The tiny gap where one neuron passes a signal to the next using chemicals. *e.g.* A synapse used often grows stronger, so its nudge counts for more.
 - **Input**: A piece of information that goes into a calculation. *e.g.* The mango's softness score and smell score were the two inputs.
-- **Weight**: A number that says how much one input counts. A big weight means that input matters a lot. *e.g.* If smell has weight 2 and softness has weight 1, smell counts twice as much.
+- **Weight**: A number that says how much one input counts, so that a big weight means the input matters a lot. *e.g.* If smell has weight 2 and softness has weight 1, smell counts twice as much.
 - **Threshold**: The total that must be reached before an artificial neuron fires. *e.g.* In the mango game, the threshold was 6. A total of 6 or more meant ripe.
 - **Artificial neuron**: A small sum in a computer that multiplies each input by a weight, adds the results and says yes if the total reaches the threshold. *e.g.* The Mango Machine is an artificial neuron made with beans.
 - **Perceptron**: An artificial neuron with a rule that nudges its weights a little after each wrong answer, first built by Frank Rosenblatt in 1958. *e.g.* Your beans in the Mango Machine follow the perceptron rule.
@@ -30,7 +30,7 @@
 - **Feature**: A small part or pattern that helps you recognise something, such as an edge, a curve or a corner. *e.g.* A loop at the top is a feature of the number 9.
 - **In parallel**: Done at the same moment by many workers, instead of one step after another. *e.g.* Four children adding five numbers each, all at once, are working in parallel.
 - **Adversarial image**: A picture changed very slightly on purpose so that a machine gives a wrong answer while people see no change. *e.g.* A faint speckle pattern turned a network's 'panda' into 'gibbon'.
-- **Training data**: The examples used to set a network's weights. Whatever is missing from them is missing from the network. *e.g.* A speech program trained mostly on one accent makes more mistakes with other speakers.
+- **Training data**: The examples used to set a network's weights, so that whatever is missing from them is missing from the network. *e.g.* A speech program trained mostly on one accent makes more mistakes with other speakers.
 - **Language model**: A very large network whose weights were set on huge amounts of writing, so that it produces a likely next word, again and again. *e.g.* Given 'Idli is eaten with sambar and', it will very likely continue with 'chutney'.
 - **Brain-computer interface**: Sensors that pick up a person's brain signals, and a program that turns them into actions such as moving a cursor or a robot arm. *e.g.* A paralysed person guides a robot arm with an interface.
 - **Motor cortex**: The strip of the brain that plans and sends out signals for moving the body. *e.g.* A sensor on the motor cortex picks up spikes when a person tries to move a hand.

@@ -1,0 +1,47 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz.0",
+   "value": {
+    "t": "mcq",
+    "p": "The Sun's average density is only 1.4 times water's, yet its core is about 150 times as dense. What explains this?",
+    "opts": [
+     "The core is lighter than the surface",
+     "The Sun is hollow in the middle",
+     "The outer layers are far thinner than the core",
+     "Density never changes inside a star"
+    ],
+    "a": 2,
+    "why": "Most of the Sun's volume is its thin outer layers, which pull the average down. The core is small but squeezed hard. If you chose hollow, the squeeze at the middle says the opposite.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "Cecilia Payne studied the dark lines in sunlight. What did she find the Sun is mostly made of?",
+    "opts": [
+     "Mostly hydrogen, then helium",
+     "Iron and calcium, as on the Earth",
+     "Mostly oxygen and carbon",
+     "Solid rock under a thin glow"
+    ],
+    "a": 0,
+    "why": "Each kind of atom leaves its own dark lines in sunlight. In 1925 Payne read them and found mostly hydrogen, then helium. Everything else is only one or two parts in a hundred.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why does a coin walk not get far from home?",
+    "a": "Because half its steps undo the other half."
+   }
+  }
+ ]
+}

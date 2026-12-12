@@ -1,257 +1,337 @@
 # Our Sun: inside the core, sunspots, flares and the 11-year cycle
 `sci.sky.the-sun.L5`
 
-**Summary.** The Sun looks like a steady yellow ball, yet its middle is hotter than anything on Earth and its outside boils, spots over and flares. We can never look at the Sun, and nobody can go inside it, so how do we know any of this? In this lesson you find out how a ball of gas makes light, and why that light needs about 100,000 years to climb out. A twisting magnetic field then gives us spots, flares and an 11-year rhythm. You do it all with coins, shadows, sums and spacecraft pictures, and you never look at the Sun.
+**Summary.** The Sun looks like a calm yellow disc. Yet its centre is at 1.5 crore degrees, and its surface boils, grows dark spots and throws out flares. Nobody can go there and nobody may look at the Sun, so how do we know? In this lesson you follow the Sun's energy from fusion in the core to the light on your hands. Then you follow its magnetic field through spots, flares and the 11-year cycle, using only coins, shadows, sums and spacecraft pictures.
 
-**Intro.** *Light takes about 8 minutes to reach you from the Sun. Yet the heat in the light on your hands today was probably made in the Sun's core long before there was a single city on Earth. How can the same sunlight be 8 minutes old and about 100,000 years old?* That puzzle has an answer, and it is the way into the whole Sun. In this lesson you go inside a star that you can never look at. The core is the very middle of the Sun. A magnetic field is the invisible push and pull around a magnet, like the one in a fridge magnet. You find out where its light is made and why that light is so slow to leave. Then you see how the Sun's spinning gas builds a magnetic field. That field gives us spots, flares and an 11-year rhythm. You never need to look at the Sun. Pictures from spacecraft, shadows, coins and sums do the work.
+**Intro.** *Light takes about 8 minutes to reach you from the Sun. Yet the energy in that light was made in the middle of the Sun long ago. There was not yet a single city on the Earth. How can the same sunlight be 8 minutes old and also about a lakh years old?* That puzzle has an answer, and it leads into the whole Sun. In this lesson you go inside the nearest star, layer by layer. First you find out where the light is made, what the fuel is, and why the light is so slow to get out. Then you find out why the Sun has dark spots, why it flares, and why all of this rises and falls every 11 years. You never need to look at the Sun. Pictures from spacecraft, shadows, coins and sums do the work.
 
 ## Learning outcomes
-0. You will be able to tell how the Sun's middle (its core) differs from its surface in heat and squeeze, with numbers.
-1. You will find out how hydrogen joins to make helium (nuclear fusion), and work out the mass the Sun loses each second.
-2. You will find out what a neutrino is, a tiny particle that almost never bumps into anything, and what it tells us about the core.
-3. You will explain why light needs about 100,000 years to leave the Sun, using a path of random steps (a random walk).
-4. You will find out how sound waves, shadows and spacecraft pictures teach us about the Sun, without anyone looking at it.
-5. You will explain how the Sun's twisted magnetic field makes dark spots (sunspots), bursts of light (flares) and an 11-year rhythm.
-6. You will be able to say why a Sun with more spots shines a little brighter, and what the Sun's changes do to the Earth.
-7. You will be able to tell which questions about the Sun nobody can answer yet.
+0. You will be able to say how the Sun's core differs from its surface in temperature and in squeeze, with numbers.
+1. You will be able to explain what plasma is, what the Sun is made of, and how Cecilia Payne found out.
+2. You will be able to explain how hydrogen nuclei join to make helium, and why this fusion is slow.
+3. You will be able to work out how much hydrogen the Sun fuses each second, and how much mass leaves as light.
+4. You will find out what a neutrino is, and what neutrinos tell us about the core.
+5. You will be able to explain why light needs about a lakh years to leave the Sun, using a random walk.
+6. You will be able to explain how the Sun's wound-up magnetic field makes sunspots, flares and an 11-year cycle.
+7. You will find out what the Sun's changes do to the Earth, and what they do not do. You will be able to name questions about the Sun that are still open.
 
 ## Terms
-- **Core**: The middle of the Sun, out to a fifth of the way to the surface. Fusion there makes the Sun's light and heat. *e.g.* The core is about 15 million degrees Celsius.
-- **Plasma**: A gas so hot that its atoms are split into bare nuclei and loose electrons. *e.g.* Lightning, a tube light and the Sun are all plasma.
-- **Nucleus**: The tiny, heavy centre of an atom. A hydrogen nucleus is one proton. *e.g.* Fusion joins nuclei to make bigger ones.
-- **Proton**: A tiny particle in the nucleus of every atom. A hydrogen nucleus is a single proton. *e.g.* In the Sun's core, protons join to make helium.
-- **Electron**: A tiny particle that carries electric charge and circles an atom's nucleus. In plasma the electrons are loose. *e.g.* Current in a wire is a flow of electrons.
-- **Atom**: The tiny building block of all matter. The Sun is made of atoms that fusion changes. *e.g.* Hydrogen and helium are different atoms.
-- **Hydrogen**: The lightest atom, and the Sun's main fuel. About 73 percent of the Sun is hydrogen. *e.g.* Water holds hydrogen.
-- **Helium**: The second lightest atom. The Sun makes it from hydrogen, and it is about 25 percent of the Sun. *e.g.* A helium balloon floats because helium is lighter than air.
-- **Fusion**: Joining small atomic nuclei into a bigger one, which gives out heat and light. *e.g.* In the core, four hydrogen nuclei fuse into one helium nucleus.
-- **Density**: How much mass is packed into a space. Water is 1 gram in each cubic centimetre. *e.g.* The Sun's core is about 150 times as dense as water.
-- **Pressure**: How hard something pushes on each bit of a surface. The weight of the layers above makes pressure in the Sun. *e.g.* A diver feels more pressure the deeper she goes.
-- **Mass**: How much matter an object holds. The Sun holds 333,000 Earth masses. *e.g.* A tonne is 1,000 kilograms of mass.
-- **Gravity**: The pull that every object with mass has on every other. It holds the Sun together. *e.g.* Gravity pulls the Sun's outer layers inward.
-- **Energy**: A count of what makes things happen, such as heat, light and movement. It changes form but is never lost. Nobody can say finally what energy is. *e.g.* The Sun gives out energy as light and heat.
-- **Neutrino**: A tiny particle that almost never bumps into anything. Fusion in the core makes huge numbers of them. *e.g.* About 65 billion neutrinos from the Sun pass through your thumbnail each second.
-- **Random walk**: A path made of many short steps, each in a direction chosen by chance. It carries you much less far from the start than a straight path. *e.g.* A note passed hand to hand through a crowd makes a random walk.
-- **Tunnelling**: A chance that a tiny particle gets through a barrier it does not have the energy to cross. It lets protons fuse in the Sun. *e.g.* Almost every try fails, but the core holds so many protons that many succeed.
-- **Convection**: The rising of hot, light material and the sinking of cooler material. The Sun's outer layer boils this way. *e.g.* Hot gas rising and cool gas sinking in the Sun is like water boiling in a pan.
-- **Sound waves**: Waves of squeezing and stretching that travel through a material. They ring inside the Sun. *e.g.* The Sun's surface rises and falls about once every five minutes because of sound waves.
-- **Helioseismology**: The study of the Sun's insides by watching how sound waves make its surface rise and fall. *e.g.* Helioseismology showed that the Sun's boiling layer starts about 70 percent of the way out.
-- **Magnetic field**: The region around a magnet where it pushes and pulls. The Sun has a magnetic field that its moving plasma carries. *e.g.* A fridge magnet has a small magnetic field.
-- **Magnetic pole**: One of the two ends of a magnet, called north and south. A sunspot pair has one of each. *e.g.* The north end of a compass needle points to the Earth's north magnetic pole.
+- **Density**: How much mass is packed into a space, so that water holds 1 gram in each cubic centimetre. *e.g.* The Sun's core is about 150 times as dense as water.
+- **Mass**: The amount of matter in a thing, and the Sun holds the mass of about 3.33 lakh Earths. *e.g.* A tonne is 1,000 kilograms of mass.
+- **Billion**: A thousand million, which is 100 crore. *e.g.* In 4.6 billion years the Sun has turned about 100 Earths' worth of mass into light.
+- **Gravity**: The pull that all things have on each other, and big things pull harder. *e.g.* Gravity pulls the Sun's outer layers inward.
+- **Atom**: A tiny building block of all matter, with a heavy centre and light particles around it. *e.g.* Hydrogen and helium are different atoms.
+- **Nucleus**: The tiny, heavy centre of an atom. *e.g.* Fusion joins nuclei to make bigger ones.
+- **Electron**: A tiny light particle with a negative charge that moves around the nucleus of an atom. *e.g.* Current in a wire is a flow of electrons.
+- **Plasma**: A gas so hot that the electrons have come loose from the nuclei of its atoms. *e.g.* Lightning, a tube light and the Sun are all plasma.
+- **Proton**: A tiny particle with a positive charge, and a hydrogen nucleus is a single proton. *e.g.* In the Sun's core, protons join to make helium.
+- **Hydrogen**: The lightest atom and the Sun's main fuel, which makes up about 73 percent of the Sun. *e.g.* Water holds hydrogen.
+- **Helium**: The second lightest atom, which the Sun makes from hydrogen and which makes up about 25 percent of the Sun. *e.g.* A helium balloon floats because helium is lighter than air.
+- **Eclipse**: The time when the Moon moves in front of the Sun and hides it for a few minutes. *e.g.* Helium was first noticed in the Sun's light during an eclipse seen from Guntur in 1868.
+- **Core**: The middle of the Sun, out to about a fifth of the way to the surface, where its energy is made. *e.g.* The core is about 15 million degrees Celsius.
+- **Radiative zone**: The thick layer around the core where energy moves outward very slowly as light. *e.g.* Light needs thousands of years to cross the radiative zone.
+- **Convection**: The rising of hot material and the sinking of cooler material, as in dal boiling in a pot. *e.g.* Hot plasma rising and cool plasma sinking in the outer third of the Sun is convection.
+- **Photosphere**: The visible surface of the Sun, where plasma becomes clear enough for light to escape. *e.g.* The photosphere is at about 5,500 degrees Celsius.
+- **Corona**: The Sun's thin outer atmosphere, which is far hotter than its surface. *e.g.* Spacecraft such as Parker Solar Probe fly through the corona.
+- **Fusion**: The joining of small atomic nuclei into a bigger one, which gives out energy. *e.g.* In the core, four hydrogen nuclei fuse into one helium nucleus.
+- **Electric charge**: A property of some tiny particles, so that charges of the same kind push each other apart and charges of different kinds pull together. *e.g.* A balloon rubbed on your hair sticks to a wall because of electric charge.
+- **Tunnelling**: A small chance that a tiny particle turns up on the far side of a barrier that it has too little energy to cross. *e.g.* Almost every try fails, but the core holds so many protons that a huge number succeed each second.
+- **E = mc²**: Einstein's rule that a little lost mass turns into a great deal of energy, found by multiplying the mass by the speed of light twice. *e.g.* Seven grams of lost mass from 1,000 grams of hydrogen is a great deal of energy.
+- **Watt**: A unit that counts how fast energy flows, so that an old 100-watt bulb lights a room. *e.g.* The Sun gives out as much as about 4 trillion trillion 100-watt bulbs.
+- **Neutrino**: A tiny particle with no charge and almost no mass, which passes through nearly everything. *e.g.* About 65 billion neutrinos from the Sun pass through your thumbnail each second.
+- **Random walk**: A path of many short steps, each in a direction set by chance, which carries you much less far than a straight path. *e.g.* A note passed hand to hand through a crowd makes a random walk.
+- **Sound waves**: Waves of squeezing and stretching that travel through a material. *e.g.* The Sun's surface rises and falls about once every five minutes because of sound waves.
+- **Helioseismology**: The study of the inside of the Sun from the rise and fall of its surface, which sound waves cause. *e.g.* Helioseismology showed that the Sun's boiling layer starts about 70 percent of the way out.
+- **Magnetism**: The push and pull of magnets, which can act without touching. *e.g.* A fridge magnet pulls on an iron pin.
+- **Magnetic field**: The region around a magnet where it pushes and pulls, which moving plasma carries along with it. *e.g.* A fridge magnet has a small magnetic field.
+- **Magnetic pole**: One of the two ends of a magnet, called north and south, and the two spots of a sunspot pair have one of each. *e.g.* The north end of a compass needle points to the Earth's north magnetic pole.
 - **Sunspot**: A cooler, darker patch on the Sun's surface where a strong magnetic field slows the boiling. *e.g.* A sunspot can be as wide as the Earth.
-- **Faculae**: Bright patches near sunspots, made by the same magnetic fields. They add more light than the spots take away. *e.g.* Faculae are why a spotty Sun shines slightly brighter.
-- **Sunspot cycle**: The rise and fall in the number of sunspots, about every 11 years. *e.g.* The number of spots was low in 2019 and high around 2024.
-- **Wolf number**: A daily number for how busy the Sun is. It is 10 times the number of spot groups plus the number of single spots. *e.g.* 3 groups and 8 spots give a Wolf number of 38.
-- **Flare**: A sudden burst of light from the Sun that lasts minutes to an hour, made when twisted magnetic loops snap and join again. *e.g.* A flare gives out its stored energy in minutes.
-- **Reconnection**: The snapping and rejoining of magnetic field lines in a new shape, which lets go stored energy as a flare. *e.g.* Two loops with opposite directions pushed together reconnect.
-- **Dynamo**: A machine, or a moving fluid, that turns motion into a magnetic field. The Sun's spinning, boiling plasma acts as one. *e.g.* The Earth's moving liquid core is also a dynamo.
-- **Tachocline**: A thin layer inside the Sun where the spin changes sharply. It may do much of the winding of the field. *e.g.* The tachocline lies at the base of the boiling layer.
-- **Corona**: The Sun's outer atmosphere, much hotter than its surface and seen as a glow round the Sun in a total eclipse. *e.g.* Spacecraft such as Parker Solar Probe fly through the corona.
-- **Solar wind**: A stream of charged particles that flows out of the Sun's corona in all directions. *e.g.* The solar wind carries the Sun's magnetic field past the Earth.
-- **Coronal mass ejection**: A huge cloud of plasma and magnetic field thrown off the Sun, often with a flare. Also called a CME. *e.g.* The fastest CMEs reach the Earth in about 15 to 20 hours.
-- **Aurora**: Glowing light in the sky near the poles, made when charged particles from the Sun hit the Earth's upper air. *e.g.* Red aurora were seen over Ladakh in May 2024 CE.
-- **Irradiance**: How much of the Sun's light and heat reaches each square metre at the top of the Earth's air. *e.g.* The Sun's total irradiance is about 1,361 watts on each square metre.
-- **Carbon-14**: A rare kind of carbon made when fast particles from space hit the air. Trees lock it into their rings. *e.g.* A jump of carbon-14 in a tree ring records a burst of particles that year.
-- **Monsoon**: The seasonal wind and rain that many Indian farms depend on. *e.g.* The summer monsoon brings rain to Kerala in early June.
-- **Quantum**: The rules of nature for very small things, where a particle acts by chance. Tunnelling is one quantum effect. *e.g.* Quantum rules let a proton slip through a barrier it could not cross by force.
-- **Radiation**: Energy that travels as waves or fast particles, such as light, X-rays and the particles of a solar storm. *e.g.* Sunlight is radiation that warms your hands.
-- **Orbit**: The path an object takes as it goes round another, held by gravity. *e.g.* The Earth takes a year to go round the Sun in its orbit.
-- **X-rays**: Waves like light but with far more punch, that our eyes cannot see. Flares give out X-rays. *e.g.* Satellites rank flares by the X-rays they measure.
-- **Satellite**: An object that goes round the Earth, made by people or natural like the Moon. *e.g.* Satellites that watch the Sun see flares and storms.
-- **Electric charge**: A property that some tiny particles have. Charges of the same kind push each other away, and charges of different kinds pull together. *e.g.* A balloon rubbed on your hair sticks to a wall because of electric charge.
+- **Faculae**: Bright patches near sunspots, made by the same magnetic fields, which add more light than the spots take away. *e.g.* Faculae are why a spotty Sun shines slightly brighter.
+- **Sunspot cycle**: The rise and fall in the number of sunspots, which takes about 11 years. *e.g.* The number of spots was low in 2019 and high around 2024.
+- **Wolf's sunspot number**: A number for how busy the Sun is, found as 10 times the number of spot groups plus the number of single spots. *e.g.* 3 groups and 8 spots give a Wolf number of 38.
+- **Dynamo**: Anything that makes a magnetic field from motion, and the Sun's turning, boiling plasma is thought to work as one. *e.g.* The Earth's moving liquid core is also a dynamo.
+- **Tachocline**: A thin layer inside the Sun where the spin changes sharply, which may do much of the winding of the field. *e.g.* The tachocline lies at the base of the boiling layer.
+- **Total solar irradiance**: The amount of the Sun's energy that arrives on each square metre at the top of the Earth's air. *e.g.* The Sun's total irradiance is about 1,361 watts on each square metre.
+- **Grand minimum**: A stretch of some decades in which the Sun shows very few sunspots. *e.g.* The Maunder Minimum lasted from about 1645 to 1715 CE.
+- **Carbon-14**: A rare kind of carbon made when fast particles from space hit the air, which trees lock into their rings. *e.g.* A jump of carbon-14 in a tree ring records a burst of particles that year.
+- **Flare**: A sudden burst of light, X-rays and fast particles from the Sun, let go when twisted magnetic loops snap and join again. *e.g.* A flare gives out its stored energy in minutes.
+- **Reconnection**: The snapping and rejoining of magnetic field lines into a simpler shape, which lets go stored energy. *e.g.* Two loops with opposite directions pushed together reconnect.
+- **X-rays**: A kind of light that our eyes cannot see, which flares give out. *e.g.* Satellites rank flares by the X-rays they measure.
+- **Superflare**: A flare hundreds or thousands of times stronger than the biggest flares seen on the Sun in modern times. *e.g.* Some stars like the Sun have had superflares, and tree rings hint that the Sun may have had them too.
+- **Solar wind**: A thin stream of plasma that flows outward from the corona past all the planets. *e.g.* The solar wind carries the Sun's magnetic field past the Earth.
+- **Coronal mass ejection**: A huge cloud of plasma and magnetic field thrown off the Sun, which is often called a CME. *e.g.* The fastest CMEs reach the Earth in about 15 to 20 hours.
+- **Aurora**: A glow high in the air near the Earth's poles, made when charged particles are driven down into the air. *e.g.* Red aurora were seen over Ladakh in May 2024 CE.
+- **Satellite**: An object that goes round the Earth, either made by people or natural, like the Moon. *e.g.* Satellites that watch the Sun see flares and storms.
+- **Solar abundance problem**: The puzzle that two careful methods give different shares of heavy atoms in the Sun. *e.g.* One method gives about 1.3 percent heavy atoms and the other about 1.7 percent.
+- **Monsoon**: The season of rain-bearing winds that most Indian farms depend on. *e.g.* The summer monsoon brings rain to Kerala in early June.
 
 ## Explanations
-### We learn about the Sun's inside without looking at the Sun and without going there · *defined*
-**Definition:** The Sun is too bright and too far to look at, and nobody can go inside it. Astronomers learn about it from spacecraft pictures, shadows, sums, tiny particles called neutrinos and the Sun's own sound waves.
+### We study the Sun without ever looking at it · *defined*
+**Definition:** The Sun is too bright to look at, and nobody can go inside it. Astronomers learn about it from spacecraft pictures, shadows, sums, particles that reach the Earth and waves on the Sun's surface.
 
-Never look at the Sun. Not for a moment. Not through sunglasses, binoculars, a telescope, a phone or a camera. And do not catch its image on paper or a wall to look at it. The light is strong enough to harm the eye, and the harm may not hurt at first. Everything in this lesson comes from a safe place. Spacecraft take pictures. Shadows show where the Sun is. Sums link what we can measure to what we cannot reach. Neutrinos are tiny particles that fly out of the core and reach the Earth. A later card tells how we catch them. Sound waves running through the Sun make its surface rise and fall, and that shows what is inside. Each clue is only part of the story, and the Sun's inside is known by putting the clues together.
-- e.g. A spacecraft picture taken in ultraviolet light shows loops and spots that no eye could see through the glare.
+Never look at the Sun. Not for a moment. Not through sunglasses, binoculars, a telescope, a phone or a camera. And do not catch its image on paper or a wall. Sunlight is strong enough to harm the eye, and the harm may not hurt at first. So how does anyone study the Sun? In safe ways. Spacecraft carry cameras with special filters and send pictures home. Shadows show where the Sun is in the sky. Sums link what we can measure to what we cannot reach. Tiny particles fly out of the Sun and are caught on the Earth. Waves make the Sun's surface rise and fall, and instruments measure that. Each clue tells a part. Together they show the inside of the Sun.
 - e.g. A stick standing in sunlight casts a shadow that turns round the stick through the day. It tells you where the Sun is without your looking up.
-- e.g. A doctor uses sound waves in a scan to see inside a body without opening it. Astronomers use the Sun's own sound waves in the same spirit.
-### The Sun is a ball of gas 109 Earths wide and 333,000 Earths heavy, yet only 1.4 times as dense as water · *defined*
-**Definition:** Density is how much mass is packed into a given space. The Sun's average density is about 1.4 times that of water.
+- e.g. The Samrat Yantra at the Jantar Mantar in Jaipur, built about 300 years ago, tells the time from a shadow to within a few seconds.
+- e.g. A doctor uses sound waves in a scan to see inside a body without opening it. Astronomers use waves in the Sun in the same way.
+### The Sun is a star: a ball of hot gas 109 Earths wide, and yet only a little denser than water · *defined*
+**Definition:** The Sun is the star nearest to us. Density is how much mass is packed into a given space. The Sun's average density is about 1.4 times that of water.
 
-The Sun is about 1.39 million kilometres wide. That is 109 Earths side by side. It could hold about 1.3 million Earths, and it weighs about 333,000 Earths. Divide its mass by its space, and you get its average density. It is about 1.4 grams in each cubic centimetre, only a little more than water. That seems odd for a ball of gas. Near the surface the gas is thousands of times thinner than the air we breathe. So the gas deeper down must be squeezed very hard to give that average. The solar system is the Sun and everything that goes round it, including the Earth. The Sun holds 99.86 percent of its mass.
-- e.g. Saturn is lighter than water on average, about 0.7 grams in each cubic centimetre. In a big enough tub of water, Saturn would float.
+The Sun is a star, a huge ball of very hot gas that makes its own light. It is about 15 crore kilometres from us. It is about 13.9 lakh kilometres wide, which is 109 Earths side by side. Mass is the amount of matter in a thing. The Sun has the mass of about 3.33 lakh Earths. Now divide its mass by the space it fills. That gives its density, which is how tightly matter is packed. The answer is about 1.4 grams in each cubic centimetre. Water is 1 gram. That is odd. Near the Sun's surface the gas is thousands of times thinner than air. So deep inside, the gas must be packed very tightly indeed.
+- e.g. About 13 lakh Earths would fit inside the Sun.
 - e.g. The Earth's average density is about 5.5 times water's, nearly four times the Sun's.
-- e.g. Jupiter, the biggest planet, has only about one thousandth of the Sun's mass.
-### At the centre, the weight of the layers above squeezes the gas to 150 times water's density and heats it to about 15 million degrees Celsius · *defined*
-**Definition:** Gravity pulls each layer of the Sun down, so the layers above press on the layers below. The press is greatest at the centre.
+- e.g. The solar system is the Sun and everything that goes round it. The Sun holds 99.86 percent of all its mass.
+- **Anaxagoras, a Greek thinker, about 450 BCE:** He said the Sun is a red-hot stone, bigger than the south of Greece. People around him held the Sun to be a god, and he was put on trial for saying this. He was wrong about the stone and the size, but right that the Sun is a hot body that can be studied.
+- **Astronomers today:** They measure the Sun's width from its distance and the angle it covers in the sky. They find its mass from the time the planets take to go round it. Both numbers are known to better than one part in a thousand.
+### At the centre, the weight of all the layers above squeezes and heats the gas · *defined*
+**Definition:** Gravity pulls every layer of the Sun inward, so each layer is pressed by all the layers above it. The press and the heat are greatest at the centre.
 
-Gravity is the pull that every heavy thing has on other things. It keeps you on the floor. In the Sun it pulls every layer down, so each layer is pressed by all the layers above it. Think of the air pressing on your thumbnail as the weight of a 1-kilogram bag of rice. At the Sun's centre the same thumbnail would feel about 250 million tonnes. The gas there is squeezed to about 150 times the density of water. Squeezing also heats it, to about 15 million degrees Celsius. A hot summer day in Chennai is about 40 degrees, and cooking oil in a pan about 180.
-- e.g. The core is about 150 times as dense as water, and denser than lead, yet it is still a gas.
-- e.g. The core reaches about a fifth of the way from the centre to the surface, so it is about one fifth as wide as the Sun.
+Why is the inside packed so tightly? Gravity is the pull that all things have on each other, and big things pull hard. It keeps you on the floor. The Sun's gravity pulls every layer of its gas towards the centre. So each layer is pressed by the weight of all the layers above. Here is a way to feel the number. The air presses on your thumbnail about as hard as a 1-kilogram bag of rice would. At the Sun's centre the same thumbnail would carry about 25 crore tonnes. The gas there is squeezed to about 150 times the density of water. Squeezing a gas heats it. The centre is at about 1.5 crore degrees Celsius. Oil for frying vadai is at about 180 degrees.
+- e.g. The middle of the Sun is denser than lead, and yet it is still a gas, because it is so hot.
+- e.g. A bicycle pump gets hot when you pump hard. That is a small squeeze heating a gas.
+- e.g. The centre is about 2,700 times as hot as the Sun's surface.
+### In that heat, atoms come apart into a glowing gas called plasma · *defined*
+**Definition:** An atom is a tiny building block of matter, with a heavy centre called the nucleus and light electrons around it. Plasma is a gas so hot that its electrons have come loose from the nuclei.
+
+Everything is made of atoms. Atoms are tiny building blocks, far too small to see. Each atom has a tiny, heavy centre called the nucleus. Around the nucleus move much lighter particles called electrons. In a cool gas, such as the air in a room, each nucleus keeps its electrons. In the Sun it is so hot that the atoms hit each other hard enough to knock the electrons off. The nuclei are left bare, and the electrons move about freely. A gas like this is called plasma. Almost the whole Sun is plasma. This will matter twice in this lesson. Bare nuclei can meet each other. And loose electrons make plasma respond to magnetism, the push and pull of magnets.
+- e.g. A tube light holds a thin plasma that glows when the switch is on.
+- e.g. Lightning is a thread of plasma that lasts a moment.
+- e.g. Most of the ordinary matter we can see in the universe is plasma, because stars are plasma.
+### The Sun is mostly hydrogen, and Cecilia Payne was the first to show it · *defined*
+**Definition:** By mass the Sun is about 73 percent hydrogen and 25 percent helium. All other kinds of atom together make up the last one or two percent.
+
+What kind of atoms is the Sun made of? The answer is written in sunlight. Spread sunlight into its colours, as a rainbow does. Instruments then show thin dark lines crossing the colours. Each kind of atom removes its own set of lines, like a signature. A hundred years ago, astronomers saw lines of iron and calcium and thought the Sun was made much like the Earth. In 1925 Cecilia Payne, a young astronomer at Harvard, worked out what the lines really meant. The Sun is mostly hydrogen, the smallest kind of atom. Next comes helium, the second smallest. Everything else is only one or two parts in a hundred.
+- e.g. The hydrogen nucleus is a single particle called a proton. It is the simplest nucleus there is.
+- e.g. Helium was first noticed in the Sun's light, during an eclipse seen from Guntur in Andhra Pradesh in 1868. An eclipse is when the Moon covers the Sun. Helium was found on the Earth only later.
+- e.g. Instruments that spread light into colours work on the same idea as the rainbow on the back of a CD.
+- **Henry Norris Russell, a leading American astronomer, in 1925:** He told Cecilia Payne that so much hydrogen was clearly impossible. She added a line to her thesis saying the result was probably not real. Four years later he reached the same answer by another method and said that she had been right.
+- **Cecilia Payne-Gaposchkin, looking back:** She kept working at Harvard for decades, mostly without the title or pay of a professor. In 1956 she became the first woman to be made a full professor there from within the university.
+### The Sun has layers: a core that makes the energy, a zone that light crosses slowly, and a zone that boils · *defined*
+**Definition:** From the centre outward the Sun has a core, a radiative zone, a convection zone and a visible surface called the photosphere. Outside it lies the corona.
+
+Here is a map of the Sun from the inside out. At the centre is the core. It reaches about a fifth of the way to the surface. All the Sun's energy is made there. Around the core is a thick zone where energy moves outward as light, very slowly. It is called the radiative zone. Above that, in the outer third, the plasma boils like dal in a pot. Hot plasma rises, cools and sinks again. This kind of carrying of heat is called convection, so this is the convection zone. Its top is the surface we see, at about 5,500 degrees Celsius. Above the surface is a very thin outer atmosphere called the corona.
+- e.g. The surface is not solid. It is the layer where the plasma becomes clear enough for light to escape.
+- e.g. Spacecraft pictures show the surface covered in bright cells, each about 1,000 kilometres across. Each cell is the top of a rising column of hot plasma, and it lasts only some minutes.
 - e.g. The core fills only about 1 percent of the Sun's space, yet it holds about a third of its mass.
-### At that great heat, atoms break apart into a glowing gas called plasma · *defined*
-**Definition:** Plasma is a gas so hot that its atoms are split into bare nuclei and loose electrons. The Sun is made of plasma.
+### In the core, hydrogen nuclei join to make helium, and this is called fusion · *defined*
+**Definition:** Nuclear fusion is the joining of small atomic nuclei into a bigger one, which gives out energy. In the Sun's core, four hydrogen nuclei end up as one helium nucleus.
 
-At 15 million degrees, atoms, the tiny building blocks of everything, break apart. Each atom has a tiny heavy middle called its nucleus. Around it circle tiny light bits called electrons. In the Sun's heat the nuclei are left bare, and the electrons come loose. A hot gas of split atoms is called plasma. Plasma is found in lightning, in a tube light and in the glow of an aurora. In the Sun it is nearly all there is.
-- e.g. A tube light holds a thin plasma that glows when current passes through it.
-- e.g. Lightning is a thin thread of plasma, for a moment, in the sky.
-- e.g. Most of the ordinary matter in the universe is plasma, because stars are plasma.
-### Fusion happens only in the core, where hydrogen joins to make helium and gives out heat and light · *defined*
-**Definition:** Nuclear fusion is two small atomic nuclei joining to make a bigger one and giving out heat and light. In the Sun, hydrogen nuclei join to make helium.
+What makes the energy in the core? It is not burning. Burning needs air, and it would have used up the Sun in a few thousand years. In the core, bare hydrogen nuclei crash into each other. Now and then, two of them join. After a few such steps, four hydrogen nuclei have become one helium nucleus. This joining of nuclei is called fusion. Each time it happens, a little energy comes out. Fusion needs great heat, so that the nuclei move fast, and a great squeeze, so that they meet often. Only the core has both. That is why the energy is made only there.
+- e.g. Hans Bethe worked out the steps by which hydrogen becomes helium in stars in 1938 and 1939. He won the Nobel Prize for it in 1967.
+- e.g. Scientists are trying to make fusion work on the Earth as a source of electricity. India is a partner in the ITER project in France. The Institute for Plasma Research in Gandhinagar runs test machines.
+- e.g. A flame only changes the way whole atoms are joined to each other. Fusion changes the nuclei themselves.
+- **Hermann von Helmholtz and Lord Kelvin, in the 1800s:** Before anyone knew about nuclei, they proposed that the Sun shines because it is slowly shrinking, and the squeeze heats it. That could last only some crores of years. Rocks and fossils showed that the Earth is far older, so the idea had to go.
+- **Arthur Eddington, an English astronomer, in 1920:** He pointed out that four hydrogen atoms weigh a little more than one helium atom. He suggested that stars turn hydrogen into helium and shine with the difference. He was right, though nobody yet knew how the joining could happen.
+### Hydrogen nuclei push each other away, because they carry the same electric charge · *defined*
+**Definition:** Electric charge is a property of some particles that makes them push or pull each other. There are two kinds, called positive and negative. Like charges push apart, and unlike charges pull together.
 
-A hydrogen atom has a tiny heavy middle, its nucleus, and that nucleus is a single particle called a proton. In the Sun, four hydrogen nuclei join to make one helium nucleus. This joining is called fusion, and it gives out heat and light. Fusion needs two things together: great heat and a great squeeze. Only the core has both. Outside the core it is too cool for fusion, so the core is the Sun's furnace. Fusion in the Sun is gentle, not an explosion. The next card says why.
-- e.g. Hans Bethe worked out how hydrogen turns into helium in the Sun in 1938 and 1939. He won the Nobel Prize for it in 1967.
-- e.g. Scientists try to copy fusion on Earth. India is a partner in the ITER project in France, and the Institute for Plasma Research in Gandhinagar runs a small test machine.
-- e.g. Fusion is not burning. A flame needs air and is a change in the way atoms are joined. Fusion joins the middles of atoms, and needs no air.
-### Almost every try at fusion fails, so the Sun burns slowly · *defined*
-**Definition:** Two protons carry the same kind of electric charge, so they push each other away. Only by a rare chance, called tunnelling, can two get close enough to join.
+Fusion is hard, and here is the reason. Rub a plastic comb on dry hair and hold it near tiny bits of paper. The paper jumps to the comb. The rubbing has given the comb an electric charge. Charge is something that many tiny particles carry. It comes in two kinds, called positive and negative. Two charges of the same kind push each other away. Two of different kinds pull together. Every hydrogen nucleus is a proton, and every proton carries a positive charge. So two protons push each other apart. The closer they come, the harder the push. To fuse, they must almost touch. Even in the core, protons are not moving fast enough to force their way that close.
+- e.g. Two north ends of magnets push apart in a similar way. That is a different force, but the feel is the same.
+- e.g. On a dry day, a balloon rubbed on a sleeve sticks to a wall. Unlike charges are pulling.
+- e.g. The electron carries a negative charge, so an atom with equal protons and electrons has no charge overall.
+### Protons join only by a rare chance called tunnelling, so the Sun uses its fuel slowly · *defined*
+**Definition:** Tunnelling is a rule of very tiny things. A particle that does not have enough energy to get over a barrier still has a small chance of turning up on the other side.
 
-Electric charge is a property that some tiny particles have. Two particles with the same kind of charge push each other away, as two north ends of magnets do. A proton has this kind of charge, so two protons push each other apart. To fuse, they must get very close. Even at 15 million degrees, protons rush about at hundreds of kilometres each second, and that is not quite enough. They get through by a rare chance, a trick of very tiny things called tunnelling. In the core, one proton waits about 9 billion years on average before it fuses. But the core holds so many protons that a huge number fuse each second.
-- e.g. Think of a huge crowd trying to pass through a narrow gate. Almost no single person gets through in any second, but the crowd is so big that many do.
-- e.g. Rub a plastic comb on dry hair, and it can lift tiny bits of paper. That is electric charge at work.
-- e.g. George Gamow worked out tunnelling in 1928. In 1929 Robert Atkinson and Fritz Houtermans used it to explain how stars shine.
-### When hydrogen becomes helium, a little mass leaves as light and heat · *defined*
-**Definition:** Four hydrogen nuclei weigh slightly more than the one helium nucleus they make. The missing mass, about 0.7 percent, leaves as energy, by Einstein's rule E equals m times c squared.
+If protons cannot force their way together, how does fusion happen at all? Very tiny things do not behave like cricket balls. A ball thrown at a wall always bounces back. A proton heading for another proton nearly always bounces back too. But once in a very long while, the proton turns up on the far side of the push, close enough to join. This is called tunnelling. The chance is tiny. A proton in the core waits about 900 crore years, on average, before it fuses. But the core holds an enormous number of protons. So a huge number of them fuse in every second. The low chance is why the Sun does not blow up. It uses its fuel slowly and steadily.
+- e.g. Think of a huge crowd at a narrow gate. Almost no single person gets through in any one second, but the crowd is so big that many do.
+- e.g. A kilogram of the Sun's core gives out far less heat each second than a kilogram of your own body does. The Sun is bright because it is so big.
+- e.g. George Gamow worked out tunnelling in 1928. In 1929 Robert Atkinson and Fritz Houtermans used it to explain how stars can shine.
+### When hydrogen becomes helium, a little mass goes missing and comes out as energy · *defined*
+**Definition:** Four hydrogen nuclei have slightly more mass than the one helium nucleus they make. The missing mass, about 0.7 percent, comes out as energy, by Einstein's rule E = mc².
 
-Four hydrogen nuclei together are a little heavier than the single helium nucleus they make. Take 1,000 grams of hydrogen. After fusion you hold 993 grams of helium. The missing 7 grams, about 0.7 percent, leave as light and heat. Albert Einstein showed in 1905 that mass and energy can change into each other. His rule is written E = mc². It says the energy equals the mass times the speed of light times itself.
-- e.g. The sum: 600 million tonnes times 0.007 is about 4.2 million tonnes.
-- e.g. The same rule is why a tiny bit of mass gives a huge amount of energy, because the speed of light is so large.
-- e.g. Fusion gives out far more energy from the same weight of fuel than burning wood or coal.
-### The Sun fuses about 600 million tonnes of hydrogen each second, and about 4 million tonnes of mass leave as light and heat · *defined*
-**Definition:** The Sun gives out about 380 trillion trillion watts. By Einstein's rule, that means about 4 million tonnes of mass leave each second.
+Where does the energy of fusion come from? Weigh what goes in and what comes out. Four hydrogen nuclei go in. One helium nucleus comes out. The helium has a little less mass than the four hydrogen nuclei had. Take 1,000 grams of hydrogen. After fusion there are about 993 grams of helium. Seven grams are missing. They have not been lost. They have left as energy, mostly light and heat. In 1905 Albert Einstein showed that mass and energy can change into each other. His rule is written E = mc². It says: multiply the missing mass by the speed of light, and by the speed of light again. The speed of light is a huge number, so a little mass gives a great deal of energy.
+- e.g. Seven grams is about the mass of two small coins. Turned fully into energy, it could supply a small town with electricity for a year or more.
+- e.g. Burning 1,000 grams of coal turns far less than a millionth of a gram into energy. That is why fusion gives so much more from the same fuel.
+- e.g. The lesson on E = mc² works through this rule slowly.
+### Every second the Sun fuses about 60 crore tonnes of hydrogen, and about 40 lakh tonnes of mass leave as light · *defined*
+**Definition:** The Sun gives out about 380 trillion trillion watts. By Einstein's rule, about 4 million tonnes of mass leave as energy each second. For that, about 600 million tonnes of hydrogen must fuse each second.
 
-A watt tells how fast energy flows. A 100-watt bulb is bright in a room, and the Sun gives out as much as 4 trillion trillion of them. By Einstein's rule, this needs about 4 million tonnes of mass to vanish every second. The Sun must fuse about 600 million tonnes of hydrogen each second to lose that much. In 4.6 billion years the Sun has turned about 100 Earths' worth of mass into light. That is only like losing 3 grams from 10 kilograms of rice.
-- e.g. 4 million tonnes lost each second is about the weight of a million Indian elephants, every second.
-- e.g. At that rate the Sun can go on shining for billions of years, because its hydrogen supply is so large.
-### Neutrinos fly straight out of the core and bring news of what the core is doing now · *defined*
-**Definition:** A neutrino is a tiny particle that almost never bumps into anything. Fusion in the Sun's core makes huge numbers of them, and they stream out of the Sun in all directions.
+Now do the sum for the whole Sun. A watt measures how fast energy flows. An old 100-watt bulb lights a room. The Sun gives out as much as about 4 trillion trillion such bulbs. A trillion is a lakh crore. Einstein's rule turns that light into mass. About 40 lakh tonnes of mass must leave the Sun as energy every second. That is 4 million tonnes. Only 0.7 percent of the fused hydrogen leaves in this way. So the Sun must fuse about 60 crore tonnes of hydrogen each second, which is 600 million tonnes. Check it: 60 crore tonnes times 0.007 is 42 lakh tonnes. It sounds as if the Sun must soon be used up. It will not be, because the Sun is so big.
+- e.g. In 4.6 billion years the Sun has turned about 100 Earths' worth of mass into light. A billion is a thousand million, or 100 crore.
+- e.g. That loss is like 3 grams of rice taken out of a 10-kilogram bag. The bag looks just as full.
+- e.g. 40 lakh tonnes is about the mass of ten lakh elephants, gone every second.
+### Fusion also makes neutrinos, tiny particles that fly straight out of the Sun · *defined*
+**Definition:** A neutrino is a tiny particle with no electric charge and almost no mass. It almost never bumps into anything.
 
-Fusion gives out light, but it also makes tiny particles called neutrinos. Each time four protons become helium, two neutrinos are made. A neutrino almost never touches anything, so it leaves the core in about two seconds and reaches the Earth about eight minutes later. About 65 billion solar neutrinos pass through every square centimetre of you each second, and you feel nothing. They are very hard to catch. In 1968 Raymond Davis Jr. counted them in a huge tank of cleaning fluid deep in a mine in South Dakota, in the United States. He caught only about a third of what John Bahcall's sums predicted. This was the missing neutrino puzzle, and it lasted about 30 years. The answer was that neutrinos change from one kind into another on the way, and his tank caught only one kind.
-- e.g. Neutrinos from the Sun pass through the whole Earth at night as easily as through air. Detectors catch a few by being huge and deep underground.
-- e.g. India has a place in this story. In 1965, deep in the Kolar Gold Fields mine in Karnataka, physicists detected neutrinos made in the air by cosmic rays, which are fast particles from space. The team included the Tata Institute of Fundamental Research and groups from other countries. These were among the first of their kind ever seen.
-- e.g. Davis and Masatoshi Koshiba shared the 2002 Nobel Prize for neutrinos. Takaaki Kajita and Arthur McDonald shared the 2015 prize for showing that neutrinos change kinds.
+How can anyone be sure that fusion is happening in the core today? Fusion makes something besides light. Each time four hydrogen nuclei become one helium nucleus, two tiny particles called neutrinos are made. A neutrino has no electric charge and almost no mass. It passes through nearly everything as if nothing were there. So a neutrino made in the core leaves the Sun in about two seconds. About eight minutes later it reaches the Earth. About 6,500 crore neutrinos from the Sun pass through each square centimetre of you every second. They pass through by day and by night, because the whole Earth hardly stops them. You feel nothing. A few can be caught in huge tanks deep underground.
+- e.g. A fingernail is about one square centimetre. Thousands of crores of neutrinos go through it each second.
+- e.g. The tanks are built deep in mines, so that rock shields them from other particles that would confuse the count.
+- e.g. In 2020 a detector under a mountain in Italy, called Borexino, caught neutrinos from a second, rarer chain of fusion in the Sun.
+### For thirty years, two thirds of the Sun's neutrinos seemed to be missing · *defined*
+**Definition:** Neutrinos come in three kinds, and a neutrino can change from one kind into another as it travels. Early detectors could catch only one kind.
+
+The first count of the Sun's neutrinos gave a shock. In 1968 Raymond Davis Jr. set up a tank of cleaning fluid, as big as a swimming pool, deep in a gold mine in South Dakota in the United States. John Bahcall had worked out how many neutrinos the tank should catch. Davis caught only about a third of that number. Was the model of the Sun wrong, or was the tank? Neither. Neutrinos come in three kinds, and the Sun makes one kind. On the way to the Earth, many change into the other two kinds. Davis's tank could catch only the first kind. In 2001 and 2002 a detector in Canada, which could count all three, found the full number.
+- e.g. Deep in the Kolar Gold Fields in Karnataka in 1965, physicists detected neutrinos made when fast particles from space hit the air. The team came from the Tata Institute of Fundamental Research and groups abroad. These were among the first neutrinos of that kind ever caught.
+- e.g. Davis and Masatoshi Koshiba shared a Nobel Prize in 2002. Takaaki Kajita and Arthur McDonald shared one in 2015 for showing that neutrinos change kind.
 - **Many astronomers in the 1970s and 1980s:** The sums for the Sun must be wrong. Perhaps the core is cooler than the models say. If so, the Sun would make fewer neutrinos, and the missing third would be a fault in the model.
 - **Particle physicists, who had suggested since the 1950s that neutrinos can change kind, such as Bruno Pontecorvo:** The model of the Sun was right, and the neutrinos were the surprise. The Sudbury Neutrino Observatory in Canada showed in 2001 and 2002 that the missing neutrinos had changed kind.
-### Light needs about 100,000 years to climb out of the Sun, because each step goes in a new direction · *defined*
-**Definition:** A random walk is a path made of many short steps, each in a direction chosen by chance. It carries you much less far from the start than the same number of steps in a straight line.
+### Light needs about a lakh years to get out of the Sun, because its path keeps changing direction · *defined*
+**Definition:** A random walk is a path of many short steps, each in a direction set by chance. It carries a walker much less far than the same number of steps in a straight line.
 
-The light made in the core wants to leave, but it cannot go straight. The gas there is so thick that light travels only about a centimetre or less. Then the gas soaks it up and sends it out again in a new, random direction. This happens over and over. A straight run from the core to the surface, about 700,000 kilometres, would take light about 2 seconds. The random path takes somewhere between 10,000 and 170,000 years. If the distance to cross is doubled, the walk takes about four times as many steps. You will see this in the Coin Walk. In the outer part of the Sun the gas boils, and rising gas carries the heat the last stretch. Once light leaves the surface, it crosses to us in 8 minutes.
-- e.g. Picture a dense crowd at a temple festival. You can see a gate 50 metres away. But if every nudge sends you in a random direction, you take a very long time to reach it.
-- e.g. Light now on a window left the Sun's surface 8 minutes ago, but the heat in it was made in the core thousands of years before.
-- e.g. Light shows what the core did long ago. Neutrinos show what it does now. The two agree closely, so the Sun's core has been steady over that long span.
-### Sound waves rolling inside the Sun shake its surface, and the shaking shows what is inside · *defined*
-**Definition:** Helioseismology is the study of waves that ring inside the Sun, by watching how its surface moves up and down.
+Neutrinos leave in two seconds. Light cannot. In the radiative zone the plasma is so thick that light travels about a centimetre or less. Then a particle of the plasma takes the light in and sends light out again in any direction, even backwards. This happens again and again. A path like this is called a random walk. In a straight line, light would cross the 7 lakh kilometres from centre to surface in about 2 seconds. By random walk, the energy needs somewhere between 10,000 and 1.7 lakh years. To get twice as far by random walk, a walker needs about four times as many steps. You test this in the Coin Walk. In the outer third, the boiling plasma carries the energy up much faster, in a matter of weeks.
+- e.g. Picture a packed crowd at a temple festival. A note passed from hand to hand, in any direction, takes very long to reach a gate 50 metres away.
+- e.g. The light on a window left the Sun's surface 8 minutes ago. The energy in that light was made in the core many thousands of years earlier.
+- e.g. Light tells what the core did long ago. Neutrinos tell what the core is doing now. The two agree closely, so the core has been steady all that time.
+### Waves inside the Sun make its surface rise and fall, and this shows what is inside · *defined*
+**Definition:** Helioseismology is the study of the Sun's inside from the regular rise and fall of its surface. Sound waves trapped within the Sun cause that movement.
 
-Sound is a wave that squeezes and stretches whatever it travels through. In the Sun's outer layers the gas rises and sinks like dal boiling in a pot. This is called convection. It makes sound waves that bounce about inside the Sun, as a drum or a bell rings. The Sun's surface rises and falls, in rhythm, about once every five minutes. Robert Leighton and his colleagues found this in the early 1960s. How fast each wave travels depends on how hot and dense the gas is where it passes. So reading the pattern shows what is inside, as a doctor reads a scan. It showed that the boiling layer starts about 70 percent of the way out from the centre. It also showed that below that layer the Sun turns almost like one solid ball.
-- e.g. Tapping a watermelon and listening to judge if it is ripe works the same way. The sound tells you about the inside.
-- e.g. Six stations of the Global Oscillation Network Group watch the Sun from round the world, so one is always in daylight. One station is the Udaipur Solar Observatory in Rajasthan, on an island in Lake Fatehsagar.
-- e.g. Earthquakes do the same job for the Earth: waves from a quake show the layers below our feet.
-### The Sun's gas drags magnetic field lines with it, and the Sun's uneven spin twists them · *defined*
-**Definition:** A magnetic field is the region around a magnet where it pushes and pulls. In the Sun, the moving plasma and the magnetic field are locked together, so the gas carries the field with it.
+Tap a steel tumbler and it rings. The note tells you whether the tumbler is full or empty. The Sun rings too. The boiling plasma of the convection zone makes sound waves. A sound wave is a squeeze that travels through a material. The waves are trapped inside the Sun and bounce about. They make every patch of the surface rise and fall about once in five minutes. Robert Leighton and his colleagues in the United States found this in the early 1960s. How fast a wave travels depends on how hot and how dense the plasma is along its path. So the pattern of ringing works like a scan of the inside. It showed that the boiling zone begins about 70 percent of the way out from the centre.
+- e.g. Nobody can hear the Sun. The notes are far too low, and sound cannot cross empty space. Instruments measure the moving surface from its light.
+- e.g. Six stations round the world watch the Sun in turn, so that one is always in daylight. One of them is the Udaipur Solar Observatory in Rajasthan, on an island in Lake Fatehsagar.
+- e.g. Earthquake waves do the same job for the Earth. They show the layers under our feet.
+### Moving plasma carries magnetic field lines along with it · *defined*
+**Definition:** A magnetic field is the region around a magnet where its push and pull act. In plasma, the moving charges and the magnetic field are tied together, so the plasma carries the field with it.
 
-A magnet pulls iron and pushes or pulls other magnets without touching them. The space around it where it does this is its magnetic field, and field lines show which way the push and pull go. Plasma is made of loose bits that carry electric charge, so it can carry a magnetic field along. Think of field lines as rubber bands threaded through the gas. When the gas moves, the bands move with it. The Sun does not turn all in one piece. Its equator, the belt round its middle, turns once in about 25 days. The parts near its poles, at the top and bottom, turn once in about 35. So gas at the equator races ahead of gas near the poles. A field line that once ran north and south is stretched and wound round the Sun, like a rubber band twisted round a ball. Each turn tightens the band. After many turns, the field is strong and tangled.
-- e.g. Twist a rubber band round a ball of wool again and again, and it stores more tension each time.
-- e.g. Iron filings on paper over a bar magnet show its field lines. The Sun's lines run through hot gas and cannot be seen directly, but spacecraft see the glowing gas that follows them.
-- e.g. The Earth has a magnetic field too, made by moving liquid in its outer core. Some birds and sea turtles sense it to find their way.
-### Sunspots are where loops of twisted field burst through the surface, so spots come in pairs · *defined*
-**Definition:** A sunspot is a cooler patch on the surface where a strong magnetic field slows the boiling gas. It marks a place where a loop of field comes out of the Sun or goes back in.
+The rest of this lesson is about the Sun as a magnet. A magnet pulls iron without touching it. The space around a magnet where it can push and pull is called its magnetic field. We draw the field as lines that show which way the push and pull point. Now recall that plasma is full of loose charged particles. Moving charges and magnetic fields always act on each other. So in plasma, the field and the material are tied together. Think of the field lines as rubber bands threaded through a thick kheer. Stir the kheer, and the bands are dragged along and stretched. In the Sun, wherever the plasma flows, it drags the field lines with it.
+- e.g. Iron filings shaken on paper over a bar magnet line up along its field lines.
+- e.g. The Sun's field lines cannot be seen directly. In spacecraft pictures, glowing plasma traces them as bright loops.
+- e.g. The Earth has a magnetic field too, made by moving liquid iron deep inside. Some birds and sea turtles sense that field, and they use it to find their way.
+### The Sun's middle belt turns faster than its poles, and this winds the field up · *defined*
+**Definition:** The Sun turns faster at its equator than near its poles. The equator turns once in about 25 days, and the polar regions take about 35 days.
 
-Winding makes the field strong. A tight bundle of field is lighter than the gas around it, so it rises. We see spots only in spacecraft pictures or with special safe tools, never by looking at the Sun. Where the loop comes out through the surface, and where it goes back in, the field slows the boiling that would carry heat up. Those two places are cooler and look dark. So spots come in pairs, one at each end of a loop, with opposite magnetic poles, like the two ends of a horseshoe magnet. In 1908 George Ellery Hale showed that spots are magnetic. The field in a spot is several thousand times stronger than the Earth's at the ground. In 1919 he found that the pairs follow a rule. The leading spot is the one that goes first as the Sun turns. In the Sun's north, the leading spot of each pair has one pole. In the south, it has the opposite.
-- e.g. A sunspot is dark only by comparison. Alone in the night sky it would shine brighter than a full Moon.
-- e.g. Spots can be as wide as the Earth, and some groups are many times wider.
-- e.g. The field of a sunspot pair is much like that of a bar magnet bent into a loop.
+The Earth is solid, so all of it turns together, once a day. The Sun is plasma, and it does not turn as one piece. The belt round its middle is called its equator. The top and bottom ends are its poles. The plasma at the equator goes round once in about 25 days. Near the poles it takes about 35 days. So the equator keeps getting ahead. Now think of a field line that runs straight from pole to pole. Its middle is dragged ahead by the fast equator. Lap after lap, the line is wrapped round and round the Sun, like thread wound on a spool. Each lap packs the lines closer together. The field becomes strong and tightly twisted.
+- e.g. Wind a rubber band round a ball again and again. Each turn makes the band tighter and stores more in the stretch.
+- e.g. In five laps of the equator, the plasma near the poles has made only about three and a half laps.
+- e.g. Richard Carrington in England found this uneven turning about 1860, by timing spots at different distances from the equator.
+### A sunspot is a cooler patch where a bundle of magnetic field breaks through the surface · *defined*
+**Definition:** A sunspot is a cooler, darker patch on the Sun's surface. A strong magnetic field there slows the rising of hot plasma.
+
+What happens to the tightly wound field? A tight bundle of field lines pushes some plasma out of itself, so the bundle is lighter than its surroundings. It floats upward, like a bubble in boiling dal. At last a loop of it breaks through the surface. Where the bundle crosses the surface, the strong field holds the plasma and slows the boiling. Less heat comes up from below. So that patch cools to about 4,000 degrees Celsius. The surface around it is at about 5,500. The cooler patch gives out less light and looks dark beside the rest. That dark patch is a sunspot. We see sunspots in spacecraft pictures. Never try to see them yourself.
+- e.g. A sunspot is dark only by comparison. Alone in a night sky, a spot would shine brighter than a full Moon.
+- e.g. Many spots are as wide as the Earth. Some groups are many times wider.
+- e.g. A spot lasts from a few days to a few months.
+- **Court astronomers of China, from at least 28 BCE:** Their records note dark marks on the Sun, seen when thick haze or dust dimmed it. Such watching can damage the eyes, and nobody should copy it. The records are still used to trace the Sun's past.
+- **Thomas Harriot, Johannes and David Fabricius, Christoph Scheiner and Galileo Galilei, in 1610 to 1612:** With the first telescopes they showed that the spots are on the Sun and turn with it. Many scholars in Europe then held that the Sun must be perfect and unmarked. Scheiner at first said the spots were small planets.
+- **John Evershed, at the Kodaikanal Observatory in Tamil Nadu, in 1909:** He found that gas flows outward across the outer ring of a sunspot. This is called the Evershed effect. It showed that a spot is a flowing, active place.
+### Sunspots come in pairs, like the two ends of a magnet · *defined*
+**Definition:** The two spots of a pair mark the two feet of one loop of magnetic field. One spot has a north magnetic pole and the other a south.
+
+A loop that breaks through the surface has two feet. The field comes out of the Sun at one foot and goes back in at the other. Each foot makes a spot. So spots usually come in pairs. Every magnet has a north pole and a south pole. One spot of a pair is a north pole and the other a south pole, like the ends of a horseshoe magnet. In 1908 George Ellery Hale in California showed that spots are strongly magnetic. A spot's field is thousands of times as strong as the Earth's field at the ground. Later Hale found a rule. In the Sun's northern half, the spot that leads as the Sun turns has one pole. In the southern half, the leading spot has the other.
+- e.g. In spacecraft pictures taken in ultraviolet light, bright arches of plasma join the two spots of a pair.
+- e.g. Hale could tell a field was there because it splits the dark lines in the light from a spot.
 - **George Ellery Hale, working at Mount Wilson in California, United States, in 1908:** He saw that the dark lines in the light from spots were split into pieces, the sign of a strong magnetic field. This was the first magnetic field found anywhere outside the Earth.
-- **John Evershed, at the Kodaikanal Observatory in Tamil Nadu, in 1909:** He found that gas flows outward across the outer ring of a sunspot. This is now called the Evershed effect. It showed that a spot is not a still dark pool but an active, flowing place.
-- **Ruby Payne-Scott, an Australian radio engineer and scientist, in 1945 and 1946:** She helped show that sunspots send out strong bursts of radio waves, and she was among the first radio astronomers. In 1951 she had to give up her permanent post when she married, because the rules of the time said so.
-### The sunspot count rises and falls about every 11 years · *defined*
-**Definition:** The sunspot cycle is the rise and fall in the number of sunspots. It takes about 11 years, but single cycles run from about 9 to 14.
+- **Ruby Payne-Scott, an Australian physicist, in 1945 and 1946:** She showed that sunspots send out strong bursts of radio waves, and she was among the first radio astronomers anywhere. Married women were not allowed to hold permanent posts in her laboratory, so she kept her marriage secret. When it became known in 1950, her permanent post was taken away.
+### The number of sunspots rises and falls about every 11 years · *defined*
+**Definition:** The sunspot cycle is the regular rise and fall in the number of sunspots. It takes about 11 years on average. Single cycles have taken from about 9 to 14 years.
 
-In 1826 Heinrich Schwabe, a pharmacist in the town of Dessau in Germany, began to count sunspots on every clear day. He hoped to catch a planet crossing the Sun inside the orbit of Mercury. He found no planet. After 17 years, he found a rhythm instead. The number of spots rose and fell about every ten years. In the 1840s and 1850s, Rudolf Wolf in Switzerland made a daily number from the counts, called the Wolf number, and traced it back to the first telescope records. Cycles are numbered from the one that began in 1755. Cycle 25 began in December 2019, and its busiest years were around 2024 and 2025. Some cycles peak below 100 on the Wolf number, and one, in 1958 CE, went above 280.
-- e.g. The Wolf number is 10 times the number of spot groups plus the number of single spots. A day with 3 groups and 8 spots gives 10 times 3 plus 8, which is 38.
-- e.g. In 2019 there were many days with no spots at all. Near the peak, in 2024, there were days with dozens.
-- e.g. Observatories in India, such as Kodaikanal, have kept sunspot records for more than a hundred years.
-### The Sun's magnetic field flips every 11 years, and the dynamo that does it is not fully understood · *idea*
-**Definition:** A dynamo is a machine that turns motion into a magnetic field. Scientists think the Sun's spinning, boiling gas works as one, but they cannot yet predict it well.
+For 200 years after the telescope, nobody saw a pattern in the spots. Then in 1826 Heinrich Schwabe, a pharmacist in Dessau in Germany, began to count them on every clear day. He was hoping to catch a new planet crossing the Sun. He never found one. After 17 years he noticed something else. The number of spots rose for some years and then fell again. Rudolf Wolf in Switzerland then gathered old records and found that the rise and fall takes about 11 years. In the quiet years, weeks pass without a single spot. In the busy years, there are dozens at once. The cycles are numbered. Cycle 25 began in December 2019 and was busiest around 2024.
+- e.g. Wolf made one number for each day. It is ten times the number of spot groups, plus the number of single spots. Three groups and 8 spots give 10 times 3 plus 8, which is 38.
+- e.g. The Kodaikanal Observatory has photographed the Sun on nearly every clear day since the early 1900s.
+- e.g. The strongest cycle on record peaked in 1958, with a yearly average above 280 on Wolf's scale. Some cycles peak below 100.
+- **Annie Maunder and Walter Maunder, at Greenwich in England, in 1904:** They plotted where on the Sun the spots appear. Each cycle starts with spots far from the equator. As the years pass, new spots appear closer and closer to the equator. The chart looks like a row of butterflies. Annie Maunder was a trained mathematician, and for years her share in the work went without credit.
+- **Samuel Heinrich Schwabe, the pharmacist who found the cycle:** He was not a paid astronomer, and at first few took notice of his paper of 1843. Wolf's long records and a mention in a famous book by Alexander von Humboldt made others look again.
+### Every 11 years the Sun's magnetic poles swap, and why they do is not fully understood · *idea*
+**Definition:** A dynamo is anything that makes a magnetic field from motion. Scientists think the Sun's turning, boiling plasma works as a dynamo. They cannot yet predict it well.
 
-Every 11 years or so, the Sun's magnetic poles swap places. The end that was north becomes south. After another 11 years they swap back, so the full magnetic cycle takes about 22 years. Spots show the swap. In one cycle the first spot of each pair in the north has one pole, and in the next cycle it has the other. Why does this happen? Nobody knows for sure. A leading idea comes from Horace Babcock in 1961 and Robert Leighton in 1969. In it, winding makes loops, and the loops rise as spots. As the spots fade, their leftover field drifts to the poles. There it cancels the old field and builds a new one pointing the other way. That sets up the next cycle. Yet forecasts of how strong the next cycle will be still often fail.
-- e.g. The Sun's polar field flipped in 2013 and again around 2023 to 2024, each time near the peak of a cycle.
-- e.g. In 2019 a panel of experts forecast a weak Cycle 25, and the cycle turned out stronger than their forecast.
-- e.g. Dynamos also make the Earth's magnetic field and Jupiter's, in different ways.
+The Sun as a whole has a north and a south magnetic pole, as the Earth has. Around the busiest part of each cycle, something striking happens. The two poles swap. After the next 11 years they swap back. So the full magnetic rhythm takes about 22 years. The spots show the swap. In each new cycle, the leading spots have the opposite pole to those of the last cycle. Why does the field keep rebuilding itself the other way round? A leading idea came from Horace Babcock in 1961 and Robert Leighton in 1969. As spots fade, their leftover field drifts towards the poles. There it cancels the old field and builds a new one pointing the other way. The winding then starts again. But forecasts of the next cycle still often fail.
+- e.g. The Sun's poles swapped around 2013 and again around 2023 to 2024.
+- e.g. In 2019 a panel of experts forecast a weak Cycle 25. The cycle turned out stronger than their forecast.
+- e.g. The Earth's magnetic poles swap too, but at uneven times, hundreds of thousands of years apart.
 - **Followers of the Babcock-Leighton idea, including Arnab Rai Choudhuri of the Indian Institute of Science in Bengaluru:** The key step is that spots tilt a little, so their leftover field drifts to the poles. Choudhuri and colleagues used a model of this kind to forecast in 2007 that Cycle 24 would be weak, and it was.
 - **Researchers who put the winding in a thin layer at the bottom of the boiling zone:** A layer where the spin changes sharply, called the tachocline, may do most of the winding. They think this layer makes the cycle regular.
 - **Researchers who think turbulence alone makes much of the field:** The boiling gas could make small-scale field everywhere, with no need for a tidy cycle. They say this may explain why cycles are so uneven.
-### A Sun with more spots shines slightly brighter, and the Sun's changes cannot explain today's warming · *defined*
-**Definition:** Total solar irradiance is the Sun's light and heat that arrives at the top of the Earth's air. It is about 1,361 watts on each square metre.
+### A Sun with more spots shines very slightly brighter, not dimmer · *defined*
+**Definition:** Total solar irradiance is the Sun's energy arriving on each square metre at the top of the Earth's air. It is about 1,361 watts, and it changes by about 0.1 percent over a cycle.
 
-A watt tells how fast energy flows. A small LED bulb uses 10 watts. At the top of the Earth's air, sunlight brings about 1,361 watts to each square metre, as much as about 136 such bulbs shining on a table-top. Sunspots are dark, so you might expect a spotty Sun to shine less. Satellites have measured the Sun's total light since 1978. The Sun shines about 0.1 percent brighter at the busy peak of the cycle than at the quiet low. The spots take a little light away, but bright patches round them, called faculae, add more. The change is about 1 watt on each square metre, out of about 1,361. It is far too small to explain the warming of the Earth since the 1800s. Since the 1980s, the Sun's output has gone slightly down while the Earth has warmed. Climate scientists find that the cause is the extra carbon dioxide and other gases that people have released.
-- e.g. The Earth is nearer to the Sun in January than in July, and gets about 7 percent more sunlight in January. That swing is about 70 times larger than the change across the Sun's cycle.
-- e.g. Faculae are bright patches made by the same magnetic fields that make spots. They show up in spacecraft pictures near active areas.
-- e.g. Satellites at the top of the air measure sunlight with instruments that are checked against each other.
-- **Researchers who measure the Sun's total light from satellites since 1978:** They find a steady 0.1 percent change over each cycle and no upward trend since the 1980s. This rules out the Sun as the main cause of recent warming.
-- **Researchers who study the upper air, such as Lesley Gray and colleagues:** The Sun's ultraviolet light changes more than its total light, about a few percent over a cycle. It affects the ozone layer and winds high above, and may nudge winter weather in some regions. The effect is real but small.
-### In the Maunder Minimum, from about 1645 to 1715, sunspots almost vanished · *debated*
-**Definition:** A grand minimum is a stretch of decades when the Sun shows very few spots. The best known is the Maunder Minimum.
+Spots are dark. So you would expect a Sun with many spots to give a little less light. Satellites have measured the Sun's light since 1978. A small LED bulb uses about 10 watts. At the top of the Earth's air, sunlight brings about 1,361 watts to every square metre. That is like 136 such bulbs shining on a table-top. In the busy years of the cycle, this number is higher by about 1 watt, not lower. The reason is that the same magnetic fields make bright patches too, called faculae. They are small, but there are many of them round the spots. The spots take away a little light. The faculae add more than the spots take away.
+- e.g. A change of 1 watt in 1,361 is about one part in a thousand.
+- e.g. The Earth is nearer to the Sun in January than in July, and receives about 7 percent more sunlight then. That swing is about 70 times bigger than the change over the cycle.
+- e.g. The Sun's ultraviolet light changes more than its total light, by a few percent over a cycle.
+### The Sun's small changes cannot explain the warming of the Earth · *defined*
+**Definition:** Over the last 150 years the Sun's output has changed far too little to explain the warming of the Earth. Since the 1980s it has slightly fallen.
 
-From about 1645 to 1715 CE, astronomers in Europe saw very few sunspots, and in some years none. Gustav Spörer and Edward Maunder drew attention to this in the 1800s. In 1976 John Eddy brought the case back with evidence from old records and from tree rings. Aurora, the glowing lights in the sky near the poles, were rare in Europe in those years. It was also a cold stretch, called the Little Ice Age. Did the quiet Sun cause the cold? Scientists disagree. Great volcanic eruptions, changes in ocean currents and perhaps fewer people on the farmland of the Americas also cooled the world. The Sun may have added a small part.
-- e.g. When the Sun is quiet, more cosmic rays, which are fast particles from space, reach the Earth. They make more of a rare kind of carbon called carbon-14. Trees lock carbon-14 into their rings as they grow, so tree rings keep a record of the Sun's moods for thousands of years.
-- e.g. There were other quiet stretches: about 1790 to 1830, the Dalton Minimum, and about 1460 to 1550, the Spörer Minimum.
-- e.g. A quiet Sun still turns, and still has some magnetic field.
+The Earth has warmed by more than 1 degree Celsius since the late 1800s. Could the Sun be the cause? It is a fair question, because sunlight is where the Earth's heat comes from. The measurements answer it. Over a cycle the Sun's light changes by only one part in a thousand. That is far too small. And since the 1980s the Sun's output has gone slightly down, while the Earth has gone on warming. The two lines on the graph move in opposite ways. Climate scientists find that the main cause is carbon dioxide and other gases that people have added to the air. These gases hold back some of the heat that the Earth sends out to space.
+- e.g. If the Sun were the cause, the high air and the low air would both warm. In fact the low air has warmed and the high air has cooled, which is the mark of heat held back by gases.
+- e.g. The lesson on how heat moves explains how these gases take in heat rays.
+- **Researchers who measure the Sun's total light from satellites, since 1978:** They find a change of about 0.1 percent over each cycle and no upward trend since the 1980s. This rules out the Sun as the main cause of the recent warming.
+- **Researchers who study the upper air, such as Lesley Gray and colleagues:** They find that changes in the Sun's ultraviolet light affect the ozone layer and the winds high up. This may nudge winter weather in some regions. The effect is real but small.
+### From about 1645 to 1715 CE, sunspots almost vanished · *debated*
+**Definition:** A grand minimum is a stretch of some decades in which the Sun shows very few spots. The best known is the Maunder Minimum.
+
+The cycle does not always run. From about 1645 to 1715 CE, astronomers in Europe were watching the Sun with telescopes. They saw very few spots, and in some years none. Gustav Spörer and Walter Maunder drew attention to this gap in the late 1800s. In 1976 John Eddy gathered more evidence. The glowing night lights called aurorae were rare in those years. Tree rings from that time also show the mark of a quiet Sun. Those same decades were unusually cold in Europe and some other places. People call that time the Little Ice Age. Did the quiet Sun cause the cold? Scientists do not agree. Big volcanic eruptions in those years cooled the world as well.
+- e.g. When the Sun is quiet, more fast particles from deep space reach the Earth's air. They make more of a rare kind of carbon called carbon-14. Trees take carbon-14 into each year's ring as they grow.
+- e.g. So tree rings hold a record of the Sun's activity going back thousands of years.
+- e.g. There were other quiet stretches. One, about 1790 to 1830, is called the Dalton Minimum.
 - **John Eddy, an American astronomer, in 1976:** The Sun's quiet years and Europe's cold years went together, so a weaker Sun may have chilled the Earth a little.
 - **Climate historians who study volcanoes and oceans:** Big eruptions put dust into the high air and cool the world for a few years. They find that eruptions fit the cold decades better than the Sun does.
 - **Researchers who study the Sun's ultraviolet light:** A quiet Sun gives less ultraviolet light. That may have changed winds in the high air and made some European winters colder, with little change in the world's average.
-### A flare is what twisted magnetic loops have stored, let go in minutes · *defined*
-**Definition:** A solar flare is a sudden burst of light from the Sun. It lasts minutes to an hour. It is made when twisted magnetic loops snap and join again in a new shape.
+### A flare is energy stored in twisted magnetic loops, let go in minutes · *defined*
+**Definition:** A solar flare is a sudden burst of light, X-rays and fast particles from the Sun. It happens when twisted magnetic field lines break and join again in a simpler shape.
 
-Winding stores energy in the Sun's magnetic loops, as a twisted rubber band stores it. Sometimes two loops that point in opposite directions are pushed together. They break and join again in a new shape, a process called magnetic reconnection. The stored energy is let go in minutes, as light, heat and fast particles. Flares are ranked by the X-rays that satellites measure. The classes are A, B, C, M and X, and each is 10 times the one before. So an X1 flare is 10 times an M1 flare, and an X2 flare is twice an X1.
-- e.g. A big flare lets go as much energy as all the sunlight that falls on the Earth in some months. That sounds huge, but it is only what the Sun gives out in less than a fortieth of a second.
-- e.g. An M5 flare is five times as strong as an M1 flare.
-- e.g. In 1945 and 1946, Ruby Payne-Scott and her team recorded radio bursts from the Sun that came with flares.
-### A storm leaves the Sun in three parts that reach the Earth at three different speeds · *defined*
+A twisted rubber band stores energy. Let go, and it snaps back. The twisted field above a group of sunspots stores energy too. Sometimes two bundles of field pointing in opposite ways are pressed together. The lines break and join again in a new, less twisted shape. This is called magnetic reconnection. The stored energy comes out within minutes. It comes out as light, as X-rays and as fast particles. This burst is a solar flare. X-rays are a kind of light that the eye cannot see. Satellites measure a flare's X-rays and give it a class: A, B, C, M or X. Each class is ten times as strong as the one before. So an X1 flare is ten times as strong as an M1 flare.
+- e.g. A big flare lets go as much energy as all the sunlight that falls on the Earth in some months. For the Sun, that is what it gives out in a small part of one second.
+- e.g. An M5 flare is five times as strong as an M1 flare. An X2 flare is twice as strong as an X1.
+- e.g. The Earth's air stops a flare's X-rays high above the ground, so they do not reach us.
+### The Sun's thin outer atmosphere is far hotter than its surface, and nobody is sure why · *debated*
+**Definition:** The corona is the Sun's thin outer atmosphere. Its temperature is more than 10 lakh degrees Celsius, while the surface below it is at about 5,500.
+
+Walk away from a hot tawa and the air gets cooler. The Sun breaks this rule. Its surface is at about 5,500 degrees Celsius. Above it lies the corona, a very thin outer atmosphere. The corona is at more than 10 lakh degrees. In about 1940 Walter Grotrian in Germany and Bengt Edlén in Sweden worked this out. The corona's light showed iron atoms that had lost many electrons, and that needs enormous heat. Something must carry energy up from below and release it there. Most scientists agree that the magnetic field does it. They disagree about how. The corona is very thin, so it holds little heat in total. A spacecraft can fly through it behind a shield.
+- e.g. India's Aditya-L1 spacecraft, launched in September 2023, watches the corona from 15 lakh kilometres away. Its project director was Nigar Shaji, an engineer from Tenkasi district in Tamil Nadu.
+- e.g. NASA's Parker Solar Probe first flew through the corona in 2021. In December 2024 it passed about 61 lakh kilometres from the surface.
+- e.g. A thin gas can be very hot and still hold little heat, because it has so few particles.
+- **Researchers who favour heating by waves, following Hannes Alfvén:** The boiling surface shakes the feet of the field lines. Waves run up the lines, as a wave runs along a shaken rope, and give up their energy in the corona. Spacecraft have seen such waves. Whether they carry enough energy is not settled.
+- **Researchers who favour many tiny flares, following Eugene Parker in 1988:** The moving surface keeps twisting the field lines. The lines keep snapping and joining in countless small bursts, each too small to see. Together these would keep the corona hot. Some small bursts have been seen. Whether there are enough is not settled.
+- **Many researchers today:** They think both things happen, in different places on the Sun. The spacecraft near the Sun are meant to find the share of each.
+### The Sun blows a thin wind of plasma past all the planets · *defined*
+**Definition:** The solar wind is a thin stream of plasma that flows outward from the corona all the time. Its speed is about 400 to 800 kilometres each second.
+
+The corona is so hot that the Sun's gravity cannot hold on to all of it. Plasma streams away into space the whole time, in every direction. This is the solar wind. It moves at about 400 to 800 kilometres each second and takes two to four days to reach the Earth. It is extremely thin. A sugar-cube of space near the Earth holds only a few of its particles. The Earth's magnetic field turns most of the wind aside. In 1958 Eugene Parker, a young American physicist, worked out that such a wind must exist. The reviewers of his paper said he was wrong. The journal's editor was the astrophysicist Subrahmanyan Chandrasekhar, who grew up in Chennai. He found no mistake in the sums and published the paper anyway.
+- e.g. A comet's gas tail always points away from the Sun, whichever way the comet is moving. The solar wind pushes it. Ludwig Biermann in Germany used this as a clue in 1951.
+- e.g. The wind carries more than 10 lakh tonnes of plasma away from the Sun every second. Even so, the Sun has lost only a tiny share of its mass in this way.
+- e.g. The wind blows out far beyond the planets. The Voyager 1 spacecraft crossed its outer edge in 2012.
+- **Sydney Chapman, a British scientist, in the 1950s:** He held that the corona is a still atmosphere that reaches far out and simply thins away. That fitted what was then known about heat in a thin gas.
+- **Eugene Parker, in 1958:** He showed that a still corona that hot could not stay in balance. It has to flow outward faster and faster. Measurements by the Soviet Luna 1 in 1959 and the American Mariner 2 in 1962 proved him right.
+### A storm from the Sun arrives in three parts, at three different speeds · *defined*
 **Definition:** A coronal mass ejection, or CME, is a huge cloud of plasma and magnetic field thrown off the Sun. It often comes with a flare, but a flare and a CME are different things.
 
-Light and X-rays from a flare reach the Earth in about 8 minutes. On the sunlit side they can block some radio signals. Fast particles that carry electric charge follow within minutes to hours, and are a danger to satellites and astronauts. The cloud itself, the CME, travels more slowly. The very fastest take about 15 to 20 hours to reach the Earth, and a slow one takes three or four days. If a CME hits the Earth's magnetic field and its own field points the right way, it drives a magnetic storm and bright aurora. Spacecraft that watch the Sun, such as India's Aditya-L1, can spot a CME leaving and give hours to days of warning.
-- e.g. A storm is like a distant firework. You see the flash first, then feel the bang, then smell the smoke.
-- e.g. In May 2024 a strong storm made red aurora over Ladakh, which astronomers at the Hanle observatory recorded.
-- e.g. Airlines can steer planes away from the poles when a particle storm is coming, to keep radio contact.
-### The Carrington storm of 1859 shows what the Sun can do to a world full of wires · *defined*
-**Definition:** A Carrington-class storm is the strongest kind of space storm on record, named after the storm of September 1859.
+Sometimes a twisted loop does more than flare. It throws a huge cloud of plasma out into the solar wind. The cloud is called a coronal mass ejection, or CME. A storm from the Sun then reaches the Earth in three parts. First come the light and X-rays of the flare, after about 8 minutes. They can cut off some radio signals on the sunlit side. Next come very fast charged particles, within minutes to hours. They can damage satellites and are a danger to astronauts. Last comes the cloud itself. The fastest clouds take about 15 to 20 hours, and slow ones three or four days. If the cloud strikes the Earth's magnetic field in the right way, it shakes the field. This magnetic storm can disturb power lines, and it lights up aurorae.
+- e.g. An aurora is a glow high in the air near the Earth's poles. It is made when charged particles are driven down into the air.
+- e.g. In May 2024 a strong storm made a red aurora that cameras at Hanle in Ladakh recorded.
+- e.g. Aditya-L1 sits between the Sun and the Earth, where it can measure a cloud before the cloud reaches us.
+### The storm of 1859 shows what the Sun can do to a world full of wires · *defined*
+**Definition:** The Carrington storm of September 1859 is the strongest magnetic storm in the written record. Storms of that size are called Carrington-class.
 
-On 1 September 1859, two English astronomers, Richard Carrington and Richard Hodgson, each saw a huge sunspot group flare up. A patch of it shone in white light for a few minutes. About 17 hours later, a great storm hit the Earth. Aurora were seen as far south as the Caribbean. Telegraph lines failed in Europe and North America, and some operators felt shocks. A few lines even worked for a while with their batteries switched off, on current from the sky alone. Today we depend on satellites, long power lines and radio, so a storm like that could do serious harm. It is rare, but it can happen again.
-- e.g. In July 2012 a cloud as strong as the 1859 one crossed the Earth's orbit, but the Earth had passed that spot about a week earlier.
-- e.g. Magnetometers at Colaba Observatory in Bombay, now Mumbai, recorded great storms in the 1800s, and the records are still studied.
-- e.g. Satellite makers can add shields, and power companies can learn to switch lines off safely, if they get a warning.
-### Sun-like stars sometimes have flares far bigger than any seen on the Sun, and tree rings may show that the Sun did too · *debated*
-**Definition:** A superflare is a flare thousands of times stronger than the biggest flares seen on the Sun in modern times.
+On 1 September 1859, two English astronomers were each studying a large group of sunspots with their instruments. Richard Carrington and Richard Hodgson both saw two patches of the group blaze white for a few minutes. Nobody had seen a flare before. About 17 hours later a great magnetic storm struck the Earth. Aurorae were seen as far towards the equator as the Caribbean. The telegraph was the fastest way to send messages then, along wires. Lines failed across Europe and North America. Some operators got shocks. A few lines worked for hours with their batteries disconnected, on current that the storm drove through the wires. Today we depend on satellites, long power lines and radio. A storm of that size could do serious harm.
+- e.g. The magnetic instruments at the Colaba Observatory in Bombay, now Mumbai, recorded the 1859 storm. Their record is one of the best in the world and is still studied.
+- e.g. In July 2012 a cloud about as strong as that of 1859 crossed the Earth's path. The Earth had been at that spot about a week earlier.
+- e.g. With a warning, power companies can protect their lines, and satellites can be put into a safe mode.
+### Stars like the Sun sometimes have far bigger flares, and tree rings hint that the Sun may have had them too · *debated*
+**Definition:** A superflare is a flare hundreds or thousands of times stronger than the biggest flares seen on the Sun in modern times.
 
-The Kepler space telescope watched tens of thousands of Sun-like stars for years and found superflares on some of them. Studies disagree. Early work with Kepler said a star like the Sun might have one every several hundred years. Some later studies gave waits of thousands of years, and a 2024 study gave about once in a hundred years. Has the Sun had one? In 2012 Fusa Miyake, a Japanese physicist, studied rings of Japanese cedar trees. The rings from the year 774 or 775 CE held a sudden jump in carbon-14. It was as if a huge burst of radiation had struck the Earth in a single year. Other jumps have been found since. What caused them? A giant solar flare is one idea, and there are others.
-- e.g. Carbon-14 is made when fast particles from space hit the air, and trees take it in as they grow. A jump in one ring is a record of a burst that year.
-- e.g. The jump of 774 to 775 CE was about 20 times bigger than the normal rise and fall from the cycle.
-- e.g. If a flare like that struck now, satellites and power lines would be at risk across the world.
+Is the Carrington flare the worst the Sun can do? The Kepler space telescope watched tens of thousands of stars like the Sun for years. Some of them had superflares, far stronger than anything seen on the Sun. How often would a star like the Sun have one? The studies disagree. Their answers run from about once in a hundred years to once in several thousand. There is a clue on the Earth as well. In 2012 Fusa Miyake, a physicist in Japan, measured carbon-14 in the rings of old cedar trees. The ring for the year 774 or 775 CE showed a sudden jump. A huge burst of fast particles had struck the Earth's air within a single year. Was that the Sun? Many scientists think so. Not all agree.
+- e.g. The jump of 774 to 775 CE was about 20 times bigger than the usual rise and fall over a sunspot cycle.
+- e.g. Several more jumps of this kind have since been found in tree rings from other centuries. They are now called Miyake events.
+- e.g. A burst like that today would put satellites and power lines at risk across the world.
 - **Researchers such as Fusa Miyake and Ilya Usoskin, who read the spikes as giant solar particle storms:** Solar storms are the only known source of enough fast particles. Also, tree rings and polar ice agree on the date of the jump.
 - **Researchers who think a different source made the jump, such as a gamma-ray burst from far away:** The Sun's magnetic field may be too weak to make a flare that big. A burst from far away could explain a jump without any sign of an aurora in the records.
 - **Researchers who study Sun-like stars that have superflares:** These stars often spin faster and have bigger spots than the Sun. So a superflare on a star like that tells little about the calmer Sun.
-### What is the Sun made of? Two careful ways give different amounts of heavy atoms · *debated*
-**Definition:** Astronomers measure what the Sun is made of by splitting its light and by using sound waves. The two methods disagree about the share of atoms heavier than helium.
+### How much of the Sun is heavier atoms? Two careful methods give different answers · *debated*
+**Definition:** The Sun's share of atoms heavier than helium is measured from the dark lines in its light. It is tested with the waves inside the Sun. The two do not agree.
 
-The Sun is about 73 percent hydrogen and 25 percent helium by mass. All other atoms, such as carbon, oxygen and iron, make up the last one or two percent. We read this from the dark lines in the Sun's light. When sunlight is spread into a rainbow, thin dark lines show up in it. Each kind of atom takes out its own lines, so the lines tell us what the Sun holds. But how much of those atoms there are changes the sums for how fast sound waves travel inside. In 2009 a team led by Martin Asplund found a lower share of heavy atoms, about 1.3 percent, using better models of the Sun's boiling surface. But sound waves, which run through the whole Sun, fit the older, higher value of about 1.7 percent. The mismatch is called the solar abundance problem, and it is not solved.
-- e.g. A small change in the share of heavy atoms changes how clear the Sun's gas is, and so the depth at which the boiling starts.
-- e.g. The Sun's heavy atoms are the same kinds we find in the Earth and in meteorites, and the shares are close but not equal.
-- e.g. Neutrinos from the CNO cycle, a smaller fusion chain that uses carbon, nitrogen and oxygen, can also help test the answer.
+Cecilia Payne showed that the Sun is nearly all hydrogen and helium. The small remainder is heavier atoms, such as carbon, oxygen and iron. How small is it? There are two ways to find out. One is to read the dark lines in sunlight very carefully. In 2009 a team led by Martin Asplund did this with better models of the boiling surface. They found about 1.3 percent. The other way uses the waves inside the Sun. Heavier atoms make the plasma less clear, and that changes where the boiling zone begins. The waves fit an older, higher value of about 1.7 percent. Both methods are careful, and they do not agree. This is called the solar abundance problem.
+- e.g. The difference between 1.3 and 1.7 percent sounds small. It shifts the depth of the boiling zone by thousands of kilometres.
+- e.g. Neutrinos from the rarer chain of fusion, which uses carbon, nitrogen and oxygen, give a third way to test the answer.
 - **Martin Asplund and colleagues, in 2009:** Using three-dimensional models of the boiling surface, their readings of the Sun's light give less carbon, nitrogen and oxygen than the old estimates.
 - **Helioseismologists such as Sarbani Basu, who studied in India and works at Yale University, and H. M. Antia of the Tata Institute of Fundamental Research in Mumbai:** They compared the new composition with the speed of sound waves inside the Sun, and found that the older composition fits the waves better.
 - **Some later studies that use other models and line choices:** They arrive at values close to the older, higher shares. Others stay near the lower values. The argument is still open.
-### Does the sunspot cycle change India's rain? A search that began in the 1800s has no clear answer · *debated*
-**Definition:** The monsoon is the seasonal rain that many Indian farms depend on. Researchers have asked for more than a century whether sunspot numbers change it.
+### Does the sunspot cycle change India's rain? More than a century of searching has given no clear answer · *debated*
+**Definition:** The monsoon is the season of rain-bearing winds that most Indian farms depend on. Whether the sunspot cycle affects it has been studied since the 1870s.
 
-After the great famines of the 1870s, scientists in India and Britain searched for a way to forecast the monsoon. Some looked at sunspots, because the Sun's light is the engine of all weather. A link would have been a very useful warning. Some studies found that rain rose and fell with the cycle in some places. Others found no link. Today most monsoon forecasters look at the oceans, such as the heat of the Pacific and the Indian Ocean. Sunspots have a small role at most. The Sun is the ultimate source of the monsoon's heat, but that does not mean small changes in the Sun make large changes in the rain.
-- e.g. A dry year and a wet year can both happen at the same point in the cycle, so the cycle cannot be the main cause.
-- e.g. The Indian Institute of Tropical Meteorology in Pune keeps long records of rainfall in India.
-- e.g. A good scientist treats a link that fits some places and years and not others as a question, not an answer.
-- **Indian scientists such as H. N. Bhalme, at the Indian Institute of Tropical Meteorology in Pune, who around 1980, with D. A. Mooley, found a rhythm of about 22 years in Indian floods that matched the double sunspot cycle:** They found that big floods and droughts in India seemed to follow the 22-year rhythm. They said the pattern was worth testing further.
-- **Most monsoon researchers today:** The monsoon follows the heat of the oceans and the winds, especially El Niño, a warming of the Pacific Ocean that changes winds across the world. The link to sunspots is weak, changes from decade to decade and is not used in forecasts.
+The monsoon is the season of winds that bring most of India's rain. In the 1870s the rains failed, and terrible famines followed. Scientists in India and Britain searched for any way to forecast the monsoon. Some turned to sunspots. The idea was reasonable. The Sun's heat drives all weather, and the spots were known to follow a rhythm. Some studies found that rain rose and fell with the cycle in some regions. Others looked at different regions and years and found nothing. Today's forecasters rely mainly on the temperature of the oceans. The Sun is the source of the monsoon's heat. But a change of one part in a thousand in that heat has shown no steady effect on the rain.
+- e.g. A very dry year and a very wet year have both happened at the same point of the cycle.
+- e.g. The Indian Institute of Tropical Meteorology in Pune keeps rainfall records for India going back to the 1800s.
+- e.g. A link that shows up in some places and some decades, and not in others, is a question still to be tested.
+- **H. N. Bhalme and D. A. Mooley, at the Indian Institute of Tropical Meteorology in Pune, about 1980:** They found a rhythm of about 22 years in large droughts and floods in India. It seemed to match the 22-year magnetic cycle of the Sun. They said the pattern needed further testing.
+- **Most monsoon researchers today:** They find that the monsoon follows the heat of the oceans and the winds. The biggest known influence is El Niño, a warming of the Pacific Ocean that changes winds across the world. The link to sunspots is weak, changes from decade to decade and is not used in forecasts.
 
 ## Mostly agreed
-- The Sun's fusion runs mainly on one chain of steps in the core. A small share runs on another chain, called the CNO cycle. About 99 percent of the light comes from the main chain. *How we know:* In 2020 the Borexino detector, deep under the Gran Sasso mountain in Italy, caught neutrinos made by the CNO cycle for the first time. The count matched what models said.
+- The Sun's fusion runs on two chains of steps. About 99 percent of the energy comes from the main chain. About 1 percent comes from a second chain that uses carbon, nitrogen and oxygen as helpers. *How we know:* In 2020 the Borexino detector, deep under the Gran Sasso mountain in Italy, caught neutrinos from the second chain for the first time. The count matched what the models said.
 - The Sun is almost a perfect ball. Its width across the equator is only about 10 kilometres more than from pole to pole. *How we know:* Satellites, including the RHESSI spacecraft, measured the Sun's edge with great care. The flattening is tiny because the Sun turns slowly.
 - Many other stars like the Sun have magnetic cycles too. *How we know:* Since 1966 the Mount Wilson survey has watched the light from about a hundred Sun-like stars. It found that many brighten and fade over cycles of a few years to about 25 years.
-- A spacecraft has flown through the Sun's outer atmosphere and survived. *How we know:* NASA's Parker Solar Probe first entered the corona in 2021. In December 2024 it came within about 6 million kilometres of the surface. It moved at about 690,000 kilometres each hour, and a heat shield protected it.
+- A spacecraft has flown through the Sun's outer atmosphere and kept working. *How we know:* NASA's Parker Solar Probe first entered the corona in 2021. In December 2024 it was moving at about 6.9 lakh kilometres each hour, faster than anything else people have built. A heat shield about 11 centimetres thick protected it.
 
 ## How we found out
-**Heinrich Schwabe, Rudolf Wolf, Edward Sabine, Richard Carrington, 1826 CE to 1859 CE.** In 1826 Heinrich Schwabe, a pharmacist in the town of Dessau in Germany, bought a small telescope. He was looking for a planet that many thought circled the Sun inside the orbit of Mercury. If it existed, it would show as a small dark dot crossing the Sun. So he drew the Sun's spots on every clear day. He never found the planet. But he noticed that the number of spots rose and fell. In 1843 he published 17 years of counts and said the spots seemed to come and go about every ten years. At first few paid attention. Then Rudolf Wolf in Switzerland gathered records back to the early 1700s and fixed the period at about 11 years. Around 1852 several astronomers noticed that compass needles on the Earth swing in the same rhythm. So the Sun's spots and the Earth's magnets belonged together. In 1859 the great storm after Carrington's flare made the link plain.  
-*What people believed before:* That the Sun is the same year after year, so that only a hidden planet near it would be worth looking for. This was believable because to the eye the Sun's face does not change from one day to the next.
+**Heinrich Schwabe, Rudolf Wolf, Edward Sabine, Richard Carrington, 1826 CE to 1859 CE.** For a long time people took the Sun to be the same year after year. It was a fair belief, because to the eye the Sun's face never changes. In 1826 Heinrich Schwabe, a pharmacist in Dessau in Germany, began to record the Sun's spots. He was not looking for any change in the Sun. He hoped to catch a new planet crossing its face. He recorded the spots on every clear day. He never found the planet. But after 17 years his notebooks showed that the number of spots rose and fell. In 1843 he wrote that the spots seemed to come and go about every ten years. At first few took notice. Then Rudolf Wolf in Switzerland gathered records back to the 1700s and found a rhythm of about 11 years. In 1852 Edward Sabine noticed that magnetic storms on the Earth rise and fall in the same rhythm. In 1859 the great storm that followed Carrington's flare made the link plain.  
+*What people believed before:* That the Sun is the same year after year. This was believable because to the eye the Sun's face does not change from one day to the next.
 
 ## Challenging perspectives
 - **The 11-year cycle is driven by the planets.** (Rudolf Wolf in the 1850s, who noticed that Jupiter's year is close to 11, and some researchers since, such as Frank Stefani and colleagues; *minority*)  
@@ -271,11 +351,11 @@ We have followed the Sun's light from the core to the surface and its magnetic l
 *Habit it breaks:* We give a thing one age, as if its age were a number kept inside it. But the age we give depends on where we start counting. Sunlight has two true ages.  
 *Evidence:* In the Coin Walk, the number of steps depended on the winding path, not on how fast each step was. Neutrinos from the core and light from the surface also reach us at very different times, though both left the core in the same moment.
 
-- *who am i:* The heat in your body came from food, and the food from sunlight caught by plants. So you carry heat whose long climb out of the Sun began before any city was built. You have no single age, because your atoms, your heat and your body each began at a different time.
-- *what is life:* Nearly all life on land runs on sunlight caught by plants and algae. A leaf takes in light that was made in the core before there were cities, and uses it within a moment to make sugar. Life is a way of catching light and passing it on.
+- *who am i:* The heat of your body comes from food, and the food from sunlight caught by plants. So you carry energy whose long climb out of the Sun began before any city was built. You have no single age. Your atoms, your heat and your body each began at a different time.
+- *what is life:* Nearly all living beings on land run on sunlight caught by plants and algae. A leaf takes in light whose energy was made in the core before there were cities. Within a moment the leaf uses that light to make sugar. So every living being is joined to the middle of a star.
 - *what is this world:* The world is joined by messages that travel at different speeds. Light, neutrinos, the wind and the storm clouds leave the Sun together and arrive at different times. What we call the Sun now is a mix of old news and new news.
 
-The Sun's light is a message that wanders for about 100,000 years, while neutrinos bring news from the core in 8 minutes. Magnetic loops wind and rise and flip on an 11-year beat, and their storms reach us in minutes, hours and days. One Sun gives many times at once. Consciousness is the ground from which all this arises, and the Sun, the light and the watcher are that one ground in different forms. Many scientists do not accept this last step, and their view is given below.
+The energy in sunlight wanders for about a lakh years inside the Sun, while neutrinos bring news of the core in 8 minutes. Magnetic loops wind, rise and swap on an 11-year beat, and their storms reach us in minutes, hours and days. So one Sun reaches us in many different times at once. Consciousness is the ground from which all this arises. The Sun, the light and the one who feels the light are that one ground in different forms. Many scientists do not accept this last step, and their view is given below.
 
 - **Rig Veda 3.62.10, the Gayatri verse:** We hold in mind the shining light of the Sun, which stirs our thoughts. (The verse asks the Sun's light to move the mind. Science finds a plain link. For nearly all life on land, the energy behind every thought and movement came, through plants and food, from sunlight.)
 - **Bhagavad Gita 15.12:** The brightness in the Sun that lights the whole world, the brightness in the Moon and in fire, know that brightness to be mine. (The verse points to one brightness shared by the Sun, the Moon and fire. In science, moonlight is sunlight bounced back, and the fire in a log is sunlight that a tree caught. So one source does run through all three.)
@@ -289,7 +369,7 @@ The Sun's light is a message that wanders for about 100,000 years, while neutrin
 - Ask: Is the Sun that you know now the one the neutrino detector sees, or the one on your hands?
 
 ## Deep and big questions
-- *deep:* Sunlight on your hands can be called 8 minutes old, or about 100,000 years old. How old is it really, and what are we counting when we say how old something is? (hint: Think of a letter, a seed and a bottle of water, and ask if you count from when it was made or from when it arrived.)
+- *deep:* Sunlight on your hands can be called 8 minutes old, or about a lakh years old. How old is it really, and what are we counting when we say how old something is? (hint: Think of a letter, a seed and a bottle of water. Do you count from when each was made, or from when it arrived?)
 - *deep:* Neutrinos tell us what the core is doing now, and light tells us what it did long ago. If the two agree, what have we learned about the Sun? What would it mean if they did not? (hint: Imagine a shop where a clerk reports today's sales and a ledger shows last year's. What if the Sun's core had cooled?)
 - *big:* We know the Sun's inside from sound waves, neutrinos and sums, and we have never seen it. How is this like, or unlike, knowing what is inside a closed box? (hint: Think of tapping a melon or shaking a parcel, and ask what you can be sure of and what you only guess.)
 - *deep:* A kilogram of the Sun's core gives out less power than a kilogram of your own body, yet the Sun shines fiercely. What does that say about size, numbers and how we judge power? (hint: Compare a kilogram first, then the whole thing. Ask what changes when you multiply a tiny number by a very big one.)
@@ -298,6 +378,7 @@ The Sun's light is a message that wanders for about 100,000 years, while neutrin
 - *deep:* For about 70 years almost no sunspots were seen, and nobody can say for sure what that did to the climate. How can we know what a quiet Sun does to the Earth when we have watched only a few cycles with modern instruments? (hint: Think about what else was happening at the same time, and what kinds of records survive for centuries.)
 - *deep:* Scientists know the laws that govern the Sun's gas, yet they still cannot forecast the next cycle well. What does it mean to know the rules of something and still not predict it? (hint: Think of the weather, a cricket match and a pot of boiling water, and ask what a rule can and cannot tell you.)
 - *big:* A big solar storm could switch off satellites and power lines, which many people depend on. Who should pay to watch the Sun, and who should be warned first? (hint: Think of a fisherwoman far out at sea, a hospital, a farmer with a satellite phone and a company that sells data.)
+- *big:* Cecilia Payne was told that her result was clearly impossible, and she wrote in her thesis that it was probably not real. She was right. How should a scientist weigh her own evidence against the word of a famous expert? (hint: Ask what each of them had: who had the measurements, who had the experience, and what would have settled it sooner.)
 
 ## Story: The Note That Took All Evening
 *Made up. Kavitha, Imran and Dr. Sarala are invented, and so is the note. The Chithirai festival in Madurai, with crowds round the Meenakshi temple, is real. What is real: light inside the Sun does a random walk and needs somewhere between 10,000 and 170,000 years to leave, neutrinos leave in about two seconds, and neutrino counts and sunlight agree closely.*
@@ -310,11 +391,11 @@ Imran grinned. 'I will go myself.' He was thin and quick, and he slipped along t
 
 The note arrived after nearly an hour. It was crumpled and smelt of jasmine. A hundred hands had held it, and one of them had passed it back the way it came. Dr. Sarala laughed. 'Perfect,' she said. 'You have just shown me the Sun.'
 
-They sat on the steps by the temple tank, with the low light gold on the towers. 'First,' said Dr. Sarala, 'we do not look at the Sun. Not ever. We ask it questions.' She smoothed the note on her knee. 'In the middle of the Sun, light is made. It wants to go straight out. But the gas is so thick that light travels only a centimetre or so before it is soaked up and sent out again, in any direction. Just like your note in the crowd.'
+They sat on the steps by the temple tank, with the low light gold on the towers. 'First,' said Dr. Sarala, 'we do not look at the Sun. Not ever. We ask it questions.' She smoothed the note on her knee. 'In the middle of the Sun, light is made. It sets off straight outward. But the gas is so thick that light travels only a centimetre or so before it is soaked up and sent out again, in any direction. Just like your note in the crowd.'
 
 'How many times?' asked Kavitha.
 
-'More times than any number you know. From the middle to the surface is seven hundred thousand kilometres. If light could run straight, it would take two seconds. But it staggers, one random step after another, and the trip takes about a hundred thousand years. Some say less, some say more. The sunlight on your hands tonight began its climb before there was a single city on Earth.'
+'More times than any number you know. From the middle to the surface is seven hundred thousand kilometres. If light could run straight, it would take two seconds. But its path turns at random, one short step after another, and the trip takes about a hundred thousand years. Some say less, some say more. The sunlight on your hands tonight began its climb before there was a single city on Earth.'
 
 Imran frowned. 'And I was the quick one. Is there a quick one in the Sun?'
 
@@ -322,7 +403,7 @@ Imran frowned. 'And I was the quick one. Is there a quick one in the Sun?'
 
 Kavitha was quiet for a while. 'So two messages left the middle of the Sun in the same moment,' she said slowly. 'One arrives in eight minutes. One arrives in a hundred thousand years.'
 
-'Yes,' said Dr. Sarala, 'and here is the part I love. Detectors deep underground catch a few neutrinos, and they tell us how bright the Sun's middle is now. The sunlight on your hands tells us how bright it was a hundred thousand years ago. The two numbers agree closely. So the Sun has not changed its fire in all that time.' She smiled. 'Nobody lived long enough to watch that. A crowd and a note were enough to work out how.'
+'Yes,' said Dr. Sarala, 'and here is the part I love. Detectors deep underground catch a few neutrinos, and they tell us how bright the Sun's middle is now. The sunlight on your hands tells us how bright it was a hundred thousand years ago. The two numbers agree closely. So the middle of the Sun has stayed steady in all that time.' She smiled. 'Nobody lived long enough to watch that. A crowd and a note were enough to work out how.'
 
 'Nobody in the crowd knew how far the note had come,' said Kavitha. 'Each person saw only the hand in front.'
 
@@ -488,7 +569,7 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
   *Parent does:* Tape the sheet down. Pin one end of the string at a corner of the sheet. Tie a pencil at 70 centimetres and draw a quarter circle. That is the Sun's surface, because 1 centimetre stands for 10,000 kilometres. Draw a second quarter circle at 49 centimetres for the start of the layer where hot plasma rises and cool plasma sinks. Draw a third at 14 centimetres for the core.  
   *Parent says:* The Sun is about 1.39 million kilometres wide. At this scale a whole Sun would be 139 centimetres across, so we draw a quarter of it.  
   *Child mode:* Draw three quarter circles with the string: 70, 49 and 14 centimetres.
-  - Ask: How wide is the whole Sun on this scale? (good: About 139 centimetres, which is more than a metre.; The Sun is twice the radius, so the diameter is 2 times 70 centimetres.)
+  - Ask: How wide is the whole Sun on this scale? (good: About 139 centimetres, which is more than a metre.; The diameter is twice the radius, 2 times 70 centimetres.)
   - Note: The Sun's radius is about 696,000 kilometres, which is 69.6 centimetres at this scale. The layer where gas rises and sinks starts about 70 percent of the way out, which is about 49 centimetres. The core reaches out about a fifth of the way, which is about 14 centimetres.
   - Wait: Do this on day 1
 - **p1s2 (25 min)**  
@@ -542,16 +623,17 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 1. (mcq) Which is true of the Sun's core compared with its surface?  
    Options: It is cooler but denser / It is hotter but thinner / It is far hotter and denser / It is about the same  
    **Answer:** It is far hotter and denser. *Why:* The core is about 15 million degrees Celsius and 150 times as dense as water. The surface is about 5,500 degrees and very thin.
-2. (fill) The weight of the layers above makes the ____ at the Sun's middle very high.  
-   **Answer:** ['pressure']. *Why:* Gravity pulls the layers inward, and their weight presses on the layers below, so the pressure grows towards the middle.
-3. (truefalse) Fusion happens only in the core, and not in the outer layers.  
-   **Answer:** True. *Why:* True. Only the core is hot and squeezed enough. Outside the core it is too cool for fusion.
+2. (fill) The weight of the layers above squeezes the gas at the Sun's middle, and squeezing a gas makes it ____.  
+   **Answer:** ['hot', 'hotter']. *Why:* Gravity pulls every layer inward, so the layers press on those below. Squeezed gas heats up, which is why the centre is at about 1.5 crore degrees Celsius.
+3. (mcq) Why does fusion happen in the Sun's core and not in its outer layers?  
+   Options: Only the core is hot and squeezed enough / The outer layers have no hydrogen / The core is made of solid iron / Only the outer layers are pressed by the layers above  
+   **Answer:** Only the core is hot and squeezed enough. *Why:* Fusion needs great heat, so that the nuclei move fast, and a great squeeze, so that they meet often. Only the core has both.
 4. (count) 600 million tonnes of hydrogen fuse each second. 0.7 percent of that leaves as light. How many million tonnes?  
    **Answer:** 4.2. *Why:* 600 million times 0.007 is 4.2 million tonnes each second.
 5. (match) Match each message from the Sun to how long it takes.  
    **Answer:** A neutrino made in the core → About 2 seconds to leave the Sun; Light made in the core → About 100,000 years to leave the Sun; Light from the Sun's surface → About 8 minutes to reach the Earth. *Why:* Neutrinos barely touch anything. Light zigzags. Once light reaches the surface, the trip across space is quick.
 6. (mcq) A note passed hand to hand through a crowd takes far longer than a straight run. Why?  
-   Options: Each person passes it in a random direction / The note is heavy / Nobody wants to pass it / The crowd moves the note slowly  
+   Options: The crowd moves the note slowly / The note is heavy / Nobody wants to pass it / Each person passes it in a random direction  
    **Answer:** Each person passes it in a random direction. *Why:* The note keeps wandering, as light does inside the Sun. The speed of each hand is fine, but the path is long and tangled.
 7. (order) Put these in order from the shortest time to the longest.  
    **Answer:** ['A neutrino leaving the core', 'Light crossing from the Sun to the Earth', 'Light climbing out of the core']. *Why:* Neutrinos leave in about 2 seconds. Light needs 8 minutes for the trip to the Earth. Light needs about 100,000 years to climb out of the core.
@@ -562,7 +644,7 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 10. (draw) Draw a magnetic loop leaving the Sun and the two sunspots where its ends cross the surface. Mark north and south.  
    **Answer:** A loop rising from the Sun's surface with a spot at each end. One spot is marked north and the other is marked south.. *Why:* The two ends of a loop have opposite poles, as the ends of a horseshoe magnet do.
 11. (mcq) About how long is the sunspot cycle?  
-   Options: About 1 year / About 100 years / About 1 month / About 11 years  
+   Options: About 1 year / About 11 years / About 1 month / About 100 years  
    **Answer:** About 11 years. *Why:* The number of spots rises and falls about every 11 years, though single cycles run from about 9 to 14 years.
 12. (truefalse) Scientists have fully solved how the Sun's cycle works.  
    **Answer:** False. *Why:* False. The Babcock-Leighton idea, a layer at the base of the boiling zone and turbulence are all argued, and forecasts of cycle strength often miss.
@@ -574,13 +656,13 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
    **Answer:** A steel spoon. *Why:* Lightning, a tube light and the Sun all hold plasma. A steel spoon is a solid.
 ### Numbers, storms and what changes the Earth's sunlight (stretch) (stretch, 15 questions)
 1. (mcq) A counter leaves a box 3 squares wide in about 10 steps. About how many for a box 12 squares wide?  
-   Options: About 40 / About 160 / About 80 / About 400  
+   Options: About 160 / About 40 / About 80 / About 400  
    **Answer:** About 160. *Why:* The box is 4 times as wide, so the steps grow about 4 times 4, which is 16 times. 16 times 10 is about 160.
 2. (fill) Each second 65 billion neutrinos pass through 1 square centimetre. How many billion pass through it in 2 seconds?  
    **Answer:** ['130']. *Why:* 65 billion times 2 is 130 billion. You feel nothing, because they almost never bump into anything.
 3. (truefalse) The Sun loses 4 million tonnes each second, so it will run out of fuel within a few thousand years.  
    **Answer:** False. *Why:* False. The Sun is so heavy that it has lost only about 3 parts in 10,000 of its mass in 4.6 billion years.
-4. (mcq) Why are the six GONG stations spread round the world?  
+4. (mcq) Six stations round the world watch the Sun in turn. Why are they spread out like this?  
    Options: Sound waves only travel round the Earth / Each station watches a different Sun / The Sun moves between the stations / So one of them always sees the Sun in daylight  
    **Answer:** So one of them always sees the Sun in daylight. *Why:* The Sun's surface rises and falls all the time. With stations round the world, one station is always in daylight, so the waves can be watched without a break.
 5. (match) Match each thing to what it is.  
@@ -590,10 +672,10 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 7. (order) Put the parts of a storm in the order they reach the Earth.  
    **Answer:** ['Light and X-rays of the flare', 'Fast charged particles', 'A fast cloud of plasma', 'A slow cloud of plasma']. *Why:* Light takes 8 minutes. Fast particles follow in minutes to hours. The fastest cloud takes about 15 to 20 hours and a slow cloud takes three to four days.
 8. (mcq) One flare is class M5 and another is class M1. How many times stronger is the M5?  
-   Options: 5 times / 10 times / 50 times / 2 times  
+   Options: 10 times / 5 times / 50 times / 2 times  
    **Answer:** 5 times. *Why:* Within a class, the number multiplies. M5 is 5 times M1. A change of class, such as M to X, is 10 times.
-9. (count) Light crosses 700,000 kilometres, the Sun's radius, at 300,000 kilometres each second. About how many seconds?  
-   **Answer:** 2. *Why:* 700,000 divided by 300,000 is about 2.3, which is about 2 seconds.
+9. (fill) Two protons push each other apart because both carry the same kind of electric ____.  
+   **Answer:** ['charge', 'positive charge']. *Why:* Charges of the same kind push apart. That is why fusion is hard, and why the Sun needs tunnelling.
 10. (write) A friend says, 'Sunspots are dark, so a spotty Sun must be dimmer.' How could you test this?  
    **Answer:** Answers vary. A good answer measures the Sun's total light from a satellite over many years and compares it with the sunspot number.. *Why:* Satellites show the Sun is about 0.1 percent brighter near the peak, so the idea fails the test.
 11. (draw) Draw a coin-walk path and a straight path of the same number of steps. Show which one gets farther from the start.  
@@ -616,7 +698,7 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 3. (truefalse) Helioseismology works by listening to the Sun with a microphone in space.  
    **Answer:** False. *Why:* False. Sound does not cross empty space. Instruments measure the tiny up-and-down movements of the Sun's surface that its sound waves make.
 4. (mcq) Why do the two spots of a sunspot pair have opposite poles?  
-   Options: They are the two ends of one magnetic loop / Each spot is a separate magnet / The Sun has two poles only / One spot is hot and one is cold  
+   Options: Each spot is a separate magnet / They are the two ends of one magnetic loop / The Sun has two poles only / One spot is hot and one is cold  
    **Answer:** They are the two ends of one magnetic loop. *Why:* A loop of field comes out of the surface at one spot and goes back in at the other, as the ends of a horseshoe magnet.
 5. (write) A flare lets go in minutes what the Sun built up over days. Use a twisted rubber band to explain.  
    **Answer:** Answers vary. Each twist stores a little tension in the band. After many twists the band holds a lot. Letting go gives it all out at once. The Sun's field is wound up the same way and snaps in a flare.. *Why:* Stored energy can be released much faster than it was stored.
@@ -625,7 +707,7 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 7. (match) Match each change to its size.  
    **Answer:** The Sun's total light over a cycle → About 0.1 percent; The Sun's ultraviolet light over a cycle → A few percent; The Earth's change between January and July → About 7 percent in the sunlight received. *Why:* The Earth's changing distance changes the sunlight by far more than the Sun's cycle does.
 8. (mcq) Earth's distance changes sunlight by 7 percent, and the Sun's cycle by 0.1 percent. How many times bigger is the first?  
-   Options: About 7 times / About 70 times / About 700 times / About 2 times  
+   Options: About 7 times / About 700 times / About 70 times / About 2 times  
    **Answer:** About 70 times. *Why:* 7 divided by 0.1 is 70. The Earth's distance matters far more than the Sun's cycle for seasonal sunlight.
 9. (sort) Sort each claim by how well science supports it.  
    **Answer:** The Sun's core fuses hydrogen into helium → Well supported; The Sun's field flips about every 11 years → Well supported; The planets drive the 11-year cycle → Minority or debated; Cosmic rays change clouds enough to explain warming → Minority or debated. *Why:* Fusion and the field flip are measured. Planet tides on the Sun are tiny, and CERN experiments found the cloud effect too small.
@@ -636,12 +718,12 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 12. (draw) Draw the Sun with sound waves bouncing inside. Show what the waves can tell us.  
    **Answer:** A Sun with curved lines bouncing through it from the surface. A note says that how fast the waves travel shows how hot and dense the gas is where they pass.. *Why:* Waves change as they cross different layers, so they carry a picture of the inside.
 13. (mcq) Neutrinos pass through the Earth at night almost as easily as through air. Why can a thin metal sheet not stop them?  
-   Options: They are too big to stop / Metal attracts them / They almost never bump into anything / They only move at night  
+   Options: They almost never bump into anything / Metal attracts them / They are too big to stop / They only move at night  
    **Answer:** They almost never bump into anything. *Why:* A neutrino is tiny and is not pushed or pulled by the forces that make atoms bump. So detectors must be huge and deep underground to catch a few.
 14. (count) 600 million tonnes of hydrogen fuse each second. About how many trillion tonnes fuse in a day of 86,400 seconds?  
    **Answer:** 52. *Why:* 600 million times 86,400 is about 52 trillion tonnes.
-15. (odd) Which is the odd one out? Maunder Minimum, Dalton Minimum, Spörer Minimum, Carrington storm.  
-   **Answer:** Carrington storm. *Why:* The first three were quiet stretches with few sunspots. The Carrington storm of 1859 CE was a burst of activity.
+15. (odd) Which is the odd one out? Hydrogen, helium, carbon, neutrino.  
+   **Answer:** Neutrino. *Why:* Hydrogen, helium and carbon are atoms found in the Sun. A neutrino is a tiny particle made by fusion, and it is not an atom.
 
 ## Videos
 - **Less Than Five - Layers of the Sun Explained - Inner Layers** (Astronimate, 3 min) id `BGkqGb-KDK4`: To see what lies inside the Sun, from core to the outer layers, as an animation. *Check:* Found by search: "Less Than Five - Layers of the Sun Explained - Inner Layers" by Astronimate, 3 minutes, 5 seconds. Judged by title, channel and length; the description was not read.
@@ -650,47 +732,41 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 
 ## Quiz
 1. (mcq) The Sun's average density is only 1.4 times water's, yet its core is about 150 times as dense. What explains this?  
-   Options: The core is lighter than the surface / The outer layers are far thinner than the core / The Sun is hollow in the middle / Density never changes inside a star  
-   **Answer:** The outer layers are far thinner than the core. *Why:* Most of the Sun's volume is its thin outer layers, which pull the average down. The core is small but squeezed hard. If you chose hollow, the pressure in the middle says the opposite.
-2. (mcq) What squeezes the gas at the middle of the Sun so hard?  
-   Options: A hard shell around the Sun / The Sun's spin / The pull of the Earth / The weight of all the layers above it  
-   **Answer:** The weight of all the layers above it. *Why:* Gravity pulls every layer down, and the layers above press on those below, so the pressure grows towards the centre. The Sun has no shell, and the Earth's pull is tiny.
-3. (mcq) Four hydrogen nuclei make one helium nucleus that is a little lighter. Where does the missing mass go?  
-   Options: It leaves as light and heat / It stays hidden inside the helium / It turns into more hydrogen / It sinks into the Earth  
+   Options: The core is lighter than the surface / The Sun is hollow in the middle / The outer layers are far thinner than the core / Density never changes inside a star  
+   **Answer:** The outer layers are far thinner than the core. *Why:* Most of the Sun's volume is its thin outer layers, which pull the average down. The core is small but squeezed hard. If you chose hollow, the squeeze at the middle says the opposite.
+2. (mcq) Cecilia Payne studied the dark lines in sunlight. What did she find the Sun is mostly made of?  
+   Options: Mostly hydrogen, then helium / Iron and calcium, as on the Earth / Mostly oxygen and carbon / Solid rock under a thin glow  
+   **Answer:** Mostly hydrogen, then helium. *Why:* Each kind of atom leaves its own dark lines in sunlight. In 1925 Payne read them and found mostly hydrogen, then helium. Everything else is only one or two parts in a hundred.
+3. (mcq) Two hydrogen nuclei coming close push each other apart. Why?  
+   Options: Hydrogen nuclei have no charge / Both are made of iron / The Sun's spin throws them back / Both carry the same electric charge  
+   **Answer:** Both carry the same electric charge. *Why:* Each hydrogen nucleus is a proton with a positive charge, and charges of the same kind push apart. The closer they come, the harder the push.
+4. (mcq) Why does the Sun use up its hydrogen slowly, and not all at once?  
+   Options: The Sun has very little air to burn in / Protons join only by a rare chance, called tunnelling / Only the surface can fuse hydrogen / Helium stops fusion at once  
+   **Answer:** Protons join only by a rare chance, called tunnelling. *Why:* Protons nearly always bounce back. Once in a very long while one tunnels close enough to join. The core holds so many protons that a huge number fuse each second, yet the fuel lasts billions of years.
+5. (mcq) Four hydrogen nuclei make one helium nucleus that is a little lighter. Where does the missing mass go?  
+   Options: It turns into more hydrogen / It stays hidden inside the helium / It leaves as light and heat / It sinks into the Earth  
    **Answer:** It leaves as light and heat. *Why:* Einstein's rule says mass can leave as heat and light. About 0.7 percent of the hydrogen's mass goes this way, and that is why the Sun shines.
-4. (mcq) The Sun loses about 4 million tonnes every second. Why can it still shine for billions of years?  
-   Options: The lost mass is replaced from space / It does not lose any mass / Its mass is so huge that this is a tiny share / Fusion makes new mass  
-   **Answer:** Its mass is so huge that this is a tiny share. *Why:* The Sun is so heavy that even billions of years of loss is a tiny share of its mass. If you chose replaced, nothing falls in to refill it.
-5. (mcq) Why do neutrinos give news of the core now, but sunlight does not?  
-   Options: Light is not made in the core / Light is too slow to cross space / Neutrinos are made at the surface / Light needs thousands of years to climb out  
+6. (mcq) Why do neutrinos give news of the core now, but sunlight does not?  
+   Options: Light needs thousands of years to climb out / Light is too slow to cross space / Neutrinos are made at the surface / Light is not made in the core  
    **Answer:** Light needs thousands of years to climb out. *Why:* Light from the core zigzags for many thousands of years before it leaves, so it tells what the core did long ago. Neutrinos leave in about 2 seconds.
-6. (mcq) Detectors for the Sun's neutrinos sit deep underground. Why?  
-   Options: Neutrinos only exist underground / Rock above blocks other particles that would swamp the signal / Rock makes the neutrinos / The Sun is closer from underground  
-   **Answer:** Rock above blocks other particles that would swamp the signal. *Why:* Particles from space are stopped by the rock, but neutrinos pass through almost anything. So deep in a mine the few neutrinos from the Sun stand out.
 7. (mcq) A counter takes about 10 steps to leave a box 3 squares wide. How many steps for a box 6 squares wide?  
-   Options: About 20 / About 25 / About 40 / About 80  
+   Options: About 20 / About 25 / About 80 / About 40  
    **Answer:** About 40. *Why:* A random walk takes about the square of the size. Doubling the width multiplies the steps by about 4, so 10 becomes about 40. A straight walk would double it to 20.
 8. (mcq) Why does light inside the Sun take far longer than 2 seconds to leave?  
-   Options: Each step goes in a new random direction / Light moves slowly inside the Sun / The Sun's gas stops light for good / Light waits for the Sun to turn  
+   Options: Light moves slowly inside the Sun / Each step goes in a new random direction / The Sun's gas stops light for good / Light waits for the Sun to turn  
    **Answer:** Each step goes in a new random direction. *Why:* Light always moves at its top speed between steps. But it is soaked up and sent out again in a random direction, so the path zigzags and is very long.
-9. (mcq) How do scientists learn what is inside the Sun?  
-   Options: By sending a spacecraft into the core / From sound waves that shake its surface and from neutrinos / By listening with a microphone in space / By cutting off a sample of the Sun  
-   **Answer:** From sound waves that shake its surface and from neutrinos. *Why:* Nobody can go inside the Sun or cut off a sample, and sound does not cross empty space to a microphone. Waves, particles and sums give the clues.
-10. (mcq) Why do sunspots come in pairs?  
-   Options: Each spot needs a partner to stay cool / Spots are planets crossing in pairs / The Sun spins in pairs / A magnetic loop leaves the surface at one end and returns at the other  
+9. (mcq) Why do sunspots come in pairs?  
+   Options: Each spot needs a partner to stay cool / Spots are planets crossing in pairs / A magnetic loop leaves the surface at one end and returns at the other / The Sun spins in pairs  
    **Answer:** A magnetic loop leaves the surface at one end and returns at the other. *Why:* A rising loop of field slows the boiling where it passes through the surface, at both ends. The two spots have opposite poles, like the ends of a horseshoe magnet.
-11. (mcq) What twists the Sun's magnetic field into a tangle?  
+10. (mcq) What twists the Sun's magnetic field into a tangle?  
    Options: The equator spins faster than the poles / The Earth's magnetic field / The Moon's pull / The Sun spins as one solid ball  
    **Answer:** The equator spins faster than the poles. *Why:* The middle of the Sun turns once in about 25 days and the poles in about 35, so the gas winds the field round it. If the Sun spun like a solid ball, there would be no winding.
-12. (mcq) At the peak of the cycle the Sun shines slightly brighter, though spots are dark. Why?  
-   Options: Spots are not really dark / The spots give out extra light / Bright patches round the spots add more than the spots take away / The Sun comes closer to the Earth  
+11. (mcq) At the peak of the cycle the Sun shines slightly brighter, though spots are dark. Why?  
+   Options: Spots are not really dark / The spots give out extra light / The Sun comes closer to the Earth / Bright patches round the spots add more than the spots take away  
    **Answer:** Bright patches round the spots add more than the spots take away. *Why:* Faculae, the bright patches that go with spots, add more light than the dark spots remove. The net change is small but real.
-13. (mcq) A friend says sunspots caused today's warming. Which fact goes against this?  
+12. (mcq) A friend says sunspots caused today's warming. Which fact goes against this?  
    Options: Spots only appear in winter / The Sun's light has not risen since the 1980s, yet Earth warmed / The Sun has no effect on the Earth / The warming is only in cities  
    **Answer:** The Sun's light has not risen since the 1980s, yet Earth warmed. *Why:* The Sun's light is the engine of the climate, but satellites show no rise in its output since the 1980s. Extra carbon dioxide explains the warming.
-14. (mcq) Which of these is a question that nobody can answer yet?  
-   Options: How much of the Sun is made of heavy atoms / How wide the Sun is / Whether the core is plasma / Where the Sun's neutrinos are made  
-   **Answer:** How much of the Sun is made of heavy atoms. *Why:* Two careful methods give different shares of heavy atoms, and the argument is open. The width, the plasma and the neutrinos' birthplace are all measured.
 
 ## Applications
 - India's spacecraft Aditya-L1 watches the Sun from space. It can spot a cloud thrown off the Sun, so satellite makers and power companies get hours to days of warning.
@@ -716,10 +792,11 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 - **Can the Sun make a superflare, and how often?** Tree rings show sudden bursts, but nobody knows if the Sun made them. Superflares on other stars may come from stars that differ from the Sun.
 - **How can magnetic reconnection be fast enough to make a flare?** Simple models of two loops joining are far too slow. Newer models with small islands of field that form and break fit better. They are still being tested by spacecraft.
 - **How hot, how dense and how steady is the Sun's core, exactly?** Neutrinos and sound waves put tight limits on it. But they do not agree on the share of heavy atoms, which changes how the inside should look.
+- **What heats the Sun's corona to more than 10 lakh degrees?** Waves running up the magnetic field and countless tiny flares could each do it. Both have been seen. Nobody has yet measured whether either carries enough energy, or what share each has.
 
 ## Questions to ask kids
 - Each step in a crowd is quick, yet it takes a very long time to get across. Why does wandering make a trip so much longer?
-- If you could ask the Sun's core for news, would you ask for news of now or news of long ago? Why?
+- Light from the core needs thousands of years to leave, but neutrinos leave in seconds. Which would give you news of now, and which news of long ago?
 - A friend says sunspots change the monsoon. How would you test whether this is true?
 - Is there something at home you could learn about only from the sound it makes, without opening it?
 - When a big space storm is on its way, who should be told first, and why?
@@ -727,10 +804,10 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
 ## Jokes
 - How is the Sun's core like the exit of a temple festival crowd? *Getting out takes forever, because everybody goes in a different direction.*
 - Why does the Sun never need a crown? *It already has a corona.*
-- Why is a coin bad at giving directions? *It can only say heads or tails.*
+- Why does a coin walk not get far from home? *Because half its steps undo the other half.*
 - How many neutrinos does it take to change a light bulb? *None. They go straight through.*
 - What did the doctor say about the Sun's spots? *'Do not worry. They come and go every 11 years.'*
-- What is the Sun's weight-loss plan? *Shine, and lose 4 million tonnes every second.*
+- What happens to the Sun's mass every second? *About 4 million tonnes leave as light, and the Sun hardly notices.*
 - What is a tree ring? *The Sun's diary, with one page for each year.*
 - Why does a good astronomer never look at the Sun? *Because the best views come from a spacecraft.*
 
@@ -764,6 +841,7 @@ Star, Planet, Moon (sci.sky.L5): Topic-level song
 - What is a sunspot? → A cooler, darker patch on the Sun's surface.
 - What does gravity do to a star? → It pulls all its layers inward.
 - Why must you never look at the Sun? → Its light can damage the eye in seconds without any pain, even through sunglasses, a phone or binoculars.
+- Who showed that the Sun is mostly hydrogen? → Cecilia Payne, in 1925, by reading the dark lines in sunlight.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, a2, g1

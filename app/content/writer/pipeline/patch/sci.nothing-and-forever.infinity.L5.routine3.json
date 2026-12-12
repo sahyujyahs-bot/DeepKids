@@ -1,0 +1,1280 @@
+{
+ "unit": "sci.nothing-and-forever.infinity.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Finite",
+     "meaning": "Having an end. There is a last one, even if reaching it would take years.",
+     "example": "The grains of rice in a sack are finite, because somebody could count to the last grain.",
+     "art": "A small sack of rice with a few grains counted out beside it."
+    },
+    {
+     "term": "Infinite",
+     "meaning": "Without end. However far you go along it, there is always more.",
+     "example": "The counting numbers 1, 2, 3 are infinite, because every number has a next one.",
+     "art": "A row of numbered beads running off the edge of the page."
+    },
+    {
+     "term": "Set",
+     "meaning": "Any collection of things, thought of as one group.",
+     "example": "The set of even numbers. The set of children in your class.",
+     "art": "A loop drawn around four drawn objects."
+    },
+    {
+     "term": "Pairing",
+     "meaning": "Matching the things in one group with the things in another, one for one, with nothing left over.",
+     "example": "Each tiffin box gets one lid. If no box and no lid is left over, the two groups are the same size.",
+     "art": "Three boxes beside three lids, joined by drawn lines."
+    },
+    {
+     "term": "Countable",
+     "meaning": "A set you can write as one endless list, so that each thing in it gets a place in the queue.",
+     "example": "The even numbers are countable, because you can list 2, 4, 6 and never miss one.",
+     "art": "A numbered queue of items, each with a ticket."
+    },
+    {
+     "term": "Uncountable",
+     "meaning": "A set so large that every list you write leaves something out.",
+     "example": "All the endless decimals between 0 and 1 are uncountable.",
+     "art": "A list on paper with a new number written in the margin beside it."
+    },
+    {
+     "term": "Decimal",
+     "meaning": "A number written with a dot, such as 0.375. Some decimals run on without end.",
+     "example": "One third is 0.3333 and the threes never stop.",
+     "art": "The number 0.3333 written with dots trailing to the right."
+    },
+    {
+     "term": "Diagonal",
+     "meaning": "The slanting line of a grid, from one corner down towards the far corner.",
+     "example": "In a grid of five rows and five columns, the diagonal picks the first digit of row one, the second of row two.",
+     "art": "A five by five grid of digits with the slanting line shaded."
+    },
+    {
+     "term": "Proof",
+     "meaning": "An argument that settles a question for every case, not only for the cases somebody tried.",
+     "example": "A proof shows that no list of all the decimals can exist, without testing lists one by one.",
+     "art": "A page of working with a box drawn round the last line."
+    },
+    {
+     "term": "Khahara",
+     "meaning": "Bhaskara's word for a number divided by zero. He said it stays the same however much you add to it.",
+     "example": "On his view, 3 divided by 0 and 300 divided by 0 are the same khahara.",
+     "art": "A palm leaf page with a fraction drawn on it, the lower number a zero."
+    },
+    {
+     "term": "Infinite series",
+     "meaning": "An endless row of numbers added together, such as one half, then one quarter, then one eighth, going on for ever.",
+     "example": "Madhava of Sangamagrama, in Kerala, found endless sums that give the value of pi.",
+     "art": "A strip of paper cut into halves, quarters and eighths, laid end to end."
+    },
+    {
+     "term": "Aleph-null",
+     "meaning": "The name mathematicians give to the size of the set of counting numbers.",
+     "example": "The even numbers and the fractions both have size aleph-null.",
+     "art": "The Hebrew letter aleph with a small zero beside it."
+    },
+    {
+     "term": "Singularity",
+     "meaning": "A point where a theory stops giving sensible answers and only reports infinity.",
+     "example": "The middle of a black hole is a singularity in our present theory.",
+     "art": "A funnel narrowing to a point, with a question mark at the tip."
+    },
+    {
+     "term": "Black hole",
+     "meaning": "A place where so much is packed into so small a room that nothing which goes in can come back out.",
+     "example": "In 2019 a team photographed the shadow of one at the centre of a huge crowd of stars called M87.",
+     "art": "A dark circle with a bright ring of light around it."
+    },
+    {
+     "term": "Thought experiment",
+     "meaning": "A story about an imagined case, told to see what follows from some rules.",
+     "example": "Hilbert's lodge with a room for every counting number is a thought experiment.",
+     "art": "A lodge corridor of numbered doors fading off the page."
+    },
+    {
+     "term": "Subset",
+     "meaning": "Any selection of members from a set, including none of them and all of them.",
+     "example": "From three fruits you can make 8 selections.",
+     "art": "A bowl with three fruits and a few picked out."
+    },
+    {
+     "term": "Axiom",
+     "meaning": "One of the short list of starting rules from which all of maths is built.",
+     "example": "The usual axioms cannot settle the continuum hypothesis.",
+     "art": "A short list of rules written at the top of a page."
+    },
+    {
+     "term": "Continuum hypothesis",
+     "meaning": "Cantor's guess that no size of infinity lies between the counting numbers and the decimals.",
+     "example": "Godel and Cohen showed the usual axioms can neither prove nor disprove it.",
+     "art": "Two sizes of cloud with an empty gap between them."
+    },
+    {
+     "term": "Undefined",
+     "meaning": "Having no answer that keeps the rules of arithmetic.",
+     "example": "Six divided by zero is undefined.",
+     "art": "A calculator screen showing Error."
+    },
+    {
+     "term": "Light year",
+     "meaning": "The distance light travels in one year.",
+     "example": "The part of the universe we can see reaches about 4,600 crore light years in every direction.",
+     "art": "A beam of light crossing a starry sky."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A 25 kilogram sack holds about ten lakh grains of rice. Is the set of grains finite or infinite?",
+     "opts": [
+      "Infinite, because there are so many",
+      "Infinite, because grains can be split",
+      "Finite, because somebody could take out the last grain",
+      "Neither, because nobody can count them"
+     ],
+     "a": 2,
+     "why": "A huge set still ends somewhere. An infinite set never ends.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why can infinity not be the biggest number, sitting at the far end of the number line?",
+     "opts": [
+      "Add 1 to a biggest number and it is not biggest",
+      "It is too far to reach",
+      "It is a number nobody has named",
+      "It sits at zero"
+     ],
+     "a": 0,
+     "why": "Infinity is a word for having no end, not a number.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A herder bags a pebble for each goat leaving at dawn, and takes one out per goat home at dusk. One pebble stays. Why?",
+     "opts": [
+      "The herder counted wrongly",
+      "Every goat is home",
+      "There were no goats",
+      "One goat has not come home"
+     ],
+     "a": 3,
+     "why": "Each goat is paired with a pebble, and one pebble has no partner.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The endless lodge is full, and ten travellers arrive together. What does the manager ask?",
+     "opts": [
+      "Each guest to move to room 10",
+      "Each guest to move up ten rooms",
+      "Each guest to share a room",
+      "Ten guests to leave"
+     ],
+     "a": 1,
+     "why": "Every number has one ten higher, so rooms 1 to 10 fall empty.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Every guest of the endless lodge doubles their room number, so a bus fits in. Which room does bus passenger 3 take?",
+     "opts": [
+      "Room 3",
+      "Room 6",
+      "Room 5",
+      "Room 9"
+     ],
+     "a": 2,
+     "why": "The odd rooms are empty, and passenger 3 takes the third odd room, which is room 5.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do we say there are as many even numbers as counting numbers?",
+     "opts": [
+      "Each number pairs with its double, with nothing left over",
+      "Half of the numbers are even",
+      "Both are lists that end",
+      "Counting both gives the same answer"
+     ],
+     "a": 0,
+     "why": "For endless sets, pairing is the only test available.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "How does the zig-zag walk reach every fraction?",
+     "opts": [
+      "It walks along each row to its end",
+      "Each slanting line ends, and every fraction sits on one",
+      "It skips the fractions that are hard to reach",
+      "It counts the fractions backwards"
+     ],
+     "a": 1,
+     "why": "A row never ends, but a slanting line does.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A list starts 0.123, 0.456, 0.789. The trick writes 5, or 6 for a 5. What does it build?",
+     "opts": [
+      "0.159",
+      "0.555",
+      "0.656",
+      "0.565"
+     ],
+     "a": 3,
+     "why": "The diagonal digits are 1, 5 and 9. They become 5, 6 and 5.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What does the diagonal trick prove about the endless decimals between 0 and 1?",
+     "opts": [
+      "No list can hold them all, so they are a bigger infinity",
+      "They can be listed in order",
+      "They are the same size as the fractions",
+      "Some of them are not numbers"
+     ],
+     "a": 0,
+     "why": "The trick builds a decimal that differs from every number on any list.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Pieces of one half, one quarter, one eighth, going on without end, are laid end to end. What is the total?",
+     "opts": [
+      "Infinity",
+      "A little more than 1",
+      "Exactly 1",
+      "It has no total"
+     ],
+     "a": 2,
+     "why": "Endlessly many pieces can add up to a finite total, as in Madhava's sums.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Old physics worked out the light from a hot coal and got an infinite amount. What did physicists take this to mean?",
+     "opts": [
+      "That a coal gives infinite light",
+      "That coals are not hot",
+      "That the sum was a measurement",
+      "That the theory was incomplete"
+     ],
+     "a": 3,
+     "why": "No instrument has measured an infinite amount of anything, so the answer warned about the theory.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Euclid proved that the primes never end, without listing them all. Which view of infinity does this fit best?",
+     "opts": [
+      "A finished set that is a real thing",
+      "An endless process with no finished whole",
+      "Infinity as a number",
+      "Infinity cannot be spoken about"
+     ],
+     "a": 1,
+     "why": "You can always find one more prime, and that is a process that never completes.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Infinity and its sizes (core)",
+     "tier": "core",
+     "mins": 25,
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which of these is infinite?",
+       "opts": [
+        "The hairs on your head",
+        "The counting numbers",
+        "The people in India",
+        "The grains of sand on Marina Beach"
+       ],
+       "a": 1,
+       "why": "Every counting number has a next one, so there is no last one.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "Two groups are the same size when every item in one has a ____ in the other.",
+       "a": [
+        "partner"
+       ],
+       "why": "That is what pairing one to one means.",
+       "outcome": 1
+      },
+      {
+       "t": "truefalse",
+       "p": "You can only compare two groups by counting both of them.",
+       "a": false,
+       "why": "False. Pairing them off tells you which has more, with no counting at all.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "In the endless lodge, which room does the new guest take?",
+       "opts": [
+        "Room 41",
+        "The last room",
+        "A room built that night",
+        "Room 1, once everybody has moved up one"
+       ],
+       "a": 3,
+       "why": "Each guest moves one door along, which leaves room 1 empty.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "Why did the move-up-one trick fail in Lodge Kamatchi?",
+       "lines": 2,
+       "a": "The corridor has a last room, so the guest in room 40 had nowhere to go.",
+       "why": "A wall at the end is exactly what makes a lodge finite.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "A lodge has 40 rooms, all full. The move-up-one rule is tried. How many guests end up without a room?",
+       "a": "1",
+       "why": "Only the guest from room 40 is left out.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which pairing shows the odd numbers are as many as the counting numbers?",
+       "opts": [
+        "1 with 1, 2 with 3, 3 with 5",
+        "1 with 2, 2 with 4",
+        "1 with 1, 2 with 2, 3 with 4",
+        "Counting both lists to the end"
+       ],
+       "a": 0,
+       "why": "Every counting number gets one odd number, and none is left over.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each collection to its size.",
+       "pairs": [
+        [
+         "The rooms in a 40 room lodge",
+         "finite"
+        ],
+        [
+         "The even numbers",
+         "as many as the counting numbers"
+        ],
+        [
+         "All the fractions",
+         "as many as the counting numbers"
+        ],
+        [
+         "The endless decimals between 0 and 1",
+         "bigger"
+        ]
+       ],
+       "a": "pairs as given",
+       "why": "Only the last one is bigger.",
+       "outcome": 3
+      },
+      {
+       "t": "sort",
+       "p": "Sort each collection as finite or infinite.",
+       "cats": [
+        "Finite",
+        "Infinite"
+       ],
+       "items": [
+        [
+         "the grains in a sack of rice",
+         "Finite"
+        ],
+        [
+         "the counting numbers",
+         "Infinite"
+        ],
+        [
+         "the people in Madurai",
+         "Finite"
+        ],
+        [
+         "the prime numbers",
+         "Infinite"
+        ]
+       ],
+       "a": "as given",
+       "why": "Finite means there is a last one.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Row 3 of a list reads 0.481. Which digit does the diagonal trick look at, and what does it write?",
+       "opts": [
+        "The 4, its first digit. It writes 5",
+        "The 8, its second digit. It writes 6",
+        "The 1, its third digit. It writes 5",
+        "The 1, its third digit. It writes 1"
+       ],
+       "a": 2,
+       "why": "Row 3 is checked at its third digit. A digit that is not 5 becomes 5.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "Why is the new number from the diagonal trick not in the list?",
+       "lines": 2,
+       "a": "It differs from row one in the first digit, from row two in the second digit, and from each later row at its own place.",
+       "why": "One mismatch in each row is enough.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw four rows of digits and circle the diagonal digits you would change.",
+       "a": "Four rows of four digits with a slanting line of circles from top left to bottom right.",
+       "why": "The first digit of row one, the second of row two, and onward.",
+       "outcome": 4
+      },
+      {
+       "t": "fill",
+       "p": "A set you can write as one endless list, so that every member gets a place, is called ____.",
+       "a": [
+        "countable"
+       ],
+       "why": "The fractions are countable, which surprises most people.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "If 6 divided by 0 had an answer, what would that answer times 0 have to give? Why is that impossible?",
+       "lines": 2,
+       "a": "It would have to give 6. But any number times 0 is 0, so no answer works.",
+       "why": "This is why division by zero is left undefined.",
+       "outcome": 5
+      },
+      {
+       "t": "odd",
+       "p": "Odd one out, and why? The even numbers, the fractions, the prime numbers, the endless decimals.",
+       "a": "The endless decimals, because they are the only collection here that cannot be put in one list.",
+       "why": "The other three are all countable.",
+       "outcome": 4
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Infinity and its sizes (stretch)",
+     "tier": "stretch",
+     "mins": 25,
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Where did the story of the endless hotel come from?",
+       "opts": [
+        "A newspaper puzzle",
+        "A hotel in Berlin",
+        "A book by Galileo",
+        "A lecture David Hilbert gave in January 1924"
+       ],
+       "a": 3,
+       "why": "The lecture notes were printed only in 2013.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "The physicist ____ put the hotel story into a book in 1947.",
+       "a": [
+        "Gamow"
+       ],
+       "why": "George Gamow wrote One, Two, Three... Infinity.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "Hilbert published the hotel story himself.",
+       "a": false,
+       "why": "False. His lecture notes were printed only in 2013.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "How did Bhaskara describe a number divided by zero?",
+       "lines": 2,
+       "a": "He called it khahara, an endless quantity that stays the same however much you add to it or take from it.",
+       "why": "He wrote this about 1150 CE.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Which idea of Bhaskara's has an echo in the maths of the lodge?",
+       "opts": [
+        "That adding to something endless leaves it unchanged",
+        "That six divided by zero is six",
+        "That zero is the largest number",
+        "That every endless set is the same size"
+       ],
+       "a": 0,
+       "why": "His rule for dividing by zero was dropped, but adding one guest to the endless lodge leaves its size alone.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Why must the diagonal trick work for any list at all?",
+       "opts": [
+        "So a computer can check it",
+        "So the list stays short",
+        "Then no list can hold all the decimals",
+        "So the fractions are included"
+       ],
+       "a": 2,
+       "why": "If it beats every list, no list is complete.",
+       "outcome": 4
+      },
+      {
+       "t": "order",
+       "p": "Put these in the order they happened.",
+       "a": [
+        "Galileo pairs numbers with squares",
+        "Wallis prints the sideways eight",
+        "Cantor publishes the diagonal argument",
+        "Cohen finishes the work on the continuum hypothesis"
+       ],
+       "why": "1638, 1655, 1891 and 1963.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "A theory gives an endless answer for the centre of a black hole. What should a physicist do next?",
+       "lines": 2,
+       "a": "Take it as a sign that the theory is incomplete, and look for a better one, not as a measurement.",
+       "why": "No instrument has measured an infinite amount of anything.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "What is a singularity in a theory?",
+       "opts": [
+        "A very small star",
+        "A place where the equations give infinity",
+        "A kind of telescope",
+        "A black hole's shadow"
+       ],
+       "a": 1,
+       "why": "Scientists read it as the edge of the theory.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each as settled maths or an open question.",
+       "cats": [
+        "Settled",
+        "Open"
+       ],
+       "items": [
+        [
+         "there are as many even numbers as counting numbers",
+         "Settled"
+        ],
+        [
+         "the endless decimals cannot be listed",
+         "Settled"
+        ],
+        [
+         "whether the universe goes on without end",
+         "Open"
+        ],
+        [
+         "what happens at the centre of a black hole",
+         "Open"
+        ]
+       ],
+       "a": "as given",
+       "why": "The first two were proved. The last two are not known.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "Is a completed infinity a real thing?",
+       "views": [
+        {
+         "who": "Georg Cantor in Halle",
+         "says": "Yes. Endless collections can be compared and have sizes, and the proofs work."
+        },
+        {
+         "who": "Leopold Kronecker in Berlin",
+         "says": "No. Only what can be built step by step from whole numbers counts as mathematics."
+        }
+       ],
+       "ask": "Which view do you find stronger, and why?",
+       "a": "Answers vary. A strong answer says what should count as a proof.",
+       "why": "Kronecker opposed Cantor's work, and some thinkers still share his doubts.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "A grid has 6 rows and 6 columns of fractions. How many squares does the zig-zag walk cross?",
+       "a": "36",
+       "why": "6 times 6 is 36.",
+       "outcome": 3
+      },
+      {
+       "t": "label",
+       "p": "Label this drawing of the zig-zag walk through the fraction grid.",
+       "labels": [
+        "the first slant",
+        "the second slant",
+        "the third slant"
+       ],
+       "art": "A grid of fractions with a snaking arrow crossing it along the slants.",
+       "a": [
+        "the first slant: holds 1/1 alone",
+        "the second slant: holds 1/2 and 2/1",
+        "the third slant: holds 3/1, 2/2 and 1/3"
+       ],
+       "why": "Every square sits on one of the slants.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "The continuum hypothesis has been proved false.",
+       "a": false,
+       "why": "False. The usual axioms can neither prove it nor disprove it.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw the endless lodge before and after every guest doubles their room number.",
+       "a": "Two corridors of numbered doors, the second with every odd door standing open.",
+       "why": "All the odd rooms fall empty.",
+       "outcome": 2
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Infinity and its sizes (challenge)",
+     "tier": "challenge",
+     "mins": 30,
+     "items": [
+      {
+       "t": "write",
+       "p": "A bus arrives with a passenger for every counting number. Write a rule that houses everybody.",
+       "lines": 2,
+       "a": "Each guest doubles their room number. The passenger in seat n takes room 2n minus 1.",
+       "why": "Doubling frees all the odd rooms, and there are endlessly many of those.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Why does moving everybody up by a thousand fail for the endless bus?",
+       "opts": [
+        "It frees no rooms",
+        "Guests refuse to move",
+        "It frees only a thousand rooms",
+        "It makes the lodge finite"
+       ],
+       "a": 2,
+       "why": "The bus needs endlessly many rooms, not a fixed number of them.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "Galileo paired every number with its square and found something odd. What was it?",
+       "lines": 2,
+       "a": "The squares get rarer along the line, yet every number has exactly one square, so the two collections pair off.",
+       "why": "Rarer and fewer are not the same thing for endless sets.",
+       "outcome": 3
+      },
+      {
+       "t": "count",
+       "p": "The first four slants of the fraction grid hold 1, 2, 3 and 4 fractions. How many fractions is that in all?",
+       "a": "10",
+       "why": "1 plus 2 plus 3 plus 4 is 10.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "Why do you cross out 2/4 in the zig-zag walk?",
+       "lines": 2,
+       "a": "It equals 1/2, which already has a place in the queue, so numbering it twice would be wrong.",
+       "why": "A queue gives each fraction one place.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Can a quantity be divided by zero?",
+       "views": [
+        {
+         "who": "Bhaskara, about 1150 CE",
+         "says": "Yes. The answer is khahara, a quantity that nothing can change."
+        },
+        {
+         "who": "Mathematicians today",
+         "says": "No. No answer works, so the division is left undefined."
+        }
+       ],
+       "ask": "What would have to be true for Bhaskara to be right?",
+       "a": "Answers vary. A strong answer notices that his answer times zero should give the number back.",
+       "why": "Today none of these old rules is kept.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Someone says they have listed every decimal between 0 and 1. What can you say?",
+       "opts": [
+        "The diagonal trick will build a decimal their list has missed",
+        "They must be right if the list is long enough",
+        "Only a computer could check",
+        "Their list is as long as the fractions"
+       ],
+       "a": 0,
+       "why": "Any list leaves at least one decimal out.",
+       "outcome": 4
+      },
+      {
+       "t": "write",
+       "p": "A friend says infinity is just a very big number. What would you say back?",
+       "lines": 2,
+       "a": "A very big number still ends, and you can add 1 to it. Infinity is not at the end of the number line at all. It is a word for having no end.",
+       "why": "Sums such as infinity minus infinity have no single answer.",
+       "outcome": 0
+      },
+      {
+       "t": "sort",
+       "p": "Sort each as a warning sign or an ordinary result in physics.",
+       "cats": [
+        "Warning sign",
+        "Ordinary result"
+       ],
+       "items": [
+        [
+         "an infinite amount of light from a hot coal, by the old theory",
+         "Warning sign"
+        ],
+        [
+         "the gentle glow of a real hot coal",
+         "Ordinary result"
+        ],
+        [
+         "matter packed infinitely tightly at the centre of a black hole",
+         "Warning sign"
+        ],
+        [
+         "the temperature at which ice melts",
+         "Ordinary result"
+        ]
+       ],
+       "a": "as given",
+       "why": "Endless answers point at a gap in the theory.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Why did Cantor write that he could see something but did not believe it?",
+       "lines": 2,
+       "a": "He had found that a square holds no more points than one of its sides, which went against everything he expected.",
+       "why": "He wrote this to Richard Dedekind in 1877.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these did the Jaina scholars of ancient India describe?",
+       "opts": [
+        "One single infinity",
+        "No infinity at all",
+        "Only the sizes Cantor found",
+        "Several different kinds of endlessness"
+       ],
+       "a": 3,
+       "why": "They named five kinds: in one direction, two directions, area, everywhere and for ever.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw your own version of the endless lodge, with a rule written beside it.",
+       "a": "A corridor of doors fading off the page, with a handwritten rule in the margin.",
+       "why": "The drawing must show that no door is the last one.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "Scientists know whether the universe goes on without end.",
+       "a": false,
+       "why": "False. We can see only a limited distance, so the question stays open.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Name two places where an answer of infinity warns scientists that a theory is incomplete.",
+       "lines": 2,
+       "a": "The centre of a black hole, and the old sum for the light from a hot object. The first instant of the universe is another.",
+       "why": "Each time the infinity showed which step of the theory was wrong.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Which view says finished infinite sets are as real as the number 7?",
+       "opts": [
+        "The view that infinity is only a process",
+        "The view that endless sets exist as wholes and can be compared",
+        "The view that only steps in a count belong in maths",
+        "The view that numbers are not real"
+       ],
+       "a": 1,
+       "why": "This is the view in which Cantor's sizes make sense.",
+       "outcome": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities",
+   "value": [
+    {
+     "id": "a1",
+     "title": "Act Out the Endless Lodge",
+     "mins": 25,
+     "days": 1,
+     "context": "In this activity eight chairs become the lodge, and your family becomes the guests. You try the move-up-one rule on real chairs and watch it fail at the last chair. Then you imagine the chairs going on through the wall, and try again.",
+     "materials": [
+      {
+       "item": "chairs or cushions in a line",
+       "qty": 8
+      },
+      {
+       "item": "paper cards numbered 1 to 8",
+       "qty": 8
+      },
+      {
+       "item": "a doll or cushion for any missing guest",
+       "qty": 2
+      },
+      {
+       "item": "a pen",
+       "qty": 1
+      },
+      {
+       "item": "sticky tape or masking tape",
+       "qty": 1
+      }
+     ],
+     "record": "Write down what happened to the guest on chair 8 each round, and the rule you used in the endless round.",
+     "setup": [
+      {
+       "caption": "1. Put eight chairs in a line and tape a numbered card to each one.",
+       "art": "Eight chairs in a row, each with a numbered paper card taped to its back."
+      },
+      {
+       "caption": "2. Sit a person, doll or cushion on every chair, so the lodge is full.",
+       "art": "A row of chairs with children and cushions on them, and one child standing at the end."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 7,
+       "context": "This is the first step of the endless lodge. You try the rule on real chairs.",
+       "do": "A new guest arrives. Everybody moves one chair to the right. See what happens at chair 8.",
+       "say": "The guest from chair 8 has nowhere to go, because the line has an end.",
+       "kid": "Say what happened to the guest from chair 8."
+      },
+      {
+       "id": "s2",
+       "mins": 10,
+       "context": "Now you make the line endless and try again.",
+       "do": "Say the chairs carry on through the wall, with a chair for every counting number. Act the move again and give the new guest chair 1.",
+       "say": "Nobody leaves and nobody shares. That is the whole surprise.",
+       "kid": "Call out your new chair number.",
+       "check": {
+        "t": "mcq",
+        "q": "Who has to leave the endless lodge when the move-up-one rule is used?",
+        "options": [
+         "Nobody",
+         "The guest in room 1",
+         "The last guest"
+        ],
+        "a": 0,
+        "why": "Everybody moves one door along, and every guest still has a room."
+       }
+      },
+      {
+       "id": "s3",
+       "mins": 8,
+       "context": "Now you try the harder rounds.",
+       "do": "A bus arrives with three guests. Work out how far everybody moves. Then try the rule where everyone doubles their chair number, on paper, since eight chairs are too few.",
+       "say": "After doubling, every odd-numbered chair stands empty.",
+       "kid": "Work out the move for a bus of three.",
+       "ask": [
+        {
+         "q": "Why does doubling leave endlessly many chairs free?",
+         "good": [
+          "Doubling always lands on an even number, so every odd chair falls empty."
+         ]
+        }
+       ],
+       "parent": "If the doubling round is too hard, stop after the bus of three. It is the hardest idea in the lesson."
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "title": "Zig-Zag Every Fraction",
+     "mins": 30,
+     "days": 1,
+     "context": "In this activity you draw a grid of fractions and walk the slants, numbering each fraction as you reach it. The fractions look far too crowded to list, and the walk gives every one of them a place in a single queue.",
+     "materials": [
+      {
+       "item": "a sheet of squared paper",
+       "qty": 1
+      },
+      {
+       "item": "a pencil and a ruler",
+       "qty": 1
+      },
+      {
+       "item": "a coloured pen for the arrow",
+       "qty": 1
+      }
+     ],
+     "record": "The finished grid with the queue numbers written in, and the number you gave to three fifths.",
+     "setup": [
+      {
+       "caption": "1. Rule a grid of six rows and six columns. Number the rows down the side and the columns across the top.",
+       "art": "A six by six grid on squared paper with numbers down the left and along the top."
+      },
+      {
+       "caption": "2. Write the fraction in every square, so row 3 and column 4 holds three quarters.",
+       "art": "The same grid with a fraction written in each square and a snaking arrow drawn across it."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 10,
+       "context": "This is the first step of the zig-zag. You fill in the grid.",
+       "do": "Write the fraction in all 36 squares. The row number goes on top and the column number below.",
+       "say": "The grid holds every fraction you can make from the numbers 1 to 6.",
+       "kid": "Fill in all 36 fractions."
+      },
+      {
+       "id": "s2",
+       "mins": 12,
+       "context": "Now you walk the slants.",
+       "do": "Start at one over one. Go to one half, down to two over one, then three over one, up to two halves and one third. Number each fraction as you reach it.",
+       "say": "Each slant holds the fractions whose two numbers add to the same total.",
+       "kid": "Number the fractions as the arrow reaches them.",
+       "check": {
+        "t": "mcq",
+        "q": "Will the zig-zag walk ever miss a square?",
+        "options": [
+         "Yes, the far corner",
+         "No, every square sits on one of the slants",
+         "Yes, the middle"
+        ],
+        "a": 1,
+        "why": "The walk crosses every slant, and every square belongs to one slant."
+       }
+      },
+      {
+       "id": "s3",
+       "mins": 8,
+       "context": "Now you tidy the queue.",
+       "do": "Cross out any fraction equal to one you numbered already, such as two quarters, and skip it. Then say which number three fifths received.",
+       "say": "A queue gives each fraction one place, so repeats are skipped.",
+       "kid": "Say which number three fifths received.",
+       "ask": [
+        {
+         "q": "Does the queue ever end?",
+         "good": [
+          "No. It is an endless list, which is exactly what countable means."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "title": "Ask the Calculator: what happens when you divide by zero?",
+     "mins": 15,
+     "days": 1,
+     "context": "In this activity you divide six by smaller and smaller numbers on a calculator. You write the answers down. Then you ask the machine to divide by zero. The error on the screen is the point of the activity, and it is worth reading carefully.",
+     "materials": [
+      {
+       "item": "a phone calculator or a pocket calculator",
+       "qty": 1
+      },
+      {
+       "item": "paper and a pen",
+       "qty": 1
+      }
+     ],
+     "record": "The four answers in a column, then the exact words the machine shows for six divided by zero.",
+     "setup": [
+      {
+       "caption": "1. Rule a column on paper for the sums and a column for the answers.",
+       "art": "A sheet of paper with two ruled columns headed sum and answer."
+      },
+      {
+       "caption": "2. Work out six divided by one, by nought point one, by nought point nought one, and by nought point nought nought one.",
+       "art": "A calculator screen showing a division, with a notebook open beside it."
+      }
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 7,
+       "context": "This is the first step. You watch the answers grow.",
+       "do": "Work out four sums: six divided by one, by 0.1, by 0.01 and by 0.001. Write each answer down. Say what is happening to the answers.",
+       "say": "The answers run 6, 60, 600 and 6000. Dividing by a smaller number gives a larger answer.",
+       "kid": "Write the four answers in your column."
+      },
+      {
+       "id": "s2",
+       "mins": 8,
+       "context": "Now you ask for the sum that has no answer.",
+       "do": "Ask the machine for six divided by zero, then for zero divided by zero. Write down exactly what it shows.",
+       "say": "No number works, because any answer times zero would have to give six.",
+       "kid": "Write down the words the machine shows.",
+       "ask": [
+        {
+         "q": "Does the error mean the calculator is broken?",
+         "good": [
+          "No. It means the sum has no answer, and the error message says so."
+         ]
+        }
+       ],
+       "check": {
+        "t": "mcq",
+        "q": "Why does the calculator show an error for six divided by zero?",
+        "options": [
+         "The screen is too small",
+         "Zero is not a number",
+         "No number times zero gives six"
+        ],
+        "a": 2,
+        "why": "Every answer fails the check, so the sum is left with no value at all."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games",
+   "value": [
+    {
+     "id": "g1",
+     "title": "Same Size, Bigger or Finite? A sorting card game",
+     "mins": 20,
+     "players": [
+      "with a parent",
+      "with friends",
+      "with the family"
+     ],
+     "context": "Sixteen cards name a collection each. Players decide whether it is finite, the same size as the counting numbers, or bigger. The surprise is how many odd-looking collections turn out to be the same size.",
+     "setup": [
+      {
+       "caption": "1. Print the 16 cards and three labels, or copy them by hand onto paper slips: finite, same size as the counting numbers, bigger.",
+       "art": "Sixteen cards in a pile beside three paper labels laid out on a mat."
+      },
+      {
+       "caption": "2. Take turns to read a card, place it under a label, and say which pairing you would use.",
+       "art": "A girl placing a card under the label that reads same size as the counting numbers."
+      }
+     ],
+     "printables": [
+      {
+       "kind": "cards",
+       "title": "16 two-sided cards: the collection on the front, the answer on the back",
+       "items": [
+        {
+         "f": "All the even numbers.",
+         "b": "Same size. Pair 1 with 2, 2 with 4, 3 with 6. Nothing is left over on either side."
+        },
+        {
+         "f": "All the odd numbers.",
+         "b": "Same size. Pair 1 with 1, 2 with 3, 3 with 5, and carry on."
+        },
+        {
+         "f": "All the fractions.",
+         "b": "Same size. The zig-zag walk through the grid reaches every one of them."
+        },
+        {
+         "f": "All the endless decimals between 0 and 1.",
+         "b": "Bigger. The diagonal trick always builds one that your list missed."
+        },
+        {
+         "f": "All the counting numbers that end in 7.",
+         "b": "Same size. Pair 1 with 7, 2 with 17, 3 with 27, and carry on."
+        },
+        {
+         "f": "The grains of rice in a full sack.",
+         "b": "Finite. Somebody could reach the last grain, even if the counting took weeks."
+        },
+        {
+         "f": "The rooms in Lodge Kamatchi.",
+         "b": "Finite. There are forty, and room 40 has a wall after it."
+        },
+        {
+         "f": "All the counting numbers above a million.",
+         "b": "Same size. Pair 1 with 1000001, 2 with 1000002, and carry on."
+        },
+        {
+         "f": "All the points on a line one metre long.",
+         "b": "Bigger. Each point can be written as an endless decimal, so the diagonal trick works here too."
+        },
+        {
+         "f": "All the multiples of a thousand.",
+         "b": "Same size. Pair 1 with 1000, 2 with 2000, 3 with 3000."
+        },
+        {
+         "f": "The people living in Madurai.",
+         "b": "Finite. The number is large and it changes, but there is a last person."
+        },
+        {
+         "f": "All the square numbers.",
+         "b": "Same size. Galileo paired 1 with 1, 2 with 4, 3 with 9 in 1638."
+        },
+        {
+         "f": "All the prime numbers.",
+         "b": "Same size. There is no last prime, as Euclid showed, and they can be listed in order."
+        },
+        {
+         "f": "The letters you can write before a pencil runs out.",
+         "b": "Finite. Every pencil has a last letter in it."
+        },
+        {
+         "f": "All the whole numbers, below zero as well as above.",
+         "b": "Same size. Pair 1 with 0, 2 with 1, 3 with minus 1, 4 with 2, 5 with minus 2."
+        },
+        {
+         "f": "All the ways to colour an endless row of squares black or white.",
+         "b": "Bigger. Read black as 0 and white as 1, and the diagonal trick beats any list."
+        }
+       ]
+      }
+     ],
+     "rules": [
+      "Shuffle the cards and place them face down.",
+      "On your turn, read a card aloud and place it under one of the three labels.",
+      "For a same-size card, say the pairing you would use.",
+      "Turn the card over. A match scores 2 points, and a correct pairing scores 1 more.",
+      "A wrong label with a sensible reason still scores 1 point.",
+      "After all 16 cards, name the card that surprised you most."
+     ],
+     "flow": [
+      {
+       "id": "s1",
+       "mins": 3,
+       "context": "This is the first step of the game. Everyone learns the three labels.",
+       "do": "1. Lay out the three labels. 2. Do the even numbers card together as an example.",
+       "say": "A pairing is the proof. Saying same size without one does not count.",
+       "kid": "Learn the three labels."
+      },
+      {
+       "id": "s2",
+       "mins": 14,
+       "context": "Now you play through the 16 cards.",
+       "do": "1. Take turns. Read a card, place it, give your pairing, then check the back. 2. Keep a tally of points on a sheet of paper.",
+       "say": "Only three cards are bigger than the counting numbers. Hunting for them is half the game.",
+       "kid": "Read, place, give your pairing.",
+       "check": {
+        "t": "mcq",
+        "q": "Which collection is bigger than the counting numbers?",
+        "options": [
+         "The endless decimals between 0 and 1",
+         "All the fractions",
+         "All the prime numbers"
+        ],
+        "a": 0,
+        "why": "The diagonal trick builds a decimal missing from any list, so no list holds them all."
+       }
+      },
+      {
+       "id": "s3",
+       "mins": 3,
+       "context": "This is the end of the game.",
+       "do": "1. Count the cards under each label. 2. Say which card you argued about most.",
+       "say": "Three sizes came up: finite, countable, and bigger than countable.",
+       "kid": "Name the card you argued about most."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "maths",
+   "value": [
+    {
+     "problem": "A lodge has 40 rooms and all of them are full. The move-up-one rule is tried. How many guests end up with no room, and which room were they in?",
+     "answer": "1 guest, from room 40",
+     "explain": "Rooms 1 to 39 each move into the room above. Room 40 has no room above it, so that one guest is left out.",
+     "math_unit": "math.number-sense.infinity.L5",
+     "how": "a1",
+     "context": "In Act Out the Endless Lodge you tried this with eight chairs.",
+     "why_maths": "The one left-over guest is exactly what tells you the corridor is finite."
+    },
+    {
+     "problem": "Each slant of the fraction grid holds one more than the slant before. The first holds 1. How many fractions after six slants?",
+     "answer": "21",
+     "explain": "Add 1 plus 2 plus 3 plus 4 plus 5 plus 6, which gives 21.",
+     "math_unit": "math.logic.sets-and-venn.L5",
+     "how": "a2",
+     "context": "In Zig-Zag Every Fraction you numbered the squares in slants.",
+     "why_maths": "Adding the slants shows how a queue can reach every square without missing any."
+    },
+    {
+     "problem": "You write a list of 8 decimals, each with 8 digits. The diagonal trick changes one digit in each row. How many digits does it change, and how many digits does your list hold in all?",
+     "answer": "8 digits changed, out of 64",
+     "explain": "One digit in each of the 8 rows gives 8 changes. The list holds 8 times 8, which is 64 digits.",
+     "math_unit": "math.logic.proof.L5",
+     "how": "e2",
+     "context": "In The Diagonal Hunt you did this on squared paper.",
+     "why_maths": "Changing one digit per row is all a proof needs, which is why it is so short."
+    },
+    {
+     "problem": "Work out 6 divided by 1, then by 0.1, then by 0.01, then by 0.001. Write the four answers, and say what happens to them.",
+     "answer": "6, 60, 600 and 6000, growing larger each time",
+     "explain": "Dividing by a smaller number gives a larger answer each time. At zero there is no answer at all.",
+     "math_unit": "math.fractions.decimal-operations.L5",
+     "how": "a3",
+     "context": "In Ask the Calculator you worked these out on a machine.",
+     "why_maths": "The growing answers show why dividing by zero cannot simply be given a value."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "Would you rather run a lodge with forty rooms or one with no last room?",
+    "If somebody tells you two endless groups are the same size, what would you ask them to show you?",
+    "What is the largest number you have ever needed to use?",
+    "Is infinity something that exists, or an idea we think with? What would you say, and why?",
+    "Is infinity something that exists, or an idea we think with? What would you say, and why?",
+    "Is infinity something that exists, or an idea we think with? What would you say, and why?"
+   ]
+  }
+ ]
+}

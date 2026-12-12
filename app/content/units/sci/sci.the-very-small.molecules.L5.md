@@ -127,7 +127,7 @@ Shape decides how a molecule behaves. Here is the clearest case. When two differ
 The same rule builds big shapes too. In some forms of carbon, each atom joins three neighbours. Three groups spread flat, like the corners of a triangle. Many such atoms make a flat sheet of six-sided rings, like chicken wire. A flat sheet cannot curve into a ball. But put a five-sided ring among the six-sided ones, and the sheet bends a little there. Exactly 12 five-sided rings close the sheet into a ball. The best-known ball has 60 carbon atoms, with 12 five-sided rings and 20 six-sided rings. A football has the same pattern, so you can count the panels yourself. This molecule is written C60 and named buckminsterfullerene. Carbon also makes tubes, called nanotubes, and single flat sheets, called graphene.
 - e.g. A football has 32 panels, 12 pentagons and 20 hexagons. Count them.
 - e.g. In 2010, astronomers saw C60 in the gas around a dying star, using infrared light.
-- e.g. In 2016 the Nobel Prize in Chemistry went to Jean-Pierre Sauvage, Fraser Stoddart and Bernard Feringa for molecular machines. These include rings joined like links in a chain.
+- e.g. Graphene is a single flat sheet of carbon, one atom thick. In 2004 Andre Geim and Konstantin Novoselov at Manchester peeled it from graphite with sticky tape, and they shared the 2010 Nobel Prize in Physics.
 - **Harold Kroto, Robert Curl and Richard Smalley, 1985:** They blasted graphite, the black of a pencil lead, with a laser. They found a molecule of exactly 60 carbon atoms and worked out that it is a hollow ball. They named it after Buckminster Fuller, an architect whose domes had the same pattern. They won the Nobel Prize in Chemistry in 1996.
 - **Eiji Osawa in Japan, 1970, and Dmitri Bochvar and Elena Gal'pern in the Soviet Union, 1973:** Osawa predicted a football-shaped carbon molecule. Bochvar and Gal'pern worked out by calculation that it should be stable. Their papers were little read outside their countries, so the idea was not tested for more than a decade.
 - **L. V. Radushkevich and V. M. Lukyanovich, Soviet scientists, 1952:** They published electron microscope pictures of hollow carbon threads that look like nanotubes. Few people in the West saw the pictures. Sumio Iijima's 1991 paper is the one people remember.
@@ -188,7 +188,7 @@ Energy is not enough. Think of a key and a lock. A key pushed hard at the wrong 
 What happens in the middle of a bump that works? Old bonds let go and new bonds form, in a few hundred femtoseconds. A femtosecond is one millionth of a billionth of a second. For a long time chemists thought this was too quick ever to be seen. In 1987 Ahmed Zewail, an Egyptian-American chemist in California, found a way. He used two very short flashes of laser light on a molecule called iodine cyanide. The first flash started the molecule breaking apart. The second flash, a tiny moment later, showed how far the pieces had moved. By changing the gap between the flashes, he built up a film of the break, frame by frame. The bond let go in roughly two hundred femtoseconds. Zewail received the Nobel Prize in Chemistry in 1999.
 - e.g. In one femtosecond, light travels only 0.3 micrometres, less than the width of a bacterium.
 - e.g. A femtosecond is to one second as one second is to about 32 million years.
-- e.g. In 2013, researchers at Berkeley used a sharp tip to take pictures of molecules before and after a reaction. The atoms had moved to new places.
+- e.g. A bond in a molecule stretches and shrinks once in about 10 femtoseconds. So a bond that takes 200 femtoseconds to break has stretched only about 20 times before it lets go.
 ### Bumps also make molecules wander, and wandering is slow over long distances: twice as far takes four times as long · *defined*
 **Definition:** A molecule bumped from every side wanders at random. To wander twice as far takes four times as long, and three times as far takes nine times as long.
 
@@ -550,25 +550,25 @@ The bulbul swallowed a seed and flew away.
 
 ## Challenges
 ### ch1 · Stand firm on a pyramid: a straw table that holds a book (32 min)
-- **problem:** Build a table of at most 30 straws and clay balls. It must hold a thick book 20 centimetres up, and not wobble or tip. There is more than one good answer.
+- **problem:** Build a table of at most 30 straws and clay balls. It must hold a light notebook or paperback 20 centimetres up, and not wobble or tip. There is more than one good answer.
 - **your turn:** Build your own table. How many triangles did you need? Is there a shape that is stiffer than a triangle? What would you test next?
-- **constraints:** Use only straws and clay balls as parts.; Use at most 30 straws.; The book must be held at least 20 centimetres up.; The table must stay standing when you press the book gently.
+- **constraints:** Use only straws and clay balls as parts.; Use at most 30 straws.; The notebook must be held at least 20 centimetres up.; The table must stay standing when you press the notebook gently.
 - **general:** Build a cube frame and add diagonal straws across each face to make triangles.; Build four legs and join them with straws in a triangle pattern.; Make a wide base and make the legs slant in, like a pyramid.
-- **creative:** Build one big tetrahedron, with a shorter one on top.; Make a tower of pyramids joined point to point, like the frames of a crane.; Hang the book from a pyramid and stand it on one corner.
+- **creative:** Build one big tetrahedron, with a shorter one on top.; Make a tower of pyramids joined point to point, like the frames of a crane.; Hang the notebook from a pyramid and stand it on one corner.
 - **ch1s1 (8 min)**  
   *Parent does:* Build a cube frame from 12 straws and 8 clay balls. Press down gently on the top. Does it wobble? Then press a book on it and see.  
   *Parent says:* Build a cube from straws and clay. Press gently on the top. Does the cube keep its shape?  
   *Child mode:* Build a cube from straws and clay. Press on the top. Does it keep its shape?
   - Ask: What happens to the cube when you press the top sideways? (good: It leans over and the squares turn into slanted shapes.)
 - **ch1s2 (10 min)**  
-  *Parent does:* Build a pyramid with 4 clay balls and 6 straws. All faces are triangles. Press on the top. Does it wobble? Compare with the cube. Then add straws across the faces of the cube, as diagonals, and press again. A diagonal is about 1.4 times an edge. So ask a grown-up to cut the cube's straws to 10 centimetres, and leave the diagonals whole.  
+  *Parent does:* Build a pyramid with 4 clay balls and 6 straws. All faces are triangles. Press on the top. Does it wobble? Compare with the cube. Then add straws across the faces of the cube, as diagonals, and press again. A diagonal is about 1.4 times an edge. So ask a grown-up to cut 12 straws to 10 centimetres for the cube's edges, and 6 straws to 14 centimetres for the diagonals.  
   *Parent says:* Build a pyramid with 4 corners and 6 straws. Press it. Then put diagonals across the cube's faces. Which keeps its shape?  
   *Child mode:* Build a four-cornered pyramid. Press it. Add diagonals to the cube and press again.
   - Ask: Why does the pyramid not wobble? (good: Its faces are triangles, and a triangle cannot change its shape without a straw bending.)
 - **ch1s3 (10 min)**  
-  *Parent does:* Now solve the problem. Build a table of at most 30 straws and clay balls. It must hold a thick book 20 centimetres up and not tip when you press the book. Count your straws. A straw is about 20 centimetres long. To go higher, push the end of one straw into the end of another, and count them as 2.  
-  *Parent says:* Design a table that holds a book 20 centimetres up with at most 30 straws. Use what you learned about shapes. How many straws did you use?  
-  *Child mode:* Build a table of 30 straws that holds a book 20 centimetres up.
+  *Parent does:* Now solve the problem. Build a table of at most 30 straws and clay balls. It must hold a light notebook or paperback 20 centimetres up and not tip when you press the notebook. Count your straws. A straw is about 20 centimetres long. To go higher, push the end of one straw into the end of another, and count them as 2.  
+  *Parent says:* Design a table that holds a notebook 20 centimetres up with at most 30 straws. Use what you learned about shapes. How many straws did you use?  
+  *Child mode:* Build a table of 30 straws that holds a notebook 20 centimetres up.
   - Ask: What shapes did you use to make it stiff? (good: Triangles and pyramids, since they do not change shape when pressed.)
 - **ch1s4 (4 min)**  
   *Parent does:* Write what you changed to make your table stiff. Say how many triangles it holds. Say what you would try next.  
@@ -759,9 +759,9 @@ The bulbul swallowed a seed and flew away.
 - Why did the four dots on the paper ball get full marks? *They were the best spread.*
 - What do you call a chilli that is not hot? *A bird's snack.*
 - Why does the smell of tadka reach the door so slowly? *Its molecules zigzag by random bumps, like a walk with no map.*
-- Why do enzymes make good matchmakers? *They hold two molecules the right way round until they click.*
+- What is the difference between an enzyme's pocket and a crowded bus? *On the bus everyone bumps and nothing happens. In the pocket, every bump is aimed right.*
 - Why did the girl drink curd after the chilli and not water? *Water just spreads the news.*
-- Why do chefs love enzymes? *The enzymes do all the work and the chef takes the credit.*
+- Who really makes the sweetness in a chewed roti? *The enzyme in your own saliva, and nobody ever says thank you to it.*
 - How does a chemist stop her model of methane from rolling off the table? *She stands it on its tripod, with the fourth leg pointing up.*
 - What did the student say about her cooked egg white? *'It unfolded in the heat, just like me in the exam.'*
 

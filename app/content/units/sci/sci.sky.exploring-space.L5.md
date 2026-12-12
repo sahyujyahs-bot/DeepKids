@@ -1,211 +1,285 @@
 # Exploring space: natural and man-made satellites, and how we learn about places we cannot visit
 `sci.sky.exploring-space.L5`
 
-**Summary.** The Moon goes round the Earth, and so does the International Space Station. Nature made one and thousands of people made the other, yet they follow the same rule. This lesson asks what satellites do for people in India and everywhere. It also asks how sound, weight, radio and light tell us about places no one can reach, from the middle of the Earth to Venus. You practise on a sealed jar, as a space agency practises on a sealed world.
+**Summary.** The Moon goes round the Earth, and so does the International Space Station. Nobody made the Moon and thousands of people made the station, yet both follow the same rule. In this lesson you find out why a satellite stays up, and what satellites do for people in India and everywhere. Then you find out how light, radio, weight and quake waves tell us about places nobody can stand on. You practise on a sealed jar, as space scientists practise on a sealed world.
 
-**Intro.** *You are holding a sealed jar. You may not open it, look inside or taste what is in it. Can you find out what is in the jar? What would you try first?* Space scientists face a sealed jar every day. Nobody can stand in the middle of the Earth, or on the surface of Venus, where the ground is hot enough to melt lead. Yet we know a great deal about both. In this lesson you learn how satellites, natural and made by people, work and help us. A satellite is anything that goes round something bigger, as the Moon goes round the Earth. Then you learn how people find out about faraway places from the messages that come back: light, sound, weight and radio.
+**Intro.** *You are holding a sealed jar. You may not open it, look inside or taste what is in it. Can you find out what is in the jar? What would you try first?* Space scientists face a sealed jar every day. Nobody can stand at the centre of the Earth. Nobody can stand on Venus, where the ground is hot enough to melt lead. Yet we know a great deal about both. This lesson has two halves. In the first you learn about satellites, the natural ones and the ones people build, and what they do for us. In the second you learn how people find out about places they cannot visit. Every such place sends out messages: its light, its pull, its radio echoes and its quakes. The skill is in reading them.
 
 ## Learning outcomes
-0. You will find out what a satellite is, and give one natural example and one example made by people.
-1. You will explain why different jobs need different orbits, including the high ring where a roof dish stays pointed.
-2. You will describe three ways satellites help people in India: weather, finding position and a view of the land.
-3. You will use the time a moon takes to go round its planet to weigh the planet, and do the sum yourself.
-4. You will name four ways of visiting a world, and say what each can and cannot tell us.
-5. You will explain how listening, weighing, radio and rock samples teach us about places we cannot stand on.
-6. You will find out how people stay in touch with spacecraft millions of kilometres away.
-7. You will be able to give two sides of the argument about thousands of new satellites.
+0. You will be able to say what a satellite is, and give one natural example and one made by people.
+1. You will be able to explain why a satellite does not fall down, and why astronauts float although gravity is still there.
+2. You will be able to explain why different jobs need different orbits, including the high ring where a satellite stays over one place.
+3. You will be able to describe three ways satellites help people in India: storm warnings, finding position and measuring land and water.
+4. You will be able to use the time a moon takes to go round a planet to compare the masses of planets.
+5. You will be able to name four ways of visiting a world, and say what each can and cannot tell us.
+6. You will be able to explain how light, radar, quake waves and meteorites tell us about places nobody can stand on.
+7. You will be able to give both sides of two arguments: about thousands of new satellites, and about sending people or robots.
 
 ## Terms
-- **Satellite**: A body that goes round a bigger body because of the bigger body's pull. It can be natural or made by people. *e.g.* The Moon is a natural satellite of the Earth, and the space station is a satellite made by people.
-- **Natural satellite**: A moon: a satellite that nature made and not people. *e.g.* Jupiter has more than 90 known natural satellites.
-- **Artificial satellite**: A satellite built by people and carried up by a rocket. *e.g.* Aryabhata was India's first artificial satellite.
-- **Orbit**: The curved path a satellite follows round a bigger body, held by gravity. The Moon's path round the Earth is an orbit. *e.g.* The Moon's orbit round the Earth takes about 27 days.
+- **Satellite**: A body that goes round a bigger body, held by the bigger body's pull. *e.g.* The Moon is a natural satellite of the Earth, and the space station is a satellite made by people.
+- **Natural satellite**: A satellite that nature made, which is also called a moon. *e.g.* Jupiter has more than 90 known natural satellites.
+- **Artificial satellite**: A satellite that people built and sent up on a rocket. *e.g.* Aryabhata was India's first artificial satellite.
+- **Orbit**: The curved path of a satellite round a bigger body, which is a fall that never reaches the ground. *e.g.* The Moon's orbit round the Earth takes about 27 days.
+- **Gravity**: The pull that all things have on each other, and bigger things pull harder. *e.g.* The Earth's gravity keeps the Moon and the space station on their orbits.
+- **Free fall**: The floating that comes when a spacecraft and everything in it fall together round the Earth. *e.g.* Astronauts float in the space station because they fall with it, and not because gravity is gone.
+- **Laser**: A narrow beam of light of one colour that hardly spreads out. *e.g.* Observatories fire laser pulses at mirrors left on the Moon.
+- **Echo**: A wave or sound that bounces back from a surface to where it started. *e.g.* Radar works by timing echoes.
 - **Tidal heating**: The warming of a moon by the changing pull of its planet, which squeezes and stretches the moon. *e.g.* Io is heated from inside by Jupiter's pull and has many volcanoes.
+- **Mass**: The amount of matter in a thing, which we use to say how heavy a planet is. *e.g.* Jupiter weighs 318 times as much as the Earth.
 - **Equator**: The imaginary line round the middle of the Earth, halfway between the poles. *e.g.* Kanyakumari is much nearer the equator than Srinagar.
-- **Low Earth orbit**: An orbit a few hundred kilometres above the ground, with a lap of about 90 minutes. *e.g.* The space station flies in low Earth orbit.
+- **Low orbit**: An orbit a few hundred kilometres above the ground, where one lap takes about 90 minutes. *e.g.* The space station flies in low Earth orbit.
 - **Polar orbit**: An orbit that passes over both poles, so that the Earth turns beneath it and the satellite sees every place. *e.g.* Many satellites that photograph the land use a polar orbit.
 - **Sun-synchronous orbit**: A polar orbit tilted so that the satellite passes over each place at the same time of day. *e.g.* Pictures taken in the same morning light are easy to compare.
-- **Geostationary orbit**: An orbit about 35,786 kilometres above the equator, with a lap of one day, so the satellite stays over one place. *e.g.* A roof dish in Chennai points at a geostationary satellite.
+- **Geostationary orbit**: An orbit about 35,786 kilometres above the equator, where one lap takes a day, so the satellite stays over one place. *e.g.* A roof dish in Chennai points at a geostationary satellite.
 - **Weather satellite**: A satellite that takes pictures of clouds and measures heat and moisture from above. *e.g.* INSAT-3D watches the Bay of Bengal and the Arabian Sea.
-- **Cyclone**: A huge spinning storm over warm sea with strong wind and heavy rain. *e.g.* Cyclone Phailin struck the Odisha coast in 2013 CE.
-- **GPS**: A system of satellites with exact clocks that lets a phone find where it is. *e.g.* A phone map uses GPS signals.
-- **NavIC**: India's own navigation system, with satellites over the Indian region. *e.g.* NavIC can send storm warnings to fishing boats.
-- **Radar**: A way of mapping a surface by sending radio waves and listening for the echoes. *e.g.* Radar sees the ground through monsoon cloud.
+- **Cyclone**: A huge spinning storm over warm sea, with strong wind and heavy rain. *e.g.* Cyclone Phailin struck the Odisha coast in 2013 CE.
+- **Swell**: Long, slow waves that run out from a distant storm and arrive before it. *e.g.* Fishing families read swell to know a storm is coming.
+- **GPS**: A system of navigation satellites with exact clocks, from which a phone works out where it is. *e.g.* A phone map uses GPS signals.
+- **NavIC**: India's own system of navigation satellites. *e.g.* NavIC can send storm warnings to fishing boats.
+- **Relativity**: Einstein's theory that a moving clock ticks more slowly, and that a clock where gravity is weaker ticks faster. *e.g.* Clocks on navigation satellites gain about 38 millionths of a second every day.
+- **Billion**: A thousand million, which is 100 crore. *e.g.* A mistake of one billionth of a second in timing puts a phone's position out by 30 centimetres.
+- **Groundwater**: Water stored underground in soil and rock, which wells pump up. *e.g.* Satellites showed that groundwater under north-west India was falling.
+- **Radar**: A way of mapping a surface by sending out radio waves and listening for the echoes. *e.g.* Radar sees the ground through monsoon cloud.
+- **Radio waves**: Waves like light that our eyes cannot see, which carry signals and pass through cloud. *e.g.* Radio waves carry messages to and from spacecraft.
+- **Infrared**: Light of colours beyond red, which our eyes cannot see. *e.g.* The James Webb Space Telescope collects infrared light from the earliest galaxies.
+- **Spectrometer**: An instrument that spreads light into its colours and reads the pattern, which is different for each material. *e.g.* Chandrayaan-1 found the pattern of water in the light from the Moon's soil.
+- **Ultraviolet light**: Light of colours beyond violet, which our eyes cannot see and the air mostly blocks. *e.g.* India's AstroSat watches the sky in ultraviolet and X-rays at the same time.
+- **Space telescope**: A telescope carried on a satellite, above the air that blurs and blocks light. *e.g.* The Hubble Space Telescope has circled the Earth since 1990.
+- **Constellation**: A large group of satellites that work together. *e.g.* In the 2020s companies began launching thousands of small satellites.
 - **Flyby**: A visit in which a spacecraft passes a world once and does not stop. *e.g.* Voyager 2 made a flyby of Neptune in 1989 CE.
-- **Orbiter**: A spacecraft that circles a world for months or years and keeps watching it. *e.g.* Mangalyaan is an orbiter of Mars.
+- **Orbiter**: A spacecraft that circles a world and keeps watching it. *e.g.* Mangalyaan is an orbiter of Mars.
 - **Lander**: A spacecraft that sets down on the surface of a world. *e.g.* Vikram was the lander of Chandrayaan-3.
 - **Rover**: A robot vehicle that drives across the surface of a world. *e.g.* Pragyan was the rover of Chandrayaan-3.
 - **Sample return**: A visit in which a spacecraft brings a piece of a world back to the Earth. *e.g.* The Apollo missions brought back about 382 kilograms of Moon rock.
-- **Seismometer**: An instrument that measures the shaking of the ground from quakes. *e.g.* Apollo astronauts left seismometers on the Moon.
-- **Core**: The middle of a planet or moon. The Earth's core is metal, liquid outside and solid inside. *e.g.* Waves from quakes showed that the Earth has a liquid outer core.
+- **Seismometer**: An instrument that records the shaking of the ground from quakes. *e.g.* Apollo astronauts left seismometers on the Moon.
+- **Core**: The middle of a planet or moon, and the Earth's core is metal, liquid outside and solid inside. *e.g.* Waves from quakes showed that the Earth has a liquid outer core.
 - **Meteorite**: A rock from space that has fallen to the ground. *e.g.* A meteorite called Shergotty fell in Bihar in 1865 CE and came from Mars.
-- **Deep Space Network**: Huge radio dishes round the world that talk to spacecraft far from the Earth. *e.g.* India has its own deep space dishes near Bengaluru.
-- **Antenna**: A part, such as a dish or a rod, that sends and catches radio waves. *e.g.* A roof dish is an antenna that catches signals from a satellite.
-- **Radio waves**: Waves like light that our eyes cannot see. They carry signals and pass through cloud. *e.g.* Radio waves carry messages to and from spacecraft.
-- **RTG**: A radioisotope thermoelectric generator, which turns the heat of slowly decaying plutonium into electricity. *e.g.* The two Voyagers run on RTGs, far from the Sun.
-- **Constellation of satellites**: A large group of satellites that work together. *e.g.* In the 2020s companies began launching thousands of small satellites.
-- **Swell**: Long, slow waves that run out from a distant storm and arrive before it. *e.g.* Fishing families read swell to know a storm is coming.
-- **Mass**: How much matter an object holds. We use it to say how heavy a planet is. *e.g.* Jupiter weighs 318 times as much as the Earth.
-- **Gravity**: The pull that every object with mass has on every other. It keeps moons and satellites in orbit. *e.g.* The Earth's gravity keeps the Moon on its orbit.
-- **Signal**: A message carried by waves, such as radio waves or light. *e.g.* A signal from a satellite carries the time it was sent.
 - **Asteroid**: A small rocky body that goes round the Sun, much smaller than a planet. *e.g.* Spacecraft have brought grains of the asteroids Ryugu and Bennu to the Earth.
-- **Laser**: A narrow beam of light of one colour that does not spread out much. *e.g.* Observatories fire laser pulses at mirrors left on the Moon.
-- **Echo**: A sound or wave that bounces back from a surface to the one who sent it. *e.g.* Radar works by timing echoes.
-- **Groundwater**: Water held in the ground and in rock under our feet, which wells pump up. *e.g.* Satellites showed that groundwater under north-west India was falling.
-- **Galaxy**: A huge family of stars, gas and dust held together by gravity. The Milky Way is our galaxy. *e.g.* The Sun goes round the middle of the Milky Way galaxy.
-- **Eclipse**: The hiding of the Sun or the Moon when one body passes in front of another in line with it. *e.g.* In a solar eclipse the Moon passes in front of the Sun. Never look at the Sun, even in an eclipse.
-- **Habitat**: The place where a living being or a group of living beings usually lives. *e.g.* The sea is the habitat of a fish.
-- **Mineral**: A solid, non-living material that makes up rocks, such as quartz or salt. *e.g.* A rock from Mars holds minerals.
-- **Density**: How much mass is packed into a space. A dense thing is heavy for its size. *e.g.* A steel spoon is denser than a plastic spoon of the same size.
+- **Deep Space Network**: A set of huge radio dishes that send commands to far spacecraft and catch their signals. *e.g.* India has its own deep space dishes near Bengaluru.
+- **Antenna**: A part, such as a dish or a rod, that sends and catches radio waves. *e.g.* A roof dish is an antenna that catches signals from a satellite.
+- **Signal**: A message carried by waves such as radio waves or light. *e.g.* A signal from a satellite carries the time it was sent.
+- **RTG**: A radioisotope thermoelectric generator, which turns the heat of slowly decaying plutonium into electricity. *e.g.* The two Voyagers run on RTGs, far from the Sun.
+- **Planetary protection**: Rules to stop microbes from the Earth from reaching other worlds, and the other way round. *e.g.* Spacecraft for Mars are cleaned very carefully.
+- **Consilience**: The strength that comes when independent clues of different kinds all agree. *e.g.* The Earth's mass from a lead-ball experiment, from the Moon's lap and from satellites all agree closely.
 - **Particle**: A tiny piece of matter, such as an atom or a smaller piece of one. *e.g.* Dust grains and the bits in the solar wind are particles.
-- **Planetary protection**: Rules to stop microbes from the Earth reaching other worlds, and the other way round. *e.g.* Spacecraft for Mars are cleaned very carefully.
-- **Planet**: A big ball that goes round a star and shines only by the star's light. The Earth and Venus are planets. *e.g.* Jupiter is the biggest planet in the solar system.
+- **Galaxy**: A huge gathering of stars, gas and dust held together by gravity. *e.g.* The Sun goes round the middle of the Milky Way galaxy.
+- **Eclipse**: The time when one body passes in front of another, such as the Moon in front of the Sun. *e.g.* Never look at the Sun, even in an eclipse.
+- **Density**: How much mass is packed into a space, so that a dense thing is heavy for its size. *e.g.* A steel spoon is denser than a plastic spoon of the same size.
+- **Mineral**: A solid, non-living material that makes up rocks, such as quartz or salt. *e.g.* A rock from Mars holds minerals.
+- **Habitat**: The place where a living being or a group of living beings usually lives. *e.g.* The sea is the habitat of a fish.
+- **Planet**: A big ball that goes round a star and shines only by the star's light. *e.g.* Jupiter is the biggest planet in the solar system.
 
 ## Explanations
-### Anything that goes round something bigger because of its pull is a satellite, natural or man-made · *defined*
-**Definition:** A satellite is a body that goes round a bigger body because of the bigger body's pull. A natural satellite, or moon, was not made by people. An artificial satellite was built by people.
+### A satellite is anything that goes round a bigger body, and some are natural and some are made by people · *defined*
+**Definition:** A satellite is a body that goes round a bigger body, held by the bigger body's pull. A natural satellite, or moon, was not made by people. An artificial satellite was built and launched by people.
 
-Throw a ball sideways and it curves down to the ground. Throw it harder and it lands farther away. Now imagine throwing so hard that the ground curves away beneath the ball as fast as the ball falls. The ball never lands. It goes round and round. That path is an orbit. What pulls the ball down is gravity, the pull that every heavy thing has on other things. The Moon does this round the Earth. The Earth does it round the Sun. Even the Sun does it round the middle of the Milky Way, our galaxy, the great family of billions of stars we live in. So all of them are satellites. The International Space Station follows the same rule as the Moon. Only the way it got there differs. A rocket lifted it and pushed it sideways. More than 10,000 working satellites circle the Earth today, and one Moon.
-- e.g. The Earth goes round the Sun at about 30 kilometres each second.
+Look at the Moon tonight, and then again tomorrow. It will have moved against the stars. The Moon is travelling round the Earth, one lap in about 27 days. Anything that goes round a bigger body in this way is called a satellite. The path it follows is called its orbit. The Moon was not made by anyone, so it is a natural satellite. Natural satellites are also called moons. People have built satellites too, and sent them up on rockets. These are artificial satellites. The International Space Station is one. It is a laboratory as long as a football field, where people live and work. More than 10,000 working artificial satellites go round the Earth today. The Earth has one Moon.
+- e.g. The Earth itself is a satellite of the Sun. It goes round the Sun once a year.
 - e.g. Jupiter has more than 90 known moons and Saturn has more than 270. The numbers keep growing as telescopes get better.
-- e.g. In late 2024 a small rock called 2024 PT5 stayed near the Earth for about two months. It circled like a visiting moon, then moved on.
-### The Moon is a big satellite for its planet, and mirrors left there let us measure it to a few millimetres · *defined*
+- e.g. In late 2024 a small rock called 2024 PT5 stayed near the Earth for about two months, like a visiting moon, and then moved on.
+- **Aryabhata, in his book the Aryabhatiya, written in 499 CE at Kusumapura, usually taken to be Patna:** He wrote that the Moon and the planets have no light of their own and shine by the light of the Sun. He also wrote that the Earth turns, which makes the stars seem to move. He had no telescope. He reasoned from careful watching and from sums.
+- **Astronomers today:** They use the word satellite for any body that orbits a bigger one. They disagree about how small a natural satellite can be and still be called a moon. Saturn's rings are made of countless small pieces, each in its own orbit.
+### A satellite stays up because it moves sideways so fast that it keeps missing the ground · *defined*
+**Definition:** An orbit is a fall that never reaches the ground. Gravity pulls the satellite down all the time, and its sideways speed carries it past the curve of the Earth.
+
+Why does a satellite not fall down? It does fall. Gravity is the pull that all things have on each other, and the Earth's gravity pulls on everything near it. Throw a ball sideways. It curves down and lands. Throw it harder, and it lands farther away. Now imagine a throw so hard that, as the ball falls, the round Earth curves away beneath it just as fast. The ball keeps falling and never lands. It goes right round the Earth. That is an orbit. Close to the Earth, the speed needed is about 28,000 kilometres each hour. A rocket lifts the satellite above the air and gives it that sideways speed. After that no engine is needed, because almost no air is there to slow the satellite.
+- e.g. At 28,000 kilometres each hour, a satellite would go from Kanyakumari to Kashmir in about seven minutes.
+- e.g. Isaac Newton drew this idea in the 1680s as a cannon on a very high mountain, firing balls faster and faster.
+- e.g. You test the link between pull and speed in the whirled moon experiment.
+### Astronauts float because they are falling together with their spacecraft, and gravity is still there · *defined*
+**Definition:** Weightlessness in orbit is the floating that happens when a spacecraft and everything in it fall together. It does not mean that gravity is absent.
+
+Videos from the space station show people and drops of water floating. Many people say there is no gravity up there. That is not right. The station flies about 400 kilometres up. That is only a little more than the distance from Chennai to Bengaluru. Gravity there is still about nine tenths as strong as on the ground. Without it, the station would fly off in a straight line. The astronauts float because they, the station and everything in it are all falling round the Earth together. Nothing presses on anything else. You feel your weight only when a floor pushes back on you. On a swing at the top of its arc, or in a lift that starts down quickly, you feel a little of the same lightness.
+- e.g. Drop a plastic bottle of water with a small hole near the bottom. While the bottle falls, the water stops running out of the hole, because the water and the bottle fall together. Try it outdoors over a bucket.
+- e.g. Rakesh Sharma, the first Indian in space, floated in a Soviet space station for about a week in 1984. Shubhanshu Shukla spent about 18 days on the International Space Station in 2025.
+- e.g. Long months of floating weaken bones and muscles, so astronauts exercise for about two hours every day.
+### The Moon is the Earth's natural satellite, and mirrors left on it let us measure its distance to a few millimetres · *defined*
 **Definition:** The Moon is the Earth's one natural satellite. It is about a quarter of the Earth's width and about 384,400 kilometres away.
 
-The Moon is 3,474 kilometres wide, about a quarter of the Earth's width. It weighs about one eighty-first of the Earth. That is large for a moon. So the Earth and Moon both circle a point between them, like two skaters holding hands and spinning. The point lies about 4,700 kilometres from the Earth's centre, still inside the Earth. Between 1969 and 1973, Apollo astronauts and Soviet robots left mirrors on the Moon. Observatories fire laser pulses at them and time how long each takes to come back, about 2.5 seconds. This gives the distance to a few millimetres. It showed that the Moon is moving away from the Earth by about 3.8 centimetres each year.
-- e.g. Laser ranging works like timing an echo. Half the trip time multiplied by the speed of light is the distance.
-- e.g. India's Chandrayaan-3 lander, Vikram, carried a small mirror array from NASA, and in December 2023 an American orbiter's laser found it.
+The Moon is 3,474 kilometres wide, about a quarter of the Earth's width. It is about 3.84 lakh kilometres away. How can anyone know that distance exactly? Between 1969 and 1973, American astronauts and Soviet robot landers left special mirrors on the Moon. Observatories on the Earth fire short flashes of laser light at them. The light bounces back, and a clock times the trip. It takes about 2.5 seconds. Light always travels at the same speed, about 3 lakh kilometres each second. So half the trip time, multiplied by that speed, gives the distance. The answer is good to a few millimetres. The measurements show that the Moon is moving away from the Earth by about 3.8 centimetres each year.
+- e.g. This is the same as timing an echo from a far wall, with light in place of sound.
+- e.g. India's Chandrayaan-3 lander, Vikram, carried a small mirror array from NASA. In December 2023 the laser of an American orbiter found it.
 - e.g. The Moon drifts away about as fast as a fingernail grows.
-### Moons are worlds, and a planet's pull can heat them from the inside · *defined*
+### Moons are worlds of their own, and a planet's pull can heat a moon from inside · *defined*
 **Definition:** Tidal heating is the warming of a moon by the changing pull of its planet. The pull squeezes and stretches the moon a little on each lap, and the squeezing makes heat.
 
-Many moons are far from dead rocks. Io, a moon of Jupiter, has more active volcanoes than any other place known. Its orbit is slightly oval, so on each lap Jupiter's pull on it rises and falls. The ground flexes up and down by many metres, and the flexing heats Io inside. In 1979 Linda Morabito, an engineer checking star positions in a Voyager 1 picture, noticed a plume rising from the edge of Io. It was the first active volcano seen beyond the Earth. The same kind of heating may keep oceans of liquid water under the ice of Europa and Enceladus, moons of Jupiter and Saturn.
-- e.g. Ganymede, a moon of Jupiter, is wider than the planet Mercury, and has its own magnetic field.
-- e.g. Titan, a moon of Saturn, has air thicker than the Earth's and lakes of liquid methane. The Huygens probe landed on it in 2005.
-- e.g. Enceladus sprays jets of water from cracks at its south pole. The Cassini spacecraft flew through them.
-### Moons let us weigh planets: the faster a moon goes round, the heavier its planet · *defined*
-**Definition:** A moon's orbit shows how strongly its planet pulls. From the moon's distance and the length of one lap, we can work out the planet's mass.
+Moons are not all quiet, grey balls like ours. Io, a moon of Jupiter, has more active volcanoes than any other place we know. Where does the heat come from? Io's orbit is slightly oval. So on every lap Io comes a little closer to Jupiter and then moves a little farther away. Jupiter's pull on Io grows and shrinks. The ground of Io is squeezed and stretched, rising and falling by many metres. Bend a piece of wire back and forth quickly, and the bend gets hot. In the same way, the squeezing heats the inside of Io. This is called tidal heating. It may also keep oceans of liquid water under the ice of two other moons, Europa and Enceladus.
+- e.g. In 1979 Linda Morabito, an engineer, was checking a picture from the Voyager 1 spacecraft. She noticed a faint plume rising from the edge of Io. It was the first active volcano seen beyond the Earth.
+- e.g. Titan, a moon of Saturn, has air thicker than the Earth's and lakes of liquid methane. The Huygens probe landed there in 2005.
+- e.g. Ganymede, a moon of Jupiter, is wider than the planet Mercury.
+### A moon lets us weigh its planet: the faster the moon goes round, the heavier the planet · *defined*
+**Definition:** The pull of a planet sets how fast a moon at a given distance must go. So the distance of a moon and the time of one lap give the mass of the planet.
 
-A planet's pull decides how fast a moon must go to stay in orbit. A heavier planet pulls harder, so its moon must go faster. Isaac Newton, who worked out the law of gravity in the 1600s, turned this into a sum. The Moon's orbit has a radius of 384,400 kilometres, which is its distance from the Earth. One lap takes 27.3 days. Put those numbers into the sum and out comes the Earth's mass, about 6 followed by 24 zeros, in kilograms. Do the same with Io, a moon of Jupiter. Its distance is 421,700 kilometres, and one lap takes 1.77 days. Out comes Jupiter's mass, about 1.9 followed by 27 zeros, in kilograms. Nobody had to stand on the Earth or on Jupiter to weigh them.
-- e.g. For those who like sums: the planet's mass equals 4 times pi times pi times the distance cubed. Divide that by G times the lap time times itself. G is a fixed number in Newton's law. You can skip this. Keep the idea that a faster moon means a heavier planet.
-- e.g. Pluto's mass was guessed too high until its moon Charon was found in 1978 by James Christy. Once Charon's lap was timed, Pluto turned out to weigh only about one sixth as much as our Moon.
-- e.g. Mercury and Venus have no moons. They were weighed by the way they tugged passing spacecraft.
-### The first man-made satellites ran from a beeping ball to Aryabhata · *defined*
+Nobody can put a planet on a weighing scale. A moon does the job. Mass is the amount of matter in a thing. A planet with more mass pulls harder. A moon at a given distance must then move faster to stay in orbit. Compare two moons. Our Moon is 3.84 lakh kilometres from the Earth and takes 27.3 days for a lap. Io is 4.22 lakh kilometres from Jupiter, nearly the same distance. But Io finishes a lap in only 1.77 days. Io is going about 15 times as fast. So Jupiter must pull far harder than the Earth. Isaac Newton's law of gravity turns this into a sum. The sum gives Jupiter about 318 times the mass of the Earth.
+- e.g. Pluto's mass was a guess until its moon Charon was found in 1978 by James Christy. Once Charon's lap was timed, Pluto turned out to have only about one sixth of the mass of our Moon.
+- e.g. Mercury and Venus have no moons. They were weighed by the way they tugged spacecraft that flew past.
+- e.g. The same sum on the Moon's lap gives the mass of the Earth: about 6 followed by 24 zeros, in kilograms.
+### The first artificial satellites: from a beeping ball in 1957 to India's Aryabhata in 1975 · *defined*
 **Definition:** Sputnik 1, launched on 4 October 1957, was the first artificial satellite. Aryabhata, launched on 19 April 1975, was India's first.
 
-Sputnik 1 was a metal ball 58 centimetres wide that beeped a radio signal. The Soviet Union launched it. In January 1958, the American satellite Explorer 1 found that a belt of fast particles circles the Earth. It is called the Van Allen belt. India's first satellite, Aryabhata, was named after the astronomer from about 500 CE. It was built by ISRO under U. R. Rao and launched from the Soviet Union in April 1975. It weighed 360 kilograms. India's own rocket first put a satellite in orbit in July 1980, when SLV-3 carried Rohini from Sriharikota.
-- e.g. A photograph of the satellite APPLE on a bullock cart in 1981 became famous. It shows how India built its space programme with simple means.
-- e.g. Aryabhata appeared on the back of the two-rupee note from 1976.
-- e.g. Today India builds satellites at several centres and launches them from Sriharikota in Andhra Pradesh.
-### Where a satellite flies decides what it can do · *defined*
-**Definition:** An orbit is the path of a satellite. Low orbits give close, sharp views and short laps. High orbits give wide views and slow laps.
+For all of history the Earth had one satellite. That changed on 4 October 1957. The Soviet Union launched Sputnik 1, a metal ball 58 centimetres wide that sent out a radio beep. People round the world tuned in to hear it pass overhead. A few months later the first American satellite, Explorer 1, made a discovery. It found a belt of fast particles trapped round the Earth. India began with small rockets launched from Thumba, a fishing village near Thiruvananthapuram, in 1963. India's first satellite was Aryabhata, named after the astronomer. A team led by U. R. Rao built it in sheds near Bengaluru, and a Soviet rocket launched it on 19 April 1975. In July 1980 India's own rocket, SLV-3, put the satellite Rohini into orbit from Sriharikota.
+- e.g. In the early years at Thumba, rocket parts were carried to the launch pad on a bicycle. A church building served as the first office.
+- e.g. In 1981 the satellite APPLE was tested on a bullock cart, because a cart has no metal to disturb the radio test.
+- e.g. Katherine Johnson was an African American mathematician at NASA. She worked out by hand the paths of the first American astronauts. In 1962 John Glenn asked her to check the computer's numbers before he flew.
+### The higher a satellite flies, the slower it moves and the longer each lap takes · *defined*
+**Definition:** The Earth's pull grows weaker with height. So a low satellite must move fast and has a short lap, and a high satellite moves more slowly and has a long lap.
 
-A low Earth orbit is a few hundred kilometres up. The International Space Station flies at about 400 kilometres and goes round in about 92 minutes. Low orbits suit close pictures of the ground. A polar orbit goes over the North and South Poles. As the Earth turns below, the satellite sees every place. A Sun-synchronous orbit is a polar orbit tilted just so. The satellite then crosses each place at the same time of day, with the same shadows, so pictures taken on different days are easy to compare. A medium orbit, about 20,000 kilometres up, suits navigation satellites. Their lap takes about 12 hours. A high orbit, about 36,000 kilometres up, has a lap of a whole day.
-- e.g. India's Cartosat satellites fly low and take sharp pictures of the land.
-- e.g. The space station crosses the sky in about 5 minutes as a bright, steady dot that does not blink, brighter than any star. NASA's Spot the Station page tells when to look.
-- e.g. The ladder of laps: 92 minutes at 400 kilometres, 12 hours at 20,200 kilometres, 24 hours at 35,786 kilometres, and 27 days for the Moon.
-### A satellite on the high ring can stay over one spot, so a dish on a roof never moves · *defined*
+Satellites are put at different heights for different jobs. Height changes everything, because the Earth's pull grows weaker as you go up. A low satellite must move very fast to stay in orbit. The space station, about 400 kilometres up, goes round in about 92 minutes. People on board see about 16 sunrises a day. Low satellites are close, so their cameras see sharp detail. A satellite about 20,000 kilometres up moves more slowly and takes about 12 hours for a lap. Satellites that help phones find their position fly there. At about 36,000 kilometres, one lap takes a whole day. And the Moon, 3.84 lakh kilometres up, takes about 27 days. The higher the satellite, the wider its view and the slower its lap.
+- e.g. India's Cartosat satellites fly low and take sharp pictures of roads, fields and buildings.
+- e.g. The space station crosses the evening sky in about 5 minutes, as a bright, steady dot that does not blink. NASA's Spot the Station page tells when to look.
+- e.g. The ladder of laps: 92 minutes at 400 kilometres, 12 hours at 20,200 kilometres, 24 hours at 35,786 kilometres.
+### A satellite that passes over the poles sees the whole Earth, strip by strip · *defined*
+**Definition:** A polar orbit carries a satellite over or near the North and South Poles. As the Earth turns beneath it, the satellite passes over a new strip of ground on every lap.
+
+A low satellite sees only a small patch of ground at a time. How can it cover the whole Earth? The answer is to send it over the poles. The Earth's North Pole and South Pole are the two ends of the line it turns around. A satellite in a polar orbit goes up over one pole and down over the other. Meanwhile the Earth turns below it, like an orange turning under a knife. On each lap the satellite passes over a fresh strip. After some days it has seen every place. Many such orbits are tilted slightly in a special way. The satellite then crosses each place at the same clock time on every visit. The shadows fall the same way each time, so pictures taken weeks apart can be compared fairly.
+- e.g. This special orbit is called Sun-synchronous. India's Resourcesat and Oceansat satellites use it to watch crops, forests and the sea.
+- e.g. India's rocket for this job is the Polar Satellite Launch Vehicle, PSLV. In 2017 one PSLV carried 104 satellites into orbit at once.
+- e.g. A satellite picture of the same field at 10.30 in the morning, month after month, shows the crop growing.
+### A satellite on the high ring keeps pace with the turning Earth, so it stays over one place · *defined*
 **Definition:** A geostationary satellite orbits above the equator at about 35,786 kilometres. Its lap takes one day, so it stays over one place on the Earth.
 
-At about 35,786 kilometres above the equator, a satellite goes round in about one day, which is how long the Earth takes to turn. So it stays over one spot. A dish on a roof in Chennai or Kolkata points at a fixed place in the sky and never needs to move. Arthur C. Clarke described this idea in 1945. The satellite moves at about 3 kilometres each second, far slower than the space station. It is also so far away that a signal takes about a quarter of a second to go up and down. That is why a call over a satellite has a small pause.
+A dish on a roof in Chennai or Kolkata points at one spot in the sky and never moves. Yet the satellite it listens to is going round the Earth. How can both be true? The satellite is about 36,000 kilometres above the equator, the line round the middle of the Earth. At that height one lap takes one day. The Earth also turns once in a day. So the satellite goes round exactly as fast as the ground below it turns. Seen from the ground, it hangs in one place. Such a satellite is called geostationary. The satellite is so far away that a signal takes about a quarter of a second to go up and come down. That is why a live interview by satellite has small pauses.
 - e.g. In 1975 and 1976, India's Satellite Instructional Television Experiment, SITE, used an American satellite to send lessons to about 2,400 villages in six states.
 - e.g. India's INSAT satellites carry television, radio, telephone and weather signals.
 - e.g. All the satellites on the high ring share one circle above the equator, so countries agree on their places through the International Telecommunication Union.
-### Weather from above: the cyclone seen before it arrives · *defined*
+### Weather satellites see a cyclone days before it reaches land · *defined*
 **Definition:** A weather satellite takes pictures of clouds and measures heat and moisture from above, over a whole sea at once.
 
-A ship or a coastal town sees only a small part of the sky. A satellite 36,000 kilometres up sees nearly half the Earth at once, and sends new pictures every half hour or so. India's INSAT-3D and INSAT-3DR watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud days before it reaches land. The size of its eye, the calm clear centre, and the cold of its cloud tops show how strong it is. In October 2013, forecasts from satellites and radars helped officials in Odisha and Andhra Pradesh move close to a million people before Cyclone Phailin struck. Fewer than 100 people died. A cyclone in the same state in 1999 killed about 10,000.
+A cyclone is a huge spinning storm that forms over a warm sea. A ship or a town on the coast sees only a small part of the sky. A satellite on the high ring sees nearly half the Earth at once, and sends a new picture every half hour or so. India's INSAT satellites watch the Bay of Bengal and the Arabian Sea. A cyclone shows up as a great spiral of cloud while it is still days away. The shape of its calm centre, the eye, tells forecasters how strong the storm is. In October 2013, Cyclone Phailin headed for Odisha. Warnings from satellites and radars gave officials time to move close to ten lakh people. Fewer than 100 people died. A cyclone in the same state in 1999 had killed about 10,000.
 - e.g. The India Meteorological Department uses satellite pictures together with ships, buoys and radars to issue warnings.
 - e.g. Warnings to fishing villages go by phone messages, radio and sirens.
 - e.g. A satellite can also see a smoke haze, a flood in Assam and snow on the Himalaya.
 - **Fishing communities along the Tamil Nadu and Andhra coasts, whose knowledge of the sea is many generations old:** They read long, slow swell and the colour of the sky. Waves from a distant storm run faster than the storm and arrive first, so swell can warn them days ahead.
 - **Meteorologists who use satellites:** A satellite sees the whole storm, its size, its eye and its path. It misses the swell at one particular beach. The two kinds of knowledge show different parts of the same storm.
-### Position from clocks in the sky: how GPS and NavIC find where you are · *defined*
-**Definition:** A navigation satellite broadcasts the time it sent its signal. A receiver measures how long the signal took to arrive, and so how far away the satellite is.
+### A phone finds its position by timing radio signals from satellites · *defined*
+**Definition:** A navigation satellite keeps sending out its position and the exact time. A receiver measures how long each signal took to arrive, and so how far away each satellite is.
 
-Each GPS satellite carries a very exact clock and sends out the time. A signal from a satellite 20,200 kilometres up takes about 0.07 seconds to reach you. Your phone multiplies the delay by the speed of light, and finds the distance to that satellite. With three distances it can fix a spot on the Earth. A fourth distance corrects the phone's own cheap clock. A clock error of one billionth of a second would mean a mistake of 30 centimetres, so the satellites' clocks must be extremely exact. Einstein's theory says a clock that is fast-moving and high above the Earth ticks a tiny bit differently. The satellites' clocks gain about 38 millionths of a second each day. Engineers correct for this. India's own system is NavIC, with satellites over the Indian region.
-- e.g. Without the clock correction, GPS positions would drift by about 10 kilometres each day.
-- e.g. Knowing your distance from Chennai, Bengaluru and Hyderabad fixes one spot on the map, because three circles meet at one point.
-- e.g. NavIC can send storm warnings and fishing zone messages to boats out at sea.
+A phone can show where you are to within a few metres. It does this by listening. About 20,000 kilometres up, navigation satellites circle the Earth. Each one carries a very exact clock. It keeps sending a radio message that gives its position and the time. Radio signals travel at the speed of light. The message takes about 0.07 seconds to come down. The phone measures that delay and works out how far away the satellite is. One distance puts you somewhere on a big circle. Distances from three satellites meet at one spot. A fourth satellite lets the phone correct its own cheap clock. The American system is called GPS. India's own system is called NavIC.
+- e.g. If you know you are 290 kilometres from Chennai, 500 from Hyderabad and 350 from Kochi, only one place on the map fits.
+- e.g. A mistake of one billionth of a second in the timing puts the position out by 30 centimetres. A billion is a thousand million.
+- e.g. NavIC can send storm warnings to fishing boats far from the coast, where phones have no signal.
+### Clocks on navigation satellites tick at a slightly different rate, as Einstein predicted · *defined*
+**Definition:** Einstein's theory, called relativity, says that a moving clock ticks more slowly. It also says that a clock high up, where gravity is weaker, ticks faster. Both effects are measured on navigation satellites.
+
+The timing has to be so exact that something strange shows up. In 1905 and 1915 Albert Einstein worked out that time does not pass at the same rate everywhere. A clock that moves fast ticks a little more slowly. A clock high up, where gravity is weaker, ticks a little faster. For a navigation satellite the second effect is bigger. Its clock gains about 38 millionths of a second every day, compared with a clock on the ground. That sounds like nothing. But signals travel 3 lakh kilometres each second. Left alone, the error in position would grow by about 10 kilometres every day. So engineers set the satellite clocks to allow for it. Every phone that shows a map is using Einstein's theory.
+- e.g. In 1971 Joseph Hafele and Richard Keating flew very exact clocks round the world on passenger aeroplanes. The clocks came back slightly out of step with clocks left on the ground, by the amounts the theory gave.
+- e.g. The Class 5 lesson on the speed of light and time takes this idea further.
 ### Two satellites chasing each other weighed the water under north India · *defined*
 **Definition:** GRACE was a pair of satellites that followed each other round the Earth. Changes in the gap between them showed where the Earth's pull was stronger or weaker.
 
-A heavy place on the Earth pulls a passing satellite a little more. GRACE had two satellites about 220 kilometres apart. When the first passed over a heavier patch, it sped up slightly, and the gap changed. A very exact measure of the gap, to a fraction of the width of a hair, gave a map of the Earth's pull each month. Since water is heavy, the map showed where water gathers and where it leaves. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti used GRACE data. Groundwater is water stored underground in soil and rock, which wells pump up. They showed that groundwater under Rajasthan, Punjab and Haryana was falling by about 18 cubic kilometres each year.
-- e.g. 18 cubic kilometres is about 18 trillion litres of water a year.
+Groundwater is water stored underground, in soil and rock. Is it running out? No one can see it, and each well tells about one spot only. A pair of satellites called GRACE found a way. They flew one behind the other, about 220 kilometres apart. A place with more mass below pulls a passing satellite slightly harder. So when the first satellite came near such a place, it was pulled ahead a little, and the gap between the two changed. Water has a lot of mass. So the changing gap showed, month by month, where water was gathering and where it was going. In 2009 three scientists used these measurements to show that groundwater under Rajasthan, Punjab and Haryana was falling by about 18 cubic kilometres each year.
+- e.g. 18 cubic kilometres is about 18 lakh crore litres of water a year. The study was by Matthew Rodell, Isabella Velicogna and James Famiglietti.
+- e.g. The gap between the two satellites was measured to a small part of the width of a hair.
 - e.g. The same pair of satellites measured ice melting in Greenland and Antarctica.
-- e.g. Farmers pump water from wells, and each well record is one local clue. GRACE gave the total over a whole region, which no single well record could.
-### Thousands of new satellites bring the internet to far places, and raise the question of who gets the sky · *debated*
-**Definition:** A satellite constellation is a large group of satellites that work together. In the 2020s, companies began launching thousands of small satellites in low orbits.
+- e.g. Well records in the region agree that the water level has been falling.
+### Radar sees through cloud and darkness, on the Earth, on Venus and on Titan · *defined*
+**Definition:** Radar sends out radio waves, which are waves like light that our eyes cannot see, and listens for the echo. Cloud and darkness do not stop radio waves, so radar can map a surface that eyes cannot see.
 
-In the 2020s companies began to launch thousands of small satellites in low orbits, to send the internet to any place. By 2025 most working satellites belonged to one company's group. For a village without a cable or a tower, this can bring a school or a clinic online. But astronomers see streaks of light across their photographs, and radio astronomers worry about noise. More satellites mean a higher chance of collisions and extra broken pieces. Low satellites fall back and burn up within a few years, which adds metal dust to the high air. People disagree about how many is too many, and who should decide.
+A camera needs light and a clear view. In the monsoon, a camera satellite over Kerala sees only cloud. Radar solves this. A radar sends out radio waves and catches the echo. Radio waves are waves like light that our eyes cannot see. They pass through cloud and work at night. From the echoes a computer builds a picture of the ground. NISAR is a radar satellite built by NASA and ISRO and launched from Sriharikota in 2025. It can show a field of rice growing or a slope that is starting to slip. Radar has also mapped places no camera can see. Venus is wrapped in thick cloud. In the 1990s the Magellan spacecraft mapped nearly all of Venus by radar, and found volcanoes and wide plains of lava.
+- e.g. NISAR scans almost all the Earth's land and ice about every 12 days.
+- e.g. The Cassini spacecraft used radar to see through the orange haze of Titan, a moon of Saturn, and found lakes of liquid methane.
+- e.g. Radar can measure land that has sunk or risen by a centimetre or less between two visits.
+- e.g. A smooth lake sends back a weak echo and looks dark. A rough lava field sends back a strong echo and looks bright.
+### Light spread into its colours tells what a far place is made of · *defined*
+**Definition:** Each material takes in and gives out its own pattern of colours of light. A spectrometer is an instrument that reads such patterns.
+
+How can anyone know what the Moon's soil holds without bringing it home? Light carries the answer. Sunlight is a mixture of colours, as a rainbow shows. There are also colours beyond red that our eyes cannot see, called infrared. When sunlight falls on a material, the material takes in some colours and sends the rest back. Every material has its own pattern, like a fingerprint. An instrument called a spectrometer spreads the returning light into its colours and reads the pattern. In 2008 India's Chandrayaan-1 went into orbit round the Moon. One of its instruments found the pattern of water in the light from the Moon's soil. Until then most scientists had held that the Moon was completely dry.
+- e.g. Chandrayaan-1 also dropped a small probe that crashed near the Moon's south pole on 14 November 2008. An instrument on the probe sensed traces of water on the way down.
+- e.g. The same method tells what the Sun and the stars are made of, though nobody can ever collect a piece of a star.
+- e.g. A ripe mango and an unripe one send back different colours. Your eyes are already reading materials by their light.
+- **Scientists who studied the Apollo Moon rocks from 1969 onwards:** The rocks they tested were extremely dry. So for forty years the textbooks said the Moon has no water.
+- **The teams of Chandrayaan-1 and of two American spacecraft, in 2009:** The instrument that saw the water pattern, called M3, was built by NASA and flew on India's spacecraft. Carle Pieters led its team. Two other spacecraft then looked and saw the same pattern. The water is spread very thinly in the soil. More of it lies as ice in craters near the poles that never see sunlight.
+### Telescopes are put in orbit because the air blocks much of the light from space · *defined*
+**Definition:** A space telescope is a telescope carried on a satellite. Above the air it can catch kinds of light that never reach the ground, and its pictures are not blurred by moving air.
+
+Some satellites look down at the Earth. Others look outward. Why put a telescope in orbit, at great cost? There are two reasons. The air is always moving, and that blurs the view. It is why stars twinkle. And the air stops many kinds of light altogether. Light comes in more kinds than our eyes can see. Ultraviolet light and X-rays are two of them. Very hot things in space, such as the gas round a black hole, shine mostly in these. The air blocks both, which is good for living beings and bad for astronomers. So telescopes for them must fly above the air. India's AstroSat, launched from Sriharikota in 2015, watches the sky in ultraviolet and X-rays at the same time.
+- e.g. The Hubble Space Telescope has circled the Earth since 1990, about 500 kilometres up.
+- e.g. The James Webb Space Telescope, launched in 2021, sits 15 lakh kilometres from the Earth. It collects infrared light from the earliest galaxies.
+- e.g. Many of AstroSat's instruments were built at institutes in Mumbai, Bengaluru, Pune and Thiruvananthapuram.
+### Thousands of new satellites carry the internet to far places, and raise the question of who the sky belongs to · *debated*
+**Definition:** A satellite constellation is a large group of satellites working as one system. Since about 2019, companies have launched thousands of small satellites into low orbits.
+
+Until about 2019 there were only about 2,000 working satellites. Then companies began to launch thousands of small ones into low orbits. A large group of satellites that work together is called a constellation. Its purpose is to carry the internet to any place on the Earth. For a village in the hills with no cable and no tower, that can put a school or a clinic online. But there are costs. The satellites cross astronomers' photographs as bright streaks. Their radio signals drown faint signals from space. More satellites mean more chance of collisions, and each collision makes thousands of fast broken pieces. Old satellites fall back and burn up, which leaves metal dust high in the air. People disagree about how many satellites is too many, and about who should decide.
 - e.g. On a clear evening, new satellites can appear as a straight line of lights crossing the sky.
 - e.g. Low satellites fall back in a few years, so they clear themselves. Higher ones stay for decades.
 - e.g. After astronomers complained, some companies shaded or darkened their satellites to make them less bright.
 - **Companies that run the constellations, and communities in remote places that use them:** The internet reaches places where cables are too costly. A school in a hill village or a fishing village can reach teachers and doctors far away.
 - **Astronomers who watch the whole sky with big telescopes:** Streaks spoil long photographs and radio noise hides faint signals. They want fewer, darker satellites and a say in the rules.
 - **Governments and lawyers, under the Outer Space Treaty of 1967 and the International Telecommunication Union:** Each country is responsible for its satellites. India set up IN-SPACe in 2020 to approve private space work. The rules have not kept pace with the numbers.
-### Radar and radio see through cloud and dark, on the Earth, on Venus and on Titan · *defined*
-**Definition:** Radar sends out radio waves, which are waves like light that our eyes cannot see, and listens for the echo. Cloud and darkness do not stop radio waves, so radar can map a surface that eyes cannot see.
+### There are four ways to visit another world: fly past, orbit, land, and bring a piece back · *defined*
+**Definition:** A flyby passes a world once. An orbiter circles it. A lander sets down on it, and may carry a rover that drives. A sample return brings a piece of the world to the Earth.
 
-Venus is wrapped in thick cloud, so no camera in orbit can see its ground. From 1990 to 1994 the American Magellan spacecraft mapped nearly all of Venus with radar. It showed volcanoes, lava plains and huge cracks. The Cassini spacecraft used radar to map the surface of Titan, a moon of Saturn, through its orange haze, and found lakes of liquid methane. On the Earth, radar sees through monsoon cloud. NISAR, a satellite made by NASA and ISRO and launched from Sriharikota in 2025, scans almost all the Earth's land and ice about every 12 days. It can show a field of rice growing, a slope that is slipping or a glacier that is moving.
-- e.g. On a monsoon day in Kerala, a camera satellite sees only cloud, while radar sees the ground.
-- e.g. Radar can also measure how much land has sunk or risen by a centimetre or less between two visits.
-- e.g. Radar echoes show the roughness of a surface, so a smooth lake and a rough lava field look different.
-### Four ways to visit a world: fly past, orbit, land and bring a piece back · *defined*
-**Definition:** A flyby passes a world once. An orbiter circles it. A lander sets down on it. A sample return brings a piece of it to the Earth.
+Some places are too far for satellites of the Earth to study well. Then a spacecraft is sent. There are four kinds of visit, and each tells more and costs more than the one before. A flyby passes the world once. It gets a few hours of close pictures. An orbiter becomes a satellite of that world. It can map the whole of it and watch it change through the seasons. A lander touches the ground. It can dig, heat a pinch of soil and feel the ground shake. Some landers carry a rover, a small vehicle that drives about. A sample return brings rock or dust back. Laboratories on the Earth can then test it with their largest instruments, for many years.
+- e.g. Flyby: Voyager 2 is the only spacecraft that has passed Uranus and Neptune, in 1986 and 1989.
+- e.g. Orbiter: India's Mangalyaan entered orbit round Mars on 24 September 2014. India was the first country to succeed at Mars on its first try.
+- e.g. Lander and rover: Chandrayaan-3's lander Vikram set down near the Moon's south pole on 23 August 2023. Its rover Pragyan drove about 100 metres.
+- e.g. Sample return: the Apollo astronauts brought back 382 kilograms of Moon rock. Robot spacecraft have brought back grains of two asteroids, which are rocky bodies that orbit the Sun.
+- **M. Vanitha, project director, and Ritu Karidhal, mission director, of Chandrayaan-2 in 2019:** They led the mission whose orbiter still circles the Moon. Its lander crashed in the last minutes. The team studied the failure and changed the design, and Chandrayaan-3 landed safely four years later.
+- **Planners who must choose among missions:** A lander studies one spot in depth. An orbiter studies a whole world thinly. With a fixed budget they cannot have both everywhere, and they often disagree about which a question deserves.
+### Waves from earthquakes show what is inside the Earth · *defined*
+**Definition:** Seismology is the study of the waves that travel through a planet after a quake. The waves change speed and direction in different layers, and one kind cannot pass through liquid.
 
-Each kind of visit costs more and tells more than the one before. A flyby, such as Voyager 2 passing Uranus in 1986 and Neptune in 1989, gets a few hours of pictures. An orbiter, such as Cassini, which circled Saturn for 13 years, can map and watch change. A lander, such as the Huygens probe on Titan or Venera 13 on Venus, can touch the ground. Venera 13 worked for 127 minutes in heat of about 460 degrees Celsius. A sample return gives rocks to study in a laboratory. The Apollo missions brought back about 382 kilograms of Moon rock. Spacecraft have also returned grains of the asteroids Ryugu in 2020 and Bennu in 2023. An asteroid is a rocky lump left over from the early solar system, mostly found between Mars and Jupiter.
-- e.g. Mangalyaan, India's Mars Orbiter Mission, entered orbit round Mars on 24 September 2014, on its first try.
-- e.g. Chandrayaan-3's lander Vikram touched down near the Moon's south pole on 23 August 2023, and its rover Pragyan drove about 100 metres.
-- e.g. Only one spacecraft, Voyager 2, has ever passed Uranus or Neptune. Most of what we know of them comes from a few hours in 1986 and 1989.
-### Listening: waves from quakes show what is inside the Earth, the Moon and Mars · *defined*
-**Definition:** Seismology is the study of waves from quakes. The waves change speed and bend as they cross different layers, so they show what is inside a world.
-
-When a quake shakes the ground, waves run through the whole planet. One kind, the S wave, shakes the ground side to side and cannot cross liquid. In 1906 Richard Oldham noticed that S waves seemed to vanish on the far side of the Earth, so part of the middle must be liquid. In 1936 Inge Lehmann, a Danish scientist, studied faint waves that did not fit and saw that a solid ball sits inside the liquid core. This is the inner core. The same method works on other worlds. Apollo astronauts left seismometers on the Moon. These are instruments that feel the shaking of the ground. The Moon rang like a bell for an hour after a hit. In 2021, NASA's InSight lander on Mars showed that the core of Mars is liquid, about 1,800 kilometres from its centre to its edge.
-- e.g. An ultrasound scan of a baby uses sound waves in the same way, to look inside without opening.
-- e.g. Chandrayaan-3's lander carried a seismometer, ILSA, which in August 2023 recorded a small shake that ISRO said looked like a natural one.
-- e.g. Before seismometers, nobody could be sure that the Earth had a metal core.
+The deepest hole ever drilled goes down about 12 kilometres. The centre of the Earth is about 6,400 kilometres down. So how do we know what is there? By listening. When an earthquake shakes the ground, waves spread through the whole Earth. Instruments called seismometers, all over the world, record the waves as they arrive. One kind of wave shakes the rock from side to side. This kind cannot travel through a liquid. In 1906 Richard Oldham found that such waves do not arrive on the far side of the Earth. So part of the inside must be liquid. In 1936 Inge Lehmann in Denmark studied faint waves that should not have been there at all. She showed that inside the liquid there is a solid ball. This ball is the inner core.
+- e.g. Inge Lehmann kept her records on cards in empty oatmeal boxes and did her sums by hand.
+- e.g. An ultrasound scan uses sound waves in the same way, to look inside a body without opening it.
+- e.g. Rock at the surface is about 2.7 times as dense as water, but the whole Earth averages 5.5. Weighing had already hinted that something heavy lies deep inside.
 - **Richard Oldham, in 1906:** He saw that some waves arrive late or not at all on the far side, and said the Earth has a distinct core.
 - **Inge Lehmann, in 1936:** She used faint waves that others had written off as errors, and found that the core has a solid centre. Her idea was later confirmed.
-### Free samples fall from the sky: pieces of the Moon and Mars lie on the Earth · *defined*
-**Definition:** A meteorite is a rock from space that has fallen to the ground. Some come from the Moon and from Mars, thrown out when an asteroid hit them hard.
+### The same listening works on the Moon and on Mars · *defined*
+**Definition:** A seismometer placed on another world records its quakes and the thuds of meteorites striking it. The waves show what that world is like inside.
 
-When an asteroid hits Mars hard, a few rocks are blasted out fast enough to leave Mars altogether. A few of these later fall to the Earth. Hundreds of meteorites are known to come from Mars, and hundreds from the Moon. We know this because tiny bubbles of gas trapped in some of them match the air of Mars that the Viking landers measured in the 1970s. A meteorite called Shergotty fell in 1865 near Sherghati in Bihar. It gave its name to a whole family of Mars rocks, the shergottites. Meteorites tell us what a world's rocks are made of and how old they are, long before a lander brings any home.
+If quake waves can show the inside of the Earth, they can do it elsewhere. The Apollo astronauts left seismometers on the Moon between 1969 and 1972. The instruments recorded moonquakes for years. They also recorded the thud each time a rock from space struck the Moon. After a hard hit the Moon went on shaking for about an hour, far longer than the Earth would. This showed that the Moon's outer rock is very dry and full of cracks. In 2018 NASA's InSight lander placed a seismometer on Mars. It recorded more than 1,300 marsquakes. In 2021 its team reported that Mars has a liquid core of metal, about 1,800 kilometres from centre to edge.
+- e.g. Chandrayaan-3's lander carried a seismometer called ILSA. In August 2023 it recorded the rover moving nearby, and one small shake that looked natural.
+- e.g. The Apollo records were studied again in 2011 with newer methods. They showed that the Moon has a small core, partly liquid.
+### Pieces of the Moon and Mars fall to the Earth as meteorites · *defined*
+**Definition:** A meteorite is a rock that has fallen to the ground from space. A few meteorites were thrown off the Moon or Mars when an asteroid struck there.
+
+Rocks fall from space every year, and the ones that reach the ground are called meteorites. Most meteorites are pieces of asteroids. A few come from farther worlds. When a large asteroid strikes Mars, some rocks are thrown out so fast that they leave Mars for good. They orbit the Sun for a very long time. A few of them at last fall on the Earth. How can anyone tell that a rock is from Mars? Some of these rocks hold tiny bubbles of trapped gas. The gas matches the air of Mars, which the Viking landers measured there in 1976. Hundreds of meteorites from Mars are now known, and hundreds from the Moon. One fell in 1865 near Sherghati in Bihar. A whole family of Mars rocks, the shergottites, is named after it.
 - e.g. Mars meteorites have been found in Antarctica and in hot deserts of Africa and Oman, and they have fallen in India.
 - e.g. A Mars meteorite called ALH 84001 was found in Antarctica in 1984. In 1996 a team said it held shapes like tiny fossils.
 - e.g. Moon meteorites let scientists study the rocks of the Moon's far side without a spacecraft.
 - **David McKay and colleagues, in 1996:** They said that tiny shapes and minerals in ALH 84001 could be traces of ancient life on Mars.
 - **Most researchers since:** They found that non-living processes can make the same shapes and minerals. Most now doubt that the rock holds fossils, though the question of life on early Mars stays open.
-### A whisper across space: how a 23-watt radio on Voyager is heard 26 billion kilometres away · *defined*
-**Definition:** The Deep Space Network is a set of huge radio dishes round the world that talk to spacecraft far from the Earth. India has its own deep space dishes near Bengaluru.
+### A spacecraft talks to the Earth by radio, and huge dishes catch its faint signal · *defined*
+**Definition:** A deep space network is a set of very large radio dishes that send commands to far spacecraft and receive their signals. India's is at Byalalu near Bengaluru.
 
-Voyager 1 is about 26 billion kilometres from the Earth. That is one light-day, the distance light covers in a day, reached in November 2026 CE, and no other made thing is so far. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly. A bit is the smallest piece of a computer message, a 0 or a 1. Extra bits are added to check the message. Then the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan.
-- e.g. Voyager's message takes about 24 hours to arrive, so a question and its answer take about two days.
-- e.g. A message from Mars takes between about 3 and 22 minutes, depending on where the two planets are. So rovers drive themselves between messages.
-- e.g. Voyager's computer has less memory than one photo from a phone.
-### Far from the Sun, spacecraft need another source of power · *defined*
+A spacecraft's pictures and measurements are useless unless they reach the Earth. They travel by radio. The trouble is distance. A radio signal spreads out as it travels, like the beam of a torch. The farther it goes, the weaker it is when it arrives. Voyager 1 is the most distant thing people have made. It is about 2,600 crore kilometres away. Its radio is about as strong as the bulb inside a fridge. When the signal reaches the Earth, it is far weaker than a whisper. Two things make it readable. The dishes that catch it are as wide as 70 metres. And the spacecraft sends its message slowly, with extra check marks added, so that mistakes can be found and put right.
+- e.g. Voyager 1's signal takes about 24 hours to arrive. A question and its answer take about two days.
+- e.g. A message from Mars takes between about 3 and 22 minutes, depending on where the two planets are. So rovers must drive themselves between messages.
+- e.g. India's dishes at Byalalu, 32 metres and 18 metres wide, have served Chandrayaan, Mangalyaan and Aditya-L1.
+### Far from the Sun, sunlight is too weak for solar panels, so spacecraft carry another source of power · *defined*
 **Definition:** A radioisotope thermoelectric generator, or RTG, turns the heat of slowly decaying plutonium into electricity. It works where sunlight is too weak for solar panels.
 
-Far from the Sun, sunlight is weak. At twice the distance it is four times weaker. At Jupiter, 5.2 times farther from the Sun than the Earth, it is about 27 times weaker. The Juno spacecraft at Jupiter carries huge solar panels. Farther out, panels are not enough. Voyager 1 and 2, launched in 1977, run on RTGs. Plutonium is a heavy metal that slowly gives out heat as its atoms break down on their own. An RTG turns that heat into electricity. Their power falls by about 4 watts each year, so engineers have switched off instruments one by one to keep the rest alive. The two Voyagers still speak nearly fifty years after launch.
-- e.g. The Perseverance rover on Mars also uses an RTG, because dust storms and winter would starve solar panels.
-- e.g. India's Chandrayaan-3 rover Pragyan ran on solar panels and slept through the Moon's long, cold night, which lasts about 14 Earth days.
-- e.g. The same fall in sunlight with distance makes the outer planets cold.
+Most satellites make electricity from sunlight with solar panels. Far from the Sun this stops working, because sunlight thins out with distance. At twice the distance, the same panel catches only a quarter of the light. At Jupiter, about five times as far from the Sun as the Earth, sunlight is about 27 times weaker. Beyond that, panels are not enough. The two Voyagers, launched in 1977, carry a different source. It uses plutonium, a metal whose atoms slowly break down and give out heat as they do. A device with no moving parts turns that heat into electricity. Its power falls a little every year. So engineers have switched off the Voyagers' instruments one by one, to keep the rest working.
+- e.g. The device is called a radioisotope thermoelectric generator, or RTG.
+- e.g. The Perseverance rover on Mars uses one too, because dust storms and winter would starve solar panels.
+- e.g. Chandrayaan-3's rover Pragyan ran on solar panels. It was built to work for one Moon day, which lasts about 14 Earth days.
 - **Space agencies that build RTGs:** The plutonium is sealed in strong cases designed to survive a rocket explosion. Without RTGs, the Voyagers and several missions to the outer planets would not have been possible.
 - **Campaigners such as the Global Network Against Weapons and Nuclear Power in Space:** They worry about accidents at launch or on return to the Earth, and about spreading radioactive material. They ask for more use of solar power where possible.
-### Practise on the Earth first: a test Moon in Karnataka made from rock of Tamil Nadu · *defined*
-**Definition:** A test site is a place on the Earth made to look like another world, so that machines and people can practise before the real trip.
+### Machines are practised on the Earth first, and India's test Moon was made from Tamil Nadu rock · *defined*
+**Definition:** A test site is a place on the Earth made to resemble another world. Machines and people practise there before the real trip.
 
-A rover that fails on the Moon cannot be mended. So engineers test it on the Earth first. For Chandrayaan-2 and Chandrayaan-3, ISRO built a test Moon at Challakere in the Chitradurga district of Karnataka, with craters dug into the ground. Real Moon soil is very rare. Scientists found that anorthosite, a rock from near Salem and Namakkal in Tamil Nadu, is much like the rock of the Moon's highlands. It was crushed to make the test soil. Rovers have to drive on it, under lights, over slopes. In many countries, astronauts also practise in deserts, and under water.
+A rover that gets stuck on the Moon cannot be repaired. So every machine is tried out first on the Earth, in a place made as much like the other world as possible. For Chandrayaan-2 and Chandrayaan-3, ISRO built a test ground at Challakere in Chitradurga district, Karnataka. Engineers dug craters there like those of the Moon. They also needed soil like Moon soil, and real Moon soil is far too rare to use. Geologists found that a pale rock called anorthosite, from near Salem and Namakkal in Tamil Nadu, is very like the rock of the Moon's highlands. Tonnes of it were crushed to the right fineness and spread on the test ground. The lander's sensors and the rover's wheels were tried on it again and again.
 - e.g. Astronauts practise spacewalks in a huge pool, where the water holds them up so that they feel almost no weight.
 - e.g. Teams test Mars equipment in dry places such as the Atacama desert in Chile.
 - e.g. In 2024 a small test habitat for the Moon was tried in the cold dry land of Ladakh.
-### Different messages are joined, and a mismatch is a clue · *defined*
+### Should people go, or robots? Space scientists disagree · *debated*
+**Definition:** A crewed mission carries people. A robotic mission carries only machines, which are steered from the Earth or steer themselves.
+
+Every place beyond the Moon has been explored only by machines. Twelve people have walked on the Moon, all between 1969 and 1972. Should people go again, and on to Mars? A person can notice something odd, walk over and pick it up within a minute. A rover on Mars may need days for the same job, because each command takes many minutes to arrive. But people need air, water, food and a safe way home. That makes a crewed mission cost many times more. And lives are at risk. In 2003 the space shuttle Columbia broke apart on its way home. All seven astronauts died, among them Kalpana Chawla, who was born in Karnal in Haryana. India is now preparing to launch its own astronauts, in a programme called Gaganyaan.
+- e.g. In 1972 Harrison Schmitt, the only geologist to walk on the Moon, spotted a patch of orange soil that the plans had not expected. It turned out to be glass beads from an ancient volcanic eruption.
+- e.g. Valentina Tereshkova of the Soviet Union was the first woman in space, in 1963.
+- e.g. Sunita Williams, an American astronaut whose father came from Gujarat, has spent more than 600 days in space.
+- **Supporters of crewed missions, including many astronauts and field geologists:** A trained person sees, decides and acts far faster than any machine steered from the Earth. People who led rover teams have said that a person could do in minutes what their rover did in a day. People also bring home the experience, which machines cannot.
+- **Astronomers such as Martin Rees and Donald Goldsmith, in a book of 2022:** Robots grow more capable every year and cost far less. No one dies when a robot fails. For the price of one crewed mission, many robotic missions could visit many worlds. They say public money should go to robots.
+- **Those who worry about other worlds themselves:** People carry crores of microbes with them wherever they go. If Mars has living beings of its own, a human visit could harm them. It could also become impossible to tell which living beings came from where.
+### No single message tells everything, so scientists join different messages and look hard at any mismatch · *defined*
 **Definition:** A place can be known only through messages from it: light, sound, weight and radio. Each message is partial. A picture we trust is built when independent messages agree.
 
-No one message tells all. A sound from a jar tells that something rattles. A weight tells how heavy it is. Space scientists work the same way. Titan's tides are one case. In 2012 the Cassini spacecraft's pull measurements showed that Titan flexes by about 10 metres on each lap round Saturn. A solid ball would not flex so much. So there must be liquid under its crust. Two independent clues agreed. When clues disagree, that is also useful, since it points to an error or to something not yet understood. In 1999 the Mars Climate Orbiter was lost because one team used pounds-force and another newtons, two different units for measuring a push.
-- e.g. The Earth's mass from Henry Cavendish's lead balls, from the Moon's lap and from satellites all agree, to within a small fraction of a percent. Cavendish weighed the Earth in 1798 with a twisting rod.
-- e.g. If a spacecraft's radio signal and its camera show different heights for a mountain, scientists check each before trusting either.
-- e.g. In the Sealed Jar Survey, shaking, weighing and rolling each gave one clue, and only together did they give a good guess.
+Nobody has stood on Titan, at the centre of the Earth or on Venus. Each is known only by the messages that come from it. Light tells what the surface is made of. Radar tells its shape. The lap of a moon or a spacecraft tells its mass. Quake waves tell what is inside. Each message is partial. A result is trusted when different kinds of message agree. Titan is an example. Pictures hinted at an ocean under its ice. Then in 2012 measurements of its pull showed that Titan flexes by about 10 metres on each lap round Saturn. A ball solid all through could not flex that much. The two kinds of evidence agreed. When messages disagree, that is useful too. It points to a mistake, or to a discovery.
+- e.g. The Earth's mass from Henry Cavendish's experiment with lead balls in 1798, from the Moon's lap and from satellites all agree closely.
+- e.g. In 1999 the Mars Climate Orbiter was lost because one team worked in one unit of force and another team in a different unit. Nobody compared the two sets of numbers in time.
+- e.g. In the Sealed Jar Survey, only the clues together gave a good guess.
 - **William Whewell, an English philosopher, in 1840:** He called this agreement of independent clues consilience. A theory that explains several different kinds of fact is stronger than one that explains only one.
 - **Jain thinkers, in the teaching of anekantavada, many-sidedness:** Reality has many sides, and each report is true from one point of view. Jain teachers used the story of blind men and an elephant, in which each touches one part. A full picture needs all the reports.
 
@@ -216,7 +290,7 @@ No one message tells all. A sound from a jar tells that something rattles. A wei
 - The Moon's pull is slowing the Earth's spin, so each day gets longer by about 2 thousandths of a second every hundred years. *How we know:* Ancient Babylonian and Chinese records of eclipses give the places where an eclipse was seen. They do not match a steady spin, but they match one that has been slowing. Fossil corals that record days in a year agree.
 
 ## How we found out
-**Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann, 1774 CE to 1936 CE.** For a long time people thought the Earth was solid rock all through. In 1774 Nevil Maskelyne in Scotland measured how much a mountain pulled a hanging weight sideways, and from this estimated the Earth's weight. In 1798 Henry Cavendish used an apparatus that John Michell had designed. He measured the tiny pull between lead balls and gave the Earth's density as about 5.4 times that of water. But rock at the surface is only about 2.7 times as dense as water. So the inside must hold something much heavier, probably metal. In 1906 Richard Oldham saw that waves from quakes behave as if the middle is liquid. In 1914 Beno Gutenberg found how deep that core begins, about 2,900 kilometres down. In 1936 Inge Lehmann found faint waves that showed a solid ball inside the liquid. A weighing and a listening agreed on a hidden core, though no one has ever been there.  
+**Nevil Maskelyne, Henry Cavendish, John Michell, Richard Oldham, Beno Gutenberg, Inge Lehmann, 1774 CE to 1936 CE.** For a long time people took the Earth to be solid rock all the way through. It was a fair belief, because rock is all anyone finds on digging down. The first doubt came from weighing. In 1774 Nevil Maskelyne measured how far a mountain in Scotland pulled a hanging weight sideways. From that he estimated the mass of the whole Earth. In 1798 Henry Cavendish used a delicate apparatus designed by John Michell to measure the tiny pull between lead balls. His result made the Earth about 5.4 times as dense as water. Surface rock is only about 2.7 times as dense as water. So something much heavier had to lie deep inside. Then came listening. In 1906 Richard Oldham showed from quake waves that the middle behaves as a liquid. In 1914 Beno Gutenberg found that this core begins about 2,900 kilometres down. In 1936 Inge Lehmann found a solid ball inside the liquid. Weighing and listening agreed on a hidden core that nobody has ever seen.  
 *What people believed before:* That the Earth is solid rock all the way through. It was believable because rock is all anyone could see, and nobody could dig more than a few kilometres.
 
 ## Challenging perspectives
@@ -238,7 +312,7 @@ We have learned how satellites fall and fly, and how we know places we cannot vi
 *Evidence:* In the Sealed Jar Survey, the child never touched the contents, and still made a good guess from the messages that came out. An astronaut on the Moon also knows the Moon only by light, sound and touch.
 
 - *who am i:* You are a receiver. Your eyes catch light, your ears catch waves in the air and your skin feels touch. Everything you know has come to you as messages, and you join them into one picture, as a space agency does.
-- *what is life:* Every living being reads messages from the world. A plant bends to light. A bee sees patterns in ultraviolet. A dung beetle uses the Milky Way as a compass. A fisherwoman feels a swell. Each reads a different set of messages, so each builds a different picture of the same sea.
+- *what is life:* Every living being reads messages from the world. A plant bends towards light. A bee sees patterns in ultraviolet on a flower. A dung beetle steers by the band of the Milky Way. A fisherwoman reads a swell. Each being reads a different set of messages, so each builds their own picture of the same world.
 - *what is this world:* The world is joined by messages that travel at different speeds, such as a storm's swell, a radio signal and light. A place is never known all at once. It is known by the messages that reach us from it, and by comparing them.
 
 Nobody has touched Mars with their own hand, yet we know its core, its air and its rocks. We know it by joining light, sound, weight and radio. A fisherwoman knows a storm by its swell, and a satellite knows it by light. Each message is partial, and what we call knowing is putting them together. Consciousness is the ground from which all knowing arises, and the sender, the message and the receiver are that one ground. Many scientists do not accept this last step, and their view is given below.
@@ -264,6 +338,7 @@ Nobody has touched Mars with their own hand, yet we know its core, its air and i
 - *deep:* Voyager's radio is as faint as a whisper and still gets through. What does it take for a faint message to be heard across a huge distance, and what do we lose when a message is thin? (hint: Think of a friend calling you across a noisy fair, and what you do to be sure you caught the words.)
 - *big:* GPS needs Einstein's theory to correct its clocks, so a theory about the universe works inside a farmer's phone. What does this say about ideas that seem far from daily life? (hint: Think about who first used the idea, and who uses it now without knowing it.)
 - *deep:* Even an astronaut standing on the Moon knows it only through light, sound and touch. Is being in a place really different from receiving messages from it, or is it also messages? (hint: Think about a dream, a photograph and a place you are standing in, and what each one gives your senses.)
+- *big:* A robot can explore Mars for a small part of what it costs to send a person, and nobody's life is at risk. Is anything lost if no person ever goes? (hint: Think about what a photograph of the sea gives you and what standing in the waves gives you. Then ask who pays, and who takes the risk.)
 
 ## Story: What the Sea Said First
 *Made up. Kuppamma, Menaka and Ayesha madam are invented, and so is the storm. Pulicat Lake and the island of Sriharikota across it are real, and so is the way long swell from a distant cyclone arrives before the storm and can give days of warning.*
@@ -544,23 +619,24 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 8. (sort) Sort each clue by the kind of message it is.  
    **Answer:** Waves from a quake → Sound or shaking; A radar echo → Light or radio; A moon's lap round a planet → Weight or pull; A picture from a camera → Light or radio; The changing gap between two chasing satellites → Weight or pull. *Why:* A quake gives waves that shake the ground. Radar and cameras use radio and light. A moon's lap and the gap between chasing satellites show the pull of a mass.
 9. (mcq) A laser pulse flies to the Moon, 384,400 kilometres away, and back. Light goes 300,000 kilometres a second. How long?  
-   Options: About 1.3 seconds / About 2.6 seconds / About 26 seconds / About 2.6 minutes  
+   Options: About 1.3 seconds / About 2.6 minutes / About 26 seconds / About 2.6 seconds  
    **Answer:** About 2.6 seconds. *Why:* One way takes about 1.3 seconds. There and back takes twice as long, about 2.6 seconds.
-10. (write) Why can an astronaut who stands on the Moon still be said to know it through messages?  
-   **Answer:** Answers vary. The astronaut sees light, hears sound through the suit's radio and feels touch. Each is a message to the senses, as the data from a rover is to a scientist.. *Why:* Every experience comes to us through the senses. Being there is also receiving messages.
+10. (write) Explain in two sentences why astronauts float on the space station although gravity is still there.  
+   **Answer:** Answers vary. The astronauts, the station and everything in it are all falling round the Earth together, so nothing presses on anything else. Gravity at that height is still about nine tenths as strong as on the ground.. *Why:* Floating is falling together. Gravity has not gone, and it is what keeps the station in orbit.
 11. (draw) Draw a satellite on the high ring above the equator, a roof dish pointing at it and the Earth turning below.  
    **Answer:** The Earth with a ring above the equator. A satellite on the ring and a dotted line to a roof dish. An arrow shows the Earth turning at the same rate as the lap.. *Why:* The satellite goes round once a day, as the Earth turns once a day, so it stays over one place.
 12. (label) Draw a jar being rolled, shaken and weighed. Label the three clues each test gives.  
    **Answer:** Three small pictures of a jar. Rolling shows how things slide or splash. Shaking gives a sound. Weighing gives a number.. *Why:* Each test gives a different clue. Only together do they make a good guess.
 13. (perspective) Should the number of satellites be limited?  
    **Answer:** Answers vary. A good answer names a gain and a cost for each side and suggests a fair rule, such as darker satellites and shared limits.. *Why:* There is a real trade-off, and countries and companies are still deciding.
-14. (truefalse) A satellite that never moves would stay over one spot in the sky.  
-   **Answer:** False. *Why:* False. A satellite that did not move would fall. It stays over one spot by going round once a day, as the Earth turns.
+14. (mcq) Why does a satellite close to the Earth not fall to the ground?  
+   Options: The air holds it up / It moves sideways so fast that it keeps missing the Earth / The Moon pulls it up / It is too light for gravity to pull  
+   **Answer:** It moves sideways so fast that it keeps missing the Earth. *Why:* Gravity pulls the satellite down all the time. Its sideways speed, about 28,000 kilometres each hour, carries it past the curve of the Earth, so it falls round the Earth and never lands.
 15. (odd) Which is the odd one out? Flyby, orbiter, lander, laser.  
    **Answer:** Laser. *Why:* A flyby, an orbiter and a lander are kinds of visit. A laser is a beam of light.
 ### Weighing planets, fixing places and messages across space (stretch) (stretch, 15 questions)
 1. (mcq) At the same distance, X's moon laps in half the time of Y's moon. How many times heavier is X?  
-   Options: 2 times / 4 times / Half as heavy / 8 times  
+   Options: 4 times / 2 times / Half as heavy / 8 times  
    **Answer:** 4 times. *Why:* The planet's mass goes as 1 divided by the lap time squared. Half the time gives 2 times 2, which is 4 times the mass.
 2. (count) A satellite's signal takes 0.08 seconds to arrive. Light goes 300,000 kilometres a second. How far is it?  
    **Answer:** 24000. *Why:* 0.08 times 300,000 is 24,000 kilometres.
@@ -569,7 +645,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 4. (truefalse) Two circles on a map fix a spot exactly, and a third circle is not needed.  
    **Answer:** False. *Why:* False. Two circles cross in two places. A third circle picks which one is true.
 5. (mcq) Why must the clocks on navigation satellites be so exact?  
-   Options: A billionth of a second is an error of about 30 centimetres / Clocks are the satellites' only job / Light travels at different speeds / Phones have no clock  
+   Options: Phones have no clock / Clocks are the satellites' only job / Light travels at different speeds / A billionth of a second is an error of about 30 centimetres  
    **Answer:** A billionth of a second is an error of about 30 centimetres. *Why:* Light goes about 30 centimetres in a billionth of a second. So a small clock error becomes a position error.
 6. (match) Match each tool to what it measures.  
    **Answer:** A seismometer → Shaking of the ground from quakes; Radar → Echoes of radio waves from a surface; A moon's lap → The planet's mass; Laser ranging → The distance to a mirror. *Why:* Each tool gives a different message about a place we cannot stand on.
@@ -578,7 +654,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 8. (order) Put these in order from nearest to farthest from the Earth's centre.  
    **Answer:** ['The space station', 'Navigation satellites', 'The high ring', 'The Moon']. *Why:* The station is 400 kilometres up and the Moon is 384,400 kilometres away. Navigation satellites and the high ring lie in between.
 9. (mcq) Solar panels work worse far from the Sun. Why does Jupiter get only about one twenty-seventh of the Earth's sunlight?  
-   Options: The Sun gets dimmer there / Jupiter's clouds block it / Space is cold / Sunlight spreads out as the square of the distance  
+   Options: The Sun gets dimmer there / Sunlight spreads out as the square of the distance / Space is cold / Jupiter's clouds block it  
    **Answer:** Sunlight spreads out as the square of the distance. *Why:* Jupiter is about 5 times as far from the Sun as the Earth. 5 times 5 is about 25, near the one twenty-seventh. So a spacecraft far out needs another power source.
 10. (count) A radio message takes 8 minutes each way to Mars. How many minutes until you hear that a rover obeyed?  
    **Answer:** 16. *Why:* Each way takes 8 minutes, so a question and a reply take 8 plus 8, which is 16 minutes.
@@ -611,7 +687,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 7. (match) Match each puzzle to the clue that answers it.  
    **Answer:** How heavy is Jupiter? → The lap of its moon Io; Is part of the Earth's middle liquid? → Quake waves that stop at the far side; Is groundwater falling? → The change in the gap between two satellites. *Why:* Each clue is a message that comes back from a place we cannot reach easily.
 8. (mcq) The Mars Climate Orbiter was lost because one team used pounds-force and another newtons. What does it teach?  
-   Options: Independent teams must check that their units agree / Computers should never be used / Mars has no gravity / Orbits cannot be planned  
+   Options: Mars has no gravity / Computers should never be used / Independent teams must check that their units agree / Orbits cannot be planned  
    **Answer:** Independent teams must check that their units agree. *Why:* Two sets of numbers did not mean the same thing. A mismatch between messages is a clue to look for an error.
 9. (sort) Sort each claim by whether most scientists agree.  
    **Answer:** Tides heat Io from inside → Agreed; A satellite sees a cyclone from above → Agreed; The ALH 84001 shapes are fossils → Debated; Life could travel between planets in rocks → Debated. *Why:* Tides on Io and satellite views are measured. The fossil claim is mostly doubted, and the travel of life between planets is still open.
@@ -619,12 +695,13 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
    **Answer:** Answers vary. A good answer asks how likely an accident is, how big the harm could be, and which missions truly cannot use solar power.. *Why:* Both sides care about safety. They weigh a rare risk against a missed discovery.
 11. (write) Why might a fisherwoman's swell and a satellite picture seem to disagree, and what would you do?  
    **Answer:** Answers vary. They show different parts of one storm. If they differ, check each one again, ask what each can and cannot see, and look for a third clue.. *Why:* A mismatch is a clue. Neither is perfect, so the two together are stronger.
-12. (draw) Draw the Moon's orbit round a point inside the Earth, and show that both circle the same point.  
-   **Answer:** The Earth and Moon as two balls circling a point that lies inside the larger ball but not at its centre.. *Why:* The Moon is heavy enough that the pair circles a point about 4,700 kilometres from the Earth's centre, which is still inside the Earth.
+12. (draw) Draw a flyby, an orbiter, a lander and a sample return. Write what each can tell.  
+   **Answer:** Four small pictures. A flyby passes once and takes a few hours of pictures. An orbiter circles and maps the whole world. A lander touches down, digs and listens. A sample return brings a piece home for laboratories.. *Why:* Each kind of visit tells more and costs more than the one before.
 13. (count) A probe is 12 radio minutes away. How many minutes pass between sending a command and seeing its result?  
    **Answer:** 24. *Why:* 12 minutes to get there and 12 minutes for the reply is 24 minutes.
-14. (truefalse) The Sun goes round the middle of the Milky Way, so the Sun is also a satellite.  
-   **Answer:** True. *Why:* True. A satellite is any body that goes round a bigger one because of its pull. The Sun goes round the middle of the galaxy in about 230 million years.
+14. (mcq) Which of these is NOT an artificial satellite?  
+   Options: The Moon / Aryabhata / Sputnik 1 / Rohini  
+   **Answer:** The Moon. *Why:* Sputnik 1, Aryabhata and Rohini were built by people and launched on rockets. The Moon is a natural satellite, which nature made.
 15. (odd) Which is the odd one out? Cassini, Huygens, Voyager 2, Pragyan.  
    **Answer:** Pragyan. *Why:* Cassini, Huygens and Voyager 2 visited planets or moons beyond the Moon. Pragyan is a small rover that drove on the Moon.
 
@@ -640,42 +717,36 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 2. (mcq) How is the Moon's path like the space station's?  
    Options: Each keeps missing the Earth as it falls towards it / Both are held up by rockets / Both are pushed forward by the Sun / Both float because there is no gravity  
    **Answer:** Each keeps missing the Earth as it falls towards it. *Why:* Both are falling towards the Earth, but their sideways speed carries them past it again and again. Gravity is strong at the station's height, so it is not zero.
-3. (mcq) A TV dish on a roof in Madurai never moves. What must the satellite be doing?  
-   Options: Standing still in space / Going round every 90 minutes / Going round the Sun / Going round once a day above the equator  
+3. (mcq) Astronauts float on the space station. What is the real reason?  
+   Options: There is no gravity at that height / The Moon pulls them harder there / The air inside pushes them upwards / They and the station fall together round the Earth  
+   **Answer:** They and the station fall together round the Earth. *Why:* Gravity at 400 kilometres is still about nine tenths of that on the ground. The astronauts, the station and everything in it fall together, so nothing presses on anything else.
+4. (mcq) A TV dish on a roof in Madurai never moves. What must the satellite be doing?  
+   Options: Standing still in space / Going round once a day above the equator / Going round the Sun / Going round every 90 minutes  
    **Answer:** Going round once a day above the equator. *Why:* At about 35,786 kilometres above the equator, a lap takes one day, so the satellite stays over one spot as the Earth turns. A satellite that did not move would simply fall.
-4. (mcq) A satellite must photograph each place in the same morning light every time. Which orbit?  
-   Options: A high ring above the equator / A polar orbit tilted to cross each place at the same time of day / A low orbit over the equator only / A path round the Moon  
+5. (mcq) A satellite must photograph each place in the same morning light every time. Which orbit?  
+   Options: A high ring above the equator / A low orbit over the equator only / A polar orbit tilted to cross each place at the same time of day / A path round the Moon  
    **Answer:** A polar orbit tilted to cross each place at the same time of day. *Why:* A Sun-synchronous orbit is a polar orbit tilted so that the satellite crosses each place at the same local time. A high ring above the equator never passes over the poles.
-5. (mcq) Why can a weather satellite warn a coast village days before a cyclone arrives?  
-   Options: It makes the cyclone weaker / It can hear the wind from space / It steers where the storm goes / It sees the whole spiral of cloud over the sea at once  
+6. (mcq) Why can a weather satellite warn a coast village days before a cyclone arrives?  
+   Options: It sees the whole spiral of cloud over the sea at once / It can hear the wind from space / It steers where the storm goes / It makes the cyclone weaker  
    **Answer:** It sees the whole spiral of cloud over the sea at once. *Why:* From high up, a satellite sees the whole storm and its path far from land. It cannot change the storm. Fishing families add what they feel from the swell.
-6. (mcq) Same distance. Planet A's moon laps in 2 days, planet B's in 4. Which planet is heavier?  
-   Options: A, because its moon goes round faster / B, because its moon takes longer / They weigh the same / We cannot tell  
+7. (mcq) Same distance. Planet A's moon laps in 2 days, planet B's in 4. Which planet is heavier?  
+   Options: We cannot tell / B, because its moon takes longer / They weigh the same / A, because its moon goes round faster  
    **Answer:** A, because its moon goes round faster. *Why:* A stronger pull needs a faster moon to stay at the same distance. So A is heavier. If you chose B, you matched a slow lap with a strong pull.
-7. (mcq) Why can we weigh Jupiter without going there?  
-   Options: We weigh its moons on a scale / We drop a stone on Jupiter / A moon's distance and lap time show how hard Jupiter pulls / Radio waves carry its weight home  
-   **Answer:** A moon's distance and lap time show how hard Jupiter pulls. *Why:* Newton's law links the distance and the lap time of a moon to the planet's mass. Nobody needs to stand on the planet.
 8. (mcq) A scientist wants to test an asteroid rock in a laboratory. Which kind of visit is needed?  
    Options: A flyby that takes pictures / A sample return / An orbiter that maps it / A rover that only drives  
    **Answer:** A sample return. *Why:* Only a sample return brings a piece home to the Earth. The others can study it from a distance or on the spot, but not in a laboratory.
-9. (mcq) Why does an orbiter tell us more than a flyby?  
-   Options: It is closer to the surface / It lands on the world / It costs less / It stays for years and can watch changes  
-   **Answer:** It stays for years and can watch changes. *Why:* A flyby sees a world for a few hours. An orbiter keeps going round, so it can map everything and see weather and seasons change.
-10. (mcq) Quake waves that cannot cross liquid stop arriving on the far side of a planet. What does that suggest?  
-   Options: Part of the middle is liquid / The planet is hollow / Quake waves only travel on the near side / The planet is too cold  
+9. (mcq) Quake waves that cannot cross liquid stop arriving on the far side of a planet. What does that suggest?  
+   Options: Quake waves only travel on the near side / The planet is hollow / Part of the middle is liquid / The planet is too cold  
    **Answer:** Part of the middle is liquid. *Why:* One kind of wave, the S wave, cannot travel through liquid. Scientists used this to show that the Earth has a liquid part in the middle.
-11. (mcq) A rock that fell from the sky is said to come from Mars. What would show this?  
-   Options: It is round and red / It fell on a hot day / Gas trapped inside it matches the air of Mars / It is heavier than other rocks  
+10. (mcq) A rock that fell from the sky is said to come from Mars. What would show this?  
+   Options: Gas trapped inside it matches the air of Mars / It fell on a hot day / It is round and red / It is heavier than other rocks  
    **Answer:** Gas trapped inside it matches the air of Mars. *Why:* Tiny bubbles of gas in some meteorites match the air that landers measured on Mars. Colour and weight do not show where a rock came from.
-12. (mcq) Why does a rover on Mars drive itself between messages?  
-   Options: Rovers cannot receive messages / A message takes minutes, so live steering is too slow / Radio waves are slow on Mars / The rover is too heavy to steer  
-   **Answer:** A message takes minutes, so live steering is too slow. *Why:* A radio message takes between about 3 and 22 minutes to reach Mars. By then the rover would have driven far, so it follows its own rules between messages.
-13. (mcq) Voyager's radio is very faint. What lets people hear it?  
-   Options: A louder radio on Voyager / Moving Voyager closer to the Earth / Turning off the Sun / Huge dishes, and slow signals with extra bits added  
-   **Answer:** Huge dishes, and slow signals with extra bits added. *Why:* Dishes as wide as 70 metres catch the faint signal. Sending each bit slowly and adding extra bits lets the message be pulled out of the noise.
-14. (mcq) Satellite streaks annoy astronomers, and a village school gains the internet. What does this show?  
-   Options: A good thing can have a cost, and people must weigh both / Satellites do nothing useful / Astronomers are wrong / The sky has room for any number  
+11. (mcq) Satellite streaks annoy astronomers, and a village school gains the internet. What does this show?  
+   Options: The sky has room for any number / Satellites do nothing useful / Astronomers are wrong / A good thing can have a cost, and people must weigh both  
    **Answer:** A good thing can have a cost, and people must weigh both. *Why:* Both are real. The school gains and the astronomers lose a clear sky. People disagree about how many satellites are too many.
+12. (mcq) Which is a fair point for sending robots, and not people, to a far world?  
+   Options: A robot notices a strange rock faster than any person / Robots need no air, water or safe way home, so they cost far less / A robot can never fail or be lost / Robots are the only ones that can reach the Moon  
+   **Answer:** Robots need no air, water or safe way home, so they cost far less. *Why:* People need air, water, food and a safe way home, so a crewed mission costs many times more, and no one dies if a robot fails. A person, though, can notice and act within a minute.
 
 ## Applications
 - Forecasters in India use INSAT pictures with buoys and radars. Then fishing villages are warned by phone, radio and siren before a cyclone comes.
@@ -700,6 +771,7 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 - **What are Uranus and Neptune made of inside?** Only one spacecraft has ever passed them, in 1986 and 1989. Their deep layers of water, ammonia and methane may be strange forms of matter that no laboratory has yet made.
 - **How many satellites can the sky hold safely?** The number depends on how often satellites collide, how bright they are and how quickly they fall back. Studies disagree, and countries do not yet share one set of rules.
 - **Why do the Moon's near side and far side look so different?** The far side has thicker crust and far fewer dark plains. Ideas include a huge early crash and the heat of the young Earth. No idea has been proved.
+- **How much water is there on the Moon, and in what form?** Light from orbit shows water spread thinly in the soil and hints at ice in dark craters near the poles. No lander has yet dug into that ice and measured it.
 
 ## Questions to ask kids
 - If you had only one of the four missions, which would you choose for a sealed jar, and why?
@@ -707,16 +779,17 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
 - What would a call with a friend on Mars be like if each reply took 8 minutes?
 - What place in your own home could you learn about only by listening to it?
 - Should the sky be shared equally among countries and companies? What rule would you suggest?
+- Would you send a person or a robot to Mars first? Give one reason for each side.
 
 ## Jokes
 - How do you weigh a planet without a scale? *Time its moon.*
 - What kind of music do geologists on Mars like? *Rock.*
-- Why is a satellite poor at keeping secrets? *It broadcasts everything.*
-- Why does a satellite dish make a good friend? *It is always catching the news.*
+- Why do mission planners love squared paper? *It keeps their plans on the grid.*
+- How does an astronaut organise a party in space? *She plan-ets.*
 - Why is a call to Mars like sending a letter? *You may wait up to 22 minutes for the reply.*
 - Why do astronauts on the space station never miss a sunrise? *They see 16 of them every day.*
-- What meal does the Moon like best? *Launch.*
-- Why does the high ring never need an alarm clock? *It goes round on the dot, once a day.*
+- Why does an astronaut never trip in orbit? *Everything around her is falling at the same pace.*
+- Why do mission engineers put all their questions in one message to Mars? *Because the answer takes longer than the joke.*
 
 ## Connected maths
 - A moon goes round planet X in 3 days. A second moon at the same distance goes round planet Z in 6 days. How many times heavier is X than Z? **4 times heavier.**. Mass goes as 1 divided by the lap time squared. A lap half as long means 2 times 2, which is 4, times the mass. (queues `math.multiplication.scaling.L4`)

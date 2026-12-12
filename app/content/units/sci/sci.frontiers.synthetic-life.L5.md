@@ -14,30 +14,30 @@
 5. You will be able to give many views on making life, and on who owns and who gains. You will be able to say who decides in India. You will be able to say why nobody should grow microbes at home.
 
 ## Terms
+- **Cell**: A tiny bag of water and chemicals with a skin around it, the smallest part of a living being that is alive by itself. *e.g.* A bacterium is one single cell.
 - **DNA**: The long molecule inside living things that carries their instructions, written in the four letters A, C, G and T. *e.g.* The DNA of a bacterium is one long loop.
 - **Gene**: A stretch of DNA that holds the instructions for one job in a living thing. *e.g.* One gene in a cow holds the instructions for the milk sugar enzyme.
 - **Genome**: The whole set of DNA instructions in a living thing. *e.g.* The genome of the bacterium printed in 2010 is about 1,080,000 letters long.
-- **Enzyme**: A protein that speeds up one chemical change in a living thing. *e.g.* An enzyme in yeast turns one sugar into another.
+- **Chromosome**: One long piece of DNA, with many genes along it. *e.g.* Bakers' yeast has sixteen chromosomes, and a bacterium usually has one loop.
 - **Protein**: A molecule that living things build from their DNA instructions, and that does most of the work in a cell. *e.g.* Insulin is a protein that signals the cells of the body to take in sugar.
+- **Molecule**: A group of atoms joined together, the smallest piece of a substance that still behaves like that substance. *e.g.* A water molecule is two hydrogen atoms joined to one oxygen atom.
+- **Synthetic**: Made by joining simpler chemicals, instead of being taken from a living being. *e.g.* Synthetic cloth is made from chemicals, and cotton cloth is taken from a plant.
 - **Synthetic biology**: Designing and building new living things, or rebuilding old ones, as an engineer designs a machine. *e.g.* Printing a genome from chemicals is synthetic biology.
-- **Synthesise**: To make a substance by joining simpler chemicals, instead of taking it from a living thing. *e.g.* A machine can synthesise a short piece of DNA from bottled chemicals.
+- **Living factory**: A tank of bacteria or yeast carrying an added gene, so that they make something useful. *e.g.* Yeast in a tank make human insulin.
+- **Fermenter**: A large tank in which yeast or bacteria are grown to make something useful. *e.g.* A fermenter can hold thousands of litres of yeast and sugar.
 - **Cassette**: One short printed piece of DNA, made so that each end matches the end of the next piece. *e.g.* The 2010 team ordered 1,078 cassettes of 1,080 letters each.
 - **Overlap**: The part of two pieces that is the same, so that they can be lined up and joined in the right order. *e.g.* Each cassette shared 80 letters with the next one.
 - **Minimal cell**: A cell with as few genes as the builders could leave and still have the cell live and divide. *e.g.* The stripped-down cell made in 2016 has 473 genes.
-- **Transplant**: Moving a part from one living being into another. *e.g.* The printed genome was transplanted into a cell whose own DNA had been taken out.
-- **Fermenter**: A large tank in which yeast or bacteria are grown to make something useful. *e.g.* A fermenter can hold thousands of litres of yeast and sugar.
-- **Amino acid**: One of the small building blocks that living things join in long chains to make proteins. *e.g.* Living things on Earth use about twenty kinds of amino acid.
-- **Biocontainment**: Any method that stops a built living thing from surviving outside the laboratory. *e.g.* One biocontainment method makes bacteria need a chemical that only a laboratory supplies.
-- **Watermark**: A message written into a built genome on purpose, so that the builders can show the DNA is theirs. *e.g.* The 2010 genome carried four watermarks with names, a web address and quotations.
-- **Molecule**: A group of atoms joined together. Molecules are the smallest pieces of a substance that still behave like that substance. *e.g.* A water molecule is two hydrogen atoms joined to one oxygen atom.
-- **Organism**: Any single living thing, from a bacterium to a tree to a person. *e.g.* A bacterium is one organism, and so is a whale.
-- **Mirror molecule**: A molecule built as the mirror image of a natural one, like a left hand against a right hand. *e.g.* A large group of scientists has warned against building mirror bacteria.
 - **Quasi-essential gene**: A gene a cell can live without for a short time but needs in order to grow well. *e.g.* The first designs for the minimal cell left out quasi-essential genes, so the cells did not grow.
-- **Chromosome**: One long piece of DNA, with many genes along it. *e.g.* Bakers' yeast has sixteen chromosomes, and a bacterium usually has one loop.
-- **Patent**: A legal right that lets an inventor stop others from making or selling an invention for a set number of years. *e.g.* A company can hold a patent on a built microbe that makes a medicine.
+- **Watermark**: A message written into a built genome on purpose, so that the builders can show the DNA is theirs. *e.g.* The 2010 genome carried four watermarks with names, a web address and quotations.
 - **Biosensor**: A living thing, or a part of one, designed to give a signal when it meets a chosen chemical. *e.g.* Bacteria that change colour near arsenic in water would be a biosensor.
 - **Biofuel**: A fuel made from living things or from what they make. *e.g.* Yeast turn sugarcane juice into ethanol, which is mixed into petrol in India.
+- **DNA storage**: Writing information as DNA letters, then reading the letters back with a machine. *e.g.* In 2012 a whole book was turned into DNA letters and read back.
 - **Digital organism**: A self-copying computer program, in a made-up computer world, used to study evolution. *e.g.* Avida runs thousands of digital organisms that copy and change.
+- **Biocontainment**: Any method that stops a built living thing from surviving outside the laboratory. *e.g.* One biocontainment method makes bacteria need a chemical that only a laboratory supplies.
+- **Designer diet**: A way of keeping built bacteria in the laboratory by making some of their essential proteins work only with a chemical that people supply. *e.g.* Without the laboratory chemical in their food, the bacteria die.
+- **Mirror molecule**: A molecule built as the mirror image of a natural one, like a left hand against a right hand. *e.g.* A large group of scientists has warned against building mirror bacteria.
+- **Patent**: A legal right that lets an inventor stop others from making or selling an invention for a set number of years. *e.g.* A company can hold a patent on a built microbe that makes a medicine.
 
 ## Explanations
 ### What living things do · *idea*
@@ -317,7 +317,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
   *Child mode:* Say which kind you would allow.
 
 ## Experiments
-### e1 · Leave It Out: how few parts does a dough recipe need? (45 min)
+### e1 · Leave It Out: how few parts does a dough recipe need? (60 min)
 - **question:** Which parts of a chapati dough recipe can be left out, and which parts cannot?
 - **predict:** Which part do you think matters least, and which matters most? Write your guess and the reason behind it.
 - **fair test:** Use the same amount of flour for every dough, about half a cup each, and the same rolling pin and board. Change one part of the recipe at a time, and never two at once in the first six doughs.
@@ -334,7 +334,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
   *Child mode:* Make six doughs, each missing one part.
 - **s3 (15 min) · grown-up needed**  
   *Parent does:* Roll each dough as flat as you can and press it with a finger. Score each out of five against the full recipe. Do not cook or eat any.  
-  *Parent says:* Salt usually matters least for holding together. Water changes everything.  
+  *Parent says:* Salt usually matters least for holding together, and water changes everything. A part like the resting time is like a quasi-essential gene: the dough survives without it but works worse.  
   *Child mode:* Roll and score each dough.
   - Check: Which part of the recipe is most like a gene a cell cannot lose? → **The water**
 - **s4 (10 min)**  
@@ -455,107 +455,110 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 
 ## Worksheets
 ### Building life from parts (core) (core, 15 questions)
-1. (mcq) Putting plant genes into yeast, and changing nothing else, is which kind of job?  
-   Options: Printing a genome / Moving genes / Rewriting sixteen chromosomes  
-   **Answer:** Moving genes. *Why:* A few genes were moved into a yeast that was otherwise unchanged.
-2. (fill) The whole set of DNA instructions in a living thing is its ____.  
-   **Answer:** ['genome']. *Why:* A bacterium has one genome, held in a loop.
-3. (truefalse) The 2010 genome was printed as one single long piece.  
-   **Answer:** False. *Why:* False. It was built from 1,078 short printed pieces joined in three rounds, in yeast.
-4. (mcq) How many letters did neighbouring printed pieces share?  
-   Options: 8 / 800 / 80  
-   **Answer:** 80. *Why:* The shared part is called the overlap.
-5. (write) Why did the builders use short pieces instead of one long one?  
-   **Answer:** A machine can only join DNA letters accurately for a short stretch before mistakes appear.. *Why:* Short pieces can be checked before joining.
-6. (mcq) A friend says the 2010 team made a living cell from nothing at all. What is the best reply?  
-   Options: The printed DNA was started inside a living cell / They grew the cell from a seed / They used a virus to read the instructions  
-   **Answer:** The printed DNA was started inside a living cell. *Why:* The receiving cell was alive and kept its own machinery, which read the new instructions.
-7. (count) The parent bacterium had 901 genes. The minimal cell has 473. How many genes were taken out?  
-   **Answer:** 428. *Why:* 901 minus 473 is 428.
-8. (sort) Sort each into kinds of work.  
-   **Answer:** insulin in bacteria → Moved a gene; the 2010 bacterial loop → Printed a genome; Bt cotton → Moved a gene; the new seventeenth yeast chromosome → Printed a genome. *Why:* News reports call all of these building life.
+1. (mcq) What is the smallest part of a living being that is alive by itself?  
+   Options: A gene / A cell / A protein / A molecule  
+   **Answer:** A cell. *Why:* A bacterium is one single cell.
+2. (fill) The very long molecule that carries a living being's instructions is called ____.  
+   **Answer:** ['DNA', 'dna']. *Why:* It is written with the four letters A, C, G and T.
+3. (truefalse) A bacterium is made of one single cell.  
+   **Answer:** True. *Why:* True. That one cell feeds, grows and divides in two.
+4. (mcq) Why do neighbouring printed pieces of DNA have the same letters at their ends?  
+   Options: To make them heavier / To make the genome shorter / To keep them from mixing / So the right pieces can be lined up in order  
+   **Answer:** So the right pieces can be lined up in order. *Why:* This shared part is called an overlap.
+5. (count) Each short printed piece was about 1,080 letters long. How many letters are in 10 of them?  
+   **Answer:** 10800. *Why:* 1,080 times 10 is 10,800.
+6. (write) The cell that received the printed DNA in 2010 was not empty. What did she already have?  
+   **Answer:** She was a living cell, with her membrane, her proteins and the machinery that reads DNA.. *Why:* The printed instructions were read by machinery the cell already had.
+7. (truefalse) Nobody has yet made a living cell starting from chemicals alone.  
+   **Answer:** True. *Why:* True. Every made cell so far began inside a living cell.
+8. (mcq) What is a minimal cell?  
+   Options: A living cell with the fewest genes its builders could leave / A cell with no DNA / A cell too small to see / A cell that cannot divide  
+   **Answer:** A living cell with the fewest genes its builders could leave. *Why:* The 2016 cell has 473 genes.
 9. (match) Match each word to its meaning.  
-   **Answer:** Cassette → one short printed piece of DNA; Overlap → the part two pieces share; Minimal cell → a cell with as few genes as possible; Fermenter → a tank for growing yeast or bacteria. *Why:* These four words come up throughout the lesson.
-10. (write) What does the designer diet method do?  
-   **Answer:** It makes a built microbe need a chemical made only in laboratories, so they die outside.. *Why:* Two teams did this to Escherichia coli in 2015.
-11. (mcq) A harvest of sweet wormwood is big and cheap. What may happen to a factory that makes the same medicine in tanks?  
-   Options: It makes twice as much / The medicine gets stronger / It may stand idle, because running it costs more  
-   **Answer:** It may stand idle, because running it costs more. *Why:* A living factory has to beat the farm on price.
-12. (draw) Draw the three rounds of joining: short pieces, medium pieces, large pieces, then one loop.  
-   **Answer:** Three rows with fewer, longer strips in each row, ending in a closed loop.. *Why:* Ten pieces joined at a time in each round.
-13. (label) Label this drawing of two printed pieces being joined.  
-   **Answer:** ['the first piece: ends in the shared letters', 'the overlap: the 80 letters both pieces carry', 'the second piece: begins with the shared letters']. *Why:* The overlap is the only clue to the order.
-14. (perspective) Did the 2010 team create new life?  
-   **Answer:** Answers vary. A strong answer says what the word create should mean.. *Why:* Both sides agree on the experiment itself.
-15. (odd) Odd one out, and why? Printing a genome, rewriting a genome, moving one gene, breeding a cow for more milk.  
-   **Answer:** Breeding a cow, because no DNA is designed or built by people.. *Why:* Breeding changes which living things have young, not their instructions directly.
+   **Answer:** Gene → a stretch of DNA with the instructions for one job; Genome → all the DNA of a living being; Chromosome → one long piece of DNA with many genes; Cassette → one short printed piece of DNA. *Why:* These words are used throughout the lesson.
+10. (order) Put the 2010 work in order.  
+   **Answer:** ['Short pieces are printed by a company', 'Yeast joins the pieces in three rounds', 'One loop of about 1,080,000 letters is made', 'The loop is started inside a living cell']. *Why:* The pieces came first, then the joined loop, then the living cell.
+11. (sort) Sort each piece of work into the job it belongs to.  
+   **Answer:** yeast given plant genes for a malaria medicine → Moving a gene; redesigning all sixteen yeast chromosomes → Rewriting a genome; the bacterial loop printed in 2010 → Making a genome from chemicals; bacteria given the human insulin gene → Moving a gene. *Why:* Three very different jobs go by one name.
+12. (write) Name two things that yeast or bacteria are used to make.  
+   **Answer:** Insulin, a starting substance for a malaria medicine, fuel such as ethanol, or flavours.. *Why:* Living factories make more than medicine.
+13. (mcq) Which of these should nobody do at home?  
+   Options: Think about the cards / Bake bread with ordinary food yeast / Grow or change microbes / Draw a cell on paper  
+   **Answer:** Grow or change microbes. *Why:* Yeast in idli batter or bread is ordinary food yeast. Changing microbes is laboratory work.
+14. (draw) Draw a cell with its skin, a loop of DNA and a few tiny protein machines inside.  
+   **Answer:** A round cell with a skin, a loop inside and small machine shapes.. *Why:* Nothing in this lesson happens without a cell.
+15. (perspective) Did the 2010 team make new life?  
+   **Answer:** Answers vary. A strong answer asks what exactly was made and what it started from.. *Why:* The word life is used in more than one way.
 ### Building life from parts (stretch) (stretch, 15 questions)
-1. (mcq) What does quasi-essential mean for a gene?  
-   Options: No cell has this gene / Only viruses carry this gene / A gene needed for good growth, not for survival  
-   **Answer:** A gene needed for good growth, not for survival. *Why:* The first minimal cell designs left these genes out and the cells did not grow.
-2. (fill) Roughly one in ____ of the minimal cell's genes has no clearly known job.  
-   **Answer:** ['three']. *Why:* Taking more of them out stops the cell growing.
-3. (truefalse) The builders worked out the minimal set of genes by reasoning on paper.  
-   **Answer:** False. *Why:* False. The first paper designs failed, so the team built, tested and learned from many rounds.
-4. (write) How did the 2010 team find which piece held the missing letter?  
-   **Answer:** They built mixed loops, part printed and part natural, and swapped printed pieces for natural ones until the fault was in one piece.. *Why:* Ten of the eleven large pieces worked with natural partners.
-5. (count) How long did the single missing letter delay the project?  
-   **Answer:** Three months. *Why:* One letter in about 1,080,000 cost them about three months.
-6. (mcq) Bakers' yeast has how many chromosomes?  
-   Options: 16 / 6 / 60  
-   **Answer:** 16. *Why:* A group of laboratories rewrote every one of them.
-7. (match) Match each project to what it showed.  
-   **Answer:** The 2010 printed genome → a genome can be built from chemicals; The minimal cell → a cell needs genes we do not understand; The rewritten yeast → a complicated genome can be redesigned; The designer diet bacteria → a microbe can be made unable to live outside. *Why:* Each one answered a different question.
-8. (sort) Sort each as a safety method or a risk.  
-   **Answer:** needing a laboratory chemical → Safety method; escape in a bird's feathers → Risk; dying at lake temperature → Safety method; spreading with nothing to stop them → Risk. *Why:* Builders start from the escape routes.
-9. (write) What is a mirror molecule, and why do some scientists fear mirror bacteria?  
-   **Answer:** A mirror molecule is built as the mirror image of a natural one. Living defences grip by shape, so a mirror microbe might not be recognised.. *Why:* A large group published that warning in 2024.
-10. (order) Put these in the order they happened.  
-   **Answer:** ['The human insulin gene put into bacteria', 'The printed bacterial genome', 'The designer diet bacteria', 'The last rewritten yeast chromosome']. *Why:* 1978, 2010, 2015 and 2025.
-11. (draw) Draw the two ways to make a malaria medicine, side by side.  
-   **Answer:** A field of feathery plants on one side, steel tanks on the other, with a price board between them.. *Why:* Which one runs depends on the price.
-12. (label) Label the parts of the designer diet method.  
-   **Answer:** ['the rewritten bacteria: some essential proteins need the special chemical', 'the laboratory chemical: an amino acid made in a laboratory', 'the wild outside: has none of it, so the bacteria die']. *Why:* At least a hundred billion bacteria were watched, and none escaped.
-13. (perspective) Should anyone print a whole genome at all?  
-   **Answer:** Answers vary. A strong answer weighs what is learned against the cost.. *Why:* Scientists argue about method more often than about facts.
-14. (mcq) What is a watermark in a built genome?  
-   Options: A stain on the dish / A message written in DNA letters on purpose / A kind of gene  
-   **Answer:** A message written in DNA letters on purpose. *Why:* The 2010 genome carried four of them.
-15. (truefalse) Sourdough kept alive for years counts as synthetic biology.  
-   **Answer:** False. *Why:* False. Nobody ever changed the wild yeast and bacteria in the pot.
+1. (mcq) What happened when the first printed loop of 2010 was put in?  
+   Options: It grew at once / It made a new kind of animal / It glowed in the dark / Nothing grew, because one letter was missing  
+   **Answer:** Nothing grew, because one letter was missing. *Why:* The dishes stayed empty until the single letter was put back.
+2. (mcq) How did the team find which large piece held the fault?  
+   Options: They mixed printed and natural pieces to find the failing one / They read all the letters again / They guessed / They asked the company  
+   **Answer:** They mixed printed and natural pieces to find the failing one. *Why:* Ten of the eleven large printed pieces worked with natural partners.
+3. (fill) The minimal cell of 2016 lives with ____ genes.  
+   **Answer:** ['473']. *Why:* The 2010 bacterium had 901.
+4. (fill) A gene a cell can live without for a short time, but needs for healthy growth, is called a ____ gene.  
+   **Answer:** ['quasi-essential', 'quasi essential']. *Why:* The first paper designs left such genes out.
+5. (truefalse) In India, human insulin made by yeast has been sold since 2004.  
+   **Answer:** True. *Why:* True. Biocon of Bengaluru launched the brand Insugen in 2004.
+6. (match) Match each person or place to the work.  
+   **Answer:** Kiran Mazumdar-Shaw → founded Biocon, which makes insulin with yeast; Jay Keasling → put plant genes into yeast for a malaria medicine; Victoria Hale → led OneWorld Health in taking that medicine to market; Tu Youyou → found how to get artemisinin from the plant. *Why:* Each had a part in the medicine's story.
+7. (write) Why did the Sanofi factory make none of the medicine in 2015?  
+   **Answer:** Plant-grown medicine had become cheaper than the factory's running cost.. *Why:* A living factory has to beat the farm on price.
+8. (write) Why was thinking on paper not enough to design the small cell?  
+   **Answer:** The paper designs left out genes needed for healthy growth. The cells themselves showed which genes were missing.. *Why:* It took three more rounds of designing, building and testing.
+9. (count) A crop takes about 150 days and a tank takes 5 days. How many times longer does the crop take?  
+   **Answer:** 30. *Why:* 150 divided by 5 is 30.
+10. (sort) Sort each into the committee that deals with it.  
+   **Answer:** research in an approved laboratory → Institute biosafety committee and the Department of Biotechnology; putting a built bacterium into a lake → Genetic Engineering Appraisal Committee; growing built yeast in a sealed tank at an institute → Institute biosafety committee and the Department of Biotechnology; releasing a built microbe into a field → Genetic Engineering Appraisal Committee. *Why:* A release into the environment needs the GEAC.
+11. (order) Put these in the order they happened.  
+   **Answer:** ['Humulin approved', 'The bacterial genome is printed', 'The cell with 473 genes is reported', 'Scientists warn against mirror bacteria']. *Why:* 1982, 2010, 2016 and 2024.
+12. (draw) Draw a bacterium with a designer diet: a dish with a laboratory chemical, and a bacterium that dies without the chemical.  
+   **Answer:** A bacterium beside a dish marked with a chemical, and a second bacterium crossed out away from the dish.. *Why:* Some of the bacterium's essential proteins work only with that chemical.
+13. (perspective) Should made microbes be patented?  
+   **Answer:** Answers vary. A strong answer weighs who pays and who gains.. *Why:* The Berkeley team gave their rights away free.
+14. (mcq) The 2010 team wrote a famous quotation into the genome as a watermark. What happened to it?  
+   Options: It was spelled perfectly / It was never added / It was written wrongly, and the mistake went into the cells / It killed the cells  
+   **Answer:** It was written wrongly, and the mistake went into the cells. *Why:* Readers pointed this out, and the team said they would correct the letters.
+15. (mcq) Who warned in the journal Science in 2024 that mirror bacteria should not be made?  
+   Options: Three farmers / 38 scientists from nine countries / The makers of insulin / Nobody has warned  
+   **Answer:** 38 scientists from nine countries. *Why:* They said not to make them unless strong evidence shows they would be safe.
 ### Building life from parts (challenge) (challenge, 15 questions)
-1. (write) The minimal cell lives with genes nobody can explain. What does that tell you about building and understanding?  
-   **Answer:** You can build a working thing without understanding it, as long as you keep the parts you found by testing.. *Why:* A strong answer notices that the building came first and the understanding has not followed.
-2. (perspective) Should the world agree now never to build mirror bacteria?  
-   **Answer:** Answers vary. A strong answer names the evidence that would settle it.. *Why:* This is an argument about a risk that cannot be measured yet.
-3. (write) Give one reason a farmer might object to a medicine being brewed in tanks.  
-   **Answer:** Their income depends on the crop, and a tank that opens and closes with the price makes planting a gamble.. *Why:* Many families grow sweet wormwood.
-4. (mcq) What would it take for someone to make life from nothing?  
-   Options: Building the membrane and the reading machinery too, not only the DNA / Printing more letters / Using a bigger machine  
-   **Answer:** Building the membrane and the reading machinery too, not only the DNA. *Why:* So far every attempt has borrowed a living cell.
-5. (truefalse) The quotation in the 2010 watermark was written down correctly.  
-   **Answer:** False. *Why:* False. The team wrote build and cannot understand, instead of create and do not understand.
-6. (fill) The tanks could make nearly 60 tonnes of the medicine a year, which was about one ____ of what the world needed.  
-   **Answer:** ['third']. *Why:* So the world needed 180 tonnes a year in all.
-7. (sort) Sort each by the question it raises.  
-   **Answer:** mirror bacteria → Is it safe?; owning a built organism → Who gains?; escape from a lake → Is it safe?; a tank that replaces a crop → Who gains?. *Why:* Most arguments about this work are one or the other.
-8. (order) Put the hunt for the missing letter in order.  
-   **Answer:** ['The dishes stay empty', 'Mixed loops, part printed and part natural, are built and tested', 'The fault is narrowed to one piece', 'One missing letter is found and put back']. *Why:* Swapping printed pieces for natural ones rules out several pieces at once.
-9. (count) A smaller genome is built from 60 printed pieces, joined ten at a time. How many joining jobs are needed?  
-   **Answer:** 6. *Why:* 60 divided by 10 is exactly 6.
-10. (draw) Draw your own safety catch for a built microbe. Mark the weak point that would make the catch fail.  
-   **Answer:** Any clear drawing with the catch labelled and one arrow marking its weakness.. *Why:* Every catch has a failure, which is why builders use several.
-11. (label) Label this drawing of the minimal cell.  
-   **Answer:** ['genes with known jobs: roughly two in three', 'genes with unknown jobs: roughly one in three', 'the cell membrane: the bag that holds everything in']. *Why:* The cell cannot lose the blank ones and live.
-12. (match) Match each test in this lesson to the idea behind it.  
-   **Answer:** Leave It Out → find which parts cannot be dropped; Ten Strips → overlaps let you build something long; Should We Build It? → people draw the line in different places; Field or Tank? → price decides which method runs. *Why:* Each activity copies a real piece of reasoning.
-13. (write) If you ran a laboratory, what would you require before letting a built microbe into a lake?  
-   **Answer:** Answers vary. A strong answer names several catches, a sealed test first, a plan to monitor and someone to answer to.. *Why:* Real rules require all four.
-14. (mcq) Which of these best describes what the 2010 experiment showed?  
-   Options: Life can begin with no cell at all / DNA is not needed / A printed genome can run a living cell  
-   **Answer:** A printed genome can run a living cell. *Why:* Its daughter cells carried only the printed instructions.
-15. (odd) Odd one out, and why? A designer diet, a counter that stops division, a temperature limit, a hidden watermark.  
-   **Answer:** The hidden watermark, because that proves who built the cell and stops nothing.. *Why:* The other three are safety catches.
+1. (write) Why do builders use several safety catches, not just one?  
+   **Answer:** Any one catch can fail, so with several, one failure still leaves the others holding.. *Why:* Real builders also use sealed rooms and trained staff.
+2. (mcq) Which of these is a designer diet?  
+   Options: Bacteria kept very cold / Bacteria that cannot divide / Bacteria that need a laboratory chemical in their food / Bacteria that eat only plastic  
+   **Answer:** Bacteria that need a laboratory chemical in their food. *Why:* Without the chemical, the bacteria die.
+3. (truefalse) In 2015, changed bacteria were watched for one to three weeks, and none lived without the laboratory chemical.  
+   **Answer:** True. *Why:* True. Ordinary laboratory rules are still used as well.
+4. (write) Some people call the 2010 work 'a transplant of instructions'. Explain why.  
+   **Answer:** The printed genome was started inside a living cell that already had her membrane, proteins and machinery, so only the instruction book was changed.. *Why:* Others called it making new life.
+5. (mcq) Builders often use the word life loosely. What do they usually mean?  
+   Options: A cell that grows and divides / A being made from nothing / A thing that cannot die / A machine that runs by itself  
+   **Answer:** A cell that grows and divides. *Why:* A reader may hear something much larger, as if a being were made from nothing.
+6. (fill) A fuel made from living beings, or from what they make, is called a ____.  
+   **Answer:** ['biofuel']. *Why:* Yeast turn sugarcane juice into ethanol, which India mixes into petrol.
+7. (sort) Sort each as a living being or not on its own.  
+   **Answer:** the yeast in idli batter → Living being; a stone → Not a living being on its own; a seed in a packet → Living being; a printed DNA loop in a dish, before it enters a cell → Not a living being on its own. *Why:* A made genome needs a living cell to start it.
+8. (order) Put the hunt for the 2010 fault in order.  
+   **Answer:** ['The dishes stay empty', 'Mixed loops are built, part printed and part natural', 'Ten of eleven printed pieces work with natural partners', 'One missing letter is found and put back', 'Cells grow']. *Why:* One letter in about 1,080,000 cost about three months.
+9. (count) The 2010 bacterium had 901 genes and the minimal cell has 473. How many fewer genes does the minimal cell have?  
+   **Answer:** 428. *Why:* 901 minus 473 is 428.
+10. (draw) Draw two printed pieces of DNA with matching ends, and show how they line up.  
+   **Answer:** Two pieces with the same letters at the meeting ends, joined to make a longer piece.. *Why:* Matching overlaps let yeast join the pieces in the right order.
+11. (write) Who should own a living thing that somebody built? Give one view and one reason.  
+   **Answer:** Answers vary. A strong answer weighs paying for costly work against owning living beings and their genes.. *Why:* People disagree, and some teams give their rights away free.
+12. (match) Match each Indian place to its work.  
+   **Answer:** ICGEB in New Delhi → a publicly funded biofoundry; CSIR-CFTRI in Mysuru → useful substances from engineered yeast; IISER Pune → designing RNA to switch cell jobs; Biocon in Bengaluru → human insulin made with yeast. *Why:* Indian laboratories and companies take part in this work.
+13. (mcq) Which statement about the 2010 experiment is accurate?  
+   Options: A cell was made from chemicals alone / A new animal was made / The genome was copied from a virus / A printed genome was started in a living bacterial cell  
+   **Answer:** A printed genome was started in a living bacterial cell. *Why:* Nobody has yet started from chemicals alone.
+14. (write) Why should nobody put any microbe into water, soil or air?  
+   **Answer:** Microbes are living beings who can spread, and a mistake cannot be called back. Releases need approval.. *Why:* Even trained teams must get permission before releasing anything.
+15. (mcq) A yeast factory can work well and still be shut down. Why?  
+   Options: Yeast cannot make medicine / Another way of making the medicine can become cheaper / The factory has no gene / Yeast live only one day  
+   **Answer:** Another way of making the medicine can become cheaper. *Why:* The tanks stood idle in 2015.
 
 ## Videos
 - **JCVI-syn3.0 - Minimal Cell** (J. Craig Venter Institute, 3 min) id `giEJK5zHJmw`: To see time-lapse pictures of the smallest working cell the team built, from the institute that built it. *Check:* 
@@ -563,48 +566,42 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 - **UC Berkeley Discovery Leads to Malaria Drug** (UC Berkeley, 4 min) id `Ky4SbnVNcKc`: To hear how yeast came to make the starting substance of a malaria medicine, as told in 2013. The lesson itself explains why the factory later stood idle. *Check:* 
 
 ## Quiz
-1. (mcq) Which of these is rewriting a genome rather than building one?  
-   Options: Printing a bacterial loop from chemicals / Redesigning all sixteen yeast chromosomes / Adding one gene to cotton  
-   **Answer:** Redesigning all sixteen yeast chromosomes. *Why:* The yeast still behave as yeast, with much of their DNA replaced.
-2. (mcq) What do all three kinds of work have in common?  
-   Options: They change DNA instructions on purpose / They need no living thing / They all began in 2010  
-   **Answer:** They change DNA instructions on purpose. *Why:* Moving, rewriting and printing all change instructions deliberately.
-3. (mcq) Why were 1,078 short pieces used in 2010?  
-   Options: Short pieces are cheaper to post / Yeast cannot hold long DNA / A machine joins DNA letters accurately only for short stretches  
-   **Answer:** A machine joins DNA letters accurately only for short stretches. *Why:* Each short piece could be checked before joining.
-4. (mcq) What is the overlap between two printed pieces for?  
-   Options: It makes the DNA longer / It shows which piece follows which / It holds the watermark  
-   **Answer:** It shows which piece follows which. *Why:* Matching ends let yeast join the pieces in the right order.
-5. (mcq) What did the printed loop of 2010 need to work?  
-   Options: A printer / A laboratory amino acid / A living cell with its own machinery  
-   **Answer:** A living cell with its own machinery. *Why:* The receiving cell kept its membrane and its reading machinery.
-6. (mcq) Why do some people refuse to call the 2010 work creation?  
-   Options: It was a near copy placed inside a living cell / It never grew / The letters were wrong  
-   **Answer:** It was a near copy placed inside a living cell. *Why:* They call it a transplant of instructions.
-7. (mcq) How many genes does the minimal cell live with?  
-   Options: 901 / 47 / 473  
-   **Answer:** 473. *Why:* The parent bacterium had 901.
-8. (mcq) What did the failed first designs of the minimal cell show?  
-   Options: The machine printed badly / Genes needed for good growth had been left out / Cells need no genes  
-   **Answer:** Genes needed for good growth had been left out. *Why:* Genes that are not strictly essential for life, but needed for healthy growth, had been left out.
-9. (mcq) Which medicine has been made by bacteria since the 1980s?  
-   Options: Insulin / Artemisinin / Paracetamol  
-   **Answer:** Insulin. *Why:* Synthetic copies of the human insulin genes were put into bacteria in 1978.
-10. (mcq) What stopped the yeast factory that made a malaria medicine?  
-   Options: The yeast died / The plant-grown price fell below the running cost / The gene stopped working  
-   **Answer:** The plant-grown price fell below the running cost. *Why:* The factory made none of it in 2015.
-11. (mcq) How does the designer diet keep built bacteria in the laboratory?  
-   Options: They are kept very cold / They cannot divide / Some of their essential proteins need a chemical only a laboratory makes  
-   **Answer:** Some of their essential proteins need a chemical only a laboratory makes. *Why:* Without that amino acid in the food, they die.
-12. (mcq) What did 38 scientists write in Science in 2024?  
-   Options: That mirror bacteria should not be made without strong proof of safety / That all yeast work should stop / That insulin should be banned  
-   **Answer:** That mirror bacteria should not be made without strong proof of safety. *Why:* They argued that living defences grip molecules by shape.
-13. (mcq) In India, which committee must approve the release of a genetically engineered organism into the environment?  
-   Options: The tax office / The Genetic Engineering Appraisal Committee / A bus company  
-   **Answer:** The Genetic Engineering Appraisal Committee. *Why:* The GEAC works under the Ministry of Environment, Forest and Climate Change.
-14. (mcq) Which scientist shared the 2015 Nobel Prize in Physiology or Medicine for finding artemisinin in sweet wormwood?  
-   Options: Victoria Hale / Kiran Mazumdar-Shaw / Tu Youyou  
-   **Answer:** Tu Youyou. *Why:* Tu Youyou, a Chinese scientist, found the medicine in the plant.
+1. (mcq) What is a genome?  
+   Options: One instruction for one job / A protein machine in a cell / All the DNA of a living being, taken together / The skin around a cell  
+   **Answer:** All the DNA of a living being, taken together. *Why:* One instruction is a gene, and all of them together are the genome.
+2. (mcq) Bacteria are given the human gene for insulin. Which of the three jobs called building life is this?  
+   Options: Moving a gene / Rewriting a genome / Making a genome from chemicals / None of the three  
+   **Answer:** Moving a gene. *Why:* A gene is moved into a living bacterium that is otherwise unchanged.
+3. (mcq) Why did the 2010 team order 1,078 short pieces of DNA, not one long piece?  
+   Options: Short pieces are cheaper to post / Yeast cannot hold long DNA / Long DNA cannot be read / A machine joins DNA letters accurately only for a short stretch  
+   **Answer:** A machine joins DNA letters accurately only for a short stretch. *Why:* Each short piece could be checked before the pieces were joined.
+4. (mcq) The ends of neighbouring printed pieces carried the same 80 letters. What was that for?  
+   Options: To make the DNA longer / So that the right pieces could be lined up in order / To hide a watermark / To keep the pieces from sticking  
+   **Answer:** So that the right pieces could be lined up in order. *Why:* The shared part is called an overlap.
+5. (mcq) In 2010 the printed loop of DNA was started inside what?  
+   Options: An empty bag with no cell / A machine / A living cell of a closely related bacterium / A dish of sugar water  
+   **Answer:** A living cell of a closely related bacterium. *Why:* The receiving cell already had her membrane, her proteins and her machinery for reading DNA.
+6. (mcq) Someone says the 2010 team made life from nothing. Which question helps most?  
+   Options: What exactly did they make, and what did they start from? / Who paid for it? / How big was the machine? / Was the dish clean?  
+   **Answer:** What exactly did they make, and what did they start from?. *Why:* Science has no agreed definition of life, but this plainer question always has a clear answer.
+7. (mcq) About how many of the minimal cell's 473 genes have no known job?  
+   Options: Only 4 / 149, roughly one in three / Nearly all of them / None  
+   **Answer:** 149, roughly one in three. *Why:* Even a very small cell is still not understood.
+8. (mcq) Why did the first paper designs of a small cell fail?  
+   Options: The machine printed badly / Cells need no genes / The designs were too long / Genes needed for healthy growth had been left out  
+   **Answer:** Genes needed for healthy growth had been left out. *Why:* These are called quasi-essential genes, and the cells themselves showed which were missing.
+9. (mcq) A yeast factory made a malaria medicine, then made none in 2015. Why?  
+   Options: Plant-grown medicine had become cheaper than the factory's running cost / The yeast died / The medicine stopped working / The gene was lost  
+   **Answer:** Plant-grown medicine had become cheaper than the factory's running cost. *Why:* A living factory has to beat the farm on price.
+10. (mcq) What changed for insulin after bacteria were given the human gene?  
+   Options: Insulin stopped being used / Insulin is now only made from plants / Most insulin now comes from bacteria or yeast, not cows / Bacteria are used only for tests  
+   **Answer:** Most insulin now comes from bacteria or yeast, not cows. *Why:* Humulin, approved in 1982, was the first medicine made with gene technology.
+11. (mcq) In India, who must approve the release of a built living being into the environment?  
+   Options: The tax office / The local school / A bus company / The Genetic Engineering Appraisal Committee  
+   **Answer:** The Genetic Engineering Appraisal Committee. *Why:* Each institute also has a biosafety committee, and the Department of Biotechnology oversees research.
+12. (mcq) Why should nobody try to make or grow built microbes at home?  
+   Options: Because it is too cheap / Microbes can spread and mistakes cannot be called back, so the work needs approved laboratories / Because microbes are never alive / Because the kitchen is too small  
+   **Answer:** Microbes can spread and mistakes cannot be called back, so the work needs approved laboratories. *Why:* Your work at home in this lesson is with paper, dough and questions.
 
 ## Applications
 - Most insulin for people with diabetes is made by bacteria or yeast carrying the human instructions for insulin.
@@ -630,6 +627,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 - If you built something that worked and you did not know why, would you trust it?
 - What problem near you could a living factory help with, and what would worry you about it?
 - Who should own a living thing that someone built?
+- Why do you think nobody should grow or change microbes at home, even if it looks easy?
 
 ## Jokes
 - What is the hardest typo in biology to find? *One missing letter in a million. You only notice when nothing grows.*
@@ -644,7 +642,7 @@ Vaishnavi looked at her for a long moment. 'You should say that to my professor,
 
 ## Connected maths
 - Suppose 1,078 printed pieces are joined ten at a time. How many joining jobs are needed in the first round, and how many pieces are in the last job? **108 jobs, with 8 pieces in the last one**. 1,078 divided by 10 is 107 with 8 left over. Those 8 still need one job, so 107 plus 1 is 108. This is close to the real count, roughly a hundred and ten. (queues `math.division.remainders-and-cycles.L5`)
-- The parent bacterium had 901 genes. The minimal cell has 473. What percentage of the genes were kept? **About 52 percent**. 473 out of 901 works out as 0.525. That is about 52 percent, or just over half. (queues `math.fractions.percentages.L5`)
+- The parent bacterium had 901 genes. The minimal cell has 473. What percentage of the genes were kept? **About 52.5 percent**. 473 out of 901 works out as 0.525. That is 52.5 percent, or just over half. (queues `math.fractions.percentages.L5`)
 - The factory could make nearly 60 tonnes of the medicine a year, which was about one third of what the world needed. How much did the world need in all? **180 tonnes a year**. If 60 tonnes is one third, the whole is 3 times 60, which is 180. (queues `math.fractions.ratio-and-proportion.L5`)
 - One letter was missing out of 1,080,000. Write that as a decimal fraction of the whole genome. **About 0.0000009**. 1 divided by 1,080,000 is roughly nine ten-millionths, which is 0.0000009. (queues `math.number-sense.small-numbers.L5`)
 

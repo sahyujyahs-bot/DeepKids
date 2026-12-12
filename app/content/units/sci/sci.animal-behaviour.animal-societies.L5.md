@@ -17,22 +17,22 @@
 
 ## Terms
 - **Society**: A group of animals of one kind who live together and deal with each other over a long time. *e.g.* A troop of bonnet macaques at a temple is a society.
-- **Rank order**: The steady pattern of which member steps back when two want the same thing. It describes what animals do, not a ruler. A rank order among hens is also called a pecking order. *e.g.* At a feed tray, the same hen always steps back for another hen.
+- **Rank order**: The steady pattern of which member of a group steps back when two want the same thing, also called a pecking order in hens. *e.g.* At a feed tray, the same hen always steps back for another hen.
 - **Rank**: An animal's place in the rank order. *e.g.* A high-ranking monkey can take the best sleeping branch.
-- **Matriarch**: The oldest mother who leads an elephant family. The family uses what she has learnt over many years. She does not rule. *e.g.* In an elephant herd crossing a road in Mudumalai, an old mother walks in front.
+- **Matriarch**: The oldest mother who leads an elephant family, whose long knowledge the family uses and who does not rule. *e.g.* In an elephant herd crossing a road in Mudumalai, an old mother walks in front.
 - **Territory**: An area an animal or group defends and keeps others out of. *e.g.* A magpie robin sings from the same posts every morning to keep other magpie robins out of her garden.
-- **Home range**: All the ground an animal uses. A home range is not the same as a territory, which is only the part that she keeps others out of. *e.g.* A herd of elephants roams over hundreds of square kilometres and does not keep other herds out.
+- **Home range**: All the ground an animal uses, of which a territory is only the part she keeps others out of. *e.g.* A herd of elephants roams over hundreds of square kilometres and does not keep other herds out.
 - **Display**: A show of size, strength or skill used instead of a real fight. *e.g.* Two red deer stags roar at each other, then walk side by side, and one often leaves before any fight.
-- **Hawk and dove game**: A model with points for two plans in a contest. 'Hawk' always fights. 'Dove' displays and backs off if attacked. The names are only labels. *e.g.* In the game, hawk meets dove and the hawk scores 4 points and the dove scores 0.
+- **Hawk and dove game**: A model with points in which 'hawk' always fights and 'dove' displays and backs off, the names being only labels. *e.g.* In the game, hawk meets dove and the hawk scores 4 points and the dove scores 0.
 - **Game theory**: Using points to work out which plan does best when the best plan depends on what the others do. *e.g.* The hawk and dove game is a first example of game theory.
 - **Stable mix**: A share of plans in a group at which no plan scores better than another, so the share stops changing. *e.g.* In the hawk and dove game with a prize of 4 and an injury of 10, 4 hawks in 10 is the stable mix.
-- **Genes**: The instructions inside every cell of a living being, passed from parents to their young. Relatives share copies of many of the same genes. *e.g.* A mother and her child share half of their genes by descent.
+- **Genes**: The instructions inside every cell of a living being, passed from parents to their young and shared in part by relatives. *e.g.* A mother and her child share half of their genes by descent.
 - **Relatedness**: The share of genes two relatives have in common by descent, written as a fraction. *e.g.* Full sisters have relatedness one half. Cousins have one eighth.
 - **Hamilton's rule**: Helping a relative pays when relatedness times the gain to the relative is bigger than the cost to the helper. *e.g.* A call that costs you 1 and gives your sister 3 pays, because one half of 3 is 1.5.
 - **Reciprocity**: Helping that is returned later: one animal helps another, and at another time the second helps the first. *e.g.* Two unrelated bonnet macaques groom each other on most days and sit together when a quarrel breaks out.
 - **Stress hormone**: A chemical the body releases in hard times, which readies the body for danger but harms health if it stays high for long. *e.g.* Low-ranking baboons in a harsh troop have more stress hormone in their blood.
 - **Culture**: In the study of animals, ways of behaving that are learnt from others in the group and passed on. *e.g.* Newcomer males in the Forest Troop took up the calm ways they found there.
-- **Queen**: The word people use for the one egg-laying mother in a honeybee colony. It means mother of the colony, not ruler. *e.g.* A honeybee colony has one egg-laying mother and many thousands of her daughters, the workers.
+- **Queen**: The word people use for the one egg-laying mother of a honeybee colony, which means mother of the colony and not ruler. *e.g.* A honeybee colony has one egg-laying mother and many thousands of her daughters, the workers.
 - **GPS collar**: A light collar that records where an animal is, second by second, so scientists can see where the whole group goes. *e.g.* Collars on wild baboons in Kenya showed that the troop did not simply follow the male of highest rank.
 - **Hunter-gatherers**: People who live by gathering plants and hunting, and move to follow the food. *e.g.* The Ju/'hoansi of the Kalahari are hunter-gatherers who share meat and tease anyone who boasts.
 

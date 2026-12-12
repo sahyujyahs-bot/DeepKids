@@ -1,0 +1,1134 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Satellite",
+     "meaning": "A body that goes round a bigger body, held by the bigger body's pull.",
+     "example": "The Moon is a natural satellite of the Earth, and the space station is a satellite made by people.",
+     "art": "The Earth with the Moon and a small spacecraft on orbits round it."
+    },
+    {
+     "term": "Natural satellite",
+     "meaning": "A satellite that nature made, which is also called a moon.",
+     "example": "Jupiter has more than 90 known natural satellites.",
+     "art": "A planet with several moons of different sizes round it."
+    },
+    {
+     "term": "Artificial satellite",
+     "meaning": "A satellite that people built and sent up on a rocket.",
+     "example": "Aryabhata was India's first artificial satellite.",
+     "art": "A small box with panels going round the Earth."
+    },
+    {
+     "term": "Orbit",
+     "meaning": "The curved path of a satellite round a bigger body, which is a fall that never reaches the ground.",
+     "example": "The Moon's orbit round the Earth takes about 27 days.",
+     "art": "A ring round a planet with a small ball on it."
+    },
+    {
+     "term": "Gravity",
+     "meaning": "The pull that all things have on each other, and bigger things pull harder.",
+     "example": "The Earth's gravity keeps the Moon and the space station on their orbits.",
+     "art": "Arrows pointing from a moon towards a planet."
+    },
+    {
+     "term": "Free fall",
+     "meaning": "The floating that comes when a spacecraft and everything in it fall together round the Earth.",
+     "example": "Astronauts float in the space station because they fall with it, and not because gravity is gone.",
+     "art": "An astronaut floating beside a drifting water drop inside a station."
+    },
+    {
+     "term": "Laser",
+     "meaning": "A narrow beam of light of one colour that hardly spreads out.",
+     "example": "Observatories fire laser pulses at mirrors left on the Moon.",
+     "art": "A straight thin line of light from a telescope to a small mirror."
+    },
+    {
+     "term": "Echo",
+     "meaning": "A wave or sound that bounces back from a surface to where it started.",
+     "example": "Radar works by timing echoes.",
+     "art": "A wave going to a wall and returning."
+    },
+    {
+     "term": "Tidal heating",
+     "meaning": "The warming of a moon by the changing pull of its planet, which squeezes and stretches the moon.",
+     "example": "Io is heated from inside by Jupiter's pull and has many volcanoes.",
+     "art": "A moon being stretched by arrows from a nearby planet."
+    },
+    {
+     "term": "Mass",
+     "meaning": "The amount of matter in a thing, which we use to say how heavy a planet is.",
+     "example": "Jupiter weighs 318 times as much as the Earth.",
+     "art": "A balance with a small ball and a very large ball."
+    },
+    {
+     "term": "Equator",
+     "meaning": "The imaginary line round the middle of the Earth, halfway between the poles.",
+     "example": "Kanyakumari is much nearer the equator than Srinagar.",
+     "art": "The Earth with a line round its middle."
+    },
+    {
+     "term": "Low orbit",
+     "meaning": "An orbit a few hundred kilometres above the ground, where one lap takes about 90 minutes.",
+     "example": "The space station flies in low Earth orbit.",
+     "art": "A small ring close to the Earth with a station on it."
+    },
+    {
+     "term": "Polar orbit",
+     "meaning": "An orbit that passes over both poles, so that the Earth turns beneath it and the satellite sees every place.",
+     "example": "Many satellites that photograph the land use a polar orbit.",
+     "art": "A ring running over the poles with the Earth turning inside."
+    },
+    {
+     "term": "Sun-synchronous orbit",
+     "meaning": "A polar orbit tilted so that the satellite passes over each place at the same time of day.",
+     "example": "Pictures taken in the same morning light are easy to compare.",
+     "art": "A tilted polar ring with the Sun on one side."
+    },
+    {
+     "term": "Geostationary orbit",
+     "meaning": "An orbit about 35,786 kilometres above the equator, where one lap takes a day, so the satellite stays over one place.",
+     "example": "A roof dish in Chennai points at a geostationary satellite.",
+     "art": "A satellite above the equator joined by a line to a roof dish."
+    },
+    {
+     "term": "Weather satellite",
+     "meaning": "A satellite that takes pictures of clouds and measures heat and moisture from above.",
+     "example": "INSAT-3D watches the Bay of Bengal and the Arabian Sea.",
+     "art": "A satellite above a spiral of cloud over the sea."
+    },
+    {
+     "term": "Cyclone",
+     "meaning": "A huge spinning storm over warm sea, with strong wind and heavy rain.",
+     "example": "Cyclone Phailin struck the Odisha coast in 2013 CE.",
+     "art": "A great white spiral of cloud with a clear eye in the middle."
+    },
+    {
+     "term": "Swell",
+     "meaning": "Long, slow waves that run out from a distant storm and arrive before it.",
+     "example": "Fishing families read swell to know a storm is coming.",
+     "art": "Long waves rolling in towards a beach."
+    },
+    {
+     "term": "GPS",
+     "meaning": "A system of navigation satellites with exact clocks, from which a phone works out where it is.",
+     "example": "A phone map uses GPS signals.",
+     "art": "Three satellites with circles meeting at a phone on a map."
+    },
+    {
+     "term": "NavIC",
+     "meaning": "India's own system of navigation satellites.",
+     "example": "NavIC can send storm warnings to fishing boats.",
+     "art": "A map of India with satellites above it."
+    },
+    {
+     "term": "Relativity",
+     "meaning": "Einstein's theory that a moving clock ticks more slowly, and that a clock where gravity is weaker ticks faster.",
+     "example": "Clocks on navigation satellites gain about 38 millionths of a second every day.",
+     "art": "A clock in orbit beside a clock on the ground, with different times."
+    },
+    {
+     "term": "Billion",
+     "meaning": "A thousand million, which is 100 crore.",
+     "example": "A mistake of one billionth of a second in timing puts a phone's position out by 30 centimetres.",
+     "art": "A stack of a thousand blocks, each block standing for a million."
+    },
+    {
+     "term": "Groundwater",
+     "meaning": "Water stored underground in soil and rock, which wells pump up.",
+     "example": "Satellites showed that groundwater under north-west India was falling.",
+     "art": "Layers of ground with water filling the lower layers."
+    },
+    {
+     "term": "Radar",
+     "meaning": "A way of mapping a surface by sending out radio waves and listening for the echoes.",
+     "example": "Radar sees the ground through monsoon cloud.",
+     "art": "A satellite sending waves down through cloud and getting echoes."
+    },
+    {
+     "term": "Radio waves",
+     "meaning": "Waves like light that our eyes cannot see, which carry signals and pass through cloud.",
+     "example": "Radio waves carry messages to and from spacecraft.",
+     "art": "A dish with curved waves spreading out."
+    },
+    {
+     "term": "Infrared",
+     "meaning": "Light of colours beyond red, which our eyes cannot see.",
+     "example": "The James Webb Space Telescope collects infrared light from the earliest galaxies.",
+     "art": "A band of colours with an extra band beyond the red end."
+    },
+    {
+     "term": "Spectrometer",
+     "meaning": "An instrument that spreads light into its colours and reads the pattern, which is different for each material.",
+     "example": "Chandrayaan-1 found the pattern of water in the light from the Moon's soil.",
+     "art": "Light passing through a glass prism into a rainbow of colours, with a scale."
+    },
+    {
+     "term": "Ultraviolet light",
+     "meaning": "Light of colours beyond violet, which our eyes cannot see and the air mostly blocks.",
+     "example": "India's AstroSat watches the sky in ultraviolet and X-rays at the same time.",
+     "art": "A band of colours with an extra band beyond the violet end."
+    },
+    {
+     "term": "Space telescope",
+     "meaning": "A telescope carried on a satellite, above the air that blurs and blocks light.",
+     "example": "The Hubble Space Telescope has circled the Earth since 1990.",
+     "art": "A telescope with solar panels floating above the Earth."
+    },
+    {
+     "term": "Constellation",
+     "meaning": "A large group of satellites that work together.",
+     "example": "In the 2020s companies began launching thousands of small satellites.",
+     "art": "A string of small dots crossing a night sky."
+    },
+    {
+     "term": "Flyby",
+     "meaning": "A visit in which a spacecraft passes a world once and does not stop.",
+     "example": "Voyager 2 made a flyby of Neptune in 1989 CE.",
+     "art": "A spacecraft passing a planet along a straight line."
+    },
+    {
+     "term": "Orbiter",
+     "meaning": "A spacecraft that circles a world and keeps watching it.",
+     "example": "Mangalyaan is an orbiter of Mars.",
+     "art": "A spacecraft circling a planet."
+    },
+    {
+     "term": "Lander",
+     "meaning": "A spacecraft that sets down on the surface of a world.",
+     "example": "Vikram was the lander of Chandrayaan-3.",
+     "art": "A spacecraft with legs standing on a grey plain."
+    },
+    {
+     "term": "Rover",
+     "meaning": "A robot vehicle that drives across the surface of a world.",
+     "example": "Pragyan was the rover of Chandrayaan-3.",
+     "art": "A small six-wheeled robot on a rocky plain."
+    },
+    {
+     "term": "Sample return",
+     "meaning": "A visit in which a spacecraft brings a piece of a world back to the Earth.",
+     "example": "The Apollo missions brought back about 382 kilograms of Moon rock.",
+     "art": "A small capsule falling to the Earth with a parachute."
+    },
+    {
+     "term": "Seismometer",
+     "meaning": "An instrument that records the shaking of the ground from quakes.",
+     "example": "Apollo astronauts left seismometers on the Moon.",
+     "art": "A small box on the ground with a wavy line drawn from it."
+    },
+    {
+     "term": "Core",
+     "meaning": "The middle of a planet or moon, and the Earth's core is metal, liquid outside and solid inside.",
+     "example": "Waves from quakes showed that the Earth has a liquid outer core.",
+     "art": "A cut-open Earth with a bright ball in the middle."
+    },
+    {
+     "term": "Meteorite",
+     "meaning": "A rock from space that has fallen to the ground.",
+     "example": "A meteorite called Shergotty fell in Bihar in 1865 CE and came from Mars.",
+     "art": "A rock with a burnt skin lying on a field."
+    },
+    {
+     "term": "Asteroid",
+     "meaning": "A small rocky body that goes round the Sun, much smaller than a planet.",
+     "example": "Spacecraft have brought grains of the asteroids Ryugu and Bennu to the Earth.",
+     "art": "A lumpy grey rock in space."
+    },
+    {
+     "term": "Deep Space Network",
+     "meaning": "A set of huge radio dishes that send commands to far spacecraft and catch their signals.",
+     "example": "India has its own deep space dishes near Bengaluru.",
+     "art": "A large dish pointed at a tiny spacecraft."
+    },
+    {
+     "term": "Antenna",
+     "meaning": "A part, such as a dish or a rod, that sends and catches radio waves.",
+     "example": "A roof dish is an antenna that catches signals from a satellite.",
+     "art": "A dish on a roof pointed at the sky."
+    },
+    {
+     "term": "Signal",
+     "meaning": "A message carried by waves such as radio waves or light.",
+     "example": "A signal from a satellite carries the time it was sent.",
+     "art": "A wavy line leaving a satellite."
+    },
+    {
+     "term": "RTG",
+     "meaning": "A radioisotope thermoelectric generator, which turns the heat of slowly decaying plutonium into electricity.",
+     "example": "The two Voyagers run on RTGs, far from the Sun.",
+     "art": "A canister on a long arm of a spacecraft."
+    },
+    {
+     "term": "Planetary protection",
+     "meaning": "Rules to stop microbes from the Earth from reaching other worlds, and the other way round.",
+     "example": "Spacecraft for Mars are cleaned very carefully.",
+     "art": "A spacecraft being wiped clean by gloved hands."
+    },
+    {
+     "term": "Consilience",
+     "meaning": "The strength that comes when independent clues of different kinds all agree.",
+     "example": "The Earth's mass from a lead-ball experiment, from the Moon's lap and from satellites all agree closely.",
+     "art": "Three different arrows from three directions meeting at one point."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A tiny piece of matter, such as an atom or a smaller piece of one.",
+     "example": "Dust grains and the bits in the solar wind are particles.",
+     "art": "A few tiny dots drifting in a beam of light."
+    },
+    {
+     "term": "Galaxy",
+     "meaning": "A huge gathering of stars, gas and dust held together by gravity.",
+     "example": "The Sun goes round the middle of the Milky Way galaxy.",
+     "art": "A spiral of stars with a bright middle."
+    },
+    {
+     "term": "Eclipse",
+     "meaning": "The time when one body passes in front of another, such as the Moon in front of the Sun.",
+     "example": "Never look at the Sun, even in an eclipse.",
+     "art": "The Moon passing in front of the Sun with a ring of light round it."
+    },
+    {
+     "term": "Density",
+     "meaning": "How much mass is packed into a space, so that a dense thing is heavy for its size.",
+     "example": "A steel spoon is denser than a plastic spoon of the same size.",
+     "art": "Two boxes of the same size with many and few dots."
+    },
+    {
+     "term": "Mineral",
+     "meaning": "A solid, non-living material that makes up rocks, such as quartz or salt.",
+     "example": "A rock from Mars holds minerals.",
+     "art": "A grey rock cut open to show small crystals."
+    },
+    {
+     "term": "Habitat",
+     "meaning": "The place where a living being or a group of living beings usually lives.",
+     "example": "The sea is the habitat of a fish.",
+     "art": "A fish in a pond with plants."
+    },
+    {
+     "term": "Planet",
+     "meaning": "A big ball that goes round a star and shines only by the star's light.",
+     "example": "Jupiter is the biggest planet in the solar system.",
+     "art": "A ball going round a bright star."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A bus-sized rock goes round the Earth for a while because of the Earth's pull. Is it a satellite?",
+     "opts": [
+      "No, only things made by people are satellites",
+      "No, only things that stay for years count",
+      "Yes, anything that goes round a bigger body by its pull is one",
+      "Yes, but only if it has lights"
+     ],
+     "a": 2,
+     "why": "A satellite is any body that goes round a bigger body because of its pull.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "How is the Moon's path like the space station's?",
+     "opts": [
+      "Each keeps missing the Earth as it falls towards it",
+      "Both are held up by rockets",
+      "Both are pushed forward by the Sun",
+      "Both float because there is no gravity"
+     ],
+     "a": 0,
+     "why": "Both are falling towards the Earth, but their sideways speed carries them past it again and again. Gravity is strong at the station's height, so it is not zero.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Astronauts float on the space station. What is the real reason?",
+     "opts": [
+      "There is no gravity at that height",
+      "The Moon pulls them harder there",
+      "The air inside pushes them upwards",
+      "They and the station fall together round the Earth"
+     ],
+     "a": 3,
+     "why": "Gravity at 400 kilometres is still about nine tenths of that on the ground. The astronauts, the station and everything in it fall together, so nothing presses on anything else.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A TV dish on a roof in Madurai never moves. What must the satellite be doing?",
+     "opts": [
+      "Standing still in space",
+      "Going round once a day above the equator",
+      "Going round the Sun",
+      "Going round every 90 minutes"
+     ],
+     "a": 1,
+     "why": "At about 35,786 kilometres above the equator, a lap takes one day, so the satellite stays over one spot as the Earth turns. A satellite that did not move would simply fall.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A satellite must photograph each place in the same morning light every time. Which orbit?",
+     "opts": [
+      "A high ring above the equator",
+      "A low orbit over the equator only",
+      "A polar orbit tilted to cross each place at the same time of day",
+      "A path round the Moon"
+     ],
+     "a": 2,
+     "why": "A Sun-synchronous orbit is a polar orbit tilted so that the satellite crosses each place at the same local time. A high ring above the equator never passes over the poles.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a weather satellite warn a coast village days before a cyclone arrives?",
+     "opts": [
+      "It sees the whole spiral of cloud over the sea at once",
+      "It can hear the wind from space",
+      "It steers where the storm goes",
+      "It makes the cyclone weaker"
+     ],
+     "a": 0,
+     "why": "From high up, a satellite sees the whole storm and its path far from land. It cannot change the storm. Fishing families add what they feel from the swell.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Same distance. Planet A's moon laps in 2 days, planet B's in 4. Which planet is heavier?",
+     "opts": [
+      "We cannot tell",
+      "B, because its moon takes longer",
+      "They weigh the same",
+      "A, because its moon goes round faster"
+     ],
+     "a": 3,
+     "why": "A stronger pull needs a faster moon to stay at the same distance. So A is heavier. If you chose B, you matched a slow lap with a strong pull.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A scientist wants to test an asteroid rock in a laboratory. Which kind of visit is needed?",
+     "opts": [
+      "A flyby that takes pictures",
+      "A sample return",
+      "An orbiter that maps it",
+      "A rover that only drives"
+     ],
+     "a": 1,
+     "why": "Only a sample return brings a piece home to the Earth. The others can study it from a distance or on the spot, but not in a laboratory.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Quake waves that cannot cross liquid stop arriving on the far side of a planet. What does that suggest?",
+     "opts": [
+      "Quake waves only travel on the near side",
+      "The planet is hollow",
+      "Part of the middle is liquid",
+      "The planet is too cold"
+     ],
+     "a": 2,
+     "why": "One kind of wave, the S wave, cannot travel through liquid. Scientists used this to show that the Earth has a liquid part in the middle.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A rock that fell from the sky is said to come from Mars. What would show this?",
+     "opts": [
+      "Gas trapped inside it matches the air of Mars",
+      "It fell on a hot day",
+      "It is round and red",
+      "It is heavier than other rocks"
+     ],
+     "a": 0,
+     "why": "Tiny bubbles of gas in some meteorites match the air that landers measured on Mars. Colour and weight do not show where a rock came from.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Satellite streaks annoy astronomers, and a village school gains the internet. What does this show?",
+     "opts": [
+      "The sky has room for any number",
+      "Satellites do nothing useful",
+      "Astronomers are wrong",
+      "A good thing can have a cost, and people must weigh both"
+     ],
+     "a": 3,
+     "why": "Both are real. The school gains and the astronomers lose a clear sky. People disagree about how many satellites are too many.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a fair point for sending robots, and not people, to a far world?",
+     "opts": [
+      "A robot notices a strange rock faster than any person",
+      "Robots need no air, water or safe way home, so they cost far less",
+      "A robot can never fail or be lost",
+      "Robots are the only ones that can reach the Moon"
+     ],
+     "a": 1,
+     "why": "People need air, water, food and a safe way home, so a crewed mission costs many times more, and no one dies if a robot fails. A person, though, can notice and act within a minute.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "Satellites, orbits and the ways of visiting a world (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks what a satellite is, what different orbits are for and how the kinds of visit differ.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A satellite goes round the Earth. What pulls it round?",
+       "opts": [
+        "The Moon's gravity",
+        "A push from its rocket every minute",
+        "The Earth's gravity",
+        "The Sun's light"
+       ],
+       "a": 2,
+       "why": "A satellite is held on its orbit by the Earth's pull, with no push needed. The rocket only lifts it and sets its sideways speed.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "A natural satellite is also called a ____.",
+       "a": [
+        "moon"
+       ],
+       "why": "Nature made a moon. People make artificial satellites.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "The space station flies in a low orbit and goes round the Earth about 16 times each day.",
+       "a": true,
+       "why": "True. A lap takes about 92 minutes, and 1,440 minutes in a day divided by 92 is about 16.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "A satellite goes round once in 90 minutes. How many laps does it make in a day of 1,440 minutes?",
+       "a": 16,
+       "why": "1,440 divided by 90 is 16.",
+       "outcome": 2
+      },
+      {
+       "t": "match",
+       "p": "Match each job to the best orbit.",
+       "pairs": [
+        [
+         "Stays over one spot for a roof dish",
+         "The high ring"
+        ],
+        [
+         "Close, sharp pictures of farms",
+         "A low polar orbit"
+        ],
+        [
+         "A phone finding where it is",
+         "A medium orbit with many satellites"
+        ]
+       ],
+       "a": "as given",
+       "why": "The height decides the lap time and the view. A high ring matches the Earth's turn. A low orbit sees close up. A medium orbit holds many satellites.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Which gives a coast village the earliest warning of a cyclone?",
+       "opts": [
+        "A weather satellite and the swell, used together",
+        "The wind, the day before",
+        "The size of the fishing nets",
+        "The colour of the sky only"
+       ],
+       "a": 0,
+       "why": "A satellite sees the storm days away and swell arrives before the wind. Together they give the earliest and surest warning.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put these kinds of visit in order from least to most costly.",
+       "a": [
+        "A flyby",
+        "An orbiter",
+        "A lander",
+        "A sample return"
+       ],
+       "why": "Each step costs more and tells more. A flyby passes once. An orbiter stays. A lander touches down. A sample return brings a piece home.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each clue by the kind of message it is.",
+       "cats": [
+        "Sound or shaking",
+        "Light or radio",
+        "Weight or pull"
+       ],
+       "items": [
+        [
+         "Waves from a quake",
+         "Sound or shaking"
+        ],
+        [
+         "A radar echo",
+         "Light or radio"
+        ],
+        [
+         "A moon's lap round a planet",
+         "Weight or pull"
+        ],
+        [
+         "A picture from a camera",
+         "Light or radio"
+        ],
+        [
+         "The changing gap between two chasing satellites",
+         "Weight or pull"
+        ]
+       ],
+       "a": "as given",
+       "why": "A quake gives waves that shake the ground. Radar and cameras use radio and light. A moon's lap and the gap between chasing satellites show the pull of a mass.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "A laser pulse flies to the Moon, 384,400 kilometres away, and back. Light goes 300,000 kilometres a second. How long?",
+       "opts": [
+        "About 1.3 seconds",
+        "About 2.6 minutes",
+        "About 26 seconds",
+        "About 2.6 seconds"
+       ],
+       "a": 3,
+       "why": "One way takes about 1.3 seconds. There and back takes twice as long, about 2.6 seconds.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "Explain in two sentences why astronauts float on the space station although gravity is still there.",
+       "lines": 3,
+       "a": "Answers vary. The astronauts, the station and everything in it are all falling round the Earth together, so nothing presses on anything else. Gravity at that height is still about nine tenths as strong as on the ground.",
+       "why": "Floating is falling together. Gravity has not gone, and it is what keeps the station in orbit.",
+       "outcome": 1
+      },
+      {
+       "t": "draw",
+       "p": "Draw a satellite on the high ring above the equator, a roof dish pointing at it and the Earth turning below.",
+       "a": "The Earth with a ring above the equator. A satellite on the ring and a dotted line to a roof dish. An arrow shows the Earth turning at the same rate as the lap.",
+       "why": "The satellite goes round once a day, as the Earth turns once a day, so it stays over one place.",
+       "outcome": 2
+      },
+      {
+       "t": "label",
+       "p": "Draw a jar being rolled, shaken and weighed. Label the three clues each test gives.",
+       "a": "Three small pictures of a jar. Rolling shows how things slide or splash. Shaking gives a sound. Weighing gives a number.",
+       "why": "Each test gives a different clue. Only together do they make a good guess.",
+       "outcome": 5
+      },
+      {
+       "t": "perspective",
+       "p": "Should the number of satellites be limited?",
+       "views": [
+        {
+         "who": "Communities that use the internet from satellites",
+         "says": "A hill village or fishing village can reach a teacher or a doctor far away. A limit would cut them off."
+        },
+        {
+         "who": "Astronomers",
+         "says": "Streaks spoil long photographs and radio noise hides faint signals. They want fewer, darker satellites and a say in the rules."
+        }
+       ],
+       "ask": "Can both sides be fair? How would you decide?",
+       "a": "Answers vary. A good answer names a gain and a cost for each side and suggests a fair rule, such as darker satellites and shared limits.",
+       "why": "There is a real trade-off, and countries and companies are still deciding.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Why does a satellite close to the Earth not fall to the ground?",
+       "opts": [
+        "The air holds it up",
+        "It moves sideways so fast that it keeps missing the Earth",
+        "The Moon pulls it up",
+        "It is too light for gravity to pull"
+       ],
+       "a": 1,
+       "why": "Gravity pulls the satellite down all the time. Its sideways speed, about 28,000 kilometres each hour, carries it past the curve of the Earth, so it falls round the Earth and never lands.",
+       "outcome": 1
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Flyby, orbiter, lander, laser.",
+       "a": "Laser",
+       "why": "A flyby, an orbiter and a lander are kinds of visit. A laser is a beam of light.",
+       "outcome": 5
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Weighing planets, fixing places and messages across space (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet uses numbers to weigh a planet by its moon, to fix a place from signal times and to work out delays.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "At the same distance, X's moon laps in half the time of Y's moon. How many times heavier is X?",
+       "opts": [
+        "4 times",
+        "2 times",
+        "Half as heavy",
+        "8 times"
+       ],
+       "a": 0,
+       "why": "The planet's mass goes as 1 divided by the lap time squared. Half the time gives 2 times 2, which is 4 times the mass.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "A satellite's signal takes 0.08 seconds to arrive. Light goes 300,000 kilometres a second. How far is it?",
+       "a": 24000,
+       "why": "0.08 times 300,000 is 24,000 kilometres.",
+       "outcome": 3
+      },
+      {
+       "t": "fill",
+       "p": "A signal covers 72,000 kilometres up and down at 300,000 kilometres a second. The delay is about ____ second.",
+       "a": [
+        "0.24",
+        "0.25"
+       ],
+       "why": "The delay is 72,000 kilometres divided by the speed of 300,000 kilometres a second, which is 0.24. That is about a quarter of a second.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "Two circles on a map fix a spot exactly, and a third circle is not needed.",
+       "a": false,
+       "why": "False. Two circles cross in two places. A third circle picks which one is true.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Why must the clocks on navigation satellites be so exact?",
+       "opts": [
+        "Phones have no clock",
+        "Clocks are the satellites' only job",
+        "Light travels at different speeds",
+        "A billionth of a second is an error of about 30 centimetres"
+       ],
+       "a": 3,
+       "why": "Light goes about 30 centimetres in a billionth of a second. So a small clock error becomes a position error.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each tool to what it measures.",
+       "pairs": [
+        [
+         "A seismometer",
+         "Shaking of the ground from quakes"
+        ],
+        [
+         "Radar",
+         "Echoes of radio waves from a surface"
+        ],
+        [
+         "A moon's lap",
+         "The planet's mass"
+        ],
+        [
+         "Laser ranging",
+         "The distance to a mirror"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each tool gives a different message about a place we cannot stand on.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each fact by whether it is settled or still open.",
+       "cats": [
+        "Settled",
+        "Still open"
+       ],
+       "items": [
+        [
+         "Moons can weigh planets by their laps",
+         "Settled"
+        ],
+        [
+         "The Earth has a liquid outer core",
+         "Settled"
+        ],
+        [
+         "Whether there is life under Europa's ice",
+         "Still open"
+        ],
+        [
+         "How many satellites the sky can safely hold",
+         "Still open"
+        ]
+       ],
+       "a": "as given",
+       "why": "Weighing by laps and the Earth's core are checked in many ways. The other two are unanswered.",
+       "outcome": 7
+      },
+      {
+       "t": "order",
+       "p": "Put these in order from nearest to farthest from the Earth's centre.",
+       "a": [
+        "The space station",
+        "Navigation satellites",
+        "The high ring",
+        "The Moon"
+       ],
+       "why": "The station is 400 kilometres up and the Moon is 384,400 kilometres away. Navigation satellites and the high ring lie in between.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "Solar panels work worse far from the Sun. Why does Jupiter get only about one twenty-seventh of the Earth's sunlight?",
+       "opts": [
+        "The Sun gets dimmer there",
+        "Sunlight spreads out as the square of the distance",
+        "Space is cold",
+        "Jupiter's clouds block it"
+       ],
+       "a": 1,
+       "why": "Jupiter is about 5 times as far from the Sun as the Earth. 5 times 5 is about 25, near the one twenty-seventh. So a spacecraft far out needs another power source.",
+       "outcome": 5
+      },
+      {
+       "t": "count",
+       "p": "A radio message takes 8 minutes each way to Mars. How many minutes until you hear that a rover obeyed?",
+       "a": 16,
+       "why": "Each way takes 8 minutes, so a question and a reply take 8 plus 8, which is 16 minutes.",
+       "outcome": 5
+      },
+      {
+       "t": "write",
+       "p": "Why was Inge Lehmann's work on faint waves important?",
+       "lines": 3,
+       "a": "Answers vary. She studied faint waves that others thought were errors and showed that the Earth has a solid inner core inside the liquid one. She showed that what looks like noise can carry a message.",
+       "why": "Small, odd signals can reveal something new when someone takes them seriously.",
+       "outcome": 6
+      },
+      {
+       "t": "draw",
+       "p": "Draw two chasing satellites over a heavy patch. Show how the first speeds up and the gap changes.",
+       "a": "Two satellites in a line above a patch of ground. The first one is nearer to the heavy patch and speeds up so the gap grows.",
+       "why": "A heavy patch pulls a satellite a little more, so the gap between the two changes. The change maps the pull.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Water is heavy. How could two chasing satellites show that groundwater is falling?",
+       "opts": [
+        "The satellites weigh water",
+        "They photograph wells",
+        "The pull over the place gets a little weaker year by year",
+        "The satellites make rain"
+       ],
+       "a": 2,
+       "why": "Less water means less mass under the satellites, so the pull weakens a little. The gap between the satellites shows this.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Should a spacecraft be cleaned so well that no microbe from the Earth reaches Mars?",
+       "views": [
+        {
+         "who": "COSPAR, the committee that sets planetary protection rules",
+         "says": "If life exists on Mars, microbes from the Earth might harm those living beings or confuse the search for them. Once spoiled, a world cannot be made new."
+        },
+        {
+         "who": "Critics of the cost",
+         "says": "Perfect cleaning is impossible and costs a great deal. It would slow missions, and some scientists think Earth microbes could not survive on Mars anyway."
+        }
+       ],
+       "ask": "Which side would you take, and what would you do to be fair to both?",
+       "a": "Answers vary. A good answer admits that both sides care about science and other worlds, and suggests a middle way such as cleaning to a set level.",
+       "why": "There is no easy answer. A world that may hold life is worth care, and care has costs.",
+       "outcome": 7
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Titan, Io, Europa, Mercury.",
+       "a": "Mercury",
+       "why": "Titan, Io and Europa are moons. Mercury is a planet.",
+       "outcome": 0
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Faulty sums, rovers and the arguments about space (challenge)",
+     "tier": "challenge",
+     "mins": 35,
+     "context": "This sheet asks you to find flaws, plan around delays and weigh two sides of a real argument about space.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A student says a moon's lap does not depend on its planet's mass. What is wrong?",
+       "opts": [
+        "Moons are never pulled at all",
+        "The lap depends only on the moon's mass",
+        "All planets have the same mass",
+        "A heavier planet needs a faster moon at the same distance"
+       ],
+       "a": 3,
+       "why": "The pull sets the speed needed to stay in orbit, so the lap shows the planet's mass. This is how Jupiter was weighed from Io.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "At the same distance, P's moon laps in 6 days and Q's in 3. How many times heavier is Q?",
+       "a": 4,
+       "why": "Half the lap time means 4 times the mass, because mass goes as 1 divided by the lap time squared.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "A satellite on a polar orbit can see every place on the Earth as the Earth turns below it.",
+       "a": true,
+       "why": "True. The orbit stays fixed in space and the Earth turns beneath it, so each lap passes over a new strip.",
+       "outcome": 2
+      },
+      {
+       "t": "mcq",
+       "p": "A navigation phone needs how many satellite distances to fix a place on a flat map?",
+       "opts": [
+        "One",
+        "Three",
+        "Two",
+        "Ten"
+       ],
+       "a": 1,
+       "why": "One distance gives a circle. Two give two places. Three give one. A fourth fixes the phone's clock.",
+       "outcome": 3
+      },
+      {
+       "t": "write",
+       "p": "A rock may have formed in water. Which clues would you join to be surer, and why is one not enough?",
+       "lines": 4,
+       "a": "Answers vary. A good answer joins a picture of the rock, a chemical test on the spot, and a sample returned to the Earth. One message could fit more than one story.",
+       "why": "Two independent clues that agree make a stronger case than one.",
+       "outcome": 6
+      },
+      {
+       "t": "order",
+       "p": "Put these radio delays in order from the shortest to the longest.",
+       "a": [
+        "Radio to the Moon",
+        "Radio to Mars at its nearest",
+        "Radio to Mars at its farthest",
+        "Radio to Voyager 1"
+       ],
+       "why": "The Moon is about 1.3 seconds away. Mars is between about 3 and 22 minutes away. Voyager 1 is more than 20 hours away.",
+       "outcome": 5
+      },
+      {
+       "t": "match",
+       "p": "Match each puzzle to the clue that answers it.",
+       "pairs": [
+        [
+         "How heavy is Jupiter?",
+         "The lap of its moon Io"
+        ],
+        [
+         "Is part of the Earth's middle liquid?",
+         "Quake waves that stop at the far side"
+        ],
+        [
+         "Is groundwater falling?",
+         "The change in the gap between two satellites"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each clue is a message that comes back from a place we cannot reach easily.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "The Mars Climate Orbiter was lost because one team used pounds-force and another newtons. What does it teach?",
+       "opts": [
+        "Mars has no gravity",
+        "Computers should never be used",
+        "Independent teams must check that their units agree",
+        "Orbits cannot be planned"
+       ],
+       "a": 2,
+       "why": "Two sets of numbers did not mean the same thing. A mismatch between messages is a clue to look for an error.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each claim by whether most scientists agree.",
+       "cats": [
+        "Agreed",
+        "Debated"
+       ],
+       "items": [
+        [
+         "Tides heat Io from inside",
+         "Agreed"
+        ],
+        [
+         "A satellite sees a cyclone from above",
+         "Agreed"
+        ],
+        [
+         "The ALH 84001 shapes are fossils",
+         "Debated"
+        ],
+        [
+         "Life could travel between planets in rocks",
+         "Debated"
+        ]
+       ],
+       "a": "as given",
+       "why": "Tides on Io and satellite views are measured. The fossil claim is mostly doubted, and the travel of life between planets is still open.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "Is it right to power far spacecraft with plutonium?",
+       "views": [
+        {
+         "who": "Space agencies that build RTGs",
+         "says": "The plutonium is sealed in strong cases designed to survive a rocket explosion. Without it, the Voyagers and others could not have flown."
+        },
+        {
+         "who": "Campaigners against nuclear power in space",
+         "says": "They worry about accidents at launch or on return and ask for more use of solar power where possible."
+        }
+       ],
+       "ask": "What would you want to know before deciding?",
+       "a": "Answers vary. A good answer asks how likely an accident is, how big the harm could be, and which missions truly cannot use solar power.",
+       "why": "Both sides care about safety. They weigh a rare risk against a missed discovery.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Why might a fisherwoman's swell and a satellite picture seem to disagree, and what would you do?",
+       "lines": 4,
+       "a": "Answers vary. They show different parts of one storm. If they differ, check each one again, ask what each can and cannot see, and look for a third clue.",
+       "why": "A mismatch is a clue. Neither is perfect, so the two together are stronger.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw the four ways of visiting a world: a flyby, an orbiter, a lander and a sample return. Write what each can tell.",
+       "a": "Four small pictures. A flyby passes once and takes a few hours of pictures. An orbiter circles and maps the whole world. A lander touches down, digs and listens. A sample return brings a piece home for laboratories.",
+       "why": "Each kind of visit tells more and costs more than the one before.",
+       "outcome": 5
+      },
+      {
+       "t": "count",
+       "p": "A probe is 12 radio minutes away. How many minutes pass between sending a command and seeing its result?",
+       "a": 24,
+       "why": "12 minutes to get there and 12 minutes for the reply is 24 minutes.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Which of these is NOT an artificial satellite?",
+       "opts": [
+        "The Moon",
+        "Aryabhata",
+        "Sputnik 1",
+        "Rohini"
+       ],
+       "a": 0,
+       "why": "Sputnik 1, Aryabhata and Rohini were built by people and launched on rockets. The Moon is a natural satellite, which nature made.",
+       "outcome": 0
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Cassini, Huygens, Voyager 2, Pragyan.",
+       "a": "Pragyan",
+       "why": "Cassini, Huygens and Voyager 2 visited planets or moons beyond the Moon. Pragyan is a small rover that drove on the Moon.",
+       "outcome": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "How do you weigh a planet without a scale?",
+     "a": "Time its moon."
+    },
+    {
+     "j": "What kind of music do geologists on Mars like?",
+     "a": "Rock."
+    },
+    {
+     "j": "Why do mission planners love squared paper?",
+     "a": "It keeps their plans on the grid."
+    },
+    {
+     "j": "How does an astronaut organise a party in space?",
+     "a": "She plan-ets."
+    },
+    {
+     "j": "Why is a call to Mars like sending a letter?",
+     "a": "You may wait up to 22 minutes for the reply."
+    },
+    {
+     "j": "Why do astronauts on the space station never miss a sunrise?",
+     "a": "They see 16 of them every day."
+    },
+    {
+     "j": "Why does an astronaut never trip in orbit?",
+     "a": "Everything around her is falling at the same pace."
+    },
+    {
+     "j": "Why do mission engineers put all their questions in one message to Mars?",
+     "a": "Because the answer takes longer than the joke."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "If you had only one of the four missions, which would you choose for a sealed jar, and why?",
+    "A fisherwoman reads the swell and a satellite reads the cloud. Which would you trust, and what would you do if they disagreed?",
+    "What would a call with a friend on Mars be like if each reply took 8 minutes?",
+    "What place in your own home could you learn about only by listening to it?",
+    "Should the sky be shared equally among countries and companies? What rule would you suggest?",
+    "Would you send a person or a robot to Mars first? Give one reason for each side."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 28
+  }
+ ]
+}

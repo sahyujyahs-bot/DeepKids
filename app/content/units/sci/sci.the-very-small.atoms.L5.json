@@ -25,7 +25,7 @@
   {
    "concept": "Some things push or pull each other without touching, and the cause is called electric charge",
    "status": "defined",
-   "definition": "Electric charge is something that matter can carry. Things that carry charge push or pull on each other without touching.",
+   "definition": "Electric charge is something that things can carry. Things that carry charge push or pull on each other without touching.",
    "description": "Rub a plastic pen hard on dry hair. Now hold the pen just above some small bits of paper. The bits jump up to the pen before the pen touches them. Something reached across the gap. Think also of a plastic slide in a park on a dry day. You slide down, touch the metal rail, and feel a tiny shock. Both have one cause. The rubbing left something extra on the pen, and on you. We call it electric charge. Charge is not a powder or a liquid. Nobody can pour it into a cup. We know charge only by what it does. A thing that carries charge pushes or pulls other things without touching them.",
    "examples": [
     "A plastic pen or comb rubbed on dry hair lifts tiny bits of paper. The bits jump to the pen across a gap.",
@@ -216,7 +216,7 @@
    "concept": "The space around a charge is not idle: a field fills it",
    "status": "defined",
    "definition": "A field is how a push or pull reaches out into the space around a thing. Every charge has an electric field around it, strong nearby and weak far away.",
-   "description": "The pen pulled the paper across a gap. Nothing touched the paper. So what carried the pull? Scientists answer with the idea of a field. A field is the reach of a push or pull, spread through the space around a thing. Around a charged pen there is an electric field. The field is strong close to the pen and weak far away. Put a bit of paper anywhere in that space, and the paper is pulled. Michael Faraday began work as a bookbinder's apprentice in London. From the 1830s he drew fields as lines spreading out through space. Inside an atom, the electric field of the nucleus fills all the room out to the electrons. So the part of an atom with no pieces in it is still full of field.",
+   "description": "The pen pulled the paper across a gap. Nothing touched the paper. So what carried the pull? Scientists answer with the idea of a field. A field is the reach of a push or pull, spread through the space around a thing. Around a charged pen there is an electric field. The field is strong close to the pen and weak far away. Put a bit of paper anywhere in that space, and the paper is pulled. Scientists draw a field as lines spreading out from the charge, close together where the field is strong. Inside an atom, the electric field of the nucleus fills all the room out to the electrons. So the part of an atom with no pieces in it is still full of field.",
    "examples": [
     "Iron filings shaken on paper over a magnet line up in curves. They show the field of the magnet, a close relative of the electric field.",
     "Hair that lifts towards a charged balloon shows where the balloon's electric field reaches.",
@@ -524,7 +524,7 @@
    "examples": [
     "By mass, the Sun is about three-quarters hydrogen and about one quarter helium.",
     "Light from a far galaxy shows the same pattern of hydrogen colours, all shifted towards red by the stretching of space.",
-    "A pinch of common salt turns a gas flame yellow, because of its sodium atoms. This is one to watch when a grown-up is cooking, and not one to try."
+    "Some street lamps glow a deep yellow. They hold sodium gas, and the yellow is sodium's own colour."
    ],
    "perspectives": [
     {
@@ -806,7 +806,7 @@
    "Home trials not yet done: a hair wound 30 times should give a coil of about 1.5 to 3 millimetres, the dotted beans should give 6 to 14 dot-up in 20 tosses, and the map scale of 2 kilometres for an atom with a 2 centimetre proton. The oil drop values in the activity are made-up round multiples of 1.6.",
    "Added in the rewrite and written from memory, to check: Charles du Fay 1733 (two kinds of electricity, named after glass and resin); Benjamin Franklin naming positive and negative in the 1740s; Harvey Fletcher's account in Physics Today, 1982; Pauli 1925 and Dyson and Lenard 1967 on why matter is solid; Faraday's start as a bookbinder's apprentice and his lines of force from the 1830s; Newton's unease about action at a distance; Maxwell in the 1860s.",
    "Also to check: 'a few million atoms cross one millimetre'; the strong pull being about a hundred times the electric push inside a nucleus; the Stanford bounce tests from 1968 and the 1990 Nobel Prize; Fermi 1934; Chien-Shiung Wu 1957 with Lee and Yang; signs of four-quark groups from about 2003; Binnig and Rohrer 1981 and Eigler's 35 xenon atoms in 1989; Nagaoka 1904; Margaret Todd suggesting 'isotope' at a dinner; Saha working in Calcutta in 1920; Russell at Princeton in 1929.",
-   "The yellow flame from salt is described as something to notice while a grown-up cooks. No child is asked to try it."
+   "The deep-yellow street lamp is described as a sodium lamp (older low-pressure sodium type); a parent may confirm which lamps near home are of that kind."
   ],
   "flashcard_words": [
    "electric charge",

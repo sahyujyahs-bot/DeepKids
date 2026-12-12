@@ -91,13 +91,13 @@
   },
   {
    "term": "Impairment",
-   "meaning": "A part of the body or mind that works in a different way from most, such as a missing limb or low vision. It describes a body, and is not a fault of the person.",
+   "meaning": "A part of the body or mind that works in a different way from most, such as a missing limb or low vision, which describes a body and is no fault of the person.",
    "example": "Sheetal Devi, a Paralympic medallist and world champion, was born without arms. She is the expert on how her own body works.",
    "art": "A girl drawing a bow with her foot while sitting on a stool."
   },
   {
    "term": "Social model of disability",
-   "meaning": "The idea that people are disabled less by their bodies than by a world built without them in mind. The world can change.",
+   "meaning": "The idea that people are disabled less by their bodies than by a world built without them in mind, a world that can change.",
    "example": "A school with a ramp and a teacher who signs removes barriers, without changing any child.",
    "art": "A school door with steps on one side and a ramp on the other."
   },
@@ -901,30 +901,13 @@
        ]
       }
      ]
-    },
-    {
-     "id": "s5",
-     "mins": 8,
-     "context": "Now you give the tools a second job.",
-     "do": "Move all 20 peas again, but now you may take as many at a time as you like. Use only the spoon, then only the tweezers. One try each. Write both times.",
-     "say": "Last time the spoon moved one pea at a time. Now it may scoop. Does the best tool change when the job changes?",
-     "kid": "Move all 20 peas with the spoon, then with the tweezers. Write both times.",
-     "ask": [
-      {
-       "q": "Which tool won the second job, and why?",
-       "good": [
-        "The spoon, because it scoops many peas at once.",
-        "The same tool can win one job and lose another."
-       ]
-      }
-     ]
     }
    ]
   },
   {
    "id": "e2",
    "title": "Notebook Mind: do notes change what you remember?",
-   "mins": 35,
+   "mins": 34,
    "days": 1,
    "context": "In this experiment, you learn two lists of 12 kitchen words. For the first list, you know you must remember it. For the second, you write the list in a notebook and are told the notebook will stay with you. Then a parent takes the notebook away and gives a surprise test. You compare the two.",
    "question": "Do you remember fewer words when you think a notebook is keeping them for you?",

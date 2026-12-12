@@ -1,0 +1,25 @@
+{
+ "unit": "sci.the-very-small.atoms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "Electric charge is something that things can carry. Things that carry charge push or pull on each other without touching."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The pen pulled the paper across a gap. Nothing touched the paper. So what carried the pull? Scientists answer with the idea of a field. A field is the reach of a push or pull, spread through the space around a thing. Around a charged pen there is an electric field. The field is strong close to the pen and weak far away. Put a bit of paper anywhere in that space, and the paper is pulled. Scientists draw a field as lines spreading out from the charge, close together where the field is strong. Inside an atom, the electric field of the nucleus fills all the room out to the electrons. So the part of an atom with no pieces in it is still full of field."
+  },
+  {
+   "op": "set",
+   "path": "explanations.22.examples.2",
+   "value": "Some street lamps glow a deep yellow. They hold sodium gas, and the yellow is sodium's own colour."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.6",
+   "value": "The deep-yellow street lamp is described as a sodium lamp (older low-pressure sodium type); a parent may confirm which lamps near home are of that kind."
+  }
+ ]
+}

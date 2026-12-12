@@ -1,0 +1,10 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Draw a flyby, an orbiter, a lander and a sample return. Write what each can tell."
+  }
+ ]
+}

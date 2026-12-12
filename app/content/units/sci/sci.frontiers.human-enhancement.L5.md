@@ -27,8 +27,8 @@
 - **Cochlear implant**: A device with a microphone behind the ear and a thin wire in the inner ear that passes electric signals to the hearing nerve. *e.g.* A family may talk with doctors and with Deaf adults before deciding about a cochlear implant.
 - **Deaf community**: People who are deaf and share a sign language and a culture of their own. *e.g.* Many members of the Deaf community see being Deaf as a way of life, not as something broken.
 - **Lived expertise**: Knowledge that comes from living in a particular body every day, which no measurement from outside fully replaces. *e.g.* A wheelchair user in Bengaluru knows which kerbs and lifts in her area work.
-- **Impairment**: A part of the body or mind that works in a different way from most, such as a missing limb or low vision. It describes a body, and is not a fault of the person. *e.g.* Sheetal Devi, a Paralympic medallist and world champion, was born without arms. She is the expert on how her own body works.
-- **Social model of disability**: The idea that people are disabled less by their bodies than by a world built without them in mind. The world can change. *e.g.* A school with a ramp and a teacher who signs removes barriers, without changing any child.
+- **Impairment**: A part of the body or mind that works in a different way from most, such as a missing limb or low vision, which describes a body and is no fault of the person. *e.g.* Sheetal Devi, a Paralympic medallist and world champion, was born without arms. She is the expert on how her own body works.
+- **Social model of disability**: The idea that people are disabled less by their bodies than by a world built without them in mind, a world that can change. *e.g.* A school with a ramp and a teacher who signs removes barriers, without changing any child.
 - **Brain implant**: A small set of fine wires placed on or in the brain that picks up its tiny electric signals and passes them to a computer. *e.g.* A paralysed person moves a cursor on a screen with a brain implant.
 - **Gene therapy**: Changing genes in some cells of one person to treat an illness, in a way that is not passed to children. *e.g.* Editing blood-making cells treats sickle cell disease in one person.
 - **Gene variant**: A version of a gene that differs from the common one and may change how a body works. *e.g.* Eero Mantyranta's family carries a variant that makes extra red blood cells.
@@ -388,12 +388,7 @@ Nila pushed her glasses up and opened her notebook. She wrote: Everyone uses som
   *Parent says:* Last time the spoon moved one pea at a time. Now it may scoop. Does the best tool change when the job changes?  
   *Child mode:* Move all 20 peas with the spoon, then with the tweezers. Write both times.
   - Ask: Which tool won the second job, and why? (good: The spoon, because it scoops many peas at once.; The same tool can win one job and lose another.)
-- **s5 (8 min)**  
-  *Parent does:* Move all 20 peas again, but now you may take as many at a time as you like. Use only the spoon, then only the tweezers. One try each. Write both times.  
-  *Parent says:* Last time the spoon moved one pea at a time. Now it may scoop. Does the best tool change when the job changes?  
-  *Child mode:* Move all 20 peas with the spoon, then with the tweezers. Write both times.
-  - Ask: Which tool won the second job, and why? (good: The spoon, because it scoops many peas at once.; The same tool can win one job and lose another.)
-### e2 · Notebook Mind: do notes change what you remember? (35 min)
+### e2 · Notebook Mind: do notes change what you remember? (34 min)
 - **question:** Do you remember fewer words when you think a notebook is keeping them for you?
 - **predict:** Will you remember more words from the first list or the second? Write your guess and the reason you think so.
 - **fair test:** Both lists have 12 words of the same kind, read out at the same speed. You get two minutes with each list. You wait five minutes before each test and do the same kind of puzzle while you wait. Next time, swap the order of the lists or use new word lists, to see whether the order mattered.

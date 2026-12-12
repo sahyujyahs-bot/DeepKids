@@ -49,7 +49,7 @@
   },
   {
    "term": "Weight",
-   "meaning": "A number that says how much one input counts. A big weight means that input matters a lot.",
+   "meaning": "A number that says how much one input counts, so that a big weight means the input matters a lot.",
    "example": "If smell has weight 2 and softness has weight 1, smell counts twice as much.",
    "art": "Two saucers, one with two beans and one with one bean."
   },
@@ -109,7 +109,7 @@
   },
   {
    "term": "Training data",
-   "meaning": "The examples used to set a network's weights. Whatever is missing from them is missing from the network.",
+   "meaning": "The examples used to set a network's weights, so that whatever is missing from them is missing from the network.",
    "example": "A speech program trained mostly on one accent makes more mistakes with other speakers.",
    "art": "A pile of labelled photographs."
   },

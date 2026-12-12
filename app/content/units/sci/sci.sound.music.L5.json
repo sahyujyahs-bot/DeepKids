@@ -798,184 +798,214 @@
  },
  "terms": [
   {
-   "term": "Pitch",
-   "meaning": "How high or low a note sounds. It is set by the frequency.",
-   "example": "A thin string gives a higher pitch than a thick one.",
-   "art": "A high note and a low note drawn as fast and slow waves."
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A ghungroo rings because its metal shell shakes.",
+   "art": "A ghungroo with shake marks."
   },
   {
    "term": "Frequency",
-   "meaning": "The number of vibrations each second. It is counted in hertz.",
+   "meaning": "The number of shakes in one second, counted in hertz.",
    "example": "A string that shakes 220 times each second has a frequency of 220 hertz.",
-   "art": "A string vibrating with a clock showing one second."
+   "art": "Crests passing a post with a clock."
   },
   {
    "term": "Hertz",
-   "meaning": "A unit that counts how many times something happens each second.",
+   "meaning": "The unit for frequency: one hertz is one shake each second.",
    "example": "A note of 440 hertz shakes 440 times each second.",
-   "art": "A tuning fork with 440 beside it."
+   "art": "A tuning fork next to the number 440."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a note sounds. More shakes each second give a higher pitch.",
+   "example": "A short, tight rubber band gives a higher pitch than a long, loose one.",
+   "art": "A high note and a low note on a staircase."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, heat up or change.",
+   "example": "A struck string has energy of movement that it hands on to the air as sound.",
+   "art": "A swinging bell with sound lines."
   },
   {
    "term": "Octave",
-   "meaning": "A doubling of pitch. In Indian music, it is the jump from sa to the upper sa.",
-   "example": "A child and a grown-up can sing the same song an octave apart.",
-   "art": "A string and a half-length string, with the higher note marked."
+   "meaning": "The jump between a note and one with twice its frequency. In Indian music it is the jump from sa to the upper sa.",
+   "example": "A string of 220 hertz and one of 440 hertz are an octave apart.",
+   "art": "Two notes on a staircase, one twice the other."
   },
   {
    "term": "Tension",
-   "meaning": "How tightly a string is pulled.",
-   "example": "A veena string pulled tighter gives a higher note.",
-   "art": "A string pulled tight between two pegs."
-  },
-  {
-   "term": "Bar",
-   "meaning": "A stiff straight piece of something, held at one end or both, that rings when struck or flicked.",
-   "example": "A ruler held over a table edge is a bar.",
-   "art": "A ruler pinned at one end, free at the other."
+   "meaning": "How tightly a string is pulled. A tighter string gives a higher note.",
+   "example": "Turning the peg of a veena string tighter raises its note.",
+   "art": "A veena peg with an arrow showing the turn."
   },
   {
    "term": "Stiffness",
    "meaning": "How hard something is to bend.",
-   "example": "A short ruler is harder to bend than a long one.",
-   "art": "Two rulers of different length, one bending more."
-  },
-  {
-   "term": "Square root",
-   "meaning": "A number that gives the first number when multiplied by itself. The square root of 16 is 4, because 4 times 4 is 16.",
-   "example": "The square root of 9 is 3.",
-   "art": "A 4 by 4 grid of squares."
+   "example": "A short stub of a ruler is harder to bend than the whole ruler.",
+   "art": "A ruler being bent by a finger."
   },
   {
    "term": "Ratio",
    "meaning": "How many times bigger one number is than another. The ratio of 440 to 220 is 2.",
-   "example": "A ratio of 2 for pitch is one octave.",
+   "example": "The ear hears a step of ratio 2 as one octave.",
    "art": "Two bars, one twice as long as the other."
+  },
+  {
+   "term": "Equal temperament",
+   "meaning": "A tuning in which each of the twelve steps multiplies the frequency by the same number, about 1.0595.",
+   "example": "A harmonium tuned this way plays a tune from any key with the same shape.",
+   "art": "Twelve equal steps on a staircase."
+  },
+  {
+   "term": "Shruti",
+   "meaning": "A small step of pitch in old Indian writing on music, finer than the twelve steps of a harmonium.",
+   "example": "Old writers on music spoke of 22 shrutis in an octave.",
+   "art": "A staircase with small steps between the big ones."
   },
   {
    "term": "Scale",
    "meaning": "A set of notes picked from the twelve steps of an octave, with a pattern of gaps between them.",
    "example": "Sa re ga ma pa dha ni is a scale of seven notes.",
-   "art": "A ladder with seven rungs."
+   "art": "Dots along a line with numbers for the gaps."
   },
   {
    "term": "Komal",
-   "meaning": "A lowered form of a note in Indian music. It is one step lower than the usual form.",
+   "meaning": "A lowered form of a note in Indian music, a step below the usual form.",
    "example": "Komal re is a little lower than re.",
-   "art": "A note on a ladder moved one rung down."
+   "art": "A note dropping one step."
   },
   {
    "term": "Tivra",
-   "meaning": "The raised form of ma in Indian music. It is one step higher than the usual form.",
+   "meaning": "The raised form of ma in Indian music.",
    "example": "Tivra ma is a little higher than ma.",
-   "art": "A note on a ladder moved one rung up."
+   "art": "A note rising one step."
   },
   {
    "term": "Raga",
-   "meaning": "A set of notes and a way of using them, which gives a piece of Indian music its own feel.",
-   "example": "Each raga has its own notes and its own mood.",
-   "art": "A singer with notes floating above her."
+   "meaning": "A set of notes and a way of using them, with favourite phrases and slides, that gives a piece of Indian music its own feel.",
+   "example": "Bilawal and Bhoopali are ragas of Hindustani music.",
+   "art": "A singer with a tambura and a few phrases drawn in the air."
   },
   {
    "term": "Pentatonic",
    "meaning": "A scale of five notes in an octave.",
-   "example": "The five black keys of a piano make a pentatonic scale.",
-   "art": "A piano with five black keys marked."
+   "example": "The five black keys of a harmonium make a pentatonic scale.",
+   "art": "Five dots in an octave."
   },
   {
    "term": "Melakarta",
    "meaning": "One of the 72 parent scales of Carnatic music, from which ragas are traced.",
-   "example": "Dheerasankarabharanam is one of the 72 melakartas.",
-   "art": "A tree with a parent scale at the root."
+   "example": "Sankarabharanam is one of the 72 melakartas.",
+   "art": "A tree with seventy-two roots."
   },
   {
-   "term": "Tala",
-   "meaning": "A repeating cycle of beats in Indian music, with claps and waves that mark where you are.",
-   "example": "Adi tala has 8 beats.",
-   "art": "A circle of dots with the first one marked."
+   "term": "Thaat",
+   "meaning": "One of ten families into which Hindustani music sorts its ragas.",
+   "example": "Bilawal is a thaat.",
+   "art": "A family tree of ragas."
   },
   {
-   "term": "Sam",
-   "meaning": "The first beat of a tala cycle. A phrase usually ends by landing on it.",
-   "example": "The tabla player's third phrase lands on sam.",
-   "art": "A circle of beat dots with the first one starred."
-  },
-  {
-   "term": "Tihai",
-   "meaning": "A pattern in which a phrase is played three times, with rests between, to land exactly on the first beat of the cycle.",
-   "example": "A phrase of 2 beats and rests of 1 beat land on sam in a cycle of 8.",
-   "art": "Three small blocks with gaps between, ending at the circle's start."
-  },
-  {
-   "term": "Gati",
-   "meaning": "In Carnatic music, the number of parts into which each beat is split.",
-   "example": "Tisra gati splits each beat into three parts.",
-   "art": "A beat drawn as a box divided into three."
-  },
-  {
-   "term": "Konnakol",
-   "meaning": "Speaking drum syllables aloud, such as ta ka di mi, to count and play rhythms.",
-   "example": "A drummer says 'ta ka di mi' to practise four strokes in a beat.",
-   "art": "A drummer with speech marks above her head."
-  },
-  {
-   "term": "Pallavi",
-   "meaning": "The returning first part of a Carnatic song, which the singer comes back to after each other part.",
-   "example": "After each verse, the singer comes back to the pallavi.",
-   "art": "A song drawn as a path that keeps returning to its start."
-  },
-  {
-   "term": "Chord",
-   "meaning": "Two or more notes played together.",
-   "example": "A guitar plays a chord when several strings are strummed.",
-   "art": "Three notes stacked on a line."
-  },
-  {
-   "term": "Overtone",
-   "meaning": "A faint higher note that rings along with the main note in most instruments and voices.",
-   "example": "A string sounds its main note and several overtones.",
-   "art": "A string with a big wave and small waves inside it."
-  },
-  {
-   "term": "Roughness",
-   "meaning": "A rapid flutter in a sound's loudness, which the ear hears as a rough quality.",
-   "example": "Two notes very close in pitch make a flutter that sounds rough.",
-   "art": "A wobbling line of loudness."
+   "term": "Drone",
+   "meaning": "A steady note held behind a melody.",
+   "example": "A tambura plays a drone behind a singer through a whole concert.",
+   "art": "A tambura with a steady line of sound."
   },
   {
    "term": "Tambura",
-   "meaning": "A drone instrument with four strings, played to give a steady background note for singing.",
+   "meaning": "A long-necked instrument with four strings that plays a drone behind a singer.",
    "example": "A singer starts a song with the hum of a tambura beside her.",
-   "art": "A long-necked string instrument with a round body."
+   "art": "A tambura with four strings."
   },
   {
    "term": "Veena",
    "meaning": "A long-necked Indian string instrument with frets, played by plucking.",
    "example": "The Thanjavur veena is made in Thanjavur in Tamil Nadu.",
-   "art": "A veena resting on a player's lap."
+   "art": "A veena with frets and strings."
+  },
+  {
+   "term": "Chord",
+   "meaning": "Two or more notes played together.",
+   "example": "A guitar plays a chord when several strings are strummed.",
+   "art": "Three notes stacked on a staff."
+  },
+  {
+   "term": "Beat",
+   "meaning": "One steady tap of the count that keeps the time of a piece of music.",
+   "example": "You tap your foot once for each beat of a song.",
+   "art": "A foot tapping in time."
+  },
+  {
+   "term": "Tala",
+   "meaning": "A repeating count of beats in Indian music, with claps and waves that mark where you are.",
+   "example": "Adi tala has 8 beats.",
+   "art": "A hand showing a clap and three finger counts."
+  },
+  {
+   "term": "Sam",
+   "meaning": "The first beat of a tala cycle, where a phrase usually ends.",
+   "example": "A tihai ends with its last stroke on sam.",
+   "art": "A circle of beats with the first one marked."
+  },
+  {
+   "term": "Gati",
+   "meaning": "In Carnatic music, the number of equal parts into which each beat is split.",
+   "example": "Tisra gati splits each beat into three.",
+   "art": "A beat split into three strokes."
+  },
+  {
+   "term": "Konnakol",
+   "meaning": "Speaking drum syllables aloud, such as ta ka di mi, to count and play rhythms.",
+   "example": "A drummer says 'ta ka di mi' to practise four strokes in a beat.",
+   "art": "A mouth saying syllables beside a drum."
+  },
+  {
+   "term": "Tihai",
+   "meaning": "A ending in which a phrase is played three times so that the last stroke lands exactly on sam.",
+   "example": "A phrase of 3 beats played three times with no rest lands on sam in a cycle of 8.",
+   "art": "Three phrases and a dot on sam."
+  },
+  {
+   "term": "Mora",
+   "meaning": "The Carnatic name for a three-fold ending, like a tihai.",
+   "example": "A mora ends a piece by landing on the first beat of the cycle.",
+   "art": "Three short phrases and an arrow to the first beat."
+  },
+  {
+   "term": "Pallavi",
+   "meaning": "The returning first part of a Carnatic song, which the singer comes back to after each other part.",
+   "example": "After each verse, the singer returns to the pallavi.",
+   "art": "A song map with arrows back to the first part."
+  },
+  {
+   "term": "Charanam",
+   "meaning": "A later part of a Carnatic kriti, after which the singer returns to the pallavi.",
+   "example": "A kriti can have one or more charanams.",
+   "art": "A song map with a second part."
+  },
+  {
+   "term": "Mukhda",
+   "meaning": "The returning first part of a Hindi film song.",
+   "example": "After each antara, the song returns to the mukhda.",
+   "art": "A song map with arrows back to the first part."
+  },
+  {
+   "term": "Roughness",
+   "meaning": "A fast flutter in loudness, between about 30 and 150 times each second, which the ear hears as rough.",
+   "example": "Two notes very close in pitch make a flutter that sounds rough.",
+   "art": "A wave with a very fast wobble in its height."
   },
   {
    "term": "Rasa",
    "meaning": "A lasting mood that art can bring to a listener, such as love, wonder or calm. The idea is from old Indian writing on art.",
-   "example": "A song of calm gives a listener the rasa of peace.",
-   "art": "A face showing a calm smile."
+   "example": "A song of calm can bring the rasa of peace.",
+   "art": "A face with a calm smile and a ring of glow."
   },
   {
-   "term": "Pressure",
-   "meaning": "How hard something pushes on a surface. A pressure cooker keeps steam pushing on its walls.",
-   "example": "When you press a balloon, the air inside pushes back on the rubber.",
-   "art": "A balloon pressed between two hands."
-  },
-  {
-   "term": "Energy",
-   "meaning": "What lets things move, heat up or change. There is no final definition of it. A swinging bell has it, and hands it on to the air as sound.",
-   "example": "A struck string has energy of movement that it hands on to the air as sound.",
-   "art": "A swinging string passing its movement to the air."
-  },
-  {
-   "term": "Vibration",
-   "meaning": "A quick back-and-forth shaking, such as a plucked string or a tabla skin makes.",
-   "example": "Touch a ringing bell lightly and you can feel it buzz. The buzz is its vibration.",
-   "art": "A tabla skin blurring as it shakes."
+   "term": "Sangita",
+   "meaning": "The old Indian word for singing, playing instruments and dancing, all three together.",
+   "example": "Sangita is wider than the English word music.",
+   "art": "A singer, a player and a dancer together."
   }
  ],
  "experiments": [
@@ -1286,7 +1316,7 @@
     {
      "id": "a1s2",
      "mins": 10,
-     "do": "Make a phrase of two beats, such as clap-clap. Play it, rest for one beat, play it again, rest for one beat, and play it a third time. Count how many beats that takes in all. If it does not land on sam, change the rest and try again.",
+     "do": "Make a phrase of three beats, such as clap-clap-clap. Play it three times in a row with no rest. Count the beats: that is 9. In a cycle of 8, beat 9 is sam of the next cycle, so the last stroke lands on sam. Try a phrase of two beats with a rest of one beat. Count how many beats it takes, and say if it lands on sam.",
      "say": "A phrase, a rest, a phrase, a rest, a phrase. Where does the last beat land?",
      "kid": "Clap a two-beat phrase three times with a one-beat rest between. Count the beats.",
      "adult": false,
@@ -1302,7 +1332,7 @@
     {
      "id": "a1s3",
      "mins": 7,
-     "do": "Now try a cycle of 10 beats. Keep a phrase of 2 beats. Work out how long each rest must be to land on sam. Write the sum 3 times the phrase plus 2 times the rest, and see if it equals 10.",
+     "do": "Now try a cycle of 10 beats. Keep a phrase of 3 beats and work out how long each rest must be to land on sam. The strokes and rests must add to 11, the cycle plus one. Write the sum 3 times the phrase plus 2 times the rest, and see if it equals 11.",
      "say": "If the phrase stays the same and the cycle is longer, what must change?",
      "kid": "Find the rest that fits a 10-beat cycle. Check with a sum.",
      "adult": false,
@@ -1866,6 +1896,7 @@
      "kind": "cards",
      "title": "13 cycle cards",
      "items": [
+      "Cycle of 7 beats. Land on sam.",
       "Cycle of 8 beats. Land on sam.",
       "Cycle of 9 beats. Land on sam.",
       "Cycle of 10 beats. Land on sam.",
@@ -1877,8 +1908,7 @@
       "Cycle of 16 beats. Land on sam.",
       "Cycle of 17 beats. Land on sam.",
       "Cycle of 18 beats. Land on sam.",
-      "Cycle of 19 beats. Land on sam.",
-      "Cycle of 21 beats. Land on sam."
+      "Cycle of 20 beats. Land on sam."
      ]
     },
     {
@@ -1912,11 +1942,11 @@
    "rules": [
     "Lay the 4 phrase cards and the 4 rest cards face up in the middle. Shuffle the 13 cycle cards and put them face down in a pile.",
     "A round begins when the top cycle card is turned over. Everyone looks at the length of the cycle.",
-    "A phrase is played three times, with a rest after the first and after the second. So the total is 3 times the phrase, plus 2 times the rest. This must equal the cycle length.",
-    "Race to lay one phrase card and one rest card side by side that make the sum equal the cycle. Say the sum aloud, for example '3 times 4, plus 2 times 2, is 16'.",
+    "A phrase is played three times, with a rest after the first and after the second. The last stroke must land on sam, the beat after the cycle ends. So 3 times the phrase, plus 2 times the rest, must equal the cycle length plus 1.",
+    "Race to lay one phrase card and one rest card side by side that make the sum come to the cycle plus 1. Say the sum aloud, for example, for a cycle of 15: '3 times 4, plus 2 times 2, is 16'.",
     "The first player with a correct pair scores 2 points. Any other player who finds a different correct pair before the round ends scores 1 point.",
     "If you lay a pair and the sum is wrong, you sit out the rest of that round. If nobody finds a pair after one minute, the round has no winner.",
-    "A rest of 0 beats is allowed, and means the phrases follow each other with no gap. The cards for 12 and for 15 beats each have two correct pairs. Every other cycle card has exactly one.",
+    "A rest of 0 beats is allowed, and means the phrases follow each other with no gap. The cards for 11 and for 14 beats each have two correct pairs. Every other cycle card has exactly one.",
     "Play 8 rounds. The player with the most points wins. If points are tied, the tied players share the win."
    ],
    "flow": [
@@ -1933,7 +1963,7 @@
      "id": "g1s2",
      "mins": 15,
      "do": "Play 8 rounds. Turn over a cycle card, and race to lay a phrase card and a rest card that fit. Say the sum aloud. Score as in the rules.",
-     "say": "Three phrases and two rests must come to the whole cycle. Which pair works?",
+     "say": "Turn over a cycle card and add 1. Does 3 times the phrase plus 2 times the rest give that number?",
      "kid": "Turn over a cycle card. Race to find a pair that fits.",
      "adult": false,
      "ask": [
@@ -1966,10 +1996,16 @@
    "context": "This sheet checks that you can say what halving does to a string and a ruler. It also asks you to hear steps as ratios and sort sounds as pleasant or unpleasant.",
    "items": [
     {
-     "t": "count",
-     "p": "A string of 40 centimetres gives 300 hertz. Stopped at 20 centimetres, it gives ____ hertz.",
-     "a": "600",
-     "why": "Halving the length doubles the pitch, so 300 × 2 = 600 hertz.",
+     "t": "mcq",
+     "p": "Band A shakes 300 times each second and band B shakes 200. Which statement is right?",
+     "opts": [
+      "B has the higher pitch",
+      "A has the higher frequency and the higher pitch",
+      "A has the lower frequency",
+      "Both have the same pitch"
+     ],
+     "a": 1,
+     "why": "More shakes each second is a higher frequency, and a higher frequency sounds higher in pitch.",
      "outcome": 0
     },
     {
@@ -1977,13 +2013,13 @@
      "p": "A flute is cut to half its length, with the same width. How does its note change?",
      "opts": [
       "It rises by two octaves",
-      "It rises by one octave",
+      "It stays the same",
       "It falls by one octave",
-      "It stays the same"
+      "It rises by one octave"
      ],
-     "a": 1,
+     "a": 3,
      "why": "Air columns follow a rule like a string. Half the length gives double the pitch, which is one octave.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "fill",
@@ -1993,14 +2029,14 @@
       "four"
      ],
      "why": "A ruler fixed at one end rings four times as fast when its free length is halved. That is two octaves.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "Halving a ruler's free length has the same effect on its pitch as halving a string.",
      "a": false,
      "why": "A string's pitch doubles. A ruler's pitch rises four times. The rule belongs to the thing that rings.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "order",
@@ -2012,20 +2048,20 @@
       "880 hertz"
      ],
      "why": "Each is double the one before, so they are one octave apart.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "A piano's keys are equally spaced. Why are the frequencies not equally spaced?",
      "opts": [
-      "Pianos are built wrongly",
+      "Ears hear equal steps when pitch is multiplied",
       "Higher strings are thicker",
       "Low keys are quieter",
-      "Ears hear equal steps when pitch is multiplied"
+      "Pianos are built wrongly"
      ],
-     "a": 3,
+     "a": 0,
      "why": "Each octave doubles the pitch, so the hertz added grows with each step. The key spacing matches what ears hear.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "write",
@@ -2033,7 +2069,7 @@
      "lines": 3,
      "a": "A good answer says that every note is multiplied by the same number. So every step keeps its size to the ear, because the ear counts ratios.",
      "why": "Ears hear steps by how many times the pitch is multiplied, so the tune is kept.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2058,7 +2094,7 @@
      ],
      "a": "as given",
      "why": "Each word names part of how an octave is divided and used.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "sort",
@@ -2091,34 +2127,51 @@
      ],
      "a": "as given",
      "why": "Steady, smooth sounds are usually pleasant. Jagged, rough, piercing ones usually are not. There are many exceptions.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "mcq",
      "p": "Which question helps you sort a sound as pleasant or unpleasant?",
      "opts": [
-      "Is it steady or jagged?",
-      "Is it loud or quiet only?",
       "Is it old or new?",
+      "Is it loud or quiet only?",
+      "Is it steady or jagged?",
       "Is it high or low only?"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Steadiness, smoothness, sharpness and clarity are what the sound itself does. Loudness alone does not settle it.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "A loud sound is always unpleasant.",
      "a": false,
      "why": "A loud temple drum can be pleasant if it is steady and clear. A soft scratch can be unpleasant if it is jagged.",
-     "outcome": 4
+     "outcome": 6
     },
     {
-     "t": "write",
-     "p": "Name one sound that you like and one that you do not. Say what each sound does, and what you feel.",
-     "lines": 3,
-     "a": "Answers vary. A good answer names two sounds. It describes each as steady, jagged, smooth, rough, soft or piercing, and mentions the moment or a memory.",
-     "why": "Pleasantness comes from the sound and from the listener.",
+     "t": "match",
+     "p": "Match each returning part to its song.",
+     "pairs": [
+      [
+       "Pallavi",
+       "The returning part of a Carnatic kriti"
+      ],
+      [
+       "Mukhda",
+       "The returning part of a Hindi film song"
+      ],
+      [
+       "Anupallavi",
+       "The part that follows the pallavi"
+      ],
+      [
+       "Antara",
+       "A verse between the returns in a film song"
+      ]
+     ],
+     "a": "as given",
+     "why": "A returning part gives a song a home. Carnatic and film songs use different names for the parts.",
      "outcome": 5
     },
     {
@@ -2137,27 +2190,27 @@
      "ask": "Which would you choose? What example would help you decide?",
      "a": "Answers vary. A strong answer sees that some features of sound affect most listeners and that memory, mood and choice change how a sound feels. Neither view is complete.",
      "why": "Both have a point. Features of the sound matter, and so do the listener and the moment.",
-     "outcome": 5
+     "outcome": 6
     },
     {
      "t": "mcq",
      "p": "A cycle of 8 beats is counted 4, then 2, then 2. How many groups is that?",
      "opts": [
       "Two groups",
-      "Four groups",
       "Three groups",
+      "Four groups",
       "Eight groups"
      ],
-     "a": 2,
+     "a": 1,
      "why": "4 plus 2 plus 2 makes 8 beats in three groups.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "draw",
      "p": "Draw 8 beats as dots in a circle. Mark sam and show the cycle starting again.",
      "a": "A circle of 8 dots, one marked as the first beat, with an arrow going round the circle and back to the first dot.",
      "why": "A cycle is a count that goes round and starts again at sam.",
-     "outcome": 3
+     "outcome": 4
     }
    ]
   },
@@ -2173,7 +2226,7 @@
      "p": "A string sounds 110 hertz. Stopped at one quarter of its length, it sounds ____ hertz.",
      "a": "440",
      "why": "A quarter of the length is two halvings. Each doubles the pitch, so 110 × 4 = 440.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "mcq",
@@ -2186,7 +2239,7 @@
      ],
      "a": 0,
      "why": "Halving a bar's free length multiplies its pitch by 4, so 90 × 4 = 360. If you chose 180, you used the string rule.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "write",
@@ -2194,16 +2247,14 @@
      "lines": 3,
      "a": "A good answer names a ruler, a bar, or a xylophone bar. It says that a bar fixed at one end rises four times when halved, so the rule belongs to strings and air columns.",
      "why": "A rule belongs to the kind of thing it was found for.",
-     "outcome": 0
+     "outcome": 1
     },
     {
-     "t": "fill",
-     "p": "Two octaves above 200 hertz is ____ hertz.",
-     "a": [
-      "800"
-     ],
-     "why": "One octave doubles to 400. A second octave doubles to 800.",
-     "outcome": 1
+     "t": "count",
+     "p": "A rubber band shakes 220 times each second. How many times does it shake in 10 seconds?",
+     "a": "2200",
+     "why": "Frequency is shakes each second, so 220 × 10 = 2,200 shakes.",
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2216,14 +2267,14 @@
      ],
      "a": 2,
      "why": "Both double the pitch, so both are one octave. But 440 to 880 adds 440 hertz and 110 to 220 adds only 110.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "truefalse",
      "p": "To move a song up, add the same number of hertz to every note.",
      "a": false,
      "why": "That would squash the steps. The tune is kept by multiplying every note by the same number.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "match",
@@ -2248,27 +2299,27 @@
      ],
      "a": "as given",
      "why": "A scale is a pattern of gaps. The pattern decides the feel, and the start note decides where it sits.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
      "p": "A 3-beat phrase plays 3 times with 1-beat rests between. When does the third phrase end?",
      "opts": [
       "After 9 beats",
-      "After 10 beats",
+      "After 11 beats",
       "After 12 beats",
-      "After 11 beats"
+      "After 10 beats"
      ],
-     "a": 3,
+     "a": 1,
      "why": "Three phrases take 9 beats, and two rests take 2 more, so it is 11 in all. If you chose 9, you forgot the rests.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "count",
-     "p": "A 14-beat cycle, a phrase of 4 beats, and two equal rests that land on sam. Each rest is ____ beats.",
+     "p": "In a 10-beat cycle, a 3-beat phrase plays three times with equal rests, ending on sam. Each rest is ____ beats.",
      "a": "1",
-     "why": "Three phrases take 12 beats. The two rests share the other 2, so each is 1.",
-     "outcome": 3
+     "why": "The strokes and rests must add to the cycle plus one, which is 11. Three phrases take 9 beats, so the two rests share 2 beats and each is 1.",
+     "outcome": 4
     },
     {
      "t": "write",
@@ -2276,27 +2327,27 @@
      "lines": 3,
      "a": "A good answer says that 3 plus 3 has two long groups, which rock. 2 plus 2 plus 2 has three short groups, which march. The total and the speed are the same, and the grouping gives the feel.",
      "why": "The pattern of groups, and not only the total, gives a rhythm its feel.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "odd",
      "p": "Which is the odd one out: a tambura hum, a cat's purr, a flute note, a brake squeal?",
      "a": "A brake squeal",
      "why": "The first three are steady and smooth. A brake squeal is rough and piercing.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "mcq",
      "p": "A soft, rough sound and a loud, smooth sound. Which statement is true?",
      "opts": [
       "The loud one is always worse",
-      "Loudness alone does not settle what is pleasant",
+      "Rough sounds are always loud",
       "The soft one is always better",
-      "Rough sounds are always loud"
+      "Loudness alone does not settle what is pleasant"
      ],
-     "a": 1,
+     "a": 3,
      "why": "A soft rough sound can be unpleasant and a loud smooth one pleasant. Several features of the sound matter.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "perspective",
@@ -2314,7 +2365,7 @@
      "ask": "Which would you choose? What test would help?",
      "a": "Answers vary. A strong answer says that nobody has a final explanation for why music exists. Each view has some evidence, and none is proven.",
      "why": "Several ideas are argued. None has been proven, and each has some evidence.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2322,14 +2373,14 @@
      "lines": 3,
      "a": "A good answer says that an alarm must be hard to ignore, so an unpleasant sound does its job. On the other side, a sound that is always bothering people can be tuned out, or can harm hearing if too loud.",
      "why": "A sound can be good for its job and unpleasant to hear.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "draw",
      "p": "Draw a ladder of four equal rungs for 110, 220, 440 and 880 hertz. Write the hertz added at each step.",
      "a": "A ladder with equal-looking rungs, labelled 110, 220, 440 and 880. The steps add 110, 220 and 440 hertz.",
      "why": "The ladder of steps looks equal to the ear, though the hertz added grows each time.",
-     "outcome": 1
+     "outcome": 2
     }
    ]
   },
@@ -2346,19 +2397,19 @@
      "opts": [
       "About 48 times each second",
       "About 96 times each second",
-      "Roughly 192 times each second",
-      "Roughly 384 times each second"
+      "Roughly 384 times each second",
+      "Roughly 192 times each second"
      ],
-     "a": 2,
+     "a": 3,
      "why": "24 to 6 centimetres is two halvings. Each multiplies the pitch by 4, so 12 × 16 = 192.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "count",
      "p": "Halving a ruler multiplies its pitch by 4. At 16 centimetres it is 20 hertz. What is it at 4 centimetres?",
      "a": "320",
      "why": "16 to 4 is two halvings, so the pitch is 20 × 16 = 320 hertz.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "write",
@@ -2366,14 +2417,14 @@
      "lines": 3,
      "a": "A good answer says that pitch goes with one over the length squared. To double the pitch, the length must shrink by a factor whose square is one half, which is about 0.7. So a bar for the next octave up is about 0.7 times as long, not half.",
      "why": "The pitch of a bar depends on the square of its length.",
-     "outcome": 0
+     "outcome": 1
     },
     {
      "t": "truefalse",
      "p": "Our ears hear 100 to 200 hertz as the same size of step as 1,000 to 2,000 hertz.",
      "a": true,
      "why": "Both double the pitch. The ear counts ratios, so both are one octave.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "order",
@@ -2385,20 +2436,20 @@
       "440 to 880 hertz"
      ],
      "why": "Compare the ratios: about 1.06, 1.12, 1.5 and 2. A bigger ratio sounds like a bigger step.",
-     "outcome": 1
+     "outcome": 2
     },
     {
      "t": "mcq",
      "p": "A scale begins on a different note but keeps its gaps. What changes?",
      "opts": [
-      "The pattern of the gaps",
+      "The pitch of every note, not the pattern",
       "The number of notes",
       "The total of the gaps",
-      "The pitch of every note, not the pattern"
+      "The pattern of the gaps"
      ],
-     "a": 3,
+     "a": 0,
      "why": "A scale is a pattern of gaps, so moving the start moves each note by the same ratio and keeps the pattern.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "fill",
@@ -2407,28 +2458,28 @@
       "3"
      ],
      "why": "The gaps must add to 12. 2 + 2 + 3 + 2 = 9, so the last gap is 3.",
-     "outcome": 2
+     "outcome": 3
     },
     {
      "t": "mcq",
-     "p": "A 12-beat cycle holds a 2-beat phrase played 3 times with equal rests. How long is each rest?",
+     "p": "In a 16-beat cycle, a 3-beat phrase plays three times with equal rests, ending on sam. How long is each rest?",
      "opts": [
-      "3 beats",
-      "1 beat",
       "2 beats",
-      "4 beats"
+      "3 beats",
+      "4 beats",
+      "1 beat"
      ],
-     "a": 0,
-     "why": "Three phrases take 6 beats. The two rests share the other 6, so each is 3.",
-     "outcome": 3
+     "a": 2,
+     "why": "The strokes and rests must add to 17, the cycle plus one. Three phrases take 9 beats, so the two rests share 8 beats and each is 4.",
+     "outcome": 4
     },
     {
      "t": "write",
      "p": "Explain why a tihai's landing feels like arriving, and what would happen if a rest was a beat too long.",
      "lines": 3,
-     "a": "A good answer says that the listener feels the cycle, so the third phrase is expected to end on sam. A rest a beat too long would make the phrase end one beat after sam, so the landing is missed and the pattern feels unfinished.",
+     "a": "A good answer says that the listener feels the cycle, so the third phrase is expected to end on sam. If one rest were a beat too long, the last stroke would fall one beat after sam. The landing is missed and the pattern feels unfinished.",
      "why": "The sum must come out exactly, or the ear feels the miss.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "perspective",
@@ -2446,27 +2497,27 @@
      "ask": "Which would you choose? Could both be right?",
      "a": "Answers vary. A strong answer says that each view has a good point. A designer might use a sound that only reaches the right people, or a softer pattern.",
      "why": "Both have a point. An alarm has a job, and a good design also thinks of those it should not bother.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "A soft sound cannot be unpleasant.",
      "a": false,
      "why": "A soft scratch of a fork on a plate can be unpleasant because it is jagged. Loudness is only one thing.",
-     "outcome": 4
+     "outcome": 6
     },
     {
      "t": "mcq",
-     "p": "A friend says, 'Music is a language everyone understands the same way.' Which fact argues against it?",
+     "p": "Which fact from the lesson shows that a taste for notes sounded together is partly learned?",
      "opts": [
-      "Many cultures use beats",
-      "One tune can mean joy in one place, sadness in another",
-      "Some features are shared",
-      "Babies notice beats"
+      "Every tune uses all twelve positions",
+      "Indian music uses a drone, and Western music uses chords",
+      "A string doubles its pitch when halved",
+      "Babies keep time to a beat"
      ],
      "a": 1,
-     "why": "Meaning is learned as well as felt. Shared features do not mean shared meanings.",
-     "outcome": 5
+     "why": "Peoples who grew up with different music like different combinations of notes. So the taste is shaped by what we hear as well as by the sound.",
+     "outcome": 7
     },
     {
      "t": "write",
@@ -2474,21 +2525,21 @@
      "lines": 3,
      "a": "Answers vary. A good answer says that there is no agreed definition of music. It asks if music needs a maker with a plan, or if any sound listened to as music counts. The answer depends on the definition.",
      "why": "Without an agreed definition, the answer depends on what we mean by music.",
-     "outcome": 5
+     "outcome": 7
     },
     {
      "t": "draw",
      "p": "Draw a cycle of 8 beats grouped 3 plus 3 plus 2. Show the groups as boxes and mark the claps.",
      "a": "Eight beat marks in a row, split into boxes of 3, 3 and 2. A clap is marked at the start of each box, and the first is marked sam.",
      "why": "The grouping gives a pattern of 3, 3 and 2 within the 8 beats.",
-     "outcome": 3
+     "outcome": 4
     },
     {
      "t": "odd",
      "p": "Odd one out when halved: a string, an air column, a drum skin, a bar fixed at one end?",
      "a": "A bar fixed at one end",
      "why": "The first three follow the rule that half the length doubles the pitch. The bar raises its pitch four times.",
-     "outcome": 0
+     "outcome": 1
     }
    ]
   }
@@ -2496,16 +2547,29 @@
  "quiz": [
   {
    "t": "mcq",
+   "p": "Rubber band A shakes 250 times each second, and band B shakes 400 times. Which statement is true?",
+   "opts": [
+    "A has the higher pitch",
+    "B has the higher frequency and the higher pitch",
+    "B has the lower frequency",
+    "Both have the same pitch"
+   ],
+   "a": 1,
+   "why": "More shakes each second is a higher frequency, and a higher frequency sounds as a higher pitch.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
    "p": "A string plays 150 hertz. It is stopped at its middle, so half of it shakes. What note does it play?",
    "opts": [
     "75 hertz",
     "225 hertz",
-    "300 hertz",
-    "600 hertz"
+    "600 hertz",
+    "300 hertz"
    ],
-   "a": 2,
-   "why": "Halving a string's length doubles its pitch. If you chose 75, you halved the pitch instead of doubling it.",
-   "outcome": 0
+   "a": 3,
+   "why": "Halving a string's length doubles its frequency. If you chose 75, you halved the pitch instead of doubling it.",
+   "outcome": 1
   },
   {
    "t": "mcq",
@@ -2517,142 +2581,103 @@
     "About 80 times each second"
    ],
    "a": 0,
-   "why": "A bar fixed at one end rings four times as fast when its free length is halved. A string would give 20, but a ruler is not a string.",
-   "outcome": 0
+   "why": "A ruler fixed at one end flaps four times as fast when its free length is halved. A string would give 20, but a ruler is not a string.",
+   "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "A ruler's free length is halved twice. How many times higher is the pitch now?",
-   "opts": [
-    "4 times",
-    "8 times",
-    "2 times",
-    "16 times"
-   ],
-   "a": 3,
-   "why": "Each halving multiplies a ruler's pitch by 4, so two halvings give 4 times 4, which is 16. If you chose 4, you counted only one halving.",
-   "outcome": 0
-  },
-  {
-   "t": "mcq",
-   "p": "Which pair of jumps sounds like the same size of step?",
+   "p": "Which pair of jumps sounds like steps of the same size?",
    "opts": [
     "220 to 440, and 440 to 660",
-    "220 to 440, and 330 to 660",
     "100 to 200, and 900 to 1,000",
+    "220 to 440, and 330 to 660",
     "220 to 440, and 220 to 330"
    ],
-   "a": 1,
-   "why": "Ears hear the same step when the pitch is multiplied by the same number. Both of the first pair double the pitch. Adding the same hertz does not give the same step.",
-   "outcome": 1
+   "a": 2,
+   "why": "Ears hear the same step when the pitch is multiplied by the same number. Both jumps in the correct pair double the pitch. Adding the same hertz does not give the same step.",
+   "outcome": 2
   },
   {
    "t": "mcq",
    "p": "A song is sung once low and once high, and it is the same tune. Why?",
    "opts": [
     "Every note has the same hertz added",
+    "Every note is multiplied by the same number",
     "Every note is equally loud",
-    "Every note lasts the same time",
-    "Every note is multiplied by the same number"
-   ],
-   "a": 3,
-   "why": "Hearing counts ratios. Each note is multiplied by the same number, so each step keeps its size. Adding the same hertz would change the tune.",
-   "outcome": 1
-  },
-  {
-   "t": "mcq",
-   "p": "A scale has the steps 2, 2, 3, 2, 3. What do they add up to, and what does it mean?",
-   "opts": [
-    "12, so it fills exactly one octave",
-    "5, one for each note only",
-    "10, one note short of an octave",
-    "24, which is two octaves"
-   ],
-   "a": 0,
-   "why": "Twelve steps lead from one sa to the next sa. A scale whose gaps add to 12 spans exactly one octave. If you chose 5, you counted notes and not steps.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "Two scales have the same step pattern but start on different notes. What is true?",
-   "opts": [
-    "They are completely different scales",
-    "They have the same notes",
-    "They have the same feel, with every note moved",
-    "They cannot be sung by the same person"
-   ],
-   "a": 2,
-   "why": "A scale is a pattern of gaps, not a set of fixed notes. Moving the start moves every note and keeps the pattern.",
-   "outcome": 2
-  },
-  {
-   "t": "mcq",
-   "p": "A 12-beat cycle has a 4-beat phrase played 3 times with no rest. Where does the last phrase end?",
-   "opts": [
-    "Two beats after the first beat",
-    "Exactly on the first beat",
-    "In the middle of the cycle",
-    "It does not end"
+    "Every note lasts the same time"
    ],
    "a": 1,
-   "why": "Three phrases of 4 beats make 12 beats, which is the whole cycle. So the third ends exactly where the cycle began.",
+   "why": "Hearing counts ratios. If each note is multiplied by the same number, every step keeps its size. Adding the same hertz would change the tune.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A scale has the gaps 2, 2, 3, 2, 3. What do they add up to, and what does that mean?",
+   "opts": [
+    "5, one for each note only",
+    "10, one note short of an octave",
+    "24, which is two octaves",
+    "12, so it fills exactly one octave"
+   ],
+   "a": 3,
+   "why": "Twelve steps lead from one sa to the next sa. A scale whose gaps add to 12 spans exactly one octave. If you chose 5, you counted notes and not steps.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A cycle has 14 beats. A phrase of 2 beats is played 3 times with equal rests. How long is each rest?",
+   "p": "A cycle has 8 beats. A 3-beat phrase is played three times, with no rest. Where does the last stroke fall?",
+   "opts": [
+    "On sam, the first beat of the next cycle",
+    "On beat 8, the end of the cycle",
+    "In the middle of the cycle",
+    "Two beats after sam"
+   ],
+   "a": 0,
+   "why": "Three phrases of 3 beats make 9 beats. Sam is the beat after the 8th, which is beat 9, so the last stroke lands on sam.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In a 12-beat cycle, a 3-beat phrase plays three times with equal rests, ending on sam. How long is each rest?",
    "opts": [
     "1 beat",
     "3 beats",
     "2 beats",
     "4 beats"
    ],
-   "a": 3,
-   "why": "Three phrases take 6 beats. The two rests must share the other 8 beats, so each is 4.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "Six beats are counted 3 plus 3, and then 2 plus 2 plus 2, at the same speed. What is true?",
-   "opts": [
-    "They fill the same time but feel different",
-    "The second is faster",
-    "The first has more beats",
-    "One of them is out of time"
-   ],
-   "a": 0,
-   "why": "Both have 6 beats at the same speed. The grouping gives the feel, so 3 plus 3 rocks and 2 plus 2 plus 2 marches.",
-   "outcome": 3
-  },
-  {
-   "t": "mcq",
-   "p": "A flute note and a chalk squeak are equally loud. The squeak is usually less pleasant. What best explains it?",
-   "opts": [
-    "The squeak is louder",
-    "The squeak is lower",
-    "The squeak is jagged and piercing, not smooth and steady",
-    "The squeak lasts longer"
-   ],
    "a": 2,
-   "why": "Loudness is only one thing. A sound's steadiness, smoothness and sharpness also count.",
+   "why": "The strokes and rests must add to the cycle plus one, which is 13. Three phrases take 9 beats, so the two rests share 4 beats and each is 2.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A smoke alarm is made rough and piercing on purpose. Why?",
+   "p": "In a Carnatic kriti, which part does the singer return to after the other parts?",
    "opts": [
-    "So that it is pleasant to hear",
-    "So that it is hard to ignore",
-    "So that it is quiet",
-    "So that it is cheap to make"
+    "The anupallavi",
+    "The pallavi",
+    "The charanam",
+    "The antara"
    ],
    "a": 1,
-   "why": "An alarm has a job to do. A sound that is hard to ignore wakes people. An unpleasant sound can be a sound doing its job.",
-   "outcome": 4
+   "why": "After each part the singer comes back to the pallavi, which gives the song a home.",
+   "outcome": 5
   },
   {
    "t": "mcq",
-   "p": "A song is lovely on your own speaker, but a trouble from a neighbour at 3 am. What does this show?",
+   "p": "A flute note and a chalk squeak are equally loud. Why is the squeak usually less pleasant?",
+   "opts": [
+    "It is louder",
+    "It is lower",
+    "It lasts longer",
+    "It is jagged and piercing, not smooth and steady"
+   ],
+   "a": 3,
+   "why": "Loudness is only one thing. How steady, smooth, soft-edged and clear a sound is also counts.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A song is lovely on your own speaker but a trouble from a neighbour at 3 am. What does this show?",
    "opts": [
     "Pleasantness also depends on the listener, the moment and choice",
     "The song became louder at night",
@@ -2661,20 +2686,20 @@
    ],
    "a": 0,
    "why": "The same sound can feel different when you chose it, when you are tired, or when it is the wrong time. So pleasantness is partly in the sound and partly in the listener.",
-   "outcome": 5
+   "outcome": 6
   },
   {
    "t": "mcq",
-   "p": "Scientists have no agreed definition of music. What is a fair thing to say about a koel's call?",
+   "p": "Scientists have no agreed definition of music. What is a fair thing to say about a magpie-robin's dawn song?",
    "opts": [
     "It is music because it has a pattern",
-    "A bird's call cannot be music",
-    "Scientists have proved it is music",
-    "Whether it is music depends on who is asked and what is meant"
+    "A bird's song cannot be music",
+    "Whether it is music depends on what we mean by music",
+    "Scientists have proved it is music"
    ],
-   "a": 3,
-   "why": "Some people say music needs a maker with a plan, and others say any organised sound is music. Nobody has an agreed line.",
-   "outcome": 5
+   "a": 2,
+   "why": "Some say music needs a mind that organised the sound, and others say any sound heard as music is music. Nobody has an agreed line.",
+   "outcome": 7
   }
  ],
  "spotted": [
@@ -2736,8 +2761,8 @@
    "a": "An octave, and a happy singer."
   },
   {
-   "j": "Why does the xylophone bar always get asked to the party?",
-   "a": "It always brings the right note."
+   "j": "Why does a five-note scale never cause a quarrel?",
+   "a": "It has no one-step gaps, so no two notes stand too close together."
   },
   {
    "j": "Why did the school bell get a five at half past three and a one at eight?",
@@ -2749,15 +2774,15 @@
   },
   {
    "j": "What is a tabla player's favourite sum?",
-   "a": "Three phrases plus two rests equals sam."
+   "a": "Three phrases plus two rests equals the cycle plus one."
   },
   {
    "j": "How do you make a five-note scale sound smooth?",
    "a": "Leave out the one-step notes, and nobody will tread on anybody's toes."
   },
   {
-   "j": "Why did the girl count to sixteen before the last drum stroke?",
-   "a": "She wanted to land on sam and not on anyone's toes."
+   "j": "Why did the girl count to seventeen before her last drum stroke?",
+   "a": "Sam is the beat after sixteen, and she wanted to land on it."
   }
  ],
  "maths": [
@@ -2780,9 +2805,9 @@
    "why_maths": "Repeated halving is repeated multiplying, and a pattern that doubles each time grows far faster than a pattern that adds."
   },
   {
-   "problem": "In a cycle of 16 beats, a phrase of P beats plays three times with a rest of g beats between. Find every whole number pair that lands on sam, with P from 1 to 6 and g from 0 to 6.",
-   "answer": "P = 2 with g = 5, and P = 4 with g = 2.",
-   "explain": "3P + 2g must equal 16. P = 2 gives 6 + 2g = 16, so g = 5. P = 4 gives 12 + 2g = 16, so g = 2. P = 3 would need g = 3.5, which is not a whole number.",
+   "problem": "In a cycle of 16 beats, a phrase of P beats plays three times with a rest of g beats between. The last stroke must land on sam. Find every whole number pair, with P from 1 to 6 and g from 0 to 6.",
+   "answer": "P = 3 with g = 4, and P = 5 with g = 1.",
+   "explain": "3P + 2g must equal 17, the cycle plus one. P = 3 gives 9 + 2g = 17, so g = 4. P = 5 gives 15 + 2g = 17, so g = 1. P = 1 would need g = 7, which is out of range. Even values of P need 2g to be odd, which is impossible.",
    "math_unit": "math.fractions.fractions-of-a-whole.L5",
    "how": "g1",
    "context": "This problem searches for tihai fits, as in the Land on Sam game.",
@@ -2978,7 +3003,7 @@
     "Ears count how many times the pitch is multiplied."
    ],
    [
-    "Twelve equal steps lead from one sa to the next.",
+    "One sa and the next are twelve equal steps apart.",
     true,
     "Each step multiplies the pitch by the same number, and twelve steps make a double."
    ],
@@ -2990,7 +3015,7 @@
    [
     "A tihai lands on sam only by luck.",
     false,
-    "It lands when three phrases and two rests add up to the cycle."
+    "It lands when three phrases and two rests add up to the cycle plus one."
    ],
    [
     "A loud sound is always unpleasant.",

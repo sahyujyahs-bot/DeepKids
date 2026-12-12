@@ -1,0 +1,110 @@
+{
+ "unit": "sci.the-very-small.molecules.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "That outer electrons make the bonds is agreed throughout chemistry. The lesson on elements says why atoms in one column of the table have the same number of outer electrons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Graphene is a single flat sheet of carbon, one atom thick. In 2004 Andre Geim and Konstantin Novoselov at Manchester peeled it from graphite with sticky tape, and they shared the 2010 Nobel Prize in Physics."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "A bond in a molecule stretches and shrinks once in about 10 femtoseconds. So a bond that breaks in 200 femtoseconds has stretched only about 20 times before it lets go."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "What is the difference between an enzyme's pocket and a crowded bus?",
+    "a": "On the bus everyone bumps and nothing happens. In the pocket, every bump is aimed right."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Who really makes the sweetness in a chewed roti?",
+    "a": "The enzyme in your own saliva, and nobody ever says thank you to it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Build a table of at most 30 straws and clay balls. It must hold a light notebook or paperback 20 centimetres up, and not wobble or tip. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.2",
+   "value": "The notebook must be held at least 20 centimetres up."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.3",
+   "value": "The table must stay standing when you press the notebook gently."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.2",
+   "value": "Hang the notebook from a pyramid and stand it on one corner."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.2.item",
+   "value": "a light notebook or paperback"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.2.art",
+   "value": "A table of straws and triangles holding a light notebook or paperback above a floor with a ruler beside it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup.2.caption",
+   "value": "3. Build a table that holds a notebook 20 centimetres up."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Now solve the problem. Build a table of at most 30 straws and clay balls. It must hold a light notebook or paperback 20 centimetres up and not tip when you press the notebook. Count your straws. A straw is about 20 centimetres long. To go higher, push the end of one straw into the end of another, and count them as 2."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.say",
+   "value": "Design a table that holds a notebook 20 centimetres up with at most 30 straws. Use what you learned about shapes. How many straws did you use?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.kid",
+   "value": "Build a table of 30 straws that holds a notebook 20 centimetres up."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Build a pyramid with 4 clay balls and 6 straws. All faces are triangles. Press on the top. Does it wobble? Compare with the cube. Then add straws across the faces of the cube, as diagonals, and press again. A diagonal is about 1.4 times an edge. So ask a grown-up to cut 12 straws to 10 centimetres for the cube's edges, and 6 straws to 14 centimetres for the diagonals."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0",
+   "value": {
+    "item": "drinking straws, about 40",
+    "qty": 40,
+    "buy": "b-straws"
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.3",
+   "value": "Added in the rewrite and written from memory, to check: Pasteur sorting mirror-image crystals in 1848; the two forms of carvone smelling of spearmint and of caraway; Kathleen Lonsdale 1929 on the flat benzene ring; Dorothy Hodgkin's penicillin and vitamin B12 structures and her 1964 Nobel Prize; Rosalind Franklin and Raymond Gosling's 1952 X-ray picture; the 2024 Nobel Prize in Chemistry for Hassabis and Jumper; living cells using 20 kinds of amino acid; about 400 kinds of working smell receptor in people; and the enzyme pocket 'lowering the hill'."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is an engineering problem. A frame must hold up a light book without wobbling. You find that a frame made of triangles stays rigid, as the four-cornered pyramid of a methane molecule does."
+  }
+ ]
+}

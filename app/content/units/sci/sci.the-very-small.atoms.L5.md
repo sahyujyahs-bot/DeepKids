@@ -67,7 +67,7 @@
 
 ## Explanations
 ### Some things push or pull each other without touching, and the cause is called electric charge · *defined*
-**Definition:** Electric charge is something that matter can carry. Things that carry charge push or pull on each other without touching.
+**Definition:** Electric charge is something that things can carry. Things that carry charge push or pull on each other without touching.
 
 Rub a plastic pen hard on dry hair. Now hold the pen just above some small bits of paper. The bits jump up to the pen before the pen touches them. Something reached across the gap. Think also of a plastic slide in a park on a dry day. You slide down, touch the metal rail, and feel a tiny shock. Both have one cause. The rubbing left something extra on the pen, and on you. We call it electric charge. Charge is not a powder or a liquid. Nobody can pour it into a cup. We know charge only by what it does. A thing that carries charge pushes or pulls other things without touching them.
 - e.g. A plastic pen or comb rubbed on dry hair lifts tiny bits of paper. The bits jump to the pen across a gap.
@@ -149,7 +149,7 @@ If atoms are nearly all empty room, why does your hand not sink into a table? Th
 ### The space around a charge is not idle: a field fills it · *defined*
 **Definition:** A field is how a push or pull reaches out into the space around a thing. Every charge has an electric field around it, strong nearby and weak far away.
 
-The pen pulled the paper across a gap. Nothing touched the paper. So what carried the pull? Scientists answer with the idea of a field. A field is the reach of a push or pull, spread through the space around a thing. Around a charged pen there is an electric field. The field is strong close to the pen and weak far away. Put a bit of paper anywhere in that space, and the paper is pulled. Michael Faraday began work as a bookbinder's apprentice in London. From the 1830s he drew fields as lines spreading out through space. Inside an atom, the electric field of the nucleus fills all the room out to the electrons. So the part of an atom with no pieces in it is still full of field.
+The pen pulled the paper across a gap. Nothing touched the paper. So what carried the pull? Scientists answer with the idea of a field. A field is the reach of a push or pull, spread through the space around a thing. Around a charged pen there is an electric field. The field is strong close to the pen and weak far away. Put a bit of paper anywhere in that space, and the paper is pulled. Scientists draw a field as lines spreading out from the charge, close together where the field is strong. Inside an atom, the electric field of the nucleus fills all the room out to the electrons. So the part of an atom with no pieces in it is still full of field.
 - e.g. Iron filings shaken on paper over a magnet line up in curves. They show the field of the magnet, a close relative of the electric field.
 - e.g. Hair that lifts towards a charged balloon shows where the balloon's electric field reaches.
 - e.g. The pull of the Earth on a falling mango is described by a field too, the Earth's field of gravity.
@@ -267,7 +267,7 @@ A lone neutron changes in about 15 minutes. Does a proton ever fall apart? Watch
 How can anyone know what a star is made of? The answer lies in the electrons. Heat hydrogen gas, and its electron jumps between set levels. Each jump gives out light of one exact colour. One of hydrogen's colours is a red at 656 nanometres. A nanometre is one millionth of a millimetre. No other element gives that same set of colours. Spread sunlight into a rainbow, and the mark of hydrogen is there at 656 nanometres. Spread the light of a galaxy billions of years away, and the same pattern appears. So atoms there are built like atoms here, from the same counted pieces. The colours of a star's light also tell how hot the star is, and which elements it holds.
 - e.g. By mass, the Sun is about three-quarters hydrogen and about one quarter helium.
 - e.g. Light from a far galaxy shows the same pattern of hydrogen colours, all shifted towards red by the stretching of space.
-- e.g. A pinch of common salt turns a gas flame yellow, because of its sodium atoms. This is one to watch when a grown-up is cooking, and not one to try.
+- e.g. Some street lamps glow a deep yellow. They hold sodium gas, and the yellow is sodium's own colour.
 - **Meghnad Saha, born near Dhaka, working in Calcutta, 1920:** He showed that the colours in a star's light depend on how hot the star is, because heat strips electrons off atoms. His equation let astronomers turn starlight into counts of atoms.
 - **Cecilia Payne, a young astronomer at Harvard, 1925:** She used Saha's equation on the light of many stars and found that stars are mostly hydrogen and helium. Senior astronomers thought this impossible, and she wrote in her thesis that the result was probably not real.
 - **Henry Norris Russell at Princeton, 1929:** He had doubted Payne's result. Four years later he reached the same answer by another method, and said that she had found it first.

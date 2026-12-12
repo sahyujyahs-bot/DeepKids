@@ -1,0 +1,1249 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Density",
+     "meaning": "How much mass is packed into a space, so that water holds 1 gram in each cubic centimetre.",
+     "example": "The Sun's core is about 150 times as dense as water.",
+     "art": "Two boxes of the same size, one with many dots and one with few."
+    },
+    {
+     "term": "Mass",
+     "meaning": "The amount of matter in a thing, and the Sun holds the mass of about 3.33 lakh Earths.",
+     "example": "A tonne is 1,000 kilograms of mass.",
+     "art": "A balance with a small ball and a much larger ball."
+    },
+    {
+     "term": "Billion",
+     "meaning": "A thousand million, which is 100 crore.",
+     "example": "In 4.6 billion years the Sun has turned about 100 Earths' worth of mass into light.",
+     "art": "A stack of a thousand blocks, each block standing for a million."
+    },
+    {
+     "term": "Gravity",
+     "meaning": "The pull that all things have on each other, and big things pull harder.",
+     "example": "Gravity pulls the Sun's outer layers inward.",
+     "art": "Arrows pointing from the Sun's outside towards its middle."
+    },
+    {
+     "term": "Atom",
+     "meaning": "A tiny building block of all matter, with a heavy centre and light particles around it.",
+     "example": "Hydrogen and helium are different atoms.",
+     "art": "A small ball with a dark centre and a hazy cloud."
+    },
+    {
+     "term": "Nucleus",
+     "meaning": "The tiny, heavy centre of an atom.",
+     "example": "Fusion joins nuclei to make bigger ones.",
+     "art": "An atom with a tiny dark dot in the middle."
+    },
+    {
+     "term": "Electron",
+     "meaning": "A tiny light particle with a negative charge that moves around the nucleus of an atom.",
+     "example": "Current in a wire is a flow of electrons.",
+     "art": "A tiny ball marked with a minus sign circling a nucleus."
+    },
+    {
+     "term": "Plasma",
+     "meaning": "A gas so hot that the electrons have come loose from the nuclei of its atoms.",
+     "example": "Lightning, a tube light and the Sun are all plasma.",
+     "art": "A glowing tube with a few charged dots."
+    },
+    {
+     "term": "Proton",
+     "meaning": "A tiny particle with a positive charge, and a hydrogen nucleus is a single proton.",
+     "example": "In the Sun's core, protons join to make helium.",
+     "art": "A small ball marked with a plus sign."
+    },
+    {
+     "term": "Hydrogen",
+     "meaning": "The lightest atom and the Sun's main fuel, which makes up about 73 percent of the Sun.",
+     "example": "Water holds hydrogen.",
+     "art": "A single small ball with one smaller ball circling it."
+    },
+    {
+     "term": "Helium",
+     "meaning": "The second lightest atom, which the Sun makes from hydrogen and which makes up about 25 percent of the Sun.",
+     "example": "A helium balloon floats because helium is lighter than air.",
+     "art": "A floating balloon labelled He."
+    },
+    {
+     "term": "Eclipse",
+     "meaning": "The time when the Moon moves in front of the Sun and hides it for a few minutes.",
+     "example": "Helium was first noticed in the Sun's light during an eclipse seen from Guntur in 1868.",
+     "art": "The Moon in front of the Sun with a bright ring of light round its edge."
+    },
+    {
+     "term": "Core",
+     "meaning": "The middle of the Sun, out to about a fifth of the way to the surface, where its energy is made.",
+     "example": "The core is about 15 million degrees Celsius.",
+     "art": "A cut-open Sun with a bright white middle marked core."
+    },
+    {
+     "term": "Radiative zone",
+     "meaning": "The thick layer around the core where energy moves outward very slowly as light.",
+     "example": "Light needs thousands of years to cross the radiative zone.",
+     "art": "A cut-open Sun with a wide shaded ring around the core."
+    },
+    {
+     "term": "Convection",
+     "meaning": "The rising of hot material and the sinking of cooler material, as in dal boiling in a pot.",
+     "example": "Hot plasma rising and cool plasma sinking in the outer third of the Sun is convection.",
+     "art": "Rising and sinking arrows in a layer."
+    },
+    {
+     "term": "Photosphere",
+     "meaning": "The visible surface of the Sun, where plasma becomes clear enough for light to escape.",
+     "example": "The photosphere is at about 5,500 degrees Celsius.",
+     "art": "The edge of a bright disc with a thin bright rim marked surface."
+    },
+    {
+     "term": "Corona",
+     "meaning": "The Sun's thin outer atmosphere, which is far hotter than its surface.",
+     "example": "Spacecraft such as Parker Solar Probe fly through the corona.",
+     "art": "A faint white glow round a dark disc."
+    },
+    {
+     "term": "Fusion",
+     "meaning": "The joining of small atomic nuclei into a bigger one, which gives out energy.",
+     "example": "In the core, four hydrogen nuclei fuse into one helium nucleus.",
+     "art": "Four small balls joining into one larger ball with a flash."
+    },
+    {
+     "term": "Electric charge",
+     "meaning": "A property of some tiny particles, so that charges of the same kind push each other apart and charges of different kinds pull together.",
+     "example": "A balloon rubbed on your hair sticks to a wall because of electric charge.",
+     "art": "A rubbed balloon sticking to a wall."
+    },
+    {
+     "term": "Tunnelling",
+     "meaning": "A small chance that a tiny particle turns up on the far side of a barrier that it has too little energy to cross.",
+     "example": "Almost every try fails, but the core holds so many protons that a huge number succeed each second.",
+     "art": "A ball slipping through a thin wall."
+    },
+    {
+     "term": "E = mc²",
+     "meaning": "Einstein's rule that a little lost mass turns into a great deal of energy, found by multiplying the mass by the speed of light twice.",
+     "example": "Seven grams of lost mass from 1,000 grams of hydrogen is a great deal of energy.",
+     "art": "A small block turning into a bright burst of light."
+    },
+    {
+     "term": "Watt",
+     "meaning": "A unit that counts how fast energy flows, so that an old 100-watt bulb lights a room.",
+     "example": "The Sun gives out as much as about 4 trillion trillion 100-watt bulbs.",
+     "art": "A bulb with the number 100 on it."
+    },
+    {
+     "term": "Neutrino",
+     "meaning": "A tiny particle with no charge and almost no mass, which passes through nearly everything.",
+     "example": "About 65 billion neutrinos from the Sun pass through your thumbnail each second.",
+     "art": "A stream of tiny dots passing straight through a person."
+    },
+    {
+     "term": "Random walk",
+     "meaning": "A path of many short steps, each in a direction set by chance, which carries you much less far than a straight path.",
+     "example": "A note passed hand to hand through a crowd makes a random walk.",
+     "art": "A tangled path wandering from a start dot."
+    },
+    {
+     "term": "Sound waves",
+     "meaning": "Waves of squeezing and stretching that travel through a material.",
+     "example": "The Sun's surface rises and falls about once every five minutes because of sound waves.",
+     "art": "A ripple pattern on a ball with curved rays inside."
+    },
+    {
+     "term": "Helioseismology",
+     "meaning": "The study of the inside of the Sun from the rise and fall of its surface, which sound waves cause.",
+     "example": "Helioseismology showed that the Sun's boiling layer starts about 70 percent of the way out.",
+     "art": "A Sun with ripples and curved rays bouncing inside."
+    },
+    {
+     "term": "Magnetism",
+     "meaning": "The push and pull of magnets, which can act without touching.",
+     "example": "A fridge magnet pulls on an iron pin.",
+     "art": "A magnet pulling an iron pin across a gap."
+    },
+    {
+     "term": "Magnetic field",
+     "meaning": "The region around a magnet where it pushes and pulls, which moving plasma carries along with it.",
+     "example": "A fridge magnet has a small magnetic field.",
+     "art": "A bar magnet with curved lines from one end to the other."
+    },
+    {
+     "term": "Magnetic pole",
+     "meaning": "One of the two ends of a magnet, called north and south, and the two spots of a sunspot pair have one of each.",
+     "example": "The north end of a compass needle points to the Earth's north magnetic pole.",
+     "art": "A bar magnet with north and south ends marked."
+    },
+    {
+     "term": "Sunspot",
+     "meaning": "A cooler, darker patch on the Sun's surface where a strong magnetic field slows the boiling.",
+     "example": "A sunspot can be as wide as the Earth.",
+     "art": "A dark patch on a bright disc, with the Earth drawn beside it."
+    },
+    {
+     "term": "Faculae",
+     "meaning": "Bright patches near sunspots, made by the same magnetic fields, which add more light than the spots take away.",
+     "example": "Faculae are why a spotty Sun shines slightly brighter.",
+     "art": "Bright streaks around a dark spot."
+    },
+    {
+     "term": "Sunspot cycle",
+     "meaning": "The rise and fall in the number of sunspots, which takes about 11 years.",
+     "example": "The number of spots was low in 2019 and high around 2024.",
+     "art": "A wavy graph with peaks about 11 years apart."
+    },
+    {
+     "term": "Wolf's sunspot number",
+     "meaning": "A number for how busy the Sun is, found as 10 times the number of spot groups plus the number of single spots.",
+     "example": "3 groups and 8 spots give a Wolf number of 38.",
+     "art": "A small table with groups, spots and the sum."
+    },
+    {
+     "term": "Dynamo",
+     "meaning": "Anything that makes a magnetic field from motion, and the Sun's turning, boiling plasma is thought to work as one.",
+     "example": "The Earth's moving liquid core is also a dynamo.",
+     "art": "Spinning arrows making curved field lines."
+    },
+    {
+     "term": "Tachocline",
+     "meaning": "A thin layer inside the Sun where the spin changes sharply, which may do much of the winding of the field.",
+     "example": "The tachocline lies at the base of the boiling layer.",
+     "art": "A thin ring below the Sun's boiling layer with arrows of different speeds."
+    },
+    {
+     "term": "Total solar irradiance",
+     "meaning": "The amount of the Sun's energy that arrives on each square metre at the top of the Earth's air.",
+     "example": "The Sun's total irradiance is about 1,361 watts on each square metre.",
+     "art": "A square metre of space with arrows of sunlight falling on it."
+    },
+    {
+     "term": "Grand minimum",
+     "meaning": "A stretch of some decades in which the Sun shows very few sunspots.",
+     "example": "The Maunder Minimum lasted from about 1645 to 1715 CE.",
+     "art": "A graph of sunspot numbers with a long flat dip in the middle."
+    },
+    {
+     "term": "Carbon-14",
+     "meaning": "A rare kind of carbon made when fast particles from space hit the air, which trees lock into their rings.",
+     "example": "A jump of carbon-14 in a tree ring records a burst of particles that year.",
+     "art": "A tree ring with a spike marked beside the ring."
+    },
+    {
+     "term": "Flare",
+     "meaning": "A sudden burst of light, X-rays and fast particles from the Sun, let go when twisted magnetic loops snap and join again.",
+     "example": "A flare gives out its stored energy in minutes.",
+     "art": "A bright flash above a pair of sunspots."
+    },
+    {
+     "term": "Reconnection",
+     "meaning": "The snapping and rejoining of magnetic field lines into a simpler shape, which lets go stored energy.",
+     "example": "Two loops with opposite directions pushed together reconnect.",
+     "art": "Two opposite loops meeting, cutting and joining in a new shape."
+    },
+    {
+     "term": "X-rays",
+     "meaning": "A kind of light that our eyes cannot see, which flares give out.",
+     "example": "Satellites rank flares by the X-rays they measure.",
+     "art": "A bright flash with straight lines streaming out."
+    },
+    {
+     "term": "Superflare",
+     "meaning": "A flare hundreds or thousands of times stronger than the biggest flares seen on the Sun in modern times.",
+     "example": "Some stars like the Sun have had superflares, and tree rings hint that the Sun may have had them too.",
+     "art": "A star with a huge burst of light leaping from its edge."
+    },
+    {
+     "term": "Solar wind",
+     "meaning": "A thin stream of plasma that flows outward from the corona past all the planets.",
+     "example": "The solar wind carries the Sun's magnetic field past the Earth.",
+     "art": "Arrows streaming out from a Sun."
+    },
+    {
+     "term": "Coronal mass ejection",
+     "meaning": "A huge cloud of plasma and magnetic field thrown off the Sun, which is often called a CME.",
+     "example": "The fastest CMEs reach the Earth in about 15 to 20 hours.",
+     "art": "A bubble of plasma leaving the Sun towards the Earth."
+    },
+    {
+     "term": "Aurora",
+     "meaning": "A glow high in the air near the Earth's poles, made when charged particles are driven down into the air.",
+     "example": "Red aurora were seen over Ladakh in May 2024 CE.",
+     "art": "Green and red curtains of light in a night sky."
+    },
+    {
+     "term": "Satellite",
+     "meaning": "An object that goes round the Earth, either made by people or natural, like the Moon.",
+     "example": "Satellites that watch the Sun see flares and storms.",
+     "art": "A small box with panels going round the Earth."
+    },
+    {
+     "term": "Solar abundance problem",
+     "meaning": "The puzzle that two careful methods give different shares of heavy atoms in the Sun.",
+     "example": "One method gives about 1.3 percent heavy atoms and the other about 1.7 percent.",
+     "art": "Two scales on a balance that show different numbers."
+    },
+    {
+     "term": "Monsoon",
+     "meaning": "The season of rain-bearing winds that most Indian farms depend on.",
+     "example": "The summer monsoon brings rain to Kerala in early June.",
+     "art": "Rain clouds over a green field with arrows from the sea."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "The Sun's average density is only 1.4 times water's, yet its core is about 150 times as dense. What explains this?",
+     "opts": [
+      "The core is lighter than the surface",
+      "The Sun is hollow in the middle",
+      "The outer layers are far thinner than the core",
+      "Density never changes inside a star"
+     ],
+     "a": 2,
+     "why": "Most of the Sun's volume is its thin outer layers, which pull the average down. The core is small but squeezed hard. If you chose hollow, the pressure in the middle says the opposite.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Cecilia Payne studied the dark lines in sunlight. What did she find the Sun is mostly made of?",
+     "opts": [
+      "Mostly hydrogen, then helium",
+      "Iron and calcium, as on the Earth",
+      "Mostly oxygen and carbon",
+      "Solid rock under a thin glow"
+     ],
+     "a": 0,
+     "why": "Each kind of atom leaves its own dark lines in sunlight. Payne read them in 1925 and found that the Sun is mostly hydrogen, then helium, and everything else is only one or two parts in a hundred.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two hydrogen nuclei coming close push each other apart. Why?",
+     "opts": [
+      "Hydrogen nuclei have no charge",
+      "Both are made of iron",
+      "The Sun's spin throws them back",
+      "Both carry the same electric charge"
+     ],
+     "a": 3,
+     "why": "Each hydrogen nucleus is a proton with a positive charge, and charges of the same kind push apart. The closer they come, the harder the push.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does the Sun use up its hydrogen slowly, and not all at once?",
+     "opts": [
+      "The Sun has very little air to burn in",
+      "Protons join only by a rare chance, called tunnelling",
+      "Only the surface can fuse hydrogen",
+      "Helium stops fusion at once"
+     ],
+     "a": 1,
+     "why": "Protons nearly always bounce back. Once in a very long while one tunnels close enough to join. The core holds so many protons that a huge number fuse each second, yet the fuel lasts billions of years.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Four hydrogen nuclei make one helium nucleus that is a little lighter. Where does the missing mass go?",
+     "opts": [
+      "It turns into more hydrogen",
+      "It stays hidden inside the helium",
+      "It leaves as light and heat",
+      "It sinks into the Earth"
+     ],
+     "a": 2,
+     "why": "Einstein's rule says mass can leave as heat and light. About 0.7 percent of the hydrogen's mass goes this way, and that is why the Sun shines.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why do neutrinos give news of the core now, but sunlight does not?",
+     "opts": [
+      "Light needs thousands of years to climb out",
+      "Light is too slow to cross space",
+      "Neutrinos are made at the surface",
+      "Light is not made in the core"
+     ],
+     "a": 0,
+     "why": "Light from the core zigzags for many thousands of years before it leaves, so it tells what the core did long ago. Neutrinos leave in about 2 seconds.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A counter takes about 10 steps to leave a box 3 squares wide. How many steps for a box 6 squares wide?",
+     "opts": [
+      "About 20",
+      "About 25",
+      "About 80",
+      "About 40"
+     ],
+     "a": 3,
+     "why": "A random walk takes about the square of the size. Doubling the width multiplies the steps by about 4, so 10 becomes about 40. A straight walk would double it to 20.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why does light inside the Sun take far longer than 2 seconds to leave?",
+     "opts": [
+      "Light moves slowly inside the Sun",
+      "Each step goes in a new random direction",
+      "The Sun's gas stops light for good",
+      "Light waits for the Sun to turn"
+     ],
+     "a": 1,
+     "why": "Light always moves at its top speed between steps. But it is soaked up and sent out again in a random direction, so the path zigzags and is very long.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do sunspots come in pairs?",
+     "opts": [
+      "Each spot needs a partner to stay cool",
+      "Spots are planets crossing in pairs",
+      "A magnetic loop leaves the surface at one end and returns at the other",
+      "The Sun spins in pairs"
+     ],
+     "a": 2,
+     "why": "A rising loop of field slows the boiling where it passes through the surface, at both ends. The two spots have opposite poles, like the ends of a horseshoe magnet.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What twists the Sun's magnetic field into a tangle?",
+     "opts": [
+      "The equator spins faster than the poles",
+      "The Earth's magnetic field",
+      "The Moon's pull",
+      "The Sun spins as one solid ball"
+     ],
+     "a": 0,
+     "why": "The middle of the Sun turns once in about 25 days and the poles in about 35, so the gas winds the field round it. If the Sun spun like a solid ball, there would be no winding.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "At the peak of the cycle the Sun shines slightly brighter, though spots are dark. Why?",
+     "opts": [
+      "Spots are not really dark",
+      "The spots give out extra light",
+      "The Sun comes closer to the Earth",
+      "Bright patches round the spots add more than the spots take away"
+     ],
+     "a": 3,
+     "why": "Faculae, the bright patches that go with spots, add more light than the dark spots remove. The net change is small but real.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says sunspots caused today's warming. Which fact goes against this?",
+     "opts": [
+      "Spots only appear in winter",
+      "The Sun's light has not risen since the 1980s, yet Earth warmed",
+      "The Sun has no effect on the Earth",
+      "The warming is only in cities"
+     ],
+     "a": 1,
+     "why": "The Sun's light is the engine of the climate, but satellites show no rise in its output since the 1980s. Extra carbon dioxide explains the warming.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "The core, the long walk of light and the Sun's spots (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks what the core is like, how light and neutrinos leave it, and how sunspots and the cycle arise.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Which is true of the Sun's core compared with its surface?",
+       "opts": [
+        "It is cooler but denser",
+        "It is hotter but thinner",
+        "It is far hotter and denser",
+        "It is about the same"
+       ],
+       "a": 2,
+       "why": "The core is about 15 million degrees Celsius and 150 times as dense as water. The surface is about 5,500 degrees and very thin.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "The weight of the layers above squeezes the gas at the Sun's middle, and squeezing a gas makes it ____.",
+       "a": [
+        "hot",
+        "hotter"
+       ],
+       "why": "Gravity pulls every layer inward, so the layers press on those below. Squeezed gas heats up, which is why the centre is at about 1.5 crore degrees Celsius.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Why does fusion happen in the Sun's core and not in its outer layers?",
+       "opts": [
+        "Only the core is hot and squeezed enough",
+        "The outer layers have no hydrogen",
+        "The core is made of solid iron",
+        "Only the outer layers are pressed by the layers above"
+       ],
+       "a": 0,
+       "why": "Fusion needs great heat, so that the nuclei move fast, and a great squeeze, so that they meet often. Only the core has both.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "600 million tonnes of hydrogen fuse each second. 0.7 percent of that leaves as light. How many million tonnes?",
+       "a": 4.2,
+       "why": "600 million times 0.007 is 4.2 million tonnes each second.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each message from the Sun to how long it takes.",
+       "pairs": [
+        [
+         "A neutrino made in the core",
+         "About 2 seconds to leave the Sun"
+        ],
+        [
+         "Light made in the core",
+         "About 100,000 years to leave the Sun"
+        ],
+        [
+         "Light from the Sun's surface",
+         "About 8 minutes to reach the Earth"
+        ]
+       ],
+       "a": "as given",
+       "why": "Neutrinos barely touch anything. Light zigzags. Once light reaches the surface, the trip across space is quick.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "A note passed hand to hand through a crowd takes far longer than a straight run. Why?",
+       "opts": [
+        "The crowd moves the note slowly",
+        "The note is heavy",
+        "Nobody wants to pass it",
+        "Each person passes it in a random direction"
+       ],
+       "a": 3,
+       "why": "The note keeps wandering, as light does inside the Sun. The speed of each hand is fine, but the path is long and tangled.",
+       "outcome": 5
+      },
+      {
+       "t": "order",
+       "p": "Put these in order from the shortest time to the longest.",
+       "a": [
+        "A neutrino leaving the core",
+        "Light crossing from the Sun to the Earth",
+        "Light climbing out of the core"
+       ],
+       "why": "Neutrinos leave in about 2 seconds. Light needs 8 minutes for the trip to the Earth. Light needs about 100,000 years to climb out of the core.",
+       "outcome": 5
+      },
+      {
+       "t": "sort",
+       "p": "Sort each thing by whether the Sun's magnetic field makes it.",
+       "cats": [
+        "Made by the magnetic field",
+        "Not made by it"
+       ],
+       "items": [
+        [
+         "A sunspot",
+         "Made by the magnetic field"
+        ],
+        [
+         "A flare",
+         "Made by the magnetic field"
+        ],
+        [
+         "A storm cloud, or CME",
+         "Made by the magnetic field"
+        ],
+        [
+         "Fusion in the core",
+         "Not made by it"
+        ],
+        [
+         "Neutrinos",
+         "Not made by it"
+        ]
+       ],
+       "a": "as given",
+       "why": "Spots, flares and storm clouds come from twisted loops of field. Fusion and neutrinos come from the nuclei in the core.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A doctor's scan uses sound to see inside a body. How is studying the Sun's sound waves like it?",
+       "lines": 3,
+       "a": "Answers vary. Both use waves that pass through a thing and come back changed. The change shows what lies inside without opening it.",
+       "why": "Sound travels differently through different materials, so the signal carries a picture of the inside.",
+       "outcome": 4
+      },
+      {
+       "t": "draw",
+       "p": "Draw a magnetic loop leaving the Sun and the two sunspots where its ends cross the surface. Mark north and south.",
+       "a": "A loop rising from the Sun's surface with a spot at each end. One spot is marked north and the other is marked south.",
+       "why": "The two ends of a loop have opposite poles, as the ends of a horseshoe magnet do.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "About how long is the sunspot cycle?",
+       "opts": [
+        "About 1 year",
+        "About 11 years",
+        "About 1 month",
+        "About 100 years"
+       ],
+       "a": 1,
+       "why": "The number of spots rises and falls about every 11 years, though single cycles run from about 9 to 14 years.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "Scientists have fully solved how the Sun's cycle works.",
+       "a": false,
+       "why": "False. The Babcock-Leighton idea, a layer at the base of the boiling zone and turbulence are all argued, and forecasts of cycle strength often miss.",
+       "outcome": 7
+      },
+      {
+       "t": "label",
+       "p": "Draw the Sun cut open. Label the core, the boiling layer and the surface.",
+       "a": "A circle with a small bright core at the centre and a large boiling layer starting about 70 percent of the way out. The surface is at the edge, and each part has its label.",
+       "why": "The core is small and hot. The boiling layer carries heat the last part of the way. The surface is where light leaves.",
+       "outcome": 0
+      },
+      {
+       "t": "perspective",
+       "p": "Does the sunspot cycle change India's monsoon?",
+       "views": [
+        {
+         "who": "H. N. Bhalme and D. A. Mooley, around 1980",
+         "says": "They found that floods and droughts in India seemed to follow a rhythm of about 22 years. They said the pattern was worth testing further."
+        },
+        {
+         "who": "Most monsoon researchers today",
+         "says": "The monsoon follows ocean heat and winds, especially El Nino. The link to sunspots is weak, shifts from decade to decade and is not used in forecasts."
+        }
+       ],
+       "ask": "What evidence would you need to decide?",
+       "a": "Answers vary. A good answer asks for long records, many places, and a test that works in new years.",
+       "why": "A pattern that fits some years and not others is a question, not an answer.",
+       "outcome": 7
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Lightning, a tube light, the Sun, a steel spoon.",
+       "a": "A steel spoon",
+       "why": "Lightning, a tube light and the Sun all hold plasma. A steel spoon is a solid.",
+       "outcome": 1
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "Numbers, storms and what changes the Earth's sunlight (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet uses numbers to work with neutrinos, the speed of light and flare classes, and asks what the Sun's changes do.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A counter leaves a box 3 squares wide in about 10 steps. About how many for a box 12 squares wide?",
+       "opts": [
+        "About 160",
+        "About 40",
+        "About 80",
+        "About 400"
+       ],
+       "a": 0,
+       "why": "The box is 4 times as wide, so the steps grow about 4 times 4, which is 16 times. 16 times 10 is about 160.",
+       "outcome": 5
+      },
+      {
+       "t": "fill",
+       "p": "Each second 65 billion neutrinos pass through 1 square centimetre. How many billion pass through it in 2 seconds?",
+       "a": [
+        "130"
+       ],
+       "why": "65 billion times 2 is 130 billion. You feel nothing, because they almost never bump into anything.",
+       "outcome": 4
+      },
+      {
+       "t": "truefalse",
+       "p": "The Sun loses 4 million tonnes each second, so it will run out of fuel within a few thousand years.",
+       "a": false,
+       "why": "False. The Sun is so heavy that it has lost only about 3 parts in 10,000 of its mass in 4.6 billion years.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Six stations round the world watch the Sun in turn. Why are they spread out like this?",
+       "opts": [
+        "Sound waves only travel round the Earth",
+        "Each station watches a different Sun",
+        "The Sun moves between the stations",
+        "So one of them always sees the Sun in daylight"
+       ],
+       "a": 3,
+       "why": "The Sun's surface rises and falls all the time. With stations round the world, one station is always in daylight, so the waves can be watched without a break.",
+       "outcome": 4
+      },
+      {
+       "t": "match",
+       "p": "Match each thing to what it is.",
+       "pairs": [
+        [
+         "Sunspot",
+         "A cooler dark patch where a strong field slows the boiling"
+        ],
+        [
+         "Flare",
+         "A burst of light when magnetic loops snap and join"
+        ],
+        [
+         "CME",
+         "A huge cloud of plasma thrown off the Sun"
+        ],
+        [
+         "Aurora",
+         "Glowing light where Sun's particles hit the Earth's upper air"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each is a different result of the Sun's magnetic field and charged particles, at different places and times.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each claim by whether measurements support it.",
+       "cats": [
+        "Supported by measurements",
+        "Not supported"
+       ],
+       "items": [
+        [
+         "A spotty Sun shines slightly brighter",
+         "Supported by measurements"
+        ],
+        [
+         "The Sun's ultraviolet light changes more than its total light",
+         "Supported by measurements"
+        ],
+        [
+         "The Sun's light has risen steadily since the 1980s",
+         "Not supported"
+        ],
+        [
+         "The Sun's changes explain most of the warming since the 1800s",
+         "Not supported"
+        ]
+       ],
+       "a": "as given",
+       "why": "Satellites show that the Sun is about 0.1 percent brighter at the peak, and its output has not risen since the 1980s. So its changes cannot explain recent warming.",
+       "outcome": 7
+      },
+      {
+       "t": "order",
+       "p": "Put the parts of a storm in the order they reach the Earth.",
+       "a": [
+        "Light and X-rays of the flare",
+        "Fast charged particles",
+        "A fast cloud of plasma",
+        "A slow cloud of plasma"
+       ],
+       "why": "Light takes 8 minutes. Fast particles follow in minutes to hours. The fastest cloud takes about 15 to 20 hours and a slow cloud takes three to four days.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "One flare is class M5 and another is class M1. How many times stronger is the M5?",
+       "opts": [
+        "10 times",
+        "5 times",
+        "50 times",
+        "2 times"
+       ],
+       "a": 1,
+       "why": "Within a class, the number multiplies. M5 is 5 times M1. A change of class, such as M to X, is 10 times.",
+       "outcome": 6
+      },
+      {
+       "t": "fill",
+       "p": "Two protons push each other apart because both carry the same kind of electric ____.",
+       "a": [
+        "charge",
+        "positive charge"
+       ],
+       "why": "Charges of the same kind push apart. That is why fusion is hard, and why the Sun needs tunnelling.",
+       "outcome": 2
+      },
+      {
+       "t": "write",
+       "p": "A friend says, 'Sunspots are dark, so a spotty Sun must be dimmer.' How could you test this?",
+       "lines": 3,
+       "a": "Answers vary. A good answer measures the Sun's total light from a satellite over many years and compares it with the sunspot number.",
+       "why": "Satellites show the Sun is about 0.1 percent brighter near the peak, so the idea fails the test.",
+       "outcome": 7
+      },
+      {
+       "t": "draw",
+       "p": "Draw a coin-walk path and a straight path of the same number of steps. Show which one gets farther from the start.",
+       "a": "Two paths from the same dot. The straight path ends far away. The wandering path ends close to the start.",
+       "why": "A random walk gets far less far than a straight one with the same number of steps.",
+       "outcome": 5
+      },
+      {
+       "t": "mcq",
+       "p": "Two careful methods give different shares of heavy atoms in the Sun. What does that tell us?",
+       "opts": [
+        "Both measurements must be wrong",
+        "The Sun's make-up changes every day",
+        "Something is still missing in a model or a method",
+        "Scientists do not measure it"
+       ],
+       "a": 2,
+       "why": "An honest mismatch is a sign that something is not yet understood. Nobody yet knows which method, or which model, is missing a piece.",
+       "outcome": 7
+      },
+      {
+       "t": "truefalse",
+       "p": "Tree rings show a sudden jump in carbon-14 in the years 774 and 775 CE.",
+       "a": true,
+       "why": "True. The jump is real. What caused it is still argued: a giant flare is one idea and a burst from far away is another.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "What caused the cold years of the Maunder Minimum?",
+       "views": [
+        {
+         "who": "John Eddy, in 1976",
+         "says": "The quiet Sun and Europe's cold years went together, so a weaker Sun may have chilled the Earth a little."
+        },
+        {
+         "who": "Climate historians who study volcanoes and oceans",
+         "says": "Big eruptions put dust into the air and cool the world for a few years, and they fit the cold decades better than the Sun does."
+        }
+       ],
+       "ask": "What would help to decide between them?",
+       "a": "Answers vary. A good answer asks for better records of volcanoes, ocean changes and the Sun's activity.",
+       "why": "Several causes may have added up. The Sun may have added a small part.",
+       "outcome": 7
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Flare, CME, sunspot, neutrino.",
+       "a": "Neutrino",
+       "why": "A flare, a CME and a sunspot all come from twisted magnetic field. A neutrino comes from fusion in the core.",
+       "outcome": 6
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "Faulty arguments, minima and open questions (challenge)",
+     "tier": "challenge",
+     "mins": 35,
+     "context": "This sheet asks you to find flaws, work with huge numbers and weigh open questions about the Sun.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A friend says light takes 100,000 years to leave the Sun because it moves slowly inside. What is wrong?",
+       "opts": [
+        "Light does not move inside the Sun",
+        "Light stops until the Sun spins",
+        "Light moves faster inside the Sun",
+        "Its speed is the same, but the path is long and zigzag"
+       ],
+       "a": 3,
+       "why": "Between steps, light moves at full speed. The delay comes from the huge number of random steps, as with the coin walk.",
+       "outcome": 5
+      },
+      {
+       "t": "count",
+       "p": "How many billion millimetres are in 696,000 kilometres? (1 kilometre is 1 million millimetres.)",
+       "a": 696,
+       "why": "696,000 kilometres is 696 billion millimetres. So the walk is about 696 billion times longer, which turns 2 seconds into tens of thousands of years.",
+       "outcome": 5
+      },
+      {
+       "t": "truefalse",
+       "p": "Helioseismology works by listening to the Sun with a microphone in space.",
+       "a": false,
+       "why": "False. Sound does not cross empty space. Instruments measure the tiny up-and-down movements of the Sun's surface that its sound waves make.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Why do the two spots of a sunspot pair have opposite poles?",
+       "opts": [
+        "Each spot is a separate magnet",
+        "They are the two ends of one magnetic loop",
+        "The Sun has two poles only",
+        "One spot is hot and one is cold"
+       ],
+       "a": 1,
+       "why": "A loop of field comes out of the surface at one spot and goes back in at the other, as the ends of a horseshoe magnet.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A flare lets go in minutes what the Sun built up over days. Use a twisted rubber band to explain.",
+       "lines": 4,
+       "a": "Answers vary. Each twist stores a little tension in the band. After many twists the band holds a lot. Letting go gives it all out at once. The Sun's field is wound up the same way and snaps in a flare.",
+       "why": "Stored energy can be released much faster than it was stored.",
+       "outcome": 6
+      },
+      {
+       "t": "order",
+       "p": "Put the steps that make a flare in order.",
+       "a": [
+        "Gas drags the field and winds it",
+        "Loops of field rise through the surface as spots",
+        "Two opposite loops are pushed together",
+        "The loops snap and join in a new shape",
+        "Stored energy is let go as a flare"
+       ],
+       "why": "A flare needs the field to be wound, to rise, to be pushed together, and then to reconnect.",
+       "outcome": 6
+      },
+      {
+       "t": "match",
+       "p": "Match each change to its size.",
+       "pairs": [
+        [
+         "The Sun's total light over a cycle",
+         "About 0.1 percent"
+        ],
+        [
+         "The Sun's ultraviolet light over a cycle",
+         "A few percent"
+        ],
+        [
+         "The Earth's change between January and July",
+         "About 7 percent in the sunlight received"
+        ]
+       ],
+       "a": "as given",
+       "why": "The Earth's changing distance changes the sunlight by far more than the Sun's cycle does.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Earth's distance changes sunlight by 7 percent, and the Sun's cycle by 0.1 percent. How many times bigger is the first?",
+       "opts": [
+        "About 7 times",
+        "About 700 times",
+        "About 70 times",
+        "About 2 times"
+       ],
+       "a": 2,
+       "why": "7 divided by 0.1 is 70. The Earth's distance matters far more than the Sun's cycle for seasonal sunlight.",
+       "outcome": 7
+      },
+      {
+       "t": "sort",
+       "p": "Sort each claim by how well science supports it.",
+       "cats": [
+        "Well supported",
+        "Minority or debated"
+       ],
+       "items": [
+        [
+         "The Sun's core fuses hydrogen into helium",
+         "Well supported"
+        ],
+        [
+         "The Sun's field flips about every 11 years",
+         "Well supported"
+        ],
+        [
+         "The planets drive the 11-year cycle",
+         "Minority or debated"
+        ],
+        [
+         "Cosmic rays change clouds enough to explain warming",
+         "Minority or debated"
+        ]
+       ],
+       "a": "as given",
+       "why": "Fusion and the field flip are measured. Planet tides on the Sun are tiny, and CERN experiments found the cloud effect too small.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "Did the Sun make the jump in carbon-14 in 774 to 775 CE?",
+       "views": [
+        {
+         "who": "Researchers such as Fusa Miyake and Ilya Usoskin",
+         "says": "Only solar storms are known to make enough fast particles, and tree rings and polar ice agree on the date."
+        },
+        {
+         "who": "Researchers who think a far-away burst made it",
+         "says": "The Sun's field may be too weak to make a flare that big, and a gamma-ray burst could explain it without any record of aurora."
+        }
+       ],
+       "ask": "What would you want to find to settle it?",
+       "a": "Answers vary. A good answer asks for more records of the date, or for signs of a flare in other places.",
+       "why": "This is an open question. Both sides have real evidence.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Write one question about the Sun that nobody can answer yet. Say how someone might start to answer it.",
+       "lines": 4,
+       "a": "Answers vary. Examples: Why does the cycle change in size? How big is a superflare on the Sun? A good answer says what to measure.",
+       "why": "Open questions point to what is not yet known and how to look.",
+       "outcome": 7
+      },
+      {
+       "t": "draw",
+       "p": "Draw the Sun with sound waves bouncing inside. Show what the waves can tell us.",
+       "a": "A Sun with curved lines bouncing through it from the surface. A note says that how fast the waves travel shows how hot and dense the gas is where they pass.",
+       "why": "Waves change as they cross different layers, so they carry a picture of the inside.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Neutrinos pass through the Earth at night almost as easily as through air. Why can a thin metal sheet not stop them?",
+       "opts": [
+        "They almost never bump into anything",
+        "Metal attracts them",
+        "They are too big to stop",
+        "They only move at night"
+       ],
+       "a": 0,
+       "why": "A neutrino is tiny and is not pushed or pulled by the forces that make atoms bump. So detectors must be huge and deep underground to catch a few.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "600 million tonnes of hydrogen fuse each second. About how many trillion tonnes fuse in a day of 86,400 seconds?",
+       "a": 52,
+       "why": "600 million times 86,400 is about 52 trillion tonnes.",
+       "outcome": 3
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Hydrogen, helium, carbon, neutrino.",
+       "a": "Neutrino",
+       "why": "Hydrogen, helium and carbon are atoms found in the Sun. A neutrino is a tiny particle made by fusion, and it is not an atom.",
+       "outcome": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup",
+   "value": [
+    {
+     "art": "A corner of a big sheet with a string pinned at the corner and a pencil drawing a quarter circle of radius 70 centimetres.",
+     "caption": "1. Day 1: pin the string at the corner. Draw the Sun's surface as a quarter circle 70 centimetres out."
+    },
+    {
+     "art": "Three quarter circles at 14, 49 and 70 centimetres, with the layers coloured white, orange and yellow.",
+     "caption": "2. Day 1: draw the gas layer at 49 centimetres and the core at 14 centimetres."
+    },
+    {
+     "art": "Labels beside each layer with numbers and a small pair of sunspots.",
+     "caption": "3. Day 2: label each layer and draw a sunspot pair."
+    },
+    {
+     "art": "A tiny Earth disc beside the Sun and a note saying it is 150 metres away.",
+     "caption": "4. Day 3: add the Earth and the coin-walk path."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.ask",
+   "value": [
+    {
+     "q": "How wide is the whole Sun on this scale?",
+     "good": [
+      "About 139 centimetres, which is more than a metre.",
+      "The diameter is twice the radius, 2 times 70 centimetres."
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "How is the Sun's core like the exit of a temple festival crowd?",
+     "a": "Getting out takes forever, because everybody goes in a different direction."
+    },
+    {
+     "j": "Why does the Sun never need a crown?",
+     "a": "It already has a corona."
+    },
+    {
+     "j": "Why is tossing a coin a poor way to choose which way to walk home?",
+     "a": "Because with two coins, you might go west again and again."
+    },
+    {
+     "j": "How many neutrinos does it take to change a light bulb?",
+     "a": "None. They go straight through."
+    },
+    {
+     "j": "What did the doctor say about the Sun's spots?",
+     "a": "'Do not worry. They come and go every 11 years.'"
+    },
+    {
+     "j": "What happens to the Sun's mass every second?",
+     "a": "About 4 million tonnes leave as light, and the Sun hardly notices."
+    },
+    {
+     "j": "What is a tree ring?",
+     "a": "The Sun's diary, with one page for each year."
+    },
+    {
+     "j": "Why does a good astronomer never look at the Sun?",
+     "a": "Because the best views come from a spacecraft."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "Each step in a crowd is quick, yet it takes a very long time to get across. Why does wandering make a trip so much longer?",
+    "Light from the core needs thousands of years to leave, but neutrinos leave in seconds. Which would give you news of now, and which news of long ago?",
+    "A friend says sunspots change the monsoon. How would you test whether this is true?",
+    "Is there something at home you could learn about only from the sound it makes, without opening it?",
+    "When a big space storm is on its way, who should be told first, and why?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup",
+   "value": [
+    {
+     "q": "What is the Sun?",
+     "a": "A star, a huge ball of very hot gas that makes its own light."
+    },
+    {
+     "q": "How long does sunlight take to reach the Earth?",
+     "a": "About 8 minutes."
+    },
+    {
+     "q": "What is the Sun mostly made of?",
+     "a": "Hydrogen and helium."
+    },
+    {
+     "q": "Which way does the Sun seem to move across the sky, and why?",
+     "a": "It seems to move from east to west because the Earth turns the other way."
+    },
+    {
+     "q": "What is a sunspot?",
+     "a": "A cooler, darker patch on the Sun's surface."
+    },
+    {
+     "q": "What does gravity do to a star?",
+     "a": "It pulls all its layers inward."
+    },
+    {
+     "q": "Why must you never look at the Sun?",
+     "a": "Its light can damage the eye in seconds without any pain, even through sunglasses, a phone or binoculars."
+    },
+    {
+     "q": "Who showed that the Sun is mostly hydrogen?",
+     "a": "Cecilia Payne, in 1925, by reading the dark lines in sunlight."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm",
+   "value": {
+    "words": [
+     "SPOTS",
+     "FLARE",
+     "SOLAR",
+     "LIGHT",
+     "CYCLE"
+    ],
+    "quiz": [
+     [
+      "Sunspots are cooler than the rest of the Sun's surface.",
+      true,
+      "A strong magnetic field slows the boiling gas there."
+     ],
+     [
+      "The Sun's core is cooler than its surface.",
+      false,
+      "The core is about 15 million degrees Celsius. The surface is about 5,500."
+     ],
+     [
+      "The light made in the Sun's core leaves the Sun in about 2 seconds.",
+      false,
+      "Light zigzags for thousands of years. Neutrinos are the ones that leave in about 2 seconds."
+     ],
+     [
+      "Looking at the Sun through sunglasses is safe.",
+      false,
+      "Never look at the Sun, with or without glasses or a phone."
+     ],
+     [
+      "Neutrinos leave the Sun's core in a few seconds.",
+      true,
+      "They almost never bump into anything."
+     ],
+     [
+      "The sunspot cycle lasts about 11 years.",
+      true,
+      "Single cycles run from about 9 to 14 years."
+     ],
+     [
+      "The Sun is a solid ball.",
+      false,
+      "It is a ball of hot plasma."
+     ],
+     [
+      "A flare and a CME are the same thing.",
+      false,
+      "A flare is a burst of light. A CME is a cloud of plasma. They often come together."
+     ],
+     [
+      "The Sun's magnetic field flips about every 11 years.",
+      true,
+      "The poles swap each cycle, and swap back after the next 11 years."
+     ],
+     [
+      "A random walk gets farther than a straight walk with the same steps.",
+      false,
+      "A random walk gets far less far, because many steps cancel."
+     ]
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 32
+  }
+ ]
+}
