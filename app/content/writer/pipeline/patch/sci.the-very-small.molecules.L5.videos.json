@@ -1,0 +1,41 @@
+{
+ "unit": "sci.the-very-small.molecules.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "VSEPR Theory and Molecular Geometry",
+    "channel": "Professor Dave Explains",
+    "youtube": "Q9-JjyAEqnU",
+    "mins": 7,
+    "why": "To see why molecules have shapes, because their bonds push each other apart.",
+    "check": "Found by search: \"VSEPR Theory and Molecular Geometry\" by Professor Dave Explains, 6 minutes, 31 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "GCSE Biology – Lock and Key Theory of Enzymes",
+    "channel": "KayScience",
+    "youtube": "dRV1IFKVV78",
+    "mins": 3,
+    "why": "To see how an enzyme fits its food like a key in a lock.",
+    "check": "Found by search: \"GCSE Biology – Lock and Key Theory of Enzymes\" by KayScience, 2 minutes, 42 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The science of spiciness",
+    "channel": "TED-Ed",
+    "youtube": "qD0_yWgifDM",
+    "mins": 4,
+    "why": "To see why a chilli feels hot: a molecule in it tricks the nerves in the mouth.",
+    "check": "Found by search: \"The science of spiciness\" by TED-Ed, 3 minutes, 55 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

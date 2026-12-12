@@ -1,0 +1,40 @@
+{
+ "unit": "sci.sound.music.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.who",
+   "value": "Bharata's Natya Shastra, written, by the usual account, between about 200 BCE and 200 CE"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The verse says that some people call the flute and the lute sweet. They have not yet heard the lisping first words of their own child."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Cut a paper strip 60 centimetres long, or tape two sheets of paper end to end. Draw a line at 0 and at 60 centimetres. This is a pretend string: the 0 end is the bridge and the 60 end is the nut, so each mark shows how much string is left to shake. Mark the first step at 56.6 centimetres. Mark the next at 53.5 and the next at 50.5, measuring each from the left end."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "If you have a veena, guitar or ukulele, measure the distance from the bridge to each fret and compare with your strip. Real strings are longer than 60 centimetres, so compare fractions of the string: the first fret should leave about 94 hundredths of it. Then say what the steps would be if a string was 120 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tirukkural 66, Taittiriya Upanishad 1.2 and Tao Te Ching chapter 12: the numbers match standard editions; the exact wording needs a reader of the text. The Natya Shastra date range is by the usual account and some scholars date it earlier or later; the ninth rasa, shanta, was added by later writers.",
+    "Home trials still needed: ruler pitches depend on the ruler's material and thickness (worked out for a 2-millimetre plastic ruler: about 90, 360 and 1,400 hertz at 8, 4 and 2 centimetres; for a 0.5-millimetre steel one: 64, 255 and 1,020). Straw-pipe lengths assume 343 metres each second and straws about 0.6 centimetres wide, so they may need trimming. Veena frets are set in wax and moved by ear, so they match the paper strip only roughly."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 22 confirmed, 2 corrected, 2 softened, 2 left. Corrected: the fret-ladder strip now says the marks are measured from the bridge, so a child can compare them with a real instrument; Kural 66 now says the child's own lisping words."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

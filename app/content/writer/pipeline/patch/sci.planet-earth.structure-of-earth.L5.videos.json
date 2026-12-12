@@ -1,0 +1,41 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Plate Tectonics Explained",
+    "channel": "MinuteEarth",
+    "youtube": "kwfNGatxUJI",
+    "mins": 3,
+    "why": "To see how the Earth's outer shell is broken into plates that slowly move.",
+    "check": "Found by search: \"Plate Tectonics Explained\" by MinuteEarth, 2 minutes, 37 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "When India crashed into Asia and created the Himalayas",
+    "channel": "Moth Light Media",
+    "youtube": "1LDzN1sGA30",
+    "mins": 12,
+    "why": "To see how India's crash into Asia pushed up the Himalayas.",
+    "check": "Found by search: \"When India crashed into Asia and created the Himalayas\" by Moth Light Media, 11 minutes, 38 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Magnetic Striping and Seafloor Spreading",
+    "channel": "Science and Nature with Thomas Stevenson",
+    "youtube": "JJEZ3Vizdww",
+    "mins": 6,
+    "why": "To see how stripes on the sea floor show that the crust moves apart.",
+    "check": "Found by search: \"Magnetic Striping and Seafloor Spreading\" by Science and Nature with Thomas Stevenson, 6 minutes, 26 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

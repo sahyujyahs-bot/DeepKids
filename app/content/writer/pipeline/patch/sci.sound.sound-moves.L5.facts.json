@@ -1,0 +1,25 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "At 60 metres the clap and its echo should be about 0.35 seconds apart. At 90 metres the gap should be about 0.52 seconds. The gap should grow in step with the distance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.who",
+   "value": "Researchers who ask whether the Maya planned the chirp"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Some, such as the engineer David Lubman, think the builders may have planned the chirp to sound like the quetzal, a bird sacred to the Maya. Others, such as Declercq's team, say that equal steps make a chirp by themselves, and that other staircases make echoes of their own. No Maya record settles it. The physics is agreed, and whether it was planned is not."
+  },
+  {
+   "op": "append_text",
+   "path": "roots.deep_truth.truth",
+   "text": " These numbers were worked out on paper from 343 metres each second and have not yet been tried, so in a real test they should come out close to these."
+  }
+ ]
+}

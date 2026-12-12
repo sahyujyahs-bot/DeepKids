@@ -1,0 +1,54 @@
+{
+ "unit": "sci.chemistry.acids-and-bases.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "Squeeze a lemon over rice or add tamarind to rasam. Notice the smell. Think that each holds a different acid, and that the cook did not know it."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "A grown-up warms milk until it feels just warm to a finger. Stir a little curd into the cup, and watch the milk set into curd the next morning. Notice the sour smell of the curd. The microbes in the curd make lactic acid."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "In 1791 François-Antoine-Henri Descroizilles in France made an early measuring tube, a forerunner of the burette, to check the strength of bleach. In the 1820s Joseph Louis Gay-Lussac improved such tubes. Today a dairy tests the sourness of milk by titration. A fixed amount of milk is mixed with an indicator, and a base is added drop by drop until a colour appears. Fresh milk needs only a little. Milk that has begun to sour has made lactic acid, and needs more. The number of drops, which the dairy turns into a percentage, tells whether to accept the milk. At home, a drop count can compare two lemons. The juice that needs more baking soda solution to reach purple holds more acid."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.explanation",
+   "value": "Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes, very quickly."
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "A short video on how a buffer keeps acid and base steady",
+    "channel": "To find: a short clip made for children",
+    "mins": 4,
+    "youtube": "",
+    "status": "find-id",
+    "why": "To see how a buffer keeps a liquid steady.",
+    "check": "Blanked on 12 Dec 2026: the Crash Course buffers lesson is 12 minutes, made for older students and talks of strong acids and bases, which this lesson keeps to words and numbers only. Find a short clip that uses kitchen things only, shows no strong acid, no tasting, no heating and no mixing of cleaners, and have a parent preview it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Drop Count numbers are reasoned and not tested. Cup A about 3 to 15 drops, cup B about 30 to 150 and cup C about 70 to 200 come from sums (a level quarter teaspoon of baking soda is about 1.2 grams, so 2 teaspoons of its stock hold about 1.4 millimoles, and a straw drop of 0.04 to 0.07 millilitre of lemon juice carries about 14 to 40 micromoles of acid). The sums were rechecked on 12 Dec 2026 and agree with the worksheet and maths answers (125 drops, 38 and 75 drops, 10 times). The test stops at 150 drops. The text says only the ratio between the cups is to be trusted. Try it with a real lemon, straw and tap water before relying on any count.",
+    "Colours not tried at home: the clear blue-green, purple and pink sequence of cold-brewed cabbage water, turmeric with baking soda (faint), tea turning paler with lemon, butterfly pea tea, and the effect of hard tap water on cup A.",
+    "Not seen on a page this pass: Boyle's violet syrup, Eigen and Zundel's pictures as described (Wikipedia confirms the two shapes, not a timescale), Kohlrausch's factor of about 7, Good 1966, the claims of Hill, Meyerhof, Brooks and Robergs on lactic acid, Olah's party and the candle (page says 1966 Christmas party; Olah's 1994 Nobel Prize not shown), the Sushruta Samhita's kshara chapter and its dating (the text dates only the oldest layers 'about 600 BCE' as some scholars do), and Descroizilles 1791 (one page calls him the burette's inventor, another credits Henry in 1845; the unit now says 'a forerunner of the burette'). Sowa Rigpa's three forces and Chandogya Upanishad 5.1 need a reader of the text. Checked: Hatha Yoga Pradipika (15th century CE), Heraclitus in the Cratylus 402a (a saying reported by Plato, not a surviving fragment), Dhammapada 277, Beall's findings on Tibetan highlanders (higher resting breathing, lower haemoglobin than other highlanders), Grotthuss 1806.",
+    "Ocean card checked against NOAA (surface pH about 8.2 before the 1700s and about 8.1 now; NOAA says about 30 percent more acidic) and the IPCC (a fall of 0.1 is about 26 percent more hydrogen ions); the text gives both. A person should still read the IPCC AR6 chapter 5 for the exact wording on shell and coral builders and for total alkalinity.",
+    "Game card figures (pH of strong and weak acids, grams of baking soda per litre) were recomputed on 12 Dec 2026 with acetic acid at pH 4.76 balance point (Ka 1.8 by ten to the minus 5); all twelve cards agree."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The main investigation uses only kitchen things: red cabbage cold-brewed by a grown-up (chopped leaves soaked in cold water for about an hour, or overnight in the fridge, then strained, with no heating), lemon juice, baking soda, plain water, clear plastic cups, a spoon, a drinking straw used as a dropper by closing the top with a finger, and a pen to count drops. Tea and turmeric paste can be used as second and third indicators. No strong acid or base, no tasting of any test liquid, no mixing of cleaners, and no heating is used. The child predicts which cup needs the most drops of lemon juice to turn pink. A cup with plain water and cabbage water should turn pink after a few drops. A cup with a small pinch of baking soda (about one-sixteenth of a teaspoon in 100 millilitres) should fizz, and should need dozens of drops, perhaps 50 to 150, because drop size and lemon juice differ. Tap water in some cities has bicarbonate of its own, so the plain cup may need more drops there, and the ratio between the two cups is what counts. If a cup shows no colour change, use fresher cabbage water or a smaller pinch. The child does not know beforehand how many more drops the baking soda cup will take, or that the colour changes slowly at first and then jumps. A parent should know that the baking soda cup is itself a buffer, since bicarbonate and carbonic acid are a partner pair, the same pair that holds blood steady. Written on paper and worked out by program, not yet tried at home. Try it once with the family's own lemon and straw before trusting any count. The count depends on drop size, the lemon and the tap water, so only the ratio between the cups is to be trusted. Fact check 12 Dec 2026: 30 items checked: 24 fine, 3 corrected, 3 softened, 0 removed, 0 left in doubt except the lists above. Checked on web pages: the 26 percent for a 0.1 fall in pH, the sea still being basic, and that total alkalinity is unchanged by carbon dioxide uptake. Corrected: the vinegar example (it mixed 1 in 200 for ordinary vinegar with the 0.1 mole case, which is about 1 in 75), 'weak hydrochloric acid' (now dilute), and the worksheet view that said 'decreasing alkalinity' is more exact, which was wrong because alkalinity does not fall; the ocean card now says so. Softened: the dating of the Sushruta Samhita and of the Arabic writers, the 26 percent (some sources say 30), and baking soda per 100 millilitres of vinegar (7 grams, not several spoons). Safety: the ammonia and hydrochloric acid white smoke demonstration is now a trained-teacher demonstration with a clear warning, fast breathing and breath holding in water carry warnings, and the Leh story tells the visitor to see a doctor if the headache grows. A quiz answer that said 'X' was fixed. All sums, game cards and answer keys were recomputed by program. Second fact check (12 Dec 2026): 33 confirmed, 2 corrected, 3 softened, 6 left."
+  }
+ ]
+}

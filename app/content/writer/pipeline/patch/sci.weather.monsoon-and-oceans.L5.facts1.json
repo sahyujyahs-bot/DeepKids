@@ -1,0 +1,26 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "A failed monsoon is not one with no rain. It is a season with much less rain than farms and reservoirs count on. For the whole of India, a season below 90 per cent of the average is called deficient. The shortfall hurts most where farmers have no irrigation, as in much of the Deccan plateau. One of the worst famines on record came in 1876 to 1878 CE, and millions of people died. Historians say that failed rain was one cause, and that government policies, including grain exports, made it far worse. In the last forty years the monsoons of 1987, 2002, 2009, 2014 and 2015 fell short. Most of these years had a big warm patch in the Pacific Ocean, on the other side of the world."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Pacific half-metre sea height difference, 150 m and 50 m thermocline depths and 29 to 30 and 22 to 25 degree sea temperatures are rounded textbook values; not checked against a page (NOAA pages blocked). A parent may glance at NOAA's El Nino pages.",
+    "The Trade Wind Tray rise at the far end is a home trial: a parent must try it once and write the true number.",
+    "Chandogya Upanishad 6.12 to 6.13 and Tirukkural 11 and the Indra's net wording: paraphrased without wording; needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 12 confirmed, 1 corrected, 0 softened, 3 left. Confirmed from IMD reports: 87 cm average (1971 to 2020), deficient is below 90 per cent, 1987 and 2002 each 19 per cent below normal, 2009 and 2015 drought, 2020 109, 2021 99, 2022 106 per cent of average; Wikipedia and standard accounts for Walker, Bjerknes, Wyrtki, NIOT and INCOIS and the Chennai floods of 2015. Corrected: the 1876 to 1878 famine is now 'one of the worst' not 'the worst'."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

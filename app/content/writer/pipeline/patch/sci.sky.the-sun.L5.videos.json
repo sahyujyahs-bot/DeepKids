@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sky.the-sun.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Less Than Five - Layers of the Sun Explained - Inner Layers",
+    "channel": "Astronimate",
+    "youtube": "BGkqGb-KDK4",
+    "mins": 3,
+    "why": "To see what lies inside the Sun, from core to the outer layers, as an animation.",
+    "check": "Found by search: \"Less Than Five - Layers of the Sun Explained - Inner Layers\" by Astronimate, 3 minutes, 5 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Aditya-L1: ISRO Sun Mission launch with PSLV from Sriharikota successful",
+    "channel": "The Economic Times",
+    "youtube": "RBAlcAl_Leg",
+    "mins": 6,
+    "why": "To learn that India sent a mission to study the Sun, and see the rocket that carried it.",
+    "check": "Found by search: \"Aditya-L1: ISRO Sun Mission launch with PSLV from Sriharikota successful\" by The Economic Times, 5 minutes, 40 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Solar Cycle",
+    "channel": "NASA Goddard",
+    "youtube": "sASbVkK-p0w",
+    "mins": 3,
+    "why": "To see the Sun's 11-year cycle of more and fewer sunspots.",
+    "check": "Found by search: \"Solar Cycle\" by NASA Goddard, 3 minutes, 26 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

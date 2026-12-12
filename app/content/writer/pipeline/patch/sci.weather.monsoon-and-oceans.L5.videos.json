@@ -1,0 +1,29 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "El Niño and La Niña Explained: How the Pacific Shapes Weather",
+    "channel": "Woods Hole Oceanographic Institution",
+    "youtube": "OHJyJ5OaHio",
+    "mins": 4,
+    "why": "To see how the warm and cool phases of the Pacific Ocean change rain around the world.",
+    "check": "Found by search: \"El Niño and La Niña Explained: How the Pacific Shapes Weather\" by Woods Hole Oceanographic Institution, 3 minutes, 53 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Indian Monsoon Explained - Through Animation",
+    "channel": "PW OnlyIAS",
+    "youtube": "DuX133AeeyY",
+    "mins": 7,
+    "why": "To see how the monsoon winds form and bring rain to India, shown as an animation.",
+    "check": "Found by search: \"Indian Monsoon Explained - Through Animation\" by PW OnlyIAS, 7 minutes, 12 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

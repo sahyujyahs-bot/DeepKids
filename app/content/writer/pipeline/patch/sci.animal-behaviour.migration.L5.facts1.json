@@ -1,0 +1,35 @@
+{
+ "unit": "sci.animal-behaviour.migration.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Making a compass with a fridge magnet",
+    "channel": "to be chosen: a short clip that magnetises a needle with a fridge magnet",
+    "mins": 3,
+    "youtube": "",
+    "status": "find-id",
+    "why": "To make a simple compass from a magnet and a needle, and see how Earth's magnetism points north.",
+    "check": "Blanked on 12 Dec 2026: the earlier pick (LeoG, yNrpxAv8SHQ) could not be checked for the kind of magnet and the page text was not readable. A new clip must use a fridge magnet or bar magnet, never a small strong magnet, and show the needle handled by a grown-up."
+   }
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "That Indian dung beetles have not been tested for navigation clues, and that Blue Tigers and Common Crows are 'not well studied' for steering: stated as 'little studied'; a person who knows the Indian literature should confirm.",
+    "Yukti Kalpataru date (about the 11th century) and its fish-shaped magnetic iron: dates vary among historians; the unit says so, and the text needs a reader of the text.",
+    "Bhagavata Purana 4.8 to 4.12, Isha Upanishad 1, Tao Te Ching 25, and the Charvaka position on perception: needs a reader of the text.",
+    "Home trials still to run: the Floating Needle Compass (needle should settle within about 20 to 30 degrees of north in many flats, but steel in the room can change it), the Distance Test (a fridge magnet usually turns the needle only within about 10 centimetres; many steel spoons and tiffins are not magnetic, so use an iron nail), the Shadow Stick (check the 30 minute marks on a sunny day before 10 am or after 3 pm), the Pole Star Fist and the Turtle-Friendly Beach lighting test."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 24 confirmed, 0 corrected, 0 softened, 4 left. Confirmed from standard accounts: Kramer, Schmidt-Koenig and Lindauer, Wehner, Emlen 1967 and 1970, Dacke 2003 and 2013, Pole Star heights 8, 13 and 29 degrees (latitude, Polaris within one degree of the pole), Thumba and the magnetic equator in 1963, fridge magnet about 100 times Earth's field (about 5 mT against about 50 microtesla), Wiltschko 1972, Hasler and Scholz, Papi, hilsa in the Ganga and Godavari, Keeton 1971, Kalmijn 1971, Lorenzini 1678, Wittlinger 2006, von Middendorff 1855, Hokule'a 1976 and Mau Piailug, the Students' Sea Turtle Conservation Network (1988), Tribute in Light, Brothers and Lohmann 2015. Video: the LeoG compass clip was blanked because the magnet could not be checked (founder rule: fridge magnet only); the olive ridley slot stays blank."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sound.waves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Tubes of about 20, 30 and 40 centimetres should ring at roughly 750, 520 and 400 hertz. In each, the note times the wavelength should come to nearly the same speed."
+  },
+  {
+   "op": "append_text",
+   "path": "roots.deep_truth.truth",
+   "text": " These numbers were worked out on paper from 343 metres each second and have not yet been tried, so in a real test they should come out close to these."
+  }
+ ]
+}

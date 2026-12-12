@@ -1,0 +1,70 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "In 1660 CE Robert Boyle hung a ticking watch by a thread inside a glass jar and pumped out the air. The ticking faded away while the watch could still be seen going."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "The Sun is a ball of gas, thick enough to carry sound. Sound waves bounce around inside it, and the whole surface rises and falls a little about every 5 minutes, like a ringing bell. Astronomers measure this ringing and use it to study the Sun's inside, as a doctor uses sound to study the inside of a body. In 2003, astronomers using the Chandra X-ray telescope found ripples in the hot gas around a group of galaxies called the Perseus cluster. They are sound waves. Each wave takes millions of years to pass, so the pitch is about 57 octaves below middle C on a piano. An octave is a doubling of pitch, from sa to upper sa. No ear could hear it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In 1964 two radio astronomers at Bell Labs in America, Arno Penzias and Robert Wilson, found a steady hiss in a radio antenna. They could not get rid of it. It was the oldest light, and a first clue to the hot young universe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Some birds use echoes. Cave swiftlets are small, fast birds that nest in dark caves. They give short clicks that we can hear, and find their way by the echoes. The Indian swiftlet nests in caves of the Western Ghats. People can learn this too. Some people who are blind click their tongue and listen for the echo, and so tell where walls, poles and parked vehicles are. In 2011 researchers such as Lore Thaler scanned the brains of two expert clickers. The part of the brain that handles sight became active when they listened to echoes. So echo listening is a skill that many people can learn with practice."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Every living being acts on news that has already travelled. A swiftlet waits a few thousandths of a second for an echo. A fisherwoman waits seconds for thunder. A seed can lie in dry soil for months and sprout only when rain wets it. To be alive is to act on old news and guess what has happened since."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Lightning is a good timer. Its flash reaches you almost at once, because light covers 1 kilometre in about 3 millionths of a second. The thunder takes its time. Count the seconds from the flash to the bang, then multiply by 343 metres each second. A count of 3 seconds is about 1 kilometre. A count of 9 seconds means a storm about 3 kilometres away. If the count gets shorter flash after flash, the storm is coming closer. Use this only for one clear flash, so that you know which bang belongs to which flash. Count from indoors or from a doorway. If the bang comes within 30 seconds of the flash, the storm is within about 10 kilometres, so go inside and stay in until 30 minutes after the last thunder. Never shelter under a tree, or stand in open ground, on a terrace or near water."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "When there is a storm in the monsoon, stay indoors and count the seconds between a flash and the thunder from a window. Notice that the count gets shorter as the storm comes nearer. Every 3 seconds is about 1 kilometre."
+  },
+  {
+   "op": "set",
+   "path": "story.text.15",
+   "value": "'Always,' said Dr. Revathi. 'The thunder, your voice from the ridge, the light of the Sun, which is a little over eight minutes old when it reaches this wall. Each one is news, and the farther it has come, the older it is.' She lifted her tripod. 'Come inside now, before the rain and the lightning reach us. A storm this near is not for sitting out in.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "The thunder had just arrived, and the flash was already old news."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "What does a hill do best?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Stay near if the ground is by a road. If no wall is 40 metres away, the clap beat becomes too quick to keep, so look for a longer wall such as a stadium stand or a school boundary, or do the pretend-storm activity and the Late News game instead. Hot-weather midday traffic can hide the echo, so early morning or evening is best."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.p",
+   "value": "A friend times one clap and its echo from a wall 10 metres away with a phone stopwatch. Why is her speed poor?"
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Many families and farmers use the count between a flash and the thunder to judge how near a storm is, and storm-safety advice rests on the same idea. Every 3 seconds is about 1 kilometre, and a shrinking count means the storm is coming."
+  }
+ ]
+}

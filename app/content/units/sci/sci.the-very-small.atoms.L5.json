@@ -1,0 +1,2982 @@
+{
+ "id": "sci.the-very-small.atoms.L5",
+ "title": "Atoms and particles: protons, neutrons, electrons and quarks, and what the empty space holds",
+ "level": 5,
+ "summary": {
+  "text": "A hydrogen atom is about 100,000 times wider than its proton, yet that tiny centre holds almost all of the atom's weight. So what is in the rest, and why can nothing else squeeze in? In this lesson you count the three pieces that build every atom, from hydrogen to gold, and you measure the empty space with simple sums. You follow a neutron as it turns into a proton and meet the quarks inside both. You also see how starlight lets us read atoms that are billions of years away. Along the way you meet arguments that are still open, such as how long a neutron really lives.",
+  "art": "A wide room with a single hair-thin speck at its centre, a faint mist of dots filling the whole room, and three small bowls of red, white and black beads at the door."
+ },
+ "intro": {
+  "hook": "Take a grain of rice, a drop of water and a speck of gold. They look nothing alike. Yet at the very bottom, each one is built from the same three kinds of piece. How can only three pieces make so many different things?",
+  "text": "Every atom is built from protons, neutrons and electrons. Gold and air differ only in how many of each piece they hold, and how the pieces sit together. In this lesson you build atoms from beads, so the counting is in your own hands. You find that an atom is nearly all empty space, and that the empty space does real work. You also find that protons and neutrons are made of smaller pieces called quarks. You also meet questions that scientists have not yet answered.",
+  "art": "A child's hands sorting red, white and black beads into three bowls beside a sheet of paper with a small drawn circle."
+ },
+ "outcomes": [
+  "I can name the three pieces of an atom, and say the charge and the rough weight of each.",
+  "I can read a count of protons, neutrons and electrons and say which atom, which ion or which isotope it is.",
+  "I can use simple sums to show how much of an atom is empty space, and why the weight is in the centre.",
+  "I can say what a quark is, and how a neutron can turn into a proton.",
+  "I can explain how light from a star tells us which atoms are in it.",
+  "I can name two things about atoms and particles that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "Every atom is built from the same three pieces, and atoms differ only in how many of each they hold",
+   "status": "defined",
+   "definition": "An atom is made of protons, neutrons and electrons. A proton carries one step of positive charge, an electron carries one step of negative charge, and a neutron carries none.",
+   "description": "Protons and neutrons huddle in a tiny centre called the nucleus. The electrons move around it in a cloud. Count the pieces, and you know the atom. Hydrogen has 1 proton, no neutrons and 1 electron. Carbon has 6 protons, 6 neutrons and 6 electrons. Gold has 79 protons, 118 neutrons and 79 electrons. A proton in gold is exactly like a proton in hydrogen. Nothing is added to make an atom 'gold' except more of the same pieces. The Class 4 lesson 'Inside the atom' tells how these pieces were found. Here we keep the count, because the count explains a great deal.",
+   "examples": [
+    "The first ten atoms, as protons, neutrons and electrons, for the commonest kind of each: hydrogen 1, 0, 1. Helium 2, 2, 2. Lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Carbon 6, 6, 6. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10.",
+    "A zari border of silver and gold on a Kanchipuram sari is made of the same three pieces. So are the oxygen in your breath and the iron in a nail.",
+    "A bowl of red beads for protons, white for neutrons and black for electrons is enough to model any atom. You only need enough beads."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika school of India, whose first text is credited to Kanada and dated anywhere from about the 6th to the 2nd century BCE",
+     "explanation": "Matter is made of paramanu, eternal pieces too small to see. In the school's later writings there are different kinds of paramanu, for earth, water, fire and air, each with its own qualities. So the old teaching counted kinds of atom, and did not look for pieces inside the atom."
+    },
+    {
+     "who": "Jain thinkers, in the Tattvartha Sutra, chapter 5, written by Umaswati about the 2nd to the 5th century CE",
+     "explanation": "All matter is made of paramanu that have touch, taste, smell and colour. Paramanu join into larger lumps through being 'smooth' or 'rough'. Different things come from different groupings of the same kind of paramanu. This is closer to the modern count than the idea of four kinds."
+    },
+    {
+     "who": "Democritus of Abdera in Greece, about 400 BCE, as Aristotle reported him",
+     "explanation": "Atoms differ in shape, order and position, and everything else is empty space between them. He guessed that differences in how atoms sit could make different materials, which is partly right."
+    },
+    {
+     "who": "Physicists since about 1932",
+     "explanation": "The only differences between atoms are the counts of three kinds of piece, and how they sit. The pieces are identical wherever they are found."
+    }
+   ],
+   "art": "A child's bead model of carbon beside one of oxygen, drawn with the same three colours of bead in different numbers.",
+   "context": "This card gives the three pieces of an atom and shows that every atom is just a different count of them."
+  },
+  {
+   "concept": "Electric charge comes in whole steps, so counting charge is counting electrons",
+   "status": "defined",
+   "definition": "Electric charge comes in one smallest step. Every electron carries one step of negative charge and every proton one step of positive charge. No free particle has ever been found carrying part of a step.",
+   "description": "In 1909 Robert Millikan and his student Harvey Fletcher, at the University of Chicago, floated tiny oil drops in an electric field. The charge on each drop was always 1, 2, 3 or more times one smallest step, and never anything between. That step is the charge of one electron. So an electric current is a count of pieces on the move. A small torch bulb on two cells passes about 1.5 billion billion electrons every second. A phone charger giving one ampere passes about 6 billion billion each second. Quarks, which you meet later, carry thirds of a step, but they are always found in groups whose charges add up to whole steps.",
+   "examples": [
+    "Millikan's drops carried 1 step, or 2 steps, or 7 steps of charge, and never 2 and a half.",
+    "A drop with 5 steps of extra negative charge holds exactly 5 extra electrons.",
+    "A phone charger that gives one ampere moves about 6 billion billion electrons each second through its wire."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Millikan, Chicago, from 1909",
+     "explanation": "Charge comes only in whole steps, and the step is the same for every drop. This was measured many times over several years."
+    },
+    {
+     "who": "Felix Ehrenhaft of Vienna, from about 1910",
+     "explanation": "He reported drops with much smaller charges, which he called 'sub-electrons'. The two men argued for years. Later experiments with free particles found only whole steps, and Ehrenhaft's results are now put down to errors in his drops."
+    },
+    {
+     "who": "Historians of science such as Gerald Holton and Allan Franklin",
+     "explanation": "Millikan's notebooks show that he left out some drops he thought unreliable. Holton wrote about this in 1978. Franklin and others later showed that putting those drops back changes the answer only a little."
+    }
+   ],
+   "art": "A tiny oil drop floating between two metal plates, with five small minus signs drawn on it and a ruler beside the plates.",
+   "context": "This card shows that charge comes in whole steps, so that counting charge is the same as counting electrons or protons."
+  },
+  {
+   "concept": "A whole atom has no charge because its counts match, and an atom with an electron added or removed is an ion",
+   "status": "defined",
+   "definition": "An atom is neutral when it holds as many electrons as protons. An atom that has gained or lost electrons carries a charge and is called an ion.",
+   "description": "Sodium has 11 protons and 11 electrons, so its charges cancel. Let one electron go, and the atom is left with 11 protons and 10 electrons. It now carries one step of positive charge. That is a sodium ion, written Na+. Chlorine has 17 protons. If it gains one electron, it has 17 protons and 18 electrons, and one step of negative charge. That is a chloride ion, written Cl−. Table salt is a crowd of these two kinds of ion, each held by the others. Only electrons come and go in this. The count of protons never changes.",
+   "examples": [
+    "When a nerve in your finger signals, sodium and potassium ions flow in and out through tiny gates in the nerve cell's skin.",
+    "A phone battery works by moving lithium ions. Each is a lithium atom with one electron removed. They move from one side of the battery to the other as the phone charges and runs.",
+    "Tender coconut water holds a lot of potassium ions, and sea water holds sodium ions in enormous numbers."
+   ],
+   "perspectives": [],
+   "one_view": "Counting charges to tell atoms from ions is agreed throughout chemistry and physics. How electrons hold atoms together is told in the lessons on chemical bonds.",
+   "art": "A sodium atom with eleven red beads in its centre and eleven black beads round it, beside a sodium ion with one black bead moved away.",
+   "context": "This card shows why atoms are neutral, and what an ion is, using the counts from the first two cards."
+  },
+  {
+   "concept": "Almost all the weight of an atom sits in the nucleus, because a proton is about 1,836 times heavier than an electron",
+   "status": "defined",
+   "definition": "Mass is how hard a thing is to get moving, and weight comes from it. A proton has about 1,836 times the mass of an electron. A neutron is slightly heavier than a proton.",
+   "description": "Suppose a proton weighed as much as a 60 kilogram person. An electron would then weigh about 33 grams, like a small bird. A neutron would weigh about 80 grams more than the proton. So in any atom, the nucleus carries nearly all of the weight. In a carbon atom, the six electrons together weigh about one part in 3,600 of the whole. More than 99.97 percent of the atom's weight is in its centre. The electrons set how big the atom is. The nucleus sets how heavy it is.",
+   "examples": [
+    "All the electrons in a person of 60 kilograms together weigh only about 18 grams.",
+    "The electrons in a kilogram of rice weigh about as much as a dozen grains of rice.",
+    "A neutron is heavier than a proton by only about 0.14 percent."
+   ],
+   "perspectives": [],
+   "one_view": "These masses are measured to many digits. What mass finally is remains open, and the Class 4 lesson 'Inside the atom' explains why most of a proton's mass is energy.",
+   "art": "A seesaw with one heavy red bead on one end and a pile of 1,836 black beads on the other, perfectly balanced.",
+   "context": "This card says where an atom's weight is, and why it is in the nucleus."
+  },
+  {
+   "concept": "The nucleus is about 100,000 times narrower than its atom: a hair across a hall",
+   "status": "defined",
+   "definition": "A hydrogen atom is roughly 100,000 times as wide as its nucleus, which is a single proton. Depending on where you place the atom's edge, the ratio runs from about 60,000 to 100,000. Heavier atoms have bigger nuclei, so the ratio is smaller, about 20,000 for gold. An atom has no sharp edge, so these are rough numbers.",
+   "description": "Stretch a hydrogen atom across a hall 8 metres long. Its proton would then be a speck 0.08 millimetre wide, about as thick as a strand of hair. Check it with sums. 8 metres is 8,000 millimetres, and 8,000 divided by 100,000 is 0.08. The electron's cloud would spread through the whole hall, and the proton would be that one hair in the middle. For gold, the nucleus is bigger. In the same hall it would be about 0.4 millimetre, the size of a grain of fine sand.",
+   "examples": [
+    "A hair is about 0.05 to 0.1 millimetre thick. To measure one, wrap it ten times round a pencil, and divide the width by ten.",
+    "A pencil dot is about 0.3 millimetre across, so a proton in an 8 metre hall is smaller than the dot of a pencil.",
+    "In a school playground 40 metres long, the same proton would be about 0.4 millimetre across, a little thinner than the point of a sharp pencil."
+   ],
+   "perspectives": [],
+   "one_view": "The ratio comes from measured sizes. Whether the rest of the atom should be called 'empty' is argued in the next card.",
+   "art": "A long hall drawn in plan, with a faint cloud of dots filling it and a single hair-thin speck in the middle marked 'proton, 0.08 millimetre'.",
+   "context": "This card gives the sizes of an atom and its nucleus, in a picture that a ruler can check."
+  },
+  {
+   "concept": "Volume shrinks faster than width, so a nucleus fills only about one part in ten crore crore of its atom",
+   "status": "defined",
+   "definition": "If a thing is 10 times narrower in every direction, it takes up 10 times 10 times 10, which is 1,000 times less room.",
+   "description": "Take a big cube 1 centimetre wide, and a tiny cube 10 times narrower, which is 1 millimetre wide. You can fit 10 tiny cubes along the length, 10 across and 10 up. That is 10 × 10 × 10 = 1,000 tiny cubes in the big one. Now do the same for the atom. The nucleus is about 100,000 times narrower, so it takes up 100,000 × 100,000 × 100,000 times less room. That is 1,000,000,000,000,000 times less, a thousand million million. In Indian counting, it is 10 crore crore. If an atom filled a box one metre on each side, its nucleus would be a speck about as wide as a red blood cell.",
+   "examples": [
+    "A sugar cube sum: a cube 1 centimetre wide holds 1,000 cubes of 1 millimetre.",
+    "In Indian counting, 1,000 is a thousand, 1,00,000 is a lakh and 10,000,000 is a crore. A thousand million million is 10 crore crore.",
+    "Almost all the weight of an atom sits in a space of one part in 10 crore crore of its volume. So the matter in the nucleus is packed very, very tightly."
+   ],
+   "perspectives": [],
+   "one_view": "This is arithmetic done on measured sizes, so only one honest reading exists.",
+   "art": "A cube drawn as a one-metre box with a tiny red-blood-cell-sized dot in the middle, beside a sugar cube cut into 1,000 tiny cubes.",
+   "context": "This card turns the width ratio into a volume ratio, using the cube sum that every Class 5 child can do."
+  },
+  {
+   "concept": "What fills the 'empty' part of an atom? Hydrogen gave a clue in 1947",
+   "status": "idea",
+   "definition": "Physicists use 'empty' to mean 'holding no pieces of matter'. Fields still fill the space. In 1947 a measurement showed that the electric field in 'empty' space has a small effect that can be measured.",
+   "description": "The best theory of 1928 said that two states of a hydrogen atom have exactly the same energy. In 1947 Willis Lamb and Robert Retherford, at Columbia University in New York, tested this with microwaves, the kind used in a kitchen oven. They found that the two states differ by about one part in a million. Hans Bethe worked out a good estimate on a train journey soon after he heard the news. The difference arises because the electron is not alone in the atom. It sits in fields, and the fields of nature never go perfectly quiet, even where no matter is. So 'empty' means 'no pieces', and does not mean 'nothing'. Physicists describe this in more than one way.",
+   "examples": [
+    "The Lamb shift is a frequency of about 1,058 million cycles every second, in the microwave range.",
+    "The Casimir force is a push between two flat metal plates in empty space. Hendrik Casimir predicted it in 1948. A first rough test was made in 1958, and in 1997 Steve Lamoreaux measured it to within about 5 percent. It has been measured many times since.",
+    "A hydrogen atom, then, is a speck, a cloud and a field, with no part of it truly nothing."
+   ],
+   "perspectives": [
+    {
+     "who": "Ernest Rutherford and the textbooks that follow him, from 1911",
+     "explanation": "The atom is mostly empty space. Almost all its mass and positive charge sit in a tiny centre, with the electrons far away, and between them there is nothing."
+    },
+    {
+     "who": "Physicists who explain the Lamb shift as flickering fields, a view first put in 1948 by Theodore Welton",
+     "explanation": "Even where there are no light particles, the electromagnetic field flickers. The electron is jostled by that flicker, which shifts its energy a little."
+    },
+    {
+     "who": "Physicists who say the electron acts on its own field, as in the sums of Schwinger, Feynman and Tomonaga, who shared the 1965 Nobel Prize",
+     "explanation": "The shift comes from the electron's push on its own field. Many say the two ways of speaking give the same numbers, and ask whether 'flickering fields' is a picture or a fact."
+    }
+   ],
+   "art": "A hydrogen atom drawn as a small red speck in the middle, a soft cloud around it, and faint wavy lines of field crossing the whole picture.",
+   "context": "This card asks what is really in the empty part of an atom, and gives one measured clue."
+  },
+  {
+   "concept": "Squeeze out the empty space and you get a white dwarf or a neutron star",
+   "status": "defined",
+   "definition": "A white dwarf is the Earth-sized core of a dead star, in which the atoms are pressed so close that the electron clouds almost touch. A neutron star is pressed further, until electrons and protons merge into neutrons.",
+   "description": "Gravity squeezes the leftover core of a dying star. A white dwarf holds between half and one Sun's worth of mass in a ball about the size of the Earth. A teaspoon of it would weigh several tonnes. Squeeze harder, and electrons are driven into protons, and each pair becomes a neutron. The result is a neutron star, about 20 kilometres wide, with more mass than the Sun. A teaspoon of it would weigh billions of tonnes. This is what matter looks like when the empty space of its atoms is taken away.",
+   "examples": [
+    "Squeeze every atom in all 8 billion people to the density of a nucleus. All of humanity would then fit in a space about the size of a sugar cube.",
+    "A neutron star spins as it flashes radio waves, and some spin hundreds of times every second.",
+    "In 2023, Indian astronomers joined teams in several countries. They used pulsar timing to find signs of a faint hum of gravitational waves across the sky."
+   ],
+   "perspectives": [
+    {
+     "who": "Subrahmanyan Chandrasekhar, born in Lahore in 1910 and trained in Madras, 1930",
+     "explanation": "On the ship from Madras to England, aged 19, he worked out that a white dwarf heavier than about 1.4 Suns cannot hold itself up. He shared the Nobel Prize in Physics in 1983."
+    },
+    {
+     "who": "Arthur Eddington, at the Royal Astronomical Society in London, 1935",
+     "explanation": "Eddington spoke against the result in public, saying that some law of nature must stop stars from behaving in such an absurd way. Later work showed that Chandrasekhar was right."
+    },
+    {
+     "who": "Jocelyn Bell, a research student at Cambridge, 1967",
+     "explanation": "She noticed a faint, regular scruff on a long paper chart, arriving every 1.34 seconds. It was the first pulsar, a spinning neutron star. The 1974 Nobel Prize in Physics went to her supervisor, Antony Hewish, and to Martin Ryle, and not to her. Many people have said that she should have shared it."
+    }
+   ],
+   "art": "A teaspoon on a kitchen table, with the small dark pearl of a neutron star on it and a tiny city shown beside the pearl for scale.",
+   "context": "This card shows what happens when gravity removes the empty space of atoms, and who first worked it out."
+  },
+  {
+   "concept": "Atoms with the same protons and a different number of neutrons are isotopes, and they behave alike",
+   "status": "defined",
+   "definition": "Isotopes are atoms of one element that have different numbers of neutrons. They have the same chemistry and different masses.",
+   "description": "Carbon always has 6 protons. Most carbon atoms have 6 neutrons, and are called carbon-12. About 1 in 100 has 7 neutrons, carbon-13. A trace has 8, carbon-14. The number after the name counts protons plus neutrons. All three join with oxygen to make the same carbon dioxide, because the electrons are the same. Hydrogen has three kinds, with no neutron, with one, which is called deuterium, and with two, which is called tritium. Water made with deuterium is heavy water, and its ice sinks in ordinary water. In 1913 Frederick Soddy named isotopes, using a word suggested by Margaret Todd, a Scottish doctor and writer. It means 'same place', since they share one place in the periodic table.",
+   "examples": [
+    "About 1 in 6,400 hydrogen atoms in sea water is deuterium.",
+    "Tin has ten stable isotopes, more than any other element. Gold has only one.",
+    "Many of India's power reactors, such as those at Kalpakkam in Tamil Nadu, use heavy water to slow neutrons."
+   ],
+   "perspectives": [],
+   "one_view": "Counting neutrons is done with an instrument called a mass spectrometer, and the idea is agreed. How isotopes behave inside the nucleus is in the lesson on the nucleus.",
+   "art": "Three carbon atoms in a row, each with six red beads, and six, seven and eight white beads, labelled carbon-12, carbon-13 and carbon-14.",
+   "context": "This card shows what happens to an atom when you change only the number of neutrons."
+  },
+  {
+   "concept": "A nucleus weighs less than the pieces it is made of, and the missing weight is what holds it together",
+   "status": "defined",
+   "definition": "Add the masses of a nucleus's separate protons and neutrons, and the total is more than the mass of the nucleus itself. The missing mass is the energy that binds the pieces together.",
+   "description": "Helium has 2 protons, 2 neutrons and 2 electrons. In atomic mass units, where carbon-12 is exactly 12, a proton is 1.00728, a neutron 1.00866 and an electron 0.00055. Two of each add up to 2.01456 + 2.01732 + 0.00110 = 4.03298. A real helium atom weighs 4.00260. So about 0.0304 units, or 0.75 percent, is missing. Einstein's rule E = mc² says that mass and energy can turn into each other. The missing mass left as energy when the pieces joined, and the same energy must be put back to pull them apart. This is why the Sun shines. Joining four hydrogen atoms into one helium loses about 0.7 percent of their mass as light. The Sun does this to about 4 million tonnes of its own mass every second.",
+   "examples": [
+    "Four hydrogen atoms weigh 4.0313 mass units. One helium atom weighs 4.0026. The difference is 0.0287, which is about 0.7 percent.",
+    "To pull a helium nucleus completely apart takes the same energy that was given out when it formed, about 28 million electron-volts.",
+    "In proportion, a carbon-12 nucleus is missing a little more than helium: about 0.82 percent, against 0.75 percent."
+   ],
+   "perspectives": [
+    {
+     "who": "Albert Einstein, 1905",
+     "explanation": "In a short paper he asked whether the inertia of a body depends on how much energy it holds, and answered yes. A body that gives off energy gets lighter. He suggested that radium might be used to test this."
+    },
+    {
+     "who": "Lise Meitner and her nephew Otto Frisch, in December 1938 and January 1939",
+     "explanation": "They used this same bookkeeping to explain how uranium splits. The pieces weigh less than the uranium nucleus, and the missing mass matched the huge energy that was measured. Otto Hahn alone received the Nobel Prize for the discovery in 1944, and Meitner was left out."
+    }
+   ],
+   "art": "A balance with four loose beads on one pan and the same four beads tied into a single small ball on the other pan, tipping slightly lighter.",
+   "context": "This card shows how a sum of masses reveals the energy that holds a nucleus together."
+  },
+  {
+   "concept": "A neutron alone falls apart in about 15 minutes, though in many nuclei it lasts for ever",
+   "status": "defined",
+   "definition": "A free neutron, with no nucleus around it, turns into a proton, an electron and a neutrino. It does this after about 15 minutes on average. Inside most nuclei, the same neutron does not change.",
+   "description": "In 1920 Ernest Rutherford wondered whether a neutral particle might be a proton and an electron tucked tightly together. We now know there is no electron inside a neutron. The electron is made at the moment of the change. In January 1932 Irène Joliot-Curie and Frédéric Joliot in Paris saw an odd radiation knock protons out of paraffin wax. They took it for light of a very short wavelength. In February 1932 James Chadwick, in Cambridge, showed it was made of neutral particles about as heavy as protons. A free neutron lives about 880 seconds on average, which is about 15 minutes. In a stable nucleus, a neutron lasts as long as the nucleus does. Turning into a proton would cost the nucleus more energy than it gives back.",
+   "examples": [
+    "After about 10 minutes, half of a big crowd of free neutrons is gone. After an hour, only about 2 in 100 remain.",
+    "In carbon-14, which has 6 protons and 8 neutrons, one neutron turns into a proton in about half of the atoms every 5,730 years. The atom then has 7 protons and 7 neutrons, and is nitrogen-14.",
+    "Archaeologists date seeds and charcoal this way. Radiocarbon dates from seeds and charcoal at Keezhadi, near Madurai in Tamil Nadu, put the early layers of the town at more than 2,000 years old. Some archaeologists still ask exactly which layers the samples came from."
+   ],
+   "perspectives": [
+    {
+     "who": "Ernest Rutherford, 1920",
+     "explanation": "A neutron might be a proton and an electron joined so closely that they act as one neutral particle. This idea was set aside once the neutron's mass and the way it decays were understood."
+    },
+    {
+     "who": "Irène Joliot-Curie, Frédéric Joliot and James Chadwick, 1932",
+     "explanation": "The Joliot-Curies found the strange radiation and measured how it knocked protons out of wax, but they read it as light. Chadwick saw that only neutral particles of nearly the mass of a proton fit the numbers. He received the 1935 Nobel Prize in Physics. The couple received the Chemistry prize that year for another discovery."
+    }
+   ],
+   "art": "A single white bead sitting alone on a table, with an arrow showing it turning into a red bead while a tiny black bead and a faint ghost-shaped neutrino fly away.",
+   "context": "This card shows that a neutron's life depends on where it is, and leads to the next card about what a neutron is made of."
+  },
+  {
+   "concept": "Protons and neutrons are made of quarks, and a neutron becomes a proton when one down quark turns into an up quark",
+   "status": "defined",
+   "definition": "A proton is two up quarks and one down quark. A neutron is one up quark and two down quarks. An up quark carries two-thirds of a step of positive charge. A down quark carries one-third of a step of negative charge.",
+   "description": "Add the charges. A proton, up, up, down, is two-thirds plus two-thirds minus one-third. That is three-thirds, which is one whole step. A neutron, up, down, down, is two-thirds minus one-third minus one-third. That is nothing. So the fall of a neutron into a proton is one of its two down quarks changing into an up quark. The extra charge leaves as an electron, with a neutrino. The force that does this is the weak force, the same one that lets the Sun turn hydrogen into helium. The count of protons has gone up by one, so the element changes. The lesson on the particle zoo says more about quarks and why they are never found alone.",
+   "examples": [
+    "A helium nucleus holds 6 up quarks and 6 down quarks. Each of its two protons has 2 ups and 1 down. Each of its two neutrons has 1 up and 2 downs.",
+    "A carbon-12 nucleus holds 18 up quarks and 18 down quarks.",
+    "In a bead model, a proton is a red bead strung from two small ups and one small down. A neutron is a white bead strung from one up and two downs."
+   ],
+   "perspectives": [
+    {
+     "who": "Murray Gell-Mann, who named quarks in 1964",
+     "explanation": "At first he spoke of quarks as possibly only a way of keeping count. Nobody had seen one with a third of a step of charge. Later experiments showed that they are real pieces."
+    },
+    {
+     "who": "George Zweig, then a young researcher at CERN, 1964",
+     "explanation": "He proposed the same idea at the same time, and called the pieces 'aces'. His paper was circulated as a report and met with doubt. Today the idea is credited to both men."
+    }
+   ],
+   "art": "A red bead made of three small beads, two marked up and one marked down, beside a white bead made of one up and two downs, with an arrow flipping one down bead to up.",
+   "context": "This card gives the quark make-up of protons and neutrons, and shows what a neutron's change really is."
+  },
+  {
+   "concept": "Quarks group in other ways too: pairs, and in 2015 perhaps fives",
+   "status": "debated",
+   "definition": "Quarks bind into particles in several patterns. Three quarks make a proton or a neutron. A quark with an antiquark makes a particle called a pion. Whether five quarks can bind into one particle is still debated in detail.",
+   "description": "In 1935 Hideki Yukawa in Japan predicted a particle that carries the force between protons and neutrons. In 1947 Cecil Powell's group in Bristol found it, in tracks on photographic plates exposed on high mountains. These were pions, each made of a quark joined to an antiquark. The plate method owed much to Marietta Blau of Vienna, who developed it with Hertha Wambacher in the 1930s. She was nominated for the Nobel Prize several times and never won it, while Powell won in 1950. In 2015 the LHCb detector at CERN, near Geneva, saw signs of particles best fitted by five quarks, now called pentaquarks. Do the five sit in one tight bag, or as a three-quark piece loosely joined to a two-quark piece, like a very small molecule? Physicists still argue.",
+   "examples": [
+    "Pions are made in showers when cosmic rays from space strike the air high above the Earth.",
+    "Antimatter twins of every quark exist. The lesson on antimatter tells why they matter.",
+    "Detectors such as LHCb record the tracks of the pieces that fly out when particles collide, and physicists work back from the tracks."
+   ],
+   "perspectives": [
+    {
+     "who": "Theorists who favour a tight bag of five quarks",
+     "explanation": "All five quarks sit together in one small bag, bound by the strong force, in the way three quarks are in a proton."
+    },
+    {
+     "who": "Theorists who favour a loose pair of clumps, which they call a hadronic molecule",
+     "explanation": "Several of the observed pentaquarks have almost exactly the energy of two clumps just touching, one with three quarks and one with two. That fits a loosely bound pair better than a tight bag."
+    }
+   ],
+   "art": "Five small quark beads drawn in a tight bag on the left, and a three-bead clump touching a two-bead clump on the right, with a question mark between them.",
+   "context": "This card shows that three quarks in a proton are one pattern among several, and tells where physicists disagree."
+  },
+  {
+   "concept": "A proton has no sharp edge, so its size is the number you get from a bounce test",
+   "status": "defined",
+   "definition": "The proton's radius is about 0.84 femtometres. A femtometre is one millionth of a billionth of a metre.",
+   "description": "A proton is not a hard ball. It is a ball of charge that is thick in the middle and thins out towards the edge, like a puff of smoke. To say how big it is, physicists fire electrons at it and count how many bounce off at each angle. That gives a charge radius of about 0.84 femtometres, or 0.00000000000000084 metres. Even this number needed a long argument, which you read in the section on how we found out. The electron is different. Tests find no size at all. If it has one, it is smaller than a thousandth of a proton's width, so we call it a point. Is that a fact about the electron, or only the limit of our tests? Nobody can say.",
+   "examples": [
+    "A femtometre is to a metre as a millimetre is to a distance of a billion kilometres, about as far as Saturn from the Sun.",
+    "Think of a puff of smoke from an incense stick. It has a thick middle and no edge, and 'how wide' depends on how thin you let the smoke get.",
+    "The same bounce test, used on gold foil, gave Rutherford the size of the nucleus."
+   ],
+   "perspectives": [
+    {
+     "who": "Most particle physicists, using the Standard Model",
+     "explanation": "Electrons and quarks are points, with no size and no parts. This fits every test so far."
+    },
+    {
+     "who": "Theorists who study preons, an idea first put forward in 1974 by Jogesh Pati and Abdus Salam",
+     "explanation": "Electrons and quarks may be made of still smaller pieces, too small for any test so far. No evidence for such pieces has been found."
+    }
+   ],
+   "art": "A soft round cloud of red dots, thick in the middle and fading outwards, with a few small arrows showing electrons bouncing off it at different angles.",
+   "context": "This card says what 'the size of a proton' means when the proton has no sharp edge."
+  },
+  {
+   "concept": "No proton has ever been seen to fall apart, and the measured limit is a number with 34 zeros",
+   "status": "debated",
+   "definition": "In the best searches, protons last for more than 10 to the power 34 years, which is a 1 followed by 34 zeros. The universe is only about 14 billion years old.",
+   "description": "Watch one proton for a year, and you will almost certainly see nothing. So physicists watch a great many. The Super-Kamiokande detector in Japan holds about 50,000 tonnes of very pure water, in a mine under a mountain. The inner 22,500 tonnes are used for counting, and they hold nearly 10^34 protons. If a proton lasted 10^34 years, about one would break up in the tank every year. In more than twenty years of watching, no clear break-up has been seen. So the average life of a proton in the best-searched kind of break-up must be longer than about 10^34 years. That is roughly a million million million million times the age of the universe.",
+   "examples": [
+    "The tank is placed about a kilometre below ground so that cosmic rays are blocked.",
+    "Among the first deep searches in the world was one in the Kolar Gold Fields mine in Karnataka, about 2.3 kilometres underground.",
+    "If protons lasted only 10^25 years, a body of 60 kilograms would have a proton break up every few hours, and we would have noticed."
+   ],
+   "perspectives": [
+    {
+     "who": "The Standard Model, the table of known particles",
+     "explanation": "Protons are stable because a rule seems to hold, that the count of quarks minus antiquarks never changes. Nobody knows why the rule holds."
+    },
+    {
+     "who": "Howard Georgi and Sheldon Glashow, 1974",
+     "explanation": "Their grand unified theory linked quarks with electrons, so a proton must break up very slowly. Their simplest version predicted a life that experiments have since ruled out. Other versions allow a longer life."
+    },
+    {
+     "who": "Andrei Sakharov, 1967",
+     "explanation": "A young universe that began with equal matter and antimatter could end up with more matter only if some process changed the quark count. So something like proton decay may be real, but too slow to have been seen."
+    }
+   ],
+   "art": "A huge water tank deep under a mountain, lined with round light sensors, with a tiny question mark in the middle of the water.",
+   "context": "This card says how long protons last, how that is measured, and what physicists argue about."
+  },
+  {
+   "concept": "Atoms made of the same pieces give the same colours everywhere, and that lets us read the stars",
+   "status": "defined",
+   "definition": "Each kind of atom gives out and soaks up light only at its own set of colours, set by its electrons. So the light of a star is a fingerprint of the atoms in it.",
+   "description": "Heat hydrogen, and its electron jumps between levels. Each jump gives out one packet of light of one colour. One of those colours is a red line at 656 nanometres, a nanometre being a millionth of a millimetre. The same red line shows in light from the Sun and from distant galaxies, so the atoms there are built like ours. In 1920 Meghnad Saha, born near Dhaka, showed that the lines also depend on how hot a star is, because heat strips electrons off atoms. In 1925 Cecilia Payne, a young astronomer at Harvard, used his equation on starlight. She found that stars are mostly hydrogen and helium. Her teachers thought this impossible, and she wrote that the result was probably not real. In 1929 Henry Norris Russell reached the same answer another way, and credited her.",
+   "examples": [
+    "By mass, the Sun is about three-quarters hydrogen and one quarter helium.",
+    "Light from a galaxy billions of years away shows the same pattern of hydrogen lines, only shifted towards red by the stretching of space.",
+    "A coloured flame test works the same way. Common salt makes a flame yellow because of its sodium atoms."
+   ],
+   "perspectives": [],
+   "one_view": "So far every test finds the same atoms in far galaxies as here. Whether the strength of electric force could have changed over time is still tested, and is mentioned in the section on challenging ideas.",
+   "art": "A rainbow strip with a few dark lines, a star at one end and a hydrogen lamp at the other, with arrows joining matching lines.",
+   "context": "This card shows how counted, identical pieces let people read the stars."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A hydrogen atom can send out a radio wave 21 centimetres long, and radio telescopes map galaxies with it.",
+   "evidence": "In 1944 H. C. van de Hulst, a Dutch student, made a prediction. The electron and proton of hydrogen are both tiny magnets. He said that a hydrogen atom would give out a radio wave when the electron's magnet flips from one direction to the other. In 1951 Harold Ewen and Edward Purcell at Harvard caught it, and teams in the Netherlands and Australia confirmed it. Any one atom flips only about once in 10 million years or so, but there are so many atoms that the glow is strong. India's Giant Metrewave Radio Telescope near Pune is built to detect it."
+  },
+  {
+   "text": "Every atom has exactly as many electrons as protons, and the two charges cancel to better than one part in a billion billion.",
+   "evidence": "Experiments sent gases of atoms and of molecules through strong electric fields and found no sideways push. Other experiments measured sound in a sealed tank of gas for any sign of leftover charge. The best tests found nothing down to about a billionth of a billionth of one electron's charge in each atom. Nobody has a theory that explains why the electron and the proton, which are so different, should carry exactly opposite charges."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A free neutron lives about 880 seconds, and that one number is settled.",
+   "who": "Teams who run bottle experiments and teams who run beam experiments",
+   "for": "Bottle experiments trap very slow neutrons in a container, wait, and count the survivors. They get about 878 seconds. Beam experiments count the protons made when a beam of neutrons flies down a tube. They get about 888 seconds.",
+   "against": "The two numbers differ by about 10 seconds, far more than the stated errors. Either a hidden mistake lurks in one method, or something new is going on. A few physicists have suggested that neutrons sometimes turn into something unseen, but tests have not found it.",
+   "status": "debated",
+   "context": "The same particle, timed two careful ways, gives two answers. Nobody yet knows why, which shows how much careful measuring is still going on."
+  },
+  {
+   "claim": "Quarks are only a way of keeping count and are not real pieces.",
+   "who": "Murray Gell-Mann at first in 1964, and Geoffrey Chew and others who held the view called nuclear democracy",
+   "for": "Nobody had ever seen a quark alone, or a piece with a third of a step of charge. Chew argued that no particle is more basic than any other, and that all are made of one another.",
+   "against": "In 1968 and 1969 bounce tests at Stanford found hard points inside protons. Later, patterns in many families of particles fitted the quark picture exactly.",
+   "status": "rejected",
+   "context": "This is a case where a careful doubt was tested and answered. It is here to show that doubt belongs in science, even about ideas that later win."
+  },
+  {
+   "claim": "The strength of the electric force has changed a little over billions of years.",
+   "who": "John Webb and colleagues, who studied light from distant quasars from 1999",
+   "for": "Their measurements of atomic lines in quasar light suggested a change of about six parts in a million over about ten billion years.",
+   "against": "Other teams, using different telescopes, found no change. A later large survey set the limit much tighter. Most physicists think errors in measuring caused the first signal.",
+   "status": "minority",
+   "context": "Some scientists suggested the rules of atoms were different long ago. Most do not accept this. It is here to show that even the constants of nature are tested."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A proton has no sharp edge, yet we give it a size. What does it mean to say how big a thing is when it has no edge?",
+   "kind": "deep",
+   "hint": "Think about how you would measure a puff of smoke, and what you would have to decide first."
+  },
+  {
+   "q": "Gold and oxygen differ only in the count of the same three pieces. In what way is a gold ring 'made of gold' at all?",
+   "kind": "deep",
+   "hint": "Think about whether you can point to any one piece in the ring and say that it is the gold part."
+  },
+  {
+   "q": "A neutron alone turns into a proton in about 15 minutes, but inside many nuclei it lasts for ever. Is a neutron a thing, or a way of being placed?",
+   "kind": "deep",
+   "hint": "Compare it to a person who is a swimmer in a pool and not a swimmer on dry ground."
+  },
+  {
+   "q": "Two careful ways of timing a neutron's life disagree by about 10 seconds. How would you decide which is wrong, or whether both are right?",
+   "kind": "deep",
+   "hint": "Think about what the two methods count, and what could go wrong in each."
+  },
+  {
+   "q": "If nearly all of you is empty space, what is it that has your edge, your weight and your touch?",
+   "kind": "big",
+   "hint": "Ask what pushes back when you lean on a wall, and where that push comes from."
+  },
+  {
+   "q": "A helium nucleus weighs less than its pieces. When you say a thing weighs something, what exactly are you measuring?",
+   "kind": "deep",
+   "hint": "Think about where the missing weight went, and what a scale actually responds to."
+  },
+  {
+   "q": "Far galaxies make the same colours as a lamp in your kitchen. What would it mean for science if one day they did not?",
+   "kind": "big",
+   "hint": "Think about which of our answers depend on the pieces being the same everywhere."
+  },
+  {
+   "q": "If a living cell is only counts of the same three pieces, where does life lie? Is it in the counts, or in the way they are arranged and kept going?",
+   "kind": "big",
+   "hint": "Think about a kolam, and what is left when the flour is swept away."
+  },
+  {
+   "q": "Thinkers in India, Greece and China argued about the smallest piece with no instruments. What kind of evidence could have settled it for them, and what could not?",
+   "kind": "big",
+   "hint": "Think about which of their ideas could be tested by looking, weighing or counting, and which could not."
+  }
+ ],
+ "story": {
+  "title": "Three Bowls of Beads",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "Rukmini, Kayal and Hamida, the bead stall and the kolam are made up. The Meenakshi temple in Madurai is real. Kanada and the Vaisheshika teaching are real. The facts about atoms, neutrons and quarks are true. What a bead or an atom might feel is not known to anyone.",
+  "text": [
+   "Rukmini's bead stall stood in the shade of the east tower of the Meenakshi temple in Madurai. Before the shop opened each morning, she drew a kolam on the step. Kayal, who was ten and threaded beads there after school, watched her put down fifteen white dots, each a hand apart, and join them with one long line of flour.",
+   "'Fifteen dots,' said Kayal. 'And the whole pattern is in the lines.'",
+   "'The lines are what people see,' said Rukmini. 'The dots are what hold the lines in place.' She went inside and set out three steel bowls of seed beads. They were red, white and black, and each bead was about the size of a rice grain.",
+   "'Everything in this shop comes from these three bowls,' she said. 'A wedding necklace, a baby's wrist-string, a festival garland. I only change how many of each, and how they sit.'",
+   "That afternoon, a woman sat down on the bench. Hamida was a retired physics teacher, and she had come for a string for her niece. She watched Kayal counting. 'Do you know what you have there? A model of an atom. Red for protons, white for neutrons, black for electrons.' She picked up the bowls. 'Carbon is six red, six white, six black. Oxygen is eight of each.'",
+   "'My gold beads,' said Rukmini, 'have something golden in them.'",
+   "'Many people have thought so,' said Hamida. 'Kanada, a teacher in India more than two thousand years ago, taught that everything is made of tiny pieces called paramanu. The school that followed him said there were different kinds, for earth, water, fire and air. It was a fine idea, and it fitted what people saw. Gold looks as if it has gold in it.' She held up her fingers. 'But a gold atom is 79 red beads, 118 white and 79 black. The same three bowls. There is no gold bead.'",
+   "'Then where is the gold?'",
+   "'In the count,' said Hamida. 'And in the way they sit.'",
+   "Rukmini frowned. 'A count is not a thing.'",
+   "Kayal looked through the door at the kolam on the step. 'A kolam is only dots and lines,' she said. 'But you cannot say it is nothing.'",
+   "Hamida laughed. 'That is a better answer than most of my students gave me.' She tipped a red bead into her palm. 'If your kolam were an atom, all the red and white beads would be packed in the middle, in a speck too small to see. The black ones would be a faint mist across the whole step. Everything else would be empty.'",
+   "'Then why can I not walk through this bench?'",
+   "'Because the black mist of the bench pushes back on the black mist of your hand. You are not touching it. You are being pushed away.'",
+   "'And each red bead,' she added, 'is itself threaded from three smaller ones. Two ups and a down make a red. Two downs and an up make a white.'",
+   "'A necklace of necklaces,' said Rukmini.",
+   "Kayal pulled a white bead from the bowl and held it in her fist. 'If I left this one on the step by itself, would it stay white?'",
+   "Hamida's eyes brightened. 'No. Alone, a neutron turns red in about a quarter of an hour. Inside the necklace, it can stay white for ever.'",
+   "'So a neutron is not exactly a thing,' Kayal said slowly. 'It is a way of being placed.'",
+   "'Many physicists would not say it that way,' said Hamida. 'But carry the question home.'",
+   "By evening, the bowls were empty, and a hundred strings lay in baskets. Rukmini swept the kolam off the step with her palm. The dots were gone and the lines were gone, and only flour lay on the stone, the same flour as before. Tomorrow she would draw it again.",
+   "Kayal looked at the three bowls, then at her own hands, then at the street full of people and oil lamps and the great grey tower above them. 'If every bead is one of three kinds,' she said, 'what is a necklace, besides its beads?'",
+   "Nobody answered. Rukmini poured the beads back into their bowls and began counting for tomorrow."
+  ],
+  "epiphany": "Gold is not a special material. It is a count, and a way of sitting together. A pattern can be real without being a piece you can pick up.",
+  "ask": [
+   "If every bead in every necklace is one of three kinds, what is a necklace, besides its beads?",
+   "When Rukmini sweeps the kolam away, what exactly has gone, and what is left?"
+  ],
+  "art": [
+   "Kayal and Rukmini in a bead stall in Madurai, with three steel bowls of red, white and black beads.",
+   "A kolam of fifteen dots with a long flour line, drawn on a temple step at dawn.",
+   "Hamida holding a single red bead in her palm, with the temple tower behind her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, people pictured a proton as a point, like the electron. In the 1950s Robert Hofstadter and his team at Stanford University in California fired electrons at hydrogen and watched how they bounced. The bounces showed that a proton is a fuzzy ball, a little less than one femtometre across. Over many years, tests with electrons and with the colours of light from hydrogen settled on a radius of about 0.88 femtometres. In 2010 a team working in Switzerland and Germany did something new. They replaced the electron in a hydrogen atom with a muon, a heavier copy of the electron. A muon circles about 200 times closer in, so it feels the proton's size much more. They got 0.84 femtometres, which is about 4 percent smaller. Nobody could say who was wrong. Teams in Germany, Canada and the USA remeasured, using several methods. By 2019, most of the new results agreed on the smaller size. The older number was set aside, though scientists still discuss why some older measurements read high.",
+  "who": "Robert Hofstadter's team at Stanford, and later teams in Switzerland, Germany, Canada and the USA",
+  "when": "1950s to 2019",
+  "wrong_idea": "That the size of the proton was settled at about 0.88 femtometres (and, earlier, that a proton is a point with no size)."
+ },
+ "roots": {
+  "context": "You have counted the pieces of atoms with beads. Now we ask what a count, and a space full of fields, can tell us about who we are and what the world is.",
+  "deep_truth": {
+   "truth": "With the same three bowls of beads, you built hydrogen, carbon and oxygen. Only the counts changed. Real gold and real oxygen are the same. Every proton in the world is exactly like every other proton, and so is every electron. So gold and oxygen differ in counts and in arrangement. Nothing special to gold is added.",
+   "habit": "We speak of gold, iron and oxygen as if each had its own special material inside, a gold-ness or an iron-ness. That habit makes each substance look like a different kind of thing from the ground up. The beads show that below the atom there is only one set of pieces, counted and arranged in different ways.",
+   "evidence": "In Bead Atoms you built carbon and oxygen from the same three colours, and only the counts changed. The table of the first ten atoms in this lesson shows the same, and so does gold's count of 79, 118 and 79."
+  },
+  "three": {
+   "who_am_i": "Your body is built of the same three pieces as a star and a stone. No proton in you is special to you, and each could have been in a mango, a mountain or the Sun. So you are not a special material. You are a pattern of counts and arrangements that holds together for a while.",
+   "what_is_life": "A living being is a pattern of the same three pieces, kept going by taking some in and giving some out. Atoms of carbon and hydrogen pass through you in food and breath all the time. Science has no agreed definition of life. What it can say is that life is not a special kind of piece.",
+   "what_is_this_world": "Everything you see is a few kinds of piece, counted and arranged, with fields filling the space between them. That the same pieces make the same colours in far galaxies shows that the whole world is built from one set. The world is simple in its parts and rich in its patterns."
+  },
+  "thread": "The beads showed that gold is a count, and the kolam showed that a pattern can be real without being a piece. Both point the same way. What things are depends on how many pieces there are and how they sit. The pieces themselves are the same everywhere. The space between them, which looks empty, is where the forces act that hold the pattern together. This lesson gives a small, checkable picture of an old idea, that one thing appears as many.",
+  "teachings": [
+   {
+    "source": "Katha Upanishad 1.2.20",
+    "teaching": "The Self is smaller than the smallest and greater than the greatest, set in the heart of every creature.",
+    "link": "The verse is about the Self, and not about atoms. It meets this lesson where the smallest and the largest are joined, since the same three pieces make a speck of dust and a galaxy."
+   },
+   {
+    "source": "Tao Te Ching 11",
+    "teaching": "Thirty spokes meet in one hub, but the empty space in the middle makes the wheel useful. Clay is shaped into a pot, but the emptiness inside makes the pot useful.",
+    "link": "In an atom, the empty region is where the electron cloud sits, and it sets the atom's size, its touch and its chemistry. The empty part does real work."
+   },
+   {
+    "source": "The Heart Sutra (Prajnaparamita Hridaya), read by Buddhists in India, China, Japan and Tibet",
+    "teaching": "Form is emptiness, and emptiness is form. Things have no fixed nature of their own and arise from conditions.",
+    "link": "In the lesson, a thing is a count and an arrangement held by forces across mostly empty space. No separate material can be found inside. The sutra speaks of experience and not of atoms, and the likeness is a parallel and not a proof."
+   }
+  ],
+  "science": [
+   {
+    "text": "Almost all of an atom's volume holds no pieces of matter. Yet fields fill it and have effects that have been measured, such as the Lamb shift.",
+    "status": "settled"
+   },
+   {
+    "text": "Atoms in the Sun and in far galaxies are built from the same pieces as atoms on Earth, so far as every test shows.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Democritus of Abdera, about 400 BCE, and the Charvaka thinkers of ancient India",
+   "view": "Democritus is reported to have taught that nothing exists but atoms and empty space. The Charvaka said that only matter is real, and that the self ends with the body. For them, counting the pieces is all there is to say, and talk of oneness adds nothing. Many scientists today agree that no more is needed to explain atoms. Others say that the experience of being aware is left out by counts alone."
+  },
+  "practice": {
+   "title": "The hand on the table",
+   "mins": 3,
+   "say": "Sit at a table. Rest your palm on it and feel it hold you up. Breathe in slowly, and breathe out slowly. Say quietly that your hand is not touching the table. It is being pushed by it, across a gap too small to see. Take three more slow breaths. With each one, notice that the air going in is made of the same three pieces as the table and as you. Then ask yourself where you stop and the table begins.",
+   "kid": "Rest your hand on the table. Feel the push. Breathe slowly three times. Think that you and the table are both made of the same three pieces. Where do you stop and the table begin?"
+  },
+  "ask": [
+   "If the 'empty' part of an atom holds fields and does real work, what would a really empty place be?",
+   "If gold is only a count of the same three pieces, what do you mean when you say 'this ring is gold'?",
+   "Which of the pieces in your body are yours, and which are only passing through?"
+  ],
+  "art": "A girl and a woman at a bead stall in Madurai, with a half-swept kolam on the step, a bowl of beads and a faint cloud of dots spreading over the whole street."
+ },
+ "open_questions": [
+  {
+   "q": "Why do two careful ways of timing a free neutron give answers about 10 seconds apart?",
+   "why_open": "Each method has been repeated by several teams. Nobody has found a mistake that explains the gap, and nobody has found a new effect that would."
+  },
+  {
+   "q": "Do protons last for ever?",
+   "why_open": "No decay has been seen in searches that would have found a life of up to about 10^34 years. Some theories say protons must decay in the end, and others say never. Bigger tanks are being built to look further."
+  },
+  {
+   "q": "Why is a proton about 1,836 times heavier than an electron, and why are their charges exactly opposite?",
+   "why_open": "Both numbers are measured to many digits. No accepted theory explains either. Some physicists think the equal charges hint that quarks and electrons are linked in a deeper theory."
+  },
+  {
+   "q": "How does a proton get its spin, the way it behaves like a tiny spinning top?",
+   "why_open": "The spins of the three quarks add up to only part of the proton's spin. The rest is thought to come from the gluons and from the quarks' motion, but how much comes from each is still being measured."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Existing DeepKids lessons on the atom: sci.the-very-small.atoms.L3, sci.the-very-small.inside-the-atom.L4 and sci.the-very-small.particle-zoo.L5 (read to avoid repeating them)"
+  ],
+  "science": [
+   "R. A. Millikan, 'On the elementary electrical charge', Physical Review, 1913",
+   "J. Chadwick, 'Possible existence of a neutron', Nature, 1932",
+   "I. Curie and F. Joliot, reports to the Comptes Rendus, January 1932",
+   "W. E. Lamb and R. C. Retherford, Physical Review, 1947",
+   "S. Chandrasekhar, 'The maximum mass of ideal white dwarfs', Astrophysical Journal, 1931",
+   "A. Hewish, S. J. Bell and others, 'Observation of a rapidly pulsating radio source', Nature, 1968",
+   "M. N. Saha, 'Ionization in the solar chromosphere', Philosophical Magazine, 1920",
+   "C. H. Payne, 'Stellar Atmospheres', Harvard doctoral thesis, 1925",
+   "R. Pohl and others, 'The size of the proton', Nature, 2010",
+   "W. Xiong and others, 'A small proton charge radius from an electron-proton scattering experiment', Nature, 2019",
+   "LHCb collaboration, observation of pentaquark states, Physical Review Letters, 2015",
+   "Super-Kamiokande collaboration, search for proton decay, Physical Review D, 2020",
+   "Particle Data Group, Review of Particle Physics, entries on the neutron and the proton",
+   "H. I. Ewen and E. M. Purcell, Nature, 1951"
+  ]
+ },
+ "playtest": {
+  "note": "The main investigation uses beads or small paper dots in three colours, a sheet of paper, a ruler and a measuring tape or long string, so it works in any flat in any season, with no chemicals. The child does not know beforehand that only the counts change from one element to the next, that an extra neutron leaves the element unchanged, that quark groups of three give whole-number charges only for certain mixes, or that a proton drawn to scale in an 8 metre hall is about as thick as one hair. All the sizes and masses are rounded. A parent should know that the bead models do not show the electrons as a cloud, and that the sentence 'the atom is mostly empty' is explained as a picture with limits. Written on paper and worked out by program, not yet tried at home. Try the dotted beans first: 20 tosses should give 6 to 14 dot-up. A hair wound 30 times should make a coil of about 1.5 to 3 millimetres. Fact check 12 Dec 2026: 24 items checked: 17 fine, 3 corrected, 2 softened, 0 removed, 2 still unverified. Checked on web pages: Webb's quasar result (about 5.7 parts in a million), Keezhadi (6th century BCE dating, some questions about layers), Kolar Gold Fields (about 2.3 kilometres, 1960 to 1992), Super-Kamiokande (about 50,000 tonnes, 1 kilometre, limit 2.4 times 10^34 years), Soddy, Margaret Todd and tin, and Chandrasekhar and Eddington. Corrected: the body-proton-decay example (it said every few minutes; the sum gives every few hours at 10^25 years), the white dwarf mass (half to one Sun), and 'exactly 1,836'. Softened: the ratio of atom to proton width (now a range of 60,000 to 100,000), and the Keezhadi layers. Also fixed: the quark-bead activity needed a spare bead, the one-rupee coin size, a joke about a brother, and two jokes in which things felt or chose. All sums, both games and every answer key were recomputed by program. Second fact check (12 Dec 2026): 32 confirmed, 4 corrected, 3 softened, 9 left.",
+  "main_investigation": "Bead Atoms and the Hair Across the Hall",
+  "verify": [
+   "Ancient-text items that still need a reader of the text: the Heart Sutra line as worded, the Jain Tattvartha Sutra chapter 5 reading (touch, taste, smell and colour; 'smooth' and 'rough') which no page seen this pass showed, and Democritus as Aristotle reported him. Checked this pass: Katha Upanishad 1.2.20, Tao Te Ching 11 (thirty spokes), the Vaisheshika dating (6th to 2nd century BCE by the usual account) and Umaswati's date (2nd to 5th century CE).",
+   "History not yet seen on a page: Rutherford 1920 on a proton-electron neutron, the January and February 1932 dates, Yukawa 1935 and Powell's group in 1947, Welton 1948, Sakharov 1967, and Gell-Mann's first view of quarks as only a way of counting.",
+   "Statements from memory: the atom neutrality limit, the solar neutrino count through a thumbnail ('billions' is safe), and the smoke detector (americium) and MRI lines.",
+   "Home trials not yet done: a hair wound 30 times should give a coil of about 1.5 to 3 millimetres, the dotted beans should give 6 to 14 dot-up in 20 tosses, and the map scale of 2 kilometres for an atom with a 2 centimetre proton. The oil drop values in the activity are made-up round multiples of 1.6."
+  ],
+  "flashcard_words": [
+   "atom",
+   "proton",
+   "neutron",
+   "electron",
+   "nucleus",
+   "charge",
+   "ion",
+   "isotope",
+   "deuterium",
+   "quark",
+   "up quark",
+   "down quark",
+   "antiquark",
+   "pion",
+   "pentaquark",
+   "neutrino",
+   "mass",
+   "atomic mass unit",
+   "femtometre",
+   "nanometre",
+   "white dwarf",
+   "neutron star",
+   "pulsar",
+   "field",
+   "vacuum",
+   "weak force",
+   "radius",
+   "ampere",
+   "spectrum"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Atom",
+   "meaning": "A tiny piece of matter made of protons, neutrons and electrons. Every kind of atom is counted by its pieces.",
+   "example": "A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds.",
+   "art": "A simple labelled picture for the word 'Atom': A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A piece of an atom with one step of positive charge, found in the nucleus.",
+   "example": "Hydrogen has 1 proton and gold has 79.",
+   "art": "A simple labelled picture for the word 'Proton': Hydrogen has 1 proton and gold has 79."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A piece of an atom with no charge, found in the nucleus beside the protons.",
+   "example": "A carbon atom has 6 protons and usually 6 neutrons.",
+   "art": "A simple labelled picture for the word 'Neutron': A carbon atom has 6 protons and usually 6 neutrons."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light piece of an atom with one step of negative charge, found outside the nucleus.",
+   "example": "A neutral carbon atom has 6 electrons, the same as its number of protons.",
+   "art": "A simple labelled picture for the word 'Electron': A neutral carbon atom has 6 electrons, the same as its number of protons."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom, where the protons and neutrons are packed together.",
+   "example": "In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair.",
+   "art": "A simple labelled picture for the word 'Nucleus': In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of some pieces of matter that makes them push or pull each other. It comes as positive or negative.",
+   "example": "A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge.",
+   "art": "A simple labelled picture for the word 'Electric charge': A comb rubbed on dry hair picks up paper bits because it has gained electrons and so a charge."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has gained or lost electrons, so it carries a charge.",
+   "example": "A sodium atom that lets one electron go is a sodium ion with one step of positive charge.",
+   "art": "A simple labelled picture for the word 'Ion': A sodium atom that lets one electron go is a sodium ion with one step of positive charge."
+  },
+  {
+   "term": "Element",
+   "meaning": "A kind of atom, picked out by its number of protons.",
+   "example": "Every atom with 8 protons is oxygen, whatever its number of neutrons.",
+   "art": "A simple labelled picture for the word 'Element': Every atom with 8 protons is oxygen, whatever its number of neutrons."
+  },
+  {
+   "term": "Isotope",
+   "meaning": "One of the atoms of an element that has a different number of neutrons.",
+   "example": "Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons.",
+   "art": "A simple labelled picture for the word 'Isotope': Carbon-12 and carbon-14 are both carbon, with 6 and 8 neutrons."
+  },
+  {
+   "term": "Deuterium",
+   "meaning": "A kind of hydrogen whose nucleus holds one neutron as well as one proton.",
+   "example": "Water made with deuterium is called heavy water.",
+   "art": "A simple labelled picture for the word 'Deuterium': Water made with deuterium is called heavy water."
+  },
+  {
+   "term": "Quark",
+   "meaning": "A particle that is a part of a proton or a neutron. Nobody has ever found one alone.",
+   "example": "A proton is two up quarks and one down quark.",
+   "art": "A simple labelled picture for the word 'Quark': A proton is two up quarks and one down quark."
+  },
+  {
+   "term": "Up quark",
+   "meaning": "A quark that carries two-thirds of a step of positive charge.",
+   "example": "Two up quarks and one down quark add up to the one step of charge of a proton.",
+   "art": "A simple labelled picture for the word 'Up quark': Two up quarks and one down quark add up to the one step of charge of a proton."
+  },
+  {
+   "term": "Down quark",
+   "meaning": "A quark that carries one-third of a step of negative charge.",
+   "example": "A neutron holds one up quark and two down quarks.",
+   "art": "A simple labelled picture for the word 'Down quark': A neutron holds one up quark and two down quarks."
+  },
+  {
+   "term": "Antiquark",
+   "meaning": "The partner of a quark with the opposite charge. Quark and antiquark can bind in pairs.",
+   "example": "A pion is made of a quark and an antiquark.",
+   "art": "A simple labelled picture for the word 'Antiquark': A pion is made of a quark and an antiquark."
+  },
+  {
+   "term": "Pion",
+   "meaning": "A particle made of one quark and one antiquark, found in showers when cosmic rays hit the air.",
+   "example": "Pions carry the pull between protons and neutrons in a nucleus.",
+   "art": "A simple labelled picture for the word 'Pion': Pions carry the pull between protons and neutrons in a nucleus."
+  },
+  {
+   "term": "Pentaquark",
+   "meaning": "A particle that seems to be made of five quarks. Scientists argue about how the five are held.",
+   "example": "Detectors at CERN saw signs of pentaquarks in 2015.",
+   "art": "A simple labelled picture for the word 'Pentaquark': Detectors at CERN saw signs of pentaquarks in 2015."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A very light particle with no charge that hardly ever bumps into anything. It leaves when a neutron turns into a proton.",
+   "example": "Billions of neutrinos from the Sun pass through your thumbnail every second.",
+   "art": "A simple labelled picture for the word 'Neutrino': Billions of neutrinos from the Sun pass through your thumbnail every second."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How hard a thing is to get moving. Weight comes from it.",
+   "example": "A cricket ball has more mass than a table tennis ball, so it is harder to start moving.",
+   "art": "A simple labelled picture for the word 'Mass': A cricket ball has more mass than a table tennis ball, so it is harder to start moving."
+  },
+  {
+   "term": "Atomic mass unit",
+   "meaning": "A small unit for weighing atoms, defined so that a carbon-12 atom is exactly 12 units.",
+   "example": "A proton weighs about 1 unit.",
+   "art": "A simple labelled picture for the word 'Atomic mass unit': A proton weighs about 1 unit."
+  },
+  {
+   "term": "Femtometre",
+   "meaning": "A length of one millionth of a billionth of a metre. Used for the width of a nucleus.",
+   "example": "A proton is a bit less than 1 femtometre in radius.",
+   "art": "A simple labelled picture for the word 'Femtometre': A proton is a bit less than 1 femtometre in radius."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "A length of one billionth of a metre, or a millionth of a millimetre.",
+   "example": "Red light has a wavelength of about 656 nanometres.",
+   "art": "A simple labelled picture for the word 'Nanometre': Red light has a wavelength of about 656 nanometres."
+  },
+  {
+   "term": "Radius",
+   "meaning": "The distance from the centre of a round thing to its edge. For an atom it is a rough number, because an atom has no sharp edge.",
+   "example": "A proton has a radius of about 0.84 femtometres.",
+   "art": "A simple labelled picture for the word 'Radius': A proton has a radius of about 0.84 femtometres."
+  },
+  {
+   "term": "White dwarf",
+   "meaning": "The Earth-sized core left when a star like the Sun dies, where atoms are pressed close.",
+   "example": "A teaspoon of white dwarf would weigh several tonnes.",
+   "art": "A simple labelled picture for the word 'White dwarf': A teaspoon of white dwarf would weigh several tonnes."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "The core of a dead star that has been squeezed until electrons and protons became neutrons.",
+   "example": "A neutron star is only about 20 kilometres wide and has more mass than the Sun.",
+   "art": "A simple labelled picture for the word 'Neutron star': A neutron star is only about 20 kilometres wide and has more mass than the Sun."
+  },
+  {
+   "term": "Pulsar",
+   "meaning": "A neutron star that spins and flashes radio waves towards Earth like a lighthouse.",
+   "example": "The Giant Metrewave Radio Telescope near Pune listens to pulsars.",
+   "art": "A simple labelled picture for the word 'Pulsar': The Giant Metrewave Radio Telescope near Pune listens to pulsars."
+  },
+  {
+   "term": "Field",
+   "meaning": "A region of space in which a force can act, such as an electric field.",
+   "example": "A magnet makes a field that you can see by the way iron filings line up.",
+   "art": "A simple labelled picture for the word 'Field': A magnet makes a field that you can see by the way iron filings line up."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with no pieces of matter in it. Fields can still be there.",
+   "example": "The space between two flat metal plates in the Casimir test is a vacuum.",
+   "art": "A simple labelled picture for the word 'Vacuum': The space between two flat metal plates in the Casimir test is a vacuum."
+  },
+  {
+   "term": "Weak force",
+   "meaning": "One of the basic forces. It lets a down quark turn into an up quark.",
+   "example": "The weak force is at work when the Sun turns hydrogen into helium.",
+   "art": "A simple labelled picture for the word 'Weak force': The weak force is at work when the Sun turns hydrogen into helium."
+  },
+  {
+   "term": "Ampere",
+   "meaning": "A unit for how many charges pass in a second through a wire.",
+   "example": "A phone charger that gives one ampere moves about 6 billion billion electrons each second.",
+   "art": "A simple labelled picture for the word 'Ampere': A phone charger that gives one ampere moves about 6 billion billion electrons each second."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "The set of colours that a light is made of, spread out so each colour can be seen on its own.",
+   "example": "A rainbow is the spectrum of sunlight spread by raindrops.",
+   "art": "A simple labelled picture for the word 'Spectrum': A rainbow is the spectrum of sunlight spread by raindrops."
+  },
+  {
+   "term": "Half-life",
+   "meaning": "The time in which half of a crowd of unstable atoms or particles has changed.",
+   "example": "The half-life of carbon-14 is about 5,730 years.",
+   "art": "A simple labelled picture for the word 'Half-life': The half-life of carbon-14 is about 5,730 years."
+  },
+  {
+   "term": "Radioactive",
+   "meaning": "Describes an atom whose nucleus can change by itself and send out rays or particles.",
+   "example": "Carbon-14 is radioactive, and carbon-12 is not.",
+   "art": "A simple labelled picture for the word 'Radioactive': Carbon-14 is radioactive, and carbon-12 is not."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The length of one full wave. For light, it sets the colour.",
+   "example": "Red light has a longer wavelength than violet light.",
+   "art": "A simple labelled picture for the word 'Wavelength': Red light has a longer wavelength than violet light."
+  },
+  {
+   "term": "Gluon",
+   "meaning": "A particle that holds quarks together inside a proton or a neutron.",
+   "example": "Part of the spin of a proton is thought to come from its gluons.",
+   "art": "A simple labelled picture for the word 'Gluon': Part of the spin of a proton is thought to come from its gluons."
+  },
+  {
+   "term": "Fusion",
+   "meaning": "Joining small nuclei to make a bigger one, with a little mass given out as light and heat.",
+   "example": "The Sun joins hydrogen nuclei into helium.",
+   "art": "A simple labelled picture for the word 'Fusion': The Sun joins hydrogen nuclei into helium."
+  },
+  {
+   "term": "Paramanu",
+   "meaning": "The Sanskrit word for the smallest piece of matter in the old Indian schools of Vaisheshika and Jain thought.",
+   "example": "Kanada's school taught that the world is made of paramanu.",
+   "art": "A simple labelled picture for the word 'Paramanu': Kanada's school taught that the world is made of paramanu."
+  },
+  {
+   "term": "Kolam",
+   "meaning": "A pattern drawn on the ground with rice flour, built from dots and lines.",
+   "example": "A kolam of fifteen dots stays a pattern even if you cannot pick up the pattern itself.",
+   "art": "A simple labelled picture for the word 'Kolam': A kolam of fifteen dots stays a pattern even if you cannot pick up the pattern itself."
+  },
+  {
+   "term": "Space (empty space)",
+   "meaning": "A word that sounds exact but is not. We use it for the room where things can sit and move. Science has no final answer on what space is, and you can question it.",
+   "example": "Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields.",
+   "art": "A simple labelled picture for the word 'Space (empty space)': Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word we use for what it takes to make something change or move. Science has no single final definition of energy, but scientists can count how much is there before and after a change.",
+   "example": "A cricket ball in flight has energy of movement.",
+   "art": "A simple labelled picture for the word 'Energy': A cricket ball in flight has energy of movement."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together that acts as one piece.",
+   "example": "Two hydrogen atoms and one oxygen atom make one water molecule.",
+   "art": "A simple labelled picture for the word 'Molecule': Two hydrogen atoms and one oxygen atom make one water molecule."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A radio wave of short length, used in kitchen ovens and in some telescopes.",
+   "example": "In 1947 microwaves were used to measure the hydrogen atom's small shift.",
+   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to measure the hydrogen atom's small shift."
+  },
+  {
+   "term": "Electromagnetic wave",
+   "meaning": "A wave of electric and magnetic fields. Light, radio waves and microwaves are all kinds.",
+   "example": "The 21 centimetre wave from hydrogen is an electromagnetic wave.",
+   "art": "A simple labelled picture for the word 'Electromagnetic wave': The 21 centimetre wave from hydrogen is an electromagnetic wave."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "How many times a wave or a swing repeats each second.",
+   "example": "An ammonia molecule flips inside out about 24 billion times a second.",
+   "art": "A simple labelled picture for the word 'Frequency': An ammonia molecule flips inside out about 24 billion times a second."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. Science has no final answer on why it exists, but we can measure it.",
+   "example": "Gravity squeezes a dying star into a white dwarf or a neutron star.",
+   "art": "A simple labelled picture for the word 'Gravity': Gravity squeezes a dying star into a white dwarf or a neutron star."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much mass sits in a given space, such as a cubic centimetre.",
+   "example": "A teaspoon of a white dwarf has a very high density.",
+   "art": "A simple labelled picture for the word 'Density': A teaspoon of a white dwarf has a very high density."
+  },
+  {
+   "term": "Inertia",
+   "meaning": "The way a thing keeps on as it is, unless something changes it. A heavy thing has more.",
+   "example": "A heavy cart is harder to start than a light one.",
+   "art": "A simple labelled picture for the word 'Inertia': A heavy cart is harder to start than a light one."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Energy that travels out from a source, such as light or the rays from an unstable nucleus.",
+   "example": "A radioactive atom gives out radiation when its nucleus changes.",
+   "art": "A simple labelled picture for the word 'Radiation': A radioactive atom gives out radiation when its nucleus changes."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Bead Atoms and the Hair Across the Hall",
+   "mins": 40,
+   "context": "In this investigation you build the first ten atoms and a gold atom from three bowls of beads. Then you stretch a hydrogen atom across a hall and compare its proton with a hair. You find out what makes gold differ from oxygen, and how little room the centre of an atom takes.",
+   "days": 1,
+   "question": "If every atom is made of the same three pieces, what makes gold different from oxygen? And how much of an atom does its centre fill?",
+   "predict": "Before you build, guess two things. Will gold need a special bead that oxygen does not have? How wide will a proton be if a hydrogen atom stretches across a hall? Say why you think so.",
+   "fair_test": "Every atom is built from the same three bowls, so the only thing that changes is the count. You count each atom twice, once in tens and once one by one. The hall and the hair use the same ratio and the same method every time. You test two hairs, because hairs differ in width.",
+   "results_table": [
+    "Atom",
+    "Red beads (protons)",
+    "White beads (neutrons)",
+    "Black beads (electrons)",
+    "Total beads",
+    "Charge (red minus black)"
+   ],
+   "safety": "Beads are small parts. Keep them away from children under 5, and never put a bead in the mouth or nose.",
+   "record": "Fill in the table for all ten atoms, gold and the sodium ion. Then write the hall length, the proton width and the hair width. Write one sentence each for what you think, what you saw and why.",
+   "materials": [
+    {
+     "item": "about 300 beads in three colours (about 85 red, 125 white and 85 black), or dried rajma, rice grains and kala chana, or paper dots",
+     "qty": 1,
+     "buy": "b-beads"
+    },
+    {
+     "item": "three small bowls or cups",
+     "qty": 3
+    },
+    {
+     "item": "a sheet of A4 paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a few hairs, or a thread of sewing cotton",
+     "qty": 2
+    },
+    {
+     "item": "a calculator or a phone",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A child's hands sorting red, white and black beads into three steel bowls beside a sheet with a small circle inside a big circle.",
+     "caption": "1. Set out three bowls of beads and draw a nucleus circle inside an electron circle."
+    },
+    {
+     "art": "A bead model of carbon on the sheet, with 6 red and 6 white beads in the small circle and 6 black beads round the big circle.",
+     "caption": "2. Build hydrogen, helium and carbon, then the rest of the first ten."
+    },
+    {
+     "art": "A bead model of gold with cups of ten beads in rows beside the sheet and a tally list.",
+     "caption": "3. Build gold in cups of ten and write the counts."
+    },
+    {
+     "art": "A long corridor with a measuring tape along the floor, and a child holding a coiled hair beside a ruler.",
+     "caption": "4. Measure the hall, work out the proton width, and compare with a hair wound round a pencil."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Put three bowls on a table: red beads for protons, white beads for neutrons and black beads for electrons. Draw a small circle 3 centimetres wide in the middle of a sheet of paper. Draw a big circle 25 centimetres wide round it.",
+     "say": "Red beads are protons, white beads are neutrons and black beads are electrons. Protons and neutrons go in the small circle, which is the nucleus. Electrons go in the big circle.",
+     "kid": "Set out three bowls of beads. Red is proton, white is neutron, black is electron. Draw a small circle inside a big one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which circle will hold the heavy pieces, and which will hold the light ones? What do you think, and why?",
+       "good": [
+        "The small circle for protons and neutrons. The big circle for electrons, because the electrons are lighter and spread out."
+       ]
+      }
+     ],
+     "parent": "Keep beads away from children under 5. If you have no beads, use dried rajma, rice grains and kala chana, or paper dots cut from three colours. Bead sizes in this model do not show the real sizes."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Build hydrogen, helium and carbon on the sheet. Hydrogen is 1 red, 0 white and 1 black. Helium is 2 red, 2 white and 2 black. Carbon is 6 red, 6 white and 6 black. Write each count in the results table.",
+     "say": "Build hydrogen first, then helium, then carbon. Put red and white beads in the small circle and black beads in the big circle. Write the three counts each time.",
+     "kid": "Build hydrogen, helium and carbon. Write the red, white and black counts for each in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed from hydrogen to helium to carbon?",
+       "good": [
+        "Only the counts. The same three kinds of bead were used every time."
+       ]
+      }
+     ],
+     "think": "Did you need any new kind of bead to go from hydrogen to carbon?"
+    },
+    {
+     "id": "s3",
+     "mins": 7,
+     "do": "Build the rest of the first ten atoms one after another, taking beads from the old atom for the new. Use the counts in the parent note. Write each count in the table. Add up the beads for the total.",
+     "say": "Lithium, beryllium, boron, nitrogen, oxygen, fluorine and neon come next. Guess first how many black beads each one needs, then check by counting the red beads.",
+     "kid": "Build the next seven atoms. Guess the black beads before you count the red ones. Write every count.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many black beads does a neutral atom need, and how do you know?",
+       "good": [
+        "As many as the red beads, so the charges cancel."
+       ]
+      }
+     ],
+     "parent": "Counts as red, white, black. Lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10. These are the commonest kind of each atom. Many atoms have kinds with other neutron counts."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Now build gold with 79 red, 118 white and 79 black beads. Count each colour into cups of ten, then add the left-over beads. Write the counts and the total of 276 in the table. If you have too few beads, tally marks on paper stand in for the rest.",
+     "say": "Gold has 79 red, 118 white and 79 black. Count each colour in tens. Then look for a gold bead in your bowls.",
+     "kid": "Count out gold in tens. 79 red, 118 white, 79 black. Is there a gold bead anywhere?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the gold in your bead atom?",
+       "good": [
+        "There is no gold bead. The gold is in the count and the way the pieces sit."
+       ]
+      }
+     ],
+     "think": "How is gold different from oxygen, in beads?"
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Build sodium with 11 red, 12 white and 11 black. Take one black bead away and set it beside the sheet. Write the new count and work out the charge as red minus black.",
+     "say": "Sodium lets one electron go. Count the red and the black beads again. What is the charge now?",
+     "kid": "Take one black bead from sodium. Count again. What is the charge?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed and what stayed the same?",
+       "good": [
+        "One electron left. The protons stayed at 11, so it is still sodium, now with one step of positive charge."
+       ]
+      }
+     ],
+     "parent": "The sodium atom is now a sodium ion, Na+. The number of protons stayed 11, so it is still sodium."
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "Measure the length of your longest room or a corridor with a tape. Aim for about 8 metres, or use what you have. Write the length in millimetres. Divide it by 100,000 on a calculator. This is the width of a proton if the whole hydrogen atom is stretched across that length.",
+     "say": "A hydrogen atom is about 100,000 times wider than its proton. Stretch the atom across this hall. Divide the length in millimetres by 100,000 to get the width of the proton.",
+     "kid": "Measure the hall in millimetres. Divide by 100,000. That is the width of the proton.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Before you measure the hair, guess: is the proton thicker or thinner than a hair?",
+       "good": [
+        "About the same or a little thinner. In an 8 metre hall it is about as thick as a hair."
+       ]
+      }
+     ],
+     "parent": "An 8 metre hall gives 8,000 millimetres divided by 100,000, which is 0.08 millimetre. The ratio is a rough one, since an atom has no sharp edge."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Pull out one hair. Wind it 30 times side by side round a pencil, with no gaps. Measure the length of the coil in millimetres. Divide by 30 to get the width of one hair. Repeat with a second hair. Compare with the proton width.",
+     "say": "Wind a hair round a pencil 30 times with no gaps. Measure the coil and divide by 30. Is your hair thicker or thinner than the proton in your hall?",
+     "kid": "Wind a hair 30 times round a pencil. Measure the coil. Divide by 30.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In the hall, where would the black beads be?",
+       "good": [
+        "Spread as a faint mist across the whole hall, with the proton as one hair in the middle."
+       ]
+      }
+     ],
+     "parent": "A hair is usually 0.05 to 0.1 millimetre wide, so 30 turns make a coil of about 1.5 to 3 millimetres. If there is no hair to spare, use a single thread of sewing cotton, about 0.1 millimetre. A pencil dot is about 0.3 millimetre across."
+    },
+    {
+     "id": "s8",
+     "mins": 5,
+     "do": "Write three lines. 'What I think' is your first guess. 'What I saw' is your counts and measurements. 'Why' is your reason. Then fill in the last column of the table for every atom.",
+     "say": "Say what you thought at the start, what the beads and the hair showed, and why. Did gold need a special bead? How much of the hall did the proton fill?",
+     "kid": "Write what you thought, what you saw, and why. Did gold need a special bead?",
+     "adult": false,
+     "parent": "This test cannot show that atoms are made of beads or that electrons make a cloud. It shows what counts do. The sentence 'an atom is mostly empty' is a picture with limits. Fields fill the space, as the lesson explains.",
+     "think": "If the proton is one hair in a hall, what do you think fills the rest of the hall?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Thread a proton and a neutron from quark beads",
+   "mins": 20,
+   "context": "In this activity you thread a proton and a neutron from small beads for quarks. You add up the charges in thirds. Then you turn a neutron into a proton to see where the charge goes.",
+   "days": 1,
+   "record": "Draw your three necklaces with the total charge under each, and write one sentence about where the charge went.",
+   "materials": [
+    {
+     "item": "7 small beads in two colours (4 pink for up quarks and 3 blue for down quarks) and a black bead",
+     "qty": 1,
+     "buy": "b-beads"
+    },
+    {
+     "item": "a thread or thin string",
+     "qty": 1
+    },
+    {
+     "item": "paper strips and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Two short strings of small beads on a table, one with two pink beads and one blue bead, one with one pink and two blue beads.",
+     "caption": "1. Thread a proton as up, up, down and a neutron as up, down, down."
+    },
+    {
+     "art": "A paper strip with the words up plus 2 thirds, down minus 1 third and the sums written beneath.",
+     "caption": "2. Add the charges in thirds for each string."
+    },
+    {
+     "art": "A neutron string with one blue bead being slid off, a pink bead put on, and a black bead set aside.",
+     "caption": "3. Turn a down bead into an up bead and set aside a black bead for the electron."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Take 4 small beads of one colour for up quarks and 3 of another for down quarks. Write on a paper strip: up is +2 thirds, down is −1 third. Thread two up beads and one down bead on a string. Add the thirds.",
+     "say": "An up quark carries plus 2 thirds of a step. A down quark carries minus 1 third. Add them for two ups and a down.",
+     "kid": "Thread up, up, down. Add the charges in thirds. What do you get?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the total charge of up, up, down?",
+       "good": [
+        "Plus 2 and plus 2 and minus 1 make plus 3 thirds, which is one whole step. This is a proton."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Thread a second string with one up bead and two down beads. Add the thirds. Write the answer next to the string and label it.",
+     "say": "Now thread one up and two downs. Add the thirds again. Which particle has no charge at all?",
+     "kid": "Thread up, down, down. Add the thirds. Is the charge zero?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which string is the proton and which is the neutron?",
+       "good": [
+        "Up, up, down is the proton. Up, down, down is the neutron."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Take the neutron string. Slide off one down bead and put your spare up bead in its place. Add the thirds. Add a black bead for the electron that leaves. Its charge is minus 1 step, which is minus 3 thirds. Add all the charges again.",
+     "say": "A neutron falls into a proton when one down quark turns into an up quark. The extra charge leaves as an electron and a neutrino. Check that the total stays zero.",
+     "kid": "Swap one down bead for an up bead. Add a black bead for the electron. Is the total still zero?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Was there an electron inside the neutron before the change?",
+       "good": [
+        "No. The electron is made at the moment of the change."
+       ]
+      }
+     ],
+     "parent": "The neutrino has no charge, so a grey bead would add nothing. The weak force does this change. There was no electron inside the neutron before, the electron is made as the change happens."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Draw the three strings as three necklaces and write the total charge under each. Write one sentence that says why the quarks inside a proton must add up to a whole step.",
+     "say": "Draw all three necklaces, with the charges. Why do the charges of three quarks add up to whole steps, though each quark has a part of a step?",
+     "kid": "Draw your three necklaces. Write the total charge under each.",
+     "adult": false,
+     "think": "Quarks have parts of a step of charge, yet nobody has found one alone. What does that tell you?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Read the starlight: which atoms are in the mystery star?",
+   "mins": 22,
+   "context": "In this activity you draw the coloured lines that three kinds of atom make, and match them to the lines of a mystery star. You find out how light can tell us which atoms are in a star.",
+   "days": 1,
+   "record": "Draw the mystery strip and write the names of the atoms you found, with the lines that matched.",
+   "materials": [
+    {
+     "item": "paper strips 6 centimetres long",
+     "qty": 4
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a sharp pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A paper strip marked from 400 to 700 nanometres with violet at the left and red at the right, and a ruler beside it.",
+     "caption": "1. Mark a strip from 400 to 700 and colour its ends."
+    },
+    {
+     "art": "Three paper strips, each with a few thin pencil lines, labelled hydrogen, helium and sodium.",
+     "caption": "2. Mark the lines for each atom on its own strip."
+    },
+    {
+     "art": "A mystery strip with eight lines laid over the three atom strips, with ticks beside the matches.",
+     "caption": "3. Lay each strip over the mystery strip and tick the matches."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Take a paper strip 6 centimetres long. Mark it from 400 on the left to 700 on the right, with a mark every 1 centimetre for each 50. Colour the left end violet, the middle green and the right end red. This strip is the colours of light, in nanometres.",
+     "say": "Light has a wavelength measured in nanometres. Violet is near 400 and red is near 700. Each centimetre on your strip is 50 nanometres.",
+     "kid": "Mark a strip from 400 to 700. Violet is at the left end and red is at the right.",
+     "adult": false,
+     "parent": "A line at a wavelength in nanometres sits at (wavelength minus 400) divided by 50 centimetres from the left. So 656 sits at 5.1 centimetres."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Make three strips like it, one for each atom. On the first, mark hydrogen's lines at 410, 434, 486 and 656. On the second, mark helium's lines at 447, 502, 588 and 668. On the third, mark the one strong sodium line at 589. Use the table in the parent note to find the places.",
+     "say": "Each atom makes lines at its own colours and nowhere else. Mark them with a sharp pencil. These three strips are the fingerprints of three atoms.",
+     "kid": "Mark hydrogen, helium and sodium lines on three strips. Use the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does each atom have its own set of lines?",
+       "good": [
+        "Each kind of atom has electrons that jump between its own levels, so it gives out light at its own colours."
+       ]
+      }
+     ],
+     "parent": "Distances from the left end in centimetres. 410 is 0.2. 434 is 0.7. 447 is 0.9. 486 is 1.7. 502 is 2.0. 588 and 589 are both 3.8. 656 is 5.1. 668 is 5.4. The helium and sodium lines at 588 and 589 almost touch. That is the trap in this activity."
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Make the mystery strip with lines at 410, 434, 447, 486, 502, 588, 656 and 668. Lay each atom strip over it, and tick the lines that match. Decide which atoms are in the star.",
+     "say": "A star's light shows these lines. Lay each fingerprint over the mystery strip. Which atoms are in the star?",
+     "kid": "Lay each strip over the mystery strip. Tick the lines that match.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is sodium in the star?",
+       "good": [
+        "Not shown. The line near 588 is helium's, because the other helium lines are there too, and sodium would need only that one line."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s4",
+     "mins": 3,
+     "do": "Write the answer in one sentence. Then write one thing this test cannot tell you, such as how hot the star is.",
+     "say": "Say which atoms the star holds and how you know. What else would you need to know about a star?",
+     "kid": "Write which atoms are in the star. Say how you know.",
+     "adult": false,
+     "think": "Heat also changes which lines a star shows. How could that make a star look as if it lacks an atom?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Find the smallest step of charge from oil drops",
+   "mins": 15,
+   "context": "In this activity you use a table of charges on tiny oil drops, like Millikan's, to find the smallest step of electric charge by subtracting.",
+   "days": 1,
+   "record": "Write your column of gaps, the smallest gap, and the whole-number steps for each drop.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator, if you like",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A column of seven charges written on lined paper with a pencil and an eraser.",
+     "caption": "1. Write the seven charges in order, smallest first."
+    },
+    {
+     "art": "A second column of gaps between neighbours, with the smallest gap circled.",
+     "caption": "2. Subtract each charge from the next and circle the smallest gap."
+    },
+    {
+     "art": "A table with a charge, the number of steps, and a question mark beside the value 2.4.",
+     "caption": "3. Test a new drop and say what the result means."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Write the charges of seven drops in a column, in small units. The charges are 4.8, 11.2, 3.2, 8.0, 12.8, 6.4 and 9.6. Sort them from the smallest to the largest.",
+     "say": "Tiny oil drops can carry charge. These seven drops had these charges. Put them in order, smallest first.",
+     "kid": "Put the seven charges in order, smallest first.",
+     "adult": false,
+     "parent": "The unit is 10 to the power minus 19 coulomb. An electron's charge is about 1.6 of these units, which the child should find. The numbers are rounded."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Subtract each charge from the next one. Write the gaps in a second column. Look for the smallest gap. Then divide each charge by that gap and write the answer.",
+     "say": "Find the gaps between neighbours. Every gap should be the same size or a multiple of one size. Divide each charge by the smallest gap.",
+     "kid": "Subtract each charge from the next. What is the smallest gap? Divide each charge by it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice about the answers after dividing?",
+       "good": [
+        "They are whole numbers 2, 3, 4, 5, 6, 7 and 8. Charge comes in whole steps."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "A new drop has a charge of 2.4. Divide it by the step. What do you get? What would that mean for the rule that charge comes in whole steps?",
+     "say": "Now test a new drop of 2.4. Is that a whole number of steps?",
+     "kid": "Divide 2.4 by the step. Is it a whole number?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would a drop of 2.4 mean?",
+       "good": [
+        "It is 1.5 steps. It would break the rule, so you would check the drop for a fault, or look for something new."
+       ]
+      }
+     ],
+     "think": "How many times would you need to see 2.4 before you believed the rule was wrong?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Half of a crowd: a dotted-bean model of how particles change",
+   "mins": 80,
+   "context": "In this project you use 100 dotted beans to model a crowd of unstable atoms. In each round about half change, as free neutrons and carbon-14 atoms do. You draw the graph and use it to date an old seed.",
+   "days": 3,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Dot the beans, test them, and play the first run of the halving crowd."
+    },
+    {
+     "day": 2,
+     "mins": 35,
+     "what": "Play the second run, add the two runs and draw the graph."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Use the graph to date the old seed and compare with the free neutron."
+    }
+   ],
+   "record": "Keep a table with a row for each round and a column for each run and the average. Draw the graph, and write the age of the seed.",
+   "materials": [
+    {
+     "item": "100 dried beans of one kind, such as rajma or white lobia",
+     "qty": 100,
+     "buy": "b-beans"
+    },
+    {
+     "item": "a cup and a steel plate",
+     "qty": 1
+    },
+    {
+     "item": "a pen",
+     "qty": 1
+    },
+    {
+     "item": "squared paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A hundred dried beans, each with a pen dot on one side, in a steel bowl beside a plate.",
+     "caption": "1. Dot one side of each bean and test them with 20 tosses."
+    },
+    {
+     "art": "A hand tossing beans from a cup onto a plate, with the dot-up beans pushed to one side.",
+     "caption": "2. Toss the beans and take away the dot-up ones."
+    },
+    {
+     "art": "A graph on squared paper with a smooth curve falling from 100 and marks at 50, 25 and 12.",
+     "caption": "3. Draw the graph of beans left after each round."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Take 100 dried beans of one kind, such as rajma or white lobia. Mark one side of each with a pen dot. Toss 20 of them from a cup onto a plate. Count how many land dot-up. If it is not between 6 and 14, try a different bean or use paper discs with one side coloured.",
+     "say": "A fair bean lands dot-up about half the time. Test it with 20 first. If the test fails, change the bean.",
+     "kid": "Dot 100 beans. Toss 20. About 10 should land dot-up.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we test the beans first?",
+       "good": [
+        "A bean that lands one way more often would change more or less than half in each round, and the model would be wrong."
+       ]
+      }
+     ],
+     "parent": "This checks that the bean is nearly fair. A dried bean is not a perfect coin, so a lopsided one gives a wrong crowd."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Put all 100 beans in a cup, toss them on a plate, and take away every bean that lands dot-up. Write how many are left. Put the left-over beans back in the cup and toss again. Repeat until fewer than 5 beans are left. Write the count after each round in the table.",
+     "say": "Each round is one half-life. Beans that land dot-up have changed. Count the beans left after every round.",
+     "kid": "Toss all the beans. Remove the dot-up ones. Count the rest. Repeat until fewer than 5 are left.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "About how many beans do you think will be left after 3 rounds? Why?",
+       "good": [
+        "About 12, because half of 100 is 50, then 25, then about 12."
+       ]
+      }
+     ],
+     "parent": "Expect about 100, 50, 25, 12, 6, 3 and 1. Each run will wobble a little. This wobble is real. Small crowds wobble more than big ones."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Put all 100 beans back and repeat the whole test from the start. Write both runs in one table. Then add the two counts for each round and divide by 2 to get the average.",
+     "say": "Run the test a second time. Compare the two runs round by round. Which is closer to the half-and-half pattern?",
+     "kid": "Run the test again. Add the two runs. Divide by 2.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the average of two runs look closer to the halving pattern?",
+       "good": [
+        "Chance helps in one run and hurts in another, and the average smooths this out."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Draw a graph with the round number across and the beans left up. Plot the average. Draw a smooth curve through the points. Mark where the curve crosses 50, 25 and 12.",
+     "say": "On the graph, the curve falls fast at first and then slowly. Mark the rounds where it reaches half, a quarter and an eighth.",
+     "kid": "Draw the graph of beans left. Join the points with a smooth curve.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the curve ever reach zero exactly?",
+       "good": [
+        "It gets closer and closer. In a real crowd, the last few can last a long time."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Date an old seed. Only 12 in every 100 of the first carbon-14 atoms are left in the seed. Each round of your beans is 5,730 years for carbon-14. How many rounds does 12 per 100 need? How old is the seed? Then say what one round would be for free neutrons, if one round is about 10 minutes.",
+     "say": "In carbon-14 dating, each round is 5,730 years. Use your graph to see how many rounds take 100 down to about 12. Then work out the age.",
+     "kid": "Find the round where your graph says 12. Multiply rounds by 5,730 years.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would your graph look like for a faster change?",
+       "good": [
+        "It would fall faster, with each round shorter, but have the same shape."
+       ]
+      }
+     ],
+     "parent": "About 3 rounds give 12.5 in 100, so about 17,190 years, which is about 17,000. For free neutrons one round is about 10 minutes, and after 3 rounds, 30 minutes, about 12 in 100 are left.",
+     "think": "Carbon-14 dating uses a ladder of halvings. What would limit the age of seeds that this method can date?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "An atom you can see: show a ratio of 100,000 with things at home",
+   "mins": 30,
+   "context": "This is a design problem about scale. The proton is far too small to draw next to its atom. You must find a way to show both at the same scale.",
+   "problem": "Show a hydrogen atom and its proton at one scale, with a ratio of about 100,000 to 1. The proton must be visible and the whole atom must be easy to take in. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home.",
+    "The ratio must be within about 20 percent of 100,000 to 1.",
+    "Write down your sums.",
+    "Both the atom and the proton must be shown."
+   ],
+   "general": [
+    "Stretch the atom across a hall of about 8 metres and use a hair for the proton.",
+    "Use a school ground of 40 metres, with a pencil point of about 0.4 millimetre for the proton.",
+    "Draw the atom very large on a roll of paper or the back of a calendar."
+   ],
+   "creative": [
+    "Use a map of your town. The atom is the distance between two places, and the proton is a coin.",
+    "Use a time line. If the atom were a day, the proton would last under a second. Count it with a stopwatch.",
+    "Use sound. A long rope with a bell at the middle that rings once, and a hum along the whole length for the cloud."
+   ],
+   "your_turn": "Make your own way to show the ratio. What did you pick for the atom and for the proton? Which way showed the empty space best, and which showed the pieces best?",
+   "materials": [
+    {
+     "item": "a measuring tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a map of your town, or a map on a phone",
+     "qty": 1
+    },
+    {
+     "item": "a coin or a button",
+     "qty": 1
+    },
+    {
+     "item": "a calculator",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A sheet of paper with a 20 centimetre line and an almost invisible dot, with a question mark beside it.",
+     "caption": "1. Try the 20 centimetre atom and find that the proton cannot be seen."
+    },
+    {
+     "art": "A long corridor with a tape along the floor and a hair taped at the middle.",
+     "caption": "2. Try a hall or a ground, with a hair or pencil dot for the proton."
+    },
+    {
+     "art": "A town map with two places 2 kilometres apart joined by a line, and a coin on one of them.",
+     "caption": "3. Try the map, with a coin for the proton."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Try the usual way first. Choose a model atom 20 centimetres wide. Work out the proton width at the same ratio. Write it in millimetres.",
+     "say": "The ratio is 100,000 to 1. A 20 centimetre atom has a proton of 0.002 millimetre. Can anyone see that?",
+     "kid": "Work out the proton for a 20 centimetre atom. Can you see it?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a drawing of an atom to scale hard to make?",
+       "good": [
+        "The centre is far too small to draw at any size that fits on a page."
+       ]
+      }
+     ],
+     "parent": "20 centimetres is 200 millimetres. Divided by 100,000 it is 0.002 millimetre, thinner than the finest dust."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Stretch the atom across a hall of 8 metres, and compare the proton with a hair. Or use a school ground 40 metres long, with a proton of 0.4 millimetre, about the width of a pencil dot. Write what each fix shows and what it costs.",
+     "say": "Which of these usual fixes shows the ratio best? What does it need? What does it leave out?",
+     "kid": "Try the hall and the ground. Write what each shows and what it needs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does each fix leave out?",
+       "good": [
+        "The hall needs a long space and still shows only a hair. Neither shows the electron cloud as it really is."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Find a map of your town. Choose two places 2 kilometres apart. Say that this distance is the width of the atom. Work out the proton in centimetres, and find a coin or a button that size. Put it at one place on the map.",
+     "say": "On a map, the atom is the distance between two places in your town. A proton at this scale is the size of a coin. Which coin or button would it be?",
+     "kid": "Use a 2 kilometre map distance for the atom. Find a coin as big as the proton.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where would the electrons be at this scale?",
+       "good": [
+        "Spread through the whole 2 kilometres, as a faint mist, never on a path."
+       ]
+      }
+     ],
+     "parent": "2 kilometres is 200,000 centimetres. Divided by 100,000 it is 2 centimetres. A one-rupee coin is about 2 centimetres across."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Make your own way to show the ratio. Write down which things you used and how close to 100,000 your ratio is.",
+     "say": "Now invent your own. What is the atom, what is the proton, and how close is your ratio to 100,000?",
+     "kid": "Invent your own way. Write the atom, the proton and the ratio.",
+     "adult": false,
+     "think": "Is there a way to show the ratio with sound, time or money, and not only with length?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Name That Atom: a card game about counts, ions and isotopes",
+   "mins": 25,
+   "context": "This is a card game for 2 to 4 players. Each card shows the counts of three kinds of bead. You collect three cards with the same number of red beads, which are all the same element, and then name each one.",
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "36 atom cards",
+     "items": [
+      "1 red, 0 white, 1 black",
+      "1 red, 1 white, 1 black",
+      "1 red, 2 white, 1 black",
+      "1 red, 0 white, 0 black",
+      "6 red, 6 white, 6 black",
+      "6 red, 7 white, 6 black",
+      "6 red, 8 white, 6 black",
+      "6 red, 6 white, 5 black",
+      "7 red, 7 white, 7 black",
+      "7 red, 8 white, 7 black",
+      "7 red, 6 white, 7 black",
+      "7 red, 7 white, 10 black",
+      "8 red, 8 white, 8 black",
+      "8 red, 9 white, 8 black",
+      "8 red, 10 white, 8 black",
+      "8 red, 8 white, 10 black",
+      "11 red, 12 white, 11 black",
+      "11 red, 11 white, 11 black",
+      "11 red, 12 white, 10 black",
+      "11 red, 13 white, 11 black",
+      "12 red, 12 white, 12 black",
+      "12 red, 13 white, 12 black",
+      "12 red, 14 white, 12 black",
+      "12 red, 12 white, 10 black",
+      "13 red, 14 white, 13 black",
+      "13 red, 13 white, 13 black",
+      "13 red, 15 white, 13 black",
+      "13 red, 14 white, 10 black",
+      "17 red, 18 white, 17 black",
+      "17 red, 20 white, 17 black",
+      "17 red, 18 white, 18 black",
+      "17 red, 20 white, 18 black",
+      "20 red, 20 white, 20 black",
+      "20 red, 22 white, 20 black",
+      "20 red, 24 white, 20 black",
+      "20 red, 20 white, 18 black"
+     ]
+    },
+    {
+     "kind": "key",
+     "title": "Key: red beads and their element",
+     "items": [
+      "1 red is hydrogen",
+      "6 red is carbon",
+      "7 red is nitrogen",
+      "8 red is oxygen",
+      "11 red is sodium",
+      "12 red is magnesium",
+      "13 red is aluminium",
+      "17 red is chlorine",
+      "20 red is calcium"
+     ]
+    },
+    {
+     "kind": "score",
+     "title": "Score sheet",
+     "items": [
+      "Player name, then a row for each of 6 turns: set laid down (yes or no), points for names, bonus for an ion",
+      "Total points"
+     ]
+    }
+   ],
+   "rules": [
+    "Every card shows three counts: red beads for protons, white beads for neutrons and black beads for electrons.",
+    "Deal 5 cards to each player. Put the rest face down as the draw pile and turn the top card face up as the discard pile.",
+    "On your turn, take the top card of the draw pile or the top card of the discard pile. Then, if you hold 3 cards with the same red count, you may lay them down in front of you.",
+    "Name each laid card: neutral atom, positive ion or negative ion, and the mass number, which is red plus white. Use the key for the element.",
+    "A neutral atom has as many black beads as red beads. More black means a negative ion. Fewer black means a positive ion.",
+    "If you hold more than 5 cards at the end of your turn, discard one face up on the discard pile.",
+    "Score 1 point for each card you name correctly. Add 1 bonus point for a set that has an ion in it.",
+    "The game ends when the draw pile is empty or when every player has had 6 turns. The discard pile is never reshuffled.",
+    "The player with the most points wins. If nobody laid down a set, the player with the most cards of one element wins. Ties are shared."
+   ],
+   "materials": [
+    {
+     "item": "scissors",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the score",
+     "qty": 1
+    },
+    {
+     "item": "a printed copy of the cards and the key",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "Thirty-six small cards cut from a sheet, each with three counts of red, white and black beads, shuffled in a pile.",
+     "caption": "1. Cut out and shuffle the 36 atom cards."
+    },
+    {
+     "art": "A parent and a child each holding five cards, with a draw pile and a discard pile between them.",
+     "caption": "2. Deal five cards each and start the discard pile."
+    },
+    {
+     "art": "Three cards with 6 red beads and different white counts laid in a row, with a score sheet beside them.",
+     "caption": "3. Lay down three cards of the same element and name each one."
+    }
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 36 atom cards and the key from the printed sheet. Shuffle the cards. Read the key together. The key says which element has which number of red beads.",
+     "say": "Each card shows the red, white and black beads of one atom. The number of red beads tells you the element. Use the key to find its name.",
+     "kid": "Cut out the cards. Shuffle them. Read the key.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 5,
+     "do": "Deal 5 cards to each player. Put the rest face down as the draw pile. Turn the top card over beside it to start the discard pile. Each player looks at their cards and finds any with the same red count.",
+     "say": "Look at your five cards. Which of them have the same number of red beads? Those are the same element.",
+     "kid": "Look at your cards. Find cards with the same red count.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Two cards both have 6 red beads but different white beads. Are they the same element?",
+       "good": [
+        "Yes. They are both carbon, and they are different isotopes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 12,
+     "do": "On your turn, take the top card of the draw pile or the top card of the discard pile. If you now hold 3 cards with the same red count, you may lay them down. Name each one: neutral atom, positive ion or negative ion, and its mass number, which is red plus white. If you hold more than 5 cards, discard one face up.",
+     "say": "Take a card. Do you have three of one element? Lay them down and name each one. A neutral atom has as many black beads as red. More black means a negative ion. Fewer black means a positive ion.",
+     "kid": "Take a card. Hold three with one red count? Lay them down and name each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card shows 17 red, 18 white and 18 black. What is it?",
+       "good": [
+        "A chloride ion with one step of negative charge, mass number 35."
+       ]
+      }
+     ],
+     "parent": "The game ends when the draw pile is empty or when each player has had 6 turns, whichever comes first. Do not reshuffle the discard pile. Score 1 point for each card named correctly. Add 1 bonus point for any set that holds an ion. If a name is wrong, the other players say the right one, and the card stays in the set with no point."
+    },
+    {
+     "id": "g1s4",
+     "mins": 3,
+     "do": "Add up the points. The player with the most points wins. If nobody laid down a set, the player with the most cards of one element wins. Ties are shared.",
+     "say": "Count your points. Which kinds of cards made the best sets?",
+     "kid": "Add the points. Say who won and why.",
+     "adult": false,
+     "think": "Which cards were the same element and still different from each other?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Counting the pieces and the empty space (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can read a count of protons, neutrons and electrons. It also checks simple sums on the size of an atom.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Neon has 10 protons. A neutral neon atom with 12 neutrons has how many electrons?",
+     "opts": [
+      "12",
+      "10",
+      "22",
+      "2"
+     ],
+     "a": 1,
+     "why": "A neutral atom has as many electrons as protons, so 10. The neutrons are in the nucleus and do not change the charge.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "An atom with 8 protons and 8 electrons has a charge of ____ steps.",
+     "a": [
+      "0"
+     ],
+     "why": "Each proton is +1 and each electron is −1. 8 − 8 = 0, so the atom is neutral.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A chlorine atom that gains an electron also gains a proton.",
+     "a": false,
+     "why": "False. An ion forms when electrons come or go. The number of protons never changes in this, so the atom stays chlorine.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each count by what it is.",
+     "cats": [
+      "Neutral atom",
+      "Positive ion",
+      "Negative ion"
+     ],
+     "items": [
+      [
+       "3 protons, 4 neutrons, 3 electrons",
+       "Neutral atom"
+      ],
+      [
+       "11 protons, 12 neutrons, 10 electrons",
+       "Positive ion"
+      ],
+      [
+       "17 protons, 18 neutrons, 18 electrons",
+       "Negative ion"
+      ],
+      [
+       "20 protons, 20 neutrons, 18 electrons",
+       "Positive ion"
+      ],
+      [
+       "8 protons, 8 neutrons, 10 electrons",
+       "Negative ion"
+      ],
+      [
+       "1 proton, 0 neutrons, 1 electron",
+       "Neutral atom"
+      ]
+     ],
+     "a": "as given",
+     "why": "Compare protons with electrons. Equal means neutral. Fewer electrons means positive. More electrons means negative.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each count of protons to its atom.",
+     "pairs": [
+      [
+       "1 proton",
+       "hydrogen"
+      ],
+      [
+       "6 protons",
+       "carbon"
+      ],
+      [
+       "8 protons",
+       "oxygen"
+      ],
+      [
+       "10 protons",
+       "neon"
+      ]
+     ],
+     "a": "as given",
+     "why": "The number of protons names the element, whatever the neutrons and electrons.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from lightest to heaviest.",
+     "a": [
+      "An electron",
+      "A proton",
+      "A helium atom",
+      "A carbon atom"
+     ],
+     "why": "An electron is far lighter than a proton. A helium atom holds 2 protons and 2 neutrons, and a carbon atom holds 6 and 6.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why is the weight of a hydrogen atom almost all in its proton, and not in its electron?",
+     "lines": 2,
+     "a": "The proton is far heavier than the electron, so the electron adds almost nothing. The weight sits in the nucleus.",
+     "why": "A strong answer compares the two pieces and says where the weight is.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw bead models of helium and oxygen. Show how many beads of each colour, and where each colour goes.",
+     "a": "Helium: 2 red and 2 white in a small centre, 2 black spread round it. Oxygen: 8 red and 8 white in the centre, 8 black round it.",
+     "why": "Both use the same three colours. Only the counts change, and the red and white pieces share the centre.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is an atom 'mostly empty'?",
+     "views": [
+      {
+       "who": "A textbook writer (an imagined view)",
+       "says": "Almost all the weight and charge sit in a tiny centre, and the rest holds no pieces of matter, so it is mostly empty."
+      },
+      {
+       "who": "A physicist who studies fields (an imagined view)",
+       "says": "The space is full of fields that push and pull and have effects we can measure. Say 'no pieces' and not 'nothing'."
+      }
+     ],
+     "ask": "Which sentence would you put in a school book, and why?",
+     "a": "Answers vary. Both views agree on the sizes. They differ on whether the word 'empty' hides something that is really there.",
+     "why": "Neither view is wrong about the numbers. The question is about the word 'empty'.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A hydrogen atom is 50 metres wide. Its proton is 100,000 times narrower. How many tenths of a millimetre is that?",
+     "a": "5",
+     "why": "50 metres is 50,000 millimetres. 50,000 ÷ 100,000 is 0.5 millimetre, which is 5 tenths.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "In the quark picture, what is the difference between a proton and a neutron?",
+     "opts": [
+      "The neutron holds an electron",
+      "The proton holds no quarks",
+      "The neutron holds one more proton",
+      "One quark is up in one and down in the other"
+     ],
+     "a": 3,
+     "why": "A proton is up, up, down and a neutron is up, down, down. They differ in one quark. There is no electron or extra proton inside.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A proton is up, up, down. The charge in thirds is +2 +2 −1 = ____.",
+     "a": [
+      "3"
+     ],
+     "why": "+2 + 2 − 1 = 3 thirds, which is one whole step.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A flame turns yellow when common salt is put in it. What does the yellow light tell us?",
+     "opts": [
+      "Sodium atoms are present",
+      "The flame is cold",
+      "Salt is made of hydrogen",
+      "The light came from a star"
+     ],
+     "a": 0,
+     "why": "Sodium atoms give out light at a yellow colour of their own. The colour is a fingerprint of the atom.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If two careful ways of measuring disagree, one of them must have been careless.",
+     "a": false,
+     "why": "False. Both may be careful and still miss something, as in the argument over timing a free neutron. The gap itself is the news.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Proton, neutron, electron, nucleus.",
+     "a": "The nucleus, because it is a group made of protons and neutrons, while the other three are single pieces of an atom.",
+     "why": "A nucleus is built from protons and neutrons. The others are the pieces.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Isotopes, quarks, scale and starlight (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use counts for isotopes, to scale sizes up and down, and to reason from quarks and from light.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Carbon-14 has 6 protons. How many neutrons does it have?",
+     "opts": [
+      "6",
+      "14",
+      "8",
+      "20"
+     ],
+     "a": 2,
+     "why": "The number after the name is protons plus neutrons. 14 − 6 = 8.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Chlorine-37 has 17 protons. It has ____ neutrons.",
+     "a": [
+      "20"
+     ],
+     "why": "37 − 17 = 20.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Hydrogen and deuterium have the same number of protons.",
+     "a": true,
+     "why": "True. Deuterium is hydrogen with one neutron added, so the protons are the same and it is still hydrogen.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of width, from the narrowest to the widest.",
+     "a": [
+      "A proton",
+      "A hydrogen atom",
+      "A red blood cell",
+      "A human hair"
+     ],
+     "why": "A proton is about a femtometre across and an atom about a tenth of a nanometre. A red blood cell is a few thousandths of a millimetre, and a hair about 0.08 millimetre.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each group of quarks with its total charge.",
+     "pairs": [
+      [
+       "up, up, down",
+       "+1 step"
+      ],
+      [
+       "up, down, down",
+       "0"
+      ],
+      [
+       "down, down, down",
+       "−1 step"
+      ],
+      [
+       "up, up, up",
+       "+2 steps"
+      ]
+     ],
+     "a": "as given",
+     "why": "Add thirds: up is +2 and down is −1. So uud is +3 thirds, udd is 0, ddd is −3 thirds and uuu is +6 thirds.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each pair of atoms: same element or different elements?",
+     "cats": [
+      "Same element",
+      "Different elements"
+     ],
+     "items": [
+      [
+       "6 protons and 6 neutrons, and 6 protons and 7 neutrons",
+       "Same element"
+      ],
+      [
+       "8 protons and 8 neutrons, and 9 protons and 8 neutrons",
+       "Different elements"
+      ],
+      [
+       "1 proton and 0 neutrons, and 1 proton and 1 neutron",
+       "Same element"
+      ],
+      [
+       "11 protons and 12 neutrons, and 12 protons and 12 neutrons",
+       "Different elements"
+      ]
+     ],
+     "a": "as given",
+     "why": "Only the number of protons names an element. Neutron numbers can differ in the same element.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Gold's nucleus is 20,000 times narrower than its atom, hydrogen's 100,000. In one 8 metre hall, how many times wider is gold's?",
+     "lines": 2,
+     "a": "Gold's, 5 times bigger. Hydrogen's is 0.08 millimetre and gold's is 0.4 millimetre, and 0.4 ÷ 0.08 = 5.",
+     "why": "8,000 mm ÷ 100,000 = 0.08 mm. 8,000 mm ÷ 20,000 = 0.4 mm. 100,000 ÷ 20,000 = 5.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A cube 10 centimetres wide is cut into cubes 1 millimetre wide. How many small cubes are there?",
+     "opts": [
+      "1,000,000",
+      "1,000",
+      "10,000",
+      "100,000"
+     ],
+     "a": 0,
+     "why": "10 centimetres is 100 millimetres. 100 × 100 × 100 is 1,000,000.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a neutron turning into a proton, with its quarks and their charges before and after.",
+     "a": "Before: up, down, down, with +2, −1, −1 thirds, total 0. After: up, up, down, with total +1. An electron and a neutrino leave, and the electron carries −1.",
+     "why": "Charge stays balanced: +1 in the proton and −1 in the electron make 0, the neutron's charge.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Two teams time a free neutron and get answers about 10 seconds apart.",
+     "views": [
+      {
+       "who": "A team that traps neutrons in a bottle (an imagined view)",
+       "says": "Our trap might lose a few neutrons through the walls in ways we missed, so the beam number may be right."
+      },
+      {
+       "who": "A team that counts neutrons in a beam (an imagined view)",
+       "says": "Our counter might miss some of the protons we want to count, so the bottle number may be right."
+      }
+     ],
+     "ask": "What would you test first, and why?",
+     "a": "Answers vary. A good answer picks a test that could show a hidden fault in one method. Examples are a trap with different walls or a beam with a different counter.",
+     "why": "Neither team is known to be wrong. A sensible plan tests the weakest step in each method.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A magnesium ion has 12 protons and 10 electrons. What is its charge in steps? Write +2 as 2.",
+     "a": "2",
+     "why": "12 − 10 = 2, so the ion carries two steps of positive charge.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A star's colour lines depend only on which atoms it holds, and not on how hot it is.",
+     "a": false,
+     "why": "False. Heat strips electrons off atoms and changes which lines show. So the lines tell both the atoms and the heat.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Hydrogen's red line is seen at a longer wavelength in a distant galaxy. What is the best reading?",
+     "opts": [
+      "Hydrogen there is a different kind of atom",
+      "That galaxy holds no hydrogen",
+      "The telescope bent the red line",
+      "Space stretched the light, but the atoms are alike"
+     ],
+     "a": 3,
+     "why": "The pattern of lines is the same, only moved towards red. The pattern shows the atom is hydrogen, and the shift shows the stretching of space.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Gold and oxygen are made of the same three pieces. Explain how they can still be different, without using the word 'special'.",
+     "lines": 2,
+     "a": "They differ in how many of each piece they hold and how the pieces sit. Gold has 79 protons and oxygen has 8, and the electrons arrange differently.",
+     "why": "A strong answer names the count and the arrangement as the difference.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which one is settled, and the others open? Neutron life in two tests, proton decay, protons in gold, equal and opposite charges.",
+     "a": "How many protons a gold atom has, because that is settled by counting. The others are open questions.",
+     "why": "Gold has 79 protons, found by many methods. The other three are things scientists still do not know.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Scale, charge and proof (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you harder sums on size and charge, and questions about how to test an idea or decide between two views.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "An atom is stretched across a 150 metre cricket ground. Its nucleus is 100,000 times narrower. How wide is it?",
+     "opts": [
+      "15 millimetres",
+      "1.5 millimetres, about a pin's head",
+      "0.15 millimetre",
+      "15 centimetres"
+     ],
+     "a": 1,
+     "why": "150 m is 150,000 mm. 150,000 ÷ 100,000 = 1.5 mm. The other answers divide by the wrong power of ten.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A nucleus fills one part in 100,000 × 100,000 × 100,000 of its atom. That number has ____ zeros.",
+     "a": [
+      "15"
+     ],
+     "why": "100,000 has 5 zeros. Multiplying three of them gives 5 + 5 + 5 = 15 zeros.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which charge could a particle found alone have, in whole steps of electron charge?",
+     "opts": [
+      "one third",
+      "two thirds",
+      "one half",
+      "1"
+     ],
+     "a": 3,
+     "why": "Free particles are found only with whole steps. Quarks carry thirds, but only inside groups that add up to whole steps.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Isotopes of one element have the same chemistry. Use electrons to explain why.",
+     "lines": 2,
+     "a": "They have the same number of protons, so they have the same number of electrons when neutral. The electrons decide how an atom joins with others, so the chemistry is the same.",
+     "why": "A strong answer says that chemistry depends on electrons, which depend on protons, and not on neutrons.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for finding which atoms are in a star.",
+     "a": [
+      "Catch the starlight with a telescope",
+      "Spread the light into its colours",
+      "Look for bright or dark lines",
+      "Match the lines with lines made in a laboratory",
+      "Name the atoms"
+     ],
+     "why": "You must collect the light before you can spread it. You find the lines before you can match them. The match comes last, and then you can name the atoms.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each ion to its count.",
+     "pairs": [
+      [
+       "Na+",
+       "11 protons, 10 electrons"
+      ],
+      [
+       "Cl−",
+       "17 protons, 18 electrons"
+      ],
+      [
+       "Ca2+",
+       "20 protons, 18 electrons"
+      ],
+      [
+       "O2−",
+       "8 protons, 10 electrons"
+      ]
+     ],
+     "a": "as given",
+     "why": "A plus sign means fewer electrons than protons. A minus sign means more. The number shows how many.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A neutron contains an electron, because an electron comes out when a free neutron changes.",
+     "a": false,
+     "why": "False. The electron is made in the change. Before it, the neutron holds only quarks.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "How big is a proton?",
+     "views": [
+      {
+       "who": "A physicist who reports a radius from bounce tests (an imagined view)",
+       "says": "A proton has a size, about 0.84 femtometres, found by firing electrons and counting how they bounce."
+      },
+      {
+       "who": "A physicist who prefers the smoke picture (an imagined view)",
+       "says": "A proton has no edge, like a puff of smoke, so 'how big' depends on how thin you let the smoke get."
+      }
+     ],
+     "ask": "What would you tell a child who asks how big a proton is?",
+     "a": "Answers vary. A good answer gives the number and says what it means: the size of the charge cloud measured by bounce tests, not a hard edge.",
+     "why": "Both views fit the data. They differ in what 'size' should mean for a thing with no edge.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "How could you test if a proton has parts inside? Say what you would fire and what you would look for.",
+     "lines": 2,
+     "a": "Fire fast electrons at protons and count how they bounce at each angle. If the proton has hard points inside, some electrons will bounce back at wide angles.",
+     "why": "Bounce tests are how a hard centre was found in gold atoms and parts inside protons.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Gas A makes a red line and a blue line. A star shows only the red line. Is A in the star?",
+     "opts": [
+      "Not yet shown: all of A's lines should appear",
+      "Yes, one matching line is enough",
+      "No, the star is too hot",
+      "Yes, because the red line is the strongest"
+     ],
+     "a": 0,
+     "why": "One line can match by chance, as helium and sodium have lines near each other. A whole fingerprint is the proof.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A cube 1 centimetre wide is cut into cubes 0.1 millimetre wide. How many small cubes fit in it?",
+     "a": "1000000",
+     "why": "1 cm is 100 × 0.1 mm. 100 × 100 × 100 = 1,000,000.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a hydrogen atom across an 8 metre hall. Show the proton, its thickness, and where the electron is.",
+     "a": "A long line labelled 8 m. A tiny dot at the middle, labelled 0.08 millimetre, about a hair. A faint mist along the whole line for the electron.",
+     "why": "The proton is one hair in the middle and the electron is a faint cloud through the whole hall.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A proton lasts over 10^34 years. The universe is about 10^10 years old. The ratio is 10 to the power ____.",
+     "a": [
+      "24"
+     ],
+     "why": "34 − 10 = 24.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which change turns a carbon atom into a different element?",
+     "opts": [
+      "Adding a neutron",
+      "Adding an electron",
+      "Adding a proton",
+      "Taking an electron away"
+     ],
+     "a": 2,
+     "why": "Only a change in protons changes the element. Neutrons give isotopes and electrons give ions.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A hotter star made of the same atoms shows exactly the same lines as a cooler one.",
+     "a": false,
+     "why": "False. Heat changes which lines are strong, because it strips electrons off atoms.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which piece of an atom carries no electric charge?",
+   "opts": [
+    "The neutron",
+    "The electron",
+    "The proton",
+    "The nucleus as a whole always has none"
+   ],
+   "a": 0,
+   "why": "Only the neutron has no charge. An electron is negative and a proton is positive. A nucleus holds protons, so it is positive.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why does almost all of an atom's weight sit in its nucleus?",
+   "opts": [
+    "Electrons are heavier but there are fewer of them",
+    "Protons and neutrons are far heavier than electrons",
+    "The nucleus is wider than the electron cloud",
+    "Gravity pulls the electrons' weight into the centre"
+   ],
+   "a": 1,
+   "why": "The heavy pieces, the protons and neutrons, are in the nucleus. An electron is far lighter. The cloud sets the width, and the nucleus sets the weight.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "An atom has 9 protons, 10 neutrons and 10 electrons. What is it?",
+   "opts": [
+    "A neutral fluorine atom",
+    "A neon atom",
+    "A positive ion of fluorine",
+    "A fluorine atom with one extra electron, so a negative ion"
+   ],
+   "a": 3,
+   "why": "Nine protons make it fluorine. Ten electrons is one more than the protons, so it carries one step of negative charge. The neutrons do not change the charge.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two atoms both have 6 protons. One has 6 neutrons and one has 8. Which is true?",
+   "opts": [
+    "They are two different elements",
+    "Only the one with 6 neutrons is carbon",
+    "Both are carbon and they are isotopes of each other",
+    "They are ions of each other"
+   ],
+   "a": 2,
+   "why": "The number of protons names the element. A different number of neutrons gives an isotope of the same element. An ion would need a different number of electrons.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A hydrogen atom is 100,000 times wider than its proton. Stretched to 4 metres, how wide is the proton?",
+   "opts": [
+    "4 millimetres, as wide as a grain of rice",
+    "0.4 millimetre, as wide as a pencil dot",
+    "40 millimetres, as wide as a bangle",
+    "0.04 millimetre, thinner than a hair"
+   ],
+   "a": 3,
+   "why": "4 metres is 4,000 millimetres. 4,000 divided by 100,000 is 0.04. The other answers divide by 1,000 or 10,000 or less.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A cube gets 10 times narrower in every direction. How many times less room does it take?",
+   "opts": [
+    "1,000 times less",
+    "10 times less",
+    "30 times less",
+    "100 times less"
+   ],
+   "a": 0,
+   "why": "Room depends on length, width and height. 10 × 10 × 10 is 1,000. Choosing 10 or 30 counts only one direction.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "If atoms are mostly empty, why can you not push your hand through a wall?",
+   "opts": [
+    "The gaps in the wall are too small for a hand",
+    "The electron clouds of hand and wall push apart",
+    "The nuclei of the wall touch your hand",
+    "Empty space is hard when it is squeezed"
+   ],
+   "a": 1,
+   "why": "Your hand never touches the wall. The electrons of each push on the electrons of the other. Nuclei are far too small and far away to be touched.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Up quarks carry +2 thirds and down quarks −1 third. Which three make a particle with no charge?",
+   "opts": [
+    "Two up and one down",
+    "Three down",
+    "One up and two down",
+    "Three up"
+   ],
+   "a": 2,
+   "why": "One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole step. Three down give −3 thirds. Three up give +6 thirds.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "When a free neutron turns into a proton, what changes inside it?",
+   "opts": [
+    "An electron that was inside it comes out",
+    "A proton is added to it",
+    "Its quarks are swapped for electrons",
+    "A down quark turns into an up quark"
+   ],
+   "a": 3,
+   "why": "One down quark becomes an up quark. The electron that leaves is made at the moment of the change, and was not there before.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A star's light shows the same red, blue-green and violet lines that a lamp of hydrogen gas makes. What follows?",
+   "opts": [
+    "The star is hotter than the lamp",
+    "The telescope made hydrogen atoms",
+    "The star holds hydrogen atoms",
+    "The star is a lamp of hydrogen gas"
+   ],
+   "a": 2,
+   "why": "Each kind of atom gives its own set of lines. A match means that atom is there. The lines alone do not tell the heat.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A friend thinks atoms in a far galaxy might be built differently from ours. What is the best test?",
+   "opts": [
+    "Compare its light colours with atoms in a laboratory",
+    "Weigh a sample of the galaxy",
+    "Ask which galaxy is the oldest",
+    "Count the stars in the galaxy"
+   ],
+   "a": 0,
+   "why": "Light carries the fingerprint of the atoms that made it. If the lines match those made on Earth, the atoms are alike. Weighing a galaxy is not possible.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two careful teams time one kind of particle. Their answers differ by more than their errors. What is the best next step?",
+   "opts": [
+    "Average the two and call it settled",
+    "Look for a hidden fault or a new effect in each method",
+    "Trust the newer team",
+    "Drop the team with the longer time"
+   ],
+   "a": 1,
+   "why": "A gap larger than the errors means something is not understood. Averaging, trusting one team or dropping one hides the puzzle, and a puzzle is how science moves on.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about atoms has no agreed answer yet?",
+   "opts": [
+    "How many protons a gold atom has",
+    "What charge a neutron carries",
+    "Whether a proton is heavier than an electron",
+    "Why the electron and the proton have exactly opposite charges"
+   ],
+   "a": 3,
+   "why": "Both charges are measured very precisely, and no accepted theory explains why they cancel. The other three are settled by counting and measuring.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A sodium atom loses one electron. What happens to its number of protons?",
+   "opts": [
+    "It falls to 10",
+    "It rises to 12",
+    "It stays at 11",
+    "It changes to 0"
+   ],
+   "a": 2,
+   "why": "Only electrons come and go in an ion. The protons are in the nucleus and keep the atom sodium.",
+   "outcome": 1
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A proton is 100,000 times narrower than its hydrogen atom. Stretch the atom across a 6 metre room. How wide is the proton in millimetres? Is it thinner than a hair of 0.08 millimetre?",
+   "answer": "0.06 millimetre. Yes, it is thinner than a hair of 0.08 millimetre.",
+   "explain": "6 metres is 6,000 millimetres. 6,000 ÷ 100,000 = 0.06. 0.06 is less than 0.08, so the proton is thinner.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L5",
+   "how": "e1",
+   "context": "This problem uses the numbers from the hall in the investigation, with a new room length.",
+   "why_maths": "A ratio of 100,000 to 1 can only be understood by sums. Dividing by 100,000 is the sum that scientists use to scale an atom."
+  },
+  {
+   "problem": "Cut a big cube into small cubes that are 10 times narrower in every direction. How many small cubes fill the big one? Now the nucleus is 100,000 times narrower than its atom. Write the number of nuclei that would fill an atom as a power of ten, and in crore crore.",
+   "answer": "1,000 small cubes. 10 to the power 15, which is 10 crore crore.",
+   "explain": "10 × 10 × 10 = 1,000. For 100,000, which is 10 to the power 5, three directions give 10 to the power 15. A crore is 10 to the power 7, so a crore crore is 10 to the power 14. That makes 10 to the power 15 equal to 10 crore crore.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "context": "This problem turns the width ratio into a volume ratio.",
+   "why_maths": "Volume grows with length, width and height together, so a ratio of widths must be multiplied three times. This is why the nucleus fills so little room."
+  },
+  {
+   "problem": "A proton is up, up, down. A neutron is up, down, down. Up is +2 thirds of a step and down is −1 third. Find the charge of each in thirds. Then find the charge of a helium nucleus with 2 protons and 2 neutrons, in steps.",
+   "answer": "Proton +3 thirds, which is +1 step. Neutron 0. Helium nucleus +2 steps.",
+   "explain": "Proton: 2 + 2 − 1 = 3 thirds. Neutron: 2 − 1 − 1 = 0. Helium: 2 × 3 thirds + 2 × 0 = 6 thirds, which is 2 steps.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L5",
+   "how": "a1",
+   "context": "This problem uses the thirds from the quark necklaces.",
+   "why_maths": "Physicists check ideas by adding charges. If the sum does not come to a whole step, the picture of the particle is wrong."
+  },
+  {
+   "problem": "In the bean project, a crowd of 100 loses half in each round. After how many rounds are fewer than 5 left? If each round is 5,730 years of carbon-14, how many years is that?",
+   "answer": "5 rounds leave about 3. That is 28,650 years.",
+   "explain": "100, 50, 25, 12.5, 6.25 after 4 rounds, 3.1 after 5 rounds. 5 × 5,730 = 28,650.",
+   "math_unit": "math.number-sense.big-numbers.L5",
+   "how": "p1",
+   "context": "This problem uses the halving pattern from the bean project.",
+   "why_maths": "Halving again and again is how many unstable atoms change, and it is the sum behind carbon dating."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at the zari border of a silk sari, or a gold chain. Notice the shine. Think that the gold is a count of 79 red, 118 white and 79 black beads, with no gold bead.",
+   "art": "A hand holding the zari border of a silk sari up to a window, with a gold chain beside it."
+  },
+  {
+   "text": "Rub a plastic comb on dry hair, then hold it over small bits of paper. Notice that the paper jumps to the comb. Electrons moved from the hair to the comb, so the comb has a charge.",
+   "art": "A comb picking up small paper bits above a table, with a child watching."
+  },
+  {
+   "text": "When you press your palm on a table, notice the push that holds your hand up. It comes from electrons pushing electrons across a gap too small to see, and not from your hand touching the table.",
+   "art": "A palm resting on a wooden table with tiny arrows pushing up and down between them."
+  },
+  {
+   "text": "Look at the stars on a clear night and think that the same three pieces made the light you see. Starlight carries a fingerprint of the atoms that gave it out.",
+   "art": "A night sky seen from a terrace, with a child and a grown-up looking up."
+  },
+  {
+   "text": "Read the label on a tube of toothpaste or a packet of iodised salt. Notice names such as fluoride, sodium and iodine. Each comes from an element, and each element is a count of protons.",
+   "art": "A packet of iodised salt and a toothpaste tube on a shelf, with labels visible."
+  },
+  {
+   "text": "Notice a mobile phone charger that says 1 ampere. Think that about 6 billion billion electrons move through its wire each second while it charges the phone.",
+   "art": "A phone charger plugged into a wall, with a faint stream of dots moving along the cable."
+  }
+ ],
+ "applications": [
+  "The Giant Metrewave Radio Telescope near Pune listens for the 21 centimetre wave that hydrogen atoms give out. It uses the wave to map hydrogen in galaxies. Find what else it listens to.",
+  "Doctors use a PET scan to find tumours. A small amount of a radioactive atom is put in the blood. Each atom soon gives out two flashes of very high-energy light. A scanner detects them and finds where the atoms gathered. This works because the nucleus of such an atom changes by itself.",
+  "Carbon dating tells the age of old seeds and charcoal. Archaeologists at sites such as Keezhadi, near Madurai in Tamil Nadu, send such samples to laboratories, and the count of carbon-14 left gives the age.",
+  "Smoke detectors in many buildings hold a tiny amount of a radioactive element. The particles it gives out make a small current in the air, and smoke breaks that current. Look for one on a ceiling.",
+  "Lithium-ion batteries in phones and torches work by moving lithium ions from one side of the battery to the other. Find the word 'Li-ion' on a phone battery or charger.",
+  "Hospitals use MRI scanners, which use the magnet inside a hydrogen nucleus, a single proton. The scanner finds where the hydrogen atoms in the body's water sit, and builds a picture of soft parts."
+ ],
+ "jokes": [
+  {
+   "j": "Why did the girl bring a ladder to the atom lesson?",
+   "a": "Her teacher said the electrons would be on different levels."
+  },
+  {
+   "j": "What do a proton and a hair in an 8 metre hall have in common?",
+   "a": "Both are very hard to see from the other end."
+  },
+  {
+   "j": "A girl counted 6 red, 6 white and 6 black beads and said, 'Carbon!' Her friend counted 6 red, 8 white and 6 black. What did the girl say?",
+   "a": "'Carbon again, only heavier.'"
+  },
+  {
+   "j": "Why did the scientist take a gold ring to the bead stall?",
+   "a": "She wanted to check that it had no gold beads in it."
+  },
+  {
+   "j": "What did the teacher say about the tidy desk?",
+   "a": "'It is mostly empty space, just like an atom, but with more pencils.'"
+  },
+  {
+   "j": "Why did the physicist always carry a pencil dot to the hall?",
+   "a": "She wanted a proton she could point at."
+  },
+  {
+   "j": "How many quarks have ever been found alone?",
+   "a": "None. They only turn up in groups, like a school trip."
+  },
+  {
+   "j": "Which rice is the heaviest in the universe?",
+   "a": "Neutron-star rice. One teaspoon weighs billions of tonnes."
+  }
+ ],
+ "ask_kids": [
+  "Think of a gold ring and a glass of water. What is the same about them if you look at the very smallest pieces, and what is different?",
+  "If you could shrink to the size of an electron, what would the middle of an atom look like from where you stand?",
+  "Atoms mostly hold no pieces of matter, yet a wall feels hard. How would you explain this to a younger child?",
+  "Which part of this lesson do you still not believe? How could you test it?"
+ ],
+ "warmup": [
+  {
+   "q": "What are the three pieces of an atom?",
+   "a": "Protons, neutrons and electrons."
+  },
+  {
+   "q": "Which piece has a positive charge?",
+   "a": "The proton."
+  },
+  {
+   "q": "Which two pieces sit in the nucleus?",
+   "a": "Protons and neutrons."
+  },
+  {
+   "q": "What does a neutral atom hold in equal numbers?",
+   "a": "Protons and electrons."
+  },
+  {
+   "q": "What is an ion?",
+   "a": "An atom that has gained or lost electrons, so it has a charge."
+  },
+  {
+   "q": "What makes one element different from another?",
+   "a": "The number of protons in each atom."
+  }
+ ],
+ "warm": {
+  "words": [
+   "ATOMS",
+   "QUARK",
+   "BEADS",
+   "PIONS",
+   "LIGHT"
+  ],
+  "quiz": [
+   [
+    "A hair across an 8 metre hall is a good picture of a proton.",
+    true,
+    "A proton in an 8 metre hall is about 0.08 millimetre wide, close to a hair."
+   ],
+   [
+    "Gold atoms hold a special gold piece that oxygen atoms lack.",
+    false,
+    "Gold and oxygen hold the same three pieces, in different counts."
+   ],
+   [
+    "A neutral atom has more electrons than protons.",
+    false,
+    "A neutral atom has equal numbers, so the charges cancel."
+   ],
+   [
+    "A quark has been seen alone.",
+    false,
+    "Quarks are found only in groups."
+   ],
+   [
+    "The Sun and far galaxies hold atoms like those on Earth.",
+    true,
+    "Their light shows the same sets of colour lines."
+   ],
+   [
+    "An atom has a sharp edge like a ball.",
+    false,
+    "An atom has no sharp edge, so its size is a rough number."
+   ],
+   [
+    "An isotope has the same number of protons as its element.",
+    true,
+    "Only the neutrons differ."
+   ],
+   [
+    "An ion can have a different number of protons from its atom.",
+    false,
+    "Only electrons come or go, so the protons stay the same."
+   ],
+   [
+    "Electrons are much lighter than protons.",
+    true,
+    "Almost all the weight of an atom is in its nucleus."
+   ],
+   [
+    "Scientists agree why a proton and an electron have exactly opposite charges.",
+    false,
+    "Nobody has a theory that explains it yet."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Proton",
+     "Neutron",
+     "Electron",
+     "Nucleus"
+    ],
+    "Nucleus",
+    "The nucleus is a group. The other three are single pieces."
+   ],
+   [
+    [
+     "Hydrogen",
+     "Helium",
+     "Gold",
+     "Ion"
+    ],
+    "Ion",
+    "The first three are elements. An ion is an atom with a changed number of electrons."
+   ],
+   [
+    [
+     "Up quark",
+     "Down quark",
+     "Pion",
+     "Neutrino"
+    ],
+    "Neutrino",
+    "The first three are made of or are quarks. A neutrino is a separate particle with no charge."
+   ],
+   [
+    [
+     "Red light",
+     "Violet light",
+     "Radio wave",
+     "Proton"
+    ],
+    "Proton",
+    "The first three are waves. A proton is a piece of matter."
+   ],
+   [
+    [
+     "Femtometre",
+     "Nanometre",
+     "Millimetre",
+     "Kilogram"
+    ],
+    "Kilogram",
+    "The first three measure length. A kilogram measures mass."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.the-very-small.L5",
+  "title": "Why the Very Small Is Strange",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Atoms | Learn about protons, neutrons, and electrons",
+   "channel": "Learn Bright",
+   "youtube": "oPXXiH4M2_4",
+   "mins": 4,
+   "why": "To see what an atom is made of: protons, neutrons and electrons.",
+   "check": "Found by search: \"Atoms | Learn about protons, neutrons, and electrons\" by Learn Bright, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read."
+  },
+  {
+   "title": "Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)",
+   "channel": "Anna Frebel",
+   "youtube": "f4db4R9Lvnk",
+   "mins": 6,
+   "why": "To see how starlight shows which atoms a distant star is made of.",
+   "check": "Found by search: \"Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)\" by Anna Frebel, 6 minutes, 14 seconds. Judged by title, channel and length; the description was not read."
+  },
+  {
+   "title": "A video on the Giant Metrewave Radio Telescope",
+   "channel": "To find: National Centre for Radio Astrophysics or a science channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see an Indian telescope near Pune that listens to hydrogen and pulsars.",
+   "check": "Find a short video on the GMRT. Check that it is accurate on hydrogen's 21 centimetre wave, and that a parent previews it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-beads",
+   "item": "Seed beads in three colours (red, white, black), about 300",
+   "kind": "material",
+   "why": "Used to build bead atoms in the main investigation and the quark necklaces. A packet costs about Rs 40 to 100. Dried rajma, rice grains and kala chana, or paper dots, work as well.",
+   "url": "https://www.amazon.in/s?k=seed+beads+assorted+colours",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "Buy a mixed packet and sort it, or use rajma, rice and kala chana from the kitchen."
+  },
+  {
+   "id": "b-beans",
+   "item": "Dried beans, 100, such as rajma or white lobia",
+   "kind": "material",
+   "why": "Used for the halving crowd in the project. About Rs 20 for a packet. Any dried bean with a flat side works, and paper discs with one side coloured will do.",
+   "url": "https://www.amazon.in/s?k=rajma+dried+kidney+beans+500+g",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Use beans from the kitchen. Wash and dry them after the project."
+  },
+  {
+   "id": "b-tape",
+   "item": "A measuring tape of 3 metres",
+   "kind": "tool",
+   "why": "Used for measuring the hall and the map distance. A tailor's tape or a shop tape costs about Rs 30 to 100.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, mark a long string every 10 centimetres using a school ruler."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "Used to measure the hair coil and the star strips. About Rs 10 to 30. Any school ruler is fine.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "a2"
+   ],
+   "plan": "Use the ruler from a school bag."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing of the game cards and worksheets",
+   "kind": "printing",
+   "why": "The atom cards, key and score sheet need two pages, and the worksheets three more. About Rs 2 to 5 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=A4+paper+70+gsm+ream",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto 36 pieces of card."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
+}
