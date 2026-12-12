@@ -370,7 +370,7 @@ setInterval(() => {
   if (nm === lastMin) return;
   lastMin = nm;
   const al = S.alarm;
-  if (al?.on && clock24(nm) === al.time && !rang[today]) {
+  if (al?.on && clock24(nm) === daySettings(today).wake && !rang[today]) {
     rang[today] = 1;
     let n = 0;
     const ring = () => {
@@ -507,7 +507,11 @@ document.addEventListener("change", (e) => {
     if (!v && t.type === "time") return;
     if (sel.length === 7) {
       // every day: the usual day changes, and no weekday keeps an older time for it
-      S.day = { ...dayDefaults(), [f]: v };
+      if (f === "wake") S.alarm = { ...(S.alarm || { on: false }), time: v };
+      else {
+        const { wake, ...rest } = dayDefaults();
+        S.day = { ...rest, ...(S.day || {}), [f]: v };
+      }
       S.dayW = Object.fromEntries(
         Object.entries(S.dayW || {}).map(([w, o]) => [w, Object.fromEntries(Object.entries(o).filter(([k]) => k !== f))]),
       );

@@ -299,7 +299,7 @@ function buildDayPlan(date) {
     isT = date === today;
   const am = prepBlock(date, "am"),
     pm = prepBlock(date, "pm"),
-    wake = toMins((S.alarm || {}).time || "06:30");
+    wake = toMins(d.wake);
   // the parent's first hour after waking is theirs; morning prep starts after it
   items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
   if (am.length)

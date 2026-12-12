@@ -141,7 +141,7 @@ const clock = (m) => {
   h = h % 12 || 12;
   return `${h}:${mm} ${ap}`;
 };
-const dayDefaults = () => ({ ...DEF_DAY, ...(S.day || {}) });
+const dayDefaults = () => ({ ...DEF_DAY, wake: (S.alarm || {}).time || "06:30", ...(S.day || {}) });
 const daySettings = (date) => ({
   ...dayDefaults(),
   ...((S.dayW || {})[parse(date).getDay()] || {}),
@@ -1858,7 +1858,7 @@ function buildDayPlan(date) {
     isT = date === today;
   const am = prepBlock(date, "am"),
     pm = prepBlock(date, "pm"),
-    wake = toMins((S.alarm || {}).time || "06:30");
+    wake = toMins(d.wake);
   // the parent's first hour after waking is theirs; morning prep starts after it
   items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
   if (am.length)
@@ -14968,13 +14968,11 @@ function qaddView() {
   return `<button type="button" class="link sm" data-act="qback">‹ All kinds</button>${quickAdd(today, true)}`;
 }
 function parentView() {
-  const p = S.parent || {},
-    al = S.alarm || { on: false, time: "06:30" };
+  const p = S.parent || {};
   setSheetTitle("About you");
   return `<section class="card r-you tint" style="text-align:center;justify-items:center">${youBlob("bob", "happy", 'width="90" height="90"')}<h2 class="fs6">DeepKids is your planning partner</h2><p class="sm muted">It plans your mornings, evenings and the lessons in between. A few things about you help it plan better.</p></section>
    <section class="card"><div class="field"><label for="pName">What should we call you?</label><input class="inp" id="pName" maxlength="40" value="${esc(p.name || pname())}" placeholder="Your name"></div>
-   <div class="fgrid"><div class="field"><label for="pWake">You usually wake up at</label><input class="inp" id="pWake" type="time" value="${al.time}"></div></div>
-   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" id="pAlarm" ${al.on ? "checked" : ""}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>
+   
    <div class="field"><span>Subjects you'd like more help teaching</span><div class="whos">${S.subjects.map((s) => `<button type="button" aria-pressed="${ui.phelp ? ui.phelp.has(s) : (p.help || []).includes(s)}" data-act="phelp" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></div>
    <div class="field"><label for="pLang">Languages spoken at home</label><input class="inp" id="pLang" maxlength="80" value="${esc(p.langs || "")}" placeholder="Tamil, English"></div>
    <button class="btn" data-act="psave">Save</button></section>
@@ -15348,7 +15346,6 @@ Object.assign(ACT, {
       saved: Date.now(),
     };
     ui.phelp = null;
-    S.alarm = { on: document.getElementById("pAlarm").checked, time: g("pWake") || "06:30" };
     sfx("win");
     S.updatedAt = Date.now();
     if (ui.sheet?.mode === "profile") ui.prof = "";
@@ -15637,6 +15634,7 @@ Object.assign(ACT, {
 /* Plan: Calendar (with the Planner), Lessons (Up next, To finish, Refresher), Shopping, Settings, and the work lists behind them */
 /* Day times: a usual routine, changes for a weekday, and changes for one date */
 const DTF = [
+  ["wake", "You wake up at", "time"],
   ["prepAt", "Morning prep", "time"],
   ["start", "Lessons start", "time"],
   ["brk", "Break between", "sel", [0, 10, 15, 20, 30]],
@@ -15687,7 +15685,8 @@ function dayTimesCard() {
    <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${sel.includes(d)}" data-act="dtday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
    <p class="xs muted">${sel.length === 7 ? "Editing every day." : "Editing " + [1, 2, 3, 4, 5, 6, 0].filter((d) => sel.includes(d)).map((d) => DAYFULL[d]).join(", ") + " only."}</p>
    ${dtSummary()}
-   <div class="fgrid">${DTF.map(field).join("")}</div>`;
+   <div class="fgrid">${DTF.map(field).join("")}</div>
+   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" data-alarm="on" ${(S.alarm || {}).on ? "checked" : ""}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>`;
 }
 /* add by hand: what kind, whose, when, and how it repeats */
 const QREP = {
@@ -17003,7 +17002,7 @@ function askList() {
       "classes",
       "class",
     );
-  if (!(S.alarm || {}).time) add("When do you usually wake up?", "wake", "parent");
+  if (!(S.alarm || {}).time && !S.day?.wake) add("When do you usually wake up?", "wake", "parent");
   add("Any holidays, trips or family events coming up this month?", "trips", "outing");
   if (boardsOn().includes("nios")) add("Are you planning to register for NIOS exams this year?", "nios", "remind");
   add(`What does ${esc(S.child || "your child")} love doing these days?`, "loves", "interest");
@@ -24171,7 +24170,7 @@ setInterval(() => {
   if (nm === lastMin) return;
   lastMin = nm;
   const al = S.alarm;
-  if (al?.on && clock24(nm) === al.time && !rang[today]) {
+  if (al?.on && clock24(nm) === daySettings(today).wake && !rang[today]) {
     rang[today] = 1;
     let n = 0;
     const ring = () => {
@@ -24308,7 +24307,11 @@ document.addEventListener("change", (e) => {
     if (!v && t.type === "time") return;
     if (sel.length === 7) {
       // every day: the usual day changes, and no weekday keeps an older time for it
-      S.day = { ...dayDefaults(), [f]: v };
+      if (f === "wake") S.alarm = { ...(S.alarm || { on: false }), time: v };
+      else {
+        const { wake, ...rest } = dayDefaults();
+        S.day = { ...rest, ...(S.day || {}), [f]: v };
+      }
       S.dayW = Object.fromEntries(
         Object.entries(S.dayW || {}).map(([w, o]) => [w, Object.fromEntries(Object.entries(o).filter(([k]) => k !== f))]),
       );

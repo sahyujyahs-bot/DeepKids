@@ -1,6 +1,7 @@
 /* Plan: Calendar (with the Planner), Lessons (Up next, To finish, Refresher), Shopping, Settings, and the work lists behind them */
 /* Day times: a usual routine, changes for a weekday, and changes for one date */
 const DTF = [
+  ["wake", "You wake up at", "time"],
   ["prepAt", "Morning prep", "time"],
   ["start", "Lessons start", "time"],
   ["brk", "Break between", "sel", [0, 10, 15, 20, 30]],
@@ -51,7 +52,8 @@ function dayTimesCard() {
    <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${sel.includes(d)}" data-act="dtday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
    <p class="xs muted">${sel.length === 7 ? "Editing every day." : "Editing " + [1, 2, 3, 4, 5, 6, 0].filter((d) => sel.includes(d)).map((d) => DAYFULL[d]).join(", ") + " only."}</p>
    ${dtSummary()}
-   <div class="fgrid">${DTF.map(field).join("")}</div>`;
+   <div class="fgrid">${DTF.map(field).join("")}</div>
+   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" data-alarm="on" ${(S.alarm || {}).on ? "checked" : ""}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>`;
 }
 /* add by hand: what kind, whose, when, and how it repeats */
 const QREP = {
@@ -1367,7 +1369,7 @@ function askList() {
       "classes",
       "class",
     );
-  if (!(S.alarm || {}).time) add("When do you usually wake up?", "wake", "parent");
+  if (!(S.alarm || {}).time && !S.day?.wake) add("When do you usually wake up?", "wake", "parent");
   add("Any holidays, trips or family events coming up this month?", "trips", "outing");
   if (boardsOn().includes("nios")) add("Are you planning to register for NIOS exams this year?", "nios", "remind");
   add(`What does ${esc(S.child || "your child")} love doing these days?`, "loves", "interest");

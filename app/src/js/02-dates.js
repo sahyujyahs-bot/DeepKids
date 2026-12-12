@@ -27,7 +27,7 @@ const clock = (m) => {
   h = h % 12 || 12;
   return `${h}:${mm} ${ap}`;
 };
-const dayDefaults = () => ({ ...DEF_DAY, ...(S.day || {}) });
+const dayDefaults = () => ({ ...DEF_DAY, wake: (S.alarm || {}).time || "06:30", ...(S.day || {}) });
 const daySettings = (date) => ({
   ...dayDefaults(),
   ...((S.dayW || {})[parse(date).getDay()] || {}),
