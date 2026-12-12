@@ -714,12 +714,12 @@ Nimmi pushed in a third twig at the new yellow edge. Three twigs now stood on th
 
 ## Jokes
 - What did the child say after turning the sprouts a quarter turn and seeing the roots bend? *'That went down well.'*
-- Why did the scientist bring a ruler to watch a root grow? *She wanted to see how it measured up.*
+- Why did the scientist bring a ruler to watch a root grow? *She wanted to see how the growth measured up.*
 - What sum does a fungus do best? *Mycelium-ply.*
 - Why would a slime mould never win a school race? *The school would be closed and the teacher would be at home before they got past the first corner.*
-- What did the gardener say about the tangled vine on the rail? *'I give up, it has too many strings attached.'*
+- What did the gardener say about the tangled vine on the rail? *'I give up, there are too many strings attached.'*
 - Why do scientists always check the roots twice? *Because once is a fluke, and twice is a root-ine.*
-- What did the child say about the seed that took four days to sprout? *'It must have been waiting for the right moment. Or the right moong-th.'*
+- What did the child say about the seed that took four days to sprout? *'Slow start. Wrong moong-th for sprouting.'*
 - Why was the fungus book so popular at the library? *It had a lot of spore-ts fans.*
 
 ## Connected maths
