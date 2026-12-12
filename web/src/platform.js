@@ -79,7 +79,7 @@
       <div class="dots">${FEATS.map((f,i)=>`<i${i?"":' class="on"'}></i>`).join("")}</div></div></div></div>`;
     iamLife();
     const sw=$(".swipe");sw.onscroll=()=>{const k=Math.round(sw.scrollLeft/sw.clientWidth);document.querySelectorAll(".dots i").forEach((d,i)=>d.classList.toggle("on",i===k))};
-    document.querySelectorAll(".dkgo").forEach(x=>x.onclick=async()=>{x.disabled=true;try{await showWait("Taking you to Google…");await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){signInScreen("Couldn't start Google sign-in. Try again.")}});
+    document.querySelectorAll(".dkgo").forEach(x=>x.onclick=async()=>{x.disabled=true;try{await showWait("Taking you to Google…");try{sessionStorage.setItem("dk-signin","1")}catch(e){}await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){signInScreen("Couldn't start Google sign-in. Try again.")}});
     const gb=$("#dkGuest");if(gb)gb.onclick=()=>{try{localStorage.setItem("dk-guest","1");guestSince();sessionStorage.setItem("dk-gs","1")}catch(e){}location.reload()};
     const b=$("#dkGoogle");
     // Google's own button signs in through a pop-up, which comes back blank on phones (most of all from the home-screen
@@ -92,7 +92,7 @@
      instead of the database's address. Without it (or if Google's script can't load) the plain button above is used. */
   function googleButton(b){
     load("https://accounts.google.com/gsi/client").then(()=>{const g=window.google?.accounts?.id;if(!g)return;
-      g.initialize({client_id:C.googleClientId,ux_mode:"popup",callback:async r=>{showWait("Signing you in…");const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
+      g.initialize({client_id:C.googleClientId,ux_mode:"popup",callback:async r=>{showWait("Signing you in…");try{sessionStorage.setItem("dk-signin","1")}catch(e){}const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
       // Google offers the account already on this phone in one tap, instead of the long list of every account
       if(!matchMedia("(display-mode: standalone)").matches)g.prompt();
       const d=document.createElement("div");d.className="dkgo gbtn";b.replaceWith(d);g.renderButton(d,{theme:"outline",size:"large",shape:"pill",text:"continue_with",width:Math.max(200,Math.min(320,innerWidth-40))})}).catch(()=>{})}
@@ -299,8 +299,8 @@
         const {data}=await sb.auth.getSession();session=data?.session}
       if(session){try{localStorage.removeItem("dk-guest")}catch(e){}
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
-        // the founder is emailed about each new sign-up and sign-in (once for each time the app is opened in a tab)
-        try{if(!sessionStorage.getItem("dk-visit")){sessionStorage.setItem("dk-visit","1");sb.functions.invoke("unit-request",{body:{action:"visit"}}).catch(()=>{})}}catch(e){}
+        // the founder is emailed about each new sign-up and sign-in: the sign-in screen leaves a note, and the app says so once it is open again signed in
+        try{if(sessionStorage.getItem("dk-signin")){sessionStorage.removeItem("dk-signin");sb.functions.invoke("unit-request",{body:{action:"visit"}}).catch(()=>{})}}catch(e){}
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
       else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free trial period.":new URLSearchParams(location.search).get("error_description")||"")}
