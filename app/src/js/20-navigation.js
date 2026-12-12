@@ -196,7 +196,7 @@ function delGrp() {
 }
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
-const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile", "uwprep", "lens", "more", "uwint"]);
+const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile", "uwprep", "lens", "more", "uwint", "paper", "chapter", "ws", "wsv", "qgame", "puzzle", "moment", "games", "prep", "night", "showcase", "exam", "track", "school", "wfguide", "player"]);
 const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 // a page: the screen of its sheet, under a heading with the sheet's title
 function pageView() {
@@ -465,7 +465,8 @@ function fxWay() {
     c.setAttribute("aria-label", "You are here");
     document.querySelector("header.top").after(c);
   }
-  c.innerHTML = fxCrumbs();
+  const trail = fxCrumbs();
+  c.innerHTML = trail ? `<div class="wrap">${trail}</div>` : "";
   const b = document.getElementById("backTop");
   if (b) b.hidden = !ACC || (tab === "today" && !ui.tday && !navHist.length && !ob?.quiz && !document.getElementById("fxDlg")?.open);
 }

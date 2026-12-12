@@ -337,7 +337,7 @@ function uwPrepView() {
 // the interests live in a bar above the menu; it opens the list to change
 const uwIntView = () => {
   setSheetTitle("Interests");
-  return intBox();
+  return profInterests(); // the same list as in set-up: topics by area, things to do, and what they love
 };
 const uwIntBar = () =>
   `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;

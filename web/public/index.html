@@ -5989,23 +5989,16 @@ header.top .wrap {
   font-size: 0.8em;
 }
 #fxcrumb {
+  margin: 0 0 0 var(--rail, 0); /* the same left edge and width as the page below (a wide screen's side bar takes the left) */
+  padding-top: 10px;
+  font: 500 var(--fs-3) var(--body);
+  color: var(--muted);
+}
+#fxcrumb .wrap {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-  padding: 0 20px 2px;
-  font: 500 var(--fs-3) var(--body);
-  color: var(--muted);
-  max-width: 640px;
-  margin: 0 auto;
-}
-.strmtag {
-  margin: 0;
-  font: 500 var(--fs-3) var(--body);
-  color: var(--muted);
-}
-.strmtag b {
-  color: var(--ink);
 }
 #fxcrumb:empty {
   display: none;
@@ -9386,9 +9379,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="ed9e45bb7aa2ebce16";window.DK_APPV="ed9e45bb7a";window.DK_DATAV="a2eb972f31";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=ed9e45bb7aa2ebce16"></script>
+<script>window.DK_BUILD="1c15053ac8a2ebce16";window.DK_APPV="1c15053ac8";window.DK_DATAV="a2eb972f31";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=1c15053ac8a2ebce16"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=ed9e45bb7aa2ebce16"></script>
+<script src="/platform.js?v=1c15053ac8a2ebce16"></script>
 </body>
 </html>
