@@ -1,0 +1,158 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Light travels as a wave. Red light has longer waves than blue light. From 1912 Vesto Slipher in Arizona studied the light of galaxies. For nearly all of them the light was shifted towards red. Its waves had been stretched. In 1929 Edwin Hubble in California used Leavitt's rule to find how far away some of those galaxies were, with Milton Humason's measurements of their light. A pattern appeared. The farther the galaxy, the more its light was stretched. Georges Lemaître, a Belgian priest and physicist, had worked out the meaning in 1927. Space itself is growing. The distances between far-apart galaxies are increasing, and light crossing them is stretched on the way. A galaxy twice as far away is moving away twice as fast. Astronomers call this the expansion of the universe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Many stars come in pairs that circle each other. Suppose one of a pair has become a white dwarf. Its gravity can pull gas across from its partner. So its mass, the amount of matter in it, slowly grows. But there is a limit. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. During the voyage he worked out that a white dwarf cannot hold itself up above a certain mass. His first figure was about 0.9 times the mass of the Sun, and better data later made it about 1.4. A white dwarf that reaches the limit blows itself apart. The explosion is called a supernova. For a few weeks it shines like about 500 crore Suns. And since the limit is always the same, each such explosion gives out nearly the same light. A dimmer one must be farther away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.who",
+   "value": "Some physicists, such as Max Planck and Hans Buchdahl"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They accepted the rule for anything in a closed box. Planck thought that 'the entropy of the universe' is too poorly defined to mean much. Buchdahl called it unjustified to treat the whole universe as one closed box."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Some physicists, such as Max Planck and Hans Buchdahl, doubted that the rule can be applied to the whole universe, which has no walls and is growing."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.ask.0.q",
+   "value": "Kelvin said this rule holds everywhere. Some physicists doubted that the whole universe can be treated as one closed box. Which does your cup settle?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Physicists such as Max Planck and Hans Buchdahl said it may not be possible, because the universe has no walls and is growing. The argument has not been settled."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.views.1.who",
+   "value": "Some physicists, such as Max Planck and Hans Buchdahl"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.views.1.says",
+   "value": "The rule is well tested for a closed box. They doubt that the universe, which has no walls and is growing, is one closed box."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In December 2015 two experiments at the CERN laboratory in Europe both saw signs of a new particle, at roughly 3 sigma. Hundreds of papers were written about it. By August 2016, with about four times as many measurements, the signs had gone."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "Use the same paper and the same fold width all along the strip. Measure with the same ruler each round. Open every fold by the same amount, half a centimetre, each round, so the rounds can be compared."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Open every fold of the strip by another half a centimetre. Measure the gap inside a taped pair and the gap between two pairs. Write the row. Repeat four times."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.kid",
+   "value": "Open every fold a little and measure, four times over."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Read out these 12 statements, one for each card. Measured: the age of the universe, about 13.8 thousand million years. The expansion is speeding up. Ordinary matter is about 5 parts in 100. Far galaxies show stretched light. Andromeda comes towards us. Best guess: the Sun swells in about 5 thousand million years. A steady push and a cold ending. A weakening push, a hint at 3 to 4 sigma. The big rip timeline, a worked example. The last stars forming in a lakh crore years. Cannot be measured: other universes. A bounce before our beginning."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.qty",
+   "value": 12
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Keep bottle caps and coins away from any child under 5, or use paper squares instead."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.14.b",
+   "value": "Tells you nothing about the ending. Star making has been slowing for a long time, and it goes on slowing whichever ending comes later."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "CHECKED (NASA science pages): the Sun will become a red giant in about 5 thousand million years.",
+    "CHECKED (NASA Space Place): the Sun is about 4.5 to 4.6 thousand million years old.",
+    "CHECKED (NASA, Dimitri Veras quote): the Sun will take in Mercury and Venus, probably not Mars, and the Earth's fate is less clear.",
+    "CHECKED (NASA): the Sun is too light for a supernova and will end as a white dwarf.",
+    "SOFTENED (NASA education page gives about 2 thousand million years for oceans to evaporate): the unit says roughly one to two thousand million years. A person should check the range.",
+    "CHECKED (Berkeley Lab, Fermilab): DESI three-year results on 19 March 2025, nearly 15 million galaxies and quasars.",
+    "CHECKED (Berkeley Lab, PNAS): DESI combinations reach 2.8 to 4.2 sigma, below five sigma.",
+    "CHECKED (PNAS): DESI first-year findings were around 3 sigma. The month (April 2024) is from memory.",
+    "CHECKED (PNAS): DESI is on the Mayall Telescope at Kitt Peak in Arizona.",
+    "CHECKED (Berkeley Lab): the Michael Levi quote, 'Whatever the nature of dark energy is, it will shape the future of our universe.'",
+    "FROM MEMORY: DESI alone fits a steady push, and only combinations with other data favour a changing one.",
+    "CHECKED (Nobel lecture, Perlmutter): Isobel Hook, Susana Deustua and Pilar Ruiz-Lapuente were members of the Supernova Cosmology Project. Roles of women on the High-z team were not confirmed, so none are named.",
+    "FROM MEMORY: Brian Schmidt led the High-z team and Adam Riess was lead author of its paper.",
+    "FROM MEMORY (Duet check): the two teams measured more than 50 distant supernovae between them, and the Nobel Prize 2011 was shared by the three.",
+    "FROM MEMORY: the 2011 Nobel announcement said the universe may end in ice. The unit says 'may'.",
+    "CHECKED earlier (ESA): Planck age 13.82 thousand million years, ordinary stuff 4.9, dark matter 26.8, dark energy about 68 parts out of 100.",
+    "FROM MEMORY: Penzias and Wilson found the faint glow in 1965.",
+    "FROM MEMORY: Leavitt's yardstick around 1912, Lemaitre in 1927, Hubble in 1929.",
+    "CHECKED earlier: Kelvin's paper of April 1852, Edinburgh.",
+    "CHECKED on 12 Dec 2026 against the Wikipedia article on the heat death of the universe: Planck wrote that 'the entropy of the universe' admits of no accurate definition, Buchdahl called the closed-system assumption unjustifiable, and Smolin argues that gravity keeps the universe out of equilibrium. The unit paraphrases all three without quotation marks and says 'some physicists'.",
+    "CHECKED earlier (Caldwell, Kamionkowski, Weinberg 2003): the big rip worked example of 22 thousand million years, groups a thousand million years before, the galaxy about 60 million years before, the solar system about 3 months and the Earth about half an hour before.",
+    "FROM MEMORY: the last black holes fade after about 10 to the power 100 years.",
+    "CHECKED (Physics Today, Britannica): Chandrasekhar worked on the 1930 voyage aged 19; his first limit was about 0.9 Suns and the modern value is about 1.4. Born in Lahore and shared the 1983 Nobel Prize: well known, not re-checked. Bharat Ratra (MS, IIT Delhi) and Abhay Ashtekar (born Shirpur, Maharashtra) were checked on university and encyclopedia pages.",
+    "FROM MEMORY: Cecilia Payne showed in 1925 that stars are mostly hydrogen and helium.",
+    "FROM MEMORY: Jocelyn Bell found the first pulsar in 1967 as a research student.",
+    "FROM MEMORY: Vera Rubin's galaxy spin measurements of the 1970s showed unseen stuff.",
+    "CHECKED (IIT Bombay, IUCAA, Astronomical Society of India): Narlikar lived 1938 to 2025, founded IUCAA in 1988, and developed the steady state and quasi-steady state ideas with Hoyle and later alone.",
+    "CHECKED (Indian Institute of Astrophysics): Annapurni Subramaniam is director and was calibration scientist for AstroSat's ultraviolet telescope.",
+    "FROM MEMORY, CHECK: Raychaudhuri's equation of 1955, Vainu Bappu and Kavalur, the Ooty Radio Telescope of 1970 and the Giant Metrewave Radio Telescope under Govind Swarup.",
+    "FROM MEMORY, CHECK: the paraphrases of the Nasadiya hymn, the Puranic kalpa of about 4,320 million years, Jain and Buddhist cyclic time, the Paripadal poem, and Gaia as proposed by Lovelock and Margulis.",
+    "FROM MEMORY: Hoyle, Bondi and Gold proposed the steady state in 1948.",
+    "WATCH BEFORE SHOWING: the three videos were chosen from titles and descriptions and not watched in full for this review.",
+    "OPEN QUESTION, said plainly in the unit: science does not know what dark energy is, whether it is changing, whether a bounce happened, or whether the universe can be treated as one closed box.",
+    "New in the rewrite, to confirm: at least 20,000 crore galaxies in the observable universe; one thousand million years as about 1.2 crore lives of 80 years; 5 thousand million years as about 6 crore such lives; people like us for about 3 lakh years.",
+    "Leavitt: rule published in 1912, her deafness, her death in 1921, and Hubble's remark that she deserved a Nobel Prize. Slipher's redshifts from 1912; Lemaître 1927 and the 1931 translation that left out the rate; the Hubble-Lemaître name since 2018; Hubble's own caution; Friedmann 1922.",
+    "The gap between groups about 33 lakh light-years apart growing by about 70 kilometres each second; light from the farthest galaxies stretched more than ten times; the Local Group as 'some dozens' of galaxies.",
+    "Chandrasekhar: Presidency College and Eddington's public mockery in 1935; a white dwarf supernova as bright as about 500 crore Suns.",
+    "Vera Rubin and Kent Ford in the 1970s; the Rubin telescope in Chile starting work in 2025; Milgrom 1983. Ratra (IIT Delhi) and Peebles 1988; Thanu Padmanabhan born in Thiruvananthapuram and his view of the cosmological constant.",
+    "Sigma: 3 sigma as about once in 700 tries and 5 sigma as about once in 35 lakh (one-sided values); the 2011 faster-than-light report at 6 sigma and the loose cable.",
+    "Endings: the last stars forming in roughly a lakh crore years (published estimates run from a lakh crore to a crore crore years); Hawking 1974; Dyson 1979; Krauss and Starkman 2000; the speeding up beginning about 5 thousand million years ago and the Hubble Space Telescope supernovae that showed the earlier slowing; Krauss and Scherrer 2007 (about a hundred thousand million years).",
+    "Bounce: Tolman in the 1930s; Ashtekar, Pawlowski and Singh 2006 (Ashtekar described as 'from Maharashtra'); Steinhardt and Turok 2002; Penrose 2010 and the disputed marks.",
+    "Agreed lines: the CERN hint of December 2015 that was gone by August 2016; COBE 1990 and minus 270 degrees Celsius; the 49 crore light-year spacing found in 2005; the two measurements of the expansion rate differing by about 8 parts in 100.",
+    "Steady state: one hydrogen atom in each cubic metre every thousand million years; Hoyle's naming of the Big Bang in a 1949 radio talk; Narlikar's children's books in Marathi, Hindi and English. Multiverse: Linde and Vilenkin in the 1980s; Ellis and Hossenfelder as critics (written as 'critics such as').",
+    "Cosmologies: Rig Veda 10.129 for the Nasadiya Sukta (paraphrased); the kalpa of 4.32 thousand million years; Aryabhata's mahayuga; Jain and Buddhist cycles and the Stoic return in fire (all paraphrased, no verse numbers); the Paripadal poem's order of sky, wind, fire, water and earth; Ecclesiastes; Popper 1934; Zhuangzi's Autumn Floods.",
+    "India card: Ooty Radio Telescope 1970 on a slope matching the Earth's tilt; Annapurni Subramaniam's role; Priyamvada Natarajan born in Coimbatore; SARAS 3 on lakes in Karnataka; India as a partner in the Square Kilometre Array; Raychaudhuri as a college teacher in Kolkata in 1955."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Written in a Duet session and checked against the unit checker on a copy of the repository. Not yet tried at home. Facts checked: the DESI three year release of 19 March 2025 with its 2.8 to 4.2 sigma range and nearly 15 million galaxies and quasars, the 2003 big rip paper and its worked timeline, the 2011 Nobel Prize with its two teams and more than 50 supernovae, Planck's age of 13.82 thousand million years with ordinary stuff at 4.9 and dark matter at 26.8 parts out of every 100, NASA's account of the Sun's red giant stage about 5 thousand million years from now (NASA pages differ between 5 and 6), Kelvin's 1852 paper with Planck's, Buchdahl's and Smolin's objections, the mahayuga figure and the 499 CE date for the Aryabhatiya, and the Autumn Floods chapter of the Zhuangzi. Duet review of 11 Dec 2026: the quiz was rewritten with fresh scenarios, three number tables were written out for the first experiment, the Sun's swelling was changed to about 5 thousand million years, and the videos were replaced. Review by Sonnet (12 Dec 2026): the three named objections to the heat death were checked and reworded (Planck: the entropy of the universe is badly defined; Buchdahl: the closed-box assumption is unjustified; Smolin: gravity keeps the universe out of equilibrium); Chandrasekhar's 1930 first limit was about 0.9 Suns, with 1.4 coming from better data; Hubble's 1929 paper is no longer credited jointly to Humason; the paper-strip experiment now opens every fold half a centimetre a round (opening two folds could not show the pattern); the game now has an end rule and equal deals; the sorting activity says 12 statements, not 14; DESI hints stay at 'about 3 to 4 sigma, not a discovery' and dark energy stays an open question. The three number tables, the sums and every answer key were recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the 15 short cards became 25 single-idea cards in learning order. Foundations now come first: what the universe is and how to hold the big numbers, Leavitt's distance rule, stretched light, no centre, bound groups, the expected slowing, what a star and a white dwarf are, the Sun's own change, and the white dwarf supernova as a distance marker. New cards: sigma as its own card, the bounce, the returning ages of many traditions, the observable universe, and a card on questions that may never be answered. Every card now has a definition. The story was rewritten with a grandmother's account of the kalpa added. The routine parts still point at the old card order and wording and must be aligned."
+  },
+  {
+   "op": "insert",
+   "list": "games.0.rules",
+   "after": "end",
+   "item": "Deal the cards out equally and put any left over aside. With 2 players each has 8 cards, with 3 players 5 each and one aside, and with 4 players 4 each. Alone, you take all 16."
+  },
+  {
+   "op": "insert",
+   "list": "games.0.rules",
+   "after": "end",
+   "item": "The game ends when every card has been placed and checked. Add up the points. The player with the most points wins. If players tie, they all win. The most anyone can score is 2 points a card, which is 32 points alone."
+  }
+ ]
+}

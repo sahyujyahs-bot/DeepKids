@@ -16,38 +16,46 @@
 7. You will find out what geologists still argue about, such as what moves the plates and when they began to move.
 
 ## Terms
-- **Plate**: A slab of the Earth's stiff outer shell. It carries continents and sea floor together. *e.g.* India's plate holds India and part of the Indian Ocean floor.
 - **Crust**: The thin outer skin of rock on top of the Earth. *e.g.* The crust under the sea is thinner than the crust under the Himalaya.
 - **Mantle**: The thick layer of hot, slowly flowing rock under the crust. *e.g.* The mantle is about 2,900 kilometres thick.
-- **Core**: The centre of the Earth, made mostly of iron. The outer part is liquid and the inner part is solid. *e.g.* The churning iron of the core gives the Earth its magnetic field.
-- **Lithosphere**: The stiff outer shell of the Earth, made of the crust and the top of the mantle. It is broken into plates. *e.g.* A plate of the lithosphere is about 100 kilometres thick.
-- **Plate tectonics**: The idea that the Earth's outer shell is broken into plates that move slowly over softer rock beneath. *e.g.* It explains mountains, trenches, volcanoes and most earthquakes.
-- **Mid-ocean ridge**: An underwater mountain chain where two plates move apart and new rock rises to fill the gap. *e.g.* The ridge down the middle of the Atlantic is about 16,000 kilometres long.
-- **Trench**: A very deep valley in the sea floor, where one plate bends down and slides under another. *e.g.* The Mariana Trench is the deepest place in the ocean.
-- **Subduction**: When one plate bends and sinks under another. *e.g.* Along the coast of Sumatra and the Andaman Islands, sea floor sinks under a neighbour.
-- **Transform fault**: A long crack where two plates slide past each other sideways. *e.g.* The San Andreas Fault in California is one.
-- **Fault**: A crack in the ground along which rock on one side can move past rock on the other. *e.g.* A road built across a fault can be bent a few centimetres each year.
+- **Core**: The centre of the Earth, made mostly of iron, with a liquid outer part and a solid inner part. *e.g.* The churning iron of the core gives the Earth its magnetic field.
+- **Outer core**: The liquid layer of iron around the middle of the Earth, which starts about 2,900 kilometres down. *e.g.* S waves from an earthquake cannot cross the outer core.
+- **Inner core**: The solid ball of iron at the very centre of the Earth. *e.g.* Inge Lehmann found the inner core in 1936 from faint P waves.
 - **Earthquake**: A shaking of the ground when rock that was stuck slips all at once. *e.g.* Most earthquakes happen along the edges of plates.
-- **Tsunami**: A set of huge sea waves, usually started by an earthquake under the sea. *e.g.* In December 2004 CE a tsunami crossed the Indian Ocean and reached Tamil Nadu.
-- **Volcano**: A place where melted rock, gas and ash come out of the Earth. *e.g.* Barren Island in the Andaman Sea is a volcano.
-- **Magnetic field**: The invisible push and pull around a magnet. The Earth has one, made by the iron in its core. *e.g.* A compass needle turns to line up with it.
-- **Magnetic stripes**: Stripes of sea-floor rock whose frozen magnetic direction points one way and then the other. *e.g.* They are the same on both sides of a ridge, like a mirror.
+- **Seismograph**: An instrument that records the shaking when earthquake waves arrive. *e.g.* India's National Centre for Seismology keeps more than a hundred seismographs.
+- **P wave**: An earthquake wave that pushes and pulls the rock, and passes through solid and liquid. *e.g.* P waves cross the liquid outer core.
+- **S wave**: An earthquake wave that shakes the rock sideways, and passes only through solid. *e.g.* No S waves reach the far side of the Earth, because the outer core is liquid.
+- **Plate**: A huge slab of the Earth's stiff outer shell, carrying continents and sea floor together. *e.g.* India's plate holds India and part of the Indian Ocean floor.
+- **Plate tectonics**: The idea that the Earth's outer shell is broken into plates that move slowly over softer rock beneath. *e.g.* It explains mountains, trenches, volcanoes and most earthquakes.
+- **Fault**: A crack in the ground along which rock on one side can move past rock on the other. *e.g.* A road built across a fault can be bent a few centimetres each year.
+- **Mid-ocean ridge**: An underwater mountain chain where two plates move apart and new rock rises to fill the gap. *e.g.* The ridge down the middle of the Atlantic is about 16,000 kilometres long.
+- **Sea-floor spreading**: New sea floor forming at a ridge and moving away on both sides. *e.g.* The Atlantic grows wider by 2 to 3 centimetres a year.
+- **Magnetic field**: The invisible push and pull around a magnet, which the Earth has too because of the moving iron in its core. *e.g.* A compass needle turns to line up with it.
 - **Mineral**: A natural solid with a fixed makeup, found in rocks. *e.g.* Tiny grains of an iron mineral in lava line up with the magnetic field.
-- **Palaeomagnetism**: The study of the magnetic direction frozen into old rock, which shows the latitude where the rock formed. *e.g.* A rock from India can show it once cooled far south of the Equator.
-- **Seismic wave**: A wave of shaking that travels through the Earth from an earthquake. *e.g.* Seismic waves travel faster through cold rock than through hot rock.
+- **Magnetic reversal**: A time when the Earth's magnetic field flips, so that a compass would point south. *e.g.* The last reversal came before our own species lived, so a compass then would have pointed south.
+- **Magnetic stripes**: Stripes of sea-floor rock whose frozen magnetic direction points one way and then the other. *e.g.* They are the same on both sides of a ridge, like a mirror.
+- **Subduction**: When one plate bends and sinks under another. *e.g.* Along the coast of Sumatra and the Andaman Islands, sea floor sinks under a neighbour.
+- **Trench**: A very deep valley in the sea floor, where one plate bends down and slides under another. *e.g.* The Mariana Trench is the deepest place in the ocean.
+- **Tsunami**: A set of huge sea waves, usually started by an earthquake under the sea. *e.g.* In December 2004 CE a tsunami crossed the Indian Ocean and reached Tamil Nadu.
 - **Seismic tomography**: A way of using earthquake waves from many earthquakes to make a picture of the inside of the Earth. *e.g.* It works like a CT scan of the body.
-- **Hotspot**: A place where hot rock rises from deep in the mantle to the surface. A plate moving over it leaves a line of volcanoes. *e.g.* The Hawaiian Islands are a line made this way.
-- **Mantle plume**: A narrow column of hot rock that some scientists think rises from near the core to feed a hotspot. *e.g.* Whether plumes really exist under every hotspot is debated.
-- **Pressure**: How hard something pushes on each patch of a surface. *e.g.* Deep in the Earth the pressure is millions of times the pressure of the air.
-- **Xenolith**: A piece of deep rock carried up to the surface inside a volcano's eruption. *e.g.* A xenolith lets people hold a piece of the deep Earth.
-- **Ophiolite**: A slice of old sea floor that has been pushed up on to land. *e.g.* A line of ophiolites in Ladakh marks where the sea between India and Asia closed.
-- **Diamond-anvil cell**: A tool that squeezes a tiny speck of rock between the tips of two diamonds, to copy the pressure and heat deep inside the Earth. *e.g.* A laser heats the speck through the clear diamond.
-- **Supercontinent**: A huge landmass made of almost all the continents. *e.g.* Pangaea was one.
-- **Pangaea**: The supercontinent that held almost all the land about 300 million years ago. *e.g.* Gondwana was its southern half.
-- **Gondwana**: A great southern land that held South America, Africa, India, Australia and Antarctica together. *e.g.* Matching fossils on all five lands are a clue that they were once joined.
+- **Transform fault**: A long crack where two plates slide past each other sideways. *e.g.* The San Andreas Fault in California is one.
+- **Convection**: The slow circling of heated rock or liquid, with hot rock rising and cooler rock sinking. *e.g.* Sambar circles in a pot over a flame in the same way.
 - **Fossil**: The remains or marks of a living being from long ago, kept in rock. *e.g.* A spiral ammonite shell found high in Spiti is a fossil.
 - **Ammonite**: A sea animal of long ago, related to the squid and octopus, who lived in a spiral shell. *e.g.* Ammonite fossils are found in the rocks of Spiti, which was once under the sea.
-- **Continental shelf**: The shallow edge of a continent that lies under the sea. *e.g.* The coasts of South America and Africa fit best at the edge of the shelf.
+- **Gondwana**: A great southern land that held South America, Africa, India, Australia and Antarctica together. *e.g.* Matching fossils on all five lands are a clue that they were once joined.
+- **Pangaea**: The supercontinent that held almost all the land about 300 million years ago. *e.g.* Gondwana was its southern half.
+- **Supercontinent**: A huge landmass made of almost all the continents. *e.g.* Pangaea was one.
+- **Latitude**: How far north or south of the Equator a place is. *e.g.* Kanyakumari has a lower latitude than Kashmir.
+- **Palaeomagnetism**: The study of the magnetic direction frozen into old rock, which shows the latitude where the rock formed. *e.g.* A rock from India can show it once cooled far south of the Equator.
+- **Hotspot**: A place where hot rock keeps rising from the mantle, so that a plate moving over it leaves a line of volcanoes. *e.g.* The Hawaiian Islands are a line made this way.
+- **Mantle plume**: A narrow column of hot rock that some scientists think rises from near the core to feed a hotspot. *e.g.* Whether plumes really exist under every hotspot is debated.
+- **Kimberlite**: A rock from deep in the Earth that rises fast in narrow pipes and can carry diamonds up. *e.g.* For many centuries almost all the world's diamonds came from India.
+- **Xenolith**: A piece of deep rock carried up to the surface inside a volcano's eruption. *e.g.* A xenolith lets people hold a piece of the deep Earth.
+- **Ophiolite**: A slice of old sea floor that has been pushed up on to land. *e.g.* A line of ophiolites in Ladakh marks where the sea between India and Asia closed.
+- **Pressure**: How hard something pushes on each patch of a surface. *e.g.* Deep in the Earth the pressure is millions of times the pressure of the air.
+- **Diamond-anvil cell**: A tool that squeezes a tiny speck of rock between the tips of two diamonds, to copy the pressure and heat deep inside the Earth. *e.g.* A laser heats the speck through the clear diamond.
+- **Zircon**: A tiny crystal that can be dated, because uranium inside it slowly changes into lead at a known pace. *e.g.* Old zircon crystals are used to ask when the plates began to move.
+- **Volcano**: A place where melted rock, gas and ash come out of the Earth. *e.g.* Barren Island in the Andaman Sea is a volcano.
 
 ## Explanations
 ### The Earth has three main layers: a thin crust, a thick mantle and a core of iron · *defined*
@@ -337,7 +345,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 ## Games
 ### g1 · Plate Detectives: a clue card game with 12 cards (25 min)
 - **rules:** Shuffle the 12 cards. Put them in one pile with the clue side up.; Players take turns to be the guesser. The player on the guesser's left is the reader. In a game for two, the other player is the reader.; The reader turns the top card, reads the clue aloud and keeps the back hidden.; The guesser says what the clue shows and gives a reason. They may talk it over for 10 seconds.; The reader reads the back. A good answer earns 1 point. A good reason that matches the idea on the back earns 1 point.; If the answer is wrong, the guesser can still earn the point for a reason that matches. Then the card goes to the discard pile.; The game ends when all 12 cards are used. With 2, 3 or 4 players, each player is the guesser 6, 4 or 3 times.; The player with the most points wins. A tie is a shared win. Then talk about which clue was hardest.
-- **Printable cards: 12 clue cards (front is the clue, back is the answer and the reason):** Two plates move apart under the Atlantic and hot rock rises into the gap. What forms? (back: A mid-ocean ridge, where new sea floor is made.); Earthquakes get deeper in a slanting zone under a trench. What does that show? (back: A plate is sinking at a slant, down to about 700 kilometres.); Name the three layers inside the Earth, from the outside in. (back: The crust, the mantle and the core.); Which two plates slide past each other at the San Andreas Fault? (back: The Pacific plate and the North American plate.); The same fern fossil is found in India, Africa and South America. What does it suggest? (back: The lands were once joined, in the great southern land called Gondwana.); A ship tows an instrument across the Atlantic and records stripes in the rock. What does it measure? (back: The magnetic direction frozen in the sea-floor rock.); A stripe on one side of a ridge is 3 kilometres wide, and its mirror stripe on the other side is 3 kilometres wide. What does that suggest? (back: Both sides spread at the same speed.); Why is a tomography picture of the deep Earth blurred? (back: The waves are few and spread out, like a photograph taken from far away. Only big features show.); A chain of islands is older towards one end, and only the youngest island is a volcano. What explains it? (back: A plate moving over a hotspot.); Old sea-floor rocks are found high on land in Ladakh. What are they called? (back: Ophiolites. They show where the sea between India and Asia closed.); A plate moves 2 centimetres each year. How far does it go in 10 million years? (back: 200 kilometres. 2 centimetres times 10,000,000 is 20,000,000 centimetres.); What is a xenolith? (back: A piece of deep rock brought up to the surface by a volcano.)
+- **Printable cards: 12 clue cards (front is the clue, back is the answer and the reason):** Two plates move apart under the Atlantic and hot rock rises into the gap. What forms? (back: A mid-ocean ridge, where new sea floor is made.); Earthquakes get deeper in a slanting zone under a trench. What does that show? (back: A plate is sinking at a slant, down to about 700 kilometres.); Name the three layers inside the Earth, from the outside in. (back: The crust, the mantle and the core.); Which two plates slide past each other at the San Andreas Fault? (back: The Pacific plate and the North American plate.); The same plant fossil, Glossopteris, is found in India, Africa and South America. What does it suggest? (back: The lands were once joined, in the great southern land called Gondwana.); A ship tows an instrument across the Atlantic and records stripes in the rock. What does it measure? (back: The magnetic direction frozen in the sea-floor rock.); A stripe on one side of a ridge is 3 kilometres wide, and its mirror stripe on the other side is 3 kilometres wide. What does that suggest? (back: Both sides spread at the same speed.); The Pacific plate has long sinking edges and the African plate has almost none. Which moves faster, and what does that suggest? (back: The Pacific plate, at about 7 to 10 centimetres a year against about 2. The pull of a sinking edge may be the main force, though geologists still argue.); A chain of islands is older towards one end, and only the youngest island is a volcano. What explains it? (back: A plate moving over a hotspot.); Old sea-floor rocks are found high on land in Ladakh. What are they called? (back: Ophiolites. They show where the sea between India and Asia closed.); A plate moves 2 centimetres each year. How far does it go in 10 million years? (back: 200 kilometres. 2 centimetres times 10,000,000 is 20,000,000 centimetres.); A seismograph far from an earthquake never records the S waves. What do we learn about the middle of the Earth? (back: Something liquid blocks them, so the outer core is liquid.)
 - **Printable score sheet: Score sheet, to copy by hand: one column for each player and 12 rows, one for each card:** For each card, write a tick for a good answer and a tick for a good reason.; At the end, add up each column. The player with the most points wins. A tie is a shared win.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 cards from the printed sheet and shuffle them. Make sure each card has the clue on the front and the answer on the back.  
@@ -348,7 +356,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
   *Parent does:* Play the game. After each card, spend 10 seconds on the reason: which edge of a plate does the clue come from, and which kind of evidence is it?  
   *Parent says:* Listen to the clue. What does it show? Is it about two plates pulling apart, pushing together or sliding?  
   *Child mode:* Listen to the clue. Say what it shows. Give a reason.
-  - Ask: Which two cards were about the same kind of evidence? (good: The age of the sea floor and the magnetic stripes both show spreading.; The fern fossil and the matching rocks both show lands once joined.)
+  - Ask: Which two cards were about the same kind of evidence? (good: The two stripe cards both show that new sea floor forms at a ridge.; The slanting-earthquake card and the Pacific-plate card are both about sinking plates.)
 - **g1s3 (5 min)**  
   *Parent does:* Count the points. Pick the hardest card and explain it to someone who has not played.  
   *Parent says:* Which clue was hardest? Can you explain it now?  
@@ -524,8 +532,9 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    **Answer:** A good answer says that a freshwater reptile could not cross the salty South Atlantic. Finding the same fossil in both places suggests that the lands were once joined.. *Why:* Fossils that cannot travel far are a good clue about where lands were.
 11. (draw) Draw a side view of an ocean plate sinking under a continent. Label the trench and the volcanoes.  
    **Answer:** A sea on one side and a continent on the other. The ocean plate bends down under the continent, with a deep trench at the bend. A line of volcanoes on the continent above the sinking plate.. *Why:* The drawing shows how sinking, a trench and volcanoes belong to one process.
-12. (odd) Which is the odd one out, and why? Subduction, trench, line of volcanoes, ridge.  
-   **Answer:** The ridge. It forms where plates pull apart. The other three belong to a plate sinking.. *Why:* A ridge is made where new floor forms. The others are all signs of a plate sinking.
+12. (mcq) Which list gives the three layers of the Earth from the outside in?  
+   Options: Mantle, crust, core / Core, mantle, crust / Crust, core, mantle / Crust, mantle, core  
+   **Answer:** Crust, mantle, core. *Why:* The crust is the thin skin, the mantle is the thick layer of hot rock, and the core is the iron ball at the centre.
 13. (mcq) What does a CT scan have in common with seismic tomography?  
    Options: Both build a picture of the inside from many measurements / Both cut the body open / Both use diamonds / Both need a deep hole  
    **Answer:** Both build a picture of the inside from many measurements. *Why:* Each uses many readings from outside to make a picture of the inside without cutting or drilling.
@@ -552,10 +561,10 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    Options: India has always been where it is / The rock is from the Moon / India's land has travelled north since then / The pole moved to India  
    **Answer:** India's land has travelled north since then. *Why:* The frozen magnetic grains show the latitude where the rock formed, so the land must have moved north.
 8. (match) Match each clue with what it shows.  
-   **Answer:** the same fern fossil on five lands → the lands were once joined; coasts that fit along the shelf edge → the continents once fitted together; matching mountain chains on two sides of the Atlantic → the chains were once one. *Why:* Each clue is about the same lands in different ways. Together they are strong evidence.
-9. (mcq) What does a xenolith show?  
-   Options: A map of the sea floor / A piece of deep rock brought up by a volcano / The age of the Moon / A frozen river  
-   **Answer:** A piece of deep rock brought up by a volcano. *Why:* A volcano can carry a piece of the deep mantle up to the surface, so people can hold it.
+   **Answer:** the same plant fossil on five lands → the lands were once joined; coasts that fit along the shelf edge → the continents once fitted together; matching mountain chains on two sides of the Atlantic → the chains were once one. *Why:* Each clue is about the same lands in different ways. Together they are strong evidence.
+9. (mcq) Which of these do geologists still argue about?  
+   Options: Whether plates move today / When the plates first began to move / Whether the Earth has a core / Whether the sea floor is younger than the oldest land rock  
+   **Answer:** When the plates first began to move. *Why:* Plates are measured moving today. When in the Earth's 4,500 million years the movement began is still debated.
 10. (mcq) Why can earthquake waves tell us about hot and cold rock?  
    Options: They are made by cold rock / They stop in hot rock / They travel at one speed everywhere / They travel faster through cold rock than through hot rock  
    **Answer:** They travel faster through cold rock than through hot rock. *Why:* Because speeds differ, a computer can find where the waves ran fast and slow and build a picture.
@@ -570,7 +579,7 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 15. (odd) Which is the odd one out, and why? Seismic tomography, diamond-anvil cell, earthquake waves, drilling a deep hole.  
    **Answer:** Drilling a deep hole. The other three look inside the Earth without drilling.. *Why:* The others use waves or small copies of the deep Earth. A drill has to reach the place itself.
 ### Reading the rocks, and open questions (challenge) (challenge, 15 questions)
-1. (mcq) A friend says heavy seeds of a fern on two continents were blown across an ocean. What is the best reply?  
+1. (mcq) A friend says the heavy seeds of one plant were blown across an ocean to two continents. What is the best reply?  
    Options: That could happen every day / Seeds can sail across on the Moon / There is no way to know / Heavy seeds cannot cross an ocean, so joined lands fit better  
    **Answer:** Heavy seeds cannot cross an ocean, so joined lands fit better. *Why:* A plant with heavy seeds cannot be carried across thousands of kilometres of sea by wind.
 2. (count) India moved 2,500 kilometres in 50 million years. How many centimetres each year is that?  
@@ -592,9 +601,9 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    **Answer:** Two side views. The pushed strip is shortened and folded into a ridge, labelled mountain. The pulled strip has a thin neck and a split, labelled rift.. *Why:* The same dough gave a fold when pushed and a thin gap when pulled, as the same rock does.
 10. (perspective) When did the Earth's plates begin to move?  
    **Answer:** Answers vary. No view is marked right. A strong answer suggests looking for signs of deep sinking, such as certain high-pressure rocks and old sea-floor slices, in rocks of many ages.. *Why:* Each group reads the same rocks differently, and the question is still open.
-11. (mcq) Why does a diamond-anvil cell reach huge pressure with a modest push?  
-   Options: Diamonds make force from nothing / The speck is very hot already / The push is squeezed on a very small area / The push is very long  
-   **Answer:** The push is squeezed on a very small area. *Why:* Pressure is force divided by area. A small area makes a very large pressure.
+11. (mcq) Waves from an earthquake show a layer where S waves stop. What does that show about the layer?  
+   Options: It is made of diamond / It is the thin crust / It is liquid / It is colder than the rock above  
+   **Answer:** It is liquid. *Why:* S waves shake the rock sideways and pass only through solid. A layer that stops them must be liquid, like the outer core.
 12. (write) A mountain and a rift valley are made of the same kind of rock. Explain how the same rock can make both.  
    **Answer:** A good answer says that the direction of the force decides. Pushing makes the rock fold up into mountains, and pulling thins and splits it into a valley or sea.. *Why:* The dough test showed one stuff taking two shapes, depending only on the direction of the push.
 13. (mcq) Stripes took equal time to make. Ridge A's are 4 centimetres wide, ridge B's 2. Which is true?  
@@ -611,53 +620,45 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 - **Magnetic Striping and Seafloor Spreading** (Science and Nature with Thomas Stevenson, 6 min) id `JJEZ3Vizdww`: To see how stripes on the sea floor show that the crust moves apart. *Check:* Found by search: "Magnetic Striping and Seafloor Spreading" by Science and Nature with Thomas Stevenson, 6 minutes, 26 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
-1. (mcq) Which best describes a plate of the Earth?  
-   Options: A single continent on its own / A flat piece of the Moon / A slab of the stiff outer shell, carrying land and sea floor / A layer of liquid under the crust  
-   **Answer:** A slab of the stiff outer shell, carrying land and sea floor. *Why:* A plate is not the same as a continent. India's plate carries India and also a part of the Indian Ocean floor.
-2. (mcq) Two plates slide past each other and stick, then slip. What follows?  
-   Options: An earthquake along a long crack / A new mountain chain at once / A deep trench / New sea floor  
-   **Answer:** An earthquake along a long crack. *Why:* Sliding plates stick for years. When they slip, the ground shakes along the crack, called a transform fault.
-3. (mcq) A plate moves 4 centimetres each year. How far does it go in 1 million years?  
-   Options: 4 kilometres / 400 kilometres / 4,000 kilometres / 40 kilometres  
-   **Answer:** 40 kilometres. *Why:* 4 centimetres times 1,000,000 is 4,000,000 centimetres. That is 40,000 metres, or 40 kilometres.
-4. (mcq) Why can plates that move a few centimetres each year build huge mountains?  
-   Options: They move much faster than we measure / Small steps add up over millions of years / Mountains grow in one big jump / Only earthquakes build mountains  
-   **Answer:** Small steps add up over millions of years. *Why:* A few centimetres a year is tiny, but over 50 million years it is thousands of kilometres.
-5. (mcq) Sea-floor rock is youngest at a ridge and older farther away. What does this show?  
-   Options: New floor is made at the ridge and carried away / The ridge is sinking into the Earth / The sea floor is as old as the Earth / Old floor is made at the ridge  
-   **Answer:** New floor is made at the ridge and carried away. *Why:* Rock gets older with distance because it formed at the ridge and was carried away from it.
-6. (mcq) Why are magnetic stripes on the sea floor mirror images on each side of a ridge?  
-   Options: Ships made the same stripes / The Earth's magnet changes at every ridge / New rock forms in the middle and moves out both ways / Both sides were made at different times  
-   **Answer:** New rock forms in the middle and moves out both ways. *Why:* Rock that cools at the ridge records the magnetic field and then moves out in both directions, so each side holds the same record.
-7. (mcq) Cold, heavy sea floor meets another plate. What happens?  
-   Options: It rises into a ridge / It bends down and sinks, making a trench / It stops and nothing happens / It melts at once on the surface  
-   **Answer:** It bends down and sinks, making a trench. *Why:* Old sea floor is dense, so it slides under the other plate and bends down. The bend makes a deep trench.
-8. (mcq) Two continents collide and neither sinks. Why?  
-   Options: Continents are made of iron / The sea floor holds them up / Continents are always fixed / Continental rock is too light and thick to sink easily  
-   **Answer:** Continental rock is too light and thick to sink easily. *Why:* Sea floor sinks because it is dense. Continents are lighter, so they crumple and fold into mountains.
-9. (mcq) A fossil of a freshwater reptile is found in both Brazil and South Africa. What is the best explanation?  
-   Options: The two lands were once joined / A storm carried it across / The reptile swam across the sea / The reptile lived on the Moon  
-   **Answer:** The two lands were once joined. *Why:* A freshwater animal could not cross the salt sea. Matching fossils on both sides suggest the lands were once joined.
-10. (mcq) What does the magnetic direction frozen in an old Indian rock tell us?  
-   Options: The exact date it was made / The latitude where the rock cooled / How far east or west it moved / The depth of the sea above it  
-   **Answer:** The latitude where the rock cooled. *Why:* The angle of the frozen grains depends on latitude. It cannot say how far east or west the rock has moved.
-11. (truefalse) Alfred Wegener was proved wrong because he could not say what moved the continents.  
-   **Answer:** False. *Why:* False. His evidence of matching fossils, rocks and coasts stood up. The cause came later, from sea-floor spreading.
-12. (mcq) How can scientists find a sunken plate without drilling?  
-   Options: By digging a very deep well / By looking at it with a telescope / By timing earthquake waves from many earthquakes / By measuring the air above it  
-   **Answer:** By timing earthquake waves from many earthquakes. *Why:* Waves travel faster through cold rock, so a cold sunken sheet shows up in the times of waves from thousands of earthquakes.
-13. (mcq) Why does a tiny speck between two diamonds help to study the deep Earth?  
-   Options: It cuts the rock into pieces / It stops the rock from changing / It shows the speck's colour / It reaches the huge pressure and heat found deep inside  
-   **Answer:** It reaches the huge pressure and heat found deep inside. *Why:* A small push on a very small area makes a huge pressure. Scientists can then see how the rock behaves and how waves go through it.
-14. (mcq) A trench, a line of volcanoes and slanting earthquakes appear together. What is happening?  
-   Options: One plate is sinking under another / New sea floor is being made / Two plates are sliding past / A continent is growing bigger  
-   **Answer:** One plate is sinking under another. *Why:* These three signs come together at a subduction zone, where one plate bends down and sinks into the mantle.
-15. (mcq) A mango has a thin skin, thick flesh and a stone. Which layer of the Earth is like the thin skin?  
+1. (mcq) A mango has a thin skin, thick flesh and a stone. Which layer of the Earth is like the thin skin?  
    Options: The core / The crust / The mantle / The plate  
    **Answer:** The crust. *Why:* The crust is the thin outer skin of rock. The mantle is the thick flesh, and the core is the stone at the centre. A plate is a piece of the stiff shell, not a layer.
+2. (mcq) Seismographs on the far side of the Earth record no S waves from an earthquake. What does that show?  
+   Options: The whole Earth is solid / The earthquake sent only P waves / The crust is too thin / Something liquid in the middle blocks them  
+   **Answer:** Something liquid in the middle blocks them. *Why:* S waves pass only through solid. The outer core must be liquid, so it blocks them.
+3. (mcq) Inge Lehmann found faint P waves where a wholly liquid core would send none. What did she show?  
+   Options: A solid ball lies inside the liquid core / The mantle is liquid / The crust is the deepest layer / Plates move apart at the centre  
+   **Answer:** A solid ball lies inside the liquid core. *Why:* The faint waves had bounced off a solid ball inside the liquid. That ball is the inner core.
+4. (mcq) Which best describes a plate of the Earth?  
+   Options: A single continent on its own / A flat piece of the Moon / A slab of the stiff outer shell, carrying land and sea floor / A layer of liquid under the crust  
+   **Answer:** A slab of the stiff outer shell, carrying land and sea floor. *Why:* A plate is not the same as a continent. India's plate carries India and also a part of the Indian Ocean floor.
+5. (mcq) Two plates slide past each other and stick, then slip. What follows?  
+   Options: A new mountain chain at once / A deep trench / New sea floor / An earthquake along a long crack  
+   **Answer:** An earthquake along a long crack. *Why:* Sliding plates stick for years. When they slip, the ground shakes along the crack, called a transform fault.
+6. (mcq) A plate moves 4 centimetres each year. How far does it go in 1 million years?  
+   Options: 4 kilometres / 40 kilometres / 400 kilometres / 4,000 kilometres  
+   **Answer:** 40 kilometres. *Why:* 4 centimetres times 1,000,000 is 4,000,000 centimetres. That is 40,000 metres, or 40 kilometres.
+7. (mcq) Sea-floor rock is youngest at a ridge and older farther away. What does this show?  
+   Options: The ridge is sinking into the Earth / The sea floor is as old as the Earth / New floor is made at the ridge and carried away / Old floor is made at the ridge  
+   **Answer:** New floor is made at the ridge and carried away. *Why:* Rock gets older with distance because it formed at the ridge and was carried away from it.
+8. (mcq) Why are magnetic stripes on the sea floor mirror images on each side of a ridge?  
+   Options: New rock forms in the middle and moves out both ways / Ships made the same stripes / The Earth's magnet changes at every ridge / Both sides were made at different times  
+   **Answer:** New rock forms in the middle and moves out both ways. *Why:* Rock that cools at the ridge records the magnetic field and then moves out in both directions, so each side holds the same record.
+9. (mcq) Cold, heavy sea floor meets another plate. What happens?  
+   Options: It rises into a ridge / It bends down and sinks, making a trench / It stops and nothing happens / It melts at once on the surface  
+   **Answer:** It bends down and sinks, making a trench. *Why:* Old sea floor is dense, so it slides under the other plate and bends down. The bend makes a deep trench.
+10. (mcq) Two continents collide and neither sinks. Why?  
+   Options: Continents are made of iron / The sea floor holds them up / Continents are always fixed / Continental rock is too light and thick to sink easily  
+   **Answer:** Continental rock is too light and thick to sink easily. *Why:* Sea floor sinks because it is dense. Continents are lighter, so they crumple and fold into mountains.
+11. (mcq) A fossil of a freshwater reptile is found in both Brazil and South Africa. What is the best explanation?  
+   Options: A storm carried it across / The reptile swam across the sea / The two lands were once joined / The reptile lived on the Moon  
+   **Answer:** The two lands were once joined. *Why:* A freshwater animal could not cross the salt sea. Matching fossils on both sides suggest the lands were once joined.
+12. (mcq) Which question about the Earth's plates is still debated?  
+   Options: When the plates first began to move / Whether plates move today / Whether the Earth has a core / Whether sea floor is younger than the oldest land rock  
+   **Answer:** When the plates first began to move. *Why:* Plates are measured moving today. When in the Earth's 4,500 million years they began to move is debated.
 
 ## Applications
-- India's earthquake zone map divides the country into zones, and building rules are stricter in the zones along the Himalaya. Engineers in a hill town follow them when they build a school or hospital.
+- India's earthquake zone map has four zones, II to V, and building rules are stricter in the higher zones, such as those along the Himalaya. Engineers in a hill town follow them when they build a school or hospital.
 - After the tsunami of December 2004 CE, countries round the Indian Ocean set up warning systems. India has a tsunami warning centre that reads earthquake signals and sea-level readings.
 - Engineers who build dams, tunnels and roads in the Himalaya study rock layers, folds and faults before they dig. A tunnel through weak or crushed rock needs strong support.
 - Geologists who know where old seas, ice sheets and forests were look for coal, oil and groundwater in the rocks those places left. The history of the moving ground guides the search.
@@ -684,12 +685,13 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
 - If a mountain and a sea are made of the same rock, what is the difference between them?
 - What other slow changes can you see in a week, a year or a lifetime?
 - If you could look inside the Earth, what would you want to see first, and how would you check it?
+- How do a doctor and a geologist both see inside something without cutting it open?
 
 ## Jokes
 - How fast do plates move? *About as fast as a fingernail, so there is no need to hurry.*
 - Why did the dough strip get a ridge? *It was under pressure.*
 - Why are geologists bad at keeping secrets? *It all comes out in the strata.*
-- What kind of plate can you never put on the table? *A tectonic one. It will not stay still.*
+- What plate can never sit still on the table? *A plate of the Earth. It moves about as fast as a fingernail grows.*
 - What music do geologists play at a ridge party? *Rift and roll.*
 - How does Iceland keep fit? *A little ridge-ercise, pulling apart a few centimetres each year.*
 - Why did the geologist keep her bicycle away from the fault? *She did not want it to slip.*
@@ -715,7 +717,7 @@ The Ground Under My Feet (sci.planet-earth.L5): Topic-level song
 - [Printing the game cards (about 2 pages, ₹3 to ₹10 a page at any print shop)]() (print): Game g1 needs 12 cards and a score sheet. The backs hold the answers, so print them two-sided or write them by hand. Used in g1. Instead, copy the clues by hand on 12 slips of paper and write the answer on the back of each.
 
 ## Warm-up
-- What is the Earth's stiff outer shell called, the part that is broken into plates? → The lithosphere.
+- What is a plate of the Earth? → A huge slab of the stiff outer shell, about 100 kilometres thick, made of the crust and the top of the mantle.
 - Name the three ways plates meet. → They pull apart, push together or slide past each other.
 - What forms where an ocean plate sinks under another plate? → A deep trench, with earthquakes and a line of volcanoes.
 - What is the Earth's thick layer of hot, slowly flowing rock under the crust? → The mantle.

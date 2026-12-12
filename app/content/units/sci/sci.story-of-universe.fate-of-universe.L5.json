@@ -239,7 +239,7 @@
    "concept": "The light of far galaxies arrives stretched, and the farther the galaxy, the greater the stretch",
    "status": "defined",
    "definition": "Expansion means that the distances between far-apart groups of galaxies are growing. Light that crosses a growing distance is stretched towards red. This is called redshift.",
-   "description": "Light travels as a wave. Red light has longer waves than blue light. From 1912 Vesto Slipher in Arizona studied the light of galaxies. For nearly all of them the light was shifted towards red. Its waves had been stretched. In 1929 Edwin Hubble and Milton Humason in California used Leavitt's rule to find how far away those galaxies were. A pattern appeared. The farther the galaxy, the more its light was stretched. Georges Lemaître, a Belgian priest and physicist, had worked out the meaning in 1927. Space itself is growing. The distances between far-apart galaxies are increasing, and light crossing them is stretched on the way. A galaxy twice as far away is moving away twice as fast. Astronomers call this the expansion of the universe.",
+   "description": "Light travels as a wave. Red light has longer waves than blue light. From 1912 Vesto Slipher in Arizona studied the light of galaxies. For nearly all of them the light was shifted towards red. Its waves had been stretched. In 1929 Edwin Hubble in California used Leavitt's rule to find how far away some of those galaxies were, with Milton Humason's measurements of their light. A pattern appeared. The farther the galaxy, the more its light was stretched. Georges Lemaître, a Belgian priest and physicist, had worked out the meaning in 1927. Space itself is growing. The distances between far-apart galaxies are increasing, and light crossing them is stretched on the way. A galaxy twice as far away is moving away twice as fast. Astronomers call this the expansion of the universe.",
    "examples": [
     "Draw a wave on a wide rubber band and pull the band longer. The wave is stretched with it.",
     "A galaxy's light has dark lines in it. They sit a little nearer the red end than the same lines do in a laboratory.",
@@ -361,7 +361,7 @@
    "concept": "A white dwarf that gains too much mass explodes, always with nearly the same brightness",
    "status": "defined",
    "definition": "A Type Ia supernova is the explosion of a white dwarf that has reached a fixed limit, about 1.4 times the mass of the Sun. Because the limit is fixed, these explosions are all nearly equally bright.",
-   "description": "Many stars come in pairs that circle each other. Suppose one of a pair has become a white dwarf. Its gravity can pull gas across from its partner. So its mass, the amount of matter in it, slowly grows. But there is a limit. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. During the voyage he worked out that no white dwarf can hold itself up above about 1.4 times the mass of the Sun. A white dwarf that reaches the limit blows itself apart. The explosion is called a supernova. For a few weeks it shines like about 500 crore Suns. And since the limit is always the same, each such explosion gives out nearly the same light. A dimmer one must be farther away.",
+   "description": "Many stars come in pairs that circle each other. Suppose one has become a white dwarf. Its gravity can pull gas across from its partner, so its mass slowly grows. But there is a limit. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. During the voyage he worked out that a white dwarf cannot hold itself up above a certain mass. His first figure was about 0.9 times the mass of the Sun, and better data later made it about 1.4. A white dwarf that reaches the limit blows itself apart. The explosion is called a supernova. For a few weeks it shines like about 500 crore Suns. And since the limit is always the same, each such explosion gives out nearly the same light. A dimmer one must be farther away.",
    "examples": [
     "Chandrasekhar grew up in Chennai and studied at Presidency College there.",
     "In 1935 Arthur Eddington, the most famous astronomer in England, made fun of the limit at a public meeting. Chandrasekhar was right. He shared the Nobel Prize in Physics in 1983.",
@@ -453,8 +453,8 @@
      "explanation": "He wrote that useful motion is always being turned into spread-out heat. He concluded that a world running on heat cannot run for ever."
     },
     {
-     "who": "Max Planck and some later physicists",
-     "explanation": "They accepted the rule for anything in a closed box. They doubted that the whole universe, which has no walls and is growing, can be treated as one closed box."
+     "who": "Some physicists, such as Max Planck and Hans Buchdahl",
+     "explanation": "They accepted the rule for anything in a closed box. Planck thought that 'the entropy of the universe' is too poorly defined to mean much. Buchdahl called it unjustified to treat the whole universe as one closed box."
     }
    ],
    "art": "A cup of tea and a room, with arrows showing heat leaving the cup and never returning.",
@@ -735,7 +735,7 @@
   },
   {
    "text": "Even careful teams have been misled by early signs that later disappeared.",
-   "evidence": "In December 2015 two experiments at the CERN laboratory in Europe both saw signs of a new particle, at about 3 to 4 sigma. Hundreds of papers were written about it. By August 2016, with about four times as many measurements, the signs had gone."
+   "evidence": "In December 2015 two experiments at the CERN laboratory in Europe both saw signs of a new particle, at roughly 3 sigma. Hundreds of papers were written about it. By August 2016, with about four times as many measurements, the signs had gone."
   }
  ],
  "challenging": [
@@ -759,7 +759,7 @@
    "claim": "The whole universe will settle at one temperature and stop changing.",
    "who": "William Thomson, Lord Kelvin, in Glasgow in 1852",
    "for": "Heat always spreads out. Nothing has ever been seen to make it gather back by itself.",
-   "against": "Max Planck doubted that the rule can be applied to the universe as a whole, which has no walls and is growing.",
+   "against": "Some physicists, such as Max Planck and Hans Buchdahl, doubted this. The whole universe has no walls and is growing, so the rule may not apply to it.",
    "status": "debated",
    "context": "Kelvin's rule about heat is not in doubt. Whether it applies to everything at once is the open part."
   },
@@ -995,7 +995,7 @@
    "context": "In this experiment you fold a long paper strip like a fan, draw dots along it, and then open the folds one at a time. The dots move apart without moving along the paper. Some pairs of dots are taped together, and those pairs stay the same distance apart. That is the difference between a group held by its own pull and the growing gaps between groups.",
    "question": "When the folds open, do the taped pairs of dots move apart as much as the free dots do?",
    "predict": "Write down what you think happens to the gap inside a taped pair, and the reason. Then write what happens to the gap between pairs.",
-   "fair_test": "Use the same paper and the same fold width all along the strip. Measure with the same ruler each round. Open exactly two folds per round, so the rounds can be compared.",
+   "fair_test": "Use the same paper and the same fold width all along the strip. Measure with the same ruler each round. Open every fold by the same amount, half a centimetre, each round, so the rounds can be compared.",
    "results_table": [
     "Round",
     "Gap inside a taped pair in cm",
@@ -1048,9 +1048,9 @@
      "id": "s2",
      "mins": 12,
      "context": "Now you open the folds a little at a time.",
-     "do": "Open two folds by another 1 cm each. Measure the gap inside a taped pair and the gap between two pairs. Write the row. Repeat four times.",
+     "do": "Open every fold of the strip by another half a centimetre. Measure the gap inside a taped pair and the gap between two pairs. Write the row. Repeat four times.",
      "say": "No dot has slid along the paper. The paper between them has opened out.",
-     "kid": "Open two folds and measure, four times over.",
+     "kid": "Open every fold a little and measure, four times over.",
      "check": {
       "t": "mcq",
       "q": "What happens to the gap inside a taped pair as the folds open?",
@@ -1100,7 +1100,7 @@
    "materials": [
     {
      "item": "small cards or paper slips",
-     "qty": 14
+     "qty": 12
     },
     {
      "item": "a pen",
@@ -1130,7 +1130,7 @@
      "do": "Read each card and put it on one of the three sheets. Start with the ones you are sure about.",
      "say": "The age of the universe is measured. The big rip timeline is a worked example, so it is a best guess.",
      "kid": "Sort the cards you are sure about.",
-     "parent": "Read out these 14 statements, one for each card. Measured: the age of the universe, about 13.8 thousand million years. The expansion is speeding up. Ordinary matter is about 5 parts in 100. Far galaxies show stretched light. Andromeda comes towards us. Best guess: the Sun swells in about 5 thousand million years. A steady push and a cold ending. A weakening push, a hint at 3 to 4 sigma. The big rip timeline, a worked example. The last stars forming in a lakh crore years. Cannot be measured: other universes. A bounce before our beginning."
+     "parent": "Read out these 12 statements, one for each card. Measured: the age of the universe, about 13.8 thousand million years. The expansion is speeding up. Ordinary matter is about 5 parts in 100. Far galaxies show stretched light. Andromeda comes towards us. Best guess: the Sun swells in about 5 thousand million years. A steady push and a cold ending. A weakening push, a hint at 3 to 4 sigma. The big rip timeline, a worked example. The last stars forming in a lakh crore years. Cannot be measured: other universes. A bounce before our beginning."
     },
     {
      "id": "s2",
@@ -1314,7 +1314,8 @@
       }
      ]
     }
-   ]
+   ],
+   "safety": "Keep bottle caps and coins away from any child under 5, or use paper squares instead."
   }
  ],
  "games": [
@@ -1401,7 +1402,7 @@
       },
       {
        "f": "Star making in galaxies has slowed to a small part of its old rate.",
-       "b": "Thins out. This is already happening, whichever ending comes later."
+       "b": "Tells you nothing about the ending. Star making has been slowing for a long time, and it goes on slowing whichever ending comes later."
       },
       {
        "f": "A result passes five sigma and other teams repeat it.",
@@ -1414,7 +1415,9 @@
     "Read the front of the card aloud before anybody places it.",
     "Say your reason before you turn the card over. A right answer with no reason scores nothing.",
     "One point for the right label with a reason. One extra point if you also say what measurement would prove it.",
-    "If two players disagree, both give reasons and the rest of the table votes."
+    "If two players disagree, both give reasons and the rest of the table votes.",
+    "Deal the cards out equally and put any left over aside. With 2 players each has 8 cards, with 3 players 5 each and one aside, and with 4 players 4 each. Alone, you take all 16.",
+    "The game ends when every card has been placed and checked. Add up the points. The player with the most points wins. If players tie, they all win. The most anyone can score is 2 points a card, which is 32 points alone."
    ],
    "flow": [
     {
@@ -1691,7 +1694,7 @@
      "kid": "Draw all four runs on one grid. What did they all do? What did none of them do?",
      "ask": [
       {
-       "q": "Kelvin said this rule holds everywhere. Planck doubted that the whole universe can be treated as one closed box. Which does your cup settle?",
+       "q": "Kelvin said this rule holds everywhere. Some physicists doubted that the whole universe can be treated as one closed box. Which does your cup settle?",
        "good": [
         "Neither, because a cup is not the universe.",
         "It shows the rule in a room, not in everything at once."
@@ -1884,8 +1887,8 @@
        "says": "Heat always spreads out, so a universe running on heat is slowly evening out."
       },
       {
-       "who": "Max Planck and some later physicists",
-       "says": "The rule is well tested for a closed box. The universe has no walls and is growing, so it may not be one box."
+       "who": "Some physicists, such as Max Planck and Hans Buchdahl",
+       "says": "The rule is well tested for a closed box. They doubt that the universe, which has no walls and is growing, is one closed box."
       }
      ],
      "ask": "Which view do you find stronger, and what would you want to find out?",
@@ -2499,7 +2502,7 @@
   },
   {
    "q": "Can the whole universe be treated as one closed box, as Kelvin treated an engine?",
-   "why_open": "Max Planck and later physicists said it may not be possible, because the universe has no walls and is growing. The argument has not been settled."
+   "why_open": "Physicists such as Max Planck and Hans Buchdahl said it may not be possible, because the universe has no walls and is growing. The argument has not been settled."
   },
   {
    "q": "Is the universe finite or without end, and is the part we cannot see like the part we can?",
@@ -2885,7 +2888,7 @@
   ]
  },
  "playtest": {
-  "note": "Written in a Duet session and checked against the unit checker on a copy of the repository. Not yet tried at home. Facts checked: the DESI three year release of 19 March 2025 with its 2.8 to 4.2 sigma range and nearly 15 million galaxies and quasars, the 2003 big rip paper and its worked timeline, the 2011 Nobel Prize with its two teams and more than 50 supernovae, Planck's age of 13.82 thousand million years with ordinary stuff at 4.9 and dark matter at 26.8 parts out of every 100, NASA's account of the Sun's red giant stage about 5 thousand million years from now (NASA pages differ between 5 and 6), Kelvin's 1852 paper with Planck's, Buchdahl's and Smolin's objections, the mahayuga figure and the 499 CE date for the Aryabhatiya, and the Autumn Floods chapter of the Zhuangzi. Duet review of 11 Dec 2026: the quiz was rewritten with fresh scenarios, three number tables were written out for the first experiment, the Sun's swelling was changed to about 5 thousand million years, and the videos were replaced. Fable rewrite of the deep parts (12 Dec 2026): the 15 short cards became 25 single-idea cards in learning order. Foundations now come first: what the universe is and how to hold the big numbers, Leavitt's distance rule, stretched light, no centre, bound groups, the expected slowing, what a star and a white dwarf are, the Sun's own change, and the white dwarf supernova as a distance marker. New cards: sigma as its own card, the bounce, the returning ages of many traditions, the observable universe, and a card on questions that may never be answered. Every card now has a definition. The story was rewritten with a grandmother's account of the kalpa added. The routine parts still point at the old card order and wording and must be aligned.",
+  "note": "Written in a Duet session and checked against the unit checker on a copy of the repository. Not yet tried at home. Facts checked: the DESI three year release of 19 March 2025 with its 2.8 to 4.2 sigma range and nearly 15 million galaxies and quasars, the 2003 big rip paper and its worked timeline, the 2011 Nobel Prize with its two teams and more than 50 supernovae, Planck's age of 13.82 thousand million years with ordinary stuff at 4.9 and dark matter at 26.8 parts out of every 100, NASA's account of the Sun's red giant stage about 5 thousand million years from now (NASA pages differ between 5 and 6), Kelvin's 1852 paper with Planck's, Buchdahl's and Smolin's objections, the mahayuga figure and the 499 CE date for the Aryabhatiya, and the Autumn Floods chapter of the Zhuangzi. Duet review of 11 Dec 2026: the quiz was rewritten with fresh scenarios, three number tables were written out for the first experiment, the Sun's swelling was changed to about 5 thousand million years, and the videos were replaced. Review by Sonnet (12 Dec 2026): the three named objections to the heat death were checked and reworded (Planck: the entropy of the universe is badly defined; Buchdahl: the closed-box assumption is unjustified; Smolin: gravity keeps the universe out of equilibrium); Chandrasekhar's 1930 first limit was about 0.9 Suns, with 1.4 coming from better data; Hubble's 1929 paper is no longer credited jointly to Humason; the paper-strip experiment now opens every fold half a centimetre a round (opening two folds could not show the pattern); the game now has an end rule and equal deals; the sorting activity says 12 statements, not 14; DESI hints stay at 'about 3 to 4 sigma, not a discovery' and dark energy stays an open question. The three number tables, the sums and every answer key were recomputed by program. Fable rewrite of the deep parts (12 Dec 2026): the 15 short cards became 25 single-idea cards in learning order. Foundations now come first: what the universe is and how to hold the big numbers, Leavitt's distance rule, stretched light, no centre, bound groups, the expected slowing, what a star and a white dwarf are, the Sun's own change, and the white dwarf supernova as a distance marker. New cards: sigma as its own card, the bounce, the returning ages of many traditions, the observable universe, and a card on questions that may never be answered. Every card now has a definition. The story was rewritten with a grandmother's account of the kalpa added. The routine parts still point at the old card order and wording and must be aligned.",
   "watch": [
    "Whether a child finds the three endings frightening rather than interesting. The Sun's own deadline is the thing to say early.",
    "Whether the three number tables in Three Futures are easy enough to plot in the time given.",
@@ -2915,10 +2918,10 @@
    "FROM MEMORY: Penzias and Wilson found the faint glow in 1965.",
    "FROM MEMORY: Leavitt's yardstick around 1912, Lemaitre in 1927, Hubble in 1929.",
    "CHECKED earlier: Kelvin's paper of April 1852, Edinburgh.",
-   "FROM MEMORY, CHECK WORDING: Planck's doubt, Buchdahl's objection and Smolin's argument about the heat death. The unit paraphrases them without quotation marks.",
+   "CHECKED on 12 Dec 2026 against the Wikipedia article on the heat death of the universe: Planck wrote that 'the entropy of the universe' admits of no accurate definition, Buchdahl called the closed-system assumption unjustifiable, and Smolin argues that gravity keeps the universe out of equilibrium. The unit paraphrases all three without quotation marks and says 'some physicists'.",
    "CHECKED earlier (Caldwell, Kamionkowski, Weinberg 2003): the big rip worked example of 22 thousand million years, groups a thousand million years before, the galaxy about 60 million years before, the solar system about 3 months and the Earth about half an hour before.",
    "FROM MEMORY: the last black holes fade after about 10 to the power 100 years.",
-   "FROM MEMORY: Chandrasekhar was born in Lahore, worked out his limit on the voyage of 1930 aged 19, and shared the 1983 Nobel Prize.",
+   "CHECKED (Physics Today, Britannica): Chandrasekhar worked on the 1930 voyage aged 19; his first limit was about 0.9 Suns and the modern value is about 1.4. Born in Lahore and shared the 1983 Nobel Prize: well known, not re-checked. Bharat Ratra (MS, IIT Delhi) and Abhay Ashtekar (born Shirpur, Maharashtra) were checked on university and encyclopedia pages.",
    "FROM MEMORY: Cecilia Payne showed in 1925 that stars are mostly hydrogen and helium.",
    "FROM MEMORY: Jocelyn Bell found the first pulsar in 1967 as a research student.",
    "FROM MEMORY: Vera Rubin's galaxy spin measurements of the 1970s showed unseen stuff.",
@@ -2932,7 +2935,7 @@
    "New in the rewrite, to confirm: at least 20,000 crore galaxies in the observable universe; one thousand million years as about 1.2 crore lives of 80 years; 5 thousand million years as about 6 crore such lives; people like us for about 3 lakh years.",
    "Leavitt: rule published in 1912, her deafness, her death in 1921, and Hubble's remark that she deserved a Nobel Prize. Slipher's redshifts from 1912; Lemaître 1927 and the 1931 translation that left out the rate; the Hubble-Lemaître name since 2018; Hubble's own caution; Friedmann 1922.",
    "The gap between groups about 33 lakh light-years apart growing by about 70 kilometres each second; light from the farthest galaxies stretched more than ten times; the Local Group as 'some dozens' of galaxies.",
-   "Chandrasekhar: Presidency College, the 1930 voyage, the limit of about 1.4 Suns, Eddington's public mockery in 1935. A white dwarf supernova as bright as about 500 crore Suns.",
+   "Chandrasekhar: Presidency College and Eddington's public mockery in 1935; a white dwarf supernova as bright as about 500 crore Suns.",
    "Vera Rubin and Kent Ford in the 1970s; the Rubin telescope in Chile starting work in 2025; Milgrom 1983. Ratra (IIT Delhi) and Peebles 1988; Thanu Padmanabhan born in Thiruvananthapuram and his view of the cosmological constant.",
    "Sigma: 3 sigma as about once in 700 tries and 5 sigma as about once in 35 lakh (one-sided values); the 2011 faster-than-light report at 6 sigma and the loose cable.",
    "Endings: the last stars forming in roughly a lakh crore years (published estimates run from a lakh crore to a crore crore years); Hawking 1974; Dyson 1979; Krauss and Starkman 2000; the speeding up beginning about 5 thousand million years ago and the Hubble Space Telescope supernovae that showed the earlier slowing; Krauss and Scherrer 2007 (about a hundred thousand million years).",
