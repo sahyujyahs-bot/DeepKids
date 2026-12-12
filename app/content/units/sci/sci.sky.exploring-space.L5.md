@@ -628,9 +628,9 @@ On the far side of the lake, across the water, a rocket stood on its pad at Srih
    **Answer:** Pragyan. *Why:* Cassini, Huygens and Voyager 2 visited planets or moons beyond the Moon. Pragyan is a small rover that drove on the Moon.
 
 ## Videos
-- **A short film on how GPS finds your place** (TED-Ed or NASA, 5 min) id `to find`: To see how satellite signals and exact clocks give a phone its position. *Check:* Find a short video, preview it and check that the title and description fit the lesson.
-- **A short film on Chandrayaan-3 and Mangalyaan** (ISRO, 5 min) id `to find`: To see how India visited the Moon and Mars with a lander, a rover and an orbiter. *Check:* Find the video on the official channel and preview it.
-- **A short film on how quake waves show the inside of the Earth** (TED-Ed or a science channel, 5 min) id `to find`: To see how waves from a quake bend and stop, and what they showed about the core. *Check:* Find a short video, preview it and avoid talks above age 10.
+- **How GPS Works Today** (BRIGHT SIDE, 10 min) id `wCcARVbL_Dk`: To see how satellites send signals that let a phone work out where it is. *Check:* Found by search: "How GPS Works Today" by BRIGHT SIDE, 10 minutes, 2 seconds. Judged by title, channel and length; the description was not read.
+- **Story of Mission Chandrayaan-3 | India Creates History** (Peekaboo Kidz, 6 min) id `29L1WyqjoYg`: To see how India's Chandrayaan-3 landed a robot near the Moon's south pole, told for children. *Check:* Found by search: "Story of Mission Chandrayaan-3 | India Creates History" by Peekaboo Kidz, 6 minutes, 21 seconds. Judged by title, channel and length; the description was not read.
+- **Here's What Earthquakes Look Like From Inside the Earth** (National Geographic, 2 min) id `7LvdFqtoJAM`: To see how earthquake waves travel through the Earth and tell us what is inside it. *Check:* Found by search: "Here's What Earthquakes Look Like From Inside the Earth" by National Geographic, 2 minutes, 21 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A bus-sized rock goes round the Earth for a while because of the Earth's pull. Is it a satellite?  

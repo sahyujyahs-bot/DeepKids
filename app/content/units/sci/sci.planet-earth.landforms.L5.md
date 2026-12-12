@@ -598,8 +598,8 @@ In Delhi, her cousin's family met them on the platform. Meenakshi hugged them, a
    **Answer:** True. *Why:* True. Air cools by about 6 degrees for each 1,000 metres, so a town 2,200 metres up is much cooler.
 
 ## Videos
-- **Physical features of India: the Himalaya, the plains, the plateau and the desert** (An Indian education channel or a school-board lesson, 8 min) id `to find`: To see the main landforms of India on a map with their rivers and soils. *Check:* Open the video and check its title and description before using it. Choose one with clear maps.
-- **How rivers build plains and deltas** (A science channel for children, 5 min) id `to find`: To see how a river drops its soil on flat land and builds up a plain and a delta. *Check:* Open the video and check its title and description before using it.
+- **Understanding India's Stunning Physical Features** (Terra & Time, 7 min) id `iB-lPCrD45c`: To see India's mountains, plains, plateau and desert in one clear picture. *Check:* Found by search: "Understanding India's Stunning Physical Features" by Terra & Time, 7 minutes, 17 seconds. Judged by title, channel and length; the description was not read.
+- **Why Do Rivers Have Deltas?** (MinuteEarth, 3 min) id `A47ythEcz74`: To see how a river drops mud where it meets the sea and builds new land. *Check:* Found by search: "Why Do Rivers Have Deltas?" by MinuteEarth, 2 minutes, 35 seconds. Judged by title, channel and length; the description was not read.
 - **The Thar Desert and the Luni river: why a river can vanish in sand** (A documentary or Indian science channel, 6 min) id `to find`: To see the Thar's dunes, thorny plants and a seasonal river. *Check:* Open the video and check its title and description before using it. Choose one made for general viewers.
 
 ## Quiz

@@ -2658,31 +2658,28 @@
  ],
  "videos": [
   {
-   "title": "Why a ruler's pitch rises faster than a string's",
-   "channel": "Search a science museum or physics teaching channel",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a ruler flicked at different free lengths and the pitch compared.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "title": "How sound is produced? Experiment: swinging ruler - explained simply and clearly",
+   "channel": "Digital Physics",
+   "youtube": "PYEsHvezfRY",
+   "mins": 2,
+   "why": "To see that a ruler vibrating faster gives a higher note, in a swinging-ruler test.",
+   "check": "Found by search: \"How sound is produced? Experiment: swinging ruler - explained simply and clearly\" by Digital Physics, 2 minutes, 26 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "Konnakol and counting a tala",
-   "channel": "Search a Carnatic music teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear drum syllables spoken and a cycle counted with claps and waves.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "title": "How to Count Teentaal (16 Beat Indian Rhythm Cycle)",
+   "channel": "Rhythm Made Easy (Sandeep Das)",
+   "youtube": "8_BVZdJN78E",
+   "mins": 3,
+   "why": "To hear how a 16-beat Indian rhythm cycle is counted, the pattern that tabla and many songs are built on.",
+   "check": "Found by search: \"How to Count Teentaal (16 Beat Indian Rhythm Cycle)\" by Rhythm Made Easy (Sandeep Das), 3 minutes, 6 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "Why do we like some sounds more than others?",
-   "channel": "Search TED-Ed or SciShow",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear why sounds feel pleasant or unpleasant and why the answer is partly in the listener.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "title": "Science of Sound: Consonance & Dissonance",
+   "channel": "Minnesota Orchestra",
+   "youtube": "7Kk9g3xbMCY",
+   "mins": 3,
+   "why": "To hear why some pairs of notes sound smooth together and others rub against each other.",
+   "check": "Found by search: \"Science of Sound: Consonance & Dissonance\" by Minnesota Orchestra, 2 minutes, 32 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

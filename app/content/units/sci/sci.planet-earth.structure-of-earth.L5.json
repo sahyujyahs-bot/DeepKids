@@ -2366,31 +2366,28 @@
  "links": [],
  "videos": [
   {
-   "title": "How the continents moved: plate tectonics for children",
-   "channel": "TED-Ed, NASA or a science channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see plates pulling apart, pushing together and sliding past, in moving pictures.",
-   "check": "Open the video and check its title and description before using it. Choose a short one made for general viewers."
+   "title": "Plate Tectonics Explained",
+   "channel": "MinuteEarth",
+   "youtube": "kwfNGatxUJI",
+   "mins": 3,
+   "why": "To see how the Earth's outer shell is broken into plates that slowly move.",
+   "check": "Found by search: \"Plate Tectonics Explained\" by MinuteEarth, 2 minutes, 37 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "How India crashed into Asia and made the Himalaya",
-   "channel": "A science channel or a documentary clip",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how India travelled north and squeezed the sea floor into mountains.",
-   "check": "Open the video and check its title and description before using it. Avoid fan-made animations that show wrong speeds."
+   "title": "When India crashed into Asia and created the Himalayas",
+   "channel": "Moth Light Media",
+   "youtube": "1LDzN1sGA30",
+   "mins": 12,
+   "why": "To see how India's crash into Asia pushed up the Himalayas.",
+   "check": "Found by search: \"When India crashed into Asia and created the Himalayas\" by Moth Light Media, 11 minutes, 38 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "How magnetic stripes proved sea-floor spreading",
-   "channel": "A university or science channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the stripes and how they were explained as a tape recording of spreading.",
-   "check": "Open the video and check its title and description before using it. Choose one for general viewers."
+   "title": "Magnetic Striping and Seafloor Spreading",
+   "channel": "Science and Nature with Thomas Stevenson",
+   "youtube": "JJEZ3Vizdww",
+   "mins": 6,
+   "why": "To see how stripes on the sea floor show that the crust moves apart.",
+   "check": "Found by search: \"Magnetic Striping and Seafloor Spreading\" by Science and Nature with Thomas Stevenson, 6 minutes, 26 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

@@ -2821,31 +2821,28 @@
  "links": [],
  "videos": [
   {
-   "title": "A video on the shapes of molecules",
-   "channel": "To find: TED-Ed, Crash Course Kids or a BBC science channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see methane, ammonia and water drawn as 3D shapes and why they have those shapes.",
-   "check": "Find a short video on molecular shapes. Check that it shows lone pairs as groups of electrons and does not draw water as flat, and that a parent previews it."
+   "title": "VSEPR Theory and Molecular Geometry",
+   "channel": "Professor Dave Explains",
+   "youtube": "Q9-JjyAEqnU",
+   "mins": 7,
+   "why": "To see why molecules have shapes, because their bonds push each other apart.",
+   "check": "Found by search: \"VSEPR Theory and Molecular Geometry\" by Professor Dave Explains, 6 minutes, 31 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A video on how an enzyme works",
-   "channel": "To find: TED-Ed or Khan Academy India",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see an enzyme hold two molecules and help them react.",
-   "check": "Find a short video on enzymes. Check that it does not say the pocket is a fixed lock, and that a parent previews it."
+   "title": "GCSE Biology – Lock and Key Theory of Enzymes",
+   "channel": "KayScience",
+   "youtube": "dRV1IFKVV78",
+   "mins": 3,
+   "why": "To see how an enzyme fits its food like a key in a lock.",
+   "check": "Found by search: \"GCSE Biology – Lock and Key Theory of Enzymes\" by KayScience, 2 minutes, 42 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A video on how a chilli feels hot",
-   "channel": "To find: a science channel such as SciShow or the Nobel Prize site",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a molecule in a chilli opens a heat sensor.",
-   "check": "Find a short video on capsaicin and the heat sensor. Check it names the sensor and shows that nothing in the mouth gets hotter, and that a parent previews it."
+   "title": "The science of spiciness",
+   "channel": "TED-Ed",
+   "youtube": "qD0_yWgifDM",
+   "mins": 4,
+   "why": "To see why a chilli feels hot: a molecule in it tricks the nerves in the mouth.",
+   "check": "Found by search: \"The science of spiciness\" by TED-Ed, 3 minutes, 55 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

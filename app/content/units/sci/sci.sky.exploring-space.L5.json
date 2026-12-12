@@ -2846,31 +2846,28 @@
  "links": [],
  "videos": [
   {
-   "title": "A short film on how GPS finds your place",
-   "channel": "TED-Ed or NASA",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how satellite signals and exact clocks give a phone its position.",
-   "check": "Find a short video, preview it and check that the title and description fit the lesson."
+   "title": "How GPS Works Today",
+   "channel": "BRIGHT SIDE",
+   "youtube": "wCcARVbL_Dk",
+   "mins": 10,
+   "why": "To see how satellites send signals that let a phone work out where it is.",
+   "check": "Found by search: \"How GPS Works Today\" by BRIGHT SIDE, 10 minutes, 2 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A short film on Chandrayaan-3 and Mangalyaan",
-   "channel": "ISRO",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how India visited the Moon and Mars with a lander, a rover and an orbiter.",
-   "check": "Find the video on the official channel and preview it."
+   "title": "Story of Mission Chandrayaan-3 | India Creates History",
+   "channel": "Peekaboo Kidz",
+   "youtube": "29L1WyqjoYg",
+   "mins": 6,
+   "why": "To see how India's Chandrayaan-3 landed a robot near the Moon's south pole, told for children.",
+   "check": "Found by search: \"Story of Mission Chandrayaan-3 | India Creates History\" by Peekaboo Kidz, 6 minutes, 21 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A short film on how quake waves show the inside of the Earth",
-   "channel": "TED-Ed or a science channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how waves from a quake bend and stop, and what they showed about the core.",
-   "check": "Find a short video, preview it and avoid talks above age 10."
+   "title": "Here's What Earthquakes Look Like From Inside the Earth",
+   "channel": "National Geographic",
+   "youtube": "7LvdFqtoJAM",
+   "mins": 2,
+   "why": "To see how earthquake waves travel through the Earth and tell us what is inside it.",
+   "check": "Found by search: \"Here's What Earthquakes Look Like From Inside the Earth\" by National Geographic, 2 minutes, 21 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "warmup": [

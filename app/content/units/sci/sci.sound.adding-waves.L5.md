@@ -636,9 +636,9 @@ Outside, the dark fields slid by. Over the wheels the two fans went on, wah, wah
    **Answer:** Answers vary. A good answer asks about something truly open, such as where the missing note is made, in the ear or the brain. It names a test that could begin to answer it.. *Why:* Open questions have no single answer yet. A strong question names a test.
 
 ## Videos
-- **How noise-cancelling headphones work** (Search TED-Ed or a science channel, 4 min) id `to find`: To see an upside-down copy of a wave cancel a hum. *Check:* No id found yet. Verify the id before use. A parent should preview it.
+- **How Noise-Canceling Headphones Work** (Insider Tech, 4 min) id `zj33WAODsJg`: To see how headphones make a sound wave that cancels an outside sound. *Check:* Found by search: "How Noise-Canceling Headphones Work" by Insider Tech, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read.
 - **Beats: two close notes make a swelling note** (Search a physics teaching channel, 4 min) id `to find`: To hear and see two close notes make a swelling sound. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **Fourier: every sound is a sum of pure tones** (Search 3Blue1Brown or a science channel, 8 min) id `to find`: To see a wave built from pure tones, and the idea of a spectrum. *Check:* No id found yet. Verify the id before use. A parent should preview it.
+- **Fourier Series Audio Demo** (Peter Selinger, 4 min) id `3IAMpH4xF9Q`: To hear simple tones added together into one richer sound, which is the idea that every sound is a sum of pure tones. *Check:* Found by search: "Fourier Series Audio Demo" by Peter Selinger, 3 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A crest 3 centimetres high meets a trough 3 centimetres deep. How high is the water at that point?  

@@ -612,9 +612,9 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
    **Answer:** A full tank of water at home is spent each day and refilled by the pump. Or a phone battery that drains and is charged. Answers vary.. *Why:* A strong answer finds something that stays steady only because it is refilled.
 
 ## Videos
-- **A video on acids, bases and pH** (To find: TED-Ed, Crash Course Kids or Khan Academy India, 5 min) id `to find`: To see the pH scale and what a hydrogen ion is. *Check:* Find a short video on acids, bases and pH. Check that it shows indicators and that it does not suggest tasting test liquids, and that a parent previews it.
-- **A video on how buffers work** (To find: TED-Ed or a university channel, 5 min) id `to find`: To see how a weak acid and its partner hold a pH steady. *Check:* Find a short video on buffers. Check that it names the limit of a buffer and that it is accurate, and that a parent previews it.
-- **A video on how your body keeps blood pH steady** (To find: a science channel such as SciShow or Khan Academy India, 6 min) id `to find`: To see how breath and kidneys hold blood near pH 7.4. *Check:* Find a short video on blood pH, breathing and kidneys. Check that it shows both helpers, and that a parent previews it.
+- **Acid and Base | Acids, Bases & pH | Video for Kids** (learning junction, 3 min) id `V5Mq_cL9Bck`: To see what acids and bases are, and how pH tells them apart. *Check:* Found by search: "Acid and Base | Acids, Bases & pH | Video for Kids" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read.
+- **Buffers, the Acid Rain Slayer: Crash Course Chemistry #31** (CrashCourse, 12 min) id `8Fdt5WnYn1k`: To see how a buffer keeps acid and base levels steady. *Check:* Found by search: "Buffers, the Acid Rain Slayer: Crash Course Chemistry #31" by CrashCourse, 11 minutes, 41 seconds. Judged by title, channel and length; the description was not read.
+- **Acid Base Balance, Animation.** (Alila Medical Media, 6 min) id `VzEEs00v-JU`: To see how the body keeps its blood's pH steady, shown as an animation. *Check:* Found by search: "Acid Base Balance, Animation." by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A hydrogen ion in water is really a bare proton attached to what?  

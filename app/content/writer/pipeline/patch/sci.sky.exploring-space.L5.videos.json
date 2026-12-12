@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sky.exploring-space.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How GPS Works Today",
+    "channel": "BRIGHT SIDE",
+    "youtube": "wCcARVbL_Dk",
+    "mins": 10,
+    "why": "To see how satellites send signals that let a phone work out where it is.",
+    "check": "Found by search: \"How GPS Works Today\" by BRIGHT SIDE, 10 minutes, 2 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Story of Mission Chandrayaan-3 | India Creates History",
+    "channel": "Peekaboo Kidz",
+    "youtube": "29L1WyqjoYg",
+    "mins": 6,
+    "why": "To see how India's Chandrayaan-3 landed a robot near the Moon's south pole, told for children.",
+    "check": "Found by search: \"Story of Mission Chandrayaan-3 | India Creates History\" by Peekaboo Kidz, 6 minutes, 21 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Here's What Earthquakes Look Like From Inside the Earth",
+    "channel": "National Geographic",
+    "youtube": "7LvdFqtoJAM",
+    "mins": 2,
+    "why": "To see how earthquake waves travel through the Earth and tell us what is inside it.",
+    "check": "Found by search: \"Here's What Earthquakes Look Like From Inside the Earth\" by National Geographic, 2 minutes, 21 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

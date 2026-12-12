@@ -591,9 +591,9 @@ Nandana looked again at the shining water. It no longer looked flat. Under its b
    **Answer:** Answers vary. A good answer asks about something truly open, such as what a wave of an electron is. It names a test or a measurement that could begin to answer it.. *Why:* Open questions have no single answer yet. A strong question names a test.
 
 ## Videos
-- **Waves: speed, frequency and wavelength explained** (Search Khan Academy India or Crash Course Kids, 5 min) id `to find`: To see crests, wavelength and frequency drawn, and the rule that joins them. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **Why a microwave oven door has holes** (Search TED-Ed or a science museum channel, 4 min) id `to find`: To see why a hole much smaller than a wave stops the wave and lets light through. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **Double slit: is light a wave or a particle?** (Search Veritasium or TED-Ed, 6 min) id `to find`: To see the double-slit test and why physicists still argue about what light is between tests. *Check:* No id found yet. Verify the id before use. A parent should preview it.
+- **Waves - Frequency, Speed, and Wavelength** (Jon White, 9 min) id `4yfXp1jNBn8`: To see how wavelength, frequency and speed fit together for any wave. *Check:* Found by search: "Waves - Frequency, Speed, and Wavelength" by Jon White, 9 minutes, 8 seconds. Judged by title, channel and length; the description was not read.
+- **Why Microwave Doors Have Holes (and Still Keep the Waves In)** (Wait, How Does That Work?, 2 min) id `f5QULI9UzNU`: To see why small holes in a microwave door keep the waves in while light passes through. *Check:* Found by search: "Why Microwave Doors Have Holes (and Still Keep the Waves In)" by Wait, How Does That Work?, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read.
+- **Double-Slit Experiment & Wave-Particle Duality Explained in Simple Words** (Science ABC, 5 min) id `Cc6FJXMfhew`: To see how light spreads out like a wave and makes a pattern on a screen. *Check:* Found by search: "Double-Slit Experiment & Wave-Particle Duality Explained in Simple Words" by Science ABC, 5 minutes, 5 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A rope wave has crests 1.5 metres apart, and 4 crests pass each second. How fast does it travel?  

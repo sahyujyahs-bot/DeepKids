@@ -2549,31 +2549,28 @@
  ],
  "videos": [
   {
-   "title": "Waves: speed, frequency and wavelength explained",
-   "channel": "Search Khan Academy India or Crash Course Kids",
+   "title": "Waves - Frequency, Speed, and Wavelength",
+   "channel": "Jon White",
+   "youtube": "4yfXp1jNBn8",
+   "mins": 9,
+   "why": "To see how wavelength, frequency and speed fit together for any wave.",
+   "check": "Found by search: \"Waves - Frequency, Speed, and Wavelength\" by Jon White, 9 minutes, 8 seconds. Judged by title, channel and length; the description was not read."
+  },
+  {
+   "title": "Why Microwave Doors Have Holes (and Still Keep the Waves In)",
+   "channel": "Wait, How Does That Work?",
+   "youtube": "f5QULI9UzNU",
+   "mins": 2,
+   "why": "To see why small holes in a microwave door keep the waves in while light passes through.",
+   "check": "Found by search: \"Why Microwave Doors Have Holes (and Still Keep the Waves In)\" by Wait, How Does That Work?, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read."
+  },
+  {
+   "title": "Double-Slit Experiment & Wave-Particle Duality Explained in Simple Words",
+   "channel": "Science ABC",
+   "youtube": "Cc6FJXMfhew",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see crests, wavelength and frequency drawn, and the rule that joins them.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
-  },
-  {
-   "title": "Why a microwave oven door has holes",
-   "channel": "Search TED-Ed or a science museum channel",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why a hole much smaller than a wave stops the wave and lets light through.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
-  },
-  {
-   "title": "Double slit: is light a wave or a particle?",
-   "channel": "Search Veritasium or TED-Ed",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the double-slit test and why physicists still argue about what light is between tests.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "why": "To see how light spreads out like a wave and makes a pattern on a screen.",
+   "check": "Found by search: \"Double-Slit Experiment & Wave-Particle Duality Explained in Simple Words\" by Science ABC, 5 minutes, 5 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

@@ -617,9 +617,9 @@ At the door Ilakkiya looked back once more at the ridge. Somewhere out there her
    **Answer:** Answers vary. A good answer asks about something truly open. One example is how thin a gas must be before sound stops. It names a measurement or experiment that could begin to answer it.. *Why:* Open questions have no single answer yet. A strong question says what would be measured.
 
 ## Videos
-- **Why there is no sound in space** (Search NASA, TED-Ed or SciShow, 4 min) id `to find`: To hear the reason sound cannot cross the gaps between stars, and see where sound does exist in space. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **The speed of sound measured with an echo** (Search a school or museum channel, 5 min) id `to find`: To watch a clap-echo timing done by others and compare it with your own. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **Sounds of the Sun and sonification** (Search NASA or an Indian space agency, 4 min) id `to find`: To see how data from the Sun are turned into sound by people. *Check:* No id found yet. Verify the id before use. A parent should preview it.
+- **Is There Sound in Space?** (SciShow Space, 4 min) id `BpgPXZh1WEQ`: To hear why sound cannot cross empty space, because there are no particles there to bump into each other. *Check:* Found by search: "Is There Sound in Space?" by SciShow Space, 3 minutes, 40 seconds. Judged by title, channel and length; the description was not read.
+- **Speed of sound activity - Measure the echo** (Homemade Science with Bruce Yeany, 5 min) id `J97YSCnU4KM`: To see a simple clap-and-echo test of the speed of sound that a child can copy at home. *Check:* Found by search: "Speed of sound activity - Measure the echo" by Homemade Science with Bruce Yeany, 4 minutes, 56 seconds. Judged by title, channel and length; the description was not read.
+- **NASA | Sounds of the Sun (Low Frequency)** (NASA, 3 min) id `CRu_hG3X3bI`: To hear NASA's recording of data from the Sun turned into sound, and see that these are measured numbers, not the Sun's voice. *Check:* Found by search: "NASA | Sounds of the Sun (Low Frequency)" by NASA, 3 minutes, 3 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) You see lightning, and the thunder comes 12 seconds later. About how far away is the storm?  

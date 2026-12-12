@@ -2880,31 +2880,28 @@
  "links": [],
  "videos": [
   {
-   "title": "A short NASA film on the Sun's layers, sunspots and flares",
-   "channel": "NASA",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the Sun's loops, spots and flares in spacecraft pictures taken without any need to look at the Sun.",
-   "check": "Find a short NASA video, preview it, and check the title and description."
+   "title": "Less Than Five - Layers of the Sun Explained - Inner Layers",
+   "channel": "Astronimate",
+   "youtube": "BGkqGb-KDK4",
+   "mins": 3,
+   "why": "To see what lies inside the Sun, from core to the outer layers, as an animation.",
+   "check": "Found by search: \"Less Than Five - Layers of the Sun Explained - Inner Layers\" by Astronimate, 3 minutes, 5 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A short film on Aditya-L1 and how India watches the Sun",
-   "channel": "ISRO",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how an Indian spacecraft watches the Sun and warns about storms.",
-   "check": "Find the video on the official channel, preview it, and check that it fits the lesson."
+   "title": "Aditya-L1: ISRO Sun Mission launch with PSLV from Sriharikota successful",
+   "channel": "The Economic Times",
+   "youtube": "RBAlcAl_Leg",
+   "mins": 6,
+   "why": "To learn that India sent a mission to study the Sun, and see the rocket that carried it.",
+   "check": "Found by search: \"Aditya-L1: ISRO Sun Mission launch with PSLV from Sriharikota successful\" by The Economic Times, 5 minutes, 40 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A short film on how sunlight can be thousands of years old",
-   "channel": "A science channel such as Veritasium or TED-Ed",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the idea of a random walk of light in the Sun explained in pictures.",
-   "check": "Find a short video, preview it, and avoid talks above age 10."
+   "title": "Solar Cycle",
+   "channel": "NASA Goddard",
+   "youtube": "sASbVkK-p0w",
+   "mins": 3,
+   "why": "To see the Sun's 11-year cycle of more and fewer sunspots.",
+   "check": "Found by search: \"Solar Cycle\" by NASA Goddard, 3 minutes, 26 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "warmup": [

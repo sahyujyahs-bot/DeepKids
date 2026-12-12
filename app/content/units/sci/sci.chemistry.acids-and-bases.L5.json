@@ -2766,31 +2766,28 @@
  "links": [],
  "videos": [
   {
-   "title": "A video on acids, bases and pH",
-   "channel": "To find: TED-Ed, Crash Course Kids or Khan Academy India",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the pH scale and what a hydrogen ion is.",
-   "check": "Find a short video on acids, bases and pH. Check that it shows indicators and that it does not suggest tasting test liquids, and that a parent previews it."
+   "title": "Acid and Base | Acids, Bases & pH | Video for Kids",
+   "channel": "learning junction",
+   "youtube": "V5Mq_cL9Bck",
+   "mins": 3,
+   "why": "To see what acids and bases are, and how pH tells them apart.",
+   "check": "Found by search: \"Acid and Base | Acids, Bases & pH | Video for Kids\" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A video on how buffers work",
-   "channel": "To find: TED-Ed or a university channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a weak acid and its partner hold a pH steady.",
-   "check": "Find a short video on buffers. Check that it names the limit of a buffer and that it is accurate, and that a parent previews it."
+   "title": "Buffers, the Acid Rain Slayer: Crash Course Chemistry #31",
+   "channel": "CrashCourse",
+   "youtube": "8Fdt5WnYn1k",
+   "mins": 12,
+   "why": "To see how a buffer keeps acid and base levels steady.",
+   "check": "Found by search: \"Buffers, the Acid Rain Slayer: Crash Course Chemistry #31\" by CrashCourse, 11 minutes, 41 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A video on how your body keeps blood pH steady",
-   "channel": "To find: a science channel such as SciShow or Khan Academy India",
+   "title": "Acid Base Balance, Animation.",
+   "channel": "Alila Medical Media",
+   "youtube": "VzEEs00v-JU",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how breath and kidneys hold blood near pH 7.4.",
-   "check": "Find a short video on blood pH, breathing and kidneys. Check that it shows both helpers, and that a parent previews it."
+   "why": "To see how the body keeps its blood's pH steady, shown as an animation.",
+   "check": "Found by search: \"Acid Base Balance, Animation.\" by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

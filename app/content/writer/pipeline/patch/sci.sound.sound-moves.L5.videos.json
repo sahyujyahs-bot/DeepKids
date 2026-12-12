@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sound.sound-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Is There Sound in Space?",
+    "channel": "SciShow Space",
+    "youtube": "BpgPXZh1WEQ",
+    "mins": 4,
+    "why": "To hear why sound cannot cross empty space, because there are no particles there to bump into each other.",
+    "check": "Found by search: \"Is There Sound in Space?\" by SciShow Space, 3 minutes, 40 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Speed of sound activity - Measure the echo",
+    "channel": "Homemade Science with Bruce Yeany",
+    "youtube": "J97YSCnU4KM",
+    "mins": 5,
+    "why": "To see a simple clap-and-echo test of the speed of sound that a child can copy at home.",
+    "check": "Found by search: \"Speed of sound activity - Measure the echo\" by Homemade Science with Bruce Yeany, 4 minutes, 56 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "NASA | Sounds of the Sun (Low Frequency)",
+    "channel": "NASA",
+    "youtube": "CRu_hG3X3bI",
+    "mins": 3,
+    "why": "To hear NASA's recording of data from the Sun turned into sound, and see that these are measured numbers, not the Sun's voice.",
+    "check": "Found by search: \"NASA | Sounds of the Sun (Low Frequency)\" by NASA, 3 minutes, 3 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

@@ -2315,22 +2315,20 @@
  "links": [],
  "videos": [
   {
-   "title": "What is El Niño? How the Pacific changes the world's weather",
-   "channel": "NOAA, NASA or TED-Ed",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the trade winds, the warm pool and El Niño in moving pictures.",
-   "check": "Open the video and check its title and description before using it. Choose a short one made for general viewers."
+   "title": "El Niño and La Niña Explained: How the Pacific Shapes Weather",
+   "channel": "Woods Hole Oceanographic Institution",
+   "youtube": "OHJyJ5OaHio",
+   "mins": 4,
+   "why": "To see how the warm and cool phases of the Pacific Ocean change rain around the world.",
+   "check": "Found by search: \"El Niño and La Niña Explained: How the Pacific Shapes Weather\" by Woods Hole Oceanographic Institution, 3 minutes, 53 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "How the Indian monsoon works and why it sometimes fails",
-   "channel": "An Indian science channel or the Indian Meteorological Department",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the monsoon's winds and the reasons for a weak season, and how El Niño fits in.",
-   "check": "Open the video and check its title and description before using it. Avoid long lectures."
+   "title": "Indian Monsoon Explained - Through Animation",
+   "channel": "PW OnlyIAS",
+   "youtube": "DuX133AeeyY",
+   "mins": 7,
+   "why": "To see how the monsoon winds form and bring rain to India, shown as an animation.",
+   "check": "Found by search: \"Indian Monsoon Explained - Through Animation\" by PW OnlyIAS, 7 minutes, 12 seconds. Judged by title, channel and length; the description was not read."
   },
   {
    "title": "Ocean buoys and satellites: how El Niño is watched",

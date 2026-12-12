@@ -541,8 +541,8 @@ Janani put the letter into the notebook, between the page of dry June and the pa
    **Answer:** The warm water would slide back east, as in the tray. *Why:* Without the steady push, the heap is no longer held. The warm water and the rain move east.
 
 ## Videos
-- **What is El Niño? How the Pacific changes the world's weather** (NOAA, NASA or TED-Ed, 5 min) id `to find`: To see the trade winds, the warm pool and El Niño in moving pictures. *Check:* Open the video and check its title and description before using it. Choose a short one made for general viewers.
-- **How the Indian monsoon works and why it sometimes fails** (An Indian science channel or the Indian Meteorological Department, 8 min) id `to find`: To see the monsoon's winds and the reasons for a weak season, and how El Niño fits in. *Check:* Open the video and check its title and description before using it. Avoid long lectures.
+- **El Niño and La Niña Explained: How the Pacific Shapes Weather** (Woods Hole Oceanographic Institution, 4 min) id `OHJyJ5OaHio`: To see how the warm and cool phases of the Pacific Ocean change rain around the world. *Check:* Found by search: "El Niño and La Niña Explained: How the Pacific Shapes Weather" by Woods Hole Oceanographic Institution, 3 minutes, 53 seconds. Judged by title, channel and length; the description was not read.
+- **Indian Monsoon Explained - Through Animation** (PW OnlyIAS, 7 min) id `DuX133AeeyY`: To see how the monsoon winds form and bring rain to India, shown as an animation. *Check:* Found by search: "Indian Monsoon Explained - Through Animation" by PW OnlyIAS, 7 minutes, 12 seconds. Judged by title, channel and length; the description was not read.
 - **Ocean buoys and satellites: how El Niño is watched** (NOAA or a science channel, 4 min) id `to find`: To see the line of buoys along the Pacific Equator and how their readings are used. *Check:* Open the video and check its title and description before using it.
 
 ## Quiz

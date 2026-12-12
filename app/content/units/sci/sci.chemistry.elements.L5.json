@@ -2824,13 +2824,12 @@
  "links": [],
  "videos": [
   {
-   "title": "A video on the periodic table and how it was made",
-   "channel": "To find: TED-Ed or Crash Course Kids",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how Mendeleev laid out the elements and left gaps.",
-   "check": "Find a short video on Mendeleev and his table. Check that it names the gaps and the later elements found, and that a parent previews it."
+   "title": "The Periodic Table Explained: Groups, Periods and Element Families",
+   "channel": "Next Generation Science",
+   "youtube": "2fHwiEhra3M",
+   "mins": 3,
+   "why": "To see how the periodic table is a map, with rows, columns and families.",
+   "check": "Found by search: \"The Periodic Table Explained: Groups, Periods and Element Families\" by Next Generation Science, 3 minutes, 16 seconds. Judged by title, channel and length; the description was not read."
   },
   {
    "title": "A video on iodised salt in India",
@@ -2842,13 +2841,12 @@
    "check": "Find a short video on iodised salt. Check it is accurate on goitre and iodine, and that a parent previews it."
   },
   {
-   "title": "A video on how francium was found",
-   "channel": "To find: a science channel such as SciShow",
+   "title": "Marguerite Perey and the Element That Vanished in 22 Minutes",
+   "channel": "Stories of Time",
+   "youtube": "doaFHp12lDI",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet Marguerite Perey and the element she found.",
-   "check": "Find a short video on Marguerite Perey and francium. Check that it credits her work, and that a parent previews it."
+   "why": "To hear how a woman scientist found francium, one of the last elements to be discovered.",
+   "check": "Found by search: \"Marguerite Perey and the Element That Vanished in 22 Minutes\" by Stories of Time, 6 minutes, 2 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

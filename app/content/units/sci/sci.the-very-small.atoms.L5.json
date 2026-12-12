@@ -2845,22 +2845,20 @@
  "links": [],
  "videos": [
   {
-   "title": "A video on what an atom is made of",
-   "channel": "To find: TED-Ed or Crash Course Kids",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see protons, neutrons and electrons drawn, with the nucleus and the cloud.",
-   "check": "Find a short video on the parts of an atom. Check that it shows the nucleus as very small, that it does not draw electrons as tiny planets as if that were the whole truth, and that a parent previews it."
+   "title": "Atoms | Learn about protons, neutrons, and electrons",
+   "channel": "Learn Bright",
+   "youtube": "oPXXiH4M2_4",
+   "mins": 4,
+   "why": "To see what an atom is made of: protons, neutrons and electrons.",
+   "check": "Found by search: \"Atoms | Learn about protons, neutrons, and electrons\" by Learn Bright, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "A video on how astronomers read starlight",
-   "channel": "To find: SciShow Kids, NASA or BBC",
+   "title": "Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)",
+   "channel": "Anna Frebel",
+   "youtube": "f4db4R9Lvnk",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the colours of starlight tell which atoms are in a star.",
-   "check": "Find a short video on spectra and star composition. Check that it shows coloured lines and names hydrogen, and that a parent previews it."
+   "why": "To see how starlight shows which atoms a distant star is made of.",
+   "check": "Found by search: \"Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)\" by Anna Frebel, 6 minutes, 14 seconds. Judged by title, channel and length; the description was not read."
   },
   {
    "title": "A video on the Giant Metrewave Radio Telescope",

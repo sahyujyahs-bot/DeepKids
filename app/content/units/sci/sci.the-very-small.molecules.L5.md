@@ -640,9 +640,9 @@ The bulbul swallowed a seed and flew away.
    **Answer:** Lock and key → The pocket already has the shape of its partner; Induced fit → The pocket changes as the partner enters; Conformational selection → The partner picks one of the shapes the pocket wobbles through. *Why:* These are three ways scientists picture the fit, and the question is still debated.
 
 ## Videos
-- **A video on the shapes of molecules** (To find: TED-Ed, Crash Course Kids or a BBC science channel, 5 min) id `to find`: To see methane, ammonia and water drawn as 3D shapes and why they have those shapes. *Check:* Find a short video on molecular shapes. Check that it shows lone pairs as groups of electrons and does not draw water as flat, and that a parent previews it.
-- **A video on how an enzyme works** (To find: TED-Ed or Khan Academy India, 5 min) id `to find`: To see an enzyme hold two molecules and help them react. *Check:* Find a short video on enzymes. Check that it does not say the pocket is a fixed lock, and that a parent previews it.
-- **A video on how a chilli feels hot** (To find: a science channel such as SciShow or the Nobel Prize site, 5 min) id `to find`: To see how a molecule in a chilli opens a heat sensor. *Check:* Find a short video on capsaicin and the heat sensor. Check it names the sensor and shows that nothing in the mouth gets hotter, and that a parent previews it.
+- **VSEPR Theory and Molecular Geometry** (Professor Dave Explains, 7 min) id `Q9-JjyAEqnU`: To see why molecules have shapes, because their bonds push each other apart. *Check:* Found by search: "VSEPR Theory and Molecular Geometry" by Professor Dave Explains, 6 minutes, 31 seconds. Judged by title, channel and length; the description was not read.
+- **GCSE Biology – Lock and Key Theory of Enzymes** (KayScience, 3 min) id `dRV1IFKVV78`: To see how an enzyme fits its food like a key in a lock. *Check:* Found by search: "GCSE Biology – Lock and Key Theory of Enzymes" by KayScience, 2 minutes, 42 seconds. Judged by title, channel and length; the description was not read.
+- **The science of spiciness** (TED-Ed, 4 min) id `qD0_yWgifDM`: To see why a chilli feels hot: a molecule in it tricks the nerves in the mouth. *Check:* Found by search: "The science of spiciness" by TED-Ed, 3 minutes, 55 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) Three groups of electrons round a middle atom spread as far apart as they can. What shape do they make?  

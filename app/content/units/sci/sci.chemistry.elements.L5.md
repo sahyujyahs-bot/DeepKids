@@ -621,9 +621,9 @@ Nithya looked at the empty box she had drawn in her notebook. 'Miss, how do you 
    **Answer:** Halving gives 1, 4, 4, 9, 9, 16 and 16. These are 1 × 1, 2 × 2, 2 × 2, 3 × 3, 3 × 3, 4 × 4 and 4 × 4.. *Why:* A strong answer shows each halved number as a number times itself.
 
 ## Videos
-- **A video on the periodic table and how it was made** (To find: TED-Ed or Crash Course Kids, 5 min) id `to find`: To see how Mendeleev laid out the elements and left gaps. *Check:* Find a short video on Mendeleev and his table. Check that it names the gaps and the later elements found, and that a parent previews it.
+- **The Periodic Table Explained: Groups, Periods and Element Families** (Next Generation Science, 3 min) id `2fHwiEhra3M`: To see how the periodic table is a map, with rows, columns and families. *Check:* Found by search: "The Periodic Table Explained: Groups, Periods and Element Families" by Next Generation Science, 3 minutes, 16 seconds. Judged by title, channel and length; the description was not read.
 - **A video on iodised salt in India** (To find: an Indian health or science channel, 5 min) id `to find`: To see why iodine is added to salt in India and what goitre is. *Check:* Find a short video on iodised salt. Check it is accurate on goitre and iodine, and that a parent previews it.
-- **A video on how francium was found** (To find: a science channel such as SciShow, 6 min) id `to find`: To meet Marguerite Perey and the element she found. *Check:* Find a short video on Marguerite Perey and francium. Check that it credits her work, and that a parent previews it.
+- **Marguerite Perey and the Element That Vanished in 22 Minutes** (Stories of Time, 6 min) id `doaFHp12lDI`: To hear how a woman scientist found francium, one of the last elements to be discovered. *Check:* Found by search: "Marguerite Perey and the Element That Vanished in 22 Minutes" by Stories of Time, 6 minutes, 2 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) Sodium is in period 3 and group 1. Which statement is true?  

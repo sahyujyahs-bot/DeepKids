@@ -602,8 +602,8 @@ Later, Pavithra drew a picture in her notebook. On one side was a bee leaving a 
    **Answer:** Bees learn short routes by trying and remembering which trip was shorter. They do not do sums.. *Why:* A good route can come from learning and memory, with no counting.
 
 ## Videos
-- **How bees choose where to feed** (to be chosen: BBC, TED-Ed or SciShow Kids, 5 min) id `to find`: To see how a bee moves from flower to flower and when she leaves. *Check:* Find a short clip for children. Check the title and description.
-- **Butterflies that copy other butterflies** (to be chosen: an Indian nature channel or BBC, 5 min) id `to find`: To see the Common Mormon and the Crimson Rose, and how a copy looks. *Check:* Check that the film names Indian butterflies, and shows no harm to animals.
+- **How Bees Sense Which Flowers Have Nectar: NARRATED** (Jo Alwood (BIRDS AND THEN SOME), 2 min) id `4pEtGzb095k`: To see how bees learn which flowers hold nectar, shown with a narrator. *Check:* Found by search: "How Bees Sense Which Flowers Have Nectar: NARRATED" by Jo Alwood (BIRDS AND THEN SOME), 2 minutes, 22 seconds. Judged by title, channel and length; the description was not read.
+- **Butterflies: Camouflage and Mimicry** (OklahomaGardening, 6 min) id `MzIlT2PlbaM`: To see how some butterflies copy the look of unpleasant ones to stay safe from birds. *Check:* Found by search: "Butterflies: Camouflage and Mimicry" by OklahomaGardening, 6 minutes, 29 seconds. Judged by title, channel and length; the description was not read.
 - **Sacred groves of India** (to be chosen: an Indian conservation channel, 5 min) id `to find`: To see how communities keep a patch of forest with rules. *Check:* Check that the film names the place and the community.
 
 ## Quiz

@@ -2617,31 +2617,28 @@
  ],
  "videos": [
   {
-   "title": "Why there is no sound in space",
-   "channel": "Search NASA, TED-Ed or SciShow",
+   "title": "Is There Sound in Space?",
+   "channel": "SciShow Space",
+   "youtube": "BpgPXZh1WEQ",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear the reason sound cannot cross the gaps between stars, and see where sound does exist in space.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "why": "To hear why sound cannot cross empty space, because there are no particles there to bump into each other.",
+   "check": "Found by search: \"Is There Sound in Space?\" by SciShow Space, 3 minutes, 40 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "The speed of sound measured with an echo",
-   "channel": "Search a school or museum channel",
+   "title": "Speed of sound activity - Measure the echo",
+   "channel": "Homemade Science with Bruce Yeany",
+   "youtube": "J97YSCnU4KM",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch a clap-echo timing done by others and compare it with your own.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "why": "To see a simple clap-and-echo test of the speed of sound that a child can copy at home.",
+   "check": "Found by search: \"Speed of sound activity - Measure the echo\" by Homemade Science with Bruce Yeany, 4 minutes, 56 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "Sounds of the Sun and sonification",
-   "channel": "Search NASA or an Indian space agency",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how data from the Sun are turned into sound by people.",
-   "check": "No id found yet. Verify the id before use. A parent should preview it."
+   "title": "NASA | Sounds of the Sun (Low Frequency)",
+   "channel": "NASA",
+   "youtube": "CRu_hG3X3bI",
+   "mins": 3,
+   "why": "To hear NASA's recording of data from the Sun turned into sound, and see that these are measured numbers, not the Sun's voice.",
+   "check": "Found by search: \"NASA | Sounds of the Sun (Low Frequency)\" by NASA, 3 minutes, 3 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

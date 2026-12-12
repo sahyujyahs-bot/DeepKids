@@ -593,9 +593,9 @@ The next morning, she went back to the hill before dawn. The line was a little h
    **Answer:** Rock. *Why:* Water, carbon dioxide and carbon monoxide each froze at a different distance. Rock was solid everywhere in the disc.
 
 ## Videos
-- **A short film on how planets form from a disc of gas and dust** (NASA or TED-Ed, 5 min) id `to find`: To see a spinning cloud flatten into a disc and the planets grow in it. *Check:* Find a short animated video, preview it, and check the title and description.
-- **A short film on the ALMA picture of the rings in a young star's disc** (ESO or NRAO, 4 min) id `to find`: To see the sharp rings and gaps in the disc round the young star HL Tau. *Check:* Find a short film from the official channel and preview it.
-- **A short film on planets round other stars, hot Jupiters and how they are found** (NASA or TED-Ed, 5 min) id `to find`: To see why planet families round other stars differ from ours. *Check:* Find a short video, preview it and avoid talks above age 10.
+- **Formation of the Planets** (Lincoln Learning Solutions, 3 min) id `sCkhEu3lYNc`: To see how a spinning disk of dust and gas becomes planets. *Check:* Found by search: "Formation of the Planets" by Lincoln Learning Solutions, 3 minutes, 29 seconds. Judged by title, channel and length; the description was not read.
+- **Detailed Planet Formation Image Lets ALMA Telescope Show Off** (Newsy Science, 2 min) id `fznYcmL2pwM`: To see a real telescope picture of a disk of dust around a young star where planets form. *Check:* Found by search: "Detailed Planet Formation Image Lets ALMA Telescope Show Off" by Newsy Science, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read.
+- **Terrestrial Planets vs Gas Giants: What Makes Them So Different?** (Space Insights, 6 min) id `uPy9BqvtJck`: To see why the rocky planets are small and close to the Sun, and the giant gas planets are far out. *Check:* Found by search: "Terrestrial Planets vs Gas Giants: What Makes Them So Different?" by Space Insights, 6 minutes, 17 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A story about the planets fits only three of seven clues. How should scientists treat it?  

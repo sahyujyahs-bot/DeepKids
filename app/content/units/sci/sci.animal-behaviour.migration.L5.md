@@ -596,9 +596,9 @@ Nila stayed a long time, looking at the dark water and the faint line where it m
    **Answer:** False. *Why:* False. Its strength and tilt change from place to place.
 
 ## Videos
-- **How birds find their way: migration and navigation** (to be chosen: BBC, TED-Ed or SciShow Kids, 5 min) id `to find`: To see how migrating birds use the Sun, the stars and the Earth's field. *Check:* Find a short film for children, and check the title and description. Avoid scenes of harm to animals.
+- **How Do Birds Know Where To Go When They Migrate?** (BrainStuff - HowStuffWorks, 3 min) id `4JUYyMHOHb8`: To see the ways migrating birds find their way: the Sun, stars and Earth's magnetism. *Check:* Found by search: "How Do Birds Know Where To Go When They Migrate?" by BrainStuff - HowStuffWorks, 2 minutes, 37 seconds. Judged by title, channel and length; the description was not read.
 - **Olive ridley turtles nesting in India** (to be chosen: an Indian wildlife or conservation channel, 5 min) id `to find`: To see turtle hatchlings crawl to the sea and how volunteers guard the nests. *Check:* Check that volunteers follow the no-touch and no-flash rules in the film.
-- **Make a compass with a needle and a magnet** (to be chosen: a science teacher's channel, 3 min) id `to find`: To see how a stroked needle floats and settles to point north. *Check:* Check that the film uses a fridge magnet, not a small strong magnet, and no flame.
+- **Making A Compass Is Easier Than You Think!** (LeoG, 2 min) id `yNrpxAv8SHQ`: To make a simple compass from a magnet and a needle, and see how Earth's magnetism points north. *Check:* Found by search: "Making A Compass Is Easier Than You Think!" by LeoG, 2 minutes, 3 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) Which clue still works for a night migrant under thick cloud?  

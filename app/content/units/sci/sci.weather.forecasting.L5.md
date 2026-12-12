@@ -535,9 +535,9 @@ Deepa put the torn red balloon on her wall, beside the wall calendar. She starte
    **Answer:** True. *Why:* True. The rules are exact, so the same start always gives the same result. Only a different start gives a different forecast.
 
 ## Videos
-- **How weather balloons are launched and what they measure** (A national weather service or a science channel, 5 min) id `to find`: To see a radiosonde and balloon go up and learn what the box measures. *Check:* Open the video and check its title and description before using it. Avoid long lectures.
-- **How a computer forecasts the weather: grids, models and chaos** (TED-Ed or SciShow Kids, or a similar short explainer, 5 min) id `to find`: To see the boxes of a weather model and why forecasts go wrong after a week or two. *Check:* Open the video and check its title and description before using it. Choose a short one for children.
-- **How cyclone warnings are made and used in India** (Indian Meteorological Department or a news channel, 6 min) id `to find`: To see how satellite and radar pictures become a cyclone warning for the coast. *Check:* Open the video and check its title and description before using it. Avoid scary footage.
+- **Preparing and Launching a Weather Balloon** (National Weather Service, 2 min) id `dLpyTodmfg8`: To see how a weather balloon carries instruments up into the air to measure the weather. *Check:* Found by search: "Preparing and Launching a Weather Balloon" by National Weather Service, 2 minutes, 12 seconds. Judged by title, channel and length; the description was not read.
+- **Weather 101: Forecasting And Supercomputers** (CBS TEXAS, 2 min) id `SsJmhSHPe40`: To see that forecasts come from large computers using data from many places. *Check:* Found by search: "Weather 101: Forecasting And Supercomputers" by CBS TEXAS, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read.
+- **How are Cyclones formed | Hurricanes and Cyclones** (Curious DNA, 6 min) id `FxF8fPdtGao`: To see how warm sea water builds a cyclone, the storm that forecasts warn about. *Check:* Found by search: "How are Cyclones formed | Hurricanes and Cyclones" by Curious DNA, 5 minutes, 37 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A forecaster needs the wind and temperature 20 kilometres above a city. Which tool reads that high up?  

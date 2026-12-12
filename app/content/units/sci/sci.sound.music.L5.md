@@ -648,9 +648,9 @@ Amudha thought. 'We test it on the thing. And then we listen.'
    **Answer:** A bar fixed at one end. *Why:* The first three follow the rule that half the length doubles the pitch. The bar raises its pitch four times.
 
 ## Videos
-- **Why a ruler's pitch rises faster than a string's** (Search a science museum or physics teaching channel, 4 min) id `to find`: To see a ruler flicked at different free lengths and the pitch compared. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **Konnakol and counting a tala** (Search a Carnatic music teaching channel, 5 min) id `to find`: To hear drum syllables spoken and a cycle counted with claps and waves. *Check:* No id found yet. Verify the id before use. A parent should preview it.
-- **Why do we like some sounds more than others?** (Search TED-Ed or SciShow, 5 min) id `to find`: To hear why sounds feel pleasant or unpleasant and why the answer is partly in the listener. *Check:* No id found yet. Verify the id before use. A parent should preview it.
+- **How sound is produced? Experiment: swinging ruler - explained simply and clearly** (Digital Physics, 2 min) id `PYEsHvezfRY`: To see that a ruler vibrating faster gives a higher note, in a swinging-ruler test. *Check:* Found by search: "How sound is produced? Experiment: swinging ruler - explained simply and clearly" by Digital Physics, 2 minutes, 26 seconds. Judged by title, channel and length; the description was not read.
+- **How to Count Teentaal (16 Beat Indian Rhythm Cycle)** (Rhythm Made Easy (Sandeep Das), 3 min) id `8_BVZdJN78E`: To hear how a 16-beat Indian rhythm cycle is counted, the pattern that tabla and many songs are built on. *Check:* Found by search: "How to Count Teentaal (16 Beat Indian Rhythm Cycle)" by Rhythm Made Easy (Sandeep Das), 3 minutes, 6 seconds. Judged by title, channel and length; the description was not read.
+- **Science of Sound: Consonance & Dissonance** (Minnesota Orchestra, 3 min) id `7Kk9g3xbMCY`: To hear why some pairs of notes sound smooth together and others rub against each other. *Check:* Found by search: "Science of Sound: Consonance & Dissonance" by Minnesota Orchestra, 2 minutes, 32 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A string plays 150 hertz. It is stopped at its middle, so half of it shakes. What note does it play?  

@@ -631,8 +631,8 @@ Nobody answered. Rukmini poured the beads back into their bowls and began counti
    **Answer:** False. *Why:* False. Heat changes which lines are strong, because it strips electrons off atoms.
 
 ## Videos
-- **A video on what an atom is made of** (To find: TED-Ed or Crash Course Kids, 5 min) id `to find`: To see protons, neutrons and electrons drawn, with the nucleus and the cloud. *Check:* Find a short video on the parts of an atom. Check that it shows the nucleus as very small, that it does not draw electrons as tiny planets as if that were the whole truth, and that a parent previews it.
-- **A video on how astronomers read starlight** (To find: SciShow Kids, NASA or BBC, 6 min) id `to find`: To see how the colours of starlight tell which atoms are in a star. *Check:* Find a short video on spectra and star composition. Check that it shows coloured lines and names hydrogen, and that a parent previews it.
+- **Atoms | Learn about protons, neutrons, and electrons** (Learn Bright, 4 min) id `oPXXiH4M2_4`: To see what an atom is made of: protons, neutrons and electrons. *Check:* Found by search: "Atoms | Learn about protons, neutrons, and electrons" by Learn Bright, 4 minutes, 28 seconds. Judged by title, channel and length; the description was not read.
+- **Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)** (Anna Frebel, 6 min) id `f4db4R9Lvnk`: To see how starlight shows which atoms a distant star is made of. *Check:* Found by search: "Cosmic Origin of the Chemical Elements: Stellar Spectroscopy (Ep. 8)" by Anna Frebel, 6 minutes, 14 seconds. Judged by title, channel and length; the description was not read.
 - **A video on the Giant Metrewave Radio Telescope** (To find: National Centre for Radio Astrophysics or a science channel, 5 min) id `to find`: To see an Indian telescope near Pune that listens to hydrogen and pulsars. *Check:* Find a short video on the GMRT. Check that it is accurate on hydrogen's 21 centimetre wave, and that a parent previews it.
 
 ## Quiz

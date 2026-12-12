@@ -1,0 +1,29 @@
+{
+ "unit": "sci.animal-behaviour.migration.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Do Birds Know Where To Go When They Migrate?",
+    "channel": "BrainStuff - HowStuffWorks",
+    "youtube": "4JUYyMHOHb8",
+    "mins": 3,
+    "why": "To see the ways migrating birds find their way: the Sun, stars and Earth's magnetism.",
+    "check": "Found by search: \"How Do Birds Know Where To Go When They Migrate?\" by BrainStuff - HowStuffWorks, 2 minutes, 37 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Making A Compass Is Easier Than You Think!",
+    "channel": "LeoG",
+    "youtube": "yNrpxAv8SHQ",
+    "mins": 2,
+    "why": "To make a simple compass from a magnet and a needle, and see how Earth's magnetism points north.",
+    "check": "Found by search: \"Making A Compass Is Easier Than You Think!\" by LeoG, 2 minutes, 3 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

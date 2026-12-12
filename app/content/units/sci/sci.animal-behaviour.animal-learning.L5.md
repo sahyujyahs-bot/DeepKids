@@ -609,8 +609,8 @@ The neem tree dropped a few leaves on the quiet courtyard, one by one. Meera loo
    **Answer:** ['Learner leaves the room, teacher and assistant choose a target', 'Learner returns and moves', 'Teacher claps when the learner moves closer', 'Learner touches the target and the time is written']. *Why:* Each step depends on the one before, as in any fair test.
 
 ## Videos
-- **How animals learn by rewards and signals** (to be chosen: TED-Ed or BBC, 5 min) id `to find`: To see signal learning and reward learning side by side. *Check:* Find a short film. Check the title and description. Avoid scenes of harm to animals.
-- **Crows solving puzzles** (to be chosen: BBC or Indian wildlife channel, 5 min) id `to find`: To watch crows use tools and drop stones, and think about whether they understand. *Check:* Check that no one is harmed and that the experiment is done kindly.
+- **Learned Behaviours in Animals** (Next Generation Science, 4 min) id `DMQwgHaQ0vI`: To see that many animal behaviours are learned, not born knowing. *Check:* Found by search: "Learned Behaviours in Animals" by Next Generation Science, 4 minutes, 18 seconds. Judged by title, channel and length; the description was not read.
+- **Tool-Making Crows Are Even Smarter Than We Thought** (Nat Geo Wild, 2 min) id `UZM9GpLXepU`: To see wild crows learning to make and use tools, so that learning is not only what parents teach. *Check:* Found by search: "Tool-Making Crows Are Even Smarter Than We Thought" by Nat Geo Wild, 2 minutes, 25 seconds. Judged by title, channel and length; the description was not read.
 - **Reward-based training with a click** (to be chosen: a veterinary behaviour group or TED-Ed, 5 min) id `to find`: To see how a click marks the right action in shaping. *Check:* Check that the film shows reward-based training only and no harsh methods.
 
 ## Quiz

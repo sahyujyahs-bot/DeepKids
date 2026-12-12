@@ -2303,31 +2303,28 @@
  "links": [],
  "videos": [
   {
-   "title": "How weather balloons are launched and what they measure",
-   "channel": "A national weather service or a science channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a radiosonde and balloon go up and learn what the box measures.",
-   "check": "Open the video and check its title and description before using it. Avoid long lectures."
+   "title": "Preparing and Launching a Weather Balloon",
+   "channel": "National Weather Service",
+   "youtube": "dLpyTodmfg8",
+   "mins": 2,
+   "why": "To see how a weather balloon carries instruments up into the air to measure the weather.",
+   "check": "Found by search: \"Preparing and Launching a Weather Balloon\" by National Weather Service, 2 minutes, 12 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "How a computer forecasts the weather: grids, models and chaos",
-   "channel": "TED-Ed or SciShow Kids, or a similar short explainer",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the boxes of a weather model and why forecasts go wrong after a week or two.",
-   "check": "Open the video and check its title and description before using it. Choose a short one for children."
+   "title": "Weather 101: Forecasting And Supercomputers",
+   "channel": "CBS TEXAS",
+   "youtube": "SsJmhSHPe40",
+   "mins": 2,
+   "why": "To see that forecasts come from large computers using data from many places.",
+   "check": "Found by search: \"Weather 101: Forecasting And Supercomputers\" by CBS TEXAS, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read."
   },
   {
-   "title": "How cyclone warnings are made and used in India",
-   "channel": "Indian Meteorological Department or a news channel",
+   "title": "How are Cyclones formed | Hurricanes and Cyclones",
+   "channel": "Curious DNA",
+   "youtube": "FxF8fPdtGao",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how satellite and radar pictures become a cyclone warning for the coast.",
-   "check": "Open the video and check its title and description before using it. Avoid scary footage."
+   "why": "To see how warm sea water builds a cyclone, the storm that forecasts warn about.",
+   "check": "Found by search: \"How are Cyclones formed | Hurricanes and Cyclones\" by Curious DNA, 5 minutes, 37 seconds. Judged by title, channel and length; the description was not read."
   }
  ],
  "buy": [

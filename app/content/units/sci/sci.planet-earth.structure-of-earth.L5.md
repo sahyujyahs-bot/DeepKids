@@ -561,9 +561,9 @@ Dolma took the dough strip home in a cloth. She pushed the ends towards each oth
    **Answer:** Continental. The other three are the ways plates meet.. *Why:* Continental is a kind of crust. The other three describe the edges of plates.
 
 ## Videos
-- **How the continents moved: plate tectonics for children** (TED-Ed, NASA or a science channel, 5 min) id `to find`: To see plates pulling apart, pushing together and sliding past, in moving pictures. *Check:* Open the video and check its title and description before using it. Choose a short one made for general viewers.
-- **How India crashed into Asia and made the Himalaya** (A science channel or a documentary clip, 7 min) id `to find`: To see how India travelled north and squeezed the sea floor into mountains. *Check:* Open the video and check its title and description before using it. Avoid fan-made animations that show wrong speeds.
-- **How magnetic stripes proved sea-floor spreading** (A university or science channel, 5 min) id `to find`: To see the stripes and how they were explained as a tape recording of spreading. *Check:* Open the video and check its title and description before using it. Choose one for general viewers.
+- **Plate Tectonics Explained** (MinuteEarth, 3 min) id `kwfNGatxUJI`: To see how the Earth's outer shell is broken into plates that slowly move. *Check:* Found by search: "Plate Tectonics Explained" by MinuteEarth, 2 minutes, 37 seconds. Judged by title, channel and length; the description was not read.
+- **When India crashed into Asia and created the Himalayas** (Moth Light Media, 12 min) id `1LDzN1sGA30`: To see how India's crash into Asia pushed up the Himalayas. *Check:* Found by search: "When India crashed into Asia and created the Himalayas" by Moth Light Media, 11 minutes, 38 seconds. Judged by title, channel and length; the description was not read.
+- **Magnetic Striping and Seafloor Spreading** (Science and Nature with Thomas Stevenson, 6 min) id `JJEZ3Vizdww`: To see how stripes on the sea floor show that the crust moves apart. *Check:* Found by search: "Magnetic Striping and Seafloor Spreading" by Science and Nature with Thomas Stevenson, 6 minutes, 26 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) Which best describes a plate of the Earth?  

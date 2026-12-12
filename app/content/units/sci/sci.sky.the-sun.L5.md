@@ -623,9 +623,9 @@ Dr. Sarala thought. 'That is a good question,' she said, 'and I think it has mor
    **Answer:** Carrington storm. *Why:* The first three were quiet stretches with few sunspots. The Carrington storm of 1859 CE was a burst of activity.
 
 ## Videos
-- **A short NASA film on the Sun's layers, sunspots and flares** (NASA, 5 min) id `to find`: To see the Sun's loops, spots and flares in spacecraft pictures taken without any need to look at the Sun. *Check:* Find a short NASA video, preview it, and check the title and description.
-- **A short film on Aditya-L1 and how India watches the Sun** (ISRO, 5 min) id `to find`: To see how an Indian spacecraft watches the Sun and warns about storms. *Check:* Find the video on the official channel, preview it, and check that it fits the lesson.
-- **A short film on how sunlight can be thousands of years old** (A science channel such as Veritasium or TED-Ed, 5 min) id `to find`: To hear the idea of a random walk of light in the Sun explained in pictures. *Check:* Find a short video, preview it, and avoid talks above age 10.
+- **Less Than Five - Layers of the Sun Explained - Inner Layers** (Astronimate, 3 min) id `BGkqGb-KDK4`: To see what lies inside the Sun, from core to the outer layers, as an animation. *Check:* Found by search: "Less Than Five - Layers of the Sun Explained - Inner Layers" by Astronimate, 3 minutes, 5 seconds. Judged by title, channel and length; the description was not read.
+- **Aditya-L1: ISRO Sun Mission launch with PSLV from Sriharikota successful** (The Economic Times, 6 min) id `RBAlcAl_Leg`: To learn that India sent a mission to study the Sun, and see the rocket that carried it. *Check:* Found by search: "Aditya-L1: ISRO Sun Mission launch with PSLV from Sriharikota successful" by The Economic Times, 5 minutes, 40 seconds. Judged by title, channel and length; the description was not read.
+- **Solar Cycle** (NASA Goddard, 3 min) id `sASbVkK-p0w`: To see the Sun's 11-year cycle of more and fewer sunspots. *Check:* Found by search: "Solar Cycle" by NASA Goddard, 3 minutes, 26 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) The Sun's average density is only 1.4 times water's, yet its core is about 150 times as dense. What explains this?  

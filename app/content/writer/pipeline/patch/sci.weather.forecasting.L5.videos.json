@@ -1,0 +1,41 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Preparing and Launching a Weather Balloon",
+    "channel": "National Weather Service",
+    "youtube": "dLpyTodmfg8",
+    "mins": 2,
+    "why": "To see how a weather balloon carries instruments up into the air to measure the weather.",
+    "check": "Found by search: \"Preparing and Launching a Weather Balloon\" by National Weather Service, 2 minutes, 12 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Weather 101: Forecasting And Supercomputers",
+    "channel": "CBS TEXAS",
+    "youtube": "SsJmhSHPe40",
+    "mins": 2,
+    "why": "To see that forecasts come from large computers using data from many places.",
+    "check": "Found by search: \"Weather 101: Forecasting And Supercomputers\" by CBS TEXAS, 2 minutes, 8 seconds. Judged by title, channel and length; the description was not read."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How are Cyclones formed | Hurricanes and Cyclones",
+    "channel": "Curious DNA",
+    "youtube": "FxF8fPdtGao",
+    "mins": 6,
+    "why": "To see how warm sea water builds a cyclone, the storm that forecasts warn about.",
+    "check": "Found by search: \"How are Cyclones formed | Hurricanes and Cyclones\" by Curious DNA, 5 minutes, 37 seconds. Judged by title, channel and length; the description was not read."
+   }
+  }
+ ]
+}

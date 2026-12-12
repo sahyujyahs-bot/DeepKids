@@ -675,9 +675,9 @@ Akhila looked at the band for a long time. She was thinking of the baby stars in
    **Answer:** Orion Nebula. *Why:* The Ring, Crab and Veil Nebulae are clouds left by dying stars. The Orion Nebula is a nursery where stars are being born.
 
 ## Videos
-- **A short film on how a star is born, lives and ends** (NASA or TED-Ed, 5 min) id `to find`: To see a cloud collapse, a star shine for a long time and then end as a white dwarf or a supernova. *Check:* Find a short animated video, preview it, and check that the title and description fit the lesson.
-- **A short talk on the Milky Way and how astronomers map it from the inside** (Indian Institute of Astrophysics or NASA, 5 min) id `to find`: To see how the Milky Way looks from above and from the side, and why dust hid the true shape. *Check:* Find and preview a short video. Avoid talks above age 10.
-- **A short video on pulsars or the Giant Metrewave Radio Telescope** (National Centre for Radio Astrophysics, 5 min) id `to find`: To see an Indian radio telescope listen to the blinking of a pulsar. *Check:* Find and preview a short video that fits the lesson.
+- **Life Cycle of a Star - 4K Animation / Documentary** (Mitrostudios, 3 min) id `kCrmN8C5uH0`: To watch a star being born, living and ending, shown as an animation. *Check:* Found by search: "Life Cycle of a Star - 4K Animation / Documentary" by Mitrostudios, 3 minutes. Judged by title, channel and length; the description was not read.
+- **How Do We Know What the Milky Way Really Looks Like?** (Curious Droid, 12 min) id `bjM3jOYQYz4`: To see how astronomers worked out where Earth sits inside our galaxy. *Check:* Found by search: "How Do We Know What the Milky Way Really Looks Like?" by Curious Droid, 11 minutes, 55 seconds. Judged by title, channel and length; the description was not read.
+- **What is a Neutron Star?** (NASA Goddard, 2 min) id `hCwDNXKlN8Q`: To see what is left when a big star dies: a tiny, very dense star. *Check:* Found by search: "What is a Neutron Star?" by NASA Goddard, 2 minutes, 17 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
 1. (mcq) A star is 12 light-years away. It flashes brightly tonight. When did the flash really happen?  
