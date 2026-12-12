@@ -1,0 +1,49 @@
+{
+ "unit": "sci.the-very-small.molecules.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A protein chain may hold from 50 to many thousands of amino acids. In water, the chain curls and tucks itself into one shape, usually in a fraction of a second to a few seconds. In experiments around 1960, Christian Anfinsen showed that the shape is held by the chain's own order of pieces. He unfolded an enzyme with chemicals, and when the chemicals were removed, it folded back and worked again. Heat unfolds proteins too. When you cook an egg, the clear white turns solid white as its proteins unfold and stick together. Cooked egg does not fold back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In 1987 Ahmed Zewail, an Egyptian-American chemist at the California Institute of Technology, watched a molecule of iodine cyanide fall apart. He used two flashes of laser light, each lasting only about a hundred femtoseconds or less. The first flash started the break. The second flash, sent a tiny moment later, showed how far the pieces had moved. By changing the gap between flashes, he made a film of one break-up, frame by frame. The bond let go in about 200 femtoseconds. For this he won the 1999 Nobel Prize in Chemistry. Before this, many chemists thought a reaction was too quick ever to be seen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "In a famous test in 1942, people seeing a very dim flash noticed it when only about 5 to 14 packets of light were taken in by the rod cells at the back of the eye."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Men born blind touched different parts of an elephant. One said it was like a pot, another like a fan, another like a plough. Each was sure the others were wrong. Jain thinkers later made many-sidedness a method, called anekantavada."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "India's PARAM computers, built by the Centre for Development of Advanced Computing in Pune from 1991 CE, are big computers of the kind used for such sums."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "Groups at the Indian Institute of Science in Bengaluru, such as its Molecular Biophysics Unit, study proteins with computer simulations."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not seen on a page this pass (known from standard accounts): Sauvage's 1989 work (the unit text names only the 2016 Nobel Prize), and which Indian groups use such simulations and for what (the unit now says only that PARAM machines are of the kind used and that IISc groups study proteins by simulation). Checked and kept: IBM pentacene 2009, Berkeley 2013, Zewail 1987 (now 'about a hundred femtoseconds' for the flashes; about 200 femtoseconds for the break-up), AlphaFold 2020 and about 200 million structures in 2022, Ramachandran and Kartha 1954 and the 1963 plot, lysozyme 1965, Jancso 1949 and Szolcsanyi in the 1970s, Buck and Axel 1991, Dyson 1928 and Turin 1996, Bushdid 2014 and the 2015 dispute, and the 2013 Nobel Prize.",
+    "Texts: the Ayurvedic six tastes with katu, Tao Te Ching 42 and Nagarjuna's Mulamadhyamakakarika chapter 1 need a reader of the text. Udana 6.4 is confirmed (the elephant tale; parts named pot, winnowing basket or fan, plough; the unit no longer says 'rope', which is not in that text).",
+    "Home trials not yet done: the lap-of-string numbers (for a lap of 25 centimetres, a pyramid gap near 7.6 centimetres and a flat square's side 6.25), the marble and hill start heights, the coin walks (averages near 1.5 and 3.1), the rice sweetness within 2 to 3 minutes of chewing, and the straw table that must hold a thick book 20 centimetres up with joined straws. The Hill, Aim, Go dice game is a simple model, since real reactions need far rarer bumps."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The main investigation uses a ball of crumpled paper about 8 cm across, wrapped in plain paper and taped, a felt pen, six round stickers or dots, string, a ruler, and later beads and paper straws for bead-and-straw models of methane, ammonia, water and carbon dioxide. No chemicals are used, and it works in any flat in any season. The child predicts the shape for 4 dots, then tests it. The check is simple. Hold a string between two dots and read the gap. Measured along the surface with string, the six gaps of the pyramid come out about equal, near 0.30 of a lap. In a flat square round the middle, the sides are 0.25 of a lap and the diagonals 0.5, so the gaps are unequal and the shortest is shorter. Straight-line gaps give the same story, 1.63 radii for the pyramid and 1.41 for the square. A handmade ball is not a perfect sphere, so accept results within about 10 percent. The child does not know beforehand that the best spread of four dots is a pyramid and not a square. A parent should know that the bead models do not show electrons or lone pairs unless the child adds them. Written on paper and worked out by program, not yet tried at home. Check that a hand-made paper ball gives gaps within about 10 percent, and use a tennis ball if not. Fact check 12 Dec 2026: 27 items checked: 21 fine, 3 corrected, 3 softened, 0 removed, 0 left in doubt except the lists above. Checked on web pages: capsaicin (Thresh 1876, TRPV1 in 1997, birds' sensor, Julius's 2021 Nobel Prize). Corrected: the lap-of-string numbers in this note (they are measured along the surface), the vitamin A wording (the body makes it from carotene), and the capsaicin isolation wording. Softened: soap lifting capsaicin, the claim that oil molecules have no ends, and the six packets of light. Added: an allergy and sitting-down note for the roti and potato trial, a note that a straw cube needs 10 centimetre straws for diagonals and that the straw cutting is done by a grown-up, and a note that the marble and hill test needs a higher ramp for the 6 centimetre hill. The reaction-rate sums, random walk times, game, maths and answer keys were recomputed by program. Second fact check (12 Dec 2026): 28 confirmed, 4 corrected, 2 softened, 6 left."
+  }
+ ]
+}

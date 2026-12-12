@@ -75,7 +75,7 @@ The Class 4 lesson on pH counts hydrogen ions. Here we look at what one is. Take
 - e.g. A cell's power machines are driven by streams of protons, as the Class 4 lesson 'The pH scale' tells.
 - e.g. A hydrogen ion in a glass of vinegar is never alone. It sits on a water molecule, and it moves by hopping.
 - **Theodor von Grotthuss, 1806:** He suggested that electricity passes through water by a chain of swaps, with each water molecule passing something on to the next. The picture is the first sketch of the proton relay.
-- **Manfred Eigen and Georg Zundel, 1960s:** Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes in about a trillionth of a second.
+- **Manfred Eigen and Georg Zundel, 1960s:** Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes, very quickly.
 ### An acid gives a proton and a base takes one, so the same particle can be an acid in one meeting and a base in another · *defined*
 **Definition:** In the view of Johannes Brønsted and Thomas Lowry, from 1923, an acid is a proton giver and a base is a proton taker.
 
@@ -169,7 +169,7 @@ Red cabbage water is red-pink at pH 2, purple near 6 to 7, blue near 8, and gree
 ### Counting drops is a measurement: a titration finds how much acid a liquid holds · *defined*
 **Definition:** A titration adds a liquid of known strength drop by drop to a measured amount of another liquid, until an indicator changes colour. The number of drops says how much of the unknown there was.
 
-In 1791 François-Antoine-Henri Descroizilles in France built the first burette, a narrow measuring tube, to check the strength of bleach. In the 1820s Joseph Louis Gay-Lussac improved it. Today a dairy tests the sourness of milk by titration. A fixed amount of milk is mixed with an indicator, and a base is added drop by drop until a colour appears. Fresh milk needs only a little. Milk that has begun to sour has made lactic acid, and needs more. The number of drops, which the dairy turns into a percentage, tells whether to accept the milk. At home, a drop count can compare two lemons. The juice that needs more baking soda solution to reach purple holds more acid.
+In 1791 François-Antoine-Henri Descroizilles in France made an early measuring tube, a forerunner of the burette, to check the strength of bleach. In the 1820s Joseph Louis Gay-Lussac improved such tubes. Today a dairy tests the sourness of milk by titration. A fixed amount of milk is mixed with an indicator, and a base is added drop by drop until a colour appears. Fresh milk needs only a little. Milk that has begun to sour has made lactic acid, and needs more. The number of drops, which the dairy turns into a percentage, tells whether to accept the milk. At home, a drop count can compare two lemons. The juice that needs more baking soda solution to reach purple holds more acid.
 - e.g. In the investigation, the number of drops of lemon juice that a cup soaks up is the measurement.
 - e.g. Fair comparisons use the same dropper, the same amount of water, and the same indicator each time, since drop size and amounts change the count.
 - e.g. Two lemons from the same tree can differ by a lot in sourness, so a drop count should be repeated.
@@ -613,7 +613,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 
 ## Videos
 - **Acid and Base | Acids, Bases & pH | Video for Kids** (learning junction, 3 min) id `V5Mq_cL9Bck`: To see what acids and bases are, and how pH tells them apart. *Check:* Found by search: "Acid and Base | Acids, Bases & pH | Video for Kids" by learning junction, 3 minutes, 13 seconds. Judged by title, channel and length; the description was not read.
-- **Buffers, the Acid Rain Slayer: Crash Course Chemistry #31** (CrashCourse, 12 min) id `8Fdt5WnYn1k`: To see how a buffer keeps acid and base levels steady. *Check:* Found by search: "Buffers, the Acid Rain Slayer: Crash Course Chemistry #31" by CrashCourse, 11 minutes, 41 seconds. Judged by title, channel and length; the description was not read.
+- **A short video on how a buffer keeps acid and base steady** (To find: a short clip made for children, 4 min) id `to find`: To see how a buffer keeps a liquid steady. *Check:* Blanked on 12 Dec 2026: the Crash Course buffers lesson is 12 minutes, made for older students and talks of strong acids and bases, which this lesson keeps to words and numbers only. Find a short clip that uses kitchen things only, shows no strong acid, no tasting, no heating and no mixing of cleaners, and have a parent preview it.
 - **Acid Base Balance, Animation.** (Alila Medical Media, 6 min) id `VzEEs00v-JU`: To see how the body keeps its blood's pH steady, shown as an animation. *Check:* Found by search: "Acid Base Balance, Animation." by Alila Medical Media, 5 minutes, 45 seconds. Judged by title, channel and length; the description was not read.
 
 ## Quiz
@@ -669,8 +669,8 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 - Papad khar, called appalakaram in Tamil, is an alkaline salt made from plant ash. Some Indian kitchens add it to papad dough. Ask a grown-up if your family uses it.
 
 ## Spotted around us
-- Squeeze a lemon over rice or add tamarind to rasam. Notice the sour taste and the smell. Think that each holds a different acid, and that the cook did not know it.
-- A grown-up warms milk until it feels just warm to a finger. Stir a little curd into the cup, and watch the milk set into curd the next morning. Notice the sour taste of the curd. The microbes in the curd make lactic acid.
+- Squeeze a lemon over rice or add tamarind to rasam. Notice the smell. Think that each holds a different acid, and that the cook did not know it.
+- A grown-up warms milk until it feels just warm to a finger. Stir a little curd into the cup, and watch the milk set into curd the next morning. Notice the sour smell of the curd. The microbes in the curd make lactic acid.
 - Watch a baking soda and lemon fizz in a cup. Notice the bubbles, which are carbon dioxide. The baking soda is taking protons from the lemon's acid.
 - Look for an eno or fruit salt packet at home, and notice that it fizzes in water. It holds a mix of an acid and baking soda, so the fizz happens when it is wet.
 - Sit down and hold your breath for a few seconds, only as long as is comfortable. Notice the urge to breathe. It comes from carbon dioxide piling up, not from running out of oxygen. Never do this in water.

@@ -178,7 +178,7 @@ A rhythm that returns lets the brain guess the next beat. When the guess is righ
 - e.g. A drummer who plays slightly off the beat on purpose, and then returns, can make a crowd smile.
 - e.g. A joke works in a similar way: you guess an ending, and the ending is something else.
 - **Leonard Meyer in 1956 and David Huron in 2006:** Music pleases when the brain's guesses are met or neatly broken. Huron's book is called Sweet Anticipation.
-- **Bharata's Natya Shastra, written between about 200 BCE and 200 CE:** Art, including music, moves people through lasting moods called rasas, such as love and wonder. The text names eight, and later writers added a ninth, shanta, which is calm. The pleasure comes from the mood and not from guessing.
+- **Bharata's Natya Shastra, written, by the usual account, between about 200 BCE and 200 CE:** Art, including music, moves people through lasting moods called rasas, such as love and wonder. The text names eight, and later writers added a ninth, shanta, which is calm. The pleasure comes from the mood and not from guessing.
 - **Steven Pinker, in his book How the Mind Works of 1997:** Music may be a by-product, an 'auditory cheesecake' that tickles abilities that evolved for speech and other jobs, with no purpose of its own.
 - **Charles Darwin, in The Descent of Man of 1871:** Musical sounds may have started as calls used in courtship, as with birds, and later grew into songs.
 ### Bodies keep a beat: newborn babies notice a missing beat, and a cockatoo moves in time · *idea*
@@ -234,7 +234,7 @@ We have halved a string and a ruler, counted beats and sorted sounds. Now we ask
 
 Every card in this lesson has had the same shape. A rule that was true of one thing, the string, turned out to need testing on the next, the bar. The twelve steps, the counted beats and the returning songs are patterns that people found by listening, counting and testing. They are not given in advance. That is a plain fact about how patterns are learned, and it points somewhere. Patterns in sound are found, and not only invented, and the finding is done by someone listening. Consciousness is the ground from which the sound, the pattern and the listener arise. Many scientists accept the physics and not this last step, and their view is given below.
 
-- **Tirukkural 66:** The verse says that some people call the flute and the lute sweet. They have not yet heard the first words of a child they care for. (The lesson found that pleasantness is partly in the sound and partly in the listener. The verse says the sweetest sound is the one that belongs to your own life.)
+- **Tirukkural 66:** The verse says that some people call the flute and the lute sweet. They have not yet heard the lisping first words of their own child. (The lesson found that pleasantness is partly in the sound and partly in the listener. The verse says the sweetest sound is the one that belongs to your own life.)
 - **Taittiriya Upanishad 1.2:** The text lists the parts of sound that a student must learn. They are the letter-sound, its pitch, its length of time, its stress, its evenness and its joining. (The old list names pitch and time as two of the parts of sound. The lesson works on exactly these two: steps of pitch and counts of time.)
 - **Tao Te Ching, chapter 12:** The text says that the five sounds can leave the ear unable to hear. (The five-note scale in the lesson is a small set of notes that still sounds full. The text warns that too many sounds crowd out listening, and that a pleasant sound needs room.)
 - Science (settled): Strings and air columns follow a rule of halving and doubling, and bars follow a rule of halving and quadrupling. Each kind of vibrating thing has its own rule, set by how it bends or stretches.
@@ -424,7 +424,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
 ### a2 · The fret ladder: twelve steps on a strip of paper (25 min)
 - **record:** Keep the strip. Write the position of steps 1, 6 and 12, and one sentence about why step 12 is the middle.
 - **a2s1 (10 min)**  
-  *Parent does:* Cut a paper strip 60 centimetres long, or tape two sheets of paper end to end. Draw a line at 0 and at 60 centimetres. This is a pretend string. Mark the first step at 56.6 centimetres. Mark the next at 53.5 and the next at 50.5, measuring each from the left end.  
+  *Parent does:* Cut a paper strip 60 centimetres long, or tape two sheets of paper end to end. Draw a line at 0 and at 60 centimetres. This is a pretend string. The 0 end is the bridge and the 60 end is the nut. Each mark shows how much string is left to shake. Mark the first step at 56.6 centimetres. Mark the next at 53.5 and the next at 50.5, measuring each from the left end.  
   *Parent says:* Each step makes the string a little shorter. How do you think the steps compare in size?  
   *Child mode:* Make a 60 centimetre paper string. Mark the first three steps.
   - Ask: Are the steps all the same size on the paper? (good: No, they get smaller, because each step shortens the string by the same fraction, not the same length.)
@@ -435,7 +435,7 @@ Amudha thought. 'We test it on the thing. And then we listen.'
   *Child mode:* Mark the other nine steps. Check that step 12 is the middle.
   - Ask: What does half the length do to the pitch? (good: It doubles the pitch, which is one octave.)
 - **a2s3 (5 min)**  
-  *Parent does:* If you have a veena, guitar or ukulele, measure the distance from the nut to each fret and compare with your strip. Then say what the steps would be if a string was 120 centimetres.  
+  *Parent does:* If you have a veena, guitar or ukulele, measure the distance from the bridge to each fret and compare with your strip. Real strings are longer than 60 centimetres, so compare fractions of the string: the first fret should leave about 94 hundredths of it. Then say what the steps would be if a string was 120 centimetres.  
   *Parent says:* Each step multiplies the pitch by the same number. Which number?  
   *Child mode:* Compare your strip with a real instrument if you have one.
   - Note: Frets on a real instrument are close to these positions. The frets of a Thanjavur veena are set in wax and can be moved a little. Without an instrument, just work with the strip.

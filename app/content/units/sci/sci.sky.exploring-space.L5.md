@@ -175,11 +175,11 @@ When an asteroid hits Mars hard, a few rocks are blasted out fast enough to leav
 - e.g. Moon meteorites let scientists study the rocks of the Moon's far side without a spacecraft.
 - **David McKay and colleagues, in 1996:** They said that tiny shapes and minerals in ALH 84001 could be traces of ancient life on Mars.
 - **Most researchers since:** They found that non-living processes can make the same shapes and minerals. Most now doubt that the rock holds fossils, though the question of life on early Mars stays open.
-### A whisper across space: how a 23-watt radio on Voyager is heard 24 billion kilometres away · *defined*
+### A whisper across space: how a 23-watt radio on Voyager is heard 26 billion kilometres away · *defined*
 **Definition:** The Deep Space Network is a set of huge radio dishes round the world that talk to spacecraft far from the Earth. India has its own deep space dishes near Bengaluru.
 
-Voyager 1 is more than 24 billion kilometres from the Earth, farther than any other made thing. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly and add extra bits. Then the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan.
-- e.g. Voyager's message takes more than 23 hours to arrive, so a question and its answer take about two days.
+Voyager 1 is about 26 billion kilometres from the Earth. That is one light-day, reached in November 2026 CE, and no other made thing is so far. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly and add extra bits. Then the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan.
+- e.g. Voyager's message takes about 24 hours to arrive, so a question and its answer take about two days.
 - e.g. A message from Mars takes between about 3 and 22 minutes, depending on where the two planets are. So rovers drive themselves between messages.
 - e.g. Voyager's computer has less memory than one photo from a phone.
 ### Far from the Sun, spacecraft need another source of power · *defined*

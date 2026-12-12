@@ -315,7 +315,7 @@
      "explanation": "Music pleases when the brain's guesses are met or neatly broken. Huron's book is called Sweet Anticipation."
     },
     {
-     "who": "Bharata's Natya Shastra, written between about 200 BCE and 200 CE",
+     "who": "Bharata's Natya Shastra, written, by the usual account, between about 200 BCE and 200 CE",
      "explanation": "Art, including music, moves people through lasting moods called rasas, such as love and wonder. The text names eight, and later writers added a ninth, shanta, which is calm. The pleasure comes from the mood and not from guessing."
     },
     {
@@ -528,7 +528,7 @@
   "teachings": [
    {
     "source": "Tirukkural 66",
-    "teaching": "The verse says that some people call the flute and the lute sweet. They have not yet heard the first words of a child they care for.",
+    "teaching": "The verse says that some people call the flute and the lute sweet. They have not yet heard the lisping first words of their own child.",
     "link": "The lesson found that pleasantness is partly in the sound and partly in the listener. The verse says the sweetest sound is the one that belongs to your own life."
    },
    {
@@ -609,15 +609,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness. Fact check 11 Dec 2026: 20 items checked. Sources agreed on 9 (Venkatamakhin 1660 and the 72 melakartas, Govindacharya, Bhatkhande's ten thaats, Nagarathnamma's dates, Tirukkural 66, Taittiriya 1.2, Tao Te Ching 12, Savage 2015's 304 recordings, Mehr 2019). Corrected 4: Nagarathnamma's memorial was begun in 1921 and finished in 1925; the Natya Shastra names eight rasas; the straw width (bubble-tea straws are wider); one quiz answer that repeated an activity. Softened 3: Savage and Mehr findings, and the veena frets line. Removed 0. Still unverified 6 (listed).",
+  "note": "Deep fields only. The main investigation is Halve the Ruler. It needs a stiff plastic or thin steel ruler of about 30 centimetres, a firm table edge, a heavy book or block to pin the ruler flat, a ruler or tape, and a phone with a free tuner app (or slow-motion video to count flaps). Pin the ruler under the block so that the free length hangs over the table edge. Flick the tip gently. Use free lengths of 8, 4 and 2 centimetres. Expected for a plastic ruler about 2 millimetres thick: about 90, 360 and 1,400 hertz, each four times the one before, so two octaves apart. For a thin steel ruler of 0.5 millimetres: about 64, 255 and 1,020 hertz. The 8-centimetre note is a low hum that a tuner may not read, so feel it and use the 4 and 2 centimetre readings for the ratio. Accept a ratio between about 3.3 and 4.7. If the ruler slips or the block is loose, the pitch falls, so press firmly. If a guitar, ukulele, veena or tambura is on hand, check that a string stopped at its halfway point gives a ratio near 2. A rubber band with a pencil bridge is a poor test, because pressing changes its tension. Backup if no tuner app is available: use a keyboard app or a harmonium and match each note by ear, and count how many octaves apart they sound. Keep the face away from the ruler when it is flicked, and do not bend a plastic ruler far, because it can snap. No loud sounds near anyone's ears. The roots deep truth depends on the ratio coming out near 4 for the ruler and near 2 for a string. A second short investigation is a sound-sorting survey: each family member rates 8 recorded or remembered sounds from 1 to 5 for pleasantness, and the family compares and talks about where they disagree. The routine parts were written on paper only and not tried. The straw-pipe lengths were worked out for a closed pipe with an end extra of 0.3 times the width, so the notes may be a little out and need trimming. The ruler pitches depend on the ruler's material and thickness. Fact check 11 Dec 2026: 20 items checked. Sources agreed on 9 (Venkatamakhin 1660 and the 72 melakartas, Govindacharya, Bhatkhande's ten thaats, Nagarathnamma's dates, Tirukkural 66, Taittiriya 1.2, Tao Te Ching 12, Savage 2015's 304 recordings, Mehr 2019). Corrected 4: Nagarathnamma's memorial was begun in 1921 and finished in 1925; the Natya Shastra names eight rasas; the straw width (bubble-tea straws are wider); one quiz answer that repeated an activity. Softened 3: Savage and Mehr findings, and the veena frets line. Removed 0. Still unverified 6 (listed). Second fact check (12 Dec 2026): 22 confirmed, 2 corrected, 2 softened, 2 left. Corrected: the fret-ladder strip now says the marks are measured from the bridge, so a child can compare them with a real instrument; Kural 66 now says the child's own lisping words.",
   "main_investigation": "Halve the Ruler: flick a ruler pinned over a table edge at free lengths of 8, 4 and 2 centimetres, read the pitches on a tuner, and compare the ratio of 4 with the ratio of 2 for a string.",
   "verify": [
-   "The Natya Shastra names eight rasas, with a ninth, shanta, added by later writers: from standard accounts, not fetched. Its date range of about 200 BCE to 200 CE.",
-   "Winkler 2009 (newborns), Patel 2009 (Snowball) and Schachner 2009: from the papers' titles and standard accounts, not fetched.",
-   "Arnal 2015 on screams, Glass and Singer 1970s, Meyer 1956, Huron 2006, Pinker 1997, Darwin 1871, Sarngadeva's 13th century date, Cage 1952, Varese's phrase, Plomp and Levelt 1965, Euler 1739, Helmholtz 1863, and the Longfellow credit for the saying about music.",
-   "Annamacharya, 1408 to 1503 CE, and his pallavi and charanam songs.",
-   "Some studies suggest about 1 in 20 people have specific musical anhedonia.",
-   "Ruler pitches depend on the ruler's material and thickness (about 90, 360 and 1,400 hertz for 2-millimetre plastic; 64, 255 and 1,020 for 0.5-millimetre steel). Straw-pipe lengths assume 343 metres each second and straws about 0.6 centimetres wide, so they may need trimming. Veena frets are set in wax and moved by ear."
+   "Tirukkural 66, Taittiriya Upanishad 1.2 and Tao Te Ching chapter 12: the numbers match standard editions; the exact wording needs a reader of the text. The Natya Shastra date range is by the usual account and some scholars date it earlier or later; the ninth rasa, shanta, was added by later writers.",
+   "Home trials still needed: ruler pitches depend on the ruler's material and thickness (worked out for a 2-millimetre plastic ruler: about 90, 360 and 1,400 hertz at 8, 4 and 2 centimetres; for a 0.5-millimetre steel one: 64, 255 and 1,020). Straw-pipe lengths assume 343 metres each second and straws about 0.6 centimetres wide, so they may need trimming. Veena frets are set in wax and moved by ear, so they match the paper strip only roughly."
   ],
   "flashcard_words": [
    "octave",
@@ -1204,7 +1200,7 @@
     {
      "id": "a2s1",
      "mins": 10,
-     "do": "Cut a paper strip 60 centimetres long, or tape two sheets of paper end to end. Draw a line at 0 and at 60 centimetres. This is a pretend string. Mark the first step at 56.6 centimetres. Mark the next at 53.5 and the next at 50.5, measuring each from the left end.",
+     "do": "Cut a paper strip 60 centimetres long, or tape two sheets of paper end to end. Draw a line at 0 and at 60 centimetres. This is a pretend string. The 0 end is the bridge and the 60 end is the nut. Each mark shows how much string is left to shake. Mark the first step at 56.6 centimetres. Mark the next at 53.5 and the next at 50.5, measuring each from the left end.",
      "say": "Each step makes the string a little shorter. How do you think the steps compare in size?",
      "kid": "Make a 60 centimetre paper string. Mark the first three steps.",
      "adult": false,
@@ -1237,7 +1233,7 @@
     {
      "id": "a2s3",
      "mins": 5,
-     "do": "If you have a veena, guitar or ukulele, measure the distance from the nut to each fret and compare with your strip. Then say what the steps would be if a string was 120 centimetres.",
+     "do": "If you have a veena, guitar or ukulele, measure the distance from the bridge to each fret and compare with your strip. Real strings are longer than 60 centimetres, so compare fractions of the string: the first fret should leave about 94 hundredths of it. Then say what the steps would be if a string was 120 centimetres.",
      "say": "Each step multiplies the pitch by the same number. Which number?",
      "kid": "Compare your strip with a real instrument if you have one.",
      "adult": false,

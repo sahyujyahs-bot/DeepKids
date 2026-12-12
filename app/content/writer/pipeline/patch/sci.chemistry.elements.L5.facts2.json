@@ -1,0 +1,45 @@
+{
+ "unit": "sci.chemistry.elements.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Helium was found in the Sun before it was found on Earth. On 18 August 1868 there was a total solar eclipse. The French astronomer Pierre Janssen stood in Guntur, in what is now Andhra Pradesh. He saw a bright yellow line at the Sun's edge that no known element made. Later that year, Norman Lockyer in England saw the same line. It was named after Helios, the Sun, and was found on Earth in 1895."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1914 Giuseppe Oddo in Italy measured the amounts of the elements in rocks and meteorites. In 1917 William Harkins in the USA did the same. For many neighbours, the even-numbered one is more common. Oxygen (8) is more plentiful than nitrogen (7) or fluorine (9). Iron (26) is more plentiful than manganese (25) or cobalt (27). One reason is that stars build many elements by adding helium nuclei, two protons at a time. Another is that nuclei with paired protons and neutrons tend to hold together well. Scientists still discuss how much each one counts."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In your element cards, you left a gap, and the neighbours told you what the missing card would say. Mendeleev did this for germanium in 1871, with a weight near 72 and a density near 5.5. Fifteen years later Winkler found germanium, and its real values are 72.6 and 5.3. So a pattern can describe what has not yet been seen. Seeing is not the only way of knowing."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Copy the facts from here for the child, or let the child read them. H hydrogen 1.0, gas that burns. He helium 4.0, gas that does nothing. Li lithium 6.9, soft metal that reacts hard with water. Be beryllium 9.0, light hard metal. B boron 10.8, hard brown solid. C carbon 12.0, black or clear solid. N nitrogen 14.0, gas that does little. O oxygen 16.0, gas we breathe. F fluorine 19.0, pale gas that attacks metals. Ne neon 20.2, gas that does nothing. Na sodium 23.0, soft metal that reacts hard with water. Mg magnesium 24.3, light metal that burns bright. Al aluminium 27.0, light shiny metal. Si silicon 28.1, density 2.33, hard grey solid. P phosphorus 31.0, white phosphorus is a solid that catches fire easily. S sulphur 32.1, yellow solid. Cl chlorine 35.5, pale gas that attacks metals. K potassium 39.1, soft metal that reacts hard with water. Ar argon 39.9, gas that does nothing. Ca calcium 40.1, metal that reacts gently with water. Ga gallium 69.7, density 5.91, soft metal that melts in the hand. As arsenic 74.9, density 5.73, brittle grey solid. Sn tin 118.7, density 7.29, soft silvery metal. Write the germanium card yourself in secret, while the child is out of the room: Ge germanium 72.6, density 5.32, brittle grey solid. Elements are only read about, never tested, at home."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Indra's net, as the Huayan school read the Avatamsaka (Flower Garland) Sutra"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not seen on a page this pass (known from standard histories): Meyer 1870, Chancourtois 1862, the Chemical Society question to Newlands in 1866, Dirac 1929, the heavy-atom limits near 137 and 170 protons, Perey 1939 and the 1996 francium trap. Checked: Janssen at Guntur on 18 August 1868 and Lockyer, Winkler's germanium (Mendeleev predicted about 72, 5.5 and below 100 degrees; Winkler's own 1886 and 1887 figures differ a little from the modern 72.6 and 5.32, so the unit now says 'real values'), gallium's density story (4.7 then 5.9), Newlands 1865 and the 1887 Davy Medal, Janet 1928, Hall and Heroult 1886, Oddo 1914 and Harkins 1917, Bartlett 1962, and the IUPAC 2021 report on group 3 (provisional and a compromise, as the text says).",
+    "Indian metalwork checked on pages: wootz and ukku (the word is traced to Dravidian urukku and ukku), Kodumanal, Aranmula (copper and tin), Bidri (mostly zinc with a little copper, blackened and inlaid with silver), the Iron Pillar (about 1,600 years old, Chandragupta II). Sources still differ on when zinc distilling began at Zawar (one page says zinc work at least as early as 750 BCE; the text says from at least about the 12th century CE, with some evidence much earlier). A reader of the Kodumanal reports should confirm 'more than two thousand years ago'.",
+    "Texts: Taittiriya Upanishad 2.1.1 and Chandogya Upanishad 6.2.1 to 6.2.2 checked against translations. Indra's net (Avatamsaka and Huayan) and the Samkhya and Vaisheshika five great elements need a reader of the text.",
+    "Home trials not yet done: the time to copy 24 cards, the bar graph scale of 25 picometres to a centimetre, and the tube wrap (a tube 2.5 centimetres across gives about 8 centimetres round)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The main investigation uses about 30 paper cards, each with the name, symbol, atomic weight, colour, state at room temperature, density and a one-line habit of an element from hydrogen to calcium and a few more, including silicon, gallium, germanium, arsenic and tin. The child lays them out in order of weight, spots the repeat after eight, folds them into rows, then takes away the germanium card and predicts its weight and density from the four neighbours. The data for the neighbours are silicon 28.1 and 2.33, gallium 69.7 and 5.91, arsenic 74.9 and 5.73, and tin 118.7 and 7.29, for weight and density in grams for each cubic centimetre. The average of the four is 72.9 for weight and 5.3 for density, and germanium's real values are 72.6 and 5.32. It needs only paper and scissors, no chemicals and no electricity, and works in any flat in any season. The child does not know beforehand how close the prediction will be. A parent should know that the experiments with sodium, potassium and halogens are described but are never done at home or by children. Written on paper and worked out by program, not yet tried at home. The card investigation needs about 24 hand-written cards, so allow 10 minutes for copying. Fact check 12 Dec 2026: 31 items checked: 21 fine, 5 corrected, 3 softened, 0 removed, 2 still unverified. Checked on web pages: Moseley (missing numbers 43, 61, 72, 75 and his death at 27), Perey and francium (joined 1929 aged 19, technical diploma, 1939 aged 29, named for France), francium trapping and its amount in the crust (about 28 grams), and Zawar. Corrected: the atom sizes were radii and are now labelled so, the pair errors in the density guess (about half a unit and not a tenth), the Franck and Hertz claim for ionisation energies (removed), the francium trap (a few thousand atoms in 1996, not hundreds of thousands), and aluminium before 1886 (a costly rarity, not impossible). Softened: Zawar's date, the Samkhya date, and 'the main reason' for mercury being liquid. The germanium average of the four neighbours is 72.85 and 5.315 against the real 72.6 and 5.32, and every sum and answer key was recomputed by program. A mercury safety line was added. Second fact check (12 Dec 2026): 38 confirmed, 3 corrected, 2 softened, 6 left."
+  }
+ ]
+}

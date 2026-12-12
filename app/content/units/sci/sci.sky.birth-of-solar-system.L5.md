@@ -173,7 +173,7 @@ The inner disc held very little solid material. Embryos grew to about the size o
 - e.g. A clock in the rocks: hafnium-182 turns into tungsten-182 with a half-life of about 9 million years. The tungsten in a planet's rock shows how early its metal core formed.
 - e.g. In Earth masses: Earth 1, Venus 0.82, Mars 0.11, Mercury 0.055.
 - e.g. Mercury is only 0.055 Earth masses but about 70 percent of it is iron, a puzzle that crashes may help to explain.
-- **Nicolas Dauphas and Ann Pourmand, in 2011:** Hafnium and tungsten clocks in Mars rocks show that Mars formed within about 2 to 4 million years. That is far faster than the Earth, so Mars looks like a leftover early embryo.
+- **Nicolas Dauphas and Ann Pourmand, in 2011:** Hafnium and tungsten clocks in Mars rocks show that Mars grew to about half its size in about 2 million years or less. That is far faster than the Earth, so Mars looks like a leftover early embryo.
 - **Kevin Walsh and colleagues, in 2011, using computer models of Jupiter's early movements:** Jupiter may have moved in and out early on, clearing material from the Mars region and leaving Mars small. This is the Grand Tack idea, and it is still being tested.
 ### Meteorites sort into two families that never mixed, and Jupiter may have been the wall · *idea*
 **Definition:** Meteorites from asteroids fall into two groups with different mixes of isotopes, called non-carbonaceous and carbonaceous. They seem to come from two separate regions of the early disc.
