@@ -29,31 +29,63 @@ function dayFitNote() {
   if (!f.n || f.need <= f.have) return "";
   return `<div class="needai"><span class="lk">⏰</span><div><b>The day is too short for this plan.</b><p class="sm">On ${DAYFULL[f.w]}s, ${f.n} subject${f.n > 1 ? "s" : ""} and the warm-up make ${hmTxt(f.need)} of study. Your day runs ${dayDefaults().start} to ${dayDefaults().endAt}; after lunch and breaks that leaves ${hmTxt(Math.max(0, f.have))}. Shorten the time for some subjects, spread them over more days, or end the day later.</p></div></div>`;
 }
-// The times of the day (Parent profile): the seven days, all picked to start with. The times shown and changed are for the
-// days that are picked: all seven change the usual day, fewer change just those days.
-const dtSel = () => (ui.dtsel && ui.dtsel.length ? ui.dtsel : [1, 2, 3, 4, 5, 6, 0]);
-// the week at a glance: the days that share times, each group a button that picks those days to edit
-function dtSummary() {
+/* Your day (Parent settings). The week is split into groups of days that share their times; the groups are the tabs. At
+   the start all seven days are one group on the usual times. Edit one group: pick its days and set its times; the days
+   left out become their own group on the usual times. Up to seven groups, one for each day. */
+const WK = [1, 2, 3, 4, 5, 6, 0];
+const dayWk = (wd) => ({ ...dayDefaults(), ...((S.dayW || {})[wd] || {}) });
+function dayGroups() {
   const G = new Map();
-  [1, 2, 3, 4, 5, 6, 0].forEach((d) => {
-    const t = { ...dayDefaults(), ...((S.dayW || {})[d] || {}) },
-      k = DTF.map(([f]) => t[f]).join("|");
-    G.set(k, { t, days: [...(G.get(k)?.days || []), d] });
+  WK.forEach((d) => {
+    const t = dayWk(d),
+      k = DTF.map(([f]) => t[f]).join("|"),
+      g = G.get(k) || { days: [], t };
+    g.days.push(d);
+    G.set(k, g);
   });
-  if (G.size < 2) return "";
-  return `<div class="col" style="gap:6px">${[...G.values()].map(({ t, days }) => `<button type="button" class="link xs self-start" data-act="dtgroup" data-d="${days.join(",")}">${days.map((d) => DAYN[d]).join(", ")}: lessons ${clock(toMins(t.start))}, lunch ${clock(toMins(t.lunch))}, end ${clock(toMins(t.endAt))}</button>`).join("")}</div>`;
+  return [...G.values()];
+}
+// "Mon–Fri", "Sat, Sun", "Mon, Wed–Fri"
+function daysName(L) {
+  const o = WK.filter((d) => L.includes(d)),
+    runs = [];
+  o.forEach((d) => {
+    const r = runs[runs.length - 1];
+    r && WK.indexOf(d) === WK.indexOf(r[r.length - 1]) + 1 ? r.push(d) : runs.push([d]);
+  });
+  return runs.map((r) => (r.length > 2 ? `${DAYN[r[0]]}–${DAYN[r[r.length - 1]]}` : r.map((d) => DAYN[d]).join(", "))).join(", ");
 }
 function dayTimesCard() {
-  const sel = dtSel(),
-    cur = { ...dayDefaults(), ...((S.dayW || {})[sel[0]] || {}) },
+  const G = dayGroups(),
+    ed = ui.dg,
+    i = Math.min(ui.dgTab || 0, G.length - 1),
+    g = G[i],
+    days = ed ? ed.days : g.days,
+    t = ed ? ed.t : g.t,
+    alarm = ed ? ed.alarm : !!(S.alarm || {}).on,
+    off = ed ? "" : " disabled",
     field = ([f, l, ty, opts]) =>
-      `<div class="field"><label>${l}</label>${ty === "time" ? `<input class="inp" type="time" data-dt="${f}" value="${cur[f]}">` : `<select class="inp" data-dt="${f}">${opts.map((x) => `<option value="${x}" ${+cur[f] === x ? "selected" : ""}>${x} min</option>`).join("")}</select>`}</div>`;
-  return `<div class="sech"><h3>Your day</h3><span class="xs muted">Pick the days, then set the times for them</span></div>
-   <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${sel.includes(d)}" data-act="dtday" data-d="${d}">${DAYN[d]}</button>`).join("")}</div>
-   <p class="xs muted">${sel.length === 7 ? "Editing every day." : "Editing " + [1, 2, 3, 4, 5, 6, 0].filter((d) => sel.includes(d)).map((d) => DAYFULL[d]).join(", ") + " only."}</p>
-   ${dtSummary()}
-   <div class="fgrid">${DTF.map(field).join("")}</div>
-   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" data-alarm="on" ${(S.alarm || {}).on ? "checked" : ""}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>`;
+      `<div class="field"><label>${l}</label>${ty === "time" ? `<input class="inp" type="time" data-dg="${f}" value="${t[f]}"${off}>` : `<select class="inp" data-dg="${f}"${off}>${opts.map((x) => `<option value="${x}" ${+t[f] === x ? "selected" : ""}>${x} min</option>`).join("")}</select>`}</div>`;
+  return `<div class="sech"><h3>Your day</h3>${ed ? `<button class="link sm" data-act="dgcancel">Cancel</button>` : `<button class="btn sm soft" data-act="dgedit">${icon("edit")}Edit</button>`}</div>
+   ${G.length > 1 ? `<div class="row chips">${G.map((x, n) => `<button class="chip" aria-pressed="${n === i}" data-act="dgtab" data-i="${n}"${ed ? " disabled" : ""}>${daysName(x.days)}</button>`).join("")}</div>` : ""}
+   <div class="dpick">${WK.map((d) => `<button aria-pressed="${days.includes(d)}" data-act="dgday" data-d="${d}"${ed ? "" : " disabled"}>${DAYN[d]}</button>`).join("")}</div>
+   ${ed ? `<p class="xs muted">Pick the days this group covers. The days you leave out get their own group, on the usual times.</p>` : ""}
+   <div class="fgrid dgrow">${DTF.map(field).join("")}</div>
+   <label class="toggle" style="box-shadow:none;padding:0"><input type="checkbox" data-dgalarm ${alarm ? "checked" : ""}${off}><span><b class="h4">Wake-up alarm</b><br><span class="xs muted">Rings only while the app is open on this phone.</span></span></label>`;
+}
+// Save: this group takes the picked days and times; days it gave up start a group of their own on the usual times
+function dgApply() {
+  const { days, t, alarm, orig } = ui.dg,
+    W = {};
+  WK.forEach((d) => (W[d] = dayWk(d)));
+  orig.filter((d) => !days.includes(d)).forEach((d) => (W[d] = { ...DEF_DAY, wake: "06:30" }));
+  days.forEach((d) => (W[d] = { ...t }));
+  S.dayW = W;
+  const { wake, ...rest } = W[1];
+  S.day = rest;
+  S.alarm = { ...(S.alarm || {}), on: alarm, time: wake };
+  ui.dg = null;
+  ui.dgTab = Math.max(0, dayGroups().findIndex((x) => x.days.includes(days[0])));
 }
 /* add by hand: what kind, whose, when, and how it repeats */
 const QREP = {
@@ -230,27 +262,25 @@ function trackApply(d) {
   obBuild(true);
   render();
 }
-// the subjects as chips to add or leave out, then one card for each subject that is on: its class, hours a day and days
+// one card for each subject: add it or leave it out, and when it is on, its class, hours a day and days right there
 function subjectsCard() {
   const word = obLvlWord({ board: S.board }),
-    chips = visSubj(S.board)
+    cards = visSubj(S.board)
       .map((k) => {
-        const open = subjOpen(S.board, boardsOn(), k);
-        return `<button class="chip subjchip ${subjClass(k)}${open ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${open ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`;
-      })
-      .join(""),
-    cards = S.subjects
-      .filter((k) => subjOpen(S.board, boardsOn(), k))
-      .map((k) => {
+        const open = subjOpen(S.board, boardsOn(), k),
+          on = S.subjects.includes(k),
+          st = S.board === "waldorf" ? "" : subjState(S.board, boardsOn(), k)[0],
+          head = `<div class="sech"><div style="min-width:0"><h4>${SUBJ[k]}</h4>${st && st !== "Opening soon" ? `<span class="xs muted">${esc(st)}</span>` : ""}</div>${open ? `<button class="btn sm ${on ? "" : "soft"}" aria-pressed="${on}" data-act="subtog" data-s="${k}">${on ? "✓ Added" : "+ Add"}</button>` : `<span class="pill">Opening soon</span>`}</div>`;
+        if (!on || !open) return `<div class="card subjset ${subjClass(k)}">${head}</div>`;
         const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), k)).length ? boardClasses(boardsOn(), k) : [1, 2, 3, 4, 5],
           l = S.levels[k],
           cur = schedule(k).filter((x) => x.u.level === l);
-        return `<div class="card subjset ${subjClass(k)}"><h4>${SUBJ[k]}</h4><div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
+        return `<div class="card subjset ${subjClass(k)}">${head}<div class="row chips lvlrow">${L.map((n) => `<button type="button" class="chip lvlchip" aria-pressed="${l === n}" data-act="lvlset" data-s="${k}" data-l="${n}" aria-label="${word} ${n}"><b>${word} ${n}</b></button>`).join("")}</div>
      <div class="row"><select class="inp" style="width:auto;height:40px" id="hpd-${k}" data-hpd="${k}" aria-label="${SUBJ[k]} hours a day">${[0.25, 0.5, 0.75, 1, 1.5, 2, 3].map((v) => `<option value="${v}" ${hpdOf(k) === v ? "selected" : ""}>${v} h a day</option>`).join("")}</select><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((dd) => `<button aria-pressed="${daysOf(k).includes(dd)}" data-act="day" data-s="${k}" data-d="${dd}">${DAYN[dd]}</button>`).join("")}</div></div>
      <p class="xs muted">${cur.length} lesson days left at this ${word.toLowerCase()}${cur.length ? `, finishing around ${fmt(cur[cur.length - 1].date)}` : ""}</p></div>`;
       })
       .join("");
-  return `<section class="sec" id="paceSec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${chips}</div>${cards ? `<div class="col" style="gap:12px">${cards}</div>` : ""}</section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
+  return `<section class="sec" id="paceSec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Add a subject, then set its class, time and days</span></div><div class="col" style="gap:12px">${cards}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
 }
 // one to-do: tick it, send it to tomorrow, or remove it
 const tdRow = (t) => {
@@ -2140,16 +2170,29 @@ Object.assign(ACT, {
     ui.qzv = null;
     openSheet({ mode: "quizz" });
   },
-  dtgroup(b) {
-    ui.dtsel = b.dataset.d.split(",").map(Number);
+  dgedit() {
+    const g = dayGroups()[Math.min(ui.dgTab || 0, dayGroups().length - 1)];
+    ui.dg = { days: [...g.days], orig: [...g.days], t: { ...g.t }, alarm: !!(S.alarm || {}).on };
+    sfx("tap");
+    render();
+    ui.pdirty = true;
+    document.querySelector('[data-act="psave"]')?.removeAttribute("disabled");
+  },
+  dgcancel() {
+    ui.dg = null;
+    sfx("flip");
+    render();
+  },
+  dgtab(b) {
+    ui.dgTab = +b.dataset.i;
     sfx("tap");
     render();
   },
-  dtday(b) {
+  dgday(b) {
     const d = +b.dataset.d,
-      sel = new Set(dtSel());
-    sel.has(d) ? sel.size > 1 && sel.delete(d) : sel.add(d);
-    ui.dtsel = [1, 2, 3, 4, 5, 6, 0].filter((x) => sel.has(x));
+      L = new Set(ui.dg.days);
+    L.has(d) ? L.size > 1 && L.delete(d) : L.add(d);
+    ui.dg.days = WK.filter((x) => L.has(x));
     sfx("tap");
     render();
   },

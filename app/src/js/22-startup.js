@@ -357,7 +357,7 @@ document.addEventListener("change", async (e) => {
   if (t.dataset.over) {
     S.dayOver = {
       ...(S.dayOver || {}),
-      [t.dataset.over]: { ...((S.dayOver || {})[t.dataset.over] || {}), start: t.value },
+      [t.dataset.over]: { ...((S.dayOver || {})[t.dataset.over] || {}), [t.dataset.of || "start"]: t.value },
     };
     S.updatedAt = Date.now();
     save();
@@ -443,7 +443,6 @@ document.getElementById("sheetClose").onclick = () => {
 };
 sheet.addEventListener("close", () => {
   if (sheet.open) return;
-  ui.phelp = null;
   sheet.className = "sheet";
   if (!isPage()) ui.sheet = null; // a page opened from a sheet stays; the sheet only closed under it
   render();
@@ -500,28 +499,14 @@ document.addEventListener("input", (e) => {
 });
 document.addEventListener("change", (e) => {
   const t = e.target;
-  if (t.dataset.dt) {
-    const f = t.dataset.dt,
-      v = t.type === "time" ? t.value : +t.value,
-      sel = dtSel();
+  if (t.dataset.dg && ui.dg) {
+    const v = t.type === "time" ? t.value : +t.value;
     if (!v && t.type === "time") return;
-    if (sel.length === 7) {
-      // every day: the usual day changes, and no weekday keeps an older time for it
-      if (f === "wake") S.alarm = { ...(S.alarm || { on: false }), time: v };
-      else {
-        const { wake, ...rest } = dayDefaults();
-        S.day = { ...rest, ...(S.day || {}), [f]: v };
-      }
-      S.dayW = Object.fromEntries(
-        Object.entries(S.dayW || {}).map(([w, o]) => [w, Object.fromEntries(Object.entries(o).filter(([k]) => k !== f))]),
-      );
-    } else {
-      const W = { ...(S.dayW || {}) };
-      sel.forEach((w) => (W[w] = { ...(W[w] || {}), [f]: v }));
-      S.dayW = W;
-    }
-    sfx("tap");
-    commit();
+    ui.dg.t[t.dataset.dg] = v;
+    return;
+  }
+  if (t.dataset.dgalarm !== undefined && ui.dg) {
+    ui.dg.alarm = t.checked;
     return;
   }
   if (t.dataset.rfe) {
@@ -1030,3 +1015,11 @@ document.addEventListener(
   },
   true,
 );
+
+// the Save button of the parent page comes alive on the first change
+document.addEventListener("input", (e) => {
+  if (e.target.closest?.(".pform") && !ui.dg) {
+    ui.pdirty = true;
+    document.querySelector('[data-act="psave"]')?.removeAttribute("disabled");
+  }
+});

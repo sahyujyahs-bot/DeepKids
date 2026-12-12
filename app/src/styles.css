@@ -2645,14 +2645,6 @@ dialog.mini::backdrop {
   min-width: 0;
 }
 /* a subject chip also says what the subject holds: that long line wraps inside the chip on a narrow phone */
-.chip.subjchip {
-  display: inline-block;
-  white-space: normal;
-  height: auto;
-  min-height: var(--tap);
-  padding-block: 6px;
-  text-align: left;
-}
 .chip.xs {
   white-space: normal;
   max-width: 100%;
