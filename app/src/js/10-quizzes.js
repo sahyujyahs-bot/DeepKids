@@ -49,6 +49,10 @@ function qBank(u) {
 }
 function learnedUnits() {
   const ks = new Set([
+    // a DeepKids unit counts once any part of it is done, even if the whole unit is not
+    ...Object.keys(DATA.units || {})
+      .filter((id) => fxStates(id).some((x) => x === "done"))
+      .map((id) => "unit|" + id),
     ...S.log.map((l) => l.key),
     ...Object.keys(S.progress || {}).filter(
       (k) => (S.progress[k].sessions || 0) > 0 || rank[S.progress[k].status] >= 2,
@@ -296,7 +300,7 @@ function qCard(q, state) {
 function quizPool(s, focus) {
   const M = lastAnswers(),
     U = learnedUnits().filter((u) => s === "all" || u.subj === s),
-    B = U.flatMap(qBank),
+    B = U.flatMap(qBankOf),
     g = Object.fromEntries(U.map((u) => [u.k, masteryOf(u, M)]));
   if (focus === "not") return B.filter((q) => g[q.k] === "not");
   if (focus === "even") return B;
@@ -310,14 +314,42 @@ function lvqOffer() {
   if (!L.length) return "";
   return `<section class="card"><b class="h5">Check ${esc(S.child || "your child")}'s level</b><p class="sm">A 2-minute quiz per subject. It finds the class your child is at now, so the plan starts in the right place.</p>${r ? `<p class="sm"><b>${SUBJ[r.s]}: Class ${r.lvl}.</b> ${r.lvl === S.levels[r.s] ? "That's the class the plan already uses." : `The plan uses Class ${S.levels[r.s]}.`}</p>${r.lvl !== S.levels[r.s] ? `<button class="btn sm" data-act="lvqset" data-s="${r.s}" data-l="${r.lvl}">Use Class ${r.lvl} for ${SUBJ[r.s]}</button>` : ""}` : ""}<div class="row">${L.map((s) => `<button class="btn soft sm" data-act="lvq" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></section>`;
 }
+// the questions of a DeepKids unit's finished parts (a quiz part, a worksheet), loaded once when the quiz page opens
+const qBankOf = (u) => (rfIsDk(u.k) ? ui.dkq?.[u.k] || [] : qBank(u));
+function dkqLoad() {
+  ui.dkq = ui.dkq || {};
+  learnedUnits()
+    .filter((u) => rfIsDk(u.k) && !(u.k in ui.dkq))
+    .forEach((u) => {
+      ui.dkq[u.k] = [];
+      fxLoad(u.k.slice(5)).then(
+        (X) => {
+          const id = u.k.slice(5),
+            P = DATA.units?.[id]?.parts || [],
+            St = fxStates(id),
+            ok = (p) => St[P.indexOf(p)] === "done",
+            doneParts = P.filter(ok);
+          ui.dkq[u.k] = rfDkQuestions(X, u.k).filter((q) => {
+            const kk = q.fx || "";
+            if (kk.startsWith("quiz.")) return doneParts.some((p) => p[2] === "quiz");
+            const w = kk.split(".")[1];
+            return doneParts.some((p) => p[2] === "worksheets" && (p[0] === w || p[0].endsWith(w)));
+          });
+          if (ui.sheet?.mode === "quizz") renderSheet();
+        },
+        () => {},
+      );
+    });
+}
 function quizzView() {
   setSheetTitle("Quick quiz");
+  dkqLoad();
   if (ui.lvq) return lvqCard(ui.lvq, 'data-act="lvqa" data-v');
   if (ui.qrun) return quizRunView();
   if (ui.qzv) return quizPastView();
   const Z = (ui.qz = ui.qz || { s: "all", by: "n", n: 10, m: 10, focus: "mix" }),
     U = learnedUnits(),
-    cnt = (s) => U.filter((u) => s === "all" || u.subj === s).flatMap(qBank).length,
+    cnt = (s) => U.filter((u) => s === "all" || u.subj === s).flatMap(qBankOf).length,
     L = masteryLists(),
     seg = (key, vals, lab) =>
       `<div class="seg">${vals.map((v) => `<button aria-pressed="${Z[key] === v}" data-act="qzset" data-key="${key}" data-v="${v}">${lab(v)}</button>`).join("")}</div>`;

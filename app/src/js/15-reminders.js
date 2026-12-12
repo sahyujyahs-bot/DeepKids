@@ -18,7 +18,12 @@ const remDue = (e) => e.date === today && !!e.start && toMins(e.start) <= nowMin
 const remTodos = () => (S.todos || []).filter((t) => !t.done && (!t.date || t.date <= today));
 const REMSHOP = ["tomorrow", "week", "next"];
 const remShop = () => REMSHOP.map((r) => [r, shopItems(r).filter((g) => !g.got).length]).filter(([, n]) => n > 0);
-const remCount = () => remEvents().filter(remDue).length + remTodos().length + remShop().length;
+// daily check-ins not yet done today (a plant growing, a multi-day part of a unit), and streams or lens moments that were
+// started and not finished: a nudge to come back to them
+const remCheckins = () =>
+  [...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)), ...fxOngoing(today).filter((e) => !(e.checks || []).includes(today))].slice(0, 6);
+const remStarted = () => startedItems().filter((x) => x.stream);
+const remCount = () => remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
 // the bell: how many things wait, and a ring when one is due
 function remBell() {
   const n = remCount();
@@ -56,11 +61,15 @@ function remView() {
     soon = E.filter((e) => !remDue(e) && !remSeen()[remKey(e)]),
     T = remTodos(),
     P = remShop(),
+    CK = remCheckins(),
+    ST = remStarted(),
     block = (title, html) =>
       `<section class="sec"><div class="sech"><h3 class="fs5">${title}</h3></div>${html}</section>`;
-  if (!due.length && !T.length && !P.length && !soon.length)
+  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length)
     return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
   return `${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
+   ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
+   ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
    ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
    ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="fs6">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
    ${soon.length ? block("Coming up this week", soon.map(evRow).join("")) : ""}`;
