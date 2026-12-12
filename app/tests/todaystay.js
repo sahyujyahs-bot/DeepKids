@@ -166,6 +166,18 @@ const { chromium } = require("playwright");
     }
     await p.close();
   }
+  // 6. the Profile menu on a phone: its rows have a gap between them, not stuck together
+  {
+    const p = await open({ ...base, unschool: true });
+    await p.evaluate("openSheet({ mode: 'profile' })");
+    await p.waitForSelector(".profnav .menurow");
+    const gaps = await p.evaluate(() => {
+      const R = [...document.querySelectorAll(".profnav .menurow")].map((e) => e.getBoundingClientRect());
+      return R.slice(1).map((r, i) => Math.round(r.top - R[i].bottom));
+    });
+    if (!gaps.length || gaps.some((g) => g < 8)) bad.push("the Profile menu rows touch: gaps " + gaps);
+    await p.close();
+  }
   await b.close();
   console.log(bad.length ? "todaystay FAIL\n" + bad.join("\n") : "todaystay ok");
   process.exit(bad.length ? 1 : 0);

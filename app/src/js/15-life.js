@@ -433,7 +433,7 @@ function profileView() {
   const wide = WIDEMQ.matches,
     k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
   setSheetTitle(k ? PROF[k][0] : "Profile");
-  if (!k) return profMenu("");
+  if (!k) return `<div class="profnav">${profMenu("")}</div>`;
   const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
