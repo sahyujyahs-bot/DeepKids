@@ -1,10 +1,18 @@
 {
+ "expl.12": {
+  "src": "media/img/sci.states.gas-laws.L5/expl.12.webp",
+  "drawn": true
+ },
  "expl.13": {
   "src": "media/img/sci.states.gas-laws.L5/expl.12.webp",
   "drawn": true
  },
  "expl.3": {
   "src": "media/img/sci.states.gas-laws.L5/expl.3.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.states.gas-laws.L5/expl.7.webp",
   "drawn": true
  },
  "setup.e1.0": {
