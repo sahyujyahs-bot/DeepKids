@@ -257,9 +257,9 @@ Spectra tell what glowing and absorbing matter is made of. They cannot name some
 ## Roots
 We have been learning how the colours in a light tell what its source is made of. Now we ask what that tells us about knowing, about ourselves and about the world.
 
-**Deep truth.** In the Disc Spectrum Survey, a coloured wrapper hidden over the torch left a dark gap in the band of colours. You could name the hidden wrapper from the gap alone. The Sun's outer gas leaves dark lines in sunlight in the same way, and they name its elements. In both cases the part that was missing carried the news. So a gap can tell as much as a glow.  
+**Deep truth.** In the Disc Spectrum Survey, a coloured wrapper hidden over the torch should leave a dark gap in the band of colours, so you can name the hidden wrapper from the gap alone. The Sun's outer gas leaves dark lines in sunlight in the same way, and they name its elements. In both cases the part that was missing carried the news. So a gap can tell as much as a glow.  
 *Habit it breaks:* We treat 'something there' as information and 'nothing there' as a blank. We look at the bright part of a picture and skip the dark part. The dark lines show that an absence has a shape, and the shape belongs to whatever made it.  
-*Evidence:* With the wrapper hidden, the band on the disc lost one stretch of colours, and a different wrapper took a different stretch. Fraunhofer's dark D pair in sunlight sits exactly where glowing sodium gives its bright yellow pair.
+*Evidence:* With the wrapper hidden, the band on the disc should lose one stretch of colours, and a different wrapper should take a different stretch. Fraunhofer's dark D pair in sunlight sits exactly where glowing sodium gives its bright yellow pair.
 
 - *who am i:* The calcium in your bones and the iron in your blood give the same lines as the calcium and iron in the Sun. You are made of the elements that the stars show in their light. When you read a star's spectrum, matter of one kind is reading matter of the same kind.
 - *what is life:* A leaf lives by taking in red and blue light and letting green go. The green you see is what the leaf did not keep. Every living being can be known partly by what they take from the world and what they let pass.

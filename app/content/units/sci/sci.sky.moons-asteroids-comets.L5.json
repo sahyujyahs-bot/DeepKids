@@ -40,7 +40,7 @@
    "concept": "Ganymede is wider than the planet Mercury, and makes its own magnetic field",
    "status": "defined",
    "definition": "Ganymede is the largest moon in the solar system, 5,268 kilometres wide. It is the only moon known to make its own magnetic field.",
-   "description": "Ganymede goes round Jupiter once in about 7 days. It is 5,268 kilometres wide. The planet Mercury is 4,879 kilometres wide, so this moon is wider than a planet. Yet Ganymede has less than half of Mercury's mass, because it is about half ice and half rock, and ice is light. In 1996 the spacecraft Galileo flew close by. Its magnetometer, an instrument that measures magnetism, found that Ganymede has a magnetic field of its own. A team led by the physicist Margaret Kivelson made the finding. A magnetic field of this kind needs liquid metal moving deep inside. So this icy moon has a hot iron core.",
+   "description": "Ganymede goes round Jupiter once in about 7 days. It is 5,268 kilometres wide. The planet Mercury is 4,879 kilometres wide, so this moon is wider than a planet. Yet Ganymede has less than half of Mercury's mass, because it is about half ice and half rock, and ice is light. In 1996 the spacecraft Galileo flew close by. Its magnetometer, an instrument that measures magnetism, found that Ganymede has a magnetic field of its own. A team led by the physicist Margaret Kivelson made the finding. A magnetic field of this kind needs liquid metal moving deep inside. So this icy moon probably has a hot, partly liquid iron core.",
    "examples": [
     "If Ganymede went round the Sun and not round Jupiter, it would be counted as a planet.",
     "Ganymede has auroras, glows in its thin gas steered by its magnetic field, like the polar lights of the Earth.",
@@ -102,7 +102,7 @@
    "definition": "Titan is Saturn's largest moon, 5,150 kilometres wide. It has an atmosphere thicker than the Earth's, made mostly of nitrogen with some methane.",
    "description": "Titan was found by the Dutch astronomer Christiaan Huygens in 1655. It is the second largest moon, a little smaller than Ganymede. In 1944 Gerard Kuiper spread Titan's light into its colours and found the dark lines of methane, the main gas in cooking gas pipes. So this moon had air. The air is so hazy that no ordinary camera can see the ground. It is mostly nitrogen, as the Earth's air is. At the surface it presses about one and a half times as hard as the air in your room. The temperature there is about minus 179 degrees Celsius. On 14 January 2005 a probe named Huygens parachuted down and landed. It is the most distant landing ever made.",
    "examples": [
-    "Titan's gravity is weak and its air is thick, so a person with wings strapped to their arms could fly there by flapping.",
+    "Titan's gravity is weak and its air is thick, so flying is much easier there than on the Earth. Some scientists have worked out that a person with large wings might even fly by flapping.",
     "The Huygens probe took about two and a half hours to float down, and sent pictures of rounded pebbles of ice on a damp plain.",
     "NASA plans to send Dragonfly, a flying machine with eight rotors, to Titan. Its launch is planned for 2028."
    ],
@@ -118,7 +118,7 @@
    "description": "On the Earth, water rises as vapour, makes clouds, rains and runs back to the sea. Titan is the only other place known where a liquid does this today. It is far too cold for liquid water. Water there is ice as hard as rock, and makes the hills and pebbles. But at minus 179 degrees Celsius, methane can be a gas, a liquid or a solid, as water can on the Earth. The spacecraft Cassini mapped Titan by radar through the haze. It found river valleys with branches, and hundreds of lakes near the north pole. The largest sea, Kraken Mare, is about as large as the Caspian Sea, the largest lake on the Earth.",
    "examples": [
     "Titan's raindrops are thought to be larger than the Earth's and to fall about as slowly as snow, because the gravity is weak and the air is thick.",
-    "Radar showed sunlight-like glints from the seas, smooth as a mirror, with waves only a few millimetres high.",
+    "Cassini's infrared camera saw sunlight glint off a Titan sea, smooth as a mirror, and radar found waves only a few millimetres high.",
     "Titan also has a salty water ocean deep under its ice, by the evidence of how its shape flexes."
    ],
    "perspectives": [
@@ -511,9 +511,9 @@
   "note": "A made-up story set at Lonar Lake in Buldhana district, Maharashtra, which is real. Sharvari, Imran, Sunita tai and Dr. Anjali are imagined. What is real: the crater is about 1.8 kilometres wide and lies in Deccan lava, its water is salty and alkaline, communities of microbes live in it, the lake turned pink for a time in June 2020, and scientists found glass and shocked minerals there that only an impact makes. The story of the demon Lonasura is a local tradition, and the old Daitya Sudan temple stands in Lonar town. What it is like to be a microbe in the lake is not known to anyone.",
   "text": [
    "The path went down through teak and custard-apple trees, and the lake came up between the trunks a piece at a time. It was round. Sharvari had seen ponds and tanks, and none of them had been round like a plate.",
-   "She was ten, and she had come with her class from Aurangabad. Imran, her classmate, walked beside her counting steps. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.",
+   "She was ten, and she had come with her class from Chhatrapati Sambhajinagar. Imran, her classmate, walked beside her counting steps. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.",
    "'Why is it so round?' asked Sharvari.",
-   "'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water. The water is salty because of the demon's blood.'",
+   "'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water, and the water has been salty ever since.'",
    "'Is that true?' asked Imran.",
    "'It is what was told,' said Sunita tai. 'Somebody long ago looked at this hole and understood one thing correctly. It was not dug and it did not grow. Something struck it from above.'",
    "Dr. Anjali crouched and picked up a grey stone with holes like a sponge. 'This is lava. Every hill you crossed today is lava. It poured out six and a half crore years ago, around the time the great dinosaurs ended. For a long time geologists said this lake must be a volcano's mouth. It was a reasonable guess. It is a hole in a land made by volcanoes.'",
@@ -527,7 +527,7 @@
    "They reached the shore. The water was green and smelt a little of eggs, and the mud at the edge was crusted white.",
    "'Do not drink it,' said Sunita tai. 'It is salty and soapy. Fish from the river cannot live in the water.'",
    "'So it is dead?' asked Imran.",
-   "'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in very few other places. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'",
+   "'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in only a few other places. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'",
    "Sharvari looked across the round water at the far rim. On the worst day this place had ever had, every living being here had been burnt away. And the same day had made a home that nothing else could have made.",
    "'Was it a bad day or a good day?' she asked.",
    "'For whom?' said Sunita tai.",
@@ -555,9 +555,9 @@
  "roots": {
   "context": "We have been learning about moons with hidden seas and about the rocks that sometimes strike worlds. Now we ask what an impact tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Double Drop Crater Test, the marble made a hole and a raised rim in the same instant. The rim was made of the flour that had been in the hole. The asteroid of 6.6 crore years ago ended most dinosaurs, and the same event left room for the small mammals who became our relatives. One event did both. So 'destroying' and 'making' are two names we give to one happening, depending on where we stand.",
+   "truth": "In the Double Drop Crater Test, the marble should make a hole and a raised rim in the same instant. The rim should be made of the flour that was in the hole. The asteroid of 6.6 crore years ago ended most dinosaurs, and the same event left room for the small mammals who became our relatives. One event did both. So 'destroying' and 'making' are two names we give to one happening, depending on where we stand.",
    "habit": "We sort events into disasters and blessings, as if each event came with one label fixed to it. The crater shows the hole and the rim as one act. The label depends on which side of the rim you are looking from.",
-   "evidence": "Every crater in the tray had a rim and a ring of thrown-out yellow powder, and smoothing the rim back filled the hole. Above the iridium layer, the fossils of large dinosaurs stop, and the fossils of mammals grow more varied and larger."
+   "evidence": "Every crater in the tray should have a rim and a ring of thrown-out yellow powder, and smoothing the rim back should fill the hole. Above the iridium layer, the fossils of large dinosaurs stop, and the fossils of mammals grow more varied and larger."
   },
   "three": {
    "who_am_i": "You are a mammal, and mammals spread and grew after the impact. Your body is here partly because of a rock that fell long before any person lived. Your story includes events that looked like endings to someone else.",
@@ -652,36 +652,24 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation uses a marble: keep marbles away from children under 5, and make sure nobody's face is over the tray when the marble is dropped. Drops are made standing on the floor from no higher than the child can reach, with no climbing on chairs. Use old flour that is past eating, fine sand or kolam powder, and do not eat it afterwards: it can go to the compost or be kept for kolam. Flour dust can make some people cough, so pour gently. Never look at the Sun. No flame, no hot water, no mains electricity. The extinction is told factually and without fear. Living beings are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined, and the Lonasura tradition is told as a tradition.",
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. The main investigation uses a marble: keep marbles away from children under 5, and make sure nobody's face is over the tray when the marble is dropped. Drops are made standing on the floor from no higher than the child can reach, with no climbing on chairs. Use old flour that is past eating, fine sand or kolam powder, and do not eat it afterwards: it can go to the compost or be kept for kolam. Flour dust can make some people cough, so pour gently. Never look at the Sun. No flame, no hot water, no mains electricity. The extinction is told factually and without fear. Living beings are 'they' throughout. Never assume a family shape. The story is made up and its people are imagined, and the Lonasura tradition is told as a tradition. Fact check 12 Dec 2026: about 27 items checked. Fine after a source check: Pogson at Madras and the 1868 eclipse (Indian Academy of Sciences, IIA). Most other facts were checked against reference knowledge, not re-fetched. Worked by hand: the marble speeds (2.21, 3.13, 4.43 metres a second), the crater-width scaling (about 1.2 for each doubling), the eye-swap jumps (90, 42, 18, 6 centimetres), the scale discs (25.5, 10.5, 10.3, 9.8, 6.9, 6.2 centimetres) and the time strip lengths; all agree. Corrected or softened: Ganymede's core (probably), Titan flapping flight (now an estimate), the sunlight glint on Titan (an infrared camera, not radar), the demon's-blood line in the Lonasura retelling (removed), the school's town name (Chhatrapati Sambhajinagar), 'warmth' to 'heat', a stone-throwing spot (now a dropped ball with nobody close), and the deep truth evidence (now 'should').",
   "main_investigation": "The Double Drop Crater Test. The child fills a steel tray or deep plate with old flour, rice flour or fine dry sand to a depth of about 3 centimetres, smooths it level with a ruler without pressing down, and dusts a thin layer of turmeric or other coloured powder on top. A measuring tape is taped upright to a wall or table leg beside the tray. First the child drops a marble from 25 centimetres above the surface, lifts it out gently, and measures the crater's width from rim top to rim top. Then the child guesses: from 50 centimetres, twice as high, will the crater be twice as wide? And from 100 centimetres? The child says why. The marble is dropped three times from each of 25, 50 and 100 centimetres, because one drop can be a fluke. The surface is smoothed and dusted again between drops, and each width is written in a table. Expected: the crater should get wider with height, but by much less than double. Each doubling of the height should add roughly a fifth to a third to the width. Every crater should be round, with a raised rim and a ring or rays of white flour thrown over the yellow. Part 2: the child drops the marble at a slant by rolling it off a tilted book held at 50 centimetres, and guesses the crater's shape first. It should still be nearly round. Part 3: the child drops a second ball of about the same size and different weight, such as a ball of clay or dough, from 50 centimetres and compares. The lighter ball should make a smaller crater. Last, the child presses the rim back into one crater and sees that it fills the hole. About 30 minutes. The child does not know beforehand how the width grows. Backup: if the craters collapse or the marble buries itself, the flour is too loose or too deep, so use 2 centimetres, or switch to fine sand or rava. If the differences are too small to measure with a ruler, use a larger, heavier ball such as a steel ball bearing or a round lemon in a deeper tray, or measure across with a strip of paper and mark it.",
   "verify": [
-   "Moon counts in 2025: Saturn 274, Jupiter about 95 to 97, total above 400.",
-   "Ganymede 5,268 km, Mercury 4,879 km, Ganymede under half Mercury's mass; magnetic field found by Galileo in 1996 by Margaret Kivelson's team; JUICE launch April 2023.",
-   "Io, Europa and Ganymede's 4 to 2 to 1 step; Peale, Cassen and Reynolds's paper in March 1979; Linda Morabito's discovery days later; plume about 300 km high; 'hundreds' of active volcanoes on Io.",
-   "Europa 3,122 km, surface about minus 160 degrees Celsius, ice 15 to 25 km, ocean 60 to 150 km, about twice the Earth's ocean water; Europa Clipper launch October 2024, arrival 2030, about 50 flybys.",
-   "Jupiter's field at Europa changing about every 5.5 hours (the synodic period is about 11 hours, so check the wording); Kivelson and others, 2000.",
-   "Titan 5,150 km, found by Huygens in 1655; Kuiper 1944; pressure about 1.5 times the Earth's; minus 179 degrees Celsius; Huygens landing on 14 January 2005, descent about 2.5 hours; Dragonfly launch planned 2028; the flying-by-flapping claim.",
-   "Kraken Mare's size compared with the Caspian Sea; wave heights of a few millimetres; large, slow raindrops; McKay and Smith 2005.",
-   "Triton's backward path; Phobos about 22 km; MMX plans.",
-   "Ceres found on 1 January 1801 by Piazzi, about 940 km, about a third of the belt's mass; belt about 3% of the Moon's mass; more than ten lakh (1 million) asteroids known.",
-   "Norman Pogson's asteroid discoveries at Madras and the naming of Asia (1861); R. Rajamohan's 1988 discovery at Kavalur of the asteroid named Ramanujan.",
-   "Hayabusa2: about 5 grams from Ryugu, December 2020; OSIRIS-REx: close to 120 grams from Bennu, September 2023; amino acids in both; all five nucleobases in the Bennu sample (reported 2025); Murchison 1969; Psyche launch October 2023.",
-   "Kuiper belt 30 to 50 times the Earth-Sun distance, first object beyond Pluto found 1992; Halley's 76 years and 2061; Halley's nucleus about 15 km.",
-   "Varahamihira's comet chapter (name Ketuchara, his naming of Garga and Parashara as sources) and his date; Aristotle's Meteorology Book 1 on comets; Tycho's 1577 parallax result; Halley 1705 and the 1758 return; the Chinese record of 240 BCE.",
-   "Rosetta's arrival August 2014, Philae's landing 12 November 2014 and its bounces; comet 67P's heavy hydrogen about three times the Earth's; Earth's seas about 1 in 6,400.",
-   "Tens of tonnes of space dust each day; Chelyabinsk 15 February 2013: about 20 metres, about 30 km up, about 1,500 hurt; Tunguska 1908, about 2,000 square km; rates for 20 metre and 1 km bodies.",
-   "Lonar: 1.8 km wide, body perhaps 60 metres, age estimates from about 35,000 to about 5,70,000 years, in Buldhana district; drilling results; pink colour in June 2020 and its cause; the Lonasura tradition and the Daitya Sudan temple.",
-   "Typical impact speed about 20 km per second; crater 10 to 20 times the body's width.",
-   "Dinosaurs for more than 16 crore years; extinction 6.6 crore (66 million) years ago; Gubbio clay about 1 cm, iridium about 30 times; the 1980 paper and the 10 km estimate; more than 100 sites.",
-   "Chicxulub: Camargo and Penfield 1978, Hildebrand 1991, about 180 km wide; the 2016 drilling co-led by Joanna Morgan and the 10 km uplift; the Maya origin of the name.",
-   "About three-quarters of species lost; the fern spore spike; birds as surviving dinosaurs.",
-   "Deccan Traps: about 5 lakh square km, more than 2 km thick; dinosaur eggs between flows in Gujarat and Madhya Pradesh; the 2020 Science review; Gerta Keller's position; the triggered-eruption proposal.",
-   "More than 38,000 near-Earth asteroids known; more than 9 in 10 of those over 1 km found; DART on 26 September 2022, Dimorphos about 160 metres, 11 hours 55 minutes shortened by about 32 minutes; Apophis about 340 metres, 13 April 2029, about 32,000 km; Hera launch October 2024.",
-   "Ida's moon Dactyl (1993, about 1.5 km); Ceres's changing labels; Alan Stern's view of the word planet.",
-   "Agreed items: Enceladus's jets (2005); the Moon receding 3.8 cm a year; Martian meteorites matched to Viking's 1976 air measurements; 'Oumuamua 2017, Borisov 2019 and a third interstellar visitor in 2025.",
-   "Challenging items: the Shiva crater proposal by Sankar Chatterjee and the objections to it; Raup and Sepkoski 1984 and the Nemesis idea.",
-   "Tao Te Ching 58, Coomaraswamy's 1918 essay on Nataraja and Udana 1.1 to 1.3: check each paraphrase against a trusted source. Stephen Jay Gould, 'Wonderful Life', 1989.",
-   "Expected results of the Double Drop Crater Test in real flour and sand, including how much the width grows for each doubling of height and whether a slanted drop at this speed stays nearly round."
+   "Moon counts: Saturn 274 (March 2025), Jupiter about 95 to 97, total above 400 (counts change often).",
+   "Ganymede, Europa, Titan, Io sizes and numbers; Europa's ice 15 to 25 km and ocean 60 to 150 km (model estimates); Europa Clipper arrival 2030; Dragonfly launch planned 2028; JUICE orbit round Ganymede in the 2030s; the flapping-flight estimate for Titan.",
+   "Kraken Mare against the Caspian Sea; Titan wave heights; large slow raindrops; the McKay and Smith 2005 proposal.",
+   "Phobos 22 km; MMX plans and launch date (check whether it has launched).",
+   "Ceres about a third of the belt's mass; belt about 3 per cent of the Moon's mass; Pogson's asteroids at Madras and the name Asia (1861); Rajamohan's 1988 discovery at Kavalur of asteroid Ramanujan.",
+   "Hayabusa2 about 5 grams; OSIRIS-REx close to 120 grams; all five nucleobases in the Bennu sample (reported 2025); Psyche launch.",
+   "Varahamihira's comet chapter (Ketuchara, his naming of Garga and Parashara) and his date; Aristotle's Meteorology Book 1 on comets; Chinese record of 240 BCE.",
+   "Tens of tonnes of space dust a day; Chelyabinsk numbers; Tunguska 2,000 square km; rates for 20 metre and 1 km bodies.",
+   "Lonar: body perhaps 60 metres; age estimates 35,000 to 5,70,000 years; the drilling results; the pink colour of June 2020; the Lonasura tradition and the Daitya Sudan temple.",
+   "Gubbio clay about 1 cm and iridium about 30 times; more than 100 sites; Camargo and Penfield 1978; Hildebrand 1991; the 2016 drilling co-led by Joanna Morgan; Maya origin of the name Chicxulub.",
+   "Deccan Traps about 5 lakh square km and more than 2 km thick; dinosaur eggs between flows in Gujarat and Madhya Pradesh; the 2020 Science review and Gerta Keller's present position; the triggered-eruption proposal.",
+   "More than 38,000 near-Earth asteroids (a changing number); DART numbers; Apophis 2029; Hera.",
+   "Challenging items: the Shiva crater proposal by Sankar Chatterjee and objections to it; Raup and Sepkoski 1984.",
+   "Tao Te Ching 58, Coomaraswamy's 1918 essay on Nataraja and Udana 1.1 to 1.3: check each paraphrase against a trusted source. Gould's 'Wonderful Life' (1989) as the source of the 'blind chance' view.",
+   "Expected results of the Double Drop Crater Test in real flour and sand, including how much the width grows for each doubling of height (about 1.2 times expected), and whether a slanted marble leaves a nearly round crater."
   ],
   "flashcard_words": [
    "moon",
@@ -2452,8 +2440,8 @@
      "id": "a2s2",
      "mins": 7,
      "do": "Compare the clip bent 20 times and the clip bent once. Write which felt warmer. Then say how this is like Io, Europa and Ganymede going nearer to Jupiter and then farther away on every round.",
-     "say": "Where did the warmth come from? Did anything burn or light a fire?",
-     "kid": "Compare the two clips. Say where the warmth came from.",
+     "say": "Where did the heat come from? Did anything burn or light a fire?",
+     "kid": "Compare the two clips. Say where the heat came from.",
      "adult": false,
      "ask": [
       {
@@ -2803,7 +2791,7 @@
    "art": "A crow on a wire at sunrise."
   },
   {
-   "text": "Drop a cricket ball or a stone onto a patch of sand at a playground, from a low height. Notice the round dent and the raised rim of sand, even when you throw it at a slant.",
+   "text": "Drop a cricket ball onto a patch of sand at a playground, from a low height, with nobody close by. Notice the round dent and the raised rim of sand. A ball rolled in at a slant should leave a nearly round dent too.",
    "art": "A round dent in sand with a ball beside it."
   }
  ],

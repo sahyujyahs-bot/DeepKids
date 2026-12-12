@@ -667,7 +667,7 @@
   ]
  },
  "playtest": {
-  "note": "Main investigation: drops on a coin with plain water, soapy water and oil (three tries each, one coin, one dropper, plain water first and oil last), with marshmallow and toothpick models as the second hands-on part. Written on paper only: a person must try it. Expect roughly 15 to 40 drops of plain water on a five-rupee coin and clearly fewer with soapy water. Oil drops are smaller and spread flat, so the lesson compares and never promises a count. Backup if there is no dropper: a straw as a pipette. Coins and toothpicks are hazards for children under 5. The oil jar may need extra soap in some dish liquids. Ice height depends on the freezer. No heat, flame, strong chemicals or mains electricity are used anywhere in this lesson.",
+  "note": "Main investigation: drops on a coin with plain water, soapy water and oil (three tries each, one coin, one dropper, plain water first and oil last), with marshmallow and toothpick models as the second hands-on part. Written on paper only: a person must try it. Expect roughly 15 to 40 drops of plain water on a five-rupee coin and clearly fewer with soapy water. Oil drops are smaller and spread flat, so the lesson compares and never promises a count. Backup if there is no dropper: a straw as a pipette. Coins and toothpicks are hazards for children under 5. The oil jar may need extra soap in some dish liquids. Ice height depends on the freezer. No heat, flame, strong chemicals or mains electricity are used anywhere in this lesson. Fact check 8 Dec 2026: 26 items were read against what is known. Corrected: DNA base pairs per cell (one set, not one cell). Softened: Pangong Tso fish (now a high Himalayan lake), coastal cities and the sea, Pockels's result, oil on a coin (should usually). The coin test is a design: a person must run it once.",
   "main_investigation": "How many drops fit on a coin? Plain water against soapy water against cooking oil, three tries each (about 25 minutes).",
   "verify": [
    "Angles: water close to 104.5 degrees, ammonia about 107, methane 109.5.",
@@ -690,8 +690,7 @@
    "Nilsson and Pettersson's two-structure view and Röntgen 1892. Benveniste 1988 and the Nature team. Polywater and Deryagin's 1973 retraction.",
    "Agnes Pockels: start of her work about 1880, letter to Rayleigh and publication in Nature in 1891, and that she was barred from university study.",
    "Tao Te Ching 78, Tirukkural 20 and the Indra's net image: check the paraphrases against a translation.",
-   "Pangong Tso freezes over in winter and holds fish. If unsure, replace with 'a high Himalayan lake'.",
-   "DNA strands part at about 90 degrees Celsius. Human DNA about 3 billion base pairs."
+   "DNA strands part at about 90 degrees Celsius. One full set of human DNA is about 3 billion base pairs (a body cell has two sets)."
   ],
   "flashcard_words": [
    "molecule",

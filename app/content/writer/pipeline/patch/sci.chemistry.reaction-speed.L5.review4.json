@@ -1,0 +1,10 @@
+{
+ "unit": "sci.chemistry.reaction-speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A reaction takes 2 hours at 20 degrees. Each 10 degrees more doubles its speed. How long at 40 degrees?"
+  }
+ ]
+}

@@ -118,7 +118,7 @@ The first working device did not use light at all. Microwaves are electromagneti
 ### Masers became the world's steadiest clocks and most sensitive radio ears · *defined*
 **Definition:** A maser's wave keeps time so steadily that it can serve as a clock. A maser amplifier adds very little noise of its own to a faint radio signal.
 
-A maser's wave swings at a rate set by the molecule or atom itself, and atoms of one kind are all alike. So a maser makes a very steady beat, and a steady beat is a clock. The hydrogen maser, built in 1960 by Norman Ramsey, Daniel Kleppner and Mark Goldenberg, would gain or lose about one second in several million years. Masers also amplify. A ruby maser cooled close to the coldest possible temperature can make a faint radio whisper stronger while adding almost no hiss. Such masers received the first television pictures relayed by satellite, and signals from spacecraft far past Mars.
+A maser's wave swings at a rate set by the molecule or atom itself, and atoms of one kind are all alike. So a maser makes a very steady beat, and a steady beat is a clock. The hydrogen maser, built in 1960 by Norman Ramsey, Daniel Kleppner and Mark Goldenberg, would gain or lose about one second in many millions of years. Masers also amplify. A ruby maser cooled close to the coldest possible temperature can make a faint radio whisper stronger while adding almost no hiss. Such masers received the first television pictures relayed by satellite, and signals from spacecraft far past Mars.
 - e.g. Europe's Galileo navigation satellites each carry hydrogen maser clocks. A satellite clock that is wrong by a millionth of a second puts your position wrong by about 300 metres.
 - e.g. Radio telescopes on different continents each record the sky beside a hydrogen maser clock, so that their recordings can be lined up later. That is how the first picture of a black hole's shadow was made in 2019.
 - e.g. Clouds of water and other molecules in space act as natural masers, as the first lasers lesson tells.
@@ -176,7 +176,7 @@ The front of the eye is clear, and visible light passes through it. The retina a
 
 Each part of the body absorbs some wavelengths strongly and others hardly at all. Choosing the wavelength is choosing where the energy goes. Ultraviolet light at 193 nanometres is absorbed by the cornea, the clear window of the eye, within a layer far thinner than a hair. In 1981 Rangaswamy Srinivasan, who had studied in Chennai, worked with Samuel Blum and James Wynne. They found that such pulses remove tissue cleanly without burning what lies beside it. This led to operations that reshape the cornea so that a person can see without spectacles. Each pulse removes about a quarter of a thousandth of a millimetre. The American eye doctor Patricia Bath invented a laser tool for removing cataracts, a clouding of the eye's lens, and patented it in 1988.
 - e.g. Srinivasan's team first tried the ultraviolet laser on leftover turkey from a festival dinner, and saw a clean cut with no charring.
-- e.g. Mani Lal Bhaumik, born in a village in West Bengal, helped develop the excimer laser in the 1970s.
+- e.g. Mani Lal Bhaumik, an Indian-born American physicist, led the team at a company laboratory in California that showed an efficient excimer laser in 1973.
 - e.g. Infrared laser light sent down a thin glass fibre breaks kidney stones into sand, with no cut in the skin.
 ### In industry, lasers cut, join, mark and print things too fine for any blade · *defined*
 **Definition:** A focused laser beam can melt or turn to vapour a very small, exactly placed spot of material, with nothing touching the workpiece.
@@ -254,9 +254,9 @@ Every card so far used one fact: the new light is an exact copy of the wave that
 ## Roots
 We have been learning how atoms are made to release light in step between two mirrors. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Rope That Fits Test, shaking harder did not make a steady wave. Only a few speeds of shaking worked, and each one fitted the rope's length exactly. The far end never moved, and it decided which waves could stand. A laser's two mirrors choose its light in the same way. So the still parts of a thing shape what it does as much as the moving parts.  
+**Deep truth.** In the Rope That Fits Test, shaking harder should not make a steady wave. Only a few speeds of shaking should work, and each one should fit the rope's length exactly. The far end never moved, and it decided which waves could stand. A laser's two mirrors choose its light in the same way. So the still parts of a thing shape what it does as much as the moving parts.  
 *Habit it breaks:* We give the credit for an action to whatever is moving: the hand, the pump, the player. We call the rest 'the background'. The rope shows that the fixed end and the length are makers of the wave too.  
-*Evidence:* With the far end tied, the rope stood in one, two or three loops only at shaking rates near 1, 2 and 3 times the slowest. When the rope was shortened, every one of those rates went up, though the hand and the rope were the same.
+*Evidence:* With the far end tied, the rope should stand in one, two or three loops only at shaking rates near 1, 2 and 3 times the slowest. When the rope is shortened, every one of those rates should go up, though the hand and the rope are the same.
 
 - *who am i:* Your voice has its own sound because of the shape of your throat and mouth, which hold still while your breath moves. What you do each day is shaped by the still things around you too: a room, a rule, a habit. You are the mover and also the space that the movement fits.
 - *what is life:* A living cell keeps going only by taking in energy and holding it on waiting steps, as a laser's atoms do. A plant's chlorophyll lifts electrons with sunlight and passes that energy on before it can leak away. Life is energy held for a while and released on time.
@@ -411,7 +411,7 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
   *Parent does:* Stand the torch on a book so it shines at the card from 30 centimetres, in a dark room. Measure the width of the lit spot with the ruler. Rate how bright it looks from 1 to 5. Do this three times and write the middle one.  
   *Parent says:* The torch lights a big patch. How wide is it? How bright does it look?  
   *Child mode:* Measure the spot without the lens. Rate its brightness.
-  - Note: Expect a patch several centimetres wide that looks dim. Keep the torch away from eyes.
+  - Note: Expect a patch several centimetres wide that looks dim. Keep the torch away from eyes. If the spot will not shrink, move the card back to about 50 centimetres or use a stronger magnifying glass.
 - **e2s2 (8 min)**  
   *Parent does:* Hold the magnifying glass between the torch and the card. Move it slowly along the beam until the spot on the card is as small and clear as you can make it. Measure the width and rate the brightness. Do this three times.  
   *Parent says:* Move the lens slowly. When is the spot smallest? Is it brighter or dimmer?  
@@ -454,7 +454,7 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
   *Child mode:* Light each thing with red, then green, then blue. Write bright or dark.
   - Note: White paper should look bright in all three. Black paper should look dark in all three. A red thing should look bright in red light and dark in green and blue. A green leaf should look dark in red and in blue light.
 - **a2s2 (10 min)**  
-  *Parent does:* Look at the grid. For each thing, say which colours it sends back and which it soaks up. Then say which colour a doctor should use to warm something red. The doctor wants the light to be soaked up there.  
+  *Parent does:* Look at the grid. For each thing, say which colours it sends back and which it soaks up. Then say which colour a doctor should use to heat something red. The doctor wants the light to be soaked up there.  
   *Parent says:* Which light does each thing soak up? What would a doctor choose to warm a red thing?  
   *Child mode:* Fill in the grid. Say which light each thing soaks up.
   - Ask: Which light would a red thing soak up most, red or green? (good: Green, since a red thing sends red back and soaks up the other colours.; A thing soaks up the light it does not send back.)
@@ -497,7 +497,7 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
   *Parent says:* When the shaking part is shorter, is the note higher or lower? Why do you think so?  
   *Child mode:* Press the band at different places and pluck. Write higher or lower.
   - Ask: What happens to the note when the shaking part is shorter? (good: It should get higher, since a shorter length fits waves that shake faster.; This is the same as the rope getting faster when it was shortened.)
-  - Note: A shorter length makes a higher note. Half the length should sound one note-family higher, called an octave.
+  - Note: A shorter length makes a higher note. Half the length should sound an octave higher: the same note, only higher.
 - **p1s3 (20 min)**  
   *Parent does:* Hum the note of the band at full length. Press at halfway and hum that note. Ask a listener if the second note sounds like the same note, only higher. Then explain with the rope: why does half the length go with a faster shake?  
   *Parent says:* Does half the length sound like the same note, only higher? How is this like the rope?  
@@ -506,11 +506,11 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
 
 ## Challenges
 ### ch1 · Tune the rope: make a chosen rate with two loops (30 min)
-- **problem:** Make two loops stand on your rope at 24 shakes in 10 seconds, without changing how fast your hand moves. You may change only the rope's length, its pull and the rope itself. There is more than one good answer.
+- **problem:** Make two loops stand when your hand shakes 24 times in 10 seconds. Keep your hand at that rate and change only the rope's length, its pull and the rope itself. There is more than one good answer.
 - **your turn:** Design a rope that gives exactly 24 shakes in 10 seconds with two loops. What did you change, and why do you think that change worked? Is there a way to check your answer without counting?
 - **constraints:** Use a firm handle, a latched door and clear space, with no chair or climbing.; The hand moves a few centimetres from side to side.; Count the shakes in 10 seconds three times for each design and use the middle one.; No laser of any kind is used.
 - **general:** Pull the rope tighter, since a tighter rope carries waves faster and fits each shape at a faster rate.; Make the rope shorter, since a shorter length fits waves that shake faster.; Use a lighter rope, since a lighter rope carries waves faster.
-- **creative:** Knot two different ropes together, so the heavy part and the light part each fit their own share, and tune where the join sits.; Tie a small weight at the middle of the rope and see how the rate changes.; Film your hand and count the shakes slowly, so a counting slip cannot spoil the tuning.
+- **creative:** Knot two different ropes together, so the heavy part and the light part each fit their own share, and tune where the join sits.; Tie a small, soft weight, such as a knotted sock, at the middle of the rope and see how the rate changes.; Film your hand and count the shakes slowly, so a counting slip cannot spoil the tuning.
 - **ch1s1 (8 min) · grown-up needed**  
   *Parent does:* Tie your 3 metre rope to a firm handle and find the speed that makes two loops. Count the shakes in 10 seconds, three times. This is your starting rate. Write it down.  
   *Parent says:* What is your starting rate? Is it higher or lower than 24?  
@@ -592,7 +592,7 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
    **Answer:** It sends lakhs of pulses each second, and some pulses reach the ground through gaps and echo back. *Why:* The time of each echo gives the distance. Some pulses pass through gaps in the leaves. If you chose photographing, that cannot see under the leaves.
 13. (truefalse) Light from a laser is the same colour as the pump lamp that lifts its atoms.  
    **Answer:** False. *Why:* False. The pump lifts atoms to a high step, and the laser light comes from a different drop, so it is a different colour.
-14. (count) A laser pulse sent to the Moon goes about 3,84,000 kilometres and returns. About how many seconds does the round trip take? Use 299792 kilometres each second.  
+14. (count) A laser pulse sent to the Moon goes about 3,84,000 kilometres and returns. About how many seconds, to the nearest whole second, does the round trip take? Use 299792 kilometres each second.  
    **Answer:** 3. *Why:* 2 times 384,000 is 768,000 kilometres. 768,000 ÷ 299,792 is about 2.56 seconds, which is about 3.
 15. (mcq) A Moon laser beam leaves a telescope wide and is still several kilometres wide at the Moon. Why make it wide to start?  
    Options: Wide beams carry more energy per second / The Moon is wider than the beam / A wide beam spreads less, so it stays smaller far away / A narrow beam is never exact  
@@ -703,7 +703,7 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
 ## Open questions
 - **Can laser weapons be kept within agreed limits, as blinding lasers were?** The 1995 ban covers only lasers designed to blind. No agreement yet covers high-power lasers aimed at machines or at satellites, and countries disagree on whether one is needed or could be checked.
 - **Can a gamma-ray laser be built?** The centres of some atoms store great energy on long-lived levels, but nobody has found a way to pump them fast enough or to make them release it in step. Most physicists doubt it, and no law is known that forbids it.
-- **How short can a pulse of light be made, and what could be seen with it?** Pulses lasting less than a hundred millionths of a millionth of a millionth of a second have been made, short enough to catch electrons moving inside atoms. Whether still shorter pulses can be made, and how, is active research.
+- **How short can a pulse of light be made, and what could be seen with it?** Pulses lasting only tens of attoseconds have been made, short enough to catch electrons moving inside atoms. An attosecond is a billionth of a billionth of a second. Whether still shorter pulses can be made, and how, is active research.
 - **What is a photon?** The mathematics of light predicts every laser exactly. It describes light as portions that also spread as waves, and physicists hold several different views of what that means. No experiment has yet chosen among them.
 
 ## Questions to ask kids

@@ -1,7 +1,7 @@
 # Cells and batteries, electroplating and stopping rust: Volta, Faraday and the lithium-ion cell
 `sci.chemistry.electrochemistry.L5`
 
-**Summary.** Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week one nail is rusty and the other is clean. How can a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else.
+**Summary.** Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week, will one nail be rusty and the other clean? How could a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else.
 
 **Intro.** *Find a torch, a remote or a clock that takes cells. Open the cover and look at one cell. One end has a small bump and a plus sign. The other end is flat with a minus sign. The cell has sat there for months, doing nothing you can see. What is waiting inside?* Inside the cell, two substances are ready to react. One is ready to give electrons and the other is ready to take them. The cell is built so that the electrons cannot cross inside. Their only way is out through the minus end, round the wire and back in at the plus end. The Class 4 lesson on batteries and rust showed that a metal which reacts gives away electrons. Today you find out how people control where those electrons go.
 
@@ -106,14 +106,14 @@ In the 1780s in Bologna, Italy, Luigi Galvani found that a dead frog's leg kicke
 **Definition:** A primary cell is a cell that can be used once. When the substances that react are used up, the cell is finished.
 
 A common torch cell is called a dry cell, because its electrolyte is a damp paste and not a liquid. In the cheapest kind, the outer can under the label is made of zinc. The can is the anode. As the cell is used, zinc atoms give up electrons and become zinc ions, and the can is slowly eaten from the inside. In the middle is a carbon rod, surrounded by a black paste that takes up the electrons. When most of the zinc near the paste has reacted, the voltage drops and the cell is 'dead'. The reaction has run to its end. In a very old cell the zinc can may be eaten right through, and the paste leaks out.
-- e.g. A white or brown crust on old cells in a toy is leaked paste. A grown-up should remove such cells with a tissue and wash their hands, because the paste irritates skin.
+- e.g. A white or brown crust on old cells in a toy is leaked paste. A grown-up should remove such cells with a tissue and wash their hands, because the paste can irritate or burn skin and eyes.
 - e.g. Zinc and carbon cells were invented by Georges Leclanché in France in 1866, with a liquid electrolyte at first.
 - e.g. Alkaline cells use zinc powder in place of a zinc can, and last several times longer.
 ### A rechargeable cell can be driven backwards · *defined*
 **Definition:** A secondary cell, or rechargeable cell, is a cell whose reaction can be reversed. An outside supply pushes electrons through it in the opposite direction.
 
 In some cells, the products of the reaction stay in place on the electrodes. Then the reaction can be undone. A charger pushes electrons into the cell backwards, with more voltage than the cell gives. The reaction runs in reverse, and the starting substances form again. Energy is stored once more. The first cell of this kind was the lead and acid cell, made by Gaston Planté in France in 1859. It is still under the bonnet of most cars and inside the inverter that keeps the fan running in many Indian homes during a power cut. Each of its cells gives about 2 volts, and six in a row give 12. It is heavy, because lead is a very dense metal.
-- e.g. An inverter battery is charged from the mains when power is on, and discharged when power is off, thousands of times over.
+- e.g. An inverter battery is charged from the mains when power is on, and discharged when power is off, many hundreds of times over.
 - e.g. Charging is like pumping water back up to the roof tank.
 - e.g. Lead and acid batteries must be returned to the shop when worn out. Lead is poisonous, and almost all of it can be recovered and used again.
 ### In a lithium-ion cell, lithium ions move back and forth between two layered materials · *defined*
@@ -131,13 +131,13 @@ Lithium is the lightest of all metals. Lithium atoms also give up an electron mo
 A lithium-ion cell does not last for ever. On each charge, a few lithium ions get stuck in a thin layer that grows on the graphite, and are lost to the cell. After roughly 500 to 1,000 full charges, a phone battery holds clearly less than when new. The electrolyte is a liquid that burns. If a cell is crushed, pierced or badly overcharged, the two electrodes can touch inside. The cell heats, and it can catch fire. So a swollen battery is never charged or pressed, and old batteries go to an e-waste collection point and never into a dustbin. There is a cost elsewhere too. Many cells use cobalt. More than half the world's cobalt is mined in the Democratic Republic of the Congo, some of it by hand, by children.
 - e.g. A phone that lasted two days when new and one day after three years has lost about half its capacity.
 - e.g. Airlines do not allow power banks in checked luggage, because a fire in the hold cannot be reached.
-- e.g. In 2023 the Geological Survey of India reported a large lithium deposit in Reasi, in Jammu and Kashmir. Mining it would bring its own costs to the land and the people there.
+- e.g. In 2023 the Geological Survey of India reported lithium in Reasi, in Jammu and Kashmir. This is an early estimate, and no mine has been proved. Mining it would bring its own costs to the land and the people there.
 - **Engineers and governments planning electric transport:** Batteries let vehicles run without burning petrol or diesel in the street, which cleans city air and can cut carbon dioxide if the electricity is clean.
 - **Mining communities, and groups such as Amnesty International in a report of 2016:** The people who dig cobalt and lithium often gain least and bear the harm: unsafe work, child labour, used-up water and damaged land. A clean street in one country can mean a damaged valley in another.
 ### Electrolysis uses electricity to force a reaction that would not go by itself · *defined*
 **Definition:** Electrolysis is the breaking down of a compound by passing an electric current through it when it is melted or dissolved.
 
-A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through. Making one kilogram of aluminium takes about 14 units of electricity, as much as a ceiling fan uses in a week.
+A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through. Each kilogram of new aluminium needs about 14 units of electricity. That is about what a ceiling fan uses if it runs day and night for a week.
 - e.g. Splitting water with a pencil and a battery, in the Class 3 lesson on bonds, is electrolysis.
 - e.g. India's large aluminium smelters, such as the one at Angul in Odisha, are built beside their own power stations.
 - e.g. Recycling an aluminium can takes about one-twentieth of the electricity needed to make new metal, because the hard step is already done.
@@ -176,7 +176,7 @@ The rust cell needs iron, water and oxygen to meet. Take one away and the cell c
 ### The second way is a sacrificial metal that corrodes in place of the iron · *defined*
 **Definition:** Sacrificial protection is the joining of iron to a metal that gives up electrons more readily. That metal becomes the anode and corrodes, and the iron is protected.
 
-Zinc gives up electrons more readily than iron. Join a piece of zinc to iron and wet them both. Now the cell has a new anode. The zinc atoms give up electrons and dissolve. The electrons flow into the iron, and the iron becomes the cathode everywhere. Iron atoms stay where they are. The iron is safe for as long as any zinc is left. This works even if the zinc is only touching the iron and does not cover it. Iron or steel coated with zinc is called galvanised. A scratch through the zinc does not matter much, because the zinc around the scratch still protects the bare steel. This is the reverse of the tin case.
+Zinc gives up electrons more readily than iron. Join a piece of zinc to iron and wet them both. Now the cell has a new anode. The zinc atoms give up electrons and dissolve. The electrons flow into the iron, and the iron becomes the cathode everywhere. Iron atoms stay where they are. The iron is safe for as long as any zinc is left. This works even if the zinc is only touching the iron and does not cover it. Iron or steel coated with zinc is called galvanised. A scratch through the zinc does not matter much, because the zinc around the scratch still protects the bare steel. This is the reverse of the tin case. The Class 4 lesson followed a zinc block on a boat's hull; this card gives the rule behind it.
 - e.g. GI buckets, roofing sheets and water pipes are galvanised iron, grey with a pattern like frost.
 - e.g. Blocks of zinc are bolted to the steel hulls of ships and to boat propellers, and replaced when eaten away.
 - e.g. Underground steel pipelines have blocks of magnesium buried beside them and joined by a wire.
@@ -206,13 +206,13 @@ A battery carries all its reacting substances inside, so it runs down. A fuel ce
 ### A clay jar from Iraq, and a Sanskrit verse, have each been claimed as an ancient battery · *debated*
 **Definition:** A claim about the past needs evidence from the object itself, from where it was found, and from writings of the time.
 
-In the 1930s a clay jar about 13 centimetres tall was reported from a site near Baghdad, in Iraq. Inside was a copper tube, and inside that an iron rod, eaten away. It is roughly two thousand years old, though the exact date is disputed. Wilhelm König, who worked at the museum in Baghdad, suggested in 1938 that it was a cell. Fill it with vinegar or grape juice, and it does give about half a volt. But no wires were found, and no plated objects. Nothing written at the time speaks of it. Most archaeologists think such jars held scrolls. In India, a verse said to be from a text called the Agastya Samhita is often quoted as describing a cell.
+In the 1930s a clay jar about 13 to 15 centimetres tall was reported from a site near Baghdad, in Iraq. Inside was a copper tube, and inside that an iron rod, eaten away. It is roughly two thousand years old, though the exact date is disputed. Wilhelm König, who worked at the museum in Baghdad, suggested in 1938 that it was a cell. Fill it with vinegar or grape juice, and it does give about half a volt. But no wires were found, and no plated objects. Nothing written at the time speaks of it. Most archaeologists think such jars held scrolls. In India, a verse said to be from a text called the Agastya Samhita is often quoted as describing a cell.
 - e.g. Modern copies of the jar, filled with vinegar, give about 0.5 volts and a very small current.
 - e.g. The verse speaks of a clean copper plate in an earthen pot, covered with copper sulphate, wet sawdust and zinc.
 - e.g. A thing that could work as a cell is not proof that anyone used it as one.
 - **Wilhelm König in 1938, and later popular writers:** The copper, the iron and the sealed jar look designed. People may have used it to plate small objects with gold or to give a tingle for healing.
-- **Most archaeologists, such as those at the British Museum who have written on it:** Similar jars elsewhere held rolled documents. The asphalt seal covers the top completely, which would make refilling or wiring awkward. With no wires and no writings, 'battery' is a guess.
-- **Those who quote the Agastya Samhita verse, and scholars who have looked for the source:** The verse does read like a working cell. But it became known through a book printed in the 1920s. No old dated manuscript containing it has been shown, so historians cannot say when it was written. Until one is found, it cannot be counted as ancient knowledge.
+- **Most archaeologists who have written on it:** Similar jars elsewhere held rolled documents. The asphalt seal covers the top completely, which would make refilling or wiring awkward. With no wires and no writings, 'battery' is a guess.
+- **Those who quote the Agastya Samhita verse, and scholars who have looked for the source:** The verse does read like a working cell. But it became known in the early 1900s, through a manuscript said to have been found in Ujjain. No independent dating of that manuscript has been shown, so historians cannot say when the verse was written. Until one is found, it cannot be counted as ancient knowledge.
 ### What electric charge is, nobody can say · *idea*
 **Definition:** Electric charge is a property of some particles that makes them attract or repel each other. It comes in two kinds, called positive and negative.
 
@@ -230,7 +230,7 @@ This whole lesson has been about charge moving. So what is charge? Physicists ca
 - The charge of a single electron has been measured. *How we know:* In 1909 Robert Millikan and his student Harvey Fletcher in Chicago watched tiny charged oil drops held between two metal plates. The charge on a drop was always a whole-number multiple of one small amount. Fletcher did much of the work and devised the use of oil, and was not named on the main paper.
 
 ## How we found out
-**Luigi Galvani, Lucia Galeazzi Galvani, Alessandro Volta, William Nicholson, Anthony Carlisle, Humphry Davy, Jane Marcet, Michael Faraday, The 1780s to 1834.** In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched the leg. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London. It described a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at thirteen to bind books. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he said all his life that it gave him his start. In 1833 and 1834 Faraday measured electrolysis and found his two laws.  
+**Luigi Galvani, Lucia Galeazzi Galvani, Alessandro Volta, William Nicholson, Anthony Carlisle, Humphry Davy, Jane Marcet, Michael Faraday, The 1780s to 1834.** In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched the leg. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London. It described a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at thirteen to bind books. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he later said that it helped him to begin. In 1833 and 1834 Faraday measured electrolysis and found his two laws.  
 *What people believed before:* That the electricity in Galvani's frog tests was a special fluid stored in the animal's muscles. It fitted what people saw, because the leg moved by itself. Volta's pile, which held no animal, showed that two metals and salt water are enough. Later work showed that nerves and muscles do make their own, different, electrical signals.
 
 ## Challenging perspectives
@@ -239,7 +239,7 @@ This whole lesson has been about charge moving. So what is charge? Physicists ca
   Against: In Galvani's best-known tests, the current came from two different metals in contact through wet tissue, as Volta showed. Galvani's idea of a special electric fluid stored in muscle was wrong in its details.
 - **Hydrogen fuel cells are a better way than batteries to run cars without petrol.** (Some car makers, such as Toyota and Hyundai, and some energy planners; *debated*)  
   For: A hydrogen tank refills in minutes and gives a long range. Fuel cells need little or no lithium or cobalt. For heavy trucks, trains and ships, batteries may be too heavy.  
-  Against: Splitting water to make hydrogen, squeezing the gas and turning it back into electricity loses well over half the energy. A battery car uses the same electricity about two to three times as efficiently. Hydrogen is also hard to store and to carry.
+  Against: Hydrogen is made by splitting water. Then the gas is squeezed and later turned back into electricity. Well over half the energy is lost on the way. A battery car uses the same electricity about two to three times as efficiently. Hydrogen is also hard to store and to carry.
 - **Electrolysis of heavy water with a palladium electrode makes atomic nuclei join and gives out extra heat, a process called cold fusion.** (Martin Fleischmann and Stanley Pons, at a press conference in Utah in 1989; *rejected*)  
   For: They reported that their cells gave out more heat than the electricity put in could explain. Palladium does soak up very large amounts of hydrogen.  
   Against: Many laboratories tried to repeat it within weeks, and most found no extra heat. Fusion should give off particles called neutrons, and almost none were found. The heat measurements had errors.
@@ -247,9 +247,9 @@ This whole lesson has been about charge moving. So what is charge? Physicists ca
 ## Roots
 You have tested five nails and learnt how a cell sends electrons the long way round. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** Your bare nail in salt water rusted. Your nail wrapped in foil stayed clean, and the foil was eaten away. Both nails were the same iron in the same water. So the iron alone did not decide whether it rusted. What it was touching decided.  
+**Deep truth.** Your bare nail in salt water should rust. A nail wrapped in foil in the same water may stay clean, with the foil eaten away instead. Only your own test can tell. If it happens, both nails were the same iron in the same water, so the iron alone did not decide whether it rusted. What it was touching decided.  
 *Habit it breaks:* We say 'iron rusts' as if rusting were a fact about iron, carried inside it like its weight. We describe most things this way, as having their behaviour built in, and we forget to ask what they are joined to.  
-*Evidence:* Five nails of the same kind gave different results after a week. The dry nail and the foil-wrapped nail stayed clean, and the bare nail in salt water rusted most. Only the surroundings differed.
+*Evidence:* Five nails of the same kind in five different surroundings should give different results after a week. The dry nail should stay clean, and the bare nail in salt water should rust most. The foil nail is the one to watch, and a person must run the test to know. Only the surroundings differ.
 
 - *who am i:* Every cell in your body keeps positive and negative charges apart across its membrane, and lets them through in bursts. Your heartbeat, your movements and your seeing all ride on this. You are, among other things, a vast set of charges held apart and allowed to meet at the right moment.
 - *what is life:* A flame lets electrons jump straight from fuel to oxygen. A living being makes them take a long road, and does the work of living along the way. Life can be seen as a way of holding apart what would otherwise meet at once.
@@ -271,7 +271,7 @@ Ordinary matter is electrically balanced, with as much positive as negative. A c
 ## Deep and big questions
 - *deep:* A cell on a shelf is ready to react and does nothing for years. Where is its energy while it waits? (hint: Think of a stretched rubber band, or water in a roof tank. Ask what 'stored' means in each.)
 - *deep:* Burning hydrogen and running a hydrogen fuel cell are the same reaction with the same products. What exactly is different? (hint: Follow the electrons in each case and ask what they pass through on their way.)
-- *deep:* The foil-wrapped nail stayed clean because the foil corroded. Is 'rusting' something iron does, or something that happens between iron and what is around it? (hint: Ask what you would need to know, besides the fact that it is iron, to predict if a nail will rust.)
+- *deep:* If the foil-wrapped nail stays clean because the foil corrodes, is 'rusting' something iron does, or something that happens between iron and what is around it? (hint: Ask what you would need to know, besides the fact that it is iron, to predict if a nail will rust.)
 - *deep:* Physicists can measure charge to many decimal places and cannot say what it is. Can you understand something fully by knowing only how it behaves? (hint: Think about how well you know a friend, and what you know them by.)
 - *deep:* Franklin could have named the charges the other way round. How much of what we call a fact in science is a choice of words? (hint: Sort the statements 'electrons are negative' and 'electrons repel each other' into choice and finding.)
 - *big:* Galvani and Volta each thought the other was wrong, and both turned out to be partly right. How can you tell, during an argument, if that might be happening? (hint: Ask if the two sides are really answering the same question.)
@@ -280,7 +280,7 @@ Ordinary matter is electrically balanced, with as much positive as negative. A c
 - *big:* A jar that could work as a battery is not proof that it was one. What would be fair evidence that people long ago knew something? (hint: List what you would hope to find beside the jar, and in the writings of the time.)
 
 ## Story: The Long Way Round
-*A made-up story set in Karaikudi, Tamil Nadu, and on the coast nearby. The people and the shop are imagined. What is real: a cell keeps the two halves of a reaction apart so that electrons flow through the circuit, a lead and acid inverter battery and a lithium-ion pack both work this way, a zinc block on a boat is eaten in place of the steel, a torch left on with its ends joined by a wire runs down fast and gets hot, and nerves carry electrical signals. The Central Electrochemical Research Institute is in Karaikudi. Nobody in the story opens a cell, and nobody should.*
+*A made-up story set in Karaikudi, Tamil Nadu, and on the coast nearby. The people and the shop are imagined. What is real: a cell keeps the two halves of a reaction apart so that electrons flow through the circuit, a lead and acid inverter battery and a lithium-ion pack both work this way, a torch left on with its ends joined by a wire runs down fast and gets hot, and nerves carry electrical signals. The Central Electrochemical Research Institute is in Karaikudi. Nobody in the story opens a cell, and nobody should. Joining the two ends of a cell with a wire is dangerous: the cell can get hot enough to burn, leak or burst. The story tells what went wrong, and no one should ever try it.*
 
 Meenal akka's shop stood on the main road in Karaikudi, between a sweet stall and a cycle-repair man. The board said 'Batteries, Inverters, All Repairs'. Valli, who was ten, came there after school because her house was next door and the shop was more interesting.
 
@@ -306,19 +306,17 @@ Arul looked at his cells sadly. Valli looked at the shelves. There were torch ce
 
 'All of them. Lead in that one. Lithium in that one. In every one, two things kept apart and one long road between.'
 
-A man in a lungi came in from the coast road with a pitted grey lump in a bag. It was Selvam, who ran a fishing boat at Thondi. 'My zinc is finished again, akka. The sea eats one every season.'
+Through the open door Valli could see the shop's iron shutter. Along its bottom edge, where the rain splashed up, it was brown and flaking.
 
-'The sea does not eat it,' said Meenal akka, and brought out a new block. 'Your boat does. Steel hull, zinc block, salt water between. Valli, what is that?'
+'What about that?' she asked. 'Is that a cell too?'
 
-Valli thought. Two different metals. A liquid between them. 'It is a cell,' she said slowly. 'The whole boat is a battery.'
+'Think it through,' said Meenal akka. 'Iron. A film of water on it. Air. Somewhere on the iron, atoms give up electrons. A little way off, oxygen and water take them. What is missing, compared with a cell?'
 
-'And nobody put a motor on the long way round,' said Meenal akka. 'The zinc gives up its electrons into the hull, and the push is spent on nothing we can use. Except one thing. While electrons pour into the steel, the steel cannot lose its own. So the hull does not rust.'
+'The long way round,' said Valli slowly. 'There is no motor. No bulb. Nothing to push through.'
 
-Selvam laughed. 'Thirty years I have bolted these on. I thought the zinc was a kind of medicine.'
+'The electrons cross the iron itself, a hair's width, and do no work on the way. All you get is rust.'
 
-'It is a kind of payment,' said Meenal akka. 'Something corrodes. You are choosing what.'
-
-When he had gone, Valli sat quiet for a while. 'So rust is a battery with the ends joined by a bare wire,' she said. 'Like Arul's auto. The iron is the cell and also the short cut.'
+Valli sat quiet for a while. 'So rust is a battery with the ends joined by a bare wire,' she said. 'Like Arul's auto. The iron is the cell and also the short cut.'
 
 Meenal akka looked at her with interest. 'I have sold batteries for twenty years and never said it so neatly. Go on.'
 
@@ -330,10 +328,10 @@ Meenal akka looked at her with interest. 'I have sold batteries for twenty years
 
 Arul pressed his thumb against his wrist, feeling for the beat.
 
-**For the parent:** A battery is a reaction whose two halves are held apart, so that the electrons must take the long way round and do work on the way. Rust is the same reaction with no gap and no work done. Protecting a boat, charging a phone and firing a nerve are all ways of deciding which road the electrons take.
+**For the parent:** A battery is a reaction whose two halves are held apart, so that the electrons must take the long way round and do work on the way. Rust is the same reaction with no gap and no work done. Stopping rust, charging a phone and firing a nerve are all ways of deciding which road the electrons take.
 
 - Ask: Valli said rust is a battery with its ends joined by a bare wire. Can you explain what she meant in your own words?
-- Ask: Selvam thought of the zinc as medicine and Meenal akka called it a payment. Which picture helps more, and why?
+- Ask: Meenal akka said that in rust there is no motor on the long way round, so no work is done. Where else have you seen energy let go with nothing useful done?
 - Ask: Meenal akka could explain a torch cell but not how a thought rides on electrical signals. What makes the second question so much harder?
 
 ## Games
@@ -382,7 +380,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
   *Parent says:* Which nail do you think the foil will protect? How could a strip of foil protect a nail?  
   *Child mode:* Label five tumblers. Set each nail as its label says.
   - Ask: Why does one tumbler hold a nail and no water? (good: It shows what happens to a nail with no water at all.; It is the control for the water.)
-  - Note: The oiled nail goes in only after oiling. The foil must press hard against the nail, because loose foil does not make good contact. Keep the tumblers away from small children and pets. This foil result has not been tested for this lesson, so treat whatever you see as the result.
+  - Note: The oiled nail goes in only after oiling. The foil must press hard against the nail, because loose foil does not make good contact. Keep the tumblers away from small children and pets. This foil result has not been tested for this lesson, so treat whatever you see as the result. Cover the dry tumbler with a plate. In very humid monsoon air even the dry nail may show a faint haze, so write down what you see.
 - **s4 (5 min)**  
   *Parent does:* Look at all five tumblers. Score each nail from 0 to 3. Draw what you see. Look for orange haze on the nails and brown cloud in the water.  
   *Parent says:* Which tumbler shows the first signs of rust?  
@@ -446,7 +444,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
   - Note: The energy comes from the zinc, which slowly goes into the juice as zinc ions. The lemon only supplies the liquid. Keep small metal pieces away from children under 5.
   - Think: Where did the energy to light the LED come from, the lemon or the zinc?
 ### a2 · Plated detectives: what is under the shine? (20 min)
-- **safety:** Do not use cans or lids with cut edges. A grown-up chooses the objects, and nothing sharp is used.
+- **safety:** Do not use cans or lids with cut edges. A grown-up chooses the objects, and nothing sharp is used. Small magnets are dangerous if swallowed, so keep them away from children under 5.
 - **record:** Make a table with the object, your guess, whether the magnet stuck, and where the shine had worn off.
 - **a2s1 (5 min)**  
   *Parent does:* Gather six shiny things. Write down which you think have iron or steel under the shine. Do not test yet.  
@@ -511,7 +509,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 - **problem:** Protect an iron nail so that it stays clean in a tumbler of salt water for seven days, using only things from home. There is more than one good answer.
 - **your turn:** Invent a fifth shield of your own and test it. What did you change? Do you think any coating could protect a nail for a whole year in the sea?
 - **constraints:** Use only things from home. No flame and no mains electricity.; A grown-up does any sanding and any cutting.; Test every design in its own tumbler of the same salt water, with one plain nail as the control.; Look at each nail every day for seven days and score it from 0 to 3.
-- **general:** Rub the nail all over with cooking oil, which keeps water away from the iron.; Rub the nail hard with a wax crayon so that it is covered in a layer of wax.; Wrap the nail tightly in foil, so that the aluminium gives up its electrons in place of the iron.
+- **general:** Rub the nail all over with cooking oil, which keeps water away from the iron.; Rub the nail hard with a wax crayon so that it is covered in a layer of wax.; Wrap the nail tightly in foil, so that the aluminium may give up its electrons in place of the iron.
 - **creative:** Wrap one end of the nail in foil and leave the other end bare. See where the rust starts.; Wrap a nail in plastic tape and make one small cut through it, to see how a barrier fails at a scratch.; Hang a nail from a strip of foil above the water, so only the foil touches the salt water. Compare it with the others.
 - **ch1s1 (10 min) · grown-up needed**  
   *Parent does:* A grown-up cleans five nails with sandpaper. Plan four ways to protect four of the nails. List what each way keeps away from the iron, or what it gives up in place of the iron. Keep the fifth nail plain.  
@@ -540,8 +538,8 @@ Arul pressed his thumb against his wrist, feeling for the beat.
    **Answer:** The electrolyte lets ions through but not electrons. *Why:* The two electrodes are kept apart, so the only path for electrons between them is round the outside circuit.
 2. (fill) The electrode where a substance loses electrons is called the ____.  
    **Answer:** ['anode']. *Why:* At the anode atoms give up electrons, which is oxidation. In a lemon cell the zinc is the anode.
-3. (truefalse) A large D cell gives more volts than a small AAA cell made of the same materials.  
-   **Answer:** False. *Why:* False. The materials set the voltage, and size only changes how long the cell lasts.
+3. (truefalse) Joining the two ends of a cell with a bare wire is a good way to get more power from it.  
+   **Answer:** False. *Why:* False. The electrons take the short road, and the cell empties fast into heat. It can get hot enough to burn, leak or burst, so never do it.
 4. (sort) Sort each item by its job in a lemon cell.  
    **Answer:** the zinc nail → Anode; the copper wire → Cathode; the lemon juice → Electrolyte; where the electrons start → Anode; where the electrons arrive → Cathode. *Why:* The anode gives up electrons, the cathode takes them and the electrolyte carries ions between.
 5. (match) Match each cell to its type.  
@@ -550,20 +548,20 @@ Arul pressed his thumb against his wrist, feeling for the beat.
    **Answer:** ['A drop of water sits on iron', 'Iron atoms in the middle give up electrons', 'The electrons travel through the iron to the edge of the drop', 'Oxygen and water at the edge take up the electrons', 'Iron ions settle as rust']. *Why:* The iron is both the electrode and the wire, and the water is the electrolyte.
 7. (write) Explain in two sentences why a nail in salt water rusts faster than one in tap water.  
    **Answer:** Salt water has many ions, so it is a much better electrolyte. The tiny rust cells on the nail then run faster.. *Why:* A strong answer names the electrolyte and says that ions carry the charge.
-8. (mcq) Each lemon cell gives about 0.9 volts. About how many volts do three in a row give?  
-   Options: About 0.3 volts / About 0.9 volts / About 9 volts / About 2.7 volts  
-   **Answer:** About 2.7 volts. *Why:* Cells joined in a row add their voltages. 3 × 0.9 = 2.7.
+8. (mcq) Each cell in a torch gives 1.5 volts. About how many volts do four in a row give?  
+   Options: About 1.5 volts / About 3 volts / About 0.4 volts / About 6 volts  
+   **Answer:** About 6 volts. *Why:* Cells joined in a row add their voltages. 4 × 1.5 = 6.
 9. (truefalse) Paint stops rust by keeping water and oxygen away from the iron.  
    **Answer:** True. *Why:* A barrier coating works by keeping the parts of the rust cell apart, until a scratch lets water in.
 10. (draw) Draw a lemon cell with a wire. Label the anode, the cathode and the electrolyte. Draw arrows for the electrons.  
    **Answer:** A lemon with a zinc nail and a copper wire in it. A wire joins them outside. Arrows show electrons going from the nail through the wire to the copper. The nail is the anode, the copper the cathode and the juice the electrolyte.. *Why:* Electrons leave from the anode, go round the outside wire and arrive at the cathode.
-11. (count) Silver needs 1 unit of charge per atom, copper 2. Same charge: 10 silver atoms, how many copper atoms?  
-   **Answer:** 5. *Why:* Each copper atom takes twice the charge, so the same charge sets free half as many. Half of 10 is 5.
+11. (count) Each copper ion needs 2 units of charge to become an atom. How many units free 6 copper atoms?  
+   **Answer:** 12. *Why:* 6 × 2 = 12 units of charge.
 12. (perspective) Is the electricity in a frog's leg 'animal electricity'?  
    **Answer:** Answers vary. A strong answer says that Volta's pile showed that two metals and salt water are enough. It also says that nerves make electrical signals of their own.. *Why:* Both were partly right. Volta showed that metals can make a current. Later work showed that nerves and muscles make their own.
-13. (mcq) Why do window grilles in Chennai rust faster than those in Bhopal?  
-   Options: Sea air leaves salt, which makes a better electrolyte / Chennai has more iron in its air / Bhopal grilles are made of gold / Salt is a kind of paint  
-   **Answer:** Sea air leaves salt, which makes a better electrolyte. *Why:* A coating of salty water carries ions well, so the rust cell runs faster.
+13. (mcq) A torch has two cells in a row, but one is turned the wrong way round. The bulb stays dark. Why?  
+   Options: The two pushes cancel each other / Cells only work facing up / The bulb is too heavy / A wrong-way cell adds more volts  
+   **Answer:** The two pushes cancel each other. *Why:* Cells in a row add their pushes only when they face the same way. Turned against each other, the pushes cancel.
 14. (odd) Which is the odd one out? Paint, oil, enamel, a zinc block.  
    **Answer:** The zinc block, because it protects by being eaten in place of the iron. The other three are barriers.. *Why:* A barrier keeps water and oxygen away. A sacrificial metal gives up electrons first.
 15. (fill) Iron rusts only when it is touched by oxygen and ____.  
@@ -578,23 +576,23 @@ Arul pressed his thumb against his wrist, feeling for the beat.
    **Answer:** ['12']. *Why:* 6 × 2 = 12. Car and inverter batteries are built like this.
 4. (mcq) Why are aluminium smelters built next to power stations?  
    Options: Aluminium is found next to power stations / Power stations make aluminium ore / Making aluminium by electrolysis uses huge amounts of electricity / The smelters need no electricity  
-   **Answer:** Making aluminium by electrolysis uses huge amounts of electricity. *Why:* About 14 units of electricity go into each kilogram, as much as a ceiling fan uses in a week.
+   **Answer:** Making aluminium by electrolysis uses huge amounts of electricity. *Why:* About 14 units of electricity go into each kilogram, about what a ceiling fan uses running day and night for a week.
 5. (sort) Sort each protection by its type.  
    **Answer:** paint on a gate → Barrier; a zinc block on a ship → Sacrificial metal; stainless steel → Changed metal; grease on a cycle chain → Barrier; zinc-coated roofing → Sacrificial metal. *Why:* A barrier keeps water out. A sacrificial metal gives up electrons first. Stainless steel is a different metal mixture.
 6. (match) Match each person to what they did.  
-   **Answer:** Luigi Galvani → saw a dead frog's leg kick at the touch of two metals; Alessandro Volta → built the first battery in 1800; Michael Faraday → found the laws of electrolysis; Jane Marcet → wrote the book that gave Faraday his start. *Why:* Science was built by many people, some of whom are often forgotten.
+   **Answer:** Luigi Galvani → saw a dead frog's leg kick at the touch of two metals; Alessandro Volta → built the first battery in 1800; Michael Faraday → found the laws of electrolysis; Jane Marcet → wrote a book that Faraday read as a young man and said helped him. *Why:* Science was built by many people, some of whom are often forgotten.
 7. (order) Put these discoveries in order from earliest to latest.  
    **Answer:** ["Galvani's frog tests", "Volta's pile", 'Davy frees sodium and potassium', "Faraday's laws of electrolysis"]. *Why:* Galvani worked in the 1780s, Volta in 1800, Davy in 1807 and Faraday in 1833 and 1834.
 8. (write) A food tin is scratched through to the iron. Explain why it may rust faster than a bare iron nail.  
    **Answer:** Iron gives up electrons more easily than tin. At the scratch the iron becomes the anode and is eaten, and the large tin layer around it is the cathode.. *Why:* A strong answer says that tin is below iron, which is the reverse of zinc.
-9. (mcq) A steel spoon is silver-plated in a bath of silver ions. Where does the spoon go?  
-   Options: On the anode, where silver ions lose electrons / On the cathode, where silver ions gain electrons / Outside the bath / In the middle of the battery  
-   **Answer:** On the cathode, where silver ions gain electrons. *Why:* The spoon must gain electrons so the silver ions become atoms on its surface.
+9. (mcq) A tap's plating has worn off, and a magnet sticks to the bare patch. What is under it?  
+   Options: Brass / Iron or steel / Gold / Copper  
+   **Answer:** Iron or steel. *Why:* A magnet sticks to iron and steel, not to brass, copper or gold. So the tap is plated steel, which rusts if the layer wears through.
 10. (draw) Draw a silver bar and a spoon in a liquid, joined to a battery. Label anode, cathode and silver's path.  
    **Answer:** A silver bar joined to the plus end as the anode, and a spoon joined to the minus end as the cathode. Silver ions go through the liquid from the bar to the spoon.. *Why:* Silver leaves the anode as ions and arrives on the cathode as a layer of atoms.
-11. (count) A phone battery is 4,000 milliampere-hours at 3.7 volts. Multiply 4 amp-hours by 3.7 volts. How many watt-hours is that?  
-   **Answer:** 14.8. *Why:* 4 × 3.7 = 14.8 watt-hours.
-12. (perspective) India has a large lithium deposit at Reasi. Should it be mined?  
+11. (count) A power bank is 10,000 milliampere-hours at 3.7 volts. Multiply 10 amp-hours by 3.7 volts. How many watt-hours?  
+   **Answer:** 37. *Why:* 10 × 3.7 = 37 watt-hours.
+12. (perspective) Geologists reported lithium at Reasi in 2023, as an early estimate. If it proves real, should it be mined?  
    **Answer:** Answers vary. A strong answer asks who benefits, who bears the cost and how the damage would be limited.. *Why:* The claim and the trade-off are both real. Nobody here is a villain, and a careful decision weighs both.
 13. (truefalse) The clay jar from Baghdad is proof that people made batteries 2,000 years ago.  
    **Answer:** False. *Why:* False. A jar that could work as a cell is not evidence that anyone used it as one. No wires or plated objects were found.
@@ -607,8 +605,8 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 1. (mcq) A zinc and copper cell gives about 1.1 volts. Why would a zinc and iron cell give less?  
    Options: Iron is lighter than copper / Iron cannot be an electrode / Zinc cannot give electrons to iron / Zinc and iron are closer in how readily they give up electrons  
    **Answer:** Zinc and iron are closer in how readily they give up electrons. *Why:* The voltage depends on the gap in how readily the two metals give up electrons. The smaller the gap, the smaller the push.
-2. (truefalse) Dry iron in dry air rusts quickly because oxygen is everywhere.  
-   **Answer:** False. *Why:* False. Rust also needs water as an electrolyte. Dry iron in dry air hardly rusts.
+2. (truefalse) A nail in water with no dissolved air, under a layer of oil, rusts as fast as one in open tap water.  
+   **Answer:** False. *Why:* False. Without oxygen reaching it, the nail hardly rusts. Rust needs oxygen and water together.
 3. (fill) In 1909 Millikan found that every charge was a whole-number multiple of the charge of one ____.  
    **Answer:** ['electron']. *Why:* He watched oil drops between plates and found that the charge came in equal small units.
 4. (mcq) The same charge frees 108 grams of silver and 32 grams of copper. What does this show?  
@@ -629,8 +627,8 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 11. (mcq) Underground steel pipelines have magnesium blocks buried beside them. Why magnesium?  
    Options: It is cheaper than steel / It keeps the soil dry / It gives up electrons more easily than iron does / It is the same as iron  
    **Answer:** It gives up electrons more easily than iron does. *Why:* Magnesium is above iron on the ladder, so it is the anode and is eaten in place of the pipeline.
-12. (truefalse) A galvanised bucket stops being protected as soon as its zinc coat is scratched.  
-   **Answer:** False. *Why:* False. The zinc around the scratch still gives up electrons and protects the bare steel.
+12. (truefalse) A steel bolt joined to a copper pipe in a damp place rusts faster than the same bolt alone.  
+   **Answer:** True. *Why:* True. Iron gives up electrons more easily than copper, so the bolt becomes the anode and the copper the cathode.
 13. (mcq) Franklin could have named the two charges the other way round. What does that show?  
    Options: Charge has no rules / The names are labels, and the physics is the same / Electrons would be heavier / Nobody can measure charge  
    **Answer:** The names are labels, and the physics is the same. *Why:* The names were chosen by people. Like charges repel and unlike charges attract either way round.
@@ -646,56 +644,56 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 
 ## Quiz
 1. (mcq) In a lemon cell, what does the lemon juice do?  
-   Options: It supplies the electrons / It is the source of all the energy / It carries ions between the metals, so the loop is closed / It only keeps the metals cool  
+   Options: It supplies the electrons / It carries ions between the metals, so the loop is closed / It is the source of all the energy / It only keeps the metals cool  
    **Answer:** It carries ions between the metals, so the loop is closed. *Why:* The juice is the electrolyte. The energy comes from the zinc, and the juice only supplies a liquid for ions.
 2. (mcq) A wire in a working cell breaks. Why does the reaction stop?  
-   Options: The metals melt / The electrons have no path from one electrode to the other / The lemon dries up at once / Ions cannot move  
+   Options: The metals melt / Ions cannot move / The lemon dries up at once / The electrons have no path from one electrode to the other  
    **Answer:** The electrons have no path from one electrode to the other. *Why:* Electrons cannot cross inside the cell, so a broken outside wire stops the flow and so the reaction.
 3. (mcq) Two nails of the same metal are in a lemon, joined by a wire. Why is there no voltage?  
-   Options: The lemon is too sour / The nails are too short / Wires cannot join identical metals / Two identical metals push electrons equally in both directions  
+   Options: Two identical metals push electrons equally in both directions / The nails are too short / Wires cannot join identical metals / The lemon is too sour  
    **Answer:** Two identical metals push electrons equally in both directions. *Why:* Voltage depends on the difference between two materials. With none, there is no net push.
 4. (mcq) A big D cell and a small AAA cell both give 1.5 volts. What does the big one do better?  
-   Options: It lasts longer, because it holds more reacting material / It pushes harder / It gives more volts when new / It weighs less  
+   Options: It gives more volts when new / It pushes harder / It lasts longer, because it holds more reacting material / It weighs less  
    **Answer:** It lasts longer, because it holds more reacting material. *Why:* Voltage is set by the materials, and the amount of material sets how long it lasts.
 5. (mcq) A charger is joined to a phone. What does it do to the cell?  
-   Options: It adds new lithium / It makes the voltage zero / It pushes electrons backwards and runs the reaction in reverse / It cools the battery  
+   Options: It adds new lithium / It makes the voltage zero / It cools the battery / It pushes electrons backwards and runs the reaction in reverse  
    **Answer:** It pushes electrons backwards and runs the reaction in reverse. *Why:* A rechargeable cell can be driven backwards, which stores energy again.
 6. (mcq) A torch cell stops working after months of use. What has happened?  
-   Options: Its electrons have gone to the air / Its reacting substances, such as the zinc, are used up / The paste has become a metal / Its voltage has become negative  
+   Options: Its reacting substances, such as the zinc, are used up / Its electrons have gone to the air / The paste has become a metal / Its voltage has become negative  
    **Answer:** Its reacting substances, such as the zinc, are used up. *Why:* A primary cell cannot be recharged. When the reaction has run to its end, it is finished.
 7. (mcq) Why must a swollen phone battery never be charged or pressed?  
-   Options: It would turn into a lemon cell / Charging makes it lighter / It only needs air / The electrodes can touch inside, and the cell can heat and catch fire  
+   Options: It would turn into a lemon cell / Charging makes it lighter / The electrodes can touch inside, and the cell can heat and catch fire / It only needs air  
    **Answer:** The electrodes can touch inside, and the cell can heat and catch fire. *Why:* A damaged lithium-ion cell holds a liquid that burns. A grown-up takes it to an e-waste point.
 8. (mcq) When a lithium-ion cell charges, what moves?  
-   Options: Lithium ions slip back in between the graphite layers / Graphite turns into lithium / Electrons stay still / The electrolyte leaves the cell  
+   Options: Graphite turns into lithium / Lithium ions slip back in between the graphite layers / Electrons stay still / The electrolyte leaves the cell  
    **Answer:** Lithium ions slip back in between the graphite layers. *Why:* Charging reverses what happened in use. The ions go back between the layers, and neither electrode is eaten away.
 9. (mcq) A steel spoon is silver-plated. How is the spoon joined to the battery?  
-   Options: To the plus end, so silver leaves it / To neither end / To the minus end, so silver ions gain electrons on it / To the lemon  
+   Options: To the plus end, so silver leaves it / To neither end / To the lemon / To the minus end, so silver ions gain electrons on it  
    **Answer:** To the minus end, so silver ions gain electrons on it. *Why:* The spoon is the cathode. Silver ions gain electrons there and stick as atoms.
 10. (mcq) For the same time, the current in a plating bath is doubled. What happens to the metal laid down?  
-   Options: It halves / It doubles, as Faraday found / It stays the same / It turns to rust  
+   Options: It doubles, as Faraday found / It halves / It stays the same / It turns to rust  
    **Answer:** It doubles, as Faraday found. *Why:* The mass set free is in proportion to the charge passed.
 11. (mcq) Why does salt make iron rust faster?  
-   Options: Salt is a kind of iron / Salt dries the iron / Salt keeps out oxygen / Salt water has many ions, so it carries charge much better  
+   Options: Salt is a kind of iron / Salt water has many ions, so it carries charge much better / Salt keeps out oxygen / Salt dries the iron  
    **Answer:** Salt water has many ions, so it carries charge much better. *Why:* Salt water is a better electrolyte, so the tiny rust cells on the iron run faster.
 12. (mcq) An iron nail sits in a dry jar of dry air. Why does it hardly rust?  
-   Options: There is no water to act as an electrolyte / There is too much oxygen / Iron cannot react with air / Dry air has no electrons  
+   Options: Iron cannot react with air / There is too much oxygen / There is no water to act as an electrolyte / Dry air has no electrons  
    **Answer:** There is no water to act as an electrolyte. *Why:* Rust forms through tiny cells that need a liquid with ions.
 13. (mcq) A galvanised roofing sheet is scratched through to the steel. What is true?  
-   Options: The steel rusts at once / The zinc has no effect / The zinc around the scratch still protects the steel / The steel turns into zinc  
+   Options: The zinc around the scratch still protects the steel / The zinc has no effect / The steel rusts at once / The steel turns into zinc  
    **Answer:** The zinc around the scratch still protects the steel. *Why:* Zinc gives up electrons more readily than iron and is eaten in place of the steel.
 14. (mcq) A tin-plated can is scratched through to the iron. Why does the iron rust faster than bare iron?  
-   Options: Tin is a stronger barrier / Iron gives up electrons more easily than tin, so iron becomes the anode / Tin gives up electrons first / The tin makes the iron cold  
+   Options: Tin is a stronger barrier / The tin makes the iron cold / Tin gives up electrons first / Iron gives up electrons more easily than tin, so iron becomes the anode  
    **Answer:** Iron gives up electrons more easily than tin, so iron becomes the anode. *Why:* At the scratch, the iron is eaten and the tin around it is the cathode.
 15. (mcq) Volta left the frog out and still made a steady current. What did this show?  
-   Options: Frogs hold no electricity at all / Salt water is made of metal / Batteries need animals / Two different metals and salt water are enough to make a current  
+   Options: Frogs hold no electricity at all / Two different metals and salt water are enough to make a current / Batteries need animals / Salt water is made of metal  
    **Answer:** Two different metals and salt water are enough to make a current. *Why:* Volta's pile was the first battery. Later work showed that nerves also make their own electrical signals.
 16. (mcq) Which question about electric charge has no agreed answer?  
-   Options: Why charge comes in two kinds / Whether like charges repel / Whether charge can be measured / Whether charge is conserved  
+   Options: Whether charge can be measured / Whether like charges repel / Why charge comes in two kinds / Whether charge is conserved  
    **Answer:** Why charge comes in two kinds. *Why:* Physicists can say much about what charge does, and nobody knows what it is or why it comes in two kinds.
 
 ## Applications
-- Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for thousands of cycles.
+- Inverter batteries keep lights and fans on in a power cut. They are lead and acid cells, charged when the mains power is on, and they last for several years.
 - Phones, laptops, power banks and electric scooters use lithium-ion cells. They store a lot of energy for their weight, wear out slowly and must be handled with care.
 - Taps, bangles and cutlery are given a thin plated layer by electrolysis. A food tin is steel plated with a thin layer of tin.
 - Ships and boats have zinc blocks on their hulls. Pipelines have magnesium blocks buried beside them. Each block is eaten in place of the steel.
@@ -716,7 +714,7 @@ Arul pressed his thumb against his wrist, feeling for the beat.
 ## Open questions
 - **What is electric charge, and why does it come in equal units?** Physics has exact rules for how charge behaves, and no accepted account of what it is or why the electron's charge has its size. Dirac's idea would explain the units, but the particle it needs has never been found.
 - **What will follow the lithium-ion cell?** Sodium-ion cells use common salt-like materials and no lithium or cobalt, but are heavier. Solid-state cells replace the burnable liquid with a solid and could be safer, but are hard to make and to keep working over many charges. Nobody yet knows which will win, or if several will share the work.
-- **What exactly happens in the thin layer that forms on the graphite of a lithium-ion cell?** This layer, a few millionths of a millimetre thick, both protects the cell and slowly wears it out. It forms inside a sealed cell and changes when exposed to air, so it is very hard to study. Its make-up and growth are still being worked out.
+- **What exactly happens in the thin layer that forms on the graphite of a lithium-ion cell?** This layer, tens of millionths of a millimetre thick, both protects the cell and slowly wears it out. It forms inside a sealed cell and changes when exposed to air, so it is very hard to study. Its make-up and growth are still being worked out.
 - **Was the jar found near Baghdad ever used as a cell?** It can produce a voltage, but no wires, plated objects or writings have been found to show that anyone used it that way. Without new finds, the question cannot be settled.
 
 ## Questions to ask kids
@@ -748,7 +746,7 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 
 ## Things to buy
 - [Plain bright iron nails, 5 cm long](https://www.amazon.in/s?k=iron+nails+wire+nails) (material): For the five nail test, the rust shield and the galvanised project. A hardware shop sells a pack for about ₹10 to ₹30. They must be plain, not galvanised and not stainless. Used in e1, p1, ch1. Iron screws or paper clips of plain steel work too.
-- [Galvanised nails, grey with a frosty look](https://www.amazon.in/s?k=galvanised+nails) (material): For the lemon cells and the galvanised project. A hardware shop sells a pack for about ₹20 to ₹40. Used in a1, p1. A strip of zinc-coated sheet from a GI bucket, cut by a grown-up.
+- [Galvanised nails, grey with a frosty look](https://www.amazon.in/s?k=galvanised+nails) (material): For the lemon cells and the galvanised project. A hardware shop sells a pack for about ₹20 to ₹40. Used in a1, p1. A strip of zinc-coated sheet from a GI bucket, cut by a grown-up (cut edges are sharp).
 - [Clear plastic tumblers](https://www.amazon.in/s?k=clear+plastic+cups+200+ml) (material): For the nail tests. About ₹30 to ₹60 for a pack of 10. Used in e1, p1, ch1. Used clear water bottles cut in half by a grown-up.
 - [Kitchen foil](https://www.amazon.in/s?k=kitchen+aluminium+foil+roll) (material): For the foil nail and the shield. About ₹60 to ₹120 a roll. Used in e1, ch1. A clean food-packet foil strip.
 - [Fine sandpaper](https://www.amazon.in/s?k=sandpaper+fine+grit) (tool): For a grown-up to clean and scratch nails. About ₹10 to ₹20 a sheet. Used in e1, p1. Rub with a rough stone or the file on a nail clipper.
@@ -763,7 +761,7 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 - Which electrode gives up electrons in a cell? → The anode.
 - What sets the voltage of a cell? → The pair of materials, and not the size.
 - What two things must iron touch to rust? → Oxygen and water.
-- What does a zinc block on a ship do? → It is eaten in place of the steel.
+- What is an electrolyte? → A liquid or paste with ions in it, which carries charge between the two electrodes.
 - Can a lithium-ion cell be recharged? → Yes, by pushing electrons backwards through it.
 - What does a plated spoon have on its surface? → A thin layer of another metal, put on by electrolysis.
 

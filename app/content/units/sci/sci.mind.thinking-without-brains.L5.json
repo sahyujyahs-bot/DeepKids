@@ -97,12 +97,12 @@
    "context": "This card moves from one cell choosing alone to many cells choosing together, which prepares the idea of a network."
   },
   {
-   "concept": "A single cell can try one thing, then another, then another: Stentor changes their mind",
+   "concept": "A single cell can try one answer, then a stronger one, then another: Stentor works through a ladder of responses",
    "status": "defined",
-   "definition": "Stentor roeselii is a trumpet-shaped being made of one cell, about half a millimetre long, who lives fixed to plants in ponds.",
+   "definition": "Stentor roeselii is a trumpet-shaped being made of one cell, up to about a millimetre long, who lives fixed to plants in ponds.",
    "description": "Run and tumble is one rule used again and again. Can a single cell do more than one rule? In 1906 the American zoologist Herbert Spencer Jennings puffed a cloud of harmless powder at Stentor. First the cell bent away. When the powder kept coming, they reversed the beating of their tiny hairs to blow it off. Then they shrank down into their stalk. At last they let go and swam away. Jennings said the cell was working through a list of choices. Later workers could not repeat it, and for about a hundred years the report was set aside. In 2019 a team at Harvard led by Jeremy Gunawardena repeated the test with care. The cells did step up from mild answers to strong ones.",
    "examples": [
-    "In the 2019 test, two cells given the same puffs did not always choose the same order. The choice between shrinking and leaving looked close to the toss of a fair coin.",
+    "In the 2019 test, two cells given the same puffs did not always choose the same order. The choice between shrinking and leaving looked close to the toss of a fair coin, and each cell seemed to toss its own.",
     "A Paramecium, another one-celled pond dweller, backs up, turns a little and tries again when they bump into something.",
     "You do the same with a mosquito: first you wave a hand, then you cover your arm, then you leave the room."
    ],
@@ -155,7 +155,7 @@
    "definition": "A maze test gives a being several routes between two places and checks which route they end up using.",
    "description": "A body made of tubes can do something surprising. In the year 2000 Toshiyuki Nakagaki and his team in Japan cut a small maze from plastic film on a plate of jelly. They spread pieces of one slime mould all through it, and the pieces joined up. Then they put oat flakes, a food the slime mould likes, at the two ends. Within some hours the slime mould had pulled their body out of every dead end. Then they dropped the longer routes. What remained was one thick tube along the shortest path between the two foods. How? A tube that carries more flow grows wider. A tube that carries little flow thins and is taken back. The short route carries the most flow, so it wins.",
    "examples": [
-    "The maze had four possible routes between the oat flakes. In most trials the slime mould kept the shortest or the second shortest.",
+    "The maze had four possible routes between the oat flakes, and the slime mould usually ended up on a short one.",
     "The same rule shapes a footpath across a field in your town: the more feet use a track, the clearer it becomes, and unused tracks grow over.",
     "Your own blood vessels follow a similar rule. Vessels that carry more flow tend to widen over weeks."
    ],
@@ -214,10 +214,10 @@
    "concept": "Plants sense many things and send fast signals through their whole body",
    "status": "defined",
    "definition": "An electrical signal in a living being is a wave of charged atoms, called ions, moving in and out of cells one after another.",
-   "description": "A slime mould is one cell. A plant is billions of cells fixed in one place, so sensing well matters even more. Plants sense light and its colour, the pull of the Earth, touch, heat, water, salts and the chemicals given off by neighbours. They also pass news from one part to another. The Indian scientist Jagadish Chandra Bose showed this in Kolkata from about 1900. He built instruments that could record tiny electrical changes and movements in plants. He found electrical signals running through a touch-me-not and other plants after a touch or a cut. In 2018 Masatsugu Toyota and Simon Gilroy's team made the signal visible. When a caterpillar bit one leaf, a glow of calcium ions swept to far leaves at about 1 millimetre a second. The far leaves then made defence chemicals.",
+   "description": "A slime mould is one cell. A plant is billions of cells fixed in one place, so sensing well matters even more. Plants sense light and its colour, the pull of the Earth, touch, heat, water, salts and the chemicals given off by neighbours. They also pass news from one part to another. The Indian scientist Jagadish Chandra Bose showed this in Kolkata from about 1900. He built instruments that could record tiny electrical changes and movements in plants. He found electrical signals running through a touch-me-not and other plants after a touch or a cut. In 2018 Masatsugu Toyota and Simon Gilroy's team made the signal visible. When a caterpillar bit one leaf, a glow of calcium ions swept to far leaves within a few minutes. The far leaves then made defence chemicals.",
    "examples": [
-    "Touch a touch-me-not, called thottavadi in Tamil and Malayalam, and the leaflets fold within a second or two. The signal passes from leaflet to leaflet as you watch.",
-    "A Venus flytrap closes only if two of the hairs in the trap are touched within about half a minute. One touch alone, such as a raindrop, does not close the trap.",
+    "Touch a touch-me-not, called thottavadi in Malayalam and thottarchinungi in Tamil, and the leaflets fold within a second or two. The signal passes from leaflet to leaflet as you watch.",
+    "A Venus flytrap closes only if hairs in the trap are touched twice within about 20 seconds. One touch alone, such as a raindrop, does not close the trap.",
     "A tomato plant being eaten releases chemicals into the air. Nearby plants who sense them begin to build their own defences."
    ],
    "perspectives": [
@@ -237,7 +237,7 @@
    "concept": "Do plants learn? The dropped touch-me-nots, and why scientists argue about them",
    "status": "debated",
    "definition": "To test for learning, a scientist checks whether a being's answer to the same event changes with experience, and whether the change lasts.",
-   "description": "Signals show that a plant passes news. Learning asks for more: a lasting change after experience. In 2014 Monica Gagliano and her team in Australia dropped potted touch-me-nots about 15 centimetres onto foam, again and again. A drop is a shock and does no harm. At first the leaves folded each time. After many drops in one day, the plants stopped folding. Were they just worn out? The team then shook the same plants sideways, and the leaves folded at once. So the plants could still fold. They had stopped answering the drop only. Some plants still ignored the drop four weeks later. Plants feel, remember and decide. Many plant scientists accept the measurements and call the result a slow change in the plant's chemistry, and they do not call it learning.",
+   "description": "Signals show that a plant passes news. Learning asks for more: a lasting change after experience. In 2014 Monica Gagliano and her team in Australia dropped potted touch-me-nots about 15 centimetres onto foam, again and again. A drop is a shock and does no harm. At first the leaves folded each time. After many drops in one day, the plants stopped folding. Were they just worn out? The team then shook the same plants sideways, and the leaves folded at once. So the plants could still fold. They had stopped answering the drop only. Some plants still ignored the drop four weeks later. The team concluded that the plants had learned. Many plant scientists accept the measurements and call the result a slow change in the plant's chemistry, and they do not call it learning.",
    "examples": [
     "A touch-me-not on a windy roadside often keeps their leaves open in a breeze that would fold the leaves of a plant raised indoors.",
     "Many trees need a count of cold days before they flower in spring. The count is kept as chemical tags on a gene.",
@@ -286,7 +286,7 @@
    "description": "A plant has parts with different jobs. A fungus is almost all network. The threads, called hyphae, are thinner than a hair. A handful of forest soil can hold kilometres of them. The threads grow at their tips, branch, and join up again. Where a thread finds food, the fungus thickens the links to that place and lets other links thin out. In 2020 Yu Fukasawa in Japan and Lynne Boddy in Wales tested a wood-eating fungus. The fungus grew out from a block of wood and found a second block. The team then moved the first block to a fresh tray. New threads grew out mostly from the side that had faced the second block. The fungus had kept a record of the direction of food.",
    "examples": [
     "The white fluffy threads on old bread or on a forgotten lemon are hyphae. The coloured powder that comes later is spores.",
-    "Termite-hill mushrooms, eaten in parts of Tamil Nadu, Kerala and Jharkhand, grow from a fungus that termites farm inside the mound.",
+    "Termite-hill mushrooms, eaten in some parts of India, grow from a fungus that termites farm inside the mound.",
     "One honey fungus in Oregon in the United States spreads through about 9 square kilometres of forest soil and may be thousands of years old."
    ],
    "perspectives": [
@@ -308,7 +308,7 @@
    "definition": "A mycorrhiza is a partnership between a fungus and a plant root. The fungus passes water and minerals to the plant, and the plant passes sugar to the fungus.",
    "description": "Fungal threads do not stop at their own edge. About nine in ten kinds of land plant have fungi living on or in their roots. One fungus can be joined to several trees at once, so the trees are linked through the fungus. In 1997 the Canadian forester Suzanne Simard fed marked carbon to paper birch trees. Some of the marked carbon later turned up in Douglas fir trees nearby. This became known as the 'wood wide web'. It grew into popular claims that mother trees feed their young and warn their neighbours. In 2023 Justine Karst and two other ecologists went through the published studies. They found that the links are real. They also found that the evidence for trees sharing food in useful amounts, or sending warnings, in real forests is thin so far.",
    "examples": [
-    "Sal trees in the forests of central and eastern India depend on fungal partners on their roots. Sal seedlings grow poorly in soil that lacks those fungi.",
+    "Sal trees in the forests of central and eastern India have fungal partners on their roots, as most forest trees do.",
     "Orchid seeds are as fine as dust and carry almost no food. They sprout only when the right fungus feeds them.",
     "A fungus partner can also take more than they give. Some plants with no green leaves live entirely on sugar taken through fungi."
    ],
@@ -351,7 +351,7 @@
    "description": "You now have the evidence. Here is the argument about what it means. Researchers in basal cognition say thinking began with the first cells, long before neurons. Neurons, they say, are cells who became very fast at something all cells do. The American biologist Michael Levin's group works on one line of evidence. Ordinary body cells pass electrical signals to each other, and those signals help a growing body decide where a head or a limb goes. On the other side, Lincoln Taiz and seven co-authors wrote in 2019 that plants neither have nor need consciousness. Many neuroscientists add a different worry. If 'thinking' covers a bacterium's run and tumble, the word may stop telling us anything. Both sides accept the same measurements. They disagree about where to draw a line, and about whether there is a line at all.",
    "examples": [
     "In 2007 thirty-six plant scientists signed a letter saying the new term 'plant neurobiology' was misleading. The researchers who had proposed the term renamed their society and carried on the work.",
-    "In 2021 the Royal Society in London gave two full issues of one of its journals to basal cognition.",
+    "The Royal Society in London has given full issues of one of its journals to basal cognition.",
     "A thermostat senses heat and switches a cooler on. Almost nobody says a thermostat thinks. One test of any definition is what it says about the thermostat and the bacterium."
    ],
    "perspectives": [
@@ -423,7 +423,7 @@
    "definition": "Bio-inspired design means copying a method that living beings use in order to solve a human problem.",
    "description": "Whatever name we give it, people already use what these beings do. Computer scientists use the slime mould's tube rule and the ants' trail rule to plan delivery routes and data networks. Robot makers build swarms of small, plain robots who follow local rules and still get a shared job done, as bacteria do. Doctors study the signal chemicals of quorum sensing to stop harmful bacteria from acting together. Levin's group and others study the electrical signals between body cells. They hope to learn how to guide the healing of wounds. Farmers and foresters use knowledge of root fungi to help young trees and crops settle in poor soil.",
    "examples": [
-    "Nurseries in India add root-fungus powder to the soil of saplings of teak, eucalyptus and fruit trees before planting out.",
+    "Some nurseries in India add root-fungus powder to the soil of saplings before planting out.",
     "In 2020 a team including Michael Levin and the computer scientist Josh Bongard made tiny moving clumps from the skin and heart cells of frog embryos. The cells moved about and pushed loose bits into piles.",
     "A delivery company's route software and a slime mould on a plate are solving the same kind of problem."
    ],
@@ -810,7 +810,7 @@
   },
   {
    "term": "Stentor",
-   "meaning": "A trumpet-shaped pond being made of one cell, about half a millimetre long, who lives fixed to plants.",
+   "meaning": "A trumpet-shaped pond being made of one cell, up to about a millimetre long, who lives fixed to plants.",
    "example": "Stentor bend away from a puff of powder, then tighten, then let go and swim off.",
    "art": "A blue trumpet-shaped cell fixed to a pond weed."
   },
@@ -871,7 +871,7 @@
   {
    "term": "Gravity",
    "meaning": "The pull of the Earth on everything near it.",
-   "example": "Gravity tells a root cap which way is down, and pulls the starch grains to the low side of a cell.",
+   "example": "Gravity pulls the starch grains in a root cap to the low side of a cell, which shows which way is down.",
    "art": "A seed with an arrow pointing to the ground."
   },
   {
@@ -2006,28 +2006,28 @@
  ],
  "warmup": [
   {
-   "q": "What are the five items on the working list of thinking?",
-   "a": "Sense, weigh, decide, act and remember."
+   "q": "Close your eyes and stand on one leg. What in your body keeps you from falling?",
+   "a": "Sensors in your body report the tilt and muscles correct it, mostly with no words in your head."
   },
   {
-   "q": "How does a bacterium know whether the sugar is getting stronger?",
-   "a": "They compare what they sense now with what they sensed a few seconds ago."
+   "q": "Name one living being who has no brain.",
+   "a": "Examples: a bacterium, a tree, a mushroom, a moong sprout. None has a brain."
   },
   {
-   "q": "What is a slime mould made of?",
-   "a": "One giant cell with many nuclei, who senses and acts through a network of tubes."
+   "q": "A seed is put in damp soil. Which way does the root grow, and which way does the shoot grow?",
+   "a": "The root grows down and the shoot grows up towards the light."
   },
   {
-   "q": "Which part of a root senses down, and where does the bending happen?",
-   "a": "The root cap at the tip senses it. The bending happens a few millimetres behind."
+   "q": "What is a cell?",
+   "a": "The smallest living part. Some beings are one cell and some, like you, are made of trillions."
   },
   {
-   "q": "A mushroom is the small visible part of what?",
-   "a": "A fungus, whose main body is a web of fine threads called mycelium."
+   "q": "What does a fair test keep the same?",
+   "a": "Everything except the one thing being tested."
   },
   {
-   "q": "Why do scientists repeat a test three times?",
-   "a": "One try can be a fluke."
+   "q": "Why are mushrooms often seen after the monsoon rains?",
+   "a": "Damp conditions suit the fungus, whose main body is hidden in soil or wood, and the mushroom is the part that makes spores."
   }
  ],
  "plan": {
@@ -2081,12 +2081,12 @@
    "t": "mcq",
    "p": "Scientists have no final definition of 'thinking'. Why do they use a working list such as sense, weigh, decide, act and remember?",
    "opts": [
-    "Each item can be tested, even though nobody agrees what thinking is",
     "It proves that every being on the list feels pain",
     "It is the exact meaning of thinking in every dictionary",
+    "Each item can be tested, even though nobody agrees what thinking is",
     "It decides that only animals with brains pass"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A list can be tested item by item, so scientists can agree on what a being does. It leaves open what it is like to be that being.",
    "outcome": 0
   },
@@ -2094,12 +2094,12 @@
    "t": "mcq",
    "p": "A bacterium is too small to feel which end of their body has more sugar. How do they still find food?",
    "opts": [
+    "They compare the sugar now with the sugar a few seconds ago",
     "They see the food from far away",
     "They sense which end is heavier",
-    "They compare the sugar now with the sugar a few seconds ago",
     "They wait until a larger being carries them"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Comparing across time needs no big body. If the sugar is rising they keep running, and if it is falling they tumble sooner.",
    "outcome": 1
   },
@@ -2133,12 +2133,12 @@
    "t": "mcq",
    "p": "A maze leaves a slime mould with one thick tube on the shortest route. Who decided which tubes to keep?",
    "opts": [
+    "No one. Busy tubes thickened and quiet tubes shrank",
     "A leader cell at the front gave orders",
     "The shortest tube grew out of the plate wall",
-    "No one. Busy tubes thickened and quiet tubes shrank",
     "A brain-like lump inside the slime mould picked the route"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The rule works on every tube at once. A short tube carries more, grows thicker and carries more still, so no boss is needed.",
    "outcome": 2
   },
@@ -2146,13 +2146,13 @@
    "t": "mcq",
    "p": "A plant is dropped gently again and again, and the leaves stop folding. A sideways shake folds them at once. Why shake it?",
    "opts": [
-    "To check the plants were not just worn out",
     "To teach the plants a new trick",
     "To warm the plants up",
+    "To check the plants were not just worn out",
     "To make the drops stronger"
    ],
-   "a": 0,
-   "why": "If shaking still folds the leaves, the plants can still move. So the stopping after drops is a learned change, not tiredness.",
+   "a": 2,
+   "why": "If shaking still folds the leaves, the plants can still move. So the stopping after drops was not just tiredness.",
    "outcome": 3
   },
   {
@@ -2160,11 +2160,11 @@
    "p": "A scientist sees marked carbon move from one tree to another through fungus threads. What is the careful conclusion?",
    "opts": [
     "Mother trees feed their young",
+    "Some carbon moves, but whether it helps the other tree is argued",
     "Trees decide whom to help",
-    "The fungus is the boss of the forest",
-    "Some carbon moves, but whether it helps the other tree is argued"
+    "The fungus is the boss of the forest"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Seeing the carbon move is a fact. Whether the amount helps the other tree and why is still being tested.",
    "outcome": 3
   },
@@ -2173,11 +2173,11 @@
    "p": "A slime mould avoids ground they crossed before, where they left a slime trail. Which kind of record is this?",
    "opts": [
     "A gene switched on for weeks",
-    "A mark left outside the body",
     "A chemical tag count inside the cell",
-    "A new neuron"
+    "A new neuron",
+    "A mark left outside the body"
    ],
-   "a": 1,
+   "a": 3,
    "why": "The trail works as a memory kept outside the body, since the slime mould reads the trail later and steers away.",
    "outcome": 3
   },
@@ -2186,11 +2186,11 @@
    "p": "In the Turned Sprout Test, Maya lifts only the turned box and leaves the other untouched. What is wrong?",
    "opts": [
     "Nothing, a box should be left alone",
-    "The sprouts need more light",
     "Handling differs, so something besides the turn has changed",
+    "The sprouts need more light",
     "The box should be turned twice"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A fair test changes only one thing. Both boxes must be lifted and put back, so the turn is the only difference.",
    "outcome": 4
   },
@@ -2198,12 +2198,12 @@
    "t": "mcq",
    "p": "After a quarter turn, the sideways roots bend down a few millimetres behind the tip. What does this test show?",
    "opts": [
-    "Which way a root grows depends on which way is down",
     "Roots feel cold when turned",
     "Roots need light to bend",
-    "Every root has a tiny brain at the tip"
+    "Every root has a tiny brain at the tip",
+    "Which way a root grows depends on which way is down"
    ],
-   "a": 0,
+   "a": 3,
    "why": "The comparison box stayed straight and the turned roots bent, so the turn made the difference. The test shows the doing, not any feeling.",
    "outcome": 4
   },
@@ -2211,12 +2211,12 @@
    "t": "mcq",
    "p": "A student tests one turned root and sees no bend. She says roots do not bend. What is the best reply?",
    "opts": [
+    "One root can be a fluke, so test three or more",
     "She is right, so stop",
     "Use a bigger box",
-    "Turn the root twice as far",
-    "One root can be a fluke, so test three or more"
+    "Turn the root twice as far"
    ],
-   "a": 3,
+   "a": 0,
    "why": "One try can be a fluke. A few roots tested together show what usually happens.",
    "outcome": 4
   },
@@ -2225,11 +2225,11 @@
    "p": "Two researchers agree a bacterium compares sugar across time. One calls it thinking and one does not. What do they disagree about?",
    "opts": [
     "Whether the bacterium compares at all",
-    "Whether to use the word thinking for this doing",
     "Whether a microscope works",
+    "Whether to use the word thinking for this doing",
     "Whether sugar exists"
    ],
-   "a": 1,
+   "a": 2,
    "why": "They agree on the facts of what the cell does. The argument is about the word and where to draw its line.",
    "outcome": 5
   },
@@ -2237,12 +2237,12 @@
    "t": "mcq",
    "p": "Which question about a slime mould can nobody yet answer by any experiment?",
    "opts": [
-    "Whether there is anything it is like to be a slime mould",
     "Whether they can cross a plate",
     "Whether they speed up near food",
-    "Whether they leave a trail"
+    "Whether they leave a trail",
+    "Whether there is anything it is like to be a slime mould"
    ],
-   "a": 0,
+   "a": 3,
    "why": "We can measure what a slime mould does. Science has no instrument that reads inner experience, in a slime mould or in another person.",
    "outcome": 5
   },
@@ -2251,11 +2251,11 @@
    "p": "Why do some researchers say thinking is not limited to beings with brains?",
    "opts": [
     "Because every cell has a small brain",
-    "Because brains were never needed by anyone",
     "Sensing, weighing, acting and remembering all happen without neurons",
+    "Because brains were never needed by anyone",
     "Because plants have eyes"
    ],
-   "a": 2,
+   "a": 1,
    "why": "The working list is met by single cells, slime moulds, plants and fungi. Other researchers reply that the word should still be kept for brains.",
    "outcome": 5
   }
@@ -2270,9 +2270,9 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A pot of water cools slowly. A frog who touched hot water stays away later. Which shows memory?",
+     "p": "A pot of water cools slowly. A crow once found food under a blue bowl and now checks blue bowls first. Which shows memory?",
      "opts": [
-      "The frog, because an earlier event changed what the frog does later",
+      "The crow, because an earlier event changed what the crow does later",
       "The water, because it changed after being hot",
       "Both, because both changed",
       "Neither, because only people remember"
@@ -2549,7 +2549,7 @@
       "A Stentor, a one-cell pond being",
       "A slime mould crawling over a log"
      ],
-     "why": "A bacterium is a few thousandths of a millimetre. A white blood cell is several times bigger. A Stentor is about half a millimetre. A slime mould can spread wider than a hand.",
+     "why": "A bacterium is a few thousandths of a millimetre. A white blood cell is several times bigger. A Stentor is up to about a millimetre. A slime mould can spread wider than a hand.",
      "outcome": 0
     },
     {

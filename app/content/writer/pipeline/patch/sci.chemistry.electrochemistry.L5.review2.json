@@ -1,0 +1,35 @@
+{
+ "unit": "sci.chemistry.electrochemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "A tap's plating has worn off, and a magnet sticks to the bare patch. What is under it?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A cell turns a reaction into a current. Electrolysis does the opposite. A current from outside is pushed through a liquid that holds ions, and it forces a reaction uphill. Within weeks of Volta's news in 1800, William Nicholson and Anthony Carlisle in London used a battery to split water into hydrogen and oxygen. In 1807 Humphry Davy used a huge battery to pull two new metals, potassium and sodium, out of compounds that nothing else could break. Aluminium is made this way today. Its ore is dissolved in a molten salt and a very large current is passed through. Each kilogram of new aluminium needs about 14 units of electricity. That is about what a ceiling fan uses if it runs day and night for a week."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Karaikudi, Tamil Nadu, and on the coast nearby. The people and the shop are imagined. What is real: a cell keeps the two halves of a reaction apart so that electrons flow through the circuit, a lead and acid inverter battery and a lithium-ion pack both work this way, a torch left on with its ends joined by a wire runs down fast and gets hot, and nerves carry electrical signals. The Central Electrochemical Research Institute is in Karaikudi. Nobody in the story opens a cell, and nobody should. Joining the two ends of a cell with a wire is dangerous: the cell can get hot enough to burn, leak or burst. The story tells what went wrong, and no one should ever try it."
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "A battery is a reaction whose two halves are held apart, so that the electrons must take the long way round and do work on the way. Rust is the same reaction with no gap and no work done. Stopping rust, charging a phone and firing a nerve are all ways of deciding which road the electrons take."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Zinc gives up electrons more readily than iron. Join a piece of zinc to iron and wet them both. Now the cell has a new anode. The zinc atoms give up electrons and dissolve. The electrons flow into the iron, and the iron becomes the cathode everywhere. Iron atoms stay where they are. The iron is safe for as long as any zinc is left. This works even if the zinc is only touching the iron and does not cover it. Iron or steel coated with zinc is called galvanised. A scratch through the zinc does not matter much, because the zinc around the scratch still protects the bare steel. This is the reverse of the tin case. The Class 4 lesson followed a zinc block on a boat's hull; this card gives the rule behind it."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Wrap the nail tightly in foil, so that the aluminium may give up its electrons in place of the iron."
+  }
+ ]
+}

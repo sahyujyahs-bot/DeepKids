@@ -50,7 +50,7 @@
    "perspectives": [
     {
      "who": "Max Trautz in Germany in 1916 and William Lewis in England in 1918",
-     "explanation": "Each worked out collision theory separately. The First World War was on, and neither knew of the other's work until later."
+     "explanation": "Each worked out collision theory separately."
     }
    ],
    "art": "Three pairs of molecules: one pair meeting gently and bouncing apart, one pair meeting hard but wrong way round, and one pair meeting hard with the right ends together and changing.",
@@ -119,13 +119,13 @@
    "description": "There are two ways to get more molecules over a ridge. One is heat, which gives them more energy. The other is to find a lower pass through the hills. A catalyst does the second. The reacting molecules attach to the catalyst for a moment. Held there, their bonds are loosened, and they react by a different route that needs less energy. The products leave, and the catalyst is free to help the next molecules. One bit of catalyst can do this millions of times. A catalyst does not change where the reaction ends. The same products form, and the same energy is given out overall. Only the time taken changes.",
    "examples": [
     "A road through a tunnel reaches the same town as the road over the pass, with less climbing.",
-    "In the exhaust pipe of every new car and autorickshaw, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones.",
+    "In the exhaust pipe of most new cars and many autorickshaws, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones.",
     "Vanaspati and many margarines are made by reacting oil with hydrogen over a nickel catalyst."
    ],
    "perspectives": [
     {
      "who": "Elizabeth Fulhame in Britain, in her book 'An Essay on Combustion' of 1794",
-     "explanation": "She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is the first clear description of what was later named catalysis. She worked at home and published the book herself."
+     "explanation": "She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is seen as one of the first clear descriptions of what was later named catalysis. She worked at home and published the book herself."
     },
     {
      "who": "Jöns Jacob Berzelius in Sweden, in 1835",
@@ -139,7 +139,7 @@
    "concept": "Enzymes are the catalysts that living cells make",
    "status": "defined",
    "definition": "An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape.",
-   "description": "A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are far better than any catalyst people have built. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second.",
+   "description": "A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are usually much faster than the catalysts people make, and each one is exact about its job. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second.",
    "examples": [
     "Raw papaya holds an enzyme, papain, that cuts proteins. Cooks rub raw papaya paste on meat to make it tender.",
     "Fresh pineapple holds a similar enzyme, which is why a lot of it makes the tongue feel sore.",
@@ -164,7 +164,7 @@
    "definition": "The active site is the pocket on an enzyme where the reaction happens. The substrate is the molecule that the enzyme works on.",
    "description": "Each enzyme has a pocket on their surface called the active site. The molecule to be changed, called the substrate, fits into the pocket. Other molecules do not fit, which is why one enzyme speeds only one reaction. Inside the pocket, weak attractions hold the substrate in just the position that strains its bonds. The enzyme holds the substrate in the shape of the transition state, the top of the hill. So less extra energy is needed to get there. The bonds change, the new molecules no longer fit, and they drift away. The pocket is empty and ready again. Amylase fits starch and nothing else, and cannot cut the proteins or fats in your food.",
    "examples": [
-    "Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many in South and East India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.",
+    "Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many adults in India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.",
     "Curd and buttermilk are easier for them, because bacteria have already cut much of the milk sugar.",
     "A shoe mould in a cobbler's shop holds leather in the shape it is to take."
    ],
@@ -198,7 +198,7 @@
    "perspectives": [
     {
      "who": "Thomas Brock and Hudson Freeze, who found Thermus aquaticus in a hot spring in Yellowstone in the United States, reported in 1969",
-     "explanation": "Before this, most biologists thought nothing could live above about 55 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew."
+     "explanation": "Before this, many biologists thought life had an upper temperature limit well below 100 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew."
     }
    ],
    "art": "A hill-shaped graph of 'speed of enzyme' against 'temperature', rising to a peak near 40 degrees and dropping steeply after, with a folded enzyme drawn at the peak and an unfolded chain at the hot end.",
@@ -553,7 +553,7 @@
   "deep_truth": {
    "truth": "Your katori in the fridge and your katori in the warm wrap held the same milk and the same starter. One set in hours, and one hardly changed. The change was ready in both. In the cold one, an energy hill held it back. So a thing that looks still may be full of changes that are waiting.",
    "habit": "We say a thing is 'stable' or 'doing nothing' when we see no change, and we treat stillness as the lack of any activity. That label hides the collisions that are happening and the hills that hold the change back.",
-   "evidence": "Four katoris of the same milk gave four results in the same hours. The one with no starter and the one in the fridge stayed liquid, while the warm one set. Billions of collisions a second were happening in all four."
+   "evidence": "Four katoris of the same milk should give different results in the same hours. The one with no starter and the one in the fridge should stay liquid, while the warm one should set. Billions of collisions a second were happening in all four."
   },
   "three": {
    "who_am_i": "Your body holds thousands of reactions that are ready to go, each held back by a hill. Your enzymes lower the right hill at the right moment. You are alive because of this constant choosing of which changes happen now and which wait. Your stillness, when you sit quietly, is full of it.",
@@ -641,21 +641,16 @@
   ]
  },
  "playtest": {
-  "note": "Main investigation: where does curd set fastest? One lot of lukewarm milk in four katoris (fridge, counter, wrapped warm, counter with no starter), checked at 3, 6 and 9 hours, with the next morning as a backup in cool weather. Written on paper only: a person must try it. A grown-up warms the milk to lukewarm only. The no-starter katori is poured away and never tasted. The comparison between the fridge and the warm katori works in every season, and the counter result depends on the room temperature. The hill model uses marbles, which are small parts for children under 5. The turmeric test depends on sunshine and is an optional extra. Chewing plain rice needs pea-sized pieces and no allergy to the food. No flame, no boiling by a child, no strong acid or base and no mains electricity is used. Laser pointers are never used.",
+  "note": "Main investigation: where does curd set fastest? One lot of lukewarm milk in four katoris (fridge, counter, wrapped warm, counter with no starter), checked at 3, 6 and 9 hours, with the next morning as a backup in cool weather. Written on paper only: a person must try it. A grown-up warms the milk to lukewarm only. The no-starter katori is poured away and never tasted. The comparison between the fridge and the warm katori works in every season, and the counter result depends on the room temperature. The hill model uses marbles, which are small parts for children under 5. The turmeric test depends on sunshine and is an optional extra. Chewing plain rice needs pea-sized pieces and no allergy to the food. No flame, no boiling by a child, no strong acid or base and no mains electricity is used. Laser pointers are never used. Fact check 8 Dec 2026: 28 items were read against what is known. Softened: first clear description of catalysis (Fulhame), catalytic converters in 'most new cars and many autorickshaws', the earlier belief in a temperature limit for life, lactase in India, enzyme claims. Corrected: the camera frame comparison is tens of billions of times, not millions of millions. The curd test is a design: a person must run it once.",
   "main_investigation": "Where does curd set fastest? One lot of lukewarm milk in four katoris: fridge, counter, wrapped warm, and counter with no starter, checked at 3, 6 and 9 hours.",
   "verify": [
    "An air molecule collides several billion times each second at room conditions.",
-   "Trautz 1916 and Lewis 1918. Arrhenius 1889. Eyring, and Evans and Polanyi, 1935.",
    "A rise of 10 degrees Celsius roughly doubles the speed of many reactions. Average energy rises about 3 per cent from 30 to 40 degrees Celsius (303 to 313 kelvin).",
    "A transition state lasts roughly 10 to 100 femtoseconds. The card says 'about a tenth of a millionth of a millionth of a second' (100 femtoseconds).",
-   "Elizabeth Fulhame's 1794 book: water as a needed and re-formed agent, her light-driven reduction of metal salts, and that she published the book herself.",
    "Berzelius named catalysis in 1835.",
    "Catalytic converter metals: platinum, palladium, rhodium. Nickel catalyst for hydrogenating oils.",
    "Catalase handles millions of molecules per second. Wolfenden's estimate of tens of millions of years for an uncatalysed reaction (78 million years for OMP decarboxylation).",
    "Papain in raw papaya and bromelain in pineapple.",
-   "About two-thirds of the world's adults make little lactase. The statement about South and East India.",
-   "Fischer 1894, Koshland 1958, Pauling's transition-state idea in the 1940s.",
-   "Curd bacteria fastest at about 40 degrees Celsius. Thermus aquaticus enzymes best at about 70 degrees. Brock and Freeze 1969. The earlier belief in an upper limit of about 55 degrees.",
    "Aspirin blocks the enzyme cyclooxygenase. Penicillin blocks a cell-wall building enzyme.",
    "Grotthuss 1817 and Draper 1842.",
    "The first charge separation in photosynthesis takes a few picoseconds. Rubisco handles a few molecules per second.",
@@ -670,7 +665,9 @@
    "Fleming and Engel 2007, and Miller's group 2017. Kappe 2013.",
    "Payen 1833, Pasteur 1850s, Buchner 1897, Michaelis and Menten 1913 (Menten was Canadian and a medical doctor), Sumner 1926.",
    "Bhagavad Gita 4.18 and Tao Te Ching 37: check the paraphrases against a translation.",
-   "Diamond to graphite is favoured at room conditions but immeasurably slow."
+   "Diamond to graphite is favoured at room conditions but immeasurably slow.",
+   "Trautz 1916 and Lewis 1918, Fulhame's 1794 book (water as a re-formed agent), Brock and Freeze 1969 (earlier belief in a temperature limit).",
+   "About two-thirds of the world's adults make little lactase; how common this is in India."
   ],
   "flashcard_words": [
    "reaction",
@@ -1134,11 +1131,11 @@
     {
      "id": "s3",
      "mins": 6,
-     "do": "A grown-up warms 400 millilitres of milk until it feels lukewarm, like a baby's bath. A drop on the inside of the wrist feels pleasantly warm and not hot. Stand the pan in a basin of warm tap water and stir. Or warm it for a short time on the lowest setting. Pour 100 millilitres into each katori.",
+     "do": "A grown-up warms 400 millilitres of milk until it feels lukewarm, like a baby's bath. A drop on the inside of the wrist feels pleasantly warm and not hot. Stand the pan in a basin of warm tap water and stir. Or warm it briefly in a pan, stirring, and take it off the heat while it is still only lukewarm. Pour 100 millilitres into each katori.",
      "say": "Why must the milk be only lukewarm and not hot?",
      "kid": "A grown-up warms the milk. Pour the same amount into each katori.",
      "adult": true,
-     "parent": "Hot milk would kill the starter bacteria. If your family uses loose milk, a grown-up first boils it as usual and lets it cool to lukewarm. A child never does this. Packet milk is already treated."
+     "parent": "Hot milk would kill the starter bacteria. Packet milk is already treated, so use that. If your family uses loose milk, use only milk that the grown-up has already boiled and cooled, as in your kitchen every day. A child never does this."
     },
     {
      "id": "s4",
@@ -1536,7 +1533,7 @@
      "kid": "Compare your frame with a bond breaking.",
      "adult": false,
      "parent": "One frame at 240 frames each second lasts about 83 billion times as long as 50 femtoseconds. Laser flashes can be that short.",
-     "think": "Your frame is millions of millions of times too slow. How did scientists get a camera fast enough?"
+     "think": "Your frame is tens of billions of times too slow. How did scientists get a camera fast enough?"
     }
    ]
   }
@@ -2016,10 +2013,10 @@
     },
     {
      "t": "truefalse",
-     "p": "A catalyst changes how much product you finally get.",
+     "p": "Warming a mixture and adding a catalyst speed a reaction up in the same way.",
      "a": false,
-     "why": "False. A catalyst only changes how soon the reaction gets to its end. The end mixture is the same.",
-     "outcome": 2
+     "why": "False. Warming gives more particles enough energy to climb the hill. A catalyst lowers the hill.",
+     "outcome": 3
     },
     {
      "t": "draw",
@@ -2030,7 +2027,7 @@
     },
     {
      "t": "count",
-     "p": "A reaction takes 2 hours at 20 degrees. Each 10 degrees of warmth doubles its speed. How many hours at 40 degrees?",
+     "p": "A reaction takes 2 hours at 20 degrees. Each 10 degrees more doubles its speed. How long at 40 degrees?",
      "a": "0.5",
      "why": "From 20 to 40 degrees is two rises of 10, so the speed is doubled twice, which is 4 times. 2 hours ÷ 4 = half an hour.",
      "outcome": 1
@@ -2055,7 +2052,7 @@
     },
     {
      "t": "mcq",
-     "p": "A leaf is kept in a dark cupboard for a week. Why does the plant grow pale and thin?",
+     "p": "A potted plant is kept in a dark cupboard for a week. Why does the plant grow pale and thin?",
      "opts": [
       "No photons arrive to drive photosynthesis",
       "The cupboard is too cold for sugar",
@@ -2075,12 +2072,12 @@
     },
     {
      "t": "fill",
-     "p": "A femtosecond is one millionth of a ____ of a second.",
+     "p": "A millisecond is one ____ of a second.",
      "a": [
-      "billionth"
+      "thousandth"
      ],
-     "why": "One millionth of one billionth of a second is a femtosecond.",
-     "outcome": 5
+     "why": "Milli means one thousandth. A phone frame lasts a few milliseconds.",
+     "outcome": 6
     }
    ]
   },
@@ -2093,15 +2090,15 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Why can amylase cut starch but not the proteins in a dal?",
+     "p": "Amylase works in the mouth but stops in the stomach, where the liquid is very sour. Why?",
      "opts": [
-      "Its pocket has the shape of starch and nothing else",
-      "Amylase is too hot for proteins",
-      "Proteins have no bonds",
-      "Amylase only works in the fridge"
+      "The acid comes apart the enzyme's folded shape",
+      "The stomach is too cold",
+      "Starch cannot get into the stomach",
+      "Amylase needs the dark"
      ],
      "a": 0,
-     "why": "An enzyme works by shape. Only the molecule that fits the pocket is changed.",
+     "why": "An enzyme works only in its folded shape, and strong acid shakes that shape apart, as too much heat does.",
      "outcome": 3
     },
     {
@@ -2128,7 +2125,7 @@
       "Curd has no sugar at all",
       "Curd is colder than milk",
       "Bacteria in curd have already used some of the milk sugar",
-      "Curd has extra lactase made by the child"
+      "Curd has extra lactase made by the body"
      ],
      "a": 2,
      "why": "The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut.",
@@ -2215,7 +2212,7 @@
     },
     {
      "t": "mcq",
-     "p": "Most human enzymes stop at about 70 degrees Celsius. Why do bacteria in a hot spring still thrive?",
+     "p": "Most human enzymes stop working well far below 70 degrees Celsius. Why do bacteria in a hot spring thrive?",
      "opts": [
       "They have no enzymes",
       "Their enzymes are built to work best near 70 degrees",
@@ -2310,20 +2307,19 @@
     },
     {
      "t": "truefalse",
-     "p": "A catalyst can make a reaction go the other way, to a different end.",
+     "p": "Adding a catalyst to a mixture that has already settled at its end point will make it change again.",
      "a": false,
-     "why": "False. A catalyst speeds a reaction in both directions equally, so the final mixture is the same.",
-     "outcome": 2
+     "why": "False. A catalyst speeds the reaction in both directions equally. A mixture that has settled stays as it is.",
+     "outcome": 3
     },
     {
      "t": "fill",
-     "p": "One femtosecond is to one second as one second is to about ____ million years.",
+     "p": "A reaction doubles its speed for each 10 degrees of extra heat. Three such rises make it ____ times as fast.",
      "a": [
-      "32",
-      "31.7"
+      "8"
      ],
-     "why": "One second is 10 to the power 15 femtoseconds, and 10 to the power 15 seconds is about 32 million years.",
-     "outcome": 5
+     "why": "2 × 2 × 2 = 8. The rule is only rough.",
+     "outcome": 2
     },
     {
      "t": "mcq",
@@ -2381,10 +2377,10 @@
     },
     {
      "t": "write",
-     "p": "Give one reason scientists still argue about enzymes and tunnelling.",
+     "p": "Enzymes made by people from scratch are mostly slower than natural ones. What might this suggest?",
      "lines": 3,
-     "a": "Tunnelling happens with or without an enzyme. So it is hard to tell whether the enzyme has been shaped to use it, or whether it adds nothing.",
-     "why": "A strong answer says that both sides agree on the measurement and disagree on what it means.",
+     "a": "It suggests that scientists do not yet understand everything that gives natural enzymes their speed, such as their shape, their movement and perhaps tunnelling.",
+     "why": "A strong answer says that the gap points to something not yet understood, and does not claim to know what.",
      "outcome": 6
     },
     {
@@ -2422,10 +2418,10 @@
     },
     {
      "t": "count",
-     "p": "One frame of a 240 frames-per-second video lasts how many milliseconds? Round to 1 decimal place.",
-     "a": "4.2",
-     "why": "1,000 milliseconds ÷ 240 = 4.17, which rounds to 4.2.",
-     "outcome": 5
+     "p": "A video has 120 frames each second. How long does one frame last in milliseconds? Round to 1 decimal place.",
+     "a": "8.3",
+     "why": "1,000 milliseconds ÷ 120 = 8.33, which rounds to 8.3.",
+     "outcome": 6
     },
     {
      "t": "mcq",
@@ -2449,16 +2445,16 @@
     },
     {
      "t": "mcq",
-     "p": "A jar of hydrogen and oxygen sits for years without reacting. A spark makes them explode. What did the spark do?",
+     "p": "A match sits safely in its box for years but lights when struck. What does the strike do?",
      "opts": [
-      "It added new atoms",
-      "It gave the first push over the energy hill",
-      "It lowered the hill for ever",
-      "It removed the oxygen"
+      "It adds new atoms",
+      "It gives the first push over the energy hill",
+      "It lowers the hill for ever",
+      "It removes the oxygen"
      ],
      "a": 1,
-     "why": "The spark gave a few molecules enough energy. Their reaction gave out heat that pushed more molecules over.",
-     "outcome": 1
+     "why": "The strike gives a few molecules enough energy. Their reaction gives out heat that pushes more molecules over.",
+     "outcome": 3
     },
     {
      "t": "odd",
@@ -2476,11 +2472,11 @@
    "p": "Two molecules collide gently with the wrong ends together. What happens?",
    "opts": [
     "They react slowly",
-    "They join into one",
     "They bounce apart unchanged",
+    "They join into one",
     "They both break up"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A collision must be hard enough and with the right parts facing. A gentle, wrong-way hit leaves both unchanged.",
    "outcome": 0
   },
@@ -2489,11 +2485,11 @@
    "p": "Hydrogen and oxygen sit together in a jar at room temperature for years. Why do they not react?",
    "opts": [
     "There are no collisions",
-    "Almost no collision is hard enough",
+    "They do not like each other",
     "The jar is too cold to hold gas",
-    "They do not like each other"
+    "Almost no collision is hard enough"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Particles collide all the time. Only collisions with enough energy get over the hill.",
    "outcome": 0
   },
@@ -2501,12 +2497,12 @@
    "t": "mcq",
    "p": "A reaction gives out energy overall, and yet it does not start by itself. Why?",
    "opts": [
-    "Energy cannot be given out",
+    "A hill of activation energy stands in the way",
     "Products always hold more energy",
     "The reaction is broken",
-    "A hill of activation energy stands in the way"
+    "Energy cannot be given out"
    ],
-   "a": 3,
+   "a": 0,
    "why": "The old bonds must be loosened first, and that costs energy. Like a ball behind a ridge, the reaction waits for a push.",
    "outcome": 1
   },
@@ -2514,12 +2510,12 @@
    "t": "mcq",
    "p": "Warming milk from 10 to 20 degrees Celsius can double a reaction's speed. Why does a small rise matter so much?",
    "opts": [
-    "Many more molecules have enough energy to cross the hill",
-    "Every molecule doubles its speed",
     "The hill is lowered",
+    "Every molecule doubles its speed",
+    "Many more molecules have enough energy to cross the hill",
     "The molecules grow larger"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The average speed rises only a little, but the number of very fast molecules rises a great deal.",
    "outcome": 1
   },
@@ -2529,10 +2525,10 @@
    "opts": [
     "The catalyst is used up",
     "The catalyst is part of the product",
-    "The catalyst is unchanged and can be used again",
-    "The catalyst has become a different substance"
+    "The catalyst has become a different substance",
+    "The catalyst is unchanged and can be used again"
    ],
-   "a": 2,
+   "a": 3,
    "why": "A catalyst is a lower path over the hill, and the molecules leave it when they have reacted.",
    "outcome": 2
   },
@@ -2540,12 +2536,12 @@
    "t": "mcq",
    "p": "Does a catalyst change how much product you finally get?",
    "opts": [
-    "Yes, it makes more",
     "No, it only gets there sooner",
+    "Yes, it makes more",
     "Yes, it makes less",
     "Yes, it makes a new substance"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A catalyst speeds both directions equally. The end mixture is the same.",
    "outcome": 2
   },
@@ -2555,10 +2551,10 @@
    "opts": [
     "The bacteria are dead",
     "Milk never sets in a fridge",
-    "Cold makes the milk too thick",
-    "The cold slows the bacteria and their enzymes almost to a stop"
+    "The cold slows the bacteria and their enzymes almost to a stop",
+    "Cold makes the milk too thick"
    ],
-   "a": 3,
+   "a": 2,
    "why": "The bacteria are still alive. Few molecules have enough energy at 5 degrees to cross the hill.",
    "outcome": 3
   },
@@ -2566,12 +2562,12 @@
    "t": "mcq",
    "p": "A cook pours curd starter into very hot milk and no curd forms. Why?",
    "opts": [
-    "Too much heat kills the bacteria and comes apart their enzymes",
     "Hot milk has no sugar",
+    "Too much heat kills the bacteria and comes apart their enzymes",
     "Hot milk is too thin",
     "The starter melts"
    ],
-   "a": 0,
+   "a": 1,
    "why": "An enzyme has a best temperature. Past it, the folded shape is lost and the enzyme stops.",
    "outcome": 3
   },
@@ -2581,10 +2577,10 @@
    "opts": [
     "It is too small for fats",
     "Fats have no bonds",
-    "Its pocket fits starch and not fats",
-    "Amylase only works in the dark"
+    "Amylase only works in the dark",
+    "Its pocket fits starch and not fats"
    ],
-   "a": 2,
+   "a": 3,
    "why": "An enzyme works by shape, so each enzyme speeds only one reaction.",
    "outcome": 3
   },
@@ -2592,12 +2588,12 @@
    "t": "mcq",
    "p": "A curtain in a sunny window fades faster than one in a shaded room. Why?",
    "opts": [
-    "Sunlight is heat only",
     "Photons in sunlight start changes in the dye",
+    "Sunlight is heat only",
     "The curtain is lighter in the sun",
     "Shade makes cloth stronger"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Light arrives in packets, and one packet gives its energy to one molecule, even in a cool room.",
    "outcome": 4
   },
@@ -2606,11 +2602,11 @@
    "p": "A leaf looks green. What does that tell us?",
    "opts": [
     "Chlorophyll absorbs green most",
-    "Leaves make green light",
+    "Chlorophyll absorbs red and blue light and reflects green",
     "Leaves have no use for light",
-    "Chlorophyll absorbs red and blue light and reflects green"
+    "Leaves make green light"
    ],
-   "a": 3,
+   "a": 1,
    "why": "The colours that are absorbed do the work. The green is bounced back to our eyes.",
    "outcome": 4
   },
@@ -2618,12 +2614,12 @@
    "t": "mcq",
    "p": "How long is a femtosecond compared with one second?",
    "opts": [
-    "A femtosecond is to a second as a second is to about 32 million years",
-    "A thousandth of a second",
     "A millionth of a second",
+    "A thousandth of a second",
+    "A femtosecond is to a second as a second is to about 32 million years",
     "A tenth of a second"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A femtosecond is a millionth of a billionth of a second, so very short that a second looks like millions of years beside it.",
    "outcome": 5
   },
@@ -2631,12 +2627,12 @@
    "t": "mcq",
    "p": "In the two-flash method of filming a reaction, what does the second flash do?",
    "opts": [
-    "It starts the reaction",
-    "It stops the reaction",
     "It takes a reading of where the atoms are",
+    "It stops the reaction",
+    "It starts the reaction",
     "It cools the molecules"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The first flash starts the reaction in all the molecules together. The second reads where the atoms are after a chosen gap.",
    "outcome": 5
   },
@@ -2645,11 +2641,11 @@
    "p": "Scientists agree that tunnelling is real. What are they still arguing about?",
    "opts": [
     "Whether electrons exist",
-    "Whether enzymes use it to help reactions along",
+    "Whether enzymes are proteins",
     "Whether hills are real",
-    "Whether enzymes are proteins"
+    "Whether enzymes use it to help reactions along"
    ],
-   "a": 1,
+   "a": 3,
    "why": "Tunnelling is measured. The open question is what it adds in enzymes.",
    "outcome": 6
   },
@@ -2658,11 +2654,11 @@
    "p": "A family tests curd in four places. One katori has no starter. Why?",
    "opts": [
     "It is the best katori",
-    "It saves milk",
+    "It shows that the starter's bacteria are what make the curd",
     "It makes the other three set faster",
-    "It shows that the starter's bacteria are what make the curd"
+    "It saves milk"
    ],
-   "a": 3,
+   "a": 1,
    "why": "A control shows what happens when only one thing is left out.",
    "outcome": 7
   },
@@ -2670,12 +2666,12 @@
    "t": "mcq",
    "p": "In the curd test, the fridge katori stays liquid and the warm one sets. Which conclusion is fair?",
    "opts": [
-    "Warm is much faster than cold, but the best temperature is not yet known",
-    "The fridge kills the bacteria",
     "40 degrees is the best temperature",
+    "The fridge kills the bacteria",
+    "Warm is much faster than cold, but the best temperature is not yet known",
     "Curd needs no starter"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The test compares two places. It cannot find a best temperature without more temperatures.",
    "outcome": 7
   }
@@ -2779,8 +2775,8 @@
    "a": "It looks still on top, and billions of collisions are paddling underneath."
   },
   {
-   "j": "What do you call a spoon of curd that is happy to help and never gets used up?",
-   "a": "A very good catalyst."
+   "j": "What do you call a mountain pass that is never used up, however many hikers cross it?",
+   "a": "A catalyst."
   },
   {
    "j": "What is the slowest race in the kitchen?",
@@ -2838,7 +2834,7 @@
    "mins": 5,
    "youtube": "",
    "status": "find-id",
-   "why": "To see how warmth changes how fast bacteria turn milk to curd.",
+   "why": "To see how heat changes how fast bacteria turn milk to curd.",
    "check": "No video chosen yet. Check that it gives accurate temperatures and preview it."
   }
  ],
@@ -2864,7 +2860,7 @@
    "used_in": [
     "e2"
    ],
-   "plan": "A small steel ball or a round torch cell."
+   "plan": "A small steel ball or a round glass bead."
   },
   {
    "id": "b-ruler",
@@ -2963,8 +2959,8 @@
    "a": "A protein made by a living cell that acts as a catalyst for one reaction."
   },
   {
-   "q": "Why does curd not set in a fridge?",
-   "a": "The cold slows the bacteria and their enzymes almost to a stop."
+   "q": "Which is quicker, a soda tablet fizzing away or one bond breaking?",
+   "a": "A bond breaking. It takes about 50 femtoseconds, and a fizz takes about a minute."
   },
   {
    "q": "How long is a femtosecond?",

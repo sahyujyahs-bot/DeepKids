@@ -1,7 +1,7 @@
 # A sense of self: how a brain builds the story of 'me', and who else knows themselves in a mirror
 `sci.mind.sense-of-self.L5`
 
-**Summary.** You look in a mirror and know at once that the face is yours. A baby of ten months does not, and a magpie does. So what does a mirror really test? In this lesson you run a memory test that shows your sense of 'me' at work, and you follow the mirror test from chimpanzees to elephants, dolphins, crows and a small reef fish. You also find out how a brain stitches memories into a story of who you are, and why that story keeps being rewritten.
+**Summary.** You look in a mirror and know at once that the face is yours. A baby of ten months does not, and some magpies seem to. So what does a mirror really test? In this lesson you run a memory test that shows your sense of 'me' at work, and you follow the mirror test from chimpanzees to elephants, dolphins, crows and a small reef fish. You also find out how a brain stitches memories into a story of who you are, and why that story keeps being rewritten.
 
 **Intro.** *Say your name aloud. Now answer this: were you the same 'you' when you were two years old? You remember nothing from then. So how do you know that child was you?* Most of what you know about your first years was told to you by others, or comes from photographs. Yet you have no doubt that the baby in the photo was you. Your brain has joined that baby, the child of last year and the child of this morning into one line called 'me'. Today you will test what this 'me' does to your memory. Then you will ask how it is built, when it begins, and which other animals show signs of having one.
 
@@ -24,7 +24,7 @@
 - **Self-recognition**: Knowing that the one in the mirror is you, shown by what you do and not by what you say. *e.g.* A child who touches her own nose when she sees a mark in the mirror recognises herself.
 - **Self-awareness**: Knowing things about yourself, such as how you look or what you know. It comes in kinds, and there is no one test for all of them. *e.g.* Knowing that you are unsure of a spelling is one kind of self-awareness.
 - **Cleaner wrasse**: A small reef fish who eats loose bits off the skin of other fish. They live on reefs such as those of Lakshadweep and the Andaman Islands. *e.g.* Cleaner wrasse gave a surprising result in a mirror test.
-- **Magpie**: A black-and-white bird of the crow family who can pass a mirror mark test. The magpie-robin of India is a different bird. *e.g.* A magpie scratched at a sticker she saw only in a mirror.
+- **Magpie**: A black-and-white bird of the crow family. In one study, two of five magpies seemed to pass a mirror mark test. The magpie-robin of India is a different bird. *e.g.* A magpie scratched at a sticker she saw only in a mirror.
 - **Behaviour**: What a being does, which can be watched and counted. *e.g.* A magpie scratching at a sticker is behaviour.
 - **Species**: One kind of living being, such as a human, a chimpanzee or a dolphin. *e.g.* Chimpanzees and elephants are different species.
 - **Anaesthetic**: A medicine given by a doctor or a trained helper that makes a body sleep so that nothing is felt during a short procedure. *e.g.* Gordon Gallup used a sleep medicine before painting a mark on each chimpanzee.
@@ -76,10 +76,10 @@ Passing the mark test is the end of a ladder. Researchers who test non-human ani
 - e.g. A puppy barks at the mirror for a few days and then loses interest. The puppy has stopped at step one or two.
 - e.g. The Asian elephants tested in New York swayed, put their trunks into their mouths in front of the mirror and looked inside.
 - e.g. You did step three yourself once, long ago, waving at a mirror and watching the wave come back.
-### Is the mirror test the same for children everywhere? A study in five countries says no · *debated*
+### Is the mirror test the same for children everywhere? Studies in several countries say no · *debated*
 **Definition:** A test is culture-fair when children from different ways of life understand it in the same way.
 
-The ages on the mirror ladder came from children in the United States and Europe. In 2011 Tanya Broesch and her team gave the mark test to children in Kenya, Fiji, Peru and two Caribbean islands, as well as in the United States and Canada. In the North American groups most children over two touched the mark. In rural Kenya, only 2 of 82 children did, though some were six years old. Those children did not play or look puzzled. They stood still and stared. The team did not conclude that the children lacked a sense of self. Six-year-olds everywhere know who they are. In homes where children are raised to be quiet and respectful before adults, a strange mark put there by a grown-up may be something you leave alone. So the test also measures what a child thinks is expected.
+The ages on the mirror ladder came from children in the United States and Europe. In 2011 Tanya Broesch and her team gave the mark test to children in Kenya, Fiji, Peru and two Caribbean islands, as well as in the United States and Canada. In the North American groups most children over two touched the mark. In rural Kenya, among 82 children aged from 18 months to 6 years, very few touched the mark, though some were six years old. Those children did not play or look puzzled. Many stood still and stared. The team did not conclude that the children lacked a sense of self. Six-year-olds everywhere know who they are. The team suggested that in places where children learn to stay quiet and respectful with adults, a strange mark put there by a grown-up may be something you leave alone. So the test also measures what a child thinks is expected.
 - e.g. A child may spot a mark and wait politely for the grown-up who put it there to say something.
 - e.g. Children in homes with few mirrors may know their own face mainly from still water, steel plates and phone screens.
 - e.g. A school test written in English measures English as well as the subject. Every test measures more than one thing.
@@ -116,7 +116,7 @@ In 2019 Masanori Kohda and his team in Osaka, Japan, reported on cleaner wrasse 
 
 Dogs ignore the mark in a mirror. For years that was taken to mean dogs have no idea of self. But a dog's world is built mainly from smells. Eyes come second. In 2017 the American dog researcher Alexandra Horowitz tried a test for the nose. Thirty-six dogs were offered small pots holding their own urine, other dogs' urine, and their own urine with a new smell added. The dogs spent longest sniffing their own urine when it had been changed. It was as if they noticed 'this is mine, and something is different'. That is the smell version of spotting a mark on your own face. So the mirror test has a built-in bias. It suits animals who see well, care about marks on their skin and have a hand, trunk or foot to reach with.
 - e.g. In 2001 the biologist Marc Bekoff moved patches of yellow snow about and found that his dog Jethro sniffed his own for a shorter time than other dogs' patches.
-- e.g. A team at the University of Delhi reported in 2020 that Indian house crows showed mark-directed behaviour at a mirror. Results with crows and their relatives differ from study to study.
+- e.g. In 2019 a team in India reported that Indian house crows passed a mirror mark test. In 2021 another Indian team, at the National Brain Research Centre in Gurugram, tested five house crows and saw no mark-directed behaviour. Results with crows and their relatives differ from study to study.
 - e.g. Bats know the world largely by echoes, and many snakes by chemicals picked up on the tongue. Nobody has yet built a self test for either.
 - **Alexandra Horowitz, Barnard College, New York:** Dogs tell their own smell from others' and notice when it is altered. That is a form of self-recognition in the sense that matters to a dog.
 - **Gordon Gallup Junior and like-minded researchers:** Telling 'mine' from 'not mine' by smell is something many animals do, and it may need no idea of oneself at all. The mirror test asks for more: understanding that an outside picture stands for you.
@@ -184,12 +184,12 @@ If the story is edited, then no line in it is final. That matters most for the u
 ### A person can lose the story and still be someone: the self without memory · *idea*
 **Definition:** Amnesia is a loss of memory after an illness or injury to the brain. A person with amnesia is as much a person as anyone.
 
-If 'me' were only the story, a person who lost the story would lose the self. That is not what happens. In 1985 the British musician Clive Wearing had a brain infection that left him unable to keep any new memory for more than about half a minute. He also lost most of his past. He still greeted his wife Deborah with joy each time she entered the room. He could still conduct a choir and play the piano. He still felt, in every moment, that he was awake and here. So the bare feeling of being someone now does not need the story. Gallagher's minimal self stays when the narrative self is damaged. Babies too young for any story, and perhaps many non-human animals, may live mostly in this layer.
+If 'me' were only the story, a person who lost the story would lose the self. That is not what happens. In 1985 the British musician Clive Wearing had a brain infection that left him unable to keep any new memory for more than about half a minute. He also lost most of his past. He still greeted his wife Deborah with joy each time she entered the room. He could still conduct a choir and play the piano. He seemed to feel, moment by moment, that he was awake and here. So it seems that the bare feeling of being someone now does not need the story. Gallagher's minimal self stays when the narrative self is damaged. Babies too young for any story, and perhaps many non-human animals, may live mostly in this layer.
 - e.g. Waking from deep sleep, there is a second when you know you are here before you know where, what day or even who.
 - e.g. People in the late stages of memory illness often still enjoy music, respond to kindness and show their old manners.
 - e.g. A newborn turns towards a touch on the cheek from someone else more than towards the touch of their own hand. Some sorting of self from other is there from the first days.
 - **The neurologist Oliver Sacks, who wrote about Clive Wearing:** Music and love reached him when facts could not. A self may be carried in skills, feelings and bonds as much as in remembered events.
-- **Philosophers who follow John Locke, writing in 1689:** Locke argued that being the same person over time rests on memory linking then to now. On that view a person with no links to the past is, in an important sense, starting afresh each moment.
+- **Philosophers who follow John Locke, writing in the 1690s:** Locke argued that being the same person over time rests on memory linking then to now. On that view a person with no links to the past is, in an important sense, starting afresh each moment.
 ### No single spot in the brain holds the self · *defined*
 **Definition:** A brain network is a set of separate brain areas that become active together and exchange signals.
 
@@ -228,7 +228,7 @@ Findings about self-knowledge now shape real decisions. Zoos and rescue centres 
 - **Philosophers who answer them:** A robot's self-model is a set of numbers about limb lengths. Nothing shows that there is anything it is like to be the robot. A model of a self and an experienced self may be quite different things.
 
 ## Mostly agreed
-- Human babies tell their own body from others' long before they can pass a mirror test. *How we know:* In 1997 Philippe Rochat and Susan Hespos found that newborns, within a day of birth, turned to root and suck far more when another person's finger touched their cheek than when their own hand did.
+- Human babies tell their own body from others' long before they can pass a mirror test. *How we know:* In 1997 Philippe Rochat and Susan Hespos found that newborns, within the first days of life, turned to root and suck far more when another person's finger touched their cheek than when their own hand did.
 - Seeing your own face in a mirror is a recent experience for most of humankind. *How we know:* Clear glass mirrors became common in ordinary homes only in the last few hundred years. Before that people knew their faces from still water and from polished metal, such as the bronze mirrors still made by hand at Aranmula in Kerala.
 - Not every individual of a 'passing' species passes the mirror test. *How we know:* In studies of chimpanzees, a good share of the adults tested do not touch the mark, and very young and very old chimpanzees pass least often. One of the three elephants tested in 2006 passed.
 
@@ -263,7 +263,7 @@ You have tested what 'me' does to memory, and you have seen how a brain and a fa
 
 This lesson took the self apart into layers and found each one made of connections: sight matched with touch, plan matched with result, a word tied to a life, a child's day retold by a grown-up. Nothing in it stands alone. That is a finding of science. The Upanishads say that when all the layers are seen as passing, what remains is the awareness that sees them, and that this awareness is the same in every being. Consciousness is that ground. Many scientists and philosophers hold that nothing remains beyond the layers, and their view is given below.
 
-- **Chandogya Upanishad, chapter 8, sections 7 to 12:** Indra and Virochana come to Prajapati to learn what the self is. He tells them to look into a pan of water and say what they see. Virochana sees his well-dressed body and leaves content. Indra sees that this body will grow old and be hurt, and he returns to ask again, and again, for many years. (This is a mirror test about three thousand years before Gallup's. The lesson's science agrees with Indra's first doubt: recognising the body in a reflection is one layer of self and not the whole of it. What Prajapati finally teaches goes beyond what science can test.)
+- **Chandogya Upanishad, chapter 8, sections 7 to 12:** Indra and Virochana come to Prajapati to learn what the self is. He tells them to look into a pan of water and say what they see. Virochana sees his well-dressed body and leaves content. Indra sees that this body will grow old and be hurt, and he returns to ask again, and again, for many years. (This is a kind of mirror test more than two thousand years before Gallup's. The lesson's science agrees with Indra's first doubt: recognising the body in a reflection is one layer of self and not the whole of it. What Prajapati finally teaches goes beyond what science can test.)
 - **Milindapanha, the dialogue of the chariot:** The monk Nagasena asks King Milinda to point to his chariot. The king cannot find it in any one part. 'Chariot', they agree, is a word used when parts work together. Nagasena says his own name is the same kind of word. (Brain scans find no one place that holds the self, only networks working together. Nagasena reached a similar picture by reasoning. He drew from it a teaching about letting go, which is not a scientific claim.)
 - **Taittiriya Upanishad, part 2, the teaching of the five sheaths:** A person is described as layers, one inside another: a body made of food, then breath, then mind, then understanding, then joy. The student is led inwards, layer by layer, to ask what the self is. (The lesson also found layers: body, doer and story. The Upanishad's list is different and far older, and it aims at what lies within all layers. Both refuse to treat 'me' as one simple thing.)
 - Science (settled): Body ownership, the sense of doing and the life story are separate processes that a brain keeps putting together, and each can be altered on its own.
@@ -622,46 +622,46 @@ Up in the neem the robin had stopped scolding. He dropped to the handlebar again
 
 ## Quiz
 1. (mcq) Which moment shows the doer layer of the sense of self?  
-   Options: Knowing where your foot is with your eyes shut / Telling a friend about last year's festival / Pressing a switch and feeling 'I made the light come on' / Feeling your heart beat after running  
+   Options: Knowing where your foot is with your eyes shut / Pressing a switch and feeling 'I made the light come on' / Telling a friend about last year's festival / Feeling your heart beat after running  
    **Answer:** Pressing a switch and feeling 'I made the light come on'. *Why:* The doer layer is the feeling 'I did that'. It arrives when the result matches what you planned.
 2. (mcq) When does the feeling 'I did that' arrive?  
-   Options: When what you planned matches what you then sense / When your hand moves faster than usual / When nobody else is nearby / When you think about it afterwards  
+   Options: When your hand moves faster than usual / When nobody else is nearby / When you think about it afterwards / When what you planned matches what you then sense  
    **Answer:** When what you planned matches what you then sense. *Why:* The brain forecasts what you will see and feel. A match in the content and in the timing gives the feeling.
 3. (mcq) In a mirror mark test, why is the mark put where the being cannot see it without a mirror?  
-   Options: It keeps the mark safe from dirt / It shows that the being likes mirrors / It stops them seeing the people nearby / Going to it shows they took the picture to be themselves  
+   Options: Going to it shows they took the picture to be themselves / It keeps the mark safe from dirt / It shows that the being likes mirrors / It stops them seeing the people nearby  
    **Answer:** Going to it shows they took the picture to be themselves. *Why:* If the mark can be found only through the mirror, going to it shows that the being took the picture to be their own body.
 4. (mcq) A child touches the glass of the mirror at the dot. What does she probably think?  
-   Options: That the picture shows her own nose / That the picture shows another child / That the mirror is broken / That the dot is a sticker she knows about  
+   Options: That the picture shows her own nose / That the mirror is broken / That the picture shows another child / That the dot is a sticker she knows about  
    **Answer:** That the picture shows another child. *Why:* Reaching for the mirror, not the nose, fits the first step of the ladder: treating the reflection as someone else.
 5. (mcq) A dog ignores a mark in a mirror. Which conclusion is fairest?  
-   Options: The dog has no sense of self / The dog cannot see / The test may not suit an animal who lives by smell / The dog does not like mirrors  
+   Options: The test may not suit an animal who lives by smell / The dog has no sense of self / The dog cannot see / The dog does not like mirrors  
    **Answer:** The test may not suit an animal who lives by smell. *Why:* A fair test uses the sense that matters most to the animal. A dog may know their own scent even though they ignore a mirror.
 6. (mcq) A fish seems to pass a mirror mark test, and scientists disagree. What is the fairest thing to say?  
-   Options: People agree on what the fish did, not on what it means / The fish is clearly self-aware / The test is useless / The fish copied another fish  
+   Options: The fish is clearly self-aware / The test is useless / The fish copied another fish / People agree on what the fish did, not on what it means  
    **Answer:** People agree on what the fish did, not on what it means. *Why:* Behaviour can be measured. What the behaviour shows about the inside of a being is the open part.
 7. (mcq) Two people tell the same trip differently. What does that show about memory?  
-   Options: One of the two is always lying / Memory is a perfect recording / Trips cannot be remembered / Each telling rebuilds the story, so details can differ without lying  
+   Options: One of the two is always lying / Each telling rebuilds the story, so details can differ without lying / Memory is a perfect recording / Trips cannot be remembered  
    **Answer:** Each telling rebuilds the story, so details can differ without lying. *Why:* Remembering rebuilds a story from pieces each time, so honest tellers can differ.
 8. (mcq) A grown-up retells a child's first day at school. Later the child 'remembers' the retold bits. What does this show?  
-   Options: The child is making things up / Other people help write the story of me / The retelling was wrong / Stories cannot change  
+   Options: The child is making things up / The retelling was wrong / Other people help write the story of me / Stories cannot change  
    **Answer:** Other people help write the story of me. *Why:* The story of 'me' is built from memories and from the talk of the people around us.
 9. (mcq) A child gets three sums wrong in one test and says 'I am bad at maths.' What kind of sentence is this?  
-   Options: A fact that cannot change / A test result / A summary made from a few strong memories / A secret  
+   Options: A fact that cannot change / A test result / A secret / A summary made from a few strong memories  
    **Answer:** A summary made from a few strong memories. *Why:* A summary leaves out the many moments that do not fit. It can be rewritten as the story grows.
 10. (mcq) In the Me Words Test, why are both kinds of word 12 words each and shown for the same time?  
-   Options: So that only the question asked about the word is different / So the test finishes sooner / So the words are easy to spell / So that nobody gets tired  
+   Options: So the test finishes sooner / So that only the question asked about the word is different / So the words are easy to spell / So that nobody gets tired  
    **Answer:** So that only the question asked about the word is different. *Why:* A fair test changes one thing. Here it is whether the word is judged against me or by its letters.
 11. (mcq) Zara remembers more 'me' words than letter E words. What is the best next step?  
-   Options: Say that she has a better self / Stop, the result is final / Throw out the letter E words / Repeat with other people and fresh lists  
+   Options: Repeat with other people and fresh lists / Say that she has a better self / Stop, the result is final / Throw out the letter E words  
    **Answer:** Repeat with other people and fresh lists. *Why:* One result from one person is not enough. A pattern across several people is a stronger sign.
 12. (mcq) Why is the child not told beforehand that there is a memory test?  
-   Options: The test would be too easy / Knowing would make them try hard on every word / Words would be forgotten / Nobody needs to be told anything  
+   Options: The test would be too easy / Words would be forgotten / Knowing would make them try hard on every word / Nobody needs to be told anything  
    **Answer:** Knowing would make them try hard on every word. *Why:* If every word is learned on purpose, the effect of asking 'is this me?' is hidden.
 13. (mcq) Which question about the self has no agreed answer?  
-   Options: Is the self only the story, or is someone there? / Does a mirror show a reflection? / Do first memories begin about age three or four? / Can a child touch a mark seen in a mirror?  
+   Options: Does a mirror show a reflection? / Is the self only the story, or is someone there? / Do first memories begin about age three or four? / Can a child touch a mark seen in a mirror?  
    **Answer:** Is the self only the story, or is someone there?. *Why:* The facts about mirrors and memories can be tested. Thinkers still disagree about whether anything lies behind the story.
 14. (mcq) A person cannot keep new memories, but still loves music and knows close friends. What does this suggest?  
-   Options: The self is only the story / The person has lost the self / Music is a memory / The self is more than the story  
+   Options: The self is more than the story / The self is only the story / The person has lost the self / Music is a memory  
    **Answer:** The self is more than the story. *Why:* The body layer, the doer layer and the feelings keep going, so a self is not only a life story.
 
 ## Applications
@@ -728,12 +728,12 @@ Who Am I In The Mirror? (sci.mind.L5): Topic-level song
 - [A kitchen timer or stopwatch](https://www.amazon.in/s?k=kitchen+timer+digital) (tool): To time 5 seconds, 3 minutes and 5 minutes in the Me Words Test. About ₹100 to ₹250. A phone also works. Used in e1. Use a clock with a second hand or a phone.
 
 ## Warm-up
-- Name the three layers of the sense of self. → The body that is mine, the doer of my actions and the story of my life.
-- What clue tells you that a picture in the mirror is you? → It moves exactly when you move.
-- Why is it not fair to say that an animal who ignores a mirror has no self? → The test may not suit the animal's main sense, such as smell.
-- About how old are most people's first memories? → About three or four years old.
-- Why do we say a hard sentence about yourself is a summary? → It is made from a few strong memories and leaves out the many other moments.
-- Why is the order of the words mixed in the Me Words Test? → So that the order itself cannot explain which words are remembered.
+- You wave at a mirror. How does the picture move? → It waves at exactly the same moment, as if a copy of you moved with you.
+- Name one animal who learns about the world mostly by smell. → A dog is one. Many other animals, such as snakes and moths, rely on smell too.
+- Why do scientists repeat a test several times and with more than one person? → One try can be a fluke. A pattern across many tries is a stronger sign.
+- A photograph of you as a baby shows what? What can it not show? → It shows how you looked. It cannot show what it felt like or what you thought.
+- What does it mean to say a test is fair? → Only the one thing being studied changes, and everything else stays the same.
+- Name a time you did something and felt 'I did that'. → Answers vary, such as pressing a switch, kicking a ball or drawing a picture.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

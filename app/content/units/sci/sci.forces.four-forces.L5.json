@@ -81,7 +81,7 @@
    "examples": [
     "A rubbed comb lifts a scrap of paper against the gravity of the whole Earth, which is 6 followed by 24 zeros kilograms of rock and iron.",
     "If you and a friend one metre away each had just 1 part in 100 more electrons than protons, the push between you would be enough to lift a weight equal to the Earth.",
-    "The magnetic force is the electric force seen from a moving point of view. The two together are called the electromagnetic force."
+    "In a deep sense the magnetic force is the electric force seen from a moving point of view. The two together are called the electromagnetic force."
    ],
    "perspectives": [],
    "one_view": "Coulomb's rule and the size of the ratio are measured and agreed. Why the ratio is so vast is the open question in a later card.",
@@ -139,7 +139,7 @@
    "definition": "A carrier particle is a particle passed between two things to carry a force from one to the other.",
    "description": "Why should one force reach for ever and another stop within a nucleus? In 1935 the Japanese physicist Hideki Yukawa proposed an answer. A force is carried by particles passed to and fro. The electromagnetic force is carried by the photon, the particle of light. The photon has no mass, so the force has no limit of reach. Yukawa reasoned that a carrier with mass cannot travel far before it must be given back. The heavier the carrier, the shorter the reach. From the known reach of the nuclear force he worked out the carrier's mass: about 200 to 300 times an electron's. Nobody had seen such a particle. It was found in 1947 and named the pion.",
    "examples": [
-    "From about 1939, in Kolkata, Bibha Chowdhuri and Debendra Mohan Bose left photographic plates on mountains near Darjeeling. They found tracks of particles of about the right mass and published in the journal Nature. Wartime shortages stopped them from getting better plates.",
+    "From about 1939, in Kolkata, Bibha Chowdhuri and Debendra Mohan Bose left photographic plates on mountains near Darjeeling. They found tracks of heavy particles, about 200 times an electron's mass, close to what Yukawa had predicted, and published in the journal Nature. Wartime shortages stopped them from getting better plates.",
     "Cecil Powell in England used better plates and the same method to confirm the pion in 1947. He received the Nobel Prize in 1950.",
     "The carriers of the weak force are about 85 to 97 times as heavy as a proton, so its reach is about a thousandth of a proton's width."
    ],
@@ -160,7 +160,7 @@
    "concept": "Short reach against long reach decides how big a nucleus can be",
    "status": "defined",
    "definition": "A stable nucleus is one that stays together. An unstable nucleus sooner or later throws out particles or splits. This is radioactivity.",
-   "description": "Put the two reaches in one nucleus and watch them compete. Each proton or neutron is gripped by the strong force only to its nearest neighbours. But each proton is repelled electrically by every other proton in the nucleus, near or far, because the electric force has long reach. Add protons, and the gripping grows only in step with the number of particles. The repelling grows much faster, since every pair counts. Neutrons help, because they add grip with no repulsion. Even so there is a limit. The heaviest nucleus that stays together for ever is lead, with 82 protons. Beyond it every nucleus is unstable. Uranium, with 92, can split in two. The energy let go is the electric repulsion that had been held in.",
+   "description": "Put the two reaches in one nucleus and watch them compete. Each proton or neutron is gripped by the strong force only to its nearest neighbours. But each proton is repelled electrically by every other proton in the nucleus, near or far, because the electric force has long reach. Add protons, and the gripping grows only in step with the number of particles. The repelling grows much faster, since every pair counts. Neutrons help, because they add grip with no repulsion. Even so there is a limit. The heaviest nucleus that is truly stable is lead, with 82 protons. Beyond it every nucleus is unstable, though bismuth, with 83, lasts so long that it counts as nearly stable. Uranium, with 92, can split in two. The energy let go is the electric repulsion that had been held in.",
    "examples": [
     "The Kudankulam power station in Tamil Nadu makes electricity from the splitting of uranium nuclei.",
     "In late 1938 the Austrian physicist Lise Meitner and her nephew Otto Frisch worked out that a uranium nucleus had split in Otto Hahn's laboratory. Hahn alone was given the Nobel Prize.",
@@ -190,7 +190,7 @@
    "concept": "The weak force is weak only because its reach is so tiny",
    "status": "defined",
    "definition": "The weak force changes one kind of particle into another. Its reach is about a thousandth of the width of a proton.",
-   "description": "The fourth force has a misleading name. Measured at a distance far smaller than its reach, the weak force is about as strong as the electromagnetic force. But its carriers, called the W and Z particles, are very heavy. So, by Yukawa's rule, its reach is tiny. Two particles have to come within about a thousandth of a proton's width for it to act. That almost never happens, so the force looks weak. A particle that feels only the weak force and gravity is called a neutrino. A neutrino can pass through the whole Earth without once coming close enough to anything to be stopped. About a hundred trillion neutrinos from the Sun pass through your body every second, day and night.",
+   "description": "The fourth force has a misleading name. Measured at a distance far smaller than its reach, the weak force is about as strong as the electromagnetic force. But its carriers, called the W and Z particles, are very heavy. So, by Yukawa's rule, its reach is tiny. Two particles have to come within about a thousandth of a proton's width for it to act. That almost never happens, so the force looks weak. A particle that feels only the weak force and gravity is called a neutrino. A neutrino can pass through the whole Earth without once coming close enough to anything to be stopped. Tens of trillions of neutrinos from the Sun pass through your body every second, day and night.",
    "examples": [
     "At night the Sun's neutrinos reach you from below, having come straight through the Earth.",
     "A free neutron changes into a proton by the weak force. Half of any group of free neutrons will have changed in about 10 minutes.",
@@ -243,7 +243,7 @@
    "concept": "A star is a contest among all four forces, and Chandrasekhar found the point where gravity wins",
    "status": "defined",
    "definition": "The Chandrasekhar limit is the greatest mass a burnt-out star of the kind called a white dwarf can have: about 1.4 times the mass of the Sun.",
-   "description": "A star shows every force at work together. Gravity squeezes the gas inwards. The squeezing heats the core until the strong force can join protons and release energy. The weak force sets the slow pace. The electromagnetic force carries the energy out as light, and the hot gas pushes back against gravity. When the fuel is gone, the star shrinks to a white dwarf about the size of the Earth. There a push between crowded electrons holds it up. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. He had studied at Presidency College in Madras. He calculated that above about 1.4 times the Sun's mass, gravity must overwhelm that push. The star collapses further.",
+   "description": "A star shows every force at work together. Gravity squeezes the gas inwards. The squeezing heats the core until the strong force can join protons and release energy. The weak force sets the slow pace. The electromagnetic force carries the energy out as light, and the hot gas pushes back against gravity. When the fuel is gone, the star shrinks to a white dwarf about the size of the Earth. There a push between crowded electrons holds it up. The Class 4 lesson told how Subrahmanyan Chandrasekhar, aged 19, worked this out in 1930 on a ship from India to England, after studying at Presidency College in Madras. Above about 1.4 times the Sun's mass, gravity must overwhelm that push. The star collapses further.",
    "examples": [
     "The famous astronomer Arthur Eddington called the result absurd at a meeting in London in 1935. Chandrasekhar was right, and he received the Nobel Prize in 1983.",
     "A collapsed star that is held up by crowded neutrons is called a neutron star. One teaspoon of such a star would weigh about as much as a mountain.",
@@ -260,7 +260,7 @@
    "definition": "Grand unification is the idea that the strong, weak and electromagnetic forces are three faces of a single force that shows itself at extremely high energy.",
    "description": "Since the strengths shift with energy, physicists drew the three lines onwards to energies far beyond any machine. The lines come close to meeting at one point. That hints at a single force in the first instant of the universe, which separated into three as things cooled. The idea makes a prediction that can be tested. If it is true, protons cannot last for ever. Very rarely, one should fall apart. So teams have watched huge tanks of water, which hold vast numbers of protons, for decades. In Japan the Super-Kamiokande detector has seen none. That means a proton lasts, on average, longer than 1 followed by 34 zeros years. The simplest versions of the idea are ruled out by this. Others remain.",
    "examples": [
-    "From 1980 a detector deep in the Kolar Gold Fields in Karnataka was among the first in the world to search for proton decay. No decay was confirmed.",
+    "From about 1980 a detector deep in the Kolar Gold Fields in Karnataka was among the first in the world to search for proton decay. No decay was confirmed.",
     "The earlier lesson told how the electromagnetic and weak forces were shown to be one. That success is the main reason physicists expect more joining.",
     "The age of the universe is about 14 billion years, which is 14 followed by 9 zeros. The proton outlasts it by a huge margin."
    ],
@@ -281,11 +281,11 @@
    "concept": "Why is gravity so weak? Nobody knows, and one idea is that it leaks into directions we cannot see",
    "status": "idea",
    "definition": "The hierarchy problem is the unexplained fact that gravity is weaker than the other forces by a factor with more than 30 zeros.",
-   "description": "Three of the forces differ in strength by modest factors. Gravity is out by more than thirty zeros. Physics has no accepted reason. Science also has no final definition of what gravity is. An earlier lesson gave Einstein's picture of bent space and time, and no theory yet joins that picture with quantum physics. One bold idea uses the inverse-square rule. That rule comes from space having three directions. In 1998 and 1999 several physicists, among them Lisa Randall and Raman Sundrum, suggested there may be extra directions too small to notice. Gravity alone would spread into them, and so seem diluted to us. If so, at very short distances gravity should fade faster than the inverse-square rule. A team in Seattle tests this with a delicate twisting balance. Down to about the width of a hair, the rule holds exactly.",
+   "description": "Three of the forces differ in strength by modest factors. Gravity is out by more than thirty zeros. Physics has no accepted reason. Science also has no final definition of what gravity is. An earlier lesson gave Einstein's picture of bent space and time, and no theory yet joins that picture with quantum physics. One bold idea uses the inverse-square rule. That rule comes from space having three directions. In 1998 and 1999 several physicists, among them Lisa Randall and Raman Sundrum, suggested there may be extra directions too small to notice. Gravity alone would spread into them, and so seem diluted to us. If so, at very short distances gravity should fade faster than the inverse-square rule. A team in Seattle tests this with a delicate twisting balance. Down to about the width of a hair, the rule holds as exactly as the balance can tell.",
    "examples": [
     "The Seattle group is named Eöt-Wash, after the Hungarian physicist Loránd Eötvös, who built such balances around 1900.",
     "A second idea says there is no deep reason. Among a vast number of possible universes, only those with feeble gravity last long enough to have stars and life.",
-    "If gravity were as strong as the electric force, a star would burn out in far less than a year."
+    "If gravity were much stronger, stars would burn their fuel far faster and be short-lived."
    ],
    "perspectives": [
     {
@@ -464,7 +464,7 @@
   "note": "A story set in the Kolar Gold Fields, Karnataka, in 1965. The experiment is real: scientists from Mumbai, Osaka and Durham placed detectors more than 2 kilometres underground and recorded neutrinos made by cosmic rays. Selvi, her father and Vasantha are imagined. Vasantha stands for the students who worked on such experiments, and no woman scientist of that name is known to have been on the team.",
   "text": [
    "Selvi's father went down in the cage at six every morning, and for the first time in her eleven years Selvi was going down too.",
-   "It was Vasantha akka who had arranged it. Vasantha was a research student from Bombay, small and quick, who rented the room behind the tea shop and paid Selvi two annas to carry her lunch to the shaft head. 'You ask more questions than my professors,' she had said. 'Come and see what we are doing, and then ask.'",
+   "It was Vasantha akka who had arranged it. Vasantha was a research student from Bombay, small and quick, who rented the room behind the tea shop and paid Selvi a few paise to carry her lunch to the shaft head. 'You ask more questions than my professors,' she had said. 'Come and see what we are doing, and then ask.'",
    "The cage dropped. Selvi's ears clicked. The air turned hot and wet and smelt of stone. They changed cages twice. Her father counted the levels under his breath, as miners do.",
    "'Seven thousand six hundred feet,' said Vasantha when they stepped out. 'More than two kilometres of rock over your head.'",
    "In a side tunnel stood something like a wall of flat metal boxes, with wires running to a table of dials. Two men sat watching them, yawning.",
@@ -475,11 +475,11 @@
    "'The roof. The ground.'",
    "'What stops light?'",
    "'A wall. My hand.' Selvi held it up before the lamp.",
-   "'Good. Your hand is mostly empty space. But light is a thing that feels the electric force, and your hand is full of charges. Light cannot get a finger's width into it. Now, up above us the air is being hit all day by fast particles from space. They make showers of other particles. Most of them feel the electric force, as light does, and a few metres of earth finish them. Some are tougher. They get down a few hundred metres. Your father has worked beside them for years without knowing.'",
+   "'Good. Your hand is mostly empty space. But light is a thing that feels the electric force, and your hand is full of charges. Light cannot get a finger's width into it. Now, up above us the air is being hit all day by fast particles from space. They make showers of other particles. Most of them feel the electric force, as light does, and a few metres of earth finish them. Some are tougher. They get down a few hundred metres, and a very few of the fastest go much deeper. Your father has worked beside them for years without knowing.'",
    "Selvi's father raised his eyebrows.",
    "'But there is one kind,' said Vasantha, 'that does not feel the electric force at all. And not the strong force that holds the middle of an atom together. Only the weak force. And the weak force acts only when two particles come closer than a thousandth part of the middle of an atom. Do you know how seldom that happens?'",
    "'How seldom?'",
-   "'So seldom that this particle can go through the whole Earth, from Mexico to Kolar, and not notice the Earth was there. We call them neutrinos. Millions of millions are going through you now.'",
+   "'So seldom that this particle can go through the whole Earth, from one side to the other, and not notice the Earth was there. We call them neutrinos. Millions of millions are going through you now.'",
    "Selvi looked at her own arms. She pressed her palm on the tunnel wall. It was hot and hard, and it had broken men's bones. 'This is rock,' she said. 'It stops everything.'",
    "'To you,' said Vasantha. 'You are made of charges, and so is the rock. So you and the rock push on each other. To a neutrino this mountain is thinner than mist. Which of you is right about the rock?'",
    "Nobody answered. Water dripped somewhere.",
@@ -504,7 +504,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Until about 1930, physicists knew two forces, gravity and the electromagnetic force, and many hoped those were all. It was a fair belief. Everything people could push, drop or wire up obeyed one or the other. The trouble began inside the atom. In 1896 Henri Becquerel, and soon after Marie Curie, found that some atoms give out rays by themselves. In 1911 Ernest Rutherford's team showed that an atom has a tiny centre, the nucleus, packed with positive charge. By the old two forces, such a centre should burst apart at once. In 1932 James Chadwick found the neutron, and the puzzle sharpened: what holds neutrons, which have no charge, in place? In 1933 Enrico Fermi wrote the first theory of a new, feeble force to explain one kind of radioactivity. In 1935 Hideki Yukawa proposed a second new force, strong and short in reach, and predicted its carrier. Bibha Chowdhuri and Debendra Mohan Bose photographed tracks of such particles in the early 1940s, and Cecil Powell's group confirmed them in 1947. By the 1950s the count stood at four.",
+  "story": "Until about 1930, physicists knew two forces, gravity and the electromagnetic force, and many hoped those were all. It was a fair belief. Everything people could push, drop or wire up obeyed one or the other. The trouble began inside the atom. In 1896 Henri Becquerel, and soon after Marie Curie, found that some atoms give out rays by themselves. In 1911 Ernest Rutherford's team showed that an atom has a tiny centre, the nucleus, packed with positive charge. By the old two forces, such a centre should burst apart at once. In 1932 James Chadwick found the neutron, and the puzzle sharpened: what holds neutrons, which have no charge, in place? In 1933 Enrico Fermi wrote the first theory of a new, feeble force to explain one kind of radioactivity. In 1935 Hideki Yukawa proposed a second new force, strong and short in reach, and predicted its carrier. Bibha Chowdhuri and Debendra Mohan Bose photographed tracks of heavy particles of about the predicted mass in the early 1940s, and Cecil Powell's group confirmed them in 1947. By the 1950s the count stood at four.",
   "who": "Henri Becquerel, Marie Curie, Ernest Rutherford, James Chadwick, Enrico Fermi, Hideki Yukawa, Bibha Chowdhuri, Debendra Mohan Bose, Cecil Powell",
   "when": "1896 to 1947",
   "wrong_idea": "Gravity and the electromagnetic force explain everything. It was believable because the other two forces reach no further than a nucleus, so nothing in daily life shows them directly."
@@ -734,7 +734,7 @@
   {
    "term": "Atom",
    "meaning": "A tiny piece of matter made of a nucleus with electrons round it.",
-   "example": "A grain of salt holds more atoms than there are grains of sand on many beaches.",
+   "example": "A single grain of salt holds billions upon billions of atoms.",
    "art": "A small nucleus with two dots circling it."
   },
   {
@@ -1338,7 +1338,8 @@
      "parent": "A pull that spreads out evenly in every direction from a point thins by the same rule. This is why gravity and the electric force both follow it. The strong and weak forces do not.",
      "think": "Does the rule stop anywhere, or does the pull keep thinning for ever?"
     }
-   ]
+   ],
+   "safety": "Never look straight into the phone light, and do not shine it at anyone's face. Keep the phone away from water."
   },
   {
    "id": "a2",
@@ -1957,8 +1958,8 @@
    "a": "She wanted to reach the next power of ten."
   },
   {
-   "j": "Why did the magnet get a job at the paper-clip factory?",
-   "a": "The manager found it very attractive."
+   "j": "Why did every student in the class want to sit next to the magnet table?",
+   "a": "They were all drawn to it."
   },
   {
    "j": "What did the teacher say to the class who kept leaving their seats?",
@@ -1981,8 +1982,8 @@
    "a": "She said it all depends on how far apart you stand."
   },
   {
-   "j": "Why was the paper clip so calm in the Reach Test?",
-   "a": "It was suspended in a very tense situation, and had learned to hang loose."
+   "j": "Why did the Reach Test class laugh when the clip dropped?",
+   "a": "The magnet's reach was a bit of a stretch."
   }
  ],
  "maths": [
@@ -2034,28 +2035,28 @@
  ],
  "warmup": [
   {
+   "q": "A ball is let go in the air. Which of the four forces pulls it to the ground?",
+   "a": "Gravity."
+  },
+  {
    "q": "Name the four forces of nature.",
    "a": "Gravity, the electromagnetic force, the strong force and the weak force."
   },
   {
-   "q": "If you double the distance for a force that follows the inverse-square rule, what happens to the force?",
-   "a": "It becomes one quarter."
+   "q": "Which two kinds of particle sit in the nucleus of an atom?",
+   "a": "Protons and neutrons."
   },
   {
-   "q": "Which force holds the nucleus of an atom together?",
-   "a": "The strong force."
+   "q": "Why does a rubbed comb pick up scraps of paper?",
+   "a": "Rubbing moves electric charge, and the charged comb pulls on the paper by the electric force."
   },
   {
-   "q": "Why does gravity rule the planets when it is the weakest force?",
-   "a": "It only attracts and never cancels, so it adds up. The electric force mostly cancels."
+   "q": "What are the two ends of a magnet called?",
+   "a": "The north pole and the south pole."
   },
   {
-   "q": "Why is it not enough to say 'the strong force is the strongest'?",
-   "a": "A force changes with distance, so which one is strongest depends on how far apart things are."
-  },
-  {
-   "q": "Why does the Reach Test use three tries for each gap?",
-   "a": "One try can be a fluke, so the middle of three is used."
+   "q": "Which pull would you feel if a heavy rock fell on your toe: a strong pull or a weak one, and from where?",
+   "a": "The Earth's gravity pulled the rock down. The weight you feel is gravity at work."
   }
  ],
  "plan": {
@@ -2162,11 +2163,11 @@
    "p": "Why does gravity rule the Moon's orbit, though the electric force between charges is far stronger?",
    "opts": [
     "Gravity is stronger than the electric force",
+    "The Moon's charges cancel almost exactly, but mass always adds up",
     "The Moon has no charges at all",
-    "The electric force stops at the Earth's air",
-    "The Moon's charges cancel almost exactly, but mass always adds up"
+    "The electric force stops at the Earth's air"
    ],
-   "a": 3,
+   "a": 1,
    "why": "Positive and negative charges nearly cancel at a distance. Gravity has one kind of pull, so every atom adds.",
    "outcome": 2
   },
@@ -2175,11 +2176,11 @@
    "p": "Why does a magnet's pull die away within a hand's width, while the Earth's pull does not?",
    "opts": [
     "Magnets are lighter than the Earth",
-    "A magnet's poles cancel at a distance, and gravity does not",
     "Magnets are made of iron",
-    "The Earth is a bigger magnet"
+    "The Earth is a bigger magnet",
+    "A magnet's poles cancel at a distance, and gravity does not"
    ],
-   "a": 1,
+   "a": 3,
    "why": "A magnet has a north and a south pole, and from far away their pulls nearly cancel. Gravity has one kind of pull only.",
    "outcome": 2
   },
@@ -2187,12 +2188,12 @@
    "t": "mcq",
    "p": "The strong force holds every atom's nucleus together. Why is it never felt in daily life?",
    "opts": [
-    "It reaches only about a nucleus wide and is gone beyond",
     "It is too weak to matter",
     "It only works in space",
+    "It reaches only about a nucleus wide and is gone beyond",
     "It stops when you touch it"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The strong force is huge inside a nucleus and gone a few proton-widths away.",
    "outcome": 3
   },
@@ -2200,12 +2201,12 @@
    "t": "mcq",
    "p": "In Yukawa's idea, what does a heavy carrier particle give a force?",
    "opts": [
+    "A short reach",
     "A long reach",
     "A stronger pull everywhere",
-    "A short reach",
     "No reach at all"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The heavier the carrier, the shorter the distance the force can act across.",
    "outcome": 3
   },
@@ -2226,12 +2227,12 @@
    "t": "mcq",
    "p": "In three tries a gap is 3.2, 2.9 and 3.1 centimetres. Which is the middle value?",
    "opts": [
-    "3.2 centimetres",
     "3.1 centimetres",
+    "3.2 centimetres",
     "2.9 centimetres",
     "3.07 centimetres"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Put the values in order, 2.9, 3.1, 3.2. The one in the middle is 3.1. The average is a different measure.",
    "outcome": 4
   },
@@ -2239,12 +2240,12 @@
    "t": "mcq",
    "p": "A student adds a stronger magnet at the same time as the second magnet. What is wrong?",
    "opts": [
-    "Two things changed, so the cause of the result is unclear",
     "Nothing, more magnets are always better",
+    "Two things changed, so the cause of the result is unclear",
     "The clip is too small",
     "The thread is too long"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A fair test changes only one thing. If two things change, you cannot say which caused the result.",
    "outcome": 4
   },
@@ -2265,12 +2266,12 @@
    "t": "mcq",
    "p": "Which question about the forces has no agreed answer yet?",
    "opts": [
+    "Why gravity is so much weaker than the other three forces",
     "Whether gravity pulls the Moon",
     "Whether magnets lift clips",
-    "Whether the Sun uses the strong force",
-    "Why gravity is so much weaker than the other three forces"
+    "Whether the Sun uses the strong force"
    ],
-   "a": 3,
+   "a": 0,
    "why": "The first three are measured. Nobody knows why gravity is so weak.",
    "outcome": 5
   },
@@ -2279,11 +2280,11 @@
    "p": "Physicists once counted electricity and magnetism as two forces, and now count them as one. What does this show?",
    "opts": [
     "Electricity has stopped existing",
-    "The count of forces changes as understanding improves",
     "The old count was a mistake in arithmetic",
-    "Magnetism is a kind of gravity"
+    "Magnetism is a kind of gravity",
+    "The count of forces changes as understanding improves"
    ],
-   "a": 1,
+   "a": 3,
    "why": "The number of forces depends on what we choose to call a force, and it has changed before.",
    "outcome": 5
   }
@@ -2365,7 +2366,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Gravity and the electromagnetic force follow the inverse-square rule and never stop. The strong and weak forces have heavy carriers or special rules that give a very short reach.",
+     "why": "Gravity and the electromagnetic force follow the inverse-square rule and never stop. The weak force has very heavy carriers, and the strong force is held in by its own rules, so each reaches only a very short way.",
      "outcome": 3
     },
     {

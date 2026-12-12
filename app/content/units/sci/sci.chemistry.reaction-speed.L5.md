@@ -85,7 +85,7 @@ Think of two cars on a dodgem track at a fair. Most bumps are gentle and the car
 - e.g. A key pushed at a lock sideways does not open it, however hard you push.
 - e.g. A cricket ball must hit the stumps, and hard enough to knock off a bail. A soft roll against the stumps does nothing.
 - e.g. This is why the hydrogen and oxygen in the jar stay as they are: almost no collision is hard enough.
-- **Max Trautz in Germany in 1916 and William Lewis in England in 1918:** Each worked out collision theory separately. The First World War was on, and neither knew of the other's work until later.
+- **Max Trautz in Germany in 1916 and William Lewis in England in 1918:** Each worked out collision theory separately.
 ### Activation energy is the hill a reaction must climb before it can go · *defined*
 **Definition:** Activation energy is the smallest amount of energy that colliding particles need for a reaction to happen.
 
@@ -114,14 +114,14 @@ What is happening at the top of the ridge? For an instant the atoms are in neith
 
 There are two ways to get more molecules over a ridge. One is heat, which gives them more energy. The other is to find a lower pass through the hills. A catalyst does the second. The reacting molecules attach to the catalyst for a moment. Held there, their bonds are loosened, and they react by a different route that needs less energy. The products leave, and the catalyst is free to help the next molecules. One bit of catalyst can do this millions of times. A catalyst does not change where the reaction ends. The same products form, and the same energy is given out overall. Only the time taken changes.
 - e.g. A road through a tunnel reaches the same town as the road over the pass, with less climbing.
-- e.g. In the exhaust pipe of every new car and autorickshaw, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones.
+- e.g. In the exhaust pipe of most new cars and many autorickshaws, a block coated with platinum, palladium and rhodium turns poisonous gases into less harmful ones.
 - e.g. Vanaspati and many margarines are made by reacting oil with hydrogen over a nickel catalyst.
-- **Elizabeth Fulhame in Britain, in her book 'An Essay on Combustion' of 1794:** She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is the first clear description of what was later named catalysis. She worked at home and published the book herself.
+- **Elizabeth Fulhame in Britain, in her book 'An Essay on Combustion' of 1794:** She showed by many tests that some reactions need a small amount of water to go, and that the water is formed again at the end. This is seen as one of the first clear descriptions of what was later named catalysis. She worked at home and published the book herself.
 - **Jöns Jacob Berzelius in Sweden, in 1835:** He gathered several such findings and gave the effect its name, catalysis.
 ### Enzymes are the catalysts that living cells make · *defined*
 **Definition:** An enzyme is a protein made by a living cell that acts as a catalyst for one particular reaction. A protein is a long chain molecule folded into an exact shape.
 
-A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are far better than any catalyst people have built. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second.
+A living body cannot heat itself to hundreds of degrees to make reactions go. Cells make their own catalysts, called enzymes. Almost all enzymes are proteins. A single human cell holds thousands of kinds, and each kind speeds up one reaction. They are usually much faster than the catalysts people make, and each one is exact about its job. The enzyme in your saliva, called amylase, cuts starch into sugar, which is why a chewed idli turns sweet. Another enzyme, catalase, breaks down a harmful substance in cells, and each one handles millions of molecules every second. Without their enzymes, some reactions that a cell needs would take millions of years. With them, the same reactions take a fraction of a second.
 - e.g. Raw papaya holds an enzyme, papain, that cuts proteins. Cooks rub raw papaya paste on meat to make it tender.
 - e.g. Fresh pineapple holds a similar enzyme, which is why a lot of it makes the tongue feel sore.
 - e.g. Fireflies make light with an enzyme called luciferase, with almost no heat.
@@ -131,7 +131,7 @@ A living body cannot heat itself to hundreds of degrees to make reactions go. Ce
 **Definition:** The active site is the pocket on an enzyme where the reaction happens. The substrate is the molecule that the enzyme works on.
 
 Each enzyme has a pocket on their surface called the active site. The molecule to be changed, called the substrate, fits into the pocket. Other molecules do not fit, which is why one enzyme speeds only one reaction. Inside the pocket, weak attractions hold the substrate in just the position that strains its bonds. The enzyme holds the substrate in the shape of the transition state, the top of the hill. So less extra energy is needed to get there. The bonds change, the new molecules no longer fit, and they drift away. The pocket is empty and ready again. Amylase fits starch and nothing else, and cannot cut the proteins or fats in your food.
-- e.g. Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many in South and East India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.
+- e.g. Lactase is the enzyme that cuts milk sugar. About two-thirds of the world's adults, and many adults in India, make little lactase after childhood, and milk can upset their stomachs. This is an ordinary way for a human body to be.
 - e.g. Curd and buttermilk are easier for them, because bacteria have already cut much of the milk sugar.
 - e.g. A shoe mould in a cobbler's shop holds leather in the shape it is to take.
 - **Emil Fischer in Germany, in 1894:** He said an enzyme and the substrate fit like a lock and a key: two rigid shapes that match exactly.
@@ -144,7 +144,7 @@ Heat speeds up every reaction, including one helped by an enzyme. So an enzyme w
 - e.g. Curd sets in about 5 to 8 hours in a warm kitchen, and hardly at all in a fridge.
 - e.g. A bacterium called Thermus aquaticus lives in hot springs. Their enzymes work best at about 70 degrees Celsius.
 - e.g. One of those enzymes is used in laboratories around the world to copy DNA, including in tests for infections such as Covid-19.
-- **Thomas Brock and Hudson Freeze, who found Thermus aquaticus in a hot spring in Yellowstone in the United States, reported in 1969:** Before this, most biologists thought nothing could live above about 55 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew.
+- **Thomas Brock and Hudson Freeze, who found Thermus aquaticus in a hot spring in Yellowstone in the United States, reported in 1969:** Before this, many biologists thought life had an upper temperature limit well below 100 degrees Celsius. Brock showed that 'too hot for life' had been a guess based on the beings people already knew.
 ### People slow reactions on purpose, often by blocking an enzyme · *defined*
 **Definition:** An inhibitor is a substance that slows a reaction. Many inhibitors work by sitting in an enzyme's pocket so that the substrate cannot enter.
 
@@ -255,7 +255,7 @@ You have seen curd set in one place and hardly change in another, and learnt abo
 
 **Deep truth.** Your katori in the fridge and your katori in the warm wrap held the same milk and the same starter. One set in hours, and one hardly changed. The change was ready in both. In the cold one, an energy hill held it back. So a thing that looks still may be full of changes that are waiting.  
 *Habit it breaks:* We say a thing is 'stable' or 'doing nothing' when we see no change, and we treat stillness as the lack of any activity. That label hides the collisions that are happening and the hills that hold the change back.  
-*Evidence:* Four katoris of the same milk gave four results in the same hours. The one with no starter and the one in the fridge stayed liquid, while the warm one set. Billions of collisions a second were happening in all four.
+*Evidence:* Four katoris of the same milk should give different results in the same hours. The one with no starter and the one in the fridge should stay liquid, while the warm one should set. Billions of collisions a second were happening in all four.
 
 - *who am i:* Your body holds thousands of reactions that are ready to go, each held back by a hill. Your enzymes lower the right hill at the right moment. You are alive because of this constant choosing of which changes happen now and which wait. Your stillness, when you sit quietly, is full of it.
 - *what is life:* A flame lets a reaction run as fast as it can. A living being sets the pace of each reaction, with a different enzyme for each. A bacterium in curd and a banyan tree both do this. Life can be seen as the keeping of time among thousands of changes.
@@ -384,10 +384,10 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
   *Child mode:* Guess which katori sets first and which never sets. Say why.
   - Note: Do not correct the guesses. The test will answer them.
 - **s3 (6 min) · grown-up needed**  
-  *Parent does:* A grown-up warms 400 millilitres of milk until it feels lukewarm, like a baby's bath. A drop on the inside of the wrist feels pleasantly warm and not hot. Stand the pan in a basin of warm tap water and stir. Or warm it for a short time on the lowest setting. Pour 100 millilitres into each katori.  
+  *Parent does:* A grown-up warms 400 millilitres of milk until it feels lukewarm, like a baby's bath. A drop on the inside of the wrist feels pleasantly warm and not hot. Stand the pan in a basin of warm tap water and stir. Or warm it briefly in a pan, stirring, and take it off the heat while it is still only lukewarm. Pour 100 millilitres into each katori.  
   *Parent says:* Why must the milk be only lukewarm and not hot?  
   *Child mode:* A grown-up warms the milk. Pour the same amount into each katori.
-  - Note: Hot milk would kill the starter bacteria. If your family uses loose milk, a grown-up first boils it as usual and lets it cool to lukewarm. A child never does this. Packet milk is already treated.
+  - Note: Hot milk would kill the starter bacteria. Packet milk is already treated, so use that. If your family uses loose milk, use only milk that the grown-up has already boiled and cooled, as in your kitchen every day. A child never does this.
 - **s4 (4 min)**  
   *Parent does:* Stir half a teaspoon of curd into three of the katoris. Stir gently for 10 seconds with the same clean spoon, and wash the spoon in between if needed. Leave the fourth katori with no curd. Cover all four with plates.  
   *Parent says:* Which katori has no starter, and why do we keep one like that?  
@@ -512,7 +512,7 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
   *Parent says:* Could your phone camera film a bond breaking? Why not?  
   *Child mode:* Compare your frame with a bond breaking.
   - Note: One frame at 240 frames each second lasts about 83 billion times as long as 50 femtoseconds. Laser flashes can be that short.
-  - Think: Your frame is millions of millions of times too slow. How did scientists get a camera fast enough?
+  - Think: Your frame is tens of billions of times too slow. How did scientists get a camera fast enough?
 
 ## Projects
 ### p1 · Turmeric in sunlight and in a cupboard (30 min, 3 days)
@@ -583,31 +583,31 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
 8. (mcq) What is the best temperature for the enzymes in your body?  
    Options: About 4 degrees Celsius / About 100 degrees Celsius / About 0 degrees Celsius / About 37 degrees Celsius  
    **Answer:** About 37 degrees Celsius. *Why:* Body enzymes work fastest near body temperature. Much more heat comes apart their folded shape.
-9. (truefalse) A catalyst changes how much product you finally get.  
-   **Answer:** False. *Why:* False. A catalyst only changes how soon the reaction gets to its end. The end mixture is the same.
+9. (truefalse) Warming a mixture and adding a catalyst speed a reaction up in the same way.  
+   **Answer:** False. *Why:* False. Warming gives more particles enough energy to climb the hill. A catalyst lowers the hill.
 10. (draw) Draw an energy hill. Label the start, the products and the activation energy. Add a lower path for a catalyst.  
    **Answer:** A line that rises from a high start to a peak and then falls to a lower end. The height from the start to the peak is the activation energy. A lower peak is drawn for the catalyst's path.. *Why:* The activation energy is the climb to the top. A catalyst lowers the peak, and the start and end stay the same.
-11. (count) A reaction takes 2 hours at 20 degrees. Each 10 degrees of warmth doubles its speed. How many hours at 40 degrees?  
+11. (count) A reaction takes 2 hours at 20 degrees. Each 10 degrees more doubles its speed. How long at 40 degrees?  
    **Answer:** 0.5. *Why:* From 20 to 40 degrees is two rises of 10, so the speed is doubled twice, which is 4 times. 2 hours ÷ 4 = half an hour.
 12. (perspective) Is a pickle jar resting, or busy?  
    **Answer:** Answers vary. A strong answer says that both describe the same jar. The cook describes what is seen, and the chemist describes what is happening below sight.. *Why:* Both are true at different scales. A still jar can be busy with collisions that rarely succeed.
-13. (mcq) A leaf is kept in a dark cupboard for a week. Why does the plant grow pale and thin?  
+13. (mcq) A potted plant is kept in a dark cupboard for a week. Why does the plant grow pale and thin?  
    Options: No photons arrive to drive photosynthesis / The cupboard is too cold for sugar / The plant gets too much water / Chlorophyll is poisonous in the dark  
    **Answer:** No photons arrive to drive photosynthesis. *Why:* Making sugar from carbon dioxide and water goes uphill and needs the energy of light.
 14. (odd) Which is the odd one out? Amylase, lactase, papain, aspirin.  
    **Answer:** Aspirin, because it is a medicine that blocks an enzyme. The other three are enzymes.. *Why:* Enzymes speed up reactions. Aspirin slows one down by blocking the pocket.
-15. (fill) A femtosecond is one millionth of a ____ of a second.  
-   **Answer:** ['billionth']. *Why:* One millionth of one billionth of a second is a femtosecond.
+15. (fill) A millisecond is one ____ of a second.  
+   **Answer:** ['thousandth']. *Why:* Milli means one thousandth. A phone frame lasts a few milliseconds.
 ### Enzymes, light and seeing (stretch) (stretch, 15 questions)
-1. (mcq) Why can amylase cut starch but not the proteins in a dal?  
-   Options: Its pocket has the shape of starch and nothing else / Amylase is too hot for proteins / Proteins have no bonds / Amylase only works in the fridge  
-   **Answer:** Its pocket has the shape of starch and nothing else. *Why:* An enzyme works by shape. Only the molecule that fits the pocket is changed.
+1. (mcq) Amylase works in the mouth but stops in the stomach, where the liquid is very sour. Why?  
+   Options: The acid comes apart the enzyme's folded shape / The stomach is too cold / Starch cannot get into the stomach / Amylase needs the dark  
+   **Answer:** The acid comes apart the enzyme's folded shape. *Why:* An enzyme works only in its folded shape, and strong acid shakes that shape apart, as too much heat does.
 2. (truefalse) An enzyme works faster and faster as the temperature rises, without any limit.  
    **Answer:** False. *Why:* False. Past the best temperature the enzyme's folded shape comes apart and it stops working.
 3. (fill) The loss of an enzyme's folded shape by too much heat is called ____.  
    **Answer:** ['denaturing', 'denature']. *Why:* Weak holds keep an enzyme's shape, and too much heat shakes them apart.
 4. (mcq) Many adults make little lactase. Why can curd be easier for them than milk?  
-   Options: Curd has no sugar at all / Curd is colder than milk / Bacteria in curd have already used some of the milk sugar / Curd has extra lactase made by the child  
+   Options: Curd has no sugar at all / Curd is colder than milk / Bacteria in curd have already used some of the milk sugar / Curd has extra lactase made by the body  
    **Answer:** Bacteria in curd have already used some of the milk sugar. *Why:* The bacteria that made the curd fed on part of the milk sugar, so less is left for the body to cut.
 5. (sort) Sort each by what starts the change.  
    **Answer:** photosynthesis in a leaf → Light; curd setting on a warm counter → Heat; a turmeric stain fading on a sunny sill → Light; idli batter rising in a warm kitchen → Heat; your eye seeing a lamp → Light. *Why:* Light gives a packet of energy to one molecule. Heat raises how fast all the particles move.
@@ -617,7 +617,7 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
    **Answer:** ['The substrate enters the pocket', "Weak holds strain the substrate's bonds", 'The bonds change into new molecules', 'The new molecules no longer fit and drift away', 'The pocket is empty and ready again']. *Why:* The enzyme holds the substrate in the shape of the hilltop, so less extra energy is needed.
 8. (write) After you walk from bright sunlight into a dark room you see little for some minutes. Why?  
    **Answer:** Much of the retinal in your eye was straightened by the bright light. Enzymes must bend it back before the cells can sense light again, and that takes minutes.. *Why:* A strong answer says that the retinal changes shape, and that bending it back is slow.
-9. (mcq) Most human enzymes stop at about 70 degrees Celsius. Why do bacteria in a hot spring still thrive?  
+9. (mcq) Most human enzymes stop working well far below 70 degrees Celsius. Why do bacteria in a hot spring thrive?  
    Options: They have no enzymes / Their enzymes are built to work best near 70 degrees / Hot springs are not hot / Heat makes enzymes unnecessary  
    **Answer:** Their enzymes are built to work best near 70 degrees. *Why:* Each kind of enzyme has its own best temperature, set by its folded shape.
 10. (draw) Draw a graph with temperature across and the speed of an enzyme reaction up. Mark the best temperature.  
@@ -637,10 +637,10 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
 1. (mcq) A friend says a catalyst gives a reaction more energy. What is wrong?  
    Options: Catalysts are always hot / Catalysts are used up first / Catalysts make new atoms / A catalyst lowers the hill and adds no energy  
    **Answer:** A catalyst lowers the hill and adds no energy. *Why:* A catalyst opens a lower path. The start and the end stay the same.
-2. (truefalse) A catalyst can make a reaction go the other way, to a different end.  
-   **Answer:** False. *Why:* False. A catalyst speeds a reaction in both directions equally, so the final mixture is the same.
-3. (fill) One femtosecond is to one second as one second is to about ____ million years.  
-   **Answer:** ['32', '31.7']. *Why:* One second is 10 to the power 15 femtoseconds, and 10 to the power 15 seconds is about 32 million years.
+2. (truefalse) Adding a catalyst to a mixture that has already settled at its end point will make it change again.  
+   **Answer:** False. *Why:* False. A catalyst speeds the reaction in both directions equally. A mixture that has settled stays as it is.
+3. (fill) A reaction doubles its speed for each 10 degrees of extra heat. Three such rises make it ____ times as fast.  
+   **Answer:** ['8']. *Why:* 2 × 2 × 2 = 8. The rule is only rough.
 4. (mcq) Which is the best way to find the best temperature for curd?  
    Options: Test the same milk and starter at many temperatures / Test only the fridge / Use more starter in the warm one / Make one batch very hot  
    **Answer:** Test the same milk and starter at many temperatures. *Why:* Only the temperature should change, and many values show where the speed is highest.
@@ -648,80 +648,80 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
    **Answer:** ['An attosecond', 'A femtosecond', 'A millionth of a second', 'A thousandth of a second']. *Why:* An attosecond is a thousandth of a femtosecond. A femtosecond is much shorter than a millionth of a second.
 6. (sort) Sort each statement as settled or still argued.  
    **Answer:** Tunnelling is a measured effect → Settled; Enzymes use tunnelling to speed reactions → Still argued; Amylase fits starch and nothing else → Settled; RNA catalysts came before protein enzymes → Still argued. *Why:* Measured effects are settled. Whether enzymes use them, and how life began, are open questions.
-7. (write) Give one reason scientists still argue about enzymes and tunnelling.  
-   **Answer:** Tunnelling happens with or without an enzyme. So it is hard to tell whether the enzyme has been shaped to use it, or whether it adds nothing.. *Why:* A strong answer says that both sides agree on the measurement and disagree on what it means.
+7. (write) Enzymes made by people from scratch are mostly slower than natural ones. What might this suggest?  
+   **Answer:** It suggests that scientists do not yet understand everything that gives natural enzymes their speed, such as their shape, their movement and perhaps tunnelling.. *Why:* A strong answer says that the gap points to something not yet understood, and does not claim to know what.
 8. (write) Why is it wrong to say a still jar of pickle is doing nothing?  
    **Answer:** Its molecules move and collide billions of times each second. Almost all the collisions fail, and the few that succeed make the slow changes.. *Why:* A strong answer separates what we see from what happens at the scale of molecules.
 9. (draw) Draw the two-flash method. Show the first flash starting the reaction and the second flash reading the atoms.  
    **Answer:** A timeline with a first flash at zero and a second flash a few femtoseconds later. The gap grows a little in each picture, and the readings are joined like frames.. *Why:* The first flash starts all the molecules together. The second reads the atoms' places after a chosen gap.
 10. (perspective) Which came first, enzymes or DNA?  
    **Answer:** Answers vary. A strong answer asks for evidence about early chemistry, such as experiments that make RNA from simple things.. *Why:* Nobody knows how chemistry became life. Each idea explains part of the puzzle.
-11. (count) One frame of a 240 frames-per-second video lasts how many milliseconds? Round to 1 decimal place.  
-   **Answer:** 4.2. *Why:* 1,000 milliseconds ÷ 240 = 4.17, which rounds to 4.2.
+11. (count) A video has 120 frames each second. How long does one frame last in milliseconds? Round to 1 decimal place.  
+   **Answer:** 8.3. *Why:* 1,000 milliseconds ÷ 120 = 8.33, which rounds to 8.3.
 12. (mcq) Penicillin blocks an enzyme that bacteria need to build their cell walls. What do we call penicillin in this role?  
    Options: A catalyst / A substrate / An inhibitor / A photon  
    **Answer:** An inhibitor. *Why:* An inhibitor sits in or near an enzyme's pocket so that the enzyme cannot work.
 13. (truefalse) Because curd sets faster when warm, hotter milk always makes curd faster.  
    **Answer:** False. *Why:* False. Too much heat kills the bacteria and denatures their enzymes, so the milk does not set.
-14. (mcq) A jar of hydrogen and oxygen sits for years without reacting. A spark makes them explode. What did the spark do?  
-   Options: It added new atoms / It gave the first push over the energy hill / It lowered the hill for ever / It removed the oxygen  
-   **Answer:** It gave the first push over the energy hill. *Why:* The spark gave a few molecules enough energy. Their reaction gave out heat that pushed more molecules over.
+14. (mcq) A match sits safely in its box for years but lights when struck. What does the strike do?  
+   Options: It adds new atoms / It gives the first push over the energy hill / It lowers the hill for ever / It removes the oxygen  
+   **Answer:** It gives the first push over the energy hill. *Why:* The strike gives a few molecules enough energy. Their reaction gives out heat that pushes more molecules over.
 15. (odd) Which is the odd one out? Photosynthesis, seeing, a fading curtain, rusting in the dark.  
    **Answer:** Rusting in the dark, because it is not driven by light. The other three start with absorbed photons.. *Why:* Light-driven reactions begin when a molecule absorbs a photon.
 
 ## Videos
 - **What are enzymes and how do they work?** (To find (TED-Ed, SciShow Kids or Crash Course Kids), 5 min) id `to find`: To see an enzyme's pocket fitting its substrate and why temperature matters. *Check:* No video chosen yet. Find one made for children, check the title and the description, and preview it.
 - **How do scientists film a chemical reaction?** (To find (BBC, TED-Ed or Veritasium, short), 5 min) id `to find`: To see how very short flashes of laser light freeze atoms in a reaction. *Check:* No video chosen yet. Choose one that matches the femtosecond idea, with no laser pointers shown for children. Preview it.
-- **How curd and idli batter ferment** (To find (an Indian cooking or science channel), 5 min) id `to find`: To see how warmth changes how fast bacteria turn milk to curd. *Check:* No video chosen yet. Check that it gives accurate temperatures and preview it.
+- **How curd and idli batter ferment** (To find (an Indian cooking or science channel), 5 min) id `to find`: To see how heat changes how fast bacteria turn milk to curd. *Check:* No video chosen yet. Check that it gives accurate temperatures and preview it.
 
 ## Quiz
 1. (mcq) Two molecules collide gently with the wrong ends together. What happens?  
-   Options: They react slowly / They join into one / They bounce apart unchanged / They both break up  
+   Options: They react slowly / They bounce apart unchanged / They join into one / They both break up  
    **Answer:** They bounce apart unchanged. *Why:* A collision must be hard enough and with the right parts facing. A gentle, wrong-way hit leaves both unchanged.
 2. (mcq) Hydrogen and oxygen sit together in a jar at room temperature for years. Why do they not react?  
-   Options: There are no collisions / Almost no collision is hard enough / The jar is too cold to hold gas / They do not like each other  
+   Options: There are no collisions / They do not like each other / The jar is too cold to hold gas / Almost no collision is hard enough  
    **Answer:** Almost no collision is hard enough. *Why:* Particles collide all the time. Only collisions with enough energy get over the hill.
 3. (mcq) A reaction gives out energy overall, and yet it does not start by itself. Why?  
-   Options: Energy cannot be given out / Products always hold more energy / The reaction is broken / A hill of activation energy stands in the way  
+   Options: A hill of activation energy stands in the way / Products always hold more energy / The reaction is broken / Energy cannot be given out  
    **Answer:** A hill of activation energy stands in the way. *Why:* The old bonds must be loosened first, and that costs energy. Like a ball behind a ridge, the reaction waits for a push.
 4. (mcq) Warming milk from 10 to 20 degrees Celsius can double a reaction's speed. Why does a small rise matter so much?  
-   Options: Many more molecules have enough energy to cross the hill / Every molecule doubles its speed / The hill is lowered / The molecules grow larger  
+   Options: The hill is lowered / Every molecule doubles its speed / Many more molecules have enough energy to cross the hill / The molecules grow larger  
    **Answer:** Many more molecules have enough energy to cross the hill. *Why:* The average speed rises only a little, but the number of very fast molecules rises a great deal.
 5. (mcq) A catalyst has helped a reaction. What is true at the end?  
-   Options: The catalyst is used up / The catalyst is part of the product / The catalyst is unchanged and can be used again / The catalyst has become a different substance  
+   Options: The catalyst is used up / The catalyst is part of the product / The catalyst has become a different substance / The catalyst is unchanged and can be used again  
    **Answer:** The catalyst is unchanged and can be used again. *Why:* A catalyst is a lower path over the hill, and the molecules leave it when they have reacted.
 6. (mcq) Does a catalyst change how much product you finally get?  
-   Options: Yes, it makes more / No, it only gets there sooner / Yes, it makes less / Yes, it makes a new substance  
+   Options: No, it only gets there sooner / Yes, it makes more / Yes, it makes less / Yes, it makes a new substance  
    **Answer:** No, it only gets there sooner. *Why:* A catalyst speeds both directions equally. The end mixture is the same.
 7. (mcq) Curd starter is stirred into milk in a fridge, and nothing happens for a day. Why?  
-   Options: The bacteria are dead / Milk never sets in a fridge / Cold makes the milk too thick / The cold slows the bacteria and their enzymes almost to a stop  
+   Options: The bacteria are dead / Milk never sets in a fridge / The cold slows the bacteria and their enzymes almost to a stop / Cold makes the milk too thick  
    **Answer:** The cold slows the bacteria and their enzymes almost to a stop. *Why:* The bacteria are still alive. Few molecules have enough energy at 5 degrees to cross the hill.
 8. (mcq) A cook pours curd starter into very hot milk and no curd forms. Why?  
-   Options: Too much heat kills the bacteria and comes apart their enzymes / Hot milk has no sugar / Hot milk is too thin / The starter melts  
+   Options: Hot milk has no sugar / Too much heat kills the bacteria and comes apart their enzymes / Hot milk is too thin / The starter melts  
    **Answer:** Too much heat kills the bacteria and comes apart their enzymes. *Why:* An enzyme has a best temperature. Past it, the folded shape is lost and the enzyme stops.
 9. (mcq) Why can amylase cut starch but not fats?  
-   Options: It is too small for fats / Fats have no bonds / Its pocket fits starch and not fats / Amylase only works in the dark  
+   Options: It is too small for fats / Fats have no bonds / Amylase only works in the dark / Its pocket fits starch and not fats  
    **Answer:** Its pocket fits starch and not fats. *Why:* An enzyme works by shape, so each enzyme speeds only one reaction.
 10. (mcq) A curtain in a sunny window fades faster than one in a shaded room. Why?  
-   Options: Sunlight is heat only / Photons in sunlight start changes in the dye / The curtain is lighter in the sun / Shade makes cloth stronger  
+   Options: Photons in sunlight start changes in the dye / Sunlight is heat only / The curtain is lighter in the sun / Shade makes cloth stronger  
    **Answer:** Photons in sunlight start changes in the dye. *Why:* Light arrives in packets, and one packet gives its energy to one molecule, even in a cool room.
 11. (mcq) A leaf looks green. What does that tell us?  
-   Options: Chlorophyll absorbs green most / Leaves make green light / Leaves have no use for light / Chlorophyll absorbs red and blue light and reflects green  
+   Options: Chlorophyll absorbs green most / Chlorophyll absorbs red and blue light and reflects green / Leaves have no use for light / Leaves make green light  
    **Answer:** Chlorophyll absorbs red and blue light and reflects green. *Why:* The colours that are absorbed do the work. The green is bounced back to our eyes.
 12. (mcq) How long is a femtosecond compared with one second?  
-   Options: A femtosecond is to a second as a second is to about 32 million years / A thousandth of a second / A millionth of a second / A tenth of a second  
+   Options: A millionth of a second / A thousandth of a second / A femtosecond is to a second as a second is to about 32 million years / A tenth of a second  
    **Answer:** A femtosecond is to a second as a second is to about 32 million years. *Why:* A femtosecond is a millionth of a billionth of a second, so very short that a second looks like millions of years beside it.
 13. (mcq) In the two-flash method of filming a reaction, what does the second flash do?  
-   Options: It starts the reaction / It stops the reaction / It takes a reading of where the atoms are / It cools the molecules  
+   Options: It takes a reading of where the atoms are / It stops the reaction / It starts the reaction / It cools the molecules  
    **Answer:** It takes a reading of where the atoms are. *Why:* The first flash starts the reaction in all the molecules together. The second reads where the atoms are after a chosen gap.
 14. (mcq) Scientists agree that tunnelling is real. What are they still arguing about?  
-   Options: Whether electrons exist / Whether enzymes use it to help reactions along / Whether hills are real / Whether enzymes are proteins  
+   Options: Whether electrons exist / Whether enzymes are proteins / Whether hills are real / Whether enzymes use it to help reactions along  
    **Answer:** Whether enzymes use it to help reactions along. *Why:* Tunnelling is measured. The open question is what it adds in enzymes.
 15. (mcq) A family tests curd in four places. One katori has no starter. Why?  
-   Options: It is the best katori / It saves milk / It makes the other three set faster / It shows that the starter's bacteria are what make the curd  
+   Options: It is the best katori / It shows that the starter's bacteria are what make the curd / It makes the other three set faster / It saves milk  
    **Answer:** It shows that the starter's bacteria are what make the curd. *Why:* A control shows what happens when only one thing is left out.
 16. (mcq) In the curd test, the fridge katori stays liquid and the warm one sets. Which conclusion is fair?  
-   Options: Warm is much faster than cold, but the best temperature is not yet known / The fridge kills the bacteria / 40 degrees is the best temperature / Curd needs no starter  
+   Options: 40 degrees is the best temperature / The fridge kills the bacteria / Warm is much faster than cold, but the best temperature is not yet known / Curd needs no starter  
    **Answer:** Warm is much faster than cold, but the best temperature is not yet known. *Why:* The test compares two places. It cannot find a best temperature without more temperatures.
 
 ## Applications
@@ -757,7 +757,7 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
 
 ## Jokes
 - How is a pickle jar like a calm swan? *It looks still on top, and billions of collisions are paddling underneath.*
-- What do you call a spoon of curd that is happy to help and never gets used up? *A very good catalyst.*
+- What do you call a mountain pass that is never used up, however many hikers cross it? *A catalyst.*
 - What is the slowest race in the kitchen? *Curd in a fridge.*
 - Why did the scientist not use a phone camera to film a bond breaking? *A phone frame is about 83 billion times too slow.*
 - What do you get if you chew plain rice for two minutes? *A sweet surprise and a free enzyme demonstration.*
@@ -779,7 +779,7 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 
 ## Things to buy
 - [Packet milk, full-cream and pasteurised](https://www.amazon.in/s?k=full+cream+milk+packet) (food): For the curd test and the winter box. About ₹30 to ₹40 for 500 ml. Used in e1, ch1. Loose milk that a grown-up has boiled and cooled to lukewarm.
-- [A small bag of marbles](https://www.amazon.in/s?k=glass+marbles) (material): For the hill model. About ₹10 to ₹30. A marble is a small part for children under 5. Used in e2. A small steel ball or a round torch cell.
+- [A small bag of marbles](https://www.amazon.in/s?k=glass+marbles) (material): For the hill model. About ₹10 to ₹30. A marble is a small part for children under 5. Used in e2. A small steel ball or a round glass bead.
 - [A ruler with millimetres](https://www.amazon.in/s?k=school+ruler+30+cm) (tool): For the hill model and the film. About ₹10 to ₹30. Used in e2, a2. A paper strip marked in centimetres against a school ruler.
 - [Masking tape](https://www.amazon.in/s?k=masking+tape) (material): To hold the ramp strips. About ₹30 to ₹60. Used in e2. A smear of flour paste or a rubber band.
 - [A plastic dropper](https://www.amazon.in/s?k=dropper+pipette+plastic) (tool): For the falling drop. A medical shop sells one for about ₹10 to ₹30. Used in a2. A teaspoon or a straw with a fingertip on top.
@@ -793,7 +793,7 @@ Atoms Change Partners (sci.chemistry.L5): Topic-level song
 - What is activation energy? → The smallest energy that colliding particles need for a reaction.
 - What does a catalyst do to the hill? → It gives a lower path over it, and is not used up.
 - What is an enzyme? → A protein made by a living cell that acts as a catalyst for one reaction.
-- Why does curd not set in a fridge? → The cold slows the bacteria and their enzymes almost to a stop.
+- Which is quicker, a soda tablet fizzing away or one bond breaking? → A bond breaking. It takes about 50 femtoseconds, and a fizz takes about a minute.
 - How long is a femtosecond? → One millionth of one billionth of a second.
 
 ## Plan

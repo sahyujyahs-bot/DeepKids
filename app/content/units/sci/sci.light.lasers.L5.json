@@ -100,7 +100,7 @@
    "concept": "Masers became the world's steadiest clocks and most sensitive radio ears",
    "status": "defined",
    "definition": "A maser's wave keeps time so steadily that it can serve as a clock. A maser amplifier adds very little noise of its own to a faint radio signal.",
-   "description": "A maser's wave swings at a rate set by the molecule or atom itself, and atoms of one kind are all alike. So a maser makes a very steady beat, and a steady beat is a clock. The hydrogen maser, built in 1960 by Norman Ramsey, Daniel Kleppner and Mark Goldenberg, would gain or lose about one second in several million years. Masers also amplify. A ruby maser cooled close to the coldest possible temperature can make a faint radio whisper stronger while adding almost no hiss. Such masers received the first television pictures relayed by satellite, and signals from spacecraft far past Mars.",
+   "description": "A maser's wave swings at a rate set by the molecule or atom itself, and atoms of one kind are all alike. So a maser makes a very steady beat, and a steady beat is a clock. The hydrogen maser, built in 1960 by Norman Ramsey, Daniel Kleppner and Mark Goldenberg, would gain or lose about one second in many millions of years. Masers also amplify. A ruby maser cooled close to the coldest possible temperature can make a faint radio whisper stronger while adding almost no hiss. Such masers received the first television pictures relayed by satellite, and signals from spacecraft far past Mars.",
    "examples": [
     "Europe's Galileo navigation satellites each carry hydrogen maser clocks. A satellite clock that is wrong by a millionth of a second puts your position wrong by about 300 metres.",
     "Radio telescopes on different continents each record the sky beside a hydrogen maser clock, so that their recordings can be lined up later. That is how the first picture of a black hole's shadow was made in 2019.",
@@ -223,7 +223,7 @@
    "description": "Each part of the body absorbs some wavelengths strongly and others hardly at all. Choosing the wavelength is choosing where the energy goes. Ultraviolet light at 193 nanometres is absorbed by the cornea, the clear window of the eye, within a layer far thinner than a hair. In 1981 Rangaswamy Srinivasan, who had studied in Chennai, worked with Samuel Blum and James Wynne. They found that such pulses remove tissue cleanly without burning what lies beside it. This led to operations that reshape the cornea so that a person can see without spectacles. Each pulse removes about a quarter of a thousandth of a millimetre. The American eye doctor Patricia Bath invented a laser tool for removing cataracts, a clouding of the eye's lens, and patented it in 1988.",
    "examples": [
     "Srinivasan's team first tried the ultraviolet laser on leftover turkey from a festival dinner, and saw a clean cut with no charring.",
-    "Mani Lal Bhaumik, born in a village in West Bengal, helped develop the excimer laser in the 1970s.",
+    "Mani Lal Bhaumik, an Indian-born American physicist, led the team at a company laboratory in California that showed an efficient excimer laser in 1973.",
     "Infrared laser light sent down a thin glass fibre breaks kidney stones into sand, with no cut in the skin."
    ],
    "perspectives": [],
@@ -491,9 +491,9 @@
  "roots": {
   "context": "We have been learning how atoms are made to release light in step between two mirrors. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Rope That Fits Test, shaking harder did not make a steady wave. Only a few speeds of shaking worked, and each one fitted the rope's length exactly. The far end never moved, and it decided which waves could stand. A laser's two mirrors choose its light in the same way. So the still parts of a thing shape what it does as much as the moving parts.",
+   "truth": "In the Rope That Fits Test, shaking harder should not make a steady wave. Only a few speeds of shaking should work, and each one should fit the rope's length exactly. The far end never moved, and it decided which waves could stand. A laser's two mirrors choose its light in the same way. So the still parts of a thing shape what it does as much as the moving parts.",
    "habit": "We give the credit for an action to whatever is moving: the hand, the pump, the player. We call the rest 'the background'. The rope shows that the fixed end and the length are makers of the wave too.",
-   "evidence": "With the far end tied, the rope stood in one, two or three loops only at shaking rates near 1, 2 and 3 times the slowest. When the rope was shortened, every one of those rates went up, though the hand and the rope were the same."
+   "evidence": "With the far end tied, the rope should stand in one, two or three loops only at shaking rates near 1, 2 and 3 times the slowest. When the rope is shortened, every one of those rates should go up, though the hand and the rope are the same."
   },
   "three": {
    "who_am_i": "Your voice has its own sound because of the shape of your throat and mouth, which hold still while your breath moves. What you do each day is shaped by the still things around you too: a room, a rule, a habit. You are the mover and also the space that the movement fits.",
@@ -556,7 +556,7 @@
   },
   {
    "q": "How short can a pulse of light be made, and what could be seen with it?",
-   "why_open": "Pulses lasting less than a hundred millionths of a millionth of a millionth of a second have been made, short enough to catch electrons moving inside atoms. Whether still shorter pulses can be made, and how, is active research."
+   "why_open": "Pulses lasting only tens of attoseconds have been made, short enough to catch electrons moving inside atoms. An attosecond is a billionth of a billionth of a second. Whether still shorter pulses can be made, and how, is active research."
   },
   {
    "q": "What is a photon?",
@@ -584,7 +584,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No laser of any kind is used in this lesson, by a child or by a grown-up, and that includes laser pointers, toys and levels. A laser is never pointed at an eye, a person, any other animal, a mirror, a window or an aircraft. Nobody opens a disc player, a printer or a scanner. The only light sources in any hands-on part are a torch or a phone torch, kept off everyone's eyes. Never look at the Sun. No mains electricity, no flame. The main investigation uses only a rope: check that the door handle or grille is firm, that the door is latched so that it cannot swing, and that nobody stands where the free rope could flick them. The parts on war are stated factually, without fear and without glory, and give more than one view. Never assume a family shape. The story is made up and its people are imagined.",
+  "note": "Deep fields only. Nothing here has been tried by hand: the later writer must describe every result with 'should' or 'usually'. No laser of any kind is used in this lesson, by a child or by a grown-up, and that includes laser pointers, toys and levels. A laser is never pointed at an eye, a person, any other animal, a mirror, a window or an aircraft. Nobody opens a disc player, a printer or a scanner. The only light sources in any hands-on part are a torch or a phone torch, kept off everyone's eyes. Never look at the Sun. No mains electricity, no flame. The main investigation uses only a rope: check that the door handle or grille is firm, that the door is latched so that it cannot swing, and that nobody stands where the free rope could flick them. The parts on war are stated factually, without fear and without glory, and give more than one view. Never assume a family shape. The story is made up and its people are imagined. Fact check 12 Dec 2026: about 27 items checked. Fine after a source check: Protocol IV (111 parties, India since 2 September 1999, UN Treaty Collection and ICRC), DRDO's 30 kW laser test of 13 April 2025 at Kurnool (The Hindu, Times of India), the suryakanta simile in Act 2 of Abhijnanashakuntalam (Monier Williams edition), Bhaumik's excimer laser at Northrop in 1973. Corrected or softened: Bhaumik's birthplace (removed, not confirmed), the hydrogen maser stability line, the vague 'millionths of a millionth' pulse length (now attoseconds), the challenge wording that contradicted itself, a loose weight on the rope (now a soft one), a backup for the lens spot, 'warm' to 'heat', the octave line, and the Moon round-trip rounding.",
   "main_investigation": "The Rope That Fits Test. The child ties one end of a rope about 3 metres long (a skipping rope with the handles removed, a length of clothesline or a thick cotton rope) to a firm door handle or window grille at about waist height, and stands holding the other end so that the rope sags only slightly. First the child guesses: if I shake my hand from side to side at any speed, will the rope always make a steady shape? Then the child shakes the hand a few centimetres from side to side, starting very slowly and speeding up little by little, and looks for speeds at which the rope stands in a steady shape. The child should find one wide loop, then at a faster speed two loops with a still point in the middle, then three loops with two still points. Between these speeds the rope should only wriggle. For each steady shape, a partner counts the hand's full side-to-side shakes in 10 seconds using a phone timer, three times each, because one count can be off. Before counting, the child predicts how the rates for two loops and three loops will compare with the rate for one. Expected: the three rates should come out close to 1, 2 and 3 times the slowest, for example about 10, 20 and 30 shakes in 10 seconds, depending on the rope and how tightly it is held. The child also notes that the tied end never moves, and that shaking harder at a wrong speed does not help. Last, the child shortens the rope to about 2 metres by holding it farther along, keeps about the same pull, predicts what will happen to the three rates, and counts again: each should rise by about half. The child then explains how a laser's mirrors, like the two ends of the rope, keep only the waves that fit. About 30 minutes. The child does not know the 1, 2, 3 pattern beforehand. Backup: if the rope is too light to hold a shape, use a heavier one, two cotton dupattas twisted and knotted end to end, or a chain of about 40 rubber bands looped together. If three loops are too fast to count, record the hand on a phone in slow motion and count from the recording, or use a longer rope of 4 to 5 metres along a corridor. If there is no firm handle, a second person holds the far end still against a wall.",
   "verify": [
    "Typical lifetime of an excited atomic level about ten billionths of a second; ruby's metastable lifetime about 3 milliseconds.",
@@ -602,18 +602,16 @@
    "First retinal laser treatment in 1961 with a ruby laser in New York; laser treatment for diabetic retinopathy uses hundreds of spots per sitting and gives up some side vision.",
    "About 10 crore people with diabetes in India (ICMR-INDIAB, 2023); Aravind Eye Hospital founded 1976 in Madurai by Dr. G. Venkataswamy, with Dr. G. Natchiar among the founding family members.",
    "Rangaswamy Srinivasan studied at the University of Madras; 1981 finding with Blum and Wynne; the turkey story; each pulse removes about 0.25 micrometre.",
-   "Patricia Bath's Laserphaco patent 1988; Mani Lal Bhaumik's part in excimer laser development and birthplace.",
    "Surat's share of world diamond cutting; laser sawing of diamonds; ISRO's hot test of an engine made by metal printing; 13.5 nm light from tin droplets.",
    "Lidar survey in Guatemala 2018; LIGO arms 4 km, first detection 2015; LIGO-India at Aundha, Hingoli; metre defined in 1983.",
-   "Laser-guided bombs first used in numbers in 1972 in Vietnam; the Archimedes mirror story and its doubt; Diocles about 200 BCE; the suryakanta verse in Act 2 of Abhijnanashakuntalam (check the Act and the paraphrase).",
-   "Protocol IV adopted 1995, number of parties and India's membership; DRDO's April 2025 test of a 30 kW laser at Kurnool.",
    "The 1980s scientists' pledge against SDI funding ('thousands'); the American Physical Society report of 1987; the Russell-Einstein Manifesto 1955.",
    "Free-electron laser: John Madey 1971; Gather and Yun 2011, a human cell line making green fluorescent protein, and that the cell survived.",
    "S. N. Bose in Dhaka in 1924, the journal's rejection and Einstein's translation.",
    "Agreed items: caesium fountain clocks and India's time at the National Physical Laboratory; NASA's 2023 deep-space laser link on the Psyche spacecraft; laser isotope separation.",
    "The gamma-ray laser claim of 1999 that was not repeated.",
    "Tao Te Ching 11, Bhagavad Gita 6.19 and Dhammapada 1: check each paraphrase against a trusted translation.",
-   "Expected results of the Rope That Fits Test with real household ropes, including the 1, 2, 3 ratio and the rise by about half when a 3 metre rope is shortened to 2 metres at the same pull."
+   "Expected results of the Rope That Fits Test with real household ropes, including the 1, 2, 3 ratio and the rise by about half when a 3 metre rope is shortened to 2 metres at the same pull.",
+   "Protocol IV text and the 111 parties including India (UN Treaty Collection, checked); Patricia Bath's patent year 1988; first large-scale use of laser-guided bombs in 1972."
   ],
   "flashcard_words": [
    "laser",
@@ -1609,7 +1607,7 @@
     },
     {
      "t": "count",
-     "p": "A laser pulse sent to the Moon goes about 3,84,000 kilometres and returns. About how many seconds does the round trip take? Use 299792 kilometres each second.",
+     "p": "A laser pulse sent to the Moon goes about 3,84,000 kilometres and returns. About how many seconds, to the nearest whole second, does the round trip take? Use 299792 kilometres each second.",
      "a": "3",
      "why": "2 times 384,000 is 768,000 kilometres. 768,000 ÷ 299,792 is about 2.56 seconds, which is about 3.",
      "outcome": 4
@@ -2167,7 +2165,7 @@
      "say": "The torch lights a big patch. How wide is it? How bright does it look?",
      "kid": "Measure the spot without the lens. Rate its brightness.",
      "adult": false,
-     "parent": "Expect a patch several centimetres wide that looks dim. Keep the torch away from eyes."
+     "parent": "Expect a patch several centimetres wide that looks dim. Keep the torch away from eyes. If the spot will not shrink, move the card back to about 50 centimetres or use a stronger magnifying glass."
     },
     {
      "id": "e2s2",
@@ -2358,7 +2356,7 @@
     {
      "id": "a2s2",
      "mins": 10,
-     "do": "Look at the grid. For each thing, say which colours it sends back and which it soaks up. Then say which colour a doctor should use to warm something red. The doctor wants the light to be soaked up there.",
+     "do": "Look at the grid. For each thing, say which colours it sends back and which it soaks up. Then say which colour a doctor should use to heat something red. The doctor wants the light to be soaked up there.",
      "say": "Which light does each thing soak up? What would a doctor choose to warm a red thing?",
      "kid": "Fill in the grid. Say which light each thing soaks up.",
      "adult": false,
@@ -2543,7 +2541,7 @@
      "say": "When the shaking part is shorter, is the note higher or lower? Why do you think so?",
      "kid": "Press the band at different places and pluck. Write higher or lower.",
      "adult": false,
-     "parent": "A shorter length makes a higher note. Half the length should sound one note-family higher, called an octave.",
+     "parent": "A shorter length makes a higher note. Half the length should sound an octave higher: the same note, only higher.",
      "ask": [
       {
        "q": "What happens to the note when the shaking part is shorter?",
@@ -2572,7 +2570,7 @@
    "title": "Tune the rope: make a chosen rate with two loops",
    "mins": 30,
    "context": "This is a design problem. You choose the length and the pull of a rope so that two loops stand at a rate that you choose beforehand.",
-   "problem": "Make two loops stand on your rope at 24 shakes in 10 seconds, without changing how fast your hand moves. You may change only the rope's length, its pull and the rope itself. There is more than one good answer.",
+   "problem": "Make two loops stand when your hand shakes 24 times in 10 seconds. Keep your hand at that rate and change only the rope's length, its pull and the rope itself. There is more than one good answer.",
    "constraints": [
     "Use a firm handle, a latched door and clear space, with no chair or climbing.",
     "The hand moves a few centimetres from side to side.",
@@ -2658,7 +2656,7 @@
    ],
    "creative": [
     "Knot two different ropes together, so the heavy part and the light part each fit their own share, and tune where the join sits.",
-    "Tie a small weight at the middle of the rope and see how the rate changes.",
+    "Tie a small, soft weight, such as a knotted sock, at the middle of the rope and see how the rate changes.",
     "Film your hand and count the shakes slowly, so a counting slip cannot spoil the tuning."
    ],
    "your_turn": "Design a rope that gives exactly 24 shakes in 10 seconds with two loops. What did you change, and why do you think that change worked? Is there a way to check your answer without counting?"

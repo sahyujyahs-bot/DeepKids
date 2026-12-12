@@ -3,12 +3,12 @@
  "title": "Spinning and turning: why a longer spanner is easier, why a skater speeds up with her arms in, and what keeps planets spinning",
  "level": 5,
  "summary": {
-  "text": "Push a door near its hinges, and it hardly moves. Push the same door at the handle with the same finger, and it swings wide, so what changed? In this lesson you hang a clothes hanger, clip pegs along it, and find the exact rule that joins a force to the place where it acts. Then you follow turning outwards: to a skater who spins faster by pulling in her arms, to the spinning Earth that bulges at its middle, and to a Moon that is slowly taking the Earth's spin away. Along the way you meet things about spin that nobody has settled.",
+  "text": "Push a door near its hinges, and it hardly moves, but the same finger at the handle swings it wide, so what changed? In this lesson you hang a clothes hanger, clip pegs along it and find the rule that joins a force to the place where it acts. Then you follow turning outwards to a skater who spins faster by pulling in her arms. You also meet the spinning Earth that bulges at its middle, and a Moon slowly taking the Earth's spin. Some things about spin nobody has settled.",
   "art": "A plastic clothes hanger hanging from a door handle with one clothes peg far out on one side and two pegs close in on the other, the bar level, and a ruler beside it."
  },
  "intro": {
   "hook": "Open a door a little. Now close it by pushing with one finger right beside the hinges. Then close it by pushing with the same finger at the handle. Which was easier? Your finger was just as strong both times. So what made the difference?",
-  "text": "The door did not get lighter, and your finger did not get stronger. Only the place where you pushed changed. This is true of every turning thing: a spanner, a see-saw, a tap, a pair of scissors, your own arm. Today you will find the rule for it, using a hanger and some clothes pegs. After that you will look at things that are already spinning, such as a top, a dancer, the Earth and a star, and ask what keeps them going and what can change their spin.",
+  "text": "The door did not get lighter, and your finger did not get stronger. Only the place where you pushed changed. This is true of every turning thing: a spanner, a see-saw, a tap, a pair of scissors, your own arm. Today you will find the rule for it, using a hanger and some clothes pegs. After that you will look at things that are already spinning, such as a top, a dancer, the Earth and a star. You will ask what keeps them going and what can change their spin.",
   "art": "A child pushing a door with one finger, shown twice: once close to the hinges with a strained face, once at the handle with the door swinging easily."
  },
  "outcomes": [
@@ -42,8 +42,8 @@
    "definition": "A spanner is a tool with a long handle that grips a nut so that it can be turned. The longer the handle, the less force the hand needs.",
    "description": "Now keep the direction right and change only the distance. Push the door close to its hinges, and you must push hard. Push at the handle, and a light touch is enough. That is why door handles are fixed at the edge farthest from the hinges. A spanner uses the same idea. A nut on a cycle wheel is too tight for fingers, because fingers grip only a centimetre from the middle of the nut. A spanner grips the nut and lets the hand push 15 or 20 centimetres out. A mechanic who meets a rusted nut reaches for a longer spanner, or slides a pipe over the handle. The force of the hand is the same. Its distance from the pivot has grown, and so has its turning effect.",
    "examples": [
-    "The handle of a tap, the key of a clockwork toy and the pegs for tuning a veena all move your fingers farther out from the pivot.",
-    "It is easier to cut thick card with the part of the scissors near the pivot, because the card is then close in and your hand is far out.",
+    "A tap handle, the key of a clockwork toy and the pegs for tuning a veena all move your fingers farther from the pivot.",
+    "It is easier to cut thick card with the part of the scissors near the pivot. The card is then close in and your hand is far out.",
     "You bite a hard nut with your back teeth. They are nearer the hinge of the jaw."
    ],
    "perspectives": [],
@@ -54,8 +54,8 @@
   {
    "concept": "The rule: turning effect equals force multiplied by distance from the pivot",
    "status": "defined",
-   "definition": "The turning effect of a force, called its moment or torque, is the force multiplied by its distance from the pivot, measured at right angles to the force. With force in newtons and distance in metres, it is measured in newton-metres.",
-   "description": "The pegs on your hanger give the exact rule. One peg at 16 centimetres from the middle balances two pegs at 8 centimetres. It also balances four pegs at 4. In each case, the number of pegs multiplied by the distance comes to 16. So the turning effect of a force is the force times its distance from the pivot. Scientists call it the moment of the force, or the torque. They measure force in newtons. One newton is about the weight of a small lemon, or of 100 grams. Push with 10 newtons at the end of a spanner 0.3 metres long, and the turning effect is 10 times 0.3, which is 3 newton-metres. Halve the length, and you need twice the force.",
+   "definition": "The turning effect of a force is called its moment or torque. It is the force multiplied by its distance from the pivot, measured at right angles to the force. With force in newtons and distance in metres, it is measured in newton-metres.",
+   "description": "The pegs on your hanger give the exact rule. One peg at 16 centimetres from the middle balances two pegs at 8 centimetres. It also balances four pegs at 4. In each case, the number of pegs multiplied by the distance comes to 16. So the turning effect of a force is the force times its distance from the pivot. Scientists call it the moment of the force, or the torque. They measure force in newtons. One newton is about the weight of a small lemon, or of 100 grams. Push with 10 newtons at the end of a spanner 0.3 metres long. The turning effect is 10 times 0.3, which is 3 newton-metres. Halve the length, and you need twice the force.",
    "examples": [
     "A door handle 80 centimetres from the hinges needs only one-eighth of the force that a push 10 centimetres from the hinges would need.",
     "A torque wrench is a spanner with a dial. A mechanic uses it to tighten the nuts of a car wheel to an exact number of newton-metres.",
@@ -69,7 +69,7 @@
   {
    "concept": "A thing balances when the turning effects on its two sides are equal",
    "status": "defined",
-   "definition": "The law of the lever says that a beam on a pivot balances when the force times the distance on one side equals the force times the distance on the other.",
+   "definition": "The law of the lever says that a beam on a pivot balances when the two sides match. The force times the distance on one side must equal the force times the distance on the other.",
    "description": "Two children of different weights can balance on a see-saw. The heavier one sits closer to the middle. Take a child who weighs 20 kilograms and a grown-up who weighs 60. If the child sits 1.5 metres from the pivot, the grown-up must sit at 0.5 metres. Twenty times 1.5 is 30, and 60 times 0.5 is 30. One side tries to turn the plank clockwise, the way clock hands go. The other tries to turn it anticlockwise. When the two turning effects are equal, they cancel, and the plank stays level. This is how weighing was done for thousands of years. An unknown weight on one side is matched against known weights on the other.",
    "examples": [
     "A vendor's hand balance, called a tharasu in Tamil, has two pans hung at equal distances from the middle. It balances only when the two weights are equal.",
@@ -83,7 +83,7 @@
     },
     {
      "who": "The Mohist Canon, a Chinese text written by followers of the thinker Mozi, about 300 BCE",
-     "explanation": "It describes a balance beam and notes that when the two arms are unequal, a weight on the longer arm goes down even if the weights are the same. It also describes sliding a weight along the beam. So the idea was written down in China at about the same time, or earlier."
+     "explanation": "It describes a balance beam. It notes that when the two arms are unequal, a weight on the longer arm goes down even if the weights are the same. It also describes sliding a weight along the beam. So the idea was written down in China at about the same time, or earlier."
     }
    ],
    "art": "A see-saw with a small child far from the pivot on one side and a grown-up close to the pivot on the other, the plank level, with the distances and weights marked.",
@@ -95,14 +95,14 @@
    "definition": "A lever is a stiff bar that turns on a pivot. Work is force multiplied by the distance moved along the force. A lever can make the force smaller, but the work done by the hand is at least as much as the work done on the load.",
    "description": "With a long enough bar, one person can lift a boulder. Does the lever make strength out of nothing? Watch the two ends. Suppose the hand is ten times as far from the pivot as the boulder is. The hand needs only one-tenth of the force. But to raise the boulder by 1 centimetre, the hand must go down 10 centimetres. A small force over a long path is traded for a large force over a short path. Multiply force by distance moved on each side, and the two answers match. Scientists call that product work. So a lever, a spanner and a see-saw all rearrange the job. They do not shrink it.",
    "examples": [
-    "In Tamil Nadu and Andhra Pradesh, farmers raised well water with an etram: a long pole on a tall post, with a bucket at one end and a counterweight at the other.",
+    "In Tamil Nadu and Andhra Pradesh, farmers raised well water with an etram. It is a long pole on a tall post, with a bucket at one end and a counterweight at the other.",
     "Turn a nut with a long spanner, and your hand travels round a big circle while the nut turns in a tiny one.",
     "A nail puller, a bottle opener and a wheelbarrow are all levers, each with the pivot in a different place."
    ],
    "perspectives": [
     {
      "who": "Pappus of Alexandria, about 340 CE, reporting a saying of Archimedes",
-     "explanation": "Archimedes is said to have declared: give me a place to stand, and I shall move the Earth. The rule allows it. But to lift the Earth by the width of a hair, the far end of his lever would have to travel farther than the distance to the nearest stars."
+     "explanation": "Archimedes is said to have declared: give me a place to stand, and I shall move the Earth. The rule allows it. But to lift the Earth by the width of a hair, the far end of his lever would have to travel very far. It would go farther than the distance to the nearest stars."
     },
     {
      "who": "Builders of the ancient world, long before any written rule",
@@ -119,7 +119,7 @@
    "description": "A lever can only tip a little way. Bend it into a circle, and it can keep going. A tap handle, a steering wheel and a screwdriver are all this kind of lever. Your hand pushes at the rim of a wide handle. The force is delivered at a thin rod in the middle. A screwdriver with a fat handle drives a screw more easily than one with a thin handle, for the same reason as the long spanner. A cycle uses the idea twice. Your foot pushes the pedal on a crank about 17 centimetres long. That turns a toothed wheel, and a chain carries the turning to the back wheel. Changing gear changes how much turning effect reaches the back wheel, and how far the cycle moves for each turn of the pedals.",
    "examples": [
     "In a low gear, going uphill, your feet spin many times for a little distance, and each push is light. In a high gear, each turn takes you far and each push is hard.",
-    "The round knob of a door is harder to use with wet hands than a lever-shaped handle, because the knob puts your grip closer to the pivot.",
+    "The round knob of a door is harder to use with wet hands than a lever-shaped handle. The knob puts your grip closer to the pivot.",
     "A hand-turned stone mill for grinding grain has its wooden peg near the rim, as far from the centre as the stone allows."
    ],
    "perspectives": [],
@@ -144,7 +144,8 @@
     }
    ],
    "art": "A bent arm holding a book, drawn with the bones visible, the elbow marked 'pivot', the muscle attached close to the elbow with a large arrow, and the book far out with a small arrow.",
-   "context": "This card finds levers inside the body and shows that they are built for speed and reach, not for saving force."
+   "context": "This card finds levers inside the body and shows that they are built for speed and reach, not for saving force.",
+   "one_view": "That body muscles pull much harder than the load they hold, in return for reach and speed, is measured in many bodies, and Borelli's finding stands."
   },
   {
    "concept": "A thing's own weight can turn it, which is why tall and top-heavy things topple",
@@ -164,26 +165,27 @@
   {
    "concept": "A spinning thing keeps spinning at the same rate unless a turning force acts on it",
    "status": "defined",
-   "definition": "A turning thing keeps turning at a steady rate, and a thing that is not turning stays that way, unless a turning force from outside acts on it.",
+   "definition": "A turning thing keeps turning at a steady rate. A thing that is not turning stays that way. This holds unless a turning force from outside acts on it.",
    "description": "Now look at things that are already spinning. Switch off a ceiling fan. The blades go on turning for a long time. Nothing is driving them. So why do they keep going? The better question is why they stop. The lesson on inertia shows that a thing moving in a straight line keeps moving until a force acts. Spinning follows the same law. A spinning thing keeps spinning until a turning force slows it. For the fan, the turning forces come from air pushing on the blades and from rubbing at the pivot. Take those away, and the spin would never end. The Earth spins in almost empty space, with almost nothing to rub against. It has been spinning for more than four billion years.",
    "examples": [
-    "A top on a rough floor stops sooner than the same top on a smooth steel plate, because the rough floor gives a larger turning force against the spin.",
+    "A top on a rough floor stops sooner than the same top on a smooth steel plate. The rough floor gives a larger turning force against the spin.",
     "A wheel of an upturned cycle, given one push, turns for a minute or more on good bearings.",
     "A satellite set spinning in space keeps spinning for years with no engine."
    ],
    "perspectives": [
     {
      "who": "Aristotle and most thinkers who followed him for nearly 2,000 years",
-     "explanation": "They held that circular motion is the natural motion of the heavens and needs no explaining, while motion on Earth always dies away by itself. It fitted what everyone saw. It was replaced when Galileo and Newton showed that things on Earth stop only because of rubbing and air, and that the same laws work in the sky."
+     "explanation": "They held that circular motion is the natural motion of the heavens and needs no explaining, while motion on Earth always dies away by itself. It fitted what everyone saw. It was replaced when Galileo and Newton showed that things on Earth stop only because of rubbing and air. They also showed that the same laws work in the sky."
     }
    ],
    "art": "A ceiling fan with its switch off and the blades still blurred, with small arrows showing air pushing against the blades and rubbing at the centre.",
-   "context": "This card states the basic law of spinning: it continues unless a turning force changes it."
+   "context": "This card states the basic law of spinning: it continues unless a turning force changes it.",
+   "one_view": "That a spinning thing keeps spinning unless a turning force acts is tested in every laboratory. Aristotle's older view has been replaced."
   },
   {
    "concept": "How hard a thing is to spin depends on how much mass it has and how far that mass is from the axis",
    "status": "defined",
-   "definition": "An axis is the line that a thing spins round. Mass is the amount of matter in a thing. A thing with its mass far from the axis is harder to start spinning and harder to stop than one of equal mass packed close to the axis.",
+   "definition": "An axis is the line that a thing spins round. Mass is the amount of matter in a thing. A thing with its mass far from the axis is harder to start spinning and harder to stop. A thing of equal mass packed close to the axis is easier.",
    "description": "Tape two coins near the middle of a ruler. Hold the ruler at its centre and twist it quickly back and forth. Now move the coins to the two ends and twist again. The ruler weighs the same, but it is far harder to twist. Mass that sits far from the axis must travel in a big circle, so it resists a change of spin much more. Double the distance, and the resistance becomes four times as great. This is useful. A heavy wheel with most of its mass at the rim is hard to stop once it is turning. Such a wheel is called a flywheel. It smooths out jerky pushes and keeps a machine running between them.",
    "examples": [
     "A potter's wheel in an Indian village is heavy at the rim. The potter whirls it up with a stick, and then it turns steadily for minutes while the pot is shaped.",
@@ -204,7 +206,7 @@
     "A Kathak dancer doing fast chakkars keeps the arms close to the body, and opens them to slow down and finish.",
     "A diver jumps in a stretched shape, tucks into a ball to somersault quickly, and opens out again to slow the turn before meeting the water.",
     "Sit on a chair that swivels, hold a full water bottle in each stretched hand, and ask someone to give you one gentle spin. Pull the bottles to your chest, and you speed up.",
-    "A cat dropped upside down lands on her feet. She twists the front and back halves of her body opposite ways, tucking the legs of one half and stretching the other, so her total spin stays zero."
+    "A cat dropped upside down lands on her feet. She twists the front and back halves of her body opposite ways. She tucks the legs of one half and stretches the other, so her total spin stays zero."
    ],
    "perspectives": [
     {
@@ -213,7 +215,8 @@
     }
    ],
    "art": "An ice skater drawn twice: with arms and one leg out and a slow curved arrow, and with arms crossed on her chest and a fast curved arrow.",
-   "context": "This card explains the skater's speed-up as the amount of spin staying fixed while her shape changes."
+   "context": "This card explains the skater's speed-up as the amount of spin staying fixed while her shape changes.",
+   "one_view": "That the amount of spin stays the same when no outside turning force acts is among the best tested laws in physics. No other account is held."
   },
   {
    "concept": "The skater's spin stays the same but her energy of motion goes up, and her muscles supply it",
@@ -227,11 +230,12 @@
    "perspectives": [
     {
      "who": "Physicists, on the word 'energy'",
-     "explanation": "Energy can be counted exactly, and the count always balances. But science has no final answer to what energy is. The physicist Richard Feynman wrote in his Lectures on Physics that we have no knowledge of what energy is, only rules for calculating a number that does not change."
+     "explanation": "Energy can be counted exactly, and the count always balances. But science has no final answer to what energy is. The physicist Richard Feynman wrote in his Lectures on Physics that we have no knowledge of what energy is. We have only rules for calculating a number that does not change."
     }
    ],
    "art": "A child on a swivel chair pulling two water bottles in towards the chest, with small arrows on the arms labelled 'muscles do work' and a faster curved arrow round the chair.",
-   "context": "This card answers where the skater's extra speed comes from, and separates two things that are counted: spin and energy."
+   "context": "This card answers where the skater's extra speed comes from, and separates two things that are counted: spin and energy.",
+   "one_view": "That pulling in raises the energy of motion, and the muscles supply it, is measured, and scientists agree on it. What energy is remains open."
   },
   {
    "concept": "A spinning thing's axis keeps pointing the same way",
@@ -241,7 +245,7 @@
    "examples": [
     "Roll a coin along the floor, and it stays upright while it spins. Stand the same coin still on its edge, and it falls.",
     "A satellite turns itself in space with spinning wheels inside it. When a motor speeds one wheel up one way, the satellite turns slowly the other way, so the total spin stays the same.",
-    "A phone knows when you tilt it because it carries a tiny vibrating sensor, smaller than a grain of rice, that does the job of a gyroscope.",
+    "A phone knows when you tilt it. It carries a tiny vibrating sensor, smaller than a grain of rice, that does the job of a gyroscope.",
     "A top that leans draws a slow circle with its upper end. The Earth's axis draws such a circle once in about 26,000 years."
    ],
    "perspectives": [],
@@ -283,16 +287,16 @@
    "examples": [
     "Venus takes 243 Earth days for one turn. The Sun rises there in the west.",
     "Uranus is tilted by about 98 degrees, so each pole has about 42 years of daylight followed by about 42 years of night.",
-    "The Sun turns about once in 25 days at its equator and more slowly near its poles, since it is a ball of gas and not a solid."
+    "The Sun turns about once in 25 days at its equator. It turns more slowly near its poles, since it is a ball of gas and not a solid."
    ],
    "perspectives": [
     {
      "who": "Planet scientists who favour giant collisions",
-     "explanation": "In the young solar system, bodies the size of planets sometimes crashed together. One such crash could have knocked Uranus onto its side. A crash between the young Earth and a body about the size of Mars is thought to have made the Moon and set the Earth's first fast spin."
+     "explanation": "In the young solar system, bodies the size of planets sometimes crashed together. One such crash could have knocked Uranus onto its side. A crash between the young Earth and a body about the size of Mars is thought to have made the Moon. It may also have set the Earth's first fast spin."
     },
     {
      "who": "Alexandre Correia and Jacques Laskar, in a study of 2001",
-     "explanation": "They calculated that Venus needs no collision. The Sun's pull on Venus's very thick air, added to the tides the Sun raises in the planet's body, could have slowed the spin and then reversed it. Which account is right for Venus is not settled."
+     "explanation": "They calculated that Venus needs no collision. The Sun's pull on Venus's very thick air could have slowed the spin and then reversed it. The tides the Sun raises in the planet's body would add to this. Which account is right for Venus is not settled."
     }
    ],
    "art": "The eight planets in a row, each with a curved arrow showing its spin, Venus with an arrow going the opposite way and Uranus lying on its side, with the length of each day written below.",
@@ -304,7 +308,7 @@
    "definition": "The Earth is not a perfect ball. Its radius, the distance from centre to surface, is about 6,378 kilometres at the Equator and about 6,357 kilometres at the poles.",
    "description": "Spin a ball of wet clay, and it spreads out round its middle. The lesson on going round explains that a thing moving in a circle needs an inward pull to hold it there. The Earth's spin carries the ground at the Equator round at about 1,670 kilometres per hour. Part of gravity's pull is used up in holding it on its circle. So the Earth has settled into a slightly flattened shape. The centre of the Earth is about 21 kilometres farther from the Equator than from the poles. That is small beside the Earth's size, and photographs from space show what looks like a perfect ball. But it can be measured. A person weighs about half a part in a hundred less at the Equator than at the poles.",
    "examples": [
-    "India's rockets are launched eastward from Sriharikota in Andhra Pradesh. The ground there is already moving east at about 1,600 kilometres per hour because of the Earth's spin, and the rocket starts with that speed for free.",
+    "India's rockets are launched eastward from Sriharikota in Andhra Pradesh. The ground there is already moving east at about 1,600 kilometres per hour because of the Earth's spin. The rocket starts with that speed for free.",
     "The mountain top farthest from the Earth's centre is Chimborazo in Ecuador, close to the Equator. Mount Everest is the highest above the sea.",
     "Jupiter spins so fast that its bulge is easy to see in a small telescope. It is clearly wider than it is tall."
    ],
@@ -315,7 +319,8 @@
     }
    ],
    "art": "The Earth drawn with its flattening greatly exaggerated, a dotted perfect circle over it, the equatorial and polar radii marked, and a small rocket leaving the east coast of India heading east.",
-   "context": "This card describes the Earth's bulge, the first of three effects of the Earth's spin, and how India's rockets use the spin."
+   "context": "This card describes the Earth's bulge, the first of three effects of the Earth's spin, and how India's rockets use the spin.",
+   "one_view": "That the Earth bulges at the Equator is measured by surveys and satellites, and the size is agreed. The old argument between Newton and Cassini was settled by the expeditions."
   },
   {
    "concept": "A long pendulum slowly changes the direction of its swing, and that shows the Earth turning under it",
@@ -348,7 +353,8 @@
     }
    ],
    "art": "A globe with two cyclones, one above the Equator spiralling anticlockwise near India's east coast and one below it spiralling clockwise, with curved wind arrows.",
-   "context": "This card explains the third effect of the Earth's spin: the curving of winds and the turning of cyclones."
+   "context": "This card explains the third effect of the Earth's spin: the curving of winds and the turning of cyclones.",
+   "one_view": "That the Coriolis effect curves winds and sets the turn of cyclones is shown in weather records, and meteorologists agree on it."
   },
   {
    "concept": "The Earth's spin is slowing, and the Moon is carrying that spin away",
@@ -390,7 +396,8 @@
     }
    ],
    "art": "A large dim star core beside a tiny bright ball, with a slow curved arrow round the first and a fast one round the second, and two beams sweeping out from the tiny ball past a small radio dish.",
-   "context": "This card takes the rule that shrinking things spin faster to a collapsing star, and credits the student who found the first pulsar."
+   "context": "This card takes the rule that shrinking things spin faster to a collapsing star, and credits the student who found the first pulsar.",
+   "one_view": "That a giant star's core collapses and keeps its spin, becoming a fast pulsar, is seen in thousands of pulsars, and astronomers agree on it. Who deserved the prize is a question of fairness, not of science."
   },
   {
    "concept": "Spinning compared with what? You can feel a spin from inside, and scientists still argue about why",
@@ -425,7 +432,7 @@
    "description": "Follow spin down to the smallest things. An electron is one of the tiny particles in every atom. Each electron carries a fixed amount of spin. It counts in the sums just as a skater's spin does, and it can be handed from one thing to another. But an electron is not a tiny ball turning round. If it were, its surface would have to move faster than light, and experiments find no size to it at all. The amount can never be made larger or smaller, and it can never be stopped. Physicists measure it, calculate with it and build machines that use it. They do not have a picture of what it is. Here the word 'spin' is a name borrowed from tops for something nobody yet understands.",
    "examples": [
     "The spin of electrons makes each electron a tiny magnet. In iron these line up, and that is where a fridge magnet's pull comes from.",
-    "An MRI scanner in a hospital makes pictures of the inside of the body by turning the spins of the centres of hydrogen atoms and listening to them turn back.",
+    "An MRI scanner in a hospital makes pictures of the inside of the body. It turns the spins of the centres of hydrogen atoms and listens to them turn back.",
     "When light that carries spin is absorbed by a very small hanging object, the object is given a tiny twist."
    ],
    "perspectives": [
@@ -453,11 +460,11 @@
   },
   {
    "text": "The molecule that makes the energy-carrying chemical in almost every living cell has a part that spins.",
-   "evidence": "Paul Boyer proposed in the 1970s that this enzyme works by rotating, and John Walker's team mapped its shape in 1994. In 1997 a team in Japan fixed a tiny glowing rod to the enzyme's central stalk and watched the stalk turn under a microscope, in steps of a third of a circle. Boyer and Walker shared a Nobel Prize in 1997."
+   "evidence": "Paul Boyer proposed in the 1970s that this enzyme works by rotating, and John Walker's team mapped its shape in 1994. In 1997 a team in Japan fixed a tiny glowing rod to the enzyme's central stalk. They watched the stalk turn under a microscope, in steps of a third of a circle. Boyer and Walker shared a Nobel Prize in 1997."
   },
   {
    "text": "When mass inside the Earth moves closer to the axis, the day gets shorter, as the skater's rule predicts.",
-   "evidence": "The great earthquake off Sumatra in December 2004 shifted a huge slab of rock slightly inward. Scientists at NASA calculated that it shortened the day by a few millionths of a second. Large dams that hold water far from the axis, and the melting of polar ice that lets water flow towards the Equator, lengthen the day by similar tiny amounts."
+   "evidence": "The great earthquake off Sumatra in December 2004 shifted a huge slab of rock slightly inward. Scientists at NASA calculated that it shortened the day by a few millionths of a second. Large dams that hold water far from the axis lengthen the day by tiny amounts. The melting of polar ice lets water flow towards the Equator, and that lengthens the day by similar tiny amounts."
   }
  ],
  "challenging": [
@@ -593,7 +600,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, scholars took the Earth to be a perfect ball. Its shadow on the Moon in an eclipse is round. In 1672 the French astronomer Jean Richer took a fine pendulum clock to Cayenne, near the Equator in South America. There it lost about two and a half minutes a day. In 1687 Isaac Newton explained why. A spinning Earth should bulge at the Equator, so Cayenne is farther from the Earth's centre and gravity there is a little weaker. But surveys in France by Jacques Cassini seemed to show an Earth stretched at the poles. The French Academy sent two expeditions to measure the length of one degree of latitude. One went to Lapland in 1736, led by Pierre Louis Maupertuis. The other worked near the Equator, in what is now Ecuador, from 1735 for about nine years. Its French leaders, Louis Godin, Pierre Bouguer and Charles Marie de La Condamine, worked with the Spanish officers Jorge Juan and Antonio de Ulloa, and with Pedro Vicente Maldonado, a scientist born in Ecuador, who mapped the country for them. A degree turned out longer in Lapland than at the Equator. The Earth is flattened at the poles, as Newton had said.",
+  "story": "For about two thousand years, scholars took the Earth to be a perfect ball, because its shadow on the Moon is round. In 1672 the French astronomer Jean Richer took a pendulum clock to Cayenne, near the Equator in South America. There it lost about two and a half minutes a day. In 1687 Isaac Newton explained why. A spinning Earth should bulge at the Equator, so Cayenne is farther from the Earth's centre and gravity there is a little weaker. But surveys in France by Jacques Cassini seemed to show an Earth stretched at the poles. The French Academy sent two expeditions to measure the length of one degree of latitude. One went to Lapland in 1736, led by Pierre Louis Maupertuis. The other worked near the Equator, in what is now Ecuador, from 1735 for about nine years. Its French leaders were Louis Godin, Pierre Bouguer and Charles Marie de La Condamine. Spanish officers Jorge Juan and Antonio de Ulloa joined them. So did Pedro Vicente Maldonado, a scientist born in Ecuador, who mapped the country. A degree turned out longer in Lapland than at the Equator. The Earth is flattened at the poles, as Newton had said.",
   "who": "Jean Richer, Isaac Newton, Jacques Cassini, Pierre Louis Maupertuis, Louis Godin, Pierre Bouguer, Charles Marie de La Condamine, Jorge Juan, Antonio de Ulloa, Pedro Vicente Maldonado",
   "when": "1672 to about 1744",
   "wrong_idea": "People believed the Earth was a perfect ball, and some careful surveyors then believed it was stretched at the poles. A perfect ball fitted the round shadow seen in eclipses. Measuring the ground itself in the far north and at the Equator showed the bulge that spin produces."
@@ -610,7 +617,7 @@
    "what_is_life": "Bacteria swim with spinning motors of protein, and a spinning enzyme makes the fuel for almost every living cell. Life did not wait for people to invent the wheel. Turning is built into living beings at their smallest scale.",
    "what_is_this_world": "Electrons, tops, planets, stars and galaxies all carry spin. Spin is never made from nothing and never lost. It is handed on, from a cloud to a star, from the Earth to the Moon, from a potter's wheel to the ground. The world keeps this account exactly."
   },
-  "thread": "This lesson had two halves, and they said one thing. On the hanger, the effect of a peg depended on where the peg sat among the others. In the spinning half, nothing could change its own amount of spin without handing some to something else: the skater to her arms, the Earth to the Moon. So neither a push nor a spin can be fully described by looking at one thing alone. The pivot and the partner always come into it. Consciousness is the ground from which the turning thing, its pivot and its partner all arise, and the exact keeping of spin is one sign of how closely they belong together. Many physicists would call this exact keeping a rule of bookkeeping and no more, and their view is given below.",
+  "thread": "This lesson had two halves, and they said one thing. On the hanger, the effect of a peg depended on where the peg sat among the others. In the spinning half, nothing could change its own amount of spin without handing some to something else. The skater hands some to her arms and the Earth hands some to the Moon. So neither a push nor a spin can be fully described by looking at one thing alone. The pivot and the partner always come into it. Consciousness is the ground from which the turning thing, its pivot and its partner all arise. The exact keeping of spin is one sign of how closely they belong together. Many physicists would call this exact keeping a rule of bookkeeping and no more, and their view is given below.",
   "teachings": [
    {
     "source": "Tao Te Ching, chapter 11, said to be by Laozi, China, about the 4th century BCE",
@@ -620,7 +627,7 @@
    {
     "source": "Shvetashvatara Upanishad, chapter 1, the verses on the wheel of Brahman",
     "teaching": "The sage pictures the whole world as one great wheel in which all beings live and move. A being wanders round in it for as long as they think of themselves as separate from the one who turns it.",
-    "link": "The Upanishad is speaking of the self and the ground of everything, not of mechanics. The lesson's small finding has the same shape: nothing turns as a separate thing, since every spin is one share of a total that is held in common."
+    "link": "The Upanishad is speaking of the self and the ground of everything, not of mechanics. The lesson's small finding has the same shape. Nothing turns as a separate thing, since every spin is one share of a total that is held in common."
    },
    {
     "source": "Archimedes, as reported by Pappus of Alexandria in his Collection, book 8, about 340 CE",
@@ -634,7 +641,7 @@
     "status": "settled"
    },
    {
-    "text": "Whether rotation is measured against space itself or against all the other matter in the universe has been argued since Newton and Mach, and is not resolved.",
+    "text": "Whether rotation is measured against space itself or against all the other matter in the universe has been argued since Newton and Mach. It is not resolved.",
     "status": "debated"
    }
   ],
@@ -646,7 +653,7 @@
    "title": "Finding the still line",
    "mins": 3,
    "say": "Stand in a clear space with your arms out wide. Turn slowly on the spot, twice round, with your eyes open and looking far ahead. Stop if you feel dizzy. Now stand still and close your eyes. Feel the line that runs from the top of your head down through your body to the floor between your feet. When you turned, everything went round that line, and the line itself went nowhere. Now think of the Earth turning under you, right now, round a line through its poles. Stay still for five breaths and notice that you are being carried round all the same.",
-   "kid": "Stand with your arms out and turn slowly twice, eyes open. Stop if you feel dizzy. Then stand still, close your eyes, and feel the line from your head down to the floor. Everything turned round that line. Now think of the Earth turning under you, and stay still for five breaths."
+   "kid": "Stand with your arms out and turn slowly twice, eyes open. Stop if you feel dizzy. Then stand still and close your eyes. Feel the line from your head down to the floor. Everything turned round that line. Now think of the Earth turning under you, and stay still for five breaths."
   },
   "ask": [
    "The same peg did more when it sat farther out. Where in your own day does where you are change what you can do?",
@@ -732,7 +739,2299 @@
    "The story's detail that a traditional stick-spun potter's wheel runs for nearly four minutes."
   ],
   "flashcard_words": [
-   "force", "pivot", "hinge", "spanner", "turning effect", "moment", "torque", "newton", "newton-metre", "balance", "clockwise", "anticlockwise", "lever", "work", "counterweight", "wheel and axle", "gear", "crank", "muscle", "joint", "centre of mass", "topple", "axis", "mass", "flywheel", "angular momentum", "energy", "energy of motion", "gyroscope", "self-stability", "rotation", "planet", "Equator", "radius", "bulge", "pendulum", "Foucault pendulum", "Coriolis effect", "cyclone", "tide", "tidal braking", "neutron star", "pulsar", "electron", "photon", "spin of a particle"
+   "force",
+   "pivot",
+   "hinge",
+   "spanner",
+   "turning effect",
+   "moment",
+   "torque",
+   "newton",
+   "newton-metre",
+   "balance",
+   "clockwise",
+   "anticlockwise",
+   "lever",
+   "work",
+   "counterweight",
+   "wheel and axle",
+   "gear",
+   "crank",
+   "muscle",
+   "joint",
+   "centre of mass",
+   "topple",
+   "axis",
+   "mass",
+   "flywheel",
+   "angular momentum",
+   "energy",
+   "energy of motion",
+   "gyroscope",
+   "self-stability",
+   "rotation",
+   "planet",
+   "Equator",
+   "radius",
+   "bulge",
+   "pendulum",
+   "Foucault pendulum",
+   "Coriolis effect",
+   "cyclone",
+   "tide",
+   "tidal braking",
+   "neutron star",
+   "pulsar",
+   "electron",
+   "photon",
+   "spin of a particle"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull.",
+   "example": "A hand pushing a door is a force.",
+   "art": "A hand pushing a door."
+  },
+  {
+   "term": "Pivot",
+   "meaning": "The point or line that a thing turns round.",
+   "example": "The hinges are the pivot of a door. The middle of a see-saw is its pivot.",
+   "art": "A door with a line along its hinges."
+  },
+  {
+   "term": "Hinge",
+   "meaning": "A joint that lets a door or a lid swing.",
+   "example": "A door turns on its hinges.",
+   "art": "A door hinge."
+  },
+  {
+   "term": "Spanner",
+   "meaning": "A tool with a long handle that grips a nut so that it can be turned.",
+   "example": "A mechanic uses a long spanner for a tight cycle nut.",
+   "art": "A long spanner on a nut."
+  },
+  {
+   "term": "Turning effect",
+   "meaning": "How strongly a force tries to turn something. It depends on the force and on the distance from the pivot.",
+   "example": "A push at a door handle has more turning effect than the same push near the hinges.",
+   "art": "Two arrows at a door, one long and one short."
+  },
+  {
+   "term": "Moment",
+   "meaning": "Another name for the turning effect of a force. It is the force times the distance from the pivot.",
+   "example": "A 2 newton push 0.5 metres from the pivot has a moment of 1 newton-metre.",
+   "art": "A spanner with a force arrow and a distance mark."
+  },
+  {
+   "term": "Torque",
+   "meaning": "The scientist's word for the turning effect of a force.",
+   "example": "A torque wrench tightens car wheel nuts to an exact torque.",
+   "art": "A torque wrench with a dial."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit of force. One newton is about the weight of a small lemon, or 100 grams.",
+   "example": "A 10 newton push is like lifting a 1 kilogram bag.",
+   "art": "A small lemon on a hand."
+  },
+  {
+   "term": "Newton-metre",
+   "meaning": "The unit of turning effect: one newton of force at one metre from the pivot.",
+   "example": "10 newtons at the end of a 0.3 metre spanner is 3 newton-metres.",
+   "art": "A spanner of length 0.3 m."
+  },
+  {
+   "term": "Balance",
+   "meaning": "The state in which a thing stays level because the turning effects on its two sides are equal.",
+   "example": "A see-saw balances when the heavier child sits nearer the middle.",
+   "art": "A level see-saw."
+  },
+  {
+   "term": "Clockwise",
+   "meaning": "In the direction that the hands of a clock turn.",
+   "example": "A tap is turned clockwise to close it.",
+   "art": "A clock with a curved arrow."
+  },
+  {
+   "term": "Anticlockwise",
+   "meaning": "In the direction opposite to the hands of a clock.",
+   "example": "Cyclones in the north turn anticlockwise.",
+   "art": "A clock with a reverse arrow."
+  },
+  {
+   "term": "Lever",
+   "meaning": "A stiff bar that turns on a pivot.",
+   "example": "A see-saw, a spanner and a crowbar are levers.",
+   "art": "A bar on a pivot lifting a stone."
+  },
+  {
+   "term": "Work",
+   "meaning": "Force multiplied by the distance moved along the force.",
+   "example": "Lifting a 50 newton bag 0.02 metres is 1 newton-metre of work.",
+   "art": "A hand lifting a bag."
+  },
+  {
+   "term": "Counterweight",
+   "meaning": "A weight placed on one side to balance a load on the other.",
+   "example": "A farmer's well pole has a stone at one end as a counterweight.",
+   "art": "A pole with a bucket and a stone."
+  },
+  {
+   "term": "Wheel and axle",
+   "meaning": "A large wheel or handle fixed to a thin rod, so that they turn together.",
+   "example": "A tap handle and a steering wheel are wheels with axles.",
+   "art": "A wide wheel on a thin rod."
+  },
+  {
+   "term": "Gear",
+   "meaning": "A wheel with teeth that passes turning on to another toothed wheel or a chain.",
+   "example": "A cycle has gears between the pedals and the back wheel.",
+   "art": "Two toothed wheels meeting."
+  },
+  {
+   "term": "Crank",
+   "meaning": "A bent arm fixed to a rod, such as a cycle pedal arm, that turns the rod when pushed.",
+   "example": "A cycle's pedal crank is about 17 centimetres long.",
+   "art": "A pedal arm on a cycle."
+  },
+  {
+   "term": "Muscle",
+   "meaning": "A part of the body that pulls by getting shorter.",
+   "example": "The muscle at the front of your arm bends your elbow.",
+   "art": "An arm with a muscle."
+  },
+  {
+   "term": "Joint",
+   "meaning": "The place where two bones meet and turn.",
+   "example": "The elbow is a joint that acts as the pivot of the forearm.",
+   "art": "An elbow bending."
+  },
+  {
+   "term": "Centre of mass",
+   "meaning": "The single point where all of a thing's weight can be treated as acting.",
+   "example": "A tall box topples when its centre of mass moves past the edge of its base.",
+   "art": "A box with a dot in the middle."
+  },
+  {
+   "term": "Topple",
+   "meaning": "To fall over because the centre of mass has moved past the edge of the base.",
+   "example": "A tall pile of books topples more easily than a flat one.",
+   "art": "A leaning tower of books."
+  },
+  {
+   "term": "Axis",
+   "meaning": "The line that a thing spins round.",
+   "example": "The Earth spins on an axis through the North and South Poles.",
+   "art": "A tilted line through a globe."
+  },
+  {
+   "term": "Mass",
+   "meaning": "The amount of matter in a thing.",
+   "example": "A full bucket has more mass than an empty one.",
+   "art": "A heavy bag and a light one."
+  },
+  {
+   "term": "Flywheel",
+   "meaning": "A heavy wheel with most of its mass at the rim. It keeps turning smoothly.",
+   "example": "A potter's wheel is a flywheel.",
+   "art": "A potter's wheel with a heavy rim."
+  },
+  {
+   "term": "Angular momentum",
+   "meaning": "The amount of spin a thing has. It stays the same unless a turning force acts from outside.",
+   "example": "A skater's angular momentum stays the same when she pulls her arms in.",
+   "art": "A skater with arms out and in."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that scientists count to follow how things move and heat. Science has no final answer to what energy is.",
+   "example": "Pulling a skater's arms in uses energy from her muscles.",
+   "art": "A sun and an arrow."
+  },
+  {
+   "term": "Energy of motion",
+   "meaning": "The energy a thing has because it is moving. It is also called kinetic energy.",
+   "example": "A spinning top has energy of motion.",
+   "art": "A top with motion lines."
+  },
+  {
+   "term": "Gyroscope",
+   "meaning": "A wheel that spins fast in a frame so that its axis keeps pointing the same way.",
+   "example": "A phone uses a tiny gyroscope to know when you tilt it.",
+   "art": "A spinning wheel in a frame."
+  },
+  {
+   "term": "Self-stability",
+   "meaning": "The way a moving bicycle with no rider can stay upright by itself.",
+   "example": "A riderless bicycle that rolls freely stays up for many metres.",
+   "art": "A bicycle rolling alone."
+  },
+  {
+   "term": "Rotation",
+   "meaning": "The spin of a thing about its own axis.",
+   "example": "The Earth's rotation gives day and night.",
+   "art": "A globe with a curved arrow."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A large world that goes round a star.",
+   "example": "Earth, Mars and Jupiter are planets.",
+   "art": "Planets round the Sun."
+  },
+  {
+   "term": "Equator",
+   "meaning": "The imaginary line round the middle of the Earth, halfway between the poles.",
+   "example": "Kanyakumari is much closer to the Equator than Delhi is.",
+   "art": "A globe with a line round the middle."
+  },
+  {
+   "term": "Radius",
+   "meaning": "The distance from the centre of a circle or ball to its edge.",
+   "example": "The Earth's radius at the Equator is about 6,378 kilometres.",
+   "art": "A circle with a radius line."
+  },
+  {
+   "term": "Bulge",
+   "meaning": "A part that sticks out more than the rest.",
+   "example": "The Earth bulges at the Equator by about 21 kilometres.",
+   "art": "A slightly flattened ball."
+  },
+  {
+   "term": "Pendulum",
+   "meaning": "A weight hanging from a string or wire that swings back and forth.",
+   "example": "A swing in a playground is a pendulum.",
+   "art": "A weight on a string."
+  },
+  {
+   "term": "Foucault pendulum",
+   "meaning": "A heavy ball on a very long wire whose line of swing slowly turns as the Earth turns beneath it.",
+   "example": "One hangs in India's new Parliament building in Delhi.",
+   "art": "A heavy pendulum above a floor with pins."
+  },
+  {
+   "term": "Coriolis effect",
+   "meaning": "The sideways curving of anything that moves a long way over the spinning Earth.",
+   "example": "It makes cyclones in the north turn anticlockwise.",
+   "art": "A curved arrow over a map."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge spinning storm with strong winds, low pressure at the middle, over a warm sea.",
+   "example": "Cyclones form over the Bay of Bengal and the Arabian Sea.",
+   "art": "A spiral of cloud over a sea."
+  },
+  {
+   "term": "Tide",
+   "meaning": "The slow rise and fall of the sea, about twice a day.",
+   "example": "The Moon's pull raises tides in the sea.",
+   "art": "A shore with two water levels."
+  },
+  {
+   "term": "Tidal braking",
+   "meaning": "The slowing of the Earth's spin by the Moon's pull on the Earth's tides.",
+   "example": "It makes each day very slightly longer.",
+   "art": "The Earth, the Moon and a bulge of water."
+  },
+  {
+   "term": "Neutron star",
+   "meaning": "The collapsed core of a giant star, with more mass than the Sun in a ball about 20 kilometres across.",
+   "example": "A neutron star can spin many times each second.",
+   "art": "A tiny ball beside a city."
+  },
+  {
+   "term": "Pulsar",
+   "meaning": "A neutron star whose beam of radio waves sweeps past the Earth once in each turn.",
+   "example": "The first was found in 1967 by Jocelyn Bell.",
+   "art": "A lighthouse beam in space."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle in every atom, much lighter than the atom's centre.",
+   "example": "Electrons carry the current in a wire.",
+   "art": "A small dot circling an atom."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A tiny packet of light.",
+   "example": "Light from a torch is a stream of photons.",
+   "art": "A small wave packet."
+  },
+  {
+   "term": "Spin of a particle",
+   "meaning": "A fixed amount of angular momentum that a particle always has, though it is not known to be turning.",
+   "example": "An electron's spin makes it a tiny magnet.",
+   "art": "A particle with a question mark."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that things with mass have on each other. Science has no final answer to why.",
+   "example": "Gravity pulls a dropped ruler to the floor.",
+   "art": "A ball falling."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building piece of matter. Everything is made of atoms.",
+   "example": "A hydrogen atom has one electron.",
+   "art": "A small ball with a dot circling it."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing force between two things that touch. It slows sliding and turning.",
+   "example": "A top on a rough floor stops sooner, because of friction.",
+   "art": "A top on a rough floor and a smooth plate."
+  },
+  {
+   "term": "Inertia",
+   "meaning": "The way a thing keeps doing what it is doing, moving or staying still, unless a force acts on it.",
+   "example": "A spinning ceiling fan keeps turning for a while after it is switched off.",
+   "art": "A fan still turning."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being from long ago, kept in rock.",
+   "example": "Fossil corals show how many days there were in a year long ago.",
+   "art": "A coral pressed in rock."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+   "art": "A bent three-ball molecule."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The physics of the very small, of atoms, light and electrons, where things behave in ways that are hard to picture.",
+   "example": "Spin as a fixed amount, which cannot be pictured as a turning ball, comes out of quantum physics.",
+   "art": "An atom with a question mark."
+  },
+  {
+   "term": "Space",
+   "meaning": "The room in which things sit and move. Science has no final definition of space, and physicists still argue whether it is a thing or only a way of saying where things are.",
+   "example": "Newton thought space was a fixed stage, and Mach thought it was only the pattern of the other matter.",
+   "art": "A stage with a planet on it."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The time when the Moon hides the Sun, or the Earth's shadow falls on the Moon.",
+   "example": "Old records of eclipses help astronomers work out how the Earth's spin has slowed.",
+   "art": "The Moon passing in front of the Sun."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Moment Match: a card game about balancing turning effects",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough. Alone, try to score at least 6 of 8.",
+   "context": "In this card game, each load card shows a turning effect on one side of a bar. You play a card from your hand that makes the same turning effect on the other side, so the bar balances. It practises the rule that pegs times distance is equal when a bar is level.",
+   "setup": [
+    {
+     "art": "A table with eight load cards face down, and four players each holding six peg cards.",
+     "caption": "1. Cut out the cards. Shuffle the 8 load cards. Shuffle the 24 peg cards and deal 6 to each player."
+    },
+    {
+     "art": "A load card turned face up, with players choosing a peg card from their hands to balance it.",
+     "caption": "2. Turn up a load card. Choose a card from your hand that you think balances it."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 peg cards (front: pegs and distance, back: the turning effect)",
+     "items": [
+      {
+       "f": "1 peg at 8 centimetres",
+       "b": "Turning effect: 1 × 8 = 8"
+      },
+      {
+       "f": "2 pegs at 4 centimetres",
+       "b": "Turning effect: 2 × 4 = 8"
+      },
+      {
+       "f": "4 pegs at 2 centimetres",
+       "b": "Turning effect: 4 × 2 = 8"
+      },
+      {
+       "f": "1 peg at 12 centimetres",
+       "b": "Turning effect: 1 × 12 = 12"
+      },
+      {
+       "f": "2 pegs at 6 centimetres",
+       "b": "Turning effect: 2 × 6 = 12"
+      },
+      {
+       "f": "3 pegs at 4 centimetres",
+       "b": "Turning effect: 3 × 4 = 12"
+      },
+      {
+       "f": "1 peg at 16 centimetres",
+       "b": "Turning effect: 1 × 16 = 16"
+      },
+      {
+       "f": "2 pegs at 8 centimetres",
+       "b": "Turning effect: 2 × 8 = 16"
+      },
+      {
+       "f": "4 pegs at 4 centimetres",
+       "b": "Turning effect: 4 × 4 = 16"
+      },
+      {
+       "f": "1 peg at 18 centimetres",
+       "b": "Turning effect: 1 × 18 = 18"
+      },
+      {
+       "f": "2 pegs at 9 centimetres",
+       "b": "Turning effect: 2 × 9 = 18"
+      },
+      {
+       "f": "3 pegs at 6 centimetres",
+       "b": "Turning effect: 3 × 6 = 18"
+      },
+      {
+       "f": "2 pegs at 10 centimetres",
+       "b": "Turning effect: 2 × 10 = 20"
+      },
+      {
+       "f": "4 pegs at 5 centimetres",
+       "b": "Turning effect: 4 × 5 = 20"
+      },
+      {
+       "f": "5 pegs at 4 centimetres",
+       "b": "Turning effect: 5 × 4 = 20"
+      },
+      {
+       "f": "2 pegs at 12 centimetres",
+       "b": "Turning effect: 2 × 12 = 24"
+      },
+      {
+       "f": "3 pegs at 8 centimetres",
+       "b": "Turning effect: 3 × 8 = 24"
+      },
+      {
+       "f": "4 pegs at 6 centimetres",
+       "b": "Turning effect: 4 × 6 = 24"
+      },
+      {
+       "f": "3 pegs at 10 centimetres",
+       "b": "Turning effect: 3 × 10 = 30"
+      },
+      {
+       "f": "5 pegs at 6 centimetres",
+       "b": "Turning effect: 5 × 6 = 30"
+      },
+      {
+       "f": "6 pegs at 5 centimetres",
+       "b": "Turning effect: 6 × 5 = 30"
+      },
+      {
+       "f": "3 pegs at 12 centimetres",
+       "b": "Turning effect: 3 × 12 = 36"
+      },
+      {
+       "f": "4 pegs at 9 centimetres",
+       "b": "Turning effect: 4 × 9 = 36"
+      },
+      {
+       "f": "6 pegs at 6 centimetres",
+       "b": "Turning effect: 6 × 6 = 36"
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 load cards (front: the load, back: its turning effect)",
+     "items": [
+      {
+       "f": "Load: 8 pegs at 1 centimetre",
+       "b": "Turning effect: 8 × 1 = 8"
+      },
+      {
+       "f": "Load: 6 pegs at 2 centimetres",
+       "b": "Turning effect: 6 × 2 = 12"
+      },
+      {
+       "f": "Load: 8 pegs at 2 centimetres",
+       "b": "Turning effect: 8 × 2 = 16"
+      },
+      {
+       "f": "Load: 6 pegs at 3 centimetres",
+       "b": "Turning effect: 6 × 3 = 18"
+      },
+      {
+       "f": "Load: 10 pegs at 2 centimetres",
+       "b": "Turning effect: 10 × 2 = 20"
+      },
+      {
+       "f": "Load: 8 pegs at 3 centimetres",
+       "b": "Turning effect: 8 × 3 = 24"
+      },
+      {
+       "f": "Load: 10 pegs at 3 centimetres",
+       "b": "Turning effect: 10 × 3 = 30"
+      },
+      {
+       "f": "Load: 9 pegs at 4 centimetres",
+       "b": "Turning effect: 9 × 4 = 36"
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 8 load cards and put them face down in a pile. Shuffle the 24 peg cards. Deal 6 to each player. Put the rest in a face-down pile.",
+    "Turn up the top load card, front side only. Everyone works out its turning effect by multiplying pegs by distance.",
+    "In turn, each player may play one peg card from their hand that they think has the same turning effect. Put it face up.",
+    "When everyone has played, turn the load card and the played cards over. A card whose back shows the same turning effect as the load balances it, and scores 1 point.",
+    "A card that does not match goes to the 'tricky pile' beside the table and scores nothing. Read it aloud, with its turning effect, and say what went wrong.",
+    "A player who has no card they think fits can draw one from the pile, if there are cards left, and pass.",
+    "After each round, a player who played a card draws one card, if the pile has cards left.",
+    "Play 8 rounds, one for each load card. The player with the most points wins. If points are equal, they win together.",
+    "Alone: deal yourself 6 cards and play 8 rounds, drawing one card after each play. Try to score at least 6 points.",
+    "With 4 players, all 24 peg cards are dealt and the pile is empty, so hands shrink as cards are played."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the cards. Shuffle the load cards and the peg cards in two piles. Deal six peg cards to each player. Read the rules together.",
+     "say": "A load card shows pegs at a distance. Your job is to find a card in your hand that has the same pegs times distance. Why does that balance the bar?",
+     "kid": "Cut out the cards. Deal six each. Look at the front only.",
+     "adult": false,
+     "parent": "Cutting is for a grown-up if the child is under 8. The backs of the cards show the answers and must stay hidden until the round ends."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the eight rounds. Turn up a load card. Each player does the sum and chooses one card. Turn the cards over and score. Talk about each card, right or wrong.",
+     "say": "The load is 6 pegs at 2 centimetres. What is 6 times 2? Which card in your hand makes the same?",
+     "kid": "Turn up a load. Do the sum. Play a card with the same turning effect.",
+     "adult": false,
+     "parent": "Let the child say the product aloud before turning the cards. Many cards look alike, such as 3 pegs at 8 and 4 pegs at 6. Both give 24.",
+     "ask": [
+      {
+       "q": "Which cards in the game have the same turning effect but different pegs and distances?",
+       "good": [
+        "For example, 1 peg at 16, 2 pegs at 8 and 4 pegs at 4. A good answer names a set and the product."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Read the tricky pile aloud. Ask which kind of card was hardest to match, and why.",
+     "say": "Why can one peg far out balance many pegs close in? How would you fix a card that did not match?",
+     "kid": "Count the points. Say which card was hardest to match.",
+     "adult": false,
+     "parent": "Every product in the game has three cards that give it. A good player holds one for every load.",
+     "think": "What new card could you add to the game that balances a load of 40?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Hanger and Pegs Balance: what makes a bar level?",
+   "mins": 50,
+   "days": 1,
+   "question": "Where must pegs hang on one side of a bar to balance one peg on the other side? Is there a rule that joins the number of pegs and their distance from the middle?",
+   "predict": "One peg hangs at 16 centimetres on the left. Guess where two pegs clipped together must go on the right to make the bar level. Say why you think so.",
+   "fair_test": "All the pegs are the same kind. The hanger is the same, and it is hung from the same hook for every try. The bar is level with no pegs on it before you start. The only things that change are the number of pegs and where they are clipped. Each case is tried three times, because one try can be a fluke. The pegs are slid until the bar sits level against a line on the wall.",
+   "results_table": [
+    "Left: pegs",
+    "Left: distance (centimetres)",
+    "Left: pegs × distance",
+    "Right: pegs",
+    "Right: distance (centimetres)",
+    "Right: pegs × distance",
+    "Level?"
+   ],
+   "materials": [
+    {
+     "item": "a plastic clothes hanger with a straight bottom bar",
+     "qty": 1,
+     "buy": "b-hanger"
+    },
+    {
+     "item": "clothes pegs, all the same kind",
+     "qty": 12,
+     "buy": "b-pegs"
+    },
+    {
+     "item": "a hook, a door handle or a rod to hang the hanger from",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a marker pen or masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a strip of masking tape for a level line on the wall",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for every case. Write the product, pegs times distance, for each side. Then write the rule in your own words, and say what you think, what you saw and why.",
+   "context": "In this experiment you find the exact rule that joins a force to the place where it acts, using pegs on a hanger. You find that one peg far from the middle balances more pegs close to it.",
+   "setup": [
+    {
+     "art": "A plastic hanger hanging from a door handle, with marks every 2 centimetres from the middle out to 16 centimetres on each side.",
+     "caption": "1. Hang the hanger. Mark the middle of the bar. Then mark every 2 centimetres out to 16 on each side."
+    },
+    {
+     "art": "A strip of tape on the wall behind the hanger at the height of its bar, with the bar level against it.",
+     "caption": "2. Stick a strip of tape on the wall at the height of the empty bar. This is the level line."
+    },
+    {
+     "art": "One peg at 16 centimetres on the left and two pegs clipped together at 8 centimetres on the right, with the bar level.",
+     "caption": "3. Clip one peg at 16 on the left. Slide two pegs on the right until the bar is level."
+    },
+    {
+     "art": "A table with columns for pegs, distance and the product on each side.",
+     "caption": "4. Fill in the table for each try."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Hang the hanger from a door handle or a rod so that it swings freely. Mark the middle of the bar with a pen or tape. Then mark every 2 centimetres out to 16 centimetres on each side. Stick a strip of tape on the wall at the height of the empty bar.",
+     "say": "We will make a bar with a ruler's marks on it. Why do we need to know exactly how far each peg is from the middle?",
+     "kid": "Hang the hanger. Mark the middle. Mark every 2 centimetres out to 16 on each side.",
+     "adult": false,
+     "parent": "If the empty bar does not hang level, tape a small coin to the high side until it does. Check that the bar swings freely and does not touch the wall. If the hook sticks, use the backup at the end of this experiment."
+    },
+    {
+     "id": "e1s2",
+     "mins": 4,
+     "do": "Clip one peg at 16 centimetres on the left. Ask your child to guess where two pegs clipped together must go on the right to make the bar level, and why. Write the guess down.",
+     "say": "One peg far out on the left. Where would you put two pegs on the right to balance it? Why do you think so?",
+     "kid": "Guess where two pegs go to balance one peg at 16. Say why.",
+     "adult": false,
+     "parent": "Do not correct the guess. A guess that the two pegs go at 16 or at 4 is as welcome as a guess of 8.",
+     "ask": [
+      {
+       "q": "Where will two pegs balance one peg, and why do you think so?",
+       "good": [
+        "Any place with a reason. Many children say 8, because two is double and so half the distance."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s3",
+     "mins": 8,
+     "do": "Clip two pegs together on the right at 8 centimetres. Check the bar against the wall line. If it is not level, slide them in or out a little until it is. Write down the distances for three tries. Two pegs should balance one at 16 when they are at about 8.",
+     "say": "Is the bar level? How far from the middle are the two pegs? Is it what you guessed?",
+     "kid": "Clip two pegs on the right. Slide them until the bar is level. Write the distance.",
+     "adult": false,
+     "parent": "Clipped together, the two pegs sit about 8 centimetres from the middle, and their centre is a little wider apart than one peg. A little sliding to get the bar level is normal."
+    },
+    {
+     "id": "e1s4",
+     "mins": 6,
+     "do": "Take the two pegs off. Clip four pegs together on the right and find where they balance one peg at 16 on the left. Do this three times. Four pegs should balance at about 4 centimetres.",
+     "say": "Four pegs are twice as many as two. Where will they balance? Is it half as far as before?",
+     "kid": "Try four pegs on the right. Slide them until the bar is level. Write the distance.",
+     "adult": false
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "Now choose your own cases. Pick a number of pegs and a distance on the left, such as one peg at 12 or three pegs at 4. Find where a different number of pegs on the right balances it. Try at least three cases, three times each. Write each one in the table.",
+     "say": "Pick any pegs and any distance. Find what balances them. Do the numbers show a pattern?",
+     "kid": "Pick three cases of your own. Find what balances each. Write the distances.",
+     "adult": false,
+     "parent": "Good pairs are one peg at 12 against two at 6, or three at 4. The pegs must be the same kind. Do not use more than 6 pegs on one side."
+    },
+    {
+     "id": "e1s6",
+     "mins": 6,
+     "do": "Multiply, for each side of every case, the number of pegs by the distance. Look at the two products. They should match each time: one peg at 16 balanced two at 8 and four at 4, and each product was 16. Ask your child to write the rule in a sentence.",
+     "say": "Multiply pegs by distance on each side. What do you notice about the two answers?",
+     "kid": "Multiply pegs by distance for each side. What do you notice?",
+     "adult": false,
+     "parent": "The rule is that a bar is level when pegs times distance on the left equals pegs times distance on the right. Scientists call this product the moment, or turning effect.",
+     "ask": [
+      {
+       "q": "What does the product tell us about a peg's turning effect?",
+       "good": [
+        "That the effect depends on both the number of pegs and the distance, not on the number alone."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s7",
+     "mins": 5,
+     "do": "Use the rule to predict a new case before you test it. Example: three pegs at 4 centimetres on the left. Where should one peg go on the right? Test your prediction.",
+     "say": "Three pegs at 4. What is 3 times 4? Where must one peg go to match? Try it.",
+     "kid": "Predict a new case with the rule. Then test it.",
+     "adult": false,
+     "parent": "Three pegs at 4 is 12, so one peg at 12 balances it. If your prediction is a little out, try again. The rule is not at fault, because pegs are not perfectly the same."
+    },
+    {
+     "id": "e1s8",
+     "mins": 5,
+     "do": "Say what the test cannot show. It finds the rule for balance. It does not say how fast an unbalanced bar will turn. Backup: if the hanger's hook sticks or the bar is not straight, use a ruler. Hang a 30 centimetre ruler from a thread tied at its middle, and tape coins to it. Use marks every 2 centimetres out to 14 centimetres. One coin at 12 balances two at 6 and three at 4.",
+     "say": "The rule tells us when the bar is level. What would you need to find out how fast it turns when it is not level?",
+     "kid": "Say what the test cannot show. Try the ruler backup if you wish.",
+     "adult": false,
+     "parent": "Write one sentence on what you think, what you saw and why.",
+     "think": "Why do doors, spanners and see-saws all follow the same rule?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The twisting ruler: coins in the middle and coins at the ends",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you twist a ruler with coins in two places. You feel that mass far from the axis is harder to start and stop turning, as the rim of a potter's wheel is.",
+   "materials": [
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "4 coins of the same kind",
+     "qty": 4
+    },
+    {
+     "item": "tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a clock with seconds, or a phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Twist the ruler with coins near the middle, then with coins at the ends, and compare."
+    }
+   ],
+   "record": "A small table with two rows: coins in the middle and coins at the ends. Write how many back-and-forth twists you can do in 10 seconds and how hard each felt.",
+   "setup": [
+    {
+     "art": "A ruler with two coins taped close to the middle, held at its centre between finger and thumb.",
+     "caption": "1. Tape two coins close to the middle of the ruler."
+    },
+    {
+     "art": "The same ruler with the two coins taped at its ends.",
+     "caption": "2. Move the coins to the two ends."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Tape two coins on the ruler close to the middle, one on each side. Hold the ruler at its centre between a finger and thumb. Twist it quickly back and forth. Count the twists in 10 seconds. Ask your child to guess what will happen when the coins go to the ends.",
+     "say": "The ruler weighs the same. What do you think will change if the coins are at the ends?",
+     "kid": "Tape two coins near the middle. Twist the ruler for 10 seconds. Count the twists.",
+     "adult": false
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Move the coins to the two ends of the ruler. Twist again for 10 seconds and count. Do each three times. The ruler should feel clearly harder to twist, and you should manage fewer twists.",
+     "say": "Does the ruler feel the same? Which was easier to stop and start?",
+     "kid": "Move the coins to the ends. Twist for 10 seconds. Count the twists.",
+     "adult": false,
+     "parent": "The total mass is the same both times. Mass far from the axis is harder to start and stop turning. This is why a flywheel has its mass at the rim."
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Talk about where else mass sits far from the axis: a potter's wheel, a tightrope walker's long pole, a flywheel in an engine. Ask your child what these things gain from it.",
+     "say": "A tightrope walker carries a long pole. Why might it help to put the weight far out?",
+     "kid": "Say why a potter's wheel is heavy at the rim.",
+     "adult": false,
+     "parent": "A heavy rim keeps the wheel turning smoothly between pushes. A long pole turns slowly, and so gives the walker time to correct a tilt.",
+     "think": "Where would you put coins on a ruler to make it as easy as possible to twist?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The swivel-chair spin: pull your arms in and speed up",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you sit on a swivel chair holding two bottles of water, and pull them in while turning. You feel the speed-up that a skater feels.",
+   "materials": [
+    {
+     "item": "a swivel chair or a rotating stool",
+     "qty": 1
+    },
+    {
+     "item": "2 plastic bottles of water, each about 500 millilitres",
+     "qty": 2
+    },
+    {
+     "item": "a helper to give a gentle start and to count",
+     "qty": 1
+    },
+    {
+     "item": "a clear floor with no furniture near",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Spin once with the bottles out and once with the bottles pulled in, with a helper counting."
+    }
+   ],
+   "record": "Write how many seconds one turn took with the bottles out, and with them pulled in.",
+   "setup": [
+    {
+     "art": "A child on a swivel chair holding a bottle in each outstretched hand, with a helper beside the chair.",
+     "caption": "1. Sit on the chair. Hold a bottle in each hand with your arms stretched out wide."
+    },
+    {
+     "art": "The same child with the bottles pulled in to the chest and the chair turning faster.",
+     "caption": "2. While turning, pull the bottles in to your chest."
+    }
+   ],
+   "safety": "Stop at once if anyone feels dizzy. Do only one gentle spin at a time and rest for two minutes between spins. Keep the floor clear, and do not stand on the chair.",
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Clear the floor round the chair. Sit on the chair with both feet off the floor. Hold a full bottle in each hand with the arms stretched out wide. Ask a helper to give you one gentle push so that you turn slowly. Ask the helper to count the seconds for one turn.",
+     "say": "You will turn slowly with your arms out. What do you think will happen when you pull the bottles in?",
+     "kid": "Sit with your arms out and a bottle in each hand. Ask for one gentle spin. Count the seconds for one turn.",
+     "adult": true,
+     "parent": "Stay close. Do not let a child under 6 try this. One gentle push is enough. If the chair wobbles or the child feels dizzy, stop at once."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Rest for two minutes. Then repeat the gentle spin. When the chair is turning steadily, pull both bottles in to your chest. The helper counts the seconds for one turn again. You should turn faster with the bottles pulled in.",
+     "say": "Did you speed up? Did anyone push you when you pulled the bottles in?",
+     "kid": "Spin gently. Pull the bottles to your chest. Count the seconds for one turn.",
+     "adult": true,
+     "parent": "Nobody pushes the child when the bottles are pulled in. The chair's spin is the same amount, but it is spread nearer the axis, so the turning rate rises. The child's arms do real work pulling the bottles in."
+    },
+    {
+     "id": "a2s3",
+     "mins": 10,
+     "do": "Talk about it. Ask what you felt in your arms as you pulled the bottles in. Ask where else this happens, such as a skater, a dancer or a diver. Then rest.",
+     "say": "The bottles seemed to pull outwards. What was the pull that your arms worked against?",
+     "kid": "Say what you felt when you pulled the bottles in. Name a skater, a dancer or a diver.",
+     "adult": false,
+     "parent": "Pulling inward against the bottles' outward pull is hard work. That work becomes extra energy of motion in the spin.",
+     "think": "What would the spin look like if you did it with two empty bottles?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The whirled sock-ball: a shorter string spins faster",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you whirl a soft ball on a string, then pull the string shorter through a tube while it turns. You find that the ball speeds up as the circle shrinks.",
+   "materials": [
+    {
+     "item": "a sock rolled into a soft ball and tied",
+     "qty": 1
+    },
+    {
+     "item": "a string about 1.2 metres long",
+     "qty": 1
+    },
+    {
+     "item": "a clean pen barrel or a short plastic tube",
+     "qty": 1
+    },
+    {
+     "item": "a large open space, such as a terrace or a courtyard",
+     "qty": 1
+    },
+    {
+     "item": "a helper to count turns",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Whirl the ball with a long string, then with a short string, then shorten the string while it turns. Count the turns in 10 seconds each time."
+    }
+   ],
+   "record": "Write the number of turns in 10 seconds for the long string and the short string.",
+   "setup": [
+    {
+     "art": "A child whirling a soft sock-ball on a long string in an open yard with others standing well back.",
+     "caption": "1. Whirl a soft ball on a long string in an open space. Everyone stands well back."
+    },
+    {
+     "art": "The same child with a pen tube on the string and the hand pulling the string down so the circle shrinks.",
+     "caption": "2. Pull the string down through the tube so the circle gets smaller."
+    }
+   ],
+   "safety": "Use only a soft sock-ball. Whirl it in a large open space with everyone at least 3 metres away and no windows or breakable things nearby. Never whirl a hard object. Stop if the ball escapes.",
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Go to a large open space. Tie the soft sock-ball to the end of a 1.2 metre string. Hold the other end and whirl the ball slowly round in a flat circle at waist height, away from other people. Count the turns of the ball in 10 seconds. Ask the child to guess what a shorter string will do.",
+     "say": "A long string makes a big circle. What will a short string do to how fast the ball goes round?",
+     "kid": "Whirl the ball slowly. Count the turns in 10 seconds.",
+     "adult": true,
+     "parent": "An adult whirls while the child counts. Only the soft sock-ball is used. If the ball is released, it should land harmlessly. Clear the area first. Stop if there is any risk."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Hold the string shorter, about 40 centimetres, and whirl again with the same effort. Count the turns in 10 seconds. The ball should go round more times with the shorter string.",
+     "say": "Is the ball going round more times or fewer? How many turns now?",
+     "kid": "Whirl with a short string. Count the turns in 10 seconds.",
+     "adult": true
+    },
+    {
+     "id": "a3s3",
+     "mins": 9,
+     "do": "Pass the string through the pen tube and hold the tube. Whirl the ball with a long string below. Slowly pull the string down through the tube while the ball is turning. The ball should speed up as its circle shrinks. Talk about the skater who pulls her arms in.",
+     "say": "The circle gets smaller. What happens to the ball? What does this remind you of?",
+     "kid": "Whirl the ball. Pull the string down through the tube. What happens?",
+     "adult": true,
+     "parent": "Keep the pulling slow and steady. Stop at once if the ball swings wildly. The speed-up is the same effect as the skater's. Do not try it with a hard object.",
+     "think": "Why does the circle's size change the speed, when nobody pushes the ball?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Five days of levers: find the pivot in things you use",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you look for a lever or a wheel in the things you use each day for five days. You find the pivot, measure where your hand goes and say if it is a spanner-like or a body-like lever.",
+   "materials": [
+    {
+     "item": "a notebook",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler or a tape",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose three things at home with a handle or an arm, such as a tap, a door, a ladle. For each, find the pivot, measure where the hand goes and write one sentence."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Choose three more things, such as a bottle opener, a nail clipper, tongs."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Choose three more, including one on a cycle or a vehicle, such as the pedal, the brake lever or the door."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Choose three things in your body or in an animal, such as the elbow, the jaw or a crab's claw."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Sort the fifteen things and pick the best and worst designed. Draw one of them."
+    }
+   ],
+   "record": "A table with four columns. The columns are the thing, the pivot and the distance from the pivot to your hand. The last says whether the force gets smaller or the movement bigger.",
+   "setup": [
+    {
+     "art": "A notebook page with columns for the thing, the pivot, the distance and the kind of lever.",
+     "caption": "1. Rule a page with four columns."
+    },
+    {
+     "art": "A child holding a pair of scissors and measuring from the pivot to the handle with a ruler.",
+     "caption": "2. Measure from the pivot to where your hand pushes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose three things at home with a handle or an arm, such as a tap, a door and a ladle. For each, find the pivot. Measure from the pivot to where the hand pushes. Write if the lever makes the force smaller or the movement bigger.",
+     "say": "Where is the pivot? How far from the pivot does your hand push? Is it easier to push far from the pivot or near it?",
+     "kid": "Pick three things with a handle. Find each pivot. Measure the distance.",
+     "adult": false,
+     "parent": "Use only safe things. Scissors are for a grown-up to hold open. A door has its pivot at the hinges and a tap has its pivot at the middle of its spindle.",
+     "ask": [
+      {
+       "q": "What do you notice about where handles are placed?",
+       "good": [
+        "They are usually far from the pivot, so a small push has a large turning effect."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 45,
+     "do": "Over the next four days, find three more things each day. Day 2: a bottle opener, tongs and a nail clipper. Day 3: a cycle pedal, a brake lever or a door. Day 4: the elbow, the jaw or a crab's claw. Each time, find the pivot and measure.",
+     "say": "Is this thing like a spanner, which makes force smaller, or like your arm, which makes movement bigger?",
+     "kid": "Find three things each day. Find the pivot. Measure the distance. Write the kind.",
+     "adult": false,
+     "wait": "Do this on days 2, 3 and 4"
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "On day 5, sort your fifteen things into two groups: levers that give a smaller force and levers that give a bigger or faster movement. Pick the one that is best designed and the one that could be better, and say why. Draw one with the pivot marked.",
+     "say": "Which of your fifteen is easiest to use? Which would you move the pivot or the handle on?",
+     "kid": "Sort the fifteen things into two groups. Pick one to draw.",
+     "adult": false,
+     "parent": "Many tools have two arms. The body's levers usually trade force for reach and speed.",
+     "think": "If you could change one tool to make it easier to use, which would you change, and how?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A coin balance from a ruler: weigh a tomato in coins",
+   "mins": 40,
+   "context": "This is a design problem. Before shops had scales, people weighed things with a bar, a pivot and a known weight. You build a balance from a ruler and find how many coins a small thing weighs.",
+   "problem": "Build a balance that can tell which of two small fruits is heavier, and by about how many coins, using a ruler, a pivot and coins.",
+   "constraints": [
+    "Use only things from home. No electricity.",
+    "Use plastic or wooden things, and no sharp edges near children.",
+    "The result must be a number of coins, and it must be the same on three tries.",
+    "A kitchen scale may be used only afterwards to check, never to build the balance.",
+    "Try the balance with two different fruits."
+   ],
+   "materials": [
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil or a round marker to act as the pivot",
+     "qty": 1
+    },
+    {
+     "item": "10 coins of the same kind",
+     "qty": 10
+    },
+    {
+     "item": "tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a small paper cup or a small bag with thread, to hold the fruit",
+     "qty": 1
+    },
+    {
+     "item": "2 small fruits such as tomatoes or lemons",
+     "qty": 2
+    },
+    {
+     "item": "a kitchen scale, only to check afterwards (optional)",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A ruler resting on a round pencil at its middle, with a paper cup hanging at 3 centimetres from the middle on the left.",
+     "caption": "1. Rest the ruler on the pencil at the 15 centimetre mark. Hang the paper cup 3 centimetres from the middle on the left."
+    },
+    {
+     "art": "The same ruler with a stack of coins taped at 12 centimetres on the right, and the ruler level.",
+     "caption": "2. Tape coins on the right and slide them until the ruler is level."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Rest the ruler on the pencil at its middle mark, the 15 centimetre line. Check that it balances with nothing on it. If it does not, tape a small coin to the light end. Hang the paper cup on a thread at 3 centimetres from the middle on the left. Tape it so that it cannot slide.",
+     "say": "A balance needs a pivot and two arms. Where is the pivot on your ruler? Which arm is for the fruit?",
+     "kid": "Rest the ruler on a pencil at the middle. Hang the cup 3 centimetres from the middle on the left.",
+     "adult": false,
+     "parent": "A round pencil rolls. Tape it to the table, or use the corner of a thick book as the pivot. Keep the ruler's middle on the pivot."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Put the first fruit in the cup. Stack coins on the right and slide the stack along the ruler until the ruler is level. Write how many coins and how far from the middle. The weight of the fruit in coins is the coins times their distance, divided by 3.",
+     "say": "How many coins did you use? How far from the middle? What does the number tell you about the fruit?",
+     "kid": "Put a fruit in the cup. Slide the coins until the ruler is level. Write the number and the distance.",
+     "adult": false,
+     "parent": "For example, 3 coins at 12 centimetres is 36. Divide by 3 to get 12, so the fruit weighs about 12 coins. Try three times for the same fruit."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Weigh the second fruit in the same way. Say which is heavier and by how many coins. Check by lifting them in your hands. If you have a kitchen scale, weigh the fruits and ten coins to check your answer.",
+     "say": "Which fruit is heavier? By how many coins? Does the kitchen scale agree?",
+     "kid": "Weigh the second fruit. Say which is heavier and by how many coins.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a coin far from the pivot balance more than a coin close in?",
+       "good": [
+        "Because the turning effect is the weight times the distance, so the same coin farther out has more."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 8,
+     "do": "Improve the balance. Change one thing, such as moving the fruit closer to the pivot to weigh a heavier fruit, or making the marks clearer. Test again.",
+     "say": "How would you weigh something much heavier with the same ruler? Where would you move the cup?",
+     "kid": "Change one thing. Test again.",
+     "adult": false,
+     "parent": "Moving the cup closer to the pivot lets the same coins weigh a heavier fruit. Scrap dealers' rod balances use a sliding weight in just this way.",
+     "think": "What is the lightest and heaviest thing your balance could weigh?"
+    }
+   ],
+   "general": [
+    "Use an equal-arm balance with the fruit and the coins at the same distance, and count the coins.",
+    "Keep the pivot fixed and level, and always read the ruler at the same place.",
+    "Weigh each fruit three times and use the middle value."
+   ],
+   "creative": [
+    "Make a sliding-weight balance like a scrap dealer's rod balance. Fix the fruit near the pivot and slide a coin stack along the ruler to read the weight.",
+    "Mark the ruler in coin-weights, so that the position of one coin shows the weight directly.",
+    "Hang the ruler from a thread and use a clothes peg as the sliding weight."
+   ],
+   "your_turn": "Design your own balance that can weigh something to the nearest coin. There is more than one good design, and yours may use things I did not think of."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Pegs, handles and turning effects (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how a force's turning effect depends on its distance from the pivot.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Where should the handle of a door be fixed to make opening it easiest?",
+     "opts": [
+      "At the edge farthest from the hinges",
+      "Close to the hinges",
+      "In the middle of the door",
+      "Right on the hinge line"
+     ],
+     "a": 0,
+     "why": "The farther from the pivot you push, the more the same force turns. That is why handles sit at the far edge.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "One peg at 12 centimetres balances two pegs at ____ centimetres.",
+     "a": [
+      "6"
+     ],
+     "why": "1 × 12 = 12 and 2 × 6 = 12.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A push aimed straight at the pivot turns a door if the push is hard enough.",
+     "a": false,
+     "why": "False. A force aimed through the pivot has no turning effect, whatever its size.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a long spanner loosen a tight nut more easily?",
+     "opts": [
+      "Long spanners are made stronger",
+      "The nut becomes lighter",
+      "The hand is farther out, so the same force turns more",
+      "Friction goes away"
+     ],
+     "a": 2,
+     "why": "The turning effect is the force times the distance. A longer handle gives a larger distance.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what it gives you.",
+     "cats": [
+      "Needs less force",
+      "Moves the hand farther and faster"
+     ],
+     "items": [
+      [
+       "a long spanner",
+       "Needs less force"
+      ],
+      [
+       "your forearm lifting a book",
+       "Moves the hand farther and faster"
+      ],
+      [
+       "a door handle far from the hinges",
+       "Needs less force"
+      ],
+      [
+       "a frog's long hind legs",
+       "Moves the hand farther and faster"
+      ],
+      [
+       "a fat screwdriver handle",
+       "Needs less force"
+      ]
+     ],
+     "a": "as given",
+     "why": "Handles far from the pivot make the force smaller. Body levers give reach and speed in return for a bigger muscle force.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each effect to its cause.",
+     "pairs": [
+      [
+       "The Equator bulge",
+       "the Earth's spin"
+      ],
+      [
+       "A Foucault pendulum's line turning",
+       "the Earth turning beneath it"
+      ],
+      [
+       "Cyclones turning anticlockwise in the north",
+       "the Coriolis effect"
+      ],
+      [
+       "A slightly longer day each century",
+       "tidal braking by the Moon"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these follows from the Earth's spin, in a different way.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of turning effect, smallest first.",
+     "a": [
+      "2 pegs at 4 centimetres",
+      "1 peg at 12 centimetres",
+      "3 pegs at 6 centimetres",
+      "2 pegs at 10 centimetres"
+     ],
+     "why": "The products are 8, 12, 18 and 20.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain, using the rule, why one peg at 16 centimetres balanced two pegs at 8 centimetres.",
+     "lines": 3,
+     "a": "The turning effect is pegs times distance. One peg at 16 gives 16, and two pegs at 8 give 16 too. Equal turning effects on the two sides make the bar level.",
+     "why": "A strong answer states the rule and shows both products.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw one peg at 12 centimetres on the left. Show two sets of pegs on the right that balance it.",
+     "a": "A bar with a peg at 12 on the left. On the right, for example two pegs at 6 and three pegs at 4, each with the product 12.",
+     "why": "Different sets of pegs can have the same product, so there is more than one way to balance.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "What is spinning measured against?",
+     "views": [
+      {
+       "who": "Isaac Newton, in 1687",
+       "says": "Spin is measured against absolute space, a fixed stage that exists whether or not anything is in it."
+      },
+      {
+       "who": "Ernst Mach, in 1883",
+       "says": "Spin is measured against all the other matter in the universe, and the water curves because it turns against the distant stars."
+      }
+     ],
+     "ask": "How would you test which is right?",
+     "a": "Answers vary. A strong answer notes that nobody can empty the universe, so the test must use careful measurements of things like gyroscopes and satellites.",
+     "why": "The question is still argued by physicists, so neither view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "As the Earth's day gets longer, the Moon moves closer to the Earth.",
+     "a": false,
+     "why": "False. The spin the Earth loses passes to the Moon, which moves a little farther away each year.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A Kathak dancer ends a fast spin by opening her arms. What does that do?",
+     "opts": [
+      "It speeds her up",
+      "It stops all spin at once",
+      "It makes her heavier",
+      "It slows her turning"
+     ],
+     "a": 3,
+     "why": "Her mass moves out from the axis, so her turning rate falls. It is the skater's rule in reverse.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A handle needs 8 times less force than a push 10 centimetres from the hinges. How far out is the handle?",
+     "a": "80",
+     "why": "The turning effect is force times distance. 8 times the distance needs one-eighth of the force, and 10 × 8 = 80 centimetres.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why are India's rockets launched towards the east?",
+     "opts": [
+      "The Moon is in the east",
+      "The ground already moves east fast, which gives a head start",
+      "The wind blows only from the west",
+      "Gravity is weaker in the east"
+     ],
+     "a": 1,
+     "why": "The Earth turns towards the east, so the ground, and the rocket on it, already move that way. The rocket keeps that speed.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Write one question about spinning that nobody can answer yet, and say how someone might look for the answer.",
+     "lines": 3,
+     "a": "Examples: what the spin of an electron is, why Venus spins backwards, or what rotation is measured against. A good answer says what to measure or compare.",
+     "why": "Asking what is not yet known is how science grows.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Levers, skaters and the spinning Earth (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can use the rule on levers and follow spin from a skater to the planets.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A bar balances with 4 pegs at 3 centimetres on the left. Which could be on the right?",
+     "opts": [
+      "3 pegs at 3 centimetres",
+      "2 pegs at 3 centimetres",
+      "4 pegs at 6 centimetres",
+      "2 pegs at 6 centimetres"
+     ],
+     "a": 3,
+     "why": "4 × 3 = 12. Only 2 × 6 = 12 matches. The others give 9, 6 and 24.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A 10 newton push at the end of a 0.3 metre spanner. How many newton-metres is the turning effect?",
+     "a": "3",
+     "why": "10 × 0.3 = 3 newton-metres.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A longer lever means the hand does less work to lift the load.",
+     "a": false,
+     "why": "False. The force is smaller but the distance is longer, so the work is the same. A lever rearranges the job and does not shrink it.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A hand is 10 times as far out as a boulder. The boulder rises 2 centimetres. How far does the hand move?",
+     "opts": [
+      "20 centimetres",
+      "0.2 centimetres",
+      "2 centimetres",
+      "10 centimetres"
+     ],
+     "a": 0,
+     "why": "10 times as far from the pivot means 10 times the path. 2 × 10 = 20 centimetres.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by its cause.",
+     "cats": [
+      "Caused by the Earth's spin",
+      "Caused by something else"
+     ],
+     "items": [
+      [
+       "the bulge at the Equator",
+       "Caused by the Earth's spin"
+      ],
+      [
+       "the Moon's phases",
+       "Caused by something else"
+      ],
+      [
+       "a cyclone turning anticlockwise in the north",
+       "Caused by the Earth's spin"
+      ],
+      [
+       "the seasons",
+       "Caused by something else"
+      ],
+      [
+       "a Foucault pendulum's turning line",
+       "Caused by the Earth's spin"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Moon's phases come from its path round the Earth, and the seasons from the Earth's tilt and path. Bulge, cyclones and the pendulum come from the spin.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each body lever to what it does.",
+     "pairs": [
+      [
+       "A crab's claw near the hinge",
+       "closes with great force"
+      ],
+      [
+       "The tip of a crab's claw",
+       "closes with great speed"
+      ],
+      [
+       "The muscle of your forearm",
+       "pulls about seven times harder than the load"
+      ],
+      [
+       "A frog's hind legs",
+       "turn a short pull into a long fast kick"
+      ]
+     ],
+     "a": "as given",
+     "why": "Body levers give reach and speed in return for a bigger muscle force.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of how long one spin takes, shortest first.",
+     "a": [
+      "Jupiter",
+      "The Earth",
+      "The Sun at its equator",
+      "Venus"
+     ],
+     "why": "Jupiter takes under 10 hours, the Earth about 24 hours, the Sun about 25 days and Venus about 243 days.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why a skater speeds up when she pulls her arms in, using the idea of two parts multiplied.",
+     "lines": 3,
+     "a": "The amount of spin is how the mass is spread out times how fast she turns. With no outside turning force it stays the same. Pulling her arms in makes the first part smaller, so the second part, her turning rate, must grow.",
+     "why": "A strong answer uses both parts and says that no outside force acts.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a skater twice: arms out, then arms in. Mark her mass and say which spins faster.",
+     "a": "Two skaters. Arms out, the mass is far from the axis and the spin is slow. Arms in, the mass is near the axis and the spin is fast.",
+     "why": "Mass nearer the axis means a faster turning rate for the same amount of spin.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Why does Venus turn so slowly, and backwards?",
+     "views": [
+      {
+       "who": "Planet scientists who favour a giant collision",
+       "says": "A huge body struck Venus long ago and changed or reversed her spin."
+      },
+      {
+       "who": "Alexandre Correia and Jacques Laskar, in 2001",
+       "says": "The Sun's pull on Venus's thick air, with tides in her body, could have slowed and reversed her spin without any collision."
+      }
+     ],
+     "ask": "What evidence would you want?",
+     "a": "Answers vary. A strong answer asks for a way to tell a collision from slow tides, such as marks on Venus or more calculations.",
+     "why": "Both are possible, and the question is still open, so neither is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "The Moon moves away by about 3.8 centimetres a year. What is passing to the Moon?",
+     "opts": [
+      "Water from the Earth's seas",
+      "Heat from the Sun",
+      "Spin, from the slowing Earth",
+      "Gravity itself"
+     ],
+     "a": 2,
+     "why": "The tides drag against the Earth's spin and pull the Moon forward. The Earth and Moon share one stock of spin.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "The Moon moves away by about 3.8 centimetres a year. About how many metres is that in 1,000 years?",
+     "a": "38",
+     "why": "3.8 × 1,000 = 3,800 centimetres, which is 38 metres.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree on one simple rule that makes a moving bicycle stay upright.",
+     "a": false,
+     "why": "False. A 2011 bicycle with neither spinning-wheel effect nor a trailing front wheel still balanced, so several things can each do the job.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A 25 kilogram child sits 1.2 metres from the middle of a see-saw. Where does a 50 kilogram friend sit to balance?",
+     "opts": [
+      "1.2 metres from the middle",
+      "0.6 metres from the middle",
+      "2.4 metres from the middle",
+      "0.3 metres from the middle"
+     ],
+     "a": 1,
+     "why": "25 × 1.2 = 30, and 50 × 0.6 = 30. The heavier friend sits nearer the middle.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A Foucault pendulum was never pushed sideways. Why does its line of swing turn?",
+     "lines": 3,
+     "a": "A pendulum keeps its line of swing, as a top keeps its axis. So the floor and the hall must be turning beneath it, because the Earth turns.",
+     "why": "A strong answer says that the swing line stays fixed while the Earth turns underneath.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and unsolved puzzles (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to reason about odd cases and to weigh ideas that scientists still debate.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which push on a door has no turning effect?",
+     "opts": [
+      "A push at the handle",
+      "A push aimed along the door at the hinges",
+      "A push in the middle of the door",
+      "A push at the top corner"
+     ],
+     "a": 1,
+     "why": "A force aimed through the pivot has no turning effect. A push at the handle, the middle or the corner is aimed across the door.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A bar with 3 pegs at 8 centimetres on the left and 4 pegs at 6 centimetres on the right is balanced.",
+     "a": true,
+     "why": "3 × 8 = 24 and 4 × 6 = 24. The two turning effects are equal.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A 30 kilogram child sits 2 metres left of the middle, a 50 kilogram child 1.5 metres right. What happens?",
+     "opts": [
+      "The left side goes down",
+      "It balances and stays level",
+      "It spins round and round",
+      "The right side goes down"
+     ],
+     "a": 3,
+     "why": "30 × 2 = 60 on the left and 50 × 1.5 = 75 on the right. The bigger turning effect on the right wins.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The ground at the Equator moves east at about ____ kilometres each hour.",
+     "a": [
+      "1670",
+      "1,670",
+      "1674",
+      "1,674"
+     ],
+     "why": "The Earth's circumference at the Equator is about 40,000 kilometres, and it turns once in about 24 hours. 40,000 ÷ 24 is about 1,670.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says a long lever gives you free work. Use the boulder example to answer.",
+     "lines": 3,
+     "a": "A hand ten times as far from the pivot needs one-tenth of the force. But it must move ten times as far. Force times distance is the same on both sides, so nothing is gained for free.",
+     "why": "A strong answer shows that the force is traded for distance.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A skater turns once a second, arms out. Arms in, her resistance falls to one quarter. How many turns a second?",
+     "a": "4",
+     "why": "The product of resistance and turning rate stays the same. One quarter the resistance means four times the rate, so 4 turns each second.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A long spanner, a far door handle, a fat screwdriver handle, a thin steel pin.",
+     "a": "The thin steel pin, because it gives no longer arm. The others all put the hand farther from the pivot.",
+     "why": "A lever helps when the hand is far from the pivot.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each fact to its cause.",
+     "pairs": [
+      [
+       "Cyclones turn anticlockwise in the Bay of Bengal",
+       "the Coriolis effect"
+      ],
+      [
+       "The Moon always shows the same face",
+       "the Earth's pull slowed the Moon's spin"
+      ],
+      [
+       "A pulsar spins many times a second",
+       "a core that shrank and kept its spin"
+      ],
+      [
+       "A phone knows when it is tilted",
+       "a tiny gyroscope that keeps its direction"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each effect comes from the way spin is kept or passed on.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a skater's spin.",
+     "a": [
+      "She spins slowly with her arms out",
+      "She pulls her arms in",
+      "She speeds up",
+      "She opens her arms",
+      "She slows down"
+     ],
+     "why": "The amount of spin is kept. Pulling in makes her faster and opening out slows her.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a balance bar with a pivot. Put a small load far out and a big load close in. Write both turning effects.",
+     "a": "A bar with a pivot in the middle. A small load sits at a long distance on one side and a bigger load at a short distance on the other. The products are equal on both sides.",
+     "why": "A balance has equal turning effects, even when the loads and the distances are different.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "What did the 2011 bicycle experiment show?",
+     "opts": [
+      "Neither spinning wheels nor a trailing front wheel was needed",
+      "A bicycle can balance only with a rider",
+      "Gyroscopes are the only reason a bicycle balances",
+      "A bicycle cannot balance on its own"
+     ],
+     "a": 0,
+     "why": "A bicycle built without either effect still balanced. So several things can each do the job, and no single simple rule fits all.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Does the electron really spin?",
+     "views": [
+      {
+       "who": "George Uhlenbeck and Samuel Goudsmit, in 1925",
+       "says": "The electron spins like a tiny top, which explains details in the light from atoms."
+      },
+      {
+       "who": "Physicists today",
+       "says": "The electron has a fixed amount of spin in the sums. It is not a little ball turning, and nobody has a picture of what spin is."
+      }
+     ],
+     "ask": "Does a familiar name help or get in the way?",
+     "a": "Answers vary. A strong answer says that a name borrowed from tops helps in sums and can mislead if taken as a picture.",
+     "why": "The mathematics is exact, but what spin is remains unknown, so no single picture is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Corals 400 million years old show about 400 daily layers in a year. What does that say about the day?",
+     "opts": [
+      "The day was longer than now",
+      "The year was shorter",
+      "The day was shorter, about 22 hours",
+      "The Moon was closer to the Sun"
+     ],
+     "a": 2,
+     "why": "More days in a year of the same length means each day was shorter. The Moon's tidal braking has since lengthened it.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Water draining from a sink turns one way in the north and the other way in the south.",
+     "a": false,
+     "why": "False. A sink is far too small for the Coriolis effect, and the shape of the basin decides the swirl.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Jocelyn Bell found the first pulsar, and the prize went to others. What should count as making a discovery?",
+     "lines": 3,
+     "a": "Answers vary. A strong answer weighs the person who noticed and checked the signal, the person who led the group and what the prize rules say.",
+     "why": "A thoughtful answer treats it as a question of fairness as well as science.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Where is it easiest to push a door so that it swings?",
+   "opts": [
+    "Close to the hinges",
+    "At the handle, far from the hinges",
+    "Right on the hinge line",
+    "Along the door towards the hinges"
+   ],
+   "a": 1,
+   "why": "The same push turns the door more the farther it is from the pivot. A push on or aimed at the pivot does not turn the door at all.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A force is aimed straight at a pivot. What is its turning effect?",
+   "opts": [
+    "Small",
+    "Large",
+    "As large as the force",
+    "None, however big the force is"
+   ],
+   "a": 3,
+   "why": "A turning effect needs a force that acts away from the pivot and across it. A force aimed through the pivot has no turning effect.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "One peg at 12 centimetres on a bar balances how many pegs at 4 centimetres on the other side?",
+   "opts": [
+    "3 pegs",
+    "2 pegs",
+    "4 pegs",
+    "6 pegs"
+   ],
+   "a": 0,
+   "why": "1 × 12 = 12, and 3 × 4 = 12. The turning effects match, so the bar is level.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A 30 kilogram child sits 1 metre from the middle of a see-saw. Where must a 60 kilogram parent sit to balance?",
+   "opts": [
+    "1 metre from the middle",
+    "2 metres from the middle",
+    "0.5 metres from the middle",
+    "0.25 metres from the middle"
+   ],
+   "a": 2,
+   "why": "30 × 1 = 30, and 60 × 0.5 = 30. The heavier person sits nearer the middle.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "On a see-saw, the left side's turning effect is bigger than the right side's. What happens?",
+   "opts": [
+    "The right side goes down",
+    "It stays level",
+    "It spins round and round",
+    "The left side goes down"
+   ],
+   "a": 3,
+   "why": "A bigger turning effect wins. Only when the two are equal do they cancel and the plank stays level.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A mechanic slides a pipe over a spanner's handle. What does she gain, and what does she give up?",
+   "opts": [
+    "She needs less force, but her hand moves farther",
+    "She needs more force over a shorter path",
+    "She needs less force and a shorter path",
+    "She needs more force and a longer path"
+   ],
+   "a": 0,
+   "why": "A longer handle puts the hand farther out. The force falls but the path of the hand grows, so the work done is not reduced.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A skater pulls her arms in and spins faster. What stays the same?",
+   "opts": [
+    "Her speed of turning",
+    "The width of her arms",
+    "Her amount of spin, called angular momentum",
+    "Her energy of motion"
+   ],
+   "a": 2,
+   "why": "With no turning force from outside, the amount of spin stays the same. Her mass moves nearer the axis, so her rate of turning must rise. Her energy of motion rises because her muscles do work.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A diver tucks into a tight ball in mid-air. Why does that help her somersault?",
+   "opts": [
+    "It makes her lighter",
+    "Mass near the axis lets her turn faster",
+    "It pushes the air away",
+    "It slows her fall"
+   ],
+   "a": 1,
+   "why": "Pulling mass closer to the axis makes the spin faster, as for the skater. She opens out again to slow her turning before she meets the water.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the Earth a little wider at the Equator than from pole to pole?",
+   "opts": [
+    "The Sun heats the Equator most",
+    "Ice weighs down the poles",
+    "The Moon pulls the Equator outwards",
+    "Its spin has made it bulge at the middle"
+   ],
+   "a": 3,
+   "why": "A spinning ball of soft stuff spreads out round its middle. The Earth's spin carried its middle outward by about 21 kilometres.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The swing line of a Foucault pendulum slowly turns round. What does that show?",
+   "opts": [
+    "The Earth turns beneath the pendulum",
+    "Someone pushes it sideways",
+    "Gravity changes through the day",
+    "The wire is twisting"
+   ],
+   "a": 0,
+   "why": "A pendulum keeps its line of swing. If the line seems to turn, the floor and the hall must be turning under it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is each day very slightly longer than the day before?",
+   "opts": [
+    "The Earth is moving away from the Sun",
+    "The Sun pulls harder on the Earth",
+    "The Moon's pull on the tides slowly slows the Earth's spin",
+    "The Earth is getting heavier"
+   ],
+   "a": 2,
+   "why": "The tides the Moon raises drag against the spinning Earth. The spin the Earth loses passes to the Moon, which moves away a little each year.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about spinning is still unsettled?",
+   "opts": [
+    "Whether the Earth spins",
+    "What rotation is measured against",
+    "Whether a lever follows force times distance",
+    "Whether a skater speeds up"
+   ],
+   "a": 1,
+   "why": "Newton said absolute space, and Mach said all the other matter in the universe. The question is still argued. The other three are settled.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Mechanics use torque wrenches to tighten the nuts of car and bus wheels to an exact number of newton-metres. Look at a tyre shop and notice the long-handled spanners.",
+  "Cranes on building sites keep a heavy counterweight on a short arm to balance a load on a long arm. Notice the cranes in your town and which arm is longer.",
+  "Dancers and skaters control their turning rate by moving their arms in and out, and divers tuck in to somersault. Watch a Kathak dancer or a diver and notice the arms.",
+  "India's rockets launch eastward from Sriharikota in Andhra Pradesh, to use the Earth's spin as a free head start. Look at a map and find Sriharikota on the east coast.",
+  "A phone's tiny gyroscope tells it when it is tilted or turned, so the screen can turn too. Turn your phone and watch the screen turn.",
+  "Forecasters use the Coriolis effect to predict which way a cyclone in the Bay of Bengal will turn and curve. Listen to a cyclone warning and notice the track on the map.",
+  "Potters in many towns, such as Manamadurai, use a heavy-rimmed wheel that keeps turning between pushes. Look at a potter's wheel and see where the weight is."
+ ],
+ "spotted": [
+  {
+   "text": "Look at the handles of doors, taps and cupboards. Notice how far each is from its hinges or middle, and where you push.",
+   "art": "A door, a tap and a cupboard with handles and pivots marked."
+  },
+  {
+   "text": "Watch a cycle's pedals. Notice the pedal arm, the toothed wheel and the chain, and how far the pedal is from the middle.",
+   "art": "A cycle's pedal crank, gear wheel and chain."
+  },
+  {
+   "text": "Look at a see-saw or a hand balance in a market. Notice where the pivot is and how the weights are placed.",
+   "art": "A see-saw with a heavy child near the middle and a light one far out."
+  },
+  {
+   "text": "Watch a potter's wheel or a spinning top slow down. Notice how long it spins and what stops it.",
+   "art": "A potter's wheel and a spinning top."
+  },
+  {
+   "text": "Watch the water in a stirred tumbler. Notice how the surface dips in the middle and rises at the sides.",
+   "art": "A tumbler of water being stirred, seen from the side."
+  },
+  {
+   "text": "Look at a cyclone picture in the news or on a weather map. Notice which way the cloud arms spiral.",
+   "art": "A cyclone cloud spiralling anticlockwise over the Bay of Bengal."
+  }
+ ],
+ "ask_kids": [
+  "In your test, one peg far out balanced several pegs close in. What do you think makes that work?",
+  "Why do you think door handles are always fixed far from the hinges?",
+  "If a skater speeds up with nobody pushing her, where do you think the speed comes from?",
+  "A rider on a bicycle balances by steering. Have you ever felt the wheel turn under you to catch a lean?",
+  "If you could lift a boulder with a long lever, what would be the price you pay?",
+  "The Moon is moving away from the Earth a few centimetres a year. How could we know this?",
+  "What is the slowest turning thing you know? What is the fastest?",
+  "Try to say what 'spin' is without using the word 'turn'. What do you find hard?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the child bring pegs to the maths class?",
+   "a": "To hang on to the rule: pegs times distance."
+  },
+  {
+   "j": "Why do heavy children make the best friends on a see-saw?",
+   "a": "They stay close to the middle of things."
+  },
+  {
+   "j": "Why do potters never get bored?",
+   "a": "Their work keeps going round, and it comes out well-rounded."
+  },
+  {
+   "j": "What do you call a skater who loves explaining how she spins?",
+   "a": "A spin doctor."
+  },
+  {
+   "j": "Why do doors have handles at the far edge?",
+   "a": "Because pushing at the hinges is a bit of a hinge-drance."
+  },
+  {
+   "j": "Why did the mechanic carry the long spanner everywhere?",
+   "a": "It gave her plenty of leverage with the nut."
+  },
+  {
+   "j": "What do astronomers use as a clock in the sky?",
+   "a": "A pulsar, because it never misses a beat."
+  },
+  {
+   "j": "Why did the bicycle fall over?",
+   "a": "It was two-tyred."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "One peg at 12 centimetres is on the left. How many pegs at 6, at 4 and at 3 centimetres balance it on the right? What happens if you use 5 pegs at 3 centimetres?",
+   "answer": "2 pegs at 6, 3 pegs at 4 and 4 pegs at 3. Five pegs at 3 centimetres give 15, which is more than 12, so the right side goes down.",
+   "explain": "The turning effect on the left is 1 × 12 = 12. 12 ÷ 6 = 2, 12 ÷ 4 = 3 and 12 ÷ 3 = 4. 5 × 3 = 15 is bigger than 12.",
+   "math_unit": "math.division.division-facts.L5",
+   "how": "e1",
+   "context": "This problem uses the hanger and pegs to practise the rule that pegs times distance must be equal.",
+   "why_maths": "Division finds how many pegs make a given product at a given distance. It is the same working that a balance needs."
+  },
+  {
+   "problem": "A 20 kilogram child sits 1.5 metres from the middle of a see-saw. At what distance must a 60 kilogram grown-up sit to balance? What if the grown-up weighs 40 kilograms?",
+   "answer": "0.5 metres for 60 kilograms. 0.75 metres for 40 kilograms.",
+   "explain": "20 × 1.5 = 30. 30 ÷ 60 = 0.5. 30 ÷ 40 = 0.75. The lighter the grown-up, the farther out they must sit.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "context": "This problem uses a see-saw to work out where to sit.",
+   "why_maths": "A balance depends on the product of weight and distance. Knowing three numbers lets you find the fourth."
+  },
+  {
+   "problem": "A spanner is 0.3 metres long and a push of 10 newtons is used at its end. What is the turning effect? How much force gives the same turning effect with a 0.6 metre spanner, and with a 0.15 metre spanner?",
+   "answer": "3 newton-metres. 5 newtons with the 0.6 metre spanner and 20 newtons with the 0.15 metre one.",
+   "explain": "10 × 0.3 = 3. 3 ÷ 0.6 = 5. 3 ÷ 0.15 = 20. Doubling the length halves the force needed, and halving the length doubles it.",
+   "math_unit": "math.algebra.graphs-of-rules.L5",
+   "context": "This problem uses a spanner to show how a longer handle cuts the force.",
+   "why_maths": "The force needed falls as the length grows. This inverse pattern is the mark of a lever."
+  },
+  {
+   "problem": "A skater turns once a second with her arms out. By pulling her arms in, her resistance to turning falls to one third. How many turns a second does she make? What if it falls to one quarter?",
+   "answer": "3 turns a second with one third, and 4 turns a second with one quarter.",
+   "explain": "The resistance times the turning rate stays the same. One third of the resistance means three times the rate. One quarter means four times.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the skater's rule of spin.",
+   "why_maths": "When two numbers have a fixed product, making one smaller makes the other larger by the same factor."
+  },
+  {
+   "problem": "The Earth's radius is 6,378 kilometres at the Equator and 6,357 at the poles. What is the difference? What per cent of the Equator radius is it? One turn takes about 23.93 hours and the circumference is 2 × 3.14 × 6,378. How fast does the Equator move, in kilometres an hour?",
+   "answer": "21 kilometres, which is about 0.33 per cent. About 1,674 kilometres an hour.",
+   "explain": "6,378 - 6,357 = 21. 21 ÷ 6,378 = 0.0033, which is 0.33 per cent. The circumference is 2 × 3.14 × 6,378 = 40,054. 40,054 ÷ 23.93 = 1,674.",
+   "math_unit": "math.data.line-graphs.L4",
+   "context": "This problem works out how large the Earth's bulge is, and how fast the ground at the Equator moves.",
+   "why_maths": "A small difference can be measured as a per cent of the whole. Dividing a distance by a time gives a speed."
+  },
+  {
+   "problem": "The day gets longer by 0.002 seconds each century. If that rate had stayed the same, how many seconds shorter was the day 400 million years ago? How many hours long was the day then? About how many days were there in a year, if a year is 365.25 days of 24 hours?",
+   "answer": "8,000 seconds shorter, which is about 2.2 hours, so the day was about 21.8 hours. A year had about 402 days.",
+   "explain": "400 million years is 4 million centuries. 4,000,000 × 0.002 = 8,000 seconds. 8,000 ÷ 3,600 = 2.2 hours. 24 - 2.2 = 21.8. 365.25 × 24 ÷ 21.8 = 402. Fossil corals show about 400.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "context": "This problem uses the Moon's slowing of the Earth to check a count from fossil corals.",
+   "why_maths": "A tiny change each century builds into hours over a long time. Checking against fossil corals shows if the rate fits."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.motion.L5",
+  "title": "How Fast, How Far, How Long?",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why does a figure skater spin faster when she pulls her arms in?",
+   "channel": "Veritasium, Physics Girl or a science channel (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the skater, the spinning chair and the rule of spin.",
+   "check": "A person must find a short, accurate film and check that the title and description are calm and the numbers match the lesson."
+  },
+  {
+   "title": "The Foucault pendulum and the spinning Earth",
+   "channel": "A science museum or a science channel (to find)",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the swing line turning through the day.",
+   "check": "A person must find a short film from a museum or a science channel and check the latitude and the claims."
+  },
+  {
+   "title": "How a lever and a spanner make work easier",
+   "channel": "Crash Course Kids, TED-Ed or a science channel (to find)",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the rule of force times distance in a few simple tools.",
+   "check": "A person must find a short, accurate film for children and check that it uses the same rule as the lesson."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-hanger",
+   "item": "Plastic clothes hanger with a flat, straight lower bar",
+   "kind": "tool",
+   "why": "To hang from a hook and hold the pegs.",
+   "url": "https://www.amazon.in/s?k=plastic+clothes+hanger",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Approximately ₹20 to ₹40. Instead, use a 30 centimetre ruler hung by a thread at its middle."
+  },
+  {
+   "id": "b-pegs",
+   "item": "A pack of 12 clothes pegs, all the same kind",
+   "kind": "tool",
+   "why": "To act as equal weights on the hanger.",
+   "url": "https://www.amazon.in/s?k=plastic+clothes+pegs",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Approximately ₹30 to ₹60. Instead, use equal coins taped to the ruler."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To mark the hanger and to build the coin balance.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm",
+   "used_in": [
+    "e1",
+    "a1",
+    "ch1",
+    "p1"
+   ],
+   "plan": "Approximately ₹10 to ₹30. Instead, mark a strip of card in centimetres."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape, one roll",
+   "kind": "tool",
+   "why": "To mark the hanger and the wall level line, and to fix coins.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "a1",
+    "ch1"
+   ],
+   "plan": "Approximately ₹30 to ₹60. Instead, use a strip of paper stuck with flour paste."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets on A4 paper",
+   "kind": "printing",
+   "why": "For the 24 peg cards, the 8 load cards and the worksheets.",
+   "url": "any stationery or print shop",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Approximately ₹2 to ₹5 a page. Instead, copy the cards by hand on small pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a pivot?",
+   "a": "The point or line that a thing turns round."
+  },
+  {
+   "q": "What are the units of turning effect?",
+   "a": "Newton-metres."
+  },
+  {
+   "q": "Which handle needs less force: one near the hinges or one far from them?",
+   "a": "The one far from the hinges."
+  },
+  {
+   "q": "What does a long lever give up for a smaller force?",
+   "a": "A longer path for the hand."
+  },
+  {
+   "q": "What does a skater do to spin faster?",
+   "a": "Pulls her arms in."
+  },
+  {
+   "q": "What makes a bicycle with no rider stay up?",
+   "a": "Several things help, such as steering that catches a lean."
+  },
+  {
+   "q": "What makes the Earth bulge at the Equator?",
+   "a": "Its spin."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SPINS",
+   "LEVER",
+   "PIVOT",
+   "ARMS",
+   "TOPS"
+  ],
+  "quiz": [
+   [
+    "A push aimed straight at the pivot turns a thing.",
+    false,
+    "A force aimed through the pivot has no turning effect."
+   ],
+   [
+    "A long spanner needs less force than a short one for the same nut.",
+    true,
+    "The hand is farther from the pivot."
+   ],
+   [
+    "A lever lets you do less work.",
+    false,
+    "It trades force for distance, and the work is the same."
+   ],
+   [
+    "A skater pulls her arms in and spins faster.",
+    true,
+    "Her mass is nearer the axis, so the turning rate rises."
+   ],
+   [
+    "The Earth is exactly round.",
+    false,
+    "It bulges by about 21 kilometres at the Equator."
+   ],
+   [
+    "The Moon is moving away from the Earth a little each year.",
+    true,
+    "Tidal braking passes spin from the Earth to the Moon."
+   ],
+   [
+    "Water in every sink turns the same way north of the Equator.",
+    false,
+    "A sink is too small. The shape of the basin decides."
+   ],
+   [
+    "Scientists agree what an electron's spin is.",
+    false,
+    "It is measured exactly, but nobody has a picture of it."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -87,7 +87,7 @@ The Earth has one moon. Mars has two small ones. Jupiter has close to 100 known 
 ### Ganymede is wider than the planet Mercury, and makes its own magnetic field · *defined*
 **Definition:** Ganymede is the largest moon in the solar system, 5,268 kilometres wide. It is the only moon known to make its own magnetic field.
 
-Ganymede goes round Jupiter once in about 7 days. It is 5,268 kilometres wide. The planet Mercury is 4,879 kilometres wide, so this moon is wider than a planet. Yet Ganymede has less than half of Mercury's mass, because it is about half ice and half rock, and ice is light. In 1996 the spacecraft Galileo flew close by. Its magnetometer, an instrument that measures magnetism, found that Ganymede has a magnetic field of its own. A team led by the physicist Margaret Kivelson made the finding. A magnetic field of this kind needs liquid metal moving deep inside. So this icy moon has a hot iron core.
+Ganymede goes round Jupiter once in about 7 days. It is 5,268 kilometres wide. The planet Mercury is 4,879 kilometres wide, so this moon is wider than a planet. Yet Ganymede has less than half of Mercury's mass, because it is about half ice and half rock, and ice is light. In 1996 the spacecraft Galileo flew close by. Its magnetometer, an instrument that measures magnetism, found that Ganymede has a magnetic field of its own. A team led by the physicist Margaret Kivelson made the finding. A magnetic field of this kind needs liquid metal moving deep inside. So this icy moon probably has a hot, partly liquid iron core.
 - e.g. If Ganymede went round the Sun and not round Jupiter, it would be counted as a planet.
 - e.g. Ganymede has auroras, glows in its thin gas steered by its magnetic field, like the polar lights of the Earth.
 - e.g. Europe's JUICE spacecraft, launched in April 2023, is due to go into orbit round Ganymede in the 2030s.
@@ -116,7 +116,7 @@ How can anyone know there is water under kilometres of ice without drilling? Cra
 **Definition:** Titan is Saturn's largest moon, 5,150 kilometres wide. It has an atmosphere thicker than the Earth's, made mostly of nitrogen with some methane.
 
 Titan was found by the Dutch astronomer Christiaan Huygens in 1655. It is the second largest moon, a little smaller than Ganymede. In 1944 Gerard Kuiper spread Titan's light into its colours and found the dark lines of methane, the main gas in cooking gas pipes. So this moon had air. The air is so hazy that no ordinary camera can see the ground. It is mostly nitrogen, as the Earth's air is. At the surface it presses about one and a half times as hard as the air in your room. The temperature there is about minus 179 degrees Celsius. On 14 January 2005 a probe named Huygens parachuted down and landed. It is the most distant landing ever made.
-- e.g. Titan's gravity is weak and its air is thick, so a person with wings strapped to their arms could fly there by flapping.
+- e.g. Titan's gravity is weak and its air is thick, so flying is much easier there than on the Earth. Some scientists have worked out that a person with large wings might even fly by flapping.
 - e.g. The Huygens probe took about two and a half hours to float down, and sent pictures of rounded pebbles of ice on a damp plain.
 - e.g. NASA plans to send Dragonfly, a flying machine with eight rotors, to Titan. Its launch is planned for 2028.
 ### On Titan it rains, and rivers run to seas, but the liquid is methane · *defined*
@@ -124,7 +124,7 @@ Titan was found by the Dutch astronomer Christiaan Huygens in 1655. It is the se
 
 On the Earth, water rises as vapour, makes clouds, rains and runs back to the sea. Titan is the only other place known where a liquid does this today. It is far too cold for liquid water. Water there is ice as hard as rock, and makes the hills and pebbles. But at minus 179 degrees Celsius, methane can be a gas, a liquid or a solid, as water can on the Earth. The spacecraft Cassini mapped Titan by radar through the haze. It found river valleys with branches, and hundreds of lakes near the north pole. The largest sea, Kraken Mare, is about as large as the Caspian Sea, the largest lake on the Earth.
 - e.g. Titan's raindrops are thought to be larger than the Earth's and to fall about as slowly as snow, because the gravity is weak and the air is thick.
-- e.g. Radar showed sunlight-like glints from the seas, smooth as a mirror, with waves only a few millimetres high.
+- e.g. Cassini's infrared camera saw sunlight glint off a Titan sea, smooth as a mirror, and radar found waves only a few millimetres high.
 - e.g. Titan also has a salty water ocean deep under its ice, by the evidence of how its shape flexes.
 - **Most planetary scientists:** Titan shows that rain, rivers and seas do not need water. They need a substance near the temperature where it changes between gas and liquid. The pattern is general, and the Earth is one case of it.
 - **Astrobiologists who study chemistry for life, following a 2005 proposal by Chris McKay and Heather Smith:** Life as we know it uses liquid water. A quite different chemistry might use liquid methane. If so, it should use up certain gases near the surface. Some measurements hint at this, and they have other, non-living explanations too.
@@ -269,9 +269,9 @@ The lesson has used four names: moon, asteroid, comet and meteoroid. They are us
 ## Roots
 We have been learning about moons with hidden seas and about the rocks that sometimes strike worlds. Now we ask what an impact tells us about ourselves and the world.
 
-**Deep truth.** In the Double Drop Crater Test, the marble made a hole and a raised rim in the same instant. The rim was made of the flour that had been in the hole. The asteroid of 6.6 crore years ago ended most dinosaurs, and the same event left room for the small mammals who became our relatives. One event did both. So 'destroying' and 'making' are two names we give to one happening, depending on where we stand.  
+**Deep truth.** In the Double Drop Crater Test, the marble should make a hole and a raised rim in the same instant. The rim should be made of the flour that was in the hole. The asteroid of 6.6 crore years ago ended most dinosaurs, and the same event left room for the small mammals who became our relatives. One event did both. So 'destroying' and 'making' are two names we give to one happening, depending on where we stand.  
 *Habit it breaks:* We sort events into disasters and blessings, as if each event came with one label fixed to it. The crater shows the hole and the rim as one act. The label depends on which side of the rim you are looking from.  
-*Evidence:* Every crater in the tray had a rim and a ring of thrown-out yellow powder, and smoothing the rim back filled the hole. Above the iridium layer, the fossils of large dinosaurs stop, and the fossils of mammals grow more varied and larger.
+*Evidence:* Every crater in the tray should have a rim and a ring of thrown-out yellow powder, and smoothing the rim back should fill the hole. Above the iridium layer, the fossils of large dinosaurs stop, and the fossils of mammals grow more varied and larger.
 
 - *who am i:* You are a mammal, and mammals spread and grew after the impact. Your body is here partly because of a rock that fell long before any person lived. Your story includes events that looked like endings to someone else.
 - *what is life:* Life did not avoid the catastrophe. Three in four species were lost, and living beings went on from those who remained, into every space left open. A crow, a fern and you are what that going-on looks like today.
@@ -306,11 +306,11 @@ An asteroid is a leftover piece of the cloud that made the Earth. When one falls
 
 The path went down through teak and custard-apple trees, and the lake came up between the trunks a piece at a time. It was round. Sharvari had seen ponds and tanks, and none of them had been round like a plate.
 
-She was ten, and she had come with her class from Aurangabad. Imran, her classmate, walked beside her counting steps. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.
+She was ten, and she had come with her class from Chhatrapati Sambhajinagar. Imran, her classmate, walked beside her counting steps. Sunita tai, who had grown up in Lonar town and guided visitors for her living, walked in front. Dr. Anjali, a geologist from Pune who had come to collect rock, walked behind.
 
 'Why is it so round?' asked Sharvari.
 
-'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water. The water is salty because of the demon's blood.'
+'I can tell you what my grandmother told me,' said Sunita tai, 'and then madam can tell you what her hammer told her.' She stopped where the trees opened. 'A demon called Lonasura lived under the ground here and troubled everyone. Vishnu came, found the hiding place, and threw him down so hard that the Earth was dented. The dent filled with water, and the water has been salty ever since.'
 
 'Is that true?' asked Imran.
 
@@ -338,7 +338,7 @@ They reached the shore. The water was green and smelt a little of eggs, and the 
 
 'So it is dead?' asked Imran.
 
-'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in very few other places. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'
+'Look closer,' said Dr. Anjali. She scooped a little into a clear bottle and held it to the light. It was faintly green all through. 'This is alive. Crores of tiny beings in every spoonful. They live by sunlight in water that would kill a river fish, and they are found in only a few other places. They are here because the stone fell. No stone, no bowl. No bowl, no salt lake. No salt lake, none of them.'
 
 Sharvari looked across the round water at the far rim. On the worst day this place had ever had, every living being here had been burnt away. And the same day had made a home that nothing else could have made.
 
@@ -473,8 +473,8 @@ Imran had found a flat stone and was about to skim it. He looked at the green wa
   - Note: After 20 bends the bend should feel noticeably warm, though not hot. If it snaps, a grown-up handles the pieces.
 - **a2s2 (7 min)**  
   *Parent does:* Compare the clip bent 20 times and the clip bent once. Write which felt warmer. Then say how this is like Io, Europa and Ganymede going nearer to Jupiter and then farther away on every round.  
-  *Parent says:* Where did the warmth come from? Did anything burn or light a fire?  
-  *Child mode:* Compare the two clips. Say where the warmth came from.
+  *Parent says:* Where did the heat come from? Did anything burn or light a fire?  
+  *Child mode:* Compare the two clips. Say where the heat came from.
   - Ask: Where did the heat in the clip come from? (good: From the bending, since the motion of your hand was turned into heat in the metal.; A moon is stretched and squeezed by gravity again and again, and its inside is warmed in the same way.)
   - Think: A moon is stretched by Jupiter's pull and squeezed again and again. What would happen to its inside if the stretching stopped?
 ### a3 · Volcano or impact? Sort the clues from Lonar (20 min)
@@ -715,7 +715,7 @@ Imran had found a flat stone and was about to skim it. He looked at the green wa
 - If you live in or near Maharashtra, ask about Lonar Lake in Buldhana district. Its crater is round and 1.8 kilometres wide, and its water is salty. If you visit, stay on the paths and ask a guide.
 - In a road cutting or quarry on the Deccan plateau, look at the layers in the rock. The flat-topped hills near Mahabaleshwar are built of layers of lava, each one a flow from a volcano that erupted 6.6 crore years ago.
 - Watch a crow on a wire or a pigeon on a roof. Notice her feet and her way of standing. Birds are the dinosaurs that survived.
-- Drop a cricket ball or a stone onto a patch of sand at a playground, from a low height. Notice the round dent and the raised rim of sand, even when you throw it at a slant.
+- Drop a cricket ball onto a patch of sand at a playground, from a low height, with nobody close by. Notice the round dent and the raised rim of sand. A ball rolled in at a slant should leave a nearly round dent too.
 
 ## Open questions
 - **How much of the extinction 6.6 crore years ago was caused by the asteroid, and how much by the Deccan volcanoes?** Both happened within the same few lakh years. Rocks that old can be dated only to within some tens of thousands of years, so the exact order of the largest eruptions, the impact and the dying is hard to fix. Better dating of the lava in India is under way.
