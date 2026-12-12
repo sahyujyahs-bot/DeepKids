@@ -371,13 +371,6 @@ function lifeQueue(id) {
   commit();
   renderSheet();
 }
-// one topic of an interest: its name opens it, and a started one has a Finish button
-function intUnit(u, going) {
-  const open = u.k.startsWith("unit|")
-    ? `data-act="fxopen" data-u="${esc(u.k.slice(5))}"`
-    : `data-act="chapter" data-k="${esc(u.k)}"`;
-  return `<div class="intu ${subjClass(u.subj)} ${going ? "going" : "done"}"><button class="plain" ${open}><i>${going ? "" : "✓"}</i><span>${esc(chT(u))}</span></button>${going ? `<button class="btn sm" ${open}>Finish</button>` : ""}</div>`;
-}
 /* Profile: everything about the family in one place. The hub lists its parts (ui.prof says which is open); it opens
    from the four-square button at the top and from the face at the top of Progress */
 const PROF = {

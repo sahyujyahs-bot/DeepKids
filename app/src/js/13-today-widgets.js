@@ -135,7 +135,7 @@ function uwStay(slot, day, pick, ok) {
 // two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
 function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
   const fresh = uwPicksFresh(day, first),
-    // a unit that was started comes back every day, in the first place, until it is finished or turned down
+    // a unit that was started comes back every day, in the first places, until it is finished or turned down
     going = uwGoingIds().filter((id) => !uxNo().includes(id)),
     out = [];
   for (let i = 0; i < 2; i++) {
@@ -143,7 +143,7 @@ function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
       "u" + i,
       day,
       () =>
-        (i === 0 && going[0] ? { id: going[0], why: "You started this. Finish it" } : null) ||
+        (going[i] ? { id: going[i], why: "You started this. Finish it" } : null) ||
         fresh.find((x) => !out.some((o) => o.id === x.id)),
       (x) =>
         DATA.units?.[x.id] &&
@@ -182,15 +182,6 @@ const uwGoingIds = () =>
   Object.keys(DATA.units || {})
     .filter((id) => uwState(id) === "learning")
     .sort((a, b) => uwTime(b) - uwTime(a));
-function uwFinish() {
-  const g = uwGoingIds();
-  return g.length
-    ? `<button class="uw uw-finish k-finish" data-act="tofinish"><span class="eyebrow">Finish what you started</span><b>${g.length} topic${g.length > 1 ? "s" : ""} going</b><span class="xs muted">${g
-        .slice(0, 2)
-        .map((id) => esc(DATA.units[id].title))
-        .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
-    : "";
-}
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
   `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
@@ -431,7 +422,6 @@ function uwWidgets(picks, day = dayNo) {
     ...(now ? dayJokes(1) : []).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
     uwGame(picks, day),
     uwPrepCard(day - dayNo),
-    now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
     uwLens(day),

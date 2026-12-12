@@ -14047,7 +14047,7 @@ function uwStay(slot, day, pick, ok) {
 // two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
 function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
   const fresh = uwPicksFresh(day, first),
-    // a unit that was started comes back every day, in the first place, until it is finished or turned down
+    // a unit that was started comes back every day, in the first places, until it is finished or turned down
     going = uwGoingIds().filter((id) => !uxNo().includes(id)),
     out = [];
   for (let i = 0; i < 2; i++) {
@@ -14055,7 +14055,7 @@ function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
       "u" + i,
       day,
       () =>
-        (i === 0 && going[0] ? { id: going[0], why: "You started this. Finish it" } : null) ||
+        (going[i] ? { id: going[i], why: "You started this. Finish it" } : null) ||
         fresh.find((x) => !out.some((o) => o.id === x.id)),
       (x) =>
         DATA.units?.[x.id] &&
@@ -14094,15 +14094,6 @@ const uwGoingIds = () =>
   Object.keys(DATA.units || {})
     .filter((id) => uwState(id) === "learning")
     .sort((a, b) => uwTime(b) - uwTime(a));
-function uwFinish() {
-  const g = uwGoingIds();
-  return g.length
-    ? `<button class="uw uw-finish k-finish" data-act="tofinish"><span class="eyebrow">Finish what you started</span><b>${g.length} topic${g.length > 1 ? "s" : ""} going</b><span class="xs muted">${g
-        .slice(0, 2)
-        .map((id) => esc(DATA.units[id].title))
-        .join(" · ")}</span><span class="xs muted">Open the list</span></button>`
-    : "";
-}
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
   `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
@@ -14343,7 +14334,6 @@ function uwWidgets(picks, day = dayNo) {
     ...(now ? dayJokes(1) : []).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
     uwGame(picks, day),
     uwPrepCard(day - dayNo),
-    now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
     uwLens(day),
@@ -16312,7 +16302,9 @@ function finishList() {
   ];
 }
 function goingView() {
-  const L = bySubj([...lessonsGoing(), ...workItems().filter((x) => x.state === "going")]),
+  // a started unit is not listed here: it comes back in its subject's lesson time until it is finished. This list holds the
+  // projects, worksheets, experiments and the like that were started and not finished
+  const L = bySubj(workItems().filter((x) => x.state === "going")),
     ex = (S.exps || []).filter((e) => !e.closed);
   const Q = S.qzopen?.run;
   let h =
@@ -16321,7 +16313,7 @@ function goingView() {
       : "") +
     grouped(
       L,
-      "Nothing started yet. When you start a lesson, worksheet, quiz or project, it stays here until it's finished.",
+      "Nothing started yet. When you start a project, experiment, worksheet or quiz, it stays here until it's finished.",
       (x) => taskRow(x),
     );
   if (ex.length)
@@ -18197,13 +18189,6 @@ function lifeQueue(id) {
   commit();
   renderSheet();
 }
-// one topic of an interest: its name opens it, and a started one has a Finish button
-function intUnit(u, going) {
-  const open = u.k.startsWith("unit|")
-    ? `data-act="fxopen" data-u="${esc(u.k.slice(5))}"`
-    : `data-act="chapter" data-k="${esc(u.k)}"`;
-  return `<div class="intu ${subjClass(u.subj)} ${going ? "going" : "done"}"><button class="plain" ${open}><i>${going ? "" : "✓"}</i><span>${esc(chT(u))}</span></button>${going ? `<button class="btn sm" ${open}>Finish</button>` : ""}</div>`;
-}
 /* Profile: everything about the family in one place. The hub lists its parts (ui.prof says which is open); it opens
    from the four-square button at the top and from the face at the top of Progress */
 const PROF = {
@@ -18661,9 +18646,9 @@ function onTrackView() {
 }
 // Progress → Overview: what was started and is not finished yet, each with a Finish button
 function startedSec() {
-  const U = S.subjects.flatMap((s) => plannedUnits(s).filter((u) => statusOf(u.k) === "learning"));
+  const U = workItems().filter((x) => x.state === "going");
   return U.length
-    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="card intlist">${U.map((u) => intUnit(u, true)).join("")}</div>`}</section>`
+    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col" style="gap:8px">${U.map((x) => taskRow(x)).join("")}</div>`}</section>`
     : "";
 }
 function viewJourneyTabs() {

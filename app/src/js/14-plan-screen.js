@@ -664,7 +664,9 @@ function finishList() {
   ];
 }
 function goingView() {
-  const L = bySubj([...lessonsGoing(), ...workItems().filter((x) => x.state === "going")]),
+  // a started unit is not listed here: it comes back in its subject's lesson time until it is finished. This list holds the
+  // projects, worksheets, experiments and the like that were started and not finished
+  const L = bySubj(workItems().filter((x) => x.state === "going")),
     ex = (S.exps || []).filter((e) => !e.closed);
   const Q = S.qzopen?.run;
   let h =
@@ -673,7 +675,7 @@ function goingView() {
       : "") +
     grouped(
       L,
-      "Nothing started yet. When you start a lesson, worksheet, quiz or project, it stays here until it's finished.",
+      "Nothing started yet. When you start a project, experiment, worksheet or quiz, it stays here until it's finished.",
       (x) => taskRow(x),
     );
   if (ex.length)
