@@ -114,6 +114,7 @@ window.DK_CONFIG = {
 };
 ''')
 
+FIRSTWELCOME = json.load(open(os.path.join(ROOT, 'app/content/welcome.json')))[0][0]  # the first welcome picture is fetched while the page loads
 index = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -122,6 +123,8 @@ index = f'''<!doctype html>
 <meta name="theme-color" content="#FFF6EC">
 <meta name="description" content="Homeschooling in India, Classes 1 to 5: a daily plan, lessons and free printable worksheets for children aged 6 to 10. NCERT, Cambridge and NIOS. Free for the first week.">
 <link rel="canonical" href="https://app.deepkids.in/">
+<link rel="preload" as="image" href="/media/ui/{FIRSTWELCOME}.jpg">
+<link rel="preload" as="fetch" href="/welcome.json" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DeepKids Gurukul">
 <meta property="og:title" content="DeepKids Gurukul: the homeschooling app for Indian families">
@@ -209,6 +212,10 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: no-cache
 /config.js
   Cache-Control: no-cache
+/media/ui/*
+  Cache-Control: public, max-age=86400
+/welcome.json
+  Cache-Control: public, max-age=3600
 /app.js
   Cache-Control: public, max-age=31536000, immutable
 /data*.json

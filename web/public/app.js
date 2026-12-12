@@ -414,7 +414,8 @@ const ICONS = {
     '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
-  dislike: '<path d="M17 3.5h3v10h-3M17 13.5l-4 7a2.4 2.4 0 0 1-2-2.4v-3H6a2 2 0 0 1-2-2.3l1.2-7A2 2 0 0 1 7.2 3.5H17"/>',
+  dislike:
+    '<path d="M17 3.5h3v10h-3M17 13.5l-4 7a2.4 2.4 0 0 1-2-2.4v-3H6a2 2 0 0 1-2-2.3l1.2-7A2 2 0 0 1 7.2 3.5H17"/>',
   bell: '<path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/>',
   heart:
     '<path d="M12 20.3S3.6 15 3.6 8.9C3.6 6.2 5.7 4.2 8.2 4.2c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.6 2 4.6 4.7 0 6.1-8.4 11.4-8.4 11.4z"/>',
@@ -7445,6 +7446,7 @@ const fxSt = () => {
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit
+  FXDIRECT = false, // opened straight into one part (a game from Today): Back leaves the unit, not to its front page
   FXSHEET = null, // the sheet a unit was opened from on a big screen, which closing the unit brings back
   FXU = null,
   FXPU = {},
@@ -7744,7 +7746,7 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
-  FXSI >= 0 ? fxMap() : fxClose(true);
+  FXSI >= 0 && !FXDIRECT ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
 function fxShow(html) {
@@ -8515,6 +8517,7 @@ async function fxOpen(id, straightIn, from, part) {
       FXALL.sections.findIndex((x) => x.id === sec),
       FXALL.filter((c) => c.sec === sec).findIndex((c) => c.key === part),
     );
+    FXDIRECT = true;
   } else if (straightIn) {
     const n = fxProgress(id).next,
       pos = fxSt().pos[id];
@@ -8671,7 +8674,7 @@ function fxDraw(open, cards) {
       [, , kc, ki] = fxKC(s.kind),
       head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
     return i === open
-      ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button><div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
+      ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
   };
   const d =
@@ -8713,6 +8716,7 @@ function fxHoldRow(row, place) {
 }
 // the unit's page with every part folded; after folding a part away, its row stays where it was
 function fxMap() {
+  FXDIRECT = false;
   const was = FXSI,
     place = fxRowTop(was);
   FXSI = -1;
@@ -8819,6 +8823,7 @@ function fxGo(si, ci) {
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
 function fxClose(back) {
   FXPUSHED = false;
+  FXDIRECT = false;
   clearInterval(FXTICK);
   save();
   voxCtl("stop");
@@ -9182,7 +9187,12 @@ function fxClick(e) {
   // a link to another unit opens it; its Back button returns here
   if (a === "like") {
     likeToggle("unit|" + u.id);
-    return fxDraw(-1, "");
+    // both hearts (the unit's top and the open part's bar) change in place: the family stays where they are
+    document.querySelectorAll('#fxDlg [data-fx="like"]').forEach((h) => {
+      h.setAttribute("aria-pressed", likeOn("unit|" + u.id));
+      h.setAttribute("aria-label", (likeOn("unit|" + u.id) ? "Liked: " : "Like: ") + u.title);
+    });
+    return;
   }
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   // a thing to make that goes with the unit: the unit closes and the Stream opens on it
@@ -9414,9 +9424,9 @@ const lessonPic = (u) => {
 };
 const firstSentence = (t) => String(t || "").split(/(?<=[.?!])\s/)[0];
 // one card for a unit or lesson in the Library: its picture, title and first line, its board chapter as a small tag,
-// a line of short facts (html), a button on the side (side) and a line under it (foot)
-const unitCard = ({ act, pic, title, gist, tag, facts, side = "", foot = "", locked }) =>
-  `<div class="fxucard${locked ? " locked" : ""}"><button class="fxopenbtn" ${act}><img src="${esc(pic)}" alt="" loading="lazy"><span class="fxuc"><b>${esc(title)}</b>${locked ? ' <span class="lk">🔒</span>' : ""}${gist ? `<span class="fxgist">${esc(gist)}</span>` : ""}${tag ? `<span class="fxtag">${esc(tag)}</span>` : ""}${facts.some(Boolean) ? `<span class="fxfacts">${facts.filter(Boolean).join(" · ")}</span>` : ""}</span></button>${side}${foot ? `<div class="fxfoot xs">${foot}</div>` : ""}</div>`;
+// a line of short facts (html), a button on the side (side) and a line under it (foot); `like` is the key its heart is for
+const unitCard = ({ act, pic, title, gist, tag, facts, side = "", foot = "", locked, like = "" }) =>
+  `<div class="fxucard${locked ? " locked" : ""}">${like ? likeBtn(like, title) : ""}<button class="fxopenbtn" ${act}><img src="${esc(pic)}" alt="" loading="lazy"><span class="fxuc"><b>${esc(title)}</b>${locked ? ' <span class="lk">🔒</span>' : ""}${gist ? `<span class="fxgist">${esc(gist)}</span>` : ""}${tag ? `<span class="fxtag">${esc(tag)}</span>` : ""}${facts.some(Boolean) ? `<span class="fxfacts">${facts.filter(Boolean).join(" · ")}</span>` : ""}</span></button>${side}${foot ? `<div class="fxfoot xs">${foot}</div>` : ""}</div>`;
 // the first board chapter of a list ([{b, ref}]) in a few words ("NCERT Class 3 Ch 7"), the family's own board first
 const shortRef = (refs) => {
   const r = refs.find((x) => boardsOn().includes(x.b)) || refs[0];
@@ -9452,6 +9462,7 @@ const fxUnitBtns = (L) => {
       inPlan = (S.extra?.[s] || []).includes(k) || !!planned[s]?.has(k),
       q = `data-act="fxq" data-s="${s}" data-k="${esc(k)}"`;
     return unitCard({
+      like: k,
       act: `data-act="fxopen" data-u="${esc(x.id)}"`,
       pic: unitPic(x.id),
       title: x.title,
@@ -10052,8 +10063,20 @@ function lensList(inStreams) {
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
 function uwLens(day = dayNo) {
-  const P = lensLeft(),
-    [L, m] = P[uwSeed(day) % Math.max(1, P.length)] || [];
+  const at = ([L, m]) => lensKey(L, m),
+    key = uwStay(
+      "lens",
+      day,
+      () => {
+        const P = lensLeft(),
+          liked = P.filter((x) => likeOn(at(x))),
+          from = liked.length ? liked : P;
+        const one = from[uwSeed(day) % Math.max(1, from.length)];
+        return one ? at(one) : null;
+      },
+      (k) => lensLeft().some((x) => at(x) === k),
+    ),
+    [L, m] = lensLeft().find((x) => at(x) === key) || [];
   return L
     ? uwTried(
         "k-warm",
@@ -10126,6 +10149,7 @@ function combinedCard(e) {
     nu = (e.units || []).length,
     n = u.c?.p?.days?.length;
   return unitCard({
+    like: u.k,
     act: `data-act="chapter" data-k="${esc(u.k)}"`,
     pic: unitPic((e.units || []).find((x) => DATA.units?.[x.id]?.pic)?.id || u.subj),
     title: u.title,
@@ -10300,13 +10324,14 @@ const LIBT = [
   ["mine", "Notes"],
   ["lens", "Lens"],
   ["liked", "Liked"],
+  ["disliked", "Disliked"],
 ];
 // The Library shows four tabs; the small switch under a tab moves between its sections.
 const LIBTABS = [
   [
     "Knowledge Base",
-    ["topics", "games", "research", "lens", "liked"],
-    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted",
+    ["topics", "games", "research", "lens", "liked", "disliked"],
+    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
   ],
   [
     "HomeShelf",
@@ -10360,8 +10385,8 @@ const shelfFor = (u) =>
       (DATA.units?.[u.k.slice(5)]?.games || []).some((g) => shelfNorm(g.t.split(":")[0]) === shelfNorm(i.name)) ||
       (i.chapters || []).includes(u.k) ||
       (i.concepts || []).some((c) => (RCON[c]?.chapters || []).includes(u.k)) ||
-      (!i.chapters?.length &&
-        !i.concepts?.length &&
+      // a thing whose box was read keeps matching by its name as well as by what the box said
+      ((i.photoRead || (!i.chapters?.length && !i.concepts?.length)) &&
         [...shelfWords(i.name)].some((w) => !SHELF_SKIP.has(w) && shelfWords(u.title).has(w))),
   );
 function invCard() {
@@ -10420,6 +10445,19 @@ function invLocal(text) {
       keep: true,
     }));
 }
+// what the AI said about a thing the family owns, cut down to what we keep: its details, and the lessons and ideas it goes with
+function invClean(x) {
+  const valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+  return {
+    name: String(x.name || "").slice(0, 80),
+    by: String(x.by || "").slice(0, 60),
+    kind: String(x.kind || "").slice(0, 40),
+    ages: String(x.ages || "").slice(0, 10),
+    note: String(x.note || "").slice(0, 160),
+    chapters: (x.chapters || []).filter((k) => valid.has(k)).slice(0, 4),
+    concepts: (x.concepts || []).filter((c) => RCON[c]).slice(0, 3),
+  };
+}
 async function runInvSort() {
   const ta = document.getElementById("invText"),
     text = (ta?.value || "").trim(),
@@ -10455,21 +10493,10 @@ Message:
   try {
     const opt = { modelTier: "quick", cache: false };
     if (D_.files?.length) opt.images = D_.files;
-    const r = await SAMPLE.json(prompt, opt),
-      valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
+    const r = await SAMPLE.json(prompt, opt);
     D_.items = (Array.isArray(r?.items) ? r.items : [])
       .filter((x) => x && x.name)
-      .map((x) => ({
-        name: String(x.name).slice(0, 80),
-        cat: CATS[x.cat] ? x.cat : "other",
-        by: String(x.by || "").slice(0, 60),
-        kind: String(x.kind || "").slice(0, 40),
-        ages: String(x.ages || "").slice(0, 10),
-        note: String(x.note || "").slice(0, 160),
-        chapters: (x.chapters || []).filter((k) => valid.has(k)).slice(0, 4),
-        concepts: (x.concepts || []).filter((c) => RCON[c]).slice(0, 3),
-        keep: true,
-      }));
+      .map((x) => ({ ...invClean(x), cat: CATS[x.cat] ? x.cat : "other", keep: true }));
     if (!D_.items.length) D_.err = "We couldn't find anything in that. Try listing titles.";
     sfx(D_.items.length ? "ok" : "no");
   } catch (e) {
@@ -10498,10 +10525,14 @@ function thingCover(i) {
 }
 function shelfThing(i, use) {
   const L = (use[i.id] || []).slice().sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    pic = i.img ? "Change picture" : "Add a picture",
+    pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
-  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label></div>
-    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}</div>
+  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
+    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}${ui.readingBox?.[i.id] ? `<p class="xs muted">Reading the box…</p>` : ""}${
+      (i.imgs?.length || 0) > 1
+        ? `<span class="thingpics">${i.imgs.map((m, n) => `<span class="thingph"><img src="${esc(m)}" alt=""><button class="plain" data-act="invpicdel" data-i="${esc(i.id)}" data-n="${n}" aria-label="Remove photo ${n + 1} of ${esc(i.name)}">${icon("close")}</button></span>`).join("")}</span>`
+        : ""
+    }</div>
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
     <details class="thingl"><summary class="link pointer">Lessons that use it · ${L.length}</summary>${
       L.length
@@ -10570,12 +10601,52 @@ async function shrinkPhoto(file, max) {
   c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
   return c.toDataURL("image/jpeg", 0.7);
 }
-// the family's own photo of a thing, kept with it
-async function invPicture(id, file) {
-  const img = await shrinkPhoto(file, 320),
+// the family's own photos of a thing (the box from several sides), kept small with it. When AI is on, the photos are read
+// at once, for what the thing is, who it is for, what it teaches and which lessons it goes with
+async function invPicture(id, files) {
+  const F = [...files].slice(0, 6),
+    thumbs = await Promise.all(F.map((f) => shrinkPhoto(f, 320))),
     i = (S.inv || []).find((x) => x.id === id);
   if (!i) return;
-  i.img = img;
+  i.imgs = [...(i.imgs || []), ...thumbs].slice(0, 6);
+  i.img = i.imgs[0];
+  commit();
+  if (SAMPLE && IMGOK) invReadBox(id, F);
+  else toast("Photos saved. Reading them to match more lessons uses AI credits");
+}
+async function invReadBox(id, files) {
+  const find = () => (S.inv || []).find((x) => x.id === id);
+  if (!find()) return;
+  (ui.readingBox = ui.readingBox || {})[id] = 1;
+  render();
+  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
+Give: "name" (the real title or product name, as printed), "by" (maker, publisher or author, else ""), "kind" (e.g. board game, science kit, picture book), "ages" (the age on the box, like "8+", else ""), "note" (one plain sentence: what it is, how many play, what a child learns from it), "chapters" (keys of up to 4 lessons it truly helps with, from the list) and "concepts" (up to 3 ideas, only if they truly fit).
+Never invent what you can't read; if unsure leave a field "".
+Chapters (key = label):
+${invContext()}
+Reply with only JSON: {"name":"","by":"","kind":"","ages":"","note":"","chapters":[],"concepts":[]}`;
+  try {
+    const r = await SAMPLE.json(prompt, { modelTier: "quick", cache: false, images: files }),
+      x = invClean(r || {}),
+      i = find();
+    if (i) {
+      i.by = i.by || x.by;
+      i.kind = i.kind || x.kind;
+      i.ages = i.ages || x.ages;
+      i.note = x.note || i.note;
+      i.photoRead = 1;
+      i.chapters = [...new Set([...(i.chapters || []), ...x.chapters])];
+      i.concepts = [...new Set([...(i.concepts || []), ...x.concepts])];
+      toast(
+        x.chapters.length
+          ? `Read the box: it goes with ${x.chapters.length} more lesson${x.chapters.length > 1 ? "s" : ""}`
+          : "Read the box",
+      );
+    }
+  } catch (e) {
+    toast(aiError(e), 4500);
+  }
+  delete ui.readingBox[id];
   commit();
 }
 const RTYPE = {
@@ -10786,10 +10857,24 @@ function plansTab(u) {
    <h3>Full plans</h3>${O.full.map(card).join("")}
    <h3>Short plans · about 30 minutes</h3>${O.busy.map((o, i) => card(o, i + 3)).join("")}`;
 }
+// what a search is looking for: its words, without the little words of a question ("what do we use … for?"), which
+// would otherwise match half of every lesson
+const SEARCHSKIP = new Set(
+  "what whats how why when where who which the and for are was were can could does did you your use used using with from this that these those into about have has not but its our out all any".split(
+    " ",
+  ),
+);
+const searchWords = (q) =>
+  String(q)
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w.length > 2 && !SEARCHSKIP.has(w));
+// the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
+const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
 function topicHits(q) {
   q = q.trim().toLowerCase();
   if (!q) return [];
-  const words = q.split(/\s+/).filter((w) => w.length > 2);
+  const words = searchWords(q);
   const chapterBoards = ["ncert", "cambridge", "nios", "combined"];
   return allUnits()
     .filter((u) => !chapterBoards.includes(u.board) || (onBoardTrack() && boardsOn().includes(u.board)))
@@ -10806,7 +10891,7 @@ function topicHits(q) {
         ).toLowerCase();
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
-        if (hay.includes(w)) sc++;
+        if (startsWord(hay, w)) sc++;
       });
       if (u.title.toLowerCase().includes(q)) sc += 5;
       return { u, sc };
@@ -11223,6 +11308,7 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
+  if (t === "disliked") h += dislikedTab();
   if (t === "lens") h += lensList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
@@ -11466,6 +11552,14 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
+  invpicdel(b, e, a, k) {
+    const i = (S.inv || []).find((x) => x.id === b.dataset.i);
+    if (!i?.imgs) return;
+    i.imgs = i.imgs.filter((m, n) => n !== +b.dataset.n);
+    i.img = i.imgs[0] || "";
+    sfx("flip");
+    commit();
+  },
   invdel(b, e, a, k) {
     S.inv = (S.inv || []).filter((i) => i.id !== b.dataset.i);
     sfx("flip");
@@ -11502,20 +11596,96 @@ const likedUnits = () =>
     .filter(([k]) => k.startsWith("unit|") && DATA.units?.[k.slice(5)])
     .sort((a, b) => (a[1] < b[1] ? 1 : -1))
     .map(([k]) => k.slice(5));
-// Library > Liked: everything hearted, kept together
+// What a heart or a "not for me" points at, whichever track it was given on: its title, what kind of thing it is and
+// the button that opens it. Keys: unit|id, paper|id or paper:id, game|unit|game or game:unit|game, make:id, lens:..., triv:pack
+const LIKEKINDS = { game: "Games", make: "Things to make", lens: "Lens moments", triv: "Trivia" };
+function keyInfo(k) {
+  const kind = (k.match(/^(unit|paper|game|make|lens|triv)[:|]/) || [])[1],
+    rest = k.slice((kind || "").length + 1);
+  if (kind === "unit") {
+    const u = DATA.units?.[rest];
+    return u && { kind, title: u.title, act: `data-act="fxopen" data-u="${esc(rest)}"` };
+  }
+  if (kind === "game") {
+    const [id, gid] = rest.split("|"),
+      u = DATA.units?.[id],
+      g = u?.games?.find((x) => x.id === gid);
+    return (
+      g && {
+        kind,
+        title: g.t,
+        sub: "from " + u.title,
+        act: `data-act="fxopen" data-u="${esc(id)}" data-part="flow.${esc(gid)}"`,
+      }
+    );
+  }
+  if (kind === "make") {
+    const B = strmItems().find((x) => x.id === rest);
+    return (
+      B && {
+        kind,
+        title: B.name,
+        sub: "Streams › " + strmOf(B).name,
+        act: `data-act="strmopen" data-id="${esc(B.id)}"`,
+      }
+    );
+  }
+  if (kind === "lens") {
+    for (const L of lensAll()) {
+      const i = L.moments.findIndex((m) => lensKey(L, m) === k);
+      if (i >= 0)
+        return {
+          kind,
+          title: L.moments[i].t,
+          sub: "Learn through " + L.name.toLowerCase(),
+          act: `data-act="lens" data-k="${esc(L.k)}" data-m="${i}"`,
+        };
+    }
+    return null;
+  }
+  if (kind === "triv") {
+    const P = (DATA.trivia || []).find((x) => x.k === rest),
+      l = P && trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1)));
+    return (
+      P && l && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` }
+    );
+  }
+  return null;
+}
+// the one "not for me" control, wherever it is offered: a thumbs-down
+const noBtn = (act, attrs, label) =>
+  `<button class="plain uwic" data-act="${act}" ${attrs} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button>`;
+// a row for one of these: the thing, and a button at its end (the heart to take the like back, or "Bring back")
+const likeRow = (k, end) => {
+  const I = keyInfo(k);
+  return I
+    ? `<div class="row likerow"><button class="plain irow" ${I.act}><b>${esc(I.title)}</b>${I.sub ? `<span class="xs muted">${esc(I.sub)}</span>` : ""}</button>${end}</div>`
+    : "";
+};
+const likeSec = (title, body) => `<section class="sec"><div class="sech"><h3>${title}</h3></div>${body}</section>`;
+// Library > Liked: everything hearted, on any track, kept together
 function likedTab() {
   const L = likeSt(),
     units = likedUnits().map((id) => ({ id })),
     chapters = Object.keys(L)
-      .filter((k) => !k.startsWith("unit|") && !k.startsWith("paper|"))
+      .filter((k) => !/^(unit|paper|game|make|lens|triv)[:|]/.test(k))
       .map((k) => unitBy(k))
       .filter(Boolean),
     papers = rsAll().filter((p) => L["paper|" + p.id]),
-    sec = (title, body) => `<section class="sec"><div class="sech"><h3>${title}</h3></div>${body}</section>`;
-  return units.length || chapters.length || papers.length
-    ? (units.length ? sec("Units", fxUnitBtns(units)) : "") +
+    others = Object.entries(LIKEKINDS)
+      .map(([kind, title]) => [
+        title,
+        Object.keys(L)
+          .filter((k) => k.startsWith(kind + "|") || k.startsWith(kind + ":"))
+          .sort((a, b) => (L[a] < L[b] ? 1 : -1))
+          .map((k) => likeRow(k, likeBtn(k, "this", "inkheart")))
+          .join(""),
+      ])
+      .filter(([, rows]) => rows);
+  return units.length || chapters.length || papers.length || others.length
+    ? (units.length ? likeSec("Units", fxUnitBtns(units)) : "") +
         (chapters.length
-          ? sec(
+          ? likeSec(
               "Chapters",
               chapters
                 .map(
@@ -11525,14 +11695,54 @@ function likedTab() {
                 .join(""),
             )
           : "") +
-        (papers.length ? sec("Research papers", `<div class="rsgrid">${papers.map(rsCard).join("")}</div>`) : "")
-    : `<section class="sec"><div class="card"><p class="sm">Nothing hearted yet. Tap the heart on a unit, a chapter or a research paper and it is kept here.</p></div></section>`;
+        (papers.length ? likeSec("Research papers", `<div class="rsgrid">${papers.map(rsCard).join("")}</div>`) : "") +
+        others.map(([title, rows]) => likeSec(title, rows)).join("")
+    : `<section class="sec"><div class="card"><p class="sm">Nothing hearted yet. Tap the heart on a unit, a game, a thing to make, a paper or anything on Today and it is kept here.</p></div></section>`;
 }
+// Library > Disliked: everything marked "not for me", on any track. It is not offered again until it is brought back
+const dislikedKeys = () => [...uxNo().map((id) => "unit|" + id), ...Object.keys(triedSt().no || {})];
+function dislikedTab() {
+  const keys = dislikedKeys(),
+    back = (k) => `<button class="btn soft sm" data-act="undislike" data-k="${esc(k)}">Bring back</button>`,
+    units = keys.filter((k) => k.startsWith("unit|")),
+    papers = keys
+      .filter((k) => k.startsWith("paper:"))
+      .map((k) => rsAll().find((p) => p.id === k.slice(6)))
+      .filter(Boolean),
+    others = Object.entries(LIKEKINDS)
+      .map(([kind, title]) => [
+        title,
+        keys
+          .filter((k) => k.startsWith(kind + ":"))
+          .map((k) => likeRow(k, back(k)))
+          .join(""),
+      ])
+      .filter(([, rows]) => rows),
+    unitRows = units.map((k) => likeRow(k, back(k))).join("");
+  return unitRows || papers.length || others.length
+    ? (unitRows ? likeSec("Units", unitRows) : "") +
+        (papers.length
+          ? likeSec(
+              "Research papers",
+              papers
+                .map(
+                  (p) => `<div class="row likerow"><b class="grow">${esc(p.title)}</b>${back("paper:" + p.id)}</div>`,
+                )
+                .join(""),
+            )
+          : "") +
+        others.map(([title, rows]) => likeSec(title, rows)).join("")
+    : `<section class="sec"><div class="card"><p class="sm">Nothing here yet. Tap the thumbs-down on a card on Today and it is kept here, and not offered again.</p></div></section>`;
+}
+// what a chapter or research paper open as a sheet or a page is hearted as
+const sheetLikeKey = () => {
+  const m = ui.sheet?.mode;
+  return m === "chapter" ? ui.sheet.k : m === "paper" ? "paper|" + ui.sheet.p : "";
+};
 // a chapter or paper open in the sheet shows its heart beside the read-aloud button
 function sheetLike() {
   const ex = document.getElementById("sheetExtra"),
-    m = ui.sheet?.mode,
-    key = m === "chapter" ? ui.sheet.k : m === "paper" ? "paper|" + ui.sheet.p : "";
+    key = sheetLikeKey();
   ex?.querySelector(".likebtn")?.remove();
   if (ex && key) ex.insertAdjacentHTML("beforeend", likeBtn(key, "this", "inkheart"));
 }
@@ -11540,6 +11750,13 @@ Object.assign(ACT, {
   like(b) {
     likeToggle(b.dataset.k);
     if (ui.sheet) renderSheet();
+  },
+  undislike(b) {
+    const k = b.dataset.k;
+    if (k.startsWith("unit|")) S.ux.no = uxNo().filter((id) => id !== k.slice(5));
+    else delete triedSt().no[k];
+    sfx("ok");
+    commit();
   },
 });
 
@@ -11694,26 +11911,48 @@ const liveItems = () =>
     .map(liveItem);
 // lessons already written on request that fit what was searched
 function liveHits(q) {
-  const w = q
-    .toLowerCase()
-    .split(/\s+/)
-    .filter((x) => x.length > 2);
+  const w = searchWords(q);
   return Object.values(S.live || {}).filter(
-    (L) => !L.full && w.some((x) => (L.q + " " + L.title).toLowerCase().includes(x)),
+    (L) => !L.full && w.some((x) => startsWord((L.q + " " + L.title).toLowerCase(), x)),
   );
 }
 function liveRow(L) {
   return `<div class="findrow"><div class="topic ${subjClass(L.subj)}"><div class="trow"><span class="no">✎</span><span style="min-width:0;flex:1;overflow-wrap:anywhere"><b>${esc(L.title)}</b><br><span class="xs muted">${SUBJ[L.subj]} · Class ${L.level} · written for you${L.done ? " · done" : ""}</span></span></div></div><div class="row"><button class="btn xs accent" data-act="flive" data-id="${esc(L.id)}">${L.done ? "Open again" : "Do it now"}</button></div></div>`;
 }
 // what the search shows when nothing in DeepKids matches: the offer, the writing animation, or what went wrong
+// What the web says about a search no lesson matches: up to three pages found by Brave Search on the server (no AI, strict
+// safe search, signed-in families). Asked once per search and kept for the session; the page is drawn again when they arrive.
+function webAnswer(q) {
+  const A = (ui.webans = ui.webans || {}),
+    k = q.toLowerCase();
+  if (!(k in A) && window.DK_PLATFORM?.websearch) {
+    A[k] = "loading";
+    window.DK_PLATFORM.websearch(q)
+      .then(
+        (r) => (A[k] = r?.results || []),
+        () => (A[k] = []),
+      )
+      .then(() => {
+        if ((ui.fq || ui.libq || "").trim().toLowerCase() === k) render();
+      });
+  }
+  const R = A[k];
+  if (R === "loading") return `<p class="xs muted">Looking on the web…</p>`;
+  return Array.isArray(R) && R.length
+    ? `<section class="card webans"><span class="eyebrow">From the web · found without AI</span>${R.map(
+        (r) =>
+          `<a class="webrow" href="${esc(r.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(r.title)}</b><span class="sm">${esc(r.snippet)}</span><span class="xs muted">${esc(r.site)}</span></a>`,
+      ).join("")}<p class="xs muted">Pages open in their own tab. Best read with a grown-up.</p></section>`
+    : "";
+}
 function liveCard(q) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="h5">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
   const asked = (S.askedLesson || {})[q.toLowerCase()];
-  return `<p class="sm">Nothing on “${esc(q)}” yet.</p>${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}<div class="row">${
+  return `<p class="sm">Nothing on “${esc(q)}” yet.</p>${webAnswer(q)}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}<div class="row"><button class="btn sm accent" data-act="iamask" data-q="${esc(q)}">Talk about it with IAm</button>${
     SAMPLE
-      ? `<button class="btn sm accent" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
-      : lockBtn("topic", "btn sm accent", "Write this lesson for me")
+      ? `<button class="btn sm line" data-act="fgen" data-q="${esc(q)}">Write this lesson for me</button>`
+      : lockBtn("topic", "btn sm line", "Write this lesson for me")
   }${
     asked
       ? ""
@@ -12086,7 +12325,7 @@ function rsScore(p) {
 }
 const rsForYou = () =>
   rsAll()
-    .filter((p) => !rsSt().read[p.id])
+    .filter((p) => !rsSt().read[p.id] && !triedSt().no["paper:" + p.id])
     .sort((a, b) => rsScore(b) - rsScore(a));
 // the units a paper links to that are in the app (its topics)
 const rsUnits = (p) => (p?.topics || []).map((t) => unitBy("unit|" + t)).filter(Boolean);
@@ -13086,7 +13325,7 @@ const triedDone = (k) => !!triedSt().done[k];
 const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
 const triedRow = (k, did) =>
-  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${triedDone(k) ? "" : `<button class="link sm" data-act="triedno" data-k="${esc(k)}">Not for me</button>`}</div>`;
+  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${likeBtn(k, did, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, did)}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
@@ -13144,7 +13383,9 @@ const strmLevelBar = (lv) =>
 // where the child is in Streams, as a trail: Streams > a stream > its level > the activity (each but the last is a button)
 function strmTrail() {
   const B = strmItems().find((b) => b.id === ui.strmOpen),
-    now = B ? strmOf(B) : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
+    now = B
+      ? strmOf(B)
+      : STREAMS.find((x) => x.k === ui.strm) || (ui.strm === "trivia" ? TRIVIA : ui.strm === "lens" ? LENSCARD : null),
     top = { t: "Streams", s: "" };
   if (!now) return [top];
   const key = now.k || ui.strm;
@@ -13214,6 +13455,7 @@ Object.assign(ACT, {
   },
   triedno(b) {
     triedSt().no[b.dataset.k] = today;
+    delete likeSt()[b.dataset.k.replace(/^(game|paper):/, "$1|")]; // turning a thing down takes its heart back
     sfx("flip");
     toast("Okay, we won't suggest that one again");
     commit();
@@ -13297,7 +13539,7 @@ function trivRound() {
     top = `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All trivia</button><h1>${esc(P.name)}</h1>`;
   if (!q)
     return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
-   <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${triedSt().no["triv:" + T.k] ? "" : `<button class="link sm" data-act="triedno" data-k="triv:${T.k}">Not for me</button>`}</div></section>`;
+   <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;
   const done = T.pick != null;
   return `${top}<p class="sm muted">Level ${T.lv} · Question ${T.i + 1} of ${n} · ${T.score} right so far</p></section>
    <section class="sec"><div class="card"><b class="h5">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
@@ -13320,7 +13562,17 @@ function uwTrivia(day = dayNo) {
         trivLevelFor(P, lv) &&
         (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
     ),
-    P = pool[uwSeed(day) % Math.max(1, pool.length)],
+    k = uwStay(
+      "trivia",
+      day,
+      () => {
+        const liked = pool.filter((x) => likeOn("triv:" + x.k)),
+          from = liked.length ? liked : pool;
+        return from[uwSeed(day) % Math.max(1, from.length)]?.k;
+      },
+      (x) => pool.some((q) => q.k === x),
+    ),
+    P = pool.find((q) => q.k === k),
     l = P && trivLevelFor(P, lv);
   return P
     ? uwTried(
@@ -13397,7 +13649,7 @@ function wbToday() {
 const wbCard = () => {
   const p = wbToday();
   return p
-    ? `<div class="uw wbcard k-event"><button class="plain wbopen" data-act="webgo" data-w="${esc(p.id)}"><span class="eyebrow">From around the web · ${esc(p.site)}</span><b>${esc(p.title)}</b><span class="sm">${esc(p.blurb)}</span><span class="xs muted">Opens ${esc(p.site)} in its own tab. Best with a grown-up.</span></button><button class="link xs uwno" data-act="webno" data-w="${esc(p.id)}">Not for me</button></div>`
+    ? `<div class="uw wbcard k-event"><button class="plain wbopen" data-act="webgo" data-w="${esc(p.id)}"><span class="eyebrow">From around the web · ${esc(p.site)}</span><b>${esc(p.title)}</b><span class="sm">${esc(p.blurb)}</span><span class="xs muted">Opens ${esc(p.site)} in its own tab. Best with a grown-up.</span></button>${noBtn("webno", `data-w="${esc(p.id)}"`, p.title)}</div>`
     : "";
 };
 // at the end of a unit
@@ -13786,8 +14038,34 @@ function uwReorder(list) {
     ...list.filter((u) => !at.has(u.k)),
   ];
 }
+// Today keeps what it picked until that is done, turned down or Shuffled, so a heart (or any tap) never reshuffles the cards.
+// A pick is remembered per slot for the day and the Shuffle count; ok(pick) says it still stands
+function uwStay(slot, day, pick, ok) {
+  if (day !== dayNo) return pick();
+  const k = day + "|" + (ui.shuf || 0),
+    St = uxSt(),
+    D = St.stay?.k === k ? St.stay : (St.stay = { k, v: {} }),
+    old = D.v[slot];
+  if (old != null && ok(old)) return old;
+  return (D.v[slot] = pick() ?? null);
+}
 // two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
 function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
+  const fresh = uwPicksFresh(day, first),
+    out = [];
+  for (let i = 0; i < 2; i++) {
+    const p = uwStay(
+      "u" + i,
+      day,
+      () => fresh.find((x) => !out.some((o) => o.id === x.id)),
+      (x) =>
+        DATA.units?.[x.id] && uwState(x.id) === "none" && !uxNo().includes(x.id) && !out.some((o) => o.id === x.id),
+    );
+    if (p) out.push(p);
+  }
+  return out;
+}
+function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
     L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
     out = [];
@@ -13807,7 +14085,7 @@ function uwUnit({ id, why }, i) {
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
   const u = DATA.units[id];
-  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span><div class="row" style="gap:10px;margin-top:4px"><button class="link xs" data-act="uwno" data-u="${esc(id)}">Not for me</button></div></div><button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
 };
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -13825,7 +14103,7 @@ function uwFinish() {
 }
 // every card on Today can be hearted, turned down ("not for me": it leaves Today and a new one comes) or marked done
 const uwTools = (key, label, o = {}) =>
-  `<span class="uwtools">${o.like ? likeBtn(o.like, label) : ""}<button class="plain uwic" data-act="${o.no || "triedno"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Not for me: ${esc(label)}" title="Not for me">${icon("dislike")}</button><button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button></span>`;
+  `<span class="uwtools">${o.like ? likeBtn(o.like, label, o.ink ? "inkheart" : "") : ""}${noBtn(o.no || "triedno", `data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""}`, label)}${o.done === false ? "" : `<button class="plain uwic" data-act="${o.done || "tried"}" data-k="${esc(key)}" ${o.u ? `data-u="${esc(o.u)}"` : ""} aria-label="Done: ${esc(label)}" title="Done">${icon("check")}</button>`}</span>`;
 // a game from one of today's units: opens the game itself, with the unit one step back
 function uwGame(picks, day = dayNo) {
   const gm = (uxSt().game = uxSt().game || {}),
@@ -13839,8 +14117,10 @@ function uwGame(picks, day = dayNo) {
   if (!it) {
     const pool = picks
       .flatMap((p) => (DATA.units?.[p.id]?.games || []).map((g) => ({ u: DATA.units[p.id], g })))
-      .filter((x) => !triedOut("game:" + x.u.id + "|" + x.g.id));
-    it = pool[uwSeed(day) % Math.max(1, pool.length)];
+      .filter((x) => !triedOut("game:" + x.u.id + "|" + x.g.id) && !uxNo().includes(x.u.id));
+    const liked = pool.filter((x) => likeOn("game|" + x.u.id + "|" + x.g.id)),
+      from = liked.length ? liked : pool;
+    it = from[uwSeed(day) % Math.max(1, from.length)];
     if (it) {
       gm[day] = it.u.id + "|" + it.g.id;
       save();
@@ -13849,17 +14129,22 @@ function uwGame(picks, day = dayNo) {
   if (!it) return "";
   const { u, g } = it,
     key = u.id + "|" + g.id;
-  return `<div class="uw uw-game k-games"><button class="plain uwopen" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>${uwTools("game:" + key, g.t, { like: "game|" + key })}</div>`;
+  return `<div class="uw uw-game k-games"><button class="plain uwopen" data-act="fxopen" data-u="${esc(u.id)}" data-part="flow.${esc(g.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>${uwTools("game:" + key, g.t, { like: "game|" + key, ink: true })}</div>`;
 }
 // one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
 function uwNew(day = dayNo) {
   const pool = uwLists().out.filter((id) => !uxSt().skip.includes(uwTopicOf(id)) && uwState(id) === "none");
   if (!pool.length) return "";
-  const id = pool[uwSeed(day) % Math.min(pool.length, 12)],
+  const id = uwStay(
+      "new",
+      day,
+      () => pool[uwSeed(day) % Math.min(pool.length, 12)],
+      (x) => DATA.units?.[x] && uwState(x) === "none" && !uxSt().skip.includes(uwTopicOf(x)) && !uxNo().includes(x),
+    ),
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></span></div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button></span>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: false, u: id, ink: true })}</div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -13872,7 +14157,7 @@ function uwBite() {
 }
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
-  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key })}</div>`;
+  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key, ink: true })}</div>`;
 // the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
 // neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
 function uwMakePool() {
@@ -13893,8 +14178,18 @@ function uwMakePool() {
 }
 // one thing to make from Streams, a different one each day; one that was shown and not made can come back
 function uwMake(day = dayNo) {
-  const pool = uwMakePool(),
-    B = pool[uwSeed(day) % Math.max(1, pool.length)];
+  const id = uwStay(
+      "make",
+      day,
+      () => {
+        const pool = uwMakePool(),
+          liked = pool.filter((x) => likeOn("make:" + x.id)),
+          from = liked.length ? liked : pool;
+        return from[uwSeed(day) % Math.max(1, from.length)]?.id;
+      },
+      (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+    ),
+    B = strmItems().find((x) => x.id === id);
   return B
     ? uwTried(
         "k-project",
@@ -13940,8 +14235,16 @@ function intToday() {
 // one research paper, the closest to their interests; Shuffle moves on to the next
 function uwPaper() {
   const L = rsForYou(),
-    p = L[(ui.shuf || 0) % Math.max(1, L.length)];
-  return p ? `<div class="uw uw-paper k-paper">${rsCard(p)}</div>` : "";
+    id = uwStay(
+      "paper",
+      dayNo,
+      () => L[(ui.shuf || 0) % Math.max(1, L.length)]?.id,
+      (x) => L.some((q) => q.id === x),
+    ),
+    p = L.find((q) => q.id === id);
+  return p
+    ? `<div class="uw uw-paper k-paper">${rsCard(p)}${uwTools("paper:" + p.id, p.title, { like: "paper|" + p.id, done: false })}</div>`
+    : "";
 }
 const DAYLABEL = { refresh: "Refresher", project: "Project", exps: "Check-ins", mynote: "Your notes" };
 // what the plan holds that is not a unit: the refresher, one project, the experiments they check on each day
@@ -14110,6 +14413,7 @@ Object.assign(ACT, {
   },
   uwno(b) {
     uxNo().push(b.dataset.u);
+    delete likeSt()["unit|" + b.dataset.u];
     sfx("flip");
     toast("Okay, we won't suggest that one again");
     commit();
@@ -14441,7 +14745,7 @@ function tRow(it, date, focus) {
       : "";
   const upNext =
     (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${it.n}${it.tot ? " of " + it.tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done" : "Mark done"}: ${esc(it.title)}">${icon("check")}</button>${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? `Session ${it.n}${it.tot ? " of " + it.tot : ""} · ` : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${it.kind === "lesson" && it.u?.k ? likeBtn(it.u.k, chT(it.u), "inkheart") : ""}<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done" : "Mark done"}: ${esc(it.title)}">${icon("check")}</button>${upNext ? upNextActions(it, a, it === focus) : ""}${open ? `<div class="tdet">${itemDetail(it, date, upNext)}</div>` : ""}</div></div>`;
 }
 function timeline(date) {
   const items = dayPlan(date),
@@ -15498,9 +15802,30 @@ const trackName = () => {
             .filter(Boolean)
             .join(", ") || BOARDN[b]);
 };
+// Plan settings: the track, changed right here (no trip back through set-up). The plan is built again from the same choices.
 function trackCard() {
-  const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${S.unschool ? intBox() : bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+  const isB = ["ncert", "cambridge", "nios"].includes(S.board),
+    cur = S.unschool ? "unschool" : isB ? "board" : S.board === "waldorf" ? "waldorf" : "combined",
+    names = { board: "Board", combined: "DeepKids", unschool: "Unschooling" };
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><div class="seg">${Object.entries(names)
+    .map(([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`)
+    .join("")}</div><p class="xs muted">${TRACK_SAY[cur]}</p>${
+    isB
+      ? `<div class="row chips">${[
+          ["ncert", "NCERT / CBSE"],
+          ["cambridge", "Cambridge Primary"],
+          ["nios", "NIOS"],
+        ]
+          .map(([k, n]) => `<button type="button" class="chip" aria-pressed="${S.board === k}" data-act="trackboard" data-b="${k}">${S.board === k ? "✓ " : ""}${n}</button>`)
+          .join("")}</div>`
+      : ""
+  }${S.unschool ? intBox() : bandNote(boardsOn())}</div></section>`;
+}
+// builds the plan again from the same choices with the track (or board) changed, and stays on this page
+function trackApply(d) {
+  ob = { d };
+  obBuild(true);
+  render();
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
@@ -17538,19 +17863,21 @@ const lifeHappened = (text) =>
 function lifeUnitsFor(words, chosen, n, topics) {
   const W = [...words].filter((w) => !SHELF_SKIP.has(w));
   if (!W.length) return [];
-  return lifePool()
-    .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
-    .map((p) => {
-      const x = DATA.units?.[p.k.slice(5)],
-        head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
-        about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
-      return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
-    })
-    // one shared word in a long summary is chance, not a match: it takes a word in the title or topic, or two in the summary
-    .filter((p) => p.n >= 2 && !chosen.some((l) => l.k === p.k))
-    .sort((a, b) => b.n - a.n)
-    .slice(0, n)
-    .map((p) => p.k);
+  return (
+    lifePool()
+      .filter((p) => !topics || topics.includes(DATA.units?.[p.k.slice(5)]?.topic))
+      .map((p) => {
+        const x = DATA.units?.[p.k.slice(5)],
+          head = shelfWords([p.t, x?.topic, x?.subtopic].join(" ")),
+          about = shelfWords([x?.summary?.text, ...(x?.parts || []).map((q) => q[1])].join(" "));
+        return { k: p.k, n: W.filter((w) => head.has(w)).length * 2 + W.filter((w) => about.has(w)).length };
+      })
+      // one shared word in a long summary is chance, not a match: it takes a word in the title or topic, or two in the summary
+      .filter((p) => p.n >= 2 && !chosen.some((l) => l.k === p.k))
+      .sort((a, b) => b.n - a.n)
+      .slice(0, n)
+      .map((p) => p.k)
+  );
 }
 // one slip of the keyboard still matches ("atheletics" is "athletics"): the same but for one letter more, fewer, different or swapped
 const lifeNear = (a, b) => {
@@ -17837,7 +18164,6 @@ function profPlan() {
    <section class="sec">${trackCard()}${dayFitNote()}</section>
    <section class="sec">${subjCard()}</section>
    <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
-   <section class="sec">${head("First day of the plan", "Lessons are planned from this day on. Leave it as it is to begin right away, or pick a later day, for example after a holiday. Nothing is planned before it.")}<div class="card"><div class="field"><label for="sStart">First day</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div></section>
    ${acctLine()}</div>`;
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
@@ -17853,7 +18179,7 @@ function profileView() {
   const wide = WIDEMQ.matches,
     k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
   setSheetTitle(k ? PROF[k][0] : "Profile");
-  if (!k) return profMenu("");
+  if (!k) return `<div class="profnav">${profMenu("")}</div>`;
   const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
@@ -18262,10 +18588,7 @@ function startedSec() {
 function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
-  let h =
-    pageHead(`${kid}'s progress`) +
-    segBar("journey") +
-    `</section>`;
+  let h = pageHead(`${kid}'s progress`) + segBar("journey") + `</section>`;
   if (k === "overview") {
     const o = viewJourney0().replace(
       /<button class="menurow" data-act="(rem|told|track|uploads|school|folder|todo|hist)"[\s\S]*?<\/button>/g,
@@ -20391,9 +20714,9 @@ function accountCard() {
        : ""
    }</section>`;
 }
-function startOnboarding() {
-  ob = {
-    d: JSON.parse(
+// the family's set-up as it stands now, to change a part of it (here, or in Plan settings) and build the plan again
+const obFromPlan = () =>
+  JSON.parse(
       JSON.stringify({
         child: S.child,
         age: S.age,
@@ -20408,8 +20731,9 @@ function startOnboarding() {
         hpd: S.hpd || DEF_HPD,
         mode: S.mode || (S.plus ? "booksplus" : "books"),
       }),
-    ),
-  };
+    );
+function startOnboarding() {
+  ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
     try {
@@ -20462,14 +20786,29 @@ const obTrack = (d) => {
     cur = d.unschool ? "unschool" : isB ? "board" : d.board,
     say = cur === "combined" ? TRACK_SAY.combined + " Recommended." : TRACK_SAY[cur];
   // Waldorf is not offered to new families for now; a family already on it keeps its button
-  return `<div class="field"><span>Choose your track</span><div class="seg">${[
+  const CARD = {
+    board: ["Board", "Follow NCERT, Cambridge or NIOS chapter by chapter, made deeper."],
+    combined: ["DeepKids", "Our own lessons by topic and level, planned for every day. Recommended."],
+    unschool: ["Unschooling", "No fixed timetable. Choose what your child is curious about."],
+  };
+  const cards = `<div class="trackcards">${[
+    ["board", 'data-obtrack="board"'],
+    ["combined", 'data-b="combined" data-way="deep"'],
+    ["unschool", 'data-b="combined" data-way="unschool"'],
+  ]
+    .map(
+      ([k, a]) =>
+        `<button type="button" class="trackcard" aria-pressed="${cur === k}" ${a}><b>${CARD[k][0]}</b><span>${CARD[k][1]}</span></button>`,
+    )
+    .join("")}</div>`;
+  return `<div class="field"><span>Choose your track</span>${cards}<div class="seg trackseg">${[
     ["board", 'data-obtrack="board"', "Board"],
     ["combined", 'data-b="combined" data-way="deep"', "DeepKids"],
     ["unschool", 'data-b="combined" data-way="unschool"', "Unschooling"],
     ...(d.board === "waldorf" ? [["waldorf", 'data-b="waldorf"', "Waldorf"]] : []),
   ]
     .map(([k, a, n]) => `<button type="button" aria-pressed="${cur === k}" ${a}>${n}</button>`)
-    .join("")}</div><span class="xs muted">${say}</span></div>
+    .join("")}</div><span class="xs muted tracksay">${say}</span></div>
     ${
       isB
         ? `<div class="field"><span>Which board?</span><div class="row chips">${[
@@ -20609,12 +20948,31 @@ const obInterests = (d) => {
    )}
    <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
+// wide screens: what has been chosen so far, kept beside the questions
+function obSide(d) {
+  const isB = ["ncert", "cambridge", "nios"].includes(d.board),
+    track = d.unschool ? "Unschooling" : isB ? "Board" : d.board === "combined" ? "DeepKids" : "",
+    day = d.unschool
+      ? "Two topics a day from what your child loves, plus a game, something to make and something new."
+      : isB
+        ? "Your board's chapters, planned day by day, with extra depth, activities and games."
+        : d.board === "combined"
+          ? "Each day: a lesson with its story, an activity or experiment, and a game."
+          : "";
+  return `<span class="eyebrow">Your plan so far</span>
+   <h2 class="obsn">${esc(d.child || "Your child")}${d.age ? ", age " + d.age : ""}</h2>
+   <dl class="obsl"><dt>Track</dt><dd>${track || "Not chosen yet"}</dd>${
+     !d.unschool && d.board && d.board !== "none" ? `<dt>Level</dt><dd>Level ${d.picked?.sci ? d.levels.sci : obCls(d)} in Science</dd>` : ""
+   }${d.unschool && (d.interests || []).length ? `<dt>Curious about</dt><dd>${(d.interests || []).length} picked</dd>` : ""}</dl>
+   ${day ? `<p class="sm"><b>What a day looks like.</b> ${day}</p>` : ""}
+   <p class="sm muted"><b>Why we ask.</b> Age sets the starting level. You can change anything later, any time.</p>`;
+}
 function viewOnboarding() {
   const d = ob.d;
   d.boards = d.boards || (["ncert", "cambridge", "nios"].includes(d.board) ? [d.board] : []);
   d.picked = d.picked || {};
   if (ob.quiz) return fxObQuiz();
-  return `<div class="ob"><h1>Let's plan a year of learning at home</h1>${acctLine()}<div class="field"><label for="obName">Who is learning?</label><input class="inp" id="obName" maxlength="40" value="${esc(d.child || "")}" placeholder="Child's name, like Aarav"></div><div class="field"><span>Age</span><div class="ages">${[5, 6, 7, 8, 9, 10, 11].map((a) => `<button type="button" aria-pressed="${d.age === a}" data-age="${a}">${a}</button>`).join("")}</div></div>${obTrack(d)}${d.unschool ? obInterests(d) : obSubjClass(d)}${fxObNav(`Build my plan${icon("next")}`)}</div>`;
+  return `<div class="ob"><aside class="obside" aria-label="Your plan so far">${obSide(d)}</aside><div class="obmain"><h1>Let's plan a year of learning at home</h1>${acctLine()}<div class="obrow"><div class="field"><label for="obName">Who is learning?</label><input class="inp" id="obName" maxlength="40" value="${esc(d.child || "")}" placeholder="Child's name, like Aarav"></div><div class="field"><span>Age</span><div class="ages">${[5, 6, 7, 8, 9, 10, 11].map((a) => `<button type="button" aria-pressed="${d.age === a}" data-age="${a}">${a}</button>`).join("")}</div></div></div>${obTrack(d)}${d.unschool ? obInterests(d) : obSubjClass(d)}${fxObNav(`Build my plan${icon("next")}`)}</div></div>`;
 }
 // Checks the form, then builds the plan
 function obNext() {
@@ -20657,7 +21015,7 @@ function obNext() {
   );
 }
 // makes the plan from what was chosen, and goes into the app
-function obBuild() {
+function obBuild(stay) {
   const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
@@ -20683,11 +21041,13 @@ function obBuild() {
   Object.assign(S, d, { setup: true, wk1: { ...(S.wk1 || {}), start: S.wk1?.start || today } });
   picks.forEach(addInterest);
   ob = null;
-  tab = "today";
+  if (!stay) tab = "today";
   commit();
   document.querySelector(".building")?.remove();
-  sfx("win");
-  confetti();
+  if (!stay) {
+    sfx("win");
+    confetti();
+  }
   const f = dayFit();
   if (f.n && f.need > f.have)
     setTimeout(
@@ -20893,42 +21253,43 @@ const dayOf = (t) => fmt(iso(new Date(t)));
 const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
 // what a subscription costs, in a few words: "₹299 a month"
 const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
-// the family's plan in a line: the free week, a subscription that renews, one that ends, or none
+// the family's plan in plain words: which day of the free week, when it ends, what is paid and when it renews
 function planSay(P) {
   const sub = P.subscription,
     now = Date.now(),
-    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
-    live = sub && ["active", "authenticated", "pending"].includes(sub.status);
+    left = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
+    day = Math.min(7, Math.max(1, 8 - left)),
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status),
+    price = sub?.inr ? ` · ${priceSay(sub)}` : "";
   if (live && sub.cancel_at_period_end)
-    return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active") return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
+    return `Ends on ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
+  if (live && sub.status === "active") return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
   // a plan switched to: it waits for the day the old one ends
   if (live && sub.status === "authenticated" && sub.current_end)
-    return `${planName(sub.months)} starts ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
-  if (live && days > 0)
-    return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
-  if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
-  return days > 0 ? `Free week: ${days} day${days > 1 ? "s" : ""} left` : "Membership needed";
+    return `${planName(sub.months)} plan${price} starts on ${dayOf(sub.current_end)}`;
+  if (live && left > 0)
+    return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (left > 0) return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
+  if (P.until && new Date(P.until) > now) return `Free membership ends on ${dayOf(P.until)}. Subscribe to continue after that`;
+  return "Your free week has ended. Subscribe to continue";
 }
-// the first card in Settings: the plan in a line, and the way into the whole page
-function billingCard() {
+function billingView() {
+  setSheetTitle("Plan and subscription");
+  return billingBody();
+}
+// the whole plan, shown where it is wanted (Profile > Subscription): the free week, the plans with prices, credits, payments
+function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
     return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time. The plans and prices show here once you are signed in.</p><button class="btn sm self-start" data-act="logout">Sign in with Google</button></section>`;
-  if (!P?.loaded) return "";
-  return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
-}
-function billingView() {
-  setSheetTitle("Plan and subscription");
-  const P = window.DK_PLATFORM?.plus?.();
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),
     ending = live && sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
-      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
+      `<div class="row" style="justify-content:space-between"><span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round(p.inr / p.months) * 100)} a month)</span>` : ""}</span><button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${label}</button></div>`,
     plans = P.prices.map((p) => planRow(p, "subscribe", ending ? "Resume" : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
     switches = longer.map((p) => planRow(p, "switchplan", `Switch to ${planName(p.months).toLowerCase()}`)).join(""),
@@ -21514,6 +21875,24 @@ const fxAIOn = () => (window.DK_PLATFORM ? !!window.DK_PLATFORM.plus?.()?.on : S
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  // a search no lesson matched: IAm takes the question on, knowing what the web search showed
+  iamask(b) {
+    const q = b.dataset.q,
+      R = (ui.webans || {})[q.toLowerCase()],
+      seen =
+        Array.isArray(R) && R.length
+          ? "\nPages the web search showed them:\n" + R.map((r) => `- ${r.title} (${r.site}): ${r.snippet}`).join("\n")
+          : "";
+    fxChat(`They searched for “${q}” and no DeepKids lesson matched.${seen}`, false, {
+      kind: "sheet",
+      where: "your search",
+    });
+    const ta = document.querySelector("#fxChat textarea");
+    if (ta && fxAIOn()) {
+      ta.value = q;
+      fxSend();
+    }
+  },
   qsend(b, e, a, k) {
     qSend();
   },
@@ -22256,13 +22635,7 @@ const GUIDE = {
       "How far each subject has come this year, and how that compares with school. Tap a subject to see every topic.",
     ],
   ],
-  "journey:time": [
-    [
-      ".tiles",
-      "Time spent learning",
-      "Minutes and study days, by day, week or month.",
-    ],
-  ],
+  "journey:time": [[".tiles", "Time spent learning", "Minutes and study days, by day, week or month."]],
   "journey:life": [
     [
       ".pagetop + .sec",
@@ -22631,14 +23004,14 @@ function onPopState() {
 const navAtRoot = () =>
   (!!ob && !ob.quiz) || // set-up has its own steps
   (!navHist.length &&
-  tab === "today" &&
-  !ui.tday &&
-  !ui.strm &&
-  !ui.strmOpen &&
-  !isPage() &&
-  !sheet.open &&
-  !ob?.quiz &&
-  !document.getElementById("fxDlg")?.open);
+    tab === "today" &&
+    !ui.tday &&
+    !ui.strm &&
+    !ui.strmOpen &&
+    !isPage() &&
+    !sheet.open &&
+    !ob?.quiz &&
+    !document.getElementById("fxDlg")?.open);
 // no earlier step is kept: close what is open, one layer at a time, and the last step is Today
 function navHome() {
   if (sheet.open) return sheet.close();
@@ -22685,7 +23058,7 @@ function appSetBody() {
 }
 // Profile → Subscription: the membership, AI credits and the log-in
 function subBody() {
-  return `${billingCard()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  return `${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
   ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
 }
 // the last thing on the Profile: wipe this family and start again
@@ -22702,13 +23075,40 @@ function delGrp() {
 }
 const sheet = document.getElementById("sheet");
 // these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
-const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset", "profile", "uwprep", "lens", "more", "uwint", "paper", "chapter", "ws", "wsv", "qgame", "puzzle", "moment", "games", "prep", "night", "showcase", "exam", "track", "school", "wfguide", "player"]);
+const PAGE_MODES = new Set([
+  "jr",
+  "quizz",
+  "qzs",
+  "refresh",
+  "rfset",
+  "profile",
+  "uwprep",
+  "lens",
+  "more",
+  "uwint",
+  "paper",
+  "chapter",
+  "ws",
+  "wsv",
+  "qgame",
+  "puzzle",
+  "moment",
+  "games",
+  "prep",
+  "night",
+  "showcase",
+  "exam",
+  "track",
+  "school",
+  "wfguide",
+  "player",
+]);
 const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 // a page: the screen of its sheet, under a heading with the sheet's title
 function pageView() {
   const v = sheetViews()[ui.sheet.mode](),
     t = document.getElementById("sheetTitle").textContent;
-  return `<section class="sec pagetop pagehead"><div class="sech"><h1>${esc(t)}</h1></div></section>${v}`;
+  return `<section class="sec pagetop pagehead"><div class="sech"><h1>${esc(t)}</h1>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
 }
 function openSheet(o) {
   navPush();
@@ -23022,7 +23422,6 @@ Object.assign(ACT, {
     const g = (id) => document.getElementById(id)?.value;
     if (g("sName") != null) S.child = g("sName").trim();
     if (+g("sAge")) S.age = +g("sAge");
-    if (g("sStart")) S.start = g("sStart");
     sfx("ok");
     S.updatedAt = Date.now();
     render();
@@ -23030,9 +23429,31 @@ Object.assign(ACT, {
       toast(ok || !store ? "Saved" : "Couldn't reach your account. Saved on this phone; it will retry."),
     );
   },
-  redo(b, e, a, k) {
-    sheet.close();
-    startOnboarding();
+  trackset(b) {
+    const d = obFromPlan(),
+      way = b.dataset.t;
+    if (way === "board") {
+      d.unschool = false;
+      d.boards = d.boards?.length ? d.boards : ["ncert"];
+      d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
+    } else {
+      d.board = "combined";
+      d.unschool = way === "unschool";
+      d.subjects = [...DK_OPEN];
+    }
+    sfx("tap");
+    trackApply(d);
+    if (way === "unschool" && (S.interests || []).length < 3)
+      toast("Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.", 6000);
+  },
+  trackboard(b) {
+    const d = obFromPlan();
+    d.boards = [b.dataset.b];
+    d.board = b.dataset.b;
+    d.subjects = obBoardSubjects(d);
+    sfx("tap");
+    trackApply(d);
   },
 });
 
@@ -23212,7 +23633,11 @@ document.addEventListener("change", (e) => {
   }
 });
 document.addEventListener("change", (e) => {
-  if (e.target.dataset?.invpic && e.target.files[0]) invPicture(e.target.dataset.invpic, e.target.files[0]);
+  if (e.target.dataset?.invpic && e.target.files[0]) {
+    const files = [...e.target.files];
+    e.target.value = "";
+    invPicture(e.target.dataset.invpic, files);
+  }
   if (e.target.dataset?.selfpic && e.target.files[0]) setPhoto(e.target.files[0]);
   if (e.target.id === "wsPhoto") {
     aiCheckPhoto(e.target.dataset.k, [...e.target.files].slice(0, 4));
@@ -24154,7 +24579,7 @@ document.addEventListener(
       // a unit on a big screen is not a pop-up: back closes it, and the sheet it was opened from comes back
       e.preventDefault();
       e.stopPropagation();
-      FXSI >= 0 ? fxMap() : fxExit(true);
+      FXSI >= 0 && !FXDIRECT ? fxMap() : fxExit(true);
       return;
     }
     if (ob?.quiz) {

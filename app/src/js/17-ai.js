@@ -15,9 +15,9 @@ const dayOf = (t) => fmt(iso(new Date(t)));
 const planName = (months) => (months === 1 ? "Monthly" : months === 12 ? "Yearly" : months + " months");
 // what a subscription costs, in a few words: "₹299 a month"
 const priceSay = (sub) => (sub.inr ? `${rupees(sub.inr * 100)} ${sub.months === 12 ? "a year" : "a month"}` : "");
-// one plan and its price, as a line: "Yearly · ₹1,999 (₹167 a month)"
+// one plan and its price, as a line: "Yearly · ₹2,999 (₹250 a month)"
 const planLine = (p) =>
-  `<span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round((p.inr * 100) / p.months))} a month)</span>` : ""}</span>`;
+  `<span class="sm"><b>${planName(p.months)}</b> · ${rupees(p.inr * 100)}${p.months > 1 ? ` <span class="xs muted">(${rupees(Math.round(p.inr / p.months) * 100)} a month)</span>` : ""}</span>`;
 // someone trying the app has no account: the plans and prices come from the server's public list, once, and the page is drawn again
 function guestPlans() {
   if (ui.plans === undefined && window.DK_PLATFORM?.plans) {
@@ -35,35 +35,36 @@ function guestPlans() {
     ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free week ends.</p>`
     : "";
 }
-// the family's plan in a line: the free week, a subscription that renews, one that ends, or none
+// the family's plan in plain words: which day of the free week, when it ends, what is paid and when it renews
 function planSay(P) {
   const sub = P.subscription,
     now = Date.now(),
-    days = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
-    live = sub && ["active", "authenticated", "pending"].includes(sub.status);
+    left = P.trial ? Math.ceil((new Date(P.trial) - now) / 864e5) : 0,
+    day = Math.min(7, Math.max(1, 8 - left)),
+    live = sub && ["active", "authenticated", "pending"].includes(sub.status),
+    price = sub?.inr ? ` · ${priceSay(sub)}` : "";
   if (live && sub.cancel_at_period_end)
-    return `Ends ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
-  if (live && sub.status === "active") return `Renews ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
+    return `Ends on ${dayOf(P.until || sub.current_end)}. You keep everything until then`;
+  if (live && sub.status === "active") return `${planName(sub.months)} plan${price}. Renews on ${dayOf(sub.current_end)}`;
   // a plan switched to: it waits for the day the old one ends
   if (live && sub.status === "authenticated" && sub.current_end)
-    return `${planName(sub.months)} starts ${dayOf(sub.current_end)}${sub.inr ? ` · ${priceSay(sub)}` : ""}`;
-  if (live && days > 0)
-    return `Free week ends ${dayOf(P.trial)}, then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
-  if (P.until && new Date(P.until) > now) return `Member until ${dayOf(P.until)}`;
-  return days > 0 ? `Free week: ${days} day${days > 1 ? "s" : ""} left` : "Membership needed";
+    return `${planName(sub.months)} plan${price} starts on ${dayOf(sub.current_end)}`;
+  if (live && left > 0)
+    return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}. Then ${sub.inr ? rupees(sub.inr * 100) : "your plan"} starts`;
+  if (left > 0) return `Free week: day ${day} of 7. Ends on ${dayOf(P.trial)}`;
+  if (P.until && new Date(P.until) > now) return `Free membership ends on ${dayOf(P.until)}. Subscribe to continue after that`;
+  return "Your free week has ended. Subscribe to continue";
 }
-// the first card in Settings: the plan in a line, and the way into the whole page
-function billingCard() {
+function billingView() {
+  setSheetTitle("Plan and subscription");
+  return billingBody();
+}
+// the whole plan, shown where it is wanted (Profile > Subscription): the free week, the plans with prices, credits, payments
+function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
   // someone trying it out has no plan yet: say what comes next, and where the plans and prices appear
   if (window.DK_PLATFORM?.guest)
     return `<section class="card col"><b class="h5">Membership</b><p class="sm muted">Signing in starts a free week. After it you choose a monthly or yearly plan that renews by itself, and you can cancel any time.</p>${guestPlans()}<button class="btn sm self-start" data-act="signin">Sign in with Google</button></section>`;
-  if (!P?.loaded) return "";
-  return `<section class="card"><div class="sech"><span><span class="eyebrow">Plan and subscription</span><br><b class="h5">${esc(planSay(P))}</b></span><button class="btn soft sm" data-act="billing">Open</button></div></section>`;
-}
-function billingView() {
-  setSheetTitle("Plan and subscription");
-  const P = window.DK_PLATFORM?.plus?.();
   if (!P?.loaded) return `<p class="sm">Plans open soon.</p>`;
   const sub = P.subscription,
     live = sub && ["active", "authenticated", "pending"].includes(sub.status),

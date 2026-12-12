@@ -75,7 +75,7 @@
       ${guestOver()?"":`<button id="dkGuest" class="dkguest">Continue without signing in</button>`}
       ${msg?`<p class="err">${msg}</p>`:""}
       <small>We use your Google account only to sign you in. Your family's plans, progress and photos are private to you. Without signing in, your plan stays on this device only. By continuing you agree to the <a href="/terms" target="_blank" rel="noopener">Terms</a> and the <a href="/privacy" target="_blank" rel="noopener">Privacy page</a>.</small></div>
-      <div class="show"><div class="swipe">${FEATS.map(([n,t,d,pts,tag])=>`<div class="slide"><div class="pic p-${n}">${n==="intro-iam"?`<div class="iamstage"><span class="iamfig"><img class="iamf on" src="/media/ui/iam.webp" alt=""><img class="iamf" data-f="glance" src="/media/ui/iam-glance.webp" alt=""><img class="iamf" data-f="read" src="/media/ui/iam-read.webp" alt=""><img class="iamblink" src="/media/ui/iam-blink.webp" alt=""></span></div>`:`<img src="/media/ui/${n}.jpg" alt="">`}${MOVE[n]||""}</div><div><b>${t}</b><p>${d}</p></div><div class="pts">${pts.map(([l,x])=>`<div><i>${l}</i>${x}</div>`).join("")}</div>${tag?`<span class="tag">${tag}</span>`:""}</div>`).join("")}</div>
+      <div class="show"><div class="swipe">${FEATS.map(([n,t,d,pts,tag],i)=>`<div class="slide"><div class="pic p-${n}">${n==="intro-iam"?`<div class="iamstage"><span class="iamfig"><img class="iamf on" src="/media/ui/iam.webp" alt=""><img class="iamf" data-f="glance" src="/media/ui/iam-glance.webp" alt=""><img class="iamf" data-f="read" src="/media/ui/iam-read.webp" alt=""><img class="iamblink" src="/media/ui/iam-blink.webp" alt=""></span></div>`:`<img src="/media/ui/${n}.jpg" alt="" ${i?'loading="lazy"':'fetchpriority="high"'}>`}${MOVE[n]||""}</div><div><b>${t}</b><p>${d}</p></div><div class="pts">${pts.map(([l,x])=>`<div><i>${l}</i>${x}</div>`).join("")}</div>${tag?`<span class="tag">${tag}</span>`:""}</div>`).join("")}</div>
       <div class="dots">${FEATS.map((f,i)=>`<i${i?"":' class="on"'}></i>`).join("")}</div></div></div></div>`;
     iamLife();
     const sw=$(".swipe");sw.onscroll=()=>{const k=Math.round(sw.scrollLeft/sw.clientWidth);document.querySelectorAll(".dots i").forEach((d,i)=>d.classList.toggle("on",i===k))};
@@ -285,7 +285,9 @@
     // lessons change, so after the first visit it comes from the phone's cache
     const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
     // the content comes in parts (the host refuses a file over 25 MB): data.json, and the lesson list in data-items-<n>.json
-    const content=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d});content.catch(()=>{});
+    // the lessons (about 30 MB) start downloading at once for a family that is signed in or trying it out, but not behind the welcome screen: its pictures get the whole connection first
+    let _c=null;const content=()=>_c||(_c=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d}),_c.catch(()=>{}),_c);
+    try{if(localStorage.getItem("dk-guest")==="1"||Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k)))content()}catch(e){content()}
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});
@@ -297,6 +299,6 @@
       else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";
-    await content;await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}
+    await content();await load("/app.js?v="+(window.DK_APPV||window.DK_BUILD||""));wait?.remove()}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();

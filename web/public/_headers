@@ -17,6 +17,10 @@
   Cache-Control: no-cache
 /config.js
   Cache-Control: no-cache
+/media/ui/*
+  Cache-Control: public, max-age=86400
+/welcome.json
+  Cache-Control: public, max-age=3600
 /app.js
   Cache-Control: public, max-age=31536000, immutable
 /data*.json

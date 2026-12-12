@@ -201,7 +201,7 @@ function appSetBody() {
 }
 // Profile → Subscription: the membership, AI credits and the log-in
 function subBody() {
-  return `${billingCard()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  return `${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
   ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
 }
 // the last thing on the Profile: wipe this family and start again
@@ -565,7 +565,6 @@ Object.assign(ACT, {
     const g = (id) => document.getElementById(id)?.value;
     if (g("sName") != null) S.child = g("sName").trim();
     if (+g("sAge")) S.age = +g("sAge");
-    if (g("sStart")) S.start = g("sStart");
     sfx("ok");
     S.updatedAt = Date.now();
     render();
@@ -573,8 +572,30 @@ Object.assign(ACT, {
       toast(ok || !store ? "Saved" : "Couldn't reach your account. Saved on this phone; it will retry."),
     );
   },
-  redo(b, e, a, k) {
-    sheet.close();
-    startOnboarding();
+  trackset(b) {
+    const d = obFromPlan(),
+      way = b.dataset.t;
+    if (way === "board") {
+      d.unschool = false;
+      d.boards = d.boards?.length ? d.boards : ["ncert"];
+      d.board = d.boards[0];
+      d.subjects = obBoardSubjects(d);
+    } else {
+      d.board = "combined";
+      d.unschool = way === "unschool";
+      d.subjects = [...DK_OPEN];
+    }
+    sfx("tap");
+    trackApply(d);
+    if (way === "unschool" && (S.interests || []).length < 3)
+      toast("Add at least 3 things " + (S.child || "your child") + " is curious about, and Today fills with them.", 6000);
+  },
+  trackboard(b) {
+    const d = obFromPlan();
+    d.boards = [b.dataset.b];
+    d.board = b.dataset.b;
+    d.subjects = obBoardSubjects(d);
+    sfx("tap");
+    trackApply(d);
   },
 });
