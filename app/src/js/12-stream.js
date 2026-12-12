@@ -251,7 +251,7 @@ function oriSvg(B, L, st) {
           .join(""),
     [x0, y0, x1, y1] = oriBox(pts),
     pad = 0.06;
-  return `<svg class="orisvg oc-${B.col}" viewBox="${((x0 - pad) * 100).toFixed(1)} ${((y0 - pad) * 100).toFixed(1)} ${((x1 - x0 + 2 * pad) * 100).toFixed(1)} ${((y1 - y0 + 2 * pad) * 100).toFixed(1)}" role="img" aria-label="${esc(st ? st.t : "The finished " + B.name.toLowerCase())}">${shapes}${over.join("")}${marks}</svg>`;
+  return `<svg class="orisvg oc-${B.col}" viewBox="${((x0 - pad) * 100).toFixed(1)} ${((y0 - pad) * 100).toFixed(1)} ${((x1 - x0 + 2 * pad) * 100).toFixed(1)} ${((y1 - y0 + 2 * pad) * 100).toFixed(1)}" role="img" aria-label="${esc(st ? st.t : "The finished " + B.name.toLowerCase().replace(/^fold an? /, ""))}">${shapes}${over.join("")}${marks}</svg>`;
 }
 const oriDone = (B) => oriSvg(B, oriStates(B).pop());
 function oriPage(B) {
