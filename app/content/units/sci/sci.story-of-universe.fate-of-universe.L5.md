@@ -115,7 +115,7 @@ Our own star will change too. The Sun has been shining for about 4.6 thousand mi
 ### A white dwarf that gains too much mass explodes, always with nearly the same brightness · *defined*
 **Definition:** A Type Ia supernova is the explosion of a white dwarf that has reached a fixed limit, about 1.4 times the mass of the Sun. Because the limit is fixed, these explosions are all nearly equally bright.
 
-Many stars come in pairs that circle each other. Suppose one of a pair has become a white dwarf. Its gravity can pull gas across from its partner. So its mass, the amount of matter in it, slowly grows. But there is a limit. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. During the voyage he worked out that a white dwarf cannot hold itself up above a certain mass. His first figure was about 0.9 times the mass of the Sun, and better data later made it about 1.4. A white dwarf that reaches the limit blows itself apart. The explosion is called a supernova. For a few weeks it shines like about 500 crore Suns. And since the limit is always the same, each such explosion gives out nearly the same light. A dimmer one must be farther away.
+Many stars come in pairs that circle each other. Suppose one has become a white dwarf. Its gravity can pull gas across from its partner, so its mass slowly grows. But there is a limit. In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. During the voyage he worked out that a white dwarf cannot hold itself up above a certain mass. His first figure was about 0.9 times the mass of the Sun, and better data later made it about 1.4. A white dwarf that reaches the limit blows itself apart. The explosion is called a supernova. For a few weeks it shines like about 500 crore Suns. And since the limit is always the same, each such explosion gives out nearly the same light. A dimmer one must be farther away.
 - e.g. Chandrasekhar grew up in Chennai and studied at Presidency College there.
 - e.g. In 1935 Arthur Eddington, the most famous astronomer in England, made fun of the limit at a public meeting. Chandrasekhar was right. He shared the Nobel Prize in Physics in 1983.
 - e.g. A row of street lamps of the same make works the same way. The dimmer a lamp looks, the farther down the road it is.
@@ -277,7 +277,7 @@ People in India are part of this work. Amal Kumar Raychaudhuri wrote his equatio
   Against: That is below five sigma. Hints of this strength have faded before, and the surveys being combined may disagree for other reasons.
 - **The whole universe will settle at one temperature and stop changing.** (William Thomson, Lord Kelvin, in Glasgow in 1852; *debated*)  
   For: Heat always spreads out. Nothing has ever been seen to make it gather back by itself.  
-  Against: Some physicists, such as Max Planck and Hans Buchdahl, doubted that the rule can be applied to the whole universe, which has no walls and is growing.
+  Against: Max Planck and Hans Buchdahl, among others, doubted this. The whole universe has no walls and is growing, so the rule may not apply to it.
 - **Gravity keeps the universe from evening out.** (Researchers such as Lee Smolin, a physicist at the Perimeter Institute in Canada; *minority*)  
   For: Gravity gathers thin gas into stars and galaxies. That makes new differences and new structure.  
   Against: The gathering ends in black holes, and these hold the greatest share of the spreading out. So the evening out may only be delayed.
