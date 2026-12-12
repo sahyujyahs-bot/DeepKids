@@ -1,0 +1,738 @@
+{
+ "id": "sci.motion.spinning.L5",
+ "title": "Spinning and turning: why a longer spanner is easier, why a skater speeds up with her arms in, and what keeps planets spinning",
+ "level": 5,
+ "summary": {
+  "text": "Push a door near its hinges, and it hardly moves. Push the same door at the handle with the same finger, and it swings wide, so what changed? In this lesson you hang a clothes hanger, clip pegs along it, and find the exact rule that joins a force to the place where it acts. Then you follow turning outwards: to a skater who spins faster by pulling in her arms, to the spinning Earth that bulges at its middle, and to a Moon that is slowly taking the Earth's spin away. Along the way you meet things about spin that nobody has settled.",
+  "art": "A plastic clothes hanger hanging from a door handle with one clothes peg far out on one side and two pegs close in on the other, the bar level, and a ruler beside it."
+ },
+ "intro": {
+  "hook": "Open a door a little. Now close it by pushing with one finger right beside the hinges. Then close it by pushing with the same finger at the handle. Which was easier? Your finger was just as strong both times. So what made the difference?",
+  "text": "The door did not get lighter, and your finger did not get stronger. Only the place where you pushed changed. This is true of every turning thing: a spanner, a see-saw, a tap, a pair of scissors, your own arm. Today you will find the rule for it, using a hanger and some clothes pegs. After that you will look at things that are already spinning, such as a top, a dancer, the Earth and a star, and ask what keeps them going and what can change their spin.",
+  "art": "A child pushing a door with one finger, shown twice: once close to the hinges with a strained face, once at the handle with the door swinging easily."
+ },
+ "outcomes": [
+  "I can explain that the turning effect of a force depends on its size and on its distance from the pivot.",
+  "I can work out a turning effect by multiplying force by distance, and use it to say if two sides will balance.",
+  "I can explain why a long spanner or a long lever makes a job easier, and what is paid for that help.",
+  "I can explain why a spinning skater speeds up when she pulls her arms in.",
+  "I can describe what the Earth's spin does: the bulge at the Equator, the swinging pendulum that turns, and the curve of the winds.",
+  "I can explain how the Moon is slowing the Earth's spin and where that spin goes.",
+  "I can state at least two questions about spinning that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "A force turns a thing only if it acts away from the pivot and does not point straight at it",
+   "status": "defined",
+   "definition": "A pivot is the point or line that a thing turns round. A force is a push or a pull. To turn a thing, a force must act at some distance from the pivot, in a direction that does not pass through the pivot.",
+   "description": "A door turns on its hinges. The line of the hinges is the door's pivot. Push the door exactly at the hinge line, and it does not turn at all, however hard you push. Now stand at the edge of the open door and push straight along the door towards the hinges. Again nothing turns. Your push points right at the pivot. A push turns the door only when it is away from the hinges and aimed across the door. So two things decide if a force can turn something. One is where the force acts. The other is which way it points. A force aimed through the pivot has no turning effect, whatever its size.",
+   "examples": [
+    "Pull a cycle pedal straight down when the pedal is at the very bottom, and the wheel does not turn. Push down when the pedal is out in front, and the push does the most.",
+    "Try to open a bottle cap by pressing on its centre. Nothing turns. Your fingers have to grip the rim and push along it.",
+    "A grinding stone is turned by a handle fixed near its edge and never at its centre."
+   ],
+   "perspectives": [],
+   "one_view": "That a force through the pivot cannot turn a thing is checked with any door, and nobody holds another view.",
+   "art": "A door seen from above with its hinge marked as a dot, and three arrows: one at the hinge, one pushing along the door towards the hinge, and one pushing across the door at the handle, with only the last one marked 'turns'.",
+   "context": "This card says what a force needs in order to turn something: a distance from the pivot and a direction across it."
+  },
+  {
+   "concept": "The farther from the pivot you push, the more the same force turns",
+   "status": "defined",
+   "definition": "A spanner is a tool with a long handle that grips a nut so that it can be turned. The longer the handle, the less force the hand needs.",
+   "description": "Now keep the direction right and change only the distance. Push the door close to its hinges, and you must push hard. Push at the handle, and a light touch is enough. That is why door handles are fixed at the edge farthest from the hinges. A spanner uses the same idea. A nut on a cycle wheel is too tight for fingers, because fingers grip only a centimetre from the middle of the nut. A spanner grips the nut and lets the hand push 15 or 20 centimetres out. A mechanic who meets a rusted nut reaches for a longer spanner, or slides a pipe over the handle. The force of the hand is the same. Its distance from the pivot has grown, and so has its turning effect.",
+   "examples": [
+    "The handle of a tap, the key of a clockwork toy and the pegs for tuning a veena all move your fingers farther out from the pivot.",
+    "It is easier to cut thick card with the part of the scissors near the pivot, because the card is then close in and your hand is far out.",
+    "You bite a hard nut with your back teeth. They are nearer the hinge of the jaw."
+   ],
+   "perspectives": [],
+   "one_view": "This is a matter of plain measurement, and the next card gives the exact rule.",
+   "art": "Two hands turning the same nut: one with a short spanner and a large force arrow, one with a long spanner and a small force arrow.",
+   "context": "This card shows with a door and a spanner that distance from the pivot multiplies what a force can do."
+  },
+  {
+   "concept": "The rule: turning effect equals force multiplied by distance from the pivot",
+   "status": "defined",
+   "definition": "The turning effect of a force, called its moment or torque, is the force multiplied by its distance from the pivot, measured at right angles to the force. With force in newtons and distance in metres, it is measured in newton-metres.",
+   "description": "The pegs on your hanger give the exact rule. One peg at 16 centimetres from the middle balances two pegs at 8 centimetres. It also balances four pegs at 4. In each case, the number of pegs multiplied by the distance comes to 16. So the turning effect of a force is the force times its distance from the pivot. Scientists call it the moment of the force, or the torque. They measure force in newtons. One newton is about the weight of a small lemon, or of 100 grams. Push with 10 newtons at the end of a spanner 0.3 metres long, and the turning effect is 10 times 0.3, which is 3 newton-metres. Halve the length, and you need twice the force.",
+   "examples": [
+    "A door handle 80 centimetres from the hinges needs only one-eighth of the force that a push 10 centimetres from the hinges would need.",
+    "A torque wrench is a spanner with a dial. A mechanic uses it to tighten the nuts of a car wheel to an exact number of newton-metres.",
+    "Push at a slant, and only the part of your push that goes across the spanner counts. Pushing square to the handle wastes nothing."
+   ],
+   "perspectives": [],
+   "one_view": "The rule of force times distance is confirmed by every balance and every machine with a turning part, and no rival rule exists.",
+   "art": "A hanger with marks every 4 centimetres from the centre, one peg at 16 on the left and two pegs at 8 on the right, with '1 x 16 = 16' and '2 x 8 = 16' written beneath each side.",
+   "context": "This card states the rule for turning effect in words and numbers, using the pegs from the investigation."
+  },
+  {
+   "concept": "A thing balances when the turning effects on its two sides are equal",
+   "status": "defined",
+   "definition": "The law of the lever says that a beam on a pivot balances when the force times the distance on one side equals the force times the distance on the other.",
+   "description": "Two children of different weights can balance on a see-saw. The heavier one sits closer to the middle. Take a child who weighs 20 kilograms and a grown-up who weighs 60. If the child sits 1.5 metres from the pivot, the grown-up must sit at 0.5 metres. Twenty times 1.5 is 30, and 60 times 0.5 is 30. One side tries to turn the plank clockwise, the way clock hands go. The other tries to turn it anticlockwise. When the two turning effects are equal, they cancel, and the plank stays level. This is how weighing was done for thousands of years. An unknown weight on one side is matched against known weights on the other.",
+   "examples": [
+    "A vendor's hand balance, called a tharasu in Tamil, has two pans hung at equal distances from the middle. It balances only when the two weights are equal.",
+    "Some scrap dealers use a rod balance with one pan and a sliding weight. Moving the weight farther along the rod lets one small weight match a large load.",
+    "A crane on a building site carries heavy concrete blocks on its short arm to balance the load on its long arm."
+   ],
+   "perspectives": [
+    {
+     "who": "Archimedes of Syracuse, a Greek mathematician, in his book 'On the Equilibrium of Planes', about 250 BCE",
+     "explanation": "He gave the first known proof of the rule. Starting from the idea that equal weights at equal distances balance, he reasoned step by step that unequal weights balance at distances in the opposite proportion."
+    },
+    {
+     "who": "The Mohist Canon, a Chinese text written by followers of the thinker Mozi, about 300 BCE",
+     "explanation": "It describes a balance beam and notes that when the two arms are unequal, a weight on the longer arm goes down even if the weights are the same. It also describes sliding a weight along the beam. So the idea was written down in China at about the same time, or earlier."
+    }
+   ],
+   "art": "A see-saw with a small child far from the pivot on one side and a grown-up close to the pivot on the other, the plank level, with the distances and weights marked.",
+   "context": "This card applies the rule to balancing, with a see-saw and the weighing balances used in Indian markets."
+  },
+  {
+   "concept": "A long lever makes the force smaller but the path longer, so nothing is got for free",
+   "status": "defined",
+   "definition": "A lever is a stiff bar that turns on a pivot. Work is force multiplied by the distance moved along the force. A lever can make the force smaller, but the work done by the hand is at least as much as the work done on the load.",
+   "description": "With a long enough bar, one person can lift a boulder. Does the lever make strength out of nothing? Watch the two ends. Suppose the hand is ten times as far from the pivot as the boulder is. The hand needs only one-tenth of the force. But to raise the boulder by 1 centimetre, the hand must go down 10 centimetres. A small force over a long path is traded for a large force over a short path. Multiply force by distance moved on each side, and the two answers match. Scientists call that product work. So a lever, a spanner and a see-saw all rearrange the job. They do not shrink it.",
+   "examples": [
+    "In Tamil Nadu and Andhra Pradesh, farmers raised well water with an etram: a long pole on a tall post, with a bucket at one end and a counterweight at the other.",
+    "Turn a nut with a long spanner, and your hand travels round a big circle while the nut turns in a tiny one.",
+    "A nail puller, a bottle opener and a wheelbarrow are all levers, each with the pivot in a different place."
+   ],
+   "perspectives": [
+    {
+     "who": "Pappus of Alexandria, about 340 CE, reporting a saying of Archimedes",
+     "explanation": "Archimedes is said to have declared: give me a place to stand, and I shall move the Earth. The rule allows it. But to lift the Earth by the width of a hair, the far end of his lever would have to travel farther than the distance to the nearest stars."
+    },
+    {
+     "who": "Builders of the ancient world, long before any written rule",
+     "explanation": "People used levers, balances and counterweighted poles in Egypt, Mesopotamia, India and China thousands of years before Archimedes. The knowledge was in their hands. The mathematics came later and explained what they already did."
+    }
+   ],
+   "art": "A long bar on a small rock pivot lifting a boulder at its short end, with a person pushing the long end down a large distance while the boulder rises a small distance, both distances marked.",
+   "context": "This card shows what a lever costs: the force is smaller but the hand must move farther."
+  },
+  {
+   "concept": "A wheel with a handle is a lever that goes all the way round",
+   "status": "defined",
+   "definition": "A wheel and axle is a large wheel or handle fixed to a thin rod, called the axle, so that they turn together. A gear is a wheel with teeth that passes turning on to another toothed wheel or a chain.",
+   "description": "A lever can only tip a little way. Bend it into a circle, and it can keep going. A tap handle, a steering wheel and a screwdriver are all this kind of lever. Your hand pushes at the rim of a wide handle. The force is delivered at a thin rod in the middle. A screwdriver with a fat handle drives a screw more easily than one with a thin handle, for the same reason as the long spanner. A cycle uses the idea twice. Your foot pushes the pedal on a crank about 17 centimetres long. That turns a toothed wheel, and a chain carries the turning to the back wheel. Changing gear changes how much turning effect reaches the back wheel, and how far the cycle moves for each turn of the pedals.",
+   "examples": [
+    "In a low gear, going uphill, your feet spin many times for a little distance, and each push is light. In a high gear, each turn takes you far and each push is hard.",
+    "The round knob of a door is harder to use with wet hands than a lever-shaped handle, because the knob puts your grip closer to the pivot.",
+    "A hand-turned stone mill for grinding grain has its wooden peg near the rim, as far from the centre as the stone allows."
+   ],
+   "perspectives": [],
+   "one_view": "Wheels with handles and gears follow the same rule of force times distance, as engineers confirm with every machine they design.",
+   "art": "A cycle's pedal, crank, toothed wheel and chain drawn large, with the length of the crank marked, beside a screwdriver with a fat handle seen from the end.",
+   "context": "This card shows the lever rule at work in engineering: taps, screwdrivers, steering wheels and cycle gears."
+  },
+  {
+   "concept": "The levers in your body work the other way: muscles pull hard over a short distance so the hand moves far and fast",
+   "status": "defined",
+   "definition": "A muscle is a part of the body that pulls by getting shorter. A joint is the place where two bones meet and turn, and it acts as a pivot.",
+   "description": "Your forearm is a lever, and your elbow is its pivot. But here the lever is used backwards. The muscle that bends your arm is fixed to the forearm only about 4 centimetres from the elbow. Your hand is about 30 centimetres from the elbow, or seven times as far. So to hold a 1 kilogram book in your hand, that muscle must pull with the force of about 7 kilograms. That seems a bad bargain. But see what it buys. When the muscle shortens by 1 centimetre, your hand moves 7. So the arm trades force for reach and speed. That is how you can throw a ball much faster than any muscle can shorten.",
+   "examples": [
+    "A crab's claw closes with great force near the hinge and with great speed at the tip.",
+    "A frog's long hind legs are levers that turn a short, strong pull of the thigh muscles into a long, fast kick.",
+    "Hold a bag of rice with a bent elbow and then with a straight arm. The straight arm is much harder, because the bag is now far from the pivot at your shoulder."
+   ],
+   "perspectives": [
+    {
+     "who": "Giovanni Borelli, an Italian scientist, in his book 'On the Movement of Animals', printed in 1680",
+     "explanation": "He was among the first to treat bones as levers and work out the forces in muscles. He was astonished to find that muscles pull many times harder than the loads they move. Before him, most people assumed that the body's levers must save effort, as tools do."
+    }
+   ],
+   "art": "A bent arm holding a book, drawn with the bones visible, the elbow marked 'pivot', the muscle attached close to the elbow with a large arrow, and the book far out with a small arrow.",
+   "context": "This card finds levers inside the body and shows that they are built for speed and reach, not for saving force."
+  },
+  {
+   "concept": "A thing's own weight can turn it, which is why tall and top-heavy things topple",
+   "status": "defined",
+   "definition": "The centre of mass of a thing is the single point where all of its weight can be treated as acting. A standing thing topples when its centre of mass moves out past the edge of its base.",
+   "description": "So far the force came from a hand. But weight is a force as well, and it can turn things. Every object has one point where its whole weight can be treated as pulling straight down. It is called the centre of mass. Stand a matchbox on its end and tilt it slowly. The edge on the table is the pivot. While the centre of mass is still above the base, the weight turns the box back upright. Once the centre of mass passes outside the edge, the weight turns the box the other way, and it falls. A low, wide thing has to be tilted a long way before that happens. A tall, narrow thing topples with a small tilt.",
+   "examples": [
+    "A bus is built with its heavy engine and frame low down. A lorry piled high with hay is easier to tip on a sharp bend.",
+    "A kabaddi player crouches low with feet wide apart. The centre of mass is low and the base is wide, so a push has to tilt the player a long way.",
+    "Stand with your heels and back flat against a wall and try to touch your toes. You tip forward, because your centre of mass moves out past your toes and you cannot shift your hips back."
+   ],
+   "perspectives": [],
+   "one_view": "Toppling follows directly from the rule for turning effect, with weight as the force, and is used in the design of every vehicle and building.",
+   "art": "A matchbox on end shown three times: upright, tilted a little with a dot inside still above the base, and tilted further with the dot outside the base and the box falling.",
+   "context": "This card applies turning effect to weight, and explains why some things fall over easily and others do not."
+  },
+  {
+   "concept": "A spinning thing keeps spinning at the same rate unless a turning force acts on it",
+   "status": "defined",
+   "definition": "A turning thing keeps turning at a steady rate, and a thing that is not turning stays that way, unless a turning force from outside acts on it.",
+   "description": "Now look at things that are already spinning. Switch off a ceiling fan. The blades go on turning for a long time. Nothing is driving them. So why do they keep going? The better question is why they stop. The lesson on inertia shows that a thing moving in a straight line keeps moving until a force acts. Spinning follows the same law. A spinning thing keeps spinning until a turning force slows it. For the fan, the turning forces come from air pushing on the blades and from rubbing at the pivot. Take those away, and the spin would never end. The Earth spins in almost empty space, with almost nothing to rub against. It has been spinning for more than four billion years.",
+   "examples": [
+    "A top on a rough floor stops sooner than the same top on a smooth steel plate, because the rough floor gives a larger turning force against the spin.",
+    "A wheel of an upturned cycle, given one push, turns for a minute or more on good bearings.",
+    "A satellite set spinning in space keeps spinning for years with no engine."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle and most thinkers who followed him for nearly 2,000 years",
+     "explanation": "They held that circular motion is the natural motion of the heavens and needs no explaining, while motion on Earth always dies away by itself. It fitted what everyone saw. It was replaced when Galileo and Newton showed that things on Earth stop only because of rubbing and air, and that the same laws work in the sky."
+    }
+   ],
+   "art": "A ceiling fan with its switch off and the blades still blurred, with small arrows showing air pushing against the blades and rubbing at the centre.",
+   "context": "This card states the basic law of spinning: it continues unless a turning force changes it."
+  },
+  {
+   "concept": "How hard a thing is to spin depends on how much mass it has and how far that mass is from the axis",
+   "status": "defined",
+   "definition": "An axis is the line that a thing spins round. Mass is the amount of matter in a thing. A thing with its mass far from the axis is harder to start spinning and harder to stop than one of equal mass packed close to the axis.",
+   "description": "Tape two coins near the middle of a ruler. Hold the ruler at its centre and twist it quickly back and forth. Now move the coins to the two ends and twist again. The ruler weighs the same, but it is far harder to twist. Mass that sits far from the axis must travel in a big circle, so it resists a change of spin much more. Double the distance, and the resistance becomes four times as great. This is useful. A heavy wheel with most of its mass at the rim is hard to stop once it is turning. Such a wheel is called a flywheel. It smooths out jerky pushes and keeps a machine running between them.",
+   "examples": [
+    "A potter's wheel in an Indian village is heavy at the rim. The potter whirls it up with a stick, and then it turns steadily for minutes while the pot is shaped.",
+    "A tightrope walker carries a long pole. The pole puts mass far from the rope, so the walker's body tips slowly and there is time to correct.",
+    "A toy car with a friction motor has a small flywheel inside. A few pushes along the floor spin it up, and it drives the car across the room."
+   ],
+   "perspectives": [],
+   "one_view": "This is measured in every laboratory and built into every engine, and there is no other account of it.",
+   "art": "Two rulers held at the centre by a hand: one with coins taped near the middle and a small 'easy to twist' arrow, one with coins at the ends and a 'hard to twist' arrow, and a potter's wheel with a thick rim beside them.",
+   "context": "This card explains why the spread of mass matters for spinning, and how flywheels and potter's wheels use it."
+  },
+  {
+   "concept": "The amount of spin stays the same, so a skater who pulls her arms in must spin faster",
+   "status": "defined",
+   "definition": "Angular momentum is the amount of spin a thing has. It depends on how fast the thing turns and on how its mass is spread out from the axis. With no turning force from outside, it stays the same.",
+   "description": "An ice skater starts a spin with her arms and one leg stretched out. She turns about once a second. Then she pulls her arms and leg in tight. She speeds up to three turns a second or more. Nobody pushed her. The ice gives almost no turning force. So how did she speed up? The amount of spin has two parts multiplied together. One is how the mass is spread out from the axis. The other is how fast the thing turns. With no outside turning force, the product cannot change. When she pulls her arms in, the first part gets smaller. So the second part, her rate of turning, must get larger. The lesson on momentum explains the amounts that nature keeps the same. The amount of spin is one of them.",
+   "examples": [
+    "A Kathak dancer doing fast chakkars keeps the arms close to the body, and opens them to slow down and finish.",
+    "A diver jumps in a stretched shape, tucks into a ball to somersault quickly, and opens out again to slow the turn before meeting the water.",
+    "Sit on a chair that swivels, hold a full water bottle in each stretched hand, and ask someone to give you one gentle spin. Pull the bottles to your chest, and you speed up.",
+    "A cat dropped upside down lands on her feet. She twists the front and back halves of her body opposite ways, tucking the legs of one half and stretching the other, so her total spin stays zero."
+   ],
+   "perspectives": [
+    {
+     "who": "Sufi whirling dancers of the Mevlevi order, founded in Turkey by followers of the poet Rumi in the 13th century CE",
+     "explanation": "They turn for many minutes with arms held out, one palm up and one palm down. For them the turning is a form of remembrance, with the still axis of the body standing for the centre around which everything moves. The wide arms also make the spin slow and steady, as the physics says."
+    }
+   ],
+   "art": "An ice skater drawn twice: with arms and one leg out and a slow curved arrow, and with arms crossed on her chest and a fast curved arrow.",
+   "context": "This card explains the skater's speed-up as the amount of spin staying fixed while her shape changes."
+  },
+  {
+   "concept": "The skater's spin stays the same but her energy of motion goes up, and her muscles supply it",
+   "status": "defined",
+   "definition": "Energy of motion, also called kinetic energy, is the energy a thing has because it is moving. A person who pulls a circling mass inward does work on it and adds to its energy of motion.",
+   "description": "Here is a puzzle about the skater. Her amount of spin did not change. But she is plainly moving faster. Did she get extra energy of motion from nowhere? No. Try the swivel chair with the water bottles, and you will feel the answer. Pulling the bottles in is hard work. They seem to drag outward, and your arms have to haul them towards you. That pull, acting over the distance the bottles move, is work. It goes into the spin as extra energy of motion. So two different counts are being kept at once. The amount of spin is unchanged, because no turning force acted from outside. The energy of motion rose, because her muscles did work from inside.",
+   "examples": [
+    "When the skater opens her arms again she slows down, and the energy goes back into her arms and at last into heat in her muscles.",
+    "Whirl a rubber on a string in a small circle, in an open space. Pull the string shorter through your fingers. The rubber speeds up, and you feel the string pull harder."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists, on the word 'energy'",
+     "explanation": "Energy can be counted exactly, and the count always balances. But science has no final answer to what energy is. The physicist Richard Feynman wrote in his Lectures on Physics that we have no knowledge of what energy is, only rules for calculating a number that does not change."
+    }
+   ],
+   "art": "A child on a swivel chair pulling two water bottles in towards the chest, with small arrows on the arms labelled 'muscles do work' and a faster curved arrow round the chair.",
+   "context": "This card answers where the skater's extra speed comes from, and separates two things that are counted: spin and energy."
+  },
+  {
+   "concept": "A spinning thing's axis keeps pointing the same way",
+   "status": "defined",
+   "definition": "A gyroscope is a wheel that spins fast inside a frame that lets it point in any direction. Its axis keeps its direction in space while the frame is moved round it.",
+   "description": "The amount of spin has a direction as well as a size. The direction is along the axis. With no outside turning force, the axis keeps pointing the same way. That is why a spinning top stays up, as the lesson on tops explains. Engineers put the idea to use. A fast wheel mounted so that it is free to point anywhere keeps its direction while its holder is tilted and turned. This is a gyroscope. The Earth is one too. Its axis points towards the star Dhruva through the whole year, as the Earth travels round the Sun. If you do push sideways on a spinning thing, the axis does not fall over. It swings slowly round in a circle instead.",
+   "examples": [
+    "Roll a coin along the floor, and it stays upright while it spins. Stand the same coin still on its edge, and it falls.",
+    "A satellite turns itself in space with spinning wheels inside it. When a motor speeds one wheel up one way, the satellite turns slowly the other way, so the total spin stays the same.",
+    "A phone knows when you tilt it because it carries a tiny vibrating sensor, smaller than a grain of rice, that does the job of a gyroscope.",
+    "A top that leans draws a slow circle with its upper end. The Earth's axis draws such a circle once in about 26,000 years."
+   ],
+   "perspectives": [],
+   "one_view": "That a spin axis holds its direction is measured to great accuracy and used to steer ships, aircraft and spacecraft.",
+   "art": "A spinning wheel in a set of rings held in a tilted hand, its axis still pointing straight up, beside a small Earth whose axis points to the same star at four places on its path round the Sun.",
+   "context": "This card adds direction to spin: the axis stays pointed the same way, which is how gyroscopes and the Earth's axis behave."
+  },
+  {
+   "concept": "What keeps a moving bicycle upright? The spinning wheels help, but they are not the whole answer",
+   "status": "debated",
+   "definition": "A moving bicycle with no rider can stay upright by itself for many metres. This is called self-stability.",
+   "description": "Push a riderless bicycle so that it rolls freely, and it stays up for a surprising distance. If it starts to lean left, the front wheel turns left without anyone touching it. That steers the wheels back under the bicycle. For a hundred years, most books gave one of two reasons. Some said the spinning wheels act as gyroscopes. Others said it is because the front wheel touches the ground a little behind the line of the steering, the way a trolley wheel trails. In 2011, a team of engineers built an odd small bicycle. It had extra wheels spinning backwards to cancel the gyroscope effect, and its front wheel did not trail. It still balanced. So neither reason is needed. How the weight is placed at the front matters too.",
+   "examples": [
+    "A rider balances mostly by steering. To stop a fall to the left, the rider steers a little left, which moves the wheels back under the body.",
+    "A bicycle with its steering locked straight cannot be ridden at all, however fast its wheels spin."
+   ],
+   "perspectives": [
+    {
+     "who": "Felix Klein and Arnold Sommerfeld, German mathematicians, in 1910",
+     "explanation": "They worked through the equations and concluded that the gyroscope effect of the front wheel is what makes a bicycle stable. Their standing made this the usual answer for decades."
+    },
+    {
+     "who": "David Jones, a British chemist and science writer, in 1970",
+     "explanation": "He fitted a bicycle with a second front wheel spinning backwards, to cancel the gyroscope effect, and found he could still ride it easily. He argued that the trailing of the front wheel is what matters."
+    },
+    {
+     "who": "A team from Delft in the Netherlands and Cornell in the United States, in 2011",
+     "explanation": "Their experimental bicycle had neither effect and was still stable. They showed that several things can each do the job, and that no single simple rule tells if a bicycle design will balance."
+    }
+   ],
+   "art": "A riderless bicycle rolling along a path and leaning slightly left, with its front wheel turned left, and a small inset of an odd two-wheeled test frame with extra wheels spinning backwards.",
+   "context": "This card shows an everyday machine whose balance scientists still do not fully explain."
+  },
+  {
+   "concept": "Almost everything in space spins, because clouds that shrink spin faster, as the skater does",
+   "status": "defined",
+   "definition": "A planet's rotation is its spin about its own axis. One full turn is that planet's day.",
+   "description": "The Sun spins. Every planet spins. Why? The lesson on how the solar system was born tells how the Sun and planets formed from one huge cloud of gas and dust. That cloud was drifting and turning very slightly. As gravity pulled it inward, it shrank to a tiny part of its first size. Like the skater pulling her arms in, it had to spin faster. So the Sun and the planets were born spinning, mostly the same way. In nearly empty space, almost nothing has slowed them. Their days are very different, though. The Earth turns once in 23 hours and 56 minutes. Jupiter, more than 300 times as massive, turns in under 10 hours. Two planets are odd. Venus turns very slowly, and backwards. Uranus lies on its side.",
+   "examples": [
+    "Venus takes 243 Earth days for one turn. The Sun rises there in the west.",
+    "Uranus is tilted by about 98 degrees, so each pole has about 42 years of daylight followed by about 42 years of night.",
+    "The Sun turns about once in 25 days at its equator and more slowly near its poles, since it is a ball of gas and not a solid."
+   ],
+   "perspectives": [
+    {
+     "who": "Planet scientists who favour giant collisions",
+     "explanation": "In the young solar system, bodies the size of planets sometimes crashed together. One such crash could have knocked Uranus onto its side. A crash between the young Earth and a body about the size of Mars is thought to have made the Moon and set the Earth's first fast spin."
+    },
+    {
+     "who": "Alexandre Correia and Jacques Laskar, in a study of 2001",
+     "explanation": "They calculated that Venus needs no collision. The Sun's pull on Venus's very thick air, added to the tides the Sun raises in the planet's body, could have slowed the spin and then reversed it. Which account is right for Venus is not settled."
+    }
+   ],
+   "art": "The eight planets in a row, each with a curved arrow showing its spin, Venus with an arrow going the opposite way and Uranus lying on its side, with the length of each day written below.",
+   "context": "This card uses the skater's rule to explain why planets and stars spin, and notes two planets that do not fit the pattern."
+  },
+  {
+   "concept": "The Earth's spin makes it bulge at the Equator by about 21 kilometres",
+   "status": "defined",
+   "definition": "The Earth is not a perfect ball. Its radius, the distance from centre to surface, is about 6,378 kilometres at the Equator and about 6,357 kilometres at the poles.",
+   "description": "Spin a ball of wet clay, and it spreads out round its middle. The lesson on going round explains that a thing moving in a circle needs an inward pull to hold it there. The Earth's spin carries the ground at the Equator round at about 1,670 kilometres per hour. Part of gravity's pull is used up in holding it on its circle. So the Earth has settled into a slightly flattened shape. The centre of the Earth is about 21 kilometres farther from the Equator than from the poles. That is small beside the Earth's size, and photographs from space show what looks like a perfect ball. But it can be measured. A person weighs about half a part in a hundred less at the Equator than at the poles.",
+   "examples": [
+    "India's rockets are launched eastward from Sriharikota in Andhra Pradesh. The ground there is already moving east at about 1,600 kilometres per hour because of the Earth's spin, and the rocket starts with that speed for free.",
+    "The mountain top farthest from the Earth's centre is Chimborazo in Ecuador, close to the Equator. Mount Everest is the highest above the sea.",
+    "Jupiter spins so fast that its bulge is easy to see in a small telescope. It is clearly wider than it is tall."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton in 1687, and Jacques Cassini in France in the 1720s",
+     "explanation": "Newton calculated that a spinning Earth must be flattened at the poles, like an orange. Cassini's land surveys in France seemed to show the opposite, an Earth drawn out at the poles like a lemon. Each side had evidence. The question was settled by measuring the ground in the far north and at the Equator."
+    }
+   ],
+   "art": "The Earth drawn with its flattening greatly exaggerated, a dotted perfect circle over it, the equatorial and polar radii marked, and a small rocket leaving the east coast of India heading east.",
+   "context": "This card describes the Earth's bulge, the first of three effects of the Earth's spin, and how India's rockets use the spin."
+  },
+  {
+   "concept": "A long pendulum slowly changes the direction of its swing, and that shows the Earth turning under it",
+   "status": "defined",
+   "definition": "A Foucault pendulum is a heavy ball on a very long wire, free to swing in any direction. The line of its swing slowly turns through the day because the Earth is turning beneath it.",
+   "description": "Can anyone show that the Earth spins, without looking at the sky? In 1851 the French scientist Léon Foucault hung a heavy ball on a wire 67 metres long, from the dome of a great hall in Paris. He set it swinging in a straight line. Over the hours, the line of the swing slowly turned. Nothing was pushing the ball sideways. A swinging pendulum keeps its line of swing fixed, for the same reason that a spinning top keeps its axis. So the floor, the hall and the Earth were turning under the pendulum. At the North Pole, the line would turn once in 24 hours. At the Equator it would not turn at all. In between, it takes longer than a day.",
+   "examples": [
+    "A Foucault pendulum hangs in India's new Parliament building in New Delhi. At Delhi the line of swing takes about 50 hours to go once round.",
+    "Aryabhata wrote in 499 CE that the Earth turns and the stars only seem to move. The lesson on the history of astronomy tells that story."
+   ],
+   "perspectives": [],
+   "one_view": "The pendulum's turning matches the calculation for each latitude, and it has been repeated in hundreds of places. Nobody today doubts what it shows.",
+   "art": "A long pendulum swinging above a circular floor marked with hours, with a row of small pegs, some already knocked over, showing that the line of swing has moved round.",
+   "context": "This card gives a way to see the Earth's spin from inside a room, the second effect of the Earth's spin."
+  },
+  {
+   "concept": "The Earth's spin makes moving air curve, so cyclones turn one way in the north and the other way in the south",
+   "status": "defined",
+   "definition": "The Coriolis effect is the sideways curving of anything that moves a long distance over the spinning Earth. It curves paths to the right in the northern half of the Earth and to the left in the southern half.",
+   "description": "The ground at the Equator moves east at about 1,670 kilometres per hour. The ground at Delhi, on a smaller circle, moves east more slowly. Air that flows north from the Equator keeps its faster eastward speed. So it gets ahead of the ground beneath it. Seen from the ground, the air has curved to the right. This is called the Coriolis effect. It is why winds rushing in towards a patch of low pressure do not go straight in. They are turned aside and end up circling. A cyclone in the Bay of Bengal turns anticlockwise. A cyclone south of the Equator turns clockwise. Right at the Equator the effect is zero, and cyclones do not form within about 5 degrees of it.",
+   "examples": [
+    "Satellite pictures of a cyclone nearing Odisha or Tamil Nadu show its cloud bands spiralling in anticlockwise.",
+    "People say that water draining from a sink turns one way in the north and the other way in the south. That is not so. A sink is far too small, and the shape of the basin and any leftover swirl decide the direction.",
+    "Sit two people on opposite sides of a turning playground roundabout and roll a ball between them. The ball seems to curve away, though it is going straight."
+   ],
+   "perspectives": [
+    {
+     "who": "Gaspard-Gustave de Coriolis, a French engineer, in 1835",
+     "explanation": "He worked out the mathematics while studying water wheels and other turning machines. He showed that anyone who measures motion from a turning platform must add a sideways term for the sums to come out right. Weather scientists applied his result to the Earth's winds later in the century."
+    }
+   ],
+   "art": "A globe with two cyclones, one above the Equator spiralling anticlockwise near India's east coast and one below it spiralling clockwise, with curved wind arrows.",
+   "context": "This card explains the third effect of the Earth's spin: the curving of winds and the turning of cyclones."
+  },
+  {
+   "concept": "The Earth's spin is slowing, and the Moon is carrying that spin away",
+   "status": "defined",
+   "definition": "Tidal braking is the slowing of the Earth's spin by the Moon's pull on the Earth's tides. The spin the Earth loses is gained by the Moon, whose path slowly widens.",
+   "description": "The Moon's pull raises two bulges of water in the Earth's seas, which we see as tides. The Earth turns faster than the Moon goes round it. So the turning Earth drags the bulges a little ahead of the Moon. The Moon pulls back on them, and that pull is a turning force against the Earth's spin. Each day is very slightly longer than the one before, by about 2 thousandths of a second per century. But the amount of spin cannot vanish. The same bulges pull the Moon forward, and it moves to a wider path. It is moving away by about 3.8 centimetres a year. The Earth and Moon share one stock of spin, and it is passing from one to the other.",
+   "examples": [
+    "Astronauts left mirrors on the Moon between 1969 and 1972. Scientists bounce laser light off them and time its return, which gives the Moon's distance to within centimetres.",
+    "Some corals lay down a thin layer each day and a thicker band each year. Fossil corals about 400 million years old show about 400 daily layers in a year, so a day then lasted about 22 hours.",
+    "The Moon has already been slowed by the Earth's pull until it turns once for each trip round the Earth. That is why we always see the same face of it."
+   ],
+   "perspectives": [
+    {
+     "who": "John Wells, a scientist who studied fossil corals in the United States, in 1963",
+     "explanation": "He counted the fine daily ridges between yearly bands on fossil corals and found about 400. Astronomers had already calculated from the tides that ancient days must have been shorter. His count from stone agreed with their sums from the sky."
+    },
+    {
+     "who": "Historians of astronomy who study ancient eclipse records from Babylon, China and the Arab world",
+     "explanation": "Eclipses recorded more than 2,000 years ago were seen at places that would have missed them if the day had always been its present length. The size of the mismatch gives the slowing of the Earth over those centuries."
+    }
+   ],
+   "art": "The Earth with two tidal bulges tilted slightly ahead of the line to the Moon, an arrow showing the Moon tugging back on the nearer bulge, and a dotted line showing the Moon's path widening.",
+   "context": "This card shows the skater's rule working between the Earth and the Moon, and gives the evidence that days were once shorter."
+  },
+  {
+   "concept": "When a giant star's core collapses, it spins up to many turns each second",
+   "status": "defined",
+   "definition": "A neutron star is the collapsed core of a giant star, with more mass than the Sun squeezed into a ball about 20 kilometres across. A pulsar is a neutron star whose beam of radio waves sweeps past the Earth once in each turn.",
+   "description": "Here is the skater's rule at its most extreme. When a giant star runs out of fuel, its core falls in on itself. A ball larger than the Earth shrinks in less than a second to about 20 kilometres across. It keeps its amount of spin. So a core that turned perhaps once in some days ends up turning many times each second. Such a collapsed core is called a neutron star. Many send out a beam of radio waves that sweeps round like the beam of a lighthouse. Each time the beam crosses the Earth, radio telescopes pick up a pulse. In 1967 Jocelyn Bell, a student in England, found the first one. Its pulses came every 1.34 seconds, as regular as a clock.",
+   "examples": [
+    "The fastest pulsar known turns 716 times each second. A point on its equator moves at a large fraction of the speed of light.",
+    "The Giant Metrewave Radio Telescope near Pune, an array of 30 large dishes, has found and timed many pulsars.",
+    "Pulsars keep time so steadily that astronomers use sets of them as clocks spread across the sky."
+   ],
+   "perspectives": [
+    {
+     "who": "Jocelyn Bell Burnell, who made the discovery, and the committee that gave the 1974 Nobel Prize",
+     "explanation": "She had helped build the telescope and she noticed the odd signal on the paper charts. The prize went to her supervisor Antony Hewish and to Martin Ryle, and not to her. Many scientists objected. She has said she was not upset, and that students seldom shared such prizes then. In 2018 she won a prize of three million dollars and gave all of it to fund physics students from groups that are few in science."
+    }
+   ],
+   "art": "A large dim star core beside a tiny bright ball, with a slow curved arrow round the first and a fast one round the second, and two beams sweeping out from the tiny ball past a small radio dish.",
+   "context": "This card takes the rule that shrinking things spin faster to a collapsing star, and credits the student who found the first pulsar."
+  },
+  {
+   "concept": "Spinning compared with what? You can feel a spin from inside, and scientists still argue about why",
+   "status": "debated",
+   "definition": "Steady motion in a straight line cannot be felt and has meaning only when compared with something else. Rotation can be detected from inside, with no need to look out. What rotation is measured against is not agreed.",
+   "description": "The lesson on speed shows that steady motion in a straight line means nothing by itself. You must always say what it is compared with. Spinning seems different. Shut your eyes on a roundabout, and you can still tell that it is turning. Your arms are pulled outward. Isaac Newton described a test with a bucket of water hung on a twisted rope. When the bucket and the water spin together, the water's surface curves up at the sides. The water is not moving compared with the bucket. So what is it spinning compared with? Newton answered: space itself. Others have answered: all the rest of the matter in the universe. More than three hundred years later, this is still argued.",
+   "examples": [
+    "The Earth's bulge would tell a traveller in a windowless spaceship that the Earth spins, without any star to compare with.",
+    "Stir a tumbler of water and watch its surface dip in the middle and rise at the sides. That curve is the sign of spin that Newton pointed to."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in the Principia, 1687",
+     "explanation": "The curved water shows true rotation, he argued, which is rotation compared with absolute space. Space is a fixed stage that exists whether or not anything is in it."
+    },
+    {
+     "who": "Ernst Mach, an Austrian physicist, in 1883",
+     "explanation": "Nobody has ever tried the bucket in an empty universe. He argued that the water curves because it turns compared with the distant stars. If the bucket stood still and all the stars whirled round it, the water would curve just the same. On this view, a thing's resistance to spinning comes from all the other matter there is."
+    },
+    {
+     "who": "Albert Einstein, and physicists who test his theory of gravity",
+     "explanation": "Einstein was inspired by Mach. His theory says that a large spinning mass drags space round with it, very slightly. A satellite experiment that ended in 2011 measured this dragging near the Earth. But in the theory an empty universe still has a meaning for 'not rotating'. So Mach's idea is only partly built in, and physicists disagree about how much of it is true."
+    }
+   ],
+   "art": "A bucket of water hanging on a twisted rope and spinning, its water surface curved up at the sides, with a ring of faint stars drawn round the whole scene.",
+   "context": "This card raises a deep unsettled question: what a spin is measured against."
+  },
+  {
+   "concept": "Electrons and particles of light have a 'spin' that is not a little ball turning, and nobody can picture what it is",
+   "status": "idea",
+   "definition": "In physics, the spin of a particle is a fixed amount of angular momentum that the particle always has. It behaves in sums like the spin of a turning body, but the particle is not known to be turning.",
+   "description": "Follow spin down to the smallest things. An electron is one of the tiny particles in every atom. Each electron carries a fixed amount of spin. It counts in the sums just as a skater's spin does, and it can be handed from one thing to another. But an electron is not a tiny ball turning round. If it were, its surface would have to move faster than light, and experiments find no size to it at all. The amount can never be made larger or smaller, and it can never be stopped. Physicists measure it, calculate with it and build machines that use it. They do not have a picture of what it is. Here the word 'spin' is a name borrowed from tops for something nobody yet understands.",
+   "examples": [
+    "The spin of electrons makes each electron a tiny magnet. In iron these line up, and that is where a fridge magnet's pull comes from.",
+    "An MRI scanner in a hospital makes pictures of the inside of the body by turning the spins of the centres of hydrogen atoms and listening to them turn back.",
+    "When light that carries spin is absorbed by a very small hanging object, the object is given a tiny twist."
+   ],
+   "perspectives": [
+    {
+     "who": "C. V. Raman and S. Bhagavantam, in Kolkata, in 1931",
+     "explanation": "By measuring how light scatters from molecules of gas, they showed that each particle of light, called a photon, carries one fixed unit of spin. They titled their paper an experimental proof of the spin of the photon."
+    },
+    {
+     "who": "George Uhlenbeck and Samuel Goudsmit, two students in the Netherlands, in 1925",
+     "explanation": "They proposed that the electron spins like a top, to explain fine details in the light from atoms. Older physicists objected at once that a ball so small could not really turn that fast. The students were right about the amount and wrong about the picture."
+    },
+    {
+     "who": "Physicists today, on what spin is",
+     "explanation": "The mathematics of spin is exact and has passed every test. In the equations, spin comes out of joining quantum physics with Einstein's ideas about space and time. Many physicists say that is all the explanation there is. Others think a deeper picture may yet be found. In physics an 'observer' of spin means any measuring device, and not a mind."
+    }
+   ],
+   "art": "A spinning top on the left with a clear curved arrow, and on the right a fuzzy dot labelled 'electron' with a dotted arrow and a question mark where the curved arrow would be.",
+   "context": "This card follows spin down to electrons and light and says honestly that science can measure this spin but cannot picture it."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Bacteria swim by turning true rotary motors built of protein, at a hundred turns a second or more.",
+   "evidence": "In 1973 Howard Berg and Robert Anderson argued that the thin tails of bacteria rotate like a ship's propeller and do not wave. In 1974 Michael Silverman and Melvin Simon stuck bacteria to glass by their tails and watched the cell bodies go round and round. Each motor is a ring of proteins set in the cell's wall and driven by a flow of charged particles. So living beings were using the wheel billions of years before people made one."
+  },
+  {
+   "text": "The molecule that makes the energy-carrying chemical in almost every living cell has a part that spins.",
+   "evidence": "Paul Boyer proposed in the 1970s that this enzyme works by rotating, and John Walker's team mapped its shape in 1994. In 1997 a team in Japan fixed a tiny glowing rod to the enzyme's central stalk and watched the stalk turn under a microscope, in steps of a third of a circle. Boyer and Walker shared a Nobel Prize in 1997."
+  },
+  {
+   "text": "When mass inside the Earth moves closer to the axis, the day gets shorter, as the skater's rule predicts.",
+   "evidence": "The great earthquake off Sumatra in December 2004 shifted a huge slab of rock slightly inward. Scientists at NASA calculated that it shortened the day by a few millionths of a second. Large dams that hold water far from the axis, and the melting of polar ice that lets water flow towards the Equator, lengthen the day by similar tiny amounts."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A thing's resistance to being spun or pushed comes from all the other matter in the universe.",
+   "who": "Ernst Mach in 1883, and later physicists including Dennis Sciama in the 1950s",
+   "for": "The frame in which a bucket of water stays flat is the same frame in which the distant galaxies do not turn. That would be a strange coincidence if the two had nothing to do with each other.",
+   "against": "Einstein's theory of gravity, which has passed every test, allows universes in which this is not true. Nobody has found a way to test the idea directly.",
+   "status": "minority",
+   "context": "This is a serious idea about what spin is measured against. It has never been shown right or wrong."
+  },
+  {
+   "claim": "Venus spins backwards because a huge body struck it long ago.",
+   "who": "Many planet scientists since the 1970s",
+   "for": "Giant collisions were common when the planets were forming, and one seems to have made our Moon. A hit at the right angle could reverse a planet's spin.",
+   "against": "A 2001 calculation showed that the Sun's pull on Venus's thick, heavy air could have slowed and reversed the spin with no collision. No direct evidence of a collision has been found.",
+   "status": "debated",
+   "context": "Two accounts fit what is known about Venus, and new spacecraft may help to choose between them."
+  },
+  {
+   "claim": "Water draining from a sink or a bucket turns one way north of the Equator and the other way south of it.",
+   "who": "A popular belief, often shown to tourists at the Equator",
+   "for": "The Coriolis effect is real, and it does set the direction of cyclones, which are hundreds of kilometres wide.",
+   "against": "Over the width of a sink the effect is many thousands of times weaker than the swirl left from filling the basin. Only very careful experiments, with water left still for a day in a wide tank, have detected it.",
+   "status": "rejected",
+   "context": "This belief takes a true effect and applies it at a size where it is far too weak to matter."
+  },
+  {
+   "claim": "The Earth's spin and the Moon both came from one giant collision.",
+   "who": "William Hartmann and Donald Davis in 1975, and most planet scientists since",
+   "for": "Moon rocks are very like the Earth's outer rock and have little iron. A glancing collision explains that, and the large amount of spin the Earth and Moon share.",
+   "against": "Moon rock and Earth rock are almost too alike. In the simplest models the Moon should be made mostly of the body that struck. Newer versions of the idea try to fix this, and they do not agree with each other.",
+   "status": "accepted",
+   "context": "The main idea is widely accepted. The details are being reworked as rock measurements improve."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "One peg balanced two pegs just by sitting farther out. So is the 'strength' of a force in the force, or in where it is?",
+   "kind": "deep",
+   "hint": "Think about what stayed the same about the peg and what changed."
+  },
+  {
+   "q": "A lever lets a small force do a big job by moving farther. Is anything ever gained for nothing, anywhere?",
+   "kind": "big",
+   "hint": "Try to think of a tool, a machine or a trick that gives more than is put in. Then ask what was paid in each case."
+  },
+  {
+   "q": "The skater speeds up with nobody pushing her. Is it right to say she changed her own motion?",
+   "kind": "deep",
+   "hint": "Ask what she changed and what she could not change."
+  },
+  {
+   "q": "If the whole universe were one bucket of water and nothing else, could it be spinning?",
+   "kind": "deep",
+   "hint": "Think about how you would tell, and what you would compare it with."
+  },
+  {
+   "q": "Your muscles pull seven times harder than the load in your hand. Why would a body be built to waste force like that?",
+   "kind": "deep",
+   "hint": "Ask what an animal needs more often: great force or quick reach."
+  },
+  {
+   "q": "The Earth's day is getting longer because of the Moon. Is the Moon taking something from the Earth, or are they sharing it?",
+   "kind": "big",
+   "hint": "Follow the amount of spin. Where is it at the start, and where is it at the end?"
+  },
+  {
+   "q": "Jocelyn Bell found the first pulsar and others received the prize. What should count as 'making a discovery'?",
+   "kind": "big",
+   "hint": "List who built the telescope, who noticed the signal, who believed it and who explained it."
+  },
+  {
+   "q": "Bacteria have had spinning motors for billions of years. Did people invent the wheel, or find it again?",
+   "kind": "big",
+   "hint": "Think about what 'invent' means when another being already does the same thing."
+  },
+  {
+   "q": "Physicists call the electron's property 'spin' though nothing is known to turn. Does giving something a familiar name help us understand it, or get in the way?",
+   "kind": "deep",
+   "hint": "Think of other names in science that were borrowed from everyday things, and what each one gets right and wrong."
+  }
+ ],
+ "story": {
+  "title": "Where the Wheel's Turning Went",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Manamadurai, Tamil Nadu, a town known for its pottery. The people and the saying about borrowing are imagined. What is real: the traditional potter's wheel is heavy at the rim and is spun up with a stick, a person who spins a wheel pushes the ground the opposite way, the total amount of spin is unchanged, and the Earth's own spin is very slowly passing to the Moon. Nobody knows where the first turning in the universe came from.",
+  "text": [
+   "In the May holidays Kani, who was nine, went with her cousin Arul to stay near the potters' street in Manamadurai. Every morning she stood at the gate of Ponni akka's yard and watched.",
+   "Ponni akka's wheel was as wide as a cart wheel and lay flat, balanced on a stone point. Its rim was thick and heavy with clay and coir. She slipped a stick into a notch near the edge and whirled it, six or seven times, fast. Then she pulled the stick out. The wheel ran by itself, smooth and silent. She dropped a lump of clay at the centre and wet her hands. By the time the wheel had slowed, a pot was standing there.",
+   "'Nearly four minutes,' said Kani, who had been counting. 'Why does it keep going?'",
+   "'Why would it stop?' said Ponni akka.",
+   "'Friction,' said Arul. He was twelve, and he had just finished Class 7. 'The pivot rubs, and your hands rub on the clay. Friction eats the motion and turns it to heat. Then it is gone.'",
+   "'Heat, yes,' said Ponni akka. 'Touch the pivot stone after a morning's work. But I asked about the turning. Heat goes in every direction. My wheel turned one way. Where did the one-way go?'",
+   "Arul opened his mouth and shut it again.",
+   "From the verandah, old Chellamma paatti laughed. She had made pots for sixty years, until her wrists gave up. 'My mother used to say the wheel borrows its turn from the ground,' she said, 'and pays it back before evening.'",
+   "'That is only a saying,' said Arul.",
+   "'Then test it,' said Ponni akka. She spread an old gunny sack on the smooth cement and handed Kani the stick. 'Stand on that, and spin the wheel for me.'",
+   "Kani set the stick in the notch and heaved. The wheel began to move to her right. Her feet, on the sack, slid to the left. She nearly sat down.",
+   "'Again. Watch your feet.'",
+   "She tried again. Each time she drove the wheel one way, her feet were driven the other way.",
+   "'Now get off the sack,' said Ponni akka.",
+   "On bare ground Kani's feet held. The wheel came up to speed.",
+   "'Your feet pushed just as hard that time,' said Ponni akka. 'What did they push on?'",
+   "'The ground.'",
+   "'And the ground is fixed to what?'",
+   "Kani looked down. 'To everything. The whole Earth.'",
+   "She worked it out slowly. To turn the wheel one way, she had to push the Earth the other way. The Earth was so huge that its share of the turning was far too small to see. But it was there. Then, for four minutes, the pivot rubbed on its stone and the clay rubbed on akka's hands. Each rub handed a little of the wheel's turning back to the ground, until the wheel and the Earth were even again.",
+   "'Borrowed and paid back,' said Kani.",
+   "'So paatti's mother was right,' said Ponni akka.",
+   "'And I was right too,' said Arul. 'The energy did become heat.'",
+   "'You were,' said Ponni akka. 'You were counting one thing, and she was counting another. It took both of you to say what happened.'",
+   "Kani turned the finished pot in her hands. It was perfectly round. That roundness had been made by the turning. The turning had gone back into the ground, but the pot had kept its shape.",
+   "That night the three of them sat on the step. A half Moon stood over the tiled roofs.",
+   "'Our teacher said the Earth is slowing,' said Arul. 'The days get longer. A tiny bit.'",
+   "'Then somebody is borrowing from the Earth,' said Kani. 'Who?'",
+   "Arul pointed up. 'The Moon. It gets the spin. It moves a little farther off each year.'",
+   "Kani thought of the wheel and the ground, and then of the Earth and the Moon. Nothing she could think of turned alone. Every turning had been handed over by something else, which now turned a little less, or the other way.",
+   "'Paatti,' she said. 'If every turn is borrowed from another turn, who lent the first one?'",
+   "Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother did not tell me.'"
+  ],
+  "epiphany": "Nothing begins to turn by itself. To spin the wheel one way, Kani had to push the Earth the other way, and when the wheel slowed, its turning went back into the ground. Turning is only ever handed from one thing to another, and where the first turning came from is not known.",
+  "ask": [
+   "Arul said the motion turned into heat, and Chellamma paatti said the wheel paid its turn back to the ground. What was each of them counting?",
+   "When you start to run in a circle in a playground, what are you pushing the other way?",
+   "Kani asked who lent the first turn. What do you think, and what would you need to know to answer?"
+  ],
+  "art": [
+   "A woman potter in a yard whirling a wide, heavy, flat wheel with a stick, a lump of clay at its centre, with a girl counting at the gate.",
+   "A girl standing on a gunny sack on smooth cement, pushing a potter's wheel with a stick while her feet slide the opposite way.",
+   "Three people on a doorstep at night under a half Moon above tiled roofs, with a finished clay pot beside them."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, scholars took the Earth to be a perfect ball. Its shadow on the Moon in an eclipse is round. In 1672 the French astronomer Jean Richer took a fine pendulum clock to Cayenne, near the Equator in South America. There it lost about two and a half minutes a day. In 1687 Isaac Newton explained why. A spinning Earth should bulge at the Equator, so Cayenne is farther from the Earth's centre and gravity there is a little weaker. But surveys in France by Jacques Cassini seemed to show an Earth stretched at the poles. The French Academy sent two expeditions to measure the length of one degree of latitude. One went to Lapland in 1736, led by Pierre Louis Maupertuis. The other worked near the Equator, in what is now Ecuador, from 1735 for about nine years. Its French leaders, Louis Godin, Pierre Bouguer and Charles Marie de La Condamine, worked with the Spanish officers Jorge Juan and Antonio de Ulloa, and with Pedro Vicente Maldonado, a scientist born in Ecuador, who mapped the country for them. A degree turned out longer in Lapland than at the Equator. The Earth is flattened at the poles, as Newton had said.",
+  "who": "Jean Richer, Isaac Newton, Jacques Cassini, Pierre Louis Maupertuis, Louis Godin, Pierre Bouguer, Charles Marie de La Condamine, Jorge Juan, Antonio de Ulloa, Pedro Vicente Maldonado",
+  "when": "1672 to about 1744",
+  "wrong_idea": "People believed the Earth was a perfect ball, and some careful surveyors then believed it was stretched at the poles. A perfect ball fitted the round shadow seen in eclipses. Measuring the ground itself in the far north and at the Equator showed the bulge that spin produces."
+ },
+ "roots": {
+  "context": "You have found the rule for turning with a hanger and pegs, and followed spin from a skater to a star. Now we ask what turning tells us about ourselves, about life and about the world.",
+  "deep_truth": {
+   "truth": "On the hanger, one peg held up two pegs. That peg weighed the same at every mark on the bar. Far out it balanced two, and close in it could not balance one. Nothing about the peg had changed, only where it was. So what a force does is decided by the force and its place together, and cannot be found by looking at the force alone.",
+   "habit": "We speak of a 'strong' or a 'weak' push as if the strength were all inside the push. That habit makes us judge a thing by itself, cut off from where it stands. The balance shows that the same thing has a different effect in a different place.",
+   "evidence": "One peg at 16 centimetres balanced two pegs at 8 and four pegs at 4. Moved in to 4 centimetres, the same single peg was outweighed by one peg at 8."
+  },
+  "three": {
+   "who_am_i": "Your arms and legs are levers, and your muscles pull many times harder than the loads you lift. You stand on a planet that carries you eastward faster than an aeroplane. Each step you take pushes that planet back a little. You are inside the turning, and you add to it.",
+   "what_is_life": "Bacteria swim with spinning motors of protein, and a spinning enzyme makes the fuel for almost every living cell. Life did not wait for people to invent the wheel. Turning is built into living beings at their smallest scale.",
+   "what_is_this_world": "Electrons, tops, planets, stars and galaxies all carry spin. Spin is never made from nothing and never lost. It is handed on, from a cloud to a star, from the Earth to the Moon, from a potter's wheel to the ground. The world keeps this account exactly."
+  },
+  "thread": "This lesson had two halves, and they said one thing. On the hanger, the effect of a peg depended on where the peg sat among the others. In the spinning half, nothing could change its own amount of spin without handing some to something else: the skater to her arms, the Earth to the Moon. So neither a push nor a spin can be fully described by looking at one thing alone. The pivot and the partner always come into it. Consciousness is the ground from which the turning thing, its pivot and its partner all arise, and the exact keeping of spin is one sign of how closely they belong together. Many physicists would call this exact keeping a rule of bookkeeping and no more, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 11, said to be by Laozi, China, about the 4th century BCE",
+    "teaching": "Thirty spokes meet at one hub. It is the empty space at the centre that makes the wheel useful.",
+    "link": "The hub is where the axle passes, the line that does not travel while everything round it does. The lesson found that every turning has such a still line, and that a force aimed at it does nothing. The text draws its own conclusion about emptiness, which science does not test."
+   },
+   {
+    "source": "Shvetashvatara Upanishad, chapter 1, the verses on the wheel of Brahman",
+    "teaching": "The sage pictures the whole world as one great wheel in which all beings live and move. A being wanders round in it for as long as they think of themselves as separate from the one who turns it.",
+    "link": "The Upanishad is speaking of the self and the ground of everything, not of mechanics. The lesson's small finding has the same shape: nothing turns as a separate thing, since every spin is one share of a total that is held in common."
+   },
+   {
+    "source": "Archimedes, as reported by Pappus of Alexandria in his Collection, book 8, about 340 CE",
+    "teaching": "Give me a place to stand, and I shall move the Earth.",
+    "link": "The saying is usually read as a boast about levers. It also admits something. Even to move the Earth, he would need somewhere else to stand and something to push against. The girl on the gunny sack found the same."
+   }
+  ],
+  "science": [
+   {
+    "text": "The total amount of spin of a system with no outside turning force acting on it never changes. This has been tested from atoms to galaxies.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether rotation is measured against space itself or against all the other matter in the universe has been argued since Newton and Mach, and is not resolved.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Many physicists, and philosophers who hold a physicalist view",
+   "view": "The keeping of spin follows from one fact about space: the laws of physics are the same in every direction. The mathematician Emmy Noether proved this link in 1918. On this view it is a fact about the evenness of space and needs no talk of belonging or oneness. A peg is a peg, and its turning effect is a number we calculate."
+  },
+  "practice": {
+   "title": "Finding the still line",
+   "mins": 3,
+   "say": "Stand in a clear space with your arms out wide. Turn slowly on the spot, twice round, with your eyes open and looking far ahead. Stop if you feel dizzy. Now stand still and close your eyes. Feel the line that runs from the top of your head down through your body to the floor between your feet. When you turned, everything went round that line, and the line itself went nowhere. Now think of the Earth turning under you, right now, round a line through its poles. Stay still for five breaths and notice that you are being carried round all the same.",
+   "kid": "Stand with your arms out and turn slowly twice, eyes open. Stop if you feel dizzy. Then stand still, close your eyes, and feel the line from your head down to the floor. Everything turned round that line. Now think of the Earth turning under you, and stay still for five breaths."
+  },
+  "ask": [
+   "The same peg did more when it sat farther out. Where in your own day does where you are change what you can do?",
+   "You cannot start turning without pushing something the other way. What do you push against when you turn round on the spot?",
+   "If every spin was handed on from another spin, what would you want to ask about the very first one?"
+  ],
+  "art": "A child standing with eyes closed and arms out, a faint dotted line running from the top of the head to the floor, and behind them a small Earth with the same kind of dotted line through its poles."
+ },
+ "open_questions": [
+  {
+   "q": "What is rotation measured against?",
+   "why_open": "Newton said absolute space, and Mach said the rest of the matter in the universe. Einstein's theory includes part of Mach's idea and not all of it. No experiment can empty the universe to check."
+  },
+  {
+   "q": "What is the spin of an electron?",
+   "why_open": "It is measured exactly and behaves in sums like ordinary spin, but an electron shows no size and cannot be a turning ball. The mathematics works, and a picture is missing."
+  },
+  {
+   "q": "Why does Venus turn so slowly, and backwards?",
+   "why_open": "A giant collision and the Sun's long pull on Venus's thick air can each produce the result in calculations. Too little is known about the inside and the history of Venus to choose."
+  },
+  {
+   "q": "Is there one simple rule that tells if a bicycle design will balance by itself?",
+   "why_open": "The 2011 experiment showed that neither spinning wheels nor a trailing front wheel is needed. The full equations can be solved for any one design, but no simple rule has been found."
+  },
+  {
+   "q": "Where did the first turning come from?",
+   "why_open": "Clouds, galaxies and stars got their spin from the pulls of their neighbours as they formed. Careful surveys find no sign that the universe as a whole rotates. Why there was unevenness to start the first turnings is part of the unsolved question of how the universe began."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Archimedes, 'On the Equilibrium of Planes', about 250 BCE",
+   "Joseph Needham, 'Science and Civilisation in China', volume 4, part 1, 1962 (on the Mohist Canon and the balance)",
+   "Giovanni Alfonso Borelli, 'De Motu Animalium', 1680",
+   "Isaac Newton, 'Philosophiae Naturalis Principia Mathematica', 1687 (the shape of the Earth and the bucket argument)",
+   "Ernst Mach, 'The Science of Mechanics', 1883",
+   "J. D. G. Kooijman, J. P. Meijaard, J. M. Papadopoulos, A. Ruina and A. L. Schwab, 'A bicycle can be self-stable without gyroscopic or caster effects', Science, 2011",
+   "David E. H. Jones, 'The stability of the bicycle', Physics Today, 1970",
+   "A. C. M. Correia and J. Laskar, 'The four final rotation states of Venus', Nature, 2001",
+   "John W. Wells, 'Coral growth and geochronometry', Nature, 1963",
+   "F. R. Stephenson, 'Historical Eclipses and Earth's Rotation', Cambridge University Press, 1997",
+   "A. Hewish, S. J. Bell and others, 'Observation of a rapidly pulsating radio source', Nature, 1968",
+   "C. V. Raman and S. Bhagavantam, 'Experimental proof of the spin of the photon', Indian Journal of Physics, 1931",
+   "G. E. Uhlenbeck and S. Goudsmit, Naturwissenschaften, 1925",
+   "H. C. Berg and R. A. Anderson, 'Bacteria swim by rotating their flagellar filaments', Nature, 1973",
+   "M. Silverman and M. Simon, 'Flagellar rotation and the mechanism of bacterial motility', Nature, 1974",
+   "H. Noji, R. Yasuda, M. Yoshida and K. Kinosita, 'Direct observation of the rotation of F1-ATPase', Nature, 1997",
+   "W. K. Hartmann and D. R. Davis, 'Satellite-sized planetesimals and lunar origin', Icarus, 1975",
+   "C. W. F. Everitt and others, 'Gravity Probe B: final results', Physical Review Letters, 2011",
+   "Richard Feynman, 'The Feynman Lectures on Physics', volume 1, chapter 4"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The Class 3 lesson on tops, the Class 4 lesson on going round, the lessons on inertia and momentum and the lesson on the birth of the solar system are each pointed to in one line and not repeated. Turning effect is taught here because the packet asks for it. If a separate lesson on levers or simple machines exists, cards 3 to 6 should be compared with it. Swivel-chair and turning-on-the-spot activities say to stop if dizzy. The whirled rubber on a string is an example only and needs an open space.",
+  "main_investigation": "The Hanger and Pegs Balance (about 30 minutes). Hang a plastic clothes hanger with a straight bottom bar from a door handle or a rod, so that it swings freely. Mark the middle of the bar, and then mark every 2 centimetres out to 16 centimetres on each side. Use clothes pegs that are all the same. Clip one peg at 16 centimetres on the left. The child first guesses where two pegs clipped together must go on the right to make the bar level, and says why. Then they test it by sliding the two pegs until the bar is level against a line on the wall. Repeat with four pegs, and with other pairs the child chooses, three tries each. Record pegs and distance for each side and multiply. The products on the two sides should match each time: one peg at 16 balances two at 8 and four at 4. Then the child uses the rule to predict a new case, such as three pegs at 4 against one peg, and tests it. Backup: if the hanger's hook sticks or the bar is not straight, hang a 30 centimetre ruler by a thread tied at its middle and tape matching coins to it. What the test cannot show: it finds the rule for balance, and says nothing about how fast an unbalanced bar will turn.",
+  "verify": [
+   "The Mohist Canon's description of the balance and its date of about 300 BCE.",
+   "Pappus's report of Archimedes' saying, Collection book 8.",
+   "The etram, the lever for lifting well water in Tamil Nadu and Andhra Pradesh.",
+   "Borelli's 1680 book and his finding about muscle forces. The 4 centimetre and 30 centimetre arm figures.",
+   "Skater's spin rates of about one turn a second rising to three or more.",
+   "The 2011 bicycle experiment, David Jones 1970, and Klein and Sommerfeld 1910.",
+   "Planet spin figures: Jupiter under 10 hours, Venus 243 days backwards, Uranus tilt 98 degrees and 42-year polar day, Sun about 25 days.",
+   "Correia and Laskar 2001 on Venus.",
+   "Earth's radii 6,378 and 6,357 kilometres, weight about half a part in a hundred less at the Equator, Chimborazo.",
+   "Sriharikota's eastward ground speed of about 1,600 kilometres per hour.",
+   "Foucault 1851, wire of 67 metres. The Foucault pendulum in the new Parliament building and the figure of about 50 hours at Delhi.",
+   "Coriolis 1835, and no cyclones within about 5 degrees of the Equator.",
+   "Day lengthening by about 2 thousandths of a second per century, and the Moon moving away by 3.8 centimetres a year.",
+   "John Wells 1963: about 400 days in a year about 400 million years ago.",
+   "Jocelyn Bell 1967, pulses every 1.34 seconds, 1974 Nobel Prize to Hewish and Ryle, her 2018 prize and gift.",
+   "Fastest known pulsar at 716 turns a second, and the Giant Metrewave Radio Telescope's 30 dishes near Pune.",
+   "Raman and Bhagavantam 1931 on the spin of the photon. Uhlenbeck and Goudsmit 1925.",
+   "The satellite experiment that ended in 2011 measuring the dragging of space (Gravity Probe B).",
+   "Berg and Anderson 1973, Silverman and Simon 1974, and the 1997 observation of the spinning enzyme.",
+   "The 2004 Sumatra earthquake shortening the day by a few millionths of a second.",
+   "Richer in Cayenne in 1672 losing about two and a half minutes a day, the two expeditions and their dates, and Pedro Vicente Maldonado's part.",
+   "Tao Te Ching chapter 11, and the Shvetashvatara Upanishad's wheel of Brahman in chapter 1 (commonly verses 4 and 6). No verse number is printed in the lesson.",
+   "Emmy Noether's 1918 theorem linking the keeping of spin to space being the same in every direction.",
+   "Hartmann and Davis 1975 on the giant collision.",
+   "The story's detail that a traditional stick-spun potter's wheel runs for nearly four minutes."
+  ],
+  "flashcard_words": [
+   "force", "pivot", "hinge", "spanner", "turning effect", "moment", "torque", "newton", "newton-metre", "balance", "clockwise", "anticlockwise", "lever", "work", "counterweight", "wheel and axle", "gear", "crank", "muscle", "joint", "centre of mass", "topple", "axis", "mass", "flywheel", "angular momentum", "energy", "energy of motion", "gyroscope", "self-stability", "rotation", "planet", "Equator", "radius", "bulge", "pendulum", "Foucault pendulum", "Coriolis effect", "cyclone", "tide", "tidal braking", "neutron star", "pulsar", "electron", "photon", "spin of a particle"
+  ]
+ }
+}
