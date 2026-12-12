@@ -8,45 +8,65 @@
  },
  "intro": {
   "hook": "Think of your own name. Did you know it on the day you were born? No. But on that day you already knew how to cry, how to suck and how to grip a finger. Where did each of these come from?",
-  "text": "Some things a body can do from the start, and some it has to learn. Today you test the learning side on yourself, with a soft band on your wrist that you will slowly stop feeling. Then you follow scientists who ask harder questions. Can a fox be bred to be tame? Can a newborn snake have a taste for slugs that nobody taught her? Can a baby tell us what she can hear, though she cannot speak? You will find that born and learned are not two boxes. They are two sides of one body meeting one world.",
+  "text": "Some things a body can do from the start, and some it has to learn. Today you test the learning side on yourself, with a soft band on your wrist that you will slowly stop feeling. First, a kitten shows you the four questions that scientists ask about any behaviour. Then you follow scientists who ask harder questions. Can a fox be bred to be tame? Can a newborn snake have a taste for slugs that nobody taught her? Can a baby tell us what she can hear, though she cannot speak? You will find that born and learned are not two boxes. They are two sides of one body meeting one world.",
   "art": "A newborn gripping a finger, a toddler stepping, and a child with a soft cloth band on the wrist, drawn in a row."
  },
  "outcomes": [
-  "I can ask four different questions about one behaviour, and say why 'inborn or learned?' answers only one of them.",
-  "I can explain, with the area of a field, why a behaviour cannot be cut into a share from genes and a share from experience.",
-  "I can describe three kinds of evidence that genes shape behaviour: breeding, comparing places, and testing newborns with no experience.",
-  "I can say what habituation is, show it on myself with the Wristband Test, and explain what brings the feeling back.",
-  "I can explain how scientists use getting used to things to ask babies and animals questions they cannot answer in words.",
-  "I can say why wild animals losing their fear of people is risky, and how to watch wild animals safely from a distance."
+  "You will be able to ask four questions about one behaviour, like a kitten's pounce. What sets the pounce off? How did she grow into it? What is it for? How did cats come to have it? You will see that 'inborn or learned?' answers only one of the four.",
+  "You will find out why a behaviour cannot be cut into one share from genes and one share from experience. The area of a field, which needs both length and width, will show you why.",
+  "You will be able to describe three ways to find out if genes shape behaviour. One is breeding. One is comparing animals from different places. One is testing newborns who have had no experience yet.",
+  "You will find out what it means to get used to something (the word is habituation). You will try the Wristband Test, notice that you stop feeling the band after a while, and find out what brings the feeling back.",
+  "You will find out how scientists use getting used to things to ask babies and animals questions without words. They show a baby the same picture again and again until she stops looking. Then they show a new one. If she looks again, she noticed that it is different.",
+  "You will be able to say why a wild animal who loses her fear of people can be in danger. You will also learn how to watch wild animals safely from far away."
  ],
  "explanations": [
   {
-   "concept": "One behaviour has four different 'where from?' questions, and 'inborn or learned?' answers only one",
+   "concept": "One behaviour can be asked about in four different ways",
    "status": "defined",
-   "definition": "Scientists ask four separate questions about any behaviour. What sets it off, and how does the body do it? How does it grow in one life? What is it for? How did the kind come to have it over many generations? 'Inborn' and 'learned' are two answers to the second question only.",
-   "description": "A kitten pounces on a moving string. What sets it off? Her eyes pick up the motion and her muscles do the rest. How did it grow? Play with her brothers and sisters makes the pounce better. What is it for? Many scientists think pouncing is practice for catching prey. How did cats come to pounce? Cats whose ancestors hunted well left more kittens. These four answers do not compete. A behaviour is called innate when it appears without any particular lesson, and learned when it needed experience. The Dutch scientist Niko Tinbergen set out the four questions in 1963 CE, so that scientists would stop talking past each other.",
+   "definition": "A behaviour is anything a living being does, such as pouncing, singing or hiding. Scientists ask four different questions about one behaviour. What sets it off right now? How did it grow in this one life? What is it for? How did the whole kind come to have it over many generations?",
+   "description": "Watch one kitten pounce on a moving string. Question one: what sets it off right now? Her eyes see the string move, and her muscles do the pounce. Question two: how did it grow in her life? Play with her brothers and sisters made her pounce better. Question three: what is it for? Many scientists think pouncing is practice for catching prey. Question four: how did cats come to pounce at all? Long ago, cats who hunted well left more kittens, and those kittens pounced too. All four answers are true together, and none cancels another.",
    "examples": [
-    "A kitten pouncing at a string: four questions, four different answers, all true together.",
-    "A crow ducks when a stone is thrown. The motion sets it off, an earlier scare may have shaped it, and it helps the crow stay safe.",
-    "A newborn grips a finger. A reflex runs it, and the body builds it before birth. It helps a baby hold on to a carer, and other primate babies grip too."
+    "A kitten pounces at a string. Her eyes and muscles set off the pounce, and play with her brothers and sisters shaped it. The pounce is practice for hunting, and cats whose ancestors hunted well left more kittens.",
+    "A crow ducks when a stone is thrown. Her eyes see the stone move, and her muscles duck. A scare earlier in her life may have made her duck faster. Ducking keeps her from being hit, and crows whose ancestors ducked well left more young.",
+    "A newborn baby grips a finger put in her palm. The touch sets off a reflex, a quick movement the body makes by itself, and the body builds this reflex before birth. The grip helps a baby hold on to her carer, and baby monkeys and apes grip too."
    ],
    "perspectives": [
     {
      "who": "Niko Tinbergen, a Dutch scientist who worked in Oxford, in 1963 CE",
-     "explanation": "Any behaviour needs four answers: its cause now, its growth in one life, its use, and its history over generations. A scientist who gives only one answer has not finished."
+     "explanation": "Any behaviour needs four answers: what sets it off now, how it grew in one life, what it is for, and how the kind came to have it. A scientist who gives only one answer has not finished. Tinbergen set these four out in 1963 so that scientists would stop talking past each other."
     },
     {
      "who": "Ernst Mayr, a German-born biologist, in 1961 CE",
-     "explanation": "The four questions fall into two groups. 'How does it work in this body?' is a nearby cause. 'Why did the kind come to have it?' is a long-ago cause. Mixing the two groups causes many arguments."
+     "explanation": "The four questions fall into two groups. The first two ask what is happening in one body, now and as she grows. Mayr called this the nearby cause. The last two ask what the behaviour is for and how the whole kind came to have it over many generations. He called this the long-ago cause. For the kitten, her eyes and her play are the nearby cause, and her hunting ancestors are the long-ago cause. Mixing the two groups causes many arguments."
     }
    ],
    "art": "A kitten pouncing at a string, with four arrows leading to four small pictures: eyes and muscles, siblings playing, a hunting cat, and a line of ancestors.",
-   "context": "This card gives four separate questions that scientists ask about any behaviour, and shows that 'inborn or learned?' is only one of them."
+   "context": "This card gives the four separate questions that scientists ask about any behaviour, using a kitten."
+  },
+  {
+   "concept": "'Inborn' and 'learned' are two answers to just one of the four questions",
+   "status": "defined",
+   "definition": "A behaviour is called inborn (or innate) when it shows up without any particular lesson. It is called learned when it needed experience to appear or to grow.",
+   "description": "Go back to the kitten. Question two asked how her pounce grew in her life. There are two kinds of answer. Inborn means the pounce shows up without a lesson, as a newborn baby's grip does. Learned means the pounce needs experience, as riding a bicycle does. Most behaviours turn out to be a mixture, and later cards show how. So 'inborn or learned?' answers one question only. It does not tell us what sets the behaviour off, what it is for, or how the kind came to have it.",
+   "examples": [
+    "A baby grips a finger put in her palm without being taught, so we call the grip inborn.",
+    "A child learns to ride a bicycle with practice, so we call riding learned.",
+    "A crow who learns that the rattle of a shutter means food has learned it in her own life."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study behaviour today",
+     "explanation": "Most agree that 'inborn' and 'learned' are useful labels. They also agree that most behaviours need both a body that is ready and some experience. The next cards show why."
+    }
+   ],
+   "art": "A baby's hand gripping a finger on one side, and a child on a bicycle on the other, joined by a line labelled with the kitten's second question.",
+   "context": "This card explains the words inborn and learned, and shows that they answer only the second of the four questions.",
+   "one_view": "Scientists agree on these two words as labels. What they argue about is how often a behaviour is purely one or the other."
   },
   {
    "concept": "A behaviour cannot be cut into a share from genes and a share from experience",
    "status": "defined",
-   "definition": "Genes and surroundings work together to build a body that behaves. So the behaviour of one being cannot be split into a genes part and a world part. Scientists can ask a different question. When the members of a group differ, how much of the difference goes with differences in genes?",
+   "definition": "Genes are short stretches of DNA, the instructions inside every cell that help build a body. Genes and surroundings work together to build a body that behaves. So the behaviour of one being cannot be split into a genes part and a world part. Scientists can ask a different question. When the members of a group differ, how much of the difference goes with differences in genes?",
    "description": "The psychologist Donald Hebb is often reported to have been asked how much of a person comes from genes and how much from surroundings. He is said to have answered with another question. How much of a field's area comes from its length, and how much from its width? A field 10 metres long and 6 metres wide has an area of 60 square metres. Make the width zero and the area is zero. Make the length zero and the area is zero too. Neither side owns a share. In the same way, with no genes there is no body to behave, and with no surroundings no body can grow. Song, language and play come out of both together.",
    "examples": [
     "A field 10 metres by 6 metres has an area of 60 square metres. Cut the length to 5 and the area is 30. You cannot say which side 'caused' the area.",
@@ -59,7 +79,7 @@
      "explanation": "For one being, the question 'what share is genes?' makes no sense, just as 'what share of the area is length?' makes no sense. Both are needed in full."
     },
     {
-     "who": "Researchers who study twins and adopted children",
+     "who": "Researchers who study twins and adopted children, who are alike or different in genes and in homes",
      "explanation": "They compare how alike relatives are and say that in a group, part of the differences between members goes with differences in genes. They warn that this number belongs to a group at one place and time. It does not say how much of any one person comes from genes."
     }
    ],
@@ -69,8 +89,8 @@
   {
    "concept": "Breeding shows that genes help shape behaviour, as in maze-running rats and herding dogs",
    "status": "defined",
-   "definition": "Suppose animals are chosen for a behaviour, and their young show more of it. If the young were all raised in the same way, then differences in genes helped shape that behaviour.",
-   "description": "In the 1920s and 1930s CE, the psychologist Robert Tryon at the University of California in Berkeley bred together rats. He chose rats that made few mistakes in a maze. He bred together rats that made many mistakes too. After many generations (accounts say about 18) the two lines had grown far apart. People called them 'maze-bright' and 'maze-dull'. Later tests found a catch. The 'bright' rats were not better at every task, and the two lines also differed in things like how fearful they were. So breeding shows that genes matter, and it shows how a label like 'bright' can hide what really changed.",
+   "definition": "Selective breeding means choosing which animals have young. Suppose animals are chosen for a behaviour, and their young show more of it. If the young were all raised in the same way, then differences in genes helped shape that behaviour.",
+   "description": "In the 1920s and 1930s CE, the psychologist Robert Tryon at the University of California in Berkeley bred together rats. He chose rats that made few mistakes in a maze. He bred together rats that made many mistakes too. A generation is one step from parents to their young. After many generations (accounts say about 18) the two lines had grown far apart. People called them 'maze-bright' and 'maze-dull'. Later tests found a catch. The 'bright' rats were not better at every task, and the two lines also differed in things like how fearful they were. So breeding shows that genes matter, and it shows how a label like 'bright' can hide what really changed.",
    "examples": [
     "Puppies of herding breeds often crouch and stare at moving things before any training, because shepherds went on choosing dogs that did this.",
     "The Chippiparai and the Kombai are old dog breeds from Tamil Nadu, kept for hunting and guarding by people who chose which dogs had puppies.",
@@ -146,7 +166,7 @@
    "concept": "Are monkeys born afraid of snakes, or ready to learn it fast?",
    "status": "debated",
    "definition": "Researchers agree that young monkeys learn fear of snakes fast, by watching others. They argue about whether this is because snakes are special, or because snakes are easy to notice.",
-   "description": "Susan Mineka and Michael Cook, in the 1980s CE, studied young rhesus monkeys raised in a laboratory. These monkeys showed no fear of snakes. Then they watched videos of a monkey who really was afraid, over several sessions. After this, they were afraid of toy snakes too. In the same tests, the team edited the video so the monkey seemed afraid of flowers or a toy rabbit. Viewers did not become afraid of flowers or the rabbit. So a lean to learn fear of snakes seemed to exist. Some scientists think evolution prepared monkeys to learn this fast. Others think snakes simply catch the eye faster than other things do.",
+   "description": "Susan Mineka and Michael Cook, in the 1980s CE, studied young rhesus monkeys raised in a laboratory. These monkeys showed no fear of snakes. Then they watched videos of a monkey who really was afraid, over several sessions. After this, they were afraid of toy snakes too. In the same tests, the team edited the video so the monkey seemed afraid of flowers or a toy rabbit. The watching monkeys did not become afraid of flowers or the rabbit. So a lean to learn fear of snakes seemed to exist. Some scientists think evolution prepared monkeys to learn this fast. Others think snakes simply catch the eye faster than other things do.",
    "examples": [
     "Lab-raised rhesus monkeys with no fear of snakes learned the fear by watching videos of another monkey's fear.",
     "Monkeys did not learn fear of flowers when the video was edited to show a monkey's fear of flowers.",
@@ -195,7 +215,7 @@
   {
    "concept": "Learning begins before birth: babies hear the melody of their family's language in the womb",
    "status": "defined",
-   "definition": "A baby's ears work before birth. What she hears from inside the womb leaves a mark that shows up in her first days.",
+   "definition": "A baby's ears work before birth, inside the womb, the place in her mother's body where she grows. What she hears from there leaves a mark that shows up in her first days.",
    "description": "In 1980 CE, Anthony DeCasper and William Fifer gave newborn babies, about two days old, a way to choose. Sucking in one pattern played the voice of the woman who had carried them, and sucking in another pattern played a stranger's voice. The babies sucked to hear the voice they knew. In 2009 CE, Birgit Mampe and colleagues recorded the cries of newborns a few days old. The cries of French babies tended to rise in pitch, as French speech often does. The cries of German babies tended to fall, as German often does. So the melody of a language had already shaped the baby. Science cannot say what the baby inside the womb understands. Nobody knows what it is like to be a baby before birth.",
    "examples": [
     "Two-day-old babies sucked in the pattern that played the voice they had heard before birth.",
@@ -242,7 +262,7 @@
    "concept": "A window in early life: the brain's wiring for sight needs the eyes to be used",
    "status": "defined",
    "definition": "A sensitive period is a stretch of early life when the body is especially ready to be shaped by experience. If the experience is missing then, the wiring may not finish properly.",
-   "description": "A newborn's eyes work, but the brain's wiring for sight is finished by use. In the 1960s CE, David Hubel and Torsten Wiesel studied young cats. In young cats, one eye was kept closed for a few days in a short window of early life. The brain cells for that eye did not wire up properly, even when the eye itself was healthy. They shared a Nobel Prize in 1981 CE. In children, a 'lazy eye', called amblyopia, can arise when one eye sends a poor picture early on. Treatment works best in early childhood. Doctors give glasses, or put a patch over the stronger eye so that the weaker one must work. Imprinting in ducklings is another window.",
+   "description": "A newborn's eyes work, but the brain's wiring for sight is finished by use. In the 1960s CE, David Hubel and Torsten Wiesel studied young cats. In a short window of early life, one eye was kept closed for a few days. The brain cells for that eye did not wire up properly, even when the eye itself was healthy. They shared a Nobel Prize in 1981 CE. In children, a 'lazy eye', called amblyopia, can arise when one eye sends a poor picture early on. Treatment works best in early childhood. Doctors give glasses, or put a patch over the stronger eye so that the weaker one must work. Imprinting in ducklings is another window. A duckling follows the first moving thing she sees after hatching, and she does this only in a short time.",
    "examples": [
     "A child with a lazy eye may need glasses or a patch, and treatment is most effective in early childhood.",
     "A duckling who imprints on the first moving thing she sees does it within a short window.",
@@ -254,10 +274,10 @@
    "one_view": "The findings on sensitive periods have been repeated for many senses. What is argued, in the challenging views, is whether a window ever closes for good."
   },
   {
-   "concept": "Getting used to things asks a question the other way round: can a being tell these two things apart?",
+   "concept": "Getting used to things is also a way to ask: can a being tell these two things apart?",
    "status": "defined",
-   "definition": "Habituation is a lasting drop in how strongly a being reacts to something that keeps happening and does no harm. When a new thing arrives and the reaction returns, the being has told the two things apart.",
-   "description": "A baby cannot answer a question in words, but she can stop reacting. In 1971 CE, Peter Eimas and colleagues gave one-month-old and four-month-old babies a dummy linked to a sensor. When a baby sucked harder, the sound 'ba' played. At first the babies sucked fast. As the same sound repeated, the sucking slowed. Then the sound changed to 'pa', and the sucking sped up again. So babies could tell 'ba' from 'pa'. This is a test for any being. Show the same thing again and again until she stops reacting. Show a changed thing. If she reacts again, she can tell them apart.",
+   "definition": "Getting used to something is called habituation. It is a lasting drop in how strongly a being reacts to something that keeps happening and does no harm. When a new thing arrives and the reaction returns, the being has told the two things apart.",
+   "description": "In the Netherlands, researchers led by Piet Drent studied wild great tits, small birds that nest in boxes. They put a new object near each bird. They noted how soon she went close to the object. Some birds went near sooner, and some kept away longer. Each bird stayed much the same over months. Then the team bred from the quick explorers and from the slow explorers. Over a few generations the two lines grew apart. So how a bird meets something new is partly inherited, which means passed from parents to young through genes. How fast a being treats a new thing as ordinary may be like this too.",
    "examples": [
     "A baby sucks fast at a new sound, slows down as it repeats, and speeds up when it changes.",
     "A baby looks longer at a new picture than at one she has seen many times.",
@@ -280,7 +300,7 @@
    "concept": "How quickly a new thing becomes ordinary differs from one individual to another, and part of it runs in families",
    "status": "defined",
    "definition": "Individuals of one kind, raised in the same way, can differ steadily in how they meet new things. Part of this difference is inherited.",
-   "description": "In the Netherlands, researchers led by Piet Drent studied wild great tits, small birds that nest in boxes. They put a new object in the bird's cage and noted how soon the bird went near the object. Some birds went near it sooner, and some kept away longer. Each bird stayed much the same over months. Then the team bred from the quick explorers and from the slow explorers. Over a few generations the two lines grew apart. So how a bird meets something new is partly inherited. The speed at which a being treats a new thing as ordinary may be like this too.",
+   "description": "In the Netherlands, researchers led by Piet Drent studied wild great tits, small birds that nest in boxes. They put a new object near each bird and noted how soon she went close to it. Some birds went near it sooner, and some kept away longer. Each bird stayed much the same over months. Then the team bred from the quick explorers and from the slow explorers. Over a few generations the two lines grew apart. So how a bird meets something new is partly inherited, which means passed from parents to young through genes. How fast a being treats a new thing as ordinary may be like this too.",
    "examples": [
     "One great tit goes to a new object within minutes. Another keeps away for a long time, and each stays that way over months.",
     "Breeding from quick explorers and from slow explorers pulled the two lines apart in a few generations.",
@@ -311,11 +331,11 @@
    ],
    "perspectives": [
     {
-     "who": "Researchers who stress getting used to it",
+     "who": "Researchers who think getting used to people explains it",
      "explanation": "A bird learns that people do no harm, and the learning happens in each bird's life, as with the fan you stop hearing."
     },
     {
-     "who": "Researchers who stress inherited calm",
+     "who": "Researchers who think inherited calm explains it",
      "explanation": "Young birds raised in the same way still differ if their parents came from the city or the country. The calm is partly in the family line."
     },
     {
@@ -357,9 +377,9 @@
    "concept": "When wild animals get used to people, they can come to harm",
    "status": "defined",
    "definition": "A wild animal who loses her fear of people may come close to roads, bags and food. This can hurt her and the people near her.",
-   "description": "Getting used to harmless things is useful, but it can go wrong. People can be a danger to wild animals. In many parts of India, rhesus macaques that are fed from vehicles or by visitors learn to wait beside roads and to snatch bags. A monkey who waits beside a road may be hit by a vehicle. Wildlife officers in many countries ask visitors not to feed wild animals, not to hold out food and not to follow them for a photo. The safest way to watch wild animals is from a distance, quietly, with no food and no touching. Then the animal's behaviour stays her own.",
+   "description": "Getting used to harmless things is useful, but it can go wrong. People can be a danger to wild animals. In many parts of India, rhesus macaques who are fed from vehicles or by visitors learn to wait beside roads and to snatch bags. A monkey who waits beside a road may be hit by a vehicle. Wildlife officers in many countries ask visitors not to feed wild animals, not to hold out food and not to follow them for a photo. The safest way to watch wild animals is from a distance, quietly, with no food and no touching. Then the animal's behaviour stays her own.",
    "examples": [
-    "Macaques at roadsides learn that a car window may open and food may come.",
+    "Macaques at roadsides learn that a car window may open and food may come out.",
     "Wild animals that take food from visitors may take it from a child's hand too.",
     "A bird that you watch from a bench for ten minutes behaves much as she would if you were absent."
    ],
@@ -557,7 +577,7 @@
    "That afternoon they planned a watching test. They would sit on the canteen bench each morning for two weeks, quiet and still, and write down how near the birds came. If guess one is right, the birds should come a little nearer as the days pass. They would also sit by the lake and see whether the birds there changed. For guess three, they would note which sounds the birds answered, and which they ignored. Not once would they move towards a bird.",
    "Ilakkiya watched the mynah by her sandal. The bird tilted her head, picked at something and walked on. 'If I were a bird,' Ilakkiya began, and stopped. 'No. I cannot know what it is like to be her. I only know what she does.'",
    "Aunt Revathi smiled. 'That,' she said, 'is the first thing a bird scientist learns.'",
-   "The mynah took off over the canteen roof. Ilakkiya wondered which of her three guesses had just flown over her head, and whether it could be separated from the other two at all."
+   "The mynah took off over the canteen roof. Ilakkiya wondered which of her three guesses had just flown over her head, and whether the three could be pulled apart at all."
   ],
   "epiphany": "A calm mynah is not calm for one reason. She is a body that may have come from calm parents, living where footsteps have always been harmless, hearing a shutter that means breakfast. The question 'born or learned?' does not pick one of these. It asks how they work together.",
   "ask": [
@@ -718,6 +738,18 @@
    "art": "A crow ducking low as a small stone flies past."
   },
   {
+   "term": "Nearby cause",
+   "meaning": "What is happening in one body, now or as she grows, to make a behaviour happen.",
+   "example": "A kitten's eyes seeing a string move is a nearby cause of her pounce.",
+   "art": "A kitten's eyes and muscles lit up as a string swings."
+  },
+  {
+   "term": "Long-ago cause",
+   "meaning": "What a behaviour is for, and how the whole kind came to have it over many generations.",
+   "example": "Cats whose ancestors pounced well left more kittens, so pouncing became common.",
+   "art": "A line of cats from long ago to a kitten today, each smaller pounce leading on."
+  },
+  {
    "term": "Innate",
    "meaning": "Describes a behaviour that shows up without any particular lesson. Another word is inborn.",
    "example": "A newborn baby gripping a finger put in her palm.",
@@ -749,7 +781,7 @@
   },
   {
    "term": "Generation",
-   "meaning": "All the young born to one set of parents. Each step from parents to their young is one generation.",
+   "meaning": "One step in a family line, from parents to their young.",
    "example": "Grandparents, parents and children are three generations.",
    "art": "Three rows of animals, each row the young of the row above."
   },
@@ -1689,7 +1721,7 @@
      "opts": [
       "Her hands grip the nut",
       "She watched others and practised for months",
-      "It gets her food",
+      "Cracking nuts gets her food",
       "Her ancestors who cracked nuts raised more young"
      ],
      "a": 1,
@@ -1703,7 +1735,7 @@
       "four",
       "4"
      ],
-     "why": "The four are the trigger and the body's way, the growth in one life, the use, and the history of the kind.",
+     "why": "The four are: what sets it off, how it grew in one life, what it is for, and how the kind came to have it.",
      "outcome": 0
     },
     {
@@ -2060,7 +2092,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a kitten pouncing, with four labels: the trigger, the growth, the use and the history.",
+     "p": "Draw a kitten pouncing. Add four labels, one for each of the four questions.",
      "a": "A kitten pouncing at a string with four labels, one for each question.",
      "why": "Each of the four questions has its own answer, and all four can be true together.",
      "outcome": 0
@@ -2263,13 +2295,13 @@
    "t": "mcq",
    "p": "Meena says, 'Once we call a behaviour inborn, we know all about it.' What is missing?",
    "opts": [
-    "Its trigger, its use and its history in the kind",
+    "What sets it off, what it is for and how the kind came to have it",
     "Nothing, inborn explains it all",
     "Only how many genes it has",
     "Only the animal's name"
    ],
    "a": 0,
-   "why": "Inborn or learned answers only how it grows in one life. A behaviour still has a trigger, a use and a history over many generations.",
+   "why": "'Inborn or learned?' answers only one question, how the behaviour grew in one life. A behaviour still has a trigger now, a use and a history over many generations.",
    "outcome": 0
   },
   {

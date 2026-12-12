@@ -6,12 +6,12 @@
 **Intro.** *Watch a worker hammering on a roof far across a field. You see the hammer land, and a moment later the knock reaches your ear. Did the knock leave late, or did it travel slowly?* Light crosses the field almost at once, so you see the hammer at the moment it lands. Sound is much slower. In air it covers about 343 metres each second. Over 100 metres that adds up to a gap of about a third of a second, which you can notice. Today you will measure that speed yourself and use echoes to measure distance. Then you will ask why sound, which crosses air so easily, cannot cross the space between the stars.
 
 ## Learning outcomes
-0. I can work out how far away a storm is from the gap between the flash and the bang.
-1. I can explain why a clap makes an echo, and work out the delay for a wall at a given distance.
-2. I can measure the speed of sound with a wall, a clap and a stopwatch. I can say why my answer is a little different each time.
-3. I can say what changes the speed of sound in air, and what does not.
-4. I can explain why sound cannot cross empty space, using the idea of particles that must bump into each other.
-5. I can name places in space where sound does exist, and say why recordings called 'sounds of space' are data turned into sound.
+0. You will be able to work out how far away a storm is, by counting the seconds between the flash of lightning and the bang of thunder.
+1. You will be able to explain why a clap makes an echo, and work out how long the echo takes to come back from a wall at a known distance.
+2. You will be able to measure the speed of sound with a wall, a clap and a stopwatch, and to say why your answer is a little different each time.
+3. You will be able to say what makes sound travel faster or slower in air (the temperature), and what makes no difference (how loud it is, or how high the note is).
+4. You will be able to explain why sound cannot cross empty space. Sound is a push passed on when tiny pieces of air (particles) bump into each other, and in empty space there is nothing to bump.
+5. You will be able to name places in space where sound does exist, and to say why the recordings called 'sounds of space' are measurements that people have turned into sound.
 
 ## Terms
 - **Speed of sound**: How far sound travels in each second. In air at 20 degrees Celsius it is about 343 metres each second. *e.g.* A worker hammers a roof 343 metres away. You hear the knock one second after you see the hammer land.

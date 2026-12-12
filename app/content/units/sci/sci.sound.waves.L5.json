@@ -12,19 +12,49 @@
   "art": "A pond ripple, a harmonium with a wavy line leaving it, and a sunbeam, joined by a single glowing line of three words: how often, how long, how fast."
  },
  "outcomes": [
-  "I can use speed = frequency times wavelength to find any one of the three when I know the other two.",
-  "I can measure the speed of sound with a tube, a note and a ruler, and say why my answer is close but not exact.",
-  "I can say what sets the speed of a sound wave, a water wave and a light wave, and why they differ.",
-  "I can explain what stays the same and what changes when a wave passes from one material into another.",
-  "I can explain why we hear round a corner but cannot see round it. I can say why a microwave oven door keeps radio waves in while letting light out.",
-  "I can say why a wave cannot show detail much smaller than its own wavelength, and give an example."
+  "You will be able to use the sum 'speed equals frequency times wavelength' (how fast, how often and how long) to find any one of the three when you know the other two.",
+  "You will be able to measure the speed of sound with a tube, a note and a ruler, and to say why your answer is close but not exact.",
+  "You will be able to say what sets the speed of a sound wave, a water wave and a light wave, and why the three are different.",
+  "You will be able to explain what stays the same and what changes when a wave passes from one material into another.",
+  "You will be able to explain why you can hear round a corner but cannot see round it, and why a microwave oven door keeps radio waves in while letting light out.",
+  "You will be able to explain why a wave cannot show detail much smaller than its own length, and give an example."
  ],
  "explanations": [
+  {
+   "concept": "A vibration passing through air or water is a wave",
+   "definition": "A vibration is a quick back-and-forth shaking. A wave is that shaking passed on from one bit of material to the next. The material that carries it is called the medium.",
+   "description": "Pluck a tight rubber band. It shakes quickly back and forth. That shaking is a vibration. The band pushes the air touching it. That air pushes the air next to it, and so on. The air does not travel to your ear. Only the push does. A push passed along like this is a wave. The air that carries it is called the medium. Water can be a medium too. Drop a pebble in a bucket, and ripples run out through the water.",
+   "examples": [
+    "A ghungroo on a dancer's ankle rings because tiny metal balls inside it shake back and forth. That shaking passes through the air as a wave, and the air is the medium.",
+    "Strike a bell and touch it lightly. You can feel it buzz. The buzz is the vibration, and the sound you hear is the wave it sends through the air.",
+    "Rest your hand on a dholak as it is played. The skin shakes under your hand, and the air around it carries the wave to the listener."
+   ],
+   "one_view": "That a vibration passes on as a wave through a medium is measured and agreed. Waves that need no medium, such as light, come later in this lesson.",
+   "art": "A hand plucking a rubber band stretched between two fingers, with rings spreading from it through the air to a child's ear.",
+   "context": "This card says in plain words what a vibration, a wave and a medium are.",
+   "perspectives": [],
+   "status": "defined"
+  },
+  {
+   "concept": "How big the shake is, how often it shakes, and how high the note sounds",
+   "definition": "Amplitude is how big a shake is. Frequency is how many shakes happen in one second. Pitch is how high or low a note sounds, and it follows the frequency.",
+   "description": "Tap a tabla skin softly. It shakes only a little, so the sound is soft. Tap it hard. The skin shakes more widely, and the sound is louder. The size of the shake is the amplitude. Now pluck a short, tight rubber band, and then a long, loose one. The short band shakes more times in each second. The number of shakes in one second is the frequency. It is counted in hertz, and 1 hertz is one shake each second. A high frequency gives a high note. A low frequency gives a low note. How high or low a note sounds is its pitch.",
+   "examples": [
+    "A thin sitar string shakes fast and gives a high note. A thick string shakes slowly and gives a low note.",
+    "A small bell rings higher than a big temple bell, because the small one shakes more times each second.",
+    "A soft tap and a hard tap on a tabla give about the same pitch. Only the size of the shake, the amplitude, is different."
+   ],
+   "one_view": "Amplitude, frequency and pitch are measured and agreed. Pitch is what we hear, and frequency is what we count, so the two are close but not the same thing.",
+   "art": "Two rubber bands, a short one and a long one, with fast and slow wavy lines beside them, and a hand tapping a tabla skin softly and hard.",
+   "context": "This card says in plain words what amplitude, frequency and pitch are.",
+   "perspectives": [],
+   "status": "defined"
+  },
   {
    "concept": "Three numbers describe a steady wave: how often, how long and how fast",
    "status": "defined",
    "definition": "A steady wave has a frequency, a wavelength and a speed. Speed equals frequency times wavelength.",
-   "description": "The frequency is how many crests pass you each second, counted in hertz. The wavelength is the distance from one crest to the next, in metres. The speed is how far a crest travels each second. Picture crests passing a post. Suppose 440 crests pass each second, and each crest is 0.78 metres behind the one in front. Then the first crest moves 440 times 0.78 metres in one second. That is about 343 metres each second, which is the speed of sound in air. So speed equals frequency times wavelength. The Class 4 lesson on waves gave this rule. Here we use it on three very different waves.",
+   "description": "Now we can join these ideas in one sum. A crest is the top of a bump in a wave, like the top of a ripple on a pond. The frequency is how many crests pass you each second, counted in hertz. The wavelength is the distance from one crest to the next, in metres. The speed is how far a crest travels each second. Picture crests passing a post. Suppose 440 crests pass each second, and each crest is 0.78 metres behind the one in front. Then the first crest moves 440 times 0.78 metres in one second. That is about 343 metres each second, which is the speed of sound in air. So speed equals frequency times wavelength. The Class 4 lesson on waves gave this rule. Here we use it on three very different waves.",
    "examples": [
     "A harmonium reed shakes 440 times each second and makes a note called A. Its sound waves in air are 0.78 metres long.",
     "A water wave in a bucket has crests 10 centimetres apart. If 3 crests reach the edge each second, the wave travels at 0.3 metres each second.",
@@ -39,11 +69,10 @@
    "concept": "Any one of the three numbers follows from the other two",
    "status": "defined",
    "definition": "Frequency equals speed divided by wavelength. Wavelength equals speed divided by frequency. Speed equals frequency times wavelength.",
-   "description": "A low note from a drum has a frequency of 100 hertz. In air, sound goes 343 metres each second, so each wave is 343 ÷ 100, or 3.4 metres long. An FM radio station sends 100 million waves each second. Radio waves go at about 300 million metres each second, so each is 3 metres long. A swell at sea has crests 60 metres apart, and one crest passes every 6 seconds. So the swell's speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, about 500 million million hertz.",
+   "description": "If you know two of the three numbers, you can find the third. A low drum note has a frequency of 100 hertz. In air, sound goes 343 metres each second. So each wave is 343 ÷ 100, or 3.4 metres long. Now take a swell at sea. Its crests are 60 metres apart, and one crest passes every 6 seconds. So its speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour.",
    "examples": [
     "A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and about as long as a room is tall.",
-    "A swell with crests 60 metres apart and one crest every 6 seconds moves at 10 metres each second.",
-    "Orange light of 600 nanometres has a frequency of about 500 million million hertz."
+    "A swell with crests 60 metres apart and one crest every 6 seconds moves at 10 metres each second."
    ],
    "perspectives": [],
    "one_view": "These are three forms of one measured rule. They hold for every steady wave, from sound to light.",
@@ -51,10 +80,24 @@
    "context": "This card shows that knowing two of the three numbers is enough to find the third, for sound, radio, water and light."
   },
   {
+   "concept": "The same sum works for radio waves and light",
+   "definition": "Radio waves and light are waves that need no material to cross. They go at about 300 million metres each second, and the same sum works for them.",
+   "description": "Radio waves and light are not sound. They need no air to travel. They are waves of electric and magnetic pushes. An FM radio station sends 100 million waves each second. Each wave is 300 million ÷ 100 million, or 3 metres long. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, which is about 500 million million hertz. So one sum covers a drum, the sea, a radio and a lamp.",
+   "examples": [
+    "An FM station of 100 million hertz has radio waves about 3 metres long, as long as a small room is wide.",
+    "Orange light of 600 nanometres has a frequency of about 500 million million hertz."
+   ],
+   "one_view": "These are the same measured rule used on waves that need no material. It holds for every steady wave.",
+   "art": "A radio aerial sending long waves and an orange lamp sending very short waves, joined by the same three words: how often, how long, how fast.",
+   "context": "This card shows that the sum works for radio waves and light as well as sound.",
+   "perspectives": [],
+   "status": "defined"
+  },
+  {
    "concept": "A tube open at both ends rings with a wave about twice as long as the tube",
    "status": "defined",
    "definition": "A tube with both ends open rings at the note whose wavelength is about twice the tube's length, plus a little for the open ends.",
-   "description": "How do you measure the wavelength of a sound? One way is to let a tube do it. Hold a kitchen-roll tube and slap one end gently against your palm. The air inside rings with a note. The air rings with one wave that is twice as long as the tube, plus a little extra at the ends. The extra at the ends is about 0.6 times the tube's width. A tube 30 centimetres long and 4.5 centimetres wide gives a wave about 2 times 0.327, or 0.65 metres long. Divide 343 by 0.65. The note should be roughly 520 hertz, near the note C on a keyboard.",
+   "description": "To use the sum you need a wavelength. Here is a way to catch one. How do you measure the wavelength of a sound? One way is to let a tube do it. Hold a kitchen-roll tube and slap one end gently against your palm. The air inside rings with a note. The air rings with one wave that is twice as long as the tube, plus a little extra at the ends. The extra at the ends is about 0.6 times the tube's width. A tube 30 centimetres long and 4.5 centimetres wide gives a wave about 2 times 0.327, or 0.65 metres long. Divide 343 by 0.65. The note should be roughly 520 hertz, near the note C on a keyboard.",
    "examples": [
     "A tube 20 centimetres long should ring at roughly 750 hertz. A tube 40 centimetres long should ring at roughly 400.",
     "Pan pipes and a bansuri use this same fact. A longer tube gives a longer wave and a lower note.",
@@ -83,8 +126,8 @@
   {
    "concept": "The ear hears about ten doublings of pitch, and the eye sees less than one doubling of light",
    "status": "defined",
-   "definition": "People hear sound from about 20 to 20,000 hertz, a factor of 1,000. They see light from roughly 400 to 700 nanometres of wavelength, a factor of less than 2.",
-   "description": "From 20 to 20,000 hertz is a factor of 1,000, which is about ten doublings of pitch. Musicians call each doubling an octave, so people hear about ten octaves. Visible light runs from wavelengths of roughly 700 nanometres, which is red, to roughly 400, which is violet. The ratio of 700 to 400 is only 1.75, so the eye sees less than a single octave of light. Other living beings sense different slices. Bees see ultraviolet light, with waves shorter than violet. Elephants make calls below 20 hertz that people cannot hear. So what a body can sense is only a window in the full range of waves.",
+   "definition": "People hear sound from about 20 to 20,000 hertz. The top note is 1,000 times higher than the bottom note. People see light from about 400 to 700 nanometres of wavelength. The longest wave is less than twice the shortest.",
+   "description": "Waves of different lengths reach our senses in different ways. Compare what ears and eyes can pick up. From 20 to 20,000 hertz is 1,000 times higher, which is about ten doublings of pitch. Musicians call each doubling an octave, so people hear about ten octaves. Visible light runs from wavelengths of roughly 700 nanometres, which is red, to roughly 400, which is violet. 700 divided by 400 is only 1.75, so the eye sees less than a single octave of light. Other living beings sense different slices. Bees see ultraviolet light, with waves shorter than violet. Elephants make calls below 20 hertz that people cannot hear. So what a body can sense is only a window in the full range of waves.",
    "examples": [
     "A bee sees ultraviolet patterns on flowers that look plain to a person.",
     "An elephant calls at a frequency below 20 hertz, which people hear only as a faint thump if at all.",
@@ -98,8 +141,8 @@
   {
    "concept": "When a wave enters a new material, its frequency stays and its wavelength changes",
    "status": "defined",
-   "definition": "A wave's frequency is set by its source and does not change at a border. Its speed and wavelength are set by the new material.",
-   "description": "A 440-hertz note leaves a speaker in air and meets the surface of a pool. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 ÷ 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the border. If 440 crests arrive each second, 440 must leave each second. So the beat is kept, and the speed and wavelength are reset by the new material. Whatever the source sets stays, and whatever the place sets changes. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
+   "definition": "A wave's frequency is set by its source and does not change where it passes into a new material. Its speed and wavelength are set by the new material.",
+   "description": "Now follow a wave as it goes from one material into another, for example from air into water. A 440-hertz note leaves a speaker in air and meets the surface of a pool of water. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 ÷ 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the edge between the two materials. If 440 crests arrive each second, 440 must leave each second. So the beat is kept, and the speed and wavelength are reset by the new material. Whatever the source sets stays, and whatever the place sets changes. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
    "examples": [
     "A 440-hertz note has a wave of 0.78 metres in air, and 3.4 metres in water.",
     "A note played by a speaker under water has the same pitch as in air. Its wave is more than four times longer.",
@@ -129,7 +172,7 @@
    "concept": "We hear round a corner but cannot see round it, because a wave spreads when it passes a gap about as wide as itself",
    "status": "defined",
    "definition": "Diffraction is the spreading of a wave behind an edge or a gap. A wave spreads a lot when its wavelength is about the size of the gap or bigger. It hardly spreads when it is much smaller.",
-   "description": "A doorway is about 1 metre wide. A deep voice at 100 hertz has waves 3.4 metres long, longer than the door, so it spreads into the next room. A high note at 2,000 hertz has waves 17 centimetres long, so it spreads less. Light has waves about half a micrometre long, and a micrometre is a thousandth of a millimetre. The doorway is two million times wider. Light hardly spreads, and makes sharp shadows. That is why you hear a friend in the next room and cannot see them. Reflections off walls help sound too, but spreading is a main reason.",
+   "description": "A wave that meets a gap or an edge behaves differently, depending on its length. A doorway is about 1 metre wide. A deep voice at 100 hertz has waves 3.4 metres long, longer than the door, so it spreads into the next room. A high note at 2,000 hertz has waves 17 centimetres long, so it spreads less. Light has waves about half a micrometre long, and a micrometre is a thousandth of a millimetre. The doorway is two million times wider. Light hardly spreads, and makes sharp shadows. That is why you hear a friend in the next room and cannot see them. Reflections off walls help sound too, but spreading is a main reason.",
    "examples": [
     "Behind a pillar in a temple hall, a drum's deep boom still reaches you. A high cymbal tick should be fainter.",
     "FM radio waves, about 3 metres long, bend round hills better than waves of 5G phone signals, about 9 centimetres long.",
@@ -152,7 +195,7 @@
    "concept": "A microwave oven door keeps radio waves in and lets light out, because a hole much smaller than a wave stops it",
    "status": "defined",
    "definition": "A wave cannot get through a hole that is much smaller than its wavelength, but it can get through one that is much bigger.",
-   "description": "A microwave oven cooks with radio waves of 2,450 million hertz. Their wavelength is about 12 centimetres. The door has a metal mesh with holes about 2 millimetres wide, which is about 60 times smaller than the wave. The waves cannot get through, and stay inside the oven. Light has a wavelength of about half a micrometre, and the holes are about 4,000 times wider than that. So light passes through easily, and you can see your food. The same idea explains why a phone may lose signal in a lift. Its metal walls make a box with no holes big enough for the waves. A damaged oven door should be repaired by a technician.",
+   "description": "The same idea works the other way round. A hole much smaller than a wave can stop it. A microwave oven cooks with radio waves of 2,450 million hertz. Their wavelength is about 12 centimetres. The door has a metal mesh with holes about 2 millimetres wide, which is about 60 times smaller than the wave. The waves cannot get through, and stay inside the oven. Light has a wavelength of about half a micrometre, and the holes are about 4,000 times wider than that. So light passes through easily, and you can see your food. The same idea explains why a phone may lose signal in a lift. Its metal walls make a box with no holes big enough for the waves. A damaged oven door should be repaired by a technician.",
    "examples": [
     "The mesh in the window of a microwave oven door stops 12-centimetre waves and passes light.",
     "A phone wrapped fully in kitchen foil should lose its network signal, because the foil closes every gap.",
@@ -167,7 +210,7 @@
    "concept": "A wave cannot show detail much smaller than its own wavelength",
    "status": "defined",
    "definition": "A wave is spread out over its own length, so it cannot make a clear image of a thing much smaller than that length.",
-   "description": "A bat calling at 50,000 hertz sends waves of 343 divided by 50,000, or 6.9 millimetres. That is small enough to bounce clearly off an insect a few millimetres wide. A hospital ultrasound scan uses waves of about 3 million hertz. In the body, sound goes about 1,540 metres each second, so the wave is about 0.5 millimetres long. That is why a scan shows a baby's fingers but not the smallest parts of a cell. Visible light, at half a micrometre, cannot show an atom, which is about 0.1 nanometres wide. The wave is 5,000 times too long. To see finer detail we need a shorter wave.",
+   "description": "A wave's length also limits what it can show us. A bat calling at 50,000 hertz sends waves of 343 divided by 50,000, or 6.9 millimetres. That is small enough to bounce clearly off an insect a few millimetres wide. A hospital ultrasound scan uses waves of about 3 million hertz. In the body, sound goes about 1,540 metres each second, so the wave is about 0.5 millimetres long. That is why a scan shows a baby's fingers but not the smallest parts of a cell. Visible light, at half a micrometre, cannot show an atom, which is about 0.1 nanometres wide. The wave is 5,000 times too long. To see finer detail we need a shorter wave.",
    "examples": [
     "A bat's call of 50,000 hertz has a wave of 6.9 millimetres.",
     "An ultrasound scan of 3 million hertz has a wave of about 0.5 millimetres in the body.",
@@ -182,7 +225,7 @@
    "concept": "Water waves have no one speed: in shallow water the depth sets it, and in deep water the length sets it",
    "status": "defined",
    "definition": "A water wave much longer than the water is deep goes faster in deeper water. In very deep water, longer waves go faster than shorter ones.",
-   "description": "Sound in air has one speed for every note. Water waves are different. When a wave is very long compared with the water's depth, its speed grows with depth. A wave in 1 metre of water goes about 3 metres each second. In 10 metres it goes about 10. In 100 metres, about 31. In 4,000 metres, about 200 metres each second, which is 700 kilometres an hour. Notice the pattern: 100 times deeper makes it 10 times faster. In very deep water, depth no longer matters, but length does. A swell with crests 60 metres apart goes about 10 metres each second. One with crests 150 metres apart goes about 15.",
+   "description": "So far we looked at sound, light and radio. Water waves follow a different rule. Sound in air has one speed for every note. Water waves are different. When a wave is very long compared with the water's depth, its speed grows with depth. A wave in 1 metre of water goes about 3 metres each second. In 10 metres it goes about 10. In 100 metres, about 31. In 4,000 metres, about 200 metres each second, which is 700 kilometres an hour. Notice the pattern: 100 times deeper makes it 10 times faster. In very deep water, depth no longer matters, but length does. A swell with crests 60 metres apart goes about 10 metres each second. One with crests 150 metres apart goes about 15.",
    "examples": [
     "A tsunami crossing the open Bay of Bengal, 4,000 metres deep, goes at about 200 metres each second, nearly as fast as a jet. The waves of 26 December 2004 reached the Tamil Nadu coast a few hours after the earthquake.",
     "No ripple on water goes slower than about 23 centimetres each second. So even the smallest ripples cross a puddle quickly.",
@@ -205,7 +248,7 @@
    "concept": "Waves from a far storm arrive sorted by length, with the long ones first",
    "status": "defined",
    "definition": "In deep water long waves travel faster than short ones. So a storm far away sends long swells ahead and short ones later.",
-   "description": "A swell with 16 seconds between crests has crests about 400 metres apart. Its crests travel at about 25 metres each second, which is 90 kilometres an hour. The energy of the swell travels at half that, about 45 kilometres an hour. A swell with 10 seconds between crests has crests about 156 metres apart, and its energy travels at about 28 kilometres an hour. From a storm 6,000 kilometres away, the 16-second swell takes about 5 and a half days, and the 10-second swell about 9 days. So the sea 'sorts' the news. Along the Kerala coast a sudden flooding by the sea, known as kallakkadal, can come on a calm, sunny day. Researchers link it to swell from storms far away in the southern Indian Ocean.",
+   "description": "A swell with 16 seconds between crests has crests about 400 metres apart. Each single crest runs ahead at about 25 metres each second, which is 90 kilometres an hour. But the whole group of waves, which carries the swell's power, moves at half that, about 45 kilometres an hour. A swell with 10 seconds between crests has crests about 156 metres apart, and its group moves at about 28 kilometres an hour. From a storm 6,000 kilometres away, the 16-second swell takes about 5 and a half days, and the 10-second swell about 9 days. So the sea 'sorts' the news. Along the Kerala coast a sudden flooding by the sea, known as kallakkadal, can come on a calm, sunny day. Researchers link it to swell from storms far away in the southern Indian Ocean.",
    "examples": [
     "A beach in Kerala can have big, slow waves on a day with no wind. The swell was made by a storm thousands of kilometres away.",
     "The Indian National Centre for Ocean Information Services in Hyderabad sends swell warnings to fishing villages and ports.",
@@ -220,7 +263,7 @@
    "concept": "Light waves shake sideways, so they can be filtered. Sound waves in air push forward and back, so they cannot",
    "status": "defined",
    "definition": "Polarisation means choosing which direction a wave shakes. It can be done to light but not to sound in air.",
-   "description": "Wiggle a rope up and down. The wave runs along the rope, while each bit of rope moves up and down across the wave's path. Light waves are like that too, but what shakes is electric and magnetic pushes. They can shake up and down, side to side, or at any angle. A slotted filter, like the lens of Polaroid sunglasses, lets through only one direction of shake. Sound in air is different. The air moves forward and back along the sound's path, so there is no sideways direction to filter. Two pairs of Polaroid sunglasses turned at 90 degrees block almost all the light. They also cut glare off water and roads, because glare shakes mostly one way.",
+   "description": "Light waves shake in a different way from sound waves. Wiggle a rope up and down. The wave runs along the rope, while each bit of rope moves up and down across the wave's path. Light waves are like that too, but what shakes is electric and magnetic pushes. They can shake up and down, side to side, or at any angle. A slotted filter, like the lens of Polaroid sunglasses, lets through only one direction of shake. Sound in air is different. The air moves forward and back along the sound's path, so there is no sideways direction to filter. Two pairs of Polaroid sunglasses turned at 90 degrees block almost all the light. They also cut glare off water and roads, because glare shakes mostly one way.",
    "examples": [
     "Look at a phone screen through polarised sunglasses and turn your head. The screen goes dark at one angle, because the screen sends out light that shakes one way.",
     "A rope threaded through a picket fence passes a wave that shakes up and down, and stops one that shakes sideways.",
@@ -243,7 +286,7 @@
    "concept": "Light acts as a wave in some tests and as a packet in others, and physicists agree on the sums but not on the picture",
    "status": "debated",
    "definition": "Light spreads, bends round edges and cancels like a wave, and it also arrives in lumps called photons. Physicists agree on the sums that predict each test, and disagree about what light is between tests.",
-   "description": "Light bends round edges and makes bright and dark bands, like a wave. But when light falls on some metals, it knocks out electrons one at a time, as if it came in packets. Einstein explained this in 1905. The packets are called photons. So the same light looks like a wave in one test and like a stream of packets in another. Physicists agree on the sums that predict every result. They do not agree on one picture. In physics an 'observer' means any measuring device, not a mind. Nothing here shows that awareness plays a part.",
+   "description": "Light has one more surprise. Light bends round edges and makes bright and dark bands, like a wave. But when light falls on some metals, it knocks out tiny pieces of matter called electrons, one at a time, as if it came in packets. Einstein explained this in 1905. The packets are called photons. So the same light looks like a wave in one test and like a stream of packets in another. Physicists agree on the sums that predict every result. They do not agree on one picture. In physics an 'observer' means any measuring device, not a mind. Nothing here shows that awareness plays a part.",
    "examples": [
     "A dim beam of light sent through two slits makes bright and dark bands. The pattern builds up one spot at a time, as each packet lands.",
     "A solar cell works because each packet of light gives its energy to one electron.",
@@ -274,7 +317,7 @@
    "concept": "Even an electron has a wavelength, and a cricket ball has one too small to ever notice",
    "status": "defined",
    "definition": "In 1924 Louis de Broglie suggested that anything that moves has a wavelength, equal to a fixed number divided by its mass times its speed. Electrons were shown to behave this way in 1927.",
-   "description": "An electron sped up through 100,000 volts has a wavelength of about 0.004 nanometres, thousands of times shorter than light's. That is why electron microscopes show details far smaller than light microscopes can. A cricket ball of 160 grams moving at 40 metres each second has a wavelength of about 0.0000000000000000000000000000000001 metres. That is a decimal point, then 33 zeros, then a 1. No instrument could ever notice it. So the bigger and heavier a thing, the shorter its wave, and the less the wave matters to what it does. Here, as before, 'observer' means a measuring device and not a mind.",
+   "description": "If light can act like a packet, can a packet of matter act like a wave? An electron sped up by 100,000 volts, a very strong electric push, has a wavelength of about 0.004 nanometres, thousands of times shorter than light's. That is why electron microscopes show details far smaller than light microscopes can. A cricket ball of 160 grams moving at 40 metres each second has a wavelength of about 0.0000000000000000000000000000000001 metres. That is a decimal point, then 33 zeros, then a 1. No instrument could ever notice it. So the bigger and heavier a thing, the shorter its wave, and the less the wave matters to what it does. Here, as before, 'observer' means a measuring device and not a mind.",
    "examples": [
     "Electron microscopes at research centres such as the Indian Institute of Science in Bengaluru show details of a few nanometres.",
     "A single electron fired at two slits builds up bands of dots, one dot at a time, in a pattern that needs a wave.",
@@ -297,7 +340,7 @@
    "concept": "Is a traffic jam a wave? There is no single answer, and the word 'wave' has no agreed limit",
    "status": "idea",
    "definition": "A wave is a pattern that moves through something. Science has no one agreed definition of exactly what counts as one.",
-   "description": "In heavy traffic on a long road, a stop-and-go ripple can travel backwards along the line of cars. It moves at about 15 to 20 kilometres an hour, though every car moves forward. A stadium wave, where people stand and sit in turn, goes round the ground though nobody leaves their seat. Engineers describe traffic with sums borrowed from wave theory, and use them to plan roads. But a sound wave pushes back like a spring, and a traffic jam does not. So is it a wave? Scientists use the word when a pattern moves. What moves is the pattern, and the thing it passes through stays where it was.",
+   "description": "Last, what do we mean by the word 'wave'? In heavy traffic on a long road, a stop-and-go ripple can travel backwards along the line of cars. It moves at about 15 to 20 kilometres an hour, though every car moves forward. A stadium wave, where people stand and sit in turn, goes round the ground though nobody leaves their seat. Engineers describe traffic with sums borrowed from wave theory, and use them to plan roads. But a sound wave pushes back like a spring, and a traffic jam does not. So is it a wave? Scientists use the word when a pattern moves. What moves is the pattern, and the thing it passes through stays where it was.",
    "examples": [
     "On a busy road in Bengaluru, a car at the back brakes, and the brake lights run backward through the line like a ripple.",
     "A group of researchers in Japan in 2008 had 22 cars drive round a circular track. A jam grew out of nothing and travelled backwards round the circle.",
@@ -671,13 +714,13 @@
   },
   {
    "term": "Electron",
-   "meaning": "A tiny piece of matter with electric charge, far smaller than an atom. It moves round the middle of every atom.",
+   "meaning": "A tiny piece of matter, far smaller than an atom. Every atom has electrons moving round its middle.",
    "example": "Electric current in a wire is a flow of electrons.",
    "art": "A tiny dot circling a bigger dot."
   },
   {
    "term": "Energy",
-   "meaning": "A word scientists use for what lets things move, heat up or change. There is no final definition. We use it as a number that stays the same when things change.",
+   "meaning": "What lets things move, heat up or change. There is no final definition of it. A swell crossing the sea carries it from a storm to a beach.",
    "example": "A swell crossing the sea carries energy from a storm to a beach.",
    "art": "A wave carrying a glow from a storm to a beach."
   },
@@ -722,6 +765,24 @@
    "meaning": "In physics, anything that measures, such as a camera or a detector. It does not need to be a mind.",
    "example": "A detector is the observer in a test with light and two slits.",
    "art": "A camera facing a screen."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A quick back-and-forth shaking.",
+   "example": "A plucked rubber band vibrates, and you can see it blur.",
+   "art": "A rubber band blurring as it shakes."
+  },
+  {
+   "term": "Medium",
+   "meaning": "The material that a wave passes through, such as air or water.",
+   "example": "The air in a room is the medium for the sound of a dholak.",
+   "art": "Sound lines passing through air and water."
+  },
+  {
+   "term": "Amplitude",
+   "meaning": "How big a shake is. A bigger shake makes a louder sound.",
+   "example": "A hard tap on a tabla shakes the skin more widely than a soft tap.",
+   "art": "Two waves, one tall and one small."
   }
  ],
  "experiments": [
