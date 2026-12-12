@@ -1,126 +1,480 @@
 [
  {
   "id": "handshadows",
-  "name": "Hand shadow animals",
+  "name": "Make animal shadows with your hands",
   "level": 1,
-  "idea": "A shadow forms where something blocks the light. The shadow has the shape of the thing that blocks.",
-  "need": "a torch or a phone light, a plain wall, a dark room, your two hands",
-  "about": "A deer, a bird, a dog that opens its mouth: all made from two hands and one light. People have told stories with hand shadows for as long as there have been lamps and walls.",
+  "idea": "Light travels in straight lines. A hand stops some of the light, and the dark patch behind it is a shadow. The shadow has the outline of the hand. The nearer the hand is to the torch, the bigger the shadow.",
+  "need": "a torch or a phone torch, a plain wall, a dark room, a tape measure or a metre of string, books, paper, tape, a pencil, your two hands",
+  "about": "You will turn your hands into a rabbit, a bird and a dog's head on the wall. Then you will measure how big your shadow gets when your hand moves closer to the torch. Hand shadows are an old way to tell stories with only a light and a wall. In this activity you learn why a shadow has the shape of your hand, and why it grows.",
   "cover": {
    "k": "draw",
-   "w": 190,
-   "h": 90,
+   "w": 262,
+   "h": 100,
    "items": [
     [
+     "dark",
+     "M6 35h15v10h-15Z"
+    ],
+    [
      "fill",
-     "M11 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+     "M21 35 L24 32 L24 48 L21 45Z"
     ],
     [
      "thin",
-     "M28 45h8M26 39l6 -6M26 51l6 6"
+     "M24 40 L204 20.7"
     ],
     [
-     "dark",
-     "M70 34C78 26 92 30 90 42C100 44 100 56 88 56C80 62 68 58 70 34Z"
+     "thin",
+     "M24 40 L204 59.3"
     ],
     [
      "cut",
-     "M170 6V84"
+     "M204 10.7 L204 69.3"
     ],
     [
-     "soft",
-     "M150 22C160 12 170 18 170 30V62C160 66 148 60 150 22Z"
+     "dark",
+     "M200 20.7h4v38.6h-4Z"
+    ],
+    [
+     "dark",
+     "M148 26.5h4v27h-4Z"
+    ],
+    [
+     "thin",
+     "M24 84 L150 84"
+    ],
+    [
+     "thin",
+     "M24 81 L24 87"
+    ],
+    [
+     "thin",
+     "M150 81 L150 87"
+    ],
+    [
+     "thin",
+     "M150 84 L204 84"
+    ],
+    [
+     "thin",
+     "M150 81 L150 87"
+    ],
+    [
+     "thin",
+     "M204 81 L204 87"
     ]
    ],
    "text": [
     [
+     87.0,
+     96,
+     "70 cm"
+    ],
+    [
+     177.0,
+     96,
+     "30 cm"
+    ],
+    [
+     150.0,
+     20.5,
+     "hand 15 cm tall"
+    ],
+    [
      18,
-     74,
+     24,
      "torch"
     ],
     [
-     80,
-     78,
-     "hands"
+     230.0,
+     35,
+     "shadow"
     ],
     [
-     150,
-     84,
-     "wall"
+     230.0,
+     48,
+     "21 cm"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Darken the room. Stand a torch on a table so that it shines on a plain wall. Hold one hand between the torch and the wall.",
+    "t": "Make the room dark. Close the curtains and switch the lights off. Put a torch on a table, 100 cm from a plain wall. Use a tape measure or a string to check. Put books under the torch so it is as high as your chest. Aim the torch at the wall. A round bright patch shows. Use a torch or phone torch only, never a laser pointer. Never shine the torch into anyone's eyes.",
     "pic": {
      "k": "draw",
-     "w": 190,
-     "h": 90,
+     "w": 262,
+     "h": 100,
      "items": [
       [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
        "fill",
-       "M11 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+       "M21 35 L24 32 L24 48 L21 45Z"
       ],
       [
        "thin",
-       "M28 45h8M26 39l6 -6M26 51l6 6"
+       "M24 40 L204 12"
       ],
       [
-       "dark",
-       "M70 34C78 26 92 30 90 42C100 44 100 56 88 56C80 62 68 58 70 34Z"
+       "thin",
+       "M24 40 L204 68"
       ],
       [
        "cut",
-       "M170 6V84"
+       "M204 0 L204 80"
       ],
       [
-       "soft",
-       "M150 22C160 12 170 18 170 30V62C160 66 148 60 150 22Z"
+       "paper",
+       "M200 12h4v56h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L204 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
       ]
      ],
      "text": [
       [
+       114.0,
+       96,
+       "100 cm"
+      ],
+      [
        18,
-       74,
+       26,
        "torch"
       ],
       [
-       80,
-       78,
-       "hands"
+       236,
+       40,
+       "bright"
       ],
       [
-       150,
-       84,
-       "wall"
+       236,
+       53,
+       "patch"
       ]
      ]
     }
    },
    {
-    "t": "Make a bird: cross your wrists, hook your thumbs together and spread your fingers as wings. Flap slowly."
+    "t": "Hold one hand open, 30 cm from the wall. That is about the length of a school ruler. Look at the wall. The dark patch is the shadow of your hand. Spread your fingers wide and the shadow spreads too. Light travels in straight lines. Your hand stops the light that would land on that spot. Light passes the edges of your hand and lights the rest of the wall.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 20.7"
+      ],
+      [
+       "thin",
+       "M24 40 L204 59.3"
+      ],
+      [
+       "cut",
+       "M204 10.7 L204 69.3"
+      ],
+      [
+       "dark",
+       "M200 20.7h4v38.6h-4Z"
+      ],
+      [
+       "dark",
+       "M148 26.5h4v27h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L150 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M150 81 L150 87"
+      ],
+      [
+       "thin",
+       "M150 84 L204 84"
+      ],
+      [
+       "thin",
+       "M150 81 L150 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       87.0,
+       96,
+       "70 cm"
+      ],
+      [
+       177.0,
+       96,
+       "30 cm"
+      ],
+      [
+       150.0,
+       20.5,
+       "hand 15 cm tall"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       230.0,
+       35,
+       "shadow"
+      ],
+      [
+       230.0,
+       48,
+       "21 cm"
+      ]
+     ]
+    }
    },
    {
-    "t": "Make a dog: press your palms together, fingers pointing at the wall. Lift your thumbs for ears, and drop your little fingers to open the mouth."
+    "t": "Make a rabbit. Close your hand and rest your thumb across your ring finger and little finger. Stand your first and middle fingers up as two long ears. Wiggle the ears. The wall shows a rabbit. If it looks wrong, turn your hand a little. A shadow shows how your hand looks from the torch.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 86,
+     "items": [
+      [
+       "dark",
+       "M38 46C30 22 36 8 42 10C48 14 47 34 47 44Z"
+      ],
+      [
+       "dark",
+       "M47 44C46 20 54 10 60 14C64 20 56 38 54 48Z"
+      ],
+      [
+       "dark",
+       "M30 60C30 46 42 42 54 44C70 46 82 58 80 70C70 76 40 76 30 70C26 66 26 62 30 60Z"
+      ],
+      [
+       "dark",
+       "M28 60L14 62L28 66Z"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       84,
+       "rabbit shadow"
+      ]
+     ]
+    }
    },
    {
-    "t": "Invent three animals of your own. Look at the wall, not at your hands, while you shape them.",
+    "t": "Make a bird. Cross your wrists, with the backs of your hands towards you. Hook your thumbs together and spread your fingers wide as wings. Flap your fingers slowly up and down. The wall shows a bird flying.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 86,
+     "items": [
+      [
+       "dark",
+       "M75 44C60 24 36 14 8 20C28 26 44 40 62 52Z"
+      ],
+      [
+       "dark",
+       "M75 44C90 24 114 14 142 20C122 26 106 40 88 52Z"
+      ],
+      [
+       "dark",
+       "M66 46C66 38 84 38 84 46C84 58 66 58 66 46Z"
+      ],
+      [
+       "dark",
+       "M66 44L56 40L66 50Z"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       84,
+       "bird shadow"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a dog with a talking mouth. Hold one hand sideways. Keep your four fingers together and straight as the top jaw. Use your thumb as the bottom jaw. Open and close it as if the dog is barking. Turn your hand a little until the shadow shows a dog's head.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 86,
+     "items": [
+      [
+       "dark",
+       "M20 44C20 30 40 28 52 30L112 18L124 28L60 44Z"
+      ],
+      [
+       "dark",
+       "M58 50L124 54L112 68L22 62C18 58 20 50 28 50Z"
+      ],
+      [
+       "dark",
+       "M16 48a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ]
+     ],
+     "text": [
+      [
+       75,
+       84,
+       "dog head shadow"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now make one shadow much bigger. Make your rabbit again. Walk it towards the torch, until your hand is 30 cm from the torch. That is 70 cm from the wall. The shadow grows to more than three times the size of your hand. Its edge also goes soft. A torch lens is wide, not a tiny dot. Light from its different parts leaks round the edges of your hand and softens the edge.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 -5"
+      ],
+      [
+       "thin",
+       "M24 40 L204 85"
+      ],
+      [
+       "cut",
+       "M204 -15 L204 95"
+      ],
+      [
+       "dark",
+       "M200 -5h4v90h-4Z"
+      ],
+      [
+       "dark",
+       "M76 26.5h4v27h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L78 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M78 81 L78 87"
+      ],
+      [
+       "thin",
+       "M78 84 L204 84"
+      ],
+      [
+       "thin",
+       "M78 81 L78 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       51.0,
+       96,
+       "30 cm"
+      ],
+      [
+       141.0,
+       96,
+       "70 cm"
+      ],
+      [
+       78.0,
+       20.5,
+       "hand 15 cm tall"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       230.0,
+       35,
+       "shadow"
+      ],
+      [
+       230.0,
+       48,
+       "50 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure the rabbit's shadow at three places. Tape a sheet of paper to the wall. Hold the rabbit still. Ask a helper to mark the top of the ears and the bottom of the rabbit on the paper. Measure from mark to mark. Your rabbit is about 15 cm tall. Your numbers can differ by a few centimetres, because the torch is not a dot. Write the three sizes in the cards.",
     "pic": {
      "k": "cards",
      "c": [
-      "my animal 1: ___",
-      "my animal 2: ___",
-      "my animal 3: ___"
+      "hand touching the wall: shadow ___ cm (about 15)",
+      "hand 30 cm from the wall: shadow ___ cm (about 21)",
+      "hand 30 cm from the torch: shadow ___ cm (about 50)"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Put on a short show for someone: two animals meet, something happens, they part. Give each a voice."
+    "t": "Put on a short show for someone. Choose two animals. Plan three parts. The animals meet, something happens, and they say goodbye. Give each animal a voice. Keep your hands between the torch and the wall, and keep the torch aimed at the wall, not at the watchers' eyes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the two animals: ___ and ___",
+      "what happens: ___",
+      "how they say goodbye: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Can you make a shadow with a hole in it? Can a shadow show the colour of your hand, or the lines on your palm? What does a shadow keep of a thing, and what does it lose? Is there anything that has no shadow at all?",
+  "after": "Now you can make three animal shadows. You can also make any shadow bigger or smaller by moving the hand along the beam. Next, try two animals on the wall at once, one from each hand. Here is a question to think about. Can a shadow show the colour of your hand, or the lines on your palm? What does a shadow keep of a thing, and what does it lose? In India, people tell long stories with shadow puppets, such as tholu bommalata in Andhra, togalu gombeyaata in Karnataka and ravanachhaya in Odisha. You can make a puppet show in the Shadow puppets activity.",
   "topics": [
    "sci.light"
   ],
@@ -131,124 +485,697 @@
  },
  {
   "id": "bigsmall",
-  "name": "Big shadow, small shadow",
+  "name": "Make a shadow grow and shrink, and find the rule",
   "level": 1,
-  "idea": "The closer a thing is to the light, the bigger its shadow. Light travels in straight lines, and so the lines spread out.",
-  "need": "a torch, a small toy or a spoon, a plain wall, a ruler or your hand-spans, a dark room",
-  "about": "The same small toy can throw a shadow as small as itself or as tall as the door. Find out what decides the size.",
+  "idea": "The nearer a thing is to the torch, the bigger its shadow. Light travels in straight lines, so the light from a torch spreads out like a fan. Halve the distance from the torch and the shadow doubles in height.",
+  "need": "a torch, a card figure 5 cm tall (made in step 1), clay or a clothes peg to stand it, a tape measure, a ruler, thread, paper, tape, a pencil, a dark room",
+  "about": "You will make a small card figure and light it with a torch. You will move the figure to three places, and measure the shadow each time. Then you will find the rule that links the distance from the torch to the size of the shadow. You will use the rule to guess a fourth shadow, and test your guess.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 90,
+   "w": 262,
+   "h": 100,
    "items": [
     [
-     "fill",
-     "M7 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-    ],
-    [
-     "thin",
-     "M24 45h8M22 39l6 -6M22 51l6 6"
-    ],
-    [
      "dark",
-     "M50 35h6v20h-6Z"
+     "M6 35h15v10h-15Z"
+    ],
+    [
+     "fill",
+     "M21 35 L24 32 L24 48 L21 45Z"
     ],
     [
      "thin",
-     "M21 42L186 14M21 48L186 76"
+     "M24 40 L204 31"
+    ],
+    [
+     "thin",
+     "M24 40 L204 49"
     ],
     [
      "cut",
-     "M186 6V84"
+     "M204 21 L204 59"
     ],
     [
-     "soft",
-     "M180 14h6v62h-6Z"
+     "dark",
+     "M200 31h4v18h-4Z"
+    ],
+    [
+     "dark",
+     "M112 35.5h4v9h-4Z"
+    ],
+    [
+     "thin",
+     "M24 84 L114 84"
+    ],
+    [
+     "thin",
+     "M24 81 L24 87"
+    ],
+    [
+     "thin",
+     "M114 81 L114 87"
+    ],
+    [
+     "thin",
+     "M114 84 L204 84"
+    ],
+    [
+     "thin",
+     "M114 81 L114 87"
+    ],
+    [
+     "thin",
+     "M204 81 L204 87"
     ]
    ],
    "text": [
     [
-     53,
-     74,
-     "toy near the torch"
+     69.0,
+     96,
+     "50 cm"
     ],
     [
-     150,
-     88,
-     "big shadow"
+     159.0,
+     96,
+     "50 cm"
+    ],
+    [
+     18,
+     24,
+     "torch"
+    ],
+    [
+     114.0,
+     29.5,
+     "card 5 cm"
+    ],
+    [
+     230.0,
+     35,
+     "shadow"
+    ],
+    [
+     230.0,
+     48,
+     "10 cm"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Fix the torch on a table, shining at a wall about ten steps away. Hold the toy close to the wall. How big is the shadow?"
-   },
-   {
-    "t": "Walk the toy slowly towards the torch. Watch the shadow the whole time. What happens to its size? What happens to its edges?",
+    "t": "Make a card figure. Cut a shape 5 cm tall from thin card. A tiny person, a flag or a tree will do. Press its bottom into a lump of clay so that it stands straight. Check the height with a ruler, from clay to top. It must be 5 cm.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 90,
+     "w": 150,
+     "h": 86,
      "items": [
       [
-       "fill",
-       "M7 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+       "paper",
+       "M70 70h10v-6h-3v-40h22l-6 8l6 8h-22v24h-3Z"
       ],
       [
        "thin",
-       "M24 45h8M22 39l6 -6M22 51l6 6"
-      ],
-      [
-       "dark",
-       "M50 35h6v20h-6Z"
+       "M100 70 L100 24"
       ],
       [
        "thin",
-       "M21 42L186 14M21 48L186 76"
+       "M96 70 L104 70"
       ],
       [
-       "cut",
-       "M186 6V84"
-      ],
-      [
-       "soft",
-       "M180 14h6v62h-6Z"
+       "thin",
+       "M96 24 L104 24"
       ]
      ],
      "text": [
       [
-       53,
-       74,
-       "toy near the torch"
+       130,
+       50,
+       "5 cm"
       ],
       [
-       150,
-       88,
-       "big shadow"
+       75,
+       84,
+       "card figure on clay"
       ]
      ]
     }
    },
    {
-    "t": "Measure. Hold the toy at three places and measure the height of the shadow each time, in hand-spans.",
+    "t": "Set up the torch. Use a tape measure to put the torch 100 cm from a wall. Put books under it so that its lens is level with the middle of your figure. Tape a sheet of paper to the wall in front of the torch. Make the room dark. Never shine the torch into anyone's eyes.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 12"
+      ],
+      [
+       "thin",
+       "M24 40 L204 68"
+      ],
+      [
+       "cut",
+       "M204 0 L204 80"
+      ],
+      [
+       "paper",
+       "M200 26h4v28h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L204 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       114.0,
+       96,
+       "100 cm"
+      ],
+      [
+       18,
+       26,
+       "torch"
+      ],
+      [
+       236,
+       30,
+       "paper on"
+      ],
+      [
+       236,
+       43,
+       "the wall"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Place the figure 80 cm from the torch, so it is 20 cm from the wall. Switch the torch on. Its shadow lands on the paper. Make a pencil dot at the top and at the bottom of the shadow. Measure from dot to dot. You should find about 6 cm.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 34.4"
+      ],
+      [
+       "thin",
+       "M24 40 L204 45.6"
+      ],
+      [
+       "cut",
+       "M204 24.4 L204 55.6"
+      ],
+      [
+       "dark",
+       "M200 34.4h4v11.2h-4Z"
+      ],
+      [
+       "dark",
+       "M166 35.5h4v9h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L168 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M168 81 L168 87"
+      ],
+      [
+       "thin",
+       "M168 84 L204 84"
+      ],
+      [
+       "thin",
+       "M168 81 L168 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       96.0,
+       96,
+       "80 cm"
+      ],
+      [
+       186.0,
+       96,
+       "20 cm"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       168.0,
+       29.5,
+       "card 5 cm"
+      ],
+      [
+       230.0,
+       35,
+       "shadow"
+      ],
+      [
+       230.0,
+       48,
+       "6.2 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Move the figure to 50 cm from the torch. That is 50 cm from the wall. Mark the top and bottom of the new shadow and measure again. You should find about 10 cm. The shadow is now bigger than the figure.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 31"
+      ],
+      [
+       "thin",
+       "M24 40 L204 49"
+      ],
+      [
+       "cut",
+       "M204 21 L204 59"
+      ],
+      [
+       "dark",
+       "M200 31h4v18h-4Z"
+      ],
+      [
+       "dark",
+       "M112 35.5h4v9h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L114 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M114 81 L114 87"
+      ],
+      [
+       "thin",
+       "M114 84 L204 84"
+      ],
+      [
+       "thin",
+       "M114 81 L114 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       69.0,
+       96,
+       "50 cm"
+      ],
+      [
+       159.0,
+       96,
+       "50 cm"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       114.0,
+       29.5,
+       "card 5 cm"
+      ],
+      [
+       230.0,
+       35,
+       "shadow"
+      ],
+      [
+       230.0,
+       48,
+       "10 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Move the figure to 25 cm from the torch. That is 75 cm from the wall. Mark and measure again. You should find about 20 cm. The shadow is four times as tall as the figure. Notice that its edge is softer now.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 22"
+      ],
+      [
+       "thin",
+       "M24 40 L204 58"
+      ],
+      [
+       "cut",
+       "M204 12 L204 68"
+      ],
+      [
+       "dark",
+       "M200 22h4v36h-4Z"
+      ],
+      [
+       "dark",
+       "M67 35.5h4v9h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L69 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M69 81 L69 87"
+      ],
+      [
+       "thin",
+       "M69 84 L204 84"
+      ],
+      [
+       "thin",
+       "M69 81 L69 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       46.5,
+       96,
+       "25 cm"
+      ],
+      [
+       136.5,
+       96,
+       "75 cm"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       69.0,
+       29.5,
+       "card 5 cm"
+      ],
+      [
+       230.0,
+       35,
+       "shadow"
+      ],
+      [
+       230.0,
+       48,
+       "20 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write your three measurements in the cards. Your numbers may be a little different, because a torch is not a tiny dot. Look at the second and third numbers. The distance from the torch halved, from 50 cm to 25 cm. What happened to the shadow?",
     "pic": {
      "k": "cards",
      "c": [
-      "near the wall: ___ spans",
-      "in the middle: ___ spans",
-      "near the torch: ___ spans"
+      "figure 80 cm from torch: shadow ___ cm (about 6)",
+      "figure 50 cm from torch: shadow ___ cm (about 10)",
+      "figure 25 cm from torch: shadow ___ cm (about 20)"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now keep the toy still and move the torch nearer and farther. Does the same thing happen?"
+    "t": "Here is the rule. Shadow height = 5 cm × 100 cm ÷ the distance from the torch. At 50 cm that is 5 × 100 ÷ 50 = 10 cm. At 25 cm it is 5 × 100 ÷ 25 = 20 cm. The shadow doubled when the distance halved. Use the rule to guess the shadow at 40 cm. It gives 5 × 100 ÷ 40 = 12.5 cm. Now put the figure 40 cm from the torch and measure.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 28.8"
+      ],
+      [
+       "thin",
+       "M24 40 L204 51.2"
+      ],
+      [
+       "cut",
+       "M204 18.8 L204 61.2"
+      ],
+      [
+       "dark",
+       "M200 28.8h4v22.5h-4Z"
+      ],
+      [
+       "dark",
+       "M94 35.5h4v9h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L96 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M96 81 L96 87"
+      ],
+      [
+       "thin",
+       "M96 84 L204 84"
+      ],
+      [
+       "thin",
+       "M96 81 L96 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ]
+     ],
+     "text": [
+      [
+       60.0,
+       96,
+       "40 cm"
+      ],
+      [
+       150.0,
+       96,
+       "60 cm"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       96.0,
+       29.5,
+       "card 5 cm"
+      ],
+      [
+       230.0,
+       35,
+       "shadow"
+      ],
+      [
+       230.0,
+       48,
+       "12.5 cm"
+      ]
+     ]
+    }
    },
    {
-    "t": "Hold a ruler from the torch, past the top of the toy, to the top of the shadow. All three lie on one straight line. Light travels straight."
+    "t": "Now see why. Tape a long thread to the torch lens. Pull it tight past the top of the figure and on to the top of the shadow. The thread touches the figure's top and the shadow's top, in one straight line. Light travels in straight lines. The lines from the torch spread out like a fan. So the nearer the figure is to the torch, the wider the fan is by the time it reaches the wall.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 35h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 35 L24 32 L24 48 L21 45Z"
+      ],
+      [
+       "thin",
+       "M24 40 L204 31"
+      ],
+      [
+       "thin",
+       "M24 40 L204 49"
+      ],
+      [
+       "cut",
+       "M204 21 L204 59"
+      ],
+      [
+       "dark",
+       "M200 31h4v18h-4Z"
+      ],
+      [
+       "dark",
+       "M112 35.5h4v9h-4Z"
+      ],
+      [
+       "thin",
+       "M24 84 L114 84"
+      ],
+      [
+       "thin",
+       "M24 81 L24 87"
+      ],
+      [
+       "thin",
+       "M114 81 L114 87"
+      ],
+      [
+       "thin",
+       "M114 84 L204 84"
+      ],
+      [
+       "thin",
+       "M114 81 L114 87"
+      ],
+      [
+       "thin",
+       "M204 81 L204 87"
+      ],
+      [
+       "red",
+       "M24 40 L204 31"
+      ]
+     ],
+     "text": [
+      [
+       69.0,
+       96,
+       "50 cm"
+      ],
+      [
+       159.0,
+       96,
+       "50 cm"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       114.0,
+       58.5,
+       "thread past the top"
+      ],
+      [
+       230.0,
+       35,
+       "top of"
+      ],
+      [
+       230.0,
+       48,
+       "shadow"
+      ]
+     ]
+    }
    }
   ],
-  "after": "Where must the toy be for the shadow to be exactly the toy's own size? Why does your own shadow grow huge when you walk away from a street lamp at night? Why is your shadow outdoors long in the evening and short at noon?",
+  "after": "Now you can guess the size of a shadow before you make it. Next, try the figure 10 cm from the torch. The rule says 5 × 100 ÷ 10 = 50 cm. Check it. Here is a question to think about. The Sun is very far away, much farther than any torch. Does the rule still work for sunlight? What do you think happens to a shadow when the light is very far away? You will test this in the activity Measure a tree by its shadow.",
   "topics": [
    "sci.light"
   ],
@@ -259,126 +1186,544 @@
  },
  {
   "id": "puppets",
-  "name": "Shadow puppets",
+  "name": "Make a shadow puppet show",
   "level": 2,
-  "idea": "A flat shape between a light and a thin screen becomes a moving picture for people on the other side.",
-  "need": "thick card (an old carton), scissors, sticks or straws, tape, a white cloth or thin white paper, a torch or lamp, string or pegs to hang the cloth",
-  "about": "In Andhra the art is tholu bommalata, in Karnataka togalu gombeyaata, in Kerala tholpavakoothu, in Odisha ravanachhaya: puppets of leather, many of them painted, held against a lit cloth, telling stories through the night. Make card puppets and a screen, and tell a story of your own.",
+  "idea": "A flat shape between a light and a thin cloth makes a dark shape on the cloth. People on the other side see the shape move. The closer the puppet is to the cloth, the sharper and smaller its shadow. The closer to the torch, the bigger and softer.",
+  "need": "thick card (an old carton), scissors, a pencil, straws or sticks, tape, a thin white cloth or sheet, a torch or phone torch, a stool, a tape measure, two chairs or a doorway",
+  "about": "You will make two card puppets on sticks, hang a cloth screen, and perform a short shadow story for family or friends. You will measure where to hold the puppet to make its shadow small and sharp or big and soft. In India, shadow puppet shows are an old art, as you will read at the end.",
   "cover": {
    "k": "draw",
-   "w": 190,
-   "h": 100,
+   "w": 262,
+   "h": 104,
    "items": [
     [
+     "dark",
+     "M6 31h15v10h-15Z"
+    ],
+    [
      "fill",
-     "M7 50a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+     "M21 31 L24 28 L24 44 L21 41Z"
     ],
     [
      "thin",
-     "M24 50h8M22 44l6 -6M22 56l6 6"
+     "M24 36 L189 19.5"
     ],
     [
-     "dark",
-     "M66 26C72 14 84 18 82 28C90 30 90 44 82 46V70H70V46C62 44 60 32 66 26Z"
+     "thin",
+     "M24 36 L189 52.5"
     ],
     [
      "cut",
-     "M76 70V96"
+     "M189 9.5 L189 62.5"
     ],
     [
-     "paper",
-     "M120 10h6v84h-6Z"
+     "dark",
+     "M185 19.5h4v33h-4Z"
     ],
     [
-     "soft",
-     "M148 52a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+     "dark",
+     "M104.5 27.8h4v16.5h-4Z"
+    ],
+    [
+     "cut",
+     "M106.5 44.2 L106.5 66.2"
+    ],
+    [
+     "thin",
+     "M24 92 L106.5 92"
+    ],
+    [
+     "thin",
+     "M24 89 L24 95"
+    ],
+    [
+     "thin",
+     "M106.5 89 L106.5 95"
+    ],
+    [
+     "thin",
+     "M106.5 92 L189 92"
+    ],
+    [
+     "thin",
+     "M106.5 89 L106.5 95"
+    ],
+    [
+     "thin",
+     "M189 89 L189 95"
     ]
    ],
    "text": [
     [
-     76,
-     10,
-     "puppet on a stick"
+     65.2,
+     104,
+     "75 cm"
     ],
     [
-     140,
-     100,
-     "cloth"
+     147.8,
+     104,
+     "75 cm"
     ],
     [
-     160,
-     82,
-     "watchers"
+     18,
+     22,
+     "torch"
+    ],
+    [
+     106.5,
+     21.8,
+     "puppet"
+    ],
+    [
+     216.0,
+     32,
+     "shadow"
+    ],
+    [
+     216.0,
+     45,
+     "30 cm"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Draw two characters on thick card, side on, each as tall as your hand. Give them clear outlines: a big nose, a crown, a tail, horns. Cut them out."
+    "t": "Plan two characters first. A hungry crow and a clever girl with a pot of rice is one idea. A tiger and a drummer is another. Choose your two. Write who they are in the cards.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "character 1: ___",
+      "character 2: ___",
+      "what character 1 wants: ___"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Cut small holes for eyes and patterns for clothes. Light will shine through the holes. Tape each puppet to a stick."
-   },
-   {
-    "t": "Hang a white cloth across a doorway or between two chairs. Put the lamp behind the cloth, about two steps back. You sit between the lamp and the cloth, low down.",
+    "t": "Draw each character from the side on thick card, about 15 cm tall. That is the length of your hand. Give it a big clear outline, like a long nose, a crown, a tail or horns. Keep arms and legs at least 1 cm thick. Cut them out with scissors.",
     "pic": {
      "k": "draw",
-     "w": 190,
+     "w": 150,
      "h": 100,
      "items": [
       [
-       "fill",
-       "M7 50a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
-      ],
-      [
-       "thin",
-       "M24 50h8M22 44l6 -6M22 56l6 6"
-      ],
-      [
-       "dark",
-       "M66 26C72 14 84 18 82 28C90 30 90 44 82 46V70H70V46C62 44 60 32 66 26Z"
-      ],
-      [
-       "cut",
-       "M76 70V96"
+       "paper",
+       "M48 18C52 8 66 8 70 18L82 22L72 28C74 36 70 44 62 46V76H70V84H46V76H54V46C46 44 42 34 48 28L40 22Z"
       ],
       [
        "paper",
-       "M120 10h6v84h-6Z"
+       "M55 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
       ],
       [
-       "soft",
-       "M148 52a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+       "cut",
+       "M59 84 L59 96"
+      ],
+      [
+       "thin",
+       "M100 18 L100 84"
+      ],
+      [
+       "thin",
+       "M96 18 L104 18"
+      ],
+      [
+       "thin",
+       "M96 84 L104 84"
       ]
      ],
      "text": [
       [
-       76,
-       10,
-       "puppet on a stick"
+       128,
+       54,
+       "15 cm"
       ],
       [
-       140,
-       100,
-       "cloth"
-      ],
-      [
-       160,
-       82,
-       "watchers"
+       59,
+       8,
+       "big clear outline"
       ]
      ]
     }
    },
    {
-    "t": "Press a puppet close to the cloth: the shadow is sharp. Pull it back towards the lamp: the shadow grows and blurs. Use both in your show."
+    "t": "Cut small holes for the eyes and for patterns on the clothes. Press a pencil through the card first, then widen the hole with the scissor tip. Keep each hole inside the outline. Light will shine through the holes as bright dots in the shadow.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M48 18C52 8 66 8 70 18L82 22L72 28C74 36 70 44 62 46V76H70V84H46V76H54V46C46 44 42 34 48 28L40 22Z"
+      ],
+      [
+       "soft",
+       "M55 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M59 84 L59 96"
+      ],
+      [
+       "thin",
+       "M100 18 L100 84"
+      ],
+      [
+       "thin",
+       "M96 18 L104 18"
+      ],
+      [
+       "thin",
+       "M96 84 L104 84"
+      ]
+     ],
+     "text": [
+      [
+       128,
+       54,
+       "15 cm"
+      ],
+      [
+       59,
+       8,
+       "eye hole"
+      ]
+     ]
+    }
    },
    {
-    "t": "Plan a story with a beginning, a problem and an ending. Practise once, then call the watchers to the other side of the cloth.",
+    "t": "Tape a straw, ice-cream stick or thin stick to the back of each puppet. It should be about 30 cm long. Tape it in two places so it does not wobble. Let about 20 cm hang below the puppet's feet. You will hold this part.",
+    "pic": {
+     "k": "draw",
+     "w": 150,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M48 18C52 8 66 8 70 18L82 22L72 28C74 36 70 44 62 46V76H70V84H46V76H54V46C46 44 42 34 48 28L40 22Z"
+      ],
+      [
+       "paper",
+       "M55 22a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M59 84 L59 96"
+      ],
+      [
+       "thin",
+       "M100 18 L100 84"
+      ],
+      [
+       "thin",
+       "M96 18 L104 18"
+      ],
+      [
+       "thin",
+       "M96 84 L104 84"
+      ]
+     ],
+     "text": [
+      [
+       128,
+       54,
+       "15 cm"
+      ],
+      [
+       59,
+       99,
+       "stick, 20 cm below the feet"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the screen. Hang a white cloth across a doorway or between two chairs. Use a thin white sheet or a thin white dupatta. Pull it tight and tape it. Put the torch on a stool 150 cm from the cloth and aim it at the cloth, on your side. You will stand low, between the torch and the cloth. Your watchers sit on the other side. Never point the torch at anyone's eyes.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 108,
+     "items": [
+      [
+       "dark",
+       "M6 31h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 31 L24 28 L24 44 L21 41Z"
+      ],
+      [
+       "thin",
+       "M24 36 L189 36"
+      ],
+      [
+       "paper",
+       "M187 4h4v64h-4Z"
+      ],
+      [
+       "dark",
+       "M129.9 36a0.1 0.1 0 1 0 0.2 0a0.1 0.1 0 1 0 -0.2 0"
+      ],
+      [
+       "dark",
+       "M122 28h16v16h-16Z"
+      ],
+      [
+       "cut",
+       "M130 44 L130 66"
+      ],
+      [
+       "fill",
+       "M220 28a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "cut",
+       "M226 34 L226 58"
+      ],
+      [
+       "thin",
+       "M24 94 L189 94"
+      ],
+      [
+       "thin",
+       "M24 91 L24 97"
+      ],
+      [
+       "thin",
+       "M189 91 L189 97"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       22,
+       "torch"
+      ],
+      [
+       130,
+       22,
+       "puppet"
+      ],
+      [
+       160,
+       80,
+       "white cloth"
+      ],
+      [
+       232,
+       74,
+       "watchers"
+      ],
+      [
+       106.5,
+       106,
+       "150 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try a sharp shadow. Hold a puppet at the height of the torch, 10 cm from the cloth. That is 140 cm from the torch. The shadow is about 16 cm tall and its edge is crisp. Ask a helper to look from the other side. Light travels in straight lines, so the puppet blocks the light behind it and leaves a dark shape.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 104,
+     "items": [
+      [
+       "dark",
+       "M6 31h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 31 L24 28 L24 44 L21 41Z"
+      ],
+      [
+       "thin",
+       "M24 36 L189 27.2"
+      ],
+      [
+       "thin",
+       "M24 36 L189 44.8"
+      ],
+      [
+       "cut",
+       "M189 17.2 L189 54.8"
+      ],
+      [
+       "dark",
+       "M185 27.2h4v17.7h-4Z"
+      ],
+      [
+       "dark",
+       "M176 27.8h4v16.5h-4Z"
+      ],
+      [
+       "cut",
+       "M178 44.2 L178 66.2"
+      ],
+      [
+       "thin",
+       "M24 92 L178 92"
+      ],
+      [
+       "thin",
+       "M24 89 L24 95"
+      ],
+      [
+       "thin",
+       "M178 89 L178 95"
+      ],
+      [
+       "thin",
+       "M178 92 L189 92"
+      ],
+      [
+       "thin",
+       "M178 89 L178 95"
+      ],
+      [
+       "thin",
+       "M189 89 L189 95"
+      ]
+     ],
+     "text": [
+      [
+       101.0,
+       104,
+       "140 cm"
+      ],
+      [
+       183.5,
+       104,
+       "10 cm"
+      ],
+      [
+       18,
+       22,
+       "torch"
+      ],
+      [
+       144.0,
+       21.8,
+       "puppet"
+      ],
+      [
+       216.0,
+       32,
+       "shadow"
+      ],
+      [
+       216.0,
+       45,
+       "16 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now try a big shadow. Move the puppet back to 75 cm from the cloth, halfway to the torch. The shadow is now about 30 cm tall, twice the size of the puppet, and its edge is soft. Use sharp and small for far-away or quiet moments in your story. Use big and soft for a giant or a ghost.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 104,
+     "items": [
+      [
+       "dark",
+       "M6 31h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 31 L24 28 L24 44 L21 41Z"
+      ],
+      [
+       "thin",
+       "M24 36 L189 19.5"
+      ],
+      [
+       "thin",
+       "M24 36 L189 52.5"
+      ],
+      [
+       "cut",
+       "M189 9.5 L189 62.5"
+      ],
+      [
+       "dark",
+       "M185 19.5h4v33h-4Z"
+      ],
+      [
+       "dark",
+       "M104.5 27.8h4v16.5h-4Z"
+      ],
+      [
+       "cut",
+       "M106.5 44.2 L106.5 66.2"
+      ],
+      [
+       "thin",
+       "M24 92 L106.5 92"
+      ],
+      [
+       "thin",
+       "M24 89 L24 95"
+      ],
+      [
+       "thin",
+       "M106.5 89 L106.5 95"
+      ],
+      [
+       "thin",
+       "M106.5 92 L189 92"
+      ],
+      [
+       "thin",
+       "M106.5 89 L106.5 95"
+      ],
+      [
+       "thin",
+       "M189 89 L189 95"
+      ]
+     ],
+     "text": [
+      [
+       65.2,
+       104,
+       "75 cm"
+      ],
+      [
+       147.8,
+       104,
+       "75 cm"
+      ],
+      [
+       18,
+       22,
+       "torch"
+      ],
+      [
+       106.5,
+       21.8,
+       "puppet"
+      ],
+      [
+       216.0,
+       32,
+       "shadow"
+      ],
+      [
+       216.0,
+       45,
+       "30 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Plan your story with a beginning, a problem and an ending. Write each part in one line. Practise once, then call the watchers to sit on the other side of the cloth. Perform the story. Speak your characters' voices from behind the screen.",
     "pic": {
      "k": "cards",
      "c": [
-      "who: ___ and ___",
+      "beginning: ___",
       "the problem: ___",
       "how it ends: ___"
      ],
@@ -386,7 +1731,7 @@
     }
    }
   ],
-  "after": "Make a puppet with a moving arm: cut the arm separately and join it with a knot of thread or a paper fastener, with its own stick. Tape coloured sweet wrappers over the holes: what happens on the screen? Traditional leather puppets are scraped so thin that light glows through them in colour. Find a video of tholu bommalata and watch how the puppeteers move.",
+  "after": "Now you can build a screen and puppets and tell a story with them. You can make a shadow sharp or big by moving the puppet. Next, make a puppet with a moving arm. Cut the arm apart and join it with a knot of thread, with its own stick. Tape a coloured sweet wrapper over a hole. What happens on the cloth? In India, puppeteers have kept shadow puppetry alive for many generations. In Andhra the art is tholu bommalata, in Karnataka togalu gombeyaata, in Kerala tholpavakoothu, and in Odisha ravanachhaya, where chhaya means shadow. Many puppets are made of leather, painted, and held against a lit cloth to tell stories through the night. Here is a question. Leather scraped very thin glows in colour on the screen, but thick card does not. Which family from the Clear, cloudy or blocking activity does thin leather belong to?",
   "topics": [
    "sci.light"
   ],
@@ -397,112 +1742,420 @@
  },
  {
   "id": "seethrough",
-  "name": "Clear, cloudy or blocking",
+  "name": "Test which things let light through",
   "level": 2,
-  "idea": "Some materials let nearly all light through, some let a part through and scatter it, and some let none through.",
-  "need": "a torch, a dark room, a white wall, things to test: a glass, clear plastic, tracing or butter paper, tissue, a thin dupatta, a leaf, water in a glass, milk, a steel plate, card, your hand",
-  "about": "A shadow can be black, grey or almost not there at all. Test what light does when it meets different materials, and sort them into three families.",
+  "idea": "Some things let light pass and show a sharp picture, some let light pass but scatter it, and some let none through. Scattering is why a window with frosted glass lets light in but hides what is outside.",
+  "need": "a torch or phone torch, a dark room, a white wall, a clear glass, butter paper, tissue paper, a leaf, a steel plate or lid, a printed page, milk, a spoon",
+  "about": "You will test things from your home with a torch and sort them into three families, clear, cloudy and blocking. You will also turn a clear glass of water cloudy with drops of milk. By the end, you will know why some shadows are dark, some are pale, and some do not appear at all.",
   "cover": {
    "k": "draw",
-   "w": 190,
-   "h": 70,
+   "w": 262,
+   "h": 84,
    "items": [
     [
      "paper",
-     "M14 10h44v40h-44Z"
+     "M14 8h50v40h-50Z"
     ],
     [
      "soft",
-     "M73 10h44v40h-44Z"
+     "M106 8h50v40h-50Z"
     ],
     [
      "dark",
-     "M132 10h44v40h-44Z"
+     "M198 8h50v40h-50Z"
     ]
    ],
    "text": [
     [
-     36,
-     66,
+     39,
+     62,
      "clear"
     ],
     [
-     95,
-     66,
+     39,
+     76,
+     "all light"
+    ],
+    [
+     131,
+     62,
      "cloudy"
     ],
     [
-     154,
-     66,
+     131,
+     76,
+     "some light"
+    ],
+    [
+     223,
+     62,
      "blocking"
+    ],
+    [
+     223,
+     76,
+     "no light"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Shine the torch at the wall. Hold a clear glass in the beam. Is there a shadow? How dark?"
-   },
-   {
-    "t": "Before testing each thing, guess which family it belongs to: clear (you can see through), cloudy (light comes through but you cannot see clearly), or blocking.",
-    "pic": {
-     "k": "draw",
-     "w": 190,
-     "h": 70,
-     "items": [
-      [
-       "paper",
-       "M14 10h44v40h-44Z"
-      ],
-      [
-       "soft",
-       "M73 10h44v40h-44Z"
-      ],
-      [
-       "dark",
-       "M132 10h44v40h-44Z"
-      ]
-     ],
-     "text": [
-      [
-       36,
-       66,
-       "clear"
-      ],
-      [
-       95,
-       66,
-       "cloudy"
-      ],
-      [
-       154,
-       66,
-       "blocking"
-      ]
-     ]
-    }
-   },
-   {
-    "t": "Test each thing in the beam and look at its shadow. Sort the things into three piles.",
+    "t": "Light can go through things in three ways. Clear things, like clean glass, let light through and you see sharp pictures through them. We call them transparent. Cloudy things, like butter paper, let light through but you cannot see a clear picture. We call them translucent. Blocking things, like a steel plate, let no light through. We call them opaque. Before you test anything, guess each family. Write a guess for each thing in the cards.",
     "pic": {
      "k": "cards",
      "c": [
-      "glass: ___",
+      "clear glass: ___",
       "butter paper: ___",
-      "leaf: ___",
-      "milk: ___",
-      "steel plate: ___"
+      "a leaf: ___",
+      "milk in a glass: ___",
+      "steel plate: ___",
+      "your hand: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Stack sheets of tissue in the beam, one at a time. How many sheets until no light comes through?"
+    "t": "Set up the test. Make the room dark. Put a torch on a table 50 cm from a white wall, and aim it at the wall. A round patch of light shows. This is the patch with nothing in the way. Look at how bright it is. Never shine the torch into anyone's eyes. Do not use a laser pointer.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 33h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 33 L24 30 L24 46 L21 43Z"
+      ],
+      [
+       "thin",
+       "M24 38 L204 22"
+      ],
+      [
+       "thin",
+       "M24 38 L204 54"
+      ],
+      [
+       "soft",
+       "M40 24h4v28h-4Z"
+      ],
+      [
+       "cut",
+       "M204 0 L204 76"
+      ],
+      [
+       "paper",
+       "M200 22h4v32h-4Z"
+      ],
+      [
+       "thin",
+       "M24 66 L42 66"
+      ],
+      [
+       "thin",
+       "M24 63 L24 69"
+      ],
+      [
+       "thin",
+       "M42 63 L42 69"
+      ],
+      [
+       "thin",
+       "M24 88 L204 88"
+      ],
+      [
+       "thin",
+       "M24 85 L24 91"
+      ],
+      [
+       "thin",
+       "M204 85 L204 91"
+      ],
+      [
+       "thin",
+       "M60 16 L44 24"
+      ]
+     ],
+     "text": [
+      [
+       33.0,
+       78,
+       "10 cm"
+      ],
+      [
+       114.0,
+       100,
+       "50 cm from torch to wall"
+      ],
+      [
+       80,
+       12,
+       "the thing"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       236,
+       34,
+       "patch"
+      ],
+      [
+       236,
+       47,
+       "of light"
+      ]
+     ]
+    }
    },
    {
-    "t": "Press the lit torch against your palm in the dark. What colour comes through your fingers? Your hand blocks most of the light, but not all."
+    "t": "Hold each thing in the beam, 10 cm in front of the torch, so the whole beam passes through it. Look at the patch on the wall. Is it as bright as before, dimmer, or gone? Write bright, dim or none for each thing.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M6 33h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M21 33 L24 30 L24 46 L21 43Z"
+      ],
+      [
+       "thin",
+       "M24 38 L204 22"
+      ],
+      [
+       "thin",
+       "M24 38 L204 54"
+      ],
+      [
+       "soft",
+       "M40 24h4v28h-4Z"
+      ],
+      [
+       "cut",
+       "M204 0 L204 76"
+      ],
+      [
+       "paper",
+       "M200 22h4v32h-4Z"
+      ],
+      [
+       "thin",
+       "M24 66 L42 66"
+      ],
+      [
+       "thin",
+       "M24 63 L24 69"
+      ],
+      [
+       "thin",
+       "M42 63 L42 69"
+      ],
+      [
+       "thin",
+       "M24 88 L204 88"
+      ],
+      [
+       "thin",
+       "M24 85 L24 91"
+      ],
+      [
+       "thin",
+       "M204 85 L204 91"
+      ],
+      [
+       "thin",
+       "M60 16 L44 24"
+      ]
+     ],
+     "text": [
+      [
+       33.0,
+       78,
+       "10 cm"
+      ],
+      [
+       114.0,
+       100,
+       "50 cm from torch to wall"
+      ],
+      [
+       80,
+       12,
+       "the thing"
+      ],
+      [
+       18,
+       24,
+       "torch"
+      ],
+      [
+       236,
+       34,
+       "patch"
+      ],
+      [
+       236,
+       47,
+       "of light"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now a second test, without the torch. Hold the thing 2 cm above a big printed word, such as a newspaper headline. Look down through it. Can you read the word clearly, blurred, or not at all? Write it down.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "glass: patch ___, word ___",
+      "butter paper: patch ___, word ___",
+      "leaf: patch ___, word ___",
+      "steel plate: patch ___, word ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sort the things into the three families. Clear things pass light and the word is sharp. Cloudy things pass some light but the word is blurred or gone. Blocking things pass no light. Compare with your guesses in step 1. Which guess was wrong? Cloudy things scatter light. That means the light bounces about inside them and comes out in many directions, so no sharp picture forms.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 84,
+     "items": [
+      [
+       "paper",
+       "M14 8h50v40h-50Z"
+      ],
+      [
+       "soft",
+       "M106 8h50v40h-50Z"
+      ],
+      [
+       "dark",
+       "M198 8h50v40h-50Z"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       62,
+       "clear"
+      ],
+      [
+       39,
+       76,
+       "all light"
+      ],
+      [
+       131,
+       62,
+       "cloudy"
+      ],
+      [
+       131,
+       76,
+       "some light"
+      ],
+      [
+       223,
+       62,
+       "blocking"
+      ],
+      [
+       223,
+       76,
+       "no light"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count the layers. Hold one sheet of tissue paper 10 cm from the torch and look at the patch. Add a second sheet, then a third. Keep adding one at a time. How many sheets until the patch is gone? Write the number.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "sheets until the light is gone: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Turn a clear thing into a cloudy one. Fill a clear glass with water. Lay the torch on its side against the glass, so the beam goes through the water to a dark wall or card. Add milk, one drop at a time with a spoon. Look at the beam after each drop. How many drops until the beam shows clearly in the water? Milk is made of tiny bits that scatter light. A grown-up should help if the glass is made of real glass.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "dark",
+       "M22 39h15v10h-15Z"
+      ],
+      [
+       "fill",
+       "M37 39 L40 36 L40 52 L37 49Z"
+      ],
+      [
+       "thin",
+       "M40 44 L100 44"
+      ],
+      [
+       "paper",
+       "M100 44a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"
+      ],
+      [
+       "red",
+       "M100 44 L160 44"
+      ],
+      [
+       "thin",
+       "M160 44 L230 44"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       30,
+       "torch"
+      ],
+      [
+       130,
+       90,
+       "glass of water"
+      ],
+      [
+       130,
+       8,
+       "drops of milk go in"
+      ],
+      [
+       230,
+       36,
+       "dark wall"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Last, test your hand. Press the front of the torch lightly against your palm in a dark room. Look at your fingers, not the torch. They glow red. Your hand blocks most of the light, but some gets through. Is your hand clear, cloudy or blocking? Write what you decide, and why.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my hand is: ___",
+      "because: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Why is a bathroom window made of cloudy glass? Why are curtains thick in some rooms and thin in others? Hold a leaf up to the sun and look at the veins: the leaf is using much of the light that does not come through. Add milk to a glass of water one drop at a time: when does it change families?",
+  "after": "Now you can test any material and say which family it belongs to, and why. Next, test things round your home, such as a curtain, a dupatta, a plastic bag and a bottle. Here is a question to think about. Why does a bathroom window have cloudy glass, while a shop window is clear? Why are some curtains thick and some thin? Hold a leaf up to the light and look at the veins. The plant uses much of the light that falls on the leaf, so little light comes through. Do you think a leaf is clear, cloudy or blocking?",
   "topics": [
    "sci.light",
    "sci.materials"
@@ -515,120 +2168,627 @@
  },
  {
   "id": "periscope",
-  "name": "A periscope",
+  "name": "Make a periscope to see round a corner",
   "level": 3,
-  "idea": "A mirror turns light around a corner. Two mirrors turn it twice, and so you can see over a wall or round a corner.",
-  "need": "two small flat mirrors the same size (about 30 rupees each), a long thin box (a toothpaste carton or a rolled card tube), scissors, tape, a ruler",
-  "about": "See over a wall without being seen. Sailors in submarines, and people at the back of a crowd, use the same trick with two mirrors.",
+  "idea": "A mirror sends light off at the same slant as it came in. Two mirrors, one above the other, send the light down a tube and out again, so you can see over a wall or round a corner.",
+  "need": "a tall carton about 7 cm wide, two flat mirrors about 7 cm by 10 cm (plastic mirror sheet is safest), scissors, tape, a ruler, a pencil, a torch, a printed page",
+  "about": "You will build a periscope with two mirrors in a carton. It lets you look over a wall or round a corner without lifting your head. You will find out how a mirror turns light, and why two mirrors do not reverse a word. Sailors in submarines use the same two-mirror idea, and so do people at the back of a crowd.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 130,
+   "w": 262,
+   "h": 124,
    "items": [
     [
      "cut",
-     "M75 10H125V40H105V100H125V120H75V90H95V30H75Z"
+     "M123 10 L123 22"
+    ],
+    [
+     "cut",
+     "M123 42 L123 110"
+    ],
+    [
+     "cut",
+     "M95 10 L95 78"
+    ],
+    [
+     "cut",
+     "M95 98 L95 110"
+    ],
+    [
+     "cut",
+     "M95 10 L123 10"
+    ],
+    [
+     "cut",
+     "M95 110 L123 110"
+    ],
+    [
+     "dark",
+     "M121.9 16.9 L93.9 44.9 L96.1 47.1 L124.1 19.1Z"
+    ],
+    [
+     "dark",
+     "M121.9 72.9 L93.9 100.9 L96.1 103.1 L124.1 75.1Z"
     ],
     [
      "red",
-     "M79 36L101 14M99 116L121 94"
+     "M200 32 L109 32"
     ],
     [
-     "thin",
-     "M160 25H90V105H40"
+     "red",
+     "M109 32 L109 88"
+    ],
+    [
+     "red",
+     "M109 88 L40 88"
+    ],
+    [
+     "red",
+     "M150 32 L140 32"
+    ],
+    [
+     "red",
+     "M140 32 L144.3 29.4"
+    ],
+    [
+     "red",
+     "M140 32 L144.3 34.6"
+    ],
+    [
+     "red",
+     "M109 56 L109 66"
+    ],
+    [
+     "red",
+     "M109 66 L106.4 61.7"
+    ],
+    [
+     "red",
+     "M109 66 L111.6 61.7"
+    ],
+    [
+     "red",
+     "M80 88 L70 88"
+    ],
+    [
+     "red",
+     "M70 88 L74.3 85.4"
+    ],
+    [
+     "red",
+     "M70 88 L74.3 90.6"
+    ],
+    [
+     "fill",
+     "M20 88a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
     ]
    ],
    "text": [
     [
-     166,
-     18,
-     "light in"
-    ],
-    [
-     34,
-     98,
+     28,
+     110,
      "your eye"
     ],
     [
-     46,
-     28,
-     "mirror"
+     205,
+     22,
+     "light from the room"
     ],
     [
-     154,
-     110,
-     "mirror"
+     168,
+     52,
+     "top mirror"
+    ],
+    [
+     56,
+     66,
+     "bottom mirror"
+    ],
+    [
+     170,
+     80,
+     "front wall"
+    ],
+    [
+     55,
+     40,
+     "back wall"
+    ],
+    [
+     109,
+     6,
+     "top of the carton"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Hold one mirror and bounce torch light onto a wall. Tilt the mirror. Notice that the light leaves the mirror at the same slant at which it arrived."
-   },
-   {
-    "t": "Take a long box. Cut a window near the top of one side, and another near the bottom of the opposite side. Each window should be as big as your mirror."
-   },
-   {
-    "t": "Tape one mirror inside the top, facing the top window, tilted exactly halfway between flat and upright. Tape the second inside the bottom, facing the bottom window, tilted the same way.",
+    "t": "Meet the mirror trick first. Make the room dark. Aim a torch at a small mirror from the side, so a spot of light lands on the wall. Do not point the torch or the mirror at anyone's eyes. Never use a laser pointer. Now turn the mirror a little. The spot jumps across the wall. A mirror sends light off at the same slant as it arrived. In the picture, both rays make the same angle with the dashed line. This is the reflection rule.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 130,
+     "w": 262,
+     "h": 100,
      "items": [
       [
-       "cut",
-       "M75 10H125V40H105V100H125V120H75V90H95V30H75Z"
+       "dark",
+       "M80 70 L180 70"
+      ],
+      [
+       "dark",
+       "M80 70h100v3h-100Z"
+      ],
+      [
+       "fold",
+       "M130 70 L130 12"
       ],
       [
        "red",
-       "M79 36L101 14M99 116L121 94"
+       "M60 30 L130 70"
       ],
       [
-       "thin",
-       "M160 25H90V105H40"
+       "red",
+       "M130 70 L200 30"
+      ],
+      [
+       "cut",
+       "M204 0 L204 70"
+      ],
+      [
+       "paper",
+       "M200 20h4v20h-4Z"
+      ],
+      [
+       "fill",
+       "M50 28a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
       ]
      ],
      "text": [
       [
-       166,
-       18,
-       "light in"
+       56,
+       16,
+       "torch"
       ],
       [
-       34,
-       98,
-       "your eye"
-      ],
-      [
-       46,
-       28,
+       130,
+       92,
        "mirror"
       ],
       [
-       154,
-       110,
-       "mirror"
+       130,
+       8,
+       "straight up from mirror"
+      ],
+      [
+       236,
+       30,
+       "spot on"
+      ],
+      [
+       236,
+       43,
+       "the wall"
       ]
      ]
     }
    },
    {
-    "t": "The two mirrors must face each other and lie at the same slant. Look into the bottom window. If you see only the box, adjust the slant a little at a time."
+    "t": "Get a tall carton, such as a 1 litre juice carton, about 7 cm wide. Open the top and bottom flaps and cut them off, so you have a tube with four sides. Mark a square window 5 cm by 5 cm on the front. Its top edge is 3 cm from the top end. On the back, mark another square 5 cm by 5 cm. Its bottom edge is 3 cm from the bottom end. Cut the windows out with scissors. Ask a grown-up to start the cut.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 128,
+     "items": [
+      [
+       "paper",
+       "M50 10h28v100h-28Z"
+      ],
+      [
+       "soft",
+       "M54 22h20v20h-20Z"
+      ],
+      [
+       "paper",
+       "M170 10h28v100h-28Z"
+      ],
+      [
+       "soft",
+       "M174 78h20v20h-20Z"
+      ],
+      [
+       "thin",
+       "M30 10 L30 110"
+      ],
+      [
+       "thin",
+       "M26 10 L34 10"
+      ],
+      [
+       "thin",
+       "M26 110 L34 110"
+      ],
+      [
+       "thin",
+       "M110 22 L110 42"
+      ],
+      [
+       "thin",
+       "M106 22 L114 22"
+      ],
+      [
+       "thin",
+       "M106 42 L114 42"
+      ],
+      [
+       "thin",
+       "M140 10 L140 22"
+      ],
+      [
+       "thin",
+       "M136 10 L144 10"
+      ],
+      [
+       "thin",
+       "M136 22 L144 22"
+      ]
+     ],
+     "text": [
+      [
+       64,
+       124,
+       "front"
+      ],
+      [
+       184,
+       124,
+       "back"
+      ],
+      [
+       14,
+       64,
+       "25 cm"
+      ],
+      [
+       112,
+       60,
+       "window 5 cm"
+      ],
+      [
+       222,
+       44,
+       "front window"
+      ],
+      [
+       222,
+       57,
+       "3 cm from top"
+      ],
+      [
+       222,
+       90,
+       "back window"
+      ],
+      [
+       222,
+       103,
+       "3 cm from bottom"
+      ],
+      [
+       75,
+       8,
+       "7 cm wide"
+      ]
+     ]
+    }
    },
    {
-    "t": "Crouch behind a wall or a table and lift the top of the periscope above it. What can you see?",
+    "t": "Cut two mirrors, each as wide as the inside of the carton, about 7 cm. Make each 10 cm long. That is 7 cm times 1.4, the length of a slanting mirror in a carton 7 cm wide. Plastic mirror sheet cuts with scissors. If you use glass mirrors, a grown-up should help and every edge must be covered with tape. Cover the edges so they do not cut.",
     "pic": {
      "k": "cards",
      "c": [
-      "over the wall: ___",
-      "round the corner: ___",
-      "is the picture upside down? ___"
+      "carton width: ___ cm",
+      "mirror width = carton width: ___ cm",
+      "mirror length = width x 1.4: ___ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Slide the first mirror in from the top. Its shiny side faces down and towards the front window. Its high edge touches the front wall, 2 cm below the top end. Its low edge touches the back wall, 9 cm below the top end. Slide in the second mirror from the bottom. Its shiny side faces up and towards the back window. Its high edge touches the front wall, 9 cm above the bottom end. Its low edge touches the back wall, 2 cm above the bottom end. Both mirrors slope the same way, like two parallel slides. Tape them in place. Then tape card over the top and bottom ends.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 124,
+     "items": [
+      [
+       "cut",
+       "M123 10 L123 22"
+      ],
+      [
+       "cut",
+       "M123 42 L123 110"
+      ],
+      [
+       "cut",
+       "M95 10 L95 78"
+      ],
+      [
+       "cut",
+       "M95 98 L95 110"
+      ],
+      [
+       "cut",
+       "M95 10 L123 10"
+      ],
+      [
+       "cut",
+       "M95 110 L123 110"
+      ],
+      [
+       "dark",
+       "M121.9 16.9 L93.9 44.9 L96.1 47.1 L124.1 19.1Z"
+      ],
+      [
+       "dark",
+       "M121.9 72.9 L93.9 100.9 L96.1 103.1 L124.1 75.1Z"
+      ],
+      [
+       "red",
+       "M200 32 L109 32"
+      ],
+      [
+       "red",
+       "M109 32 L109 88"
+      ],
+      [
+       "red",
+       "M109 88 L40 88"
+      ],
+      [
+       "red",
+       "M150 32 L140 32"
+      ],
+      [
+       "red",
+       "M140 32 L144.3 29.4"
+      ],
+      [
+       "red",
+       "M140 32 L144.3 34.6"
+      ],
+      [
+       "red",
+       "M109 56 L109 66"
+      ],
+      [
+       "red",
+       "M109 66 L106.4 61.7"
+      ],
+      [
+       "red",
+       "M109 66 L111.6 61.7"
+      ],
+      [
+       "red",
+       "M80 88 L70 88"
+      ],
+      [
+       "red",
+       "M70 88 L74.3 85.4"
+      ],
+      [
+       "red",
+       "M70 88 L74.3 90.6"
+      ],
+      [
+       "fill",
+       "M20 88a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       28,
+       110,
+       "your eye"
+      ],
+      [
+       205,
+       22,
+       "light from the room"
+      ],
+      [
+       168,
+       52,
+       "top mirror"
+      ],
+      [
+       56,
+       66,
+       "bottom mirror"
+      ],
+      [
+       170,
+       80,
+       "front wall"
+      ],
+      [
+       55,
+       40,
+       "back wall"
+      ],
+      [
+       109,
+       6,
+       "top of the carton"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it. Look into the back window, at the bottom. If you see only the inside of the carton, move a mirror a few millimetres until you see the room through the front window. Do not look at the Sun or any bright lamp. Never point the top window at the Sun.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 124,
+     "items": [
+      [
+       "cut",
+       "M123 10 L123 22"
+      ],
+      [
+       "cut",
+       "M123 42 L123 110"
+      ],
+      [
+       "cut",
+       "M95 10 L95 78"
+      ],
+      [
+       "cut",
+       "M95 98 L95 110"
+      ],
+      [
+       "cut",
+       "M95 10 L123 10"
+      ],
+      [
+       "cut",
+       "M95 110 L123 110"
+      ],
+      [
+       "dark",
+       "M121.9 16.9 L93.9 44.9 L96.1 47.1 L124.1 19.1Z"
+      ],
+      [
+       "dark",
+       "M121.9 72.9 L93.9 100.9 L96.1 103.1 L124.1 75.1Z"
+      ],
+      [
+       "red",
+       "M200 32 L109 32"
+      ],
+      [
+       "red",
+       "M109 32 L109 88"
+      ],
+      [
+       "red",
+       "M109 88 L40 88"
+      ],
+      [
+       "red",
+       "M150 32 L140 32"
+      ],
+      [
+       "red",
+       "M140 32 L144.3 29.4"
+      ],
+      [
+       "red",
+       "M140 32 L144.3 34.6"
+      ],
+      [
+       "red",
+       "M109 56 L109 66"
+      ],
+      [
+       "red",
+       "M109 66 L106.4 61.7"
+      ],
+      [
+       "red",
+       "M109 66 L111.6 61.7"
+      ],
+      [
+       "red",
+       "M80 88 L70 88"
+      ],
+      [
+       "red",
+       "M70 88 L74.3 85.4"
+      ],
+      [
+       "red",
+       "M70 88 L74.3 90.6"
+      ],
+      [
+       "fill",
+       "M20 88a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       28,
+       110,
+       "your eye"
+      ],
+      [
+       205,
+       22,
+       "light from the room"
+      ],
+      [
+       168,
+       52,
+       "top mirror"
+      ],
+      [
+       56,
+       66,
+       "bottom mirror"
+      ],
+      [
+       170,
+       80,
+       "front wall"
+      ],
+      [
+       55,
+       40,
+       "back wall"
+      ],
+      [
+       109,
+       6,
+       "top of the carton"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Use it. Sit behind a table or a sofa. Lift the periscope until the top window is above the edge. Look into the bottom window. What can you see over the top? Then stand at a corner of a wall and put the top window round the corner. Can you see round the corner without moving your head?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I can see over the table: ___",
+      "I can see round the corner: ___",
+      "the picture is upside down: yes or no ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check left and right. Hold a page with a short word printed on it in front of the top window. Look through the bottom window. Is the word the right way round? Now look at the same word in a single mirror. It is reversed. Why is it not reversed in the periscope? Each mirror swaps left and right once. Two mirrors swap it twice, and the two swaps cancel.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word in one mirror: ___",
+      "word in the periscope: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Compare brightness. Look at a picture on the wall with your eyes. Then look at it through the periscope. Is it as bright? Each mirror gives back less than all of the light that hits it. Two mirrors lose a little each time. Write what you notice.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the periscope picture is: brighter / same / dimmer ___"
      ],
      "wide": 1
     }
    }
   ],
-  "after": "Trace the path of the light with your finger from a tree, to the top mirror, to the bottom mirror, to your eye. Is left still left in the picture? Turn the top of the periscope to face backwards: what happens to the picture now? How long can you make a periscope before the picture gets too small to use?",
+  "after": "Now you can build a periscope and say how it works. Trace the path of light with your finger, from a tree, to the top mirror, to the bottom mirror, to your eye. Try making the tube twice as long by taping a second carton on. Here is a question to think about. What changes when the tube is twice as long? Does the picture get smaller, dimmer, or does the view get narrower? Try it and see.",
   "topics": [
    "sci.light"
   ],
@@ -639,108 +2799,380 @@
  },
  {
   "id": "kaleidoscope",
-  "name": "A kaleidoscope",
+  "name": "Make a kaleidoscope with three mirrors",
   "level": 3,
-  "idea": "Mirrors facing each other make reflections of reflections. A few scraps of colour become a pattern that repeats all the way round.",
-  "need": "three long mirror strips, or shiny silver card or an old CD cover lined with foil, cut to the same size (about 3 cm by 15 cm), tape, clear plastic, tracing paper, beads or bits of coloured paper, a card tube",
-  "about": "A handful of beads, three mirrors, and a pattern that never comes twice. David Brewster made the first one in 1816 while studying light, and the same idea lies inside the mirror work of many palaces in India, the sheesh mahals.",
+  "idea": "Two mirrors that face each other show reflections of reflections. The smaller the angle between them, the more copies you see: 360 divided by the angle. Three mirrors in a triangle give 60 degrees at each corner, so every bead appears six times round the star points.",
+  "need": "three mirror strips, each 3 cm by 15 cm (plastic mirror sheet, or silver card), two more strips for the coin test, tape, a coin, a notebook, a sheet of square paper, clear plastic, tracing paper, thick card, beads or coloured paper, scissors",
+  "about": "You will make a kaleidoscope, a tube you look through that turns a few beads into a pattern that repeats like a star. First you will use a hinge of two mirrors and a coin to learn how many copies you get. Then you will build the tube. The kaleidoscope was invented by David Brewster, a Scottish scientist, in 1816. India has palaces with sheesh mahals, rooms covered in small mirrors, that use the same idea of reflections.",
   "cover": {
    "k": "draw",
-   "w": 190,
-   "h": 90,
+   "w": 262,
+   "h": 110,
    "items": [
     [
-     "cut",
-     "M30 20L60 72H0Z"
+     "dark",
+     "M40 91.6 L104 91.6 L104 88.4 L40 88.4Z"
     ],
     [
-     "soft",
-     "M30 30L48 64H12Z"
+     "dark",
+     "M105.4 89.2 L73.4 33.8 L70.6 35.4 L102.6 90.8Z"
     ],
     [
-     "paper",
-     "M90 30h90v30h-90Z"
+     "dark",
+     "M70.6 33.8 L38.6 89.2 L41.4 90.8 L73.4 35.4Z"
     ],
     [
-     "cut",
-     "M90 30L180 30M90 60H180M90 45H180"
+     "fill",
+     "M69.5 70a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
     ]
    ],
    "text": [
     [
-     30,
-     86,
-     "three mirrors"
+     36,
+     84,
+     "60°"
     ],
     [
-     135,
-     80,
-     "in a tube"
+     108,
+     84,
+     "60°"
+    ],
+    [
+     72.0,
+     26.6,
+     "60°"
+    ],
+    [
+     72,
+     104,
+     "3 cm on every side"
+    ],
+    [
+     190,
+     40,
+     "shiny sides"
+    ],
+    [
+     190,
+     53,
+     "face inwards"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Stand two small mirrors upright like an open book, and put a coin between them. Count the coins you see. Close the book a little and count again.",
-    "pic": {
-     "k": "cards",
-     "c": [
-      "book wide open: ___ coins",
-      "half closed: ___ coins",
-      "nearly closed: ___ coins"
-     ],
-     "wide": 1
-    }
-   },
-   {
-    "t": "Tape three mirror strips together along their long edges, shiny sides inward, to make a long three-sided tube.",
+    "t": "Find out what two mirrors do. Tape two mirror strips together along one long edge, shiny sides facing each other, to make a hinge like a book. Stand them on a table and open them until the corner of a notebook fits snugly between them. That is an angle of 90 degrees. Put a coin on the table between the mirrors, about 3 cm from the hinge. Count the coins you see, the real coin and its reflections. You should see 4.",
     "pic": {
      "k": "draw",
-     "w": 190,
-     "h": 90,
+     "w": 262,
+     "h": 130,
      "items": [
       [
-       "cut",
-       "M30 20L60 72H0Z"
+       "dark",
+       "M131 66.6 L193 66.6 L193 63.4 L131 63.4Z"
       ],
       [
-       "soft",
-       "M30 30L48 64H12Z"
+       "dark",
+       "M132.6 65 L132.6 3 L129.4 3 L129.4 65Z"
+      ],
+      [
+       "dark",
+       "M151 45a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
       ],
       [
        "paper",
-       "M90 30h90v30h-90Z"
+       "M151 85a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
       ],
       [
-       "cut",
-       "M90 30L180 30M90 60H180M90 45H180"
+       "paper",
+       "M99 45a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M99 85a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
       ]
      ],
      "text": [
       [
-       30,
-       86,
-       "three mirrors"
+       183,
+       79,
+       "mirror"
       ],
       [
-       135,
-       80,
-       "in a tube"
+       131,
+       126,
+       "angle 90°: 4 coins in all (1 real, 3 reflections)"
       ]
      ]
     }
    },
    {
-    "t": "Slide the mirror tube into a card tube, or wrap it in card. Cover one end with card and make a small peephole in the middle."
+    "t": "Fold a square of paper corner to corner. The folded corner is 45 degrees. Close the mirrors until they just fit the folded corner. Keep the coin between them. Count the coins again. You should see 8. Write your counts in the cards.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 130,
+     "items": [
+      [
+       "dark",
+       "M131 66.6 L193 66.6 L193 63.4 L131 63.4Z"
+      ],
+      [
+       "dark",
+       "M132.1 66.1 L176 22.3 L173.7 20 L129.9 63.9Z"
+      ],
+      [
+       "dark",
+       "M155 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M155 74a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M134 35a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M116 35a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M134 95a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M116 95a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M95 56a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M95 74a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       183,
+       79,
+       "mirror"
+      ],
+      [
+       131,
+       126,
+       "angle 45°: 8 coins in all (1 real, 7 reflections)"
+      ]
+     ]
+    }
    },
    {
-    "t": "Tape clear plastic over the other end. Put a few beads or bits of coloured paper on it, then cover them with tracing paper, leaving room for them to tumble."
+    "t": "Look at the numbers. Half the angle gave double the coins. The rule is coins = 360 divided by the angle. For 90 degrees that is 360 ÷ 90 = 4. For 45 degrees it is 360 ÷ 45 = 8. Now guess for 60 degrees. The rule gives 360 ÷ 60 = 6. A tube of three mirrors has 60 degrees at each corner. Keep that in mind for the next steps.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "mirrors at 90 degrees: ___ coins (about 4)",
+      "mirrors at 45 degrees: ___ coins (about 8)",
+      "guess for 60 degrees: ___ coins"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Point the kaleidoscope at the light, look through the peephole and turn the tube slowly."
+    "t": "Cut three mirror strips, each 3 cm wide and 15 cm long. Lay them side by side with the shiny side up. Leave a very thin gap between neighbours. Tape across the back, to make two hinges. Cover the cut edges with tape. If you use glass, ask a grown-up. If you use silver card, press it flat.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 110,
+     "items": [
+      [
+       "soft",
+       "M20 10h40v80h-40Z"
+      ],
+      [
+       "soft",
+       "M64 10h40v80h-40Z"
+      ],
+      [
+       "soft",
+       "M108 10h40v80h-40Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       52,
+       "3 cm"
+      ],
+      [
+       84,
+       52,
+       "shiny"
+      ],
+      [
+       84,
+       64,
+       "side up"
+      ],
+      [
+       128,
+       52,
+       "15 cm"
+      ],
+      [
+       84,
+       104,
+       "leave a thin gap, tape on the back"
+      ],
+      [
+       220,
+       52,
+       "3 strips"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold the strips into a three-sided tube, shiny sides inside. The tube cross-section is a triangle with three equal sides of 3 cm. Every corner is 60 degrees. Tape the last two edges together firmly.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 110,
+     "items": [
+      [
+       "dark",
+       "M40 91.6 L104 91.6 L104 88.4 L40 88.4Z"
+      ],
+      [
+       "dark",
+       "M105.4 89.2 L73.4 33.8 L70.6 35.4 L102.6 90.8Z"
+      ],
+      [
+       "dark",
+       "M70.6 33.8 L38.6 89.2 L41.4 90.8 L73.4 35.4Z"
+      ],
+      [
+       "fill",
+       "M69.5 70a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       84,
+       "60°"
+      ],
+      [
+       108,
+       84,
+       "60°"
+      ],
+      [
+       72.0,
+       26.6,
+       "60°"
+      ],
+      [
+       72,
+       104,
+       "3 cm on every side"
+      ],
+      [
+       190,
+       40,
+       "shiny sides"
+      ],
+      [
+       190,
+       53,
+       "face inwards"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the ends. Trace the triangle end onto thick card, and cut out two card triangles. Make a small round hole, 5 mm across, in the middle of one. Tape it on one end. This is the peephole end. For the other end, cut a triangle of clear plastic and tape it on. Make a ring of two layers of card, with a triangle cut out of the middle, and tape it to the plastic. Put ten beads or bits of coloured paper in the ring. Cover the ring with tracing paper.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 120,
+     "items": [
+      [
+       "paper",
+       "M20 84.3 L110 84.3 L65 6Z"
+      ],
+      [
+       "dark",
+       "M62 58.2a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M150 84.3 L240 84.3 L195 6Z"
+      ],
+      [
+       "soft",
+       "M179 54.2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M201 50.2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M191 70.2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M175 70.2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M205 68.2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M189 38.2a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       106,
+       "peephole end"
+      ],
+      [
+       65,
+       118,
+       "hole 5 mm"
+      ],
+      [
+       195,
+       106,
+       "bead end"
+      ],
+      [
+       195,
+       118,
+       "beads in a card ring"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look through. Hold the peephole to your eye and point the bead end at a bright wall or a window with sky, never at the Sun. Turn the tube slowly. Look for a point where several beads meet like a star. Count how many copies of one bead surround that point. You should find 6. Now take the beads out and put in torn bits of coloured paper. What changes?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "copies round a star point: ___ (about 6)",
+      "what changes when I use paper: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "How many times does each bead appear? Why does the pattern have three directions? Take the bead end off and look at a flower, a face or a page of writing through the mirror tube alone. What would four mirrors in a square tube show? Build one and see.",
+  "after": "Now you can predict how many coins two mirrors will show, and you can build a kaleidoscope. Next, try mirror angles that do not fit evenly into 360, such as 70 degrees. Count the coins. Is the picture still neat? Here is a question to think about. Three mirrors with angles of 90, 45 and 45 degrees also give a neat pattern. Why do angles that fit 360 evenly give clean patterns? You can test it by cutting the triangle shape with those angles.",
   "topics": [
    "sci.light",
    "sci.patterns-symmetry"
@@ -753,134 +3185,551 @@
  },
  {
   "id": "pinhole",
-  "name": "A pinhole camera",
+  "name": "Make a pinhole camera and measure its picture",
   "level": 4,
-  "idea": "Light travels in straight lines. Through a tiny hole, light from the top of a scene lands at the bottom of the screen, and so the picture is upside down.",
-  "need": "a shoe box or a tin with a lid, black paper or paint, a pin, foil, tracing or butter paper, tape, scissors, a dark cloth or blanket",
-  "about": "A box with one tiny hole and no lens makes a moving colour picture of the world outside. Mozi in China described it about 2,400 years ago, and Ibn al-Haytham, working in Cairo around the year 1020, used it to show how sight itself works.",
+  "idea": "Light travels in straight lines. Through a tiny hole, light from the top of a scene lands at the bottom of the screen, so the picture is upside down. The picture height equals the object height times L divided by D.",
+  "need": "a shoe box, black paper or a black marker, kitchen foil, a pin, tracing paper, tape, scissors, a ruler, a tape measure, dark card, a phone, a dark cloth",
+  "about": "You will build a camera from a box with no lens, only a pin hole. It shows a small upside-down picture on tracing paper. You will guess the size of the picture with a simple rule, then measure it to check. Mozi in China wrote about this about 2,400 years ago. Ibn al-Haytham, in Cairo around the year 1020, used it to show how we see.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 100,
+   "w": 262,
+   "h": 112,
    "items": [
     [
+     "paper",
+     "M12 33h4v22h-4Z"
+    ],
+    [
      "cut",
-     "M70 20H150V80H70Z"
+     "M146 20 L212 20"
+    ],
+    [
+     "cut",
+     "M146 68 L212 68"
+    ],
+    [
+     "cut",
+     "M146 20 L146 42"
+    ],
+    [
+     "cut",
+     "M146 46 L146 68"
     ],
     [
      "soft",
-     "M144 22h6v56h-6Z"
-    ],
-    [
-     "dark",
-     "M68 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
-    ],
-    [
-     "thin",
-     "M20 20L147 72M20 80L147 28"
-    ],
-    [
-     "cut",
-     "M20 80V20M20 20L12 30M20 20L28 30"
+     "M210 38.5h4v11h-4Z"
     ],
     [
      "red",
-     "M147 28V72M147 72L141 64M147 72L153 64"
+     "M14 33 L212 49.5"
+    ],
+    [
+     "red",
+     "M14 55 L212 38.5"
+    ],
+    [
+     "thin",
+     "M14 96 L146 96"
+    ],
+    [
+     "thin",
+     "M14 93 L14 99"
+    ],
+    [
+     "thin",
+     "M146 93 L146 99"
+    ],
+    [
+     "thin",
+     "M146 96 L212 96"
+    ],
+    [
+     "thin",
+     "M146 93 L146 99"
+    ],
+    [
+     "thin",
+     "M212 93 L212 99"
     ]
    ],
    "text": [
     [
-     20,
-     96,
-     "a tree"
+     18,
+     25.0,
+     "F 10 cm"
     ],
     [
-     70,
-     96,
+     146.0,
+     14,
      "pinhole"
     ],
     [
-     150,
-     96,
+     220.0,
+     14,
      "screen"
+    ],
+    [
+     242.0,
+     41,
+     "picture"
+    ],
+    [
+     242.0,
+     54,
+     "5 cm"
+    ],
+    [
+     80.0,
+     108,
+     "60 cm"
+    ],
+    [
+     179.0,
+     108,
+     "30 cm"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Make the inside of the box dark: line it with black paper. Cut a window as big as a matchbox in the middle of one end."
-   },
-   {
-    "t": "Tape a piece of foil over the window. Make one neat hole in the middle of the foil with a pin."
-   },
-   {
-    "t": "Cut away most of the opposite end of the box and tape tracing paper across it, flat and tight. This is the screen.",
+    "t": "Make the inside of a shoe box dark. Line it with black paper or colour it with a black marker. Cut a square window 3 cm by 3 cm in the middle of one short end. Tape a piece of kitchen foil over the window, on the outside.",
     "pic": {
      "k": "draw",
-     "w": 200,
+     "w": 262,
      "h": 100,
      "items": [
       [
-       "cut",
-       "M70 20H150V80H70Z"
+       "paper",
+       "M40 20h150v50h-150Z"
       ],
       [
        "soft",
-       "M144 22h6v56h-6Z"
+       "M186 20h4v50h-4Z"
       ],
       [
        "dark",
-       "M68 50a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+       "M40 20h4v22h-4Z"
+      ],
+      [
+       "dark",
+       "M40 48h4v22h-4Z"
+      ],
+      [
+       "fill",
+       "M38 42h8v6h-8Z"
       ],
       [
        "thin",
-       "M20 20L147 72M20 80L147 28"
+       "M44 84 L188 84"
       ],
       [
-       "cut",
-       "M20 80V20M20 20L12 30M20 20L28 30"
+       "thin",
+       "M44 81 L44 87"
       ],
       [
-       "red",
-       "M147 28V72M147 72L141 64M147 72L153 64"
+       "thin",
+       "M188 81 L188 87"
       ]
      ],
      "text": [
       [
-       20,
-       96,
-       "a tree"
+       42,
+       14,
+       "pinhole in foil"
       ],
       [
-       70,
-       96,
-       "pinhole"
+       190,
+       14,
+       "tracing paper"
       ],
       [
-       150,
+       116.0,
        96,
-       "screen"
+       "inside length L, measure it in cm"
       ]
      ]
     }
    },
    {
-    "t": "Stand in a shaded spot and point the pinhole at a bright scene outdoors. Cover your head and the screen end with a dark cloth, and wait for your eyes to get used to the dark. Never point it at the Sun."
+    "t": "Make the pinhole. Put the foil box end on a folded cloth. Press a pin straight through the middle of the foil, once. Take the pin out. You have one small neat hole. Be careful with the pin, and put it away after.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M40 20h150v50h-150Z"
+      ],
+      [
+       "soft",
+       "M186 20h4v50h-4Z"
+      ],
+      [
+       "dark",
+       "M40 20h4v22h-4Z"
+      ],
+      [
+       "dark",
+       "M40 48h4v22h-4Z"
+      ],
+      [
+       "fill",
+       "M38 42h8v6h-8Z"
+      ],
+      [
+       "thin",
+       "M44 84 L188 84"
+      ],
+      [
+       "thin",
+       "M44 81 L44 87"
+      ],
+      [
+       "thin",
+       "M188 81 L188 87"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       14,
+       "pinhole in foil"
+      ],
+      [
+       190,
+       14,
+       "tracing paper"
+      ],
+      [
+       116.0,
+       96,
+       "inside length L, measure it in cm"
+      ]
+     ]
+    }
    },
    {
-    "t": "Look at the picture on the screen. Which way up is it? Ask someone to walk across the scene from left to right. Which way do they move on your screen?",
+    "t": "Cut away the opposite short end, but leave a rim of 1 cm. Tape tracing paper tight across it, flat. This is the screen. Measure the inside length from the foil to the tracing paper. Write it as L. A shoe box is usually about 30 cm. In the next steps we will use L = 30 cm.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M40 20h150v50h-150Z"
+      ],
+      [
+       "soft",
+       "M186 20h4v50h-4Z"
+      ],
+      [
+       "dark",
+       "M40 20h4v22h-4Z"
+      ],
+      [
+       "dark",
+       "M40 48h4v22h-4Z"
+      ],
+      [
+       "fill",
+       "M38 42h8v6h-8Z"
+      ],
+      [
+       "thin",
+       "M44 84 L188 84"
+      ],
+      [
+       "thin",
+       "M44 81 L44 87"
+      ],
+      [
+       "thin",
+       "M188 81 L188 87"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       14,
+       "pinhole in foil"
+      ],
+      [
+       190,
+       14,
+       "tracing paper"
+      ],
+      [
+       116.0,
+       96,
+       "inside length L, measure it in cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a bright shape to look at. Draw a big capital F, 10 cm tall, on a dark card. Cut the F out. Tape the card over a phone screen showing plain white at full brightness. Only the F glows. An F is useful because it is not the same upside down or flipped.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M100 10h40v10h-28v14h22v10h-22v26h-12Z"
+      ],
+      [
+       "dark",
+       "M60 6h120v0.1h-120Z"
+      ],
+      [
+       "thin",
+       "M160 10 L160 70"
+      ],
+      [
+       "thin",
+       "M156 10 L164 10"
+      ],
+      [
+       "thin",
+       "M156 70 L164 70"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       86,
+       "cut an F like this, 10 cm tall, from dark card"
+      ],
+      [
+       178,
+       42,
+       "10 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Guess before you look. Put the phone 60 cm from the pinhole, with the F facing it. Make the room dark. The height of the picture on the screen is the F's height × L ÷ D. Here, D is the distance 60 cm. So the guess is 10 × 30 ÷ 60 = 5 cm. Write your own guess for your box.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M12 33h4v22h-4Z"
+      ],
+      [
+       "cut",
+       "M146 20 L212 20"
+      ],
+      [
+       "cut",
+       "M146 68 L212 68"
+      ],
+      [
+       "cut",
+       "M146 20 L146 42"
+      ],
+      [
+       "cut",
+       "M146 46 L146 68"
+      ],
+      [
+       "soft",
+       "M210 38.5h4v11h-4Z"
+      ],
+      [
+       "red",
+       "M14 33 L212 49.5"
+      ],
+      [
+       "red",
+       "M14 55 L212 38.5"
+      ],
+      [
+       "thin",
+       "M14 96 L146 96"
+      ],
+      [
+       "thin",
+       "M14 93 L14 99"
+      ],
+      [
+       "thin",
+       "M146 93 L146 99"
+      ],
+      [
+       "thin",
+       "M146 96 L212 96"
+      ],
+      [
+       "thin",
+       "M146 93 L146 99"
+      ],
+      [
+       "thin",
+       "M212 93 L212 99"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       25.0,
+       "F 10 cm"
+      ],
+      [
+       146.0,
+       14,
+       "pinhole"
+      ],
+      [
+       220.0,
+       14,
+       "screen"
+      ],
+      [
+       242.0,
+       41,
+       "picture"
+      ],
+      [
+       242.0,
+       54,
+       "5 cm"
+      ],
+      [
+       80.0,
+       108,
+       "60 cm"
+      ],
+      [
+       179.0,
+       108,
+       "30 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now look at the tracing paper from outside the screen end, in the dark. A small bright F shows. Which way up is it? Is it flipped left to right? Light goes in straight lines through the pinhole. Light from the top of the F goes down through the hole and lands at the bottom of the screen. So the picture is upside down and flipped.",
     "pic": {
      "k": "cards",
      "c": [
-      "top of the tree appears: ___",
-      "walking left to right looks: ___",
-      "colours? ___"
+      "the F on the screen is: ___",
+      "height of picture measured: ___ cm (guess 5)",
+      "top of the F lands at the: top / bottom"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Make the hole a little bigger with a pencil point. What happens to the brightness? What happens to the sharpness?",
+    "t": "Move the phone to 30 cm from the pinhole. Guess first. The rule gives 10 × 30 ÷ 30 = 10 cm. Is the picture bigger? Is it brighter? Measure it with a ruler. Write both numbers.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 112,
+     "items": [
+      [
+       "paper",
+       "M12 33h4v22h-4Z"
+      ],
+      [
+       "cut",
+       "M80 20 L146 20"
+      ],
+      [
+       "cut",
+       "M80 68 L146 68"
+      ],
+      [
+       "cut",
+       "M80 20 L80 42"
+      ],
+      [
+       "cut",
+       "M80 46 L80 68"
+      ],
+      [
+       "soft",
+       "M144 33h4v22h-4Z"
+      ],
+      [
+       "red",
+       "M14 33 L146 55"
+      ],
+      [
+       "red",
+       "M14 55 L146 33"
+      ],
+      [
+       "thin",
+       "M14 96 L80 96"
+      ],
+      [
+       "thin",
+       "M14 93 L14 99"
+      ],
+      [
+       "thin",
+       "M80 93 L80 99"
+      ],
+      [
+       "thin",
+       "M80 96 L146 96"
+      ],
+      [
+       "thin",
+       "M80 93 L80 99"
+      ],
+      [
+       "thin",
+       "M146 93 L146 99"
+      ]
+     ],
+     "text": [
+      [
+       18,
+       25.0,
+       "F 10 cm"
+      ],
+      [
+       80.0,
+       14,
+       "pinhole"
+      ],
+      [
+       154.0,
+       14,
+       "screen"
+      ],
+      [
+       176.0,
+       41,
+       "picture"
+      ],
+      [
+       176.0,
+       54,
+       "10 cm"
+      ],
+      [
+       47.0,
+       108,
+       "30 cm"
+      ],
+      [
+       113.0,
+       108,
+       "30 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the hole bigger with the tip of a pencil. Look again. What happens to the brightness? What happens to the sharpness? A bigger hole lets in more light, but each spot of the F spreads out over a patch.",
     "pic": {
      "k": "cards",
      "c": [
@@ -889,9 +3738,20 @@
      ],
      "wide": 1
     }
+   },
+   {
+    "t": "Take it to a bright window, indoors. Cover your head and the screen end with a dark cloth. Point the pinhole at the view outside. Wait for your eyes to get used to the dark. Look at the tracing paper. What do you see? Never point the pinhole at the Sun.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a tree or building looks: ___",
+      "things that move look: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Draw two straight lines of light, from the top and the bottom of a tree, through the hole to the screen, and see why the picture flips. Your eye is a pinhole camera with a lens: the picture at the back of your eye is upside down too. Who turns it the right way up? On a sunny day, look at the ground under a leafy tree: each round spot of light is a pinhole picture of the Sun.",
+  "after": "Now you can build a pinhole camera and predict how large its picture will be. Next, try other distances such as 45 cm. The rule gives 10 × 30 ÷ 45 = 6.7 cm. Here is a question to think about. Your eye has a small opening, called the pupil, and a lens, and the picture on the back of your eye is also upside down. How does your brain give you a right-way-up world? Scientists still study this. Look at the ground under a leafy tree. Each round spot of light is a pinhole picture of the Sun. Look at the spots on the ground. Never look at the Sun.",
   "topics": [
    "sci.light"
   ],
@@ -902,118 +3762,437 @@
  },
  {
   "id": "waterflip",
-  "name": "The arrow that turns around",
+  "name": "Make an arrow turn round with a glass of water",
   "level": 4,
-  "idea": "Light bends when it passes from air into water or glass, and again on the way out. A curved glass of water bends light enough to swap left and right.",
-  "need": "a round clear glass or bottle, water, paper, a marker, a coin, a bowl, a pencil",
-  "about": "Draw an arrow, pour water into a glass, and the arrow points the other way. Nothing touched the paper. Find out what the water did to the light.",
+  "idea": "Light bends when it passes from air into water or glass, and again on the way out. A round glass of water bends light enough to swap left and right, and to make a hidden coin appear.",
+  "need": "a round clear glass, jar or bottle (plastic is safest), water, paper, a thick marker, a coin, a bowl, tape, a pencil, a ruler",
+  "about": "You will draw an arrow pointing left, pour water into a glass in front of it, and watch it point right. Nothing touches the paper. You will find the distance where the arrow flips. You will also make a coin appear from behind a bowl's rim, and learn why light bends in water.",
   "cover": {
    "k": "draw",
-   "w": 190,
-   "h": 90,
+   "w": 262,
+   "h": 100,
    "items": [
     [
      "cut",
-     "M20 45H60M60 45L50 37M60 45L50 53"
+     "M20 50 L70 50"
     ],
     [
      "cut",
-     "M80 14V80H116V14"
+     "M70 50 L58 40"
+    ],
+    [
+     "cut",
+     "M70 50 L58 60"
+    ],
+    [
+     "cut",
+     "M105 18 L105 86"
+    ],
+    [
+     "cut",
+     "M147 18 L147 86"
+    ],
+    [
+     "cut",
+     "M105 86 L147 86"
     ],
     [
      "soft",
-     "M81 26h34v53h-34Z"
+     "M106 36h40v49h-40Z"
     ],
     [
      "cut",
-     "M170 45H134M134 45L144 37M134 45L144 53"
+     "M242 50 L192 50"
+    ],
+    [
+     "cut",
+     "M192 50 L204 40"
+    ],
+    [
+     "cut",
+     "M192 50 L204 60"
     ]
    ],
    "text": [
     [
-     40,
-     70,
+     45,
+     80,
      "the drawing"
     ],
     [
-     98,
-     10,
-     "water"
+     126,
+     12,
+     "glass of water"
     ],
     [
-     152,
-     70,
+     218,
+     80,
      "what you see"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Draw a bold arrow on paper, pointing left. Stand the paper against a wall. Put an empty round glass in front of the arrow and look through the glass."
-   },
-   {
-    "t": "Keep looking through the glass while someone slowly pours in water. Watch the arrow as the water rises past it.",
+    "t": "Draw a bold arrow on paper, 8 cm long, pointing left. Use a thick marker. Prop the paper upright against a wall or a book. You will look at it through a glass.",
     "pic": {
      "k": "draw",
-     "w": 190,
-     "h": 90,
+     "w": 262,
+     "h": 100,
      "items": [
       [
        "cut",
-       "M20 45H60M60 45L50 37M60 45L50 53"
+       "M20 50 L70 50"
       ],
       [
        "cut",
-       "M80 14V80H116V14"
+       "M70 50 L58 40"
+      ],
+      [
+       "cut",
+       "M70 50 L58 60"
+      ],
+      [
+       "cut",
+       "M105 18 L105 86"
+      ],
+      [
+       "cut",
+       "M147 18 L147 86"
+      ],
+      [
+       "cut",
+       "M105 86 L147 86"
       ],
       [
        "soft",
-       "M81 26h34v53h-34Z"
+       "M106 36h40v49h-40Z"
       ],
       [
        "cut",
-       "M170 45H134M134 45L144 37M134 45L144 53"
+       "M242 50 L192 50"
+      ],
+      [
+       "cut",
+       "M192 50 L204 40"
+      ],
+      [
+       "cut",
+       "M192 50 L204 60"
       ]
      ],
      "text": [
       [
-       40,
-       70,
+       45,
+       80,
        "the drawing"
       ],
       [
-       98,
-       10,
-       "water"
+       126,
+       12,
+       "glass of water"
       ],
       [
-       152,
-       70,
+       218,
+       80,
        "what you see"
       ]
      ]
     }
    },
    {
-    "t": "Move the glass nearer to the paper, then farther away. At what distance does the arrow flip?",
+    "t": "Put an empty round glass or clear jar 10 cm in front of the paper. It should be about 7 cm wide. A plastic one is safest. Sit so that your eye is 40 cm from the glass, at the same height as the arrow. Look through the empty glass. Which way does the arrow point? Write it down.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 150,
+     "items": [
+      [
+       "cut",
+       "M80 134 L182 134"
+      ],
+      [
+       "red",
+       "M150 126 L112 126"
+      ],
+      [
+       "red",
+       "M112 126 L117.1 122.9"
+      ],
+      [
+       "red",
+       "M112 126 L117.1 129.1"
+      ],
+      [
+       "paper",
+       "M123.3 104.3a7.7 7.7 0 1 0 15.4 0a7.7 7.7 0 1 0 -15.4 0"
+      ],
+      [
+       "fill",
+       "M123 8.6a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M131 16.6 L131 96.6"
+      ],
+      [
+       "thin",
+       "M191 134 L191 112"
+      ],
+      [
+       "thin",
+       "M187 134 L195 134"
+      ],
+      [
+       "thin",
+       "M187 112 L195 112"
+      ],
+      [
+       "thin",
+       "M191 96.6 L191 8.6"
+      ],
+      [
+       "thin",
+       "M187 96.6 L195 96.6"
+      ],
+      [
+       "thin",
+       "M187 8.6 L195 8.6"
+      ]
+     ],
+     "text": [
+      [
+       227,
+       123.0,
+       "10 cm"
+      ],
+      [
+       227,
+       52.6,
+       "40 cm"
+      ],
+      [
+       69,
+       128,
+       "arrow on paper"
+      ],
+      [
+       69,
+       11.6,
+       "your eye"
+      ],
+      [
+       69,
+       107.3,
+       "round glass"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Keep your eye where it is. Ask a helper to pour water slowly into the glass, up past the arrow. If the glass is real glass, a grown-up should pour. Watch the arrow as the water rises past it. What happens?",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 150,
+     "items": [
+      [
+       "cut",
+       "M80 134 L182 134"
+      ],
+      [
+       "red",
+       "M150 126 L112 126"
+      ],
+      [
+       "red",
+       "M112 126 L117.1 122.9"
+      ],
+      [
+       "red",
+       "M112 126 L117.1 129.1"
+      ],
+      [
+       "paper",
+       "M123.3 104.3a7.7 7.7 0 1 0 15.4 0a7.7 7.7 0 1 0 -15.4 0"
+      ],
+      [
+       "fill",
+       "M123 8.6a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M131 16.6 L131 96.6"
+      ],
+      [
+       "thin",
+       "M191 134 L191 112"
+      ],
+      [
+       "thin",
+       "M187 134 L195 134"
+      ],
+      [
+       "thin",
+       "M187 112 L195 112"
+      ],
+      [
+       "thin",
+       "M191 96.6 L191 8.6"
+      ],
+      [
+       "thin",
+       "M187 96.6 L195 96.6"
+      ],
+      [
+       "thin",
+       "M187 8.6 L195 8.6"
+      ]
+     ],
+     "text": [
+      [
+       227,
+       123.0,
+       "10 cm"
+      ],
+      [
+       227,
+       52.6,
+       "40 cm"
+      ],
+      [
+       69,
+       128,
+       "arrow on paper"
+      ],
+      [
+       69,
+       11.6,
+       "your eye"
+      ],
+      [
+       69,
+       107.3,
+       "round glass"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test other distances. Fill the glass with water. Move it so the gap to the paper is 0, 3, 5, 10 and 20 cm in turn, keeping your eye 40 cm back. Each time write which way the arrow points. Find the gap where it flips. A round glass of water is a lens. It bends light so that the left side and the right side swap places.",
     "pic": {
      "k": "cards",
      "c": [
-      "glass touching the paper: points ___",
-      "one hand-span away: points ___",
-      "two hand-spans away: points ___"
+      "glass touching the paper: arrow points ___",
+      "gap 3 cm: ___",
+      "gap 5 cm: ___",
+      "gap 10 cm: ___",
+      "gap 20 cm: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Stand a pencil in a half-full glass of water and look from the side. Where does the pencil seem to break?"
+    "t": "Test a pencil. Stand a pencil in a half-full glass of water. Look from the side, a little above the water. Where does the pencil seem to break? Now look from straight above. What changes?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the pencil seems to break at: ___",
+      "from above it looks: ___"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Put a coin in an empty bowl. Step back until the rim just hides the coin. Stay still while someone pours in water. The coin comes into view."
+    "t": "Test a coin. Put a coin on the bottom of an empty bowl, 15 cm wide, and fix it with a loop of tape. Step back and lower your eye, until the rim just hides the coin. Stay still. Ask a helper to pour water in gently, to half the depth of the bowl. The coin comes into view. Light bends when it crosses from water into air at a slant. Light travels more slowly in water than in air, and this makes it change direction. Your eye thinks the light came straight, so the coin looks higher up.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 130,
+     "items": [
+      [
+       "cut",
+       "M90 64 L90 100"
+      ],
+      [
+       "cut",
+       "M180 64 L180 100"
+      ],
+      [
+       "cut",
+       "M90 100 L180 100"
+      ],
+      [
+       "soft",
+       "M91 82h88v17h-88Z"
+      ],
+      [
+       "dark",
+       "M131.6 97h8v3h-8Z"
+      ],
+      [
+       "fill",
+       "M12 13.6a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "fold",
+       "M18 13.6 L141.4 100"
+      ],
+      [
+       "red",
+       "M18 13.6 L121.1 82"
+      ],
+      [
+       "red",
+       "M121.1 82 L135.6 100"
+      ]
+     ],
+     "text": [
+      [
+       22.0,
+       3.6,
+       "your eye"
+      ],
+      [
+       135.0,
+       126.0,
+       "bowl 15 cm wide"
+      ],
+      [
+       218,
+       78.0,
+       "water"
+      ],
+      [
+       218,
+       91.0,
+       "3 cm deep"
+      ],
+      [
+       135.6,
+       112.0,
+       "coin"
+      ],
+      [
+       76,
+       58,
+       "rim"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw it yourself. On paper, sketch a bowl, the water level, the coin and your eye. Draw the path of the light from the coin to your eye. Make it bend at the water. Compare with the picture in the last step. Do not ever look at the Sun through a glass of water or a lens.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the light bends at: ___",
+      "so the coin looks: higher / lower ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "In all three tricks, the light changed direction where air met water. Draw the path of the light from the coin to your eye, before and after the water. Why does a pond look shallower than it is? Why must a kingfisher, diving for a fish, aim at a different spot from where the fish appears? A glass of water acted as a lens: where else are there lenses?",
+  "after": "Now you can make an arrow flip, and you can explain why a coin seems to rise when you pour water. Next, try a clear bottle lying on its side, or a glass with milk added. Here is a question to think about. A pond looks shallower than it really is. Why? Archerfish spit water at insects above the surface, and scientists have found that they allow for the bend of light at the water. How do you think they learned to do that? And where else are there lenses? Look at a hand lens, spectacles, a camera and the eyes of people and other animals.",
   "topics": [
    "sci.light"
   ],
@@ -1027,135 +4206,248 @@
   "id": "treeheight",
   "name": "Measure a tree by its shadow",
   "level": 5,
-  "idea": "At the same moment, every upright thing and its shadow are in the same proportion. Measure one small pair, and you can work out a height that you cannot reach.",
-  "need": "a straight stick about one metre long, a measuring tape, a sunny day, a tall tree, pole or building with a shadow on flat ground, paper, a pencil",
-  "about": "How tall is the tree outside? No ladder is needed. Thales of Miletus is said to have measured the Great Pyramid this way about 2,600 years ago, and astronomers in India measured with the shadow of an upright stick for centuries.",
+  "idea": "At the same moment, every upright thing and its shadow are in the same proportion. Measure one small thing, and you can work out the height of a tree that you cannot reach.",
+  "need": "a straight stick about 1 metre long, a long tape measure or string and a short tape, thread and a small stone, a sunny day, a tall tree, pole or building with its shadow on flat ground, paper, a pencil, a calculator or paper to divide with",
+  "about": "You will find the height of a tall tree or building without climbing it, using only a stick, a tape measure and shadows. You will work out the shadow number from the stick, and use it on the tree. Then you will check your method on something you can measure. Thales of Miletus is said to have measured the Great Pyramid this way about 2,600 years ago. In India, the upright stick is called the shanku. Astronomers used its shadow for centuries to find the time and direction.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 100,
+   "w": 262,
+   "h": 132,
    "items": [
     [
-     "cut",
-     "M150 86V16M150 16C130 18 128 40 150 40C172 40 170 18 150 16"
-    ],
-    [
-     "cut",
-     "M60 86V62"
-    ],
-    [
      "thin",
-     "M10 86H190"
+     "M10 104 L200 104"
+    ],
+    [
+     "cut",
+     "M140 104 L140 44"
+    ],
+    [
+     "soft",
+     "M130 36a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
     ],
     [
      "red",
-     "M60 86H28M150 86H56"
+     "M140 44 L50 104"
+    ],
+    [
+     "dark",
+     "M50 101h90v3h-90Z"
     ],
     [
      "thin",
-     "M150 16L56 86M60 62L28 86"
+     "M181.6 16.3 L146.7 39.6"
+    ],
+    [
+     "thin",
+     "M146.7 39.6 L148.8 35"
+    ],
+    [
+     "thin",
+     "M146.7 39.6 L151.7 39.3"
     ]
    ],
    "text": [
     [
-     60,
-     54,
-     "stick"
+     189.6,
+     10.3,
+     "sunlight"
     ],
     [
-     150,
-     8,
-     "tree"
+     175,
+     74.0,
+     "tree 12 m"
     ],
     [
-     44,
-     98,
-     "shadows"
+     95.0,
+     118,
+     "shadow 18 m"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Stand the stick upright on flat ground in the sun. Measure the stick's height and the length of its shadow.",
+    "t": "Choose the time. Go out on a sunny morning or afternoon, not at noon, when shadows are short. Find a tree, a pole or a building whose shadow falls on flat ground. Never look at the Sun. Look only at the ground and the shadows. Stay away from roads.",
     "pic": {
      "k": "cards",
      "c": [
-      "stick: ___ cm tall",
-      "its shadow: ___ cm long"
+      "what I will measure: ___",
+      "the time: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Straight away, before the Sun moves, measure the length of the tree's shadow, from the middle of the trunk to the tip of the shadow."
+    "t": "Measure one big step of yours with a tape. Write it down. You will use your steps to measure long shadows. If you have a long tape, use that instead.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "one big step = ___ cm"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Work out how many times longer the stick's shadow is than the stick. Divide the shadow by the height.",
+    "t": "Stand a straight stick, about 1 metre long, upright on the ground. Tie a stone to a thread and hold it beside the stick, to check the stick is straight up. Measure the stick's height. Measure the length of its shadow, from the stick's foot to the tip of the shadow. In the picture, a stick 100 cm tall has a shadow 150 cm long. Write your own numbers in the cards.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 100,
+     "w": 262,
+     "h": 112,
      "items": [
       [
-       "cut",
-       "M150 86V16M150 16C130 18 128 40 150 40C172 40 170 18 150 16"
-      ],
-      [
-       "cut",
-       "M60 86V62"
-      ],
-      [
        "thin",
-       "M10 86H190"
+       "M10 84 L170 84"
+      ],
+      [
+       "cut",
+       "M110 84 L110 44"
       ],
       [
        "red",
-       "M60 86H28M150 86H56"
+       "M110 44 L50 84"
+      ],
+      [
+       "dark",
+       "M50 81h60v3h-60Z"
       ],
       [
        "thin",
-       "M150 16L56 86M60 62L28 86"
+       "M151.6 16.3 L116.7 39.6"
+      ],
+      [
+       "thin",
+       "M116.7 39.6 L118.8 35"
+      ],
+      [
+       "thin",
+       "M116.7 39.6 L121.7 39.3"
       ]
      ],
      "text": [
       [
-       60,
-       54,
-       "stick"
+       159.6,
+       10.3,
+       "sunlight"
       ],
       [
-       150,
-       8,
-       "tree"
+       154.0,
+       64.0,
+       "stick 100 cm"
       ],
       [
-       44,
-       98,
-       "shadows"
+       80.0,
+       98.0,
+       "shadow 150 cm"
       ]
      ]
     }
    },
    {
-    "t": "The tree's shadow is that same number of times its height. So divide the tree's shadow by your number. A stick of 100 cm with a shadow of 50 cm, beside a tree with a shadow of 6 metres, gives a tree 12 metres tall.",
+    "t": "Straight away, before the Sun moves, measure the tree's shadow. Start at the middle of the trunk and go to the tip of the shadow. Count your steps if the shadow is long, and multiply by the length of one step. In the picture, the tree's shadow is 18 m. Write your own number.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 132,
+     "items": [
+      [
+       "thin",
+       "M10 104 L200 104"
+      ],
+      [
+       "cut",
+       "M140 104 L140 44"
+      ],
+      [
+       "soft",
+       "M130 36a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "red",
+       "M140 44 L50 104"
+      ],
+      [
+       "dark",
+       "M50 101h90v3h-90Z"
+      ],
+      [
+       "thin",
+       "M181.6 16.3 L146.7 39.6"
+      ],
+      [
+       "thin",
+       "M146.7 39.6 L148.8 35"
+      ],
+      [
+       "thin",
+       "M146.7 39.6 L151.7 39.3"
+      ]
+     ],
+     "text": [
+      [
+       189.6,
+       10.3,
+       "sunlight"
+      ],
+      [
+       175,
+       74.0,
+       "tree 12 m"
+      ],
+      [
+       95.0,
+       118,
+       "shadow 18 m"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the shadow number. Divide the stick's shadow by the stick's height. In the picture, 150 ÷ 100 = 1.5. So a shadow is 1.5 times the height of what makes it. Do the sum with your own numbers.",
     "pic": {
      "k": "cards",
      "c": [
-      "shadow / stick = ___",
-      "tree's shadow: ___ m",
+      "stick's shadow ___ cm / stick's height ___ cm",
+      "shadow number = ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now find the tree's height. Divide the tree's shadow by the shadow number. In the picture that is 18 m ÷ 1.5 = 12 m. The tree is 12 m tall. Do the same with your own numbers. Why does it work? The Sun is so far away that its rays reach the stick and the tree at nearly the same slant. So the stick, its shadow and the ray make a small triangle with the same shape as the tree's big triangle.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "tree's shadow ___ m / shadow number ___",
       "tree's height = ___ m"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Check the method on something you can measure directly: a door, a friend, a gate post. How close was your answer?"
+    "t": "Check your method on something you can measure directly. Choose a door, a gate post or a friend. Measure its shadow at once, use your shadow number, and work out the height. Then measure the height with a tape. How close was it? Write how much it was out by.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "worked out height: ___",
+      "measured height: ___",
+      "out by: ___"
+     ],
+     "wide": 1
+    }
    },
    {
-    "t": "Measure the tree again two hours later. The shadows have changed. Has your answer?"
+    "t": "Wait two hours. Measure the tree's shadow and the stick's shadow again, and work out the tree's height again. The shadows are different now. Is your answer different?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "tree's height now: ___",
+      "same as before? ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Why does the method work only if both shadows are measured at the same time? What could make your answer wrong: sloping ground, a leaning tree, a fuzzy shadow tip? At what moment is a thing's shadow exactly as long as the thing is tall? How might you use that moment? How would you measure the tree on a cloudy day?",
+  "after": "Now you can find the height of a tree, pole or building with a stick and a tape. Next, measure the tallest thing in your street. Look for a moment when the shadow of the stick equals the stick's height. At that moment the Sun is 45 degrees high, and any shadow is as long as its thing is tall. Here is a question to think about. How would you measure the tree on a cloudy day, when there are no shadows? Could a small mirror lying on the ground help? Try to think of a way before you test it. In the activity Make a shadow grow and shrink, you used a torch. Why did a torch near the figure give a different rule from the Sun?",
   "topics": [
    "sci.light",
    "sci.day-night-seasons",
@@ -1168,137 +4460,371 @@
  },
  {
   "id": "colours",
-  "name": "Split white light, and mix it back",
+  "name": "Split torch light into colours, and mix it back",
   "level": 5,
-  "idea": "White light is many colours travelling together. Water or glass can spread them apart, and fast spinning can blend them again.",
-  "need": "a bowl of water, a small mirror, a sunny window, white paper, white card, colours or sketch pens, a pencil, string, a CD if you have one",
-  "about": "Where do the colours of a rainbow come from? Isaac Newton showed in the 1660s that they are inside white light all along. Split sunlight with a bowl of water, and then put the colours back together on a spinning disc. Never look at the Sun or its reflection in the mirror.",
+  "idea": "White light is many colours travelling together. A CD with tiny ridges, or drops of water, can spread them apart. Fast spinning of a colour disc can blend them again.",
+  "need": "a torch or phone torch, a CD or DVD, thin card, a book, tape, scissors, a ruler, a white wall or white card, white card, colours or sketch pens, a protractor, string, a dark room",
+  "about": "You will make a thin beam of torch light, bounce it off a CD, and see white light split into a band of colours. Then you will make a colour disc and spin it, to see what happens when the colours mix again. Where do the colours of a rainbow come from? Isaac Newton showed in the 1660s that they are inside white light all along. Never look at the Sun, and never direct light from a mirror or a CD at anyone's eyes.",
   "cover": {
    "k": "draw",
-   "w": 200,
-   "h": 100,
+   "w": 262,
+   "h": 130,
    "items": [
     [
-     "cut",
-     "M30 40V90H110V40"
+     "dark",
+     "M114 78.5h32v3h-32Z"
     ],
     [
-     "soft",
-     "M31 56h78v33h-78Z"
+     "fill",
+     "M54 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
     ],
     [
      "red",
-     "M50 84L96 60"
+     "M60 40 L130 80"
+    ],
+    [
+     "red",
+     "M130 80 L235 20"
+    ],
+    [
+     "cut",
+     "M235 0 L235 100"
+    ],
+    [
+     "paper",
+     "M232 15h3v10h-3Z"
+    ],
+    [
+     "soft",
+     "M232 28h3v22h-3Z"
     ],
     [
      "thin",
-     "M150 10L76 68"
-    ],
-    [
-     "thin",
-     "M76 68L160 50M76 68L160 62M76 68L160 74"
+     "M228 80 L231 42"
     ]
    ],
    "text": [
     [
-     150,
+     60,
+     28,
+     "torch with slit"
+    ],
+    [
+     96,
+     102,
+     "CD, shiny side to torch"
+    ],
+    [
+     227,
+     112,
+     "wall"
+    ],
+    [
+     200,
+     8,
+     "white spot"
+    ],
+    [
+     200,
+     88,
+     "colour band"
+    ],
+    [
+     60,
+     66,
+     "about 30 cm"
+    ],
+    [
+     170,
      22,
-     "sunlight"
-    ],
-    [
-     62,
-     98,
-     "mirror in water"
-    ],
-    [
-     176,
-     64,
-     "colours"
+     "about 45 cm"
     ]
    ]
   },
   "steps": [
    {
-    "t": "Put a bowl of water on a sunny windowsill. Lean a small mirror inside, half under water, facing the Sun.",
+    "t": "Find an old CD or DVD. Its shiny side has thousands of tiny ridges, much finer than a hair. They will spread white light into colours. Cut a card 6 cm wide. Cut a straight slit in it, 2 mm wide and 3 cm tall. Tape the card over the front of a torch so that the light comes out as a thin line. Use a torch or phone torch only, never a laser pointer.",
     "pic": {
      "k": "draw",
-     "w": 200,
-     "h": 100,
+     "w": 262,
+     "h": 110,
      "items": [
       [
-       "cut",
-       "M30 40V90H110V40"
+       "paper",
+       "M90 10h80v70h-80Z"
       ],
       [
-       "soft",
-       "M31 56h78v33h-78Z"
-      ],
-      [
-       "red",
-       "M50 84L96 60"
+       "dark",
+       "M129 22h2v46h-2Z"
       ],
       [
        "thin",
-       "M150 10L76 68"
-      ],
-      [
-       "thin",
-       "M76 68L160 50M76 68L160 62M76 68L160 74"
+       "M205 32 L135 40"
       ]
      ],
      "text": [
       [
-       150,
-       22,
-       "sunlight"
-      ],
-      [
-       62,
+       130,
        98,
-       "mirror in water"
+       "card 6 cm wide, slit 2 mm wide and 3 cm tall"
       ],
       [
-       176,
-       64,
-       "colours"
+       222,
+       36,
+       "slit"
       ]
      ]
     }
    },
    {
-    "t": "Hold white paper above the bowl and move it until a band of colours lands on it. Tilt the mirror gently. Wait for the water to go still."
+    "t": "Set up the test. Make the room dark. Stand the CD upright on a book, with its shiny side towards the torch and the wall. Put the torch about 30 cm from the CD, to one side, and aim it at the middle of the CD. Hold a white wall or a white sheet about 45 cm from the CD, on the other side. Turn the CD slowly until light bounces from it to the wall. The reflected beam must go to the wall, not to anyone's eyes.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 130,
+     "items": [
+      [
+       "dark",
+       "M114 78.5h32v3h-32Z"
+      ],
+      [
+       "fill",
+       "M54 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "red",
+       "M60 40 L130 80"
+      ],
+      [
+       "red",
+       "M130 80 L235 20"
+      ],
+      [
+       "cut",
+       "M235 0 L235 100"
+      ],
+      [
+       "paper",
+       "M232 15h3v10h-3Z"
+      ],
+      [
+       "soft",
+       "M232 28h3v22h-3Z"
+      ],
+      [
+       "thin",
+       "M228 80 L231 42"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       28,
+       "torch with slit"
+      ],
+      [
+       96,
+       102,
+       "CD, shiny side to torch"
+      ],
+      [
+       227,
+       112,
+       "wall"
+      ],
+      [
+       200,
+       8,
+       "white spot"
+      ],
+      [
+       200,
+       88,
+       "colour band"
+      ],
+      [
+       60,
+       66,
+       "about 30 cm"
+      ],
+      [
+       170,
+       22,
+       "about 45 cm"
+      ]
+     ]
+    }
    },
    {
-    "t": "Write the colours in order, from one edge of the band to the other. Do it again an hour later. Is the order ever different?",
+    "t": "Look at the wall. You will see a bright white spot and, close to it, a band of colours. If you do not, turn the CD a little, bring the wall closer, or make the room darker. Write the colours in order, starting from the end nearest the white spot. Do it again after a minute. Is the order ever different?",
     "pic": {
      "k": "cards",
      "c": [
       "colours, in order: ___",
-      "an hour later: ___"
+      "a minute later: ___",
+      "which colour is nearest the white spot: ___"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Now go the other way. Cut a disc of white card as wide as your hand. Divide it into seven slices and colour them in the order you found."
-   },
-   {
-    "t": "Push a pencil through the middle and spin the disc like a top, or thread a loop of string through two holes and wind it up. Watch the colours as it spins fast.",
+    "t": "What happened? White light is made of many colours travelling together. The CD's ridges send each colour off at a slightly different angle, so the colours spread out. Isaac Newton showed in the 1660s, using glass, that the colours are inside white light all along. He named seven colours. The truth is that the band changes smoothly from one colour to the next. How many colours can you count?",
     "pic": {
      "k": "cards",
      "c": [
-      "still: seven colours",
-      "spinning slowly: ___",
-      "spinning fast: ___"
+      "colours I can count: ___",
+      "Newton named seven: red, orange, yellow, green, blue, indigo, violet"
      ],
      "wide": 1
     }
    },
    {
-    "t": "Test other discs: only red and green, only blue and yellow, half black and half white. Guess each result before you spin."
+    "t": "If you have no CD, try this outdoors on a sunny morning. Stand with your back to the Sun, so your shadow falls in front of you. Spray a fine mist from a spray bottle in front of you, against something dark. A small rainbow can show in the mist. Never turn round and look at the Sun. Each tiny drop of water spreads the colours. Write what you see.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the rainbow in the mist: ___",
+      "my shadow fell: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now put the colours back together. Cut a disc of white card, 10 cm across. Mark six equal slices of 60 degrees with a protractor. Colour them red, yellow, green, light blue, dark blue and purple.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 160,
+     "items": [
+      [
+       "paper",
+       "M131 80L131 34A46 46 0 0 1 170.8 57Z"
+      ],
+      [
+       "soft",
+       "M131 80L170.8 57A46 46 0 0 1 170.8 103Z"
+      ],
+      [
+       "fill",
+       "M131 80L170.8 103A46 46 0 0 1 131 126Z"
+      ],
+      [
+       "paper",
+       "M131 80L131 126A46 46 0 0 1 91.2 103Z"
+      ],
+      [
+       "soft",
+       "M131 80L91.2 103A46 46 0 0 1 91.2 57Z"
+      ],
+      [
+       "fill",
+       "M131 80L91.2 57A46 46 0 0 1 131 34Z"
+      ],
+      [
+       "dark",
+       "M129 80a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       169.0,
+       18.2,
+       "red"
+      ],
+      [
+       207.0,
+       84.0,
+       "yellow"
+      ],
+      [
+       169.0,
+       149.8,
+       "green"
+      ],
+      [
+       93.0,
+       149.8,
+       "light blue"
+      ],
+      [
+       55.0,
+       84.0,
+       "dark blue"
+      ],
+      [
+       93.0,
+       18.2,
+       "purple"
+      ],
+      [
+       131,
+       158,
+       "6 slices of 60 degrees"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Push two holes in the disc, 1 cm either side of the centre. Thread a loop of string through them and tie the ends. Hold the loop between your two hands. Wind the disc up by twirling it, then pull your hands apart, again and again, so the disc spins fast. Watch the colours. Write what you see when it is still, when it spins slowly, and when it spins fast.",
+    "pic": {
+     "k": "draw",
+     "w": 262,
+     "h": 130,
+     "items": [
+      [
+       "paper",
+       "M95 68a36 36 0 1 0 72 0a36 36 0 1 0 -72 0"
+      ],
+      [
+       "dark",
+       "M118.5 68a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "dark",
+       "M138.5 68a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "thin",
+       "M121 68 L121 48 L127 16 L135 16 L141 48 L141 68"
+      ],
+      [
+       "thin",
+       "M121 68 L121 88 L127 120 L135 120 L141 88 L141 68"
+      ]
+     ],
+     "text": [
+      [
+       209,
+       34,
+       "thread loop"
+      ],
+      [
+       45,
+       72,
+       "holes 2 cm apart"
+      ],
+      [
+       131,
+       126,
+       "wind it up, then pull the ends apart"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try other discs, each with two colours: red and green, blue and yellow, black and white. Guess the result before you spin each one. Then spin and write what you see. Your disc probably went greyish and not white. Paint does not add light, it takes light away. A torch adds all the colours, and gives white.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "red and green spin to: ___",
+      "blue and yellow spin to: ___",
+      "black and white spin to: ___"
+     ],
+     "wide": 1
+    }
    }
   ],
-  "after": "Why did the water spread the colours? Each colour bends by a slightly different amount. Which bent most? Your disc probably went greyish, not white: why might paint behave differently from light? C. V. Raman, crossing the sea in 1921, asked why the water was blue, and the search for an answer led to a Nobel Prize. Why is the sky blue at noon and red at sunset?",
+  "after": "Now you can split white light into colours and spin them back together. Next, try the torch with the slit on a soap bubble or a glass of water. Do colours show? Here is a question to think about. C. V. Raman, crossing the sea by ship in 1921, asked why the water was blue, and the search for an answer led to a Nobel Prize. Why is the sky blue at noon and red at sunset? Do you think the sea is blue because of the sky?",
   "topics": [
    "sci.light"
   ],
