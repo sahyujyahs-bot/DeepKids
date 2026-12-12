@@ -648,9 +648,9 @@ Nobody said anything for a moment.
    **Answer:** False. *Why:* False. A compass must be at the planet, and no spacecraft can go. Astronomers look for radio waves and for the shape of escaping gas, which are only hints.
 
 ## Videos
-- **Why is Venus so hot? The runaway greenhouse** (a science channel, to be chosen, 8 min) id `to find`: To see the greenhouse effect and the story of Venus. *Check:* The exact video is still to find. Prefer TED-Ed, BBC or SciShow. Check that it explains that the Earth will not become Venus. A parent should preview it.
-- **India's Mars Orbiter Mission, Mangalyaan** (ISRO or a news channel, to be chosen, 6 min) id `to find`: To see the Indian mission that studied Mars from orbit. *Check:* The exact video is still to find. Prefer an ISRO video. A parent should preview it.
-- **How we find planets round other stars** (NASA or ESA, to be chosen, 7 min) id `to find`: To see the transit method and how starlight reveals a planet's air. *Check:* The exact video is still to find. Prefer a NASA video. A parent should preview it.
+- **Venus 101** (National Geographic, 3 min) id `BvXa1n9fjow`: To see Venus, the hot neighbour of the Earth, and how its size and place compare with ours. *Check:* Covers Venus in general; the runaway heat is only part of it. Not watched.
+- **How ISRO Reached MARS in It's First Attempt** (Young Scientists ISRO, 7 min) id `YFmM1VroHH4`: To hear how India's Mars Orbiter Mission reached Mars on its first try. *Check:* Channel is not on the preferred list. Not watched.
+- **How to find a planet you can't see** (Vox, 11 min) id `STsI6IbPbGQ`: To see how astronomers find planets round other stars by the dips in a star's light. *Check:* News channel, a little long and not made for children; a parent should preview it. Not watched.
 
 ## Quiz
 1. (mcq) Most of the air is nitrogen and oxygen, yet they do not warm a planet as carbon dioxide does. Why not?  

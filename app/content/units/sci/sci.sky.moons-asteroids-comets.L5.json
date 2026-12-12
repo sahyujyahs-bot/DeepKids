@@ -2933,31 +2933,28 @@
  "links": [],
  "videos": [
   {
-   "title": "The impact that ended the dinosaurs",
-   "channel": "a science channel, to be chosen",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the evidence for the asteroid and the long dark.",
-   "check": "The exact video is still to find. Prefer PBS Eons, BBC or a museum channel. Check that it is accurate on the Deccan volcanoes. A parent should preview it."
+   "title": "What Happened to the Dinosaurs?",
+   "channel": "CBC Kids",
+   "mins": 2,
+   "youtube": "4ygKsG59tqY",
+   "why": "To see the idea that a space rock hit the Earth and ended the dinosaurs.",
+   "check": "Short kids' news piece; covers the impact in brief. Not watched."
   },
   {
-   "title": "Europa and Titan: moons with oceans and rain",
-   "channel": "NASA or ESA, to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the hidden ocean and the methane rain.",
-   "check": "The exact video is still to find. Prefer a NASA or ESA video. A parent should preview it."
+   "title": "Europa Clipper: Exploring Jupiter's Ocean Moon (Mission Overview)",
+   "channel": "NASA Jet Propulsion Laboratory",
+   "mins": 4,
+   "youtube": "q88fSdGMbys",
+   "why": "To see why scientists think a moon has a hidden ocean under its ice.",
+   "check": "Covers Europa, not Titan's rain. Not watched."
   },
   {
-   "title": "Lonar Lake: a crater in Maharashtra",
-   "channel": "a science or travel channel, to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the crater lake and hear how it was found to be an impact.",
-   "check": "The exact video is still to find. Check that the voice-over is accurate. A parent should preview it."
+   "title": "52,000 year old Lonar crater lake: 10 interesting facts",
+   "channel": "International Business Times (India edition)",
+   "mins": 3,
+   "youtube": "51XPk0g-zQs",
+   "why": "To see the Lonar crater in Maharashtra, made by a space rock long ago, and why it is a lake.",
+   "check": "News-style facts video; check the facts before keeping. Not watched."
   }
  ],
  "buy": [

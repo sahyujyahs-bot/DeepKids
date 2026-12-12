@@ -621,9 +621,9 @@ Arul thought for the length of two bends in the road. 'I will ask her how many a
    **Answer:** At what heat do the enzymes unfold?. *Why:* Enzymes lose their fold in very hot water, so a claim about boiling water raises the question of how the enzymes stay folded. Many powders work best at 30 to 40 degrees.
 
 ## Videos
-- **A short explainer on how enzymes speed up reactions** (To find: TED-Ed, SciShow Kids, Khan Academy India or a similar teaching channel, 5 min) id `to find`: To see the energy hill and the pocket of an enzyme animated, with a catalyst lowering the hill. *Check:* Not yet chosen. Pick one that shows the pocket and the hill, and that does not say enzymes are used up. Read the title and description first.
+- **Enzymes | Cells | Biology** (FuseSchool, 4 min) id `rlH1ym916Fo`: To see how an enzyme holds a molecule and speeds up its change. *Check:* Secondary-school channel. Not watched.
 - **How green tea and black tea are made from the same leaf** (To find: a tea research institute or a tea factory film from the Nilgiris, Darjeeling or Assam, 6 min) id `to find`: To see rolling, browning and heating in a real tea factory in India. *Check:* Not yet chosen. Check that it names the browning stage and the heating, and that it is accurate. Preview with a grown-up.
-- **Heat-loving bacteria in hot springs and how a laboratory uses their enzymes** (To find: a university, TED-Ed or Veritasium short, 6 min) id `to find`: To see why an enzyme from a hot spring is useful when a laboratory heats DNA. *Check:* Not yet chosen. Choose one that explains why this enzyme survives, and that is suitable for a ten-year-old.
+- **This Bacteria Changed Our World** (Bizarre Beasts, 7 min) id `bG66BAU-6Zg`: To see a bacterium from hot springs, the kind whose heat-proof enzyme is used in science. *Check:* Found by a search only; its content was not seen. Check it is about the hot-spring bacterium before keeping. Not watched.
 
 ## Quiz
 1. (mcq) A notebook can burn, yet one sits safely on a shelf for years. Why does the notebook not burn?  

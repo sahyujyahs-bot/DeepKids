@@ -624,9 +624,9 @@ Ruqaiya aunty stopped on the palace steps. 'Ask me something easier,' she said. 
    **Answer:** A cell's readers are made by its own program. *Why:* A program needs a computer built separately. In a cell, the readers are made by reading the DNA, and the DNA is copied and tagged by the readers. Some biologists say the picture hides this loop.
 
 ## Videos
-- **How DNA is copied: helicase, polymerase and the lagging strand** (To find: TED-Ed, Khan Academy India or the DNA Learning Center, 5 min) id `to find`: To see the copying team at work, with the leading strand and the lagging strand pieces drawn. *Check:* Not yet chosen. Choose a short animation that shows the short pieces and the primers accurately.
-- **How a ribosome reads a message and builds a protein** (To find: TED-Ed, Khan Academy India or a university animation, 5 min) id `to find`: To see tRNAs bringing amino acids to a ribosome, one codon at a time. *Check:* Not yet chosen. Choose one that shows the tRNA's anticodon pairing with the codon, and that is plain for a ten-year-old.
-- **Ada Yonath and the ribosome: how a hard problem was solved** (To find: the Nobel Prize site, TED-Ed or a university talk, 6 min) id `to find`: To hear about how Ada Yonath grew crystals of ribosomes, which most colleagues thought was impossible. *Check:* Not yet chosen. Preview first. Choose a short film and check that every claim about her work is accurate.
+- **DNA Replication (Updated)** (Amoeba Sisters, 8 min) id `Qqe4thU-os8`: To see how DNA is copied, strand by strand, by a team of enzymes. *Check:* 
+- **Eukaryotic Translation (Protein Synthesis), Animation.** (Alila Medical Media, 4 min) id `qIwrhUrvX-k`: To see a ribosome read a messenger RNA and build a protein, one letter-set at a time. *Check:* 
+- **The Ada Yonath Story** (Weizmann Canada, 6 min) id `s0WBK0R3QQA`: To hear how a scientist who was told her ribosome work could not be done found the ribosome's shape. *Check:* 
 
 ## Quiz
 1. (mcq) Bacteria with heavy DNA copy twice in light food. What share of the DNA molecules still holds an old strand?  

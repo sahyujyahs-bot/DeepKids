@@ -1,0 +1,28 @@
+{
+ "unit": "sci.chemistry.kinds-of-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Do Apples Turn Brown?",
+    "channel": "SciShow",
+    "mins": 3,
+    "youtube": "gbArE5dv0W4",
+    "why": "To see why a cut apple turns brown in the air, a chemical change."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Rusting of Iron",
+    "channel": "AumSum",
+    "mins": 3,
+    "youtube": "qd2B9yCKzc0",
+    "why": "To see how iron joins with air and water to make rust, a chemical change.",
+    "check": "Kids' channel; not on the preferred list. Not watched."
+   }
+  }
+ ]
+}

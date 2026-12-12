@@ -2948,31 +2948,28 @@
  "links": [],
  "videos": [
   {
-   "title": "Why is Venus so hot? The runaway greenhouse",
-   "channel": "a science channel, to be chosen",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the greenhouse effect and the story of Venus.",
-   "check": "The exact video is still to find. Prefer TED-Ed, BBC or SciShow. Check that it explains that the Earth will not become Venus. A parent should preview it."
+   "title": "Venus 101",
+   "channel": "National Geographic",
+   "mins": 3,
+   "youtube": "BvXa1n9fjow",
+   "why": "To see Venus, the hot neighbour of the Earth, and how its size and place compare with ours.",
+   "check": "Covers Venus in general; the runaway heat is only part of it. Not watched."
   },
   {
-   "title": "India's Mars Orbiter Mission, Mangalyaan",
-   "channel": "ISRO or a news channel, to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the Indian mission that studied Mars from orbit.",
-   "check": "The exact video is still to find. Prefer an ISRO video. A parent should preview it."
-  },
-  {
-   "title": "How we find planets round other stars",
-   "channel": "NASA or ESA, to be chosen",
+   "title": "How ISRO Reached MARS in It's First Attempt",
+   "channel": "Young Scientists ISRO",
    "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the transit method and how starlight reveals a planet's air.",
-   "check": "The exact video is still to find. Prefer a NASA video. A parent should preview it."
+   "youtube": "YFmM1VroHH4",
+   "why": "To hear how India's Mars Orbiter Mission reached Mars on its first try.",
+   "check": "Channel is not on the preferred list. Not watched."
+  },
+  {
+   "title": "How to find a planet you can't see",
+   "channel": "Vox",
+   "mins": 11,
+   "youtube": "STsI6IbPbGQ",
+   "why": "To see how astronomers find planets round other stars by the dips in a star's light.",
+   "check": "News channel, a little long and not made for children; a parent should preview it. Not watched."
   }
  ],
  "buy": [

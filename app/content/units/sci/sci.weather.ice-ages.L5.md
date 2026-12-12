@@ -685,8 +685,8 @@ Bosco uncle scratched his chin. 'Then I wonder,' he said, 'what else is keeping 
    **Answer:** Answers vary. A strong answer says who would be helped and who harmed, among people and other beings, and looks at the time scale.. *Why:* A thoughtful answer treats it as a question of values as well as science.
 
 ## Videos
-- **How scientists drill and read an ice core** (NASA, BBC or a polar research channel (to find), 5 min) id `to find`: To see a real core being drilled and the layers and bubbles being read. *Check:* A person must find a short film of about 5 minutes. It should show layers and bubbles. Check that the title and description are calm.
-- **The three wobbles of the Earth, the Milankovitch cycles, explained simply** (TED-Ed or a science channel (to find), 5 min) id `to find`: To see the tilt, the circling and the stretch animated. *Check:* A person must find a short, accurate animation and check its numbers against the lesson, such as 41,000 and 26,000 years.
+- **Studying Ancient Ice** (National Science Foundation News, 2 min) id `JS2PhRd_5NA`: To see how scientists study long-ago air trapped in ice. *Check:* US agency video about polar ice; short. Not watched.
+- **When will the next ice age happen? - Lorraine Lisiecki** (TED-Ed, 5 min) id `I4EZCy14te0`: To see the slow wobbles of the Earth's path that bring ice ages, and how they are read from old rock. *Check:* 
 - **India's ice core lab in Goa and Antarctic research** (NCPOR, Doordarshan or a news channel (to find), 6 min) id `to find`: To see the cold room and the people who work on cores in India. *Check:* A person must find a short film from a trusted channel and check the title and description before adding the id.
 
 ## Quiz

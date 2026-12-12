@@ -2851,31 +2851,28 @@
  "links": [],
  "videos": [
   {
-   "title": "How does a laser work? (short explainer)",
-   "channel": "a science education channel, to be chosen",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see stimulated emission and the mirrors explained with pictures.",
-   "check": "The exact video is still to find. Prefer TED-Ed, Veritasium or a university channel, and check that it uses no laser demonstration for children to copy. A parent should preview it."
-  },
-  {
-   "title": "Laser eye treatment for people with diabetes",
-   "channel": "a hospital or medical channel, to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a doctor treats the back of the eye without cutting the front.",
-   "check": "The exact video is still to find. Check the title and description for graphic scenes. A parent should preview it."
-  },
-  {
-   "title": "Standing waves on a rope",
-   "channel": "a physics education channel, to be chosen",
+   "title": "How a Laser Works",
+   "channel": "engineerguy",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see one, two and three loops on a rope, as in the first experiment.",
-   "check": "The exact video is still to find. Prefer a short clear demonstration. A parent should preview it."
+   "youtube": "oUEbMjtWc-A",
+   "why": "To see how a laser's atoms are made to give out light in step, in a short plain explainer.",
+   "check": "Channel is not on the preferred list. Not watched."
+  },
+  {
+   "title": "How does laser eye surgery work? - Dan Reinstein",
+   "channel": "TED-Ed",
+   "mins": 6,
+   "youtube": "XPDVmBg5DeE",
+   "why": "To see how a laser passes through the clear front of the eye to do its work inside.",
+   "check": "This is about the front of the eye (the cornea), a near match for the retina idea in the lesson. Not watched."
+  },
+  {
+   "title": "Standing Waves Part I: Demonstration",
+   "channel": "James Dann, Ph.D.",
+   "mins": 5,
+   "youtube": "-gr7KmTOrx0",
+   "why": "To watch waves on a rope fit only between its two ends, the same idea as a laser's mirrors.",
+   "check": "Physics teacher's demonstration with a rope; children should watch, not copy. Not watched."
   }
  ],
  "buy": [

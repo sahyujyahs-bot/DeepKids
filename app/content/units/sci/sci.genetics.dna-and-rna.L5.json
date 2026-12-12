@@ -2945,31 +2945,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How DNA is copied: helicase, polymerase and the lagging strand",
-   "channel": "To find: TED-Ed, Khan Academy India or the DNA Learning Center",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the copying team at work, with the leading strand and the lagging strand pieces drawn.",
-   "check": "Not yet chosen. Choose a short animation that shows the short pieces and the primers accurately."
+   "title": "DNA Replication (Updated)",
+   "channel": "Amoeba Sisters",
+   "mins": 8,
+   "youtube": "Qqe4thU-os8",
+   "why": "To see how DNA is copied, strand by strand, by a team of enzymes."
   },
   {
-   "title": "How a ribosome reads a message and builds a protein",
-   "channel": "To find: TED-Ed, Khan Academy India or a university animation",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see tRNAs bringing amino acids to a ribosome, one codon at a time.",
-   "check": "Not yet chosen. Choose one that shows the tRNA's anticodon pairing with the codon, and that is plain for a ten-year-old."
+   "title": "Eukaryotic Translation (Protein Synthesis), Animation.",
+   "channel": "Alila Medical Media",
+   "mins": 4,
+   "youtube": "qIwrhUrvX-k",
+   "why": "To see a ribosome read a messenger RNA and build a protein, one letter-set at a time."
   },
   {
-   "title": "Ada Yonath and the ribosome: how a hard problem was solved",
-   "channel": "To find: the Nobel Prize site, TED-Ed or a university talk",
+   "title": "The Ada Yonath Story",
+   "channel": "Weizmann Canada",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear about how Ada Yonath grew crystals of ribosomes, which most colleagues thought was impossible.",
-   "check": "Not yet chosen. Preview first. Choose a short film and check that every claim about her work is accurate."
+   "youtube": "s0WBK0R3QQA",
+   "why": "To hear how a scientist who was told her ribosome work could not be done found the ribosome's shape."
   }
  ],
  "buy": [

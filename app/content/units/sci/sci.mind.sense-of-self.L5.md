@@ -616,9 +616,9 @@ Up in the neem the robin had stopped scolding. He dropped to the handlebar again
    **Answer:** A good answer asks, for example, whether any being without a mirror test has an inner 'me', and suggests a way to explore it, such as tests built on other senses.. *Why:* Open questions mark the edge of what is known. A good one says how a test might begin.
 
 ## Videos
-- **The mirror test: do animals know themselves?** (TED-Ed or SciShow Kids, 5 min) id `to find`: To see the mirror mark test done with non-human animals, as in the cards on the ladder and on who has passed. *Check:* Find a short, kind explainer of the mirror test from TED-Ed, SciShow Kids or the BBC. Check the title and description. A parent should preview it for any mention of distress to animals.
-- **How memory builds the story of you** (Crash Course Kids, TED-Ed or BBC, 6 min) id `to find`: To hear how memory is rebuilt each time and how first memories begin, as in the cards on the life story. *Check:* Choose a short clip on memory and autobiographical memory. Check that it does not show distress. A parent should preview it.
-- **Clive Wearing: a musician with a very short memory** (a BBC or documentary channel, 8 min) id `to find`: To see a real adult with amnesia described with respect, in the card on a self without memory. *Check:* Choose a respectful clip that states that Clive Wearing is a real man and does not mock him. A parent should preview it and decide whether it suits the child.
+- **Which Animals Recognize Themselves In Mirrors?** (Seeker, 4 min) id `cKs_iW0QVNY`: To see which animals pass the mirror test, and what it does and does not prove. *Check:* News-science channel; check the animals shown are not kept in cramped spaces. Not watched.
+- **How does your memory work?** (Head Squeeze | BBC Earth Science, 3 min) id `TUoJc0NPajQ`: To see how memories are made and kept, the story of you. *Check:* 
+- **Clive Wearing - The Pianist with Amnesia** (Practical Psychology, 8 min) id `I5G298BBhpY`: To hear the story of a musician who lost his memory and kept his piano skills. *Check:* Real person, told with care; a parent should preview it. Not watched.
 
 ## Quiz
 1. (mcq) Which moment shows the doer layer of the sense of self?  

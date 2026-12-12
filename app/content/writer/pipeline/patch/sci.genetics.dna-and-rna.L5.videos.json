@@ -1,0 +1,38 @@
+{
+ "unit": "sci.genetics.dna-and-rna.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "DNA Replication (Updated)",
+    "channel": "Amoeba Sisters",
+    "mins": 8,
+    "youtube": "Qqe4thU-os8",
+    "why": "To see how DNA is copied, strand by strand, by a team of enzymes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Eukaryotic Translation (Protein Synthesis), Animation.",
+    "channel": "Alila Medical Media",
+    "mins": 4,
+    "youtube": "qIwrhUrvX-k",
+    "why": "To see a ribosome read a messenger RNA and build a protein, one letter-set at a time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Ada Yonath Story",
+    "channel": "Weizmann Canada",
+    "mins": 6,
+    "youtube": "s0WBK0R3QQA",
+    "why": "To hear how a scientist who was told her ribosome work could not be done found the ribosome's shape."
+   }
+  }
+ ]
+}

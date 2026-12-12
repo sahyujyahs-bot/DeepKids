@@ -2909,31 +2909,25 @@
  "links": [],
  "videos": [
   {
-   "title": "A short explainer on ATP and how cells spend and recharge it",
-   "channel": "To find: TED-Ed, Khan Academy India or Crash Course Kids",
+   "title": "What is ATP?",
+   "channel": "Amoeba Sisters",
+   "mins": 6,
+   "youtube": "23ZzI6WZS28",
+   "why": "To see how a cell stores energy in ATP and spends it, like coins."
+  },
+  {
+   "title": "ATP synthase in action",
+   "channel": "Harvard Online",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see ATP as a small molecule that cells spend and recharge, with the three phosphates shown.",
-   "check": "Not yet chosen. Pick one that shows the loop, and does not say energy is stored in a single bond. Read the title and description first."
+   "youtube": "kXpzp4RDGJI",
+   "why": "To see the tiny spinning enzyme that makes ATP inside the cell's power station."
   },
   {
-   "title": "How a mitochondrion makes ATP: the dam and the spinning enzyme",
-   "channel": "To find: a university or TED-Ed animation",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the spinning enzyme ATP synthase at work, from the 1997 experiment or an animation.",
-   "check": "Not yet chosen. Choose a short, clear animation of ATP synthase turning, and check that the claim is accurate."
-  },
-  {
-   "title": "Why do muscles tire, and what lactate really does",
-   "channel": "To find: SciShow, TED-Ed or a sports science channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear that the lactic acid story has been revised, and that the cause of tiring is not settled.",
-   "check": "Not yet chosen. Choose one that says plainly that the cause of tiring is argued. Avoid ones that say lactic acid causes soreness."
+   "title": "The surprising reason our muscles get tired - Christian Moro",
+   "channel": "TED-Ed",
+   "mins": 4,
+   "youtube": "rLsimrBoYXc",
+   "why": "To see why muscles tire as the energy supply runs down during hard work."
   }
  ],
  "buy": [

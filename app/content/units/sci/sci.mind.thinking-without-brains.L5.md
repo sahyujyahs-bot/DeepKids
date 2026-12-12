@@ -631,9 +631,9 @@ Nimmi pushed in a third twig at the new yellow edge. Three twigs now stood on th
    **Answer:** False. *Why:* False. Scientists agree on what the root does. They argue about whether the word thinking should be used for it.
 
 ## Videos
-- **How the slime mould solves mazes (a short explainer)** (a science channel such as TED-Ed or SciShow Kids, 6 min) id `to find`: To see the slime mould crawl through a maze and join food sources, as in the maze card. *Check:* Find a short explainer on Physarum polycephalum from TED-Ed, SciShow Kids or the BBC. Check that the title and description are about slime moulds and that nothing in it says the slime mould feels or thinks as people do. A parent should preview it.
-- **Plants and how they sense light and gravity** (a plant science channel for young viewers such as Crash Course Kids, 5 min) id `to find`: To see time-lapse roots bend and shoots lean, as in the Turned Sprout Test and the Lean Log. *Check:* Choose a time-lapse of roots or shoots turned on their side. Check the title and description for an accurate account of gravity and light sensing. A parent should preview it.
-- **Underground fungus networks** (a nature documentary channel such as the BBC, 8 min) id `to find`: To see a fungus's thread network and a mushroom as the small visible part, as in the card on mycelium. *Check:* Choose a short BBC or nature clip on fungus threads. Check that it does not claim trees talk or that mother trees feed their young as settled fact. A parent should preview it.
+- **Can Slime Mould Solve Mazes?** (BBC Earth Science, 2 min) id `HyzT5b0tNtk`: To see a slime mould without any brain find the shortest path through a maze. *Check:* 
+- **Phototropism Explained** (Science Sauce, 3 min) id `HmHvWDeTt7Y`: To see how a plant bends its growth toward light, with no eyes. *Check:* Covers light only, not gravity. Not watched.
+- **Mycorrhizal Fungi: The Roots of Life on Land** (SPUN, 4 min) id `0-hS4HoW5fM`: To see how fungi and plant roots share food and water underground. *Check:* 
 
 ## Quiz
 1. (mcq) Scientists have no final definition of 'thinking'. Why do they use a working list such as sense, weigh, decide, act and remember?  

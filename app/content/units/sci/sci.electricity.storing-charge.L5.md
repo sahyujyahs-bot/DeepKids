@@ -615,9 +615,9 @@ From the stage came one last beat of the drum.
    **Answer:** False. *Why:* False. A capacitor from a fan or a mains device can keep a harmful charge. Only an electrician should work on it.
 
 ## Videos
-- **How does a camera flash work?** (a science channel for young viewers such as SciShow Kids or a school science channel, 5 min) id `to find`: To see a camera flash charged and released, without opening one. *Check:* Find a short explainer on camera flashes. Check that it does not open a flash unit or a charged capacitor. A parent should preview it for any unsafe demonstration.
-- **Leyden jar and the story of storing charge** (a history of science channel such as a science museum, 6 min) id `to find`: To see the Leyden jar of 1745 and how it was found, as in the opening cards. *Check:* Choose a short historical explainer. Check that it does not show a home-made Leyden jar being charged. A parent should preview it.
-- **What is a capacitor?** (TED-Ed or a school physics channel, 5 min) id `to find`: To see plates, an insulator and charge moving from one plate to the other, as in the cards. *Check:* Choose a clear animation. Check that the title and description are about a basic capacitor and that no mains or flash capacitor is built. A parent should preview it.
+- **Camera Flash Working Principle (Application of Capacitor)** (Anniappan Academy, 5 min) id `DhkPb9eoO84`: To see how a camera flash saves energy in a capacitor and lets it go in a burst. *Check:* Very few views; check it shows no mains wiring or repair before keeping. Not watched.
+- **The Physics of the LEIDEN JAR** (AAPT Films, 4 min) id `e2EWeOVCO5o`: To see how a Leyden jar stores static charge, the first capacitor. *Check:* Shows a static demonstration; children should watch, not build one. Not watched.
+- **Capacitors and capacitance** (Khan Academy (Khan Academy Medicine channel), 6 min) id `u-jigaMJT10`: To see how a capacitor stores charge, and how much it holds. *Check:* The channel is listed as Khan Academy Medicine; check the content is the physics lesson. Not watched.
 
 ## Quiz
 1. (mcq) Which description fits a capacitor?  

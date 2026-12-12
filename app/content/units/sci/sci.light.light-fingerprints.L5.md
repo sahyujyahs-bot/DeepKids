@@ -648,9 +648,9 @@ Malar thought about the student who had been right and had written that she was 
    **Answer:** For example, what dark matter is. Dark matter gives out no light and takes in none, so it has no spectrum. Or why the Sun's thin outer gas is hotter than its surface.. *Why:* A strong answer names a real open question and says what it is about it that light cannot show.
 
 ## Videos
-- **Spectroscopy: Reading the Rainbow** (Crash Course Astronomy, 12 min) id `to find`: To see how lines in light name the elements in a star. *Check:* Title and channel are from memory and the id is still to find. Not watched, and not checked for the lesson's order. A parent should preview it.
-- **The story of Cecilia Payne and what stars are made of** (a science channel, to be chosen, 8 min) id `to find`: To hear how a young scientist found that stars are mostly hydrogen. *Check:* The exact video is still to find. Prefer a short one from TED-Ed, BBC or a university. A parent should preview it.
-- **Make a CD spectroscope at home** (a museum or school channel, to be chosen, 6 min) id `to find`: To see a home spectroscope built, as in the first experiment. *Check:* The exact video is still to find. Check that it uses no laser and does not point at the Sun. A parent should preview it.
+- **Spectroscopy, Explained** (NASA Goddard, 7 min) id `_1mpHBAXh1c`: To see how the bands of colour in a star's light name the gases it is made of. *Check:* 
+- **Great Minds of Astronomy: Cecilia Payne-Gaposchkin** (SciShow Space, 5 min) id `I_qF-jTY2zY`: To hear how a young scientist read the colours of starlight and found that stars are mostly hydrogen. *Check:* 
+- **How to build your own: CD Spectroscope - Science Snacks activity** (Exploratorium Teacher Institute, 4 min) id `1iWdTbXvHx0`: To see a home spectroscope built from a CD, as in the first experiment. *Check:* Check that the video does not point the device at the Sun.
 
 ## Quiz
 1. (mcq) Two lamps both look yellow. One gives only yellow light. The other gives red and green light. How could you tell them apart?  

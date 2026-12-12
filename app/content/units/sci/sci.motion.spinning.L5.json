@@ -2795,31 +2795,26 @@
  "links": [],
  "videos": [
   {
-   "title": "Why does a figure skater spin faster when she pulls her arms in?",
-   "channel": "Veritasium, Physics Girl or a science channel (to find)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the skater, the spinning chair and the rule of spin.",
-   "check": "A person must find a short, accurate film and check that the title and description are calm and the numbers match the lesson."
+   "title": "Physics of Spins in Figure Skating",
+   "channel": "physicsfigureskating",
+   "mins": 3,
+   "youtube": "jeB4aAVQMug",
+   "why": "To see why a skater turns faster when she pulls her arms in close.",
+   "check": "Channel about skating physics; check the level is right. Not watched."
   },
   {
-   "title": "The Foucault pendulum and the spinning Earth",
-   "channel": "A science museum or a science channel (to find)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the swing line turning through the day.",
-   "check": "A person must find a short film from a museum or a science channel and check the latitude and the claims."
-  },
-  {
-   "title": "How a lever and a spanner make work easier",
-   "channel": "Crash Course Kids, TED-Ed or a science channel (to find)",
+   "title": "What is a Foucault Pendulum?",
+   "channel": "Texas A&M Today | KAMU Public Broadcasting",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the rule of force times distance in a few simple tools.",
-   "check": "A person must find a short, accurate film for children and check that it uses the same rule as the lesson."
+   "youtube": "TiPY1wCO2HA",
+   "why": "To see a swinging pendulum show that the Earth is turning under it."
+  },
+  {
+   "title": "Super Simple Machines: Levers",
+   "channel": "SciShow Kids",
+   "mins": 3,
+   "youtube": "lueqE0lxLyc",
+   "why": "To see how a long lever lets you lift more easily, the same as a longer spanner."
   }
  ],
  "buy": [

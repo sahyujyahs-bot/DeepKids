@@ -618,9 +618,9 @@ Then she went in, and after a moment she switched off the porch lamp.
    **Answer:** Every clock counts the rounds of some rhythm, but nobody has measured time in any other way. Physicists still disagree whether time is basic or comes from something deeper.. *Why:* A strong answer says that we can measure time but have no final account of what it is.
 
 ## Videos
-- **How your body clock works, simply explained** (TED-Ed or a science channel for children (to find), 5 min) id `to find`: To see the clock loop and the effect of light drawn out. *Check:* A person must find a short, accurate film and check that the title and description are calm and match the lesson.
-- **Neelakurinji blooms in Munnar and the Nilgiris** (A news or nature channel (to find), 4 min) id `to find`: To see the blue slopes that flower once in 12 years. *Check:* A person must find a short film from a trusted channel and check the year and the place.
-- **Amur falcons at Doyang, Nagaland** (A nature channel or Doordarshan (to find), 5 min) id `to find`: To see a yearly migration and how a village protects it. *Check:* A person must find a short film and check that it speaks kindly of the village and of the birds.
+- **What Makes You Tick: Circadian Rhythms** (OxfordSparks, 3 min) id `2BoLqqNuqwA`: To see the body clock that keeps time in each cell, set by the light of the day. *Check:* 
+- **Neelakurunji 2018 Bloom Captured With a Drone** (PixelDo Media, 2 min) id `7WaBWN1kN9o`: To see the Neelakurinji hills of the Nilgiris turn blue when the flower blooms once in twelve years. *Check:* Channel not on the preferred list. Not watched.
+- **Amur Falcons and their Nagaland halt** (The Hindu, 5 min) id `YJHtNGM5vVE`: To see the Amur falcons that rest at Doyang in Nagaland on their long flight, guided by the seasons. *Check:* Check that no bird is handled or caught. Not watched.
 
 ## Quiz
 1. (mcq) A tap drips once every 4 seconds. What is the period of the drip?  

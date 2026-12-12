@@ -2781,31 +2781,27 @@
  "links": [],
  "videos": [
   {
-   "title": "The greenhouse effect explained in a few minutes",
-   "channel": "TED-Ed, SciShow Kids or Crash Course Kids (to find)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the greenhouse effect drawn as sunlight in and infrared out.",
-   "check": "A person must find a video of about 5 minutes. It should use infrared and a balance, and avoid fear. Read its title and description before adding the id."
+   "title": "What Is the Greenhouse Effect?",
+   "channel": "NASA Space Place",
+   "mins": 2,
+   "youtube": "SN5-DnOHQmE",
+   "why": "To see how the air holds the Earth's warmth, the way a blanket does."
   },
   {
-   "title": "Ice stupas of Ladakh, with Sonam Wangchuk",
-   "channel": "A news or documentary channel (to find)",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a village stores winter water as ice for spring.",
-   "check": "A person must find a short, accurate film and check that the title and description are calm and match the lesson."
+   "title": "Ice Stupa Glaciers - Receding Himalayan Woes",
+   "channel": "Sonam Wangchuk",
+   "mins": 2,
+   "youtube": "7dChiLpYifs",
+   "why": "To hear about Ladakh's glaciers shrinking and the ice stupas built to hold water.",
+   "check": "Speaker's own channel. Not watched."
   },
   {
-   "title": "How we know about carbon dioxide: the Keeling Curve",
-   "channel": "NASA or a science channel (to find)",
+   "title": "Keeling's Curve – The Story of CO2",
+   "channel": "American Museum of Natural History",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the rising line from Mauna Loa and the yearly wave.",
-   "check": "A person must find a short film from a science agency and check its numbers against the lesson."
+   "youtube": "0Z8g-smE2sk",
+   "why": "To see how one scientist's measurements of carbon dioxide, year after year, showed the air is changing.",
+   "check": "Museum video; check it is shown as a story, not a graph to memorise. Not watched."
   }
  ],
  "buy": [

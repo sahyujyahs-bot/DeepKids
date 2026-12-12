@@ -2740,31 +2740,28 @@
  "links": [],
  "videos": [
   {
-   "title": "How does a battery work?",
-   "channel": "To find (TED-Ed, SciShow Kids or Crash Course Kids)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see electrons going the long way round a circuit while the reaction goes on inside the cell.",
-   "check": "No video chosen yet. Find one made for children, check the title and the description, and preview it."
+   "title": "How Do Batteries Work? (With Narration)",
+   "channel": "Mocomi Kids",
+   "mins": 2,
+   "youtube": "gWKOjncBMCQ",
+   "why": "To see how a battery's chemicals push electrons round a circuit.",
+   "check": "Animation only; no wiring shown. Not watched."
   },
   {
-   "title": "Why does iron rust and how can we stop it?",
-   "channel": "To find (BBC, TED-Ed or an Indian science channel)",
+   "title": "Rust: Prevention & Treatment",
+   "channel": "FuseSchool",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the rust cell and the three ways of protecting iron.",
-   "check": "No video chosen yet. Avoid lab demonstrations with strong chemicals. Preview it."
+   "youtube": "jQoE_9x37mQ",
+   "why": "To see how rust is stopped, the idea behind the foil and nail test.",
+   "check": "Secondary-school channel; a little advanced. Not watched."
   },
   {
-   "title": "How are lithium-ion batteries made safe and recycled?",
-   "channel": "To find (BBC, TED-Ed or a science museum channel)",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why damaged cells must never be pressed or charged.",
-   "check": "No video chosen yet. Check the title and description for safe handling. Preview it."
+   "title": "How can we recycle Lithium ion batteries?",
+   "channel": "Climate Club",
+   "mins": 7,
+   "youtube": "Bhs6v7_Buvw",
+   "why": "To see why used batteries must be recycled and not thrown away.",
+   "check": "Small channel; check the facts and that nothing is shown being burnt. Not watched."
   }
  ],
  "buy": [

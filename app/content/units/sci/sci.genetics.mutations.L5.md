@@ -632,8 +632,8 @@ He thought about the rule book, and then about the flood gene. 'The rule says th
 
 ## Videos
 - **How cells repair DNA: the work of Lindahl, Sancar and Modrich** (To find: the Nobel Prize site, TED-Ed or a university animation, 6 min) id `to find`: To see repair enzymes cutting out damage and filling the gap by reading the other strand. *Check:* Not yet chosen. Choose a short, clear animation that shows the cut-and-fill repair, and read the description first.
-- **Barbara McClintock and the jumping genes in maize** (To find: a university or TED-Ed film, 6 min) id `to find`: To hear how McClintock's work was doubted for decades and then accepted. *Check:* Not yet chosen. Choose one that treats her work accurately and respectfully, and check the title and description.
-- **Indian rice varieties and the seed keepers who save them** (To find: a film from an Indian seed-keeping group or a news channel, 8 min) id `to find`: To see farmers in Odisha or elsewhere keeping old rice varieties alive. *Check:* Not yet chosen. Choose one made in India, preview it, and check that the claims are accurate.
+- **Scientist Storytime: The Woman Who Discovered "Jumping Genes"** (Brianna Dignard, 7 min) id `ZIK_9-SgJsc`: To hear how Barbara McClintock found genes that move about in maize. *Check:* Personal channel; check the facts. Not watched.
+- **Saving India's traditional rice varieties** (BBC News, 3 min) id `GqKTealvO24`: To see how farm women keep old rice seeds alive, so that some kinds of change are not lost. *Check:* 
 
 ## Quiz
 1. (mcq) A gene reading GAGGAG becomes GAGGTG at one place. What is the best name for this change?  

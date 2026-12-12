@@ -675,8 +675,8 @@ Nobody in the boatyard had an answer ready. The rain began again.
    **Answer:** The zinc block, because it protects by being used up. The other three keep oxygen away.. *Why:* A barrier keeps oxygen out. A sacrificial block takes the oxygen's electrons in place of the metal.
 
 ## Videos
-- **Why do apples turn brown?** (To find (TED-Ed, SciShow Kids or BBC), 4 min) id `to find`: To see the enzyme at work in a cut apple and why lemon juice slows it. *Check:* No video chosen yet. Find one made for children, check the title and the description, and preview it.
-- **How iron rusts and how to stop it** (To find (BBC, TED-Ed or Crash Course Kids), 5 min) id `to find`: To see why iron joins oxygen and water and how paint and zinc protect it. *Check:* No video chosen yet. Choose one without lab demonstrations that use strong chemicals. Preview it.
+- **Why Do Apples Turn Brown?** (SciShow, 3 min) id `gbArE5dv0W4`: To see why a cut apple turns brown in the air, a chemical change. *Check:* 
+- **Rusting of Iron** (AumSum, 3 min) id `qd2B9yCKzc0`: To see how iron joins with air and water to make rust, a chemical change. *Check:* Kids' channel; not on the preferred list. Not watched.
 - **The Delhi iron pillar** (To find (an Indian museum or science channel), 6 min) id `to find`: To see one of the best-known pieces of early Indian iron-making and why it has hardly rusted. *Check:* No video chosen yet. Confirm the claims against the verify notes and preview it.
 
 ## Quiz

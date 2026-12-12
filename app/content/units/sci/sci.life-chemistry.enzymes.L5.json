@@ -2931,13 +2931,12 @@
  "links": [],
  "videos": [
   {
-   "title": "A short explainer on how enzymes speed up reactions",
-   "channel": "To find: TED-Ed, SciShow Kids, Khan Academy India or a similar teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the energy hill and the pocket of an enzyme animated, with a catalyst lowering the hill.",
-   "check": "Not yet chosen. Pick one that shows the pocket and the hill, and that does not say enzymes are used up. Read the title and description first."
+   "title": "Enzymes | Cells | Biology",
+   "channel": "FuseSchool",
+   "mins": 4,
+   "youtube": "rlH1ym916Fo",
+   "why": "To see how an enzyme holds a molecule and speeds up its change.",
+   "check": "Secondary-school channel. Not watched."
   },
   {
    "title": "How green tea and black tea are made from the same leaf",
@@ -2949,13 +2948,12 @@
    "check": "Not yet chosen. Check that it names the browning stage and the heating, and that it is accurate. Preview with a grown-up."
   },
   {
-   "title": "Heat-loving bacteria in hot springs and how a laboratory uses their enzymes",
-   "channel": "To find: a university, TED-Ed or Veritasium short",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why an enzyme from a hot spring is useful when a laboratory heats DNA.",
-   "check": "Not yet chosen. Choose one that explains why this enzyme survives, and that is suitable for a ten-year-old."
+   "title": "This Bacteria Changed Our World",
+   "channel": "Bizarre Beasts",
+   "mins": 7,
+   "youtube": "bG66BAU-6Zg",
+   "why": "To see a bacterium from hot springs, the kind whose heat-proof enzyme is used in science.",
+   "check": "Found by a search only; its content was not seen. Check it is about the hot-spring bacterium before keeping. Not watched."
   }
  ],
  "buy": [

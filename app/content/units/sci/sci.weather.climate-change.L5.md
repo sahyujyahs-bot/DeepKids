@@ -685,9 +685,9 @@ But as she walked down the ramp, she kept turning over one more question. Shylaj
    **Answer:** False. *Why:* False. Eunice Foote's finding was sound for what it tested. People did not hear it for reasons of who was at the meeting and who was listened to.
 
 ## Videos
-- **The greenhouse effect explained in a few minutes** (TED-Ed, SciShow Kids or Crash Course Kids (to find), 5 min) id `to find`: To see the greenhouse effect drawn as sunlight in and infrared out. *Check:* A person must find a video of about 5 minutes. It should use infrared and a balance, and avoid fear. Read its title and description before adding the id.
-- **Ice stupas of Ladakh, with Sonam Wangchuk** (A news or documentary channel (to find), 6 min) id `to find`: To see how a village stores winter water as ice for spring. *Check:* A person must find a short, accurate film and check that the title and description are calm and match the lesson.
-- **How we know about carbon dioxide: the Keeling Curve** (NASA or a science channel (to find), 4 min) id `to find`: To see the rising line from Mauna Loa and the yearly wave. *Check:* A person must find a short film from a science agency and check its numbers against the lesson.
+- **What Is the Greenhouse Effect?** (NASA Space Place, 2 min) id `SN5-DnOHQmE`: To see how the air holds the Earth's warmth, the way a blanket does. *Check:* 
+- **Ice Stupa Glaciers - Receding Himalayan Woes** (Sonam Wangchuk, 2 min) id `7dChiLpYifs`: To hear about Ladakh's glaciers shrinking and the ice stupas built to hold water. *Check:* Speaker's own channel. Not watched.
+- **Keeling's Curve – The Story of CO2** (American Museum of Natural History, 4 min) id `0Z8g-smE2sk`: To see how one scientist's measurements of carbon dioxide, year after year, showed the air is changing. *Check:* Museum video; check it is shown as a story, not a graph to memorise. Not watched.
 
 ## Quiz
 1. (mcq) A pot on a low stove stops getting hotter. What does that tell us?  

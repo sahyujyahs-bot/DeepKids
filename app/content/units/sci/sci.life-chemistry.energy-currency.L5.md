@@ -638,9 +638,9 @@ She dropped the coin into the next customer's hand. 'Keep it moving,' she said.
    **Answer:** Numbers in books can be revised when measurements improve. *Why:* Science corrects itself when better measurements come. This is why the lesson says about 30.
 
 ## Videos
-- **A short explainer on ATP and how cells spend and recharge it** (To find: TED-Ed, Khan Academy India or Crash Course Kids, 5 min) id `to find`: To see ATP as a small molecule that cells spend and recharge, with the three phosphates shown. *Check:* Not yet chosen. Pick one that shows the loop, and does not say energy is stored in a single bond. Read the title and description first.
-- **How a mitochondrion makes ATP: the dam and the spinning enzyme** (To find: a university or TED-Ed animation, 6 min) id `to find`: To see the spinning enzyme ATP synthase at work, from the 1997 experiment or an animation. *Check:* Not yet chosen. Choose a short, clear animation of ATP synthase turning, and check that the claim is accurate.
-- **Why do muscles tire, and what lactate really does** (To find: SciShow, TED-Ed or a sports science channel, 6 min) id `to find`: To hear that the lactic acid story has been revised, and that the cause of tiring is not settled. *Check:* Not yet chosen. Choose one that says plainly that the cause of tiring is argued. Avoid ones that say lactic acid causes soreness.
+- **What is ATP?** (Amoeba Sisters, 6 min) id `23ZzI6WZS28`: To see how a cell stores energy in ATP and spends it, like coins. *Check:* 
+- **ATP synthase in action** (Harvard Online, 5 min) id `kXpzp4RDGJI`: To see the tiny spinning enzyme that makes ATP inside the cell's power station. *Check:* 
+- **The surprising reason our muscles get tired - Christian Moro** (TED-Ed, 4 min) id `rLsimrBoYXc`: To see why muscles tire as the energy supply runs down during hard work. *Check:* 
 
 ## Quiz
 1. (mcq) A shop will not take a gold bar for a banana. How is a cell like that shop?  

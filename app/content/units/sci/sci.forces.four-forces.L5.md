@@ -607,8 +607,8 @@ Going up in the cage, Selvi kept her hand flat on the wire side and felt it shak
    **Answer:** Open answers. A good question names something that is not known, such as whether the forces were once one, and says how one might look.. *Why:* The best questions are ones that point to a possible test.
 
 ## Videos
-- **The four fundamental forces** (TED-Ed, Crash Course Kids or a science channel for young viewers, 6 min) id `to find`: To hear the four forces named and compared, as in the cards on reach and strength. *Check:* Find a short, accurate explainer of the four forces for young viewers. Check the title and description. A parent should preview it for any claim that one force is simply 'the strongest'.
-- **Why is gravity so weak?** (TED-Ed or a science channel for young viewers, 6 min) id `to find`: To meet one of the open questions in this lesson, the weakness of gravity. *Check:* Choose a short clip that says plainly that nobody knows why gravity is so weak. A parent should preview it.
+- **The 4 Forces Explained | Electro-magnetism, Strong, Weak and Gravity** (Science Workshop, 3 min) id `xTvp8fbL3hI`: To see the four forces of nature, and which of them holds an atom together. *Check:* Channel not on the preferred list. Not watched.
+- **Why is gravity so weak?** (Washington University in St. Louis, 3 min) id `wz0UJX4pDYk`: To see why gravity is far weaker than the magnet's pull on a paper clip. *Check:* 
 - **Bibha Chowdhuri: a physicist from India** (an Indian science channel or a science museum, 7 min) id `to find`: To hear about the Indian physicist Bibha Chowdhuri, who photographed cosmic-ray tracks in the Himalayas. *Check:* Look for a short, accurate biography from a science museum or an Indian science channel. Check the dates in the description against the lesson's story. A parent should preview it.
 
 ## Quiz

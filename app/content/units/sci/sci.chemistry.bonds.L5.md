@@ -651,9 +651,9 @@ The sun came over the gopuram. On the stone bottom of the tank, under the skater
    **Answer:** ['bigger', 'larger']. *Why:* Bigger molecules have more electrons, plus more surface, so more brief pulls add up.
 
 ## Videos
-- **Why does ice float on water?** (To find (TED-Ed, SciShow Kids or BBC Earth), 5 min) id `to find`: To see the open six-sided pattern of ice and why it makes ice lighter than water. *Check:* No video chosen yet. Find one made for children, check the title and the description, and preview it.
-- **How geckos stick to walls** (To find (TED-Ed or BBC Earth), 5 min) id `to find`: To see the tiny hairs on a gecko's toes and how weak pulls add up. *Check:* No video chosen yet. Choose one with microscope pictures and no lab demonstrations. Preview it.
-- **Surface tension and water drops** (To find (Crash Course Kids or SciShow Kids), 5 min) id `to find`: To see the dome of water, a pond skater and the effect of soap. *Check:* No video chosen yet. Check that it matches the lesson and preview it.
+- **Why does ice float in water? - George Zaidan and Charles Morton** (TED-Ed, 4 min) id `UukRgqzk-KE`: To see why ice floats: its water molecules hold apart from each other as they freeze. *Check:* 
+- **Gecko Grip: It's Atomic (Really)** (Deep Look, 4 min) id `r5cqJTU5D5I`: To see how a gecko's foot sticks by the weak pull between atoms, not by glue. *Check:* 
+- **Sticky Water & Soapy Water - Surface Tension** (funsciencedemos, 4 min) id `xGSF_y-tcOY`: To see how water's surface sticks together, and how soap breaks that hold. *Check:* Shows a home soap test; no hot water or chemicals. Not watched.
 
 ## Quiz
 1. (mcq) Carbon dioxide and water both have three atoms. Why can their shapes differ?  

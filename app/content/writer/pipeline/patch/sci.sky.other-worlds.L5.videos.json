@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sky.other-worlds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Venus 101",
+    "channel": "National Geographic",
+    "mins": 3,
+    "youtube": "BvXa1n9fjow",
+    "why": "To see Venus, the hot neighbour of the Earth, and how its size and place compare with ours.",
+    "check": "Covers Venus in general; the runaway heat is only part of it. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How ISRO Reached MARS in It's First Attempt",
+    "channel": "Young Scientists ISRO",
+    "mins": 7,
+    "youtube": "YFmM1VroHH4",
+    "why": "To hear how India's Mars Orbiter Mission reached Mars on its first try.",
+    "check": "Channel is not on the preferred list. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How to find a planet you can't see",
+    "channel": "Vox",
+    "mins": 11,
+    "youtube": "STsI6IbPbGQ",
+    "why": "To see how astronomers find planets round other stars by the dips in a star's light.",
+    "check": "News channel, a little long and not made for children; a parent should preview it. Not watched."
+   }
+  }
+ ]
+}

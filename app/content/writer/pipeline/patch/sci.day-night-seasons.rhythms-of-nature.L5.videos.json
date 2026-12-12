@@ -1,0 +1,40 @@
+{
+ "unit": "sci.day-night-seasons.rhythms-of-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Makes You Tick: Circadian Rhythms",
+    "channel": "OxfordSparks",
+    "mins": 3,
+    "youtube": "2BoLqqNuqwA",
+    "why": "To see the body clock that keeps time in each cell, set by the light of the day."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Neelakurunji 2018 Bloom Captured With a Drone",
+    "channel": "PixelDo Media",
+    "mins": 2,
+    "youtube": "7WaBWN1kN9o",
+    "why": "To see the Neelakurinji hills of the Nilgiris turn blue when the flower blooms once in twelve years.",
+    "check": "Channel not on the preferred list. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Amur Falcons and their Nagaland halt",
+    "channel": "The Hindu",
+    "mins": 5,
+    "youtube": "YJHtNGM5vVE",
+    "why": "To see the Amur falcons that rest at Doyang in Nagaland on their long flight, guided by the seasons.",
+    "check": "Check that no bird is handled or caught. Not watched."
+   }
+  }
+ ]
+}

@@ -638,9 +638,9 @@ Arul pressed his thumb against his wrist, feeling for the beat.
    **Answer:** ['Lithium ions slip out of the graphite', 'Electrons flow through the phone', 'The battery runs low', 'A charger pushes electrons in the wrong way', 'Lithium ions slip back into the graphite']. *Why:* Discharging moves ions out and electrons round the phone. Charging reverses both.
 
 ## Videos
-- **How does a battery work?** (To find (TED-Ed, SciShow Kids or Crash Course Kids), 5 min) id `to find`: To see electrons going the long way round a circuit while the reaction goes on inside the cell. *Check:* No video chosen yet. Find one made for children, check the title and the description, and preview it.
-- **Why does iron rust and how can we stop it?** (To find (BBC, TED-Ed or an Indian science channel), 5 min) id `to find`: To see the rust cell and the three ways of protecting iron. *Check:* No video chosen yet. Avoid lab demonstrations with strong chemicals. Preview it.
-- **How are lithium-ion batteries made safe and recycled?** (To find (BBC, TED-Ed or a science museum channel), 6 min) id `to find`: To see why damaged cells must never be pressed or charged. *Check:* No video chosen yet. Check the title and description for safe handling. Preview it.
+- **How Do Batteries Work? (With Narration)** (Mocomi Kids, 2 min) id `gWKOjncBMCQ`: To see how a battery's chemicals push electrons round a circuit. *Check:* Animation only; no wiring shown. Not watched.
+- **Rust: Prevention & Treatment** (FuseSchool, 5 min) id `jQoE_9x37mQ`: To see how rust is stopped, the idea behind the foil and nail test. *Check:* Secondary-school channel; a little advanced. Not watched.
+- **How can we recycle Lithium ion batteries?** (Climate Club, 7 min) id `Bhs6v7_Buvw`: To see why used batteries must be recycled and not thrown away. *Check:* Small channel; check the facts and that nothing is shown being burnt. Not watched.
 
 ## Quiz
 1. (mcq) In a lemon cell, what does the lemon juice do?  

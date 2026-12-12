@@ -1,0 +1,41 @@
+{
+ "unit": "sci.sky.moons-asteroids-comets.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Happened to the Dinosaurs?",
+    "channel": "CBC Kids",
+    "mins": 2,
+    "youtube": "4ygKsG59tqY",
+    "why": "To see the idea that a space rock hit the Earth and ended the dinosaurs.",
+    "check": "Short kids' news piece; covers the impact in brief. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Europa Clipper: Exploring Jupiter's Ocean Moon (Mission Overview)",
+    "channel": "NASA Jet Propulsion Laboratory",
+    "mins": 4,
+    "youtube": "q88fSdGMbys",
+    "why": "To see why scientists think a moon has a hidden ocean under its ice.",
+    "check": "Covers Europa, not Titan's rain. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "52,000 year old Lonar crater lake: 10 interesting facts",
+    "channel": "International Business Times (India edition)",
+    "mins": 3,
+    "youtube": "51XPk0g-zQs",
+    "why": "To see the Lonar crater in Maharashtra, made by a space rock long ago, and why it is a lake.",
+    "check": "News-style facts video; check the facts before keeping. Not watched."
+   }
+  }
+ ]
+}

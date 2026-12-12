@@ -2790,31 +2790,27 @@
  "links": [],
  "videos": [
   {
-   "title": "What are enzymes and how do they work?",
-   "channel": "To find (TED-Ed, SciShow Kids or Crash Course Kids)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see an enzyme's pocket fitting its substrate and why temperature matters.",
-   "check": "No video chosen yet. Find one made for children, check the title and the description, and preview it."
+   "title": "Enzymes (Updated)",
+   "channel": "Amoeba Sisters",
+   "mins": 6,
+   "youtube": "qgVFkRn8f10",
+   "why": "To see how enzymes speed up reactions in living things, and why heat can stop them."
   },
   {
-   "title": "How do scientists film a chemical reaction?",
-   "channel": "To find (BBC, TED-Ed or Veritasium, short)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how very short flashes of laser light freeze atoms in a reaction.",
-   "check": "No video chosen yet. Choose one that matches the femtosecond idea, with no laser pointers shown for children. Preview it."
+   "title": "Iodine Clock (slow motion)",
+   "channel": "Periodic Videos",
+   "mins": 6,
+   "youtube": "KWJpKNQfXWo",
+   "why": "To see a chemical clock change colour in slow motion, a reaction you can time.",
+   "check": "Lab demonstration with chemicals; no child should copy it at home. Not watched."
   },
   {
-   "title": "How curd and idli batter ferment",
-   "channel": "To find (an Indian cooking or science channel)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how heat changes how fast bacteria turn milk to curd.",
-   "check": "No video chosen yet. Check that it gives accurate temperatures and preview it."
+   "title": "How does milk turn into curd?",
+   "channel": "Kitchen Chemistry | Pratham Open School English",
+   "mins": 7,
+   "youtube": "1mJjajDylxA",
+   "why": "To see how bacteria turn milk into curd overnight, a change that is quick because it is warm.",
+   "check": "Long for the slot; a parent may skip ahead. Not watched."
   }
  ],
  "buy": [

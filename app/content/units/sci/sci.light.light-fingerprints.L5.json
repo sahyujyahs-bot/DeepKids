@@ -2910,31 +2910,26 @@
  "links": [],
  "videos": [
   {
-   "title": "Spectroscopy: Reading the Rainbow",
-   "channel": "Crash Course Astronomy",
-   "mins": 12,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how lines in light name the elements in a star.",
-   "check": "Title and channel are from memory and the id is still to find. Not watched, and not checked for the lesson's order. A parent should preview it."
+   "title": "Spectroscopy, Explained",
+   "channel": "NASA Goddard",
+   "mins": 7,
+   "youtube": "_1mpHBAXh1c",
+   "why": "To see how the bands of colour in a star's light name the gases it is made of."
   },
   {
-   "title": "The story of Cecilia Payne and what stars are made of",
-   "channel": "a science channel, to be chosen",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how a young scientist found that stars are mostly hydrogen.",
-   "check": "The exact video is still to find. Prefer a short one from TED-Ed, BBC or a university. A parent should preview it."
+   "title": "Great Minds of Astronomy: Cecilia Payne-Gaposchkin",
+   "channel": "SciShow Space",
+   "mins": 5,
+   "youtube": "I_qF-jTY2zY",
+   "why": "To hear how a young scientist read the colours of starlight and found that stars are mostly hydrogen."
   },
   {
-   "title": "Make a CD spectroscope at home",
-   "channel": "a museum or school channel, to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a home spectroscope built, as in the first experiment.",
-   "check": "The exact video is still to find. Check that it uses no laser and does not point at the Sun. A parent should preview it."
+   "title": "How to build your own: CD Spectroscope - Science Snacks activity",
+   "channel": "Exploratorium Teacher Institute",
+   "mins": 4,
+   "youtube": "1iWdTbXvHx0",
+   "why": "To see a home spectroscope built from a CD, as in the first experiment.",
+   "check": "Check that the video does not point the device at the Sun."
   }
  ],
  "buy": [

@@ -1773,31 +1773,28 @@
  ],
  "videos": [
   {
-   "title": "How does a camera flash work?",
-   "channel": "a science channel for young viewers such as SciShow Kids or a school science channel",
+   "title": "Camera Flash Working Principle (Application of Capacitor)",
+   "channel": "Anniappan Academy",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a camera flash charged and released, without opening one.",
-   "check": "Find a short explainer on camera flashes. Check that it does not open a flash unit or a charged capacitor. A parent should preview it for any unsafe demonstration."
+   "youtube": "DhkPb9eoO84",
+   "why": "To see how a camera flash saves energy in a capacitor and lets it go in a burst.",
+   "check": "Very few views; check it shows no mains wiring or repair before keeping. Not watched."
   },
   {
-   "title": "Leyden jar and the story of storing charge",
-   "channel": "a history of science channel such as a science museum",
+   "title": "The Physics of the LEIDEN JAR",
+   "channel": "AAPT Films",
+   "mins": 4,
+   "youtube": "e2EWeOVCO5o",
+   "why": "To see how a Leyden jar stores static charge, the first capacitor.",
+   "check": "Shows a static demonstration; children should watch, not build one. Not watched."
+  },
+  {
+   "title": "Capacitors and capacitance",
+   "channel": "Khan Academy (Khan Academy Medicine channel)",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the Leyden jar of 1745 and how it was found, as in the opening cards.",
-   "check": "Choose a short historical explainer. Check that it does not show a home-made Leyden jar being charged. A parent should preview it."
-  },
-  {
-   "title": "What is a capacitor?",
-   "channel": "TED-Ed or a school physics channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see plates, an insulator and charge moving from one plate to the other, as in the cards.",
-   "check": "Choose a clear animation. Check that the title and description are about a basic capacitor and that no mains or flash capacitor is built. A parent should preview it."
+   "youtube": "u-jigaMJT10",
+   "why": "To see how a capacitor stores charge, and how much it holds.",
+   "check": "The channel is listed as Khan Academy Medicine; check the content is the physics lesson. Not watched."
   }
  ],
  "links": [

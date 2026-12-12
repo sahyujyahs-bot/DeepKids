@@ -634,9 +634,9 @@ Twenty minutes later Paati came out, blinking, on Dr. Yasmin's arm. 'It was only
    **Answer:** ['pump']. *Why:* A diode laser's junction is the gain medium, the current is the pump and the polished ends of the chip are the mirrors.
 
 ## Videos
-- **How does a laser work? (short explainer)** (a science education channel, to be chosen, 8 min) id `to find`: To see stimulated emission and the mirrors explained with pictures. *Check:* The exact video is still to find. Prefer TED-Ed, Veritasium or a university channel, and check that it uses no laser demonstration for children to copy. A parent should preview it.
-- **Laser eye treatment for people with diabetes** (a hospital or medical channel, to be chosen, 6 min) id `to find`: To see how a doctor treats the back of the eye without cutting the front. *Check:* The exact video is still to find. Check the title and description for graphic scenes. A parent should preview it.
-- **Standing waves on a rope** (a physics education channel, to be chosen, 5 min) id `to find`: To see one, two and three loops on a rope, as in the first experiment. *Check:* The exact video is still to find. Prefer a short clear demonstration. A parent should preview it.
+- **How a Laser Works** (engineerguy, 5 min) id `oUEbMjtWc-A`: To see how a laser's atoms are made to give out light in step, in a short plain explainer. *Check:* Channel is not on the preferred list. Not watched.
+- **How does laser eye surgery work? - Dan Reinstein** (TED-Ed, 6 min) id `XPDVmBg5DeE`: To see how a laser passes through the clear front of the eye to do its work inside. *Check:* This is about the front of the eye (the cornea), a near match for the retina idea in the lesson. Not watched.
+- **Standing Waves Part I: Demonstration** (James Dann, Ph.D., 5 min) id `-gr7KmTOrx0`: To watch waves on a rope fit only between its two ends, the same idea as a laser's mirrors. *Check:* Physics teacher's demonstration with a rope; children should watch, not copy. Not watched.
 
 ## Quiz
 1. (mcq) Many atoms sit on the lowest step and a light wave passes through. What happens to the wave?  

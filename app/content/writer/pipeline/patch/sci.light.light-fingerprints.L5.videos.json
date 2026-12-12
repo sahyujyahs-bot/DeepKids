@@ -1,0 +1,39 @@
+{
+ "unit": "sci.light.light-fingerprints.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Spectroscopy, Explained",
+    "channel": "NASA Goddard",
+    "mins": 7,
+    "youtube": "_1mpHBAXh1c",
+    "why": "To see how the bands of colour in a star's light name the gases it is made of."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Great Minds of Astronomy: Cecilia Payne-Gaposchkin",
+    "channel": "SciShow Space",
+    "mins": 5,
+    "youtube": "I_qF-jTY2zY",
+    "why": "To hear how a young scientist read the colours of starlight and found that stars are mostly hydrogen."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How to build your own: CD Spectroscope - Science Snacks activity",
+    "channel": "Exploratorium Teacher Institute",
+    "mins": 4,
+    "youtube": "1iWdTbXvHx0",
+    "why": "To see a home spectroscope built from a CD, as in the first experiment.",
+    "check": "Check that the video does not point the device at the Sun."
+   }
+  }
+ ]
+}

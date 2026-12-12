@@ -2809,22 +2809,19 @@
  "links": [],
  "videos": [
   {
-   "title": "Why do apples turn brown?",
-   "channel": "To find (TED-Ed, SciShow Kids or BBC)",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the enzyme at work in a cut apple and why lemon juice slows it.",
-   "check": "No video chosen yet. Find one made for children, check the title and the description, and preview it."
+   "title": "Why Do Apples Turn Brown?",
+   "channel": "SciShow",
+   "mins": 3,
+   "youtube": "gbArE5dv0W4",
+   "why": "To see why a cut apple turns brown in the air, a chemical change."
   },
   {
-   "title": "How iron rusts and how to stop it",
-   "channel": "To find (BBC, TED-Ed or Crash Course Kids)",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why iron joins oxygen and water and how paint and zinc protect it.",
-   "check": "No video chosen yet. Choose one without lab demonstrations that use strong chemicals. Preview it."
+   "title": "Rusting of Iron",
+   "channel": "AumSum",
+   "mins": 3,
+   "youtube": "qd2B9yCKzc0",
+   "why": "To see how iron joins with air and water to make rust, a chemical change.",
+   "check": "Kids' channel; not on the preferred list. Not watched."
   },
   {
    "title": "The Delhi iron pillar",

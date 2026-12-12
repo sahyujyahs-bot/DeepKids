@@ -668,9 +668,9 @@ Chellamma paatti looked at the Moon for a while. 'That,' she said, 'my mother di
    **Answer:** Answers vary. A strong answer weighs the person who noticed and checked the signal, the person who led the group and what the prize rules say.. *Why:* A thoughtful answer treats it as a question of fairness as well as science.
 
 ## Videos
-- **Why does a figure skater spin faster when she pulls her arms in?** (Veritasium, Physics Girl or a science channel (to find), 5 min) id `to find`: To see the skater, the spinning chair and the rule of spin. *Check:* A person must find a short, accurate film and check that the title and description are calm and the numbers match the lesson.
-- **The Foucault pendulum and the spinning Earth** (A science museum or a science channel (to find), 5 min) id `to find`: To see the swing line turning through the day. *Check:* A person must find a short film from a museum or a science channel and check the latitude and the claims.
-- **How a lever and a spanner make work easier** (Crash Course Kids, TED-Ed or a science channel (to find), 4 min) id `to find`: To see the rule of force times distance in a few simple tools. *Check:* A person must find a short, accurate film for children and check that it uses the same rule as the lesson.
+- **Physics of Spins in Figure Skating** (physicsfigureskating, 3 min) id `jeB4aAVQMug`: To see why a skater turns faster when she pulls her arms in close. *Check:* Channel about skating physics; check the level is right. Not watched.
+- **What is a Foucault Pendulum?** (Texas A&M Today | KAMU Public Broadcasting, 4 min) id `TiPY1wCO2HA`: To see a swinging pendulum show that the Earth is turning under it. *Check:* 
+- **Super Simple Machines: Levers** (SciShow Kids, 3 min) id `lueqE0lxLyc`: To see how a long lever lets you lift more easily, the same as a longer spanner. *Check:* 
 
 ## Quiz
 1. (mcq) Where is it easiest to push a door so that it swings?  

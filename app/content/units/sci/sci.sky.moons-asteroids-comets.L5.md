@@ -647,9 +647,9 @@ Imran had found a flat stone and was about to skim it. He looked at the green wa
    **Answer:** True. *Why:* True. The tradition says that something came from above and struck the ground, which fits what geologists found. Tradition and measurement can say different things about the same place.
 
 ## Videos
-- **The impact that ended the dinosaurs** (a science channel, to be chosen, 8 min) id `to find`: To see the evidence for the asteroid and the long dark. *Check:* The exact video is still to find. Prefer PBS Eons, BBC or a museum channel. Check that it is accurate on the Deccan volcanoes. A parent should preview it.
-- **Europa and Titan: moons with oceans and rain** (NASA or ESA, to be chosen, 6 min) id `to find`: To see the hidden ocean and the methane rain. *Check:* The exact video is still to find. Prefer a NASA or ESA video. A parent should preview it.
-- **Lonar Lake: a crater in Maharashtra** (a science or travel channel, to be chosen, 6 min) id `to find`: To see the crater lake and hear how it was found to be an impact. *Check:* The exact video is still to find. Check that the voice-over is accurate. A parent should preview it.
+- **What Happened to the Dinosaurs?** (CBC Kids, 2 min) id `4ygKsG59tqY`: To see the idea that a space rock hit the Earth and ended the dinosaurs. *Check:* Short kids' news piece; covers the impact in brief. Not watched.
+- **Europa Clipper: Exploring Jupiter's Ocean Moon (Mission Overview)** (NASA Jet Propulsion Laboratory, 4 min) id `q88fSdGMbys`: To see why scientists think a moon has a hidden ocean under its ice. *Check:* Covers Europa, not Titan's rain. Not watched.
+- **52,000 year old Lonar crater lake: 10 interesting facts** (International Business Times (India edition), 3 min) id `51XPk0g-zQs`: To see the Lonar crater in Maharashtra, made by a space rock long ago, and why it is a lake. *Check:* News-style facts video; check the facts before keeping. Not watched.
 
 ## Quiz
 1. (mcq) Ganymede is wider than Mercury but has less than half of Mercury's mass. What explains this?  

@@ -1,0 +1,39 @@
+{
+ "unit": "sci.mind.thinking-without-brains.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Can Slime Mould Solve Mazes?",
+    "channel": "BBC Earth Science",
+    "mins": 2,
+    "youtube": "HyzT5b0tNtk",
+    "why": "To see a slime mould without any brain find the shortest path through a maze."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Phototropism Explained",
+    "channel": "Science Sauce",
+    "mins": 3,
+    "youtube": "HmHvWDeTt7Y",
+    "why": "To see how a plant bends its growth toward light, with no eyes.",
+    "check": "Covers light only, not gravity. Not watched."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Mycorrhizal Fungi: The Roots of Life on Land",
+    "channel": "SPUN",
+    "mins": 4,
+    "youtube": "0-hS4HoW5fM",
+    "why": "To see how fungi and plant roots share food and water underground."
+   }
+  }
+ ]
+}

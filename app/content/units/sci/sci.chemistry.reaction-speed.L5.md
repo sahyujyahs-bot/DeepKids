@@ -670,9 +670,9 @@ Khadija aunty turned the jar a quarter turn towards the wall, as she always did,
    **Answer:** Rusting in the dark, because it is not driven by light. The other three start with absorbed photons.. *Why:* Light-driven reactions begin when a molecule absorbs a photon.
 
 ## Videos
-- **What are enzymes and how do they work?** (To find (TED-Ed, SciShow Kids or Crash Course Kids), 5 min) id `to find`: To see an enzyme's pocket fitting its substrate and why temperature matters. *Check:* No video chosen yet. Find one made for children, check the title and the description, and preview it.
-- **How do scientists film a chemical reaction?** (To find (BBC, TED-Ed or Veritasium, short), 5 min) id `to find`: To see how very short flashes of laser light freeze atoms in a reaction. *Check:* No video chosen yet. Choose one that matches the femtosecond idea, with no laser pointers shown for children. Preview it.
-- **How curd and idli batter ferment** (To find (an Indian cooking or science channel), 5 min) id `to find`: To see how heat changes how fast bacteria turn milk to curd. *Check:* No video chosen yet. Check that it gives accurate temperatures and preview it.
+- **Enzymes (Updated)** (Amoeba Sisters, 6 min) id `qgVFkRn8f10`: To see how enzymes speed up reactions in living things, and why heat can stop them. *Check:* 
+- **Iodine Clock (slow motion)** (Periodic Videos, 6 min) id `KWJpKNQfXWo`: To see a chemical clock change colour in slow motion, a reaction you can time. *Check:* Lab demonstration with chemicals; no child should copy it at home. Not watched.
+- **How does milk turn into curd?** (Kitchen Chemistry | Pratham Open School English, 7 min) id `1mJjajDylxA`: To see how bacteria turn milk into curd overnight, a change that is quick because it is warm. *Check:* Long for the slot; a parent may skip ahead. Not watched.
 
 ## Quiz
 1. (mcq) Two molecules collide gently with the wrong ends together. What happens?  
