@@ -90,7 +90,7 @@ Simulate each one, step by step, in a city flat, with only the listed items, for
 Is any point made twice in different words, in any two places (summary, explanation, roots, story, questions)? Say it once, where it works best.
 
 ### H. Whole-unit fit
-Does the spine give two good sessions? Do the parts build on each other, in a sensible order? Would a parent know what to do next at every moment? Does the unit read like one voice?
+Do the required and recommended parts give a complete, satisfying way through the unit? Do the parts build on each other, in a sensible order? Would a parent know what to do next at every moment? Does the unit read like one voice?
 
 ## The report (short)
 

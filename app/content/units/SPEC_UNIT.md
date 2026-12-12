@@ -98,14 +98,17 @@ and may have `art`.
 | 26 | `roots` | the philosophical and spiritual context: the three questions, the One becoming the many, 2–3 exact teachings, where science meets them, an honest other view, a short practice, open questions | format and rules in `app/content/PHILOSOPHY.md` |
 | – | `how_we_found_out` | `{story, who, when, wrong_idea}`: how people really found this out, 80–200 words, including an idea people once held that turned out wrong and how it was shown wrong | card; real people and dates only |
 | – | `warmup` | `[{q, a}]`: 5–10 quick questions for the cross-unit daily game series | the day starts with jokes, the song and this game |
-| – | `plan` | `{start_options[], default_order[], core[], spine[]}` | see below |
+| – | `plan` | `{start_options[], default_order[], core[]}` | see below |
 
-## The spine (core path) and going deeper
-A Class 3 year has about 135 hours of science and about 146 units, so the planner teaches each unit's **spine** by default and offers the rest as **Go deeper**.
-- `plan.spine` lists the part ids taught by default, in order. It fits **2 sessions** of the class's daily minutes (Class 3: about 80–90 minutes in total).
-- The spine is chosen by the DeepKids method, never by the textbook. It always holds: something to notice or do first (`intro` or a short activity), **one real investigation** (an experiment of at least 20 minutes whose result the child does not know beforehand; a demonstration or act-out does not count), the key explanation (`explanations`), `roots` (with its deep truth), and a short check (`quiz`). Add the story only if it fits.
-- Every experiment's `predict` asks for a guess and the reason for it ("…and why do you think so?"). The explanation comes after the child's claim and evidence (WRITING.md rule 17).
-- Board coverage is handled by which units are in the year, not by the spine. Everything not in the spine is still fully written and offered when the child is curious, when there is time, or as weekend projects.
+## Required, recommended and optional parts
+
+Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined/build.py`); nothing is listed by hand and there is no session limit. The app shows a unit until its **required and recommended** parts are done, however many days that takes, and lets families filter to those or to the optional ones.
+
+- **Required:** `intro`, `explanations`, `quiz`, the first experiment, the first activity, and any part a quiz question needs (its `how`).
+- **Recommended:** `roots` (with its deep truth), `big_questions`, `terms`, `how_we_found_out`.
+- **Optional:** everything else. It is still fully written.
+- Write the first experiment to be one real investigation: 20 minutes or more, a result the child does not know beforehand. A demonstration or act-out does not count.
+- What a family does first must work in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Garden and park activities are welcome later, marked "if you have a garden or a park nearby". Put lead times in the plan.
 
 ## How the app runs a unit
 - **Landing page:** everything in the unit, grouped, with a **Start** button.

@@ -66,7 +66,7 @@ The rest of `roots` follows the same rules: the `thread` must say a real connect
 
 ## How to work
 - Dump every text field of the unit with its JSON path (a small script), and read them all. Rewrite what fails. Keep correct content and structure; fix, don't pad.
-- Also: the summary starts with the fact or puzzle (no "This unit is about"); the title says plainly what the unit is about; `how_we_found_out` exists (80–220 words, true story with a wrong idea and how it was shown wrong); `plan.spine` works in a city flat (WRITING.md rule 21) and has one real investigation.
+- Also: the summary starts with the fact or puzzle (no "This unit is about"); the title says plainly what the unit is about; `how_we_found_out` exists (80–220 words, true story with a wrong idea and how it was shown wrong); what a family does first works in a city flat (WRITING.md rule 21) and the first experiment is one real investigation.
 - Keep the file's JSON style: `json.dumps(u, ensure_ascii=False, indent=1)`, no trailing newline. Then `python3 app/build/unit_to_md.py <json> <md>`. `python3 app/build/validate_unit.py <json>` must print OK.
 - Put your scripts in your own folder under the scratchpad (the path you're given), never in a shared one. Touch only your unit's .json and .md. Don't run git.
 

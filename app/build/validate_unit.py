@@ -236,13 +236,9 @@ def writers_kit(u, path):
     sents = [x for x in re.split(r"(?<=[.!?])\s+", (u.get("summary") or {}).get("text", "").strip()) if x]
     if not 3 <= len(sents) <= 5: T.append(f"summary is {len(sents)} sentences (3-5)")
     if not 5 <= len(u.get("warmup", [])) <= 10: T.append(f"warmup: {len(u.get('warmup', []))} questions (5-10)")
-    spine = u.get("plan", {}).get("spine", [])
     exp = {x.get("id"): x for x in u.get("experiments", [])}
-    if spine:
-        for need in ("roots", "quiz", "explanations"):
-            if need not in spine: T.append(f"plan.spine must hold '{need}' (SPEC_UNIT.md 'The spine')")
-        if not any(i in exp and exp[i].get("mins", 0) >= 20 for i in spine): T.append("plan.spine must hold one real experiment of 20+ minutes whose result the child does not know beforehand")
-    else: T.append("plan.spine is empty (SPEC_UNIT.md 'The spine')")
+    first = next(iter(exp.values()), None)
+    if first and first.get("mins", 0) < 20: T.append("the first experiment must be one real investigation of 20+ minutes whose result the child does not know beforehand")
     for x in u.get("experiments", []): 
         if x.get("mins", 20) < 5: T.append(f"experiment {x.get('id')}: {x.get('mins')} minutes is too short to be a real investigation")
     q = u.get("quiz", [])
