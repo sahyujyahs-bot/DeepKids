@@ -3201,6 +3201,8 @@ table.ftab th {
 .hb i {
   display: block;
   height: 100%;
+  background: var(--aqua);
+  min-width: 6px;
   border-radius: 0 4px 4px 0;
 }
 .tday summary {

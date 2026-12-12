@@ -18,7 +18,7 @@ const { chromium } = require("playwright");
   await p.fill("#obName", "Kid");
   await p.click('[data-age="8"]');
   await p.waitForTimeout(250);
-  await p.click('[data-b="combined"]');
+  await p.click('[data-b="combined"]:visible');
   for (let i = 0; i < 8; i++) {
     await p.evaluate(() => {
       for (let i = 0; i < 12; i++) {
