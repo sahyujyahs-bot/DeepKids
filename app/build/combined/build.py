@@ -92,7 +92,7 @@ CHECK_T = ("mcq", "truefalse", "fill")   # the item types the app checks and rec
 
 def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
-    [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions]."""
+    [id, title, kind, minutes, questions the app checks, days it runs, key prefix of those questions, links, schedule, materials, tier]."""
     order = [o for o in u['plan']['default_order'] if o != 'agreed']   # what we know for sure is folded into how it really works
     if u.get('roots') and 'roots' not in order: order.append('roots')
     if u.get('how_we_found_out') and 'how_we_found_out' not in order: order.append('how_we_found_out')
@@ -119,6 +119,15 @@ def unit_parts(u):
         req, pre = (sum(1 for i in u['quiz'] if i.get('t') in CHECK_T), "quiz.") if o == 'quiz' else (0, "")
         links = [mm['math_unit'] for mm in u.get('maths', []) if mm.get('math_unit')] if o == 'maths' else []
         out.append([o, PLAB[o], o, m, req, 1, pre, links, [], []])
+    # how much of a unit to do (the app shows it as Required, Recommended or Optional): Required is the way in, the core ideas,
+    # the quiz, the first experiment and first activity, and any part a quiz question needs; Recommended is Roots, big
+    # questions, flashcards and how we found out; everything else is Optional. A unit is done when both are done.
+    need = {q['how'] for q in u.get('quiz', []) if q.get('how')}
+    for kind in ('experiments', 'activities'):
+        first = next((p[0] for p in out if p[2] == kind), None)
+        if first: need.add(first)
+    for p in out:
+        p.append('req' if p[0] in need or p[2] in ('intro', 'explanations', 'quiz') else 'rec' if p[2] in ('roots', 'big_questions', 'terms', 'how_we_found_out') else 'opt')
     return out
 # the unit's games for the Library: quick ones (12 cards or fewer, or nothing to print) carry their rules and the
 # words to write on paper slips, so they can be played without printing

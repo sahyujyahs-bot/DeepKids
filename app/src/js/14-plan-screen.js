@@ -331,7 +331,9 @@ function stepTicked(u, id) {
 }
 // the units a family does next, in each subject's order: the work inside them is what Up next lists
 const upcomingKeys = () =>
-  S.subjects.flatMap((s) =>
+  S.unschool
+    ? [...uwGoingIds(), ...uwPicks().map((p) => p.id)].map((id) => "unit|" + id)
+    : S.subjects.flatMap((s) =>
     plannedUnits(s)
       .filter((u) => rank[statusOf(u.k)] < 2)
       .slice(0, 12)
@@ -463,8 +465,10 @@ function boardWorkItems(all) {
   });
   return out;
 }
+// On the DeepKids and Unschooling tracks the projects, experiments, activities and worksheets are DeepKids' own (parts of
+// its units); a board's own come only on that board's track
 function workItems(all) {
-  const out = boardWorkItems(all),
+  const out = onBoardTrack() && !S.unschool ? boardWorkItems(all) : [],
     up = new Set(all ? upcomingKeys() : []);
   Object.keys(DATA.units || {}).forEach((id) => {
     const u = unitBy("unit|" + id);

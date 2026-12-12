@@ -7320,6 +7320,12 @@ header.top #backTop {
   right: 44px;
   color: var(--ink);
 }
+.fxpbar .fxpt {
+  margin-right: 52px; /* the heart sits here; the title never runs under it */
+}
+.fxc > .fxrow {
+  padding: 0 18px 20px; /* a row of buttons at the foot of a card lines up with its text */
+}
 .fxpbar .likebtn svg {
   fill: none;
   filter: none;
