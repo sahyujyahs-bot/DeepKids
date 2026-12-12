@@ -1,0 +1,50 @@
+{
+ "unit": "sci.forces.flight.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.27.meaning",
+   "value": "A rising column of hot air."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.art",
+   "value": "A bird circling inside rising hot air."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.example",
+   "value": "A sailplane can glide a long way on rising hot air."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Never look at the Sun. Stay on the safe side of a balcony railing. If no birds come, watch a plane or a leaf in the wind. The time of day matters, since hot air rises more in the afternoon."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.parent",
+   "value": "Birds that circle on warm rising air are soaring. Researchers are still finding out how they sense it. Say what you saw, not what you expected."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.4.think",
+   "value": "How might a bird know where the hot air rises? Nobody knows all the ways."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": "36 kilometres, since 1,200 × 30 = 36,000 metres. Rising hot air could let it go farther, and a headwind would make it go less far."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": "Answers vary. For example: how exactly do birds sense rising hot air? One could watch birds in different weather."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Kites circling over Indian cities are soaring on rising hot air. Look up on a sunny afternoon and watch a black kite circle without flapping, then compare with a crow, who flaps more."
+  }
+ ]
+}

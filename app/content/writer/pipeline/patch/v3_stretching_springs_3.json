@@ -1,0 +1,22 @@
+{
+ "unit": "sci.forces.stretching-springs.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2",
+   "value": {
+    "t": "mcq",
+    "p": "You stretch a spring twice as far. How much energy does it store compared with before?",
+    "opts": [
+     "Half as much",
+     "Twice as much",
+     "Four times as much",
+     "Eight times as much"
+    ],
+    "a": 2,
+    "why": "The pull grows as you stretch, so the stored energy grows with the square of the stretch. Twice as far gives 2 × 2 = 4 times the energy.",
+    "outcome": 5
+   }
+  }
+ ]
+}

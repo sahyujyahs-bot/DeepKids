@@ -709,7 +709,7 @@ Sowmya looked at the two books side by side on the counter. One total was kept b
 - On a carrom board, flick a striker at a coin and watch the two. Notice how the striker slows and the coin goes off at a different angle. Try it with two equal coins and look for a right angle.
 - At a railway station, watch a goods wagon being coupled to another. Notice the clank. That sound is movement energy that has become sound, and the joined pair moves more slowly than the wagon that arrived.
 - In a swimming pool or on a swing, notice how pulling your body in changes your spin if you turn. A child on a merry-go-round who leans in turns faster, and one who leans out turns slower.
-- In the kitchen, spin a steel plate flat on a counter and see how it slows down. Notice that the plate warms a tiny bit where it rubs. The movement went into heat.
+- In the kitchen, spin a steel plate flat on a counter and see how it slows down. Notice that the plate gets a tiny bit hotter where it rubs. The movement went into heat.
 
 ## Open questions
 - **Why does nature have the samenesses that give the conservation laws?** Noether proved that a sameness gives a conserved amount, and the samenesses are tested to great accuracy. No theory explains why the universe has them. They are where today's physics begins.

@@ -627,7 +627,7 @@ Mercy looked down at her own bare feet, pressed into the hot sand, and at the de
 11. (perspective) Some said a thing moves only while pushed, others that it stops only when something stops it. What test could decide?  
    **Answer:** Answers vary. A strong answer suggests a smoother and smoother surface that lets the thing slide farther, as a carrom striker does on powder.. *Why:* The test of smoother and smoother surfaces points to the second view. Scientists agree with it today, with the laws as a very good rule with limits.
 12. (mcq) Why did people come to trust Newton's laws?  
-   Options: They were written by a famous person / They predicted what nobody had yet seen, like Neptune / They were taught in every school / Nobody ever tested them  
+   Options: They were written by a famous person / They were taught in every school / Nobody ever tested them / They predicted what nobody had yet seen, like Neptune  
    **Answer:** They predicted what nobody had yet seen, like Neptune. *Why:* A law earns trust when it predicts something new and the thing is found. Newton's laws did this for Halley's comet and for Neptune.
 13. (count) A 60 kilogram skater pushes a 40 kilogram skater with 80 newtons for 1 second. How fast is the lighter one?  
    **Answer:** 2. *Why:* 80 ÷ 40 = 2 metres per second each second, and for one second the speed is 2 metres per second.

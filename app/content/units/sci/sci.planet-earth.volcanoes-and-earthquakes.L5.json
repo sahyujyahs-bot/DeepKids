@@ -1888,7 +1888,7 @@
     {
      "t": "count",
      "p": "A year has about 15 magnitude 7 quakes and 130 magnitude 6 ones. About how many times more is that? Give a whole number.",
-     "a": 9,
+     "a": "9",
      "why": "130 divided by 15 is about 8.7, close to 10.",
      "outcome": 2
     },
@@ -2089,7 +2089,7 @@
     {
      "t": "count",
      "p": "Day 5 after a big quake had 40 aftershocks. By Omori's rule, about how many come on day 10? Give a whole number.",
-     "a": 20,
+     "a": "20",
      "why": "Twice the time means about half as many aftershocks.",
      "outcome": 2
     },

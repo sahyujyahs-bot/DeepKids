@@ -621,8 +621,9 @@ The iron weights settled, and the two pans hung level. Fourteen and a half kilos
    **Answer:** Close to 480 grams. *Why:* 12 ÷ 2.5 = 4.8 newtons, and 100 grams pull with 1 newton, so the rice is close to 480 grams. 30 grams multiplies by the rate instead of dividing, and 4.8 kilograms mixes up newtons and kilograms.
 2. (fill) A spring that gives 2 centimetres for each newton is stretched 6 centimetres. It stores ____ joules of energy.  
    **Answer:** ['0.09']. *Why:* The pull grows from 0 to 3 newtons, so the average is 1.5 newtons. 1.5 × 0.06 metres = 0.09 joules.
-3. (truefalse) If you stretch a spring twice as far, it stores twice as much energy.  
-   **Answer:** False. *Why:* False. The pull grows as you stretch, so the energy grows with the square of the stretch. Twice as far gives four times the energy.
+3. (mcq) You stretch a spring twice as far. How much energy does it store compared with before?  
+   Options: Half as much / Twice as much / Four times as much / Eight times as much  
+   **Answer:** Four times as much. *Why:* The pull grows as you stretch, so the stored energy grows with the square of the stretch. Twice as far gives 2 × 2 = 4 times the energy.
 4. (mcq) Two matching bands side by side share one cup of water. Compared with one band, how far do they stretch?  
    Options: About twice as far / The same / About four times as far / About half as far  
    **Answer:** About half as far. *Why:* Each band takes about half of the pull, so each stretches about half as far. Two bands side by side act like one thicker band.

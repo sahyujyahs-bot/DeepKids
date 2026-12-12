@@ -2469,11 +2469,11 @@
      "p": "Why did people come to trust Newton's laws?",
      "opts": [
       "They were written by a famous person",
-      "They predicted what nobody had yet seen, like Neptune",
       "They were taught in every school",
-      "Nobody ever tested them"
+      "Nobody ever tested them",
+      "They predicted what nobody had yet seen, like Neptune"
      ],
-     "a": 1,
+     "a": 3,
      "why": "A law earns trust when it predicts something new and the thing is found. Newton's laws did this for Halley's comet and for Neptune.",
      "outcome": 6
     },

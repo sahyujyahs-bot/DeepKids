@@ -2334,10 +2334,16 @@
      "outcome": 3
     },
     {
-     "t": "truefalse",
-     "p": "If you stretch a spring twice as far, it stores twice as much energy.",
-     "a": false,
-     "why": "False. The pull grows as you stretch, so the energy grows with the square of the stretch. Twice as far gives four times the energy.",
+     "t": "mcq",
+     "p": "You stretch a spring twice as far. How much energy does it store compared with before?",
+     "opts": [
+      "Half as much",
+      "Twice as much",
+      "Four times as much",
+      "Eight times as much"
+     ],
+     "a": 2,
+     "why": "The pull grows as you stretch, so the stored energy grows with the square of the stretch. Twice as far gives 2 × 2 = 4 times the energy.",
      "outcome": 5
     },
     {

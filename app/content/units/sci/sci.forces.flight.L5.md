@@ -42,10 +42,10 @@
 - **Glide ratio**: How far a glider goes forward for each metre it falls, which equals lift divided by drag. *e.g.* A glider that falls 100 metres and flies 1,700 metres forward has a glide ratio of 17.
 - **Propeller**: A spinning wing that pushes air backward, so the plane is pushed forward. *e.g.* A small plane has a propeller on its nose.
 - **Jet engine**: An engine that takes in air and throws it out backward fast, so the plane is pushed forward. *e.g.* Airliners use jet engines.
-- **Thermal**: A rising column of warm air. *e.g.* A kite circling above a city is often riding a thermal.
+- **Thermal**: A rising column of hot air. *e.g.* A kite circling above a city is often riding a thermal.
 - **Soaring**: Flying for a long time without flapping or an engine, by riding rising air. *e.g.* A black kite soars above a city in the afternoon.
 - **Winglet**: A small upright fin at the tip of a wing that cuts the swirl of air at the tip. *e.g.* Many airliners have winglets.
-- **Sailplane**: A plane with long thin wings and no engine, made for gliding for a long time. *e.g.* A sailplane can glide a long way on rising warm air.
+- **Sailplane**: A plane with long thin wings and no engine, made for gliding for a long time. *e.g.* A sailplane can glide a long way on rising hot air.
 - **Upthrust**: The push upward from a fluid on a thing that sits in it, such as air on a balloon or water on a boat. *e.g.* A hot-air balloon is held up by upthrust.
 - **Helium**: A very light gas that is far less dense than air. *e.g.* A helium balloon at a fair rises because helium is far lighter than air.
 - **Hydrofoil**: A wing that works under water and lifts the body of a fast boat clear of the waves. *e.g.* Some fast ferries ride on hydrofoils.
@@ -511,7 +511,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
   *Parent does:* Choose a window or a balcony with a view of the sky. Watch for 15 minutes at the same time each day. Write what birds you see, whether they flap or glide, and what the weather is. Look for a kite, a crow or a pigeon.  
   *Parent says:* Which birds do you see? Do they flap, or glide with wings still?  
   *Child mode:* Watch for 15 minutes. Write the birds and whether they flap or glide.
-  - Note: Never look at the Sun. Stay on the safe side of a balcony railing. If no birds come, watch a plane or a leaf in the wind. The time of day matters, since warm air rises more in the afternoon.
+  - Note: Never look at the Sun. Stay on the safe side of a balcony railing. If no birds come, watch a plane or a leaf in the wind. The time of day matters, since hot air rises more in the afternoon.
   - Wait: Watch again tomorrow at the same time
 - **p1s2 (12 min)**  
   *Parent does:* Day 2. Watch for 10 minutes at the same time. Count the flaps and the glides. Write the weather.  
@@ -533,7 +533,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
   *Parent says:* What days had the most gliding? What was the weather?  
   *Child mode:* Watch for 10 minutes. Study the table. Write one sentence.
   - Note: Birds that circle on warm rising air are soaring. Researchers are still finding out how they sense it. Say what you saw, not what you expected.
-  - Think: How might a bird know where the warm air rises? Nobody knows all the ways.
+  - Think: How might a bird know where the hot air rises? Nobody knows all the ways.
 
 ## Challenges
 ### ch1 · A plane that carries four clips for five metres (40 min)
@@ -618,7 +618,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
 7. (sort) Sort each by whether it is held up mainly by wings or by upthrust.  
    **Answer:** an airliner → Wings; a hot-air balloon → Upthrust; a sailplane → Wings; a boat on water → Upthrust; a crow gliding → Wings. *Why:* Wings make lift by moving through air. A balloon and a boat float by pushing aside air or water.
 8. (write) A glider with glide ratio 30 starts 1,200 metres up. How far can it fly, and what could change that?  
-   **Answer:** 36 kilometres, since 1,200 × 30 = 36,000 metres. Rising warm air could let it go farther, and a headwind would make it go less far.. *Why:* A strong answer gives 36 kilometres and names the effect of moving air.
+   **Answer:** 36 kilometres, since 1,200 × 30 = 36,000 metres. Rising hot air could let it go farther, and a headwind would make it go less far.. *Why:* A strong answer gives 36 kilometres and names the effect of moving air.
 9. (write) Why does a heavier glider fly faster but go about as far?  
    **Answer:** The glide ratio is fixed by the wing's shape. More weight needs more lift, and the wing makes it by flying faster along the same slope.. *Why:* A strong answer says the slope stays the same and the speed changes.
 10. (draw) Draw a graph of lift against tilt for a wing. Show it rising and then dropping suddenly at the stall.  
@@ -669,7 +669,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    Options: Long narrow wings, like an albatross / Wings with no curve at all / Swept-back wings, like an airliner / Short broad wings, which turn quickly  
    **Answer:** Short broad wings, which turn quickly. *Why:* A short broad wing wastes more lift at its tips but is strong and quick to turn. A long narrow wing glides far and turns slowly.
 15. (write) Write one question about flight that nobody can answer yet. Say how you might begin to find out.  
-   **Answer:** Answers vary. For example: how exactly do birds sense rising warm air? One could watch birds in different weather.. *Why:* A good question names something not yet known and a first step.
+   **Answer:** Answers vary. For example: how exactly do birds sense rising hot air? One could watch birds in different weather.. *Why:* A good question names something not yet known and a first step.
 
 ## Videos
 - **How Airplanes Fly!** (Airplane Science | SciShow Kids, 5 min) id `VLpSxHwfU04`: To see how a plane's wings push air down and lift the plane up. *Check:* 
@@ -715,7 +715,7 @@ Nobody answered straight away. Far above the field, the kite tipped one wing and
    **Answer:** Both describe the same push in different ways. *Why:* The wing turns the air down and the pressure differs above and below, and both are true descriptions of one push. People argue about which to teach first.
 
 ## Applications
-- Kites circling over Indian cities are soaring on rising warm air. Look up on a sunny afternoon and watch a black kite circle without flapping, then compare with a crow, who flaps more.
+- Kites circling over Indian cities are soaring on rising hot air. Look up on a sunny afternoon and watch a black kite circle without flapping, then compare with a crow, who flaps more.
 - Planes need longer take-off runs from hot, high airports such as the one at Leh. Ask a grown-up who has flown from a hill or mountain airport whether the take-off felt long.
 - Next time a kite or a pigeon flies overhead, look at the shape of her wings. Notice how they bend from front to back, and how the tips spread like fingers.
 - Kite flying at festivals such as Makar Sankranti and Uttarayan uses the same ideas of lift, tilt and drag. Tilt a kite more and it climbs, until it stalls and dives.

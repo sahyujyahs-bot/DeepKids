@@ -911,9 +911,9 @@
   },
   {
    "term": "Thermal",
-   "meaning": "A rising column of warm air.",
+   "meaning": "A rising column of hot air.",
    "example": "A kite circling above a city is often riding a thermal.",
-   "art": "A bird circling inside rising warm air."
+   "art": "A bird circling inside rising hot air."
   },
   {
    "term": "Soaring",
@@ -930,7 +930,7 @@
   {
    "term": "Sailplane",
    "meaning": "A plane with long thin wings and no engine, made for gliding for a long time.",
-   "example": "A sailplane can glide a long way on rising warm air.",
+   "example": "A sailplane can glide a long way on rising hot air.",
    "art": "A sailplane with long wings."
   },
   {
@@ -1740,7 +1740,7 @@
      "say": "Which birds do you see? Do they flap, or glide with wings still?",
      "kid": "Watch for 15 minutes. Write the birds and whether they flap or glide.",
      "adult": false,
-     "parent": "Never look at the Sun. Stay on the safe side of a balcony railing. If no birds come, watch a plane or a leaf in the wind. The time of day matters, since warm air rises more in the afternoon.",
+     "parent": "Never look at the Sun. Stay on the safe side of a balcony railing. If no birds come, watch a plane or a leaf in the wind. The time of day matters, since hot air rises more in the afternoon.",
      "wait": "Watch again tomorrow at the same time"
     },
     {
@@ -1778,7 +1778,7 @@
      "kid": "Watch for 10 minutes. Study the table. Write one sentence.",
      "adult": false,
      "parent": "Birds that circle on warm rising air are soaring. Researchers are still finding out how they sense it. Say what you saw, not what you expected.",
-     "think": "How might a bird know where the warm air rises? Nobody knows all the ways."
+     "think": "How might a bird know where the hot air rises? Nobody knows all the ways."
     }
    ]
   }
@@ -2383,7 +2383,7 @@
      "t": "write",
      "p": "A glider with glide ratio 30 starts 1,200 metres up. How far can it fly, and what could change that?",
      "lines": 3,
-     "a": "36 kilometres, since 1,200 × 30 = 36,000 metres. Rising warm air could let it go farther, and a headwind would make it go less far.",
+     "a": "36 kilometres, since 1,200 × 30 = 36,000 metres. Rising hot air could let it go farther, and a headwind would make it go less far.",
      "why": "A strong answer gives 36 kilometres and names the effect of moving air.",
      "outcome": 4
     },
@@ -2632,7 +2632,7 @@
      "t": "write",
      "p": "Write one question about flight that nobody can answer yet. Say how you might begin to find out.",
      "lines": 3,
-     "a": "Answers vary. For example: how exactly do birds sense rising warm air? One could watch birds in different weather.",
+     "a": "Answers vary. For example: how exactly do birds sense rising hot air? One could watch birds in different weather.",
      "why": "A good question names something not yet known and a first step.",
      "outcome": 6
     }
@@ -2640,7 +2640,7 @@
   }
  ],
  "applications": [
-  "Kites circling over Indian cities are soaring on rising warm air. Look up on a sunny afternoon and watch a black kite circle without flapping, then compare with a crow, who flaps more.",
+  "Kites circling over Indian cities are soaring on rising hot air. Look up on a sunny afternoon and watch a black kite circle without flapping, then compare with a crow, who flaps more.",
   "Planes need longer take-off runs from hot, high airports such as the one at Leh. Ask a grown-up who has flown from a hill or mountain airport whether the take-off felt long.",
   "Next time a kite or a pigeon flies overhead, look at the shape of her wings. Notice how they bend from front to back, and how the tips spread like fingers.",
   "Kite flying at festivals such as Makar Sankranti and Uttarayan uses the same ideas of lift, tilt and drag. Tilt a kite more and it climbs, until it stalls and dives.",
