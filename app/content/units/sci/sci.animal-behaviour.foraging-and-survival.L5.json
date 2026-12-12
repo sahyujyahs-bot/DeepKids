@@ -132,7 +132,7 @@
    "concept": "Bumblebees learn a short route around many flowers",
    "status": "defined",
    "definition": "A forager who visits many feeding spots must choose an order. Bumblebees improve their order with practice until the route is short.",
-   "description": "A bee also has to decide the order of her visits. With 5 flowers there are 120 possible orders. With 10 flowers there are more than 36 lakh. Mathematicians call the search for the shortest round the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine set out artificial flowers in a large room. Each flower gave a drop of sugar water. Each bumblebee was let in, one bee at a time, again and again. At first a bee visited the flowers in the order she had found them, which made a long, crossing path. Over many trips she tried changes and kept the shorter ones. After about 25 trips, most bees flew a short loop.",
+   "description": "A bee also has to decide the order of her visits. With 5 flowers there are 120 possible orders. With 10 flowers there are more than 36 lakh. Mathematicians call the search for the shortest round the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine set out artificial flowers in a large room. Each flower gave a drop of sugar water. Each bumblebee was let in, one bee at a time, again and again. At first a bee visited the flowers in the order she had found them, which made a long, crossing path. Over many trips she tried changes and kept the shorter ones. After many trips, most bees flew a short loop.",
    "examples": [
     "Five flowers can be visited in a hundred and twenty different orders. A bee finds a good one without trying them all.",
     "A postwoman learns a good order for the houses on her round in her first few weeks.",
@@ -283,7 +283,7 @@
    "definition": "Sometimes a harmless kind of animal looks like a bad-tasting kind. Predators who have learned the warning leave both alone. This is called Batesian mimicry. The copy is the mimic. The one copied is the model.",
    "description": "A warning can be borrowed. In 1862 CE, the English naturalist Henry Walter Bates reported on eleven years in the Amazon forest. He had found harmless butterflies who looked almost exactly like poisonous butterflies of quite different families. Birds who had learned the poisonous pattern left the harmless ones alone too. India has a famous case in gardens everywhere. The Common Mormon is a black swallowtail butterfly, and good to eat. The male has a band of pale spots. Females come in three forms. One looks like the male. One looks like the poisonous Common Rose. One looks like the poisonous Crimson Rose. In 2014 CE, Krushnamegh Kunte and colleagues in Bengaluru found that one gene, named doublesex, switches a female between these wing patterns.",
    "examples": [
-    "A female Common Mormon of one form can be told from a Crimson Rose mainly by her black body. The Rose has a red body.",
+    "A female Common Mormon of the Crimson Rose form can still be told from a real Crimson Rose by a close look at her body and the shape of her wings.",
     "Hoverflies are harmless flies striped in yellow and black like wasps.",
     "Only female Mormons are mimics. Wallace noticed female-only mimicry in swallowtails in 1865 CE."
    ],
@@ -307,7 +307,7 @@
    "description": "There is a limit to copying. Picture a young bird who tries 10 butterflies with the red-and-black pattern. If 9 are poisonous Roses and 1 is a Mormon, the bird is sick 9 times. The bird learns to avoid the pattern, and Mormons are safe. Now suppose 1 is a Rose and 9 are Mormons. The bird gets 9 good meals, and learns that the pattern means food. Mormons are eaten, and so are some Roses. So a mimic depends on the model staying common. This is true of false signals in sound as well. In the Kalahari desert of Africa, fork-tailed drongos give true alarm calls when a hawk appears. Sometimes a drongo gives a false alarm, and steals the food that fleeing animals drop.",
    "examples": [
     "9 Roses and 1 Mormon: the bird learns 'avoid'. 1 Rose and 9 Mormons: the bird learns 'eat'.",
-    "Where Roses are rare, more female Mormons are of the male-like form, which gains nothing from mimicry.",
+    "Where Roses are rare, more female Mormons tend to be of the male-like form, which gains nothing from mimicry.",
     "Meerkats stop running from a drongo who gives the same false alarm too often. The drongo then switches to copying a different alarm call."
    ],
    "perspectives": [
@@ -382,7 +382,7 @@
    "perspectives": [
     {
      "who": "Tim Caro, who studied gazelles and cheetahs, in 1986 CE",
-     "explanation": "He listed eleven possible reasons for stotting and tested them. The evidence best fitted the idea that the leaps tell the predator 'I have seen you'."
+     "explanation": "He listed many possible reasons for stotting and tested them. The evidence best fitted the idea that the leaps tell the predator 'I have seen you'."
     },
     {
      "who": "Clare FitzGibbon and John Fanshawe, in 1988 CE",
@@ -607,7 +607,7 @@
    "'Does the butterfly count?' asked Pavithra.",
    "'No,' said Dr. Fathima. 'No butterfly counts anything. Butterflies who happened to leave at about the right moment got more food and raised more young. The rule is in their bodies now. What following that rule is like for a butterfly, nobody knows.'",
    "Just then a large black and red butterfly landed on a lantana head. Anwar jumped. 'A Crimson Rose! Birds will not eat her. She tastes awful.'",
-   "Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Common Mormon. She is dressed as a Rose.' She explained that Rose caterpillars eat poisonous plants, and the poison stays in the butterfly, and birds who have tasted one learn to avoid that pattern. A Mormon who looks like a Rose is left alone, though she is harmless. 'A few years ago, scientists in Bengaluru found that a single gene, called doublesex, switches a female Mormon's wing pattern.'",
+   "Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Common Mormon. She is dressed as a Rose.' She explained that Rose caterpillars eat poisonous plants, and the poison stays in the butterfly, and birds who have tasted one learn to avoid that pattern. A Mormon who looks like a Rose is left alone, though she is harmless. 'Some years ago, scientists in Bengaluru found that a single gene, called doublesex, switches a female Mormon's wing pattern.'",
    "'So she is lying,' said Anwar.",
    "'She is a body with a pattern,' said Dr. Fathima. 'And here is the strange part. If there were more Mormons than Roses, the birds would learn that the pattern means a good meal, and the trick would stop. A false sign only works while the true ones are common.'",
    "'So she needs the real Roses,' said Pavithra.",
@@ -1094,7 +1094,7 @@
        "b": "Rates: stay 1 minute: 3 a minute, stay 2 minutes: 2.67 a minute, stay 3 minutes: 2.25 a minute, stay 4 minutes: 2 a minute. Best: 1 minute, at 3 a minute."
       },
       {
-       "f": "Made-up numbers. A honeyeater works a big flower spike. She gets 4, 5, 4 and 2 units of nectar in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
+       "f": "Made-up numbers. A bulbul works a big flower spike. She gets 4, 5, 4 and 2 units of nectar in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?",
        "b": "Rates: stay 1 minute: 1.33 a minute, stay 2 minutes: 2.25 a minute, stay 3 minutes: 2.6 a minute, stay 4 minutes: 2.5 a minute. Best: 3 minutes, at 2.6 a minute."
       },
       {
@@ -1272,11 +1272,11 @@
       "t": "mcq",
       "q": "Why do we refill and stir the bowls before each run?",
       "options": [
-       "So every run starts from the same fresh bowls",
        "So the rice runs out",
-       "So the picker gets tired"
+       "So the picker gets tired",
+       "So every run starts from the same fresh bowls"
       ],
-      "a": 0,
+      "a": 2,
       "why": "A fair test starts each run in the same way. Fresh bowls with ten hidden beans mean that only the rule differs."
      }
     },
@@ -1414,11 +1414,11 @@
       "t": "mcq",
       "q": "Why does the picker look up at each 'check'?",
       "options": [
-       "Looking up is the cost of staying safe, and it takes time from picking",
        "It helps the beans come out faster",
+       "Looking up is the cost of staying safe, and it takes time from picking",
        "It is a rule for the quiet corner only"
       ],
-      "a": 0,
+      "a": 1,
       "why": "A forager in a risky place has to watch for hunters. Time spent looking is time not spent feeding."
      }
     },
@@ -1515,11 +1515,11 @@
       "t": "mcq",
       "q": "A bird has just eaten a bean with a dot. What does she do next in this game?",
       "options": [
-       "She stops eating and skips the rest",
        "She eats the rest",
+       "She stops eating and skips the rest",
        "She puts the dot back"
       ],
-      "a": 0,
+      "a": 1,
       "why": "She has learned that this pattern may be bad, so she avoids it from now on."
      }
     },
@@ -1623,11 +1623,11 @@
       "t": "mcq",
       "q": "Three players share the bowl. Each takes 3 beans in a round. How many beans does the bowl have after the doubling?",
       "options": [
-       "20, because 9 are taken, leaving 11, which doubles to 22 and stops at 20",
        "11, because the bowl does not double",
-       "22, because the bowl has no limit"
+       "22, because the bowl has no limit",
+       "20, because 9 are taken, leaving 11, which doubles to 22 and stops at 20"
       ],
-      "a": 0,
+      "a": 2,
       "why": "20 − 9 = 11. Doubled that is 22, but the bowl stops at 20."
      }
     },
@@ -1812,8 +1812,8 @@
    ],
    "materials": [
     {
-     "item": "10 paper cards or cut-up sheets, about hand size",
-     "qty": 10,
+     "item": "15 paper cards or cut-up sheets, about hand size: 5 for Set A, 5 for Set B and 5 decoys",
+     "qty": 15,
      "buy": "b-cards"
     },
     {
@@ -2413,14 +2413,14 @@
     },
     {
      "t": "order",
-     "p": "Order the stays from best rate to worst: gains 9, 5, 2, 1 and a 3 minute walk.",
+     "p": "Order the stays from best rate to worst: gains 8, 5, 2, 1 and a 3 minute walk.",
      "a": [
       "Stay 2 minutes",
       "Stay 3 minutes",
       "Stay 4 minutes",
       "Stay 1 minute"
      ],
-     "why": "Rates: stay 2 is 2.8, stay 3 is 2.67, stay 4 is 2.43, stay 1 is 2.25 a minute.",
+     "why": "Rates: stay 2 is 2.6, stay 3 is 2.5, stay 4 is 2.29, stay 1 is 2 a minute.",
      "outcome": 2
     },
     {

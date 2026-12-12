@@ -101,7 +101,7 @@
    "examples": [
     "A message whispered along a row of children crosses a hall faster than any child could push through the crowd.",
     "Friedrich Kohlrausch in Germany, from the 1870s, measured how fast each kind of ion moves in water. Hydrogen ions came out far ahead of every other ion.",
-    "Living cells use streams of protons to drive their power machines, as the Class 4 lesson 'The pH scale' tells."
+    "Living cells use streams of protons to drive their power machines."
    ],
    "perspectives": [
     {
@@ -132,14 +132,14 @@
    "context": "This card gives the most used meaning of acid and base: proton giver and proton taker."
   },
   {
-   "concept": "The pH number counts hydrogen ions: each step down means ten times more",
+   "concept": "The pH number counts hydrogen ions: each whole number lower means ten times more",
    "status": "defined",
    "definition": "pH is a number that tells how many hydrogen ions a liquid holds. Plain water at room temperature is 7. Below 7 is acid, and above 7 is base. Each whole number lower means 10 times more hydrogen ions.",
-   "description": "Colours say 'acid' or 'base'. A number can say how much. That number is called pH. The pH of a liquid tells how many hydrogen ions the liquid holds. The scale runs backwards: a lower pH means more hydrogen ions. Each step of one whole number means 10 times more. Plain water at room temperature is pH 7. A liquid at pH 6 holds 10 times more hydrogen ions than water. A liquid at pH 5 holds 100 times more. Lemon juice is about pH 2, and vinegar about 2.5. Above 7 are the bases, where hydroxide ions outnumber hydrogen ions. Baking soda in water is about pH 8, and soapy water about 10. Søren Sørensen, a chemist in Denmark, invented the pH number in 1909.",
+   "description": "Colours say 'acid' or 'base'. A number can say how much. That number is called pH. The pH of a liquid tells how many hydrogen ions the liquid holds. The scale runs backwards: a lower pH means more hydrogen ions. Each whole number lower means 10 times more. Plain water at room temperature is pH 7. A liquid at pH 6 holds 10 times more hydrogen ions than water. A liquid at pH 5 holds 100 times more. Lemon juice is about pH 2, and vinegar about 2.5. Above 7 are the bases, where hydroxide ions outnumber hydrogen ions. Baking soda in water is about pH 8, and soapy water about 10. Søren Sørensen, a chemist in Denmark, invented the pH number in 1909.",
    "examples": [
     "A liquid at pH 3 holds 10 times more hydrogen ions than a liquid at pH 4. It holds 100 times more than a liquid at pH 5.",
     "Rough pH values in a kitchen: lemon juice 2, vinegar 2.5, curd 4, milk 6.5, plain water 7, baking soda in water 8, soapy water 10.",
-    "From lemon juice at pH 2 to plain water at pH 7 is five steps. That is 10 × 10 × 10 × 10 × 10, or 1 lakh times fewer hydrogen ions."
+    "From lemon juice at pH 2 to plain water at pH 7 is five whole numbers. That is 10 × 10 × 10 × 10 × 10, or 1 lakh times fewer hydrogen ions."
    ],
    "perspectives": [],
    "one_view": "The pH scale is a measuring tool that all chemists use. What exactly a pH meter measures is taken up with the challenging ideas.",
@@ -1069,7 +1069,7 @@
        ]
       }
      ],
-     "parent": "A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Keep the same straw, the same angle and the same finger grip for all three cups, because drop size changes the count."
+     "parent": "A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Close the top of the straw with a finger to hold the liquid. Never suck liquid up with your mouth. Keep the same straw, the same angle and the same finger grip for all three cups, because drop size changes the count."
     },
     {
      "id": "s4",
@@ -2402,11 +2402,11 @@
     },
     {
      "t": "fill",
-     "p": "A buffer works best within about ____ step of the acid's own pH.",
+     "p": "A buffer works best within about ____ whole pH number of the acid's own pH.",
      "a": [
       "1"
      ],
-     "why": "At the acid's own pH, half is acid and half is partner. Within one step of it, both are in good amounts.",
+     "why": "At the acid's own pH, half is acid and half is partner. Within one whole pH number of it, both are in good amounts.",
      "outcome": 3
     },
     {
@@ -2582,7 +2582,7 @@
   {
    "problem": "Two glasses hold the same number of molecules. In the first, a strong acid gives pH 1. In the second, a weak acid gives pH 2.87. How many times fewer free hydrogen ions does the second glass hold?",
    "answer": "About 74 times fewer.",
-   "explain": "Each step of pH is a factor of 10. The pH differs by 2.87 − 1 = 1.87. 10 to the power 1.87 is about 74.",
+   "explain": "Each whole number of pH is a factor of 10. The pH differs by 2.87 − 1 = 1.87. 10 to the power 1.87 is about 74.",
    "math_unit": "math.number-sense.comparing-ordering.L5",
    "context": "This problem compares two liquids with the same number of acid molecules.",
    "why_maths": "A pH is a power of ten, so a small gap in pH hides a big ratio. This is why strong and weak make so large a difference."
@@ -2611,7 +2611,7 @@
    "explain": "A fall of 0.1 in pH multiplies the hydrogen ions by 10 to the power 0.1, which is about 1.26. That is 26 percent more.",
    "math_unit": "math.number-sense.comparing-ordering.L5",
    "context": "This problem shows how small a safe range for blood pH really is.",
-   "why_maths": "Because pH is a power of ten, a tiny step in pH is a large change in hydrogen ions. That is why the body keeps blood pH so tightly."
+   "why_maths": "Because pH is a power of ten, a tiny change in pH is a large change in hydrogen ions. That is why the body keeps blood pH so tightly."
   }
  ],
  "spotted": [
@@ -2654,8 +2654,8 @@
    "a": "She wanted to make some fizz."
   },
   {
-   "j": "How do you keep a cup of cabbage water calm?",
-   "a": "Give it a good buffer."
+   "j": "How do you stop a cup of cabbage water from changing colour for a long time?",
+   "a": "Give it a good buffer, and a lot of patience."
   },
   {
    "j": "What did the girl say about her three cups of cabbage water?",

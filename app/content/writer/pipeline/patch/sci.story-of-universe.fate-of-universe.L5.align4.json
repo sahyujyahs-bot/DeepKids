@@ -1,0 +1,36 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.26.meaning",
+   "value": "An idea that the universe always looks the same, with new stuff appearing as it grows, so it has no first day and no last."
+  },
+  {
+   "op": "set",
+   "path": "maths.1",
+   "value": {
+    "problem": "Picture 100 beads for the whole universe. 5 beads stand for ordinary stuff and 27 for dark matter. How many beads stand for dark energy?",
+    "answer": "68 beads",
+    "explain": "Add 5 and 27 to get 32. Take that away from one hundred.",
+    "math_unit": "math.fractions.percentages.L5",
+    "how": "a1",
+    "context": "These are the shares the Planck mission measured.",
+    "why_maths": "A share out of a hundred is the quickest way to see how little we are made of."
+   }
+  },
+  {
+   "op": "set",
+   "path": "maths.3",
+   "value": {
+    "problem": "Today Neptune is 30 units out, where one unit is the Earth's distance from the Sun. After the Sun loses half its stuff, it is about 60 units out. Write old and new as a ratio in its simplest form.",
+    "answer": "1 to 2",
+    "explain": "30 to 60 simplifies to 1 to 2, because both can be divided by 30.",
+    "math_unit": "math.fractions.ratio-and-proportion.L5",
+    "how": "a3",
+    "context": "This comes from NASA's account of the Sun's own ending.",
+    "why_maths": "A ratio shows the pattern without needing the two big numbers at all."
+   }
+  }
+ ]
+}

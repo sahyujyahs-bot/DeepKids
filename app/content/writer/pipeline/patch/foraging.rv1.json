@@ -1,0 +1,111 @@
+{
+ "unit": "sci.animal-behaviour.foraging-and-survival.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A bee also has to decide the order of her visits. With 5 flowers there are 120 possible orders. With 10 flowers there are more than 36 lakh. Mathematicians call the search for the shortest round the travelling salesman problem. In 2010 CE, Mathieu Lihoreau, Lars Chittka and Nigel Raine set out artificial flowers in a large room. Each flower gave a drop of sugar water. Each bumblebee was let in, one bee at a time, again and again. At first a bee visited the flowers in the order she had found them, which made a long, crossing path. Over many trips she tried changes and kept the shorter ones. After many trips, most bees flew a short loop."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "He listed many possible reasons for stotting and tested them. The evidence best fitted the idea that the leaps tell the predator 'I have seen you'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "A female Common Mormon of the Crimson Rose form can still be told from a real Crimson Rose by a close look at her body and the shape of her wings."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Where Roses are rare, more female Mormons tend to be of the male-like form, which gains nothing from mimicry."
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "Dr. Fathima raised her binoculars and smiled. 'Look again. That is a female Common Mormon. She is dressed as a Rose.' She explained that Rose caterpillars eat poisonous plants, and the poison stays in the butterfly, and birds who have tasted one learn to avoid that pattern. A Mormon who looks like a Rose is left alone, though she is harmless. 'Some years ago, scientists in Bengaluru found that a single gene, called doublesex, switches a female Mormon's wing pattern.'"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.item",
+   "value": "15 paper cards or cut-up sheets, about hand size: 5 for Set A, 5 for Set B and 5 decoys"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0.qty",
+   "value": 15
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.f",
+   "value": "Made-up numbers. A bulbul works a big flower spike. She gets 4, 5, 4 and 2 units of nectar in minutes 1 to 4. The walk to the next patch takes 2 minutes. How many minutes should she stay?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "Order the stays from best rate to worst: gains 8, 5, 2, 1 and a 3 minute walk."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.why",
+   "value": "Rates: stay 2 is 2.6, stay 3 is 2.5, stay 4 is 2.29, stay 1 is 2 a minute."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.check.options",
+   "value": [
+    "So the rice runs out",
+    "So the picker gets tired",
+    "So every run starts from the same fresh bowls"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.check.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.check.options",
+   "value": [
+    "It helps the beans come out faster",
+    "Looking up is the cost of staying safe, and it takes time from picking",
+    "It is a rule for the quiet corner only"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.check.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.check.options",
+   "value": [
+    "She eats the rest",
+    "She stops eating and skips the rest",
+    "She puts the dot back"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.check.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.check.options",
+   "value": [
+    "11, because the bowl does not double",
+    "22, because the bowl has no limit",
+    "20, because 9 are taken, leaving 11, which doubles to 22 and stops at 20"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.check.a",
+   "value": 2
+  }
+ ]
+}

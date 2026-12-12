@@ -1,0 +1,25 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Read out these 14 statements, one for each card. Measured: The universe is about 13.8 thousand million years old. The expansion is speeding up. Ordinary matter is about 5 parts in 100 of the universe. Light from far galaxies is stretched, most for the farthest. Andromeda is moving towards us. Best guess: The Sun will swell in about 5 thousand million years. The universe will thin out and go cold. Dark energy is a steady push. Dark energy is weakening, which is a hint at 3 to 4 sigma. The big rip timeline of 22 thousand million years is a worked example. The last new stars form in roughly a lakh crore years. Cannot be measured: Other universes exist. A bounce happened before our beginning."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.meaning",
+   "value": "A future, also called the big freeze, in which heat has spread out so evenly that nothing more happens."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.example",
+   "value": "The word death is only a figure of speech, because nothing alive is involved."
+  },
+  {
+   "op": "set",
+   "path": "terms.4.meaning",
+   "value": "The pull that every lump of stuff has on every other lump, which grows with the amount of stuff."
+  }
+ ]
+}

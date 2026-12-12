@@ -1,0 +1,1426 @@
+{
+ "unit": "sci.story-of-universe.fate-of-universe.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms",
+   "value": [
+    {
+     "term": "Universe",
+     "meaning": "All of space and everything in it, every galaxy, star, planet and living being, and all light.",
+     "example": "The universe is about 13.8 thousand million years old.",
+     "art": "A night sky with a galaxy, a star and a planet inside one big circle."
+    },
+    {
+     "term": "Thousand million",
+     "meaning": "A thousand million is 100 crore, which is a 1 followed by 9 zeros.",
+     "example": "The Sun is about 4.6 thousand million years old.",
+     "art": "A tall stack of a thousand blocks, each block standing for a million."
+    },
+    {
+     "term": "Galaxy",
+     "meaning": "A huge island of stars, gas and dust held together by their own pull.",
+     "example": "Our own galaxy is the Milky Way, which holds more than 10,000 crore stars.",
+     "art": "A spiral of stars seen from above, with a bright middle and faint arms."
+    },
+    {
+     "term": "Light-year",
+     "meaning": "The distance light travels in one year, so it measures distance and not time.",
+     "example": "The nearest star after the Sun is a little over four light years away.",
+     "art": "A beam of light leaving a star with a milestone a long way off."
+    },
+    {
+     "term": "Gravity",
+     "meaning": "The pull that every lump of stuff has on every other lump, and more stuff means a stronger pull.",
+     "example": "Gravity holds you on the ground, and holds the stars of a galaxy together.",
+     "art": "An apple falling beside a drawing of two stars curving towards each other."
+    },
+    {
+     "term": "Cepheid",
+     "meaning": "A star that brightens and dims in a steady beat, whose pace shows how much light the star truly gives out.",
+     "example": "Henrietta Leavitt found the rule for these stars around 1912.",
+     "art": "A star with a curve of brightness rising and falling beside it."
+    },
+    {
+     "term": "Redshift",
+     "meaning": "The stretching of light towards red when it crosses a growing distance.",
+     "example": "The farther the galaxy, the more its light is stretched.",
+     "art": "A wave stretched longer on a rubber band, with the colour moving to red."
+    },
+    {
+     "term": "Expansion",
+     "meaning": "The growing of the distances between far-apart groups of galaxies, which is not a flying of galaxies through space.",
+     "example": "A galaxy twice as far away moves away twice as fast.",
+     "art": "Three dots on a strip of paper, with the gaps marked larger in a second drawing."
+    },
+    {
+     "term": "Bound group",
+     "meaning": "A set of bodies held together by their own gravity, which does not take part in the expansion.",
+     "example": "The Sun and its planets, and the Local Group of galaxies, are bound groups.",
+     "art": "Two dots joined by a strip of tape on a stretching paper strip."
+    },
+    {
+     "term": "Atom",
+     "meaning": "One of the tiny pieces that all ordinary stuff is built from.",
+     "example": "A single drop of water holds more atoms than there are stars in our galaxy.",
+     "art": "A cluster of small balls joined in a ring."
+    },
+    {
+     "term": "Fusion",
+     "meaning": "The joining of small atoms into bigger ones, which gives out light and heat.",
+     "example": "Deep inside a star, hydrogen atoms fuse and the star shines.",
+     "art": "Four small balls joining into one larger ball with a flash."
+    },
+    {
+     "term": "White dwarf",
+     "meaning": "The small, dense, glowing core left when a star like our Sun has shed its outer layers.",
+     "example": "The Sun is too light to end in a supernova. It is expected to become a white dwarf.",
+     "art": "A tiny bright dot in the middle of a faint ring of glowing gas."
+    },
+    {
+     "term": "Red giant",
+     "meaning": "What a star like our Sun becomes near the end of its fuel, by swelling up to a great size.",
+     "example": "The Sun is expected to take in Mercury and Venus when it swells, about 5 thousand million years from now.",
+     "art": "A small yellow sun beside a huge orange one, with two tiny planets inside the big one."
+    },
+    {
+     "term": "Supernova",
+     "meaning": "The explosion that ends the shining of a star, and a white dwarf that reaches about 1.4 Suns explodes with nearly the same brightness each time.",
+     "example": "In 1998 two teams used such explosions to measure the expansion.",
+     "art": "A bright flash of light where a star used to be, with an old star beside it for comparison."
+    },
+    {
+     "term": "Mass",
+     "meaning": "The amount of matter in a thing.",
+     "example": "A white dwarf can hold up no more than about 1.4 times the mass of the Sun.",
+     "art": "A balance with a small ball on one side and a much bigger ball on the other."
+    },
+    {
+     "term": "Particle",
+     "meaning": "A tiny piece of matter, such as an atom or a smaller piece of one.",
+     "example": "In 2015 two experiments saw signs of a new particle, and the signs later went away.",
+     "art": "A few tiny dots drifting in a beam of light."
+    },
+    {
+     "term": "Dark matter",
+     "meaning": "Matter that gives out no light and is known only by its gravity.",
+     "example": "Vera Rubin found that stars in the outer parts of galaxies move too fast to be held by the matter we can see.",
+     "art": "A galaxy with a faint halo of dots around it that no telescope can see."
+    },
+    {
+     "term": "Dark energy",
+     "meaning": "The name given to whatever makes the expansion speed up, and nobody yet knows what it is.",
+     "example": "Dark energy makes up about 68 parts out of every 100 of the universe, and nobody knows what it is.",
+     "art": "A dark sheet with faint galaxies drawn on it, drifting apart."
+    },
+    {
+     "term": "Cosmological constant",
+     "meaning": "A steady energy of empty space, which Einstein put into his equations in 1917.",
+     "example": "If dark energy is a cosmological constant, its push never weakens.",
+     "art": "A box of empty space with the same small push drawn in every part."
+    },
+    {
+     "term": "Sigma",
+     "meaning": "A number that says how unlikely it is that a result came about by chance, and physicists call a result a discovery only at five sigma.",
+     "example": "The new results on dark energy reach between 2.8 and 4.2 sigma, which is below that mark.",
+     "art": "A ruler marked 1 to 5, with a flag at 5 and a dot short of it."
+    },
+    {
+     "term": "Heat death",
+     "meaning": "A future, also called the big freeze, in which heat has spread out so evenly that nothing more happens, and the word death is only a figure of speech.",
+     "example": "A room where the tea, the cup and the air are all at the same temperature is a tiny heat death.",
+     "art": "A cup of tea and a room, both drawn in exactly the same shade."
+    },
+    {
+     "term": "Big rip",
+     "meaning": "A future in which the push of dark energy grows so strong that it pulls apart galaxies, then stars, then atoms.",
+     "example": "In one worked example the last atoms come apart about 22 thousand million years from now.",
+     "art": "A galaxy drawn in three stages, the last one stretched into threads."
+    },
+    {
+     "term": "Big crunch",
+     "meaning": "A future in which the push fades, gravity wins, and everything falls back into one hot, tightly packed state.",
+     "example": "This is the only one of the three endings that could be hot rather than cold.",
+     "art": "Galaxies drawn spiralling inwards towards one bright point."
+    },
+    {
+     "term": "Bounce",
+     "meaning": "The idea that a big crunch might not be the end but the start of another spreading out.",
+     "example": "Nobody has found a way to test whether a bounce happened before our own start.",
+     "art": "An arrow curving down into a point and out again on the other side."
+    },
+    {
+     "term": "Cyclic universe",
+     "meaning": "A universe that expands, collapses and expands again, over and over.",
+     "example": "Some physicists think our own beginning may have been a bounce from an earlier universe.",
+     "art": "A wavy line going up and down across a page, with the same shape repeating."
+    },
+    {
+     "term": "Kalpa",
+     "meaning": "A very long span of time in Indian traditions, about 4.32 thousand million years, at whose end the worlds are said to dissolve and form again.",
+     "example": "In the usual count a kalpa is a thousand mahayugas, about 4,320 million years.",
+     "art": "A great wheel with a rising half and a falling half."
+    },
+    {
+     "term": "Steady state",
+     "meaning": "An idea that the universe always looks the same, with new stuff appearing in the gaps as it grows, so it has no first day and no last.",
+     "example": "Jayant Narlikar worked on steady state ideas for most of his life.",
+     "art": "A sheet with dots drawn at three moments, the same number of dots in each."
+    },
+    {
+     "term": "Multiverse",
+     "meaning": "The idea that our universe is one of a great many, which no measurement has yet shown.",
+     "example": "Some theories allow many universes, and none of them says how we could look at one.",
+     "art": "Several bubbles of different sizes drawn side by side, with one labelled ours."
+    },
+    {
+     "term": "Observable universe",
+     "meaning": "The part of the universe from which light has had time to reach us.",
+     "example": "A fisher far out at sea sees water to the horizon, and the sea goes on beyond it.",
+     "art": "A circle round the Earth with galaxies inside it and more galaxies outside."
+    },
+    {
+     "term": "Testable claim",
+     "meaning": "A claim that some possible measurement could show to be wrong.",
+     "example": "A claim about another universe may not be testable, because no measurement has been proposed.",
+     "art": "A ruler held against a question mark with a tick or a cross beside it."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "Henrietta Leavitt found that stars which dim and brighten slowly give out more light. How does this give a distance?",
+     "opts": [
+      "Measure how red the star's light is",
+      "Count the stars in the same patch of sky",
+      "Time the beat, then compare true brightness with how bright it looks",
+      "Weigh the star by its pull"
+     ],
+     "a": 2,
+     "why": "The beat tells how much light the star truly gives out. Comparing that with how bright it looks gives the distance, as with a lamp at the end of a road.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Our galaxy and Andromeda are drawing nearer. Why does the expansion not stop that?",
+     "opts": [
+      "Their own pull holds them together",
+      "Dark energy pushes them together",
+      "Light from Andromeda is stretched",
+      "Andromeda is too small to notice"
+     ],
+     "a": 0,
+     "why": "The expansion shows only in the vast spaces between groups. A bound group, held by its own gravity, stays together.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Astronomers in 1998 expected gravity to slow the expansion. What did their dim far supernovae show instead?",
+     "opts": [
+      "The expansion had stopped",
+      "The expansion was slowing more than expected",
+      "The supernovae were closer than expected",
+      "The expansion is speeding up"
+     ],
+     "a": 3,
+     "why": "Dimmer flashes meant the galaxies were farther than a slowing universe allows. So the expansion is speeding up.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why are white dwarf supernovae used as distance markers?",
+     "opts": [
+      "They are the nearest objects in the sky",
+      "They explode at one fixed limit, so all are nearly equally bright",
+      "They never change in brightness at all",
+      "They shine for years at a steady brightness"
+     ],
+     "a": 1,
+     "why": "A white dwarf explodes when it reaches about 1.4 times the Sun's mass. Because the limit is always the same, a dimmer explosion must be farther away.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A reporter says scientists have found what dark energy is made of. What is wrong with that?",
+     "opts": [
+      "Reporters cannot write about space",
+      "Dark energy was shown to be dust in 2011",
+      "Nobody knows the cause; dark energy is only a name",
+      "Dark energy was shown not to exist"
+     ],
+     "a": 2,
+     "why": "The name 'dark energy' marks a gap in our knowledge. Nobody yet knows what is making the expansion speed up.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "In which ending does the push stay steady, so that stars run out of fuel and nothing is torn?",
+     "opts": [
+      "The heat death",
+      "The big crunch",
+      "The bounce",
+      "The big rip"
+     ],
+     "a": 0,
+     "why": "A steady push gives the quiet, cold ending called the heat death, or big freeze.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "In the big rip example, the Earth comes apart half an hour before the end. What comes apart after it?",
+     "opts": [
+      "Groups of galaxies",
+      "The solar system",
+      "Our own galaxy",
+      "Atoms"
+     ],
+     "a": 3,
+     "why": "The loosest and largest things come apart first, and the tightest and smallest last. Atoms go in the last instant.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Two astronomers argue about which ending is coming. What should they measure?",
+     "opts": [
+      "The number of planets in our galaxy",
+      "How the push changes as the universe grows",
+      "The age of the Sun",
+      "The brightness of the Moon"
+     ],
+     "a": 1,
+     "why": "The three endings are three answers to one question: how the push changes as the universe grows.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "How does the Sun's swelling in about 5 thousand million years compare with the endings of the universe?",
+     "opts": [
+      "It is the first step of the big crunch",
+      "It happens at the same time as the big rip",
+      "It comes long before, and is a separate matter",
+      "It decides which ending comes"
+     ],
+     "a": 2,
+     "why": "The Sun swells in about 5 thousand million years. The big rip example lies about 22 thousand million years away, more than four times farther off.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A survey reports a hint at 3 sigma. What is the careful thing to say?",
+     "opts": [
+      "It is a hint, not yet a discovery",
+      "It is a discovery",
+      "It is certainly false",
+      "It counts the same as five sigma"
+     ],
+     "a": 0,
+     "why": "A hint at that strength is not a discovery. Hints like this have faded before when more measurements came in.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A video says other universes definitely exist. In which box do other universes belong for now?",
+     "opts": [
+      "Measured",
+      "Best guess, backed by a clear test",
+      "Photographed by telescope",
+      "Cannot be measured"
+     ],
+     "a": 3,
+     "why": "No measurement of another universe has even been proposed, so for now the idea belongs in the box 'cannot be measured'.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A child asks whether scientists will surely tell us how the universe ends. What is a careful answer?",
+     "opts": [
+      "Yes, any telescope will do",
+      "Maybe not, as we see only part of it",
+      "No, because nobody works on it",
+      "Yes, in ten years"
+     ],
+     "a": 1,
+     "why": "We see only the part of the universe whose light has had time to reach us, and nobody can watch for thousands of millions of years.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets",
+   "value": [
+    {
+     "id": "ws-core",
+     "title": "How the universe might end (core)",
+     "tier": "core",
+     "mins": 25,
+     "context": "This sheet checks how astronomers know the universe is expanding, what the 1998 teams found and what the three endings do.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "A far galaxy's light is shifted towards red. What does this tell astronomers?",
+       "opts": [
+        "The galaxy is very near us",
+        "The galaxy is made only of red stars",
+        "The light was stretched on its way, so space is growing",
+        "The telescope is out of focus"
+       ],
+       "a": 2,
+       "why": "Light that crosses a growing distance is stretched towards red. The farther the galaxy, the greater the stretch.",
+       "outcome": 0
+      },
+      {
+       "t": "fill",
+       "p": "Vesto Slipher found that light from nearly all galaxies is shifted towards ____.",
+       "a": [
+        "red"
+       ],
+       "why": "Their light waves had been stretched, which Hubble later linked to distance.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "The expansion of the universe has a centre, and we are near it.",
+       "a": false,
+       "why": "False. Every galaxy sees the others moving away, so no galaxy is the centre, and no edge has been found.",
+       "outcome": 0
+      },
+      {
+       "t": "mcq",
+       "p": "Why does the Earth not move away from the Sun because of the expansion?",
+       "opts": [
+        "Gravity holds bound things together",
+        "The Earth is too heavy",
+        "The Sun is too hot",
+        "The expansion works only at night"
+       ],
+       "a": 0,
+       "why": "Where things are close, gravity holds them firmly and the expansion is far too weak to part them. It shows only between groups of galaxies.",
+       "outcome": 0
+      },
+      {
+       "t": "match",
+       "p": "Match each person to what they found.",
+       "pairs": [
+        [
+         "Henrietta Leavitt",
+         "A beat that gives a star's true brightness"
+        ],
+        [
+         "Hubble and Humason",
+         "Farther galaxies have more stretched light"
+        ],
+        [
+         "Georges Lemaître",
+         "Space itself is growing"
+        ]
+       ],
+       "a": "as given",
+       "why": "Leavitt's rule gave distances, Hubble and Humason found the pattern, and Lemaître worked out what it meant.",
+       "outcome": 0
+      },
+      {
+       "t": "truefalse",
+       "p": "Before 1998 astronomers expected the expansion to be slowing down.",
+       "a": true,
+       "why": "True. Gravity pulls all matter together, so it should act as a brake on the expansion.",
+       "outcome": 1
+      },
+      {
+       "t": "mcq",
+       "p": "What did the two teams of 1998 find about far supernovae?",
+       "opts": [
+        "They were all the same distance away",
+        "They were brighter than expected",
+        "They had stopped exploding",
+        "They were dimmer than a slowing universe allows"
+       ],
+       "a": 3,
+       "why": "Dim supernovae meant far galaxies. The teams ruled out dust and faulty cameras. The expansion is speeding up.",
+       "outcome": 1
+      },
+      {
+       "t": "fill",
+       "p": "A white dwarf that reaches about 1.4 times the Sun's mass explodes as a ____.",
+       "a": [
+        "supernova"
+       ],
+       "why": "The limit is always the same, so these explosions are nearly equally bright.",
+       "outcome": 1
+      },
+      {
+       "t": "sort",
+       "p": "Sort each description into what it is.",
+       "cats": [
+        "Ordinary matter",
+        "Dark matter",
+        "Dark energy"
+       ],
+       "items": [
+        [
+         "A star",
+         "Ordinary matter"
+        ],
+        [
+         "Unseen stuff that adds gravity to galaxies",
+         "Dark matter"
+        ],
+        [
+         "The name for whatever speeds up the expansion",
+         "Dark energy"
+        ],
+        [
+         "A rock",
+         "Ordinary matter"
+        ]
+       ],
+       "a": "as given",
+       "why": "Ordinary matter is about 5 parts in 100. Dark matter pulls things together, and dark energy drives the expansion faster.",
+       "outcome": 2
+      },
+      {
+       "t": "count",
+       "p": "Light from a galaxy took 3 thousand million years to reach us. How many crore years is that?",
+       "a": 300,
+       "why": "A thousand million is 100 crore, so 3 thousand million is 300 crore.",
+       "outcome": 0
+      },
+      {
+       "t": "write",
+       "p": "Explain in two sentences why heat from a cup of tea never gathers back by itself.",
+       "lines": 3,
+       "a": "Answers vary. Heat flows from hotter things to cooler things until both are at the same temperature. It does not flow the other way by itself.",
+       "why": "This spreading out is the rule Kelvin applied to the whole universe in 1852.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Which ending leaves the galaxies dark but tears nothing apart?",
+       "opts": [
+        "The big rip",
+        "The heat death, or big freeze",
+        "The big crunch",
+        "The bounce"
+       ],
+       "a": 1,
+       "why": "A steady push gives an expansion that goes on for ever. Stars run out of fuel and everything cools. Nothing is torn.",
+       "outcome": 3
+      },
+      {
+       "t": "label",
+       "p": "Draw the Sun today, as a red giant and as a white dwarf. Label each stage.",
+       "a": "Three pictures in a row: a small yellow Sun, a huge red giant with Mercury and Venus inside it, and a tiny white dwarf. Each is labelled.",
+       "why": "The Sun will swell in about 5 thousand million years and end as a white dwarf.",
+       "outcome": 5
+      },
+      {
+       "t": "draw",
+       "p": "Draw the three endings as three small pictures in a row, with a label under each.",
+       "a": "Cold and empty galaxies for the heat death, a galaxy pulled into threads for the big rip, and galaxies crowded together for the big crunch.",
+       "why": "Each ending does something different to galaxies, stars and atoms.",
+       "outcome": 3
+      },
+      {
+       "t": "perspective",
+       "p": "Does the rule that heat spreads out apply to the whole universe?",
+       "views": [
+        {
+         "who": "William Thomson, Lord Kelvin, in 1852",
+         "says": "Heat always spreads out, so a universe running on heat is slowly evening out."
+        },
+        {
+         "who": "Max Planck and some later physicists",
+         "says": "The rule is well tested for a closed box. The universe has no walls and is growing, so it may not be one box."
+        }
+       ],
+       "ask": "Which view do you find stronger, and what would you want to find out?",
+       "a": "Answers vary. A good answer names what the rule is tested on and asks whether the whole universe is like a closed box.",
+       "why": "Both views are careful. The question is whether a rule tested in a box holds for everything.",
+       "outcome": 3
+      }
+     ]
+    },
+    {
+     "id": "ws-stretch",
+     "title": "How the universe might end (stretch)",
+     "tier": "stretch",
+     "mins": 30,
+     "context": "This sheet works with dark matter and dark energy, the three endings in order, and how sure a result must be.",
+     "items": [
+      {
+       "t": "mcq",
+       "p": "Vera Rubin measured stars in the outer parts of galaxies. What did she find?",
+       "opts": [
+        "They move so fast that unseen matter must add gravity",
+        "They move far slower than expected",
+        "They do not move at all",
+        "They move in one direction only"
+       ],
+       "a": 0,
+       "why": "The stars move so fast that the galaxies ought to fly apart. Unseen matter, called dark matter, must be adding gravity to hold them in.",
+       "outcome": 2
+      },
+      {
+       "t": "truefalse",
+       "p": "Scientists have shown that dark energy is a constant energy of empty space.",
+       "a": false,
+       "why": "False. Nobody knows what dark energy is. One idea is a constant energy, and another is something whose strength changes with time.",
+       "outcome": 2
+      },
+      {
+       "t": "fill",
+       "p": "The heat death is also called the big ____.",
+       "a": [
+        "freeze"
+       ],
+       "why": "The expansion goes on for ever and everything evens out at one very low temperature.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "In the big rip worked example, which of these comes apart first?",
+       "opts": [
+        "Our own Sun",
+        "Atoms",
+        "The Earth",
+        "Groups of galaxies"
+       ],
+       "a": 3,
+       "why": "The loosest and largest things come apart first, about a thousand million years before the end. Atoms go last.",
+       "outcome": 3
+      },
+      {
+       "t": "order",
+       "p": "Put these in the order they come apart in the big rip example.",
+       "a": [
+        "Groups of galaxies",
+        "Our own galaxy",
+        "The planets leave the Sun",
+        "The Earth",
+        "Atoms"
+       ],
+       "why": "The push beats the weakest hold first and the strongest last: groups, then our galaxy, then the planets, then the Earth, then atoms.",
+       "outcome": 3
+      },
+      {
+       "t": "sort",
+       "p": "Sort each statement by the ending it describes.",
+       "cats": [
+        "Heat death",
+        "Big rip",
+        "Big crunch"
+       ],
+       "items": [
+        [
+         "Stars run out of fuel and the galaxies go dark",
+         "Heat death"
+        ],
+        [
+         "Atoms are pulled apart in the last instant",
+         "Big rip"
+        ],
+        [
+         "The universe grows smaller, denser and hotter",
+         "Big crunch"
+        ],
+        [
+         "The push of dark energy grows stronger without limit",
+         "Big rip"
+        ],
+        [
+         "The push stays the same for ever",
+         "Heat death"
+        ]
+       ],
+       "a": "as given",
+       "why": "Each ending follows from what the push does as the universe grows.",
+       "outcome": 3
+      },
+      {
+       "t": "match",
+       "p": "Match each possible change in the push to the ending it gives.",
+       "pairs": [
+        [
+         "The push stays the same",
+         "Heat death"
+        ],
+        [
+         "The push grows stronger",
+         "Big rip"
+        ],
+        [
+         "The push fades and turns into a pull",
+         "Big crunch"
+        ]
+       ],
+       "a": "as given",
+       "why": "The three endings are three answers to one question: how the push changes as the universe grows.",
+       "outcome": 4
+      },
+      {
+       "t": "mcq",
+       "p": "Astronomers measure the push in three ways. Which is one of them?",
+       "opts": [
+        "Counting the planets in our galaxy",
+        "Maps of millions of galaxies",
+        "Weighing the Moon",
+        "Timing the tides"
+       ],
+       "a": 1,
+       "why": "They use supernovae, the oldest light in the universe, and maps of millions of galaxies. Each can go wrong in its own way, so each checks the others.",
+       "outcome": 4
+      },
+      {
+       "t": "count",
+       "p": "At 3 sigma, chance gives such a result about once in 700 tries. About how many times in 2,100 tries?",
+       "a": 3,
+       "why": "2,100 divided by 700 is 3. So even a 3 sigma result can come from chance a few times.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "A result at 6 sigma can still be wrong because of a fault in the equipment.",
+       "a": true,
+       "why": "True. In 2011 a 6 sigma report of faster-than-light travel came from a loose cable. Sigma guards against chance, not against faults.",
+       "outcome": 6
+      },
+      {
+       "t": "write",
+       "p": "A survey reports a result at 3.5 sigma. In two sentences, say what you would tell a friend.",
+       "lines": 3,
+       "a": "Answers vary. It is a hint and not yet a discovery. Hints at this strength have faded before, so we wait for five sigma from more than one experiment.",
+       "why": "The careful answer says what was measured and how sure the team is.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Could thinking beings last for ever in a cooling universe?",
+       "views": [
+        {
+         "who": "Freeman Dyson, in 1979",
+         "says": "They could, by thinking ever more slowly and resting longer between thoughts."
+        },
+        {
+         "who": "Lawrence Krauss and Glenn Starkman, in 2000",
+         "says": "In a universe that is speeding up, each being can reach only a limited store of energy, and it must run out."
+        }
+       ],
+       "ask": "Which view do you find stronger, and what would you want to know?",
+       "a": "Answers vary. A good answer asks how much energy a being could reach, and whether the speeding up continues.",
+       "why": "Both views are careful sums. They differ on what the speeding up does to the energy that is within reach.",
+       "outcome": 3
+      },
+      {
+       "t": "mcq",
+       "p": "Why do most physicists think the big rip is very unlikely?",
+       "opts": [
+        "Newton ruled it out long ago",
+        "It needs the Sun to explode",
+        "It needs a push that breaks rules every other known energy obeys",
+        "It needs the universe to be very hot"
+       ],
+       "a": 2,
+       "why": "A push that grows without limit would break rules that every other known kind of energy obeys. Today's measurements do not call for it.",
+       "outcome": 3
+      },
+      {
+       "t": "draw",
+       "p": "Draw the big rip in four frames: groups of galaxies, our galaxy, the planets, and atoms.",
+       "a": "Four frames in order, each showing a thing being pulled apart: first groups of galaxies, then our own galaxy, then the planets leaving the Sun, and last atoms.",
+       "why": "The largest and loosest things come apart first and the smallest last.",
+       "outcome": 3
+      },
+      {
+       "t": "odd",
+       "p": "Which is the odd one out? Heat death, big rip, big crunch, kalpa.",
+       "a": "Kalpa",
+       "why": "The first three are possible futures that follow from what dark energy does. A kalpa is a span of time from Indian traditions.",
+       "outcome": 7
+      }
+     ]
+    },
+    {
+     "id": "ws-challenge",
+     "title": "How the universe might end (challenge)",
+     "tier": "challenge",
+     "mins": 35,
+     "context": "This sheet weighs traditions and rival theories, sorts claims by how sure we can be, and asks what may never be settled.",
+     "items": [
+      {
+       "t": "write",
+       "p": "Explain in two sentences why a bounce would be very hard to test.",
+       "lines": 3,
+       "a": "Answers vary. A bounce would wipe out almost every trace of what came before. So no measurement today can show whether it happened.",
+       "why": "An idea that leaves no trace we can measure may be impossible to test.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "In the 1930s Richard Tolman found a difficulty with a universe that repeats. What was it?",
+       "opts": [
+        "The crunch would be cold",
+        "The universe would run out of galaxies",
+        "Gravity would stop working",
+        "Heat from each cycle would make the next cycle longer"
+       ],
+       "a": 3,
+       "why": "Heat left over from each cycle would be carried into the next. So each cycle would last longer than the one before.",
+       "outcome": 3
+      },
+      {
+       "t": "truefalse",
+       "p": "The old Indian, Jain, Buddhist and Greek accounts of returning ages were built from telescope measurements.",
+       "a": false,
+       "why": "False. None of these accounts was built from measurements. They asked the same question and were at ease with immense spans of time.",
+       "outcome": 7
+      },
+      {
+       "t": "fill",
+       "p": "In the Puranic count, a thousand great ages make one ____.",
+       "a": [
+        "kalpa"
+       ],
+       "why": "A kalpa is about 4.32 thousand million years. At its end the worlds are said to dissolve and form again.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "The Nasadiya Sukta, a very old hymn, wonders about how things began. What does it do?",
+       "opts": [
+        "It gives a measured age of the universe",
+        "It asks the question and does not claim an answer",
+        "It describes the big rip",
+        "It says nobody should ask"
+       ],
+       "a": 1,
+       "why": "Its last lines say that the highest watcher may know how things arose, or may not know either. It is an early example of saying 'who really knows?'.",
+       "outcome": 7
+      },
+      {
+       "t": "perspective",
+       "p": "Was the steady state theory a good idea?",
+       "views": [
+        {
+         "who": "Jayant Narlikar, working in India from 1972",
+         "says": "The evidence does not rule out a universe with no first day and no last. A science is healthier when a few people keep testing the accepted view."
+        },
+        {
+         "who": "Most cosmologists today",
+         "says": "The glow left from the beginning, and the way far galaxies look younger than near ones, fit a universe that has changed over time."
+        }
+       ],
+       "ask": "What would you want to know before choosing?",
+       "a": "Answers vary. A good answer asks what the steady state predicted, which finding it missed, and why a few people still test it.",
+       "why": "A theory can be set aside by evidence and still teach people to test the accepted view.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Which finding in 1965 led most cosmologists to set the steady state theory aside?",
+       "opts": [
+        "Leavitt's rule for Cepheid stars",
+        "The discovery of dark energy",
+        "A faint glow of radio waves from every part of the sky",
+        "The first sign of a changing push"
+       ],
+       "a": 2,
+       "why": "The glow is the cooled light of a hot, dense beginning, which the steady state theory had not predicted.",
+       "outcome": 6
+      },
+      {
+       "t": "sort",
+       "p": "Sort each claim into the box it belongs in.",
+       "cats": [
+        "Measured",
+        "Best guess",
+        "Cannot be measured"
+       ],
+       "items": [
+        [
+         "The universe is about 13.8 thousand million years old",
+         "Measured"
+        ],
+        [
+         "Dark energy is a constant energy of empty space",
+         "Best guess"
+        ],
+        [
+         "Another universe exists beyond ours",
+         "Cannot be measured"
+        ],
+        [
+         "The Sun will swell in about 5 thousand million years",
+         "Best guess"
+        ],
+        [
+         "The expansion is speeding up",
+         "Measured"
+        ]
+       ],
+       "a": "as given",
+       "why": "Noticing what a claim rests on is the main habit of this lesson.",
+       "outcome": 6
+      },
+      {
+       "t": "mcq",
+       "p": "Why is the multiverse not yet counted as a finding?",
+       "opts": [
+        "No measurement has been proposed that could show another universe",
+        "Nobody has thought of it",
+        "It was disproved in 2011",
+        "It needs more telescopes in India"
+       ],
+       "a": 0,
+       "why": "The idea follows from some theories, but nobody has proposed a measurement that could show another universe. It belongs in a different box from the three endings.",
+       "outcome": 6
+      },
+      {
+       "t": "perspective",
+       "p": "Should the multiverse be called science?",
+       "views": [
+        {
+         "who": "Andrei Linde and Alexander Vilenkin, and researchers such as Max Tegmark",
+         "says": "Our best theory of the early universe keeps producing other universes. It would be dishonest to keep the parts we like and ignore the rest."
+        },
+        {
+         "who": "Critics such as Paul Steinhardt, George Ellis and Sabine Hossenfelder",
+         "says": "A theory that allows every outcome somewhere forbids nothing. No measurement could count against it, so it is not yet science."
+        }
+       ],
+       "ask": "Which view do you find stronger, and what would change your mind?",
+       "a": "Answers vary. A good answer asks for a measurement that could show another universe, or for a prediction that could be wrong.",
+       "why": "Both sides agree that nobody has measured another universe. They differ on whether an idea that cannot be tested belongs in science.",
+       "outcome": 6
+      },
+      {
+       "t": "truefalse",
+       "p": "With a big enough telescope we could see the whole universe.",
+       "a": false,
+       "why": "False. We see only the part whose light has had time to reach us. Nobody knows how much lies beyond.",
+       "outcome": 7
+      },
+      {
+       "t": "count",
+       "p": "In about 100 thousand million years the far galaxies will be out of reach. How many crore years is that?",
+       "a": 10000,
+       "why": "A thousand million is 100 crore, so 100 thousand million is 100 times 100 crore, which is 10,000 crore years.",
+       "outcome": 7
+      },
+      {
+       "t": "write",
+       "p": "Give one reason why 'never' is a risky word to use about what science can find out.",
+       "lines": 3,
+       "a": "Answers vary. In 1900 nobody could say what the stars are made of or how old the universe is. Both are now measured.",
+       "why": "Some questions that once seemed out of reach have been answered, though others may stay open.",
+       "outcome": 7
+      },
+      {
+       "t": "match",
+       "p": "Match each thinker to what they held.",
+       "pairs": [
+        [
+         "Karl Popper",
+         "A claim is science only if some observation could prove it false"
+        ],
+        [
+         "Zhuangzi",
+         "Knowing how small one's view is counts as knowledge"
+        ],
+        [
+         "Many working cosmologists",
+         "Questions once out of reach, such as the age, are now measured"
+        ]
+       ],
+       "a": "as given",
+       "why": "These views differ on whether some questions about the universe can ever be settled from inside it.",
+       "outcome": 7
+      },
+      {
+       "t": "mcq",
+       "p": "Which Indian scientist built the Ooty Radio Telescope in 1970?",
+       "opts": [
+        "Annapurni Subramaniam",
+        "Amal Kumar Raychaudhuri",
+        "Jayant Narlikar",
+        "Govind Swarup"
+       ],
+       "a": 3,
+       "why": "Govind Swarup built the Ooty Radio Telescope and then led the building of the Giant Metrewave Radio Telescope near Pune.",
+       "outcome": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.0",
+   "value": {
+    "id": "a1",
+    "title": "Measured, Best Guess, or Cannot Be Measured?",
+    "mins": 25,
+    "days": 1,
+    "context": "In this activity you write fourteen statements from this lesson on cards and sort them into three piles. One pile is measured, one is a best guess, and one cannot be measured by anybody. Then you add, on the back of each card in the middle pile, what measurement would move the card to the first pile.",
+    "materials": [
+     {
+      "item": "small cards or paper slips",
+      "qty": 14
+     },
+     {
+      "item": "a pen",
+      "qty": 1
+     },
+     {
+      "item": "three sheets of paper for pile labels",
+      "qty": 3
+     }
+    ],
+    "record": "Keep the three piles in an envelope. Write on each middle card what would move it.",
+    "setup": [
+     {
+      "caption": "1. Write one statement on each card, from the list the grown-up reads out in step 1.",
+      "art": "Fourteen paper slips laid out on a floor mat with short sentences written on them."
+     },
+     {
+      "caption": "2. Label three sheets: measured, best guess, and cannot be measured.",
+      "art": "Three labelled sheets of paper spread apart on the floor."
+     }
+    ],
+    "flow": [
+     {
+      "id": "s1",
+      "mins": 8,
+      "context": "This is the first step of the sorting. You place the easy cards.",
+      "do": "Read each card and put it on one of the three sheets. Start with the ones you are sure about.",
+      "say": "The age of the universe is measured. The big rip timeline is a worked example, so it is a best guess.",
+      "kid": "Sort the cards you are sure about.",
+      "parent": "Read out these 14 statements for the cards. Measured: the universe is about 13.8 thousand million years old; the expansion is speeding up; ordinary matter is about 5 parts in 100 of the universe; far galaxies' light is stretched, and more for farther ones; Andromeda is moving towards us. Best guess: the Sun will swell in about 5 thousand million years; the universe will thin out and go cold; dark energy is a steady push; dark energy is weakening (a hint at 3 to 4 sigma); the big rip timeline of 22 thousand million years (a worked example); the last new stars form in roughly a lakh crore years. Cannot be measured: other universes exist; a bounce happened before our beginning."
+     },
+     {
+      "id": "s2",
+      "mins": 10,
+      "context": "Now you argue over the hard ones.",
+      "do": "Take the cards you are unsure about and argue each one with whoever is helping you. Place it only when you agree.",
+      "say": "Say which pile you would put it in, and what you would need to be sure.",
+      "kid": "Place the hard cards one by one.",
+      "ask": [
+       {
+        "q": "Which pile does a bounce belong in?",
+        "good": [
+         "Cannot be measured, because nobody has suggested a test for it."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "mins": 7,
+      "context": "Last, you write what would move a card.",
+      "do": "On the back of every middle card, write the one measurement that would move it to the measured pile.",
+      "say": "If you cannot name a measurement, the card may belong in the third pile.",
+      "kid": "Write on the back of each middle card.",
+      "check": {
+       "t": "mcq",
+       "q": "Where does the claim that dark energy is weakening belong?",
+       "options": [
+        "Best guess, because the hint is below five sigma",
+        "Measured, because a survey reported it",
+        "Cannot be measured at all"
+       ],
+       "a": 0,
+       "why": "A result below the five sigma mark is a hint and not a finding."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "projects.0",
+   "value": {
+    "id": "p1",
+    "title": "Five Days of a Cooling Cup",
+    "days": 5,
+    "mins": 80,
+    "context": "Kelvin's heat death does not come from a telescope. It comes from something you can watch in a cup: heat always spreads out into its surroundings, and never gathers itself back. In this project you follow a warm cup and a cold one in different places for five days. You draw all the curves on one grid. Then you see what every one of them has in common.",
+    "materials": [
+     {
+      "item": "a kitchen thermometer",
+      "qty": 1,
+      "buy": "b-thermometer"
+     },
+     {
+      "item": "two steel tumblers of the same size",
+      "qty": 2
+     },
+     {
+      "item": "a clock or phone timer",
+      "qty": 1
+     },
+     {
+      "item": "a squared exercise book for the readings and the graph",
+      "qty": 1,
+      "buy": "b-squared"
+     },
+     {
+      "item": "a thin cotton towel",
+      "qty": 1
+     }
+    ],
+    "schedule": [
+     {
+      "day": 1,
+      "mins": 25,
+      "what": "Take readings of a warm cup in an ordinary room every two minutes for twenty minutes."
+     },
+     {
+      "day": 2,
+      "mins": 15,
+      "what": "Do the same with the cup in the sunniest spot you have."
+     },
+     {
+      "day": 3,
+      "mins": 15,
+      "what": "Do the same with the cup wrapped in a towel."
+     },
+     {
+      "day": 4,
+      "mins": 15,
+      "what": "Start with a cold cup from the fridge and follow it in the same room."
+     },
+     {
+      "day": 5,
+      "mins": 10,
+      "what": "Draw all four runs on one grid and write what they share."
+     }
+    ],
+    "record": "A table for each day, with a row every two minutes: the time and the temperature in degrees. Write the room's temperature at the start of every run. Then one graph with minutes along the bottom, temperature up the side, and all four runs on it. At the end, write one line about what every curve was heading towards.",
+    "setup": [
+     {
+      "art": "A steel tumbler of warm water on a table with a thermometer in it and a clock beside it.",
+      "caption": "1. Put the thermometer in the cup and read it every two minutes."
+     },
+     {
+      "art": "Three tumblers in three places: a shaded table, a sunny window ledge and one wrapped in a towel.",
+      "caption": "2. Each day, change only where the cup is or what is around it."
+     },
+     {
+      "art": "A squared page with four curves drawn on one grid, all flattening towards a line marked 'room'.",
+      "caption": "3. Day 5: put all four runs on one grid and look at where they end."
+     }
+    ],
+    "flow": [
+     {
+      "id": "p1s1",
+      "mins": 25,
+      "context": "Day 1",
+      "do": "1. Fill one tumbler with comfortably warm tap water. 2. Read the room's temperature with the thermometer first and write it down. 3. Put the thermometer in the cup and write a reading every two minutes for twenty minutes. 4. Do not stir and do not move the cup.",
+      "say": "Read it every two minutes without moving the cup. Write the room's temperature at the top of the page.",
+      "kid": "Fill the cup with warm tap water. Read the thermometer every two minutes for twenty minutes.",
+      "ask": [
+       {
+        "q": "Guess what the water will be doing after an hour, and why.",
+        "good": [
+         "It will be the same as the room.",
+         "It will stop changing once it matches the room."
+        ]
+       }
+      ],
+      "parent": "Tap water that is comfortably warm on the wrist is warm enough. If the tap gives only cool water, fill a bottle and leave it in a sunny spot for an hour first. There is no need for anything warmer."
+     },
+     {
+      "id": "p1s2",
+      "mins": 15,
+      "context": "Day 2",
+      "do": "1. Fill the cup the same way, from the same tap. 2. Put it in the sunniest place you have. 3. Read the room's temperature there first. 4. Take readings every two minutes for twenty minutes.",
+      "say": "Same water, different place. The sun makes this the hardest run for our rule.",
+      "kid": "Same warm water, but put the cup in the sun. Read it every two minutes.",
+      "ask": [
+       {
+        "q": "If the sun is shining on it, could the cup get hotter by itself?",
+        "good": [
+         "Not by itself, because the heat comes from the sun.",
+         "Heat can only arrive from something hotter."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p1s3",
+      "mins": 15,
+      "context": "Day 3",
+      "do": "1. Fill the cup the same way. 2. Wrap it in a thin cotton towel, leaving the top open for the thermometer. 3. Read the room's temperature. 4. Take readings every two minutes for twenty minutes.",
+      "say": "The towel slows the spreading down. Watch whether it stops it or only delays it.",
+      "kid": "Wrap the cup in a towel. Read every two minutes. Does the towel stop the cooling, or slow it?"
+     },
+     {
+      "id": "p1s4",
+      "mins": 15,
+      "context": "Day 4",
+      "do": "1. Put a tumbler of water in the fridge for an hour. 2. Bring it out, read the room's temperature, and put the thermometer in. 3. Take readings every two minutes for twenty minutes. 4. Write which way the numbers go.",
+      "say": "This time the cup starts cold. Watch which way it goes, and what it is heading for.",
+      "kid": "Start with a cold cup. Read every two minutes. Which way do the numbers go?",
+      "ask": [
+       {
+        "q": "The warm cup fell and the cold cup rose. What are they both heading for?",
+        "good": [
+         "The temperature of the room.",
+         "Both end up the same as everything around them."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "p1s5",
+      "mins": 10,
+      "context": "Day 5",
+      "do": "1. Draw one grid, with minutes along the bottom and temperature up the side. 2. Draw a line across it for the room's temperature. 3. Put all four runs on the grid in different colours. 4. Write three lines: what every curve did, what no curve ever did, and what that has to do with an ending for the whole universe.",
+      "say": "Four runs, one grid. Then say what none of them ever did, and why that matters so much.",
+      "kid": "Draw all four runs on one grid. What did they all do? What did none of them do?",
+      "ask": [
+       {
+        "q": "Kelvin said this rule holds everywhere. Planck doubted that the whole universe can be treated as one closed box. Which does your cup settle?",
+        "good": [
+         "Neither, because a cup is not the universe.",
+         "It shows the rule in a room, not in everything at once."
+        ]
+       }
+      ]
+     }
+    ],
+    "safety": "Use water that is comfortably warm to the wrist, not hotter. Fill the tumbler at the tap with a grown-up nearby. No kettle and no hot water."
+   }
+  },
+  {
+   "op": "set",
+   "path": "games.0",
+   "value": {
+    "id": "g1",
+    "title": "Which Ending? A card game about one number",
+    "mins": 20,
+    "players": [
+     "with a parent",
+     "with friends",
+     "with the family"
+    ],
+    "context": "Sixteen cards each give one fact about the push between the galaxies, or one measurement. Players read a card and say which of the three endings it points to, or that it points to none. The point of the game is that every card comes back to the same question.",
+    "setup": [
+     {
+      "caption": "1. Write or print the 16 cards and four labels: thins out, tears apart, falls back together, tells you nothing.",
+      "art": "Sixteen cards in a pile beside four paper labels laid out on a mat."
+     },
+     {
+      "caption": "2. Take turns to read a card aloud, place it under a label, and give your reason before turning it over.",
+      "art": "A girl placing a card under the label that reads falls back together."
+     }
+    ],
+    "printables": [
+     {
+      "kind": "cards",
+      "title": "16 two-sided cards: the clue on the front, the answer on the back",
+      "items": [
+       {
+        "f": "The push stays exactly the same for ever.",
+        "b": "Thins out. The gaps keep growing at a steady rate, the stars go out, and nothing is torn."
+       },
+       {
+        "f": "The push grows stronger every thousand million years.",
+        "b": "Tears apart. Once the push beats the pull holding something together, that thing comes apart."
+       },
+       {
+        "f": "The push fades away to nothing, then turns into a pull.",
+        "b": "Falls back together. Gravity takes over and the gaps shrink."
+       },
+       {
+        "f": "A survey finds a hint of a changing push at 3 sigma.",
+        "b": "Tells you nothing yet. That strength of hint has faded before, so nobody may build on it."
+       },
+       {
+        "f": "Two teams measure 50 supernovae and both find the expansion speeding up.",
+        "b": "Tells you nothing about the ending on its own, because all three endings start with a speeding up."
+       },
+       {
+        "f": "Our own galaxy and Andromeda are moving towards each other.",
+        "b": "Tells you nothing. Bound pairs are held by their own pull and never took part in the growing gaps."
+       },
+       {
+        "f": "The push weakens slowly but never turns into a pull.",
+        "b": "Thins out. A weaker push still lets the gaps grow, so everything still spreads and cools."
+       },
+       {
+        "f": "In a worked example the last atoms come apart 22 thousand million years from now.",
+        "b": "Tears apart. That is the timeline Caldwell and his colleagues worked out in 2003."
+       },
+       {
+        "f": "Heat keeps spreading out and never gathers back by itself.",
+        "b": "Thins out. This was Kelvin's argument in 1852, before anybody measured the galaxies."
+       },
+       {
+        "f": "The Sun swells and swallows Mercury and Venus.",
+        "b": "Tells you nothing about the universe. This is our own star's ending, about 5 thousand million years away."
+       },
+       {
+        "f": "Every group of galaxies comes apart a thousand million years before the end.",
+        "b": "Tears apart. The largest bound things lose first in that ending."
+       },
+       {
+        "f": "Astronomers measure the same push in three different ways and all three agree.",
+        "b": "Tells you nothing about which ending, but it makes the measurement itself much harder to doubt."
+       },
+       {
+        "f": "The gaps stop growing, hold still, and then start to shrink.",
+        "b": "Falls back together. A turning point like that is the start of the crunch."
+       },
+       {
+        "f": "Somebody argues that another universe exists beyond ours.",
+        "b": "Tells you nothing. No measurement of another universe has been proposed."
+       },
+       {
+        "f": "Star making in galaxies has slowed to a small part of its old rate.",
+        "b": "Thins out. This is already happening, whichever ending comes later."
+       },
+       {
+        "f": "A result passes five sigma and other teams repeat it.",
+        "b": "Tells you nothing by itself, but that is what it takes before an ending can be called likely."
+       }
+      ]
+     }
+    ],
+    "rules": [
+     "Read the front of the card aloud before anybody places it.",
+     "Say your reason before you turn the card over. A right answer with no reason scores nothing.",
+     "One point for the right label with a reason. One extra point if you also say what measurement would prove it.",
+     "If two players disagree, both give reasons and the rest of the table votes."
+    ],
+    "flow": [
+     {
+      "id": "s1",
+      "mins": 3,
+      "context": "This is the first step of the game. Everyone learns the four labels.",
+      "do": "1. Lay out the four labels. 2. Do the first card together as an example.",
+      "say": "The fourth label matters most. Plenty of true facts decide nothing.",
+      "kid": "Learn the four labels."
+     },
+     {
+      "id": "s2",
+      "mins": 12,
+      "context": "Now you play the round.",
+      "do": "1. Take turns to read, reason and place. 2. Turn each card over and check.",
+      "say": "Keep a tally on paper so the extra points are not forgotten.",
+      "kid": "Play through all sixteen cards.",
+      "check": {
+       "t": "mcq",
+       "q": "A result reaches 3 sigma. Which label?",
+       "options": [
+        "Tears apart",
+        "Thins out",
+        "Tells you nothing yet"
+       ],
+       "a": 2,
+       "why": "Below five sigma, a result is a hint that may still fade."
+      }
+     },
+     {
+      "id": "s3",
+      "mins": 5,
+      "context": "Last, you pick the hardest card.",
+      "do": "1. Each player picks the card that fooled them most. 2. Say in one sentence why it fooled you.",
+      "say": "The cards that fool people are usually the true ones that decide nothing.",
+      "kid": "Say which card fooled you."
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why did the dots on the paper strip never move along the paper?",
+     "a": "The paper between them did all the stretching."
+    },
+    {
+     "j": "What did the astronomer say about the universe ending in ice?",
+     "a": "Give me another thousand million years and I will tell you."
+    },
+    {
+     "j": "Why is dark energy such a bad name?",
+     "a": "Because nobody knows the dark part or the energy part."
+    },
+    {
+     "j": "What is a physicist's favourite number?",
+     "a": "Five. Anything less and the paper waits."
+    },
+    {
+     "j": "How long is a thousand million years?",
+     "a": "About twelve million long lives, one after another, with no tea break."
+    },
+    {
+     "j": "Why should you drink your tea before reading about the heat death?",
+     "a": "By the time you finish the page, it will be at room temperature."
+    },
+    {
+     "j": "Why did the physicist bring a ruler to the lecture on the big rip?",
+     "a": "To measure how fast the gaps were growing."
+    },
+    {
+     "j": "How do you know a headline about space is honest?",
+     "a": "It has the word maybe in it before the exciting part."
+    },
+    {
+     "j": "Where is the centre of the expansion of the universe?",
+     "a": "Everywhere you stand, and nowhere in particular."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup",
+   "value": [
+    {
+     "q": "Does anything you know of ever get hotter on its own, with nothing warming it?",
+     "a": "No. Heat spreads out, which is the whole of Kelvin's argument."
+    },
+    {
+     "q": "If every house on a street moved away from yours, would that make your house the centre of the street?",
+     "a": "No. Every house would see the same thing."
+    },
+    {
+     "q": "How sure would you need to be before telling a friend something frightening?",
+     "a": "Answers vary. Physicists picked five sigma for exactly this reason."
+    },
+    {
+     "q": "What is the longest time you can imagine clearly?",
+     "a": "Answers vary. Most people stop somewhere near a human lifetime."
+    },
+    {
+     "q": "Guess how old the universe is.",
+     "a": "About 13.8 thousand million years, measured from the oldest light."
+    },
+    {
+     "q": "If the expansion is speeding up, what is pushing it?",
+     "a": "Nobody knows. That is what the name dark energy stands for."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids",
+   "value": [
+    "If you had the telescope for five years, what would you point it at?",
+    "Which of the three endings do you find most interesting to wonder about, and why?",
+    "How sure would somebody have to be before you believed them about the end of the universe?",
+    "Henrietta Leavitt's rule made far distances measurable, and she never won a Nobel Prize. Who else deserves credit when a big discovery is made?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "cards_mins",
+   "value": 26
+  }
+ ]
+}

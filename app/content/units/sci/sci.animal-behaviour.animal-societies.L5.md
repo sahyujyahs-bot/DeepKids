@@ -8,7 +8,7 @@
 ## Learning outcomes
 0. You will be able to say what a rank order is, and why a settled rank order means fewer fights.
 1. You will find out why giving way is different from leading, and how relatives can lift a small animal's rank.
-2. You will be able to describe six societies with mothers and grandmothers at the centre, and say what science does not yet know about them.
+2. You will be able to describe societies led by mothers and grandmothers, such as elephants and orcas, and say what is not yet known.
 3. You will be able to explain when a territory is worth guarding, by weighing what the owner gains against what guarding costs.
 4. You will be able to use the hawk and dove game to show why the best plan depends on what the others do.
 5. You will be able to use Hamilton's rule to work out when helping a relative pays.
@@ -41,7 +41,7 @@
 **Definition:** A society is a group of animals of one kind who live together for a long time. The members can tell one another apart, and act differently towards different members.
 
 A crowd is not a society. Moths around a street lamp have come to the same light, and each one would be there alone too. A society is different. The members stay together for months or years. Each can tell the others apart, and each treats a mother, a friend and a stranger differently. Bonnet macaques on a temple wall in Mysuru are a society. So are elephants in Mudumalai, street dogs in one lane, and the people in your building. Living together brings gains, such as more eyes to spot a leopard. Living together also brings a daily problem. The members keep wanting the same fruit and the same shade.
-- e.g. A troop of bonnet macaques may hold 20 to 30 monkeys who have known one another since birth.
+- e.g. A troop of bonnet macaques may hold about 20 to 30 monkeys who have known one another since birth.
 - e.g. Street dogs in one lane rest, walk and bark together, and each dog knows who belongs to the lane.
 - e.g. Pigeons pecking at spilled grain have only come to the same food. They are a crowd, not a society.
 ### A rank order is the pattern of who gives way to whom · *defined*
@@ -67,19 +67,19 @@ Fighting is costly. A torn wing or a bitten leg can mean no food for days. If ev
 
 People often think the animal of highest rank must decide everything. Careful watching shows two separate things. One is who steps back at a fruit tree. The other is who the group follows when it moves. In 2015 Ariana Strandburg-Peshkin and her team put GPS collars on wild olive baboons in Kenya. A collar records where a baboon is, second by second. The troop did not simply follow the male of highest rank. When several baboons set off the same way, the rest went with them. The larger number decided. So a baboon can be first at the fruit and still follow others to the next tree.
 - e.g. A big male baboon may take the best seat under a tree, and then walk behind three females who have set off for water.
-- e.g. In an elephant family, an old mother chooses the path. She does not push the others away from food.
-- e.g. In a pack of wild dogs, the dholes of Nagarahole or Bandipur, scientists still cannot say for sure who chooses when a hunt begins.
+- e.g. In an elephant family, an old mother often chooses the path, and the family follows her.
+- e.g. Researchers who follow wild dogs such as the dholes of Nagarahole or Bandipur are still learning how a pack decides when a hunt begins.
 - **Ariana Strandburg-Peshkin and her team, 2015:** Their GPS tracks showed that baboons moved by something like a majority, whatever the rank of those who set off first.
 - **Researchers who study mountain gorillas:** In gorilla groups one large male, the silverback, does seem to choose most of the group's movements. So the answer differs between kinds of animals.
 ### Rank can come from who stands behind you · *defined*
 **Definition:** In many monkeys and in spotted hyenas, a female takes a rank close to her mother's. She holds that rank because her mother and other relatives support her in quarrels.
 
-What decides rank? In some animals the answer is size or age. In many others it is company. In bonnet macaques, females stay all their lives in the troop where they were born. Mothers, daughters, sisters and aunts live side by side. When a young female is threatened, these relatives rush to her side. So the others learn to step back for her, however small she is. She ends up with a rank just below her mother's. Scientists call this rank that runs in families. Most males leave the troop they were born in. Each has to find friends and a place in a new troop. Anindya Sinha of Bengaluru has studied wild bonnet macaques for many years.
-- e.g. A two-year-old macaque daughter of a high-ranking mother can make a much bigger young male step aside.
+What decides rank? In some animals the answer is size or age. In many others it is company. In bonnet macaques, females stay all their lives in the troop where they were born. Mothers, daughters, sisters and aunts live side by side. When a young female is threatened, these relatives rush to her side. So the others learn to step back for her, however small she is. She usually ends up with a rank just below her mother's. Scientists call this rank that runs in families. Most males leave the troop they were born in. Each has to find friends and a place in a new troop. Anindya Sinha of Bengaluru has studied wild bonnet macaques in southern India for many years.
+- e.g. A two-year-old macaque daughter of a high-ranking mother may make a much bigger young male step aside.
 - e.g. In Japanese macaques, daughters rank just below their mothers.
 - e.g. A male baboon's rank goes up and down through his life, with his strength, his age and the friends he has.
 - **Researchers of monkey families, beginning with Japanese scientists in the 1950s:** Rank is a fact about the group. It is kept up by who supports whom, and a monkey alone has no rank at all.
-- **Researchers who study fighting ability:** Strength still counts underneath. In baboons, friends tend to step into a quarrel when their side has more or bigger members and is likely to win.
+- **Researchers who study fighting ability:** Strength still counts underneath. A bigger, stronger monkey has an easier time, and relatives step in more readily when their side is likely to win.
 ### Elephants: a family of mothers, guided by the oldest · *defined*
 **Definition:** An elephant family is a group of related females and their young. Older females hold knowledge that the whole family uses.
 
@@ -99,11 +99,11 @@ Elephant families follow an old mother on land. Something similar happens in the
 - **Lauren Brent, Darren Croft and their team, 2015:** Older females store knowledge of where and when to find food. That may be one reason female orcas live so long after their last calf.
 - **Other researchers of whale life histories:** Long life after the last calf may also come from mothers and daughters competing less when only the daughter breeds. Both causes may work together.
 ### Spotted hyenas and bonobos: females who stand together · *defined*
-**Definition:** In spotted hyena clans and in many bonobo groups, females hold the highest ranks, and they hold them through support from relatives and friends.
+**Definition:** In spotted hyena clans, females hold the highest ranks, backed by relatives. Bonobo females are usually not related, but they stand together, and several can chase off a male.
 
-A spotted hyena clan in Kenya may hold 50 or more hyenas. Females stay in the clan for life, and most males arrive from elsewhere. Kay Holekamp and her team have followed clans there since 1988. Females rank above nearly all males. A cub takes a rank just below her mother's, because her mother and relatives back her. Bonobos are apes of the Congo forest, as close to us as chimpanzees are. Bonobo females are usually not related, because each left the group where she was born. Still, they sit together, feed together and groom one another. When a male threatens one of them, several females often chase him off together. Martin Surbeck's team found that a male fathered more young if his mother lived in his group.
+A spotted hyena clan in Kenya may hold 50 or more hyenas. Females stay in the clan for life, and most males arrive from elsewhere. Kay Holekamp and her team have followed clans there since 1988. Females rank above nearly all males. A cub takes a rank just below her mother's, because her mother and relatives back her. Bonobos are apes of the Congo forest, as close to us as chimpanzees are. Bonobo females are usually not related, because each left the group where she was born. Still, they sit together, feed together and groom one another. When a male threatens one of them, several females may chase him off together. Martin Surbeck's team found that a male fathered more young if his mother lived in his group.
 - e.g. A hyena cub of a high-ranking mother feeds at a kill before many grown hyenas do.
-- e.g. Three bonobo females standing together can make a larger male drop a branch of fruit and leave.
+- e.g. Three bonobo females standing together can make a larger male back away.
 - e.g. A bonobo son often stays close to his mother, and gains from her place in the group.
 - **Kay Holekamp and researchers of the hyena clans of the Masai Mara:** A hyena's rank is learnt and backed by family support, much as in monkeys. Size alone does not explain it.
 - **Bonobo field researchers such as Martin Surbeck:** The strength of females differs from one wild bonobo group to another. More groups must be studied before anyone says all bonobos live one way.
@@ -119,7 +119,7 @@ Some societies are built around a single mother. In a meerkat group in the Kalah
 ### Rank reaches inside the body · *debated*
 **Definition:** A stress hormone is a chemical the body releases under threat. Its level in blood or dung lets scientists compare how much strain different animals carry.
 
-A place in the rank order changes more than who eats first. When any mammal is chased or threatened, the body releases chemicals called stress hormones. They prepare the body to run or fight. For a short time that helps. Kept high for months, they wear the body down. Robert Sapolsky measured a stress hormone in wild baboons in Kenya for more than 30 years. In a settled, harsh troop, males of low rank had the most. They were chased and kept from food daily. When the order was being fought over, males of high rank had the most. Baboons with friends to groom had less, whatever their rank. So the kind of society matters, and so does company.
+A place in the rank order changes more than who eats first. When any mammal is chased or threatened, the body releases chemicals called stress hormones. They prepare the body to run or fight. For a short time that helps. Kept high for months, they wear the body down. Robert Sapolsky measured a stress hormone in wild baboons in Kenya for many years. In a settled, harsh troop, males of low rank had the most. They were chased and kept from food daily. When the order was being fought over, males of high rank had the most. Baboons with friends to groom had less, whatever their rank. So the kind of society matters, and so does company.
 - e.g. A low-ranking baboon who is chased many times a day carries a high level of stress hormone.
 - e.g. In Botswana, female baboons who lost a close relative groomed more partners afterwards, and their hormone level fell back.
 - e.g. In some kinds of animals who fight often to keep a high rank, those of highest rank carry the most stress hormone.
@@ -145,7 +145,7 @@ So far the contests were inside one group. Animals also contest space. A territo
 ### Guarding a territory pays only when the gain is bigger than the cost · *defined*
 **Definition:** Guarding a space costs time, effort and risk. An animal is expected to guard only when the extra food, shelter or mates are worth more than that cost.
 
-Guarding is work. The owner must patrol, call and chase, and all of that uses time and food. In 1964 the American scientist Jerram Brown proposed a simple test. An animal should guard a patch only when the gain is bigger than the cost. Frank Gill and Larry Wolf checked this with golden-winged sunbirds in Kenya. These birds drink nectar from flowers. A sunbird who chased others away had fuller flowers, and so needed fewer hours of feeding each day. The hours saved were worth more than the effort of chasing. When flowers everywhere were full, the sunbirds stopped guarding. Ecologists expect the same when food is very thin, because a poor patch is not worth a chase.
+Guarding is work. The owner must patrol, call and chase, and all of that uses time and food. In 1964 the American scientist Jerram Brown proposed a test: guard only when the gain is bigger than the cost. Frank Gill and Larry Wolf checked this with golden-winged sunbirds in Kenya. These birds drink nectar from flowers. Birds who guarded found their flowers fuller, because fewer visitors drank the nectar. So they needed fewer hours of feeding each day. When nectar in unguarded flowers was low, the hours saved were worth more than the effort of chasing. When it was already high, the saving was too small to pay for the chase. Guarding should also stop when food is so thin that a poor patch is not worth a chase.
 - e.g. Very little food in the patch: the chase costs more than the patch gives, so the bird does not guard.
 - e.g. A middling amount of food in a small patch: guarding pays, and the bird chases others.
 - e.g. Plenty of food everywhere, or too many visitors to chase: guarding does not pay.
@@ -155,7 +155,7 @@ Guarding is work. The owner must patrol, call and chase, and all of that uses ti
 **Definition:** A display is a signal of size or strength, such as a roar, a raised crest or a stiff walk. A display lets two rivals judge each other without touching.
 
 Inside a group or at the edge of a territory, real fights are rare. A fight can cripple the winner as well as the loser. Tim Clutton-Brock's team studied red deer on the Scottish island of Rum. Up to 6 in every 100 stags there are injured for life each year. So rivals first show their strength. Two stags roar at each other. Roaring fast for a long time is hard work, so a weak stag cannot keep it up. Often the one who roars less walks away. If they are close, they walk side by side and each sees the other's size. They lock antlers only when they are well matched. Each stage gives the weaker stag a safe way out.
-- e.g. Two male peafowl in a field near Madurai spread their trains and call, and one of them leaves.
+- e.g. Two male peafowl in a field in Tamil Nadu spread their trains and call, and one of them leaves.
 - e.g. Two street dogs stand stiff with raised hair and growl, and then one looks away and walks off.
 - e.g. In speckled wood butterflies, the first to settle on a sunny patch nearly always keeps the patch, and the visitor leaves within seconds.
 - **Tim Clutton-Brock and his team, 1979:** A display that is costly to make is hard to fake. So rivals get true information, and they fight only when the result is in doubt.
@@ -170,7 +170,7 @@ Why is display the usual way? In 1973 the British biologist John Maynard Smith a
 ### No plan is best by itself: the score depends on what the others do · *defined*
 **Definition:** A stable mix is a share of plans in a group at which no plan scores better than another, so the share stops changing. Studying such choices with points is called game theory.
 
-Now put the plans in a group of ten. With 1 hawk and 9 doves, the hawk nearly always meets a dove and scores 4. The doves score about 2. Being a hawk pays, so hawks should become more common. With 9 hawks and 1 dove, a hawk nearly always meets a hawk and scores minus 3. The dove scores 0, which is better. Now being a dove pays. With 4 hawks and 6 doves, both plans score the same, 1.2 points a contest. The share stops changing there. So the best plan depends on what the others do. A group settles at mostly display, with fights now and then. That is what stags, dogs and peafowl show.
+Now put the plans in a group of ten. With 1 hawk and 9 doves, the hawk nearly always meets a dove and scores 4. The doves score about 1.8. Being a hawk pays, so hawks should become more common. With 9 hawks and 1 dove, a hawk usually meets a hawk and scores about minus 2. The dove scores 0, which is better. Now being a dove pays. With 4 hawks and 6 doves, both plans score the same, 1.2 points a contest. The share stops changing there. So the best plan depends on what the others do. A group settles at mostly display, with fights now and then. That is what stags, dogs and peafowl show.
 - e.g. Hawk's score with 4 hawks in 10: 0.4 times minus 3, plus 0.6 times 4, makes 1.2.
 - e.g. Dove's score with 4 hawks in 10: 0.6 times 2 makes 1.2, the same.
 - e.g. Raise the cost of injury from 10 to 20 and the stable share of hawks falls to 2 in 10. Costlier fights mean fewer fighters.
@@ -212,17 +212,17 @@ People are animals who live in groups, and every pattern in this lesson appears 
 - e.g. In a Khasi family, the family name and the house pass through the mother, and the youngest daughter keeps the family home.
 - e.g. The same person may be at the bottom of a rank order at work and an equal among friends in the evening.
 - **Christopher Boehm, 1999:** People have a pull towards rank, and an equally old habit of joining together to hold down anyone who climbs too high.
-- **Psychologists who study status, such as Joey Cheng:** A wish for standing appears in every human group studied. People gain it by force in some groups and by skill and generosity in others.
+- **Psychologists who study status, such as Joey Cheng:** A wish for standing has been found in all the human groups studied so far. People gain it by force in some groups and by skill and generosity in others.
 - **Anthropologists who study settled farming societies:** Steep ranks grew where food could be stored and land owned. On this view rank depends on how a society gets its food more than on our nature.
 
 ## Mostly agreed
 - Animals from fish to apes, when they meet daily, settle who gives way. *How we know:* This has been found in cichlid fish, crayfish, hens, paper wasps and monkeys. Contests between two members who know each other end quickly, and the same way each time.
 - Close companions ease the strain on the body in many social mammals. *How we know:* In Botswana, female baboons who lost a close relative to a predator had more stress hormone. They then groomed more partners, and their levels fell back, as Anne Engh's team reported in 2006.
-- Lasting groups of related females are found in elephants, resident orcas and spotted hyenas. *How we know:* The evidence is DNA from elephant dung in southern India, 35 years of orca records and over 30 years of hyena clan records. In all three, mothers, daughters and sisters stay together for life.
+- Lasting groups of related females are found in elephants, resident orcas and spotted hyenas. *How we know:* The evidence is DNA from elephant dung in southern India, 35 years of orca records and over 30 years of hyena clan records. In all three, females stay with their mothers and sisters for life.
 - Wild wolf packs are families. *How we know:* David Mech watched wild wolves in the Canadian Arctic over many summers. A pack was a mother, a father and their young of the last one to three years. The parents guided the pack, and the young left when grown.
 
 ## How we found out
-**William Hamilton and Paul Sherman, 1964, and 1974 to 1977.** Belding's ground squirrels live in mountain meadows in California. When a weasel or a coyote comes near, some squirrels stand up and give a loud call, and everyone runs. Calling is risky, because the caller is the easiest to find. For a long time people said animals take such risks 'for the good of their kind'. That was believable, because the whole meadow did gain. In 1964 William Hamilton proposed a different reason, the gain to relatives, but nobody had tested it in the wild. From 1974 Paul Sherman and his helpers spent summers in one meadow. They marked the squirrels with fur dye and ear tags, so that they knew every mother, daughter and sister. Females stay near where they were born, and males move away. Over the summers they saw predators approach about a hundred times. Females called far more than males, and most of all when relatives lived nearby. The calls followed family.  
+**William Hamilton and Paul Sherman, 1964, and the mid-1970s.** Belding's ground squirrels live in mountain meadows in California. When a weasel or a coyote comes near, some squirrels stand up and give a loud call, and everyone runs. Calling is risky, because the caller is the easiest to find. For a long time people said animals take such risks 'for the good of their kind'. That was believable, because the whole meadow did gain. In 1964 William Hamilton proposed a different reason, the gain to relatives, but nobody had tested it in the wild. In the mid-1970s Paul Sherman and his helpers spent summers in one meadow. They marked the squirrels with fur dye and ear tags, so that they knew every mother, daughter and sister. Females stay near where they were born, and males move away. Over the summers they saw predators approach about a hundred times. Females called far more than males, and most of all when relatives lived nearby. The calls followed family.  
 *What people believed before:* Animals take risks such as alarm calling for the good of their whole kind. It was believable because every squirrel in the meadow did gain from the call, and nobody yet knew who was related to whom.
 
 ## Challenging perspectives
@@ -248,12 +248,12 @@ People are animals who live in groups, and every pattern in this lesson appears 
 ## Roots
 We have been learning how animals who live together settle who gives way, what to guard and whom to help. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the hawk and dove game, the same plan scored 4 in one bag and minus 3 in another. Nothing about the plan had changed. Only the others in the bag had changed. Pori's rank works the same way, because a rank exists only between her and the monkeys around her. What an animal is in a society cannot be found by looking at that animal alone.  
+**Deep truth.** In the hawk and dove game, the same plan scored 4 against doves and minus 3 against hawks. Nothing about the plan had changed. Only the others in the bag had changed. Pori's rank works the same way, because a rank exists only between her and the monkeys around her. What an animal is in a society cannot be found by looking at that animal alone.  
 *Habit it breaks:* We speak of 'a high-ranking monkey', 'a fighter' or 'a leader' as if rank and plan were inside one animal, like bones. The label hides that each is a fact about the whole group.  
-*Evidence:* A hawk token scores about 4 among doves and minus 3 among hawks. A small macaque daughter makes a bigger monkey step back only while her mother and aunts sit behind her.
+*Evidence:* A hawk token scores 4 against a dove and minus 3 against another hawk. A small macaque daughter makes a bigger monkey step back only while her mother and aunts sit behind her.
 
 - *who am i:* Much of what you call yourself is held between you and others. Your place in a queue is like that, and so is who steps back for you. Move to a new school and some of it changes at once. Seeing this, you can ask which part of you does not depend on the company you are in.
-- *what is life:* No macaque, orca or bee lives a single life. A grandmother's memory feeds her grandchildren, and a sister's call saves a sister. Hamilton's sum counts a relative as a fraction of oneself. Life keeps going through such sharing, and the edge of one life is hard to mark.
+- *what is life:* No macaque, orca or bee lives a single life. An old female who leads may carry what she has learnt for her grandchildren. A sister's call can save a sister. Hamilton's sum counts a relative as a fraction of oneself. Life keeps going through such sharing, and the edge of one life is hard to mark.
 - *what is this world:* A troop, a clan and a hive are patterns that outlast their members. Every male in the Forest Troop was replaced, and the calm way of life remained. The world is made of such patterns as much as of bodies, and patterns can be changed by those inside them.
 
 You began with a tiny monkey making a big one step aside. The reason was not inside either monkey. It lay in who was sitting behind her, and in what every monkey had learnt about the others. The game gave the same answer with numbers: a plan has no score until you say who else is playing. Each member of a society is shaped by all the others, and shapes them in turn. Many teachers have said that nothing stands alone. Here you can count it in a notebook on a temple step.
@@ -328,7 +328,7 @@ Kavya thought about this. 'Then her rank is not really hers. If you took Pori to
 
 'On another hill she would have no rank at all,' said Aunt Shobha. 'A rank is not inside a monkey, the way her bones are. A rank is between monkeys.'
 
-For the rest of the morning Kavya saw it everywhere. A glance, and someone moved. A step forward, and someone stepped aside. In four hours she counted sixty-two give-ways and only one real fight, which was over in three seconds.
+For the rest of the morning Kavya saw it everywhere. A glance, and someone moved. A step forward, and someone stepped aside. In two hours she counted sixty-two give-ways and only one real fight, which was over in three seconds.
 
 'They hardly ever fight,' she said.
 
@@ -354,7 +354,7 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
 
 ## Games
 ### g1 · Help or Not? 16 Hamilton's rule cards (20 min)
-- **rules:** Shuffle the cards and stack them with the question side up. With 3 players, set the fish card aside so 15 cards go round evenly.; On your turn, read the front aloud and say 'help' or 'don't help', showing your sum.; Turn the card over. A right answer with a right sum scores 2 points. A right answer with a wrong sum scores 1.; Ties go to 'don't help', because the rule needs the benefit side to be bigger.; After all the cards, the player with most points picks the card that surprised them most. If points are equal, both pick one.
+- **rules:** Shuffle the cards and stack them with the question side up. With 3 or 5 players, set the fish card aside so 15 cards go round evenly.; On your turn, read the front aloud and say 'help' or 'don't help', showing your sum.; Turn the card over. A right answer with a right sum scores 2 points. A right answer with a wrong sum scores 1.; Ties go to 'don't help', because the rule needs the benefit side to be bigger.; After all the cards, the player with most points picks the card that surprised them most. If points are equal, both pick one.
 - **Printable cards: 16 two-sided cards: a helping choice on the front, the sum and answer on the back:** A squirrel can save her sister (benefit 10) at a cost of 2. (back: Help. One half times 10 is 5, which is more than 2.); A squirrel can save her cousin (benefit 10) at a cost of 2. (back: Don't help. One eighth times 10 is 1.25, which is less than 2.); A bird can feed her half-sister's chicks (benefit 12) at a cost of 2. (back: Help. One quarter times 12 is 3, more than 2.); A hyena can drive an intruder from her sister's cub (benefit 20) at a cost of 4. (back: Help. An aunt and her sister's cub share one quarter. One quarter times 20 is 5, more than 4.); A monkey can defend her cousin (benefit 8) at a cost of 3. (back: Don't help. One eighth times 8 is 1, less than 3.); A mother can feed her own chick (benefit 6) at a cost of 2. (back: Help. A mother and her chick have relatedness one half. One half times 6 is 3, more than 2.); A meerkat can guard her half-brothers (benefit 16) at a cost of 5. (back: Don't help. One quarter times 16 is 4, less than 5.); A bird can give an alarm for three sisters (benefit 4 each) at a cost of 5. (back: Help. One half times 12 is 6, more than 5.); A squirrel can save a stranger (benefit 10) at a cost of 1. (back: Don't help, by this rule. Relatedness is 0, so 0 is less than 1. Other reasons, such as payback later, may still apply.); A wolf can share food with her brother (benefit 8) at a cost of 4. (back: Don't help. One half times 8 is exactly 4, which is not bigger than 4. It is a tie.); A honeybee worker can sting to defend her mother's colony (benefit 30) at a cost of 10. (back: Help. A mother and her daughter share one half. One half times 30 is 15, more than 10.); An orca grandmother can lead her grandchild's group to salmon (benefit 8) at a cost of 1. (back: Help. A grandmother and her grandchild share one quarter. One quarter times 8 is 2, more than 1.); An elephant can lead two cousins to water (benefit 20 each) at a cost of 4. (back: Help. One eighth times 40 is 5, more than 4.); A fish can chase a predator away from her brother (benefit 6) at a cost of 4. (back: Don't help. One half times 6 is 3, less than 4.); A bird can feed her nephew (benefit 12) at a cost of 2. (back: Help. An aunt and nephew share one quarter. One quarter times 12 is 3, more than 2.); A bonobo can step in to help her adult son (benefit 5) at a cost of 3. (back: Don't help. A mother and her son share one half. One half times 5 is 2.5, less than 3.)
 - **s1 (4 min)**  
   *Parent does:* Explain Hamilton's rule with one card done together, as on the card 'Hamilton's rule'.  
@@ -371,7 +371,7 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
   *Child mode:* Pick the card that surprised you most.
 
 ## Experiments
-### e1 · The Give-Way Table: who steps aside where birds already feed? (40 min)
+### e1 · The Give-Way Table: who steps aside where birds already feed? (37 min)
 - **question:** At a shared feeding spot, does one kind of bird usually make another kind give way, and is the order a straight line?
 - **predict:** Before you start, write the kinds of birds you expect to see, in order from most give-ways won to fewest. Say why.
 - **fair test:** Use the same spot each time. Watch for the same length of time, in two sessions at the same time of day. Count only clear give-ways, where one bird moves away as another comes close or threatens.
@@ -383,12 +383,12 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
   *Parent says:* We are looking for who gives way, not who is biggest. A rank order does not mean anyone gives orders.  
   *Child mode:* Write your guessed order and why.
   - Ask: What will count as a give-way? (good: When one bird moves away as another comes close, threatens or pecks.)
-- **s2 (15 min)**  
-  *Parent does:* Watch for 15 minutes. Write every give-way as one row: who stayed, who moved and how.  
+- **s2 (12 min)**  
+  *Parent does:* Watch for 12 minutes. Write every give-way as one row: who stayed, who moved and how.  
   *Parent says:* Write only what you see. If you are not sure, leave it out.  
   *Child mode:* Write each give-way as it happens.
 - **s3 (12 min)**  
-  *Parent does:* Repeat for another 12 minutes at the same spot and time of day.  
+  *Parent does:* Repeat for another 12 minutes at the same spot and the same time of day.  
   *Parent says:* A second session checks that the first was not a fluke.  
   *Child mode:* Watch again and write each give-way.
   - Check: Why watch at the same time of day both times? → **Because birds that come at dawn may differ from birds that come at noon**
@@ -434,7 +434,7 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
 - **schedule:** day 1: Draw a rough map. Mark every perch where your bird sings, with a dot. (10 min); day 2: Mark every place where she chases another bird of her kind, with an arrow. (10 min); day 3: Join the outer dots to draw the edge of her territory. Note where the food is. (10 min)
 - **s1 (10 min)**  
   *Parent does:* Draw the map. Watch for ten minutes and put a dot at each song perch.  
-  *Parent says:* Many territorial birds sing from the edges of their space.  
+  *Parent says:* Many territorial birds sing from perches around their space.  
   *Child mode:* Put a dot where she sings.
 - **s2 (10 min)**  
   *Parent does:* Watch again. Draw an arrow each time she chases another bird of her own kind.  
@@ -538,8 +538,8 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
    Options: Males of high rank carried the most / Nobody carried any / Females carried more than males / Males of low rank carried the most  
    **Answer:** Males of low rank carried the most. *Why:* Males of low rank were chased daily and kept from food. In a troop still fighting over rank, males of high rank carried the most.
 2. (mcq) Why did golden-winged sunbirds guard patches of flowers?  
-   Options: They liked the colour of the flowers / Fuller flowers saved her feeding hours, worth more than the chasing / To build nests in the patch / To keep the flowers from being picked by people  
-   **Answer:** Fuller flowers saved her feeding hours, worth more than the chasing. *Why:* Guarding pays only when the gain is bigger than the cost.
+   Options: They liked the colour of the flowers / Fuller flowers saved them feeding hours, worth more than the chasing / To build nests in the patch / To keep the flowers from being picked by people  
+   **Answer:** Fuller flowers saved them feeding hours, worth more than the chasing. *Why:* Guarding pays only when the gain is bigger than the cost.
 3. (fill) Helping a relative pays when relatedness times the gain is bigger than the ____.  
    **Answer:** ['cost']. *Why:* This is Hamilton's rule.
 4. (mcq) When scientists say vervet monkeys 'trust' one another, what have they actually measured?  
@@ -629,8 +629,8 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
    Options: Do not guard, because chasing takes any time at all / Guard, but only when no other bird is near / Do not guard, because gain and cost are the same / Guard, because the gain is bigger than the cost  
    **Answer:** Guard, because the gain is bigger than the cost. *Why:* Guarding pays only when the gain is bigger than the cost. Here 3 hours is more than 1 hour.
 7. (mcq) In the hawk and dove game, the prize is 4 and injury costs 10. With 9 hawks and 1 dove, which plan scores better?  
-   Options: The dove, who scores 0 while a hawk averages minus 3 / The hawk, who always scores 4 / Both score the same / The hawk, because hawks never meet each other  
-   **Answer:** The dove, who scores 0 while a hawk averages minus 3. *Why:* Hawks meeting hawks lose points to injury. A dove who backs off scores 0, which is better than minus 3.
+   Options: The dove, who scores 0 while a hawk averages about minus 2 / The hawk, who always scores 4 / Both score the same / The hawk, because hawks never meet each other  
+   **Answer:** The dove, who scores 0 while a hawk averages about minus 2. *Why:* Hawks meeting hawks lose points to injury. A dove who backs off scores 0, which is better than a hawk's average of about minus 2.
 8. (mcq) In the hawk and dove game, injury now costs 20, not 10. What happens to the stable share of hawks?  
    Options: It rises, because fighting pays more / It stays at 4 in 10 / It falls, from 4 in 10 to about 2 in 10 / It rises to 10 in 10  
    **Answer:** It falls, from 4 in 10 to about 2 in 10. *Why:* Costlier fights mean fewer fighters.
@@ -650,7 +650,7 @@ Kavya wrote: 9.40. Old female and new male groom. Then she stopped. She thought 
 ## Applications
 - Farmers know that adding new hens to a flock causes fighting until a new pecking order settles, so they add new birds slowly.
 - Many zoos keep monkeys and other social animals in family groups where possible, because groups of strangers fight more.
-- People who watch birds often spread out food and water in several places, because one bird cannot guard them all.
+- Bird lovers who put out grain and water in several places give small birds a chance to eat, because one bird cannot guard them all.
 - Schools can help newcomers learn kind ways, much as males who joined the Forest Troop took up its calm ways.
 - People who study elephants and orcas watch the older females closely, because the whole group may use what they have learnt.
 

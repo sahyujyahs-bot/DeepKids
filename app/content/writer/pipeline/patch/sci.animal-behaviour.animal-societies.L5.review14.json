@@ -1,0 +1,10 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "You will be able to describe societies led by mothers and grandmothers, such as elephants and orcas, and say what is not yet known."
+  }
+ ]
+}

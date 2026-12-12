@@ -1,0 +1,25 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "You will be able to describe societies with mothers and grandmothers at the centre, such as elephants, orcas and honeybees, and say what science does not yet know."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "No macaque, orca or bee lives a single life. An old female who leads may carry what she has learnt for her grandchildren. A sister's call can save a sister. Hamilton's sum counts a relative as a fraction of oneself. Life keeps going through such sharing, and the edge of one life is hard to mark."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Guarding is work. The owner must patrol, call and chase, and all of that uses time and food. In 1964 the American scientist Jerram Brown proposed a test: guard only when the gain is bigger than the cost. Frank Gill and Larry Wolf checked this with golden-winged sunbirds in Kenya. These birds drink nectar from flowers. Birds who guarded found their flowers fuller, because fewer visitors drank the nectar. So they needed fewer hours of feeding each day. When nectar in unguarded flowers was low, the hours saved were worth more than the effort of chasing. When it was already high, the saving was too small to pay for the chase. Ecologists expect guarding to stop in a second case too: when food is so thin that a poor patch is not worth a chase."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Guarding is work. The owner must patrol, call and chase, and all of that uses time and food. In 1964 the American scientist Jerram Brown proposed a test: guard only when the gain is bigger than the cost. Frank Gill and Larry Wolf checked this with golden-winged sunbirds in Kenya. These birds drink nectar from flowers. Birds who guarded found their flowers fuller, because fewer visitors drank the nectar. So they needed fewer hours of feeding each day. When nectar in unguarded flowers was low, the hours saved were worth more than the effort of chasing. When it was already high, the saving was too small to pay for the chase. Guarding should also stop when food is so thin that a poor patch is not worth a chase."
+  }
+ ]
+}

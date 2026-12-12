@@ -1,0 +1,215 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "You will be able to describe societies with mothers and grandmothers at the centre, such as elephants, orcas, spotted hyenas, bonobos, meerkats and honeybees, and say what science does not yet know about them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A troop of bonnet macaques may hold about 20 to 30 monkeys who have known one another since birth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "In an elephant family, an old mother often chooses the path, and the family follows her."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "Researchers who follow wild dogs such as the dholes of Nagarahole or Bandipur are still learning how a pack decides when a hunt begins."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "What decides rank? In some animals the answer is size or age. In many others it is company. In bonnet macaques, females stay all their lives in the troop where they were born. Mothers, daughters, sisters and aunts live side by side. When a young female is threatened, these relatives rush to her side. So the others learn to step back for her, however small she is. She usually ends up with a rank just below her mother's. Scientists call this rank that runs in families. Most males leave the troop they were born in. Each has to find friends and a place in a new troop. Anindya Sinha of Bengaluru has studied wild bonnet macaques for many years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "What decides rank? In some animals the answer is size or age. In many others it is company. In bonnet macaques, females stay all their lives in the troop where they were born. Mothers, daughters, sisters and aunts live side by side. When a young female is threatened, these relatives rush to her side. So the others learn to step back for her, however small she is. She usually ends up with a rank just below her mother's. Scientists call this rank that runs in families. Most males leave the troop they were born in. Each has to find friends and a place in a new troop. Anindya Sinha of Bengaluru has studied wild bonnet macaques in southern India for many years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A two-year-old macaque daughter of a high-ranking mother may make a much bigger young male step aside."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "Strength still counts underneath. A bigger, stronger monkey has an easier time, and relatives step in more readily when their side is likely to win."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "In spotted hyena clans, females hold the highest ranks, backed by relatives. Bonobo females are usually not related, but they stand together, and several can chase off a male."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A spotted hyena clan in Kenya may hold 50 or more hyenas. Females stay in the clan for life, and most males arrive from elsewhere. Kay Holekamp and her team have followed clans there since 1988. Females rank above nearly all males. A cub takes a rank just below her mother's, because her mother and relatives back her. Bonobos are apes of the Congo forest, as close to us as chimpanzees are. Bonobo females are usually not related, because each left the group where she was born. Still, they sit together, feed together and groom one another. When a male threatens one of them, several females may chase him off together. Martin Surbeck's team found that a male fathered more young if his mother lived in his group."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Three bonobo females standing together can make a larger male back away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A place in the rank order changes more than who eats first. When any mammal is chased or threatened, the body releases chemicals called stress hormones. They prepare the body to run or fight. For a short time that helps. Kept high for months, they wear the body down. Robert Sapolsky measured a stress hormone in wild baboons in Kenya for many years. In a settled, harsh troop, males of low rank had the most. They were chased and kept from food daily. When the order was being fought over, males of high rank had the most. Baboons with friends to groom had less, whatever their rank. So the kind of society matters, and so does company."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Guarding is work. The owner must patrol, call and chase, and all of that uses time and food. In 1964 the American scientist Jerram Brown proposed a simple test. An animal should guard a patch only when the gain is bigger than the cost. Frank Gill and Larry Wolf checked this with golden-winged sunbirds in Kenya. These birds drink nectar from flowers. Birds who guarded found their flowers fuller, because fewer visitors drank the nectar. So they needed fewer hours of feeding each day. When nectar in unguarded flowers was low, the hours saved were worth more than the effort of chasing. When it was already high, the saving was too small to pay for the chase. Ecologists expect guarding to stop in a second case too: when food is so thin that a poor patch is not worth a chase."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Two male peafowl in a field in Tamil Nadu spread their trains and call, and one of them leaves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Now put the plans in a group of ten. With 1 hawk and 9 doves, the hawk nearly always meets a dove and scores 4. The doves score about 1.8. Being a hawk pays, so hawks should become more common. With 9 hawks and 1 dove, a hawk nearly always meets a hawk and scores minus 3. The dove scores 0, which is better. Now being a dove pays. With 4 hawks and 6 doves, both plans score the same, 1.2 points a contest. The share stops changing there. So the best plan depends on what the others do. A group settles at mostly display, with fights now and then. That is what stags, dogs and peafowl show."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Now put the plans in a group of ten. With 1 hawk and 9 doves, the hawk nearly always meets a dove and scores 4. The doves score about 1.8. Being a hawk pays, so hawks should become more common. With 9 hawks and 1 dove, a hawk usually meets a hawk and scores about minus 2. The dove scores 0, which is better. Now being a dove pays. With 4 hawks and 6 doves, both plans score the same, 1.2 points a contest. The share stops changing there. So the best plan depends on what the others do. A group settles at mostly display, with fights now and then. That is what stags, dogs and peafowl show."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "A wish for standing has been found in all the human groups studied so far. People gain it by force in some groups and by skill and generosity in others."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.0",
+   "value": "The dove, who scores 0 while a hawk averages about minus 2"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.why",
+   "value": "Hawks meeting hawks lose points to injury. A dove who backs off scores 0, which is better than a hawk's average of about minus 2."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The evidence is DNA from elephant dung in southern India, 35 years of orca records and over 30 years of hyena clan records. In all three, females stay with their mothers and sisters for life."
+  },
+  {
+   "op": "set",
+   "path": "story.text.21",
+   "value": "For the rest of the morning Kavya saw it everywhere. A glance, and someone moved. A step forward, and someone stepped aside. In two hours she counted sixty-two give-ways and only one real fight, which was over in three seconds."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Belding's ground squirrels live in mountain meadows in California. When a weasel or a coyote comes near, some squirrels stand up and give a loud call, and everyone runs. Calling is risky, because the caller is the easiest to find. For a long time people said animals take such risks 'for the good of their kind'. That was believable, because the whole meadow did gain. In 1964 William Hamilton proposed a different reason, the gain to relatives, but nobody had tested it in the wild. In the mid-1970s Paul Sherman and his helpers spent summers in one meadow. They marked the squirrels with fur dye and ear tags, so that they knew every mother, daughter and sister. Females stay near where they were born, and males move away. Over the summers they saw predators approach about a hundred times. Females called far more than males, and most of all when relatives lived nearby. The calls followed family."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "1964, and the mid-1970s"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.mins",
+   "value": 37
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Watch for 12 minutes. Write every give-way as one row: who stayed, who moved and how."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.mins",
+   "value": 12
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.context",
+   "value": "Now you watch for a second session, the next day at the same time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Repeat for another 12 minutes at the same spot and the same time of day."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.0.caption",
+   "value": "1. Write out the 16 cards and this chart: parent, child or full sibling one half; half-sibling, grandchild, aunt or nephew one quarter; cousin one eighth."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.0",
+   "value": "Shuffle the cards and stack them with the question side up. With 3 or 5 players, set the fish card aside so 15 cards go round evenly."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "The members of a honeybee colony share out the work with no queen giving orders, and ants do the same. In this project you find one ant trail near your home and watch that trail at the same time for five days. You count ants at two marks, draw the trail, and notice how the colony shares its work. You only watch: you put no food out."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.say",
+   "value": "Many territorial birds sing from perches around their space."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.opts.1",
+   "value": "Fuller flowers saved them feeding hours, worth more than the chasing"
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Bird lovers who put out grain and water in several places give small birds a chance to eat, because one bird cannot guard them all."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the hawk and dove game, the same plan scored 4 against doves and minus 3 against hawks. Nothing about the plan had changed. Only the others in the bag had changed. Pori's rank works the same way, because a rank exists only between her and the monkeys around her. What an animal is in a society cannot be found by looking at that animal alone."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "A hawk token scores 4 against a dove and minus 3 against another hawk. A small macaque daughter makes a bigger monkey step back only while her mother and aunts sit behind her."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "No macaque, orca or bee lives a single life. An old female who leads her family to food may be carrying what she has learnt for her grandchildren, and a sister's call can save a sister. Hamilton's sum counts a relative as a fraction of oneself. Life keeps going through such sharing, and the edge of one life is hard to mark."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Give-Way Table: check that 24 minutes at a window or a gathering place gives at least 10 clear give-ways in a city.",
+    "Hawk or Dove: check that 20 contests per bag shows the reversal, and that children can add minus numbers.",
+    "Territory Map: check that a magpie robin or bulbul can be followed for ten minutes from a window.",
+    "The Sri Lankan study on Asian elephant matriarchs (de Silva and team) is described from a news report; check the paper.",
+    "Spotted hyena rank passing from mothers to cubs rests on a thesis and press pages; check Holekamp's papers, and the clan size of 50 or more.",
+    "Bonobo females standing together against a male, and how high bonobo females rank in different wild groups (Surbeck and others): check the papers.",
+    "Anindita Bhadra's group at IISER Kolkata studies India's free-ranging dogs: check that 'live in groups and share lanes' fairly describes their findings.",
+    "Orca figures: last calf at about 40, life to 80 or more, and sons dying sooner after the mother's death (Foster and others 2012).",
+    "Tigress territory of about 20 square kilometres is a rough figure for southern Indian forests and varies widely.",
+    "Seyfarth and Cheney 1984: the measure was how long the listener looked towards the speaker, and the grooming was within about the last hour.",
+    "Creel on stress in high-ranking African wild dogs; Backwell on fiddler crab regrown claws; Seeley on scout bees choosing a nest site; Mech's 1970 book and the 1940s zoo study (Schenkel 1947); Altmann 1974 on sampling; Wynne-Edwards 1962; Trivers 1971; Noe on biological markets; Cheng on status.",
+    "The Ju/'hoansi custom of teasing a successful hunter (Richard Lee's account) and the Khasi custom of the youngest daughter keeping the family home.",
+    "Hawk and dove sums: with prize 4 and injury 10 both plans score 1.2 at 4 hawks in 10; with injury 20 the stable share is 2 in 10 (checked by program).",
+    "Video titles and links (Radiolab 'A Feast For Baboons', TED-Ed Darren Croft) and the eBird species link were not opened."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep parts rewritten 12 Dec 2026 for clear reading: the cards now run from what a society is, to rank as who gives way, rank and leading, rank from relatives, six female-led societies as full cases (elephants, orcas, spotted hyenas, bonobos, meerkats, honeybees with mole-rats and an Indian paper wasp), stress, the Forest Troop, territory, display, the hawk and dove game in two cards with the numbers of experiment e2 (prize 4, injury 10, stable at 4 hawks in 10), the puzzle of helping, Hamilton's rule with a worked sum, reciprocity, and people. Written on paper and not yet tried at home. Full review and fact check 12 Dec 2026: red deer injury figure (6 percent), Forest Troop figures, McComb's matriarchs of 55 and over, Gill and Wolf's sunbird result and Gadagkar's meek wasp queens were checked against the papers or the authors' own pages; the bonobo, sunbird, quiz and hawk-and-dove wording was corrected. Earlier checks stand: the Forest Troop paper, Sherman 1977, Davies 1978, Clutton-Brock 1979 (up to 6 percent of stags injured for life each year), Brent 2015, Strandburg-Peshkin 2015, McComb 2001, Engh 2006, Seyfarth and Cheney 1984, Surbeck 2019, Sinha 2005, Vidya and Sukumar 2005. No wild animal is fed in any part. The main investigation is the Give-Way Table (e1), done from a window or a bench with no food put out."
+  }
+ ]
+}

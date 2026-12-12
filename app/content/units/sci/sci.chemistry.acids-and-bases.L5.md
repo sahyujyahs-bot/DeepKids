@@ -99,7 +99,7 @@ What do lemon juice, vinegar and tamarind water share? To answer, look at the sm
 A proton sitting on a water molecule does not stay there. The water molecule hands one of its protons to a neighbour. That neighbour hands one on to the next. So a positive charge travels through the water, though no single proton goes far. Think of a relay race. The baton moves faster than any runner, because it is passed along the line. In water each hand-over takes about a trillionth of a second. This is why hydrogen ions travel through water about seven times faster than sodium ions do. A sodium ion must push its whole self through the crowd of water molecules. The proton is only passed along. In a glass of vinegar, then, no hydrogen ion is ever alone, and none stays in one place.
 - e.g. A message whispered along a row of children crosses a hall faster than any child could push through the crowd.
 - e.g. Friedrich Kohlrausch in Germany, from the 1870s, measured how fast each kind of ion moves in water. Hydrogen ions came out far ahead of every other ion.
-- e.g. Living cells use streams of protons to drive their power machines, as the Class 4 lesson 'The pH scale' tells.
+- e.g. Living cells use streams of protons to drive their power machines.
 - **Theodor von Grotthuss, 1806:** He suggested that electricity passes through water by a chain of swaps, with each water molecule passing something on to the next. The picture is the first sketch of the proton relay.
 - **Manfred Eigen and Georg Zundel, 1960s:** Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes, very quickly.
 ### An acid gives a proton and a base takes one, so the same molecule can be an acid in one meeting and a base in another · *defined*
@@ -109,13 +109,13 @@ If an acid gives a proton, something must take it. The taker is the base. Put ac
 - e.g. In a fizzing cup of lemon juice and baking soda, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into water and carbon dioxide gas, and that is the fizz.
 - e.g. Bicarbonate can play both parts as well. Meeting lemon juice, bicarbonate takes a proton. Meeting a strong base, bicarbonate gives one away.
 - e.g. A person can be a teacher in one room and a student in another. Being an acid is a part that a molecule plays in a meeting.
-### The pH number counts hydrogen ions: each step down means ten times more · *defined*
+### The pH number counts hydrogen ions: each whole number lower means ten times more · *defined*
 **Definition:** pH is a number that tells how many hydrogen ions a liquid holds. Plain water at room temperature is 7. Below 7 is acid, and above 7 is base. Each whole number lower means 10 times more hydrogen ions.
 
-Colours say 'acid' or 'base'. A number can say how much. That number is called pH. The pH of a liquid tells how many hydrogen ions the liquid holds. The scale runs backwards: a lower pH means more hydrogen ions. Each step of one whole number means 10 times more. Plain water at room temperature is pH 7. A liquid at pH 6 holds 10 times more hydrogen ions than water. A liquid at pH 5 holds 100 times more. Lemon juice is about pH 2, and vinegar about 2.5. Above 7 are the bases, where hydroxide ions outnumber hydrogen ions. Baking soda in water is about pH 8, and soapy water about 10. Søren Sørensen, a chemist in Denmark, invented the pH number in 1909.
+Colours say 'acid' or 'base'. A number can say how much. That number is called pH. The pH of a liquid tells how many hydrogen ions the liquid holds. The scale runs backwards: a lower pH means more hydrogen ions. Each whole number lower means 10 times more. Plain water at room temperature is pH 7. A liquid at pH 6 holds 10 times more hydrogen ions than water. A liquid at pH 5 holds 100 times more. Lemon juice is about pH 2, and vinegar about 2.5. Above 7 are the bases, where hydroxide ions outnumber hydrogen ions. Baking soda in water is about pH 8, and soapy water about 10. Søren Sørensen, a chemist in Denmark, invented the pH number in 1909.
 - e.g. A liquid at pH 3 holds 10 times more hydrogen ions than a liquid at pH 4. It holds 100 times more than a liquid at pH 5.
 - e.g. Rough pH values in a kitchen: lemon juice 2, vinegar 2.5, curd 4, milk 6.5, plain water 7, baking soda in water 8, soapy water 10.
-- e.g. From lemon juice at pH 2 to plain water at pH 7 is five steps. That is 10 × 10 × 10 × 10 × 10, or 1 lakh times fewer hydrogen ions.
+- e.g. From lemon juice at pH 2 to plain water at pH 7 is five whole numbers. That is 10 × 10 × 10 × 10 × 10, or 1 lakh times fewer hydrogen ions.
 ### Strong acids let go of every proton, and weak acids let go of only a few · *defined*
 **Definition:** A strong acid hands its proton to water in almost every molecule. A weak acid does so in only a small share of its molecules, and the rest hold on.
 
@@ -392,7 +392,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
   *Parent says:* A drop is a measuring tool, so you must know how big it is. Count the drops that fill a quarter teaspoon. Try twice and write the average.  
   *Child mode:* Make a straw dropper. Count the drops that fill a quarter teaspoon.
   - Ask: Why do we measure the size of a drop before we count? (good: A bigger drop holds more lemon juice, so the count would be smaller. We need the same drop each time.)
-  - Note: A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Keep the same straw, the same angle and the same finger grip for all three cups, because drop size changes the count.
+  - Note: A quarter teaspoon is about 1.25 millilitres. Expect about 15 to 30 drops. Close the top of the straw with a finger to hold the liquid. Never suck liquid up with your mouth. Keep the same straw, the same angle and the same finger grip for all three cups, because drop size changes the count.
 - **s4 (8 min)**  
   *Parent does:* Set up three clear cups. Cup A: 4 teaspoons of cabbage water and 16 teaspoons of plain water. Cup B: 4 teaspoons of cabbage water, 2 teaspoons of stock and 14 teaspoons of plain water. Cup C: 4 teaspoons of cabbage water, 4 teaspoons of stock and 12 teaspoons of plain water. Stir each and write its colour. Then write your guess for how many drops each will need.  
   *Parent says:* Each cup holds 20 teaspoons in all. Only the stock differs. Write the colour of each cup. Then guess: how many drops will each need to turn pink? Say why you think so.  
@@ -642,8 +642,8 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 13. (mcq) Two people hold the same blood pH. One lives on the coast and one in Leh. What differs?  
    Options: How much they breathe and how much bicarbonate their blood holds / The acid in their stomachs only / Their blood pH / Nothing at all  
    **Answer:** How much they breathe and how much bicarbonate their blood holds. *Why:* The same pH can be held in different ways. A body in thin air breathes more and carries less bicarbonate.
-14. (fill) A buffer works best within about ____ step of the acid's own pH.  
-   **Answer:** ['1']. *Why:* At the acid's own pH, half is acid and half is partner. Within one step of it, both are in good amounts.
+14. (fill) A buffer works best within about ____ whole pH number of the acid's own pH.  
+   **Answer:** ['1']. *Why:* At the acid's own pH, half is acid and half is partner. Within one whole pH number of it, both are in good amounts.
 15. (write) Steadiness costs a store that must be refilled. Give an example from your own day, not from this lesson.  
    **Answer:** A full tank of water at home is spent each day and refilled by the pump. Or a phone battery that drains and is charged. Answers vary.. *Why:* A strong answer finds something that stays steady only because it is refilled.
 
@@ -720,7 +720,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 
 ## Jokes
 - Why did the student bring a lemon and baking soda to the party? *She wanted to make some fizz.*
-- How do you keep a cup of cabbage water calm? *Give it a good buffer.*
+- How do you stop a cup of cabbage water from changing colour for a long time? *Give it a good buffer, and a lot of patience.*
 - What did the girl say about her three cups of cabbage water? *'One turned pink at once. One took forever. The third I am still counting.'*
 - Why did the student count 125 drops? *She wanted her buffer to be as steady as her patience.*
 - Why was the tamarind so good at the drop count? *It always brought a lot of sour to the table.*
@@ -729,7 +729,7 @@ Outside, the snow on the high peaks turned gold, and then pink, and then grey.
 - Why did the buffer make a good sponge? *It soaked up all the drops until it was full.*
 
 ## Connected maths
-- Two glasses hold the same number of molecules. In the first, a strong acid gives pH 1. In the second, a weak acid gives pH 2.87. How many times fewer free hydrogen ions does the second glass hold? **About 74 times fewer.**. Each step of pH is a factor of 10. The pH differs by 2.87 − 1 = 1.87. 10 to the power 1.87 is about 74. (queues `math.number-sense.comparing-ordering.L5`)
+- Two glasses hold the same number of molecules. In the first, a strong acid gives pH 1. In the second, a weak acid gives pH 2.87. How many times fewer free hydrogen ions does the second glass hold? **About 74 times fewer.**. Each whole number of pH is a factor of 10. The pH differs by 2.87 − 1 = 1.87. 10 to the power 1.87 is about 74. (queues `math.number-sense.comparing-ordering.L5`)
 - A litre of vinegar holds 0.83 mole of acetic acid. One mole of baking soda weighs 84 grams, and one mole of baking soda uses up one mole of acetic acid. How much baking soda can a litre of vinegar use up? How much for 100 millilitres? How many times more than a litre of a strong acid with 0.001 mole, which uses up 0.084 gram? **About 70 grams for a litre, about 7 grams for 100 millilitres, and about 830 times more.**. 0.83 × 84 = 69.7, about 70 grams. 100 millilitres is one tenth, so 7 grams. 70 ÷ 0.084 is about 830. (queues `math.number-sense.comparing-ordering.L5`)
 - A cup holds 0.0015 mole of baking soda. Each drop of lemon juice adds 0.00004 mole of acid. About how many drops use up the baking soda? If the cup has twice as much baking soda, how many? **About 38 drops, and about 75 drops for twice as much.**. 0.0015 ÷ 0.00004 = 37.5, about 38. Twice as much store takes twice as many drops, 75. (queues `math.data.averages.L5`)
 - Blood pH falls from 7.4 to 7.3. By what percentage do the free hydrogen ions rise? Why is a fall of 0.1 in blood pH a big deal? **About 26 percent.**. A fall of 0.1 in pH multiplies the hydrogen ions by 10 to the power 0.1, which is about 1.26. That is 26 percent more. (queues `math.number-sense.comparing-ordering.L5`)
