@@ -13803,6 +13803,11 @@ function uwUnit({ id, why }, i) {
     gist = u.summary?.text || "";
   return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button>${likeBtn("unit|" + id, u.title)}</div>`;
 }
+// a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
+const uwRow = (id) => {
+  const u = DATA.units[id];
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span><div class="row" style="gap:10px;margin-top:4px"><button class="link xs" data-act="uwno" data-u="${esc(id)}">Not for me</button></div></div><button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+};
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
   Object.keys(DATA.units || {})
@@ -13955,13 +13960,13 @@ const planSessions = () =>
     : upcoming();
 // Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
 const uwQueue = () =>
-  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="uwlist">${uwReorder(
+  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${uwReorder(
     Object.keys(DATA.units)
       .map((id) => unitBy("unit|" + id))
       .filter((u) => u && uwState(u.c.unit) === "none"),
   )
     .slice(0, 12)
-    .map((u, i) => uwUnit({ id: u.c.unit }, i))
+    .map((u) => uwRow(u.c.unit))
     .join("")}</div></section>`;
 const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
 const uwDayName = (off) => (off === 0 ? "today" : off === 1 ? "tomorrow" : shortDate(addDays(today, off)));
@@ -15867,11 +15872,8 @@ function viewTasks() {
   let h = pageHead("To do") + segBar("tasks") + `</section>`;
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
-// a started DeepKids lesson looks like it does in Up next: the picture card, with how far it has got as its label
 const taskRow = (x, extra = "") =>
-  x.ty === "les" && DATA.units?.[x.u?.c?.unit]
-    ? uwUnit({ id: x.u.c.unit, why: "Started · " + x.sub }, x.title.length)
-    : `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-1)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-1)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -15880,7 +15882,7 @@ function grouped(list, empty, rowFn) {
   return by
     .map(
       ([t, l]) =>
-        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${workName(t)}</h3><span class="pill">${l.length}</span></div><div class="${l.some((x) => x.ty === "les" && DATA.units?.[x.u?.c?.unit]) ? "uwlist" : "col"}" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
+        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${workName(t)}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
     )
     .join("");
 }

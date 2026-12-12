@@ -139,6 +139,11 @@ function uwUnit({ id, why }, i) {
     gist = u.summary?.text || "";
   return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button>${likeBtn("unit|" + id, u.title)}</div>`;
 }
+// a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
+const uwRow = (id) => {
+  const u = DATA.units[id];
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span><div class="row" style="gap:10px;margin-top:4px"><button class="link xs" data-act="uwno" data-u="${esc(id)}">Not for me</button></div></div><button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+};
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
   Object.keys(DATA.units || {})
@@ -291,13 +296,13 @@ const planSessions = () =>
     : upcoming();
 // Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
 const uwQueue = () =>
-  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="uwlist">${uwReorder(
+  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${uwReorder(
     Object.keys(DATA.units)
       .map((id) => unitBy("unit|" + id))
       .filter((u) => u && uwState(u.c.unit) === "none"),
   )
     .slice(0, 12)
-    .map((u, i) => uwUnit({ id: u.c.unit }, i))
+    .map((u) => uwRow(u.c.unit))
     .join("")}</div></section>`;
 const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
 const uwDayName = (off) => (off === 0 ? "today" : off === 1 ? "tomorrow" : shortDate(addDays(today, off)));
