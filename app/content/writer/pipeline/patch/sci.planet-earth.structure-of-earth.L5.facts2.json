@@ -1,0 +1,24 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.22.description",
+   "value": "A moving continent carries passengers. For tens of millions of years India was an island, cut off from every other land. The animals and plants living there changed in their own ways. When India met Asia, some of them could walk or spread into Asia. The purple frog of the Western Ghats is the best-known clue. Purple frogs live underground and come up for about two weeks in the monsoon to breed. They are the only living members of a very old family. Their nearest relatives live on the Seychelles islands, which broke away from India about 65 million years ago. So the family seems to have ridden north on India. Some scientists explain many groups this way. Others find that several of those groups reached India later."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Chandogya Upanishad 6.1.4, Purananuru 192 and Dhammapada 277: numbers match standard references but the paraphrases need a reader of the text.",
+    "The dough ridge and neck depths: a parent must try the Squeeze and Stretch Test once (even-spread figures recomputed by program: 10 mm strip pushed to 25 cm gives 12 mm, pulled to 35 cm gives 8.6 mm, shown as about 9).",
+    "Not re-sourced today, standard textbook figures: Le Pichon's six plates (1968), Wilson 1965, and the speeds of the Pacific and African plates."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 24 confirmed (inner core about 5,400 degrees; crust 35 and 5 to 10 kilometres; Kola 12.26 kilometres; Mohorovicic 1909; Oldham 1906 and the Geological Survey of India; Gutenberg's 2,900 kilometres; over 160 seismograph stations; Morley turned down by Nature and one more journal; 1906 slip of 6 metres; India meeting Asia 55 to 35 million years ago; Indian plate once up to 20 centimetres a year; Gondwana's name and break-up; Glossopteris seeds; diamonds; Tarduno 2003; Seychelles split about 63 to 66 million years ago; the Earth's ringing; the 2011 study of 0.1 millimetre a year; Jeffreys; the future supercontinents; Pangaea's desert), 1 corrected (purple frogs are above ground for about two weeks, not a few days), 0 softened, 3 left."
+  }
+ ]
+}

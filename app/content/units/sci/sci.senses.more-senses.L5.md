@@ -121,10 +121,10 @@ Electric senses are not only for water. A bee builds up a small positive charge 
 ### The Earth is a weak magnet, and its magnetic field reaches every place on its surface · *defined*
 **Definition:** A magnetic field is the space around a magnet in which the magnet can push or pull on other magnets and on iron. A compass is a small magnet that is free to turn.
 
-A magnet pulls a steel pin without touching it. The space around a magnet in which this pull acts is called a magnetic field. The Earth itself is a huge, weak magnet, because of hot liquid iron moving deep inside it. The Earth's field reaches every forest, sea and city. A compass needle is a small magnet that is free to turn, and it lines up with the Earth's field. The field has a direction, and it also has a tilt. Near the southern tip of India, the field runs almost level with the ground. In Delhi the field dips into the ground at a slope of about 40 degrees. Near the North Pole the field points almost straight down. So the tilt changes with how far north or south you are.
+A magnet pulls a steel pin without touching it. The space around a magnet in which this pull acts is called a magnetic field. The Earth itself is a huge, weak magnet, because of hot liquid iron moving deep inside it. The Earth's field reaches every forest, sea and city. A compass needle is a small magnet that is free to turn, and it lines up with the Earth's field. The field has a direction, and it also has a tilt. Near the southern tip of India, the field runs almost level with the ground. In Delhi the field dips into the ground at a slope of about 45 degrees. Near the North Pole the field points almost straight down. So the tilt changes with how far north or south you are.
 - e.g. A phone shows north because it has a tiny magnetic sensor inside.
 - e.g. A sewing needle stroked with a magnet and floated on a leaf in a bowl of water turns to lie north and south.
-- e.g. India's first rocket station was built at Thumba in Kerala in the 1960s. The line where the Earth's field runs level passes close to it.
+- e.g. India's first rocket station was built at Thumba in Kerala in the 1960s. The line where the Earth's field runs level passed almost over it then. That line drifts slowly, and it now lies a little further south.
 ### Migrating birds have a magnetic compass sense · *defined*
 **Definition:** Magnetoreception is the sense of the Earth's magnetic field. To migrate is to travel a long way with the seasons, usually between a breeding place and a feeding place.
 

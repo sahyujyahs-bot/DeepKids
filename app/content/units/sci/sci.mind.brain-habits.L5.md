@@ -55,10 +55,10 @@
 ### A resting brain is busy: it uses almost as much fuel as a brain at work · *defined*
 **Definition:** The brain's fuel is mostly sugar and oxygen, which the blood brings. The more work brain cells do, the more fuel they use.
 
-Lie on a mat with your eyes shut and think of nothing in particular. It feels as if your brain is switched off. The numbers say otherwise. Your brain is about 2 parts in every 100 of your body's weight. Yet it uses about 20 parts in every 100 of the fuel your body burns at rest. Now sit up and do a hard sum. You might expect the brain's fuel use to jump. It rises by less than 5 parts in a hundred. So nearly all of the brain's work goes on whether or not anyone has given you a job. For a long time scientists pictured the brain as a machine that waits for a signal. The fuel numbers show a brain that never stops.
+Lie on a mat with your eyes shut and think of nothing in particular. It feels as if your brain is switched off. The numbers say otherwise. A grown-up's brain is about 2 parts in every 100 of the body's weight. Yet it uses about 20 parts in every 100 of the fuel the body burns at rest. A child's brain takes an even bigger share. Now sit up and do a hard sum. You might expect the brain's fuel use to jump. It rises by less than 5 parts in a hundred. So nearly all of the brain's work goes on whether or not anyone has given you a job. For a long time scientists pictured the brain as a machine that waits for a signal. The fuel numbers show a brain that never stops.
 - e.g. A phone lying on a table with a dark screen is still running many small jobs, and still uses charge.
 - e.g. A ferry tied up at the Fort Kochi jetty with the engine idling still burns diesel.
-- e.g. A child of 30 kilograms has a brain of roughly one and a quarter kilograms. That small part takes a fifth of her resting fuel.
+- e.g. A child of 30 kilograms has a brain of roughly one and a quarter kilograms. That is almost the size of a grown-up's brain. A growing brain is costly, and in childhood it can take more than a third of the body's resting fuel.
 ### A brain scan shows which areas are using more blood, and so which are working harder · *defined*
 **Definition:** A brain scan is a picture made by a machine that measures something inside the head from outside. The kinds called PET and fMRI show where blood flow or fuel use is going up or down.
 
@@ -122,7 +122,7 @@ Habits and wandering are linked. In 2007, Malia Mason and her colleagues gave pe
 ### Mind-wandering is useful: it plans ahead, and it helps new ideas to come · *defined*
 **Definition:** Incubation is what happens when a problem you have set aside gets closer to an answer while you are doing something else.
 
-Much of what minds wander to is the future. A daydream lets you practise what to say to a friend, plan a route or try out an ending for a story. Wandering also helps with new ideas. In 2012, Benjamin Baird and Jonathan Schooler asked people to think of unusual uses for a brick. Then came a break. One group did an easy task that let their minds wander. A second group did a hard task, and a third rested. Then everyone tried the brick problem again. The group who had done the easy task improved the most. A mind that wanders during a lesson or on a busy road misses what matters. The useful skill is to notice where your mind is.
+Much of what minds wander to is the future. A daydream lets you practise what to say to a friend, plan a route or try out an ending for a story. Wandering also helps with new ideas. In 2012, Benjamin Baird and Jonathan Schooler asked people to think of unusual uses for everyday things, such as a brick. Then came a break. One group did an easy task that let their minds wander. A second group did a hard task, and a third rested. Then everyone tried the same problems again. The group who had done the easy task improved the most. A mind that wanders during a lesson or on a busy road misses what matters. The useful skill is to notice where your mind is.
 - e.g. A weaver who is deep in a repeated pattern may find a new border design coming to her.
 - e.g. A child waiting for a bus plans how to build a bridge for a school project.
 - e.g. A walk can help with a problem. In 2014, Marily Oppezzo and Daniel Schwartz found that people walking gave more new ideas than people sitting.
@@ -597,7 +597,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
    **Answer:** A page with three columns. For example: cue, putting on chappals at the door. Action, left foot first. Feeling, ready to go.. *Why:* Noticing comes before changing, and nobody is to blame for a habit.
 10. (perspective) Is the 'me' only a story?  
    **Answer:** Answers vary. A strong answer gives a reason and does not claim that science has settled the question.. *Why:* Science cannot yet settle this, and thoughtful people disagree.
-11. (mcq) After a break with an easy task, people did best at thinking of unusual uses for a brick. What does this suggest?  
+11. (mcq) After a break with an easy task, people did best at thinking of unusual uses for everyday things such as a brick. What does this suggest?  
    Options: Letting the mind wander on an easy task can help ideas come / Hard tasks always help ideas / Rest helps nothing / Bricks are useful  
    **Answer:** Letting the mind wander on an easy task can help ideas come. *Why:* The group who did the easy task improved most. A hard task did not give hidden ideas the same time to come up.
 12. (mcq) Why can you hardly remember a journey that you make every day?  
@@ -650,7 +650,7 @@ Saraswathi smiled and reached for the rope. 'That,' she said, 'is a question for
 - **Why is it so hard to break a bad habit?** (TED-Ed, 5 min) id `wr6fQ4KpbRM`: To see how a habit starts by itself, and why noticing it comes before changing it. *Check:* 
 
 ## Quiz
-1. (mcq) A brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?  
+1. (mcq) A grown-up's brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?  
    Options: The brain rests when no task is set / The resting brain is busy and uses much fuel / The brain is too small to matter / The brain uses fuel only at work  
    **Answer:** The resting brain is busy and uses much fuel. *Why:* The brain uses ten times more fuel than its weight alone would suggest. A hard task raises this by less than 5 parts per 100.
 2. (mcq) Researchers scanned people at rest as a dull comparison. What surprise did they find?  

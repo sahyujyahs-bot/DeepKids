@@ -1,0 +1,15 @@
+{
+ "unit": "sci.chemistry.metals-and-colours.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A ruby is the crystal corundum with a little chromium in it. An emerald is the crystal beryl with a little chromium in it. The chromium has six oxygen neighbours in both stones. The two crystals hold the chromium with different strength."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower level or a higher level of energy. Energy here means the ability to make something move or change. Science has no final definition of what energy is. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. Blue and violet light carry more energy than red light. Strong neighbours push the two shelves further apart. Then higher-energy light is absorbed. Weak neighbours leave the shelves closer, and lower-energy light is absorbed. This picture is a model. It predicts most colours well, and it leaves things out."
+  }
+ ]
+}

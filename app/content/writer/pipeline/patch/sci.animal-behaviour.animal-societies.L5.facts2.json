@@ -1,0 +1,20 @@
+{
+ "unit": "sci.animal-behaviour.animal-societies.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Give-Way Table: check that 24 minutes at a window or a gathering place gives at least 10 clear give-ways in a city.",
+    "Hawk or Dove: check that 20 contests per bag shows the reversal, and that children can add minus numbers.",
+    "Territory Map: check that a magpie robin or bulbul can be followed for ten minutes from a window.",
+    "The eBird species link (ebird.org/species/magrob) could not be opened by a program (the site blocks them); a person should open it once. The three video titles and channels were confirmed; a grown-up should still watch them through."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 11 confirmed, 0 corrected, 0 softened, 4 left."
+  }
+ ]
+}

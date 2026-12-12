@@ -1,0 +1,42 @@
+{
+ "unit": "sci.mind.brain-habits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Lie on a mat with your eyes shut and think of nothing in particular. It feels as if your brain is switched off. The numbers say otherwise. A grown-up's brain is about 2 parts in every 100 of the body's weight. Yet it uses about 20 parts in every 100 of the fuel the body burns at rest. A child's brain takes an even bigger share. Now sit up and do a hard sum. You might expect the brain's fuel use to jump. It rises by less than 5 parts in a hundred. So nearly all of the brain's work goes on whether or not anyone has given you a job. For a long time scientists pictured the brain as a machine that waits for a signal. The fuel numbers show a brain that never stops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "A child of 30 kilograms has a brain of roughly one and a quarter kilograms. That is almost the size of a grown-up's brain. A growing brain is costly, and in childhood it can take more than a third of the body's resting fuel."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.p",
+   "value": "A grown-up's brain is 2 parts per 100 of body weight but uses 20 parts per 100 of fuel at rest. What does this show?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Much of what minds wander to is the future. A daydream lets you practise what to say to a friend, plan a route or try out an ending for a story. Wandering also helps with new ideas. In 2012, Benjamin Baird and Jonathan Schooler asked people to think of unusual uses for everyday things, such as a brick. Then came a break. One group did an easy task that let their minds wander. A second group did a hard task, and a third rested. Then everyone tried the same problems again. The group who had done the easy task improved the most. A mind that wanders during a lesson or on a busy road misses what matters. The useful skill is to notice where your mind is."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "After a break with an easy task, people did best at thinking of unusual uses for everyday things such as a brick. What does this suggest?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The ADHD wording (named once, as decided only by a doctor or psychologist): check with a clinician."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 5 confirmed, 1 corrected, 1 softened, 1 left. Corrected: the figures of 2 parts in 100 of weight and 20 parts in 100 of fuel are for a grown-up; a child's brain takes a far larger share of resting fuel (Kuzawa and colleagues 2014 found a peak of about two thirds in early childhood), so the card, the 30 kilogram example and quiz item 1 now say so. Softened: Baird 2012 used unusual uses of everyday things, and the brick is the usual example of that test. Scripture lines checked against standard translations (Gita 6.35, Dhammapada 1, 2, 33 and 34, Brihadaranyaka 4.4.5, Kural 34, Yoga Sutra 1.2)."
+  }
+ ]
+}

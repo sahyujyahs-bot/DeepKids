@@ -384,10 +384,10 @@
    "concept": "Naked mole-rats and some bats live far longer than their size predicts",
    "status": "debated",
    "definition": "Scientists say a kind ages when the chance of dying rises year by year. If that chance stays flat, the kind may age very little.",
-   "description": "Some small animals live surprisingly long. A naked mole-rat is about as long as your finger. Naked mole-rats live in underground colonies in East Africa. Each colony has one breeding female, whom biologists call the queen. A mouse of the same size lives 2 or 3 years. A naked mole-rat can live more than 30. Rochelle Buffenstein has kept and studied them for decades. In 2018 she and her colleagues reported something startling. In their colony records, the chance of dying did not rise with age. In nearly every other mammal it does. Some scientists are not convinced. The records come from laboratories and include few very old animals. Bats are another surprise. A Brandt's bat, who weighs a few grams, was recorded alive at 41 years.",
+   "description": "Some small animals live surprisingly long. A naked mole-rat is about as long as your finger. Naked mole-rats live in underground colonies in East Africa. Each colony has one breeding female, whom biologists call the queen. A mouse of the same size lives 2 or 3 years. A naked mole-rat can live more than 30. Rochelle Buffenstein has kept and studied them for decades. In 2018 she and her colleagues reported something startling. In their colony records, the chance of dying did not rise with age. In nearly every other mammal it does. Some scientists are not convinced. The records come from laboratories and include few very old animals. Bats are another surprise. A small bat in Siberia, weighing only a few grams, was recorded alive at 41 years. This bat was counted as a Brandt's bat then, and the bats of Siberia are now often named Siberian bats.",
    "examples": [
     "A naked mole-rat can live more than 30 years, about ten times as long as a mouse of the same size.",
-    "A Brandt's bat, found in Europe and Asia, weighs only a few grams, about as much as a ten-rupee coin, and has lived at least 41 years.",
+    "A small bat of Siberia, long counted as a Brandt's bat, weighs only a few grams, about as much as a ten-rupee coin. One such bat lived at least 41 years.",
     "Both animals are well protected from hunters. One lives underground and the other flies and rests in caves."
    ],
    "perspectives": [
@@ -430,7 +430,7 @@
    "concept": "With age, some abilities slow down and others keep growing",
    "status": "defined",
    "definition": "Processing speed is how fast a brain handles something new. Knowledge is what a person has learned and kept.",
-   "description": "Growing old is not all loss. Researchers have followed the same people for decades to see what changes. The Seattle Longitudinal Study, begun by K. Warner Schaie in 1956, tested thousands of adults every seven years. On average, speed at solving new puzzles begins to slow in middle age. But the number of words a person knows keeps rising into the sixties and seventies. So does general knowledge. The psychologist Laura Carstensen found a change in what people care about. Older adults tend to give more of their time to the people and things that matter most to them. In many surveys, older adults also report feeling calmer than younger adults do. These are averages. People differ, and many learn new skills and begin new work late in life.",
+   "description": "Growing old is not all loss. Researchers have followed the same people for decades to see what changes. The Seattle Longitudinal Study, begun by K. Warner Schaie in 1956, tested thousands of adults every seven years. On average, speed at solving new puzzles begins to slow in middle age. But the number of words a person knows keeps rising or holds steady into the sixties, and falls only slowly after that. So does general knowledge. The psychologist Laura Carstensen found a change in what people care about. Older adults tend to give more of their time to the people and things that matter most to them. In many surveys, older adults also report feeling calmer than younger adults do. These are averages. People differ, and many learn new skills and begin new work late in life.",
    "examples": [
     "A fisherwoman who has worked the coast at Kovalam for fifty years reads the sky and the sea. A newcomer cannot yet do this.",
     "A retired teacher often knows the families and stories of a whole village better than any new arrival.",
@@ -456,7 +456,7 @@
    "description": "A long life gathers knowledge, and a group can use it. Elephant families are led by the oldest female, called the matriarch. In 2001, Karen McComb's team played recorded elephant calls to families in Amboseli, Kenya. Families with older matriarchs told the calls of friends from the calls of strangers far better. They bunched together only when a real stranger called. Herds of Asian elephants in the forests of Kerala and Tamil Nadu are led by an older female too. People depend on elders in the same way. In 1907 a great sea wave struck Simeulue island in Indonesia. Elders kept telling the story of that wave. In 2004 the sea drew back again. Most islanders ran to high ground at once, and very few died.",
    "examples": [
     "Orca grandmothers lead their families to salmon in poor years, as the Class 3 lesson on growing old tells.",
-    "In a severe drought in Tarangire, Tanzania, in 1993, elephant families led by older matriarchs lost fewer calves.",
+    "In a severe drought in Tarangire, Tanzania, in 1993, elephant families who left the park to look for food and water lost far fewer calves than families who stayed. Calves of experienced mothers also lived more often than calves of young mothers.",
     "An albatross called Wisdom was ringed on Midway Atoll in 1956. She was still raising chicks at the age of at least 70.",
     "Many farmers and fisherfolk in India learn the signs of rain and tide from an older neighbour."
    ],
@@ -717,7 +717,7 @@
    {
     "source": "Analects 2.4, by the followers of Confucius, China, about 500 BCE",
     "teaching": "Confucius described his own life in stages: learning at fifteen, finding his footing at thirty, and by seventy following his heart without going wrong.",
-    "link": "The lesson found that knowledge often keeps rising into the sixties and seventies. The Analects describe ageing as a stage of growth, not only of loss."
+    "link": "The lesson found that knowledge often keeps rising into the sixties. The Analects describe ageing as a stage of growth, not only of loss."
    }
   ],
   "science": [
@@ -801,24 +801,9 @@
   ]
  },
  "playtest": {
-  "note": "Written as a deep part only. Every claim about a real animal, person or text is hedged where I am not fully sure, and the list below is what a person must check before publishing. Cards use 'they' for living beings and 'non-human animals' for other animals. No dosing, diet or treatment advice is given for children. The care card refers to 112 and tells a child to fetch a grown-up for a fall. Fact check 8 Dec 2026: 22 items checked. Checked against PubMed: Fiatarone 1990 (walking-frame detail removed; strength rise and gait speed kept) and Levy 2002 (people were 50 or older, not middle-aged). Corrected: oldest person about 122; elephant TP53 papers 2015 and 2016; harpoon and ear-plug wording softened; Adwaita shown as a disputed claim; Ohio named for the Levy study. The rest are well-known results written from memory and still need a person's check. Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): cards reordered so that cells, DNA and proteins are explained before damage and repair, and natural selection before the two reasons for ageing. The old first card was split in two, and the range of lifespans moved up as the puzzle. Two foundation cards were added (cells and DNA; natural selection). New facts added and listed in verify. Review 12 Dec 2026: bean model (a1) simulated, the stated leftovers 0 to 1, about 2 and about 12 match; card game ends because every turn removes a card from a hand; Levy's 660 adults and 7.5 years, WHO 2021 one in two, Simeulue 1907 and 2004, McComb 2001 and Wisdom 1956 agree with the papers as known to the reviewer. Adwaita stays worded as an unproven claim. Softened Brandt's bat weight, monkey passage, seed claim; teak card given a game value of 120 so the line has one order.",
+  "note": "Written as a deep part only. Every claim about a real animal, person or text is hedged where I am not fully sure, and the list below is what a person must check before publishing. Cards use 'they' for living beings and 'non-human animals' for other animals. No dosing, diet or treatment advice is given for children. The care card refers to 112 and tells a child to fetch a grown-up for a fall. Fact check 8 Dec 2026: 22 items checked. Checked against PubMed: Fiatarone 1990 (walking-frame detail removed; strength rise and gait speed kept) and Levy 2002 (people were 50 or older, not middle-aged). Corrected: oldest person about 122; elephant TP53 papers 2015 and 2016; harpoon and ear-plug wording softened; Adwaita shown as a disputed claim; Ohio named for the Levy study. The rest are well-known results written from memory and still need a person's check. Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 0 softened, 1 left. Fable rewrite of the deep parts (12 Dec 2026): cards reordered so that cells, DNA and proteins are explained before damage and repair, and natural selection before the two reasons for ageing. The old first card was split in two, and the range of lifespans moved up as the puzzle. Two foundation cards were added (cells and DNA; natural selection). New facts added and listed in verify. Review 12 Dec 2026: bean model (a1) simulated, the stated leftovers 0 to 1, about 2 and about 12 match; card game ends because every turn removes a card from a hand; Levy's 660 adults and 7.5 years, WHO 2021 one in two, Simeulue 1907 and 2004, McComb 2001 and Wisdom 1956 agree with the papers as known to the reviewer. Adwaita stays worded as an unproven claim. Softened Brandt's bat weight, monkey passage, seed claim; teak card given a game value of 120 so the line has one order. Second fact check (12 Dec 2026): 11 confirmed, 2 corrected, 1 softened, 0 left. Corrected: the bat recorded at 41 years lived in Siberia and such bats are now classed as Siberian bats, not Brandt's bats; the 1993 Tarangire drought study (Foley and colleagues 2008) found that families who left the park and calves of experienced mothers did better, and does not report matriarch age, so the card and the worksheet item now say that. Softened: in the Seattle study word knowledge holds up into the sixties and declines slowly later, so 'and seventies' was removed. Scripture lines were checked against standard translations (Analects 2.4, Gita 2.22 and 2.27, Dhammapada verse 151 in chapter 11).",
   "main_investigation": "The Old Seed Test. Materials: whole green gram (moong) seeds, not split dal. About 20 from the oldest packet or tin you can find (at least two years old, and the older the better) and about 20 from a fresh packet. Two plates or shallow bowls, two pieces of clean cloth or kitchen paper, water, two labels. Day 1: lay each cloth in its own plate, wet both with the same amount (about 3 tablespoons), and spread 20 seeds on each without touching. Cover both plates with a second plate and keep them in the same dim place. Day 2: look, and add one tablespoon of water to any cloth that is drying. Day 3: count the seeds with a tiny root showing and measure the longest root in each plate. In cool weather count again on Day 4 or Day 5. Prediction asked first: which plate will sprout more and why. Backup: if fewer than 15 of the 20 fresh seeds have sprouted by Day 5, the fresh seeds are not fresh enough, so buy a new packet. If both plates sprout alike, that is a result: the old seeds had not aged enough to show it, so try again with the oldest packet you can find. Nothing is eaten. Wash hands after, and put the used cloth and seeds in the compost or the bin.",
-  "verify": [
-   "Analects 2.4 and 2.7, Gita 2.22 and chapter 2, Dhammapada chapter 11 chariot line.",
-   "Harman 1956 free-radical idea, and that later tests did not support it as the whole cause.",
-   "Hayflick and Moorhead 1961: about 50 divisions.",
-   "Spalding and Frisén carbon-14 dating of cells, from 2005, Karolinska Institute.",
-   "Baker and van Deursen 2011 at the Mayo Clinic: muscles and eyes stayed healthier.",
-   "Jonathan: arrival on Saint Helena in 1882 and the 1880s photograph.",
-   "2007 bowhead whale with a harpoon fragment made in about the 1880s.",
-   "McComb 2001: families with older matriarchs bunched only for real strangers.",
-   "Tarangire drought of 1993 and calf survival (Foley and colleagues 2008).",
-   "Simeulue 2004: very few deaths.",
-   "Seattle Longitudinal Study tested every seven years.",
-   "Masada date seeds: planted 2005, one of three sprouted (Sallon and colleagues 2008).",
-   "Great Banyan at Howrah: more than 200 years, thousands of prop-root trunks.",
-   "Brandt's bat weight (a few grams) against a ten-rupee coin (check the coin's weight)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "ageing",
    "lifespan",
@@ -1143,7 +1128,7 @@
        "b": "More than 30 years. Scientists are still arguing about whether they age at all."
       },
       {
-       "f": "Brandt's bat",
+       "f": "A small bat of Siberia",
        "b": "41 years has been recorded. He weighs only a few grams."
       },
       {
@@ -2714,15 +2699,15 @@
     },
     {
      "t": "mcq",
-     "p": "In the 1993 drought at Tarangire, families led by older matriarchs lost fewer calves. What is the best reading?",
+     "p": "In the 1993 drought at Tarangire, calves of experienced mothers lived more often than calves of young mothers. What is the best reading?",
      "opts": [
-      "Older leaders may hold knowledge that helps the whole herd",
+      "Older elephants may hold knowledge that helps the young",
       "Older elephants run faster",
       "Calves prefer older leaders",
-      "Droughts hurt only younger leaders"
+      "Droughts hurt only young mothers"
      ],
      "a": 0,
-     "why": "Researchers suggest that an older matriarch knows more about who is who and where to go. This is a link, and not yet a proof.",
+     "why": "Researchers suggest that an older elephant knows more about where to find food and water in a bad year. This is a link, and not yet a proof.",
      "outcome": 5
     },
     {

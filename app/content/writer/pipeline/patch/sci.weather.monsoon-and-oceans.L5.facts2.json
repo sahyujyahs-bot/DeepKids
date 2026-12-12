@@ -1,0 +1,35 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.one_view",
+   "value": "The see-saw of pressure is measured and agreed. Walker could not explain it, and some scientists of his time doubted that it meant anything."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "In about half of the El Niño years since 1950, the monsoon was not deficient. Counts differ a little. In 1997 a very strong El Niño came with normal rain. The Indian Ocean, the place of the warm water and the breaks inside the season all matter too."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For generations, fishers on the coast of Peru saw that in some years, around Christmas, the sea turned warm and the fish went away. They called it El Niño. For a long time it was thought of as a local event. In India the monsoon failed in 1899 CE and famine followed. In 1904 CE Gilbert Walker took charge of India's weather office. He and his Indian staff compared weather records from all over the world by hand, hoping to forecast the monsoon. They found a see-saw of air pressure across the Pacific, the Southern Oscillation. Walker could not say what drove it, and some scientists doubted it. Nobody linked it with Peru's warm sea. That seemed reasonable, because the two places are half a world apart. In 1969 CE Jacob Bjerknes showed that the warm sea and the see-saw are two sides of one process. In 1975 CE Klaus Wyrtki showed how the warm water moves. The surprise El Niño of 1982 led to the line of buoys. In 1986 CE came the first forecast by computer. In 1999 CE N. H. Saji and others found the Indian Ocean's own see-saw."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Trade Wind Tray rise at the far end is a home trial: a parent must try it once and write the true number.",
+    "Chandogya Upanishad 6.12 to 6.13, Tirukkural 11 and the Indra's net wording: paraphrased; needs a reader of the Sanskrit and Tamil texts.",
+    "Walker's finding doubted in his time: a history of the Southern Oscillation (Katz 2002) should be read; the text now says 'some scientists'.",
+    "Thermocline in the east Pacific: the text says about 50 metres; one reference page gives about 30. Sea temperatures are rounded."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 17 confirmed (three-quarters of the rain; about half of farmland rain-fed; Chennai 2019; dipole years 1997 and 2019 and the East Africa floods; Gadgil 2004; Krishna Kumar 2006; Modoki; Kerala 2018, 1924 and about 65,000 rescued; Roxy 2017; Chennai 2015; about 70 buoys to 500 metres; the spring forecast dip; Pleiades and Karthigai; Madden and Julian 1971; smaller harvest falls; Cobb 2003; Walker's Indian clerks; the half-metre sea height), 0 corrected, 2 softened (El Niño years with a deficient monsoon are 7 of 16 by the government's count and 9 of 16 by another, so the text says about half; 'many scientists dismissed' is now 'some scientists doubted'), 4 left."
+  }
+ ]
+}

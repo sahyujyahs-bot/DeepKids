@@ -1,0 +1,24 @@
+{
+ "unit": "sci.weather.forecasting.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "The European weather centre started making ensemble forecasts in 1992 CE, at first three times a week, and every day from 1994 CE."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Forks Test spread of the marble depends on the tray and must be tried once by a parent.",
+    "Tao Te Ching 64 wording and Udana 6.4 summary are paraphrased without verse numbers beyond the chapter; a reader of the text should confirm the paraphrases.",
+    "Fishing communities' signs reported as sound by researchers: name a study before quoting it more strongly."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 11 confirmed (Anna Mani 1948 and nearly 100 instruments, by the World Meteorological Organization too; the weather office 1875 and the 1864 cyclone; 1,013 hectopascals; Torricelli 1643; Hamilton and Fetter; Ghagh and Bhaddari; April and end-of-May monsoon forecasts; farm advice on Tuesdays and Fridays; Teisserenc de Bort's doubt; Fani 64 deaths in Odisha and over 1.2 million moved, about 10,000 deaths in 1999; Klara Dan von Neumann), 1 corrected (the European centre's ensembles ran three times a week from 1992 and daily only from 1994), 0 softened, 3 left."
+  }
+ ]
+}

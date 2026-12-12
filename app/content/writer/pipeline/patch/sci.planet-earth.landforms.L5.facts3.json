@@ -1,0 +1,10 @@
+{
+ "unit": "sci.planet-earth.landforms.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.24.description",
+   "value": "What people grow and dig depends on the ground. The alluvium of the plains grows wheat, rice and sugarcane. The black soil of the Deccan grows cotton and jowar. Red soils of the southern plateau, weathered from very old rock, grow ragi, groundnut and pulses. Wet hill slopes of the Western Ghats and Assam grow tea, coffee and spices. The sandy Thar grows bajra, a millet that needs little water. Under the ground, the old rocks of the Chota Nagpur plateau hold coal, iron ore and mica. Most of India's coal formed from forests that grew 250 to 300 million years ago. Fast Himalayan rivers turn turbines for electricity. The same list can be read as wealth to use, or as the homes of other beings."
+  }
+ ]
+}

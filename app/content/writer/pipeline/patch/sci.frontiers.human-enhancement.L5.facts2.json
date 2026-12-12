@@ -1,0 +1,27 @@
+{
+ "unit": "sci.frontiers.human-enhancement.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "So far the helpers restored something or opened a door. A few people have gone to the far end of the slope. Neil Harbisson, an artist raised in Spain, has seen only shades of grey since birth. Since 2004 he has worn a thin antenna. It is now fixed to the bone at the back of his skull. A sensor at its tip reads the colour in front of him. The antenna turns each colour into a buzz that travels through the bone to his inner ear. He says he hears red as one note and blue as another. The sensor also picks up infrared and ultraviolet light, which human eyes cannot see. He reports weeks of headaches and months of learning."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Pea Race: check that 20 peas take between 20 and 90 seconds with each tool, so the times are easy to compare, and that the spoon scoops faster than the tweezers in the second job.",
+    "Notebook Mind: check that a child does not guess the surprise test, and that parents explain it afterwards.",
+    "Fair Throw: check that families can agree on new rules in about ten minutes.",
+    "Videos: titles and channels were confirmed (AFP, The Indian Express, Mint) but the films were not watched through; check them before use. The Oxford Cabinet link could not be opened by a program.",
+    "That many people in India who need glasses lack them is stated without a number; add a sourced figure if one is found.",
+    "Neil Harbisson's account of the hospital committee, the headaches and the notes he hears (his own telling). Reference pages confirm the antenna (used since 2004, later fixed into the skull, sensing infrared and ultraviolet); the committee and the headaches rest on his own account, and the unit says so."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 8 confirmed, 1 corrected, 0 softened, 6 left."
+  }
+ ]
+}

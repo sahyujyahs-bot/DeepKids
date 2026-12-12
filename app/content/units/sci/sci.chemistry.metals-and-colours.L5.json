@@ -350,8 +350,8 @@
   {
    "concept": "Ruby and emerald hold the same chromium, held a little tighter in one than in the other",
    "status": "defined",
-   "definition": "A ruby is the crystal corundum with a little chromium in it. An emerald is the crystal beryl with a little chromium in it. The chromium has six oxygen neighbours in both stones, slightly closer in ruby.",
-   "description": "Now the gems. A ruby is a crystal called corundum, made of aluminium and oxygen. An emerald is a different crystal, called beryl. Both crystals are colourless when pure. In both, a few aluminium atoms are replaced by chromium atoms. Each chromium atom sits among six oxygen atoms. In ruby those six oxygens sit a little closer to the chromium. That tighter hold makes the chromium absorb violet light and yellow-green light. Mostly red passes through, with a little blue. In emerald the six oxygens sit a little further away. The looser hold shifts what is absorbed. Now violet and red light are taken in, and green passes through. One metal, two crystals, two colours.",
+   "definition": "A ruby is the crystal corundum with a little chromium in it. An emerald is the crystal beryl with a little chromium in it. The chromium has six oxygen neighbours in both stones. The two crystals hold the chromium with different strength.",
+   "description": "Now the gems. A ruby is a crystal called corundum, made of aluminium and oxygen. An emerald is a different crystal, called beryl. Both crystals are colourless when pure. In both, a few aluminium atoms are replaced by chromium atoms. Each chromium atom sits among six oxygen atoms. In ruby the crystal around the chromium acts on the chromium more strongly. That tighter hold makes the chromium absorb violet light and yellow-green light. Mostly red passes through, with a little blue. In emerald the crystal acts on the chromium more weakly. The looser hold shifts what is absorbed. Now violet and red light are taken in, and green passes through. One metal, two crystals, two colours.",
    "examples": [
     "Corundum with iron and titanium in place of chromium is a blue sapphire.",
     "Some emeralds get part of their green from another metal, vanadium.",
@@ -364,10 +364,10 @@
     },
     {
      "who": "Chemists who measure crystals with X-rays",
-     "explanation": "They have measured the distance from the chromium to its oxygens in both stones. The shorter distance goes with the red stone, and the longer with the green."
+     "explanation": "They have measured which light each stone absorbs. The stronger hold goes with the red stone, and the weaker with the green. Many textbooks say the oxygens sit closer in ruby. X-ray measurements in the 2000s CE found the two distances almost equal. Some physicists now point to the electric pull of the rest of the crystal."
     }
    ],
-   "art": "A red stone and a green stone, each with a small diagram of one chromium atom ringed by six oxygen atoms, the ring drawn slightly smaller under the red stone.",
+   "art": "A red stone and a green stone, each with a small diagram of one chromium atom ringed by six oxygen atoms, with thicker arrows pressing inward on the atom under the red stone.",
    "context": "This card answers the opening question about the ruby and the emerald."
   },
   {
@@ -397,7 +397,7 @@
    "concept": "Why neighbours change the colour: they change how much energy the metal's electrons need to jump",
    "status": "idea",
    "definition": "Atoms hold electrons. In a metal atom some electrons can jump from a lower energy level to a higher one by absorbing light. The neighbours set the size of that jump, and so the colour of light absorbed.",
-   "description": "Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower level or a higher level of energy. Energy here means the ability to make something move or change. Science has no final definition of what energy is. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. Blue and violet light carry more energy than red light. Neighbours packed close push the two shelves further apart. Then higher-energy light is absorbed. Neighbours held loosely leave the shelves closer, and lower-energy light is absorbed. This picture is a model. It predicts most colours well, and it leaves things out.",
+   "description": "Why should neighbours matter? Chemists have a working picture. Every atom has tiny pieces called electrons on its outside. In metals such as chromium, iron and copper, some outer electrons can sit at a lower level or a higher level of energy. Energy here means the ability to make something move or change. Science has no final definition of what energy is. Think of a lower shelf and an upper shelf. To lift an electron to the upper shelf, the atom must absorb light of exactly the right energy. Blue and violet light carry more energy than red light. Strong neighbours push the two shelves further apart. Then higher-energy light is absorbed. Weak neighbours leave the shelves closer, and lower-energy light is absorbed. This picture is a model. It predicts most colours well, and it leaves things out.",
    "examples": [
     "The model correctly predicts that the tighter hold in ruby and the looser hold in emerald give different colours.",
     "Swap the water around copper for ammonia, and the model predicts a deeper blue. That is what is seen in a laboratory.",
@@ -761,8 +761,8 @@
   {
    "claim": "Molecule-sized magnets will store the data in future computers.",
    "who": "Some researchers in molecular magnetism, since the 1990s",
-   "for": "One molecule is far smaller than the patch of metal a disk uses for one bit. The working temperature has risen from 4 kelvin to 80 kelvin in 25 years.",
-   "against": "80 kelvin is still far colder than any home freezer. Nobody knows if a molecule can hold its direction in a warm room. Other ways of storing data keep improving.",
+   "for": "One molecule is far smaller than the patch of metal a disk uses for one bit. The working temperature rose from 4 kelvin to 80 kelvin in 25 years. A molecule reported in 2025 CE held on, weakly, up to 100 kelvin.",
+   "against": "Even 100 kelvin is still far colder than any home freezer. Nobody knows if a molecule can hold its direction in a warm room. Other ways of storing data keep improving.",
    "status": "debated",
    "context": "This is a live argument between chemists who make the molecules and engineers who would have to use them."
   },
@@ -1434,7 +1434,7 @@
      "items": [
       {
        "f": "The red of a ruby.",
-       "b": "Chromium, squeezed tightly among six oxygen atoms in corundum."
+       "b": "Chromium, held strongly among six oxygen atoms in corundum."
       },
       {
        "f": "The green of an emerald.",
@@ -2025,10 +2025,10 @@
       "The amount of chromium",
       "The age of the stone",
       "The size of the stone",
-      "How tightly the oxygen atoms around the chromium are held"
+      "How strongly the crystal around the chromium holds the chromium"
      ],
      "a": 3,
-     "why": "Tighter oxygens in corundum, looser in beryl, so different colours are absorbed.",
+     "why": "A stronger hold in corundum and a weaker hold in beryl, so different colours are absorbed.",
      "outcome": 3
     },
     {
@@ -2089,7 +2089,7 @@
      "t": "write",
      "p": "The shelf picture of colour is called a model. Give one thing it explains and one thing it misses.",
      "lines": 3,
-     "a": "It explains why ruby and emerald differ: closer neighbours push the shelves further apart. It misses colours made when an electron hops between two metal atoms, such as Prussian blue.",
+     "a": "It explains why ruby and emerald differ: neighbours that act more strongly push the shelves further apart. It misses colours made when an electron hops between two metal atoms, such as Prussian blue.",
      "why": "Knowing what a model misses is as useful as knowing what it explains.",
      "outcome": 7
     },
@@ -2239,7 +2239,7 @@
      "t": "write",
      "p": "Explain in three sentences why a ruby is red, using the words absorb, chromium and neighbours.",
      "lines": 2,
-     "a": "A ruby holds chromium among six oxygen neighbours. Those neighbours are held closely, which makes the chromium absorb violet and yellow-green light. The light left over for your eye is mostly red.",
+     "a": "A ruby holds chromium among six oxygen neighbours. Those neighbours act on the chromium strongly, which makes the chromium absorb violet and yellow-green light. The light left over for your eye is mostly red.",
      "why": "If you can write these three sentences you have the heart of the lesson.",
      "outcome": 3
     },
@@ -2514,7 +2514,7 @@
     "Magnesium"
    ],
    "a": 0,
-   "why": "Both crystals are colourless when pure. A few aluminium atoms are replaced by chromium atoms. The oxygen neighbours sit closer in ruby and further away in emerald.",
+   "why": "Both crystals are colourless when pure. A few aluminium atoms are replaced by chromium atoms. The ruby crystal acts on the chromium more strongly than the emerald crystal does.",
    "outcome": 3
   },
   {
@@ -2748,7 +2748,7 @@
    "title": "The colours of rubies and emeralds (LibreTexts)",
    "url": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Crystal_Field_Theory/The_Colors_of_Rubies_and_Emeralds",
    "kind": "reference",
-   "why": "Where the chromium figures and the oxygen distances in this lesson come from."
+   "why": "Where the chromium figures and the textbook account of ruby and emerald come from."
   },
   {
    "title": "Copper(II) sulfate, including the water it holds (Wikipedia)",
@@ -2993,7 +2993,7 @@
    "DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'."
   ],
   "science": [
-   "The colours of rubies and emeralds, LibreTexts: about one aluminium place in a hundred holds chromium in each, the chromium sits among six oxygens, and the shorter chromium to oxygen distances in corundum give red while the longer ones in beryl give green.",
+   "The colours of rubies and emeralds, LibreTexts: about one aluminium place in a hundred holds chromium in each, the chromium sits among six oxygens, and the shorter chromium to oxygen distances in corundum give red while the longer ones in beryl give green. (X-ray measurements reported in the 2000s CE find the two distances almost equal; see García-Lastra and others, arXiv 0805.3186, who point to the electric field of the whole crystal.)",
    "Copper(II) sulfate, Wikipedia: the anhydrous form is white and the pentahydrate bright blue, with two waters lost near 63 degrees Celsius, two more near 109 and the last near 200.",
    "Coloration, nitrogenous pigments, Britannica: haem holds a ferrous iron atom at its centre, the chlorophylls are magnesium porphyrin compounds, and every porphyrin is built on a large ring made from four pyrrole rings.",
    "Hemocyanin, Wikipedia: two copper atoms reversibly bind one oxygen molecule, the oxygenated form is blue and the deoxygenated form colourless, found in molluscs and arthropods including horseshoe crabs, whose hemocyanin runs to forty eight chains.",
@@ -3003,8 +3003,8 @@
    "Single-molecule magnet, Wikipedia: the manganese twelve acetate cluster holds a central cube of four manganese ringed by eight more, with slow relaxation below about four kelvin.",
    "Magnetic bistability in a metal-ion cluster, Sessoli, Gatteschi, Caneschi and Novak, Nature 365, pages 141 to 143, 1993, with the chemistry authors at the University of Florence.",
    "Complex ions and colour, Chemguide: copper sulphate solution is pale blue because it absorbs red light, and swapping water for ammonia around the copper deepens the blue by widening the gap the electrons must jump.",
-   "Guo and others, Science 2018: a dysprosium metallocene single molecule magnet with magnetic hysteresis up to 80 kelvin.",
-   "Indian metal traditions: Susan La Niece, Bidri ware and its black patina (2015); Sharada Srinivasan, Aranmula metal mirror (NIAS, 2023); Craddock and others on zinc at Zawar (via NIAS lectures); NIAS Metals and Civilizations on the Delhi iron pillar; Kerala GI listing for Aranmula Kannadi.",
+   "Guo and others, Science 2018: a dysprosium metallocene single molecule magnet with magnetic hysteresis up to 80 kelvin. Emerson-King and others, Nature 643, 2025: soft magnetic hysteresis in a dysprosium complex up to 100 kelvin.",
+   "Indian metal traditions: Susan La Niece and Graham Martin, The technical examination of Bidri ware (1987); Sharada Srinivasan, Aranmula metal mirror (NIAS, 2023); Craddock and others on zinc at Zawar (via NIAS lectures); NIAS Metals and Civilizations on the Delhi iron pillar; Kerala GI listing for Aranmula Kannadi.",
    "R. Balasubramaniam, 'On the corrosion resistance of the Delhi iron pillar', Corrosion Science 42, 2000.",
    "P. T. Craddock, I. C. Freestone, L. K. Gurjar, A. Middleton and L. Willies, 'Zinc in India', in 2000 Years of Zinc and Brass, British Museum Occasional Paper 50, 1990.",
    "G. Kirchhoff and R. Bunsen, 'Chemical analysis by observation of spectra', Annalen der Physik und Chemie 110, 1860; accounts of the 1868 eclipse observed at Guntur and the naming of helium.",
@@ -3022,7 +3022,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards, up from 14: atoms, metals and compounds come first, then what colour is, then the neighbour idea; new cards on flame colours (reading only), iron-tannin ink, copper patina, rust and the Delhi pillar, alloys, Zawar zinc, Bidri, and the electrons behind magnetism). Nothing in the deep part asks for heat: copper sulphate, flame tests and all furnace work are described for reading only. Written in a Duet session and reviewed on 11 December 2026. Not yet tried at home. About 32 claims were looked at: the Indian metal items (Bidri, Aranmula, Zawar, Delhi pillar) and the 80 kelvin molecule magnet record were checked against web sources; the rest were checked against the unit's named sources and not all were reopened. The ink and dye recipes use cold brewed tea and vinegar iron water, so no step uses heat; they are untested. Review 12 Dec 2026: read every card in order, rechecked every key and number by hand and by program. Checked by web: the Bidri paste (soil from Bidar fort with ammonium chloride on a zinc alloy with about one part copper in sixteen), Aranmula (front-surface mirror, Vishwakarma workshops, one study with about a third tin, recipe kept secret), Zawar (zinc distillation from the 1100s CE, dates differ between sources). Removed the unsupported soil-tasting claim and the La Niece attribution, softened the Aranmula polishing and tin lines, the ruby chromium share, the cold-water haemocyanin line, and the single-molecule magnet record (now 'reported in 2018'). Fixed a one-hour versus fifteen-minute mismatch in the dye book, a story line that said alum for an un-mordanted cloth, a worksheet item that repeated a quiz item, and a stray 'it' for octopuses. Everything in the home studies stays unheated. Art key expl.7 sits on the right card.",
+  "note": "Deep part rewritten for clarity on 12 Dec 2026 (24 cards, up from 14: atoms, metals and compounds come first, then what colour is, then the neighbour idea; new cards on flame colours (reading only), iron-tannin ink, copper patina, rust and the Delhi pillar, alloys, Zawar zinc, Bidri, and the electrons behind magnetism). Nothing in the deep part asks for heat: copper sulphate, flame tests and all furnace work are described for reading only. Written in a Duet session and reviewed on 11 December 2026. Not yet tried at home. About 32 claims were looked at: the Indian metal items (Bidri, Aranmula, Zawar, Delhi pillar) and the 80 kelvin molecule magnet record were checked against web sources; the rest were checked against the unit's named sources and not all were reopened. The ink and dye recipes use cold brewed tea and vinegar iron water, so no step uses heat; they are untested. Review 12 Dec 2026: read every card in order, rechecked every key and number by hand and by program. Checked by web: the Bidri paste (soil from Bidar fort with ammonium chloride on a zinc alloy with about one part copper in sixteen), Aranmula (front-surface mirror, Vishwakarma workshops, one study with about a third tin, recipe kept secret), Zawar (zinc distillation from the 1100s CE, dates differ between sources). Removed the unsupported soil-tasting claim and the La Niece attribution, softened the Aranmula polishing and tin lines, the ruby chromium share, the cold-water haemocyanin line, and the single-molecule magnet record (now 'reported in 2018'). Fixed a one-hour versus fifteen-minute mismatch in the dye book, a story line that said alum for an un-mordanted cloth, a worksheet item that repeated a quiz item, and a stray 'it' for octopuses. Everything in the home studies stays unheated. Art key expl.7 sits on the right card. Second fact check (12 Dec 2026): 10 confirmed (Delhi pillar 7.2 metres, over 6 tonnes, phosphorus layer, Balasubramaniam; Aranmula about a third tin, Sharada Srinivasan; kasimi; Mohenjo-daro madder cloth; Nachiarkoil; Swamimalai lost wax; Nagarjuna about 150 to 250 CE; the blue jackal; Galileo 1623; ammonia deepening the blue), 3 corrected (ruby and emerald: X-ray studies find the chromium to oxygen distances almost equal, so the cards no longer say the oxygens sit closer in ruby; a molecule magnet working up to 100 kelvin was reported in 2025; the Bidri study is La Niece and Martin 1987), 0 softened, 3 left.",
   "watch": [
    "In the ink study, whether the lemon cup really stays lighter than the plain iron cup. If it does not, the tea may be too weak or too much iron water went in.",
    "In the three dish study, whether anything shows by day 2. In a dry room it may take the full three days, and the tissue may need to stay damp.",
@@ -3034,11 +3034,8 @@
   ],
   "verify": [
    "Home trials still needed: ink in four cups (cold-brew tea, effect of lemon and alum), three copper dishes, five-day dye book.",
-   "Delhi iron pillar details (about 7 metres, about 6 tonnes, phosphorus layer) and Balasubramaniam's studies.",
-   "Aranmula alloy share of tin (one study, makers keep their recipe) and the name of the researcher; Susan La Niece's Bidri study (source not found online).",
-   "Kalamkari kasimi, Mohenjo-daro madder cloth, Nachiarkoil lamps, Swamimalai wax method: details from craft sources.",
-   "Yoga Sutra 1.41, Nagarjuna's date, the blue jackal tale and Galileo's Assayer: exact wording and place.",
-   "Ruby and emerald chromium to oxygen distances, ammonia deepening the blue (reference pages), whether a molecule magnet above 80 kelvin has been reported since 2018."
+   "Yoga Sutra 1.41: the paraphrase needs a reader of the text.",
+   "Ruby and emerald: the unit now says the crystal acts more strongly on chromium in ruby, and gives both the textbook reason (closer oxygens) and the X-ray finding of almost equal distances. A chemist should read card 7 once."
   ],
   "main_investigation": "The Ink That Makes Itself: add drops of iron water (rusty nails soaked in vinegar) to four cups of cold-brewed tea, one of them with lemon juice, and compare the colours.",
   "flashcard_words": [

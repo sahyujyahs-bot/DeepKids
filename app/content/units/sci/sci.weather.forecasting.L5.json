@@ -260,7 +260,7 @@
    "description": "If the start can never be exact, one forecast alone could mislead. So forecasters make about 50. Each run starts from the best picture with tiny changes, about as big as the measuring errors. Then they look at all the runs together. This set is called an ensemble. When all 50 runs send a cyclone to the same stretch of coast, the forecast is trusted. When some runs go to Odisha and some to Bangladesh, forecasters say so and warn a wider area. The spread also gives a number. If 35 of the 50 runs show rain over your district, the chance of rain is 35 out of 50, which is 70 out of 100.",
    "examples": [
     "A cyclone track map shows a 'cone' that widens with each day ahead, because the runs spread further apart.",
-    "The European weather centre started making ensemble forecasts every day in 1992 CE.",
+    "The European weather centre started making ensemble forecasts in 1992 CE, at first three times a week, and every day from 1994 CE.",
     "The ensemble does not remove chaos. It measures how much chaos matters this time."
    ],
    "perspectives": [],
@@ -619,23 +619,12 @@
   ]
  },
  "playtest": {
-  "note": "Deep parts rewritten on 12 Dec 2026 for reading order: the four numbers now come first, with humidity and air pressure each explained on their own card before any card uses them. New cards: reading signs (farmers and fishers), warnings and the four colours. Written on paper and not tried at home, so the deep truth says 'usually' and 'should'. The Forks Test uses a tray, a marble and round blocks: no flame, no heat, no mains electricity. Keep marbles away from children under 5. A parent should try the test once first, because the spread depends on where the blocks sit. Backup if there is no marble: a round chickpea or a clay ball. Earlier fact checks (11 and 12 Dec 2026) confirmed Fani's figures, Kalpana-1, Lorenz's rounding of 0.506127, Richardson's six weeks and 64,000 people, ENIAC 1950 with Klara Dan von Neumann, Udana 6.4, Laplace 1814 and the 5-day claim. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): Bharat Forecast System 6 km (launched 26 May 2025) and Anna Mani's 1948 start checked; Fani wording corrected; panchang and fishers' signs softened; 'her' for a cyclone changed to 'it'; rain-gauge note added for narrower bottles.",
+  "note": "Deep parts rewritten on 12 Dec 2026 for reading order: the four numbers now come first, with humidity and air pressure each explained on their own card before any card uses them. New cards: reading signs (farmers and fishers), warnings and the four colours. Written on paper and not tried at home, so the deep truth says 'usually' and 'should'. The Forks Test uses a tray, a marble and round blocks: no flame, no heat, no mains electricity. Keep marbles away from children under 5. A parent should try the test once first, because the spread depends on where the blocks sit. Backup if there is no marble: a round chickpea or a clay ball. Earlier fact checks (11 and 12 Dec 2026) confirmed Fani's figures, Kalpana-1, Lorenz's rounding of 0.506127, Richardson's six weeks and 64,000 people, ENIAC 1950 with Klara Dan von Neumann, Udana 6.4, Laplace 1814 and the 5-day claim. New facts added in this rewrite are listed in verify. Review 12 Dec 2026 (Sonnet): Bharat Forecast System 6 km (launched 26 May 2025) and Anna Mani's 1948 start checked; Fani wording corrected; panchang and fishers' signs softened; 'her' for a cyclone changed to 'it'; rain-gauge note added for narrower bottles. Second fact check (12 Dec 2026): 11 confirmed (Anna Mani 1948 and nearly 100 instruments, by the World Meteorological Organization too; the weather office 1875 and the 1864 cyclone; 1,013 hectopascals; Torricelli 1643; Hamilton and Fetter; Ghagh and Bhaddari; April and end-of-May monsoon forecasts; farm advice on Tuesdays and Fridays; Teisserenc de Bort's doubt; Fani 64 deaths in Odisha and over 1.2 million moved, about 10,000 deaths in 1999; Klara Dan von Neumann), 1 corrected (the European centre's ensembles ran three times a week from 1992 and daily only from 1994), 0 softened, 3 left.",
   "main_investigation": "The Forks Test. A marble is rolled down a tilted tray from a marked start line, ten times with one round block in its way and ten times with three blocks. Then it is rolled from a second start a finger-width away. The child first guesses, with a reason, whether the two starts will end together. The child records where each roll ends and compares the spread with one block and with three. Fair test: the same marble, the same tilt and the same release, with only the number of blocks changed.",
   "verify": [
    "The Forks Test spread of the marble depends on the tray and must be tried once by a parent.",
    "Tao Te Ching 64 wording and Udana 6.4 summary are paraphrased without verse numbers beyond the chapter; a reader of the text should confirm the paraphrases.",
-   "Anna Mani: joined the India Meteorological Department in 1948; her team standardised the designs of nearly 100 kinds of weather instrument (Wikipedia, 12 Dec 2026). The text no longer says she built radiosondes. Check Sur 2011 for her exact role.",
-   "India Meteorological Department founded 1875; Kolkata cyclone of 1864 as one reason.",
-   "Sea-level air pressure is about the weight of 1 kilogram on each square centimetre; 1,013 hectopascals; cyclone centres below 950.",
-   "Torricelli's barometer, 1643 CE.",
-   "ECMWF daily ensemble forecasts began in 1992.",
-   "Margaret Hamilton and Ellen Fetter as Lorenz's programmers (Quanta Magazine, 2019).",
-   "Fishing communities' signs reported as sound by researchers: name a study before quoting it more strongly.",
-   "Ghagh and Bhaddari as the names linked with North Indian weather sayings.",
-   "The India Meteorological Department's first monsoon forecast in April with an update at the end of May; farm forecasts twice a week.",
-   "Balloon story: Teisserenc de Bort doubting his instruments at first.",
-   "Cyclone Fani 2019 (about 64 deaths in Odisha, more than a million moved) against the 1999 super cyclone (about 10,000 deaths): the text no longer calls them 'of similar strength'; confirm both figures with IMD or the Odisha disaster authority.",
-   "Klara Dan von Neumann taught the ENIAC team to program (Wikipedia agrees); the 1950 date is from the Charney, Fjortoft and von Neumann paper."
+   "Fishing communities' signs reported as sound by researchers: name a study before quoting it more strongly."
   ],
   "flashcard_words": [
    "weather",

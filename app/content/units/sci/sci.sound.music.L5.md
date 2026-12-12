@@ -141,11 +141,11 @@ A scale need not have seven notes. Play only the black keys of a harmonium, star
 ### The 72 parent scales of Carnatic music come from counting: 2 times 6 times 6 · *defined*
 **Definition:** A melakarta is a parent scale of Carnatic music with all seven notes. Counting every allowed choice of positions gives 2 times 6 times 6, which is 72.
 
-How many seven-note scales can there be? Carnatic music answers by counting. Sa and pa are fixed. Ma has 2 possible positions. Ri and ga, between sa and ma, share 4 positions, and ri must lie below ga. That can be done in 6 ways. Dha and ni, above pa, also have 6 ways. Every choice of ma can go with every ri and ga pair, and every dha and ni pair. So multiply: 2 times 6 times 6 is 72. These 72 parent scales are called melakartas. Each raga is traced to one of them. Venkatamakhin set out the plan in about 1660 CE. Hindustani music sorts its ragas another way, into ten families called thaats.
+How many seven-note scales can there be? Carnatic music answers by counting. Sa and pa are fixed. Ma has 2 possible positions. Ri and ga, between sa and ma, share 4 positions, and ri must lie below ga. That can be done in 6 ways. Dha and ni, above pa, also have 6 ways. Every choice of ma can go with every ri and ga pair, and every dha and ni pair. So multiply: 2 times 6 times 6 is 72. These 72 parent scales are called melakartas. Each raga is traced to one of them. Venkatamakhin set out the plan in the middle of the 1600s CE. Hindustani music sorts its ragas another way, into ten families called thaats.
 - e.g. The six ri and ga pairs are ri1 ga1, ri1 ga2, ri1 ga3, ri2 ga2, ri2 ga3 and ri3 ga3.
 - e.g. Sankarabharanam is number 29 of the 72. Kalyani is number 65.
 - e.g. If ma had three positions, the count would be 3 times 6 times 6, which is 108.
-- **Venkatamakhin in about 1660 CE, and Govindacharya some time later:** Venkatamakhin counted every allowed way to place the notes and reached 72. Govindacharya gave the scales the names used today. Many of the 72 had never been sung when the plan was made.
+- **Venkatamakhin in the middle of the 1600s CE, and Govindacharya some time later:** Venkatamakhin counted every allowed way to place the notes and reached 72. Govindacharya gave the scales the names used today. Many of the 72 had never been sung when the plan was made.
 - **Vishnu Narayan Bhatkhande, a music scholar, in the early 1900s CE:** He sorted Hindustani ragas into ten thaats, chosen because many well-loved ragas fall into them. His list starts from the music that is sung, and not from every possible count.
 ### Two notes sounded together can be smooth or rough, and people have argued for 2,500 years about why · *debated*
 **Definition:** Some pairs of notes sound smooth together and others sound rough. One explanation uses simple ratios of frequency. Another uses the fast wobble made by notes that are close together. A third says much of it is learned.
@@ -193,7 +193,7 @@ Songs have a larger pattern too, in the order of their parts. A Carnatic kriti b
 - e.g. Hum any film song you like. The part you remember first is almost always the pallavi or mukhda.
 - e.g. A lullaby that repeats one tune with new words each time is built on a returning part.
 - **Annamacharya, a composer of Tallapaka in what is now Andhra Pradesh, born in 1408 CE, who died in 1503 CE:** Thousands of his songs survive, engraved on copper plates. Most have a pallavi that returns between several charanams, and they are among the earliest known songs with this plan.
-- **Bangalore Nagarathnamma, a singer and scholar who lived from 1878 to 1952 CE:** She worked to keep the kritis of the composer Tyagaraja in use, and paid for his memorial at Thiruvaiyaru, finished in 1925 CE. She also won women the right to sing at the festival held there.
+- **Bangalore Nagarathnamma, a singer and scholar who lived from 1878 to 1952 CE:** She worked to keep the kritis of the composer Tyagaraja in use, and paid for his memorial at Thiruvaiyaru, finished in the 1920s CE. She also won women the right to sing at the festival held there.
 ### Four questions sort sounds, and loudness is not one of them · *defined*
 **Definition:** A sound can be described by four things: whether it is steady or jagged, smooth or rough, soft-edged or piercing, clear or muddled.
 
@@ -211,7 +211,7 @@ Two things about a sound make it hard to bear, and both can be measured. The fir
 ### The same sound can be pleasant to one listener and a nuisance to another · *defined*
 **Definition:** How pleasant a sound feels depends on the sound and also on the listener. It matters what the sound means to them, when it comes, and whether they chose it.
 
-The sound is only half of the answer. A school bell is welcome at half past three and unwelcome at eight in the morning. A song you chose is a pleasure. The same song from a neighbour's speaker at two at night is a torment. A pressure cooker's whistle can mean dinner is nearly ready. In the 1970s the researchers David Glass and Jerome Singer gave people a loud noise to work beside. Some were told they could switch it off with a button. Those people were less troubled by the noise, though few ever pressed the button. So what a sound means to you, when it comes, and whether you chose it all change how it feels.
+The sound is only half of the answer. A school bell is welcome at half past three and unwelcome at eight in the morning. A song you chose is a pleasure. The same song from a neighbour's speaker at two at night is a torment. A pressure cooker's whistle can mean dinner is nearly ready. Around 1970 the researchers David Glass and Jerome Singer gave people a loud noise to work beside. Some were told they could switch it off with a button. Those people were less troubled by the noise, though few ever pressed the button. So what a sound means to you, when it comes, and whether you chose it all change how it feels.
 - e.g. The first call of a koel in summer delights many listeners. The same call at four in the morning may not.
 - e.g. The thud of a parai or a dhol means celebration to the dancers, and may mean a lost nap to someone next door.
 - e.g. Hammering is a nuisance to a neighbour. To the carpenter it means the work is going well.

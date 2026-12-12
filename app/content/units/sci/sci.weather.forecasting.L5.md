@@ -166,7 +166,7 @@ The word chaos sounds like 'anything can happen'. In science it means something 
 
 If the start can never be exact, one forecast alone could mislead. So forecasters make about 50. Each run starts from the best picture with tiny changes, about as big as the measuring errors. Then they look at all the runs together. This set is called an ensemble. When all 50 runs send a cyclone to the same stretch of coast, the forecast is trusted. When some runs go to Odisha and some to Bangladesh, forecasters say so and warn a wider area. The spread also gives a number. If 35 of the 50 runs show rain over your district, the chance of rain is 35 out of 50, which is 70 out of 100.
 - e.g. A cyclone track map shows a 'cone' that widens with each day ahead, because the runs spread further apart.
-- e.g. The European weather centre started making ensemble forecasts every day in 1992 CE.
+- e.g. The European weather centre started making ensemble forecasts in 1992 CE, at first three times a week, and every day from 1994 CE.
 - e.g. The ensemble does not remove chaos. It measures how much chaos matters this time.
 ### A chance forecast can only be judged over many days · *defined*
 **Definition:** A chance forecast is reliable when, among all the days given the same chance, the event happened on about that share of the days.
