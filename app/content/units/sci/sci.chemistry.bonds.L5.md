@@ -49,7 +49,7 @@
 - **Pond skater**: An insect with long thin legs that stands and rows on the surface of still water. *e.g.* Pond skaters are common on temple tanks and garden ponds.
 - **Gecko**: A small lizard whose toes can hold on to walls and ceilings. *e.g.* A house gecko waits near a tube light at night.
 - **Soap molecule**: A long molecule with one end that joins water and another end that joins oil. *e.g.* Soap molecules let wash water carry oil off a steel plate.
-- **DNA**: The long molecule in cells that carries the instructions for building and running a living being. *e.g.* The DNA of one human cell has about 3 billion base pairs.
+- **DNA**: The long molecule in cells that carries the instructions for building and running a living being. *e.g.* One full set of human DNA has about 3 billion base pairs.
 - **Base pair**: Two matching units, one on each strand of DNA, held together by hydrogen bonds. *e.g.* A always pairs with T, and G always pairs with C.
 - **Protein**: A long chain of amino acids that folds into one exact shape. The shape decides the job. *e.g.* Egg white, hair and the haemoglobin in blood are made of proteins.
 - **Amino acid**: A small unit that is joined in a chain with others to make a protein. People use about 20 kinds. *e.g.* A hair is made of long chains of amino acids.
@@ -198,7 +198,7 @@ A molecule called carvone comes in two forms. They have the same atoms joined in
 - e.g. People have about 400 kinds of smell receptor. A dog has about twice as many kinds, and far more receptor cells.
 - e.g. A female silk moth's scent is detected by a male from a great distance, through receptors on his feathery antennae.
 - **Most smell scientists, following John Amoore in the 1950s and the receptor discoveries of Linda Buck and Richard Axel in 1991:** The shape of the molecule, and where its slightly charged atoms sit, decides which receptors it fits. Each smell is a pattern across many receptors.
-- **Malcolm Dyson in 1938 and Luca Turin in 1996:** The receptor detects the vibrations of the molecule's bonds. In one test, fruit flies could tell apart two molecules of the same shape that differed only in the weight of their hydrogen atoms. A test on human receptors in 2015 did not find this, and most scientists are not convinced.
+- **Malcolm Dyson in the 1920s and 1930s and Luca Turin in 1996:** The receptor detects the vibrations of the molecule's bonds. In one test, fruit flies could tell apart two molecules of the same shape that differed only in the weight of their hydrogen atoms. A test on human receptors in 2015 did not find this, and most scientists are not convinced.
 ### Engineers copy weak pulls: gecko tape and leaves that stay dry · *defined*
 **Definition:** Engineers design surfaces so that the weak pulls between the surface and another material are as large or as small as the job needs.
 
@@ -252,7 +252,7 @@ This lesson has used two words, bond and pull, as if a clear line ran between th
 ## Roots
 You have built molecules and counted drops on a coin. Now we ask what weak, brief holds tell us about ourselves and the world.
 
-**Deep truth.** Your dome of water stood on the coin for as long as you watched. Each hydrogen bond in it lasted a millionth of a millionth of a second. So no hold inside the dome was there from start to finish. The dome stayed because new holds formed as fast as old ones let go. A thing can last while nothing inside it lasts.  
+**Deep truth.** Your dome of water stood on the coin for as long as you watched. Each hydrogen bond in it lasted about a millionth of a millionth of a second. So no hold inside the dome was there from start to finish. The dome stayed because new holds formed as fast as old ones let go. A thing can last while nothing inside it lasts.  
 *Habit it breaks:* We think a lasting thing must be made of lasting parts. We also think a weak or brief tie does not count for much. That habit makes us look for the hard, fixed part of everything, including ourselves.  
 *Evidence:* The dome on the coin should heap many drops of water above the rim. One touch of soap, which loosens the holds between water molecules at the surface, made it spill at once.
 
@@ -274,7 +274,7 @@ One water molecule has a bent shape and slightly charged sides. Wetness, drops, 
 - Ask: What holds you together with the people and beings around you, and how strong do those holds need to be?
 
 ## Deep and big questions
-- *deep:* Each hydrogen bond in a drop of water lasts a millionth of a millionth of a second, yet the drop lasts for minutes. What, then, is the drop made of? (hint: Think of a queue at a ration shop that stays all morning while the people in it keep changing.)
+- *deep:* Each hydrogen bond in a drop of water lasts about a millionth of a millionth of a second, yet the drop lasts for minutes. What, then, is the drop made of? (hint: Think of a queue at a ration shop that stays all morning while the people in it keep changing.)
 - *deep:* A formula such as H₂O is true, and it leaves out the shape. What else might a true description of a thing leave out? (hint: Try describing a friend only by height and weight. Ask what is missing, and if a list could ever be complete.)
 - *deep:* Chemists could not agree for years on where a hydrogen bond ends and a weaker pull begins. Are the kinds of bond in nature, or in our words? (hint: Look at a rainbow. Count the colours, then look for the lines between them.)
 - *deep:* Strong bonds keep the order of DNA safe, and weak ones let the strands open. Would life be possible with only strong bonds, or only weak ones? (hint: Imagine a book whose pages are glued shut, and then a book whose letters slide off the page.)
@@ -312,7 +312,7 @@ Imran dipped his empty cone and scooped the top of the water away. What he held 
 
 'So the floor is not a thing,' said Parvathi akka. 'It is a holding.'
 
-'And each hold lasts less than a blink,' said Meenakshi. 'Much less. A millionth of a millionth of a second. Then it lets go and takes hold of another.'
+'And each hold lasts less than a blink,' said Meenakshi. 'Much less. About a millionth of a millionth of a second. Then it lets go and takes hold of another.'
 
 Imran stared at the skater. 'Then the floor is breaking all the time!'
 
@@ -332,7 +332,7 @@ Meenakshi was quiet for a while. 'So is there one tank, or many? It is a floor f
 
 The sun came over the gopuram. On the stone bottom of the tank, under the skater, lay round dark shadows with bright rims, far bigger than the feet that made them. Meenakshi lifted her wet finger. A drop hung from its tip and did not fall. 'It is holding on to me too,' she said.
 
-**For the parent:** The surface of water is no separate layer. It is ordinary water molecules holding each other, each hold lasting a millionth of a millionth of a second. The same holding is a floor to a pond skater, a ceiling to a fish and nothing much to a child's finger.
+**For the parent:** The surface of water is no separate layer. It is ordinary water molecules holding each other, each hold lasting about a millionth of a millionth of a second. The same holding is a floor to a pond skater, a ceiling to a fish and nothing much to a child's finger.
 
 - Ask: Meenakshi asked if there is one tank or many. What would you answer, and what would make you change your answer?
 - Ask: The floor under the pond skater breaks and mends all the time. Can you think of something else that stays while every part of it keeps changing?

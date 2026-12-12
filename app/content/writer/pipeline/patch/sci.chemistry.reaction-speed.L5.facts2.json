@@ -1,0 +1,19 @@
+{
+ "unit": "sci.chemistry.reaction-speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tao Te Ching 37: the paraphrase matches the translations usually given, but no page of the text could be fetched: needs a reader of the text. Gita 4.18 was checked against a translation.",
+    "Charaka Samhita: the chapter on digestive disorders (treatment section, chapter 15) and the count of thirteen agnis were confirmed from Charaka Samhita Online. The card's one-line paraphrase of what depends on agni matches that summary, but the Sanskrit was not read: needs a reader of the text.",
+    "A transition state lasting about 100 femtoseconds: the usual range given is 10 to 100 femtoseconds; no page was fetched for this."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 21 confirmed, 0 corrected, 0 softened, 3 left. Checked again from reference pages: Wolfenden's 78 million years, lactase (about 65 per cent of the world's adults; India varies widely by region, so 'many adults in India' stays), catalase, rubisco, Fulhame, Menten, the Charaka chapter."
+  }
+ ]
+}

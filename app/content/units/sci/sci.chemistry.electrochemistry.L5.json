@@ -371,7 +371,7 @@
    "definition": "Electric charge is a property of some particles that makes them attract or repel each other. It comes in two kinds, called positive and negative.",
    "description": "This whole lesson has been about charge moving. So what is charge? Physicists can say a great deal about what charge does. Like charges repel and unlike charges attract. Charge is never made or destroyed. Every electron carries exactly the same amount, and it has been measured to many decimal places. But ask what charge is, and the honest answer is that it is a property some particles have. That is a name, and it explains nothing. Nobody knows why charge comes in two kinds. Nobody knows why it comes in equal units, or why the unit has the size it has. So science has no final definition of electric charge. It has rules for how charge behaves, and they work extremely well.",
    "examples": [
-    "The words 'positive' and 'negative' were chosen by Benjamin Franklin in about 1750. He could have picked them the other way round, and electrons would now be called positive.",
+    "The words 'positive' and 'negative' were chosen by Benjamin Franklin in 1747. He could have picked them the other way round, and electrons would now be called positive.",
     "A proton's charge matches an electron's exactly, though the two particles are quite different. Nobody knows why.",
     "You can ask the same of mass, or of energy. Physics describes how they behave and does not say what they finally are."
    ],
@@ -523,7 +523,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched the leg. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London. It described a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at thirteen to bind books. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he later said that it helped him to begin. In 1833 and 1834 Faraday measured electrolysis and found his two laws.",
+  "story": "In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched the leg. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London. It described a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at about thirteen and become a bookbinder's apprentice. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he later said that it helped him to begin. In 1833 and 1834 Faraday measured electrolysis and found his two laws.",
   "who": "Luigi Galvani, Lucia Galeazzi Galvani, Alessandro Volta, William Nicholson, Anthony Carlisle, Humphry Davy, Jane Marcet, Michael Faraday",
   "when": "The 1780s to 1834",
   "wrong_idea": "That the electricity in Galvani's frog tests was a special fluid stored in the animal's muscles. It fitted what people saw, because the leg moved by itself. Volta's pile, which held no animal, showed that two metals and salt water are enough. Later work showed that nerves and muscles do make their own, different, electrical signals."
@@ -625,41 +625,14 @@
   ]
  },
  "playtest": {
-  "note": "Main investigation: five plain iron nails for seven days (dry, tap water, salt water, oiled in salt water, foil-wrapped in salt water), with a lemon cell as a secondary activity, a galvanised-against-plain project and a rust shield challenge. Written on paper only: a person must try it. The foil-protects result has not been tested for this lesson and depends on good contact between the foil and the nail, so a person must run it once before it is published and say what was seen. Nails are plain iron, not galvanised, and are pointed, so a grown-up sands them. Salt water is poured away and never drunk. One lemon cell will not light a bulb. Three to five in a row may make a small red LED glow faintly, and many families will not have an LED, so it is not the main investigation. Batteries only, no mains electricity anywhere. Never cut open, heat, crush or short-circuit any cell. Leaked or swollen cells are handled by a grown-up only. Copper sulphate, plating baths and smelting are for reading only. No strong acids or bases, no flame and no boiling are used. This lesson's deep truth (the same iron rusts or stays clean, depending on what it touches) is different from the Class 4 lesson's (a battery is a rust-like reaction with a wire in the way). Some of its cards, such as why iron rusts and the ways to stop rust, extend the Class 4 cards of the same names. Fact check 8 Dec 2026: 33 items on the verify list were read against what is known. Softened: Reasi lithium (early estimate), jar height and the British Museum attribution, Agastya Samhita source, ceiling fan comparison, inverter cycles, Marcet and Faraday wording. The foil-protects-nail result is still a design and not a measured result; summary, roots and big questions now say 'should' and 'may'. A person must run the five-nail test once.",
+  "note": "Main investigation: five plain iron nails for seven days (dry, tap water, salt water, oiled in salt water, foil-wrapped in salt water), with a lemon cell as a secondary activity, a galvanised-against-plain project and a rust shield challenge. Written on paper only: a person must try it. The foil-protects result has not been tested for this lesson and depends on good contact between the foil and the nail, so a person must run it once before it is published and say what was seen. Nails are plain iron, not galvanised, and are pointed, so a grown-up sands them. Salt water is poured away and never drunk. One lemon cell will not light a bulb. Three to five in a row may make a small red LED glow faintly, and many families will not have an LED, so it is not the main investigation. Batteries only, no mains electricity anywhere. Never cut open, heat, crush or short-circuit any cell. Leaked or swollen cells are handled by a grown-up only. Copper sulphate, plating baths and smelting are for reading only. No strong acids or bases, no flame and no boiling are used. This lesson's deep truth (the same iron rusts or stays clean, depending on what it touches) is different from the Class 4 lesson's (a battery is a rust-like reaction with a wire in the way). Some of its cards, such as why iron rusts and the ways to stop rust, extend the Class 4 cards of the same names. Fact check 8 Dec 2026: 33 items on the verify list were read against what is known. Softened: Reasi lithium (early estimate), jar height and the British Museum attribution, Agastya Samhita source, ceiling fan comparison, inverter cycles, Marcet and Faraday wording. The foil-protects-nail result is still a design and not a measured result; summary, roots and big questions now say 'should' and 'may'. A person must run the five-nail test once. Second fact check (12 Dec 2026): 27 confirmed, 2 corrected, 0 softened, 5 left. Corrected: Franklin's choice of positive and negative is dated 1747, and Faraday was apprenticed to a bookbinder at fourteen, so the story now says he left school at about thirteen and became a bookbinder's apprentice. Reasi lithium checked again: an inferred estimate of February 2023, two auctions drew no bidders and more exploration was ordered, so 'early estimate, no mine proved' stays true. The foil-protects-nail result is still untested.",
   "main_investigation": "Five nails, seven days: which iron nail rusts, and what stops it? Dry, tap water, salt water, oiled in salt water, and wrapped in aluminium foil in salt water.",
   "verify": [
-   "A lemon cell with zinc and copper gives about 0.9 volts. The zinc and copper pair gives about 1.1 volts in a Daniell cell.",
-   "Faraday's words of 1834 and William Whewell's part, and the meanings given.",
-   "Galvani's tests in the 1780s, his book of 1791, and Lucia Galeazzi Galvani's assistance in the laboratory. Volta's letter of March 1800. Matteucci and du Bois-Reymond in the 1840s.",
-   "Franklin's use of 'battery'.",
-   "Leclanché 1866. Planté 1859. Lead and acid cell about 2 volts.",
-   "Whittingham, Goodenough 1980, Yoshino 1985, Nobel Prize 2019. Rachid Yazami's graphite work of about 1980.",
-   "Phone battery sums: 4,000 milliampere-hours at 3.7 volts is 14.8 watt-hours. A typical life of about 500 to 1,000 full charges.",
-   "More than half the world's cobalt is mined in the Democratic Republic of the Congo. The Amnesty International report of 2016.",
-   "The Geological Survey of India's 2023 announcement of lithium at Reasi.",
-   "Nicholson and Carlisle 1800. Davy 1807. Aluminium needs about 13 to 15 kilowatt-hours per kilogram. The fan comparison (about 75 watts for 24 hours a day gives about 12.6 units a week). Recycling needs about one-twentieth of the energy. The smelter at Angul.",
-   "Faraday's ratios: 1 gram of hydrogen, 107.9 grams of silver, 31.8 grams of copper for the same charge. Faraday's remark about atoms is paraphrased.",
-   "Helmholtz 1881, Stoney 1891, Thomson 1897.",
-   "Kalai tinning of brass and copper vessels.",
-   "Evans's drop experiment in the 1920s and what the dyes showed.",
-   "The old Pamban bridge opened in 1914.",
-   "At a scratch, tin-plated steel rusts faster and zinc-coated steel is protected.",
-   "Davy 1824 and the fouling of the protected hulls.",
-   "Brearley 1913. Stainless steel needs about 10.5 per cent chromium.",
-   "The Central Electrochemical Research Institute at Karaikudi and its fields of work.",
-   "Membrane voltage about 0.07 volts. Electric eels give more than 600 volts (up to about 860 volts reported in 2019). Volta's phrase 'artificial electric organ'.",
-   "J. C. Bose's plant measurements.",
-   "Grove 1839. Fuel cells on Apollo. Hydrogen bus and train trials in India.",
-   "Franklin's choice of positive and negative in about 1750. Dirac 1931.",
-   "The Vaisheshika list of basic qualities.",
-   "Millikan and Fletcher 1909, and Fletcher's later account.",
-   "Battery cars use electricity about two to three times as efficiently as hydrogen fuel cell cars.",
-   "Fleischmann and Pons 1989.",
-   "Faraday's background (blacksmith's son, left school at about 13, bookbinder's apprentice) and his debt to Jane Marcet's book.",
-   "Isha Upanishad invocation, Tao Te Ching 11 and the Thich Nhat Hanh paraphrase: check against a translation and the book.",
-   "Tryon 1973.",
-   "The Baghdad jar: height (13 to 15 centimetres), date (Parthian or Sasanian), Konig 1938, about 0.5 volts from copies.",
-   "The Agastya Samhita verse: wording and the early-1900s manuscript report (Ujjain). Soften or remove if not confirmed."
+   "The foil-protects-nail result is a design, not a measured result: a person must run the five-nail test once before it is published.",
+   "The Agastya Samhita verse: the report that K. V. Vaze made it known in the early 1900s from a manuscript said to be in Ujjain was found only in secondary and popular sources. The unit quotes no wording and says the date is unknown: needs a reader of the text and of Vaze's report.",
+   "Tao Te Ching 11 and the Thich Nhat Hanh paraphrase: they match the translation and the book as usually quoted, but neither was fetched: needs a reader of the text. The Isha Upanishad invocation was checked against a translation.",
+   "Volta's phrase 'artificial electric organ', Faraday's remark on the word atom, Evans's drop experiment and J. C. Bose's plant measurements: stated from the original papers as usually cited; the reference pages fetched did not carry them.",
+   "Hydrogen bus and train trials in India, the smelter at Angul, and kalai tinning: not re-fetched in this pass."
   ],
   "flashcard_words": [
    "electron",

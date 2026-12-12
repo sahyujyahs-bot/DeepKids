@@ -1,0 +1,31 @@
+{
+ "unit": "sci.chemistry.electrochemistry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1780s Luigi Galvani, a doctor in Bologna, saw a dead frog's leg kick when two different metals touched the leg. He concluded that muscles hold their own 'animal electricity'. It was believable. The leg really moved, and electric fish were already known. Alessandro Volta doubted it. He thought the metals made the electricity. In 1800 he sent a letter to the Royal Society in London. It described a pile of zinc and silver discs with wet card between them, which gave a steady current with no animal. Within weeks, William Nicholson and Anthony Carlisle used a pile to split water. Humphry Davy built bigger ones and in 1807 freed potassium and sodium. Davy's assistant was Michael Faraday, a blacksmith's son who had left school at about thirteen and become a bookbinder's apprentice. Faraday had taught himself science from the books he bound. One was 'Conversations on Chemistry' by Jane Marcet, published in 1806, and he later said that it helped him to begin. In 1833 and 1834 Faraday measured electrolysis and found his two laws."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "The words 'positive' and 'negative' were chosen by Benjamin Franklin in 1747. He could have picked them the other way round, and electrons would now be called positive."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The foil-protects-nail result is a design, not a measured result: a person must run the five-nail test once before it is published.",
+    "The Agastya Samhita verse: the report that K. V. Vaze made it known in the early 1900s from a manuscript said to be in Ujjain was found only in secondary and popular sources. The unit quotes no wording and says the date is unknown: needs a reader of the text and of Vaze's report.",
+    "Tao Te Ching 11 and the Thich Nhat Hanh paraphrase: they match the translation and the book as usually quoted, but neither was fetched: needs a reader of the text. The Isha Upanishad invocation was checked against a translation.",
+    "Volta's phrase 'artificial electric organ', Faraday's remark on the word atom, Evans's drop experiment and J. C. Bose's plant measurements: stated from the original papers as usually cited; the reference pages fetched did not carry them.",
+    "Hydrogen bus and train trials in India, the smelter at Angul, and kalai tinning: not re-fetched in this pass."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 27 confirmed, 2 corrected, 0 softened, 5 left. Corrected: Franklin's choice of positive and negative is dated 1747, and Faraday was apprenticed to a bookbinder at fourteen, so the story now says he left school at about thirteen and became a bookbinder's apprentice. Reasi lithium checked again: an inferred estimate of February 2023, two auctions drew no bidders and more exploration was ordered, so 'early estimate, no mine proved' stays true. The foil-protects-nail result is still untested."
+  }
+ ]
+}

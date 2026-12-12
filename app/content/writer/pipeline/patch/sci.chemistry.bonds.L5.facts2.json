@@ -1,0 +1,55 @@
+{
+ "unit": "sci.chemistry.bonds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "Each hydrogen bond in a drop of water lasts about a millionth of a millionth of a second, yet the drop lasts for minutes. What, then, is the drop made of?"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "Your dome of water stood on the coin for as long as you watched. Each hydrogen bond in it lasted about a millionth of a millionth of a second. So no hold inside the dome was there from start to finish. The dome stayed because new holds formed as fast as old ones let go. A thing can last while nothing inside it lasts."
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'And each hold lasts less than a blink,' said Meenakshi. 'Much less. About a millionth of a millionth of a second. Then it lets go and takes hold of another.'"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "The surface of water is no separate layer. It is ordinary water molecules holding each other, each hold lasting about a millionth of a millionth of a second. The same holding is a floor to a pond skater, a ceiling to a fish and nothing much to a child's finger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.who",
+   "value": "Malcolm Dyson in the 1920s and 1930s and Luca Turin in 1996"
+  },
+  {
+   "op": "set",
+   "path": "terms.33.example",
+   "value": "One full set of human DNA has about 3 billion base pairs."
+  },
+  {
+   "op": "set",
+   "path": "terms.33.art",
+   "value": "A simple drawing for the card 'DNA': one full set of human DNA has about 3 billion base pairs."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Hydrogen bond lifetime in liquid water: sources give about 1 to 10 picoseconds (Wikipedia's Hydrogen bond page says 10; many papers say about 1). The unit says 'about a millionth of a millionth of a second' everywhere, and the maths problem uses that figure as 'roughly'. A physical chemist could settle the wording.",
+    "E. Arunan as leader of the IUPAC group of 2011: seen as first author and contact person of the recommendation; the word 'chair' was not seen on a fetched page.",
+    "Tao Te Ching 78 and the Indra's net image: the paraphrases match the translations usually given, but no page of the text could be fetched (sacred-texts refused): needs a reader of the text. Tirukkural 20 and the Gita's lotus leaf line (5.10) were checked against translations.",
+    "Wilhelm Röntgen's two-kinds-of-water idea of 1892: the 2009 paper of Nilsson and Pettersson was confirmed; the 1892 date was not seen on a fetched page."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 17 confirmed, 2 corrected, 1 softened, 4 left. Corrected: the smell-vibration idea is dated to Dyson in the 1920s and 1930s (not 1938 alone), and the DNA term card now says one full set of DNA, not one cell. Softened: the hydrogen bond lifetime now says 'about' in every place."
+  }
+ ]
+}

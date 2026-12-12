@@ -162,7 +162,7 @@ For years the story was simple: Mars lost its field, so the solar wind took its 
 - e.g. Venus's escape speed is 10.4 kilometres each second, close to the Earth's, and Venus has kept its heavy carbon dioxide.
 - e.g. Light gases such as hydrogen escape from every planet. Heavy gases escape easily only from small ones.
 - e.g. Astronomers who judge planets round other stars need this answer, because many of those planets may have no field.
-- **Scientists of the MAVEN mission, led by Bruce Jakosky:** Mars's air loss rises sharply during solar storms, and the young Sun was far stormier. Once Mars's field was gone, the solar wind could strip most of its air within a few hundred million years.
+- **Scientists of the MAVEN mission, led until 2021 by Bruce Jakosky:** Mars's air loss rises sharply during solar storms, and the young Sun was far stormier. Once Mars's field was gone, the solar wind could strip most of its air within a few hundred million years.
 - **A team led by Herbert Gunell, in a study of 2018:** Measured loss rates for magnetised Earth and unmagnetised Venus and Mars are alike. A field moves the place where air is lost to the poles and does not reduce the total. Mars lost its air mainly because its gravity is weak.
 - **Scientists who think the answer depends on the planet and its star:** A field may help against the strong wind of a young or flaring star, and make little difference under a calm one. One rule may not fit all cases.
 ### Rain, rock and volcanoes together steady the Earth's temperature over lakhs of years · *defined*
@@ -195,7 +195,7 @@ Venus shows what a great deal of carbon dioxide does. Mars shows what losing air
 ### A far planet's air leaves its marks on starlight that passes through it · *defined*
 **Definition:** When a planet crosses in front of its star, a little starlight passes through the planet's air. Each gas there absorbs its own wavelengths, and the missing wavelengths show which gases are present.
 
-Can any of this be checked on planets round other stars? Such planets are called exoplanets. They are too far away to visit, and most cannot even be seen as separate dots. But some pass in front of their star as seen from here. During the crossing, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own wavelengths, as the lesson 'Light fingerprints' explains. Astronomers compare the star's light during the crossing with its light before. In 2001 a team led by David Charbonneau found sodium in the air of a giant planet this way. In 2022 the James Webb Space Telescope found clear signs of carbon dioxide in the air of a planet called WASP-39 b.
+Can any of this be checked on planets round other stars? Such planets are called exoplanets. They are too far away to visit, and most cannot even be seen as separate dots. But some pass in front of their star as seen from here. During the crossing, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own wavelengths, as the lesson 'Light fingerprints' explains. Astronomers compare the star's light during the crossing with its light before. In 2001 a team led by David Charbonneau reported sodium in the air of a giant planet this way. A later study did not find it again, so that first reading is now doubted. In 2022 the James Webb Space Telescope found clear signs of carbon dioxide in the air of a planet called WASP-39 b.
 - e.g. The ring of air is so thin that the change in the star's light is often less than 1 part in 10,000.
 - e.g. WASP-39 b is a hot giant planet close to 700 light-years away. One light-year is the distance light travels in a year.
 - e.g. Water vapour, methane, carbon dioxide and sulphur dioxide have all been found on giant exoplanets.
@@ -203,7 +203,7 @@ Can any of this be checked on planets round other stars? Such planets are called
 **Definition:** A planet close to its star can have its light gases heated until they escape. Among small exoplanets there are few with widths between about 1.5 and 2 times the Earth's, which astronomers call the radius gap.
 
 Mars lost its air long ago. Some exoplanets are losing theirs now. In 2003 astronomers saw that a giant planet very close to its star was trailing a huge cloud of hydrogen, like a comet's tail. The star's heat was boiling its air away. Then a pattern turned up in the sizes of thousands of small planets. In 2017 a team led by Benjamin Fulton measured them carefully. Many planets are a little bigger than the Earth. Many are two to three times the Earth's width. Few are in between. The leading explanation is air loss. Planets that kept a thick coat of hydrogen stayed puffed up. Planets that lost it shrank to bare rock.
-- e.g. Two astronomers, James Owen and Yanqin Wu, predicted such a gap in 2013, before it was seen.
+- e.g. Two astronomers, James Owen and Yanqin Wu, described such a gap and its cause in 2013, before it was clearly measured.
 - e.g. Planets nearer their stars are more often the small, bare kind, as expected if heat drives the loss.
 - e.g. Another explanation is that heat from inside the young planet, and not the star, pushed the air off. Both may be at work.
 ### The first rocky exoplanets to be checked seem to have little or no air · *defined*
