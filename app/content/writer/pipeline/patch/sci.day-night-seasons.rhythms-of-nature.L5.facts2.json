@@ -1,0 +1,30 @@
+{
+ "unit": "sci.day-night-seasons.rhythms-of-nature.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.who",
+   "value": "Jagadish Chandra Bose, the Indian scientist, in a study of plant movement printed in 1918"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Animals also keep the year. Each October and November, Amur falcons in very large numbers stop at Doyang in Nagaland. They are on their way from eastern Asia to southern Africa, a round trip of about 22,000 kilometres. The pied cuckoo reaches northern India from Africa just ahead of the monsoon. Himalayan marmots sleep underground for more than half the year. Animals read the season from day length, as plants do. But some also carry a clock that counts the year. The scientist Eberhard Gwinner kept warblers for years in rooms where every day had the same length. They still grew restless, put on fat and changed their feathers at about the right seasons. Their inner year was a little shorter than twelve months."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Tolkappiyam: the seasons and times of day given to the mountain, forest and dry lands. Needs a reader of the text; a search did not find the pairings stated.",
+    "The story's detail that moths visit pavalamalli flowers: needs someone who has watched the tree at dusk.",
+    "Not re-fetched in the second check, matching the usual accounts of the papers: the third kind of light-sensing cell (around 2000); red blood cells keeping a daily rhythm (2011); the 2005 plant study with 20, 24 and 28 hour clocks; body temperature, melatonin and growth hormone timing; Garner and Allard 1920 and night-break tests; kurinji flowering in 2006 and 2018; the 2017 jellyfish study; photoperiod-fixed rice varieties and lit chrysanthemum fields; the Basel 2013 figures; Gwinner's 'about ten months' (now written as 'a little shorter than twelve months'); the round trip of 22,000 kilometres for Amur falcons.",
+    "Kyoto record: 26 March 2021 and 25 March 2023 as the earliest peak dates; confirm for later years."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check (12 Dec 2026): 21 confirmed, 1 corrected, 1 softened, 11 left (grouped as 4). Confirmed from sources: the 24 hour 11 minute inner day (1999), Siffre's 62 or 63 days in 1962, Halberg 1959, Konopka and Benzer and Konopka's death in 2015, the three-protein clock, Beling 1929 and Renner 1955, the South Pole test of 1962 and the 1983 shuttle flight, Ashtanga Hridaya Sutrasthana 2 and Charaka Samhita Sutrasthana 6, coral spawning found in 1981 and printed in 1984, the 2021 Argentina study, Pangti village, mautam of 1910 to 1912, 1958 to 1959 and from 2006, Vedanthangal's written order of the late 1700s, Marsham 1736, SeasonWatch and its reports on kanikonna, M. Krishnan's column 1950 to 1996, Tirukkural 481. Corrected: the date of Bose's palm study."
+  }
+ ]
+}

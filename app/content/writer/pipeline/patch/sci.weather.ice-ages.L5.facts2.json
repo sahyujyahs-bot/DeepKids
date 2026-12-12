@@ -1,0 +1,81 @@
+{
+ "unit": "sci.weather.ice-ages.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "The Moon's pull keeps the Earth's tilt within this narrow range. Mars has no large moon, and calculations show that its tilt has swung far more widely, by tens of degrees."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.who",
+   "value": "Jean-Pierre Perraudin, a villager of Lourtier in the Swiss valley of Bagnes, by the usual account a carpenter and mountain hunter, in 1815"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Two hundred years ago, scholars in Europe were puzzled by huge boulders that sat far from any rock of their kind. Most held that a great flood had carried them. That fitted what people knew, because floods move stones. People who lived among glaciers saw it differently. In 1815, Jean-Pierre Perraudin, a villager of the Swiss Alps who is usually described as a carpenter and hunter, spoke to the engineer Jean de Charpentier. He said the scratched rocks down his valley showed the glacier had once reached there. Charpentier thought the idea too wild. The engineer Ignace Venetz believed Perraudin and gathered proof. By the 1830s Charpentier was convinced. In 1837 the young scientist Louis Agassiz, who had learnt from them, announced that ice had once covered much of Europe. The botanist Karl Schimper gave it the name 'ice age' that same year. In India in the 1850s and 1860s, geologists including William and Henry Blanford and William Theobald saw that a boulder bed at Talchir in Odisha was left by ice. That ice was far older still. The flood idea failed because water rounds and sorts stones, and cannot carve long straight scratches into hard rock or lift boulders over hills. What caused the ice remained unknown for another hundred years."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.q",
+   "value": "A mountain villager saw that the glacier had once filled the valley, and scholars did not believe him. Who counts as a scientist?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Indian astronomers measured the same drift and named the gap ayanamsha. The Surya Siddhanta, as usually read, describes it as a slow swing back and forth and not as a full circle. That part did not hold up. Indian almanacs still use the ayanamsha today, which is why Sankranti has moved away from the shortest day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "The poem, as usually read with its old commentary, speaks of a river and a range of hills in the far south that the sea swallowed. Later Tamil writers built this into a tradition of a lost land. No continent has sunk there. But the coast really did lie much further out, and the sea really did rise over it. Whether a memory could last so many thousand years is argued over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.explanation",
+   "value": "Their model found that even without people, no new glacial would begin for about 50,000 years. With the extra carbon dioxide that people are adding, it found the next one could be put off for at least 100,000 years."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The hymn pictures the year as a wheel with twelve spokes that turns round the sky and never wears out. Other verses of the same hymn say that all beings rest on the turning wheel."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "All things move and nothing stays still. You cannot step twice into the same river."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "At Mehrgarh, in Balochistan, people were growing barley and wheat more than 7,000 years ago. Older estimates say about 9,000 years ago, and the dating is being worked out again."
+  },
+  {
+   "op": "set",
+   "path": "terms.37.example",
+   "value": "At Mehrgarh, people were growing barley and wheat more than 7,000 years ago."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.b",
+   "value": "Between about 9,000 and 7,000 years ago"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Perraudin's occupation (carpenter and hunter): the sources found call him a peasant or villager of Lourtier; the lesson now says 'by the usual account'. Schimper's naming of the 'ice age' in 1837 was not re-fetched.",
+    "Surya Siddhanta describing the drift as a back-and-forth swing: needs a reader of the text (two reference pages did not state it). The mahayuga and day of Brahma figures are the standard ones and were not re-fetched.",
+    "Silappatikaram: needs a reader of the text. One reference places the lost river and hills in the poem's 15th-century commentary by Adiyarkunallar and not in the poem; the lesson now says 'the poem, as usually read with its old commentary'.",
+    "Mehrgarh: a reference page now gives a new radiocarbon dating of about 5200 BCE for the first farming there, against the older 7000 BCE. The lesson, the term and the timeline card now give both. A person should check the new study and choose.",
+    "Not re-fetched in the second check, matching the papers in the source list as generally reported: Köppen's advice about summers; Emiliani 1955 and Shackleton 1967; the timing studies of 2003, 2012 and 2013; Clark and Pollard 1998, Raymo 1988, Kirschvink 1992, Hoffman 1998; Ruddiman 2003 and the 2008 count of 1970s papers; Nunn and Reid; Younger Dryas dates and the two Greenland cores 30 kilometres apart; alligator relatives in the Arctic; the Anthropocene vote of 2024."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check (12 Dec 2026): 7 confirmed, 5 corrected, 3 softened, 5 left. Confirmed from sources: tilt 22.1 to 24.5 degrees over 41,000 years and the orbit figures, Croll as janitor at the Andersonian in Glasgow, Hays, Imbrie and Shackleton's southern Indian Ocean cores, Owen and others on Himalayan glaciers, the Potsdam 2016 paper, Dhammapada 277 (Müller), Cratylus 402a (Perseus), Rig Veda 1.164, 25 Dansgaard-Oeschger events, Meghalayan Age ratified in June 2018. Corrected: Mars's tilt range, the Potsdam wording, the Rig Veda and Heraclitus paraphrases, the Mehrgarh date. No number in a drawing was changed."
+  }
+ ]
+}

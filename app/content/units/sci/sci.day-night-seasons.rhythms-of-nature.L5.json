@@ -255,7 +255,7 @@
    ],
    "perspectives": [
     {
-     "who": "Jagadish Chandra Bose, the Indian scientist, in his studies of plant movement in the early 1900s",
+     "who": "Jagadish Chandra Bose, the Indian scientist, in a study of plant movement printed in 1918",
      "explanation": "He studied a date palm near Faridpur, now in Bangladesh, that bowed low every evening and rose every morning. Villagers held that the tree was praying. Bose fixed recording instruments to it and showed that the movement followed the day's temperature. His finding is a reminder that a rhythm seen from outside may be driven by an inner clock, by the surroundings, or by both."
     }
    ],
@@ -267,7 +267,7 @@
    "concept": "Animals follow the year too: they travel, breed, shed and sleep by season, and some carry a yearly clock inside",
    "status": "defined",
    "definition": "Migration is a regular seasonal journey between two places. Hibernation is a deep sleep through the cold season, with the body cooled and slowed. A circannual rhythm is an inner rhythm with a period of about a year.",
-   "description": "Animals also keep the year. Each October and November, Amur falcons in very large numbers stop at Doyang in Nagaland. They are on their way from eastern Asia to southern Africa, a round trip of about 22,000 kilometres. The pied cuckoo reaches northern India from Africa just ahead of the monsoon. Himalayan marmots sleep underground for more than half the year. Animals read the season from day length, as plants do. But some also carry a clock that counts the year. The scientist Eberhard Gwinner kept warblers for years in rooms where every day had the same length. They still grew restless, put on fat and changed their feathers at about the right seasons. Their inner year was a little short, about ten months.",
+   "description": "Animals also keep the year. Each October and November, Amur falcons in very large numbers stop at Doyang in Nagaland. They are on their way from eastern Asia to southern Africa, a round trip of about 22,000 kilometres. The pied cuckoo reaches northern India from Africa just ahead of the monsoon. Himalayan marmots sleep underground for more than half the year. Animals read the season from day length, as plants do. But some also carry a clock that counts the year. The scientist Eberhard Gwinner kept warblers for years in rooms where every day had the same length. They still grew restless, put on fat and changed their feathers at about the right seasons. Their inner year was a little shorter than twelve months.",
    "examples": [
     "People of Pangti village near Doyang, who once hunted the falcons, now guard the roost and welcome visitors who come to watch.",
     "In the dry months, some frogs in India bury themselves in the mud and wait, slowed down, for the rains. This summer sleep is called aestivation.",
@@ -675,43 +675,13 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The Class 3 lesson on how plants and birds keep time already covers the plant in a dark box, so cards 4 and 19 point to it in one line and build on it. Night work and sleep timing are described kindly and factually, with no blame. The debate about the Moon and people is marked as open. Wherever daylight is observed, the text says not to look at the Sun.\n\nFact check 12 Dec 2026: 36 items checked. Confirmed from sources: Radcliffe-Brown's calendar of scents (Project Gutenberg text), the Meghalaya four-year cicada (Saiden village), the Kyoto record (2021 and 2023 dates), sea and clock figures worked by hand. 22 fine, 9 corrected or softened (Kyoto record, Linnaeus, mouse in darkness, Bose date, athletes claim, Hosur, Ritusamhara, Chennai to London in winter, kurinji and bamboo count), 0 removed, 5 grouped items still to confirm.",
+  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The Class 3 lesson on how plants and birds keep time already covers the plant in a dark box, so cards 4 and 19 point to it in one line and build on it. Night work and sleep timing are described kindly and factually, with no blame. The debate about the Moon and people is marked as open. Wherever daylight is observed, the text says not to look at the Sun.\n\nFact check 12 Dec 2026: 36 items checked. Confirmed from sources: Radcliffe-Brown's calendar of scents (Project Gutenberg text), the Meghalaya four-year cicada (Saiden village), the Kyoto record (2021 and 2023 dates), sea and clock figures worked by hand. 22 fine, 9 corrected or softened (Kyoto record, Linnaeus, mouse in darkness, Bose date, athletes claim, Hosur, Ritusamhara, Chennai to London in winter, kurinji and bamboo count), 0 removed, 5 grouped items still to confirm.\n\nSecond fact check (12 Dec 2026): 21 confirmed, 1 corrected, 1 softened, 11 left (grouped as 4). Confirmed from sources: the 24 hour 11 minute inner day (1999), Siffre's 62 or 63 days in 1962, Halberg 1959, Konopka and Benzer and Konopka's death in 2015, the three-protein clock, Beling 1929 and Renner 1955, the South Pole test of 1962 and the 1983 shuttle flight, Ashtanga Hridaya Sutrasthana 2 and Charaka Samhita Sutrasthana 6, coral spawning found in 1981 and printed in 1984, the 2021 Argentina study, Pangti village, mautam of 1910 to 1912, 1958 to 1959 and from 2006, Vedanthangal's written order of the late 1700s, Marsham 1736, SeasonWatch and its reports on kanikonna, M. Krishnan's column 1950 to 1996, Tirukkural 481. Corrected: the date of Bose's palm study.",
   "main_investigation": "The Three-Day Body Clock Journal (about 10 minutes, four times a day, for three days, then 20 minutes to chart it). At four fixed times each day, on waking, at midday, at about 5 in the evening and just before bed, the child sits quietly for five minutes and then records three things. First, mouth or armpit temperature with a digital fever thermometer, if the home has one, taken at least 15 minutes after any food or drink. Second, the ruler-drop test: a helper drops a 30 centimetre ruler between the child's open finger and thumb, the child catches it, and the catch distance is averaged over five drops. Third, a sleepiness score from 1 to 5. Each entry also has the date, time, place and light, as a journal entry should. Before starting, the child predicts at which time they will be hottest and quickest, with a reason. The temperature should be lowest at waking and highest in the late afternoon or evening, by about half a degree, in the same shape each day. The catch is usually slowest at waking and just before bed. Backup with no thermometer: keep the ruler drop and sleepiness score, and add a test of estimating one minute with eyes closed. What the test cannot show: three days cannot separate the inner clock from meals, movement and light, which is why scientists use windowless rooms and fixed routines.",
   "verify": [
-   "Average human inner day of about 24 hours 11 minutes (Czeisler and others, 1999), and the longer figure from the 1960s bunker studies.",
-   "Michel Siffre's 1962 cave stay of about two months.",
-   "Franz Halberg coining 'circadian' in 1959.",
-   "Frank Brown's outside-signal view and the 1962 South Pole test.",
-   "The third kind of light-sensing cell in the eye, found around 2000, and that some blind people keep them.",
-   "The suprachiasmatic nucleus: about 20,000 cells, found in 1972.",
-   "Konopka and Benzer 1971: 19-hour, 28-hour and no-rhythm flies. Nobel Prize 2017. Konopka's death in 2015.",
-   "Red blood cells showing a daily rhythm without DNA.",
-   "Cyanobacteria clock of three proteins run in a test tube, 2005.",
-   "The 2005 plant study with clocks of 20, 24 and 28 hours.",
-   "Ingeborg Beling 1929 and Max Renner 1955 bee experiments.",
-   "Body temperature timing and size of the daily change, and the timing of melatonin and growth hormone.",
-   "Ashtanga Hridaya: chapter on the daily routine advising rising before the Sun, and its date.",
-   "Charaka Samhita: chapter on living by the seasons.",
-   "Tolkappiyam: the seasons and times of day given to the five kinds of land.",
-   "Great Barrier Reef coral spawning timing and first description in the early 1980s.",
-   "The 2013 Basel and 2021 Argentina sleep studies as described.",
-   "Garner and Allard 1920, and the night-break experiments.",
-   "J. C. Bose and the palm near Faridpur.",
-   "Amur falcons at Doyang, Pangti village, and the round trip of about 22,000 kilometres.",
-   "Eberhard Gwinner's warblers and their inner year of about ten months.",
-   "Neelakurinji flowering in 2006 and 2018, and the tradition of counting age by flowerings.",
-   "Mautak bamboo flowering around 1911, 1959 and 2006 in Mizoram.",
-   "Vedanthangal: villagers' protection for more than 200 years and the nesting months.",
-   "Marsham family record from 1736 lasting more than 200 years.",
-   "SeasonWatch method and reports of kanikonna flowering away from Vishu.",
-   "Maria Sibylla Merian's dates and M. Krishnan's 46-year column from 1950.",
-   "Androsthenes and the tamarind, and de Mairan in 1729.",
-   "The 1983 space shuttle bread mould experiment and Pittendrigh's temperature tests.",
-   "The 2017 jellyfish sleep study.",
-   "Tirukkural 481, Mandukya Upanishad verses 3 to 7, Ecclesiastes 3:1 to 8, and Augustine's Confessions book 11.",
-   "The story's detail that moths visit pavalamalli flowers.",
-   "Traditional rice varieties flowering at a fixed date, and lighting of chrysanthemum fields in India.",
-   "Kyoto record: 26 March 2021 and 25 March 2023 as the earliest peak dates (checked against the Aono dataset; confirm for later years)."
+   "Tolkappiyam: the seasons and times of day given to the mountain, forest and dry lands. Needs a reader of the text; a search did not find the pairings stated.",
+   "The story's detail that moths visit pavalamalli flowers: needs someone who has watched the tree at dusk.",
+   "Not re-fetched in the second check, matching the usual accounts of the papers: the third kind of light-sensing cell (around 2000); red blood cells keeping a daily rhythm (2011); the 2005 plant study with 20, 24 and 28 hour clocks; body temperature, melatonin and growth hormone timing; Garner and Allard 1920 and night-break tests; kurinji flowering in 2006 and 2018; the 2017 jellyfish study; photoperiod-fixed rice varieties and lit chrysanthemum fields; the Basel 2013 figures; Gwinner's 'about ten months' (now written as 'a little shorter than twelve months'); the round trip of 22,000 kilometres for Amur falcons.",
+   "Kyoto record: 26 March 2021 and 25 March 2023 as the earliest peak dates; confirm for later years."
   ],
   "flashcard_words": [
    "rhythm",
