@@ -14526,7 +14526,6 @@ function itemDetail(it, date, upNext) {
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
     ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
-    ${it.done ? `<div class="row"><button class="btn sm" data-act="play" data-id="${it.id}">${icon("play")}Open the lesson</button><button class="btn line sm" data-act="tlcheck" data-id="${it.id}" data-date="${date}">Not done after all</button></div>` : ""}
     <div class="row">${!it.done && !it.bonus ? `<button class="btn soft sm" data-act="swap" data-s="${it.s}">Swap topic</button>` : ""}${isT && !it.done ? (it.bonus ? `<button class="btn line sm" data-act="less" data-s="${it.s}">Not now</button>` : `<button class="btn line sm" data-act="skip" data-s="${it.s}">Not today</button>`) : ""}</div>`;
   }
   if (it.kind === "prep") {
@@ -15237,7 +15236,7 @@ Object.assign(ACT, {
       it = dayPlan(date).find((i) => i.id === b.dataset.id);
     if (!it) return;
     if (it.kind === "event" && evGate(it, date)) return;
-    if (["lesson", "warm", "refresh"].includes(it.kind) && !it.done) {
+    if (["warm", "refresh"].includes(it.kind) && !it.done) {
       openSheet({ mode: "iopts", date, id: it.id });
       return;
     }
@@ -15260,7 +15259,7 @@ Object.assign(ACT, {
       if (it.done) {
         unlogSession(it.u, date);
         sfx("flip");
-        toast("Marked not done");
+        toast("Marked as not done");
         commit();
         return;
       }
@@ -15268,7 +15267,11 @@ Object.assign(ACT, {
         openSheet({ mode: "chapter", k: it.u.k });
         return;
       }
-      return playItem(it);
+      logSession(it.u, "plan");
+      sfx("win");
+      toast("Marked as done");
+      commit();
+      return;
     } else if (it.kind === "todo") {
       const x = it.td;
       if (x.done && x.doneOn === date) {
