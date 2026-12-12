@@ -98,7 +98,7 @@ const GUIDE = {
     [
       ".tiles",
       "Time spent learning",
-      "Minutes and study days, by day, week or month. Everything finished is listed below.",
+      "Minutes and study days, by day, week or month.",
     ],
   ],
   "journey:life": [

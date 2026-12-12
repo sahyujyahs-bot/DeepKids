@@ -262,17 +262,14 @@ function onTrackView() {
 function startedSec() {
   const U = S.subjects.flatMap((s) => plannedUnits(s).filter((u) => statusOf(u.k) === "learning"));
   return U.length
-    ? `<section class="sec"><div class="sech"><h3>Started, to finish</h3><span class="xs muted">${U.length}</span></div><div class="card intlist">${U.map((u) => intUnit(u, true)).join("")}</div></section>`
+    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="card intlist">${U.map((u) => intUnit(u, true)).join("")}</div>`}</section>`
     : "";
 }
 function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
   let h =
-    pageHead(
-      `${kid}'s progress`,
-      `<button class="plain" data-act="profile" aria-label="Profile">${kidBlob("", "happy", 'width="50" height="50"')}</button>`,
-    ) +
+    pageHead(`${kid}'s progress`) +
     segBar("journey") +
     `</section>`;
   if (k === "overview") {
@@ -288,7 +285,8 @@ function viewJourneyTabs() {
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
     // Unschooling: the subjects, then skills and life; the school comparison has its own section
     h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${startedSec()}${S.unschool ? lifeTab() : ""}${rest}`;
-  } else if (k === "time") h += `<section class="sec">${trackView()}</section>` + doneHistory();
+  } else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
+  else if (k === "history") h += doneHistory();
   else if (k === "life")
     h +=
       (S.unschool ? "" : lifeTab()) +
@@ -2025,6 +2023,11 @@ function viewJourney0() {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  startedfold() {
+    ui.startedFold = !ui.startedFold;
+    sfx("tap");
+    render();
+  },
   catchup(b, e, a, k) {
     const s = b.dataset.s,
       ks = b.dataset.ks.split("~");

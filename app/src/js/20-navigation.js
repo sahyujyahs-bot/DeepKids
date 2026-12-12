@@ -48,13 +48,14 @@ const SEGS = {
   ],
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Time", "Hours of learning by day, week or month, and everything finished, newest first"],
+    ["time", "Time", "Hours of learning by day, week or month"],
     [
       "life",
       "Skills and photos",
       "Classes, skills and learning from life, and photos and files of what your child made",
     ],
     ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
+    ["history", "History", "Everything finished, by kind and subject, newest first"],
   ],
 };
 // Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.

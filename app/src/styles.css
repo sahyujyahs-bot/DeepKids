@@ -3805,6 +3805,11 @@ button.card:active,
   font: 700 var(--fs-4) var(--body);
   color: var(--muted);
 }
+.foldhead {
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+}
 .sgrp summary {
   cursor: pointer;
   list-style: none;
