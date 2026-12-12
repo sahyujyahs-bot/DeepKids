@@ -416,7 +416,9 @@ function profPlan() {
   return `<div class="planstack">
    <section class="sec">${trackCard()}${dayFitNote()}</section>
    <section class="sec">${subjCard()}</section>
+   ${levelCard()}
    <section class="sec">${head("Daily rhythm", "When lessons happen and how long each takes.")}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}${rfTiming()}</section>
+   ${planUpdateCard()}
    ${acctLine()}</div>`;
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen

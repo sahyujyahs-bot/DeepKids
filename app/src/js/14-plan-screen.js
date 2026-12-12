@@ -186,7 +186,54 @@ function trackCard() {
           )
           .join("")}</div>`
       : ""
-  }${S.unschool ? intBox() : bandNote(boardsOn())}</div></section>`;
+  }${S.unschool ? intBox() + planFold("All interests", "The full list, to pick from", profInterests()) : bandNote(boardsOn())}</div></section>`;
+}
+// the class (or level) each chosen subject starts at: tap one to change it; the plan follows at once
+function levelCard() {
+  const word = obLvlWord({ board: S.board }),
+    S1 = S.subjects.filter((s) => subjOpen(S.board, boardsOn(), s));
+  return `<section class="sec"><div class="sech"><h3>${word} for each subject</h3><span class="xs muted">Tap to change</span></div><div class="card">${S1.map(
+    (s) => {
+      const L = (S.board === "combined" ? [] : boardClasses(boardsOn(), s)).length
+        ? boardClasses(boardsOn(), s)
+        : [1, 2, 3, 4, 5];
+      return `<div class="lvset ${subjClass(s)}"><b>${SUBJ[s]}</b><div class="row chips lvlrow">${L.map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${S.levels[s] === l}" data-act="lvlset" data-s="${s}" data-l="${l}" aria-label="${word} ${l}"><b>${word} ${l}</b></button>`).join("")}</div></div>`;
+    },
+  ).join("")}</div></section>`;
+}
+// what changed in the plan settings since the family last pressed Update plan: the snapshot is taken when they first look
+const planSnap = () => ({
+  track: trackName(),
+  subjects: [...S.subjects],
+  levels: { ...S.levels },
+  interests: intSt().map((x) => x.t),
+});
+function planChanges() {
+  const a = (ui.psnap = ui.psnap || planSnap()),
+    b = planSnap(),
+    out = [],
+    list = (x) => x.join(", ");
+  if (a.track !== b.track) out.push(`Track: ${b.track}`);
+  b.subjects.filter((x) => !a.subjects.includes(x)).forEach((x) => out.push(`${SUBJ[x]} added`));
+  a.subjects.filter((x) => !b.subjects.includes(x)).forEach((x) => out.push(`${SUBJ[x]} left out`));
+  b.subjects.forEach((x) => {
+    if (a.levels[x] && a.levels[x] !== b.levels[x])
+      out.push(`${SUBJ[x]}: ${obLvlWord({ board: S.board })} ${a.levels[x]} → ${b.levels[x]}`);
+  });
+  const add = b.interests.filter((x) => !a.interests.includes(x)),
+    drop = a.interests.filter((x) => !b.interests.includes(x));
+  if (add.length) out.push(`Interests added: ${list(add)}`);
+  if (drop.length) out.push(`Interests removed: ${list(drop)}`);
+  return out;
+}
+// the end of Plan settings: what has changed, and the button that confirms it and shows it on Today
+function planUpdateCard() {
+  const C = planChanges();
+  return `<section class="sec"><div class="card planupdate"><b class="h5">Update plan</b>${
+    C.length
+      ? `<p class="sm">Your changes are saved. Today and Plan already follow them:</p><ul class="sm">${C.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`
+      : `<p class="sm muted">No changes yet. Change the track, a ${obLvlWord({ board: S.board }).toLowerCase()}, a subject or an interest above, and they show here.</p>`
+  }<button class="btn sm self-start" data-act="planupdate" ${C.length ? "" : "disabled"}>Update plan</button></div></section>`;
 }
 // builds the plan again from the same choices with the track (or board) changed, and stays on this page
 function trackApply(d) {
@@ -1378,7 +1425,7 @@ function planPart(k) {
   }
   // how the plan is made: times, subjects, levels, pace and the refresher (Plan settings)
   if (k === "tell")
-    return `<div id="paceSec">${trackCard()}${dayFitNote()}${subjCard()}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}<section class="sec">${rfTiming()}</section></div><section class="sec">${acctLine()}</section>`;
+    return `<div id="paceSec">${trackCard()}${dayFitNote()}${subjCard()}${levelCard()}${planFold("Daily timetable", "Morning prep, when lessons start, lunch, and which days are free", dayTimesCard())}${planFold("Hours and days for each subject", "How long each subject takes a day, and on which days", plPart("pace"))}<section class="sec">${rfTiming()}</section></div>${planUpdateCard()}<section class="sec">${acctLine()}</section>`;
   if (k === "cal")
     return `<section class="sec"><div class="seg">${Object.entries(PLAN_VIEWS)
       .map(([kk, nm]) => `<button aria-pressed="${v === kk}" data-act="pv" data-v="${kk}">${nm}</button>`)
@@ -1993,6 +2040,22 @@ Object.assign(ACT, {
       sfx(x.done ? "tick" : "flip");
       commit();
     }
+  },
+  lvlset(b) {
+    const s = b.dataset.s;
+    S.levels = { ...S.levels, [s]: +b.dataset.l };
+    sfx("tick");
+    commit();
+  },
+  planupdate() {
+    ui.planNew = planChanges();
+    ui.psnap = null;
+    sfx("win");
+    ui.sheet = null;
+    if (sheet.open) sheet.close();
+    tab = "today";
+    render();
+    scrollTo(0, 0);
   },
   subtog(b, e, a, k) {
     const s = b.dataset.s,

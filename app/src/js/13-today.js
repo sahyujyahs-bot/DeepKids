@@ -718,6 +718,8 @@ function viewToday() {
             : "nothing planned",
         ]),
   ]);
+  if (ui.planNew?.length)
+    h += `<section class="card plannew"><b class="h5">Your plan is updated</b><ul class="sm">${ui.planNew.map((c) => `<li>${esc(c)}</li>`).join("")}</ul><p class="xs muted">What you see below already follows these changes.</p><button class="link xs" data-act="plannewx">Got it</button></section>`;
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
   if (paceNudgeDue() && !S.unschool)
@@ -785,6 +787,10 @@ function fxTodayTop(animate) {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  plannewx() {
+    ui.planNew = null;
+    render();
+  },
   lessonlinkx() {
     lessonLinkDone();
     render();
