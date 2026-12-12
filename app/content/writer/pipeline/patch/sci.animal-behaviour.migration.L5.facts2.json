@@ -1,0 +1,30 @@
+{
+ "unit": "sci.animal-behaviour.migration.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Suppose someone blindfolds you, drives you to a strange town and hands you a compass. You know where north is. You still do not know which way home is. For that you need to know where you are. Do birds know? Between 1948 and 1957 CE the Dutch scientist Albert Perdeck caught more than ten thousand starlings passing through the Netherlands in autumn. They were on the way to spend winter in northern France and southern England. He ringed them, flew them about 600 kilometres south-east to Switzerland, and released them. Young birds on their first journey kept flying south-west, their inborn direction. They ended up in southern France and Spain. Older birds changed course to the north-west and reached their usual winter homes. The young had a compass only. The old had a map as well."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "When coils turned the field's north round to another direction, the robins' hopping turned by about the same amount."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "That Indian dung beetles have not been tested for navigation clues, and that Blue Tigers and Common Crows are 'not well studied' for steering: stated as 'little studied'; a person who knows the Indian literature should confirm. (A page confirms that Blue Tigers migrate in South India in the monsoon.)",
+    "Yukti Kalpataru date (about the 11th century) and its fish-shaped magnetic iron: a page confirms that old Indian compasses were a fish-shaped magnet floated in a bowl of oil, but does not name this text; the unit says 'is said to', and the text needs a reader.",
+    "Home trials still to run: the Floating Needle Compass (needle should settle within about 20 to 30 degrees of north in many flats, but steel in the room can change it), the Distance Test (a fridge magnet usually turns the needle only within about 10 centimetres; many steel spoons and tiffins are not magnetic, so use an iron nail), the Shadow Stick (check the 30 minute marks on a sunny day before 10 am or after 3 pm), the Pole Star Fist and the Turtle-Friendly Beach lighting test.",
+    "Numbers not seen on a page (the studies themselves are confirmed): the six windows of Kramer's cage, the 80 degrees of Cochran's turned field (the paper's summary says only 'eastward'), the dip of more than 40 degrees at Delhi and about 70 degrees in northern Europe, and the exact count of Perdeck's starlings (later accounts give more than 14,000 over all his tests; the card now says 'more than ten thousand')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 20 confirmed, 2 corrected, 2 softened, 4 left. Confirmed among others: Merlin, Gegear and Reppert 2009, Cochran 2004, Engels 2014 (wooden huts and earthed aluminium), Scholz and Hasler 1976 (coho salmon), Kramer's mirrors of about 1950, the field of about 30 to 60 microtesla, the kamal, Shen Kuo 1088 and Gilbert 1600, Amur falcons in Nagaland, and Isha Upanishad 1, the Dhruva story in Bhagavata Purana book 4 and Tao Te Ching 25 against translations. Corrected: Perdeck's releases ran from 1948 to 1957, and the young starlings ended up in southern France and Spain. Softened: the number of starlings and the 120 degree turn of the robins' field."
+  }
+ ]
+}

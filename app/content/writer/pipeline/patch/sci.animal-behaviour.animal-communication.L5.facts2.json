@@ -1,0 +1,73 @@
+{
+ "unit": "sci.animal-behaviour.animal-communication.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "To answer the doubt, Suzuki needed a combination no tit had ever heard. In winter, Japanese tits feed in mixed flocks with willow tits, a different kind of bird. The willow tit's own 'come here' call sounds quite different, and is written tää. Japanese tits know what tää means. In 2017 CE Suzuki built two artificial mixes, ABC-tää and tää-ABC. Neither is ever given in the wild. On hearing ABC-tää, most tits scanned and came close to the speaker. On hearing tää-ABC, few did. The tits had applied their own order rule to a borrowed call, the first time they heard it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "ABC-tää: most tits scanned and came close."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "tää-ABC: few tits came close."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In one test, most tits approached on hearing ABC-tää. No test shows what hearing that call was like for any of them."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the home test, most listeners who hear the taught order should do both actions. In Suzuki's test, most tits responded to ABC-tää and few to tää-ABC."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "Suppose that in a test like the willow tit test, 12 of 14 tits come close to ABC-tää, and 2 of 14 come close to tää-ABC. These numbers are made up for practice. What percentage comes close each time?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Another way to ask the language question is to teach an ape a human language. Apes cannot shape their mouths for speech, so scientists used hand signs. From 1966 CE, Beatrix Gardner and Allen Gardner raised a young female chimpanzee, Washoe, among people who used American Sign Language. In about four years Washoe used more than a hundred signs, and put some together. In the 1970s CE Herbert Terrace began a similar project with a male chimpanzee named Nim. Terrace expected to find sentences. Then he studied the videotapes frame by frame. Most of Nim's signing copied what his teacher had just signed. His strings grew longer and added nothing new: 'give orange me give eat orange me eat orange'."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.opts.1",
+   "value": "She used more than a hundred signs, and put some together"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A stronger case came by accident. In the 1980s CE Sue Savage-Rumbaugh was trying to teach an adult bonobo to use a board of symbols. The adult learned little. Her infant, Kanzi, played nearby and picked the symbols up without lessons, as children pick up words. Kanzi also seemed to follow spoken English. So Savage-Rumbaugh ran a careful test. Kanzi, aged eight, and a human child, aged two, each heard more than six hundred requests, all new and many of them odd. One was 'put the pine needles in the refrigerator'. The person speaking sat behind a one-way mirror, so that no glance could help. Kanzi acted correctly on about 7 requests in 10. The child managed slightly fewer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "So far every signal was about something close at hand. A honeybee's signal is about a place far away. A worker bee who has found good flowers flies home and dances on the comb, in the dark, among her sisters. She runs a short straight line, waggling her body from side to side. She circles back and runs the line again. Inside a hive the comb hangs straight down. A run straight up the comb means 'fly towards the Sun'. A run 40 degrees to the right of straight up means 'fly 40 degrees to the right of the Sun'. The longer each waggle run lasts, the further the flowers. The sisters follow her closely with their antennae, then fly out. The Austrian scientist Karl von Frisch worked this out over many years."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Two-Call Code Test: check that eight or more listeners can be found, that one five-minute group lesson is enough to teach the two signals, and that the silent-video scoring works with the family's phone. The expected result is written honestly (people may respond to both orders, unlike the tits); check this in the first trial and align the experiment text.",
+    "Coda Test: check that listeners can learn four tap patterns in six minutes, and that twice as fast is a clear change of speed.",
+    "Bird Call Diary and Playback Diary: check that a child can tell at least three calls apart from one kind of bird in ten minutes, and that the birds near the home answer a played call.",
+    "Videos: the elephant video (Colorado State University) and the TED-Ed whale video were found by search and not watched here. Watch both once to check they do not frame animals as human-like.",
+    "Bonobo study (Berthet 2025): the paper's summary and a university page confirm 700 recordings, more than 300 things noted around each call, four built combinations and three in which one call changes the other. No published reply or correction was found in one search; a person may look again.",
+    "Elephant name study (Pardo 2024): PubMed lists a correction published in 2025 (Nature Ecology and Evolution 9, pages 1527 to 1528). A person should read it; the card says only that the team 'found something similar'.",
+    "Counts not seen on a page: how many tits responded in Suzuki's 2017 test (the paper's summary gives no counts, so the cards now say 'most' and 'few' and the maths problem says its numbers are made up), Washoe's 130 signs (now 'more than a hundred'), the one-way mirror in Kanzi's test, the 250 metres in Riley's radar test, the film details of Evans 1993, and the dwarf honeybee dancing on the flat top of her comb."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 27 confirmed, 0 corrected, 4 softened, 7 left. Confirmed from the papers' own summaries: Kohl 2020 (Asian honeybee steepest, dwarf honeybee in between, giant rock bee lowest), Berthet 2025, Suzuki 2017 and 2018, Engesser 2016, Ouattara 2009, Manser 2001, Hersh 2022 (23,429 codas, 23 places, seven clans), Riley 2005, Pardo 2024, Wenner 1967; also Washoe from 1966, Nim's sixteen-sign string, Kanzi aged eight against a child aged two (660 requests, 74 and 65 percent right), and the Cambridge Declaration of 2012. Softened: the counts in Suzuki's 2017 test, Washoe's signs, the number of Kanzi's requests and von Frisch's twenty years."
+  }
+ ]
+}

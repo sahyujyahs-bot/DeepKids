@@ -1,0 +1,35 @@
+{
+ "unit": "sci.animal-behaviour.born-knowing.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "A well-known later telling of the Mahabharata story of Abhimanyu"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Later researchers such as Ed Diener followed people for many years. People got used to many changes, but not to all of them, and not fully. Constant loud noise, and the loss of someone dear, can stay with a person. A line in the Yoga Sutras of Patanjali is read as saying that contentment brings the greatest happiness. It suggests another answer: noticing afresh what one already has."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "Why does a male koel call so loudly in summer? Cause right now: in the breeding season the chemicals in his body change, as they do in many birds when the days grow longer, and he calls. Cause over many generations: males who called well found mates and left more young."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Needs a reader of the text: the Yoga Sutras line on contentment (the verse number was taken out of the card because no translation was seen on a page) and the paraphrase of dependent origination from the Nidana Samyutta (a page confirms only that this part of the Samyutta Nikaya is about causation). Confirmed against translations: Bhagavata Purana 7.7 (Prahlada in the womb), Tirukkural 396 and Bhagavad Gita 3.33.",
+    "Home trials still to run: the Wristband Test and the Repeat-and-Change Test (ratings should fall within ten minutes for most people, the knot or new spot should bring the feeling back, and the control rise should be small; the rounds in e2 may show no fall in only 12 taps).",
+    "Not seen on a page: that Schleidt's rarely shown shape was a circle (pages confirm his 1961 turkey tests and that the chicks got used to shapes shown often), and that day length sets off the koel's calling (pages confirm only that koels call most in the breeding season, March to August; the card now speaks of many birds).",
+    "The Hebb field-and-area answer is reported second-hand ('is said to have answered')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (12 Dec 2026): 15 confirmed, 1 corrected, 2 softened, 4 left. Confirmed from the papers' own summaries: Laland 2011, Lord 2020 (fox origins on fur farms in eastern Canada), Gagliano 2014 (a month), Mampe 2009 (30 French and 30 German newborns), Drent 2003 (four generations), Goren 1975 (40 babies, middle age 9 minutes), Eimas 1971; also Kandel (Aplysia from 1962, shared Nobel Prize in 2000). Corrected: the womb story of Abhimanyu is a later telling and is not in the Mahabharata itself."
+  }
+ ]
+}

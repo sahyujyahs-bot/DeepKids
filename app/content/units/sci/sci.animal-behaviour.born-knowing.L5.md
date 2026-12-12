@@ -55,7 +55,7 @@ A kitten sees a string twitch on the floor. She crouches, wiggles and pounces. W
 **Definition:** Two of the four questions ask what happens in one body in one life. Scientists call this the cause right now (the immediate cause, or proximate cause). The other two ask why the whole kind behaves this way. This is the cause over many generations (the long-term cause, or ultimate cause).
 
 Look at the kitten's four answers again. Two are about this one kitten in her own lifetime. Her eyes and muscles set off the pounce today, and her weeks of play built it. That pair is the cause right now, also called the immediate cause. The other two answers are about all cats, over thousands of generations. A generation is one step from parents to their young. Pouncing helped cats catch food, so cats who pounced well left more kittens. That pair is the cause over many generations, also called the long-term cause. Many arguments begin when one person answers from the first pair and another from the second. Both people can be right.
-- e.g. Why does a male koel call so loudly in summer? Cause right now: longer days change the chemicals in his body, and he calls. Cause over many generations: males who called well found mates and left more young.
+- e.g. Why does a male koel call so loudly in summer? Cause right now: in the breeding season the chemicals in his body change, and he calls. In many birds, longer days set off this change. Cause over many generations: males who called well found mates and left more young.
 - e.g. Why do you pull your hand back from something sharp? Cause right now: nerves in your skin signal your muscles before you think. Cause over many generations: ancestors with quick hands were hurt less often.
 - e.g. 'She pounces because she saw the string' and 'she pounces because cats are hunters' are both true. Each answers a different question.
 - **Ernst Mayr, a German-born biologist, in 1961 CE:** He said biology has two kinds of 'why'. One asks how a body does something now. The other asks why this kind of living being came to be this way. He named them proximate and ultimate causes.
@@ -146,7 +146,7 @@ Human babies can be asked too. In 1975 CE, Carolyn Goren and colleagues tested b
 - e.g. French newborns tended to cry in a rising tune and German newborns in a falling one.
 - e.g. A baby is born into a world where voices are already familiar, though no word yet has a meaning.
 - **The Bhagavata Purana, book 7, in the story of Prahlada:** The story says the child Prahlada heard the sage Narada's teaching while still in the womb of his mother, and remembered it. The story holds that what is heard before birth leaves a mark.
-- **The Mahabharata, in the story of Abhimanyu:** The well-known story says Abhimanyu heard, before he was born, how to enter a battle formation. Science has so far tested only simple things, such as voices and the tune of speech. Whether more than that is taken in before birth is not known.
+- **A well-known later telling of the Mahabharata story of Abhimanyu:** The well-known story says Abhimanyu heard, before he was born, how to enter a battle formation. Science has so far tested only simple things, such as voices and the tune of speech. Whether more than that is taken in before birth is not known.
 ### Children are born ready to learn a language, though no child is born knowing one · *debated*
 **Definition:** Every human child can learn the language around her, and no child is born knowing one. Scientists argue about how much of this readiness is built in specially for language.
 
@@ -257,7 +257,7 @@ Everything so far was about what beings do. One question is left over. A newborn
   Against: Wildlife officers say that fed animals lose their fear of people, wait beside roads, snatch bags and get hurt. The kind thing is to watch from a distance.
 - **People get used to everything, so no change, good or bad, alters how happy a person is for long.** (Philip Brickman, Dan Coates and Ronnie Janoff-Bulman, psychologists, in 1978 CE; *debated*)  
   For: They asked people who had won a lottery how happy they were. The winners were not much happier than other people. A new phone or a new school bag also stops feeling special within days, much as the wristband stops being felt. They called this a treadmill, because we keep running and stay in the same place.  
-  Against: Later researchers such as Ed Diener followed people for many years. People got used to many changes, but not to all of them, and not fully. Constant loud noise, and the loss of someone dear, can stay with a person. A line in the Yoga Sutras of Patanjali (2.42) is read as saying that contentment brings the greatest happiness. It suggests another answer: noticing afresh what one already has.
+  Against: Later researchers such as Ed Diener followed people for many years. People got used to many changes, but not to all of them, and not fully. Constant loud noise, and the loss of someone dear, can stay with a person. A line in the Yoga Sutras of Patanjali is read as saying that contentment brings the greatest happiness. It suggests another answer: noticing afresh what one already has.
 
 ## Roots
 You tested how your body stops feeling a band that stays the same, and you followed scientists asking where behaviour comes from. Now we ask what this says about who we are and what the world is.

@@ -175,7 +175,7 @@ Can rewards build any action in any animal? Marian and Keller Breland found the 
 ### Copying is three different things: going where others go, copying the result, and copying the move · *defined*
 **Definition:** Being drawn to a place where others are busy is called local enhancement. Copying what was achieved, in one's own way, is called emulation. Copying the move itself is called imitation.
 
-So far each learner learned from her own tries. Many animals also learn from others, and 'she copied' can mean three things. In 1921 CE, in England, small birds called blue tits were first seen pecking at milk bottles on doorsteps. They tore the foil caps and drank the cream. Over thirty years the habit appeared in towns all over Britain. Did each bird watch another and copy the pecking move? Or was she only drawn to bottles because others sat on them, and then found the trick alone? A test can tell. Let a watcher see a trained bird use one of two possible moves. If the watcher uses that same move, the move was copied.
+So far each learner learned from her own tries. Many animals also learn from others, and 'she copied' can mean three things. In 1921 CE, in England, small birds called tits were first seen opening milk bottles on doorsteps. They tore the caps and drank the cream. Over thirty years the habit appeared in towns all over Britain. Did each bird watch another and copy the pecking move? Or was she only drawn to bottles because others sat on them, and then found the trick alone? A test can tell. Let a watcher see a trained bird use one of two possible moves. If the watcher uses that same move, the move was copied.
 - e.g. Going where others go: a blue tit lands on a doorstep because other tits are there, then finds the cap by pecking about.
 - e.g. Copying the result: a child sees water coming from a tap and works out her own way to turn the tap on.
 - e.g. Copying the move: budgerigars watched a bird open a food cup with the beak or with a foot. In a test of 1965 CE, watchers mostly used the method they had seen.
@@ -189,7 +189,7 @@ A copied habit can last longer than any one animal. In 1953 CE, on Koshima islan
 - e.g. In one wood, great tits slid the door left. In another, they slid the door right. Both ways gave the same worm.
 - e.g. Birds who moved to a new area often switched to the way used by the birds there.
 - **Japanese researchers on Koshima, among them Masao Kawai, who wrote about the troop in 1965 CE:** Monkeys learned potato washing from one another, along lines of play and family. They called this a kind of culture, at a time when the word was kept for people.
-- **Bennett Galef, a Canadian psychologist, in 1990 CE:** Washing spread slowly, over years. Each monkey may have found washing alone, helped by people handing out potatoes near water. Slow spread does not prove copying.
+- **Bennett Galef, a Canadian psychologist, in 1992 CE:** Washing spread slowly, over years. Each monkey may have found washing alone, helped by people handing out potatoes near water. Slow spread does not prove copying.
 - **Lucy Aplin and colleagues, in 2015 CE:** In the great tit test, both ways worked equally well, so only copying explains why each area kept one way. This answers the doubt for these birds.
 ### Solving a problem by seeing the answer, or by fast trying? Köhler and the chimpanzee Sultan · *debated*
 **Definition:** Solving a problem suddenly, as if seeing the answer, is called insight. Whether non-human animals have insight, or try things quickly and keep what works, is argued.
@@ -208,7 +208,7 @@ Many children in India know the story of the thirsty crow who drops pebbles into
 - e.g. New Caledonian crows chose heavy objects that sink, and left light ones that float.
 - e.g. The crows failed with a U-shaped tube, where the stone had to go into a different opening from the one with the worm.
 - **Christopher Bird and Nathan Emery, in 2009 CE:** The rooks solved the problem quickly and used bigger stones first. They seem to understand that stones push water up.
-- **Sarah Jelbert and colleagues, in 2014 CE:** The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. Children tend to pass a test like the U-tube only at about seven or eight years old.
+- **Sarah Jelbert and colleagues, in 2014 CE:** The crows did well when the cause could be seen and failed when the cause was hidden. They may follow what they see working, without a full picture of why. In a study of 2012 CE, children passed every such test at the first try only from about eight years old.
 ### Other bodies, other answers: an octopus with coconut shells and an elephant with a cube · *debated*
 **Definition:** Animals with very different bodies solve problems in ways that suit those bodies. Whether they plan ahead, or try things and keep what works, is still argued.
 
@@ -791,6 +791,6 @@ Every Creature Has a Way (sci.animal-behaviour.L5): Topic-level song
 - Horowitz, A. (2009). Disambiguating the 'guilty look': salient prompts to a familiar dog behaviour. Behavioural Processes, 81.
 - Dhammapada verses 1 and 2. Bhagavad Gita 2.47. Tao Te Ching 17. Tattvartha Sutra chapter 2.
 - Kawai, M. (1965). Newly-acquired pre-cultural behavior of the natural troop of Japanese monkeys on Koshima islet. Primates, 6.
-- Galef, B. G. (1990). The question of animal culture. Human Nature, 3 (printed 1992).
+- Galef, B. G. (1992). The question of animal culture. Human Nature, 3.
 - Aplin, L. M. et al. (2015). Experimentally induced innovations lead to persistent culture via conformity in wild birds. Nature, 518 (online December 2014).
 - Sherry, D. F., Galef, B. G. (1984). Cultural transmission without imitation: milk bottle opening by birds. Animal Behaviour, 32.

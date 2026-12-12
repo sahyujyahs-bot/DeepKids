@@ -94,9 +94,9 @@ Now for joining. The Japanese tit is a small black, white and grey bird. Scienti
 ### A combination the birds had never heard before · *idea*
 **Definition:** If listeners respond correctly to a combination they have never heard, they cannot have learned that combination as a whole. They must be using the parts and the order.
 
-To answer the doubt, Suzuki needed a combination no tit had ever heard. In winter, Japanese tits feed in mixed flocks with willow tits, a different kind of bird. The willow tit's own 'come here' call sounds quite different, and is written tää. Japanese tits know what tää means. In 2017 CE Suzuki built two artificial mixes, ABC-tää and tää-ABC. Neither is ever given in the wild. On hearing ABC-tää, 12 of 14 tits scanned and came within two metres of the speaker. On hearing tää-ABC, only 2 of 14 did. The tits had applied their own order rule to a borrowed call, the first time they heard it.
-- e.g. ABC-tää: 12 of 14 tits scanned and came close.
-- e.g. tää-ABC: 2 of 14 tits came close.
+To answer the doubt, Suzuki needed a combination no tit had ever heard. In winter, Japanese tits feed in mixed flocks with willow tits, a different kind of bird. The willow tit's own 'come here' call sounds quite different, and is written tää. Japanese tits know what tää means. In 2017 CE Suzuki built two artificial mixes, ABC-tää and tää-ABC. Neither is ever given in the wild. On hearing ABC-tää, most tits scanned and came close to the speaker. On hearing tää-ABC, few did. The tits had applied their own order rule to a borrowed call, the first time they heard it.
+- e.g. ABC-tää: most tits scanned and came close.
+- e.g. tää-ABC: few tits came close.
 - e.g. You do the same when someone says 'careful, aao!', mixing two languages. You understand at once, though you may never have heard that exact pair.
 - **Toshitaka Suzuki, David Wheatcroft and Michael Griesser, in 2017 CE:** The tits read each part and the order, much as a person understands a sentence never heard before.
 - **Philippe Schlenker and other linguists:** The tits may be treating the mix as two separate messages from one caller, one after the other, with a habit that 'scan' comes first. That would not be combining in the full sense. They also note that 14 birds in each test is a small number, so the test should be repeated.
@@ -130,7 +130,7 @@ A name is a signal that stands for one individual. Do other animals have names? 
 ### A honeybee's dance tells her sisters the direction and distance of far-away flowers · *defined*
 **Definition:** In the waggle dance, a honeybee who has found food runs in a straight line while shaking her body, then circles back and repeats. The direction of the run gives the direction of the food. The length of the run gives the distance.
 
-So far every signal was about something close at hand. A honeybee's signal is about a place far away. A worker bee who has found good flowers flies home and dances on the comb, in the dark, among her sisters. She runs a short straight line, waggling her body from side to side. She circles back and runs the line again. Inside a hive the comb hangs straight down. A run straight up the comb means 'fly towards the Sun'. A run 40 degrees to the right of straight up means 'fly 40 degrees to the right of the Sun'. The longer each waggle run lasts, the further the flowers. The sisters follow her closely with their antennae, then fly out. The Austrian scientist Karl von Frisch worked this out over about twenty years.
+So far every signal was about something close at hand. A honeybee's signal is about a place far away. A worker bee who has found good flowers flies home and dances on the comb, in the dark, among her sisters. She runs a short straight line, waggling her body from side to side. She circles back and runs the line again. Inside a hive the comb hangs straight down. A run straight up the comb means 'fly towards the Sun'. A run 40 degrees to the right of straight up means 'fly 40 degrees to the right of the Sun'. The longer each waggle run lasts, the further the flowers. The sisters follow her closely with their antennae, then fly out. The Austrian scientist Karl von Frisch worked this out over many years.
 - e.g. A waggle run straight up the comb: the flowers lie in the direction of the Sun.
 - e.g. A run lasting about one second stands for flowers roughly a kilometre away, in the European honeybee. A longer run stands for a longer flight.
 - e.g. The little dwarf honeybee of India dances on the flat top of an open comb, and her run points straight at the flowers.
@@ -166,7 +166,7 @@ Are codas inborn or learned? Sperm whale families belong to larger groups called
 ### Chimpanzees taught human signs: many signs, but were there sentences? · *debated*
 **Definition:** From the 1960s CE, scientists raised young apes among people and taught them signs. The apes learned many signs. Whether they ever combined signs by rules, as children do, is disputed.
 
-Another way to ask the language question is to teach an ape a human language. Apes cannot shape their mouths for speech, so scientists used hand signs. From 1966 CE, Beatrix Gardner and Allen Gardner raised a young female chimpanzee, Washoe, among people who used American Sign Language. In four years Washoe used over 130 signs, and put some together. In the 1970s CE Herbert Terrace began a similar project with a male chimpanzee named Nim. Terrace expected to find sentences. Then he studied the videotapes frame by frame. Most of Nim's signing copied what his teacher had just signed. His strings grew longer and added nothing new: 'give orange me give eat orange me eat orange'.
+Another way to ask the language question is to teach an ape a human language. Apes cannot shape their mouths for speech, so scientists used hand signs. From 1966 CE, Beatrix Gardner and Allen Gardner raised a young female chimpanzee, Washoe, among people who used American Sign Language. In about four years Washoe used more than a hundred signs, and put some together. In the 1970s CE Herbert Terrace began a similar project with a male chimpanzee named Nim. Terrace expected to find sentences. Then he studied the videotapes frame by frame. Most of Nim's signing copied what his teacher had just signed. His strings grew longer and added nothing new: 'give orange me give eat orange me eat orange'.
 - e.g. Washoe learned signs for 'more', 'open', 'tickle' and over a hundred others, and used them to ask for things.
 - e.g. Washoe is reported to have signed 'water' and 'bird' on seeing a swan. Her teachers took this as a new compound. Critics say she may have named the water and then the bird.
 - e.g. A two-year-old child's strings of words get longer and add new information. Nim's got longer and repeated.
@@ -175,7 +175,7 @@ Another way to ask the language question is to teach an ape a human language. Ap
 ### Kanzi the bonobo understood new spoken requests · *debated*
 **Definition:** A bonobo named Kanzi, raised among people, came to act correctly on hundreds of spoken English requests that he had never heard before. What this shows about grammar is still argued.
 
-A stronger case came by accident. In the 1980s CE Sue Savage-Rumbaugh was trying to teach an adult bonobo to use a board of symbols. The adult learned little. Her infant, Kanzi, played nearby and picked the symbols up without lessons, as children pick up words. Kanzi also seemed to follow spoken English. So Savage-Rumbaugh ran a careful test. Kanzi, aged eight, and a human child, aged two, each heard some six hundred requests, all new and many of them odd. One was 'put the pine needles in the refrigerator'. The person speaking sat behind a one-way mirror, so that no glance could help. Kanzi acted correctly on about 7 requests in 10. The child managed slightly fewer.
+A stronger case came by accident. In the 1980s CE Sue Savage-Rumbaugh was trying to teach an adult bonobo to use a board of symbols. The adult learned little. Her infant, Kanzi, played nearby and picked the symbols up without lessons, as children pick up words. Kanzi also seemed to follow spoken English. So Savage-Rumbaugh ran a careful test. Kanzi, aged eight, and a human child, aged two, each heard more than six hundred requests, all new and many of them odd. One was 'put the pine needles in the refrigerator'. The person speaking sat behind a one-way mirror, so that no glance could help. Kanzi acted correctly on about 7 requests in 10. The child managed slightly fewer.
 - e.g. Asked to 'put the pine needles in the refrigerator', Kanzi did so, though nobody had asked this before.
 - e.g. Kanzi told 'put the ball on the rock' apart from 'put the rock on the ball' more often than chance would allow.
 - e.g. Kanzi learned by growing up amid talk, and not from drills with rewards.
@@ -202,7 +202,7 @@ Here are the three main answers. The first says no. Human sentences can hold sen
 **Definition:** Science can measure a call, its order and what listeners do. Science has no test yet for what giving or hearing a call is like from the inside.
 
 Every finding in this lesson came from what listeners did after a sound. Scientists can measure the call, the order and the response. They cannot yet measure what the call is like for the one who gives it. When a tit gives the snake call, is there a picture of a snake for that tit? In 2018 CE Suzuki found a hint. Tits who heard the snake call went to inspect a stick being pulled along like a snake. Tits who heard other calls ignored the stick. So the call seems to prepare a tit to see a snake. That is as close as testing has come. People are animals too, with senses and brains built in the same way. Science has no final definition of consciousness, and no test for inner experience.
-- e.g. In one test, 12 of 14 tits approached on hearing ABC-tää. No test shows what hearing that call was like for any of the 12.
+- e.g. In one test, most tits approached on hearing ABC-tää. No test shows what hearing that call was like for any of them.
 - e.g. A call that works like a name does not tell us what one marmoset feels towards another.
 - e.g. 'The tit acts as if a snake were near' is a claim about what the tit does. It is all the evidence allows, and it denies nothing.
 - **Scientists who keep to behaviour:** Only what animals do can be tested. So careful reports say 'acts as if' and stop there.
@@ -238,7 +238,7 @@ We have been learning how other animals join calls, name one another and dance d
 
 **Deep truth.** In the Two-Call Code Test, people who knew a clap and a whistle should understand 'clap, whistle' the first time they hear the pair. Nobody taught them the pair. Japanese tits did the same with a call borrowed from another kind of bird. So a new meaning can come from how two known sounds are joined. This way of making meaning is shared by a person and a small bird.  
 *Habit it breaks:* We picture language as a wall, with humans on one side and every other animal on the other. The tits show at least one door in that wall.  
-*Evidence:* In the home test, most listeners who hear the taught order should do both actions. In Suzuki's test, 12 of 14 tits responded to ABC-tää and only 2 of 14 to tää-ABC.
+*Evidence:* In the home test, most listeners who hear the taught order should do both actions. In Suzuki's test, most tits responded to ABC-tää and few to tää-ABC.
 
 - *who am i:* You are an animal who joins sounds into meanings, and you learned how from those around you. A tit joins calls, and a whale calf learns the family's codas. So your speech, which feels like the most human thing about you, has relatives in the forest and the sea.
 - *what is life:* A call passes what one body has sensed into another body. The meerkat on guard sees the eagle, and every meerkat knows. Among the animals in this lesson, living meant sharing what was noticed. No one sensed the world entirely alone.
@@ -492,8 +492,8 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 10. (draw) Draw a sperm whale coda with 2 slow clicks and 3 fast clicks, as dots.  
    **Answer:** Two dots far apart, then three dots close together.. *Why:* Spacing shows rhythm. Wide gaps are slow and close gaps are fast.
 11. (mcq) Washoe, a chimpanzee, was taught signs. Which is true?  
-   Options: She learned only two signs / She used over 130 signs, and put some together / Scientists agree she made full sentences / She refused all signs from her teachers  
-   **Answer:** She used over 130 signs, and put some together. *Why:* Washoe learned many signs. Whether she ever combined them by rules, as children do, is disputed.
+   Options: She learned only two signs / She used more than a hundred signs, and put some together / Scientists agree she made full sentences / She refused all signs from her teachers  
+   **Answer:** She used more than a hundred signs, and put some together. *Why:* Washoe learned many signs. Whether she ever combined them by rules, as children do, is disputed.
 12. (label) Label the parts of this tit test drawing.  
    **Answer:** ['the hidden speaker: plays the recorded call', 'the tit flying in: the listener responding', 'the watcher: records what the listener does']. *Why:* Every playback test has a sound source, a listener and a recorder.
 13. (mcq) Which is the best example of productivity, making new messages from known parts?  
@@ -656,7 +656,7 @@ Ammamma looked out at the seven brown birds, turning over leaves and chattering.
 - What does a whale scientist call a very good ending? *A coda.*
 
 ## Connected maths
-- In the willow tit test, 12 of 14 tits came close to ABC-tää, and 2 of 14 came close to tää-ABC. What percentage came close each time? **About 86 percent and about 14 percent**. 12 divided by 14 is about 0.86, which is 86 percent. 2 divided by 14 is about 0.14, which is 14 percent. (queues `math.fractions.percentages.L5`)
+- Suppose that in a test like the willow tit test, 12 of 14 tits come close to ABC-tää, and 2 of 14 come close to tää-ABC. These numbers are made up for practice. What percentage comes close each time? **About 86 percent and about 14 percent**. 12 divided by 14 is about 0.86, which is 86 percent. 2 divided by 14 is about 0.14, which is 14 percent. (queues `math.fractions.percentages.L5`)
 - A pretend whale code has 4 rhythms and 3 tempos. Each coda can have an extra click or not. How many different codas can it make? **24**. 4 rhythms times 3 tempos is 12. Each of those can have an ornament or not, so 12 times 2 is 24. (queues `math.logic.counting-ways.L5`)
 - Five listeners took 3, 5, 2, 4 and 6 seconds to move after hearing 'clap, whistle'. What was the average? **4 seconds**. 3 plus 5 plus 2 plus 4 plus 6 is 20. 20 divided by 5 is 4. (queues `math.data.averages.L5`)
 
