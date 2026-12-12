@@ -48,7 +48,7 @@
    "concept": "Food holds a lot of energy, but a cell cannot release it all at once",
    "status": "defined",
    "definition": "The energy of food is held in the way the atoms of sugars and fats are joined. Burning releases it in one burst as heat and light. A cell needs it in small, usable amounts.",
-   "description": "Set fire to a groundnut and the flame lasts about a minute. The energy that was held in the groundnut's fats comes out as heat and light. A lesson on food labels measures this. A cell cannot do the same. A flame inside a cell would destroy the cell. Heat alone is also the wrong form. A muscle fibre cannot use heat to pull, and a root cannot use heat to pump. A cell needs the energy of food taken out gently, in small amounts, and delivered in one form that every worker in the cell can use. That form is a small molecule.",
+   "description": "Set fire to a groundnut and the flame lasts about a minute. The energy that was held in the groundnut's fats comes out as heat and light. A cell cannot do the same. A flame inside a cell would destroy the cell. Heat alone is also the wrong form. A muscle fibre cannot use heat to pull, and a root cannot use heat to pump. A cell needs the energy of food taken out gently, in small amounts, and delivered in one form that every worker in the cell can use. That form is a small molecule.",
    "examples": [
     "One gram of sugar holds about 4 kilocalories, enough to heat a tumbler of water by about 20 degrees Celsius if burnt under it.",
     "A lorry carrying a full tank of diesel is no use to a wristwatch. The watch needs a small cell that fits."
@@ -205,7 +205,7 @@
      "explanation": "Energy must be handed on by a chemical go-between, as in every other reaction then known. The search for that chemical was reasonable, and it failed."
     },
     {
-     "who": "Peter Mitchell and Jennifer Moyle, from 1961",
+     "who": "Peter Mitchell from 1961, with Jennifer Moyle who tested the idea beside him",
      "explanation": "The membrane itself is part of the machine. Energy is held for a moment as a difference between its two sides. This is now accepted."
     }
    ],
@@ -230,7 +230,7 @@
    "concept": "Without oxygen a cell still makes a little ATP, and the old story about lactic acid is doubted",
    "status": "debated",
    "definition": "Fermentation is a way of making ATP without oxygen. Glucose is only split in two, giving 2 ATP instead of about 30. In muscle the leftover is lactate. In yeast the leftovers are alcohol and carbon dioxide.",
-   "description": "When a muscle works harder than its oxygen supply allows, the first stage of respiration runs alone and fast. It gives only 2 ATP for each glucose and leaves a molecule called lactate. For most of the twentieth century, people were taught that lactic acid builds up, makes muscles tired and causes next-day soreness. Since the 1980s, researchers such as George Brooks have shown that lactate is a fuel. The heart and other muscles take lactate from the blood and take it fully apart for ATP. Soreness a day later comes from tiny tears in the muscle. What does make a hard-working muscle tire is still argued over.",
+   "description": "When a muscle works harder than its oxygen supply allows, the first stage of respiration runs alone and fast. It gives only 2 ATP for each glucose and leaves a molecule called lactate. For most of the twentieth century, people were taught that lactic acid builds up, makes muscles tired and causes next-day soreness. Since the 1980s, researchers such as George Brooks have shown that lactate is a fuel. The heart and other muscles take lactate from the blood and take it fully apart for ATP. Soreness a day later is thought to come from tiny tears in the muscle. What does make a hard-working muscle tire is still argued over.",
    "examples": [
     "Yeast in dough make ATP by fermentation, and the carbon dioxide they leave puffs up the bread.",
     "The bacteria in idli batter and curd do the same, and leave the acid that makes both taste sour."
@@ -284,7 +284,7 @@
    "concept": "Every known living being uses ATP, and mitochondria were once free-living bacteria",
    "status": "defined",
    "definition": "ATP and ATP synthase are found in bacteria, archaea, fungi, plants and animals. Mitochondria are the descendants of bacteria who came to live inside larger cells about two hundred crore years ago.",
-   "description": "A bacterium has no mitochondria. They pump protons across their own outer membrane and make ATP there. In 1967 the American biologist Lynn Margulis argued that mitochondria are descended from bacteria who were taken into a larger cell long ago and stayed. Her paper was turned down by about fifteen journals before one printed it. The evidence grew. Mitochondria have a small ring of DNA of their own, like bacteria. They have two membranes. They divide by themselves. Their DNA is closest to that of one group of living bacteria. Today her account is accepted. Each of your cells holds the descendants of those ancient guests.",
+   "description": "A bacterium has no mitochondria. They pump protons across their own cell membrane and make ATP there. In 1967 the American biologist Lynn Margulis argued that mitochondria are descended from bacteria who were taken into a larger cell long ago and stayed. Her paper was turned down by many journals before one printed it. The evidence grew. Mitochondria have a small ring of DNA of their own, like bacteria. They have two membranes. They divide by themselves. Their DNA is closest to that of one group of living bacteria. Today her account is accepted. Each of your cells holds the descendants of those ancient guests.",
    "examples": [
     "Chloroplasts have the same kind of history. They descend from light-using bacteria.",
     "A tiger, a banyan, a mushroom and a curd bacterium all make ATP with the same spinning enzyme."
@@ -306,7 +306,7 @@
    "concept": "Where the ATP goes: the brain and tiny pumps are the biggest spenders, and people use ATP to test for cleanliness",
    "status": "defined",
    "definition": "A large share of a resting body's ATP is spent by pumps that move charged atoms, called ions, across cell membranes. The brain uses about one fifth of the body's energy at rest.",
-   "description": "Lying still, you spend most of your ATP on work you never notice. Every cell has pumps in the cell membrane that push sodium ions out and bring potassium ions in. The Danish scientist Jens Christian Skou found this pump in 1957. It uses roughly a quarter of a resting body's ATP. Nerve cells depend on this pump for every signal. That is why the brain, about 2 parts in 100 of body weight, uses about 20 parts in 100 of the energy at rest. Engineers use ATP too. A firefly's light comes from an enzyme who spends ATP. Mix that enzyme with a swab from a kitchen or hospital surface, and any glow shows ATP, which means cells are present.",
+   "description": "Lying still, you spend most of your ATP on work you never notice. Every cell has pumps in the cell membrane that push sodium ions out and bring potassium ions in. The Danish scientist Jens Christian Skou found this pump in 1957. This pump uses roughly a quarter of a resting body's ATP. Nerve cells depend on this pump for every signal. That is why the brain, about 2 parts in 100 of body weight, uses about 20 parts in 100 of the energy at rest. Engineers use ATP too. A firefly's light comes from an enzyme who spends ATP. Mix that enzyme with a swab from a kitchen or hospital surface, and any glow shows ATP, which means cells or leftover food are present.",
    "examples": [
     "Food factories and hospitals swab surfaces and read the glow in a small meter within a minute.",
     "The heart spends several kilograms of ATP each day and stores almost none."
@@ -345,7 +345,7 @@
    "description": "Long before anyone knew of oxygen, people saw that breath and life go together. The Prashna Upanishad tells how the senses and powers of the body once argued about who was most important. When prana, the life-breath, began to leave, all the others were pulled out too, as bees follow when their chief rises. So they agreed that prana holds the body together. Chinese medicine speaks in a similar way of qi, which flows through the body and comes from air and food. These teachings are right that breath and food together keep a body going. They describe an inner experience and a whole way of living, and they did not come from measuring molecules.",
    "examples": [
     "Pranayama, the practice of steadying the breath, is described in Patanjali's Yoga Sutras.",
-    "In Tamil, the word uyir means both life and breath."
+    "In Tamil, the word uyir means life, and is also used for breath."
    ],
    "perspectives": [
     {
@@ -386,11 +386,11 @@
  "agreed": [
   {
    "text": "An animal's breathing and a burning candle both use up the same part of the air and give out heat in the same proportion.",
-   "evidence": "In the winter of 1782 to 1783, Antoine Lavoisier and Pierre-Simon Laplace placed a guinea pig in a chamber packed round with ice and measured how much ice melted. They compared it with burning charcoal. For the same amount of carbon dioxide produced, about the same amount of heat came out. Marie-Anne Paulze Lavoisier recorded and drew the experiments."
+   "evidence": "In the winter of 1782 to 1783, Antoine Lavoisier and Pierre-Simon Laplace placed a guinea pig in a chamber packed round with ice and measured how much ice melted. They compared it with burning charcoal. For the same amount of carbon dioxide produced, about the same amount of heat came out. Marie-Anne Paulze Lavoisier, who kept the laboratory notes, later drew the experiments."
   },
   {
    "text": "ATP synthase turns in steps of one third of a circle.",
-   "evidence": "In 1997 Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida and Kazuhiko Kinosita fixed the head of the enzyme to glass, attached a glowing thread of protein to the central stalk and supplied ATP. Under a microscope the thread turned in one direction, pausing three times in each full turn."
+   "evidence": "In 1997 Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida and Kazuhiko Kinosita fixed the head of the enzyme to glass, attached a glowing thread of protein to the central stalk and supplied ATP. Under a microscope the thread turned in one direction. In 1998 the same team used less ATP and saw the thread pause three times in each full turn."
   },
   {
    "text": "People differ in how many mitochondria their muscles have, and training raises the number.",
@@ -490,14 +490,14 @@
    "The old woman lowered herself onto the bench. She looked at the coin for some time. 'Neither of you has it,' she said. 'This coin never fed anyone. My bananas did, and they came from the plant, and the plant from the rain and the Sun. The coin only carried a promise from one hand to the next. A coin lying in a dabba carries nothing at all.'",
    "'Then why does everyone want coins?' asked Pushpa.",
    "'Because without them I must find a person who has tea and wants exactly bananas,' said Thimmakka. 'With them, anyone's work can reach anyone.'",
-   "Zeenath aunty's niece Shabnam was home from nursing college and had been washing glasses behind them. She dried her hands. 'Your body runs a santhe like this one,' she said. 'Every cell has a kind of coin. It is a small molecule called ATP. A muscle spends one, and that ATP is not thrown away. ATP molecules go back to be recharged from your food, and are spent again.'",
+   "Zeenath aunty's niece Shabnam was home from nursing college and had been washing glasses behind them. She dried her hands. 'Your body runs a santhe like this one,' she said. 'Every cell has a kind of coin. That coin is a small molecule called ATP. A muscle spends one, and that ATP is not thrown away. ATP molecules go back to be recharged from your food, and are spent again.'",
    "'How many times?' asked Kumudha.",
-   "'Hundreds of times a day, each one. If you put all the ATP in you on a scale right now, that ATP would weigh less than a small guava. But in a day you spend about your own weight of it.'",
+   "'Hundreds of times a day, each one. If you put all the ATP in you on a scale right now, that ATP would weigh about as much as a small guava. But in a day you spend about your own weight of it.'",
    "Kumudha tried to picture her own weight in guavas. 'Then where is the heavy dabba? Where does my body keep its riches?'",
    "'It keeps almost none as coins,' said Shabnam. 'Stop breathing, and a muscle's coins are gone in seconds. The riches are the rice you ate, and the air.'",
    "Pushpa looked at her own heavy dabba differently now. 'So a dabba full of coins that never move…'",
    "'…is a santhe where nobody is buying,' said Thimmakka.",
-   "Kumudha held the coin with the green dot up to the lamp. It was scratched and ordinary. It had been in the market all day and had never rested for more than an hour. She thought of her own heart, which had beaten the whole day through on coins that weighed less than a guava, minted again and again from one lunch of ragi balls. And the ragi had stood in a field, in the Sun.",
+   "Kumudha held the coin with the green dot up to the lamp. It was scratched and ordinary. It had been in the market all day and had never rested for more than an hour. She thought of her own heart, which had beaten the whole day through on coins that weighed about as much as a guava, minted again and again from one lunch of ragi balls. And the ragi had stood in a field, in the Sun.",
    "She dropped the coin into the next customer's hand. 'Keep it moving,' she said."
   ],
   "epiphany": "A coin does work only while it moves, and the same coin can pay for a whole day's trade. ATP is like that: a small amount, recharged and spent hundreds of times a day. Neither the coin nor ATP is the wealth. The wealth is the food, the air and the sunlight behind them.",
@@ -513,7 +513,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, doctors who followed Aristotle and Galen taught that breathing cools the heart. It fitted what they knew. The chest is hot, breath goes in cool and comes out hot, and a panting dog does cool down. In the 1770s Antoine Lavoisier in Paris showed that burning uses up one part of the air, which he named oxygen. In 1783 he and Pierre-Simon Laplace measured the heat from a guinea pig and from burning charcoal, and concluded that breathing is a slow burning. Marie-Anne Paulze Lavoisier kept the records. For a century people thought the burning happened in the lungs or the blood. By the 1870s Eduard Pflüger had shown that it happens in every tissue. In 1929 Karl Lohmann in Germany, and Cyrus Fiske with Yellapragada Subbarow in the United States, found ATP in muscle. In 1941 Fritz Lipmann proposed that ATP links all the energy-giving and energy-using reactions of a cell. In 1961 Peter Mitchell explained how respiration makes ATP, and was doubted for fifteen years.",
+  "story": "For about two thousand years, doctors who followed Aristotle and Galen taught that breathing cools the heart. It fitted what they knew. The chest is hot, breath goes in cool and comes out hot, and a panting dog does cool down. In the 1770s Antoine Lavoisier in Paris showed that burning uses up one part of the air, which he named oxygen. In 1783 he and Pierre-Simon Laplace measured the heat from a guinea pig and from burning charcoal, and concluded that breathing is a slow burning. Marie-Anne Paulze Lavoisier helped keep the records. For a century people thought the burning happened in the lungs or the blood. By the 1870s Eduard Pflüger had shown that it happens in every tissue. In 1929 Karl Lohmann in Germany, and Cyrus Fiske with Yellapragada Subbarow in the United States, found ATP in muscle. In 1941 Fritz Lipmann proposed that ATP links all the energy-giving and energy-using reactions of a cell. In 1961 Peter Mitchell explained how respiration makes ATP, and was doubted for fifteen years.",
   "who": "Antoine Lavoisier, Marie-Anne Paulze Lavoisier, Pierre-Simon Laplace, Eduard Pflüger, Karl Lohmann, Cyrus Fiske, Yellapragada Subbarow, Fritz Lipmann, Peter Mitchell, Jennifer Moyle",
   "when": "About 1775 to 1978",
   "wrong_idea": "People held that breathing was for cooling the heart and blood. It was believable, because breath comes out hotter than it goes in and panting does cool an animal. Measuring the heat and the gases showed the opposite: breathing supplies oxygen for a slow burning of food, and that burning is where body heat comes from."
@@ -521,9 +521,9 @@
  "roots": {
   "context": "You have tested how quickly a tired muscle recovers, and followed energy from food to ATP. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Clothes-Peg Test your fingers slowed within a minute. Two minutes of rest brought most of the power back, and you breathed a little harder while it returned. A muscle holds only a few seconds' worth of ATP at a time. So your power to move is rebuilt every moment, from food and air that come from outside you.",
+   "truth": "In the Clothes-Peg Test your fingers should slow within a minute. Two minutes of rest should bring most of the power back, with little change in your breathing. A muscle holds only a few seconds' worth of ATP at a time. So your power to move is rebuilt every moment, from food and air that come from outside you.",
    "habit": "We say 'I have energy' or 'my energy', as if it were a store we own and carry inside, like water in a bottle. That way of speaking makes a body look closed and complete. The test shows a body that runs only while food and air keep flowing through.",
-   "evidence": "The squeeze count fell in each 15-second block. After 15 seconds of rest the count was still low, and after 2 minutes it was nearly back, with nothing done except breathing."
+   "evidence": "The squeeze count should fall in each 15-second block. After 15 seconds of rest the count usually stays low, and after 2 minutes it is usually nearly back, with nothing done except resting."
   },
   "three": {
    "who_am_i": "The energy that moved your fingers was in a plate of food this morning, and in sunlight on a field some months ago. It will be heat in the air of the room in a few minutes. You are not the owner of that energy. You are a place it passes through, and you can notice it passing.",
@@ -617,7 +617,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It uses a spring clothes peg and a clock. It is safe for a healthy child, and a child with a sore or injured hand should use the other hand or count for someone else. The test shows that muscle power fades in seconds and returns with rest. It cannot show ATP directly, and the steps must say so. The card on lactate says plainly that the cause of tiring is not settled, so no quiz answer should name a single cause. The word 'it' is avoided for ATP, cells, mitochondria and enzymes. The story's coin picture is tested against ATP in the last question, so the lesson does not teach the picture as exact.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It uses a spring clothes peg and a clock. It is safe for a healthy child, and a child with a sore or injured hand should use the other hand or count for someone else. The test shows that muscle power fades in seconds and returns with rest. It cannot show ATP directly, and the steps must say so. The card on lactate says plainly that the cause of tiring is not settled, so no quiz answer should name a single cause. The word 'it' is avoided for ATP, cells, mitochondria and enzymes. The story's coin picture is tested against ATP in the last question, so the lesson does not teach the picture as exact. Review 12 Dec 2026: clothes-peg results now stated as expected, not measured; Loop the Coins simulated (always ends in 15 rounds; careful play gives 0 to 2 stalls); ATP synthase 120 degree steps dated 1998.",
   "main_investigation": "The Clothes-Peg Test. Question: how long does a tired muscle need to get the power back, 15 seconds or 2 minutes? Hold a spring clothes peg between the thumb and first finger of the writing hand. A partner watches a clock and calls every 15 seconds. The child squeezes the peg fully open and shut as fast as possible for 60 seconds, and the partner tallies the squeezes in each 15-second block. Run 1: squeeze for 60 seconds, rest exactly 15 seconds, squeeze for 60 seconds again. Then rest fully for 10 minutes. Run 2: squeeze for 60 seconds, rest exactly 2 minutes, squeeze for 60 seconds again. Before starting, the child guesses how the second 60 seconds will compare with the first after each rest, and says why. Count breaths for 30 seconds before the first squeeze and straight after the last. Repeat both runs on two more days, changing which run comes first, because one try can be a fluke and the order might matter. Expected: the tally falls from block to block within each 60 seconds. After 15 seconds of rest the second bout usually starts clearly lower than the first. After 2 minutes of rest it usually starts close to the first. Breathing changes little, because the muscle is small. What the test cannot tell us: the test shows power fading and returning, and does not show which molecule ran short. Scientists still argue about what makes a muscle tire. Backup if the tally does not fall: the peg is too weak, so use two pegs held together or a stiffer peg, or squeeze a rolled pair of socks as hard as possible instead.",
   "verify": [
    "A resting adult holds about 50 to 100 grams of ATP and turns over about body weight in a day",
@@ -626,10 +626,10 @@
    "Phosphocreatine found in 1927 by Fiske and Subbarow and by Philip and Grace Eggleton, ATP found in 1929 by Lohmann and by Fiske and Subbarow, and Subbarow born in Bhimavaram",
    "Heart muscle cells are about one third mitochondria by volume, and liver cells have a thousand or more",
    "Hans Krebs 1937, Peter Mitchell 1961 and Nobel 1978, Jennifer Moyle's part, Edward Slater's chemical go-between view",
-   "ATP synthase: three ATP for each turn, more than a hundred turns each second, and the 1997 rotation experiment",
+   "ATP synthase: three ATP for each turn, more than a hundred turns each second, the 1997 rotation experiment and the 1998 three-step pauses",
    "About 40 parts in 100 of glucose energy caught as ATP, and a resting adult giving out about 80 to 100 watts",
    "Brown fat and the proton leak protein",
-   "Lynn Margulis's 1967 paper turned down by about fifteen journals, and mitochondria arising about two hundred crore years ago",
+   "Lynn Margulis's 1967 paper turned down by many journals, and mitochondria arising about two hundred crore years ago",
    "Sodium pump found by Jens Christian Skou in 1957 and using roughly a quarter of resting ATP, and the brain using about a fifth of resting energy",
    "ATP swab tests using firefly enzyme in food factories and hospitals",
    "Geoffrey Burnstock 1972 and ATP as a signal",
@@ -637,7 +637,7 @@
    "John Holloszy's 1967 rat training study",
    "Most lost body fat leaves as breathed-out carbon dioxide (Meerman and Brown 2014)",
    "Emmy Noether 1918",
-   "Prashna Upanishad's account of prana and the other powers, with the picture of bees following their chief, and uyir meaning both life and breath in Tamil",
+   "Prashna Upanishad's account of prana and the other powers, with the picture of bees following their chief, and uyir meaning life and also used for breath in Tamil",
    "Chandogya Upanishad 6.7, Heraclitus fragment 90 and Bhagavad Gita 3.14 paraphrases",
    "Views given for George Brooks, Nick Lane, John Sutherland and Daniel Atkinson are stated as 'researchers such as': confirm each fairly reflects published work",
    "Denham Harman's theory and its present standing",
@@ -727,7 +727,7 @@
   {
    "term": "Phosphate",
    "meaning": "A small group of one phosphorus atom and four oxygen atoms, with a negative charge. ATP carries three in a row.",
-   "example": "Your ATP gets its phosphorus from foods such as dal, milk, ragi and groundnuts.",
+   "example": "The phosphorus in your ATP comes from foods such as dal, milk, ragi and groundnuts.",
    "art": "A circle marked P with four small dots around it and a minus sign."
   },
   {
@@ -762,7 +762,7 @@
   },
   {
    "term": "Phosphocreatine",
-   "meaning": "A molecule in muscle that carries a spare phosphate and hands it to ADP at once. It lasts about ten seconds of hard work.",
+   "meaning": "A molecule in muscle that carries a spare phosphate and hands it to ADP at once. The store lasts about ten seconds of hard work.",
    "example": "A sprinter's first seconds run on stored ATP and phosphocreatine.",
    "art": "A small tin beside a coin purse, both inside a muscle."
   },
@@ -841,7 +841,7 @@
   {
    "term": "ATP synthase",
    "meaning": "The spinning enzyme in the inner membrane that makes ATP when protons flow through. One full turn makes three ATP.",
-   "example": "Every known living being has ATP synthase, from a bacterium to a banyan.",
+   "example": "ATP synthase is found in bacteria, plants and animals alike, from a curd bacterium to a banyan.",
    "art": "A mushroom-shaped enzyme with a stalk turning inside it."
   },
   {
@@ -882,19 +882,19 @@
   },
   {
    "term": "Bacterium",
-   "meaning": "A living being of one tiny cell, with no mitochondria. Bacteria make ATP on their own outer membrane.",
-   "example": "A curd bacterium makes ATP on her outer membrane with the same spinning enzyme.",
-   "art": "A tiny rod-shaped cell with a spinning enzyme in its wall."
+   "meaning": "A living being of one tiny cell, with no mitochondria. Bacteria make ATP on their own cell membrane.",
+   "example": "A curd bacterium makes ATP on her cell membrane with the same spinning enzyme.",
+   "art": "A tiny rod-shaped cell with a spinning enzyme in the membrane around the cell."
   },
   {
    "term": "Ion",
    "meaning": "An atom or small group of atoms that has gained or lost an electron, so that it has a charge. Sodium and potassium are ions in your cells.",
-   "example": "A pump in a nerve cell's wall pushes sodium ions out and potassium ions in.",
+   "example": "A pump in a nerve cell's membrane pushes sodium ions out and potassium ions in.",
    "art": "Two small dots with plus signs on either side of a cell wall."
   },
   {
    "term": "Sodium pump",
-   "meaning": "A protein in every cell's membrane that spends ATP to push sodium ions out and potassium ions in. It uses about a quarter of a resting body's ATP.",
+   "meaning": "A protein in every cell's membrane that spends ATP to push sodium ions out and potassium ions in. The pump uses about a quarter of a resting body's ATP.",
    "example": "Nerve cells depend on the sodium pump for every signal they send.",
    "art": "A pump in a membrane pushing three dots out and two in."
   },
@@ -907,7 +907,7 @@
   {
    "term": "Prana",
    "meaning": "The word in Indian thought for the moving breath that keeps beings alive. Qi is the Chinese word for a similar idea. Both are ideas from philosophy and medicine, and not the same as ATP.",
-   "example": "In Tamil, the word uyir means both life and breath.",
+   "example": "In Tamil, the word uyir means life, and is also used for breath.",
    "art": "A seated person with a hand on the belly and a soft line of breath."
   },
   {
@@ -1080,7 +1080,7 @@
      "kid": "Add up your counts. Write what you thought, what you saw and why.",
      "adult": false,
      "parent": "Expect the counts to fall from block to block within each minute. After 15 seconds of rest the second minute usually starts clearly lower. After 2 minutes it usually starts close to the first. Counts differ with each child and each peg. Only the pattern matters.",
-     "think": "What might be different about a muscle after 15 seconds of rest and after 2 minutes? Nobody has measured all of it yet."
+     "think": "What might be different about a muscle after 15 seconds of rest and after 2 minutes? Scientists have measured parts of it and still argue about the whole."
     },
     {
      "id": "s8",
@@ -1215,7 +1215,7 @@
      "say": "Why do you think you breathed faster? Where do you think the oxygen was going? What does the test not tell us?",
      "kid": "Repeat the test after a rest. Draw your graph.",
      "adult": false,
-     "parent": "Breathing rate depends on many things, including how well rested a child is. Expect a rise to about 15 to 25 breaths in 30 seconds and a slow fall over several minutes. Numbers after 3 minutes are usually close to, but not exactly at, the resting number.",
+     "parent": "Breathing rate depends on many things, including how well rested a child is. Expect a clear rise above the resting number and a slow fall over several minutes. Numbers after 3 minutes are usually close to, but not exactly at, the resting number.",
      "think": "Breathing is quicker after effort and slower in rest. Who or what decides how fast you breathe? You, or something in your body?"
     }
    ]
@@ -1396,12 +1396,12 @@
       {
        "q": "How many katoris does the trickle give in 30 seconds, on its own?",
        "good": [
-        "Far fewer than six, probably less than one.",
+        "Fewer than six, probably about one.",
         "Any honest answer from the measurement."
        ]
       }
      ],
-     "parent": "A hole about 3 millimetres wide gives about a katori in a few minutes. Make the hole smaller or wider to give the trickle you want. Do not push the pen or a knife yourself."
+     "parent": "A hole about 3 millimetres wide in a full 1-litre bottle usually gives about a katori in half a minute at first, and slows as the bottle empties. Make the hole smaller or wider to give the trickle you want. Do not push the pen or a knife yourself."
     },
     {
      "id": "ch1s2",
@@ -1768,7 +1768,7 @@
     },
     {
      "art": "Grains dropping one by one through a slot in a card, turning a paper wheel, with a second child joining slips with paperclips.",
-     "caption": "3. The dam: drop the grains through the slot. Each fall turns the wheel, and four turns make three ATP slips."
+     "caption": "3. The dam: drop the grains through the slot. Each grain gives the wheel a quarter turn, and each full turn makes one ATP slip."
     }
    ],
    "flow": [
@@ -1822,7 +1822,7 @@
        ]
       }
      ],
-     "parent": "The numbers in this game are made up so that the sums are easy. A real ATP synthase uses somewhere around 8 to 15 protons for each full turn, depending on the kind of being, and makes three ATP in each turn."
+     "parent": "The numbers in this game are made up so that the sums are easy. A real ATP synthase uses somewhere around 8 to 15 protons for each full turn, depending on the kind of being, and makes three ATP in each turn. In the game one full turn makes one ATP slip, so that the sums stay easy."
     },
     {
      "id": "a2s4",
@@ -1929,11 +1929,11 @@
    "t": "mcq",
    "p": "A shop will not take a gold bar for a banana. How is a cell like that shop?",
    "opts": [
-    "The cell uses food energy only after changing it into ATP",
     "The cell can use rice directly for every job",
+    "The cell uses food energy only after changing it into ATP",
     "The cell burns a small flame for each job"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Cells need energy in one small form that every job accepts. Food holds a lot of energy, but not in a form that a muscle or a nerve can use directly.",
    "outcome": 0
   },
@@ -1941,11 +1941,11 @@
    "t": "mcq",
    "p": "Why can a cell not release the energy of food all at once, as a flame does?",
    "opts": [
-    "Food has no energy inside a cell",
     "The energy would come out as heat in one burst",
+    "Food has no energy inside a cell",
     "Cells cannot take food molecules apart"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A flame inside a cell would destroy the cell, and heat cannot make a muscle pull. A cell takes the energy out in small steps and delivers it as ATP.",
    "outcome": 0
   },
@@ -1965,11 +1965,11 @@
    "t": "mcq",
    "p": "A body holds about 75 grams of ATP but makes about its own weight each day. How is that possible?",
    "opts": [
-    "The body keeps a store of tens of kilograms",
     "Each ATP is recharged and spent hundreds of times a day",
+    "The body keeps a store of tens of kilograms",
     "ATP is made from air alone"
    ],
-   "a": 1,
+   "a": 0,
    "why": "ATP goes round a loop, spent at a job and recharged from food. A small amount does a very large amount of work because each molecule is used again and again.",
    "outcome": 1
   },
@@ -1977,11 +1977,11 @@
    "t": "mcq",
    "p": "Where does the coin picture of ATP fail?",
    "opts": [
-    "Coins can be saved for years, but ATP is spent within seconds",
+    "ATP can never be spent",
     "Coins cannot be spent in more than one shop",
-    "ATP can never be spent"
+    "Coins can be saved for years, but ATP is spent within seconds"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A cell keeps almost no ATP in store, only enough for a few seconds. A coin is a store of value that can sit for years. The rechargeable cell picture shows the loop better.",
    "outcome": 2
   },
@@ -1990,10 +1990,10 @@
    "p": "Why are the three phosphates in ATP crowded and pushing on each other?",
    "opts": [
     "Each is magnetised with a north pole",
-    "They are squeezed by a sticky coating",
-    "Each carries a negative charge, and like charges push apart"
+    "Each carries a negative charge, and like charges push apart",
+    "They are squeezed by a sticky coating"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Each phosphate group carries a negative electric charge. Charges that are alike repel, so the crowded phosphates strain against one another, and the molecule settles when one leaves.",
    "outcome": 2
   },
@@ -2001,11 +2001,11 @@
    "t": "mcq",
    "p": "A friend says 'breathing and respiration mean the same thing'. What is the best reply?",
    "opts": [
-    "Respiration is the same as the lungs working",
     "Breathing moves air. Respiration makes ATP in cells",
+    "Respiration is the same as the lungs working",
     "Breathing is how cells take food apart"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Breathing brings oxygen in and carries carbon dioxide away. Cellular respiration is what cells do with food and oxygen to make ATP.",
    "outcome": 3
   },
@@ -2013,11 +2013,11 @@
    "t": "mcq",
    "p": "Where does the carbon dioxide you breathe out come from?",
    "opts": [
-    "From carbon atoms in food that cells took apart",
+    "From sweat on the skin",
     "From the oxygen you breathed in",
-    "From sweat on the skin"
+    "From carbon atoms in food that cells took apart"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Cells take food molecules apart and carbon dioxide is left over. The blood carries it to the lungs. The oxygen goes into water.",
    "outcome": 3
   },
@@ -2026,10 +2026,10 @@
    "p": "A scientist adds a chemical that makes the inner membrane of a mitochondrion leak protons. What happens?",
    "opts": [
     "More ATP is made at once",
-    "The mitochondrion stops using oxygen",
-    "Less ATP is made, and the energy becomes heat"
+    "Less ATP is made, and the energy becomes heat",
+    "The mitochondrion stops using oxygen"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Protons that leak back skip the spinning enzyme and do not make ATP. The energy of the gradient is lost as heat.",
    "outcome": 4
   },
@@ -2037,11 +2037,11 @@
    "t": "mcq",
    "p": "In the dam picture of a mitochondrion, what is like the water held behind the dam?",
    "opts": [
-    "The oxygen in the air",
     "A crowd of protons on one side of the inner membrane",
+    "The oxygen in the air",
     "The food in the stomach"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The electron chain pumps protons to one side of the membrane. They crowd there, as water does behind a dam, and flow back through ATP synthase.",
    "outcome": 4
   },
@@ -2049,11 +2049,11 @@
    "t": "mcq",
    "p": "A muscle works faster than oxygen can arrive. What does the muscle do?",
    "opts": [
-    "Makes a little ATP by splitting glucose without oxygen, and leaves lactate",
+    "Stops making ATP until more oxygen comes",
     "Makes 30 ATP for each glucose anyway",
-    "Stops making ATP until more oxygen comes"
+    "Makes a little ATP by splitting glucose without oxygen, and leaves lactate"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Fermentation splits glucose in two and gives about 2 ATP instead of about 30. The leftover is lactate, which other muscles can use as fuel.",
    "outcome": 5
   },
@@ -2061,12 +2061,12 @@
    "t": "mcq",
    "p": "What do researchers now say about lactate?",
    "opts": [
-    "It is a waste that causes next-day soreness",
+    "It is a fuel, and the cause of tiring is argued",
     "It is never made at rest",
-    "It is a fuel, and the cause of tiring is argued"
+    "It is a waste that causes next-day soreness"
    ],
-   "a": 2,
-   "why": "Lactate is made even at rest and carried to cells who burn it. Soreness a day later comes from tiny tears in muscle. What makes a hard-working muscle tire is not agreed.",
+   "a": 0,
+   "why": "Lactate is made even at rest and carried to cells who burn it. Soreness a day later is thought to come from tiny tears in muscle. What makes a hard-working muscle tire is not agreed.",
    "outcome": 5
   },
   {
@@ -2085,11 +2085,11 @@
    "t": "mcq",
    "p": "What can the peg test not tell us?",
    "opts": [
-    "Which molecule ran short in the tired muscle",
+    "Whether rest brings power back",
     "Whether power fades with effort",
-    "Whether rest brings power back"
+    "Which molecule ran short in the tired muscle"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The test counts squeezes. It cannot show ATP or any other molecule, and scientists still argue about what makes a muscle tire.",
    "outcome": 6
   },
@@ -2097,11 +2097,11 @@
    "t": "mcq",
    "p": "A friend says energy is a substance inside food. What is the fairest reply?",
    "opts": [
-    "Energy is a liquid that cells store in fat",
+    "We can calculate energy, but nobody can say what it is",
     "Scientists know energy is made of tiny particles",
-    "We can calculate energy, but nobody can say what it is"
+    "Energy is a liquid that cells store in fat"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Energy is a number that stays the same through changes. We have seen light, starch, protons and heat, and never energy by itself. What it is remains an open question.",
    "outcome": 7
   }
@@ -2133,7 +2133,7 @@
       "3",
       "three"
      ],
-     "why": "ATP stands for adenosine triphosphate. Tri means three, so it has three phosphate groups in a row.",
+     "why": "ATP stands for adenosine triphosphate. Tri means three, so ATP has three phosphate groups in a row.",
      "outcome": 1
     },
     {
@@ -2165,7 +2165,7 @@
       ]
      ],
      "a": "as given",
-     "why": "Each word names one part of the story. ATP is spent and becomes ADP, and a mitochondrion recharges it from food.",
+     "why": "Each word names one part of the story. ATP is spent and becomes ADP, and a mitochondrion recharges the ADP from food.",
      "outcome": 1
     },
     {
@@ -2236,7 +2236,7 @@
      "t": "write",
      "p": "A coin can stay in a dabba for years. Why is ATP different?",
      "lines": 3,
-     "a": "A cell holds only a few seconds' worth of ATP at once. It is spent at once and recharged from food, so it is passed on many times a day. A coin can be saved.",
+     "a": "A cell holds only a few seconds' worth of ATP at once. ATP is spent at once and recharged from food, so each molecule is passed on many times a day. A coin can be saved.",
      "why": "A good answer says that ATP is spent and recharged quickly and is not stored for long.",
      "outcome": 2
     },
@@ -2533,7 +2533,7 @@
      "t": "truefalse",
      "p": "Soreness a day later is caused by lactic acid that is still in the muscle.",
      "a": false,
-     "why": "False. Lactate returns to its resting level soon after exercise. Soreness a day later is linked to tiny tears in the muscle.",
+     "why": "False. Lactate returns to its resting level soon after exercise. Soreness a day later is thought to be linked to tiny tears in the muscle.",
      "outcome": 5
     },
     {
@@ -2579,7 +2579,7 @@
       ],
       [
        "Jens Christian Skou",
-       "the sodium pump in cell walls"
+       "the sodium pump in cell membranes"
       ],
       [
        "Yellapragada Subbarow",
@@ -2736,12 +2736,12 @@
    "a": "'Because it is recharged, not stored.'"
   },
   {
-   "j": "Why was the runner breathing so hard at the finish?",
-   "a": "She was paying back the oxygen she owed."
+   "j": "Why did the sprinter's muscle never open a savings account?",
+   "a": "The ATP is spent in seconds, so there is nothing left to save."
   },
   {
-   "j": "I weigh less than a guava. I am spent and recharged hundreds of times a day. What am I?",
-   "a": "Your ATP."
+   "j": "What weighs about as much as a guava in your body, yet is spent and recharged hundreds of times a day?",
+   "a": "All your ATP together."
   },
   {
    "j": "What do you get if you cross a clothes peg with a bank?",
@@ -2788,7 +2788,7 @@
  ],
  "applications": [
   "Doctors and fitness trainers check how breathing and pulse come back to normal after exercise, as a rough sign of how well the body recovers. Try the Breath Catch-Up Test with a grown-up and compare your numbers over a few weeks.",
-  "Food factories and hospitals swab surfaces and read the glow of a firefly enzyme in a small meter. Any glow shows ATP, which means living cells are present. Ask a grown-up who works in food or healthcare if they know of this test.",
+  "Food factories and hospitals swab surfaces and read the glow of a firefly enzyme in a small meter. Any glow shows ATP, which means cells or leftover food are present. Ask a grown-up who works in food or healthcare if they know of this test.",
   "A runner training for a long race trains the muscles to make more mitochondria. In the 1960s, John Holloszy found that rats trained on a treadmill had about twice the amount of mitochondrial enzymes in their leg muscles.",
   "Newborn babies and small mammals keep warm using brown fat, whose cells make heat by letting protons leak. Skin-to-skin contact with a carer also helps a baby keep warm. Ask a grown-up what a newborn needs to stay warm.",
   "At high places such as Leh in Ladakh, there is less oxygen in each breath. Visitors often breathe faster, and take a few days to settle. Cells need oxygen to make most of their ATP.",
@@ -2798,7 +2798,7 @@
  "ask_kids": [
   "After you run for the bus, how long does your breathing take to settle? What do you think your cells are doing while you rest?",
   "Why do you think a peg gets harder to squeeze after a minute, even though you had lunch?",
-  "If a cell holds only a few seconds' worth of ATP, how does it keep going when you sleep?",
+  "If a cell holds only a few seconds' worth of ATP, how does the cell keep going when you sleep?",
   "What would happen to a market if all the coins stopped moving? What would happen to a body if the ATP stopped being recharged?",
   "A friend says 'energy is in food'. What would you ask them next?",
   "Who or what do you think is doing the work when your arm lifts: you, your muscle cells, your mitochondria, or the food and the Sun?"
@@ -2888,17 +2888,12 @@
      "ATP"
     ],
     "Carbon dioxide",
-    "Carbon dioxide is a leftover. The others are used or made on purpose in respiration."
+    "Glucose and oxygen go in, and ATP is the useful result. Carbon dioxide is the leftover that is breathed out."
    ],
    [
-    [
-     "Mitochondrion",
-     "Chloroplast",
-     "Nucleus",
-     "Ribosome"
-    ],
-    "Chloroplast",
-    "The mitochondrion and the chloroplast both make ATP with a proton gradient, but the chloroplast is in plant cells, and uses light."
+    "Mitochondrion || Chloroplast || ATP synthase || Nucleus",
+    "Nucleus",
+    "The mitochondrion, the chloroplast and ATP synthase all take part in making ATP. The nucleus mainly holds DNA."
    ],
    [
     [

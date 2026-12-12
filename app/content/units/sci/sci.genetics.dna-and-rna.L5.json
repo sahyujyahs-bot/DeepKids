@@ -7,7 +7,7 @@
   "art": "A long paper strip of letters A, U, G and C on a table, with a child laying coloured paper squares under each group of three letters."
  },
  "intro": {
-  "hook": "Your body made about two crore new red blood cells while you read this sentence. Each new cell in your bone marrow needed a full copy of two metres of DNA, made in a few hours with almost no slips. No single worker could copy that fast. So how is it done?",
+  "hook": "Your body made about two crore new red blood cells while you read these few lines. Each bone marrow cell that divided to make them needed a full copy of two metres of DNA, made in about eight hours with almost no slips. No single worker could copy that fast. So how is it done?",
   "text": "An earlier lesson showed DNA as a twisted ladder of four bases, and showed that each half can rebuild the other. That is the plan. This lesson is about the work. Who opens the ladder? Why is one new strand made smoothly and the other in short pieces stitched together? How does a cell copy out one gene as RNA without copying everything? And where does the meaning of the code live: in the DNA, or in whoever reads the DNA?",
   "art": "A zoomed view of a DNA ladder opening like a zip, with several small machines drawn on it at once along its length."
  },
@@ -61,7 +61,7 @@
    "concept": "Copying is done by a team of enzymes, starting at thousands of places at once",
    "status": "defined",
    "definition": "DNA replication is the copying of DNA. It begins at places called origins. At each origin an enzyme called helicase opens the ladder, and enzymes called DNA polymerases build the new strands.",
-   "description": "DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 50 letters each second. With 600 crore base pairs to copy, one team starting at one end would need years. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours.",
+   "description": "DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 50 letters each second. A human cell must add about 1,200 crore new letters, 600 crore on each new strand. One polymerase working alone from one end would need about eight years. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours.",
    "examples": [
     "A bacterium has one ring of DNA and one origin. Their polymerases add about a thousand letters a second and finish in about 40 minutes.",
     "Painting a long compound wall goes faster when twenty painters each start at a different spot."
@@ -145,7 +145,7 @@
     "Forest departments use it on tiger droppings to tell which tiger passed by."
    ],
    "perspectives": [],
-   "one_view": "PCR is a method in daily use. A lesson on reading genomes shows what is done with the copies.",
+   "one_view": "PCR is a method in daily use.",
    "art": "A tube with one DNA piece, then arrows through a thermometer going up and down, with the pieces doubling: 1, 2, 4, 8.",
    "context": "This card shows an engineering use: the cell's own way of copying DNA, run by people in a tube."
   },
@@ -179,7 +179,7 @@
     },
     {
      "who": "Barbara McClintock, in her Nobel lecture of 1983",
-     "explanation": "She spoke of the cell as sensing what happens and responding in a thoughtful way, and urged scientists to learn how much cells know about themselves."
+     "explanation": "She described the genome as sensing unusual events and responding to them, and urged scientists to look closely at how cells respond."
     }
    ],
    "art": "A gene with a blocking protein sitting in front of it, then the same gene with a sugar pulling the protein off and an enzyme rolling forward.",
@@ -206,7 +206,7 @@
    "description": "A message in RNA has no spaces. A row such as AUGGCUGAA is read in threes: AUG, GCU, GAA. Each group of three is a codon and stands for one amino acid. But the grouping depends on where you start. Begin one letter late and the same row reads UGG, CUG, and every codon is different. In 1961 Francis Crick, Sydney Brenner, Leslie Barnett and Richard Watts-Tobin showed this with a virus. Removing one letter from a gene ruined the protein. Removing three letters in a row left it nearly whole. So the code is read in threes from a fixed start. That start is nearly always the codon AUG.",
    "examples": [
     "THE CAT ATE THE RAT, with the first letter dropped and the threes kept, becomes HEC ATA TET HER AT.",
-    "Tamil and Kannada are written without capital letters, and a reader still finds where each word starts. A ribosome has only the start codon to go by."
+    "Many old palm-leaf manuscripts in India were written with no spaces between the words, so the reader had to find where each word starts. A ribosome has only the start codon to go by."
    ],
    "perspectives": [],
    "one_view": "The reading in threes from a fixed start has been confirmed in every kind of living being tested.",
@@ -220,7 +220,7 @@
    "description": "Four letters taken three at a time give 64 codons. Life uses 20 amino acids. So most amino acids have more than one codon. Leucine has six. Tryptophan has one. Three codons mean 'stop here'. The first codon was read in 1961, when Marshall Nirenberg and Heinrich Matthaei fed an RNA made only of U to a cell juice and got a chain of one amino acid, phenylalanine. Har Gobind Khorana then made RNAs with exact repeating patterns to read the rest. Codons that differ only in the third letter often mean the same amino acid. So many single-letter slips change nothing. A few beings read a codon or two differently. In human mitochondria, UGA means tryptophan and not stop.",
    "examples": [
     "GCU, GCC, GCA and GCG all mean the amino acid alanine.",
-    "In 1972 Khorana's team also built the first gene made wholly by chemistry, joining 77 base pairs in order."
+    "In the early 1970s Khorana's team also built a gene made wholly by chemistry, a gene for a tRNA, joining 77 base pairs in order."
    ],
    "perspectives": [
     {
@@ -363,7 +363,7 @@
    "concept": "Bija and its parts: how Charaka's school of medicine in ancient India thought about what is passed on",
    "status": "idea",
    "definition": "In the Charaka Samhita, an Ayurvedic text compiled around two thousand years ago, bija means the seed from which a new being grows. The text speaks of parts of the seed that correspond to parts of the body.",
-   "description": "People thought carefully about heredity long before DNA. The Charaka Samhita, in its section on the body called the Sharirasthana, says that a new being arises from several things together. It names what comes from the two who provide the seed, and also the food that nourishes, what suits the growing child, the mind and the self. The text also speaks of the seed as having parts. If one part of the seed is damaged, the text says, the organ that grows from that part is affected, and the rest are not. This is a striking guess that heredity comes in separate pieces. It was reasoned from seeing which conditions run in families, and was not found by experiment.",
+   "description": "People thought carefully about heredity long before DNA. The Charaka Samhita, in its section on the body called the Sharirasthana, says that a new being arises from several things together. It names what comes from the two who provide the seed, and also the food that nourishes, what suits the growing child, the mind and the self. The text also speaks of the seed as having parts. If one part of the seed is damaged, the text says, the organ that grows from that part is affected, and the rest are not. This is a striking guess that heredity comes in separate pieces. It seems to have been reasoned from observation, and was not found by experiment.",
    "examples": [
     "Greek writers of the Hippocratic school, about 400 BCE, proposed that tiny pieces from every part of the body gather to form the seed.",
     "Gregor Mendel's pea experiments, printed in 1866, gave the first tested evidence for separate pieces of heredity."
@@ -397,7 +397,7 @@
     },
     {
      "who": "Critics such as the biologist Evelyn Fox Keller",
-     "explanation": "The written DNA did nothing until that DNA sat inside a living cell full of enzymes, ribosomes and membranes made by earlier cells. The reader was borrowed, and it cannot yet be written."
+     "explanation": "The written DNA did nothing until that DNA sat inside a living cell full of enzymes, ribosomes and membranes made by earlier cells. The reader was borrowed, and nobody can yet write a reader."
     }
    ],
    "art": "A circular genome drawn as a ring of 473 small blocks, about a third of them left blank with question marks.",
@@ -503,7 +503,7 @@
   "title": "The Leaf Nobody Could Read",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set in Thanjavur, Tamil Nadu. The people and the bundle are imagined. What is real: the Maratha rulers of Thanjavur, from 1674 to 1855, kept many records in Marathi written in the Modi script, and the Saraswathi Mahal Library in Thanjavur holds Modi papers and thousands of palm-leaf manuscripts. Palm leaves last a few hundred years in this climate, so old texts survived by being copied again and again. That the genetic code is kept by loading enzymes and tRNAs is real science.",
+  "note": "A made-up story set in Thanjavur, Tamil Nadu. The people and the bundle are imagined. What is real: the Saraswathi Mahal Library in Thanjavur holds thousands of palm-leaf manuscripts, many of them in Sanskrit, and Grantha script was used for Sanskrit in the Tamil country. Palm leaves last a few hundred years in this climate, so old texts survived by being copied again and again. That the genetic code is kept by loading enzymes and tRNAs is real science.",
   "text": [
    "The trunk had not been opened since before Nachiyar was born. It belonged to Ruqaiya aunty next door, who was moving to a smaller house, and Nachiyar, who was ten, had been called in to help carry. Under a pile of brass lamps lay a bundle of palm leaves, long and narrow, tied between two wooden boards.",
    "'Careful,' said Ruqaiya aunty. 'Those came with the house.'",
@@ -512,15 +512,15 @@
    "'Perhaps it is nothing,' said Ilango. 'Just scratches.'",
    "Ruqaiya aunty shook her head. 'Nobody scratches four hundred lines of nothing. The message is in there. We only have to get it out.'",
    "They took the bundle to the old library in the palace. A woman in a cotton sari and white gloves met them at a long table. Her name was Dr. Meenakshi, and she mended manuscripts.",
-   "She looked at the leaf for about three seconds. 'This is not Tamil. It is Marathi, in a script called Modi. The Maratha kings of Thanjavur kept their accounts in it. Ilango, you read every letter as if it were a Tamil letter that looked a little like it. The leaf did not stop you. A leaf cannot.'",
-   "She read aloud, slowly, then in Tamil for them. 'Received, eleven measures of paddy. Paid, the lamp-oil seller. Paid, the woman who copies.'",
-   "'The woman who copies?' said Nachiyar.",
-   "'Palm leaf lasts three hundred years here, if the insects are kind,' said Dr. Meenakshi. 'So everything worth keeping was copied onto fresh leaf before the old one crumbled. Copyists were paid by the leaf. They did not need to understand a word. They only had to match each stroke.' She tapped the bundle. 'Then a second person compared the copy with the old leaf and marked the slips. Look, here is a correction in the margin.'",
+   "She looked at the leaf for about three seconds. 'This is not Tamil. It is Sanskrit, written in a script called Grantha. Temple scribes in the Tamil country used it for Sanskrit, and many Grantha letters look like Tamil ones. Ilango, you read every letter as if it were a Tamil letter. The leaf did not stop you. A leaf cannot.'",
+   "She read aloud, slowly, then in Tamil for them. 'A verse on keeping a lamp lit through the night. And here at the end, a line from the scribe: copied from an older leaf, by a hand whose name has worn away.'",
+   "'Copied?' said Nachiyar.",
+   "'Palm leaf lasts a few hundred years here, if the insects are kind,' said Dr. Meenakshi. 'So everything worth keeping was copied onto fresh leaf before the old one crumbled. Copyists worked leaf by leaf. They did not need to understand a word. They only had to match each stroke.' She tapped the bundle. 'Then a second person compared the copy with the old leaf and marked the slips. Look, here is a correction in the margin.'",
    "Ruqaiya aunty was pleased. 'So I was right. The message was in the leaf all along.'",
-   "'Was it?' said Dr. Meenakshi. 'There are perhaps a few hundred people alive who read Modi easily. Suppose there were none. The scratches would be exactly as they are. Would the leaf still say eleven measures of paddy?'",
+   "'Was it?' said Dr. Meenakshi. 'Not many people alive read old Grantha easily. Suppose there were none. The scratches would be exactly as they are. Would the leaf still say anything about a lamp?'",
    "Nobody answered.",
    "'I work beside people who study cells,' she went on. 'They tell me your body has the same arrangement. The DNA in each cell is a long row of four letters, without gaps. Enzymes copy the DNA stroke for stroke, as the copyists did, and others check the copy. But the letters mean nothing by themselves. Small molecules called tRNAs do the reading. Each one matches three letters at one end and carries one building block at the other. Twenty enzymes load them correctly. Change those enzymes, and the same DNA would spell something else, as this leaf spelt nonsense for Ilango.'",
-   "Ilango did not mind being the example. He was thinking. 'But I can choose to learn Modi. Can a cell choose a different way to read?'",
+   "Ilango did not mind being the example. He was thinking. 'But I can choose to learn Grantha. Can a cell choose a different way to read?'",
    "'Not that anyone has seen. And here is the strange part. A tiger, a paddy plant, a mushroom and the bacteria in curd all read the letters the same way. One script, one way of reading, across all of life, handed down from cell to cell without a break.'",
    "'Like a family that never forgot the script,' said Nachiyar.",
    "'A very large family,' said Dr. Meenakshi.",
@@ -530,7 +530,7 @@
   ],
   "epiphany": "A row of marks carries a message only for a reader who holds the matching way of reading. DNA is copied letter for letter by enzymes who need no understanding, and is given meaning by tRNAs and their loading enzymes. The instructions belong to the DNA and the readers together, and every living being on Earth has inherited the same way of reading.",
   "ask": [
-   "Ruqaiya aunty said the message was in the leaf all along. Dr. Meenakshi asked whether the leaf would say anything if nobody could read Modi. What do you think, and why?",
+   "Ruqaiya aunty said the message was in the leaf all along. Dr. Meenakshi asked whether the leaf would say anything if nobody could read Grantha. What do you think, and why?",
    "Nachiyar asked which is older, the writing or the reading. Can there be writing before there is any reader? What would that mean for the first DNA?",
    "The copyists matched each stroke without understanding the words. Is copying without understanding still a kind of knowing?"
   ],
@@ -541,7 +541,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "After the shape of DNA was found in 1953, the question was how four letters could spell twenty amino acids. At first people tried to solve it by pure thought. In 1954 the physicist George Gamow proposed that amino acids fit into diamond-shaped holes between the bases. In 1957 Francis Crick and two colleagues proposed a 'comma-free' code so neat that it gave exactly twenty meaningful codons. Both ideas were admired, because they were clever and gave the right number. Both were wrong. The answer came from the laboratory bench. In 1955 Marianne Grunberg-Manago, working in Severo Ochoa's laboratory in New York, had found an enzyme that strings RNA letters together without any pattern to copy. In 1961 Marshall Nirenberg and Heinrich Matthaei used that enzyme to make RNA of U alone, added that RNA to juice from broken bacteria, and got a protein made of one amino acid. Har Gobind Khorana, who was born in Raipur in Punjab, built RNAs with exact repeats and settled most of the remaining codons. By 1966 all 64 had been read.",
+  "story": "After the shape of DNA was found in 1953, the question was how four letters could spell twenty amino acids. At first people tried to solve it by pure thought. In 1954 the physicist George Gamow proposed that amino acids fit into diamond-shaped holes between the bases. In 1957 Francis Crick and two colleagues proposed a 'comma-free' code so neat that it gave exactly twenty meaningful codons. Both ideas were admired, because they were clever and gave the right number. Both were wrong. The answer came from the laboratory bench. In 1955 Marianne Grunberg-Manago, working in Severo Ochoa's laboratory in New York, had found an enzyme that strings RNA letters together without any pattern to copy. In 1961 Marshall Nirenberg and Heinrich Matthaei used that enzyme to make RNA of U alone, added that RNA to juice from broken bacteria, and got a protein made of one amino acid. Har Gobind Khorana, who was born in a village called Raipur, in Punjab in British India, now in Pakistan, built RNAs with exact repeats and settled most of the remaining codons. By 1966 all 64 had been read.",
   "who": "George Gamow, Francis Crick, Marianne Grunberg-Manago, Severo Ochoa, Marshall Nirenberg, Heinrich Matthaei, Har Gobind Khorana, Robert Holley",
   "when": "1954 to 1966",
   "wrong_idea": "People thought the code could be worked out by reasoning about shapes and numbers. Gamow's diamond code and Crick's comma-free code were believable because each gave exactly twenty amino acids. Experiments with artificial RNA showed that the real code is neither: it has several codons for most amino acids and is read from a fixed start."
@@ -551,7 +551,7 @@
   "deep_truth": {
    "truth": "In the One-Letter-Late Test, the same strip of letters gave a different chain when you began one letter later. Nothing on the strip had changed. Nothing on the strip said where a word begins, or which square belongs to which three letters. Your starting point and your code table supplied that. So the instructions for a living being belong to the DNA and the cell's readers together.",
    "habit": "We call DNA 'the blueprint' or 'the instructions' and picture the whole being written inside one molecule. That makes DNA look like a complete thing that could stand alone. The test shows that letters need a reader, and in a cell the reader is tRNAs, loading enzymes and ribosomes, made by an earlier cell.",
-   "evidence": "Starting at letter 1, the strip gave one chain of coloured squares. Starting at letter 2, the same strip gave a chain in which most squares were different."
+   "evidence": "Starting at letter 1, the strip should give ten amino acids and a stop. Starting at letter 2, eight of the ten should be different. Starting at letter 3, the chain should stop after one."
   },
   "three": {
    "who_am_i": "You did not begin as a strand of DNA alone. You began as a living cell, with DNA and with the readers of DNA already at work. Those readers were made by an earlier cell, and that cell's by an earlier one. So you are a reading that has never stopped, and no one part of you holds the whole.",
@@ -644,24 +644,24 @@
    "S. J. Freeland and L. D. Hurst, 'The genetic code is one in a million', Journal of Molecular Evolution, 1998",
    "C. A. Hutchison and others, 'Design and synthesis of a minimal bacterial genome', Science, 2016",
    "Charaka Samhita, Sharirasthana (translation by R. K. Sharma and Bhagwan Dash)",
-   "Thanjavur Maharaja Serfoji's Saraswathi Mahal Library, published descriptions of its Modi and palm-leaf collections"
+   "Thanjavur Maharaja Serfoji's Saraswathi Mahal Library, published descriptions of its palm-leaf collections"
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a paper model and the steps must say so: it tests what a shift in the starting point does to a translation, and does not show real RNA. The lesson points in one line to the earlier lessons for the ladder, the pairing rule, Photo 51 and the first account of the code, and does not repeat them. The card on bija speaks of 'the two who provide the seed' and assumes nothing about who raises a child. No pronoun 'it' is used for DNA, RNA, enzymes, ribosomes, cells or viruses in the cards. Check that later parts keep to this.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a paper model and the steps must say so: it tests what a shift in the starting point does to a translation, and does not show real RNA. The lesson points in one line to the earlier lessons for the ladder, the pairing rule, Photo 51 and the first account of the code, and does not repeat them. The card on bija speaks of 'the two who provide the seed' and assumes nothing about who raises a child. No pronoun 'it' is used for DNA, RNA, enzymes, ribosomes, cells or viruses in the cards. Check that later parts keep to this. Review 12 Dec 2026: story moved from Modi to Grantha script; copying sums now count 1,200 crore new letters; tRNA game simulated (ends, all ten cards in the deck).",
   "main_investigation": "The One-Letter-Late Test. Question: if reading starts one letter late, does the protein change a little or a lot? Materials: a paper strip, a pencil, paper squares in several colours or crayons, and a codon table written out in the lesson. The grown-up writes this message on the strip with no spaces: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. Step 1: the child marks off threes from the first letter and uses the table to find the amino acid for each codon, giving each amino acid its own colour or its three-letter name. This should give ten amino acids and then a stop. Step 2: the child guesses how many of the ten will stay the same if reading starts at the second letter, and says why. Step 3: mark off threes from the second letter on a fresh copy of the strip and translate again. Step 4: do the same from the third letter. Step 5: now return to the first frame and change only the third letter of four codons to another letter, guess, and translate. Record every result in a table: frame, number of positions unchanged out of ten. Do each translation twice, on two days or by two people, because a slip in reading the table is easy. Expected: starting one or two letters late changes most or nearly all of the amino acids, and a stop may appear early or not at all. Changing third letters leaves many amino acids the same. What the test cannot tell us: the test shows how the code behaves on paper, and does not show how a real ribosome finds the start. Backup: if the table is hard to use, give the child a table that lists only the codons on the strip.",
   "verify": [
-   "Recompute by program the translation of the test strip in all three frames and with the chosen third-letter changes, and state the exact counts in the experiment",
+   "Test strip recomputed by program: from letter 1 ten amino acids then stop; from letter 2 two of ten the same; from letter 3 none the same and an early stop; four third-letter changes leave eight of ten the same",
    "Meselson and Stahl 1958 results as described, and Max Delbrück's 1954 objection",
-   "Human polymerase about 50 units a second, tens of thousands of origins, about eight hours, and bacteria about a thousand a second and about 40 minutes",
+   "Human polymerase about 50 letters a second, about 1,200 crore new letters to add (about eight years for one polymerase), tens of thousands of origins, about eight hours, and bacteria about a thousand a second and about 40 minutes",
    "Arthur Kornberg 1956, primers of about ten RNA letters",
    "Okazaki fragments 1968 at Nagoya, sizes in human and bacterial cells, Reiji Okazaki's death in 1975 and Tsuneko Okazaki's later work on primers",
    "Error rates: about one in a lakh, one in a crore after proofreading, one in a hundred crore after repair",
    "Telomere repeat TTAGGG, Greider and Blackburn 1984, telomerase's RNA, Hayflick 1961",
    "Kary Mullis 1983 and about 100 crore copies after 30 rounds (2 to the power 30 is about 107 crore)",
-   "Jacob and Monod 1961, and the quotation of McClintock's Nobel lecture idea of a 'thoughtful' cell response",
+   "Jacob and Monod 1961, and McClintock's Nobel lecture idea of the genome sensing and responding",
    "Louise Chow and Susan Berget's parts in the 1977 discovery of split genes, eight or nine exons in a typical human gene, about 20,000 protein-coding genes",
-   "Crick, Barnett, Brenner and Watts-Tobin 1961, Nirenberg and Matthaei 1961, Grunberg-Manago 1955, Khorana's birthplace and the 1972 synthetic gene of 77 base pairs",
+   "Crick, Barnett, Brenner and Watts-Tobin 1961, Nirenberg and Matthaei 1961, Grunberg-Manago 1955, Khorana's birthplace and the early-1970s synthetic tRNA gene of 77 base pairs",
    "Codon facts: leucine six codons, tryptophan one, three stops, UGA as tryptophan in human mitochondria, alanine GCU GCC GCA GCG",
    "Hoagland and Zamecnik 1958, Holley 1965 and the 77 letters, tRNA length 75 to 90",
    "Chapeville and others 1962 experiment, and loading enzymes erring about once in ten thousand",
@@ -675,9 +675,9 @@
    "James Wang 1971, Karikó and Weissman 2005 and Nobel 2023",
    "Views attributed to Freeland and Hurst, Dan Graur, T. Ryan Gregory, Denis Noble, Evelyn Fox Keller, Marcello Barbieri, Michael Yarus, Christian de Duve",
    "Överkalix studies as described",
-   "Modi script records of the Thanjavur Marathas at the Saraswathi Mahal Library, and palm leaves lasting about three hundred years",
+   "Saraswathi Mahal Library's palm-leaf collection, Grantha script used for Sanskrit in the Tamil country, and palm leaves lasting a few hundred years",
    "Zhuangzi chapter 26, Vakyapadiya first book and Mundaka Upanishad 1.1.7 paraphrases",
-   "About two crore red blood cells made in the time of reading one sentence (about 20 to 30 lakh a second)"
+   "About two crore red blood cells made in the time of reading a few lines (about 20 to 30 lakh a second)"
   ],
   "flashcard_words": [
    "DNA",
@@ -739,13 +739,13 @@
  "terms": [
   {
    "term": "DNA",
-   "meaning": "A very long molecule in every cell that carries the instructions for building and running a living being. It is a twisted ladder of four kinds of base.",
-   "example": "Your cells each hold about two metres of DNA, folded very small.",
+   "meaning": "A very long molecule in every cell that carries the instructions for building and running a living being. DNA is a twisted ladder of four kinds of base.",
+   "example": "Most of your cells each hold about two metres of DNA, folded very small.",
    "art": "A twisted ladder with four coloured rungs."
   },
   {
    "term": "RNA",
-   "meaning": "A molecule like DNA, usually a single strand, that carries a copy of one gene, or does work in the cell. It uses U where DNA uses T.",
+   "meaning": "A molecule like DNA, usually a single strand, that carries a copy of one gene, or does work in the cell. RNA uses U where DNA uses T.",
    "example": "A message RNA carries one gene from the DNA to a ribosome.",
    "art": "A single wavy strand of letters A, U, G and C."
   },
@@ -871,7 +871,7 @@
   },
   {
    "term": "Telomerase",
-   "meaning": "The enzyme who rebuilds telomeres, using a small piece of RNA as the pattern. Elizabeth Blackburn and Carol Greider found it in 1984.",
+   "meaning": "The enzyme who rebuilds telomeres, using a small piece of RNA as the pattern. Elizabeth Blackburn and Carol Greider found the enzyme in 1984.",
    "example": "Cells that make blood keep telomerase active.",
    "art": "An enzyme adding repeats to the tip of a chromosome."
   },
@@ -1009,8 +1009,8 @@
   },
   {
    "term": "Reverse transcriptase",
-   "meaning": "An enzyme who copies RNA into DNA. Howard Temin, Satoshi Mizutani and David Baltimore found it in 1970.",
-   "example": "The virus HIV uses this enzyme to copy her RNA into DNA.",
+   "meaning": "An enzyme who copies RNA into DNA. Howard Temin, Satoshi Mizutani and David Baltimore found the enzyme in 1970.",
+   "example": "The virus HIV uses this enzyme to copy their RNA into DNA.",
    "art": "An enzyme with an RNA strand going in and a DNA strand coming out."
   },
   {
@@ -1427,7 +1427,7 @@
      "id": "a2s1",
      "mins": 6,
      "do": "Write this row of 60 letters on a strip with no gaps, and mark it into four pieces of 15 with pencil lines: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. Check the count. Make three blank strips of the same length for the copies.",
-     "say": "A cell copies about 600 crore letters. One worker would take years. How could a team do it faster? Today we copy 60 letters, one person, two people and four people. Which do you think will be fastest?",
+     "say": "A cell must add about 1,200 crore new letters. One worker would take years. How could a team do it faster? Today we copy 60 letters, one person, two people and four people. Which do you think will be fastest?",
      "kid": "Write the 60 letters on a strip. Mark the four pieces.",
      "adult": false,
      "ask": [
@@ -1491,7 +1491,7 @@
        ]
       }
      ],
-     "think": "A cell copies from many thousands of origins. What do you think it needs to do at the end, when all the pieces meet?"
+     "think": "A cell copies from many thousands of origins. What do you think the cell needs to do at the end, when all the pieces meet?"
     }
    ]
   },
@@ -1550,8 +1550,8 @@
     {
      "id": "a3s1",
      "mins": 8,
-     "do": "On the strip, write five parts in order with lines between them. Exon 1: RICE. Intron 1: XQZVK. Exon 2: AND DAL. Intron 2: PLMNJ. Exon 3: WITH GHEE. Colour the introns grey. Read the whole strip aloud, with the grey parts.",
-     "say": "This is a gene. The coloured parts are exons and the grey parts are introns. A cell first copies the whole gene. Then what do you think it does with the grey parts?",
+     "do": "On the strip, write five parts in order with lines between them. Exon 1: RICE and one space. Intron 1: XQZVK. Exon 2: AND DAL and one space. Intron 2: PLMNJ. Exon 3: WITH GHEE. Colour the introns grey. Read the whole strip aloud, with the grey parts.",
+     "say": "This is a gene. The coloured parts are exons and the grey parts are introns. A cell first copies the whole gene. Then what do you think the cell does with the grey parts?",
      "kid": "Write the five parts. Colour the grey ones. Read it aloud.",
      "adult": false,
      "ask": [
@@ -1942,7 +1942,7 @@
        ]
       }
      ],
-     "parent": "Cutting is for the grown-up if the child is under 8. The message cards are two-sided, so the player can check the back."
+     "parent": "Cutting is for the grown-up if the child is under 8. The message cards are two-sided, so the player can check the back. The anticodons are written in the same left-to-right order as the codon so that the pairing is easy to see. In real cells the two run in opposite directions, so a real anticodon is written backwards."
     },
     {
      "id": "g1s2",
@@ -1979,10 +1979,10 @@
    "p": "Bacteria with heavy DNA copy twice in light food. What share of the DNA molecules still holds an old strand?",
    "opts": [
     "All of them",
-    "Half of them",
-    "None of them"
+    "None of them",
+    "Half of them"
    ],
-   "a": 1,
+   "a": 2,
    "why": "After the first copying, each molecule has one old and one new strand. After the second, two of the four molecules hold an old strand, and two are fully new.",
    "outcome": 0
   },
@@ -1990,11 +1990,11 @@
    "t": "mcq",
    "p": "Why was it worth testing how DNA is copied, when the pairing rule already suggested a way?",
    "opts": [
-    "The pairing rule had been shown to be wrong",
+    "The shape fitted two other ways of copying too, so only a test could choose",
     "Tests are needed only when scientists argue about names",
-    "The shape fitted two other ways of copying too, so only a test could choose"
+    "The pairing rule had been shown to be wrong"
    ],
-   "a": 2,
+   "a": 0,
    "why": "The shape suggested one way, but copying could also keep the old ladder whole or mix old and new. The heavy-nitrogen test chose between them.",
    "outcome": 0
   },
@@ -2002,11 +2002,11 @@
    "t": "mcq",
    "p": "A cell had no helicase at all. What would stall?",
    "opts": [
-    "The ladder would not open, so copying could not start",
     "The new strands would be built backwards",
+    "The ladder would not open, so copying could not start",
     "The RNA primers would be too long"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Helicase opens the ladder by breaking the weak bonds between the pairs. Without that, the polymerase has no strand to read.",
    "outcome": 1
   },
@@ -2014,11 +2014,11 @@
    "t": "mcq",
    "p": "A cell has plenty of DNA polymerase but no primase. What follows?",
    "opts": [
-    "The new strands are built, but in the wrong order",
     "No new strand can start, because the polymerase needs a starter",
+    "The new strands are built, but in the wrong order",
     "The old strands are copied twice"
    ],
-   "a": 1,
+   "a": 0,
    "why": "DNA polymerase cannot begin a strand from nothing. Primase lays down the short RNA piece that the polymerase builds on.",
    "outcome": 1
   },
@@ -2038,11 +2038,11 @@
    "t": "mcq",
    "p": "Bacteria have ring-shaped DNA. Why do they not need telomeres?",
    "opts": [
-    "A ring has no ends to shorten",
     "Bacteria never copy their DNA",
+    "A ring has no ends to shorten",
     "Rings are copied without a polymerase"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The shortening happens at the very end of a strand. A ring of DNA has no end.",
    "outcome": 2
   },
@@ -2050,11 +2050,11 @@
    "t": "mcq",
    "p": "A repressor is sitting on the DNA just before a gene. What is the gene doing?",
    "opts": [
-    "It is being copied twice as fast",
+    "It is switched off until a signal removes the repressor",
     "It is being cut into introns",
-    "It is switched off until a signal removes the repressor"
+    "It is being copied twice as fast"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A repressor blocks the gene. When the right sugar or signal arrives, the repressor falls off and RNA polymerase can begin.",
    "outcome": 3
   },
@@ -2063,10 +2063,10 @@
    "p": "A gene has 8 exons, and one cell joins them all while another leaves two out. What is the result?",
    "opts": [
     "Two copies of the same protein",
-    "Two different proteins from one gene",
-    "No protein at all"
+    "No protein at all",
+    "Two different proteins from one gene"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Splicing can join the exons in different ways, so one gene can give several different proteins.",
    "outcome": 3
   },
@@ -2074,11 +2074,11 @@
    "t": "mcq",
    "p": "The row AUGAAAUUUUAA is read in threes. From the second letter, the first codon is UGA, a stop. What does this show?",
    "opts": [
-    "Starting one letter late can give a completely different message",
     "A stop codon cannot be read from a second letter",
+    "Starting one letter late can give a completely different message",
     "The letters themselves have changed"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The letters never changed. A different starting place gave different groups of three, and so a different message.",
    "outcome": 4
   },
@@ -2086,23 +2086,23 @@
    "t": "mcq",
    "p": "The codons GCU and GCC both mean alanine. A slip changes GCU into GCC in a gene. What happens to the protein?",
    "opts": [
-    "The protein is one amino acid shorter",
+    "Nothing changes, because both mean alanine",
     "The protein gets a stop in the middle",
-    "Nothing changes, because both mean alanine"
+    "The protein is one amino acid shorter"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Codons that differ only in the third letter often mean the same amino acid, so many slips change nothing.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "A tRNA has the anticodon CGA. It meets the codon GCU on a message. What is true?",
+   "p": "A tRNA has the anticodon CGA, and the tRNA meets the codon GCU on a message. What is true?",
    "opts": [
     "The tRNA joins the amino acids into a chain",
-    "The anticodon pairs with the codon, and the other end carries an amino acid",
-    "The tRNA reads the amino acid it carries"
+    "The tRNA reads the amino acid on the other end",
+    "The anticodon pairs with the codon, and the other end carries an amino acid"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The tRNA is an adaptor. One end pairs with the codon by the pairing rule, and the other end carries the amino acid. The ribosome joins the amino acids.",
    "outcome": 5
   },
@@ -2110,11 +2110,11 @@
    "t": "mcq",
    "p": "Scientists changed the amino acid on a loaded tRNA, and the ribosome still used it. What does this show?",
    "opts": [
-    "The ribosome reads the anticodon and does not check the amino acid",
     "The amino acid decides which codon is read",
+    "The ribosome reads the anticodon and does not check the amino acid",
     "tRNAs cannot be loaded"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The ribosome never checks the amino acid. The meaning of the code is kept by the twenty loading enzymes that put the right amino acid on each tRNA.",
    "outcome": 5
   },
@@ -2122,11 +2122,11 @@
    "t": "mcq",
    "p": "Scientists disagree about how much of human DNA has a job. What is part of the reason?",
    "opts": [
-    "Nobody has ever copied human DNA",
+    "They use the word 'job' to mean different things",
     "DNA has no stretches that are not genes",
-    "They use the word 'job' to mean different things"
+    "Nobody has ever copied human DNA"
    ],
-   "a": 2,
+   "a": 0,
    "why": "One side counts any activity as a job. The other counts a stretch only if losing it would matter to the being. The two sides measure different things.",
    "outcome": 6
   },
@@ -2134,11 +2134,11 @@
    "t": "mcq",
    "p": "Which of these is still an open question?",
    "opts": [
-    "How the genetic code first began",
+    "Whether RNA has uracil",
     "Whether DNA is copied by polymerases",
-    "Whether RNA has uracil"
+    "How the genetic code first began"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The code needs loading enzymes, and those are made by using the code, so how the first pairings arose is not known. The other two have been answered many times.",
    "outcome": 6
   }
@@ -2288,9 +2288,9 @@
      "t": "mcq",
      "p": "What does a tRNA do?",
      "opts": [
-      "It pairs with a codon and carries an amino acid",
-      "It joins the amino acids into a chain",
-      "It opens the DNA ladder"
+      "Pairs with a codon and carries an amino acid",
+      "Joins the amino acids into a chain",
+      "Opens the DNA ladder"
      ],
      "a": 0,
      "why": "A tRNA is an adaptor between the letters of the message and the amino acids. The ribosome joins the amino acids.",
@@ -2306,7 +2306,7 @@
       },
       {
        "who": "Barbara McClintock",
-       "says": "A cell that senses what happens and changes what it makes is responding in a thoughtful way, and we should learn what cells know about themselves."
+       "says": "The genome senses unusual events and responds to them, and we should look closely at how cells respond."
       }
      ],
      "ask": "Which view do you find easier to defend? What would the other say to you?",
@@ -2317,7 +2317,7 @@
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Helicase, polymerase, ligase, ribosome.",
-     "a": "The ribosome, because it joins amino acids into a protein. The other three work on DNA.",
+     "a": "The ribosome, because the ribosome joins amino acids into a protein. The other three work on DNA.",
      "why": "Helicase, polymerase and ligase are the copying team. The ribosome reads RNA and builds proteins.",
      "outcome": 1
     },
@@ -2510,7 +2510,7 @@
     {
      "t": "odd",
      "p": "Which is the odd one out, and why? Helicase, telomerase, reverse transcriptase, a promoter.",
-     "a": "A promoter, because it is a stretch of DNA and the others are enzymes.",
+     "a": "A promoter, because a promoter is a stretch of DNA and the others are enzymes.",
      "why": "A promoter is a place on the DNA where RNA polymerase begins. The other three are enzymes.",
      "outcome": 3
     },
@@ -2525,7 +2525,7 @@
      "t": "write",
      "p": "Why did Meselson and Stahl use bacteria whose DNA was heavy, before moving them to ordinary food?",
      "lines": 3,
-     "a": "The heavy DNA could be told apart from the light DNA by its weight. Moving the bacteria to light food made all new DNA light, so after each copying they could see how much old heavy and new light DNA each molecule held.",
+     "a": "The heavy DNA could be told apart from the light DNA by weight. Moving the bacteria to light food made all new DNA light, so after each copying they could see how much old heavy and new light DNA each molecule held.",
      "why": "A good answer says that the weight let them tell old DNA from new DNA after copying.",
      "outcome": 0
     }
@@ -2566,19 +2566,19 @@
     },
     {
      "t": "fill",
-     "p": "A cell has 600 crore base pairs. One polymerase adds 50 each second. One team alone needs about ____ years. Give a whole number.",
+     "p": "A cell must add 1,200 crore new letters. One polymerase adds 50 each second. One polymerase alone needs about ____ years. Give a whole number.",
      "a": [
-      "4",
-      "four"
+      "8",
+      "eight"
      ],
-     "why": "6,000,000,000 ÷ 50 = 120,000,000 seconds, which is about 3.8 years. So about 4 years.",
+     "why": "12,000,000,000 ÷ 50 = 240,000,000 seconds, which is about 7.6 years. So about 8 years.",
      "outcome": 1
     },
     {
      "t": "write",
      "p": "A friend says the DNA letters hold the whole being. Reply using a palm leaf or a tRNA.",
      "lines": 3,
-     "a": "The letters need a reader. A palm leaf of Modi script means nothing to someone who cannot read Modi, and DNA needs tRNAs, loading enzymes and ribosomes. These readers were made by an earlier cell, so a being comes from the letters and the readers together.",
+     "a": "The letters need a reader. A palm leaf in Grantha script means nothing to someone who cannot read Grantha, and DNA needs tRNAs, loading enzymes and ribosomes. These readers were made by an earlier cell, so a being comes from the letters and the readers together.",
      "why": "A strong answer says that letters need a reader, and names the readers in a cell.",
      "outcome": 5
     },
@@ -2729,9 +2729,9 @@
  ],
  "maths": [
   {
-   "problem": "A human cell has about 600 crore base pairs to copy. One DNA polymerase adds about 50 letters each second. How many years would one polymerase need, working alone from one end? Two polymerases starting at one origin, one in each direction, would need how long? How many origins working together would be needed to finish in 8 hours?",
-   "answer": "About 3.8 years for one. About 1.9 years for two. At least about 2,100 origins.",
-   "explain": "600 crore = 6,000,000,000. 6,000,000,000 ÷ 50 = 120,000,000 seconds. There are 86,400 seconds in a day, so that is about 1,389 days, or about 3.8 years. Two polymerases take half as long, about 1.9 years. In 8 hours there are 8 × 60 × 60 = 28,800 seconds. Each origin has two polymerases adding 100 letters a second between them, which is 2,880,000 letters in 8 hours. 6,000,000,000 ÷ 2,880,000 is about 2,083, so about 2,100 origins at the least. Real cells use many thousands, a few thousand at a time.",
+   "problem": "A human cell must add about 1,200 crore new letters when it copies its DNA: 600 crore base pairs, with a new letter on each of two strands. One DNA polymerase adds about 50 letters each second. How many years would one polymerase need, working alone from one end? Two polymerases would need how long? Each origin has two forks and each fork has two polymerases, four in all. How many origins working together would finish in 8 hours?",
+   "answer": "About 7.6 years for one. About 3.8 years for two. At least about 2,100 origins.",
+   "explain": "1,200 crore = 12,000,000,000. 12,000,000,000 ÷ 50 = 240,000,000 seconds. There are 86,400 seconds in a day, so that is about 2,778 days, or about 7.6 years. Two polymerases take half as long, about 3.8 years. In 8 hours there are 8 × 60 × 60 = 28,800 seconds. Four polymerases at one origin add 200 letters a second, which is 5,760,000 letters in 8 hours. 12,000,000,000 ÷ 5,760,000 is about 2,083, so about 2,100 origins at the least. Real cells use many thousands, a few thousand at a time.",
    "math_unit": "math.number-sense.large-numbers.L5",
    "how": "a2",
    "context": "This problem uses the real numbers of DNA copying, to show why a cell needs many origins.",
@@ -2773,8 +2773,8 @@
    "a": "They always know where to start: at AUG."
   },
   {
-   "j": "What did the palm leaf say to the copyist?",
-   "a": "Nothing. It was waiting for a reader."
+   "j": "Why did the copyist and the checker get on so well?",
+   "a": "One kept making slips and the other kept catching them."
   },
   {
    "j": "Why does PCR never run out of ideas?",
@@ -2821,7 +2821,7 @@
  ],
  "applications": [
   "PCR copies chosen pieces of DNA in a tube. Laboratories across India used PCR tests on swabs to find the Covid virus, after first copying the virus's RNA into DNA. Ask a grown-up if they had such a test.",
-  "Forest departments use PCR on droppings and hair to tell which tiger passed by, without ever meeting the tiger. A lesson on reading genomes shows how the answer is read.",
+  "Forest departments use PCR on droppings and hair to tell which tiger passed by, without ever meeting the tiger.",
   "Katalin Karikó and Drew Weissman found that a changed base keeps a cell from destroying an RNA message as foreign. This made RNA vaccines possible, and they received the Nobel Prize in 2023.",
   "Many medicines against HIV block the enzyme reverse transcriptase, and some antibiotics block the ribosomes of bacteria, which differ slightly from ours. Ask a doctor or a pharmacist how such medicines are tested.",
   "Ada Yonath grew crystals of ribosomes from microbes of hot springs and the Dead Sea, and shared the Nobel Prize in Chemistry in 2009 for mapping them. Her maps help companies to design new antibiotics.",
@@ -2850,7 +2850,7 @@
    "a": "AUG, which means methionine."
   },
   {
-   "q": "What are the three groups of letters in AUGGCU?",
+   "q": "How are the letters of AUGGCU grouped into codons?",
    "a": "AUG and GCU. Two codons."
   },
   {
@@ -2879,7 +2879,7 @@
    [
     "DNA polymerase can start a new strand with no starter.",
     false,
-    "It needs a short RNA primer made by primase."
+    "The enzyme needs a short RNA primer made by primase."
    ],
    [
     "The lagging strand is built in short pieces.",

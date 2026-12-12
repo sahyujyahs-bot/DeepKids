@@ -1,0 +1,191 @@
+{
+ "unit": "sci.life-chemistry.energy-currency.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "quiz",
+   "value": [
+    {
+     "t": "mcq",
+     "p": "A shop will not take a gold bar for a banana. How is a cell like that shop?",
+     "opts": [
+      "The cell can use rice directly for every job",
+      "The cell uses food energy only after changing it into ATP",
+      "The cell burns a small flame for each job"
+     ],
+     "a": 1,
+     "why": "Cells need energy in one small form that every job accepts. Food holds a lot of energy, but not in a form that a muscle or a nerve can use directly.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a cell not release the energy of food all at once, as a flame does?",
+     "opts": [
+      "The energy would come out as heat in one burst",
+      "Food has no energy inside a cell",
+      "Cells cannot take food molecules apart"
+     ],
+     "a": 0,
+     "why": "A flame inside a cell would destroy the cell, and heat cannot make a muscle pull. A cell takes the energy out in small steps and delivers it as ATP.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "ATP loses its last phosphate. What is left?",
+     "opts": [
+      "Nothing, because ATP is used up",
+      "A bigger molecule with four phosphates",
+      "ADP and a loose phosphate"
+     ],
+     "a": 2,
+     "why": "ATP reacts with water and releases its last phosphate, leaving ADP with two phosphates. ADP is not waste. Food energy recharges it.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A body holds about 75 grams of ATP but makes about its own weight each day. How is that possible?",
+     "opts": [
+      "Each ATP is recharged and spent hundreds of times a day",
+      "The body keeps a store of tens of kilograms",
+      "ATP is made from air alone"
+     ],
+     "a": 0,
+     "why": "ATP goes round a loop, spent at a job and recharged from food. A small amount does a very large amount of work because each molecule is used again and again.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Where does the coin picture of ATP fail?",
+     "opts": [
+      "ATP can never be spent",
+      "Coins cannot be spent in more than one shop",
+      "Coins can be saved for years, but ATP is spent within seconds"
+     ],
+     "a": 2,
+     "why": "A cell keeps almost no ATP in store, only enough for a few seconds. A coin is a store of value that can sit for years. The rechargeable cell picture shows the loop better.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why are the three phosphates in ATP crowded and pushing on each other?",
+     "opts": [
+      "Each is magnetised with a north pole",
+      "Each carries a negative charge, and like charges push apart",
+      "They are squeezed by a sticky coating"
+     ],
+     "a": 1,
+     "why": "Each phosphate group carries a negative electric charge. Charges that are alike repel, so the crowded phosphates strain against one another, and the molecule settles when one leaves.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says 'breathing and respiration mean the same thing'. What is the best reply?",
+     "opts": [
+      "Breathing moves air. Respiration makes ATP in cells",
+      "Respiration is the same as the lungs working",
+      "Breathing is how cells take food apart"
+     ],
+     "a": 0,
+     "why": "Breathing brings oxygen in and carries carbon dioxide away. Cellular respiration is what cells do with food and oxygen to make ATP.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Where does the carbon dioxide you breathe out come from?",
+     "opts": [
+      "From sweat on the skin",
+      "From the oxygen you breathed in",
+      "From carbon atoms in food that cells took apart"
+     ],
+     "a": 2,
+     "why": "Cells take food molecules apart and carbon dioxide is left over. The blood carries it to the lungs. The oxygen goes into water.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A scientist adds a chemical that makes the inner membrane of a mitochondrion leak protons. What happens?",
+     "opts": [
+      "More ATP is made at once",
+      "Less ATP is made, and the energy becomes heat",
+      "The mitochondrion stops using oxygen"
+     ],
+     "a": 1,
+     "why": "Protons that leak back skip the spinning enzyme and do not make ATP. The energy of the gradient is lost as heat.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "In the dam picture of a mitochondrion, what is like the water held behind the dam?",
+     "opts": [
+      "A crowd of protons on one side of the inner membrane",
+      "The oxygen in the air",
+      "The food in the stomach"
+     ],
+     "a": 0,
+     "why": "The electron chain pumps protons to one side of the membrane. They crowd there, as water does behind a dam, and flow back through ATP synthase.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A muscle works faster than oxygen can arrive. What does the muscle do?",
+     "opts": [
+      "Stops making ATP until more oxygen comes",
+      "Makes 30 ATP for each glucose anyway",
+      "Makes a little ATP by splitting glucose without oxygen, and leaves lactate"
+     ],
+     "a": 2,
+     "why": "Fermentation splits glucose in two and gives about 2 ATP instead of about 30. The leftover is lactate, which other muscles can use as fuel.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What do researchers now say about lactate?",
+     "opts": [
+      "It is a fuel, and the cause of tiring is argued",
+      "It is never made at rest",
+      "It is a waste that causes next-day soreness"
+     ],
+     "a": 0,
+     "why": "Lactate is made even at rest and carried to cells who burn it. Soreness a day later is thought to come from tiny tears in muscle. What makes a hard-working muscle tire is not agreed.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In a peg test, the second minute starts lower after a 15-second rest than after a 2-minute rest. What does this show?",
+     "opts": [
+      "The peg got weaker with use",
+      "More rest gave more of the power back",
+      "Nothing, because one try shows nothing"
+     ],
+     "a": 1,
+     "why": "The test shows that power fades in a minute and returns with rest, and that a longer rest brings back more. Repeating the test on other days makes the result more trustworthy.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "What can the peg test not tell us?",
+     "opts": [
+      "Whether rest brings power back",
+      "Whether power fades with effort",
+      "Which molecule ran short in the tired muscle"
+     ],
+     "a": 2,
+     "why": "The test counts squeezes. It cannot show ATP or any other molecule, and scientists still argue about what makes a muscle tire.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says energy is a substance inside food. What is the fairest reply?",
+     "opts": [
+      "We can calculate energy, but nobody can say what it is",
+      "Scientists know energy is made of tiny particles",
+      "Energy is a liquid that cells store in fat"
+     ],
+     "a": 0,
+     "why": "Energy is a number that stays the same through changes. We have seen light, starch, protons and heat, and never energy by itself. What it is remains an open question.",
+     "outcome": 7
+    }
+   ]
+  }
+ ]
+}

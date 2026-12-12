@@ -65,7 +65,7 @@
    "perspectives": [
     {
      "who": "Carl Linnaeus, a Swedish botanist, in 1751",
-     "explanation": "He listed the hour at which each kind of flower opens and closes. He suggested planting them in a ring, so that a person could read the time from which flowers were open. He called it a flower clock."
+     "explanation": "He listed the hour at which each kind of flower opens and closes. He wrote that a person could read the time of day from which flowers were open. He called this a flower clock."
     },
     {
      "who": "The Tolkappiyam, the oldest Tamil book of grammar and poetry, in its section on the subject matter of poems",
@@ -82,7 +82,7 @@
    "description": "Are living beings only answering to the light? The lesson on how plants and birds keep time shows a plant still raising their leaves in a dark box. Here is the next finding. In unchanging conditions, the rhythm carries on but slowly slips out of step with the real day. In the 1960s, volunteers lived for weeks in a bunker in Germany with no clocks and no windows. They slept and woke regularly. But their day was a little longer than 24 hours, so each day they woke a little later. Careful tests since then put the average human inner day at about 24 hours and 11 minutes. If the rhythm were only a copy of the Sun's day, it would be exact. Its small error shows that it is made inside the body.",
    "examples": [
     "In 1962 the French cave explorer Michel Siffre lived alone in a cave under the Alps for about two months. When he came out, he thought far fewer days had passed than really had.",
-    "A mouse kept in steady dim light runs on a wheel with a period a little shorter than 24 hours.",
+    "A mouse kept in steady darkness runs on a wheel with a period a little shorter than 24 hours.",
     "The word circadian was made in 1959 by the scientist Franz Halberg, from the Latin words for 'about' and 'a day'."
    ],
    "perspectives": [
@@ -181,7 +181,7 @@
    "definition": "A hormone is a chemical messenger that one part of the body releases into the blood to tell other parts what to do. Melatonin is the hormone that tells the body it is night.",
    "description": "Your clock does not only decide when you sleep. Nearly everything in your body follows a daily curve. Your inside temperature is lowest about two hours before you usually wake. It climbs through the day and peaks in the early evening, about half a degree to one degree Celsius higher. As darkness comes, a small gland in the brain releases melatonin into the blood. Melatonin tells every organ that night has begun. In the first hours of deep sleep, the body releases the hormone that makes children grow. Towards morning another hormone rises and gets the body ready to move. So you are quickest and strongest in the late afternoon and slowest in the hours before dawn. Your three-day journal should show the first part of this curve.",
    "examples": [
-    "Many world records in running and swimming have been set in the late afternoon or evening, when body temperature is near its peak.",
+    "Studies of athletes find that many perform best in the late afternoon or evening, when body temperature is near its peak.",
     "A fever at night often reads higher than the same fever in the morning, partly because the body's own daily curve is added to it.",
     "Doctors now time some medicines to the hour when the body will use them best. This is called chronotherapy."
    ],
@@ -194,7 +194,7 @@
    "concept": "People's clocks are set earlier or later, and crossing time zones or working at night puts the clock out of step",
    "status": "defined",
    "definition": "A chronotype is a person's own natural timing: how early or late their body is ready to sleep and wake. Jet lag is the unwell feeling when the body's clock and the local time do not match.",
-   "description": "Not every clock is set alike. Some people are ready to sleep by nine and are bright at dawn. Others come alive in the evening and are slow in the morning. This natural timing is called a chronotype. It is partly inherited, and it shifts over a lifetime. Neither kind is lazy or better. Trouble comes when the clock and the world disagree. Fly from Chennai to London, and the clocks on the wall are five and a half hours behind your body. You are wide awake at three in the morning. The body shifts by about an hour a day, so it takes most of a week to settle. People who work at night, such as nurses, drivers and bakers, live with this mismatch for years, and it is hard on the body.",
+   "description": "Not every clock is set alike. Some people are ready to sleep by nine and are bright at dawn. Others come alive in the evening and are slow in the morning. This natural timing is called a chronotype. It is partly inherited, and it shifts over a lifetime. Neither kind is lazy or better. Trouble comes when the clock and the world disagree. Fly from Chennai to London, and in winter the clocks on the wall are five and a half hours behind your body. You are wide awake at three in the morning. The body shifts by about an hour a day, so it takes most of a week to settle. People who work at night, such as nurses, drivers and bakers, do work that everyone else depends on. Many live with this mismatch for years, and it can be hard on the body.",
    "examples": [
     "India keeps one clock time from Gujarat to Arunachal Pradesh, though the Sun rises almost two hours earlier in the east. So people in the Northeast live further ahead of the clock than people in the west.",
     "Flying east is usually harder than flying west. The human clock runs slightly long, so it finds it easier to stretch a day than to shorten one."
@@ -210,7 +210,7 @@
     },
     {
      "who": "Doctors who study people on night shifts",
-     "explanation": "Many years of night work are linked with more illness. They advise bright light during the shift, a dark room for day sleep and regular meal times. They say the aim is to reduce the mismatch, since it cannot be removed."
+     "explanation": "Many years of night work are linked in studies with more illness. They advise bright light during the shift, a dark room for day sleep and regular meal times. They say the aim is to reduce the mismatch, since it cannot be removed."
     }
    ],
    "art": "Two children side by side under one clock showing 6 in the morning: one sitting up bright-eyed, one still half asleep, and beside them a small aeroplane flying from Chennai to London with two clocks showing different times.",
@@ -220,11 +220,11 @@
    "concept": "Shore animals keep time with the tide and the Moon. Whether the Moon also sets human rhythms is still argued",
    "status": "debated",
    "definition": "A tidal rhythm has a period of about 12 hours and 25 minutes, matching the tides. A lunar rhythm has a period of about 29 and a half days, matching the Moon's phases.",
-   "description": "On a shore, the tide matters more than the Sun. Crabs who feed on wet mud come out as the tide falls and hide as it rises. Carry such crabs to a tank far from the sea. For some days they still become active at the hours of low tide on their home beach. So they have an inner tidal clock as well. Many sea animals also keep time with the Moon. Corals on a reef may all release their eggs on the same few nights of the year, a set number of nights after a full Moon. What about people? Sleep and the monthly cycle of the womb have both been tested against the Moon. Some studies find a small link and others find none.",
+   "description": "On a shore, the tide matters more than the Sun. Crabs who feed on wet mud come out as the tide falls and hide as it rises. Carry such crabs to a tank far from the sea. For some days they still become active at the hours of low tide on their home beach. So they have an inner tidal clock as well. Many sea animals also keep time with the Moon. Corals on a reef may all release their eggs on the same few nights of the year, a set number of nights after a full Moon. What about people? Sleep, and the monthly cycle that many women have, have both been tested against the Moon. Some studies find a small link and others find none.",
    "examples": [
     "On Australia's Great Barrier Reef, many kinds of coral release their eggs together a few nights after a full Moon in late spring. Scientists first described this in the early 1980s.",
     "Fishing communities on India's coasts keep track of the Moon's phase, because it sets the height of the tide and the catch.",
-    "The average length of the human monthly cycle, about 29 days, is close to the Moon's 29 and a half. That could be a real link or a coincidence."
+    "For people who have a monthly cycle, its average length, about 28 to 29 days, is close to the Moon's 29 and a half. That could be a real link or a coincidence, and researchers have not settled it."
    ],
    "perspectives": [
     {
@@ -250,12 +250,12 @@
    "description": "How does a plant know that this is the right month to flower? Temperature is a poor guide. A hot week can come in February and a cool week in June. But the length of the night on a given date is the same every year. In 1920, Wightman Garner and Harry Allard found that some plants flower only when the days are short enough. Others flower only when the days are long enough. Later tests showed that the plant is really measuring the dark. Give a short-day plant one brief flash of light in the middle of a long night, and they do not flower. To measure the night, a plant needs a clock. So the daily clock is also the tool for telling the season.",
    "examples": [
     "Many traditional rice varieties of Bengal, Odisha and Tamil Nadu flower when the nights reach a set length in autumn. Sow them early or late, and they still flower at about the same date.",
-    "Chrysanthemums flower as nights lengthen. Growers near Hosur and Bengaluru keep lamps on in the fields at night to hold back the flowering until the market wants it.",
+    "Chrysanthemums flower as nights lengthen. Flower growers in many places, including parts of India, keep lamps on in the fields at night to hold back the flowering until the market wants it.",
     "Near the Equator the night changes very little through the year. Many plants there use the first rains or a dry spell as their signal."
    ],
    "perspectives": [
     {
-     "who": "Jagadish Chandra Bose, the Indian scientist, in studies published around 1918",
+     "who": "Jagadish Chandra Bose, the Indian scientist, in his studies of plant movement in the early 1900s",
      "explanation": "He studied a date palm near Faridpur, now in Bangladesh, that bowed low every evening and rose every morning. Villagers held that the tree was praying. Bose fixed recording instruments to it and showed that the movement followed the day's temperature. His finding is a reminder that a rhythm seen from outside may be driven by an inner clock, by the surroundings, or by both."
     }
    ],
@@ -287,7 +287,7 @@
    "concept": "Some living beings count many years between flowerings or hatchings, and nobody knows how they count",
    "status": "idea",
    "definition": "Mass flowering is the flowering of all the plants of one kind across a wide area in the same season, after many years without flowers.",
-   "description": "Some rhythms are much longer than a year. On the hills round Munnar and in the Nilgiris, the neelakurinji shrub flowers once in 12 years and turns whole slopes blue. The flowering came in 2006 and in 2018. In Mizoram, a bamboo called mautak flowers once in about 48 years, across the whole state at once, and then the plants die. Flowerings were recorded around 1911, 1959 and 2006. In Meghalaya, one kind of cicada comes out of the ground once in four years. These beings keep count across many identical-looking years. A plant moved to another country still flowers on schedule. So the count is kept inside. How a plant or an insect counts 12 or 48 years is not known.",
+   "description": "Some rhythms are much longer than a year. On the hills round Munnar and in the Nilgiris, the neelakurinji shrub flowers once in 12 years and turns whole slopes blue. The flowering came in 2006 and in 2018. In Mizoram, a bamboo called mautak flowers once in about 48 years, across the whole state at once, and then the plants die. Flowerings were recorded around 1911, 1959 and 2006. In Saiden village in Meghalaya, a rare cicada called niangtaser comes out of the ground once in four years. These beings keep count across many identical-looking years. Bamboos moved to other countries have still flowered on schedule. So the count seems to be kept inside. How a plant or an insect counts 12 or 48 years is not known.",
    "examples": [
     "When the mautak bamboo flowers, the huge crop of seeds feeds a boom of rats. The rats later turn to the rice fields. In 2006 Mizoram prepared for this ahead of time, because people remembered the last flowering.",
     "Some hill communities of Tamil Nadu and Kerala are said to have counted a person's age by how many kurinji flowerings they had seen.",
@@ -327,7 +327,7 @@
    "definition": "A calendar is a way of dividing and naming the year. A natural calendar marks the year by events in nature, such as rains, flowerings and the arrival of birds.",
    "description": "People keep nature's rhythms too, in the form of calendars. The printed calendar counts days by the Sun. But many peoples divided the year by what nature was doing. Sanskrit texts count six seasons, called ritu. Tamil tradition also counts six seasons in the year, from the rainy season to high summer. It counts six parts of the day too, from before dawn to midnight. Harvest festivals in many parts of India fall when the main crop comes in, and many families take part in them. Other peoples used other signs. A calendar built this way is a kind of nature journal, kept by a whole community over hundreds of years. It holds knowledge of what follows what.",
    "examples": [
-    "Kalidasa's poem Ritusamhara was written about 1,500 years ago. It has six parts, one for each season. It describes what the trees, the animals and the people do in each.",
+    "The poem Ritusamhara, attributed to Kalidasa, is about 1,500 years old. It has six parts, one for each season. It describes what the trees, the animals and the people do in each.",
     "Pongal in Tamil Nadu and Magh Bihu in Assam come in mid-January, after the winter rice harvest. Onam in Kerala comes after the monsoon harvest.",
     "The tamarind tree in the street has a calendar of their own: new red leaves, then small yellow flowers, then green pods, then brown ones."
    ],
@@ -348,7 +348,7 @@
    "concept": "Phenology is the science of when things happen in nature, and its long records show that timings are shifting",
    "status": "defined",
    "definition": "Phenology is the study of the timing of events in the lives of plants and animals. Examples are first leaf, first flower, first arrival and first egg.",
-   "description": "When people write down the date of the same event year after year, a new kind of science becomes possible. It is called phenology. The longest record comes from Kyoto in Japan. Court diaries there noted the date of the cherry blossom festival. Scientists have gathered those notes back to the year 812 CE. For a thousand years the date moved up and down round the middle of April. In the last hundred years it has moved steadily earlier, and in 2021 the peak came on 26 March, the earliest in the whole record. Many such records now show spring events coming earlier as the Earth heats. Not every being shifts by the same amount. So flowers and their pollinators can fall out of step, though many also adjust.",
+   "description": "When people write down the date of the same event year after year, a new kind of science becomes possible. It is called phenology. The longest record comes from Kyoto in Japan. Court diaries there noted the date of the cherry blossom festival. Scientists have gathered those notes back to the year 812 CE. For a thousand years the date moved up and down round the middle of April. In the last hundred years it has moved steadily earlier, and the peak came on 26 March in 2021 and on 25 March in 2023, the earliest dates in the whole record. Many such records now show spring events coming earlier as the Earth heats. Not every being shifts by the same amount. So flowers and their pollinators can fall out of step, though many also adjust.",
    "examples": [
     "In India, the SeasonWatch project asks schoolchildren and other volunteers to look at one chosen tree every week and note the leaves, flowers and fruit. Thousands of trees are being watched.",
     "The golden shower tree, called kanikonna in Kerala, is expected to flower for Vishu in mid-April. Watchers have reported trees in flower months away from that time.",
@@ -542,19 +542,19 @@
    "'Ask the night,' said athai. 'I am never here to see.'",
    "So on Saturday, Thenmozhi sat at the front window with her journal from six in the evening.",
    "At twenty to seven, as the light went, the buds began to loosen. By seven the tree was covered in white stars, and a sweet, heavy smell came in through the window bars. At ten past seven the first moth arrived, pale and quick. Then more. They moved from flower to flower. A gecko came out on the wall beside the porch lamp and waited. A bat crossed the gap between the roofs, and crossed again.",
-   "At nine athai left for the hospital. The watchman's whistle went by. Thenmozhi set her alarm and slept.",
-   "At half past four she was back at the window. The lane was dark, but it was not empty. The bakery at the corner had its lights on. And the flowers were falling. One let go, and turned as it fell. Then another. An old woman with a basket came slowly up the lane. It was Kamala paatti, who strung flowers for the market. She gathered the fallen ones from the ground, quickly, before feet and wheels could crush them.",
+   "At nine athai left for the hospital, and Kamala paatti from the next house came over to sleep on the verandah, as she did on every night shift. The watchman's whistle went by. Thenmozhi set her alarm and slept.",
+   "At half past four she was back at the window. The lane was dark, but it was not empty. The bakery at the corner had its lights on. And the flowers were falling. One let go, and turned as it fell. Then another. Kamala paatti, who strung flowers for the market, had already woken on the verandah and gone out with her basket. She gathered the fallen ones from the ground, quickly, before feet and wheels could crush them.",
    "At half past five the first crow called. The moths were gone. By six there were mynas on the wall, and the tree was plain again.",
    "Thenmozhi drew a ring in her journal and marked the twenty-four hours round it. On the day side she wrote: mynas, squirrels, bees, Irfan, me. On the night side she wrote: flowers, moths, gecko, bat, baker, Kamala paatti, athai.",
    "When athai came home, Thenmozhi showed her. 'The lane has two towns,' she said. 'One goes to bed when the other gets up. The tree is on your shift.'",
    "Irfan had come to look. 'Night is for sleeping,' he said. 'Night things are strange.'",
-   "'A moth would say that about noon,' said Thenmozhi.",
-   "Athai studied the ring for a while. 'You have put me with the moths,' she said. 'But there is a difference. The tree is built for the night. The tree's clock says: open now. My clock still says: sleep now. At four in the morning I am cold and slow, and I check every chart twice because I know it. The tree belongs to the night. I am only borrowing it.'",
+   "'Noon is strange to a moth,' said Thenmozhi.",
+   "Athai studied the ring for a while. 'You have put me with the moths,' she said. 'But there is a difference. The tree is built for the night. The tree's clock opens the flowers at dusk. My clock still tells me to sleep. At four in the morning I am cold and slow, and I check every chart twice because I know it. The tree belongs to the night. I am only borrowing it.'",
    "Thenmozhi looked at the fallen flowers by the gate. To her, an hour ago, they had been a puzzle. To the moths they had been last night's meal. To Kamala paatti they were this morning's work. Each of them had met the same flower at a different hour.",
    "That evening she stood at the gate as the buds loosened. The porch lamp was on, and three moths were circling it and not the tree. She wrote in her journal: 'I notice the moths go to the lamp. I wonder what happens to the night shift if nobody turns the lights off. It reminds me of athai, awake when her body says sleep.'",
    "Then she went in, and after a moment she switched off the porch lamp."
   ],
-  "epiphany": "A day is not one timetable. The same lane holds twice as many lives because they divide the twenty-four hours between them, and a being's hour is part of who they are. Some are built for their shift, and some, like a night nurse, work against their own clock.",
+  "epiphany": "A day is not one timetable. The same lane holds twice as many lives because they divide the twenty-four hours between them, and a being's hour is part of who they are. Some are built for their shift, and some, like a night nurse, work against their own clock so that the rest of us can sleep safely.",
   "ask": [
    "Draw a 24-hour ring for the place where you live. Who is on the day shift, and who is on the night shift?",
    "Selvi athai said the tree belongs to the night and she is only borrowing it. What did she mean, and what does it cost her?",
@@ -575,7 +575,7 @@
  "roots": {
   "context": "You have measured your own daily rhythm and followed the clocks of living beings from one cell to a whole hillside. Now we ask what these rhythms tell us about ourselves, about life and about the world.",
   "deep_truth": {
-   "truth": "In your Body Clock Journal, your temperature rose and fell each day though you sat still for every reading. A loop of genes and proteins in your cells was doing it. Left alone, that loop runs about eleven minutes slow each day. The morning light puts it right. So your daily rhythm is kept by your cells and the turning Earth together, and neither keeps it alone.",
+   "truth": "In your Body Clock Journal, your temperature should have risen and fallen each day though you sat still for every reading. A loop of genes and proteins in your cells does this. Left alone, that loop runs about eleven minutes slow each day. The morning light puts it right. So your daily rhythm is kept by your cells and the turning Earth together, and neither keeps it alone.",
    "habit": "We say 'my body clock' as if it were a watch that we own and carry inside us, complete in itself. That makes the body look like a sealed thing in a world outside it. The clock turns out to need the sky to stay right.",
    "evidence": "On each of the three days the lowest temperature should have come at waking. The highest should have come in the late afternoon or evening, in the same shape each day. People kept away from daylight keep the same shape but drift later every day."
   },
@@ -675,7 +675,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The Class 3 lesson on how plants and birds keep time already covers the plant in a dark box, so cards 4 and 19 point to it in one line and build on it. Night work and sleep timing are described kindly and factually, with no blame. The debate about the Moon and people is marked as open. Wherever daylight is observed, the text says not to look at the Sun.",
+  "note": "Deep fields only. The investigation is written on paper and has not been tried in a home. The Class 3 lesson on how plants and birds keep time already covers the plant in a dark box, so cards 4 and 19 point to it in one line and build on it. Night work and sleep timing are described kindly and factually, with no blame. The debate about the Moon and people is marked as open. Wherever daylight is observed, the text says not to look at the Sun.\n\nFact check 12 Dec 2026: 36 items checked. Confirmed from sources: Radcliffe-Brown's calendar of scents (Project Gutenberg text), the Meghalaya four-year cicada (Saiden village), the Kyoto record (2021 and 2023 dates), sea and clock figures worked by hand. 22 fine, 9 corrected or softened (Kyoto record, Linnaeus, mouse in darkness, Bose date, athletes claim, Hosur, Ritusamhara, Chennai to London in winter, kurinji and bamboo count), 0 removed, 5 grouped items still to confirm.",
   "main_investigation": "The Three-Day Body Clock Journal (about 10 minutes, four times a day, for three days, then 20 minutes to chart it). At four fixed times each day, on waking, at midday, at about 5 in the evening and just before bed, the child sits quietly for five minutes and then records three things. First, mouth or armpit temperature with a digital fever thermometer, if the home has one, taken at least 15 minutes after any food or drink. Second, the ruler-drop test: a helper drops a 30 centimetre ruler between the child's open finger and thumb, the child catches it, and the catch distance is averaged over five drops. Third, a sleepiness score from 1 to 5. Each entry also has the date, time, place and light, as a journal entry should. Before starting, the child predicts at which time they will be hottest and quickest, with a reason. The temperature should be lowest at waking and highest in the late afternoon or evening, by about half a degree, in the same shape each day. The catch is usually slowest at waking and just before bed. Backup with no thermometer: keep the ruler drop and sleepiness score, and add a test of estimating one minute with eyes closed. What the test cannot show: three days cannot separate the inner clock from meals, movement and light, which is why scientists use windowless rooms and fixed routines.",
   "verify": [
    "Average human inner day of about 24 hours 11 minutes (Czeisler and others, 1999), and the longer figure from the 1960s bunker studies.",
@@ -696,16 +696,12 @@
    "Great Barrier Reef coral spawning timing and first description in the early 1980s.",
    "The 2013 Basel and 2021 Argentina sleep studies as described.",
    "Garner and Allard 1920, and the night-break experiments.",
-   "Traditional rice varieties flowering at a fixed date, and lighting of chrysanthemum fields near Hosur and Bengaluru.",
    "J. C. Bose and the palm near Faridpur.",
    "Amur falcons at Doyang, Pangti village, and the round trip of about 22,000 kilometres.",
    "Eberhard Gwinner's warblers and their inner year of about ten months.",
    "Neelakurinji flowering in 2006 and 2018, and the tradition of counting age by flowerings.",
    "Mautak bamboo flowering around 1911, 1959 and 2006 in Mizoram.",
-   "The four-year cicada of Meghalaya.",
    "Vedanthangal: villagers' protection for more than 200 years and the nesting months.",
-   "Radcliffe-Brown's 'calendar of scents' among the Andaman Islanders.",
-   "Kyoto cherry blossom record from 812 CE and the 26 March 2021 peak.",
    "Marsham family record from 1736 lasting more than 200 years.",
    "SeasonWatch method and reports of kanikonna flowering away from Vishu.",
    "Maria Sibylla Merian's dates and M. Krishnan's 46-year column from 1950.",
@@ -713,7 +709,9 @@
    "The 1983 space shuttle bread mould experiment and Pittendrigh's temperature tests.",
    "The 2017 jellyfish sleep study.",
    "Tirukkural 481, Mandukya Upanishad verses 3 to 7, Ecclesiastes 3:1 to 8, and Augustine's Confessions book 11.",
-   "The story's detail that moths visit pavalamalli flowers."
+   "The story's detail that moths visit pavalamalli flowers.",
+   "Traditional rice varieties flowering at a fixed date, and lighting of chrysanthemum fields in India.",
+   "Kyoto record: 26 March 2021 and 25 March 2023 as the earliest peak dates (checked against the Aono dataset; confirm for later years)."
   ],
   "flashcard_words": [
    "rhythm",
@@ -904,7 +902,7 @@
   {
    "term": "Jet lag",
    "meaning": "The unwell feeling when the body's clock and the local time do not match after a long flight.",
-   "example": "After a flight from Chennai to London, the body feels five and a half hours behind.",
+   "example": "After a winter flight from Chennai to London, the body feels five and a half hours behind.",
    "art": "A plane over two clocks that disagree."
   },
   {
@@ -1153,7 +1151,7 @@
        "b": "Active in: Dusk, Night"
       },
       {
-       "f": "Mosquitoes become busy.",
+       "f": "Mosquitoes who bite after dark become busy.",
        "b": "Active in: Dusk, Night"
       },
       {
@@ -1221,7 +1219,7 @@
     "In turn, each player may play one being card that they think is active in that part of the day. Put it face up on the table.",
     "When everyone has played, turn the played cards over. The back says when each being is active. A card that matches is kept in front of the player and scores 1 point.",
     "A card that does not match goes to the 'tricky pile' beside the table and scores nothing. Read it aloud with its hours, and talk about why it was a good guess.",
-    "A player who has no card they think fits can draw one card from the pile and pass.",
+    "A player who has no card they think fits can draw one card from the pile and pass. A player with no cards left simply watches the round.",
     "After each round, every player who played a card draws one card, if there are cards left.",
     "Some beings are active in two parts of the day. Both parts count, and the card says so.",
     "Play 8 rounds, one for each time card. The player with the most points wins. If points are equal, they win together.",
@@ -2540,7 +2538,7 @@
   },
   {
    "t": "mcq",
-   "p": "Growers near Hosur light chrysanthemum fields at night. What do the lamps do?",
+   "p": "Growers light chrysanthemum fields at night. What do the lamps do?",
    "opts": [
     "Make the plants measure a shorter night",
     "Feed the plants",
@@ -2558,10 +2556,10 @@
     "The soil keeps the date",
     "The Sun counts for the plant",
     "Rain falls every 12 years everywhere",
-    "The plant keeps the count inside"
+    "The plant seems to keep the count inside"
    ],
    "a": 3,
-   "why": "The timing does not change when the weather does. So the count is probably kept inside the plant. How a plant counts years is not known.",
+   "why": "The timing does not change when the weather does. So the count seems to be kept inside the plant. Some scientists think a plant may count a yearly signal, such as each dry season. How a plant counts years is not known.",
    "outcome": 4
   },
   {
@@ -2593,7 +2591,7 @@
  ],
  "applications": [
   "Doctors time some medicines to the hour when the body uses them best. This is called chronotherapy. Ask a pharmacist if any medicine has a time of day on its label, and notice why.",
-  "Growers near Hosur and Bengaluru light chrysanthemum fields at night to hold back the flowering until the market needs the flowers. Look for chrysanthemum garlands in a festival week, and notice when they are most sold.",
+  "Flower growers in many places, including parts of India, light chrysanthemum fields at night to hold back the flowering until the market needs the flowers. Look for chrysanthemum garlands in a festival week, and notice when they are most sold.",
   "SeasonWatch, in India, asks schoolchildren and volunteers to note the leaves, flowers and fruit of a chosen tree each week. Look at a tree near you and note which stage the tree is at.",
   "Fishers on India's coasts plan their trips by the tide and the phase of the Moon. Look at a tide table or ask a fisher what the Moon tells them.",
   "Hospitals and factories that run all night plan shifts, bright light and sleeping rooms with the body clock in mind. Notice the nurses, guards and bus drivers who work at night, and think what would help them.",
@@ -2634,7 +2632,7 @@
   "If you had to make a nature journal of one tree for a year, which tree would you choose, and what number would you count?",
   "Is it fair to make all children start school at the same hour? Who might find it harder?",
   "Suppose you wanted to find out how a bamboo counts its years. What would be your first step?",
-  "Your family has festivals that follow the crop or the season. What does the festival tell you about the weather of that month?"
+  "Is there a festival in your place that follows the crop or the season? What does it tell you about the weather of that month?"
  ],
  "jokes": [
   {
@@ -2654,8 +2652,8 @@
    "a": "To see how long she slept."
   },
   {
-   "j": "Why is bamboo a terrible party guest?",
-   "a": "It only turns up every 48 years."
+   "j": "Why would you never plan a party around a mautak bamboo flowering?",
+   "a": "It only comes round every 48 years."
   },
   {
    "j": "Why did the moth go to the lamp instead of the flower?",
@@ -2848,8 +2846,8 @@
    "a": "Daylight, mostly the light of morning."
   },
   {
-   "q": "Which gene did Konopka and Benzer find in fruit flies?",
-   "a": "The period gene."
+   "q": "What do we call the daily resetting of the inner clock by light?",
+   "a": "Entrainment."
   },
   {
    "q": "What do the four things at the top of a journal entry help with?",
